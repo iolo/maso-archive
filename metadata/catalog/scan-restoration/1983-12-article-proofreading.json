@@ -1400,6 +1400,76 @@
       "text_blocks": 66,
       "figures": 4,
       "review": "Compared the photograph, parts table, circuit, two listing columns and sample session with pp. 214–216. The p. 215 prose gives line 170 for the L command while the listing sends L to 540 and R to 170. The L/D/R example and its repeated 112 agree with the printout. The two faint readings remain marked."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0043",
+      "title": "한글 워드프로세서의 설계",
+      "native_manifest_sha256": "21531038005aba7d9dab6b7edf24dbba43706d01e1e91bd1d93bd0d347aca994",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-192.jpg",
+          "sha256": "6d67b142e1327effffdd539de44af814a5cd90882ec947a595512b25bbac7f41",
+          "bytes": 7397609
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-193.jpg",
+          "sha256": "298276f70ffb86d5ee78e29671d5255a1845bbdcc53aceeedf320008d963e43e",
+          "bytes": 6388097
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-194.jpg",
+          "sha256": "83a5afd7543ff627e455be7b28dcbbc6ccf2faf1fe8d090b8a78bc19b92bcbf7",
+          "bytes": 7328965
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-195.jpg",
+          "sha256": "ef639eb39b6882156fdbde49e758e0aa019ad1d8892f783002e21aee0a22b730",
+          "bytes": 9619796
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-196.jpg",
+          "sha256": "0108ae90ed6ba0ecc13a916074c9b1a9054a3bdb0b38bfb8e2ff2cb4a0a7c722",
+          "bytes": 7634817
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-197.jpg",
+          "sha256": "44c5fca73f24bb0211d483d679b5a081e1e4811b643699a0285c9dc2258939fa",
+          "bytes": 6948521
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-198.jpg",
+          "sha256": "b6291b882d5bd1f10ffb9ca2cdda358f5b8eb91defe46728d54ee4bb1bd8aa90",
+          "bytes": 6223187
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-199.jpg",
+          "sha256": "58912cc5641be6112b5041fc76d7c5f699e934c198ba5fb92f7294e5c7ecd74a",
+          "bytes": 6569358
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-200.jpg",
+          "sha256": "cfd985922ab681e23e42f7c3e07f730189d90e01c9dbf6cb36d750b697ae6cfc",
+          "bytes": 6336959
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-201.jpg",
+          "sha256": "150bdf814359878642d57d4472167b1359f145e0c21cf8e6fde517afc220c2e0",
+          "bytes": 6806021
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-202.jpg",
+          "sha256": "d057084c967f6b6759671f9d9ecf4aa96854e2aff8e803574fce18f6eda432e4",
+          "bytes": 6273736
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-203.jpg",
+          "sha256": "e0f9f3f3b242f16d522c5a37dc9f7ef34157cb06868da37e512a689ef6ecf5b6",
+          "bytes": 7645026
+        }
+      ],
+      "text_blocks": 143,
+      "figures": 10,
+      "review": "Compared the split title, section sequence, six composition states, November 1983 sample printout and final 16-bit diagram with the twelve source pages. Verified contiguous 16-byte ROM rows from E000 to EFF0 and 763 unique ascending source lines from 0010 to 7640. The absent 3010 and the displaced columns on pp. 199–202 agree with the scans. Qualified glyphs and branch readings remain as documented."
     }
   ]
 }
