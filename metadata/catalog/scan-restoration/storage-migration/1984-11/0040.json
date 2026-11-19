@@ -1,0 +1,36 @@
+{
+  "volume": "1984-11",
+  "toc_entry_id": "maso-1984-11-toc-0040",
+  "title": "광고색인",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-11/packages/issue-r01/articles/maso-1984-11-toc-0040/manifest.json",
+    "sha256": "040ec571e73974b6ed270faccc8fa2d3c238af8b774fe4813232062a83e68eea",
+    "bytes": 3383
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-11/packages/whole-issue/0040.json",
+    "sha256": "d282788d52668f8c1cd402bbd0e145a7d21e05f265c14ae93739ad32d14adebc",
+    "bytes": 3199
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "feba32fd36abce73b314fec5569975ee3a24cf404650d46cbcfae199c48edfb3",
+    "bytes": 2350
+  },
+  "native_manifest_sha256": "4119e5414d2929c47442ed8102fb39f6d13e0d76c57af88962a8672d050a8e9b",
+  "zip_receipt": {
+    "path": "archive/scans/1984-11/evidence/storage-migration/articles/0040/zip-members.json",
+    "sha256": "f0e5c74f46af8c1773b33174cedab002e0a98f6c1d1352c186ed332a86fba27f",
+    "bytes": 2647
+  },
+  "counts": {
+    "pages": 1,
+    "regions": 4,
+    "source_crops": 4,
+    "raw_ocr_records": 3,
+    "historical_containers": 1,
+    "verified_zip_members": 14
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}
