@@ -1,0 +1,36 @@
+{
+  "volume": "1984-03",
+  "toc_entry_id": "maso-1984-03-toc-0023",
+  "title": "심층적 회귀분석",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-03/packages/issue-whole-r01/articles/maso-1984-03-toc-0023/manifest.json",
+    "sha256": "0cfffdfc41a6b5539c8abe6ea85e53169aebfa6e2596029d32180492ea207a4f",
+    "bytes": 120495
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-03/packages/whole-issue/0023.json",
+    "sha256": "1ec84a9b066a1cf91c119455fa07a68cecbba515138c5e01a902648c9cafe41f",
+    "bytes": 90622
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "9852b32d75d4ca61b6755c7abbe0268133c7df2d8b7ce9556f93ad83d7d1d59d",
+    "bytes": 69151
+  },
+  "native_manifest_sha256": "ed20a287dee9686a56292e4c177b501c3f8bb678574ede699c9aa0471b7719c6",
+  "zip_receipt": {
+    "path": "archive/scans/1984-03/evidence/storage-migration/articles/0023/zip-members.json",
+    "sha256": "0ba065074e804118da076805190d4c0b91a441a75f7abc8bfb35e9474879bc88",
+    "bytes": 236783
+  },
+  "counts": {
+    "pages": 21,
+    "regions": 166,
+    "source_crops": 166,
+    "raw_ocr_records": 151,
+    "historical_containers": 5,
+    "verified_zip_members": 1258
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}
