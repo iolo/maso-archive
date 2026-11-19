@@ -25,3 +25,4 @@ Each entry records a checked article conversion and native rebuild.
 | 0020 | 의료보험 수가계산 | 26 | 200 | [Article receipt](0020.json) |
 | 0021 | 어음 거래 관리 | 34 | 134 | [Article receipt](0021.json) |
 | 0022 | ISAM | 46 | 170 | [Article receipt](0022.json) |
+| 0023 | 비지캘크 한계의 극복 | 63 | 205 | [Article receipt](0023.json) |

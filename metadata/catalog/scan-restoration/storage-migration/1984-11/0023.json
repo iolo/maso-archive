@@ -1,0 +1,36 @@
+{
+  "volume": "1984-11",
+  "toc_entry_id": "maso-1984-11-toc-0023",
+  "title": "비지캘크 한계의 극복",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-11/packages/issue-r01/articles/maso-1984-11-toc-0023/manifest.json",
+    "sha256": "46874a4566476b9989593a52e5875f97bd67cb363b0f7423f720d9dfea0085ba",
+    "bytes": 35746
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-11/packages/whole-issue/0023.json",
+    "sha256": "3400beeb76cda296a0792fbffdda2bdd58469794279b1f0b44b35c13bf1b0391",
+    "bytes": 25761
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "be9c08a80a15b530bebf5e3b2a33c152d5ae49755b9f8bffe01e572aa9a86531",
+    "bytes": 23073
+  },
+  "native_manifest_sha256": "270483da0d3396d37e2f47da4dbe4732da01b97c5791c903444deea2633372a3",
+  "zip_receipt": {
+    "path": "archive/scans/1984-11/evidence/storage-migration/articles/0023/zip-members.json",
+    "sha256": "7bb70c215d249888b897008384106c614e99683b459b9efd6a501dce5fd6c134",
+    "bytes": 36913
+  },
+  "counts": {
+    "pages": 5,
+    "regions": 63,
+    "source_crops": 63,
+    "raw_ocr_records": 47,
+    "historical_containers": 1,
+    "verified_zip_members": 205
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}
