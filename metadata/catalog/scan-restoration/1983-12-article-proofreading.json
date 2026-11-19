@@ -595,6 +595,26 @@
       "text_blocks": 114,
       "figures": 6,
       "review": "Compared the seven and six teaching objectives, three flowcharts and listings, the density example and the scoring rules on pages 92–99. Page 99 line 440 prints WOOPS:YOU. Line 340 fades after RETU, and the outer loop arrows in Figure 3 point inward at both ends as previously recorded."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0021",
+      "title": "키보드 픽스",
+      "native_manifest_sha256": "011407edb5ea2e23c8af02770e50c1ccab5c5c5b5db9132f99598b6437301e64",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-100.jpg",
+          "sha256": "a4ce68f081380cbd22270996dc887ff70aceaa6aaef5dfbed76d991de44a03ce",
+          "bytes": 6410794
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-101.jpg",
+          "sha256": "633d604de0f43794b5d1d737a8bc184193b34bbee3195e03bd3ad8bb2fbf5231",
+          "bytes": 7053739
+        }
+      ],
+      "text_blocks": 16,
+      "figures": 2,
+      "review": "Compared the keyboard instructions, character definitions and illustrated five-column, seven-row exclamation mark on pages 100–101. The listing supplies 31 binary values and 62 character records. The grid agrees with line 1033. Lines 1091–1093 each contain eight zeros. The upper bounds in lines 10, 110 and 1020 and the faint quotation mark in line 1034 remain as documented."
     }
   ]
 }
