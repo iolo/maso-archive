@@ -940,6 +940,66 @@
       "text_blocks": 30,
       "figures": 0,
       "review": "Compared pages 135–139, the ten review choices, ten sets of four quiz options, score display and BASIC listing. Page 138 line 1843 prints 34,00. A full-resolution reread of the star-field overprint on page 136 leaves gaps in the TAB operand shapes on lines 350 and 400. Both remain marked. The original first question goes directly to the scoring routine."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0035",
+      "title": "마이크로 컴퓨터 그래픽2",
+      "native_manifest_sha256": "f789f9d73a07e5f9f2e7a811035e3922cb8eeb0e1d3e1c3d575eefc71febd7e1",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-145.jpg",
+          "sha256": "ccad6ea5bc0a6e1f425181467686bd1d4dbeb0a3ed595d8eae43bf0746bcce35",
+          "bytes": 8259114
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-146.jpg",
+          "sha256": "cbbf4f97be896769f2d6610e016412ab2f3cad7c4f530ff92cade581b4b737d8",
+          "bytes": 7341865
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-147.jpg",
+          "sha256": "75ed157e93cbc380b702bd1a8ed2bf440baa61a4ad18ee4951c7d4331c32b663",
+          "bytes": 7166938
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-148.jpg",
+          "sha256": "798f3477031ee917ac47ae6a977d2b839cb08fbb1ed58c4292eb9b2584c8851d",
+          "bytes": 7232311
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-149.jpg",
+          "sha256": "26d749ac1c49eef9cefaeab99c0db23a5b54f16fc2fb7a0edafc5f18b163cb78",
+          "bytes": 7758519
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-150.jpg",
+          "sha256": "8fa792ae4d720ed4701475c14aad4e3a5f8e93f447628c2d3f6f6c87ee994f40",
+          "bytes": 7380863
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-151.jpg",
+          "sha256": "0070a9cf9738fe4e5bbbf9533f7453ba60b1b5440e2722810d9c6b7c32486699",
+          "bytes": 7697686
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-152.jpg",
+          "sha256": "942ad804f4ad3dd249083643fab835648b75f8171540082a966259501049da33",
+          "bytes": 7671601
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-153.jpg",
+          "sha256": "81bc9ffc0ff310d1d9bee0a60e3ea98b3aa3c056a45f44c771b2f069792070fa",
+          "bytes": 7823017
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-154.jpg",
+          "sha256": "c11944c7c4dc947fd40e58d40a9f05c16f3f570120cfbcb874ea60c541185654",
+          "bytes": 7534950
+        }
+      ],
+      "text_blocks": 218,
+      "figures": 12,
+      "review": "Compared all ten pages with the six graphics lessons and figures 1–11. Checked the wink at (15,13), both 14-point tail data lines, the DOGADD 770/780 page break and both POLT spellings, the centipede input example 2,5,25,60, and all 35 move/draw triples under the turkey drawing. DOGADD line 520 has an empty first color operand. The first test on ROBOT line 250 remains an inference. DRAW1 jumps from line 360 to 380 and its printed prose menu says MOVE ABSOLUE."
     }
   ]
 }
