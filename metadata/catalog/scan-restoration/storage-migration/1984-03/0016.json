@@ -1,0 +1,36 @@
+{
+  "volume": "1984-03",
+  "toc_entry_id": "maso-1984-03-toc-0016",
+  "title": "소프트웨어 복사 방지 기술",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-03/packages/issue-whole-r01/articles/maso-1984-03-toc-0016/manifest.json",
+    "sha256": "fa1000425b9e3f87161d43c288f143ba527180922d575a45a3ad72cab9bb7f7f",
+    "bytes": 26636
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-03/packages/whole-issue/0016.json",
+    "sha256": "16e9f8e8ec3db10eeb415d6e79b7b0d6658aa54de467ed2df2f20e21b8bcdb88",
+    "bytes": 20159
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "58995316de46e3f7598a0565648c5a34c3fefafd6592e76b174e29fc4a5348f5",
+    "bytes": 15641
+  },
+  "native_manifest_sha256": "d31f95f9fbb3dc739a1530648c44bf45a9cdd87ee714139d2f4126d5a19c3f0e",
+  "zip_receipt": {
+    "path": "archive/scans/1984-03/evidence/storage-migration/articles/0016/zip-members.json",
+    "sha256": "148d4f0c9091e14ad668397df65ef0b5f7aebb30f7c8d1eac6a457d0fe6f7381",
+    "bytes": 27265
+  },
+  "counts": {
+    "pages": 4,
+    "regions": 42,
+    "source_crops": 42,
+    "raw_ocr_records": 36,
+    "historical_containers": 1,
+    "verified_zip_members": 151
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}

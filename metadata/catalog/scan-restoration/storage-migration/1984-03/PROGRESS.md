@@ -17,3 +17,4 @@ Each entry records a checked article conversion and native rebuild.
 | 0012 | 당신도 암산왕 | 14 | 54 | [Article receipt](0012.json) |
 | 0013 | 불꽃 놀이 | 7 | 23 | [Article receipt](0013.json) |
 | 0015 | 베이직 강좌 | 41 | 150 | [Article receipt](0015.json) |
+| 0016 | 소프트웨어 복사 방지 기술 | 42 | 151 | [Article receipt](0016.json) |
