@@ -39,6 +39,14 @@ from native geometry. November comparisons recovered 2,228 detail panels,
 18 grid review views and seven labeled crop atlases. Some views have several
 valid derivations. The retirement count includes each historical path once.
 
+Historical path replay reproduced a November multi-image grid contact sheet
+and a March native field plate from their qualified source bindings. A
+second November search located 33 more review details on the actual batch
+pages and verified the full output of each crop. The November cover preview
+pass also linked all four standalone face views to their original cover JPEGs.
+The [storage guide](docs/STORAGE.md#rebuilding-the-migrated-march-and-november-1984-scan-volumes)
+includes a tested command for replaying an individual November map.
+
 The existing whole-scan exports passed the native volume checker against the
 original closeout manifest for each volume. Regenerating the selected article
 images from the canonical JPEGs reproduced all 2,065 March crops across 38

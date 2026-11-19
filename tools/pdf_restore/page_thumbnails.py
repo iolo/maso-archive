@@ -7,7 +7,7 @@ import re
 
 from PIL import Image
 
-from .image_covers import checked
+from .image_covers import checked, read
 from .inventory import ROOT, write_json
 from .legacy_variants import historical_path, lines, project_pin
 from .review_overlays import encode, output_settings
@@ -24,12 +24,14 @@ def render(recipe):
                 view.close()
 
 
-def qualify(volume, supplemental=False):
+def qualify(volume, supplemental=False, names=None):
     history = volume / 'evidence/storage-migration'
     files = {r['path']:r['sha256'] for r in lines(history / 'legacy-inventory/files.jsonl')}
     pages = {int(Path(n).stem[5:]):n for n in files if re.fullmatch(r'pages/page-\d+\.jpg', n)}
     groups = defaultdict(dict)
     for name, digest in files.items():
+        if names is not None and name not in names:
+            continue
         p = Path(name)
         pattern = (r'(?:source|grid|orientation|edges)-(\d+)\.(?:jpg|png)' if supplemental
                    else r'(?:page-(\d+)-(?:full|original)|(?:location|full|initial|page)-(\d+))\.(?:jpg|png)')
@@ -39,13 +41,20 @@ def qualify(volume, supplemental=False):
         number = int(next(n for n in match.groups() if n))
         if number in pages:
             groups[pages[number]][digest] = name
+    if supplemental:
+        for shots in (volume/'restoration').glob('*/cover-views.json'):
+            for item in read(shots).get('views',[]):
+                source=(ROOT/item['source']['path']).relative_to(volume).as_posix()
+                name=(shots.parent/item['review']['path']).relative_to(volume).as_posix()
+                if source in files and files.get(name)==item['review']['sha256']:
+                    groups[source][files[name]]=name
     result = {}
     scratch = ROOT/'work/scan-restoration'/(volume.name+'-migration')/('extra-thumbnails' if supplemental else 'page-thumbnails')
     scratch.mkdir(exist_ok=True)
     for page, images in sorted(groups.items()):
-        part = scratch / (Path(page).stem+'.json')
+        token = sha256(str(sorted(images)).encode()).hexdigest()[:12]
+        part = scratch / (Path(page).stem+'-'+token+'.json')
         if part.exists():
-            from .image_covers import read
             result.update(read(part))
             continue
         found = {}
@@ -66,7 +75,10 @@ def qualify(volume, supplemental=False):
                     break
         write_json(part, found)
         result.update(found)
-    write_json(history / ('extra-thumbnails.json' if supplemental else 'page-thumbnails.json'), result)
+    destination = history / ('extra-thumbnails.json' if supplemental else 'page-thumbnails.json')
+    if destination.is_file():
+        result = {**read(destination), **result}
+    write_json(destination, result)
     print(volume.name, len(result), 'full-page previews reconstructed')
 
 
@@ -74,5 +86,7 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('volume', choices=('1984-03','1984-11'))
     parser.add_argument('--supplemental', action='store_true')
+    parser.add_argument('--paths', type=Path, help='optional list of historical paths to compare')
     args = parser.parse_args()
-    qualify(ROOT / 'archive/scans' / args.volume, args.supplemental)
+    names = set(args.paths.read_text().splitlines()) if args.paths else None
+    qualify(ROOT / 'archive/scans' / args.volume, args.supplemental, names)

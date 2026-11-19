@@ -34,7 +34,8 @@ def draw_boxes(frame, recipe):
             color = recipe['figure_color'] if kind == 'figure' else recipe['outline']
             draw.rectangle(box, outline=color, width=recipe['line_width'])
             offset = recipe['label_offset']
-            draw.text((box[0] + offset, box[1] + offset), label, fill=recipe.get('text_color') or color)
+            if offset is not None:
+                draw.text((box[0] + offset, box[1] + offset), label, fill=recipe.get('text_color') or color)
         overview.thumbnail(recipe['bounds'], Image.Resampling[recipe['resample']])
         return overview
     overview.thumbnail(recipe['bounds'], Image.Resampling[recipe['resample']])
@@ -57,15 +58,18 @@ def output_settings(path):
         return image.size, settings
 
 
-def march_map(frame, page, regions, size, encoding, bounds, scale):
+def march_map(frame, page, regions, size, encoding, bounds, scale, early=False):
     # Different batches used different pen widths; accept exact encoded output only.
     shapes = [b for b in bounds if fits(frame.size, b, size)]
     styles = [(w, 'blue', 'red', None, 3) for w in (4, 5)]
     styles += [(5, 'red', 'blue', 'red', 3), (5, 'red', 'red', 'red', 4)]
+    if early:
+        styles = [(8,'red','red',None,None), (7,'red','red','red',3),
+                  (7,'red','red',None,None), (5,'blue','red',None,5)]
     for width, figure, outline, text, offset in styles:
         for shape in shapes:
             recipe = dict(kind='region-overview', annotate_before_resize=True, page=page,
-                          long_edge=scale, bounds=list(shape), resample='LANCZOS', regions=regions,
+                          long_edge=scale, bounds=list(shape), resample='BICUBIC' if early else 'LANCZOS', regions=regions,
                           figure_color=figure, outline=outline, text_color=text,
                           line_width=width, label_offset=offset, **encoding)
             yield recipe
@@ -124,9 +128,10 @@ def qualify(volume, outline_only=False):
             body = script.read_text(errors='replace')
             sizes.extend((int(w),int(h)) for w,h in re.findall(r'overview\.thumbnail\(\(\s*(\d+)\s*,\s*(\d+)\s*\)',body))
             if march:
-                sizes.extend((int(w),int(h)) for w,h in re.findall(r'(?:overlay|ov|over|preview)\.thumbnail\(\(\s*(\d+)\s*,\s*(\d+)\s*\)',body))
+                sizes.extend((int(w),int(h)) for w,h in re.findall(r'(?:overlay|ov|over|preview|im)\.thumbnail\(\(\s*(\d+)\s*,\s*(\d+)\s*\)',body))
         for page,regions in maps[batch,number]:
-            for scale in (6000, max(page['width_px'],page['height_px'])):
+            scales = (6000, max(page['width_px'],page['height_px']))
+            for scale in reversed(scales) if march and outline_only else scales:
                 if len(found) == len(group):
                     break
                 with render_frame(page,scale,[]) as frame:
@@ -136,7 +141,7 @@ def qualify(volume, outline_only=False):
                         size,encoding = output_settings(historical_path(volume, name))
                         bounds_options = list(dict.fromkeys([*sizes,size,(size[0],2*size[1]),(2*size[0],size[1])]))
                         if march:
-                            for recipe in march_map(frame,page,regions,size,encoding,bounds_options,scale):
+                            for recipe in march_map(frame,page,regions,size,encoding,bounds_options,scale,early=outline_only):
                                 with draw_boxes(frame,recipe) as overview:
                                     if overview.size == size and hashlib.sha256(encode(overview,recipe)).hexdigest() == sha:
                                         found[sha] = recipe
