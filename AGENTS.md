@@ -15,3 +15,11 @@ Use **volume** for one dated magazine from front cover to back cover, such as
 the December 1983 volume. When reporting progress, name the article, page
 range, or build that is finished. Reserve “volume complete” for the whole
 publication.
+
+## Reporting completion
+
+Call a task complete when all feasible work across its full requested scope
+has been done and checked. If actionable work remains, name the milestone
+reached and the work still to do. A completed restoration can include partial
+articles and uncertain readings. Preserve the source evidence and describe
+those limits so volunteers can revisit them.

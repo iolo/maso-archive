@@ -23,6 +23,8 @@ counts and figure counts. All 236 original image checksums matched the volume
 ledger. The standalone export check passed. The initial restoration queue is empty.
 
 Human proofreading remains open for readable and partial articles alike.
+The [project instructions](AGENTS.md#reporting-completion) record the owner's
+completion rule for future restoration handoffs.
 The gap notes give volunteers places to start. A passage that looks wrong
 deserves comparison with the original page even if it has no existing note.
 The volunteer reading room supports recording proposed corrections for the
