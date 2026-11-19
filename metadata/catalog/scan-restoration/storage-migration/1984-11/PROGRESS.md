@@ -40,3 +40,5 @@ Each entry records a checked article conversion and native rebuild.
 | 0040 | 광고색인 | 4 | 14 | [Article receipt](0040.json) |
 
 The assembled 1984-11 native volume passed the standalone checker with all 34 migrated articles, six headings, four covers and 37 other scans. See the [volume build receipt](volume.json). Historical variant retirement is tracked separately.
+
+A second rebuild of all 34 articles reproduced the native manifests in a fresh directory with access to the historical packages and caches blocked. See the [independent rebuild receipt](independent.json).

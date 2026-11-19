@@ -60,7 +60,7 @@ def binding_index(volume):
                 source = checked(pdf, record)
                 sources[record['sha256']] = dict(kind='pdf-archive-input', file=project_pin(source))
     derived = {}
-    for name in ('jpeg-plates.json', 'interrupted-images.json'):
+    for name in ('jpeg-plates-v2.json', 'interrupted-images.json'):
         if (history / name).exists():
             derived.update(read(history / name))
     while True:

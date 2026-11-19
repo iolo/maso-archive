@@ -1,0 +1,145 @@
+{
+  "volume": "1984-11",
+  "step": "independent-article-rebuild",
+  "verifier": "tools.pdf_restore.check_migrated_volume",
+  "native_manifest_sha256": "892514104113c8901c160bb12e3a8b920c7c7a09378ac18e0ff3082a6b0d98e0",
+  "articles": [
+    {
+      "toc_entry_id": "maso-1984-11-toc-0001",
+      "checked_native_manifest_sha256": "12cf6ffba0c3874b6d8d038838c8e907b8b465b46b19dc2b7433b393d47007dd"
+    },
+    {
+      "toc_entry_id": "maso-1984-11-toc-0002",
+      "checked_native_manifest_sha256": "c03313f4518ebe4abc06f0d14949b3879aab5943e930c998e183d826c19e187f"
+    },
+    {
+      "toc_entry_id": "maso-1984-11-toc-0004",
+      "checked_native_manifest_sha256": "3e9f6c51bbddbda4e373898cd2b9520baa34c43ff14af080f66b68c74c29c31b"
+    },
+    {
+      "toc_entry_id": "maso-1984-11-toc-0005",
+      "checked_native_manifest_sha256": "ecfa68bc258314125f6ddf2588e804102621a23bafa1e86d91cf86027a36024d"
+    },
+    {
+      "toc_entry_id": "maso-1984-11-toc-0006",
+      "checked_native_manifest_sha256": "99b2491609137eb118e8c26382368976384676dcb2140830fa22928508b57aa1"
+    },
+    {
+      "toc_entry_id": "maso-1984-11-toc-0007",
+      "checked_native_manifest_sha256": "e830ebee78ef7b105be8cfeb23cc9a739f57459c89ed9e08f07e34a7223d075b"
+    },
+    {
+      "toc_entry_id": "maso-1984-11-toc-0008",
+      "checked_native_manifest_sha256": "1172114672a9854cd432c0f16dee21d5312c9dc3d00e5bfd3b1c3cf7e07d5703"
+    },
+    {
+      "toc_entry_id": "maso-1984-11-toc-0009",
+      "checked_native_manifest_sha256": "0df1baaebac1f93593d540fa140698a9f0a2590b9d0168e0bedd9b1bc37459d4"
+    },
+    {
+      "toc_entry_id": "maso-1984-11-toc-0010",
+      "checked_native_manifest_sha256": "a4b807ff1d272c09a65777d65efb3f76b8daee4bae61fb5927f8774755233eb2"
+    },
+    {
+      "toc_entry_id": "maso-1984-11-toc-0011",
+      "checked_native_manifest_sha256": "2d83b0fcd3e58ac73da7b2f590fceb0d135ec89dbd0f083560bfa301e42b0c0d"
+    },
+    {
+      "toc_entry_id": "maso-1984-11-toc-0013",
+      "checked_native_manifest_sha256": "f22d8637b8c1f59d2c8d9df0171e89ec6b440ce9d90362ef72c31f5cb7fea23d"
+    },
+    {
+      "toc_entry_id": "maso-1984-11-toc-0014",
+      "checked_native_manifest_sha256": "49aff4d6943085b6a87904cdb24b32d7c76cbadbfe9f796c7c97b6b8648efa7d"
+    },
+    {
+      "toc_entry_id": "maso-1984-11-toc-0015",
+      "checked_native_manifest_sha256": "50aed3374cadb836304f5bd0b2c4e6a63f4177965ee84578d2c1b61bf275b119"
+    },
+    {
+      "toc_entry_id": "maso-1984-11-toc-0016",
+      "checked_native_manifest_sha256": "a9717837890d28f58297af3fdfa02fd5c7e7d1d1eb65da2d7ebef885412fe47f"
+    },
+    {
+      "toc_entry_id": "maso-1984-11-toc-0018",
+      "checked_native_manifest_sha256": "2a0e5d7221bc78fa6e548c6e81cb355203296072d0a636ef99b42d38214de6a4"
+    },
+    {
+      "toc_entry_id": "maso-1984-11-toc-0019",
+      "checked_native_manifest_sha256": "7f69aab0b5304e24970a75949eae9c87b374b5cb0a9fe5e82aaaeb4c2b540c0b"
+    },
+    {
+      "toc_entry_id": "maso-1984-11-toc-0020",
+      "checked_native_manifest_sha256": "f221053c06d47d03794cdb98f6db8ec399f59075efc14be2ab94cf67c9c2c56a"
+    },
+    {
+      "toc_entry_id": "maso-1984-11-toc-0021",
+      "checked_native_manifest_sha256": "3dd77740545af838f67be6beb29b36a6ce045d6042c15efeccbf1c4df06f4476"
+    },
+    {
+      "toc_entry_id": "maso-1984-11-toc-0022",
+      "checked_native_manifest_sha256": "607d3a8fc22d6396e8369fa98bd3365942b8fc63cc2c28c4ab35f76054313b0b"
+    },
+    {
+      "toc_entry_id": "maso-1984-11-toc-0023",
+      "checked_native_manifest_sha256": "270483da0d3396d37e2f47da4dbe4732da01b97c5791c903444deea2633372a3"
+    },
+    {
+      "toc_entry_id": "maso-1984-11-toc-0024",
+      "checked_native_manifest_sha256": "0ad0db7cc9e9297a66f7fca1445b528993989e918d00d52fc3f3d7fff9cec72f"
+    },
+    {
+      "toc_entry_id": "maso-1984-11-toc-0026",
+      "checked_native_manifest_sha256": "09dacf4c32a4f319dc14bb6f019b77c6cc64691ce280f2245a26238c9801b8e5"
+    },
+    {
+      "toc_entry_id": "maso-1984-11-toc-0027",
+      "checked_native_manifest_sha256": "4aa857cdb168d99f001da711578e98cb08e66a15704043a05778d4ccac79a2b8"
+    },
+    {
+      "toc_entry_id": "maso-1984-11-toc-0029",
+      "checked_native_manifest_sha256": "5fab0ba5dd8f3541568582b2e90b30cf06aff9b3402e8d6feb72e9329c346d6b"
+    },
+    {
+      "toc_entry_id": "maso-1984-11-toc-0030",
+      "checked_native_manifest_sha256": "15af84e31282608532442a9f11e0caefda331ea56033c0f980ac2fd4f60c403a"
+    },
+    {
+      "toc_entry_id": "maso-1984-11-toc-0031",
+      "checked_native_manifest_sha256": "76b24f3f8bbe81c02e20aa02edfdf08f13810e7e09765fcd82b63a058086ce88"
+    },
+    {
+      "toc_entry_id": "maso-1984-11-toc-0032",
+      "checked_native_manifest_sha256": "e31978306f183f408f2affd33872634120968bc43c53c1cab4f0eef654850a8f"
+    },
+    {
+      "toc_entry_id": "maso-1984-11-toc-0034",
+      "checked_native_manifest_sha256": "08e4a299e36c9e15386d372872d58fe50747709f33f0d0557ece9c8cec6cb942"
+    },
+    {
+      "toc_entry_id": "maso-1984-11-toc-0035",
+      "checked_native_manifest_sha256": "8fe3f16a7819aa0f9d9ac617043882af14b0740ab3493f266ed473788c454121"
+    },
+    {
+      "toc_entry_id": "maso-1984-11-toc-0036",
+      "checked_native_manifest_sha256": "dd0f9589b3a499c5b4ef1b319d0564755d766f086ce0cc6f9fb8945fbd685d94"
+    },
+    {
+      "toc_entry_id": "maso-1984-11-toc-0037",
+      "checked_native_manifest_sha256": "1c4c4783dd31c3211ac2c5a5c741eed282fd1cf56d600c47d0183253ba57b9d7"
+    },
+    {
+      "toc_entry_id": "maso-1984-11-toc-0038",
+      "checked_native_manifest_sha256": "8d1169e26707a3359697f34f73660030835f7d9e47178397abade4b821adbdd0"
+    },
+    {
+      "toc_entry_id": "maso-1984-11-toc-0039",
+      "checked_native_manifest_sha256": "b6719f36ebd2aed08a7363e33146501f222aced57a1b4a0e3c41ed0e06c9481f"
+    },
+    {
+      "toc_entry_id": "maso-1984-11-toc-0040",
+      "checked_native_manifest_sha256": "4119e5414d2929c47442ed8102fb39f6d13e0d76c57af88962a8672d050a8e9b"
+    }
+  ],
+  "result": "All article manifests reproduced from compact inputs and canonical pages, with historical packages, donor storage, other work outputs and reader data inaccessible to article rebuilds."
+}

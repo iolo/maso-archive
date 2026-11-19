@@ -1,0 +1,161 @@
+{
+  "volume": "1984-03",
+  "step": "independent-article-rebuild",
+  "verifier": "tools.pdf_restore.check_migrated_volume",
+  "native_manifest_sha256": "1bb1e68b86b93bcc39283abfd769ec2718534e0962a15e85d5bfa13caf692188",
+  "articles": [
+    {
+      "toc_entry_id": "maso-1984-03-toc-0001",
+      "checked_native_manifest_sha256": "c63586e547521959e14417a9e5a53a32f5e5462e99ee29bcf849db90a8c48eb0"
+    },
+    {
+      "toc_entry_id": "maso-1984-03-toc-0003",
+      "checked_native_manifest_sha256": "693398a9d13a41536367fe4ca5dd55204a1d173728cbc67eec4c48c26216e3d3"
+    },
+    {
+      "toc_entry_id": "maso-1984-03-toc-0004",
+      "checked_native_manifest_sha256": "6428cdb5059ccf66a529cc9c10d0a8b23cd1d9378bd6b7704a21dd0b2a56f18f"
+    },
+    {
+      "toc_entry_id": "maso-1984-03-toc-0005",
+      "checked_native_manifest_sha256": "457a8f4b6546714c24bc57771c1be2c3d79bb4358a68675498d472aca44de004"
+    },
+    {
+      "toc_entry_id": "maso-1984-03-toc-0006",
+      "checked_native_manifest_sha256": "814c9d9dad8c9ac7102f2feca0925dfd4d100f5ccdf96c78c0997f8372b8cab3"
+    },
+    {
+      "toc_entry_id": "maso-1984-03-toc-0007",
+      "checked_native_manifest_sha256": "bb669a9f71dca4f6d8b32a9b3ea1fa81871354f090710803a1113479a329e157"
+    },
+    {
+      "toc_entry_id": "maso-1984-03-toc-0008",
+      "checked_native_manifest_sha256": "1990f12ebaf8b29742bead8f65f4bc5c54eaa7cde74ad92ab6cac5b4ad67e66a"
+    },
+    {
+      "toc_entry_id": "maso-1984-03-toc-0009",
+      "checked_native_manifest_sha256": "319d5fe6c955500644cf25e8f1fd20b013c5042796db28af292f9e287df76edf"
+    },
+    {
+      "toc_entry_id": "maso-1984-03-toc-0010",
+      "checked_native_manifest_sha256": "78a3194db4b877144fe77b8719dc5c1a348834e90f66f535f38c96c28b2d4676"
+    },
+    {
+      "toc_entry_id": "maso-1984-03-toc-0011",
+      "checked_native_manifest_sha256": "64cdf1ca1ecd13d68d7f6ff16d04b052b6681a46f5d872426f9b939ffb7c4cf2"
+    },
+    {
+      "toc_entry_id": "maso-1984-03-toc-0012",
+      "checked_native_manifest_sha256": "1d251df7b330f57fafe97612295c69659fce6130c7aa7aeb7c898f3b2cd444f6"
+    },
+    {
+      "toc_entry_id": "maso-1984-03-toc-0013",
+      "checked_native_manifest_sha256": "1b47a5d334974d6fb3e8f27f60f2bf3787531b82d6f19d7d634323bef36ea98c"
+    },
+    {
+      "toc_entry_id": "maso-1984-03-toc-0015",
+      "checked_native_manifest_sha256": "672024944901b5894f25ef80587f30baebf62085404127eb843b7fd99cc3f791"
+    },
+    {
+      "toc_entry_id": "maso-1984-03-toc-0016",
+      "checked_native_manifest_sha256": "d31f95f9fbb3dc739a1530648c44bf45a9cdd87ee714139d2f4126d5a19c3f0e"
+    },
+    {
+      "toc_entry_id": "maso-1984-03-toc-0017",
+      "checked_native_manifest_sha256": "bd3e85013edc27239f1e731ff93a2214e64fe7e2827404e6916c4d70646ad0b5"
+    },
+    {
+      "toc_entry_id": "maso-1984-03-toc-0018",
+      "checked_native_manifest_sha256": "b4a2fc92a8e547a217aa9f02451a30a4e289bc7a8543a45ae344e1283c54ff3e"
+    },
+    {
+      "toc_entry_id": "maso-1984-03-toc-0019",
+      "checked_native_manifest_sha256": "41ab22b314564db688942c4c52c5a9dcd96babe2879a0920d1802ffb037e46ac"
+    },
+    {
+      "toc_entry_id": "maso-1984-03-toc-0020",
+      "checked_native_manifest_sha256": "c1b9676a5b34a1df3e8081294cc7f837c49243bbee11c0c8ee6534ba59e9123e"
+    },
+    {
+      "toc_entry_id": "maso-1984-03-toc-0021",
+      "checked_native_manifest_sha256": "2adf8a8c93988fab28d0eb6783f9c1c165e032486abe916ce7d2d9e1f8b80014"
+    },
+    {
+      "toc_entry_id": "maso-1984-03-toc-0023",
+      "checked_native_manifest_sha256": "ed20a287dee9686a56292e4c177b501c3f8bb678574ede699c9aa0471b7719c6"
+    },
+    {
+      "toc_entry_id": "maso-1984-03-toc-0024",
+      "checked_native_manifest_sha256": "8485ee2b011ec3ed33bbbb67a587f9cce037ba05b177835184fa74b6f013207a"
+    },
+    {
+      "toc_entry_id": "maso-1984-03-toc-0025",
+      "checked_native_manifest_sha256": "fddb5180325c39544218f238f3a70dc54aeb27676de93c79cb74713313d15e2a"
+    },
+    {
+      "toc_entry_id": "maso-1984-03-toc-0026",
+      "checked_native_manifest_sha256": "eedf52fc8225a08ebf7d7d3a59102f688074edb975a35e85f12820f2ddf0e244"
+    },
+    {
+      "toc_entry_id": "maso-1984-03-toc-0027",
+      "checked_native_manifest_sha256": "f5b9c7203797e7d82d86b50172bc90674085e4ba1998eb429d334e1d398189ec"
+    },
+    {
+      "toc_entry_id": "maso-1984-03-toc-0028",
+      "checked_native_manifest_sha256": "76d7c1647f1f2657a370370364637c5693447a5cdab7557db7c81a14e0f1c7dd"
+    },
+    {
+      "toc_entry_id": "maso-1984-03-toc-0030",
+      "checked_native_manifest_sha256": "80daa1415429e8afb4342e11fc78985bc1e3f36593ddbabfafc8102ca0c66585"
+    },
+    {
+      "toc_entry_id": "maso-1984-03-toc-0031",
+      "checked_native_manifest_sha256": "c66a68315a16a772045d6f15f636890aa0f9cc54853aec07694b8a3a74b22be9"
+    },
+    {
+      "toc_entry_id": "maso-1984-03-toc-0032",
+      "checked_native_manifest_sha256": "461e56c73e026dca87f2566a773a8635ad8977b8ffdc88af77a7fd40d7cf26ba"
+    },
+    {
+      "toc_entry_id": "maso-1984-03-toc-0033",
+      "checked_native_manifest_sha256": "5f96232f735a2d0080c2811fb33b9ed3f24c814783f60f7902a9a5b42685d972"
+    },
+    {
+      "toc_entry_id": "maso-1984-03-toc-0035",
+      "checked_native_manifest_sha256": "35deb895095eb030a8b8363d34ccb55a4f765db7f455b6aff8fbf2937d466c14"
+    },
+    {
+      "toc_entry_id": "maso-1984-03-toc-0036",
+      "checked_native_manifest_sha256": "bd9a4636adb5046059d96221ad09a3f539430da9f0aa8f6f36c7a04c48d64ae4"
+    },
+    {
+      "toc_entry_id": "maso-1984-03-toc-0037",
+      "checked_native_manifest_sha256": "1aeb259a3f8e940ed49ac1c27f997b7d598247c39eb1182544ad376edeb276c5"
+    },
+    {
+      "toc_entry_id": "maso-1984-03-toc-0039",
+      "checked_native_manifest_sha256": "00a706b4c868f7a009dc9c1a742232a3130ce5be5331c420fa3b8f818d7ef365"
+    },
+    {
+      "toc_entry_id": "maso-1984-03-toc-0040",
+      "checked_native_manifest_sha256": "d61dfcbebb92cc9a9a977f2b8bdf87f88acd086a1c92f96c7da772e51ae4302d"
+    },
+    {
+      "toc_entry_id": "maso-1984-03-toc-0041",
+      "checked_native_manifest_sha256": "981ce5b429fd3b2b733dbeea5790362656803e14fc42b364c937544bd75a7035"
+    },
+    {
+      "toc_entry_id": "maso-1984-03-toc-0042",
+      "checked_native_manifest_sha256": "fdd758d6d00daf3b542ae970a4c860bdd4e8d6676856203dec14bb7a74bbc4e4"
+    },
+    {
+      "toc_entry_id": "maso-1984-03-toc-0043",
+      "checked_native_manifest_sha256": "2a918108f31ff2e60b412f3f2d1b1cdf7109d0a633b0fa2dca94204699b99bf0"
+    },
+    {
+      "toc_entry_id": "maso-1984-03-toc-0044",
+      "checked_native_manifest_sha256": "b58511a9aa72f68cc6164db9e9ab9b496a0405a59a47f9d603b4ba2be9b7e0ae"
+    }
+  ],
+  "result": "All article manifests reproduced from compact inputs and canonical pages, with historical packages, donor storage, other work outputs and reader data inaccessible to article rebuilds."
+}

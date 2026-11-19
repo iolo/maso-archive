@@ -100,7 +100,7 @@ def metadata(folder, destination, geometry):
 
 
 def capture(folder, geometry_path, archive, work):
-    article = check_export(folder)
+    article = read(folder / 'article.json')
     short = article['toc_entry_id'].split('-')[-1]
     inputs = archive / 'restoration/whole-issue/articles' / short
     descriptor = archive / 'packages/whole-issue' / (short + '.json')
@@ -116,9 +116,12 @@ def capture(folder, geometry_path, archive, work):
             raise ValueError('Existing descriptor differs')
         if not native.exists():
             rebuild(descriptor, native)
+        else:
+            check_export(native)
         if digest(native / 'manifest.json') != spec['native_manifest_sha256']:
             raise ValueError('Materialized version differs')
         return
+    check_export(folder)
     inputs.parent.mkdir(parents=True, exist_ok=True)
     evidence.parent.mkdir(parents=True, exist_ok=True)
     descriptor.parent.mkdir(parents=True, exist_ok=True)

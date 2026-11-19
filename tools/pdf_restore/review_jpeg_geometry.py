@@ -17,8 +17,9 @@ def jpeg_bytes(image, recipe):
     with image.crop(recipe['box']) as view:
         view.thumbnail(recipe['bounds'], Image.Resampling[recipe['filter']])
         out = BytesIO()
+        comment = bytes.fromhex(recipe.get('comment_hex', ''))
         view.save(out, format='JPEG', qtables=recipe['qtables'], subsampling=recipe['subsampling'],
-                  comment=bytes.fromhex(recipe.get('comment_hex', '')))
+                  comment=comment)
     return out.getvalue()
 
 
@@ -58,8 +59,7 @@ def derive(parent, path, sha, index, steps):
     with Image.open(path) as original:
         size = original.size
         opts = dict(qtables=list(original.quantization.values()), subsampling=JpegImagePlugin.get_sampling(original))
-        if original.info.get('comment'):
-            opts['comment_hex'] = original.info['comment'].hex()
+        opts['comment_hex'] = original.info.get('comment', b'').hex()
     for box in dict.fromkeys(strips(parent.size, size, index, steps)):
         w,h = box[2]-box[0],box[3]-box[1]
         if w < size[0] or h < size[1] or abs(w * size[1] - h * size[0]) > max(w,h):
@@ -113,7 +113,7 @@ def qualify(volume):
                         found[sha] = dict(kind='jpeg-plate', parent_sha256=files[source], recipe=recipe)
         write_json(part, found)
         result.update(found)
-    write_json(history / 'jpeg-plates.json', result)
+    write_json(history / 'jpeg-plates-v2.json', result)
     print(volume.name,len(result),'exact JPEG plate recipes',flush=True)
 
 
