@@ -65,7 +65,7 @@ def qualify(volume):
                 filename = (ROOT / target['path']).relative_to(volume).as_posix()
                 if lookup.get(filename, {}).get('sha256') != target['sha256']:
                     continue
-                size, opts = output_settings(historical_path(volume, filename))
+                _, opts = output_settings(historical_path(volume, filename))
                 for style in ('standard', 'literal'):
                     recipe = dict(geometry=project_pin(path), style=style, **opts)
                     if label == 'review_view':

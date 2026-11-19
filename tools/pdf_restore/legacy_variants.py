@@ -64,7 +64,7 @@ def binding_index(volume):
     if historical_frames.exists():
         for sha, frame in read(historical_frames).items():
             sources.setdefault(sha, frame)
-    for name in ('region-overviews.json', 'page-thumbnails.json'):
+    for name in ('region-overviews.json', 'plain-overviews.json', 'page-thumbnails.json', 'extra-thumbnails.json', 'unmapped-details.json', 'repair-masks.json'):
         path = history / name
         if path.exists():
             for sha, binding in read(path).items():
@@ -80,16 +80,25 @@ def binding_index(volume):
     incident = history / 'incident-sources.json'
     if incident.exists():
         sources.update(read(incident))
-    derived = {}
-    for name in ('jpeg-plates-v2.json', 'png-details.json', 'detail-strips.json', 'row-boards.json', 'native-overlays.json', 'interrupted-images.json'):
+    derived = []
+    for name in ('jpeg-plates-v2.json', 'png-details.json', 'detail-strips.json',
+                 'recorded-details.json', 'field-plates.json', 'grid-canvases.json', 'map-atlases.json', 'row-boards.json', 'native-overlays.json', 'interrupted-images.json'):
         if (history / name).exists():
-            derived.update(read(history / name))
+            derived.extend(read(history / name).items())
+    # Several historical revisions may retain valid recipes for the same image.
+    # Resolve from a preserved source, leaving cycles without a source unresolved.
     while True:
-        resolved = {sha: dict(**row, parent=sources[row['parent_sha256']])
-                    for sha, row in derived.items() if sha not in sources and row['parent_sha256'] in sources}
-        if not resolved:
+        previous = len(sources)
+        for sha, row in derived:
+            if sha in sources:
+                continue
+            if row['kind'] == 'review-canvas':
+                if all(parent in sources for parent in row['parent_hashes']):
+                    sources[sha] = dict(**row, parents={parent:sources[parent] for parent in row['parent_hashes']})
+            elif row['parent_sha256'] in sources:
+                sources[sha] = dict(**row, parent=sources[row['parent_sha256']])
+        if len(sources) == previous:
             break
-        sources.update(resolved)
     return sources, paths
 
 
@@ -125,7 +134,7 @@ def regenerate(binding, target):
                 if binding.get('strip_metadata'):
                     image.info.clear()
                 image.save(target, format='PNG')
-    elif kind in ('jpeg-plate', 'review-plate', 'native-overlay', 'row-board'):
+    elif kind in ('jpeg-plate', 'review-plate', 'native-overlay', 'row-board', 'field-plate'):
         from PIL import Image
         from .review_jpeg_geometry import jpeg_bytes
         with TemporaryDirectory(dir=target.parent) as temp:
@@ -138,11 +147,25 @@ def regenerate(binding, target):
                     if kind == 'native-overlay':
                         from .native_overlays import render
                         target.write_bytes(render(rgb, binding['recipe']))
+                    elif kind == 'field-plate':
+                        from .field_plates import render
+                        target.write_bytes(render(rgb, binding['recipe']))
                     elif kind == 'row-board':
                         from .row_boards import render
                         target.write_bytes(render(rgb, binding['recipe']))
                     else:
                         target.write_bytes(jpeg_bytes(rgb, binding['recipe']))
+    elif kind == 'review-canvas':
+        from .review_canvas import render
+        with TemporaryDirectory(dir=target.parent) as temp:
+            inputs = {}
+            for sha, parent_binding in binding['parents'].items():
+                parent = Path(temp) / str(len(inputs))
+                regenerate(parent_binding, parent)
+                if digest(parent) != sha:
+                    raise ValueError('Historical review canvas parent differs')
+                inputs[sha] = parent
+            target.write_bytes(render(binding['recipe'], inputs))
     elif kind == 'page-thumbnail':
         from .page_thumbnails import render
         target.write_bytes(render(binding))

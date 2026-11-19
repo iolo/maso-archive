@@ -110,6 +110,7 @@ def audit(destination):
             from tools.pdf_restore.intake_views import materialize
             directory = materialize(root, intake)
             views = {row['path']: directory / row['path'] for row in read(intake)['images']}
+            views['README.md'] = root / 'evidence/storage-migration/historical/intake-README.md'
         for row in manifest['notes'] + manifest['contactSheets']:
             require(digest(views.get(row['path'], root / row['path'])) == row['sha256'], f'Note/preview bytes changed: {issue}')
         require(Counter(p for sheet in manifest['contactSheets'] for p in sheet['images']) == Counter(images.keys()),

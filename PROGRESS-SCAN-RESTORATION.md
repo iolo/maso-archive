@@ -30,6 +30,15 @@ geometry and review labels remain in the archive. A replay from the recorded
 bindings matched samples of the retired PNG frames, annotated views and JPEG
 plates. The image restoration regression suite passed all 87 checks.
 
+The next physical audit found 17,153 March and 11,815 November paths retired.
+At that point the historical directories still held 7,710 March and 1,286
+November unconverted image paths, in addition to November's 19 original
+browser captures. Specific comparisons recovered 218 March panels from pinned
+parent images and crop rectangles, and 217 March field and connector plates
+from native geometry. November comparisons recovered 2,228 detail panels,
+18 grid review views and seven labeled crop atlases. Some views have several
+valid derivations. The retirement count includes each historical path once.
+
 The existing whole-scan exports passed the native volume checker against the
 original closeout manifest for each volume. Regenerating the selected article
 images from the canonical JPEGs reproduced all 2,065 March crops across 38

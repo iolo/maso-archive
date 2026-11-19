@@ -43,7 +43,8 @@ def draw_boxes(frame, recipe):
     for label, bbox in recipe['regions']:
         box = [v * (h if i % 2 else w) for i,v in enumerate(bbox)]
         draw.rectangle(box, outline=recipe['outline'], width=recipe['line_width'])
-        draw.text((box[0],box[1]), label, fill=recipe['text_color'])
+        if recipe.get('text_color'):
+            draw.text((box[0],box[1]), label, fill=recipe['text_color'])
     return overview
 
 
@@ -75,7 +76,7 @@ def fits(original, bounds, target):
     return all(abs(v*factor-t) < 1 for v, t in zip(original, target))
 
 
-def qualify(volume):
+def qualify(volume, outline_only=False):
     hist = volume / 'evidence/storage-migration'
     files = {r['path']:r['sha256'] for r in lines(hist / 'legacy-inventory/files.jsonl')}
     march = volume.name == '1984-03'
@@ -95,16 +96,22 @@ def qualify(volume):
             if march:
                 regions = [(r['id'], r['bbox'], r['kind']) for r in m['regions'] if r['source_index'] == page['source_index']]
             pair = (page,regions)
-            if pair not in maps[scope]:
-                maps[scope].append(pair)
+            keys = [scope]
+            if outline_only and str(page.get('printed_page', '')).isdigit():
+                keys.append((p.parts[1], int(page['printed_page'])))
+            for key in keys:
+                if pair not in maps[key]:
+                    maps[key].append(pair)
+    existing_path = hist / 'region-overviews.json'
+    existing = read(existing_path) if outline_only and existing_path.exists() else {}
     samples = defaultdict(dict)
     for name, sha in files.items():
         p = Path(name)
         match = re.fullmatch(r'(?:mapped|map)-(\d+)(?:-r\d+)?(?:-overlay)?\.(jpg|png)',p.name)
-        if match and name.startswith('restoration/'):
+        if match and sha not in existing and name.startswith('restoration/'):
             samples[p.parts[1],int(match[1])][sha]=name
     result = {}
-    scratch = ROOT / 'work/scan-restoration' / (volume.name+'-migration') / 'review-overlays'
+    scratch = ROOT / 'work/scan-restoration' / (volume.name+'-migration') / ('outline-overlays' if outline_only else 'review-overlays')
     scratch.mkdir(parents=True,exist_ok=True)
     for (batch,number), group in sorted(samples.items()):
         part = scratch / f'{batch}-{number}.json'
@@ -137,7 +144,7 @@ def qualify(volume):
                             continue
                         for bounds in bounds_options:
                             recipe = dict(kind='region-overview',page=page,long_edge=scale,bounds=list(bounds),
-                                          resample='BICUBIC',outline='red',line_width=2,text_color='blue',
+                                          resample='BICUBIC',outline='red',line_width=2,text_color=None if outline_only else 'blue',
                                           regions=regions,**encoding)
                             with draw_boxes(frame,recipe) as overview:
                                 if overview.size==size and hashlib.sha256(encode(overview,recipe)).hexdigest()==sha:
@@ -145,11 +152,13 @@ def qualify(volume):
                                     break
         write_json(part,found)
         result.update(found)
-    write_json(hist/'region-overviews.json',result)
+    write_json(hist / ('plain-overviews.json' if outline_only else 'region-overviews.json'), result)
     print(volume.name,len(result),'verified labeled page overviews')
 
 
 if __name__ == '__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('date',choices=('1984-03','1984-11'))
-    qualify(ROOT/'archive/scans'/parser.parse_args().date)
+    parser.add_argument('--outline-only', action='store_true')
+    args = parser.parse_args()
+    qualify(ROOT/'archive/scans'/args.date, args.outline_only)

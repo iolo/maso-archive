@@ -1,0 +1,44 @@
+"""Replay review sheets made from identified parent images and vector annotations."""
+from hashlib import sha256
+
+from PIL import Image, ImageDraw
+
+from .review_overlays import encode, output_settings
+from .legacy_variants import historical_path
+
+
+def render(recipe, inputs):
+    with Image.new('RGB', recipe['size'], recipe['background']) as canvas:
+        draw = ImageDraw.Draw(canvas)
+        for op in recipe['operations']:
+            kind = op['kind']
+            if kind == 'image':
+                with Image.open(inputs[op['input']]) as image:
+                    view = image.crop(op['crop']) if 'crop' in op else image
+                    try:
+                        if 'bounds' in op:
+                            view.thumbnail(op['bounds'], Image.Resampling[op.get('filter','BICUBIC')])
+                        canvas.paste(view, op['at'])
+                    finally:
+                        if view is not image:
+                            view.close()
+            elif kind == 'rectangle':
+                draw.rectangle(op['box'], outline=op['color'], width=op['width'])
+            elif kind == 'ellipse':
+                draw.ellipse(op['box'], fill=op['color'])
+            elif kind == 'text':
+                draw.text(op['at'], op['text'], fill=op['color'])
+            else:
+                raise ValueError(f'Unknown review canvas operation: {kind}')
+        return encode(canvas,recipe)
+
+
+def capture(volume, files, media, target, operations, background):
+    name = target.relative_to(volume).as_posix()
+    parents = list(dict.fromkeys(op['input'] for op in operations if op['kind'] == 'image'))
+    size, encoding = output_settings(historical_path(volume, name))
+    recipe = dict(size=list(size), background=background, operations=operations, **encoding)
+    inputs = {sha: historical_path(volume, media[sha]) for sha in parents}
+    if sha256(render(recipe, inputs)).hexdigest() != files[name]:
+        return {}
+    return {files[name]: dict(kind='review-canvas', parent_hashes=parents, recipe=recipe)}

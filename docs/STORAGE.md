@@ -138,6 +138,24 @@ member inventories. The per-article receipts link the old manifest to the new
 descriptor and record the source comparisons. The volunteer reader can consume
 the materialized volume through its existing scan-volume exporter.
 
+For a historical image, use the original volume-relative path from the
+review record. The image resolver checks the preserved inputs and writes a
+verified result under `work/`. For example, to reproduce the worksheet used
+to compare November page 184:
+
+```sh
+PYTHONPATH=.:src .venv/bin/python -m tools.pdf_restore.legacy_variants 1984-11 \
+  --restore restoration/batch-40/review/mapped-184.jpg \
+  --output work/scan-restoration/1984-11-migration/review/mapped-184.jpg
+```
+
+During migration, `metadata/catalog/scan-restoration/storage-migration/YYYY-MM/media-cutover.json`
+reports the number of original scan images, retired paths, remaining variants
+and original browser captures. Follow its `remaining_media` pin for individual
+paths. A passing native volume build and a fully migrated historical archive
+are recorded separately. Retired originals remain recoverable in
+`work/scan-restoration/YYYY-MM-migration/legacy-rollback/` during the migration.
+
 ## Session cleanup
 
 After saving the restoration checkpoint and finishing its processing jobs:
