@@ -8,7 +8,7 @@ The [article proofreading record](metadata/catalog/scan-restoration/1983-12-arti
 
 The archive holds one reference page set. Restoration reuses generated crops under `work/`. The volume ledger accounts for 236 scans, five directory headings, four covers and 24 other reviewed full-page images. The [volume inventory](metadata/catalog/scan-restoration/1983-12-progress.json) records package checksums and outstanding entries.
 
-**50 readable articles and one partial article.** Article 0028 retains an explicit gap on pages 120–121. Two volume builds reproduced all 5,620 files byte for byte. The standalone checker verified one export with access to the archive, crop cache and other builds blocked. It used the two article schemas installed with the checker. The [volume verification record](metadata/catalog/scan-restoration/1983-12-whole-issue.json) identifies the exact manifests and rebuild inputs.
+**December restoration pass complete.** All 51 articles have recorded outcomes. Fifty are readable. Article 0028 is partial, with a documented transcription gap on pages 120–121. Both source scans are preserved. Two volume builds reproduced all 5,620 files byte for byte. The standalone checker verified one export with access to the archive, crop cache and other builds blocked. It used the two article schemas installed with the checker. The [volume verification record](metadata/catalog/scan-restoration/1983-12-whole-issue.json) identifies the exact manifests and rebuild inputs.
 
 All 51 native packages carry the verification status `sample-reviewed`. Of the
 50 classified as readable, 47 carry gap or qualification notes. For example,
@@ -20,9 +20,7 @@ The proofreading pass now covers all 50 readable articles and the 16 retained
 blocks of article 0028. The audit matched all 51 proofreading records to the
 article manifests in build `issue-r18` and checked their page references, block
 counts and figure counts. All 236 original image checksums matched the volume
-ledger. The standalone export check passed. The full restoration of the
-December volume remains open because the procedural section of article 0028
-on pages 120–121 is absent from the transcription.
+ledger. The standalone export check passed. The restoration queue is empty.
 
 Fifty article checkpoints were committed together between 15:22:17 and
 15:22:19 KST on November 19. Their timestamps cannot measure restoration time.

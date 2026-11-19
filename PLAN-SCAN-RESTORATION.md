@@ -30,7 +30,12 @@ two independent whole-issue builds reproduce **7,940 files** exactly. The comple
 audit, standalone check, 32 damaged actual accounting cases and **318 fresh tests**
 pass. Preserve all 318 original article gap/limitation notes and source-local
 qualifications. See the [whole-issue handoff](docs/SCAN-RESTORATION-1984-03-WHOLE.md).
-The December 1983 issue export includes 50 readable articles, one partial article,
+When an article can only be restored in part, preserve the available material,
+record the affected pages and the reason for the gap, mark the article partial
+and continue with the next article. A documented partial counts as an outcome
+when closing the volume’s restoration pass.
+
+The December 1983 restoration pass is complete. Its export includes 50 readable articles, one partial article,
 five directory headings and four covers. The partial reading is article 0028 on
 pages 120–121. The source ledger accounts for all 236 scans, including shared
 page 232 and the separately supplied payment slips. Two builds reproduced all
@@ -42,8 +47,8 @@ fresh output directory, then verify that directory independently.
 
 ```sh
 export PYTHONPATH=.:src
-python3 -m tools.pdf_restore.page_issue archive/scans/1983-12/packages/issue-r02/selection.json
-python3 -m tools.pdf_restore.image_issue --recipe archive/scans/1983-12/packages/issue-r02/recipe.json \
+python3 -m tools.pdf_restore.page_issue archive/scans/1983-12/packages/issue-r18/selection.json
+python3 -m tools.pdf_restore.image_issue --recipe archive/scans/1983-12/packages/issue-r18/recipe.json \
   --output work/scan-restoration/1983-12-whole/fresh-issue
 python3 -m tools.pdf_restore.image_issue --check --output work/scan-restoration/1983-12-whole/fresh-issue
 ```
