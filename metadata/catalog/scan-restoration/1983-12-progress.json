@@ -92,6 +92,11 @@
       "bytes": 12226
     },
     {
+      "path": "archive/scans/1983-12/packages/whole-issue/0055.json",
+      "sha256": "d47b6f0feea2349691f8c1cfc2645c1def903d883997fab82d033e41fec89bf6",
+      "bytes": 12825
+    },
+    {
       "path": "archive/scans/1983-12/packages/whole-issue/0056.json",
       "sha256": "dd9c8535001d97117e75868a56ab47aa32b6191ae704a357ff68e4c138697920",
       "bytes": 4570
@@ -166,8 +171,7 @@
     "maso-1983-12-toc-0048",
     "maso-1983-12-toc-0049",
     "maso-1983-12-toc-0052",
-    "maso-1983-12-toc-0053",
-    "maso-1983-12-toc-0055"
+    "maso-1983-12-toc-0053"
   ],
   "generated_images_in_new_archive_directories": 0,
   "partial_article_packages": [],
@@ -207,8 +211,7 @@
     "maso-1983-12-toc-0048",
     "maso-1983-12-toc-0049",
     "maso-1983-12-toc-0052",
-    "maso-1983-12-toc-0053",
-    "maso-1983-12-toc-0055"
+    "maso-1983-12-toc-0053"
   ],
   "partial_article_directories": [],
   "issue_export": "pending"
