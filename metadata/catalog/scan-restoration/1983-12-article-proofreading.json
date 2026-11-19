@@ -615,6 +615,26 @@
       "text_blocks": 16,
       "figures": 2,
       "review": "Compared the keyboard instructions, character definitions and illustrated five-column, seven-row exclamation mark on pages 100–101. The listing supplies 31 binary values and 62 character records. The grid agrees with line 1033. Lines 1091–1093 each contain eight zeros. The upper bounds in lines 10, 110 and 1020 and the faint quotation mark in line 1034 remain as documented."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0022",
+      "title": "함수 그래프",
+      "native_manifest_sha256": "a6db19c9d3b353d4c5ae8068894daf4adf7a3191a7fe61abd78c7f239f7f44f5",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-102.jpg",
+          "sha256": "d71de20307f6f44fc85207f6afe9588bde4a294348c72e09ca4427477b96c080",
+          "bytes": 5444550
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-103.jpg",
+          "sha256": "6b78bef841caa7b3907a6ccf969891a7084b463bc92c9eb37da0b6ea6db2f148",
+          "bytes": 6082198
+        }
+      ],
+      "text_blocks": 13,
+      "figures": 1,
+      "review": "Compared page 102 and its two linked flowcharts with the page 103 listing. The fourth menu choice edits line 1800 and resumes at 240. The text gives 105 horizontal and 38 vertical intervals, matching lines 1050 and 1180. The prose cites line 1222, although the plotting routine returns at 1220. The bracket-shaped exponent remains a visual transcription."
     }
   ]
 }

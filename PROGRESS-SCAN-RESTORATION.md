@@ -27,7 +27,7 @@ Fifty article checkpoints were committed together between 15:22:17 and
 | 0003 | CRT 터미널 인터페이스 및 통신제어방식 | 17–19 | 106 files matched in independent builds. Checked the column transitions, four waveforms, six bit rates and four handshaking methods against pages 17–19. |
 | 0004 | 키보드의 동작원리와 인터페이스 | 20–22 | 136 files matched in independent builds. Checked three pages, the switch and rollover headings, seven operating sections and the A–D ghost-key diagram. |
 | 0005 | 디스크 드라이브와 인터페이스 | 23–28 | 161 files matched in independent builds. Checked all six pages and captions, including the page 23–26 sentence join and the clock labels in Figure 6. |
-| 0022 | 함수 그래프 | 102–103 | 34 files matched in independent builds. |
+| 0022 | 함수 그래프 | 102–103 | 34 files matched in independent builds. Checked both flowcharts, the 105 and 38 intervals and the bracket-shaped exponent. The prose cites 1222 and the listing returns at 1220. |
 | 0023 | 주기율표 | 104–105 | 37 files matched in independent builds. |
 | 0024 | 2차 방정식 | 106 | 34 files matched in independent builds. |
 | 0025 | 러브 | 108 | 26 files matched in independent builds. |
