@@ -22,3 +22,4 @@ Each entry records a checked article conversion and native rebuild.
 | 0018 | 마이크로 컴퓨터 시스템 입문 | 100 | 684 | [Article receipt](0018.json) |
 | 0019 | 자동실행 테이프의 전모 | 73 | 272 | [Article receipt](0019.json) |
 | 0020 | 자료 구조 | 43 | 161 | [Article receipt](0020.json) |
+| 0021 | 기계어 강좌 | 43 | 155 | [Article receipt](0021.json) |
