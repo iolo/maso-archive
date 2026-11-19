@@ -1,0 +1,36 @@
+{
+  "volume": "1984-03",
+  "toc_entry_id": "maso-1984-03-toc-0017",
+  "title": "컴퓨터와 수",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-03/packages/issue-whole-r01/articles/maso-1984-03-toc-0017/manifest.json",
+    "sha256": "335436be1ce632a63e26ca8c2b98261795ff511b9eeeca55bebded2475162be6",
+    "bytes": 61639
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-03/packages/whole-issue/0017.json",
+    "sha256": "7b79a472fc6babc82c06ede91d8bcc9d4bdc245f592674624eabe387b1064e02",
+    "bytes": 42677
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "0fe85aa759aa85e044cd82049f925c66b412ba4146d8e58b4b56d499387983c0",
+    "bytes": 39060
+  },
+  "native_manifest_sha256": "bd3e85013edc27239f1e731ff93a2214e64fe7e2827404e6916c4d70646ad0b5",
+  "zip_receipt": {
+    "path": "archive/scans/1984-03/evidence/storage-migration/articles/0017/zip-members.json",
+    "sha256": "5e4c4dba440353e721ab737bb1e6a7b2534e39bfdb5a8c463cfc8763385780d3",
+    "bytes": 120966
+  },
+  "counts": {
+    "pages": 8,
+    "regions": 107,
+    "source_crops": 107,
+    "raw_ocr_records": 71,
+    "historical_containers": 3,
+    "verified_zip_members": 650
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}
