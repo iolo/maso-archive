@@ -99,7 +99,7 @@ def binding_index(volume):
         sources.update(read(incident))
     derived = []
     for name in ('jpeg-plates-v2.json', 'png-details.json', 'detail-strips.json',
-                 'recorded-details.json', 'field-plates.json', 'grid-canvases.json', 'map-atlases.json', 'cover-sheets.json', 'review-canvases.json', 'row-boards.json', 'native-overlays.json', 'interrupted-images.json'):
+                 'recorded-details.json', 'linked-previews.json', 'field-plates.json', 'grid-canvases.json', 'map-atlases.json', 'cover-sheets.json', 'review-canvases.json', 'row-boards.json', 'native-overlays.json', 'interrupted-images.json'):
         if (history / name).exists():
             derived.extend(read(history / name).items())
     # Several historical revisions may retain valid recipes for the same image.

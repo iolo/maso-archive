@@ -28,12 +28,15 @@ def render(recipe, inputs):
                         view = crop_sources[key].crop(op['crop'])
                 else:
                     view = Image.open(inputs[op['input']])
+                if 'quarter_turn' in op:
+                    with view:
+                        view = view.transpose(Image.Transpose[op['quarter_turn']])
                 with view:
                     if 'bounds' in op:
                         view.thumbnail(op['bounds'], Image.Resampling[op.get('filter','BICUBIC')])
                     canvas.paste(view, tuple(op['at']))
             elif kind == 'rectangle':
-                draw.rectangle(op['box'], outline=op['color'], width=op['width'])
+                draw.rectangle(op['box'], outline=op['color'], width=op['width'], fill=op.get('fill'))
             elif kind == 'line':
                 draw.line([tuple(point) for point in op['points']], fill=op['color'], width=op['width'])
             elif kind == 'ellipse':

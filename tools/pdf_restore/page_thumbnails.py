@@ -22,6 +22,9 @@ def render(recipe):
                 view.close()
             view = rotated
         try:
+            if 'output_pixels' in recipe:
+                with view.resize(recipe['output_pixels'], Image.Resampling[recipe['filter']]) as resized:
+                    return encode(resized, recipe)
             view.thumbnail(recipe['bounds'], Image.Resampling[recipe['filter']])
             return encode(view, recipe)
         finally:

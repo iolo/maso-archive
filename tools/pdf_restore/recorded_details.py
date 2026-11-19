@@ -2,6 +2,7 @@
 from collections import defaultdict
 from hashlib import sha256
 import json
+from pathlib import Path
 import re
 
 from PIL import Image
@@ -50,6 +51,66 @@ def inspection_rotation(volume, doc, media):
             if sha256(jpeg_bytes(image,recipe)).hexdigest() == target:
                 return {target:dict(kind='review-plate',parent_sha256=source,recipe=recipe)}
     return {}
+
+
+def linked_previews(doc, pending):
+    """Find parent and child images pinned in the same review record."""
+    if isinstance(doc, list):
+        for item in doc:
+            yield from linked_previews(item, pending)
+    elif isinstance(doc, dict):
+        images = {key: pin['sha256'] for key, pin in doc.items() if isinstance(pin, dict)
+                  and pin.get('sha256') and str(pin.get('path', '')).endswith(('.png', '.jpg'))}
+        parents = {'source', 'source_crop', 'original_crop', 'original_image', 'source_image',
+                   'image', 'master', 'input', 'original', 'scan', 'asset', 'full_overlay'}
+        for digest in images.values():
+            if digest in pending:
+                for name in parents & images.keys():
+                    if images[name] != digest:
+                        yield images[name], digest
+        for item in doc.values():
+            if isinstance(item, (list, dict)):
+                yield from linked_previews(item, pending)
+
+
+def qualify_previews(volume):
+    history = volume / 'evidence/storage-migration'
+    records = list(lines(history / 'legacy-inventory/files.jsonl'))
+    media = {r['sha256']: r['path'] for r in records if r['path'].endswith(('.jpg', '.png'))}
+    pending = {r['sha256'] for r in json.loads((history / 'remaining-media.json').read_bytes())['unconverted']}
+    destination = history / 'linked-previews.json'
+    result = json.loads(destination.read_bytes()) if destination.exists() else {}
+    pending.difference_update(result)
+    groups = defaultdict(set)
+    seen = set()
+    for row in records:
+        name = row['path']
+        if (not name.startswith('restoration/') or not name.endswith('.json') or
+                'manifest' in Path(name).name or row['sha256'] in seen):
+            continue
+        seen.add(row['sha256'])
+        raw = (volume / name).read_bytes()
+        if b'.jpg' in raw or b'.png' in raw:
+            for parent, target in linked_previews(json.loads(raw), pending):
+                if parent in media:
+                    groups[parent].add(target)
+    for parent, targets in groups.items():
+        with Image.open(historical_path(volume, media[parent])) as source:
+            for target in sorted(targets - result.keys()):
+                size, options = output_settings(historical_path(volume, media[target]))
+                bounds_options = (size, (size[0], source.height), (source.width, size[1]))
+                for bounds in dict.fromkeys(bounds_options):
+                    if not fits(source.size, bounds, size):
+                        continue
+                    for method in ('LANCZOS', 'BICUBIC'):
+                        recipe = dict(box=[0, 0, *source.size], bounds=list(bounds), filter=method, **options)
+                        if sha256(jpeg_bytes(source, recipe)).hexdigest() == target:
+                            result[target] = dict(kind='review-plate', parent_sha256=parent, recipe=recipe)
+                            break
+                    if target in result:
+                        break
+    write_json(destination, result)
+    print(volume.name, len(result), 'source-linked review previews reproduced')
 
 
 def qualify(volume):
@@ -106,4 +167,6 @@ if __name__ == '__main__':
     import argparse
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('volume',choices=('1984-03','1984-11'))
-    qualify(ROOT/'archive/scans'/parser.parse_args().volume)
+    parser.add_argument('--linked-previews', action='store_true')
+    args = parser.parse_args()
+    (qualify_previews if args.linked_previews else qualify)(ROOT / 'archive/scans' / args.volume)

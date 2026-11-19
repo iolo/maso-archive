@@ -42,6 +42,13 @@ identifies archived files or verified image recipes for all 13,308 distinct
 members. The [November OCR audit](metadata/catalog/scan-restoration/storage-migration/1984-11/ocr-continuity.json)
 does the same for all 5,657. Both audits ran without consulting the local rollback.
 
+November review replay now reproduces the four cover-label sheets, including
+the rotated spine and the front anniversary label as first reviewed. Seven
+enlarged glyph or spreadsheet-cell details, twelve overlapping reading strips,
+and four directly resized source-page previews matched the historical files.
+March verification also recovered 52 word-processing review overlays and 84
+previews whose review records cite the parent image.
+
 Both native volume exports were rebuilt after the old package trees were moved
 out of the archive. Each reproduced the manifest from its pre-cutover shared-page
 build. The 38 March and 34 November article checkpoints are linked below.
