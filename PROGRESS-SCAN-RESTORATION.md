@@ -10,7 +10,7 @@ selected article, heading, cover and source disposition.
 
 | Volume | Articles independently rebuilt | Original scans verified | Historical image and ZIP paths retired | Historical image paths still awaiting conversion |
 | --- | ---: | ---: | ---: | ---: |
-| March 1984 | 38 | 273 | 24,729 | 134 |
+| March 1984 | 38 | 273 | 24,767 | 96 |
 | November 1984 | 34 | 246 | 13,101 | 0 |
 
 November’s final 21 review views reproduced byte for byte from the archived scans
@@ -28,6 +28,7 @@ review. See the [March replay receipt](metadata/catalog/scan-restoration/storage
 The next 152 March paths included comparison boards, section headings, diagram arrows and narrative joins. A retired assembler diagram replayed with its annotated arrowheads.
 Another 73 March views reproduced from the archived pages and geometry. These include the trial Radar pages with their original scale error, numbered scatter-plot marks, keyboard-table cells and folded program listings.
 The next pass retired 36 more March paths, including all three masked OCR page views, their original region placement, and the number-system and microcomputer comparison sheets.
+The next 38 March paths included the four original cover previews, five enlarged listing rows, numbered circuit panels and the rotated inscription view. An [isolated replay](metadata/catalog/scan-restoration/storage-migration/1984-03/mask-and-detail-replay.json) regenerated seven historical outputs, including all three OCR masks.
 A retry test recovered a half-finished move without accepting an incorrect
 source file. A later retirement succeeded with the previously audited rollback
 directory absent.

@@ -8,22 +8,22 @@
   },
   "retirement": {
     "path": "archive/scans/1984-03/evidence/storage-migration/retirement.json",
-    "sha256": "2ba9b32b21dacdaed70db64637467c40d10e4c1edeb85df18bedd8713ef4de1f",
-    "bytes": 5276247
+    "sha256": "47b877d79d627356f92bb0ead79eb7a0ef2152a03231f1c19113d386a5da4c56",
+    "bytes": 5283878
   },
   "remaining_media": {
     "path": "archive/scans/1984-03/evidence/storage-migration/remaining-media.json",
-    "sha256": "929c3173167e8092b0c798e2c28524fd223cc82dc9084c6eae7c6798f28bf50c",
-    "bytes": 27541
+    "sha256": "255a21f214fe1c9365649b3d11e4266f415d46913522cbbfb760d647037cbd4d",
+    "bytes": 19910
   },
   "canonical_source_images": 273,
-  "retired_paths": 24729,
+  "retired_paths": 24767,
   "historical_containers_remaining": 0,
   "original_browser_captures": 0,
-  "unconverted_paths": 134,
+  "unconverted_paths": 96,
   "remaining_media_integrity": "all live original media checked against the historical SHA-256 values",
-  "unconverted_distinct_images": 134,
+  "unconverted_distinct_images": 96,
   "unconverted_by_directory": {
-    "restoration": 134
+    "restoration": 96
   }
 }

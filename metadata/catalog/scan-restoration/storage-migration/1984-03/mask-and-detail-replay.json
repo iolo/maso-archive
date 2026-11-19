@@ -1,0 +1,34 @@
+{
+  "volume": "1984-03",
+  "verified_from": "canonical archived scans with legacy images, donor files and work cache inaccessible",
+  "files": [
+    {
+      "path": "restoration/whole-issue-35/regression-c/ocr-147/eligible-page.png",
+      "sha256": "7c89a2304ef59f89c2e7101f6de76edef9003cf05fc8257d9b9a6be17bf7357a"
+    },
+    {
+      "path": "restoration/whole-issue-39/visicalc-b/ocr-164-repair-01/eligible-page.png",
+      "sha256": "6ea1df416b6335a946f95cff27dc180c41e5684cc8349924bb39292ce60b1554"
+    },
+    {
+      "path": "restoration/whole-issue-54/shape-a/ocr-219-completion-01/eligible-page.png",
+      "sha256": "e8ebe02a42027ad55d2c2d097c251f2dbe6a091297a4487e76d171828216d249"
+    },
+    {
+      "path": "restoration/whole-issue-54/shape-a/review-inscription-01.png",
+      "sha256": "3f515ce87e1b622f674ece24cdae5ef420f7eefd419b2ee617a27641d99240ee"
+    },
+    {
+      "path": "restoration/covers-01/review/front.jpg",
+      "sha256": "4ef6b0746da1772e88e14eb7d8d9faca1517317cb1930d43f6d259237577e044"
+    },
+    {
+      "path": "restoration/whole-issue-16/puzzle/review/row-details/line-1010.png",
+      "sha256": "957d2f274ad0dfe109b0195a592a7689d2372c1ba41e4d589d7be35c2a000d5e"
+    },
+    {
+      "path": "restoration/whole-issue-23/numbers/review/native-geometry-review-r00/board-01.jpg",
+      "sha256": "7f8a6bd49db58331d435024ef6b3a61185f5e65ad199ae2d06effb2b560248eb"
+    }
+  ]
+}
