@@ -33,3 +33,4 @@ Each entry records a checked article conversion and native rebuild.
 | 0031 | 컴퓨터의 마담 뚜 인터페이스 | 71 | 506 | [Article receipt](0031.json) |
 | 0032 | 도형정의표의 정복 | 105 | 718 | [Article receipt](0032.json) |
 | 0033 | A/D, D/A의 이론과 실제 | 165 | 1161 | [Article receipt](0033.json) |
+| 0035 | 한글 워드 프로세서 프로그램 | 43 | 286 | [Article receipt](0035.json) |

@@ -1,0 +1,36 @@
+{
+  "volume": "1984-03",
+  "toc_entry_id": "maso-1984-03-toc-0035",
+  "title": "한글 워드 프로세서 프로그램",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-03/packages/issue-whole-r01/articles/maso-1984-03-toc-0035/manifest.json",
+    "sha256": "7ec49dfdac68eb610edb3f8640543f7be3e3276956d369452a5f97f479ee79e8",
+    "bytes": 31571
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-03/packages/whole-issue/0035.json",
+    "sha256": "d1601c6ee46d31de8938f8f0bbeaed1ad1c164eb82265d357b9d83f2f7f952b1",
+    "bytes": 23523
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "62dab826a4b8c189430f30496d079d2d1bccbd95b6822214a4d3591a1fd581f1",
+    "bytes": 22592
+  },
+  "native_manifest_sha256": "35deb895095eb030a8b8363d34ccb55a4f765db7f455b6aff8fbf2937d466c14",
+  "zip_receipt": {
+    "path": "archive/scans/1984-03/evidence/storage-migration/articles/0035/zip-members.json",
+    "sha256": "fb1ad7da1d983a649915f3d38c6f8df7855e014449625510bdee7f69e8a31191",
+    "bytes": 56518
+  },
+  "counts": {
+    "pages": 8,
+    "regions": 43,
+    "source_crops": 43,
+    "raw_ocr_records": 30,
+    "historical_containers": 3,
+    "verified_zip_members": 286
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}
