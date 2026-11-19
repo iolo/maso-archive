@@ -1195,6 +1195,31 @@
       "text_blocks": 107,
       "figures": 14,
       "review": "Checked the ten sections across pages 165–173, including the paired drive photograph, Winchester drawing, modem caption, five-language sky and compiler diagram. Page 168 prints the example address 478211, Randam Access Memory, and 10/10 in the horoscope cartoon. The miniature C illustration ends at the bottom of the drawn sheet and the first declaration remains qualified. The final paragraph distinguishes software, people and hardware as system resources."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0040",
+      "title": "마이크로 캘크",
+      "native_manifest_sha256": "0dd1076104351bfb841e98c6c68733cd29252f113cc7c2283d7c2cc9243ab2de",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-174.jpg",
+          "sha256": "8f36ef1f2e80be72a9983961198e1b8a09c8f4d4f87c48dc13fb3709fabcbe4b",
+          "bytes": 7768511
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-175.jpg",
+          "sha256": "d5e742492fe75c42d1b86a31c18b68028ed647f87044e1cfcd97789fca37b8c1",
+          "bytes": 7733504
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-176.jpg",
+          "sha256": "c31882fade0407a43a34e94e9622c5c6ac9911a968a6488f7fa47b6ecac064f9",
+          "bytes": 6998968
+        }
+      ],
+      "text_blocks": 34,
+      "figures": 2,
+      "review": "Compared the three pages, the two halves of the opening photograph, the key instructions, the four-line worked example and the two-column program. The example displays 12, then 10 after replacing 5 with 3. It prints C? beside a gloss naming D. Checked the 35 DATA values against the 768–802 range and all 26 A–Z dispatch targets. Three final keyword characters on page 175 are cut off and remain bracketed."
     }
   ]
 }
