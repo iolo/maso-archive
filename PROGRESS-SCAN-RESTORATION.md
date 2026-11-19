@@ -4,14 +4,23 @@ Updated 2026-11-20. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 ## March and November 1984 shared-page migration
 
-**November’s volume storage migration is complete. March’s 38 article packages
-rebuild from shared scans, and its historical image conversion is still in progress.** The native exports include every
+**The storage migrations for the March and November 1984 scan volumes are complete.**
+Both native volume exports passed their standalone checks. They include every
 selected article, heading, cover and source disposition.
 
 | Volume | Articles independently rebuilt | Original scans verified | Historical image and ZIP paths retired | Historical image paths still awaiting conversion |
 | --- | ---: | ---: | ---: | ---: |
-| March 1984 | 38 | 273 | 24,847 | 16 |
+| March 1984 | 38 | 273 | 24,863 | 0 |
 | November 1984 | 34 | 246 | 13,101 | 0 |
+
+The final March pass regenerated the last 16 review images byte for byte from the
+archive, including the numbered command-table rows, the two Golf glyph details,
+the VisiCalc terminal punctuation comparison and the arithmetic operator sheet.
+The independent replay blocked access to donor files, historical rasters and the
+work cache. The OCR audit accounts for all 13,308 distinct historical March ZIP
+members and all 5,657 November members. Both local rollback directories remain
+available under `work/scan-restoration/`.
+See the [final March replay](metadata/catalog/scan-restoration/storage-migration/1984-03/final-review-replay.json).
 
 November’s final 21 review views reproduced byte for byte from the archived scans
 with donor files, legacy rasters and the work cache inaccessible. This included

@@ -1,0 +1,70 @@
+{
+  "volume": "1984-03",
+  "verified_from": "canonical archived scans with legacy images, donor files and work cache inaccessible",
+  "files": [
+    {
+      "path": "restoration/covers-01/review/selected-labels.png",
+      "sha256": "92be5afa1f1e66211fe914d5767c6670510485f1c872d222f5b9980897d16453"
+    },
+    {
+      "path": "restoration/whole-issue-02/feature-a/review/command-pixel-row-audit.jpg",
+      "sha256": "7d15e8dc0b658df162224f3feaae22ce145002fe5a1ff10299e9917ba6a87d33"
+    },
+    {
+      "path": "restoration/whole-issue-03/feature-b/review/equ-tail-inspection.png",
+      "sha256": "b00d5d1cc804c2de8b21c035c7633637df44f433862d23d122338a7c172ab05f"
+    },
+    {
+      "path": "restoration/whole-issue-11/paddles/review/figure-6-vertical-label.png",
+      "sha256": "aec16f0492c8e8b313c359ac9ee2e413dbc85bb65eaeb266d1317d6f7b8fb9be"
+    },
+    {
+      "path": "restoration/whole-issue-13/golf/review/selected-glyph-details.jpg",
+      "sha256": "a059a0d4fb0355ffa9563284301f0057a01591db6e1e05ac6be4dcd6632013aa"
+    },
+    {
+      "path": "restoration/whole-issue-15/hunting/review/flow-final-middle-drop-detail.png",
+      "sha256": "21e6cb9669fa90d59d3d7970c7954d11acb5004bd303bbc3ae2a45f438b7e320"
+    },
+    {
+      "path": "restoration/whole-issue-15/hunting/review/flow-structure-overlay.jpg",
+      "sha256": "005ae6f5ee8d114addd08599414009de05b001454e5d42c61fb047e903bb2049"
+    },
+    {
+      "path": "restoration/whole-issue-15/hunting/review/label-1570-comparison.png",
+      "sha256": "0188784b24edb129c1b1d7d5b1f019adca93b780cfcfb2425be73443c736ce2c"
+    },
+    {
+      "path": "restoration/whole-issue-18/mental/review/targeted-source-details.png",
+      "sha256": "5d9acccadc30c41467f7c64ca27b34b1aa88221810fd3c5b8602243f8950e9ff"
+    },
+    {
+      "path": "restoration/whole-issue-23/numbers/review/native-operator-context-review.jpg",
+      "sha256": "e073be042d2df1430d80f26a14822eb70a5e6aa1ebdc98eefc7c9557aac65864"
+    },
+    {
+      "path": "restoration/whole-issue-23/numbers/review/remaining-context-board-03.jpg",
+      "sha256": "32b9b44006434374f57efccf694d06512e632cc712dd171df3c33bb4dd87537a"
+    },
+    {
+      "path": "restoration/whole-issue-34/regression-b/detail-review/native-axis-labels-r03.jpg",
+      "sha256": "b3167cff9ab7c3a370a10fe10840545f3885dfa99e284965c9a0c2e52d60ebde"
+    },
+    {
+      "path": "restoration/whole-issue-39/visicalc-b/prompt19-terminal-ink-detail.png",
+      "sha256": "2373d55f33ce65704c1d3ca836927ec9bef08fe883d643dab527e13f1de6e5df"
+    },
+    {
+      "path": "restoration/whole-issue-45/medical-a/native-diagram-final-margins-04.jpg",
+      "sha256": "e393889be9ff01c11d31b456586839bce90252f2c06bf5b7c658adfd29e20fed"
+    },
+    {
+      "path": "restoration/whole-issue-48/update/quoted-candidate-contact-01.jpg",
+      "sha256": "6d87bf362f9a976a392ecab413f6ccec44003c52ed22556d6a83d66c777975ec"
+    },
+    {
+      "path": "restoration/whole-issue-66/sewoon-b/native-review-r01/p200-standalone-i-detail.jpg",
+      "sha256": "b373a924affa25457c3f8332d1f96ce26315fed455e3b6f5147db44a3c4af6a8"
+    }
+  ]
+}

@@ -6,7 +6,8 @@ reuses generated crops under `work/`. Two builds reproduced all 5,620 files
 in the issue export from the same verified components. The export accounts for
 every supplied scan and preserves the partial reading in article 0028.
 The March and November 1984 scan volumes now rebuild from shared pages.
-Their [migration log](PROGRESS-SCAN-RESTORATION.md#march-and-november-1984-shared-page-migration) tracks retirement of historical review images separately. See the
+Both storage migrations passed the archive-wide media audit. See the
+[migration log](PROGRESS-SCAN-RESTORATION.md#march-and-november-1984-shared-page-migration). See the
 [December verification record](metadata/catalog/scan-restoration/1983-12-whole-issue.json).
 
 ## Purpose and scope
@@ -85,19 +86,18 @@ packages, donor storage and previously generated components blocked. The native
 volume builds also succeeded after the old package trees were removed. This
 establishes feasibility for rebuilding these two restorations.
 
-November’s archive-wide migration is complete. Its 246 source scans form the
-reference set, and its 19 volunteer-review screenshots preserve the original
-review session. All 13,101 historical image and ZIP paths have been retired.
-March’s older visual review records account for its remaining migration work. A crop
-can reference a single page and rectangle. A comparison board can combine
-several crops, captions and an earlier reviewer's annotations. The migration
-preserves the recorded observations and checks the reconstructed view before
-retiring the archived copy. Original screenshots of a volunteer review session
-document a separate event and remain in the review evidence.
+| Migrated scan volume | Canonical source images, including covers | Historical image and ZIP paths retired | Image paths awaiting conversion |
+| --- | ---: | ---: | ---: |
+| [March 1984](metadata/catalog/scan-restoration/storage-migration/1984-03/media-cutover.json) | 273 | 24,863 | 0 |
+| [November 1984](metadata/catalog/scan-restoration/storage-migration/1984-11/media-cutover.json) | 246 | 13,101 | 0 |
 
+Each volume has one reference set. Article crops, annotated diagrams and
+comparison sheets can be generated under `work/`. The final March replay
+reproduced 16 historical views byte for byte, including the operator comparison
+and the command table's numbered row guides. November retains 19 original
+browser screenshots as evidence of the volunteer review session.
 The [migration log](PROGRESS-SCAN-RESTORATION.md#march-and-november-1984-shared-page-migration)
-records article verification, physical retirement counts and the historical
-images still present in each archive.
+links the article checks, volume builds and historical image replays.
 
 ## Measured problem
 
