@@ -31,3 +31,4 @@ Each entry records a checked article conversion and native rebuild.
 | 0028 | UP DATE 프로그램의 작성 | 38 | 135 | [Article receipt](0028.json) |
 | 0030 | 기계어 테크닉 | 41 | 156 | [Article receipt](0030.json) |
 | 0031 | 컴퓨터의 마담 뚜 인터페이스 | 71 | 506 | [Article receipt](0031.json) |
+| 0032 | 도형정의표의 정복 | 105 | 718 | [Article receipt](0032.json) |

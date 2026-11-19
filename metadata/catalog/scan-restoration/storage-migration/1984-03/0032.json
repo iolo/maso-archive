@@ -1,0 +1,36 @@
+{
+  "volume": "1984-03",
+  "toc_entry_id": "maso-1984-03-toc-0032",
+  "title": "도형정의표의 정복",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-03/packages/issue-whole-r01/articles/maso-1984-03-toc-0032/manifest.json",
+    "sha256": "001c9ae2eb7df3c36c476e5aaf758982b4d5cb7abe462cdb7fad041f1bbb392f",
+    "bytes": 71050
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-03/packages/whole-issue/0032.json",
+    "sha256": "d4779d6d46f9af9f654a1612f0bad899fde137f388b54782c6e35be8abec3459",
+    "bytes": 51865
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "d4dc9fa64628518b7b6bb2169394b12e0c5a5b60a2e364cb40cc6cfb82f31c77",
+    "bytes": 41350
+  },
+  "native_manifest_sha256": "461e56c73e026dca87f2566a773a8635ad8977b8ffdc88af77a7fd40d7cf26ba",
+  "zip_receipt": {
+    "path": "archive/scans/1984-03/evidence/storage-migration/articles/0032/zip-members.json",
+    "sha256": "49dbd2f248ea3ab657ac2108980e17eb648dfe61def2d68d1962cf6faf9bebea",
+    "bytes": 139480
+  },
+  "counts": {
+    "pages": 10,
+    "regions": 105,
+    "source_crops": 105,
+    "raw_ocr_records": 83,
+    "historical_containers": 3,
+    "verified_zip_members": 718
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}
