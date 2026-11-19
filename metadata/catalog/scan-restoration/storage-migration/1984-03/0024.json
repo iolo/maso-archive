@@ -1,0 +1,36 @@
+{
+  "volume": "1984-03",
+  "toc_entry_id": "maso-1984-03-toc-0024",
+  "title": "Visicalc의 활용",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-03/packages/issue-whole-r01/articles/maso-1984-03-toc-0024/manifest.json",
+    "sha256": "3c0b0ac2ce361fc9acba3f8218d11357f1838a6d9e7796b6f18eaf428d08b5b3",
+    "bytes": 102366
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-03/packages/whole-issue/0024.json",
+    "sha256": "9965aeb78cbcd0e8fdaad71339a53165f660f8d64dd6c7229dfdf89cf6c57c7a",
+    "bytes": 74570
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "ce25a4082866d8691517b9cdffc5f192011eca0902c475094ee7d73f9e39564b",
+    "bytes": 56552
+  },
+  "native_manifest_sha256": "8485ee2b011ec3ed33bbbb67a587f9cce037ba05b177835184fa74b6f013207a",
+  "zip_receipt": {
+    "path": "archive/scans/1984-03/evidence/storage-migration/articles/0024/zip-members.json",
+    "sha256": "bf76d463b1d70374315f63b54c27d3b86db3b9879d63381658d954d2fa74fb3b",
+    "bytes": 203515
+  },
+  "counts": {
+    "pages": 10,
+    "regions": 157,
+    "source_crops": 157,
+    "raw_ocr_records": 126,
+    "historical_containers": 3,
+    "verified_zip_members": 1085
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}

@@ -24,3 +24,4 @@ Each entry records a checked article conversion and native rebuild.
 | 0020 | 자료 구조 | 43 | 161 | [Article receipt](0020.json) |
 | 0021 | 기계어 강좌 | 43 | 155 | [Article receipt](0021.json) |
 | 0023 | 심층적 회귀분석 | 166 | 1258 | [Article receipt](0023.json) |
+| 0024 | Visicalc의 활용 | 157 | 1085 | [Article receipt](0024.json) |
