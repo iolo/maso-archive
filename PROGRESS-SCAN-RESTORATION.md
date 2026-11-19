@@ -35,7 +35,7 @@ Fifty article checkpoints were committed together between 15:22:17 and
 | 0032 | 올림차순 배열 | 134 | 38 files matched in independent builds. |
 | 0054 | 신간안내 및 서평 | 228–229 | 54 files matched in independent builds. |
 | 0055 | 편집을 마치고 | 231–232 | 57 files matched in independent builds. |
-| 0006 | 프린터와 인터페이스 | 29–33 | 183 files matched in independent builds. |
+| 0006 | 프린터와 인터페이스 | 29–33 | 183 files matched in independent builds. Compared the five-page text, eight signals, five figure captions and Tables 1–9, including their printed exceptions. |
 | 0007 | 데이터 통신과 인터페이스 | 34–37 | 109 files matched in independent builds. |
 | 0009 | 라이프 게임 | 40–42 | 130 files matched in independent builds. |
 | 0010 | 1분의 세월 | 43–47 | 112 files matched in independent builds. |

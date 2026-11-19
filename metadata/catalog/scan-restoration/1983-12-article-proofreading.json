@@ -150,6 +150,41 @@
       "text_blocks": 36,
       "figures": 9,
       "review": "Compared all body columns, headings and six numbered figure captions across pages 23–28. The sentence ending at the 34-pin connector on page 23 resumes on page 26 after two pages of illustrations. Verified the printed 125～50 capacity range, the 400 ns pulse, the 250-kilobit transfer rate and the track-format discussion. The figures preserve their original wiring and timing, including the 16 MHz oscillator divided to 4 MHz and 1 MHz on page 28. Signal polarities remain graphical."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0006",
+      "title": "프린터와 인터페이스",
+      "native_manifest_sha256": "10d389b7ac9af3a3fc60b8ccb7cd5a85eff10ea6ecb0c5e091b30640ddd53b41",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-029.jpg",
+          "sha256": "7afc261508415a592d711d1b6a7fdc2d5c0d6ec221f7625fceebef88317e1e8b",
+          "bytes": 10952423
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-030.jpg",
+          "sha256": "8b6ca1b71d3ccaec6cea9a7cc1c6a0ea43a489a646d55598e6628f6c68835764",
+          "bytes": 8295391
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-031.jpg",
+          "sha256": "68bf9f7ebfd5ed998c0ffa63b200f2f085e472ec04f405d77646b2a3d7a5c0b6",
+          "bytes": 6630649
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-032.jpg",
+          "sha256": "9df0041c8eb83cc870f31bb6cf16f7356a22b46da86b9816d60c7559001aed08",
+          "bytes": 6299979
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-033.jpg",
+          "sha256": "b5a7486602b116eb574c223e05e16a22d5d8c1925d2cd0445243adb96feae7e0",
+          "bytes": 7090037
+        }
+      ],
+      "text_blocks": 189,
+      "figures": 7,
+      "review": "Compared the five-page reading, eight numbered signals, five figure captions and nine numbered tables. Followed the SPC-1000 paragraph across pages 31–32 and the Spotlight paragraph across pages 32–33. Confirmed the duplicate pin 20 in Table 6(a), the unbarred Epson DATA STROBE label, the isolated HYCOM ground entry beside pin 24, and the difference between the Seiko SI value in the paragraph and Table 8. The graphics example preserves both the printed hex labels and the drawn dots."
     }
   ]
 }
