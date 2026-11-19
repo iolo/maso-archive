@@ -3,10 +3,12 @@
 Created 2026-11-19. Status: **plan and measured baseline; no migration applied**.
 
 Owner decisions: preserve unique **reference page images** and transformation
-recipes; generate crops, thumbnails and other reproducible image variants on
-demand. These variants may live in disposable caches. A few seconds of generation
-time is acceptable. **Derived image variants require no individual hashes.**
-Hashes identify and protect reference page images and other durable objects.
+recipes. Generate restoration variants when needed and reading-room variants
+**at build time**, then deploy the latter as static files. Generated local copies
+and caches are disposable. Generation time is acceptable during processing/builds;
+visitors do not wait for crop/resize operations. **Derived image variants require
+no individual hashes.** Hashes identify and protect reference page images and
+other durable objects.
 
 ## Purpose and scope
 
@@ -38,7 +40,7 @@ separate implementation checkpoints after this plan.
 | --- | --- | --- |
 | Donor originals | Donated image files or PDFs, before restoration processing | Preserve on separate source storage; outside this optimization scope |
 | Reference page images | Full-page raster images at the resolution and processing profile used as the basis for restoration views and recognition inputs | Preserve each unique image once in `archive/`, with integrity hash and source provenance |
-| Image variants | Crops, thumbnails, navigation images, masked views and other images reproducible from reference page images and recorded operations | Generate on demand; cache when useful; disposable, with no individual hashes |
+| Image variants | Crops, thumbnails, navigation images, masked views and other images reproducible from reference page images and recorded operations | Generate when needed for restoration or during the reading-room build; deploy reader variants as static files; local copies/caches are disposable, with no individual hashes |
 
 Use **reference page image** consistently for the preserved raster layer. A
 donated image may be decoded/resized into this layer; a PDF page is rasterized
@@ -67,6 +69,29 @@ Cache presence, cache warming and exact PNG encoding are not preservation
 requirements. No per-variant hash is required at generation or display time.
 This is the target contract; existing frozen files remain unchanged until
 the versioned migration and validation steps below are applied.
+
+### Reading-room build and deployment
+
+```text
+archive/reference page images + transformation recipes + restored content
+    -> reading-room build
+    -> generated crops/thumbnails and downloads in dist/
+    -> deployment of static files
+    -> visitors receive those static files
+```
+
+The build generates every required reader image variant before deployment.
+Visitors do not trigger cropping, resizing or archive access, and no image
+transformation service is required. The deployed site must work with only its
+static deployment files, independently of the local archive and cache.
+
+Restoration tools may generate and cache variants as needed while work is in
+progress. Reading-room builds may reuse such caches, but must also succeed from
+reference page images and recipes with all variant caches empty. After a verified
+deployment, local `work/` and `dist/` outputs may be cleaned without losing the
+archive's ability to rebuild the site. Deployed static variants remain available
+on the hosting service; disposable local output does not mean deleting the live
+site's required assets.
 
 ## Measured problem
 
@@ -222,17 +247,17 @@ Provide two access forms:
 1. **Canonical archive:** manifests plus all referenced objects, suitable for
    long-term validation and backup, without `work/` or `dist/`.
 2. **Materialized export:** a complete directory needed by checkers, readers or
-   exchange. Generate derivative images on demand. Preserve exact durable object
-   bytes; generated images follow their recipe and need not reproduce a historic
-   PNG encoding. A separately named legacy compatibility export may retain the
-   old contract where required. Permanent storage need not hold every expansion
-   simultaneously.
+   exchange. Generate derivative images during export/build. Preserve exact
+   durable object bytes; generated images follow their recipe and need not
+   reproduce a historic PNG encoding. A separately named legacy compatibility
+   export may retain the old contract where required. Permanent storage need
+   not hold every expansion simultaneously.
 
-The reader may request a derived image by its reference page image and recipe.
-Perform crop/resize when requested; a disposable cache is optional. A few seconds
-of latency is accepted, and keeping warm caches or pre-rendering every derivative
-is not an archival requirement. Preserve sufficient reference page image detail
-so on-demand generation does not become an implicit resolution reduction.
+The reading-room build resolves reference page images and recipes into static
+image assets and static download files. The deployed reader references those
+assets directly. Generation costs belong to the build, not visitor requests.
+Preserve sufficient reference page image detail so generation does not become
+an implicit resolution reduction.
 
 An individual thin issue manifest needs its object closure. Exporting or backing
 up one issue must include that closure, including shared schemas/runtime evidence
@@ -300,10 +325,15 @@ No replacement of the live archive until the cutover is concrete and reviewable.
   file-pin schema. Preserve annotations as data and generate annotated views;
   retain unique image evidence until it has an equivalent reproducible record.
 - Preserve OCR text, TSV, settings and reference page image/recipe bindings.
-  Make the future OCR ZIP an on-demand download, generating its member images
-  as needed, rather than an obligatory second archival payload.
+  Make the future OCR ZIP an export/build product, generating its member images
+  as needed, rather than an obligatory second archival payload. Generate reader
+  download ZIPs before deployment and serve them as static files.
 - Adapt the reading-room build to consume the archive or materialized native
-  exports and generate downloads. No reader redesign is part of this plan.
+  exports and generate all required image variants and downloads into `dist/`.
+  Deploy those files statically; do not add runtime image generation or archive
+  access to visitor requests. No reader redesign is part of this plan.
+- Verify a clean reader build with empty variant caches and verify all deployed
+  image/download links against the static build output.
 - Keep comparison receipts permanently; put redundant rebuild expansions in
   `work/`, including those formerly written under archive checkpoint directories.
 
@@ -370,7 +400,10 @@ An optimized archive must pass all of these gates:
   closure, required metadata, schemas, recipes and runtime evidence.
 - Tampered/missing objects and wrong package relationships fail validation;
   interrupted operations resume or roll back without damaging live data.
-- The existing reading-room adapter still consumes validated restored content.
+- The reading-room build consumes validated restored content, reference page
+  images and recipes, and produces all required static images and downloads.
+  It succeeds with empty caches; the deployed site requires no runtime image
+  generation or access to the archive.
 - Space reports distinguish logical size, physical allocation, unique content,
   duplicate representations and actual savings. No savings are double-counted.
 

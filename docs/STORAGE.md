@@ -10,11 +10,14 @@ preservation with fewer physical copies. It is currently a plan and measured
 baseline; existing package contracts and frozen evidence remain unchanged.
 The agreed image model is **donor originals → reference page images → disposable
 image variants**. Preserve each unique reference page image once in `archive/`,
-with source provenance, integrity hash and transformation recipes. Generate crops,
-thumbnails and other reproducible variants on demand; they may live in disposable
-caches and require no individual hashes. A few seconds of generation latency is
-accepted. Keep OCR, corrections, native structures, annotations and review
-decisions as archival data independently of those cached image views.
+with source provenance, integrity hash and transformation recipes. Restoration
+tools may generate variants when needed. The reading-room build generates all
+required crops, thumbnails and downloads into `dist/` before deployment, and
+deploys them as static files. Visitors do not trigger crop/resize operations.
+Local generated copies and caches are disposable and require no individual
+image hashes. Generation time is accepted during processing/builds. Keep OCR,
+corrections, native structures, annotations and review decisions as archival data
+independently of those generated image views.
 
 | Location | Contents | Retention |
 | --- | --- | --- |
