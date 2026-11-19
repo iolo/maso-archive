@@ -33,3 +33,4 @@ Each entry records a checked article conversion and native rebuild.
 | 0030 | SPC-CLOCK | 42 | 160 | [Article receipt](0030.json) |
 | 0031 | 사운드 키보드 | 31 | 116 | [Article receipt](0031.json) |
 | 0035 | 정보 레이다 | 152 | 1176 | [Article receipt](0035.json) |
+| 0036 | 메아리 | 30 | 115 | [Article receipt](0036.json) |
