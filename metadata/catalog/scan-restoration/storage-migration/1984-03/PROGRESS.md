@@ -19,3 +19,4 @@ Each entry records a checked article conversion and native rebuild.
 | 0015 | 베이직 강좌 | 41 | 150 | [Article receipt](0015.json) |
 | 0016 | 소프트웨어 복사 방지 기술 | 42 | 151 | [Article receipt](0016.json) |
 | 0017 | 컴퓨터와 수 | 107 | 650 | [Article receipt](0017.json) |
+| 0018 | 마이크로 컴퓨터 시스템 입문 | 100 | 684 | [Article receipt](0018.json) |
