@@ -1,0 +1,36 @@
+{
+  "volume": "1984-11",
+  "toc_entry_id": "maso-1984-11-toc-0014",
+  "title": "비트 패턴",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-11/packages/issue-r01/articles/maso-1984-11-toc-0014/manifest.json",
+    "sha256": "c67a559486692bb041edb19a2dff7d909756ed0c7121b2f7f9a9fcfc5c520bcc",
+    "bytes": 9914
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-11/packages/whole-issue/0014.json",
+    "sha256": "66093fc6a6f1fd5c3237911b441436b6930ecfb1da89f6d5f2242d83aef9adfb",
+    "bytes": 8176
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "d57bce5e9509d55478024f664e94b0508d500c2b36470b708274035f2fc89cdc",
+    "bytes": 6089
+  },
+  "native_manifest_sha256": "49aff4d6943085b6a87904cdb24b32d7c76cbadbfe9f796c7c97b6b8648efa7d",
+  "zip_receipt": {
+    "path": "archive/scans/1984-11/evidence/storage-migration/articles/0014/zip-members.json",
+    "sha256": "738c262235bd789047e850d820cdaee9613f235af41dd87d75379fe4ab5c8529",
+    "bytes": 9429
+  },
+  "counts": {
+    "pages": 2,
+    "regions": 14,
+    "source_crops": 14,
+    "raw_ocr_records": 13,
+    "historical_containers": 1,
+    "verified_zip_members": 54
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}

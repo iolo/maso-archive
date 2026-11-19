@@ -17,3 +17,4 @@ Each entry records a checked article conversion and native rebuild.
 | 0010 | 로즈런너 | 32 | 242 | [Article receipt](0010.json) |
 | 0011 | 깡통이 통-통-통 | 24 | 64 | [Article receipt](0011.json) |
 | 0013 | 수학을 통한 논리학습 | 52 | 203 | [Article receipt](0013.json) |
+| 0014 | 비트 패턴 | 14 | 54 | [Article receipt](0014.json) |
