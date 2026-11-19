@@ -1,0 +1,36 @@
+{
+  "volume": "1984-11",
+  "toc_entry_id": "maso-1984-11-toc-0038",
+  "title": "복덕방",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-11/packages/issue-r01/articles/maso-1984-11-toc-0038/manifest.json",
+    "sha256": "19c781f9cc88d7b163b6a32d16980d6712f639284d95f5c725e0bfa6bb9f9cb1",
+    "bytes": 10389
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-11/packages/whole-issue/0038.json",
+    "sha256": "0610bd4d31ce73d0505ee3d4cd72cf7715d4204494d39550d873658fa64118f7",
+    "bytes": 8359
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "c8ef224f73c5402b1279e4e9808658f88ac1ced2f1bc5eda183c71cce12ca120",
+    "bytes": 7305
+  },
+  "native_manifest_sha256": "8d1169e26707a3359697f34f73660030835f7d9e47178397abade4b821adbdd0",
+  "zip_receipt": {
+    "path": "archive/scans/1984-11/evidence/storage-migration/articles/0038/zip-members.json",
+    "sha256": "16ba2a268b8834a0dadaa60f2d564cefcb85fd4200fe5c42269f49138ef015f5",
+    "bytes": 10058
+  },
+  "counts": {
+    "pages": 3,
+    "regions": 15,
+    "source_crops": 15,
+    "raw_ocr_records": 13,
+    "historical_containers": 1,
+    "verified_zip_members": 55
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}

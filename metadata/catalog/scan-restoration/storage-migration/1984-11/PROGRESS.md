@@ -35,3 +35,4 @@ Each entry records a checked article conversion and native rebuild.
 | 0035 | 정보 레이다 | 152 | 1176 | [Article receipt](0035.json) |
 | 0036 | 메아리 | 30 | 115 | [Article receipt](0036.json) |
 | 0037 | 디버깅 룸 | 18 | 70 | [Article receipt](0037.json) |
+| 0038 | 복덕방 | 15 | 55 | [Article receipt](0038.json) |
