@@ -13,3 +13,4 @@ Each entry records a checked article conversion and native rebuild.
 | 0008 | 팽이 놀이 | 11 | 42 | [Article receipt](0008.json) |
 | 0009 | 사냥게임 | 45 | 175 | [Article receipt](0009.json) |
 | 0010 | 영어 단어 퍼즐 게임 | 13 | 47 | [Article receipt](0010.json) |
+| 0011 | 매직 스퀘어 | 12 | 46 | [Article receipt](0011.json) |
