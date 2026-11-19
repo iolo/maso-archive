@@ -26,6 +26,22 @@ November page 184 map matched its old hash in that configuration. Two November
 multi-page lookup sheets also reproduced from their canonical scans. The
 storage-layout and reader fixture tests passed all 12 checks.
 
+Independent historical replay sampled each image recipe kind used in the
+retirement journals, with donor storage, old scan rasters and pre-existing work
+caches inaccessible. The [March replay receipt](metadata/catalog/scan-restoration/storage-migration/1984-03/historical-replay.json)
+records 12 kinds and the [November receipt](metadata/catalog/scan-restoration/storage-migration/1984-11/historical-replay.json)
+records ten. Fifteen additional March whole-page views matched projections of
+native field rectangles, and 293 regional field and connector plates now have
+verified reconstruction recipes. The March numbers article also has 29
+reproducible figure review sheets with their lines, labels and crop positions.
+Two single-region OCR masks in each volume reproduced on white canvases.
+
+The archive accounts for every distinct member of the retired OCR ZIPs.
+The [March OCR audit](metadata/catalog/scan-restoration/storage-migration/1984-03/ocr-continuity.json)
+identifies archived files or verified image recipes for all 13,308 distinct
+members. The [November OCR audit](metadata/catalog/scan-restoration/storage-migration/1984-11/ocr-continuity.json)
+does the same for all 5,657. Both audits ran without consulting the local rollback.
+
 Both native volume exports were rebuilt after the old package trees were moved
 out of the archive. Each reproduced the manifest from its pre-cutover shared-page
 build. The 38 March and 34 November article checkpoints are linked below.

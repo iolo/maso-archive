@@ -1,0 +1,21 @@
+{
+  "volume": "1984-03",
+  "containers": {
+    "path": "archive/scans/1984-03/evidence/storage-migration/legacy-inventory/containers.jsonl",
+    "sha256": "ae5df7b28f05ccb607c5a5050028f1a4664c19762e91c4c0cf95da85caeb7f5b",
+    "bytes": 3972452
+  },
+  "bindings": {
+    "path": "archive/scans/1984-03/evidence/storage-migration/image-bindings.json",
+    "sha256": "873d55875de0526f41038af1fe8134ae15b0e83951f75e6776adfe5706803229",
+    "bytes": 23428178
+  },
+  "member_sources": {
+    "path": "archive/scans/1984-03/evidence/storage-migration/ocr-member-sources.json",
+    "sha256": "fea3f0fe3fb9fd5838725c1d4f335216a4cfd8bb34d6bf6c887dbd37d13dae75",
+    "bytes": 2643667
+  },
+  "distinct_members": 13308,
+  "loose_files_rehashed": 9547,
+  "members_with_qualified_image_bindings": 3761
+}

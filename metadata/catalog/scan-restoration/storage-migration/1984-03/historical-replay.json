@@ -1,0 +1,71 @@
+{
+  "volume": "1984-03",
+  "scope": "one retired image per qualified recipe kind",
+  "legacy_inventory": {
+    "path": "archive/scans/1984-03/evidence/storage-migration/legacy-inventory/manifest.json",
+    "sha256": "c5a79817a17f11c5850f4f237310967b322bd8d7932cd79b1a790638e458ed04",
+    "bytes": 255
+  },
+  "samples": [
+    {
+      "kind": "field-plate",
+      "historical_path": "restoration/whole-issue-38/visicalc-a/native-review-02/p158-global-a.jpg",
+      "sha256": "005aa7e3a569cdf7431db5dbb9b26fd3725370686ff3ef9f3fc1af54cbea199b"
+    },
+    {
+      "kind": "historical-frame",
+      "historical_path": "restoration/whole-issue-38/visicalc-a/rule-review-01/p159-screen-10-2-rule-3.png",
+      "sha256": "000ec70ffbfb8966e1d2786f780e2426132d31bb1b9729c2aec8cf45fc36d579"
+    },
+    {
+      "kind": "historical-prefix",
+      "historical_path": "restoration/whole-issue-54/shape-a/ocr-221/p221-create-right.png",
+      "sha256": "a64bbc5dd433e9e877eebe793b01cb1218ea7814847819969e5cb3fdf1b00a1a"
+    },
+    {
+      "kind": "intake-view",
+      "historical_path": "contact-sheets/sheet-03.jpg",
+      "sha256": "07272f08fe03ad4ebe9a503504c568d3bd0af688299e7cc15db91c0f608493ee"
+    },
+    {
+      "kind": "jpeg-plate",
+      "historical_path": "restoration/whole-issue-50/machine/review-r01/p207-entry-right-postcode-plate.jpg",
+      "sha256": "0016e7c85ed604a4dde75cf8403e75fdd2e8d9158c8286feeb72a30e184b5f2a"
+    },
+    {
+      "kind": "native-overlay",
+      "historical_path": "restoration/whole-issue-65/sewoon-a/native-review-r01/native-p195-interface-middle-ending-geometry-01-overlay.jpg",
+      "sha256": "000d3c72c131b1251ce17621d3249337b7bd49dc9d45cad296531dd35d976b88"
+    },
+    {
+      "kind": "pdf-archive-input",
+      "historical_path": "reference/issue-r01/articles/scan-maso-1984-03-toc-0041/ocr-page253/r06.png",
+      "sha256": "00005206368da5297b388b62ca070aea66f3da3dd8cfb06d031827ed86acfa59"
+    },
+    {
+      "kind": "reference",
+      "historical_path": "packages/issue-whole-r01/other-sources/source-248.jpg",
+      "sha256": "030f097c8d7457230660a7c4e0b302d6bda2603f37a8ad37c70a271699977edc"
+    },
+    {
+      "kind": "region",
+      "historical_path": "packages/ad-jpeg-continuation-r01/ocr-r01/p237/p237-per-channel-amplifier-plots-text.png",
+      "sha256": "004012bd685f0ac30acfcc119161aaa83908780dbf0b9c2a41d178189b736c4c"
+    },
+    {
+      "kind": "review-plate",
+      "historical_path": "restoration/whole-issue-36/regression-d/reading-detail-01/11320-second.png",
+      "sha256": "00d09c71900e0a35381e5da16c91c546a8a7ef120dbf42b9ad6d5f51c917c2a2"
+    },
+    {
+      "kind": "row-board",
+      "historical_path": "restoration/whole-issue-17/magic/review/row-review/p076-listing-c-rows-02.jpg",
+      "sha256": "00264f917ac112c203dc058746682bdef67e422513844e078df383ee4a1f2f22"
+    },
+    {
+      "kind": "thumbnail",
+      "historical_path": "restoration/whole-issue-07/review/full-039.jpg",
+      "sha256": "07cd4bdf6f7cab969d42ec52fcf1afb58e9b5fc7b8ce92e47c5b14ab3ead1b3f"
+    }
+  ]
+}

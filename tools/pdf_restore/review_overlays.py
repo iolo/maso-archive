@@ -8,7 +8,7 @@ import re
 
 from PIL import Image, ImageDraw, JpegImagePlugin
 
-from .image_covers import read
+from .image_covers import checked, read
 from .inventory import ROOT, write_json
 from .legacy_variants import historical_path, lines
 from .page_store import render_frame
@@ -27,6 +27,12 @@ def encode(view, recipe):
 
 def draw_boxes(frame, recipe):
     overview = frame.copy()
+    if 'pixel_rectangles' in recipe:
+        draw = ImageDraw.Draw(overview)
+        for box, color in recipe['pixel_rectangles']:
+            draw.rectangle(box, outline=color, width=recipe['line_width'])
+        overview.thumbnail(recipe['bounds'], Image.Resampling[recipe['resample']])
+        return overview
     if recipe.get('annotate_before_resize'):
         draw = ImageDraw.Draw(overview)
         for label, bbox, kind in recipe['regions']:
@@ -161,9 +167,72 @@ def qualify(volume, outline_only=False):
     print(volume.name,len(result),'verified labeled page overviews')
 
 
+def qualify_projected_fields(volume):
+    hist = volume / 'evidence/storage-migration'
+    original = {r['path']:r['sha256'] for r in lines(hist/'legacy-inventory/files.jsonl')}
+    issue = historical_path(volume,'packages/issue-whole-r01/source.json')
+    pages = {r['image']['sha256']:r for r in read(issue)['pages']}
+    found = {}
+    for name in original:
+        location = Path(name)
+        if location.parts[0] != 'restoration' or 'geometry' not in location.name or location.suffix != '.json':
+            continue
+        path = volume / name
+        doc = read(path)
+        if not isinstance(doc,dict) or not isinstance(doc.get('page_overlays'),list):
+            continue
+        positions = volume/'restoration'/location.parts[1]/'selected-review-crops-01.json'
+        if not positions.is_file():
+            continue
+        crops = {r['region_id']:r for r in read(positions)['records'] if 'crop_pixels' in r}
+        for view in doc['page_overlays']:
+            if not isinstance(view,dict) or 'view' not in view or 'actual_folio' not in view:
+                continue
+            target = view['view']
+            if target['sha256'] in found:
+                continue
+            geometries = [read(checked(ROOT,p)) for p in view.get('selected_geometry_files',[])] or [doc]
+            boxes = []
+            page = None
+            for geom in geometries:
+                for field in geom.get('fields',[]):
+                    crop = crops.get(field.get('region_id'))
+                    if not crop or crop.get('actual_folio') != view['actual_folio']:
+                        continue
+                    page = pages[crop['original_image']['sha256']]
+                    x,y,right,bottom = crop['crop_pixels']
+                    w,h = geom.get('source_image_size',[right-x,bottom-y])
+                    a,b,c,d = field['source_bbox_in_region']
+                    color = '#264acc' if field.get('literal') is None else '#008866'
+                    boxes.append(([x+a*w,y+b*h,x+c*w,y+d*h],color))
+            if not boxes:
+                continue
+            relative = (ROOT/target['path']).relative_to(volume).as_posix()
+            size,encoding = output_settings(historical_path(volume,relative))
+            with render_frame(page,6000,[]) as frame:
+                for bounds in ((1800,2800),(2000,3000),size):
+                    if not fits(frame.size,bounds,size):
+                        continue
+                    recipe = dict(kind='region-overview',page=page,long_edge=6000,pixel_rectangles=boxes,
+                                  line_width=3,bounds=list(bounds),resample='LANCZOS',**encoding)
+                    with draw_boxes(frame,recipe) as out:
+                        if hashlib.sha256(encode(out,recipe)).hexdigest() == target['sha256']:
+                            found[target['sha256']] = recipe
+                            break
+    write_json(hist/'page-field-overlays.json',found)
+    print(volume.name,len(found),'full-page native field overviews recovered')
+
+
 if __name__ == '__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('date',choices=('1984-03','1984-11'))
     parser.add_argument('--outline-only', action='store_true')
+    parser.add_argument('--project-fields', action='store_true', help='compare full-page March field overlays')
     args = parser.parse_args()
-    qualify(ROOT/'archive/scans'/args.date, args.outline_only)
+    volume = ROOT/'archive/scans'/args.date
+    if args.project_fields:
+        if args.date != '1984-03':
+            parser.error('Full-page field projection applies to the March scan restoration')
+        qualify_projected_fields(volume)
+    else:
+        qualify(volume, args.outline_only)

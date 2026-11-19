@@ -1,0 +1,61 @@
+{
+  "volume": "1984-11",
+  "scope": "one retired image per qualified recipe kind",
+  "legacy_inventory": {
+    "path": "archive/scans/1984-11/evidence/storage-migration/legacy-inventory/manifest.json",
+    "sha256": "5ed381b402017b0a45ba190809e90ef294dfbbe65b93e3974f8d3fd18fb59bf5",
+    "bytes": 254
+  },
+  "samples": [
+    {
+      "kind": "historical-frame",
+      "historical_path": "restoration/batch-54/review/p137-keyboard-capacitive-heading-map.png",
+      "sha256": "002febd99ee7e89a9445e6a1ec918f858dbe264c1eb147a8abec79fc827b5cce"
+    },
+    {
+      "kind": "historical-prefix",
+      "historical_path": "restoration/batch-29/ocr-114-interrupted-01/p114-listing3-right.png",
+      "sha256": "45f36cb906f62cb5cccfb289d2f63dd6d9cd1e5b57a20839e9a729380b976094"
+    },
+    {
+      "kind": "intake-view",
+      "historical_path": "review/pagination-samples.jpg",
+      "sha256": "14219e070cd54d20d8f5dd46436e32c3bd48f07bda0ad3f6e70a8c7ed0b8612a"
+    },
+    {
+      "kind": "jpeg-plate",
+      "historical_path": "restoration/batch-41/review/p188-append-body-right-detail-1.jpg",
+      "sha256": "00b573036b124108b71f882bb767109737a383c76af543d724c214e1a027b599"
+    },
+    {
+      "kind": "page-thumbnail",
+      "historical_path": "restoration/batch-60/review/page-126.jpg",
+      "sha256": "020be7641daffa10f2d5e7c2e495b6274b706dc66103a209a01f6dcb3362213b"
+    },
+    {
+      "kind": "reference",
+      "historical_path": "packages/issue-r01/other-sources/source-245.jpg",
+      "sha256": "03e1700df85ba1c1c0ef36d603181dd48267b86f178503e9cf7c5ebb2991f6bf"
+    },
+    {
+      "kind": "region",
+      "historical_path": "packages/information-a-r01/ocr-131/p131-msx-opening.png",
+      "sha256": "00350da866482d717a8a8709587b6e0c98fc1291c1cc839f646328df930fabac"
+    },
+    {
+      "kind": "region-overview",
+      "historical_path": "restoration/batch-24/review/map-initial/mapped-90.png",
+      "sha256": "0070b5bdd0f85e8deb3471aab551e2a3e10ec7a88f40e2e702370328e9887061"
+    },
+    {
+      "kind": "review-canvas",
+      "historical_path": "restoration/batch-28/review/p102-grid-7-cell-review.jpg",
+      "sha256": "00aeef8f6e148dfc3293fbcd2c504dd506196b2e3e2d99bf8a6a42a5f8e03847"
+    },
+    {
+      "kind": "review-plate",
+      "historical_path": "restoration/batch-17/review/p068-listing-right-detail-3.png",
+      "sha256": "01e117434046e22dc9c5bf62bf464aa7bab69de40623d142cbeb451af296cfa0"
+    }
+  ]
+}
