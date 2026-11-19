@@ -8,3 +8,4 @@ Each entry records a checked article conversion and native rebuild.
 | 0032 | 읽을거리 : 통합 소프트웨어 | 69 | 538 | [Article receipt](0032.json) |
 | 0034 | 편집자 노트 | 6 | 22 | [Article receipt](0034.json) |
 | 0002 | 특집II : 기계어로 음악구현 | 102 | 800 | [Article receipt](0002.json) |
+| 0004 | 개구리 | 18 | 70 | [Article receipt](0004.json) |

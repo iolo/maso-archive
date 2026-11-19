@@ -1,0 +1,36 @@
+{
+  "volume": "1984-11",
+  "toc_entry_id": "maso-1984-11-toc-0004",
+  "title": "개구리",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-11/packages/issue-r01/articles/maso-1984-11-toc-0004/manifest.json",
+    "sha256": "9814234b3749a3499141da1952d0f285def8f626c8c6f19e5ae65350d069d415",
+    "bytes": 13118
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-11/packages/whole-issue/0004.json",
+    "sha256": "8c9bdb13aa90b8b4b6e6e2f60e4397bdc12f18d328f841603562c6bad8a36a86",
+    "bytes": 10590
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "4c362a7d3723fc32018c07174c48f88d2c16db39d51209f43f3b3f82e089f25d",
+    "bytes": 8967
+  },
+  "native_manifest_sha256": "3e9f6c51bbddbda4e373898cd2b9520baa34c43ff14af080f66b68c74c29c31b",
+  "zip_receipt": {
+    "path": "archive/scans/1984-11/evidence/storage-migration/articles/0004/zip-members.json",
+    "sha256": "0e992de24f9bc7eea6bae9e216d502a8b6612748b43ea51614b73503fda09955",
+    "bytes": 12791
+  },
+  "counts": {
+    "pages": 4,
+    "regions": 18,
+    "source_crops": 18,
+    "raw_ocr_records": 17,
+    "historical_containers": 1,
+    "verified_zip_members": 70
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}
