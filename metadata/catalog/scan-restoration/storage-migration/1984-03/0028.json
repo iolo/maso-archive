@@ -1,0 +1,36 @@
+{
+  "volume": "1984-03",
+  "toc_entry_id": "maso-1984-03-toc-0028",
+  "title": "UP DATE 프로그램의 작성",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-03/packages/issue-whole-r01/articles/maso-1984-03-toc-0028/manifest.json",
+    "sha256": "58dd3c8b6494b558a37887b5958c1b4ef70d5f2e1a8f60df8f1797b20d791ff1",
+    "bytes": 24596
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-03/packages/whole-issue/0028.json",
+    "sha256": "7fea1a9bfdcd335280bd095c10ff4c7f49f65cb568a4068a3ba1acbc85482b95",
+    "bytes": 18646
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "8d99868548673550fc8b8173c5de0b2ecd1714dbe3049e9b567e67d866602ac2",
+    "bytes": 15011
+  },
+  "native_manifest_sha256": "76d7c1647f1f2657a370370364637c5693447a5cdab7557db7c81a14e0f1c7dd",
+  "zip_receipt": {
+    "path": "archive/scans/1984-03/evidence/storage-migration/articles/0028/zip-members.json",
+    "sha256": "01521c1ccd0678f5eef67d90f69a4a8833330d88c63cf9b36636b53534d5ee28",
+    "bytes": 24919
+  },
+  "counts": {
+    "pages": 4,
+    "regions": 38,
+    "source_crops": 38,
+    "raw_ocr_records": 32,
+    "historical_containers": 1,
+    "verified_zip_members": 135
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}
