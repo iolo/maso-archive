@@ -107,9 +107,9 @@
       "bytes": 41114
     },
     {
-      "path": "archive/scans/1983-12/packages/whole-issue/0018.json",
-      "sha256": "7f60b3d6c878d9c004c83e1d523220be7c9a278d271276e39a5156fecd7e6453",
-      "bytes": 14407
+      "path": "archive/scans/1983-12/packages/whole-issue/0018-r02.json",
+      "sha256": "f87bb612d2a4f4070cb116958ac3dee70eabb14f7ba2228abdde22493edcd6d9",
+      "bytes": 14717
     },
     {
       "path": "archive/scans/1983-12/packages/whole-issue/0020.json",
@@ -328,7 +328,7 @@
   "issue_export": "verified-partial",
   "issue_export_record": {
     "path": "metadata/catalog/scan-restoration/1983-12-whole-issue.json",
-    "sha256": "551e36dc90d30584c4737ab988445506ea83f8ccdfb73f0ee00514406f7f717a",
+    "sha256": "6256097fbe22be09b731addacc20471d7c304db247ccab22f995d6e11559a18a",
     "bytes": 1434
   },
   "partial_article_verification": {

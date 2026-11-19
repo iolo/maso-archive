@@ -520,6 +520,31 @@
       "text_blocks": 65,
       "figures": 5,
       "review": "Compared the rules, numbered diagrams, listing and printed boards on pages 76–82. The initial vacancy is 41. The example jumps are 39 to 41 and 22 to 40. The printed session presents later moves on page 80 before its first move, 59 to 41, on page 81. Preserved that page order and verified the ten remaining pegs, final message and three numbered boards on page 82."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0018",
+      "title": "통나무 게임",
+      "native_manifest_sha256": "315bd579b337682623a41161260b35942375a7d3f31ca0d1bb7368d460962d73",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-083.jpg",
+          "sha256": "1ba6362360520d73aa9e56721a5fab3dc535ff69221e2ef11e38ad556554067f",
+          "bytes": 7846942
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-084.jpg",
+          "sha256": "b3f5f1ccd59a28e6e8c98b5669fa7d407d00891bfc596adce6fcce7e94c99022",
+          "bytes": 6900697
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-085.jpg",
+          "sha256": "758d75eaebd516d3f503b884fba2e9fb913e82e5ec0df9d718c4d42264224e5a",
+          "bytes": 7229644
+        }
+      ],
+      "text_blocks": 10,
+      "figures": 1,
+      "review": "Compared the opening illustration, both prose columns and the game listing on pages 83–85. The source reads 컴패티블. It shows three turns on screen and at line 110, while the prose grants four. The prose prints YOU GOT IT, line 790 prints YOU GOT HIT., and line 1300 adds 15 points. Line 400 is faint at the last coordinate."
     }
   ]
 }
