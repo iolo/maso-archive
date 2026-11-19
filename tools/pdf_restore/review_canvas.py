@@ -45,16 +45,20 @@ def render(recipe, inputs):
                 draw.text(op['at'], op['text'], fill=op['color'], stroke_width=op.get('stroke_width', 0))
             else:
                 raise ValueError(f'Unknown review canvas operation: {kind}')
+        if 'output_crop' in recipe:
+            canvas = opened.enter_context(canvas.crop(recipe['output_crop']))
         if 'output_bounds' in recipe:
             canvas.thumbnail(recipe['output_bounds'], Image.Resampling[recipe['output_filter']])
         return encode(canvas,recipe)
 
 
-def capture(volume, files, media, target, operations, background, *, canvas_size=None, output_bounds=None, output_filter='BICUBIC'):
+def capture(volume, files, media, target, operations, background, *, canvas_size=None, output_bounds=None, output_filter='BICUBIC', output_crop=None):
     name = target.relative_to(volume).as_posix()
     parents = list(dict.fromkeys(op['input'] for op in operations if op['kind'] == 'image'))
     size, encoding = output_settings(historical_path(volume, name))
     recipe = dict(size=list(canvas_size or size), background=background, operations=operations, **encoding)
+    if output_crop:
+        recipe['output_crop'] = list(output_crop)
     if output_bounds:
         recipe.update(output_bounds=list(output_bounds), output_filter=output_filter)
     inputs = {sha: historical_path(volume, media[sha]) for sha in parents}

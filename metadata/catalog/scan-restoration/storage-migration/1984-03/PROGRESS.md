@@ -48,3 +48,5 @@ The assembled 1984-03 native volume passed the standalone checker with all 38 mi
 A second rebuild of all 38 articles reproduced the native manifests in a fresh directory with access to the historical packages and caches blocked. See the [independent rebuild receipt](independent.json).
 
 The [package cutover](package-cutover.json) moved 8,139 image and ZIP paths to a recoverable rollback under work. Superseded package metadata is archived under `evidence/storage-migration/historical/`. The active packages and volume reference contain zero rasters or ZIPs. Historical review artifacts under restoration are still being converted.
+
+The [archive-wide audit](media-cutover.json) verified all 273 original scans. It records 23,812 retired historical paths and 1,051 historical image paths awaiting conversion. The [OCR continuity receipt](ocr-continuity.json) identifies an archived source for every distinct member of the retired OCR ZIPs.

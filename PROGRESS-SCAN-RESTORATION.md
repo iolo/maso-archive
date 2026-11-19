@@ -10,10 +10,11 @@ selected article, heading, cover and source disposition.
 
 | Volume | Articles independently rebuilt | Original scans verified | Historical image and ZIP paths retired | Historical image paths still awaiting conversion |
 | --- | ---: | ---: | ---: | ---: |
-| March 1984 | 38 | 273 | 23,603 | 1,260 |
-| November 1984 | 34 | 246 | 13,065 | 36 |
+| March 1984 | 38 | 273 | 23,812 | 1,051 |
+| November 1984 | 34 | 246 | 13,080 | 21 |
 
-The latest cutover retired another 653 March and 40 November historical paths.
+One cutover retired another 653 March and 40 November historical paths.
+The following cutover retired 209 March and 15 November paths.
 A retry test recovered a half-finished move without accepting an incorrect
 source file. A later retirement succeeded with the previously audited rollback
 directory absent.
@@ -54,11 +55,16 @@ and four directly resized source-page previews matched the historical files.
 March verification also recovered 52 word-processing review overlays and 84
 previews whose review records cite the parent image.
 
-The independent March replay now exercises 14 kinds of historical review
-images. Its new examples cover annotated page maps and composite review
+New March replay examples cover annotated page maps and composite review
 sheets. The November grid checks also recovered the rule positions, number
 labels and font strokes for four program pages and the advertisement index.
 The checks compared all five generated images with their historical files.
+
+The March converter recovered 127 further map overviews from their recorded
+pen widths, labels and resize settings. Fifty-one VisiCalc chart detail
+images matched after drawing the original field boxes and connectors and
+cropping the annotated chart. Twenty-six tape article code overlays also
+matched their original plates.
 
 Both native volume exports were rebuilt after the old package trees were moved
 out of the archive. Each reproduced the manifest from its pre-cutover shared-page
