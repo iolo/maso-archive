@@ -104,14 +104,20 @@ def audit(destination):
                     f'Master bytes changed: {issue}/{row["path"]}')
             require(all(o['sha256'] == row['sha256'] for o in row['originals']),
                     f'Image/source hash mismatch: {issue}/{row["path"]}')
+        intake = root / 'evidence/storage-migration/intake-views.json'
+        views = {}
+        if intake.exists():
+            from tools.pdf_restore.intake_views import materialize
+            directory = materialize(root, intake)
+            views = {row['path']: directory / row['path'] for row in read(intake)['images']}
         for row in manifest['notes'] + manifest['contactSheets']:
-            require(digest(root / row['path']) == row['sha256'], f'Note/preview bytes changed: {issue}')
+            require(digest(views.get(row['path'], root / row['path'])) == row['sha256'], f'Note/preview bytes changed: {issue}')
         require(Counter(p for sheet in manifest['contactSheets'] for p in sheet['images']) == Counter(images.keys()),
                 f'Contact sheet coverage mismatch: {issue}')
         for row in review['printedPageSamples'] + review['roleOverrides'] + review.get('readingOrderOverrides', []):
             require(row['sha256'] == images[row['path']]['sha256'], f'Review image fingerprint mismatch: {issue}')
             if 'evidence' in row:
-                require((root / row['evidence']).is_file(), f'Missing review evidence: {issue}')
+                require(views.get(row['evidence'], root / row['evidence']).is_file(), f'Missing review evidence: {issue}')
         printed = {r['path']: r['printedPage'] for r in review['printedPageSamples']}
         roles = {r['path']: r['role'] for r in review['roleOverrides']}
         orders = {r['path']: r['readingOrder'] for r in review.get('readingOrderOverrides', [])}
@@ -129,6 +135,8 @@ def audit(destination):
                 list(range(1, summary['orderedImages'] + 1)), f'Reading order loses/repeats a slot: {issue}')
         for artifact in record['artifacts']:
             path = local_path(artifact['path'])
+            if path.is_relative_to(root):
+                path = views.get(path.relative_to(root).as_posix(), path)
             if digest(path) != artifact['sha256']:
                 blob = git('show', f'{commit}:{artifact["path"]}')
                 require(hashlib.sha256(blob).hexdigest() == artifact['sha256'],

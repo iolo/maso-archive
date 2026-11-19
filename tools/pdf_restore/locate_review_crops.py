@@ -8,7 +8,7 @@ from PIL import Image, ImageChops
 
 from .image_covers import read
 from .inventory import ROOT, write_json
-from .legacy_variants import lines
+from .legacy_variants import historical_path, lines
 from .page_store import render_frame
 
 
@@ -49,7 +49,7 @@ def locate(volume):
     records = list(lines(history / 'legacy-inventory/files.jsonl'))
     known = {r['sha256'] for r in records if r['path'].startswith('packages/')}
     issue = 'issue-r01' if volume.name == '1984-11' else 'issue-whole-r01'
-    pages = {p['source_filename_number']: p for p in read(volume / 'packages' / issue / 'source.json')['pages']
+    pages = {p['source_filename_number']: p for p in read(historical_path(volume, f'packages/{issue}/source.json'))['pages']
              if '/pages/' in p['image']['path']}
     by_page = defaultdict(dict)
     for row in records:
@@ -76,7 +76,7 @@ def locate(volume):
                     if sha in found:
                         continue
                     try:
-                        with Image.open(volume / path) as target:
+                        with Image.open(historical_path(volume, path)) as target:
                             box = exact_box(frame, raw, target)
                     except OSError as error:
                         print(f'Historical image decode failed: {path}: {error}', flush=True)

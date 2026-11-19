@@ -5,7 +5,8 @@ two-article pilot. The whole issue uses one archived reference page set and
 reuses generated crops under `work/`. Two builds reproduced all 5,620 files
 in the issue export from the same verified components. The export accounts for
 every supplied scan and preserves the partial reading in article 0028.
-Migration of older issues is a separate task. See the
+The March and November 1984 scan volumes now rebuild from shared pages.
+Their [migration log](PROGRESS-SCAN-RESTORATION.md#march-and-november-1984-shared-page-migration) tracks retirement of historical review images separately. See the
 [December verification record](metadata/catalog/scan-restoration/1983-12-whole-issue.json).
 
 ## Purpose and scope

@@ -19,6 +19,17 @@ def lines(path):
             yield json.loads(line)
 
 
+def historical_path(volume, name):
+    """Locate an inventoried input during migration, including after retirement."""
+    roots = (volume, volume / 'evidence/storage-migration/historical',
+             ROOT / 'work/scan-restoration' / (volume.name + '-migration') / 'legacy-rollback')
+    for root in roots:
+        path = safe_path(root, name)
+        if path.is_file():
+            return path
+    raise FileNotFoundError(f'Missing historical input in {volume.name}: {name}')
+
+
 def binding_index(volume):
     """Identify every occurrence, including copies embedded in intermediate revisions."""
     history = volume / 'evidence/storage-migration'
@@ -51,6 +62,9 @@ def binding_index(volume):
     if historical_frames.exists():
         for sha, frame in read(historical_frames).items():
             sources.setdefault(sha, frame)
+    overlays = history / 'region-overviews.json'
+    if overlays.exists():
+        sources.update(read(overlays))
     # The earlier March supplemental edition also copied preserved PDF packages.
     # Bind those exact bytes to their existing independent PDF archive.
     if volume.name == '1984-03':
@@ -59,8 +73,11 @@ def binding_index(volume):
             if record['sha256'] in paths and record['sha256'] not in sources:
                 source = checked(pdf, record)
                 sources[record['sha256']] = dict(kind='pdf-archive-input', file=project_pin(source))
+    incident = history / 'incident-sources.json'
+    if incident.exists():
+        sources.update(read(incident))
     derived = {}
-    for name in ('jpeg-plates-v2.json', 'interrupted-images.json'):
+    for name in ('jpeg-plates-v2.json', 'png-details.json', 'interrupted-images.json'):
         if (history / name).exists():
             derived.update(read(history / name))
     while True:
@@ -104,7 +121,7 @@ def regenerate(binding, target):
                 if binding.get('strip_metadata'):
                     image.info.clear()
                 image.save(target, format='PNG')
-    elif kind == 'jpeg-plate':
+    elif kind in ('jpeg-plate', 'review-plate'):
         from PIL import Image
         from .review_jpeg_geometry import jpeg_bytes
         with TemporaryDirectory(dir=target.parent) as temp:
@@ -113,7 +130,13 @@ def regenerate(binding, target):
             if digest(parent) != binding['parent_sha256']:
                 raise ValueError('Historical review plate parent differs')
             with Image.open(parent) as image:
-                target.write_bytes(jpeg_bytes(image, binding['recipe']))
+                with image.convert('RGB') as rgb:
+                    target.write_bytes(jpeg_bytes(rgb, binding['recipe']))
+    elif kind == 'region-overview':
+        from .review_overlays import draw_boxes, encode as encode_overview
+        with render_frame(binding['page'],binding['long_edge'],[]) as source:
+            with draw_boxes(source,binding) as view:
+                target.write_bytes(encode_overview(view, binding))
     elif kind == 'intake-view':
         from .intake_views import generate
         spec = read(checked(ROOT, binding['recipe']))

@@ -68,5 +68,10 @@ def materialize(volume, recipe_path):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('date', choices=('1984-11','1984-03'))
-    volume = ROOT / 'archive/scans' / parser.parse_args().date
-    print(qualify(volume), 'exact intake views')
+    parser.add_argument('--qualify', action='store_true', help='compare with the original intake views during conversion')
+    args = parser.parse_args()
+    volume = ROOT / 'archive/scans' / args.date
+    if args.qualify:
+        print(qualify(volume), 'exact intake views')
+    else:
+        print(materialize(volume, volume / 'evidence/storage-migration/intake-views.json'))

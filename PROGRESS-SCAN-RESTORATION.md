@@ -1,8 +1,18 @@
 # Donated scan restoration progress
 
-Updated 2026-11-19. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
+Updated 2026-11-20. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 ## March and November 1984 shared-page migration
+
+Both native volume exports were rebuilt after the old package trees were moved
+out of the archive. Each reproduced the manifest from its pre-cutover shared-page
+build. The 38 March and 34 November article checkpoints are linked below.
+Older review images outside the package trees still require migration.
+
+The March recovery incident copied 137 distinct images from the August PDF
+restoration. All 137 matched independently preserved August files by SHA-256.
+The source pins are recorded in March's `evidence/storage-migration/incident-sources.json`.
+The August restoration was read only.
 
 The existing whole-scan exports passed the native volume checker against the
 original closeout manifest for each volume. Regenerating the selected article

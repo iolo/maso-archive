@@ -10,16 +10,18 @@ from PIL import Image, JpegImagePlugin
 
 from .image_covers import read
 from .inventory import ROOT, write_json
-from .legacy_variants import lines
+from .legacy_variants import historical_path, lines
 
 
 def jpeg_bytes(image, recipe):
     with image.crop(recipe['box']) as view:
         view.thumbnail(recipe['bounds'], Image.Resampling[recipe['filter']])
         out = BytesIO()
-        comment = bytes.fromhex(recipe.get('comment_hex', ''))
-        view.save(out, format='JPEG', qtables=recipe['qtables'], subsampling=recipe['subsampling'],
-                  comment=comment)
+        if recipe.get('format') == 'PNG':
+            view.save(out, format='PNG')
+        else:
+            view.save(out, format='JPEG', qtables=recipe['qtables'], subsampling=recipe['subsampling'],
+                      comment=bytes.fromhex(recipe.get('comment_hex', '')))
     return out.getvalue()
 
 
@@ -58,8 +60,10 @@ def strips(parent_size, target_size, index, steps):
 def derive(parent, path, sha, index, steps):
     with Image.open(path) as original:
         size = original.size
-        opts = dict(qtables=list(original.quantization.values()), subsampling=JpegImagePlugin.get_sampling(original))
-        opts['comment_hex'] = original.info.get('comment', b'').hex()
+        opts = dict(format=original.format)
+        if original.format == 'JPEG':
+            opts.update(qtables=list(original.quantization.values()), subsampling=JpegImagePlugin.get_sampling(original),
+                        comment_hex=original.info.get('comment', b'').hex())
     for box in dict.fromkeys(strips(parent.size, size, index, steps)):
         w,h = box[2]-box[0],box[3]-box[1]
         if w < size[0] or h < size[1] or abs(w * size[1] - h * size[0]) > max(w,h):
@@ -74,16 +78,18 @@ def derive(parent, path, sha, index, steps):
     return None
 
 
-def qualify(volume):
+def qualify(volume, png=False):
     history = volume / 'evidence/storage-migration'
     files = {r['path']:r['sha256'] for r in lines(history / 'legacy-inventory/files.jsonl')}
     pages = {int(Path(n).stem[5:]):n for n in files if re.fullmatch(r'pages/page-\d+\.jpg', n)}
     folders = defaultdict(dict)
     for name, sha in files.items():
-        if name.endswith('.jpg') and name.startswith('restoration/'):
+        suffix = '.png' if png else '.jpg'
+        if name.endswith(suffix) and name.startswith('restoration/') and (not png or '-detail-' in name):
             folders[name.split('/')[1]][name] = sha
     result = {}
-    scratch = ROOT / 'work/scan-restoration' / (volume.name + '-migration') / 'jpeg-geometry-v2'
+    profile = 'png-geometry' if png else 'jpeg-geometry-v2'
+    scratch = ROOT / 'work/scan-restoration' / (volume.name + '-migration') / profile
     scratch.mkdir(parents=True, exist_ok=True)
     for batch, images in sorted(folders.items()):
         part = scratch / (batch + '.json')
@@ -102,22 +108,25 @@ def qualify(volume):
             for parent,index in candidates(name, files, pages):
                 groups[parent].append((name, sha, index))
         for source, group in groups.items():
-            with Image.open(volume / source) as original:
+            with Image.open(historical_path(volume, source)) as original:
                 parent = original.convert('RGB')
             with parent:
                 for name,sha,index in group:
                     if sha in found:
                         continue
-                    recipe = derive(parent, volume / name, sha, index, sorted(steps))
+                    recipe = derive(parent, historical_path(volume, name), sha, index, sorted(steps))
                     if recipe:
-                        found[sha] = dict(kind='jpeg-plate', parent_sha256=files[source], recipe=recipe)
+                        found[sha] = dict(kind='review-plate', parent_sha256=files[source], recipe=recipe)
         write_json(part, found)
         result.update(found)
-    write_json(history / 'jpeg-plates-v2.json', result)
-    print(volume.name,len(result),'exact JPEG plate recipes',flush=True)
+    filename = 'png-details.json' if png else 'jpeg-plates-v2.json'
+    write_json(history / filename, result)
+    print(volume.name,len(result),'exact review plate recipes',flush=True)
 
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('date',choices=('1984-03','1984-11'))
-    qualify(ROOT / 'archive/scans' / parser.parse_args().date)
+    parser.add_argument('--png',action='store_true')
+    args=parser.parse_args()
+    qualify(ROOT / 'archive/scans' / args.date, args.png)

@@ -1,0 +1,112 @@
+"""Translate historical source-region overview maps into qualified annotation recipes."""
+import argparse
+from collections import defaultdict
+import hashlib
+from io import BytesIO
+from pathlib import Path
+import re
+
+from PIL import Image, ImageDraw, JpegImagePlugin
+
+from .image_covers import read
+from .inventory import ROOT, write_json
+from .legacy_variants import historical_path, lines
+from .page_store import render_frame
+
+
+def encode(view, recipe):
+    out = BytesIO()
+    if recipe['format'] == 'PNG':
+        view.save(out, format='PNG')
+    else:
+        view.save(out, format='JPEG', qtables=recipe['qtables'], subsampling=recipe['subsampling'],
+                  comment=bytes.fromhex(recipe['comment_hex']))
+    return out.getvalue()
+
+
+def draw_boxes(frame, recipe):
+    overview = frame.copy()
+    overview.thumbnail(recipe['bounds'], Image.Resampling[recipe['resample']])
+    draw = ImageDraw.Draw(overview)
+    w,h = overview.size
+    for label, bbox in recipe['regions']:
+        box = [v * (h if i % 2 else w) for i,v in enumerate(bbox)]
+        draw.rectangle(box, outline=recipe['outline'], width=recipe['line_width'])
+        draw.text((box[0],box[1]), label, fill=recipe['text_color'])
+    return overview
+
+
+def output_settings(path):
+    with Image.open(path) as image:
+        settings = dict(format=image.format)
+        if image.format == 'JPEG':
+            settings.update(qtables=list(image.quantization.values()), subsampling=JpegImagePlugin.get_sampling(image),
+                            comment_hex=image.info.get('comment',b'').hex())
+        return image.size, settings
+
+
+def qualify(volume):
+    hist = volume / 'evidence/storage-migration'
+    files = {r['path']:r['sha256'] for r in lines(hist / 'legacy-inventory/files.jsonl')}
+    maps = defaultdict(list)
+    map_hashes = set()
+    for name, sha in files.items():
+        p = Path(name)
+        if not name.startswith('restoration/') or not p.name.endswith('.json') or 'map' not in p.name or sha in map_hashes:
+            continue
+        m = read(volume / name)
+        if not isinstance(m,dict) or not m.get('regions') or not m.get('pages') or not all('image' in row for row in m['pages']):
+            continue
+        map_hashes.add(sha)
+        for page in m['pages']:
+            scope = p.parts[1], page['source_filename_number']
+            regions = [(r['id'],r['bbox']) for r in m['regions'] if r['source_index']==page['source_index']]
+            pair = (page,regions)
+            if pair not in maps[scope]:
+                maps[scope].append(pair)
+    samples = defaultdict(dict)
+    for name, sha in files.items():
+        p = Path(name)
+        match = re.fullmatch(r'mapped-(\d+)(?:-r\d+)?\.(jpg|png)',p.name)
+        if match and name.startswith('restoration/'):
+            samples[p.parts[1],int(match[1])][sha]=name
+    result = {}
+    scratch = ROOT / 'work/scan-restoration' / (volume.name+'-migration') / 'review-overlays'
+    scratch.mkdir(parents=True,exist_ok=True)
+    for (batch,number), group in sorted(samples.items()):
+        part = scratch / f'{batch}-{number}.json'
+        if part.exists():
+            result.update(read(part))
+            continue
+        found = {}
+        sizes = []
+        for script in (volume/'restoration'/batch).glob('*map*.py'):
+            body = script.read_text(errors='replace')
+            sizes.extend((int(w),int(h)) for w,h in re.findall(r'overview\.thumbnail\(\(\s*(\d+)\s*,\s*(\d+)\s*\)',body))
+        for page,regions in maps[batch,number]:
+            for scale in (6000, max(page['width_px'],page['height_px'])):
+                if len(found) == len(group):
+                    break
+                with render_frame(page,scale,[]) as frame:
+                    for sha,name in group.items():
+                        if sha in found:
+                            continue
+                        size,encoding = output_settings(historical_path(volume, name))
+                        for bounds in dict.fromkeys([*sizes,size,(size[0],2*size[1]),(2*size[0],size[1])]):
+                            recipe = dict(kind='region-overview',page=page,long_edge=scale,bounds=list(bounds),
+                                          resample='BICUBIC',outline='red',line_width=2,text_color='blue',
+                                          regions=regions,**encoding)
+                            with draw_boxes(frame,recipe) as overview:
+                                if overview.size==size and hashlib.sha256(encode(overview,recipe)).hexdigest()==sha:
+                                    found[sha]=recipe
+                                    break
+        write_json(part,found)
+        result.update(found)
+    write_json(hist/'region-overviews.json',result)
+    print(volume.name,len(result),'verified labeled page overviews')
+
+
+if __name__ == '__main__':
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('date',choices=('1984-03','1984-11'))
+    qualify(ROOT/'archive/scans'/parser.parse_args().date)

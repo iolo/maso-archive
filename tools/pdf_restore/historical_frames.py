@@ -7,7 +7,7 @@ from PIL import Image, ImageChops
 
 from .image_covers import read
 from .inventory import ROOT, write_json
-from .legacy_variants import lines
+from .legacy_variants import historical_path, lines
 from .ocr import pixel_box
 from .page_store import render_frame
 
@@ -36,7 +36,7 @@ def image_for(frame, operation):
 
 
 def compare(root, path, img):
-    with Image.open(root / path) as original:
+    with Image.open(historical_path(root, path)) as original:
         return (img.size == original.size and img.mode == original.mode and
                 ImageChops.difference(img, original).getbbox() is None)
 
@@ -80,7 +80,7 @@ def qualify(volume):
         maps = by_hash[setting.get('package', {}).get('sha256')]
         if not maps:
             continue
-        mapping = read(volume / maps[0])
+        mapping = read(historical_path(volume, maps[0]))
         if not mapping.get('regions') or 'source_index' not in bundle:
             continue
         index = bundle['source_index']
