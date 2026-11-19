@@ -1,0 +1,7 @@
+# 1984-03 article storage migration
+
+Each entry records a checked article conversion and native rebuild.
+
+| TOC | Title | Crops | Retired ZIP members accounted for | Receipt |
+| --- | --- | ---: | ---: | --- |
+| 0001 | 특집 : 한글 명령 컴퓨터의 설계 | 150 | 1113 | [Article receipt](0001.json) |

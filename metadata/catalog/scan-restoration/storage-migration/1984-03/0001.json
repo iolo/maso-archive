@@ -1,0 +1,36 @@
+{
+  "volume": "1984-03",
+  "toc_entry_id": "maso-1984-03-toc-0001",
+  "title": "특집 : 한글 명령 컴퓨터의 설계",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-03/packages/issue-whole-r01/articles/maso-1984-03-toc-0001/manifest.json",
+    "sha256": "bd1dedc028b8b430162f6e3135aa7b04813d20c1c9f4f8536e5b4befa0b04422",
+    "bytes": 108252
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-03/packages/whole-issue/0001.json",
+    "sha256": "08b484cdb6e24ab454e5dbf1bd84b18d3dd7be2aeea25f92cbfea5db03a5de7e",
+    "bytes": 81337
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "2f994886b6eec555c581e3bf24a2dceae7339dfe03713cfd2fa3f8bca35ae40a",
+    "bytes": 67438
+  },
+  "native_manifest_sha256": "c63586e547521959e14417a9e5a53a32f5e5462e99ee29bcf849db90a8c48eb0",
+  "zip_receipt": {
+    "path": "archive/scans/1984-03/evidence/storage-migration/articles/0001/zip-members.json",
+    "sha256": "e8f1e79e3bafa272f412623447490bdd42f43cfb2862961dcccad34ff0fbd6d5",
+    "bytes": 209426
+  },
+  "counts": {
+    "pages": 24,
+    "regions": 150,
+    "source_crops": 150,
+    "raw_ocr_records": 130,
+    "historical_containers": 5,
+    "verified_zip_members": 1113
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}
