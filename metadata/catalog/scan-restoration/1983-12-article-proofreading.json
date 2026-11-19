@@ -635,6 +635,26 @@
       "text_blocks": 13,
       "figures": 1,
       "review": "Compared page 102 and its two linked flowcharts with the page 103 listing. The fourth menu choice edits line 1800 and resumes at 240. The text gives 105 horizontal and 38 vertical intervals, matching lines 1050 and 1180. The prose cites line 1222, although the plotting routine returns at 1220. The bracket-shaped exponent remains a visual transcription."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0023",
+      "title": "주기율표",
+      "native_manifest_sha256": "09e361b645b2ad37f8643ecd18dedcdf93bc048917c2022a8af63a2a42f91443",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-104.jpg",
+          "sha256": "7c9521b8678e7e4204f7eb74721ad61ddb3172d15f1b451afd6c6ea0a26cd999",
+          "bytes": 6167284
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-105.jpg",
+          "sha256": "29c33845a54b79b35b9571e933b581c300f0b86e11233bc251b7afb891e735cf",
+          "bytes": 7170412
+        }
+      ],
+      "text_blocks": 11,
+      "figures": 0,
+      "review": "Compared both pages of the FC-100 periodic table, including the Korean introduction, the screen layout, the 103-entry search limit and the element DATA. Page 105 prints Lawdencium with mass (257) and puts 11824 9 on a separate physical line after PrPraseodymium59. The field spacing is reconstructed and the interpretation of that row remains open."
     }
   ]
 }
