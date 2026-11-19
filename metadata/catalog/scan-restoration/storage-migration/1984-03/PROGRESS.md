@@ -49,4 +49,6 @@ A second rebuild of all 38 articles reproduced the native manifests in a fresh d
 
 The [package cutover](package-cutover.json) moved 8,139 image and ZIP paths to a recoverable rollback under work. Superseded package metadata is archived under `evidence/storage-migration/historical/`. The active packages and volume reference contain zero rasters or ZIPs. Historical review artifacts under restoration are still being converted.
 
-The [archive-wide audit](media-cutover.json) verified all 273 original scans. It records 24,077 retired historical paths and 786 historical image paths awaiting conversion. The [OCR continuity receipt](ocr-continuity.json) identifies an archived source for every distinct member of the retired OCR ZIPs.
+The [archive-wide audit](media-cutover.json) verified all 273 original scans. It records 24,468 retired historical paths and 395 historical image paths awaiting conversion. The [OCR continuity receipt](ocr-continuity.json) identifies an archived source for every distinct member of the retired OCR ZIPs.
+
+The subsequent [independent replay](annotated-sample-replay.json) regenerated a dump comparison with its original pinned caption font, an annotated listing band, a full-page news review, a worksheet rule comparison and the information-group heading from the archive. The remaining 395 paths hold 391 distinct historical views.

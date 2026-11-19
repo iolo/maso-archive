@@ -1,18 +1,22 @@
 """Replay review sheets made from identified parent images and vector annotations."""
 from collections import Counter
-from contextlib import ExitStack
+from contextlib import ExitStack, contextmanager
 from hashlib import sha256
 
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageFont
 
+from .image_covers import checked
+from .inventory import ROOT
 from .review_overlays import encode, output_settings
 from .legacy_variants import historical_path
 
 
-def render(recipe, inputs):
+@contextmanager
+def painted(recipe, inputs):
     reuse = Counter(op['input'] for op in recipe['operations'] if op['kind'] == 'image' and 'crop' in op)
     with ExitStack() as opened, Image.new('RGB', recipe['size'], recipe['background']) as canvas:
         crop_sources = {}
+        fonts = {}
         draw = ImageDraw.Draw(canvas)
         for op in recipe['operations']:
             kind = op['kind']
@@ -46,6 +50,11 @@ def render(recipe, inputs):
                     if 'bounds' in op:
                         view.thumbnail(op['bounds'], Image.Resampling[op.get('filter','BICUBIC')])
                     canvas.paste(view, tuple(op['at']))
+            elif kind == 'panel':
+                with painted(op, inputs) as panel:
+                    if 'bounds' in op:
+                        panel.thumbnail(op['bounds'], Image.Resampling[op['filter']])
+                    canvas.paste(panel, tuple(op['at']))
             elif kind == 'rectangle':
                 draw.rectangle(op['box'], outline=op['color'], width=op['width'], fill=op.get('fill'))
             elif kind == 'line':
@@ -53,7 +62,15 @@ def render(recipe, inputs):
             elif kind == 'ellipse':
                 draw.ellipse(op['box'], fill=op['color'])
             elif kind == 'text':
-                draw.text(op['at'], op['text'], fill=op['color'], stroke_width=op.get('stroke_width', 0))
+                font = None
+                if 'font' in op:
+                    record = op['font']
+                    key = (record['file']['sha256'], record['size'])
+                    if key not in fonts:
+                        path = checked(ROOT, record['file'])
+                        fonts[key] = ImageFont.truetype(str(path), record['size'])
+                    font = fonts[key]
+                draw.text(op['at'], op['text'], fill=op['color'], font=font, stroke_width=op.get('stroke_width', 0))
             else:
                 raise ValueError(f'Unknown review canvas operation: {kind}')
         if 'output_crop' in recipe:
@@ -62,12 +79,25 @@ def render(recipe, inputs):
             canvas = opened.enter_context(canvas.resize(recipe['output_pixels'], Image.Resampling[recipe['output_filter']]))
         if 'output_bounds' in recipe:
             canvas.thumbnail(recipe['output_bounds'], Image.Resampling[recipe['output_filter']])
-        return encode(canvas,recipe)
+        yield canvas
+
+
+def render(recipe, inputs):
+    with painted(recipe, inputs) as canvas:
+        return encode(canvas, recipe)
+
+
+def image_inputs(operations):
+    for op in operations:
+        if op['kind'] == 'image':
+            yield op['input']
+        elif op['kind'] == 'panel':
+            yield from image_inputs(op['operations'])
 
 
 def capture(volume, files, media, target, operations, background, *, canvas_size=None, output_bounds=None, output_filter='BICUBIC', output_crop=None):
     name = target.relative_to(volume).as_posix()
-    parents = list(dict.fromkeys(op['input'] for op in operations if op['kind'] == 'image'))
+    parents = list(dict.fromkeys(image_inputs(operations)))
     size, encoding = output_settings(historical_path(volume, name))
     recipe = dict(size=list(canvas_size or size), background=background, operations=operations, **encoding)
     if output_crop:

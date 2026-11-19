@@ -1,0 +1,26 @@
+{
+  "volume": "1984-03",
+  "verified_from": "canonical archived scans with legacy images, donor files and work cache inaccessible",
+  "files": [
+    {
+      "path": "restoration/whole-issue-05/feature-d/review/p033-basic-dump-a-tsv-differences-1.jpg",
+      "sha256": "623ff61d8578fc2088f6beed13966f88572e9ca38a2bb6056e755be1c79b422d"
+    },
+    {
+      "path": "restoration/whole-issue-42/northwest-b/native-row-review-01/p171-listing-band-1.jpg",
+      "sha256": "2d4f47768db02378593309c5b306835e7c4b1585eee9c8eab4adc071162165aa"
+    },
+    {
+      "path": "restoration/whole-issue-69/radar-a/native-review-r01/page-124-native-03.jpg",
+      "sha256": "f3ac7cc91075e20a38fcb29c1a88de1d07c37749326dac33392e457401834a10"
+    },
+    {
+      "path": "restoration/whole-issue-38/visicalc-a/rule-review-01/p156-screen-2-rules.jpg",
+      "sha256": "87d94cc27fc6bb3b3ed7cad047c187de03931dbba301ba703c70e334a6549b9c"
+    },
+    {
+      "path": "classifications/information-jpeg-r01/assets/heading.png",
+      "sha256": "5a151f19e4c418550424729c9492f4cc077196b0bb259aeb16edaf993353ef11"
+    }
+  ]
+}
