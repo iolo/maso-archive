@@ -10,3 +10,4 @@ Each entry records a checked article conversion and native rebuild.
 | 0002 | 특집II : 기계어로 음악구현 | 102 | 800 | [Article receipt](0002.json) |
 | 0004 | 개구리 | 18 | 70 | [Article receipt](0004.json) |
 | 0005 | 3차원 우주전쟁 | 16 | 62 | [Article receipt](0005.json) |
+| 0006 | 미로II | 16 | 62 | [Article receipt](0006.json) |

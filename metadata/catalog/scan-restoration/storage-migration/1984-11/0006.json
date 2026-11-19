@@ -1,0 +1,36 @@
+{
+  "volume": "1984-11",
+  "toc_entry_id": "maso-1984-11-toc-0006",
+  "title": "미로II",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-11/packages/issue-r01/articles/maso-1984-11-toc-0006/manifest.json",
+    "sha256": "c47e4ca1943554fd1a1bef93954f7a11f548ee84dfb5a9f8cf4ef3f2a6b11fce",
+    "bytes": 11761
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-11/packages/whole-issue/0006.json",
+    "sha256": "51b72f47c3027103c4e30345c173024e1986e90201dc92f55944830fa36af754",
+    "bytes": 9563
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "1481c02eafdb6c9b3eeaa96f20b4a1d7ffc4ba8975d44f814f7622e0a3b5d890",
+    "bytes": 7507
+  },
+  "native_manifest_sha256": "99b2491609137eb118e8c26382368976384676dcb2140830fa22928508b57aa1",
+  "zip_receipt": {
+    "path": "archive/scans/1984-11/evidence/storage-migration/articles/0006/zip-members.json",
+    "sha256": "e767a918ffb6d48ea85554249bb7e56cbbefa94b9a6a7ffeb69dc3217e255442",
+    "bytes": 11355
+  },
+  "counts": {
+    "pages": 3,
+    "regions": 16,
+    "source_crops": 16,
+    "raw_ocr_records": 15,
+    "historical_containers": 1,
+    "verified_zip_members": 62
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}
