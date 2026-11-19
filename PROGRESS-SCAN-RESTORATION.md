@@ -75,6 +75,11 @@ the two original pilot articles from their checkpoint, and all four covers. Ever
 component matched its recorded native manifest. The issue exporter now accepts a
 partial reading only when the ledger names the article and the article records its gap.
 
+All 41 scan-source, cover, issue and storage-layout tests passed. The full repository
+run reported 695 tests, 11 errors and 10 skips. All errors were in CD1 checks for its
+source files, source directory or February table of contents. The December export
+and its duplicate build both passed the production checker.
+
 ### Earlier December checks
 
 At the 44-article checkpoint, the seven most recent articles rebuilt from the issue pages with an empty crop
