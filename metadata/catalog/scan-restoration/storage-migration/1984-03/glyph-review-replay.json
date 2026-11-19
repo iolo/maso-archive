@@ -1,0 +1,26 @@
+{
+  "volume": "1984-03",
+  "verified_from": "canonical archived scans with legacy images, donor files and work cache inaccessible",
+  "files": [
+    {
+      "path": "restoration/whole-issue-04/feature-c/review/component-overlay-r01.jpg",
+      "sha256": "e5bc02d45ac3e933a1b0bd6018c3d9c75e0bcbf04d759a9be8e1d32295ee44b3"
+    },
+    {
+      "path": "restoration/whole-issue-04/feature-c/review/component-overlay-r02.jpg",
+      "sha256": "e8153be7580070fed0cda2ef8618fc8d4359d7ebf12d526393fd999f2053c15b"
+    },
+    {
+      "path": "restoration/whole-issue-03/feature-b/review/glyph-slot-overlay.jpg",
+      "sha256": "9e771a8d75c462f3be4f1ee4b5e1d3358e2c2aabdc1c7860c57c75c3ea30e438"
+    },
+    {
+      "path": "restoration/whole-issue-66/sewoon-b/native-review-r01/p200-last-baseline-full-source.jpg",
+      "sha256": "d33edc0f316150a08fc1ce6ee3c931e67e76d7ae056b2173f0c908a0c209464a"
+    },
+    {
+      "path": "restoration/whole-issue-16/puzzle/review/screen-rows/grid-rows-02.jpg",
+      "sha256": "1db9e2cc4d91e2c348c42fd784b8e6c6d718f23ebc87237aa1a34f4d83411451"
+    }
+  ]
+}
