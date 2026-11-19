@@ -61,7 +61,7 @@ Fifty article checkpoints were committed together between 15:22:17 and
 | 0037 | 인보이스 작성이라면 | 156–159 | 67 files matched in independent builds. |
 | 0040 | 마이크로 캘크 | 174–176 | 99 files matched in independent builds. |
 | 0041 | VisiCalc 활용 2 | 177–180 | 125 files matched in independent builds. |
-| 0038 | 주차장 관리 | 160–164 | 89 files matched in independent builds. |
+| 0038 | 주차장 관리 | 160–164 | 89 files matched in independent builds. Checked five screens, the flowchart and both listing pages. Independently reproduced the 1,500-won example for space 47. |
 | 0045 | 리얼 타임 클럭 인터페이스 | 208–209 | 47 files matched in independent builds. Checked both illustrations, four BASIC lines, three time formats, four disk utilities and the page 209 advertisement boundary. |
 | 0046 | 버스란 무엇인가? | 210–213 | 94 files matched in independent builds. |
 | 0044 | 마이크로 컴퓨터의 한글 구현방법 I | 204–206 | 67 files matched in independent builds. Checked all 448 cells of the two printed ㄱ grids. |

@@ -1075,6 +1075,41 @@
       "text_blocks": 45,
       "figures": 1,
       "review": "Compared all eight signed editorial notes and the winter scene with pages 231–232, including the middle-to-right column transitions on both pages and the colophon boundary. The final writer signs 瑛. On page 232 the quotation reads 장총메고 and the staff description ends 하드스텦이다 with a printed final ㅍ. Both readings were corrected from the scan."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0038",
+      "title": "주차장 관리",
+      "native_manifest_sha256": "be3fbb4be42fa089ba94145fb017362b6c6e28a185e074470fa3f82c8301a033",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-160.jpg",
+          "sha256": "14c7ee5012d6aa6c0a2c7ba613ab78c989092285e35992dead0c86abe0d104e1",
+          "bytes": 11071837
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-161.jpg",
+          "sha256": "1c6c228bcd0426376b7927a7711e186aaadb95b0a341328c062b5bf7671581a1",
+          "bytes": 8328059
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-162.jpg",
+          "sha256": "d3c47c5b29391f9e6e6dd69f39b28d8292c0ddf67269f88f529207bf1da986d5",
+          "bytes": 7195051
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-163.jpg",
+          "sha256": "0d129d9138f73409a7e7ae7a04b7d0693932c630e5084b6b59c77d1662074417",
+          "bytes": 9939030
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-164.jpg",
+          "sha256": "e025588bb09770c7551dc929dda73f3a94030d40983988d564bc25b46410d812",
+          "bytes": 9455043
+        }
+      ],
+      "text_blocks": 29,
+      "figures": 8,
+      "review": "Compared pages 160–164, all five parking screens, the Figure 6 flowchart and the two listing pages. The second status screen shows spaces 40–70 and selects 47. For 11:38 to 13:47 the elapsed time is 129 minutes. The printed formula gives ten additional 10-minute charges over the 500-won base, matching the illustrated 1,500 won. The optional total uses lines 1 and 1295. The imperfect IM(0) check at line 870 is present in print."
     }
   ]
 }
