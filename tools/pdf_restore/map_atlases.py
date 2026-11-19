@@ -1,5 +1,6 @@
 """Translate fixed panel positions and three-column layouts from the November map audit."""
 import ast
+import re
 from pathlib import Path
 
 from PIL import Image
@@ -8,6 +9,7 @@ from .image_covers import read
 from .inventory import ROOT,write_json
 from .legacy_variants import historical_path,lines
 from .review_canvas import capture
+from .review_overlays import output_settings
 
 
 def slot_positions(script):
@@ -15,6 +17,42 @@ def slot_positions(script):
         if isinstance(statement,ast.Assign) and any(isinstance(t,ast.Name) and t.id=='positions' for t in statement.targets):
             return ast.literal_eval(statement.value)
     return {}
+
+
+def page_contacts(volume, files, media):
+    output = {}
+    for name in files:
+        path = Path(name)
+        match = re.fullmatch(r'(?:lookup|extent|location|contact)-(\d+)-(\d+)\.jpg',path.name)
+        if not match or path.parts[0] != 'restoration':
+            continue
+        numbers = range(int(match[1]), int(match[2])+1)
+        pages = [f'pages/page-{n:03}.jpg' for n in numbers]
+        if not all(page in files for page in pages):
+            continue
+        size,_ = output_settings(historical_path(volume,name))
+        dimensions = {}
+        for page in pages:
+            with Image.open(volume/page) as source:
+                dimensions[page] = source.size
+        for columns in (4,3,5):
+            rows = (len(pages)+columns-1)//columns
+            if size[0] % columns or size[1] % rows:
+                continue
+            w,h = size[0]//columns,size[1]//rows
+            if w >= h:
+                continue
+            ops = []
+            for i,(page,number) in enumerate(zip(pages,numbers)):
+                x,y = i%columns*w,i//columns*h
+                ops.extend([dict(kind='text',at=[x+5,y+5],text=str(number),color='black'),
+                            dict(kind='image',input=files[page],crop=[0,0,*dimensions[page]],at=[x,y+25],
+                                 bounds=[w-10,h-40])])
+            matched = capture(volume,files,media,volume/name,ops,'#dddddd')
+            if matched:
+                output.update(matched)
+                break
+    return output
 
 
 def qualify(volume):
@@ -63,6 +101,7 @@ def qualify(volume):
                         dict(kind='image',input=files[parent],at=[x,y],bounds=[w,h])])
         else:
             result.update(capture(volume,files,media,dst,ops,'#eeeeee'))
+    result.update(page_contacts(volume,files,media))
     write_json(history/'map-atlases.json',result)
     print(volume.name,len(result),'labeled crop atlases reproduced')
 

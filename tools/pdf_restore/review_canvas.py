@@ -1,4 +1,5 @@
 """Replay review sheets made from identified parent images and vector annotations."""
+from collections import Counter
 from contextlib import ExitStack
 from hashlib import sha256
 
@@ -9,6 +10,7 @@ from .legacy_variants import historical_path
 
 
 def render(recipe, inputs):
+    reuse = Counter(op['input'] for op in recipe['operations'] if op['kind'] == 'image' and 'crop' in op)
     with ExitStack() as opened, Image.new('RGB', recipe['size'], recipe['background']) as canvas:
         crop_sources = {}
         draw = ImageDraw.Draw(canvas)
@@ -17,9 +19,13 @@ def render(recipe, inputs):
             if kind == 'image':
                 if 'crop' in op:
                     key = op['input']
-                    if key not in crop_sources:
-                        crop_sources[key] = opened.enter_context(Image.open(inputs[key]))
-                    view = crop_sources[key].crop(op['crop'])
+                    if reuse[key] == 1:
+                        with Image.open(inputs[key]) as source:
+                            view = source.crop(op['crop'])
+                    else:
+                        if key not in crop_sources:
+                            crop_sources[key] = opened.enter_context(Image.open(inputs[key]))
+                        view = crop_sources[key].crop(op['crop'])
                 else:
                     view = Image.open(inputs[op['input']])
                 with view:

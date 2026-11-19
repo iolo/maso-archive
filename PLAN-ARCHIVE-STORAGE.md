@@ -77,6 +77,25 @@ requirements. No per-variant hash is required at generation or display time.
 This is the target contract; existing frozen files remain unchanged until
 the versioned migration and validation steps below are applied.
 
+## Migration results for the March and November 1984 scan volumes
+
+Both volumes now build their selected articles from shared pages. The independent
+rebuilds checked all 38 March and 34 November articles with access to historical
+packages, donor storage and previously generated components blocked. The native
+volume builds also succeeded after the old package trees were removed. This
+establishes feasibility for rebuilding these two restorations.
+
+Older visual review records account for the remaining migration work. A crop
+can reference a single page and rectangle. A comparison board can combine
+several crops, captions and an earlier reviewer's annotations. The migration
+preserves the recorded observations and checks the reconstructed view before
+retiring the archived copy. Original screenshots of a volunteer review session
+document a separate event and remain in the review evidence.
+
+The [migration log](PROGRESS-SCAN-RESTORATION.md#march-and-november-1984-shared-page-migration)
+records article verification, physical retirement counts and the historical
+images still present in each archive.
+
 ## Measured problem
 
 The [baseline](metadata/catalog/preservation/archive-storage-baseline-2026-11-19.json)

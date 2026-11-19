@@ -1,6 +1,7 @@
 """Resolve historical scan image paths through qualified page recipes and source pins."""
 import argparse
 from collections import defaultdict
+from functools import lru_cache
 import json
 from pathlib import Path
 import shutil
@@ -27,7 +28,23 @@ def historical_path(volume, name):
         path = safe_path(root, name)
         if path.is_file():
             return path
+    index = volume / 'evidence/storage-migration/image-bindings.json'
+    if index.is_file():
+        record = indexed_paths(index, index.stat().st_mtime_ns).get(name)
+        if record is not None:
+            folder = ROOT / 'work/scan-restoration' / (volume.name + '-migration') / 'replayed-inputs'
+            target = folder / (record['sha256'] + Path(name).suffix)
+            if not target.is_file() or digest(target) != record['sha256']:
+                restore(record, target)
+            return target
     raise FileNotFoundError(f'Missing historical input in {volume.name}: {name}')
+
+
+@lru_cache(maxsize=2)
+def indexed_paths(index, revision):
+    """Refresh the in-process lookup when a new retirement journal is published."""
+    return {name: record for record in read(index)['assets'] for name in record['paths']}
+
 
 
 def binding_index(volume):

@@ -20,6 +20,12 @@ conversion. The March and November frame verifiers reproduced all 4,336 and
 2,588 candidate historical PNGs respectively, byte for byte. These counts
 describe historical views, which can recur across several revisions.
 
+The migration tools can reopen a retired historical input by reconstructing
+it under `work/` when the local rollback is unavailable. The documented
+November page 184 map matched its old hash in that configuration. Two November
+multi-page lookup sheets also reproduced from their canonical scans. The
+storage-layout and reader fixture tests passed all 12 checks.
+
 Both native volume exports were rebuilt after the old package trees were moved
 out of the archive. Each reproduced the manifest from its pre-cutover shared-page
 build. The 38 March and 34 November article checkpoints are linked below.
