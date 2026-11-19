@@ -41,7 +41,7 @@ Fifty article checkpoints were committed together between 15:22:17 and
 | 0010 | 1분의 세월 | 43–47 | 112 files matched in independent builds. Compared pages 43–47, including the city menu, map DATA and clock subroutines. |
 | 0011 | 체이스(CHASE) | 48–49 | 38 files matched in independent builds. Corrected the sixth-level instructions against page 49 and verified the revised article in two volume builds. |
 | 0012 | 자동차 경주 | 50–51 | 54 files matched in independent builds. Corrected the extra note in line 900 against page 51. Verified the correction in two volume builds. |
-| 0013 | 포커 게임 | 52–59 | 196 files matched in independent builds. |
+| 0013 | 포커 게임 | 52–59 | 196 files matched in independent builds. Corrected the line 3760 call target and line 3210 message against the listing. Verified two independent volume builds. |
 | 0014 | 황금풍뎅이의 비밀 | 60–67 | 139 files matched in independent builds. |
 | 0015 | 싱글이 토끼 | 68–71 | 120 files matched in independent builds. |
 | 0016 | 사각형 게임 DOTS | 72–75 | 98 files matched in independent builds. |

@@ -315,6 +315,56 @@
       "text_blocks": 13,
       "figures": 1,
       "review": "Compared the FC-100 controls, photograph and both listing pages. Page 51 shows two consecutive c notes after fed in the PLAY string at line 900. Removed one extra c from the transcription and checked the score thresholds, dotted TO.1000 and final four DATA rows against the print. The operator at line 610 remains qualified."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0013",
+      "title": "포커 게임",
+      "native_manifest_sha256": "89b02d65430ca35cdbe589440736ea38d6138fbb411144639cdf389a7dd7fe96",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-052.jpg",
+          "sha256": "9e91a649aabf486b1ca6e9c4918520766f9061b292fbde99466e43e2de769073",
+          "bytes": 9970572
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-053.jpg",
+          "sha256": "39bf5c6da2979844ae2632529b160171bd5924f30b309067bfecc3147cebc86d",
+          "bytes": 11551442
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-054.jpg",
+          "sha256": "1b36c96e48e3e463c02a412c92f745a6506b6bf97fa83f1b2ca8064af417f8d1",
+          "bytes": 7338994
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-055.jpg",
+          "sha256": "b3a49ac2898d4777e2b16462392fc842e3c2ce57490c562ce10c9b54d7cbce09",
+          "bytes": 7344954
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-056.jpg",
+          "sha256": "89f3d71daafed4b77e068a3b6f2d3f73a1aa1a9cab375f6e687a82d1662920c2",
+          "bytes": 7091183
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-057.jpg",
+          "sha256": "c970a42fb15f9de3d8a6e89bc3060c88df5cdba3185921289960313a164b63fe",
+          "bytes": 7993510
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-058.jpg",
+          "sha256": "633e3332220a89ed7c00233020b6eeead8d0dd56ee1876afa86f6d39b803a579",
+          "bytes": 7088493
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-059.jpg",
+          "sha256": "e5cc3994ccc73378ab7fcc6942f2d02b1aabf11782cf306df2512c7b2a46bac5",
+          "bytes": 7684866
+        }
+      ],
+      "text_blocks": 67,
+      "figures": 3,
+      "review": "Compared the eight pages, eight hand descriptions, 410 numbered statements, variable glossary, and final flowchart. On page 58 line 3760 calls 1960, the start of the face-name tests on page 56. Corrected the target and removed the obsolete claim that it calls RETURN at 1940. Restored the space before the comma in the line 3210 message. The repeated 54-card count on page 59 is printed."
     }
   ]
 }
