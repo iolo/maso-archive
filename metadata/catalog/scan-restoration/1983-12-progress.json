@@ -25,7 +25,13 @@
   },
   "toc_entries": 56,
   "article_entries": 51,
-  "selected_articles": [],
+  "selected_articles": [
+    {
+      "path": "archive/scans/1983-12/packages/whole-issue/0051.json",
+      "sha256": "e8515c5bcbfde7d6db6e2c2a6e459932f1ea04bc1bc279d424baa0239b41b140",
+      "bytes": 4634
+    }
+  ],
   "headings": [
     {
       "path": "archive/scans/1983-12/restoration/whole-issue/headings/maso-1983-12-toc-0008-validation.json",
@@ -105,7 +111,6 @@
     "maso-1983-12-toc-0047",
     "maso-1983-12-toc-0048",
     "maso-1983-12-toc-0049",
-    "maso-1983-12-toc-0051",
     "maso-1983-12-toc-0052",
     "maso-1983-12-toc-0053",
     "maso-1983-12-toc-0054",
@@ -160,7 +165,6 @@
     "maso-1983-12-toc-0047",
     "maso-1983-12-toc-0048",
     "maso-1983-12-toc-0049",
-    "maso-1983-12-toc-0051",
     "maso-1983-12-toc-0052",
     "maso-1983-12-toc-0053",
     "maso-1983-12-toc-0054",

@@ -6,7 +6,11 @@ Updated 2026-11-19. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 The archive holds one reference page set. Restoration reuses generated crops under `work/`. The issue ledger accounts for 236 scans, five directory headings, four covers and 24 other reviewed full-page images. The [issue inventory](metadata/catalog/scan-restoration/1983-12-progress.json) records package checksums and outstanding entries.
 
-**0 of 51 readable article packages recorded in Git.**
+**1 of 51 readable article packages recorded in Git.**
+
+| TOC | Article | Pages | Checkpoint |
+| --- | --- | --- | --- |
+| 0051 | 편집자 노트 | 11 | Verified pilot export and regenerated region crops. |
 
 **M59 accepts the native ending on 224–227 of 도형정의표의 정복** in two matching
 **108-file exports**. All 33 crops, 22 recognition bindings, 7,119 native records
