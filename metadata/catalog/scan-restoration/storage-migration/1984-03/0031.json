@@ -1,0 +1,36 @@
+{
+  "volume": "1984-03",
+  "toc_entry_id": "maso-1984-03-toc-0031",
+  "title": "컴퓨터의 마담 뚜 인터페이스",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-03/packages/issue-whole-r01/articles/maso-1984-03-toc-0031/manifest.json",
+    "sha256": "3a2ae8aea36ca9d749fae8678ed516e96df138a92e2b736d97e17b47cf94a50f",
+    "bytes": 49809
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-03/packages/whole-issue/0031.json",
+    "sha256": "c628372fb1d47330b5b05d2ec7a7ad47161ff13d272d2c530343581d996f37e7",
+    "bytes": 37103
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "cb08f6c467873fe8438a31b651d7ad59addfb75edc56febb5809891e8386216d",
+    "bytes": 29020
+  },
+  "native_manifest_sha256": "c66a68315a16a772045d6f15f636890aa0f9cc54853aec07694b8a3a74b22be9",
+  "zip_receipt": {
+    "path": "archive/scans/1984-03/evidence/storage-migration/articles/0031/zip-members.json",
+    "sha256": "6ac0100f89ffe7d77a171e86c7fe6853a6db1b9e33c35a8aa0e29d9951754996",
+    "bytes": 96658
+  },
+  "counts": {
+    "pages": 8,
+    "regions": 71,
+    "source_crops": 71,
+    "raw_ocr_records": 59,
+    "historical_containers": 3,
+    "verified_zip_members": 506
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}
