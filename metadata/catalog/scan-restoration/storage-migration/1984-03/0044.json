@@ -1,0 +1,36 @@
+{
+  "volume": "1984-03",
+  "toc_entry_id": "maso-1984-03-toc-0044",
+  "title": "공모결과 발표",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-03/packages/issue-whole-r01/articles/maso-1984-03-toc-0044/manifest.json",
+    "sha256": "9e31a79882071daea55ab1a02f5430bac965e39aec4df6e8e258bb3600574624",
+    "bytes": 5455
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-03/packages/whole-issue/0044.json",
+    "sha256": "529ca9a8f1739482ef61ba1ccd290bc4300b104f6b1e0aea4c7eec914b11de2f",
+    "bytes": 4935
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "fb24c2e70318e1a180803fc7d3fc0c37078fe9be5c164790c8c3f2b4af491413",
+    "bytes": 2846
+  },
+  "native_manifest_sha256": "b58511a9aa72f68cc6164db9e9ab9b496a0405a59a47f9d603b4ba2be9b7e0ae",
+  "zip_receipt": {
+    "path": "archive/scans/1984-03/evidence/storage-migration/articles/0044/zip-members.json",
+    "sha256": "bc36485af8e0f8a677fd2c937f0e538d702f37036f773b8d10bf214e885e2ea5",
+    "bytes": 4660
+  },
+  "counts": {
+    "pages": 1,
+    "regions": 6,
+    "source_crops": 6,
+    "raw_ocr_records": 6,
+    "historical_containers": 1,
+    "verified_zip_members": 25
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}

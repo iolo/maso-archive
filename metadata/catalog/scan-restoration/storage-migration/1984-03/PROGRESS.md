@@ -41,3 +41,4 @@ Each entry records a checked article conversion and native rebuild.
 | 0041 | 디버깅 룸 | 19 | 65 | [Article receipt](0041.json) |
 | 0042 | Q&A | 56 | 213 | [Article receipt](0042.json) |
 | 0043 | 광고색인 | 5 | 15 | [Article receipt](0043.json) |
+| 0044 | 공모결과 발표 | 6 | 25 | [Article receipt](0044.json) |
