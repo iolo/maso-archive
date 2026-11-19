@@ -1,0 +1,36 @@
+{
+  "volume": "1984-03",
+  "toc_entry_id": "maso-1984-03-toc-0015",
+  "title": "베이직 강좌",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-03/packages/issue-whole-r01/articles/maso-1984-03-toc-0015/manifest.json",
+    "sha256": "39d0087eff1944a1b0ad2a5f4a5c2f51d86e75f0fe12d1975c397bcbe8b8d33f",
+    "bytes": 26682
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-03/packages/whole-issue/0015.json",
+    "sha256": "afa051e283627a728e4b3b0cb01a129dbe581504ba0a9f876833fcdb41e206dc",
+    "bytes": 20343
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "5437a7b5c2f052ba8f97c59ef243e54b1948c59a027babdd0c5d1ae72b50bef8",
+    "bytes": 17422
+  },
+  "native_manifest_sha256": "672024944901b5894f25ef80587f30baebf62085404127eb843b7fd99cc3f791",
+  "zip_receipt": {
+    "path": "archive/scans/1984-03/evidence/storage-migration/articles/0015/zip-members.json",
+    "sha256": "b2da890963f2c1edc7e229251155a6f2d1183878c73f8f5d7a92ac992632efa7",
+    "bytes": 27154
+  },
+  "counts": {
+    "pages": 6,
+    "regions": 41,
+    "source_crops": 41,
+    "raw_ocr_records": 36,
+    "historical_containers": 1,
+    "verified_zip_members": 150
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}
