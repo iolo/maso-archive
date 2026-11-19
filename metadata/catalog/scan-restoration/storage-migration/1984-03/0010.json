@@ -1,0 +1,36 @@
+{
+  "volume": "1984-03",
+  "toc_entry_id": "maso-1984-03-toc-0010",
+  "title": "영어 단어 퍼즐 게임",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-03/packages/issue-whole-r01/articles/maso-1984-03-toc-0010/manifest.json",
+    "sha256": "c439c22f04069770f9b9a7a9a060a5ac178704d26222be7001a8af9fc32c29ff",
+    "bytes": 9172
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-03/packages/whole-issue/0010.json",
+    "sha256": "125eda20fc39ee4422ccc5b0752b1f3c0d26830d807d830d7cdf037217e4705d",
+    "bytes": 7492
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "b731d82ed8aeeec3b633a0e97464d0f2e494fe3c29856474ac2961ac269b95a6",
+    "bytes": 7664
+  },
+  "native_manifest_sha256": "78a3194db4b877144fe77b8719dc5c1a348834e90f66f535f38c96c28b2d4676",
+  "zip_receipt": {
+    "path": "archive/scans/1984-03/evidence/storage-migration/articles/0010/zip-members.json",
+    "sha256": "6243241af6f2af3373085cccdfd0dd0d05cb48a8be30c9c816711072f246d042",
+    "bytes": 8615
+  },
+  "counts": {
+    "pages": 4,
+    "regions": 13,
+    "source_crops": 13,
+    "raw_ocr_records": 11,
+    "historical_containers": 1,
+    "verified_zip_members": 47
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}
