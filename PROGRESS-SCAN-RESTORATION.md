@@ -4,6 +4,16 @@ Updated 2026-11-19. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 ## December 1983 volume
 
+On November 19 the local volunteer reader was built from `issue-r18`. Its
+review queue contains 50 readable articles and one partial article. The reader
+checker verified 56 contents entries, 51 article texts, 33 listings, 215 media
+records and the cover thumbnail. A Chromium check compared the editorial's
+left-column transcription, review note and raw OCR with its package and
+loaded the source crop. A test review note survived a reload and downloaded
+as JSON. Article 0028 displayed its partial status. The
+[local review instructions](docs/READING-ROOM.md#december-1983-local-volunteer-preview)
+include the queue, a direct comparison link and the restart command.
+
 The [article proofreading record](metadata/catalog/scan-restoration/1983-12-article-proofreading.json) identifies the source pages and the exact package checked for each article in the current pass.
 
 The archive holds one reference page set. Restoration reuses generated crops under `work/`. The volume ledger accounts for 236 scans, five directory headings, four covers and 24 other reviewed full-page images. The [volume inventory](metadata/catalog/scan-restoration/1983-12-progress.json) records package checksums and outstanding entries.

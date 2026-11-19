@@ -3,6 +3,13 @@ import { renderToStaticMarkup } from 'react-dom/server'
 import { regionalReview, ScanText, type CorrectionDocument } from './ScanRegionReview'
 
 describe('human scan review', () => {
+  it('reads the text and review note for a shared-page scan region', () => {
+    const source = { records: [{ id: 'left', corrected_text: '부', review_note: 'Continues in right column.' }] }
+    const region = regionalReview(source, 'left')
+    expect(region.text).toBe('부')
+    expect(region.notes).toEqual(['Continues in right column.'])
+    expect(regionalReview(source, 'right').text).toBeUndefined()
+  })
   it('selects only the requested assembled region and its original notes', () => {
     const source: CorrectionDocument = {
       regional_transcription: { 'a-r1': 'first', 'b-r1': 'second' },

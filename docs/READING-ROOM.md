@@ -26,6 +26,32 @@ copies at whole-migration cutover. Remove the transitional Worker filename block
 then; retain upload exclusions. This cleanup is deferred, not a request to delete
 current files or R2 objects now. See [the storage plan](../PLAN-ARCHIVE-STORAGE.md).
 
+## December 1983 local volunteer preview
+
+Open the [December review queue](http://127.0.0.1:4195/#/review?issue=maso-1983-12)
+or the [volume contents](http://127.0.0.1:4195/#/issues/maso-1983-12).
+The preview uses the 51 article packages in `issue-r18`, including the partial
+article 0028. The [editorial on page 11](http://127.0.0.1:4195/#/articles/scan-maso-1983-12-toc-0051?region=p011-left)
+opens directly to the left column, its corrected transcription and its OCR.
+Review notes are saved in the current browser. Download the JSON to keep or
+share a copy. Use the same hostname and port to resume locally saved notes.
+
+To restart the existing preview from the repository root, run
+
+```sh
+python3 -m http.server 4195 --bind 127.0.0.1 --directory dist/reading-room-volunteer-1983-12
+```
+
+To reproduce the preview in a fresh output directory, run
+
+```sh
+reader=work/reading-room/december-1983-rebuild
+PYTHONPATH=src:. .venv/bin/python -m tools.reading_room.scan_volume \
+  --volume work/scan-restoration/1983-12-whole/issue-r18 --output "$reader/data"
+make build-volunteer-reading-room VOLUNTEER_OUTPUT="$reader" VOLUNTEER_BASE=./
+make check-volunteer-reading-room VOLUNTEER_OUTPUT="$reader" PYTHON=.venv/bin/python
+```
+
 ## November 1984 review preview through R52 — November 16, 2026
 
 The latest local preview is `dist/reading-room-scans-1984-11-r52/`:

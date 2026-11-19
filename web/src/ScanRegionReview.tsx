@@ -3,7 +3,7 @@ import { sourceUrl, type ArticleDoc } from './data'
 
 export type CorrectionDocument = {
   regional_transcription?: Record<string, string>
-  records?: { id: string; raw_ocr?: { path: string } | null; human_acceptance?: string }[]
+  records?: { id: string; raw_ocr?: { path: string } | null; human_acceptance?: string; corrected_text?: string; review_note?: string }[]
   source_review_notes?: { region_id: string; note: string }[]
   text_review_items?: { region_id?: string; note?: string }[]
   unresolved_text?: { region_id?: string; note?: string }[]
@@ -14,14 +14,16 @@ export type CorrectionDocument = {
 export function regionalReview(data: CorrectionDocument, regionId: string) {
   const identity = data.identity_map?.find(r => r.kind === 'region' && r.id === regionId)
   const original = identity && data.segments?.find(s => s.name === identity.source_segment)?.original_metadata
+  const record = data.records?.find(r => r.id === regionId)
   const notes = [
+    record?.review_note,
     ...(data.source_review_notes || []).filter(r => r.region_id === regionId).map(r => r.note),
     ...(original?.source_review_notes || []).filter(r => r.region_id === identity?.source_id).map(r => r.note),
     ...(data.text_review_items || []).filter(r => r.region_id === regionId).map(r => r.note),
   ].filter((n): n is string => typeof n === 'string')
   return {
-    text: data.regional_transcription?.[regionId],
-    record: data.records?.find(r => r.id === regionId),
+    text: data.regional_transcription?.[regionId] ?? record?.corrected_text,
+    record,
     notes: [...new Set(notes)],
     uncertainties: [...new Set((data.unresolved_text || []).filter(r => r.region_id === regionId).map(r => r.note).filter((n): n is string => typeof n === 'string'))],
   }
