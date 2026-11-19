@@ -56,7 +56,7 @@ Fifty article checkpoints were committed together between 15:22:17 and
 | 0052 | 정보레이다 | 86–89 | 143 files matched in independent builds. Checked all 13 news items, the two terminal specifications, the three relocation notices and the page 89 advertisement boundary. |
 | 0033 | 별자리 공부 | 135–139 | 81 files matched in independent builds. |
 | 0053 | Q&A | 181–183 | 144 files matched in independent builds. |
-| 0034 | 파스칼 프로그래밍 2 | 140–144 | 248 files matched in independent builds. |
+| 0034 | 파스칼 프로그래밍 2 | 140–144 | 248 files matched in independent builds. Checked the record fields, eight watch subsets, factorial example and RRED/PRED mismatch against the five pages. |
 | 0035 | 마이크로 컴퓨터 그래픽2 | 145–154 | 273 files matched in independent builds. |
 | 0037 | 인보이스 작성이라면 | 156–159 | 67 files matched in independent builds. |
 | 0040 | 마이크로 캘크 | 174–176 | 99 files matched in independent builds. |

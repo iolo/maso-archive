@@ -870,6 +870,41 @@
       "text_blocks": 102,
       "figures": 2,
       "review": "Compared the six questions about translating a BASIC program, five special cases, source examples and closing debugging advice on pages 128–133. The page 133 debugging paragraph breaks after 험 and resumes with 를. The restored text preserves that printed wording. Verified the two line-100 labels and decimal comma on page 131 and the printed A<28 and AI$ on page 133."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0034",
+      "title": "파스칼 프로그래밍 2",
+      "native_manifest_sha256": "2c942e6f1fde6dbfa33d0275b9e7a83f0b2e80b1f0a5bd7ce0b4804e30a3b329",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-140.jpg",
+          "sha256": "80ac6cab728884a549c43069fdb7234dddd6fe729b8be6c78c99ca9b4a7ce77e",
+          "bytes": 8059658
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-141.jpg",
+          "sha256": "14ffb580feb51288eea8ad34463e245ff4acbd2d99002d26b6cf100eec258283",
+          "bytes": 7450927
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-142.jpg",
+          "sha256": "bb47c3d93f4e7d0832ae7a2203f330f2fe823b5ffff24cd46b77ecbd42929156",
+          "bytes": 7155255
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-143.jpg",
+          "sha256": "73d10f9c7cff74919d3d4589831599f765b719afb821962fa3e218b35fbd9b7c",
+          "bytes": 7646799
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-144.jpg",
+          "sha256": "3fe191535372c4ffc0e0bdc6fc1808e2cfb26cc1e18ce746092876b0d984af19",
+          "bytes": 7584863
+        }
+      ],
+      "text_blocks": 78,
+      "figures": 3,
+      "review": "Compared pages 140–144, including the facing-page cartoon, seven colors in RAINBOW, the calendar and person fields, all eight watch subsets, the recursive factorial of 5 and the five section headings. Confirmed the printed mame/name and omega/rolex differences. Section 4 prints RRED over examples using PRED. The pointer passage refers to KI CHA DA and the illustration below is a pig at a monitor."
     }
   ]
 }
