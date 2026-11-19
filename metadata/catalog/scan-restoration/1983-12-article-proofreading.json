@@ -365,6 +365,56 @@
       "text_blocks": 67,
       "figures": 3,
       "review": "Compared the eight pages, eight hand descriptions, 410 numbered statements, variable glossary, and final flowchart. On page 58 line 3760 calls 1960, the start of the face-name tests on page 56. Corrected the target and removed the obsolete claim that it calls RETURN at 1940. Restored the space before the comma in the line 3210 message. The repeated 54-card count on page 59 is printed."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0014",
+      "title": "황금풍뎅이의 비밀",
+      "native_manifest_sha256": "eb12b525fff964f026b98d46ee0172b9362fc81feb6fec089d142bddbb7e5980",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-060.jpg",
+          "sha256": "e476f8bc14d554e1953850ed9735365a0e0e7c9a33bea1e6279c6aa4061b792d",
+          "bytes": 8876214
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-061.jpg",
+          "sha256": "09019663ba7487cc2cf638796ae3338e2b87b777d38063fc8b158750549b5a69",
+          "bytes": 8607862
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-062.jpg",
+          "sha256": "5daa3b8ec51268e07687fcf86cf448acbcb581b5f1a60cf76fc5af84b592ca57",
+          "bytes": 7470758
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-063.jpg",
+          "sha256": "b8c406ab14b9c2267d0f8c30387b09a4cde1b13383b1c22d3ef4023edd3486dc",
+          "bytes": 7926987
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-064.jpg",
+          "sha256": "67c25ddafbb7063dc15dd34403b6c689729dc4b7436af6147856f39c389ef193",
+          "bytes": 6956201
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-065.jpg",
+          "sha256": "5b23ddcb20797fe541d5b7e91bb259805540b772b89f08f7d6c16816ef2e7134",
+          "bytes": 7868731
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-066.jpg",
+          "sha256": "3fe99e2446de0afd451a9682aec4cf5a2db75d45f4dd0db913f5d08fb88cc45c",
+          "bytes": 6986536
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-067.jpg",
+          "sha256": "0d5103ce85cfc972b3617fa59af14512854d6253f734905ddab1227e6c5a0ae8",
+          "bytes": 7665416
+        }
+      ],
+      "text_blocks": 63,
+      "figures": 2,
+      "review": "Compared the explanation, three platform listings and the printed two-player session across pages 60–67. Corrected 기의 to 기억 in the page 61 sentence about storing a code in the array. The Apple and SPC-1000 versions print line 580; the FC-100 scan jumps from 570 to 590. The final decode on page 64 reads LOVE ME. Table 1 is referenced on page 61 and remains unavailable in these pages."
     }
   ]
 }
