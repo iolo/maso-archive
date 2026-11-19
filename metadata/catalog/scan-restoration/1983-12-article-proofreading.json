@@ -795,6 +795,26 @@
       "text_blocks": 65,
       "figures": 7,
       "review": "Read the 13 news items across pages 86–89, including the MALUM and terminal reports that continue at the tops of the next pages. The two terminals have different printed dimensions: LINK 150 is 80 by 24 and JP-3000 KE is 80 by 25. Checked the 980,000-won JP price, the four-city exhibition itinerary, three office moves and the boundary above the separate book advertisement."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0030",
+      "title": "연립 방정식",
+      "native_manifest_sha256": "fc563f78e906ec1d3f0b892bf26cdbeb07bfeb1d1c912524f7db643631ad784c",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-126.jpg",
+          "sha256": "990c4f373f80cc054b3ccb1776417771c6ae99a456507d7c340af5852a28f6d2",
+          "bytes": 5780184
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-127.jpg",
+          "sha256": "3d20127192a64c4f223398ae79742fb3a9d2ec81ee19ce1ce5a377931777527a",
+          "bytes": 8153808
+        }
+      ],
+      "text_blocks": 16,
+      "figures": 4,
+      "review": "Compared the three equation displays and the flowchart on page 126 with the listing on page 127. The first equation ends in unsubscripted d, and the return path on the flowchart reads END. Line 290 visibly stops at ;TAB(0. Line 410 ends in NEXT A: and the terminal colon has been restored. The prose asks for all coefficients first, while lines 160–210 read a constant after each row."
     }
   ]
 }
