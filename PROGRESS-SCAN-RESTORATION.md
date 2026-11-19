@@ -58,7 +58,7 @@ The archive holds one reference page set. Restoration reuses generated crops und
 | 0047 | 컴퓨터가 다이얼을 돌려주는 자동전화기 | 214–216 | 65 files matched in independent builds. Verified 87 BASIC lines and four directory entries against the sample sessions. |
 | 0049 | 특별레포트 : 한글 베이직의 구현 중간보고 | 184–190 | 114 files matched in independent builds. Checked 107 distinct commands across 108 rows on two pages. |
 | 0039 | UNIX 2 | 165–173 | 222 files matched in independent builds. Checked ten sections, 17 text joins and 14 illustrations. |
-| 0028 | 지울 수 없는 행 | 120–121 | 41 files matched in independent builds. Partial reading with an explicit gap on pages 120–121. |
+| 0028 | 지울 수 없는 행 | 120–121 | All 45 files in revision 2 matched in independent builds. The partial reading now includes the paragraph on BASIC line storage. |
 | 0043 | 한글 워드프로세서의 설계 | 192–203 | All 199 files matched across three builds. Five sections, 763 printed assembly lines and the 4,096-byte character ROM are searchable. |
 | 0048 | Z80 에뮬레이터의 제작 | 217–227 | All 212 files matched across three builds, including 17 numbered figures, two printed tables and nine references. |
 
@@ -69,6 +69,11 @@ Figure 7 continues across six pages. The [assembly transcription](archive/scans/
 The [article 0043 rebuild](archive/scans/1983-12/evidence/whole-issue/replay-0043.json) compared all 199 files and checked that the exported code blocks reproduce both archived listings. It also checked 26 keyboard assignments, 28 character codes, six doubled-letter entries and all 17 rows of the syllable composition table.
 
 The [article 0048 rebuild](archive/scans/1983-12/evidence/whole-issue/replay-0048.json) checked both eight-row truth tables against the printed buffer-control outputs and verified all five troubleshooting cases. The original drawings preserve the signal timing, wiring and inversion marks.
+
+Revision 2 of article 0028 adds the six lines at the foot of page 120 explaining
+why a colon between BASIC statements saves four bytes. Both builds preserved all
+15 earlier reading blocks. The remaining gap on pages 120–121 covers the monitor
+procedures. See the [article revision check](archive/scans/1983-12/evidence/whole-issue/replay-0028-r02.json).
 
 The issue rebuild command materialized 49 article packages from compact manifests,
 the two original pilot articles from their checkpoint, and all four covers. Every
