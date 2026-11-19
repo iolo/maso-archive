@@ -1535,6 +1535,26 @@
       "text_blocks": 139,
       "figures": 19,
       "review": "Compared the eleven source pages and figure sequence, including the rotated schematics and three timing diagrams. Checked the two eight-row truth tables, five diagnostic cases and nine reference entries. Figure 8 prints CUT and Figure 13 captions the NMI flowchart NNI. Both are preserved."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0028",
+      "title": "지울 수 없는 행",
+      "native_manifest_sha256": "bc1245d12c154fd26e77c29aab27c94c5ee44ca94e73db4f793753d5b8448bdc",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-120.jpg",
+          "sha256": "2d140cd04af01ff1c53e1d4471ad0320fb190b0d03bbedb0936861ab3039fa8c",
+          "bytes": 6795523
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-121.jpg",
+          "sha256": "9628d72f1f20bfb1931abc7e7fa61a56d225dc1b5baa8dc147665dd9fe832649",
+          "bytes": 7368339
+        }
+      ],
+      "text_blocks": 16,
+      "figures": 0,
+      "review": "Partial review only. Compared all sixteen retained blocks with their nine source regions, including the editorial credit, ordinary four-line BASIC example, line-storage paragraph and discussion of token and ASCII tables. The procedural material identified in the package gap is outside this review."
     }
   ]
 }
