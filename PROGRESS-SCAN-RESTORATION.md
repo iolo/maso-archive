@@ -6,7 +6,7 @@ Updated 2026-11-19. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 The archive holds one reference page set. Restoration reuses generated crops under `work/`. The issue ledger accounts for 236 scans, five directory headings, four covers and 24 other reviewed full-page images. The [issue inventory](metadata/catalog/scan-restoration/1983-12-progress.json) records package checksums and outstanding entries.
 
-**43 of 51 readable article packages recorded in Git.**
+**44 of 51 readable article packages recorded in Git.**
 
 | TOC | Article | Pages | Checkpoint |
 | --- | --- | --- | --- |
@@ -53,6 +53,60 @@ The archive holds one reference page set. Restoration reuses generated crops und
 | 0041 | VisiCalc 활용 2 | 177–180 | 125 files matched in independent builds. |
 | 0038 | 주차장 관리 | 160–164 | 89 files matched in independent builds. |
 | 0045 | 리얼 타임 클럭 인터페이스 | 208–209 | 47 files matched in independent builds. |
+| 0046 | 버스란 무엇인가? | 210–213 | 94 files matched in independent builds. |
+
+### Earlier December checks
+
+At the 44-article checkpoint, the seven most recent articles rebuilt from the issue pages with an empty crop
+cache. All 794 files matched the two earlier builds byte for byte.
+The invoice example totals 52,650,000. The parking screens show a stay of
+2 hours 9 minutes and a fee of 1,500 won. The bus article preserves the eight
+printed IEEE-488 signal definitions and records the reference to a second
+table that does not appear on its four pages. See the
+[graphics, invoice and spreadsheet checks](archive/scans/1983-12/evidence/whole-issue/replay-0035-0037-0040-0041.json),
+[parking and clock checks](archive/scans/1983-12/evidence/whole-issue/replay-0038-0045.json)
+and [bus article checks](archive/scans/1983-12/evidence/whole-issue/replay-0046.json).
+
+At the 37-article checkpoint, eight articles rebuilt
+from the shared page scans with an empty crop cache. All 1,265 files
+matched their earlier exports byte for byte. The news department preserves 13
+briefs, and the reader column preserves seven exchanges and both schematics.
+The constellation program preserves 259 numbered lines and all 40 answer
+choices. Two cursor positions at lines 350 and 400 remain unreadable.
+The Pascal article preserves the two-page opening cartoon and 18 code examples.
+See the [systems, education, mathematics, BASIC and news checks](archive/scans/1983-12/evidence/whole-issue/replay-0027-0029-0030-0031-0052.json),
+[constellation and reader-column checks](archive/scans/1983-12/evidence/whole-issue/replay-0033-0053.json)
+and [Pascal checks](archive/scans/1983-12/evidence/whole-issue/replay-0034.json).
+
+At the 29-article checkpoint, the five games on pages
+60–85, the educational programming article on pages 92–99 and the keyboard
+picture program on pages 100–101 had verified exports. Rebuilding these
+seven articles with empty crop caches reproduced all 887 files byte for byte.
+The Hi-Q printout retains the physical page order and records the order of play
+(81, 80, 82). The keyboard program’s exclamation mark matches its printed grid
+in all 35 cells. See the [cipher and rabbit listings](archive/scans/1983-12/evidence/whole-issue/replay-0014-0015.json),
+[DOTS rebuild](archive/scans/1983-12/evidence/whole-issue/replay-0016.json),
+[Hi-Q and log game rebuilds](archive/scans/1983-12/evidence/whole-issue/replay-0017-0018.json),
+[printed game checks](archive/scans/1983-12/evidence/whole-issue/printed-game-checks-0016-0018.json)
+and [educational program checks](archive/scans/1983-12/evidence/whole-issue/replay-0020-0021.json).
+
+The introduction and all
+six articles in the interface feature on pages 12–37 are restored. The five
+articles on pages 40–59 preserve 869 numbered program lines, including the
+SPC-1000 world clock's map coordinates and the FC-100 racing game's 48
+machine-code bytes. All five section headings, four covers and 24 other full-page
+images have review records. Seven articles were still outstanding at that checkpoint.
+The [December inventory and selections](metadata/catalog/scan-restoration/1983-12-progress.json)
+identify the canonical scans, compact packages and outstanding articles.
+At the 22-article checkpoint, rebuilding the six most recent articles from their compact manifests with
+an empty crop cache for each reproduced all 713 files byte for byte. See the
+[printer, Life, world-clock and Chase results](archive/scans/1983-12/evidence/whole-issue/replay-0006-0009-0010-0011.json),
+[racing results](archive/scans/1983-12/evidence/whole-issue/replay-0012.json)
+and [poker results](archive/scans/1983-12/evidence/whole-issue/replay-0013.json).
+At the 15-article checkpoint, rebuilding the 13 articles after the pilot with an empty
+crop cache reproduced 831 native files. Across three sampled pages, 25
+regenerated crops matched the OCR input crops pixel for pixel. See the
+[rebuild and crop comparison record](archive/scans/1983-12/evidence/whole-issue/page-store-replay-15.json).
 
 **M59 accepts the native ending on 224–227 of 도형정의표의 정복** in two matching
 **108-file exports**. All 33 crops, 22 recognition bindings, 7,119 native records
