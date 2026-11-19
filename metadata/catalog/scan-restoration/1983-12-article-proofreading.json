@@ -1275,6 +1275,31 @@
       "text_blocks": 50,
       "figures": 3,
       "review": "Checked seven questions, their answers, both circuit diagrams and the question that crosses the page 181/182 boundary. The six-line renumbering example preserves its branch by changing THEN 20 to THEN 40. The menu prints SELELT ONE. Read the D/A question signature from page 183 as 신 득수."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0044",
+      "title": "마이크로 컴퓨터의 한글 구현방법 I",
+      "native_manifest_sha256": "587b377c5a64f9103d4aa2a3bbf988d7acf4551d6ddb64652d66462fc7a1486f",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-204.jpg",
+          "sha256": "bd0dcc495e542f717b978720204b28f5bee078625acf51839adeab0c07dfcdc0",
+          "bytes": 6490240
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-205.jpg",
+          "sha256": "b082bdb79e3c30fe02cd378a3fc0cd64373aa2b05b36116baa41b3d2237e5b27",
+          "bytes": 7933864
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-206.jpg",
+          "sha256": "6f9a89f5eb046de9c1a238b99cff4e8dc22d876200d701bff19862180f97f0ca",
+          "bytes": 7968466
+        }
+      ],
+      "text_blocks": 48,
+      "figures": 3,
+      "review": "Compared all three pages with the six-part outline, two 14-by-16 ㄱ grids and the decomposed example 이것은 예제입니다. The first grid is labeled 초성 and the second 종성. Checked the ambiguous ㄱ before the following ㅓ in the example and the printed CTRL-K/CTRL-E distinction. The article places 20 by 12 Hangul characters on 280 by 192 dots, versus 40 by 24 text characters. The reference to 표 1 has no matching table on these pages."
     }
   ]
 }

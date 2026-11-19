@@ -64,7 +64,7 @@ Fifty article checkpoints were committed together between 15:22:17 and
 | 0038 | 주차장 관리 | 160–164 | 89 files matched in independent builds. Checked five screens, the flowchart and both listing pages. Independently reproduced the 1,500-won example for space 47. |
 | 0045 | 리얼 타임 클럭 인터페이스 | 208–209 | 47 files matched in independent builds. Checked both illustrations, four BASIC lines, three time formats, four disk utilities and the page 209 advertisement boundary. |
 | 0046 | 버스란 무엇인가? | 210–213 | 94 files matched in independent builds. |
-| 0044 | 마이크로 컴퓨터의 한글 구현방법 I | 204–206 | 67 files matched in independent builds. Checked all 448 cells of the two printed ㄱ grids. |
+| 0044 | 마이크로 컴퓨터의 한글 구현방법 I | 204–206 | 67 files matched in independent builds. Checked all 448 cells of the two printed ㄱ grids. Checked both ㄱ grids, the decomposed sentence and the 20-by-12 Hangul screen calculation. |
 | 0047 | 컴퓨터가 다이얼을 돌려주는 자동전화기 | 214–216 | 65 files matched in independent builds. Verified 87 BASIC lines and four directory entries against the sample sessions. |
 | 0049 | 특별레포트 : 한글 베이직의 구현 중간보고 | 184–190 | 114 files matched in independent builds. Checked 107 distinct commands across 108 rows on two pages. |
 | 0039 | UNIX 2 | 165–173 | 222 files matched in independent builds. Checked ten sections, 17 text joins and 14 illustrations. Checked ten sections, the memory example, the printer and modem discussion, and the labels in the compiler and resource diagrams. |
