@@ -1,0 +1,36 @@
+{
+  "volume": "1984-03",
+  "toc_entry_id": "maso-1984-03-toc-0004",
+  "title": "모래시계",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-03/packages/issue-whole-r01/articles/maso-1984-03-toc-0004/manifest.json",
+    "sha256": "6b56c1426470106ffbbb99f515337ce2e7a38988aab01d7d18ae5bce82dfc990",
+    "bytes": 13277
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-03/packages/whole-issue/0004.json",
+    "sha256": "5763de77d565104ff7626edccf34b2723c3992c5a22c59158ecc73b3ad913352",
+    "bytes": 10700
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "9992738c9a24bc294ef9d7b309aa155250aa21b2b1712548a76c2d0179957fc6",
+    "bytes": 9165
+  },
+  "native_manifest_sha256": "6428cdb5059ccf66a529cc9c10d0a8b23cd1d9378bd6b7704a21dd0b2a56f18f",
+  "zip_receipt": {
+    "path": "archive/scans/1984-03/evidence/storage-migration/articles/0004/zip-members.json",
+    "sha256": "9ea732bf60cb1462365d5fae07a48d8a26596e11c39d7dcb786ae88c2f201d9f",
+    "bytes": 12950
+  },
+  "counts": {
+    "pages": 4,
+    "regions": 18,
+    "source_crops": 18,
+    "raw_ocr_records": 17,
+    "historical_containers": 1,
+    "verified_zip_members": 70
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}
