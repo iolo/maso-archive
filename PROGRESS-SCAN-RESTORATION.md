@@ -6,7 +6,7 @@ Updated 2026-11-19. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 The archive holds one reference page set. Restoration reuses generated crops under `work/`. The issue ledger accounts for 236 scans, five directory headings, four covers and 24 other reviewed full-page images. The [issue inventory](metadata/catalog/scan-restoration/1983-12-progress.json) records package checksums and outstanding entries.
 
-**48 of 51 readable article packages recorded in Git.**
+**48 of 51 readable article packages recorded in Git.** Article 0028 has a verified partial package.
 
 | TOC | Article | Pages | Checkpoint |
 | --- | --- | --- | --- |
@@ -58,6 +58,7 @@ The archive holds one reference page set. Restoration reuses generated crops und
 | 0047 | 컴퓨터가 다이얼을 돌려주는 자동전화기 | 214–216 | 65 files matched in independent builds. Verified 87 BASIC lines and four directory entries against the sample sessions. |
 | 0049 | 특별레포트 : 한글 베이직의 구현 중간보고 | 184–190 | 114 files matched in independent builds. Checked 107 distinct commands across 108 rows on two pages. |
 | 0039 | UNIX 2 | 165–173 | 222 files matched in independent builds. Checked ten sections, 17 text joins and 14 illustrations. |
+| 0028 | 지울 수 없는 행 | 120–121 | 41 files matched in independent builds. Partial reading with an explicit gap on pages 120–121. |
 
 ### Earlier December checks
 
@@ -111,6 +112,8 @@ At the 15-article checkpoint, rebuilding the 13 articles after the pilot with an
 crop cache reproduced 831 native files. Across three sampled pages, 25
 regenerated crops matched the OCR input crops pixel for pixel. See the
 [rebuild and crop comparison record](archive/scans/1983-12/evidence/whole-issue/page-store-replay-15.json).
+
+The [UNIX and partial article replay](archive/scans/1983-12/evidence/whole-issue/replay-0028-0039.json) and the [Hangul display, dialer and Hangul BASIC replay](archive/scans/1983-12/evidence/whole-issue/replay-0044-0047-0049.json) compare fresh builds with both prior exports.
 
 **M59 accepts the native ending on 224–227 of 도형정의표의 정복** in two matching
 **108-file exports**. All 33 crops, 22 recognition bindings, 7,119 native records

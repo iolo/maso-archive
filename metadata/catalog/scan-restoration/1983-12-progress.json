@@ -306,12 +306,19 @@
     "maso-1983-12-toc-0048"
   ],
   "generated_images_in_new_archive_directories": 0,
-  "partial_article_packages": [],
+  "partial_article_packages": [
+    {
+      "path": "archive/scans/1983-12/packages/whole-issue-partial/0028.json",
+      "sha256": "8b45a22004c1f8f1a4572efe5bbdf8cb3a0358c8350e52e28f54801d5f1e070b",
+      "bytes": 9681
+    }
+  ],
   "unpackaged_article_ids": [
-    "maso-1983-12-toc-0028",
     "maso-1983-12-toc-0043",
     "maso-1983-12-toc-0048"
   ],
-  "partial_article_directories": [],
+  "partial_article_directories": [
+    "archive/scans/1983-12/restoration/whole-issue/articles/0028"
+  ],
   "issue_export": "pending"
 }
