@@ -1,0 +1,36 @@
+{
+  "volume": "1984-11",
+  "toc_entry_id": "maso-1984-11-toc-0011",
+  "title": "깡통이 통-통-통",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-11/packages/issue-r01/articles/maso-1984-11-toc-0011/manifest.json",
+    "sha256": "02cdabc7ef87b3b7ed327532b93b5b591f8256e96f0f94df41e552c698390db9",
+    "bytes": 11894
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-11/packages/whole-issue/0011.json",
+    "sha256": "b4a1d37708fba8c4ad78f708ef177682d4388141627bdf93344ef1cee14f4925",
+    "bytes": 8461
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "be2d7799ad424f3687c66039f6272e7a67328a3dd4b38aaa542ca9c1cc59b578",
+    "bytes": 9752
+  },
+  "native_manifest_sha256": "2d83b0fcd3e58ac73da7b2f590fceb0d135ec89dbd0f083560bfa301e42b0c0d",
+  "zip_receipt": {
+    "path": "archive/scans/1984-11/evidence/storage-migration/articles/0011/zip-members.json",
+    "sha256": "f73940ca52ad7f3bee7c841dfc4576e43d2866c0681ed9c073d8e2236c0735f8",
+    "bytes": 11507
+  },
+  "counts": {
+    "pages": 3,
+    "regions": 24,
+    "source_crops": 24,
+    "raw_ocr_records": 13,
+    "historical_containers": 1,
+    "verified_zip_members": 64
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}

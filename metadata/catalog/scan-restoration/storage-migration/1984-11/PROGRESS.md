@@ -15,3 +15,4 @@ Each entry records a checked article conversion and native rebuild.
 | 0008 | 컨닝 | 18 | 67 | [Article receipt](0008.json) |
 | 0009 | 배고픈 거미 | 14 | 51 | [Article receipt](0009.json) |
 | 0010 | 로즈런너 | 32 | 242 | [Article receipt](0010.json) |
+| 0011 | 깡통이 통-통-통 | 24 | 64 | [Article receipt](0011.json) |
