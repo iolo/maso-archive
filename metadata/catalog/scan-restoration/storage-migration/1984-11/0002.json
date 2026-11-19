@@ -1,0 +1,36 @@
+{
+  "volume": "1984-11",
+  "toc_entry_id": "maso-1984-11-toc-0002",
+  "title": "특집II : 기계어로 음악구현",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-11/packages/issue-r01/articles/maso-1984-11-toc-0002/manifest.json",
+    "sha256": "750db509745f1f8eaa4b4c6f5abfe88ce581c4140baae1e66694ec9be2ff358f",
+    "bytes": 77674
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-11/packages/whole-issue/0002.json",
+    "sha256": "c0980f4d209a689e2b20602c7b8fa27fa68076539afd0d509ec4bcf0d710ca69",
+    "bytes": 59508
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "bdbd4bc0c833ac895815205b96677a0aebe0a0a3c356e7ee5b4b5f901b409700",
+    "bytes": 46916
+  },
+  "native_manifest_sha256": "c03313f4518ebe4abc06f0d14949b3879aab5943e930c998e183d826c19e187f",
+  "zip_receipt": {
+    "path": "archive/scans/1984-11/evidence/storage-migration/articles/0002/zip-members.json",
+    "sha256": "461f84b55e4c41781c57cbd63963467a30dcd5a3c5d31b81a00b41151898cbbe",
+    "bytes": 149091
+  },
+  "counts": {
+    "pages": 19,
+    "regions": 102,
+    "source_crops": 102,
+    "raw_ocr_records": 96,
+    "historical_containers": 5,
+    "verified_zip_members": 800
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}
