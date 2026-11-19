@@ -1470,6 +1470,71 @@
       "text_blocks": 143,
       "figures": 10,
       "review": "Compared the split title, section sequence, six composition states, November 1983 sample printout and final 16-bit diagram with the twelve source pages. Verified contiguous 16-byte ROM rows from E000 to EFF0 and 763 unique ascending source lines from 0010 to 7640. The absent 3010 and the displaced columns on pp. 199–202 agree with the scans. Qualified glyphs and branch readings remain as documented."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0048",
+      "title": "Z80 에뮬레이터의 제작",
+      "native_manifest_sha256": "3fb07a5b52146b3b9c5e3d93a84d1ce590f11fe0173c794ac2d1fc633fb76f75",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-217.jpg",
+          "sha256": "078545e8bce4c1aa06e45c2a681b54ba69cf1cd175d5fc4571252df04fc90216",
+          "bytes": 6303631
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-218.jpg",
+          "sha256": "39c0f5051925ab10b535d63df0f72f56a03886685eea36c9dac8ff5d82293429",
+          "bytes": 6346164
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-219.jpg",
+          "sha256": "454d9412ee232ef5b152fcb2eaf5f3eba7de2447bd6b26c66f71a2fcfeb2fe97",
+          "bytes": 5740213
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-220.jpg",
+          "sha256": "515ef0c1fd3e41bc3a34ffd3e49f38c336fed6e97b9a201091009e6075b7c725",
+          "bytes": 4669203
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-221.jpg",
+          "sha256": "931e234b073bead2de3220fe4d53ddeec5cd40f9f75a701475f6d05e7fc64591",
+          "bytes": 5722295
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-222.jpg",
+          "sha256": "abff49ece16a1a024e7a82660cca6e49d489bd7660560114703064d701729d08",
+          "bytes": 5327215
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-223.jpg",
+          "sha256": "5ca595f8f2e49291611497e17ca9ceff35e4cd8484315c4e9b77b4e6644b9b67",
+          "bytes": 4916297
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-224.jpg",
+          "sha256": "2388efadf5d3ebf8c6e3179a25272413961198c99f7d7fd48525776d68a6f1aa",
+          "bytes": 5805283
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-225.jpg",
+          "sha256": "c7d78acf232bffab16a80d8405bc43c3b20a013c82c112e4ba6e5f91558b7e67",
+          "bytes": 6284766
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-226.jpg",
+          "sha256": "1ccb6697bbda8106d55cef3a0e1922b24fb9cf90fbcc0d5dd8798a0247319597",
+          "bytes": 5175356
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-227.jpg",
+          "sha256": "f6719013a12db32187db560a0fe5aea14ed24c15674d34e1f582e859470d5420",
+          "bytes": 7467812
+        }
+      ],
+      "text_blocks": 139,
+      "figures": 19,
+      "review": "Compared the eleven source pages and figure sequence, including the rotated schematics and three timing diagrams. Checked the two eight-row truth tables, five diagnostic cases and nine reference entries. Figure 8 prints CUT and Figure 13 captions the NMI flowchart NNI. Both are preserved."
     }
   ]
 }

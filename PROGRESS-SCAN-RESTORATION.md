@@ -70,7 +70,7 @@ Fifty article checkpoints were committed together between 15:22:17 and
 | 0039 | UNIX 2 | 165–173 | 222 files matched in independent builds. Checked ten sections, 17 text joins and 14 illustrations. Checked ten sections, the memory example, the printer and modem discussion, and the labels in the compiler and resource diagrams. |
 | 0028 | 지울 수 없는 행 | 120–121 | All 45 files in revision 2 matched in independent builds. The partial reading now includes the paragraph on BASIC line storage. |
 | 0043 | 한글 워드프로세서의 설계 | 192–203 | All 199 files matched across three builds. Five sections, 763 printed assembly lines and the 4,096-byte character ROM are searchable. Verified the ROM address sequence, displaced listing columns, composition table and sample printout. |
-| 0048 | Z80 에뮬레이터의 제작 | 217–227 | All 212 files matched across three builds, including 17 numbered figures, two printed tables and nine references. |
+| 0048 | Z80 에뮬레이터의 제작 | 217–227 | All 212 files matched across three builds, including 17 numbered figures, two printed tables and nine references. Checked the timing and flowchart captions, both truth tables, five diagnostic cases and nine references. |
 
 On page 195 of article 0043, Figure 4 prints 256 rows of 16 bytes. The left column ends at `E84F` and the right column continues at `E850`. The source has a horizontal mark across row `E7F0` and faint upper strokes at `E807`. The latter is recorded as a qualified reading of `F2`. The [ROM review](archive/scans/1983-12/evidence/whole-issue/0043-figure-04-rom.json) pins the scan, the [transcribed listing](archive/scans/1983-12/restoration/whole-issue/articles/0043/figure-04-rom.txt) and the decoded bytes.
 
