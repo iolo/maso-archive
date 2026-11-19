@@ -6,8 +6,10 @@ Completion does not make the supporting evidence disposable.
 
 The [archive storage optimization plan](../PLAN-ARCHIVE-STORAGE.md) addresses
 duplicate payloads, image evidence and repeated OCR ZIP packaging. It targets
-preservation with fewer physical copies. The December 1983 pilot applies the shared-page model to two articles.
-Migration of older restorations awaits the owner’s decision.
+preservation with fewer physical copies. The December 1983 volume uses this
+model for all 51 restored articles. March and November 1984 now have checked
+shared-page volume builds. The article receipts and historical-image retirement
+progress are in the [scan restoration log](../PROGRESS-SCAN-RESTORATION.md#march-and-november-1984-shared-page-migration).
 The agreed image model is **donor originals → reference page images → disposable
 image variants**. Keep one canonical reference page set per issue in `archive/`
 so that every article, OCR observation and correction identifies its source
@@ -113,6 +115,28 @@ the selected archive package and retain the comparison report and hashes under
 Keep any unique failure, correction or review evidence before cleaning its scratch
 location. A directory named `evidence` or a file described as a cache does not by
 itself establish what needs preservation.
+
+### Rebuilding the migrated March and November 1984 scan volumes
+
+For either volume, `reference/storage.json` identifies its checked recipe
+and native manifest. The article text, OCR results, maps, review decisions and
+geometry live under `restoration/whole-issue/articles/`. Article descriptors
+under `packages/whole-issue/` identify the inputs and expected native manifests.
+The following commands use the regular scan materializer and volume exporter.
+Use a fresh output path for the final command.
+
+```sh
+date_id=1984-11
+recipes="archive/scans/$date_id/packages/shared-page-volume"
+PYTHONPATH=.:src .venv/bin/python -m tools.pdf_restore.page_issue "$recipes/selection.json"
+PYTHONPATH=.:src .venv/bin/python -m tools.pdf_restore.image_issue \
+  --recipe "$recipes/recipe.json" --output "work/scan-restoration/$date_id-migration/repeat-volume"
+```
+
+Each volume's `evidence/storage-migration/` holds its historical file and ZIP
+member inventories. The per-article receipts link the old manifest to the new
+descriptor and record the source comparisons. The volunteer reader can consume
+the materialized volume through its existing scan-volume exporter.
 
 ## Session cleanup
 

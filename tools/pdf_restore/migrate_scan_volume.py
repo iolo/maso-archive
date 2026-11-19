@@ -89,6 +89,20 @@ def prepare(receipt_path):
     return output / 'recipe.json'
 
 
+def record_reference(recipe_path, native):
+    recipe = read(recipe_path)
+    date = recipe['issue_id'].removeprefix('maso-')
+    receipt = ROOT / 'metadata/catalog/scan-restoration/storage-migration' / date / 'volume.json'
+    verified = read(receipt)
+    if (project_pin(recipe_path) != verified['recipe'] or
+            digest(native / 'manifest.json') != verified['native_manifest']['sha256']):
+        raise ValueError('Rebuilt native volume differs from the migration receipt')
+    record = dict(kind='shared-page-scan-volume', issue_id=recipe['issue_id'], schema_version=1,
+                  recipe=verified['recipe'], selection=verified['selection'], counts=verified['counts'],
+                  native_manifest_sha256=verified['native_manifest']['sha256'], verification_receipt=project_pin(receipt))
+    write_json(ROOT / 'archive/scans' / date / 'reference/storage.json', record)
+
+
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('receipt', type=Path)
@@ -98,3 +112,4 @@ if __name__ == '__main__':
         parser.error('Choose a new native volume output under work/')
     recipe_path = prepare(args.receipt)
     print(build(recipe_path, args.output)['counts'])
+    record_reference(recipe_path, args.output)
