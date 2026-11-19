@@ -54,7 +54,7 @@ Fifty article checkpoints were committed together between 15:22:17 and
 | 0030 | 연립 방정식 | 126–127 | 53 files matched in independent builds. Restored the final colon on line 410. Checked the matrix layout, the END branch, the incomplete line 290 and the order of inputs. |
 | 0031 | 베이직 프로그램의 번역 | 128–133 | 267 files matched in independent builds. Restored the unusual wording at the page 133 line break. Checked the repeated line number, decimal comma and Apple keyboard example. |
 | 0052 | 정보레이다 | 86–89 | 143 files matched in independent builds. Checked all 13 news items, the two terminal specifications, the three relocation notices and the page 89 advertisement boundary. |
-| 0033 | 별자리 공부 | 135–139 | 81 files matched in independent builds. |
+| 0033 | 별자리 공부 | 135–139 | 81 files matched in independent builds. Restored the doubled zero in line 1843, checked all ten quiz items and retained the two unresolved star positions on page 136. |
 | 0053 | Q&A | 181–183 | 144 files matched in independent builds. |
 | 0034 | 파스칼 프로그래밍 2 | 140–144 | 248 files matched in independent builds. Checked the record fields, eight watch subsets, factorial example and RRED/PRED mismatch against the five pages. |
 | 0035 | 마이크로 컴퓨터 그래픽2 | 145–154 | 273 files matched in independent builds. |

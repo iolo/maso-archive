@@ -905,6 +905,41 @@
       "text_blocks": 78,
       "figures": 3,
       "review": "Compared pages 140–144, including the facing-page cartoon, seven colors in RAINBOW, the calendar and person fields, all eight watch subsets, the recursive factorial of 5 and the five section headings. Confirmed the printed mame/name and omega/rolex differences. Section 4 prints RRED over examples using PRED. The pointer passage refers to KI CHA DA and the illustration below is a pig at a monitor."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0033",
+      "title": "별자리 공부",
+      "native_manifest_sha256": "c559cc8ad6fd41bab056200d870d2e3ebf0e42fbcbbc29e20c4a625b2c548363",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-135.jpg",
+          "sha256": "edada3d53c9e3543c1ff98ef4b6245229fa015612a8aba7530ca0af754622238",
+          "bytes": 7560899
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-136.jpg",
+          "sha256": "aa6631c25ec1287419f10d0a5749b4ec3ab85eb618d686607c1865e2e7356e3c",
+          "bytes": 12969218
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-137.jpg",
+          "sha256": "a1080bad0ee60ede355d7110e6a26d2e4131f95bc82b181d165c7397a3f757c0",
+          "bytes": 12690378
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-138.jpg",
+          "sha256": "75169da88fcf5b3c26813b704bcf6080da3351aef21c130ca981a1a4ed7a3f32",
+          "bytes": 12494598
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-139.jpg",
+          "sha256": "081192cf67a10c68eb4297a5dfd6997fe7b5c784add55effeb7f15c4e4775911",
+          "bytes": 12489507
+        }
+      ],
+      "text_blocks": 30,
+      "figures": 0,
+      "review": "Compared pages 135–139, the ten review choices, ten sets of four quiz options, score display and BASIC listing. Page 138 line 1843 prints 34,00. A full-resolution reread of the star-field overprint on page 136 leaves gaps in the TAB operand shapes on lines 350 and 400. Both remain marked. The original first question goes directly to the scoring routine."
     }
   ]
 }
