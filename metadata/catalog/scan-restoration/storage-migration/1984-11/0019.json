@@ -1,0 +1,36 @@
+{
+  "volume": "1984-11",
+  "toc_entry_id": "maso-1984-11-toc-0019",
+  "title": "전산개발 시스템 연구",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-11/packages/issue-r01/articles/maso-1984-11-toc-0019/manifest.json",
+    "sha256": "0169801a3f094e0bc4e6cb5b5685f92ef84b2e3a4e38d1bb8d905670da482166",
+    "bytes": 35676
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-11/packages/whole-issue/0019.json",
+    "sha256": "388871af7da6fea7695f543fca0d5c0991ae9c68155047b425e1831938eeed02",
+    "bytes": 26183
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "0090c661174314841fcf02b62cab2e5fa2642e816d62326f5e2ece3ec955ad41",
+    "bytes": 22868
+  },
+  "native_manifest_sha256": "7f69aab0b5304e24970a75949eae9c87b374b5cb0a9fe5e82aaaeb4c2b540c0b",
+  "zip_receipt": {
+    "path": "archive/scans/1984-11/evidence/storage-migration/articles/0019/zip-members.json",
+    "sha256": "9e33564650bcabaec1fc995dcfd29a3a80a108fec4fcb0b2b8e710ba95a0de59",
+    "bytes": 35799
+  },
+  "counts": {
+    "pages": 6,
+    "regions": 60,
+    "source_crops": 60,
+    "raw_ocr_records": 46,
+    "historical_containers": 1,
+    "verified_zip_members": 199
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}

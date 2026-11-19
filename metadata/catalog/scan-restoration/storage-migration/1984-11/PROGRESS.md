@@ -21,3 +21,4 @@ Each entry records a checked article conversion and native rebuild.
 | 0015 | 애플 포트란 | 57 | 223 | [Article receipt](0015.json) |
 | 0016 | 기초 테크닉 코너 | 28 | 110 | [Article receipt](0016.json) |
 | 0018 | 리스즈트 | 101 | 793 | [Article receipt](0018.json) |
+| 0019 | 전산개발 시스템 연구 | 60 | 199 | [Article receipt](0019.json) |
