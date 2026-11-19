@@ -8,6 +8,8 @@ The [archive storage optimization plan](../PLAN-ARCHIVE-STORAGE.md) addresses
 duplicate payloads, image evidence and repeated OCR ZIP packaging. It targets
 preservation with fewer physical copies. It is currently a plan and measured
 baseline; existing package contracts and frozen evidence remain unchanged.
+The planned derivative model keeps unique parents plus rendering recipes,
+accepts on-demand generation latency, and requires no individual crop hashes.
 
 | Location | Contents | Retention |
 | --- | --- | --- |

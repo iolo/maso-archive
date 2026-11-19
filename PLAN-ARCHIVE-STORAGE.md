@@ -2,6 +2,11 @@
 
 Created 2026-11-19. Status: **plan and measured baseline; no migration applied**.
 
+Owner decisions: preserve unique parent images and crop/resize recipes; generate
+crops and thumbnails on demand. A few seconds of generation time is acceptable.
+**Derived crops and thumbnails require no individual hashes.** Hashes identify
+and protect preserved parent images and other durable objects.
+
 ## Purpose and scope
 
 `archive/` is the project's durable restoration output. Preserve the restored
@@ -92,10 +97,20 @@ structure fidelity; OCR confidence alone is insufficient. Use a recorded local
 exception where more detail helps. Follow the existing bounded review/retry
 procedure; no OCR comparison is authorized merely by writing this plan.
 
-Keep the exact OCR input pixels once, with masks/orientation/resizing settings.
-Keep review images that carry unique annotations or acceptance evidence. A crop
-may become a recipe-backed derivative only after its exact regeneration and
-dependencies have been demonstrated; a bounding box alone does not prove that.
+Preserve the appropriate processing parent once, with masks/orientation/resizing
+settings and its source relationship. Represent ordinary OCR crops, figure crops
+and thumbnails by recipes, rather than storing their pixels separately. A recipe
+needs the parent identity, coordinate frame, integer crop bounds, operation order,
+output dimensions, resampling method and any masks or color conversion. Pin the
+shared rendering implementation/profile; require no hash of each generated crop.
+
+Qualify the renderer and recipe migration through direct pixel comparisons in
+the pilot. These are implementation checks, not permanent per-crop hash records
+or a requirement to check every crop hash whenever it is displayed. PNG encoder
+byte identity is not an objective for the new derivative representation.
+Keep raw OCR observations and unique annotated review evidence independently;
+regenerating an image is not rerunning OCR. A navigation thumbnail must not
+replace a higher-resolution processing parent.
 
 ## What `raw-ocr.zip` contains
 
@@ -150,10 +165,13 @@ logical issue -> article manifest -> segment manifest -> shared evidence objects
 ```
 
 This is a proposed layout, not an instruction to move existing directories now.
-Manifest versions preserve original logical paths, hashes, byte lengths, relevant
-file metadata and link semantics. Separate storage serialization from the native
-article schema. Preserve all meaningful historical revisions and unique failures;
-deduplicate their unchanged payloads instead of erasing history.
+For durable stored objects, manifest versions preserve original logical paths,
+hashes, byte lengths, relevant file metadata and link semantics. For generated
+images, manifests preserve parent references and rendering recipes, without
+individual output hashes or encoded byte lengths. Separate these two record
+types explicitly in the new storage/native asset profiles. Preserve all
+meaningful historical revisions and unique failures; deduplicate their unchanged
+payloads instead of erasing history.
 
 The canonical logical record contains corrected content, native structures,
 source ownership, continuities, ranges, figures, qualifications and provenance.
@@ -165,9 +183,18 @@ Provide two access forms:
 
 1. **Canonical archive:** manifests plus all referenced objects, suitable for
    long-term validation and backup, without `work/` or `dist/`.
-2. **Materialized export:** the complete conventional directory needed by current
-   checkers, readers or exchange. Generate it when required, with exact expected
-   bytes. Permanent storage need not hold every expansion simultaneously.
+2. **Materialized export:** a complete directory needed by checkers, readers or
+   exchange. Generate derivative images on demand. Preserve exact durable object
+   bytes; generated images follow their recipe and need not reproduce a historic
+   PNG encoding. A separately named legacy compatibility export may retain the
+   old contract where required. Permanent storage need not hold every expansion
+   simultaneously.
+
+The reader may request a derived image by its stable parent/recipe reference.
+Perform crop/resize when requested; a disposable cache is optional. A few seconds
+of latency is accepted, and keeping warm caches or pre-rendering every derivative
+is not an archival requirement. Preserve sufficient parent detail so on-demand
+generation does not become an implicit resolution reduction.
 
 An individual thin issue manifest needs its object closure. Exporting or backing
 up one issue must include that closure, including shared schemas/runtime evidence
@@ -226,9 +253,13 @@ No replacement of the live archive until the cutover is concrete and reviewable.
   schemas and hash-pinned exports must continue to work.
 - Register each input/result once. Store article/segment/issue relationships as
   manifest references; avoid recursive physical copying into every layer.
-- Preserve loose logical OCR text, TSV, settings and exact image evidence through
-  shared objects. Make the future OCR ZIP an on-demand download, with an explicit
-  member/encoding recipe, rather than an obligatory second archival payload.
+- Store unique processing parents once. Replace ordinary crop/thumbnail payloads
+  with the complete rendering recipes described above. Support a derived-asset
+  record without an output hash; do not force generated images into the old
+  file-pin schema. Keep unique annotated images as stored objects.
+- Preserve OCR text, TSV, settings and parent/recipe bindings. Make the future
+  OCR ZIP an on-demand download, generating its member images as needed, rather
+  than an obligatory second archival payload.
 - Adapt the reading-room build to consume the archive or materialized native
   exports and generate downloads. No reader redesign is part of this plan.
 - Keep comparison receipts permanently; put redundant rebuild expansions in
@@ -237,7 +268,11 @@ No replacement of the live archive until the cutover is concrete and reviewable.
 Deliverable: one real issue reproduced in both compact storage and conventional
 export, with equal restored content, structures, assets and provenance. Retain
 historical bytes while qualifying the new format; do not silently remove a
-required `downloads` member from old article JSON.
+required `downloads` member from old article JSON. Migration to the explicit new
+profile can retire stored derivative payloads after direct reconstruction
+checks. Keep historical manifests as history; do not claim a regenerated PNG
+matches an old encoded-file hash when only its pixels match. The new profile
+does not require crop hashes to be carried forward or recalculated.
 
 ### A4 — Migrate existing archives in bounded groups
 
@@ -248,9 +283,10 @@ required `downloads` member from old article JSON.
   dependency graph and rollback journal. Confirm independent backup recovery.
 - Validate an isolated restored tree with no access to the old live tree or
   `work/`/`dist/`; supply separately stored originals only for a rebuilding gate.
-- Replace redundant physical expansions only after equivalence, backup/restore
-  and reader compatibility gates pass. Remove neither unique evidence nor old
-  hashes to make validation pass.
+- Replace redundant physical expansions and recipe-backed derivative payloads
+  only after preservation, reconstruction, backup/restore and reader compatibility
+  gates pass. Preserve historical receipts and document the contract transition;
+  do not weaken an old checker or rewrite its manifests to hide a mismatch.
 - Report actual net allocated-space change, including object/manifests and
   rollback overhead. Retain rollback data until the migration is accepted.
 
@@ -259,14 +295,15 @@ actual savings, followed by collection reconciliation.
 
 ### A5 — Evaluate remaining representation costs
 
-After whole-file deduplication, measure PNG duplication inside ZIPs, full-page
-renders, overlapping crops and other large unique derivatives. For old ZIPs,
+After whole-file deduplication and recipe-backed crops, measure PNG duplication
+inside legacy ZIPs, full-page renders and other large unique representations. For old ZIPs,
 keep the opaque object unless exact byte reconstruction has been proven. A new
 ZIP with equivalent extracted files is not the same historical ZIP.
 
-Evaluate recipe-backed crops/renders and lossless encodings separately from
-resolution changes. Record encoded-byte hashes and decoded-pixel checks where
-appropriate. Preserve unique OCR observations even if rerunning OCR is possible.
+Evaluate further parent-render sharing and lossless encodings separately from
+resolution changes. Hash preserved objects and use direct decoded-pixel checks
+for representation pilots; do not introduce a per-crop hash requirement.
+Preserve unique OCR observations even if rerunning OCR is possible.
 Use the crop-quality pilot above before changing future recognition scale.
 Do not assume the archive can be reduced to text plus coordinates.
 
@@ -277,8 +314,10 @@ quality acceptance; no blanket image conversion or evidence deletion.
 
 An optimized archive must pass all of these gates:
 
-- Every preserved logical file remains available directly or by verified exact
-  materialization; old native manifests/hashes remain meaningful.
+- Every durable stored object remains byte-exact. Generated crops/thumbnails
+  resolve from preserved parents and complete recipes, without per-crop hashes.
+  Historical native manifests remain intact as records; migrated packages state
+  the new asset contract explicitly.
 - Corrected text/code, native structures, source mappings, byte ranges, assets,
   uncertainty, failure history and review decisions remain unchanged.
 - Native checks work without `work/`, `dist/` or donor storage. Full reconstruction
