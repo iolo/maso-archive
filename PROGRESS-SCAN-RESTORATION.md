@@ -8,6 +8,14 @@ The archive holds one reference page set. Restoration reuses generated crops und
 
 **50 readable articles and one partial article.** Article 0028 retains an explicit gap on pages 120–121. Two issue builds reproduced all 5,620 files byte for byte. The standalone checker verified one export with access to the archive, crop cache and other builds blocked. It used the two article schemas installed with the checker. The [issue verification record](metadata/catalog/scan-restoration/1983-12-whole-issue.json) identifies the exact manifests and rebuild inputs.
 
+All 51 native packages carry the verification status `sample-reviewed`. Of the
+50 classified as readable, 47 carry gap or qualification notes. For example,
+article 0033 marks unreadable operands on BASIC lines 350 and 400. A spot check
+of page 23 confirmed the unusual printed capacity range of 125～50 kilobytes
+in article 0005. Issue-wide line-by-line proofreading remains unverified.
+Fifty article checkpoints were committed together between 15:22:17 and
+15:22:19 KST on November 19. Their timestamps cannot measure restoration time.
+
 | TOC | Article | Pages | Checkpoint |
 | --- | --- | --- | --- |
 | 0051 | 편집자 노트 | 11 | Verified pilot export and regenerated region crops. |
@@ -73,8 +81,8 @@ The [article 0048 rebuild](archive/scans/1983-12/evidence/whole-issue/replay-004
 Revision 2 of article 0028 adds the six lines at the foot of page 120 explaining
 why a colon between BASIC statements saves four bytes. Both builds preserved all
 15 earlier reading blocks. The revised issue export reproduced the other 50 article
-manifests and the four-face cover manifest byte for byte. The only blocker to a
-fully transcribed issue is the source-only passage on pages 120–121 that gives
+manifests and the four-face cover manifest byte for byte. Article 0028 carries
+the issue’s only partial-package status. Its source-only passage on pages 120–121 gives
 monitor procedures for bypassing the BASIC line editor and concealing executable
 lines. Both original pages remain in the issue’s reference set. See the
 [article revision check](archive/scans/1983-12/evidence/whole-issue/replay-0028-r02.json).
