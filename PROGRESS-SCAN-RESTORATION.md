@@ -38,6 +38,13 @@ contact sheets, overview atlases and pagination samples with independently
 generated JPEGs. All 12 March and 11 November intake views matched their old
 checksums. March's original overview retains a full-height final row.
 
+Independent geometry recovery located another 1,868 March and 668 November
+historical views by matching source pixels and checking each entire crop.
+Three interrupted image writes were identified as exact prefixes of longer
+retained renders. The historical-image resolver admits a derived view for
+retirement only after its inputs are qualified. Unresolved views stay in
+place for further comparison.
+
 ## December 1983 volume
 
 On November 19 the local volunteer reader was built from `issue-r18`. Its

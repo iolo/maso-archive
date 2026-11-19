@@ -6,7 +6,7 @@ from pathlib import Path
 from PIL import Image, JpegImagePlugin
 
 from .image_covers import checked
-from .inventory import ROOT, digest, pin
+from .inventory import ROOT
 
 
 def encode(source, recipe):

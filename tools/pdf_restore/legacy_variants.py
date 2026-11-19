@@ -1,0 +1,161 @@
+"""Resolve historical scan image paths through qualified page recipes and source pins."""
+import argparse
+from collections import defaultdict
+import json
+from pathlib import Path
+import shutil
+from tempfile import TemporaryDirectory
+
+from .build import safe_path
+from .image_covers import checked, read
+from .inventory import ROOT, digest, pin, write_json
+from .page_store import render_frame
+from .review_thumbnail import encode
+
+
+def lines(path):
+    with path.open(encoding='utf-8') as stream:
+        for line in stream:
+            yield json.loads(line)
+
+
+def binding_index(volume):
+    """Identify every occurrence, including copies embedded in intermediate revisions."""
+    history = volume / 'evidence/storage-migration'
+    paths = defaultdict(list)
+    sources = {}
+    for record in lines(history / 'legacy-inventory/files.jsonl'):
+        name = record['path']
+        if name.endswith(('.png', '.jpg')):
+            paths[record['sha256']].append(name)
+        if name.startswith(('covers/', 'extras/', 'pages/')):
+            sources[record['sha256']] = dict(kind='reference', file=project_pin(volume / name))
+    for path in sorted((volume / 'packages/whole-issue').glob('*.json')):
+        spec = read(path)
+        folder = safe_path(ROOT, spec['article_directory'])
+        geometry = read(checked(folder, spec['geometry']))
+        records = {r['path']: r for r in read(folder / 'manifest.json')['files']}
+        geo = project_pin(folder / 'geometry.json')
+        for frame_index, frame in enumerate(geometry['frames']):
+            for row in frame['regions']:
+                source_hash = records[row['path']]['sha256']
+                sources.setdefault(source_hash, dict(kind='region', geometry=geo, frame=frame_index, path=row['path']))
+    for path in sorted((history / 'source-views').glob('*.json')):
+        spec = read(path)
+        sources[spec['historical_view']['sha256']] = dict(kind='thumbnail', recipe=project_pin(path))
+    intake = history / 'intake-views.json'
+    if intake.exists():
+        for row in read(intake)['images']:
+            sources[row['sha256']] = dict(kind='intake-view', recipe=project_pin(intake), path=row['path'])
+    historical_frames = history / 'verified-frames.json'
+    if historical_frames.exists():
+        for sha, frame in read(historical_frames).items():
+            sources.setdefault(sha, frame)
+    # The earlier March supplemental edition also copied preserved PDF packages.
+    # Bind those exact bytes to their existing independent PDF archive.
+    if volume.name == '1984-03':
+        pdf = ROOT / 'archive/pdf/1984-03/reference'
+        for record in read(pdf / 'manifest.json')['files']:
+            if record['sha256'] in paths and record['sha256'] not in sources:
+                source = checked(pdf, record)
+                sources[record['sha256']] = dict(kind='pdf-archive-input', file=project_pin(source))
+    derived = {}
+    for name in ('jpeg-plates.json', 'interrupted-images.json'):
+        if (history / name).exists():
+            derived.update(read(history / name))
+    while True:
+        resolved = {sha: dict(**row, parent=sources[row['parent_sha256']])
+                    for sha, row in derived.items() if sha not in sources and row['parent_sha256'] in sources}
+        if not resolved:
+            break
+        sources.update(resolved)
+    return sources, paths
+
+
+def project_pin(path):
+    return pin(ROOT, path.relative_to(ROOT).as_posix())
+
+
+def catalog(volume):
+    sources, paths = binding_index(volume)
+    return dict(volume=volume.name, assets=[
+        dict(sha256=sha, paths=paths[sha], binding=sources[sha])
+        for sha in sorted(paths.keys() & sources.keys())])
+
+
+def regenerate(binding, target):
+    kind = binding['kind']
+    if kind in ('reference', 'pdf-archive-input'):
+        shutil.copyfile(checked(ROOT, binding['file']), target)
+    elif kind == 'region':
+        geometry = read(checked(ROOT, binding['geometry']))
+        frame = geometry['frames'][binding['frame']]
+        region, = [r for r in frame['regions'] if r['path'] == binding['path']]
+        with render_frame(frame['page'], frame['long_edge'], frame['exclusions']) as view:
+            with view.crop(region['crop_pixels']) as crop:
+                crop.save(target, format='PNG')
+    elif kind == 'thumbnail':
+        recipe = read(checked(ROOT, binding['recipe']))
+        target.write_bytes(encode(recipe['source'], recipe))
+    elif kind == 'historical-frame':
+        from .historical_frames import image_for
+        with render_frame(binding['page'], binding['long_edge'], binding['exclusions']) as view:
+            with image_for(view, binding['operation']) as image:
+                if binding.get('strip_metadata'):
+                    image.info.clear()
+                image.save(target, format='PNG')
+    elif kind == 'jpeg-plate':
+        from PIL import Image
+        from .review_jpeg_geometry import jpeg_bytes
+        with TemporaryDirectory(dir=target.parent) as temp:
+            parent = Path(temp) / 'parent'
+            regenerate(binding['parent'], parent)
+            if digest(parent) != binding['parent_sha256']:
+                raise ValueError('Historical review plate parent differs')
+            with Image.open(parent) as image:
+                target.write_bytes(jpeg_bytes(image, binding['recipe']))
+    elif kind == 'intake-view':
+        from .intake_views import generate
+        spec = read(checked(ROOT, binding['recipe']))
+        volume = ROOT / 'archive/scans' / spec['issue']
+        checked(volume, spec['manifest'])
+        checked(volume, spec['pagination'])
+        with TemporaryDirectory(dir=target.parent) as temp:
+            stage = Path(temp) / 'intake'
+            generate(volume, stage, spec['overview_height'])
+            shutil.copyfile(safe_path(stage, binding['path']), target)
+    elif kind == 'historical-prefix':
+        regenerate(binding['parent'], target)
+        if digest(target) != binding['parent_sha256']:
+            raise ValueError('Interrupted render parent differs')
+        with target.open('r+b') as stream:
+            stream.truncate(binding['bytes'])
+    else:
+        raise ValueError(f'Unknown historical image binding: {kind}')
+
+
+def restore(record, output):
+    if not output.resolve().is_relative_to((ROOT / 'work').resolve()):
+        raise ValueError('Restore disposable images under work/')
+    output.parent.mkdir(parents=True, exist_ok=True)
+    with TemporaryDirectory(dir=output.parent) as temp:
+        stage = Path(temp) / 'image'
+        regenerate(record['binding'], stage)
+        if digest(stage) != record['sha256']:
+            raise ValueError('Historical image differs from its recorded content')
+        stage.replace(output)
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('volume', choices=('1984-03', '1984-11'))
+    parser.add_argument('--restore', metavar='HISTORICAL_PATH')
+    parser.add_argument('--output', required=True, type=Path)
+    args = parser.parse_args()
+    volume = ROOT / 'archive/scans' / args.volume
+    result = catalog(volume)
+    if args.restore:
+        record, = [r for r in result['assets'] if args.restore in r['paths']]
+        restore(record, args.output)
+    else:
+        write_json(args.output, result)
