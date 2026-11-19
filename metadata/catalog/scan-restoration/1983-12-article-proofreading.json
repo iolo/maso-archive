@@ -1,0 +1,20 @@
+{
+  "volume": "1983-12",
+  "articles": [
+    {
+      "toc_entry_id": "maso-1983-12-toc-0051",
+      "title": "편집자 노트",
+      "native_manifest_sha256": "f922bd83f03776d65eac398d9387c9c75a7f92f04132717ad58754e65c5ee1de",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-011.jpg",
+          "sha256": "6327e7b728d3f81cedb58be8a9f01b085f46654c4295b5697b363ccf1e3dfb74",
+          "bytes": 6624037
+        }
+      ],
+      "text_blocks": 9,
+      "figures": 1,
+      "review": "Compared the printed title and all eight body paragraphs on page 11. The sentence at the foot of the left column continues at the top of the right. The uncaptained rose is present, and the original spellings in the invitation for submissions and final paragraph are retained."
+    }
+  ]
+}

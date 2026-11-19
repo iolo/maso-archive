@@ -4,6 +4,8 @@ Updated 2026-11-19. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 ## December 1983
 
+The [article proofreading record](metadata/catalog/scan-restoration/1983-12-article-proofreading.json) identifies the source pages and the exact package checked for each article in the current pass.
+
 The archive holds one reference page set. Restoration reuses generated crops under `work/`. The issue ledger accounts for 236 scans, five directory headings, four covers and 24 other reviewed full-page images. The [issue inventory](metadata/catalog/scan-restoration/1983-12-progress.json) records package checksums and outstanding entries.
 
 **50 readable articles and one partial article.** Article 0028 retains an explicit gap on pages 120–121. Two issue builds reproduced all 5,620 files byte for byte. The standalone checker verified one export with access to the archive, crop cache and other builds blocked. It used the two article schemas installed with the checker. The [issue verification record](metadata/catalog/scan-restoration/1983-12-whole-issue.json) identifies the exact manifests and rebuild inputs.
@@ -18,7 +20,7 @@ Fifty article checkpoints were committed together between 15:22:17 and
 
 | TOC | Article | Pages | Checkpoint |
 | --- | --- | --- | --- |
-| 0051 | 편집자 노트 | 11 | Verified pilot export and regenerated region crops. |
+| 0051 | 편집자 노트 | 11 | Verified pilot export and regenerated region crops. Compared both columns, all eight paragraphs and the rose with page 11. |
 | 0056 | 광고 색인 | 232 | Verified pilot export and regenerated region crops. |
 | 0001 | 특집 : 마이크로 컴퓨터와 인터페이스 | 12–13 | 22 files matched in independent builds. |
 | 0002 | 인터페이스란 무엇인가 | 14–16 | 105 files matched in independent builds. |
