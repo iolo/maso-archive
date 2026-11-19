@@ -445,6 +445,36 @@
       "text_blocks": 48,
       "figures": 3,
       "review": "Compared the four listings, both rabbit drawings, and the 12-row hexadecimal note table against pages 68–71. Checked the 16 eight-byte rows of Tune against the print and the continuation of the vocabulary across the two columns on page 71. RUN occurs twice in the 28 entries. The closing quote of the line 1066 BLOAD string appears alone on its continuation line. A closer comparison of the platform label on page 68 confirms 컴패티블. Corrected the syllable 터 to 티 and checked the revised article in the volume export."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0016",
+      "title": "사각형 게임 DOTS",
+      "native_manifest_sha256": "a3e05f36bb0a3a9b08ccf4c7392c41dd8ba4a8bbc2058ce071de22aea8b01989",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-072.jpg",
+          "sha256": "c8597005075d519582387b89d40b6149df6d3db2e394c4761749f6d2186b9c64",
+          "bytes": 7894689
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-073.jpg",
+          "sha256": "469bb21a39d0a21faa1e0fdb9ad87edb7990cfce00355684891b97777a46b2e6",
+          "bytes": 8036510
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-074.jpg",
+          "sha256": "620a7d9a2d0a4ec9c554f15a9c2b2e073cf221d0d489f35a75df8ec4ef38cd16",
+          "bytes": 7280922
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-075.jpg",
+          "sha256": "1977f4195c2ce3e389fb57224f4bca7122d6c4223a25b048614165fe15d28e84",
+          "bytes": 7828383
+        }
+      ],
+      "text_blocks": 37,
+      "figures": 1,
+      "review": "Compared the game instructions, board photograph, seven character-code rows and BASIC listing on pages 72–75. The platform label on page 72 reads 컴패티블. Corrected the syllable 터 to 티. The directions repeat 세로로, the win test uses 81 squares, and the 26 bytes on line 990 match the scan."
     }
   ]
 }
