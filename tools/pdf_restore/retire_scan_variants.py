@@ -1,5 +1,7 @@
 """Retire verified historical image copies and OCR containers after native cutover."""
 import argparse
+import fcntl
+import os
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
@@ -51,34 +53,50 @@ def plan(volume, native):
 def retire(volume, native, packages_only=False):
     """Reversible renames preserve the old bytes until the owner retires the rollback."""
     history = volume / 'evidence/storage-migration'
+    directory = os.open(history, os.O_RDONLY)
+    try:
+        fcntl.flock(directory, fcntl.LOCK_EX)
+        return retire_locked(volume, native, history, packages_only)
+    finally:
+        os.close(directory)
+
+
+def retire_locked(volume, native, history, packages_only):
     rollback = ROOT / 'work/scan-restoration' / (volume.name + '-migration') / 'legacy-rollback'
     recipes, journal = plan(volume, native)
     if packages_only:
         journal['files'] = [r for r in journal['files'] if r['path'].startswith(('packages/', 'reference/'))]
     prior = history / 'retirement.json'
+    audited = set()
     if prior.exists():
         old = {r['path']:r for r in read(prior)['files']}
         current = {r['path']:r for r in journal['files']}
         if any(current.get(name) != row for name, row in old.items()):
             raise ValueError('Retirement journal would lose a previously accounted path')
+        receipt = ROOT / 'metadata/catalog/scan-restoration/storage-migration' / volume.name / 'media-cutover.json'
+        if receipt.is_file() and read(receipt)['retirement'] == project_pin(prior):
+            audited.update(old)
     rollback.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(dir=history) as temp:
         stage = Path(temp)
         write_json(stage / 'image-bindings.json', recipes)
         write_json(stage / 'retirement.json', journal)
-        for name in ('image-bindings.json', 'retirement.json'):
-            (stage / name).replace(history / name)
-    for row in journal['files']:
-        name = row['path']
-        source, saved = safe_path(volume, name), safe_path(rollback, name)
-        if saved.exists():
-            if source.exists():
-                raise ValueError(f'Both active and rollback paths exist: {name}')
-            checked(rollback, row)
-            continue
-        checked(volume, row)
-        saved.parent.mkdir(parents=True, exist_ok=True)
-        source.rename(saved)
+        (stage / 'image-bindings.json').replace(history / 'image-bindings.json')
+        for row in journal['files']:
+            name = row['path']
+            source = safe_path(volume, name)
+            if name in audited and not source.exists():
+                continue
+            saved = safe_path(rollback, name)
+            if saved.exists():
+                if source.exists():
+                    raise ValueError(f'Both active and rollback paths exist: {name}')
+                checked(rollback, row)
+                continue
+            checked(volume, row)
+            saved.parent.mkdir(parents=True, exist_ok=True)
+            source.rename(saved)
+        (stage / 'retirement.json').replace(prior)
     return len(journal['files'])
 
 

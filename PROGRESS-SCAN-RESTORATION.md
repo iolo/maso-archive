@@ -10,8 +10,13 @@ selected article, heading, cover and source disposition.
 
 | Volume | Articles independently rebuilt | Original scans verified | Historical image and ZIP paths retired | Historical image paths still awaiting conversion |
 | --- | ---: | ---: | ---: | ---: |
-| March 1984 | 38 | 273 | 22,950 | 1,913 |
-| November 1984 | 34 | 246 | 13,025 | 76 |
+| March 1984 | 38 | 273 | 23,603 | 1,260 |
+| November 1984 | 34 | 246 | 13,065 | 36 |
+
+The latest cutover retired another 653 March and 40 November historical paths.
+A retry test recovered a half-finished move without accepting an incorrect
+source file. A later retirement succeeded with the previously audited rollback
+directory absent.
 
 The November archive also preserves 19 original volunteer-reader browser captures.
 Every remaining original scan and historical image matched its recorded SHA-256.
