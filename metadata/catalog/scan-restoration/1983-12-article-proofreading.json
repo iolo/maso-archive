@@ -185,6 +185,36 @@
       "text_blocks": 189,
       "figures": 7,
       "review": "Compared the five-page reading, eight numbered signals, five figure captions and nine numbered tables. Followed the SPC-1000 paragraph across pages 31–32 and the Spotlight paragraph across pages 32–33. Confirmed the duplicate pin 20 in Table 6(a), the unbarred Epson DATA STROBE label, the isolated HYCOM ground entry beside pin 24, and the difference between the Seiko SI value in the paragraph and Table 8. The graphics example preserves both the printed hex labels and the drawn dots."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0007",
+      "title": "데이터 통신과 인터페이스",
+      "native_manifest_sha256": "b1576e97c0b214fda475b91c166feb1a4327d929e56ea5f671fdb7463ffbd165",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-034.jpg",
+          "sha256": "8bb8b114f6605f6b1c3d62b7b279a096fc483f16ddf6ec656ca31a8ad83365c9",
+          "bytes": 7723545
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-035.jpg",
+          "sha256": "c5ba29e7e213165d98b3079119e469e6e75930658d82a712605a5aeb9acfe726",
+          "bytes": 7217969
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-036.jpg",
+          "sha256": "5cf98abb3194c1cc0096b7479e0e64d719f10352f695067dd856e06630e47cb9",
+          "bytes": 6964427
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-037.jpg",
+          "sha256": "e8bf215ad7d7055e153695b2ac964e12003b60e16620ab9ac81bc9dfeebaba16",
+          "bytes": 7553213
+        }
+      ],
+      "text_blocks": 89,
+      "figures": 5,
+      "review": "Compared the four printed pages, including modem discussion across page breaks, eight Apple-Cat features and three final equipment-selection points. Checked Table 1's three modem configurations and the direction arrows, split circuit numbers, repeated 141 and final unlabelled bracket in Table 2. The text retains the printed repetition in the parity explanation and the V.22 designation alongside 300 bps."
     }
   ]
 }
