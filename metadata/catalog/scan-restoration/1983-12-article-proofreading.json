@@ -655,6 +655,21 @@
       "text_blocks": 11,
       "figures": 0,
       "review": "Compared both pages of the FC-100 periodic table, including the Korean introduction, the screen layout, the 103-entry search limit and the element DATA. Page 105 prints Lawdencium with mass (257) and puts 11824 9 on a separate physical line after PrPraseodymium59. The field spacing is reconstructed and the interpretation of that row remains open."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0024",
+      "title": "2차 방정식",
+      "native_manifest_sha256": "d4fb6fa1f36829d2a5dee0a9484511f9de2b099f44eec4b2bee766c36dc52394",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-106.jpg",
+          "sha256": "7cbc974c3bd82a30d9b88f0ced83252e3401133d2383e33318148f7eebf64bbc",
+          "bytes": 7096694
+        }
+      ],
+      "text_blocks": 23,
+      "figures": 1,
+      "review": "Checked the HYCOM-800 listing and its line explanations against page 106. The sample coefficients 1, 7 and 6 yield the two printed roots −1 and −6. The screen prompt requests three zeros to end, while the line 190 test only checks A. Line 210 branches to a message about complex solutions. The printed console settings are 5,18 and 0,24."
     }
   ]
 }
