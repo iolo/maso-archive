@@ -1,0 +1,36 @@
+{
+  "volume": "1984-03",
+  "toc_entry_id": "maso-1984-03-toc-0036",
+  "title": "터널 통과 게임",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-03/packages/issue-whole-r01/articles/maso-1984-03-toc-0036/manifest.json",
+    "sha256": "39afa7dff55f33a4cd84aaf333892cbf8681ff0725ff12ef3de3c8d8bc52df91",
+    "bytes": 12195
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-03/packages/whole-issue/0036.json",
+    "sha256": "64dfcd89f18cae301f2b8fdb04ec9cf192b71138523ea61cc54a44d18c794b60",
+    "bytes": 9450
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "d69e65de929f68b0a48298d335c3084f897b315962cc2f5837395160b3ec65b5",
+    "bytes": 8301
+  },
+  "native_manifest_sha256": "bd9a4636adb5046059d96221ad09a3f539430da9f0aa8f6f36c7a04c48d64ae4",
+  "zip_receipt": {
+    "path": "archive/scans/1984-03/evidence/storage-migration/articles/0036/zip-members.json",
+    "sha256": "a5d9739035c1560b1fdd1d564b2fafd16b588e80df1905770cee800cff2164f1",
+    "bytes": 11241
+  },
+  "counts": {
+    "pages": 3,
+    "regions": 18,
+    "source_crops": 18,
+    "raw_ocr_records": 13,
+    "historical_containers": 1,
+    "verified_zip_members": 58
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}
