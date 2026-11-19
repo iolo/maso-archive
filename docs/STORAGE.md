@@ -8,8 +8,13 @@ The [archive storage optimization plan](../PLAN-ARCHIVE-STORAGE.md) addresses
 duplicate payloads, image evidence and repeated OCR ZIP packaging. It targets
 preservation with fewer physical copies. It is currently a plan and measured
 baseline; existing package contracts and frozen evidence remain unchanged.
-The planned derivative model keeps unique parents plus rendering recipes,
-accepts on-demand generation latency, and requires no individual crop hashes.
+The agreed image model is **donor originals → reference page images → disposable
+image variants**. Preserve each unique reference page image once in `archive/`,
+with source provenance, integrity hash and transformation recipes. Generate crops,
+thumbnails and other reproducible variants on demand; they may live in disposable
+caches and require no individual hashes. A few seconds of generation latency is
+accepted. Keep OCR, corrections, native structures, annotations and review
+decisions as archival data independently of those cached image views.
 
 | Location | Contents | Retention |
 | --- | --- | --- |

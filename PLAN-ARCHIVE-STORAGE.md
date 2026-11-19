@@ -2,10 +2,11 @@
 
 Created 2026-11-19. Status: **plan and measured baseline; no migration applied**.
 
-Owner decisions: preserve unique parent images and crop/resize recipes; generate
-crops and thumbnails on demand. A few seconds of generation time is acceptable.
-**Derived crops and thumbnails require no individual hashes.** Hashes identify
-and protect preserved parent images and other durable objects.
+Owner decisions: preserve unique **reference page images** and transformation
+recipes; generate crops, thumbnails and other reproducible image variants on
+demand. These variants may live in disposable caches. A few seconds of generation
+time is acceptable. **Derived image variants require no individual hashes.**
+Hashes identify and protect reference page images and other durable objects.
 
 ## Purpose and scope
 
@@ -28,6 +29,44 @@ source-recovery path. Native output validation must not require donor storage.
 This plan does not alter `PLAN-OCR.md`, `PLAN-PDF.md`, completed restoration
 outcomes or current package contracts. Migration and exporter changes are
 separate implementation checkpoints after this plan.
+
+## Agreed image preservation model
+
+**Donor originals → reference page images → disposable image variants**
+
+| Layer | Definition | Storage policy |
+| --- | --- | --- |
+| Donor originals | Donated image files or PDFs, before restoration processing | Preserve on separate source storage; outside this optimization scope |
+| Reference page images | Full-page raster images at the resolution and processing profile used as the basis for restoration views and recognition inputs | Preserve each unique image once in `archive/`, with integrity hash and source provenance |
+| Image variants | Crops, thumbnails, navigation images, masked views and other images reproducible from reference page images and recorded operations | Generate on demand; cache when useful; disposable, with no individual hashes |
+
+Use **reference page image** consistently for the preserved raster layer. A
+donated image may be decoded/resized into this layer; a PDF page is rasterized
+into it. A small navigation image is a derivative, not a replacement for the
+required reference page image. Batches reference shared images instead of
+preserving another copy of the same page. Where genuinely different processing
+profiles are needed, preserve each unique reference page image and record its
+profile; a new batch does not itself justify a new image copy.
+
+Keep derivative recipes in `archive/` with their reference page image identity,
+coordinate frame, integer crop bounds, operation order, output dimensions,
+resampling method, rotation, masks and color conversion as applicable. Preserve
+the shared rendering implementation/profile. Reference page images plus these
+records must suffice to generate the variants without donor storage, `work/`
+or `dist/`. Recreating a reference page image from a donor original is a separate
+source-recovery operation.
+
+The archive also keeps OCR results, settings, corrections, native content and
+structures, source ownership, uncertainties and review decisions. Store
+annotations and their placement as archival data so annotated views can also
+be regenerated. Any unique evidence not yet captured by reproducible data must
+remain preserved until its migration is demonstrated. Regenerating an image
+does not rerun OCR or replace an observation or a review decision.
+
+Cache presence, cache warming and exact PNG encoding are not preservation
+requirements. No per-variant hash is required at generation or display time.
+This is the target contract; existing frozen files remain unchanged until
+the versioned migration and validation steps below are applied.
 
 ## Measured problem
 
@@ -79,9 +118,10 @@ the engine's `--dpi 300` hint without changing actual character pixels.
 
 The current shared OCR path defaults to a **3,000-pixel page long edge**. JPEG
 inputs are bounded by thumbnail resizing; PDF inputs are rendered at the selected
-scale. Region PNGs are then cropped from that processed page. A reviewed
-original-master crop, an OCR input crop and a reader thumbnail can therefore
-have different pixels and purposes. Their provenance must distinguish them.
+scale. Region PNGs are then cropped from that processed page. A source-resolution
+detail crop, an OCR input crop and a reader thumbnail can therefore have different
+pixels and purposes. Identify the appropriate reference page image and processing
+profile for each derivative recipe.
 
 **Keep the current OCR default during initial storage optimization.** Deduplicate
 first. Do not reduce existing crop resolution, grayscale color evidence, threshold
@@ -97,20 +137,18 @@ structure fidelity; OCR confidence alone is insufficient. Use a recorded local
 exception where more detail helps. Follow the existing bounded review/retry
 procedure; no OCR comparison is authorized merely by writing this plan.
 
-Preserve the appropriate processing parent once, with masks/orientation/resizing
-settings and its source relationship. Represent ordinary OCR crops, figure crops
-and thumbnails by recipes, rather than storing their pixels separately. A recipe
-needs the parent identity, coordinate frame, integer crop bounds, operation order,
-output dimensions, resampling method and any masks or color conversion. Pin the
-shared rendering implementation/profile; require no hash of each generated crop.
+Preserve the appropriate reference page image once, with its processing profile
+and source relationship. Represent ordinary OCR crops, figure crops and thumbnails
+by recipes, rather than storing their pixels separately. Apply the image
+preservation model above; require no hash of each generated variant.
 
 Qualify the renderer and recipe migration through direct pixel comparisons in
 the pilot. These are implementation checks, not permanent per-crop hash records
 or a requirement to check every crop hash whenever it is displayed. PNG encoder
 byte identity is not an objective for the new derivative representation.
-Keep raw OCR observations and unique annotated review evidence independently;
+Keep raw OCR observations and annotation/review records independently;
 regenerating an image is not rerunning OCR. A navigation thumbnail must not
-replace a higher-resolution processing parent.
+replace a higher-resolution reference page image.
 
 ## What `raw-ocr.zip` contains
 
@@ -167,8 +205,8 @@ logical issue -> article manifest -> segment manifest -> shared evidence objects
 This is a proposed layout, not an instruction to move existing directories now.
 For durable stored objects, manifest versions preserve original logical paths,
 hashes, byte lengths, relevant file metadata and link semantics. For generated
-images, manifests preserve parent references and rendering recipes, without
-individual output hashes or encoded byte lengths. Separate these two record
+images, manifests preserve reference page image identities and rendering recipes,
+without individual output hashes or encoded byte lengths. Separate these two record
 types explicitly in the new storage/native asset profiles. Preserve all
 meaningful historical revisions and unique failures; deduplicate their unchanged
 payloads instead of erasing history.
@@ -190,11 +228,11 @@ Provide two access forms:
    old contract where required. Permanent storage need not hold every expansion
    simultaneously.
 
-The reader may request a derived image by its stable parent/recipe reference.
+The reader may request a derived image by its reference page image and recipe.
 Perform crop/resize when requested; a disposable cache is optional. A few seconds
 of latency is accepted, and keeping warm caches or pre-rendering every derivative
-is not an archival requirement. Preserve sufficient parent detail so on-demand
-generation does not become an implicit resolution reduction.
+is not an archival requirement. Preserve sufficient reference page image detail
+so on-demand generation does not become an implicit resolution reduction.
 
 An individual thin issue manifest needs its object closure. Exporting or backing
 up one issue must include that closure, including shared schemas/runtime evidence
@@ -222,6 +260,9 @@ portable manifest/object model. See the Linux manual for
   and private operational state require their own version/sensitivity handling.
 - Distinguish unique restoration inputs/results from repeated packaging,
   identical validation exports and exactly regenerable derivatives.
+- Identify reference page images separately from navigation images, processing
+  variants and crops. Map each derivative to its reference page image and
+  operations, including annotations currently present only in rendered views.
 - Record external donor-source dependencies and recovery procedures. Do not
   move source masters or discard evidence based only on directory names.
 
@@ -253,13 +294,14 @@ No replacement of the live archive until the cutover is concrete and reviewable.
   schemas and hash-pinned exports must continue to work.
 - Register each input/result once. Store article/segment/issue relationships as
   manifest references; avoid recursive physical copying into every layer.
-- Store unique processing parents once. Replace ordinary crop/thumbnail payloads
+- Store unique reference page images once. Replace ordinary crop/thumbnail payloads
   with the complete rendering recipes described above. Support a derived-asset
   record without an output hash; do not force generated images into the old
-  file-pin schema. Keep unique annotated images as stored objects.
-- Preserve OCR text, TSV, settings and parent/recipe bindings. Make the future
-  OCR ZIP an on-demand download, generating its member images as needed, rather
-  than an obligatory second archival payload.
+  file-pin schema. Preserve annotations as data and generate annotated views;
+  retain unique image evidence until it has an equivalent reproducible record.
+- Preserve OCR text, TSV, settings and reference page image/recipe bindings.
+  Make the future OCR ZIP an on-demand download, generating its member images
+  as needed, rather than an obligatory second archival payload.
 - Adapt the reading-room build to consume the archive or materialized native
   exports and generate downloads. No reader redesign is part of this plan.
 - Keep comparison receipts permanently; put redundant rebuild expansions in
@@ -300,8 +342,8 @@ inside legacy ZIPs, full-page renders and other large unique representations. Fo
 keep the opaque object unless exact byte reconstruction has been proven. A new
 ZIP with equivalent extracted files is not the same historical ZIP.
 
-Evaluate further parent-render sharing and lossless encodings separately from
-resolution changes. Hash preserved objects and use direct decoded-pixel checks
+Evaluate further reference page image sharing and lossless encodings separately
+from resolution changes. Hash preserved objects and use direct decoded-pixel checks
 for representation pilots; do not introduce a per-crop hash requirement.
 Preserve unique OCR observations even if rerunning OCR is possible.
 Use the crop-quality pilot above before changing future recognition scale.
@@ -315,7 +357,9 @@ quality acceptance; no blanket image conversion or evidence deletion.
 An optimized archive must pass all of these gates:
 
 - Every durable stored object remains byte-exact. Generated crops/thumbnails
-  resolve from preserved parents and complete recipes, without per-crop hashes.
+  resolve from preserved reference page images and complete recipes, without
+  per-variant hashes. Every ordinary image variant is disposable, and removing
+  all variant caches leaves restoration content and generation ability intact.
   Historical native manifests remain intact as records; migrated packages state
   the new asset contract explicitly.
 - Corrected text/code, native structures, source mappings, byte ranges, assets,
