@@ -1140,6 +1140,61 @@
       "text_blocks": 42,
       "figures": 2,
       "review": "Checked the numbered commercial invoice, the three input screens, the B and C loops in the flowchart, and the printer listing. Its four products give 13,650,000, 8,040,000, 22,800,000 and 8,160,000, adding to the printed 52,650,000. Page 159 has one colon after the closing quote of PR#1 at line 1860. Preserved the prose reference to POKE 35 for tabulation alongside POKE 36 in the listing."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0039",
+      "title": "UNIX 2",
+      "native_manifest_sha256": "cdaadd6e2fe9a7625dbb108a15c3c30f76e67e654c8c338bfbbb28dc787c61b5",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-165.jpg",
+          "sha256": "17a343f8537ae9c2309cb0336a8d652a7d0ef9c33f6eee79ab27c34eb0c92420",
+          "bytes": 6703291
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-166.jpg",
+          "sha256": "5500beefe64ba99fdc18a58ea54e65cbbac49346e5a2ce903a9daa094f0b4fc4",
+          "bytes": 6388296
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-167.jpg",
+          "sha256": "27e4cb199bf5c2f77eb232aa4a78c76d6ab15ff14551edbd0c1005b77a969883",
+          "bytes": 6883394
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-168.jpg",
+          "sha256": "d5101e04ab672616d10d4d777f0d90c6407a2f85dd56e3a8e693465a15dda376",
+          "bytes": 6484471
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-169.jpg",
+          "sha256": "b1b988429ff087d43112d6579004ddb47f0af0bf6cde113696ae9683e144a5fb",
+          "bytes": 7834800
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-170.jpg",
+          "sha256": "1f671b9cd038c2e89f61987b3e3c22d7b46aba4f3cb71d35adb32d36d519acbe",
+          "bytes": 6911808
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-171.jpg",
+          "sha256": "8debe7558f753ce80b8e2457fe1ef4451b3f0b3ddc3cd6c89ed86dbc2b9f1163",
+          "bytes": 7115961
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-172.jpg",
+          "sha256": "7f501dbc74aaf6a0c4586a40897d7b3fe84c85a6efc9a7e87bd920a0fe18ed8a",
+          "bytes": 6772157
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-173.jpg",
+          "sha256": "9f452ab435acfb880a5f089d502d853b33196f1e9a28e8f8047fcec6a54e0dab",
+          "bytes": 7103725
+        }
+      ],
+      "text_blocks": 107,
+      "figures": 14,
+      "review": "Checked the ten sections across pages 165–173, including the paired drive photograph, Winchester drawing, modem caption, five-language sky and compiler diagram. Page 168 prints the example address 478211, Randam Access Memory, and 10/10 in the horoscope cartoon. The miniature C illustration ends at the bottom of the drawn sheet and the first declaration remains qualified. The final paragraph distinguishes software, people and hardware as system resources."
     }
   ]
 }
