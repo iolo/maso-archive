@@ -1,0 +1,36 @@
+{
+  "volume": "1984-11",
+  "toc_entry_id": "maso-1984-11-toc-0015",
+  "title": "애플 포트란",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-11/packages/issue-r01/articles/maso-1984-11-toc-0015/manifest.json",
+    "sha256": "ad07bd25659391b55ffd4bf9dbd6db64f4e2d02135d11e2379f6df886fc9d77f",
+    "bytes": 39403
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-11/packages/whole-issue/0015.json",
+    "sha256": "49760122154c2032efcda677b939b3a3e286de27fc061a3ee7ded08595886831",
+    "bytes": 30351
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "dc00cc03dcfe6ae6bdaa0420d0cd8dbc0675c5d65e4de1d152f891ca3e3dee18",
+    "bytes": 20354
+  },
+  "native_manifest_sha256": "50aed3374cadb836304f5bd0b2c4e6a63f4177965ee84578d2c1b61bf275b119",
+  "zip_receipt": {
+    "path": "archive/scans/1984-11/evidence/storage-migration/articles/0015/zip-members.json",
+    "sha256": "7eb2727394acaf18189be6069ffc643289aeb8655ae53610b4a9042adc3bb0aa",
+    "bytes": 40605
+  },
+  "counts": {
+    "pages": 4,
+    "regions": 57,
+    "source_crops": 57,
+    "raw_ocr_records": 55,
+    "historical_containers": 1,
+    "verified_zip_members": 223
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}
