@@ -15,6 +15,26 @@
       "text_blocks": 9,
       "figures": 1,
       "review": "Compared the printed title and all eight body paragraphs on page 11. The sentence at the foot of the left column continues at the top of the right. The uncaptained rose is present, and the original spellings in the invitation for submissions and final paragraph are retained."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0001",
+      "title": "특집 : 마이크로 컴퓨터와 인터페이스",
+      "native_manifest_sha256": "0034a5d98d25702db491894c8f5b71116190ac91357ddd3c78ec59aeb1361b58",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-012.jpg",
+          "sha256": "2e63b033cdcc81291e6c230a4d01abc5bafc15fd561843a024d6fcf23cedb7e7",
+          "bytes": 7152060
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-013.jpg",
+          "sha256": "ab0b5ccacce11dc0ecf76067b2caca81fd41ff8a247e1d41f8d58ab8dcdd991c",
+          "bytes": 9697775
+        }
+      ],
+      "text_blocks": 9,
+      "figures": 2,
+      "review": "Compared the printed title and six topic lines on page 12 and both paragraphs on page 13. The topics retain their printed order, including the CRT and communications wording. The two uncaptained portions of the equipment photograph span the facing pages. The prose ends with the request for understanding about the introductory level."
     }
   ]
 }
