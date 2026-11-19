@@ -240,6 +240,41 @@
       "text_blocks": 52,
       "figures": 5,
       "review": "Compared the editorial introduction, three rules, grid examples, flowchart, seven variable descriptions and program explanations with pages 40–42. Compared all five printed listing boxes and independently checked all 67 BASIC line numbers in left-then-right order. All nine numeric transfer targets exist. Line 160 compares against a space, line 210 prints POPURATION and line 640 returns to 210. The printed array dimensions and the distinction between the marked grid center and its caption are retained."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0010",
+      "title": "1분의 세월",
+      "native_manifest_sha256": "feda85d71c86b1c98e5a9124fc42a6047c260588f42e2013efbdc0a1fe1dac30",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-043.jpg",
+          "sha256": "9e733b2000973b48959eb109855e01bd185f4d9686b7abe1928f645b7a6816f4",
+          "bytes": 7483764
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-044.jpg",
+          "sha256": "5c26cc7331de707a1f75635ae4877c62d6775e6decbb8c0c361e725b585e7a38",
+          "bytes": 9443079
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-045.jpg",
+          "sha256": "fcc046d24c84cd544fe5f8f72211c8a96f68e9e56317b62ca2e05beb07056d89",
+          "bytes": 10365595
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-046.jpg",
+          "sha256": "a8b337d0abf482d898bcccbc2dfa9f0b0a0f4309a5c5b2ce060315d7b68de1eb",
+          "bytes": 9354139
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-047.jpg",
+          "sha256": "d5ce4e3b687eb394bba631552aa6fe6ddb05a8aefebd482f7b5cf86f3ec00626",
+          "bytes": 9078413
+        }
+      ],
+      "text_blocks": 27,
+      "figures": 7,
+      "review": "Compared the SPC-1000 instructions, CRT photograph, flowchart and four listing pages with the selected article. The print gives 11/04/25 in the prose and 16:15:23 in line 470. Menu entry 9 reads REODE on page 44 and BRAZL at line 1199 on page 46. Checked the map data across page breaks and the four named subroutines on page 47. The ambiguous glyphs in lines 560, 570 and 1891 retain their recorded qualifications."
     }
   ]
 }
