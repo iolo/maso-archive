@@ -1,0 +1,36 @@
+{
+  "volume": "1984-11",
+  "toc_entry_id": "maso-1984-11-toc-0001",
+  "title": "특집I : 애플베이직에서 기계어로",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-11/packages/issue-r01/articles/maso-1984-11-toc-0001/manifest.json",
+    "sha256": "654c5b0f3a2ce0ea4b4e79274caa5ad6b6c28094a4fea66532896a851b2dda6b",
+    "bytes": 116178
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-11/packages/whole-issue/0001.json",
+    "sha256": "048b85dc6d87e11f2442f22ee7b1126534fa12e585e2c17166ec1a9c0e2b959e",
+    "bytes": 86252
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "76c242cf299f6cbfb4ce8e87d2ebc5ed7b21a3bf36b8b0c19a2633efd9e84167",
+    "bytes": 70073
+  },
+  "native_manifest_sha256": "12cf6ffba0c3874b6d8d038838c8e907b8b465b46b19dc2b7433b393d47007dd",
+  "zip_receipt": {
+    "path": "archive/scans/1984-11/evidence/storage-migration/articles/0001/zip-members.json",
+    "sha256": "a477c71e4d72890137173ac2c10efed48e9a056fb3b62a17bd5dff902b77da26",
+    "bytes": 226284
+  },
+  "counts": {
+    "pages": 22,
+    "regions": 169,
+    "source_crops": 169,
+    "raw_ocr_records": 142,
+    "historical_containers": 5,
+    "verified_zip_members": 1220
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}
