@@ -11,7 +11,7 @@ from PIL import Image
 from tests import test_image_source as image_fixture
 from tools.pdf_restore.build import build as build_article
 from tools.pdf_restore.image_covers import build as build_covers
-from tools.pdf_restore.image_issue import build, check_export, inventory, read, validate_accounting
+from tools.pdf_restore.image_issue import build, check_export, inventory, projection, read, validate_accounting
 from tools.pdf_restore.inventory import pin, write_json
 from tools.pdf_restore.package import image_transform
 
@@ -140,6 +140,23 @@ class ImageIssueTests(unittest.TestCase):
         self.assertFalse((self.root/'bad').exists())
         recipe=read(self.recipe);recipe['toc']['sha256']='0'*64;write_json(self.recipe,recipe)
         with self.assertRaises(ValueError):self.export('bad-toc')
+
+    def test_partial_reading_requires_an_exact_declaration_and_a_gap(self):
+        toc_id = self.toc[0]['id']
+        article = self.articles[toc_id]
+        article.update(availability='partial', gaps=['One passage has no native reading.'])
+        self.ledger['entries'][0]['availability'] = 'partial'
+        self.ledger.update(readable_articles=0, partial_articles=1)
+        inputs = (self.ledger, self.toc, self.source, self.accounting, self.articles, self.covers)
+        with self.assertRaisesRegex(ValueError, 'Partial article declaration'):
+            validate_accounting(*inputs)
+        self.ledger['partial_article_ids'] = [toc_id]
+        counts = validate_accounting(*inputs)
+        package = projection(self.ledger, self.accounting, self.articles, counts)
+        self.assertEqual((package['availability'], package['partial_article_ids']), ('partial', [toc_id]))
+        article['gaps'] = []
+        with self.assertRaisesRegex(ValueError, 'recorded gap'):
+            validate_accounting(*inputs)
 
     def test_accounting_rejects_identity_ownership_and_completion_damage(self):
         for name in ['lost','duplicate','owner','folio','claim','cover','pending','count','group','canonical','heading','range']:

@@ -70,6 +70,11 @@ The [article 0043 rebuild](archive/scans/1983-12/evidence/whole-issue/replay-004
 
 The [article 0048 rebuild](archive/scans/1983-12/evidence/whole-issue/replay-0048.json) checked both eight-row truth tables against the printed buffer-control outputs and verified all five troubleshooting cases. The original drawings preserve the signal timing, wiring and inversion marks.
 
+The issue rebuild command materialized 49 article packages from compact manifests,
+the two original pilot articles from their checkpoint, and all four covers. Every
+component matched its recorded native manifest. The issue exporter now accepts a
+partial reading only when the ledger names the article and the article records its gap.
+
 ### Earlier December checks
 
 At the 44-article checkpoint, the seven most recent articles rebuilt from the issue pages with an empty crop

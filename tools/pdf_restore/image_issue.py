@@ -1,7 +1,7 @@
 """Data-only JPEG issue export: native articles, covers and all source dispositions.
 
-This complete-issue gate never performs OCR or builds a reading room. Original
-article packages remain intact; unlisted source rasters are copied unchanged.
+Every export accounts for the entire issue. A ledger that lists partial
+articles produces a partial export with those entries identified.
 """
 import argparse
 from collections import Counter
@@ -79,7 +79,7 @@ def validate_accounting(ledger, toc, source, accounting, articles, covers):
     require(ids and len(ids) == len(set(ids)) and [e['toc_entry_id'] for e in entries] == ids,
             'Canonical TOC coverage/order differs')
     require(all(t['issue_id'] == issue_id for t in toc), 'Foreign canonical TOC entry')
-    article_ids, headings = [], []
+    article_ids, headings, partial_ids = [], [], []
     owners = {}
     pages = source['pages']
     by_index = {p['source_index']:p for p in pages}
@@ -113,8 +113,11 @@ def validate_accounting(ledger, toc, source, accounting, articles, covers):
                 'Unresolved or unsupported canonical disposition')
         a = articles[e['toc_entry_id']]
         require(a['issue_id'] == issue_id and a['toc_entry_id'] == e['toc_entry_id'] and
-                a['availability'] == e['availability'] == 'readable' and
+                a['availability'] == e['availability'] and a['availability'] in ('readable', 'partial') and
                 a['verification']['status'] == e['verification'], 'Native article identity/outcome differs')
+        if a['availability'] == 'partial':
+            require(a['gaps'], 'Partial article requires a recorded gap')
+            partial_ids.append(e['toc_entry_id'])
         slug(a['id']); article_ids.append(a['id'])
         require(a['source']['kind'] == 'jpeg-set' and same_bytes(a['source'], accounting['source_descriptor']),
                 'Article source descriptor differs')
@@ -129,8 +132,9 @@ def validate_accounting(ledger, toc, source, accounting, articles, covers):
                 article_id=a['id'], package_manifest=e['package']['manifest'], region_ids=regions))
     require(set(articles) == {e['toc_entry_id'] for e in entries if e['classification'] == 'article'} and
             len(article_ids) == len(set(article_ids)), 'Duplicate/unaccounted native article')
-    require(ledger['canonical_identities'] == len(toc) and ledger['readable_articles'] == len(article_ids) and
-            ledger['group_headings'] == len(headings) and ledger['partial_articles'] == 0 and
+    require(ledger.get('partial_article_ids', []) == partial_ids, 'Partial article declaration differs')
+    require(ledger['canonical_identities'] == len(toc) and ledger['readable_articles'] == len(article_ids) - len(partial_ids) and
+            ledger['group_headings'] == len(headings) and ledger['partial_articles'] == len(partial_ids) and
             ledger['identitiesAwaitingDisposition'] == 0, 'Canonical outcome counts differ')
     require(covers['issue_id'] == issue_id and covers['availability'] == 'complete' and
             same_bytes(covers['source'], accounting['source_descriptor']) and
@@ -192,6 +196,13 @@ def projection(ledger, accounting, articles, counts):
     result = dict(schema_version=1, kind='jpeg-issue', id='scan-' + issue_id + '-issue', issue_id=issue_id,
                   availability='complete', verification='sample-reviewed', counts=counts,
                   articles=[], headings=[], covers={}, other_sources=[], limitations=LIMITATIONS)
+    if ledger['partial_articles']:
+        result['availability'] = 'partial'
+        result['partial_article_ids'] = ledger['partial_article_ids']
+        result['limitations'] = [
+            'The identified partial articles retain explicit gaps in their native readings.',
+            *LIMITATIONS[1:],
+        ]
     for e in ledger['entries']:
         id = slug(e['toc_entry_id'])
         if e['classification'] == 'article':
@@ -209,6 +220,19 @@ def projection(ledger, accounting, articles, counts):
                 classification=row['classification'], original=row['source_image'],
                 asset=dict(row['source_image'],path='other-sources/source-' + str(row['source_index']) + '.jpg')))
     return result
+
+
+def issue_schema(package):
+    schema = read(SCHEMA)
+    if package['availability'] == 'partial':
+        schema['$id'] = schema['$id'].replace('image-issue.schema', 'image-issue-partial.schema')
+        schema['title'] = 'Source-accounted native JPEG issue with partial readings'
+        schema['properties']['availability'] = {'const': 'partial'}
+        schema['properties']['partial_article_ids'] = {
+            'type': 'array', 'items': schema['properties']['id'], 'minItems': 1, 'uniqueItems': True,
+        }
+        schema['required'].append('partial_article_ids')
+    return schema
 
 
 def check_export(output):
@@ -278,6 +302,8 @@ def build(recipe_path, output, root=ROOT):
     require(not output.exists(), 'Use a fresh issue output')
     recipe = read(recipe_path); slug(recipe['issue_id'])
     inputs = {k:checked(root,recipe[k]) for k in ('source','ledger','toc','accounting')}
+    if 'component_selection' in recipe:
+        inputs['component_selection'] = checked(root,recipe['component_selection'])
     ledger, source, accounting = (read(inputs[k]) for k in ('ledger','source','accounting'))
     require(ledger['issue_id']==recipe['issue_id'] and ledger['source_accounting']['status']=='complete' and
             ledger['source_accounting']['accounting']==recipe['accounting'] and
@@ -301,7 +327,8 @@ def build(recipe_path, output, root=ROOT):
     covers = check_covers(cover_folder)
     counts = validate_accounting(ledger,toc_rows(inputs['toc'],recipe['issue_id']),source,accounting,articles,covers)
     package = projection(ledger,accounting,articles,counts)
-    Draft202012Validator(read(SCHEMA)).validate(package)
+    schema = issue_schema(package)
+    Draft202012Validator(schema).validate(package)
     for p in source['pages']:
         extra_inputs.append(checked(root,p['image']))
     if accounting.get('source_disposition_mode') == DISPOSITIONS_V2:
@@ -326,7 +353,11 @@ def build(recipe_path, output, root=ROOT):
             shutil.copyfile(checked(root,item['original']),target)
         for key,name in [('source','source.json'),('ledger','ledger.json'),('toc','toc.jsonl'),('accounting','source-accounting.json')]:
             shutil.copyfile(inputs[key],stage/name)
-        shutil.copyfile(recipe_path,stage/'recipe.json');shutil.copyfile(SCHEMA,stage/'schema.json')
+        shutil.copyfile(recipe_path,stage/'recipe.json')
+        if package['availability'] == 'partial':
+            write_json(stage/'schema.json',schema)
+        else:
+            shutil.copyfile(SCHEMA,stage/'schema.json')
         write_json(stage/'issue.json',package)
         write_json(stage/'provenance.json',{k:pin(stage,n) for k,n in [('source','source.json'),('ledger','ledger.json'),
             ('toc','toc.jsonl'),('accounting','source-accounting.json'),('recipe','recipe.json'),('schema','schema.json')]})
