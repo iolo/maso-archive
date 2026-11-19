@@ -26,3 +26,4 @@ Each entry records a checked article conversion and native rebuild.
 | 0023 | 심층적 회귀분석 | 166 | 1258 | [Article receipt](0023.json) |
 | 0024 | Visicalc의 활용 | 157 | 1085 | [Article receipt](0024.json) |
 | 0025 | 서북 편란법 | 58 | 414 | [Article receipt](0025.json) |
+| 0026 | 데이터 베이스 패키지 | 31 | 107 | [Article receipt](0026.json) |
