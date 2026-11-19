@@ -1,0 +1,36 @@
+{
+  "volume": "1984-11",
+  "toc_entry_id": "maso-1984-11-toc-0031",
+  "title": "사운드 키보드",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-11/packages/issue-r01/articles/maso-1984-11-toc-0031/manifest.json",
+    "sha256": "d21e5165c085fceebccebe4d01e8ed8b65711c6c1bf76f69a91eeb9c4cb97e2b",
+    "bytes": 20909
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-11/packages/whole-issue/0031.json",
+    "sha256": "e6608b5ce6f2401d31412439e12a0cdd0c9c696bce4d04646382d25eeeeb0500",
+    "bytes": 16230
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "1650b0e4067a7c7f7df9cc3bcc5bd5464becb4bb488196dd0693fbe1789c911a",
+    "bytes": 12821
+  },
+  "native_manifest_sha256": "76b24f3f8bbe81c02e20aa02edfdf08f13810e7e09765fcd82b63a058086ce88",
+  "zip_receipt": {
+    "path": "archive/scans/1984-11/evidence/storage-migration/articles/0031/zip-members.json",
+    "sha256": "0b70cdb75dbc48b4bef62c72f47c6e5e289ffcaf8964f4236ccd143d47454e54",
+    "bytes": 21041
+  },
+  "counts": {
+    "pages": 4,
+    "regions": 31,
+    "source_crops": 31,
+    "raw_ocr_records": 28,
+    "historical_containers": 1,
+    "verified_zip_members": 116
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}
