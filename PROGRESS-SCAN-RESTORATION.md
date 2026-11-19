@@ -126,6 +126,11 @@ matched their earlier exports byte for byte. The news department preserves 13
 briefs, and the reader column preserves seven exchanges and both schematics.
 The constellation program preserves 259 numbered lines and all 40 answer
 choices. Two cursor positions at lines 350 and 400 remain unreadable.
+On page 136, inspecting the red, green and blue channels separately with local
+contrast enhancement resolved the neighboring digits on lines 340 and 390.
+The two disputed digits still had missing strokes in every channel. Line 3020
+refers back to the same drawing routines, so it provides no second copy of
+either value.
 The Pascal article preserves the two-page opening cartoon and 18 code examples.
 See the [systems, education, mathematics, BASIC and news checks](archive/scans/1983-12/evidence/whole-issue/replay-0027-0029-0030-0031-0052.json),
 [constellation and reader-column checks](archive/scans/1983-12/evidence/whole-issue/replay-0033-0053.json)
