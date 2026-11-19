@@ -1,0 +1,36 @@
+{
+  "volume": "1984-11",
+  "toc_entry_id": "maso-1984-11-toc-0026",
+  "title": "애플 EPROM 프로그래머의 제작",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-11/packages/issue-r01/articles/maso-1984-11-toc-0026/manifest.json",
+    "sha256": "a54433c6dd7118f9e68ede062fc259ebb510a70d3ac3a06e17c4e584e275e9e5",
+    "bytes": 50336
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-11/packages/whole-issue/0026.json",
+    "sha256": "4f239f9ec05264a46d14c497c449f31e3d9119cdeaad7187aad1097876f6e466",
+    "bytes": 38375
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "90299d7b7aca9e89b2e9ad892cb1d92a0d2555bac1c9894fdcaedb1307c370fc",
+    "bytes": 28655
+  },
+  "native_manifest_sha256": "09dacf4c32a4f319dc14bb6f019b77c6cc64691ce280f2245a26238c9801b8e5",
+  "zip_receipt": {
+    "path": "archive/scans/1984-11/evidence/storage-migration/articles/0026/zip-members.json",
+    "sha256": "35a4a3abf252845f5f1237a31070f200b7e1fa849fcfc70d1cb7d32abc32be89",
+    "bytes": 95451
+  },
+  "counts": {
+    "pages": 8,
+    "regions": 68,
+    "source_crops": 68,
+    "raw_ocr_records": 59,
+    "historical_containers": 3,
+    "verified_zip_members": 508
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}
