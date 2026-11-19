@@ -1035,6 +1035,26 @@
       "text_blocks": 26,
       "figures": 2,
       "review": "Compared both book reviews, the illustrations and imprint blocks with pages 228–229. Telematic Society is printed with 350 pages and a price of 4,500 won. The second review names translator 정성호 and gives 302 pages. Checked the expert-system paragraph across its column break and restored the comma after 정보 홍수 in the list of chapter subjects."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0045",
+      "title": "리얼 타임 클럭 인터페이스",
+      "native_manifest_sha256": "986bd34936cc31c574e9ee64faa652c1e6ca3cf2cb501ac1953afbbee339646e",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-208.jpg",
+          "sha256": "4d30337ff5b1fbbd2b2a902ce423b08c1645dea3916709cdf05ace8b4c4d0206",
+          "bytes": 7860532
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-209.jpg",
+          "sha256": "f00cc35c1179736aeb05b016a93107c4d1b2192b2edb324067eccded08068c7a",
+          "bytes": 7442004
+        }
+      ],
+      "text_blocks": 26,
+      "figures": 2,
+      "review": "Checked the time display SAT NOV 19 3:16:58 PM, the card photograph, slot range 1–7 and four-line BASIC example. The three printed output examples use %, &, and a blank respectively. The Mountain Computer example prints 16;32;55.000. SCREEN continues into the right column before DO AT. The bookstore advertisement starts below the signed end of the article."
     }
   ]
 }
