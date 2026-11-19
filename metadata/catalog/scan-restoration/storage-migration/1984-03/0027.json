@@ -1,0 +1,36 @@
+{
+  "volume": "1984-03",
+  "toc_entry_id": "maso-1984-03-toc-0027",
+  "title": "의료보험수가 계산 프로그램",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-03/packages/issue-whole-r01/articles/maso-1984-03-toc-0027/manifest.json",
+    "sha256": "0060714ee95d958f8066eda4c29bb5b9027c3968e5dcb334a5d05be2374b202c",
+    "bytes": 66687
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-03/packages/whole-issue/0027.json",
+    "sha256": "97f97ba5feb23337c9430cb66e41f8aa4419612fb10faa09fa6ff0a4c8266201",
+    "bytes": 47310
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "a1d111d3f75ad129bc51dc153eec9afa37ffb9de449cc070c39f839245cf730f",
+    "bytes": 40135
+  },
+  "native_manifest_sha256": "f5b9c7203797e7d82d86b50172bc90674085e4ba1998eb429d334e1d398189ec",
+  "zip_receipt": {
+    "path": "archive/scans/1984-03/evidence/storage-migration/articles/0027/zip-members.json",
+    "sha256": "57a6f15d7f582ecd7ffde6fcb3880813793a377b49f37758fa5f6cda5e5be8b3",
+    "bytes": 131232
+  },
+  "counts": {
+    "pages": 8,
+    "regions": 108,
+    "source_crops": 108,
+    "raw_ocr_records": 77,
+    "historical_containers": 3,
+    "verified_zip_members": 688
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}
