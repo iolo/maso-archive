@@ -1250,6 +1250,31 @@
       "text_blocks": 291,
       "figures": 9,
       "review": "Compared the Korean inventory, eight worksheet printouts and the three lessons on pages 177–180. Independently recalculated all nine product rows in each of the four populated reports, including sales amounts and whole-won rounding. Baseline totals are 77141, 3857.05 and 73283.95. The changed inputs yield 78794, 3939.7 and 74854.3. The instruction for E17 still cites D7.D15 in print. The instruction labeled A6 refers to E16."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0053",
+      "title": "Q&A",
+      "native_manifest_sha256": "71768def7dfe1cb1882cc5ffa084d902d1959805d7ce420f3462c6322d32f7d2",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-181.jpg",
+          "sha256": "6217d5040474f9587208a9776f54558583659ac72273f46d841f5f37f68cbe34",
+          "bytes": 6951329
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-182.jpg",
+          "sha256": "1ab45fe02c957adf0630701273f333e4a76a9a96d69754db316ebaf9063b415a",
+          "bytes": 6270990
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-183.jpg",
+          "sha256": "b02f6b685e87bc0029853956a0cded57b283213df6885a51f33edd4aceeca7a8",
+          "bytes": 7136644
+        }
+      ],
+      "text_blocks": 50,
+      "figures": 3,
+      "review": "Checked seven questions, their answers, both circuit diagrams and the question that crosses the page 181/182 boundary. The six-line renumbering example preserves its branch by changing THEN 20 to THEN 40. The menu prints SELELT ONE. Read the D/A question signature from page 183 as 신 득수."
     }
   ]
 }
