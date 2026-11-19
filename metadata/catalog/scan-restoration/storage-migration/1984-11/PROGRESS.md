@@ -6,3 +6,4 @@ Each entry records a checked article conversion and native rebuild.
 | --- | --- | ---: | ---: | --- |
 | 0001 | 특집I : 애플베이직에서 기계어로 | 169 | 1220 | [Article receipt](0001.json) |
 | 0032 | 읽을거리 : 통합 소프트웨어 | 69 | 538 | [Article receipt](0032.json) |
+| 0034 | 편집자 노트 | 6 | 22 | [Article receipt](0034.json) |
