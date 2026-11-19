@@ -1,0 +1,36 @@
+{
+  "volume": "1984-11",
+  "toc_entry_id": "maso-1984-11-toc-0013",
+  "title": "수학을 통한 논리학습",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-11/packages/issue-r01/articles/maso-1984-11-toc-0013/manifest.json",
+    "sha256": "aa50b762f1203cae213b5e063ae076ad4482b665caddfbac84a8125bb555f409",
+    "bytes": 35294
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-11/packages/whole-issue/0013.json",
+    "sha256": "5c24536297755ce7c65bcaf8b6fdadc4ce2cd6a2b7f9c7a32fe9b0a60b87f8d2",
+    "bytes": 27253
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "5ee91456a173a1b960b52fb2a11e9a1c27fd00e36f6d871fb28b1a9bc00effb5",
+    "bytes": 20524
+  },
+  "native_manifest_sha256": "f22d8637b8c1f59d2c8d9df0171e89ec6b440ce9d90362ef72c31f5cb7fea23d",
+  "zip_receipt": {
+    "path": "archive/scans/1984-11/evidence/storage-migration/articles/0013/zip-members.json",
+    "sha256": "c062f0e6fccb984d32f95618abf83fc93006096670a01a57756ae2ad4a2e18f3",
+    "bytes": 36296
+  },
+  "counts": {
+    "pages": 6,
+    "regions": 52,
+    "source_crops": 52,
+    "raw_ocr_records": 50,
+    "historical_containers": 1,
+    "verified_zip_members": 203
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}
