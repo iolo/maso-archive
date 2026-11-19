@@ -29,3 +29,4 @@ Each entry records a checked article conversion and native rebuild.
 | 0026 | 데이터 베이스 패키지 | 31 | 107 | [Article receipt](0026.json) |
 | 0027 | 의료보험수가 계산 프로그램 | 108 | 688 | [Article receipt](0027.json) |
 | 0028 | UP DATE 프로그램의 작성 | 38 | 135 | [Article receipt](0028.json) |
+| 0030 | 기계어 테크닉 | 41 | 156 | [Article receipt](0030.json) |
