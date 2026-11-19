@@ -295,6 +295,26 @@
       "text_blocks": 7,
       "figures": 1,
       "review": "Compared the gameplay instructions, maze photograph and the two facing listing columns. Page 49 reads 미로 밖으로 in the sixth-level description. Corrected 뒤로 to 미로 in the article and its source-region transcription. Checked the six menu entries, the 1,000-point bonus, both monster routines and the final ]RUN10 prompt. The faded glyph in line 580 remains qualified."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0012",
+      "title": "자동차 경주",
+      "native_manifest_sha256": "99b323742799865e9cefb266d136bd05415d4f0fe99da54e444c0cd125260d92",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-050.jpg",
+          "sha256": "a8302a380c1c28d7e2f71298406fb88be25289f61147d00762e83bb8440cb315",
+          "bytes": 7711642
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-051.jpg",
+          "sha256": "917d27cb3ee421ec7f30653978d0a214269a9ece2e102fd968160754398db6f2",
+          "bytes": 7933407
+        }
+      ],
+      "text_blocks": 13,
+      "figures": 1,
+      "review": "Compared the FC-100 controls, photograph and both listing pages. Page 51 shows two consecutive c notes after fed in the PLAY string at line 900. Removed one extra c from the transcription and checked the score thresholds, dotted TO.1000 and final four DATA rows against the print. The operator at line 610 remains qualified."
     }
   ]
 }
