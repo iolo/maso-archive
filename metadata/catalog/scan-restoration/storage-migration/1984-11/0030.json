@@ -1,0 +1,36 @@
+{
+  "volume": "1984-11",
+  "toc_entry_id": "maso-1984-11-toc-0030",
+  "title": "SPC-CLOCK",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-11/packages/issue-r01/articles/maso-1984-11-toc-0030/manifest.json",
+    "sha256": "8294f5bfd32a49ad1a8f993ce8d983a8f89b7d9eca287263f3331a8b7955788f",
+    "bytes": 28180
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-11/packages/whole-issue/0030.json",
+    "sha256": "75b03567738199156922ed3447054a4ed413d2fb25f10ba343fdf7eedcd4a904",
+    "bytes": 21718
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "4ff4f6cae5d0617986bcbc1a689373862694bd66d7f53d816bd2fe3d11756704",
+    "bytes": 17624
+  },
+  "native_manifest_sha256": "15af84e31282608532442a9f11e0caefda331ea56033c0f980ac2fd4f60c403a",
+  "zip_receipt": {
+    "path": "archive/scans/1984-11/evidence/storage-migration/articles/0030/zip-members.json",
+    "sha256": "075532907b42afd25d11a76e2c648eed78e9113cf93db883ae32da77d97d6a01",
+    "bytes": 28751
+  },
+  "counts": {
+    "pages": 6,
+    "regions": 42,
+    "source_crops": 42,
+    "raw_ocr_records": 39,
+    "historical_containers": 1,
+    "verified_zip_members": 160
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}

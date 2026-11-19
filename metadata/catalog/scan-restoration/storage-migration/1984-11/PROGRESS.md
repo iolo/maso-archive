@@ -30,3 +30,4 @@ Each entry records a checked article conversion and native rebuild.
 | 0026 | 애플 EPROM 프로그래머의 제작 | 68 | 508 | [Article receipt](0026.json) |
 | 0027 | MAX-PRINT | 21 | 79 | [Article receipt](0027.json) |
 | 0029 | 공모총평 | 10 | 38 | [Article receipt](0029.json) |
+| 0030 | SPC-CLOCK | 42 | 160 | [Article receipt](0030.json) |
