@@ -765,6 +765,36 @@
       "text_blocks": 46,
       "figures": 7,
       "review": "Compared all four pages, including the three-column joins and the photographs that interrupt the prose. The words 스크린 and 컴퓨터 split across columns, and the discussion of classroom life continues from page 123 to 124. Page 125 repeats a passage as a pull quote and closes with the Baltimore NECC report and the proposal for classroom use."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0052",
+      "title": "정보레이다",
+      "native_manifest_sha256": "9c637aa47f32b3bc327c431bcad06e92d64b37b842c2a9b85a8351a7c6eaca11",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-086.jpg",
+          "sha256": "82f4cadf32d615ae89a12d289f0d0c276fbd9f734c4bdd3e6a115a6a245d319b",
+          "bytes": 8238631
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-087.jpg",
+          "sha256": "0de45e20b4a5c547207cf74a030ef25d72bad1366f5d72c6842671a35671318b",
+          "bytes": 8826921
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-088.jpg",
+          "sha256": "02ffde4d9585b60a5c4d9a3b22cc2c9d82e28f820e94c1a05721ddbd28b3cfb8",
+          "bytes": 7279408
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-089.jpg",
+          "sha256": "8bc3d651429f35b47377fedb0da3684a72e96ed3dc7f23c07388a4c883e08361",
+          "bytes": 7599577
+        }
+      ],
+      "text_blocks": 65,
+      "figures": 7,
+      "review": "Read the 13 news items across pages 86–89, including the MALUM and terminal reports that continue at the tops of the next pages. The two terminals have different printed dimensions: LINK 150 is 80 by 24 and JP-3000 KE is 80 by 25. Checked the 980,000-won JP price, the four-city exhibition itinerary, three office moves and the boundary above the separate book advertisement."
     }
   ]
 }

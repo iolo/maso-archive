@@ -53,7 +53,7 @@ Fifty article checkpoints were committed together between 15:22:17 and
 | 0029 | 컴퓨터는 하나의 도구가 아닌 자원 | 122–125 | 155 files matched in independent builds. Checked the column joins, the repeated pull quote on page 125 and the Baltimore NECC passage against pages 122–125. |
 | 0030 | 연립 방정식 | 126–127 | 53 files matched in independent builds. |
 | 0031 | 베이직 프로그램의 번역 | 128–133 | 267 files matched in independent builds. |
-| 0052 | 정보레이다 | 86–89 | 143 files matched in independent builds. |
+| 0052 | 정보레이다 | 86–89 | 143 files matched in independent builds. Checked all 13 news items, the two terminal specifications, the three relocation notices and the page 89 advertisement boundary. |
 | 0033 | 별자리 공부 | 135–139 | 81 files matched in independent builds. |
 | 0053 | Q&A | 181–183 | 144 files matched in independent builds. |
 | 0034 | 파스칼 프로그래밍 2 | 140–144 | 248 files matched in independent builds. |
