@@ -1,0 +1,36 @@
+{
+  "volume": "1984-11",
+  "toc_entry_id": "maso-1984-11-toc-0016",
+  "title": "기초 테크닉 코너",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-11/packages/issue-r01/articles/maso-1984-11-toc-0016/manifest.json",
+    "sha256": "c76d980cfea1d20b02a378af3c6cf30f09ca7bc886fadb6ddbc8ebd46941df60",
+    "bytes": 19034
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-11/packages/whole-issue/0016.json",
+    "sha256": "6cc37a25f176cf176263314bcbe11e21825e2d90e10b5da285881ea5d88672a9",
+    "bytes": 15092
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "8bb4f2047e89cd3641727328e355a4fc0e3c87b40aa1e9c3081ba6f8a7e6f7e9",
+    "bytes": 10912
+  },
+  "native_manifest_sha256": "a9717837890d28f58297af3fdfa02fd5c7e7d1d1eb65da2d7ebef885412fe47f",
+  "zip_receipt": {
+    "path": "archive/scans/1984-11/evidence/storage-migration/articles/0016/zip-members.json",
+    "sha256": "eb43f84fd47a66b203f4358ed42c85c9db032a88d673b50b0f08a83a016b77a3",
+    "bytes": 19108
+  },
+  "counts": {
+    "pages": 3,
+    "regions": 28,
+    "source_crops": 28,
+    "raw_ocr_records": 27,
+    "historical_containers": 1,
+    "verified_zip_members": 110
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}
