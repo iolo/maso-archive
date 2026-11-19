@@ -6,7 +6,7 @@ Updated 2026-11-19. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 The archive holds one reference page set. Restoration reuses generated crops under `work/`. The issue ledger accounts for 236 scans, five directory headings, four covers and 24 other reviewed full-page images. The [issue inventory](metadata/catalog/scan-restoration/1983-12-progress.json) records package checksums and outstanding entries.
 
-**5 of 51 readable article packages recorded in Git.**
+**6 of 51 readable article packages recorded in Git.**
 
 | TOC | Article | Pages | Checkpoint |
 | --- | --- | --- | --- |
@@ -15,6 +15,7 @@ The archive holds one reference page set. Restoration reuses generated crops und
 | 0001 | 특집 : 마이크로 컴퓨터와 인터페이스 | 12–13 | 22 files matched in independent builds. |
 | 0002 | 인터페이스란 무엇인가 | 14–16 | 105 files matched in independent builds. |
 | 0003 | CRT 터미널 인터페이스 및 통신제어방식 | 17–19 | 106 files matched in independent builds. |
+| 0004 | 키보드의 동작원리와 인터페이스 | 20–22 | 136 files matched in independent builds. |
 
 **M59 accepts the native ending on 224–227 of 도형정의표의 정복** in two matching
 **108-file exports**. All 33 crops, 22 recognition bindings, 7,119 native records
