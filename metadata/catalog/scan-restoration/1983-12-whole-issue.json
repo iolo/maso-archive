@@ -28,20 +28,20 @@
     "maso-1983-12-toc-0028"
   ],
   "component_selection": {
-    "path": "archive/scans/1983-12/packages/issue-r17/selection.json",
-    "sha256": "eb1ae632a5f02e05b7a9cb8bc9613c37966d56972fe29014005c9e391091fbfe",
-    "bytes": 10400
+    "path": "archive/scans/1983-12/packages/issue-r18/selection.json",
+    "sha256": "f25ce908c18f55a08b765ed87b2eccc26e2b85d12e12a9f647f14bd5dda2ca26",
+    "bytes": 10404
   },
   "issue_recipe": {
-    "path": "archive/scans/1983-12/packages/issue-r17/recipe.json",
-    "sha256": "3d111eb6e584b8e2fc27f13ecd87b08e68c706867e6855fbc6545eab82fd5614",
+    "path": "archive/scans/1983-12/packages/issue-r18/recipe.json",
+    "sha256": "4f65d1abd3861327bb314e1b4f3a344db63bad0d8d5065cf2d1f488df42a2ee5",
     "bytes": 1036
   },
   "verification": {
-    "path": "archive/scans/1983-12/evidence/whole-issue/issue-r17-verification.json",
-    "sha256": "db6293048c48f60bd11aa0222befb74f77b2c772ac9f7872d2737c2a1390e2c9",
+    "path": "archive/scans/1983-12/evidence/whole-issue/issue-r18-verification.json",
+    "sha256": "b7e8aba0c306250b3f93bd9dd0ca3e3511f86314936f91f0baa9b804b4abebc9",
     "bytes": 2051
   },
   "matching_files_including_manifest": 5620,
-  "native_manifest_sha256": "491622d57fd0f195771e5cc8e854363063d4bc782e5d4dbf910eab0ae6ddf5fa"
+  "native_manifest_sha256": "8078bdfaac942738caaabadecc171accbb44c75b8d3adbea070a76e1d4ea7b65"
 }

@@ -1300,6 +1300,51 @@
       "text_blocks": 48,
       "figures": 3,
       "review": "Compared all three pages with the six-part outline, two 14-by-16 ㄱ grids and the decomposed example 이것은 예제입니다. The first grid is labeled 초성 and the second 종성. Checked the ambiguous ㄱ before the following ㅓ in the example and the printed CTRL-K/CTRL-E distinction. The article places 20 by 12 Hangul characters on 280 by 192 dots, versus 40 by 24 text characters. The reference to 표 1 has no matching table on these pages."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0049",
+      "title": "특별레포트 : 한글 베이직의 구현 중간보고",
+      "native_manifest_sha256": "aa308fd9d66a7749da46803d0511ec35cbdab12a8842487c418d7da5c5d86de2",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-184.jpg",
+          "sha256": "3afa6231e655baa7a3f79b6f467a79aed3d3646919fd67a10b6510cac78f6fa1",
+          "bytes": 5979134
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-185.jpg",
+          "sha256": "7fc6ee1421eb34cee2aef63592cd8ea47e84f4284b47c5448d4adb880ceee780",
+          "bytes": 8397607
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-186.jpg",
+          "sha256": "c8bd5f706d526b604a20ee3a6b85e45280e7a5f189a4ad9a81f7d609b0676601",
+          "bytes": 7112341
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-187.jpg",
+          "sha256": "081ff000804e8af8ad678417633710b06895c93fa620e76f6285a5b9c8327715",
+          "bytes": 6303673
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-188.jpg",
+          "sha256": "7e561d5599e00b753d75b87f110655054395a259b2bbe59f91a7c93ba46d7117",
+          "bytes": 6222466
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-189.jpg",
+          "sha256": "8750fae9431aa1c2aeafd720ba4675ee78c33646a5450885f6e6179dd4d8d50d",
+          "bytes": 6779306
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-190.jpg",
+          "sha256": "055c1db4f7a6ba9cad6b5f23995c85d9c65490478be82526b3a69c1596ec4c19",
+          "bytes": 6574662
+        }
+      ],
+      "text_blocks": 223,
+      "figures": 5,
+      "review": "Checked the seven-page Hangul BASIC report, the two-language terminal example and the 56 and 52 rows on the two keyword-chart pages. The magnified LSET row on page 188 shows N$ in both languages. Restored the Korean example in the native table and its text. Retained 변화 and 반복 for FOR at their respective locations, the blank GET continuation cells and RESUME 800 opposite 재개 80. Figure 2 labels ROM 32KB, RAM 64KB and video RAM 16KB."
     }
   ]
 }
