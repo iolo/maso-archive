@@ -328,8 +328,8 @@
   "issue_export": "verified-partial",
   "issue_export_record": {
     "path": "metadata/catalog/scan-restoration/1983-12-whole-issue.json",
-    "sha256": "d004683d535242d661ebb94dcf26a8093ba65d39458025a074eae55465f4ad2d",
-    "bytes": 1426
+    "sha256": "6927bfcfd03187d00130001a0bf073ad5fe7496f7fc92b284c605f0ec7bdc120",
+    "bytes": 1434
   },
   "partial_article_verification": {
     "path": "archive/scans/1983-12/evidence/whole-issue/replay-0028-r02.json",

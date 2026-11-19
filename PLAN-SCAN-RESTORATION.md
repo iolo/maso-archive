@@ -34,7 +34,7 @@ The December 1983 issue export includes 50 readable articles, one partial articl
 five directory headings and four covers. The partial reading is article 0028 on
 pages 120–121. The source ledger accounts for all 236 scans, including shared
 page 232 and the separately supplied payment slips. Two builds reproduced all
-5,616 files. The [December issue record](metadata/catalog/scan-restoration/1983-12-whole-issue.json)
+5,620 files. The [December issue record](metadata/catalog/scan-restoration/1983-12-whole-issue.json)
 pins the selection, recipe and verification receipt.
 
 To reproduce the issue, materialize its components under `work/`, build into a
@@ -42,8 +42,8 @@ fresh output directory, then verify that directory independently.
 
 ```sh
 export PYTHONPATH=.:src
-python3 -m tools.pdf_restore.page_issue archive/scans/1983-12/packages/issue/selection.json
-python3 -m tools.pdf_restore.image_issue --recipe archive/scans/1983-12/packages/issue/recipe.json \
+python3 -m tools.pdf_restore.page_issue archive/scans/1983-12/packages/issue-r02/selection.json
+python3 -m tools.pdf_restore.image_issue --recipe archive/scans/1983-12/packages/issue-r02/recipe.json \
   --output work/scan-restoration/1983-12-whole/fresh-issue
 python3 -m tools.pdf_restore.image_issue --check --output work/scan-restoration/1983-12-whole/fresh-issue
 ```

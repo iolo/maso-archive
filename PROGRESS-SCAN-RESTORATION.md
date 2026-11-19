@@ -6,7 +6,7 @@ Updated 2026-11-19. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 The archive holds one reference page set. Restoration reuses generated crops under `work/`. The issue ledger accounts for 236 scans, five directory headings, four covers and 24 other reviewed full-page images. The [issue inventory](metadata/catalog/scan-restoration/1983-12-progress.json) records package checksums and outstanding entries.
 
-**50 readable articles and one partial article.** Article 0028 retains an explicit gap on pages 120–121. Two issue builds reproduced all 5,616 files byte for byte. The standalone checker verified one export with access to the archive, crop cache and other builds blocked. It used the two article schemas installed with the checker. The [issue verification record](metadata/catalog/scan-restoration/1983-12-whole-issue.json) identifies the exact manifests and rebuild inputs.
+**50 readable articles and one partial article.** Article 0028 retains an explicit gap on pages 120–121. Two issue builds reproduced all 5,620 files byte for byte. The standalone checker verified one export with access to the archive, crop cache and other builds blocked. It used the two article schemas installed with the checker. The [issue verification record](metadata/catalog/scan-restoration/1983-12-whole-issue.json) identifies the exact manifests and rebuild inputs.
 
 | TOC | Article | Pages | Checkpoint |
 | --- | --- | --- | --- |
@@ -72,7 +72,8 @@ The [article 0048 rebuild](archive/scans/1983-12/evidence/whole-issue/replay-004
 
 Revision 2 of article 0028 adds the six lines at the foot of page 120 explaining
 why a colon between BASIC statements saves four bytes. Both builds preserved all
-15 earlier reading blocks. The remaining gap on pages 120–121 covers the monitor
+15 earlier reading blocks. The revised issue export reproduced the other 50 article
+manifests and the four-face cover manifest byte for byte. The remaining gap on pages 120–121 covers the monitor
 procedures. See the [article revision check](archive/scans/1983-12/evidence/whole-issue/replay-0028-r02.json).
 
 The issue rebuild command materialized 49 article packages from compact manifests,
