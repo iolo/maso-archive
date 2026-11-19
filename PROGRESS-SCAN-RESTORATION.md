@@ -47,7 +47,7 @@ Fifty article checkpoints were committed together between 15:22:17 and
 | 0016 | 사각형 게임 DOTS | 72–75 | 98 files matched in independent builds. Corrected the platform label and checked the board instructions, seven character codes and line 990. |
 | 0017 | Hi-Q게임 | 76–82 | 174 files matched in independent builds. Checked the diagram positions, move order in print and final ten-peg board against pages 76–82. |
 | 0018 | 통나무 게임 | 83–85 | 62 files matched in independent builds. Corrected the platform label on page 83. Checked the three-turn screen, the four-chance prose and the 15-point award against the listing. |
-| 0020 | 교육용 프로그램 설계의 테크닉 | 92–99 | 231 files matched in independent builds. |
+| 0020 | 교육용 프로그램 설계의 테크닉 | 92–99 | 231 files matched in independent builds. Checked the three listings and flowcharts. Corrected the punctuation in line 440 against page 99 and retained the faded ending of line 340. |
 | 0021 | 키보드 픽스 | 100–101 | 63 files matched in independent builds. |
 | 0027 | 마이크로 컴퓨터 시스템 입문 2 | 115–119 | 174 files matched in independent builds. |
 | 0029 | 컴퓨터는 하나의 도구가 아닌 자원 | 122–125 | 155 files matched in independent builds. |

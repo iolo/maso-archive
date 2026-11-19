@@ -545,6 +545,56 @@
       "text_blocks": 10,
       "figures": 1,
       "review": "Compared the opening illustration, both prose columns and the game listing on pages 83–85. The source reads 컴패티블. It shows three turns on screen and at line 110, while the prose grants four. The prose prints YOU GOT IT, line 790 prints YOU GOT HIT., and line 1300 adds 15 points. Line 400 is faint at the last coordinate."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0020",
+      "title": "교육용 프로그램 설계의 테크닉",
+      "native_manifest_sha256": "2418f74a3b8e569f91543acc900badba6308041c0549d4606356b5143232b3a1",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-092.jpg",
+          "sha256": "e5c8130561b60edd134f3ac67604b0e9e864be243e2756292608854f768d8a6b",
+          "bytes": 7673422
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-093.jpg",
+          "sha256": "1faab8ba73647a2b86f221f45a42a42651aced71519dc81ab19303c6a0f5d7f9",
+          "bytes": 8739443
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-094.jpg",
+          "sha256": "2108ea8186a3154c4e397defb2e5e8bb2fbbf66cfc05fb106b2ed7c533e370d8",
+          "bytes": 7733747
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-095.jpg",
+          "sha256": "951605b3add5b4bba954f5a0e9edc6456a782fbeb87c39b9190f4d8700c708bc",
+          "bytes": 6459933
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-096.jpg",
+          "sha256": "7de6726b7ef31de6a3bc394a6d4fd37aeebbdfb4841fdd606876f3c9a00fe5bf",
+          "bytes": 6904176
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-097.jpg",
+          "sha256": "ede75d8352df6ee15647a49f04b2a0a9304c2c685cea18e50621c4dc1a97962a",
+          "bytes": 10262688
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-098.jpg",
+          "sha256": "a8c460a26877f265f8d779dcff1a70ed709448cc36cb0fda6e088fbc32c5417b",
+          "bytes": 6626861
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-099.jpg",
+          "sha256": "0467ac8d7a8a1eb999d612a9928698ebfe66e68c11e1a349e6760f7cb7a0f6ba",
+          "bytes": 6434984
+        }
+      ],
+      "text_blocks": 114,
+      "figures": 6,
+      "review": "Compared the seven and six teaching objectives, three flowcharts and listings, the density example and the scoring rules on pages 92–99. Page 99 line 440 prints WOOPS:YOU. Line 340 fades after RETU, and the outer loop arrows in Figure 3 point inward at both ends as previously recorded."
     }
   ]
 }
