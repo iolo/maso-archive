@@ -830,6 +830,46 @@
       "text_blocks": 14,
       "figures": 1,
       "review": "Compared the HYCOM-800 explanation, listing and example run on page 134. The nine two-digit inputs appear in the correct printed order after sorting, from 18 to 97. The program reads strings, uses 00 as a terminator and prints 260 again between 270 and 290. The restoration preserves both occurrences."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0031",
+      "title": "베이직 프로그램의 번역",
+      "native_manifest_sha256": "117314ad05296404ad8f27d0d895c45cc46389512d5fd9bac6348656fd968194",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-128.jpg",
+          "sha256": "c2ee885d588b36a982bcc891b71f27796156672771423413ba577c59f2497731",
+          "bytes": 12701332
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-129.jpg",
+          "sha256": "aa99c4e7292dbd7be164af2bfbe7cc17a8a01b2517417d90a5edd6b8cde6a165",
+          "bytes": 12682055
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-130.jpg",
+          "sha256": "49a305fcc320a41149c5e6ff6cb98d5aac9ac18271119700a2b34a2fac02be4c",
+          "bytes": 8259396
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-131.jpg",
+          "sha256": "f2aeeaf63e11ef8c0870b0bdd6c451dda317e06ff256afd3e9b85e51cf8d2167",
+          "bytes": 7672759
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-132.jpg",
+          "sha256": "eabed0b9a6edcf5dc1e4068d2811f7a61737511019fe8cb6af89d5a8e926c93b",
+          "bytes": 7135188
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-133.jpg",
+          "sha256": "e263d741156f1068d59428c9e2268986b856148f4407ea01e11f3e4027a6e110",
+          "bytes": 7544920
+        }
+      ],
+      "text_blocks": 102,
+      "figures": 2,
+      "review": "Compared the six questions about translating a BASIC program, five special cases, source examples and closing debugging advice on pages 128–133. The page 133 debugging paragraph breaks after 험 and resumes with 를. The restored text preserves that printed wording. Verified the two line-100 labels and decimal comma on page 131 and the printed A<28 and AI$ on page 133."
     }
   ]
 }

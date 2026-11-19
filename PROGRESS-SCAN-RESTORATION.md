@@ -52,7 +52,7 @@ Fifty article checkpoints were committed together between 15:22:17 and
 | 0027 | 마이크로 컴퓨터 시스템 입문 2 | 115–119 | 174 files matched in independent builds. Compared the seven figures, the two Qs as printed on page 118 and the four references above the advertisement on page 119. |
 | 0029 | 컴퓨터는 하나의 도구가 아닌 자원 | 122–125 | 155 files matched in independent builds. Checked the column joins, the repeated pull quote on page 125 and the Baltimore NECC passage against pages 122–125. |
 | 0030 | 연립 방정식 | 126–127 | 53 files matched in independent builds. Restored the final colon on line 410. Checked the matrix layout, the END branch, the incomplete line 290 and the order of inputs. |
-| 0031 | 베이직 프로그램의 번역 | 128–133 | 267 files matched in independent builds. |
+| 0031 | 베이직 프로그램의 번역 | 128–133 | 267 files matched in independent builds. Restored the unusual wording at the page 133 line break. Checked the repeated line number, decimal comma and Apple keyboard example. |
 | 0052 | 정보레이다 | 86–89 | 143 files matched in independent builds. Checked all 13 news items, the two terminal specifications, the three relocation notices and the page 89 advertisement boundary. |
 | 0033 | 별자리 공부 | 135–139 | 81 files matched in independent builds. |
 | 0053 | Q&A | 181–183 | 144 files matched in independent builds. |
