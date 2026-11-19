@@ -39,7 +39,7 @@ Fifty article checkpoints were committed together between 15:22:17 and
 | 0007 | 데이터 통신과 인터페이스 | 34–37 | 109 files matched in independent builds. Checked four pages, both modem tables, all eight Apple-Cat features and the three closing criteria. |
 | 0009 | 라이프 게임 | 40–42 | 130 files matched in independent builds. Compared all five listing boxes and checked all 67 BASIC lines and nine numeric transfer targets against page 42. |
 | 0010 | 1분의 세월 | 43–47 | 112 files matched in independent builds. Compared pages 43–47, including the city menu, map DATA and clock subroutines. |
-| 0011 | 체이스(CHASE) | 48–49 | 38 files matched in independent builds. |
+| 0011 | 체이스(CHASE) | 48–49 | 38 files matched in independent builds. Corrected the sixth-level instructions against page 49 and verified the revised article in two volume builds. |
 | 0012 | 자동차 경주 | 50–51 | 54 files matched in independent builds. |
 | 0013 | 포커 게임 | 52–59 | 196 files matched in independent builds. |
 | 0014 | 황금풍뎅이의 비밀 | 60–67 | 139 files matched in independent builds. |

@@ -275,6 +275,26 @@
       "text_blocks": 27,
       "figures": 7,
       "review": "Compared the SPC-1000 instructions, CRT photograph, flowchart and four listing pages with the selected article. The print gives 11/04/25 in the prose and 16:15:23 in line 470. Menu entry 9 reads REODE on page 44 and BRAZL at line 1199 on page 46. Checked the map data across page breaks and the four named subroutines on page 47. The ambiguous glyphs in lines 560, 570 and 1891 retain their recorded qualifications."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0011",
+      "title": "체이스(CHASE)",
+      "native_manifest_sha256": "b6c966f0bbf182aa536879df7a5702e668307f6d56455d2409cadd1c5952ed82",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-048.jpg",
+          "sha256": "4d4b47402dee4d39541380052e0b085a6fff568bd3359d647868a8692efe7b4f",
+          "bytes": 7750057
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-049.jpg",
+          "sha256": "61532d26858e480e7738a21abcaffadea1663848e8d01bd4261064d18a12b0f0",
+          "bytes": 8676549
+        }
+      ],
+      "text_blocks": 7,
+      "figures": 1,
+      "review": "Compared the gameplay instructions, maze photograph and the two facing listing columns. Page 49 reads 미로 밖으로 in the sixth-level description. Corrected 뒤로 to 미로 in the article and its source-region transcription. Checked the six menu entries, the 1,000-point bonus, both monster routines and the final ]RUN10 prompt. The faded glyph in line 580 remains qualified."
     }
   ]
 }
