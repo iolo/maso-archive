@@ -1345,6 +1345,36 @@
       "text_blocks": 223,
       "figures": 5,
       "review": "Checked the seven-page Hangul BASIC report, the two-language terminal example and the 56 and 52 rows on the two keyword-chart pages. The magnified LSET row on page 188 shows N$ in both languages. Restored the Korean example in the native table and its text. Retained 변화 and 반복 for FOR at their respective locations, the blank GET continuation cells and RESUME 800 opposite 재개 80. Figure 2 labels ROM 32KB, RAM 64KB and video RAM 16KB."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0046",
+      "title": "버스란 무엇인가?",
+      "native_manifest_sha256": "f187c7915449d4dc41a06540a8db723dc11c9df47f94f65b032b68b6122b5d5c",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-210.jpg",
+          "sha256": "3ecf0907491c6582300ecac4a058aa60c3dd5169f889e7d9e8bca0754e0c57b9",
+          "bytes": 7193125
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-211.jpg",
+          "sha256": "f107d3e38f2d4a3a5e28ff9ac7bdb33084642775e9d1addafd7bcfd01fbcac6b",
+          "bytes": 7316389
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-212.jpg",
+          "sha256": "99ea9613c9588d5d9114cb5ccbf08687378ed7af9fda14a14652eafeabb86e95",
+          "bytes": 7095514
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-213.jpg",
+          "sha256": "cbd3a26624d9fafd8caf0f808a3ceb6958d9f52335cb9330008d9623a2a623f6",
+          "bytes": 7111192
+        }
+      ],
+      "text_blocks": 58,
+      "figures": 6,
+      "review": "Compared the four printed pages with the reading text and bus tables. Checked the four modules (1, 2, 3, n), the M/S/B classes, four limitations, and five general and three handshake controls. The printed EOI expansion reads “end of identity”. The prose refers to Table 2, which does not appear on these pages."
     }
   ]
 }

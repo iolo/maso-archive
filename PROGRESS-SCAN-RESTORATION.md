@@ -63,7 +63,7 @@ Fifty article checkpoints were committed together between 15:22:17 and
 | 0041 | VisiCalc 활용 2 | 177–180 | 125 files matched in independent builds. Checked the inventory and eight worksheets. Recalculated all nine product rows in four reports, including tax, totals and whole-won rounding. |
 | 0038 | 주차장 관리 | 160–164 | 89 files matched in independent builds. Checked five screens, the flowchart and both listing pages. Independently reproduced the 1,500-won example for space 47. |
 | 0045 | 리얼 타임 클럭 인터페이스 | 208–209 | 47 files matched in independent builds. Checked both illustrations, four BASIC lines, three time formats, four disk utilities and the page 209 advertisement boundary. |
-| 0046 | 버스란 무엇인가? | 210–213 | 94 files matched in independent builds. |
+| 0046 | 버스란 무엇인가? | 210–213 | 94 files matched in independent builds. Checked the bus diagram and both control groups against pp. 210–213. |
 | 0044 | 마이크로 컴퓨터의 한글 구현방법 I | 204–206 | 67 files matched in independent builds. Checked all 448 cells of the two printed ㄱ grids. Checked both ㄱ grids, the decomposed sentence and the 20-by-12 Hangul screen calculation. |
 | 0047 | 컴퓨터가 다이얼을 돌려주는 자동전화기 | 214–216 | 65 files matched in independent builds. Verified 87 BASIC lines and four directory entries against the sample sessions. |
 | 0049 | 특별레포트 : 한글 베이직의 구현 중간보고 | 184–190 | 114 files matched in independent builds. Checked 107 distinct commands across 108 rows on two pages. Restored N$ in the Korean LSET example in both table and text. Checked the bilingual chart, terminal example and two diagrams. |
