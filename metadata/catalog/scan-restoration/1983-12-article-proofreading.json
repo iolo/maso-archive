@@ -670,6 +670,21 @@
       "text_blocks": 23,
       "figures": 1,
       "review": "Checked the HYCOM-800 listing and its line explanations against page 106. The sample coefficients 1, 7 and 6 yield the two printed roots −1 and −6. The screen prompt requests three zeros to end, while the line 190 test only checks A. Line 210 branches to a message about complex solutions. The printed console settings are 5,18 and 0,24."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0026",
+      "title": "스누피",
+      "native_manifest_sha256": "970d15f1ce6a3cd95ba9a1adde26b94b8e9112e21f119fcb0dc7ecbe94fcf2ae",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-107.jpg",
+          "sha256": "bf16c7655e54c72623119c13694e32e38cdec569c208407faf29dcb2b3046223",
+          "bytes": 5731149
+        }
+      ],
+      "text_blocks": 3,
+      "figures": 0,
+      "review": "Compared the color listing with the page 107 Snoopy portrait and holiday greeting. The blue line numbers run from 3 to 780. The drawing changes from X to mixed X/O in the hat and lower portion, skips line 620 and reaches the right margin on lines 700–730. The small mark beneath the last O at 580 and the weak margin strokes remain qualified."
     }
   ]
 }
