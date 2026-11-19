@@ -20,7 +20,13 @@ The proofreading pass now covers all 50 readable articles and the 16 retained
 blocks of article 0028. The audit matched all 51 proofreading records to the
 article manifests in build `issue-r18` and checked their page references, block
 counts and figure counts. All 236 original image checksums matched the volume
-ledger. The standalone export check passed. The restoration queue is empty.
+ledger. The standalone export check passed. The initial restoration queue is empty.
+
+Human proofreading remains open for readable and partial articles alike.
+The gap notes give volunteers places to start. A passage that looks wrong
+deserves comparison with the original page even if it has no existing note.
+The volunteer reading room supports recording proposed corrections for the
+coordinator. See the [volunteer review workflow](README.md#read-the-archive).
 
 Fifty article checkpoints were committed together between 15:22:17 and
 15:22:19 KST on November 19. Their timestamps cannot measure restoration time.
