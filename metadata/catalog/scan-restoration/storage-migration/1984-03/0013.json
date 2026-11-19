@@ -1,0 +1,36 @@
+{
+  "volume": "1984-03",
+  "toc_entry_id": "maso-1984-03-toc-0013",
+  "title": "불꽃 놀이",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-03/packages/issue-whole-r01/articles/maso-1984-03-toc-0013/manifest.json",
+    "sha256": "b972d7d06ff5b8c7f48de9251d21c91368370c5ba6d5bf7ce4c9e799f183c2c9",
+    "bytes": 5074
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-03/packages/whole-issue/0013.json",
+    "sha256": "d0743e72456956eb6eeb44ee38008ad78dd83ee45367521f73e0756a3d3e286a",
+    "bytes": 4374
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "98ba3b4dc6873d985b446af0148a09de61f826c4c49c69d620de531d98203b13",
+    "bytes": 3218
+  },
+  "native_manifest_sha256": "1b47a5d334974d6fb3e8f27f60f2bf3787531b82d6f19d7d634323bef36ea98c",
+  "zip_receipt": {
+    "path": "archive/scans/1984-03/evidence/storage-migration/articles/0013/zip-members.json",
+    "sha256": "470488943a07e68a795024d73d90f33a8e0d1e2e4ddfcce53e9e3a1d36bced17",
+    "bytes": 4282
+  },
+  "counts": {
+    "pages": 1,
+    "regions": 7,
+    "source_crops": 7,
+    "raw_ocr_records": 5,
+    "historical_containers": 1,
+    "verified_zip_members": 23
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}

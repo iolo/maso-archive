@@ -15,3 +15,4 @@ Each entry records a checked article conversion and native rebuild.
 | 0010 | 영어 단어 퍼즐 게임 | 13 | 47 | [Article receipt](0010.json) |
 | 0011 | 매직 스퀘어 | 12 | 46 | [Article receipt](0011.json) |
 | 0012 | 당신도 암산왕 | 14 | 54 | [Article receipt](0012.json) |
+| 0013 | 불꽃 놀이 | 7 | 23 | [Article receipt](0013.json) |
