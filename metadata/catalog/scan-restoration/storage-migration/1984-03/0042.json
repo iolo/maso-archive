@@ -1,0 +1,36 @@
+{
+  "volume": "1984-03",
+  "toc_entry_id": "maso-1984-03-toc-0042",
+  "title": "Q&A",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-03/packages/issue-whole-r01/articles/maso-1984-03-toc-0042/manifest.json",
+    "sha256": "718620111680e1b618a369dabf6d0ac235b24f61fc193351f2eade1554a2446c",
+    "bytes": 39847
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-03/packages/whole-issue/0042.json",
+    "sha256": "2b53de6e402d45308669acdf6a757d8eaf6c2d511cfaee1b68dc4bd0afe092de",
+    "bytes": 30518
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "7b25af0778ff177d46def6f69baf8fe0c45ceb0978f02e7b7670e52fa3ac1ab9",
+    "bytes": 20179
+  },
+  "native_manifest_sha256": "fdd758d6d00daf3b542ae970a4c860bdd4e8d6676856203dec14bb7a74bbc4e4",
+  "zip_receipt": {
+    "path": "archive/scans/1984-03/evidence/storage-migration/articles/0042/zip-members.json",
+    "sha256": "4a34943fdab9a12db0588acfd5466f56e30b4896390c9d03b85de496c1c5c16e",
+    "bytes": 40273
+  },
+  "counts": {
+    "pages": 4,
+    "regions": 56,
+    "source_crops": 56,
+    "raw_ocr_records": 52,
+    "historical_containers": 1,
+    "verified_zip_members": 213
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}
