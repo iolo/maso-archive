@@ -6,7 +6,7 @@ Updated 2026-11-19. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 The archive holds one reference page set. Restoration reuses generated crops under `work/`. The issue ledger accounts for 236 scans, five directory headings, four covers and 24 other reviewed full-page images. The [issue inventory](metadata/catalog/scan-restoration/1983-12-progress.json) records package checksums and outstanding entries.
 
-**49 of 51 readable article packages recorded in Git.** Article 0028 has a verified partial package. Article 0048 awaits restoration. The whole-issue export is pending.
+**49 of 51 readable article packages recorded in Git.** Article 0028 has a verified partial package. Article 0048 has page maps and OCR observations for all 11 pages. The whole-issue export is pending.
 
 | TOC | Article | Pages | Checkpoint |
 | --- | --- | --- | --- |
@@ -60,6 +60,7 @@ The archive holds one reference page set. Restoration reuses generated crops und
 | 0039 | UNIX 2 | 165–173 | 222 files matched in independent builds. Checked ten sections, 17 text joins and 14 illustrations. |
 | 0028 | 지울 수 없는 행 | 120–121 | 41 files matched in independent builds. Partial reading with an explicit gap on pages 120–121. |
 | 0043 | 한글 워드프로세서의 설계 | 192–203 | All 199 files matched across three builds. Five sections, 763 printed assembly lines and the 4,096-byte character ROM are searchable. |
+| 0048 | Z80 에뮬레이터의 제작 | 217–227 | Mapped 17 numbered figures and two printed tables. Verified source and OCR bindings on all 11 pages. |
 
 On page 195 of article 0043, Figure 4 prints 256 rows of 16 bytes. The left column ends at `E84F` and the right column continues at `E850`. The source has a horizontal mark across row `E7F0` and faint upper strokes at `E807`. The latter is recorded as a qualified reading of `F2`. The [ROM review](archive/scans/1983-12/evidence/whole-issue/0043-figure-04-rom.json) pins the scan, the [transcribed listing](archive/scans/1983-12/restoration/whole-issue/articles/0043/figure-04-rom.txt) and the decoded bytes.
 
