@@ -8,3 +8,4 @@ Each entry records a checked article conversion and native rebuild.
 | 0003 | 추리력테스트 | 24 | 190 | [Article receipt](0003.json) |
 | 0004 | 모래시계 | 18 | 70 | [Article receipt](0004.json) |
 | 0005 | 기초 공작실 게임패들의 제작 | 29 | 93 | [Article receipt](0005.json) |
+| 0006 | 맛있는 사과가 들어 있어요 | 11 | 42 | [Article receipt](0006.json) |

@@ -1,0 +1,36 @@
+{
+  "volume": "1984-03",
+  "toc_entry_id": "maso-1984-03-toc-0006",
+  "title": "맛있는 사과가 들어 있어요",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-03/packages/issue-whole-r01/articles/maso-1984-03-toc-0006/manifest.json",
+    "sha256": "47499791027c015708a33d7f43f023ff278ae8de3c75ce6beb94458e7f0e4aee",
+    "bytes": 8261
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-03/packages/whole-issue/0006.json",
+    "sha256": "de63c46bb47f7a6037dee102ae188d91b185f1f6f5e7a400a84dfe1772351e5e",
+    "bytes": 6940
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "aeb78f9f703dfaf0ef943d92e6dcbacf7a4a60426ad1c04f72a5df436b7d8e78",
+    "bytes": 5309
+  },
+  "native_manifest_sha256": "814c9d9dad8c9ac7102f2feca0925dfd4d100f5ccdf96c78c0997f8372b8cab3",
+  "zip_receipt": {
+    "path": "archive/scans/1984-03/evidence/storage-migration/articles/0006/zip-members.json",
+    "sha256": "3a86f8858c70c261720495d7ab3f8f1e4d944b22923c48fae9f7724b2494447d",
+    "bytes": 7656
+  },
+  "counts": {
+    "pages": 2,
+    "regions": 11,
+    "source_crops": 11,
+    "raw_ocr_records": 10,
+    "historical_containers": 1,
+    "verified_zip_members": 42
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}
