@@ -1,0 +1,26 @@
+{
+  "volume": "1984-03",
+  "verified_from": "canonical archived scans with legacy images, donor files and work cache inaccessible",
+  "files": [
+    {
+      "path": "restoration/whole-issue-43/review/boundary-170.png",
+      "sha256": "2e8f4e85e79ec1c7416d8be11b14d2e2fac286ba77847fa5c9d76ce2a64a9bc6"
+    },
+    {
+      "path": "restoration/whole-issue-17/magic/review/native-screen-geometry-overlay.png",
+      "sha256": "12024bdc72e168ed243c55cc94bf84a3f469fb728c3af80afda8d77948b520e9"
+    },
+    {
+      "path": "restoration/whole-issue-46/medical-b/form-mark-probe-contact-01.jpg",
+      "sha256": "d503e83381d280c6c1e5a39ccac682731878317143b943d4b1389260394b48b8"
+    },
+    {
+      "path": "restoration/whole-issue-39/visicalc-b/native-chart-review-04/p164-chart-replicate.jpg",
+      "sha256": "7f9222b3e9dcff9193d236bb7d07cd8879780ddfc1b71f406632edb14fa26d9f"
+    },
+    {
+      "path": "restoration/whole-issue-02/feature-a/review/overview-019.jpg",
+      "sha256": "58d5ff6d5617ab22c84a4f27438e6bc7c91a4a3d00344ac0410ce95022c30ac6"
+    }
+  ]
+}
