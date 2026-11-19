@@ -685,6 +685,21 @@
       "text_blocks": 3,
       "figures": 0,
       "review": "Compared the color listing with the page 107 Snoopy portrait and holiday greeting. The blue line numbers run from 3 to 780. The drawing changes from X to mixed X/O in the hat and lower portion, skips line 620 and reaches the right margin on lines 700–730. The small mark beneath the last O at 580 and the weak margin strokes remain qualified."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0025",
+      "title": "러브",
+      "native_manifest_sha256": "c17e1a020477d3051e14b01a0055667effae72fddf9aee61270e7ed6edb7dbf3",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-108.jpg",
+          "sha256": "8314380a95a1f7a5722f3e050595d1754c7436da39c079262e33ce0a8e7a7c7c",
+          "bytes": 6121562
+        }
+      ],
+      "text_blocks": 4,
+      "figures": 1,
+      "review": "Compared the message, listing and sample art on page 108. Line 40 has a colon after the string ending in 60. Decoded all 252 run lengths and compared ink occupancy with the original color printout in all 36 × 60 cells: 1,316 printed and 844 blank, with zero discrepancies. The check compares occupied positions, not individual letter shapes."
     }
   ]
 }

@@ -30,7 +30,7 @@ Fifty article checkpoints were committed together between 15:22:17 and
 | 0022 | 함수 그래프 | 102–103 | 34 files matched in independent builds. Checked both flowcharts, the 105 and 38 intervals and the bracket-shaped exponent. The prose cites 1222 and the listing returns at 1220. |
 | 0023 | 주기율표 | 104–105 | 37 files matched in independent builds. Checked the periodic-table screens and DATA against pages 104–105, including the search limit of 103 and the separate 11824 9 row. |
 | 0024 | 2차 방정식 | 106 | 34 files matched in independent builds. Checked the sample roots −1 and −6, both console settings and the difference between the exit prompt and line 190. |
-| 0025 | 러브 | 108 | 26 files matched in independent builds. |
+| 0025 | 러브 | 108 | 26 files matched in independent builds. Corrected the separator on line 40. All 2,160 printed or blank character positions match the pattern decoded from the DATA statements. |
 | 0026 | 스누피 | 107 | 21 files matched in independent builds. Checked the portrait, the skip from 610 to 630, the clipped right edge and the spaced holiday greeting against page 107. |
 | 0032 | 올림차순 배열 | 134 | 38 files matched in independent builds. |
 | 0054 | 신간안내 및 서평 | 228–229 | 54 files matched in independent builds. |
