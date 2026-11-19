@@ -1015,6 +1015,26 @@
       "text_blocks": 20,
       "figures": 0,
       "review": "Checked the 19 advertiser names and their references against the ruled box on page 232, ten down the left column and nine down the right. The three cover references are 금성사 표2, 스포트라이트 표3 and 큐닉스 표4. 한국 IBM points to both 6 and 7. The adjacent publication imprint and the editorial above have separate boundaries."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0054",
+      "title": "신간안내 및 서평",
+      "native_manifest_sha256": "1c564ff4656ca860b8f6a49258b1d9bccb9c708ba6d17833bc49c006e36ad949",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-228.jpg",
+          "sha256": "d1c53815acc35f12fd61e785fd2441648f6c3a3ef10591d5f185666872a823b5",
+          "bytes": 7302332
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-229.jpg",
+          "sha256": "a3a4e90d32046e53c3385ba69fb99fa0194fa608bcbca7592d1ecef68d9032aa",
+          "bytes": 8341347
+        }
+      ],
+      "text_blocks": 26,
+      "figures": 2,
+      "review": "Compared both book reviews, the illustrations and imprint blocks with pages 228–229. Telematic Society is printed with 350 pages and a price of 4,500 won. The second review names translator 정성호 and gives 302 pages. Checked the expert-system paragraph across its column break and restored the comma after 정보 홍수 in the list of chapter subjects."
     }
   ]
 }

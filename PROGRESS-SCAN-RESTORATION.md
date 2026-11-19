@@ -33,7 +33,7 @@ Fifty article checkpoints were committed together between 15:22:17 and
 | 0025 | 러브 | 108 | 26 files matched in independent builds. Corrected the separator on line 40. All 2,160 printed or blank character positions match the pattern decoded from the DATA statements. |
 | 0026 | 스누피 | 107 | 21 files matched in independent builds. Checked the portrait, the skip from 610 to 630, the clipped right edge and the spaced holiday greeting against page 107. |
 | 0032 | 올림차순 배열 | 134 | 38 files matched in independent builds. Checked all nine sample values, the 00 terminator, string comparison and the repeated 260 after line 270. |
-| 0054 | 신간안내 및 서평 | 228–229 | 54 files matched in independent builds. |
+| 0054 | 신간안내 및 서평 | 228–229 | 54 files matched in independent builds. Restored a comma in the chapter list and checked both reviews, their illustrations and imprint details against pages 228–229. |
 | 0055 | 편집을 마치고 | 231–232 | 57 files matched in independent builds. |
 | 0006 | 프린터와 인터페이스 | 29–33 | 183 files matched in independent builds. Compared the five-page text, eight signals, five figure captions and Tables 1–9, including their printed exceptions. |
 | 0007 | 데이터 통신과 인터페이스 | 34–37 | 109 files matched in independent builds. Checked four pages, both modem tables, all eight Apple-Cat features and the three closing criteria. |
