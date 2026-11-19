@@ -2,19 +2,19 @@
 
 Updated 2026-11-19. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
-## December 1983
+## December 1983 volume
 
 The [article proofreading record](metadata/catalog/scan-restoration/1983-12-article-proofreading.json) identifies the source pages and the exact package checked for each article in the current pass.
 
-The archive holds one reference page set. Restoration reuses generated crops under `work/`. The issue ledger accounts for 236 scans, five directory headings, four covers and 24 other reviewed full-page images. The [issue inventory](metadata/catalog/scan-restoration/1983-12-progress.json) records package checksums and outstanding entries.
+The archive holds one reference page set. Restoration reuses generated crops under `work/`. The volume ledger accounts for 236 scans, five directory headings, four covers and 24 other reviewed full-page images. The [volume inventory](metadata/catalog/scan-restoration/1983-12-progress.json) records package checksums and outstanding entries.
 
-**50 readable articles and one partial article.** Article 0028 retains an explicit gap on pages 120–121. Two issue builds reproduced all 5,620 files byte for byte. The standalone checker verified one export with access to the archive, crop cache and other builds blocked. It used the two article schemas installed with the checker. The [issue verification record](metadata/catalog/scan-restoration/1983-12-whole-issue.json) identifies the exact manifests and rebuild inputs.
+**50 readable articles and one partial article.** Article 0028 retains an explicit gap on pages 120–121. Two volume builds reproduced all 5,620 files byte for byte. The standalone checker verified one export with access to the archive, crop cache and other builds blocked. It used the two article schemas installed with the checker. The [volume verification record](metadata/catalog/scan-restoration/1983-12-whole-issue.json) identifies the exact manifests and rebuild inputs.
 
 All 51 native packages carry the verification status `sample-reviewed`. Of the
 50 classified as readable, 47 carry gap or qualification notes. For example,
 article 0033 marks unreadable operands on BASIC lines 350 and 400. A spot check
 of page 23 confirmed the unusual printed capacity range of 125～50 kilobytes
-in article 0005. Issue-wide line-by-line proofreading remains unverified.
+in article 0005. Line-by-line proofreading of the volume is in progress.
 Fifty article checkpoints were committed together between 15:22:17 and
 15:22:19 KST on November 19. Their timestamps cannot measure restoration time.
 

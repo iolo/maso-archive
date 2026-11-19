@@ -8,3 +8,10 @@ project documentation. This is the owner's explicit preference.
 Preserve the original language in source transcriptions, original titles, quoted
 source passages, and glyph candidates. Korean source material does not change
 the language required for assistant-authored explanations or documentation.
+
+## Magazine terminology
+
+Use **volume** for one dated magazine from front cover to back cover, such as
+the December 1983 volume. When reporting progress, name the article, page
+range, or build that is finished. Reserve “volume complete” for the whole
+publication.
