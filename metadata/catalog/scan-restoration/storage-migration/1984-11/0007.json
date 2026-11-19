@@ -1,0 +1,36 @@
+{
+  "volume": "1984-11",
+  "toc_entry_id": "maso-1984-11-toc-0007",
+  "title": "아기펭귄",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-11/packages/issue-r01/articles/maso-1984-11-toc-0007/manifest.json",
+    "sha256": "92ae78f78154925bab7b5e232653dbf8553f486ab10d3b612fc61a76e4205f37",
+    "bytes": 29498
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-11/packages/whole-issue/0007.json",
+    "sha256": "9829e627e02921fe96f5166f36193cf1b0275b4079fc6d886903ed49451660f3",
+    "bytes": 22978
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "2fa611c0897d877efdf7085e88cbd6a4da1de7d8086c66946a7a3bedeee8545d",
+    "bytes": 18774
+  },
+  "native_manifest_sha256": "e830ebee78ef7b105be8cfeb23cc9a739f57459c89ed9e08f07e34a7223d075b",
+  "zip_receipt": {
+    "path": "archive/scans/1984-11/evidence/storage-migration/articles/0007/zip-members.json",
+    "sha256": "f9739cda74aa41b8337ea61459c0d8bafb9ad1976483f6c6eb088504e7bdeadf",
+    "bytes": 54150
+  },
+  "counts": {
+    "pages": 8,
+    "regions": 38,
+    "source_crops": 38,
+    "raw_ocr_records": 34,
+    "historical_containers": 3,
+    "verified_zip_members": 290
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}
