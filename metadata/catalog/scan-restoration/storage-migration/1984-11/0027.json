@@ -1,0 +1,36 @@
+{
+  "volume": "1984-11",
+  "toc_entry_id": "maso-1984-11-toc-0027",
+  "title": "MAX-PRINT",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-11/packages/issue-r01/articles/maso-1984-11-toc-0027/manifest.json",
+    "sha256": "bc425d62624f28ad0e6bbb95d489d0d11a0a5bed9d62964528bd394d2bd1010e",
+    "bytes": 14439
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-11/packages/whole-issue/0027.json",
+    "sha256": "f0a28e955a993b9baf14b44a6b4136f53b6adec4c52c16f1346a13188ee583ea",
+    "bytes": 11451
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "d38a584795f2f21d109e5bd709bd3dd8d7d81bfcdeb146d3885dee813fa44b1c",
+    "bytes": 8926
+  },
+  "native_manifest_sha256": "4aa857cdb168d99f001da711578e98cb08e66a15704043a05778d4ccac79a2b8",
+  "zip_receipt": {
+    "path": "archive/scans/1984-11/evidence/storage-migration/articles/0027/zip-members.json",
+    "sha256": "f537b9b7136da2fb1cd96f6e81e06d1bc315198ace40bf3a71bc05db0ef62fe1",
+    "bytes": 14202
+  },
+  "counts": {
+    "pages": 3,
+    "regions": 21,
+    "source_crops": 21,
+    "raw_ocr_records": 19,
+    "historical_containers": 1,
+    "verified_zip_members": 79
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}

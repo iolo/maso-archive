@@ -28,3 +28,4 @@ Each entry records a checked article conversion and native rebuild.
 | 0023 | 비지캘크 한계의 극복 | 63 | 205 | [Article receipt](0023.json) |
 | 0024 | 텍스트 화일이란? | 115 | 870 | [Article receipt](0024.json) |
 | 0026 | 애플 EPROM 프로그래머의 제작 | 68 | 508 | [Article receipt](0026.json) |
+| 0027 | MAX-PRINT | 21 | 79 | [Article receipt](0027.json) |
