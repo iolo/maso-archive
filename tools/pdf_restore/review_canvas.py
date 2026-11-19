@@ -42,7 +42,7 @@ def render(recipe, inputs):
             elif kind == 'ellipse':
                 draw.ellipse(op['box'], fill=op['color'])
             elif kind == 'text':
-                draw.text(op['at'], op['text'], fill=op['color'])
+                draw.text(op['at'], op['text'], fill=op['color'], stroke_width=op.get('stroke_width', 0))
             else:
                 raise ValueError(f'Unknown review canvas operation: {kind}')
         if 'output_bounds' in recipe:

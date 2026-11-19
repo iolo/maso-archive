@@ -41,7 +41,8 @@ def draw_boxes(frame, recipe):
             draw.rectangle(box, outline=color, width=recipe['line_width'])
             offset = recipe['label_offset']
             if offset is not None:
-                draw.text((box[0] + offset, box[1] + offset), label, fill=recipe.get('text_color') or color)
+                draw.text((box[0] + offset, box[1] + offset), label, fill=recipe.get('text_color') or color,
+                              stroke_width=recipe.get('label_stroke', 0))
         overview.thumbnail(recipe['bounds'], Image.Resampling[recipe['resample']])
         return overview
     overview.thumbnail(recipe['bounds'], Image.Resampling[recipe['resample']])

@@ -34,7 +34,7 @@ storage-layout and reader fixture tests passed all 12 checks.
 Independent historical replay sampled each image recipe kind used in the
 retirement journals, with donor storage, old scan rasters and pre-existing work
 caches inaccessible. The [March replay receipt](metadata/catalog/scan-restoration/storage-migration/1984-03/historical-replay.json)
-records 12 kinds and the [November receipt](metadata/catalog/scan-restoration/storage-migration/1984-11/historical-replay.json)
+records 14 kinds and the [November receipt](metadata/catalog/scan-restoration/storage-migration/1984-11/historical-replay.json)
 records ten. Fifteen additional March whole-page views matched projections of
 native field rectangles, and 293 regional field and connector plates now have
 verified reconstruction recipes. The March numbers article also has 29
@@ -53,6 +53,12 @@ enlarged glyph or spreadsheet-cell details, twelve overlapping reading strips,
 and four directly resized source-page previews matched the historical files.
 March verification also recovered 52 word-processing review overlays and 84
 previews whose review records cite the parent image.
+
+The independent March replay now exercises 14 kinds of historical review
+images. Its new examples cover annotated page maps and composite review
+sheets. The November grid checks also recovered the rule positions, number
+labels and font strokes for four program pages and the advertisement index.
+The checks compared all five generated images with their historical files.
 
 Both native volume exports were rebuilt after the old package trees were moved
 out of the archive. Each reproduced the manifest from its pre-cutover shared-page
