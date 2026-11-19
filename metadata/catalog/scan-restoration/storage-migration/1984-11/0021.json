@@ -1,0 +1,36 @@
+{
+  "volume": "1984-11",
+  "toc_entry_id": "maso-1984-11-toc-0021",
+  "title": "어음 거래 관리",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-11/packages/issue-r01/articles/maso-1984-11-toc-0021/manifest.json",
+    "sha256": "baf77ec15f043672085e1b57bee6c8194a9a68b7d52eb641627a3d02ac932a4c",
+    "bytes": 24830
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-11/packages/whole-issue/0021.json",
+    "sha256": "cc86e6e755f4f2ce12d162b885704d85def226494ff46f9a882b845aeb3712eb",
+    "bytes": 19696
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "a5e45bfd4a227af56a671b3b57da5b7a7bc728a66b5cdec8a16423b2e55e4b7e",
+    "bytes": 14436
+  },
+  "native_manifest_sha256": "3dd77740545af838f67be6beb29b36a6ce045d6042c15efeccbf1c4df06f4476",
+  "zip_receipt": {
+    "path": "archive/scans/1984-11/evidence/storage-migration/articles/0021/zip-members.json",
+    "sha256": "db0ebfb3842a71b212a254f2e0776b656fa399e49509f1e48289fd2b107ca4d4",
+    "bytes": 24150
+  },
+  "counts": {
+    "pages": 5,
+    "regions": 34,
+    "source_crops": 34,
+    "raw_ocr_records": 33,
+    "historical_containers": 1,
+    "verified_zip_members": 134
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}
