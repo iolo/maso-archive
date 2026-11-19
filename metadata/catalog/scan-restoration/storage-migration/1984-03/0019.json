@@ -1,0 +1,36 @@
+{
+  "volume": "1984-03",
+  "toc_entry_id": "maso-1984-03-toc-0019",
+  "title": "자동실행 테이프의 전모",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-03/packages/issue-whole-r01/articles/maso-1984-03-toc-0019/manifest.json",
+    "sha256": "6db6fa949e188d757742247d4c8f35b40d4a879b2c27c52e57cbc3bc696b5ee9",
+    "bytes": 47564
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-03/packages/whole-issue/0019.json",
+    "sha256": "2ca5f62171f1b6098fb607401246f4dbe321cfbed41d0813edd5f9329572b55b",
+    "bytes": 35863
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "07b9e4cb9b23131ba780755f1b010675df0f9165ca6a174636d6f0796241bb8f",
+    "bytes": 25180
+  },
+  "native_manifest_sha256": "41ab22b314564db688942c4c52c5a9dcd96babe2879a0920d1802ffb037e46ac",
+  "zip_receipt": {
+    "path": "archive/scans/1984-03/evidence/storage-migration/articles/0019/zip-members.json",
+    "sha256": "8cb6f513ec9053c925daac920849d3f301850463f56d3e2af90022b5a8e1b883",
+    "bytes": 49255
+  },
+  "counts": {
+    "pages": 4,
+    "regions": 73,
+    "source_crops": 73,
+    "raw_ocr_records": 66,
+    "historical_containers": 1,
+    "verified_zip_members": 272
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}
