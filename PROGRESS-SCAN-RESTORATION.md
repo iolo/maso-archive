@@ -6,7 +6,7 @@ Updated 2026-11-19. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 The archive holds one reference page set. Restoration reuses generated crops under `work/`. The issue ledger accounts for 236 scans, five directory headings, four covers and 24 other reviewed full-page images. The [issue inventory](metadata/catalog/scan-restoration/1983-12-progress.json) records package checksums and outstanding entries.
 
-**17 of 51 readable article packages recorded in Git.**
+**18 of 51 readable article packages recorded in Git.**
 
 | TOC | Article | Pages | Checkpoint |
 | --- | --- | --- | --- |
@@ -27,6 +27,7 @@ The archive holds one reference page set. Restoration reuses generated crops und
 | 0055 | 편집을 마치고 | 231–232 | 57 files matched in independent builds. |
 | 0006 | 프린터와 인터페이스 | 29–33 | 183 files matched in independent builds. |
 | 0007 | 데이터 통신과 인터페이스 | 34–37 | 109 files matched in independent builds. |
+| 0009 | 라이프 게임 | 40–42 | 130 files matched in independent builds. |
 
 **M59 accepts the native ending on 224–227 of 도형정의표의 정복** in two matching
 **108-file exports**. All 33 crops, 22 recognition bindings, 7,119 native records
