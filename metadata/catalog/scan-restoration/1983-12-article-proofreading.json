@@ -735,6 +735,36 @@
       "text_blocks": 59,
       "figures": 10,
       "review": "Checked the six-chapter outline and sections 4–6 on pages 115–119. Compared all seven figure captions and the bus, memory and flip-flop diagrams, including eight bit planes numbered 7 through 0. Page 118 prints two plain Qs in the sentence about recording data although the preceding sentences distinguish Q and its complement. The four bibliographic entries on page 119 end above a separate advertisement."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0029",
+      "title": "컴퓨터는 하나의 도구가 아닌 자원",
+      "native_manifest_sha256": "df20c80708871a1d6ac2314ea5d904c56cf37dbd666db8ac95ddc3c9bd7615dc",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-122.jpg",
+          "sha256": "3f404dc0f3cbb9437938769bf89bb43fafef3ec92641b29e36d3a10554e571f1",
+          "bytes": 7227713
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-123.jpg",
+          "sha256": "555a30780a4c16ced82cc6315f29b9af562dc22a411d76aa02a9047a163f5558",
+          "bytes": 7866062
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-124.jpg",
+          "sha256": "53fe2ce23c710a3f7f55f04fbf739ced221037881ba30c70fe829ac33acaa12d",
+          "bytes": 7188605
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-125.jpg",
+          "sha256": "8753d356717a67e4880c8bacbf83be396f0b7485a067347f2be3905f810e9219",
+          "bytes": 7678657
+        }
+      ],
+      "text_blocks": 46,
+      "figures": 7,
+      "review": "Compared all four pages, including the three-column joins and the photographs that interrupt the prose. The words 스크린 and 컴퓨터 split across columns, and the discussion of classroom life continues from page 123 to 124. Page 125 repeats a passage as a pull quote and closes with the Baltimore NECC report and the proposal for classroom use."
     }
   ]
 }
