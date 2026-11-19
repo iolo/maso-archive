@@ -45,7 +45,7 @@ Fifty article checkpoints were committed together between 15:22:17 and
 | 0014 | 황금풍뎅이의 비밀 | 60–67 | 139 files matched in independent builds. Corrected the page 61 array description and checked the missing FC-100 line against the other two printings. |
 | 0015 | 싱글이 토끼 | 68–71 | 120 files matched in independent builds. Compared both rabbit screens, the 128 printed Tune bytes, the note table and the spelling vocabulary. Corrected the platform label against page 68. |
 | 0016 | 사각형 게임 DOTS | 72–75 | 98 files matched in independent builds. Corrected the platform label and checked the board instructions, seven character codes and line 990. |
-| 0017 | Hi-Q게임 | 76–82 | 174 files matched in independent builds. |
+| 0017 | Hi-Q게임 | 76–82 | 174 files matched in independent builds. Checked the diagram positions, move order in print and final ten-peg board against pages 76–82. |
 | 0018 | 통나무 게임 | 83–85 | 62 files matched in independent builds. |
 | 0020 | 교육용 프로그램 설계의 테크닉 | 92–99 | 231 files matched in independent builds. |
 | 0021 | 키보드 픽스 | 100–101 | 63 files matched in independent builds. |

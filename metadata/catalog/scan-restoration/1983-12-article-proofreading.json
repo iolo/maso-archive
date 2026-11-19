@@ -475,6 +475,51 @@
       "text_blocks": 37,
       "figures": 1,
       "review": "Compared the game instructions, board photograph, seven character-code rows and BASIC listing on pages 72–75. The platform label on page 72 reads 컴패티블. Corrected the syllable 터 to 티. The directions repeat 세로로, the win test uses 81 squares, and the 26 bytes on line 990 match the scan."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0017",
+      "title": "Hi-Q게임",
+      "native_manifest_sha256": "279e6800e23d4348889ca5e411eb57ee60d8c136dffb330f377670a98cd3f30b",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-076.jpg",
+          "sha256": "d244d3d372fbd9e71f1625b670b608f4000a708015fff37423f71f1c2a1f9aa3",
+          "bytes": 6346471
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-077.jpg",
+          "sha256": "8a10bf8e9312a7b9e558daf14d3adb62a776a4be409f8f60332ea7e8df557ec5",
+          "bytes": 6756853
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-078.jpg",
+          "sha256": "1e37ba548bb35a17de8398c47d7f7d8037a07fd089eff5e4285221e9f094c9c2",
+          "bytes": 6926757
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-079.jpg",
+          "sha256": "eb509b60a49b2710b32f2210c2b933e45a01f4a19bd119a61b191f8f85619e55",
+          "bytes": 6356599
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-080.jpg",
+          "sha256": "f74224e61a835f6f352fc2db4f7ea6d7a5d4f502f0383cbc1ed782e82e5d4c62",
+          "bytes": 5418837
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-081.jpg",
+          "sha256": "fa93b4000bfc30af3c5ee7f885f7e908642060f8777a287549d2f2a8a55e6d63",
+          "bytes": 5385569
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-082.jpg",
+          "sha256": "1b273572dc28ec7799a8c9f24d89a2063d11a2806eb042f5037942905620eef5",
+          "bytes": 5630695
+        }
+      ],
+      "text_blocks": 65,
+      "figures": 5,
+      "review": "Compared the rules, numbered diagrams, listing and printed boards on pages 76–82. The initial vacancy is 41. The example jumps are 39 to 41 and 22 to 40. The printed session presents later moves on page 80 before its first move, 59 to 41, on page 81. Preserved that page order and verified the ten remaining pegs, final message and three numbered boards on page 82."
     }
   ]
 }
