@@ -35,6 +35,31 @@
       "text_blocks": 9,
       "figures": 2,
       "review": "Compared the printed title and six topic lines on page 12 and both paragraphs on page 13. The topics retain their printed order, including the CRT and communications wording. The two uncaptained portions of the equipment photograph span the facing pages. The prose ends with the request for understanding about the introductory level."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0002",
+      "title": "인터페이스란 무엇인가",
+      "native_manifest_sha256": "362a02b622a441cd54b652bbcc49d0ac00d349b8d74b799877029f3485eefafc",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-014.jpg",
+          "sha256": "6444bb90435bc33e93c0e7f0a506b1fa550591e9e3e9db190fb0fc7fd0d69417",
+          "bytes": 6917425
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-015.jpg",
+          "sha256": "ed8f20206dff2d0d3b551624bcf95ea7233735d75665b5cb56c911eee4fdf635",
+          "bytes": 6484344
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-016.jpg",
+          "sha256": "abd5eb867afc6324db8fa56f6eb1ed43485405b77a33da8e6123da8fd3c5368e",
+          "bytes": 5721288
+        }
+      ],
+      "text_blocks": 64,
+      "figures": 5,
+      "review": "Compared text across all three pages, including the two column joins on page 14 and the paragraph crossing onto page 15. Checked six comparison rows, all DB-25 assignments (9 and 10 share a row), four numbered diagrams and the opening photo. Page 15 visibly resumes mid-sentence. Its text gives 2.5 volts where Figure 2 labels the output threshold 2.4 V. The printed figure references on page 16 also differ from the caption numbering. The package preserves these discrepancies."
     }
   ]
 }

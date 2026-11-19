@@ -23,7 +23,7 @@ Fifty article checkpoints were committed together between 15:22:17 and
 | 0051 | 편집자 노트 | 11 | Verified pilot export and regenerated region crops. Compared both columns, all eight paragraphs and the rose with page 11. |
 | 0056 | 광고 색인 | 232 | Verified pilot export and regenerated region crops. |
 | 0001 | 특집 : 마이크로 컴퓨터와 인터페이스 | 12–13 | 22 files matched in independent builds. Compared all six topic headings, both paragraphs and both halves of the facing-page photograph. |
-| 0002 | 인터페이스란 무엇인가 | 14–16 | 105 files matched in independent builds. |
+| 0002 | 인터페이스란 무엇인가 | 14–16 | 105 files matched in independent builds. Checked three pages, all six comparison rows, DB-25 pins 1–25 and four diagrams; the source has a mid-sentence gap on page 15. |
 | 0003 | CRT 터미널 인터페이스 및 통신제어방식 | 17–19 | 106 files matched in independent builds. |
 | 0004 | 키보드의 동작원리와 인터페이스 | 20–22 | 136 files matched in independent builds. |
 | 0005 | 디스크 드라이브와 인터페이스 | 23–28 | 161 files matched in independent builds. |
