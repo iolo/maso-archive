@@ -46,6 +46,8 @@ export default {
     if (/[\\\x00-\x1f\x7f]/.test(path) || path.split('/').some(p => !p || p === '.' || p === '..')) return reply(request, 404, 'Not found');
     // Expose only the exported reader tree, never bucket listings or other keys.
     if (path !== 'index.html' && !path.startsWith('assets/') && !path.startsWith('data/')) return reply(request, 404, 'Not found');
+    // Older deployments may still have these archive-only bundles in R2.
+    if (path.split('/').at(-1).toLowerCase() === 'raw-ocr.zip') return reply(request, 404, 'Not found');
     const key = `site/${path}`;
     try {
       const object = await env.ARCHIVE.head(key);

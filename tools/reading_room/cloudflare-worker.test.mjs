@@ -10,6 +10,8 @@ function fixture() {
     ['site/index.html', ['<h1>Reader</h1>', 'text/html; charset=utf-8']],
     ['site/data/한글 #?.txt', ['0123456789', 'text/plain; charset=utf-8']],
     ['site/assets/app.js', ['export default 1;', 'text/javascript; charset=utf-8']],
+    ['site/data/source/article/raw-ocr.zip', ['archive-only evidence', 'application/zip']],
+    ['site/data/source/software.zip', ['software attachment', 'application/zip']],
   ]);
   const meta = (key) => {
     const value = stored.get(key);
@@ -76,6 +78,25 @@ test('missing objects are 404 and writes are rejected', async () => {
   const response = await fetch('index.html', { method: 'PUT', body: 'overwrite' });
   assert.equal(response.status, 405);
   assert.equal(response.headers.get('Allow'), 'GET, HEAD');
+});
+
+test('archive-only OCR ZIPs are unavailable without querying R2', async () => {
+  const { fetch, calls } = fixture();
+  for (const path of ['data/source/article/raw-ocr.zip', 'data/source/article/segments/a/RAW-OCR.ZIP',
+    'data/source/article/%72aw-ocr.zip']) {
+    for (const method of ['GET', 'HEAD']) {
+      assert.equal((await fetch(path, { method })).status, 404);
+    }
+  }
+  assert.equal(calls.length, 0);
+});
+
+test('ordinary software ZIPs remain static downloads', async () => {
+  const { fetch } = fixture();
+  const response = await fetch('data/source/software.zip');
+  assert.equal(response.status, 200);
+  assert.equal(response.headers.get('Content-Type'), 'application/zip');
+  assert.equal(await response.text(), 'software attachment');
 });
 
 test('HEAD and conditional requests do not read object bodies', async () => {

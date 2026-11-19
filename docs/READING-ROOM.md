@@ -2,6 +2,23 @@
 
 Storage: [what to preserve and where new work belongs](STORAGE.md). Historical paths remain available through compatibility links.
 
+## Current publication policy — November 19, 2026
+
+The reading room is a basic sample consumer of `archive/`, not part of the
+preserved archive. The deployed site consists of static files with no application
+backend. Its Cloudflare Worker only checks access and streams static objects from
+R2. Required image variants are generated during builds, not visitor requests;
+the reference-page-image storage migration remains planned separately.
+
+`raw-ocr.zip` is no longer offered as a reader download. New scan projections
+exclude it, and the UI also hides it when loading historical reader data.
+The deployment uploader validates local staged native packages but excludes OCR
+ZIPs from uploads. The Worker refuses their direct URLs, including previously
+uploaded copies. Individual regional OCR, source images, article text and code
+listings remain available. Archive packages and frozen reader snapshots remain
+unchanged. These source changes take effect on the hosted site after a new build
+and deployment; no deployment is implied by this policy update.
+
 ## November 1984 review preview through R52 — November 16, 2026
 
 The latest local preview is `dist/reading-room-scans-1984-11-r52/`:

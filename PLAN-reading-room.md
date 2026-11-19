@@ -169,6 +169,13 @@ ordinary static file hosting serve the prebuilt files. Direct `file://` loading
 is not an SPA acceptance requirement; the completed HTML reference continues
 to provide that capability. Document this delivery assumption clearly.
 
+The reading room is a basic sample consumer of the restoration archive, not part
+of the archive itself. Generate required image variants at build time and deploy
+them as static assets. The Cloudflare Worker is only an access/static-file bridge
+to R2 storage; it does no rendering, image processing or restoration. Do not offer
+or deploy `raw-ocr.zip` downloads. Raw OCR evidence remains an archive concern;
+the reader can retain individual regional OCR inspection and text/code downloads.
+
 ## Reading experience
 
 Visual thesis: a quiet magazine library, using the default shadcn neutral palette,

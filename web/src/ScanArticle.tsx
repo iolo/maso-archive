@@ -8,7 +8,7 @@ export const verificationLabel = (state: VerificationStatus) => ({ unreviewed: '
 export const regionPath = (articleId: string, regionId: string) => `${articlePath(articleId)}?region=${encodeURIComponent(regionId)}`
 export const sectionPath = (articleId: string, blockId: string) => `${articlePath(articleId)}?section=${encodeURIComponent(blockId)}`
 const regionKindLabel = (kind: string) => ({ prose: '본문', code: '코드', figure: '그림 · 표', caption: '설명', title: '제목', byline: '글쓴이', 'section-label': '절 제목', other: '표 · 기타' })[kind] || '영역'
-const downloadLabel = (path: string) => ({ 'article.txt': '전체 글 · UTF-8', 'listing.txt': '코드 목록 · UTF-8', 'raw-ocr.zip': '교정 전 OCR와 스캔' })[path.split('/').pop()!] || path.split('/').pop()!
+const downloadLabel = (path: string) => ({ 'article.txt': '전체 글 · UTF-8', 'listing.txt': '코드 목록 · UTF-8' })[path.split('/').pop()!] || path.split('/').pop()!
 const blockText = (block: Block) => block.paragraphs.map(p => p.runs.map(r => r.type === 'text' ? r.text : '').join('') + (p.terminated ? '\n' : '')).join('')
 
 export function ScanReview({ scan }: { scan: ScanData }) {
@@ -86,7 +86,7 @@ export function ScanArticle({ doc }: { doc: ArticleDoc }) {
     {scan.regions.length > 0 && <p className="review-start"><Link to={regionPath(article.article_id, scan.regions[0].id)}>원문과 나란히 검토하기 →</Link><span>쪽과 영역을 넘기며 교정문 · 원문 · 교정 전 OCR를 확인합니다.</span></p>}
     {sectionId && !section && <p className="notice">요청한 절을 찾을 수 없습니다. 아래 본문과 차례를 확인하세요.</p>}
     <nav className="article-actions" aria-label="스캔 글 자료">
-      {scan.downloads.map(pin => <a key={pin.path} href={sourceUrl(pin.path)} download>{downloadLabel(pin.path)}</a>)}
+      {scan.downloads.filter(pin => pin.path.split('/').pop()?.toLowerCase() !== 'raw-ocr.zip').map(pin => <a key={pin.path} href={sourceUrl(pin.path)} download>{downloadLabel(pin.path)}</a>)}
       {scan.packagePath && <a href={sourceUrl(scan.packagePath)} target="_blank" rel="noreferrer">복원 기록</a>}
       <a href="#scan-regions" onClick={e => { e.preventDefault(); document.getElementById('scan-regions')?.scrollIntoView() }}>스캔 영역 목록</a>
     </nav>

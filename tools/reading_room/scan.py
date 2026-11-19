@@ -10,6 +10,11 @@ from .export import digest, read, safe, text_for, write
 from tools.pdf_restore.build import check_export
 
 
+def reader_downloads(downloads):
+    """Archival OCR bundles are not reading-room downloads."""
+    return [pin for pin in downloads if Path(pin['path']).name.lower() != 'raw-ocr.zip']
+
+
 def project(package, toc, *, prefix=None):
     """Pure reader projection, also used to verify every scan field against its package."""
     id = package['id']
@@ -79,7 +84,7 @@ def project(package, toc, *, prefix=None):
                 regions=[{**r, 'asset': assets.get(r['id'])} for r in package['regions']],
                 excludedRegions=package['excluded_regions'], contentOrder=package['content_order'],
                 figures=package['figures'], availability=package['availability'], verification=package['verification'],
-                gaps=package['gaps'], relationships=[], downloads=[path_pin(d) for d in package['downloads']],
+                gaps=package['gaps'], relationships=[], downloads=[path_pin(d) for d in reader_downloads(package['downloads'])],
                 corrections=[path_pin(d) for d in package['corrections']],
                 reviewRecords=[path_pin(d) for d in package['review_records']])
     doc = dict(schemaVersion=3, article=summary, blocks=blocks, listings=listings,
@@ -95,7 +100,13 @@ def validate_scan(root, doc, toc, *, package=None):
     expected, paragraphs = project(package, toc, prefix=prefix)
     expected['scan']['packageSha256'] = digest(path)
     if expected != doc:
-        raise ValueError('Scan reader projection differs from its pinned package')
+        # Older static snapshots mirrored every native download. Validate their
+        # exact original projection; the current UI/publication still hides ZIPs.
+        legacy = deepcopy(expected)
+        prefix = str(Path(doc['scan']['packagePath']).parent)
+        legacy['scan']['downloads'] = [{**d, 'path': f'{prefix}/{d["path"]}'} for d in package['downloads']]
+        if legacy != doc:
+            raise ValueError('Scan reader projection differs from its pinned package')
     if read(safe(root / 'source', doc['article']['paragraphsPath'])) != paragraphs:
         raise ValueError('Scan paragraph positions differ')
     if doc['article']['issue_id'] != package['issue_id']:

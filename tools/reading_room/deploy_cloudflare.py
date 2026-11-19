@@ -82,7 +82,7 @@ def inspect_file(root, relative, expected=None):
 
 
 def inventory(root):
-    """Allow only manifest-pinned data, frontend assets, and the entry point."""
+    """Validate staged native data; publish reader assets without archival OCR ZIPs."""
     root = root.resolve()
     index = inspect_file(root, 'index.html')
     html = index.path.read_text(encoding='utf-8')
@@ -103,13 +103,15 @@ def inventory(root):
         if 'site/' + relative in seen:
             raise ValueError(f'Duplicate export entry: {relative}')
         seen.add('site/' + relative)
-        files.append(inspect_file(root, relative, item))
+        file = inspect_file(root, relative, item)
+        if Path(item['path']).name.lower() != 'raw-ocr.zip':
+            files.append(file)
         if len(files) % 10000 == 0:
             print(f'Validated {len(files):,} data files...', flush=True)
     for path in sorted((root / 'assets').rglob('*')):
         if path.is_symlink():
             raise ValueError('Symlinks are not deployment inputs')
-        if path.is_file():
+        if path.is_file() and path.name.lower() != 'raw-ocr.zip':
             files.append(inspect_file(root, path.relative_to(root).as_posix()))
     if 'site/data/catalog.json' not in seen:
         raise ValueError('Catalog missing from export manifest')

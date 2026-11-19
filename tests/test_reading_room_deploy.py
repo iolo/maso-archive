@@ -93,6 +93,25 @@ class DeployTest(unittest.TestCase):
         files = deploy.inventory(self.root)
         self.assertEqual([f.key for f in files], ['site/data/catalog.json', 'site/assets/main.js', 'site/data/manifest.json', 'site/index.html'])
 
+    def test_archival_ocr_zips_are_validated_but_not_uploaded(self):
+        (self.root / 'assets/raw-ocr.zip').write_bytes(b'not a reader asset')
+        manifest = json.loads((self.root / 'data/manifest.json').read_text())
+        for name in ('source/article/raw-ocr.zip', 'source/article/segments/a/RAW-OCR.ZIP',
+                     'source/article/article.txt', 'source/article/listing.txt', 'source/software.zip'):
+            path = self.root / 'data' / name
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_bytes(b'preserved fixture')
+            manifest['files'].append({'path': name, 'bytes': path.stat().st_size,
+                                      'sha256': hashlib.sha256(path.read_bytes()).hexdigest()})
+        (self.root / 'data/manifest.json').write_text(json.dumps(manifest))
+        files = deploy.inventory(self.root)
+        self.assertFalse(any(f.path.name.lower() == 'raw-ocr.zip' for f in files))
+        for name in ('article.txt', 'listing.txt', 'software.zip'):
+            self.assertTrue(any(f.path.name == name for f in files))
+        (self.root / 'data/source/article/raw-ocr.zip').write_bytes(b'changed')
+        with self.assertRaisesRegex(ValueError, 'manifest mismatch'):
+            deploy.inventory(self.root)
+
     def test_bad_hash_absolute_base_and_symlink_are_rejected(self):
         (self.root / 'data/catalog.json').write_text('changed')
         with self.assertRaisesRegex(ValueError, 'manifest mismatch'):

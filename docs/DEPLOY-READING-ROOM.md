@@ -10,9 +10,18 @@ This deploys the existing static export to the resources you prepared:
 
 The share URL will be `https://maso-archive-reading-room-volunteer.iolo.workers.dev/<random-token>/#/review`.
 Anyone with that link can read the collection; there are no accounts or passwords.
-The app remains static. The Worker checks the URL token and streams exported files
-from R2, including JSON, images, text, and ZIP downloads. Review notes still live
-in each volunteer's browser and are exported manually as JSON.
+The app remains static, with no application backend. The Worker only checks the
+URL token and streams exported static files from R2, including JSON, build-time
+images, text and ordinary software attachments. It performs no page rendering,
+image transformation or restoration. Review notes still live in each volunteer's
+browser and are exported manually as JSON. The reading room is a sample consumer
+of the archive, not an archive preservation output.
+
+Current publication policy excludes `raw-ocr.zip`: the UI does not offer it,
+the uploader omits it, and the Worker returns 404 for its direct URL without
+querying R2. Previously uploaded OCR ZIP objects need not be deleted for this
+rule to take effect after Worker deployment. Local validation stages can retain
+the complete native package inventory; archival source packages are unchanged.
 
 The November 8, 2026 deployment contains all 21 completed PDF passes and all
 three CDs: 4,170 records (784 PDF and 3,386 CD). March and July 1995 are included.
@@ -105,8 +114,9 @@ Run the local dry run first. It needs neither credentials nor boto3:
 python3 tools/reading_room/deploy_cloudflare.py
 ```
 
-It validates every file against `data/manifest.json`, verifies that the entry
-page uses relative asset URLs, and prints the size and file count. It makes no
+It validates every staged data file against `data/manifest.json`, excludes OCR
+ZIPs from the upload inventory, verifies that the entry page uses relative asset
+URLs, and prints the upload size and file count. It makes no
 network requests, uploads nothing, and creates no secret. The current release
 has **274,615 files / 53.98 GB**, including 784 PDF and 3,386 CD records. Expect the full local hash pass to take
 some time.

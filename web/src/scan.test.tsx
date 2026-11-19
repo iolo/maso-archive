@@ -9,6 +9,16 @@ import { scanFixture } from './scan-fixtures'
 const render = (state: Parameters<typeof scanFixture>[0], route = '/') => renderToStaticMarkup(<MemoryRouter initialEntries={[route]}><ScanArticle doc={scanFixture(state)} /></MemoryRouter>)
 describe('scan reading and evidence states', () => {
   afterEach(() => vi.unstubAllGlobals())
+  it('keeps text downloads but hides archival OCR ZIPs in older reader data', () => {
+    vi.stubGlobal('document', { baseURI: 'http://localhost/archive/' })
+    const doc = scanFixture('readable')
+    doc.scan!.downloads = ['article.txt', 'listing.txt', 'raw-ocr.zip', 'segments/a/RAW-OCR.ZIP']
+      .map(path => ({ path: `synthetic/${path}`, sha256: 'a'.repeat(64), bytes: 1 }))
+    const html = renderToStaticMarkup(<MemoryRouter><ScanArticle doc={doc} /></MemoryRouter>)
+    expect(html).toContain('synthetic/article.txt')
+    expect(html).toContain('synthetic/listing.txt')
+    expect(html.toLowerCase()).not.toContain('raw-ocr.zip')
+  })
   it('retains internal titles as section targets and reports unknown targets', () => {
     vi.stubGlobal('document', { baseURI: 'http://localhost/archive/' })
     const doc = scanFixture('readable')

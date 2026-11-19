@@ -53,6 +53,9 @@ The additional `scan` object contains:
   Each included region has its available scan asset pin.
 - `availability`, full `verification` evidence/scope/uncertainties, and `gaps`.
 - `contentOrder`, `figures`, `downloads`, `corrections` and `reviewRecords`.
+  Reader `downloads` omit `raw-ocr.zip`; original native package metadata retains
+  its archival inventory. Older exact reader projections remain checkable, and
+  the current UI hides OCR ZIP links even when reading those older projections.
 - `relationships`, empty for this pre-CD pilot. The adapter rejects nonempty
   relationships until a comparison-backed relationship adapter is supplied;
   it never infers links from titles. Step 7's separate comparison remains intact.
@@ -69,6 +72,12 @@ corrections, region scans and manifests. The adapter's paragraph index is kept
 separately under `data/source/pdf-adapter/<scan-id>/paragraphs.json`, so the
 original package inventory still validates. Figure media use explicit source
 paths; filenames need not follow CD media conventions.
+
+The complete local validation stage is not the publication inventory. Cloudflare
+uploads exclude `raw-ocr.zip`, and the static-file Worker refuses its direct URLs
+even if an older object remains in R2. This does not delete or alter archived
+evidence. The deployed reader is a sample usage of the archive, not a portable
+archive backup or an application backend. Images are build-time static assets.
 
 ## Staging and checks
 

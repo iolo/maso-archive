@@ -16,6 +16,11 @@ other durable objects.
 content, native structures, correction history and evidence needed to explain,
 verify and reproduce the work. Optimize how those bytes are stored and packaged.
 
+**The reading room is a basic sample consumer of the archive, not part of the
+archive itself.** Its presentation, static deployment and generated assets are
+replaceable usage outputs. Archive preservation must not depend on a reader
+build, deployment, hosting service or reading-room-specific package.
+
 The owner will keep donated originals on separate storage. Their storage and
 deduplication are outside this plan. `work/` and `dist/` are also outside scope;
 they may be cleaned after issue restoration and reading-room deployment. This
@@ -81,9 +86,18 @@ archive/reference page images + transformation recipes + restored content
 ```
 
 The build generates every required reader image variant before deployment.
-Visitors do not trigger cropping, resizing or archive access, and no image
-transformation service is required. The deployed site must work with only its
-static deployment files, independently of the local archive and cache.
+The deployed reading room consists of static web pages, data and assets, with
+no application backend or database. The existing Cloudflare Worker is only an
+access/static-file bridge to Cloudflare **R2** storage. It does not render pages,
+generate images or perform restoration. Visitors do not trigger cropping,
+resizing or local archive access. The deployed site works with its static files,
+independently of the local archive and cache.
+
+**Do not offer or deploy `raw-ocr.zip` as a reading-room download.** Preserve raw
+OCR, settings and other archival evidence under the archive policy. The sample
+reader can still present individual regional OCR and corrected text/code
+downloads. Existing OCR ZIP objects in hosting storage must not remain publicly
+servable through the bridge after the publication-policy update.
 
 Restoration tools may generate and cache variants as needed while work is in
 progress. Reading-room builds may reuse such caches, but must also succeed from
@@ -325,13 +339,15 @@ No replacement of the live archive until the cutover is concrete and reviewable.
   file-pin schema. Preserve annotations as data and generate annotated views;
   retain unique image evidence until it has an equivalent reproducible record.
 - Preserve OCR text, TSV, settings and reference page image/recipe bindings.
-  Make the future OCR ZIP an export/build product, generating its member images
-  as needed, rather than an obligatory second archival payload. Generate reader
-  download ZIPs before deployment and serve them as static files.
+  An optional offline evidence export can generate an OCR ZIP when needed,
+  rather than making it an obligatory second archival payload. The reading room
+  neither offers nor deploys this archive-only download.
 - Adapt the reading-room build to consume the archive or materialized native
   exports and generate all required image variants and downloads into `dist/`.
   Deploy those files statically; do not add runtime image generation or archive
-  access to visitor requests. No reader redesign is part of this plan.
+  access to visitor requests. Keep the existing Worker limited to access and R2
+  static-file delivery. No application backend or reader redesign is part of
+  this plan.
 - Verify a clean reader build with empty variant caches and verify all deployed
   image/download links against the static build output.
 - Keep comparison receipts permanently; put redundant rebuild expansions in
@@ -403,7 +419,9 @@ An optimized archive must pass all of these gates:
 - The reading-room build consumes validated restored content, reference page
   images and recipes, and produces all required static images and downloads.
   It succeeds with empty caches; the deployed site requires no runtime image
-  generation or access to the archive.
+  generation, application backend or access to the local archive. OCR ZIPs are
+  excluded from reader downloads/publication. The reader remains a sample
+  consumer and is not required to preserve or restore the archive.
 - Space reports distinguish logical size, physical allocation, unique content,
   duplicate representations and actual savings. No savings are double-counted.
 

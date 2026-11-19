@@ -122,6 +122,8 @@ class PDFReaderTests(unittest.TestCase):
                 self.assertEqual(doc['scan']['availability'], 'readable')
                 self.assertEqual(doc['scan']['verification']['status'], 'sample-reviewed')
                 self.assertEqual(doc['scan']['relationships'], [])
+                self.assertNotIn('raw-ocr.zip', [Path(d['path']).name for d in doc['scan']['downloads']])
+                self.assertTrue((one / 'source/pdf' / package['id'] / 'raw-ocr.zip').is_file())
                 self.assertEqual(doc['scan']['regions'][0]['bbox'], package['regions'][0]['bbox'])
                 self.assertEqual(text_for(doc['blocks']).encode(), (scan / 'article.txt').read_bytes())
                 code = next(b for b in doc['blocks'] if b['type'] == 'code')
@@ -129,6 +131,13 @@ class PDFReaderTests(unittest.TestCase):
                 self.assertEqual(doc['blocks'][2]['scanFigureId'], 'figure')
                 for download in doc['scan']['downloads']:
                     self.assertEqual(digest(one / 'source' / download['path']), download['sha256'])
+                # Preserve validation of old snapshots without re-exposing ZIPs
+                # in new projections or accepting arbitrary download changes.
+                legacy = json.loads(json.dumps(doc))
+                legacy['scan']['downloads'] = [{**d, 'path': f'pdf/{package["id"]}/{d["path"]}'} for d in package['downloads']]
+                write(one, f'articles/{package["id"]}.json', legacy)
+                refresh(one)
+                self.assertEqual(check(one)['articles'], 5)
                 toc = read(one / 'issues/1900-01.json')['toc'][0]
                 self.assertEqual(toc['articleIds'], [package['id']])
                 self.assertEqual(read(one / 'search.json')['items'][-1]['sourceKind'], 'scan')

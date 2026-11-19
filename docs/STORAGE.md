@@ -19,6 +19,11 @@ image hashes. Generation time is accepted during processing/builds. Keep OCR,
 corrections, native structures, annotations and review decisions as archival data
 independently of those generated image views.
 
+The reading room is a basic sample usage of the archive, not part of the archive
+itself. Its deployment serves static files; the Cloudflare Worker is only an
+access/static-file bridge to R2, with no application backend or image generation.
+`raw-ocr.zip` is archive evidence and is not a reading-room download or upload.
+
 | Location | Contents | Retention |
 | --- | --- | --- |
 | `metadata/` | Stable IDs, catalog/provenance records, manual decisions, reference tables and storage map | Keep in Git |
