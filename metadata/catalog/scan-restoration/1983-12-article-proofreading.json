@@ -1000,6 +1000,21 @@
       "text_blocks": 218,
       "figures": 12,
       "review": "Compared all ten pages with the six graphics lessons and figures 1–11. Checked the wink at (15,13), both 14-point tail data lines, the DOGADD 770/780 page break and both POLT spellings, the centipede input example 2,5,25,60, and all 35 move/draw triples under the turkey drawing. DOGADD line 520 has an empty first color operand. The first test on ROBOT line 250 remains an inference. DRAW1 jumps from line 360 to 380 and its printed prose menu says MOVE ABSOLUE."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0056",
+      "title": "광고 색인",
+      "native_manifest_sha256": "7c213003ad9bc4b21e9f11b89c9a92cc6cb12c6f6186362a0b40903d8d8035de",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-232.jpg",
+          "sha256": "2ccbe5d63a37100874ac75a6102d73d5949df6d23033fc7dd140e1038349dde4",
+          "bytes": 8808475
+        }
+      ],
+      "text_blocks": 20,
+      "figures": 0,
+      "review": "Checked the 19 advertiser names and their references against the ruled box on page 232, ten down the left column and nine down the right. The three cover references are 금성사 표2, 스포트라이트 표3 and 큐닉스 표4. 한국 IBM points to both 6 and 7. The adjacent publication imprint and the editorial above have separate boundaries."
     }
   ]
 }
