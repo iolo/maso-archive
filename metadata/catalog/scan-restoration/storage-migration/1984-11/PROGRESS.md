@@ -29,3 +29,4 @@ Each entry records a checked article conversion and native rebuild.
 | 0024 | 텍스트 화일이란? | 115 | 870 | [Article receipt](0024.json) |
 | 0026 | 애플 EPROM 프로그래머의 제작 | 68 | 508 | [Article receipt](0026.json) |
 | 0027 | MAX-PRINT | 21 | 79 | [Article receipt](0027.json) |
+| 0029 | 공모총평 | 10 | 38 | [Article receipt](0029.json) |
