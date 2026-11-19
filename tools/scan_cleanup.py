@@ -51,7 +51,7 @@ def classify(name, recipe):
                 sourceFilenameNumber=None)
 
 
-def contact_sheets(stage, images):
+def contact_sheets(stage, images, source=None):
     ordered = sorted(images, key=lambda row: (
         row['readingOrder'] is None, row['readingOrder'] or 0, row['path']))
     folder = stage / 'contact-sheets'
@@ -63,7 +63,7 @@ def contact_sheets(stage, images):
         draw = ImageDraw.Draw(sheet)
         for n, row in enumerate(batch):
             x, y = (n % 5) * 280, (n // 5) * 425
-            with Image.open(stage / row['path']) as image:
+            with Image.open((source or stage) / row['path']) as image:
                 thumb = ImageOps.contain(image, (268, 380))
             sheet.paste(thumb, (x + (280 - thumb.width) // 2, y + 30))
             order = row['readingOrder']
@@ -237,9 +237,17 @@ def verify(output):
                     for p in (output / folder).rglob('*') if p.is_file()}
     if actual_paths != image_paths:
         raise ValueError('Working image inventory differs from the manifest')
-    for row in manifest['notes'] + manifest['contactSheets']:
+    for row in manifest['notes']:
         if digest(output / row['path']) != row['sha256']:
-            raise ValueError(f'Working note or contact sheet changed: {row["path"]}')
+            raise ValueError(f'Working note changed: {row["path"]}')
+    recipe = output / 'evidence/storage-migration/intake-views.json'
+    views = output
+    if recipe.exists():
+        from tools.pdf_restore.intake_views import materialize
+        views = materialize(output, recipe)
+    for row in manifest['contactSheets']:
+        if digest(views / row['path']) != row['sha256']:
+            raise ValueError(f'Contact sheet changed: {row["path"]}')
     seen = set()
     for source in manifest['sources']:
         archive = local_path(source['path'])

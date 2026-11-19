@@ -32,6 +32,12 @@ The [March article log](metadata/catalog/scan-restoration/storage-migration/1984
 and [November article log](metadata/catalog/scan-restoration/storage-migration/1984-11/PROGRESS.md)
 link the conversion receipts to the original and migrated manifests.
 
+The historical-frame pass recovered additional page, region and eligibility-mask
+recipes from the original OCR maps and settings. It also compared all intake
+contact sheets, overview atlases and pagination samples with independently
+generated JPEGs. All 12 March and 11 November intake views matched their old
+checksums. March's original overview retains a full-height final row.
+
 ## December 1983 volume
 
 On November 19 the local volunteer reader was built from `issue-r18`. Its

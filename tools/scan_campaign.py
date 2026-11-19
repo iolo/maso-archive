@@ -76,20 +76,21 @@ def prepare(issue):
     print(json.dumps(recipe, ensure_ascii=False, indent=2))
 
 
-def assets(issue):
+def assets(issue, output=None, overview_height=None):
     root = local_path(f'archive/scans/{issue}')
     manifest = read(root / 'manifest.json')
-    folder = root / 'review'
+    folder = (output or root) / 'review'
     folder.mkdir(exist_ok=True)
     sheets = manifest['contactSheets']
     atlas = Image.new('RGB', (2100, 1275 * ((len(sheets) + 2) // 3)), '#dddddd')
     for index, row in enumerate(sheets):
-        with Image.open(root / row['path']) as image:
+        with Image.open((output or root) / row['path']) as image:
             image = image.resize((700, 1275))
             atlas.paste(image, ((index % 3) * 700, (index // 3) * 1275))
     final_group = ((len(sheets) - 1) // 3) * 3
     final_height = max(((len(row['images']) + 4) // 5) * 425 for row in sheets[final_group:])
-    atlas = atlas.crop((0, 0, 2100, (final_group // 3) * 1275 + (final_height + 1) // 2))
+    height = (final_group // 3) * 1275 + (final_height + 1) // 2
+    atlas = atlas.crop((0, 0, 2100, overview_height or height))
     atlas.save(folder / 'overview.jpg', quality=94)
     # Include source-numbered pages spread through the issue, and gap boundaries.
     available = {r['sourceFilenameNumber']: r for r in manifest['images']
