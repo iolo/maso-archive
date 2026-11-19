@@ -1,0 +1,36 @@
+{
+  "volume": "1984-03",
+  "toc_entry_id": "maso-1984-03-toc-0041",
+  "title": "디버깅 룸",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-03/packages/issue-whole-r01/articles/maso-1984-03-toc-0041/manifest.json",
+    "sha256": "8296fbdf2627489ee69bfa6f2601043b30d2f61fa371c07450a58b99a50cabd4",
+    "bytes": 12836
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-03/packages/whole-issue/0041.json",
+    "sha256": "911b6cc0026b1988c7de84a618818dd53d90692e1079a87d8aabf9178e4d63d6",
+    "bytes": 9999
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "c69304322b9db6e5cf1418eb7fbdff5089ce57aa7b37f21efce2f11e11140644",
+    "bytes": 6754
+  },
+  "native_manifest_sha256": "981ce5b429fd3b2b733dbeea5790362656803e14fc42b364c937544bd75a7035",
+  "zip_receipt": {
+    "path": "archive/scans/1984-03/evidence/storage-migration/articles/0041/zip-members.json",
+    "sha256": "22dd63ed836ed0c0e57f06367b57ef8c521f15091827719aec68a4123417ae28",
+    "bytes": 12292
+  },
+  "counts": {
+    "pages": 1,
+    "regions": 19,
+    "source_crops": 19,
+    "raw_ocr_records": 15,
+    "historical_containers": 1,
+    "verified_zip_members": 65
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}

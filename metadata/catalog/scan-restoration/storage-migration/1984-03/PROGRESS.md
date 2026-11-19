@@ -38,3 +38,4 @@ Each entry records a checked article conversion and native rebuild.
 | 0037 | 심층취재 : 살아서 움직이는 현장 세운상가 | 71 | 249 | [Article receipt](0037.json) |
 | 0039 | 편집자 노트 | 9 | 37 | [Article receipt](0039.json) |
 | 0040 | 정보 레이다 | 97 | 359 | [Article receipt](0040.json) |
+| 0041 | 디버깅 룸 | 19 | 65 | [Article receipt](0041.json) |
