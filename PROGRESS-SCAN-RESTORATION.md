@@ -14,7 +14,16 @@ All 51 native packages carry the verification status `sample-reviewed`. Of the
 50 classified as readable, 47 carry gap or qualification notes. For example,
 article 0033 marks unreadable operands on BASIC lines 350 and 400. A spot check
 of page 23 confirmed the unusual printed capacity range of 125～50 kilobytes
-in article 0005. Line-by-line proofreading of the volume is in progress.
+in article 0005.
+
+The proofreading pass now covers all 50 readable articles and the 16 retained
+blocks of article 0028. The audit matched all 51 proofreading records to the
+article manifests in build `issue-r18` and checked their page references, block
+counts and figure counts. All 236 original image checksums matched the volume
+ledger. The standalone export check passed. The full restoration of the
+December volume remains open because the procedural section of article 0028
+on pages 120–121 is absent from the transcription.
+
 Fifty article checkpoints were committed together between 15:22:17 and
 15:22:19 KST on November 19. Their timestamps cannot measure restoration time.
 
