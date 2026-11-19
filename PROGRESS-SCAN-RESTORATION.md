@@ -2,6 +2,17 @@
 
 Updated 2026-11-19. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
+## March and November 1984 shared-page migration
+
+The existing whole-scan exports passed the native volume checker against the
+original closeout manifest for each volume. Regenerating the selected article
+images from the canonical JPEGs reproduced all 2,065 March crops across 38
+articles and all 1,541 November crops across 34 articles pixel for pixel.
+March's repaired feature illustration uses the 3,000-pixel page frame. November's
+resource graph has a separate review frame with its own coordinates.
+This check covers the selected article images. Conversion of the native
+records, volume assembly and retirement of older variants are separate steps.
+
 ## December 1983 volume
 
 On November 19 the local volunteer reader was built from `issue-r18`. Its

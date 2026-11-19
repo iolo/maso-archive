@@ -71,6 +71,18 @@ def observe(folder):
                 stage.rename(destination)
 
 
+def render_frame(page, long_edge, exclusions):
+    """Decode a canonical JPEG, resize, orient, and mask in upright coordinates."""
+    with load_image(page) as source:
+        source.thumbnail((long_edge, long_edge), Image.Resampling.LANCZOS)
+        frame = orient_image(source, page)
+        if frame is source:
+            frame = frame.copy()
+    for bounds in exclusions:
+        frame.paste('white', pixel_box(bounds, frame.size))
+    return frame
+
+
 def cached_crops(spec, mapping, page, cache):
     index = page['source_index']
     regions = [r for r in mapping['regions'] if r['source_index'] == index]
@@ -84,11 +96,7 @@ def cached_crops(spec, mapping, page, cache):
         with TemporaryDirectory(dir=cache) as temp:
             stage = Path(temp) / 'crops'
             stage.mkdir()
-            with load_image(page) as source:
-                source.thumbnail((spec['long_edge'], spec['long_edge']), Image.Resampling.LANCZOS)
-                view = orient_image(source, page)
-                for mask in masks:
-                    view.paste('white', pixel_box(mask, view.size))
+            with render_frame(page, spec['long_edge'], masks) as view:
                 for region in regions:
                     view.crop(pixel_box(region['bbox'], view.size)).save(safe_path(stage, region['id']+'.png'))
             try:
