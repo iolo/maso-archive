@@ -1,0 +1,36 @@
+{
+  "volume": "1984-03",
+  "toc_entry_id": "maso-1984-03-toc-0025",
+  "title": "서북 편란법",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-03/packages/issue-whole-r01/articles/maso-1984-03-toc-0025/manifest.json",
+    "sha256": "594deb5d066eebd2dbec2b58859d33377f91d1636372b8334dd2a6734555bc41",
+    "bytes": 40555
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-03/packages/whole-issue/0025.json",
+    "sha256": "4bfa8f3b854c3d8679ae9ebe53047a68abbb849cede8749688bbff5c1db7769c",
+    "bytes": 30540
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "c016c77b79f37929b4125886a88c16267ac5a5e576b654b8efdac7e4599cd038",
+    "bytes": 25819
+  },
+  "native_manifest_sha256": "fddb5180325c39544218f238f3a70dc54aeb27676de93c79cb74713313d15e2a",
+  "zip_receipt": {
+    "path": "archive/scans/1984-03/evidence/storage-migration/articles/0025/zip-members.json",
+    "sha256": "410361b2de12bb96b37cf222c5ee122a89f7a29b7d2ecda8a474d2724f7bca55",
+    "bytes": 76816
+  },
+  "counts": {
+    "pages": 9,
+    "regions": 58,
+    "source_crops": 58,
+    "raw_ocr_records": 48,
+    "historical_containers": 3,
+    "verified_zip_members": 414
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}
