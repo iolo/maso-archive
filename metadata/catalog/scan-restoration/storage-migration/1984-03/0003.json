@@ -1,0 +1,36 @@
+{
+  "volume": "1984-03",
+  "toc_entry_id": "maso-1984-03-toc-0003",
+  "title": "추리력테스트",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-03/packages/issue-whole-r01/articles/maso-1984-03-toc-0003/manifest.json",
+    "sha256": "39f8094b57dceca4254c461d07bd6324fd3104e9054ebd00a9ccbcfa6e60513b",
+    "bytes": 20568
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-03/packages/whole-issue/0003.json",
+    "sha256": "74f4092e113260ce1286601e0442734050e2bce11a1551114dca29fab8a9ce1e",
+    "bytes": 16506
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "8349aaf8217d6f56fc11f19f619a503cd7cc4b1d8d7fdc3494a3bc14047a91ae",
+    "bytes": 13682
+  },
+  "native_manifest_sha256": "693398a9d13a41536367fe4ca5dd55204a1d173728cbc67eec4c48c26216e3d3",
+  "zip_receipt": {
+    "path": "archive/scans/1984-03/evidence/storage-migration/articles/0003/zip-members.json",
+    "sha256": "f28491f6430076d94c9b314b6a132af0d738146bf14201989123825f7b94ed72",
+    "bytes": 35838
+  },
+  "counts": {
+    "pages": 7,
+    "regions": 24,
+    "source_crops": 24,
+    "raw_ocr_records": 22,
+    "historical_containers": 3,
+    "verified_zip_members": 190
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}
