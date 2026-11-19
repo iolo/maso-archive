@@ -1,0 +1,36 @@
+{
+  "volume": "1984-11",
+  "toc_entry_id": "maso-1984-11-toc-0032",
+  "title": "읽을거리 : 통합 소프트웨어",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-11/packages/issue-r01/articles/maso-1984-11-toc-0032/manifest.json",
+    "sha256": "188561c09275521afe980f2d2a586900558909d677d642b47d5fd85a03ec30af",
+    "bytes": 51993
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-11/packages/whole-issue/0032.json",
+    "sha256": "5fd9b95f6531adcbd4aa52fb14e0c6f280be91835fa35d77634741427fd49816",
+    "bytes": 39875
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "12d68b40517e50979c6cea88e07863d98091b68080060fd923a15a4a6dae0314",
+    "bytes": 28154
+  },
+  "native_manifest_sha256": "e31978306f183f408f2affd33872634120968bc43c53c1cab4f0eef654850a8f",
+  "zip_receipt": {
+    "path": "archive/scans/1984-11/evidence/storage-migration/articles/0032/zip-members.json",
+    "sha256": "5fb44d84c9def2d73dcb674d529ab75a5251ef2d3f8d4abb5f69b1b1da2b2d42",
+    "bytes": 101172
+  },
+  "counts": {
+    "pages": 8,
+    "regions": 69,
+    "source_crops": 69,
+    "raw_ocr_records": 65,
+    "historical_containers": 3,
+    "verified_zip_members": 538
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}

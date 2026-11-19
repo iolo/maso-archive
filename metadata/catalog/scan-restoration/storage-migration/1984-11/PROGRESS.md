@@ -5,3 +5,4 @@ Each entry records a checked article conversion and native rebuild.
 | TOC | Title | Crops | Retired ZIP members accounted for | Receipt |
 | --- | --- | ---: | ---: | --- |
 | 0001 | 특집I : 애플베이직에서 기계어로 | 169 | 1220 | [Article receipt](0001.json) |
+| 0032 | 읽을거리 : 통합 소프트웨어 | 69 | 538 | [Article receipt](0032.json) |
