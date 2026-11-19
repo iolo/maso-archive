@@ -17,9 +17,7 @@ def project_pin(path):
 
 def prepare(receipt_path):
     historical = read(receipt_path)
-    old = checked(ROOT, historical['package_manifest']).parent
-    issue = read(old / 'issue.json')
-    date = issue['issue_id'].removeprefix('maso-')
+    date = historical['issue_id'].removeprefix('maso-')
     archive = ROOT / 'archive/scans' / date
     work = ROOT / 'work/scan-restoration' / (date + '-migration')
     components = work / 'components'
@@ -27,6 +25,8 @@ def prepare(receipt_path):
     output = packages / 'shared-page-volume'
     if output.exists():
         return output / 'recipe.json'
+    old = checked(ROOT, historical['package_manifest']).parent
+    issue = read(old / 'issue.json')
     accounting = read(old / 'source-accounting.json')
     ledger = read(old / 'ledger.json')
     recipe = read(old / 'recipe.json')

@@ -1,0 +1,17 @@
+{
+  "volume": "1984-03",
+  "step": "historical-package-cutover",
+  "moved_image_and_zip_paths": 8139,
+  "historical_metadata": {
+    "path": "archive/scans/1984-03/evidence/storage-migration/historical-packages.json",
+    "sha256": "fe58deef27a9fa807f2c24be52fcbffd6fc72aceb43b92f028abfa446d9b7c9c",
+    "bytes": 3368
+  },
+  "current_reference": {
+    "path": "archive/scans/1984-03/reference/storage.json",
+    "sha256": "fcbe053e9acda2c5c24096ef3039c5e534d3153aa29b9b061045f6a93cf2ae5d",
+    "bytes": 1298
+  },
+  "package_and_reference_rasters_and_zip_containers": 0,
+  "historical_review_variants_in_restoration": "conversion-in-progress"
+}
