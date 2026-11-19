@@ -215,6 +215,31 @@
       "text_blocks": 89,
       "figures": 5,
       "review": "Compared the four printed pages, including modem discussion across page breaks, eight Apple-Cat features and three final equipment-selection points. Checked Table 1's three modem configurations and the direction arrows, split circuit numbers, repeated 141 and final unlabelled bracket in Table 2. The text retains the printed repetition in the parity explanation and the V.22 designation alongside 300 bps."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0009",
+      "title": "라이프 게임",
+      "native_manifest_sha256": "83bfdb3ebf93f3a35b2168af103066bd2e8dd8a1ea1c661eb69bf72e6b0d5ac1",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-040.jpg",
+          "sha256": "c7811898ac8931581386eb0a5a609d6b0d9665382d45c9675caf764d264d16fd",
+          "bytes": 7782153
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-041.jpg",
+          "sha256": "8e42cfba7ae34ace721d6591f5c8eced7a3d9cf33bc0f40ab9ab23d8563e4018",
+          "bytes": 6721749
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-042.jpg",
+          "sha256": "8ec2682109a45d63b7b65ae95a783141a47051e6bc96767612e26d2715e49ec9",
+          "bytes": 6975332
+        }
+      ],
+      "text_blocks": 52,
+      "figures": 5,
+      "review": "Compared the editorial introduction, three rules, grid examples, flowchart, seven variable descriptions and program explanations with pages 40–42. Compared all five printed listing boxes and independently checked all 67 BASIC line numbers in left-then-right order. All nine numeric transfer targets exist. Line 160 compares against a space, line 210 prints POPURATION and line 640 returns to 210. The printed array dimensions and the distinction between the marked grid center and its caption are retained."
     }
   ]
 }
