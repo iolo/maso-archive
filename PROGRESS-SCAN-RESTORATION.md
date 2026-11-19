@@ -58,7 +58,7 @@ Fifty article checkpoints were committed together between 15:22:17 and
 | 0053 | Q&A | 181–183 | 144 files matched in independent builds. |
 | 0034 | 파스칼 프로그래밍 2 | 140–144 | 248 files matched in independent builds. Checked the record fields, eight watch subsets, factorial example and RRED/PRED mismatch against the five pages. |
 | 0035 | 마이크로 컴퓨터 그래픽2 | 145–154 | 273 files matched in independent builds. Checked six graphics lessons, eleven figures, and the 35 turkey drawing commands. ROBOT line 250 retains an explicit inference. |
-| 0037 | 인보이스 작성이라면 | 156–159 | 67 files matched in independent builds. |
+| 0037 | 인보이스 작성이라면 | 156–159 | 67 files matched in independent builds. Restored the separator at line 1860 and reconciled the four invoice rows with the printed total of 52,650,000. |
 | 0040 | 마이크로 캘크 | 174–176 | 99 files matched in independent builds. |
 | 0041 | VisiCalc 활용 2 | 177–180 | 125 files matched in independent builds. |
 | 0038 | 주차장 관리 | 160–164 | 89 files matched in independent builds. Checked five screens, the flowchart and both listing pages. Independently reproduced the 1,500-won example for space 47. |

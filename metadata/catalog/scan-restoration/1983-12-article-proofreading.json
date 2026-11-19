@@ -1110,6 +1110,36 @@
       "text_blocks": 29,
       "figures": 8,
       "review": "Compared pages 160–164, all five parking screens, the Figure 6 flowchart and the two listing pages. The second status screen shows spaces 40–70 and selects 47. For 11:38 to 13:47 the elapsed time is 129 minutes. The printed formula gives ten additional 10-minute charges over the 500-won base, matching the illustrated 1,500 won. The optional total uses lines 1 and 1295. The imperfect IM(0) check at line 870 is present in print."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0037",
+      "title": "인보이스 작성이라면",
+      "native_manifest_sha256": "52754b56ef6cde9287d7bf4059eb59adac4e5c37e7e426a592c4e8b548d95d04",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-156.jpg",
+          "sha256": "ea10c72dbff1ffbba2e2116bb958c36152a4e4ab09a3adf0fc2c60d4050f2759",
+          "bytes": 7838188
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-157.jpg",
+          "sha256": "0d74ef86ebb0954ee98ce7c5c027caf5f543a5e040a3c2bb4000ccf3fa9b3844",
+          "bytes": 7844955
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-158.jpg",
+          "sha256": "ba48cb846b976368d9b449ea6fe534f4f181cfe5546c586765e7bc17eda14ed7",
+          "bytes": 7076258
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-159.jpg",
+          "sha256": "38c45de8e592a58187116063dc2ef107a34ad0a247a7499bc24de549f099cd4a",
+          "bytes": 8214436
+        }
+      ],
+      "text_blocks": 42,
+      "figures": 2,
+      "review": "Checked the numbered commercial invoice, the three input screens, the B and C loops in the flowchart, and the printer listing. Its four products give 13,650,000, 8,040,000, 22,800,000 and 8,160,000, adding to the printed 52,650,000. Page 159 has one colon after the closing quote of PR#1 at line 1860. Preserved the prose reference to POKE 35 for tabulation alongside POKE 36 in the listing."
     }
   ]
 }
