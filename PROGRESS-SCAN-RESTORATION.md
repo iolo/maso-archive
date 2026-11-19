@@ -4,6 +4,22 @@ Updated 2026-11-20. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 ## March and November 1984 shared-page migration
 
+**The article-package migrations are complete for all 72 articles. The archive-wide
+image migrations remain open for both volumes.** The native exports include every
+selected article, heading, cover and source disposition.
+
+| Volume | Articles independently rebuilt | Original scans verified | Historical image and ZIP paths retired | Historical image paths still awaiting conversion |
+| --- | ---: | ---: | ---: | ---: |
+| March 1984 | 38 | 273 | 22,950 | 1,913 |
+| November 1984 | 34 | 246 | 13,025 | 76 |
+
+The November archive also preserves 19 original volunteer-reader browser captures.
+Every remaining original scan and historical image matched its recorded SHA-256.
+Both portable volume exports passed their check again after the shared-page
+conversion. The March and November frame verifiers reproduced all 4,336 and
+2,588 candidate historical PNGs respectively, byte for byte. These counts
+describe historical views, which can recur across several revisions.
+
 Both native volume exports were rebuilt after the old package trees were moved
 out of the archive. Each reproduced the manifest from its pre-cutover shared-page
 build. The 38 March and 34 November article checkpoints are linked below.

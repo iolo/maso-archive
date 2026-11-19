@@ -1,6 +1,7 @@
 """Find reproducible JPEG review plates, full-page views and vertical detail strips."""
 import argparse
 from collections import defaultdict
+from contextlib import ExitStack
 import hashlib
 from io import BytesIO
 from pathlib import Path
@@ -14,7 +15,12 @@ from .legacy_variants import historical_path, lines
 
 
 def jpeg_bytes(image, recipe):
-    with image.crop(recipe['box']) as view:
+    with ExitStack() as stack:
+        view = stack.enter_context(image.crop(recipe['box']))
+        if 'rotation' in recipe:
+            rotation = recipe['rotation']
+            view = stack.enter_context(view.rotate(rotation['degrees'], resample=Image.Resampling[rotation['filter']],
+                                                   expand=True, fillcolor=rotation['background']))
         view.thumbnail(recipe['bounds'], Image.Resampling[recipe['filter']])
         out = BytesIO()
         if recipe.get('format') == 'PNG':

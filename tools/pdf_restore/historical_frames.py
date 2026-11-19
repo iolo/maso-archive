@@ -26,7 +26,11 @@ def named_regions(value):
 
 def image_for(frame, operation):
     if 'crop' in operation:
-        return frame.crop(operation['crop'])
+        crop = frame.crop(operation['crop'])
+        if 'resize' in operation:
+            with crop:
+                return crop.resize(operation['resize'], Image.Resampling[operation['filter']])
+        return crop
     if 'eligible' in operation:
         img = Image.new('RGB', frame.size, 'white')
         for box in operation['eligible']:

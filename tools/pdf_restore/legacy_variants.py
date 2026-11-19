@@ -64,7 +64,7 @@ def binding_index(volume):
     if historical_frames.exists():
         for sha, frame in read(historical_frames).items():
             sources.setdefault(sha, frame)
-    for name in ('region-overviews.json', 'plain-overviews.json', 'page-thumbnails.json', 'extra-thumbnails.json', 'unmapped-details.json', 'repair-masks.json'):
+    for name in ('region-overviews.json', 'plain-overviews.json', 'page-thumbnails.json', 'extra-thumbnails.json', 'unmapped-details.json', 'enlarged-details.json', 'repair-masks.json'):
         path = history / name
         if path.exists():
             for sha, binding in read(path).items():
@@ -82,7 +82,7 @@ def binding_index(volume):
         sources.update(read(incident))
     derived = []
     for name in ('jpeg-plates-v2.json', 'png-details.json', 'detail-strips.json',
-                 'recorded-details.json', 'field-plates.json', 'grid-canvases.json', 'map-atlases.json', 'row-boards.json', 'native-overlays.json', 'interrupted-images.json'):
+                 'recorded-details.json', 'field-plates.json', 'grid-canvases.json', 'map-atlases.json', 'cover-sheets.json', 'row-boards.json', 'native-overlays.json', 'interrupted-images.json'):
         if (history / name).exists():
             derived.extend(read(history / name).items())
     # Several historical revisions may retain valid recipes for the same image.

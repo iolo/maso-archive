@@ -16,6 +16,11 @@ from .review_overlays import encode, output_settings
 def render(recipe):
     with Image.open(checked(ROOT, recipe['page'])) as source:
         view = source if recipe['decoder_thumbnail'] else source.convert('RGB')
+        if 'quarter_turn' in recipe:
+            rotated = view.transpose(Image.Transpose[recipe['quarter_turn']])
+            if view is not source:
+                view.close()
+            view = rotated
         try:
             view.thumbnail(recipe['bounds'], Image.Resampling[recipe['filter']])
             return encode(view, recipe)
@@ -53,6 +58,8 @@ def qualify(volume, supplemental=False, names=None):
     scratch.mkdir(exist_ok=True)
     for page, images in sorted(groups.items()):
         token = sha256(str(sorted(images)).encode()).hexdigest()[:12]
+        if any('orientation-' in n for n in images.values()):
+            token += '-rotation'
         part = scratch / (Path(page).stem+'-'+token+'.json')
         if part.exists():
             result.update(read(part))
@@ -66,8 +73,14 @@ def qualify(volume, supplemental=False, names=None):
                     for decoder in (False, True):
                         recipe = dict(kind='page-thumbnail', page=source, bounds=list(shape),
                                       filter=filter_name, decoder_thumbnail=decoder, **encoding)
-                        if sha256(render(recipe)).hexdigest() == digest:
-                            found[digest] = recipe
+                        turns = ('ROTATE_90','ROTATE_270') if Path(name).stem.startswith('orientation-') else (None,)
+                        for turn in turns:
+                            if turn:
+                                recipe['quarter_turn'] = turn
+                            if sha256(render(recipe)).hexdigest() == digest:
+                                found[digest] = recipe
+                                break
+                        if digest in found:
                             break
                     if digest in found:
                         break

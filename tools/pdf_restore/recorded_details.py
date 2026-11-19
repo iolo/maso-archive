@@ -2,6 +2,7 @@
 from collections import defaultdict
 from hashlib import sha256
 import json
+import re
 
 from PIL import Image
 
@@ -33,11 +34,31 @@ def records(doc):
                 yield from records(item)
 
 
+def inspection_rotation(volume, doc, media):
+    bounds = re.search(r'fit\s*(\d+)x(\d+)', str(doc.get('resampling','')))
+    if not bounds or 'rotationDegrees' not in doc or 'bicubic' not in doc['resampling'].lower():
+        return {}
+    source = doc['input']['sha256']
+    target = doc['output']['sha256']
+    if source not in media or target not in media:
+        return {}
+    _, encoding = output_settings(historical_path(volume,media[target]))
+    with Image.open(historical_path(volume,media[source])) as image:
+        for method in ('BICUBIC','LANCZOS'):
+            recipe = dict(box=[0,0,*image.size], bounds=list(map(int,bounds.groups())), filter=method,
+                          rotation=dict(degrees=doc['rotationDegrees'],filter='BICUBIC',background='white'), **encoding)
+            if sha256(jpeg_bytes(image,recipe)).hexdigest() == target:
+                return {target:dict(kind='review-plate',parent_sha256=source,recipe=recipe)}
+    return {}
+
+
 def qualify(volume):
     history = volume / 'evidence/storage-migration'
     files = list(lines(history/'legacy-inventory/files.jsonl'))
     media = {r['sha256']:r['path'] for r in files if r['path'].endswith(('.jpg','.png'))}
     groups = defaultdict(set)
+    destination = history / 'recorded-details.json'
+    result = json.loads(destination.read_bytes()) if destination.exists() else {}
     seen = set()
     for row in files:
         name = row['path']
@@ -45,12 +66,15 @@ def qualify(volume):
             continue
         seen.add(row['sha256'])
         raw = (volume/name).read_bytes()
+        if b'"rotationDegrees"' in raw:
+            doc = json.loads(raw)
+            if isinstance(doc,dict):
+                result.update(inspection_rotation(volume,doc,media))
         if not (b'.png' in raw or b'.jpg' in raw) or not any(k in raw for k in (b'pixel',b'bounds',b'box')):
             continue
         for parent,target,rect in records(json.loads(raw)):
             if parent in media and target in media:
                 groups[parent].add((target,rect))
-    result = {}
     for parent, details in groups.items():
         with Image.open(historical_path(volume,media[parent])) as original, original.convert('RGB') as source:
             for target,rect in details:

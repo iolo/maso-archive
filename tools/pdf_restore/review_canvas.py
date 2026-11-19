@@ -1,4 +1,5 @@
 """Replay review sheets made from identified parent images and vector annotations."""
+from contextlib import ExitStack
 from hashlib import sha256
 
 from PIL import Image, ImageDraw
@@ -8,20 +9,23 @@ from .legacy_variants import historical_path
 
 
 def render(recipe, inputs):
-    with Image.new('RGB', recipe['size'], recipe['background']) as canvas:
+    with ExitStack() as opened, Image.new('RGB', recipe['size'], recipe['background']) as canvas:
+        crop_sources = {}
         draw = ImageDraw.Draw(canvas)
         for op in recipe['operations']:
             kind = op['kind']
             if kind == 'image':
-                with Image.open(inputs[op['input']]) as image:
-                    view = image.crop(op['crop']) if 'crop' in op else image
-                    try:
-                        if 'bounds' in op:
-                            view.thumbnail(op['bounds'], Image.Resampling[op.get('filter','BICUBIC')])
-                        canvas.paste(view, op['at'])
-                    finally:
-                        if view is not image:
-                            view.close()
+                if 'crop' in op:
+                    key = op['input']
+                    if key not in crop_sources:
+                        crop_sources[key] = opened.enter_context(Image.open(inputs[key]))
+                    view = crop_sources[key].crop(op['crop'])
+                else:
+                    view = Image.open(inputs[op['input']])
+                with view:
+                    if 'bounds' in op:
+                        view.thumbnail(op['bounds'], Image.Resampling[op.get('filter','BICUBIC')])
+                    canvas.paste(view, tuple(op['at']))
             elif kind == 'rectangle':
                 draw.rectangle(op['box'], outline=op['color'], width=op['width'])
             elif kind == 'ellipse':

@@ -24,14 +24,11 @@ def audit(volume):
     evidence = []
     for name in sorted(current-canonical.keys()):
         row = original[name]
-        if (volume / name).stat().st_size != row['bytes']:
-            raise ValueError(f'Unexpected change to historical file: {name}')
+        checked(volume,row)
         if name.startswith('evidence/reading-room-pilot-') and '/browser/' in name:
             evidence.append(row)
         else:
             pending.append(row)
-    for row in evidence:
-        checked(volume,row)
     # The historical manifests remain available even if the reversible local rollback is dropped.
     detail = history / 'remaining-media.json'
     write_json(detail,dict(volume=volume.name, unconverted=pending, original_browser_captures=evidence))
@@ -41,6 +38,7 @@ def audit(volume):
                    remaining_media=project_pin(detail), canonical_source_images=len(canonical),
                    retired_paths=len(retired), historical_containers_remaining=sum(n.endswith('.zip') for n in current),
                    original_browser_captures=len(evidence), unconverted_paths=len(pending),
+                   remaining_media_integrity='all live original media checked against the historical SHA-256 values',
                    unconverted_distinct_images=len({r['sha256'] for r in pending}),
                    unconverted_by_directory=dict(sorted(Counter(r['path'].split('/')[0] for r in pending).items())))
     target = ROOT / 'metadata/catalog/scan-restoration/storage-migration' / volume.name / 'media-cutover.json'
