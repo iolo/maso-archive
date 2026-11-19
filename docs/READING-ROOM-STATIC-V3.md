@@ -78,6 +78,9 @@ uploads exclude `raw-ocr.zip`, and the static-file Worker refuses its direct URL
 even if an older object remains in R2. This does not delete or alter archived
 evidence. The deployed reader is a sample usage of the archive, not a portable
 archive backup or an application backend. Images are build-time static assets.
+The filename block is transitional. After the whole archive migration, OCR ZIPs
+are removed from archive/build/R2 storage, builds no longer generate them, and
+the Worker no longer needs that block. This removal is deferred until migration.
 
 ## Staging and checks
 

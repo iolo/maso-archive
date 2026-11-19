@@ -10,6 +10,13 @@ visitors do not wait for crop/resize operations. **Derived image variants requir
 no individual hashes.** Hashes identify and protect reference page images and
 other durable objects.
 
+Post-migration decision: **`raw-ocr.zip` must not exist in the archive,
+reading-room build outputs or Cloudflare R2 storage.** This is the final state
+after the whole migration, **not an instruction to delete ZIPs now**. Preserve
+raw OCR observations, settings and provenance as records, and image evidence as
+reference page images plus recipes. Do not retain hidden ZIP payloads in the
+object store or provide an optional generator that recreates `raw-ocr.zip`.
+
 ## Purpose and scope
 
 `archive/` is the project's durable restoration output. Preserve the restored
@@ -96,8 +103,11 @@ independently of the local archive and cache.
 **Do not offer or deploy `raw-ocr.zip` as a reading-room download.** Preserve raw
 OCR, settings and other archival evidence under the archive policy. The sample
 reader can still present individual regional OCR and corrected text/code
-downloads. Existing OCR ZIP objects in hosting storage must not remain publicly
-servable through the bridge after the publication-policy update.
+downloads. After the whole migration, delete existing OCR ZIP objects from R2
+and verify their absence. Removal from storage is the final policy, rather than
+a Worker filename block. Keep the upload exclusion so later builds/deployments
+cannot reintroduce these objects. Any transitional Worker block is not the final
+storage solution. No R2 object deletion is to be performed now under this plan.
 
 Restoration tools may generate and cache variants as needed while work is in
 progress. Reading-room builds may reuse such caches, but must also succeed from
@@ -219,10 +229,12 @@ Of its 87.52 MB, 87.36 MB is compressed PNG payload. The sampled March scan
 feature assembly has 569 members, and its historical PDF feature has 550;
 every member in both samples also exists byte-for-byte loose.
 
-Raw OCR results, settings and exact input evidence remain archival. A second
-ZIP representation of those same bytes need not be mandatory in a future
-package format. Existing ZIPs are hash-pinned historical artifacts and remain
-unchanged until a separately validated migration can preserve their contract.
+Raw OCR results, settings and exact input evidence remain archival. Their ZIP
+container is retired by the migration. Existing ZIPs stay unchanged for now;
+first account for their members and migrate every unique record or observation,
+using reference page images and recipes for reproducible image variants.
+Historical ZIP hashes/member inventories can remain in migration receipts, but
+the completed archive must not depend on the ZIP bytes or their reconstruction.
 
 ## Target storage model
 
@@ -316,8 +328,9 @@ per-class proposed action. Existing content stays unchanged.
 - Use the March Q&A article, complete feature assembly, their relevant checkpoint
   evidence, heading/cover companions and whole-issue relationships as the pilot.
   Include a historical PDF package to exercise older contracts.
-- Preserve each original ZIP as an opaque object initially. Do not depend on
-  recreating historical DEFLATE streams with a different library/runtime.
+- Preserve existing OCR ZIPs temporarily during this isolated pilot. Inventory
+  their members and identify unique evidence. This temporary copy is not a
+  permanent object-store design; complete migration must retire the ZIP payloads.
 - Reconstruct the original trees and compare every path, byte length and SHA-256;
   run current public native/assembly/issue checkers. Never run frozen helpers.
 - Test interrupted ingest, mismatched hashes, missing objects, extra files,
@@ -339,9 +352,9 @@ No replacement of the live archive until the cutover is concrete and reviewable.
   file-pin schema. Preserve annotations as data and generate annotated views;
   retain unique image evidence until it has an equivalent reproducible record.
 - Preserve OCR text, TSV, settings and reference page image/recipe bindings.
-  An optional offline evidence export can generate an OCR ZIP when needed,
-  rather than making it an obligatory second archival payload. The reading room
-  neither offers nor deploys this archive-only download.
+  Remove `raw-ocr.zip` from the new package contract and all export/build
+  production. Neither the archive nor optional offline exports nor the reading
+  room recreate it. Other software-attachment ZIPs are a separate content class.
 - Adapt the reading-room build to consume the archive or materialized native
   exports and generate all required image variants and downloads into `dist/`.
   Deploy those files statically; do not add runtime image generation or archive
@@ -376,7 +389,14 @@ does not require crop hashes to be carried forward or recalculated.
   gates pass. Preserve historical receipts and document the contract transition;
   do not weaken an old checker or rewrite its manifests to hide a mismatch.
 - Report actual net allocated-space change, including object/manifests and
-  rollback overhead. Retain rollback data until the migration is accepted.
+  rollback overhead. Retain rollback data until the migration is accepted;
+  after whole-migration acceptance, retire the temporary OCR ZIP rollback
+  payloads and opaque copies too. Historical metadata receipts remain.
+- At final cutover, remove all `raw-ocr.zip` payloads from the archive and local
+  reading-room outputs, and delete the deployed copies from R2. Inventory exact
+  target keys before remote deletion and verify the remaining objects. Remove
+  the transitional Worker filename block; upload exclusions prevent recurrence.
+  This final cleanup is deferred until migration, not authorized to run now.
 
 Deliverable: accepted per-group migration receipts with exact preservation and
 actual savings, followed by collection reconciliation.
@@ -384,9 +404,11 @@ actual savings, followed by collection reconciliation.
 ### A5 — Evaluate remaining representation costs
 
 After whole-file deduplication and recipe-backed crops, measure PNG duplication
-inside legacy ZIPs, full-page renders and other large unique representations. For old ZIPs,
-keep the opaque object unless exact byte reconstruction has been proven. A new
-ZIP with equivalent extracted files is not the same historical ZIP.
+inside legacy ZIPs, full-page renders and other large unique representations.
+Use ZIP member inventories to prove evidence coverage before retiring the
+containers. Do not require recreation of historical compressed ZIP bytes or
+retain opaque ZIP copies after whole-migration acceptance. Preserve historical
+hashes as provenance records, not as a requirement to keep the container alive.
 
 Evaluate further reference page image sharing and lossless encodings separately
 from resolution changes. Hash preserved objects and use direct decoded-pixel checks
@@ -422,6 +444,12 @@ An optimized archive must pass all of these gates:
   generation, application backend or access to the local archive. OCR ZIPs are
   excluded from reader downloads/publication. The reader remains a sample
   consumer and is not required to preserve or restore the archive.
+- After the whole migration, no `raw-ocr.zip` files or opaque copies of their
+  payloads remain in the archive, reading-room builds or Cloudflare R2. Builds
+  do not generate them, deployments do not upload them, and the Worker needs no
+  filename-specific block. All unique OCR evidence remains accounted for in the
+  migrated records and reference page image/recipe model. This is a final
+  migration gate, not an immediate cleanup instruction.
 - Space reports distinguish logical size, physical allocation, unique content,
   duplicate representations and actual savings. No savings are double-counted.
 

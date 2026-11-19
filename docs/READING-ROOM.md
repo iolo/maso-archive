@@ -19,6 +19,13 @@ listings remain available. Archive packages and frozen reader snapshots remain
 unchanged. These source changes take effect on the hosted site after a new build
 and deployment; no deployment is implied by this policy update.
 
+The final archive-migration target is stronger: `raw-ocr.zip` will not exist in
+the archive, local reading-room builds or R2 at all. Migrate unique evidence out
+of the containers first, stop generating them, and remove the old local/remote
+copies at whole-migration cutover. Remove the transitional Worker filename block
+then; retain upload exclusions. This cleanup is deferred, not a request to delete
+current files or R2 objects now. See [the storage plan](../PLAN-ARCHIVE-STORAGE.md).
+
 ## November 1984 review preview through R52 — November 16, 2026
 
 The latest local preview is `dist/reading-room-scans-1984-11-r52/`:

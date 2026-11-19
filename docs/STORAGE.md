@@ -22,7 +22,12 @@ independently of those generated image views.
 The reading room is a basic sample usage of the archive, not part of the archive
 itself. Its deployment serves static files; the Cloudflare Worker is only an
 access/static-file bridge to R2, with no application backend or image generation.
-`raw-ocr.zip` is archive evidence and is not a reading-room download or upload.
+Raw OCR evidence remains archival, but its `raw-ocr.zip` container is transitional.
+After the whole migration it must exist nowhere in the archive, reader builds or
+Cloudflare R2. Preserve unique member evidence as migrated records/reference page
+images/recipes, stop generating ZIPs, and remove old containers at final cutover.
+This is not a deletion instruction for now. Remote object removal, rather than
+a Worker filename block, is the final storage policy.
 
 | Location | Contents | Retention |
 | --- | --- | --- |

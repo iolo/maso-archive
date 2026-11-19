@@ -23,6 +23,13 @@ querying R2. Previously uploaded OCR ZIP objects need not be deleted for this
 rule to take effect after Worker deployment. Local validation stages can retain
 the complete native package inventory; archival source packages are unchanged.
 
+The post-migration policy is physical removal: after all archive migrations,
+no `raw-ocr.zip` remains in the archive, reader builds or R2, and builds no longer
+produce it. A reviewed exact-key cleanup will remove the old R2 objects and
+verify absence; the transitional Worker filename block can then be removed.
+Keep the upload exclusion. This final cleanup is **not to run now**; unique OCR
+evidence must first be preserved in the migrated archive representation.
+
 The November 8, 2026 deployment contains all 21 completed PDF passes and all
 three CDs: 4,170 records (784 PDF and 3,386 CD). March and July 1995 are included.
 The existing share token is retained and remains outside Git. Deployment and
