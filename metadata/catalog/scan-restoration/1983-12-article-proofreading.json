@@ -60,6 +60,31 @@
       "text_blocks": 64,
       "figures": 5,
       "review": "Compared text across all three pages, including the two column joins on page 14 and the paragraph crossing onto page 15. Checked six comparison rows, all DB-25 assignments (9 and 10 share a row), four numbered diagrams and the opening photo. Page 15 visibly resumes mid-sentence. Its text gives 2.5 volts where Figure 2 labels the output threshold 2.4 V. The printed figure references on page 16 also differ from the caption numbering. The package preserves these discrepancies."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0003",
+      "title": "CRT 터미널 인터페이스 및 통신제어방식",
+      "native_manifest_sha256": "76309f1fcebf59eb1159f934dcd963494285084578d0a7b1d77e01037ff980e5",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-017.jpg",
+          "sha256": "c3ad7c4d2615782b78d1649bb18164f1c7accc0a874d69da8aca314fd28e1378",
+          "bytes": 6612379
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-018.jpg",
+          "sha256": "e7cd7a3f63f695bd27435ff59ceb55aef3982b292cc4b7fe62a6a0204f3aa573",
+          "bytes": 6484872
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-019.jpg",
+          "sha256": "63cfd7aceebd3033cabfc6452ae80b997dd12136627c35ae37cd5c715924ee89",
+          "bytes": 5962086
+        }
+      ],
+      "text_blocks": 42,
+      "figures": 6,
+      "review": "Compared the three-page body and pull quote, including the sentence continued from page 17 below the page 18 banner. The start/data/parity/stop-bit list crosses columns. All six bit rates (300 through 9600 bps), all four handshaking methods and all four waveform captions are present. Diagrams 3-1 and 3-2 respectively show the rejected and accepted two-stop-bit examples. Faint lettering in the illustration on page 18 remains image evidence."
     }
   ]
 }
