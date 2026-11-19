@@ -4,6 +4,11 @@ The deciding question is **whether losing a file would lose restoration work or
 our ability to explain and reproduce it**, even while an issue is unfinished.
 Completion does not make the supporting evidence disposable.
 
+The [archive storage optimization plan](../PLAN-ARCHIVE-STORAGE.md) addresses
+duplicate payloads, image evidence and repeated OCR ZIP packaging. It targets
+preservation with fewer physical copies. It is currently a plan and measured
+baseline; existing package contracts and frozen evidence remain unchanged.
+
 | Location | Contents | Retention |
 | --- | --- | --- |
 | `metadata/` | Stable IDs, catalog/provenance records, manual decisions, reference tables and storage map | Keep in Git |

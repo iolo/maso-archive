@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-11-19T00:14:01.881478+00:00",
+  "status": "planning-baseline-no-archive-migration",
+  "scope": "Permanent archive only. Donated originals on separate storage and all work/dist outputs are excluded from optimization scope.",
+  "archives": [
+    {
+      "path": "archive/scans/1984-11",
+      "logical_bytes": 58709246017,
+      "logical_GiB": 54.68,
+      "same_archive_duplicate_logical_bytes": 30347673986,
+      "same_archive_duplicate_logical_GiB": 28.26
+    },
+    {
+      "path": "archive/scans/1984-03",
+      "logical_bytes": 73446615351,
+      "logical_GiB": 68.4,
+      "same_archive_duplicate_logical_bytes": 36002386061,
+      "same_archive_duplicate_logical_GiB": 33.53
+    }
+  ],
+  "exact_duplicate_lower_bound": {
+    "minimum_file_bytes": 1048576,
+    "candidate_files": 12648,
+    "duplicate_groups": 2754,
+    "extra_allocated_bytes": 66325274624,
+    "extra_allocated_GiB": 61.77,
+    "excludes": "Files below1MiB and equivalent content inside different containers;not a measured completed-migration saving."
+  },
+  "duplicate_audit": {
+    "path": "archive/preservation/storage-optimization-2026-11-19/scan-duplicate-audit.json",
+    "sha256": "a09cf9ea0b1cd79685b1a17d91c799a8d9516bce31080ee8bc47a5804ae3ce2e",
+    "bytes": 1941913
+  },
+  "raw_ocr_inspection": {
+    "path": "archive/preservation/storage-optimization-2026-11-19/raw-ocr-inspection.json",
+    "sha256": "08bbb91f7fd8ee357abb23b19d9f5927ef095f24c312d274e2b2f95f4ea6ba9f",
+    "bytes": 2739
+  },
+  "implementation_pins": [
+    {
+      "path": "tools/pdf_restore/ocr.py",
+      "sha256": "d8117131bb1ccb2077c8a9ec022850358e478948c87dfa25027b3d93c525fd3e",
+      "bytes": 12775
+    },
+    {
+      "path": "tools/pdf_restore/build.py",
+      "sha256": "b563497190bb423c121ef4976857ab3cc3a5bc5d810a1c7b464709a79b8a15be",
+      "bytes": 25108
+    },
+    {
+      "path": "tools/pdf_restore/assemble.py",
+      "sha256": "acefa834d9ce4b6b967ab1d4ae4ac815eb6e26a46f378f734716aeb88db201e1",
+      "bytes": 28583
+    },
+    {
+      "path": "tools/pdf_restore/image_issue.py",
+      "sha256": "8ec7ba01b7c67376fdedf288c1bdf861311c9b666582a2af5665750a290aa4da",
+      "bytes": 22595
+    },
+    {
+      "path": "tools/pdf_restore/source_revision.py",
+      "sha256": "3f45cb8c75c8396402834a1375b94e4911b9cb628c4eee81446934b42b5c8000",
+      "bytes": 33251
+    }
+  ],
+  "quality_policy": {
+    "current_default_page_long_edge_px": 3000,
+    "default_changed": false,
+    "existing_evidence_unchanged": true
+  },
+  "migrated_files": 0,
+  "deleted_files": 0,
+  "new_ocr_calls": 0,
+  "source_images_modified": 0
+}
