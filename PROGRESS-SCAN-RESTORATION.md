@@ -6,7 +6,7 @@ Updated 2026-11-19. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 The archive holds one reference page set. Restoration reuses generated crops under `work/`. The issue ledger accounts for 236 scans, five directory headings, four covers and 24 other reviewed full-page images. The [issue inventory](metadata/catalog/scan-restoration/1983-12-progress.json) records package checksums and outstanding entries.
 
-**31 of 51 readable article packages recorded in Git.**
+**32 of 51 readable article packages recorded in Git.**
 
 | TOC | Article | Pages | Checkpoint |
 | --- | --- | --- | --- |
@@ -41,6 +41,7 @@ The archive holds one reference page set. Restoration reuses generated crops und
 | 0021 | 키보드 픽스 | 100–101 | 63 files matched in independent builds. |
 | 0027 | 마이크로 컴퓨터 시스템 입문 2 | 115–119 | 174 files matched in independent builds. |
 | 0029 | 컴퓨터는 하나의 도구가 아닌 자원 | 122–125 | 155 files matched in independent builds. |
+| 0030 | 연립 방정식 | 126–127 | 53 files matched in independent builds. |
 
 **M59 accepts the native ending on 224–227 of 도형정의표의 정복** in two matching
 **108-file exports**. All 33 crops, 22 recognition bindings, 7,119 native records
