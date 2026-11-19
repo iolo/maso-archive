@@ -6,7 +6,7 @@ Updated 2026-11-19. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 The archive holds one reference page set. Restoration reuses generated crops under `work/`. The issue ledger accounts for 236 scans, five directory headings, four covers and 24 other reviewed full-page images. The [issue inventory](metadata/catalog/scan-restoration/1983-12-progress.json) records package checksums and outstanding entries.
 
-**45 of 51 readable article packages recorded in Git.**
+**46 of 51 readable article packages recorded in Git.**
 
 | TOC | Article | Pages | Checkpoint |
 | --- | --- | --- | --- |
@@ -55,6 +55,7 @@ The archive holds one reference page set. Restoration reuses generated crops und
 | 0045 | 리얼 타임 클럭 인터페이스 | 208–209 | 47 files matched in independent builds. |
 | 0046 | 버스란 무엇인가? | 210–213 | 94 files matched in independent builds. |
 | 0044 | 마이크로 컴퓨터의 한글 구현방법 I | 204–206 | 67 files matched in independent builds. Checked all 448 cells of the two printed ㄱ grids. |
+| 0047 | 컴퓨터가 다이얼을 돌려주는 자동전화기 | 214–216 | 65 files matched in independent builds. Verified 87 BASIC lines and four directory entries against the sample sessions. |
 
 ### Earlier December checks
 
