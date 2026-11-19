@@ -1,0 +1,36 @@
+{
+  "volume": "1984-03",
+  "toc_entry_id": "maso-1984-03-toc-0008",
+  "title": "팽이 놀이",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-03/packages/issue-whole-r01/articles/maso-1984-03-toc-0008/manifest.json",
+    "sha256": "80e2d10d92e8c5f18e1a1ff23f01edc3a9eb137acd4358b84b295cae9d1d7ab3",
+    "bytes": 8200
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-03/packages/whole-issue/0008.json",
+    "sha256": "d2bf7ffd1a0c6a8afe867d0fa1d9e4a7f5e2858eec163d2a9181147398c9f30c",
+    "bytes": 6874
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "ee16cab6bd28b35cda0fb86aafe018161773240073672236940dd771380b9afc",
+    "bytes": 6086
+  },
+  "native_manifest_sha256": "1990f12ebaf8b29742bead8f65f4bc5c54eaa7cde74ad92ab6cac5b4ad67e66a",
+  "zip_receipt": {
+    "path": "archive/scans/1984-03/evidence/storage-migration/articles/0008/zip-members.json",
+    "sha256": "34b8103c802c82c1b1f5a91652f54708671c10360afd459d8967d6d795458e96",
+    "bytes": 7594
+  },
+  "counts": {
+    "pages": 3,
+    "regions": 11,
+    "source_crops": 11,
+    "raw_ocr_records": 10,
+    "historical_containers": 1,
+    "verified_zip_members": 42
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}

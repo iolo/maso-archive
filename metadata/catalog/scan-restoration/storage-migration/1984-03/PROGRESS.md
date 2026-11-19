@@ -10,3 +10,4 @@ Each entry records a checked article conversion and native rebuild.
 | 0005 | 기초 공작실 게임패들의 제작 | 29 | 93 | [Article receipt](0005.json) |
 | 0006 | 맛있는 사과가 들어 있어요 | 11 | 42 | [Article receipt](0006.json) |
 | 0007 | 올 인원 | 18 | 67 | [Article receipt](0007.json) |
+| 0008 | 팽이 놀이 | 11 | 42 | [Article receipt](0008.json) |
