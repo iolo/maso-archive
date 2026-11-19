@@ -1,0 +1,36 @@
+{
+  "volume": "1984-11",
+  "toc_entry_id": "maso-1984-11-toc-0008",
+  "title": "컨닝",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-11/packages/issue-r01/articles/maso-1984-11-toc-0008/manifest.json",
+    "sha256": "2ce8999c1d7951751d2d05f8b93fe94e7b42d52ac129e5b344a148c738f72d89",
+    "bytes": 12514
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-11/packages/whole-issue/0008.json",
+    "sha256": "2d91778f74bfd95ad6874f469a35bfc01144b259bbeaa5e957a8aa1481261f34",
+    "bytes": 10012
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "d255c19c6fe270892299f7b26080cae2287e53e81665feb6447214e5fb8799c3",
+    "bytes": 9031
+  },
+  "native_manifest_sha256": "1172114672a9854cd432c0f16dee21d5312c9dc3d00e5bfd3b1c3cf7e07d5703",
+  "zip_receipt": {
+    "path": "archive/scans/1984-11/evidence/storage-migration/articles/0008/zip-members.json",
+    "sha256": "3dbfcef1961b37e39c3b2303d659f69a078c8e696c0fb4dc986e1dcd4e801207",
+    "bytes": 12157
+  },
+  "counts": {
+    "pages": 4,
+    "regions": 18,
+    "source_crops": 18,
+    "raw_ocr_records": 16,
+    "historical_containers": 1,
+    "verified_zip_members": 67
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}

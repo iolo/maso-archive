@@ -12,3 +12,4 @@ Each entry records a checked article conversion and native rebuild.
 | 0005 | 3차원 우주전쟁 | 16 | 62 | [Article receipt](0005.json) |
 | 0006 | 미로II | 16 | 62 | [Article receipt](0006.json) |
 | 0007 | 아기펭귄 | 38 | 290 | [Article receipt](0007.json) |
+| 0008 | 컨닝 | 18 | 67 | [Article receipt](0008.json) |
