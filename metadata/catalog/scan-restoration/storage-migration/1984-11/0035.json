@@ -1,0 +1,36 @@
+{
+  "volume": "1984-11",
+  "toc_entry_id": "maso-1984-11-toc-0035",
+  "title": "정보 레이다",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-11/packages/issue-r01/articles/maso-1984-11-toc-0035/manifest.json",
+    "sha256": "20dea28639dbe848b96c08ef991e3f79b19a8278e100d9d511c3dabc1110ebf3",
+    "bytes": 111366
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-11/packages/whole-issue/0035.json",
+    "sha256": "7f9038b87e16abcc47f7bb4aacf37d3e6551433e4aa910292ab1aa2dc247d9cf",
+    "bytes": 84278
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "06a64e3b1f02af1aac0c6629dffb9299b84c2c0e8c3a9502df542d6da7b75056",
+    "bytes": 57140
+  },
+  "native_manifest_sha256": "8fe3f16a7819aa0f9d9ac617043882af14b0740ab3493f266ed473788c454121",
+  "zip_receipt": {
+    "path": "archive/scans/1984-11/evidence/storage-migration/articles/0035/zip-members.json",
+    "sha256": "e3dcd278005d924d5fc2d91864b5eb92a1274253df09032a01b656baad417293",
+    "bytes": 221413
+  },
+  "counts": {
+    "pages": 11,
+    "regions": 151,
+    "source_crops": 152,
+    "raw_ocr_records": 143,
+    "historical_containers": 3,
+    "verified_zip_members": 1176
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}
