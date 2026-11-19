@@ -1,0 +1,45 @@
+{
+  "volume": "1984-03",
+  "step": "shared-page-native-volume-build",
+  "recipe": {
+    "path": "archive/scans/1984-03/packages/shared-page-volume/recipe.json",
+    "bytes": 1112,
+    "sha256": "fecf145f2002d794f0b2f50dff98eb6ea7de8593ef2cfcf19f23a2d665e4c322"
+  },
+  "selection": {
+    "path": "archive/scans/1984-03/packages/shared-page-volume/selection.json",
+    "bytes": 7595,
+    "sha256": "33e8a905c6f3cbeb05f588da7b7e26daf10b59adb1c07d275d025e80a3cdd086"
+  },
+  "native_manifest": {
+    "path": "work/scan-restoration/1984-03-migration/volume-r01/manifest.json",
+    "bytes": 1644605,
+    "sha256": "1bb1e68b86b93bcc39283abfd769ec2718534e0962a15e85d5bfa13caf692188"
+  },
+  "legacy_inventory": {
+    "path": "archive/scans/1984-03/evidence/storage-migration/legacy-inventory/manifest.json",
+    "bytes": 255,
+    "sha256": "c5a79817a17f11c5850f4f237310967b322bd8d7932cd79b1a790638e458ed04"
+  },
+  "counts": {
+    "canonical_identities": 44,
+    "article_packages": 38,
+    "group_headings": 6,
+    "source_images": 273,
+    "selected_article_source_images": 239,
+    "cover_faces": 4,
+    "other_source_images": 30,
+    "source_classifications": {
+      "cover": 4,
+      "advertisement": 18,
+      "table-of-contents": 1,
+      "selected-article-source": 239,
+      "section-divider": 4,
+      "unlisted-notice": 2,
+      "unlisted-form": 4,
+      "retained-alternative": 1
+    }
+  },
+  "availability": "complete",
+  "verification": "sample-reviewed"
+}
