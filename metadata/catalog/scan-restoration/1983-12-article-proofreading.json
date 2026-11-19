@@ -1375,6 +1375,31 @@
       "text_blocks": 58,
       "figures": 6,
       "review": "Compared the four printed pages with the reading text and bus tables. Checked the four modules (1, 2, 3, n), the M/S/B classes, four limitations, and five general and three handshake controls. The printed EOI expansion reads “end of identity”. The prose refers to Table 2, which does not appear on these pages."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0047",
+      "title": "컴퓨터가 다이얼을 돌려주는 자동전화기",
+      "native_manifest_sha256": "e682ec7c2ce083c95803ec5bad42383f8c0bde51f976028afaeb0756e956e7ab",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-214.jpg",
+          "sha256": "6abe153efd26ccb27ec14f07bf3b2d2f6c9bea73cbe4406215c328dd99fe6fed",
+          "bytes": 7319439
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-215.jpg",
+          "sha256": "d8a2dd61c705057e71da0ad1e1fa3a2f0466c4d63d4013538d636d80f6f1c28d",
+          "bytes": 6521843
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-216.jpg",
+          "sha256": "e8dcb4b9479a72c8009fe0ec6de4bfd5f9e1f5b4eef062e6ce8e20f754f0d714",
+          "bytes": 5763317
+        }
+      ],
+      "text_blocks": 66,
+      "figures": 4,
+      "review": "Compared the photograph, parts table, circuit, two listing columns and sample session with pp. 214–216. The p. 215 prose gives line 170 for the L command while the listing sends L to 540 and R to 170. The L/D/R example and its repeated 112 agree with the printout. The two faint readings remain marked."
     }
   ]
 }
