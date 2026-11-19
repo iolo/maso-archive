@@ -73,8 +73,11 @@ The [article 0048 rebuild](archive/scans/1983-12/evidence/whole-issue/replay-004
 Revision 2 of article 0028 adds the six lines at the foot of page 120 explaining
 why a colon between BASIC statements saves four bytes. Both builds preserved all
 15 earlier reading blocks. The revised issue export reproduced the other 50 article
-manifests and the four-face cover manifest byte for byte. The remaining gap on pages 120–121 covers the monitor
-procedures. See the [article revision check](archive/scans/1983-12/evidence/whole-issue/replay-0028-r02.json).
+manifests and the four-face cover manifest byte for byte. The only blocker to a
+fully transcribed issue is the source-only passage on pages 120–121 that gives
+monitor procedures for bypassing the BASIC line editor and concealing executable
+lines. Both original pages remain in the issue’s reference set. See the
+[article revision check](archive/scans/1983-12/evidence/whole-issue/replay-0028-r02.json).
 
 The issue rebuild command materialized 49 article packages from compact manifests,
 the two original pilot articles from their checkpoint, and all four covers. Every
