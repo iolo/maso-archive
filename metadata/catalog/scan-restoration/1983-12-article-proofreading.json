@@ -700,6 +700,41 @@
       "text_blocks": 4,
       "figures": 1,
       "review": "Compared the message, listing and sample art on page 108. Line 40 has a colon after the string ending in 60. Decoded all 252 run lengths and compared ink occupancy with the original color printout in all 36 × 60 cells: 1,316 printed and 844 blank, with zero discrepancies. The check compares occupied positions, not individual letter shapes."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0027",
+      "title": "마이크로 컴퓨터 시스템 입문 2",
+      "native_manifest_sha256": "f84a8ca9e0df7441672b8540920b2ea96e74f408d8d6434130aa43355be8927d",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-115.jpg",
+          "sha256": "35ae3b11304dca0eddb386f59a5b625c8df1439c70b0155014774fe1fe222e60",
+          "bytes": 9119784
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-116.jpg",
+          "sha256": "f8b73fd51c8ca934ea4b1da9e60e62ad90f7aaf566e922d598a1e8128483d51d",
+          "bytes": 8217024
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-117.jpg",
+          "sha256": "f1ab852cbed89a47a849fd22398e51cef0cd938c599417413bda38278949cb1e",
+          "bytes": 7121909
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-118.jpg",
+          "sha256": "038b7daf1da3c81579ccfea18a3b6580fc047e58288396010a36df46e49f6f89",
+          "bytes": 7569418
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-119.jpg",
+          "sha256": "434efe1f2ab2006cf0fa2b4bdc7d2f43bc5d7555741476d5dc4550a85a655028",
+          "bytes": 9934738
+        }
+      ],
+      "text_blocks": 59,
+      "figures": 10,
+      "review": "Checked the six-chapter outline and sections 4–6 on pages 115–119. Compared all seven figure captions and the bus, memory and flip-flop diagrams, including eight bit planes numbered 7 through 0. Page 118 prints two plain Qs in the sentence about recording data although the preceding sentences distinguish Q and its complement. The four bibliographic entries on page 119 end above a separate advertisement."
     }
   ]
 }
