@@ -6,7 +6,7 @@ Updated 2026-11-19. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 The archive holds one reference page set. Restoration reuses generated crops under `work/`. The issue ledger accounts for 236 scans, five directory headings, four covers and 24 other reviewed full-page images. The [issue inventory](metadata/catalog/scan-restoration/1983-12-progress.json) records package checksums and outstanding entries.
 
-**36 of 51 readable article packages recorded in Git.**
+**37 of 51 readable article packages recorded in Git.**
 
 | TOC | Article | Pages | Checkpoint |
 | --- | --- | --- | --- |
@@ -46,6 +46,7 @@ The archive holds one reference page set. Restoration reuses generated crops und
 | 0052 | 정보레이다 | 86–89 | 143 files matched in independent builds. |
 | 0033 | 별자리 공부 | 135–139 | 81 files matched in independent builds. |
 | 0053 | Q&A | 181–183 | 144 files matched in independent builds. |
+| 0034 | 파스칼 프로그래밍 2 | 140–144 | 248 files matched in independent builds. |
 
 **M59 accepts the native ending on 224–227 of 도형정의표의 정복** in two matching
 **108-file exports**. All 33 crops, 22 recognition bindings, 7,119 native records
