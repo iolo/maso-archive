@@ -1,0 +1,36 @@
+{
+  "volume": "1984-11",
+  "toc_entry_id": "maso-1984-11-toc-0020",
+  "title": "의료보험 수가계산",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-11/packages/issue-r01/articles/maso-1984-11-toc-0020/manifest.json",
+    "sha256": "7fa6ec8edd918cb06bd8cc1eb94cc5f97312b63a110c2ca9137ec5ff256113fe",
+    "bytes": 21213
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-11/packages/whole-issue/0020.json",
+    "sha256": "dfbb209eec72b55fb4b4aaa6a59c8c2acc60c2237570a8bdecc610868878cd92",
+    "bytes": 16854
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "b2455ebdbef7d932c340478df40067ef7854c7a6f0575e249083be9c17cc7663",
+    "bytes": 15976
+  },
+  "native_manifest_sha256": "f221053c06d47d03794cdb98f6db8ec399f59075efc14be2ab94cf67c9c2c56a",
+  "zip_receipt": {
+    "path": "archive/scans/1984-11/evidence/storage-migration/articles/0020/zip-members.json",
+    "sha256": "4d6b7a7acb9148e8528336c7b71a3de50d194bffcd6ab6d27eee416546251ab3",
+    "bytes": 37173
+  },
+  "counts": {
+    "pages": 9,
+    "regions": 26,
+    "source_crops": 26,
+    "raw_ocr_records": 23,
+    "historical_containers": 3,
+    "verified_zip_members": 200
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}

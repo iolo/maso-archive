@@ -22,3 +22,4 @@ Each entry records a checked article conversion and native rebuild.
 | 0016 | 기초 테크닉 코너 | 28 | 110 | [Article receipt](0016.json) |
 | 0018 | 리스즈트 | 101 | 793 | [Article receipt](0018.json) |
 | 0019 | 전산개발 시스템 연구 | 60 | 199 | [Article receipt](0019.json) |
+| 0020 | 의료보험 수가계산 | 26 | 200 | [Article receipt](0020.json) |
