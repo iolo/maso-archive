@@ -60,7 +60,7 @@ def painted(recipe, inputs):
             elif kind == 'line':
                 draw.line([tuple(point) for point in op['points']], fill=op['color'], width=op['width'])
             elif kind == 'ellipse':
-                draw.ellipse(op['box'], fill=op['color'])
+                draw.ellipse(op['box'], fill=op.get('color'), outline=op.get('outline'), width=op.get('width', 1))
             elif kind == 'text':
                 font = None
                 if 'font' in op:

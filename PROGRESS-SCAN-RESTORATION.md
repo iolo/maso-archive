@@ -10,7 +10,7 @@ selected article, heading, cover and source disposition.
 
 | Volume | Articles independently rebuilt | Original scans verified | Historical image and ZIP paths retired | Historical image paths still awaiting conversion |
 | --- | ---: | ---: | ---: | ---: |
-| March 1984 | 38 | 273 | 24,468 | 395 |
+| March 1984 | 38 | 273 | 24,620 | 243 |
 | November 1984 | 34 | 246 | 13,101 | 0 |
 
 November’s final 21 review views reproduced byte for byte from the archived scans
@@ -25,6 +25,7 @@ boards, indexed field overlays and successive regression-article geometry review
 Two more March passes retired 391 paths. Five additional views rebuilt in isolation,
 including an OCR comparison using its original caption font and a multi-stage listing
 review. See the [March replay receipt](metadata/catalog/scan-restoration/storage-migration/1984-03/annotated-sample-replay.json).
+The next 152 March paths included comparison boards, section headings, diagram arrows and narrative joins. A retired assembler diagram replayed with its annotated arrowheads.
 A retry test recovered a half-finished move without accepting an incorrect
 source file. A later retirement succeeded with the previously audited rollback
 directory absent.
