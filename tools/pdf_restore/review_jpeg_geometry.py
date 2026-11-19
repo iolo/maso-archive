@@ -21,7 +21,10 @@ def jpeg_bytes(image, recipe):
             rotation = recipe['rotation']
             view = stack.enter_context(view.rotate(rotation['degrees'], resample=Image.Resampling[rotation['filter']],
                                                    expand=True, fillcolor=rotation['background']))
-        view.thumbnail(recipe['bounds'], Image.Resampling[recipe['filter']])
+        if 'output_pixels' in recipe:
+            view = stack.enter_context(view.resize(recipe['output_pixels'], Image.Resampling[recipe['filter']]))
+        else:
+            view.thumbnail(recipe['bounds'], Image.Resampling[recipe['filter']])
         out = BytesIO()
         if recipe.get('format') == 'PNG':
             view.save(out, format='PNG')

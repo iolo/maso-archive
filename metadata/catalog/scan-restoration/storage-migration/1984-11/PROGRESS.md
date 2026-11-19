@@ -43,6 +43,8 @@ The assembled 1984-11 native volume passed the standalone checker with all 34 mi
 
 A second rebuild of all 34 articles reproduced the native manifests in a fresh directory with access to the historical packages and caches blocked. See the [independent rebuild receipt](independent.json).
 
-The [package cutover](package-cutover.json) moved 5,213 image and ZIP paths to a recoverable rollback under work. Superseded package metadata is archived under `evidence/storage-migration/historical/`. The active packages and volume reference contain zero rasters or ZIPs. Historical review artifacts under restoration are still being converted.
+The [package cutover](package-cutover.json) moved 5,213 image and ZIP paths to a recoverable rollback under work. Superseded package metadata is archived under `evidence/storage-migration/historical/`. The active packages and volume reference contain zero rasters or ZIPs. Later passes converted the historical review images under restoration.
 
-The [archive-wide audit](media-cutover.json) verified all 246 original scans. It records 13,080 retired historical paths and 21 historical image paths awaiting conversion. The archive also retains 19 original volunteer-review browser captures. The [OCR continuity receipt](ocr-continuity.json) identifies an archived source for every distinct member of the retired OCR ZIPs.
+The [archive-wide audit](media-cutover.json) verified all 246 original scans. It records 13,101 retired historical paths and zero historical image or ZIP paths awaiting conversion. The archive also retains 19 original volunteer-review browser captures. The [OCR continuity receipt](ocr-continuity.json) identifies an archived source for every distinct member of the retired OCR ZIPs.
+
+The **November 1984 volume storage migration is complete**. The [last 21 review images](final-review-replay.json) reproduced their historical checksums in isolation using the archived scans. These include original and corrected boundary guides and composite comparison sheets. The 34 restored article packages retain their recorded readings and review outcomes.

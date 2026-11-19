@@ -4,14 +4,19 @@ Updated 2026-11-20. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 ## March and November 1984 shared-page migration
 
-**The article-package migrations are complete for all 72 articles. The archive-wide
-image migrations remain open for both volumes.** The native exports include every
+**November’s volume storage migration is complete. March’s 38 article packages
+rebuild from shared scans, and its historical image conversion is still in progress.** The native exports include every
 selected article, heading, cover and source disposition.
 
 | Volume | Articles independently rebuilt | Original scans verified | Historical image and ZIP paths retired | Historical image paths still awaiting conversion |
 | --- | ---: | ---: | ---: | ---: |
 | March 1984 | 38 | 273 | 23,812 | 1,051 |
-| November 1984 | 34 | 246 | 13,080 | 21 |
+| November 1984 | 34 | 246 | 13,101 | 0 |
+
+November’s final 21 review views reproduced byte for byte from the archived scans
+with donor files, legacy rasters and the work cache inaccessible. This included
+the red crop-boundary guides, caption comparisons and listing-edge sheets.
+See the [final November replay](metadata/catalog/scan-restoration/storage-migration/1984-11/final-review-replay.json).
 
 One cutover retired another 653 March and 40 November historical paths.
 The following cutover retired 209 March and 15 November paths.

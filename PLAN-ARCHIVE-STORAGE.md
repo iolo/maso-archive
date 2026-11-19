@@ -85,7 +85,10 @@ packages, donor storage and previously generated components blocked. The native
 volume builds also succeeded after the old package trees were removed. This
 establishes feasibility for rebuilding these two restorations.
 
-Older visual review records account for the remaining migration work. A crop
+November’s archive-wide migration is complete. Its 246 source scans form the
+reference set, and its 19 volunteer-review screenshots preserve the original
+review session. All 13,101 historical image and ZIP paths have been retired.
+March’s older visual review records account for its remaining migration work. A crop
 can reference a single page and rectangle. A comparison board can combine
 several crops, captions and an earlier reviewer's annotations. The migration
 preserves the recorded observations and checks the reconstructed view before

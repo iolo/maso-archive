@@ -1,0 +1,90 @@
+{
+  "volume": "1984-11",
+  "verified_from": "canonical archived scans with legacy images, donor files and work cache inaccessible",
+  "files": [
+    {
+      "path": "restoration/batch-01/review/actual-crops.jpg",
+      "sha256": "4ed20254d68ce14bfd2ab95092d23eaa899652d86e5a919b49a4efc093dce596"
+    },
+    {
+      "path": "restoration/batch-01/review/map-preview.jpg",
+      "sha256": "2a84384ea4b1d1f73f76dc0b5b8eb2879aa72919fc082c177b58cd76ebcb6d14"
+    },
+    {
+      "path": "restoration/batch-04/review/closing-preflight.png",
+      "sha256": "926484e53e399776efa97845cce5006713a532bd9a70bcca95e0a221551fc5c4"
+    },
+    {
+      "path": "restoration/batch-06/review/classification-contexts.jpg",
+      "sha256": "63920767d0020c1c90cde7c6eaf44b7ea2e6ab8cead7c3ce400ab71d632e23d6"
+    },
+    {
+      "path": "restoration/batch-06/review/contents-entries-015.png",
+      "sha256": "8d65000ad777c901a0fd70fbc3025eeb75860be8fa557f8efea98f1d36c5b7c2"
+    },
+    {
+      "path": "restoration/batch-07/review/listing2-pointer-context.png",
+      "sha256": "239dd87d4800eadc2195a98abd8cc6a2fbceb1e8b78c10414ace7bf00b487acc"
+    },
+    {
+      "path": "restoration/batch-08/review/p024-spelling-detail.png",
+      "sha256": "06c6e637dfe958a7dd0cff9f522c2a618f7ed73b16abd8d27ea195d6517e6504"
+    },
+    {
+      "path": "restoration/batch-10/review/last-byte-wide-context.png",
+      "sha256": "8077cab528cf0480266216c5c5512fc18782892ae4f6da6c47e9c22789c8e248"
+    },
+    {
+      "path": "restoration/batch-34/review/caption-edge-check.jpg",
+      "sha256": "429fbd6cc38cda3d016842158f6aed9e8b38e45e22b04dbb27a17899866d0509"
+    },
+    {
+      "path": "restoration/batch-34/review/intro-edge-check.jpg",
+      "sha256": "b61fb65693bb59df1d53e653e056f350b10e1d75dd47675a92e3b1aa8ef9ee6c"
+    },
+    {
+      "path": "restoration/batch-35/review/edges-160.jpg",
+      "sha256": "72416e5b52ed0454c601fdd618923e70919cf92356ceb503c8fd9064472d6e26"
+    },
+    {
+      "path": "restoration/batch-35/review/edges-161.jpg",
+      "sha256": "1942d3e5720156092fe24040574e2768456c8fb3a44c860a24c04445ddab1493"
+    },
+    {
+      "path": "restoration/batch-35/review/edges-162.jpg",
+      "sha256": "54cb28dbfdf699fd046f9191a5633fdad362faff7c6b7d311e9ccf3753ebfeff"
+    },
+    {
+      "path": "restoration/batch-35/review/edges-163.jpg",
+      "sha256": "cef15fa8f8bec6768bf10bb4d081c1f7091f1d04a5af5b5fed65d2d3fd474bdc"
+    },
+    {
+      "path": "restoration/batch-35/review/edges-164.jpg",
+      "sha256": "0921f42132687b869d7947fead48b0fba6531081ffe559fe4fc4e637a46052d4"
+    },
+    {
+      "path": "restoration/batch-35/review/edges-165.jpg",
+      "sha256": "5a039b37afd68ecf5e1c8cf14cf44b57964e45fd73464453b78606e27f71c668"
+    },
+    {
+      "path": "restoration/batch-36/review/edges-166.jpg",
+      "sha256": "633367c9f033d9e1b0a1a7936255b97259dc30aa90176e554c95c7d8f35ef7ff"
+    },
+    {
+      "path": "restoration/batch-36/review/edges-167.jpg",
+      "sha256": "ab563d3df0959dff3084bf2828b0c1e442ca703475f30844f9ba2133873f4202"
+    },
+    {
+      "path": "restoration/batch-36/review/edges-168.jpg",
+      "sha256": "4bfe847070cb1a40f803a516ee4b478257e0a6bb050a090c0b9ffdac790855b1"
+    },
+    {
+      "path": "restoration/batch-44/review/table3-bottom-review.jpg",
+      "sha256": "3215dfb084a2c824fa008891df1d24d6984e03dc177d646f50eb6f3742cae168"
+    },
+    {
+      "path": "restoration/batch-44/review/table3-bound-review.jpg",
+      "sha256": "ad093fa742de92f5bd2cec77d5043a2133d50d3b5f949bd1c5772249b54a88f8"
+    }
+  ]
+}

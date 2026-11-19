@@ -28,10 +28,21 @@ def render(recipe, inputs):
                         view = crop_sources[key].crop(op['crop'])
                 else:
                     view = Image.open(inputs[op['input']])
+                if 'bands' in op:
+                    panel = Image.new('RGB', op['panel_size'], op['panel_background'])
+                    with view:
+                        for band in op['bands']:
+                            with view.crop(band['crop']) as portion:
+                                panel.paste(portion, tuple(band['at']))
+                    view = panel
                 if 'quarter_turn' in op:
                     with view:
                         view = view.transpose(Image.Transpose[op['quarter_turn']])
                 with view:
+                    if 'pixels' in op:
+                        with view.resize(op['pixels'], Image.Resampling[op['filter']]) as resized:
+                            canvas.paste(resized, tuple(op['at']))
+                        continue
                     if 'bounds' in op:
                         view.thumbnail(op['bounds'], Image.Resampling[op.get('filter','BICUBIC')])
                     canvas.paste(view, tuple(op['at']))
@@ -47,6 +58,8 @@ def render(recipe, inputs):
                 raise ValueError(f'Unknown review canvas operation: {kind}')
         if 'output_crop' in recipe:
             canvas = opened.enter_context(canvas.crop(recipe['output_crop']))
+        if 'output_pixels' in recipe:
+            canvas = opened.enter_context(canvas.resize(recipe['output_pixels'], Image.Resampling[recipe['output_filter']]))
         if 'output_bounds' in recipe:
             canvas.thumbnail(recipe['output_bounds'], Image.Resampling[recipe['output_filter']])
         return encode(canvas,recipe)
