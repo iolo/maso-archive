@@ -815,6 +815,21 @@
       "text_blocks": 16,
       "figures": 4,
       "review": "Compared the three equation displays and the flowchart on page 126 with the listing on page 127. The first equation ends in unsubscripted d, and the return path on the flowchart reads END. Line 290 visibly stops at ;TAB(0. Line 410 ends in NEXT A: and the terminal colon has been restored. The prose asks for all coefficients first, while lines 160–210 read a constant after each row."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0032",
+      "title": "올림차순 배열",
+      "native_manifest_sha256": "671b044c33170566ae0b5002809d9c3a458f217c05992ab5c54b564c2c50cff5",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-134.jpg",
+          "sha256": "f0da7013b37f091c7d265c9d7e1c9a0f9b975ba70f70e90f8817465a512b6c13",
+          "bytes": 7244577
+        }
+      ],
+      "text_blocks": 14,
+      "figures": 1,
+      "review": "Compared the HYCOM-800 explanation, listing and example run on page 134. The nine two-digit inputs appear in the correct printed order after sorting, from 18 to 97. The program reads strings, uses 00 as a terminator and prints 260 again between 270 and 290. The restoration preserves both occurrences."
     }
   ]
 }
