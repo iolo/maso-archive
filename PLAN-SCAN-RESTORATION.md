@@ -30,11 +30,24 @@ two independent whole-issue builds reproduce **7,940 files** exactly. The comple
 audit, standalone check, 32 damaged actual accounting cases and **318 fresh tests**
 pass. Preserve all 318 original article gap/limitation notes and source-local
 qualifications. See the [whole-issue handoff](docs/SCAN-RESTORATION-1984-03-WHOLE.md).
-December 1983 whole-issue restoration is active. The
-[December progress record](metadata/catalog/scan-restoration/1983-12-progress.json)
-lists checked articles, pending canonical entries, the five directory headings
-and the four-face cover recipe. Its source ledger locates all 236 supplied
-scans, including shared page 232 and the separately supplied payment slips.
+The December 1983 issue export includes 50 readable articles, one partial article,
+five directory headings and four covers. The partial reading is article 0028 on
+pages 120–121. The source ledger accounts for all 236 scans, including shared
+page 232 and the separately supplied payment slips. Two builds reproduced all
+5,616 files. The [December issue record](metadata/catalog/scan-restoration/1983-12-whole-issue.json)
+pins the selection, recipe and verification receipt.
+
+To reproduce the issue, materialize its components under `work/`, build into a
+fresh output directory, then verify that directory independently.
+
+```sh
+export PYTHONPATH=.:src
+python3 -m tools.pdf_restore.page_issue archive/scans/1983-12/packages/issue/selection.json
+python3 -m tools.pdf_restore.image_issue --recipe archive/scans/1983-12/packages/issue/recipe.json \
+  --output work/scan-restoration/1983-12-whole/fresh-issue
+python3 -m tools.pdf_restore.image_issue --check --output work/scan-restoration/1983-12-whole/fresh-issue
+```
+
 Use the cleaned issue JPEGs as the single reference set. Preserve new maps,
 readings, observations and crop recipes in `archive/scans/1983-12/restoration/whole-issue/`.
 The compact article manifests are in `archive/scans/1983-12/packages/whole-issue/`.
@@ -60,8 +73,8 @@ env PYTHONPATH=.:src python3 -m tools.pdf_restore.page_store rebuild \
 A separate
 [storage pilot](PLAN-ARCHIVE-STORAGE.md#second-trial-results) reproduced native
 packages for 편집자 노트 and 광고 색인. Both passed the production checker from a
-separate local copy of the compact store. Reuse their existing maps, OCR and
-source-compared readings when continuing the issue.
+separate local copy of the compact store. The issue selection reuses their maps,
+OCR and source-compared readings.
 
 The owner clarified that
 the requested scope is the whole March issue, not the M01–M04 supplement-only

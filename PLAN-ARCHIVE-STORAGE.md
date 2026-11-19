@@ -2,9 +2,11 @@
 
 Created 2026-11-19. The December 1983 restoration has moved beyond the
 two-article pilot. The whole issue uses one archived reference page set and
-reuses generated crops under `work/`. The
-[December progress record](metadata/catalog/scan-restoration/1983-12-progress.json)
-tracks article verification. Migration of older issues is a separate task.
+reuses generated crops under `work/`. Two builds reproduced all 5,616 files
+in the issue export from the same verified components. The export accounts for
+every supplied scan and preserves the partial reading in article 0028.
+Migration of older issues is a separate task. See the
+[December verification record](metadata/catalog/scan-restoration/1983-12-whole-issue.json).
 
 ## Purpose and scope
 

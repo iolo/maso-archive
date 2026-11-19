@@ -6,7 +6,7 @@ Updated 2026-11-19. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 The archive holds one reference page set. Restoration reuses generated crops under `work/`. The issue ledger accounts for 236 scans, five directory headings, four covers and 24 other reviewed full-page images. The [issue inventory](metadata/catalog/scan-restoration/1983-12-progress.json) records package checksums and outstanding entries.
 
-**50 of 51 readable article packages recorded in Git.** Article 0028 has a verified partial package. All 51 articles now have native packages. The whole-issue export is pending.
+**50 readable articles and one partial article.** Article 0028 retains an explicit gap on pages 120–121. Two issue builds reproduced all 5,616 files byte for byte. The standalone checker verified one export with access to the archive, crop cache and other builds blocked. It used the two article schemas installed with the checker. The [issue verification record](metadata/catalog/scan-restoration/1983-12-whole-issue.json) identifies the exact manifests and rebuild inputs.
 
 | TOC | Article | Pages | Checkpoint |
 | --- | --- | --- | --- |
