@@ -1,0 +1,74 @@
+{
+  "profile": "december-1983-shared-jpeg-v2",
+  "manifest_sha256": "1c79f612efa275bed86a65eaf9b98b55abbfb9f0beb9d4daadafaccfc8bcba19",
+  "canonical_jpegs": [
+    "archive/scans/1983-12/pages/page-011.jpg",
+    "archive/scans/1983-12/pages/page-232.jpg"
+  ],
+  "articles": {
+    "editor-note": {
+      "toc_entry_id": "maso-1983-12-toc-0051",
+      "region_pixel_matches": 4,
+      "native_manifest_sha256": "f922bd83f03776d65eac398d9387c9c75a7f92f04132717ad58754e65c5ee1de"
+    },
+    "ad-index": {
+      "toc_entry_id": "maso-1983-12-toc-0056",
+      "region_pixel_matches": 3,
+      "native_manifest_sha256": "7c213003ad9bc4b21e9f11b89c9a92cc6cb12c6f6186362a0b40903d8d8035de"
+    }
+  },
+  "absent_page_rejections": 2,
+  "fresh_ocr_calls": 0,
+  "legacy_native_manifests_reproduced": 2,
+  "checkpoint": "archive/scans/1983-12/restoration/storage-pilot-01",
+  "single_reference_set": "archive/scans/1983-12/pages",
+  "archived_page_pins": [
+    {
+      "path": "archive/scans/1983-12/pages/page-011.jpg",
+      "sha256": "6327e7b728d3f81cedb58be8a9f01b085f46654c4295b5697b363ccf1e3dfb74",
+      "bytes": 6624037
+    },
+    {
+      "path": "archive/scans/1983-12/pages/page-232.jpg",
+      "sha256": "2ccbe5d63a37100874ac75a6102d73d5949df6d23033fc7dd140e1038349dde4",
+      "bytes": 8808475
+    }
+  ],
+  "active_recipe_pins": [
+    {
+      "path": "archive/scans/1983-12/restoration/storage-pilot-01/editor-note/recipes.json",
+      "sha256": "026b5c7a6d5db6af3c16789555799766a0b8806ccf3396c598e7dc048ec95d05",
+      "bytes": 990
+    },
+    {
+      "path": "archive/scans/1983-12/restoration/storage-pilot-01/ad-index/recipes.json",
+      "sha256": "edbbc3450fe6fc5dd7d91749cf3711c7a1e99b422072bfe442d17ccf097161c8",
+      "bytes": 995
+    }
+  ],
+  "retired_full_page_pngs": [
+    {
+      "bytes": 7603042,
+      "sha256": "f77e09defd5f490858a927b64a80e3a01b70389507bb07e66a3b229512d39225",
+      "former_path": "archive/scans/1983-12/restoration/storage-pilot-01/editor-note/reference.png",
+      "byte_exact_regeneration_verified": true
+    },
+    {
+      "bytes": 9610282,
+      "sha256": "da9f3233d6fc3720ec4f81f9ec141e5b0b774a5598d2f46b733e286a79fda677",
+      "former_path": "archive/scans/1983-12/restoration/storage-pilot-01/ad-index/reference.png",
+      "byte_exact_regeneration_verified": true
+    }
+  ],
+  "image_files_in_article_checkpoints": 0,
+  "materializer": {
+    "path": "tools/archive_storage_pilot.py",
+    "sha256": "3f2480680f61001e22ebb0e79f66bede84d466c852fcfe00cf4e7865bc7b049f",
+    "bytes": 10014
+  },
+  "historical_materializer": {
+    "path": "archive/scans/1983-12/evidence/storage-pilot-r03/archive_storage_pilot_r01.py",
+    "sha256": "6bea41003c024c8a8f0f9718c04942db06b668072fb7875535e8cc04a08646b5",
+    "bytes": 7848
+  }
+}

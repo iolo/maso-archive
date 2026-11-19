@@ -1,0 +1,206 @@
+{
+  "profile": "december-1983-storage-pilot-v1",
+  "status": "first-two-article-storage-trial-checked-owner-decision-pending",
+  "checkpoint": "archive/scans/1983-12/restoration/storage-pilot-01",
+  "candidate": "work/scan-restoration/1983-12-storage-pilot/candidate",
+  "manifest_sha256": "d708a0ba8f4c2d8481975761b0ab47febd33a5bdc09c88a6a71378a4a8dcbd48",
+  "tool": {
+    "path": "tools/archive_storage_pilot.py",
+    "sha256": "6bea41003c024c8a8f0f9718c04942db06b668072fb7875535e8cc04a08646b5",
+    "bytes": 7848
+  },
+  "articles": [
+    {
+      "id": "maso-1983-12-toc-0051",
+      "folio": 11,
+      "paragraphs": 8
+    },
+    {
+      "id": "maso-1983-12-toc-0056",
+      "folio": 232,
+      "column_rows": [
+        10,
+        9
+      ]
+    }
+  ],
+  "source_checked_reference_pages": 2,
+  "fresh_recognitions": 6,
+  "recognition_retries": 0,
+  "durable_logical_paths": 40,
+  "unique_durable_objects": 35,
+  "restored_region_images_pixel_exact": 7,
+  "retained_region_image_payloads": 0,
+  "ocr_zip_payloads": 0,
+  "damaged_candidates_rejected": [
+    "missing-object",
+    "crossed-reference"
+  ],
+  "checkpoint_files": {
+    "ad-index/map.json": {
+      "bytes": 3149,
+      "sha256": "463848f648bfaedbb3f721d40700464bd64560f34fa7c73a4289ffb80f8218ef"
+    },
+    "ad-index/observations/p232-left-psm6.settings.json": {
+      "bytes": 1060,
+      "sha256": "3a5e8e601785d38abb63b4402bbe5e7461d91bff77add9a80dce942fb6dae296"
+    },
+    "ad-index/observations/p232-left-psm6.stderr.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ad-index/observations/p232-left-psm6.tsv": {
+      "bytes": 2851,
+      "sha256": "7e842152275d56b0fe14d36b37a6d0104b93b8ce48347f25b450b7f11cc3f876"
+    },
+    "ad-index/observations/p232-left-psm6.txt": {
+      "bytes": 288,
+      "sha256": "ec1fc4ce62c6d884cf5bde0ccbf9ef319f4ba9a8f39177e91907b99bcf87bf30"
+    },
+    "ad-index/observations/p232-right-psm6.settings.json": {
+      "bytes": 1063,
+      "sha256": "e5b9dc1363eea537a9f6062d4bc530e4871d448dcf11ed39b73d04ac7ae7dfaa"
+    },
+    "ad-index/observations/p232-right-psm6.stderr.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ad-index/observations/p232-right-psm6.tsv": {
+      "bytes": 1650,
+      "sha256": "4f4caaccc52926f03ac65c5a6a7e62e95f7a1a80c6f423aa33bb3f5fb1c925d1"
+    },
+    "ad-index/observations/p232-right-psm6.txt": {
+      "bytes": 195,
+      "sha256": "d519da38ff806135ac01dc57f1c993a2b37f9abb88b8e3e073a8d72e6421a2f4"
+    },
+    "ad-index/observations/p232-title-psm6.settings.json": {
+      "bytes": 1063,
+      "sha256": "18786a31b3b58bae54e3ce3d1e99491bc15dd70fbd9553c7123097fdf1cb4d8f"
+    },
+    "ad-index/observations/p232-title-psm6.stderr.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ad-index/observations/p232-title-psm6.tsv": {
+      "bytes": 344,
+      "sha256": "80d06a2e1ca26ee63d0018d0dfecd9e34050b294426465c9fb64da004e6f2c96"
+    },
+    "ad-index/observations/p232-title-psm6.txt": {
+      "bytes": 11,
+      "sha256": "c5e96f7a9737de660829e2b837fa468fb19c4179c9996e0af58d31a5f69c27d8"
+    },
+    "ad-index/observations/results.json": {
+      "bytes": 2245,
+      "sha256": "261d5dae624899399222dbc6ce4df4a338ea9fa5563348068a8cc9543c047430"
+    },
+    "ad-index/observations/timing.json": {
+      "bytes": 269,
+      "sha256": "530c4d9957add88644f304ad6b8a6800f4282f889026a7c6a35f6c37022c1b51"
+    },
+    "ad-index/reading.json": {
+      "bytes": 2367,
+      "sha256": "b906efebd97ae054a82bfa0e488b2522ce463afabd796592c86f80db295f64a9"
+    },
+    "ad-index/recipes.json": {
+      "bytes": 1150,
+      "sha256": "4a1d993341cd3707a6b51842a1dd198a8fc9b2ffe804a7a53339cb9cd830594b"
+    },
+    "ad-index/reference.png": {
+      "bytes": 9610282,
+      "sha256": "da9f3233d6fc3720ec4f81f9ec141e5b0b774a5598d2f46b733e286a79fda677"
+    },
+    "ad-index/source-selection.json": {
+      "bytes": 3615,
+      "sha256": "a57203cd3ddf385ec168b8431e37c05a1617e9c4b6c79cf4f63605a8c63a1806"
+    },
+    "batch.json": {
+      "bytes": 386,
+      "sha256": "51f03f8f98dee83c1aa9dfc0ec26bada85c1484fefa29c7e8a68886404389d10"
+    },
+    "editor-note/map.json": {
+      "bytes": 3061,
+      "sha256": "e914a75501e6b6b72d23bee0fdbb24bcc20589c04774da595add0122490af5b6"
+    },
+    "editor-note/observations/p011-left-psm6.settings.json": {
+      "bytes": 1058,
+      "sha256": "2ad9baaefbccb0c3d8470f1db459a2c57a5f7db0f7daaf5215d59ee4ce5c8ae4"
+    },
+    "editor-note/observations/p011-left-psm6.stderr.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "editor-note/observations/p011-left-psm6.tsv": {
+      "bytes": 13507,
+      "sha256": "2e6b6e2b22f57f8a9a0b62c24cdfe3c4b31b878e56026cf0bf99d6911a64ab0a"
+    },
+    "editor-note/observations/p011-left-psm6.txt": {
+      "bytes": 1408,
+      "sha256": "5de99af36fca30eefccaa8904a7a97f06af87ae6e2cb5675e4c2cf1e834718ba"
+    },
+    "editor-note/observations/p011-right-psm6.settings.json": {
+      "bytes": 1061,
+      "sha256": "725e574563339c5d0367c29ab7cfd9c6ae84e7b8b3777d90199a15e43febd64e"
+    },
+    "editor-note/observations/p011-right-psm6.stderr.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "editor-note/observations/p011-right-psm6.tsv": {
+      "bytes": 13195,
+      "sha256": "e176ca1ab768829a8fd9072f08f31ffa7f884c63483a630e4bf6d260ec57a531"
+    },
+    "editor-note/observations/p011-right-psm6.txt": {
+      "bytes": 1412,
+      "sha256": "bf91ad414c33ac04a2a1a71be85deff71e878a6d2882581cdb4120678012c277"
+    },
+    "editor-note/observations/p011-title-psm6.settings.json": {
+      "bytes": 1059,
+      "sha256": "f68bbd6266951b8fb903961f2fa3c74b37fd9bf12f611b25b9b229e9817ff1af"
+    },
+    "editor-note/observations/p011-title-psm6.stderr.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "editor-note/observations/p011-title-psm6.tsv": {
+      "bytes": 363,
+      "sha256": "20b2b137ce8e6fffd8ecc6773d453b0713090856bf32f7bad046ada0573460fa"
+    },
+    "editor-note/observations/p011-title-psm6.txt": {
+      "bytes": 16,
+      "sha256": "86d2386a08112237592aa1400ee885e49b238bfe738f3a095151960230b4e4f2"
+    },
+    "editor-note/observations/results.json": {
+      "bytes": 2248,
+      "sha256": "dd6e1e6edca083b86bbc1cddf9c292a4638c43adea9e8a6b59b5992a96ee4256"
+    },
+    "editor-note/observations/timing.json": {
+      "bytes": 269,
+      "sha256": "c9088f2d52e03805f692856587586bf2b8e1cc49d48f04595ed58e9a1d2d2ad4"
+    },
+    "editor-note/reading.json": {
+      "bytes": 4011,
+      "sha256": "4c26993a905444f0661d907cf2d69757bf7799126a67159d03b00906535bd662"
+    },
+    "editor-note/recipes.json": {
+      "bytes": 1145,
+      "sha256": "fe9d4e730944263e4bbec48d266c2741364728803a716152fb49a5ab2c1b5783"
+    },
+    "editor-note/reference.png": {
+      "bytes": 7603042,
+      "sha256": "f77e09defd5f490858a927b64a80e3a01b70389507bb07e66a3b229512d39225"
+    },
+    "editor-note/source-selection.json": {
+      "bytes": 3645,
+      "sha256": "201f179f992afe3abeb45b8d660e91705927f38a6849fe3c1e1ede8c27230e14"
+    },
+    "runtime.json": {
+      "bytes": 7671,
+      "sha256": "2664daaa76f4755541ae7422172a4ec9d03acfdc9fec47b26c72e3fa775b94e6"
+    }
+  },
+  "limitations": [
+    "Readings and structures are provisional pilot records. Existing native article exporter qualification and independent backup recovery remain open.",
+    "The cold materializer used only the stored objects and manifest plus its Python/Pillow environment. Source comparisons ran separately.",
+    "This sample counts stored objects and generated regions. No net disk-space saving is claimed."
+  ]
+}

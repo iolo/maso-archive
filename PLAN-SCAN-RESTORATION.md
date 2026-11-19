@@ -30,7 +30,38 @@ two independent whole-issue builds reproduce **7,940 files** exactly. The comple
 audit, standalone check, 32 damaged actual accounting cases and **318 fresh tests**
 pass. Preserve all 318 original article gap/limitation notes and source-local
 qualifications. See the [whole-issue handoff](docs/SCAN-RESTORATION-1984-03-WHOLE.md).
-December 1983 is next in the chronological new-issue queue; it is not started here.
+December 1983 whole-issue restoration is active. The
+[December progress record](metadata/catalog/scan-restoration/1983-12-progress.json)
+lists checked articles, pending canonical entries, the five directory headings
+and the four-face cover recipe. Its source ledger locates all 236 supplied
+scans, including shared page 232 and the separately supplied payment slips.
+Use the cleaned issue JPEGs as the single reference set. Preserve new maps,
+readings, observations and crop recipes in `archive/scans/1983-12/restoration/whole-issue/`.
+The compact article manifests are in `archive/scans/1983-12/packages/whole-issue/`.
+Materialize new article exports and crops under `work/` with the shared page
+store command, for example
+
+```sh
+env PYTHONPATH=.:src python3 -m tools.pdf_restore.page_store build \
+  archive/scans/1983-12/restoration/whole-issue/articles/0001 \
+  work/scan-restoration/1983-12-whole/fresh/0001
+```
+
+For a checked page-store article, rebuild from the compact manifest to verify
+every archived input, including supplemental diagram labels and table readings.
+The command compares the finished native manifest before publishing the export.
+
+```sh
+env PYTHONPATH=.:src python3 -m tools.pdf_restore.page_store rebuild \
+  archive/scans/1983-12/packages/whole-issue/0004.json \
+  work/scan-restoration/1983-12-whole/verified/0004
+```
+
+A separate
+[storage pilot](PLAN-ARCHIVE-STORAGE.md#second-trial-results) reproduced native
+packages for 편집자 노트 and 광고 색인. Both passed the production checker from a
+separate local copy of the compact store. Reuse their existing maps, OCR and
+source-compared readings when continuing the issue.
 
 The owner clarified that
 the requested scope is the whole March issue, not the M01–M04 supplement-only

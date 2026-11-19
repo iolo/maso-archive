@@ -1,48 +1,34 @@
 # Archive storage optimization
 
-Created 2026-11-19. Status: **plan and measured baseline; no migration applied**.
-
-Owner decisions: preserve unique **reference page images** and transformation
-recipes. Generate restoration variants when needed and reading-room variants
-**at build time**, then deploy the latter as static files. Generated local copies
-and caches are disposable. Generation time is acceptable during processing/builds;
-visitors do not wait for crop/resize operations. **Derived image variants require
-no individual hashes.** Hashes identify and protect reference page images and
-other durable objects.
-
-Post-migration decision: **`raw-ocr.zip` must not exist in the archive,
-reading-room build outputs or Cloudflare R2 storage.** This is the final state
-after the whole migration, **not an instruction to delete ZIPs now**. Preserve
-raw OCR observations, settings and provenance as records, and image evidence as
-reference page images plus recipes. Do not retain hidden ZIP payloads in the
-object store or provide an optional generator that recreates `raw-ocr.zip`.
+Created 2026-11-19. The December 1983 restoration has moved beyond the
+two-article pilot. The whole issue uses one archived reference page set and
+reuses generated crops under `work/`. The
+[December progress record](metadata/catalog/scan-restoration/1983-12-progress.json)
+tracks article verification. Migration of older issues is a separate task.
 
 ## Purpose and scope
 
-`archive/` is the project's durable restoration output. Preserve the restored
-content, native structures, correction history and evidence needed to explain,
-verify and reproduce the work. Optimize how those bytes are stored and packaged.
+**Each issue has one canonical set of reference page images.** This keeps page
+identity consistent across articles, OCR runs, corrections and review. The rule
+applies regardless of available disk space or the storage format chosen after
+the pilot.
 
-**The reading room is a basic sample consumer of the archive, not part of the
-archive itself.** Its presentation, static deployment and generated assets are
-replaceable usage outputs. Archive preservation must not depend on a reader
-build, deployment, hosting service or reading-room-specific package.
+The storage experiment aims to prevent ongoing restoration from exhausting
+available disk space. It tests how to preserve
+article evidence while limiting growth from repeated packaging and rendering.
+The March and November measurements below motivate the experiment. An
+archive-wide inventory and peak disk-use analysis are deferred.
 
-The owner will keep donated originals on separate storage. Their storage and
-deduplication are outside this plan. `work/` and `dist/` are also outside scope;
-they may be cleaned after issue restoration and reading-room deployment. This
-plan addresses permanent growth inside `archive/`, across scans, PDFs, CDs,
-TOCs, covers, shared resources and preservation records.
+Use the cleaned December scans and the normal restoration workflow. Keep the
+source checkpoint and genuine article work independently recoverable so the
+experimental store can be dropped. Older restorations keep their existing
+contracts through the decision. Reading-room work and deployment belong to a
+separate follow-up if the owner adopts the storage model.
 
-External source storage remains an explicit reconstruction dependency. Preserve
-source hashes, selection/collation records, locator information and extraction
-recipes. A locally available cleaned master is not automatically disposable
-because the donor ZIP exists elsewhere. Any future removal needs a checked
-source-recovery path. Native output validation must not require donor storage.
-
-This plan does not alter `PLAN-OCR.md`, `PLAN-PDF.md`, completed restoration
-outcomes or current package contracts. Migration and exporter changes are
-separate implementation checkpoints after this plan.
+Donated originals remain on separate source storage. Keep source hashes,
+selection records, locators and extraction recipes. Native validation uses
+preserved evidence. Recreating a reference page from the donation is a
+separate source-recovery operation.
 
 ## Agreed image preservation model
 
@@ -51,18 +37,24 @@ separate implementation checkpoints after this plan.
 | Layer | Definition | Storage policy |
 | --- | --- | --- |
 | Donor originals | Donated image files or PDFs, before restoration processing | Preserve on separate source storage; outside this optimization scope |
-| Reference page images | Full-page raster images at the resolution and processing profile used as the basis for restoration views and recognition inputs | Preserve each unique image once in `archive/`, with integrity hash and source provenance |
-| Image variants | Crops, thumbnails, navigation images, masked views and other images reproducible from reference page images and recorded operations | Generate when needed for restoration or during the reading-room build; deploy reader variants as static files; local copies/caches are disposable, with no individual hashes |
+| Reference page images | Preserved full-page rasters from which restoration views and recognition inputs can be reproduced | Share the archived scan JPEG or canonical PDF page PNG by path and integrity hash |
+| Image variants | Crops, thumbnails, navigation images, masked views and other images reproducible from reference page images and recorded operations | Generate when required by restoration; local copies are disposable and require no individual hashes |
 
-Use **reference page image** consistently for the preserved raster layer. A
-donated image may be decoded/resized into this layer; a PDF page is rasterized
-into it. A small navigation image is a derivative, not a replacement for the
-required reference page image. Batches reference shared images instead of
-preserving another copy of the same page. Where genuinely different processing
-profiles are needed, preserve each unique reference page image and record its
-profile; a new batch does not itself justify a new image copy.
+For donated scans, the JPEGs in each issue's `pages/` directory form its
+canonical reference set.
+Every article, batch and revision refers to the same page by its archive path
+and SHA-256. Record resize, color, orientation and mask settings in recipes.
+Generate the full-page working raster and its crops during processing or
+materialization. Changing the processing profile only adds a recipe. For PDF
+sources, select the canonical page raster once and share it in the same way.
 
-Keep derivative recipes in `archive/` with their reference page image identity,
+Cache generated crops under `work/` for reuse across restoration sessions.
+Identify each cache entry by its reference page hash, crop recipe and rendering
+profile version. A text correction can reuse the crop. A change to the page,
+crop bounds, masks or rendering profile generates a fresh entry. An empty
+cache can be rebuilt from the archive.
+
+Keep derivative recipes in `archive/` with their reference page image identity (or ordered inputs for a composite),
 coordinate frame, integer crop bounds, operation order, output dimensions,
 resampling method, rotation, masks and color conversion as applicable. Preserve
 the shared rendering implementation/profile. Reference page images plus these
@@ -81,41 +73,6 @@ Cache presence, cache warming and exact PNG encoding are not preservation
 requirements. No per-variant hash is required at generation or display time.
 This is the target contract; existing frozen files remain unchanged until
 the versioned migration and validation steps below are applied.
-
-### Reading-room build and deployment
-
-```text
-archive/reference page images + transformation recipes + restored content
-    -> reading-room build
-    -> generated crops/thumbnails and downloads in dist/
-    -> deployment of static files
-    -> visitors receive those static files
-```
-
-The build generates every required reader image variant before deployment.
-The deployed reading room consists of static web pages, data and assets, with
-no application backend or database. The existing Cloudflare Worker is only an
-access/static-file bridge to Cloudflare **R2** storage. It does not render pages,
-generate images or perform restoration. Visitors do not trigger cropping,
-resizing or local archive access. The deployed site works with its static files,
-independently of the local archive and cache.
-
-**Do not offer or deploy `raw-ocr.zip` as a reading-room download.** Preserve raw
-OCR, settings and other archival evidence under the archive policy. The sample
-reader can still present individual regional OCR and corrected text/code
-downloads. After the whole migration, delete existing OCR ZIP objects from R2
-and verify their absence. Removal from storage is the final policy, rather than
-a Worker filename block. Keep the upload exclusion so later builds/deployments
-cannot reintroduce these objects. Any transitional Worker block is not the final
-storage solution. No R2 object deletion is to be performed now under this plan.
-
-Restoration tools may generate and cache variants as needed while work is in
-progress. Reading-room builds may reuse such caches, but must also succeed from
-reference page images and recipes with all variant caches empty. After a verified
-deployment, local `work/` and `dist/` outputs may be cleaned without losing the
-archive's ability to rebuild the site. Deployed static variants remain available
-on the hosting service; disposable local output does not mean deleting the live
-site's required assets.
 
 ## Measured problem
 
@@ -275,15 +232,9 @@ Provide two access forms:
 2. **Materialized export:** a complete directory needed by checkers, readers or
    exchange. Generate derivative images during export/build. Preserve exact
    durable object bytes; generated images follow their recipe and need not
-   reproduce a historic PNG encoding. A separately named legacy compatibility
-   export may retain the old contract where required. Permanent storage need
-   not hold every expansion simultaneously.
-
-The reading-room build resolves reference page images and recipes into static
-image assets and static download files. The deployed reader references those
-assets directly. Generation costs belong to the build, not visitor requests.
-Preserve sufficient reference page image detail so generation does not become
-an implicit resolution reduction.
+   reproduce a historic PNG encoding. Use current exact-file checks for existing
+   packages before any adopted migration. Only the new profile can validate a
+   materialization after a required historical payload has been retired.
 
 An individual thin issue manifest needs its object closure. Exporting or backing
 up one issue must include that closure, including shared schemas/runtime evidence
@@ -299,168 +250,229 @@ portable manifest/object model. See the Linux manual for
 [link semantics](https://man7.org/linux/man-pages/man7/symlink.7.html) and
 [copy-on-write cloning](https://man7.org/linux/man-pages/man2/FICLONE.2const.html).
 
-## Implementation sequence
+## December 1983 pilot
 
-### A1 — Inventory and define the preservation boundary
+Use two TOC-listed articles from the [cleaned December scan set](docs/SCAN-ISSUE-1983-12.md).
+Keep the experiment small enough to drop without unwinding real restoration.
+A new checkpoint records observations, source ownership and corrections in
+`archive/scans/1983-12/restoration/`. The experimental store and materialized
+views belong under `work/scan-restoration/1983-12-storage-pilot/`.
 
-- Inventory all of `archive/` without following compatibility aliases into
-  duplicate trees or external sources. Record logical bytes, allocated bytes,
-  unique inodes, exact duplicate groups and container membership separately.
-- Build a dependency graph from selected and historical manifests, ledgers,
-  recipes, reviews and frozen checkpoint inventories. Mutable progress records
-  and private operational state require their own version/sensitivity handling.
-- Distinguish unique restoration inputs/results from repeated packaging,
-  identical validation exports and exactly regenerable derivatives.
-- Identify reference page images separately from navigation images, processing
-  variants and crops. Map each derivative to its reference page image and
-  operations, including annotations currently present only in rendered views.
-- Record external donor-source dependencies and recovery procedures. Do not
-  move source masters or discard evidence based only on directory names.
+| Canonical article | Printed page | What it exercises |
+| --- | ---: | --- |
+| 편집자 노트 (`maso-1983-12-toc-0051`) | 11 | Two columns, a paragraph continuing across columns, and an illustration |
+| 광고 색인 (`maso-1983-12-toc-0056`) | 232 | Two columns of advertiser/reference pairs on a page shared with other material |
 
-Deliverable: a reviewed inventory, dependency graph, storage specification and
-per-class proposed action. Existing content stays unchanged.
+1. Locate the article on the scan, bind its TOC identity and source pin,
+   and review the mapped regions before recognition. Keep successful raw OCR,
+   positions, settings, corrections, qualifications and native structures.
+2. Build an isolated candidate from the selected source checkpoint. Address
+   durable objects by SHA-256 and retain each reference page once. Bind region
+   recipes to the actual recognition input. Generate crops in scratch space.
+   The candidate has no `raw-ocr.zip`.
+3. Materialize just these articles from the candidate into a fresh destination
+   with empty caches. Compare durable bytes, article ownership, reading order,
+   structure and decoded crop pixels against independent source evidence.
+   Exercise a missing object and a wrong page binding. Count retained objects,
+   reference reuse and omitted generated files for this sample. Disk-use
+   analysis is deferred.
+4. Record the evidence and open items for the owner's decision. A successful
+   storage check and an accepted article restoration are separate results.
 
-### A2 — Prove byte-preserving archival storage on an isolated pilot
+### First trial results
 
-- Implement object ingestion, logical tree manifests, validation and exact
-  materialization into a fresh destination. Verify incoming objects before
-  publication; use atomic installation and an interruption/recovery journal.
-- Use the March Q&A article, complete feature assembly, their relevant checkpoint
-  evidence, heading/cover companions and whole-issue relationships as the pilot.
-  Include a historical PDF package to exercise older contracts.
-- Preserve existing OCR ZIPs temporarily during this isolated pilot. Inventory
-  their members and identify unique evidence. This temporary copy is not a
-  permanent object-store design; complete migration must retire the ZIP payloads.
-- Reconstruct the original trees and compare every path, byte length and SHA-256;
-  run current public native/assembly/issue checkers. Never run frozen helpers.
-- Test interrupted ingest, mismatched hashes, missing objects, extra files,
-  unsafe paths, symlink escape and restoration without the original archive tree.
-- Produce a measured space/time report and a reversible cutover proposal.
+The two December articles now have source maps, six first-attempt OCR
+observations with positions and settings, and provisional source-compared
+readings. The editor's note has eight paragraphs. Its fifth paragraph joins
+across the columns. The advertising index has ten rows on the left and nine
+on the right. Its map excludes the neighboring article and colophon.
 
-Deliverable: a working isolated storage pilot and full validation receipts.
-No replacement of the live archive until the cutover is concrete and reviewable.
+The candidate stored 35 unique objects for 40 durable paths. Six empty OCR
+stderr files shared one object. Two reference pages supplied seven
+region views. A fresh restore reproduced all seven at the original OCR crop
+pixels, including the illustration. A separate comparison against the pinned
+JPEGs also reproduced both full-page references. The candidate contains zero
+standalone region PNGs and zero OCR ZIPs. Both a missing object and a swapped
+reference page failed before the materialized directory was published.
 
-### A3 — Stop new duplication in future package production
+The durable source checkpoint is `archive/scans/1983-12/restoration/storage-pilot-01/`.
+It retains raw observations and reviewed readings. Its current recipes point
+to the canonical page JPEGs. The input inventory lives in the sibling
+`input-01/inventory/` directory. Source hashes, historical locators and relevant
+TOC selections travel in the candidate. The broader issue inventory and OCR
+runtime for source-based rebuilding are separate dependencies.
 
-- Add an explicit versioned compact-storage profile. Current legacy readers,
-  schemas and hash-pinned exports must continue to work.
-- Register each input/result once. Store article/segment/issue relationships as
-  manifest references; avoid recursive physical copying into every layer.
-- Store unique reference page images once. Replace ordinary crop/thumbnail payloads
-  with the complete rendering recipes described above. Support a derived-asset
-  record without an output hash; do not force generated images into the old
-  file-pin schema. Preserve annotations as data and generate annotated views;
-  retain unique image evidence until it has an equivalent reproducible record.
-- Preserve OCR text, TSV, settings and reference page image/recipe bindings.
-  Remove `raw-ocr.zip` from the new package contract and all export/build
-  production. Neither the archive nor optional offline exports nor the reading
-  room recreate it. Other software-attachment ZIPs are a separate content class.
-- Adapt the reading-room build to consume the archive or materialized native
-  exports and generate all required image variants and downloads into `dist/`.
-  Deploy those files statically; do not add runtime image generation or archive
-  access to visitor requests. Keep the existing Worker limited to access and R2
-  static-file delivery. No application backend or reader redesign is part of
-  this plan.
-- Verify a clean reader build with empty variant caches and verify all deployed
-  image/download links against the static build output.
-- Keep comparison receipts permanently; put redundant rebuild expansions in
-  `work/`, including those formerly written under archive checkpoint directories.
+The [trial receipt](metadata/catalog/preservation/archive-storage-pilot-1983-12-r01.json)
+pins the original tool, manifest and files. The original portable bundle uses
+the PNG-based profile and remains readable. The current pack command below
+uses the shared-JPEG profile.
 
-Deliverable: one real issue reproduced in both compact storage and conventional
-export, with equal restored content, structures, assets and provenance. Retain
-historical bytes while qualifying the new format; do not silently remove a
-required `downloads` member from old article JSON. Migration to the explicit new
-profile can retire stored derivative payloads after direct reconstruction
-checks. Keep historical manifests as history; do not claim a regenerated PNG
-matches an old encoded-file hash when only its pixels match. The new profile
-does not require crop hashes to be carried forward or recalculated.
+### Second trial results
 
-### A4 — Migrate existing archives in bounded groups
+The same compact store produced two JPEG article packages accepted by the
+production native checker. All 43 files matched byte-for-byte across two builds.
+The second ran from a separate copy on a local memory-backed filesystem using
+a fresh interpreter, copies of the required repository modules and schemas,
+and a guard against opening the live workspace. It reused all six original
+OCR observations.
 
-- Start with the two audited scan issues, then inventory/priority-selected PDF
-  collections, followed by other archive families. Share objects across families
-  where their bytes match; preserve source-specific identities and ownership.
-- Before each cutover, preserve the old logical inventory, storage metadata,
-  dependency graph and rollback journal. Confirm independent backup recovery.
-- Validate an isolated restored tree with no access to the old live tree or
-  `work/`/`dist/`; supply separately stored originals only for a rebuilding gate.
-- Replace redundant physical expansions and recipe-backed derivative payloads
-  only after preservation, reconstruction, backup/restore and reader compatibility
-  gates pass. Preserve historical receipts and document the contract transition;
-  do not weaken an old checker or rewrite its manifests to hide a mismatch.
-- Report actual net allocated-space change, including object/manifests and
-  rollback overhead. Retain rollback data until the migration is accepted;
-  after whole-migration acceptance, retire the temporary OCR ZIP rollback
-  payloads and opaque copies too. Historical metadata receipts remain.
-- At final cutover, remove all `raw-ocr.zip` payloads from the archive and local
-  reading-room outputs, and delete the deployed copies from R2. Inventory exact
-  target keys before remote deletion and verify the remaining objects. Remove
-  the transitional Worker filename block; upload exclusions prevent recurrence.
-  This final cleanup is deferred until migration, not authorized to run now.
+| Native result | Checks against the source reading |
+| --- | --- |
+| 편집자 노트, 22 files | Eight paragraphs in order, the rose illustration and the fifth paragraph's column join. The regional corrections preserve the left ending `부` and the right beginning `딪힌`. |
+| 광고 색인, 21 files | Ten left-column and nine right-column entries retain all 38 cells. The three printed cover references and the final `6, 7` both survive in the structured record and text download. |
 
-Deliverable: accepted per-group migration receipts with exact preservation and
-actual savings, followed by collection reconciliation.
+The standard source-backed exporter verified the original JPEGs, inventory
+and recognition evidence using the same reviewed corrections. Its crop files,
+raw OCR text, positions, settings, corrections and article text matched the
+compact projections. The standard exporter created a legacy OCR ZIP only in
+the temporary comparison directory. The two pilot exports contain a text
+download, individual OCR files and provenance linking the page recipes and
+source selections to the compact store. Altering one restored positions file
+caused the production checker to reject the package.
 
-### A5 — Evaluate remaining representation costs
+To reproduce the native packages from the first trial's store, choose a fresh
+output directory:
 
-After whole-file deduplication and recipe-backed crops, measure PNG duplication
-inside legacy ZIPs, full-page renders and other large unique representations.
-Use ZIP member inventories to prove evidence coverage before retiring the
-containers. Do not require recreation of historical compressed ZIP bytes or
-retain opaque ZIP copies after whole-migration acceptance. Preserve historical
-hashes as provenance records, not as a requirement to keep the container alive.
+```sh
+pilot=work/scan-restoration/1983-12-storage-pilot
+receipt=metadata/catalog/preservation/archive-storage-pilot-1983-12-r01.json
+PYTHONPATH=.:src python3 -m tools.archive_storage_pilot_native \
+  "$pilot/candidate" "$pilot/native-repeat" --manifest-sha256 "$(jq -r .manifest_sha256 "$receipt")"
+```
 
-Evaluate further reference page image sharing and lossless encodings separately
-from resolution changes. Hash preserved objects and use direct decoded-pixel checks
-for representation pilots; do not introduce a per-crop hash requirement.
-Preserve unique OCR observations even if rerunning OCR is possible.
-Use the crop-quality pilot above before changing future recognition scale.
-Do not assume the archive can be reduced to text plus coordinates.
+The [second trial receipt](metadata/catalog/preservation/archive-storage-pilot-1983-12-r02.json)
+pins both native manifests and the implementation used for the comparison.
+The verification script is preserved under
+`archive/scans/1983-12/evidence/storage-pilot-r02/`. Recovery from a durable
+off-host backup remains open. Both articles retain their assistant review
+status. These single-page cases do not qualify historical assemblies.
 
-Deliverable: measured optional optimizations with separate preservation and
-quality acceptance; no blanket image conversion or evidence deletion.
+### Single reference set in the active December pilot
 
-## Acceptance and ongoing policy
+The sole reference images for these two articles are `pages/page-011.jpg` and
+`pages/page-232.jpg` under `archive/scans/1983-12/`. Both article recipes
+decode the pinned JPEG to RGB, resize the long edge to 3,000 pixels with
+Lanczos, apply the recorded masks and crop in the resized coordinate frame.
+The full-page working raster exists in memory. A portable bundle assembled
+outside the live archive includes each required JPEG once for offline restore.
 
-An optimized archive must pass all of these gates:
+Both native packages passed the production checker. All seven regenerated
+regions matched their original OCR or figure inputs pixel-for-pixel. The two
+historical PNGs were also reproducible byte-for-byte before retirement. The
+[first](metadata/catalog/preservation/archive-storage-pilot-1983-12-r01.json)
+and [second](metadata/catalog/preservation/archive-storage-pilot-1983-12-r02.json)
+receipts describe those earlier trials. The [shared-JPEG receipt](metadata/catalog/preservation/archive-storage-pilot-1983-12-r03.json)
+records the active recipes, page hashes and verification results.
 
-- Every durable stored object remains byte-exact. Generated crops/thumbnails
-  resolve from preserved reference page images and complete recipes, without
-  per-variant hashes. Every ordinary image variant is disposable, and removing
-  all variant caches leaves restoration content and generation ability intact.
-  Historical native manifests remain intact as records; migrated packages state
-  the new asset contract explicitly.
-- Corrected text/code, native structures, source mappings, byte ranges, assets,
-  uncertainty, failure history and review decisions remain unchanged.
-- Native checks work without `work/`, `dist/` or donor storage. Full reconstruction
-  dependencies are separately declared and recoverable.
-- A clean restore from independent storage succeeds, including shared object
-  closure, required metadata, schemas, recipes and runtime evidence.
-- Tampered/missing objects and wrong package relationships fail validation;
-  interrupted operations resume or roll back without damaging live data.
-- The reading-room build consumes validated restored content, reference page
-  images and recipes, and produces all required static images and downloads.
-  It succeeds with empty caches; the deployed site requires no runtime image
-  generation, application backend or access to the local archive. OCR ZIPs are
-  excluded from reader downloads/publication. The reader remains a sample
-  consumer and is not required to preserve or restore the archive.
-- After the whole migration, no `raw-ocr.zip` files or opaque copies of their
-  payloads remain in the archive, reading-room builds or Cloudflare R2. Builds
-  do not generate them, deployments do not upload them, and the Worker needs no
-  filename-specific block. All unique OCR evidence remains accounted for in the
-  migrated records and reference page image/recipe model. This is a final
-  migration gate, not an immediate cleanup instruction.
-- Space reports distinguish logical size, physical allocation, unique content,
-  duplicate representations and actual savings. No savings are double-counted.
+To reproduce the current pilot from the live archive, choose fresh destinations:
 
-For future issue closeout, record newly added unique bytes, references reused,
-image/ZIP shares and the materialized issue size. Canonical duplicate payload
-storage should approach one object per digest; do not impose a size cap that
-forces evidence loss. Deduplication is not a backup. Garbage collection must
-honor all retained revisions, frozen receipts and active migration roots, with
-a reviewed deletion manifest and recovery policy.
+```sh
+pilot=work/scan-restoration/1983-12-storage-pilot
+receipt=metadata/catalog/preservation/archive-storage-pilot-1983-12-r03.json
+python3 tools/archive_storage_pilot.py pack \
+  archive/scans/1983-12/restoration/storage-pilot-01 "$pilot/jpeg-repeat"
+PYTHONPATH=.:src python3 -m tools.archive_storage_pilot_native \
+  "$pilot/jpeg-repeat" "$pilot/native-jpeg-repeat" --manifest-sha256 "$(jq -r .manifest_sha256 "$receipt")"
+```
 
-**Next executable checkpoint: A1.** Complete the archive-wide inventory and
-dependency specification before implementing the isolated A2 pilot. This plan
-does not authorize an in-place migration, deletion or re-encoding of existing
-archive evidence.
+## Decision after the pilot
+
+The March 1984 PDF feasibility test reproduced the five-segment feature on
+PDF pages 14–37 in scratch. Each page was rendered once as an unmasked PNG
+at the historical 4,000-pixel long edge. All 127 OCR inputs matched their
+recorded crop coordinates and dimensions. Those inputs and all 22 figure
+crops matched the saved PNGs pixel-for-pixel and byte-for-byte. The existing
+package checker passed on both the archived assembly and a scratch assembly
+using all 149 regenerated PNGs. The scratch assembly reused the original
+OCR observations, manifests and ZIPs.
+
+The installed Poppler renderer reported the historical version but had a
+different binary hash. The comparison qualifies that renderer for this
+sample. All 24 pages used one render scale, and none of the five segment maps
+contained exclusions. Before choosing a canonical render for a page used at
+several historical scales, compare its derived crops with the saved inputs
+at each scale. The [PDF feasibility receipt](metadata/catalog/preservation/archive-storage-pdf-feasibility-1984-03.json)
+records the source, both renderer hashes, page hashes and comparison results.
+
+| Owner's decision | Action |
+| --- | --- |
+| Adopt for new restorations | Use the qualified profile for new work. Schedule migration of older restorations as a separate task. |
+| Roll back | Drop the isolated candidate store and its generated views. Keep the source scans, original restoration observations, corrections and decision receipt. Continue using the existing storage contract. |
+| Revise | Record which evidence, reconstruction or growth criterion failed, change the design and repeat the same small sample before expanding. |
+
+The owner chose the shared reference set and work cache for December 1983.
+For historical issues, the preferred approach is a one-time conversion to the
+shared layout so the production tools can use a single path. The March PDF
+test establishes feasibility for the sampled feature. For any historical migration, classify every
+ZIP member before retirement, verify the old package while its original bytes
+exist, and retain its historical manifest and comparison receipt. Keep
+historical digest citations separate from the objects required to restore a
+live revision. The eventual ZIP retirement policy includes the archive and
+publication copies, as recorded in [storage and preservation](docs/STORAGE.md).
+
+### Shared issue layout after migration
+
+PDF and scan restorations use the same core directory structure under
+`archive/pdf/YYYY-MM/` and `archive/scans/YYYY-MM/`.
+
+| Issue directory | Purpose for both sources |
+| --- | --- |
+| `pages/` | One canonical set of reference pages for this source and issue |
+| `restoration/` | Work in progress, recipes, raw OCR and corrections |
+| `packages/` | Checked article and batch packages |
+| `reference/` | Completed native issue package |
+| `evidence/` | Reviews, comparisons and validation records |
+
+Scan pages retain their JPEGs. PDF pages use lossless PNG renders. An issue
+present in both collections keeps its source-specific page identities and order.
+Source-specific material, such as separately donated scan covers and inserts,
+can have additional directories alongside the shared layout.
+
+### Shared restoration tools after migration
+
+Use the same article restoration scripts under `tools/` for both collections.
+Source preparation supplies the canonical page: retain the donated scan JPEG
+or render the PDF page to PNG with the issue's recorded settings. The issue
+map identifies that page by its source selector, archive path and SHA-256.
+Article tools can then verify the page and use the recorded coordinates for
+cropping, masking and OCR. Articles that share a page use the same image.
+
+`tools/pdf_restore/ocr.py` already handles both source types, and
+`tools/pdf_restore/build.py` builds and checks native article exports for
+both. The PDF OCR path currently renders the donor PDF on demand. After
+adoption, have the shared OCR path open the canonical page from the issue map,
+preserving the PDF page number or scan source index in its output. Verify
+this change by running the same OCR and export tools on a migrated PDF article
+and a December scan pilot article, checking crop alignment and source identity
+for each.
+
+During the separate migration task, put old layout and schema handling in
+the conversion tools. Verify each converted issue through the same restoration
+and validation paths used for new issues. Once all supported issues and
+callers use the canonical layout, retire the superseded production branches.
+Keep the historical manifests and verification receipts with the migration
+record.
+
+### Older PDF restorations after adoption
+
+Migrate one PDF issue at a time to **`archive/pdf/YYYY-MM/pages/page-NNN.png`**.
+This directory holds the issue's single canonical set of full, unmasked page
+rasters. All articles, segments, OCR observations and review records that use
+the same PDF page refer to the same PNG by path and SHA-256. The existing
+`reference/` directory holds the completed native issue package.
+
+Use the one-based PDF page number, padded to at least three digits. For
+example, the March 1984 feature map records `pdf_index: 13` and `pdf_page: 14`,
+so its page resolves to `archive/pdf/1984-03/pages/page-014.png`. Keep the
+printed folio separately. Bind each PNG to the source PDF hash, page geometry,
+rotation, renderer and render settings so historical coordinates can be traced
+to the canonical page.
+
+For each issue, inventory the scattered page renders and variants. Verify an
+existing full-page render for reuse or render the canonical PNG from the
+pinned PDF. Record resizing, masking, cropping and annotation in recipes.
+Compare regenerated views with the historical inputs before retiring them.
+Rendering a PDF directly at a different scale can yield different pixels from
+a resized PNG. Preserve any unmatched input as historical evidence and record
+the discrepancy. Verify the migrated native package and an independent restore
+before retiring superseded files. This work begins only after adoption.

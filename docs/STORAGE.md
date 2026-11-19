@@ -6,12 +6,17 @@ Completion does not make the supporting evidence disposable.
 
 The [archive storage optimization plan](../PLAN-ARCHIVE-STORAGE.md) addresses
 duplicate payloads, image evidence and repeated OCR ZIP packaging. It targets
-preservation with fewer physical copies. It is currently a plan and measured
-baseline; existing package contracts and frozen evidence remain unchanged.
+preservation with fewer physical copies. The December 1983 pilot applies the shared-page model to two articles.
+Migration of older restorations awaits the owner’s decision.
 The agreed image model is **donor originals → reference page images → disposable
-image variants**. Preserve each unique reference page image once in `archive/`,
-with source provenance, integrity hash and transformation recipes. Restoration
-tools may generate variants when needed. The reading-room build generates all
+image variants**. Keep one canonical reference page set per issue in `archive/`
+so that every article, OCR observation and correction identifies its source
+page consistently. This rule applies even when it saves no space. For scan
+issues, articles share the pinned JPEGs in the issue’s `pages/` directory. Record
+processing profiles as recipes and generate resized full-page views on demand.
+The agreed location for reusable generated crops is `work/`. Reuse a crop
+when the source page hash, recipe and rendering profile version match.
+The reading-room build generates all
 required crops, thumbnails and downloads into `dist/` before deployment, and
 deploys them as static files. Visitors do not trigger crop/resize operations.
 Local generated copies and caches are disposable and require no individual
@@ -83,6 +88,12 @@ For a new issue, use `archive/pdf/YYYY-MM/restoration/batch-NN/` during work,
 `packages/` for checked article/batch exports, `reference/` for the final issue,
 and `evidence/` for closeout reports and comparison evidence. Keep each exported
 package self-contained: do not add notes inside a hash-manifested package.
+
+If the storage plan is adopted, older PDF issues will share one canonical
+PNG page set at `archive/pdf/YYYY-MM/pages/page-NNN.png`, numbered by one-based
+PDF page order. Articles and batches will reference those pages and record
+their image variants as recipes. The migration and verification sequence is
+in the [archive storage plan](../PLAN-ARCHIVE-STORAGE.md#older-pdf-restorations-after-adoption).
 
 Keep raw OCR, source-region mappings, corrections, review decisions, recipes,
 runtime fingerprints, failure records and required crops alongside that issue.

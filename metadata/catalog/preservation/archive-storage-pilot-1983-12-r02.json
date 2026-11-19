@@ -1,0 +1,243 @@
+{
+  "profile": "december-1983-native-pilot-v1",
+  "status": "production-native-comparison-passed",
+  "source_receipt": {
+    "path": "metadata/catalog/preservation/archive-storage-pilot-1983-12-r01.json",
+    "sha256": "e784d08532f4318856cec67e6b5c52ae03718eb23efcd51a478cdb2bbbbd8747",
+    "bytes": 7886
+  },
+  "store_manifest_sha256": "d708a0ba8f4c2d8481975761b0ab47febd33a5bdc09c88a6a71378a4a8dcbd48",
+  "articles": {
+    "editor-note": {
+      "paragraphs": 8,
+      "cross_column_paragraph": 5,
+      "figures": 1,
+      "native_files": 22,
+      "equal_files_in_legacy_control": 17,
+      "native_manifest_sha256": "59dd671d89726c8923b6539648bef26758434b4b4f4a3a8af744b6a1ec833f59"
+    },
+    "ad-index": {
+      "rows": 19,
+      "column_rows": [
+        10,
+        9
+      ],
+      "cells": 38,
+      "native_files": 21,
+      "equal_files_in_legacy_control": 16,
+      "native_manifest_sha256": "27e3d918f5e2b3d0f0e8fc5d9e452094fa948bb0c3efe0ed212b45879dac7740"
+    }
+  },
+  "recognized_again": 0,
+  "compact_or_native_zip_files": 0,
+  "independent_copy": "separate local tmpfs; byte copies on another device; fresh interpreter, copied runtime and schemas, live workspace reads blocked",
+  "compared": "Native output trees from workspace and isolated store matched byte-for-byte. Source-backed legacy build verified original maps, JPEGs, inventory and raw observations against the same reviewed corrections. Only ZIP download, projection provenance and resulting manifests differed, including two extra source/recipe records in each compact projection.",
+  "damage_check": "The production checker rejected an altered OCR positions file.",
+  "implementation": [
+    {
+      "path": "schemas/image-article.schema.json",
+      "sha256": "083a34ae25b909eaf109785d82745338bc57e86b9354b6881c68d87c7ed03a3f",
+      "bytes": 7763
+    },
+    {
+      "path": "schemas/pdf-article.schema.json",
+      "sha256": "01debc3897bf48d7e493062ac082b29035b84352920befe0d27a1637e318f20e",
+      "bytes": 15968
+    },
+    {
+      "path": "src/maso_archive/__init__.py",
+      "sha256": "fce26679303a88853fa2c7f31737f763ddd83249edff01909b77d0f7959c2cd5",
+      "bytes": 88
+    },
+    {
+      "path": "src/maso_archive/cd1_index.py",
+      "sha256": "12e149f3b8dc0bf3f30cf81ce4abe5953a3255c42de425d1496169c29f8f1ac9",
+      "bytes": 12128
+    },
+    {
+      "path": "src/maso_archive/reading_room.py",
+      "sha256": "167b06740114b19ff516713833a20418faf871c926b81d307333759709fcc357",
+      "bytes": 9903
+    },
+    {
+      "path": "src/maso_archive/reading_room_package.py",
+      "sha256": "679eb40b10b6de4266b8b641c73f97d8064a7e090fb32664e103a254d44f0ed4",
+      "bytes": 5361
+    },
+    {
+      "path": "src/maso_archive/storage.py",
+      "sha256": "d61ce7d6391b9ce6dcb66912c6751b4c811dd45001fa81d3af9b28fc4ae554f3",
+      "bytes": 2013
+    },
+    {
+      "path": "src/maso_archive/toc.py",
+      "sha256": "1d35d632c96dff81a2f15cc1f1d4e79e0daea8e6cdb144e5891ae23bedc3ad89",
+      "bytes": 20811
+    },
+    {
+      "path": "tools/archive_storage_pilot.py",
+      "sha256": "6bea41003c024c8a8f0f9718c04942db06b668072fb7875535e8cc04a08646b5",
+      "bytes": 7848
+    },
+    {
+      "path": "tools/archive_storage_pilot_native.py",
+      "sha256": "a6d57c60b62b7d27ef2a7d3eb2ad125d46dbe730dae164e18e119d11c5dfc5a5",
+      "bytes": 6914
+    },
+    {
+      "path": "tools/audit_cd1_issue.py",
+      "sha256": "7f2ffad928bfad73b58f032025de5a4a0a2797e733aa43d2d526af6efc6b964e",
+      "bytes": 12123
+    },
+    {
+      "path": "tools/build_reading_room_example.py",
+      "sha256": "6f4ea0bdd6e3db0de377e34e604c05d46e73e396fa38abf54575727890a62587",
+      "bytes": 13057
+    },
+    {
+      "path": "tools/build_reading_room_package.py",
+      "sha256": "c938b43d6c79c79ad85bdde33c8607e10b19ead733d10e35d294fd5dbcdbff31",
+      "bytes": 10358
+    },
+    {
+      "path": "tools/cd1_batch_core.py",
+      "sha256": "39fc2aeb8b8fb7094d334f44283a6f7b60c5ca55af6b878b32656861ea9e0f17",
+      "bytes": 8368
+    },
+    {
+      "path": "tools/check_cd1_second_article.py",
+      "sha256": "5f1e0afc289f618da71933f9915301c55e0157d9dbb2d70c5bf401ca921e838f",
+      "bytes": 20671
+    },
+    {
+      "path": "tools/close_cd1_february.py",
+      "sha256": "5ca8fb279576aac2e81a25383252cdda96e8947aeae04b39b922ea8a2e2d4132",
+      "bytes": 16906
+    },
+    {
+      "path": "tools/decode_cd1_paragraph.py",
+      "sha256": "958a25b59bdd04ac7789ffd889a5812db5d0c68102314afed313e6bd92ec4316",
+      "bytes": 7745
+    },
+    {
+      "path": "tools/inventory_cd1_processing.py",
+      "sha256": "0f607806d2273f3ed58c1e0031fe92759d13a8e951a1998fc83cda9ffe0a442d",
+      "bytes": 35878
+    },
+    {
+      "path": "tools/inventory_cd1_rtf.py",
+      "sha256": "8a9af46db3067459f84dffcec992d995b52166fe8e1360ecc9aebca969552e1b",
+      "bytes": 13393
+    },
+    {
+      "path": "tools/map_cd1_blocks.py",
+      "sha256": "189003a690bd69bc3ed1d7160e4a52c43878dc7c2a8b28e4ad4a3b154ea30f10",
+      "bytes": 15497
+    },
+    {
+      "path": "tools/map_cd1_images.py",
+      "sha256": "2ba560fa5fd9195500ceffe50c5ed9dc053645c3888d9e0df30344099b7571b1",
+      "bytes": 15304
+    },
+    {
+      "path": "tools/map_cd1_topic.py",
+      "sha256": "3fc694559b021861dd4846a90d16c037155c7ba691ca9ba6d3797184b71d8594",
+      "bytes": 11459
+    },
+    {
+      "path": "tools/pdf_restore/__init__.py",
+      "sha256": "e0cccbd29c821ce53539f86bed5e63464d9d054b465e267e2a55562e91e6dc7d",
+      "bytes": 64
+    },
+    {
+      "path": "tools/pdf_restore/build.py",
+      "sha256": "b563497190bb423c121ef4976857ab3cc3a5bc5d810a1c7b464709a79b8a15be",
+      "bytes": 25108
+    },
+    {
+      "path": "tools/pdf_restore/inventory.py",
+      "sha256": "314042f0cdac41477d62ea4e8d394024bda670fa353335edc759382a0d2717ad",
+      "bytes": 15085
+    },
+    {
+      "path": "tools/pdf_restore/package.py",
+      "sha256": "12b3b4d55504699908c267d173002fdd20adf783efc1e897d2b28cc462458f58",
+      "bytes": 8438
+    },
+    {
+      "path": "tools/pdf_restore/preview.py",
+      "sha256": "1383aea9ae6c35bc145703d52d67bc66ae988e8d1393bb1ffa0f780d9e7428a9",
+      "bytes": 4978
+    },
+    {
+      "path": "tools/prepare_cd1_editor.py",
+      "sha256": "9c6fddfacae60b930f1ff85b256e713683109c217ed686f18984d3e41c1a4f13",
+      "bytes": 22247
+    },
+    {
+      "path": "tools/prepare_cd1_graphics.py",
+      "sha256": "17faac16167987cb86e8fade37519c5cccdbf0e045ffeed63bf2b179e1ac0f15",
+      "bytes": 26238
+    },
+    {
+      "path": "tools/prepare_cd1_interview.py",
+      "sha256": "06ff8e898a64d3e3a126f7a6f28f48e4763b91b97252d986d8c4a64dd086bd32",
+      "bytes": 19347
+    },
+    {
+      "path": "tools/prepare_cd1_issue.py",
+      "sha256": "8397668fcbec113ed10977ee3efe52132917ea754f1096435c798c0a283329bd",
+      "bytes": 15314
+    },
+    {
+      "path": "tools/prepare_cd1_keyboard.py",
+      "sha256": "1b188ce64876dbbb7d824b64afc789450b748b4e3d2bc80495f4e6456db097a8",
+      "bytes": 22022
+    },
+    {
+      "path": "tools/recover_cd1_text.py",
+      "sha256": "77e965cee3361062991c11448392129f38ae27f8a7fb0eb3449c23f2abb49b4f",
+      "bytes": 15276
+    },
+    {
+      "path": "tools/reference/export.py",
+      "sha256": "14132373699029526da979dd4b1b10379da3ab8961752cc0c49daeeba175f66d",
+      "bytes": 24497
+    },
+    {
+      "path": "tools/reference/text.py",
+      "sha256": "4eaa3b863bc68f961c53ad6ee8018220df1d889e1d1c9775cb1579fce49fac10",
+      "bytes": 7357
+    },
+    {
+      "path": "tools/render_cd1_markdown.py",
+      "sha256": "1f4ed1ee3cf12b574c51803f6cae8e1dfd9c0d603cc82a66981463c80e01d37b",
+      "bytes": 10892
+    },
+    {
+      "path": "tools/storage_layout.py",
+      "sha256": "1a336346af7fddcd93e4956768e4719a858849a782a7eca221067ce9854ee9f5",
+      "bytes": 21699
+    },
+    {
+      "path": "tools/toc_snapshot.py",
+      "sha256": "0203d759542c86383a82a995dcb4183b38d108e87a12cc4b3ea834824cec96ca",
+      "bytes": 4597
+    },
+    {
+      "path": "tools/verify_cd1_match.py",
+      "sha256": "018ba376837ebf6ef13df7418f257f0965f8e043de462014918ba2739be0c75c",
+      "bytes": 7480
+    }
+  ],
+  "evidence_script": {
+    "path": "verify-native-r02.py",
+    "sha256": "29de17d224ae83fc6995e95dcee2903a21b92eb9532af6446c249aab196ac7b9",
+    "bytes": 9078
+  },
+  "limitations": [
+    "This local restore drill does not demonstrate recovery from a durable off-host backup.",
+    "The native article schema uses individual file pins in disposable exports. The object store retains the two page references and recipes.",
+    "Article text remains assistant source-compared with independent human proofreading pending."
+  ]
+}

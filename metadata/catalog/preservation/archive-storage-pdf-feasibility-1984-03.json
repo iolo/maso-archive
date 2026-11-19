@@ -1,0 +1,248 @@
+{
+  "trial": "March 1984 PDF migration feasibility",
+  "scope": "One historical feature assembly, PDF pages 14 through 37",
+  "issue": "1984-03",
+  "article_id": "scan-maso-1984-03-toc-0001",
+  "original_title": "특집 : 한글 명령 컴퓨터의 설계",
+  "archive_package": "archive/pdf/1984-03/packages/12-1984-03-feature",
+  "manifest_sha256": "2803526f78db1270b8d64848cc0213670b1da7c6a77cb6ef053920d471815308",
+  "source": {
+    "id": "pdf-maso-8403",
+    "path": "maso-pdf/maso-8403.pdf",
+    "sha256": "b8ebca5818419a1ba96be0dcf2d771a0c1bb0ec443ee3dbdb8cdb48f862b8215",
+    "bytes": 93362378
+  },
+  "method": [
+    "Verify the historical assembly with tools.pdf_restore.build.check_export and verify the donor PDF against its source pin.",
+    "Render each one-based PDF page once into a fresh scratch pages/ directory with pdftoppm -f N -l N -singlefile -scale-to 4000 -png.",
+    "Use each retained segment map with tools.pdf_restore.ocr.orient_image and pixel_box. Apply mapped exclusions before cropping. Check each recorded OCR input size and crop box.",
+    "Compare every saved region PNG by dimensions, color mode, decoded pixels and encoded bytes. Check coverage against every PNG in the package.",
+    "Run check_export on a scratch package populated with regenerated PNGs and original non-image files, including original ZIPs, manifests and OCR observations."
+  ],
+  "renderer": {
+    "historical_binary_sha256": [
+      "ad3659e9229f0609640db64611023130222f892a00706ea318af04a07326014a"
+    ],
+    "historical_version": "pdftoppm version 26.01.0",
+    "binary_sha256": "925ad4988c1fc776a829424094900473cd68d189fe8e84c15c1221ad01a0dbb7",
+    "version": "pdftoppm version 26.01.0",
+    "scale_to": 4000
+  },
+  "pillow_version": "12.1.1",
+  "segments": 5,
+  "pages": [
+    {
+      "path": "pages/page-014.png",
+      "sha256": "ec05000202538b33cab3173bdef59af12f4980a01ceac0e80ddb390181939afa",
+      "size_px": [
+        2829,
+        4000
+      ]
+    },
+    {
+      "path": "pages/page-015.png",
+      "sha256": "51299c42544d51c337d6d27a97806e8007187e9e590d950d15985aae24f371be",
+      "size_px": [
+        2829,
+        4000
+      ]
+    },
+    {
+      "path": "pages/page-016.png",
+      "sha256": "e4cca93379c7446024fff115a8be82032bc6205166aade6e50f864fefaf3f403",
+      "size_px": [
+        2829,
+        4000
+      ]
+    },
+    {
+      "path": "pages/page-017.png",
+      "sha256": "b9f2fe7ac1c2c3548460cf4dff2726a11b11696180f04f3fc071c046fb2274c4",
+      "size_px": [
+        2829,
+        4000
+      ]
+    },
+    {
+      "path": "pages/page-018.png",
+      "sha256": "b624930aa23346bb54d88fd298b55d4e693793d3c12f06d56e837e72448069ab",
+      "size_px": [
+        2829,
+        4000
+      ]
+    },
+    {
+      "path": "pages/page-019.png",
+      "sha256": "dc9c6f4d7330ddda0c33c4a3dee09e24ca2e95bbf87b6998f4b1fa4b5507abf0",
+      "size_px": [
+        2829,
+        4000
+      ]
+    },
+    {
+      "path": "pages/page-020.png",
+      "sha256": "305f5e9c62efdd2bd114a1ec6e48aa1d0d9c2f7ad9729cd8c38d9dd3f6f54b92",
+      "size_px": [
+        2829,
+        4000
+      ]
+    },
+    {
+      "path": "pages/page-021.png",
+      "sha256": "a3fa308d9b77a4bdf5ffa029fadf32b85dca9c335f47303da0065c729c8b88f5",
+      "size_px": [
+        2829,
+        4000
+      ]
+    },
+    {
+      "path": "pages/page-022.png",
+      "sha256": "8c3988417bd6f182eee603b5ab526246e45eaf46a01cb3995948a82c62c2dc17",
+      "size_px": [
+        2829,
+        4000
+      ]
+    },
+    {
+      "path": "pages/page-023.png",
+      "sha256": "4caa6da877f05cf874d8a3537707c58ebc9955f304676990aeffa3cbc79fe69a",
+      "size_px": [
+        2829,
+        4000
+      ]
+    },
+    {
+      "path": "pages/page-024.png",
+      "sha256": "3ff33854d883568c2694df6db5b92fca49e645c56a0ab8b01e8ac77c097ebad9",
+      "size_px": [
+        2829,
+        4000
+      ]
+    },
+    {
+      "path": "pages/page-025.png",
+      "sha256": "9f32bf00634ed27985f78970999db03cd3bbe898ad2caeae515ac8563f1a9acc",
+      "size_px": [
+        2829,
+        4000
+      ]
+    },
+    {
+      "path": "pages/page-026.png",
+      "sha256": "bab37708ece3cc50ba127b201b0676e842cf7e4cf90eda7e6e9e06614a767b73",
+      "size_px": [
+        2829,
+        4000
+      ]
+    },
+    {
+      "path": "pages/page-027.png",
+      "sha256": "ac64155cbfbed03b35735512aa5114b2522a1cc7b80270981c76d82ad37a10f9",
+      "size_px": [
+        2829,
+        4000
+      ]
+    },
+    {
+      "path": "pages/page-028.png",
+      "sha256": "3502013691e758c3a10c130a655b72537f5773248cb10189f7e1dfdeb295b262",
+      "size_px": [
+        2829,
+        4000
+      ]
+    },
+    {
+      "path": "pages/page-029.png",
+      "sha256": "37fa63f34dcfbc59fc2b66dbe220f314c31d5d6e1fa85c93043f920855510084",
+      "size_px": [
+        2829,
+        4000
+      ]
+    },
+    {
+      "path": "pages/page-030.png",
+      "sha256": "9d34389489c4bd5f04ef99e98c3e37db5023c7165b8040311387e5de2e3dffb1",
+      "size_px": [
+        2829,
+        4000
+      ]
+    },
+    {
+      "path": "pages/page-031.png",
+      "sha256": "85fd778b5525c964a88bb0037ae01dc4268a2bbc2a02bec0120124bad1ebb7a8",
+      "size_px": [
+        2829,
+        4000
+      ]
+    },
+    {
+      "path": "pages/page-032.png",
+      "sha256": "8c809ad00cb618427079114e9e53b821d2610842eef725b0d3ee3d34bc7f9de8",
+      "size_px": [
+        2829,
+        4000
+      ]
+    },
+    {
+      "path": "pages/page-033.png",
+      "sha256": "1ce572b12e54562a4e46a780e0b199ad48a8c3ea46be1e7f4eff7a86698f6580",
+      "size_px": [
+        2829,
+        4000
+      ]
+    },
+    {
+      "path": "pages/page-034.png",
+      "sha256": "a01fc879f0db8d28fef06da3e8d992c31d6641914119654924d423886386d95c",
+      "size_px": [
+        2829,
+        4000
+      ]
+    },
+    {
+      "path": "pages/page-035.png",
+      "sha256": "d62cf50863e8e2c6fa739c2f95a0e8fe8ee0efad5262f737abe2f1b7a70a6971",
+      "size_px": [
+        2829,
+        4000
+      ]
+    },
+    {
+      "path": "pages/page-036.png",
+      "sha256": "a7a03f4010537da8e230b4a15448434ce70d5997ce2812cf9666ad93282f1e9a",
+      "size_px": [
+        2829,
+        4000
+      ]
+    },
+    {
+      "path": "pages/page-037.png",
+      "sha256": "ab207fbb8624854da929fd2d85f7f813f3b9b4b98fe92c077c95d1811ad966c6",
+      "size_px": [
+        2829,
+        4000
+      ]
+    }
+  ],
+  "mapped_exclusions": 0,
+  "region_kinds": {
+    "byline": 1,
+    "caption": 30,
+    "code": 34,
+    "figure": 22,
+    "prose": 52,
+    "title": 10
+  },
+  "saved_regions": 149,
+  "ocr_input_geometry_matched": 127,
+  "pixel_matches": 149,
+  "encoded_byte_matches": 149,
+  "mismatches": [],
+  "historical_package_check": "pass",
+  "regenerated_package_check": "pass",
+  "scope_limits": [
+    "All retained OCR settings specify a 4000-pixel long edge.",
+    "The five segment maps contain no exclusion masks.",
+    "The scratch package reuses the original non-PNG files. This trial does not exercise rebuilding OCR observations, retiring ZIPs or recovering from independent storage."
+  ]
+}
