@@ -1,0 +1,36 @@
+{
+  "volume": "1984-03",
+  "toc_entry_id": "maso-1984-03-toc-0005",
+  "title": "기초 공작실 게임패들의 제작",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-03/packages/issue-whole-r01/articles/maso-1984-03-toc-0005/manifest.json",
+    "sha256": "9698040f18f933f3bf1cc8cfafde08d3578a01f6bdb8c288c384343d69388a3e",
+    "bytes": 16685
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-03/packages/whole-issue/0005.json",
+    "sha256": "deaae7ebe98822fa1fa13e50a07eb835afc472e692d5da7d02b31c03f94ee060",
+    "bytes": 12424
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "185994f8619c8fb3ad6b28155801eb1ca908adbf9d832fef3de95cd1ee0a2b7e",
+    "bytes": 11271
+  },
+  "native_manifest_sha256": "457a8f4b6546714c24bc57771c1be2c3d79bb4358a68675498d472aca44de004",
+  "zip_receipt": {
+    "path": "archive/scans/1984-03/evidence/storage-migration/articles/0005/zip-members.json",
+    "sha256": "94bb744f2dfef7fbce41a5fbd6586d92cdb48c20385d935e7c99922e9ce17b8c",
+    "bytes": 16735
+  },
+  "counts": {
+    "pages": 3,
+    "regions": 29,
+    "source_crops": 29,
+    "raw_ocr_records": 21,
+    "historical_containers": 1,
+    "verified_zip_members": 93
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}

@@ -7,3 +7,4 @@ Each entry records a checked article conversion and native rebuild.
 | 0001 | 특집 : 한글 명령 컴퓨터의 설계 | 150 | 1113 | [Article receipt](0001.json) |
 | 0003 | 추리력테스트 | 24 | 190 | [Article receipt](0003.json) |
 | 0004 | 모래시계 | 18 | 70 | [Article receipt](0004.json) |
+| 0005 | 기초 공작실 게임패들의 제작 | 29 | 93 | [Article receipt](0005.json) |
