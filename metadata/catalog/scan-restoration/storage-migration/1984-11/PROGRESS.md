@@ -26,3 +26,4 @@ Each entry records a checked article conversion and native rebuild.
 | 0021 | 어음 거래 관리 | 34 | 134 | [Article receipt](0021.json) |
 | 0022 | ISAM | 46 | 170 | [Article receipt](0022.json) |
 | 0023 | 비지캘크 한계의 극복 | 63 | 205 | [Article receipt](0023.json) |
+| 0024 | 텍스트 화일이란? | 115 | 870 | [Article receipt](0024.json) |

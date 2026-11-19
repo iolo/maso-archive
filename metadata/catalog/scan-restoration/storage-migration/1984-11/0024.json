@@ -1,0 +1,36 @@
+{
+  "volume": "1984-11",
+  "toc_entry_id": "maso-1984-11-toc-0024",
+  "title": "텍스트 화일이란?",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-11/packages/issue-r01/articles/maso-1984-11-toc-0024/manifest.json",
+    "sha256": "b484b930204ff12d4599b3994e1421774469a39c75deca33b5d78b3ef9a9db72",
+    "bytes": 82299
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-11/packages/whole-issue/0024.json",
+    "sha256": "fffa9824d8f9e0e3d50447d0e31526e5b821e65e6fcc283bac1e0a6ff36d71c3",
+    "bytes": 62014
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "df07e99e4eadebbb581d553c5ac16d13f5934a03519464060b2ff917714c999f",
+    "bytes": 44963
+  },
+  "native_manifest_sha256": "0ad0db7cc9e9297a66f7fca1445b528993989e918d00d52fc3f3d7fff9cec72f",
+  "zip_receipt": {
+    "path": "archive/scans/1984-11/evidence/storage-migration/articles/0024/zip-members.json",
+    "sha256": "5e438d9db4abdbd5a65651e844f7dd1f9506add8d4d20ae724babd024f44bcc2",
+    "bytes": 162668
+  },
+  "counts": {
+    "pages": 11,
+    "regions": 115,
+    "source_crops": 115,
+    "raw_ocr_records": 105,
+    "historical_containers": 3,
+    "verified_zip_members": 870
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}
