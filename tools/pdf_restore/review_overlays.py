@@ -12,6 +12,7 @@ from .image_covers import read
 from .inventory import ROOT, write_json
 from .legacy_variants import historical_path, lines
 from .page_store import render_frame
+from .ocr import pixel_box
 
 
 def encode(view, recipe):
@@ -26,6 +27,16 @@ def encode(view, recipe):
 
 def draw_boxes(frame, recipe):
     overview = frame.copy()
+    if recipe.get('annotate_before_resize'):
+        draw = ImageDraw.Draw(overview)
+        for label, bbox, kind in recipe['regions']:
+            box = pixel_box(bbox, overview.size)
+            color = recipe['figure_color'] if kind == 'figure' else recipe['outline']
+            draw.rectangle(box, outline=color, width=recipe['line_width'])
+            offset = recipe['label_offset']
+            draw.text((box[0] + offset, box[1] + offset), label, fill=recipe.get('text_color') or color)
+        overview.thumbnail(recipe['bounds'], Image.Resampling[recipe['resample']])
+        return overview
     overview.thumbnail(recipe['bounds'], Image.Resampling[recipe['resample']])
     draw = ImageDraw.Draw(overview)
     w,h = overview.size
@@ -45,9 +56,29 @@ def output_settings(path):
         return image.size, settings
 
 
+def march_map(frame, page, regions, size, encoding, bounds, scale):
+    # Different batches used different pen widths; accept exact encoded output only.
+    shapes = [b for b in bounds if fits(frame.size, b, size)]
+    styles = [(w, 'blue', 'red', None, 3) for w in (4, 5)]
+    styles += [(5, 'red', 'blue', 'red', 3), (5, 'red', 'red', 'red', 4)]
+    for width, figure, outline, text, offset in styles:
+        for shape in shapes:
+            recipe = dict(kind='region-overview', annotate_before_resize=True, page=page,
+                          long_edge=scale, bounds=list(shape), resample='LANCZOS', regions=regions,
+                          figure_color=figure, outline=outline, text_color=text,
+                          line_width=width, label_offset=offset, **encoding)
+            yield recipe
+
+
+def fits(original, bounds, target):
+    factor = min(1, bounds[0]/original[0], bounds[1]/original[1])
+    return all(abs(v*factor-t) < 1 for v, t in zip(original, target))
+
+
 def qualify(volume):
     hist = volume / 'evidence/storage-migration'
     files = {r['path']:r['sha256'] for r in lines(hist / 'legacy-inventory/files.jsonl')}
+    march = volume.name == '1984-03'
     maps = defaultdict(list)
     map_hashes = set()
     for name, sha in files.items():
@@ -61,13 +92,15 @@ def qualify(volume):
         for page in m['pages']:
             scope = p.parts[1], page['source_filename_number']
             regions = [(r['id'],r['bbox']) for r in m['regions'] if r['source_index']==page['source_index']]
+            if march:
+                regions = [(r['id'], r['bbox'], r['kind']) for r in m['regions'] if r['source_index'] == page['source_index']]
             pair = (page,regions)
             if pair not in maps[scope]:
                 maps[scope].append(pair)
     samples = defaultdict(dict)
     for name, sha in files.items():
         p = Path(name)
-        match = re.fullmatch(r'mapped-(\d+)(?:-r\d+)?\.(jpg|png)',p.name)
+        match = re.fullmatch(r'(?:mapped|map)-(\d+)(?:-r\d+)?(?:-overlay)?\.(jpg|png)',p.name)
         if match and name.startswith('restoration/'):
             samples[p.parts[1],int(match[1])][sha]=name
     result = {}
@@ -80,9 +113,11 @@ def qualify(volume):
             continue
         found = {}
         sizes = []
-        for script in (volume/'restoration'/batch).glob('*map*.py'):
+        for script in (volume/'restoration'/batch).glob('*.py' if march else '*map*.py'):
             body = script.read_text(errors='replace')
             sizes.extend((int(w),int(h)) for w,h in re.findall(r'overview\.thumbnail\(\(\s*(\d+)\s*,\s*(\d+)\s*\)',body))
+            if march:
+                sizes.extend((int(w),int(h)) for w,h in re.findall(r'(?:overlay|ov|over|preview)\.thumbnail\(\(\s*(\d+)\s*,\s*(\d+)\s*\)',body))
         for page,regions in maps[batch,number]:
             for scale in (6000, max(page['width_px'],page['height_px'])):
                 if len(found) == len(group):
@@ -92,7 +127,15 @@ def qualify(volume):
                         if sha in found:
                             continue
                         size,encoding = output_settings(historical_path(volume, name))
-                        for bounds in dict.fromkeys([*sizes,size,(size[0],2*size[1]),(2*size[0],size[1])]):
+                        bounds_options = list(dict.fromkeys([*sizes,size,(size[0],2*size[1]),(2*size[0],size[1])]))
+                        if march:
+                            for recipe in march_map(frame,page,regions,size,encoding,bounds_options,scale):
+                                with draw_boxes(frame,recipe) as overview:
+                                    if overview.size == size and hashlib.sha256(encode(overview,recipe)).hexdigest() == sha:
+                                        found[sha] = recipe
+                                        break
+                            continue
+                        for bounds in bounds_options:
                             recipe = dict(kind='region-overview',page=page,long_edge=scale,bounds=list(bounds),
                                           resample='BICUBIC',outline='red',line_width=2,text_color='blue',
                                           regions=regions,**encoding)

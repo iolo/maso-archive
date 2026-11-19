@@ -5,6 +5,7 @@ from hashlib import sha256
 from io import BytesIO
 import json
 from pathlib import Path
+from tempfile import TemporaryDirectory
 
 from PIL import Image
 
@@ -20,7 +21,7 @@ def encoded_hash(image):
     return sha256(stream.getbuffer()).hexdigest()
 
 
-def verify(volume):
+def verify(volume, cached_only=False):
     history = volume / 'evidence/storage-migration'
     work = ROOT / 'work/scan-restoration' / (volume.name + '-migration') / 'verified-frames'
     work.mkdir(parents=True, exist_ok=True)
@@ -36,6 +37,8 @@ def verify(volume):
     for key, operations in groups.items():
         token = sha256(json.dumps([key, operations],sort_keys=True).encode()).hexdigest()
         cache = work / (token + '.json')
+        if not cache.exists() and cached_only:
+            continue
         if not cache.exists():
             matched = {}
             frame = json.loads(key)
@@ -51,11 +54,18 @@ def verify(volume):
                             clean.close()
             write_json(cache, matched)
         qualified.update(read(cache))
-    write_json(history / 'verified-frames.json', qualified)
+    # A checkpoint can be used while the remaining frame groups are verified.
+    target = history / ('verified-frames-checkpoint.json' if cached_only else 'verified-frames.json')
+    with TemporaryDirectory(dir=history) as tmp:
+        staged = Path(tmp) / target.name
+        write_json(staged, qualified)
+        staged.replace(target)
     print(volume.name, len(qualified), 'byte-exact historical PNGs from', len(frames), 'pixel matches',flush=True)
 
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('date',choices=('1984-03','1984-11'))
-    verify(ROOT / 'archive/scans' / parser.parse_args().date)
+    parser.add_argument('--cached-only', action='store_true')
+    args = parser.parse_args()
+    verify(ROOT / 'archive/scans' / args.date, args.cached_only)

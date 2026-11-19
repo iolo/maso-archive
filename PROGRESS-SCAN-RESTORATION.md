@@ -14,6 +14,22 @@ restoration. All 137 matched independently preserved August files by SHA-256.
 The source pins are recorded in March's `evidence/storage-migration/incident-sources.json`.
 The August restoration was read only.
 
+The first archive-wide retirement moved 16,364 March and 10,613 November
+historical paths into the reversible local rollback. No historical OCR ZIP
+remains in either scan archive. The archive audit reconciled every original
+media path with either a live file or a retirement entry. At this checkpoint
+8,499 March and 2,488 November historical image paths still awaited conversion.
+November also has 19 original browser screenshots documenting earlier volunteer
+reader reviews. The [March audit](metadata/catalog/scan-restoration/storage-migration/1984-03/media-cutover.json)
+and [November audit](metadata/catalog/scan-restoration/storage-migration/1984-11/media-cutover.json)
+record current physical coverage.
+
+Independent renders reproduced 290 March native annotation views, 221 March
+source-row comparison boards and 259 November labeled page overviews. The
+geometry and review labels remain in the archive. A replay from the recorded
+bindings matched samples of the retired PNG frames, annotated views and JPEG
+plates. The image restoration regression suite passed all 87 checks.
+
 The existing whole-scan exports passed the native volume checker against the
 original closeout manifest for each volume. Regenerating the selected article
 images from the canonical JPEGs reproduced all 2,065 March crops across 38

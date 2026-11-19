@@ -1,0 +1,28 @@
+{
+  "volume": "1984-11",
+  "step": "archive-media-cutover",
+  "historical_inventory": {
+    "path": "archive/scans/1984-11/evidence/storage-migration/legacy-inventory/manifest.json",
+    "sha256": "5ed381b402017b0a45ba190809e90ef294dfbbe65b93e3974f8d3fd18fb59bf5",
+    "bytes": 254
+  },
+  "retirement": {
+    "path": "archive/scans/1984-11/evidence/storage-migration/retirement.json",
+    "sha256": "9cc411af0cdef4725a7afe20c946dbac21d0aa07202d6b4bb92bc21adc9c5983",
+    "bytes": 2089127
+  },
+  "remaining_media": {
+    "path": "archive/scans/1984-11/evidence/storage-migration/remaining-media.json",
+    "sha256": "dd36a4856a81317e19a963116dab0ecc7a07c1e5d0b5b1d4c0c48dc443ee6b1b",
+    "bytes": 487533
+  },
+  "canonical_source_images": 246,
+  "retired_paths": 10613,
+  "historical_containers_remaining": 0,
+  "original_browser_captures": 19,
+  "unconverted_paths": 2488,
+  "unconverted_distinct_images": 2128,
+  "unconverted_by_directory": {
+    "restoration": 2488
+  }
+}

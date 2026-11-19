@@ -59,12 +59,16 @@ def binding_index(volume):
         for row in read(intake)['images']:
             sources[row['sha256']] = dict(kind='intake-view', recipe=project_pin(intake), path=row['path'])
     historical_frames = history / 'verified-frames.json'
+    if not historical_frames.is_file():
+        historical_frames = history / 'verified-frames-checkpoint.json'
     if historical_frames.exists():
         for sha, frame in read(historical_frames).items():
             sources.setdefault(sha, frame)
-    overlays = history / 'region-overviews.json'
-    if overlays.exists():
-        sources.update(read(overlays))
+    for name in ('region-overviews.json', 'page-thumbnails.json'):
+        path = history / name
+        if path.exists():
+            for sha, binding in read(path).items():
+                sources.setdefault(sha, binding)
     # The earlier March supplemental edition also copied preserved PDF packages.
     # Bind those exact bytes to their existing independent PDF archive.
     if volume.name == '1984-03':
@@ -77,7 +81,7 @@ def binding_index(volume):
     if incident.exists():
         sources.update(read(incident))
     derived = {}
-    for name in ('jpeg-plates-v2.json', 'png-details.json', 'interrupted-images.json'):
+    for name in ('jpeg-plates-v2.json', 'png-details.json', 'detail-strips.json', 'row-boards.json', 'native-overlays.json', 'interrupted-images.json'):
         if (history / name).exists():
             derived.update(read(history / name))
     while True:
@@ -121,7 +125,7 @@ def regenerate(binding, target):
                 if binding.get('strip_metadata'):
                     image.info.clear()
                 image.save(target, format='PNG')
-    elif kind in ('jpeg-plate', 'review-plate'):
+    elif kind in ('jpeg-plate', 'review-plate', 'native-overlay', 'row-board'):
         from PIL import Image
         from .review_jpeg_geometry import jpeg_bytes
         with TemporaryDirectory(dir=target.parent) as temp:
@@ -131,7 +135,17 @@ def regenerate(binding, target):
                 raise ValueError('Historical review plate parent differs')
             with Image.open(parent) as image:
                 with image.convert('RGB') as rgb:
-                    target.write_bytes(jpeg_bytes(rgb, binding['recipe']))
+                    if kind == 'native-overlay':
+                        from .native_overlays import render
+                        target.write_bytes(render(rgb, binding['recipe']))
+                    elif kind == 'row-board':
+                        from .row_boards import render
+                        target.write_bytes(render(rgb, binding['recipe']))
+                    else:
+                        target.write_bytes(jpeg_bytes(rgb, binding['recipe']))
+    elif kind == 'page-thumbnail':
+        from .page_thumbnails import render
+        target.write_bytes(render(binding))
     elif kind == 'region-overview':
         from .review_overlays import draw_boxes, encode as encode_overview
         with render_frame(binding['page'],binding['long_edge'],[]) as source:
@@ -176,7 +190,8 @@ if __name__ == '__main__':
     parser.add_argument('--output', required=True, type=Path)
     args = parser.parse_args()
     volume = ROOT / 'archive/scans' / args.volume
-    result = catalog(volume)
+    index = volume / 'evidence/storage-migration/image-bindings.json'
+    result = read(index) if args.restore and index.exists() else catalog(volume)
     if args.restore:
         record, = [r for r in result['assets'] if args.restore in r['paths']]
         restore(record, args.output)
