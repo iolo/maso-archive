@@ -13,6 +13,13 @@ resource graph has a separate review frame with its own coordinates.
 This check covers the selected article images. Conversion of the native
 records, volume assembly and retirement of older variants are separate steps.
 
+November's editorial and two-segment integrated software article passed the
+native package checker after rebuilding from the compact archive. Each old OCR
+ZIP member was compared with its loose file. The migrated articles preserve
+individual OCR files, source geometry, reviewed readings and segment records.
+The work exports contain generated crops. Their compact archive inputs contain
+text and metadata only.
+
 ## December 1983 volume
 
 On November 19 the local volunteer reader was built from `issue-r18`. Its

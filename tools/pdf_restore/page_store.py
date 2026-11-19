@@ -173,6 +173,9 @@ def materialize(folder, output, cache):
 def rebuild(manifest_path, output, cache):
     """Rebuild an accepted article and publish only the recorded native result."""
     manifest = read(manifest_path)
+    if manifest['profile'] == 'native-jpeg-regions-v1':
+        from .native_page_store import rebuild as rebuild_native
+        return rebuild_native(manifest_path, output)
     if manifest['profile'] != 'jpeg-region-crops-v1':
         raise ValueError('Expected a shared page-store article manifest')
     folder = safe_path(ROOT, manifest['article_directory'])

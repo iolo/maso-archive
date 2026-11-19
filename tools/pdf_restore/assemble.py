@@ -351,11 +351,17 @@ def check_assembly(folder, package, *, preview=False):
     for name, value in [('article.txt', article)] + ([('listing.txt', listing)] if listing else []):
         if (folder / name).read_bytes() != value:
             raise ValueError('Assembly reading download differs from original segments')
-    with zipfile.ZipFile(folder / 'raw-ocr.zip') as archive:
-        if archive.namelist() != raw_names(expected, recipe, folder) or any(
-                archive.read(name) != safe_path(folder, name).read_bytes() for name in archive.namelist()):
-            raise ValueError('Assembly raw archive differs from original segment bytes')
-    expected['downloads'] = [pin(folder, name) for name in ['article.txt'] + (['listing.txt'] if listing else []) + ['raw-ocr.zip']]
+    downloads = ['article.txt'] + (['listing.txt'] if listing else [])
+    members = raw_names(expected, recipe, folder)
+    if any(d['path'] == 'raw-ocr.zip' for d in package['downloads']):
+        with zipfile.ZipFile(folder / 'raw-ocr.zip') as archive:
+            if archive.namelist() != members or any(
+                    archive.read(name) != safe_path(folder, name).read_bytes() for name in members):
+                raise ValueError('Assembly raw archive differs from original segment bytes')
+        downloads.append('raw-ocr.zip')
+    elif (folder / 'raw-ocr.zip').exists() or any(not safe_path(folder, name).is_file() for name in members):
+        raise ValueError('Loose assembly evidence differs from retained segment files')
+    expected['downloads'] = [pin(folder, name) for name in downloads]
     if package != expected:
         raise ValueError('Assembly article projection differs from original segments')
     if preview:
