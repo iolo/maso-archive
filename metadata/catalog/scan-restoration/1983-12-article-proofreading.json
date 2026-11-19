@@ -85,6 +85,31 @@
       "text_blocks": 42,
       "figures": 6,
       "review": "Compared the three-page body and pull quote, including the sentence continued from page 17 below the page 18 banner. The start/data/parity/stop-bit list crosses columns. All six bit rates (300 through 9600 bps), all four handshaking methods and all four waveform captions are present. Diagrams 3-1 and 3-2 respectively show the rejected and accepted two-stop-bit examples. Faint lettering in the illustration on page 18 remains image evidence."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0004",
+      "title": "키보드의 동작원리와 인터페이스",
+      "native_manifest_sha256": "76912249caf062b5e1f4e90b3d151dd25ea16dc608f5ad52e26a99983492ee33",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-020.jpg",
+          "sha256": "b462831929a71c55b9f7ab3f6669f400a7be6bd00f37083aa02698a11a64151b",
+          "bytes": 7513591
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-021.jpg",
+          "sha256": "6ed4e19a94cd67f00704c0add86c2b392d33bd965787a941df4d31637d3a0fd6",
+          "bytes": 8605126
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-022.jpg",
+          "sha256": "e01febca27988cf3b24f09d450540cd33b03dd64b9a6cbb332c85956b716c4c5",
+          "bytes": 6223681
+        }
+      ],
+      "text_blocks": 38,
+      "figures": 4,
+      "review": "Compared the title, joint credit, pull quote, switch types, rollover discussion and seven numbered operating sections with all three printed pages. Checked the switch-lifetime figures across the 20–21 page break, the 8048 reference, the four positions of the ghost-key diagram and the final rising/falling-edge terminology. Both decorative images and both diagrams are accounted for."
     }
   ]
 }
