@@ -1220,6 +1220,36 @@
       "text_blocks": 34,
       "figures": 2,
       "review": "Compared the three pages, the two halves of the opening photograph, the key instructions, the four-line worked example and the two-column program. The example displays 12, then 10 after replacing 5 with 3. It prints C? beside a gloss naming D. Checked the 35 DATA values against the 768–802 range and all 26 A–Z dispatch targets. Three final keyword characters on page 175 are cut off and remain bracketed."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0041",
+      "title": "VisiCalc 활용 2",
+      "native_manifest_sha256": "765367f87e427e4d013a0eae03b259f5956cd03bd498753cb7165d3309b6a70b",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-177.jpg",
+          "sha256": "3103f9d66afd3fc8370d05485aabe6f6b0cfa101a199d8f04509bb755474fad7",
+          "bytes": 6958606
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-178.jpg",
+          "sha256": "84cf54011132c857fdc4295057cc2a250b7fb5309e9d58e19043afc84c9e100a",
+          "bytes": 6626175
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-179.jpg",
+          "sha256": "01fd5f98b1134ee9b41f46515940841bcecb3bb0b0061415f8aa9d5c7e8a0a8d",
+          "bytes": 6337335
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-180.jpg",
+          "sha256": "dcd357bca0704f59e7e8a3443e979a1977574c3400ee6ee1aaeaaca6dbacbc00",
+          "bytes": 5983747
+        }
+      ],
+      "text_blocks": 291,
+      "figures": 9,
+      "review": "Compared the Korean inventory, eight worksheet printouts and the three lessons on pages 177–180. Independently recalculated all nine product rows in each of the four populated reports, including sales amounts and whole-won rounding. Baseline totals are 77141, 3857.05 and 73283.95. The changed inputs yield 78794, 3939.7 and 74854.3. The instruction for E17 still cites D7.D15 in print. The instruction labeled A6 refers to E16."
     }
   ]
 }
