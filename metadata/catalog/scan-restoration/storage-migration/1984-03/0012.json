@@ -1,0 +1,36 @@
+{
+  "volume": "1984-03",
+  "toc_entry_id": "maso-1984-03-toc-0012",
+  "title": "당신도 암산왕",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-03/packages/issue-whole-r01/articles/maso-1984-03-toc-0012/manifest.json",
+    "sha256": "21104927a3883bbf1b5cd0a5bfd7a3d290d6451cbb2144caa8867ca255ba3fb4",
+    "bytes": 10365
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-03/packages/whole-issue/0012.json",
+    "sha256": "372b65adfa67d7222661c5a49f07868eb520a72c1bb729969c4e3dfe8bcc1152",
+    "bytes": 8509
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "2ad6ec53116dde96d9788e39c5ca5f35f168bf292a462526884f413c12bd40cd",
+    "bytes": 6204
+  },
+  "native_manifest_sha256": "1d251df7b330f57fafe97612295c69659fce6130c7aa7aeb7c898f3b2cd444f6",
+  "zip_receipt": {
+    "path": "archive/scans/1984-03/evidence/storage-migration/articles/0012/zip-members.json",
+    "sha256": "277188e131fe7b7a24ad4d1d3cbd96e0b5f5446bc1bce88f984849d8a631860f",
+    "bytes": 9880
+  },
+  "counts": {
+    "pages": 2,
+    "regions": 14,
+    "source_crops": 14,
+    "raw_ocr_records": 13,
+    "historical_containers": 1,
+    "verified_zip_members": 54
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}
