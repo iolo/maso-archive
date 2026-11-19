@@ -1,0 +1,36 @@
+{
+  "volume": "1984-11",
+  "toc_entry_id": "maso-1984-11-toc-0009",
+  "title": "배고픈 거미",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-11/packages/issue-r01/articles/maso-1984-11-toc-0009/manifest.json",
+    "sha256": "c8b50784dc254a922036b3147c40e3ebb129b5a293434b08e6c4f86b429b5120",
+    "bytes": 9841
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-11/packages/whole-issue/0009.json",
+    "sha256": "57016eec6ac84f586146cff7e7f64668bbd9b77a738d6a24dd31de6be303b3e5",
+    "bytes": 7998
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "76f0b16b4c6720f35f18f80aff3e596315f1f199507c9601d49d1577403a159b",
+    "bytes": 6907
+  },
+  "native_manifest_sha256": "0df1baaebac1f93593d540fa140698a9f0a2590b9d0168e0bedd9b1bc37459d4",
+  "zip_receipt": {
+    "path": "archive/scans/1984-11/evidence/storage-migration/articles/0009/zip-members.json",
+    "sha256": "45966620b14bad85b6e0d1877795b113af707ea2fb6077bbc5369f66d1adbca5",
+    "bytes": 9325
+  },
+  "counts": {
+    "pages": 3,
+    "regions": 14,
+    "source_crops": 14,
+    "raw_ocr_records": 12,
+    "historical_containers": 1,
+    "verified_zip_members": 51
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}
