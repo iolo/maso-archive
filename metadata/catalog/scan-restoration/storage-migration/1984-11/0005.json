@@ -1,0 +1,36 @@
+{
+  "volume": "1984-11",
+  "toc_entry_id": "maso-1984-11-toc-0005",
+  "title": "3차원 우주전쟁",
+  "step": "article-migration-and-native-rebuild",
+  "historical_manifest": {
+    "path": "archive/scans/1984-11/packages/issue-r01/articles/maso-1984-11-toc-0005/manifest.json",
+    "sha256": "8f1a7427140bc25c312bb1ac9325945bfce45e452b83b069ca67818e1f72fc1a",
+    "bytes": 11734
+  },
+  "descriptor": {
+    "path": "archive/scans/1984-11/packages/whole-issue/0005.json",
+    "sha256": "5a3563c721798b87690ea1a1cceb30a6931fd951cbcece34affd45657b5ed0f8",
+    "bytes": 9550
+  },
+  "geometry": {
+    "path": "geometry.json",
+    "sha256": "982a05e2fa503218b6789d320421132aa251e17994ed5db0934532ecdf615526",
+    "bytes": 9343
+  },
+  "native_manifest_sha256": "ecfa68bc258314125f6ddf2588e804102621a23bafa1e86d91cf86027a36024d",
+  "zip_receipt": {
+    "path": "archive/scans/1984-11/evidence/storage-migration/articles/0005/zip-members.json",
+    "sha256": "f1dfb66ccde567a10f2439507a6520a1eb50d50accbfc449b5cc3458359fb0bb",
+    "bytes": 11326
+  },
+  "counts": {
+    "pages": 5,
+    "regions": 16,
+    "source_crops": 16,
+    "raw_ocr_records": 15,
+    "historical_containers": 1,
+    "verified_zip_members": 62
+  },
+  "verification": "Historical source pixels, article text, ordering, figures, original OCR, review qualifications and native package checks passed."
+}
