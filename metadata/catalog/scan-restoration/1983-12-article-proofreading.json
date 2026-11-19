@@ -1055,6 +1055,26 @@
       "text_blocks": 26,
       "figures": 2,
       "review": "Checked the time display SAT NOV 19 3:16:58 PM, the card photograph, slot range 1–7 and four-line BASIC example. The three printed output examples use %, &, and a blank respectively. The Mountain Computer example prints 16;32;55.000. SCREEN continues into the right column before DO AT. The bookstore advertisement starts below the signed end of the article."
+    },
+    {
+      "toc_entry_id": "maso-1983-12-toc-0055",
+      "title": "편집을 마치고",
+      "native_manifest_sha256": "4a3e60d9ec151799a3db989c5e9081c0f3801eac362045f0e987982daf181fb4",
+      "reference_pages": [
+        {
+          "path": "archive/scans/1983-12/pages/page-231.jpg",
+          "sha256": "7c698eb615bdd6c9510c5e19caaf9db41a9977763b21f8a3fce6d15b87857c79",
+          "bytes": 9036600
+        },
+        {
+          "path": "archive/scans/1983-12/pages/page-232.jpg",
+          "sha256": "2ccbe5d63a37100874ac75a6102d73d5949df6d23033fc7dd140e1038349dde4",
+          "bytes": 8808475
+        }
+      ],
+      "text_blocks": 45,
+      "figures": 1,
+      "review": "Compared all eight signed editorial notes and the winter scene with pages 231–232, including the middle-to-right column transitions on both pages and the colophon boundary. The final writer signs 瑛. On page 232 the quotation reads 장총메고 and the staff description ends 하드스텦이다 with a printed final ㅍ. Both readings were corrected from the scan."
     }
   ]
 }
