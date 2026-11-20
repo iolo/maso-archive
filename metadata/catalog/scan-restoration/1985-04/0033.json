@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-04/packages/whole-issue/0033.json",
+    "sha256": "6e0a1dd1358e5bbb39b782a561db048272b3d3f6d28d8aff0ad34f2ccc59e693",
+    "bytes": 20572
+  },
+  "title": "왼쪽 오른쪽으로 펼쳐라",
+  "toc_entry_id": "maso-1985-04-toc-0033",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/articles/0033/map.json",
+    "sha256": "0130dd8a9d450beaf3a2d1528a6b0ba4bd986367a26b39e17debda91e2a5ead7",
+    "bytes": 13288
+  },
+  "reading": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/articles/0033/reading.json",
+    "sha256": "40d9c546251bef63e1fb7efda5fece29ad5e853e2f3cca05e23a90c38019d406",
+    "bytes": 28064
+  },
+  "native_manifest_sha256": "91dc82f887c8b4f0ef1952767c109441986470c92d3f2594b9ec51ad41a8744a",
+  "independent_matching_files": 86
+}
