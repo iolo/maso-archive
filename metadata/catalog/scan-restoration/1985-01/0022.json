@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-01/packages/whole-issue/0022.json",
+    "sha256": "b54e98195106187299028a086ebca16474307762caf3115b2c94c02b51c560b6",
+    "bytes": 138363
+  },
+  "title": "CP/M 입문",
+  "toc_entry_id": "maso-1985-01-toc-0022",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0022/map.json",
+    "sha256": "4bb727547f9f19cd7b740800c3292b1ff506081847ac621638b7d1db4834b424",
+    "bytes": 59127
+  },
+  "reading": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0022/reading.json",
+    "sha256": "fc5ad456228012a6ea39bd0b277948e06a7cbdbd78c1876a73ce3660542fd862",
+    "bytes": 90308
+  },
+  "native_manifest_sha256": "4a7fbf709594899eeca3b0fdcbeb49e554c4ba5d7bfb0b96e347a6be06819b96",
+  "independent_matching_files": 594
+}

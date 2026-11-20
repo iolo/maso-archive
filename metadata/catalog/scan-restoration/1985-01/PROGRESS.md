@@ -35,6 +35,7 @@ The [opening inventory](inventory.json) records all 246 scans and 34 contents id
 | [0016](0016.json) | 스타 트랙 퍼즐 | 117–131 | Four listings, full hex dump, both portrait banks and all separately printed machine-code bytes checked. | 254 |
 | [0017](0017.json) | 사과 서리 | 132–135 | Checked 231 MSX BASIC lines, 33 control targets and two 27-by-16 stages with 14 apples each. | 74 |
 | [0032](0032.json) | 정보 레이다 | 139–147 | 24 domestic and five overseas reports with six photographs and four cross-column or page continuations. | 298 |
+| [0022](0022.json) | CP/M 입문 | 214–223 | Reviewed memory, console and file operations, both matching sectors and both file control blocks. | 594 |
 
 ## Other restored material
 
