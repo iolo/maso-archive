@@ -23,3 +23,4 @@ The [monthly contest rules](unlisted-monthly-software-contest.json) on 139, [ill
 | [0015](0015.json) | 맨 아래칸 | 32–33 | Restored both MSX tip columns and the 100-line CAR RACE listing, with a review note for the printed car glyph. | 37 |
 | [0004](0004.json) | 언제나 이 컬럼부터 입력이 힘드십니까? | 18–20 | Checked the three platform listings, all seven sample checksums, and the printed 6502 operand discrepancy. | 121 |
 | [0005](0005.json) | 애독자 광장 | 21–23 | Read seven signed reader letters, both editorial replies, and their continuations across all three folios. | 112 |
+| [0006](0006.json) | QA | 24–27 | Read seven exchanges, checked the eight encoded message bytes, and transcribed both 256-cell memory maps. | 156 |
