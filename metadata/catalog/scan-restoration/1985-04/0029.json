@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-04/packages/whole-issue/0029.json",
+    "sha256": "c65c02098f1363cac638b1ed5bfbdcda3a530c1a7e455adb244819dcaf2b82f9",
+    "bytes": 32411
+  },
+  "title": "알려지지 않은 Z-80 명령어의 활용방법",
+  "toc_entry_id": "maso-1985-04-toc-0029",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/articles/0029/map.json",
+    "sha256": "4bd88ea80f28b3e4d77054c9554da7bc358b89cf4d0cccc3bac5162b596819a4",
+    "bytes": 18420
+  },
+  "reading": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/articles/0029/reading.json",
+    "sha256": "f67114ed4d73376a388713af47837777854d8205d8d53468511968a09e89274a",
+    "bytes": 31546
+  },
+  "native_manifest_sha256": "3d7a35057f0ff669f70b349ac4dbf4d1a6bc59ab696be9221a35bd0b8624e06d",
+  "independent_matching_files": 137
+}
