@@ -40,3 +40,5 @@ The [source extent pass](source-accounting.json) located all 33 cataloged articl
 [Folios 48–49](0003-folios-48-49.json) cover the end of KEY-BEEP, two alphabet programs, the mini organ, base conversion, PIANO II, DRAGON ATTACK, graphics inversion and the start of CHECKSUM EDITOR. KEY-BEEP prints 43 hex pairs but loops 44 times. The mini-organ keyboard string has inferred spaces at a line wrap. The piano table preserves all seven printed key and note pairs.
 
 [Folios 50–51](0003-folios-50-51.json) finish the checksum editor and preserve both racing games, disk graphics, Shell sort, the Möbius diagram, the autostart address legend, Little Star and the editors’ gift. Verified the checksum example and all 42 notes in Little Star. Its heading names 안 미영 and its prose names 안 미경. The gift’s printed graphics characters have visual transcriptions and retain their scan geometry for review.
+
+[Folio 52](0003-folio-52.json) opens the printed entrant register. Restored entries 1–90 with each number, name, computer, title and classification in a separate table cell. The caption gives 678 entrants as of December 5. The remaining register pages continue from entry 91.
