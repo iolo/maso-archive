@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-04/packages/whole-issue/0025.json",
+    "sha256": "359c82f8dd88300966234781453e12702d764af49ecd8af4784d326641eb9cbe",
+    "bytes": 31007
+  },
+  "title": "POINT",
+  "toc_entry_id": "maso-1985-04-toc-0025",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/articles/0025/map.json",
+    "sha256": "07ff890bc5d146d625326b02ea63374249273d6ad4d7b47bf62d91ce676f2187",
+    "bytes": 20411
+  },
+  "reading": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/articles/0025/reading.json",
+    "sha256": "44c3303f99ab6595eabac8d2832e7b3bc2a58622bd7473cde79dd89ba36475e6",
+    "bytes": 41368
+  },
+  "native_manifest_sha256": "2de4d0d00e707a9dc6b0b0b46bd9f3034f141a9f54dbc232f173560e35bfe0cb",
+  "independent_matching_files": 133
+}
