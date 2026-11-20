@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-04/packages/whole-issue/0031.json",
+    "sha256": "02ac8fe3411587dd604277f216df57e3d6ef373fffd5942fb3fcdb58bce1c360",
+    "bytes": 22694
+  },
+  "title": "함수 그래프 II",
+  "toc_entry_id": "maso-1985-04-toc-0031",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/articles/0031/map.json",
+    "sha256": "34f676eeb7b3fca2d0425df07bb2b62e5c2629003b63a2e9518495accab16115",
+    "bytes": 12937
+  },
+  "reading": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/articles/0031/reading.json",
+    "sha256": "d24c8068a90cccbaedca938e3af407bc71a601d55783a69177e9588ba18904e9",
+    "bytes": 28036
+  },
+  "native_manifest_sha256": "e13302544cab542dfcbad38680f0630c2e2f50347b62c72819c2fbca39357a41",
+  "independent_matching_files": 97
+}
