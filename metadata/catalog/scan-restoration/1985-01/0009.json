@@ -1,7 +1,7 @@
 {
   "article": {
     "path": "archive/scans/1985-01/packages/whole-issue/0009.json",
-    "sha256": "b55b8c0f1f800e9225d9f9dc93b1f742968bdf27f54bcfb686a8cae0d9788288",
+    "sha256": "82b5437c114a5549b0c7099adc252905fc60d17d9922017cacee410b72a475d9",
     "bytes": 62327
   },
   "title": "함수 그래프",
@@ -15,9 +15,9 @@
   },
   "reading": {
     "path": "archive/scans/1985-01/restoration/whole-issue/articles/0009/reading.json",
-    "sha256": "219d656f0a1c8274b3a080dac65eafb6f1d3cd5ff01d7fae0f7a9195857096fb",
-    "bytes": 51450
+    "sha256": "982fb700aec44d503afb7dad1e6a9cbd7224dee51087cb939f9ef9b08883ac29",
+    "bytes": 51468
   },
-  "native_manifest_sha256": "40f8e77eb1448c3df68347d1f5864592cbe78870ae225320dc614c96da2aae5c",
+  "native_manifest_sha256": "4fd1a1bbec67d6d2d04278b059ed244d145f19b027190c779cbb1602bb1aba49",
   "independent_matching_files": 266
 }
