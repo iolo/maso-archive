@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1984-04/packages/whole-issue/0029.json",
+    "sha256": "4843edb1f68bdfaadf946a3a59c665df772ea4cbb66a3b8269f16da896ed540d",
+    "bytes": 65394
+  },
+  "title": "UNIX",
+  "toc_entry_id": "maso-1984-04-toc-0029",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0029/map.json",
+    "sha256": "a566e94a73434dff2b34fe148c2027ca53307d87517fd10ae915324fbc76bbb7",
+    "bytes": 45765
+  },
+  "reading": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0029/reading.json",
+    "sha256": "a36d7a19c8c5f8192bcd2eca0996f266c2386f4b284f1afc3ed092382fc0245d",
+    "bytes": 92878
+  },
+  "native_manifest_sha256": "64d2b6ce2fd63def584d1b26b822b6621b68a95c2f72ac981de86d32d79cc568",
+  "independent_matching_files": 299
+}
