@@ -1,0 +1,38 @@
+{
+  "volume": "1985-01",
+  "toc_entry_id": "maso-1985-01-toc-0001",
+  "reading": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/revisions/0001-feature-163-167/review-163-167.json",
+    "sha256": "8f4105ecc8cdc719676b953047f6cfcf4d5b56858568217397eea8874cbf84a1",
+    "bytes": 17967
+  },
+  "observations": [
+    {
+      "path": "archive/scans/1985-01/restoration/whole-issue/revisions/0001-feature-163-167/ocr-166/observations.json",
+      "sha256": "3bf4a59dbd85179e3d2231f91fffde4eee961aa55ce944d74ac850b8bbfb88af",
+      "bytes": 4488
+    },
+    {
+      "path": "archive/scans/1985-01/restoration/whole-issue/revisions/0001-feature-163-167/ocr-167/observations.json",
+      "sha256": "544fec6106f1146a72502497777ac53ed1698cd55cdaa4864771f79873ea38b7",
+      "bytes": 4488
+    },
+    {
+      "path": "archive/scans/1985-01/restoration/whole-issue/revisions/0001-feature-163-167/ocr-168/observations.json",
+      "sha256": "19c27f6ee14a81a104b44c5d2c51462376c564a7e2b4cdd6c8efbd07712fd586",
+      "bytes": 4490
+    },
+    {
+      "path": "archive/scans/1985-01/restoration/whole-issue/revisions/0001-feature-163-167/ocr-169/observations.json",
+      "sha256": "76e425385740497ca30c138c6e404474460c64cec49cf566d73d0346f066de39",
+      "bytes": 4488
+    },
+    {
+      "path": "archive/scans/1985-01/restoration/whole-issue/revisions/0001-feature-163-167/ocr-170/observations.json",
+      "sha256": "e6e40958b142a7fa20ec6819ca37379e94b8f80e2fd7f3c342aa3306eab0e4fa",
+      "bytes": 6942
+    }
+  ],
+  "reviewed_regions": 17,
+  "article_package_verified": false
+}
