@@ -120,3 +120,5 @@ The [full BASIC and machine-language feature](0001.json) combines all 28 folios.
 ## Final Apple machine-language installment, folios 182–191
 
 [Folios 182–184](0002-folios-182-184.json) preserve the illustrated title page, recap of three earlier installments, and the paddle, joystick and button explanations. The register table identifies PREAD at $FB1E. The text refers to the paddle flowchart as figure 1 and its caption says figure 2. The game example continues on folio 185.
+
+[Folios 185–187](0002-folios-185-187.json) preserve the game logic, scrolling explanation, closing editorial, both complete paddle listings and the first 83 lines of the graphics routine LASER. Reassembling PADDLE1 and PADDLE2 reproduced all 76 and 61 printed bytes. PADDLE1 line 56 reads zero-page address 250, and its final printed instruction stores TEMP.
