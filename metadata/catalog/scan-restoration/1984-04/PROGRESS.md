@@ -35,3 +35,9 @@ The [SPC-1000 feature mapping and OCR pass](0001-mapping.json) covers folios
 images among the body columns. Raw text, word positions and settings were
 checked against their recorded hashes for 107 text regions. Proofreading
 and the native article rebuild are pending.
+
+The [feature opening reading](0001-opening-reading.json) preserves the
+source-compared text of all 22 mapped regions on folios 16–18, including the
+labels in the first two memory maps. The prose gives 09FFH as the upper
+attribute-memory address. The figure places the next boundary at 1000H.
+Both readings are retained. Folios 19–30 still need editorial review.
