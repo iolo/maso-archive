@@ -196,3 +196,7 @@ The [opening four folios](0022-folios-214-217.json) cover the 60K Apple CP/M lay
 [Folios 218–220](0022-folios-218-220.json) preserve the rename result and seven console or system calls. IOBYTE 95H decodes to the printed binary value. The second buffer dump contains nine characters, ending at the F in MICRO SOF. The prose adds a T. The duplicate bit labels and assignments in the console table retain their printed values.
 
 [Folios 221–223](0022-folios-221-223.json) finish the BDOS function descriptions, FCB field diagram and record-read demonstration. Both 128-byte sector dumps and both 36-byte TEST2.ASM control blocks agree. The cr byte occurs at 007C in the dumps. The field diagram labels it 78. The separate BBB.XXX example also differs between prose and bytes.
+
+## 마이크로 컴퓨터 설계 강좌, folios 195–207
+
+The [opening four folios](0020-folios-195-198.json) cover printer selection, the two PIO ports, all seven registers and the two-page pin-function table. Figure 3 assigns all forty physical pins exactly once. Table 1 prints pin 49 for D3 where the figure shows 40. The regional readings retain both values.
