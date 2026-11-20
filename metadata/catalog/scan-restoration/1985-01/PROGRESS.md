@@ -10,3 +10,4 @@ The [opening inventory](inventory.json) records all 246 scans and 34 contents id
 | [0030](0030.json) | 디버깅 룸 | 33 | Checked both printed December errata, the reversed address range and the tape command. | 32 |
 | [0034](0034.json) | 광고색인 | 240 | Checked all 25 advertiser and reference pairs and the index illustration. | 21 |
 | [0026](0026.json) | 편집자 노트 | 19–20 | Verified the editorial through its closing mark and joined the word split at the page turn. | 24 |
+| [0031](0031.json) | 메아리 | 34–35 | Restored all four MSX sections and their five-line BASIC example. | 69 |

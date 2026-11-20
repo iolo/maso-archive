@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-01/packages/whole-issue/0031.json",
+    "sha256": "157be63c5235cb7e1b9132de8d88954ba2b78e017448f45056908640efc08dba",
+    "bytes": 15678
+  },
+  "title": "메아리",
+  "toc_entry_id": "maso-1985-01-toc-0031",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0031/map.json",
+    "sha256": "ed43b2bc28ec6f85477418f78c56389a7c7f582afadf264dcbb8b93ece4577d6",
+    "bytes": 8921
+  },
+  "reading": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0031/reading.json",
+    "sha256": "d84a275c270ed5404c63db61fe30eb7e17d45b1d7c7e147b0e147c3258991dae",
+    "bytes": 14535
+  },
+  "native_manifest_sha256": "183c7910247203dd0e5fa2e41d27711891261edeae290bba9f56c1dcd2a4f40b",
+  "independent_matching_files": 69
+}
