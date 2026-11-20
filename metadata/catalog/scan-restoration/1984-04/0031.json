@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1984-04/packages/whole-issue/0031.json",
+    "sha256": "21597eb4038f0a5145128102a6545b9768272a887ac5c2177c7c57ff364262d6",
+    "bytes": 31710
+  },
+  "title": "VISICALC 활용",
+  "toc_entry_id": "maso-1984-04-toc-0031",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0031/map.json",
+    "sha256": "3e80423fc5efd2cae5d4c0aafddbdb3ecf98d1e040baebc3103fa2b6a9fb594e",
+    "bytes": 19538
+  },
+  "reading": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0031/reading.json",
+    "sha256": "4ae4414a308c6fae3b572c64f876926af896d63b027b84490de2e6664ed08b47",
+    "bytes": 55806
+  },
+  "native_manifest_sha256": "64f42ab52ca3f004d0d33cd49e0bbb66c3e5ac55d8e186f413141f6a6c491509",
+  "independent_matching_files": 135
+}
