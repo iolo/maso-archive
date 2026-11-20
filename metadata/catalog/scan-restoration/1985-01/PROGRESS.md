@@ -28,3 +28,5 @@ The [source extent pass](source-accounting.json) located all 33 cataloged articl
 ## One-line contest feature in progress
 
 [Folios 36–39](0003-folios-36-39.json) preserve the judging report, seven award rows, the MSX and FC-100 entries and the opening Apple commentary. The MSX listing contains 56 bytes for seven characters. The FC-100 listing retains the printed ending ENXTI. The feature continues through folio 58.
+
+[Folios 40–41](0003-folios-40-41.json) cover the Apple GOTO and GOSUB examples, Delete Space, the mole game, shape graphics and the opening of the ranking sort. The two decimal strings contain the 23 and 49 byte groups their printed loops consume. The shape listing contains all 11 data values. The demo prompt remains uncertain. The sort explanation continues on folio 42.
