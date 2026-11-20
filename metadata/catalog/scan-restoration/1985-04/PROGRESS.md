@@ -18,3 +18,4 @@ The [monthly contest rules](unlisted-monthly-software-contest.json) on 139, [ill
 | [0032](0032.json) | RESET 벡터의 사용법 | 107 | Checked the sixteen paired addresses, soft-entry vector and power-up byte in the printed monitor session. | 57 |
 | [0007](0007.json) | 디버깅 룸 | 94–95 | Read four March corrections and verified all 128 printed checksums across the 1,024 shape-definition bytes. | 85 |
 | [0010](0010.json) | 1라인 콘테스트 우수작 : 그래픽 에디터 | 110 | Checked both SPC-1000 BASIC lines, all five keys and the VRAM transfer bounds against the boxed entry. | 41 |
+| [0013](0013.json) | R | 28–29 | Read all eight DOS file types and the twenty-line R-file loader, including HIMEM and string pointers. | 58 |
