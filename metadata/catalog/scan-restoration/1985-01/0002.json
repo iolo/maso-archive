@@ -1,7 +1,7 @@
 {
   "article": {
     "path": "archive/scans/1985-01/packages/whole-issue/0002.json",
-    "sha256": "dbce1ccba23ceedb1331b35ae1f32145b90231b23fd380354f37760db1d81e38",
+    "sha256": "658683467166849fc756036fca3df8bf2232ffb7b1c4800c26fc1b332c5b9844",
     "bytes": 53486
   },
   "title": "특집 II : 애플 베이직에서 기계어로",
@@ -15,9 +15,9 @@
   },
   "reading": {
     "path": "archive/scans/1985-01/restoration/whole-issue/articles/0002/reading.json",
-    "sha256": "ab4aeb63dbb45e2ed32fc51c0b76ec6e75d69545acfb11927129c8d22a5b5137",
-    "bytes": 66350
+    "sha256": "c04705062fbd87f044e0ef4ff414a51c5f4e7825c0621a777faadd1d7e9fdb49",
+    "bytes": 66384
   },
-  "native_manifest_sha256": "bf7509d53a2ae9be71b4a833c4b60664826d73e6f61a3a2678255c8d5f9b1c71",
+  "native_manifest_sha256": "687771df0232f74003e0951171a9cf3ea148376dbad6db354a78b3a70378b004",
   "independent_matching_files": 219
 }
