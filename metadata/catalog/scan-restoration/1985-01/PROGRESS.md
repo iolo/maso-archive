@@ -187,3 +187,7 @@ The downloadable listing for [이 책을 처음 대하는 독자에게](0027.jso
 The downloadable listing for [Q·A](0028.json) now preserves the 1 previously joined block boundaries. Compared all 15 output lines with the reviewed article blocks and reproduced all 212 export files.
 
 The [full information radar department](0032.json) covers all nine folios. The two builds matched file for file. The four text joins preserve the HP3000 name, Digital Research quotation, PC/AT report and DRAM comparison. A separate line-by-line check confirmed that every current January standalone listing preserves its reviewed block boundaries.
+
+## CP/M 입문, folios 214–223
+
+The [opening four folios](0022-folios-214-217.json) cover the 60K Apple CP/M layout, the full page-zero DDT display and two file utility examples. The 248 dump bytes from 0008 through 00FF follow the first eight vector and device bytes. The utility instructions occupy eleven bytes, although the prose says nine. The printed save-range discrepancy is recorded alongside the source. The tutorial continues on folio 218.
