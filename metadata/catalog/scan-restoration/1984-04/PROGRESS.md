@@ -15,6 +15,7 @@ The [opening inventory](inventory.json) records all 257 scans and 50 contents id
 | [0009](0009.json) | 수학 확률 계산 프로그램 | 46–47 | FC-100 probability experiment, six variables, ten-node flowchart and 49 numbered BASIC lines. Display glyphs on lines 330–340 are tagged for volunteer review. | 55 |
 | [0010](0010.json) | 돌 게임 | 48–49 | Student credit, screen image, three-life controls and all 81 numbered BASIC lines, including five PLAY strings. Character graphics are marked as visual readings. | 42 |
 | [0004](0004.json) | 크랩놀이 | 36–37 | Rules, 1,500-dollar starting balance, optional instruction shortcut and all three listing panels. Line 3010 joins across columns and three original pen circles are recorded. | 42 |
+| [0011](0011.json) | 로봇 게임 | 50–52 | HYCOM-800 game, cartoon, photograph and 13 program explanations. Verified five 8-byte hex patterns against enlarged print. Block and arrow glyphs retain encoding notes. | 43 |
 
 The [source accounting](source-accounting.json) locates all 43 article extents and
 checks seven non-owning headings against the printed contents. Of the 257

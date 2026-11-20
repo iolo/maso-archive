@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1984-04/packages/whole-issue/0011.json",
+    "sha256": "31d67a01fc84575dfb0488234d2fe7aea494c5e34cd24122a1098a6db6032082",
+    "bytes": 10015
+  },
+  "title": "로봇 게임",
+  "toc_entry_id": "maso-1984-04-toc-0011",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0011/map.json",
+    "sha256": "b54df2e8110f94bc4ee8374d2c92dd33b7c5536a5edfdbe24b8d8de0e1434c1f",
+    "bytes": 7580
+  },
+  "reading": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0011/reading.json",
+    "sha256": "eb808695453e9e6df9c77cc60f308f2347829c2098e7dcf532b535f13c63b039",
+    "bytes": 11490
+  },
+  "native_manifest_sha256": "cdb14169b6485314e3c524f9bf43f7f810f0e528b002879a2eb88195fbcac911",
+  "independent_matching_files": 43
+}
