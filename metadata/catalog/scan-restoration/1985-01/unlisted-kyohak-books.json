@@ -1,0 +1,22 @@
+{
+  "evidence": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/unlisted/kyohak-books.json",
+    "sha256": "3317657ded4473fee5c5e8438b0dc172aeda52602933b1af13bec0a6e117c86b",
+    "bytes": 5025
+  },
+  "source_pages": [
+    {
+      "path": "archive/scans/1985-01/pages/page-118.jpg",
+      "sha256": "17f3a6f7efe3be353c95db676c81d94cf0d7a0a1769c2cb5da34098fc6c5174c",
+      "bytes": 9158217
+    }
+  ],
+  "regions": 10,
+  "source_filename_numbers": [
+    118
+  ],
+  "review": "Read both book panels below the puzzle instructions. Checked the credits and two-color prices independently against the advertisements. The left credit is printed in Hanja.",
+  "uncertainties": [
+    "Fine lettering within the two small book-cover reproductions is indistinct. The page reference retains both original illustrations."
+  ]
+}

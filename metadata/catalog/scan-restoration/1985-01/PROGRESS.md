@@ -130,3 +130,5 @@ The [full BASIC and machine-language feature](0001.json) combines all 28 folios.
 [Folios 188–191](0002-folios-188-191.json) finish the LASER listing, the scrolling routine and its BASIC demo. Checked all 193 pairs in the screen address table, including the final wrap to the first row. Line 223 has a blank after a dollar sign in the source operand. The printed object column gives $26. Using that digit pair in the independent assembly reproduced every printed object byte.
 
 Two independent exports of the [full installment](0002.json) matched across 219 files covering all ten folios. The exported text joins the PREAD explanation across its column break and preserves the blank operand on line 223.
+
+The [Kyohak book advertisement on folio 118](unlisted-kyohak-books.json) shares a page with *스타 트랙 퍼즐*. Its two panels preserve the author credits, cover illustrations and prices of 5,000 and 3,500 won.
