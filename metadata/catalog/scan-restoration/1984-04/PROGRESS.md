@@ -130,3 +130,8 @@ OCR. The source reading on these first three pages includes the introductory
 editorial, the AND illustration and truth table, the printed barcode and
 definitions through “bit.” The upper portion of folio 245 belongs to the
 dictionary. Its advertising index already has a separate article package.
+
+The [dictionary reading for folios 227–230](0042-folios-227-230.json)
+runs from “bit per second” to the EPROM eraser heading. It includes the
+two senses of “carrier,” the two complement rules, the delay diagram and
+the cross-page CCITT expansion. The eraser definition continues on folio 231.
