@@ -2,6 +2,12 @@
 
 Updated 2026-11-20. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
+## April 1985 scan volume
+
+The [April restoration log](metadata/catalog/scan-restoration/1985-04/PROGRESS.md)
+records the source inventory and article rebuilds. The supplied volume has
+266 numbered scans and four cover faces. Restoration is in progress.
+
 ## January 1985 scan volume
 
 Restoration of the supplied January 1985 volume is complete. All 242 numbered

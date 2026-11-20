@@ -1,0 +1,66 @@
+{
+  "volume": "1985-04",
+  "source_set": {
+    "path": "archive/scans/1985-04/restoration/input-01/inventory/source-set.json",
+    "sha256": "46e70de0b28fa3226846b4644d8b379a0d832fafdbd02e70c12f3ee4ff608f4c",
+    "bytes": 144993
+  },
+  "queue": {
+    "path": "archive/scans/1985-04/restoration/input-01/inventory/queue.jsonl",
+    "sha256": "0a6456d760b6be9a1ead4467f8dfea1d49056a788a7692c3d0c473d206ed1b38",
+    "bytes": 44313
+  },
+  "reference_images_checked": 270,
+  "ordered_sources": 270,
+  "numbered_pages": 266,
+  "cover_faces": 4,
+  "toc_identities": 47,
+  "article_candidates": 37,
+  "navigation_heading_candidates": [
+    "maso-1985-04-toc-0002",
+    "maso-1985-04-toc-0012",
+    "maso-1985-04-toc-0016",
+    "maso-1985-04-toc-0019",
+    "maso-1985-04-toc-0023",
+    "maso-1985-04-toc-0027",
+    "maso-1985-04-toc-0030",
+    "maso-1985-04-toc-0034",
+    "maso-1985-04-toc-0040",
+    "maso-1985-04-toc-0043"
+  ],
+  "missing_source_filename_numbers": [],
+  "contents_source": {
+    "path": "archive/scans/1985-04/pages/page-015.jpg",
+    "sha256": "41c055544c91c9869b7e8ae50f2f6209ea66c5adffb73d69853d88338eb2f9bf",
+    "bytes": 8707620
+  },
+  "source_openings": [
+    {
+      "toc_entry_id": "maso-1985-04-toc-0003",
+      "image": {
+        "path": "archive/scans/1985-04/pages/page-017.jpg",
+        "sha256": "8898c160180b34e80a423aa3dfa67a51a00f2a758e659bcbd5474fb60d4b3416",
+        "bytes": 8523477
+      },
+      "printed_folio": 17
+    },
+    {
+      "toc_entry_id": "maso-1985-04-toc-0035",
+      "image": {
+        "path": "archive/scans/1985-04/pages/page-140.jpg",
+        "sha256": "a5758d75cf73a77c888f72e22f1c762a1cd9140c360e7c63d5caaf9754b2fabd",
+        "bytes": 8882390
+      },
+      "printed_folio": 140
+    },
+    {
+      "toc_entry_id": "maso-1985-04-toc-0011",
+      "image": {
+        "path": "archive/scans/1985-04/pages/page-264.jpg",
+        "sha256": "0984ffc30591ba95a3283670b5907401eb7a5386f69df09fa16b8d356b5178a0",
+        "bytes": 8816330
+      },
+      "printed_folio": 264
+    }
+  ]
+}

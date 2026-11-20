@@ -1,0 +1,6 @@
+# April 1985 scan restoration
+
+The [source inventory](inventory.json) verifies 266 consecutive numbered scans and four cover faces against the cleanup records. The contents on scan 15 identify the April 1985 volume as 통권 18호. Its 47 catalog identities include 37 entries with printed page references and ten section headings. The last two numbered scans are subscription and payment forms.
+
+| TOC | Printed title or catalog title | Folios | Review result | Rebuilt files |
+| --- | --- | --- | --- | ---: |
