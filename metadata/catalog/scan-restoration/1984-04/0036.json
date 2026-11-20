@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1984-04/packages/whole-issue/0036.json",
+    "sha256": "cf4d598cdcf07960abf39dc1326cadc993e0dc673465a1e299573d455d654108",
+    "bytes": 26541
+  },
+  "title": "가베지 콜렉터",
+  "toc_entry_id": "maso-1984-04-toc-0036",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0036/map.json",
+    "sha256": "e3e29a9245e093f422b09354ba8800fa526e8ec390452789955f71706d934005",
+    "bytes": 13514
+  },
+  "reading": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0036/reading.json",
+    "sha256": "9a8e83dfc8f18671ad0f631cbe46f1447597b25772e22bb95ef28fd799ffff8d",
+    "bytes": 29945
+  },
+  "native_manifest_sha256": "d9c29bc259f7076aef0617e38f6be8c37ce1e79afe31cc4ac6bc40d38aa9bc7c",
+  "independent_matching_files": 120
+}
