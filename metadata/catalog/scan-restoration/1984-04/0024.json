@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1984-04/packages/whole-issue/0024.json",
+    "sha256": "f420dc53ab6ae77c11720f44a3cd814ca2cc4af9ab28bd38ee039135d2ffa443",
+    "bytes": 24523
+  },
+  "title": "한글로 명령을…",
+  "toc_entry_id": "maso-1984-04-toc-0024",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0024/map.json",
+    "sha256": "71dcfabf370a4803a5402d7ecf0c86e79fd688a2a2acd049d4b74baab9b8844f",
+    "bytes": 13770
+  },
+  "reading": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0024/reading.json",
+    "sha256": "491a500cd8c188593881f300b5ef5d523a8f3a76ecfa28777c5f060254eb1e57",
+    "bytes": 40296
+  },
+  "native_manifest_sha256": "a76addf32eed939b78cdb79f8dce5eddf49f72f366ce596281d51b020560a8a7",
+  "independent_matching_files": 102
+}
