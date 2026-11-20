@@ -37,6 +37,7 @@ The [opening inventory](inventory.json) records all 257 scans and 50 contents id
 | [0029](0029.json) | UNIX | 149–159 | Restored the illustrations and text on directory trees, permissions, paths and special files, both directory listings and the three illustrated output destinations. Original pass name and tmp/temp spellings retained. | 299 |
 | [0030](0030.json) | 데이터베이스 프로그램 | 160–165 | Restored the cassette database instructions and all 271 numbered BASIC lines. Verified the seven dispatch targets and recorded the printed differences in sort direction, search bounds and prompts. | 69 |
 | [0031](0031.json) | VISICALC 활용 | 166–173 | Read all eight worksheet states and the BASIC sorter. Recalculated 11 sales sums and salaries, six bonus brackets and the original totals. The different totals after the two sorts are preserved. | 135 |
+| [0032](0032.json) | 데이터베이스 패키지 | 174–179 | Checked the truth tables, paired invoice predicates, six-step structure change and aggregate examples. The printed percentage, command spellings and split upper bound remain available for review. | 175 |
 
 The [source accounting](source-accounting.json) locates all 43 article extents and
 checks seven non-owning headings against the printed contents. Of the 257

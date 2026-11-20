@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1984-04/packages/whole-issue/0032.json",
+    "sha256": "a95a0ee4b3c10320c873d8bae951b2e353d7f19037a48b1681bc424982c2ec12",
+    "bytes": 39810
+  },
+  "title": "데이터베이스 패키지",
+  "toc_entry_id": "maso-1984-04-toc-0032",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0032/map.json",
+    "sha256": "64ee38764515a7709d6ca7e68ea427efd02e714b7deb877ad81b30f09abc8ff5",
+    "bytes": 21357
+  },
+  "reading": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0032/reading.json",
+    "sha256": "9191bbdd7ef0f5ba54866745cced02ce1bb69b1589feea2261ea9426feb990e2",
+    "bytes": 67609
+  },
+  "native_manifest_sha256": "685e3d5f188330575e14bc8054b2f39bd386e5c09fee5f6ab31be3dc660e14c5",
+  "independent_matching_files": 175
+}
