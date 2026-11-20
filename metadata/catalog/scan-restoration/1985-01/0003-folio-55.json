@@ -1,0 +1,21 @@
+{
+  "volume": "1985-01",
+  "toc_entry_id": "maso-1985-01-toc-0003",
+  "reading": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/revisions/0003-roster-55/review-55.json",
+    "sha256": "526c8ecd995c3113164aad68ca47bb561ba1ba86f9aaf0066efad9b84f568a63",
+    "bytes": 24204
+  },
+  "observations": [
+    {
+      "path": "archive/scans/1985-01/restoration/whole-issue/revisions/0003-roster-55/ocr-058/observations.json",
+      "sha256": "1133ce921bc9372f0d96a08016d31f0a890514da981b67cd27235c65f62f26f1",
+      "bytes": 3275
+    }
+  ],
+  "reviewed_regions": 14,
+  "entrant_rows": 110,
+  "first": 311,
+  "last": 420,
+  "article_package_verified": false
+}
