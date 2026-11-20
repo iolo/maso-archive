@@ -24,8 +24,11 @@ The [opening inventory](inventory.json) records all 246 scans and 34 contents id
 | [0023](0023.json) | 사운드 그래프 | 228–230 | Restored the MSX sound editor, its 149 BASIC lines and all 264 hexadecimal bytes. Verified the loader range and all 18 distinct branch targets. One clipped digit is marked in line 2020. | 54 |
 | [0024](0024.json) | 위 아래로 펼쳐라 | 231–234 | Decoded all 291 printed machine bytes against their Z80 instructions and checked the 46-line BASIC test. Partial because listing 1 omits the code for its J80 draw routine. | 98 |
 | [0033](0033.json) | 복덕방 | 235–238 | Checked 75 printed offers across all four folios, including their individual prices, shared contacts and the transition from exchanges to sales on 237. | 297 |
+| [0027](0027.json) | 이 책을 처음 대하는 독자에게 | 21–27 | Checked the three platform guides, their BASIC demonstrations, and four machine listings. Preserved the discrepancies between Apple mnemonics and bytes and the extra byte in the alternative SPC-1000 entry example. | 207 |
 
 ## Other restored material
+
+The [Computec recruitment notice on folio 27](unlisted-computec-recruitment.json) preserves all seven numbered sections. It shares the page with the end of the reader guide.
 
 The [book advertisement on folio 231](unlisted-silicon-valley-book.json) and the [publisher’s back-volume notice on folio 238](unlisted-back-volume-ordering.json) have separate records. The notice preserves its conflicting inaugural-volume dates and all four historical price bands.
 

@@ -1,0 +1,20 @@
+{
+  "evidence": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/unlisted/computec-recruitment.json",
+    "sha256": "e4c0608c383704b67a0970f60ef84e320fd79c6bb3cfa761aca41c607f5ba7d0",
+    "bytes": 4550
+  },
+  "source_pages": [
+    {
+      "path": "archive/scans/1985-01/pages/page-027.jpg",
+      "sha256": "d775466ca2c626e2eb35158e9cc55f0e4e5908847b18a2e55905f3b5a502ad0e",
+      "bytes": 9281905
+    }
+  ],
+  "regions": 10,
+  "source_filename_numbers": [
+    27
+  ],
+  "review": "Checked the recruitment notice in the right column against the scan, including its seven numbered sections, deadline and imprint. The reader guide ends in the left column.",
+  "uncertainties": []
+}

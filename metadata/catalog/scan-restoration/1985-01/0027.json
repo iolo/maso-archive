@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-01/packages/whole-issue/0027.json",
+    "sha256": "3ddfab13d7d9c246e0f97f214c1c0c2516abbef98ebc7f80e0f683ddbfddcd33",
+    "bytes": 49953
+  },
+  "title": "이 책을 처음 대하는 독자에게",
+  "toc_entry_id": "maso-1985-01-toc-0027",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0027/map.json",
+    "sha256": "04e09a48a6c5a4e92f5a90c69727ed79d6f6a73e46cda90a8bfcb27f31c6e9e7",
+    "bytes": 27644
+  },
+  "reading": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0027/reading.json",
+    "sha256": "a7b71f061d930aa59ed188659e487b81e4881d208b82c0eb85a409898ee08f6b",
+    "bytes": 45748
+  },
+  "native_manifest_sha256": "50d975a57d6c3134cd8dcc7946da1adddb8db00183469c20032a8b299354dbd1",
+  "independent_matching_files": 207
+}
