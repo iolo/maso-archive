@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-01/packages/whole-issue/0023.json",
+    "sha256": "4125d9784db8cfdbd91616fb6c29ea06d1dcaebebc43588628cf8be16d0ca35c",
+    "bytes": 12785
+  },
+  "title": "사운드 그래프",
+  "toc_entry_id": "maso-1985-01-toc-0023",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0023/map.json",
+    "sha256": "cb143d8f6404b833c06053a1c9a3266bb948514c6c79779a174e8a42dac3b2f2",
+    "bytes": 7741
+  },
+  "reading": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0023/reading.json",
+    "sha256": "c2c52efc8d4d858a14010411f63796dce8697a72c7da33002bfb589ceef2388f",
+    "bytes": 15596
+  },
+  "native_manifest_sha256": "eb64e9d5afe6c79be5185e242f23b5ab104a9f27141ccd0e321094d0fe1bfa08",
+  "independent_matching_files": 54
+}

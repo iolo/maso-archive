@@ -21,8 +21,11 @@ The [opening inventory](inventory.json) records all 246 scans and 34 contents id
 | [0006](0006.json) | 숨겨진 단어 찾기 | 79–84 | Restored the 10×10 grid, eight directions, 42 glossary rows, 106 main BASIC lines and five replacement lines. Verified the diagonal example and branch targets. | 187 |
 | [0010](0010.json) | 블록 격파 | 96–98 | Restored the screenshot, 11 variable definitions and all 47 numbered SPC-1000 lines. Checked both prose joins and the PLAY keyword split between listing columns. | 74 |
 | [0009](0009.json) | 함수 그래프 | 90–95 | Reassembled GRAPH-SUB and matched all 138 printed bytes at $0300–$0389. Verified the four CALL destinations in the 33-line Applesoft listing and both printed program listings. | 266 |
+| [0023](0023.json) | 사운드 그래프 | 228–230 | Restored the MSX sound editor, its 149 BASIC lines and all 264 hexadecimal bytes. Verified the loader range and all 18 distinct branch targets. One clipped digit is marked in line 2020. | 54 |
 
 ## Other restored material
+
+The [에이포인트 office notice on folio 230](unlisted-apoint-office-notice.json) shares the page with 사운드 그래프. Its address, date, telephone and labeled street map have their own record.
 
 The [New Year greeting on scan 17](unlisted-new-year-greeting.json) preserves the four-character salutation, staff credit and photograph separately from the publisher’s address on folio 18.
 

@@ -1,0 +1,20 @@
+{
+  "evidence": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/unlisted/apoint-office-notice.json",
+    "sha256": "d36c606296b4d491970fad474a5f576f43dbbbf0b5811d539260908652cc1a76",
+    "bytes": 2784
+  },
+  "source_pages": [
+    {
+      "path": "archive/scans/1985-01/pages/page-230.jpg",
+      "sha256": "1d1477b6accfe3a6d6ba601a0446149303be3bd19419eaa588f87a00cc3fd8b4",
+      "bytes": 8130812
+    }
+  ],
+  "regions": 5,
+  "source_filename_numbers": [
+    230
+  ],
+  "review": "The boxed office relocation announcement occupies the left of folio 230. Checked the effective date, address, room, telephone and all eight diagram labels including the destination. The right-hand column continues the separate MSX sound listing.",
+  "uncertainties": []
+}
