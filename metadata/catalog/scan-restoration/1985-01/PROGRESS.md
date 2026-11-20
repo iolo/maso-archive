@@ -20,3 +20,5 @@ The [software request on folio 20](unlisted-software-request.json) follows the e
 The [four cover faces](covers.json) have verified source images, selected label readings, and condition notes. Two independent cover builds matched across all 11 files.
 
 The [공모입상 contents heading](headings.json) on scan 15 groups the contest commentary and the two winning programs. Its three child articles have their own printed page references.
+
+The [source extent pass](source-accounting.json) located all 33 cataloged articles and assigned an initial role to every supplied scan. Article content occupies 211 distinct numbered scans. The printed contents place the SPC-1000 tip on 36 and the grade-processing program on 61. Their title pages are 136 and 59 respectively. This pass also recorded shared-page boundaries to check during article restoration.
