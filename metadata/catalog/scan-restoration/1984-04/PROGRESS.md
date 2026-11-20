@@ -24,6 +24,7 @@ The [opening inventory](inventory.json) records all 257 scans and 50 contents id
 | [0015](0015.json) | 휴식의 시간 | 66–75 | Illustrated instructions, two BASIC listings, all 35 shape boundaries and 172 lines in the second listing. Marked-over lines retain review notes. | 171 |
 | [0016](0016.json) | 카드 게임 | 76–78 | FC-100 card game rules, ranking screen, 202 numbered BASIC lines and all 80 bytes of the display data. | 58 |
 | [0017](0017.json) | MSX컴퓨터의 시대적 조명 | 82–87 | Facing-page photograph, five sections, both tables and eight references. All seven production counts and the source note were checked against enlarged print. | 146 |
+| [0046](0046.json) | 정보레이다 | 88–96 | Domestic and overseas news, product specifications, five photographs and two separately captioned network diagrams. Preserved the printed SSM-16 heading over the 6502 table. | 315 |
 
 The [source accounting](source-accounting.json) locates all 43 article extents and
 checks seven non-owning headings against the printed contents. Of the 257

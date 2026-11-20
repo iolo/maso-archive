@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1984-04/packages/whole-issue/0046.json",
+    "sha256": "85218b1cffd00af4128c343dc6695d3af4fdff6d14703217983644f5610a70eb",
+    "bytes": 73594
+  },
+  "title": "정보레이다",
+  "toc_entry_id": "maso-1984-04-toc-0046",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0046/map.json",
+    "sha256": "7c665b23fc2708fa8f0ed16aa6fcc9e78951951408c50d1dab59f29a69b92075",
+    "bytes": 47817
+  },
+  "reading": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0046/reading.json",
+    "sha256": "5eea9ef59c7d3ad89fcfcc9475fbe6e15b62f9645309398e6ee8d68c99b62a04",
+    "bytes": 98334
+  },
+  "native_manifest_sha256": "a56e3629d1b80ea0b330245078a406d9c07043a446c2b6636b242f0f06cc7bc0",
+  "independent_matching_files": 315
+}
