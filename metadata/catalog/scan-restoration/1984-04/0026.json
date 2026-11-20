@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1984-04/packages/whole-issue/0026.json",
+    "sha256": "3eeac5bc16a19e7b87a335696dea27b9f1b096882730e5e0aaf0da105991f27a",
+    "bytes": 28253
+  },
+  "title": "역삼각형 포석 게임",
+  "toc_entry_id": "maso-1984-04-toc-0026",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0026/map.json",
+    "sha256": "93524860cc47fc3746baae9d0067fbe750d8cb7382cc270366dfc14285da2b17",
+    "bytes": 17370
+  },
+  "reading": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0026/reading.json",
+    "sha256": "7807bf83680e65047cbd0dad09b9bccebc4964e928679f9dbedd4b484038ea3e",
+    "bytes": 33111
+  },
+  "native_manifest_sha256": "d03676eadfe7704c653458c16e8a01363e798bcdd9cb3b5883cd3e546d24a937",
+  "independent_matching_files": 121
+}
