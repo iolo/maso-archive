@@ -29,6 +29,7 @@ The [opening inventory](inventory.json) records all 246 scans and 34 contents id
 | [0018](0018.json) | 하드웨어 리뷰 | 148–151 | Restored both models and all six configured-system prices. The four component prices reproduce the printed base price of 4,716,000 won. | 154 |
 | [0001](0001.json) | 특집 I : 베이직과 기계어의 만남 | 154–181 | Restored the full 28-page feature. The SPC-1000 listing has 600 consecutive bytes. Reassembly matched all 939 explicitly printed Apple SEARCH bytes. | 634 |
 | [0002](0002.json) | 특집 II : 애플 베이직에서 기계어로 | 182–191 | Restored the four assembly listings and the BASIC demonstration. Four independent assemblies matched 797 printed bytes. | 219 |
+| [0021](0021.json) | 다음 세대의 마이크로 프로세서 | 208–213 | Checked all 33 operator rows, three instruction encodings and 40 pins. Recorded the printed count discrepancy and IF operand difference. | 105 |
 
 ## Other restored material
 

@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-01/packages/whole-issue/0021.json",
+    "sha256": "e4fbca0d42a144c3707a71d97bef282f9b8a97ff7515b0dd3774d51329b15b4b",
+    "bytes": 25262
+  },
+  "title": "다음 세대의 마이크로 프로세서",
+  "toc_entry_id": "maso-1985-01-toc-0021",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0021/map.json",
+    "sha256": "7b3c95f6555ced5d5e31dc8148ff02b34eadc5c4d0e124534365fb66392d2ec6",
+    "bytes": 14993
+  },
+  "reading": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0021/reading.json",
+    "sha256": "963731fd624633e0d61ae06666e7ad5a194c9dd5ddc976759a45895bc058760c",
+    "bytes": 67861
+  },
+  "native_manifest_sha256": "30fd2957da832ea349b11e57a3eb46c8456e29c4a08652b6408fd0c6394040e3",
+  "independent_matching_files": 105
+}
