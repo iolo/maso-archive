@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1984-04/packages/whole-issue/0023.json",
+    "sha256": "5e0ee0c03a98b72b2a54b240fde40a11a98907b59d86b941156cf9d164cc2449",
+    "bytes": 36398
+  },
+  "title": "기초 테크닉 코너",
+  "toc_entry_id": "maso-1984-04-toc-0023",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0023/map.json",
+    "sha256": "2f627230a957b3108062fad5b1f350ef8cd02bdf36271fbd23f02d81c59ce7e3",
+    "bytes": 18398
+  },
+  "reading": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0023/reading.json",
+    "sha256": "2533b38ee4217f44846d481219b84b2ff10fe6f129ff62c1f35d3cec296b9c1a",
+    "bytes": 25006
+  },
+  "native_manifest_sha256": "57c5f5b4cbe62f8e7622fcbb92a74f8e6010662abb1ae85756a8c6f571f2ae75",
+  "independent_matching_files": 162
+}
