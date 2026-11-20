@@ -44,3 +44,5 @@ The [source extent pass](source-accounting.json) located all 33 cataloged articl
 [Folio 52](0003-folio-52.json) opens the printed entrant register. Restored entries 1–90 with each number, name, computer, title and classification in a separate table cell. The caption gives 678 entrants as of December 5. The remaining register pages continue from entry 91.
 
 [Folio 53](0003-folio-53.json) preserves entries 91–200. Both credited names in entry 165 occupy one cell. The register also identifies entries corresponding to the restored Apple organ, SPC calculator, keyboard beep and other featured programs.
+
+[Folio 54](0003-folio-54.json) preserves entries 201–310. Entry 266 credits LITTLE STAR to 안미경, matching the body text on folio 51. Both forms of the credit remain available. Entries 252–255 print the same name and title under four separate numbers.
