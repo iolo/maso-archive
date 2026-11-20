@@ -26,6 +26,7 @@ The [opening inventory](inventory.json) records all 246 scans and 34 contents id
 | [0033](0033.json) | 복덕방 | 235–238 | Checked 75 printed offers across all four folios, including their individual prices, shared contacts and the transition from exchanges to sales on 237. | 297 |
 | [0027](0027.json) | 이 책을 처음 대하는 독자에게 | 21–27 | Checked the three platform guides, their BASIC demonstrations, and four machine listings. Preserved the discrepancies between Apple mnemonics and bytes and the extra byte in the alternative SPC-1000 entry example. | 207 |
 | [0028](0028.json) | Q·A | 28–32 | Restored nine reader exchanges, the EDASM listing and all eight stages of the quicksort table. Verified the first partition, final order and two inconsistent intermediate rows. | 212 |
+| [0018](0018.json) | 하드웨어 리뷰 | 148–151 | Restored both models and all six configured-system prices. The four component prices reproduce the printed base price of 4,716,000 won. | 154 |
 
 ## Other restored material
 

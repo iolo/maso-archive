@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-01/packages/whole-issue/0018.json",
+    "sha256": "0ca91a956d05e3f01c9fab90b1c5347c61e79bb4803915ee909e8db28d3e1535",
+    "bytes": 35956
+  },
+  "title": "하드웨어 리뷰",
+  "toc_entry_id": "maso-1985-01-toc-0018",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0018/map.json",
+    "sha256": "8780e77e4368b4d5fab94ddd511c128b79aee363b0a7e0d14fa73c3c43662014",
+    "bytes": 18807
+  },
+  "reading": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0018/reading.json",
+    "sha256": "916641fbc05cdd19911aa0c290df34780c2dbe1f362d8c5c09c390ae681cab50",
+    "bytes": 35999
+  },
+  "native_manifest_sha256": "1884cb9b82571fde0f7675023cfaa7b88aa2cac1de185771576596b0230832f9",
+  "independent_matching_files": 154
+}
