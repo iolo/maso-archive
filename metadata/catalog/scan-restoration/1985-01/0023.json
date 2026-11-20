@@ -1,7 +1,7 @@
 {
   "article": {
     "path": "archive/scans/1985-01/packages/whole-issue/0023.json",
-    "sha256": "4125d9784db8cfdbd91616fb6c29ea06d1dcaebebc43588628cf8be16d0ca35c",
+    "sha256": "3439f5639861a583ecaef126270cc3ed8b001c240debc4733dc54900ceb808dd",
     "bytes": 12785
   },
   "title": "사운드 그래프",
@@ -15,9 +15,9 @@
   },
   "reading": {
     "path": "archive/scans/1985-01/restoration/whole-issue/articles/0023/reading.json",
-    "sha256": "c2c52efc8d4d858a14010411f63796dce8697a72c7da33002bfb589ceef2388f",
-    "bytes": 15596
+    "sha256": "d6428bbcb89fb135c5671772a9c8c154402fa6d75f5b3b9d296086efe54b51db",
+    "bytes": 15602
   },
-  "native_manifest_sha256": "eb64e9d5afe6c79be5185e242f23b5ab104a9f27141ccd0e321094d0fe1bfa08",
+  "native_manifest_sha256": "6250adc5a0e27cab986756c67d9db57e37c3e5460a18443799fb098ea8ce6860",
   "independent_matching_files": 54
 }
