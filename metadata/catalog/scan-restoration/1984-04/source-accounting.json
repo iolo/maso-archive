@@ -2,17 +2,17 @@
   "volume": "1984-04",
   "ledger": {
     "path": "archive/scans/1984-04/restoration/whole-issue/source-ledger.json",
-    "sha256": "f47a6fcff68b95ebaee28d5cf7241f28ecf8ed1578851d51b1251edb43d61721",
-    "bytes": 110939
+    "sha256": "6ab4f6cb10eebf4810d0f7fd23ed8bf30f5110724a7bf5efaebbf72b7e3766c5",
+    "bytes": 111092
   },
   "sources": {
     "cover": 4,
     "spine": 1,
-    "advertisement": 19,
+    "advertisement": 20,
     "table-of-contents": 1,
     "article": 219,
     "section-divider": 4,
-    "unlisted-notice": 3,
+    "unlisted-notice": 2,
     "unlisted-editorial": 2,
     "unlisted-form": 4
   },

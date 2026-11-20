@@ -14,4 +14,5 @@ The [source accounting](source-accounting.json) locates all 43 article extents a
 checks seven non-owning headings against the printed contents. Of the 257
 supplied scans, 219 contain listed articles. Page 245 belongs to two articles.
 The contest report on pages 202–203 has no canonical TOC identity. The original
-postcards, payment slips, spine and staff column have separate dispositions.
+postcards, payment slips and spine have separate dispositions. Page 246 has two
+framed promotions, one for the magazine 컴퓨터비전 and one for the book 컴퓨터 散策.
