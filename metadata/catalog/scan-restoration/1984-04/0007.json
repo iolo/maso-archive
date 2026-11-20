@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1984-04/packages/whole-issue/0007.json",
+    "sha256": "7bcd4d7cbce53cc218f6f0a1110277c13971bfa22e54dde78e3e911c5d092833",
+    "bytes": 7621
+  },
+  "title": "포인트 어택",
+  "toc_entry_id": "maso-1984-04-toc-0007",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0007/map.json",
+    "sha256": "ef2752e4ddac9754158eb61c97bde22fcd0bc3f38f0fbfbd44bd71c09d85beb7",
+    "bytes": 5693
+  },
+  "reading": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0007/reading.json",
+    "sha256": "7d6deaa03a4368796df1fdb8310c5976629b9f27dc3ca1bb925b7b0eadfabe78",
+    "bytes": 8667
+  },
+  "native_manifest_sha256": "169af519f6aa8e2061ba6d601dbece3bbedd786813bdb050cd43330df37171e9",
+  "independent_matching_files": 34
+}
