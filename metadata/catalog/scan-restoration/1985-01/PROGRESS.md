@@ -209,3 +209,20 @@ The [opening four folios](0020-folios-195-198.json) cover printer selection, the
 The [six remaining shared-page panels](shared-page-panels.json) use the same coordinates as the article exclusions. They include both technical bookshops, the publisher’s back-volume sale, the computer academy, the A.I. Soft relocation and the Computer Vision announcement. The December 1983 back-volume price printed on folio 38 is 2,500 won.
 
 The [other-source review](other-source-dispositions.json) identifies all 31 numbered scans outside article bodies. It groups the Computer Town and Cyborg advertisement spreads and the two sides of the subscription card. The contents masthead says 통권 15호. Each of the 26 full-page advertisements has a source image and an identifying label.
+
+## January 1985 volume verification
+
+The [January volume receipt](../1985-01-whole-issue.json) accounts for all 246 supplied scans. The 33 articles use 211 numbered pages, with two departments on folio 33. Four cover faces and 31 other numbered sources complete the sequence. The 공모입상 contents heading links three contest articles. The export includes the original contents and imprint transcription and 15 separate transcriptions of notices, advertisements and forms.
+
+Of the 33 articles, 31 are readable and two are partial. *짝 맞추기* has an unprinted byte at $660F on folio 111. *위 아래로 펼쳐라* calls J80 at D0C5, but the first listing ends before the routine. The package records both gaps and retains the original scanned regions. Individual reading notes also identify faint characters and discrepancies elsewhere.
+
+Two data-only volume builds matched across all 6,460 files. The standalone check passed with the export and the two installed article schemas accessible. All 22 listing downloads matched their reviewed lines. The ten volume-export regression tests passed. The durable restoration and package directories contain no generated page images, crops or ZIPs.
+
+To reproduce the volume locally, run the following from the repository root using a fresh destination for the volume export.
+
+```sh
+export PYTHONPATH=.:src
+python3 -m tools.pdf_restore.page_issue archive/scans/1985-01/packages/issue/selection.json
+python3 -m tools.pdf_restore.image_issue --recipe archive/scans/1985-01/packages/issue/recipe.json --output work/scan-restoration/1985-01-whole/fresh-volume
+python3 -m tools.pdf_restore.image_issue --check --output work/scan-restoration/1985-01-whole/fresh-volume
+```

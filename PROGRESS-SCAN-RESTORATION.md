@@ -4,10 +4,18 @@ Updated 2026-11-20. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 ## January 1985 scan volume
 
-The opening inventory verified 242 numbered scans and four cover faces. The
+Restoration of the supplied January 1985 volume is complete. All 242 numbered
+scans and four cover faces are accounted for. The 34 contents entries resolve
+to 33 article packages and one group heading. Of the articles, 31 are readable
+and two are partial. The source omits one byte from *짝 맞추기* and a called
+routine from *위 아래로 펼쳐라*. Both gaps are marked in the article packages.
+
+Two data-only volume builds matched across 6,460 files, including all 22
+reviewed listing downloads. The standalone export check and ten regression
+tests passed. The [volume receipt](metadata/catalog/scan-restoration/1985-01-whole-issue.json)
+records the reconstruction inputs and verification. The
 [January article log](metadata/catalog/scan-restoration/1985-01/PROGRESS.md)
-records restorations and independent rebuilds as they finish. The cover-to-cover
-restoration is in progress.
+gives the article ranges, separate notice transcriptions and review limits.
 
 ## April 1984 scan volume
 
