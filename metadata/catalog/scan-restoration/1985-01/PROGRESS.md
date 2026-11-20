@@ -24,3 +24,7 @@ The [four cover faces](covers.json) have verified source images, selected label 
 The [공모입상 contents heading](headings.json) on scan 15 groups the contest commentary and the two winning programs. Its three child articles have their own printed page references.
 
 The [source extent pass](source-accounting.json) located all 33 cataloged articles and assigned an initial role to every supplied scan. Article content occupies 211 distinct numbered scans. The printed contents place the SPC-1000 tip on 36 and the grade-processing program on 61. Their title pages are 136 and 59 respectively. This pass also recorded shared-page boundaries to check during article restoration.
+
+## One-line contest feature in progress
+
+[Folios 36–39](0003-folios-36-39.json) preserve the judging report, seven award rows, the MSX and FC-100 entries and the opening Apple commentary. The MSX listing contains 56 bytes for seven characters. The FC-100 listing retains the printed ending ENXTI. The feature continues through folio 58.
