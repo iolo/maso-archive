@@ -2,6 +2,8 @@
 
 The [source inventory](inventory.json) verifies 266 consecutive numbered scans and four cover faces against the cleanup records. The contents on scan 15 identify the April 1985 volume as 통권 18호. Its 47 catalog identities include 37 entries with printed page references and ten section headings. The last two numbered scans are subscription and payment forms.
 
+The [cover-to-cover source ledger](source-accounting.json) locates all 37 article extents and accounts for all 270 sources. The printed contents point to 97, 169 and 181 for articles opening on 96, 168 and 182. The school software introduction occupies 181. Two articles share 110. The graphic editor is confined to its lower-right panel, and the scroll program continues on 111.
+
 | TOC | Printed title or catalog title | Folios | Review result | Rebuilt files |
 | --- | --- | --- | --- | ---: |
 | [0003](0003.json) | 편집자 노트 | 17 | Compared the printed headline, all nine paragraphs, company figures and closing question. | 28 |

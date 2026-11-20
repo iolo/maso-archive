@@ -1,0 +1,56 @@
+{
+  "volume": "1985-04",
+  "ledger": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/source-ledger.json",
+    "sha256": "e659686eb1e2ebcda61d5f2ddbcf2754b060eb33a20083e35b9ffb7d4633b999",
+    "bytes": 115183
+  },
+  "sources": {
+    "cover": 4,
+    "advertisement": 20,
+    "table-of-contents": 1,
+    "article": 239,
+    "unlisted-notice": 3,
+    "section-divider": 1,
+    "unlisted-form": 2
+  },
+  "article_extents": 37,
+  "total_sources": 270,
+  "shared_sources": [
+    {
+      "path": "archive/scans/1985-04/pages/page-110.jpg",
+      "sha256": "6a3b662e52d503feb8b693a09a160c36b00cb5fe86862213c5e76c6fe3697720",
+      "bytes": 8198019
+    }
+  ],
+  "contents_reference_discrepancies": [
+    {
+      "toc_entry_id": "maso-1985-04-toc-0028",
+      "printed_contents": 97,
+      "observed_opening": {
+        "path": "archive/scans/1985-04/pages/page-096.jpg",
+        "sha256": "4571ada798a409d421a5bdfa4307d57ce0a8e832a6d9e9e58e182d7f14e6d48e",
+        "bytes": 8268415
+      }
+    },
+    {
+      "toc_entry_id": "maso-1985-04-toc-0038",
+      "printed_contents": 169,
+      "observed_opening": {
+        "path": "archive/scans/1985-04/pages/page-168.jpg",
+        "sha256": "bbbbdefac0f64138da5892f07ab0b7f78a2f81cb06c6ab4a1013119a667546c1",
+        "bytes": 8579839
+      }
+    },
+    {
+      "toc_entry_id": "maso-1985-04-toc-0041",
+      "printed_contents": 181,
+      "observed_opening": {
+        "path": "archive/scans/1985-04/pages/page-182.jpg",
+        "sha256": "85554cc9d573cd9115bffd026f9533409524334137427a58567a5551e7d67d93",
+        "bytes": 9983958
+      }
+    }
+  ],
+  "articles_proofread_by_this_pass": 0
+}
