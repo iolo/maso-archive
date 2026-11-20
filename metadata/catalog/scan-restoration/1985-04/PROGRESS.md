@@ -8,3 +8,4 @@ The [source inventory](inventory.json) verifies 266 consecutive numbered scans a
 | [0035](0035.json) | 공모총평 | 140 | Restored the judging commentary and eight selected entries. Both breakdowns of the 18 submissions reconcile. | 28 |
 | [0011](0011.json) | 광고 색인 | 264 | Checked all 26 advertiser rows, 27 references and the separately mapped tree. | 21 |
 | [0032](0032.json) | RESET 벡터의 사용법 | 107 | Checked the sixteen paired addresses, soft-entry vector and power-up byte in the printed monitor session. | 57 |
+| [0007](0007.json) | 디버깅 룸 | 94–95 | Read four March corrections and verified all 128 printed checksums across the 1,024 shape-definition bytes. | 85 |
