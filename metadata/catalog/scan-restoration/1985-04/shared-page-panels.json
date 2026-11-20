@@ -1,0 +1,43 @@
+{
+  "volume": "1985-04",
+  "source_filename_numbers": [
+    29,
+    85,
+    95,
+    103,
+    180,
+    264
+  ],
+  "transcriptions": [
+    {
+      "path": "archive/scans/1985-04/restoration/whole-issue/unlisted/panel-029.json",
+      "sha256": "8bf19e8ba92363cbbb944a3ca382deadbbb25c9fdad088a6fe508d9b58ff5b58",
+      "bytes": 1704
+    },
+    {
+      "path": "archive/scans/1985-04/restoration/whole-issue/unlisted/panel-085.json",
+      "sha256": "1a4accfe95916e9e9e0c749c17877c979eea7db2a0e4b62dec53d710c7a3ac91",
+      "bytes": 2345
+    },
+    {
+      "path": "archive/scans/1985-04/restoration/whole-issue/unlisted/panel-095.json",
+      "sha256": "74eafedcd06007442ea0a50979b988ca49e1ab8a9576855ad0422354514fcd48",
+      "bytes": 2804
+    },
+    {
+      "path": "archive/scans/1985-04/restoration/whole-issue/unlisted/panel-103.json",
+      "sha256": "7c03823601c18a012955405dc9667efa0fb35c2ca0e8f32c647f817ddbe1aa86",
+      "bytes": 2401
+    },
+    {
+      "path": "archive/scans/1985-04/restoration/whole-issue/unlisted/panel-180.json",
+      "sha256": "35e239eff66482b44b69282490c26d7b61973d8b003b3b0a65cc7878854db17d",
+      "bytes": 2837
+    },
+    {
+      "path": "archive/scans/1985-04/restoration/whole-issue/unlisted/panel-264.json",
+      "sha256": "707528e040f9ece110259b8addb5423ee60b85b8f5e9c98b4add99e231d3bfdc",
+      "bytes": 2303
+    }
+  ]
+}
