@@ -36,6 +36,7 @@ The [opening inventory](inventory.json) records all 246 scans and 34 contents id
 | [0017](0017.json) | 사과 서리 | 132–135 | Checked 231 MSX BASIC lines, 33 control targets and two 27-by-16 stages with 14 apples each. | 74 |
 | [0032](0032.json) | 정보 레이다 | 139–147 | 24 domestic and five overseas reports with six photographs and four cross-column or page continuations. | 298 |
 | [0022](0022.json) | CP/M 입문 | 214–223 | Reviewed memory, console and file operations, both matching sectors and both file control blocks. | 594 |
+| [0020](0020.json) | 마이크로 컴퓨터 설계 강좌 | 195–207 | Reviewed all 23 figures, the two-page pin table and both Z80 listings. Checked the 81 printed object bytes and five relative branches. | 307 |
 
 ## Other restored material
 

@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-01/packages/whole-issue/0020.json",
+    "sha256": "67a3f7cdb8580bc85e9f5f42b4a30e39d07d67d28d679b827c9694ef8f485965",
+    "bytes": 71874
+  },
+  "title": "마이크로 컴퓨터 설계 강좌",
+  "toc_entry_id": "maso-1985-01-toc-0020",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0020/map.json",
+    "sha256": "1c49672baf19fa6db6d0ec2a4339e23c10913b8ce0b3499828c8846a32e63f1f",
+    "bytes": 42321
+  },
+  "reading": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0020/reading.json",
+    "sha256": "725a74d8bff13ef09255cd185d8eb675109186f2587d997b84fe32b6c592ce36",
+    "bytes": 91309
+  },
+  "native_manifest_sha256": "84241886f0838fe8c1b3d489c98b6b0c292be9e47a97ca441a3b98a69fc1fc72",
+  "independent_matching_files": 307
+}
