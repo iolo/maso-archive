@@ -64,3 +64,5 @@ The [full contest article](0003.json) combines all 23 folios and 281 regions. Tw
 [Folios 59–60](0004-folios-59-60.json) preserve the program introduction, hardware requirements, data and name entry, and five numbered screens or printouts. The sample school subject-code table skips 7–28 and leaves the name for 32 blank. The article continues through folio 74.
 
 [Folios 61–64](0004-folios-61-64.json) cover score entry, ranking, five report choices and the start of DOS file handling. All 14 visible numeric score rows in figures 10 and 11 reproduce the printed totals and averages. The four grade-word rows agree with the printed score bands and course credits. The five distribution bands account for all 70 students. The key label for entering 100 is blank in the detailed instructions on folio 61.
+
+[Folios 65–66](0004-folios-65-66.json) preserve the DOS menu and sample directory, customization instructions, all 30 routine-index entries, all 40 glossary entries and the first 11 numbered lines of the printed BASIC listing. The lengths of two separator strings are uncertain. The listing continues through folio 73, followed by a printed report on 74.
