@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1984-04/packages/whole-issue/0020.json",
+    "sha256": "4a956410ac9a5829f385b7f19e5e4c31ae9ff9ac12da03cac4331b004979d501",
+    "bytes": 49810
+  },
+  "title": "키보드 타자 연습",
+  "toc_entry_id": "maso-1984-04-toc-0020",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0020/map.json",
+    "sha256": "fde692206c614c5437164bb105139005ce2cf52923121628e8de9455a631068e",
+    "bytes": 25993
+  },
+  "reading": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0020/reading.json",
+    "sha256": "0bf16a248656d5caebc84e2a98b89fcb9dae618e4c2756f09eadc0f5314fb6da",
+    "bytes": 48175
+  },
+  "native_manifest_sha256": "60a7438c32ed32e7ad140ae2b6d0e7ef7e464df6a20ecb7cb1e59d015242ef6d",
+  "independent_matching_files": 214
+}
