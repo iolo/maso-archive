@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1984-04/packages/whole-issue/0039.json",
+    "sha256": "4177a3b11fc63031f1542f500eef86f47660600a37c853ac8d505e923d698833",
+    "bytes": 23526
+  },
+  "title": "6502 MUSIC",
+  "toc_entry_id": "maso-1984-04-toc-0039",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0039/map.json",
+    "sha256": "68ff804bd3c6959a8bf6edffe911778633e7d162ef7ebcef4392f33a51ce00ad",
+    "bytes": 14569
+  },
+  "reading": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0039/reading.json",
+    "sha256": "f1fd7efbaa258206b94eba10dd330ad87de9d88f3691d228bf066820536ee33d",
+    "bytes": 37828
+  },
+  "native_manifest_sha256": "fa396e801a5d28f160c14113a0e4b8b8f5ac97e2ddf63b5dc5963c92860c7217",
+  "independent_matching_files": 102
+}
