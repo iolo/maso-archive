@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-01/packages/whole-issue/0011.json",
+    "sha256": "d858cabe80c7ad73aed5eb9acda0335eb55a04990386a0b1faa3d7df1b4db9a0",
+    "bytes": 12973
+  },
+  "title": "SPC-1000 팁",
+  "toc_entry_id": "maso-1985-01-toc-0011",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0011/map.json",
+    "sha256": "53bd86474b454a968539fc59d58c9446b966399172d9a714cbeb4c174d2b82ff",
+    "bytes": 8329
+  },
+  "reading": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0011/reading.json",
+    "sha256": "a479177db05c05d671f42cde3857c1af032c7ecdddd272ab5184ce7914eef897",
+    "bytes": 12369
+  },
+  "native_manifest_sha256": "dc481ce9936627499c0686629e19150fb5f2e34248f9b5f90b512b127157e761",
+  "independent_matching_files": 58
+}
