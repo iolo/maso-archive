@@ -1,0 +1,65 @@
+{
+  "volume": "1984-04",
+  "ledger": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/source-ledger.json",
+    "sha256": "f47a6fcff68b95ebaee28d5cf7241f28ecf8ed1578851d51b1251edb43d61721",
+    "bytes": 110939
+  },
+  "sources": {
+    "cover": 4,
+    "spine": 1,
+    "advertisement": 19,
+    "table-of-contents": 1,
+    "article": 219,
+    "section-divider": 4,
+    "unlisted-notice": 3,
+    "unlisted-editorial": 2,
+    "unlisted-form": 4
+  },
+  "headings": [
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/headings/maso-1984-04-toc-0002-validation.json",
+      "sha256": "b41a6f00bf24d8203879f9b511e61920a12e74f974f040cb16adebe99ecefbd4",
+      "bytes": 408
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/headings/maso-1984-04-toc-0050-validation.json",
+      "sha256": "e4feb516307dac0e16005cb7ca6a25ffa46119c974490c871faceb03df4e1ae7",
+      "bytes": 406
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/headings/maso-1984-04-toc-0018-validation.json",
+      "sha256": "011cd8513c32a7b5aca9eab9408267870670db0d44fb49f2608ee1d90dc4a7c2",
+      "bytes": 407
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/headings/maso-1984-04-toc-0028-validation.json",
+      "sha256": "6c005e52abfc81bdd3c16a3abde405f3d2075f575a76ec5d9da461c5ab9fa570",
+      "bytes": 407
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/headings/maso-1984-04-toc-0034-validation.json",
+      "sha256": "6cf50678c2d326ecfa0bae58b91d3226a1d693f4746efab3e828ae45f0647e7e",
+      "bytes": 407
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/headings/maso-1984-04-toc-0038-validation.json",
+      "sha256": "1f85b765f996e125047b51e9fb69fd0e410983ba426af3ec0f03604cd7e29f0b",
+      "bytes": 407
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/headings/maso-1984-04-toc-0043-validation.json",
+      "sha256": "17c07ea296e5303277f82e09660b490faaf169a51886caf1c2368d75eaea401c",
+      "bytes": 407
+    }
+  ],
+  "article_extents": 43,
+  "shared_sources": [
+    "archive/scans/1984-04/pages/page-245.jpg"
+  ],
+  "unlisted_contest_result_pages": [
+    202,
+    203
+  ],
+  "articles_proofread_by_this_pass": 0
+}

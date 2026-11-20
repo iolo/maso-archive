@@ -6,3 +6,9 @@ The [opening inventory](inventory.json) records all 257 scans and 50 contents id
 | --- | --- | --- | --- | ---: |
 | [0044](0044.json) | 편집자 노트 | 15 | Three columns, eleven body paragraphs and the closing notice. The split word 프로그램 joins across columns. | 24 |
 | [0049](0049.json) | 광고색인 | 245 | 24 advertiser and reference pairs in two columns, plus the tree illustration. The dictionary occupies the upper part of the page. | 21 |
+
+The [source accounting](source-accounting.json) locates all 43 article extents and
+checks seven non-owning headings against the printed contents. Of the 257
+supplied scans, 219 contain listed articles. Page 245 belongs to two articles.
+The contest report on pages 202–203 has no canonical TOC identity. The original
+postcards, payment slips, spine and staff column have separate dispositions.
