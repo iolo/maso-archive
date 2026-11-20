@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1984-04/packages/whole-issue/0012.json",
+    "sha256": "11fd04d5aeca19df24add470fcd45a45a487fbd53b9f164bdce415cd8638db9a",
+    "bytes": 24472
+  },
+  "title": "목표는 적군의 깃발",
+  "toc_entry_id": "maso-1984-04-toc-0012",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0012/map.json",
+    "sha256": "83c41d43eb100139ddd75639826c604b046069b996cccbd1eed1f0b43441eb7f",
+    "bytes": 17613
+  },
+  "reading": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0012/reading.json",
+    "sha256": "35ee1b024242772bd61a7600f03964fc45e7eed6df42e43dfe83bca8965e61ca",
+    "bytes": 59330
+  },
+  "native_manifest_sha256": "ec071382526240173a4d419c177f7655f5b2e6f63200c1308f33982574a53325",
+  "independent_matching_files": 96
+}
