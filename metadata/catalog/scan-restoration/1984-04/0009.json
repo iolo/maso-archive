@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1984-04/packages/whole-issue/0009.json",
+    "sha256": "ff59b161b82580abc7039f172bb6c27672a8c7650ad620e9c6ab14680971b918",
+    "bytes": 12346
+  },
+  "title": "수학 확률 계산 프로그램",
+  "toc_entry_id": "maso-1984-04-toc-0009",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0009/map.json",
+    "sha256": "2ea20ac9b196b544f489dccdbac74b6d9962a2b8545cfbfff584ec4b8055f1ca",
+    "bytes": 7911
+  },
+  "reading": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0009/reading.json",
+    "sha256": "a641ec2cd45023bc2537cf9d74814a08e5d67693afa2c07056309bc3183779bd",
+    "bytes": 10147
+  },
+  "native_manifest_sha256": "927bb084cbf6ddb2ac7dd73200c7602af9aeba21f7ffdaa9bade99a00c944c65",
+  "independent_matching_files": 55
+}
