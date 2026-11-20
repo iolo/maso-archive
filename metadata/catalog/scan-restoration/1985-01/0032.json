@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-01/packages/whole-issue/0032.json",
+    "sha256": "c7f0dfefc61d47cfb2658fada95263cfd6bd1beeb1ddaee9b50f33793c6077d1",
+    "bytes": 71589
+  },
+  "title": "정보 레이다",
+  "toc_entry_id": "maso-1985-01-toc-0032",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0032/map.json",
+    "sha256": "bfa45647e69580ee9dab14bd5427b283743984de6601a03ab1b0d7cf5d774229",
+    "bytes": 32914
+  },
+  "reading": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0032/reading.json",
+    "sha256": "4b846b3c599752b5ca797af5af634da0c9231c097af6339a27d4af4e584d55b9",
+    "bytes": 84431
+  },
+  "native_manifest_sha256": "2ff059fd9715258b3b1d06950396ff0bc6a100a4a5f38cae6207d556eb670a99",
+  "independent_matching_files": 298
+}

@@ -34,6 +34,7 @@ The [opening inventory](inventory.json) records all 246 scans and 34 contents id
 | [0015](0015.json) | 짝 맞추기 | 108–116 | Restored 1,128 monitor rows. One byte at $660F is missing in print. All 192 screen-row pointers checked and the 7,680-byte decoded cat picture matches the screenshot. | 160 |
 | [0016](0016.json) | 스타 트랙 퍼즐 | 117–131 | Four listings, full hex dump, both portrait banks and all separately printed machine-code bytes checked. | 254 |
 | [0017](0017.json) | 사과 서리 | 132–135 | Checked 231 MSX BASIC lines, 33 control targets and two 27-by-16 stages with 14 apples each. | 74 |
+| [0032](0032.json) | 정보 레이다 | 139–147 | 24 domestic and five overseas reports with six photographs and four cross-column or page continuations. | 298 |
 
 ## Other restored material
 
@@ -184,3 +185,5 @@ The downloadable listing for [위 아래로 펼쳐라](0024.json) now preserves 
 The downloadable listing for [이 책을 처음 대하는 독자에게](0027.json) now preserves the 8 previously joined block boundaries. Compared all 51 output lines with the reviewed article blocks and reproduced all 207 export files.
 
 The downloadable listing for [Q·A](0028.json) now preserves the 1 previously joined block boundaries. Compared all 15 output lines with the reviewed article blocks and reproduced all 212 export files.
+
+The [full information radar department](0032.json) covers all nine folios. The two builds matched file for file. The four text joins preserve the HP3000 name, Digital Research quotation, PC/AT report and DRAM comparison. A separate line-by-line check confirmed that every current January standalone listing preserves its reviewed block boundaries.
