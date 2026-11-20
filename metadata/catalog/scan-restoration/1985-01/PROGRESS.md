@@ -48,3 +48,5 @@ The [source extent pass](source-accounting.json) located all 33 cataloged articl
 [Folio 54](0003-folio-54.json) preserves entries 201–310. Entry 266 credits LITTLE STAR to 안미경, matching the body text on folio 51. Both forms of the credit remain available. Entries 252–255 print the same name and title under four separate numbers.
 
 [Folio 55](0003-folio-55.json) preserves register rows 311–420. Row 320 prints receipt number **310**, duplicating the last number on folio 54. The table retains that number alongside its original name and title. The separate row position establishes its place between 319 and 321.
+
+[Folio 56](0003-folio-56.json) covers entries 421–530. The register distinguishes HYCOM-800, APPLE and the paired FC-150 graphics submissions. Row 475 retains the superscript exponent in its title.
