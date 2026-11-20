@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1984-04/packages/whole-issue/0016.json",
+    "sha256": "7d338818119be52de16693035db31240638bf00f25156c19d67c2e22d453be3b",
+    "bytes": 13626
+  },
+  "title": "카드 게임",
+  "toc_entry_id": "maso-1984-04-toc-0016",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0016/map.json",
+    "sha256": "25bb9b4bd7b41575efa8ef17a932c1545cf22fd7362e5bb911d189b5fdde9f14",
+    "bytes": 8085
+  },
+  "reading": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0016/reading.json",
+    "sha256": "5c01a1e275734477da3c735e73f33c5674fa765e7ed5f601f0da2fc7c3c49073",
+    "bytes": 49448
+  },
+  "native_manifest_sha256": "ac10c81196a8d61c7af5e82e991c1f1a10f78d3404a641407c95ffed6c284dca",
+  "independent_matching_files": 58
+}
