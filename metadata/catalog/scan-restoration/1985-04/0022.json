@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-04/packages/whole-issue/0022.json",
+    "sha256": "4811e5d612c64cc05c58081e07f655744dd45e9adb63fd689e2958c1c200e545",
+    "bytes": 62752
+  },
+  "title": "프린터 활용방법",
+  "toc_entry_id": "maso-1985-04-toc-0022",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/articles/0022/map.json",
+    "sha256": "2f235efcb3c9632aa2f3d3d3d67b933afb6cdae3836903566a67856f5e64e7b6",
+    "bytes": 54550
+  },
+  "reading": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/articles/0022/reading.json",
+    "sha256": "40e88c86502ed12faeae83779db709457d20475ca579496583632401014ad795",
+    "bytes": 59966
+  },
+  "native_manifest_sha256": "2d6acd71dc5cd85ea42fc9ac5687e0e058a1fcaee804d5fbbe024e2d05e5cb06",
+  "independent_matching_files": 284
+}
