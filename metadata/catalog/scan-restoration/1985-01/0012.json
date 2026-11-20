@@ -1,7 +1,7 @@
 {
   "article": {
     "path": "archive/scans/1985-01/packages/whole-issue/0012.json",
-    "sha256": "9af682d48d9e71b329a62f98104989761b9f0fcfdedf111bfc9ff413b70d5283",
+    "sha256": "e34cc2f558c6849bbfc58cdfe48037edec0ae699f152a52e31c4a142173ffc24",
     "bytes": 24104
   },
   "title": "애플 팁",
@@ -15,9 +15,9 @@
   },
   "reading": {
     "path": "archive/scans/1985-01/restoration/whole-issue/articles/0012/reading.json",
-    "sha256": "c594aaeb67449346705fc8dc33a082c0955e48ba86b238a65780c68da688456d",
-    "bytes": 16596
+    "sha256": "213cd7bf0b36a2c7a35870a797ccfce0d0b0d334257b6456e2b6eba88e4c7e7d",
+    "bytes": 16600
   },
-  "native_manifest_sha256": "498e174f0d65cc69ff7717250d9b6fd1d80ab5406de07d00c25c0cdbddcc68ec",
+  "native_manifest_sha256": "be9a8ea4a23baf41e0625b2c6fbd23e8975698dae36dce3c178640b776ca0058",
   "independent_matching_files": 106
 }

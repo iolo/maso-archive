@@ -170,3 +170,5 @@ The downloadable listing for [숨겨진 단어 찾기](0006.json) now preserves 
 The downloadable listing for [함수 그래프](0009.json) now preserves the 9 previously joined block boundaries. Compared all 132 output lines with the reviewed article blocks and reproduced all 266 export files.
 
 The downloadable listing for [SPC-1000 팁](0011.json) now preserves the 1 previously joined block boundaries. Compared all 61 output lines with the reviewed article blocks and reproduced all 58 export files.
+
+The downloadable listing for [애플 팁](0012.json) now preserves the 2 previously joined block boundaries. Compared all 77 output lines with the reviewed article blocks and reproduced all 106 export files.
