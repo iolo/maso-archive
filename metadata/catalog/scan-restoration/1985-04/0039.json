@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-04/packages/whole-issue/0039.json",
+    "sha256": "bedd62ea0d9a9fbcbef6ddcc6e2156e631a3121c1b113a0d0c03f16243158b59",
+    "bytes": 33140
+  },
+  "title": "유틸리티 : 42 컬럼",
+  "toc_entry_id": "maso-1985-04-toc-0039",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/articles/0039/map.json",
+    "sha256": "cedb6548a7a5a279026d9c0990b6340031facf561f61a98f989ba183111c42d0",
+    "bytes": 26020
+  },
+  "reading": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/articles/0039/reading.json",
+    "sha256": "553330df1df15a680b1d789b89713e784284fb9442a52f4979edaaeb39cc2299",
+    "bytes": 52487
+  },
+  "native_manifest_sha256": "34387fd2c3f257b306e985ca441c05968068bd74f6a06322450a3d75e0b96a68",
+  "independent_matching_files": 136
+}

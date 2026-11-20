@@ -41,3 +41,4 @@ The [Daewoo IQ 1000 award announcement](unlisted-daewoo-software-awards.json) on
 | [0008](0008.json) | 정보 레이다 | 128–137 | Restored 28 domestic news reports, five workshop dates and 15 lessons, the 117 Daewoo prize entries and all 14 academic paper awards. | 332 |
 | [0001](0001.json) | 특집 : SPC-1000의 IOCS 분석 | 113–127 | Restored all eleven diagrams and seven listings. Verified 596 consecutive bytes and 63 control-transfer targets in the 420-row monitor and screen-control source. | 405 |
 | [0022](0022.json) | 프린터 활용방법 | 64–72 | Read four BASIC examples and 41 Epson control codes. Both dot diagrams reproduce the ten bytes in listing 3. Preserved 95 base glyphs and 47 national replacements in their printed grids. | 284 |
+| [0039](0039.json) | 유틸리티 : 42 컬럼 | 174–180 | Read the assembler listing and BASIC demo. Checked 702 consecutive object bytes, all 51 control transfers and all 96 character checksums. The drawn A matches the font bytes. | 136 |
