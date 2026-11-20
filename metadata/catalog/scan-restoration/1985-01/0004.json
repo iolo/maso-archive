@@ -1,7 +1,7 @@
 {
   "article": {
     "path": "archive/scans/1985-01/packages/whole-issue/0004.json",
-    "sha256": "9356f4e873d95a80ad64588c6c28a8cba7cd506941f60591a91b711e686e7846",
+    "sha256": "7d14194f86f479903f543f6d7f88490334f251dd4c7a6899dc74a2a1cb38584a",
     "bytes": 132633
   },
   "title": "간이 성적 처리 프로그램",
@@ -15,9 +15,9 @@
   },
   "reading": {
     "path": "archive/scans/1985-01/restoration/whole-issue/articles/0004/reading.json",
-    "sha256": "d366d47b7e06eb2e58163d858f1a94ba907b52646f254e422313bd004d36be85",
-    "bytes": 126857
+    "sha256": "1550d8b618cee06c7baf75cd1e1dc853e18c13181164b31f229e13ff25d14dc7",
+    "bytes": 126919
   },
-  "native_manifest_sha256": "2f9f2fb972dd8fa926e858a54024f6eafbb31f4e02ad1b8ee6bed13195bb9ed4",
+  "native_manifest_sha256": "d137aad82c3adbb3edb3bc20120a58cfd9127ba9e2c5f69e2bb8c963dbef2d44",
   "independent_matching_files": 572
 }

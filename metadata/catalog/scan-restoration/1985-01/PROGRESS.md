@@ -162,3 +162,5 @@ The downloadable listing for [특집 II : 애플 베이직에서 기계어로](0
 The [remaining news pages, folios 143–147](0032-folios-143-147.json), preserve fourteen domestic items and five international reports. The review covered the three competition deadlines, all four office notices, the exponents in the language research seminar report, and the specifications and production projections in the Toshiba SRAM report.
 
 The downloadable listing for [신년특집 : 1라인 콘테스트 결과 발표](0003.json) now preserves the 49 previously joined block boundaries. Compared all 102 output lines with the reviewed article blocks and reproduced all 902 export files.
+
+The downloadable listing for [간이 성적 처리 프로그램](0004.json) now preserves the 31 previously joined block boundaries. Compared all 419 output lines with the reviewed article blocks and reproduced all 572 export files.
