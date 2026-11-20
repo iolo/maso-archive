@@ -1,0 +1,47 @@
+{
+  "toc_entry_id": "maso-1984-04-toc-0019",
+  "title": "기계어 강좌",
+  "evidence": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0019/checked-listings-and-character-table.json",
+    "sha256": "903403b41b325191d78abe00bacceda88d2fc53f70ac88713b50d8f41a1e929b",
+    "bytes": 6751
+  },
+  "pages": [
+    {
+      "path": "archive/scans/1984-04/pages/page-099.jpg",
+      "sha256": "25f6db974bfdfaa56fd4cdb7f85e9f4668c64869b373ab64f0c070a9ccdf17eb",
+      "bytes": 8427561
+    },
+    {
+      "path": "archive/scans/1984-04/pages/page-100.jpg",
+      "sha256": "7eb23654899bca065abe0868c8fb955e86ad49d0b24a0f310bb4166f691a84c6",
+      "bytes": 9012023
+    },
+    {
+      "path": "archive/scans/1984-04/pages/page-101.jpg",
+      "sha256": "c44f3537b2c7a5e90ca1deb79e5e927fbad3b22dd799d7566deea8c5017c292c",
+      "bytes": 8866891
+    },
+    {
+      "path": "archive/scans/1984-04/pages/page-103.jpg",
+      "sha256": "4271da59e3e0a39218568bd7216cb3961b2e84a9396d949a3b9866079c4cf81d",
+      "bytes": 8115689
+    },
+    {
+      "path": "archive/scans/1984-04/pages/page-105.jpg",
+      "sha256": "23eac10a2312651837065b49141f9861462fc42a680fd4872096b951c9901028",
+      "bytes": 9025399
+    }
+  ],
+  "object_bytes": {
+    "listing1": 8,
+    "listing2": 12,
+    "listing3": 28,
+    "listing4": 38
+  },
+  "character_rows": 96,
+  "remaining": [
+    "Read the body, diagrams and the load opcode table.",
+    "Build the native article and verify a second rebuild."
+  ]
+}

@@ -88,3 +88,10 @@ in BASIC line 280. All 35 shape boundaries then agree with the printed
 offsets in the 2,598-byte table. The separate routine contains 208 bytes.
 The transcription preserves the trailing comma in line 210. Listing 2 and
 the independent article rebuild are the next steps for this article.
+
+The [four Z80 listings and SPC-1000 character table](0019-listings.json)
+were checked against the April lesson on folios 98–105. The listings contain
+8, 12, 28 and 38 bytes respectively. Every printed address agrees with the
+preceding byte count. Figure 1 matches Listing 1 after the two CALL operands
+are read in memory order. The 96-row character table retains the arrows at
+94 and 95, the won sign at 124 and pi at 127.
