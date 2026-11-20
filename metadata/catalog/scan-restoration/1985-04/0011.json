@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-04/packages/whole-issue/0011.json",
+    "sha256": "5f1aaa1916e3ea593a2392ba3d2e276cbbecef9fe8a1801d461a12e6e4a08861",
+    "bytes": 4408
+  },
+  "title": "광고 색인",
+  "toc_entry_id": "maso-1985-04-toc-0011",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/articles/0011/map.json",
+    "sha256": "4d8195a35a8fad201d1cd129c3c4825b7d5a80973f48cf7712c6e45fbca23446",
+    "bytes": 3584
+  },
+  "reading": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/articles/0011/reading.json",
+    "sha256": "3048254b0bb8802ae3b516fde9b02fc99fdcf5a0e2fbc7ae17b338555e858d82",
+    "bytes": 2075
+  },
+  "native_manifest_sha256": "b69d6a5869cdd9efc8f421a6f9651b1e63e153125d92bf2cd5bf99e248612212",
+  "independent_matching_files": 21
+}
