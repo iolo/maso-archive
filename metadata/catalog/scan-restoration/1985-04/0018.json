@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-04/packages/whole-issue/0018.json",
+    "sha256": "aac0827d26b2acef45c63244ddd83a90e903af402b24e9d786964cbb01217e8d",
+    "bytes": 31909
+  },
+  "title": "개인용 로봇",
+  "toc_entry_id": "maso-1985-04-toc-0018",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/articles/0018/map.json",
+    "sha256": "ed30d3b91cfed60eebb5f3f38e18a92a583f2710d934ae73a9efc16c3ac36152",
+    "bytes": 20420
+  },
+  "reading": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/articles/0018/reading.json",
+    "sha256": "e14d84ab6ea906cb6c7e7a0417b053c17fea47516d8614ae617c4c1e85ed2150",
+    "bytes": 57735
+  },
+  "native_manifest_sha256": "0f5e013d99612f844749b95854ca74552afe4f6025cdc9730a5fd4d1bb7b8035",
+  "independent_matching_files": 133
+}
