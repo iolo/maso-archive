@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1984-04/packages/whole-issue/0042.json",
+    "sha256": "05046b57800d505ab39d5539fe2eb7bcce000c7b931ee5311157944ca3f02306",
+    "bytes": 64295
+  },
+  "title": "책속의 책 : 하드웨어 용어 사전",
+  "toc_entry_id": "maso-1984-04-toc-0042",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0042/map.json",
+    "sha256": "13e4032e83dd0f11a1cfad6a124169615f387a1af13cc301167f3ba40d2a7f83",
+    "bytes": 42637
+  },
+  "reading": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0042/reading.json",
+    "sha256": "1bb9463e519bfa02b6e24ba0ca25c70eaffd1260223475267db00b268dac7bef",
+    "bytes": 226534
+  },
+  "native_manifest_sha256": "4a431de20084fb6fbcb47167781b3efee5a4d58a9c45d217137c57b14e412532",
+  "independent_matching_files": 244
+}
