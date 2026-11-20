@@ -191,3 +191,5 @@ The [full information radar department](0032.json) covers all nine folios. The t
 ## CP/M 입문, folios 214–223
 
 The [opening four folios](0022-folios-214-217.json) cover the 60K Apple CP/M layout, the full page-zero DDT display and two file utility examples. The 248 dump bytes from 0008 through 00FF follow the first eight vector and device bytes. The utility instructions occupy eleven bytes, although the prose says nine. The printed save-range discrepancy is recorded alongside the source. The tutorial continues on folio 218.
+
+[Folios 218–220](0022-folios-218-220.json) preserve the rename result and seven console or system calls. IOBYTE 95H decodes to the printed binary value. The second buffer dump contains nine characters, ending at the F in MICRO SOF. The prose adds a T. The duplicate bit labels and assignments in the console table retain their printed values.
