@@ -31,3 +31,4 @@ The [Daewoo IQ 1000 award announcement](unlisted-daewoo-software-awards.json) on
 | [0017](0017.json) | 그래픽스 스탠다드의 태동 | 34–39 | Restored both credited NAPLPS articles in translation, both figures and six contacts. All nine chart percentages sum to 100. | 134 |
 | [0018](0018.json) | 개인용 로봇 | 40–44 | Restored the five-folio translation, its pull quote, nine manufacturer contacts and the robot-arm photograph. | 133 |
 | [0031](0031.json) | 함수 그래프 II | 104–106 | Rejoined the BASIC listing across columns and checked all 70 printed checksums for the 560-byte machine-language listing. | 97 |
+| [0020](0020.json) | 영어 속독법 APPLE SPRINT | 46–51 | Partial. All 311 BASIC lines and 200 vocabulary entries were recovered. The article refers to two explanatory lists absent from its printed extent. | 113 |

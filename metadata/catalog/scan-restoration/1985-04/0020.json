@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-04/packages/whole-issue/0020.json",
+    "sha256": "9d6c73d0a21d13468d001b881cebbfd6f58c1948baeb20897b2652a74d6b0b17",
+    "bytes": 27944
+  },
+  "title": "영어 속독법 APPLE SPRINT",
+  "toc_entry_id": "maso-1985-04-toc-0020",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/articles/0020/map.json",
+    "sha256": "af24a3b68337196c702f4b067561518bccc1c2c7334c1c90500069893ae62731",
+    "bytes": 17441
+  },
+  "reading": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/articles/0020/reading.json",
+    "sha256": "86abaa3f3b41c51fa38ce8d614cbd9205122ec6cb76ce8b43d15b1aa16f1aaad",
+    "bytes": 41342
+  },
+  "native_manifest_sha256": "c0a797f1ab4c8029af0120bf576647221be8345b5e6e407150a112a445c9cb4c",
+  "independent_matching_files": 113
+}
