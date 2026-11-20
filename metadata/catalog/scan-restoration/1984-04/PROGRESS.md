@@ -6,10 +6,11 @@ The [opening inventory](inventory.json) records all 257 scans and 50 contents id
 | --- | --- | --- | --- | ---: |
 | [0044](0044.json) | 편집자 노트 | 15 | Three columns, eleven body paragraphs and the closing notice. The split word 프로그램 joins across columns. | 24 |
 | [0049](0049.json) | 광고색인 | 245 | 24 advertiser and reference pairs in two columns, plus the tree illustration. The dictionary occupies the upper part of the page. | 21 |
+| [0005](0005.json) | UFO게임 | 38–39 | HYCOM-800 BASIC listing, twelve flowchart nodes, branch labels and controller keys. Original display glyphs are qualified. | 51 |
+| [0047](0047.json) | 복덕방 | 190 | One exchange, six wanted notices and one transfer. The adjacent advertisement is excluded. | 56 |
 
 The [source accounting](source-accounting.json) locates all 43 article extents and
 checks seven non-owning headings against the printed contents. Of the 257
 supplied scans, 219 contain listed articles. Page 245 belongs to two articles.
 The contest report on pages 202–203 has no canonical TOC identity. The original
 postcards, payment slips, spine and staff column have separate dispositions.
-| [0005](0005.json) | UFO게임 | 38–39 | HYCOM-800 BASIC listing, twelve flowchart nodes, branch labels and controller keys. Original display glyphs are qualified. | 51 |
