@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-04/packages/whole-issue/0010.json",
+    "sha256": "2f9c9c20dc4858ad604a263a6af1c5a4847a83bc64738bbf699d02082fee2957",
+    "bytes": 8851
+  },
+  "title": "1라인 콘테스트 우수작 : 그래픽 에디터",
+  "toc_entry_id": "maso-1985-04-toc-0010",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/articles/0010/map.json",
+    "sha256": "4801aa23f23b5cfebcd14719a8c742ddb8f6de3082d887ad57d1bb7e6fa149d6",
+    "bytes": 6958
+  },
+  "reading": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/articles/0010/reading.json",
+    "sha256": "b202f7038da5704744a347f53650dac645f1202228d273f40eba9fc4c047214b",
+    "bytes": 3174
+  },
+  "native_manifest_sha256": "f1b564046f67855b58ded4cb5fb13b8debc127324c9e4cc6ae5daf6eb9f73806",
+  "independent_matching_files": 41
+}
