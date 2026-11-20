@@ -45,6 +45,7 @@ The [opening inventory](inventory.json) records all 257 scans and 50 contents id
 | [0048](0048.json) | Q&A | 220–223 | Nine letters and answers, both transformer diagrams, the ampersand vector and the A–Z demonstration. The SPC-1000 address range and random-number formula retain the printed discrepancies. | 117 |
 | [0039](0039.json) | 6502 MUSIC | 204–208 | 159-line score editor and keyboard/paddle instrument. The loader consumes 226 of 228 printed DATA bytes. Its signed CALL reaches the opening JMP. | 102 |
 | [0040](0040.json) | 두더지 | 209–210, 212–213 | Mole contest game, both scoring flowcharts and full listing. The chart on 211 belongs to the airship game. The spy timeout costs 10 points and a wrong hole costs 20. | 73 |
+| [0041](0041.json) | 비행선 | 211, 214–217 | Airship contest game and its displaced flowchart. All twenty twelve-byte character patterns agree with the 128–147 character-definition loop. Graphic strings retain the source for review. | 93 |
 
 The [source accounting](source-accounting.json) locates all 43 article extents and
 checks seven non-owning headings against the printed contents. Of the 257

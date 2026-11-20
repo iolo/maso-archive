@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1984-04/packages/whole-issue/0041.json",
+    "sha256": "909bb34bdf5c1dbeff82a3246516587319c3da0a4c4d649466254d808b5547ce",
+    "bytes": 21801
+  },
+  "title": "비행선",
+  "toc_entry_id": "maso-1984-04-toc-0041",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0041/map.json",
+    "sha256": "1743e18f8102be4380f13664ffaa9b9b33dbb0662cdd3481e32828674a4cbb5f",
+    "bytes": 15050
+  },
+  "reading": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0041/reading.json",
+    "sha256": "9e35c062cfa915800fddf25c14cd53975f065162d9295371a7529e4b0d3b8aef",
+    "bytes": 25679
+  },
+  "native_manifest_sha256": "aa8ec96897c4016565c46e5c3cbf950c1c23890521b44167fe5d064c88b82df5",
+  "independent_matching_files": 93
+}
