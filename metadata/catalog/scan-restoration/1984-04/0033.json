@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1984-04/packages/whole-issue/0033.json",
+    "sha256": "c9441dfcc32e622bf9a95fb6e10ba6bab578dac5d19b0150168963fa7428cbd3",
+    "bytes": 61868
+  },
+  "title": "회계관리프로그램",
+  "toc_entry_id": "maso-1984-04-toc-0033",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0033/map.json",
+    "sha256": "a3605c524d6653aaa39d38e30ace796621b4e16706e81b7573a873d144cd2c6d",
+    "bytes": 31818
+  },
+  "reading": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0033/reading.json",
+    "sha256": "8ddb1bc3b0dae0be28f2a4a0dfb4db07726d7b8e3212a9beec1b3dad535c3d05",
+    "bytes": 95393
+  },
+  "native_manifest_sha256": "0b540cab3dcf919a6d0f63fd4f8292246abeabb52edcc979d80d08387741c6a9",
+  "independent_matching_files": 260
+}
