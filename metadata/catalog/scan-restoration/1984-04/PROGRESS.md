@@ -31,6 +31,7 @@ The [opening inventory](inventory.json) records all 257 scans and 50 contents id
 | [0022](0022.json) | 소프트웨어 복사 방지 기술 | 118–120 | Restored the final installment, the two illustrations, all five numbered sections and the printed Apple DOS examples. | 107 |
 | [0023](0023.json) | 기초 테크닉 코너 | 121–123 | Traced all ten Apple II, FC-100 and SPC-1000 screen-clearing examples, both display-fill samples and the 32-space string in Figure 7. | 162 |
 | [0024](0024.json) | 한글로 명령을… | 124–128 | Restored 76 BASIC and 19 disk command rows. Matched the two 59-line reversal games and checked the extra line in the English multiplication example. | 102 |
+| [0025](0025.json) | 자료 구조 | 129–133 | Restored the stack, queue and circular queue examples, the PL/I postfix converter and all pointer diagrams. Preserved the printed mnemonics and code discrepancies for review. | 154 |
 
 The [source accounting](source-accounting.json) locates all 43 article extents and
 checks seven non-owning headings against the printed contents. Of the 257

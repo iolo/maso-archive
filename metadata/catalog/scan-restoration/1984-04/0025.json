@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1984-04/packages/whole-issue/0025.json",
+    "sha256": "51f6e8ff335a60522026b9f688cf582cf0a2cd08865f05d8e106ec874165b748",
+    "bytes": 33838
+  },
+  "title": "자료 구조",
+  "toc_entry_id": "maso-1984-04-toc-0025",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0025/map.json",
+    "sha256": "027716e04dacd5236e05c012d55b3d2ae1f5cf4d12fa6169f99cec0ca18e6434",
+    "bytes": 21233
+  },
+  "reading": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0025/reading.json",
+    "sha256": "9d8cd4afd5a4cf77254297fb459a686b1b39a49feecec2d19e6182b96be8b8cc",
+    "bytes": 39077
+  },
+  "native_manifest_sha256": "26dae36bd0e307c84083443ebff3172e5d945944ea0f61fcae27d2b94e9b7854",
+  "independent_matching_files": 154
+}
