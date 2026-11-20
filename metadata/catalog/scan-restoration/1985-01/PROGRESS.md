@@ -70,3 +70,5 @@ The [full contest article](0003.json) combines all 23 folios and 281 regions. Tw
 [The BASIC listing on folios 67–70](0004-folios-67-70.json) covers lines 62–4525. Lines 2270 and 2310 explicitly test a period to enter 100, resolving the blank key label in the prose on folio 61. The score, tie-ranking and report routines can now be compared directly with their printed examples.
 
 [The final listing pages, folios 71–73](0004-folios-71-73.json), preserve 174 more numbered lines, including the page break inside line 4970, all 31 four-field subject definitions and the four EE terminators. Line 6145 targets 6399 as printed, while the return is numbered 6999. The article retains this discrepancy for volunteer review.
+
+[The complete printed grade sheet on folio 74](0004-folios-74.json) contains 70 students and 18 subjects. All 1,260 marks reproduce the printed totals, ranks with ties, rank flags, subject means and population standard deviations. The class total is 95,820. Several dot-matrix names remain uncertain.

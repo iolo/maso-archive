@@ -1,0 +1,19 @@
+{
+  "volume": "1985-01",
+  "toc_entry_id": "maso-1985-01-toc-0004",
+  "reading": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/revisions/0004-grade-74/review-74.json",
+    "sha256": "3c4e11f7203860ccd1174fd24090a1e972f1d9632f65b453ce0fc38e6bbf424e",
+    "bytes": 44872
+  },
+  "observations": [
+    {
+      "path": "archive/scans/1985-01/restoration/whole-issue/revisions/0004-grade-74/ocr-077/observations.json",
+      "sha256": "75345b99ae4dfd0221d828af5cf748e68c56605494fd1a635c180ab2ae566f65",
+      "bytes": 3271
+    }
+  ],
+  "reviewed_regions": 12,
+  "score_cells": 1260,
+  "article_package_verified": false
+}
