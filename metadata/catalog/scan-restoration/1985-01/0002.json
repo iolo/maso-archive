@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-01/packages/whole-issue/0002.json",
+    "sha256": "dbce1ccba23ceedb1331b35ae1f32145b90231b23fd380354f37760db1d81e38",
+    "bytes": 53486
+  },
+  "title": "특집 II : 애플 베이직에서 기계어로",
+  "toc_entry_id": "maso-1985-01-toc-0002",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0002/map.json",
+    "sha256": "b3278a5bf1b4e12498bb25b0545554e5a892084bd78f11df62e7eabdd9c5a82d",
+    "bytes": 27906
+  },
+  "reading": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0002/reading.json",
+    "sha256": "ab4aeb63dbb45e2ed32fc51c0b76ec6e75d69545acfb11927129c8d22a5b5137",
+    "bytes": 66350
+  },
+  "native_manifest_sha256": "bf7509d53a2ae9be71b4a833c4b60664826d73e6f61a3a2678255c8d5f9b1c71",
+  "independent_matching_files": 219
+}

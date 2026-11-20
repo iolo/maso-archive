@@ -28,6 +28,7 @@ The [opening inventory](inventory.json) records all 246 scans and 34 contents id
 | [0028](0028.json) | Q·A | 28–32 | Restored nine reader exchanges, the EDASM listing and all eight stages of the quicksort table. Verified the first partition, final order and two inconsistent intermediate rows. | 212 |
 | [0018](0018.json) | 하드웨어 리뷰 | 148–151 | Restored both models and all six configured-system prices. The four component prices reproduce the printed base price of 4,716,000 won. | 154 |
 | [0001](0001.json) | 특집 I : 베이직과 기계어의 만남 | 154–181 | Restored the full 28-page feature. The SPC-1000 listing has 600 consecutive bytes. Reassembly matched all 939 explicitly printed Apple SEARCH bytes. | 634 |
+| [0002](0002.json) | 특집 II : 애플 베이직에서 기계어로 | 182–191 | Restored the four assembly listings and the BASIC demonstration. Four independent assemblies matched 797 printed bytes. | 219 |
 
 ## Other restored material
 
@@ -124,3 +125,5 @@ The [full BASIC and machine-language feature](0001.json) combines all 28 folios.
 [Folios 185–187](0002-folios-185-187.json) preserve the game logic, scrolling explanation, closing editorial, both complete paddle listings and the first 83 lines of the graphics routine LASER. Reassembling PADDLE1 and PADDLE2 reproduced all 76 and 61 printed bytes. PADDLE1 line 56 reads zero-page address 250, and its final printed instruction stores TEMP.
 
 [Folios 188–191](0002-folios-188-191.json) finish the LASER listing, the scrolling routine and its BASIC demo. Checked all 193 pairs in the screen address table, including the final wrap to the first row. Line 223 has a blank after a dollar sign in the source operand. The printed object column gives $26. Using that digit pair in the independent assembly reproduced every printed object byte.
+
+Two independent exports of the [full installment](0002.json) matched across 219 files covering all ten folios. The exported text joins the PREAD explanation across its column break and preserves the blank operand on line 223.
