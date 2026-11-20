@@ -33,11 +33,19 @@ matched across all eleven files, including the four original JPEGs.
 The [SPC-1000 feature mapping and OCR pass](0001-mapping.json) covers folios
 16–30. The map locates all fourteen numbered figures and three additional
 images among the body columns. Raw text, word positions and settings were
-checked against their recorded hashes for 107 text regions. Proofreading
-and the native article rebuild are pending.
+checked against their recorded hashes for 107 text regions. This was the initial pass.
 
 The [feature opening reading](0001-opening-reading.json) preserves the
 source-compared text of all 22 mapped regions on folios 16–18, including the
 labels in the first two memory maps. The prose gives 09FFH as the upper
 attribute-memory address. The figure places the next boundary at 1000H.
-Both readings are retained. Folios 19–30 still need editorial review.
+Both readings are retained.
+
+The [revised feature map](0001-mapping-r02.json) widens the page-17 memory
+heading and the column that begins with 1000. Their initial crops clipped
+the type. Both revised crops were inspected and all 107 OCR observations
+were verified. The [reviewed folios 16–20](0001-folios-16-20.json) now cover
+44 regions, including seven numbered figures. The page-19 grid retains the
+shaded cell at row 020, column 02. On page 20 the two PCG address diagrams
+retain the printed boundaries. Folios 21–30 and the native feature rebuild
+remain open.

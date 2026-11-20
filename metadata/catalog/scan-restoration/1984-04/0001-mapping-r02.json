@@ -1,0 +1,107 @@
+{
+  "volume": "1984-04",
+  "toc_entry_id": "maso-1984-04-toc-0001",
+  "stage": "mapped and raw OCR observed",
+  "pages": 15,
+  "map": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/revisions/0001-r02/map.json",
+    "sha256": "128d1969a1947830b771a1183aa68e1b7811e497580a25170ca1f475a10056d3",
+    "bytes": 74781
+  },
+  "storage": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/revisions/0001-r02/storage.json",
+    "sha256": "037e2b10631d6ed744415972d1be8832a7c9ce27fc40bf9a76103618f09b7ebd",
+    "bytes": 667
+  },
+  "regions": {
+    "title": 1,
+    "section-label": 26,
+    "byline": 1,
+    "prose": 65,
+    "figure": 17,
+    "caption": 14
+  },
+  "ocr_regions": 107,
+  "recognized_text_proofread": false,
+  "observations": [
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/revisions/0001-r02/ocr-018/observations.json",
+      "sha256": "21fa1a4d4d002df51c7d56fbb59e9bff8abd2ce0eff801d845e5999633e67902",
+      "bytes": 5738
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/revisions/0001-r02/ocr-019/observations.json",
+      "sha256": "371e40d16a111b2df9eb097386a27f5f7b063a7a3a06561873160ce676877eeb",
+      "bytes": 10782
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/revisions/0001-r02/ocr-020/observations.json",
+      "sha256": "b6ee86d1138b1dc3d15ab4647f05d429880a762caf6b0d1ec037f323ae712322",
+      "bytes": 10844
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/revisions/0001-r02/ocr-021/observations.json",
+      "sha256": "689c989f6da29ebf27a4f1ec7e17afbf12654bf8257efdc4ddddc4b0ae2e0b9c",
+      "bytes": 12119
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/revisions/0001-r02/ocr-022/observations.json",
+      "sha256": "9748fa1b786767e635cad19fe2da8191e742b6429117daa804cb96406a916bea",
+      "bytes": 10748
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/revisions/0001-r02/ocr-023/observations.json",
+      "sha256": "9b96810fd907ca3d920fa5c78f9319e95dc9ec8695b479d50338c7d0573237e1",
+      "bytes": 8156
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/revisions/0001-r02/ocr-024/observations.json",
+      "sha256": "cdfa6512ec46a7be06da8ab92c752bce4bb46a9cd7d62ff812d4865aef993c62",
+      "bytes": 9487
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/revisions/0001-r02/ocr-025/observations.json",
+      "sha256": "70ac7cebca492a4f76a73a567ff1d20bb3765fcbd6df5326ce78f6d1412d7dd0",
+      "bytes": 10684
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/revisions/0001-r02/ocr-026/observations.json",
+      "sha256": "c1a4d950f5c8f13348250dc455e6125d9712303911598155dbd0f577381c59dc",
+      "bytes": 12039
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/revisions/0001-r02/ocr-027/observations.json",
+      "sha256": "b704b6b2959b4c67e10d99e8e42d5bc707bcc302f1ebd2c59496c9e968a328ed",
+      "bytes": 5734
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/revisions/0001-r02/ocr-028/observations.json",
+      "sha256": "9675cf54a077b2063189914b3ec7a570aff84ebc4a32ca0644fb27d414fee5d2",
+      "bytes": 13208
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/revisions/0001-r02/ocr-029/observations.json",
+      "sha256": "2ea74929ca0c37fd28a8d9f35bf49d00b3b86f95ec76a2e94ad855dbdfe5ea7b",
+      "bytes": 13294
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/revisions/0001-r02/ocr-030/observations.json",
+      "sha256": "344abdcba16cfff40e5132a9a7c18e6de8042006dc891fac98eb09df01d49db7",
+      "bytes": 8370
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/revisions/0001-r02/ocr-031/observations.json",
+      "sha256": "65278fbe84b0c14d8560d3fd51926ceaa862bcd556330828a73c6374af2de1a5",
+      "bytes": 6936
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/revisions/0001-r02/ocr-032/observations.json",
+      "sha256": "25ab72ab5aa29a17bdb4cd0f5e6f09f481552b68ad5f7c1e50e34580e0a3d6a1",
+      "bytes": 7083
+    }
+  ],
+  "pending": [
+    "Review prose, figures and tables against the mapped scans.",
+    "Build and independently verify the native article package."
+  ]
+}
