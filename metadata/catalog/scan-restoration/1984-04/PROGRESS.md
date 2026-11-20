@@ -8,6 +8,7 @@ The [opening inventory](inventory.json) records all 257 scans and 50 contents id
 | [0049](0049.json) | 광고색인 | 245 | 24 advertiser and reference pairs in two columns, plus the tree illustration. The dictionary occupies the upper part of the page. | 21 |
 | [0005](0005.json) | UFO게임 | 38–39 | HYCOM-800 BASIC listing, twelve flowchart nodes, branch labels and controller keys. Original display glyphs are qualified. | 51 |
 | [0047](0047.json) | 복덕방 | 190 | One exchange, six wanted notices and one transfer. The adjacent advertisement is excluded. | 56 |
+| [0045](0045.json) | 신간안내 및 서평 | 218–219 | Both book reviews, original reviewer credits, cover pictures, prices and two cross-column joins. | 58 |
 
 The [source accounting](source-accounting.json) locates all 43 article extents and
 checks seven non-owning headings against the printed contents. Of the 257

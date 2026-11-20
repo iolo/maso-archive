@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1984-04/packages/whole-issue/0045.json",
+    "sha256": "77f9e06e3aa3c12704986423d45e662baa1a68ea0d9141a6cfaab70e7c6b3d36",
+    "bytes": 13088
+  },
+  "title": "신간안내 및 서평",
+  "toc_entry_id": "maso-1984-04-toc-0045",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0045/map.json",
+    "sha256": "4bbf497426c8d3e0485af2c2c24f3071e23ba80aebd4a1ba530949b631e7e4d2",
+    "bytes": 8123
+  },
+  "reading": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0045/reading.json",
+    "sha256": "4d28814c34bf440f536ebc8988f61cdcf231be364dc0b9e17399bac698c85f95",
+    "bytes": 20681
+  },
+  "native_manifest_sha256": "9033f3838afebbf4675b10157f3bf77ff2d968357c2db72b13e45d26f67c7c6d",
+  "independent_matching_files": 58
+}
