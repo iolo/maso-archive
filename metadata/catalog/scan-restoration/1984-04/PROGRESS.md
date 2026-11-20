@@ -123,3 +123,10 @@ editorial includes the judges’ six columns and the table of 28 submissions.
 The four prose joins preserve words and sentences that continue across columns
 or pages. The table retains two blank categories and two blank occupations.
 The three awarded programs link to their cataloged April articles.
+
+The [hardware dictionary opening and A–B entries](0042-folios-224-226.json)
+cover folios 224–226. All 22 dictionary pages now have mapped regions and raw
+OCR. The source reading on these first three pages includes the introductory
+editorial, the AND illustration and truth table, the printed barcode and
+definitions through “bit.” The upper portion of folio 245 belongs to the
+dictionary. Its advertising index already has a separate article package.
