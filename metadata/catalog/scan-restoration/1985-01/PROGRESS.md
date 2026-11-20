@@ -23,8 +23,11 @@ The [opening inventory](inventory.json) records all 246 scans and 34 contents id
 | [0009](0009.json) | 함수 그래프 | 90–95 | Reassembled GRAPH-SUB and matched all 138 printed bytes at $0300–$0389. Verified the four CALL destinations in the 33-line Applesoft listing and both printed program listings. | 266 |
 | [0023](0023.json) | 사운드 그래프 | 228–230 | Restored the MSX sound editor, its 149 BASIC lines and all 264 hexadecimal bytes. Verified the loader range and all 18 distinct branch targets. One clipped digit is marked in line 2020. | 54 |
 | [0024](0024.json) | 위 아래로 펼쳐라 | 231–234 | Decoded all 291 printed machine bytes against their Z80 instructions and checked the 46-line BASIC test. Partial because listing 1 omits the code for its J80 draw routine. | 98 |
+| [0033](0033.json) | 복덕방 | 235–238 | Checked 75 printed offers across all four folios, including their individual prices, shared contacts and the transition from exchanges to sales on 237. | 297 |
 
 ## Other restored material
+
+The [book advertisement on folio 231](unlisted-silicon-valley-book.json) and the [publisher’s back-volume notice on folio 238](unlisted-back-volume-ordering.json) have separate records. The notice preserves its conflicting inaugural-volume dates and all four historical price bands.
 
 The [에이포인트 office notice on folio 230](unlisted-apoint-office-notice.json) shares the page with 사운드 그래프. Its address, date, telephone and labeled street map have their own record.
 

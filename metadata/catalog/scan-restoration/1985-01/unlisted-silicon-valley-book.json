@@ -1,0 +1,22 @@
+{
+  "evidence": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/unlisted/silicon-valley-book.json",
+    "sha256": "33c39eea20e8a0086d7f3c8954d22a05cde4960f5d6168cf16f04db0acb871e4",
+    "bytes": 3398
+  },
+  "source_pages": [
+    {
+      "path": "archive/scans/1985-01/pages/page-231.jpg",
+      "sha256": "2ce9b3b7ad1fde154ad58915bbe13852f39dacd97f7ec504e5d0f23f4c0b788e",
+      "bytes": 8383003
+    }
+  ],
+  "regions": 7,
+  "source_filename_numbers": [
+    231
+  ],
+  "review": "Checked the book title, book jacket, promotional copy and credits in the lower left panel of folio 231. The adjoining SPC-1000 article excludes this box.",
+  "uncertainties": [
+    "Tiny credit lines on the photographed book jacket are indistinct. The advertisement repeats the credits below the jacket."
+  ]
+}

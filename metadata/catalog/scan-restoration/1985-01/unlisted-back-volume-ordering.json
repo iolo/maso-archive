@@ -1,0 +1,20 @@
+{
+  "evidence": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/unlisted/back-volume-ordering.json",
+    "sha256": "193c24cbe26e38da2bdf973b3b4a4df6486fe2a94ad1b823e198a3a638b617bd",
+    "bytes": 3533
+  },
+  "source_pages": [
+    {
+      "path": "archive/scans/1985-01/pages/page-238.jpg",
+      "sha256": "4339b29caca208e53bebcd0eafc749bc774d8e9de5b95e9c39dad85f7b2fd70d",
+      "bytes": 8029436
+    }
+  ],
+  "regions": 6,
+  "source_filename_numbers": [
+    238
+  ],
+  "review": "Checked all four price bands and the historical payment details. The postscript calls the November inaugural volume 84년 although the price table starts at November 1983. Preserved both readings.",
+  "uncertainties": []
+}
