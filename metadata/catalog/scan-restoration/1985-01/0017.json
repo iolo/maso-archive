@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-01/packages/whole-issue/0017.json",
+    "sha256": "990e5bbbe351ca3630c3605ec00da84a8d37d6e6273b7216f835877d9e0dc8e7",
+    "bytes": 18013
+  },
+  "title": "사과 서리",
+  "toc_entry_id": "maso-1985-01-toc-0017",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0017/map.json",
+    "sha256": "c6ff9648c55ec356a690b442e008c10bd5ae9979c3189e73023bea95df35ee57",
+    "bytes": 9727
+  },
+  "reading": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0017/reading.json",
+    "sha256": "063b2ac0b89ac53d5e9d532382baff56893e5fa71ff534ba1b81466373f2949c",
+    "bytes": 25898
+  },
+  "native_manifest_sha256": "ea9a2ab5ff439e7484046c7afbd1343b831fa9e1e881010ad2e957da0c8fd58f",
+  "independent_matching_files": 74
+}
