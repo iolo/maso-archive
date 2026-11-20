@@ -1,0 +1,26 @@
+{
+  "evidence": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/unlisted/contest-results.json",
+    "sha256": "a43d4eb68cf9bc52b5cb8f1acc843d50bc0686ceb581f4f90370573c1dd124e3",
+    "bytes": 15624
+  },
+  "source_pages": [
+    {
+      "path": "archive/scans/1984-04/pages/page-202.jpg",
+      "sha256": "38a980f03262637a6ddff1c9f27b6dd019d2aef119fa209893fbcebbfba93ef7",
+      "bytes": 6513860
+    },
+    {
+      "path": "archive/scans/1984-04/pages/page-203.jpg",
+      "sha256": "12a09ba42e0d89f6722b0a7b5c43b8208fd9921129450f22b9f8518b0dd331bd",
+      "bytes": 6844064
+    }
+  ],
+  "printed_rows": 28,
+  "columns": 6,
+  "related_toc_entry_ids": [
+    "maso-1984-04-toc-0039",
+    "maso-1984-04-toc-0040",
+    "maso-1984-04-toc-0041"
+  ]
+}

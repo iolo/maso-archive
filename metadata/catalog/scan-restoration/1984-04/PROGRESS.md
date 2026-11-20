@@ -116,3 +116,10 @@ were checked against the April lesson on folios 98–105. The listings contain
 preceding byte count. Figure 1 matches Listing 1 after the two CALL operands
 are read in memory order. The 96-row character table retains the arrows at
 94 and 95, the won sign at 124 and pi at 127.
+
+The [fourth software contest results](unlisted-contest-results.json) on
+folios 202–203 have no separate entry in the printed contents. The restored
+editorial includes the judges’ six columns and the table of 28 submissions.
+The four prose joins preserve words and sentences that continue across columns
+or pages. The table retains two blank categories and two blank occupations.
+The three awarded programs link to their cataloged April articles.
