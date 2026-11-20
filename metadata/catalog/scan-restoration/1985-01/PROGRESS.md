@@ -16,6 +16,7 @@ The [opening inventory](inventory.json) records all 246 scans and 34 contents id
 | [0013](0013.json) | MSX 팁 | 192–193 | Joined the split BASIC statement and checked the eight sprite grids against all 32 printed data bytes. | 50 |
 | [0005](0005.json) | 수학을 통한 논리 학습 | 75–77 | Checked all 32 BASIC lines and independently verified every printed factorial from 1! through 40!. | 91 |
 | [0003](0003.json) | 신년특집 : 1라인 콘테스트 결과 발표 | 36–58 | Restored the judging report, seven award rows, platform listings and all 678 register rows. Checked the fresh-cache export and the joined paragraphs. | 902 |
+| [0004](0004.json) | 간이 성적 처리 프로그램 | 59–74 | Restored 16 numbered illustrations, 414 BASIC lines and the 70-student report. Verified all 1,260 marks against printed totals, ranks and subject statistics. | 572 |
 
 ## Other restored material
 
@@ -59,7 +60,7 @@ The [source extent pass](source-accounting.json) located all 33 cataloged articl
 
 The [full contest article](0003.json) combines all 23 folios and 281 regions. Two independent exports matched across all 902 files. Every register row appears in the exported article text. Checked joins include the cross-page BASIC keyword READ and the sentence interrupted by the Möbius drawing.
 
-## Grade-processing program in progress
+## Grade-processing article, folios 59–74
 
 [Folios 59–60](0004-folios-59-60.json) preserve the program introduction, hardware requirements, data and name entry, and five numbered screens or printouts. The sample school subject-code table skips 7–28 and leaves the name for 32 blank. The article continues through folio 74.
 
@@ -72,3 +73,5 @@ The [full contest article](0003.json) combines all 23 folios and 281 regions. Tw
 [The final listing pages, folios 71–73](0004-folios-71-73.json), preserve 174 more numbered lines, including the page break inside line 4970, all 31 four-field subject definitions and the four EE terminators. Line 6145 targets 6399 as printed, while the return is numbered 6999. The article retains this discrepancy for volunteer review.
 
 [The complete printed grade sheet on folio 74](0004-folios-74.json) contains 70 students and 18 subjects. All 1,260 marks reproduce the printed totals, ranks with ties, rank flags, subject means and population standard deviations. The class total is 95,820. Several dot-matrix names remain uncertain.
+
+[The full grade-processing article](0004.json) combines all 16 folios and 161 regions. Two independent article exports matched across all 572 files. The exported listing preserves the cross-page join in line 4970. The exported article text contains all 70 grade records.

@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-01/packages/whole-issue/0004.json",
+    "sha256": "9356f4e873d95a80ad64588c6c28a8cba7cd506941f60591a91b711e686e7846",
+    "bytes": 132633
+  },
+  "title": "간이 성적 처리 프로그램",
+  "toc_entry_id": "maso-1985-01-toc-0004",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0004/map.json",
+    "sha256": "e8b80dd88480f9128e74afedaf553ff4e3e665ae681670fad6f2790414670480",
+    "bytes": 77445
+  },
+  "reading": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0004/reading.json",
+    "sha256": "d366d47b7e06eb2e58163d858f1a94ba907b52646f254e422313bd004d36be85",
+    "bytes": 126857
+  },
+  "native_manifest_sha256": "2f9f2fb972dd8fa926e858a54024f6eafbb31f4e02ad1b8ee6bed13195bb9ed4",
+  "independent_matching_files": 572
+}
