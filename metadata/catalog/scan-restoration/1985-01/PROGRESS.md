@@ -182,3 +182,5 @@ The downloadable listing for [사운드 그래프](0023.json) now preserves the 
 The downloadable listing for [위 아래로 펼쳐라](0024.json) now preserves the 8 previously joined block boundaries. Compared all 283 output lines with the reviewed article blocks and reproduced all 98 export files.
 
 The downloadable listing for [이 책을 처음 대하는 독자에게](0027.json) now preserves the 8 previously joined block boundaries. Compared all 51 output lines with the reviewed article blocks and reproduced all 207 export files.
+
+The downloadable listing for [Q·A](0028.json) now preserves the 1 previously joined block boundaries. Compared all 15 output lines with the reviewed article blocks and reproduced all 212 export files.
