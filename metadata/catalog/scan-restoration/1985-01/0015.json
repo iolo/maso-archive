@@ -1,7 +1,7 @@
 {
   "article": {
     "path": "archive/scans/1985-01/packages/whole-issue/0015.json",
-    "sha256": "338cb303018f3286c3b7b2dc8eaef05a0bf5fe319e9a7bae5c30ec7fa3ff74d9",
+    "sha256": "c8cc1b159ff3e4a25cae76cc19a51a31a1bcfc202e21467e560133bcc401c9f5",
     "bytes": 39864
   },
   "title": "짝 맞추기",
@@ -15,9 +15,9 @@
   },
   "reading": {
     "path": "archive/scans/1985-01/restoration/whole-issue/articles/0015/reading.json",
-    "sha256": "ed8668dc46914c374238d999b0372bc52bf492ab6b73286ddf9c17ddb8cad286",
-    "bytes": 87949
+    "sha256": "198f2990b45cdd7c39161000171d75d0f792f169e2ee7f0cd89dfbb00172c5c5",
+    "bytes": 87995
   },
-  "native_manifest_sha256": "a5c5da8870f188915a58b4e0062d29b49d9a00c2aa8356336e5d79960f63c356",
+  "native_manifest_sha256": "724093ef0a20818327600c6a3186a855f7db5077e40885da6d77e2760deb9f2f",
   "independent_matching_files": 160
 }
