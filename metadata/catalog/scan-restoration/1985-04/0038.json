@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-04/packages/whole-issue/0038.json",
+    "sha256": "9b08b9534d7f415365746ea10b40fd31970c0770b0a47d98c5dcc314a5671b66",
+    "bytes": 30642
+  },
+  "title": "기계어 테크닉 : 펑션 키이",
+  "toc_entry_id": "maso-1985-04-toc-0038",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/articles/0038/map.json",
+    "sha256": "064be2d3ad8ca243d6ba0696d93362586c1027cec3f07df408a75930558abf5d",
+    "bytes": 19857
+  },
+  "reading": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/articles/0038/reading.json",
+    "sha256": "86a34754d913cfb27054fbc567709d77d288f702ed995ef09ac0aa9126cb631e",
+    "bytes": 46120
+  },
+  "native_manifest_sha256": "65e600602c4328b992a325e548bc4f104d228696a3655aa7b9a6aa63935b7f10",
+  "independent_matching_files": 128
+}
