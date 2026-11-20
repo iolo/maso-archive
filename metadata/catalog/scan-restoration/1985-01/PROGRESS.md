@@ -5,3 +5,4 @@ The [opening inventory](inventory.json) records all 246 scans and 34 contents id
 | TOC | Printed title or catalog title | Folios | Review result | Rebuilt files |
 | --- | --- | --- | --- | ---: |
 | [0025](0025.json) | 신년사 | 18 | Restored the printed headline, publisher portrait and credit, and all ten paragraphs. | 25 |
+| [0008](0008.json) | 공모총평 | 89 | Reviewed the complete commentary, both award credits and all five entrants in the table. | 32 |

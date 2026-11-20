@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-01/packages/whole-issue/0008.json",
+    "sha256": "ff5cb9a29c2833ac78d837491a2044d2fd26236439464d8812e5c3d42ac6015d",
+    "bytes": 7251
+  },
+  "title": "공모총평",
+  "toc_entry_id": "maso-1985-01-toc-0008",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0008/map.json",
+    "sha256": "3925a20b42bf4467b494f759bdc8c7526ad5d8661fe3fbd16adb3c3547182643",
+    "bytes": 3869
+  },
+  "reading": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0008/reading.json",
+    "sha256": "48c5ffae018be7a42597327c0c4190277f5cfebf8ca7cb2f2c27ef41f7f76a3f",
+    "bytes": 6654
+  },
+  "native_manifest_sha256": "378d6c2e5db2b09b36300c455a9f36a9bda9340491ec3b7218cfec1e279383e8",
+  "independent_matching_files": 32
+}
