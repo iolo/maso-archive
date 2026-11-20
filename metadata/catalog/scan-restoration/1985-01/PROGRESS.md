@@ -24,6 +24,12 @@ The [opening inventory](inventory.json) records all 246 scans and 34 contents id
 
 ## Other restored material
 
+The [New Year greeting on scan 17](unlisted-new-year-greeting.json) preserves the four-character salutation, staff credit and photograph separately from the publisher’s address on folio 18.
+
+The [monthly software contest notice on scan 88](unlisted-monthly-software-contest.json) gives the three judging weights, eleven submission fields, awards and deadline. It links to the following commentary and both winning entries.
+
+The [two-sided subscription card on scans 241–242](unlisted-subscription-card.json) preserves the survey, rates, three giro panels and publisher statement. Some lines run beyond the scan edge. Their transcriptions mark the gaps, and all regions point to the original page orientation.
+
 The [software request on folio 20](unlisted-software-request.json) follows the editor’s note in a separately titled panel. Its transcription preserves both columns, the submission address and all five questions.
 
 The [four cover faces](covers.json) have verified source images, selected label readings, and condition notes. Two independent cover builds matched across all 11 files.

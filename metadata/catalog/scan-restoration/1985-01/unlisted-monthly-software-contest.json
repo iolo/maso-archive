@@ -1,0 +1,20 @@
+{
+  "evidence": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/unlisted/monthly-software-contest.json",
+    "sha256": "007cda55043f95cc02d4004a2b40cebdd0c0bc5ff1ee260a3c5fac57b1fb3c7a",
+    "bytes": 7137
+  },
+  "source_pages": [
+    {
+      "path": "archive/scans/1985-01/pages/page-088.jpg",
+      "sha256": "f14ad810646bcf1fc8f324870bfeed0c661093881b852bb95189fd4edc9898b4",
+      "bytes": 10255338
+    }
+  ],
+  "regions": 14,
+  "source_filename_numbers": [
+    88
+  ],
+  "review": "Read the curved invitation, both rules columns and the publisher mark. The three judging weights total 100 percent. Counted eleven lettered submission fields and five participant benefits. The following three articles give the commentary and winning entries.",
+  "uncertainties": []
+}

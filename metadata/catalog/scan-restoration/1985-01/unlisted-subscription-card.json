@@ -1,0 +1,28 @@
+{
+  "evidence": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/unlisted/subscription-card.json",
+    "sha256": "9b53b8143499eb5c72bc05e2a3738d892eb65e7ec33fa0ff271dcd36a95b1892",
+    "bytes": 11043
+  },
+  "source_pages": [
+    {
+      "path": "archive/scans/1985-01/pages/page-241.jpg",
+      "sha256": "43bf7ca8d6b24d89d5785d632234e1616caa1244aa400393b26418ff329f67f4",
+      "bytes": 4793644
+    },
+    {
+      "path": "archive/scans/1985-01/pages/page-242.jpg",
+      "sha256": "685ec73a70534c56c926f3eca1eb65f49635b08aea31721dd668d9e50f9dc80c",
+      "bytes": 4534391
+    }
+  ],
+  "regions": 16,
+  "source_filename_numbers": [
+    241,
+    242
+  ],
+  "review": "Checked both sides, all three giro panels, two subscription rates, both printed remittance numbers and the mixed reading orientations. The survey, application, benefits and guide read after a clockwise quarter turn. All boxes use the original scan orientation. Bracketed ellipses indicate clipped text.",
+  "uncertainties": [
+    "The top of the postcard heading and several line ends on the reverse lie beyond the supplied reference images."
+  ]
+}

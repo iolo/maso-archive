@@ -1,0 +1,20 @@
+{
+  "evidence": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/unlisted/new-year-greeting.json",
+    "sha256": "b77625789b0c3954794613fe0c8fa3ea6b612bac626289f9e1660e799e1dec49",
+    "bytes": 2000
+  },
+  "source_pages": [
+    {
+      "path": "archive/scans/1985-01/pages/page-017.jpg",
+      "sha256": "81e6c8663719d5685dc8b6a941eb5cc881f1fabd29422716c27e8d1dad54fc6e",
+      "bytes": 17140122
+    }
+  ],
+  "regions": 4,
+  "source_filename_numbers": [
+    17
+  ],
+  "review": "The greeting is printed over a full-page photograph of a bird above winter branches. Checked the four Hanja and the staff credit. The following scan begins the separately cataloged New Year address.",
+  "uncertainties": []
+}
