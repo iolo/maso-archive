@@ -29,6 +29,8 @@ The [opening inventory](inventory.json) records all 246 scans and 34 contents id
 
 ## Other restored material
 
+The [printed contents and imprint on scan 15](contents-page.json) preserve all 34 catalog identities, staff credits, the cover note and publication details. Of the 33 printed article references, 31 match the opening scan. The grade program and SPC-1000 tip retain both the printed and actual opening folios.
+
 The [Computec recruitment notice on folio 27](unlisted-computec-recruitment.json) preserves all seven numbered sections. It shares the page with the end of the reader guide.
 
 The [book advertisement on folio 231](unlisted-silicon-valley-book.json) and the [publisher’s back-volume notice on folio 238](unlisted-back-volume-ordering.json) have separate records. The notice preserves its conflicting inaugural-volume dates and all four historical price bands.
