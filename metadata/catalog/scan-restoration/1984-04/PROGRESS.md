@@ -135,3 +135,9 @@ The [dictionary reading for folios 227–230](0042-folios-227-230.json)
 runs from “bit per second” to the EPROM eraser heading. It includes the
 two senses of “carrier,” the two complement rules, the delay diagram and
 the cross-page CCITT expansion. The eraser definition continues on folio 231.
+
+The [dictionary E–L reading](0042-folios-231-234.json) covers folios
+231–234. The six Kansas City cassette parameters, the four truth-table
+entries and their placement on the Karnaugh map, and the printed eight-bit
+MSB/LSB example were compared with their figures. Historical spellings and
+adder expressions are retained for volunteer review.
