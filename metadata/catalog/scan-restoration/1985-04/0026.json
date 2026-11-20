@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-04/packages/whole-issue/0026.json",
+    "sha256": "74db38d51e9fb1ff3c5edb102f282e6f85c7509f444c94e52eade024bcd6bcef",
+    "bytes": 116548
+  },
+  "title": "베이직 강좌 : MSX 베이직",
+  "toc_entry_id": "maso-1985-04-toc-0026",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/articles/0026/map.json",
+    "sha256": "e93fe8da4c0951ce7264b2c4fdfba205fa6de294866d4698226374fa59637226",
+    "bytes": 90076
+  },
+  "reading": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/articles/0026/reading.json",
+    "sha256": "9231cbbed800e67b64dd90813aba51e0cdeb3398235c936481ec06d344c7cd20",
+    "bytes": 103880
+  },
+  "native_manifest_sha256": "f22fee695458715589041cbe78dcf6cc8e74660f974dfe1f65a0b7cd29766c65",
+  "independent_matching_files": 508
+}
