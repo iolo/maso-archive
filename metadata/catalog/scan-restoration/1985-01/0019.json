@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-01/packages/whole-issue/0019.json",
+    "sha256": "a49234896eb700c33ebeb6bcb65f5033f5b263a28c3eb307a56af8c0a5d5ff3d",
+    "bytes": 17547
+  },
+  "title": "소프트웨어 리뷰",
+  "toc_entry_id": "maso-1985-01-toc-0019",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0019/map.json",
+    "sha256": "926e340627c7c5b7ded7d59b821d870e73b9d389b7516fbb90d02834937f1e47",
+    "bytes": 9691
+  },
+  "reading": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0019/reading.json",
+    "sha256": "78276bceda901fa3f42755c2771c717230a0ae40ac2dcf9a7bb4b2fb1311b8e3",
+    "bytes": 22996
+  },
+  "native_manifest_sha256": "44c7b67fc6fc2e933e74f599d9bfb129520719bab58d503bc03fbea8e70c292e",
+  "independent_matching_files": 76
+}
