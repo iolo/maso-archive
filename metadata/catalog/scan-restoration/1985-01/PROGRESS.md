@@ -180,3 +180,5 @@ The downloadable listing for [짝 맞추기](0015.json) now preserves the 23 pre
 The downloadable listing for [사운드 그래프](0023.json) now preserves the 3 previously joined block boundaries. Compared all 149 output lines with the reviewed article blocks and reproduced all 54 export files.
 
 The downloadable listing for [위 아래로 펼쳐라](0024.json) now preserves the 8 previously joined block boundaries. Compared all 283 output lines with the reviewed article blocks and reproduced all 98 export files.
+
+The downloadable listing for [이 책을 처음 대하는 독자에게](0027.json) now preserves the 8 previously joined block boundaries. Compared all 51 output lines with the reviewed article blocks and reproduced all 207 export files.

@@ -1,7 +1,7 @@
 {
   "article": {
     "path": "archive/scans/1985-01/packages/whole-issue/0027.json",
-    "sha256": "3ddfab13d7d9c246e0f97f214c1c0c2516abbef98ebc7f80e0f683ddbfddcd33",
+    "sha256": "69947efefdb0d016ec2d1798f1cf5913db9562d434a9488b6c9be2438bbd4b5e",
     "bytes": 49953
   },
   "title": "이 책을 처음 대하는 독자에게",
@@ -15,9 +15,9 @@
   },
   "reading": {
     "path": "archive/scans/1985-01/restoration/whole-issue/articles/0027/reading.json",
-    "sha256": "a7b71f061d930aa59ed188659e487b81e4881d208b82c0eb85a409898ee08f6b",
-    "bytes": 45748
+    "sha256": "499786897cdc1b29bf2da96773469c586a3f8a13637037eaf4e5fdb1fd5dec56",
+    "bytes": 45764
   },
-  "native_manifest_sha256": "50d975a57d6c3134cd8dcc7946da1adddb8db00183469c20032a8b299354dbd1",
+  "native_manifest_sha256": "2e88a8dcb1a2e4553a407c26afd9fdd04e590da94bcd466ede1ab25965d7011a",
   "independent_matching_files": 207
 }
