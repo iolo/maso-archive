@@ -205,3 +205,5 @@ The [opening four folios](0020-folios-195-198.json) cover printer selection, the
 [Folios 199–202](0020-folios-199-202.json) preserve the four PIO timing modes, the interrupt-control and mask words, the programming flowchart and the old and new GP80M waveforms. The READY polarity in the prose differs from Figure 5, and the two mode-bit labels differ within Figure 9.
 
 [Folios 203–207](0020-folios-203-207.json) preserve the 49-statement GP80M listing, both wiring diagrams, the 36-contact connector, printer commands and the separate screen hard-copy routine. Checked all 81 object bytes for address continuity, both string payloads, five relative branches and both little-endian pointers. The text prints 600H where the listing uses 6000H. Figure 23 increments DE where its listing decrements it.
+
+The [six remaining shared-page panels](shared-page-panels.json) use the same coordinates as the article exclusions. They include both technical bookshops, the publisher’s back-volume sale, the computer academy, the A.I. Soft relocation and the Computer Vision announcement. The December 1983 back-volume price printed on folio 38 is 2,500 won.
