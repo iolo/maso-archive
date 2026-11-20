@@ -27,6 +27,7 @@ The [opening inventory](inventory.json) records all 246 scans and 34 contents id
 | [0027](0027.json) | 이 책을 처음 대하는 독자에게 | 21–27 | Checked the three platform guides, their BASIC demonstrations, and four machine listings. Preserved the discrepancies between Apple mnemonics and bytes and the extra byte in the alternative SPC-1000 entry example. | 207 |
 | [0028](0028.json) | Q·A | 28–32 | Restored nine reader exchanges, the EDASM listing and all eight stages of the quicksort table. Verified the first partition, final order and two inconsistent intermediate rows. | 212 |
 | [0018](0018.json) | 하드웨어 리뷰 | 148–151 | Restored both models and all six configured-system prices. The four component prices reproduce the printed base price of 4,716,000 won. | 154 |
+| [0001](0001.json) | 특집 I : 베이직과 기계어의 만남 | 154–181 | Restored the full 28-page feature. The SPC-1000 listing has 600 consecutive bytes. Reassembly matched all 939 explicitly printed Apple SEARCH bytes. | 634 |
 
 ## Other restored material
 
@@ -113,6 +114,8 @@ The [full contest article](0003.json) combines all 23 folios and 281 regions. Tw
 [Folios 174–177](0001-folios-174-177.json) preserve the first 294 lines of the sideways Apple SEARCH listing. The first 470 object bytes run from $9200 through $93D5. The dispatch words are one less than the SEARCH and DELARY addresses, as described in the article. The printed wildcard comparison bytes match the two characters identified on folio 173.
 
 [Folios 178–181](0001-folios-178-181.json) finish all 534 assembler lines and the 25-line SEARCH demonstration. Reassembling the mnemonics and data reproduced all 939 explicitly printed bytes. This check caught two misread B glyphs in the calls to MPLY on folio 176. Both readings were corrected against the enlarged scan. The printed length $3BA would omit the final message terminator at $95BA. The demonstration uses the spelling DEARY. No timing or execution claims were tested.
+
+The [full BASIC and machine-language feature](0001.json) combines all 28 folios. Two independent exports matched across 634 files. The exported text preserves the split SYT BASIC filename, both machine-language listings and both demonstrations.
 
 ## Final Apple machine-language installment, folios 182–191
 
