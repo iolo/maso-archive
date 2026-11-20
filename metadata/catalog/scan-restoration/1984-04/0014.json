@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1984-04/packages/whole-issue/0014.json",
+    "sha256": "8c55bb516444c02f82135bb8733fcbf033d51148d3f3251182f71e08c474aa3c",
+    "bytes": 14539
+  },
+  "title": "호박 같은 내 얼굴",
+  "toc_entry_id": "maso-1984-04-toc-0014",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0014/map.json",
+    "sha256": "6d6e062815074cd74cddb0de67d41378778d6fb3a54b0929b78f1d64f3389e0c",
+    "bytes": 9561
+  },
+  "reading": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0014/reading.json",
+    "sha256": "5a0ad50e3023196d9f431d7d8dfbe14059b437de3f0ae737266b4d7bcfdbb4ae",
+    "bytes": 15071
+  },
+  "native_manifest_sha256": "c8e46e0cc44eda286f5ce783d277dcda314937e84f99ccfc759c9a855d860cb8",
+  "independent_matching_files": 62
+}
