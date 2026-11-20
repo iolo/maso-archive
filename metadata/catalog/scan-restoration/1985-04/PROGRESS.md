@@ -39,3 +39,4 @@ The [Daewoo IQ 1000 award announcement](unlisted-daewoo-software-awards.json) on
 | [0033](0033.json) | 왼쪽 오른쪽으로 펼쳐라 | 108–111 | Restored both Z80 listings, verified all 113 hex-dump checksums, and traced the four entry addresses in the BASIC demo. The dump and assembler listings differ. | 86 |
 | [0009](0009.json) | 복덕방 | 233–238 | Read the submission rules and 107 printed classified bullets (3 wanted, 53 exchange, 51 sale). Joined four split listings and retained missing or shared contacts as printed. | 81 |
 | [0008](0008.json) | 정보 레이다 | 128–137 | Restored 28 domestic news reports, five workshop dates and 15 lessons, the 117 Daewoo prize entries and all 14 academic paper awards. | 332 |
+| [0001](0001.json) | 특집 : SPC-1000의 IOCS 분석 | 113–127 | Restored all eleven diagrams and seven listings. Verified 596 consecutive bytes and 63 control-transfer targets in the 420-row monitor and screen-control source. | 405 |
