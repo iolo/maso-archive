@@ -1,0 +1,36 @@
+{
+  "reading": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/revisions/0042-dictionary-readings/235-238.json",
+    "sha256": "f39ce878ba0726f2d9d26cf7e5293492c51f96d96729e875b76beb54596fe648",
+    "bytes": 17226
+  },
+  "map": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0042/map.json",
+    "sha256": "13e4032e83dd0f11a1cfad6a124169615f387a1af13cc301167f3ba40d2a7f83",
+    "bytes": 42637
+  },
+  "observed": [
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/articles/0042/ocr-237/observations.json",
+      "sha256": "69e821b424c17bc9bca435ce4c3f6df72471fdbe6688b13186acfada52ee5e99",
+      "bytes": 3201
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/articles/0042/ocr-238/observations.json",
+      "sha256": "e30e949893524ec3b937ff1183d35a31466fb6539af62ab59ff9c8f79604ef7f",
+      "bytes": 4400
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/articles/0042/ocr-239/observations.json",
+      "sha256": "82c0810b0cb1e859d4fb99c5e50f07ccdecbdde6cf04720e6090c85945d5a02f",
+      "bytes": 4412
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/articles/0042/ocr-240/observations.json",
+      "sha256": "6c92247d9344a94b54ef6d6a3cfe0b25dda98a1abbac019a2dc35442f2699176",
+      "bytes": 4404
+    }
+  ],
+  "regions": 15,
+  "article_package_verified": false
+}

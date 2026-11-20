@@ -141,3 +141,9 @@ The [dictionary E–L reading](0042-folios-231-234.json) covers folios
 entries and their placement on the Karnaugh map, and the printed eight-bit
 MSB/LSB example were compared with their figures. Historical spellings and
 adder expressions are retained for volunteer review.
+
+The [dictionary L–P reading](0042-folios-235-238.json) covers folios
+235–238. The NAND, NOR, NOT and OR figures retain both their symbols and
+all 14 printed truth-table rows. The running definitions join across pages
+for the light pen, nanosecond and online entries. The printed logical-circuit
+entry uses AND twice.
