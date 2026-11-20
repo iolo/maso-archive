@@ -172,3 +172,5 @@ The downloadable listing for [함수 그래프](0009.json) now preserves the 9 p
 The downloadable listing for [SPC-1000 팁](0011.json) now preserves the 1 previously joined block boundaries. Compared all 61 output lines with the reviewed article blocks and reproduced all 58 export files.
 
 The downloadable listing for [애플 팁](0012.json) now preserves the 2 previously joined block boundaries. Compared all 77 output lines with the reviewed article blocks and reproduced all 106 export files.
+
+The downloadable listing for [온누리 주먹힘 겨루기](0014.json) now preserves the 10 previously joined block boundaries. Compared all 397 output lines with the reviewed article blocks and reproduced all 107 export files.

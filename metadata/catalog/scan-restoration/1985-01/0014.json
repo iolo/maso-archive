@@ -1,7 +1,7 @@
 {
   "article": {
     "path": "archive/scans/1985-01/packages/whole-issue/0014.json",
-    "sha256": "21ba5e3c2ea3b376810698a00aca2988dd04ef0dc80875a72535036f355e6571",
+    "sha256": "04d1a59dc0bed31ea07d5d6574cf9f876e391318f9d3500cac14e143fd3403bf",
     "bytes": 26619
   },
   "title": "온누리 주먹힘 겨루기",
@@ -15,9 +15,9 @@
   },
   "reading": {
     "path": "archive/scans/1985-01/restoration/whole-issue/articles/0014/reading.json",
-    "sha256": "abc01face498057738db711f5d1c3bd195cf404c7b8381bd873eb8b624db98d5",
-    "bytes": 40812
+    "sha256": "23403ef052376c9a414c829d1f72fc359ff6b620c0d74b7a9816da234b292196",
+    "bytes": 40832
   },
-  "native_manifest_sha256": "c3b24f856e8115d82a1f4a87850cc0f92aad91df3314e1f4567711f81ac1cf6b",
+  "native_manifest_sha256": "a7a9ddd14395d7ba415bfd345439604da49fe6ac581d808d55ffcc030a7f1752",
   "independent_matching_files": 107
 }
