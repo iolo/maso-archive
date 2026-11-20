@@ -1,0 +1,15 @@
+{
+  "volume": "1985-01",
+  "dispositions": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/unlisted/dispositions.json",
+    "sha256": "dec245b1f5b3ccdef4f342779fc52259535e87460d9950c5051d1298963f17da",
+    "bytes": 28319
+  },
+  "review": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/unlisted/visual-review.json",
+    "sha256": "c1bfc7cba143950f6bc160680352991c7c5791715a901b901c192f34a9c27863",
+    "bytes": 20578
+  },
+  "numbered_sources": 31,
+  "advertisements": 26
+}
