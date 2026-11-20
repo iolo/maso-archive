@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-04/packages/whole-issue/0036.json",
+    "sha256": "3b4d250504e8b11ec7c527f09571c9755ab9241b51a8a0a9c06bb073b6423895",
+    "bytes": 37680
+  },
+  "title": "&래스터 그래픽",
+  "toc_entry_id": "maso-1985-04-toc-0036",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/articles/0036/map.json",
+    "sha256": "2917f0b8d3c27011d5e3706db04643aa1338595eed0d42e50ccc92fbfd659baf",
+    "bytes": 31525
+  },
+  "reading": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/articles/0036/reading.json",
+    "sha256": "43acd79b8de24232417bb89def1d872dbd21dddfb0de1e3daa1d417c01539fa9",
+    "bytes": 60328
+  },
+  "native_manifest_sha256": "06dfdd10a9fbd0ed588d25c563daebd33873ac0e4d0b26c2860b6bf484e143a2",
+  "independent_matching_files": 154
+}

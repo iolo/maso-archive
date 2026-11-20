@@ -50,5 +50,6 @@ The [non-article page review](other-source-dispositions.json) checked the printe
 | [0041](0041.json) | 황상철 성적처리 프로그램 | 182–189 | Read the five Apple BASIC listings and all three sample screens. The 58 scores total 4,615 and reproduce all ten distribution bins. Verified all four corrections in the editing example. | 296 |
 | [0042](0042.json) | PEEK, POKE 성적처리 프로그램 | 190–201 | Restored the 284-line MSX program and verified 122 control transfers and 23 memory-table fields. Recorded the differing subject-average and cassette endpoints. | 186 |
 | [0045](0045.json) | 소년 007 | 221–227 | Restored the 296-line SPC-1000 game. All 132 checksum rows match across the 280-byte MAX-PRINT utility and 776-byte character table. Decoded the game figures and custom lettering. | 108 |
+| [0036](0036.json) | &래스터 그래픽 | 141–149 | Verified all 515 bytes of the Apple graphics utility, its five command entry points, and the two BASIC listings. Recorded the short save length and the missing shape byte on line 1009. | 154 |
 
 Read and pinned six [shared-page panels](shared-page-panels.json) on folios 29, 85, 95, 103, 180 and 264. These include the national Micromouse competition notice and five advertisements. Each reading uses the excluded region from its article map. Both articles on folio 110 already have their own packages.
