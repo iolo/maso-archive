@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1984-04/packages/whole-issue/0035.json",
+    "sha256": "32a0f68d4bb0b74053fb05979d4d8abfcab2bfd66acfdbc2b60992b0b367552e",
+    "bytes": 27448
+  },
+  "title": "기계어 테크닉",
+  "toc_entry_id": "maso-1984-04-toc-0035",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0035/map.json",
+    "sha256": "f44e717ede8e81f0a422d2e2e8820b6ac41fd589dc71861a5c0d01c456fd94c3",
+    "bytes": 13846
+  },
+  "reading": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0035/reading.json",
+    "sha256": "536e7b3482f870e5f6e144e061cfc114931ff38ad6c6bffc06831ffeb001d8ea",
+    "bytes": 23709
+  },
+  "native_manifest_sha256": "54a67aa0dd652158dff939699f5398ce571770ed0d4e3309eb316aa5a4f25ad7",
+  "independent_matching_files": 122
+}
