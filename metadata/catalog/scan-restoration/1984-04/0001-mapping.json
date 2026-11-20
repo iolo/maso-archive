@@ -1,0 +1,107 @@
+{
+  "volume": "1984-04",
+  "toc_entry_id": "maso-1984-04-toc-0001",
+  "stage": "mapped and raw OCR observed",
+  "pages": 15,
+  "map": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0001/map.json",
+    "sha256": "c6ee26381a0d6135cbeb1587fb2fe51faf42ed5857ebba924432fc091e5c3187",
+    "bytes": 74783
+  },
+  "storage": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0001/storage.json",
+    "sha256": "331e391eedf73e8d3f687ec5ecbf9ad838f2e8ca6a5b847efc909934dbf1cc9d",
+    "bytes": 667
+  },
+  "regions": {
+    "title": 1,
+    "section-label": 26,
+    "byline": 1,
+    "prose": 65,
+    "figure": 17,
+    "caption": 14
+  },
+  "ocr_regions": 107,
+  "recognized_text_proofread": false,
+  "observations": [
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/articles/0001/ocr-018/observations.json",
+      "sha256": "ae21b9073671c278428f9ea550bff9971cfff83aef879da52b9261ed292346a8",
+      "bytes": 5738
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/articles/0001/ocr-019/observations.json",
+      "sha256": "d2b33d0be38b217c8cbd2ed4d1b7a0e7140bf48266cde4b7370a3ab2c617ee36",
+      "bytes": 10782
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/articles/0001/ocr-020/observations.json",
+      "sha256": "c894e6e548a0d568f1441993ce0145948af7eefd2ecdfd38ddda72edf20cffc9",
+      "bytes": 10844
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/articles/0001/ocr-021/observations.json",
+      "sha256": "fb4eb890ea86dcd61af9e4a4d48b6f1deda0f661e5a58fd238497cacef4f4bcb",
+      "bytes": 12119
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/articles/0001/ocr-022/observations.json",
+      "sha256": "adb6fea5b736bcf712017440439b069f637b8bf2b1c41c4ff0d07b49ed180544",
+      "bytes": 10748
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/articles/0001/ocr-023/observations.json",
+      "sha256": "d35fabf00b4682c5df155c11c9b1ddafb02c6254cf0177fa881618ccd3fff5c8",
+      "bytes": 8156
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/articles/0001/ocr-024/observations.json",
+      "sha256": "8b4d973f1aae4c789274513be250b948af4dad3088424df8d4b721ee4bfc2434",
+      "bytes": 9487
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/articles/0001/ocr-025/observations.json",
+      "sha256": "87d5b430059a721122e1dc7b7ed7dcedea2e525814aaf36a56a24b6e33916b9d",
+      "bytes": 10684
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/articles/0001/ocr-026/observations.json",
+      "sha256": "1f2a17f34da48618780fa1e9501dc862e7b4058a386d5be1c89368e9f387b729",
+      "bytes": 12039
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/articles/0001/ocr-027/observations.json",
+      "sha256": "34950eb00192c44f7c186b64e53edf30aa05c34e90b8d0e0443d464c1fa8b1bc",
+      "bytes": 5734
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/articles/0001/ocr-028/observations.json",
+      "sha256": "25d876d0a91e169124c3e70d438f22da793493063a1c8370181389852134a955",
+      "bytes": 13208
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/articles/0001/ocr-029/observations.json",
+      "sha256": "83cd20f00523bbd38996d5cc24fc600fc8361aa692f69bca744e9637ade69719",
+      "bytes": 13294
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/articles/0001/ocr-030/observations.json",
+      "sha256": "be824b5b1b295495a96195ce7be4f0410d4dd3fac500c7e2f34ffcc8de109f50",
+      "bytes": 8370
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/articles/0001/ocr-031/observations.json",
+      "sha256": "1d0a7bc6676dc1c14cc5dc6da7b7787999579b682c380528601a17e5fbfcfb2c",
+      "bytes": 6936
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/articles/0001/ocr-032/observations.json",
+      "sha256": "b6745be5d382d5a11d570ebaa24f6e46ad9396b63ec5f66966a061f76e6ca899",
+      "bytes": 7083
+    }
+  ],
+  "pending": [
+    "Review prose, figures and tables against the mapped scans.",
+    "Build and independently verify the native article package."
+  ]
+}

@@ -28,3 +28,9 @@ shows the SPC-1000 feature, April date and 3,000-won price. The inside-front
 GoldStar advertisement retains handwritten marks. The SpotLight and 큐닉스
 advertisements identify the inside-back and back faces. Two checked builds
 matched across all eleven files, including the four original JPEGs.
+
+The [SPC-1000 feature mapping and OCR pass](0001-mapping.json) covers folios
+16–30. The map locates all fourteen numbered figures and three additional
+images among the body columns. Raw text, word positions and settings were
+checked against their recorded hashes for 107 text regions. Proofreading
+and the native article rebuild are pending.
