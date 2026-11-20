@@ -1,0 +1,23 @@
+{
+  "volume": "1985-01",
+  "toc_entry_id": "maso-1985-01-toc-0003",
+  "reading": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/revisions/0003-spc-48-49/review-48-49.json",
+    "sha256": "4760c61ff59bb6dd96e0fd4d334b0e0324fcaa137db68577bb8b0c2cf55b1702",
+    "bytes": 10497
+  },
+  "observations": [
+    {
+      "path": "archive/scans/1985-01/restoration/whole-issue/revisions/0003-spc-48-49/ocr-051/observations.json",
+      "sha256": "968643c4543d5a927d970389acce7dcb18fb5eeabd5d1eb4ac91eec2cbf08936",
+      "bytes": 19469
+    },
+    {
+      "path": "archive/scans/1985-01/restoration/whole-issue/revisions/0003-spc-48-49/ocr-052/observations.json",
+      "sha256": "9c36e5d825b5ecf659632e15302f07c461bddf3cdc05cf182ee252acb7525352",
+      "bytes": 20818
+    }
+  ],
+  "reviewed_regions": 32,
+  "article_package_verified": false
+}
