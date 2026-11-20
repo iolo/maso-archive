@@ -17,6 +17,7 @@ The [opening inventory](inventory.json) records all 257 scans and 50 contents id
 | [0004](0004.json) | 크랩놀이 | 36–37 | Rules, 1,500-dollar starting balance, optional instruction shortcut and all three listing panels. Line 3010 joins across columns and three original pen circles are recorded. | 42 |
 | [0011](0011.json) | 로봇 게임 | 50–52 | HYCOM-800 game, cartoon, photograph and 13 program explanations. Verified five 8-byte hex patterns against enlarged print. Block and arrow glyphs retain encoding notes. | 43 |
 | [0001](0001.json) | 특집 : SPC-1000의 모든 것 | 16–30 | Fifteen folios, 124 source regions, fourteen numbered figures and three other images. The feature preserves joined prose, diagram labels, the keyboard matrix and both original address ranges for the FIB. | 453 |
+| [0003](0003.json) | 태양계 | 32–35 | FC-100 Solar System, facing-page illustration, sixteen line-range explanations and 214 printed BASIC lines. The print skips lines 150–180. All nine planet records and nine orbit radii are transcribed. | 64 |
 
 The [source accounting](source-accounting.json) locates all 43 article extents and
 checks seven non-owning headings against the printed contents. Of the 257

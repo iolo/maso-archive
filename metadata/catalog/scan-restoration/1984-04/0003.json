@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1984-04/packages/whole-issue/0003.json",
+    "sha256": "1ec3f2124ba1d2b031e867501c86dc9a05ba43b30c598e93095b00735e9bf800",
+    "bytes": 15138
+  },
+  "title": "태양계",
+  "toc_entry_id": "maso-1984-04-toc-0003",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0003/map.json",
+    "sha256": "4b9186b75914ed57d490cd57e0e80045f3f57eeaf5d95a0d0da6980c6aec5ac2",
+    "bytes": 10817
+  },
+  "reading": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0003/reading.json",
+    "sha256": "a8ed7c100468b3a3550d3b04c9a81d0b235e8445c37d860ed9a6f9b8def5c2d3",
+    "bytes": 29765
+  },
+  "native_manifest_sha256": "df919ea8009c114c667f8dfeeef7f6c651a5e0706cce40b2d27ee26842467107",
+  "independent_matching_files": 64
+}
