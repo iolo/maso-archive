@@ -12,3 +12,4 @@ checks seven non-owning headings against the printed contents. Of the 257
 supplied scans, 219 contain listed articles. Page 245 belongs to two articles.
 The contest report on pages 202–203 has no canonical TOC identity. The original
 postcards, payment slips, spine and staff column have separate dispositions.
+| [0005](0005.json) | UFO게임 | 38–39 | HYCOM-800 BASIC listing, twelve flowchart nodes, branch labels and controller keys. Original display glyphs are qualified. | 51 |

@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1984-04/packages/whole-issue/0005.json",
+    "sha256": "0f79b8a6bc46aa7611e9d1fe5924f0a9f2f376b9a37da5d1694028b725e1a867",
+    "bytes": 11442
+  },
+  "title": "UFO게임",
+  "toc_entry_id": "maso-1984-04-toc-0005",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0005/map.json",
+    "sha256": "f56d67e41dc881e2ec16f507ff515a7d3ada09d5e23d5728921bc42da2edc3bc",
+    "bytes": 7512
+  },
+  "reading": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0005/reading.json",
+    "sha256": "c4879c6c54338e0c360254c5253da6c2a8d1316874a1b51388dc59b603e7e775",
+    "bytes": 8809
+  },
+  "native_manifest_sha256": "33c876385135683b497b41db6fa922bad8a1fe0f99e3c0c866ca747d747ac4d2",
+  "independent_matching_files": 51
+}
