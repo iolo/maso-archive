@@ -147,3 +147,8 @@ The [dictionary L–P reading](0042-folios-235-238.json) covers folios
 all 14 printed truth-table rows. The running definitions join across pages
 for the light pen, nanosecond and online entries. The printed logical-circuit
 entry uses AND twice.
+
+The [dictionary P–S reading](0042-folios-239-242.json) covers folios
+239–242. The pin, program-counter, RAM and RS-232C entries span columns
+or pages. The five printed electrical conditions remain together with the
+RS-232C definition and retain their original signs and units.
