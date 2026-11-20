@@ -136,3 +136,5 @@ The [Kyohak book advertisement on folio 118](unlisted-kyohak-books.json) shares 
 ## 스타 트랙 퍼즐, folios 117–131
 
 The [opening and main BASIC program](0016-folios-117-121.json) cover folio 117 through the upper part of folio 121. All 76 BASIC lines, eight character names and 28 distinct BASIC destinations were checked. All nine machine-language CALL addresses correspond to entries in the printed routine index. The right movement keycap is blank in the prose and the listing tests a closing bracket. The hex dump, disassembly and separate music test continue on folios 121–131.
+
+The [hex listing on folios 121–128](0016-folios-121-128.json) contains 1,152 eight-byte rows from DB00 through FEFF. The music routine steps through 752 words. Decoding both portrait banks produced eight recognizable faces in each size. The data have no printed checksum. The page references and crop geometry preserve the evidence for checking individual bytes.

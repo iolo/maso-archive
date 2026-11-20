@@ -1,0 +1,53 @@
+{
+  "volume": "1985-01",
+  "toc_entry_id": "maso-1985-01-toc-0016",
+  "reading": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/revisions/0016-star-121-128/review-121-128.json",
+    "sha256": "e1ef2c331ebf0902f29dbf77c2ed338f9c7ced3a7610d44c89bdf250e168490f",
+    "bytes": 37492
+  },
+  "observations": [
+    {
+      "path": "archive/scans/1985-01/restoration/whole-issue/revisions/0016-star-121-128/ocr-124/observations.json",
+      "sha256": "05a2bf4e0ce059265c6924fe8d71010fb8d7ca68b85a41a0d4be592948b720f1",
+      "bytes": 5791
+    },
+    {
+      "path": "archive/scans/1985-01/restoration/whole-issue/revisions/0016-star-121-128/ocr-125/observations.json",
+      "sha256": "c7e8821762a06068036e1b4849b0b5f1798191659e0f962f0a4dbe3d0adcc27f",
+      "bytes": 4568
+    },
+    {
+      "path": "archive/scans/1985-01/restoration/whole-issue/revisions/0016-star-121-128/ocr-126/observations.json",
+      "sha256": "0fad18656d0c4874f539adb2710b08c91326712ee7d2a3f2bb7c40f1d70c1ef6",
+      "bytes": 4568
+    },
+    {
+      "path": "archive/scans/1985-01/restoration/whole-issue/revisions/0016-star-121-128/ocr-127/observations.json",
+      "sha256": "85691b72f9abdcaaf5ae15c3530b4d3a4b4d2cabcfb572a4651dc402514c19e3",
+      "bytes": 4568
+    },
+    {
+      "path": "archive/scans/1985-01/restoration/whole-issue/revisions/0016-star-121-128/ocr-128/observations.json",
+      "sha256": "5a7b8f0e4a08502ff06432c0dc42811fd9dd6bfa5b1741eb79c0897ab4d6fc8a",
+      "bytes": 4570
+    },
+    {
+      "path": "archive/scans/1985-01/restoration/whole-issue/revisions/0016-star-121-128/ocr-129/observations.json",
+      "sha256": "2158477d28ab2a30c3de7faafcb6e62a5d2935497f37c165b6613f6c3c301377",
+      "bytes": 4568
+    },
+    {
+      "path": "archive/scans/1985-01/restoration/whole-issue/revisions/0016-star-121-128/ocr-130/observations.json",
+      "sha256": "af6241bc75a3617ec38f6e6f04b2cb696616e5054dd9c9315cc335d2e1b9b5af",
+      "bytes": 4568
+    },
+    {
+      "path": "archive/scans/1985-01/restoration/whole-issue/revisions/0016-star-121-128/ocr-131/observations.json",
+      "sha256": "6b70d194cfd4ef65bdde236b919f157671ddd4baefa020192fa24c2454d87b91",
+      "bytes": 4562
+    }
+  ],
+  "reviewed_regions": 25,
+  "article_package_verified": false
+}
