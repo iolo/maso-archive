@@ -1,0 +1,28 @@
+{
+  "evidence": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/unlisted/subscription-mailer.json",
+    "sha256": "caf21bae25c8f752a308a042ba07590e0ab519d6262a574177b94e936cf929f9",
+    "bytes": 10935
+  },
+  "source_pages": [
+    {
+      "path": "archive/scans/1985-04/pages/page-265.jpg",
+      "sha256": "61812c505f3aacded46ef793193f607ee0841ea73e2f3e205032ea4d463ce518",
+      "bytes": 5047577
+    },
+    {
+      "path": "archive/scans/1985-04/pages/page-266.jpg",
+      "sha256": "3fc643366cbbdf6ba871d847ab944f3ec0b13b06c57e14c1ae35a546ea766f84",
+      "bytes": 4556673
+    }
+  ],
+  "regions": 15,
+  "source_filename_numbers": [
+    265,
+    266
+  ],
+  "review": "Reviewed both faces of the fold-out. Checked the permit period and three giro slips, both annual prices and the two printed copies of the postal transfer account. Read the reverse questionnaire and benefits panels after a clockwise quarter-turn. All boxes refer to the original landscape orientation.",
+  "uncertainties": [
+    "The front heading touches the upper scan edge. The outer paper edge clips a few line endings on the reverse questionnaire and instructions. Readings of particles there follow the neighboring words."
+  ]
+}

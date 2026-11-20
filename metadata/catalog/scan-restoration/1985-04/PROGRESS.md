@@ -10,6 +10,8 @@ The [four cover faces](covers.json) have selected labels, source geometry and co
 
 The [monthly contest rules](unlisted-monthly-software-contest.json) on 139, [illustrated school software introduction](unlisted-school-software.json) on 181, and both panels on 239 have source-linked transcriptions. Folio 239 pairs the [Hongik Electronics relocation notice](unlisted-hongik-relocation.json) with the [publisher’s call for manuscripts](unlisted-reader-manuscripts.json).
 
+The [two-sided subscription mailer](unlisted-subscription-mailer.json) on scans 265–266 includes the reader questionnaire, both annual prices, the three bank giro slips, the mailing permit and the publisher’s statement. Its 15 mapped regions follow the fold-out in its scanned orientation.
+
 | TOC | Printed title or catalog title | Folios | Review result | Rebuilt files |
 | --- | --- | --- | --- | ---: |
 | [0003](0003.json) | 편집자 노트 | 17 | Compared the printed headline, all nine paragraphs, company figures and closing question. | 28 |
