@@ -15,3 +15,5 @@ The [opening inventory](inventory.json) records all 246 scans and 34 contents id
 ## Other restored material
 
 The [software request on folio 20](unlisted-software-request.json) follows the editor’s note in a separately titled panel. Its transcription preserves both columns, the submission address and all five questions.
+
+The [four cover faces](covers.json) have verified source images, selected label readings, and condition notes. Two independent cover builds matched across all 11 files.
