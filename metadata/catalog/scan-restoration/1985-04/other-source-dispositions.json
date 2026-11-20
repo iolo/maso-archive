@@ -1,0 +1,23 @@
+{
+  "volume": "1985-04",
+  "dispositions": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/unlisted/dispositions.json",
+    "sha256": "c01351a15820600a696b9ee046e4ca84e2fcba2b83fdf30d9127deec872c13f0",
+    "bytes": 27910
+  },
+  "review": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/unlisted/visual-review.json",
+    "sha256": "9cca0043308501193e262374d0cff20bdd800fe94f6815939772f8dae5286105",
+    "bytes": 21262
+  },
+  "numbered_sources": 27,
+  "classifications": {
+    "advertisement": 20,
+    "table-of-contents": 1,
+    "unlisted-notice": 3,
+    "section-divider": 1,
+    "unlisted-form": 2
+  },
+  "advertisements": 20,
+  "linked_readings": 8
+}

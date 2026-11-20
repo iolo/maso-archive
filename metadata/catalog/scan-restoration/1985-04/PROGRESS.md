@@ -14,6 +14,8 @@ The [two-sided subscription mailer](unlisted-subscription-mailer.json) on scans 
 
 The [Daewoo IQ 1000 award announcement](unlisted-daewoo-software-awards.json) on 232 records 17 ranked winners and 100 lottery winners. All ten lottery columns retain their printed order.
 
+The [non-article page review](other-source-dispositions.json) checked the printed labels on 27 numbered scans, including 20 full-page advertisements. Scan 8 sells program disks for 6,000 won. The Samsung advertisement spans 12–13, and 265–266 are the two sides of one subscription mailer.
+
 | TOC | Printed title or catalog title | Folios | Review result | Rebuilt files |
 | --- | --- | --- | --- | ---: |
 | [0003](0003.json) | 편집자 노트 | 17 | Compared the printed headline, all nine paragraphs, company figures and closing question. | 28 |
