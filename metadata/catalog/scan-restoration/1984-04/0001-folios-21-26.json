@@ -1,0 +1,39 @@
+{
+  "volume": "1984-04",
+  "toc_entry_id": "maso-1984-04-toc-0001",
+  "stage": "source-compared feature folios",
+  "folios": [
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/revisions/0001-r02/reviewed-folios/021.json",
+      "sha256": "dd53eab8f69335e54208a268e6d536c0512fff43f696964ba390bb8c63154c25",
+      "bytes": 4248
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/revisions/0001-r02/reviewed-folios/022.json",
+      "sha256": "96e88a8c3c5b296a70d54f8a518efe636692839be34243cd0ea33f4d1d2164d8",
+      "bytes": 5297
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/revisions/0001-r02/reviewed-folios/023.json",
+      "sha256": "31997084dd98322b1b801094ea1d27eeb2259f12f8065101bf0038590f1ca568",
+      "bytes": 6259
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/revisions/0001-r02/reviewed-folios/024.json",
+      "sha256": "c0a283f1f3d96fc8d98b8d6a11ae02aff166ec0fc60f4c30b95221f64c2df196",
+      "bytes": 5543
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/revisions/0001-r02/reviewed-folios/025.json",
+      "sha256": "5d22031e96c4c5269feede8ebf5a6316841a228e81445e5eacd23ce00144665b",
+      "bytes": 6288
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/revisions/0001-r02/reviewed-folios/026.json",
+      "sha256": "01eac19c9a61d6a491dfc5bec1993b5b5282fc061cb2dae1f527ae76148d3945",
+      "bytes": 4857
+    }
+  ],
+  "reviewed_regions": 50,
+  "native_article_verified": false
+}

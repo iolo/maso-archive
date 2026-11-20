@@ -49,3 +49,9 @@ were verified. The [reviewed folios 16–20](0001-folios-16-20.json) now cover
 shaded cell at row 020, column 02. On page 20 the two PCG address diagrams
 retain the printed boundaries. Folios 21–30 and the native feature rebuild
 remain open.
+
+The [feature reading for folios 21–26](0001-folios-21-26.json) covers another
+50 regions. It includes the 21 entries in the I/O routine map, the two-line
+screen example, four numbered figures and the printed eight-column keyboard
+matrix. The return-key and tab explanations retain their joins across columns
+and pages. Some key symbols sit directly on the printed circuit lines.
