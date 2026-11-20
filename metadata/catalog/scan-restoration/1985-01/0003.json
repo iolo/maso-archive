@@ -1,7 +1,7 @@
 {
   "article": {
     "path": "archive/scans/1985-01/packages/whole-issue/0003.json",
-    "sha256": "23b5478378ec76e66fe83a2b23b6cb4d3b04bdfa99f5adb934601c75e2181dd8",
+    "sha256": "63c8ac4edba242f07c013bde4439012396c9fb6878ddbe76afdfffe34ee4e14e",
     "bytes": 201215
   },
   "title": "신년특집 : 1라인 콘테스트 결과 발표",
@@ -15,9 +15,9 @@
   },
   "reading": {
     "path": "archive/scans/1985-01/restoration/whole-issue/articles/0003/reading.json",
-    "sha256": "3d69f932041d323c53a0c324c3d4e57352625ebe1cafd15edd4d4207d63354a2",
-    "bytes": 266047
+    "sha256": "760252180bdcec21bd565af8e542c403acf79b901cab5a639c348492020c852f",
+    "bytes": 266145
   },
-  "native_manifest_sha256": "71fb575339e758fc2b07e67e1b0d06696b90be1b88c822101b50e36f17ade889",
+  "native_manifest_sha256": "65062fa86b135b82bc8afa6c38588a8da4d3668a2e5f7820ef2a4f6cfa61d036",
   "independent_matching_files": 902
 }
