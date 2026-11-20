@@ -1,0 +1,37 @@
+{
+  "volume": "1984-04",
+  "recipe": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/covers/recipe.json",
+    "sha256": "a4fb5b45562ee45573043d818ae4b55e2edf0b4186f135b2d1cadda12ad90889",
+    "bytes": 434
+  },
+  "review": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/covers/review.json",
+    "sha256": "3b9fa2fb76271f2a9381f45afc6c4d0b6ddcbfbcbf072a85895453f5a9660cb4",
+    "bytes": 7539
+  },
+  "faces": {
+    "front": {
+      "path": "archive/scans/1984-04/covers/front.jpg",
+      "sha256": "a0dbd944e044092c15b81d056b887154974ed63303ee43307b4dbdda52d2a0c8",
+      "bytes": 13562545
+    },
+    "inside-front": {
+      "path": "archive/scans/1984-04/covers/inside-front.jpg",
+      "sha256": "a5a4d8135a8b10de0eaf1838ff0140c765fd3fe89b24169c352b44492882f733",
+      "bytes": 8181059
+    },
+    "inside-back": {
+      "path": "archive/scans/1984-04/covers/inside-back.jpg",
+      "sha256": "ba01451e68a22a1acea8d282b287aa28265d3dd021d67a16b19560187dbb0574",
+      "bytes": 6868648
+    },
+    "back": {
+      "path": "archive/scans/1984-04/covers/back.jpg",
+      "sha256": "d63e087859884dfe0bd46921e75427b1cf9e213e41011fa28961397caecb8d8f",
+      "bytes": 6160228
+    }
+  },
+  "native_manifest_sha256": "b0307581252e0640e322e9f4196cd7242b489a9a091efb440e42b059ca2139b4",
+  "independent_matching_files": 11
+}

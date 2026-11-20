@@ -16,3 +16,9 @@ supplied scans, 219 contain listed articles. Page 245 belongs to two articles.
 The contest report on pages 202–203 has no canonical TOC identity. The original
 postcards, payment slips and spine have separate dispositions. Page 246 has two
 framed promotions, one for the magazine 컴퓨터비전 and one for the book 컴퓨터 散策.
+
+The [cover set](covers.json) identifies the four original faces. The front
+shows the SPC-1000 feature, April date and 3,000-won price. The inside-front
+GoldStar advertisement retains handwritten marks. The SpotLight and 큐닉스
+advertisements identify the inside-back and back faces. Two checked builds
+matched across all eleven files, including the four original JPEGs.
