@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1984-04/packages/whole-issue/0004.json",
+    "sha256": "1e65a98605f452a93b8604ec88a2b56cb8502fed63088dadae7c1484a40b53c3",
+    "bytes": 9385
+  },
+  "title": "크랩놀이",
+  "toc_entry_id": "maso-1984-04-toc-0004",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0004/map.json",
+    "sha256": "6826d521ffb09f8986fb12d1985c9ededfbe103e13ab561bad47be326a958641",
+    "bytes": 5834
+  },
+  "reading": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0004/reading.json",
+    "sha256": "ec0ebed27010e9d2c63098cf646bb2486dcbcddf9e4bfa1b8f2d71e42f361808",
+    "bytes": 13424
+  },
+  "native_manifest_sha256": "c9dfea1e868d08c92e974696838f053d025906d0203ffff4eef0e2b045c4e5b4",
+  "independent_matching_files": 42
+}
