@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-01/packages/whole-issue/0015.json",
+    "sha256": "338cb303018f3286c3b7b2dc8eaef05a0bf5fe319e9a7bae5c30ec7fa3ff74d9",
+    "bytes": 39864
+  },
+  "title": "짝 맞추기",
+  "toc_entry_id": "maso-1985-01-toc-0015",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0015/map.json",
+    "sha256": "eadd652ac684fe5e5e159709f73f1574b28a64abda304dfa875b1dcd6cbd2f30",
+    "bytes": 21119
+  },
+  "reading": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0015/reading.json",
+    "sha256": "ed8668dc46914c374238d999b0372bc52bf492ab6b73286ddf9c17ddb8cad286",
+    "bytes": 87949
+  },
+  "native_manifest_sha256": "a5c5da8870f188915a58b4e0062d29b49d9a00c2aa8356336e5d79960f63c356",
+  "independent_matching_files": 160
+}

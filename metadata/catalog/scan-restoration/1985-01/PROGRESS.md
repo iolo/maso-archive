@@ -31,6 +31,7 @@ The [opening inventory](inventory.json) records all 246 scans and 34 contents id
 | [0002](0002.json) | 특집 II : 애플 베이직에서 기계어로 | 182–191 | Restored the four assembly listings and the BASIC demonstration. Four independent assemblies matched 797 printed bytes. | 219 |
 | [0021](0021.json) | 다음 세대의 마이크로 프로세서 | 208–213 | Checked all 33 operator rows, three instruction encodings and 40 pins. Recorded the printed count discrepancy and IF operand difference. | 105 |
 | [0014](0014.json) | 온누리 주먹힘 겨루기 | 101–107 | Restored 397 MSX BASIC lines and all ten opponents. Checked 53 jump, call and restore targets and the 56 keyboard, 352 sprite and 32 cursor bytes against the loader. | 107 |
+| [0015](0015.json) | 짝 맞추기 | 108–116 | Restored 1,128 monitor rows. One byte at $660F is missing in print. All 192 screen-row pointers checked and the 7,680-byte decoded cat picture matches the screenshot. | 160 |
 
 ## Other restored material
 
