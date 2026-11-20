@@ -148,3 +148,5 @@ Two independent exports of the [full Star Trek puzzle article](0016.json) matche
 ## 사과 서리, folios 132–135
 
 The [MSX game article](0017.json) preserves the instructions, screen, graphic-key note and all 231 BASIC lines. Both 27-by-16 stages contain 14 apples, a key and an exit. The printed instructions and program differ on the timer and the selection of stages after round two. The downloadable listing preserves line 1540 across a page turn and line 2900 across a column break. Both exports matched across 74 files.
+
+The Star Trek and Apple Runner standalone listing exports were checked line by line against their reviewed blocks. The Star Trek package was rebuilt to preserve line breaks at column boundaries in the downloadable listing. January's earlier multi-block listing exports still require the same check before volume closeout.

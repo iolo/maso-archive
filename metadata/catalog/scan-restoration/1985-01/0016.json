@@ -1,7 +1,7 @@
 {
   "article": {
     "path": "archive/scans/1985-01/packages/whole-issue/0016.json",
-    "sha256": "4c0729ee4f8f3179754c1f8dac4f80b3b501ed4fea7d0f8376a452be0e7068e5",
+    "sha256": "1fcdcacc8e2d98ca8bb7c64e6afd6755cfde6c088208ca5df106567cc3831d33",
     "bytes": 66129
   },
   "title": "스타 트랙 퍼즐",
@@ -15,9 +15,9 @@
   },
   "reading": {
     "path": "archive/scans/1985-01/restoration/whole-issue/articles/0016/reading.json",
-    "sha256": "df6ded626f3d856bf78798f717db9ef15422493d74788708ea3368a5d00427d4",
-    "bytes": 129507
+    "sha256": "c07abe399ef4dd489e6542d63312c0b21f8a6060d76da1aef80f9b9f027ceda3",
+    "bytes": 129585
   },
-  "native_manifest_sha256": "f2edfbd60355c02365e316e99ea1eb588ba4419fc7bf24ccfa5201f797a5d383",
+  "native_manifest_sha256": "e5fc6d4b9ef913613b3c38f652dafe5a108b1e7bc855d305344ce613e50109bf",
   "independent_matching_files": 254
 }
