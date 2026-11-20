@@ -18,6 +18,7 @@ The [opening inventory](inventory.json) records all 246 scans and 34 contents id
 | [0003](0003.json) | 신년특집 : 1라인 콘테스트 결과 발표 | 36–58 | Restored the judging report, seven award rows, platform listings and all 678 register rows. Checked the fresh-cache export and the joined paragraphs. | 902 |
 | [0004](0004.json) | 간이 성적 처리 프로그램 | 59–74 | Restored 16 numbered illustrations, 414 BASIC lines and the 70-student report. Verified all 1,260 marks against printed totals, ranks and subject statistics. | 572 |
 | [0012](0012.json) | 애플 팁 | 86–87 | Checked all 77 numbered lines across three sorting programs, the Shell sort page join, the gap recurrence and the three-row comparison table. | 106 |
+| [0006](0006.json) | 숨겨진 단어 찾기 | 79–84 | Restored the 10×10 grid, eight directions, 42 glossary rows, 106 main BASIC lines and five replacement lines. Verified the diagonal example and branch targets. | 187 |
 
 ## Other restored material
 
