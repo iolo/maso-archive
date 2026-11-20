@@ -1,7 +1,7 @@
 {
   "article": {
     "path": "archive/scans/1985-01/packages/whole-issue/0024.json",
-    "sha256": "b5bce978c13504e8d239113bfb1ea6fbd569692d4d47134852c2ee4185e70ce3",
+    "sha256": "a212fab29ce05698bcf6db6c582f4a4fb23d7420ce8ceeb44965faa19c019b69",
     "bytes": 23230
   },
   "title": "위 아래로 펼쳐라",
@@ -15,9 +15,9 @@
   },
   "reading": {
     "path": "archive/scans/1985-01/restoration/whole-issue/articles/0024/reading.json",
-    "sha256": "ca3b0c45e461c2ad7b71b7b14247d938928aae9d3bcaab7c424a82e290f14fb2",
-    "bytes": 30074
+    "sha256": "da5f487b61385ea56dd9cf4b8cd48c039b05e4d3a4b52f48367e537cae40578c",
+    "bytes": 30090
   },
-  "native_manifest_sha256": "271a2cbd47563b24cd90f0407cb31d8be67fb146d0d9754e33bb3714d29492b4",
+  "native_manifest_sha256": "a76a235259b7ecb5e1848afbf95ce0e480093f6fba5a173d2a973ee56383a67f",
   "independent_matching_files": 98
 }
