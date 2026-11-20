@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1984-04/packages/whole-issue/0040.json",
+    "sha256": "113837d21dccb2e9f6b2068eb2f3ab23f32c5522d2d4253ff0b90358afee17fa",
+    "bytes": 16801
+  },
+  "title": "두더지",
+  "toc_entry_id": "maso-1984-04-toc-0040",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0040/map.json",
+    "sha256": "cc7d27e463382232becb52754949cb030042a840023138e6a919e61b51c898ca",
+    "bytes": 11682
+  },
+  "reading": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0040/reading.json",
+    "sha256": "58056419f15379ea2e0f3d9738786f90c614d7116a34f3ca8a81de24570e6544",
+    "bytes": 26143
+  },
+  "native_manifest_sha256": "f8c80c37b07edd418b0e94c5f3397cb8cb832380011b675d6d9f674fd6c112fe",
+  "independent_matching_files": 73
+}
