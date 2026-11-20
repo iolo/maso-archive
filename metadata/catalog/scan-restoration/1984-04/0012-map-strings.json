@@ -1,0 +1,26 @@
+{
+  "toc_entry_id": "maso-1984-04-toc-0012",
+  "source": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0012/map-strings.json",
+    "sha256": "84f791203b0bebc81e4c97aef387fa3eee774842d7202f47edc0c08804e74510",
+    "bytes": 8480
+  },
+  "regions": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0012/map.json",
+    "sha256": "83c41d43eb100139ddd75639826c604b046069b996cccbd1eed1f0b43441eb7f",
+    "bytes": 17613
+  },
+  "dimensions": {
+    "R$": [
+      56,
+      28
+    ],
+    "H$": [
+      56,
+      29
+    ]
+  },
+  "compared_cells": 3192,
+  "checked_closing_quotes": 112,
+  "native_article_verified": false
+}

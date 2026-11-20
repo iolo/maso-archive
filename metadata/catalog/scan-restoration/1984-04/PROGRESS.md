@@ -67,3 +67,9 @@ The [flag game mapping and raw OCR](0012-mapping.json) cover pages 53–59,
 including both panels of the flowchart and nine listing panels. The two
 maze layouts use runs of printed solid blocks and blanks inside BASIC
 strings. Their individual cell positions need reading against the scans.
+
+The [flag game map strings](0012-map-strings.json) preserve all 112 BASIC
+strings. Each map has 56 rows. R$ is 28 cells wide and H$ is 29 cells wide.
+All 3,192 cells agreed between the page view and the original scan, and
+the closing quote was located for every row. R$(20) wraps from page 57 to
+page 58. These readings preserve the solid blocks and interior spaces.
