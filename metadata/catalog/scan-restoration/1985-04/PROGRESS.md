@@ -5,3 +5,4 @@ The [source inventory](inventory.json) verifies 266 consecutive numbered scans a
 | TOC | Printed title or catalog title | Folios | Review result | Rebuilt files |
 | --- | --- | --- | --- | ---: |
 | [0003](0003.json) | 편집자 노트 | 17 | Compared the printed headline, all nine paragraphs, company figures and closing question. | 28 |
+| [0035](0035.json) | 공모총평 | 140 | Restored the judging commentary and eight selected entries. Both breakdowns of the 18 submissions reconcile. | 28 |
