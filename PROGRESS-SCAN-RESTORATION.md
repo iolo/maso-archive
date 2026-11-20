@@ -2,6 +2,15 @@
 
 Updated 2026-11-20. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
+## April 1984 scan volume
+
+The [source inventory](metadata/catalog/scan-restoration/1984-04/inventory.json)
+pins 257 supplied scans and 50 canonical TOC identities. There are 43 article
+candidates and seven heading candidates. The printed contents gives page 15 for
+both the editor note and the SPC-1000 feature. The scans show the three-column
+editor note on folio 15 and the feature title, byline and introduction on folio
+16. The contents of missing source slots 13–14 remain unknown.
+
 ## March and November 1984 shared-page migration
 
 **The storage migrations for the March and November 1984 scan volumes are complete.**

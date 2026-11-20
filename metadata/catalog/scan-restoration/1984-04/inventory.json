@@ -1,0 +1,52 @@
+{
+  "volume": "1984-04",
+  "source_set": {
+    "path": "archive/scans/1984-04/restoration/input-01/inventory/source-set.json",
+    "sha256": "06d38e1e502aff4ecff50f94bc1db1545dd3f167655fb6fe0cf5285d6b4057d3",
+    "bytes": 138050
+  },
+  "queue": {
+    "path": "archive/scans/1984-04/restoration/input-01/inventory/queue.jsonl",
+    "sha256": "6a059650f603c16733aad97d4a107e9536e7997df2954b9c10d3b24980ce8a10",
+    "bytes": 47193
+  },
+  "reference_images_checked": 257,
+  "ordered_sources": 256,
+  "toc_identities": 50,
+  "article_candidates": 43,
+  "navigation_heading_candidates": [
+    "maso-1984-04-toc-0002",
+    "maso-1984-04-toc-0050",
+    "maso-1984-04-toc-0018",
+    "maso-1984-04-toc-0028",
+    "maso-1984-04-toc-0034",
+    "maso-1984-04-toc-0038",
+    "maso-1984-04-toc-0043"
+  ],
+  "missing_source_filename_numbers": [
+    13,
+    14
+  ],
+  "source_openings": [
+    {
+      "toc_entry_id": "maso-1984-04-toc-0044",
+      "source": {
+        "path": "archive/scans/1984-04/pages/page-015.jpg",
+        "sha256": "2fd29191e2cda18a2b3976aa9614ae8e20d78f0a55a0120a4af622e0e3a9b87b",
+        "bytes": 9243796
+      },
+      "printed_page": "15",
+      "note": "The editor note fills all three columns."
+    },
+    {
+      "toc_entry_id": "maso-1984-04-toc-0001",
+      "source": {
+        "path": "archive/scans/1984-04/pages/page-016.jpg",
+        "sha256": "422c621e65aa4d9abd55ee76329f7a380431c952d4666c1ce47b46edd7ae9225",
+        "bytes": 7007542
+      },
+      "printed_page": "16",
+      "note": "Feature title, subtitle, author and introductory deck. The printed TOC gives page 15 for both articles."
+    }
+  ]
+}
