@@ -6,6 +6,8 @@ The [cover-to-cover source ledger](source-accounting.json) locates all 37 articl
 
 The [printed contents and imprint](contents-page.json) include all 47 entries with their printed wording, bylines and references. The [ten section heading records](headings.json) each point to their children and their source geometry.
 
+The [four cover faces](covers.json) have selected labels, source geometry and condition notes. Two cover exports matched across all eleven files.
+
 | TOC | Printed title or catalog title | Folios | Review result | Rebuilt files |
 | --- | --- | --- | --- | ---: |
 | [0003](0003.json) | 편집자 노트 | 17 | Compared the printed headline, all nine paragraphs, company figures and closing question. | 28 |
