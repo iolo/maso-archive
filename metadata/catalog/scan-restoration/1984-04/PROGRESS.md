@@ -55,3 +55,8 @@ The [feature reading for folios 21–26](0001-folios-21-26.json) covers another
 screen example, four numbered figures and the printed eight-column keyboard
 matrix. The return-key and tab explanations retain their joins across columns
 and pages. Some key symbols sit directly on the printed circuit lines.
+
+The [closing feature reading](0001-folios-27-30.json) covers 30 regions on
+folios 27–30. Figure 13 retains all 32 control-key rows, including blank
+cells. Figure 14 retains all 33 address entries. Its FIB range ends at
+1416H, while the prose on pages 27–28 gives 1415H.

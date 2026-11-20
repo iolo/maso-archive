@@ -1,0 +1,29 @@
+{
+  "volume": "1984-04",
+  "toc_entry_id": "maso-1984-04-toc-0001",
+  "stage": "source-compared feature folios",
+  "folios": [
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/revisions/0001-r02/reviewed-folios/027.json",
+      "sha256": "65a0354c2070cf46b3a23eaf2894f5a71ea0533d4fa0723ea6313da7073303d9",
+      "bytes": 5489
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/revisions/0001-r02/reviewed-folios/028.json",
+      "sha256": "5c351ae96b66a48b1ac623cea391b42d3bbde3c909403f0d10aebe5caaf10610",
+      "bytes": 5054
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/revisions/0001-r02/reviewed-folios/029.json",
+      "sha256": "8d0290206612851c5ee11aca77cd32c3f798060e99540f3b27d3b0cb71658e99",
+      "bytes": 2552
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/revisions/0001-r02/reviewed-folios/030.json",
+      "sha256": "3d35ef24745b6970482eafdeeff8a45c638b7504206181e956f0f42158c55cf6",
+      "bytes": 4696
+    }
+  ],
+  "reviewed_regions": 30,
+  "native_article_verified": false
+}
