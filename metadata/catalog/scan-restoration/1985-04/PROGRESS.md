@@ -34,3 +34,4 @@ The [Daewoo IQ 1000 award announcement](unlisted-daewoo-software-awards.json) on
 | [0020](0020.json) | 영어 속독법 APPLE SPRINT | 46–51 | Partial. All 311 BASIC lines and 200 vocabulary entries were recovered. The article refers to two explanatory lists absent from its printed extent. | 113 |
 | [0024](0024.json) | ELSE | 73–77 | Checked both interpreter flow charts, all 107 token names and the 39 handler bytes independently printed in the BASIC installer and monitor listing. | 181 |
 | [0025](0025.json) | POINT | 79–83 | Verified 108 assembler rows and all 173 bytes, the pixel grids and three BASIC examples. Recorded the differing load and result addresses printed in the prose. | 133 |
+| [0028](0028.json) | 알려지지 않은 6502 명령어 | 96–99 | Checked four opcode tables, all 33 summary entries, the two LDAX examples and the two-page illustration. Preserved printed binary and flag discrepancies. | 80 |

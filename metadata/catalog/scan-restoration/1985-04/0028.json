@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-04/packages/whole-issue/0028.json",
+    "sha256": "063f8eb70b06e6d0967fceb23221933e0b29e1b49ff08d7545b38c6fb1465811",
+    "bytes": 17979
+  },
+  "title": "알려지지 않은 6502 명령어",
+  "toc_entry_id": "maso-1985-04-toc-0028",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/articles/0028/map.json",
+    "sha256": "764596465cf3bda8fd3ce899e059551d1b41af2bf89d712eec40c9a2d9bd9cfa",
+    "bytes": 13791
+  },
+  "reading": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/articles/0028/reading.json",
+    "sha256": "a2f2411c4bde0addb016f260bf98aa2170dc535cf2ea2369db83705f12b90e9a",
+    "bytes": 22484
+  },
+  "native_manifest_sha256": "9f16787696a28c9c20572eff2e80b1707b3985d68bc2307ef7b009f0149a3f51",
+  "independent_matching_files": 80
+}
