@@ -47,5 +47,6 @@ The [non-article page review](other-source-dispositions.json) checked the printe
 | [0038](0038.json) | 기계어 테크닉 : 펑션 키이 | 168–173 | Verified 809 consecutive Z80 bytes, 37 control transfers and all 26 default function-key records. The review notes preserve both address discrepancies in the prose. | 128 |
 | [0026](0026.json) | 베이직 강좌 : MSX 베이직 | 84–93 | Reviewed five lessons and all 16 palette entries. The nine-line bubble program matches its incremental construction and the cassette reload. Recorded the discrepancy between the three programmed radii and five illustrated rings. | 508 |
 | [0046](0046.json) | 배고픈 팩크맨 | 228–231 | Restored the 252-line MSX game, six sprite patterns and three playfields. The fruit counts of 17, 21 and 34 match the printed DATA records. Faded map cells are flagged for review. | 77 |
+| [0041](0041.json) | 황상철 성적처리 프로그램 | 182–189 | Read the five Apple BASIC listings and all three sample screens. The 58 scores total 4,615 and reproduce all ten distribution bins. Verified all four corrections in the editing example. | 296 |
 
 Read and pinned six [shared-page panels](shared-page-panels.json) on folios 29, 85, 95, 103, 180 and 264. These include the national Micromouse competition notice and five advertisements. Each reading uses the excluded region from its article map. Both articles on folio 110 already have their own packages.
