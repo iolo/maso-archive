@@ -1,0 +1,15 @@
+{
+  "evidence": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/unlisted/software-request.json",
+    "sha256": "05dbb4652117b44aefcd4ab117835f6ceaf28d3d4266c2682332150fe9fff20f",
+    "bytes": 3936
+  },
+  "source_pages": [
+    {
+      "path": "archive/scans/1985-01/pages/page-020.jpg",
+      "sha256": "3f65ac9049828748344b798c33722658972cb86c9035fb92e92daebffeb67004",
+      "bytes": 12266248
+    }
+  ],
+  "printed_questions": 5
+}
