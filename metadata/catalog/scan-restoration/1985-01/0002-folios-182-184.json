@@ -1,0 +1,28 @@
+{
+  "volume": "1985-01",
+  "toc_entry_id": "maso-1985-01-toc-0002",
+  "reading": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/revisions/0002-apple-series-182-184/review-182-184.json",
+    "sha256": "adb3aeac1acfec27b916e0fea63ad9866deb4dd579717fe070ef8b8c5ec8c9a5",
+    "bytes": 8304
+  },
+  "observations": [
+    {
+      "path": "archive/scans/1985-01/restoration/whole-issue/revisions/0002-apple-series-182-184/ocr-185/observations.json",
+      "sha256": "bd126990ed33faef617e0603db606ff0d36a1c882dcb0f022c9d4ee6e170f7df",
+      "bytes": 4433
+    },
+    {
+      "path": "archive/scans/1985-01/restoration/whole-issue/revisions/0002-apple-series-182-184/ocr-186/observations.json",
+      "sha256": "0bbb0d1009a64c6c1123b7a8401462d7d8584ff048fd203b71a77a5efe516181",
+      "bytes": 4478
+    },
+    {
+      "path": "archive/scans/1985-01/restoration/whole-issue/revisions/0002-apple-series-182-184/ocr-187/observations.json",
+      "sha256": "802d1efa1498fb04ddaf84d83c336328d7b4557e84d48ca0346c35eed8170363",
+      "bytes": 13181
+    }
+  ],
+  "reviewed_regions": 21,
+  "article_package_verified": false
+}

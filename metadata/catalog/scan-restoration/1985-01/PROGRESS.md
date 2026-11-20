@@ -113,3 +113,7 @@ The [full contest article](0003.json) combines all 23 folios and 281 regions. Tw
 [Folios 174–177](0001-folios-174-177.json) preserve the first 294 lines of the sideways Apple SEARCH listing. The first 470 object bytes run from $9200 through $93D5. The dispatch words are one less than the SEARCH and DELARY addresses, as described in the article. The printed wildcard comparison bytes match the two characters identified on folio 173.
 
 [Folios 178–181](0001-folios-178-181.json) finish all 534 assembler lines and the 25-line SEARCH demonstration. Reassembling the mnemonics and data reproduced all 939 explicitly printed bytes. This check caught two misread B glyphs in the calls to MPLY on folio 176. Both readings were corrected against the enlarged scan. The printed length $3BA would omit the final message terminator at $95BA. The demonstration uses the spelling DEARY. No timing or execution claims were tested.
+
+## Final Apple machine-language installment, folios 182–191
+
+[Folios 182–184](0002-folios-182-184.json) preserve the illustrated title page, recap of three earlier installments, and the paddle, joystick and button explanations. The register table identifies PREAD at $FB1E. The text refers to the paddle flowchart as figure 1 and its caption says figure 2. The game example continues on folio 185.
