@@ -99,3 +99,7 @@ The [full contest article](0003.json) combines all 23 folios and 281 regions. Tw
 [The complete printed grade sheet on folio 74](0004-folios-74.json) contains 70 students and 18 subjects. All 1,260 marks reproduce the printed totals, ranks with ties, rank flags, subject means and population standard deviations. The class total is 95,820. Several dot-matrix names remain uncertain.
 
 [The full grade-processing article](0004.json) combines all 16 folios and 161 regions. Two independent article exports matched across all 572 files. The exported listing preserves the cross-page join in line 4970. The exported article text contains all 70 grade records.
+
+## BASIC and machine-language feature, folios 154–181
+
+[Folios 154–159](0001-folios-154-159.json) preserve the opening photographic spread, the editors’ introduction and the first instructions for the SPC-1000 synthesizer. Checked the nine envelope settings, five command comparisons and three vibrato parameter ranges against the diagrams. The filename SYT BASIC crosses a column break on folio 159. The explanation of the interrupt continues on folio 160.
