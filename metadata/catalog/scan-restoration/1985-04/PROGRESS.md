@@ -37,3 +37,4 @@ The [Daewoo IQ 1000 award announcement](unlisted-daewoo-software-awards.json) on
 | [0028](0028.json) | 알려지지 않은 6502 명령어 | 96–99 | Checked four opcode tables, all 33 summary entries, the two LDAX examples and the two-page illustration. Preserved printed binary and flag discrepancies. | 80 |
 | [0029](0029.json) | 알려지지 않은 Z-80 명령어의 활용방법 | 100–103 | Matched all 17 printed register snapshots to CALL addresses in the two Z80 listings. Kept the differing AND and OR readings with the printed result. | 137 |
 | [0033](0033.json) | 왼쪽 오른쪽으로 펼쳐라 | 108–111 | Restored both Z80 listings, verified all 113 hex-dump checksums, and traced the four entry addresses in the BASIC demo. The dump and assembler listings differ. | 86 |
+| [0009](0009.json) | 복덕방 | 233–238 | Read the submission rules and 107 printed classified bullets (3 wanted, 53 exchange, 51 sale). Joined four split listings and retained missing or shared contacts as printed. | 81 |
