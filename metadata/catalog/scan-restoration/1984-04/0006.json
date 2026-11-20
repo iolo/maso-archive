@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1984-04/packages/whole-issue/0006.json",
+    "sha256": "9d940c93214d74a8462ea3392a1efed022751581935281e4a26077493c05e8e1",
+    "bytes": 10593
+  },
+  "title": "주사위 놀이",
+  "toc_entry_id": "maso-1984-04-toc-0006",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0006/map.json",
+    "sha256": "ea1e965af6e8a38c6172ab7790ce78d7d34c3c2639d0e48c1f839108210620f0",
+    "bytes": 7666
+  },
+  "reading": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0006/reading.json",
+    "sha256": "f687521052009b57f4b146b4ca6fa016b92695f679ffde2120dd74a0c0692122",
+    "bytes": 9428
+  },
+  "native_manifest_sha256": "8a532b573db6fa786e0e78f907f862022735fe6c14042b21bd7574ee52a20c59",
+  "independent_matching_files": 48
+}

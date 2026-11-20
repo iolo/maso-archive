@@ -9,6 +9,7 @@ The [opening inventory](inventory.json) records all 257 scans and 50 contents id
 | [0005](0005.json) | UFO게임 | 38–39 | HYCOM-800 BASIC listing, twelve flowchart nodes, branch labels and controller keys. Original display glyphs are qualified. | 51 |
 | [0047](0047.json) | 복덕방 | 190 | One exchange, six wanted notices and one transfer. The adjacent advertisement is excluded. | 56 |
 | [0045](0045.json) | 신간안내 및 서평 | 218–219 | Both book reviews, original reviewer credits, cover pictures, prices and two cross-column joins. | 58 |
+| [0006](0006.json) | 주사위 놀이 | 40–41 | FC-30 rules, money and die variables, ten-node flowchart and BASIC listing through line 250. The source disagrees on a tie, and the broken digit in line 70 carries two readings. | 48 |
 
 The [source accounting](source-accounting.json) locates all 43 article extents and
 checks seven non-owning headings against the printed contents. Of the 257
