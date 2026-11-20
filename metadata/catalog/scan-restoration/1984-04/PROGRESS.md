@@ -13,6 +13,7 @@ The [opening inventory](inventory.json) records all 257 scans and 50 contents id
 | [0007](0007.json) | 포인트 어택 | 42–43 | Three-column paddle-game listing from 10 to 4990, screen photograph and original rules. The framed computer-school advertisement on page 43 is excluded. | 34 |
 | [0008](0008.json) | 황홀경 | 44–45 | Spiral picture, optional disk commands and two machine-language figures. All 59 printed machine-code bytes match BASIC lines 1040–1050. Preserved the reversed figure references and cross-column variable definition. | 90 |
 | [0009](0009.json) | 수학 확률 계산 프로그램 | 46–47 | FC-100 probability experiment, six variables, ten-node flowchart and 49 numbered BASIC lines. Display glyphs on lines 330–340 are tagged for volunteer review. | 55 |
+| [0010](0010.json) | 돌 게임 | 48–49 | Student credit, screen image, three-life controls and all 81 numbered BASIC lines, including five PLAY strings. Character graphics are marked as visual readings. | 42 |
 
 The [source accounting](source-accounting.json) locates all 43 article extents and
 checks seven non-owning headings against the printed contents. Of the 257

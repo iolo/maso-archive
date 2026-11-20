@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1984-04/packages/whole-issue/0010.json",
+    "sha256": "defc2dbdf10e05284dc4fcd0b0f4f838162a6e08a82d2933e315b71a98d82820",
+    "bytes": 9379
+  },
+  "title": "돌 게임",
+  "toc_entry_id": "maso-1984-04-toc-0010",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0010/map.json",
+    "sha256": "171627310492644b31e7c99d67628b773a4d9b0c56871651780b5e6b6c505c93",
+    "bytes": 6619
+  },
+  "reading": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0010/reading.json",
+    "sha256": "a82c5d5da360150a1c540899637871fd29bc7e8c2fec353192fab4b0cbe9cea9",
+    "bytes": 9683
+  },
+  "native_manifest_sha256": "c26a956a963ec04dac009143d831910f6ea9ba64265251c408f097b66670f8db",
+  "independent_matching_files": 42
+}
