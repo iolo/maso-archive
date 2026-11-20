@@ -4,6 +4,8 @@ The [source inventory](inventory.json) verifies 266 consecutive numbered scans a
 
 The [cover-to-cover source ledger](source-accounting.json) locates all 37 article extents and accounts for all 270 sources. The printed contents point to 97, 169 and 181 for articles opening on 96, 168 and 182. The school software introduction occupies 181. Two articles share 110. The graphic editor is confined to its lower-right panel, and the scroll program continues on 111.
 
+The [printed contents and imprint](contents-page.json) include all 47 entries with their printed wording, bylines and references. The [ten section heading records](headings.json) each point to their children and their source geometry.
+
 | TOC | Printed title or catalog title | Folios | Review result | Rebuilt files |
 | --- | --- | --- | --- | ---: |
 | [0003](0003.json) | 편집자 노트 | 17 | Compared the printed headline, all nine paragraphs, company figures and closing question. | 28 |
