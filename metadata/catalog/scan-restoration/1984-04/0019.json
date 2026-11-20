@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1984-04/packages/whole-issue/0019.json",
+    "sha256": "69ca6cec39cb838199528ea392f070c9a8e62aba9f845bbef9f9cf220b0ffa30",
+    "bytes": 54250
+  },
+  "title": "기계어 강좌",
+  "toc_entry_id": "maso-1984-04-toc-0019",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0019/map.json",
+    "sha256": "c05692f3bc7b42ec6a484f1ba995d9ff18098707893600f66eb7dc14aa575c1a",
+    "bytes": 32631
+  },
+  "reading": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0019/reading.json",
+    "sha256": "5243a65de330775120daee0a6c10e3cf856c03c612aad26a9fad9c1b37fa2a91",
+    "bytes": 69420
+  },
+  "native_manifest_sha256": "e209b710098f8f04f47d26cbee5778dbbaa31c29305c03242283f5346b381bfb",
+  "independent_matching_files": 230
+}
