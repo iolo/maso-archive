@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-04/packages/whole-issue/0017.json",
+    "sha256": "0207b07026e467a08c01a7bc65fa753ad5ad25c4bc23e07d83c759fd848a3c90",
+    "bytes": 32413
+  },
+  "title": "그래픽스 스탠다드의 태동",
+  "toc_entry_id": "maso-1985-04-toc-0017",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/articles/0017/map.json",
+    "sha256": "d9c819b99d76630e4570bb2d8b935775fb660ab55c2ed0309f403d214b9cbf35",
+    "bytes": 22301
+  },
+  "reading": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/articles/0017/reading.json",
+    "sha256": "3817327bf93bda9ab1ed768cae39e9d786e2d1dfebd05507472aa76da5d84d18",
+    "bytes": 66787
+  },
+  "native_manifest_sha256": "6597969dc09651406cd45186e0d6e0d5fd8b6ed2a742a6ab9819bfccc61cf8e4",
+  "independent_matching_files": 134
+}
