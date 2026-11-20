@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-01/packages/whole-issue/0024.json",
+    "sha256": "b5bce978c13504e8d239113bfb1ea6fbd569692d4d47134852c2ee4185e70ce3",
+    "bytes": 23230
+  },
+  "title": "위 아래로 펼쳐라",
+  "toc_entry_id": "maso-1985-01-toc-0024",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0024/map.json",
+    "sha256": "a03e2ad996e2d50f3af21da1e439aace2054500b3caaf33b475d3d0b3396d7a5",
+    "bytes": 13945
+  },
+  "reading": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0024/reading.json",
+    "sha256": "ca3b0c45e461c2ad7b71b7b14247d938928aae9d3bcaab7c424a82e290f14fb2",
+    "bytes": 30074
+  },
+  "native_manifest_sha256": "271a2cbd47563b24cd90f0407cb31d8be67fb146d0d9754e33bb3714d29492b4",
+  "independent_matching_files": 98
+}

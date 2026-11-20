@@ -22,6 +22,7 @@ The [opening inventory](inventory.json) records all 246 scans and 34 contents id
 | [0010](0010.json) | 블록 격파 | 96–98 | Restored the screenshot, 11 variable definitions and all 47 numbered SPC-1000 lines. Checked both prose joins and the PLAY keyword split between listing columns. | 74 |
 | [0009](0009.json) | 함수 그래프 | 90–95 | Reassembled GRAPH-SUB and matched all 138 printed bytes at $0300–$0389. Verified the four CALL destinations in the 33-line Applesoft listing and both printed program listings. | 266 |
 | [0023](0023.json) | 사운드 그래프 | 228–230 | Restored the MSX sound editor, its 149 BASIC lines and all 264 hexadecimal bytes. Verified the loader range and all 18 distinct branch targets. One clipped digit is marked in line 2020. | 54 |
+| [0024](0024.json) | 위 아래로 펼쳐라 | 231–234 | Decoded all 291 printed machine bytes against their Z80 instructions and checked the 46-line BASIC test. Partial because listing 1 omits the code for its J80 draw routine. | 98 |
 
 ## Other restored material
 
