@@ -1,0 +1,20 @@
+{
+  "evidence": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/unlisted/school-software.json",
+    "sha256": "03118c1075552db6763ebeb1251a2e4834e1afbf7733e86dc605d92e4c0b185b",
+    "bytes": 2731
+  },
+  "source_pages": [
+    {
+      "path": "archive/scans/1985-04/pages/page-181.jpg",
+      "sha256": "eea0b6255e68c50d48bfc2aa274f1af076bcec1a68232c0e8b0df379d6b230e5",
+      "bytes": 18489012
+    }
+  ],
+  "regions": 4,
+  "source_filename_numbers": [
+    181
+  ],
+  "review": "Read the two-line strap and the introductory paragraph on the classroom illustration. The signed grade programs open on the following folio and on 190.",
+  "uncertainties": []
+}

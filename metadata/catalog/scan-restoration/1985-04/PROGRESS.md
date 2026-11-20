@@ -8,6 +8,8 @@ The [printed contents and imprint](contents-page.json) include all 47 entries wi
 
 The [four cover faces](covers.json) have selected labels, source geometry and condition notes. Two cover exports matched across all eleven files.
 
+The [monthly contest rules](unlisted-monthly-software-contest.json) on 139, [illustrated school software introduction](unlisted-school-software.json) on 181, and both panels on 239 have source-linked transcriptions. Folio 239 pairs the [Hongik Electronics relocation notice](unlisted-hongik-relocation.json) with the [publisher’s call for manuscripts](unlisted-reader-manuscripts.json).
+
 | TOC | Printed title or catalog title | Folios | Review result | Rebuilt files |
 | --- | --- | --- | --- | ---: |
 | [0003](0003.json) | 편집자 노트 | 17 | Compared the printed headline, all nine paragraphs, company figures and closing question. | 28 |

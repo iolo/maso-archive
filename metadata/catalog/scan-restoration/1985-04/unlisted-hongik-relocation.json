@@ -1,0 +1,20 @@
+{
+  "evidence": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/unlisted/hongik-relocation.json",
+    "sha256": "774b15e128ff9a939fb0b4efed48afe16c94e8364d843a09958d8c57771fbf36",
+    "bytes": 2418
+  },
+  "source_pages": [
+    {
+      "path": "archive/scans/1985-04/pages/page-239.jpg",
+      "sha256": "116629f115dddd43005a51ddd632cc95a2ddcc954800a080206161a7cce01f43",
+      "bytes": 8999708
+    }
+  ],
+  "regions": 4,
+  "source_filename_numbers": [
+    239
+  ],
+  "review": "Read the angled announcement, preserved its Hanja, and checked the landmarks, telephone numbers and address against the left panel.",
+  "uncertainties": []
+}

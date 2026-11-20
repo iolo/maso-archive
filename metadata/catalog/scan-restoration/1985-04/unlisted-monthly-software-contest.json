@@ -1,0 +1,20 @@
+{
+  "evidence": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/unlisted/monthly-software-contest.json",
+    "sha256": "6babffb2f450a4f7761364e683fbb9965a4fdc430e9ad683532ecaf7dc8857f1",
+    "bytes": 7167
+  },
+  "source_pages": [
+    {
+      "path": "archive/scans/1985-04/pages/page-139.jpg",
+      "sha256": "a75da2288fefe645db3c64c9487321a433509b8ddae86a02229d8dd68cd889cc",
+      "bytes": 10208646
+    }
+  ],
+  "regions": 14,
+  "source_filename_numbers": [
+    139
+  ],
+  "review": "Read the curved invitation, both rules columns and the publisher mark. The three judging weights total 100 percent. Counted eleven lettered submission fields and five participant benefits. The next folio reports the results of this competition. The separate manufacturer award notice appears on 232.",
+  "uncertainties": []
+}
