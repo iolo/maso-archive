@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1984-04/packages/whole-issue/0027.json",
+    "sha256": "3c22d2ac608adca6261c4daa518e5208da1d4851418c63c7bf934bbab44bf997",
+    "bytes": 49558
+  },
+  "title": "마이크로 컴퓨터 시스템 입문",
+  "toc_entry_id": "maso-1984-04-toc-0027",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0027/map.json",
+    "sha256": "58892bd665ff6c1cb581952b50ebb4ad29e7445b3b56c8c9dbf5ceedfba21e8a",
+    "bytes": 24714
+  },
+  "reading": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0027/reading.json",
+    "sha256": "4df3940fca64c6fe17f289ba8d598ef8c6567b6e31500e57e3298928ede3c4e4",
+    "bytes": 44142
+  },
+  "native_manifest_sha256": "18204b1a449a34ea4ad25d0cc7f11d9025e013d31d0e9d51386ca182f9b20101",
+  "independent_matching_files": 219
+}

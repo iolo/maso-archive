@@ -33,6 +33,7 @@ The [opening inventory](inventory.json) records all 257 scans and 50 contents id
 | [0024](0024.json) | 한글로 명령을… | 124–128 | Restored 76 BASIC and 19 disk command rows. Matched the two 59-line reversal games and checked the extra line in the English multiplication example. | 102 |
 | [0025](0025.json) | 자료 구조 | 129–133 | Restored the stack, queue and circular queue examples, the PL/I postfix converter and all pointer diagrams. Preserved the printed mnemonics and code discrepancies for review. | 154 |
 | [0026](0026.json) | 역삼각형 포석 게임 | 134–140 | Checked all 325 numbered lines across three BASIC listings, their 36 directed jumps, the five printed board positions and the final grade D. The printed platform differences carry review notes. | 121 |
+| [0027](0027.json) | 마이크로 컴퓨터 시스템 입문 | 141–145 | Checked the six-chapter contents, eight package filenames, four numbered diagrams, linker example and three references. The repeated MOD 2 시작 in Figure 3 is retained. | 219 |
 
 The [source accounting](source-accounting.json) locates all 43 article extents and
 checks seven non-owning headings against the printed contents. Of the 257
