@@ -168,3 +168,5 @@ The downloadable listing for [간이 성적 처리 프로그램](0004.json) now 
 The downloadable listing for [숨겨진 단어 찾기](0006.json) now preserves the 11 previously joined block boundaries. Compared all 111 output lines with the reviewed article blocks and reproduced all 187 export files.
 
 The downloadable listing for [함수 그래프](0009.json) now preserves the 9 previously joined block boundaries. Compared all 132 output lines with the reviewed article blocks and reproduced all 266 export files.
+
+The downloadable listing for [SPC-1000 팁](0011.json) now preserves the 1 previously joined block boundaries. Compared all 61 output lines with the reviewed article blocks and reproduced all 58 export files.
