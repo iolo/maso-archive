@@ -62,3 +62,8 @@ The [closing feature reading](0001-folios-27-30.json) covers 30 regions on
 folios 27–30. Figure 13 retains all 32 control-key rows, including blank
 cells. Figure 14 retains all 33 address entries. Its FIB range ends at
 1416H, while the prose on pages 27–28 gives 1415H.
+
+The [flag game mapping and raw OCR](0012-mapping.json) cover pages 53–59,
+including both panels of the flowchart and nine listing panels. The two
+maze layouts use runs of printed solid blocks and blanks inside BASIC
+strings. Their individual cell positions need reading against the scans.

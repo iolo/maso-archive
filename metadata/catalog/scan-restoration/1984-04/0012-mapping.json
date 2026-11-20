@@ -1,0 +1,58 @@
+{
+  "volume": "1984-04",
+  "toc_entry_id": "maso-1984-04-toc-0012",
+  "folios": [
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59
+  ],
+  "map": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0012/map.json",
+    "sha256": "83c41d43eb100139ddd75639826c604b046069b996cccbd1eed1f0b43441eb7f",
+    "bytes": 17613
+  },
+  "observations": [
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/articles/0012/ocr-055/observations.json",
+      "sha256": "9b5b56a8ba27bae42896ec12bba0a89a52c7c8aa5bd6ef33a160cf07b7c5b5ef",
+      "bytes": 8074
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/articles/0012/ocr-056/observations.json",
+      "sha256": "53b892fd8de0b38859afa68886af75cc155218245630cf5e8ce0ff4eb4532a51",
+      "bytes": 8234
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/articles/0012/ocr-057/observations.json",
+      "sha256": "5b27823350f1ad387df4786c94761bdb096284b07ae325dee8973ef9d5926622",
+      "bytes": 2021
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/articles/0012/ocr-058/observations.json",
+      "sha256": "92caefc90a6a4ae13b9c4567edf7ab7940c61b692e00efb408ffd2993d320546",
+      "bytes": 3240
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/articles/0012/ocr-059/observations.json",
+      "sha256": "efc9fe1cb9cb54c3723467227bb306976eed4183a917868ba98c025b1b6a21bf",
+      "bytes": 3240
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/articles/0012/ocr-060/observations.json",
+      "sha256": "abc1d8c80ada2336f2edc955e8db531ba8d9a39d7aeee26d2f10956238472ba5",
+      "bytes": 3232
+    },
+    {
+      "path": "archive/scans/1984-04/restoration/whole-issue/articles/0012/ocr-061/observations.json",
+      "sha256": "56dcf54d3a000f83dc119391e40d0c89661de2c414e84d9b2ca046caec6d0207",
+      "bytes": 3236
+    }
+  ],
+  "ocr_region_count": 21,
+  "figure_count": 3,
+  "stage": "Region mapping and raw OCR. Native article and corrected readings remain open."
+}
