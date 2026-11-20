@@ -1,0 +1,33 @@
+{
+  "volume": "1985-01",
+  "toc_entry_id": "maso-1985-01-toc-0020",
+  "reading": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/revisions/0020-design-199-202/review-199-202.json",
+    "sha256": "e249af21b8298e30c22e4ae6462c77dcede10801ab147f3fbe8394d3abac1227",
+    "bytes": 12972
+  },
+  "observations": [
+    {
+      "path": "archive/scans/1985-01/restoration/whole-issue/revisions/0020-design-199-202/ocr-202/observations.json",
+      "sha256": "ddb8ef1ccba58ddf951f33f7cff45b4d6bbedb37fb648e3c21d696781b70df42",
+      "bytes": 7122
+    },
+    {
+      "path": "archive/scans/1985-01/restoration/whole-issue/revisions/0020-design-199-202/ocr-203/observations.json",
+      "sha256": "57eb1c1a41f0bbff51b4292e5c9b290b13fb7560390c260d42bb815824c10728",
+      "bytes": 17270
+    },
+    {
+      "path": "archive/scans/1985-01/restoration/whole-issue/revisions/0020-design-199-202/ocr-204/observations.json",
+      "sha256": "d11af1750376c16c00fc1317258c3038d7c155914f27deddbc1612bf3b822085",
+      "bytes": 5899
+    },
+    {
+      "path": "archive/scans/1985-01/restoration/whole-issue/revisions/0020-design-199-202/ocr-205/observations.json",
+      "sha256": "3fde39ab6c2275e94ecfd7fbd5b64664ecebacff6f9e63d77702b4aa1ebbfe83",
+      "bytes": 9732
+    }
+  ],
+  "reviewed_regions": 41,
+  "article_package_verified": false
+}

@@ -200,3 +200,5 @@ The [opening four folios](0022-folios-214-217.json) cover the 60K Apple CP/M lay
 ## 마이크로 컴퓨터 설계 강좌, folios 195–207
 
 The [opening four folios](0020-folios-195-198.json) cover printer selection, the two PIO ports, all seven registers and the two-page pin-function table. Figure 3 assigns all forty physical pins exactly once. Table 1 prints pin 49 for D3 where the figure shows 40. The regional readings retain both values.
+
+[Folios 199–202](0020-folios-199-202.json) preserve the four PIO timing modes, the interrupt-control and mask words, the programming flowchart and the old and new GP80M waveforms. The READY polarity in the prose differs from Figure 5, and the two mode-bit labels differ within Figure 9.
