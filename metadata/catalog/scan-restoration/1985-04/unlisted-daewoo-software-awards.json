@@ -1,0 +1,22 @@
+{
+  "evidence": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/unlisted/daewoo-software-awards.json",
+    "sha256": "e7669f0a8f97b306386d5010198ef31267e1e3e56a551d348e9d164bba0b790c",
+    "bytes": 18789
+  },
+  "source_pages": [
+    {
+      "path": "archive/scans/1985-04/pages/page-232.jpg",
+      "sha256": "45f68a0e3a4245e5be1abef1fa281be943a6076006249aaeee1206159e3180e3",
+      "bytes": 9987335
+    }
+  ],
+  "regions": 56,
+  "source_filename_numbers": [
+    232
+  ],
+  "review": "Read the award classes, individual works and affiliations, printed addresses, and prize bundles. The two gold, five silver and ten bronze recipients agree with the separately printed total of seventeen. The ten lottery columns contain ten names each. The top award has no recipient.",
+  "uncertainties": [
+    "The second gold entry is printed 양국고객관리. The lottery list says it is alphabetized but includes 조현유 in its first column and 박재현 after 방영준. Original readings and order are retained."
+  ]
+}
