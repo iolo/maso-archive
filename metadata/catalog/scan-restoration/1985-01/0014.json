@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-01/packages/whole-issue/0014.json",
+    "sha256": "21ba5e3c2ea3b376810698a00aca2988dd04ef0dc80875a72535036f355e6571",
+    "bytes": 26619
+  },
+  "title": "온누리 주먹힘 겨루기",
+  "toc_entry_id": "maso-1985-01-toc-0014",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0014/map.json",
+    "sha256": "4eccf68785ed05ad193dd3304b7ad6e9bd57ea5ac8e01056734343140ca57d46",
+    "bytes": 15289
+  },
+  "reading": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0014/reading.json",
+    "sha256": "abc01face498057738db711f5d1c3bd195cf404c7b8381bd873eb8b624db98d5",
+    "bytes": 40812
+  },
+  "native_manifest_sha256": "c3b24f856e8115d82a1f4a87850cc0f92aad91df3314e1f4567711f81ac1cf6b",
+  "independent_matching_files": 107
+}
