@@ -55,3 +55,7 @@ The [source extent pass](source-accounting.json) located all 33 cataloged articl
 [Folio 57](0003-folio-57.json) preserves entries 531–640. Row 567 prints 교육용 in the classification column. The two identical text-coordinate submissions at 574–575 retain their separate numbers, and row 606 records MBASIC in the computer column.
 
 [Folio 58](0003-folio-58.json) closes the register with entries 641–678 above a separate academy advertisement. Checked all seven folios together. They contain 678 physical rows with five fields each and 677 distinct printed receipt numbers. The duplicate 310 accounts for the missing 320. The last two entries both credit 정찬용.
+
+## Grade-processing program in progress
+
+[Folios 59–60](0004-folios-59-60.json) preserve the program introduction, hardware requirements, data and name entry, and five numbered screens or printouts. The sample school subject-code table skips 7–28 and leaves the name for 32 blank. The article continues through folio 74.
