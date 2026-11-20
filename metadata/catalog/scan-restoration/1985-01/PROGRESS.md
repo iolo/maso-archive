@@ -8,3 +8,4 @@ The [opening inventory](inventory.json) records all 246 scans and 34 contents id
 | [0008](0008.json) | 공모총평 | 89 | Reviewed the complete commentary, both award credits and all five entrants in the table. | 32 |
 | [0029](0029.json) | 애독자 광장 | 33 | Reviewed all three letters and the cross-column continuation of the checksum letter. | 48 |
 | [0030](0030.json) | 디버깅 룸 | 33 | Checked both printed December errata, the reversed address range and the tape command. | 32 |
+| [0034](0034.json) | 광고색인 | 240 | Checked all 25 advertiser and reference pairs and the index illustration. | 21 |
