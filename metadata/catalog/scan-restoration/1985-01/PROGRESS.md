@@ -20,6 +20,7 @@ The [opening inventory](inventory.json) records all 246 scans and 34 contents id
 | [0012](0012.json) | 애플 팁 | 86–87 | Checked all 77 numbered lines across three sorting programs, the Shell sort page join, the gap recurrence and the three-row comparison table. | 106 |
 | [0006](0006.json) | 숨겨진 단어 찾기 | 79–84 | Restored the 10×10 grid, eight directions, 42 glossary rows, 106 main BASIC lines and five replacement lines. Verified the diagonal example and branch targets. | 187 |
 | [0010](0010.json) | 블록 격파 | 96–98 | Restored the screenshot, 11 variable definitions and all 47 numbered SPC-1000 lines. Checked both prose joins and the PLAY keyword split between listing columns. | 74 |
+| [0009](0009.json) | 함수 그래프 | 90–95 | Reassembled GRAPH-SUB and matched all 138 printed bytes at $0300–$0389. Verified the four CALL destinations in the 33-line Applesoft listing and both printed program listings. | 266 |
 
 ## Other restored material
 
