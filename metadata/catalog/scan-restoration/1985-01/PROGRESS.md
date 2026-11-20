@@ -103,3 +103,5 @@ The [full contest article](0003.json) combines all 23 folios and 281 regions. Tw
 ## BASIC and machine-language feature, folios 154–181
 
 [Folios 154–159](0001-folios-154-159.json) preserve the opening photographic spread, the editors’ introduction and the first instructions for the SPC-1000 synthesizer. Checked the nine envelope settings, five command comparisons and three vibrato parameter ranges against the diagrams. The filename SYT BASIC crosses a column break on folio 159. The explanation of the interrupt continues on folio 160.
+
+[Folios 160–162](0001-folios-160-162.json) preserve all 12 interpreter routine entries, all five PSG examples, the program commentary and the first 11 lines of the synthesizer listing. The envelope-period and channel-volume examples contain differences between the printed BASIC and assembly instructions. The source readings and review notes retain those differences. The listing continues on folio 163.
