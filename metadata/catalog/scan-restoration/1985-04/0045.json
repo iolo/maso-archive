@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-04/packages/whole-issue/0045.json",
+    "sha256": "8ef91abfacbf236342f2683d03fb4df83f7622b2eb1ba830deef8c94fc39a95f",
+    "bytes": 26681
+  },
+  "title": "소년 007",
+  "toc_entry_id": "maso-1985-04-toc-0045",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/articles/0045/map.json",
+    "sha256": "185c339c5e7db18366743e03c243bb1c14d6dd1cafe9a4f8b621e75930149546",
+    "bytes": 22100
+  },
+  "reading": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/articles/0045/reading.json",
+    "sha256": "7bcbb2a401bc2f6c2fd301cb271059b05523f85d48f10348d9e5d3cdacc7460d",
+    "bytes": 45965
+  },
+  "native_manifest_sha256": "c2b9ebf13b811f7940c290d9bb648fc51d74645db8d67c93dd0053eb9920d7da",
+  "independent_matching_files": 108
+}
