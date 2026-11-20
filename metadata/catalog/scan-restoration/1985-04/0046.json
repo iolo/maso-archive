@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-04/packages/whole-issue/0046.json",
+    "sha256": "9a8725568dccfcab278d92ed242f58169c2cc1e75e2b82db8d79c620efc264ca",
+    "bytes": 18826
+  },
+  "title": "배고픈 팩크맨",
+  "toc_entry_id": "maso-1985-04-toc-0046",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/articles/0046/map.json",
+    "sha256": "b24269d4f1f45d926a9d6a33690a7d89ebb74978d70567de8b23b06ecc263684",
+    "bytes": 12676
+  },
+  "reading": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/articles/0046/reading.json",
+    "sha256": "bd0b42cea507aeb9bc802fe3126524b0a8c24108f56264062d8983ba85e62213",
+    "bytes": 30098
+  },
+  "native_manifest_sha256": "75e402b3ca95c409a72ccdc24628bbf6688fc8fab3b67d55bc67c0bd4df4de66",
+  "independent_matching_files": 77
+}
