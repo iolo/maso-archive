@@ -2,6 +2,13 @@
 
 Updated 2026-11-20. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
+## January 1985 scan volume
+
+The opening inventory verified 242 numbered scans and four cover faces. The
+[January article log](metadata/catalog/scan-restoration/1985-01/PROGRESS.md)
+records restorations and independent rebuilds as they finish. The cover-to-cover
+restoration is in progress.
+
 ## April 1984 scan volume
 
 The April 1984 scan restoration is complete for the supplied volume. All 43

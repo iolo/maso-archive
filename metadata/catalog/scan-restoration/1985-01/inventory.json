@@ -1,0 +1,65 @@
+{
+  "volume": "1985-01",
+  "source_set": {
+    "path": "archive/scans/1985-01/restoration/input-01/inventory/source-set.json",
+    "sha256": "d1a46e1e2f43b97623fc602240eda6aa992abce2caac8f51fd0211706b7cff31",
+    "bytes": 132167
+  },
+  "queue": {
+    "path": "archive/scans/1985-01/restoration/input-01/inventory/queue.jsonl",
+    "sha256": "166c60349dcc9e6175ba0ae684defc490a6d89900a1271aed81110f35b11a58f",
+    "bytes": 30539
+  },
+  "reference_images_checked": 246,
+  "ordered_sources": 246,
+  "numbered_pages": 242,
+  "cover_faces": 4,
+  "toc_identities": 34,
+  "article_candidates": 33,
+  "navigation_heading_candidates": [
+    "maso-1985-01-toc-0007"
+  ],
+  "missing_source_filename_numbers": [],
+  "source_openings": [
+    {
+      "toc_entry_id": "maso-1985-01-toc-0025",
+      "source": {
+        "path": "archive/scans/1985-01/pages/page-018.jpg",
+        "sha256": "dd65ac897ad39f2e88902c88653d80f1e6229d0f58c7cdd60f7b0fa7536d5411",
+        "bytes": 8246751
+      },
+      "printed_page": "18",
+      "note": "New Year address with a portrait and publisher credit."
+    },
+    {
+      "toc_entry_id": "maso-1985-01-toc-0008",
+      "source": {
+        "path": "archive/scans/1985-01/pages/page-089.jpg",
+        "sha256": "3c658186bc9d4ec4114aabfe18b58cb5d924c0c5f250481b2cb8eaccc6820f47",
+        "bytes": 8146715
+      },
+      "printed_page": "89",
+      "note": "Contest commentary, awards and a five-row selection table."
+    },
+    {
+      "toc_entry_id": "maso-1985-01-toc-0029",
+      "source": {
+        "path": "archive/scans/1985-01/pages/page-033.jpg",
+        "sha256": "a5952892b74232b47db12477a2aaaf3c00fcebcc85ac7c585d49a07e40d758d5",
+        "bytes": 7972559
+      },
+      "printed_page": "33",
+      "note": "Reader letters end in the upper right column."
+    },
+    {
+      "toc_entry_id": "maso-1985-01-toc-0030",
+      "source": {
+        "path": "archive/scans/1985-01/pages/page-033.jpg",
+        "sha256": "a5952892b74232b47db12477a2aaaf3c00fcebcc85ac7c585d49a07e40d758d5",
+        "bytes": 7972559
+      },
+      "printed_page": "33",
+      "note": "The debugging department begins below the reader letters in the right column."
+    }
+  ]
+}
