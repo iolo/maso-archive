@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1984-04/packages/whole-issue/0015.json",
+    "sha256": "36ccfa33a3b8f00ae2b7ab8b3b1a7586426b6ec7d7d00f23a7e3bb759f2a442e",
+    "bytes": 40500
+  },
+  "title": "휴식의 시간",
+  "toc_entry_id": "maso-1984-04-toc-0015",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0015/map.json",
+    "sha256": "ce2a66c06a7388e3192171fb2d515325f5aa8bbf4916b5bdfc770fc76a7496ed",
+    "bytes": 33499
+  },
+  "reading": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0015/reading.json",
+    "sha256": "03eb8972e8275c16d4f2ae57d05125a1a1793e08f79dcda50facba7704b511c6",
+    "bytes": 94184
+  },
+  "native_manifest_sha256": "cf789b2b8b1316147ce20e089a350d704c46dc0c1b3e856a057695a64d0c9f66",
+  "independent_matching_files": 171
+}

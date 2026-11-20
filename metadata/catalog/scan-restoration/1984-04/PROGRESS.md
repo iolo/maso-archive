@@ -21,6 +21,7 @@ The [opening inventory](inventory.json) records all 257 scans and 50 contents id
 | [0012](0012.json) | 목표는 적군의 깃발 | 53–59 | SPC-1000 flag game, two connected flowchart panels, nine BASIC panels, six twelve-byte character patterns and both cell-checked maze maps. The R$(20) map string and a banner row each join across printed panels. | 96 |
 | [0013](0013.json) | 영어단어·숙어 테스트 | 60–62 | GoldStar FC-100 vocabulary quiz, sample screen, flowchart and four BASIC panels. Checked all 114 numbered lines and all sixteen sets of choices and answers. The original misspellings and the unmatched A3$ music reference are recorded. | 67 |
 | [0014](0014.json) | 호박 같은 내 얼굴 | 63–65 | Spotlight II animated face, cassette controls and 88 BASIC lines. The 217 printed asterisks in F$ and 64 in M2$ match the two DATA sets byte for byte in length. The typesetter advertisement is excluded. | 62 |
+| [0015](0015.json) | 휴식의 시간 | 66–75 | Illustrated instructions, two BASIC listings, all 35 shape boundaries and 172 lines in the second listing. Marked-over lines retain review notes. | 171 |
 
 The [source accounting](source-accounting.json) locates all 43 article extents and
 checks seven non-owning headings against the printed contents. Of the 257
