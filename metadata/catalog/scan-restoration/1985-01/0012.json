@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-01/packages/whole-issue/0012.json",
+    "sha256": "9af682d48d9e71b329a62f98104989761b9f0fcfdedf111bfc9ff413b70d5283",
+    "bytes": 24104
+  },
+  "title": "애플 팁",
+  "toc_entry_id": "maso-1985-01-toc-0012",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0012/map.json",
+    "sha256": "65cab56e147f600c6b2e6937a23382f7d27523621e8aaff3bb3a78a069cb5296",
+    "bytes": 12484
+  },
+  "reading": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0012/reading.json",
+    "sha256": "c594aaeb67449346705fc8dc33a082c0955e48ba86b238a65780c68da688456d",
+    "bytes": 16596
+  },
+  "native_manifest_sha256": "498e174f0d65cc69ff7717250d9b6fd1d80ab5406de07d00c25c0cdbddcc68ec",
+  "independent_matching_files": 106
+}
