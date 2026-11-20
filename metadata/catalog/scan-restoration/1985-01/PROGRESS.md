@@ -32,6 +32,7 @@ The [opening inventory](inventory.json) records all 246 scans and 34 contents id
 | [0021](0021.json) | 다음 세대의 마이크로 프로세서 | 208–213 | Checked all 33 operator rows, three instruction encodings and 40 pins. Recorded the printed count discrepancy and IF operand difference. | 105 |
 | [0014](0014.json) | 온누리 주먹힘 겨루기 | 101–107 | Restored 397 MSX BASIC lines and all ten opponents. Checked 53 jump, call and restore targets and the 56 keyboard, 352 sprite and 32 cursor bytes against the loader. | 107 |
 | [0015](0015.json) | 짝 맞추기 | 108–116 | Restored 1,128 monitor rows. One byte at $660F is missing in print. All 192 screen-row pointers checked and the 7,680-byte decoded cat picture matches the screenshot. | 160 |
+| [0016](0016.json) | 스타 트랙 퍼즐 | 117–131 | Four listings, full hex dump, both portrait banks and all separately printed machine-code bytes checked. | 254 |
 
 ## Other restored material
 
@@ -140,3 +141,5 @@ The [opening and main BASIC program](0016-folios-117-121.json) cover folio 117 t
 The [hex listing on folios 121–128](0016-folios-121-128.json) contains 1,152 eight-byte rows from DB00 through FEFF. The music routine steps through 752 words. Decoding both portrait banks produced eight recognizable faces in each size. The data have no printed checksum. The page references and crop geometry preserve the evidence for checking individual bytes.
 
 The [Z80 disassembly and music test on folios 128–131](0016-folios-128-131.json) preserve 309 instructions and 32 BASIC lines. All 479 object bytes match the independently transcribed hex listing. All 18 relative branch displacements reach their printed instruction addresses. These are static checks.
+
+Two independent exports of the [full Star Trek puzzle article](0016.json) matched across all 254 files. The article covers 15 folios and preserves the continuation of BASIC line 2050 at the page turn.

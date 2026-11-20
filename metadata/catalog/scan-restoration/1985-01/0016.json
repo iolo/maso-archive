@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-01/packages/whole-issue/0016.json",
+    "sha256": "4c0729ee4f8f3179754c1f8dac4f80b3b501ed4fea7d0f8376a452be0e7068e5",
+    "bytes": 66129
+  },
+  "title": "스타 트랙 퍼즐",
+  "toc_entry_id": "maso-1985-01-toc-0016",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0016/map.json",
+    "sha256": "6a4d1eeb5e3a8167280289bb7ec05de51c6b875a563ac0a4b6b60acbea3271c7",
+    "bytes": 31118
+  },
+  "reading": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0016/reading.json",
+    "sha256": "df6ded626f3d856bf78798f717db9ef15422493d74788708ea3368a5d00427d4",
+    "bytes": 129507
+  },
+  "native_manifest_sha256": "f2edfbd60355c02365e316e99ea1eb588ba4419fc7bf24ccfa5201f797a5d383",
+  "independent_matching_files": 254
+}
