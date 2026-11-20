@@ -28,6 +28,7 @@ The [opening inventory](inventory.json) records all 257 scans and 50 contents id
 | [0019](0019.json) | 기계어 강좌 | 98–105 | Four Z80 listings, 21 load instructions and 96 SPC-1000 character entries checked against the printed lesson. Register and address discrepancies retained for review. | 230 |
 | [0020](0020.json) | 키보드 타자 연습 | 106–111 | Restored the Apple-compatible typing tutorial, four short examples, flowchart and 144-line listing. Checked all branches, the 42 practice symbols and the 15 speaker reads. | 214 |
 | [0021](0021.json) | 소트 | 112–117 | Restored three BASIC listings, both sample sort runs and the sideways grading flowchart. Verified ten ranks and retained the printed 207 alongside the calculated 208 in the review notes. | 117 |
+| [0022](0022.json) | 소프트웨어 복사 방지 기술 | 118–120 | Restored the final installment, the two illustrations, all five numbered sections and the printed Apple DOS examples. | 107 |
 
 The [source accounting](source-accounting.json) locates all 43 article extents and
 checks seven non-owning headings against the printed contents. Of the 257
