@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1984-04/packages/whole-issue/0021.json",
+    "sha256": "8dac94207eac8dbfe5ae30acd8353e29daad79e5a6b5f7d60483a29efe796bfe",
+    "bytes": 26665
+  },
+  "title": "소트",
+  "toc_entry_id": "maso-1984-04-toc-0021",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0021/map.json",
+    "sha256": "fbd20d37f1d18da810fc60a34d47115457d66453229288fccad923e2433e86f3",
+    "bytes": 18797
+  },
+  "reading": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0021/reading.json",
+    "sha256": "2fd9d3c4ece1e2f238439c0487800c3498064adeb42a2e4dadc70eb87e33fde5",
+    "bytes": 28214
+  },
+  "native_manifest_sha256": "488dc5bc5a578a397636aeabcd3f565f73fa2dff45c2c669e6ac63aace615ba3",
+  "independent_matching_files": 117
+}
