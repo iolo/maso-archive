@@ -1,7 +1,7 @@
 {
   "article": {
     "path": "archive/scans/1985-01/packages/whole-issue/0006.json",
-    "sha256": "f29b22ec5bad00397ddbb6328d17353cc102c44ec2b10ac468e7f768f2ca26d3",
+    "sha256": "705ed8e900ee066de6f6664c2f8095f8389eae4adde4294bf4d9ae6d35e384a9",
     "bytes": 43858
   },
   "title": "숨겨진 단어 찾기",
@@ -15,9 +15,9 @@
   },
   "reading": {
     "path": "archive/scans/1985-01/restoration/whole-issue/articles/0006/reading.json",
-    "sha256": "ac534dd8360f24311c8328a7397addd4c0dfacf346819b8af61c1854cdc72cc1",
-    "bytes": 55627
+    "sha256": "782dd1d2b922737808ad1e14a3d3a88ec6690196e2d2ea5571fbd9def7b8ff51",
+    "bytes": 55649
   },
-  "native_manifest_sha256": "b50712e8b872c94a39ae1d66ba18decf8887361d648c49e7dc7269f10d0d2ee3",
+  "native_manifest_sha256": "0f84e77ba984e1a7fd496bb467c436947d422b00d3eee993736e890fab074a8c",
   "independent_matching_files": 187
 }

@@ -164,3 +164,5 @@ The [remaining news pages, folios 143–147](0032-folios-143-147.json), preserve
 The downloadable listing for [신년특집 : 1라인 콘테스트 결과 발표](0003.json) now preserves the 49 previously joined block boundaries. Compared all 102 output lines with the reviewed article blocks and reproduced all 902 export files.
 
 The downloadable listing for [간이 성적 처리 프로그램](0004.json) now preserves the 31 previously joined block boundaries. Compared all 419 output lines with the reviewed article blocks and reproduced all 572 export files.
+
+The downloadable listing for [숨겨진 단어 찾기](0006.json) now preserves the 11 previously joined block boundaries. Compared all 111 output lines with the reviewed article blocks and reproduced all 187 export files.
