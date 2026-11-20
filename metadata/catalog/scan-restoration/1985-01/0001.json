@@ -1,7 +1,7 @@
 {
   "article": {
     "path": "archive/scans/1985-01/packages/whole-issue/0001.json",
-    "sha256": "01d0488b395b910af0f60dcf8faa8339f244517c2befec8a5a7643da22e1b0da",
+    "sha256": "335bfa48a35d849a8fb5dd10c0541f8a131d5aa0049857d1507c7e3da6b28da4",
     "bytes": 156179
   },
   "title": "특집 I : 베이직과 기계어의 만남",
@@ -15,9 +15,9 @@
   },
   "reading": {
     "path": "archive/scans/1985-01/restoration/whole-issue/articles/0001/reading.json",
-    "sha256": "9525323a6b88d519198bdd79b6244e1253402cddfb6b36c1f3b9240a291c3525",
-    "bytes": 180536
+    "sha256": "afe8a6c98e7e7b97ba55a17fb6947bde6f93981ca4ad4850b717ca1863c2aae5",
+    "bytes": 180592
   },
-  "native_manifest_sha256": "0f26a04fbc44eff8e1e791bcfa206b1178d074ff632a97a748f1611e6bfec169",
+  "native_manifest_sha256": "8acb8311abe684acefcf75ebcbe6fa32bab629d1d48a60e6ae5d8c2ce4bc2e71",
   "independent_matching_files": 634
 }

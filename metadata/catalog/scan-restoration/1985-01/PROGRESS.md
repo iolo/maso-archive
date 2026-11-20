@@ -154,3 +154,5 @@ The Star Trek and Apple Runner standalone listing exports were checked line by l
 ## 정보 레이다, folios 139–147
 
 The [first ten domestic reports on folios 139–142](0032-folios-139-142.json) cover education, computers and software, transport and university dial-up access. The HP3000 name continues across columns and the Digital Research quotation continues onto folio 142. The Seoul National University report distinguishes the 1,200-baud network from the 300-baud acoustic connection.
+
+The downloadable listing for [특집 I : 베이직과 기계어의 만남](0001.json) now preserves the 28 previously joined block boundaries. Compared all 1088 output lines with the reviewed article blocks and reproduced all 634 export files.
