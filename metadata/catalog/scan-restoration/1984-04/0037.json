@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1984-04/packages/whole-issue/0037.json",
+    "sha256": "0dc14dcbe433404cc67f821b27d3533f93c7eb270a19095afb5ccfa7b9634408",
+    "bytes": 31949
+  },
+  "title": "기초공작실",
+  "toc_entry_id": "maso-1984-04-toc-0037",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0037/map.json",
+    "sha256": "8e4c9b389f2b98b8c13899c5fb7333a3dbba10f6bf742f3f9ab15cee4f6dfbcd",
+    "bytes": 17799
+  },
+  "reading": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0037/reading.json",
+    "sha256": "d79c1e931f7429d77de1e2a1a9b9b7cfb5a8468fb1fb9770dc72d1fd130639d5",
+    "bytes": 26273
+  },
+  "native_manifest_sha256": "73aa66e5e7827431815d76816c8d93bc445ba67c19739813f9bc9fcb3e93cda4",
+  "independent_matching_files": 150
+}

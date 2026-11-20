@@ -41,6 +41,7 @@ The [opening inventory](inventory.json) records all 257 scans and 50 contents id
 | [0033](0033.json) | 회계관리프로그램 | 180–189 | KIKOM cashbook and monthly statement, two display examples and the fixed-width record table. The 175 and 210 numbered lines preserve the missing cashbook branch to 985. PET print glyphs and spacing remain open for review. | 260 |
 | [0035](0035.json) | 기계어 테크닉 | 192–194 | Six Apple II scrolling listings, entry points and memory table. All 115 RAM bytes agree between the disassembly and separate printed dump. | 122 |
 | [0036](0036.json) | 가베지 콜렉터 | 195–197 | Seven twelve-cell string-space states, memory allocation map, collection pseudocode and in-place BASIC substring examples. | 120 |
+| [0037](0037.json) | 기초공작실 | 198–200 | All eight diagrams and the 16-pin game socket. The printed address table repeats −16296 for AN0 ON, while the example uses −16295. | 150 |
 
 The [source accounting](source-accounting.json) locates all 43 article extents and
 checks seven non-owning headings against the printed contents. Of the 257
