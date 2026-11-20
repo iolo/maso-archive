@@ -153,3 +153,28 @@ The [dictionary P–S reading](0042-folios-239-242.json) covers folios
 239–242. The pin, program-counter, RAM and RS-232C entries span columns
 or pages. The five printed electrical conditions remain together with the
 RS-232C definition and retain their original signs and units.
+
+## Verified April 1984 volume
+
+All 43 article packages and seven non-owning headings appear in the
+[verified volume](../1984-04-whole-issue.json). The 257 scans comprise 219
+article sources, four cover faces and 34 other sources including the spine.
+Page 211 belongs to *Air Ship*. The dictionary and advertising index share
+page 245. The unlisted contest report and its 28-row table travel with the
+export in `source-accounting.json`. Missing source slots 13–14 have unknown
+contents. The individual article records retain uncertain readings for volunteers.
+
+Two independent volume builds matched across all 5,449 files. The standalone
+check passed with the source archive and working components inaccessible. The
+ten volume export regression tests passed. The restoration and package
+directories contain no generated raster images or ZIPs.
+
+To reproduce the data-only volume from the repository root, use a fresh output
+directory for the second command.
+
+```sh
+export PYTHONPATH=.:src
+python3 -m tools.pdf_restore.page_issue archive/scans/1984-04/packages/issue/selection.json
+python3 -m tools.pdf_restore.image_issue --recipe archive/scans/1984-04/packages/issue/recipe.json --output work/scan-restoration/1984-04-whole/fresh-volume
+python3 -m tools.pdf_restore.image_issue --check --output work/scan-restoration/1984-04-whole/fresh-volume
+```

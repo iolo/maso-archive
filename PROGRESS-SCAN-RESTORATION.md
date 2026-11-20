@@ -4,14 +4,19 @@ Updated 2026-11-20. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 ## April 1984 scan volume
 
-The [source inventory](metadata/catalog/scan-restoration/1984-04/inventory.json)
-pins 257 supplied scans and 50 canonical TOC identities. There are 43 article
-candidates and seven heading candidates. The printed contents gives page 15 for
-both the editor note and the SPC-1000 feature. The scans show the three-column
-editor note on folio 15 and the feature title, byline and introduction on folio
-16. The contents of missing source slots 13–14 remain unknown. The
-[April article log](metadata/catalog/scan-restoration/1984-04/PROGRESS.md) records
-each accepted package and its independent rebuild.
+The April 1984 scan restoration is complete for the supplied volume. All 43
+cataloged articles have readable, independently rebuilt packages. Seven headings
+account for the other contents entries. All 257 scans have a recorded use,
+including four cover faces and the separately supplied spine. The previously
+unlisted contest report on folios 202–203 includes the judges’ comments and all
+28 submissions. The contents of missing source slots 13–14 remain unknown.
+
+Two data-only builds matched across all 5,449 files. The standalone checker
+also passed with access restricted to the export and its installed article
+schemas. The [volume receipt](metadata/catalog/scan-restoration/1984-04-whole-issue.json)
+pins the build recipe, component selection and verification. The
+[article log](metadata/catalog/scan-restoration/1984-04/PROGRESS.md) records
+the individual rebuilds and source qualifications.
 
 ## March and November 1984 shared-page migration
 
