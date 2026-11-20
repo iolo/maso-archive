@@ -35,6 +35,7 @@ The [opening inventory](inventory.json) records all 257 scans and 50 contents id
 | [0026](0026.json) | 역삼각형 포석 게임 | 134–140 | Checked all 325 numbered lines across three BASIC listings, their 36 directed jumps, the five printed board positions and the final grade D. The printed platform differences carry review notes. | 121 |
 | [0027](0027.json) | 마이크로 컴퓨터 시스템 입문 | 141–145 | Checked the six-chapter contents, eight package filenames, four numbered diagrams, linker example and three references. The repeated MOD 2 시작 in Figure 3 is retained. | 219 |
 | [0029](0029.json) | UNIX | 149–159 | Restored the illustrations and text on directory trees, permissions, paths and special files, both directory listings and the three illustrated output destinations. Original pass name and tmp/temp spellings retained. | 299 |
+| [0030](0030.json) | 데이터베이스 프로그램 | 160–165 | Restored the cassette database instructions and all 271 numbered BASIC lines. Verified the seven dispatch targets and recorded the printed differences in sort direction, search bounds and prompts. | 69 |
 
 The [source accounting](source-accounting.json) locates all 43 article extents and
 checks seven non-owning headings against the printed contents. Of the 257

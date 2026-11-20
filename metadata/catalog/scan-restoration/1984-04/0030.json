@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1984-04/packages/whole-issue/0030.json",
+    "sha256": "f732ac295606d94acd08eaea2f66c1b4f439f430a4ea4b591c5a0a380d91428b",
+    "bytes": 18017
+  },
+  "title": "데이터베이스 프로그램",
+  "toc_entry_id": "maso-1984-04-toc-0030",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0030/map.json",
+    "sha256": "922c03ae23c12609ea99fb1a8f29c6910e7af1f9484d109a3148529a217ac8d0",
+    "bytes": 9675
+  },
+  "reading": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0030/reading.json",
+    "sha256": "9bda602d4f63d884fc5abd295d7a6b63006de8859cf23183326e351233a804be",
+    "bytes": 42444
+  },
+  "native_manifest_sha256": "67558751738915c9d083ba53575019d2ffe562123cf44f1961ca89b3c8056422",
+  "independent_matching_files": 69
+}
