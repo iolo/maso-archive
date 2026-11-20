@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-01/packages/whole-issue/0003.json",
+    "sha256": "23b5478378ec76e66fe83a2b23b6cb4d3b04bdfa99f5adb934601c75e2181dd8",
+    "bytes": 201215
+  },
+  "title": "신년특집 : 1라인 콘테스트 결과 발표",
+  "toc_entry_id": "maso-1985-01-toc-0003",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0003/map.json",
+    "sha256": "2933d8c8b4c13ae6efb8f2a9b481e55ab8f6beddda0be4d7c9d850191d6fe340",
+    "bytes": 145763
+  },
+  "reading": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0003/reading.json",
+    "sha256": "3d69f932041d323c53a0c324c3d4e57352625ebe1cafd15edd4d4207d63354a2",
+    "bytes": 266047
+  },
+  "native_manifest_sha256": "71fb575339e758fc2b07e67e1b0d06696b90be1b88c822101b50e36f17ade889",
+  "independent_matching_files": 902
+}

@@ -15,6 +15,7 @@ The [opening inventory](inventory.json) records all 246 scans and 34 contents id
 | [0019](0019.json) | 소프트웨어 리뷰 | 152–153 | Checked the Hancalc commands, cross-page text, printer options and six-field product summary. | 76 |
 | [0013](0013.json) | MSX 팁 | 192–193 | Joined the split BASIC statement and checked the eight sprite grids against all 32 printed data bytes. | 50 |
 | [0005](0005.json) | 수학을 통한 논리 학습 | 75–77 | Checked all 32 BASIC lines and independently verified every printed factorial from 1! through 40!. | 91 |
+| [0003](0003.json) | 신년특집 : 1라인 콘테스트 결과 발표 | 36–58 | Restored the judging report, seven award rows, platform listings and all 678 register rows. Checked the fresh-cache export and the joined paragraphs. | 902 |
 
 ## Other restored material
 
@@ -26,7 +27,7 @@ The [공모입상 contents heading](headings.json) on scan 15 groups the contest
 
 The [source extent pass](source-accounting.json) located all 33 cataloged articles and assigned an initial role to every supplied scan. Article content occupies 211 distinct numbered scans. The printed contents place the SPC-1000 tip on 36 and the grade-processing program on 61. Their title pages are 136 and 59 respectively. This pass also recorded shared-page boundaries to check during article restoration.
 
-## One-line contest feature in progress
+## One-line contest feature, folios 36–58
 
 [Folios 36–39](0003-folios-36-39.json) preserve the judging report, seven award rows, the MSX and FC-100 entries and the opening Apple commentary. The MSX listing contains 56 bytes for seven characters. The FC-100 listing retains the printed ending ENXTI. The feature continues through folio 58.
 
@@ -55,6 +56,8 @@ The [source extent pass](source-accounting.json) located all 33 cataloged articl
 [Folio 57](0003-folio-57.json) preserves entries 531–640. Row 567 prints 교육용 in the classification column. The two identical text-coordinate submissions at 574–575 retain their separate numbers, and row 606 records MBASIC in the computer column.
 
 [Folio 58](0003-folio-58.json) closes the register with entries 641–678 above a separate academy advertisement. Checked all seven folios together. They contain 678 physical rows with five fields each and 677 distinct printed receipt numbers. The duplicate 310 accounts for the missing 320. The last two entries both credit 정찬용.
+
+The [full contest article](0003.json) combines all 23 folios and 281 regions. Two independent exports matched across all 902 files. Every register row appears in the exported article text. Checked joins include the cross-page BASIC keyword READ and the sentence interrupted by the Möbius drawing.
 
 ## Grade-processing program in progress
 
