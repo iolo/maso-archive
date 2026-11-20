@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-01/packages/whole-issue/0010.json",
+    "sha256": "63f0214dc2247412e4f8fdd200e28f9a81d377fd4156fde20bb14f0d0ff53e80",
+    "bytes": 17724
+  },
+  "title": "블록 격파",
+  "toc_entry_id": "maso-1985-01-toc-0010",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0010/map.json",
+    "sha256": "13cb7e21a8cd6177ba223f2e191f0f07a6597a7c6104d476e20aea604eb97fe6",
+    "bytes": 9830
+  },
+  "reading": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0010/reading.json",
+    "sha256": "ba7bf79801efe33f6ac9d0da21a16b77fdac72477b548d2b3bb485bfd907da90",
+    "bytes": 21456
+  },
+  "native_manifest_sha256": "4e84df6b8e324499715eada47583ec7a065bc6f41cae0ef1209b988c7ed1355e",
+  "independent_matching_files": 74
+}
