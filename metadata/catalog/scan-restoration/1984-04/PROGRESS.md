@@ -76,3 +76,11 @@ strings. Each map has 56 rows. R$ is 28 cells wide and H$ is 29 cells wide.
 All 3,192 cells agreed between the page view and the original scan, and
 the closing quote was located for every row. R$(20) wraps from page 57 to
 page 58. These readings preserve the solid blocks and interior spaces.
+
+The [휴식의 시간 opening and first listing](0015-first-listing.json) cover
+the illustrated instructions on folios 66–70 and Listing 1 on folios 71–72.
+Joining the printed digit 9 to 21 across a physical line break gives 219
+in BASIC line 280. All 35 shape boundaries then agree with the printed
+offsets in the 2,598-byte table. The separate routine contains 208 bytes.
+The transcription preserves the trailing comma in line 210. Listing 2 and
+the independent article rebuild are the next steps for this article.

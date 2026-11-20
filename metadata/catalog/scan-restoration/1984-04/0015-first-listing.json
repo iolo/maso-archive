@@ -1,0 +1,100 @@
+{
+  "title": "휴식의 시간",
+  "toc_entry_id": "maso-1984-04-toc-0015",
+  "source": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0015/opening-and-first-listing.json",
+    "sha256": "92a9d168a20303b5a1280226ffa54277e2f3854c12f26cf79be83a8db225fd8b",
+    "bytes": 19346
+  },
+  "map": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0015/map.json",
+    "sha256": "ce2a66c06a7388e3192171fb2d515325f5aa8bbf4916b5bdfc770fc76a7496ed",
+    "bytes": 33499
+  },
+  "pages": [
+    {
+      "path": "archive/scans/1984-04/pages/page-066.jpg",
+      "sha256": "04ea2abce775a6cceee054bcd953dbf20bb542e962168efcb7a660e0e189abf0",
+      "bytes": 6251802
+    },
+    {
+      "path": "archive/scans/1984-04/pages/page-067.jpg",
+      "sha256": "bcf8d1648a3112fdec818d68632ae2fd2b702b5006f9c324ddebbcaaecedc82f",
+      "bytes": 6848564
+    },
+    {
+      "path": "archive/scans/1984-04/pages/page-068.jpg",
+      "sha256": "4db71b8de760d988f989dbdb2a3e94faed9c13c497fc68b5e52415d4ae39c4ed",
+      "bytes": 6949077
+    },
+    {
+      "path": "archive/scans/1984-04/pages/page-069.jpg",
+      "sha256": "7b76241a1780fd273fa29c3819d9c7ce14cefc03503c4e1df7c6c93ace19aa97",
+      "bytes": 7696165
+    },
+    {
+      "path": "archive/scans/1984-04/pages/page-070.jpg",
+      "sha256": "33b3db08a5770dcd1ef4599a7e199c46fcea97e83378502d19bf832ebe07f520",
+      "bytes": 7355592
+    },
+    {
+      "path": "archive/scans/1984-04/pages/page-071.jpg",
+      "sha256": "b6b53941dc04dd9262bdbd7a6f6236d6815a4b6eda3e54778003c2047157b95c",
+      "bytes": 7973314
+    },
+    {
+      "path": "archive/scans/1984-04/pages/page-072.jpg",
+      "sha256": "d973ec86f7bd2272d376ee55eb3c4c98b46b2fe3bf56e181f61b9500b9f09bbb",
+      "bytes": 8033163
+    }
+  ],
+  "reviewed_regions": 44,
+  "verification": {
+    "routine_bytes": 208,
+    "table_bytes": 2598,
+    "shape_count": 35,
+    "offsets_including_end": [
+      120,
+      137,
+      148,
+      160,
+      177,
+      227,
+      297,
+      350,
+      407,
+      473,
+      521,
+      579,
+      642,
+      682,
+      723,
+      778,
+      817,
+      882,
+      947,
+      1003,
+      1052,
+      1110,
+      1174,
+      1247,
+      1287,
+      1344,
+      1388,
+      1444,
+      1493,
+      1538,
+      1601,
+      1673,
+      1940,
+      2133,
+      2452,
+      2598
+    ],
+    "method": "Joined wrapped digits before expanding signed repeat counts. Every shape terminator agrees with the next printed offset. Line 210 has a trailing comma. Count uses the explicitly printed numeric fields. Execution was not tested."
+  },
+  "pending": [
+    "Transcribe and check Listing 2 on folios 72–75.",
+    "Independently rebuild the native article package."
+  ]
+}
