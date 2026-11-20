@@ -16,6 +16,7 @@ The [opening inventory](inventory.json) records all 257 scans and 50 contents id
 | [0010](0010.json) | 돌 게임 | 48–49 | Student credit, screen image, three-life controls and all 81 numbered BASIC lines, including five PLAY strings. Character graphics are marked as visual readings. | 42 |
 | [0004](0004.json) | 크랩놀이 | 36–37 | Rules, 1,500-dollar starting balance, optional instruction shortcut and all three listing panels. Line 3010 joins across columns and three original pen circles are recorded. | 42 |
 | [0011](0011.json) | 로봇 게임 | 50–52 | HYCOM-800 game, cartoon, photograph and 13 program explanations. Verified five 8-byte hex patterns against enlarged print. Block and arrow glyphs retain encoding notes. | 43 |
+| [0001](0001.json) | 특집 : SPC-1000의 모든 것 | 16–30 | Fifteen folios, 124 source regions, fourteen numbered figures and three other images. The feature preserves joined prose, diagram labels, the keyboard matrix and both original address ranges for the FIB. | 453 |
 
 The [source accounting](source-accounting.json) locates all 43 article extents and
 checks seven non-owning headings against the printed contents. Of the 257

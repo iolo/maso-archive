@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1984-04/packages/whole-issue/0001.json",
+    "sha256": "32ce0019500838df23cd711cbf1aa2a0437ef1a1713e246e02483cb618d14c85",
+    "bytes": 113536
+  },
+  "title": "특집 : SPC-1000의 모든 것",
+  "toc_entry_id": "maso-1984-04-toc-0001",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/revisions/0001-r02/map.json",
+    "sha256": "128d1969a1947830b771a1183aa68e1b7811e497580a25170ca1f475a10056d3",
+    "bytes": 74781
+  },
+  "reading": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/revisions/0001-r02/reading.json",
+    "sha256": "1d7cc5018ea8fa7c7b0b09effe268f1fde96e01cbeb93f86520f588afff16b7b",
+    "bytes": 140346
+  },
+  "native_manifest_sha256": "3fccad26f21551487cbb9cf01193081b5e0c4931a119da12241241682d753a46",
+  "independent_matching_files": 453
+}
