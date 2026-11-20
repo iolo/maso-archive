@@ -7,3 +7,4 @@ The [opening inventory](inventory.json) records all 246 scans and 34 contents id
 | [0025](0025.json) | 신년사 | 18 | Restored the printed headline, publisher portrait and credit, and all ten paragraphs. | 25 |
 | [0008](0008.json) | 공모총평 | 89 | Reviewed the complete commentary, both award credits and all five entrants in the table. | 32 |
 | [0029](0029.json) | 애독자 광장 | 33 | Reviewed all three letters and the cross-column continuation of the checksum letter. | 48 |
+| [0030](0030.json) | 디버깅 룸 | 33 | Checked both printed December errata, the reversed address range and the tape command. | 32 |
