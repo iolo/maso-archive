@@ -23,6 +23,7 @@ The [opening inventory](inventory.json) records all 257 scans and 50 contents id
 | [0014](0014.json) | 호박 같은 내 얼굴 | 63–65 | Spotlight II animated face, cassette controls and 88 BASIC lines. The 217 printed asterisks in F$ and 64 in M2$ match the two DATA sets byte for byte in length. The typesetter advertisement is excluded. | 62 |
 | [0015](0015.json) | 휴식의 시간 | 66–75 | Illustrated instructions, two BASIC listings, all 35 shape boundaries and 172 lines in the second listing. Marked-over lines retain review notes. | 171 |
 | [0016](0016.json) | 카드 게임 | 76–78 | FC-100 card game rules, ranking screen, 202 numbered BASIC lines and all 80 bytes of the display data. | 58 |
+| [0017](0017.json) | MSX컴퓨터의 시대적 조명 | 82–87 | Facing-page photograph, five sections, both tables and eight references. All seven production counts and the source note were checked against enlarged print. | 146 |
 
 The [source accounting](source-accounting.json) locates all 43 article extents and
 checks seven non-owning headings against the printed contents. Of the 257

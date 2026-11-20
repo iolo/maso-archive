@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1984-04/packages/whole-issue/0017.json",
+    "sha256": "1f47d72cabedc6acf4970faae83c94fa7dac2b119ebb3112ce5404c0c0e18f44",
+    "bytes": 35296
+  },
+  "title": "MSX컴퓨터의 시대적 조명",
+  "toc_entry_id": "maso-1984-04-toc-0017",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0017/map.json",
+    "sha256": "9618f2acff20f60152017bd4b8a376593f4b105feeb922d8e4a5b11da2b7c6c8",
+    "bytes": 22205
+  },
+  "reading": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0017/reading.json",
+    "sha256": "da6508a5bbebea121cc1dff7272d1de432f6c20842f3330544a4617f827a912f",
+    "bytes": 46584
+  },
+  "native_manifest_sha256": "1fbad8f6761997d93dda0297e8d38324babab66c27f00936969e63ec3900b229",
+  "independent_matching_files": 146
+}
