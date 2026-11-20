@@ -1,0 +1,17 @@
+{
+  "volume": "1985-01",
+  "headings": [
+    {
+      "evidence": {
+        "path": "archive/scans/1985-01/restoration/whole-issue/headings/maso-1985-01-toc-0007.json",
+        "sha256": "8fc5bd1e7fe66ab5f1c54e3a415ad3d04b5c617e4f355ae19b438c7305d8fca8",
+        "bytes": 916
+      },
+      "validation": {
+        "path": "archive/scans/1985-01/restoration/whole-issue/headings/maso-1985-01-toc-0007-validation.json",
+        "sha256": "0015f68845a249554cbe99f46e36f11cb731d2145a6e46022cc063db15039a3d",
+        "bytes": 406
+      }
+    }
+  ]
+}
