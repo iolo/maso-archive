@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-04/packages/whole-issue/0032.json",
+    "sha256": "c537592f4f18c141f334fee053904fe825c9da3880cdb5cc9dd0b19bb2579fea",
+    "bytes": 12410
+  },
+  "title": "RESET 벡터의 사용법",
+  "toc_entry_id": "maso-1985-04-toc-0032",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/articles/0032/map.json",
+    "sha256": "56f5841a1c4eab2d13ffb4dec4ef9919a3ea2f76ed1ee4e97b0e5ce48a263b3d",
+    "bytes": 6367
+  },
+  "reading": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/articles/0032/reading.json",
+    "sha256": "b584e4d415e71c3246582f9b823c765598b9b56915902c957a529af09f650c15",
+    "bytes": 9451
+  },
+  "native_manifest_sha256": "2c3d0a3e1edd74890738baa2a99943b93521ecaf4bb3d6d42965c044973d2455",
+  "independent_matching_files": 57
+}
