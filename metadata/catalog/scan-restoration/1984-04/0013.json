@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1984-04/packages/whole-issue/0013.json",
+    "sha256": "f819d329438066fc2cb40f97a02ea341b71c818085b6f58077561f1bcc68e7fe",
+    "bytes": 15435
+  },
+  "title": "영어단어·숙어 테스트",
+  "toc_entry_id": "maso-1984-04-toc-0013",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0013/map.json",
+    "sha256": "7e49d61ffccdd109deac0715b0f3d6fb38e94782a8e08ca39d5d19e55431d6d9",
+    "bytes": 9444
+  },
+  "reading": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0013/reading.json",
+    "sha256": "e5d4a8b9249e0ccb64ecebcefb8f62f31dc9f72cf3595e682658eb809177ea04",
+    "bytes": 17111
+  },
+  "native_manifest_sha256": "01cc083e3cac096f05dd14c979b3473f9f6c2c3ab17167d9d85c0c2dce2a2614",
+  "independent_matching_files": 67
+}

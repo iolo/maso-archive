@@ -19,6 +19,7 @@ The [opening inventory](inventory.json) records all 257 scans and 50 contents id
 | [0001](0001.json) | 특집 : SPC-1000의 모든 것 | 16–30 | Fifteen folios, 124 source regions, fourteen numbered figures and three other images. The feature preserves joined prose, diagram labels, the keyboard matrix and both original address ranges for the FIB. | 453 |
 | [0003](0003.json) | 태양계 | 32–35 | FC-100 Solar System, facing-page illustration, sixteen line-range explanations and 214 printed BASIC lines. The print skips lines 150–180. All nine planet records and nine orbit radii are transcribed. | 64 |
 | [0012](0012.json) | 목표는 적군의 깃발 | 53–59 | SPC-1000 flag game, two connected flowchart panels, nine BASIC panels, six twelve-byte character patterns and both cell-checked maze maps. The R$(20) map string and a banner row each join across printed panels. | 96 |
+| [0013](0013.json) | 영어단어·숙어 테스트 | 60–62 | GoldStar FC-100 vocabulary quiz, sample screen, flowchart and four BASIC panels. Checked all 114 numbered lines and all sixteen sets of choices and answers. The original misspellings and the unmatched A3$ music reference are recorded. | 67 |
 
 The [source accounting](source-accounting.json) locates all 43 article extents and
 checks seven non-owning headings against the printed contents. Of the 257
