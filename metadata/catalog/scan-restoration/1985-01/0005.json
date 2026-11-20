@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-01/packages/whole-issue/0005.json",
+    "sha256": "342ac85a4d871eb6a25cdd0a34491e74ec27d63a3badbe3a8852e3c5408e11ec",
+    "bytes": 21134
+  },
+  "title": "수학을 통한 논리 학습",
+  "toc_entry_id": "maso-1985-01-toc-0005",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0005/map.json",
+    "sha256": "81b4071e93033de77dd79c9cf688be3541d2a383607900bcf7044819293d53ac",
+    "bytes": 13234
+  },
+  "reading": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0005/reading.json",
+    "sha256": "5c2bcc5aa1811320a251bf375242994d8ee75465f53386a56f37783ff68242f8",
+    "bytes": 29129
+  },
+  "native_manifest_sha256": "39f3f6b334cb9c35a3c135cdd18267a9cbe62d09008a0127a61b1eef836186cc",
+  "independent_matching_files": 91
+}

@@ -14,6 +14,7 @@ The [opening inventory](inventory.json) records all 246 scans and 34 contents id
 | [0011](0011.json) | SPC-1000 팁 | 136–137 | Located the tip despite the printed reference to 36. Reviewed the PATTERN diagram and both BASIC listings. | 58 |
 | [0019](0019.json) | 소프트웨어 리뷰 | 152–153 | Checked the Hancalc commands, cross-page text, printer options and six-field product summary. | 76 |
 | [0013](0013.json) | MSX 팁 | 192–193 | Joined the split BASIC statement and checked the eight sprite grids against all 32 printed data bytes. | 50 |
+| [0005](0005.json) | 수학을 통한 논리 학습 | 75–77 | Checked all 32 BASIC lines and independently verified every printed factorial from 1! through 40!. | 91 |
 
 ## Other restored material
 
