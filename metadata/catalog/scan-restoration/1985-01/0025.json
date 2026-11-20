@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-01/packages/whole-issue/0025.json",
+    "sha256": "9f0fb2ae841d3880391711a1a6f1be5d8c82d46503f7eb1cc3beea3cdedf30cb",
+    "bytes": 5271
+  },
+  "title": "신년사",
+  "toc_entry_id": "maso-1985-01-toc-0025",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0025/map.json",
+    "sha256": "73dd5f0e113965f730e50dbf52a5ec37e3796665c2ecb72369ee99e2f882eb89",
+    "bytes": 3740
+  },
+  "reading": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0025/reading.json",
+    "sha256": "2c5a951ed7eda40f45626c2e5f6bc290a9453753acce5438373d37fe5505bf6b",
+    "bytes": 9743
+  },
+  "native_manifest_sha256": "813e3c3583c2a6e80def635c83f9f3ad80fcd4538c6c7f1d59fdc3e1c03d6526",
+  "independent_matching_files": 25
+}
