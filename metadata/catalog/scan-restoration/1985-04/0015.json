@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-04/packages/whole-issue/0015.json",
+    "sha256": "7c1f93ae5fb2b9590508e2a44eb80b51be1d055875f654eb3c54220ec4fd3a2f",
+    "bytes": 8614
+  },
+  "title": "맨 아래칸",
+  "toc_entry_id": "maso-1985-04-toc-0015",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/articles/0015/map.json",
+    "sha256": "02e8da04f07b2db3224337d5cb74cee1d87638160699f55e5c61f347fd655fa2",
+    "bytes": 5160
+  },
+  "reading": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/articles/0015/reading.json",
+    "sha256": "4db7723399d3021ac9078bc2be11ef524fe663f3835a2ae305f0fe9d4a19c394",
+    "bytes": 13551
+  },
+  "native_manifest_sha256": "34071fe978de4182055a2efd0300f304f629a56109a4f045d6eb7f5f3278bbff",
+  "independent_matching_files": 37
+}

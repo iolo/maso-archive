@@ -20,3 +20,4 @@ The [monthly contest rules](unlisted-monthly-software-contest.json) on 139, [ill
 | [0010](0010.json) | 1라인 콘테스트 우수작 : 그래픽 에디터 | 110 | Checked both SPC-1000 BASIC lines, all five keys and the VRAM transfer bounds against the boxed entry. | 41 |
 | [0013](0013.json) | R | 28–29 | Read all eight DOS file types and the twenty-line R-file loader, including HIMEM and string pointers. | 58 |
 | [0014](0014.json) | LIST | 30–31 | Distinguished the printed O from zero, checked the ROM listing address sequence and restored the signed byline. | 69 |
+| [0015](0015.json) | 맨 아래칸 | 32–33 | Restored both MSX tip columns and the 100-line CAR RACE listing, with a review note for the printed car glyph. | 37 |
