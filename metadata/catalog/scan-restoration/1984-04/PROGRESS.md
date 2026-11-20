@@ -11,6 +11,7 @@ The [opening inventory](inventory.json) records all 257 scans and 50 contents id
 | [0045](0045.json) | 신간안내 및 서평 | 218–219 | Both book reviews, original reviewer credits, cover pictures, prices and two cross-column joins. | 58 |
 | [0006](0006.json) | 주사위 놀이 | 40–41 | FC-30 rules, money and die variables, ten-node flowchart and BASIC listing through line 250. The source disagrees on a tie, and the broken digit in line 70 carries two readings. | 48 |
 | [0007](0007.json) | 포인트 어택 | 42–43 | Three-column paddle-game listing from 10 to 4990, screen photograph and original rules. The framed computer-school advertisement on page 43 is excluded. | 34 |
+| [0008](0008.json) | 황홀경 | 44–45 | Spiral picture, optional disk commands and two machine-language figures. All 59 printed machine-code bytes match BASIC lines 1040–1050. Preserved the reversed figure references and cross-column variable definition. | 90 |
 
 The [source accounting](source-accounting.json) locates all 43 article extents and
 checks seven non-owning headings against the printed contents. Of the 257

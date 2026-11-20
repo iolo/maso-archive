@@ -1,0 +1,34 @@
+{
+  "article": {
+    "path": "archive/scans/1984-04/packages/whole-issue/0008.json",
+    "sha256": "3395327d1b0c757a53b7cb5cedd6616450fdd774cad881403b92401922e0ce42",
+    "bytes": 20164
+  },
+  "title": "황홀경",
+  "toc_entry_id": "maso-1984-04-toc-0008",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0008/map.json",
+    "sha256": "894e9131a7a4e78124052ec38a60b3810b21e221ce4beeef912c861261e38d77",
+    "bytes": 11613
+  },
+  "reading": {
+    "path": "archive/scans/1984-04/restoration/whole-issue/articles/0008/reading.json",
+    "sha256": "6d33322abe53ef7c9adce89f3fb859044c002994fa7c05f126f131dde93e2a15",
+    "bytes": 20848
+  },
+  "native_manifest_sha256": "55865c4265f28f78da6451d61feef05ad4b5405c2a4c5d8ba362ed728f132159",
+  "independent_matching_files": 90,
+  "cross_check": {
+    "printed_figure_addresses": [
+      "0300–0318",
+      "0319–033A"
+    ],
+    "basic_data_lines": [
+      1040,
+      1050
+    ],
+    "consecutive_matching_bytes": 59
+  }
+}
