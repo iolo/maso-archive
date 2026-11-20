@@ -50,3 +50,5 @@ The [source extent pass](source-accounting.json) located all 33 cataloged articl
 [Folio 55](0003-folio-55.json) preserves register rows 311–420. Row 320 prints receipt number **310**, duplicating the last number on folio 54. The table retains that number alongside its original name and title. The separate row position establishes its place between 319 and 321.
 
 [Folio 56](0003-folio-56.json) covers entries 421–530. The register distinguishes HYCOM-800, APPLE and the paired FC-150 graphics submissions. Row 475 retains the superscript exponent in its title.
+
+[Folio 57](0003-folio-57.json) preserves entries 531–640. Row 567 prints 교육용 in the classification column. The two identical text-coordinate submissions at 574–575 retain their separate numbers, and row 606 records MBASIC in the computer column.
