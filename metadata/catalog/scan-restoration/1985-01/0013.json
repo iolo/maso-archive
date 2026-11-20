@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-01/packages/whole-issue/0013.json",
+    "sha256": "8a9c76d81aca51c0c39bd00a173cf0de68c5518eba2104aea258e90634e1fa68",
+    "bytes": 11453
+  },
+  "title": "MSX 팁",
+  "toc_entry_id": "maso-1985-01-toc-0013",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0013/map.json",
+    "sha256": "4d9586c227d6367e6be758010bca0e152e101bb021f7846fa8eb4d5389c7129a",
+    "bytes": 7039
+  },
+  "reading": {
+    "path": "archive/scans/1985-01/restoration/whole-issue/articles/0013/reading.json",
+    "sha256": "3c09b9e42621c04fcf136dcd7b40bdc2d7f010dead05adbad6cd507db60e3eba",
+    "bytes": 7338
+  },
+  "native_manifest_sha256": "f1eae91d00ef0c176723583a9390a45549eada836df963d3e85a3078739502db",
+  "independent_matching_files": 50
+}
