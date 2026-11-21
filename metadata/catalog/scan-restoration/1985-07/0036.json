@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-07/packages/whole-issue/0036.json",
+    "sha256": "6077d05ff035e0cef4d573e084b51bb44230ff819954c9cacd15316028b0206a",
+    "bytes": 59859
+  },
+  "title": "램 디스크",
+  "toc_entry_id": "maso-1985-07-toc-0036",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-07/restoration/whole-issue/articles/0036/map.json",
+    "sha256": "f0fec8a55b4a23c7d4699e929b63817223f0e9b19259e6058cc092cf7aea39b3",
+    "bytes": 43671
+  },
+  "reading": {
+    "path": "archive/scans/1985-07/restoration/whole-issue/articles/0036/reading.json",
+    "sha256": "944ad9b703bc9cd26986f04e301d009f44c464ca38b998d98f3f8fee89240e67",
+    "bytes": 119787
+  },
+  "native_manifest_sha256": "10ed03d3d42398462b0e7b25cf13e794e73e2f6363e216ae20df4f8f1f4d2126",
+  "independent_matching_files": 241
+}
