@@ -23,3 +23,7 @@ The [cover receipt](covers.json) identifies the front artwork and the SKC, Daewo
 ## Cover-to-cover page mapping
 
 Located all 33 article extents on 216 numbered pages. Pages 45 and 46 each carry parts of two articles, and page 252 carries both the afterword and the advertiser index. The robot feature includes its competition rules on page 146. The final two numbered scans are the subscription mailer. The [source ledger receipt](source-accounting.json) also accounts for all 32 full-page advertisements, both contents pages, the title leaf, the submission notice and the four cover faces. Article reading and verification are tracked individually above.
+
+## Printed contents and navigation headings
+
+Read the [August contents spread](contents-page.json) on pages 18–19, including the staff credits, five feature descriptions and all 33 printed article references. Each reference agrees with its located opening. The [six headings](headings.json) point to their child entries.
