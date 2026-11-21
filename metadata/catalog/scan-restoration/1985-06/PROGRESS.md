@@ -41,6 +41,7 @@ The contents list Modula II twice at folio 78. Entry 0005 is the feature preview
 | [0044](0044.json) | TOILER ADVENTURE | 217–230 | Restored the game instructions, score and movement figures, BASIC loader and 12,736 machine-code bytes. All 1,592 row checksums match. Marked partial for the loader defects on page 219. | 180 |
 | [0038](0038.json) | DRAWER II | 186–197 | Checked all four Apple graphics files. The 15-line starter and 233-line editor tokenize, the helper assembles to all 106 printed bytes, and all 512 shape-table row sums match across 4,096 bytes and 91 shapes. | 179 |
 | [0037](0037.json) | MSX 모니터 | 172–185 | All 1,024 monitor row sums, 42 disassembled instructions and 44 memory comparisons check. The printed loader copies 8,191 of the listed 8,192 bytes. All five listings are preserved and the article is marked partial. | 296 |
+| [0004](0004.json) | 특집 II : SPC-1000 IOCS 분석 | 145–164 | Read all 14 diagrams, the BASIC OUT example and 966 lines of Z80 assembly. The object comparison accounts for all 1,466 printed bytes and four reserved bytes. Marked partial for two displacement mismatches and clipped operands. | 240 |
 
 The [four-face cover set](covers.json) retains the original front, inside-front, inside-back and back. Selected labels include both cover features, the competition appendix and all three advertisers. Two builds matched across all eleven cover-set files.
 
