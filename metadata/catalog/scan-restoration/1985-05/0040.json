@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-05/packages/whole-issue/0040.json",
+    "sha256": "731f28728fc98f61c363748d59a1d226c67b9c51ccfcc08bf5665a8f1347bbce",
+    "bytes": 30930
+  },
+  "title": "도스 테크닉 : 메뉴작성 프로그램 제너레이터",
+  "toc_entry_id": "maso-1985-05-toc-0040",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0040/map.json",
+    "sha256": "428e9607ff7ab4164f5e0ece61c84b1f4a766aef3febfe43224af63d489fa373",
+    "bytes": 21740
+  },
+  "reading": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0040/reading.json",
+    "sha256": "b3a7c75c23bc95698b504b03f05f411d1109858e7522e1d6f0e687688160ef74",
+    "bytes": 34304
+  },
+  "native_manifest_sha256": "a9c077c561db4c0db76c21d39d0349b5aa91683078d43ff1f1c25e1cb449d603",
+  "independent_matching_files": 132
+}

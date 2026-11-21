@@ -32,6 +32,7 @@ The ledger associates 229 distinct numbered pages with articles. The image-proce
 | [0039](0039.json) | 그래픽의 세계 : 3차원 회전 | 194–197 | Restored the four figures, projection and rotation formulas, and both Apple listings. The 74-line BASIC version and 58-line MAT version encode the same eight vertices and twelve edges. Kept the duplicate figure label and printed zero in the Z-axis matrix. | 84 |
 | [0010](0010.json) | 정보 레이다 | 126–131 | Restored the domestic news briefs and the two competition award tables, with 29 entries each. Preserved the distinct G-Net capacity reported on folio 127 and the separate retailer claim on folio 4. | 123 |
 | [0011](0011.json) | 복덕방 | 227–231 | Restored the postcard rules, coupon and 62 notices: five requests, 30 exchanges and 27 sales. Joined three notices across a column or page and mapped the retail panel independently. | 290 |
+| [0040](0040.json) | 도스 테크닉 : 메뉴작성 프로그램 제너레이터 | 198–202 | Transcribed the 109-line generator, the separate 19-line example and three diagrams. Checked direct branch targets and the 17 printed display rows. | 132 |
 
 The [contents transcription](contents-page.json) records both pages, all 45 entries, five feature summaries, staff credits and illustrations. The 37 printed opening folios agree with the catalog. The [eight section headings](headings.json) retain their printed labels, page geometry and links to their child articles.
 
