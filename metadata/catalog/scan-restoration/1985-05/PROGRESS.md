@@ -49,3 +49,5 @@ The [diskette catalog on folio 203](unlisted-203.json) lists 47 Apple programs a
 The [대한컴퓨터랜드학원 advertisement on folio 39](unlisted-039.json) has its own transcription of the courses, services, station map and contact details. Its region lies wholly below the final LAN interview reply.
 
 The [installment-sale advertisement on folio 59](unlisted-059.json) records the MALUM II deposit, three peripheral or computer prices, the CRT filter offer and the five-game coupon. All eight transcribed regions point to the canonical page.
+
+The [program-tape subscription advertisement on folio 226](unlisted-226.json) records the six- and twelve-month offers, the addition of MSX tapes, ordering instructions and the nationwide stockist directory.
