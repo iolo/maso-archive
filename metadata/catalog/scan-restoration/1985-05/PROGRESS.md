@@ -38,3 +38,5 @@ The [illustrated title page on folio 17](unlisted-017.json) confirms the May dat
 The [monthly software contest notice on folio 132](unlisted-132.json) records the scoring weights, cassette or diskette submission instructions, all eleven requested details, postmark deadline and prizes. Folio 133 carries the separate contest commentary.
 
 The [two-sided subscription mailer on folios 253–254](unlisted-253.json) includes the questionnaire, all three giro slips, the payment instructions and the publisher’s statement. The separately printed order form and price box agree on annual rates of 30,000 won for 컴퓨터비전 and 36,000 won for 마이크로 소프트웨어. The record preserves the orientation of each panel.
+
+The [diskette catalog on folio 203](unlisted-203.json) lists 47 Apple programs and three language packages with prices. The [MS-DOS handbook advertisement on folio 242](unlisted-242.json) lists its editors, release date and five chapters. Its fifth chapter heading prints “DELIN” above a description that reads “EDLIN”.
