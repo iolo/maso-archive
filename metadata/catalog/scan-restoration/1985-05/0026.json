@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-05/packages/whole-issue/0026.json",
+    "sha256": "883ff3da0681399070033a705b9c18c98ed431c2bd8baf261df338b6593117d8",
+    "bytes": 27663
+  },
+  "title": "키보드 디코드 테이블의 활용",
+  "toc_entry_id": "maso-1985-05-toc-0026",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0026/map.json",
+    "sha256": "79a36f17a9cb311ed973a9be844bac9dc307d81f00f222f516676982332be784",
+    "bytes": 24986
+  },
+  "reading": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0026/reading.json",
+    "sha256": "4a6b53f92c45f1645cc853d457aeac5aa0763ed21fc53c5c22debbbfb22c7326",
+    "bytes": 58737
+  },
+  "native_manifest_sha256": "31743bdcf765063a0a1b4562dc984c9fed24cb95c6fdc296a36207a0e8d932c6",
+  "independent_matching_files": 123
+}
