@@ -19,6 +19,7 @@ The contents list Modula II twice at folio 78. Entry 0005 is the feature preview
 | [0020](0020.json) | 새로운 INPUT | 27–29 | Checked all eighteen numbered BASIC lines, the string descriptor diagram and the line-by-line explanation. Restored the sample and its subroutine as one listing. | 58 |
 | [0021](0021.json) | KEY BEEP의 활용 | 30–31 | Read both diagrams and all 34 assembler rows. Verified the 61 object bytes and fourteen PSG register pairs. Preserved the port discrepancy in Figure 2. | 55 |
 | [0022](0022.json) | (CAPS LOCK) 키이를 프로그램이 눌러준다 | 32–33 | Checked both case-sensitive examples, the six-variable glossary and the 50-line MSX test listing against enlarged print. Matched the CAPS positions with the mixed-case prompt. | 89 |
+| [0006](0006.json) | 특별컬럼 : 「생명」 | 34–39 | Read the Life feature and all 201 numbered BASIC lines. Verified the 12-generation T-tetromino sequence and retained the SPC prompt that reverses the printed control keys. | 136 |
 
 The [four-face cover set](covers.json) retains the original front, inside-front, inside-back and back. Selected labels include both cover features, the competition appendix and all three advertisers. Two builds matched across all eleven cover-set files.
 

@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-06/packages/whole-issue/0006.json",
+    "sha256": "c0ac6ea083a9d379ed3d7521d15a4ff37dec8e9636d1f352ae9246af7e4e284a",
+    "bytes": 31540
+  },
+  "title": "특별컬럼 : 「생명」",
+  "toc_entry_id": "maso-1985-06-toc-0006",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/articles/0006/map.json",
+    "sha256": "0a3092e4d1a04a5201160b86f1bd87ae93c660ac03879ffb662260614bb1424c",
+    "bytes": 25215
+  },
+  "reading": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/articles/0006/reading.json",
+    "sha256": "54b6ce4a42022a6b1c8e2c99065e5a5093f8478ea1c08c97744e40dad9cecf52",
+    "bytes": 50152
+  },
+  "native_manifest_sha256": "4c9d81fd34f28c2b025a835aeed7cfb062e455ddae6bcbfb50c013b041cf09e1",
+  "independent_matching_files": 136
+}
