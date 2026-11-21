@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-07/packages/whole-issue/0027.json",
+    "sha256": "6bb1dfe97d4dc187d5a3aea9edc2a76c640792c6b31bc861f7653f4669aae1ca",
+    "bytes": 11342
+  },
+  "title": "비즈니스 컴퓨터로서의 애플",
+  "toc_entry_id": "maso-1985-07-toc-0027",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-07/restoration/whole-issue/articles/0027/map.json",
+    "sha256": "1117ad31e14ee47f1bfe194f305fc3ba984b6d79ca337e1f5fc0ac5450f2459d",
+    "bytes": 6495
+  },
+  "reading": {
+    "path": "archive/scans/1985-07/restoration/whole-issue/articles/0027/reading.json",
+    "sha256": "ba36372215bc721382400586196d01d737bb8df796d01394477fc129e8fca059",
+    "bytes": 22212
+  },
+  "native_manifest_sha256": "0b50448976f617f8dcb93fbc5d5fbc5ed6ae1566eb295f276b930037c9ed7f41",
+  "independent_matching_files": 48
+}

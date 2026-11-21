@@ -25,6 +25,7 @@ The [July cover set](covers.json) preserves the four faces, the spine strips, an
 | [0024](0024.json) | 자동실행테이프 | 55 | Read the nine paragraphs and both flowcharts for the Apple cassette routine. | 30 |
 | [0008](0008.json) | 입력이 힘드십니까? | 28–29 | Verified all 31 Apple checksum rows, the three SPC-1000 load ranges and the MSX listing. Partial because figures 1 and 2 are absent from the printed spread. | 73 |
 | [0042](0042.json) | 빨간공 | 232–239 | Verified the 53-line BASIC loader and all 978 machine-code rows against their printed checksums (7,824 bytes). | 141 |
+| [0027](0027.json) | 비즈니스 컴퓨터로서의 애플 | 62–63 | Read the five CALL −3327 limitations and the comparison of the Daeil, JJ and HANIT·D systems, including the encoding and display dimensions. | 48 |
 
 ## Printed contents and navigation
 
