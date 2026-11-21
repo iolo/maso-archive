@@ -1,0 +1,75 @@
+{
+  "toc_entry_id": "maso-1985-05-toc-0023",
+  "stage": "source-map-and-transcription-pass",
+  "mapped_folios": [
+    150,
+    170
+  ],
+  "reviewed_folios": [
+    150,
+    158
+  ],
+  "map": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0023/map.json",
+    "sha256": "913e2786fdc6d96fd18237367666e1d11a39427d3878795ff5bf0bd567735981",
+    "bytes": 69667
+  },
+  "reading_pass": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/passes/0023/language-and-library.json",
+    "sha256": "4ad3f5f3db062cf982f96fe4c2ef8b3ae8c00eb138648c95ad263364f6ca4ede",
+    "bytes": 29374
+  },
+  "mapped_regions": 98,
+  "transcribed_regions": 34,
+  "observations": [
+    {
+      "path": "archive/scans/1985-05/restoration/whole-issue/articles/0023/ocr-153/observations.json",
+      "sha256": "b6795859f01ccb3c62bc0748ff2d5fd5c3503d30eaf67921716f118ae9860e99",
+      "bytes": 7961
+    },
+    {
+      "path": "archive/scans/1985-05/restoration/whole-issue/articles/0023/ocr-154/observations.json",
+      "sha256": "18ebb468ee81f99678739b91664e2632517bf3424b9ca6bf08613548394665a2",
+      "bytes": 3201
+    },
+    {
+      "path": "archive/scans/1985-05/restoration/whole-issue/articles/0023/ocr-155/observations.json",
+      "sha256": "1506844bde103fed421dc450fd942c913cf977c880de7fe4202aa60b2e607053",
+      "bytes": 3201
+    },
+    {
+      "path": "archive/scans/1985-05/restoration/whole-issue/articles/0023/ocr-156/observations.json",
+      "sha256": "13d5c2c81e138097df428334f32d3d3b1b3f7b4f9336b4ad88a5acebf9f52b6a",
+      "bytes": 4408
+    },
+    {
+      "path": "archive/scans/1985-05/restoration/whole-issue/articles/0023/ocr-157/observations.json",
+      "sha256": "8bf76c4cc1ff2d21472c16aadfd8a5ae0bf413697cce7fa24463eb778c505218",
+      "bytes": 4424
+    },
+    {
+      "path": "archive/scans/1985-05/restoration/whole-issue/articles/0023/ocr-158/observations.json",
+      "sha256": "705b611937d1150208925b2576742ca4c419c3436fb7df7ae42a81b3cdc50187",
+      "bytes": 4412
+    },
+    {
+      "path": "archive/scans/1985-05/restoration/whole-issue/articles/0023/ocr-159/observations.json",
+      "sha256": "ec98eb5708d5aca980fcf0213508f3d19d5783cc770c01d8424ae4afed843b7f",
+      "bytes": 8013
+    },
+    {
+      "path": "archive/scans/1985-05/restoration/whole-issue/articles/0023/ocr-160/observations.json",
+      "sha256": "26ab20effef30642754c20e9f293fee8be98c47fb0e60b4563fa69ad53e61a51",
+      "bytes": 4408
+    },
+    {
+      "path": "archive/scans/1985-05/restoration/whole-issue/articles/0023/ocr-161/observations.json",
+      "sha256": "0d38d9ba26eb048e27023950a073c625c47a21a1426c1d53fb0821b6504d42e0",
+      "bytes": 6802
+    }
+  ],
+  "remaining": [
+    "Compare the library continuation, development tools, I/O, ANL and closing examples on folios 159–170.",
+    "Independently rebuild the article and validate the whole volume."
+  ]
+}

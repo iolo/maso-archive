@@ -112,3 +112,5 @@ The [first transcription pass for 황상철 성적처리 프로그램, folios 74
 [Apple Global Editor mapping and guide pass](passes/0001-guide-and-examples.json). Mapped folios 113–125 and transcribed the guide, worked screen examples and references. The assembler listing on folios 117–125 is under review. This pass does not count as a checked article package.
 
 [MSX grade-processing guide and reports](passes/0030-guide-and-reports.json). Transcribed the guide, both memory maps, the printer controls, two sample report cards and the class sheet. Verified all 22 printed pupil totals and the 20 subject totals. The three BASIC listings and article rebuild are pending.
+
+[Whitesmiths C language and library pass](passes/0023-language-and-library.json). Mapped folios 150–170 and transcribed the first nine folios, including the compiler stages, syntax examples, library index and numerical output. The remainder of the article starts with character-conversion functions on folio 159.
