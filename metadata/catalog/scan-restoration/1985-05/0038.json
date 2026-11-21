@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-05/packages/whole-issue/0038.json",
+    "sha256": "802ff798c2ec2f50ed62fe26bb95b90edb93de4eb40aa88d8c50d977e1d0df43",
+    "bytes": 47596
+  },
+  "title": "뮤직카드 II",
+  "toc_entry_id": "maso-1985-05-toc-0038",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0038/map.json",
+    "sha256": "7ae358636ed22205bd893a3839b5db090beb38195e1ad4fb3c54a77869c1914c",
+    "bytes": 28221
+  },
+  "reading": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0038/reading.json",
+    "sha256": "ba8ae3e53a9aee4aeb8497255f26aab7bea8d3f621096cb0c2d95d398915c193",
+    "bytes": 93430
+  },
+  "native_manifest_sha256": "0ba32a82d42a40dc64450820cd2091f62fad858aa63300af85f5a5d89e560181",
+  "independent_matching_files": 190
+}
