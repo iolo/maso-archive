@@ -18,3 +18,7 @@ The [July cover set](covers.json) preserves the four faces, the spine strips, an
 | [0014](0014.json) | 광고색인 | 268 | Checked all 25 advertiser rows across both columns and all three cover references. | 20 |
 | [0015](0015.json) | 편집후기 | 268 | Read the five signed notes and preserved the illustration above the right column. | 21 |
 | [0035](0035.json) | 공모총평 | 164 | Read the contest commentary and all six rows of the awards table, including the winning TGR entry. | 21 |
+
+## Printed contents and navigation
+
+Mapped all 47 titles or headings on pages 18–19, including bylines, 37 printed page references, four feature previews, the credits and three illustrations. The [contents record](contents-page.json) retains their wording and coordinates. The [nine heading records](headings.json) link to their children. The Korean-language Apple systems heading also links to its divider on page 61.
