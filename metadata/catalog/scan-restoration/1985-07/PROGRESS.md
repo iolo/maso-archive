@@ -44,6 +44,7 @@ The [July cover set](covers.json) preserves the four faces, the spine strips, an
 | [0009](0009.json) | QA | 30–35 | Checked twelve inquiries, the LISA edit transcript, the 14-line Music Maker demonstration, the Apple memory map and the SPC token-table reader. Recorded the conflicting relocation instructions. | 204 |
 | [0011](0011.json) | 복덕방 | 245–251 | Read the three classified sections, both example postcard faces and coupon. Traced offers across six listing pages and preserved the ambiguous ordering of the last two pages. | 92 |
 | [0032](0032.json) | CP/M의 진수 | 78–84 | Read the twelve figures, the assembly examples and both 128-byte DDT displays. Recorded differences between the diagrams and prose in FCB and DMA addresses, filenames and the final stop address. | 219 |
+| [0041](0041.json) | DARK | 226–231 | Read the game, ten sprites and both listings. Reassembled all 165 machine bytes and checked all 102 BASIC line numbers. Preserved the differing robot bit and excerpt mnemonic. | 137 |
 
 ## Printed contents and navigation
 
