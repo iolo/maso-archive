@@ -37,6 +37,7 @@ The [July cover set](covers.json) preserves the four faces, the spine strips, an
 | [0022](0022.json) | 한글을 사용한 프로그램의 컴파일 | 46–51 | Checked all 74 BASIC lines against the compiler address table, the memory map, both compiler passes and all eight sorted sample records. The prose and compiler output disagree about the library end address. | 91 |
 | [0023](0023.json) | 체크썸 모니터 II | 52–54 | Matched all 143 bytes in the 91-row assembly listing against the printer dump, which appends one zero. Checked all 27 sums across the example and printer dumps. | 80 |
 | [0025](0025.json) | 애독자가 지정한 테마 : 도스툴키트 어셈블러(2) | 56–59 | Read five assembly transcripts, checked the 23-line data-directive demonstration and its branch targets, and retained the printed zero-page character comparison. | 98 |
+| [0010](0010.json) | 정보 레이다 | 161–163 | Read the domestic news reports, the Nam Do board photograph and all eight summer courses with dates and instructor affiliations. Preserved the two printed floppy track-density figures. | 71 |
 
 ## Printed contents and navigation
 
