@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-06/packages/whole-issue/0007.json",
+    "sha256": "9b6815528c4d43bd4b79232610aba6fd2d92d506e004f044a812be00f4c2fc94",
+    "bytes": 27869
+  },
+  "title": "이해의 폭을 넓히는 페이지 : 인공지능과 언어",
+  "toc_entry_id": "maso-1985-06-toc-0007",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/articles/0007/map.json",
+    "sha256": "49ff718132f34108f11c0b81ab0d4e6b4e227ff4351c420a75a6dae28d63c492",
+    "bytes": 21526
+  },
+  "reading": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/articles/0007/reading.json",
+    "sha256": "d04df336c9478fc348a92c374a027b023e03fc2f3e9029b0bd1f36858b574d7b",
+    "bytes": 72756
+  },
+  "native_manifest_sha256": "09102f0438bb63800bbbbe0dfb9305962f862b1a3157d9a317dbd470569ec3d8",
+  "independent_matching_files": 113
+}
