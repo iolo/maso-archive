@@ -33,3 +33,7 @@ Mapped all 47 titles or headings on pages 18–19, including bylines, 37 printed
 ## Repeated advertisements and notices
 
 Registered the July pages against previously transcribed June artwork. Checked the geometry and local image agreement of all 60 selected regions on six full-page advertisements (6, 7, 13, 27, 142 and 240) and four panels alongside articles (45, 51, 54 and 59). The repeat of the MS-DOS handbook advertisement on page 142 retains the three editor credits and the printed price of 3,000 won. Each receipt points to the corresponding July scan.
+
+## Subscription mailer
+
+Mapped and read all 17 panels on the [two-sided subscription mailer](subscription-mailer.json), pages 269–270. The record includes the mailing and return addresses, payment instructions, subscription rates and form fields.
