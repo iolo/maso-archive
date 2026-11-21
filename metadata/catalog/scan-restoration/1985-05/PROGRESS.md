@@ -1,0 +1,8 @@
+# May 1985 scan restoration
+
+The [source inventory](inventory.json) verifies all 254 numbered JPEGs and four cover faces against the cleanup records. The two-page contents on scans 14–15 identify the publication as Vol. 19, May 1985. All 45 catalog identities have a place in the [source ledger](source-accounting.json), including 37 articles and eight section headings.
+
+The ledger associates 229 distinct numbered pages with articles. The image-processing feature on folios 40–44 also has two color plates on scans 10–11. Folios 251 and 252 each carry two cataloged articles. The publisher imprint occupies a separate panel on 252. The remaining 25 numbered scans include the two contents pages, 18 advertisements, two dividers, the monthly contest notice and both sides of the subscription mailer.
+
+| TOC | Printed title or catalog title | Folios | Review result | Rebuilt files |
+| --- | --- | --- | --- | ---: |

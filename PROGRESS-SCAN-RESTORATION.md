@@ -2,6 +2,10 @@
 
 Updated 2026-11-21. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
+## May 1985 scan volume
+
+Restoration is in progress. The source inventory and page ledger cover all 254 numbered scans and four cover faces. The contents identify 37 articles and eight section headings. The [May restoration log](metadata/catalog/scan-restoration/1985-05/PROGRESS.md) records individual article checks.
+
 ## April 1985 scan volume
 
 Restoration of the supplied April 1985 volume is complete. All 266 numbered
