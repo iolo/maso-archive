@@ -18,3 +18,7 @@ Verified the [August source inventory](inventory.json) against the cleanup hashe
 ## Four cover faces
 
 The [cover receipt](covers.json) identifies the front artwork and the SKC, Daewoo and Qnix advertisements. The cover package records selected printed labels and their positions on the four original scans. All eleven export files matched an independent rebuild.
+
+## Cover-to-cover page mapping
+
+Located all 33 article extents on 216 numbered pages. Pages 45 and 46 each carry parts of two articles, and page 252 carries both the afterword and the advertiser index. The robot feature includes its competition rules on page 146. The final two numbered scans are the subscription mailer. The [source ledger receipt](source-accounting.json) also accounts for all 32 full-page advertisements, both contents pages, the title leaf, the submission notice and the four cover faces. Article reading and verification are tracked individually above.
