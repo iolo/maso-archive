@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-06/packages/whole-issue/0024.json",
+    "sha256": "3e8fd2986f236b379b11781adf29f7d00189f57a701aba067b70d3e0a5f8e0f5",
+    "bytes": 35102
+  },
+  "title": "그래픽 데모의 활용",
+  "toc_entry_id": "maso-1985-06-toc-0024",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/articles/0024/map.json",
+    "sha256": "f2b787345f4ce660650cfd8936c04b531a03b8697b5c2719410cbccf70160e4c",
+    "bytes": 24767
+  },
+  "reading": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/articles/0024/reading.json",
+    "sha256": "b3c5f1b29689bbf426fdde1028e9457cc188cb3a829074cd49fc81c44475f647",
+    "bytes": 39601
+  },
+  "native_manifest_sha256": "7ae5849f5812f4d5af6f06cc6731cd682450c414e816c209f24336435a1b3319",
+  "independent_matching_files": 153
+}
