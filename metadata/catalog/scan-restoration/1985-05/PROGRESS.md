@@ -8,3 +8,4 @@ The ledger associates 229 distinct numbered pages with articles. The image-proce
 | --- | --- | --- | --- | ---: |
 | [0006](0006.json) | 편집자 노트 | 18 | Checked the headline and all nine paragraphs, including the printed English terms and the closing appeal. | 28 |
 | [0012](0012.json) | 디버깅 룸 | 251 | Restored five groups of April errata, including the Exrion addresses and checksum, OMR pin and captions, author details, and contest answers. | 28 |
+| [0013](0013.json) | 게시판 | 251 | Checked the bulletin illustration and all four notices, including the postponed columns and source-list distribution. | 13 |
