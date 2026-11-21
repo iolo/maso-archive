@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-06/packages/whole-issue/0045.json",
+    "sha256": "aba8fd3365bc962a1bbc2475a7d4d0054b6fc78c890355f2551f51a53fab681c",
+    "bytes": 14204
+  },
+  "title": "봄날의 꿈",
+  "toc_entry_id": "maso-1985-06-toc-0045",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/articles/0045/map.json",
+    "sha256": "2b1eb0b8fb5bfc55446f2301464270fc1c277a05cd2cd2582638ccfcf910a591",
+    "bytes": 9172
+  },
+  "reading": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/articles/0045/reading.json",
+    "sha256": "1f5e901a2c361f724167b70cb4ce4c4687c06a7f428cb3c9a3975ce70fc009b6",
+    "bytes": 31383
+  },
+  "native_manifest_sha256": "8c91007b6b46a320cbca071e7d12ca08898cb21523f9d39ba7928b09bd233902",
+  "independent_matching_files": 58
+}

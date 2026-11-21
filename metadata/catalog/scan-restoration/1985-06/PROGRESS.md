@@ -30,6 +30,7 @@ The contents list Modula II twice at folio 78. Entry 0005 is the feature preview
 | [0042](0042.json) | 마이크로 모뎀 | 212–216 | Readable. Five waveform, circuit and connection figures and all fifteen parts groups checked. The author’s pin reference differs from the schematic. | 73 |
 | [0047](0047.json) | 특별부록 : 제2회 전국 퍼스널 컴퓨터 경진대회 : 국민학생부 본선문제 해설 | 254–259 | Readable. Five worked problems and five BASIC listings. All 185 line numbers checked, all branch targets present, all five Applesoft programs tokenized and round-tripped. Printed inconsistencies retained. | 106 |
 | [0046](0046.json) | 기동 순찰대 | 236–239 | Readable. The AUTO RACE dump contains 3,185 bytes. All 399 printed row checksums match, and the BSAVE length agrees with the single byte in the last row. | 81 |
+| [0045](0045.json) | 봄날의 꿈 | 232–235 | Partial. All 225 printed BASIC lines restored, including 45 maze rows and nine 32-byte sprite patterns. The DATA stream is thirteen entries short before the music strings. | 58 |
 
 The [four-face cover set](covers.json) retains the original front, inside-front, inside-back and back. Selected labels include both cover features, the competition appendix and all three advertisers. Two builds matched across all eleven cover-set files.
 
