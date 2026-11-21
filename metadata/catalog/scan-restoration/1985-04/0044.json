@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-04/packages/whole-issue/0044.json",
+    "sha256": "c63b3c30710345e3a66ed8217beeb341e6a48170a3ca95d13a590338147e1d45",
+    "bytes": 50844
+  },
+  "title": "엑스리온",
+  "toc_entry_id": "maso-1985-04-toc-0044",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/articles/0044/map.json",
+    "sha256": "06bbd0a547232a57fb7d312c607f5404c586895e8485d25b935107e0e912b3fc",
+    "bytes": 38501
+  },
+  "reading": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/articles/0044/reading.json",
+    "sha256": "2471eb3f82e75ed380d7a62f963a8ed6b924498fe3bd2b8aefc80405b8e64cc3",
+    "bytes": 170318
+  },
+  "native_manifest_sha256": "ef91706602834c8f62e25dbbb7534db9f34588eb1ea9e40f8904c39f8165fe38",
+  "independent_matching_files": 178
+}
