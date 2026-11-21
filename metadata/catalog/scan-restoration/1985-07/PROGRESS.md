@@ -37,3 +37,7 @@ Registered the July pages against previously transcribed June artwork. Checked t
 ## Subscription mailer
 
 Mapped and read all 17 panels on the [two-sided subscription mailer](subscription-mailer.json), pages 269–270. The record includes the mailing and return addresses, payment instructions, subscription rates and form fields.
+
+## Illustrated dividers
+
+Read the masthead, serial number and date on the [volume title leaf](unlisted-021.json). The [Apple series divider](unlisted-061.json) preserves the three-system photograph and the introduction naming CALL −3327, the supported languages and communications.
