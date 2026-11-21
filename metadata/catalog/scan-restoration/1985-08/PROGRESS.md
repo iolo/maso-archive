@@ -10,3 +10,4 @@ Verified the [August source inventory](inventory.json) against the cleanup hashe
 | --- | --- | --- | --- | ---: |
 | [0026](0026.json) | 편집자 노트 | 22 | Read the editorial on Hangul systems across all three columns. | 28 |
 | [0035](0035.json) | 편집후기 | 252 | Read the five signed afterword notes and retain the shoreline illustration. | 25 |
+| [0034](0034.json) | 광고색인 | 252 | Read the imprint and both advertiser columns, retaining the printed page 256 reference. | 24 |
