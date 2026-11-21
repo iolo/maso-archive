@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-05/packages/whole-issue/0018.json",
+    "sha256": "d81d1db742cb0ef9c0fd0d410264acfedd70412ede75820ccea6f68e26712146",
+    "bytes": 19965
+  },
+  "title": "모니터 체크썸",
+  "toc_entry_id": "maso-1985-05-toc-0018",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0018/map.json",
+    "sha256": "150f5827131b20d371d3ca81bf9cdcf663a2901571e6b157995ab6ba05eb5f46",
+    "bytes": 12534
+  },
+  "reading": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0018/reading.json",
+    "sha256": "4303f40015efc080ee8a0851d4ce97397a227b77516a1c27ed33f23b692b3632",
+    "bytes": 24143
+  },
+  "native_manifest_sha256": "88d392e17f86fe21ffbb189cb9b6104ed71e45b77a2a92f79fe0b8207f714b5f",
+  "independent_matching_files": 87
+}

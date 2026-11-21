@@ -20,6 +20,7 @@ The ledger associates 229 distinct numbered pages with articles. The image-proce
 | [0009](0009.json) | QA | 24–26 | Read all nine signed questions and replies and checked the CGBUF diagram, MLE addresses, and three SPC-1000 command groups. | 98 |
 | [0022](0022.json) | 기계어 체크썸 | 46–47 | Read the complete CHKSUM assembler listing. All 113 numbered lines are present and all 244 object bytes match the separately printed, checksummed dump on folio 23. | 57 |
 | [0003](0003.json) | 마이크로 컴퓨터의 새로운 물결1 : IM AGE PROCESSING | 10–11, 40–44 | Read the full feature and both color plates. All nine color photographs link to their printed captions, and both monochrome reproductions are preserved. Recorded the conflicting plate references. | 155 |
+| [0018](0018.json) | 모니터 체크썸 | 30–32 | Read the BASIC loader, all 67 Z80 source lines, both monitor examples, and routine notes. All 76 object bytes and seven example checksums agree. | 87 |
 
 The [contents transcription](contents-page.json) records both pages, all 45 entries, five feature summaries, staff credits and illustrations. The 37 printed opening folios agree with the catalog. The [eight section headings](headings.json) retain their printed labels, page geometry and links to their child articles.
 
