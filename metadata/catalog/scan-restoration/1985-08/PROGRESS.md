@@ -24,6 +24,7 @@ Verified the [August source inventory](inventory.json) against the cleanup hashe
 | [0030](0030.json) | 정보 레이다 | 148–149 | Read ten news briefs and transcribed the four-company summer education schedule. | 53 |
 | [0029](0029.json) | QA | 28–30 | Read five Apple and MSX exchanges, mapped the formula displays and checked the two program extracts. | 87 |
 | [0031](0031.json) | 과월호 안내 | 248–249 | Transcribed the ordering and stock notice, platform key and fourteen monthly catalog sections. | 88 |
+| [0038](0038.json) | 월쿤(WALKUN) | 198–207 | Verified five listings and all 410 printed checksum rows across the two object dumps. | 192 |
 
 ## Four cover faces
 
