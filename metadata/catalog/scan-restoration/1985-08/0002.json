@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-08/packages/whole-issue/0002.json",
+    "sha256": "b7a9b27f9421497e6897de1d4c2554a9d87e7da3f78c0bf7d68cd83728eab194",
+    "bytes": 114310
+  },
+  "title": "특집 II : SPC-1000 IOCS 분석",
+  "toc_entry_id": "maso-1985-08-toc-0002",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-08/restoration/whole-issue/articles/0002/map.json",
+    "sha256": "34ceaf3a51d56bf75c73de4c94a1a41d66ff899c90e6e56a4f50db62a6769f7e",
+    "bytes": 57995
+  },
+  "reading": {
+    "path": "archive/scans/1985-08/restoration/whole-issue/articles/0002/reading.json",
+    "sha256": "647eb935d740c3850baed1f4811e2885491b00f39c2d11712a904b051bf431c5",
+    "bytes": 97181
+  },
+  "native_manifest_sha256": "e4074c6913cdd010532b1e2ebe8dafb7bad642775f5eef087de4ceca3980f5a9",
+  "independent_matching_files": 496
+}
