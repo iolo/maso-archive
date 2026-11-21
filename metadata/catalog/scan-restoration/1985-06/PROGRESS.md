@@ -30,3 +30,5 @@ The [contents transcription](contents-page.json) maps all 47 entries, five summa
 Read the [volume title leaf](unlisted-017.json), [Input Tools II introduction](unlisted-129.json) and [publisher imprint](unlisted-260.json). The imprint gives June 1, 1985 and Vol. 20. The introduction names the February installment and anticipates a third installment.
 
 Restored [both sides of the subscription mailer](subscription-mailer.json) on scans 261–262. Seventeen regions record the three payment slips, return address, questionnaire, rates, instructions and publisher statement. The editorial reply on folio 19 identifies this form as the volume’s reader card.
+
+Reviewed ten full-page advertisements on scans 1–7, 10, 16 and 231 and six shared panels on scans 29, 113, 121, 164, 187 and 243. The 98 regions use June page coordinates. The linked GoldStar headline runs from scan 16 to scan 1. Scan 187 solicits manuscripts, and the MS-DOS handbook advertisement on scan 231 prints EDLIN in its fifth chapter heading.
