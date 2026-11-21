@@ -81,3 +81,18 @@ The [page disposition record](unlisted-dispositions.json) links each of the 38 n
 ## August 1985 volume assembly
 
 The [assembly record](volume-assembly.json) accounts for the four cover faces and all 254 numbered pages. The 39 contents entries resolve to 33 articles and six group headings. Pages 45, 46 and 252 each contain parts of two articles. Of the 38 numbered pages outside articles, 32 carry advertisements, two carry the contents, one is a section divider, one carries a notice and two form the subscription mailer. The contents transcription and 47 supplementary readings preserve these pages and panels that share space with articles.
+
+## August 1985 volume verification
+
+The August 1985 restoration is complete from front cover to back cover. The volume export contains all 33 readable articles, their source-linked transcriptions and review notes, the six group headings, and the contents and non-article evidence. All 254 numbered pages and four cover faces are accounted for. The technical articles retain uncertain readings and discrepancies in the printed listings. For example, the micromouse authors distributed additional firmware routines separately on disk.
+
+Two independent builds matched byte for byte across 4,652 files, including the manifest. The second used freshly generated components for all 33 articles and the four-face cover package. All 23 listing downloads match the code blocks in the readings. The portable export passed verification with repository access restricted to the export and the two installed article schemas. All eleven volume-export regression tests passed. The [August verification record](../1985-08-whole-issue.json) pins the durable inputs and the verified manifest.
+
+To regenerate the local data export, choose a fresh output directory.
+
+```sh
+export PYTHONPATH=.:src
+python3 -m tools.pdf_restore.page_issue archive/scans/1985-08/packages/issue/selection.json
+python3 -m tools.pdf_restore.image_issue --recipe archive/scans/1985-08/packages/issue/recipe.json --output work/scan-restoration/1985-08-whole/fresh-volume
+python3 -m tools.pdf_restore.image_issue --check --output work/scan-restoration/1985-08-whole/fresh-volume
+```
