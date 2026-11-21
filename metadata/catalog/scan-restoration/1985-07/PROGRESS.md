@@ -80,3 +80,7 @@ Read the [Silicon Valley Fever book panel](unlisted-111.json) beside the bulleti
 ## Remaining opening advertisements
 
 Read the [Royal computers](unlisted-012.json), [EXIM drive](unlisted-014.json), [three Cyborg models](unlisted-015.json), [JJ Hangul terminal](unlisted-016.json), [Hongik summer sale](unlisted-017.json) and [Videx and CAD products](unlisted-020.json). The Cyborg page separately identifies 8-bit and 16-bit networks. Hongik gives the sale period as July 20 through August 20. These six records finish the opening advertisements through page 20.
+
+## Remaining advertisement and notice panels
+
+Read the [HZ-80 kit and printer buffer](unlisted-043.json), the [repair service and two Apple books](unlisted-060.json), the [Gwanghwamun Apple dealer](unlisted-249.json), the [second repair-service advertisement](unlisted-250.json) and the [national micromouse competition notice](unlisted-267.json). Each has a separate page reference and geometry. The source ledger now names the three advertised Cyborg computers on page 15.
