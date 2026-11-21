@@ -37,6 +37,7 @@ The ledger associates 229 distinct numbered pages with articles. The image-proce
 | [0042](0042.json) | 보석동자 | 204–208 | Transcribed both game listings, joined the two BASIC page continuations, checked the 172 machine bytes and 64 sprite bytes, and recorded the sound-register discrepancy. | 90 |
 | [0002](0002.json) | 이해의 폭을 넓히는 페이지 : 릴레이셔널 DBMS | 233–241 | Transcribed the nine-folio translation and its credits, all 27 values in the production table, and the labels for the three record and index diagrams. Joined the paragraphs across both columns and page turns. | 161 |
 | [0034](0034.json) | 황인창 테이프 어셈블러 | 134–145 | Transcribed the seven worked examples and the full 6,144-byte assembler dump. Verified all 768 printed row sums, contiguous addresses and both relocated examples. | 338 |
+| [0037](0037.json) | 마이크로 컴퓨터 설계강좌 | 171–181 | Restored chapter nine, including all seven tables, the disk interface schematics and both printed test programs. Checked the 58 contiguous object bytes in figure 14. | 185 |
 
 The [contents transcription](contents-page.json) records both pages, all 45 entries, five feature summaries, staff credits and illustrations. The 37 printed opening folios agree with the catalog. The [eight section headings](headings.json) retain their printed labels, page geometry and links to their child articles.
 
