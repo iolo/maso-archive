@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-07/packages/whole-issue/0020.json",
+    "sha256": "179254e99a3b1333590c01869680a2010ed7f4a96cbe2eb9765bbb9ea4d9555b",
+    "bytes": 10325
+  },
+  "title": "IBM-PC 코너 : 스트링의 변환 프로그램",
+  "toc_entry_id": "maso-1985-07-toc-0020",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-07/restoration/whole-issue/articles/0020/map.json",
+    "sha256": "16d4c20ed0993598247e3b0fd99b2fd429771b712da1d42334bcc89f60ab8f4f",
+    "bytes": 6283
+  },
+  "reading": {
+    "path": "archive/scans/1985-07/restoration/whole-issue/articles/0020/reading.json",
+    "sha256": "8c509575bb37cd3e6081784a0ee791f541921e0310e868b39a637fa8f13a7b47",
+    "bytes": 16511
+  },
+  "native_manifest_sha256": "aa6c6d080052e885dc6a66e8ea5f4242c369d3e504674e1c59d40d101ea68136",
+  "independent_matching_files": 45
+}
