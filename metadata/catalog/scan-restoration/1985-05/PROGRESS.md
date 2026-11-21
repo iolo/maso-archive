@@ -115,3 +115,7 @@ The [first transcription pass for 황상철 성적처리 프로그램, folios 74
 [MSX grade-processing guide and reports](passes/0030-guide-and-reports.json). Transcribed the guide, both memory maps, the printer controls, two sample report cards and the class sheet. Verified all 22 printed pupil totals and the 20 subject totals. The three BASIC listings and article rebuild are pending.
 
 [Whitesmiths C language and library pass](passes/0023-language-and-library.json). Mapped folios 150–170 and transcribed the first nine folios, including the compiler stages, syntax examples, library index and numerical output. The remainder of the article starts with character-conversion functions on folio 159.
+
+## May 1985 volume assembly
+
+The [component selection and source accounting](volume-assembly.json) bind all 37 checked articles, eight headings and four cover faces. Each of the 25 numbered scans outside the articles has a source-backed disposition. Both contents pages and all 32 supplementary transcriptions are embedded in the accounting, including the shared-page panels and two-sided subscription mailer. Folios 251 and 252 each retain both article owners.
