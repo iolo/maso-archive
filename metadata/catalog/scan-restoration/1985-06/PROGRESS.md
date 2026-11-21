@@ -39,6 +39,7 @@ The contents list Modula II twice at folio 78. Entry 0005 is the feature preview
 | [0033](0033.json) | 유틸리티 : 램노트 | 114–121 | All 265 source lines were read. The three independently assembled objects match the printed 309 bytes, the contiguous tape offsets and the disk loader addresses. The BASIC installer round-trips with the detokenizer spacing accounted for. | 149 |
 | [0032](0032.json) | PL/I | 104–113 | All ten folios read. The 8080 ADDTWO trace returns 12491 for the printed operands, while the comment’s increment of HL reproduces 12234. Marked partial for the printed listing defects. | 291 |
 | [0044](0044.json) | TOILER ADVENTURE | 217–230 | Restored the game instructions, score and movement figures, BASIC loader and 12,736 machine-code bytes. All 1,592 row checksums match. Marked partial for the loader defects on page 219. | 180 |
+| [0038](0038.json) | DRAWER II | 186–197 | Checked all four Apple graphics files. The 15-line starter and 233-line editor tokenize, the helper assembles to all 106 printed bytes, and all 512 shape-table row sums match across 4,096 bytes and 91 shapes. | 179 |
 
 The [four-face cover set](covers.json) retains the original front, inside-front, inside-back and back. Selected labels include both cover features, the competition appendix and all three advertisers. Two builds matched across all eleven cover-set files.
 

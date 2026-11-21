@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-06/packages/whole-issue/0038.json",
+    "sha256": "0ff09881f86c0a2b235623d26fb720eed7b38ed5c93d6941cd5de73439c9cd74",
+    "bytes": 46037
+  },
+  "title": "DRAWER II",
+  "toc_entry_id": "maso-1985-06-toc-0038",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/articles/0038/map.json",
+    "sha256": "07fcdcba77dc552acd2ff9fa37767a8cc8b129f6fdd636fd9ecffc3c110e6818",
+    "bytes": 30033
+  },
+  "reading": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/articles/0038/reading.json",
+    "sha256": "2e47c5ee7a8cf45b914265fbb2eba8e1971826ce444d3b17b48b508f079aac9f",
+    "bytes": 90135
+  },
+  "native_manifest_sha256": "ef9223d25c48bac2a7b5286d43e2b94bd761410ac435ed786a31164825d6afbd",
+  "independent_matching_files": 179
+}
