@@ -6,3 +6,4 @@ The contents list Modula II twice at folio 78. Entry 0005 is the feature preview
 
 | TOC | Printed title or catalog title | Folios | Review result | Rebuilt files |
 | --- | --- | --- | --- | ---: |
+| [0009](0009.json) | 편집자 노트 | 18 | Restored 지금은 기초를 다질 때, including all seven paragraphs and both differentiation examples. | 24 |
