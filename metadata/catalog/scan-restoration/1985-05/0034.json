@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-05/packages/whole-issue/0034.json",
+    "sha256": "5bd64d4febc2cd1224f09f046f0f8861935d2078b7989442f75b7d7c7cedc93c",
+    "bytes": 81462
+  },
+  "title": "황인창 테이프 어셈블러",
+  "toc_entry_id": "maso-1985-05-toc-0034",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0034/map.json",
+    "sha256": "a6725b0e2da22d387a9341e3f1abf16e1c7d685cd8e2e5eb40b1ab239a51595b",
+    "bytes": 53513
+  },
+  "reading": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0034/reading.json",
+    "sha256": "34f591cf7d6345effa10ee25e737428d75ec413fb0202933ad4311f0562398db",
+    "bytes": 108815
+  },
+  "native_manifest_sha256": "2c93bcbb6f9773768908638fd6382b075387f479d220d776ce6b44b86dea2222",
+  "independent_matching_files": 338
+}
