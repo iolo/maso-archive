@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-08/packages/whole-issue/0017.json",
+    "sha256": "bddfc1c4f7666bc454510e2e497e81d2e71d87e65a1c93af56afc67fd9186758",
+    "bytes": 25992
+  },
+  "title": "생명 II",
+  "toc_entry_id": "maso-1985-08-toc-0017",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-08/restoration/whole-issue/articles/0017/map.json",
+    "sha256": "57a66924b785351e0badf71b19842228617c161a46b965e5db5d56f7a08fb0a4",
+    "bytes": 14497
+  },
+  "reading": {
+    "path": "archive/scans/1985-08/restoration/whole-issue/articles/0017/reading.json",
+    "sha256": "2e60ee58c4e88cdd398d561405384fe5b8f73e9e140280e045ea6bae6ff5902a",
+    "bytes": 41175
+  },
+  "native_manifest_sha256": "b51ce7c0dbc0077375ce6bb36e48ae2018b14f0e4241a59c37694b080deeaee3",
+  "independent_matching_files": 105
+}

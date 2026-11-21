@@ -26,6 +26,7 @@ Verified the [August source inventory](inventory.json) against the cleanup hashe
 | [0031](0031.json) | 과월호 안내 | 248–249 | Transcribed the ordering and stock notice, platform key and fourteen monthly catalog sections. | 88 |
 | [0038](0038.json) | 월쿤(WALKUN) | 198–207 | Verified five listings and all 410 printed checksum rows across the two object dumps. | 192 |
 | [0033](0033.json) | 디버깅 룸 | 37–39 | Verified the six corrections and every numbered line from 0000 to 0425 in the omitted July ROM writer program. | 53 |
+| [0017](0017.json) | 생명 II | 40–45 | All 57 BASIC DATA checksums agree. The assembly listing differs at F9C0. Both printed endings and the shared page boundary are preserved. | 105 |
 
 ## Four cover faces
 
