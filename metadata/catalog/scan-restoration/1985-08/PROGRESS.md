@@ -28,6 +28,7 @@ Verified the [August source inventory](inventory.json) against the cleanup hashe
 | [0033](0033.json) | 디버깅 룸 | 37–39 | Verified the six corrections and every numbered line from 0000 to 0425 in the omitted July ROM writer program. | 53 |
 | [0017](0017.json) | 생명 II | 40–45 | All 57 BASIC DATA checksums agree. The assembly listing differs at F9C0. Both printed endings and the shared page boundary are preserved. | 105 |
 | [0005](0005.json) | 기획 : 컴퓨터구입 어떻게 해야하나? | 48–55 | Joined the two-page headline and checked the buying guide, period prices, graph and reader letter against all eight folios. | 146 |
+| [0009](0009.json) | 실전 기계어(1) | 98–102 | Checked all five lesson pages, both labeled diagrams and all 96 dump bytes. The first row totals 0x488 as printed. | 175 |
 
 ## Four cover faces
 

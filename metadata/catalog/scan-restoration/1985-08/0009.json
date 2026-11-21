@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-08/packages/whole-issue/0009.json",
+    "sha256": "9b51b3841276cad864fe35b7d2592a16345970210853188593c2299752a7aa31",
+    "bytes": 40568
+  },
+  "title": "실전 기계어(1)",
+  "toc_entry_id": "maso-1985-08-toc-0009",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-08/restoration/whole-issue/articles/0009/map.json",
+    "sha256": "078c16ec5c4a8db32accbae69d4184970cb53c3e62b15b5b7c7aba0e895266ed",
+    "bytes": 21240
+  },
+  "reading": {
+    "path": "archive/scans/1985-08/restoration/whole-issue/articles/0009/reading.json",
+    "sha256": "8c01de64bb7804a3ddc9a9c916847388e598702e445e130fbac5c8724ebf3656",
+    "bytes": 47178
+  },
+  "native_manifest_sha256": "5c42b43255551bea28a09760b9b7aef1f32be6d1fe41a773d27fe53e6b237c12",
+  "independent_matching_files": 175
+}
