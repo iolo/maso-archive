@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-06/packages/whole-issue/0046.json",
+    "sha256": "25bed349703a9fb608c2205b6662e896efa0ab3ba40f5f735cd5797769d9a0f2",
+    "bytes": 19571
+  },
+  "title": "기동 순찰대",
+  "toc_entry_id": "maso-1985-06-toc-0046",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/articles/0046/map.json",
+    "sha256": "508cc6579e86c1535b1a33dbf811467d25f3c4ebfab97393f1fc64a19590f829",
+    "bytes": 12557
+  },
+  "reading": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/articles/0046/reading.json",
+    "sha256": "8e3f6f061db7f4a6660dc2ee943324d9a84fe6dcf07d6b3f81009e7ec5f1f890",
+    "bytes": 43692
+  },
+  "native_manifest_sha256": "0483bd5a85547df9d7d7d184fdc49e94975e135f855ed68ac4d4014ddd09e974",
+  "independent_matching_files": 81
+}
