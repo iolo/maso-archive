@@ -2,6 +2,10 @@
 
 Updated 2026-11-21. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
+## August 1985 scan volume
+
+Restoration is in progress. The [August restoration log](metadata/catalog/scan-restoration/1985-08/PROGRESS.md) records the 258 verified source images and 39 contents entries.
+
 ## July 1985 scan volume
 
 Restoration of the supplied July 1985 volume is complete from front cover to back cover. Its 270 numbered pages and four covers contain 38 articles and nine contents headings. Thirty-two articles are readable and six are partial. The [July article log](metadata/catalog/scan-restoration/1985-07/PROGRESS.md) identifies the affected pages, including the faint operands on page 134 and the torn stage diagrams on pages 205–214.

@@ -1,0 +1,40 @@
+{
+  "volume": "1985-08",
+  "source_set": {
+    "path": "archive/scans/1985-08/restoration/input-01/inventory/source-set.json",
+    "sha256": "086ea6d38dd9418f1b8e5397d422784ac30a09d962629bda148602971492b4b6",
+    "bytes": 138669
+  },
+  "queue": {
+    "path": "archive/scans/1985-08/restoration/input-01/inventory/queue.jsonl",
+    "sha256": "6fb2aa6651e1b5f9ef769ff859612ffb385ae1495a1b05c7b802d15baf07926f",
+    "bytes": 36302
+  },
+  "reference_images_checked": 258,
+  "ordered_sources": 258,
+  "numbered_pages": 254,
+  "cover_faces": 4,
+  "toc_identities": 39,
+  "article_candidates": 33,
+  "navigation_heading_candidates": [
+    "maso-1985-08-toc-0007",
+    "maso-1985-08-toc-0012",
+    "maso-1985-08-toc-0016",
+    "maso-1985-08-toc-0022",
+    "maso-1985-08-toc-0025",
+    "maso-1985-08-toc-0036"
+  ],
+  "missing_source_filename_numbers": [],
+  "contents_sources": [
+    {
+      "path": "archive/scans/1985-08/pages/page-018.jpg",
+      "sha256": "fbb29d0477003965e75f1a4ff00280076edcc8524cf52146c73a4a5464413ba2",
+      "bytes": 6146663
+    },
+    {
+      "path": "archive/scans/1985-08/pages/page-019.jpg",
+      "sha256": "b61d58979711975c522cfed886f7dcbc0ca2697e8f4c9be80cc0c5e1d5af60a2",
+      "bytes": 6390624
+    }
+  ]
+}
