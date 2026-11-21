@@ -36,6 +36,7 @@ The contents list Modula II twice at folio 78. Entry 0005 is the feature preview
 | [0039](0039.json) | 독자가 선정한 테마 : 도스툴 키트 어셈블러(1) | 198–205 | Eight tutorial examples, the source diagram, tab settings and final symbol tables are restored. The demonstration independently assembled to all 34 printed object bytes. | 196 |
 | [0041](0041.json) | TOS(테이프 오퍼레이팅 시스템) | 206–211 | Both listings, the circuit, command tables and examples were read. All 256 row checksums match across 2,048 ROM bytes. The parts table gives 300 Ω, while the circuit and prose give 390 Ω. | 115 |
 | [0034](0034.json) | 그래픽의 세계 : 애플 그래픽의 확장(1) | 122–128 | Partial. All 586 printed object bytes match the independently assembled BOX source. The divider returns the correct quotient and remainder for all 280 screen x coordinates. The extra ampersand on line 140 of example 1 is retained. | 126 |
+| [0033](0033.json) | 유틸리티 : 램노트 | 114–121 | All 265 source lines were read. The three independently assembled objects match the printed 309 bytes, the contiguous tape offsets and the disk loader addresses. The BASIC installer round-trips with the detokenizer spacing accounted for. | 149 |
 
 The [four-face cover set](covers.json) retains the original front, inside-front, inside-back and back. Selected labels include both cover features, the competition appendix and all three advertisers. Two builds matched across all eleven cover-set files.
 

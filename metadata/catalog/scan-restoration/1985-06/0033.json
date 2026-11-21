@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-06/packages/whole-issue/0033.json",
+    "sha256": "dc0221dbc07c5dd0819f13021cb1c94838208497cb78a4fc9c1b240d44604ace",
+    "bytes": 36208
+  },
+  "title": "유틸리티 : 램노트",
+  "toc_entry_id": "maso-1985-06-toc-0033",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/articles/0033/map.json",
+    "sha256": "13709d2be959d3623951d2d3a3a9d0b649677ecd4bda0081c2d36be5bf3784a3",
+    "bytes": 22848
+  },
+  "reading": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/articles/0033/reading.json",
+    "sha256": "03d4d39efbcc58e00db29d23b7d8988d148a6e26d2ea1bcfb670831f7a53ff6b",
+    "bytes": 68117
+  },
+  "native_manifest_sha256": "9937f8647b859bc76c587bd4b78e32c3bf7072ac28759f4cc4fb8a74eb6f2fd1",
+  "independent_matching_files": 149
+}
