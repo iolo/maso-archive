@@ -1,7 +1,7 @@
 {
   "article": {
     "path": "archive/scans/1985-07/packages/whole-issue/0032.json",
-    "sha256": "7f6eda605e9ed03f85adae9beff0a4983c4c93fa9d375a4c7f400b5b793e5e9a",
+    "sha256": "aef368a6183e687e760c0de3163265386badbeb0f99ef6d3df9143cc24b3660a",
     "bytes": 51325
   },
   "title": "CP/M의 진수",
@@ -10,7 +10,7 @@
   "review_status": "sample-reviewed",
   "map": {
     "path": "archive/scans/1985-07/restoration/whole-issue/articles/0032/map.json",
-    "sha256": "b0de92e6fb5a8e9007cc96ee5a546ed31d5b33cdaa466573d3a245ff0936e456",
+    "sha256": "3e128d3386690fccd5b9f0ff8b8e88dc64a6fe7fd604ae4fde1c6dec9576434d",
     "bytes": 27769
   },
   "reading": {
@@ -18,6 +18,6 @@
     "sha256": "7a74535afeea86528f0899354a458b798cc016b9ecdea98ef19a0a36d364c79a",
     "bytes": 73783
   },
-  "native_manifest_sha256": "9864b7db821c768ba4e135164c6536ff47f8250cd192e78c0405ed2391658aba",
+  "native_manifest_sha256": "80e1e10291fce07beb4348c64283d8569d3b8dda6352b9bb987a8d691e6b98bb",
   "independent_matching_files": 219
 }
