@@ -141,6 +141,55 @@ class ImageIssueTests(unittest.TestCase):
         recipe=read(self.recipe);recipe['toc']['sha256']='0'*64;write_json(self.recipe,recipe)
         with self.assertRaises(ValueError):self.export('bad-toc')
 
+    def test_contents_preview_exports_once_and_resolves_to_its_article(self):
+        entry = self.ledger['entries'][1]
+        preview, target = entry['toc_entry_id'], self.toc[0]['id']
+        source_row = next(r for r in self.accounting['records'] if r['classification'] == 'unlisted-form')
+        source_row['classification'] = source_row['visual_disposition']['classification'] = 'table-of-contents'
+        counts = self.accounting['counts']
+        counts['table-of-contents'] = counts.pop('unlisted-form')
+        write_json(self.inputs/'accounting.json', self.accounting)
+        entry.pop('group_reference')
+        entry.update(classification='contents-cross-reference', target_toc_entry_id=target)
+        evidence = self.inputs/(preview+'.json')
+        write_json(evidence, dict(entry, toc_image=source_row['source_image'],
+                                  target_opening_image=self.articles[target]['pages'][0]['image']))
+        validation = self.inputs/(preview+'-validation.json')
+        proof = dict(heading=pin(self.inputs, evidence.name), target_toc_entry_id=target,
+                     body_owner=False, child_count=0)
+        write_json(validation, proof)
+        entry['cross_reference'] = dict(evidence=pin(self.root, 'inputs/'+evidence.name),
+                                        validation=pin(self.root, 'inputs/'+validation.name))
+        self.ledger.update(group_headings=0, contents_cross_references=1)
+        accounting_pin = pin(self.root, 'inputs/accounting.json')
+        self.ledger['source_accounting']['accounting'] = accounting_pin
+
+        def publish_inputs():
+            write_json(self.inputs/'ledger.json', self.ledger)
+            write_json(self.recipe, dict(read(self.recipe), ledger=pin(self.root, 'inputs/ledger.json'),
+                                         accounting=accounting_pin))
+
+        publish_inputs()
+        out = self.export()
+        package = check_export(out)
+        self.assertEqual(package['counts']['article_packages'], 1)
+        self.assertEqual(package['headings'], [])
+        self.assertEqual(package['contents_cross_references'][0]['target_toc_entry_id'], target)
+        entry['target_toc_entry_id'] = preview
+        publish_inputs()
+        with self.assertRaisesRegex(ValueError, 'target is not a selected article'):
+            self.export('self-reference')
+        entry['target_toc_entry_id'] = target
+        write_json(validation, dict(proof, child_count=1))
+        entry['cross_reference']['validation'] = pin(self.root, 'inputs/'+validation.name)
+        publish_inputs()
+        with self.assertRaisesRegex(ValueError, 'evidence or target differs'):
+            self.export('bad-validation')
+        self.assertFalse((self.root/'bad-validation').exists())
+        evidence.unlink()
+        validation.unlink()
+        self.assertEqual(check_export(out), package)
+
     def test_partial_reading_requires_an_exact_declaration_and_a_gap(self):
         toc_id = self.toc[0]['id']
         article = self.articles[toc_id]

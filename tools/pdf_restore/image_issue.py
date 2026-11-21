@@ -5,6 +5,7 @@ articles produces a partial export with those entries identified.
 """
 import argparse
 from collections import Counter
+from copy import deepcopy
 import json
 from pathlib import Path
 import re
@@ -79,7 +80,7 @@ def validate_accounting(ledger, toc, source, accounting, articles, covers):
     require(ids and len(ids) == len(set(ids)) and [e['toc_entry_id'] for e in entries] == ids,
             'Canonical TOC coverage/order differs')
     require(all(t['issue_id'] == issue_id for t in toc), 'Foreign canonical TOC entry')
-    article_ids, headings, partial_ids = [], [], []
+    article_ids, headings, partial_ids, cross_references = [], [], [], []
     owners = {}
     pages = source['pages']
     by_index = {p['source_index']:p for p in pages}
@@ -100,6 +101,14 @@ def validate_accounting(ledger, toc, source, accounting, articles, covers):
         require(e['title'] == t['title_candidate'] and e['parent_id'] == t['parent_id'],
                 'Canonical title/parent differs')
         require(e['parent_id'] is None or e['parent_id'] in ids, 'Unknown canonical parent')
+        if e['classification'] == 'contents-cross-reference':
+            require(e['body_owner'] is False and e['availability'] == 'not-applicable' and
+                    e.get('restoration') is None and 'package' not in e and
+                    not e['child_toc_entry_ids'] and not any(row['parent_id'] == t['id'] for row in toc),
+                    'Contents cross-reference acquired ownership or children')
+            require(e['target_toc_entry_id'] in articles, 'Contents cross-reference target is not a selected article')
+            cross_references.append(e['toc_entry_id'])
+            continue
         if e['classification'] == 'group-heading':
             require(e['body_owner'] is False and e['availability'] == 'not-applicable' and
                     e.get('restoration') is None and 'package' not in e and
@@ -135,6 +144,7 @@ def validate_accounting(ledger, toc, source, accounting, articles, covers):
     require(ledger.get('partial_article_ids', []) == partial_ids, 'Partial article declaration differs')
     require(ledger['canonical_identities'] == len(toc) and ledger['readable_articles'] == len(article_ids) - len(partial_ids) and
             ledger['group_headings'] == len(headings) and ledger['partial_articles'] == len(partial_ids) and
+            ledger.get('contents_cross_references', 0) == len(cross_references) and
             ledger['identitiesAwaitingDisposition'] == 0, 'Canonical outcome counts differ')
     require(covers['issue_id'] == issue_id and covers['availability'] == 'complete' and
             same_bytes(covers['source'], accounting['source_descriptor']) and
@@ -186,9 +196,12 @@ def validate_accounting(ledger, toc, source, accounting, articles, covers):
     require(len({g['id'] for g in accounting['groups']}) == len(accounting['groups']) and
             {g['id']:g['source_indices'] for g in accounting['groups']} == expected_groups and
             all(g['relationship'] for g in accounting['groups']), 'Source grouping differs')
-    return dict(canonical_identities=len(toc), article_packages=len(article_ids), group_headings=len(headings),
+    counts = dict(canonical_identities=len(toc), article_packages=len(article_ids), group_headings=len(headings),
                 source_images=len(pages), selected_article_source_images=len(owners), cover_faces=len(cover_faces),
                 other_source_images=len(others), source_classifications=accounting['counts'])
+    if cross_references:
+        counts['contents_cross_references'] = len(cross_references)
+    return counts
 
 
 def projection(ledger, accounting, articles, counts):
@@ -210,9 +223,18 @@ def projection(ledger, accounting, articles, counts):
             result['articles'].append(dict(toc_entry_id=id, article_id=a['id'],
                 path='articles/' + id + '/article.json', original_manifest=e['package']['manifest']))
         else:
-            result['headings'].append(dict(toc_entry_id=id,body_owner=False,
-                evidence='headings/' + id + '.json', validation='headings/' + id + '-validation.json',
-                original_evidence=e['group_reference']['evidence'],original_validation=e['group_reference']['validation']))
+            if e['classification'] == 'group-heading':
+                folder, records, reference = 'headings', result['headings'], e['group_reference']
+                item = dict(toc_entry_id=id, body_owner=False)
+            else:
+                folder = 'cross-references'
+                records = result.setdefault('contents_cross_references', [])
+                reference = e['cross_reference']
+                item = dict(toc_entry_id=id, body_owner=False, target_toc_entry_id=e['target_toc_entry_id'])
+            for key, suffix in [('evidence', '.json'), ('validation', '-validation.json')]:
+                item[key] = f'{folder}/{id}{suffix}'
+            item.update(original_evidence=reference['evidence'], original_validation=reference['validation'])
+            records.append(item)
     result['covers'] = dict(path='covers/cover-set.json',original_manifest=ledger['cover_set']['manifest'])
     for row in accounting['records']:
         if row['classification'] in OTHER_V2:
@@ -232,6 +254,17 @@ def issue_schema(package):
             'type': 'array', 'items': schema['properties']['id'], 'minItems': 1, 'uniqueItems': True,
         }
         schema['required'].append('partial_article_ids')
+    if package.get('contents_cross_references'):
+        schema['$id'] = schema['$id'].replace('.schema.json', '-cross-references.schema.json')
+        references = deepcopy(schema['properties']['headings'])
+        references['minItems'] = 1
+        references['items']['properties']['target_toc_entry_id'] = schema['properties']['id']
+        references['items']['required'].append('target_toc_entry_id')
+        schema['properties']['contents_cross_references'] = references
+        schema['required'].append('contents_cross_references')
+        counts = schema['properties']['counts']
+        counts['properties']['contents_cross_references'] = {'type': 'integer', 'minimum': 1}
+        counts['required'].append('contents_cross_references')
     return schema
 
 
@@ -273,9 +306,10 @@ def check_export(output):
     toc = toc_rows(output/'toc.jsonl',package['issue_id'])
     counts = validate_accounting(ledger,toc,source,accounting,articles,covers)
     require(package == projection(ledger,accounting,articles,counts), 'Issue component projection differs')
-    for item in package['headings']:
+    for item in navigation_records(package):
         for key in ('evidence','validation'):
-            p = safe_path(output,item[key]); require(same_bytes(pin(output,item[key]),item['original_' + key]), 'Heading evidence differs')
+            safe_path(output,item[key])
+            require(same_bytes(pin(output,item[key]),item['original_' + key]), 'Navigation evidence differs')
             expected.add(item[key])
         outcome = read(output/item['evidence'])
         entry = next(e for e in ledger['entries'] if e['toc_entry_id']==item['toc_entry_id'])
@@ -283,6 +317,17 @@ def check_export(output):
                 outcome['body_owner'] is False and outcome['restoration'] is None and
                 outcome['title']==entry['title'] and outcome['parent_id']==entry['parent_id'] and
                 outcome['child_toc_entry_ids']==entry['child_toc_entry_ids'], 'Heading outcome/context differs')
+        if entry['classification'] == 'contents-cross-reference':
+            target = item['target_toc_entry_id']
+            validation = read(output/item['validation'])
+            require(outcome['classification'] == entry['classification'] and
+                    outcome['target_toc_entry_id'] == validation['target_toc_entry_id'] == target and
+                    outcome['target_opening_image'] == articles[target]['pages'][0]['image'] and
+                    any(row['classification'] == 'table-of-contents' and row['source_image'] == outcome['toc_image']
+                        for row in accounting['records']) and
+                    validation['body_owner'] is False and validation['child_count'] == 0 and
+                    validation['heading'] == pin((output/item['evidence']).parent, Path(item['evidence']).name),
+                    'Contents cross-reference evidence or target differs')
     page_lookup = {p['source_index']:p for p in source['pages']}
     for item in package['other_sources']:
         path = checked(output,item['asset']); expected.add(item['asset']['path'])
@@ -295,6 +340,10 @@ def check_export(output):
     require(manifest['id']==package['id'] and manifest['issue_id']==package['issue_id'] and
             manifest['availability']==package['availability'], 'Issue manifest identity/outcome differs')
     return package
+
+
+def navigation_records(package):
+    return [*package['headings'], *package.get('contents_cross_references', [])]
 
 
 def build(recipe_path, output, root=ROOT):
@@ -335,7 +384,7 @@ def build(recipe_path, output, root=ROOT):
         for row in accounting['records']:
             if 'visual_disposition' in row:
                 extra_inputs.append(checked(root, row['visual_disposition']['review_evidence']))
-    for item in package['headings']:
+    for item in navigation_records(package):
         for key in ('evidence','validation'):extra_inputs.append(checked(root,item['original_'+key]))
     require(not any(output == p or (p.is_dir() and output.is_relative_to(p)) or p.is_relative_to(output)
                     for p in extra_inputs), 'Issue output overlaps inputs')
@@ -344,7 +393,7 @@ def build(recipe_path, output, root=ROOT):
         stage = Path(temporary)/'issue';stage.mkdir()
         for id,folder in folders.items():shutil.copytree(folder,stage/'articles'/id)
         shutil.copytree(cover_folder,stage/'covers')
-        for item in package['headings']:
+        for item in navigation_records(package):
             for key in ('evidence','validation'):
                 target=stage/item[key];target.parent.mkdir(parents=True,exist_ok=True)
                 shutil.copyfile(checked(root,item['original_'+key]),target)
@@ -354,7 +403,7 @@ def build(recipe_path, output, root=ROOT):
         for key,name in [('source','source.json'),('ledger','ledger.json'),('toc','toc.jsonl'),('accounting','source-accounting.json')]:
             shutil.copyfile(inputs[key],stage/name)
         shutil.copyfile(recipe_path,stage/'recipe.json')
-        if package['availability'] == 'partial':
+        if package['availability'] == 'partial' or package.get('contents_cross_references'):
             write_json(stage/'schema.json',schema)
         else:
             shutil.copyfile(SCHEMA,stage/'schema.json')
