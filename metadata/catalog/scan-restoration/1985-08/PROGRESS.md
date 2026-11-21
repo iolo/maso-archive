@@ -46,3 +46,5 @@ Page 196 advertises July and August Apple program diskettes at 6,000 won each. T
 ## Title leaf and subscription mailer
 
 The [title leaf](unlisted-021.json) identifies the August volume as VOL.22. The [subscription mailer](subscription-mailer.json) on pages 253–254 has seventeen mapped panels. Both sides retain their own reference scans, including the rotated questionnaire and subscription instructions.
+
+Read the shared-page advertisements for the [Apple Writer II book](unlisted-027.json), [computer bookshop](unlisted-145.json), [July and August program diskettes](unlisted-196.json) and [Computer Vision anniversary volume](unlisted-207.json). Their region maps distinguish the advertisements from the neighboring listings.
