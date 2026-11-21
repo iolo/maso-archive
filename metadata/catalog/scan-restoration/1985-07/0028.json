@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-07/packages/whole-issue/0028.json",
+    "sha256": "9250b8f1b7f113ece5243fb53a428b93fc7e4b6528e2830802185dc85244a219",
+    "bytes": 26538
+  },
+  "title": "대일 한글카드 시스템",
+  "toc_entry_id": "maso-1985-07-toc-0028",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-07/restoration/whole-issue/articles/0028/map.json",
+    "sha256": "524b59e6c4a4478f0c508138fcc222da160045724b435343eebe1e40aee5fc41",
+    "bytes": 19909
+  },
+  "reading": {
+    "path": "archive/scans/1985-07/restoration/whole-issue/articles/0028/reading.json",
+    "sha256": "915dec16f94ae78016ead13a998a20da132e32407ba0838c0474888ec0f4f47b",
+    "bytes": 38157
+  },
+  "native_manifest_sha256": "b38407a71a5093c94620b568bbc0382b9f915b7d07f2ac935b777a38ff01a656",
+  "independent_matching_files": 118
+}
