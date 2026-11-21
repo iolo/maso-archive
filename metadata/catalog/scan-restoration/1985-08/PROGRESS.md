@@ -39,6 +39,7 @@ Verified the [August source inventory](inventory.json) against the cleanup hashe
 | [0010](0010.json) | 수치 해석 | 104–114 | Read the matrix examples, four diagrams, and BASIC and Fortran LINEQ listings. Checked both sample solutions against all seven equations. Fortran printer line 68 ends inside an expression. | 185 |
 | [0002](0002.json) | 특집 II : SPC-1000 IOCS 분석 | 77–88 | Read all 24 BASIC examples, their printed runs, five tables and four diagrams. The outline advertises a concluding section, but the text ends with listing 24 before the cooling-fan advertisement. | 496 |
 | [0004](0004.json) | 특별부록 : 전국 퍼스날 컴퓨터 경진대회 : 고등학교부 본선문제 해설 | 216–235 | Read six first-round problems, five second-round problems and their five MSX variants. Verified the printed magic square sums to 65 across every row, column and diagonal, and counted all 100 pattern DATA values. | 440 |
+| [0006](0006.json) | 긴급입수 : 마이크로 로봇 「고추2호의 제작」 | 115–146 | Transcribed the complete printed MAIN.MAC (1–1326) and SHORT.MAC (1–247), development transcripts, hardware diagrams, software flowcharts and international competition rules. The authors explicitly direct readers to a separately distributed disk for omitted routines. The bookshop on page 145 has a separate disposition. | 293 |
 
 ## Four cover faces
 

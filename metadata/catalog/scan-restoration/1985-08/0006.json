@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-08/packages/whole-issue/0006.json",
+    "sha256": "677f73828d1cf01bb08d94f11b0e8dbad85e21af45026176db572b26fd83dee2",
+    "bytes": 74099
+  },
+  "title": "긴급입수 : 마이크로 로봇 「고추2호의 제작」",
+  "toc_entry_id": "maso-1985-08-toc-0006",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-08/restoration/whole-issue/articles/0006/map.json",
+    "sha256": "16e29eefa5cb6fe8e71d34a54b6cbac3def7adaf7caaf0536ab5379e8dbef4f4",
+    "bytes": 71876
+  },
+  "reading": {
+    "path": "archive/scans/1985-08/restoration/whole-issue/articles/0006/reading.json",
+    "sha256": "b0886a2a35a0a8c04a6e66ee39ddc7845641a37b07fdab8fad755fcbee09670a",
+    "bytes": 198880
+  },
+  "native_manifest_sha256": "f687ecc14bf4f0da23aa490f3358c4cddf03b08571c298f7745fb9a0b2a3c52e",
+  "independent_matching_files": 293
+}
