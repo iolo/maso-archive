@@ -31,6 +31,7 @@ Verified the [August source inventory](inventory.json) against the cleanup hashe
 | [0009](0009.json) | 실전 기계어(1) | 98–102 | Checked all five lesson pages, both labeled diagrams and all 96 dump bytes. The first row totals 0x488 as printed. | 175 |
 | [0008](0008.json) | CP/M의 진수(4) | 90–96 | Checked four assembly listings and four DDT examples. The eleven entered bytes match the displayed record. Preserved discrepancies in the random-read example. | 253 |
 | [0011](0011.json) | 여름특별컬럼 : 로드런너 III | 176–184 | Read the timing charts, all illustrated game panels and the cross-page captions. Kept the separate bookshop advertisement outside the article. | 154 |
+| [0032](0032.json) | 복덕방 | 237–242 | Transcribed the classified notices and submission rules, and joined the interrupted notices across columns and pages. | 89 |
 
 ## Four cover faces
 
