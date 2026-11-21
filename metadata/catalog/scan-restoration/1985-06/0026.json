@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-06/packages/whole-issue/0026.json",
+    "sha256": "14b8afdc38d3544c2b00671ccaf6ef54bdb35be52959eef104824cca7346310a",
+    "bytes": 17719
+  },
+  "title": "그림속에 멋진 글씨를",
+  "toc_entry_id": "maso-1985-06-toc-0026",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/articles/0026/map.json",
+    "sha256": "19fac548fdbf3da353d1216b590147ef9185cd7cf4537382f3a2d55bdbb1339f",
+    "bytes": 10595
+  },
+  "reading": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/articles/0026/reading.json",
+    "sha256": "6df08c46c4f3b93cc4aa13b5e67e7d9bbb76a4863818c762c93de7a654518bee",
+    "bytes": 10025
+  },
+  "native_manifest_sha256": "ff2eceaff464f576ed0a7b6422dd728089d19f9c049fa74173d9cfaebb9eba77",
+  "independent_matching_files": 82
+}
