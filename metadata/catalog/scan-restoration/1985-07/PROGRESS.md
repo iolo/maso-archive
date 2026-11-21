@@ -14,3 +14,4 @@ The [July cover set](covers.json) preserves the four faces, the spine strips, an
 
 | TOC | Catalog title | Pages | Review result | Rebuilt files |
 | --- | --- | --- | --- | ---: |
+| [0006](0006.json) | 편집자 노트 | 22 | Read the headline and five editorial paragraphs, including the four C key symbols and the 8087 example. | 28 |
