@@ -8,3 +8,4 @@ Verified the [August source inventory](inventory.json) against the cleanup hashe
 
 | TOC | Catalog title | Pages | Review result | Rebuilt files |
 | --- | --- | --- | --- | ---: |
+| [0026](0026.json) | 편집자 노트 | 22 | Read the editorial on Hangul systems across all three columns. | 28 |
