@@ -18,6 +18,7 @@ Verified the [August source inventory](inventory.json) against the cleanup hashe
 | [0018](0018.json) | MSX용 시계 | 45–46 | Read the MSX clock article, seven memory locations, version notes and fifteen program lines on the shared pages. | 39 |
 | [0019](0019.json) | USR함수 사용법 | 46–47 | Read both USR examples and verified all eleven BASIC DATA bytes against the disassembly. | 46 |
 | [0014](0014.json) | 인터프리터를 램으로 옮기자 | 32–33 | Read all eighteen program lines, before-and-after slot diagrams, port table and explanatory annotations. | 55 |
+| [0015](0015.json) | FORMAT | 34–36 | Read the letters, all 32 BASIC lines, the listing annotations and five sets of printed output. | 59 |
 
 ## Four cover faces
 
