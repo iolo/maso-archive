@@ -29,3 +29,7 @@ Located all 33 article extents on 216 numbered pages. Pages 45 and 46 each carry
 ## Printed contents and navigation headings
 
 Read the [August contents spread](contents-page.json) on pages 18–19, including the staff credits, five feature descriptions and all 33 printed article references. Each reference agrees with its located opening. The [six headings](headings.json) point to their child entries.
+
+## Recurring advertisements and notices
+
+Compared seventeen August advertisements, notices and shared panels against their July printings and mapped the matching regions onto the August scans. Page 13 adds Hangul system copy and changes the dealer list, page 89 adds a JJ card offer, and page 103 adds terminal-card dealers. Each page has its own evidence receipt.
