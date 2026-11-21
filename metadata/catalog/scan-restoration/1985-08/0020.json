@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-08/packages/whole-issue/0020.json",
+    "sha256": "beff8222b7b0b4f7484dbfb80fd5e9ffd949ee521ed380df68f5be377ffbc0b3",
+    "bytes": 54195
+  },
+  "title": "유틸리티 : 램 도스",
+  "toc_entry_id": "maso-1985-08-toc-0020",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-08/restoration/whole-issue/articles/0020/map.json",
+    "sha256": "21adbc0c0926fe5cb7bac31fcc5b3091919745208e120f0b6bacd4cb7f3519c3",
+    "bytes": 29837
+  },
+  "reading": {
+    "path": "archive/scans/1985-08/restoration/whole-issue/articles/0020/reading.json",
+    "sha256": "f03777fe37ead0c312f62be7e92a2bebcf36bd805d29d44653e3c043f42dbc73",
+    "bytes": 64422
+  },
+  "native_manifest_sha256": "255a793ff486fa262f4c9c5a52a4fcf3d7475106d455cd36c524d832136c12f6",
+  "independent_matching_files": 229
+}
