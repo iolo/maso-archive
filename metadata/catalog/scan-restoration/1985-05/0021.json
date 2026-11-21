@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-05/packages/whole-issue/0021.json",
+    "sha256": "14e8b078cacb4d71e438ec4caa593b0fa52cb6ab40e33cfc138134a36a694a26",
+    "bytes": 10596
+  },
+  "title": "긴 기계어 프로그램의 세이브방법",
+  "toc_entry_id": "maso-1985-05-toc-0021",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0021/map.json",
+    "sha256": "24ac2654b4671f1cf4c4053c2481b1f1dbb56da3dcb17a4b9dd1b898b69a52ac",
+    "bytes": 6243
+  },
+  "reading": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0021/reading.json",
+    "sha256": "6634690a58c1c99115d0ba63b0392ffb1264a56eeeef8dc3b0b14e41db029235",
+    "bytes": 9658
+  },
+  "native_manifest_sha256": "1957c252ace7630fad7f3d85ece38d003e1346b2015f62f3fb2995fc567d9585",
+  "independent_matching_files": 48
+}
