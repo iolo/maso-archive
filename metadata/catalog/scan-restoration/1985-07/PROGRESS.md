@@ -30,6 +30,7 @@ The [July cover set](covers.json) preserves the four faces, the spine strips, an
 | [0029](0029.json) | JJ 한영 터미널 | 69–73 | Read all key positions, both halves of the conversion table and the software compatibility matrix. Checked the RKR → BBB → 각 example against the source. | 87 |
 | [0030](0030.json) | HANIT·D | 74–77 | Read all 22 Help commands, all 14 printed VRAM rows and the nine BOOT.COM instructions. Preserved the different line coordinates printed in the prose and on the Help screen. | 92 |
 | [0040](0040.json) | 인베이더 38 | 215–225 | Checked 145 BASIC lines, 38 pattern drawings, two address tables, and 832 hex rows. Partial for a damaged byte at EF98 (08 inferred from the checksum) and the absent BD68 checksum. | 192 |
+| [0017](0017.json) | 화면 프린트 | 36–37 | Retained the example line breaks and checked the routine from 0300 to 0322. The listing compares with A2 even though the prose gives 42 for the quotation mark. | 56 |
 
 ## Printed contents and navigation
 

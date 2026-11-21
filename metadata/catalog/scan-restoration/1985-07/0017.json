@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-07/packages/whole-issue/0017.json",
+    "sha256": "7875124ad2b33a520d6a6d46ba90071dc53d9f089e7f27812decc6f415a1e2f0",
+    "bytes": 12099
+  },
+  "title": "화면 프린트",
+  "toc_entry_id": "maso-1985-07-toc-0017",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-07/restoration/whole-issue/articles/0017/map.json",
+    "sha256": "399e74e6908af5e17d1858cb54e3989e7b1452e2c3587360896149ecc5e7bc9f",
+    "bytes": 7493
+  },
+  "reading": {
+    "path": "archive/scans/1985-07/restoration/whole-issue/articles/0017/reading.json",
+    "sha256": "136a284411291ff8ee2c74bb91face2f6f587f50c4def86cbc3dbb7c8c0a2a64",
+    "bytes": 12978
+  },
+  "native_manifest_sha256": "9846d0fb40b34db3236aa3163144a331fb9d398c6c0a81654eab67246f2d058a",
+  "independent_matching_files": 56
+}
