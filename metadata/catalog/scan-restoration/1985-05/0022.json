@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-05/packages/whole-issue/0022.json",
+    "sha256": "66a2918097b27537e7cb503b7d6ffca6f0607bf40111f80921852a44caf0ecfd",
+    "bytes": 12957
+  },
+  "title": "기계어 체크썸",
+  "toc_entry_id": "maso-1985-05-toc-0022",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0022/map.json",
+    "sha256": "f5ef65a4a2de0438aa369ff260b564f6d0312f861164003ac258fea32553e6cc",
+    "bytes": 7500
+  },
+  "reading": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0022/reading.json",
+    "sha256": "00c0b81148522d712cde6b56c844f739b3e74bcff70dfb5fd5311978140a4f4c",
+    "bytes": 20318
+  },
+  "native_manifest_sha256": "6e836e26b1277be607ef5776eb55d2a6020e589583571b27e689526c796ec69a",
+  "independent_matching_files": 57
+}
