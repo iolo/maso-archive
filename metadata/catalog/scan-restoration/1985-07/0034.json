@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-07/packages/whole-issue/0034.json",
+    "sha256": "6305f4dc6aab219288fafe2c9c723546c77b5b4fa09b52a90d3c920767d65834",
+    "bytes": 39383
+  },
+  "title": "그래픽의 세계 : 애플그래픽의 확장(2) 원",
+  "toc_entry_id": "maso-1985-07-toc-0034",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-07/restoration/whole-issue/articles/0034/map.json",
+    "sha256": "3914ece28ae3855b15a611cef12413353a836ff8497def30ee0013b5540bb4f1",
+    "bytes": 31220
+  },
+  "reading": {
+    "path": "archive/scans/1985-07/restoration/whole-issue/articles/0034/reading.json",
+    "sha256": "09063a408251437d7360f643f8f3c656389ab034a86a1dbfb0e6ccb529f410e9",
+    "bytes": 59972
+  },
+  "native_manifest_sha256": "65ea7d0ce1c91153c159fcd55e89ea840b3c05bda2247249f7e7e240f5ced270",
+  "independent_matching_files": 171
+}
