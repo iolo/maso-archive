@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-07/packages/whole-issue/0030.json",
+    "sha256": "8fa26ef91509f94374624d3f8a4ae2c721f8b791e896aac71d19fe6b0af61fa0",
+    "bytes": 21384
+  },
+  "title": "HANIT·D",
+  "toc_entry_id": "maso-1985-07-toc-0030",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-07/restoration/whole-issue/articles/0030/map.json",
+    "sha256": "e9052d7f791e463cbddf6be96ade626ad4db3901f32c2c74c453133835cb1644",
+    "bytes": 12967
+  },
+  "reading": {
+    "path": "archive/scans/1985-07/restoration/whole-issue/articles/0030/reading.json",
+    "sha256": "ac616c6b97a2d51a65af20c53cf529a917b5761720b923ef058d4a671045b6d8",
+    "bytes": 31090
+  },
+  "native_manifest_sha256": "646470bdc55725a664c98dc3896622d618e21649d82a6ec512cb5c459f6f9fa0",
+  "independent_matching_files": 92
+}
