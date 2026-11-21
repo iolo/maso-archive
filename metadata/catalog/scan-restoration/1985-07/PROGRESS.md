@@ -51,6 +51,7 @@ The [July cover set](covers.json) preserves the four faces, the spine strips, an
 | [0033](0033.json) | 교사가 제작한 성적처리 프로그램 : PEEK·POKE 성적처리 프로그램 | 85–101 | Restored both 94-line ranking programs and the 249-line printer program. Transcribed the four printed reports, including the fourteen sample students and twenty subject summaries. Printer glyphs have visual Unicode equivalents. | 141 |
 | [0004](0004.json) | 특별부록 : 제1,2회 전국퍼스널 컴퓨터 경진대회 : 중학교부 본선문제 해설 | 253–267 | Read the six first-contest problems and five second-contest problems, their diagrams and worked results. The package preserves all 21 BASIC listings, including the three machine-specific versions of each second-contest answer. The national robot competition notice on page 267 has its own record. | 290 |
 | [0002](0002.json) | 특집 II : SPC-1000의 IOCS 분석 | 143–160 | Read the keyboard and PSG explanations and all four BASIC examples. Checked the 1,050 numbered assembler lines against their addresses and object bytes, retaining the four printed relative-branch discrepancies. | 221 |
+| [0001](0001.json) | 특집 I : MSX의 모든 것 | 113–141 | Read all 29 pages, including 105 dispatch addresses and the 168-line clock listing. Three clock bytes differ from the printed mnemonics. Partial for three faint low-byte operands in the cassette example on page 134. | 528 |
 
 ## Printed contents and navigation
 

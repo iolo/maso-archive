@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-07/packages/whole-issue/0001.json",
+    "sha256": "da94c5b53ba5a81808f84b34e2490d042c879f79432f7a520390928ba36fc3c4",
+    "bytes": 119229
+  },
+  "title": "특집 I : MSX의 모든 것",
+  "toc_entry_id": "maso-1985-07-toc-0001",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-07/restoration/whole-issue/articles/0001/map.json",
+    "sha256": "07c914f5dab9ca54e7dfc68293a41fe30047e6f300d41ede814efd6ab385c6fe",
+    "bytes": 114515
+  },
+  "reading": {
+    "path": "archive/scans/1985-07/restoration/whole-issue/articles/0001/reading.json",
+    "sha256": "daa28e85886e7ec3c76b374e33699b4b94ba2ff283b3b29672e19ed1cf7148b2",
+    "bytes": 190224
+  },
+  "native_manifest_sha256": "f385928988ae2e7701ecb4b00a6d3ee5a331d30632b671b70c1a537b17888372",
+  "independent_matching_files": 528
+}
