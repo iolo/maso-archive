@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-07/packages/whole-issue/0040.json",
+    "sha256": "fb798ad2ee94435f507b6c41b20d79578e533d7f4d9e6a66c1da2d466283dc07",
+    "bytes": 47391
+  },
+  "title": "인베이더 38",
+  "toc_entry_id": "maso-1985-07-toc-0040",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-07/restoration/whole-issue/articles/0040/map.json",
+    "sha256": "44d39c57c45af2fa435c928b0da432f623f0f913a66cd8b1a2635ff1215fc61b",
+    "bytes": 29628
+  },
+  "reading": {
+    "path": "archive/scans/1985-07/restoration/whole-issue/articles/0040/reading.json",
+    "sha256": "03c9a0d7e330e529757a904499c26ed4ad1549312bbaee489e9ec2f6fd59bbed",
+    "bytes": 95944
+  },
+  "native_manifest_sha256": "8df9fddd063bb28eeef49774f11674868d277a98d3b6da3022277bb984f9db42",
+  "independent_matching_files": 192
+}
