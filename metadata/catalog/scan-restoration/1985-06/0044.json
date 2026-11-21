@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-06/packages/whole-issue/0044.json",
+    "sha256": "1290fc081cb55420c2bf865de4657b0f031e29e6b58cfe94edb7762231ba0bb9",
+    "bytes": 47458
+  },
+  "title": "TOILER ADVENTURE",
+  "toc_entry_id": "maso-1985-06-toc-0044",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/articles/0044/map.json",
+    "sha256": "645bea424f7fbd7a3e366da2a0cb5aa19bede9188dabf8f2759d801df5f354a1",
+    "bytes": 29551
+  },
+  "reading": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/articles/0044/reading.json",
+    "sha256": "d352386df8f956918f9b57381040dd1e4cb8cb5d0e5847e78a788cd00bc28d4a",
+    "bytes": 130747
+  },
+  "native_manifest_sha256": "742491352b41780458054580538369ee8f6086e9450910835d6c1cff307b045e",
+  "independent_matching_files": 180
+}
