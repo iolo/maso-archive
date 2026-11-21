@@ -11,3 +11,4 @@ The ledger associates 229 distinct numbered pages with articles. The image-proce
 | [0013](0013.json) | 게시판 | 251 | Checked the bulletin illustration and all four notices, including the postponed columns and source-list distribution. | 13 |
 | [0014](0014.json) | 광고 색인 | 252 | Read all 22 advertiser entries, including the two-page Cloud advertisement and three cover references. | 20 |
 | [0015](0015.json) | 편집후기 | 252 | Restored all five signed editorial notes and the desk illustration. Checked the three Chinese-character signatures and the production arithmetic. | 21 |
+| [0033](0033.json) | 공모총평 | 133 | Checked the 20 submissions stated in the commentary, the top award, and all six selected games and their platforms. | 28 |
