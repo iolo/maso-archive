@@ -19,6 +19,7 @@ Verified the [August source inventory](inventory.json) against the cleanup hashe
 | [0019](0019.json) | USR함수 사용법 | 46–47 | Read both USR examples and verified all eleven BASIC DATA bytes against the disassembly. | 46 |
 | [0014](0014.json) | 인터프리터를 램으로 옮기자 | 32–33 | Read all eighteen program lines, before-and-after slot diagrams, port table and explanatory annotations. | 55 |
 | [0015](0015.json) | FORMAT | 34–36 | Read the letters, all 32 BASIC lines, the listing annotations and five sets of printed output. | 59 |
+| [0037](0037.json) | ME RUN ME | 186–196 | Both listings are transcribed. All 1,437 complete printed checksums agree, and the final single-digit checksum is preserved as printed. | 177 |
 
 ## Four cover faces
 

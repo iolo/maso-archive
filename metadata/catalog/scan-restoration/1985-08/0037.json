@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-08/packages/whole-issue/0037.json",
+    "sha256": "0867143a6bd66f3f733bf6453935d4d78ef66efbfe430b26e85831b5b704596f",
+    "bytes": 45552
+  },
+  "title": "ME RUN ME",
+  "toc_entry_id": "maso-1985-08-toc-0037",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-08/restoration/whole-issue/articles/0037/map.json",
+    "sha256": "f355793a608eeafdca56a9149641efeedbdfd53f993c9b69ee4cc4aabad49335",
+    "bytes": 25042
+  },
+  "reading": {
+    "path": "archive/scans/1985-08/restoration/whole-issue/articles/0037/reading.json",
+    "sha256": "3a7b677a52de7678d14b2d0acc59a00456725e2b8c2ee4352978eab744a996b4",
+    "bytes": 106945
+  },
+  "native_manifest_sha256": "d17972634b3d6776200d4e7a16a175e0f9f417dea733e3de970f03e21d58a738",
+  "independent_matching_files": 177
+}
