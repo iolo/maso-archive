@@ -104,3 +104,18 @@ Linked the [33 non-article numbered pages](unlisted-dispositions.json) to their 
 ## July 1985 volume assembly
 
 The [assembly record](volume-assembly.json) accounts for all four covers and 270 numbered pages. The 47 contents entries resolve to 38 articles and nine section headings. Pages 242 and 268 each belong to two articles. The 33 numbered pages outside articles include 25 advertisement pages, two contents pages, two section dividers, two notice pages and both sides of the subscription form. Forty supplementary readings preserve those materials and panels sharing article pages, alongside the separate contents transcription.
+
+## July 1985 volume verification
+
+Restoration of the supplied July 1985 volume is complete from front cover to back cover. All 270 numbered scans and four cover faces are accounted for. Thirty-two articles are readable and six retain source limitations. These include faint cassette-example operands in the MSX feature, an omitted TGR assembly row, two absent figures in the checksum guide, proprietary printer glyphs in the Daeil Hangul article, torn Lode Runner diagrams and a missing checksum in Invader 38. Each partial article records the affected region and the reading available for volunteer review.
+
+Two volume builds matched byte for byte across 4,779 files. The independent rebuild used a separate crop cache for the 38 articles and rebuilt the four-face cover package. All 24 listing downloads matched their article code blocks. The portable export passed validation with repository access restricted to the export and the two installed article schemas. All eleven volume-export regression tests passed. The [July verification record](../1985-07-whole-issue.json) pins the recipe, manifest and verification evidence.
+
+To reproduce the data export from the repository root, choose a fresh output directory.
+
+```sh
+export PYTHONPATH=.:src
+python3 -m tools.pdf_restore.page_issue archive/scans/1985-07/packages/issue/selection.json
+python3 -m tools.pdf_restore.image_issue --recipe archive/scans/1985-07/packages/issue/recipe.json --output work/scan-restoration/1985-07-whole/fresh-volume
+python3 -m tools.pdf_restore.image_issue --check --output work/scan-restoration/1985-07-whole/fresh-volume
+```
