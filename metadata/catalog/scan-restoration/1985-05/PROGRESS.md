@@ -58,3 +58,9 @@ The [program-tape subscription advertisement on folio 226](unlisted-226.json) re
 The [Sewoon technical bookstore advertisement on folio 149](unlisted-149.json) records the services, location diagram, branch, address and three telephone numbers. Each region falls inside the advertisement boundary excluded from the bit-pattern editor.
 
 The [first transcription pass for 황상철 성적처리 프로그램, folios 74–93](passes/0029-guide-and-first-three.json), maps all 20 pages and preserves reviewed readings for 47 of 83 regions. These include all twelve explanatory sections, the first three listings, and the folio 75 table. Each of its thirteen columns sums to the printed 683. The subsequent [article package](0029.json) incorporates this pass and the remaining listings and sample printouts.
+
+[Advertisement on folio 1](unlisted-001.json). Transcribed the TriGem 20XT and 88 specifications, application lists, sales claims and dealer directory. The pictured systems and printer share a single source region.
+
+[Advertisement on folio 2](unlisted-002.json). Transcribed the Royal computer advertisement, the memory and keyboard specifications of all four pictured models, the manufacturer address and the regional dealer list.
+
+[Advertisement on folio 3](unlisted-003.json). Transcribed the Computer Town sale, service terms, shop hours, address, map labels and mail-in guide coupon. The store illustration and four interior photographs are mapped.
