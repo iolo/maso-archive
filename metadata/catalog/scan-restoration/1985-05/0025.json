@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-05/packages/whole-issue/0025.json",
+    "sha256": "31fabe933a5b15de4e248ecdf80d4d8c0ac07ae172014edf07f7a3e797599497",
+    "bytes": 32969
+  },
+  "title": "슈퍼 코맨드",
+  "toc_entry_id": "maso-1985-05-toc-0025",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0025/map.json",
+    "sha256": "a690416eab04b1b9fe960bc3b5c455f723eedba4c320dd46670a973085443e13",
+    "bytes": 22347
+  },
+  "reading": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0025/reading.json",
+    "sha256": "71f2ad4651ee4bf62d8c9c7f37fcac0bf269d25411bec1f7481a1049428438b3",
+    "bytes": 35450
+  },
+  "native_manifest_sha256": "188140f5539010e206dd4c98b40e245106ae2cf824376956d546a5be332c3d87",
+  "independent_matching_files": 142
+}

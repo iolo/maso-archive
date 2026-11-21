@@ -23,6 +23,7 @@ The ledger associates 229 distinct numbered pages with articles. The image-proce
 | [0018](0018.json) | 모니터 체크썸 | 30–32 | Read the BASIC loader, all 67 Z80 source lines, both monitor examples, and routine notes. All 76 object bytes and seven example checksums agree. | 87 |
 | [0017](0017.json) | 자동 메뉴 | 27–29 | Checked the text/graphics coordinate diagram, both formulas, and the 15-line BASIC menu. The downloadable listing joins line 60 across the two printed columns. | 90 |
 | [0004](0004.json) | 마이크로 컴퓨터의 새로운 물결2 : LAN | 34–39 | Read all six folios of the LAN interview, including the source credit and summary. Checked the 3B2 reply across the full-page illustration and preserved the repeated clause at the next page turn. | 65 |
+| [0025](0025.json) | 슈퍼 코맨드 | 48–51 | Read all five listings and the Apple/SPC comparison. Independently assembling all 153 printed 6502 instructions reproduced every one of the 335 printed bytes from $9000 through $914E. | 142 |
 
 The [contents transcription](contents-page.json) records both pages, all 45 entries, five feature summaries, staff credits and illustrations. The 37 printed opening folios agree with the catalog. The [eight section headings](headings.json) retain their printed labels, page geometry and links to their child articles.
 
