@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-08/packages/whole-issue/0014.json",
+    "sha256": "c41cec334f38f907e3f66986097d1fffea14e87d118ba7723d494bead7651446",
+    "bytes": 12141
+  },
+  "title": "인터프리터를 램으로 옮기자",
+  "toc_entry_id": "maso-1985-08-toc-0014",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-08/restoration/whole-issue/articles/0014/map.json",
+    "sha256": "172ac2ccfdeb35195bd3fec96c676b4d84170de677abe8f93fd3f79393c6a4b0",
+    "bytes": 8307
+  },
+  "reading": {
+    "path": "archive/scans/1985-08/restoration/whole-issue/articles/0014/reading.json",
+    "sha256": "1cdadba6cbffa90a352b5d599f8c162eca0b658bd6f67454781bbafa0ef313f3",
+    "bytes": 12255
+  },
+  "native_manifest_sha256": "7cfd6e377fefaa6e9b5fb8ed3d740494f9c72e656a372fab733521ac947942bc",
+  "independent_matching_files": 55
+}
