@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-05/packages/whole-issue/0019.json",
+    "sha256": "43c24ca9bf9608909263fccba5c2b8949093b6d76d13840b10f3e039f1e517db",
+    "bytes": 7935
+  },
+  "title": "프로그램이 (한글)키이를 눌러준다",
+  "toc_entry_id": "maso-1985-05-toc-0019",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0019/map.json",
+    "sha256": "7d632a28741faed26ba4d823c87f373f26e98cdd21550cf9055641ccc3924739",
+    "bytes": 4515
+  },
+  "reading": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0019/reading.json",
+    "sha256": "5219f40cef2a4e9120c3342adec5133ad731964baa18009cac469382c75eb1c8",
+    "bytes": 11537
+  },
+  "native_manifest_sha256": "256cdcf1b6112d430a2639fc0fa79cea1f66e25b3dc80bb15e19a2a4f8250510",
+  "independent_matching_files": 37
+}
