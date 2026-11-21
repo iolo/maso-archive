@@ -26,6 +26,7 @@ The ledger associates 229 distinct numbered pages with articles. The image-proce
 | [0025](0025.json) | 슈퍼 코맨드 | 48–51 | Read all five listings and the Apple/SPC comparison. Independently assembling all 153 printed 6502 instructions reproduced every one of the 335 printed bytes from $9000 through $914E. | 142 |
 | [0026](0026.json) | 키보드 디코드 테이블의 활용 | 52–58 | Read all seven sections, both BASIC programs and both Z80 listings. Verified 223 object bytes, all 32 data checksums, and the six keyboard substitutions against the printed tables. | 123 |
 | [0027](0027.json) | 베이직 강좌 : MSX 베이직 | 60–72 | Read all six sections and compared the successive game and graph listings. The folio 68 example screen prints 10.5 for the five scores. Its prose and the later screens correctly give 10.6. Preserved the final listing variants and an unclear win message. | 587 |
+| [0044](0044.json) | 똘이의 어린이날 | 223–225 | Restored the 3D Alien Town game and editorial translation credit. Joined three split lines and checked all 111 BASIC line numbers, 42 branch references and 13 DATA values. | 58 |
 
 The [contents transcription](contents-page.json) records both pages, all 45 entries, five feature summaries, staff credits and illustrations. The 37 printed opening folios agree with the catalog. The [eight section headings](headings.json) retain their printed labels, page geometry and links to their child articles.
 

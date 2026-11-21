@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-05/packages/whole-issue/0044.json",
+    "sha256": "2452fcfd5c1fdd7e4b3a5742c06300954e70e8f8764bfc1e37c568ff282ea6f8",
+    "bytes": 13632
+  },
+  "title": "똘이의 어린이날",
+  "toc_entry_id": "maso-1985-05-toc-0044",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0044/map.json",
+    "sha256": "2b294def05a74ac84dc92c9d015cb5fb8bc66ca7de2ead958c64cea6a1c5c7de",
+    "bytes": 8716
+  },
+  "reading": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0044/reading.json",
+    "sha256": "8f621bc6044c3e76df358eb9bc2854cac84b2a311433b238b33eef66a457cfea",
+    "bytes": 21009
+  },
+  "native_manifest_sha256": "11dfbaac8df06c0558a341dc8566d8a5fa4b9da3632a0786c0e738fd5642fed8",
+  "independent_matching_files": 58
+}
