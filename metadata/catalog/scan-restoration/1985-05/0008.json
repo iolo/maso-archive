@@ -1,7 +1,7 @@
 {
   "article": {
     "path": "archive/scans/1985-05/packages/whole-issue/0008.json",
-    "sha256": "b8c255a84cff1c65f38e6f3c9c4bf8f93af927a3ecb78aad2d0b70b084008cd5",
+    "sha256": "4533b5e9ef05fc232cd5472e1469eab6b8a31769e9538b3720bd3fd437687e61",
     "bytes": 16539
   },
   "title": "언제나 이 컬럼부터 입력이 힘드십니까?",
@@ -15,9 +15,9 @@
   },
   "reading": {
     "path": "archive/scans/1985-05/restoration/whole-issue/articles/0008/reading.json",
-    "sha256": "b81c16720e16cd00cd53d924c20323b8aedb7e5245c38bc032eb1f5a35ba3e3b",
-    "bytes": 16716
+    "sha256": "478bc81c1b093e28e121ac4143619a4bff78dba10013c3e1018cf121d30bb0b7",
+    "bytes": 16832
   },
-  "native_manifest_sha256": "2c168ceb18151b9f696c652da3b3eadf21fe25e3ccd873e393c0702d06a7d972",
+  "native_manifest_sha256": "a746d26f4107b7c84ec63b80697025013971b86da0571be0d91b84a423dfcf4b",
   "independent_matching_files": 73
 }

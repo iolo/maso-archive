@@ -27,3 +27,5 @@ The [contents transcription](contents-page.json) records both pages, all 45 entr
 The [cover package](covers.json) identifies the illustrated May front cover, the SKC diskette and Daewoo peripheral advertisements inside, and the Qnix printer on the back. Selected printed labels have source coordinates. Two independent builds matched across all 11 files.
 
 The [national Micromouse competition notice](notice-111.json) beside the book review on folio 111 has its own transcription and source region. The announcement specifies the June 25 entry deadline and the July 6 competition at Seoul National University.
+
+Folio 31 settles a digit in the SPC-1000 loader on folio 23. Line 920 gives `86` at address `F00A`. Both printed loaders, the glyphs in the assembler output and the `ADD A,(HL)` mnemonic support that reading. The corrected type-in guide passed two builds, including a check of the downloadable listing.
