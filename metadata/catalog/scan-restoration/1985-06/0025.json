@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-06/packages/whole-issue/0025.json",
+    "sha256": "2932ab867ac01ac70bca278b55c086fff390cf85a4a2c1967e761496216ac27a",
+    "bytes": 11256
+  },
+  "title": "MSX 슬로트의 활용",
+  "toc_entry_id": "maso-1985-06-toc-0025",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/articles/0025/map.json",
+    "sha256": "944052f3b51d33d2af8c9920dc6a8524d514bfa6d3cb72214afd76d1a7b05dfa",
+    "bytes": 10583
+  },
+  "reading": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/articles/0025/reading.json",
+    "sha256": "d37b3be0acf16640dea8071918ce51fb6285ce762697b106572c8fc5746d6522",
+    "bytes": 18085
+  },
+  "native_manifest_sha256": "8e46b7f86fec3d832a102714631def932b155b25c108261d410f7626c0ee5528",
+  "independent_matching_files": 56
+}
