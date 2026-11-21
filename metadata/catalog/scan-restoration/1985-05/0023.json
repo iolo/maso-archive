@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-05/packages/whole-issue/0023.json",
+    "sha256": "25890e7fcdc04a9b75fce25eceea0fc2e4733fde8709fdc622fe9fde1df45f98",
+    "bytes": 96500
+  },
+  "title": "고급언어 : 화이트 스미드 C",
+  "toc_entry_id": "maso-1985-05-toc-0023",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0023/map.json",
+    "sha256": "913e2786fdc6d96fd18237367666e1d11a39427d3878795ff5bf0bd567735981",
+    "bytes": 69667
+  },
+  "reading": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0023/reading.json",
+    "sha256": "9b7b111e99322b36a57445cdd6ea0770c8ecf6d012d865d51f27cc5dc5f1b732",
+    "bytes": 157036
+  },
+  "native_manifest_sha256": "60cabf1dad8881b9eb2221034335cc02ad42d09db8a7b17aaef392d522777557",
+  "independent_matching_files": 386
+}
