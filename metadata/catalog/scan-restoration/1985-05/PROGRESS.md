@@ -17,6 +17,7 @@ The ledger associates 229 distinct numbered pages with articles. The image-proce
 | [0031](0031.json) | 서평 : 마이컴 로봇 제작기술 | 110–111 | Read the full robotics book review across the spread. Checked the circuit-part names, costs and bibliographic details, and flagged the future-dated citation. | 36 |
 | [0007](0007.json) | 애독자 광장 | 19–21 | Read all nine signed letters, checked the contest corrections and page joins, and preserved the submission invitation and closing illustration. | 121 |
 | [0008](0008.json) | 언제나 이 컬럼부터 입력이 힘드십니까? | 22–23 | Partial. All three checksum listings were recovered and all 31 Apple row sums match. The text refers to two assembler figures absent from the printed spread. | 73 |
+| [0009](0009.json) | QA | 24–26 | Read all nine signed questions and replies and checked the CGBUF diagram, MLE addresses, and three SPC-1000 command groups. | 98 |
 
 The [contents transcription](contents-page.json) records both pages, all 45 entries, five feature summaries, staff credits and illustrations. The 37 printed opening folios agree with the catalog. The [eight section headings](headings.json) retain their printed labels, page geometry and links to their child articles.
 
