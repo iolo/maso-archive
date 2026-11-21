@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-05/packages/whole-issue/0002.json",
+    "sha256": "61be08b265f4383c06dfbdf1807e484cbfa672496aa179a6b50975c2609f82d0",
+    "bytes": 39625
+  },
+  "title": "이해의 폭을 넓히는 페이지 : 릴레이셔널 DBMS",
+  "toc_entry_id": "maso-1985-05-toc-0002",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0002/map.json",
+    "sha256": "e56d1cba38ff169a5859c2dfd126961ba804a70a1c0077cd1a25d25f84da826a",
+    "bytes": 29872
+  },
+  "reading": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0002/reading.json",
+    "sha256": "cc313a4e23bd253c9e39e84d9ca3517aae3852c637fa647f2edd0cb87d99e5d6",
+    "bytes": 92283
+  },
+  "native_manifest_sha256": "6e133f533cba62f32683b5cb7bb45ab9e5bf2e24173491dfc68503b558649fce",
+  "independent_matching_files": 161
+}
