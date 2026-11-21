@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-07/packages/whole-issue/0022.json",
+    "sha256": "99fee29c1ff806d696a22c135a3bd170d8d85540dab223f457fc93ff431547f2",
+    "bytes": 22589
+  },
+  "title": "한글을 사용한 프로그램의 컴파일",
+  "toc_entry_id": "maso-1985-07-toc-0022",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-07/restoration/whole-issue/articles/0022/map.json",
+    "sha256": "ad7dda9a70687247c72559d924f0d9c86ef5036ca224cee0597603318aa473e5",
+    "bytes": 14659
+  },
+  "reading": {
+    "path": "archive/scans/1985-07/restoration/whole-issue/articles/0022/reading.json",
+    "sha256": "ac127c1aee7239a6d7536290b13e94f058574396a8b1e1b7235632f5cf81a8f7",
+    "bytes": 37940
+  },
+  "native_manifest_sha256": "a53942aa132c63192af9980341cbe3d8880feb79048fdc664de52eb3166e0567",
+  "independent_matching_files": 91
+}
