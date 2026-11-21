@@ -9,3 +9,4 @@ The contents list Modula II twice at folio 78. Entry 0005 is the feature preview
 | [0009](0009.json) | 편집자 노트 | 18 | Restored 지금은 기초를 다질 때, including all seven paragraphs and both differentiation examples. | 24 |
 | [0015](0015.json) | 디버깅 룸 | 253 | Read all eight May errata rows, including the $910F byte correction and the Music Card address range. | 18 |
 | [0016](0016.json) | 게시판 | 253 | Checked the three notices, eight Apple disk titles and twelve tape entries in three platform groups. | 21 |
+| [0017](0017.json) | 광고 색인 | 260 | Checked 23 advertiser rows and 24 printed references, including the three cover references. | 20 |
