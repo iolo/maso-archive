@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-07/packages/whole-issue/0025.json",
+    "sha256": "46013cb53381f91ff2f4efa1f1a283d3e2117554da209070db64fa6ccabda3be",
+    "bytes": 23069
+  },
+  "title": "애독자가 지정한 테마 : 도스툴키트 어셈블러(2)",
+  "toc_entry_id": "maso-1985-07-toc-0025",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-07/restoration/whole-issue/articles/0025/map.json",
+    "sha256": "0d171d2f8cdaf06285d7f5b033a8c8255a1f59e19cf1096812f3556a618ef70a",
+    "bytes": 13485
+  },
+  "reading": {
+    "path": "archive/scans/1985-07/restoration/whole-issue/articles/0025/reading.json",
+    "sha256": "dbff47d19780434fc92109a1ba55ea6d1ad1ee89361406550fc049af1bbb6478",
+    "bytes": 36215
+  },
+  "native_manifest_sha256": "fff0d938ca569ee7dea9cbc91fb6822c8ad3505373316b09d601fccc5f23d7b2",
+  "independent_matching_files": 98
+}
