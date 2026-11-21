@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-08/packages/whole-issue/0008.json",
+    "sha256": "ea9b1701d7ad4706f9387a33ac1c34f70cc545be76aed80595b29b2d51f4dcb9",
+    "bytes": 59575
+  },
+  "title": "CP/M의 진수(4)",
+  "toc_entry_id": "maso-1985-08-toc-0008",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-08/restoration/whole-issue/articles/0008/map.json",
+    "sha256": "99cc8e637f4ca003cb656cfa08789fa46d2fcf1dd0d2a165d4c6ab67ceef30a3",
+    "bytes": 30805
+  },
+  "reading": {
+    "path": "archive/scans/1985-08/restoration/whole-issue/articles/0008/reading.json",
+    "sha256": "11e5689898ae874bf1dc5236a00a70ad3789d5b7732cd483d5d3928ca4d09535",
+    "bytes": 69488
+  },
+  "native_manifest_sha256": "6a908aa62d9a3d625d84f6c8aafeed2c159284141b30572275cc72d650eb0e32",
+  "independent_matching_files": 253
+}
