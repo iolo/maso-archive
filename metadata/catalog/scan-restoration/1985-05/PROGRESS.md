@@ -119,3 +119,18 @@ The [first transcription pass for 황상철 성적처리 프로그램, folios 74
 ## May 1985 volume assembly
 
 The [component selection and source accounting](volume-assembly.json) bind all 37 checked articles, eight headings and four cover faces. Each of the 25 numbered scans outside the articles has a source-backed disposition. Both contents pages and all 32 supplementary transcriptions are embedded in the accounting, including the shared-page panels and two-sided subscription mailer. Folios 251 and 252 each retain both article owners.
+
+## May 1985 volume verification
+
+Restoration of the supplied May 1985 volume is complete from front cover to back cover. The two standalone builds matched byte for byte across all 5,067 files. The export also passed verification with repository access restricted to the export and the two installed article schemas. All 37 article manifests matched their independent rebuild receipts, all 21 listing downloads matched their reviewed text, and all ten volume-export regression tests passed. The [volume receipt](../1985-05-whole-issue.json) identifies the verified inputs and manifest.
+
+Thirty-five articles are readable. Two articles carry a partial designation because of omissions in print. The checksum guide on folios 22–23 cites two assembler figures absent from the spread. 황상철 성적처리 프로그램 on folios 74–93 has a break in listing 5 on folio 83 and another in listing 6 across folios 84–85. The portable volume reports partial availability and retains both articles, their source regions and their review notes.
+
+To reproduce this data export from the repository root, use a fresh output directory.
+
+```sh
+export PYTHONPATH=.:src
+python3 -m tools.pdf_restore.page_issue archive/scans/1985-05/packages/issue/selection.json
+python3 -m tools.pdf_restore.image_issue --recipe archive/scans/1985-05/packages/issue/recipe.json --output work/scan-restoration/1985-05-whole/fresh-volume
+python3 -m tools.pdf_restore.image_issue --check --output work/scan-restoration/1985-05-whole/fresh-volume
+```

@@ -4,7 +4,9 @@ Updated 2026-11-21. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 ## May 1985 scan volume
 
-Restoration is in progress. The source inventory and page ledger cover all 254 numbered scans and four cover faces. The contents identify 37 articles and eight section headings. The [May restoration log](metadata/catalog/scan-restoration/1985-05/PROGRESS.md) records individual article checks.
+Restoration of the supplied May 1985 volume is complete. All 254 numbered scans and four cover faces are accounted for. Its 45 contents entries resolve to 37 article packages and eight headings. Thirty-five articles are readable. The checksum guide cites two absent assembler figures, and two listings in 황상철 성적처리 프로그램 contain gaps in print. Both articles are marked partial.
+
+Two independent volume builds matched across all 5,067 files, including 21 checked listing downloads. The [volume receipt](metadata/catalog/scan-restoration/1985-05-whole-issue.json) identifies the export. The [May restoration log](metadata/catalog/scan-restoration/1985-05/PROGRESS.md) records the article checks, supplementary readings and reproduction commands.
 
 ## April 1985 scan volume
 
