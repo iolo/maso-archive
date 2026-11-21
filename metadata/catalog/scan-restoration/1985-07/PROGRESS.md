@@ -46,6 +46,7 @@ The [July cover set](covers.json) preserves the four faces, the spine strips, an
 | [0032](0032.json) | CP/M의 진수 | 78–84 | Read the twelve figures, the assembly examples and both 128-byte DDT displays. Recorded differences between the diagrams and prose in FCB and DMA addresses, filenames and the final stop address. | 219 |
 | [0041](0041.json) | DARK | 226–231 | Read the game, ten sprites and both listings. Reassembled all 165 machine bytes and checked all 102 BASIC line numbers. Preserved the differing robot bit and excerpt mnemonic. | 137 |
 | [0034](0034.json) | 그래픽의 세계 : 애플그래픽의 확장(2) 원 | 102–110 | Read the coordinate diagrams, flowcharts, three BASIC examples and 370-line assembler listing. Reassembled all 854 printed object bytes, including both 90-byte sine tables. The final twelve bytes are reserved storage. | 171 |
+| [0038](0038.json) | 여름특별컬럼 : 로드런너 III | 205–214 | Read the rules and all seventy illustrated examples. Matched the cross-column diagrams and all five playable stage maps. Small source tears obscure a few cells and captions. | 419 |
 
 ## Printed contents and navigation
 
