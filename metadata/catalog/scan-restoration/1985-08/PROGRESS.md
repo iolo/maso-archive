@@ -55,3 +55,5 @@ The [title leaf](unlisted-021.json) identifies the August volume as VOL.22. The 
 Read the shared-page advertisements for the [Apple Writer II book](unlisted-027.json), [computer bookshop](unlisted-145.json), [July and August program diskettes](unlisted-196.json) and [Computer Vision anniversary volume](unlisted-207.json). Their region maps distinguish the advertisements from the neighboring listings.
 
 Checked nine more full-page advertisements against their August scans on pages 1–3, 5, 7–8, 12 and 214–215. August changes include the TriGem certification claims and dealers, the Newtec disk file offer, the HANIT.D distributor and the 1,800 won diskette price. Page 7 drops the July Epson sale dates.
+
+Corrected the page 254 source ledger description against the checked subscription mailer. It carries the magazine subscription application, reader questionnaire, rates and instructions. The contents record now pins the corrected ledger.
