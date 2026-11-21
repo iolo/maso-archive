@@ -17,3 +17,5 @@ The contents list Modula II twice at folio 78. Entry 0005 is the feature preview
 The [four-face cover set](covers.json) retains the original front, inside-front, inside-back and back. Selected labels include both cover features, the competition appendix and all three advertisers. Two builds matched across all eleven cover-set files.
 
 The [contents transcription](contents-page.json) maps all 47 entries, five summaries, staff credits and illustrations on scans 12–13. The [navigation records](headings.json) identify nine section headings and link the duplicate Modula II preview to its article on folio 78.
+
+Read the [volume title leaf](unlisted-017.json), [Input Tools II introduction](unlisted-129.json) and [publisher imprint](unlisted-260.json). The imprint gives June 1, 1985 and Vol. 20. The introduction names the February installment and anticipates a third installment.
