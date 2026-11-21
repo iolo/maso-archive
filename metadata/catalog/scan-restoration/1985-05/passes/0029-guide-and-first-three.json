@@ -1,0 +1,149 @@
+{
+  "toc_entry_id": "maso-1985-05-toc-0029",
+  "stage": "source-map-and-transcription-pass",
+  "source_filename_numbers": [
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93
+  ],
+  "map": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0029/map.json",
+    "sha256": "2e8721312bba876c46b7a6ffa8b6719d447f32803adce96639522a04ee63f94c",
+    "bytes": 54205
+  },
+  "storage": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0029/storage.json",
+    "sha256": "d4a8ec77dec21752d4c4581f834202e7b637d8c1215aceee2285d09a78df32ae",
+    "bytes": 667
+  },
+  "observations": [
+    {
+      "path": "archive/scans/1985-05/restoration/whole-issue/articles/0029/ocr-077/observations.json",
+      "sha256": "93085c0c070cd844fd293522cd24ccf3c47183dc03f1865c6de9e8135fda5706",
+      "bytes": 11602
+    },
+    {
+      "path": "archive/scans/1985-05/restoration/whole-issue/articles/0029/ocr-078/observations.json",
+      "sha256": "438ee1bf82dc405d03609d538c36f9a284897b3cba8de8f47c9b041ae8386794",
+      "bytes": 5791
+    },
+    {
+      "path": "archive/scans/1985-05/restoration/whole-issue/articles/0029/ocr-079/observations.json",
+      "sha256": "edbee24000cd6a0cfe5284c740161123f05a20a687626a9f8c362214cfe560d5",
+      "bytes": 9432
+    },
+    {
+      "path": "archive/scans/1985-05/restoration/whole-issue/articles/0029/ocr-080/observations.json",
+      "sha256": "fce7127ac4bdbb6993d302fce89f165424022b8545a0d998e96f8caa57074bc8",
+      "bytes": 9400
+    },
+    {
+      "path": "archive/scans/1985-05/restoration/whole-issue/articles/0029/ocr-081/observations.json",
+      "sha256": "ae8bd98af65d93394a7ba75b992a9c5bfef01b31bf640520ce33ed52bb10e916",
+      "bytes": 9468
+    },
+    {
+      "path": "archive/scans/1985-05/restoration/whole-issue/articles/0029/ocr-082/observations.json",
+      "sha256": "931e8dd1ffc6adafcbc06a321287dcf632a8ad525a264b7b6688f77487b349af",
+      "bytes": 10615
+    },
+    {
+      "path": "archive/scans/1985-05/restoration/whole-issue/articles/0029/ocr-083/observations.json",
+      "sha256": "1174f0b09c22b7bfdacb3b77ff76f4fe8a87fd5f101832187c66c736bc937d57",
+      "bytes": 4448
+    },
+    {
+      "path": "archive/scans/1985-05/restoration/whole-issue/articles/0029/ocr-084/observations.json",
+      "sha256": "33d9d2063a9ac21bbeae9543b57bf60d78f3bc094e73a0e5624867523f987738",
+      "bytes": 5647
+    },
+    {
+      "path": "archive/scans/1985-05/restoration/whole-issue/articles/0029/ocr-085/observations.json",
+      "sha256": "066ca8ec9b56c4950250f247e850b876cc6783edb47119e8fb863ee3a22c28e2",
+      "bytes": 5649
+    },
+    {
+      "path": "archive/scans/1985-05/restoration/whole-issue/articles/0029/ocr-086/observations.json",
+      "sha256": "5daa8e0234adbda152b681fa6ca5335ac2fcd74fa1cc7ffc56cde7ad2fa05dc9",
+      "bytes": 3217
+    },
+    {
+      "path": "archive/scans/1985-05/restoration/whole-issue/articles/0029/ocr-087/observations.json",
+      "sha256": "2c344a83ec296d634150b1156724358069caaa9a4b2c8bbd541aee7719afbd36",
+      "bytes": 5649
+    },
+    {
+      "path": "archive/scans/1985-05/restoration/whole-issue/articles/0029/ocr-088/observations.json",
+      "sha256": "00c067b054523f58d95ac355fc5d60a8ba56cd69d71af8957adafa942bad13ee",
+      "bytes": 3217
+    },
+    {
+      "path": "archive/scans/1985-05/restoration/whole-issue/articles/0029/ocr-089/observations.json",
+      "sha256": "4d9f12859a9410e0453bd520be2c191afdcbe4471bf6eae7416c7436e8a518b2",
+      "bytes": 5651
+    },
+    {
+      "path": "archive/scans/1985-05/restoration/whole-issue/articles/0029/ocr-090/observations.json",
+      "sha256": "5db0a9a061e03e434f48b9c9f2be9d5584b9d873a77f523fa5a0c56bcac4d64c",
+      "bytes": 3217
+    },
+    {
+      "path": "archive/scans/1985-05/restoration/whole-issue/articles/0029/ocr-091/observations.json",
+      "sha256": "56a665d7596fa3c4c637119b01614f2158f2c567d799c368fc5c74fea45127bb",
+      "bytes": 5651
+    },
+    {
+      "path": "archive/scans/1985-05/restoration/whole-issue/articles/0029/ocr-092/observations.json",
+      "sha256": "ab67f69b740ac340dcd0140141647e86ab540a7c63b85865d9ed3aa42025c892",
+      "bytes": 3217
+    },
+    {
+      "path": "archive/scans/1985-05/restoration/whole-issue/articles/0029/ocr-093/observations.json",
+      "sha256": "496f22d0ec84807f7e6c50d153b4f4ec533178b514997264bbf6c9141819ba6c",
+      "bytes": 3209
+    },
+    {
+      "path": "archive/scans/1985-05/restoration/whole-issue/articles/0029/ocr-094/observations.json",
+      "sha256": "24a1f263b69975bcf162ef685dcdaf82f54a2c2b990f891ebe1dffe2104fd979",
+      "bytes": 801
+    },
+    {
+      "path": "archive/scans/1985-05/restoration/whole-issue/articles/0029/ocr-095/observations.json",
+      "sha256": "712a529b787f7058ef4fa2b06b71fc00d6757224dab7076129b1296819702142",
+      "bytes": 801
+    },
+    {
+      "path": "archive/scans/1985-05/restoration/whole-issue/articles/0029/ocr-096/observations.json",
+      "sha256": "5172a83d795bcff356d86b2e93202c1ae6caa67d08f17b30904fcbf79c820c51",
+      "bytes": 801
+    }
+  ],
+  "reading_pass": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/passes/0029/guide-and-first-three.json",
+    "sha256": "accd6ae821310ddf580a4b96860fca1f411f69e733812946e128f0ee3062d9c4",
+    "bytes": 27031
+  },
+  "mapped_regions": 83,
+  "transcribed_regions": 47,
+  "pending": [
+    "Compare the remaining five listings and the six sample reports on folios 90–93.",
+    "Assemble and independently rebuild the whole article."
+  ]
+}

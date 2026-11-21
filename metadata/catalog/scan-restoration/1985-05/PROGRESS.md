@@ -54,3 +54,5 @@ The [installment-sale advertisement on folio 59](unlisted-059.json) records the 
 The [program-tape subscription advertisement on folio 226](unlisted-226.json) records the six- and twelve-month offers, the addition of MSX tapes, ordering instructions and the nationwide stockist directory.
 
 The [Sewoon technical bookstore advertisement on folio 149](unlisted-149.json) records the services, location diagram, branch, address and three telephone numbers. Each region falls inside the advertisement boundary excluded from the bit-pattern editor.
+
+The [first transcription pass for 황상철 성적처리 프로그램, folios 74–93](passes/0029-guide-and-first-three.json), maps all 20 pages and preserves reviewed readings for 47 of 83 regions. These include all twelve explanatory sections, the first three listings, and the folio 75 table. Each of its thirteen columns sums to the printed 683. Five program listings and the sample printouts still need comparison before this article can enter the checked-package count.
