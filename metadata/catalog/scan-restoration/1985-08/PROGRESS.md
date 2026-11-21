@@ -23,6 +23,7 @@ Verified the [August source inventory](inventory.json) against the cleanup hashe
 | [0028](0028.json) | 입력이 힘드십니까? | 25–27 | Verified two assembly examples and three checksum programs. The August SPC routine changes the byte and checksum at 45B9. | 101 |
 | [0030](0030.json) | 정보 레이다 | 148–149 | Read ten news briefs and transcribed the four-company summer education schedule. | 53 |
 | [0029](0029.json) | QA | 28–30 | Read five Apple and MSX exchanges, mapped the formula displays and checked the two program extracts. | 87 |
+| [0031](0031.json) | 과월호 안내 | 248–249 | Transcribed the ordering and stock notice, platform key and fourteen monthly catalog sections. | 88 |
 
 ## Four cover faces
 
