@@ -4,7 +4,9 @@ Updated 2026-11-21. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 ## June 1985 scan volume
 
-Restoration is in progress. All 266 supplied scans have been inventoried and the 37 distinct article bodies have been located. The [June restoration log](metadata/catalog/scan-restoration/1985-06/PROGRESS.md) records the shared folios, repeated contents reference and verified article packages.
+Restoration of the supplied June 1985 volume is complete from front cover to back cover. All 262 numbered pages and four cover faces are accounted for. The volume contains 37 articles. Twenty-six are marked readable and eleven are marked partial. The partial articles retain evidence for missing figures, clipped operands, incomplete listings and discrepancies in print. The [article log](metadata/catalog/scan-restoration/1985-06/PROGRESS.md) identifies the affected pages and readings.
+
+Two volume builds assembled from independently rebuilt components matched across all 4,311 files. All 26 listing downloads matched the reviewed text. The [June verification record](metadata/catalog/scan-restoration/1985-06-whole-issue.json) identifies the inputs and resulting manifest.
 
 ## May 1985 scan volume
 

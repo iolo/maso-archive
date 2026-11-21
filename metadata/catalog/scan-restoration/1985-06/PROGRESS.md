@@ -58,8 +58,23 @@ Checked the remaining eleven full-page advertisements on scans 8, 9, 11, 14, 15,
 
 The [unlisted source dispositions](unlisted-dispositions.json) account for all 27 numbered scans outside articles, plus separate evidence for eight panels sharing article pages. The GoldStar campaign, the contents spread and the subscription form each retain their page relationships and original reading order.
 
-The native volume exporter now carries a repeated contents reference to its selected article, including the source TOC image, opening-page pin and validation record. Eleven exporter tests passed, including a portable check after the original evidence was removed and rejection of a self-reference. This verifies the exporter behavior. June's page 78 target still requires its own restored article before the volume can be assembled.
+The native volume exporter now carries a repeated contents reference to its selected article, including the source TOC image, opening-page pin and validation record. Eleven exporter tests passed, including a portable check after the original evidence was removed and rejection of a self-reference. This verifies the exporter behavior. At the time of this exporter check, the June page 78 article was still awaiting restoration.
 
 ## June 1985 volume assembly
 
 The [assembly record](volume-assembly.json) accounts for all 262 numbered pages and four covers. The 47 contents entries resolve to 37 article bodies, nine headings and a second reference to the Modula II feature on page 78. Pages 253 and 260 each retain two article owners. The assembled volume includes both contents pages, the section dividers, advertisements, shared panels and both sides of the subscription mailer.
+
+## June 1985 volume verification
+
+Restoration of the supplied June 1985 volume is complete from front cover to back cover. Both builds matched byte for byte across all 4,311 files, including the volume manifest. The second build used a separate crop cache and independently rebuilt all 37 article packages and the four-face cover package. Each of the 26 listing downloads matched its reviewed code blocks. The portable export passed validation with repository access restricted to the export and two installed article schemas. All eleven volume-export regression tests passed. The [verification record](../1985-06-whole-issue.json) identifies the manifest and the eleven partial articles.
+
+All numbered scans from 1 through 262 are present. The portable volume carries partial availability because eleven articles retain specific gaps or uncertain material. For example, the checksum guide cites two absent figures on pages 23–24, and the monitor loader on pages 172–185 copies one fewer byte than its printed data. The article table records each decision. The archive holds one reference page set, with crop geometry, readings and review evidence beside it. Generated crops and native exports live under `work/`.
+
+To reproduce the data export from the repository root, choose a fresh output directory.
+
+```sh
+export PYTHONPATH=.:src
+python3 -m tools.pdf_restore.page_issue archive/scans/1985-06/packages/issue/selection.json
+python3 -m tools.pdf_restore.image_issue --recipe archive/scans/1985-06/packages/issue/recipe.json --output work/scan-restoration/1985-06-whole/fresh-volume
+python3 -m tools.pdf_restore.image_issue --check --output work/scan-restoration/1985-06-whole/fresh-volume
+```
