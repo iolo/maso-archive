@@ -62,3 +62,5 @@ Checked nine more full-page advertisements against their August scans on pages 1
 Corrected the page 254 source ledger description against the checked subscription mailer. It carries the magazine subscription application, reader questionnaire, rates and instructions. The contents record now pins the corrected ledger.
 
 Mapped and transcribed the Hong Ik Hangul computer, Gwanghwamun PC-8000 sale, Dong-A encyclopedia and Star printer advertisements on pages 9, 16, 17 and 20. These receipts cover the specifications, installment and bundle prices, dealer contacts and the map to the PC-8000 sale.
+
+Read the five dealer advertisements printed alongside the classified notices on pages 238–242. Page 239 includes the Yeouido street map and page 240 carries the sideways Bora computer sale. Each advertisement has a separate source-linked receipt.
