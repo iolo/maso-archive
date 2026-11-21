@@ -35,3 +35,5 @@ Restored [both sides of the subscription mailer](subscription-mailer.json) on sc
 Reviewed ten full-page advertisements on scans 1–7, 10, 16 and 231 and six shared panels on scans 29, 113, 121, 164, 187 and 243. The 98 regions use June page coordinates. The linked GoldStar headline runs from scan 16 to scan 1. Scan 187 solicits manuscripts, and the MS-DOS handbook advertisement on scan 231 prints EDLIN in its fifth chapter heading.
 
 Checked the remaining eleven full-page advertisements on scans 8, 9, 11, 14, 15, 60, 77, 144, 165, 240 and 244, plus the June *Computer Vision* panel on scan 197. Verified the source pins and geometry for all 21 full-page advertisements and seven shared advertising or notice panels (167 regions). The selected labels include four GoldStar disk formats, 22 Daeun book listings and the three Banpo tape subscription offers.
+
+The [unlisted source dispositions](unlisted-dispositions.json) account for all 27 numbered scans outside articles, plus separate evidence for eight panels sharing article pages. The GoldStar campaign, the contents spread and the subscription form each retain their page relationships and original reading order.

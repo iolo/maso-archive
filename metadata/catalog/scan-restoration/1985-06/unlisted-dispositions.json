@@ -1,0 +1,16 @@
+{
+  "volume": "1985-06",
+  "evidence": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/unlisted/dispositions.json",
+    "sha256": "128d45b860597ddcd38fec0c00f5946940fbc0b90bd7abc6ab5095e443e69cbb",
+    "bytes": 24689
+  },
+  "ledger": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/source-ledger.json",
+    "sha256": "111539379e66898d8b7c1d977c8e03ff0690eae745639cef9ec68b32a6818c72",
+    "bytes": 117867
+  },
+  "sources": 27,
+  "shared_panels": 8,
+  "source_groups": 3
+}
