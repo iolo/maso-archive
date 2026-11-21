@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-08/packages/whole-issue/0013.json",
+    "sha256": "5d64c688ece43562a583ce51e1ff5c7f836522fd27f34c7283fdb1bf7ac52ae6",
+    "bytes": 7914
+  },
+  "title": "컴퓨터 전자시계",
+  "toc_entry_id": "maso-1985-08-toc-0013",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-08/restoration/whole-issue/articles/0013/map.json",
+    "sha256": "5bd50e286468cdc2d860ce9edf929dfe7471f2e1e1d96ccd1ed396a6eed0bb31",
+    "bytes": 5230
+  },
+  "reading": {
+    "path": "archive/scans/1985-08/restoration/whole-issue/articles/0013/reading.json",
+    "sha256": "3fbfd851245706be14c6b9946cc496da39842286f70726db80deb91a6690e31f",
+    "bytes": 7326
+  },
+  "native_manifest_sha256": "ac84f1b663cd8e553ce4af0b83ea26d377b402f6ee2a4b12c0ee80e3eeba12d9",
+  "independent_matching_files": 38
+}
