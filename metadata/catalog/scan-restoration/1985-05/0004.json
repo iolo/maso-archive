@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-05/packages/whole-issue/0004.json",
+    "sha256": "e0aaff0ad5493e23bfd3bb08fca4839b55430c9d26d0a43406e9f106b97adb28",
+    "bytes": 17385
+  },
+  "title": "마이크로 컴퓨터의 새로운 물결2 : LAN",
+  "toc_entry_id": "maso-1985-05-toc-0004",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0004/map.json",
+    "sha256": "890a331b91add32c5b0f5233d74456a03ec3ffb36ae84d249bec52fa3fbdf069",
+    "bytes": 14014
+  },
+  "reading": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0004/reading.json",
+    "sha256": "0407ae249c411684e13b5b4972abd1033c9bbfc287e618238f0f3f14438a05c5",
+    "bytes": 58724
+  },
+  "native_manifest_sha256": "d388a00ff449d0a615b2879a25aefeeed2cddf9ddd6bb323c6c3333cbc74d965",
+  "independent_matching_files": 65
+}

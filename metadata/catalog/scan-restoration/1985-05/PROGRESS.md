@@ -22,6 +22,7 @@ The ledger associates 229 distinct numbered pages with articles. The image-proce
 | [0003](0003.json) | 마이크로 컴퓨터의 새로운 물결1 : IM AGE PROCESSING | 10–11, 40–44 | Read the full feature and both color plates. All nine color photographs link to their printed captions, and both monochrome reproductions are preserved. Recorded the conflicting plate references. | 155 |
 | [0018](0018.json) | 모니터 체크썸 | 30–32 | Read the BASIC loader, all 67 Z80 source lines, both monitor examples, and routine notes. All 76 object bytes and seven example checksums agree. | 87 |
 | [0017](0017.json) | 자동 메뉴 | 27–29 | Checked the text/graphics coordinate diagram, both formulas, and the 15-line BASIC menu. The downloadable listing joins line 60 across the two printed columns. | 90 |
+| [0004](0004.json) | 마이크로 컴퓨터의 새로운 물결2 : LAN | 34–39 | Read all six folios of the LAN interview, including the source credit and summary. Checked the 3B2 reply across the full-page illustration and preserved the repeated clause at the next page turn. | 65 |
 
 The [contents transcription](contents-page.json) records both pages, all 45 entries, five feature summaries, staff credits and illustrations. The 37 printed opening folios agree with the catalog. The [eight section headings](headings.json) retain their printed labels, page geometry and links to their child articles.
 
@@ -40,3 +41,5 @@ The [monthly software contest notice on folio 132](unlisted-132.json) records th
 The [two-sided subscription mailer on folios 253–254](unlisted-253.json) includes the questionnaire, all three giro slips, the payment instructions and the publisher’s statement. The separately printed order form and price box agree on annual rates of 30,000 won for 컴퓨터비전 and 36,000 won for 마이크로 소프트웨어. The record preserves the orientation of each panel.
 
 The [diskette catalog on folio 203](unlisted-203.json) lists 47 Apple programs and three language packages with prices. The [MS-DOS handbook advertisement on folio 242](unlisted-242.json) lists its editors, release date and five chapters. Its fifth chapter heading prints “DELIN” above a description that reads “EDLIN”.
+
+The [대한컴퓨터랜드학원 advertisement on folio 39](unlisted-039.json) has its own transcription of the courses, services, station map and contact details. Its region lies wholly below the final LAN interview reply.
