@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-06/packages/whole-issue/0022.json",
+    "sha256": "b03aaf5a114b5c3ad823bb5b4ec51d6487d9c893f873d64e8fd6533461731b64",
+    "bytes": 20229
+  },
+  "title": "(CAPS LOCK) 키이를 프로그램이 눌러준다",
+  "toc_entry_id": "maso-1985-06-toc-0022",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/articles/0022/map.json",
+    "sha256": "8828df760de975d3876dbc5ddbc13880e4949e298e9ebf618e89ed88d0ebffef",
+    "bytes": 10693
+  },
+  "reading": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/articles/0022/reading.json",
+    "sha256": "f65c16a473e459c0a50978b45a95a272e208f5d6618110f3eddb8498bbbd1f3f",
+    "bytes": 16749
+  },
+  "native_manifest_sha256": "c3851a17e95f4b746e6e2ee802283d2319073bbecbe7f4e910ae6c83aa930c3b",
+  "independent_matching_files": 89
+}
