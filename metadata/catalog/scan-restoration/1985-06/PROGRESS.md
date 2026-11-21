@@ -23,6 +23,7 @@ The contents list Modula II twice at folio 78. Entry 0005 is the feature preview
 | [0025](0025.json) | MSX 슬로트의 활용 | 46–47 | Read all eight MSX slot figures. The selector bits give B1H and the machine-code frame prints D1H. Both readings are recorded against their page regions. | 56 |
 | [0024](0024.json) | 그래픽 데모의 활용 | 40–45 | Rebuilt the six BASIC demonstrations and four monitor listings. All 277 printed row sums matched, covering 2,202 bytes, including one byte that differs between two otherwise shared tables. | 153 |
 | [0014](0014.json) | 복덕방 | 241–243 | Read the submission rules, coupon and 24 notices. Partial. One exchange starts at option ③ in print. Joined the split MSX sale across both columns on folio 243. | 38 |
+| [0013](0013.json) | 정보 레이다 | 166–170 | Read ten domestic and two overseas reports, including all 25 spring conference paper titles and contributors. Rejoined the split H-NET boot instructions and the Univac 1100/91E designation. | 96 |
 
 The [four-face cover set](covers.json) retains the original front, inside-front, inside-back and back. Selected labels include both cover features, the competition appendix and all three advertisers. Two builds matched across all eleven cover-set files.
 
