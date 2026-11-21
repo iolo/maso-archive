@@ -77,3 +77,7 @@ Read the five dealer advertisements printed alongside the classified notices on 
 Mapped the remaining full-page advertisements on pages 97, 147, 185, 197, 236 and 247. The back-volume diskette catalog retains its six program collections, the Lode Runner password and language-package prices. Other panels preserve the software dealer offers, service maps, summer MSX promotion and two textbook advertisements.
 
 The [page disposition record](unlisted-dispositions.json) links each of the 38 numbered pages outside article ownership to its reviewed evidence. Twelve article-owned pages also carry separately recorded insets. The contents spread and the two sides of the subscription mailer each have a paired-page record.
+
+## August 1985 volume assembly
+
+The [assembly record](volume-assembly.json) accounts for the four cover faces and all 254 numbered pages. The 39 contents entries resolve to 33 articles and six group headings. Pages 45, 46 and 252 each contain parts of two articles. Of the 38 numbered pages outside articles, 32 carry advertisements, two carry the contents, one is a section divider, one carries a notice and two form the subscription mailer. The contents transcription and 47 supplementary readings preserve these pages and panels that share space with articles.
