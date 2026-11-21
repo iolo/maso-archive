@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-07/packages/whole-issue/0042.json",
+    "sha256": "01b4562919d325993fede7cb1250097823ed17379810ca267591b881564ae7ad",
+    "bytes": 35591
+  },
+  "title": "빨간공",
+  "toc_entry_id": "maso-1985-07-toc-0042",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-07/restoration/whole-issue/articles/0042/map.json",
+    "sha256": "5e9a64005043c04c9a98c19019771d0b05797284e9d422e2470549887323cca4",
+    "bytes": 21741
+  },
+  "reading": {
+    "path": "archive/scans/1985-07/restoration/whole-issue/articles/0042/reading.json",
+    "sha256": "da40658a0ea05880df7abf56825a2fd6c24da4b1215cd39a94251a0f177e358c",
+    "bytes": 80671
+  },
+  "native_manifest_sha256": "d54653a6d74474115d64c3d40f9bb16455911b66d3ab8ebcc53513334341ab07",
+  "independent_matching_files": 141
+}
