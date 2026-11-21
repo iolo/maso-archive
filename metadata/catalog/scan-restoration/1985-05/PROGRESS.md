@@ -32,3 +32,5 @@ The [national Micromouse competition notice](notice-111.json) beside the book re
 Folio 31 settles a digit in the SPC-1000 loader on folio 23. Line 920 gives `86` at address `F00A`. Both printed loaders, the glyphs in the assembler output and the `ADD A,(HL)` mnemonic support that reading. The corrected type-in guide passed two builds, including a check of the downloadable listing.
 
 The [book advertisement on folio 29](unlisted-029.json) and the [publisher imprint on folio 252](unlisted-252.json) have separate transcriptions and source regions. The imprint gives May 1, 1985 as the publication date and identifies this as the nineteenth volume.
+
+The [illustrated title page on folio 17](unlisted-017.json) confirms the May date and serial number 19. The [school software divider on folio 73](unlisted-073.json) preserves the teachers’ reason for publishing their grade-processing programs. Each page has separate source coordinates for its artwork and text.
