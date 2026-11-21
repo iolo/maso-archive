@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-07/packages/whole-issue/0044.json",
+    "sha256": "ff992747b1d5947e0de0f81776bc7c97008ad3106ab7d357234c00ea13ba63d1",
+    "bytes": 7717
+  },
+  "title": "제대로 된 애플 컴퓨터 교본은",
+  "toc_entry_id": "maso-1985-07-toc-0044",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-07/restoration/whole-issue/articles/0044/map.json",
+    "sha256": "05257c353fcc40c31eedb9b2a347471cb41a851fac4f0051f321ef6615c135a9",
+    "bytes": 6431
+  },
+  "reading": {
+    "path": "archive/scans/1985-07/restoration/whole-issue/articles/0044/reading.json",
+    "sha256": "3d662faa7ff98c9f46fc5e99c75d1c7727b880d4f5826237ff757aff707b8485",
+    "bytes": 12680
+  },
+  "native_manifest_sha256": "818781232065affb682e431ece58a41fb9ffef870bb16bb42372e7f153dd4131",
+  "independent_matching_files": 33
+}

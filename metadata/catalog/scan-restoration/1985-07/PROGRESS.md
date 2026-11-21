@@ -18,6 +18,7 @@ The [July cover set](covers.json) preserves the four faces, the spine strips, an
 | [0014](0014.json) | 광고색인 | 268 | Checked all 25 advertiser rows across both columns and all three cover references. | 20 |
 | [0015](0015.json) | 편집후기 | 268 | Read the five signed notes and preserved the illustration above the right column. | 21 |
 | [0035](0035.json) | 공모총평 | 164 | Read the contest commentary and all six rows of the awards table, including the winning TGR entry. | 21 |
+| [0044](0044.json) | 제대로 된 애플 컴퓨터 교본은 | 241–242 | Checked the equation, exponent across the page turn and different titles on the photographed book and in its caption. | 33 |
 
 ## Printed contents and navigation
 
