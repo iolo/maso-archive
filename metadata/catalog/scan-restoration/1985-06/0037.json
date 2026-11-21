@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-06/packages/whole-issue/0037.json",
+    "sha256": "2f1a4055902122ef2524bbd5fb3b4b00592e07b26e0eadeba90b011159ea73bd",
+    "bytes": 73103
+  },
+  "title": "MSX 모니터",
+  "toc_entry_id": "maso-1985-06-toc-0037",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/articles/0037/map.json",
+    "sha256": "d986fd3fa7156dfa50b99a4bcf273d2e931db4e732f48310476a08ab88d066e2",
+    "bytes": 45484
+  },
+  "reading": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/articles/0037/reading.json",
+    "sha256": "db832b72da6996f4087f9176a250d3086be27965a4d219c6eb24711057a60e7a",
+    "bytes": 119235
+  },
+  "native_manifest_sha256": "28f7c8ad79fbec858c9a75513f2a7808538f94a8d57c5b408357690b3a73d0b1",
+  "independent_matching_files": 296
+}
