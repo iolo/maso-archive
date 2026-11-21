@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-06/packages/whole-issue/0002.json",
+    "sha256": "b7c6f938d34801e3894f523630e3eb093ed5588fdc8815e13832ebcdaf52e334",
+    "bytes": 33726
+  },
+  "title": "MLE II",
+  "toc_entry_id": "maso-1985-06-toc-0002",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/articles/0002/map.json",
+    "sha256": "f2c310ded8dff39fb3085d41ce7c7563a45da3ce28628f5dab991573ec53163f",
+    "bytes": 24459
+  },
+  "reading": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/articles/0002/reading.json",
+    "sha256": "968ee168f3384743392d26d2ed7126355ad6d6d47e6489e7d7f6f38618d6fd52",
+    "bytes": 59784
+  },
+  "native_manifest_sha256": "7762998a12e2890a72abf6569e1a162d597ae76040cb551e8de90d02c3d108fa",
+  "independent_matching_files": 140
+}
