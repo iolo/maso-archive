@@ -28,6 +28,7 @@ The contents list Modula II twice at folio 78. Entry 0005 is the feature preview
 | [0029](0029.json) | 교사가 제작한 성적처리 프로그램 : PEEK·POKE 성적처리 프로그램 | 61–76 | Partial. Both MSX BASIC listings restored, 238 and 170 numbered lines. Listing 2 calls a vacant-seat handler twice, but the printed target is END. | 107 |
 | [0007](0007.json) | 이해의 폭을 넓히는 페이지 : 인공지능과 언어 | 245–252 | Readable. Korean article credited to Roger Schank and Larry Hunter. Three section headings, two pull quotes, and the illustrated spread accounted for. | 113 |
 | [0042](0042.json) | 마이크로 모뎀 | 212–216 | Readable. Five waveform, circuit and connection figures and all fifteen parts groups checked. The author’s pin reference differs from the schematic. | 73 |
+| [0047](0047.json) | 특별부록 : 제2회 전국 퍼스널 컴퓨터 경진대회 : 국민학생부 본선문제 해설 | 254–259 | Readable. Five worked problems and five BASIC listings. All 185 line numbers checked, all branch targets present, all five Applesoft programs tokenized and round-tripped. Printed inconsistencies retained. | 106 |
 
 The [four-face cover set](covers.json) retains the original front, inside-front, inside-back and back. Selected labels include both cover features, the competition appendix and all three advertisers. Two builds matched across all eleven cover-set files.
 
