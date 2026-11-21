@@ -38,6 +38,7 @@ The [July cover set](covers.json) preserves the four faces, the spine strips, an
 | [0023](0023.json) | 체크썸 모니터 II | 52–54 | Matched all 143 bytes in the 91-row assembly listing against the printer dump, which appends one zero. Checked all 27 sums across the example and printer dumps. | 80 |
 | [0025](0025.json) | 애독자가 지정한 테마 : 도스툴키트 어셈블러(2) | 56–59 | Read five assembly transcripts, checked the 23-line data-directive demonstration and its branch targets, and retained the printed zero-page character comparison. | 98 |
 | [0010](0010.json) | 정보 레이다 | 161–163 | Read the domestic news reports, the Nam Do board photograph and all eight summer courses with dates and instructor affiliations. Preserved the two printed floppy track-density figures. | 71 |
+| [0003](0003.json) | 공모입상 : TGR 그래픽 | 165–185 | Preserved the diagrams and four listings, reassembled the 1,942-byte save range and checked the 1,984-byte dump. Partial for omitted assembly line 0166 and a damaged operand. The review identifies both byte differences. | 252 |
 
 ## Printed contents and navigation
 

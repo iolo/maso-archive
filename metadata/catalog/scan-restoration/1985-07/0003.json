@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-07/packages/whole-issue/0003.json",
+    "sha256": "4a209c611a8bc70a5da3153068da8e88e41ed6c2df5d192c1c56992b33ac71a6",
+    "bytes": 67771
+  },
+  "title": "공모입상 : TGR 그래픽",
+  "toc_entry_id": "maso-1985-07-toc-0003",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-07/restoration/whole-issue/articles/0003/map.json",
+    "sha256": "b5c6413bf589198a8cb405729f5278991624a150b9a14e46fef259ad68daf031",
+    "bytes": 41165
+  },
+  "reading": {
+    "path": "archive/scans/1985-07/restoration/whole-issue/articles/0003/reading.json",
+    "sha256": "49570844594217af7df818a81947cfa3275cb1fe77c7f13d0033291283247ed2",
+    "bytes": 159819
+  },
+  "native_manifest_sha256": "8153e5c3eae560d302e6977d7023b1b5a396b7fd8dc4ad97e544d7dc862dbe1f",
+  "independent_matching_files": 252
+}
