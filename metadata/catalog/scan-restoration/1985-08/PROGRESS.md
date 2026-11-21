@@ -33,3 +33,5 @@ Read the [August contents spread](contents-page.json) on pages 18–19, includin
 ## Recurring advertisements and notices
 
 Compared seventeen August advertisements, notices and shared panels against their July printings and mapped the matching regions onto the August scans. Page 13 adds Hangul system copy and changes the dealer list, page 89 adds a JJ card offer, and page 103 adds terminal-card dealers. Each page has its own evidence receipt.
+
+Page 196 advertises July and August Apple program diskettes at 6,000 won each. The source ledger now distinguishes this inset from the program tape offer on page 251. The contents evidence links to the corrected ledger.
