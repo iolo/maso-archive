@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-05/packages/whole-issue/0008.json",
+    "sha256": "b8c255a84cff1c65f38e6f3c9c4bf8f93af927a3ecb78aad2d0b70b084008cd5",
+    "bytes": 16539
+  },
+  "title": "언제나 이 컬럼부터 입력이 힘드십니까?",
+  "toc_entry_id": "maso-1985-05-toc-0008",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0008/map.json",
+    "sha256": "bebddfc90e6ec5d04e6b2717e0b03b570f2d5106ed951d0beb41528924026baf",
+    "bytes": 9816
+  },
+  "reading": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0008/reading.json",
+    "sha256": "b81c16720e16cd00cd53d924c20323b8aedb7e5245c38bc032eb1f5a35ba3e3b",
+    "bytes": 16716
+  },
+  "native_manifest_sha256": "2c168ceb18151b9f696c652da3b3eadf21fe25e3ccd873e393c0702d06a7d972",
+  "independent_matching_files": 73
+}
