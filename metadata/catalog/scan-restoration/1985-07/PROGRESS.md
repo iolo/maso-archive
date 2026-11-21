@@ -28,3 +28,7 @@ The [July cover set](covers.json) preserves the four faces, the spine strips, an
 ## Printed contents and navigation
 
 Mapped all 47 titles or headings on pages 18–19, including bylines, 37 printed page references, four feature previews, the credits and three illustrations. The [contents record](contents-page.json) retains their wording and coordinates. The [nine heading records](headings.json) link to their children. The Korean-language Apple systems heading also links to its divider on page 61.
+
+## Repeated advertisements and notices
+
+Registered the July pages against previously transcribed June artwork. Checked the geometry and local image agreement of all 60 selected regions on six full-page advertisements (6, 7, 13, 27, 142 and 240) and four panels alongside articles (45, 51, 54 and 59). The repeat of the MS-DOS handbook advertisement on page 142 retains the three editor credits and the printed price of 3,000 won. Each receipt points to the corresponding July scan.
