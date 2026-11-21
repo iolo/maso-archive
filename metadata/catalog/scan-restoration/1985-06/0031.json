@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-06/packages/whole-issue/0031.json",
+    "sha256": "d98bd3c881bc1feb8df3cfe0d886fff5f5f9d224c053d4912ca0ac92edcbcf8b",
+    "bytes": 98969
+  },
+  "title": "모듈라 II",
+  "toc_entry_id": "maso-1985-06-toc-0031",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/articles/0031/map.json",
+    "sha256": "508a814f8dce495e77fca9671ecfe8cfec2ef3d9a540d9624b823dee5d997e3b",
+    "bytes": 72022
+  },
+  "reading": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/articles/0031/reading.json",
+    "sha256": "e9c96b10c5634d28f1a35afe59b731ee6c1deaa92dca235c215e8d9f3ddf4782",
+    "bytes": 281043
+  },
+  "native_manifest_sha256": "443572752db6c611c96c2efe261336230661eaff1dd00cf4d1b49098706a2b97",
+  "independent_matching_files": 389
+}
