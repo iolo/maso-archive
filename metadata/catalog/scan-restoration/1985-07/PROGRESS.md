@@ -42,6 +42,7 @@ The [July cover set](covers.json) preserves the four faces, the spine strips, an
 | [0037](0037.json) | 롬 라이터 | 202–204 | Checked all 28 socket pins, both circuits, the timing diagram and nine command-table rows. The prose describes E as a blank check and the table calls it Erase. | 58 |
 | [0007](0007.json) | 애독자 광장 | 23–26 | Read eight signed letters and five editorial replies across the page turns. Preserved both December dates in the robot letter and the June MLE II memory range. | 157 |
 | [0009](0009.json) | QA | 30–35 | Checked twelve inquiries, the LISA edit transcript, the 14-line Music Maker demonstration, the Apple memory map and the SPC token-table reader. Recorded the conflicting relocation instructions. | 204 |
+| [0011](0011.json) | 복덕방 | 245–251 | Read the three classified sections, both example postcard faces and coupon. Traced offers across six listing pages and preserved the ambiguous ordering of the last two pages. | 92 |
 
 ## Printed contents and navigation
 
