@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-08/packages/whole-issue/0003.json",
+    "sha256": "f2332c52d6ad8874dcd7aa5e163c0fe8d5f2540d7e9ddc49e109e11dd8055fcf",
+    "bytes": 54015
+  },
+  "title": "프로그램공모 최우수상 : 풀어쓰기 한글 CP/M",
+  "toc_entry_id": "maso-1985-08-toc-0003",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-08/restoration/whole-issue/articles/0003/map.json",
+    "sha256": "60ee8d5b62a99a061dc1e9c1f7d747d84aad3152a0a9a3ceac219d79b8dac9a6",
+    "bytes": 27850
+  },
+  "reading": {
+    "path": "archive/scans/1985-08/restoration/whole-issue/articles/0003/reading.json",
+    "sha256": "28566a632b37e1dabc480df81f63bd86cbb00572a0f5899fc6146002089702e9",
+    "bytes": 83379
+  },
+  "native_manifest_sha256": "20058d7820bf12b7e85377f0d1424a80926cc48f654890990c26474a82f2d88e",
+  "independent_matching_files": 221
+}

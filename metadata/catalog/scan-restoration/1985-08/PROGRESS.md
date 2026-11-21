@@ -35,6 +35,7 @@ Verified the [August source inventory](inventory.json) against the cleanup hashe
 | [0039](0039.json) | 타이핑 전쟁 | 208–213 | Read the keyboard and game screens, the 57 BASIC lines and 101 shape-table rows. Recorded the discrepancies between the entry example, save length and printed data. | 124 |
 | [0021](0021.json) | 그래픽의 세계 : 페인트 | 170–175 | Read the LISA session, all 24 color and pattern entries and the BASIC example. Verified 246 dump rows in address order against their printed checksums. | 160 |
 | [0020](0020.json) | 유틸리티 : 램 도스 | 162–169 | Read the relocation and ROM switching diagrams and all 500 numbered assembly lines. Independently assembled the source and matched all 1,073 object bytes. | 229 |
+| [0003](0003.json) | 프로그램공모 최우수상 : 풀어쓰기 한글 CP/M | 150–160 | Read the 2,048-byte EPROM table, BOOTK and both 512-byte printer drivers, the separate disassembly, both character maps and the dBASE sort demonstration. Recorded the discrepancies between print tables. | 221 |
 
 ## Four cover faces
 
