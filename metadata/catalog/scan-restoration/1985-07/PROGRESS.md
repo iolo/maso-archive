@@ -66,3 +66,7 @@ Restored all five opening pages. The [floppy disk advertisement](unlisted-001.js
 ## Shinsung Electronics advertisements
 
 Read all four consecutive July advertisements. The [Samwoo monitor tables](unlisted-008.json) compare four models. The [Mitsubishi hard-disk advertisement](unlisted-009.json) gives capacities and timings in Korean and English. The [Newtec floppy drive](unlisted-010.json) is identified on the pictured unit as the F-051A. The [Epson sale](unlisted-011.json) runs from June 15 through July 14 and lists separate specifications for the RX-80, FX-100 and LQ-1500.
+
+## TGR hexadecimal listing, pages 181–184
+
+Transcribed the [second TGR listing](0003-listing-2.json) across ten columns. All 248 row sums, 248 column sums and 31 grand totals agree with the 1,984 printed data bytes. The printed dump ends at F7BF, while the article instructs readers to save through F795. This verifies the hexadecimal listing. Review of the assembly listing continues.

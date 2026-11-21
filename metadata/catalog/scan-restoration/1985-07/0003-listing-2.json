@@ -1,0 +1,22 @@
+{
+  "listing": {
+    "path": "archive/scans/1985-07/restoration/whole-issue/listing-reviews/0003-listing-2.json",
+    "sha256": "8f46aa73e820516865a5335a7c09b5af765338512d462308149f39467cf4cdfd",
+    "bytes": 12033
+  },
+  "toc_entry_id": "maso-1985-07-toc-0003",
+  "folios": [
+    181,
+    182,
+    183,
+    184
+  ],
+  "checks": {
+    "blocks": 31,
+    "row_sums": 248,
+    "column_sums": 248,
+    "grand_totals": 31
+  },
+  "binary_sha256": "b7c186914464fdfe34b80c919378aa8ac7061cce657e2ab233456272d1256826",
+  "binary_bytes": 1984
+}
