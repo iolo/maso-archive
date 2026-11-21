@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-07/packages/whole-issue/0037.json",
+    "sha256": "4bb7d5c4ad378de16fafa46b34b15618ccc6d79fd3cadecdce0f0c0f2c179139",
+    "bytes": 12724
+  },
+  "title": "롬 라이터",
+  "toc_entry_id": "maso-1985-07-toc-0037",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-07/restoration/whole-issue/articles/0037/map.json",
+    "sha256": "fd91bec647404cc61ff3c4edd960c4689af3366253a36fc3e7c072baa572d753",
+    "bytes": 10576
+  },
+  "reading": {
+    "path": "archive/scans/1985-07/restoration/whole-issue/articles/0037/reading.json",
+    "sha256": "67e6a9f21915f0c5a187cb04c3831a8c4e2233c8f5802e682a9ea0d44f2559a9",
+    "bytes": 21919
+  },
+  "native_manifest_sha256": "b322222e876f01f1f1d24610aee6247a219204242aa5a303d7ab1f0d1f4ad9b3",
+  "independent_matching_files": 58
+}
