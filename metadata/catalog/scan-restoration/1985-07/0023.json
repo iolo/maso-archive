@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-07/packages/whole-issue/0023.json",
+    "sha256": "c6ac53c81d3400794930f1147cd1d3956d99a6d5443b679820b8173b8fb5f0c9",
+    "bytes": 17965
+  },
+  "title": "체크썸 모니터 II",
+  "toc_entry_id": "maso-1985-07-toc-0023",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-07/restoration/whole-issue/articles/0023/map.json",
+    "sha256": "1bbee324329bb41109a1794e5864ac881f83f7fdf03b466af7a95cf7c29f43b9",
+    "bytes": 11425
+  },
+  "reading": {
+    "path": "archive/scans/1985-07/restoration/whole-issue/articles/0023/reading.json",
+    "sha256": "28f0ee9e5d9b4a19b3318d3c1cd6c3401712a72bd8d444ace08ae77af0d48f30",
+    "bytes": 19607
+  },
+  "native_manifest_sha256": "d75ec42899b1c8a09070b60dc1ae84619a1f34a1a6505fec822f621043dceb4a",
+  "independent_matching_files": 80
+}

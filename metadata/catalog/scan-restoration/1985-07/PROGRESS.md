@@ -35,6 +35,7 @@ The [July cover set](covers.json) preserves the four faces, the spine strips, an
 | [0020](0020.json) | IBM-PC 코너 : 스트링의 변환 프로그램 | 44–45 | Read both conversion listings. The 34 visible dump bytes and branch targets agree with the assembly. Recorded the two omitted operands and the conflicting header and save lengths. | 45 |
 | [0019](0019.json) | FLASH | 40–42 | Checked all 111 assembly rows, 146 contiguous bytes, relative jumps, the attribute diagram and BASIC example. The printed manual-entry address conflicts with both the assembly origin and the test. | 78 |
 | [0022](0022.json) | 한글을 사용한 프로그램의 컴파일 | 46–51 | Checked all 74 BASIC lines against the compiler address table, the memory map, both compiler passes and all eight sorted sample records. The prose and compiler output disagree about the library end address. | 91 |
+| [0023](0023.json) | 체크썸 모니터 II | 52–54 | Matched all 143 bytes in the 91-row assembly listing against the printer dump, which appends one zero. Checked all 27 sums across the example and printer dumps. | 80 |
 
 ## Printed contents and navigation
 
