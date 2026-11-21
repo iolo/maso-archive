@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-08/packages/whole-issue/0011.json",
+    "sha256": "3bc2b7fb80acdabacfb6aff40357348359a2485944a1e5a3ceea23efbd8aa09e",
+    "bytes": 30630
+  },
+  "title": "여름특별컬럼 : 로드런너 III",
+  "toc_entry_id": "maso-1985-08-toc-0011",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-08/restoration/whole-issue/articles/0011/map.json",
+    "sha256": "f72d62740bc9f295ec1cc2a3750be5f22704539a22da519059af283da9878f33",
+    "bytes": 31826
+  },
+  "reading": {
+    "path": "archive/scans/1985-08/restoration/whole-issue/articles/0011/reading.json",
+    "sha256": "308b36c88ee961fe9e4545504572dc18d5581fb3b4c83f5f9216f9c61e65d383",
+    "bytes": 51763
+  },
+  "native_manifest_sha256": "b2a29fd0732d43eb994cdcb2b09435bec59c989348f04dc7b466e608d02d3388",
+  "independent_matching_files": 154
+}
