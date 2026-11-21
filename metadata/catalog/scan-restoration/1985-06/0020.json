@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-06/packages/whole-issue/0020.json",
+    "sha256": "808be655e6286464d812f3b454c363cc2a312c379f2067d749bd9332ed980005",
+    "bytes": 13601
+  },
+  "title": "새로운 INPUT",
+  "toc_entry_id": "maso-1985-06-toc-0020",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/articles/0020/map.json",
+    "sha256": "fe4d1029f12988f100c4dd682073850aff52fef796b1c1fd8de6701dba3bc4a3",
+    "bytes": 9415
+  },
+  "reading": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/articles/0020/reading.json",
+    "sha256": "9f279e9d680426caa7568bdd5a646aea05f9b403da363430df94d1a4c343db1a",
+    "bytes": 21435
+  },
+  "native_manifest_sha256": "8be40018b2e858e3f978d2f3ca2dd8b67b2e65058596822ea7f3b73049f0c166",
+  "independent_matching_files": 58
+}
