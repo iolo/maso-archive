@@ -1,0 +1,13 @@
+{
+  "volume": "1985-06",
+  "source_page": {
+    "path": "archive/scans/1985-06/pages/page-240.jpg",
+    "sha256": "11182972fdb69cb675389adc3ccf8f6ebbe09c3d5306310476e82443e22ffd44",
+    "bytes": 8621019
+  },
+  "evidence": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/unlisted/folio-240.json",
+    "sha256": "1cac0defe7da78be6065eb568b8b8fe68166b92cacb367cb9c522a37e834a3dd",
+    "bytes": 3586
+  }
+}
