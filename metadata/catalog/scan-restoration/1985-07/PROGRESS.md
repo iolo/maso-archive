@@ -56,4 +56,4 @@ Restored the [monthly submission notice](unlisted-186.json) and the [fifth Samsu
 
 ## Opening GoldStar advertisements
 
-Restored all five opening pages. The [floppy disk advertisement](unlisted-001.json) records four models and their capacities. The Technopia spread links the [satellite illustration and campaign text](unlisted-002.json) with [four communications panels](unlisted-003.json). The Mighty PC spread pairs the [16-bit models and printer](unlisted-004.json) with the [software list and separate 8-bit GMC-2110](unlisted-005.json).
+Restored all five opening pages. The [floppy disk advertisement](unlisted-001.json) records four models and their capacities. The Technopia spread links the [satellite illustration and campaign text](unlisted-002.json) with [four communications panels](unlisted-003.json). The Mighty PC spread pairs the [16-bit models and printer](unlisted-004.json) with the [software list and separate 8-bit GMC-2110](unlisted-005.json). The volume source ledger identifies both pages as the Mighty PC spread.
