@@ -31,6 +31,7 @@ The [July cover set](covers.json) preserves the four faces, the spine strips, an
 | [0030](0030.json) | HANIT·D | 74–77 | Read all 22 Help commands, all 14 printed VRAM rows and the nine BOOT.COM instructions. Preserved the different line coordinates printed in the prose and on the Help screen. | 92 |
 | [0040](0040.json) | 인베이더 38 | 215–225 | Checked 145 BASIC lines, 38 pattern drawings, two address tables, and 832 hex rows. Partial for a damaged byte at EF98 (08 inferred from the checksum) and the absent BD68 checksum. | 192 |
 | [0017](0017.json) | 화면 프린트 | 36–37 | Retained the example line breaks and checked the routine from 0300 to 0322. The listing compares with A2 even though the prose gives 42 for the quotation mark. | 56 |
+| [0018](0018.json) | 하드카피 | 38–39 | Checked the MSX loader, the 117 machine-code bytes at B000–B074, the branch destinations and printer flowchart. Documented the mismatched INC comment and the jump into an operand. | 55 |
 
 ## Printed contents and navigation
 

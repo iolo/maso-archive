@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-07/packages/whole-issue/0018.json",
+    "sha256": "e661968a3308eef63d8f511a13aad626bea18056fe4ad621a5abd068f700e4b3",
+    "bytes": 12110
+  },
+  "title": "하드카피",
+  "toc_entry_id": "maso-1985-07-toc-0018",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-07/restoration/whole-issue/articles/0018/map.json",
+    "sha256": "0b4411b3377463b23f31e106beb6de38bf3fae9556c222d0f26b017dbd4e6c30",
+    "bytes": 7195
+  },
+  "reading": {
+    "path": "archive/scans/1985-07/restoration/whole-issue/articles/0018/reading.json",
+    "sha256": "e03b76f87350fb3cd000c02f2262299bb4b709b3c2a04d6c29c7b76192acd455",
+    "bytes": 12285
+  },
+  "native_manifest_sha256": "3365c8372919db466f48bef110f78c3c7133ee122f462a095ec5d5f7b68ef77b",
+  "independent_matching_files": 55
+}
