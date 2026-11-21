@@ -27,6 +27,7 @@ The [July cover set](covers.json) preserves the four faces, the spine strips, an
 | [0042](0042.json) | 빨간공 | 232–239 | Verified the 53-line BASIC loader and all 978 machine-code rows against their printed checksums (7,824 bytes). | 141 |
 | [0027](0027.json) | 비즈니스 컴퓨터로서의 애플 | 62–63 | Read the five CALL −3327 limitations and the comparison of the Daeil, JJ and HANIT·D systems, including the encoding and display dimensions. | 48 |
 | [0028](0028.json) | 대일 한글카드 시스템 | 64–68 | Checked all control-key combinations, the character-code table, the bit diagrams and four figures. Partial because the printer-font listing preserves the printed glyphs but leaves the original control bytes uncertain. | 118 |
+| [0029](0029.json) | JJ 한영 터미널 | 69–73 | Read all key positions, both halves of the conversion table and the software compatibility matrix. Checked the RKR → BBB → 각 example against the source. | 87 |
 
 ## Printed contents and navigation
 

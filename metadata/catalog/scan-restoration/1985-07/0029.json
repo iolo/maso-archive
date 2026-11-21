@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-07/packages/whole-issue/0029.json",
+    "sha256": "370137199b708ee79583d852bf1f8dea46336a3b0c2276e2fc6c29d84a732e74",
+    "bytes": 21098
+  },
+  "title": "JJ 한영 터미널",
+  "toc_entry_id": "maso-1985-07-toc-0029",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-07/restoration/whole-issue/articles/0029/map.json",
+    "sha256": "65e0df6c64d632054af2fbeec5b558c6686a91c6316a28abafb946e5f9002e73",
+    "bytes": 13715
+  },
+  "reading": {
+    "path": "archive/scans/1985-07/restoration/whole-issue/articles/0029/reading.json",
+    "sha256": "80d5247c8d0b6263fb1db7b563be522ffe37c3d6101898edadb3aff3ebe6b8e6",
+    "bytes": 44465
+  },
+  "native_manifest_sha256": "4acac5d5c2db7a9db83290ec4b84e5eebfdc840e01faf5e0ad7b344f86cd35c6",
+  "independent_matching_files": 87
+}
