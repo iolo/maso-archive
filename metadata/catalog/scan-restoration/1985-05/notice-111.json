@@ -1,0 +1,13 @@
+{
+  "volume": "1985-05",
+  "evidence": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/unlisted/panel-111.json",
+    "sha256": "7cef178d95ec8ad7e9fa0a9358a24e9630c68b5104908c73fb5868ce9ceb91aa",
+    "bytes": 2428
+  },
+  "source_page": {
+    "path": "archive/scans/1985-05/pages/page-111.jpg",
+    "sha256": "1fb7ef0c2bd788d791de12274d4e2790a499d4ce7c6136b54c0b6d4ddaaae05c",
+    "bytes": 6352866
+  }
+}

@@ -19,3 +19,5 @@ The ledger associates 229 distinct numbered pages with articles. The image-proce
 The [contents transcription](contents-page.json) records both pages, all 45 entries, five feature summaries, staff credits and illustrations. The 37 printed opening folios agree with the catalog. The [eight section headings](headings.json) retain their printed labels, page geometry and links to their child articles.
 
 The [cover package](covers.json) identifies the illustrated May front cover, the SKC diskette and Daewoo peripheral advertisements inside, and the Qnix printer on the back. Selected printed labels have source coordinates. Two independent builds matched across all 11 files.
+
+The [national Micromouse competition notice](notice-111.json) beside the book review on folio 111 has its own transcription and source region. The announcement specifies the June 25 entry deadline and the July 6 competition at Seoul National University.
