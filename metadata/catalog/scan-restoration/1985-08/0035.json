@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-08/packages/whole-issue/0035.json",
+    "sha256": "f199ea7ac03ea30b5ab6df496cf2c185e11c244a26183282cf85cba36973d9f1",
+    "bytes": 5231
+  },
+  "title": "편집후기",
+  "toc_entry_id": "maso-1985-08-toc-0035",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-08/restoration/whole-issue/articles/0035/map.json",
+    "sha256": "5ad9ecc06a0b7a9d7b91d9b26454f0ca8d04100155e02459e7949645e122f37b",
+    "bytes": 4017
+  },
+  "reading": {
+    "path": "archive/scans/1985-08/restoration/whole-issue/articles/0035/reading.json",
+    "sha256": "c9310ab912262ff6be10f335ce9be56d80e64d1b18bc768c9c37f5dad4d98027",
+    "bytes": 6302
+  },
+  "native_manifest_sha256": "b759a12883e3613bf4a5027dcb53368d1733d0fa9ce0f0f4c81135421881b9b9",
+  "independent_matching_files": 25
+}
