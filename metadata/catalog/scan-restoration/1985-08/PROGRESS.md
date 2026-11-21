@@ -14,6 +14,7 @@ Verified the [August source inventory](inventory.json) against the cleanup hashe
 | [0023](0023.json) | 광소자응용 노우하우 | 243 | Read the book notice, jacket and five optoelectronic component topics. | 29 |
 | [0024](0024.json) | dBASEⅢ와 친해지기 위해서 | 244–245 | Read both book notices, all fifteen comparison rows and the five-line BASIC example. | 58 |
 | [0013](0013.json) | 컴퓨터 전자시계 | 31 | Read the SPC-1000 clock tip and flowchart. Checked both listings against the printed examples. | 38 |
+| [0027](0027.json) | 애독자 광장 | 23–24 | Read all four signed letters and both replies, including the cross-page SPC-1000 letter. | 76 |
 
 ## Four cover faces
 
