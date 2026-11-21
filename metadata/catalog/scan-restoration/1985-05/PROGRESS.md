@@ -52,3 +52,5 @@ The [대한컴퓨터랜드학원 advertisement on folio 39](unlisted-039.json) h
 The [installment-sale advertisement on folio 59](unlisted-059.json) records the MALUM II deposit, three peripheral or computer prices, the CRT filter offer and the five-game coupon. All eight transcribed regions point to the canonical page.
 
 The [program-tape subscription advertisement on folio 226](unlisted-226.json) records the six- and twelve-month offers, the addition of MSX tapes, ordering instructions and the nationwide stockist directory.
+
+The [Sewoon technical bookstore advertisement on folio 149](unlisted-149.json) records the services, location diagram, branch, address and three telephone numbers. Each region falls inside the advertisement boundary excluded from the bit-pattern editor.
