@@ -86,3 +86,13 @@ The [first transcription pass for 황상철 성적처리 프로그램, folios 74
 [Advertisement on folio 112](unlisted-112.json). Transcribed the two columns of sixteen computer books, including prices, credits and the publisher’s address. A diagonal tear crosses the COBOL and Pascal entries and the EDP credit.
 
 [Advertisement on folio 232](unlisted-232.json). Transcribed the NEC PC-8001 seller’s seven feature paragraphs, software and model table, slogans and contact details.
+
+[Advertisement on folio 125](unlisted-125.json). Transcribed the May Computer Vision promotion and its contents list below the closing AGE listing.
+
+[Advertisement on folio 131](unlisted-131.json). Transcribed the publisher’s call for manuscripts, compensation, ten-day return period and submission details in the right-hand panel beside the competition results.
+
+[Advertisement on folio 181](unlisted-181.json). Transcribed the Bora monitor offer, peripheral discounts and the service locations under the FDC parts list. The location diagram and the showroom address give different stall numbers.
+
+[Advertisement on folio 202](unlisted-202.json). Transcribed the Woosin technical bookstore advertisement below the DOS listing, including its services, location diagram, address and telephone number.
+
+[Advertisement on folio 231](unlisted-231.json). Transcribed the Apple Computer House retailer panel below the classified listings, including its service promises, installment terms, stocked models and location diagram.
