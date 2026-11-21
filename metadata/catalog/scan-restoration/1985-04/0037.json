@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-04/packages/whole-issue/0037.json",
+    "sha256": "6e13268368675c215c121bff055913310bc61f22a94bebca0c990b42d79530db",
+    "bytes": 55262
+  },
+  "title": "테크니컬 : 애플 컴퓨터에 OMR 카드 리더를 쓸 수 있다",
+  "toc_entry_id": "maso-1985-04-toc-0037",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/articles/0037/map.json",
+    "sha256": "5067c6ea0982a4bf90b591f8f564e2569c36f18a0e8993ffe10e1edf7e292408",
+    "bytes": 40349
+  },
+  "reading": {
+    "path": "archive/scans/1985-04/restoration/whole-issue/articles/0037/reading.json",
+    "sha256": "c7dac199a4241abc5ec6cd896624dd5419cb9ae557e355720fe8d90b9f125c9b",
+    "bytes": 127810
+  },
+  "native_manifest_sha256": "fe8ba10a0f567484c9ab4256c72a5ce9a4fd7c75ee0aeecae8b478bb704015e8",
+  "independent_matching_files": 210
+}
