@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-08/packages/whole-issue/0018.json",
+    "sha256": "6dd2954bab2cabcda3594e4e393d378ce54e671f921b9982c8dcd3afde268324",
+    "bytes": 8542
+  },
+  "title": "MSX용 시계",
+  "toc_entry_id": "maso-1985-08-toc-0018",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-08/restoration/whole-issue/articles/0018/map.json",
+    "sha256": "08aacc2e270b8660d008335f7ddb2c7e9561fde908a389b6b93fbf55c22557e3",
+    "bytes": 6342
+  },
+  "reading": {
+    "path": "archive/scans/1985-08/restoration/whole-issue/articles/0018/reading.json",
+    "sha256": "215a9f85ddefd20e3c4c4e60f60907e8464a504d556e78e25f8ca40b727eae97",
+    "bytes": 6577
+  },
+  "native_manifest_sha256": "29b319344373720ff96429faf8d70264c18e4cc944d679ef3b49e1a396f7c0b3",
+  "independent_matching_files": 39
+}
