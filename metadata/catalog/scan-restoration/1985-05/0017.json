@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-05/packages/whole-issue/0017.json",
+    "sha256": "4fd3c63ae957b5bb6c8502031008424f43c0db31735cb3a04278e7e3d81a448e",
+    "bytes": 20798
+  },
+  "title": "자동 메뉴",
+  "toc_entry_id": "maso-1985-05-toc-0017",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0017/map.json",
+    "sha256": "eb1954e606b5ab65f858832383db5c220b76717b91cab43945190994e98fb008",
+    "bytes": 11614
+  },
+  "reading": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0017/reading.json",
+    "sha256": "8ce299b691bd1b3dd2093cb094dfbfdcf113765b012e885600bce5e47f0f5685",
+    "bytes": 19191
+  },
+  "native_manifest_sha256": "6fc89ce5cea13e0f81346f57b22d50c6bce681e2cd8bb7b14a78efdd2ac3431c",
+  "independent_matching_files": 90
+}
