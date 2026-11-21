@@ -1,0 +1,123 @@
+{
+  "toc_entry_id": "maso-1985-05-toc-0030",
+  "stage": "source-map-and-transcription-pass",
+  "source_filename_numbers": [
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+  ],
+  "map": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0030/map.json",
+    "sha256": "a51d9be785601f14aae3dbcd1be2f3ef124c9ffc0b1ec8a72a10da2b3009ce83",
+    "bytes": 32204
+  },
+  "observations": [
+    {
+      "path": "archive/scans/1985-05/restoration/whole-issue/articles/0030/ocr-097/observations.json",
+      "sha256": "db7f89c5ce7efc273ca2c5e662e957888f7800911e6c896475718cbfe1e8ff48",
+      "bytes": 9166
+    },
+    {
+      "path": "archive/scans/1985-05/restoration/whole-issue/articles/0030/ocr-098/observations.json",
+      "sha256": "d9e3cd2de093413ba4fc4af1f5de681c125a25af24b173f161a57d260f23c41f",
+      "bytes": 6882
+    },
+    {
+      "path": "archive/scans/1985-05/restoration/whole-issue/articles/0030/ocr-099/observations.json",
+      "sha256": "a52314f87867c29f11b59c3dd524e5e0e484b592a7faabae6fd7612bb246c805",
+      "bytes": 9376
+    },
+    {
+      "path": "archive/scans/1985-05/restoration/whole-issue/articles/0030/ocr-100/observations.json",
+      "sha256": "5d4e5e69be5ebff9c2e6cae3e65d8dde53219e44420944c9d8b95827f87a38cb",
+      "bytes": 5648
+    },
+    {
+      "path": "archive/scans/1985-05/restoration/whole-issue/articles/0030/ocr-101/observations.json",
+      "sha256": "c89538e77fcf9572bb27be2413ba1de9ffe0bc273c407ce079542d77d420604b",
+      "bytes": 2011
+    },
+    {
+      "path": "archive/scans/1985-05/restoration/whole-issue/articles/0030/ocr-102/observations.json",
+      "sha256": "50a5ba3aa81569457b86f20270aae3174204b33217a8763d7ad56d10099bf5f8",
+      "bytes": 4429
+    },
+    {
+      "path": "archive/scans/1985-05/restoration/whole-issue/articles/0030/ocr-103/observations.json",
+      "sha256": "9ddf2de68c5c7afe37ede36fe361dd3847f77024bf2308029e2c5f211e48ce07",
+      "bytes": 2011
+    },
+    {
+      "path": "archive/scans/1985-05/restoration/whole-issue/articles/0030/ocr-104/observations.json",
+      "sha256": "960acf0ec33065ae7f225645a7a219098a567616a371746f905833e568c590e3",
+      "bytes": 2012
+    },
+    {
+      "path": "archive/scans/1985-05/restoration/whole-issue/articles/0030/ocr-105/observations.json",
+      "sha256": "b7f1daa29c8c084337c762f9a1bcf9e7984d5c7910af6b5e49b880f7766a25bb",
+      "bytes": 4431
+    },
+    {
+      "path": "archive/scans/1985-05/restoration/whole-issue/articles/0030/ocr-106/observations.json",
+      "sha256": "fe13e7f6a4848dc5917b9951c84fedaf2ab3f4e1526794a4f79db581cd6be2d5",
+      "bytes": 2011
+    },
+    {
+      "path": "archive/scans/1985-05/restoration/whole-issue/articles/0030/ocr-107/observations.json",
+      "sha256": "04edc55be2499bf42f43a0137a9b8eee4ba2ebb1045d2abcf2e4f321f753c109",
+      "bytes": 2011
+    },
+    {
+      "path": "archive/scans/1985-05/restoration/whole-issue/articles/0030/ocr-108/observations.json",
+      "sha256": "96dbd88258782f89a59bddb006adbca28a9e84c04d89fe7c88cad85d12bca2b8",
+      "bytes": 2011
+    },
+    {
+      "path": "archive/scans/1985-05/restoration/whole-issue/articles/0030/ocr-109/observations.json",
+      "sha256": "8e928941b69c39cc424b97ece5ef079754d7b9cc0e0deef52ecf7772dce02933",
+      "bytes": 2011
+    },
+    {
+      "path": "archive/scans/1985-05/restoration/whole-issue/articles/0030/ocr-110/observations.json",
+      "sha256": "f0f587aebf292a8c14a0621da0a45a60b21310b2d4d182ae72b31dfd0031c158",
+      "bytes": 2011
+    },
+    {
+      "path": "archive/scans/1985-05/restoration/whole-issue/articles/0030/ocr-111/observations.json",
+      "sha256": "a467266dbec8d0b460ee53d73474de150cf048d315569a6f6e7697b484282480",
+      "bytes": 2007
+    },
+    {
+      "path": "archive/scans/1985-05/restoration/whole-issue/articles/0030/ocr-112/observations.json",
+      "sha256": "b72a0c40177d51b34254a8329fdb662c5836a0339c4333d7b028098dc1c325c9",
+      "bytes": 802
+    }
+  ],
+  "reading_pass": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/passes/0030/guide-and-reports.json",
+    "sha256": "3ecfa1a739a6db140f632918ec3c31a6b203e52b68c286b346b2e3560bea3bba",
+    "bytes": 16374
+  },
+  "mapped_regions": 41,
+  "transcribed_regions": 27,
+  "checks": [
+    "All 22 printed pupil rows sum to their stated totals. Both report cards match their class-sheet rows. The 20 subject totals sum to 97,264."
+  ],
+  "pending": [
+    "Transcribe and check the three MSX BASIC listings across folios 97–108.",
+    "Build and independently rebuild the article package."
+  ]
+}

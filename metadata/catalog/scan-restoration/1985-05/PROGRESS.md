@@ -109,3 +109,5 @@ The [first transcription pass for 황상철 성적처리 프로그램, folios 74
 [Advertisement on folio 231](unlisted-231.json). Transcribed the Apple Computer House retailer panel below the classified listings, including its service promises, installment terms, stocked models and location diagram.
 
 [Apple Global Editor mapping and guide pass](passes/0001-guide-and-examples.json). Mapped folios 113–125 and transcribed the guide, worked screen examples and references. The assembler listing on folios 117–125 is under review. This pass does not count as a checked article package.
+
+[MSX grade-processing guide and reports](passes/0030-guide-and-reports.json). Transcribed the guide, both memory maps, the printer controls, two sample report cards and the class sheet. Verified all 22 printed pupil totals and the 20 subject totals. The three BASIC listings and article rebuild are pending.
