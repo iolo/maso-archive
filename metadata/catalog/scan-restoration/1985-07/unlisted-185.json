@@ -1,0 +1,13 @@
+{
+  "volume": "1985-07",
+  "source_page": {
+    "path": "archive/scans/1985-07/pages/page-185.jpg",
+    "sha256": "bef1d7a29fb2d1337a03f8c9537c46b5c5707291445cb1610170497e36a13ada",
+    "bytes": 8045136
+  },
+  "evidence": {
+    "path": "archive/scans/1985-07/restoration/whole-issue/unlisted/folio-185.json",
+    "sha256": "071ee76431e59aa265019bbe35d22a0f8baca2ff49138a1eac04067db858bb5a",
+    "bytes": 3210
+  }
+}

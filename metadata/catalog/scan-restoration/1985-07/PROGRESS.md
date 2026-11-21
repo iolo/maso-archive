@@ -72,3 +72,7 @@ Read all four consecutive July advertisements. The [Samwoo monitor tables](unlis
 ## TGR hexadecimal listing, pages 181–184
 
 Transcribed the [second TGR listing](0003-listing-2.json) across ten columns. All 248 row sums, 248 column sums and 31 grand totals agree with the 1,984 printed data bytes. The printed dump ends at F7BF, while the article instructs readers to save through F795. This verifies the hexadecimal listing. Review of the assembly listing continues.
+
+## Book, magazine, hardware and tape advertisements
+
+Read the [Silicon Valley Fever book panel](unlisted-111.json) beside the bulletin and the [July Computer Vision contents](unlisted-185.json) below the last TGR listing. The [Apple II cooling fan advertisement](unlisted-187.json) includes the installment prices and a coupon for five games. The [Banpo cassette subscription notice](unlisted-244.json) lists the supported computers, three rates and retail outlets.
