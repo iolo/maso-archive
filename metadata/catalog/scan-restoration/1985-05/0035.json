@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-05/packages/whole-issue/0035.json",
+    "sha256": "77f577ccfb8f50e85a97b4f98278f815197056dee83c3e23bfc56a81957c8669",
+    "bytes": 21480
+  },
+  "title": "유틸리티 : MSX 비트패턴",
+  "toc_entry_id": "maso-1985-05-toc-0035",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0035/map.json",
+    "sha256": "4f6f27619f3664972b828796c21a87029015655ff3a84cec68fc219f0cce9b36",
+    "bytes": 13317
+  },
+  "reading": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0035/reading.json",
+    "sha256": "e2864f791c58a55c5d95a2147dfb51d35434625c0377355ed68cf717fe307259",
+    "bytes": 23759
+  },
+  "native_manifest_sha256": "fa67c07a01d95ebc804addca752216be5175a8b59e01dbf57a9b446646df9c86",
+  "independent_matching_files": 89
+}
