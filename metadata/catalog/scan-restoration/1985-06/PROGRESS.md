@@ -15,6 +15,7 @@ The contents list Modula II twice at folio 78. Entry 0005 is the feature preview
 | [0026](0026.json) | 그림속에 멋진 글씨를 | 48 | Checked eight Apple graphics lettering steps, six framed command or prompt examples, and the credited clock-face illustration. | 82 |
 | [0011](0011.json) | 이 책을 처음 대하는 독자에게 | 23–24 | Partial. All 31 Apple checksums match and the three SPC loader spans cover the 76 DATA bytes. The two cited assembly figures are absent from the printed spread. | 73 |
 | [0012](0012.json) | QA | 25–26 | Transcribed four reader exchanges, the eight Apple display switches and the SPC BASIC conversion example. Preserved the repeated switch-group number and the printed numeric range. | 54 |
+| [0010](0010.json) | 애독자 광장 | 19–22 | Read thirteen signed letters and six editorial replies. Joined the split-column letters on machine language, the MZ-731 and networking. | 84 |
 
 The [four-face cover set](covers.json) retains the original front, inside-front, inside-back and back. Selected labels include both cover features, the competition appendix and all three advertisers. Two builds matched across all eleven cover-set files.
 
