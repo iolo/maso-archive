@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-06/packages/whole-issue/0039.json",
+    "sha256": "1e1528a9530a3e944fbe0cf67d4ad99ef522cdeda2c56f10fdc0ed7159fad6eb",
+    "bytes": 47221
+  },
+  "title": "독자가 선정한 테마 : 도스툴 키트 어셈블러(1)",
+  "toc_entry_id": "maso-1985-06-toc-0039",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/articles/0039/map.json",
+    "sha256": "e30bee90ebec58811d8de56374f554076140b8367aa8dc63276d88b4e424a0fb",
+    "bytes": 30803
+  },
+  "reading": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/articles/0039/reading.json",
+    "sha256": "ca0cdd4c43bf2085a000c587b275a757dd3749e6322a4f5483e71b8d38c4842c",
+    "bytes": 58087
+  },
+  "native_manifest_sha256": "1b2148cd2996ac9c380d0a700cdf025ae8397fbdb4a7235cd45d5f9a001ee39f",
+  "independent_matching_files": 196
+}
