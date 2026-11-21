@@ -100,3 +100,7 @@ Read the [HZ-80 kit and printer buffer](unlisted-043.json), the [repair service 
 ## July source dispositions outside the article packages
 
 Linked the [33 non-article numbered pages](unlisted-dispositions.json) to their reviewed evidence. Ten additional pages have advertisements, notices or an index sharing space with articles. The paired GoldStar advertisements, two contents pages and two sides of the subscription form retain their reading order.
+
+## July 1985 volume assembly
+
+The [assembly record](volume-assembly.json) accounts for all four covers and 270 numbered pages. The 47 contents entries resolve to 38 articles and nine section headings. Pages 242 and 268 each belong to two articles. The 33 numbered pages outside articles include 25 advertisement pages, two contents pages, two section dividers, two notice pages and both sides of the subscription form. Forty supplementary readings preserve those materials and panels sharing article pages, alongside the separate contents transcription.
