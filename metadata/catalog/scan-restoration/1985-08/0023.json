@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-08/packages/whole-issue/0023.json",
+    "sha256": "3fe33438e3116ce3d1ebd4376742185f6afa11783d93b858c3c7c92cdc69c9ad",
+    "bytes": 6146
+  },
+  "title": "광소자응용 노우하우",
+  "toc_entry_id": "maso-1985-08-toc-0023",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-08/restoration/whole-issue/articles/0023/map.json",
+    "sha256": "6c4b776990857df6dd78049e5c0e31230dff94660efeffb0566bef5b503f8d6f",
+    "bytes": 4449
+  },
+  "reading": {
+    "path": "archive/scans/1985-08/restoration/whole-issue/articles/0023/reading.json",
+    "sha256": "b2bf895f023d4e793a508a0442c48c0d8f2a9cc9445ec3c3ef87b16a0805d2b4",
+    "bytes": 7862
+  },
+  "native_manifest_sha256": "3c90ede523dad8109bdf2031f3db1699747f1460e3c5f69036376b36571e42df",
+  "independent_matching_files": 29
+}
