@@ -32,6 +32,7 @@ The contents list Modula II twice at folio 78. Entry 0005 is the feature preview
 | [0046](0046.json) | 기동 순찰대 | 236–239 | Readable. The AUTO RACE dump contains 3,185 bytes. All 399 printed row checksums match, and the BSAVE length agrees with the single byte in the last row. | 81 |
 | [0045](0045.json) | 봄날의 꿈 | 232–235 | Partial. All 225 printed BASIC lines restored, including 45 maze rows and nine 32-byte sprite patterns. The DATA stream is thirteen entries short before the music strings. | 58 |
 | [0002](0002.json) | MLE II | 130–136 | Partial. Three listings and nineteen patch entries checked. At $4958 eight bytes sum to $03D5 but the page gives $03E5. The replacement table and assembly operand also contain discrepancies. | 140 |
+| [0003](0003.json) | ALE II | 137–143 | The launcher, annotated ROM patches, screen-line diagram and both editor listings were read. All 97 machine-dump row sums and all 509 independently assembled screen-editor bytes match. | 119 |
 
 The [four-face cover set](covers.json) retains the original front, inside-front, inside-back and back. Selected labels include both cover features, the competition appendix and all three advertisers. Two builds matched across all eleven cover-set files.
 

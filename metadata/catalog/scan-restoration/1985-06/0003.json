@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-06/packages/whole-issue/0003.json",
+    "sha256": "47aaf990ef09aa7ad57c67b088257533bcfc12f62f7b0829c464f292bd024d01",
+    "bytes": 29462
+  },
+  "title": "ALE II",
+  "toc_entry_id": "maso-1985-06-toc-0003",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/articles/0003/map.json",
+    "sha256": "800be98ca355813376beb49d616ac8f2ecf8bc8635b8e99328cfcd377415c653",
+    "bytes": 20488
+  },
+  "reading": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/articles/0003/reading.json",
+    "sha256": "7a3db87c6fb4bb63b098dd1d960ea24fb3fa31858d9a75134fb10a27f543bc15",
+    "bytes": 51705
+  },
+  "native_manifest_sha256": "6304f0f92dc7ec0780816b39959330efe4f7b05739b1086efb3ff09df5574198",
+  "independent_matching_files": 119
+}
