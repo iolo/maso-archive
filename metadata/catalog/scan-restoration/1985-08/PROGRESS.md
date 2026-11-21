@@ -72,3 +72,5 @@ Mapped and transcribed the Hong Ik Hangul computer, Gwanghwamun PC-8000 sale, Do
 Read the five dealer advertisements printed alongside the classified notices on pages 238–242. Page 239 includes the Yeouido street map and page 240 carries the sideways Bora computer sale. Each advertisement has a separate source-linked receipt.
 
 Mapped the remaining full-page advertisements on pages 97, 147, 185, 197, 236 and 247. The back-volume diskette catalog retains its six program collections, the Lode Runner password and language-package prices. Other panels preserve the software dealer offers, service maps, summer MSX promotion and two textbook advertisements.
+
+The [page disposition record](unlisted-dispositions.json) links each of the 38 numbered pages outside article ownership to its reviewed evidence. Twelve article-owned pages also carry separately recorded insets. The contents spread and the two sides of the subscription mailer each have a paired-page record.
