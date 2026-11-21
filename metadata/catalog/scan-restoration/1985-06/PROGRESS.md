@@ -25,6 +25,7 @@ The contents list Modula II twice at folio 78. Entry 0005 is the feature preview
 | [0014](0014.json) | 복덕방 | 241–243 | Read the submission rules, coupon and 24 notices. Partial. One exchange starts at option ③ in print. Joined the split MSX sale across both columns on folio 243. | 38 |
 | [0013](0013.json) | 정보 레이다 | 166–170 | Read ten domestic and two overseas reports, including all 25 spring conference paper titles and contributors. Rejoined the split H-NET boot instructions and the Univac 1100/91E designation. | 96 |
 | [0028](0028.json) | 베이직 모니터 | 49–59 | Reassembled all 630 printed bytes in the 430-line monitor listing. Checked the 149-line BASIC demo, all 15 menu labels and the matching 27-byte hex and decimal sound routines. | 186 |
+| [0029](0029.json) | 교사가 제작한 성적처리 프로그램 : PEEK·POKE 성적처리 프로그램 | 61–76 | Partial. Both MSX BASIC listings restored, 238 and 170 numbered lines. Listing 2 calls a vacant-seat handler twice, but the printed target is END. | 107 |
 
 The [four-face cover set](covers.json) retains the original front, inside-front, inside-back and back. Selected labels include both cover features, the competition appendix and all three advertisers. Two builds matched across all eleven cover-set files.
 

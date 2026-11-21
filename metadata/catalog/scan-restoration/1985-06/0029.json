@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-06/packages/whole-issue/0029.json",
+    "sha256": "52a1316fa987270be0f01eb094d71da498a0b336d4aabdf90f867c8dd411c225",
+    "bytes": 32203
+  },
+  "title": "교사가 제작한 성적처리 프로그램 : PEEK·POKE 성적처리 프로그램",
+  "toc_entry_id": "maso-1985-06-toc-0029",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/articles/0029/map.json",
+    "sha256": "5bd4e373f87c010a989782a02107bf7a8957d732f6167ee0cb54cec9d3db1034",
+    "bytes": 22836
+  },
+  "reading": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/articles/0029/reading.json",
+    "sha256": "84cdc534b555e48b71c41053e78d3da548fb13e91551f7aa5deb4c9ede210ca8",
+    "bytes": 91774
+  },
+  "native_manifest_sha256": "07afba0c19519b2f42689674d13afc06366592785816c0afcd89abfb1463b897",
+  "independent_matching_files": 107
+}
