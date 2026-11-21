@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-06/packages/whole-issue/0021.json",
+    "sha256": "84d9103a3f1be48c590395d420b3ade37b11077039c6a326dc215bf97ff75cbf",
+    "bytes": 12104
+  },
+  "title": "KEY BEEP의 활용",
+  "toc_entry_id": "maso-1985-06-toc-0021",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/articles/0021/map.json",
+    "sha256": "24959246d360c9cccd5d2a7b50344fb8279efe623d21b040c21e52402ee79eda",
+    "bytes": 7692
+  },
+  "reading": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/articles/0021/reading.json",
+    "sha256": "6fedbd43e301ab10cc33c43cf9bf4a0e48cc844cdf9b633bf94e39162de03aa9",
+    "bytes": 15856
+  },
+  "native_manifest_sha256": "0e41c36a85d32910fa74b625ce053dd3b464cbfbe3a9c3cee4c3601b784be8c4",
+  "independent_matching_files": 55
+}
