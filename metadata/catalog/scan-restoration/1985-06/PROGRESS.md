@@ -59,3 +59,7 @@ Checked the remaining eleven full-page advertisements on scans 8, 9, 11, 14, 15,
 The [unlisted source dispositions](unlisted-dispositions.json) account for all 27 numbered scans outside articles, plus separate evidence for eight panels sharing article pages. The GoldStar campaign, the contents spread and the subscription form each retain their page relationships and original reading order.
 
 The native volume exporter now carries a repeated contents reference to its selected article, including the source TOC image, opening-page pin and validation record. Eleven exporter tests passed, including a portable check after the original evidence was removed and rejection of a self-reference. This verifies the exporter behavior. June's page 78 target still requires its own restored article before the volume can be assembled.
+
+## June 1985 volume assembly
+
+The [assembly record](volume-assembly.json) accounts for all 262 numbered pages and four covers. The 47 contents entries resolve to 37 article bodies, nine headings and a second reference to the Modula II feature on page 78. Pages 253 and 260 each retain two article owners. The assembled volume includes both contents pages, the section dividers, advertisements, shared panels and both sides of the subscription mailer.
