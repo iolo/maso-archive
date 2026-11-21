@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-06/packages/whole-issue/0028.json",
+    "sha256": "55c17aa9201966bdedd75272b5677d79c70808a88822279b3e4b8cb4c00f5581",
+    "bytes": 47166
+  },
+  "title": "베이직 모니터",
+  "toc_entry_id": "maso-1985-06-toc-0028",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/articles/0028/map.json",
+    "sha256": "1683c9b3f5904fad16b28a38748f29ed6a9b8186134ddfc857330004e25f3fd8",
+    "bytes": 31322
+  },
+  "reading": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/articles/0028/reading.json",
+    "sha256": "36aaa35efd001224a328cf9eb7500e5515358372f3bff616644abb5922fd0eaf",
+    "bytes": 84459
+  },
+  "native_manifest_sha256": "ab9ed00c6c8213a16fb602fd14f3dcd2d0fe677280401f0fb43b6d9f8ba75fd3",
+  "independent_matching_files": 186
+}
