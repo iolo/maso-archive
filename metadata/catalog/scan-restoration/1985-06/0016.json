@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-06/packages/whole-issue/0016.json",
+    "sha256": "68de929634a20fa9d7f1d61754fbc8c084832f5ee9f77d554fcb13f4d273fafc",
+    "bytes": 4344
+  },
+  "title": "게시판",
+  "toc_entry_id": "maso-1985-06-toc-0016",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/articles/0016/map.json",
+    "sha256": "0f16dad09049cd9c0f2fc878238c91468df499a93c8ec624ed7a82da671a5c42",
+    "bytes": 3822
+  },
+  "reading": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/articles/0016/reading.json",
+    "sha256": "58301733cd708b7c75a95150279fa190186e3b4b3ecd77ed97ebde3d2b7a66b5",
+    "bytes": 2156
+  },
+  "native_manifest_sha256": "90e3a2f2e95417840a8ab1b78ee189d9f6a5af2439b366baf3340e5872ca08dc",
+  "independent_matching_files": 21
+}
