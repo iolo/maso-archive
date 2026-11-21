@@ -76,3 +76,7 @@ Transcribed the [second TGR listing](0003-listing-2.json) across ten columns. Al
 ## Book, magazine, hardware and tape advertisements
 
 Read the [Silicon Valley Fever book panel](unlisted-111.json) beside the bulletin and the [July Computer Vision contents](unlisted-185.json) below the last TGR listing. The [Apple II cooling fan advertisement](unlisted-187.json) includes the installment prices and a coupon for five games. The [Banpo cassette subscription notice](unlisted-244.json) lists the supported computers, three rates and retail outlets.
+
+## Remaining opening advertisements
+
+Read the [Royal computers](unlisted-012.json), [EXIM drive](unlisted-014.json), [three Cyborg models](unlisted-015.json), [JJ Hangul terminal](unlisted-016.json), [Hongik summer sale](unlisted-017.json) and [Videx and CAD products](unlisted-020.json). The Cyborg page separately identifies 8-bit and 16-bit networks. Hongik gives the sale period as July 20 through August 20. These six records finish the opening advertisements through page 20.
