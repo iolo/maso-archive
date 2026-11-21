@@ -64,3 +64,5 @@ Corrected the page 254 source ledger description against the checked subscriptio
 Mapped and transcribed the Hong Ik Hangul computer, Gwanghwamun PC-8000 sale, Dong-A encyclopedia and Star printer advertisements on pages 9, 16, 17 and 20. These receipts cover the specifications, installment and bundle prices, dealer contacts and the map to the PC-8000 sale.
 
 Read the five dealer advertisements printed alongside the classified notices on pages 238–242. Page 239 includes the Yeouido street map and page 240 carries the sideways Bora computer sale. Each advertisement has a separate source-linked receipt.
+
+Mapped the remaining full-page advertisements on pages 97, 147, 185, 197, 236 and 247. The back-volume diskette catalog retains its six program collections, the Lode Runner password and language-package prices. Other panels preserve the software dealer offers, service maps, summer MSX promotion and two textbook advertisements.
