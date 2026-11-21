@@ -1,0 +1,13 @@
+{
+  "volume": "1985-05",
+  "source_page": {
+    "path": "archive/scans/1985-05/pages/page-029.jpg",
+    "sha256": "ee070c3da54d3c9601bb55fc2beec48635f3a9536721a173de950ac6736aa0bc",
+    "bytes": 9391606
+  },
+  "evidence": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/unlisted/panel-029.json",
+    "sha256": "dccd62bc4a4ae0f2ee6604e26e17dcb962cd949e040f1ffdd275a4f1ec446e68",
+    "bytes": 2671
+  }
+}
