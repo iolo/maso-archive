@@ -1,0 +1,37 @@
+{
+  "volume": "1985-06",
+  "recipe": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/covers/recipe.json",
+    "sha256": "593db76634d5945a5983746abcdd621b1a07bf5c06a865a35406cdf146996c75",
+    "bytes": 435
+  },
+  "review": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/covers/review.json",
+    "sha256": "b33b0132dc58b9ad8f8f91c52802af768904b2964c37483a2d45fa424b9ce948",
+    "bytes": 13424
+  },
+  "faces": {
+    "front": {
+      "path": "archive/scans/1985-06/covers/front.jpg",
+      "sha256": "4d4749229ec51248473a479eb868389b782bdf335c3d3f2295559b71c845c123",
+      "bytes": 10838665
+    },
+    "inside-front": {
+      "path": "archive/scans/1985-06/covers/inside-front.jpg",
+      "sha256": "0b0036444b2a3ebd22f6ea67f8846d2ecef6bed73a60192885e3d8c71a51c2fd",
+      "bytes": 7949220
+    },
+    "inside-back": {
+      "path": "archive/scans/1985-06/covers/inside-back.jpg",
+      "sha256": "09156d95c6edf2c0bc37be8fca8000c7086fad1da58e56472030c1d93c0d38ce",
+      "bytes": 8502576
+    },
+    "back": {
+      "path": "archive/scans/1985-06/covers/back.jpg",
+      "sha256": "f68d25792668d3e51eaa282d89d06fce466f60f3c2644175e8820ac182327b17",
+      "bytes": 11183457
+    }
+  },
+  "native_manifest_sha256": "025f1ebfd9c2e04fe6470cf2599931b96497a09fadfb773ad97053fdd66cad07",
+  "independent_matching_files": 11
+}
