@@ -28,6 +28,7 @@ The ledger associates 229 distinct numbered pages with articles. The image-proce
 | [0027](0027.json) | 베이직 강좌 : MSX 베이직 | 60–72 | Read all six sections and compared the successive game and graph listings. The folio 68 example screen prints 10.5 for the five scores. Its prose and the later screens correctly give 10.6. Preserved the final listing variants and an unclear win message. | 587 |
 | [0044](0044.json) | 똘이의 어린이날 | 223–225 | Restored the 3D Alien Town game and editorial translation credit. Joined three split lines and checked all 111 BASIC line numbers, 42 branch references and 13 DATA values. | 58 |
 | [0035](0035.json) | 유틸리티 : MSX 비트패턴 | 146–149 | Restored all seven pattern-editing functions and the 148-line MSX listing. Decoded the three eight-byte patterns and checked the printed guide against the actual routine numbers. | 89 |
+| [0029](0029.json) | 황상철 성적처리 프로그램 | 74–93 | Compared all 83 regions, including eight listings and six sample reports. Marked the article partial for two breaks in the published code. The 74 seat assignments form a permutation, and its first twelve values match the printed roster. | 317 |
 
 The [contents transcription](contents-page.json) records both pages, all 45 entries, five feature summaries, staff credits and illustrations. The 37 printed opening folios agree with the catalog. The [eight section headings](headings.json) retain their printed labels, page geometry and links to their child articles.
 
@@ -55,4 +56,4 @@ The [program-tape subscription advertisement on folio 226](unlisted-226.json) re
 
 The [Sewoon technical bookstore advertisement on folio 149](unlisted-149.json) records the services, location diagram, branch, address and three telephone numbers. Each region falls inside the advertisement boundary excluded from the bit-pattern editor.
 
-The [first transcription pass for 황상철 성적처리 프로그램, folios 74–93](passes/0029-guide-and-first-three.json), maps all 20 pages and preserves reviewed readings for 47 of 83 regions. These include all twelve explanatory sections, the first three listings, and the folio 75 table. Each of its thirteen columns sums to the printed 683. Five program listings and the sample printouts still need comparison before this article can enter the checked-package count.
+The [first transcription pass for 황상철 성적처리 프로그램, folios 74–93](passes/0029-guide-and-first-three.json), maps all 20 pages and preserves reviewed readings for 47 of 83 regions. These include all twelve explanatory sections, the first three listings, and the folio 75 table. Each of its thirteen columns sums to the printed 683. The subsequent [article package](0029.json) incorporates this pass and the remaining listings and sample printouts.

@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-05/packages/whole-issue/0029.json",
+    "sha256": "599bdc9658623c7a9961058a63f712c2e8aeb9f94b467f532949816d8dc868f0",
+    "bytes": 80641
+  },
+  "title": "황상철 성적처리 프로그램",
+  "toc_entry_id": "maso-1985-05-toc-0029",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0029/map.json",
+    "sha256": "2e8721312bba876c46b7a6ffa8b6719d447f32803adce96639522a04ee63f94c",
+    "bytes": 54205
+  },
+  "reading": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0029/reading.json",
+    "sha256": "7ebedad58722f4311b97087f596dd7e98605ceb9a07b926409dcdb330d49a46e",
+    "bytes": 134564
+  },
+  "native_manifest_sha256": "e77f5e4d2c13d7cbd5365b6756d01fbb60215fdd444baa3ce2cffa78056e8702",
+  "independent_matching_files": 317
+}
