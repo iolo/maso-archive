@@ -1,0 +1,22 @@
+{
+  "evidence": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/contents.json",
+    "sha256": "2b8a043f9343be2d413f72b9f93d433e434618fdcae965e8ca44fe07963a829a",
+    "bytes": 25032
+  },
+  "source_pages": [
+    {
+      "path": "archive/scans/1985-05/pages/page-014.jpg",
+      "sha256": "0072799102d3ed73907209502c0fdfa913f711a30b82330444a7fbdf709d89eb",
+      "bytes": 9005654
+    },
+    {
+      "path": "archive/scans/1985-05/pages/page-015.jpg",
+      "sha256": "76b6c67ce9fa3c32f96d0eafe0b55de7b7bfbe162efb6620fdf3c0595668dcb6",
+      "bytes": 8825435
+    }
+  ],
+  "catalog_identities": 45,
+  "numbered_article_references": 37,
+  "printed_reference_discrepancies": []
+}
