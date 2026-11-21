@@ -34,3 +34,5 @@ Folio 31 settles a digit in the SPC-1000 loader on folio 23. Line 920 gives `86`
 The [book advertisement on folio 29](unlisted-029.json) and the [publisher imprint on folio 252](unlisted-252.json) have separate transcriptions and source regions. The imprint gives May 1, 1985 as the publication date and identifies this as the nineteenth volume.
 
 The [illustrated title page on folio 17](unlisted-017.json) confirms the May date and serial number 19. The [school software divider on folio 73](unlisted-073.json) preserves the teachers’ reason for publishing their grade-processing programs. Each page has separate source coordinates for its artwork and text.
+
+The [monthly software contest notice on folio 132](unlisted-132.json) records the scoring weights, cassette or diskette submission instructions, all eleven requested details, postmark deadline and prizes. Folio 133 carries the separate contest commentary.
