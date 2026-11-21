@@ -57,3 +57,20 @@ The [non-article page review](other-source-dispositions.json) checked the printe
 | [0037](0037.json) | 테크니컬 : 애플 컴퓨터에 OMR 카드 리더를 쓸 수 있다 | 150–167 | Matched all 256 serial-card bytes to the printed assembly and checked the 6,017-byte SCANCOM listing against all eight ITESTER entry vectors. Includes both BASIC listings, the sample card, and the 69 printed class rows and four individual reports. | 210 |
 
 Read and pinned six [shared-page panels](shared-page-panels.json) on folios 29, 85, 95, 103, 180 and 264. These include the national Micromouse competition notice and five advertisements. Each reading uses the excluded region from its article map. Both articles on folio 110 already have their own packages.
+
+## April 1985 volume verification
+
+The cover-to-cover restoration of the supplied April 1985 volume is complete. Its 47 contents entries resolve to 37 articles and ten section headings. The 270 source images comprise four cover faces, 239 numbered pages carrying articles, and 27 other numbered pages. The export preserves both owners of folio 110, the printed contents, and twelve transcriptions of unlisted material.
+
+Thirty-five articles are readable. *APPLE SPRINT* (folios 46–51) refers to two explanatory lists absent from the article. The publisher abridged *Exrion* (folios 202–220), and the checksum printed at $6100 differs from the sum of its eight printed bytes. Both articles carry the partial designation. Their gaps, source regions and review notes remain available to volunteers.
+
+Both volume builds produced the same manifest and all 5,656 files matched. The standalone check passed with access to the export and the two installed article schemas. All 29 listing downloads matched the reviewed text, and all ten volume-export regression tests passed. The durable restoration and package directories contain only data and reconstruction records. The [volume receipt](../1985-04-whole-issue.json) identifies the checked build.
+
+To reproduce the data export from the repository root, choose a fresh output directory.
+
+```sh
+export PYTHONPATH=.:src
+python3 -m tools.pdf_restore.page_issue archive/scans/1985-04/packages/issue/selection.json
+python3 -m tools.pdf_restore.image_issue --recipe archive/scans/1985-04/packages/issue/recipe.json --output work/scan-restoration/1985-04-whole/fresh-volume
+python3 -m tools.pdf_restore.image_issue --check --output work/scan-restoration/1985-04-whole/fresh-volume
+```

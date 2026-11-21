@@ -1,12 +1,19 @@
 # Donated scan restoration progress
 
-Updated 2026-11-20. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
+Updated 2026-11-21. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 ## April 1985 scan volume
 
-The [April restoration log](metadata/catalog/scan-restoration/1985-04/PROGRESS.md)
-records the source inventory and article rebuilds. The supplied volume has
-266 numbered scans and four cover faces. Restoration is in progress.
+Restoration of the supplied April 1985 volume is complete. All 266 numbered
+scans and four cover faces are accounted for. The 47 contents entries resolve
+to 37 article packages and ten section headings. Of the articles, 35 are
+readable and two are partial. *APPLE SPRINT* refers to two explanatory lists
+absent from the article. The publisher abridged the *Exrion* program in print.
+
+Two standalone volume builds matched across all 5,656 files. All 29 listing
+downloads matched the reviewed transcriptions. The [volume receipt](metadata/catalog/scan-restoration/1985-04-whole-issue.json)
+records the build and verification. The [April restoration log](metadata/catalog/scan-restoration/1985-04/PROGRESS.md)
+gives the article ranges, source discrepancies and reproduction commands.
 
 ## January 1985 scan volume
 
