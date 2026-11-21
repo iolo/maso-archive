@@ -64,3 +64,9 @@ The [first transcription pass for 황상철 성적처리 프로그램, folios 74
 [Advertisement on folio 2](unlisted-002.json). Transcribed the Royal computer advertisement, the memory and keyboard specifications of all four pictured models, the manufacturer address and the regional dealer list.
 
 [Advertisement on folio 3](unlisted-003.json). Transcribed the Computer Town sale, service terms, shop hours, address, map labels and mail-in guide coupon. The store illustration and four interior photographs are mapped.
+
+[Advertisement on folio 4](unlisted-004.json). Transcribed the three Cyborg models, their advertised prices, X-NET and G-NET distances and node limits, training times and dealers.
+
+[Advertisement on folio 5](unlisted-005.json). Transcribed all seven model and price combinations, including the capacities of the five drive models, and the Hong Ick sales and service addresses.
+
+[Advertisement on folio 6](unlisted-006.json). Transcribed the Centech color diskette advertisement, three foreground media labels, the drive-purchase offer and the vendor’s contact details.
