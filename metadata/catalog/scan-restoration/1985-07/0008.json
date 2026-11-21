@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-07/packages/whole-issue/0008.json",
+    "sha256": "a263dba177c61090fca0bd0e33d1095afa4de0652b343df5764634c82af8e6a2",
+    "bytes": 16513
+  },
+  "title": "입력이 힘드십니까?",
+  "toc_entry_id": "maso-1985-07-toc-0008",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-07/restoration/whole-issue/articles/0008/map.json",
+    "sha256": "6b4593b495aad4fefa5a15d0c34408de2277b67a4d0e00a945761c9bc088de39",
+    "bytes": 9688
+  },
+  "reading": {
+    "path": "archive/scans/1985-07/restoration/whole-issue/articles/0008/reading.json",
+    "sha256": "103dc2a064b8098da2e243bc1175c85173970d4ad48c055919d1f06890f75fb9",
+    "bytes": 16755
+  },
+  "native_manifest_sha256": "b032dbf583d84033c6a573651492c896f9b1abfaba60851b27c89f4eae41a2d7",
+  "independent_matching_files": 73
+}
