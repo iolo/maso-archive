@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-05/packages/whole-issue/0001.json",
+    "sha256": "1bd1a10d83d553952ee411081811d8eb0409463db732de223b436e27afa90d92",
+    "bytes": 38510
+  },
+  "title": "특집 : AGE",
+  "toc_entry_id": "maso-1985-05-toc-0001",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0001/map.json",
+    "sha256": "d394665e7ac230888ef5d1c5a963329c4c49f1f29c87a0c8505a3c17f0694c54",
+    "bytes": 26902
+  },
+  "reading": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0001/reading.json",
+    "sha256": "f18ac0dc486ec876ed13d3364a2b2e47304ed3c8e02566eaf993f586b8bf39a9",
+    "bytes": 138385
+  },
+  "native_manifest_sha256": "ade3d3d4fe71fffd5f74a29024f626624c4d6c44df49a8a9184120aa98400566",
+  "independent_matching_files": 142
+}
