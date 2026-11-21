@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-05/packages/whole-issue/0031.json",
+    "sha256": "c2aa5adb7aa8882a8656d000b8a6f2398a556acc40cb37d21088d42dd0495c52",
+    "bytes": 8585
+  },
+  "title": "서평 : 마이컴 로봇 제작기술",
+  "toc_entry_id": "maso-1985-05-toc-0031",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0031/map.json",
+    "sha256": "8ef50c0bc221d9acad5d5ebbf18f84ce7d7291e04e84faf2b98c8c7db378fe23",
+    "bytes": 6075
+  },
+  "reading": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0031/reading.json",
+    "sha256": "fcb55733bf7c7918ae952d792ef543f988876360fe3192fb27e81f9b86fa794f",
+    "bytes": 16049
+  },
+  "native_manifest_sha256": "89b03dc97dbc3ef83d0ca6583607edf8b90363313d6e6486463b2ff24123835b",
+  "independent_matching_files": 36
+}
