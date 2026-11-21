@@ -16,6 +16,7 @@ Verified the [August source inventory](inventory.json) against the cleanup hashe
 | [0013](0013.json) | 컴퓨터 전자시계 | 31 | Read the SPC-1000 clock tip and flowchart. Checked both listings against the printed examples. | 38 |
 | [0027](0027.json) | 애독자 광장 | 23–24 | Read all four signed letters and both replies, including the cross-page SPC-1000 letter. | 76 |
 | [0018](0018.json) | MSX용 시계 | 45–46 | Read the MSX clock article, seven memory locations, version notes and fifteen program lines on the shared pages. | 39 |
+| [0019](0019.json) | USR함수 사용법 | 46–47 | Read both USR examples and verified all eleven BASIC DATA bytes against the disassembly. | 46 |
 
 ## Four cover faces
 

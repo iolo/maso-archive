@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-08/packages/whole-issue/0019.json",
+    "sha256": "1799d6b9fb40fc492e815f7f17f5cca073a5d7beb192475acbf27393af461f0f",
+    "bytes": 10360
+  },
+  "title": "USR함수 사용법",
+  "toc_entry_id": "maso-1985-08-toc-0019",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-08/restoration/whole-issue/articles/0019/map.json",
+    "sha256": "f6def0bdae5c749fc7a2b24e9966a7df24da066d88e0668b2e36b240539bdcb4",
+    "bytes": 7094
+  },
+  "reading": {
+    "path": "archive/scans/1985-08/restoration/whole-issue/articles/0019/reading.json",
+    "sha256": "ff36bb856a8c56712ce88f16f6d4248d0be7f340c13defb5bb2fc4d45724b855",
+    "bytes": 13719
+  },
+  "native_manifest_sha256": "28c99f00225f57aba43a2c4648973ca4e368a6787f25b6250be5c746f96bf343",
+  "independent_matching_files": 46
+}
