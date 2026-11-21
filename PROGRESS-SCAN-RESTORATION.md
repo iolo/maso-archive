@@ -2,6 +2,10 @@
 
 Updated 2026-11-21. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
+## June 1985 scan volume
+
+Restoration is in progress. All 266 supplied scans have been inventoried and the 37 distinct article bodies have been located. The [June restoration log](metadata/catalog/scan-restoration/1985-06/PROGRESS.md) records the shared folios, repeated contents reference and verified article packages.
+
 ## May 1985 scan volume
 
 Restoration of the supplied May 1985 volume is complete. All 254 numbered scans and four cover faces are accounted for. Its 45 contents entries resolve to 37 article packages and eight headings. Thirty-five articles are readable. The checksum guide cites two absent assembler figures, and two listings in 황상철 성적처리 프로그램 contain gaps in print. Both articles are marked partial.

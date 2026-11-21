@@ -1,0 +1,8 @@
+# June 1985 scan restoration
+
+The [opening inventory](inventory.json) verifies the canonical JPEGs for the 262 numbered scans and all four covers. The printed contents on scans 12–13 identify Vol. 20, June 1985. The [extent review](source-accounting.json) locates 37 article bodies, nine section headings and one cross-reference among the 47 catalog entries.
+
+The contents list Modula II twice at folio 78. Entry 0005 is the feature preview and 0031 identifies the article. The Input Tools II divider is on folio 129, followed by MLE II on 130–136 and ALE II on 137–143. Folios 253 and 260 each carry two separate articles. The source ledger accounts for the other 27 numbered scans as 21 advertisements, two contents pages, two dividers and both sides of the subscription mailer.
+
+| TOC | Printed title or catalog title | Folios | Review result | Rebuilt files |
+| --- | --- | --- | --- | ---: |
