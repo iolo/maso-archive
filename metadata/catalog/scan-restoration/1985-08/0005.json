@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-08/packages/whole-issue/0005.json",
+    "sha256": "bc6f3e0c8e6a862be252ffa5ce0737dc0d432886e362572680214b8646d228f3",
+    "bytes": 34567
+  },
+  "title": "기획 : 컴퓨터구입 어떻게 해야하나?",
+  "toc_entry_id": "maso-1985-08-toc-0005",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-08/restoration/whole-issue/articles/0005/map.json",
+    "sha256": "e81def0d0cbf1529d6876dda0bd44772c19fdd408bd94f46a538b4b65c23669e",
+    "bytes": 24726
+  },
+  "reading": {
+    "path": "archive/scans/1985-08/restoration/whole-issue/articles/0005/reading.json",
+    "sha256": "3bd561719c1acb4e2e44a13941fab330b4e537e040c91d47e4be9268f8b350f1",
+    "bytes": 82853
+  },
+  "native_manifest_sha256": "464beedfc6ce29211e8cecfd5a4ece2eeb5197e770fa8112bcb273860fa6231b",
+  "independent_matching_files": 146
+}
