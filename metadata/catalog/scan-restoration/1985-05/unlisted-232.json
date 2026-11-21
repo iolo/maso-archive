@@ -1,0 +1,13 @@
+{
+  "volume": "1985-05",
+  "source_page": {
+    "path": "archive/scans/1985-05/pages/page-232.jpg",
+    "sha256": "634114a37237420cd79723fa736c39daaa80a30c00a831967abab39f975b7007",
+    "bytes": 12759198
+  },
+  "evidence": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/unlisted/folio-232.json",
+    "sha256": "901574774dc50fd9dcab99021ea276740beb711de38e54239cc7bbacccd78df4",
+    "bytes": 4651
+  }
+}

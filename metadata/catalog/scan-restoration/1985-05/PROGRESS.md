@@ -82,3 +82,7 @@ The [first transcription pass for 황상철 성적처리 프로그램, folios 74
 [Advertisement on folio 13](unlisted-013.json). Transcribed the second page of the Cloud advertisement on folios 12–13, including four expansion boards, the CPC-16 computer and Cloud’s telephone and telex details.
 
 [Advertisement on folio 16](unlisted-016.json). Transcribed all four product labels, the Videx module’s three display modes and the showroom address and telephone numbers.
+
+[Advertisement on folio 112](unlisted-112.json). Transcribed the two columns of sixteen computer books, including prices, credits and the publisher’s address. A diagonal tear crosses the COBOL and Pascal entries and the EDP credit.
+
+[Advertisement on folio 232](unlisted-232.json). Transcribed the NEC PC-8001 seller’s seven feature paragraphs, software and model table, slogans and contact details.
