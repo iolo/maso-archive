@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-05/packages/whole-issue/0003.json",
+    "sha256": "515211d11effba5e11f327a895981402d89ef73c20aedf6fccfb1bd8ad0d5d35",
+    "bytes": 35867
+  },
+  "title": "마이크로 컴퓨터의 새로운 물결1 : IM AGE PROCESSING",
+  "toc_entry_id": "maso-1985-05-toc-0003",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0003/map.json",
+    "sha256": "757d9d8d8597d777f074aaab1ecec130047e4141dcd60874f2b35c2162698e2f",
+    "bytes": 27735
+  },
+  "reading": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0003/reading.json",
+    "sha256": "d7fee428ab1195ab5b61a307c64ef01272344d8043798bafecfa98335a95d753",
+    "bytes": 68226
+  },
+  "native_manifest_sha256": "2840bd449c27d9ce9c0c77fd35ab2ed6037f55a7c30439c0eba0384b526c5829",
+  "independent_matching_files": 155
+}
