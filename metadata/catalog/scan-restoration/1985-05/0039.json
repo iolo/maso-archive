@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-05/packages/whole-issue/0039.json",
+    "sha256": "651039b535808005de5e829669988d679fa678e34bc18c9519b73a26e251c0e8",
+    "bytes": 18701
+  },
+  "title": "그래픽의 세계 : 3차원 회전",
+  "toc_entry_id": "maso-1985-05-toc-0039",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0039/map.json",
+    "sha256": "6d53a653ceaad3a15fee50ecb410f666c1211810629eedfc02fc8ae32f898b00",
+    "bytes": 14894
+  },
+  "reading": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0039/reading.json",
+    "sha256": "59814b92c52ef96d2d58fcf88932a6946f35910ca7f6fb13bea12dcf334c1a61",
+    "bytes": 21714
+  },
+  "native_manifest_sha256": "082e6361fd1d39df767985c1b98ef036a1c6f2bc71942fc8dda534ae17110f5f",
+  "independent_matching_files": 84
+}

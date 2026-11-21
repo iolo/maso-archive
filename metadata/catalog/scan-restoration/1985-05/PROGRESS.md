@@ -29,6 +29,7 @@ The ledger associates 229 distinct numbered pages with articles. The image-proce
 | [0044](0044.json) | 똘이의 어린이날 | 223–225 | Restored the 3D Alien Town game and editorial translation credit. Joined three split lines and checked all 111 BASIC line numbers, 42 branch references and 13 DATA values. | 58 |
 | [0035](0035.json) | 유틸리티 : MSX 비트패턴 | 146–149 | Restored all seven pattern-editing functions and the 148-line MSX listing. Decoded the three eight-byte patterns and checked the printed guide against the actual routine numbers. | 89 |
 | [0029](0029.json) | 황상철 성적처리 프로그램 | 74–93 | Compared all 83 regions, including eight listings and six sample reports. Marked the article partial for two breaks in the published code. The 74 seat assignments form a permutation, and its first twelve values match the printed roster. | 317 |
+| [0039](0039.json) | 그래픽의 세계 : 3차원 회전 | 194–197 | Restored the four figures, projection and rotation formulas, and both Apple listings. The 74-line BASIC version and 58-line MAT version encode the same eight vertices and twelve edges. Kept the duplicate figure label and printed zero in the Z-axis matrix. | 84 |
 
 The [contents transcription](contents-page.json) records both pages, all 45 entries, five feature summaries, staff credits and illustrations. The 37 printed opening folios agree with the catalog. The [eight section headings](headings.json) retain their printed labels, page geometry and links to their child articles.
 
