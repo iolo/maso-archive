@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-05/packages/whole-issue/0042.json",
+    "sha256": "86d6e3123ae8c6489035e149e4cbf869364b0b7f5e6c43ef334c3c34ce2136a4",
+    "bytes": 21931
+  },
+  "title": "보석동자",
+  "toc_entry_id": "maso-1985-05-toc-0042",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0042/map.json",
+    "sha256": "6af0937e0a9678f486dfafa6e0eb695cef5928b9fb56a1607111b037a27c6795",
+    "bytes": 15407
+  },
+  "reading": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0042/reading.json",
+    "sha256": "b1bdaf215def43969c6d8f011f451aedfd01cb8a1387468eb74ae784c5973f54",
+    "bytes": 36568
+  },
+  "native_manifest_sha256": "d6028bfc7b7fdb20a31f93016161f1ddbf3ca0ffd6b878b90da8b2cb6b21d645",
+  "independent_matching_files": 90
+}
