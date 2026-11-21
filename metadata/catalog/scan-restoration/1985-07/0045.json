@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-07/packages/whole-issue/0045.json",
+    "sha256": "5176e93f2a090e0aeef5b6f21090ce509de84efe88a0ea14d86aadd64e638325",
+    "bytes": 6842
+  },
+  "title": "음향기법을 마스터하는 지름길은",
+  "toc_entry_id": "maso-1985-07-toc-0045",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-07/restoration/whole-issue/articles/0045/map.json",
+    "sha256": "3426811738e6fe5d46bb2012b020b9d05361b3ea3c9e4673a31c8f32cab5827e",
+    "bytes": 5903
+  },
+  "reading": {
+    "path": "archive/scans/1985-07/restoration/whole-issue/articles/0045/reading.json",
+    "sha256": "b249bc90030db205dd6c78ec09ad626d8e0bc1673b672e22b26fe1c1ee2fe5cf",
+    "bytes": 14149
+  },
+  "native_manifest_sha256": "7f4692691b403e7cf5893630253f19a3224c96c78599924810a175096ca3cdd0",
+  "independent_matching_files": 29
+}
