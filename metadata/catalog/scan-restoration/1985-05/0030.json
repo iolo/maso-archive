@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-05/packages/whole-issue/0030.json",
+    "sha256": "d711883179f8ac40fc54327db5accb92e102a774a0ff30b6fc5f319b58a8e417",
+    "bytes": 44828
+  },
+  "title": "PEEK, POKE 성적처리 프로그램",
+  "toc_entry_id": "maso-1985-05-toc-0030",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0030/map.json",
+    "sha256": "a51d9be785601f14aae3dbcd1be2f3ef124c9ffc0b1ec8a72a10da2b3009ce83",
+    "bytes": 32204
+  },
+  "reading": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0030/reading.json",
+    "sha256": "b970c9cfc752295d1129f9c5159a9f47c7a5205e52f2fc1fdca47beff91a09bb",
+    "bytes": 98804
+  },
+  "native_manifest_sha256": "181369750bdd89455a8f14bc60c2ac308d371ac5b29aad6c3fd569f968375b15",
+  "independent_matching_files": 164
+}
