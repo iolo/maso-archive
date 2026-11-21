@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-06/packages/whole-issue/0042.json",
+    "sha256": "f75d6387c20b1b4396907922e06193dbe27815cdc37c25e4a7562c5b234f2664",
+    "bytes": 17661
+  },
+  "title": "마이크로 모뎀",
+  "toc_entry_id": "maso-1985-06-toc-0042",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/articles/0042/map.json",
+    "sha256": "fb6e16f0b12e66eff2ac700d52f9b198395faab38439013b199fccac84797519",
+    "bytes": 13752
+  },
+  "reading": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/articles/0042/reading.json",
+    "sha256": "4bc08523febb835cb3f97e430f7e03bac14560dcd258b403a9161e9c9349b0e3",
+    "bytes": 38248
+  },
+  "native_manifest_sha256": "055752da32d9a6491adc6668207c71807aa88481acd38597e0ffbcdbf76b30ba",
+  "independent_matching_files": 73
+}
