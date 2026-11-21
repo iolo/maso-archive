@@ -25,6 +25,7 @@ Verified the [August source inventory](inventory.json) against the cleanup hashe
 | [0029](0029.json) | QA | 28–30 | Read five Apple and MSX exchanges, mapped the formula displays and checked the two program extracts. | 87 |
 | [0031](0031.json) | 과월호 안내 | 248–249 | Transcribed the ordering and stock notice, platform key and fourteen monthly catalog sections. | 88 |
 | [0038](0038.json) | 월쿤(WALKUN) | 198–207 | Verified five listings and all 410 printed checksum rows across the two object dumps. | 192 |
+| [0033](0033.json) | 디버깅 룸 | 37–39 | Verified the six corrections and every numbered line from 0000 to 0425 in the omitted July ROM writer program. | 53 |
 
 ## Four cover faces
 
