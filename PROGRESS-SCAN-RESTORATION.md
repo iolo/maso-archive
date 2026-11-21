@@ -2,6 +2,10 @@
 
 Updated 2026-11-21. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
+## July 1985 scan volume
+
+Restoration is in progress. The [July restoration log](metadata/catalog/scan-restoration/1985-07/PROGRESS.md) records the 38 article extents, nine headings and shared pages located in the 274 supplied scans.
+
 ## June 1985 scan volume
 
 Restoration of the supplied June 1985 volume is complete from front cover to back cover. All 262 numbered pages and four cover faces are accounted for. The volume contains 37 articles. Twenty-six are marked readable and eleven are marked partial. The partial articles retain evidence for missing figures, clipped operands, incomplete listings and discrepancies in print. The [article log](metadata/catalog/scan-restoration/1985-06/PROGRESS.md) identifies the affected pages and readings.

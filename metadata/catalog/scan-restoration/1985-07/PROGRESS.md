@@ -1,0 +1,7 @@
+# July 1985 restoration
+
+## Source inventory and article boundaries
+
+Verified the [274 original image references and contents queue](inventory.json) and reviewed the numbered pages in sequence. The [source ledger receipt](source-accounting.json) identifies 38 distinct articles and nine section headings across 47 contents entries. The MSX feature has no printed starting page on the contents spread. Its bylined opening is on page 113 and its last listing ends on page 141. The Korean-language Apple systems divider on page 61 introduces four separately bylined articles beginning on pages 62, 64, 69 and 74.
+
+Page 242 contains the end of the first book review and the beginning of the second. Page 268 contains the afterword, imprint and advertiser index. Both sides of the subscription mailer follow on pages 269–270.
