@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-06/packages/whole-issue/0041.json",
+    "sha256": "81b056e80baa525f0057b13dd50be5a869c179595d92458be7a15bce13a7052d",
+    "bytes": 27971
+  },
+  "title": "TOS(테이프 오퍼레이팅 시스템)",
+  "toc_entry_id": "maso-1985-06-toc-0041",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/articles/0041/map.json",
+    "sha256": "3aeab5cc1b4a0f2811976241e27be43810e639355290bedffb35229fbdaaa6f0",
+    "bytes": 20681
+  },
+  "reading": {
+    "path": "archive/scans/1985-06/restoration/whole-issue/articles/0041/reading.json",
+    "sha256": "5ccbd5b8bc06986db22099524dec52a47c8cd0926fefb8467aaf2004ebd6972c",
+    "bytes": 45724
+  },
+  "native_manifest_sha256": "93ee4ddb37a5baaff8ce0cd54a8f1f5acb6f69573a74db30f4cac8a2266c187b",
+  "independent_matching_files": 115
+}

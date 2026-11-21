@@ -34,6 +34,7 @@ The contents list Modula II twice at folio 78. Entry 0005 is the feature preview
 | [0002](0002.json) | MLE II | 130–136 | Partial. Three listings and nineteen patch entries checked. At $4958 eight bytes sum to $03D5 but the page gives $03E5. The replacement table and assembly operand also contain discrepancies. | 140 |
 | [0003](0003.json) | ALE II | 137–143 | The launcher, annotated ROM patches, screen-line diagram and both editor listings were read. All 97 machine-dump row sums and all 509 independently assembled screen-editor bytes match. | 119 |
 | [0039](0039.json) | 독자가 선정한 테마 : 도스툴 키트 어셈블러(1) | 198–205 | Eight tutorial examples, the source diagram, tab settings and final symbol tables are restored. The demonstration independently assembled to all 34 printed object bytes. | 196 |
+| [0041](0041.json) | TOS(테이프 오퍼레이팅 시스템) | 206–211 | Both listings, the circuit, command tables and examples were read. All 256 row checksums match across 2,048 ROM bytes. The parts table gives 300 Ω, while the circuit and prose give 390 Ω. | 115 |
 
 The [four-face cover set](covers.json) retains the original front, inside-front, inside-back and back. Selected labels include both cover features, the competition appendix and all three advertisers. Two builds matched across all eleven cover-set files.
 
