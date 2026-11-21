@@ -20,6 +20,7 @@ Verified the [August source inventory](inventory.json) against the cleanup hashe
 | [0014](0014.json) | 인터프리터를 램으로 옮기자 | 32–33 | Read all eighteen program lines, before-and-after slot diagrams, port table and explanatory annotations. | 55 |
 | [0015](0015.json) | FORMAT | 34–36 | Read the letters, all 32 BASIC lines, the listing annotations and five sets of printed output. | 59 |
 | [0037](0037.json) | ME RUN ME | 186–196 | Both listings are transcribed. All 1,437 complete printed checksums agree, and the final single-digit checksum is preserved as printed. | 177 |
+| [0028](0028.json) | 입력이 힘드십니까? | 25–27 | Verified two assembly examples and three checksum programs. The August SPC routine changes the byte and checksum at 45B9. | 101 |
 
 ## Four cover faces
 
