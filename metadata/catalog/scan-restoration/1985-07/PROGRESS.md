@@ -48,6 +48,7 @@ The [July cover set](covers.json) preserves the four faces, the spine strips, an
 | [0034](0034.json) | 그래픽의 세계 : 애플그래픽의 확장(2) 원 | 102–110 | Read the coordinate diagrams, flowcharts, three BASIC examples and 370-line assembler listing. Reassembled all 854 printed object bytes, including both 90-byte sine tables. The final twelve bytes are reserved storage. | 171 |
 | [0038](0038.json) | 여름특별컬럼 : 로드런너 III | 205–214 | Read the rules and all seventy illustrated examples. Matched the cross-column diagrams and all five playable stage maps. Small source tears obscure a few cells and captions. | 419 |
 | [0036](0036.json) | 램 디스크 | 188–201 | Recovered all six listings. The 542-row RAM disk assembler source reassembled to exactly the 682 bytes printed separately on page 199. All 86 hexadecimal row sums agree. | 241 |
+| [0033](0033.json) | 교사가 제작한 성적처리 프로그램 : PEEK·POKE 성적처리 프로그램 | 85–101 | Restored both 94-line ranking programs and the 249-line printer program. Transcribed the four printed reports, including the fourteen sample students and twenty subject summaries. Printer glyphs have visual Unicode equivalents. | 141 |
 
 ## Printed contents and navigation
 
