@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-08/packages/whole-issue/0024.json",
+    "sha256": "ca89a3b24a248c9595ffe74242c019d6caaeeb52e8ba57decc94ab29aa4999cc",
+    "bytes": 13043
+  },
+  "title": "dBASEⅢ와 친해지기 위해서",
+  "toc_entry_id": "maso-1985-08-toc-0024",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-08/restoration/whole-issue/articles/0024/map.json",
+    "sha256": "fbb0b7f54c94addea88c72c67cfb51aa0384494b716e7f9f5d1f2bb3b889d805",
+    "bytes": 8108
+  },
+  "reading": {
+    "path": "archive/scans/1985-08/restoration/whole-issue/articles/0024/reading.json",
+    "sha256": "6253f60d0266312704b38011250a23e9231ede2dd728146523a375151f7d5138",
+    "bytes": 22145
+  },
+  "native_manifest_sha256": "902d41bacc1dde93f93a957a85be4cc78ff077f3cfb4924f113fe8fab7be94b2",
+  "independent_matching_files": 58
+}
