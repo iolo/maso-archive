@@ -1,0 +1,16 @@
+{
+  "volume": "1985-07",
+  "evidence": {
+    "path": "archive/scans/1985-07/restoration/whole-issue/unlisted/dispositions.json",
+    "sha256": "649b655571eaf5d417a778a8247d5917b80023c1e8d26db0a3c47d5dfb42047c",
+    "bytes": 29815
+  },
+  "ledger": {
+    "path": "archive/scans/1985-07/restoration/whole-issue/source-ledger.json",
+    "sha256": "b9307a777c2167366c593da72d6db5a1e11b0e434f84ce75aab2a411de38df2a",
+    "bytes": 120890
+  },
+  "sources": 33,
+  "shared_panels": 10,
+  "source_groups": 4
+}

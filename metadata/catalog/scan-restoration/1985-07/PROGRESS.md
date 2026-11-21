@@ -92,3 +92,7 @@ Read the [Royal computers](unlisted-012.json), [EXIM drive](unlisted-014.json), 
 ## Remaining advertisement and notice panels
 
 Read the [HZ-80 kit and printer buffer](unlisted-043.json), the [repair service and two Apple books](unlisted-060.json), the [Gwanghwamun Apple dealer](unlisted-249.json), the [second repair-service advertisement](unlisted-250.json) and the [national micromouse competition notice](unlisted-267.json). Each has a separate page reference and geometry. The source ledger now names the three advertised Cyborg computers on page 15.
+
+## July source dispositions outside the article packages
+
+Linked the [33 non-article numbered pages](unlisted-dispositions.json) to their reviewed evidence. Ten additional pages have advertisements, notices or an index sharing space with articles. The paired GoldStar advertisements, two contents pages and two sides of the subscription form retain their reading order.
