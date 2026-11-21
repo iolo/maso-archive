@@ -41,6 +41,7 @@ The [July cover set](covers.json) preserves the four faces, the spine strips, an
 | [0003](0003.json) | 공모입상 : TGR 그래픽 | 165–185 | Preserved the diagrams and four listings, reassembled the 1,942-byte save range and checked the 1,984-byte dump. Partial for omitted assembly line 0166 and a damaged operand. The review identifies both byte differences. | 252 |
 | [0037](0037.json) | 롬 라이터 | 202–204 | Checked all 28 socket pins, both circuits, the timing diagram and nine command-table rows. The prose describes E as a blank check and the table calls it Erase. | 58 |
 | [0007](0007.json) | 애독자 광장 | 23–26 | Read eight signed letters and five editorial replies across the page turns. Preserved both December dates in the robot letter and the June MLE II memory range. | 157 |
+| [0009](0009.json) | QA | 30–35 | Checked twelve inquiries, the LISA edit transcript, the 14-line Music Maker demonstration, the Apple memory map and the SPC token-table reader. Recorded the conflicting relocation instructions. | 204 |
 
 ## Printed contents and navigation
 
