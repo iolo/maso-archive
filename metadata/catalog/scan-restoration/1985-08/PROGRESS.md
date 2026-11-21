@@ -33,6 +33,7 @@ Verified the [August source inventory](inventory.json) against the cleanup hashe
 | [0011](0011.json) | 여름특별컬럼 : 로드런너 III | 176–184 | Read the timing charts, all illustrated game panels and the cross-page captions. Kept the separate bookshop advertisement outside the article. | 154 |
 | [0032](0032.json) | 복덕방 | 237–242 | Transcribed the classified notices and submission rules, and joined the interrupted notices across columns and pages. | 89 |
 | [0039](0039.json) | 타이핑 전쟁 | 208–213 | Read the keyboard and game screens, the 57 BASIC lines and 101 shape-table rows. Recorded the discrepancies between the entry example, save length and printed data. | 124 |
+| [0021](0021.json) | 그래픽의 세계 : 페인트 | 170–175 | Read the LISA session, all 24 color and pattern entries and the BASIC example. Verified 246 dump rows in address order against their printed checksums. | 160 |
 
 ## Four cover faces
 

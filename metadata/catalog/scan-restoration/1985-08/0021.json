@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-08/packages/whole-issue/0021.json",
+    "sha256": "eb838d3b46fadbf2002222099eebbcf69e625ae02c1007b075daf6eea26c6b4a",
+    "bytes": 38042
+  },
+  "title": "그래픽의 세계 : 페인트",
+  "toc_entry_id": "maso-1985-08-toc-0021",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-08/restoration/whole-issue/articles/0021/map.json",
+    "sha256": "578e0295a7a453c879661e3e966afa05f759b96146d1342085fc58b6ae62c12d",
+    "bytes": 20485
+  },
+  "reading": {
+    "path": "archive/scans/1985-08/restoration/whole-issue/articles/0021/reading.json",
+    "sha256": "4105ccf29ac83f9f23058fcb2d5be777e45a0d9b22bef19f91ed93a4cfe9f408",
+    "bytes": 51784
+  },
+  "native_manifest_sha256": "90a51fc0be8d7eaf8257df4c908444314cc9714594b34d03f9f60639b3d99a7f",
+  "independent_matching_files": 160
+}
