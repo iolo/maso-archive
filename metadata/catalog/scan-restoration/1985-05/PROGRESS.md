@@ -70,3 +70,9 @@ The [first transcription pass for 황상철 성적처리 프로그램, folios 74
 [Advertisement on folio 5](unlisted-005.json). Transcribed all seven model and price combinations, including the capacities of the five drive models, and the Hong Ick sales and service addresses.
 
 [Advertisement on folio 6](unlisted-006.json). Transcribed the Centech color diskette advertisement, three foreground media labels, the drive-purchase offer and the vendor’s contact details.
+
+[Advertisement on folio 7](unlisted-007.json). Transcribed the two Asuka model identifiers, the specifications, the original English feature claims and the regional sellers.
+
+[Advertisement on folio 8](unlisted-008.json). Transcribed the ten EXIM drive specifications, manufacturer’s feature descriptions, five-year service offer, compatibility statement and address.
+
+[Advertisement on folio 9](unlisted-009.json). Transcribed DACOM’s five advertised services, international network and database names, inquiry number and company details.
