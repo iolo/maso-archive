@@ -32,6 +32,7 @@ Verified the [August source inventory](inventory.json) against the cleanup hashe
 | [0008](0008.json) | CP/M의 진수(4) | 90–96 | Checked four assembly listings and four DDT examples. The eleven entered bytes match the displayed record. Preserved discrepancies in the random-read example. | 253 |
 | [0011](0011.json) | 여름특별컬럼 : 로드런너 III | 176–184 | Read the timing charts, all illustrated game panels and the cross-page captions. Kept the separate bookshop advertisement outside the article. | 154 |
 | [0032](0032.json) | 복덕방 | 237–242 | Transcribed the classified notices and submission rules, and joined the interrupted notices across columns and pages. | 89 |
+| [0039](0039.json) | 타이핑 전쟁 | 208–213 | Read the keyboard and game screens, the 57 BASIC lines and 101 shape-table rows. Recorded the discrepancies between the entry example, save length and printed data. | 124 |
 
 ## Four cover faces
 

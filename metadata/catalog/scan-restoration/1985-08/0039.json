@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-08/packages/whole-issue/0039.json",
+    "sha256": "0a5ccad2ce1b6e34e8af1caeda0d2474e330a9c13f6312309b2df0264d279c63",
+    "bytes": 29938
+  },
+  "title": "타이핑 전쟁",
+  "toc_entry_id": "maso-1985-08-toc-0039",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-08/restoration/whole-issue/articles/0039/map.json",
+    "sha256": "a4cd4fe10cb416bc2eb287488ce34a8860e45f7343c413f0cfdf8554864e5ea6",
+    "bytes": 17255
+  },
+  "reading": {
+    "path": "archive/scans/1985-08/restoration/whole-issue/articles/0039/reading.json",
+    "sha256": "907c68510b0bb23070f75c339539b446dde4a77f82852904590a88ee5b603357",
+    "bytes": 52928
+  },
+  "native_manifest_sha256": "bd44510922afb8ff57fd868754cf7eea440bf1105d7e464e2b91f75c8db3b61a",
+  "independent_matching_files": 124
+}
