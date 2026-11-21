@@ -58,3 +58,5 @@ Read the shared-page advertisements for the [Apple Writer II book](unlisted-027.
 Checked nine more full-page advertisements against their August scans on pages 1–3, 5, 7–8, 12 and 214–215. August changes include the TriGem certification claims and dealers, the Newtec disk file offer, the HANIT.D distributor and the 1,800 won diskette price. Page 7 drops the July Epson sale dates.
 
 Corrected the page 254 source ledger description against the checked subscription mailer. It carries the magazine subscription application, reader questionnaire, rates and instructions. The contents record now pins the corrected ledger.
+
+Mapped and transcribed the Hong Ik Hangul computer, Gwanghwamun PC-8000 sale, Dong-A encyclopedia and Star printer advertisements on pages 9, 16, 17 and 20. These receipts cover the specifications, installment and bundle prices, dealer contacts and the map to the PC-8000 sale.
