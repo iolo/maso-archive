@@ -13,3 +13,5 @@ The contents list Modula II twice at folio 78. Entry 0005 is the feature preview
 | [0018](0018.json) | 편집후기 | 260 | Read all four signed afterwords, the desk illustration and the two forms of the Buddha’s Birthday phrase. | 21 |
 
 The [four-face cover set](covers.json) retains the original front, inside-front, inside-back and back. Selected labels include both cover features, the competition appendix and all three advertisers. Two builds matched across all eleven cover-set files.
+
+The [contents transcription](contents-page.json) maps all 47 entries, five summaries, staff credits and illustrations on scans 12–13. The [navigation records](headings.json) identify nine section headings and link the duplicate Modula II preview to its article on folio 78.
