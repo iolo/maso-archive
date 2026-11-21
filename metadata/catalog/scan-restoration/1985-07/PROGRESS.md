@@ -58,3 +58,7 @@ Restored the [monthly submission notice](unlisted-186.json) and the [fifth Samsu
 ## Opening GoldStar advertisements
 
 Restored all five opening pages. The [floppy disk advertisement](unlisted-001.json) records four models and their capacities. The Technopia spread links the [satellite illustration and campaign text](unlisted-002.json) with [four communications panels](unlisted-003.json). The Mighty PC spread pairs the [16-bit models and printer](unlisted-004.json) with the [software list and separate 8-bit GMC-2110](unlisted-005.json). The volume source ledger identifies both pages as the Mighty PC spread.
+
+## Shinsung Electronics advertisements
+
+Read all four consecutive July advertisements. The [Samwoo monitor tables](unlisted-008.json) compare four models. The [Mitsubishi hard-disk advertisement](unlisted-009.json) gives capacities and timings in Korean and English. The [Newtec floppy drive](unlisted-010.json) is identified on the pictured unit as the F-051A. The [Epson sale](unlisted-011.json) runs from June 15 through July 14 and lists separate specifications for the RX-80, FX-100 and LQ-1500.
