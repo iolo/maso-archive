@@ -43,3 +43,7 @@ Mapped and read all 17 panels on the [two-sided subscription mailer](subscriptio
 ## Illustrated dividers
 
 Read the masthead, serial number and date on the [volume title leaf](unlisted-021.json). The [Apple series divider](unlisted-061.json) preserves the three-system photograph and the introduction naming CALL −3327, the supported languages and communications.
+
+## Software contests and publisher credits
+
+Restored the [monthly submission notice](unlisted-186.json) and the [fifth Samsung contest notice](unlisted-252.json), including their different deadlines, eligible systems and prize rules. Read the [publisher and printer credits](unlisted-268.json) beside the advertiser index on page 268. The imprint gives July 1, 1985 as the publication date for serial number 21.
