@@ -76,3 +76,9 @@ The [first transcription pass for 황상철 성적처리 프로그램, folios 74
 [Advertisement on folio 8](unlisted-008.json). Transcribed the ten EXIM drive specifications, manufacturer’s feature descriptions, five-year service offer, compatibility statement and address.
 
 [Advertisement on folio 9](unlisted-009.json). Transcribed DACOM’s five advertised services, international network and database names, inquiry number and company details.
+
+[Advertisement on folio 12](unlisted-012.json). Transcribed the first page of Cloud’s two-page advertisement, including both disk controllers and the HDS-10 subsystem with its Apple II and IBM PC options. The advertisement continues on folio 13.
+
+[Advertisement on folio 13](unlisted-013.json). Transcribed the second page of the Cloud advertisement on folios 12–13, including four expansion boards, the CPC-16 computer and Cloud’s telephone and telex details.
+
+[Advertisement on folio 16](unlisted-016.json). Transcribed all four product labels, the Videx module’s three display modes and the showroom address and telephone numbers.
