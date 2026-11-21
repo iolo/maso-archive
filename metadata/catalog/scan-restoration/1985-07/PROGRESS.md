@@ -50,3 +50,7 @@ Read the masthead, serial number and date on the [volume title leaf](unlisted-02
 ## Software contests and publisher credits
 
 Restored the [monthly submission notice](unlisted-186.json) and the [fifth Samsung contest notice](unlisted-252.json), including their different deadlines, eligible systems and prize rules. Read the [publisher and printer credits](unlisted-268.json) beside the advertiser index on page 268. The imprint gives July 1, 1985 as the publication date for serial number 21.
+
+## Opening GoldStar advertisements
+
+Restored all five opening pages. The [floppy disk advertisement](unlisted-001.json) records four models and their capacities. The Technopia spread links the [satellite illustration and campaign text](unlisted-002.json) with [four communications panels](unlisted-003.json). The Mighty PC spread pairs the [16-bit models and printer](unlisted-004.json) with the [software list and separate 8-bit GMC-2110](unlisted-005.json).
