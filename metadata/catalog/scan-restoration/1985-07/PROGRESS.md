@@ -22,6 +22,7 @@ The [July cover set](covers.json) preserves the four faces, the spine strips, an
 | [0045](0045.json) | 음향기법을 마스터하는 지름길은 | 242–243 | Checked the preface quotation, speaker address, frequency and printed book dimensions. | 29 |
 | [0012](0012.json) | 디버깅 룸 | 112 | Checked the May BASIC reprints, both versions of June game line 290 and all eight rows of corrections. | 54 |
 | [0013](0013.json) | 게시판 | 111 | Checked the cartoon, disk and tape listings, program ranges and corrections to the June bulletin. | 17 |
+| [0024](0024.json) | 자동실행테이프 | 55 | Read the nine paragraphs and both flowcharts for the Apple cassette routine. | 30 |
 
 ## Printed contents and navigation
 
