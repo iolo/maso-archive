@@ -36,3 +36,5 @@ The [book advertisement on folio 29](unlisted-029.json) and the [publisher impri
 The [illustrated title page on folio 17](unlisted-017.json) confirms the May date and serial number 19. The [school software divider on folio 73](unlisted-073.json) preserves the teachers’ reason for publishing their grade-processing programs. Each page has separate source coordinates for its artwork and text.
 
 The [monthly software contest notice on folio 132](unlisted-132.json) records the scoring weights, cassette or diskette submission instructions, all eleven requested details, postmark deadline and prizes. Folio 133 carries the separate contest commentary.
+
+The [two-sided subscription mailer on folios 253–254](unlisted-253.json) includes the questionnaire, all three giro slips, the payment instructions and the publisher’s statement. The separately printed order form and price box agree on annual rates of 30,000 won for 컴퓨터비전 and 36,000 won for 마이크로 소프트웨어. The record preserves the orientation of each panel.
