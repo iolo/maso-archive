@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-07/packages/whole-issue/0019.json",
+    "sha256": "e794455af9cf50786bd40701a550c1c1a55fb62ef7d8840f2f24d16f7c206582",
+    "bytes": 18048
+  },
+  "title": "FLASH",
+  "toc_entry_id": "maso-1985-07-toc-0019",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-07/restoration/whole-issue/articles/0019/map.json",
+    "sha256": "25a993c90e3767fcdece1a2bed4892a41d6d6b8d008538a1181b7ea95a551c89",
+    "bytes": 8885
+  },
+  "reading": {
+    "path": "archive/scans/1985-07/restoration/whole-issue/articles/0019/reading.json",
+    "sha256": "4c98fa66e362b3445ac969d8c245f8cb0dfa89b1ea179e4e58b0be260ef910c1",
+    "bytes": 29220
+  },
+  "native_manifest_sha256": "3e01910f955fc047e62e0c5305d906a88ad34808598e328faf49db049b462c64",
+  "independent_matching_files": 78
+}
