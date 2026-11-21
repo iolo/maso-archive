@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-08/packages/whole-issue/0004.json",
+    "sha256": "aa4ef0bf6ab0dedea87ac963fcfba81f42c5e945842a474daf371017bad020cb",
+    "bytes": 104910
+  },
+  "title": "특별부록 : 전국 퍼스날 컴퓨터 경진대회 : 고등학교부 본선문제 해설",
+  "toc_entry_id": "maso-1985-08-toc-0004",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-08/restoration/whole-issue/articles/0004/map.json",
+    "sha256": "80fdd41eb018249b0a36b7f788938cbdee5eab6e132c30ce98673bb6a1a7803c",
+    "bytes": 68516
+  },
+  "reading": {
+    "path": "archive/scans/1985-08/restoration/whole-issue/articles/0004/reading.json",
+    "sha256": "7fc8b38fd1de3677b1276aca2390178f27bec8e3baeeefb8a9fc4f4e752a7356",
+    "bytes": 123562
+  },
+  "native_manifest_sha256": "a0de96674567659800a63755d2ce7e98be6bcc346448ae47dd310b907dbde8f2",
+  "independent_matching_files": 440
+}

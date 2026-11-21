@@ -38,6 +38,7 @@ Verified the [August source inventory](inventory.json) against the cleanup hashe
 | [0003](0003.json) | 프로그램공모 최우수상 : 풀어쓰기 한글 CP/M | 150–160 | Read the 2,048-byte EPROM table, BOOTK and both 512-byte printer drivers, the separate disassembly, both character maps and the dBASE sort demonstration. Recorded the discrepancies between print tables. | 221 |
 | [0010](0010.json) | 수치 해석 | 104–114 | Read the matrix examples, four diagrams, and BASIC and Fortran LINEQ listings. Checked both sample solutions against all seven equations. Fortran printer line 68 ends inside an expression. | 185 |
 | [0002](0002.json) | 특집 II : SPC-1000 IOCS 분석 | 77–88 | Read all 24 BASIC examples, their printed runs, five tables and four diagrams. The outline advertises a concluding section, but the text ends with listing 24 before the cooling-fan advertisement. | 496 |
+| [0004](0004.json) | 특별부록 : 전국 퍼스날 컴퓨터 경진대회 : 고등학교부 본선문제 해설 | 216–235 | Read six first-round problems, five second-round problems and their five MSX variants. Verified the printed magic square sums to 65 across every row, column and diagonal, and counted all 100 pattern DATA values. | 440 |
 
 ## Four cover faces
 
