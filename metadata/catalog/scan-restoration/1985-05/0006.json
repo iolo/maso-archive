@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-05/packages/whole-issue/0006.json",
+    "sha256": "fa6fda48affce6a38fa55f4e157ab2f4a1d4b17719a68741f3d1763326daa1fa",
+    "bytes": 6120
+  },
+  "title": "편집자 노트",
+  "toc_entry_id": "maso-1985-05-toc-0006",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0006/map.json",
+    "sha256": "446bb09ec79ba3e8dbf88cf1df2ec36fccc81d86e9667c1696770f3a7b24df92",
+    "bytes": 3492
+  },
+  "reading": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0006/reading.json",
+    "sha256": "213b9909db00533ee2f335b1ca0f89fad3b5d730649d13b3e57e5bfcd480c645",
+    "bytes": 9859
+  },
+  "native_manifest_sha256": "6a7bc8e968e2e4152497c294bbe8ec213aac9b633e6fe8d9e768b46f5b44c5d5",
+  "independent_matching_files": 28
+}

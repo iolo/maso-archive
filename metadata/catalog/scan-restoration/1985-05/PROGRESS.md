@@ -6,3 +6,4 @@ The ledger associates 229 distinct numbered pages with articles. The image-proce
 
 | TOC | Printed title or catalog title | Folios | Review result | Rebuilt files |
 | --- | --- | --- | --- | ---: |
+| [0006](0006.json) | 편집자 노트 | 18 | Checked the headline and all nine paragraphs, including the printed English terms and the closing appeal. | 28 |
