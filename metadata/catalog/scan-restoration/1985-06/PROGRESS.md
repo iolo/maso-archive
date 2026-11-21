@@ -7,3 +7,4 @@ The contents list Modula II twice at folio 78. Entry 0005 is the feature preview
 | TOC | Printed title or catalog title | Folios | Review result | Rebuilt files |
 | --- | --- | --- | --- | ---: |
 | [0009](0009.json) | 편집자 노트 | 18 | Restored 지금은 기초를 다질 때, including all seven paragraphs and both differentiation examples. | 24 |
+| [0015](0015.json) | 디버깅 룸 | 253 | Read all eight May errata rows, including the $910F byte correction and the Music Card address range. | 18 |
