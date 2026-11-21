@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-05/packages/whole-issue/0043.json",
+    "sha256": "6fe4cd0ad5c60cee0923a19c446c06bf8b32317909afa7ca9cc45f8fac066a0e",
+    "bytes": 50895
+  },
+  "title": "FIGHTER 201",
+  "toc_entry_id": "maso-1985-05-toc-0043",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0043/map.json",
+    "sha256": "ceb47282266e3e88fbf2d5a436ac6bafb8a5229706029a0ff925bca88d09b561",
+    "bytes": 34308
+  },
+  "reading": {
+    "path": "archive/scans/1985-05/restoration/whole-issue/articles/0043/reading.json",
+    "sha256": "68120289a3353dad92043d783030f7f37df6b0b343970acdc89f9ca4461f5bed",
+    "bytes": 130644
+  },
+  "native_manifest_sha256": "f30c5378d8376ac881172a9b345944f9f5b540207983f45df6dec9e2cc0d8033",
+  "independent_matching_files": 197
+}

@@ -40,6 +40,7 @@ The ledger associates 229 distinct numbered pages with articles. The image-proce
 | [0037](0037.json) | 마이크로 컴퓨터 설계강좌 | 171–181 | Restored chapter nine, including all seven tables, the disk interface schematics and both printed test programs. Checked the 58 contiguous object bytes in figure 14. | 185 |
 | [0038](0038.json) | 뮤직카드 II | 182–193 | Restored all five listings, both control tables and the circuit diagram. Verified 126 SOUND lines, 361 contiguous object bytes and the nine bytes restored by the module generator. | 190 |
 | [0001](0001.json) | 특집 : AGE | 113–125 | Restored the guide, editing sessions and 1,136-line AGE assembler listing. Independently assembled the source and compared its addressed bytes with the 18 printed listing columns. | 142 |
+| [0043](0043.json) | FIGHTER 201 | 209–222 | Restored the SPC-1000 guide, BASIC launcher and 13,680 machine-code bytes. Checked all 1,710 printed row sums and resolved the ink-obscured byte at 8EB8 from its checksum. | 197 |
 
 The [contents transcription](contents-page.json) records both pages, all 45 entries, five feature summaries, staff credits and illustrations. The 37 printed opening folios agree with the catalog. The [eight section headings](headings.json) retain their printed labels, page geometry and links to their child articles.
 
