@@ -223,3 +223,7 @@ The [GoldStar fax](unlisted-011.json), [HART anniversary sale](unlisted-013.json
 [Scan 19](unlisted-019.json) holds both the Royal Computer advertisement and Computer Town’s anniversary sale. Pages [21](unlisted-021.json), [22](unlisted-022.json), [23](unlisted-023.json) and [35](unlisted-035.json) preserve 3M’s removable notes, office furniture dimensions, PC World membership prices and Hwasin’s CRT filter offer. Two facing TOPIA advertisements describe [MSX software](unlisted-130.json) and the [ROM writer](unlisted-131.json).
 
 The back of the volume includes Samsung’s [SPC-3000 dealer software](unlisted-263.json), the [Banpo tape subscription](unlisted-265.json), the [EXIM computer](unlisted-266.json) and the [publisher’s book catalog](unlisted-268.json). The tape advertisement still gives an October deadline. The EXIM specification retains the processor and memory claims as printed.
+
+## December 1985 volume assembly
+
+The [volume selection and accounting](volume-assembly.json) resolve all 49 contents entries to 42 article packages and seven headings. Every numbered scan appears in the ledger. Article evidence covers 232 scans, including the three supplement titles on the contents spread. [Separate records](unlisted-dispositions.json) cover the other 38 numbered scans, and the cover package accounts for four faces. Ten article-bearing scans also have a separately mapped advertisement, catalog panel or colophon. The contents spread has its own transcription.
