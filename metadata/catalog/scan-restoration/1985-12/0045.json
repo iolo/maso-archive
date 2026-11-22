@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-12/packages/whole-issue/0045.json",
+    "sha256": "ee3f7d277059ebb369599859da4832eec0c0fbf1dd470273fc1325abcdab9f61",
+    "bytes": 60551
+  },
+  "title": "MSX 기계어 게임 제작 제1편",
+  "toc_entry_id": "maso-1985-12-toc-0045",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0045/map.json",
+    "sha256": "939ae1f1d4eddecdbc8c1d7740cab604c575485b859ccc68cf36c9302877987a",
+    "bytes": 43594
+  },
+  "reading": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0045/reading.json",
+    "sha256": "3d3e3c1ad791a0ec860e3adfc65177d631b066899f080d625e9a76328b843ce5",
+    "bytes": 113383
+  },
+  "native_manifest_sha256": "0e67273a4814c8f6169bcb460d1366c4bbfd9b047fa392ed9c48793f934f13bb",
+  "independent_matching_files": 239
+}

@@ -53,6 +53,7 @@ The [source location survey](source-location-survey.json) accounts for all 270 n
 | [0044](0044.json) | 파스칼 강좌(2) | 106–111 | Partial. The tutorial, inline examples and ten questions and answers are present. The three referenced standalone listings are absent from these article pages. | 281 |
 | [0042](0042.json) | MACRO-80 어셈블러 | 63–72 | Readable. Reassembled SAMPLE, ran both console examples, and checked the three source files in the listing download. | 182 |
 | [0017](0017.json) | 미니도스 II | 188–200 | Both listings restored. All 751 numbered lines and 2,080 dump bytes verified. | 197 |
+| [0045](0045.json) | MSX 기계어 게임 제작 제1편 | 113–129 | Partial. All three listings and the opening playfield verified. The printed BASIC tune is clipped. | 239 |
 
 ## Article locations checked against the scans
 
@@ -208,3 +209,7 @@ The [third listing](0045-object.json) preserves 1,088 consecutive bytes from C50
 The [MSX BASIC loader](0045-basic.json) preserves the game setup, score and replay loop, the 136 checksummed DATA rows and 192 bytes of sprite, character and colour data. Reading the DATA statements in loader order independently reproduces all 1,088 bytes of listing 3. The column boundary on page 121 cuts off the end of the PLAY string in line 790. The transcription retains the visible music and identifies the clipped text.
 
 The [Z80 assembly listing](0045-source.json) has 650 numbered lines. Pasmo reproduced every byte through the final exclamation mark at C93E. The BASIC and hex listings append one zero at C93F. A Z80 test of the opening routine reached the replay entry at C52E with the printed initial RAM values, three fences and all 77 bricks in their expected video-memory positions. The test supplied the two MSX video BIOS calls.
+
+The [MSX game article](0045.json) includes the eleven-part design discussion, eight diagrams, the separate character-code chart and all three listings. The independent rebuild matched the article and its listing download. The package is partial because the printed BASIC score tune is clipped at the column boundary.
+
+All 42 December 1985 article packages have passed independent rebuilds. Twenty-five are readable and seventeen carry documented gaps or uncertain readings, including three entries from the missing bound supplement. The supplementary-page review and whole-volume export verification remain.
