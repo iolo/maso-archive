@@ -1,0 +1,44 @@
+{
+  "volume": "1985-12",
+  "source_set": {
+    "path": "archive/scans/1985-12/restoration/input-01/inventory/source-set.json",
+    "sha256": "c2e5e961ce040b6df00e061634b6812af218ab0b323a8ddb10b6eae116f98a64",
+    "bytes": 147367
+  },
+  "queue": {
+    "path": "archive/scans/1985-12/restoration/input-01/inventory/queue.jsonl",
+    "sha256": "7af2dd1213693380cf78eab09643dd6cfcec1c18dc3fa0d643e5159a08f016d3",
+    "bytes": 45544
+  },
+  "reference_images_checked": 274,
+  "ordered_sources": 274,
+  "numbered_source_images": 270,
+  "cover_faces": 4,
+  "toc_identities": 49,
+  "parent_identities": [
+    "maso-1985-12-toc-0003",
+    "maso-1985-12-toc-0009",
+    "maso-1985-12-toc-0019",
+    "maso-1985-12-toc-0032",
+    "maso-1985-12-toc-0037",
+    "maso-1985-12-toc-0041",
+    "maso-1985-12-toc-0046"
+  ],
+  "missing_source_filename_numbers": [
+    18,
+    20
+  ],
+  "contents_sources": [
+    {
+      "path": "archive/scans/1985-12/pages/page-017.jpg",
+      "sha256": "242d0e5f1c7391a627d218557944d2b367883dfd9644918eb33967b8985be1bc",
+      "bytes": 17050170
+    }
+  ],
+  "advertising_spread": {
+    "path": "archive/scans/1985-12/pages/page-019.jpg",
+    "sha256": "bada599e1287b8bf6394f3e80737acadcf4441002abd1e40c39b59b592fc143c",
+    "bytes": 12783181
+  },
+  "pagination_note": "Source images 17 and 19 each contain a two-page spread. The skipped filename numbers alone do not establish missing physical pages."
+}

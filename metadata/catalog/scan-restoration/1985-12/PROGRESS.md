@@ -1,0 +1,12 @@
+# December 1985 restoration
+
+## Source inventory
+
+The [inventory](inventory.json) pins the reviewed reading order for four cover faces and 270 numbered source images. The printed contents occupies the two-page spread in source image 17. Image 19 is also a two-page spread and contains advertising. The skipped filename numbers 18 and 20 do not establish that physical pages are missing. The last four numbered images contain a greeting card and payment or subscription forms.
+
+The canonical contents queue contains 49 identities, including seven with child entries. Article boundaries, inserts and shared pages are being checked against the print.
+
+## Verified article packages
+
+| TOC | Catalog title | Pages | Review result | Rebuilt files |
+| --- | --- | --- | --- | ---: |

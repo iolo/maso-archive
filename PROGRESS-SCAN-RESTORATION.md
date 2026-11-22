@@ -2,6 +2,10 @@
 
 Updated 2026-11-22. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
+## December 1985 scan volume
+
+The source inventory is verified. All 274 reference images are accounted for, including the contents and advertising spreads. The canonical queue has 49 entries. Article restoration and whole-volume verification remain in progress. [December restoration log](metadata/catalog/scan-restoration/1985-12/PROGRESS.md)
+
 ## September 1985 scan volume
 
 Restoration of the supplied September 1985 volume is complete from cover to cover. All 258 numbered pages and four cover faces are accounted for. Of the 37 listed articles, 35 are readable and two are partial. The [September article log](metadata/catalog/scan-restoration/1985-09/PROGRESS.md) documents the incomplete Fortran examples in 수치 해석(3) and the truncated dumps in 생명 II. The export also preserves two unlisted TIPS articles.
