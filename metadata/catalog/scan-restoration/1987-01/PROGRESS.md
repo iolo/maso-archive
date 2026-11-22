@@ -43,3 +43,7 @@ The printed contents assign 시스템 콜을 쓰려면 to 229 and 터보 폰트 
 ## 편집자 노트, page 13
 
 The [editorial record](unlisted-013.json) locates the title, winter photograph, five transcribed paragraphs and printed folio on the reference scan. The editors explain how the wider page accommodates program listings, why they support Turbo Pascal on several machines and which questionnaire submissions count. The page and evidence checksums and all eight region bounds passed verification.
+
+## 1라인 콘테스트에서 1등을 하려면, pages 22–23
+
+The guide preserves the judging advice, two-line calendar and 박강수’s TriGem sample manual. The input and monitor listings agree after expanding PRINT shorthand. Both omit two branch targets that a2kit requires. The sample title and parts of its outline are obscured in print. The [article receipt](0009.json) records a match across 111 files in two independent exports.

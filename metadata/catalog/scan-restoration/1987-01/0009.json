@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-01/packages/whole-issue/0009.json",
+    "sha256": "dd616f51d96cf0605d86fcd85d4878240bb1052819a2e5433bbaa87f50b1b226",
+    "bytes": 24828
+  },
+  "title": "1라인 콘테스트에서 1등을 하려면",
+  "toc_entry_id": "maso-1987-01-toc-0009",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0009/map.json",
+    "sha256": "6d255dc511cb6080bd23677b93191271801cc2d3cc071dd2c4164a9817be48a4",
+    "bytes": 25912
+  },
+  "reading": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0009/reading.json",
+    "sha256": "c68e39e619123238497d1918f267e47a69b271a0b98a6da2d9f91d2c4d99a8b9",
+    "bytes": 21789
+  },
+  "native_manifest_sha256": "e7f11f47d4c8158616307bfbd415a4324e8b8cb4e62dfb899a016d4d06767d18",
+  "independent_matching_files": 111
+}
