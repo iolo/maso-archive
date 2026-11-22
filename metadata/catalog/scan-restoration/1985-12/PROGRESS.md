@@ -68,7 +68,7 @@ The [article map](0018-mapping.json) locates the directions, figures and three a
 
 The [contents spread](contents-page.json) links all 49 catalog entries to the corresponding lettering on scan 17. Its 30 numbered entries carry 36 printed folio references, including seven for the back-number panels. The transcription also preserves four feature previews, staff credits and the contest notice. Each of the [seven section headings](headings.json) has a source region and a verified list of children.
 
-The [first and final listing pages](0018-listing-endpoints.json) have 119 transcribed source lines. On page 210, 105 object bytes run without an address gap from E000 through E068. A source-resolution check confirms C4 for CALL NZ on line 0050. One damaged letter in the symbol on line 0051 remains uncertain. On page 236, 14 initialization bytes run from FEBC through FEC9 and all 48 equates match the printed address column. The intervening listing pages still require review.
+The [first and final listing pages](0018-listing-endpoints.json) have 119 transcribed source lines. On page 210, 105 object bytes run without an address gap from E000 through E068. A source-resolution check confirms C4 for CALL NZ on line 0050. A later cross-check against the definition on line 1262 resolves the damaged symbol on line 0051 as ACCOUT. On page 236, 14 initialization bytes run from FEBC through FEC9 and all 48 equates match the printed address column. The intervening listing pages still require review.
 
 Raw [OCR observations](0018-observations.json) are available for all 35 source images and all 59 code regions. The printed lines and bytes on the intervening pages still need checking against the original images.
 
@@ -77,3 +77,5 @@ Raw [OCR observations](0018-observations.json) are available for all 35 source i
 [Listing 2](0018-listing-2.json) is transcribed across pages 223–226, including the change of listing midway down each end page. All 279 numbered source rows and eleven equates were checked. Assembling the transcribed instructions reproduced all 440 printed bytes from E9C3 through EB7A. Listings 1 and 3 and the article text are still in progress.
 
 The [listing line index](0018-line-index.json) locates all 2,691 numbered lines in the 59 printed columns. It also assigns each unnumbered row of object bytes to its preceding source line, including continuations across column breaks. This index gives volunteers a page and column for any printed line number.
+
+[Listing 1](0018-listing-1.json) spans pages 210–223. Assembling all 1,341 numbered lines together reproduced all 2,499 printed bytes from E000 through E9C2, including 41 continuation rows. The symbol definition on line 1262 resolves the damaged operand on page 210. The transcript preserves the open strings on lines 0399 and 0411 and records the delimiters supplied for assembly. Listing 3 and the surrounding article prose still require review.
