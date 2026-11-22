@@ -217,3 +217,9 @@ All 42 December 1985 article packages have passed independent rebuilds. Twenty-f
 ## December equipment advertisements, pages 11, 13 and 15–16
 
 The [GoldStar fax](unlisted-011.json), [HART anniversary sale](unlisted-013.json), [Ace SH-100](unlisted-015.json) and [TriGem trade-in](unlisted-016.json) records preserve the original advertisements, technical claims, prices where printed, and seller details. The TriGem offer ran from November 25 through December 31 and names separate suggested prices for the 88Ⅱ and AT.
+
+## December advertising spreads and supplementary pages
+
+[Scan 19](unlisted-019.json) holds both the Royal Computer advertisement and Computer Town’s anniversary sale. Pages [21](unlisted-021.json), [22](unlisted-022.json), [23](unlisted-023.json) and [35](unlisted-035.json) preserve 3M’s removable notes, office furniture dimensions, PC World membership prices and Hwasin’s CRT filter offer. Two facing TOPIA advertisements describe [MSX software](unlisted-130.json) and the [ROM writer](unlisted-131.json).
+
+The back of the volume includes Samsung’s [SPC-3000 dealer software](unlisted-263.json), the [Banpo tape subscription](unlisted-265.json), the [EXIM computer](unlisted-266.json) and the [publisher’s book catalog](unlisted-268.json). The tape advertisement still gives an October deadline. The EXIM specification retains the processor and memory claims as printed.
