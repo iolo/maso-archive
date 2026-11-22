@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-01/packages/whole-issue/0036.json",
+    "sha256": "8a52ae4156cf21533adf11ddb6041e9acce4f2866e1adc1ebe376bb10d706371",
+    "bytes": 7631
+  },
+  "title": "dBASE III 1.0의 프로텍트를 풀자",
+  "toc_entry_id": "maso-1987-01-toc-0036",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0036/map.json",
+    "sha256": "72dbf5b113a0431be1de9095ab0bde640c86ca0c25e4bee1dc95823f2daa2f66",
+    "bytes": 4791
+  },
+  "reading": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0036/reading.json",
+    "sha256": "a2ed1f0edad97f5da2aed479b1dbb560398a995363c95f7f3069dcb1f2eac642",
+    "bytes": 2944
+  },
+  "native_manifest_sha256": "82d5f6cb69dcf04bcc94bf0e410524b2c7bb2fd98ff7caa9ecae817755e44eb8",
+  "independent_matching_files": 32
+}

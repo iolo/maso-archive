@@ -247,3 +247,7 @@ Transcribed the setup program, three overlay procedures, main program, array dem
 ## 주변장치 활용 : 128K 램카드의 활용(2) : 128K 램카드 유틸리티, pages 167 and 169–179
 
 Checked 71 mapped regions across twelve pages, including the memory diagrams, four configuration menus, all 17 procedure entries, 15 error entries and the three printed sets of array values. The listing download matches the six BASIC programs and four-line batch example in the transcription receipt. Pages 169 and 170 assign different bank ranges to the same selection value, 1018. Both readings are preserved. The [article receipt](0034.json) records a match across 269 files in two independent exports.
+
+## dBASE III 1.0의 프로텍트를 풀자, pages 180–181
+
+Verified a partial transcription of the printed title, author and affiliation, file descriptions and historical remarks. The protection-removal procedure and its technical explanation are omitted from the transcription. Both original page images are present. The utility disk advertisement on page 181 has its own receipt. The [article receipt](0036.json) records a match across 32 files in two independent exports.
