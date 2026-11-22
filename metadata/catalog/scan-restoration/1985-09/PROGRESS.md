@@ -14,6 +14,7 @@ The [inventory](inventory.json) pins four cover faces and 258 numbered pages to 
 | [0035](0035.json) | 일류프로그래머가 되려면 | 251 | Read the BASIC file-programming review, its photographed book cover and its bibliographic caption. | 33 |
 | [0036](0036.json) | 8088 어셈블리언어 | 252 | Read the IBM PC assembler book review, checked the chip numbers, and preserved the photographed book and publication details. | 33 |
 | [0028](0028.json) | 컴퓨터용어수첩 | 168–169 | Read the glossary introduction and entries on primitives, work areas and pages. Checked the memory addresses, arithmetic examples and cited folios. | 41 |
+| [0023](0023.json) | 애독자 광장 | 27–28 | Restored seven signed reader letters and both editorial answers. Corrected the source ledger after identifying the shaded replies on page 28. | 96 |
 
 ## Page ownership
 
