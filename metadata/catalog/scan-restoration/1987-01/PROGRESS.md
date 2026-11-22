@@ -67,3 +67,7 @@ The corrections for December 1986 preserve all three RAM-card address ranges and
 ## QA, pages 142–143
 
 Four readers ask about relocating MSX BASIC, Unix, quick disks and Apple Music Master. The page break falls inside the third question. The MSX work-area commands were checked against the scan. The [article receipt](0028.json) records a match across 74 files in two independent exports.
+
+## 애독자광장, pages 140–141
+
+Five reader letters and replies cover the October tape catalog, the cover artist and proposed index, an MSX game complaint, the ALE II editor and requests for program walkthroughs. The [article receipt](0027.json) records a match across 72 files in two independent exports.
