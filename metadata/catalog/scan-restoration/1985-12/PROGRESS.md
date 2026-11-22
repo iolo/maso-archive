@@ -71,3 +71,5 @@ The [contents spread](contents-page.json) links all 49 catalog entries to the co
 The [first and final listing pages](0018-listing-endpoints.json) have 119 transcribed source lines. On page 210, 105 object bytes run without an address gap from E000 through E068. A source-resolution check confirms C4 for CALL NZ on line 0050. One damaged letter in the symbol on line 0051 remains uncertain. On page 236, 14 initialization bytes run from FEBC through FEC9 and all 48 equates match the printed address column. The intervening listing pages still require review.
 
 Raw [OCR observations](0018-observations.json) are available for all 35 source images and all 59 code regions. The printed lines and bytes on the intervening pages still need checking against the original images.
+
+[Page 211](0018-listing-211.json) continues listing 1 with lines 0056–0157 and 246 contiguous object bytes. All four unnumbered byte rows belong to two printed strings. Their decoded text, including spaces, reads `;  Z80 TEXT MAKER V3.0`.
