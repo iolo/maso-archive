@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-09/packages/whole-issue/0028.json",
+    "sha256": "6cacf2dbd6bdf345bce4aadb37d8c6f5ff46ff3e0e18045f7d3ae70b50e5931d",
+    "bytes": 9466
+  },
+  "title": "컴퓨터용어수첩",
+  "toc_entry_id": "maso-1985-09-toc-0028",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-09/restoration/whole-issue/articles/0028/map.json",
+    "sha256": "9e16a8a42915fa9fd2393fc8e0714cc593ebd0bffb78fb2656de1e1a0774e18b",
+    "bytes": 5947
+  },
+  "reading": {
+    "path": "archive/scans/1985-09/restoration/whole-issue/articles/0028/reading.json",
+    "sha256": "618adc2410c803f27cdd5c6d5c55d93e1722fc5df8d80011535f3ac6ff508bd3",
+    "bytes": 23553
+  },
+  "native_manifest_sha256": "b74b5c99020d1a141d752a09c5ba45977bf1779430275da217fdec655a89a9d0",
+  "independent_matching_files": 41
+}
