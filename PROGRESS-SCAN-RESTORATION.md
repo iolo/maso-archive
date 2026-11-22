@@ -1,10 +1,14 @@
 # Donated scan restoration progress
 
-Updated 2026-11-21. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
+Updated 2026-11-22. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
+
+## September 1985 scan volume
+
+The cover-to-cover restoration is in progress. Of 37 articles listed in the contents, 25 have independently rebuilt packages. Two additional TIPS articles are restored. The 12 remaining listed articles, further supplementary pages and the whole-volume export are pending. The [September article log](metadata/catalog/scan-restoration/1985-09/PROGRESS.md) records the page ranges and checks.
 
 ## August 1985 scan volume
 
-Restoration is in progress. The [August restoration log](metadata/catalog/scan-restoration/1985-08/PROGRESS.md) records the 258 verified source images and 39 contents entries.
+Restoration of the supplied August 1985 volume is complete from cover to cover. All 254 numbered pages and four cover faces are accounted for. The 33 article packages and six headings cover all 39 contents entries. Both volume builds matched across 4,652 files. [August restoration log](metadata/catalog/scan-restoration/1985-08/PROGRESS.md) · [Volume receipt](metadata/catalog/scan-restoration/1985-08-whole-issue.json)
 
 ## July 1985 scan volume
 
@@ -7411,7 +7415,3 @@ assemble/rebuild/audit the full 228–241 article. Complete every remaining Marc
 article, heading, source disposition and whole-issue export/completion audit.
 See the [M62 handoff](docs/SCAN-RESTORATION-1984-03-M62.md) and
 [accepted continuation](metadata/catalog/scan-restoration/1984-03-ad-continuation.json).
-
-## September 1985 volume
-
-The [September progress log](metadata/catalog/scan-restoration/1985-09/PROGRESS.md) records the 262-image source inventory and tracks verified article restorations.
