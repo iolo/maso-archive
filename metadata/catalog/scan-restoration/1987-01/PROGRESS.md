@@ -47,3 +47,7 @@ The [editorial record](unlisted-013.json) locates the title, winter photograph, 
 ## 1라인 콘테스트에서 1등을 하려면, pages 22–23
 
 The guide preserves the judging advice, two-line calendar and 박강수’s TriGem sample manual. The input and monitor listings agree after expanding PRINT shorthand. Both omit two branch targets that a2kit requires. The sample title and parts of its outline are obscured in print. The [article receipt](0009.json) records a match across 111 files in two independent exports.
+
+## 터보광 신설에 부쳐, pages 86 and 239
+
+Both versions of the Turbo Pascal department notice have been transcribed. The [page 86 notice](unlisted-086.json) invites questions and mentions commissioned projects. The [page 239 sidebar](unlisted-239.json) ends with contributor payment and the magazine’s contributor list. Each region resolves to its own reference page alongside the article sharing that page.
