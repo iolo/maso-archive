@@ -29,6 +29,7 @@ The [inventory](inventory.json) pins four cover faces and 258 numbered pages to 
 | [0040](0040.json) | 생명 II | 44–51 | Partial. All 154 dump checksums agree. Both dumps end early. Of 682 overlapping LIFE 2 bytes, 681 match the 407-line source. Line 244 and the dump differ at $1D80. | 203 |
 | [0027](0027.json) | 정보 레이다 | 165–167 | Read all nine news reports, the reporters club board, the SPC-1000A connector diagram, three product photographs and the sixteen CPC-1600 specifications. | 108 |
 | [0007](0007.json) | 컴퓨터활용 ABC | 109–113 | Read all 46 character comparisons, the ASCII matrix and 32 control-key rows. Checked the BASIC DATA against the pictured output and retained the printed encoding discrepancies. | 88 |
+| [0008](0008.json) | PLAY 정복 | 114–118 | Restored the MSX music lesson, the notated examples, envelope diagrams, siren and three-voice round. Checked the wrapped music strings and the alternate envelope settings. | 145 |
 
 ## Page ownership
 

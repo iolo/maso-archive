@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-09/packages/whole-issue/0008.json",
+    "sha256": "2d82ae91b2406b951a5864ea4616a562430e2d7824f200d1608cc3f9a6284808",
+    "bytes": 31724
+  },
+  "title": "PLAY 정복",
+  "toc_entry_id": "maso-1985-09-toc-0008",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-09/restoration/whole-issue/articles/0008/map.json",
+    "sha256": "b5457569a31697774633ac02eb1e05d60ed48e8d56b76727bb42483c1e71dd24",
+    "bytes": 25669
+  },
+  "reading": {
+    "path": "archive/scans/1985-09/restoration/whole-issue/articles/0008/reading.json",
+    "sha256": "3f9cef72c08ec815aa47acb79f698f00937cad1f4aaca4c8f81216eae308558e",
+    "bytes": 37285
+  },
+  "native_manifest_sha256": "d6a1957018d57f81f1a9d566e7fb49bfd45926ab46b4836dd4be0e558f8d6361",
+  "independent_matching_files": 145
+}
