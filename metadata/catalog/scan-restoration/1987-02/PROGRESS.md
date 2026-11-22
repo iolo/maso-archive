@@ -67,3 +67,7 @@ Transcribed all seven book reviews and mapped each cover. All seven prices and s
 ## 기계어로의 초대(6) : Z80 특수명령, pages 21–25
 
 Restored all eight lesson sections, the five-instruction RRD example, three diagrams and five opcode tables. The printed SET table includes CBSF and repeated CBEA values. The SCF cell has no opcode. The table prints EX DI,HL where the prose prints EX DE,HL. The LIFE advertisement has its own page-25 record. The [article receipt](0004.json) records a match across 145 files in two independent exports.
+
+## Closing editorial, advertising index and contributor invitation
+
+Page 240 contains six signed editorial notes, a 33-entry advertiser index and the colophon dated February 1, 1987. The index lists BYTE on pages 47 and 220. The first advertisement is on page 45 beside a call for manuscripts. Page 47 contains ASM/FORTH and the second advertisement is on page 220. Both the printed index and the observed placements are preserved. [Closing page](unlisted-240.json) · [Advertising and contributor panels](unlisted-045.json)
