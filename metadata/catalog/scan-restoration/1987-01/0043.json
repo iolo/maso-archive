@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-01/packages/whole-issue/0043.json",
+    "sha256": "68a7575393d56ff0367b0a611dfb0cecb439b4c70d101d47680dcd0373dfd65f",
+    "bytes": 33916
+  },
+  "title": "워드프로세서 : 중앙한글 PT-80T 버전",
+  "toc_entry_id": "maso-1987-01-toc-0043",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0043/map.json",
+    "sha256": "8775a59f732fe100f37680da1988f0970f500779cb235737d44e1c65f315c082",
+    "bytes": 22184
+  },
+  "reading": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0043/reading.json",
+    "sha256": "867cc8e2d92b268cab429f3201459a7ce3dc37cfe7147213115118de13734fbc",
+    "bytes": 48169
+  },
+  "native_manifest_sha256": "37f5514b857faed47fa32b3e75f6a864ccd9ebce14a33aa9d59d5edefa7b8fb4",
+  "independent_matching_files": 144,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "75d0b037b4e670da197f9c179100cbe6be32db4ee4daa8b020d2b524c71aa25c",
+    "bytes": 12065
+  }
+}

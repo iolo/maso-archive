@@ -287,3 +287,7 @@ The [call for contributors](unlisted-212.json) gives the magazine’s manuscript
 ## 데이터베이스 : RDB의 표현수법(2) : RDB 개념의 표현수법, pages 213–216
 
 Restored the comparison of dBASE III, informix 3.3 and R:BASE 5000. Checked six diagrams and their labels, the three database directory examples, the ten work area names and the cross-page continuations. The Hyundai business notice below the conclusion has its own evidence record. The [article receipt](0044.json) records a match across 114 files in two independent exports.
+
+## 워드프로세서 : 중앙한글 PT-80T 버전, pages 207–212
+
+Restored 박호용’s PT-80T adaptation, its output samples, printer profile and all three listings. All 149 address-row checksums and eight sets of panel sums agree with the transcribed 1,186-byte printer driver. The listing download also contains PRINTER1 and MAIN MENU, including the dispatch table and monitor command that wrap across columns and pages. The [article receipt](0043.json) records a match across 144 files in two independent exports.
