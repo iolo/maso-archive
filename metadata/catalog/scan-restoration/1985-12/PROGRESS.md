@@ -27,6 +27,7 @@ The [source location survey](source-location-survey.json) accounts for all 270 n
 | [0004](0004.json) | 내가 컴퓨터로 무엇을 할 수 있겠습니까? | Supplement title on scan 17 | Partial. The contents panel preserves the title. The separately bound supplement body is absent from the supplied scans. | 12 |
 | [0005](0005.json) | 소트 알고리즘 | Supplement title on scan 17 | Partial. The contents panel preserves the title. The separately bound supplement body is absent from the supplied scans. | 12 |
 | [0006](0006.json) | 전산도서 가이드 | Supplement title on scan 17 | Partial. The contents panel preserves the title. The separately bound supplement body is absent from the supplied scans. | 12 |
+| [0025](0025.json) | 디버깅 룸 | 62 | Partial. Read the November errata in both columns. The comparison string in line 9 has two shapes of uncertain machine encoding. | 41 |
 
 ## Article locations checked against the scans
 
