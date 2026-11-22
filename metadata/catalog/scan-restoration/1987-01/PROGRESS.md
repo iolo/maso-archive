@@ -279,3 +279,7 @@ The [Kukje Electronics advertisement](unlisted-200.json) preserves the AT and XT
 ## 컴퓨터 역사 : 컴퓨터 통사(2) : PC가 있기까지, pages 201–205
 
 Restored the illustrated chronology from 1946 through 1974 and the closing preview. Checked the year headings, the text wrapping around the portraits and four split passages against the scans. The 1958 entry dates the CDC predecessor to 1604 and the 1969 and 1971 entries refer separately to the Intel 4004. The transcription retains those printed readings. The [article receipt](0042.json) records a match across 285 files in two independent exports.
+
+## Contributor appeal, shop notices and LIFE specifications, pages 212, 216, 228 and 233
+
+The [call for contributors](unlisted-212.json) gives the magazine’s manuscript payment and return terms. The [Hyundai opening notice](unlisted-216.json) records the company’s services. The [LIFE advertisement](unlisted-228.json) includes both sets of computer specifications. The [BYTE advertisement](unlisted-233.json) distinguishes the addresses and services of two Sewoon stalls. Verified all four evidence records against the source images and checked their region bounds.
