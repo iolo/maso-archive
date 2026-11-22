@@ -20,6 +20,7 @@ The [inventory](inventory.json) pins four cover faces and 258 numbered pages to 
 | [0024](0024.json) | 입력이 힘드십니까? | 29–31 | Compared both assembly examples and three checksum programs with the September print. Verified every checksum against its row of bytes. | 101 |
 | [0019](0019.json) | 조이스틱 두 개를 쓰는 법 | 43 | Read both four-line joystick tests and checked the port numbers and three labelled sockets against the wiring diagram. | 50 |
 | [0016](0016.json) | 개량된 EPROM 라이터 | 36–37 | Checked the 2716 circuit, three BASIC replacement lines and the address conversion table. Preserved the printed non-hexadecimal upper bound for review. | 74 |
+| [0017](0017.json) | 프로그램을 보호하는 법 | 38–39 | Read the Apple DOS protection tip, checked the catalog and listing commands, and separated the unrelated MSX article on the same page. | 60 |
 
 ## Page ownership
 
