@@ -143,3 +143,7 @@ The reviewed text includes all five numbered programs, both tables, the river-cr
 ## 정보지안내, 게시판, page 136
 
 The publication guide preserves four periodical notices and the correction to the dates of 대우컴퓨터뉴스. The bulletin identifies the postponed articles and the Apple and MSX programs offered on disk and tape. The [article receipt](0025.json) records a match across 52 files in two independent exports.
+
+## 신간안내, pages 133 and 135
+
+All seven notices have source-linked descriptions and book covers, with contributors, publishers, page counts and prices. The notices resume after the advertisement on page 134. The [article receipt](0024.json) records a match across 79 files in two independent exports.
