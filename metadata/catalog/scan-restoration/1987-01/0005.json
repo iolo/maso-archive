@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-01/packages/whole-issue/0005.json",
+    "sha256": "3933152c068b359c1eaf1850651f4e9410a92f04271e8a93dde3568d13f301db",
+    "bytes": 13075
+  },
+  "title": "1라인 콘테스트에 여러분을 초대합니다",
+  "toc_entry_id": "maso-1987-01-toc-0005",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0005/map.json",
+    "sha256": "309116a553ab820e08ab5ea8ed9ccdd8c5b5bcf86784224d919360f43d6be325",
+    "bytes": 8779
+  },
+  "reading": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0005/reading.json",
+    "sha256": "700f71cb8bdaa8cc174039def903e639c9ea3f2df8d0a9820806be77639614d4",
+    "bytes": 8594
+  },
+  "native_manifest_sha256": "3cb20179a8f8bf503dfd6827572e22b8b90987bfb629d28211aadec8e5d6109a",
+  "independent_matching_files": 57
+}

@@ -17,3 +17,7 @@ The [cover package](covers.json) preserves the painted 붓한자루 cover and th
 ## Printed contents and department headings, scan 9
 
 The [contents transcription](contents-page.json) follows all three columns, including the protection section that continues at the top of the right column. All 41 printed starting folios agree with the catalog. The [eight heading records](headings.json) identify their children. The ten other green section labels, the feature illustration and the publication credits remain individually mapped on the contents page.
+
+## 1라인 콘테스트에 여러분을 초대합니다, pages 15–16
+
+The invitation includes the rules, judging weights, entry deadline and the complete four-sponsor prize table. The date of the magazine offered as a prize differs from the date of the results announcement. The [article receipt](0005.json) records a match across 57 files in two independent exports.
