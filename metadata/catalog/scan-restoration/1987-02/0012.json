@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-02/packages/whole-issue/0012.json",
+    "sha256": "4f1f9e3bce3a8132a495a45a69a2bf7086932065af77831b0898ee74244dba66",
+    "bytes": 35589
+  },
+  "title": "터보광 : 터보 일정관리",
+  "toc_entry_id": "maso-1987-02-toc-0012",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0012/map.json",
+    "sha256": "cc40cdfaab7952a6eec457b16d679c5f4188580ed22d445410b94912d55d1b1a",
+    "bytes": 25549
+  },
+  "reading": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0012/reading.json",
+    "sha256": "45a613e842e978ce7b9240aac1ac288c725726fa1c5568392d10c3df42daca8b",
+    "bytes": 89570
+  },
+  "native_manifest_sha256": "be0b40528ee2b5a1b547a3a952d9d676420062b1d54f3e19f9308c991abf6e4f",
+  "independent_matching_files": 151,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "f2ea3464a3f1951ebb3868ed09b01652a7432998f33481278e7cee14ee4de8e0",
+    "bytes": 27966
+  }
+}

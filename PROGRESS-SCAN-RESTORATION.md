@@ -4,7 +4,7 @@ Updated 2026-11-23. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 ## February 1987 scan volume
 
-All 244 numbered scans and four covers passed checksum verification. The four covers, printed contents, sixteen of 36 listed articles and supplementary material on 43 numbered pages have been restored. Pages 1–93 each have a restored article, contents page or supplementary record. The printer-spooler and Videx keyboard articles include the printed Z80 assembly listings and the separate 362-byte dump for the older keyboard. [February restoration log](metadata/catalog/scan-restoration/1987-02/PROGRESS.md)
+All 244 numbered scans and four covers passed checksum verification. The four covers, printed contents, seventeen of 36 listed articles and supplementary material on 43 numbered pages have been restored. Pages 1–104 each have a restored article, contents page or supplementary record. The Turbo scheduler article includes four Pascal listings. It is marked partial because a save prompt ends mid-statement on page 99. [February restoration log](metadata/catalog/scan-restoration/1987-02/PROGRESS.md)
 
 ## January 1987 scan volume
 

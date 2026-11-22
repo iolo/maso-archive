@@ -151,3 +151,7 @@ Restored the instructions, nine scheduler functions, ten groups of procedure not
 ## Publisher's bulletin, page 108
 
 Preserved the notice to contributors and the three titles advertised on the February Apple disk. The disk list includes the CP/M Videx keyboard utility restored on pages 87–93. Checked all four regions against the page checksum. [Bulletin receipt](unlisted-108.json)
+
+## 터보광 : 터보 일정관리, pages 94–103
+
+Restored all four Pascal listings across 12 printed panels and checked the download against their 766 numbered source lines. Verified the procedure ranges, the include directive and the handwritten placement marks for lines 256 and 270 of MSCHED.PAS. The article is partial because TTABLE.PAS line 178 ends after the question mark in the save prompt. Its visible characters and the separate full prompt on line 200 are preserved. The [article receipt](0012.json) records a match across 151 files in two independent exports.
