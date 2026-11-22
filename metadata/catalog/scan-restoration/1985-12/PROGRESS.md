@@ -40,6 +40,7 @@ The [source location survey](source-location-survey.json) accounts for all 270 n
 | [0034](0034.json) | 뉴스 리뷰 | 136–141 | Read sixteen domestic reports with their newspaper credits and seven overseas reports. Joined the LaserJet and Apple peripheral reports on page 141 and excluded the adjacent bookstore advertisement. | 149 |
 | [0001](0001.json) | 특집 : 퍼스널 컴퓨터와의 만남 | 43–53 | Transcribed the illustrated opening, five interviews, portraits and boxed quotations. Checked the reading order across the photograph on page 51 and retained both school names printed on page 47. | 196 |
 | [0008](0008.json) | 읽을거리 : 컴퓨터 문화의 풍속도 : 컴퓨터 유저그룹 | 54–62 | Read the main article, the four sidebars and the closing invitation. Checked 1978 and 1983 founding dates, membership counts, MAUG message limits, software titles and the joins around the Busan teachers panel. | 249 |
+| [0048](0048.json) | 긴 기계어 입력방법 | 39–41 | Partial. Assembling three Z80 listings reproduced all 53 printed bytes and the listing download. The final copy ranges leave B000H unwritten and the last save command prints BASVE. All six memory diagrams are preserved. | 92 |
 
 ## Article locations checked against the scans
 

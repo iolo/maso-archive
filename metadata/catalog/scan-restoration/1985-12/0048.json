@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-12/packages/whole-issue/0048.json",
+    "sha256": "9186f059ac9bc5984b4a6596632f0af7a2a31554a26966e52db72627e4301e42",
+    "bytes": 20845
+  },
+  "title": "긴 기계어 입력방법",
+  "toc_entry_id": "maso-1985-12-toc-0048",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0048/map.json",
+    "sha256": "1e19849111e5591604f03573b95c2c20389c09f52af1664fea58271965cc4049",
+    "bytes": 14016
+  },
+  "reading": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0048/reading.json",
+    "sha256": "e72b73965b531ffdfb3fcafecc625ef8317ab1e70d8e7fa69d7c53d11f712ec2",
+    "bytes": 14572
+  },
+  "native_manifest_sha256": "879cc87d7a087bcc2ad2304ae7d5e65bab1eebbc859da5e88c9dd3ba1143c8ce",
+  "independent_matching_files": 92
+}
