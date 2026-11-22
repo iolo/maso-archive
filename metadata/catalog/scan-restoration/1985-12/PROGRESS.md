@@ -180,3 +180,7 @@ The [PROCESSB transcription](0015-processb.json) contains 245 numbered lines. Al
 ## 파스칼 강좌(2), pages 106–111
 
 The [Pascal lesson](0044.json) preserves the discussion of constants, variable types, strings and input, the circle-area and StringDemo examples, all ten exercises and their answers, and four illustrations. The article refers to three numbered listings. Its six pages include excerpts and inline examples. The last page ends with the answer key above a separately framed catalogue, and page 112 is an advertisement. The package records the missing standalone listings and preserves the source’s inconsistent Decimal and Decimals identifiers.
+
+## Catalogue and Bora Computer advertisement, pages 111–112
+
+The [back-volume catalogue](unlisted-111.json) covers September, October and November 1984. Each column preserves its titles, contributors and machine symbols. The [Bora Computer advertisement](unlisted-112.json) offers the first 100 buyers a 100,000 won discount and includes the two sales offices and a clip-out coupon. Both records resolve to the original scans.
