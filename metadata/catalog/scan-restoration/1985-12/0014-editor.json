@@ -1,0 +1,19 @@
+{
+  "volume": "1985-12",
+  "article": "스크린 에디터",
+  "listing": 1,
+  "pages": [
+    174,
+    175,
+    176
+  ],
+  "checked_rows": 280,
+  "checked_column_sums": 112,
+  "checked_block_totals": 14,
+  "bytes": 2240,
+  "evidence": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/listing-review/0014-editor.json",
+    "sha256": "b45536108649e7e3305b853980935747487dc0a6205d8d34339a31a462e7fd34",
+    "bytes": 17581
+  }
+}

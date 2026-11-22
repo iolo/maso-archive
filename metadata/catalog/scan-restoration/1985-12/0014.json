@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-12/packages/whole-issue/0014.json",
+    "sha256": "a7817623d8d1aa78b6793871a01fd9469a8217840c2af158530905014abe2fea",
+    "bytes": 42010
+  },
+  "title": "스크린 에디터",
+  "toc_entry_id": "maso-1985-12-toc-0014",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0014/map.json",
+    "sha256": "6937db3b4b735ba34f57a0ef88511070690f313ef3f34be16fd46ac6d80b7845",
+    "bytes": 26195
+  },
+  "reading": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0014/reading.json",
+    "sha256": "c4c33a8747312c76f8298325bf0b5b1311e1e1afc4af4f4dbd5e0c3e7bc78208",
+    "bytes": 55327
+  },
+  "native_manifest_sha256": "1562403c88e68222671d8f48765370e267fbf7e8eacdca75df946bf8be2a9ff8",
+  "independent_matching_files": 174
+}

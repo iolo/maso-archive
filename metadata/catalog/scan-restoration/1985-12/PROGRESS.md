@@ -48,6 +48,7 @@ The [source location survey](source-location-survey.json) accounts for all 270 n
 | [0038](0038.json) | 빙고! 빙고! | 237–245 | Partial. All three printed listings, game instructions, key table and score example recovered. The cited HELLO loader is absent. | 151 |
 | [0002](0002.json) | MSX의 모든 것(6) : 회전 스크롤과 ESCAPE SEQUENCE | 73–85, 87–103 | Partial. All 25 tutorial tables and the complete BIOS appendix are transcribed. All 991 appendix bytes reassemble. The two scrolling listings and the worked PSET figure disagree in print. | 381 |
 | [0010](0010.json) | ANIMATION | 149–159 | Three listings checked, including 165 Applesoft lines, both binary dumps and a successful background replay using the instructed save lengths. | 163 |
+| [0014](0014.json) | 스크린 에디터 | 170–176 | Partial. Verified the 2,240 printed bytes and transcribed the two key tables. The cassette instructions include 64 additional bytes. | 174 |
 
 ## Article locations checked against the scans
 
@@ -163,3 +164,7 @@ The [BACK listing](0010-back.json) contains 320 bytes from 7100 through 723F. Al
 The [BANIMATION listing on pages 155–158](0010-banimation.json) preserves 4,320 bytes. All 540 row checksums, 216 column sums and 27 block totals match the print. The entry jumps to 693C. The initial data pointer is 7080. Page 150 gives a save length of 1080 hexadecimal bytes, covering 6000 through 707F. The dump continues through 70DF. Both the save instruction and the full dump are preserved.
 
 The [Applesoft editor](0010-basic.json) contains 165 lines. Every numeric branch target resolves. Its five CALL addresses match jump entries in the machine-code listing. Running the supplied BACK picture in a 6502 interpreter using the two printed save lengths reached the FF terminator at 71A3 and returned. Page 150 prints O to decrease the shape number, while the program tests Q. The [article package](0010.json) includes the instructions, keyboard and routine guides, artwork and all three listings. Its listing download reproduces the reviewed text and bytes.
+
+## 스크린 에디터, pages 170–176
+
+The [object listing](0014-editor.json) covers B000 through B8BF. All 280 row checksums, 112 column checksums and 14 block totals match the print. The bytes include Lee Mun Hyoung’s credit and the 26-entry control-key table at B3C6. The cassette instructions extend through B8FF, leaving the final 64 bytes undocumented. The [article package](0014.json) preserves both keyboard tables, the routine guide, the cassette commands and the complete printed listing. Two independent exports matched across 174 files, and the listing download decoded to the verified bytes.
