@@ -69,3 +69,7 @@ Page 42 belongs to an article omitted from the printed contents. The volume buil
 ## Advertisements beside technical articles
 
 Restored the [Sewoon bookshop panel on page 51](unlisted-051.json), the [two Apple books on page 147](unlisted-147.json) and the [Computer Vision magazine advertisement on page 164](unlisted-164.json). The last panel lists the contents of its own September volume and identifies the centenary of Korean telecommunications.
+
+## GoldStar advertisement on pages 2–3
+
+The [left page](unlisted-002.json) and [right page](unlisted-003.json) preserve the headline across the spread, the Technopia statement, the four automation photographs with their captions, and the ten company names in the imprint.
