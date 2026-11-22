@@ -7411,3 +7411,7 @@ assemble/rebuild/audit the full 228–241 article. Complete every remaining Marc
 article, heading, source disposition and whole-issue export/completion audit.
 See the [M62 handoff](docs/SCAN-RESTORATION-1984-03-M62.md) and
 [accepted continuation](metadata/catalog/scan-restoration/1984-03-ad-continuation.json).
+
+## September 1985 volume
+
+The [September progress log](metadata/catalog/scan-restoration/1985-09/PROGRESS.md) records the 262-image source inventory and tracks verified article restorations.
