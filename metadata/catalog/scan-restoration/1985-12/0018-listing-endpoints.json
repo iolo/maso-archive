@@ -1,0 +1,22 @@
+{
+  "volume": "1985-12",
+  "article": "디스어셈블러와 Styx 모니터 : 최우수상",
+  "reviewed_pages": [
+    210,
+    236
+  ],
+  "reviewed_printed_lines": 119,
+  "reviewed_segments": [
+    {
+      "path": "archive/scans/1985-12/restoration/whole-issue/listing-review/0018-210.json",
+      "sha256": "10347e8cc1ba06b6871224c86f72791296ea45120ed18a5ef1f6307060f33045",
+      "bytes": 2606
+    },
+    {
+      "path": "archive/scans/1985-12/restoration/whole-issue/listing-review/0018-236.json",
+      "sha256": "edf0076addac3c2a80aecccc3de35b0fbff30eed8815d96cc239575471158ed0",
+      "bytes": 3201
+    }
+  ],
+  "scope": "Two printed listing pages. Full transcription and code verification remain in progress."
+}
