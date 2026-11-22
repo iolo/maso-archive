@@ -204,3 +204,5 @@ The [assembly transcription](0017-source.json) preserves all 751 numbered lines.
 ## MSX block-breaking game, object listing on pages 128–129
 
 The [third listing](0045-object.json) preserves 1,088 consecutive bytes from C500 through C93F. All 136 printed row checksums agree. The final bytes include the key prompt displayed by the game. The BASIC loader, assembly source and tutorial remain under review.
+
+The [MSX BASIC loader](0045-basic.json) preserves the game setup, score and replay loop, the 136 checksummed DATA rows and 192 bytes of sprite, character and colour data. Reading the DATA statements in loader order independently reproduces all 1,088 bytes of listing 3. The column boundary on page 121 cuts off the end of the PLAY string in line 790. The transcription retains the visible music and identifies the clipped text.
