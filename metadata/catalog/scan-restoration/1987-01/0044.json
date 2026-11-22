@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-01/packages/whole-issue/0044.json",
+    "sha256": "e31d397c2d8ec9a950ce620b05068bdf8045cf527983a52322d6aa38a4cdfa2f",
+    "bytes": 25760
+  },
+  "title": "데이터베이스 : RDB의 표현수법(2) : RDB 개념의 표현수법",
+  "toc_entry_id": "maso-1987-01-toc-0044",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0044/map.json",
+    "sha256": "9f1b9f71eb26861177cebdb15008ab31109d59a4faf470916f08ca12691b4366",
+    "bytes": 17232
+  },
+  "reading": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0044/reading.json",
+    "sha256": "c068defec66886eb62fc1c752511e1d1d912f7a5681fc1cb6cf6d95eecae94b2",
+    "bytes": 34996
+  },
+  "native_manifest_sha256": "39ebe95e128f056462d7e50fe9cbeda3e42899fb5f19702c414d3f6b034d212c",
+  "independent_matching_files": 114
+}

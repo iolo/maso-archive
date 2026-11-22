@@ -283,3 +283,7 @@ Restored the illustrated chronology from 1946 through 1974 and the closing previ
 ## Contributor appeal, shop notices and LIFE specifications, pages 212, 216, 228 and 233
 
 The [call for contributors](unlisted-212.json) gives the magazine’s manuscript payment and return terms. The [Hyundai opening notice](unlisted-216.json) records the company’s services. The [LIFE advertisement](unlisted-228.json) includes both sets of computer specifications. The [BYTE advertisement](unlisted-233.json) distinguishes the addresses and services of two Sewoon stalls. Verified all four evidence records against the source images and checked their region bounds.
+
+## 데이터베이스 : RDB의 표현수법(2) : RDB 개념의 표현수법, pages 213–216
+
+Restored the comparison of dBASE III, informix 3.3 and R:BASE 5000. Checked six diagrams and their labels, the three database directory examples, the ten work area names and the cross-page continuations. The Hyundai business notice below the conclusion has its own evidence record. The [article receipt](0044.json) records a match across 114 files in two independent exports.
