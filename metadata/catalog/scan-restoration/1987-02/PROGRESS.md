@@ -111,3 +111,7 @@ Restored the six printed programs, two graphics tables and three diagrams. The l
 ## 동화컴퓨터 advertisement, lower half of page 52
 
 Recorded the HEAD-16X, HEAD-16A and HEAD-II model names, the shop and software contacts, the services offered and the payment marks. Verified the source checksum and the eight panel regions against page 52. The ASM/FORTH article ends above the advertisement. [Page 52 receipt](unlisted-052.json)
+
+## ASM/FORTH(5) : 메모리와 파일 액세스 워드, pages 46–52
+
+Restored the TYPE, COPY and RENAME examples with their printed compiler and execution transcripts. The TYPE output reproduces list 1, and the RENAME listing and example both say “New old file name”. Checked both hexadecimal factorial results, the read and write flowcharts and the listing download. The page 52 advertisement has a separate receipt. The [article receipt](0008.json) records a match across 184 files in two independent exports.

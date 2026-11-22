@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-02/packages/whole-issue/0008.json",
+    "sha256": "d0f4b6354961aaaf4acb259f2d0b46ac22e4bf1e17db9b3e68e070a9357523a9",
+    "bytes": 42788
+  },
+  "title": "ASM/FORTH(5) : 메모리와 파일 액세스 워드",
+  "toc_entry_id": "maso-1987-02-toc-0008",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0008/map.json",
+    "sha256": "1e98c095db5a4e61366cf77c1e2f2e28c91ee38fe4b0674c56536404e5407d96",
+    "bytes": 27088
+  },
+  "reading": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0008/reading.json",
+    "sha256": "a65b5ff4aa3b3b0386dfa9e3a047c409d23c4b6e93a9b606982d18a7d60dd12c",
+    "bytes": 48262
+  },
+  "native_manifest_sha256": "200333e00267f639ed465441fb5d7737b933c7ecc4409453fc7ceea5b947b0f1",
+  "independent_matching_files": 184,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "8493f50a4a740648c017fc36d24b7e8a612f29b37313bee9e6c9e3196be4d00a",
+    "bytes": 1806
+  }
+}
