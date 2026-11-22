@@ -35,6 +35,7 @@ The [source location survey](source-location-survey.json) accounts for all 270 n
 | [0018](0018.json) | 디스어셈블러와 Styx 모니터 : 최우수상 | 202–236 | Partial. Read the illustrated command guide and all three listings. All 4,677 printed bytes reassemble. The separate EB7B–EDFD data range cited by the guide is absent from the listings. | 394 |
 | [0027](0027.json) | 과월호 안내 | 87, 103, 111, 159, 165, 236, 246 | Checked the ordering terms, all eighteen monthly lists and the circled platform marks. Widened crop boundaries to preserve the leading characters of adjacent columns. | 113 |
 | [0036](0036.json) | 신제품 소개 | 146–148 | Read the three supplier pages and retained all three product photographs. Checked terminal speeds, fourteen printer specification rows and both Hangul code counts on the OMNI-K board. | 95 |
+| [0033](0033.json) | 정보 레이다 | 132–135 | Restored all fifteen news briefs, three photographs and the disk illustration. Checked the UNIX model list, ROM writer specifications and the four-day Samsung seminar schedule. | 160 |
 
 ## Article locations checked against the scans
 
