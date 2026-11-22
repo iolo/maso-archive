@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-12/packages/whole-issue/0013.json",
+    "sha256": "c6850e5684e9ff3e3c22483a917bcf3b13f57500500773f4e3f03b2c47dc97b1",
+    "bytes": 14773
+  },
+  "title": "MSX 음성저장 및 재생",
+  "toc_entry_id": "maso-1985-12-toc-0013",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0013/map.json",
+    "sha256": "22c1c7e9a2d295398d5550b1e48421a1cb62f6e75cc2dd35cd0d1c866db75cf4",
+    "bytes": 8716
+  },
+  "reading": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0013/reading.json",
+    "sha256": "f049873c05d480ead87e440c58ebdb2459865560cc2570c1af48131547e9f79c",
+    "bytes": 14697
+  },
+  "native_manifest_sha256": "f2cb4a81e28e571a18af3239c7ef97a2ab9c6ef607afc31acf54fb2a89dd0205",
+  "independent_matching_files": 65
+}

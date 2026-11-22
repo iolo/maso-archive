@@ -19,6 +19,7 @@ The canonical contents queue contains 49 identities, including seven with child 
 | [0049](0049.json) | MLE III | 41–42 | Partial. Read both listings and verified all 62 dump bytes. The keyboard table prints 05 for high-bit U and the machine-code loop contains inconsistent bytes. | 49 |
 | [0012](0012.json) | MSX 슬로트 모니터 | 166–167 | Joined the two-column BASIC listing. Checked all 31 machine-code bytes, the three load ranges, and the numeric branch targets. | 65 |
 | [0021](0021.json) | 애독자 광장 | 27 | Matched all three signatures to their letters across the column breaks. Checked the Apple book titles against the print. | 40 |
+| [0013](0013.json) | MSX 음성저장 및 재생 | 168–169 | Checked the BASIC menu, ten dump checksums and all 76 disassembled bytes. The four trailing dump bytes have no corresponding instruction labels. | 65 |
 
 ## Article locations checked against the scans
 
