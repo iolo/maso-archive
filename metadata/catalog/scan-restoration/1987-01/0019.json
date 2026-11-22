@@ -1,0 +1,30 @@
+{
+  "article": {
+    "path": "archive/scans/1987-01/packages/whole-issue/0019.json",
+    "sha256": "2ef1c460cf3791f57e8070e54e1df6ab71e0fe46600c4d7645bf7c9d974f3f6b",
+    "bytes": 88947
+  },
+  "title": "새로운 운영체제 : 바빠진 유닉스를 만났습니다",
+  "toc_entry_id": "maso-1987-01-toc-0019",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0019/map.json",
+    "sha256": "39c6d7f0b29456def30ce0f3e4265cacfb7e4b8709b6e9b028ad5392b2f420f9",
+    "bytes": 48430
+  },
+  "reading": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0019/reading.json",
+    "sha256": "8ef75b271c9c0b0f8817ddc3dfb491d26587fbc5669f7abd7cf72f46ecafeff8",
+    "bytes": 77167
+  },
+  "native_manifest_sha256": "c7d4151607e7f69b54eab09f0db101cd9a99b4b98ab89544385a2ab601ebd19d",
+  "independent_matching_files": 387,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "7c37d3dae2f1410dc3415ec4e8c92c92036e889f2967e91ae2810d24c8d23692",
+    "bytes": 1105
+  },
+  "shell_variable_rows": 17,
+  "workstation_rows": 12
+}

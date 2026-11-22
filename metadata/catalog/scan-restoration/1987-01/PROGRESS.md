@@ -191,3 +191,7 @@ The slot diagram, twelve modification addresses and all 63 numbered lines of the
 ## Full-page advertisements on pages 64 and 76–78
 
 The [Geulbang advertisement](unlisted-064.json) preserves the software catalogue in three columns with its manual and new-release flags. Champion’s facing pages retain the [sale dates](unlisted-076.json), [discount and model prices](unlisted-077.json). The [Samil Electronics advertisement](unlisted-078.json) distinguishes the 286-EXTRA price from both XT offers. All four source and evidence hashes and all region bounds were checked.
+
+## 새로운 운영체제 : 바빠진 유닉스를 만났습니다, pages 112–119
+
+The eight-page Unix feature includes three diagrams, the bibliography, seventeen C shell variables, twelve domestic workstation listings and the vi/FINAL timing table. The transcript preserves the change from usr2 to usr1 between shell examples. The listing download was checked against the transcribed command sessions. The [article receipt](0019.json) records a match across 387 files in two independent exports.
