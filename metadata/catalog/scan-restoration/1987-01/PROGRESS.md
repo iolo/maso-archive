@@ -199,3 +199,7 @@ The eight-page Unix feature includes three diagrams, the bibliography, seventeen
 ## Dealer advertisements on pages 119–120
 
 The [Donghwa advertisement](unlisted-119.json) shares the closing Unix page. The facing [Hwasin advertisement](unlisted-120.json) retains the map, sale prices, rental terms and coupon. Both source and evidence checksums and the region bounds were checked.
+
+## 국내뉴스, pages 122–125
+
+The domestic news pages include the fourteen-row used-computer inventory, the announcements and equipment photographs, and the KCRC profile of 박성규 with ten selection committee members. The source gives conflicting admission counts and exhibition durations. The printed figures were preserved. The [article receipt](0021.json) records a match across 174 files in two independent exports.
