@@ -1,0 +1,29 @@
+{
+  "article": {
+    "path": "archive/scans/1987-01/packages/whole-issue/0018.json",
+    "sha256": "161d670de772a572685d185c7941e7048ace43246542758868d80cb3471e3b55",
+    "bytes": 18364
+  },
+  "title": "테크닉 : 이정호 모니터를 MSX2에서 쓰자",
+  "toc_entry_id": "maso-1987-01-toc-0018",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0018/map.json",
+    "sha256": "b078eebbb9fe08d4fc08cac15e9573b21c235ab6043051b6f934144601ba5c0b",
+    "bytes": 9449
+  },
+  "reading": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0018/reading.json",
+    "sha256": "26acc66f70a2bdbf43331f9eb47a0b39bfa79f9b7e7657c832c7306042a58413",
+    "bytes": 19668
+  },
+  "native_manifest_sha256": "08568d753b14f294088b4bab30c8206e80c557ca7c8a82b1e6e6111360550f23",
+  "independent_matching_files": 82,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "618813237c5fd75b73be62cf9b5e740fc659eb170f7771488480637ca62f731d",
+    "bytes": 3187
+  },
+  "printed_source_lines": 63
+}

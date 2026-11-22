@@ -183,3 +183,7 @@ The [notice](unlisted-063.json) preserves the move date, new address, phone numb
 ## 인터프리터 분석 : 실전 MSX(9) : MSX 인터프리터로의 접근(1), pages 107–109
 
 All six figures were checked, from the ROM map and circular keyboard buffer to the keyword and branch tables. The 25 hexadecimal rows on page 109 retain their printed addresses and sixteen bytes per row. The figure captions identify the pointed-to entries. The [article receipt](0017.json) records a match across 94 files in two independent exports.
+
+## 테크닉 : 이정호 모니터를 MSX2에서 쓰자, pages 110–111
+
+The slot diagram, twelve modification addresses and all 63 numbered lines of the loader were checked. The assembled bytes cover C048–C0B6 continuously. The instructions use C000 as the entry point. The unprinted opening and truncated slot-field comments are recorded in the partial article. The [article receipt](0018.json) records a match across 82 files in two independent exports.
