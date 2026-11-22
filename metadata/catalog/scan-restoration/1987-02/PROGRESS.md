@@ -39,3 +39,11 @@ Read all five company and association periodical notices, including the two-colu
 ## 청계천 사람들, page 128
 
 Transcribed the Sewoon shopping report and the pictured December 1986 Jongno relocation notice. Its schedule, 2,800 shops, provision for 3,000 parked vehicles and location caption are individually recoverable from the page. The [article receipt](0022.json) records a match across 41 files in two independent exports.
+
+## Sixteen advertising pages and panels
+
+Compared the February printings on pages 1, 3–5, 16, 25, 78, 104, 116, 118, 129, 160, 201–203 and 220 with the corresponding January advertisements. Each record uses February image coordinates and a February source checksum. On page 104 Hwashin congratulates graduates and incoming students. Page 129 adds Brother Computer’s Smartem card distributorship. The LIFE and BYTE panels share pages 25 and 220 with articles. [Hwashin](unlisted-104.json) · [Hosan and Brother Computer](unlisted-129.json) · [BYTE](unlisted-220.json)
+
+## Giro slip and publisher mailer, pages 241–244
+
+Read both sides of each insert. The slip and the subscription card both print an annual Micro Software price of 36,000 won. The Computer Vision and Telecommunications Research prices differ between the two forms. The publisher postcard has a blank address field and four book notices. [Giro front](unlisted-241.json) · [Giro reverse](unlisted-242.json) · [Postcard](unlisted-243.json) · [Subscription card](unlisted-244.json)
