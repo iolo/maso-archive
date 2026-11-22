@@ -135,3 +135,7 @@ The seven-page guide, 48-panel Pascal transcription and editor’s Korean input 
 ## Turbo Prolog tutorial, pages 32–41
 
 The [source map and OCR observations](0012-observations.json) cover 51 regions on ten pages. The Byte Electronics advertisement shares page 41. The [program transcription](0012-examples.json) preserves all five numbered listings, the two tables and the river-crossing clauses. Table 2 assigns D to 165 Hz, but the piano listing skips D and falls through to 5000 Hz. The prose review is in progress.
+
+## 터보 프롤로그(6) : 윈도우와 그래픽 기능, pages 32–41
+
+The reviewed text includes all five numbered programs, both tables, the river-crossing example and the list-flattening quiz. The downloadable source retains the printed discrepancy between the piano listing and its frequency table. The [article receipt](0012.json) records a match across 201 files in two independent exports.

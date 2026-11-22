@@ -1,0 +1,29 @@
+{
+  "article": {
+    "path": "archive/scans/1987-01/packages/whole-issue/0012.json",
+    "sha256": "cbd66ce4c6fbac59afc65aba777a6420386f33a8d3e8fac41d2778e3b5fa4522",
+    "bytes": 49664
+  },
+  "title": "터보 프롤로그(6) : 윈도우와 그래픽 기능",
+  "toc_entry_id": "maso-1987-01-toc-0012",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0012/map.json",
+    "sha256": "d4be8d0f74c5f5d33db3aee6d2d2c3382e0fd38aa14b1625b375b1511f6c1c34",
+    "bytes": 28765
+  },
+  "reading": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0012/reading.json",
+    "sha256": "e478db700cfc23b3899605c2bdae644dd0337eac50bc58844dd099564c9af7c7",
+    "bytes": 88500
+  },
+  "native_manifest_sha256": "e5648e4a34fa342da5228203c2f4d9f58d7400e8030173f7d5c56ec36bcc0512",
+  "independent_matching_files": 201,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "6f5d3e69937a0a70d80a4f62c78487fad73619eed280cd71b2c76c2decd0c4f0",
+    "bytes": 2988
+  },
+  "numbered_programs": 5
+}
