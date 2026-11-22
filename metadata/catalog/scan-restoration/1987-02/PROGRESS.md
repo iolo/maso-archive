@@ -195,3 +195,7 @@ Restored all 1,541 numbered lines of the Merlin source, its supporting programs 
 ## 원을 이용한 컴퓨터 그래픽(2), pages 150–152
 
 Restored all fourteen figures and all 27 lines of each BASIC listing for the Apple, MSX and IBM PC. The printed y equation uses cosine in its first term while all three listings use sine. The review notes preserve both readings. The [article receipt](0026.json) records a match across 99 files in two independent exports.
+
+## 한국 퍼스컴 전자, page 154
+
+Restored the lower-page advertisement for three 16-bit computers, including both columns of shop listings. Checked each region against page 154 and verified the scan and evidence checksums. [Page 154 receipt](unlisted-154.json)
