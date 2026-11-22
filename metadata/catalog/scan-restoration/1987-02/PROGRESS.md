@@ -51,3 +51,7 @@ Read both sides of each insert. The slip and the subscription card both print an
 ## Reader survey, pages 167–168
 
 Paired the invitation with the completed questionnaire on its reverse. The invitation offers ten readers Promate diskettes and sets a February 20 deadline. The form preserves the printed 30-article ballot, the response matrix, the reader’s score of nine and the handwritten request for a utility analysis collection. Two faint handwritten readings are flagged for review. The respondent’s identifying fields remain visible in their source region. [Invitation](unlisted-167.json) · [Questionnaire](unlisted-168.json)
+
+## 애독자광장, pages 124–125
+
+All five signed letters and their five editorial replies are restored. The editors explain their decision to change spine colors quarterly and give the Debugging Room a regular location beside the classifieds, as seen on pages 122–123. The [article receipt](0020.json) records a match across 77 files in two independent exports.

@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-02/packages/whole-issue/0020.json",
+    "sha256": "18180803e4bd38712f922a524c7bd2e0d55a557f0c84b281137cb3b5fcddaa24",
+    "bytes": 17181
+  },
+  "title": "애독자광장",
+  "toc_entry_id": "maso-1987-02-toc-0020",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0020/map.json",
+    "sha256": "9ceff5d723a27fcbbe061fa11f4d53d4d52ac6759c75e7d8c28edd2e327522b7",
+    "bytes": 10009
+  },
+  "reading": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0020/reading.json",
+    "sha256": "d30de2b4c4c32bff9da3a26ad1fcc8f305024d3438a39c85f33294f888ffe6f6",
+    "bytes": 25287
+  },
+  "native_manifest_sha256": "10465d3f9de22614ef8b50d1798f36970b87e9d19e56891d65275d402964519a",
+  "independent_matching_files": 77
+}
