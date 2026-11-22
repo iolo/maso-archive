@@ -43,6 +43,7 @@ The [inventory](inventory.json) pins four cover faces and 258 numbered pages to 
 | [0002](0002.json) | 공모 우수상 : 그래픽 에디터 "PICTURE" : 공모 총평 | 170–178 | Restored the contest review, four diagrams, ten function keys, photograph and 425-line BASIC editor. All 35 checksums verify the 280 machine-code bytes and all numeric branch targets resolve. | 160 |
 | [0042](0042.json) | 산수미사일 | 195–203 | Restored both game screens and both listings. The Applesoft loader tokenizes and reproduces its printed checksum of 73926. All 753 separately printed monitor bytes match. The loader reads one further byte and leaves six DATA values unread. | 168 |
 | [0038](0038.json) | 주소록 관리패키지 | 148–159 | Read the HELLO loader, 358-line ADDRESS program, eight sample screens and three printouts. All 50 directory rows are transcribed. ADDRESS tokenizes and every numbered branch target resolves. A separate Hangul binary is required to run it as illustrated. | 289 |
+| [0020](0020.json) | 특별부록 : 전국 퍼스날 컴퓨터 경진대회 본선문제 : 일반·교사부 해설(제1회, 제2회) | 224–242 | Ten contest problems and fifteen BASIC listings. All 771 numbered lines were checked for branch destinations. Nine of ten Apple listings tokenize. Page-specific notes retain the printed CLS and calendar discrepancies. | 386 |
 
 ## Page ownership
 
