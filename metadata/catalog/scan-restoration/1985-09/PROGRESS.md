@@ -13,3 +13,7 @@ The [inventory](inventory.json) pins four cover faces and 258 numbered pages to 
 | [0031](0031.json) | 광고색인 | 256 | Checked all 33 advertiser rows including the three cover references and the repeated advertiser. | 20 |
 | [0035](0035.json) | 일류프로그래머가 되려면 | 251 | Read the BASIC file-programming review, its photographed book cover and its bibliographic caption. | 33 |
 | [0036](0036.json) | 8088 어셈블리언어 | 252 | Read the IBM PC assembler book review, checked the chip numbers, and preserved the photographed book and publication details. | 33 |
+
+## Page ownership
+
+The [source ledger](source-accounting.json) locates all 37 catalogued articles and accounts for all 262 supplied scans. Page 256 holds both the afterword and the advertiser index. Two additional TIPS articles appear outside the printed contents. The MSX character-color article occupies the lower part of page 39. The Apple screen-code article starts at the bottom of page 41 and continues with its table and programs on page 42. Both require separate readings. The ledger also identifies panels that share space with catalogued articles.
