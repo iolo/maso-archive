@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-12/packages/whole-issue/0004.json",
+    "sha256": "10e3c3eb17a8a14c6995fb1693c491abc7dd63af3e3544eb7234c092e0d92a00",
+    "bytes": 2674
+  },
+  "title": "내가 컴퓨터로 무엇을 할 수 있겠습니까?",
+  "toc_entry_id": "maso-1985-12-toc-0004",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0004/map.json",
+    "sha256": "309dc3d4183921d7e7954def40a21750c9af8fd3543715ebf55f64f1c0a1ceb8",
+    "bytes": 2357
+  },
+  "reading": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0004/reading.json",
+    "sha256": "da21d363de3511e12a8e6507fcb62cf139bb1f45c7534c5c70204eb98cf86971",
+    "bytes": 680
+  },
+  "native_manifest_sha256": "95262189ae71dde73ab3965bc868727dcefd244c14f96d18a76c7f428e16beec",
+  "independent_matching_files": 12
+}

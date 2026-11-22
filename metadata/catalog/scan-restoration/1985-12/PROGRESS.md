@@ -24,6 +24,7 @@ The [source location survey](source-location-survey.json) accounts for all 270 n
 | [0013](0013.json) | MSX 음성저장 및 재생 | 168–169 | Checked the BASIC menu, ten dump checksums and all 76 disassembled bytes. The four trailing dump bytes have no corresponding instruction labels. | 65 |
 | [0022](0022.json) | 입력이 힘드십니까? | 28–31 | Verified all 60 Apple and 18 SPC dump rows and joined 68 MSX BASIC lines. Preserved the mismatched jump operand in the printed 6502 bell example. | 101 |
 | [0007](0007.json) | 제2회 1라인 콘테스트 | Contents spread (scan 17) | Read the full contest announcement in the contents margin, including the November entry count and December 7 postmark deadline. | 16 |
+| [0004](0004.json) | 내가 컴퓨터로 무엇을 할 수 있겠습니까? | Supplement title on scan 17 | Partial. The contents panel preserves the title. The separately bound supplement body is absent from the supplied scans. | 12 |
 
 ## Article locations checked against the scans
 
