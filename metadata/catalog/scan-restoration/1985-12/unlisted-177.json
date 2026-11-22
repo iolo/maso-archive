@@ -1,0 +1,13 @@
+{
+  "volume": "1985-12",
+  "source_page": {
+    "path": "archive/scans/1985-12/pages/page-177.jpg",
+    "sha256": "6317b5b61862aa9c362724f4fdeae4cd5903ee4cd0c7f24f73fe89b9b2b0e7fd",
+    "bytes": 11080625
+  },
+  "evidence": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/unlisted/folio-177.json",
+    "sha256": "37028b5d95f8895d7f978c15fb8b75f32ec34e2d348bc8ef8e8e1606bb535163",
+    "bytes": 10871
+  }
+}

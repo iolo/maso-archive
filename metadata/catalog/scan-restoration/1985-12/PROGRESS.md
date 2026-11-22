@@ -121,3 +121,7 @@ The other checked advertisements cover [3M diskettes](unlisted-024.json), the [M
 ## Ski race listing and graphics, pages 247–250
 
 The [ski race package](0039.json) retains the three course choices, steering and name-entry rules, tape instructions, routine guide and variable table. Its listing download matches the complete four-column transcription. Every numeric branch destination exists. The two preset courses contain 132 and 235 printed data values, respectively. Line 42 skips 161 values to reach the second course. Rendering the 108 bytes from the nine character definitions reproduces the skier wearing number 1. The package is partial because line 3 and the encoded values of some printed graphic and blank characters remain uncertain.
+
+## December dealer advertisements and computing books
+
+[Page 9](unlisted-009.json) adds a membership offer, a request coupon and an 8088 emulation card to the DRIVE, VIDEX and ROBO advertisement. [Page 177](unlisted-177.json) preserves the December book catalog in its printed order, including all 22 credits, prices and 44 descriptions. The office automation book now costs 4,800 won. [Page 267](unlisted-267.json) preserves the EXIM drive specifications, five-year service offer and the separate department-store installment offer.
