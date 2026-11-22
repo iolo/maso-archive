@@ -1,0 +1,18 @@
+{
+  "volume": "1985-12",
+  "survey": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/source-location-survey.json",
+    "sha256": "b502c12bc27a7083e9bad9d22e67d19a3ce7eadf0887979a596cb1105291a6be",
+    "bytes": 118796
+  },
+  "numbered_sources_checked": 270,
+  "cover_faces_checked": 4,
+  "located_contents_entries": 39,
+  "section_headings": 7,
+  "supplement_entries_without_body_scans": [
+    "0004",
+    "0005",
+    "0006"
+  ],
+  "scope": "Visual location survey. Verified article readings are recorded in individual package receipts."
+}
