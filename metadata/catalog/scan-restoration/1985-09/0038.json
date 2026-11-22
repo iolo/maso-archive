@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-09/packages/whole-issue/0038.json",
+    "sha256": "fcafedfc0d8adfb6d0f66cfe36669613087953565caa09d087c256bd598afac5",
+    "bytes": 68594
+  },
+  "title": "주소록 관리패키지",
+  "toc_entry_id": "maso-1985-09-toc-0038",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-09/restoration/whole-issue/articles/0038/map.json",
+    "sha256": "f59821024536b7c8c865b3f1fc1bedaf149776c03c4ff794fe330d755a0230b8",
+    "bytes": 46605
+  },
+  "reading": {
+    "path": "archive/scans/1985-09/restoration/whole-issue/articles/0038/reading.json",
+    "sha256": "7e944938395b97695500cd5dc5733c7fd52a958bdc539818b6ca8a0f1d236a5f",
+    "bytes": 86589
+  },
+  "native_manifest_sha256": "abb6a0a30720d100da110876f381808deb6c0703c1025b906b60728e9d22fbfd",
+  "independent_matching_files": 289
+}
