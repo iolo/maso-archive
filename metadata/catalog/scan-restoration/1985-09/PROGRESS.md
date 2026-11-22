@@ -24,6 +24,7 @@ The [inventory](inventory.json) pins four cover faces and 258 numbered pages to 
 | [0018](0018.json) | 기계어에 브레이크가 걸린다 | 40–41 | Verified the Z80 object bytes one instruction at a time against the separate 64-byte dump and recorded the line-number differences in the prose. | 49 |
 | [0013](0013.json) | 모니터+알파 | 134–147 | Read the monitor manual, command tables and routine guide. All 918 numbered listing lines survive, and Z80 reassembly reproduced the 2,160 printed object bytes. | 169 |
 | [0039](0039.json) | 데이터 관리 | 160–164 | Read the data-management article, both zoo-record figures and the search, sort and index example. Preserved the different record numbers in the prose and figure. | 99 |
+| [0032](0032.json) | 과월호 안내 | 254–255 | Checked all fourteen monthly entries, three column continuations and the ordering panel against the September printing. | 84 |
 
 ## Page ownership
 

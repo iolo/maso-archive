@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-09/packages/whole-issue/0032.json",
+    "sha256": "432218b5fa2deb5ec0201f12209833aacefaf76e0fc17583445c50037cd1fc42",
+    "bytes": 19064
+  },
+  "title": "과월호 안내",
+  "toc_entry_id": "maso-1985-09-toc-0032",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-09/restoration/whole-issue/articles/0032/map.json",
+    "sha256": "dc72331eddec1bee95c84c52f37bc12d72ed363806d7c546c1afebe76254c22d",
+    "bytes": 11046
+  },
+  "reading": {
+    "path": "archive/scans/1985-09/restoration/whole-issue/articles/0032/reading.json",
+    "sha256": "ae5f699d7d5f83f8a03686fc80c6f49aa93c8da00c69a9ea640bcba11e685f90",
+    "bytes": 19317
+  },
+  "native_manifest_sha256": "139441743803b7a1b4c49ed97bad6dc8c7b4c752b72c78b745a9cce4afb429e1",
+  "independent_matching_files": 84
+}
