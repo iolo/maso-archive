@@ -83,3 +83,7 @@ The [page 121 divider](unlisted-121.json) names eleven departments. The [page 15
 ## 60년대의 프로그래밍 언어, pages 24–31, mapping and OCR
 
 The [observation receipt](0011-observations.json) covers all eight pages. It preserves the body columns, section outline, table, captions, cartoons, and Lisp, Pascal and PL/I examples. The native article export follows the transcription and review pass.
+
+## 어떤 프로그래밍 언어를 쓰십니까?(3) : 60년대의 프로그래밍 언어, pages 24–31
+
+The eight-page tutorial preserves the discussion of Lisp, PL/I and BASIC, the illustrated comparison table, Lisp member listing and period language examples. The formal parameter atm differs from atom in the printed function body. The [article receipt](0011.json) records a match across 287 files in two independent exports.

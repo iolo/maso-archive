@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-01/packages/whole-issue/0011.json",
+    "sha256": "c4fcca3da04fb5f74a0d0e1359708f235803d6061ebcfaf567ffa71e9f1ca236",
+    "bytes": 66547
+  },
+  "title": "어떤 프로그래밍 언어를 쓰십니까?(3) : 60년대의 프로그래밍 언어",
+  "toc_entry_id": "maso-1987-01-toc-0011",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0011/map.json",
+    "sha256": "67d876e52e205cdf9a2e6e157e7334408fa70d2e59b61db67917cce58b58c391",
+    "bytes": 40398
+  },
+  "reading": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0011/reading.json",
+    "sha256": "0b58e9114857d6362e4c5aad0c8dbe314f696490461bc30de9f07df2f41681c0",
+    "bytes": 95304
+  },
+  "native_manifest_sha256": "60ef64f32647f30fe0faf5616e449a3222b532c77bdd35d79e18cfc32bad29b1",
+  "independent_matching_files": 287
+}
