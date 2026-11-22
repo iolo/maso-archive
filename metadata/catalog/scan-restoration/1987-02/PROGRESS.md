@@ -179,3 +179,7 @@ Transcribed all 29 boxed classified listings and the separate price guide for Ap
 ## Debugging Room, page 123
 
 Recovered the January MSX2 monitor correction at A316H and all 72 missing loader bytes at C000–C047, with the 55 printed assembly source lines. The corrected Apple sprite-processor dump prints the first 480 bytes of the longer range in its heading. Checked all 60 eight-byte row sums, the 24 column sums and all three panel totals. Every numbered page from 1 through 131 now has a restored article, contents page or supplementary record. [Page 123 receipt](unlisted-123.json)
+
+## Apple Sprite Processor symbol indices, pages 147–149
+
+Transcribed 265 symbol names and addresses in both the alphabetical and numerical indices. Checked the order of names sharing an address, the printed question marks and the index split across pages 148 and 149. The source listing starts on page 137. The article package is still in progress. [Symbol index receipt](0025-symbols.json)
