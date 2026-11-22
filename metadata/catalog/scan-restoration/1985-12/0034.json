@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-12/packages/whole-issue/0034.json",
+    "sha256": "8d5be470cb467f87cab917d184e4710aadc7e2a9a6e4bffc4f1c8ed70f58dc31",
+    "bytes": 35783
+  },
+  "title": "뉴스 리뷰",
+  "toc_entry_id": "maso-1985-12-toc-0034",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0034/map.json",
+    "sha256": "e751db5eb20b279381074aeeb1886926a6ed07f1503c65e982375636a15ce857",
+    "bytes": 21174
+  },
+  "reading": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0034/reading.json",
+    "sha256": "11c2e75c72f31d0d042d1465311c428da0b2590961f55687e46e6bb10fe72e0e",
+    "bytes": 51557
+  },
+  "native_manifest_sha256": "068613562d401d2996e34bf7a3a06208941154df921b6f437b43dbbe766e0d10",
+  "independent_matching_files": 149
+}
