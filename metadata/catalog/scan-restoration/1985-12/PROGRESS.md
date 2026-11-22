@@ -47,6 +47,7 @@ The [source location survey](source-location-survey.json) accounts for all 270 n
 | [0040](0040.json) | ICE BLOCK | 251–256 | All 184 BASIC lines, diagrams, 96 sprite bytes and eleven boards preserved. The text promises twelve boards. Two starting positions differ between the figure and program. | 127 |
 | [0038](0038.json) | 빙고! 빙고! | 237–245 | Partial. All three printed listings, game instructions, key table and score example recovered. The cited HELLO loader is absent. | 151 |
 | [0002](0002.json) | MSX의 모든 것(6) : 회전 스크롤과 ESCAPE SEQUENCE | 73–85, 87–103 | Partial. All 25 tutorial tables and the complete BIOS appendix are transcribed. All 991 appendix bytes reassemble. The two scrolling listings and the worked PSET figure disagree in print. | 381 |
+| [0010](0010.json) | ANIMATION | 149–159 | Three listings checked, including 165 Applesoft lines, both binary dumps and a successful background replay using the instructed save lengths. | 163 |
 
 ## Article locations checked against the scans
 
@@ -157,6 +158,8 @@ The [Samsung SPC-1000A advertisement](unlisted-001.json) preserves the dog and c
 
 ## ANIMATION background picture data, page 159
 
-The [BACK listing](0010-back.json) contains 320 bytes from 7100 through 723F. All 40 printed row checksums, 16 column checksums and both block totals match. The save instructions on page 150 specify A4 hexadecimal bytes, ending at 71A3. The transcription preserves the additional 156 bytes in the dump. The main BASIC program, BANIMATION machine code and article text are still in progress.
+The [BACK listing](0010-back.json) contains 320 bytes from 7100 through 723F. All 40 printed row checksums, 16 column checksums and both block totals match. The save instructions on page 150 specify A4 hexadecimal bytes, ending at 71A3. The transcription preserves the additional 156 bytes in the dump.
 
 The [BANIMATION listing on pages 155–158](0010-banimation.json) preserves 4,320 bytes. All 540 row checksums, 216 column sums and 27 block totals match the print. The entry jumps to 693C. The initial data pointer is 7080. Page 150 gives a save length of 1080 hexadecimal bytes, covering 6000 through 707F. The dump continues through 70DF. Both the save instruction and the full dump are preserved.
+
+The [Applesoft editor](0010-basic.json) contains 165 lines. Every numeric branch target resolves. Its five CALL addresses match jump entries in the machine-code listing. Running the supplied BACK picture in a 6502 interpreter using the two printed save lengths reached the FF terminator at 71A3 and returned. Page 150 prints O to decrease the shape number, while the program tests Q. The [article package](0010.json) includes the instructions, keyboard and routine guides, artwork and all three listings. Its listing download reproduces the reviewed text and bytes.

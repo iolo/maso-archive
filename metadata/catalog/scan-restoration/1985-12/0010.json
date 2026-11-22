@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-12/packages/whole-issue/0010.json",
+    "sha256": "36c90f53cc9be3870b580282c7b635ebe0806a4a695ef369964336082f382692",
+    "bytes": 41687
+  },
+  "title": "ANIMATION",
+  "toc_entry_id": "maso-1985-12-toc-0010",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0010/map.json",
+    "sha256": "f57688b81a03cbc38247913e60927085a2c0738ef57bc2b5181efee38c814ec7",
+    "bytes": 27551
+  },
+  "reading": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0010/reading.json",
+    "sha256": "dc8a55b53ca088c70c187a22097dc8fed0e2567e97b61d27787d303f2db04f6e",
+    "bytes": 86724
+  },
+  "native_manifest_sha256": "63203154babf2bde035ffba17449845af2fccf00e109e3d195132bff94252a3b",
+  "independent_matching_files": 163
+}

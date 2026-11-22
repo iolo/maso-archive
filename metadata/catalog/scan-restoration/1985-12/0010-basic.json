@@ -1,0 +1,30 @@
+{
+  "volume": "1985-12",
+  "listing": 1,
+  "article": "ANIMATION",
+  "pages": [
+    153,
+    154
+  ],
+  "basic_lines": 165,
+  "numeric_branch_targets": 49,
+  "jump_entries": 5,
+  "background_replay": {
+    "cpu": "py65 1.2.0 NMOS 6502",
+    "code_load": "6000–707F",
+    "picture_load": "7100–71A3",
+    "pointer": "7100",
+    "entry": "6000",
+    "instructions": 485691,
+    "last_input": "71A3",
+    "last_byte": "FF",
+    "hgr_bytes_different_from_initial_zero": 8182,
+    "hgr_sha256": "d814f43f2aea5117b18126b3d3c51910d6fbd61825c825f63ac5fce7d992aa1a",
+    "conditions": "Started with zeroed memory and a return address on the stack. Loaded only the instructed file lengths, set the data pointer to the supplied background and executed the printed code. No ROM routine was substituted. This exercises background replay, independently of the interactive BASIC editor."
+  },
+  "evidence": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/listing-review/0010-basic.json",
+    "sha256": "4c916fb41eaae30cf5960cff7d1c213296bd5d94195a205caf120173d26ed70c",
+    "bytes": 9691
+  }
+}
