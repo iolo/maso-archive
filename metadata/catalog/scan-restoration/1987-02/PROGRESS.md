@@ -171,3 +171,7 @@ Restored ten international reports, including the Lotus HAL add-on, early 386 ma
 ## Classifieds advertisements and Debugging Room, pages 121–122
 
 The dealer gives room 505 in the [page 121 advertisement](unlisted-121.json) and room 1005 in the [page 122 advertisement](unlisted-122.json). The corrections on page 122 supply the January survey prize photograph and the December compiler memory map, including both heap-pointer positions. The January MSX and sprite-processor corrections continue on page 123.
+
+## 복덕방, pages 120–122
+
+Transcribed all 29 boxed classified listings and the separate price guide for Apple, MSX, SPC-1000 and peripherals. Checked the offers that continue across page breaks and across the price box. The two dealer advertisements and adjacent corrections have separate page records. The [article receipt](0019.json) records a match across 108 files in two independent exports.
