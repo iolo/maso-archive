@@ -191,3 +191,7 @@ The [back-volume catalogue](unlisted-111.json) covers September, October and Nov
 The [three source files](0042-examples.json) contain 93 printed lines. Assembling SAMPLE.MAC reproduced all 46 printed bytes, including the BDOS function call and the complete message. Running the sample and the two CONCAT modules on an emulated Z80 with a console test harness reproduced the messages in figures 11 and 13. The CONCAT check used one flat assembly. Figure 14 preserves the historical Link-80 session separately.
 
 The [MACRO-80 tutorial](0042.json) includes the relocation diagrams, worked ED session, assembler output, and both linker transcripts. The terminal capture shows the change from G to C in line 13 before assembly. The downloadable listing contains the corrected SAMPLE.MAC and both CONCAT modules in printed order. The original figures retain the duplicated figure numbers and the faint directory columns.
+
+## 미니도스 II object listing, pages 198–200
+
+The [machine-code transcription](0017-minidos.json) covers addresses 2000 through 281F. All 260 row checksums, 104 column checksums and 13 block totals agree with the print. The thirteenth block starts with a heading in the middle column on page 200 and continues with data in the right column. The article’s assembly source and operating instructions still need review.

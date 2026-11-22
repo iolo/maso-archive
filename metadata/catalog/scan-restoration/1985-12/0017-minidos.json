@@ -1,0 +1,19 @@
+{
+  "volume": "1985-12",
+  "article": "미니도스 II",
+  "pages": [
+    198,
+    199,
+    200
+  ],
+  "checked_rows": 260,
+  "checked_column_sums": 104,
+  "checked_block_totals": 13,
+  "bytes": 2080,
+  "byte_sha256": "3c442ada6547cc3703e15069977de49e137c3c30f624ae6753f97ecc48f22d79",
+  "evidence": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/listing-review/0017-minidos.json",
+    "sha256": "0b6d3ab3b73034adac16f745a6fd9e139de6306bd2af13ead58f9c6f73b81714",
+    "bytes": 18561
+  }
+}
