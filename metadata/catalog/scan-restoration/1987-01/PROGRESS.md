@@ -211,3 +211,7 @@ The overseas news transcription follows the reports across all four pages, inclu
 ## 애플용 스프라이트 프로세서(1), dump listing on page 147
 
 Transcribed 60 rows (480 bytes) of list 1. The page prints panels 1, 3 and 2 from left to right, and each panel ends with a row belonging to a different address group. Reading by address gives continuous data from $8700 through $88DF. All 60 row checksums match. The eight column sums and overall checksum for each address group match a footer elsewhere on the page. The [page 147 receipt](0032-listing-147.json) identifies each footer and pins the transcription in print order. The rest of the listing and article remain under restoration.
+
+## 애플용 스프라이트 프로세서(1), hexadecimal listings on pages 147–153 and 159
+
+The ASP listing covers all 3,142 bytes from $8700 through $9345. The demo patterns cover all 276 bytes from $6000 through $6113. Across both listings, all 428 row checksums, 176 individual column sums and 22 footer totals match. The final rows contain six and four bytes respectively. The [transcription record](0032-dump-transcriptions.json) pins all eight scanned pages and their readings. The BASIC demo, explanatory text and illustrations are separate parts of this article.

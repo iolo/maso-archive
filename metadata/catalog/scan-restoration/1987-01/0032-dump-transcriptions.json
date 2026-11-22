@@ -1,0 +1,276 @@
+{
+  "volume": "1987-01",
+  "toc_entry_id": "maso-1987-01-toc-0032",
+  "title": "애플용 스프라이트 프로세서(1)",
+  "stage": "ASP and demonstration-pattern dump transcriptions",
+  "pages": [
+    {
+      "page": 147,
+      "source": {
+        "path": "archive/scans/1987-01/pages/page-147.jpg",
+        "sha256": "3dae7b4c71b74785d1623c42f4273a6d5fc32a4473931b3227ffc3d01a9d77d2",
+        "bytes": 7911791
+      },
+      "transcription": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/asp/147.txt",
+        "sha256": "140b1e7c5bc184cef379969ff18b9e3b088522b8fcdba89ef0fc3456e2135970",
+        "bytes": 2257
+      },
+      "row_checksums": 60,
+      "bytes": 480,
+      "column_checks": [
+        {
+          "start": "8700",
+          "end": "879F",
+          "printed_footer_panel": 3,
+          "column_sums": "CD 28 E6 61 AF 10 B1 57"
+        },
+        {
+          "start": "87A0",
+          "end": "883F",
+          "printed_footer_panel": 1,
+          "column_sums": "A6 A2 F9 CF 13 42 63 74"
+        },
+        {
+          "start": "8840",
+          "end": "88DF",
+          "printed_footer_panel": 2,
+          "column_sums": "AB 5F C7 21 91 7E 33 2F"
+        }
+      ]
+    },
+    {
+      "page": 148,
+      "source": {
+        "path": "archive/scans/1987-01/pages/page-148.jpg",
+        "sha256": "b70265c97a2783cc73695a20f009654a4af1c8a4bd8f36a7130e6551d2925453",
+        "bytes": 7512974
+      },
+      "transcription": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/asp/148.txt",
+        "sha256": "85b5a5e68fd2dc0070d95a807ed93adab70925e32899732e76dd63aa2b300c9f",
+        "bytes": 2246
+      },
+      "row_checksums": 60,
+      "bytes": 480,
+      "column_checks": [
+        {
+          "start": "88E0",
+          "end": "897F",
+          "printed_footer_panel": 4,
+          "column_sums": "D6 23 62 13 79 49 31 59"
+        },
+        {
+          "start": "8980",
+          "end": "8A1F",
+          "printed_footer_panel": 5,
+          "column_sums": "E2 E2 8F D5 6A 39 89 4D"
+        },
+        {
+          "start": "8A20",
+          "end": "8ABF",
+          "printed_footer_panel": 6,
+          "column_sums": "BF 83 78 BB E6 B7 FA 9A"
+        }
+      ]
+    },
+    {
+      "page": 149,
+      "source": {
+        "path": "archive/scans/1987-01/pages/page-149.jpg",
+        "sha256": "691b8774f36d50d124942e4b61a733b084b89e0646ee503c02981929ecd96f8e",
+        "bytes": 8206484
+      },
+      "transcription": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/asp/149.txt",
+        "sha256": "ebd84039bd6bbf42ee776cc5daa9770dfca41de5d616c73cc1ba31f898978aab",
+        "bytes": 2246
+      },
+      "row_checksums": 60,
+      "bytes": 480,
+      "column_checks": [
+        {
+          "start": "8AC0",
+          "end": "8B5F",
+          "printed_footer_panel": 7,
+          "column_sums": "4A 8D E7 B9 25 8E AB FE"
+        },
+        {
+          "start": "8B60",
+          "end": "8BFF",
+          "printed_footer_panel": 8,
+          "column_sums": "37 4B 7A E9 FC 05 B8 B3"
+        },
+        {
+          "start": "8C00",
+          "end": "8C9F",
+          "printed_footer_panel": 9,
+          "column_sums": "1F 36 4E 57 21 31 6D D2"
+        }
+      ]
+    },
+    {
+      "page": 150,
+      "source": {
+        "path": "archive/scans/1987-01/pages/page-150.jpg",
+        "sha256": "baa87d80f8af883caae936fdae66265260e5f237ddd7c04645cb86a357ff2b40",
+        "bytes": 7709322
+      },
+      "transcription": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/asp/150.txt",
+        "sha256": "74f25587e92662b6449888085ac41344f40b31e97354774b2567f4acb336de5b",
+        "bytes": 2249
+      },
+      "row_checksums": 60,
+      "bytes": 480,
+      "column_checks": [
+        {
+          "start": "8CA0",
+          "end": "8D3F",
+          "printed_footer_panel": 10,
+          "column_sums": "74 E9 B6 86 F1 7B D7 A3"
+        },
+        {
+          "start": "8D40",
+          "end": "8DDF",
+          "printed_footer_panel": 11,
+          "column_sums": "EE A0 76 CD 1A 73 3B 2B"
+        },
+        {
+          "start": "8DE0",
+          "end": "8E7F",
+          "printed_footer_panel": 12,
+          "column_sums": "17 BF 23 6D 60 91 E2 27"
+        }
+      ]
+    },
+    {
+      "page": 151,
+      "source": {
+        "path": "archive/scans/1987-01/pages/page-151.jpg",
+        "sha256": "a37de44e1b46f236b358ecb07ce0dc4cb1319131b1787b911e8b88a58309c390",
+        "bytes": 7598279
+      },
+      "transcription": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/asp/151.txt",
+        "sha256": "1aaddb7e3bcf0f250b382a875fb1b54084645808e443b8dc96beda1a3e2be70a",
+        "bytes": 2249
+      },
+      "row_checksums": 60,
+      "bytes": 480,
+      "column_checks": [
+        {
+          "start": "8E80",
+          "end": "8F1F",
+          "printed_footer_panel": 13,
+          "column_sums": "B6 E7 D1 DA 94 5C A0 C4"
+        },
+        {
+          "start": "8F20",
+          "end": "8FBF",
+          "printed_footer_panel": 14,
+          "column_sums": "EF 6F 08 39 AC 13 24 12"
+        },
+        {
+          "start": "8FC0",
+          "end": "905F",
+          "printed_footer_panel": 15,
+          "column_sums": "EC 12 E2 9D 54 5F 3B 4F"
+        }
+      ]
+    },
+    {
+      "page": 152,
+      "source": {
+        "path": "archive/scans/1987-01/pages/page-152.jpg",
+        "sha256": "500ffd5e6143dbeebe44c55472d125c4430ec08f3cb5526f2d62fd72fbe60958",
+        "bytes": 7571432
+      },
+      "transcription": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/asp/152.txt",
+        "sha256": "54df836ba032b0a310312ed798085ca6efa72bfc5e5499cb7113918a5e46af59",
+        "bytes": 2249
+      },
+      "row_checksums": 60,
+      "bytes": 480,
+      "column_checks": [
+        {
+          "start": "9060",
+          "end": "90FF",
+          "printed_footer_panel": 16,
+          "column_sums": "58 46 A8 F9 AD FB 5D 03"
+        },
+        {
+          "start": "9100",
+          "end": "919F",
+          "printed_footer_panel": 17,
+          "column_sums": "7F 2B 58 A9 D4 7A 02 83"
+        },
+        {
+          "start": "91A0",
+          "end": "923F",
+          "printed_footer_panel": 18,
+          "column_sums": "AD 1C 11 25 D4 5A D7 66"
+        }
+      ]
+    },
+    {
+      "page": 153,
+      "source": {
+        "path": "archive/scans/1987-01/pages/page-153.jpg",
+        "sha256": "1c7b0ac0c9c4186582ff5a5d9f2dd6b2cf2ff2598703a3ed5260164041f264ef",
+        "bytes": 8301760
+      },
+      "transcription": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/asp/153.txt",
+        "sha256": "f72e9400afe45d052943ea1962adb8330d618eda851d68533879a8dee4298c37",
+        "bytes": 1255
+      },
+      "row_checksums": 33,
+      "bytes": 262,
+      "column_checks": [
+        {
+          "start": "9240",
+          "end": "92DF",
+          "printed_footer_panel": 19,
+          "column_sums": "ED 19 45 71 9D C9 0E 3E"
+        },
+        {
+          "start": "92E0",
+          "end": "9345",
+          "printed_footer_panel": 20,
+          "column_sums": "1F 53 87 BB EF 23 96 C6"
+        }
+      ]
+    },
+    {
+      "page": 159,
+      "source": {
+        "path": "archive/scans/1987-01/pages/page-159.jpg",
+        "sha256": "fdc27784902f8fcdf5d787175b433cd31281ce1dbedd833f6ae0db2dce8a3999",
+        "bytes": 7321335
+      },
+      "transcription": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/asp/159.txt",
+        "sha256": "14177eaebe98a660880b3d49b6c567c3fe7b9141906b01136a571435f2c76e77",
+        "bytes": 1338
+      },
+      "row_checksums": 35,
+      "bytes": 276,
+      "column_checks": [
+        {
+          "start": "6000",
+          "end": "609F",
+          "printed_footer_panel": 1,
+          "column_sums": "63 40 18 BF E8 5E E1 4C"
+        },
+        {
+          "start": "60A0",
+          "end": "6113",
+          "printed_footer_panel": 2,
+          "column_sums": "BD AE 61 88 E5 85 46 9D"
+        }
+      ]
+    }
+  ]
+}
