@@ -1,0 +1,23 @@
+{
+  "volume": "1985-12",
+  "article": "MSX 기계어 게임 제작 제1편",
+  "listing": 2,
+  "pages": [
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128
+  ],
+  "numbered_lines": 650,
+  "assembled_bytes": 1087,
+  "verified_bricks": 77,
+  "verified_entry": "C52E",
+  "evidence": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/listing-review/0045-source.json",
+    "sha256": "1e75232101a6dc6bddd7494949b0b82c003dcd4c467247a9033bf667c534b39e",
+    "bytes": 17489
+  }
+}
