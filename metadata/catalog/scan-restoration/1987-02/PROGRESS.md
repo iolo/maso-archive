@@ -159,3 +159,7 @@ Restored all four Pascal listings across 12 printed panels and checked the downl
 ## 국내뉴스, pages 105–108
 
 Restored all 27 domestic news reports and four accompanying images. Page 106 ends a software-import sentence at 늘었 and prints the US company name as Vendex Paicfic Inc. in the Samsung export report. Both readings were checked against the scan. The boxed publisher bulletin on page 108 has its own record. The [article receipt](0014.json) records a match across 192 files in two independent exports.
+
+## 신제품소개, pages 109–111
+
+Restored six product reports, including the Hangul/Hanja MS-DOS 3.2 announcement, the HP9000 workstation and the UNIPRO multilingual processor. Preserved the specifications, submission and product contacts, four product photographs, the UNIPRO keyboard chart and its multilingual output sample. The [article receipt](0015.json) records a match across 94 files in two independent exports.
