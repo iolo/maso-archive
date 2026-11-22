@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-01/packages/whole-issue/0022.json",
+    "sha256": "002c78ca0e5d217d087e35428541818e7cff4d9c193ca7221c0ab9317bf3616d",
+    "bytes": 16769
+  },
+  "title": "신제품소개",
+  "toc_entry_id": "maso-1987-01-toc-0022",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0022/map.json",
+    "sha256": "316b24d71084209f211e9218727406409ad1ae36a3f235fc5fccbee1f5c599c9",
+    "bytes": 10103
+  },
+  "reading": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0022/reading.json",
+    "sha256": "00cd65aedf54691d77091cdb6d3461708c4713688f381e76fef735866b73e05f",
+    "bytes": 14960
+  },
+  "native_manifest_sha256": "62da9c1b3281634b809c7e924e51dee71e9dfd3ee0d191be713648327157cd8d",
+  "independent_matching_files": 76
+}

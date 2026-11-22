@@ -147,3 +147,7 @@ The publication guide preserves four periodical notices and the correction to th
 ## 신간안내, pages 133 and 135
 
 All seven notices have source-linked descriptions and book covers, with contributors, publishers, page counts and prices. The notices resume after the advertisement on page 134. The [article receipt](0024.json) records a match across 79 files in two independent exports.
+
+## 신제품소개, pages 126–127
+
+The new-products listings preserve five product descriptions, four photographs, specifications and manufacturer contacts. The auction controller clock is recorded as 4 Hz, as printed. The [article receipt](0022.json) records a match across 76 files in two independent exports.
