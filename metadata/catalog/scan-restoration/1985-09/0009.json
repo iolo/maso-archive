@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-09/packages/whole-issue/0009.json",
+    "sha256": "44fe355dc58f822b3c5e5b98ccc167a782fc7bfa2885834f1634c0c3a76af16a",
+    "bytes": 53072
+  },
+  "title": "MSX용 컴퓨터에서 슬로트와 메모리의 효율적인 이용",
+  "toc_entry_id": "maso-1985-09-toc-0009",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-09/restoration/whole-issue/articles/0009/map.json",
+    "sha256": "72fa8cae205a58dbd474f47bea33efb4a4baff17d3ddaca15a60105ca0b92016",
+    "bytes": 35446
+  },
+  "reading": {
+    "path": "archive/scans/1985-09/restoration/whole-issue/articles/0009/reading.json",
+    "sha256": "83152f4376a3cd2add3f181184c41b5ae94e6c3f06c5a828ad7978d1dd2f5ddb",
+    "bytes": 59195
+  },
+  "native_manifest_sha256": "f13cbf71f7775e84a2bb94ead31590c843d60062bdb3db5051d217a6c10bedc6",
+  "independent_matching_files": 225
+}
