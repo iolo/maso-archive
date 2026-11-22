@@ -168,3 +168,7 @@ The [Applesoft editor](0010-basic.json) contains 165 lines. Every numeric branch
 ## 스크린 에디터, pages 170–176
 
 The [object listing](0014-editor.json) covers B000 through B8BF. All 280 row checksums, 112 column checksums and 14 block totals match the print. The bytes include Lee Mun Hyoung’s credit and the 26-entry control-key table at B3C6. The cassette instructions extend through B8FF, leaving the final 64 bytes undocumented. The [article package](0014.json) preserves both keyboard tables, the routine guide, the cassette commands and the complete printed listing. Two independent exports matched across 174 files, and the listing download decoded to the verified bytes.
+
+## 그래픽+텍스트 machine-code listing, page 182
+
+The [PROCESSM listing](0015-processm.json) preserves 848 bytes from 554A through 5899, the inclusive range in the cassette instructions. All 105 printed row checksums match. The last row shows FF followed by seven zero bytes and leaves the checksum field blank.
