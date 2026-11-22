@@ -1,0 +1,45 @@
+{
+  "article": {
+    "path": "archive/scans/1987-01/packages/whole-issue/0002.json",
+    "sha256": "d38507a74edc51c4736c4457db71c5e6c900e12155cb0e126c5ef2012160221d",
+    "bytes": 103488
+  },
+  "title": "붓한자루",
+  "toc_entry_id": "maso-1987-01-toc-0002",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0002/map.json",
+    "sha256": "7c7fd97d7c47c94ea9e7cf2022227239512a69030b400b6b16dc2c6bb539c4fe",
+    "bytes": 69187
+  },
+  "reading": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0002/reading.json",
+    "sha256": "a5a0ffe6744d51843e3322898b286d5723c651e930483b3cad5395223079d995",
+    "bytes": 208309
+  },
+  "native_manifest_sha256": "4382a0f8d57c9b73a908d3cfeb41bc6fdc8ae106f5fdb9959a038a66a2badf64",
+  "independent_matching_files": 370,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "43e34105e86522c416f840117bca0d9d95da8d347b578633a00af4b335edd971",
+    "bytes": 56891
+  },
+  "listing_rows": 2617,
+  "listing_panels": 48,
+  "guide_regions": 48,
+  "unclosed_string_lines": [
+    805,
+    807,
+    808,
+    811,
+    816,
+    821,
+    829,
+    830,
+    835,
+    838,
+    2309
+  ],
+  "compiled": false
+}

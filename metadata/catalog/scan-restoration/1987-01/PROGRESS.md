@@ -127,3 +127,7 @@ Twelve [reviewed panels](0002-listing-transcription.json) cover line joining, th
 ## 붓한자루, final Pascal transcription pass, pages 102–106
 
 The [numbered transcription](0002-listing-transcription.json) accounts for every printed line from 1 through 2617. The last nine outstanding panels contain the load, save, backup, directory, DOS shell and menu routines. Page 103 confirms the two adjacent Korean status strings referred to in the page 106 note. The drive prompt’s last opening bracket occupies column 28, as required by its input at column 29. Enlarging the scans recovered several faint characters. Line 2309 still ends inside its save message and line 2512 ends before its statement terminator. The exported article and listing are checked separately.
+
+## 붓한자루, pages 69–75 and 79–106
+
+The seven-page guide, 48-panel Pascal transcription and editor’s Korean input note are source-linked. The listing download has one line per printed row. The article is partial because several text literals and statement endings are lost in print. The [article receipt](0002.json) records a match across 370 files in two independent exports.
