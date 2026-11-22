@@ -56,3 +56,5 @@ The [cover package](covers.json) keeps the front artwork and all three advertisi
 ## Divider and Christmas card
 
 The [December title leaf](unlisted-025.json) identifies VOL.26 over a snow scene. Both sides of the detachable Christmas card are preserved. The [front](unlisted-269.json) invites readers to send it to someone who helped them with computing. The [mailing side](unlisted-270.json) carries the greeting and stamp box.
+
+The [subscription mailer](subscription-mailer.json) covers scans 271–272. The 17 mapped panels include the postal permit, giro slips, reader questionnaire, application and payment instructions. Both magazines cost 36,000 won per year on the December form. The application and rate box agree.

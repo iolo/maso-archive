@@ -1,0 +1,21 @@
+{
+  "volume": "1985-12",
+  "source_pages": [
+    {
+      "path": "archive/scans/1985-12/pages/page-271.jpg",
+      "sha256": "6765b8bcdac953bd60fe1c8cc20c83de45bb5a9cebf19f2036a2e932ce848933",
+      "bytes": 4237419
+    },
+    {
+      "path": "archive/scans/1985-12/pages/page-272.jpg",
+      "sha256": "1b99bb215bcbbbf83d5c0ce24e9850cc3c99011297f7d0960ba9c3218a98c229",
+      "bytes": 4723956
+    }
+  ],
+  "regions": 17,
+  "evidence": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/unlisted/subscription-271-272.json",
+    "sha256": "78d70dd1ad3b6cd7344dd5328ce9e03382750d1ceb277eeff6f64ce76b68eb93",
+    "bytes": 12055
+  }
+}
