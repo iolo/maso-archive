@@ -1,23 +1,28 @@
 {
   "article": {
     "path": "archive/scans/1987-01/packages/whole-issue/0009.json",
-    "sha256": "dd616f51d96cf0605d86fcd85d4878240bb1052819a2e5433bbaa87f50b1b226",
-    "bytes": 24828
+    "sha256": "1a9d0efb157b4035560a97c6ea2568d171b7f77c48f6c89c58ac440eed0ed37f",
+    "bytes": 26124
   },
   "title": "1라인 콘테스트에서 1등을 하려면",
   "toc_entry_id": "maso-1987-01-toc-0009",
   "availability": "partial",
   "review_status": "sample-reviewed",
   "map": {
-    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0009/map.json",
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0009-listing-r02/map.json",
     "sha256": "6d255dc511cb6080bd23677b93191271801cc2d3cc071dd2c4164a9817be48a4",
     "bytes": 25912
   },
   "reading": {
-    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0009/reading.json",
-    "sha256": "c68e39e619123238497d1918f267e47a69b271a0b98a6da2d9f91d2c4d99a8b9",
-    "bytes": 21789
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0009-listing-r02/reading.json",
+    "sha256": "c7169cc7b36681e03eaa46b78a54a7ee22c6ad0e467bc05c08af08a239b9d6df",
+    "bytes": 21795
   },
-  "native_manifest_sha256": "e7f11f47d4c8158616307bfbd415a4324e8b8cb4e62dfb899a016d4d06767d18",
-  "independent_matching_files": 111
+  "native_manifest_sha256": "c5f3ddaccaa2bb2e151c05a87543c3da53a5925746cb174e49f63e0b736b2708",
+  "independent_matching_files": 111,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "b92f48753aed9e0e169d033003847aa84f21d4d4651dc5f4d85bc8375a52edfb",
+    "bytes": 900
+  }
 }

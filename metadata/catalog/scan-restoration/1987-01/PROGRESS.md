@@ -315,3 +315,7 @@ Verified all thirteen page references and their region coordinates. Pages 4–5 
 ## January 1987 volume assembly
 
 The [assembly receipt](volume-assembly.json) records 41 article packages and eight section headings. Every supplied scan has a recorded use. Of the 240 numbered scans, 207 contribute to article packages, including page 9 as title evidence for the missing floor plan. The other 33 comprise 26 advertising pages, two editorial pages, a section divider and four form pages. The three-column contents transcription and all 54 additional page and panel records are included in the volume. The [disposition receipt](unlisted-dispositions.json) identifies the 21 pages where supplementary material shares a scan with an article. The four cover faces have a separate verified package.
+
+## 1라인 콘테스트에서 1등을 하려면, listing download review
+
+Added line breaks between the printed code blocks in the download. The revised download was checked line for line against each reviewed source block. The [article receipt](0009.json) records a match across 111 files in two independent exports.
