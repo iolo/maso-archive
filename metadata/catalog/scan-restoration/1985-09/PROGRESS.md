@@ -83,3 +83,7 @@ The [left page](unlisted-002.json) and [right page](unlisted-003.json) preserve 
 ## Dealer advertisements on pages 246–248
 
 The lower panels for [Gwanghwamun Apple Computer](unlisted-246.json), [MAEC](unlisted-247.json) and [Geukdong System](unlisted-248.json) have separate transcriptions and street maps. All five dealer advertisements sharing the marketplace pages now have source-linked records.
+
+## Dealer advertisements beside 실전기계어 (2)
+
+The [Jin Computer advertisement on page 94](unlisted-094.json) and the [Yujin Computer advertisement on page 97](unlisted-097.json) include their original sales copy, telephone numbers and shop addresses. The evidence links were verified against the September page images.
