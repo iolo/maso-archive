@@ -21,6 +21,7 @@ The canonical contents queue contains 49 identities, including seven with child 
 | [0021](0021.json) | 애독자 광장 | 27 | Matched all three signatures to their letters across the column breaks. Checked the Apple book titles against the print. | 40 |
 | [0013](0013.json) | MSX 음성저장 및 재생 | 168–169 | Checked the BASIC menu, ten dump checksums and all 76 disassembled bytes. The four trailing dump bytes have no corresponding instruction labels. | 65 |
 | [0022](0022.json) | 입력이 힘드십니까? | 28–31 | Verified all 60 Apple and 18 SPC dump rows and joined 68 MSX BASIC lines. Preserved the mismatched jump operand in the printed 6502 bell example. | 101 |
+| [0007](0007.json) | 제2회 1라인 콘테스트 | Contents spread (scan 17) | Read the full contest announcement in the contents margin, including the November entry count and December 7 postmark deadline. | 16 |
 
 ## Article locations checked against the scans
 
