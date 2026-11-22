@@ -1,0 +1,39 @@
+{
+  "volume": "1985-12",
+  "title": "MSX의 모든 것(6) : 회전 스크롤과 ESCAPE SEQUENCE",
+  "pages": [
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85
+  ],
+  "regions": 93,
+  "printed_tables": 25,
+  "numbered_figures": 6,
+  "referenced_checks": [
+    {
+      "path": "metadata/catalog/scan-restoration/1985-12/0002-scroll.json",
+      "sha256": "6ec01c4844b16415ab588f431049bfd22e6237790a383d1676d9783b142bc8e0",
+      "bytes": 1323
+    },
+    {
+      "path": "metadata/catalog/scan-restoration/1985-12/0002-graphics-interrupt.json",
+      "sha256": "d2e8ccad5860bbf585e7cb7b10a01666475c9fefcbac3f266cdbe3a9b86921ce",
+      "bytes": 786
+    }
+  ],
+  "evidence": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/listing-review/0002-tutorial.json",
+    "sha256": "b90ed996dea3ca8964a36b494113c84949b49a7b5d97ea6ef43c5e326964987b",
+    "bytes": 65816
+  }
+}
