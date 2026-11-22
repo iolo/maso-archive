@@ -1,0 +1,32 @@
+{
+  "article": {
+    "path": "archive/scans/1985-09/packages/whole-issue/0013.json",
+    "sha256": "9cdfc42d4f48c9dd8835689a82ace8e23d91c00d7f170a60821acc48a9312caa",
+    "bytes": 45355
+  },
+  "title": "모니터+알파",
+  "toc_entry_id": "maso-1985-09-toc-0013",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-09/restoration/whole-issue/articles/0013/map.json",
+    "sha256": "3ce25c33a780eb7f45eb32b1a517b09cc4f0dd69885e95c5bbbe6475999f3b6b",
+    "bytes": 29239
+  },
+  "reading": {
+    "path": "archive/scans/1985-09/restoration/whole-issue/articles/0013/reading.json",
+    "sha256": "bd10d0cff01a2bc5391518d4a00bd6b4579338cd3d6f209c6c32bef8e978f5ea",
+    "bytes": 111010
+  },
+  "native_manifest_sha256": "94fbe6aca861724bc159d9ee258e53f22260fd39f37d07a1b9a3e8431ba934fe",
+  "independent_matching_files": 169,
+  "listing_check": {
+    "numbered_source_lines": 918,
+    "object_continuation_lines": 19,
+    "first_address": "E800H",
+    "last_byte_address": "F06FH",
+    "reassembled_bytes": 2160,
+    "sha256": "87b8075a550e127376806a57569a653954c3ffa476c1556279d1d822a8285eb5",
+    "method": "Reassembled the mnemonic column with z80asm, with label colons on EQU statements and the terminal END omitted for assembler syntax. Compared the output against the entire transcribed object column."
+  }
+}
