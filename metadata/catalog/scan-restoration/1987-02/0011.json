@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-02/packages/whole-issue/0011.json",
+    "sha256": "987faa4b06027fec96e47ef6a37d9cf5ec31bd0d88aff9457b7e9f6369648996",
+    "bytes": 21301
+  },
+  "title": "주변장치 활용 : CP/M에서의 바이덱스 확장 키보드",
+  "toc_entry_id": "maso-1987-02-toc-0011",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0011/map.json",
+    "sha256": "5cbc187eefc4ba3e9e249ac5c64992ab9b79b8c420f7e3deadc4b473fc55ee7d",
+    "bytes": 14555
+  },
+  "reading": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0011/reading.json",
+    "sha256": "15d33c73332d9a1f2a1562c0c55b21b9b61509d9b90d960da33d051f46718e89",
+    "bytes": 45345
+  },
+  "native_manifest_sha256": "1b85553c0eb9e8291a807ebac962432323387dca46397fb256b242c0e3816736",
+  "independent_matching_files": 85,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "d88e77805e7605794b0f3cf3b38ec9f9b4a7f76c179e30aecfbdd15718b0a123",
+    "bytes": 13978
+  }
+}

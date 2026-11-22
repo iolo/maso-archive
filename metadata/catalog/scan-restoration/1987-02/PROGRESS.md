@@ -139,3 +139,7 @@ The notice below the printer-spooler article records the move date, address, tel
 ## 프로그램 분석 : 프린터 스풀러의 분석, pages 79–86
 
 Restored the six routine descriptions, three diagrams and SSCC notice with the complete 492-line assembler listing. Checked both macro expansions, the loader length, all five status messages and all 56 symbol addresses against the printed symbol table. The cross-reference retains the printed CR and LF continuation-line references. The listing download matches the reviewed code blocks. The [article receipt](0010.json) records a match across 140 files in two independent exports.
+
+## 주변장치 활용 : CP/M에서의 바이덱스 확장 키보드, pages 87–93
+
+Restored the keyboard guide, both key tables, the Shift-key wiring diagram, the SMALLKEY2.COM assembly listing and the distinct SMALLKEY.COM dump for the older keyboard. Verified all 36 relative branch destinations in list 1, its 0147H patch length and the F37FH escape flag. All 362 bytes of list 2 are accounted for from 0100H through 0269H. The download matches the reviewed listings. The [article receipt](0011.json) records a match across 85 files in two independent exports.
