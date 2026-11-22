@@ -104,3 +104,9 @@ The [Sewoon bookstore advertisement on page 141](unlisted-141.json) preserves th
 ## GoldStar advertisement on pages 2–3
 
 The headline runs across the two facing pages. The [left page](unlisted-002.json) preserves the mixed Hangul and Hanja copy and the Technopia slogan. The [right page](unlisted-003.json) covers videotex, optical communications, digital switching and fifth-generation computers. Both rows of the ten affiliated companies were checked against the scan.
+
+## Equipment, media, training and book advertisements
+
+The [GoldStar peripherals](unlisted-004.json) and [floppy disk](unlisted-005.json) pages preserve three product descriptions and four disk formats. The [ITTC advertisement](unlisted-006.json) has a new eighteen-row course and fee schedule for 1986, plus revised telephone extensions. The [Star printer](unlisted-008.json), [Union computer](unlisted-010.json), [Samwoo monitor](unlisted-012.json) and [Hong Ick computer](unlisted-014.json) entries were checked against the December scans. Union now describes a memory-chip exchange and lists four Seoul dealers. Samwoo dropped the gift offer visible in an earlier printing.
+
+The other checked advertisements cover [3M diskettes](unlisted-024.json), the [MS-DOS handbook](unlisted-161.json), [two Apple books](unlisted-259.json) and the [Gwanghwamun Apple dealer](unlisted-262.json). The last two occupy panels below the classified listings. Each record uses coordinates from its own December reference.
