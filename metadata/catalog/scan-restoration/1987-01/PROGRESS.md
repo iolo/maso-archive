@@ -195,3 +195,7 @@ The [Geulbang advertisement](unlisted-064.json) preserves the software catalogue
 ## 새로운 운영체제 : 바빠진 유닉스를 만났습니다, pages 112–119
 
 The eight-page Unix feature includes three diagrams, the bibliography, seventeen C shell variables, twelve domestic workstation listings and the vi/FINAL timing table. The transcript preserves the change from usr2 to usr1 between shell examples. The listing download was checked against the transcribed command sessions. The [article receipt](0019.json) records a match across 387 files in two independent exports.
+
+## Dealer advertisements on pages 119–120
+
+The [Donghwa advertisement](unlisted-119.json) shares the closing Unix page. The facing [Hwasin advertisement](unlisted-120.json) retains the map, sale prices, rental terms and coupon. Both source and evidence checksums and the region bounds were checked.
