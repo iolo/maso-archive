@@ -63,3 +63,7 @@ The four exchanges cover DOS file attributes, the Smartem Hangul card, BEST SORT
 ## 신간안내, pages 117 and 119
 
 Transcribed all seven book reviews and mapped each cover. All seven prices and six printed page counts are retained. The separate Crown advertisement occupies the intervening page 118. The [article receipt](0018.json) records a match across 51 files in two independent exports.
+
+## 기계어로의 초대(6) : Z80 특수명령, pages 21–25
+
+Restored all eight lesson sections, the five-instruction RRD example, three diagrams and five opcode tables. The printed SET table includes CBSF and repeated CBEA values. The SCF cell has no opcode. The table prints EX DI,HL where the prose prints EX DE,HL. The LIFE advertisement has its own page-25 record. The [article receipt](0004.json) records a match across 145 files in two independent exports.

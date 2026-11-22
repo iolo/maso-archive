@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-02/packages/whole-issue/0004.json",
+    "sha256": "a77a82feb7dbba221870f864a149472f8aa446c332e0c8fbd045e195c9631dc6",
+    "bytes": 32384
+  },
+  "title": "기계어로의 초대(6) : Z80 특수명령",
+  "toc_entry_id": "maso-1987-02-toc-0004",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0004/map.json",
+    "sha256": "d5112c7bcddfd47fbb3460e73318cc4c299fb3e23d92fbbc0cb59adceed60de3",
+    "bytes": 21644
+  },
+  "reading": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0004/reading.json",
+    "sha256": "bea9d4d9f2983046c1f836c91a2a9458f227b99175d35726f2fc844bcd89f450",
+    "bytes": 39709
+  },
+  "native_manifest_sha256": "fed645fbb1a6d8a1b636d3cc29ba5988fd9f7c9ca1b36e470b29484962bfed39",
+  "independent_matching_files": 145,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "323b6a9a3ab5c58b8f722b2727b483ba948ef8c395451a3f2bca0f8777970245",
+    "bytes": 35
+  }
+}
