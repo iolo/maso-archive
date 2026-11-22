@@ -97,6 +97,72 @@
       }
     },
     {
+      "page": 87,
+      "panel": "bottom",
+      "first": 441,
+      "last": 495,
+      "reading": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/brush-review/087-bottom.txt",
+        "sha256": "e1538710c12c421f1f54db0dd68e9b775be6b774544e41fec3c87edf61f9d5ad",
+        "bytes": 1499
+      }
+    },
+    {
+      "page": 87,
+      "panel": "top",
+      "first": 496,
+      "last": 550,
+      "reading": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/brush-review/087-top.txt",
+        "sha256": "0c4fb973548a003d9ea052968ec49000de926a9b566634d5a494945f237b0a2b",
+        "bytes": 1545
+      }
+    },
+    {
+      "page": 88,
+      "panel": "bottom",
+      "first": 551,
+      "last": 605,
+      "reading": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/brush-review/088-bottom.txt",
+        "sha256": "8cd937322bd656d4d5eb0a09f1453970671a3d4f1e4878b64410bd5d5953c05c",
+        "bytes": 1501
+      }
+    },
+    {
+      "page": 88,
+      "panel": "top",
+      "first": 606,
+      "last": 660,
+      "reading": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/brush-review/088-top.txt",
+        "sha256": "66e00f1c23af7ed196000b7a3bb6fdec15b679869bf0bc3cedf2678aa1297ef2",
+        "bytes": 1456
+      }
+    },
+    {
+      "page": 89,
+      "panel": "bottom",
+      "first": 661,
+      "last": 715,
+      "reading": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/brush-review/089-bottom.txt",
+        "sha256": "122602193cd3ac294e081cbd9ff7ff4a017a9e177a725a630f08dae1902f8f08",
+        "bytes": 1727
+      }
+    },
+    {
+      "page": 89,
+      "panel": "top",
+      "first": 716,
+      "last": 770,
+      "reading": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/brush-review/089-top.txt",
+        "sha256": "69a20e29ed232eae2f1ca911cb04a9819799d58ceff7c045d9117889455878e2",
+        "bytes": 1284
+      }
+    },
+    {
       "page": 106,
       "panel": "top",
       "first": 2586,
@@ -108,7 +174,7 @@
       }
     }
   ],
-  "reviewed_numbered_rows": 472,
+  "reviewed_numbered_rows": 802,
   "composition_note": {
     "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/brush-review/106-composition-note.json",
     "sha256": "347ee60c3254a746729e189b1b8b549341e787c032e11e2b43160f008ea0de4d",
@@ -117,6 +183,7 @@
   "review": [
     "Each numbered row was compared visually with the rotated source. The tab after its number separates the printed margin from the Pascal text. Empty numbered rows are preserved.",
     "Three curved continuation arrows place “then shift }” on line 62, “{ line buffer }” on line 98 and “temp_text_buffer);” on line 114. Those fragments are joined to their indicated lines.",
+    "On pages 87–89 the continuation arrows complete lines 473, 602 and 663. The Korean prompt on line 652 was checked against the input column and field length on line 653.",
     "Whitespace and comment rules were normalized. The visible right padding in the Korean error-message literals on pages 85–86 is approximate. Printed spellings such as “definition fo key” and “msx_column” are retained."
   ]
 }

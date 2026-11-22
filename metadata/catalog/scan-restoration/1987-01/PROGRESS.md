@@ -107,3 +107,7 @@ The [observation receipt](0002-observations.json) covers 97 source regions acros
 ## 붓한자루 user guide, pages 69–75
 
 The [guide receipt](0002-guide.json) covers the original article text and illustrations across all seven pages, including the setup instructions, poem, menu and both help screens. The two keyboard overlays differ. Page 71 labels the printer shortcut ^P and page 72 prints ^F. The page 81 Pascal routine assigns ^P to F9. Both printed variants remain in the transcription. The program listing still needs a separate review of its middle panels.
+
+## 붓한자루, Pascal lines 441–770 on pages 87–89
+
+Six more [listing panels](0002-listing-transcription.json) now have reviewed readings. They cover DOS filenames and the editor’s display, deletion and navigation routines. Three continuation arrows complete lines 473, 602 and 663. In the first Korean input prompt, the bracket is in column 9 and the field starts in column 10, matching the call on line 653 and the page 106 instruction. The reviewed tally is 802 of 2,617 printed lines.
