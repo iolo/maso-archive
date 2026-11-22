@@ -115,3 +115,7 @@ Six more [listing panels](0002-listing-transcription.json) now have reviewed rea
 ## 붓한자루, Pascal lines 771–1100 on pages 90–92
 
 The [listing transcription](0002-listing-transcription.json) now covers 21 panels and 1,132 numbered lines. Ten help-message statements on page 90 run into the divider or outside frame. Comparison with both help screens in figure 7 confirms the displayed strings, while the closing Pascal punctuation is missing from the listing. On page 91 the two fourteen-byte search fields start in column 32, as required by their input calls. The middle panels from line 1101 to 2585 still require transcription and review.
+
+## 붓한자루, Pascal lines 1101–1430 on pages 93–95
+
+The [listing receipt](0002-listing-transcription.json) adds six panels. The two Korean block-file prompts lead into fourteen-byte fields at column 32, matching both input calls and the editor’s composition note. The printer routine is at lines 1232–1252, exactly where the user guide directs readers. Line 1299 confirms the Ctrl-P branch for block printing. The review now covers 1,462 printed rows.
