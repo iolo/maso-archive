@@ -1,0 +1,30 @@
+{
+  "article": {
+    "path": "archive/scans/1987-01/packages/whole-issue/0015.json",
+    "sha256": "d1bb5342a4251592f7618d966d927031c7b34232e3fba54a11f75b99a2dab0d8",
+    "bytes": 56886
+  },
+  "title": "기계어의 세계(4) : 캐리를 이용한 덧셈과 뺄셈",
+  "toc_entry_id": "maso-1987-01-toc-0015",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0015/map.json",
+    "sha256": "8aade98201b8d9144dee626742f19bd7cb3c10efd6d6922bb9afe3e47f1d8ea5",
+    "bytes": 32421
+  },
+  "reading": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0015/reading.json",
+    "sha256": "a7bb522bb1b43cbf0aeca6632508b0a99593c7c7509145d8144360286ffd63fd",
+    "bytes": 45498
+  },
+  "native_manifest_sha256": "e1b8264e26af2a46979419de36c99fc2aa2f8451510dbc83662d07443b02f228",
+  "independent_matching_files": 264,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "a10a04a539eead5b0d3c4bc079c12c14536c5adfd7dc0da238c0eef054a2b7e1",
+    "bytes": 2280
+  },
+  "monitor_panels": 9,
+  "checked_instruction_rows": 76
+}

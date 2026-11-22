@@ -171,3 +171,7 @@ All five package descriptions, the three numbered listings and four terminal pan
 ## Advertisements on pages 51 and 58
 
 The [technical support center notice](unlisted-051.json) preserves the POWER 5800 services, address and location map. The [winter course announcement](unlisted-058.json) preserves the school’s name change and all three courses. Both source checksums, evidence records and region bounds were verified.
+
+## 기계어의 세계(4) : 캐리를 이용한 덧셈과 뺄셈, pages 59–63
+
+Checked all 76 address, byte and instruction rows in nine printed monitor listings. The carry and borrow table and diagrams retain the printed values, including the empty destination box on page 60. The question mark for opcode 38 on page 62 is part of the exercise. The [article receipt](0015.json) records a match across 264 files in two independent exports.
