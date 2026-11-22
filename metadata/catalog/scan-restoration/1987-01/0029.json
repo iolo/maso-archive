@@ -1,23 +1,28 @@
 {
   "article": {
     "path": "archive/scans/1987-01/packages/whole-issue/0029.json",
-    "sha256": "e7f84b162c21a5cb9ca5404d377d2be90a2f2593b0af37d1184602e0e0a57c4f",
-    "bytes": 7894
+    "sha256": "83fd64ac674a3250cfb0b60a8913dd3d307d0eb96edcbbba5c6e5c25b5a35fde",
+    "bytes": 8302
   },
   "title": "디버깅룸",
   "toc_entry_id": "maso-1987-01-toc-0029",
   "availability": "readable",
   "review_status": "sample-reviewed",
   "map": {
-    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0029/map.json",
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0029-listing-r02/map.json",
     "sha256": "3b88eed0c50f04ddab68ab6d46a79d243dbdf70acbca49d7a34fad9e734eb747",
     "bytes": 6635
   },
   "reading": {
-    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0029/reading.json",
-    "sha256": "94b7845dd3b1e7a02a277c639512d76e3c4365ea333075a60a9a2c8306eaba0f",
-    "bytes": 3677
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0029-listing-r02/reading.json",
+    "sha256": "1432e932a5515f4b60e7e7293a70652eaf23da31c7c7a708cbe8452e12338b37",
+    "bytes": 3683
   },
-  "native_manifest_sha256": "64c11d32dd592836263f0b071a926c84c3a4774bf365e0fc765f49bb96979b24",
-  "independent_matching_files": 38
+  "native_manifest_sha256": "1eb420763e12db70528f00ad26db2fac95795e35df189e6405d733b9d2a4d9bb",
+  "independent_matching_files": 38,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "9449e7532a11c9c85e7e1b4d6e3c56029dd00f48c414daa41f92868b7d6cd418",
+    "bytes": 571
+  }
 }
