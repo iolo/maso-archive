@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-12/packages/whole-issue/0024.json",
+    "sha256": "88b8505eb63d830e29ac8f0083a4d1e57ed0dcf298b46e42077c1d636c133b24",
+    "bytes": 3490
+  },
+  "title": "원고모집",
+  "toc_entry_id": "maso-1985-12-toc-0024",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0024/map.json",
+    "sha256": "91eace3ebf0a16d3521f1cec7b6d9f8f966f1d384eaeef722e17cf866de13d64",
+    "bytes": 3472
+  },
+  "reading": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0024/reading.json",
+    "sha256": "d2969ed27bcda8604800b84b9bdb4dd3b77cfa63a7ddca4b012ad9b292c6a722",
+    "bytes": 2586
+  },
+  "native_manifest_sha256": "76113a67eb09d783de88e6f27269a3a2f7da028bd9f2d176470ec8e9a65d2f40",
+  "independent_matching_files": 17
+}
