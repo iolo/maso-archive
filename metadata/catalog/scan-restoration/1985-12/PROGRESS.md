@@ -75,3 +75,5 @@ Raw [OCR observations](0018-observations.json) are available for all 35 source i
 [Page 211](0018-listing-211.json) continues listing 1 with lines 0056–0157 and 246 contiguous object bytes. All four unnumbered byte rows belong to two printed strings. Their decoded text, including spaces, reads `;  Z80 TEXT MAKER V3.0`.
 
 [Listing 2](0018-listing-2.json) is transcribed across pages 223–226, including the change of listing midway down each end page. All 279 numbered source rows and eleven equates were checked. Assembling the transcribed instructions reproduced all 440 printed bytes from E9C3 through EB7A. Listings 1 and 3 and the article text are still in progress.
+
+The [listing line index](0018-line-index.json) locates all 2,691 numbered lines in the 59 printed columns. It also assigns each unnumbered row of object bytes to its preceding source line, including continuations across column breaks. This index gives volunteers a page and column for any printed line number.

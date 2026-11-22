@@ -1,0 +1,18 @@
+{
+  "volume": "1985-12",
+  "columns": 59,
+  "numbered_lines": {
+    "1": 1341,
+    "2": 279,
+    "3": 1071
+  },
+  "object_continuation_rows": {
+    "1": 41,
+    "3": 20
+  },
+  "evidence": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/listing-review/0018-line-index.json",
+    "sha256": "2b1df1eab2fcbfab8c6e6e748bddb76af3e33099840259cdb3677d4707f03421",
+    "bytes": 14626
+  }
+}
