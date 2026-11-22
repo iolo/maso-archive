@@ -327,3 +327,7 @@ Added line breaks between the printed code blocks in the download. The revised d
 ## 디버깅룸, listing download review
 
 Added line breaks between the printed code blocks in the download. The revised download was checked line for line against each reviewed source block. The [article receipt](0029.json) records a match across 38 files in two independent exports.
+
+## January 1987 cover-to-cover verification
+
+Restoration of the supplied January 1987 volume is complete. The final comparison used 41 independently rebuilt article packages and one independently rebuilt cover package. Both volume builds matched across 6,067 files including the manifest. All 20 code downloads matched the line boundaries in the reviewed blocks. The portable export passed verification with repository access restricted to the export and its installed schemas. All 12 volume-export regression tests passed. Every supplied reference image has a recorded use, and the archive retains the crop geometry with its text and review notes. The seven partial article records remain visible in the export. The [volume receipt](../1987-01-whole-issue.json) identifies the final manifest and archived reproduction inputs.

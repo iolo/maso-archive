@@ -2,12 +2,12 @@
   "issue_id": "maso-1987-01",
   "source_accounting": {
     "path": "archive/scans/1987-01/packages/issue/accounting.json",
-    "sha256": "463cd4f2587b31aa0e0cfac3e652aeeb4854cbb0e00a6abdfdaf4c66c326c33e",
+    "sha256": "9df13bb0914ada7fcf2b507be1ab9daa35d8c485f0046b36199068669296ac84",
     "bytes": 553108
   },
   "article_selection": {
     "path": "archive/scans/1987-01/packages/issue/selection.json",
-    "sha256": "2088ff616e05cb6b606623b6c65232561cd231a6ff281a5f28c2eb20f263aa0e",
+    "sha256": "c7b9461faddc7b23adaee437121f6274de44973f4cb21874c65fba7065e3456d",
     "bytes": 8167
   },
   "dispositions": {

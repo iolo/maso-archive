@@ -1,0 +1,58 @@
+{
+  "issue_id": "maso-1987-01",
+  "availability": "partial",
+  "source_accounting": "complete",
+  "article_availability": {
+    "partial": 7,
+    "readable": 34
+  },
+  "counts": {
+    "canonical_identities": 49,
+    "article_packages": 41,
+    "group_headings": 8,
+    "source_images": 244,
+    "selected_article_source_images": 207,
+    "cover_faces": 4,
+    "other_source_images": 33,
+    "source_classifications": {
+      "cover": 4,
+      "advertisement": 26,
+      "selected-article-source": 207,
+      "unlisted-article": 2,
+      "section-divider": 1,
+      "unlisted-form": 4
+    }
+  },
+  "partial_article_ids": [
+    "maso-1987-01-toc-0002",
+    "maso-1987-01-toc-0009",
+    "maso-1987-01-toc-0013",
+    "maso-1987-01-toc-0014",
+    "maso-1987-01-toc-0016",
+    "maso-1987-01-toc-0018",
+    "maso-1987-01-toc-0036"
+  ],
+  "missing_source_filename_numbers": [
+    65,
+    66,
+    67,
+    68
+  ],
+  "component_selection": {
+    "path": "archive/scans/1987-01/packages/issue/selection.json",
+    "sha256": "c7b9461faddc7b23adaee437121f6274de44973f4cb21874c65fba7065e3456d",
+    "bytes": 8167
+  },
+  "issue_recipe": {
+    "path": "archive/scans/1987-01/packages/issue/recipe.json",
+    "sha256": "eb2ce185aa0a31cb3239119e4c201f712100554d9ac0355bb6dcab4045e82f3d",
+    "bytes": 1023
+  },
+  "verification": {
+    "path": "archive/scans/1987-01/evidence/whole-issue/issue-r01-verification.json",
+    "sha256": "58f3353d507c5d9bab73654b558ddc1764f38ab1e7c1f854f70c52db1ae34eed",
+    "bytes": 2324
+  },
+  "matching_files_including_manifest": 6067,
+  "native_manifest_sha256": "9767e0605816493182853a2a9536a80f9781beac97f39aa8619e5235cd1febab"
+}
