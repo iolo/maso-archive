@@ -51,3 +51,7 @@ The guide preserves the judging advice, two-line calendar and 박강수’s TriG
 ## 터보광 신설에 부쳐, pages 86 and 239
 
 Both versions of the Turbo Pascal department notice have been transcribed. The [page 86 notice](unlisted-086.json) invites questions and mentions commissioned projects. The [page 239 sidebar](unlisted-239.json) ends with contributor payment and the magazine’s contributor list. Each region resolves to its own reference page alongside the article sharing that page.
+
+## 편집후기 and 광고색인표, page 240
+
+The [page record](unlisted-240.json) preserves six signed editorial notes, the desk cartoon and all 31 rows of the advertiser index. The note signed 도 continues at the top of the second column. Cover references retain their printed labels, and both advertisers listed for page 145 have individual rows. The evidence and reference checksums and all 42 region bounds passed verification.
