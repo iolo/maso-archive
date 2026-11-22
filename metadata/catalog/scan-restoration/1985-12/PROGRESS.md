@@ -13,3 +13,20 @@ The canonical contents queue contains 49 identities, including seven with child 
 | [0020](0020.json) | 편집자 노트 | 26 | Read the bilingual masthead and all four editorial paragraphs. Checked both column continuations and the three supplement titles. | 24 |
 | [0030](0030.json) | 편집후기 | 264 | Read the five signed notes and their two column continuations. Preserved the orange illustration. | 25 |
 | [0031](0031.json) | 광고색인 | 264 | Verified 34 advertiser rows, including all three cover references and duplicate page 11. | 20 |
+
+## Article locations checked against the scans
+
+The printed contents in source image 17 names eight programs without page numbers. Their title pages, code continuations and the intervening advertisements establish these ranges. This table records locations for restoration. Package verification is recorded separately above.
+
+| TOC | Printed title | Pages | Boundary evidence |
+| --- | --- | --- | --- |
+| 0010 | ANIMATION | 149–159 | The final dump shares 159 with 과월호 안내. The disk catalog starts on 160. |
+| 0011 | MOVE DATA | 162–165 | The boxed listing ends above 과월호 안내 on 165. |
+| 0012 | MSX 슬로트 모니터 | 166–167 | The listing follows 맺음말 on 167. |
+| 0013 | MSX 음성 저장 및 재생 | 168–169 | Both program listings and the call routine table appear on 169. |
+| 0014 | 스크린 에디터 | 170–176 | The dump ends beside an illustration on 176. Page 177 is a book advertisement. |
+| 0015 | 그래픽 + 텍스트 | 178–185 | The second program listing ends on 185. |
+| 0016 | MSX 연속포크 | 186–187 | The explanation, syntax and examples share 187. |
+| 0017 | 미니도스 II | 188–200 | The source listing gives way to a hex dump on 198. The software contest notice starts on 201. |
+
+The contents spread also supplies seven page references for 과월호 안내 (0027), in print order: 87, 103, 111, 159, 165, 236 and 246. The framed panels on 159 and 165 confirm that these notices can share a page with another article.
