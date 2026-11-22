@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-02/packages/whole-issue/0022.json",
+    "sha256": "843c2588d6bcabcd4fb3168c9157e1b759620027dbd18eaa0d4b7a0be3b2bf69",
+    "bytes": 8791
+  },
+  "title": "청계천 사람들",
+  "toc_entry_id": "maso-1987-02-toc-0022",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0022/map.json",
+    "sha256": "6bb51aa44d80a5ac85faf4c6eac5f9ce0f865a9639b22e58e98898958f2d5d1b",
+    "bytes": 4726
+  },
+  "reading": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0022/reading.json",
+    "sha256": "5d74ed57746d3a33a79b32207a45e9c1deb5ebb6f8fcef917b352f94a641cc16",
+    "bytes": 9827
+  },
+  "native_manifest_sha256": "0b295a84819fc711816b371dff272b48f8cc14778c6d8beb6b6f6edb27f2a0c6",
+  "independent_matching_files": 41
+}

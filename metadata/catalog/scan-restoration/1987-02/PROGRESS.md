@@ -35,3 +35,7 @@ The transcription covers the five subsections, the six planned future installmen
 ## 정보지안내, page 115
 
 Read all five company and association periodical notices, including the two-column TriGem entry, the publisher details and the boxed explanation of the column. The [article receipt](0017.json) records a match across 48 files in two independent exports.
+
+## 청계천 사람들, page 128
+
+Transcribed the Sewoon shopping report and the pictured December 1986 Jongno relocation notice. Its schedule, 2,800 shops, provision for 3,000 parked vehicles and location caption are individually recoverable from the page. The [article receipt](0022.json) records a match across 41 files in two independent exports.
