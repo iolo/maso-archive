@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-09/packages/whole-issue/0010.json",
+    "sha256": "b5e0f45edf71628f0660ee765a6840ae44748c60e10d9e193ccdce23ff312035",
+    "bytes": 29041
+  },
+  "title": "테크니컬 : 애플II용 A/D변환기",
+  "toc_entry_id": "maso-1985-09-toc-0010",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-09/restoration/whole-issue/articles/0010/map.json",
+    "sha256": "aec182f6d8a9baa22790f600341c445269e865923ae32d35ee1be170d8fa80ac",
+    "bytes": 21814
+  },
+  "reading": {
+    "path": "archive/scans/1985-09/restoration/whole-issue/articles/0010/reading.json",
+    "sha256": "1e76a06ef8ddab1b53466052b6388e2b0573194dcdc7ee4f68b19440c0523fb6",
+    "bytes": 40784
+  },
+  "native_manifest_sha256": "3eaf2e42314bdf16f8061871646b07f153e788753008beb4ad953faf73b58b94",
+  "independent_matching_files": 133
+}

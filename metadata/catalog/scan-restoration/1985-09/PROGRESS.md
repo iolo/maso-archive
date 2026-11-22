@@ -34,6 +34,7 @@ The [inventory](inventory.json) pins four cover faces and 258 numbered pages to 
 | [0014](0014.json) | 읽을거리 : 통신이라는 입장에서 본 공장자동화 | 119–125 | Read the translated William Taylor article, its opening illustration and all five numbered diagrams. Checked the controller 432 example and retained the printed MRP expansion. | 122 |
 | [0012](0012.json) | 유틸리티 : 네바다에디터 | 126–132 | Restored all five sections of the Nevada Editor tutorial and its terminal prompts. Checked the key assignments and both replacements. The lyric-based example documents survive as figures. | 179 |
 | [0029](0029.json) | 복덕방 | 244–249 | Restored the entry rules, coupon and all 58 reader notices: seven wanted, 23 exchange and 28 sale. Joined eight continuations across columns or pages. Two independent builds matched across 298 files. | 298 |
+| [0010](0010.json) | 테크니컬 : 애플II용 A/D변환기 | 218–223 | Restored the two listings, six tables and ten numbered figures. Reassembly matched all 35 printed bytes. Table 6 has three slot base addresses that disagree with the rule on the same page. | 133 |
 
 ## Page ownership
 
