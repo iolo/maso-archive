@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-02/packages/whole-issue/0009.json",
+    "sha256": "fc5155d9f5d5dff489ece41741dbf4b8af8bb59669cf611c26af522533422644",
+    "bytes": 51068
+  },
+  "title": "프로그램 공장 : 힙소팅의 세계",
+  "toc_entry_id": "maso-1987-02-toc-0009",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0009/map.json",
+    "sha256": "485642a157a93d0a8801a29c1c8e12dcd433465d52259c0679312c2e543a1a5c",
+    "bytes": 37890
+  },
+  "reading": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0009/reading.json",
+    "sha256": "c499364ae909225d2909438d5de060e3284faa0ccd18e01b2eec4f0e6a3250ec",
+    "bytes": 75272
+  },
+  "native_manifest_sha256": "e278f56f3f08ce4d3958ee51453f4b2b85ff2619d60a0322b05347c76aa55c4f",
+  "independent_matching_files": 226,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "4c17ddf6f55ca305bb13989c2a4b965179bdd069e04b260738f05e50d01d8e3d",
+    "bytes": 5294
+  }
+}

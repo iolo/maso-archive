@@ -123,3 +123,7 @@ The [Young System announcement](unlisted-061.json) occupies the lower portion of
 ## 힙소팅의 세계, listings on pages 60–61
 
 Transcribed the BASIC, fixed-form Fortran and Pascal programs in their printed order. The BASIC listing contains all 42 numbered lines from 100 through 510. The Fortran listing continues from the lower left panel to the right column. The Pascal heapsort procedure crosses the column boundary on page 61. The [listing review](0009-listings.json) identifies the eight source regions and records the unusual punctuation on BASIC line 100. The explanation, diagrams and shorter procedures on pages 53–59 still need restoration.
+
+## 프로그램 공장 : 힙소팅의 세계, pages 53–61
+
+Restored the explanation, eight numbered diagrams, worked sorting trace, index tables, short procedures and the three previously transcribed listings. Verified all 15 inverse-index entries, the decreasing heap sizes and the sorted output. Compared the three listings with their reviewed panels, including fixed-form Fortran indentation. The article review identifies conflicting diagram labels and variable names in the printed examples. The [article receipt](0009.json) records a match across 226 files in two independent exports.
