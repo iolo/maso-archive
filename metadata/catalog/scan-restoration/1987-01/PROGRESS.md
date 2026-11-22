@@ -243,3 +243,7 @@ The [Yeouido academy panel](unlisted-166.json) records the opening date and the 
 ## 128K 램카드의 활용(2), listings on pages 171, 172, 174 and 179
 
 Transcribed the setup program, three overlay procedures, main program, array demonstration and four-line CP/M batch example. Checked all 177 numbered BASIC lines in print order, including the reserved overlay area on page 172. Procedure 3 uses a literal 3 in the error-variable position on line 210. The transcription retains that reading. The [listing receipt](0034-listings.json) identifies the seven text files and their source scans. The article package is still in progress.
+
+## 주변장치 활용 : 128K 램카드의 활용(2) : 128K 램카드 유틸리티, pages 167 and 169–179
+
+Checked 71 mapped regions across twelve pages, including the memory diagrams, four configuration menus, all 17 procedure entries, 15 error entries and the three printed sets of array values. The listing download matches the six BASIC programs and four-line batch example in the transcription receipt. Pages 169 and 170 assign different bank ranges to the same selection value, 1018. Both readings are preserved. The [article receipt](0034.json) records a match across 269 files in two independent exports.

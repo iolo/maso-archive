@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-01/packages/whole-issue/0034.json",
+    "sha256": "a5b7af1873bc4f980b0dbb75b4daabc495ebdb1ef2f45e57130f1cdad14e2136",
+    "bytes": 64605
+  },
+  "title": "주변장치 활용 : 128K 램카드의 활용(2) : 128K 램카드 유틸리티",
+  "toc_entry_id": "maso-1987-01-toc-0034",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0034/map.json",
+    "sha256": "4c0f693ddc79d6bf55ad8f9c8b520e278620c121b442e6d8a5e9e965bd4a8ee3",
+    "bytes": 36841
+  },
+  "reading": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0034/reading.json",
+    "sha256": "7ceedff9d9c69a0f7e6bcb27f512ce5a0cddfa1a9962147a45d5ac401dddceae",
+    "bytes": 98809
+  },
+  "native_manifest_sha256": "c83b1c010aed928efd62222873ea95ba5cc0b7b50e24375ce83551c852cf476d",
+  "independent_matching_files": 269,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "935ab72f9fb6801c1c3e7f1c082cbe39925eb209661df91d9e9e9fe9b0cfec38",
+    "bytes": 4449
+  }
+}
