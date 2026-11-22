@@ -187,3 +187,7 @@ All six figures were checked, from the ROM map and circular keyboard buffer to t
 ## 테크닉 : 이정호 모니터를 MSX2에서 쓰자, pages 110–111
 
 The slot diagram, twelve modification addresses and all 63 numbered lines of the loader were checked. The assembled bytes cover C048–C0B6 continuously. The instructions use C000 as the entry point. The unprinted opening and truncated slot-field comments are recorded in the partial article. The [article receipt](0018.json) records a match across 82 files in two independent exports.
+
+## Full-page advertisements on pages 64 and 76–78
+
+The [Geulbang advertisement](unlisted-064.json) preserves the software catalogue in three columns with its manual and new-release flags. Champion’s facing pages retain the [sale dates](unlisted-076.json), [discount and model prices](unlisted-077.json). The [Samil Electronics advertisement](unlisted-078.json) distinguishes the 286-EXTRA price from both XT offers. All four source and evidence hashes and all region bounds were checked.
