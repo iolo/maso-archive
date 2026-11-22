@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-09/packages/whole-issue/0014.json",
+    "sha256": "4f2ce6afa15f01cc7e276e0ca0b2ad085c8f039b141a32dee32d216ad813f95c",
+    "bytes": 29759
+  },
+  "title": "읽을거리 : 통신이라는 입장에서 본 공장자동화",
+  "toc_entry_id": "maso-1985-09-toc-0014",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-09/restoration/whole-issue/articles/0014/map.json",
+    "sha256": "f65738cd5a1f83b38f66d258ab7ef8f557cc243cd61c5e57c10073b88ea26fb6",
+    "bytes": 18694
+  },
+  "reading": {
+    "path": "archive/scans/1985-09/restoration/whole-issue/articles/0014/reading.json",
+    "sha256": "286b526dd23738d9481c6d607569f6112e0ab231479c5ec5aea454c4384bcced",
+    "bytes": 62295
+  },
+  "native_manifest_sha256": "eeb2c7a6a1e08d8c8a80ea823176603e9924ad4d333bd7072884a729e958b92b",
+  "independent_matching_files": 122
+}
