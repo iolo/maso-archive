@@ -47,3 +47,7 @@ Compared the February printings on pages 1, 3–5, 16, 25, 78, 104, 116, 118, 12
 ## Giro slip and publisher mailer, pages 241–244
 
 Read both sides of each insert. The slip and the subscription card both print an annual Micro Software price of 36,000 won. The Computer Vision and Telecommunications Research prices differ between the two forms. The publisher postcard has a blank address field and four book notices. [Giro front](unlisted-241.json) · [Giro reverse](unlisted-242.json) · [Postcard](unlisted-243.json) · [Subscription card](unlisted-244.json)
+
+## Reader survey, pages 167–168
+
+Paired the invitation with the completed questionnaire on its reverse. The invitation offers ten readers Promate diskettes and sets a February 20 deadline. The form preserves the printed 30-article ballot, the response matrix, the reader’s score of nine and the handwritten request for a utility analysis collection. Two faint handwritten readings are flagged for review. The respondent’s identifying fields remain visible in their source region. [Invitation](unlisted-167.json) · [Questionnaire](unlisted-168.json)
