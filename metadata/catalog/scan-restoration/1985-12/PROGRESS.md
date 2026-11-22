@@ -63,3 +63,7 @@ The [subscription mailer](subscription-mailer.json) covers scans 271–272. The 
 ## Disassembler and Styx monitor, pages 202–236
 
 The [article map](0018-mapping.json) locates the directions, figures and three assembly listings. Listing 1 runs from page 210 to 223 and ends at printed line 1340. Listing 2 crosses pages 223–226 and ends at 0278. Listing 3 runs from 226 to 236 and ends at 1070. The back-number panel on 236 belongs to entry 0027. The code and prose still require transcription and review.
+
+## Printed contents and section headings
+
+The [contents spread](contents-page.json) links all 49 catalog entries to the corresponding lettering on scan 17. Its 30 numbered entries carry 36 printed folio references, including seven for the back-number panels. The transcription also preserves four feature previews, staff credits and the contest notice. Each of the [seven section headings](headings.json) has a source region and a verified list of children.
