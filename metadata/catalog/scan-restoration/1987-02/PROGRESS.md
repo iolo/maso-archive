@@ -115,3 +115,7 @@ Recorded the HEAD-16X, HEAD-16A and HEAD-II model names, the shop and software c
 ## ASM/FORTH(5) : 메모리와 파일 액세스 워드, pages 46–52
 
 Restored the TYPE, COPY and RENAME examples with their printed compiler and execution transcripts. The TYPE output reproduces list 1, and the RENAME listing and example both say “New old file name”. Checked both hexadecimal factorial results, the read and write flowcharts and the listing download. The page 52 advertisement has a separate receipt. The [article receipt](0008.json) records a match across 184 files in two independent exports.
+
+## Opening announcement, software disks and power equipment, pages 61–64
+
+The [Young System announcement](unlisted-061.json) occupies the lower portion of page 61. The facing [Apple catalog](unlisted-062.json) and [Apple and MSX catalog](unlisted-063.json) preserve all 176 entries, including the printed month references, prices and ordering details. The [MAEC advertisement](unlisted-064.json) includes both stabilizer specifications and the two different room numbers printed in its address and map. Verified the four source checksums, the region coordinates and the entry counts for all 16 catalog columns and tables.

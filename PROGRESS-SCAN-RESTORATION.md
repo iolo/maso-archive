@@ -4,7 +4,7 @@ Updated 2026-11-23. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 ## February 1987 scan volume
 
-All 244 numbered scans and four covers passed checksum verification. The four covers, printed contents, thirteen of 36 listed articles and supplementary material on 37 numbered pages have been restored. The IBM PC clock feature on pages 65–77 includes both printed listings. Its two independent article exports matched across 179 files. [February restoration log](metadata/catalog/scan-restoration/1987-02/PROGRESS.md)
+All 244 numbered scans and four covers passed checksum verification. The four covers, printed contents, thirteen of 36 listed articles and supplementary material on 41 numbered pages have been restored. The IBM PC clock feature on pages 65–77 includes both printed listings. Its two independent article exports matched across 179 files. [February restoration log](metadata/catalog/scan-restoration/1987-02/PROGRESS.md)
 
 ## January 1987 scan volume
 
