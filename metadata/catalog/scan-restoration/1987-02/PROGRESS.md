@@ -147,3 +147,7 @@ Restored the keyboard guide, both key tables, the Shift-key wiring diagram, the 
 ## 터보 일정관리, guide and figures on pages 94–98
 
 Restored the instructions, nine scheduler functions, ten groups of procedure notes and all fourteen figures. Checked the January 6 deletion example, the March 2 timetable and its printed calendar against the scans. The guide identifies the four Pascal files and how the three compiled programs fit together. The program listings on pages 98–103 continue in a separate pass. [Guide receipt](0012-guide.json)
+
+## Publisher's bulletin, page 108
+
+Preserved the notice to contributors and the three titles advertised on the February Apple disk. The disk list includes the CP/M Videx keyboard utility restored on pages 87–93. Checked all four regions against the page checksum. [Bulletin receipt](unlisted-108.json)
