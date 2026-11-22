@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-12/packages/whole-issue/0044.json",
+    "sha256": "4b4279d168ff8215748275c8613aa02235ff702788933ba681a9f029238cdd3e",
+    "bytes": 64599
+  },
+  "title": "파스칼 강좌(2)",
+  "toc_entry_id": "maso-1985-12-toc-0044",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0044/map.json",
+    "sha256": "6b2d2731972b58d0395983bc1520bd1743b80bbb5751ff391933e0d6b94e3263",
+    "bytes": 45894
+  },
+  "reading": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0044/reading.json",
+    "sha256": "67b5e60f3b4915f078a9b3ccf27c8fc52ca7f3ec41bdcf76cebb9e8e916c7903",
+    "bytes": 61336
+  },
+  "native_manifest_sha256": "076ba312cf6a52cdd13e84865855ebe6ceff41f083d457fda0a441de38567ba4",
+  "independent_matching_files": 281
+}
