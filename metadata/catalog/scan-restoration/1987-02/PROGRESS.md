@@ -79,3 +79,7 @@ Transcribed the introduction, segment discussion and start of the interrupt expl
 ## MAKEASM.BAT, page 77
 
 Read the sideways batch listing separately from the upright advertisement below. The printed branch to ASMFAIL has no matching label. The label reads ASMFILE. The final two existence checks also differ from their deletion operands. These readings are preserved in the [batch listing](0001-batch.json). The [advertisement](unlisted-077.json) retains both cover photographs and the publisher’s subscription instructions. The NEWCLOCK assembly listing and the remaining feature prose still require review.
+
+## IBM PC feature, pages 68–71
+
+The interrupt reference and NEWCLOCK guide have 25 transcribed regions. They include the DOS function table, the side-by-side memory diagrams, the resident program skeleton and the keyboard status byte. The two set bits correspond to Alt and left Shift. Figure 12 uses THE_PROG, while the explanation also uses THE_PROC. The assembler printout on pages 72–76 remains in progress. [Guide receipt](0001-guide.json)

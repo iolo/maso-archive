@@ -1,0 +1,24 @@
+{
+  "volume": "1987-02",
+  "article": "maso-1987-02-toc-0001",
+  "pass_name": "Interrupt reference and NEWCLOCK guide",
+  "reviewed_pages": [
+    68,
+    69,
+    70,
+    71
+  ],
+  "reviewed_regions": 25,
+  "evidence": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/reviews/0001-guide.json",
+    "sha256": "3ea22dc0c9a0a91d5482b14709208d644a192ff4cb21da4dd3b794d0712d1fd7",
+    "bytes": 26976
+  },
+  "pending_listing_pages": [
+    72,
+    73,
+    74,
+    75,
+    76
+  ]
+}
