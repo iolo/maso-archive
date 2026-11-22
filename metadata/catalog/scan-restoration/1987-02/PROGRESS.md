@@ -199,3 +199,7 @@ Restored all fourteen figures and all 27 lines of each BASIC listing for the App
 ## 한국 퍼스컴 전자, page 154
 
 Restored the lower-page advertisement for three 16-bit computers, including both columns of shop listings. Checked each region against page 154 and verified the scan and evidence checksums. [Page 154 receipt](unlisted-154.json)
+
+## 테크닉 : MSX 고속 스프라이트, pages 153–154
+
+Restored the sprite attribute diagrams, four video-memory writes and two 17-line BASIC timing examples. List 2 preserves the displaced address on the continuation of line 70. Verified each program contains all 32 sprite pattern bytes. The [article receipt](0027.json) records a match across 91 files in two independent exports.

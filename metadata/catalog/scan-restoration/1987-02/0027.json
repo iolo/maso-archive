@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-02/packages/whole-issue/0027.json",
+    "sha256": "b455f0e160c042d5cad3bef127de16022130de95fc3433e98161882ed77a3c00",
+    "bytes": 19969
+  },
+  "title": "테크닉 : MSX 고속 스프라이트",
+  "toc_entry_id": "maso-1987-02-toc-0027",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0027/map.json",
+    "sha256": "b0016871fe8facc42c5055370645be7d62547f8f915d3a659d0844b59d8bd3c5",
+    "bytes": 11525
+  },
+  "reading": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0027/reading.json",
+    "sha256": "3f7cb2c399a656372bcc388d54f234b010b1f8510b6e6e5af3e3b5251aeaa8a5",
+    "bytes": 15690
+  },
+  "native_manifest_sha256": "3e78667aab8e9f64b733f3aa3a542a9c0f38c414a2428229281f1fc14284d943",
+  "independent_matching_files": 91,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "fb88be07d6f7c32e962283dc5f908858d09aa70a62cb7a32fe9b20f0a3f81055",
+    "bytes": 880
+  }
+}
