@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-02/packages/whole-issue/0007.json",
+    "sha256": "846c0bb1da82200b7f606214cd33f72c3f04d0ceeb7fe039757aa98508fe3cd9",
+    "bytes": 65273
+  },
+  "title": "터보 프롤로그(7) : 터보 프롤로그의 파일처리기능",
+  "toc_entry_id": "maso-1987-02-toc-0007",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0007/map.json",
+    "sha256": "490478f5d71b91dce2869d26fd1704801f4a0161ab9b220df86635f5d2a88a5e",
+    "bytes": 40633
+  },
+  "reading": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0007/reading.json",
+    "sha256": "59d5f145802a69ebcd58737a8a7b66f7e15a8a17ce33c18ca0d897130ebf03b9",
+    "bytes": 100694
+  },
+  "native_manifest_sha256": "0b53d12800c6021e7ad2a32df02214e037ed25968cc60c4b1f0871793e87057e",
+  "independent_matching_files": 278,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "5b426446fd2970a79525ce18aa8453a74cfc0c5782d4f703c839fc8a9660d229",
+    "bytes": 3421
+  }
+}
