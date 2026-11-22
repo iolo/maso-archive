@@ -34,3 +34,7 @@ The printed contents in source image 17 names eight programs without page number
 | 0017 | 미니도스 II | 188–200 | The source listing gives way to a hex dump on 198. The software contest notice starts on 201. |
 
 The contents spread also supplies seven page references for 과월호 안내 (0027), in print order: 87, 103, 111, 159, 165, 236 and 246. The framed panels on 159 and 165 confirm that these notices can share a page with another article.
+
+## Cover faces
+
+The [cover package](covers.json) keeps the front artwork and all three advertising faces. It records selected printed labels and visible damage on each source. The front identifies December 1985 and the separate year-end supplement. The three advertising faces show SKC disks, the Daewoo IQ 1000 and the Qnix PC24 printer. An independent build reproduced all 11 files.
