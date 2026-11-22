@@ -227,3 +227,7 @@ The sixteen-page article includes the command reference, all nine numbered diagr
 ## Bookstore, dealer and contributor notices on pages 131, 145 and 161
 
 The [Sewoon bookstore panel](unlisted-131.json) identifies the main shop and its branch. [Page 145](unlisted-145.json) preserves both Hosan’s hardware prices and Brother’s three trade-in rates. The [publisher’s notice](unlisted-161.json) beside the sprite processor article gives the manuscript payment and return terms. All three source references, evidence checksums and region bounds were checked.
+
+## Publisher catalogues on pages 132 and 134
+
+The [Crown catalogue](unlisted-132.json) preserves eight illustrated listings and seven shorter entries, including an MSX title in the APPLE II column. The [Seongandang catalogue](unlisted-134.json) preserves 24 book descriptions with their credits, lengths and prices. Both pages retain the publishers’ ordering details. The source hashes and all 45 region bounds were checked.
