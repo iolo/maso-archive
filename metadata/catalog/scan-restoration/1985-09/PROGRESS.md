@@ -12,3 +12,4 @@ The [inventory](inventory.json) pins four cover faces and 258 numbered pages to 
 | [0030](0030.json) | 편집후기 | 256 | Read the five signed notes and preserved the sailboat illustration in the upper part of the shared page. | 25 |
 | [0031](0031.json) | 광고색인 | 256 | Checked all 33 advertiser rows including the three cover references and the repeated advertiser. | 20 |
 | [0035](0035.json) | 일류프로그래머가 되려면 | 251 | Read the BASIC file-programming review, its photographed book cover and its bibliographic caption. | 33 |
+| [0036](0036.json) | 8088 어셈블리언어 | 252 | Read the IBM PC assembler book review, checked the chip numbers, and preserved the photographed book and publication details. | 33 |

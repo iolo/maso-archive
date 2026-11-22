@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-09/packages/whole-issue/0036.json",
+    "sha256": "62186bc77ab7d80717b816302d0048f7e272f76bb6e8543d8d8ccb9239e7ee6e",
+    "bytes": 6986
+  },
+  "title": "8088 어셈블리언어",
+  "toc_entry_id": "maso-1985-09-toc-0036",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-09/restoration/whole-issue/articles/0036/map.json",
+    "sha256": "fed4e66d8d6e36e70f18a6dbbe04c1a2b5c4421ac0977d0547bb2d95a7bb97e5",
+    "bytes": 4555
+  },
+  "reading": {
+    "path": "archive/scans/1985-09/restoration/whole-issue/articles/0036/reading.json",
+    "sha256": "ad840d51b84b7ceaee28c859f8ad981d2663afca09f7ea64d882998c09d067a2",
+    "bytes": 8549
+  },
+  "native_manifest_sha256": "c431ceaaf79185c6da0c89e9034d7c2d167bb8955651c8e572d2c0670f790501",
+  "independent_matching_files": 33
+}
