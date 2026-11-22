@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-09/packages/whole-issue/0039.json",
+    "sha256": "c7d88c1c58dd870bba52a149ea7b6015d5424b2882f19768a89cb100d4de8b9b",
+    "bytes": 23807
+  },
+  "title": "데이터 관리",
+  "toc_entry_id": "maso-1985-09-toc-0039",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-09/restoration/whole-issue/articles/0039/map.json",
+    "sha256": "7048affc75c8f654af354383ae897fc3c0201c38c286fec8337a2bf79760cfa7",
+    "bytes": 16896
+  },
+  "reading": {
+    "path": "archive/scans/1985-09/restoration/whole-issue/articles/0039/reading.json",
+    "sha256": "842a97034b313d61c0f997d4150055e465853a4a740931e5d8909243e8cde64e",
+    "bytes": 46504
+  },
+  "native_manifest_sha256": "c64dbf595d230728dc37f553315be66940b025395577d2e4359ce704c4998c21",
+  "independent_matching_files": 99
+}
