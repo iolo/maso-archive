@@ -44,6 +44,7 @@ The [inventory](inventory.json) pins four cover faces and 258 numbered pages to 
 | [0042](0042.json) | 산수미사일 | 195–203 | Restored both game screens and both listings. The Applesoft loader tokenizes and reproduces its printed checksum of 73926. All 753 separately printed monitor bytes match. The loader reads one further byte and leaves six DATA values unread. | 168 |
 | [0038](0038.json) | 주소록 관리패키지 | 148–159 | Read the HELLO loader, 358-line ADDRESS program, eight sample screens and three printouts. All 50 directory rows are transcribed. ADDRESS tokenizes and every numbered branch target resolves. A separate Hangul binary is required to run it as illustrated. | 289 |
 | [0020](0020.json) | 특별부록 : 전국 퍼스날 컴퓨터 경진대회 본선문제 : 일반·교사부 해설(제1회, 제2회) | 224–242 | Ten contest problems and fifteen BASIC listings. All 771 numbered lines were checked for branch destinations. Nine of ten Apple listings tokenize. Page-specific notes retain the printed CLS and calendar discrepancies. | 386 |
+| [0001](0001.json) | 특집 : MSX의 모든 것 | 62–91 | Restored the cartridge diagrams, Qnix ROM, printer routine and MAT extension. All 76 printer disassembly rows match the dump. The 291-line MAT listing reassembles to 501 listed bytes with the documented symbol and punctuation corrections. The separate dump differs at one listed byte. | 372 |
 
 ## Page ownership
 

@@ -4,7 +4,7 @@ Updated 2026-11-22. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 ## September 1985 scan volume
 
-The cover-to-cover restoration is in progress. Of 37 articles listed in the contents, 36 have independently rebuilt packages. Two additional TIPS articles are restored. The MSX feature on pages 62–91 and the whole-volume export are pending. All 30 full-page advertisements have reviewed text and geometry. The [September article log](metadata/catalog/scan-restoration/1985-09/PROGRESS.md) records the page ranges and checks.
+The cover-to-cover restoration is in progress. All 37 articles listed in the contents have independently rebuilt packages. Two additional TIPS articles have source-linked readings. The whole-volume export and its independent verification are pending. All 30 full-page advertisements have reviewed text and geometry. The [September article log](metadata/catalog/scan-restoration/1985-09/PROGRESS.md) records the page ranges and checks.
 
 ## August 1985 scan volume
 
