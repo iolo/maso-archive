@@ -46,7 +46,7 @@ The [inventory](inventory.json) pins four cover faces and 258 numbered pages to 
 
 ## Page ownership
 
-The [source ledger](source-accounting.json) locates all 37 catalogued articles and accounts for all 262 supplied scans. Page 256 holds both the afterword and the advertiser index. Two additional TIPS articles appear outside the printed contents. The MSX character-color article occupies the lower part of page 39. The Apple screen-code article starts at the bottom of page 41 and continues with its table and programs on page 42. Both require separate readings. The ledger also identifies panels that share space with catalogued articles.
+The [source ledger](source-accounting.json) locates all 37 catalogued articles and accounts for all 262 supplied scans. Page 256 holds both the afterword and the advertiser index. Two additional TIPS articles appear outside the printed contents. The MSX character-color article occupies the lower part of page 39. The Apple screen-code article starts at the bottom of page 41 and continues with its table and programs on page 42. Both readings are recorded below. The ledger also identifies panels that share space with catalogued articles.
 
 ## Four cover faces
 
@@ -105,3 +105,7 @@ The [Super 7 models](unlisted-010.json) and [Bear IIe Hangul system](unlisted-01
 ## September full-page advertisements and the slogan competition
 
 The [MS-DOS handbook](unlisted-061.json), [Hwasin installment sale and coupon](unlisted-133.json), [publisher catalog](unlisted-192.json), [TOPIA membership](unlisted-193.json), [ROM writer](unlisted-194.json), [Hope Electronics peripherals](unlisted-211.json) and [Banpo tapes](unlisted-243.json) have source-linked readings. All 30 pages classified as full-page advertisements now resolve to reviewed text and geometry. The [slogan competition](unlisted-091.json) on the right of page 91 is independent of the MSX feature. The source ledger now identifies the notice correctly.
+
+## Source records for the volume build
+
+The [visual disposition receipt](unlisted-dispositions.json) covers all 37 numbered pages outside canonical article ownership. Each record links its page image and reviewed reading. Eighteen additional numbered pages share a canonical article with a separately mapped panel or unlisted article. The facing GoldStar advertisement, the two contents pages and the two sides of the subscription form each retain their page order.
