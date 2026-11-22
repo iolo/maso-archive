@@ -1,0 +1,31 @@
+{
+  "volume": "1987-02",
+  "survey": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/source-location-survey.json",
+    "sha256": "6ce484d1656c59fab421aae2f0a755f7dbe43cb595b0ce5f76917562501f11f4",
+    "bytes": 108429
+  },
+  "numbered_sources_checked": 244,
+  "cover_faces_checked": 4,
+  "located_contents_entries": 36,
+  "unavailable_body_entries": [],
+  "section_headings": 4,
+  "shared_article_pages": [],
+  "numbered_pages_with_article_and_supplementary_material": [
+    25,
+    52,
+    61,
+    73,
+    77,
+    81,
+    108,
+    121,
+    122,
+    154,
+    210,
+    211,
+    220,
+    228
+  ],
+  "contents_reference_discrepancies": []
+}

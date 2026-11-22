@@ -19,3 +19,7 @@ The editorial discusses the arrival of the 386 PC, uses of 8-bit and 16-bit comp
 ## 쉬운 베이직(1) : 변수와 문자열, pages 17–20
 
 Transcribed the introductory lesson and the IBM PC, MSX and Apple versions of the keyboard game. The three listings have 71, 71 and 74 numbered lines. Each printed numeric branch target resolves within its own listing. Each platform retains its own annotations, key handling and display coordinates. The [article receipt](0003.json) records a match across 85 files in two independent exports.
+
+## Source-location survey
+
+All 36 listed articles have identifiable body pages. The book notices continue on page 119 after an advertisement. An unlisted Debugging Room starts below the classifieds on page 122 and continues on page 123 with corrections to earlier volumes. The invitation and filled reader survey occupy filenames 167 and 168. Printed contents, body ranges, separate panels and the final subject index through page 239 are distinguished in the [survey](source-location-survey.json).
