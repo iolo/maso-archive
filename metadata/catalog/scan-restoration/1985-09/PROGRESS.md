@@ -35,3 +35,7 @@ Restored [아스키 스크린 문자](unlisted-042.json) from pages 41–42. Its
 ## Title leaf and subscription mailer
 
 The [title leaf](unlisted-025.json) identifies September as VOL.23. Both faces of the [subscription mailer](subscription-mailer.json) retain their original orientation and seventeen mapped panels, including the annual rates, giro number, and reader questionnaire.
+
+## Repeated advertisements and notices
+
+Compared seventeen September advertisements and notices against their August printings and mapped the corresponding regions to the September scans. These include the numbered front advertisements on pages 6–9, 12–14, 18 and 20, and the Daeun book catalog on page 250. Source-linked records also cover the school advertisement on page 60, manuscript calls on pages 118 and 242, software contest on page 179, Apple Writer book on page 191 and two dealer panels on pages 245 and 249.
