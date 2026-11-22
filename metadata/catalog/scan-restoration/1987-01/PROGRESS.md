@@ -303,3 +303,7 @@ Restored 이홍철’s Lotus 1-2-3 tutorial, its worksheet keystrokes and six wo
 ## 터보 폰트 에디터, pages 229–233
 
 Restored 박기홍’s MSX Turbo Pascal font editor and all six demonstration screens. Joined the five program panels, following the arrows for displaced source fragments on page 232 and turning the final listing on page 233. Preserved the printed byte/mnemonic disagreement in the hardcopy routine and recorded the two faint identifier readings in the review. The [article receipt](0049.json) records a match across 96 files in two independent exports.
+
+## 시스템 콜을 쓰려면, pages 234–239
+
+Read six Turbo Pascal listings, rejoined both split procedures and checked the downloadable DirectoryDemo listing against the accepted blocks. The department notice on page 239 has its own record. The [article receipt](0048.json) records a match across 169 files in two independent exports.
