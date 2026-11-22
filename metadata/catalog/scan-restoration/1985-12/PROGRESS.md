@@ -43,6 +43,7 @@ The [source location survey](source-location-survey.json) accounts for all 270 n
 | [0048](0048.json) | 긴 기계어 입력방법 | 39–41 | Partial. Assembling three Z80 listings reproduced all 53 printed bytes and the listing download. The final copy ranges leave B000H unwritten and the last save command prints BASVE. All six memory diagrams are preserved. | 92 |
 | [0029](0029.json) | 복덕방 | 257–262 | 3 wanted notices, 26 exchanges and 31 sales. Nine continuations checked across columns and pages. The unattached address on page 262 remains separate. | 109 |
 | [0047](0047.json) | 프로그램을 보호하는 법 | 36–39 | Five transcribed listings and two facsimile listings. The printed prose and code disagree on the reset address and the generated boot text. | 116 |
+| [0039](0039.json) | 스키경주 | 247–250 | All 173 BASIC lines, 18 course-data rows and nine 12-byte skier characters checked. Line 3 is unclear and the printed second-course offset disagrees with the data. | 86 |
 
 ## Article locations checked against the scans
 
@@ -116,3 +117,7 @@ The other checked advertisements cover [3M diskettes](unlisted-024.json), the [M
 ## Advertisements beside the classified notices on pages 260–261
 
 [Page 260](unlisted-260.json) contains two separate advertisers. KDS offers assistance to readers placing classified notices. MAEC lists computer-room services, exchange terms and starting prices for secondhand drives, printers and monitors. [Page 261](unlisted-261.json) carries a larger KDS advertisement with an Apple II Plus sale and a location map. The addresses, map labels and both firms’ telephone numbers were checked against the December scans. These three panels complete the advertising coverage alongside [복덕방](0029.json).
+
+## Ski race listing and graphics, pages 247–250
+
+The [ski race package](0039.json) retains the three course choices, steering and name-entry rules, tape instructions, routine guide and variable table. Its listing download matches the complete four-column transcription. Every numeric branch destination exists. The two preset courses contain 132 and 235 printed data values, respectively. Line 42 skips 161 values to reach the second course. Rendering the 108 bytes from the nine character definitions reproduces the skier wearing number 1. The package is partial because line 3 and the encoded values of some printed graphic and blank characters remain uncertain.

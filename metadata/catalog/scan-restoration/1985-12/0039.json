@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-12/packages/whole-issue/0039.json",
+    "sha256": "d20b637acad8945b2374014f9d443af93fd9c801bc894f4dc3a3f52de12cc689",
+    "bytes": 20471
+  },
+  "title": "스키경주",
+  "toc_entry_id": "maso-1985-12-toc-0039",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0039/map.json",
+    "sha256": "ff8fdc73b9c643f1efc74ae30c09b9a6f5d8d56ae4be81e0bf12bf170686a2e2",
+    "bytes": 12623
+  },
+  "reading": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0039/reading.json",
+    "sha256": "b598de1cc53b2c33c810e0e3e02804b5b9daf77d07390e47748011f52f6e92d5",
+    "bytes": 28106
+  },
+  "native_manifest_sha256": "6131bb6017c5e02cdaa4324d11fddc2604becbc3133efde30e6ee264da5ee610",
+  "independent_matching_files": 86
+}
