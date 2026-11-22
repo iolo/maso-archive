@@ -71,3 +71,7 @@ Four readers ask about relocating MSX BASIC, Unix, quick disks and Apple Music M
 ## 애독자광장, pages 140–141
 
 Five reader letters and replies cover the October tape catalog, the cover artist and proposed index, an MSX game complaint, the ALE II editor and requests for program walkthroughs. The [article receipt](0027.json) records a match across 72 files in two independent exports.
+
+## Bank giro and subscription mailer, scans 241–244
+
+The three-part [bank slip](unlisted-241.json) retains the receipt, collecting-bank copy and payment notice. Its [reverse](unlisted-242.json) has both sets of printed subscription prices. The [reply postcard](unlisted-243.json) shares a sheet with four book advertisements. The [final application](unlisted-244.json) confirms the three annual prices on the unshaded portion of scan 242. All four form records and their page references passed checksum and geometry checks.
