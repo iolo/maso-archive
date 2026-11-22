@@ -55,3 +55,7 @@ Paired the invitation with the completed questionnaire on its reverse. The invit
 ## 애독자광장, pages 124–125
 
 All five signed letters and their five editorial replies are restored. The editors explain their decision to change spine colors quarterly and give the Debugging Room a regular location beside the classifieds, as seen on pages 122–123. The [article receipt](0020.json) records a match across 77 files in two independent exports.
+
+## QA, pages 126–127
+
+The four exchanges cover DOS file attributes, the Smartem Hangul card, BEST SORT and VAX-11 books. Both BASIC examples were read from enlarged source regions. Their 64 embedded bytes match each other and all eight rows of the separate printed dump. The [article receipt](0021.json) records a match across 86 files in two independent exports.
