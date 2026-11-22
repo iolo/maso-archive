@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-01/packages/whole-issue/0003.json",
+    "sha256": "be881a180024b3005a5bf3c95a2a54f6ec62c69f545ec513b5886ac7911c46b8",
+    "bytes": 31225
+  },
+  "title": "에디터의 변천",
+  "toc_entry_id": "maso-1987-01-toc-0003",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0003/map.json",
+    "sha256": "6bb67a0b1cbcb905fe7cc3045ce002072f4c05430c46f6e74b5edb190412f7a4",
+    "bytes": 24743
+  },
+  "reading": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0003/reading.json",
+    "sha256": "aa3190326ca4f941c353cde6bd486a61b5c42e407d232d77923e8bf65c73beef",
+    "bytes": 31157
+  },
+  "native_manifest_sha256": "4f2b989a8eb836f0cc164d80f5d2515cd3740d9979828b664f38dd028c556446",
+  "independent_matching_files": 132
+}

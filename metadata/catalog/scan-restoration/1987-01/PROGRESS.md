@@ -87,3 +87,7 @@ The [observation receipt](0011-observations.json) covers all eight pages. It pre
 ## 어떤 프로그래밍 언어를 쓰십니까?(3) : 60년대의 프로그래밍 언어, pages 24–31
 
 The eight-page tutorial preserves the discussion of Lisp, PL/I and BASIC, the illustrated comparison table, Lisp member listing and period language examples. The formal parameter atm differs from atom in the printed function body. The [article receipt](0011.json) records a match across 287 files in two independent exports.
+
+## 에디터의 변천, pages 79–85
+
+The seven lower-page installments trace punch cards, line editors, TECO, vi, EMACS and desktop publishing. Nine glossary entries and the editor genealogy remain linked to their source regions. The sideways Pascal program belongs to 붓한자루. The [article receipt](0003.json) records a match across 132 files in two independent exports.
