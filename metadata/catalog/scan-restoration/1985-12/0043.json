@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-12/packages/whole-issue/0043.json",
+    "sha256": "5a5817f4914621080c2e2b8b5880aefa41d4e537f7c806a13bdc82deba8b49e4",
+    "bytes": 15853
+  },
+  "title": "프로그램 공장",
+  "toc_entry_id": "maso-1985-12-toc-0043",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0043/map.json",
+    "sha256": "8031e0f39a8b753b87a1703bcae519bc36a74eb82c0812f4c2d692bff895e0aa",
+    "bytes": 12231
+  },
+  "reading": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0043/reading.json",
+    "sha256": "c925a1198cd1726f92cdade020bc578fd2270ad7fca943083c817595e3cd001a",
+    "bytes": 12583
+  },
+  "native_manifest_sha256": "2904986d5890d2b45526c9294036f2835e9f98d026e23cae1aedd241a3c54af8",
+  "independent_matching_files": 73
+}
