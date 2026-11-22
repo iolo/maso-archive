@@ -1,0 +1,103 @@
+{
+  "volume": "1987-01",
+  "toc_entry_id": "maso-1987-01-toc-0032",
+  "title": "애플용 스프라이트 프로세서(1)",
+  "basic": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/asp/asp-basic.txt",
+    "sha256": "bc577307ad141d332f35bf7127516ef80e192908a7f04704eb95770534fb6ece",
+    "bytes": 4733
+  },
+  "assembler": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/asp/asp-reset.txt",
+    "sha256": "edf03dba086a8cafb14d7c5bd6f7fa2a42c51710207e7f4cb1d073ef320997c5",
+    "bytes": 1144
+  },
+  "scope": "Listings 2 and 3, textual transcriptions",
+  "basic_lines": 124,
+  "printed_pages": [
+    {
+      "page": 154,
+      "source": {
+        "path": "archive/scans/1987-01/pages/page-154.jpg",
+        "sha256": "f04355f604f7fd0660148ebf31928b617e02fd0c23dbd3fad5487e461d14ec76",
+        "bytes": 6796699
+      },
+      "line_range": [
+        10,
+        200
+      ]
+    },
+    {
+      "page": 155,
+      "source": {
+        "path": "archive/scans/1987-01/pages/page-155.jpg",
+        "sha256": "999971b74610ded7bd8247a58ec44c339e7e9dce8001474b66d3fdea727b92bb",
+        "bytes": 7519005
+      },
+      "line_range": [
+        205,
+        360
+      ]
+    },
+    {
+      "page": 156,
+      "source": {
+        "path": "archive/scans/1987-01/pages/page-156.jpg",
+        "sha256": "262ac94a8d56bc92c64f36795d2ff025972d970a3b0a431e2def34352f372068",
+        "bytes": 7068269
+      },
+      "line_range": [
+        365,
+        525
+      ]
+    },
+    {
+      "page": 157,
+      "source": {
+        "path": "archive/scans/1987-01/pages/page-157.jpg",
+        "sha256": "cdd2f3209dfa800589e1ec13b0f68b3434083e2935111a6de76d0e3a536ebb6b",
+        "bytes": 7087378
+      },
+      "line_range": [
+        530,
+        810
+      ]
+    },
+    {
+      "page": 158,
+      "source": {
+        "path": "archive/scans/1987-01/pages/page-158.jpg",
+        "sha256": "40e3d5eaf303b395a8a8507442695df80b19f19a74de6e9ed88ec74dcf8904ee",
+        "bytes": 6635899
+      },
+      "line_range": [
+        815,
+        960
+      ]
+    }
+  ],
+  "checks": {
+    "branch_targets": [
+      110,
+      200,
+      300,
+      335,
+      385,
+      395,
+      400,
+      450,
+      500,
+      530,
+      600,
+      700,
+      750,
+      800,
+      850,
+      900
+    ],
+    "sound_data_bytes": 47,
+    "pattern_bytes": 276,
+    "reset_object_bytes": 29
+  },
+  "review": "Joined display wraps within numbered statements, including line 410 across columns. Preserved KB and KBD on line 205. Verified every numeric GOTO and GOSUB target, the 47 decimal sound bytes and all eight sprite offsets against the accompanying pattern dump."
+}
