@@ -150,3 +150,7 @@ The [interrupt and graphics examples](0002-graphics-interrupt.json) preserve the
 The [tutorial transcription](0002-tutorial.json) covers all 93 mapped regions on pages 73–85, including the author’s introduction, the four sections, all 25 tables and six numbered figures. The two-page character table retains the printed Hangul jamo and irregular code entries. The graphic-character table records the interior strokes of the twelve boxed symbols and links to the original shapes. The tutorial ends on page 85. The BIOS appendix resumes below the back-volume guide on page 87 and runs to page 103.
 
 The [BIOS appendix on pages 87–103](0002-bios.json) preserves all 818 numbered lines, including symbol definitions, object columns, comments and external references. Assembling the instructions with the printed external placeholders reproduced all 991 bytes from 085D through 0C3B. The [article package](0002.json) joins the appendix across 17 folios and keeps the tutorial diagrams and the final cartoon. Two independent builds matched across all 381 files.
+
+## Samsung and Hyosung advertisements on pages 1 and 7
+
+The [Samsung SPC-1000A advertisement](unlisted-001.json) preserves the dog and computer photograph, the bilingual grammar lesson on the screen, the 368,000 won price, two educational software offers and the audio adapter order details. The [Hyosung advertisement](unlisted-007.json) describes the PC-16000 and PC-8000. Both records include the printed dealer directories. Each region resolves to the original December page.
