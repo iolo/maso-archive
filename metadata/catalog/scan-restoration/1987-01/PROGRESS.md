@@ -175,3 +175,7 @@ The [technical support center notice](unlisted-051.json) preserves the POWER 580
 ## 기계어의 세계(4) : 캐리를 이용한 덧셈과 뺄셈, pages 59–63
 
 Checked all 76 address, byte and instruction rows in nine printed monitor listings. The carry and borrow table and diagrams retain the printed values, including the empty destination box on page 60. The question mark for opcode 38 on page 62 is part of the exercise. The [article receipt](0015.json) records a match across 264 files in two independent exports.
+
+## Royal Computer relocation notice, page 63
+
+The [notice](unlisted-063.json) preserves the move date, new address, phone numbers and Yeouido street map. Its source and evidence hashes and region bounds were checked.
