@@ -29,3 +29,7 @@ The entry form preserves the printed instructions and submission grid, along wit
 ## 애독자 설문지, page 18
 
 The questionnaire preserves its 59 article choices, seven preference rows and the remaining response fields. The annotated reference preserves the reader’s marks. The [article receipt](0007.json) records a match across 40 files in two independent exports.
+
+## 설문지 상품안내, pages 20–21
+
+The prize spread retains the entry terms and twenty captioned sponsor cells. The questionnaire drawing and the one-line programming contest have separate entry requirements. The [article receipt](0008.json) records a match across 40 files in two independent exports.
