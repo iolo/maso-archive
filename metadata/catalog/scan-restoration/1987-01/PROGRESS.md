@@ -59,3 +59,7 @@ The [page record](unlisted-240.json) preserves six signed editorial notes, the d
 ## 청계천 사람들, page 144
 
 The New Year market report preserves holiday hours, MSX and AT pricing, printer repairs and shop openings. It identifies the missing floor plan as the second edition and describes the changes since the first. The [article receipt](0030.json) records a match across 56 files in two independent exports.
+
+## 디버깅룸, page 143
+
+The corrections for December 1986 preserve all three RAM-card address ranges and the four replacement payroll lines, with the string-padding spacing noted in the review. The [article receipt](0029.json) records a match across 38 files in two independent exports.
