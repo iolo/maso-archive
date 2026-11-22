@@ -167,3 +167,7 @@ The arithmetic, branch, loop and return examples and two stack diagrams were che
 ## BDS-C(5) : 패키지 사용법(1), pages 52–58
 
 All five package descriptions, the three numbered listings and four terminal panels were compared with the scans. The downloadable listing retains the unclosed help call on page 56 and incomplete statements in the overlay example on page 57. The [observation receipt](0014-observations.json) identifies the mapped regions. The [article receipt](0014.json) records a match across 193 files in two independent exports.
+
+## Advertisements on pages 51 and 58
+
+The [technical support center notice](unlisted-051.json) preserves the POWER 5800 services, address and location map. The [winter course announcement](unlisted-058.json) preserves the school’s name change and all three courses. Both source checksums, evidence records and region bounds were verified.
