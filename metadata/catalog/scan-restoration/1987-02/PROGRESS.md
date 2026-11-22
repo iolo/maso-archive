@@ -163,3 +163,7 @@ Restored all 27 domestic news reports and four accompanying images. Page 106 end
 ## 신제품소개, pages 109–111
 
 Restored six product reports, including the Hangul/Hanja MS-DOS 3.2 announcement, the HP9000 workstation and the UNIPRO multilingual processor. Preserved the specifications, submission and product contacts, four product photographs, the UNIPRO keyboard chart and its multilingual output sample. The [article receipt](0015.json) records a match across 94 files in two independent exports.
+
+## 해외뉴스, pages 112–114
+
+Restored ten international reports, including the Lotus HAL add-on, early 386 machines and the proposed Apple IIgs DOS Boot board. Preserved five illustrations and transcribed the nine input and display rows of the SideKick calculation correction from page 114. The [article receipt](0016.json) records a match across 109 files in two independent exports.
