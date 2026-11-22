@@ -139,3 +139,7 @@ The [source map and OCR observations](0012-observations.json) cover 51 regions o
 ## 터보 프롤로그(6) : 윈도우와 그래픽 기능, pages 32–41
 
 The reviewed text includes all five numbered programs, both tables, the river-crossing example and the list-flattening quiz. The downloadable source retains the printed discrepancy between the piano listing and its frequency table. The [article receipt](0012.json) records a match across 201 files in two independent exports.
+
+## 정보지안내, 게시판, page 136
+
+The publication guide preserves four periodical notices and the correction to the dates of 대우컴퓨터뉴스. The bulletin identifies the postponed articles and the Apple and MSX programs offered on disk and tape. The [article receipt](0025.json) records a match across 52 files in two independent exports.
