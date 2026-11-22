@@ -203,3 +203,7 @@ The [Donghwa advertisement](unlisted-119.json) shares the closing Unix page. The
 ## 국내뉴스, pages 122–125
 
 The domestic news pages include the fourteen-row used-computer inventory, the announcements and equipment photographs, and the KCRC profile of 박성규 with ten selection committee members. The source gives conflicting admission counts and exhibition durations. The printed figures were preserved. The [article receipt](0021.json) records a match across 174 files in two independent exports.
+
+## 해외뉴스, pages 128–131
+
+The overseas news transcription follows the reports across all four pages, including the Farsight screen and the closing Toshiba laptop report. The article map distinguishes the bookstore advertisement on the last page. The [article receipt](0023.json) records a match across 152 files in two independent exports.
