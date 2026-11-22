@@ -13,3 +13,7 @@ The [partial article package](0016.json) preserves the title and printed startin
 ## Four January cover faces
 
 The [cover package](covers.json) preserves the painted 붓한자루 cover and the three advertisements for SKC disks, Hyosung computers and the Samsung SPC-3000. The cover date, price, model names, teaser lines and visible condition are linked to their positions on the original faces. Two independently generated cover exports matched across all eleven files.
+
+## Printed contents and department headings, scan 9
+
+The [contents transcription](contents-page.json) follows all three columns, including the protection section that continues at the top of the right column. All 41 printed starting folios agree with the catalog. The [eight heading records](headings.json) identify their children. The ten other green section labels, the feature illustration and the publication credits remain individually mapped on the contents page.
