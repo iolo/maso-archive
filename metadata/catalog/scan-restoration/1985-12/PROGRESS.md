@@ -26,6 +26,7 @@ The [source location survey](source-location-survey.json) accounts for all 270 n
 | [0007](0007.json) | 제2회 1라인 콘테스트 | Contents spread (scan 17) | Read the full contest announcement in the contents margin, including the November entry count and December 7 postmark deadline. | 16 |
 | [0004](0004.json) | 내가 컴퓨터로 무엇을 할 수 있겠습니까? | Supplement title on scan 17 | Partial. The contents panel preserves the title. The separately bound supplement body is absent from the supplied scans. | 12 |
 | [0005](0005.json) | 소트 알고리즘 | Supplement title on scan 17 | Partial. The contents panel preserves the title. The separately bound supplement body is absent from the supplied scans. | 12 |
+| [0006](0006.json) | 전산도서 가이드 | Supplement title on scan 17 | Partial. The contents panel preserves the title. The separately bound supplement body is absent from the supplied scans. | 12 |
 
 ## Article locations checked against the scans
 
