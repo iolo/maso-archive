@@ -27,6 +27,7 @@ The [inventory](inventory.json) pins four cover faces and 258 numbered pages to 
 | [0032](0032.json) | 과월호 안내 | 254–255 | Checked all fourteen monthly entries, three column continuations and the ordering panel against the September printing. | 84 |
 | [0026](0026.json) | 디버깅 룸 | 34–35 | Read the corrections for three earlier volumes. All 35 disassembly bytes match the MSX BASIC loader, whose DATA ends with an additional C9. | 106 |
 | [0040](0040.json) | 생명 II | 44–51 | Partial. All 154 dump checksums agree. Both dumps end early. Of 682 overlapping LIFE 2 bytes, 681 match the 407-line source. Line 244 and the dump differ at $1D80. | 203 |
+| [0027](0027.json) | 정보 레이다 | 165–167 | Read all nine news reports, the reporters club board, the SPC-1000A connector diagram, three product photographs and the sixteen CPC-1600 specifications. | 108 |
 
 ## Page ownership
 
