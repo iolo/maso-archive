@@ -307,3 +307,7 @@ Restored 박기홍’s MSX Turbo Pascal font editor and all six demonstration sc
 ## 시스템 콜을 쓰려면, pages 234–239
 
 Read six Turbo Pascal listings, rejoined both split procedures and checked the downloadable DirectoryDemo listing against the accepted blocks. The department notice on page 239 has its own record. The [article receipt](0048.json) records a match across 169 files in two independent exports.
+
+## Front advertising pages 1–8, 10–12, 14 and 19
+
+Verified all thirteen page references and their region coordinates. Pages 4–5 form one Shinseong spread comparing Apple and IBM peripherals. Pages 10–11 form one Soft Village spread. The remaining pages advertise Daewoo, GoldStar, Computer Town, HART, TriGem, 3M, Banpo and Daeun products. Each page has a separate evidence receipt. The records preserve selected labels and specifications with the original page available for review.
