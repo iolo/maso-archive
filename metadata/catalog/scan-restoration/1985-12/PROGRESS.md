@@ -200,3 +200,7 @@ The [machine-code transcription](0017-minidos.json) covers addresses 2000 throug
 The [operating guide](0017-guide.json) includes the speed comparison, both screens, the table of routines and the changes for a 40-track disk. The authors specify saving and moving 2,048 bytes. The printed dump contains a further 32 bytes beyond that range. The guide and the object listing preserve both ranges. All thirteen article pages now have source regions and raw OCR. Review of the numbered assembly source is underway.
 
 The [assembly transcription](0017-source.json) preserves all 751 numbered lines. Assembling the source at $B000 with ca65 reproduced all 1,673 initialized bytes. Five DS directives reserve another 374 bytes whose values can vary. The [article package](0017.json) passed independent rebuilds, and the downloadable listings matched the reviewed source and dump.
+
+## MSX block-breaking game, object listing on pages 128–129
+
+The [third listing](0045-object.json) preserves 1,088 consecutive bytes from C500 through C93F. All 136 printed row checksums agree. The final bytes include the key prompt displayed by the game. The BASIC loader, assembly source and tutorial remain under review.
