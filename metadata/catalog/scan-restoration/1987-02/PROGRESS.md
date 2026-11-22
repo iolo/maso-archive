@@ -127,3 +127,7 @@ Transcribed the BASIC, fixed-form Fortran and Pascal programs in their printed o
 ## 프로그램 공장 : 힙소팅의 세계, pages 53–61
 
 Restored the explanation, eight numbered diagrams, worked sorting trace, index tables, short procedures and the three previously transcribed listings. Verified all 15 inverse-index entries, the decreasing heap sizes and the sorted output. Compared the three listings with their reviewed panels, including fixed-form Fortran indentation. The article review identifies conflicting diagram labels and variable names in the printed examples. The [article receipt](0009.json) records a match across 226 files in two independent exports.
+
+## 프린터 스플러의 분석, explanation on pages 79–81
+
+Restored the explanation of all six routines, the three diagrams and the SSCC notice. The review preserves the printed spellings OHTIMZ and B.GENPNT. Checked the figure order, routine numbers, page checksums and region bounds. The sideways assembly listing and symbol index continue on pages 82–86. [Guide receipt](0010-guide.json)
