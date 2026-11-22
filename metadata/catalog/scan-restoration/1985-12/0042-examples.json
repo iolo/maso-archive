@@ -1,0 +1,12 @@
+{
+  "volume": "1985-12",
+  "article": "MACRO-80 어셈블러",
+  "source_lines": 93,
+  "sample_object_bytes": 46,
+  "emulated_console_examples": 2,
+  "evidence": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/listing-review/0042-examples.json",
+    "sha256": "d539a4babf2e413a21769125c4cf3d9fe20b7d207f778bf5f30c330c827ac09c",
+    "bytes": 5719
+  }
+}

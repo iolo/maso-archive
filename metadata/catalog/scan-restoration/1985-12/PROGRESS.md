@@ -184,3 +184,7 @@ The [Pascal lesson](0044.json) preserves the discussion of constants, variable t
 ## Catalogue and Bora Computer advertisement, pages 111–112
 
 The [back-volume catalogue](unlisted-111.json) covers September, October and November 1984. Each column preserves its titles, contributors and machine symbols. The [Bora Computer advertisement](unlisted-112.json) offers the first 100 buyers a 100,000 won discount and includes the two sales offices and a clip-out coupon. Both records resolve to the original scans.
+
+## MACRO-80 assembly examples, pages 69–72
+
+The [three source files](0042-examples.json) contain 93 printed lines. Assembling SAMPLE.MAC reproduced all 46 printed bytes, including the BDOS function call and the complete message. Running the sample and the two CONCAT modules on an emulated Z80 with a console test harness reproduced the messages in figures 11 and 13. The CONCAT check used one flat assembly. Figure 14 preserves the historical Link-80 session separately.
