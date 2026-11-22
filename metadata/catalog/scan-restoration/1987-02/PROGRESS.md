@@ -191,3 +191,7 @@ Restored the routine guide, 19-entry calling table and lists 1–3, including th
 ## 애플용 스프라이트 프로세서(2), pages 132–149
 
 Restored all 1,541 numbered lines of the Merlin source, its supporting programs and both 265-symbol indices. The main listing emits 3,142 bytes from $8700 through $9345. Its opcodes, operands, branch targets and data agree with the magazine dump when checked against the February correction on page 123. The review preserves the printed doubled X on line 682 and the short monitor-entry discrepancies. The [article receipt](0025.json) records a match across 229 files in two independent exports.
+
+## 원을 이용한 컴퓨터 그래픽(2), pages 150–152
+
+Restored all fourteen figures and all 27 lines of each BASIC listing for the Apple, MSX and IBM PC. The printed y equation uses cosine in its first term while all three listings use sine. The review notes preserve both readings. The [article receipt](0026.json) records a match across 99 files in two independent exports.

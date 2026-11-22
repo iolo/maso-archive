@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-02/packages/whole-issue/0026.json",
+    "sha256": "e2628b4dbfa8e914ed82053e2939a996f106c069482e9161e1a02ffc09f19905",
+    "bytes": 19732
+  },
+  "title": "원을 이용한 컴퓨터 그래픽(2)",
+  "toc_entry_id": "maso-1987-02-toc-0026",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0026/map.json",
+    "sha256": "12ce948f2418f914a34de657fd90150484e2f11f2603c87b8189c1313cc67d33",
+    "bytes": 14085
+  },
+  "reading": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0026/reading.json",
+    "sha256": "c07d3ddcd25c037cd3ff0da13e8a85bccc72c5fe0052ab1d64060ffefeffd58a",
+    "bytes": 23307
+  },
+  "native_manifest_sha256": "4f8735ef1049523f373fb2087b79fe3506e4da3243301c24266c2d1b057abbe7",
+  "independent_matching_files": 99,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "553539ec3238dec8bb64be756466258007a1862ba32758893f0d486a12fa08cc",
+    "bytes": 2164
+  }
+}

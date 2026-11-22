@@ -4,7 +4,7 @@ Updated 2026-11-23. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 ## February 1987 scan volume
 
-All 244 numbered scans and four covers passed checksum verification. The four covers, printed contents, twenty-two of 36 listed articles and supplementary material on 46 numbered pages have been restored. Pages 1–149 each have a restored article, contents page or supplementary record. The Turbo scheduler article includes four Pascal listings. It is marked partial because a save prompt ends mid-statement on page 99. [February restoration log](metadata/catalog/scan-restoration/1987-02/PROGRESS.md)
+All 244 numbered scans and four covers passed checksum verification. The four covers, printed contents, twenty-three of 36 listed articles and supplementary material on 46 numbered pages have been restored. Pages 1–152 each have a restored article, contents page or supplementary record. The Turbo scheduler article includes four Pascal listings. It is marked partial because a save prompt ends mid-statement on page 99. [February restoration log](metadata/catalog/scan-restoration/1987-02/PROGRESS.md)
 
 ## January 1987 scan volume
 
