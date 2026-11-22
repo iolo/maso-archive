@@ -179,3 +179,7 @@ Checked all 76 address, byte and instruction rows in nine printed monitor listin
 ## Royal Computer relocation notice, page 63
 
 The [notice](unlisted-063.json) preserves the move date, new address, phone numbers and Yeouido street map. Its source and evidence hashes and region bounds were checked.
+
+## 인터프리터 분석 : 실전 MSX(9) : MSX 인터프리터로의 접근(1), pages 107–109
+
+All six figures were checked, from the ROM map and circular keyboard buffer to the keyword and branch tables. The 25 hexadecimal rows on page 109 retain their printed addresses and sixteen bytes per row. The figure captions identify the pointed-to entries. The [article receipt](0017.json) records a match across 94 files in two independent exports.

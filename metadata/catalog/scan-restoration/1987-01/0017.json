@@ -1,0 +1,25 @@
+{
+  "article": {
+    "path": "archive/scans/1987-01/packages/whole-issue/0017.json",
+    "sha256": "7c48719e8c7260f256a4b79db4b9b97be857780aff3e6944ea7121ed30d85548",
+    "bytes": 20811
+  },
+  "title": "인터프리터 분석 : 실전 MSX(9) : MSX 인터프리터로의 접근(1)",
+  "toc_entry_id": "maso-1987-01-toc-0017",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0017/map.json",
+    "sha256": "de206ff801a915be427fbead2afe6aefe2f33cb2d01b03714075feaa4d2f3fb7",
+    "bytes": 11444
+  },
+  "reading": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0017/reading.json",
+    "sha256": "9ca852c42021d0b08c5c8117231bf3e019de793f893ce317a90e1f630dd873d8",
+    "bytes": 25633
+  },
+  "native_manifest_sha256": "1490d0428635be37df7b136d8cf0abe602085e8e57928919c7e5a085fab8274c",
+  "independent_matching_files": 94,
+  "verified_figures": 6,
+  "transcribed_hex_rows": 25
+}
