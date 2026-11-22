@@ -23,7 +23,7 @@ class ImageIssueTests(unittest.TestCase):
         self.root = r = Path(self.temporary.name)
         self.fixture()
 
-    def fixture(self, with_spine=False):
+    def fixture(self, with_spine=False, unlisted_kind='unlisted-form'):
         r = self.root
         self.inputs = base = r/'inputs'; base.mkdir()
         recipe_path = image_fixture.ImageSourceTests().fixture(r)
@@ -86,7 +86,7 @@ class ImageIssueTests(unittest.TestCase):
                 row.update(classification='selected-article-source',article_owners=[dict(toc_entry_id=toc_id,article_id=a['id'],
                     package_manifest=manifest,region_ids=[v['id'] for v in a['regions']])])
             elif p['source_index'] in (14,15):
-                kind='retained-alternative' if p['source_index']==15 else 'unlisted-form'
+                kind='retained-alternative' if p['source_index']==15 else unlisted_kind
                 row.update(classification=kind,visual_disposition=dict(source_index=p['source_index'],source_image=p['image'],
                     source_filename_number=None,reading_order=p['reading_order'],classification=kind,body_owner_toc_entry_id=None,
                     complete_text_transcription=False,printed_folio_observed=None,observed_label='Synthetic form or spine',
@@ -278,6 +278,16 @@ class ImageIssueTests(unittest.TestCase):
                 if name=='folio-type':form['visual_disposition']['printed_folio_observed']=241
                 if name=='missing-review':form['visual_disposition'].pop('review_evidence')
                 with self.assertRaises((ValueError,KeyError)):validate_accounting(l,t,s,a,p,c)
+
+    def test_unlisted_article_page_preserves_source_without_a_toc_identity(self):
+        self.root = self.root / 'unlisted-article-fixture'
+        self.root.mkdir()
+        self.fixture(with_spine=True, unlisted_kind='unlisted-article')
+        out = self.export()
+        package = check_export(out)
+        page = next(p for p in package['other_sources'] if p['classification'] == 'unlisted-article')
+        self.assertEqual((out / page['asset']['path']).read_bytes(), (self.inputs / 'form.jpg').read_bytes())
+        self.assertEqual([a['toc_entry_id'] for a in package['articles']], [self.toc[0]['id']])
 
     def test_reviewed_disposition_evidence_drift_rejected_before_export(self):
         self.spine_fixture()

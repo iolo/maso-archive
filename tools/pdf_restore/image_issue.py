@@ -22,7 +22,7 @@ from .inventory import ROOT, pin, write_json
 SCHEMA = ROOT / 'schemas/image-issue.schema.json'
 OTHER = {'advertisement', 'table-of-contents', 'unlisted-notice', 'section-divider', 'unlisted-form'}
 DISPOSITIONS_V2 = 'source-dispositions-v2'
-OTHER_V2 = OTHER | {'retained-alternative'}
+OTHER_V2 = OTHER | {'retained-alternative', 'unlisted-article'}
 LIMITATIONS = [
     'Complete means structural article/source accounting and reproducible native artifacts;human acceptance and character-perfect proofreading are not claimed.',
     'Article packages retain their own source ranges,exclusions,glyph alternatives,gaps and verification limits;original encoded bytes and execution remain unverified.',

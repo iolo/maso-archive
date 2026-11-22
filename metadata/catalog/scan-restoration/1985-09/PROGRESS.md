@@ -52,3 +52,7 @@ Compared seventeen September advertisements and notices against their August pri
 ## Bookshop advertisement on page 31
 
 The [Woosin technical bookshop advertisement](unlisted-031.json) includes ordering services, a street map, the address in Sewoon Arcade and the telephone number. It occupies the lower panel below the checksum guide.
+
+## Unlisted article support in the volume export
+
+Page 42 belongs to an article omitted from the printed contents. The volume builder now accepts an ordered source with the reviewed classification `unlisted-article`. A portable-export regression test checks that its original image survives the build and that it adds no invented identity to the table of contents. All twelve image-issue tests passed.
