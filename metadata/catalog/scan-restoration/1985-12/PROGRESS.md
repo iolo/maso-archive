@@ -45,6 +45,7 @@ The [source location survey](source-location-survey.json) accounts for all 270 n
 | [0047](0047.json) | 프로그램을 보호하는 법 | 36–39 | Five transcribed listings and two facsimile listings. The printed prose and code disagree on the reset address and the generated boot text. | 116 |
 | [0039](0039.json) | 스키경주 | 247–250 | All 173 BASIC lines, 18 course-data rows and nine 12-byte skier characters checked. Line 3 is unclear and the printed second-course offset disagrees with the data. | 86 |
 | [0040](0040.json) | ICE BLOCK | 251–256 | All 184 BASIC lines, diagrams, 96 sprite bytes and eleven boards preserved. The text promises twelve boards. Two starting positions differ between the figure and program. | 127 |
+| [0038](0038.json) | 빙고! 빙고! | 237–245 | Partial. All three printed listings, game instructions, key table and score example recovered. The cited HELLO loader is absent. | 151 |
 
 ## Article locations checked against the scans
 

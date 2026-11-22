@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-12/packages/whole-issue/0038.json",
+    "sha256": "3b8eac2b83057b652bad0147d9de2a5a6d192cede33dbfda7d0889d997521149",
+    "bytes": 37015
+  },
+  "title": "빙고! 빙고!",
+  "toc_entry_id": "maso-1985-12-toc-0038",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0038/map.json",
+    "sha256": "f27973772f9cf1550a916467b104211ba93b00ebe926f51d7afdc34b6461717a",
+    "bytes": 27955
+  },
+  "reading": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0038/reading.json",
+    "sha256": "d9579a222fc481f4b17bd9f951394150b861bd1aca0843ed805dc77bdbdf0cbc",
+    "bytes": 72865
+  },
+  "native_manifest_sha256": "a78bdfe789dd890b1abed8be2e45278e6bd4b500fb64aa6fe5bd2412423cf734",
+  "independent_matching_files": 151
+}
