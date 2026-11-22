@@ -98,7 +98,7 @@ The [listing index receipt](0002-listing-index.json) pins the 28 source scans an
 
 ## 붓한자루, Pascal lines 1–440 and 2586–2617
 
-The [transcription receipt](0002-listing-transcription.json) records nine visually checked panels and the editor’s note on page 106. Three curved arrows in the opening pages join detached fragments to their original lines. The note specifies the input column after the opening bracket in five Korean prompts and in the main command menu. The Korean error messages on pages 85–86 retain their text with approximate trailing spaces. The middle of the program and the article prose still need review.
+The [transcription receipt](0002-listing-transcription.json) records nine visually checked panels and the editor’s note on page 106. Three curved arrows in the opening pages join detached fragments to their original lines. The note specifies the input column after the opening bracket in five Korean prompts and in the directory drive prompt. The Korean error messages on pages 85–86 retain their text with approximate trailing spaces. The middle of the program and the article prose still need review.
 
 ## 붓한자루, guide and program source map
 
@@ -123,3 +123,7 @@ The [listing receipt](0002-listing-transcription.json) adds six panels. The two 
 ## 붓한자루, Pascal lines 1431–2090 on pages 96–101
 
 Twelve [reviewed panels](0002-listing-transcription.json) cover line joining, the insert and overwrite loops, tabs, indentation and line division. The page 99 overwrite test prints an upper bound of 225 where other character tests use 255. The transcription preserves that difference. Three curved arrows supply the ends of the move statements on pages 100–101. The reviewed tally is 2,122 of 2,617 printed rows.
+
+## 붓한자루, final Pascal transcription pass, pages 102–106
+
+The [numbered transcription](0002-listing-transcription.json) accounts for every printed line from 1 through 2617. The last nine outstanding panels contain the load, save, backup, directory, DOS shell and menu routines. Page 103 confirms the two adjacent Korean status strings referred to in the page 106 note. The drive prompt’s last opening bracket occupies column 28, as required by its input at column 29. Enlarging the scans recovered several faint characters. Line 2309 still ends inside its save message and line 2512 ends before its statement terminator. The exported article and listing are checked separately.

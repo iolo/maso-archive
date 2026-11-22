@@ -1,7 +1,7 @@
 {
   "volume": "1987-01",
   "title": "붓한자루",
-  "stage": "partial-program-transcription",
+  "stage": "all-printed-lines-reviewed-with-gaps",
   "panel_order": {
     "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/brush-line-index.json",
     "sha256": "340eeaa8f2e52183ff236239bd6ce2d364f52bfafadb39ca17c7387664bbe7f9",
@@ -427,6 +427,105 @@
       }
     },
     {
+      "page": 102,
+      "panel": "bottom",
+      "first": 2091,
+      "last": 2145,
+      "reading": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/brush-review/102-bottom.txt",
+        "sha256": "082107e909e8150d8623dc8b2c74e5d30501a19f55254629ab50899dbf55e048",
+        "bytes": 1228
+      }
+    },
+    {
+      "page": 102,
+      "panel": "top",
+      "first": 2146,
+      "last": 2200,
+      "reading": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/brush-review/102-top.txt",
+        "sha256": "285d81de00266e68c8515e2296b16da79b8b5f47cc379e8a5d0cce4927629dae",
+        "bytes": 1385
+      }
+    },
+    {
+      "page": 103,
+      "panel": "bottom",
+      "first": 2201,
+      "last": 2255,
+      "reading": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/brush-review/103-bottom.txt",
+        "sha256": "1e8c90d857829eb17203903ef7da70ce33daf78e127d2a5ac16b3170a411888f",
+        "bytes": 1501
+      }
+    },
+    {
+      "page": 103,
+      "panel": "top",
+      "first": 2256,
+      "last": 2310,
+      "reading": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/brush-review/103-top.txt",
+        "sha256": "48e261c37e39fab2fc3ff67e01fb45bc35a5f63aad0fa0a5561bbc206eee6e10",
+        "bytes": 1617
+      }
+    },
+    {
+      "page": 104,
+      "panel": "bottom",
+      "first": 2311,
+      "last": 2365,
+      "reading": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/brush-review/104-bottom.txt",
+        "sha256": "6f95f3c558cd07b80cb419a5b3b0ca4f903879ef68f6e90a80880fe9e3c2a0bb",
+        "bytes": 1325
+      }
+    },
+    {
+      "page": 104,
+      "panel": "top",
+      "first": 2366,
+      "last": 2420,
+      "reading": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/brush-review/104-top.txt",
+        "sha256": "b41b4a2c9820810962c0d524967da158991d81c70d5679b1a843e672a41b6e71",
+        "bytes": 1166
+      }
+    },
+    {
+      "page": 105,
+      "panel": "bottom",
+      "first": 2421,
+      "last": 2475,
+      "reading": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/brush-review/105-bottom.txt",
+        "sha256": "b4ecf5529b18eb49c82e3e0d9b33e0fcdc343933302d48e44d2c48fda11c7afe",
+        "bytes": 1329
+      }
+    },
+    {
+      "page": 105,
+      "panel": "top",
+      "first": 2476,
+      "last": 2530,
+      "reading": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/brush-review/105-top.txt",
+        "sha256": "35c60493ffad909615d475c85fb0431fa5ac715d6495249b915db879daf9723d",
+        "bytes": 1512
+      }
+    },
+    {
+      "page": 106,
+      "panel": "bottom",
+      "first": 2531,
+      "last": 2585,
+      "reading": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/brush-review/106-bottom.txt",
+        "sha256": "22db441dfabe4af7db7396f1e5afb5501ed0e06a78f92af15eaa8b29047cdeeb",
+        "bytes": 1399
+      }
+    },
+    {
       "page": 106,
       "panel": "top",
       "first": 2586,
@@ -450,11 +549,11 @@
     835,
     838
   ],
-  "reviewed_numbered_rows": 2122,
+  "reviewed_numbered_rows": 2617,
   "composition_note": {
     "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/brush-review/106-composition-note.json",
-    "sha256": "347ee60c3254a746729e189b1b8b549341e787c032e11e2b43160f008ea0de4d",
-    "bytes": 1187
+    "sha256": "ca9a67eb0663dc55c028005093e4006e3c24effe90b253c2237fc3f878e3c00e",
+    "bytes": 1213
   },
   "review": [
     "Each numbered row was compared visually with the rotated source. The tab after its number separates the printed margin from the Pascal text. Empty numbered rows are preserved.",
@@ -464,6 +563,8 @@
     "The fields on lines 912 and 934 begin in column 32 with room for 14 bytes, as directed on page 106. Spacing before the opening bracket follows the documented two-byte character width. The continuation arrow completes line 1014.",
     "The read and write prompts at lines 1157 and 1207 each reserve fourteen bytes beginning in column 32. Lines 1232–1252 contain the printer routine cited in the guide. Line 1299 dispatches block printing on the control-P branch.",
     "The overwrite test on line 1826 prints #225, though the insertion routine uses #255. Retained as printed. Arrows complete the length expressions on lines 1939, 1942 and 2086.",
+    "The page 103 listing confirms both Korean messages at 2248–2249. Lines 2205 and 2291 include their arrowed continuations. On line 2450 the final opening bracket occupies column 28, immediately before the drive input at column 29.",
+    "Line 2309 fades after 저장중. Line 2325 has no visible terminating semicolon. Page 105 is washed out at lines 2496, 2512, 2515–2517 and 2527. Figures 4–5 corroborate version 1.0 and the displayed Edit, Save and Change file words. Line 2512 retains the visible quote without reconstructed closing punctuation. The recurring replace_flag identifier completes its faint spelling at 2527.",
     "Whitespace and comment rules were normalized. The visible right padding in the Korean error-message literals on pages 85–86 is approximate. Printed spellings such as “definition fo key” and “msx_column” are retained."
   ]
 }
