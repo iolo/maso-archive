@@ -1,0 +1,46 @@
+{
+  "volume": "1985-12",
+  "pages": [
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103
+  ],
+  "source_lines": 818,
+  "assembly_check": {
+    "assembler": "Pasmo 0.5.3",
+    "origin": "085D",
+    "last_byte": "0C3B",
+    "bytes": 991,
+    "sha256": "23c48f19636a5623f2d9cf23a81fe422d4d49c494e09155679a752aeb7ec82ba",
+    "external_symbols": [
+      "CLRTXT",
+      "SETWRT",
+      "SETRD",
+      "LDIRMV",
+      "LDIRVM",
+      "SETWRD",
+      "BEEP",
+      "BREAKX"
+    ],
+    "method": "Compared the complete assembly with the object columns, decoding 16-bit words in little-endian order. TITLE and .Z80 are listing directives. External names use the printed zero placeholders and periods in hook names are rendered as underscores for the comparison."
+  },
+  "evidence": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/listing-review/0002-bios.json",
+    "sha256": "4a583085828da0095b225137041f4118fce769f36db998b62b6c7008f32340c0",
+    "bytes": 115354
+  }
+}

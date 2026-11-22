@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-12/packages/whole-issue/0002.json",
+    "sha256": "57d40f269e2c1f6b12c205985a7ad149d3460f1961e5893cf6615ded8da90028",
+    "bytes": 97090
+  },
+  "title": "MSX의 모든 것(6) : 회전 스크롤과 ESCAPE SEQUENCE",
+  "toc_entry_id": "maso-1985-12-toc-0002",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0002/map.json",
+    "sha256": "ce529bc38ec9d1da85fb13c6b329ec37b0de98f927329403f884089a8d57d1ca",
+    "bytes": 83589
+  },
+  "reading": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0002/reading.json",
+    "sha256": "731d4593b52a94b2cd95d11be06d9441e0ffdd4e241986783b840cdac04f3ed6",
+    "bytes": 167789
+  },
+  "native_manifest_sha256": "80c7754bf2f0815261be6dfd0fa25ea7abc5a6239d69951d61867928a2b496f7",
+  "independent_matching_files": 381
+}

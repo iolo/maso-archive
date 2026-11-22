@@ -46,6 +46,7 @@ The [source location survey](source-location-survey.json) accounts for all 270 n
 | [0039](0039.json) | 스키경주 | 247–250 | All 173 BASIC lines, 18 course-data rows and nine 12-byte skier characters checked. Line 3 is unclear and the printed second-course offset disagrees with the data. | 86 |
 | [0040](0040.json) | ICE BLOCK | 251–256 | All 184 BASIC lines, diagrams, 96 sprite bytes and eleven boards preserved. The text promises twelve boards. Two starting positions differ between the figure and program. | 127 |
 | [0038](0038.json) | 빙고! 빙고! | 237–245 | Partial. All three printed listings, game instructions, key table and score example recovered. The cited HELLO loader is absent. | 151 |
+| [0002](0002.json) | MSX의 모든 것(6) : 회전 스크롤과 ESCAPE SEQUENCE | 73–85, 87–103 | Partial. All 25 tutorial tables and the complete BIOS appendix are transcribed. All 991 appendix bytes reassemble. The two scrolling listings and the worked PSET figure disagree in print. | 381 |
 
 ## Article locations checked against the scans
 
