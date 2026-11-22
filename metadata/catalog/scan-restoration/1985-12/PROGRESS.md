@@ -10,3 +10,4 @@ The canonical contents queue contains 49 identities, including seven with child 
 
 | TOC | Catalog title | Pages | Review result | Rebuilt files |
 | --- | --- | --- | --- | ---: |
+| [0020](0020.json) | 편집자 노트 | 26 | Read the bilingual masthead and all four editorial paragraphs. Checked both column continuations and the three supplement titles. | 24 |

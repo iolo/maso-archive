@@ -4,7 +4,7 @@ Updated 2026-11-22. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 ## December 1985 scan volume
 
-The source inventory is verified. All 274 reference images are accounted for, including the contents and advertising spreads. The canonical queue has 49 entries. Article restoration and whole-volume verification remain in progress. [December restoration log](metadata/catalog/scan-restoration/1985-12/PROGRESS.md)
+The source inventory is verified. All 274 reference images are accounted for, including the contents and advertising spreads. The canonical queue has 49 entries. The first article package, 편집자 노트 on page 26, passed an independent rebuild. The remaining articles and cover-to-cover verification are pending. [December restoration log](metadata/catalog/scan-restoration/1985-12/PROGRESS.md)
 
 ## September 1985 scan volume
 
