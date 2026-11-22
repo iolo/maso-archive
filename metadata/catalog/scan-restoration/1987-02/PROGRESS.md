@@ -99,3 +99,7 @@ Restored the fourth installment of the programming-language survey, with six dia
 ## Hardware and retail advertisements, pages 2 and 6–8
 
 Harim advertises a February 1–28 sale and prints a national dealer directory. Computer Town gives its Sunday hours and membership terms. Korean Personal Computer Electronics prices the MSX bundle separately from its optional drives. The GoldStar advertisement lists five 5.25-inch models and two 3.5-inch models with their printed densities and capacities. Each record is bound to its February source page. [Harim](unlisted-002.json) · [Computer Town](unlisted-006.json) · [MSX bundle](unlisted-007.json) · [GoldStar](unlisted-008.json)
+
+## Front advertisements, pages 10–12 and 14–15
+
+Restored the Promate disk advertisement, four Royal computer configurations and four Kyung Ki card-reader models. The two-page Geulbang spread includes a software catalogue dated January 14 and the February 14 seminar announcement. The catalogue heading says 120, but the two columns contain 121 consecutive numbered products. All numbered pages from 1 through 35 now have reviewed contents, article or supplementary records. [Promate](unlisted-010.json) · [Royal](unlisted-011.json) · [Kyung Ki](unlisted-012.json) · [Geulbang catalogue](unlisted-014.json) · [Seminar and systems](unlisted-015.json)
