@@ -17,6 +17,7 @@ The canonical contents queue contains 49 identities, including seven with child 
 | [0024](0024.json) | 원고모집 | 42 | Read the pencil headline, submission instructions and return terms. Excluded the adjacent MLE III continuation. | 17 |
 | [0028](0028.json) | 소프트웨어 공모 | 201 | Read the full monthly contest notice and verified the judging weights, entry conditions and awards. | 25 |
 | [0049](0049.json) | MLE III | 41–42 | Partial. Read both listings and verified all 62 dump bytes. The keyboard table prints 05 for high-bit U and the machine-code loop contains inconsistent bytes. | 49 |
+| [0012](0012.json) | MSX 슬로트 모니터 | 166–167 | Joined the two-column BASIC listing. Checked all 31 machine-code bytes, the three load ranges, and the numeric branch targets. | 65 |
 
 ## Article locations checked against the scans
 

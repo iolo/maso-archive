@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-12/packages/whole-issue/0012.json",
+    "sha256": "b3d6cec9e5c7b5fb8368b0fc1c6788eadf79f6835d6aa068f6aab2eda85edee1",
+    "bytes": 14776
+  },
+  "title": "MSX 슬로트 모니터",
+  "toc_entry_id": "maso-1985-12-toc-0012",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0012/map.json",
+    "sha256": "b373be0cc5c4cc68c74da5c04f9052ea7a37c0a6e9373c0e1e82e5b5e081b160",
+    "bytes": 8635
+  },
+  "reading": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0012/reading.json",
+    "sha256": "4218cb3c30c36c8e097f67fecf7bc599829be3c8256b161be38c4f68f1ebc425",
+    "bytes": 13870
+  },
+  "native_manifest_sha256": "bd89347edcf2bbad93f312b7902c8408ee70986260ab088a95c9020c5fa5ac1d",
+  "independent_matching_files": 65
+}
