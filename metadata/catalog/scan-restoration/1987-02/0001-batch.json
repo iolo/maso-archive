@@ -1,0 +1,19 @@
+{
+  "volume": "1987-02",
+  "article": "maso-1987-02-toc-0001",
+  "pass_name": "MAKEASM.BAT listing",
+  "source_page": {
+    "path": "archive/scans/1987-02/pages/page-077.jpg",
+    "sha256": "26028adc388ca8834dc1d583871546009472cf0f054e7acd086c02de3a195a12",
+    "bytes": 7470457
+  },
+  "evidence": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/reviews/0001-batch.json",
+    "sha256": "ae332752f620f6a32f211a86c0435fc5b61644421ececcd44ac0d0dece56d911",
+    "bytes": 2021
+  },
+  "lines": 39,
+  "unresolved_printed_goto": [
+    "ASMFAIL"
+  ]
+}

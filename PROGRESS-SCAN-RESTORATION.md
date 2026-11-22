@@ -4,7 +4,7 @@ Updated 2026-11-23. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 ## February 1987 scan volume
 
-All 244 numbered scans and four covers passed checksum verification. The four covers, printed contents, nine of 36 listed articles and supplementary material on 25 numbered pages have been restored. The IBM PC feature has a separate transcription checkpoint for pages 65–67. [February restoration log](metadata/catalog/scan-restoration/1987-02/PROGRESS.md)
+All 244 numbered scans and four covers passed checksum verification. The four covers, printed contents, nine of 36 listed articles and supplementary material on 26 numbered pages have been restored. The IBM PC feature has a separate transcription checkpoint for pages 65–67 and a checked batch listing on page 77. [February restoration log](metadata/catalog/scan-restoration/1987-02/PROGRESS.md)
 
 ## January 1987 scan volume
 

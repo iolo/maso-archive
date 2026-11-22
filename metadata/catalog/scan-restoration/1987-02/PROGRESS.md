@@ -75,3 +75,7 @@ Page 240 contains six signed editorial notes, a 33-entry advertiser index and th
 ## IBM-PC용 램상주 프로그램의 제작, opening pages 65–67
 
 Transcribed the introduction, segment discussion and start of the interrupt explanation. Seven figures retain their source geometry and labels. Both address pairs in figure 2 resolve to 15A10H. The vector example in figure 6 resolves to FF6D4H. The feature continues on page 68. Its 13-page article package remains open. [Opening-page receipt](0001-opening.json)
+
+## MAKEASM.BAT, page 77
+
+Read the sideways batch listing separately from the upright advertisement below. The printed branch to ASMFAIL has no matching label. The label reads ASMFILE. The final two existence checks also differ from their deletion operands. These readings are preserved in the [batch listing](0001-batch.json). The [advertisement](unlisted-077.json) retains both cover photographs and the publisher’s subscription instructions. The NEWCLOCK assembly listing and the remaining feature prose still require review.
