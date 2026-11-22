@@ -1,0 +1,36 @@
+{
+  "volume": "1985-12",
+  "title": "디스어셈블러와 Styx 모니터 : 최우수상",
+  "scope": "Printed region map and listing boundaries. Transcription and byte verification pending.",
+  "source_images": 35,
+  "map": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0018/map.json",
+    "sha256": "d9559612c807fd8fabd30ae2ea87d26f4ead116a989ff0ce50c961709040fcd0",
+    "bytes": 69724
+  },
+  "listings": [
+    {
+      "number": 1,
+      "first_page": 210,
+      "last_page": 223,
+      "first_printed_line": 0,
+      "last_printed_line": 1340
+    },
+    {
+      "number": 2,
+      "first_page": 223,
+      "last_page": 226,
+      "first_printed_line": 0,
+      "last_printed_line": 278
+    },
+    {
+      "number": 3,
+      "first_page": 226,
+      "last_page": 236,
+      "first_printed_line": 0,
+      "last_printed_line": 1070
+    }
+  ],
+  "code_regions": 59,
+  "excluded_region": "Back-number panel below the final listing on page 236."
+}

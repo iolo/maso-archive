@@ -58,3 +58,7 @@ The [cover package](covers.json) keeps the front artwork and all three advertisi
 The [December title leaf](unlisted-025.json) identifies VOL.26 over a snow scene. Both sides of the detachable Christmas card are preserved. The [front](unlisted-269.json) invites readers to send it to someone who helped them with computing. The [mailing side](unlisted-270.json) carries the greeting and stamp box.
 
 The [subscription mailer](subscription-mailer.json) covers scans 271–272. The 17 mapped panels include the postal permit, giro slips, reader questionnaire, application and payment instructions. Both magazines cost 36,000 won per year on the December form. The application and rate box agree.
+
+## Disassembler and Styx monitor, pages 202–236
+
+The [article map](0018-mapping.json) locates the directions, figures and three assembly listings. Listing 1 runs from page 210 to 223 and ends at printed line 1340. Listing 2 crosses pages 223–226 and ends at 0278. Listing 3 runs from 226 to 236 and ends at 1070. The back-number panel on 236 belongs to entry 0027. The code and prose still require transcription and review.
