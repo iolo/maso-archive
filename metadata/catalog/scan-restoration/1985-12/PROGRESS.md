@@ -34,6 +34,7 @@ The [source location survey](source-location-survey.json) accounts for all 270 n
 | [0023](0023.json) | QA | 32–34 | Read all four signed questions and replies. Checked both arithmetic diagrams, eight stack entries, disk-write flowchart and MX-80 commands across page and column breaks. | 80 |
 | [0018](0018.json) | 디스어셈블러와 Styx 모니터 : 최우수상 | 202–236 | Partial. Read the illustrated command guide and all three listings. All 4,677 printed bytes reassemble. The separate EB7B–EDFD data range cited by the guide is absent from the listings. | 394 |
 | [0027](0027.json) | 과월호 안내 | 87, 103, 111, 159, 165, 236, 246 | Checked the ordering terms, all eighteen monthly lists and the circled platform marks. Widened crop boundaries to preserve the leading characters of adjacent columns. | 113 |
+| [0036](0036.json) | 신제품 소개 | 146–148 | Read the three supplier pages and retained all three product photographs. Checked terminal speeds, fourteen printer specification rows and both Hangul code counts on the OMNI-K board. | 95 |
 
 ## Article locations checked against the scans
 
@@ -88,4 +89,4 @@ The [Styx article package](0018.json) now includes the directions, illustrations
 
 ## Back-number notices, seven pages
 
-The [article map and OCR observations](0027-mapping.json) cover the seven panels on pages 87, 103, 111, 159, 165, 236 and 246. The columns list eighteen volumes from May 1984 through October 1985. The first panel also gives ordering terms. The neighboring articles and advertisements are excluded from the map. The monthly lists still need transcription and the article package still needs an independent rebuild.
+The [article map and OCR observations](0027-mapping.json) cover the seven panels on pages 87, 103, 111, 159, 165, 236 and 246. The columns list eighteen volumes from May 1984 through October 1985. The first panel also gives ordering terms. The neighboring articles and advertisements are excluded from the map. All eighteen monthly lists have since been transcribed. Two independent builds of the [back-number guide](0027.json) matched across 113 files.
