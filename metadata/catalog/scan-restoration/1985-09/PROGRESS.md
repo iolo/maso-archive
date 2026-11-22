@@ -43,3 +43,7 @@ The [title leaf](unlisted-025.json) identifies September as VOL.23. Both faces o
 ## Repeated advertisements and notices
 
 Compared seventeen September advertisements and notices against their August printings and mapped the corresponding regions to the September scans. These include the numbered front advertisements on pages 6–9, 12–14, 18 and 20, and the Daeun book catalog on page 250. Source-linked records also cover the school advertisement on page 60, manuscript calls on pages 118 and 242, software contest on page 179, Apple Writer book on page 191 and two dealer panels on pages 245 and 249.
+
+## Bookshop advertisement on page 31
+
+The [Woosin technical bookshop advertisement](unlisted-031.json) includes ordering services, a street map, the address in Sewoon Arcade and the telephone number. It occupies the lower panel below the checksum guide.
