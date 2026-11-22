@@ -151,3 +151,7 @@ All seven notices have source-linked descriptions and book covers, with contribu
 ## 신제품소개, pages 126–127
 
 The new-products listings preserve five product descriptions, four photographs, specifications and manufacturer contacts. The auction controller clock is recorded as 4 Hz, as printed. The [article receipt](0022.json) records a match across 76 files in two independent exports.
+
+## Dealer advertisements on pages 41, 138 and 139
+
+The [Byte Electronics panel](unlisted-041.json) occupies the right half of the final Turbo Prolog page. The [large Geukdong System advertisement](unlisted-138.json) gives room 505 and announces the move from room 1005. The [smaller panel opposite](unlisted-139.json) still prints room 1005. Both addresses are preserved as printed. All three page checksums and region bounds were verified.
