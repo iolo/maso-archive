@@ -231,3 +231,7 @@ The [Sewoon bookstore panel](unlisted-131.json) identifies the main shop and its
 ## Publisher catalogues on pages 132 and 134
 
 The [Crown catalogue](unlisted-132.json) preserves eight illustrated listings and seven shorter entries, including an MSX title in the APPLE II column. The [Seongandang catalogue](unlisted-134.json) preserves 24 book descriptions with their credits, lengths and prices. Both pages retain the publishers’ ordering details. The source hashes and all 45 region bounds were checked.
+
+## 원을 이용한 컴퓨터 그래픽(1), pages 162–166
+
+Two construction diagrams and twelve screen plots accompany three 27-line BASIC programs for Apple, MSX and IBM PC. The printed equations divide by B where all three listings divide by A. The GW-BASIC program also prints HYPOCLOID in its title string. These differences are preserved. The [article receipt](0033.json) records a match across 107 files in two independent exports.
