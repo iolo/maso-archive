@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-09/packages/whole-issue/0016.json",
+    "sha256": "9e8fb10730fef9e45e886f74fca0e8b736688d6f9f8898b0e9c824172dab2236",
+    "bytes": 16779
+  },
+  "title": "개량된 EPROM 라이터",
+  "toc_entry_id": "maso-1985-09-toc-0016",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-09/restoration/whole-issue/articles/0016/map.json",
+    "sha256": "7c4e5adddaa89e3d6034bb35e0cf669741662b528230aaa7e31d2079483e5081",
+    "bytes": 9890
+  },
+  "reading": {
+    "path": "archive/scans/1985-09/restoration/whole-issue/articles/0016/reading.json",
+    "sha256": "625702707ecfbec136b19b58c58a9ecc97a6b5fc3fe764c07b976effa6f948cf",
+    "bytes": 12722
+  },
+  "native_manifest_sha256": "9be017462ce68bb0e51dddc57dd588294d785645496cb6ffe0451266a069e83a",
+  "independent_matching_files": 74
+}
