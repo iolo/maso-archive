@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-12/packages/whole-issue/0008.json",
+    "sha256": "b8cd6c44ac030817555a583d45466eab27ab28196745f7931b5b5ff7aadd5aad",
+    "bytes": 59759
+  },
+  "title": "읽을거리 : 컴퓨터 문화의 풍속도 : 컴퓨터 유저그룹",
+  "toc_entry_id": "maso-1985-12-toc-0008",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0008/map.json",
+    "sha256": "1abc7895fc9fba3997a06b733a476a6ed621f8e8d0601dd8476710e6227f2fc1",
+    "bytes": 38165
+  },
+  "reading": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0008/reading.json",
+    "sha256": "69c0499e1d9d404675a9d4d722e1d46ef837d84227a8495bd558c987f4fe0630",
+    "bytes": 72515
+  },
+  "native_manifest_sha256": "09da07c33be9b7a750242535b7d5d0e6f2b215395daa52e3b89f39bc75983d61",
+  "independent_matching_files": 249
+}
