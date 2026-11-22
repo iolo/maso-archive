@@ -73,3 +73,5 @@ The [first and final listing pages](0018-listing-endpoints.json) have 119 transc
 Raw [OCR observations](0018-observations.json) are available for all 35 source images and all 59 code regions. The printed lines and bytes on the intervening pages still need checking against the original images.
 
 [Page 211](0018-listing-211.json) continues listing 1 with lines 0056–0157 and 246 contiguous object bytes. All four unnumbered byte rows belong to two printed strings. Their decoded text, including spaces, reads `;  Z80 TEXT MAKER V3.0`.
+
+[Listing 2](0018-listing-2.json) is transcribed across pages 223–226, including the change of listing midway down each end page. All 279 numbered source rows and eleven equates were checked. Assembling the transcribed instructions reproduced all 440 printed bytes from E9C3 through EB7A. Listings 1 and 3 and the article text are still in progress.
