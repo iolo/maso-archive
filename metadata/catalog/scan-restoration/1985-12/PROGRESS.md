@@ -32,6 +32,7 @@ The [source location survey](source-location-survey.json) accounts for all 270 n
 | [0011](0011.json) | MOVE DATA | 162–165 | Partial. Verified the 35-line listing, branch targets and ten-byte example. The prose and diagram disagree on the low pointer byte, and line 360 miscomputes the high byte for some addresses. | 83 |
 | [0043](0043.json) | 프로그램 공장 | 104–105 | Read the two BASIC examples, graph labels and all four deviation rows. Table 1 prints 0.129 for four draws while the printed formula gives 0.144. | 73 |
 | [0023](0023.json) | QA | 32–34 | Read all four signed questions and replies. Checked both arithmetic diagrams, eight stack entries, disk-write flowchart and MX-80 commands across page and column breaks. | 80 |
+| [0018](0018.json) | 디스어셈블러와 Styx 모니터 : 최우수상 | 202–236 | Partial. Read the illustrated command guide and all three listings. All 4,677 printed bytes reassemble. The separate EB7B–EDFD data range cited by the guide is absent from the listings. | 394 |
 
 ## Article locations checked against the scans
 
@@ -81,3 +82,5 @@ The [listing line index](0018-line-index.json) locates all 2,691 numbered lines 
 [Listing 1](0018-listing-1.json) spans pages 210–223. Assembling all 1,341 numbered lines together reproduced all 2,499 printed bytes from E000 through E9C2, including 41 continuation rows. The symbol definition on line 1262 resolves the damaged operand on page 210. The transcript preserves the open strings on lines 0399 and 0411 and records the delimiters supplied for assembly. Listing 3 and the surrounding article prose still require review.
 
 [Listing 3](0018-listing-3.json), the Styx Monitor for the SPC-1000, spans pages 226–236. Assembling all 1,071 numbered lines together reproduced the 1,738 printed bytes at F800 through FEC9. The review included its banner, author credit, monitor command table, register names, flag comments and 20 unnumbered object rows. All three listings are now transcribed and byte-checked. The illustrated directions on pages 202–210 and the full article package remain outstanding.
+
+The [Styx article package](0018.json) now includes the directions, illustrations and three listings on pages 202–236. Two builds matched across all 394 files. The listing download matches the three reviewed transcripts in order. The package is partial because the EB7B–EDFD data range cited by the directions follows the last disassembler byte and is absent from the printed listings. The review notes also preserve the GD960 startup example beside the F800 listing origin.
