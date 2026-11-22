@@ -107,3 +107,7 @@ Restored the Promate disk advertisement, four Royal computer configurations and 
 ## 터보 프롤로그(7) : 터보 프롤로그의 파일처리기능, pages 36–44
 
 Restored the six printed programs, two graphics tables and three diagrams. The listing download preserves the terminal character escapes. The review note records the incomplete serial-device label on page 39, the different mammal node identifiers in the text and diagram on page 43, and the type mismatch explained by the author on page 44. The [article receipt](0007.json) records a match across 278 files in two independent exports.
+
+## 동화컴퓨터 advertisement, lower half of page 52
+
+Recorded the HEAD-16X, HEAD-16A and HEAD-II model names, the shop and software contacts, the services offered and the payment marks. Verified the source checksum and the eight panel regions against page 52. The ASM/FORTH article ends above the advertisement. [Page 52 receipt](unlisted-052.json)
