@@ -271,3 +271,7 @@ Restored all nine sections, the peripheral diagram, five display modes, alignmen
 ## 취재 : 소프트웨어를 찾아서(1) : 병원관리 소프트웨어 개발현장, pages 194–199
 
 Restored the six-page report, its five supplier profiles, the hospital systems diagrams and nine numerical tables. The opening headline reads 개발현황. Three printed totals differ from the sums of their categories. On page 194 the printed total is 12,963 and the categories sum to 12,961. On page 196 the figures are 156 and 147, and on page 199 they are 41 and 40. The article preserves the original figures with a review note. The [article receipt](0041.json) records a match across 222 files in two independent exports.
+
+## Full-page advertisements on pages 200, 206 and 217
+
+The [Kukje Electronics advertisement](unlisted-200.json) preserves the AT and XT specification columns. The [Miseong Electronics advertisement](unlisted-206.json) shows the ATOM video game kit and its controllers. The [Korea Computer Academy advertisement](unlisted-217.json) identifies the certification classes, application method and contact address. Confirmed the three original page pins and all twenty region boundaries.
