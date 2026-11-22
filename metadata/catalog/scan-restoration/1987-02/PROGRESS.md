@@ -83,3 +83,11 @@ Read the sideways batch listing separately from the upright advertisement below.
 ## IBM PC feature, pages 68–71
 
 The interrupt reference and NEWCLOCK guide have 25 transcribed regions. They include the DOS function table, the side-by-side memory diagrams, the resident program skeleton and the keyboard status byte. The two set bits correspond to Alt and left Shift. Figure 12 uses THE_PROG, while the explanation also uses THE_PROC. The assembler printout on pages 72–76 remains in progress. [Guide receipt](0001-guide.json)
+
+## Sunday computer shop advertisement, page 73
+
+Restored the trade-in offer and contact information for the Seoul and Busan shops in the lower panel. The upper panel contains the clock listing. [Advertisement receipt](unlisted-073.json)
+
+## 특집 : IBM-PC용 램상주 프로그램의 제작, pages 65–77
+
+The transcription includes the guide, twelve numbered figures, keyboard status diagram, assembler printout and batch file. Listing rows 2–365 remain in their printed order. The five printed messages match their hexadecimal bytes, and the instruction sizes account for the full range from 01F7h to 0374h. The assembler reports zero warning and severe errors. The batch file retains its printed ASMFAIL/ASMFILE discrepancy. The [article receipt](0001.json) records a match across 179 files in two independent exports.

@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-02/packages/whole-issue/0001.json",
+    "sha256": "f5e60cecac2e71c70930b518e107f1442cb90904a74e1450898227d65542f3fe",
+    "bytes": 43677
+  },
+  "title": "특집 : IBM-PC용 램상주 프로그램의 제작",
+  "toc_entry_id": "maso-1987-02-toc-0001",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0001/map.json",
+    "sha256": "d255a00740266014c58affab3a70e2168b63f7153f4531792eef39241bb84d9c",
+    "bytes": 32818
+  },
+  "reading": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0001/reading.json",
+    "sha256": "9f06da96f7af78705a2c3605d7a029830d24027fdf7c89088e6f2501e89352db",
+    "bytes": 98353
+  },
+  "native_manifest_sha256": "c1b1627be0069be6dd3cbdabf0797113cadcb994e7a37127fd98a9ca5476e67e",
+  "independent_matching_files": 179,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "9c24834b73186f1c2fee4d8d70c5b17ffa0a1a73867cd3f2c631304045371b16",
+    "bytes": 17516
+  }
+}
