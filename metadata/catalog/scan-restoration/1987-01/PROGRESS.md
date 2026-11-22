@@ -55,3 +55,7 @@ Both versions of the Turbo Pascal department notice have been transcribed. The [
 ## 편집후기 and 광고색인표, page 240
 
 The [page record](unlisted-240.json) preserves six signed editorial notes, the desk cartoon and all 31 rows of the advertiser index. The note signed 도 continues at the top of the second column. Cover references retain their printed labels, and both advertisers listed for page 145 have individual rows. The evidence and reference checksums and all 42 region bounds passed verification.
+
+## 청계천 사람들, page 144
+
+The New Year market report preserves holiday hours, MSX and AT pricing, printer repairs and shop openings. It identifies the missing floor plan as the second edition and describes the changes since the first. The [article receipt](0030.json) records a match across 56 files in two independent exports.
