@@ -30,6 +30,7 @@ The [inventory](inventory.json) pins four cover faces and 258 numbered pages to 
 | [0027](0027.json) | 정보 레이다 | 165–167 | Read all nine news reports, the reporters club board, the SPC-1000A connector diagram, three product photographs and the sixteen CPC-1600 specifications. | 108 |
 | [0007](0007.json) | 컴퓨터활용 ABC | 109–113 | Read all 46 character comparisons, the ASCII matrix and 32 control-key rows. Checked the BASIC DATA against the pictured output and retained the printed encoding discrepancies. | 88 |
 | [0008](0008.json) | PLAY 정복 | 114–118 | Restored the MSX music lesson, the notated examples, envelope diagrams, siren and three-voice round. Checked the wrapped music strings and the alternate envelope settings. | 145 |
+| [0003](0003.json) | 여름특별컬럼 : 로드런너 III | 180–191 | Restored all 25 numbered puzzles and 115 diagrams. The opener promises twenty puzzles. Both exports matched across 547 files. | 547 |
 
 ## Page ownership
 
