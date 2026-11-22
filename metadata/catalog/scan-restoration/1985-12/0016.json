@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-12/packages/whole-issue/0016.json",
+    "sha256": "e76a0b282f094a1494bbf5a40343858eca8f595826636aeda2d034fd51257a3c",
+    "bytes": 19295
+  },
+  "title": "MSX 연속포크",
+  "toc_entry_id": "maso-1985-12-toc-0016",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0016/map.json",
+    "sha256": "12a540146cce265fbea4811f14ac18facfc8cd504d383c844554235de7400c01",
+    "bytes": 13526
+  },
+  "reading": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0016/reading.json",
+    "sha256": "e7387c82e4e06ee1249c4cdd304e9ecf4ee670faefd5ec0cbb95dd588b27c8fc",
+    "bytes": 16520
+  },
+  "native_manifest_sha256": "0e8f25c41fa4e2968e687784a98607ea6accd830251f836c9222eaf7787ce3c1",
+  "independent_matching_files": 87
+}
