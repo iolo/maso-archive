@@ -8,7 +8,7 @@ The [January restoration log](metadata/catalog/scan-restoration/1987-01/PROGRESS
 
 Twelve of the 41 listed articles have verified packages. Ten are readable. Two are partial because print is obscured in the contest guide and the Sewoon floor plan is missing. Restoration records also cover the four cover faces, printed contents and twelve unlisted pages, including the afterword and subscription forms. The source-location survey covers all 240 supplied numbered pages.
 
-Work on 붓한자루 has reached the Pascal listing on pages 79–106. The first and last printed line numbers establish the order of all 48 panels. Transcription and review of this article are in progress.
+The seven-page user guide for 붓한자루 has a reviewed transcription. The Pascal listing on pages 79–106 has 2,617 numbered lines. Lines 1–1100 and 2586–2617 have been checked against the scans. Ten help-message statements end at the print boundary on page 90. The help screens on page 75 preserve their displayed wording. [Guide receipt](metadata/catalog/scan-restoration/1987-01/0002-guide.json) · [Listing receipt](metadata/catalog/scan-restoration/1987-01/0002-listing-transcription.json)
 
 ## December 1985 scan volume
 

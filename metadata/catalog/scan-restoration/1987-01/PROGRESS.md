@@ -111,3 +111,7 @@ The [guide receipt](0002-guide.json) covers the original article text and illust
 ## 붓한자루, Pascal lines 441–770 on pages 87–89
 
 Six more [listing panels](0002-listing-transcription.json) now have reviewed readings. They cover DOS filenames and the editor’s display, deletion and navigation routines. Three continuation arrows complete lines 473, 602 and 663. In the first Korean input prompt, the bracket is in column 9 and the field starts in column 10, matching the call on line 653 and the page 106 instruction. The reviewed tally is 802 of 2,617 printed lines.
+
+## 붓한자루, Pascal lines 771–1100 on pages 90–92
+
+The [listing transcription](0002-listing-transcription.json) now covers 21 panels and 1,132 numbered lines. Ten help-message statements on page 90 run into the divider or outside frame. Comparison with both help screens in figure 7 confirms the displayed strings, while the closing Pascal punctuation is missing from the listing. On page 91 the two fourteen-byte search fields start in column 32, as required by their input calls. The middle panels from line 1101 to 2585 still require transcription and review.
