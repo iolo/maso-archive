@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-01/packages/whole-issue/0049.json",
+    "sha256": "713209d6468f798f1f9f8137d862b87c82a674ed21a877627b7163e4f6e2dd8b",
+    "bytes": 21900
+  },
+  "title": "터보 폰트 에디터",
+  "toc_entry_id": "maso-1987-01-toc-0049",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0049/map.json",
+    "sha256": "fc97045febdff145ab8a2c9170a2ebf9a313c7dcc4d73a166dfbfd901faa3bbb",
+    "bytes": 17316
+  },
+  "reading": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0049/reading.json",
+    "sha256": "22140f6f544077a36e115f9cefcb24722450302a656a27e7b9c582f14069c98d",
+    "bytes": 43269
+  },
+  "native_manifest_sha256": "0f91b2ed5b8f1e7c649672d385ed98e011e106de097638ec4325b65adb712932",
+  "independent_matching_files": 96,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "6c27cd81030d7972440c3ebe076c17fda4701c4b992ff350902ef57f6d661a0d",
+    "bytes": 9858
+  }
+}

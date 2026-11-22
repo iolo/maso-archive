@@ -299,3 +299,7 @@ Restored 이기성’s conversion guide and five paired BASIC examples. Table 1 
 ## 스프레드시트 : 실무자를 위한 1-2-3활용 : 매출 계획표, pages 218–223
 
 Restored 이홍철’s Lotus 1-2-3 tutorial, its worksheet keystrokes and six worksheet figures. Checked the two branch reports and combined report cell by cell in Figure 1, including their printed percentages. The intermediate figures retain the displayed ERR cells. The two methods for combining branches, range names, and macro registration commands are present. The [article receipt](0045.json) records a match across 147 files in two independent exports.
+
+## 터보 폰트 에디터, pages 229–233
+
+Restored 박기홍’s MSX Turbo Pascal font editor and all six demonstration screens. Joined the five program panels, following the arrows for displaced source fragments on page 232 and turning the final listing on page 233. Preserved the printed byte/mnemonic disagreement in the hardcopy routine and recorded the two faint identifier readings in the review. The [article receipt](0049.json) records a match across 96 files in two independent exports.
