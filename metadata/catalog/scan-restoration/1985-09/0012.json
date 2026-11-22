@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-09/packages/whole-issue/0012.json",
+    "sha256": "505afbe26f430e1708e84e9b248d845212bcf95592da940e43a3cea90d01b030",
+    "bytes": 39445
+  },
+  "title": "유틸리티 : 네바다에디터",
+  "toc_entry_id": "maso-1985-09-toc-0012",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-09/restoration/whole-issue/articles/0012/map.json",
+    "sha256": "998b18276b0bf17f667fb6bf812dcf56806117b8589192eaf79d0daf3b7645da",
+    "bytes": 29184
+  },
+  "reading": {
+    "path": "archive/scans/1985-09/restoration/whole-issue/articles/0012/reading.json",
+    "sha256": "71565528b92ce2ed9a1a92ce5241673b4ca0eebace97bd3b8f7f77e5790936ed",
+    "bytes": 50038
+  },
+  "native_manifest_sha256": "ae7e61b3ef0c843e79100af31ed70e58a4f07a1a9b1e32bc8d86cdbcd6e1f30c",
+  "independent_matching_files": 179
+}

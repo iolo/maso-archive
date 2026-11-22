@@ -32,6 +32,7 @@ The [inventory](inventory.json) pins four cover faces and 258 numbered pages to 
 | [0008](0008.json) | PLAY 정복 | 114–118 | Restored the MSX music lesson, the notated examples, envelope diagrams, siren and three-voice round. Checked the wrapped music strings and the alternate envelope settings. | 145 |
 | [0003](0003.json) | 여름특별컬럼 : 로드런너 III | 180–191 | Restored all 25 numbered puzzles and 115 diagrams. The opener promises twenty puzzles. Both exports matched across 547 files. | 547 |
 | [0014](0014.json) | 읽을거리 : 통신이라는 입장에서 본 공장자동화 | 119–125 | Read the translated William Taylor article, its opening illustration and all five numbered diagrams. Checked the controller 432 example and retained the printed MRP expansion. | 122 |
+| [0012](0012.json) | 유틸리티 : 네바다에디터 | 126–132 | Restored all five sections of the Nevada Editor tutorial and its terminal prompts. Checked the key assignments and both replacements. The lyric-based example documents survive as figures. | 179 |
 
 ## Page ownership
 
