@@ -114,8 +114,25 @@ The [visual disposition receipt](unlisted-dispositions.json) covers all 37 numbe
 
 ## September MSX feature mapping pass, pages 62–91
 
-The [source map and observation receipt](0001-map.json) accounts for all 30 pages of 심규석’s 특집·MSX의 모든것. It records 123 regions and identifies the separately restored slogan competition on page 91. The first transcription pass covers pages 62–73. The Qnix ROM dump supplies 624 consecutive bytes at 8000H–826FH. Forty-nine address and opcode pairs from the separately printed explanations match that dump. All 109 BASIC line numbers for the dump utility are present, including five lines printed between the two halves of line 220. The article package and its independent rebuild are still pending.
+The [source map and observation receipt](0001-map.json) accounts for all 30 pages of 심규석’s 특집·MSX의 모든것. It records 123 regions and identifies the separately restored slogan competition on page 91. The first transcription pass covers pages 62–73. The Qnix ROM dump supplies 624 consecutive bytes at 8000H–826FH. Forty-nine address and opcode pairs from the separately printed explanations match that dump. All 109 BASIC line numbers for the dump utility are present, including five lines printed between the two halves of line 220. The [subsequent article receipt](0001.json) covers the full feature through page 91.
 
 ## September volume assembly
 
 The [assembly receipt](volume-assembly.json) records the selection of 37 verified article packages and four covers. All 43 contents identities resolve to articles or one of six department headings. Of the 258 numbered pages, 221 belong to at least one listed article and 37 have separate dispositions. Both owners of page 256 retain their own regions. The volume accounting includes the original contents transcription and 51 supplementary readings. These include the unlisted TIPS articles on page 39 and pages 41–42, with the latter’s character table and BASIC listing.
+
+## September 1985 volume verification
+
+Restoration of the supplied September 1985 volume is complete from front cover to back cover. All 258 numbered pages and four cover faces have source records. Its 43 contents entries resolve to 37 articles and six headings. Thirty-five articles are readable. [생명 II, pages 44–51](0040.json) is partial because both printed dumps end early. [수치 해석(3), pages 98–108](0006.json) is partial because the printed Fortran examples have gaps. Their available listings, test results and review notes are preserved.
+
+The export includes the contents and 51 supplementary transcriptions with 334 mapped regions. Both unlisted TIPS articles are present in the source accounting. The character table on page 42 has all 256 codes, and its 19-line listing matches the two source columns. A separate reading preserves the MSX color article on page 39.
+
+Two independent volume builds matched byte for byte across 5,396 files, including the manifest. The second build used freshly rebuilt packages for all 37 articles and the cover set. All 20 article listing downloads matched their reviewed code. The portable export passed verification with repository access restricted to the export and the two installed article schemas. All 89 image-restoration tests passed. The [volume receipt](../1985-09-whole-issue.json) pins the durable recipe and verification evidence.
+
+To reproduce the data export locally, choose a fresh output directory.
+
+```sh
+export PYTHONPATH=.:src
+python3 -m tools.pdf_restore.page_issue archive/scans/1985-09/packages/issue/selection.json
+python3 -m tools.pdf_restore.image_issue --recipe archive/scans/1985-09/packages/issue/recipe.json --output work/scan-restoration/1985-09-whole/fresh-volume
+python3 -m tools.pdf_restore.image_issue --check --output work/scan-restoration/1985-09-whole/fresh-volume
+```
