@@ -115,3 +115,7 @@ The [visual disposition receipt](unlisted-dispositions.json) covers all 37 numbe
 ## September MSX feature mapping pass, pages 62–91
 
 The [source map and observation receipt](0001-map.json) accounts for all 30 pages of 심규석’s 특집·MSX의 모든것. It records 123 regions and identifies the separately restored slogan competition on page 91. The first transcription pass covers pages 62–73. The Qnix ROM dump supplies 624 consecutive bytes at 8000H–826FH. Forty-nine address and opcode pairs from the separately printed explanations match that dump. All 109 BASIC line numbers for the dump utility are present, including five lines printed between the two halves of line 220. The article package and its independent rebuild are still pending.
+
+## September volume assembly
+
+The [assembly receipt](volume-assembly.json) records the selection of 37 verified article packages and four covers. All 43 contents identities resolve to articles or one of six department headings. Of the 258 numbered pages, 221 belong to at least one listed article and 37 have separate dispositions. Both owners of page 256 retain their own regions. The volume accounting includes the original contents transcription and 51 supplementary readings. These include the unlisted TIPS articles on page 39 and pages 41–42, with the latter’s character table and BASIC listing.
