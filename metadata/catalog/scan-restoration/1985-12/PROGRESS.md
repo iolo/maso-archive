@@ -16,6 +16,7 @@ The canonical contents queue contains 49 identities, including seven with child 
 | [0016](0016.json) | MSX 연속포크 | 186–187 | Verified the eight-value test, all 19 NPOKE and 16 MOVE bytes, and both relative branches. Line 160 prints INC BE where the diagram gives INC DE. | 87 |
 | [0024](0024.json) | 원고모집 | 42 | Read the pencil headline, submission instructions and return terms. Excluded the adjacent MLE III continuation. | 17 |
 | [0028](0028.json) | 소프트웨어 공모 | 201 | Read the full monthly contest notice and verified the judging weights, entry conditions and awards. | 25 |
+| [0049](0049.json) | MLE III | 41–42 | Partial. Read both listings and verified all 62 dump bytes. The keyboard table prints 05 for high-bit U and the machine-code loop contains inconsistent bytes. | 49 |
 
 ## Article locations checked against the scans
 

@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-12/packages/whole-issue/0049.json",
+    "sha256": "118c34b763109724768fe2c48d85fcce06f538975cf0199ba6579ca3afed9243",
+    "bytes": 11147
+  },
+  "title": "MLE III",
+  "toc_entry_id": "maso-1985-12-toc-0049",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0049/map.json",
+    "sha256": "da5680ec6494398f52e2567e06d4b0bcb14663b5b917bbf77f47b6cb29c22c06",
+    "bytes": 8640
+  },
+  "reading": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0049/reading.json",
+    "sha256": "5e34da3e0f1de4861fb71ec4fbbe4570c53dc1cca3fbfc268b707bcec7a007ce",
+    "bytes": 11102
+  },
+  "native_manifest_sha256": "ee5fc42a3ff19151d68e364989afb0e51d5e9ebd8c7a535290717617e43ec8e3",
+  "independent_matching_files": 49
+}
