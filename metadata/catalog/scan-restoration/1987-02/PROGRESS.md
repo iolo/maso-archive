@@ -155,3 +155,7 @@ Preserved the notice to contributors and the three titles advertised on the Febr
 ## 터보광 : 터보 일정관리, pages 94–103
 
 Restored all four Pascal listings across 12 printed panels and checked the download against their 766 numbered source lines. Verified the procedure ranges, the include directive and the handwritten placement marks for lines 256 and 270 of MSCHED.PAS. The article is partial because TTABLE.PAS line 178 ends after the question mark in the save prompt. Its visible characters and the separate full prompt on line 200 are preserved. The [article receipt](0012.json) records a match across 151 files in two independent exports.
+
+## 국내뉴스, pages 105–108
+
+Restored all 27 domestic news reports and four accompanying images. Page 106 ends a software-import sentence at 늘었 and prints the US company name as Vendex Paicfic Inc. in the Samsung export report. Both readings were checked against the scan. The boxed publisher bulletin on page 108 has its own record. The [article receipt](0014.json) records a match across 192 files in two independent exports.
