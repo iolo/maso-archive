@@ -235,3 +235,7 @@ The [Crown catalogue](unlisted-132.json) preserves eight illustrated listings an
 ## 원을 이용한 컴퓨터 그래픽(1), pages 162–166
 
 Two construction diagrams and twelve screen plots accompany three 27-line BASIC programs for Apple, MSX and IBM PC. The printed equations divide by B where all three listings divide by A. The GW-BASIC program also prints HYPOCLOID in its title string. These differences are preserved. The [article receipt](0033.json) records a match across 107 files in two independent exports.
+
+## Academy, monitor manufacturer and contributor notices on pages 166, 168 and 179
+
+The [Yeouido academy panel](unlisted-166.json) records the opening date and the four January BASIC classes. The [Bomun Electronics advertisement](unlisted-168.json) retains the product labels, illustrations and telex and fax contacts. A separate [contributor notice](unlisted-179.json) appears beside the RAM-card article. All three sets of source references and region bounds passed verification.
