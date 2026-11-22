@@ -27,3 +27,7 @@ All 36 listed articles have identifiable body pages. The book notices continue o
 ## 기계어의 세계(5) : 좌회전 명령, pages 26–27
 
 Both shift diagrams, the worked sums and all 35 monitor instructions were checked. The addresses and byte encodings cover $0300 through $0357 without a gap. Evaluating that transcription gave the printed product $0762. The second diagram retains its printed $361 and $360 labels. The [article receipt](0005.json) records a match across 110 files in two independent exports.
+
+## 캐드 : 오토캐드를 써보자, pages 130–131
+
+The transcription covers the five subsections, the six planned future installments and all fifteen features under ADE I–III. Four photographs are individually mapped to the scan. The [article receipt](0023.json) records a match across 80 files in two independent exports.
