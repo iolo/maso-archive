@@ -15,3 +15,7 @@ Transcribed the three contents columns, publication credits and the differing ma
 ## 편집자 노트, page 13
 
 The editorial discusses the arrival of the 386 PC, uses of 8-bit and 16-bit computers, Turbo Pascal and the reader survey. All four paragraphs and the photograph are tied to the original page. The printed wording 수평적인 사고 is preserved. [Editorial receipt](unlisted-013.json)
+
+## 쉬운 베이직(1) : 변수와 문자열, pages 17–20
+
+Transcribed the introductory lesson and the IBM PC, MSX and Apple versions of the keyboard game. The three listings have 71, 71 and 74 numbered lines. Each printed numeric branch target resolves within its own listing. Each platform retains its own annotations, key handling and display coordinates. The [article receipt](0003.json) records a match across 85 files in two independent exports.

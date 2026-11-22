@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-02/packages/whole-issue/0003.json",
+    "sha256": "ad4710635f97648fb614fb71bc8efc46bfab1ae75aaea48d19ea8355345970b6",
+    "bytes": 20409
+  },
+  "title": "쉬운 베이직(1) : 변수와 문자열",
+  "toc_entry_id": "maso-1987-02-toc-0003",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0003/map.json",
+    "sha256": "1e3623c0fd7e65b8789e48f78f7377f23d4f80f0ab3a80709402c228691ff948",
+    "bytes": 11672
+  },
+  "reading": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0003/reading.json",
+    "sha256": "652f1c836a37d89cb28a075efff649db65c0dd842e4539abd7bcf55569340c2c",
+    "bytes": 38715
+  },
+  "native_manifest_sha256": "ab2e08fc0867d79a4dac175d5da4ad22efa3a0b5ef0a29bcb542d8219adda2a0",
+  "independent_matching_files": 85,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "a5c79e1003c157734dac345924af74fcae1b0de78e758eb39412faa5d7740426",
+    "bytes": 5537
+  }
+}
