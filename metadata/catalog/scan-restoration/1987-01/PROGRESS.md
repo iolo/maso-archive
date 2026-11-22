@@ -131,3 +131,7 @@ The [numbered transcription](0002-listing-transcription.json) accounts for every
 ## 붓한자루, pages 69–75 and 79–106
 
 The seven-page guide, 48-panel Pascal transcription and editor’s Korean input note are source-linked. The listing download has one line per printed row. The article is partial because several text literals and statement endings are lost in print. The [article receipt](0002.json) records a match across 370 files in two independent exports.
+
+## Turbo Prolog tutorial, pages 32–41
+
+The [source map and OCR observations](0012-observations.json) cover 51 regions on ten pages. The Byte Electronics advertisement shares page 41. The [program transcription](0012-examples.json) preserves all five numbered listings, the two tables and the river-crossing clauses. Table 2 assigns D to 165 Hz, but the piano listing skips D and falls through to 5000 Hz. The prose review is in progress.

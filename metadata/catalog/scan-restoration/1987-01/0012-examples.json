@@ -1,0 +1,25 @@
+{
+  "volume": "1987-01",
+  "stage": "five-printed-programs-transcribed",
+  "transcription": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/prolog-examples.txt",
+    "sha256": "48a314da929cfecc8dff954984d5c9e7f081cf52c86e3e2cf89eed1a42904079",
+    "bytes": 4469
+  },
+  "map": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0012/map.json",
+    "sha256": "d4be8d0f74c5f5d33db3aee6d2d2c3382e0fd38aa14b1625b375b1511f6c1c34",
+    "bytes": 28765
+  },
+  "program_pages": [
+    34,
+    35,
+    37,
+    38,
+    39
+  ],
+  "notes": [
+    "Table 2 includes D at 165 Hz. Program 5 omits this clause and prints a 5000 Hz catch-all.",
+    "The flatten example on page 41 prints []e without a comma."
+  ]
+}
