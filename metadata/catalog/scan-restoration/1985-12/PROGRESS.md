@@ -52,3 +52,7 @@ The contents spread also supplies seven page references for 과월호 안내 (00
 ## Cover faces
 
 The [cover package](covers.json) keeps the front artwork and all three advertising faces. It records selected printed labels and visible damage on each source. The front identifies December 1985 and the separate year-end supplement. The three advertising faces show SKC disks, the Daewoo IQ 1000 and the Qnix PC24 printer. An independent build reproduced all 11 files.
+
+## Divider and Christmas card
+
+The [December title leaf](unlisted-025.json) identifies VOL.26 over a snow scene. Both sides of the detachable Christmas card are preserved. The [front](unlisted-269.json) invites readers to send it to someone who helped them with computing. The [mailing side](unlisted-270.json) carries the greeting and stamp box.
