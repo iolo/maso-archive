@@ -227,3 +227,20 @@ The back of the volume includes Samsung’s [SPC-3000 dealer software](unlisted-
 ## December 1985 volume assembly
 
 The [volume selection and accounting](volume-assembly.json) resolve all 49 contents entries to 42 article packages and seven headings. Every numbered scan appears in the ledger. Article evidence covers 232 scans, including the three supplement titles on the contents spread. [Separate records](unlisted-dispositions.json) cover the other 38 numbered scans, and the cover package accounts for four faces. Ten article-bearing scans also have a separately mapped advertisement, catalog panel or colophon. The contents spread has its own transcription.
+
+## December 1985 volume verification
+
+Restoration of the supplied December 1985 volume is complete from cover to cover. All 274 source images are accounted for, including the contents spread, the facing Royal Computer and Computer Town advertisements, the Christmas card and the subscription forms. The export includes 60 contents regions and 363 regions in 47 supplementary transcriptions.
+
+Twenty-five article packages are readable and seventeen are partial. The separately bound year-end supplement is absent. Its three packages preserve their printed titles, and the editorial identifies the booklet. The other fourteen partial packages document what survives on their source pages, including incomplete listings and uncertain characters. The article receipts retain the evidence for future review.
+
+Two independent volume builds matched across all 4,897 files, including the manifest. The second build used fresh exports of all 42 articles and the four-face cover package. All 23 listing downloads matched the reviewed article text. The standalone checker passed with repository access restricted to the export and its installed article schemas. All 89 image-restoration regression tests passed. The [volume receipt](../1985-12-whole-issue.json) records the selection, recipe, verification and manifest hash.
+
+To reproduce the data export locally, choose a fresh output directory.
+
+```sh
+export PYTHONPATH=.:src
+python3 -m tools.pdf_restore.page_issue archive/scans/1985-12/packages/issue/selection.json
+python3 -m tools.pdf_restore.image_issue --recipe archive/scans/1985-12/packages/issue/recipe.json --output work/scan-restoration/1985-12-whole/fresh-volume
+python3 -m tools.pdf_restore.image_issue --check --output work/scan-restoration/1985-12-whole/fresh-volume
+```

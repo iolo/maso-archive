@@ -4,9 +4,9 @@ Updated 2026-11-22. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 ## December 1985 scan volume
 
-The source survey accounts for all 270 numbered scans and four cover faces. The printed contents has 49 entries. Seven are headings, 39 have material in the main volume and three are known from the titles of a separate supplement. All seven headings and the four cover faces are verified.
+Restoration of the supplied December 1985 volume is complete from front cover to back cover. All 270 numbered scans and four cover faces have a recorded use. Its 49 contents entries resolve to 42 article packages and seven headings. Twenty-five articles are readable and seventeen are partial. Three partial packages preserve the titles of articles from the missing separately bound supplement. The other partial packages identify the gaps and uncertain readings in the supplied pages. [December restoration log](metadata/catalog/scan-restoration/1985-12/PROGRESS.md)
 
-42 of the 42 article entries have passed independent rebuilds. 25 are readable and 17 are partial. The title leaf, Christmas card and subscription mailer are also restored. The disassembler and Styx monitor feature preserves all 4,677 printed object bytes and identifies the separate data missing from the listings. Supplementary pages and whole-volume verification remain. [December restoration log](metadata/catalog/scan-restoration/1985-12/PROGRESS.md)
+Two independent volume builds matched across 4,897 files. The portable export passed its standalone check, and all 23 listing downloads matched the reviewed article text. [December volume receipt](metadata/catalog/scan-restoration/1985-12-whole-issue.json)
 
 ## September 1985 scan volume
 
