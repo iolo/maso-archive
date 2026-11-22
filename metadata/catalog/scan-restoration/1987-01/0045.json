@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-01/packages/whole-issue/0045.json",
+    "sha256": "6aecda9a80824fa27067220965c1dc21b54d940d0a9e73cb6108978f2d4b64c7",
+    "bytes": 33998
+  },
+  "title": "스프레드시트 : 실무자를 위한 1-2-3활용 : 매출 계획표",
+  "toc_entry_id": "maso-1987-01-toc-0045",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0045/map.json",
+    "sha256": "e5cb7815a9d79c819e553549a1b71c4c3c71f538a8be3d62a32868292331c419",
+    "bytes": 22786
+  },
+  "reading": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0045/reading.json",
+    "sha256": "3e2a83968234b719123f0e5ca33fbb3f371ca8fa0ab948d7ca63f3b48668af35",
+    "bytes": 52011
+  },
+  "native_manifest_sha256": "725cac82125df888c0fdb217eff0f168f87dea32ec63235a25c93a6b7ecf19b9",
+  "independent_matching_files": 147,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "d31312c338102df9a6e558d085f5a41c2beaca53bd8853aaae8cc424f3f123fb",
+    "bytes": 4479
+  }
+}

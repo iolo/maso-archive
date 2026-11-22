@@ -295,3 +295,7 @@ Restored 박호용’s PT-80T adaptation, its output samples, printer profile an
 ## 프로그램 변환 : 애플 베이직을 IBM-PC 베이직으로, pages 224–228
 
 Restored 이기성’s conversion guide and five paired BASIC examples. Table 1 compares 56 commands across a facing-page spread. All 28 rows in its second panel were matched with the IBM-PC column on page 225. Table 2 has 29 DOS command comparisons. The listing download preserves the illustrated Apple and IBM-PC fragments in example order. The [article receipt](0046.json) records a match across 225 files in two independent exports.
+
+## 스프레드시트 : 실무자를 위한 1-2-3활용 : 매출 계획표, pages 218–223
+
+Restored 이홍철’s Lotus 1-2-3 tutorial, its worksheet keystrokes and six worksheet figures. Checked the two branch reports and combined report cell by cell in Figure 1, including their printed percentages. The intermediate figures retain the displayed ERR cells. The two methods for combining branches, range names, and macro registration commands are present. The [article receipt](0045.json) records a match across 147 files in two independent exports.
