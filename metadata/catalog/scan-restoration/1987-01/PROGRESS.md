@@ -91,3 +91,7 @@ The eight-page tutorial preserves the discussion of Lisp, PL/I and BASIC, the il
 ## 에디터의 변천, pages 79–85
 
 The seven lower-page installments trace punch cards, line editors, TECO, vi, EMACS and desktop publishing. Nine glossary entries and the editor genealogy remain linked to their source regions. The sideways Pascal program belongs to 붓한자루. The [article receipt](0003.json) records a match across 132 files in two independent exports.
+
+## 붓한자루, printed Pascal listing order on pages 79–106
+
+The [listing index receipt](0002-listing-index.json) pins the 28 source scans and the geometry of all 96 boundary labels. Read the listing after a quarter turn clockwise. Pages 79–86 carry one panel each. Pages 87–106 continue in the lower panel and then the upper panel. The printed ranges join continuously from line 1 to line 2617. The article prose, program transcription and source review remain in progress.

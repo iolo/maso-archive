@@ -1,0 +1,19 @@
+{
+  "volume": "1987-01",
+  "toc_entry_id": "maso-1987-01-toc-0002",
+  "title": "붓한자루",
+  "stage": "printed-listing-order-verified",
+  "pages": [
+    79,
+    106
+  ],
+  "panels": 48,
+  "visually_checked_boundary_labels": 96,
+  "first_line": 1,
+  "last_line": 2617,
+  "index": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/brush-line-index.json",
+    "sha256": "340eeaa8f2e52183ff236239bd6ce2d364f52bfafadb39ca17c7387664bbe7f9",
+    "bytes": 22002
+  }
+}

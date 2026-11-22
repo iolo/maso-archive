@@ -6,7 +6,9 @@ Updated 2026-11-22. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 The [January restoration log](metadata/catalog/scan-restoration/1987-01/PROGRESS.md) records the source inventory and missing-page boundaries. All 244 source images passed checksum verification. The printed contents associate the missing page 65 with the Sewoon computer shop floor plan.
 
-The four cover faces, printed contents, opening editorial on page 13 and five of the 41 listed article packages have restoration records. Four of those articles are readable. The fifth preserves the surviving contents entry for the missing floor plan. The source-location survey covers all 240 supplied numbered pages. Article restoration is in progress.
+Twelve of the 41 listed articles have verified packages. Ten are readable. Two are partial because print is obscured in the contest guide and the Sewoon floor plan is missing. Restoration records also cover the four cover faces, printed contents and twelve unlisted pages, including the afterword and subscription forms. The source-location survey covers all 240 supplied numbered pages.
+
+Work on 붓한자루 has reached the Pascal listing on pages 79–106. The first and last printed line numbers establish the order of all 48 panels. Transcription and review of this article are in progress.
 
 ## December 1985 scan volume
 
