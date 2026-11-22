@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-12/packages/whole-issue/0017.json",
+    "sha256": "300263e5abe86c6a441ea6e6dda23e291f0a254d020a7e39469152fb13724d7f",
+    "bytes": 49950
+  },
+  "title": "미니도스 II",
+  "toc_entry_id": "maso-1985-12-toc-0017",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0017/map.json",
+    "sha256": "df45a96f67ca577269ec15ae1363dc620a1abd20a9c6d03de04571c24bec37c6",
+    "bytes": 36277
+  },
+  "reading": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0017/reading.json",
+    "sha256": "3c23c84ec5daf170bf5634289e0d15abadcc73316a8fac59eaea17c261bb9e6d",
+    "bytes": 77000
+  },
+  "native_manifest_sha256": "ad1a1249d6a8ff8bf4b504f3a84a7779d6f2bd276bce8e01baf1c325482ad46a",
+  "independent_matching_files": 197
+}

@@ -52,6 +52,7 @@ The [source location survey](source-location-survey.json) accounts for all 270 n
 | [0015](0015.json) | 그래픽+텍스트 | 178–185 | Partial. Both listings, the commands and the memory map are restored. The final BASIC subroutine lacks its return, and several display glyphs are uncertain. | 150 |
 | [0044](0044.json) | 파스칼 강좌(2) | 106–111 | Partial. The tutorial, inline examples and ten questions and answers are present. The three referenced standalone listings are absent from these article pages. | 281 |
 | [0042](0042.json) | MACRO-80 어셈블러 | 63–72 | Readable. Reassembled SAMPLE, ran both console examples, and checked the three source files in the listing download. | 182 |
+| [0017](0017.json) | 미니도스 II | 188–200 | Both listings restored. All 751 numbered lines and 2,080 dump bytes verified. | 197 |
 
 ## Article locations checked against the scans
 
@@ -197,3 +198,5 @@ The [MACRO-80 tutorial](0042.json) includes the relocation diagrams, worked ED s
 The [machine-code transcription](0017-minidos.json) covers addresses 2000 through 281F. All 260 row checksums, 104 column checksums and 13 block totals agree with the print. The thirteenth block starts with a heading in the middle column on page 200 and continues with data in the right column. The article’s assembly source and operating instructions still need review.
 
 The [operating guide](0017-guide.json) includes the speed comparison, both screens, the table of routines and the changes for a 40-track disk. The authors specify saving and moving 2,048 bytes. The printed dump contains a further 32 bytes beyond that range. The guide and the object listing preserve both ranges. All thirteen article pages now have source regions and raw OCR. Review of the numbered assembly source is underway.
+
+The [assembly transcription](0017-source.json) preserves all 751 numbered lines. Assembling the source at $B000 with ca65 reproduced all 1,673 initialized bytes. Five DS directives reserve another 374 bytes whose values can vary. The [article package](0017.json) passed independent rebuilds, and the downloadable listings matched the reviewed source and dump.

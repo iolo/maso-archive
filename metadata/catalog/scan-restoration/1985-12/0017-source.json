@@ -1,0 +1,22 @@
+{
+  "volume": "1985-12",
+  "article": "미니도스 II",
+  "pages": [
+    191,
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198
+  ],
+  "source_lines": 751,
+  "initialized_bytes_matched": 1673,
+  "uninitialized_bytes": 374,
+  "evidence": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/listing-review/0017-source.json",
+    "sha256": "3b18bb113fbb9aa9ad54aca32ffb6ff9dbc440783ebc4c2e170a0f43d7c3416b",
+    "bytes": 17765
+  }
+}
