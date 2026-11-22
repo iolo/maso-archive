@@ -154,3 +154,7 @@ The [BIOS appendix on pages 87–103](0002-bios.json) preserves all 818 numbered
 ## Samsung and Hyosung advertisements on pages 1 and 7
 
 The [Samsung SPC-1000A advertisement](unlisted-001.json) preserves the dog and computer photograph, the bilingual grammar lesson on the screen, the 368,000 won price, two educational software offers and the audio adapter order details. The [Hyosung advertisement](unlisted-007.json) describes the PC-16000 and PC-8000. Both records include the printed dealer directories. Each region resolves to the original December page.
+
+## ANIMATION background picture data, page 159
+
+The [BACK listing](0010-back.json) contains 320 bytes from 7100 through 723F. All 40 printed row checksums, 16 column checksums and both block totals match. The save instructions on page 150 specify A4 hexadecimal bytes, ending at 71A3. The transcription preserves the additional 156 bytes in the dump. The main BASIC program, BANIMATION machine code and article text are still in progress.

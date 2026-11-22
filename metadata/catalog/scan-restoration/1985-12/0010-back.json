@@ -1,0 +1,17 @@
+{
+  "volume": "1985-12",
+  "article": "ANIMATION",
+  "listing": 3,
+  "page": 159,
+  "first_address": "7100",
+  "last_address": "723F",
+  "bytes": 320,
+  "matching_row_checksums": 40,
+  "matching_column_checksums": 16,
+  "matching_block_totals": 2,
+  "evidence": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/listing-review/0010-back.json",
+    "sha256": "75f2efc685cfd7ec71d8081b704f77841be39f0a9693e5b8d66b24d655a81842",
+    "bytes": 3153
+  }
+}
