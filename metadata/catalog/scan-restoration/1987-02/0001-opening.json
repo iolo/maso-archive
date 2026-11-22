@@ -1,0 +1,28 @@
+{
+  "volume": "1987-02",
+  "article": "maso-1987-02-toc-0001",
+  "pass_name": "Opening pages and figures 1–7",
+  "reviewed_pages": [
+    65,
+    66,
+    67
+  ],
+  "reviewed_regions": 18,
+  "evidence": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/reviews/0001-opening.json",
+    "sha256": "624a9a2cf927a5b9289d0ff1ab4f7e6c6dda9be3d14e7ab8adf77d139beae8ae",
+    "bytes": 16612
+  },
+  "remaining_pages": [
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77
+  ]
+}
