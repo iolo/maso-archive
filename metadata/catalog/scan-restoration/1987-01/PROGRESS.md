@@ -239,3 +239,7 @@ Two construction diagrams and twelve screen plots accompany three 27-line BASIC 
 ## Academy, monitor manufacturer and contributor notices on pages 166, 168 and 179
 
 The [Yeouido academy panel](unlisted-166.json) records the opening date and the four January BASIC classes. The [Bomun Electronics advertisement](unlisted-168.json) retains the product labels, illustrations and telex and fax contacts. A separate [contributor notice](unlisted-179.json) appears beside the RAM-card article. All three sets of source references and region bounds passed verification.
+
+## 128K 램카드의 활용(2), listings on pages 171, 172, 174 and 179
+
+Transcribed the setup program, three overlay procedures, main program, array demonstration and four-line CP/M batch example. Checked all 177 numbered BASIC lines in print order, including the reserved overlay area on page 172. Procedure 3 uses a literal 3 in the error-variable position on line 210. The transcription retains that reading. The [listing receipt](0034-listings.json) identifies the seven text files and their source scans. The article package is still in progress.

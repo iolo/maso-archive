@@ -1,0 +1,123 @@
+{
+  "volume": "1987-01",
+  "article": "주변장치 활용 : 128K 램카드의 활용(2) : 128K 램카드 유틸리티",
+  "sections": [
+    {
+      "section": "setup",
+      "lines": 13,
+      "reading": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/ram-card/setup.txt",
+        "sha256": "4bfb645d0c4f5aedcc1848f08f80847253c7b378db9c043791a84bb842971232",
+        "bytes": 350
+      },
+      "source_pages": [
+        {
+          "path": "archive/scans/1987-01/pages/page-171.jpg",
+          "sha256": "0776af471ecd48d7a67a7a4f03ce74a17280dcd1b9fafce1320fcc06c7c7fed9",
+          "bytes": 7845993
+        }
+      ]
+    },
+    {
+      "section": "procedure-1",
+      "lines": 17,
+      "reading": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/ram-card/procedure-1.txt",
+        "sha256": "ab24e53dea5b458b4646782d6f4a9095c1af3c05b4ee28b070853ee153b4bb33",
+        "bytes": 413
+      },
+      "source_pages": [
+        {
+          "path": "archive/scans/1987-01/pages/page-171.jpg",
+          "sha256": "0776af471ecd48d7a67a7a4f03ce74a17280dcd1b9fafce1320fcc06c7c7fed9",
+          "bytes": 7845993
+        }
+      ]
+    },
+    {
+      "section": "procedure-2",
+      "lines": 17,
+      "reading": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/ram-card/procedure-2.txt",
+        "sha256": "83d75b264d8ec7bb532f06b2be87cb4b890caa395e2212e58fb7484f398c4a17",
+        "bytes": 393
+      },
+      "source_pages": [
+        {
+          "path": "archive/scans/1987-01/pages/page-172.jpg",
+          "sha256": "9018ef46ebb5a565ff5cfe635f16b55013dc4e9f16c0b5fbb3fdab90b1d6355d",
+          "bytes": 7381083
+        }
+      ]
+    },
+    {
+      "section": "procedure-3",
+      "lines": 18,
+      "reading": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/ram-card/procedure-3.txt",
+        "sha256": "b43f37409074921ec36a703284a12e08e7565c4637f88b222a48cca5d4f49f11",
+        "bytes": 418
+      },
+      "source_pages": [
+        {
+          "path": "archive/scans/1987-01/pages/page-172.jpg",
+          "sha256": "9018ef46ebb5a565ff5cfe635f16b55013dc4e9f16c0b5fbb3fdab90b1d6355d",
+          "bytes": 7381083
+        }
+      ]
+    },
+    {
+      "section": "main",
+      "lines": 54,
+      "reading": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/ram-card/main.txt",
+        "sha256": "120b4dac00331f87e56d5f6bbd09aabf870ad0d51bb1870489db6abb0a0a60c6",
+        "bytes": 1451
+      },
+      "source_pages": [
+        {
+          "path": "archive/scans/1987-01/pages/page-172.jpg",
+          "sha256": "9018ef46ebb5a565ff5cfe635f16b55013dc4e9f16c0b5fbb3fdab90b1d6355d",
+          "bytes": 7381083
+        }
+      ]
+    },
+    {
+      "section": "arrays",
+      "lines": 58,
+      "reading": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/ram-card/arrays.txt",
+        "sha256": "7a7cf0b372c87b3ec76d3b3c279d1f3096f02fa406e871d744e6546bb4621bb9",
+        "bytes": 1389
+      },
+      "source_pages": [
+        {
+          "path": "archive/scans/1987-01/pages/page-174.jpg",
+          "sha256": "8ec6c6275780d8b388736e3c4ad8e66df2d512e3bad0388ca13f610011fa64b6",
+          "bytes": 7084292
+        }
+      ]
+    },
+    {
+      "section": "batch",
+      "lines": 4,
+      "reading": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/ram-card/batch.txt",
+        "sha256": "4799870f699c6780c3f234b1e0b9d7faaa9e0a5bc8a4a2981580a6452bbadb95",
+        "bytes": 28
+      },
+      "source_pages": [
+        {
+          "path": "archive/scans/1987-01/pages/page-179.jpg",
+          "sha256": "c76e34b8a22b1d97fe8db8d58458bc0532706fcb3d531451156f9f0915345f45",
+          "bytes": 7834213
+        }
+      ]
+    }
+  ],
+  "scope": "Six BASIC programs in Lists 1 and 2 and the four printed batch commands. Source transcription only.",
+  "notes": [
+    "Procedure 3 uses 3 as the third field on line 210. Procedures 1 and 3 print RESERVAION.",
+    "Procedure 1 line 5020 prints no semicolon between I and the following string literal."
+  ]
+}
