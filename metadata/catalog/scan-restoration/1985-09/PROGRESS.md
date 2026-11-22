@@ -37,6 +37,7 @@ The [inventory](inventory.json) pins four cover faces and 258 numbered pages to 
 | [0010](0010.json) | 테크니컬 : 애플II용 A/D변환기 | 218–223 | Restored the two listings, six tables and ten numbered figures. Reassembly matched all 35 printed bytes. Table 6 has three slot base addresses that disagree with the rule on the same page. | 133 |
 | [0011](0011.json) | MSX용 롬 라이터 | 212–217 | Restored both circuit diagrams and 233 assembler lines. Compared all 368 loader bytes with the listing and recorded four differences and the trailing STOP. | 87 |
 | [0005](0005.json) | 실전 기계어(2) | 92–97 | Restored the Apple, SPC-1000 and MSX monitor sessions. Checked the three six-byte routines, repeated SPC dump rows, and eight MSX memory values across pages 96–97. The review identifies the printed FFFF conversion. | 230 |
+| [0006](0006.json) | 수치 해석(3) | 98–108 | Partial. All four BASIC examples reproduced the printed solutions, determinant and inverse. Gaussian elimination also ran as printed in Fortran. Recorded the missing parenthesis, unnamed PROGRAM and absent final END in the other Fortran listings. | 229 |
 
 ## Page ownership
 

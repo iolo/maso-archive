@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-09/packages/whole-issue/0006.json",
+    "sha256": "5e2be32b9a9bf3daba28866227954e17d9001b09aa792b2488df651f2098f990",
+    "bytes": 56076
+  },
+  "title": "수치 해석(3)",
+  "toc_entry_id": "maso-1985-09-toc-0006",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-09/restoration/whole-issue/articles/0006/map.json",
+    "sha256": "0580ad56c8cae95dd3b57deb4338f7dbbce4a150212fde4e0829474ab47c4753",
+    "bytes": 33235
+  },
+  "reading": {
+    "path": "archive/scans/1985-09/restoration/whole-issue/articles/0006/reading.json",
+    "sha256": "5dd9177ed50d4ad1d98a55b2337be356aad521c1ed4057695d9ed74354833f4a",
+    "bytes": 95562
+  },
+  "native_manifest_sha256": "6f8146fc27e44026cd837d6a65f107b293ef797614ae8d911517f338a211d1ca",
+  "independent_matching_files": 229
+}
