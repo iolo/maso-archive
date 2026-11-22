@@ -155,3 +155,7 @@ The new-products listings preserve five product descriptions, four photographs, 
 ## Dealer advertisements on pages 41, 138 and 139
 
 The [Byte Electronics panel](unlisted-041.json) occupies the right half of the final Turbo Prolog page. The [large Geukdong System advertisement](unlisted-138.json) gives room 505 and announces the move from room 1005. The [smaller panel opposite](unlisted-139.json) still prints room 1005. Both addresses are preserved as printed. All three page checksums and region bounds were verified.
+
+## 복덕방, pages 137–139
+
+The classifieds preserve the printed sale, exchange and wanted notices and the used-price guide. Page 138 repeats the same FC-80 exchange with a longer address the second time. Both notices were retained. The [article receipt](0026.json) records a match across 68 files in two independent exports.
