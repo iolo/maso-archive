@@ -1,0 +1,39 @@
+{
+  "volume": "1985-12",
+  "title": "MSX의 모든 것(6) : 회전 스크롤과 ESCAPE SEQUENCE",
+  "pages": [
+    82,
+    83,
+    84,
+    85
+  ],
+  "tables": [
+    19,
+    21,
+    22,
+    23,
+    25
+  ],
+  "object_bytes": {
+    "19": 62,
+    "21": 43,
+    "23": 100,
+    "25": 15
+  },
+  "tested_graphics_coordinates": 36,
+  "illustrated_point": {
+    "x": 100,
+    "y": 50,
+    "color": 15,
+    "pattern_address": "0662",
+    "color_address": "2662",
+    "illustrated_pattern": "08",
+    "listed_program_pattern": "2C",
+    "listed_program_color": "F0"
+  },
+  "evidence": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/listing-review/0002-graphics-interrupt.json",
+    "sha256": "aa72114dd8c78b09c9c8302db6dd8db3a785c6c21cc723a2dd8a96a802523cc4",
+    "bytes": 7010
+  }
+}
