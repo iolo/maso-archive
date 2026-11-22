@@ -33,6 +33,7 @@ The [source location survey](source-location-survey.json) accounts for all 270 n
 | [0043](0043.json) | 프로그램 공장 | 104–105 | Read the two BASIC examples, graph labels and all four deviation rows. Table 1 prints 0.129 for four draws while the printed formula gives 0.144. | 73 |
 | [0023](0023.json) | QA | 32–34 | Read all four signed questions and replies. Checked both arithmetic diagrams, eight stack entries, disk-write flowchart and MX-80 commands across page and column breaks. | 80 |
 | [0018](0018.json) | 디스어셈블러와 Styx 모니터 : 최우수상 | 202–236 | Partial. Read the illustrated command guide and all three listings. All 4,677 printed bytes reassemble. The separate EB7B–EDFD data range cited by the guide is absent from the listings. | 394 |
+| [0027](0027.json) | 과월호 안내 | 87, 103, 111, 159, 165, 236, 246 | Checked the ordering terms, all eighteen monthly lists and the circled platform marks. Widened crop boundaries to preserve the leading characters of adjacent columns. | 113 |
 
 ## Article locations checked against the scans
 

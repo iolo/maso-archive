@@ -32,45 +32,45 @@
   ],
   "map": {
     "path": "archive/scans/1985-12/restoration/whole-issue/articles/0027/map.json",
-    "sha256": "0ebaf33ad484946ad68887c2e62d16cb8b685259454d937e9a989c112a532395",
-    "bytes": 21228
+    "sha256": "266bb1d475b44792b7cf2bfa5cb8aa8c6a3b0b7c9030b7aa2fc980b005558b93",
+    "bytes": 21233
   },
   "observations": [
     {
       "path": "archive/scans/1985-12/restoration/whole-issue/articles/0027/ocr-088/observations.json",
-      "sha256": "0ca0368d3ccd01dc04ec25ded5c80eaf7c60978cb7159c94077b60a2448b469d",
+      "sha256": "6b8e69d0ce841ccc2f34b7928d8d29819bec29dd48e5fc9e93e47318cf979bd8",
       "bytes": 4414
     },
     {
       "path": "archive/scans/1985-12/restoration/whole-issue/articles/0027/ocr-104/observations.json",
-      "sha256": "0696bc5d032726f2c901739c3b2a44e6c84d97befae2e1cc8bcd37cf62690e72",
+      "sha256": "9a277ac85c7ebb2b091078436b2afab65fa0983be9bd9d76d5d2ab84b2dd5589",
       "bytes": 5604
     },
     {
       "path": "archive/scans/1985-12/restoration/whole-issue/articles/0027/ocr-112/observations.json",
-      "sha256": "6f24bee6b67dcfba96f6ec2ce13adcb2c22ee248db173eb7131f8f833e9f3c0a",
+      "sha256": "2d4d375333561b07f2d41a851944413f2dded659e29b9914ea57deb9a81e59ee",
       "bytes": 5602
     },
     {
       "path": "archive/scans/1985-12/restoration/whole-issue/articles/0027/ocr-160/observations.json",
-      "sha256": "d73a83614dbaadb46c931e1e53c67737796928db4ffba588e00cfa3e076f9ed3",
+      "sha256": "e4bfb8a3da291815fd8c4e2faab16a052915d6a0c776ff6bfb31fab229e158fd",
       "bytes": 5603
     },
     {
       "path": "archive/scans/1985-12/restoration/whole-issue/articles/0027/ocr-166/observations.json",
-      "sha256": "794515591c80bfa12c6fe21000402e7395efb59e877fef23e58a01565875925c",
+      "sha256": "2da63be290d04d2336b794b61b1b776b5ed7f415135f1c4d34a0c19c624690cd",
       "bytes": 5602
     },
     {
       "path": "archive/scans/1985-12/restoration/whole-issue/articles/0027/ocr-237/observations.json",
-      "sha256": "053a726c6568f99427ae95cc804589eba93d844cfd0aae82c4ddc4595f7b935f",
+      "sha256": "aab5b0d3c8344289d0d4c9b99ee0bcf61c82a707390f666bc3fbb489a4ba6932",
       "bytes": 5607
     },
     {
       "path": "archive/scans/1985-12/restoration/whole-issue/articles/0027/ocr-247/observations.json",
-      "sha256": "8393a40c4f543ad1ff32ca8e2b7640e0045511f84c86b2c9cc26b00847a51ba1",
+      "sha256": "e78267fa8451c58a6ffda67d360d0ec32470b780827c0b3bb31ec75f2cd93a89",
       "bytes": 4408
     }
   ],
-  "scope": "Located the seven printed notices and checked their observation manifests. Transcription and article rebuild remain."
+  "scope": "Seven notice panels. Source comparison widened the month columns to preserve the leftmost characters."
 }
