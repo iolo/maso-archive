@@ -59,3 +59,7 @@ All five signed letters and their five editorial replies are restored. The edito
 ## QA, pages 126–127
 
 The four exchanges cover DOS file attributes, the Smartem Hangul card, BEST SORT and VAX-11 books. Both BASIC examples were read from enlarged source regions. Their 64 embedded bytes match each other and all eight rows of the separate printed dump. The [article receipt](0021.json) records a match across 86 files in two independent exports.
+
+## 신간안내, pages 117 and 119
+
+Transcribed all seven book reviews and mapped each cover. All seven prices and six printed page counts are retained. The separate Crown advertisement occupies the intervening page 118. The [article receipt](0018.json) records a match across 51 files in two independent exports.
