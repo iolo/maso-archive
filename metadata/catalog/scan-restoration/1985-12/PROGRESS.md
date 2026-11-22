@@ -97,3 +97,7 @@ The [article map and OCR observations](0027-mapping.json) cover the seven panels
 ## Advertisements and publisher imprint on shared pages
 
 The [Sewoon bookstore advertisement on page 141](unlisted-141.json) preserves the branch map, four services and telephone numbers. The [Static Soft advertisement on page 246](unlisted-246.json) gives December 21 as the planned release of 로봇건담Ⅲ and lists three forthcoming games. The separate [publisher imprint on page 264](unlisted-264.json) confirms December 1, 1985 as the publication date and identifies this as volume 26. All three records reference the same page images used by the articles above or beside them.
+
+## GoldStar advertisement on pages 2–3
+
+The headline runs across the two facing pages. The [left page](unlisted-002.json) preserves the mixed Hangul and Hanja copy and the Technopia slogan. The [right page](unlisted-003.json) covers videotex, optical communications, digital switching and fifth-generation computers. Both rows of the ten affiliated companies were checked against the scan.
