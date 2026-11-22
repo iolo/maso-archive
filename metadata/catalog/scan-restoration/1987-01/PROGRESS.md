@@ -223,3 +223,7 @@ Transcribed the 29-byte reset routine and all 124 numbered BASIC statements. All
 ## 애플용 스프라이트 프로세서(1), pages 146–161
 
 The sixteen-page article includes the command reference, all nine numbered diagrams, the 29-byte reset routine and the 124-line BASIC demonstration. The listing download preserves both checksum-verified dumps. The short input example on page 160 skips the byte at $6002 that appears in the full pattern listing on page 159. The [article receipt](0032.json) records a match across 335 files in two independent exports.
+
+## Bookstore, dealer and contributor notices on pages 131, 145 and 161
+
+The [Sewoon bookstore panel](unlisted-131.json) identifies the main shop and its branch. [Page 145](unlisted-145.json) preserves both Hosan’s hardware prices and Brother’s three trade-in rates. The [publisher’s notice](unlisted-161.json) beside the sprite processor article gives the manuscript payment and return terms. All three source references, evidence checksums and region bounds were checked.
