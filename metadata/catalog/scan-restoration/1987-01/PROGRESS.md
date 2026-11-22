@@ -9,3 +9,7 @@ Both donor notes say “65~68 뜯겨나감”. Scan 64 is a 글방컴퓨터 adve
 ## 세운상가 컴퓨터 매장 배치도, listed at page 65
 
 The [partial article package](0016.json) preserves the title and printed starting folio from the contents. It records the missing map and the gap before page 69. A fresh native export and a second export from the durable article description matched file for file.
+
+## Four January cover faces
+
+The [cover package](covers.json) preserves the painted 붓한자루 cover and the three advertisements for SKC disks, Hyosung computers and the Samsung SPC-3000. The cover date, price, model names, teaser lines and visible condition are linked to their positions on the original faces. Two independently generated cover exports matched across all eleven files.
