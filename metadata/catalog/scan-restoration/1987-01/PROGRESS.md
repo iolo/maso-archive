@@ -263,3 +263,7 @@ Restored the Applesoft installer, assembly listing, sample disk reads and both s
 ## Iljin relocation and Daewoo competition notices, pages 192–193
 
 The [Iljin notice](unlisted-192.json) below the peripheral-management article preserves the relocation date, address, street map and company marks. The [Daewoo advertisement](unlisted-193.json) records the regional written round, the BASIC programming final, five awards rows and the application directory. Checked the source pins and all thirteen region boundaries.
+
+## 쉬운 MS-DOS(6) : 주변장치 관리, pages 188–192
+
+Restored all nine sections, the peripheral diagram, five display modes, alignment test screen, printer spacing diagram, COPY transcript and graphics commands. The page 192 relocation notice has a separate receipt. The [article receipt](0040.json) records a match across 159 files in two independent exports.

@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-01/packages/whole-issue/0040.json",
+    "sha256": "b3e54fc544843ec34cf88c1f2b8036f57b40a051f16c834281edca6fc10e914b",
+    "bytes": 37054
+  },
+  "title": "쉬운 MS-DOS(6) : 주변장치 관리",
+  "toc_entry_id": "maso-1987-01-toc-0040",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0040/map.json",
+    "sha256": "7b376daf429f6aa3a402f7337b6bb6c92be055ba1b03f7addcc318d0d26d0e5c",
+    "bytes": 19396
+  },
+  "reading": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0040/reading.json",
+    "sha256": "0af0a5aab9b91ead1f11f8898a57164b944687eff2e427d9efa53ec107e4a426",
+    "bytes": 49250
+  },
+  "native_manifest_sha256": "9b1d5294f14a9912ee813e75842330e3b6c3024b275687487cb7425af981412a",
+  "independent_matching_files": 159
+}
