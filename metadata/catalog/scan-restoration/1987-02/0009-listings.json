@@ -1,0 +1,29 @@
+{
+  "volume": "1987-02",
+  "article": "maso-1987-02-toc-0009",
+  "pass_name": "BASIC, Fortran and Pascal heapsort listings",
+  "reviewed_pages": [
+    60,
+    61
+  ],
+  "reviewed_regions": 8,
+  "basic_line_numbers": [
+    100,
+    510,
+    10
+  ],
+  "evidence": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/reviews/0009-listings.json",
+    "sha256": "70dc0f6492a26a9f5d8d1af4e2bcb1d2d3c3ca518def90c52a292b81fac1cd3c",
+    "bytes": 7695
+  },
+  "pending_article_pages": [
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59
+  ]
+}
