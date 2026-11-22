@@ -18,6 +18,7 @@ The [inventory](inventory.json) pins four cover faces and 258 numbered pages to 
 | [0025](0025.json) | QA | 32–33 | Read all four technical questions and replies and mapped the two SPC scrolling diagrams. Recorded the apparent gap in the printed SCREEN explanation. | 89 |
 | [0033](0033.json) | 과월호 디스켓 | 253 | Read six disk compilation inventories, the Lode Runner III level ranges, the language package prices and the ordering instructions. | 60 |
 | [0024](0024.json) | 입력이 힘드십니까? | 29–31 | Compared both assembly examples and three checksum programs with the September print. Verified every checksum against its row of bytes. | 101 |
+| [0019](0019.json) | 조이스틱 두 개를 쓰는 법 | 43 | Read both four-line joystick tests and checked the port numbers and three labelled sockets against the wiring diagram. | 50 |
 
 ## Page ownership
 

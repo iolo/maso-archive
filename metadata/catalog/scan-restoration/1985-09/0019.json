@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-09/packages/whole-issue/0019.json",
+    "sha256": "3116955423baa3218350916c9f5b868de8d040dbc6a9e2d5b855245dd409a86d",
+    "bytes": 10690
+  },
+  "title": "조이스틱 두 개를 쓰는 법",
+  "toc_entry_id": "maso-1985-09-toc-0019",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-09/restoration/whole-issue/articles/0019/map.json",
+    "sha256": "9a3e16ebcf0019f86677a1515b0958e995ccac329dfbf55407a616024f3af1a4",
+    "bytes": 5883
+  },
+  "reading": {
+    "path": "archive/scans/1985-09/restoration/whole-issue/articles/0019/reading.json",
+    "sha256": "3a900d034c323d360a08afafb5de6ce337733020bd851ee2f14bd70ad54e09b4",
+    "bytes": 6328
+  },
+  "native_manifest_sha256": "32066a550948a1acbd50175dbe9cde5ad86142cf6499219d426b09b307408088",
+  "independent_matching_files": 50
+}
