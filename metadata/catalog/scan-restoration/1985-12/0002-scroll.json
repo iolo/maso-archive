@@ -1,0 +1,64 @@
+{
+  "volume": "1985-12",
+  "title": "MSX의 모든 것(6) : 회전 스크롤과 ESCAPE SEQUENCE",
+  "tables": [
+    15,
+    16,
+    17,
+    18
+  ],
+  "pages": [
+    77,
+    78,
+    79,
+    80,
+    81
+  ],
+  "program_bytes": {
+    "16": 160,
+    "17": 47,
+    "18": 162
+  },
+  "byte_sha256": {
+    "16": "b0a50cbc4be10b7e87553f9e0226d88fca1d6ef0206f4138c89ea570536eef1f",
+    "17": "259600a8b2279b800923ee08cae9e8ed8880c2214412a5e9999dc52d6d1e4bfb",
+    "18": "11355524c8125829063e0f48e0468314f0689ae10d11228f6eb808a27250e26d"
+  },
+  "tested_rotations": [
+    {
+      "table": 16,
+      "entry": "A000",
+      "direction": "up",
+      "matching_cells": 960
+    },
+    {
+      "table": 16,
+      "entry": "A002",
+      "direction": "right",
+      "matching_cells": 960
+    },
+    {
+      "table": 16,
+      "entry": "A004",
+      "direction": "down",
+      "matching_cells": 960
+    },
+    {
+      "table": 16,
+      "entry": "A006",
+      "direction": "left",
+      "matching_cells": 960
+    },
+    {
+      "table": 17,
+      "entry": "E000",
+      "direction": "down",
+      "matching_cells": 960
+    }
+  ],
+  "evidence": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/listing-review/0002-scroll.json",
+    "sha256": "c8d5f21d5d62c246da2b3154c5948f86a0d05c5ba5da87057be36b608a2b89e5",
+    "bytes": 7817
+  }
+}
