@@ -31,3 +31,7 @@ Both shift diagrams, the worked sums and all 35 monitor instructions were checke
 ## 캐드 : 오토캐드를 써보자, pages 130–131
 
 The transcription covers the five subsections, the six planned future installments and all fifteen features under ADE I–III. Four photographs are individually mapped to the scan. The [article receipt](0023.json) records a match across 80 files in two independent exports.
+
+## 정보지안내, page 115
+
+Read all five company and association periodical notices, including the two-column TriGem entry, the publisher details and the boxed explanation of the column. The [article receipt](0017.json) records a match across 48 files in two independent exports.
