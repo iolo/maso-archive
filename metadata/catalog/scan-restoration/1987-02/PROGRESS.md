@@ -175,3 +175,7 @@ The dealer gives room 505 in the [page 121 advertisement](unlisted-121.json) and
 ## 복덕방, pages 120–122
 
 Transcribed all 29 boxed classified listings and the separate price guide for Apple, MSX, SPC-1000 and peripherals. Checked the offers that continue across page breaks and across the price box. The two dealer advertisements and adjacent corrections have separate page records. The [article receipt](0019.json) records a match across 108 files in two independent exports.
+
+## Debugging Room, page 123
+
+Recovered the January MSX2 monitor correction at A316H and all 72 missing loader bytes at C000–C047, with the 55 printed assembly source lines. The corrected Apple sprite-processor dump prints the first 480 bytes of the longer range in its heading. Checked all 60 eight-byte row sums, the 24 column sums and all three panel totals. Every numbered page from 1 through 131 now has a restored article, contents page or supplementary record. [Page 123 receipt](unlisted-123.json)
