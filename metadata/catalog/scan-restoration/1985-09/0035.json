@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-09/packages/whole-issue/0035.json",
+    "sha256": "ca162eed8e958192c44af34c39cc0f7084426c9f00c81c194a3ec153127557c8",
+    "bytes": 6997
+  },
+  "title": "일류프로그래머가 되려면",
+  "toc_entry_id": "maso-1985-09-toc-0035",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-09/restoration/whole-issue/articles/0035/map.json",
+    "sha256": "d42028ab5b7e59938404a3b875afb66ab89ec14aee88b8836976ccbeca844c2e",
+    "bytes": 4640
+  },
+  "reading": {
+    "path": "archive/scans/1985-09/restoration/whole-issue/articles/0035/reading.json",
+    "sha256": "73fc9360e41fc7ec7f7389918449affe2f65941b1a83468017ac4991e3dd575f",
+    "bytes": 11909
+  },
+  "native_manifest_sha256": "d1f30e77b93f71c613ed3d1de67291271361c2af537a18349d1c428ed25a030a",
+  "independent_matching_files": 33
+}
