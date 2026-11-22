@@ -29,3 +29,5 @@ The [contents transcription](contents-page.json) maps all 43 entries on pages 22
 ## Unlisted TIPS articles
 
 Restored [MSX의 문자 색상정의](unlisted-039.json) from the lower half of page 39. Its three columns explain the SCREEN 1 color table, including the worked calculation for changing the cursor color.
+
+Restored [아스키 스크린 문자](unlisted-042.json) from pages 41–42. Its 256-entry Apple screen-code table and 19-line BASIC listing have separate source regions. The review notes record the printed spacing expression in line 95.

@@ -1,0 +1,22 @@
+{
+  "volume": "1985-09",
+  "source_pages": [
+    {
+      "path": "archive/scans/1985-09/pages/page-041.jpg",
+      "sha256": "81000de9b537d9855b5cce8599e4eb6d1d22c7eb3afa82d0d186410f14801335",
+      "bytes": 8325696
+    },
+    {
+      "path": "archive/scans/1985-09/pages/page-042.jpg",
+      "sha256": "c475140699e91bb1fe15620e984bd7f5c8da56d0c1ec9505b8db15123fbd8368",
+      "bytes": 10801240
+    }
+  ],
+  "evidence": {
+    "path": "archive/scans/1985-09/restoration/whole-issue/unlisted/folio-042.json",
+    "sha256": "6b08f76ecb80efcd5ae03aa045f626d21a823e9b2afac5489f62cd6116332b89",
+    "bytes": 10725
+  },
+  "screen_codes": 256,
+  "numbered_listing_lines": 19
+}
