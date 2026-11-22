@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-12/packages/whole-issue/0042.json",
+    "sha256": "4f764dc5a96b267f76fd4c2021eecffe0927340c20a0f1d870cacb4dc7af3d9b",
+    "bytes": 41918
+  },
+  "title": "MACRO-80 어셈블러",
+  "toc_entry_id": "maso-1985-12-toc-0042",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0042/map.json",
+    "sha256": "2eb16972cf7627858304bccf11c6ae0e2969e2fccd4b3ffd155fec06dc19a765",
+    "bytes": 34715
+  },
+  "reading": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0042/reading.json",
+    "sha256": "055c75ed9d159ef95d92b0ce255fc3552ad9fbd38185a1f00f1a86c635c7e341",
+    "bytes": 85352
+  },
+  "native_manifest_sha256": "0d796465c7241cad8d2e57cf97078827b32b3fe4e41db82906230fd14aad5eba",
+  "independent_matching_files": 182
+}

@@ -51,6 +51,7 @@ The [source location survey](source-location-survey.json) accounts for all 270 n
 | [0014](0014.json) | 스크린 에디터 | 170–176 | Partial. Verified the 2,240 printed bytes and transcribed the two key tables. The cassette instructions include 64 additional bytes. | 174 |
 | [0015](0015.json) | 그래픽+텍스트 | 178–185 | Partial. Both listings, the commands and the memory map are restored. The final BASIC subroutine lacks its return, and several display glyphs are uncertain. | 150 |
 | [0044](0044.json) | 파스칼 강좌(2) | 106–111 | Partial. The tutorial, inline examples and ten questions and answers are present. The three referenced standalone listings are absent from these article pages. | 281 |
+| [0042](0042.json) | MACRO-80 어셈블러 | 63–72 | Readable. Reassembled SAMPLE, ran both console examples, and checked the three source files in the listing download. | 182 |
 
 ## Article locations checked against the scans
 
@@ -188,3 +189,5 @@ The [back-volume catalogue](unlisted-111.json) covers September, October and Nov
 ## MACRO-80 assembly examples, pages 69–72
 
 The [three source files](0042-examples.json) contain 93 printed lines. Assembling SAMPLE.MAC reproduced all 46 printed bytes, including the BDOS function call and the complete message. Running the sample and the two CONCAT modules on an emulated Z80 with a console test harness reproduced the messages in figures 11 and 13. The CONCAT check used one flat assembly. Figure 14 preserves the historical Link-80 session separately.
+
+The [MACRO-80 tutorial](0042.json) includes the relocation diagrams, worked ED session, assembler output, and both linker transcripts. The terminal capture shows the change from G to C in line 13 before assembly. The downloadable listing contains the corrected SAMPLE.MAC and both CONCAT modules in printed order. The original figures retain the duplicated figure numbers and the faint directory columns.
