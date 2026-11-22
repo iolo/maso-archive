@@ -5,3 +5,7 @@
 The [source inventory](inventory.json) pins 240 numbered scans, four cover faces and the canonical contents snapshot. All 244 reference images matched their checksums. The contents on scan 9 identify January 1987 as 통권 39호 and list 41 article entries under or alongside eight headings.
 
 Both donor notes say “65~68 뜯겨나감”. Scan 64 is a 글방컴퓨터 advertisement. The next scan opens 붓한자루 and shows printed folio 69. The contents list 세운상가 컴퓨터 매장 배치도 at 65. Its title and starting folio survive. The layout of the missing map and the contents of the individual missing pages are unknown.
+
+## 세운상가 컴퓨터 매장 배치도, listed at page 65
+
+The [partial article package](0016.json) preserves the title and printed starting folio from the contents. It records the missing map and the gap before page 69. A fresh native export and a second export from the durable article description matched file for file.

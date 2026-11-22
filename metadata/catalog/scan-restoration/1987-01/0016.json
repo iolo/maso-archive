@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-01/packages/whole-issue/0016.json",
+    "sha256": "65ed671ed2782b34fdd77070e36761108c4ef657e3a019840d065aaf09e48e45",
+    "bytes": 2643
+  },
+  "title": "세운상가 컴퓨터 매장 배치도",
+  "toc_entry_id": "maso-1987-01-toc-0016",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0016/map.json",
+    "sha256": "c01589c0638c1dcfa703cb65f19de1bfa9930211d1de6633551de7b0e6d45d30",
+    "bytes": 2141
+  },
+  "reading": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0016/reading.json",
+    "sha256": "8de951abf7d335bc3c5918b172f21f4fc5d6f85a3fabe6bca6e46f3cf522bca4",
+    "bytes": 697
+  },
+  "native_manifest_sha256": "675ec94dc62c7488f9bb29269e4ce0ae478ab3e28a5a3302de0e29292a944d70",
+  "independent_matching_files": 12
+}
