@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-12/packages/whole-issue/0026.json",
+    "sha256": "a7ee17b148aab158d2e13f068985eda7e981c276656190f0213b96a97985f0ca",
+    "bytes": 8854
+  },
+  "title": "과월호 디스켓",
+  "toc_entry_id": "maso-1985-12-toc-0026",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0026/map.json",
+    "sha256": "c488faf8d68ab4fda2207c39e1c3bbed9715800702913c011ac1d800e97cdd26",
+    "bytes": 5441
+  },
+  "reading": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0026/reading.json",
+    "sha256": "8eebbd73867acbb7f26a097aec45e66a93c23d65e7634800a5c24c761e321b92",
+    "bytes": 8943
+  },
+  "native_manifest_sha256": "3949cb043f914c8af66d5e90358dbe5e19a7f085cf3f7a2c9b836e6a4cf58780",
+  "independent_matching_files": 40
+}

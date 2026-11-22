@@ -28,6 +28,7 @@ The [source location survey](source-location-survey.json) accounts for all 270 n
 | [0005](0005.json) | 소트 알고리즘 | Supplement title on scan 17 | Partial. The contents panel preserves the title. The separately bound supplement body is absent from the supplied scans. | 12 |
 | [0006](0006.json) | 전산도서 가이드 | Supplement title on scan 17 | Partial. The contents panel preserves the title. The separately bound supplement body is absent from the supplied scans. | 12 |
 | [0025](0025.json) | 디버깅 룸 | 62 | Partial. Read the November errata in both columns. The comparison string in line 9 has two shapes of uncertain machine encoding. | 41 |
+| [0026](0026.json) | 과월호 디스켓 | 160 | Transcribed all six disk collections, the Lode Runner levels and password, language packages and ordering information. | 40 |
 
 ## Article locations checked against the scans
 
