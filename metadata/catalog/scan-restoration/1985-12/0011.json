@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-12/packages/whole-issue/0011.json",
+    "sha256": "518498a9d1d0048a62eea53cb2987c20ebcfc4f5bb71deb893b85430d2564b34",
+    "bytes": 19568
+  },
+  "title": "MOVE DATA",
+  "toc_entry_id": "maso-1985-12-toc-0011",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0011/map.json",
+    "sha256": "7b633bdc0d2e8b4e25ecd2bf6ba1b78b737b8af9eff648b0a7a932bded541935",
+    "bytes": 15456
+  },
+  "reading": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0011/reading.json",
+    "sha256": "2896e04f04ee725ac43c69c8466fe5907eea1e4f4395cf1ff196473aa251dca4",
+    "bytes": 21879
+  },
+  "native_manifest_sha256": "20cc581a876df2b7f330e4d362d8ba2e8790147eb2e72738e40da3b33228330e",
+  "independent_matching_files": 83
+}
