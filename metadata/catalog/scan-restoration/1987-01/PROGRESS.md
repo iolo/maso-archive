@@ -275,3 +275,7 @@ Restored the six-page report, its five supplier profiles, the hospital systems d
 ## Full-page advertisements on pages 200, 206 and 217
 
 The [Kukje Electronics advertisement](unlisted-200.json) preserves the AT and XT specification columns. The [Miseong Electronics advertisement](unlisted-206.json) shows the ATOM video game kit and its controllers. The [Korea Computer Academy advertisement](unlisted-217.json) identifies the certification classes, application method and contact address. Confirmed the three original page pins and all twenty region boundaries.
+
+## 컴퓨터 역사 : 컴퓨터 통사(2) : PC가 있기까지, pages 201–205
+
+Restored the illustrated chronology from 1946 through 1974 and the closing preview. Checked the year headings, the text wrapping around the portraits and four split passages against the scans. The 1958 entry dates the CDC predecessor to 1604 and the 1969 and 1971 entries refer separately to the Intel 4004. The transcription retains those printed readings. The [article receipt](0042.json) records a match across 285 files in two independent exports.

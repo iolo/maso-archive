@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-01/packages/whole-issue/0042.json",
+    "sha256": "baa273b9e5f3bad541cbc2d80737785560749206d35f7a0ab6388d94a66bfb46",
+    "bytes": 57738
+  },
+  "title": "컴퓨터 역사 : 컴퓨터 통사(2) : PC가 있기까지",
+  "toc_entry_id": "maso-1987-01-toc-0042",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0042/map.json",
+    "sha256": "aa3e53068cbbe0ea528ac9f04481a74e78a6d637ea540b1651379979e5ca0687",
+    "bytes": 40942
+  },
+  "reading": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0042/reading.json",
+    "sha256": "79b5e76d0a0cb7029298f5e69ebfd9a56883a7edc3234efb9d466acf94b85fd7",
+    "bytes": 45213
+  },
+  "native_manifest_sha256": "61e61904960ee3223c0aad5802e25a45ea6c12c19bcd3c4e716127844ff5cdad",
+  "independent_matching_files": 285
+}
