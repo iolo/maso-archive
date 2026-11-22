@@ -97,3 +97,7 @@ The [TriGem 20XT and 88](unlisted-001.json), [ITTC courses](unlisted-004.json), 
 ## September front advertisements on pages 10–11, 17, 19, 21 and 24
 
 The [Super 7 models](unlisted-010.json) and [Bear IIe Hangul system](unlisted-011.json) share a dealer network but have distinct specifications. The [Union computers](unlisted-017.json), [office computer](unlisted-019.json), [Star printers](unlisted-021.json) and [3M diskettes](unlisted-024.json) each have a separate transcription and page reference. The disk advertisement prints 산호출력 in its surface-finish claim.
+
+## September full-page advertisements and the slogan competition
+
+The [MS-DOS handbook](unlisted-061.json), [Hwasin installment sale and coupon](unlisted-133.json), [publisher catalog](unlisted-192.json), [TOPIA membership](unlisted-193.json), [ROM writer](unlisted-194.json), [Hope Electronics peripherals](unlisted-211.json) and [Banpo tapes](unlisted-243.json) have source-linked readings. All 30 pages classified as full-page advertisements now resolve to reviewed text and geometry. The [slogan competition](unlisted-091.json) on the right of page 91 is independent of the MSX feature. The source ledger now identifies the notice correctly.
