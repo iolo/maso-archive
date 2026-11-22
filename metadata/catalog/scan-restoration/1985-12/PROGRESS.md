@@ -130,3 +130,7 @@ The [ski race package](0039.json) retains the three course choices, steering and
 ## ICE BLOCK, pages 251–256
 
 The [MSX game package](0040.json) includes tape commands, the ten graphics-key equivalents for the title screen, movement diagrams and board-design instructions. Checking all 117 interior cells of Figure 3 against the BASIC listing reproduces the first board’s nine wall words exactly. The diagram places Monta at (11,4) and the monster at (6,6). The program starts them at (11,6) and (4,6). The ice starts at (9,4) in both. The article promises twelve stages, but the print supplies eleven sets of nine wall words and six coordinates, sets PM to 11 and cycles through those eleven boards. The review identifies four wall words on later boards where the printed B and 8 are difficult to distinguish.
+
+## Animal Bingo binary listings, pages 243–245
+
+[Listing 2, ALLCHAR](0038-listing-2.json), contains 1,280 bytes at 0800–0CFF. [Listing 3, ANIMALS](0038-listing-3.json), contains 1,113 bytes at 8FFF–9457. Both address ranges are continuous. All 300 printed row checksums, 120 column checksums and 15 block totals match the transcribed bytes. The single byte at 8FFF counts toward column seven, which explains the first ANIMALS column totals. The game’s Applesoft listing, directions and article rebuild remain outstanding.

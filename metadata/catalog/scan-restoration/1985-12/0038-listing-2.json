@@ -1,0 +1,19 @@
+{
+  "volume": "1985-12",
+  "article": "빙고! 빙고!",
+  "title": "ALLCHAR",
+  "listing": 2,
+  "pages": [
+    243,
+    244
+  ],
+  "byte_rows": 160,
+  "verified_bytes": 1280,
+  "checked_column_sums": 64,
+  "checked_block_totals": 8,
+  "evidence": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/listing-review/0038-listing-2.json",
+    "sha256": "895b31181327b6fbdfeba8a6b69be5b4897f2c37d5526684547c4a3dfeabc038",
+    "bytes": 11425
+  }
+}

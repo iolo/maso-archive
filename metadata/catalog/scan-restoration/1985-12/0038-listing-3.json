@@ -1,0 +1,19 @@
+{
+  "volume": "1985-12",
+  "article": "빙고! 빙고!",
+  "title": "ANIMALS",
+  "listing": 3,
+  "pages": [
+    244,
+    245
+  ],
+  "byte_rows": 140,
+  "verified_bytes": 1113,
+  "checked_column_sums": 56,
+  "checked_block_totals": 7,
+  "evidence": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/listing-review/0038-listing-3.json",
+    "sha256": "946bdf3f68c4728d9389ae8e0e0b0ff77c03b9b38068d54db7167a9c61cc9fef",
+    "bytes": 10463
+  }
+}
