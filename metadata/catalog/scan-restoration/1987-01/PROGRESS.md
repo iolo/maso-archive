@@ -251,3 +251,7 @@ Checked 71 mapped regions across twelve pages, including the memory diagrams, fo
 ## dBASE III 1.0의 프로텍트를 풀자, pages 180–181
 
 Verified a partial transcription of the printed title, author and affiliation, file descriptions and historical remarks. The protection-removal procedure and its technical explanation are omitted from the transcription. Both original page images are present. The utility disk advertisement on page 181 has its own receipt. The [article receipt](0036.json) records a match across 32 files in two independent exports.
+
+## 하드록이 소프트웨어를 지켜드립니다, pages 182–185
+
+Restored the interviews with the developer and distributor, the product specification box and floppy and hard disk use diagrams, the Prolok sidebar and the closing photograph. The quoted prices and market projections follow the printed report. The [article receipt](0037.json) records a match across 132 files in two independent exports.

@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-01/packages/whole-issue/0037.json",
+    "sha256": "202ae78493ae8bd6682526d0f8c7be5a123840f9f334b7ff6aa661d290925199",
+    "bytes": 30425
+  },
+  "title": "하드록이 소프트웨어를 지켜드립니다",
+  "toc_entry_id": "maso-1987-01-toc-0037",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0037/map.json",
+    "sha256": "e1cf843e3f9afcd95b6305643e386e10bb88fd3616b8a32db0fa5aca2d019f77",
+    "bytes": 18509
+  },
+  "reading": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0037/reading.json",
+    "sha256": "a09be029b67f8fd87a709dc419207132d64121e3ff2f7564507861df0d1f5b77",
+    "bytes": 42798
+  },
+  "native_manifest_sha256": "8d07a3be64f93aceaa32ae523e1c8b99bf62c6f8e91de75eff3c904308594944",
+  "independent_matching_files": 132
+}
