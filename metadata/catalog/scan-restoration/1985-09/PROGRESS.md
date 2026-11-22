@@ -89,3 +89,7 @@ The lower panels for [Gwanghwamun Apple Computer](unlisted-246.json), [MAEC](unl
 ## Dealer advertisements beside 실전기계어 (2)
 
 The [Jin Computer advertisement on page 94](unlisted-094.json) and the [Yujin Computer advertisement on page 97](unlisted-097.json) include their original sales copy, telephone numbers and shop addresses. The evidence links were verified against the September page images.
+
+## September product and training advertisements
+
+The [TriGem 20XT and 88](unlisted-001.json), [ITTC courses](unlisted-004.json), [GoldStar disks](unlisted-005.json), [Computer Town anniversary sale](unlisted-015.json) and [Cyborg computers](unlisted-016.json) now have source-linked transcriptions. The dealer lists, September sale prices, training dates and disk specifications were checked against this printing.
