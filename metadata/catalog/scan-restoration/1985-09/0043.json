@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-09/packages/whole-issue/0043.json",
+    "sha256": "8738fbb3ee7bb53e012e556a49fde49468656546a11b9b28a399067434ded4c5",
+    "bytes": 34822
+  },
+  "title": "장풍",
+  "toc_entry_id": "maso-1985-09-toc-0043",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-09/restoration/whole-issue/articles/0043/map.json",
+    "sha256": "a4c01fda0a31731f8566f8a28ea7bd3966526db807fb766b7bfe01d9f329a7a8",
+    "bytes": 18021
+  },
+  "reading": {
+    "path": "archive/scans/1985-09/restoration/whole-issue/articles/0043/reading.json",
+    "sha256": "a7d5aabb8d2bc029fb679abb00a6be6ab72a27a0841436a07e5f55771582d4eb",
+    "bytes": 69559
+  },
+  "native_manifest_sha256": "4ed0e507b9ab9804904955d00f726d6139cdf5046bd4f95aa4015ee3001db352",
+  "independent_matching_files": 141
+}

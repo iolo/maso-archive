@@ -4,7 +4,7 @@ Updated 2026-11-22. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 ## September 1985 scan volume
 
-The cover-to-cover restoration is in progress. Of 37 articles listed in the contents, 31 have independently rebuilt packages. Two additional TIPS articles are restored. The six remaining listed articles, further supplementary pages and the whole-volume export are pending. The [September article log](metadata/catalog/scan-restoration/1985-09/PROGRESS.md) records the page ranges and checks.
+The cover-to-cover restoration is in progress. Of 37 articles listed in the contents, 32 have independently rebuilt packages. Two additional TIPS articles are restored. Five listed articles and the whole-volume export are pending. All 30 full-page advertisements have reviewed text and geometry. The [September article log](metadata/catalog/scan-restoration/1985-09/PROGRESS.md) records the page ranges and checks.
 
 ## August 1985 scan volume
 
