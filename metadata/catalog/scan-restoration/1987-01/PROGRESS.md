@@ -99,3 +99,7 @@ The [listing index receipt](0002-listing-index.json) pins the 28 source scans an
 ## 붓한자루, Pascal lines 1–440 and 2586–2617
 
 The [transcription receipt](0002-listing-transcription.json) records nine visually checked panels and the editor’s note on page 106. Three curved arrows in the opening pages join detached fragments to their original lines. The note specifies the input column after the opening bracket in five Korean prompts and in the main command menu. The Korean error messages on pages 85–86 retain their text with approximate trailing spaces. The middle of the program and the article prose still need review.
+
+## 붓한자루, guide and program source map
+
+The [observation receipt](0002-observations.json) covers 97 source regions across the seven guide pages and 28 listing pages. The article map keeps the guide upright and applies a clockwise quarter turn to the printed program. The two keyboard cards, help screens, opening illustration and page 106 note have their own source regions. All 35 mapped scans have native OCR observations.
