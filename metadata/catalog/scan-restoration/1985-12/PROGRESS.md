@@ -84,3 +84,7 @@ The [listing line index](0018-line-index.json) locates all 2,691 numbered lines 
 [Listing 3](0018-listing-3.json), the Styx Monitor for the SPC-1000, spans pages 226–236. Assembling all 1,071 numbered lines together reproduced the 1,738 printed bytes at F800 through FEC9. The review included its banner, author credit, monitor command table, register names, flag comments and 20 unnumbered object rows. All three listings are now transcribed and byte-checked. The illustrated directions on pages 202–210 and the full article package remain outstanding.
 
 The [Styx article package](0018.json) now includes the directions, illustrations and three listings on pages 202–236. Two builds matched across all 394 files. The listing download matches the three reviewed transcripts in order. The package is partial because the EB7B–EDFD data range cited by the directions follows the last disassembler byte and is absent from the printed listings. The review notes also preserve the GD960 startup example beside the F800 listing origin.
+
+## Back-number notices, seven pages
+
+The [article map and OCR observations](0027-mapping.json) cover the seven panels on pages 87, 103, 111, 159, 165, 236 and 246. The columns list eighteen volumes from May 1984 through October 1985. The first panel also gives ordering terms. The neighboring articles and advertisements are excluded from the map. The monthly lists still need transcription and the article package still needs an independent rebuild.
