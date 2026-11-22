@@ -76,3 +76,7 @@ Restored the [Sewoon bookshop panel on page 51](unlisted-051.json), the [two App
 ## GoldStar advertisement on pages 2–3
 
 The [left page](unlisted-002.json) and [right page](unlisted-003.json) preserve the headline across the spread, the Technopia statement, the four automation photographs with their captions, and the ten company names in the imprint.
+
+## Dealer advertisements on pages 246–248
+
+The lower panels for [Gwanghwamun Apple Computer](unlisted-246.json), [MAEC](unlisted-247.json) and [Geukdong System](unlisted-248.json) have separate transcriptions and street maps. All five dealer advertisements sharing the marketplace pages now have source-linked records.
