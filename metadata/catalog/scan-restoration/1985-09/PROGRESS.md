@@ -40,6 +40,7 @@ The [inventory](inventory.json) pins four cover faces and 258 numbered pages to 
 | [0006](0006.json) | 수치 해석(3) | 98–108 | Partial. All four BASIC examples reproduced the printed solutions, determinant and inverse. Gaussian elimination also ran as printed in Fortran. Recorded the missing parenthesis, unnamed PROGRAM and absent final END in the other Fortran listings. | 229 |
 | [0009](0009.json) | MSX용 컴퓨터에서 슬로트와 메모리의 효율적인 이용 | 52–60 | Restored the two-page title, five slot diagrams, three tables and three programs. Reassembly matched the 131-byte RAM probe and both loaders. The complete 160-byte dump agrees including padding. Recorded the different C006H byte in the prose. | 225 |
 | [0043](0043.json) | 장풍 | 204–210 | Recovered both listings. All 490 eight-byte checksums match across E2B0H–F1FFH. Verified all 108 BASIC line numbers and targets and the 30 room records. The review preserves the printed menu limit and the incomplete two-character key. | 141 |
+| [0002](0002.json) | 공모 우수상 : 그래픽 에디터 "PICTURE" : 공모 총평 | 170–178 | Restored the contest review, four diagrams, ten function keys, photograph and 425-line BASIC editor. All 35 checksums verify the 280 machine-code bytes and all numeric branch targets resolve. | 160 |
 
 ## Page ownership
 

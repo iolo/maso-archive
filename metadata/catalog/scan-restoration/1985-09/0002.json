@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-09/packages/whole-issue/0002.json",
+    "sha256": "d107c75361dfcb955ffc2f039e4bc271dccfeb9393cf2a0421d229de405044b7",
+    "bytes": 38669
+  },
+  "title": "공모 우수상 : 그래픽 에디터 \"PICTURE\" : 공모 총평",
+  "toc_entry_id": "maso-1985-09-toc-0002",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-09/restoration/whole-issue/articles/0002/map.json",
+    "sha256": "2e6d2467d2ac118893fb1c221c4eed2c3e97177815aa285d580422c2a93f2cec",
+    "bytes": 25824
+  },
+  "reading": {
+    "path": "archive/scans/1985-09/restoration/whole-issue/articles/0002/reading.json",
+    "sha256": "b5897ae495dd5d8969cb96f84632a76fdfa433fecfc45974934d1ed7909fa6bb",
+    "bytes": 67823
+  },
+  "native_manifest_sha256": "45e44f782e6edc3c338a8f4ac748a0bb296a3ff59655815fd861dd605957b149",
+  "independent_matching_files": 160
+}
