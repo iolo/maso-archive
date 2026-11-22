@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-09/packages/whole-issue/0011.json",
+    "sha256": "a22f30a2cd5ef66a25aad0c50030d495793e30721fedb64c32199d976c3dc347",
+    "bytes": 21785
+  },
+  "title": "MSX용 롬 라이터",
+  "toc_entry_id": "maso-1985-09-toc-0011",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-09/restoration/whole-issue/articles/0011/map.json",
+    "sha256": "a4950c97f4362f57ee9a1dd6b8fe4ccfd2f4cdb47813927bf9657c02e4298c6c",
+    "bytes": 13323
+  },
+  "reading": {
+    "path": "archive/scans/1985-09/restoration/whole-issue/articles/0011/reading.json",
+    "sha256": "67d5ed747d6f3964598e3d5b467a39a38abef3197a17ab03e0233aab035a3e8c",
+    "bytes": 44597
+  },
+  "native_manifest_sha256": "10a009b9d217ee39b663d3b182c41f8d82f7a875e20e3508be1dd52a388c5f02",
+  "independent_matching_files": 87
+}

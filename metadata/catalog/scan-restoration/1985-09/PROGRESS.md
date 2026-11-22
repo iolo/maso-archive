@@ -35,6 +35,7 @@ The [inventory](inventory.json) pins four cover faces and 258 numbered pages to 
 | [0012](0012.json) | 유틸리티 : 네바다에디터 | 126–132 | Restored all five sections of the Nevada Editor tutorial and its terminal prompts. Checked the key assignments and both replacements. The lyric-based example documents survive as figures. | 179 |
 | [0029](0029.json) | 복덕방 | 244–249 | Restored the entry rules, coupon and all 58 reader notices: seven wanted, 23 exchange and 28 sale. Joined eight continuations across columns or pages. Two independent builds matched across 298 files. | 298 |
 | [0010](0010.json) | 테크니컬 : 애플II용 A/D변환기 | 218–223 | Restored the two listings, six tables and ten numbered figures. Reassembly matched all 35 printed bytes. Table 6 has three slot base addresses that disagree with the rule on the same page. | 133 |
+| [0011](0011.json) | MSX용 롬 라이터 | 212–217 | Restored both circuit diagrams and 233 assembler lines. Compared all 368 loader bytes with the listing and recorded four differences and the trailing STOP. | 87 |
 
 ## Page ownership
 
