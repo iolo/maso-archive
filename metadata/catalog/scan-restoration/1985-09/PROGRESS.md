@@ -17,3 +17,7 @@ The [inventory](inventory.json) pins four cover faces and 258 numbered pages to 
 ## Page ownership
 
 The [source ledger](source-accounting.json) locates all 37 catalogued articles and accounts for all 262 supplied scans. Page 256 holds both the afterword and the advertiser index. Two additional TIPS articles appear outside the printed contents. The MSX character-color article occupies the lower part of page 39. The Apple screen-code article starts at the bottom of page 41 and continues with its table and programs on page 42. Both require separate readings. The ledger also identifies panels that share space with catalogued articles.
+
+## Four cover faces
+
+Two [cover builds](covers.json) matched across all eleven files. The front identifies September 1985 and the 3,000 won price. The inside faces advertise SKC floppy disks and Daewoo’s September 9–15 disk-drive sale. The back advertises Qnix PC24 printers. The review preserves the original wear and the spine text.
