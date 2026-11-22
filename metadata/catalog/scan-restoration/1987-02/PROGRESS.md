@@ -187,3 +187,7 @@ Transcribed 265 symbol names and addresses in both the alphabetical and numerica
 ## Apple Sprite Processor guide and supporting listings, pages 132–137
 
 Restored the routine guide, 19-entry calling table and lists 1–3, including the 71-line sprite demonstration. The GET-UTILITY assembly listing contains 113 bytes at $0300–$0370. The short monitor entry skips two bytes, and its BSAVE length omits the final RTS. The transcription preserves both examples as printed. The main ASP source starts on page 137. [Guide and examples receipt](0025-guide.json)
+
+## 애플용 스프라이트 프로세서(2), pages 132–149
+
+Restored all 1,541 numbered lines of the Merlin source, its supporting programs and both 265-symbol indices. The main listing emits 3,142 bytes from $8700 through $9345. Its opcodes, operands, branch targets and data agree with the magazine dump when checked against the February correction on page 123. The review preserves the printed doubled X on line 682 and the short monitor-entry discrepancies. The [article receipt](0025.json) records a match across 229 files in two independent exports.
