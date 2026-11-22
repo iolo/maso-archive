@@ -39,3 +39,7 @@ The prize spread retains the entry terms and twenty captioned sponsor cells. The
 The [source survey](source-location-survey.json) accounts for each of the 240 numbered scans. Forty listed articles have body material in the supplied volume. The forty-first is the missing shop map. On pages 79–85 the rotated 붓한자루 source listing shares each scan with 에디터의 변천. The listing continues through 106. Page 143 contains the end of QA and the separate 디버깅룸 corrections.
 
 The printed contents assign 시스템 콜을 쓰려면 to 229 and 터보 폰트 에디터 to 234. The actual articles open in the reverse order. The survey preserves both references and the observed page ranges. The editorial on 13, the Turbo column notices on 86 and 239, the afterword on 240 and the rear forms also have source records.
+
+## 편집자 노트, page 13
+
+The [editorial record](unlisted-013.json) locates the title, winter photograph, five transcribed paragraphs and printed folio on the reference scan. The editors explain how the wider page accommodates program listings, why they support Turbo Pascal on several machines and which questionnaire submissions count. The page and evidence checksums and all eight region bounds passed verification.
