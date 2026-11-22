@@ -1,0 +1,54 @@
+{
+  "volume": "1987-01",
+  "article": "애플용 스프라이트 프로세서(1)",
+  "toc_entry_id": "maso-1987-01-toc-0032",
+  "page": 147,
+  "source": {
+    "path": "archive/scans/1987-01/pages/page-147.jpg",
+    "sha256": "3dae7b4c71b74785d1623c42f4273a6d5fc32a4473931b3227ffc3d01a9d77d2",
+    "bytes": 7911791
+  },
+  "reading": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/asp/147.txt",
+    "sha256": "140b1e7c5bc184cef379969ff18b9e3b088522b8fcdba89ef0fc3456e2135970",
+    "bytes": 2257
+  },
+  "scope": "List 1, first three printed panels",
+  "rows": 60,
+  "bytes_transcribed": 480,
+  "print_order": [
+    {
+      "panel": 1,
+      "last_row": "8838"
+    },
+    {
+      "panel": 3,
+      "last_row": "8798"
+    },
+    {
+      "panel": 2,
+      "last_row": "88D8"
+    }
+  ],
+  "verified_address_groups": [
+    {
+      "start": "8700",
+      "end": "879F",
+      "printed_footer_panel": 3,
+      "column_sums": "CD 28 E6 61 AF 10 B1 57"
+    },
+    {
+      "start": "87A0",
+      "end": "883F",
+      "printed_footer_panel": 1,
+      "column_sums": "A6 A2 F9 CF 13 42 63 74"
+    },
+    {
+      "start": "8840",
+      "end": "88DF",
+      "printed_footer_panel": 2,
+      "column_sums": "AB 5F C7 21 91 7E 33 2F"
+    }
+  ],
+  "verification": "All 60 printed row checksums, 24 column sums and three footer totals match. Each footer belongs to the address group identified above. The transcription preserves the three terminal rows and footers in their printed positions."
+}

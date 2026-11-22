@@ -207,3 +207,7 @@ The domestic news pages include the fourteen-row used-computer inventory, the an
 ## 해외뉴스, pages 128–131
 
 The overseas news transcription follows the reports across all four pages, including the Farsight screen and the closing Toshiba laptop report. The article map distinguishes the bookstore advertisement on the last page. The [article receipt](0023.json) records a match across 152 files in two independent exports.
+
+## 애플용 스프라이트 프로세서(1), dump listing on page 147
+
+Transcribed 60 rows (480 bytes) of list 1. The page prints panels 1, 3 and 2 from left to right, and each panel ends with a row belonging to a different address group. Reading by address gives continuous data from $8700 through $88DF. All 60 row checksums match. The eight column sums and overall checksum for each address group match a footer elsewhere on the page. The [page 147 receipt](0032-listing-147.json) identifies each footer and pins the transcription in print order. The rest of the listing and article remain under restoration.
