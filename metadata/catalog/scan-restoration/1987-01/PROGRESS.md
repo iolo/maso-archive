@@ -159,3 +159,7 @@ The [Byte Electronics panel](unlisted-041.json) occupies the right half of the f
 ## 복덕방, pages 137–139
 
 The classifieds preserve the printed sale, exchange and wanted notices and the used-price guide. Page 138 repeats the same FC-80 exchange with a longer address the second time. Both notices were retained. The [article receipt](0026.json) records a match across 68 files in two independent exports.
+
+## ASM/FORTH(4) : 연산과 제어 워드, pages 42–51
+
+The arithmetic, branch, loop and return examples and two stack diagrams were checked against the ten pages. The article is partial because the CALTBL example prints only three of the four operator addresses. The source download retains the trailing comma. The [article receipt](0013.json) records a match across 349 files in two independent exports.

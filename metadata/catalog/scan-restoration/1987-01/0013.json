@@ -1,0 +1,29 @@
+{
+  "article": {
+    "path": "archive/scans/1987-01/packages/whole-issue/0013.json",
+    "sha256": "7418fa0ddd6057baca3a10ad0727029e02b4611023fc157bfbfdd4c5c91dd5c0",
+    "bytes": 82961
+  },
+  "title": "ASM/FORTH(4) : 연산과 제어 워드",
+  "toc_entry_id": "maso-1987-01-toc-0013",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0013/map.json",
+    "sha256": "16147aff81d2b48b730543d7210e92077ab75ac8eaaac897f84f642c697a6bc4",
+    "bytes": 46984
+  },
+  "reading": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0013/reading.json",
+    "sha256": "bd8e77f23aeb36155f578ea3e511bf9ac15bf4015b27e6c3afadeb92e372bed1",
+    "bytes": 64604
+  },
+  "native_manifest_sha256": "9970092ef25770dc7e3b0fc553b660da57a0660df77495c3be5dbf599f2c3f18",
+  "independent_matching_files": 349,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "f1decc71882aad81f2026a29d344376de85825f737709b1f6362ffe56195f166",
+    "bytes": 5120
+  },
+  "code_examples": 31
+}
