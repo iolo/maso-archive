@@ -21,6 +21,7 @@ The [inventory](inventory.json) pins four cover faces and 258 numbered pages to 
 | [0019](0019.json) | 조이스틱 두 개를 쓰는 법 | 43 | Read both four-line joystick tests and checked the port numbers and three labelled sockets against the wiring diagram. | 50 |
 | [0016](0016.json) | 개량된 EPROM 라이터 | 36–37 | Checked the 2716 circuit, three BASIC replacement lines and the address conversion table. Preserved the printed non-hexadecimal upper bound for review. | 74 |
 | [0017](0017.json) | 프로그램을 보호하는 법 | 38–39 | Read the Apple DOS protection tip, checked the catalog and listing commands, and separated the unrelated MSX article on the same page. | 60 |
+| [0018](0018.json) | 기계어에 브레이크가 걸린다 | 40–41 | Verified the Z80 object bytes one instruction at a time against the separate 64-byte dump and recorded the line-number differences in the prose. | 49 |
 
 ## Page ownership
 

@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-09/packages/whole-issue/0018.json",
+    "sha256": "3fbb27657a83b678540950b253a87be11afc03d0687f263fadd52c5902e26df0",
+    "bytes": 11244
+  },
+  "title": "기계어에 브레이크가 걸린다",
+  "toc_entry_id": "maso-1985-09-toc-0018",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-09/restoration/whole-issue/articles/0018/map.json",
+    "sha256": "74e79225e8d617992b7322d1353b9779402e1ef9ac9370b56d8f703f5bd07c81",
+    "bytes": 6526
+  },
+  "reading": {
+    "path": "archive/scans/1985-09/restoration/whole-issue/articles/0018/reading.json",
+    "sha256": "7f75a095e30f746e714266b5eb11ff2f4268402d036a7f1c1180937335815290",
+    "bytes": 16745
+  },
+  "native_manifest_sha256": "a7d2ebb0dc5a8c4c26e962ed08adc7f53c54dfe52c14e0ea15bb4796b053c469",
+  "independent_matching_files": 49
+}
