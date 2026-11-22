@@ -1,0 +1,30 @@
+{
+  "article": {
+    "path": "archive/scans/1987-01/packages/whole-issue/0014.json",
+    "sha256": "652cf8614698d11ccb88c70851d5f697c671435b840f8e80e735ac3596ebfb3a",
+    "bytes": 47000
+  },
+  "title": "BDS-C(5) : 패키지 사용법(1)",
+  "toc_entry_id": "maso-1987-01-toc-0014",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0014/map.json",
+    "sha256": "e8e5f1826588b4da0df0043da351d5f6cdeb1677dee84fb970cd2d5d496ae046",
+    "bytes": 24862
+  },
+  "reading": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0014/reading.json",
+    "sha256": "cfcc19efcd7bfe6d16c905eb87dfdadc60926d8c858f28a195b23cdcc0276e78",
+    "bytes": 53393
+  },
+  "native_manifest_sha256": "86148744a724f8a8e122537aa9dcb98148e59a5bf82c54f367d2609fcdc7b9d8",
+  "independent_matching_files": 193,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "9c01e64dd1f10daf77f08e3183af21d76c71aeb17f6b67dc80417588a649aac6",
+    "bytes": 4828
+  },
+  "numbered_programs": 3,
+  "terminal_transcripts": 4
+}

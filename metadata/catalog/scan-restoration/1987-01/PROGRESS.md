@@ -163,3 +163,7 @@ The classifieds preserve the printed sale, exchange and wanted notices and the u
 ## ASM/FORTH(4) : 연산과 제어 워드, pages 42–51
 
 The arithmetic, branch, loop and return examples and two stack diagrams were checked against the ten pages. The article is partial because the CALTBL example prints only three of the four operator addresses. The source download retains the trailing comma. The [article receipt](0013.json) records a match across 349 files in two independent exports.
+
+## BDS-C(5) : 패키지 사용법(1), pages 52–58
+
+All five package descriptions, the three numbered listings and four terminal panels were compared with the scans. The downloadable listing retains the unclosed help call on page 56 and incomplete statements in the overlay example on page 57. The [observation receipt](0014-observations.json) identifies the mapped regions. The [article receipt](0014.json) records a match across 193 files in two independent exports.
