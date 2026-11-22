@@ -4,7 +4,9 @@
 
 The [inventory](inventory.json) pins the reviewed reading order for four cover faces and 270 numbered source images. The printed contents occupies the two-page spread in source image 17. Image 19 is also a two-page spread and contains advertising. The skipped filename numbers 18 and 20 do not establish that physical pages are missing. The last four numbered images contain a greeting card and payment or subscription forms.
 
-The canonical contents queue contains 49 identities, including seven with child entries. Article boundaries, inserts and shared pages are being checked against the print.
+## Page-by-page location survey
+
+The [source location survey](source-location-survey.json) accounts for all 270 numbered images and four cover faces. Of the 49 contents entries, 39 have material in the main volume, seven are headings and three belong to a separately bound year-end supplement. The front cover, the contents panel on scan 17 and the editorial on page 26 identify that supplement. The supplied scans preserve the three titles. Its interior pages are absent. Individual receipts below record which located articles have been transcribed and rebuilt.
 
 ## Verified article packages
 

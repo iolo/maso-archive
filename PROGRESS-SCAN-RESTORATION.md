@@ -4,7 +4,7 @@ Updated 2026-11-22. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 ## December 1985 scan volume
 
-The source inventory is verified. All 274 reference images are accounted for, including the contents and advertising spreads. The canonical queue has 49 entries. Eleven article packages have passed independent rebuilds. Ten are readable and MLE III on pages 41–42 is partial because its printed bytes disagree with the keyboard mapping and loop described in the article. All eight articles in the program section have been located. The four-face cover package also passed an independent rebuild. Further article restoration and cover-to-cover verification are pending. [December restoration log](metadata/catalog/scan-restoration/1985-12/PROGRESS.md)
+The source inventory is verified. All 274 reference images are accounted for, including the contents and advertising spreads. The canonical queue has 49 entries. The page survey located 39 entries in the main volume, seven headings and three title-only entries for the separate supplement. Twelve article packages have passed independent rebuilds. Eleven are readable and MLE III on pages 41–42 is partial because its printed bytes disagree with the keyboard mapping and loop described in the article. All eight articles in the program section have been located. The four-face cover package also passed an independent rebuild. Further article restoration and cover-to-cover verification are pending. [December restoration log](metadata/catalog/scan-restoration/1985-12/PROGRESS.md)
 
 ## September 1985 scan volume
 
