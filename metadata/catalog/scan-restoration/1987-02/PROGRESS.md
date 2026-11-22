@@ -131,3 +131,7 @@ Restored the explanation, eight numbered diagrams, worked sorting trace, index t
 ## 프린터 스플러의 분석, explanation on pages 79–81
 
 Restored the explanation of all six routines, the three diagrams and the SSCC notice. The review preserves the printed spellings OHTIMZ and B.GENPNT. Checked the figure order, routine numbers, page checksums and region bounds. The sideways assembly listing and symbol index continue on pages 82–86. [Guide receipt](0010-guide.json)
+
+## Doosan office relocation notice, page 81
+
+The notice below the printer-spooler article records the move date, address, telephone changes, fax, telex and map. Checked its source checksum and panel coordinates. [Page 81 receipt](unlisted-081.json)

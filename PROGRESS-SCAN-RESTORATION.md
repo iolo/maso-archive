@@ -4,7 +4,7 @@ Updated 2026-11-23. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 ## February 1987 scan volume
 
-All 244 numbered scans and four covers passed checksum verification. The four covers, printed contents, fourteen of 36 listed articles and supplementary material on 41 numbered pages have been restored. Pages 1–78 each have a restored article, contents page or supplementary record. The heapsort article on pages 53–61 includes the BASIC, Fortran and Pascal listings. [February restoration log](metadata/catalog/scan-restoration/1987-02/PROGRESS.md)
+All 244 numbered scans and four covers passed checksum verification. The four covers, printed contents, fourteen of 36 listed articles and supplementary material on 42 numbered pages have been restored. Pages 1–78 each have a restored article, contents page or supplementary record. The heapsort article on pages 53–61 includes the BASIC, Fortran and Pascal listings. [February restoration log](metadata/catalog/scan-restoration/1987-02/PROGRESS.md)
 
 ## January 1987 scan volume
 
