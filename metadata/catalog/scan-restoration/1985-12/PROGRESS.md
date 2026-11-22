@@ -213,3 +213,7 @@ The [Z80 assembly listing](0045-source.json) has 650 numbered lines. Pasmo repro
 The [MSX game article](0045.json) includes the eleven-part design discussion, eight diagrams, the separate character-code chart and all three listings. The independent rebuild matched the article and its listing download. The package is partial because the printed BASIC score tune is clipped at the column boundary.
 
 All 42 December 1985 article packages have passed independent rebuilds. Twenty-five are readable and seventeen carry documented gaps or uncertain readings, including three entries from the missing bound supplement. The supplementary-page review and whole-volume export verification remain.
+
+## December equipment advertisements, pages 11, 13 and 15–16
+
+The [GoldStar fax](unlisted-011.json), [HART anniversary sale](unlisted-013.json), [Ace SH-100](unlisted-015.json) and [TriGem trade-in](unlisted-016.json) records preserve the original advertisements, technical claims, prices where printed, and seller details. The TriGem offer ran from November 25 through December 31 and names separate suggested prices for the 88Ⅱ and AT.
