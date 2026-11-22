@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-12/packages/whole-issue/0015.json",
+    "sha256": "bb726be5491b7bc1f0e8f301683d09e74658a22801faef4b1fd005d2e6fcf8f0",
+    "bytes": 37199
+  },
+  "title": "그래픽+텍스트",
+  "toc_entry_id": "maso-1985-12-toc-0015",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0015/map.json",
+    "sha256": "67a905a586d51a15c6109a0ec37d6651c96cb44fda80ab8313c4f26234a197fb",
+    "bytes": 24320
+  },
+  "reading": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0015/reading.json",
+    "sha256": "0f37f19a0661dcbb61c80e1ae81f598f063a296e99ccda6c75202052fb228926",
+    "bytes": 64022
+  },
+  "native_manifest_sha256": "e178165b2628caf97cc5f4fba34ebf092e5844e308fd6b5e8c9406893a418ee4",
+  "independent_matching_files": 150
+}

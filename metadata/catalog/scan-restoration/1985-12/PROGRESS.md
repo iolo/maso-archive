@@ -49,6 +49,7 @@ The [source location survey](source-location-survey.json) accounts for all 270 n
 | [0002](0002.json) | MSX의 모든 것(6) : 회전 스크롤과 ESCAPE SEQUENCE | 73–85, 87–103 | Partial. All 25 tutorial tables and the complete BIOS appendix are transcribed. All 991 appendix bytes reassemble. The two scrolling listings and the worked PSET figure disagree in print. | 381 |
 | [0010](0010.json) | ANIMATION | 149–159 | Three listings checked, including 165 Applesoft lines, both binary dumps and a successful background replay using the instructed save lengths. | 163 |
 | [0014](0014.json) | 스크린 에디터 | 170–176 | Partial. Verified the 2,240 printed bytes and transcribed the two key tables. The cassette instructions include 64 additional bytes. | 174 |
+| [0015](0015.json) | 그래픽+텍스트 | 178–185 | Partial. Both listings, the commands and the memory map are restored. The final BASIC subroutine lacks its return, and several display glyphs are uncertain. | 150 |
 
 ## Article locations checked against the scans
 
@@ -172,3 +173,5 @@ The [object listing](0014-editor.json) covers B000 through B8BF. All 280 row che
 ## 그래픽+텍스트 machine-code listing, page 182
 
 The [PROCESSM listing](0015-processm.json) preserves 848 bytes from 554A through 5899, the inclusive range in the cassette instructions. All 105 printed row checksums match. The last row shows FF followed by seven zero bytes and leaves the checksum field blank.
+
+The [PROCESSB transcription](0015-processb.json) contains 245 numbered lines. All numeric branch targets resolve, and each of the 23 commands in the dispatch table has a matching label. The guide spells DOWN and the program spells DAWN. The scrolling command guide is called by GOSUB but ends at line 21020 without a printed RETURN. Several display glyphs also remain uncertain. The [article package](0015.json) preserves the command guide, the eight-direction keyboard diagram, all four graphics-page ranges and both listings. The independently rebuilt listing download matches the reviewed BASIC text and machine bytes.
