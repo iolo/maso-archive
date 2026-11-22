@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-02/packages/whole-issue/0006.json",
+    "sha256": "85dc470059314de95ed0eac48841ab617d26bde8c19bafd4b84afc268bd0e92b",
+    "bytes": 77772
+  },
+  "title": "어떤 프로그래밍 언어를 쓰십니까?(4) : 70년대 초기의 프로그래밍 언어",
+  "toc_entry_id": "maso-1987-02-toc-0006",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0006/map.json",
+    "sha256": "10e42a023044975c3c31d3421dc245116d0db73cb361ebb494e4f34cb6e6c753",
+    "bytes": 48061
+  },
+  "reading": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0006/reading.json",
+    "sha256": "ae77d91ad2d4813307b664c7439f38542eb4eddd5001d52985c4d446f60a46e6",
+    "bytes": 99204
+  },
+  "native_manifest_sha256": "eda53e3bfd4f8a2f280bbda9682a91487e643236afe4b196b6bab89b272efce3",
+  "independent_matching_files": 339,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "d480cc6175b7706ef66ba50a29523a191ee9d2b1afa0ba8cd42834dc0ea57c06",
+    "bytes": 597
+  }
+}

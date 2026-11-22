@@ -91,3 +91,7 @@ Restored the trade-in offer and contact information for the Seoul and Busan shop
 ## 특집 : IBM-PC용 램상주 프로그램의 제작, pages 65–77
 
 The transcription includes the guide, twelve numbered figures, keyboard status diagram, assembler printout and batch file. Listing rows 2–365 remain in their printed order. The five printed messages match their hexadecimal bytes, and the instruction sizes account for the full range from 01F7h to 0374h. The assembler reports zero warning and severe errors. The batch file retains its printed ASMFAIL/ASMFILE discrepancy. The [article receipt](0001.json) records a match across 179 files in two independent exports.
+
+## 어떤 프로그래밍 언어를 쓰십니까?(4) : 70년대 초기의 프로그래밍 언어, pages 28–35
+
+Restored the fourth installment of the programming-language survey, with six diagrams, four pull quotes, the SNOBOL pattern examples and the APL vector and triangle calculations. The text retains the deliberately unequal vector lengths and the distinction the author makes between a terminal response and an entered expression. The [article receipt](0006.json) records a match across 339 files in two independent exports.
