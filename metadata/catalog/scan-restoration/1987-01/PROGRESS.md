@@ -291,3 +291,7 @@ Restored the comparison of dBASE III, informix 3.3 and R:BASE 5000. Checked six 
 ## 워드프로세서 : 중앙한글 PT-80T 버전, pages 207–212
 
 Restored 박호용’s PT-80T adaptation, its output samples, printer profile and all three listings. All 149 address-row checksums and eight sets of panel sums agree with the transcribed 1,186-byte printer driver. The listing download also contains PRINTER1 and MAIN MENU, including the dispatch table and monitor command that wrap across columns and pages. The [article receipt](0043.json) records a match across 144 files in two independent exports.
+
+## 프로그램 변환 : 애플 베이직을 IBM-PC 베이직으로, pages 224–228
+
+Restored 이기성’s conversion guide and five paired BASIC examples. Table 1 compares 56 commands across a facing-page spread. All 28 rows in its second panel were matched with the IBM-PC column on page 225. Table 2 has 29 DOS command comparisons. The listing download preserves the illustrated Apple and IBM-PC fragments in example order. The [article receipt](0046.json) records a match across 225 files in two independent exports.

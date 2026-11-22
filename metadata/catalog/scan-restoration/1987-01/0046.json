@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-01/packages/whole-issue/0046.json",
+    "sha256": "902015365d2f3b2ff6d3ebfe467fc3a58a220c6f6c514efce6d22b6bc05c405e",
+    "bytes": 51956
+  },
+  "title": "프로그램 변환 : 애플 베이직을 IBM-PC 베이직으로",
+  "toc_entry_id": "maso-1987-01-toc-0046",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0046/map.json",
+    "sha256": "bdf7e2e5bf7588f8455c0152da756c82bfdb37f991e26315c96c0940557e5d37",
+    "bytes": 28712
+  },
+  "reading": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0046/reading.json",
+    "sha256": "3e0ce4261cee03ed45e78a9c7846b70b3b6570fdc405e7bbdb64318d09f6238e",
+    "bytes": 43449
+  },
+  "native_manifest_sha256": "4158e4f86bcc54e670022e3f4e4e6f35c2a5bda2bc0d73e580ed3c551f1fe84d",
+  "independent_matching_files": 225,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "3dd9cfa421a9cfb310fbb2832290118eed5fada2f14d8002d6f9e06eabdef020",
+    "bytes": 4942
+  }
+}
