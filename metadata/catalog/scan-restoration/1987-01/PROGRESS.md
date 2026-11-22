@@ -255,3 +255,7 @@ Verified a partial transcription of the printed title, author and affiliation, f
 ## 하드록이 소프트웨어를 지켜드립니다, pages 182–185
 
 Restored the interviews with the developer and distributor, the product specification box and floppy and hard disk use diagrams, the Prolok sidebar and the closing photograph. The quoted prices and market projections follow the printed report. The [article receipt](0037.json) records a match across 132 files in two independent exports.
+
+## 도스를 추적해 보면, pages 186–187
+
+Restored the Applesoft installer, assembly listing, sample disk reads and both symbol tables. Compared the 28 monitor bytes in BASIC line 10 with all assembled bytes and checked the addresses in sequence. The [article receipt](0039.json) records a match across 61 files in two independent exports.

@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-01/packages/whole-issue/0039.json",
+    "sha256": "b74726819388b44c4f7c9defc1dfa5839ec2515034d562d2f24572022f005347",
+    "bytes": 13823
+  },
+  "title": "도스를 추적해 보면",
+  "toc_entry_id": "maso-1987-01-toc-0039",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0039/map.json",
+    "sha256": "9129f5efef6071d2e881a2a2ec85362aec740c8c90bc510a75da94e378fec0e2",
+    "bytes": 7303
+  },
+  "reading": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0039/reading.json",
+    "sha256": "cb77e09a2d54cf1c00d3b6982f6b136b43599ba48870d049baf6eeadc4a663c4",
+    "bytes": 12941
+  },
+  "native_manifest_sha256": "51a404fcf2d16b4c8e4b15b5fb3b149d91ec78ab8a9fc1a930d4f1f1ab5e38f1",
+  "independent_matching_files": 61,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "5e7b9cf43312fea7de4f70c05eef20e7a134361626b3ae34aee088af42cffcfe",
+    "bytes": 1583
+  }
+}
