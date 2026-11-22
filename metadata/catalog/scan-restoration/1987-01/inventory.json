@@ -1,0 +1,70 @@
+{
+  "volume": "1987-01",
+  "source_set": {
+    "path": "archive/scans/1987-01/restoration/input-01/inventory/source-set.json",
+    "sha256": "23d16787320ada862617c1ec7602f13700abed09d3fed518d851072e87c31969",
+    "bytes": 131127
+  },
+  "queue": {
+    "path": "archive/scans/1987-01/restoration/input-01/inventory/queue.jsonl",
+    "sha256": "23f16ec8512696a94dd31a7057a30f8005c5b7c0ad21ecc9efac9cc2b691bdeb",
+    "bytes": 47041
+  },
+  "reference_images_checked": 244,
+  "ordered_sources": 244,
+  "numbered_source_images": 240,
+  "cover_faces": 4,
+  "toc_identities": 49,
+  "parent_identities": [
+    "maso-1987-01-toc-0001",
+    "maso-1987-01-toc-0004",
+    "maso-1987-01-toc-0010",
+    "maso-1987-01-toc-0020",
+    "maso-1987-01-toc-0031",
+    "maso-1987-01-toc-0035",
+    "maso-1987-01-toc-0038",
+    "maso-1987-01-toc-0047"
+  ],
+  "contents_sources": [
+    {
+      "path": "archive/scans/1987-01/pages/page-009.jpg",
+      "sha256": "129d39d8e6125047d976d29ae2277d024645d98943eb48141b70dd8242337f02",
+      "bytes": 10123120
+    }
+  ],
+  "missing_source_filename_numbers": [
+    65,
+    66,
+    67,
+    68
+  ],
+  "gap_evidence": {
+    "donor_notes": [
+      {
+        "path": "archive/scans/1987-01/notes/마이크로소프트웨어_037호_1987_01(1).txt",
+        "sha256": "06cabf64697a3956fc0167eba03fb5cb3802f4b7df8afc5b5643b308bec47294",
+        "bytes": 14
+      },
+      {
+        "path": "archive/scans/1987-01/notes/마이크로소프트웨어_037호_1987_01.txt",
+        "sha256": "06cabf64697a3956fc0167eba03fb5cb3802f4b7df8afc5b5643b308bec47294",
+        "bytes": 14
+      }
+    ],
+    "source_text": "65~68 뜯겨나감",
+    "adjacent_scans": [
+      {
+        "path": "archive/scans/1987-01/pages/page-064.jpg",
+        "sha256": "02693b9d55b3afe1cf5669be622344b79fc5be8ae143b06da67f4684ee49c54d",
+        "bytes": 11803679
+      },
+      {
+        "path": "archive/scans/1987-01/pages/page-069.jpg",
+        "sha256": "008c9dad7cf84b8a146c58f60f021a18427b9e8198ecb748580e1148de69891f",
+        "bytes": 9204249
+      }
+    ],
+    "contents_entry": "maso-1987-01-toc-0016",
+    "review": "The contents on scan 9 list the Sewoon computer shop floor plan at 65. Scan 64 is a shop advertisement. The next scan opens 붓한자루 at printed page 69. The notes report four torn-out pages. Interior contents of that span remain unknown."
+  }
+}
