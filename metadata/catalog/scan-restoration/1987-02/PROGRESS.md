@@ -135,3 +135,7 @@ Restored the explanation of all six routines, the three diagrams and the SSCC no
 ## Doosan office relocation notice, page 81
 
 The notice below the printer-spooler article records the move date, address, telephone changes, fax, telex and map. Checked its source checksum and panel coordinates. [Page 81 receipt](unlisted-081.json)
+
+## 프로그램 분석 : 프린터 스풀러의 분석, pages 79–86
+
+Restored the six routine descriptions, three diagrams and SSCC notice with the complete 492-line assembler listing. Checked both macro expansions, the loader length, all five status messages and all 56 symbol addresses against the printed symbol table. The cross-reference retains the printed CR and LF continuation-line references. The listing download matches the reviewed code blocks. The [article receipt](0010.json) records a match across 140 files in two independent exports.

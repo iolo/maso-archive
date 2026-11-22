@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-02/packages/whole-issue/0010.json",
+    "sha256": "70288163a2601651cd813a72ea1420ad744c92af08425e62219eb345c2c92d53",
+    "bytes": 34298
+  },
+  "title": "프로그램 분석 : 프린터 스풀러의 분석",
+  "toc_entry_id": "maso-1987-02-toc-0010",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0010/map.json",
+    "sha256": "84e40659c738566ba06961c3990bc7f805c0760dd6d45f60356809fe651fa62c",
+    "bytes": 22108
+  },
+  "reading": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0010/reading.json",
+    "sha256": "d9b5652c4ec661d049a6679477d55de2063989c4a7d6d32893cd18c4291d3cae",
+    "bytes": 80882
+  },
+  "native_manifest_sha256": "367bd84604d5aa6cc8dba21e4b7e24dd1c56dd89c048397c47da36fd1564e959",
+  "independent_matching_files": 140,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "8f5b7f6096261ef41db48b44fe9b3d85f21ea54098eec131212b08251855ab9a",
+    "bytes": 25914
+  }
+}
