@@ -15,6 +15,7 @@ The canonical contents queue contains 49 identities, including seven with child 
 | [0031](0031.json) | 광고색인 | 264 | Verified 34 advertiser rows, including all three cover references and duplicate page 11. | 20 |
 | [0016](0016.json) | MSX 연속포크 | 186–187 | Verified the eight-value test, all 19 NPOKE and 16 MOVE bytes, and both relative branches. Line 160 prints INC BE where the diagram gives INC DE. | 87 |
 | [0024](0024.json) | 원고모집 | 42 | Read the pencil headline, submission instructions and return terms. Excluded the adjacent MLE III continuation. | 17 |
+| [0028](0028.json) | 소프트웨어 공모 | 201 | Read the full monthly contest notice and verified the judging weights, entry conditions and awards. | 25 |
 
 ## Article locations checked against the scans
 

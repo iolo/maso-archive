@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-12/packages/whole-issue/0028.json",
+    "sha256": "06e110fc0f7e4859f1e074aa99ddf854f26667e1cd89701a2c6938870e7545fe",
+    "bytes": 5304
+  },
+  "title": "소프트웨어 공모",
+  "toc_entry_id": "maso-1985-12-toc-0028",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0028/map.json",
+    "sha256": "b1e9f352247a3b0790ae90742ab1eeb9941d0d5537f4d2f1fc7c55b553bd155e",
+    "bytes": 4210
+  },
+  "reading": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0028/reading.json",
+    "sha256": "0b7c1decc462d28f27beacc280b2b1fd13c583500478eec6eedf2e4389495d7c",
+    "bytes": 7707
+  },
+  "native_manifest_sha256": "8be2a1764b47c2d4fb92f2ccbc2909a1afea084b0b023ccb90522203f09a65c4",
+  "independent_matching_files": 25
+}
