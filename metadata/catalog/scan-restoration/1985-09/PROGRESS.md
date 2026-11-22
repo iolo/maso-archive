@@ -17,6 +17,7 @@ The [inventory](inventory.json) pins four cover faces and 258 numbered pages to 
 | [0023](0023.json) | 애독자 광장 | 27–28 | Restored seven signed reader letters and both editorial answers. Corrected the source ledger after identifying the shaded replies on page 28. | 96 |
 | [0025](0025.json) | QA | 32–33 | Read all four technical questions and replies and mapped the two SPC scrolling diagrams. Recorded the apparent gap in the printed SCREEN explanation. | 89 |
 | [0033](0033.json) | 과월호 디스켓 | 253 | Read six disk compilation inventories, the Lode Runner III level ranges, the language package prices and the ordering instructions. | 60 |
+| [0024](0024.json) | 입력이 힘드십니까? | 29–31 | Compared both assembly examples and three checksum programs with the September print. Verified every checksum against its row of bytes. | 101 |
 
 ## Page ownership
 
