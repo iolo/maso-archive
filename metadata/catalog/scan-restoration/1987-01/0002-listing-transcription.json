@@ -1,0 +1,122 @@
+{
+  "volume": "1987-01",
+  "title": "붓한자루",
+  "stage": "partial-program-transcription",
+  "panel_order": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/brush-line-index.json",
+    "sha256": "340eeaa8f2e52183ff236239bd6ce2d364f52bfafadb39ca17c7387664bbe7f9",
+    "bytes": 22002
+  },
+  "panels": [
+    {
+      "page": 79,
+      "panel": "top",
+      "first": 1,
+      "last": 55,
+      "reading": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/brush-review/079-top.txt",
+        "sha256": "ec26234deec13fc67544547e33b433e17003dcd4202c5d51a368519869433875",
+        "bytes": 1209
+      }
+    },
+    {
+      "page": 80,
+      "panel": "top",
+      "first": 56,
+      "last": 110,
+      "reading": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/brush-review/080-top.txt",
+        "sha256": "6c36ea7391e6baa44fe5671ffcc9380e3f7626beabe79cd39b12eac806cc747d",
+        "bytes": 1643
+      }
+    },
+    {
+      "page": 81,
+      "panel": "top",
+      "first": 111,
+      "last": 165,
+      "reading": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/brush-review/081-top.txt",
+        "sha256": "ea64cb510a1dde6cbbc00885917bf06d9dbcd000cbcae8e7305036b024129973",
+        "bytes": 1503
+      }
+    },
+    {
+      "page": 82,
+      "panel": "top",
+      "first": 166,
+      "last": 220,
+      "reading": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/brush-review/082-top.txt",
+        "sha256": "a6c0f0dc8d3fc6f667f00c68ae19ae146d2d12d8f8dc38139b1839b03933af7b",
+        "bytes": 1177
+      }
+    },
+    {
+      "page": 83,
+      "panel": "top",
+      "first": 221,
+      "last": 275,
+      "reading": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/brush-review/083-top.txt",
+        "sha256": "eeaeedf45291f220200ae87ad358e33d0364c2e9f7070f4a281407a33b38a4d5",
+        "bytes": 961
+      }
+    },
+    {
+      "page": 84,
+      "panel": "top",
+      "first": 276,
+      "last": 330,
+      "reading": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/brush-review/084-top.txt",
+        "sha256": "f6117f3bbc78c4e17f8c360193ea32d6ce12cc7d6ad9ff694ef3dd7909c135be",
+        "bytes": 1275
+      }
+    },
+    {
+      "page": 85,
+      "panel": "top",
+      "first": 331,
+      "last": 385,
+      "reading": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/brush-review/085-top.txt",
+        "sha256": "82105a81ddfb9c08f903cd504d7e0d3d9fd0fc1481f2b185bb420f1e6e13eb54",
+        "bytes": 1487
+      }
+    },
+    {
+      "page": 86,
+      "panel": "top",
+      "first": 386,
+      "last": 440,
+      "reading": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/brush-review/086-top.txt",
+        "sha256": "760cf98be5b0ed5dfd98143a4c899adab63cae54d8637ec39abe029857c9c33c",
+        "bytes": 1189
+      }
+    },
+    {
+      "page": 106,
+      "panel": "top",
+      "first": 2586,
+      "last": 2617,
+      "reading": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/brush-review/106-top.txt",
+        "sha256": "a5b663678736648ab306b4bcbfdb7ecc814161636878b8755777a974c0cb31d8",
+        "bytes": 649
+      }
+    }
+  ],
+  "reviewed_numbered_rows": 472,
+  "composition_note": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/brush-review/106-composition-note.json",
+    "sha256": "347ee60c3254a746729e189b1b8b549341e787c032e11e2b43160f008ea0de4d",
+    "bytes": 1187
+  },
+  "review": [
+    "Each numbered row was compared visually with the rotated source. The tab after its number separates the printed margin from the Pascal text. Empty numbered rows are preserved.",
+    "Three curved continuation arrows place “then shift }” on line 62, “{ line buffer }” on line 98 and “temp_text_buffer);” on line 114. Those fragments are joined to their indicated lines.",
+    "Whitespace and comment rules were normalized. The visible right padding in the Korean error-message literals on pages 85–86 is approximate. Printed spellings such as “definition fo key” and “msx_column” are retained."
+  ]
+}

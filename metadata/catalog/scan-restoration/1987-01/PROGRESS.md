@@ -95,3 +95,7 @@ The seven lower-page installments trace punch cards, line editors, TECO, vi, EMA
 ## 붓한자루, printed Pascal listing order on pages 79–106
 
 The [listing index receipt](0002-listing-index.json) pins the 28 source scans and the geometry of all 96 boundary labels. Read the listing after a quarter turn clockwise. Pages 79–86 carry one panel each. Pages 87–106 continue in the lower panel and then the upper panel. The printed ranges join continuously from line 1 to line 2617. The article prose, program transcription and source review remain in progress.
+
+## 붓한자루, Pascal lines 1–440 and 2586–2617
+
+The [transcription receipt](0002-listing-transcription.json) records nine visually checked panels and the editor’s note on page 106. Three curved arrows in the opening pages join detached fragments to their original lines. The note specifies the input column after the opening bracket in five Korean prompts and in the main command menu. The Korean error messages on pages 85–86 retain their text with approximate trailing spaces. The middle of the program and the article prose still need review.
