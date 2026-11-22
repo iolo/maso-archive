@@ -95,3 +95,7 @@ The transcription includes the guide, twelve numbered figures, keyboard status d
 ## 어떤 프로그래밍 언어를 쓰십니까?(4) : 70년대 초기의 프로그래밍 언어, pages 28–35
 
 Restored the fourth installment of the programming-language survey, with six diagrams, four pull quotes, the SNOBOL pattern examples and the APL vector and triangle calculations. The text retains the deliberately unequal vector lengths and the distinction the author makes between a terminal response and an entered expression. The [article receipt](0006.json) records a match across 339 files in two independent exports.
+
+## Hardware and retail advertisements, pages 2 and 6–8
+
+Harim advertises a February 1–28 sale and prints a national dealer directory. Computer Town gives its Sunday hours and membership terms. Korean Personal Computer Electronics prices the MSX bundle separately from its optional drives. The GoldStar advertisement lists five 5.25-inch models and two 3.5-inch models with their printed densities and capacities. Each record is bound to its February source page. [Harim](unlisted-002.json) · [Computer Town](unlisted-006.json) · [MSX bundle](unlisted-007.json) · [GoldStar](unlisted-008.json)
