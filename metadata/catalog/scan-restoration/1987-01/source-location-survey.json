@@ -1,0 +1,47 @@
+{
+  "volume": "1987-01",
+  "survey": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/source-location-survey.json",
+    "sha256": "1909c95b3c85ce3f27d5a18685b5f935b213ffe71b58661ee54813f55708ba8c",
+    "bytes": 108254
+  },
+  "numbered_sources_checked": 240,
+  "cover_faces_checked": 4,
+  "located_contents_entries": 40,
+  "unavailable_body_entries": [
+    "0016"
+  ],
+  "section_headings": 8,
+  "shared_article_pages": [
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    143
+  ],
+  "contents_reference_discrepancies": [
+    {
+      "toc_entry_id": "maso-1987-01-toc-0048",
+      "printed_contents_start": 229,
+      "observed_opening": 234,
+      "image": {
+        "path": "archive/scans/1987-01/pages/page-234.jpg",
+        "sha256": "ad6d3d585eaf7a6efb44905f8f680ee32931ada929478042a4f1fdc9d7fac925",
+        "bytes": 8560639
+      }
+    },
+    {
+      "toc_entry_id": "maso-1987-01-toc-0049",
+      "printed_contents_start": 234,
+      "observed_opening": 229,
+      "image": {
+        "path": "archive/scans/1987-01/pages/page-229.jpg",
+        "sha256": "78c6d3681bba28f315b616e5dfe302c1935ed184d4c52a47e0ea716757462555",
+        "bytes": 7734170
+      }
+    }
+  ]
+}

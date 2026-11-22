@@ -33,3 +33,9 @@ The questionnaire preserves its 59 article choices, seven preference rows and th
 ## 설문지 상품안내, pages 20–21
 
 The prize spread retains the entry terms and twenty captioned sponsor cells. The questionnaire drawing and the one-line programming contest have separate entry requirements. The [article receipt](0008.json) records a match across 40 files in two independent exports.
+
+## Page-by-page location survey
+
+The [source survey](source-location-survey.json) accounts for each of the 240 numbered scans. Forty listed articles have body material in the supplied volume. The forty-first is the missing shop map. On pages 79–85 the rotated 붓한자루 source listing shares each scan with 에디터의 변천. The listing continues through 106. Page 143 contains the end of QA and the separate 디버깅룸 corrections.
+
+The printed contents assign 시스템 콜을 쓰려면 to 229 and 터보 폰트 에디터 to 234. The actual articles open in the reverse order. The survey preserves both references and the observed page ranges. The editorial on 13, the Turbo column notices on 86 and 239, the afterword on 240 and the rear forms also have source records.
