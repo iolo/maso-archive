@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-09/packages/whole-issue/0042.json",
+    "sha256": "c4c543a1654d0eed8db7f22e3c392f9b5cdbc51402b4681c875b41c9b7c5fa7e",
+    "bytes": 41312
+  },
+  "title": "산수미사일",
+  "toc_entry_id": "maso-1985-09-toc-0042",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-09/restoration/whole-issue/articles/0042/map.json",
+    "sha256": "953e669569863409c566e9f0e819bd6ed928c9c59e6c1203e2eeb48f96004caf",
+    "bytes": 25689
+  },
+  "reading": {
+    "path": "archive/scans/1985-09/restoration/whole-issue/articles/0042/reading.json",
+    "sha256": "26c7e85d6a33061f7c4d8cca067e9d5055e361ea7a9bc593eab9a9ee714370d6",
+    "bytes": 79929
+  },
+  "native_manifest_sha256": "f4c6a2f30ed19a0b150eccb68d51b302493ab68408897e791f578a633084c0d7",
+  "independent_matching_files": 168
+}
