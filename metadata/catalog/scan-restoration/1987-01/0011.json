@@ -1,23 +1,28 @@
 {
   "article": {
     "path": "archive/scans/1987-01/packages/whole-issue/0011.json",
-    "sha256": "c4fcca3da04fb5f74a0d0e1359708f235803d6061ebcfaf567ffa71e9f1ca236",
-    "bytes": 66547
+    "sha256": "a358ac09c577c943d30650c44ed65e0e8e9cda35a7d2662ff1d7f8b8e0583471",
+    "bytes": 70003
   },
   "title": "어떤 프로그래밍 언어를 쓰십니까?(3) : 60년대의 프로그래밍 언어",
   "toc_entry_id": "maso-1987-01-toc-0011",
   "availability": "readable",
   "review_status": "sample-reviewed",
   "map": {
-    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0011/map.json",
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0011-listing-r02/map.json",
     "sha256": "67d876e52e205cdf9a2e6e157e7334408fa70d2e59b61db67917cce58b58c391",
     "bytes": 40398
   },
   "reading": {
-    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0011/reading.json",
-    "sha256": "0b58e9114857d6362e4c5aad0c8dbe314f696490461bc30de9f07df2f41681c0",
-    "bytes": 95304
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0011-listing-r02/reading.json",
+    "sha256": "26601c7c9adb461f61bda76fa6536e112eaa7864b60be62944211c486dab092c",
+    "bytes": 95336
   },
-  "native_manifest_sha256": "60ef64f32647f30fe0faf5616e449a3222b532c77bdd35d79e18cfc32bad29b1",
-  "independent_matching_files": 287
+  "native_manifest_sha256": "d798cec65cd019b0340778a384517cdbdf54739aaefda0385c2cc71032e20671",
+  "independent_matching_files": 287,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "0bf1bb0f6621a3645c84d4394cf31516c2dd129684dda125999280411f0eefe4",
+    "bytes": 810
+  }
 }

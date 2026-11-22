@@ -319,3 +319,7 @@ The [assembly receipt](volume-assembly.json) records 41 article packages and eig
 ## 1라인 콘테스트에서 1등을 하려면, listing download review
 
 Added line breaks between the printed code blocks in the download. The revised download was checked line for line against each reviewed source block. The [article receipt](0009.json) records a match across 111 files in two independent exports.
+
+## 어떤 프로그래밍 언어를 쓰십니까?(3) : 60년대의 프로그래밍 언어, listing download review
+
+Added line breaks between the printed code blocks in the download. The revised download was checked line for line against each reviewed source block. The [article receipt](0011.json) records a match across 287 files in two independent exports.
