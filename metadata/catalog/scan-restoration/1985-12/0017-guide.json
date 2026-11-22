@@ -1,0 +1,18 @@
+{
+  "volume": "1985-12",
+  "article": "미니도스 II",
+  "evidence": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/listing-review/0017-guide.json",
+    "sha256": "874c4da26a11ea98baec7b38bc296f93e59f03bde03caa2c3eeaa728b3f87077",
+    "bytes": 11156
+  },
+  "reviewed_noncode_regions": 28,
+  "source_map": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0017/map.json",
+    "sha256": "df45a96f67ca577269ec15ae1363dc620a1abd20a9c6d03de04571c24bec37c6",
+    "bytes": 36277
+  },
+  "mapped_pages": 13,
+  "printed_save_bytes": 2048,
+  "printed_dump_bytes": 2080
+}

@@ -195,3 +195,5 @@ The [MACRO-80 tutorial](0042.json) includes the relocation diagrams, worked ED s
 ## 미니도스 II object listing, pages 198–200
 
 The [machine-code transcription](0017-minidos.json) covers addresses 2000 through 281F. All 260 row checksums, 104 column checksums and 13 block totals agree with the print. The thirteenth block starts with a heading in the middle column on page 200 and continues with data in the right column. The article’s assembly source and operating instructions still need review.
+
+The [operating guide](0017-guide.json) includes the speed comparison, both screens, the table of routines and the changes for a 40-track disk. The authors specify saving and moving 2,048 bytes. The printed dump contains a further 32 bytes beyond that range. The guide and the object listing preserve both ranges. All thirteen article pages now have source regions and raw OCR. Review of the numbered assembly source is underway.
