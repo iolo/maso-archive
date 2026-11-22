@@ -158,3 +158,5 @@ The [Samsung SPC-1000A advertisement](unlisted-001.json) preserves the dog and c
 ## ANIMATION background picture data, page 159
 
 The [BACK listing](0010-back.json) contains 320 bytes from 7100 through 723F. All 40 printed row checksums, 16 column checksums and both block totals match. The save instructions on page 150 specify A4 hexadecimal bytes, ending at 71A3. The transcription preserves the additional 156 bytes in the dump. The main BASIC program, BANIMATION machine code and article text are still in progress.
+
+The [BANIMATION listing on pages 155–158](0010-banimation.json) preserves 4,320 bytes. All 540 row checksums, 216 column sums and 27 block totals match the print. The entry jumps to 693C. The initial data pointer is 7080. Page 150 gives a save length of 1080 hexadecimal bytes, covering 6000 through 707F. The dump continues through 70DF. Both the save instruction and the full dump are preserved.

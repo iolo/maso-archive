@@ -1,0 +1,20 @@
+{
+  "volume": "1985-12",
+  "article": "ANIMATION",
+  "listing": 2,
+  "pages": [
+    155,
+    156,
+    157,
+    158
+  ],
+  "checked_rows": 540,
+  "checked_column_sums": 216,
+  "checked_block_totals": 27,
+  "bytes": 4320,
+  "evidence": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/listing-review/0010-banimation.json",
+    "sha256": "0e782d271d561ba2b6f51479f618d6553b935aaa8f30c2014c509331e29dd6be",
+    "bytes": 31274
+  }
+}
