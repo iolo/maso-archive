@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-09/packages/whole-issue/0007.json",
+    "sha256": "b2c6da7a5db15f85e68446c45151df498cf331e43afd9d5bf7d4e88d8e2b9aa9",
+    "bytes": 21193
+  },
+  "title": "컴퓨터활용 ABC",
+  "toc_entry_id": "maso-1985-09-toc-0007",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-09/restoration/whole-issue/articles/0007/map.json",
+    "sha256": "558e231501ad6f8223027f89f1ba973b8d17f673b56b78f993b5952dc0f29eb3",
+    "bytes": 13658
+  },
+  "reading": {
+    "path": "archive/scans/1985-09/restoration/whole-issue/articles/0007/reading.json",
+    "sha256": "1fe297b2fa558cf040f3bdbcf0ace4a7637899b7ad6264d79bc4e55435ab90bb",
+    "bytes": 47420
+  },
+  "native_manifest_sha256": "54cb6f7b5b5d9ebb9d4b51478058f7a9d853c5a47a5f7043ab945f8c139fde0f",
+  "independent_matching_files": 88
+}
