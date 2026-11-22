@@ -42,6 +42,7 @@ The [source location survey](source-location-survey.json) accounts for all 270 n
 | [0008](0008.json) | 읽을거리 : 컴퓨터 문화의 풍속도 : 컴퓨터 유저그룹 | 54–62 | Read the main article, the four sidebars and the closing invitation. Checked 1978 and 1983 founding dates, membership counts, MAUG message limits, software titles and the joins around the Busan teachers panel. | 249 |
 | [0048](0048.json) | 긴 기계어 입력방법 | 39–41 | Partial. Assembling three Z80 listings reproduced all 53 printed bytes and the listing download. The final copy ranges leave B000H unwritten and the last save command prints BASVE. All six memory diagrams are preserved. | 92 |
 | [0029](0029.json) | 복덕방 | 257–262 | 3 wanted notices, 26 exchanges and 31 sales. Nine continuations checked across columns and pages. The unattached address on page 262 remains separate. | 109 |
+| [0047](0047.json) | 프로그램을 보호하는 법 | 36–39 | Five transcribed listings and two facsimile listings. The printed prose and code disagree on the reset address and the generated boot text. | 116 |
 
 ## Article locations checked against the scans
 

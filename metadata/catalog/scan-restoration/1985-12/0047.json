@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-12/packages/whole-issue/0047.json",
+    "sha256": "ba2ac7d439ccb96a6fe1562b6b9560f764f2b15a222c23971918d9d4086bc4f4",
+    "bytes": 26553
+  },
+  "title": "프로그램을 보호하는 법",
+  "toc_entry_id": "maso-1985-12-toc-0047",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0047/map.json",
+    "sha256": "49a90ef5681108d2bd09819085b9abadd8a5cf67ab2843f9f1845abd0bbde77d",
+    "bytes": 20871
+  },
+  "reading": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0047/reading.json",
+    "sha256": "a375bd749f83c337190ca7db6e8619a53ea34b11e5d5a77528d4f661d0cce5d7",
+    "bytes": 23176
+  },
+  "native_manifest_sha256": "6e5b1f911edbebbaa09d2dbbb3feaf0403f3493fd796f5e88d275ec42cecc16a",
+  "independent_matching_files": 116
+}
