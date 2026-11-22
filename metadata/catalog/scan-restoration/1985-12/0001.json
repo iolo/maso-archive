@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-12/packages/whole-issue/0001.json",
+    "sha256": "b74f5e36f4818379eafbe3cc66f3e09040a1681140bde2b23fbd6c2aba89fb02",
+    "bytes": 48897
+  },
+  "title": "특집 : 퍼스널 컴퓨터와의 만남",
+  "toc_entry_id": "maso-1985-12-toc-0001",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0001/map.json",
+    "sha256": "d1eb730ce293ddef07e060c7e10044173c8edd35eaa44d72063ec4461a6dc6ff",
+    "bytes": 29143
+  },
+  "reading": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0001/reading.json",
+    "sha256": "798ea9d7d21b707acff357c7de2cd5574b500879e01f43d12c4e30aeb0b4169a",
+    "bytes": 66823
+  },
+  "native_manifest_sha256": "d431a99941848bbb71b7b8ca8a795976f685a0c9a10a07f6217b0fc4917c831a",
+  "independent_matching_files": 196
+}

@@ -38,6 +38,7 @@ The [source location survey](source-location-survey.json) accounts for all 270 n
 | [0033](0033.json) | 정보 레이다 | 132–135 | Restored all fifteen news briefs, three photographs and the disk illustration. Checked the UNIX model list, ROM writer specifications and the four-day Samsung seminar schedule. | 160 |
 | [0035](0035.json) | 소프트웨어 리뷰 : 프론토 도스 | 142–145 | Read the five benchmark rows, two code samples and four update screens. Compared the listing download to both printed code blocks and preserved the command spelling differences. | 134 |
 | [0034](0034.json) | 뉴스 리뷰 | 136–141 | Read sixteen domestic reports with their newspaper credits and seven overseas reports. Joined the LaserJet and Apple peripheral reports on page 141 and excluded the adjacent bookstore advertisement. | 149 |
+| [0001](0001.json) | 특집 : 퍼스널 컴퓨터와의 만남 | 43–53 | Transcribed the illustrated opening, five interviews, portraits and boxed quotations. Checked the reading order across the photograph on page 51 and retained both school names printed on page 47. | 196 |
 
 ## Article locations checked against the scans
 
