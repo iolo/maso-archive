@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-12/packages/whole-issue/0035.json",
+    "sha256": "c2e00f2de74875c0036a94a50792dc7add04e74225004518f3b194ce408d2182",
+    "bytes": 29541
+  },
+  "title": "소프트웨어 리뷰 : 프론토 도스",
+  "toc_entry_id": "maso-1985-12-toc-0035",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0035/map.json",
+    "sha256": "90928a826dea885a4a407add9220631427fe38ec9b6e4b608a0f9208be25336e",
+    "bytes": 22131
+  },
+  "reading": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0035/reading.json",
+    "sha256": "a7e4b3524eeb838643fc8342987a59fa3158f47deac38e7c12b6a36d99870cca",
+    "bytes": 32806
+  },
+  "native_manifest_sha256": "c22c1ab38605f288e1e77c0202c68a866404010bce30a60ff16edca9be52e5ad",
+  "independent_matching_files": 134
+}

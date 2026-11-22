@@ -36,6 +36,7 @@ The [source location survey](source-location-survey.json) accounts for all 270 n
 | [0027](0027.json) | 과월호 안내 | 87, 103, 111, 159, 165, 236, 246 | Checked the ordering terms, all eighteen monthly lists and the circled platform marks. Widened crop boundaries to preserve the leading characters of adjacent columns. | 113 |
 | [0036](0036.json) | 신제품 소개 | 146–148 | Read the three supplier pages and retained all three product photographs. Checked terminal speeds, fourteen printer specification rows and both Hangul code counts on the OMNI-K board. | 95 |
 | [0033](0033.json) | 정보 레이다 | 132–135 | Restored all fifteen news briefs, three photographs and the disk illustration. Checked the UNIX model list, ROM writer specifications and the four-day Samsung seminar schedule. | 160 |
+| [0035](0035.json) | 소프트웨어 리뷰 : 프론토 도스 | 142–145 | Read the five benchmark rows, two code samples and four update screens. Compared the listing download to both printed code blocks and preserved the command spelling differences. | 134 |
 
 ## Article locations checked against the scans
 
