@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-01/packages/whole-issue/0032.json",
+    "sha256": "fa2b6dd2075006ae4a62fff65b0bcf53876a1e3afd1dd7503a13359b913c8f6b",
+    "bytes": 80181
+  },
+  "title": "애플용 스프라이트 프로세서(1)",
+  "toc_entry_id": "maso-1987-01-toc-0032",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0032/map.json",
+    "sha256": "7a61b66ddfb2eac3409d0ef9e8193d57d8f81ec782f7a227a37ed99d497788c0",
+    "bytes": 54720
+  },
+  "reading": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0032/reading.json",
+    "sha256": "0c6236c03d793db0932d2e0c6203fb331e730044c6839e307470f1fa4e1203e5",
+    "bytes": 121303
+  },
+  "native_manifest_sha256": "fa91f40333a4736f32215ba66aa9cb1e5f3b36fdf07266cdbcd48ec6d746ae0a",
+  "independent_matching_files": 335,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "ff1507fa02c17894c50cbf5e2ef384112fd880fc4c4863273c727047bde57eb1",
+    "bytes": 22551
+  }
+}

@@ -219,3 +219,7 @@ The ASP listing covers all 3,142 bytes from $8700 through $9345. The demo patter
 ## 애플용 스프라이트 프로세서(1), reset routine and BASIC demonstration on pages 154–158
 
 Transcribed the 29-byte reset routine and all 124 numbered BASIC statements. All 16 distinct GOTO and GOSUB targets exist in the listing. The two DATA statements supply the 47 bytes read by the sound loader. The eight sprite definitions consume exactly the 276 bytes printed on page 159, with each offset at the end of the preceding pattern. The [listing receipt](0032-demo-transcription.json) identifies the five source pages. The article text, figure descriptions and package checks remain.
+
+## 애플용 스프라이트 프로세서(1), pages 146–161
+
+The sixteen-page article includes the command reference, all nine numbered diagrams, the 29-byte reset routine and the 124-line BASIC demonstration. The listing download preserves both checksum-verified dumps. The short input example on page 160 skips the byte at $6002 that appears in the full pattern listing on page 159. The [article receipt](0032.json) records a match across 335 files in two independent exports.
