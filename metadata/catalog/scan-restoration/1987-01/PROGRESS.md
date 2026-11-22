@@ -75,3 +75,7 @@ Five reader letters and replies cover the October tape catalog, the cover artist
 ## Bank giro and subscription mailer, scans 241–244
 
 The three-part [bank slip](unlisted-241.json) retains the receipt, collecting-bank copy and payment notice. Its [reverse](unlisted-242.json) has both sets of printed subscription prices. The [reply postcard](unlisted-243.json) shares a sheet with four book advertisements. The [final application](unlisted-244.json) confirms the three annual prices on the unshaded portion of scan 242. All four form records and their page references passed checksum and geometry checks.
+
+## News divider, New Year greeting and utility disk order panels
+
+The [page 121 divider](unlisted-121.json) names eleven departments. The [page 153 greeting](unlisted-153.json) shares the page with the sprite listing. The IBM-PC utility disk order panel appears on [page 181](unlisted-181.json) and [page 199](unlisted-199.json). Both copies preserve seven filenames, their descriptions and the references to their original publication. The four records passed reference and geometry checks.
