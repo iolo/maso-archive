@@ -25,3 +25,7 @@ Two [cover builds](covers.json) matched across all eleven files. The front ident
 ## Printed contents and department headings
 
 The [contents transcription](contents-page.json) maps all 43 entries on pages 22–23, including printed titles, credits, five feature descriptions and the individual page references. The [six department headings](headings.json) point to their child entries and the corresponding labels in the scans.
+
+## Unlisted TIPS articles
+
+Restored [MSX의 문자 색상정의](unlisted-039.json) from the lower half of page 39. Its three columns explain the SCREEN 1 color table, including the worked calculation for changing the cursor color.
