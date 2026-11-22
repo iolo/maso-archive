@@ -103,3 +103,7 @@ The [transcription receipt](0002-listing-transcription.json) records nine visual
 ## 붓한자루, guide and program source map
 
 The [observation receipt](0002-observations.json) covers 97 source regions across the seven guide pages and 28 listing pages. The article map keeps the guide upright and applies a clockwise quarter turn to the printed program. The two keyboard cards, help screens, opening illustration and page 106 note have their own source regions. All 35 mapped scans have native OCR observations.
+
+## 붓한자루 user guide, pages 69–75
+
+The [guide receipt](0002-guide.json) covers the original article text and illustrations across all seven pages, including the setup instructions, poem, menu and both help screens. The two keyboard overlays differ. Page 71 labels the printer shortcut ^P and page 72 prints ^F. The page 81 Pascal routine assigns ^P to F9. Both printed variants remain in the transcription. The program listing still needs a separate review of its middle panels.

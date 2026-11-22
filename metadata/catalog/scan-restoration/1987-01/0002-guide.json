@@ -1,0 +1,32 @@
+{
+  "volume": "1987-01",
+  "title": "붓한자루",
+  "stage": "guide-transcription-reviewed",
+  "pages": [
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75
+  ],
+  "regions": 48,
+  "figures": 9,
+  "reading": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0002/guide-reading.json",
+    "sha256": "48897d21e599506f4e19ab93299e8f86ca886e8df21c18dc1fb9da46f500c46f",
+    "bytes": 40298
+  },
+  "map": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0002/map.json",
+    "sha256": "7c7fd97d7c47c94ea9e7cf2022227239512a69030b400b6b16dc2c6bb539c4fe",
+    "bytes": 69187
+  },
+  "review": [
+    "The keyboard overlay on page 71 labels the printer shortcut ^P. Its second impression on page 72 prints ^F. Both readings were checked against the original JPEGs. The Pascal source on page 81 assigns ^P to F9.",
+    "Page 72 prints COMMAN.COM in the Run command description. The listing names COMMAND.COM on page 80. The deletion heading on page 74 prints PEL. Both printed forms are retained.",
+    "Page 71 specifies 2000 in both free dynamic memory compiler options. Listing line 5 on page 79 prints 1800H paragraphs each.",
+    "The poem on the page 70 screen is transcribed as displayed. No byline appears on the guide opening. The closing text credits 장석원 and 김성수 for their help."
+  ]
+}
