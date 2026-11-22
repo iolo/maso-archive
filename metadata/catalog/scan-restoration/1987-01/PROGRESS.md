@@ -267,3 +267,7 @@ The [Iljin notice](unlisted-192.json) below the peripheral-management article pr
 ## 쉬운 MS-DOS(6) : 주변장치 관리, pages 188–192
 
 Restored all nine sections, the peripheral diagram, five display modes, alignment test screen, printer spacing diagram, COPY transcript and graphics commands. The page 192 relocation notice has a separate receipt. The [article receipt](0040.json) records a match across 159 files in two independent exports.
+
+## 취재 : 소프트웨어를 찾아서(1) : 병원관리 소프트웨어 개발현장, pages 194–199
+
+Restored the six-page report, its five supplier profiles, the hospital systems diagrams and nine numerical tables. The opening headline reads 개발현황. Three printed totals differ from the sums of their categories. On page 194 the printed total is 12,963 and the categories sum to 12,961. On page 196 the figures are 156 and 147, and on page 199 they are 41 and 40. The article preserves the original figures with a review note. The [article receipt](0041.json) records a match across 222 files in two independent exports.

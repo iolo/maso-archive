@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-01/packages/whole-issue/0041.json",
+    "sha256": "c1158cd939bd646c1096ca7bdd7d30d67e245606fa8a57096af3fed9a4474ee6",
+    "bytes": 51480
+  },
+  "title": "취재 : 소프트웨어를 찾아서(1) : 병원관리 소프트웨어 개발현장",
+  "toc_entry_id": "maso-1987-01-toc-0041",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0041/map.json",
+    "sha256": "2cce035bbe2c1c7544e60313522ab31ff3bae69e4d96039419cfb3389dde0104",
+    "bytes": 31440
+  },
+  "reading": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0041/reading.json",
+    "sha256": "134826acace08e1078bf2644be8ee3cddd074a69b3ee43ca2b33e758d7a10f41",
+    "bytes": 59281
+  },
+  "native_manifest_sha256": "3a66dddc8043cae23b925289f791e2b3ec2574ce8c05ffd40f99f218ab9c74d1",
+  "independent_matching_files": 222
+}
