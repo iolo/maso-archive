@@ -139,3 +139,7 @@ The [MSX game package](0040.json) includes tape commands, the ten graphics-key e
 ## MSX scrolling programs, pages 77–81
 
 The [scrolling listings](0002-scroll.json) preserve the BASIC driver, 160-byte keyboard-controlled routine, 47-byte vertical scroll example and 162-byte assembler listing. With the two BIOS screen transfers modeled, all four directions in table 16 reproduced the expected movement of all 960 screen cells, including wraparound. The separate table 17 routine reproduced a downward rotation. The assembler printout in table 18 places LEFT at A007, while the driver calls A006 in the table 16 dump. Table 18 also prints an F beside the 40×24 buffer declaration and advances its address by only three bytes. Both versions retain their own operands and layout. The full article and its 818-line BIOS appendix are still under restoration.
+
+## Dealer and back-volume guides beside the MSX tutorial
+
+The [Lovely Software advertisement on page 86](unlisted-086.json) preserves the Yeongdong opening promotion, twenty game titles, ten other software titles, both membership tables and store maps. The [upper panel on page 87](unlisted-087.json) records the May 1984 guide, ordering details and the sold-out range. The [lower panel on page 103](unlisted-103.json) lists sixteen June, fifteen July and fourteen August 1984 entries. Separate regions on those two pages belong to the December MSX article.
