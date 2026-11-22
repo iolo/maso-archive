@@ -183,3 +183,7 @@ Recovered the January MSX2 monitor correction at A316H and all 72 missing loader
 ## Apple Sprite Processor symbol indices, pages 147–149
 
 Transcribed 265 symbol names and addresses in both the alphabetical and numerical indices. Checked the order of names sharing an address, the printed question marks and the index split across pages 148 and 149. The source listing starts on page 137. The article package is still in progress. [Symbol index receipt](0025-symbols.json)
+
+## Apple Sprite Processor guide and supporting listings, pages 132–137
+
+Restored the routine guide, 19-entry calling table and lists 1–3, including the 71-line sprite demonstration. The GET-UTILITY assembly listing contains 113 bytes at $0300–$0370. The short monitor entry skips two bytes, and its BSAVE length omits the final RTS. The transcription preserves both examples as printed. The main ASP source starts on page 137. [Guide and examples receipt](0025-guide.json)

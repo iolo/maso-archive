@@ -1,0 +1,20 @@
+{
+  "volume": "1987-02",
+  "article": "maso-1987-02-toc-0025",
+  "reviewed_pages": [
+    132,
+    133,
+    134,
+    135,
+    136,
+    137
+  ],
+  "regions": 30,
+  "utility_bytes": 113,
+  "demo_lines": 71,
+  "evidence": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/passes/0025-guide.json",
+    "sha256": "31a67eb205b0e873ce6a82eac2375eeb85fbad4a32489bce52b6efb94ba98be9",
+    "bytes": 34825
+  }
+}
