@@ -21,3 +21,7 @@ The [source ledger](source-accounting.json) locates all 37 catalogued articles a
 ## Four cover faces
 
 Two [cover builds](covers.json) matched across all eleven files. The front identifies September 1985 and the 3,000 won price. The inside faces advertise SKC floppy disks and Daewoo’s September 9–15 disk-drive sale. The back advertises Qnix PC24 printers. The review preserves the original wear and the spine text.
+
+## Printed contents and department headings
+
+The [contents transcription](contents-page.json) maps all 43 entries on pages 22–23, including printed titles, credits, five feature descriptions and the individual page references. The [six department headings](headings.json) point to their child entries and the corresponding labels in the scans.
