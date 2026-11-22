@@ -31,6 +31,7 @@ The [source location survey](source-location-survey.json) accounts for all 270 n
 | [0026](0026.json) | 과월호 디스켓 | 160 | Transcribed all six disk collections, the Lode Runner levels and password, language packages and ordering information. | 40 |
 | [0011](0011.json) | MOVE DATA | 162–165 | Partial. Verified the 35-line listing, branch targets and ten-byte example. The prose and diagram disagree on the low pointer byte, and line 360 miscomputes the high byte for some addresses. | 83 |
 | [0043](0043.json) | 프로그램 공장 | 104–105 | Read the two BASIC examples, graph labels and all four deviation rows. Table 1 prints 0.129 for four draws while the printed formula gives 0.144. | 73 |
+| [0023](0023.json) | QA | 32–34 | Read all four signed questions and replies. Checked both arithmetic diagrams, eight stack entries, disk-write flowchart and MX-80 commands across page and column breaks. | 80 |
 
 ## Article locations checked against the scans
 
