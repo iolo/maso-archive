@@ -63,3 +63,7 @@ The New Year market report preserves holiday hours, MSX and AT pricing, printer 
 ## 디버깅룸, page 143
 
 The corrections for December 1986 preserve all three RAM-card address ranges and the four replacement payroll lines, with the string-padding spacing noted in the review. The [article receipt](0029.json) records a match across 38 files in two independent exports.
+
+## QA, pages 142–143
+
+Four readers ask about relocating MSX BASIC, Unix, quick disks and Apple Music Master. The page break falls inside the third question. The MSX work-area commands were checked against the scan. The [article receipt](0028.json) records a match across 74 files in two independent exports.
