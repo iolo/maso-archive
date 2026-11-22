@@ -1,0 +1,62 @@
+{
+  "volume": "1987-01",
+  "stage": "mapped-and-observed",
+  "pages": [
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "regions": 77,
+  "map": {
+    "path": "archive/scans/1987-01/restoration/whole-issue/articles/0011/map.json",
+    "sha256": "67d876e52e205cdf9a2e6e157e7334408fa70d2e59b61db67917cce58b58c391",
+    "bytes": 40398
+  },
+  "observations": [
+    {
+      "path": "archive/scans/1987-01/restoration/whole-issue/articles/0011/ocr-027/observations.json",
+      "sha256": "68daef295e33c14cc4422dbe5212e76cca16336f9d285a7262af65e46e56624e",
+      "bytes": 10562
+    },
+    {
+      "path": "archive/scans/1987-01/restoration/whole-issue/articles/0011/ocr-028/observations.json",
+      "sha256": "df821ed71710693bf617ec71610f576ad107206e912eac062b7019f8fb3bf822",
+      "bytes": 10486
+    },
+    {
+      "path": "archive/scans/1987-01/restoration/whole-issue/articles/0011/ocr-029/observations.json",
+      "sha256": "57370bdc012c6e2fb89d8428f0f526464a98fba3f9ff28a52e466acdbd4c1b43",
+      "bytes": 9559
+    },
+    {
+      "path": "archive/scans/1987-01/restoration/whole-issue/articles/0011/ocr-030/observations.json",
+      "sha256": "b04da7bc9422cc3d40c9a7d33851c2fdc2b3d18abe0f6edb3fd12644501dec68",
+      "bytes": 15466
+    },
+    {
+      "path": "archive/scans/1987-01/restoration/whole-issue/articles/0011/ocr-031/observations.json",
+      "sha256": "52b24d4d902d47a9e4fe3c1bdffee15462f08ba01a0d1b6dc26f0208231f7397",
+      "bytes": 18002
+    },
+    {
+      "path": "archive/scans/1987-01/restoration/whole-issue/articles/0011/ocr-032/observations.json",
+      "sha256": "1b366201a27c8999e27687ed43073da0566d3148ae5903da75aa6b40c9e12b6c",
+      "bytes": 5754
+    },
+    {
+      "path": "archive/scans/1987-01/restoration/whole-issue/articles/0011/ocr-033/observations.json",
+      "sha256": "affdccf6422760610d78dc3705875ea27b7274dcab767e52c63eb623c19e3305",
+      "bytes": 13176
+    },
+    {
+      "path": "archive/scans/1987-01/restoration/whole-issue/articles/0011/ocr-034/observations.json",
+      "sha256": "9db4b3fd24136a8149734b2bc3d07817f863f3fea645d08230e81e7406272225",
+      "bytes": 5842
+    }
+  ]
+}

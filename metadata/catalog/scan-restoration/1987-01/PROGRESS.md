@@ -79,3 +79,7 @@ The three-part [bank slip](unlisted-241.json) retains the receipt, collecting-ba
 ## News divider, New Year greeting and utility disk order panels
 
 The [page 121 divider](unlisted-121.json) names eleven departments. The [page 153 greeting](unlisted-153.json) shares the page with the sprite listing. The IBM-PC utility disk order panel appears on [page 181](unlisted-181.json) and [page 199](unlisted-199.json). Both copies preserve seven filenames, their descriptions and the references to their original publication. The four records passed reference and geometry checks.
+
+## 60년대의 프로그래밍 언어, pages 24–31, mapping and OCR
+
+The [observation receipt](0011-observations.json) covers all eight pages. It preserves the body columns, section outline, table, captions, cartoons, and Lisp, Pascal and PL/I examples. The native article export follows the transcription and review pass.
