@@ -21,3 +21,7 @@ The [contents transcription](contents-page.json) follows all three columns, incl
 ## 1라인 콘테스트에 여러분을 초대합니다, pages 15–16
 
 The invitation includes the rules, judging weights, entry deadline and the complete four-sponsor prize table. The date of the magazine offered as a prize differs from the date of the results announcement. The [article receipt](0005.json) records a match across 57 files in two independent exports.
+
+## 1라인 콘테스트 응모지, page 17
+
+The entry form preserves the printed instructions and submission grid, along with the pencil marks on the surviving copy. The grid begins with a printed 1 and contains no entered program. The [article receipt](0006.json) records a match across 41 files in two independent exports.
