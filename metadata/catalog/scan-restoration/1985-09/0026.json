@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-09/packages/whole-issue/0026.json",
+    "sha256": "75b5bf996cc56c16495ad3132e23962c5b881040db444de96969cfc171fac149",
+    "bytes": 23842
+  },
+  "title": "디버깅 룸",
+  "toc_entry_id": "maso-1985-09-toc-0026",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-09/restoration/whole-issue/articles/0026/map.json",
+    "sha256": "a32c06a99187fd29f831a9b8d11dd6a60d08c1240a7aa403a6c0063b3d3c2e0d",
+    "bytes": 13273
+  },
+  "reading": {
+    "path": "archive/scans/1985-09/restoration/whole-issue/articles/0026/reading.json",
+    "sha256": "594b07d88ca13d89db11148614e329d2b1886f2c1faf033a0465e67a687f8ab9",
+    "bytes": 14959
+  },
+  "native_manifest_sha256": "104be59014f60830d7feda2f88a95bf4be03bbf70ec22a0ae933667e0e06ca6c",
+  "independent_matching_files": 106
+}

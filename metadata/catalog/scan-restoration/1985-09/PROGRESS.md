@@ -25,6 +25,7 @@ The [inventory](inventory.json) pins four cover faces and 258 numbered pages to 
 | [0013](0013.json) | 모니터+알파 | 134–147 | Read the monitor manual, command tables and routine guide. All 918 numbered listing lines survive, and Z80 reassembly reproduced the 2,160 printed object bytes. | 169 |
 | [0039](0039.json) | 데이터 관리 | 160–164 | Read the data-management article, both zoo-record figures and the search, sort and index example. Preserved the different record numbers in the prose and figure. | 99 |
 | [0032](0032.json) | 과월호 안내 | 254–255 | Checked all fourteen monthly entries, three column continuations and the ordering panel against the September printing. | 84 |
+| [0026](0026.json) | 디버깅 룸 | 34–35 | Read the corrections for three earlier volumes. All 35 disassembly bytes match the MSX BASIC loader, whose DATA ends with an additional C9. | 106 |
 
 ## Page ownership
 
