@@ -93,3 +93,7 @@ The [Styx article package](0018.json) now includes the directions, illustrations
 ## Back-number notices, seven pages
 
 The [article map and OCR observations](0027-mapping.json) cover the seven panels on pages 87, 103, 111, 159, 165, 236 and 246. The columns list eighteen volumes from May 1984 through October 1985. The first panel also gives ordering terms. The neighboring articles and advertisements are excluded from the map. All eighteen monthly lists have since been transcribed. Two independent builds of the [back-number guide](0027.json) matched across 113 files.
+
+## Advertisements and publisher imprint on shared pages
+
+The [Sewoon bookstore advertisement on page 141](unlisted-141.json) preserves the branch map, four services and telephone numbers. The [Static Soft advertisement on page 246](unlisted-246.json) gives December 21 as the planned release of 로봇건담Ⅲ and lists three forthcoming games. The separate [publisher imprint on page 264](unlisted-264.json) confirms December 1, 1985 as the publication date and identifies this as volume 26. All three records reference the same page images used by the articles above or beside them.
