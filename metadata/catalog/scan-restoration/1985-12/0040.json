@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-12/packages/whole-issue/0040.json",
+    "sha256": "8ce3da8421135be56d0e9c7c1b38ef87fd2c386420f1d8c42ab7ad1770e5f5a7",
+    "bytes": 28715
+  },
+  "title": "ICE BLOCK",
+  "toc_entry_id": "maso-1985-12-toc-0040",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0040/map.json",
+    "sha256": "9d61a1d68ad20b6b3befbb6059342ef62661dd9786ef6642b2cc14c43be80502",
+    "bytes": 24595
+  },
+  "reading": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0040/reading.json",
+    "sha256": "6151010f021b44e9b2a1aee9bf1f5e104fbcfeeb6349f5621f17ac9e7edc7d70",
+    "bytes": 33989
+  },
+  "native_manifest_sha256": "6daba13b6e51b0fae63971706d0fa5f14ab95f79089dccb8422fc81bb926dd8c",
+  "independent_matching_files": 127
+}

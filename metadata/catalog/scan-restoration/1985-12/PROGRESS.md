@@ -44,6 +44,7 @@ The [source location survey](source-location-survey.json) accounts for all 270 n
 | [0029](0029.json) | 복덕방 | 257–262 | 3 wanted notices, 26 exchanges and 31 sales. Nine continuations checked across columns and pages. The unattached address on page 262 remains separate. | 109 |
 | [0047](0047.json) | 프로그램을 보호하는 법 | 36–39 | Five transcribed listings and two facsimile listings. The printed prose and code disagree on the reset address and the generated boot text. | 116 |
 | [0039](0039.json) | 스키경주 | 247–250 | All 173 BASIC lines, 18 course-data rows and nine 12-byte skier characters checked. Line 3 is unclear and the printed second-course offset disagrees with the data. | 86 |
+| [0040](0040.json) | ICE BLOCK | 251–256 | All 184 BASIC lines, diagrams, 96 sprite bytes and eleven boards preserved. The text promises twelve boards. Two starting positions differ between the figure and program. | 127 |
 
 ## Article locations checked against the scans
 
@@ -125,3 +126,7 @@ The [ski race package](0039.json) retains the three course choices, steering and
 ## December dealer advertisements and computing books
 
 [Page 9](unlisted-009.json) adds a membership offer, a request coupon and an 8088 emulation card to the DRIVE, VIDEX and ROBO advertisement. [Page 177](unlisted-177.json) preserves the December book catalog in its printed order, including all 22 credits, prices and 44 descriptions. The office automation book now costs 4,800 won. [Page 267](unlisted-267.json) preserves the EXIM drive specifications, five-year service offer and the separate department-store installment offer.
+
+## ICE BLOCK, pages 251–256
+
+The [MSX game package](0040.json) includes tape commands, the ten graphics-key equivalents for the title screen, movement diagrams and board-design instructions. Checking all 117 interior cells of Figure 3 against the BASIC listing reproduces the first board’s nine wall words exactly. The diagram places Monta at (11,4) and the monster at (6,6). The program starts them at (11,6) and (4,6). The ice starts at (9,4) in both. The article promises twelve stages, but the print supplies eleven sets of nine wall words and six coordinates, sets PM to 11 and cycles through those eleven boards. The review identifies four wall words on later boards where the printed B and 8 are difficult to distinguish.
