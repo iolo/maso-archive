@@ -9,3 +9,4 @@ The [inventory](inventory.json) pins four cover faces and 258 numbered pages to 
 | TOC | Catalog title | Pages | Review result | Rebuilt files |
 | --- | --- | --- | --- | ---: |
 | [0022](0022.json) | 편집자 노트 | 26 | Read the bilingual masthead, subtitle and all three columns. Joined the split word 여기에서 and preserved the printed processor number 32008. | 28 |
+| [0030](0030.json) | 편집후기 | 256 | Read the five signed notes and preserved the sailboat illustration in the upper part of the shared page. | 25 |
