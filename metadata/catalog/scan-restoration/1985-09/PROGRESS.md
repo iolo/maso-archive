@@ -56,3 +56,7 @@ The [Woosin technical bookshop advertisement](unlisted-031.json) includes orderi
 ## Unlisted article support in the volume export
 
 Page 42 belongs to an article omitted from the printed contents. The volume builder now accepts an ordered source with the reviewed classification `unlisted-article`. A portable-export regression test checks that its original image survives the build and that it adds no invented identity to the table of contents. All twelve image-issue tests passed.
+
+## Advertisements beside technical articles
+
+Restored the [Sewoon bookshop panel on page 51](unlisted-051.json), the [two Apple books on page 147](unlisted-147.json) and the [Computer Vision magazine advertisement on page 164](unlisted-164.json). The last panel lists the contents of its own September volume and identifies the centenary of Korean telecommunications.
