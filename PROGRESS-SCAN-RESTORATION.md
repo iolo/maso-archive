@@ -6,7 +6,7 @@ Updated 2026-11-22. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 The source survey accounts for all 270 numbered scans and four cover faces. The printed contents has 49 entries. Seven are headings, 39 have material in the main volume and three are known from the titles of a separate supplement. All seven headings and the four cover faces are verified.
 
-Twenty of the 42 article entries have passed independent rebuilds. Fourteen are readable. The six partial packages cover the three supplement titles, MLE III, MOVE DATA and 디버깅 룸. The title leaf, Christmas card and subscription mailer are also restored. For the 35-page disassembler and Styx monitor article, all 2,691 printed source lines are indexed. Listings 1 and 2 independently assemble to all 2,939 printed object bytes. Listing 3 and the article prose are in progress. Twenty-two article packages, other supplementary material and whole-volume verification remain. [December restoration log](metadata/catalog/scan-restoration/1985-12/PROGRESS.md)
+Twenty of the 42 article entries have passed independent rebuilds. Fourteen are readable. The six partial packages cover the three supplement titles, MLE III, MOVE DATA and 디버깅 룸. The title leaf, Christmas card and subscription mailer are also restored. For the 35-page disassembler and Styx monitor article, all 2,691 printed source lines are indexed. All three listings independently assemble to all 4,677 printed object bytes. The directions and illustrated pages still need a reviewed reading and an article package. Twenty-two article packages, other supplementary material and whole-volume verification remain. [December restoration log](metadata/catalog/scan-restoration/1985-12/PROGRESS.md)
 
 ## September 1985 scan volume
 
