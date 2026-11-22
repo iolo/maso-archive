@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1985-12/packages/whole-issue/0005.json",
+    "sha256": "344346b6f537bd422dcbad26ba38a7f96c54394ef422bb79d54527b106e9dfe1",
+    "bytes": 2639
+  },
+  "title": "소트 알고리즘",
+  "toc_entry_id": "maso-1985-12-toc-0005",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0005/map.json",
+    "sha256": "5f00e0be5c4145ccaccd9c2a2c54c5e3cbe3041b0fb659c1e0b9609b4cd435da",
+    "bytes": 2323
+  },
+  "reading": {
+    "path": "archive/scans/1985-12/restoration/whole-issue/articles/0005/reading.json",
+    "sha256": "f528ffbbeba3a7b7434040d0237482666d2251068543a6bfb24636cd6a94d4a5",
+    "bytes": 610
+  },
+  "native_manifest_sha256": "e55509d0e13a2ee69b822a4d87c002caeb377b88e284507e7f5e0290fdab349b",
+  "independent_matching_files": 12
+}
