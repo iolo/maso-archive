@@ -143,3 +143,7 @@ Restored the six routine descriptions, three diagrams and SSCC notice with the c
 ## 주변장치 활용 : CP/M에서의 바이덱스 확장 키보드, pages 87–93
 
 Restored the keyboard guide, both key tables, the Shift-key wiring diagram, the SMALLKEY2.COM assembly listing and the distinct SMALLKEY.COM dump for the older keyboard. Verified all 36 relative branch destinations in list 1, its 0147H patch length and the F37FH escape flag. All 362 bytes of list 2 are accounted for from 0100H through 0269H. The download matches the reviewed listings. The [article receipt](0011.json) records a match across 85 files in two independent exports.
+
+## 터보 일정관리, guide and figures on pages 94–98
+
+Restored the instructions, nine scheduler functions, ten groups of procedure notes and all fourteen figures. Checked the January 6 deletion example, the March 2 timetable and its printed calendar against the scans. The guide identifies the four Pascal files and how the three compiled programs fit together. The program listings on pages 98–103 continue in a separate pass. [Guide receipt](0012-guide.json)
