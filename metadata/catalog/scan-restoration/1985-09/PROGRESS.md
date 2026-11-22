@@ -110,3 +110,7 @@ The [MS-DOS handbook](unlisted-061.json), [Hwasin installment sale and coupon](u
 ## Source records for the volume build
 
 The [visual disposition receipt](unlisted-dispositions.json) covers all 37 numbered pages outside canonical article ownership. Each record links its page image and reviewed reading. Eighteen additional numbered pages share a canonical article with a separately mapped panel or unlisted article. The facing GoldStar advertisement, the two contents pages and the two sides of the subscription form each retain their page order.
+
+## September MSX feature mapping pass, pages 62–91
+
+The [source map and observation receipt](0001-map.json) accounts for all 30 pages of 심규석’s 특집·MSX의 모든것. It records 123 regions and identifies the separately restored slogan competition on page 91. The first transcription pass covers pages 62–73. The Qnix ROM dump supplies 624 consecutive bytes at 8000H–826FH. Forty-nine address and opcode pairs from the separately printed explanations match that dump. All 109 BASIC line numbers for the dump utility are present, including five lines printed between the two halves of line 220. The article package and its independent rebuild are still pending.
