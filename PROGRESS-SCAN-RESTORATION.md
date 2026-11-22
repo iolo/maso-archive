@@ -1,6 +1,10 @@
 # Donated scan restoration progress
 
-Updated 2026-11-22. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
+Updated 2026-11-23. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
+
+## February 1987 scan volume
+
+The source inventory passed checksum verification for 244 numbered scans and four cover faces. Restoration is in progress. [February restoration log](metadata/catalog/scan-restoration/1987-02/PROGRESS.md)
 
 ## January 1987 scan volume
 

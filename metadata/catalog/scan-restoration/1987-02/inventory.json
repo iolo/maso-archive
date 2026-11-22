@@ -1,0 +1,33 @@
+{
+  "volume": "1987-02",
+  "source_set": {
+    "path": "archive/scans/1987-02/restoration/input-01/inventory/source-set.json",
+    "sha256": "9f0ed304a3c3d3eccea5aaadfcf730e3ae5dc525857de893a036ec9cc514e756",
+    "bytes": 133277
+  },
+  "queue": {
+    "path": "archive/scans/1987-02/restoration/input-01/inventory/queue.jsonl",
+    "sha256": "eb3212ef9ff6f4d1de8809c09a85273044a4640c3e431a6877d38d2f263f238e",
+    "bytes": 38314
+  },
+  "reference_images_checked": 248,
+  "ordered_sources": 248,
+  "numbered_source_images": 244,
+  "cover_faces": 4,
+  "toc_identities": 40,
+  "parent_identities": [
+    "maso-1987-02-toc-0002",
+    "maso-1987-02-toc-0013",
+    "maso-1987-02-toc-0024",
+    "maso-1987-02-toc-0037"
+  ],
+  "contents_sources": [
+    {
+      "path": "archive/scans/1987-02/pages/page-009.jpg",
+      "sha256": "5b2903afe866c8f0308a13af4f7786f90d8a70899119236c6720830a5e19ea5c",
+      "bytes": 7722261
+    }
+  ],
+  "missing_source_filename_numbers": [],
+  "review": "The cover and the contents-page colophon give February 1, 1987. The blue contents banner prints February 1986, serial number 40."
+}
