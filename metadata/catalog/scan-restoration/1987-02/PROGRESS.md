@@ -23,3 +23,7 @@ Transcribed the introductory lesson and the IBM PC, MSX and Apple versions of th
 ## Source-location survey
 
 All 36 listed articles have identifiable body pages. The book notices continue on page 119 after an advertisement. An unlisted Debugging Room starts below the classifieds on page 122 and continues on page 123 with corrections to earlier volumes. The invitation and filled reader survey occupy filenames 167 and 168. Printed contents, body ranges, separate panels and the final subject index through page 239 are distinguished in the [survey](source-location-survey.json).
+
+## 기계어의 세계(5) : 좌회전 명령, pages 26–27
+
+Both shift diagrams, the worked sums and all 35 monitor instructions were checked. The addresses and byte encodings cover $0300 through $0357 without a gap. Evaluating that transcription gave the printed product $0762. The second diagram retains its printed $361 and $360 labels. The [article receipt](0005.json) records a match across 110 files in two independent exports.

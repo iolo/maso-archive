@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-02/packages/whole-issue/0005.json",
+    "sha256": "c76605161e0ac3b30109dc38c022a6f18a63f17d40eb38b9f856ed89728dad36",
+    "bytes": 22657
+  },
+  "title": "기계어의 세계(5) : 좌회전 명령",
+  "toc_entry_id": "maso-1987-02-toc-0005",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0005/map.json",
+    "sha256": "b029dd6dd1e6a30fed489aac7c6e0ee0b8cf60cb5aadcd889af901c8607ab4d9",
+    "bytes": 14605
+  },
+  "reading": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0005/reading.json",
+    "sha256": "56de60b6d8b5e20971ff636abc6209d16cc2bbdbdb97d09c41541530a83d1311",
+    "bytes": 20477
+  },
+  "native_manifest_sha256": "897dedefdb1f5d9ca889c85c497b73a5ae055a8417e23e06dc9749e5b2943337",
+  "independent_matching_files": 110,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "3c65129d201c8c101bb9baa999cf0a9215359629fafdd1aa35bb708a43d1572a",
+    "bytes": 930
+  }
+}
