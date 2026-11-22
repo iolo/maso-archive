@@ -1,0 +1,53 @@
+{
+  "volume": "1987-02",
+  "headings": [
+    {
+      "evidence": {
+        "path": "archive/scans/1987-02/restoration/whole-issue/headings/maso-1987-02-toc-0002.json",
+        "sha256": "170bed2353d66d3b3c2b16888fd06a5a1270bc8d27697b3b02238667a56e62c0",
+        "bytes": 984
+      },
+      "validation": {
+        "path": "archive/scans/1987-02/restoration/whole-issue/headings/maso-1987-02-toc-0002-validation.json",
+        "sha256": "cf57fdfebdabd8258c5cd056d3bc93ab4ddb880edcd09651aaea7ad2594986dc",
+        "bytes": 406
+      }
+    },
+    {
+      "evidence": {
+        "path": "archive/scans/1987-02/restoration/whole-issue/headings/maso-1987-02-toc-0013.json",
+        "sha256": "007d58ccf869b80d5ea215fd1597f60344fde05e9ae78d6533746ce50704185d",
+        "bytes": 1068
+      },
+      "validation": {
+        "path": "archive/scans/1987-02/restoration/whole-issue/headings/maso-1987-02-toc-0013-validation.json",
+        "sha256": "0cef192d616359dc94d300c3393e582a021981ff5782445646acc937659d7cef",
+        "bytes": 407
+      }
+    },
+    {
+      "evidence": {
+        "path": "archive/scans/1987-02/restoration/whole-issue/headings/maso-1987-02-toc-0024.json",
+        "sha256": "3d9d720554214f96a1703b918aa754e4072780f0ab9654dd9f0fe30f4a8cf881",
+        "bytes": 869
+      },
+      "validation": {
+        "path": "archive/scans/1987-02/restoration/whole-issue/headings/maso-1987-02-toc-0024-validation.json",
+        "sha256": "696d04f181b71149d0505ef3f168f79f7ebc0ce2b0546861725582e9564b7abb",
+        "bytes": 406
+      }
+    },
+    {
+      "evidence": {
+        "path": "archive/scans/1987-02/restoration/whole-issue/headings/maso-1987-02-toc-0037.json",
+        "sha256": "30530ad0d0d37e78a5c89d6affc3712ed9474911484b9d04d1bde8592afb0ec4",
+        "bytes": 856
+      },
+      "validation": {
+        "path": "archive/scans/1987-02/restoration/whole-issue/headings/maso-1987-02-toc-0037-validation.json",
+        "sha256": "6841655e6251e51a95e6dc77dce87de9c800e22bd9272590a904e61aca7a7ae2",
+        "bytes": 406
+      }
+    }
+  ]
+}
