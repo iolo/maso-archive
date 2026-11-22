@@ -93,3 +93,7 @@ The [Jin Computer advertisement on page 94](unlisted-094.json) and the [Yujin Co
 ## September product and training advertisements
 
 The [TriGem 20XT and 88](unlisted-001.json), [ITTC courses](unlisted-004.json), [GoldStar disks](unlisted-005.json), [Computer Town anniversary sale](unlisted-015.json) and [Cyborg computers](unlisted-016.json) now have source-linked transcriptions. The dealer lists, September sale prices, training dates and disk specifications were checked against this printing.
+
+## September front advertisements on pages 10–11, 17, 19, 21 and 24
+
+The [Super 7 models](unlisted-010.json) and [Bear IIe Hangul system](unlisted-011.json) share a dealer network but have distinct specifications. The [Union computers](unlisted-017.json), [office computer](unlisted-019.json), [Star printers](unlisted-021.json) and [3M diskettes](unlisted-024.json) each have a separate transcription and page reference. The disk advertisement prints 산호출력 in its surface-finish claim.
