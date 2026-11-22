@@ -119,3 +119,7 @@ The [listing transcription](0002-listing-transcription.json) now covers 21 panel
 ## 붓한자루, Pascal lines 1101–1430 on pages 93–95
 
 The [listing receipt](0002-listing-transcription.json) adds six panels. The two Korean block-file prompts lead into fourteen-byte fields at column 32, matching both input calls and the editor’s composition note. The printer routine is at lines 1232–1252, exactly where the user guide directs readers. Line 1299 confirms the Ctrl-P branch for block printing. The review now covers 1,462 printed rows.
+
+## 붓한자루, Pascal lines 1431–2090 on pages 96–101
+
+Twelve [reviewed panels](0002-listing-transcription.json) cover line joining, the insert and overwrite loops, tabs, indentation and line division. The page 99 overwrite test prints an upper bound of 225 where other character tests use 255. The transcription preserves that difference. Three curved arrows supply the ends of the move statements on pages 100–101. The reviewed tally is 2,122 of 2,617 printed rows.

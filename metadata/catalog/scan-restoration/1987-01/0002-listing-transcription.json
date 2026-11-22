@@ -295,6 +295,138 @@
       }
     },
     {
+      "page": 96,
+      "panel": "bottom",
+      "first": 1431,
+      "last": 1485,
+      "reading": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/brush-review/096-bottom.txt",
+        "sha256": "b6fd1208eedb7e242d15170cea0d339c4624f5e7bb748a905749534316fa1e01",
+        "bytes": 1307
+      }
+    },
+    {
+      "page": 96,
+      "panel": "top",
+      "first": 1486,
+      "last": 1540,
+      "reading": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/brush-review/096-top.txt",
+        "sha256": "a9e101cbb008b7874df58bc8a22b46a5368aaffbcece44ceecc4049b074a79eb",
+        "bytes": 1506
+      }
+    },
+    {
+      "page": 97,
+      "panel": "bottom",
+      "first": 1541,
+      "last": 1595,
+      "reading": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/brush-review/097-bottom.txt",
+        "sha256": "bc4d485887020596697b1a9fb05e36881a3cbdb7d08bc27cb95a1b805ff3cdfe",
+        "bytes": 1301
+      }
+    },
+    {
+      "page": 97,
+      "panel": "top",
+      "first": 1596,
+      "last": 1650,
+      "reading": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/brush-review/097-top.txt",
+        "sha256": "ea9af05b9723c462cadf2d7e243e9c26a9e558f56913317ccb4f3f940c78a1b9",
+        "bytes": 1301
+      }
+    },
+    {
+      "page": 98,
+      "panel": "bottom",
+      "first": 1651,
+      "last": 1705,
+      "reading": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/brush-review/098-bottom.txt",
+        "sha256": "5a1927b17a7eaf9716c190e63f3aabecb39bbf9601f263ea7493ec75668ecd89",
+        "bytes": 1427
+      }
+    },
+    {
+      "page": 98,
+      "panel": "top",
+      "first": 1706,
+      "last": 1760,
+      "reading": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/brush-review/098-top.txt",
+        "sha256": "aeb68e0fce41b0d763cde1fcb5b846c158ca26a497334f2c8ebc65fc03afdcc3",
+        "bytes": 1430
+      }
+    },
+    {
+      "page": 99,
+      "panel": "bottom",
+      "first": 1761,
+      "last": 1815,
+      "reading": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/brush-review/099-bottom.txt",
+        "sha256": "839f38234bdfb6899083285f93254b5d2336a6af21feed0ae529e1c5ffd663c4",
+        "bytes": 1548
+      }
+    },
+    {
+      "page": 99,
+      "panel": "top",
+      "first": 1816,
+      "last": 1870,
+      "reading": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/brush-review/099-top.txt",
+        "sha256": "c00a92b7df413eba8ca757171b433365a41c9273f4582d626e848073e10f47da",
+        "bytes": 1417
+      }
+    },
+    {
+      "page": 100,
+      "panel": "bottom",
+      "first": 1871,
+      "last": 1925,
+      "reading": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/brush-review/100-bottom.txt",
+        "sha256": "2bc64bee4cb2237879c6a92059e8572f73892d0a88274990061d26f2a166909c",
+        "bytes": 1426
+      }
+    },
+    {
+      "page": 100,
+      "panel": "top",
+      "first": 1926,
+      "last": 1980,
+      "reading": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/brush-review/100-top.txt",
+        "sha256": "a1e702f4fb476dcead35100b631901884c7918d5d4cf692a05bad02a4fad8432",
+        "bytes": 1482
+      }
+    },
+    {
+      "page": 101,
+      "panel": "bottom",
+      "first": 1981,
+      "last": 2035,
+      "reading": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/brush-review/101-bottom.txt",
+        "sha256": "b25b758bf0d37d851f46cd3633ba306bbf9302f68ec20e4c71b11a7382f4c085",
+        "bytes": 1459
+      }
+    },
+    {
+      "page": 101,
+      "panel": "top",
+      "first": 2036,
+      "last": 2090,
+      "reading": {
+        "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/brush-review/101-top.txt",
+        "sha256": "6b4572d8befe46da0995eb9216cde85c7c4dae1dd32759f0926cd3188bc61071",
+        "bytes": 1481
+      }
+    },
+    {
       "page": 106,
       "panel": "top",
       "first": 2586,
@@ -318,7 +450,7 @@
     835,
     838
   ],
-  "reviewed_numbered_rows": 1462,
+  "reviewed_numbered_rows": 2122,
   "composition_note": {
     "path": "archive/scans/1987-01/restoration/whole-issue/source-listings/brush-review/106-composition-note.json",
     "sha256": "347ee60c3254a746729e189b1b8b549341e787c032e11e2b43160f008ea0de4d",
@@ -331,6 +463,7 @@
     "The page 90 printing ends inside ten help-message statements. The surviving strings are transcribed through their last visible character. Figure 7 on page 75 corroborates the display wording but cannot identify hidden Pascal punctuation. Literal layout spacing is approximate.",
     "The fields on lines 912 and 934 begin in column 32 with room for 14 bytes, as directed on page 106. Spacing before the opening bracket follows the documented two-byte character width. The continuation arrow completes line 1014.",
     "The read and write prompts at lines 1157 and 1207 each reserve fourteen bytes beginning in column 32. Lines 1232–1252 contain the printer routine cited in the guide. Line 1299 dispatches block printing on the control-P branch.",
+    "The overwrite test on line 1826 prints #225, though the insertion routine uses #255. Retained as printed. Arrows complete the length expressions on lines 1939, 1942 and 2086.",
     "Whitespace and comment rules were normalized. The visible right padding in the Korean error-message literals on pages 85–86 is approximate. Printed spellings such as “definition fo key” and “msx_column” are retained."
   ]
 }
