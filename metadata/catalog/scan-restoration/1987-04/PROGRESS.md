@@ -199,3 +199,7 @@ Read all three detachable giro panels from left to right, including the MICR pay
 ## 독자가 정보시대에 하시고 싶은 말씀, page 242
 
 Transcribed the reverse of the giro form, annual prices, tax invoice fields and publisher statement. The shareholder list is partial because the lower edge of the supplied scan cuts through it. The [supplementary receipt](unlisted-242.json) pins the transcription and original scan.
+
+## 정보시대의 책들 · 우편엽서, page 243
+
+Read the four book offers and prices, order instructions, reply address and postal authorization. The reply postcard is printed sideways relative to the book panel. The [supplementary receipt](unlisted-243.json) pins the transcription and original scan.
