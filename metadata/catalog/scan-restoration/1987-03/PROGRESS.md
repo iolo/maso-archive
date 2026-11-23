@@ -243,3 +243,7 @@ Restored TriGem’s illustrated shepherd advertisement, including its account of
 ## ASM/FORTH(6) : 디버거 KDT, pages 98–108
 
 Restored all eight sections of Sim Gyu-seok’s FDT article. Checked the 231 region bindings, three diagrams, 15 register labels and 13 error entries. The sample byte dump matches the three displayed little-endian words, and the fill and copy examples each cover 17 bytes. The reading notes retain the KDT contents title and the faint final label query. The bookstore advertisement below the closing paragraph has a separate page record. The [article receipt](0012.json) records a match across 918 files in two independent exports.
+
+## 컴퓨터는 꼭 비교해 보시고 선택하십시오. (1/2), page 10
+
+Restored the left half of Soft Village’s comparison, including the six model-specific feature lists, learning software and discount coupon. [Page record](unlisted-010.json)
