@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-04/packages/whole-issue/0022.json",
+    "sha256": "1a72b1ba0a2b72ea5b6cdb47b4b91ceb9674f57d5af253680ef1e98400637fd5",
+    "bytes": 11976
+  },
+  "title": "가로세로 체크썸 III",
+  "toc_entry_id": "maso-1987-04-toc-0022",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0022/map.json",
+    "sha256": "6e7ce971261a2d09805c8ed2d886cc952c65eb2ae9e25e091117a805e8f8f73c",
+    "bytes": 6745
+  },
+  "reading": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0022/reading.json",
+    "sha256": "e8984a472218ba7a5199b3a65801a53e73b1febc0004f92c4434527904e9900c",
+    "bytes": 16725
+  },
+  "native_manifest_sha256": "17e96df329a8e40413877a359dbe042e7d2d875c780435917ab513c5f88f3c61",
+  "independent_matching_files": 53,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "6719373f1ad276c81c1b6732615a361bbb4fe51267264bc7b29690e4be16621b",
+    "bytes": 2937
+  }
+}

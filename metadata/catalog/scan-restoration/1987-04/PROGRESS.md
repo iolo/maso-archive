@@ -83,3 +83,7 @@ The seven reviews each preserve their cover, publication credits, pagination and
 ## 베이직 체크썸, pages 162–163
 
 Decoded all 224 characters of the printed REM payload. Its 112 bytes agree with the machine code at $0319–$0388 in the 95-line assembly listing. The [article receipt](0021.json) records a match across 61 files in two independent exports.
+
+## 가로세로 체크썸 III, pages 164–165
+
+The 434-byte dump passes all 55 row checksums, 24 column checksums and three page totals. The final 41 bytes agree with the second printed listing. The [article receipt](0022.json) records a match across 53 files in two independent exports.
