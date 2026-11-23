@@ -237,3 +237,7 @@ The two product photographs and mail-order prices belong to the boxed Jin Comput
 ## 데이터베이스 : 데이터베이스 시장의 새로운 트리오, pages 90–95
 
 The restored comparison includes three product profiles and application screens, the 52-row feature matrix, and the four benchmarks. The two tables retain their different product column orders. The page 95 advertisement has a separate receipt. The [article receipt](0012.json) records a match across 221 files in two independent exports.
+
+## 대은 컴퓨터 용어 실무 대사전, page 147
+
+The upper panel advertises the dictionary. The lower three columns list the publisher’s computing series. The transcription indexes each advertised title and price and the page preserves the individual blurbs and printed authors in the catalogue panels. The [supplementary receipt](unlisted-147.json) pins the transcription and original scan.
