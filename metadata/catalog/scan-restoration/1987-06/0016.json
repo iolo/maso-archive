@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-06/packages/whole-issue/0016.json",
+    "sha256": "96a885f52f64b907b9ead7d6beffae0968fd6d5359e988b7158d93d164bdb1a9",
+    "bytes": 52979
+  },
+  "title": "어려운 MS-DOS(2) : 명령어의 옵션(2)",
+  "toc_entry_id": "maso-1987-06-toc-0016",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0016/map.json",
+    "sha256": "85b0c731dc90821e2f199849397f83b6f016ad37b35999d9728327fcac1a9600",
+    "bytes": 23337
+  },
+  "reading": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0016/reading.json",
+    "sha256": "df00723b4c6348cc0d9471c2bc896f3e46618521c9d494d443043a4c0db686dc",
+    "bytes": 34789
+  },
+  "native_manifest_sha256": "0bc8df9d0e3e8ff8d0eed6ef39400f6d1f6a0fc60a872ee445ebceecbdd38993",
+  "independent_matching_files": 234,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "bf2bcbe00433a0a8d30e2b65a78c71d94bbd6d87224ae69600329aa4b34a6209",
+    "bytes": 441
+  }
+}

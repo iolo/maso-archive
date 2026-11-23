@@ -231,3 +231,7 @@ Checked the four book blurbs, prices, remittance details and sideways postcard. 
 ## 국내뉴스, pages 161–166
 
 Read the six-page domestic news department, including all 43 competition ranking rows, 12 software-award rows and the 13 used-computer entries. The software table leaves both top awards unassigned. The [article receipt](0024.json) records a match across 239 files in two independent exports.
+
+## 어려운 MS-DOS(2) : 명령어의 옵션(2), pages 98–101
+
+Read the DOS command options article and its full ANSI.SYS control-code table on pages 100–101. The figure and the downloadable command examples were checked against the four scans. The [article receipt](0016.json) records a match across 234 files in two independent exports.
