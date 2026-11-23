@@ -307,3 +307,7 @@ Restored all five periodical listings, their contacts and tables of contents. Ch
 ## 신간안내, page 135
 
 Restored the Pascal, computing English and digital circuit design reviews, with cover regions, contributor lines, prices and page counts. Preserved the circuit design author-name discrepancy between the cover and review. The [article receipt](0033.json) records a match across 59 files in two independent exports.
+
+## 초대합니다 · 극동시스템 컴퓨터복덕방, page 138
+
+Restored the Kukdong System advertisement and its map. The printed room number differs from the shorter notice on page 139. [Page record](unlisted-138.json)
