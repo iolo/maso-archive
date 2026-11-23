@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-04/packages/whole-issue/0016.json",
+    "sha256": "3d240171e06360789369f7f09ba93ae1f3e48857954d3e8945dc4a5ebb4bd3a2",
+    "bytes": 166726
+  },
+  "title": "쉬운 MS-DOS(9) : 에들린과 배치파일",
+  "toc_entry_id": "maso-1987-04-toc-0016",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0016/map.json",
+    "sha256": "c60a91a746d8f1ae12401a6fb3ff0d1ff64b37f286c280c02893cb26377ab3c0",
+    "bytes": 84647
+  },
+  "reading": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0016/reading.json",
+    "sha256": "82bb07e1f5c56d9e166a9361cc8d679e916ccd96c548596f61f969a4ef8246b9",
+    "bytes": 103143
+  },
+  "native_manifest_sha256": "b82edfcac5ec6a259227ee4e981e28e5a5a3924716439d889a9da935591e3594",
+  "independent_matching_files": 731,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "1765cceb52e6180d661f5dda87051a2f8f9d0e1e23faf2f8105aaf3b95d2f305",
+    "bytes": 7632
+  }
+}

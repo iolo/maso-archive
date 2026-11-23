@@ -297,3 +297,7 @@ Full-page Computer Town advertisement. The classroom, showroom and service van p
 ## 6가지 장점 ProStar 탄생, page 6
 
 The four-computer diagram identifies Apple II, IBM, MSX and MSX2 platforms. The six selling points, FC80U package price and dealer directory are readable. The ProStar TUBRO lettering is preserved. The [supplementary receipt](unlisted-006.json) pins the transcription and original scan.
+
+## 쉬운 MS-DOS(9) : 에들린과 배치파일, pages 108–117
+
+Read the original memo and all pencilled edits, the paging, move, copy and transfer sessions, the backup sidebar and DOS batch examples through DIRPRT and DISPRT. The review records the changed filename extensions, the LET2 spelling and the differing directory figures on page 116. The corrected download includes the DIRS command and its interrupted directory output together. The [article receipt](0016.json) records a match across 731 files in two independent exports.
