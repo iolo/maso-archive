@@ -127,3 +127,7 @@ This second impression of the five-book advertisement has its own June scan and 
 ## 애플에서의 획기적인 한글, page 135
 
 The lower advertisement includes the board connection diagram, its four labels, the price of 90,000 won, and dealer details. The Smart Word article occupies the upper portion. The [supplementary receipt](unlisted-135.json) pins the transcription and original scan.
+
+## MS-DOS 핸드북, page 147
+
+The MS-DOS handbook advertisement beneath the MSX listing preserves its credits, publisher contacts and price of 3,000 won. The [supplementary receipt](unlisted-147.json) pins the transcription and original scan.
