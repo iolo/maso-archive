@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-04/packages/whole-issue/0015.json",
+    "sha256": "585d7bc9fc929fb7d24f42cd7bc35839fe31cd059e20a974e1c229a8eb864cae",
+    "bytes": 11102
+  },
+  "title": "도스의 왕국",
+  "toc_entry_id": "maso-1987-04-toc-0015",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0015/map.json",
+    "sha256": "7a3452a80c555b0facb34ab540bba817bf2d0670d235e5ea017a024b3a18b675",
+    "bytes": 7137
+  },
+  "reading": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0015/reading.json",
+    "sha256": "cc03301095f4e29f72cb14107577183388390081b5f55fd83392e30182610685",
+    "bytes": 16281
+  },
+  "native_manifest_sha256": "0ec10314d6e0c11691887bf856d4a2611989a99943b5e6af2b1e09e19e14b498",
+  "independent_matching_files": 49
+}

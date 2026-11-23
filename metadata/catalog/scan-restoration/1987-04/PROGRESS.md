@@ -95,3 +95,7 @@ The boxed QUE-XT advertisement sits beneath the DOS 6.0 discussion. The business
 ## 크라운版 IBM PC 베스트셀러 / APPLE Ⅱ, page 150
 
 This full-page publisher catalogue interrupts the new-book department. Compared eight illustrated PC entries and seven Apple titles, including their prices, page totals where printed, and the publisher contact. The [supplementary receipt](unlisted-150.json) pins the transcription and original scan.
+
+## 도스의 왕국, pages 106–107
+
+The five operating-system comparisons preserve their processor labels, memory limits and interface lists, including the contemporary descriptions of systems in development. The [article receipt](0015.json) records a match across 49 files in two independent exports.
