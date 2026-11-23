@@ -319,3 +319,7 @@ Restored the two advertisements sharing the classifieds and corrections page, pr
 ## 복덕방, pages 137–139
 
 Restored all 28 classified notices, covering the Apple, MSX, SPC-1000 and miscellaneous categories. Checked all six column or page continuations, the printed price guide and the exclusion of neighboring material. The [article receipt](0034.json) records a match across 213 files in two independent exports.
+
+## 디버깅 룸, 게시판, page 139
+
+Restored the two February errata, including the distinction between 9800H and D800H, and the bulletin on postponed installments, contributor payments, and March diskette and tape contents. The [article receipt](0035.json) records a match across 32 files in two independent exports.
