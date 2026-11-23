@@ -359,3 +359,7 @@ Reviewed both disk directories, their utility descriptions and the cited article
 ## 정보시대의 책들, page 139
 
 Reviewed the two book descriptions and cover reproductions in the lower panel beneath the MSX editor article. The [supplementary receipt](unlisted-139.json) pins the transcription and original scan.
+
+## TURBO/XT, AT 가격인하!, page 19
+
+Reviewed both computer specifications, the institutional delivery list, the club meeting and map, and the four columns of software titles continued from page 18. Each catalogue line preserves the printed stock number, title, sheet count and any manual mark. The [supplementary receipt](unlisted-019.json) pins the transcription and original scan.
