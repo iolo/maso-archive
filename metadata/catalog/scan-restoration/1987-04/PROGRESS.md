@@ -31,3 +31,7 @@ Compared all four paragraphs below the photograph. The editors discuss the one-l
 ## 쉬운 베이직(3) : READ∼DATA, pages 72–73
 
 Both annotated listings, both command examples, the introductory loop and all twelve graph rows are preserved. The 32 machine-code bytes in the Apple RESTORE example were checked against the listing. The [article receipt](0009.json) records a match across 114 files in two independent exports.
+
+## 테이프 유틸리티, pages 134–135
+
+The cassette directory example and all 119 numbered MSX BASIC lines survive, including both machine-code DATA tables. The listing download preserves the line sequence across four columns. The [article receipt](0020.json) records a match across 54 files in two independent exports.

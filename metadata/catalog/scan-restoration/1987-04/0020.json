@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-04/packages/whole-issue/0020.json",
+    "sha256": "9ce45c0dabe340305002d7cb4d31c64e318970dae146bde94ffe0178628b14f4",
+    "bytes": 11956
+  },
+  "title": "테이프 유틸리티",
+  "toc_entry_id": "maso-1987-04-toc-0020",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0020/map.json",
+    "sha256": "3e454e6ef8a20e80b2fdbf19e93ad45e7091c6fcfc94cefd83f0ba0e6a5222b9",
+    "bytes": 7090
+  },
+  "reading": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0020/reading.json",
+    "sha256": "0fb19740407bb825d75985e2bf94cacb9bce7222c9b856c484b71adcab175ebf",
+    "bytes": 14942
+  },
+  "native_manifest_sha256": "9ebeaa1e9470c3646eb98bd99f02e5cb53643d6ccfbf6e59bbf5a6f944128f6c",
+  "independent_matching_files": 54,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "2fcde5e8accda8891d285c15e86a0877e7b15908849632a9dec0966f1c39244e",
+    "bytes": 3135
+  }
+}
