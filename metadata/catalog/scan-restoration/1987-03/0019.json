@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-03/packages/whole-issue/0019.json",
+    "sha256": "c0ec81d4b57c5c603d9dc36ea4c47603bf2d7b79e6dfdd27b331e8c56370c1be",
+    "bytes": 28366
+  },
+  "title": "국내 PC의 역사",
+  "toc_entry_id": "maso-1987-03-toc-0019",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0019/map.json",
+    "sha256": "a2e291277fba371d31e6250a72bb18f3fa074279eb39161132d9176a98b550dd",
+    "bytes": 17073
+  },
+  "reading": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0019/reading.json",
+    "sha256": "4d8f6a393fcaa38d0edeaa995c8422f2870025c93c5dc70b1178c6c3c26ed2d6",
+    "bytes": 27630
+  },
+  "native_manifest_sha256": "aa4f2d9264e44911c6a8fa01e6d39d5f37de075c74442f4510ee4c84a00dbaad",
+  "independent_matching_files": 135
+}

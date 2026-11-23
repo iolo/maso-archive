@@ -427,3 +427,7 @@ The final installment compares queries and output programming in dBASE III, R:BA
 ## IBM-PC 유틸리티 디스켓 #1, page 193
 
 Restored the order instructions and all seven utilities with the volume month and page cited for each. [Page record](unlisted-193.json)
+
+## 국내 PC의 역사, pages 202–204
+
+Transcribed the seven dated sections for 1981 through 1987 and their photo captions. The year breaks, column continuations and the contemporary forecasts were checked on the page images. The [article receipt](0019.json) records a match across 135 files in two independent exports.
