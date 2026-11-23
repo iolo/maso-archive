@@ -171,3 +171,7 @@ Restored the domestic news and notices, both award rosters, the competition sche
 ## 컴퓨터 그래픽 : MOD를 이용한 그래픽, pages 170–173
 
 Transcribed the three IBM PC and three Apple graphics programs, the three output figures and the MSX adaptation notes. Tokenizing the three Apple listings and applying the printed checker reproduced all 109 line checksums (39, 33 and 37 respectively). The [article receipt](0024.json) records a match across 168 files in two independent exports.
+
+## 애플에서의 획기적인 한글, page 179
+
+Read the Brother Computer advertisement below the final Mockingboard listing, including the labeled expansion card photograph, supported programs and the printed spelling GRAPIC. The [supplementary receipt](unlisted-179.json) pins the transcription and original scan.
