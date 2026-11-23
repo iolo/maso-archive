@@ -233,3 +233,7 @@ A closer reading of the page 132 specification table confirmed the model heading
 ## 컴퓨터는 먼지를 싫어합니다., page 95
 
 The two product photographs and mail-order prices belong to the boxed Jin Computer advertisement below the database benchmark. The [supplementary receipt](unlisted-095.json) pins the transcription and original scan.
+
+## 데이터베이스 : 데이터베이스 시장의 새로운 트리오, pages 90–95
+
+The restored comparison includes three product profiles and application screens, the 52-row feature matrix, and the four benchmarks. The two tables retain their different product column orders. The page 95 advertisement has a separate receipt. The [article receipt](0012.json) records a match across 221 files in two independent exports.

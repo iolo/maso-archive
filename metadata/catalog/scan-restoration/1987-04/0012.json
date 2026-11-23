@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-04/packages/whole-issue/0012.json",
+    "sha256": "c18b399a09ee231c2e4e6efeb6439e5c347ebeddd039aea12c633ef480c825bd",
+    "bytes": 50437
+  },
+  "title": "데이터베이스 : 데이터베이스 시장의 새로운 트리오",
+  "toc_entry_id": "maso-1987-04-toc-0012",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0012/map.json",
+    "sha256": "8a19fa8e135e187a038ed517946c8e829cfc6fac7e91c0a40c43179652ccd786",
+    "bytes": 29208
+  },
+  "reading": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0012/reading.json",
+    "sha256": "e1ebedde066b9a4834cb2f31ca83be24884a55572e4906f2deefbf15bc150944",
+    "bytes": 57180
+  },
+  "native_manifest_sha256": "ccc16f46d27af6e4eb551a8555500a8e2eae6b6b401e9cd0417bb6385e474646",
+  "independent_matching_files": 221
+}
