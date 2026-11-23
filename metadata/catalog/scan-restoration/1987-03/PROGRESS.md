@@ -251,3 +251,7 @@ Restored the left half of Soft Village’s comparison, including the six model-s
 ## 컴퓨터는 꼭 비교해 보시고 선택하십시오. (2/2), page 11
 
 Restored the other six product panels, including the Corona’s printed 20 MB FDD claim, and the two branch maps. [Page record](unlisted-011.json)
+
+## 미래 정보사회의 주인공이 됩시다 (1/2), page 12
+
+Restored the opening of DACOM’s puzzle spread and its 1987 account of information networks. The entry rules and crossword follow on page 13. [Page record](unlisted-012.json)
