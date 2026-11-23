@@ -263,3 +263,7 @@ Transcribed the Apple RAM disk lesson, its worked session, all 279 Merlin lines,
 ## February 1987 supplementary page accounting
 
 Verified the [dispositions](unlisted-dispositions.json) of all 38 numbered pages outside the listed articles, including the contents on page 9. The 54 supplementary records also cover 17 pages shared with articles. The paired hardware advertisements, reader survey, payment slip and subscription mailer retain their page relationships.
+
+## 과월호 목차 내용별 분류편, pages 229–239
+
+Restored the reference key, topic and platform headings, serial installment dates and all 813 tabulated entries. The transcription carries repeated month labels into each row so pages and titles can be looked up independently. The [article receipt](0040.json) records a match across 129 files in two independent exports.

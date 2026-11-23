@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-02/packages/whole-issue/0040.json",
+    "sha256": "8cb1d7b34b251b7c66d2a0364a7da3a6bc319f149db270761b278bd36c416c20",
+    "bytes": 34513
+  },
+  "title": "과월호 목차 내용별 분류편",
+  "toc_entry_id": "maso-1987-02-toc-0040",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0040/map.json",
+    "sha256": "8c67e0e0824da10738dd3e7b55ed1e2165f348199699ee453777f9fa2fdbcd6f",
+    "bytes": 19638
+  },
+  "reading": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0040/reading.json",
+    "sha256": "f4f8afb352e564697b3b79db7e0e2d318e9fa79e303b5c639a1c114d8e7565fa",
+    "bytes": 94964
+  },
+  "native_manifest_sha256": "f83ddf204f4a19521bc1be29f42c67374d0476a373505760243efd1118d6b85c",
+  "independent_matching_files": 129
+}
