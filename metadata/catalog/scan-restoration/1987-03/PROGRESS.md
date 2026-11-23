@@ -223,3 +223,7 @@ Restored GoldStar’s Technopia advertisement, including all twelve screen subje
 ## 교육용 소프트웨어를 빌려드립니다. (1/2), page 4
 
 Restored the first page of the Soft Village spread, including the RABBIT curriculum, software-service terms and disk-drive discount. The headline continues on page 5. [Page record](unlisted-004.json)
+
+## 교육용 소프트웨어를 빌려드립니다. (2/2), page 5
+
+Restored the second page of the Soft Village spread, including RABBIT membership terms, the Yeongdong and Yeouido branch maps, mailing address and opening hours. [Page record](unlisted-005.json)
