@@ -99,3 +99,7 @@ This full-page publisher catalogue interrupts the new-book department. Compared 
 ## 도스의 왕국, pages 106–107
 
 The five operating-system comparisons preserve their processor labels, memory limits and interface lists, including the contemporary descriptions of systems in development. The [article receipt](0015.json) records a match across 49 files in two independent exports.
+
+## 서울 컴퓨터 시스템, page 77
+
+The Seoul Computer System panel advertises sales and commissioned business software. Its shop and phone number are preserved below the two service descriptions. The [supplementary receipt](unlisted-077.json) pins the transcription and original scan.
