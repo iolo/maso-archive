@@ -361,3 +361,7 @@ Hwasin Electronics advertises instalment and rental terms. Both price lists, the
 ## 국가기술자격 정보처리통신강좌안내, page 166
 
 Korea Computer Academy lists the subjects for two certification tracks, their audiences and its regular courses. The illustration depicts a discussion around a flowchart. The [supplementary receipt](unlisted-166.json) pins the transcription and original scan.
+
+## 귀하의 눈은 보호되고 있읍니까?, page 169
+
+The seven headings and the advertiser’s claims are transcribed in their original order. The bottom panel identifies the retailer, factory and printed contacts. The [supplementary receipt](unlisted-169.json) pins the transcription and original scan.
