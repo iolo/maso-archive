@@ -151,3 +151,7 @@ The lower half-page advertisement accompanies the classifieds. It lists new and 
 ## 극동시스템 무료상담, page 155
 
 This smaller classifieds advertisement gives the same phone number as page 154 and prints room 1005. Both addresses are preserved as printed. The [supplementary receipt](unlisted-155.json) pins the transcription and original scan.
+
+## 복덕방, pages 153–155
+
+Restored the offers and requests, the used-equipment price guide and the new information-exchange column. Verified the two neighbouring dealer advertisements separately, including the different room numbers printed on pages 154 and 155. The [article receipt](0037.json) records a match across 80 files in two independent exports.
