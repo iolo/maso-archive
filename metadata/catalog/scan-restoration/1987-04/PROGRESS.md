@@ -229,3 +229,7 @@ Read the lower-page Life Computer System offer and both specification columns. T
 Restored the disk map, directory samples, file control block, zero-page diagrams and both technical footnotes. The printed border clips the last rows in the two directory screenshots. The separate book offer below the conclusion is preserved under page 122. The [article receipt](0017.json) records a match across 159 files in two independent exports.
 
 A closer reading of the page 132 specification table confirmed the model heading “LIFE XT-TURBO”. The revised supplementary receipt pins that reading.
+
+## 컴퓨터는 먼지를 싫어합니다., page 95
+
+The two product photographs and mail-order prices belong to the boxed Jin Computer advertisement below the database benchmark. The [supplementary receipt](unlisted-095.json) pins the transcription and original scan.
