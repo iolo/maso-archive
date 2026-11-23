@@ -47,3 +47,7 @@ Read all ten reference-book entries in the two columns below the end of MAD80. T
 ## 애독자 설문지, pages 191–192
 
 The questionnaire preserves the printed choices, handwritten selections and comments. Its reverse gives the deadline, the ten May winners and the mailing instructions. The first two printed article numbers are both ①. A small ink loss remains in the reminder on the reverse. The [article receipt](0035.json) records a match across 85 files in two independent exports.
+
+## 청계천 사람들, page 188
+
+Restored the Sewoon shop report, the meeting at Paldang and the profile of a printer ribbon dealer. The profile follows its two short columns into the right column above the photograph. The [article receipt](0033.json) records a match across 61 files in two independent exports.
