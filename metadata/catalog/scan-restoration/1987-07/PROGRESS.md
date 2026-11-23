@@ -25,3 +25,7 @@ Restored the interview with programmer 고은성, including her career change, c
 ## 애독자 퀴즈, page 174
 
 Checked the June answer, the five prize winners and the four blank squares in the July question. The printed deadline is July 15. The [article receipt](0033.json) records a match across 37 files in two independent exports.
+
+## 애독자 설문지, pages 175–176
+
+Restored both sides of the reader questionnaire, including the editorial letter, the ten June winners, the postal panel and all 33 article-rating options. The [article receipt](0034.json) records a match across 85 files in two independent exports.
