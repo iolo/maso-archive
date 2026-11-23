@@ -63,3 +63,7 @@ Restored Choi Gyeong-sik’s condition checker, its five-line BASIC example and 
 ## Ranked contest entry 8 of 12, 핸드어셈블 사전, pages 40–41
 
 Restored Park Mun-seo’s assembler dictionary, both diagrams, three sets of eight LDA addressing examples and all 35 source lines. The BASIC loader and the pointer diagram agree on $AA71. Two of the 46 object bytes in the assembler listing give the pointer bytes in the opposite order. [Entry verification](0004-08-hand-assembler.json)
+
+## Ranked contest entry 9 of 12, 깔끔한 펑션키, pages 42–43
+
+Restored Han Hui-gu’s function keys, all eight BASIC definitions, the input-buffer diagram and the behavior when a definition is missing. The loader’s 162 characters decode to all 81 bytes in the 53-line assembler listing. [Entry verification](0004-09-function-keys.json)
