@@ -1,0 +1,55 @@
+{
+  "volume": "1987-03",
+  "source_set": {
+    "path": "archive/scans/1987-03/restoration/input-01/inventory/source-set.json",
+    "sha256": "5a1394aae75c6f9754aa448d6241d2ac76e137b6b936c5759c4cf7572a35b543",
+    "bytes": 131135
+  },
+  "queue": {
+    "path": "archive/scans/1987-03/restoration/input-01/inventory/queue.jsonl",
+    "sha256": "0c5e893fa4832187a1803ee87e46ebe320e3d84e19cf24e8a856148f47455689",
+    "bytes": 40759
+  },
+  "reference_images_checked": 244,
+  "ordered_sources": 244,
+  "numbered_source_images": 240,
+  "cover_faces": 4,
+  "toc_identities": 44,
+  "parent_identities": [
+    "maso-1987-03-toc-0001",
+    "maso-1987-03-toc-0007",
+    "maso-1987-03-toc-0039",
+    "maso-1987-03-toc-0040",
+    "maso-1987-03-toc-0041",
+    "maso-1987-03-toc-0042",
+    "maso-1987-03-toc-0043",
+    "maso-1987-03-toc-0044",
+    "maso-1987-03-toc-0021",
+    "maso-1987-03-toc-0025",
+    "maso-1987-03-toc-0028"
+  ],
+  "contents_sources": [
+    {
+      "path": "archive/scans/1987-03/pages/page-009.jpg",
+      "sha256": "74c2768105aefb496a1d509cfc0d298c17f8374e6d8ac20cd5b77768fca746a6",
+      "bytes": 8406560
+    }
+  ],
+  "missing_source_filename_numbers": [
+    207,
+    208
+  ],
+  "donor_notes": [
+    {
+      "path": "archive/scans/1987-03/notes/마이크로소프트웨어_041호_1987_03(1).txt",
+      "sha256": "34dec294f1d542eba4a6bdf04fd044a00fe719580a1e781102914c0d9ef22e0d",
+      "bytes": 17
+    },
+    {
+      "path": "archive/scans/1987-03/notes/마이크로소프트웨어_041호_1987_03.txt",
+      "sha256": "34dec294f1d542eba4a6bdf04fd044a00fe719580a1e781102914c0d9ef22e0d",
+      "bytes": 17
+    }
+  ],
+  "review": "The cover and contents identify March 1987. Page 9 dates publication to March 1 and gives serial number 41. The reader survey is listed on page 207. Neither side of the damaged postcard was supplied."
+}
