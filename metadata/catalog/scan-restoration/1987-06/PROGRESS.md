@@ -311,3 +311,7 @@ Checked all three component prices and the separately printed total and sale pri
 ## OPEN 4주년기념 각종 컴퓨터·소프트웨어, page 12
 
 Left page of the anniversary sale spread continued on page 13. The Daewoo, Samsung and GoldStar panels retain each original price, sale price and crossed-out total. The [supplementary receipt](unlisted-012.json) pins the transcription and original scan.
+
+## 및 주변기기 할인대잔치, page 13
+
+Right page of the sale spread on pages 12–13. Both ROM PACK rows have larger prices after the arrows. The two prices under 1MEGA ROM PACK are printed without arrows. The [supplementary receipt](unlisted-013.json) pins the transcription and original scan.
