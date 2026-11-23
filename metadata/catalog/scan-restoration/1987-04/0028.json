@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-04/packages/whole-issue/0028.json",
+    "sha256": "06e3240c699354ce0dda386449a9794fc373701844251daa2c0dc9f02009deed",
+    "bytes": 59683
+  },
+  "title": "하드웨어 : 완벽한 애플 키보드를 향하여",
+  "toc_entry_id": "maso-1987-04-toc-0028",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0028/map.json",
+    "sha256": "4592d9711304221f4cda3955f6a423c7a9ed2b5a993306c1b5e6b8d75ed974dd",
+    "bytes": 30259
+  },
+  "reading": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0028/reading.json",
+    "sha256": "31d8ffe88d1cbc2d1112da05688edc21580b79cf13cc714395ccd3e4394d6b68",
+    "bytes": 87675
+  },
+  "native_manifest_sha256": "67fcac66487d27ef7abf54072b8669dbf62e6b746b0b35eac465037d64d8a4a0",
+  "independent_matching_files": 250,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "5c3fae5100c3045035feacdd8cf87363953a2eedc472dba592bfe3163a79639c",
+    "bytes": 19830
+  }
+}

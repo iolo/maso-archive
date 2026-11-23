@@ -393,3 +393,7 @@ Restored the numerical examples, parameter-passing diagrams, BASIC unit-fraction
 ## 완벽한 애플 키보드를 향하여, ROM listing on pages 206–208
 
 Transcribed the 196 printed rows of listing 3. The explicit zero-fill instruction on page 207 supplies the other 960 bytes of the 4,096-byte keyboard ROM. A scan-glyph comparison exposed differences between similar key tables, including the two $70 bytes after the last displayed key. The [listing receipt](0028-rom.json) pins the page regions, transcription and reconstructed byte checksum. The article package remains in progress.
+
+## 하드웨어 : 완벽한 애플 키보드를 향하여, pages 200–209
+
+Restored the keyboard layouts, scan matrix, all five listings, 16-row display and dealer panel. The three BASIC listings match all 124 printed line checksums. The Z80 source reproduces the 214 program bytes when the unprimed register exchange in print is read as its alternate-register form. The article retains the conflicting shift-bank addresses on page 203. The [article receipt](0028.json) records a match across 250 files in two independent exports.
