@@ -1,0 +1,19 @@
+{
+  "entry": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/contest-entries/0005/14-program-generator.json",
+    "sha256": "a146c06a8ec083921e624423d1008beecfccc7238758629ed6c132d12c27eaee",
+    "bytes": 9667
+  },
+  "article": "0005",
+  "pages": [
+    63
+  ],
+  "machine": "TRIGEM 20XT",
+  "rank": "honorable mention",
+  "disk_encoded_bytes": 73,
+  "example_data_bytes_verified": 22,
+  "worked_examples": 3,
+  "tape_loop_iterations": 83,
+  "tape_visible_characters": 165,
+  "tape_complete_pairs": 82
+}

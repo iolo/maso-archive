@@ -139,3 +139,7 @@ Restored Seong Chang-gyeong’s loader, the three-line example and the memory ma
 ## Honorable mention 13 of 20, 리턴, page 62
 
 Restored Kim Myeong-jun’s state save and restore utility. Checked all 94 addressed bytes and seven relative branches. The prose alternates between Ctrl-Q and Ctrl-A for restoration. The assembly tests $91. The encoded BASIC line retains visible notation for the control characters and required trailing space, with a volunteer review note. [Entry verification](0005-13-return.json)
+
+## Honorable mention 14 of 20, 프로그램 제네레이터, page 63
+
+Restored Lee Yeong-gyun’s program generator, both loaders and three terminal examples. All 22 bytes in the worked DATA conversion match the disk loader. The tape loader requests 83 bytes but prints only 165 encoded characters. Its final 9 has no visible partner. [Entry verification](0005-14-program-generator.json)
