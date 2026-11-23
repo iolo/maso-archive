@@ -67,3 +67,7 @@ All four signed letters and editorial replies are restored in order, including t
 ## 삼인컴퓨터, page 143
 
 The lower-right panel advertises LAN installation and computer exchange. The adjoining photograph of a modem belongs to the product guide. The [supplementary receipt](unlisted-143.json) pins the transcription and original scan.
+
+## 과월호가 바닥나고 있습니다., page 152
+
+Compared the back-volume notice alongside the periodical listings. It directs readers to the November 1985 supplement, February 1986 index and the giro payment form. The [supplementary receipt](unlisted-152.json) pins the transcription and original scan.
