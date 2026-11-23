@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-02/packages/whole-issue/0031.json",
+    "sha256": "fbd6e22fdf5c60ec2e64b685df3c05f3207913a6bcd416dd6ae1238606379018",
+    "bytes": 33668
+  },
+  "title": "스프레드시트 : 실무자를 위한 1-2-3활용",
+  "toc_entry_id": "maso-1987-02-toc-0031",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0031/map.json",
+    "sha256": "0002e7bf46e7bcaa6cf696c195e1e4290d621bb9c3ae8dc880a1c20e5c4484db",
+    "bytes": 18449
+  },
+  "reading": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0031/reading.json",
+    "sha256": "a2878ce579c346bbafdcfa7366e4d9d31f43b6e32762a56ff05a053e741ede53",
+    "bytes": 64422
+  },
+  "native_manifest_sha256": "7dd6bee31790645cb80e2e9f3d28434f129be9ef49e01923ce9792b7fe7d2c2e",
+  "independent_matching_files": 140,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "45c8dee7ac6dd2c9aa979bd63a05c1ef11c6dc155b7064ffcda18493297bdc4c",
+    "bytes": 5167
+  }
+}

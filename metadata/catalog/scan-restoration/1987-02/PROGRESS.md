@@ -219,3 +219,7 @@ Restored the Elite Computer advertisement, both halves of the Gwanghwamun O/A Sy
 ## 인터프리터 분석 : 실전 MSX(10) : MSX 인터프리터로의 접근(2), pages 169–177
 
 Restored five figures, the regional MSX specifications table and all four Z80 listings. Checked 315 instruction and data rows against their addresses and 621 printed object bytes. At 03BD the bytes encode RR C where the mnemonic reads RRC. At D020 the POP DE row lacks its object byte. The review notes also identify differences between the printed examples and prose. The [article receipt](0030.json) records a match across 196 files in two independent exports.
+
+## 스프레드시트 : 실무자를 위한 1-2-3활용, pages 178–184
+
+Restored the Lotus 1-2-3 worksheet, formulas, command sequences and 39 transactions. Each running balance and monthly category total was recalculated. The opening 343,600 plus 388,560 yields the printed closing balance of 732,160. Page 180 gives miscellaneous income code 303 where the worksheet uses 103. The [article receipt](0031.json) records a match across 140 files in two independent exports.
