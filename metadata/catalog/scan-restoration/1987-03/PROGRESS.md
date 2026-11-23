@@ -39,3 +39,7 @@ Restored Kim Jeong-hwan’s IQ-1000 RAM disk entry, including its memory diagram
 ## Ranked contest entry 2 of 12, SUPER SORT, pages 28–29
 
 Restored Sim Jae-ho’s IQ-1000 sorting program, BASIC demonstration and 106-line assembly listing. The [byte comparison](0004-02-super-sort.json) found one discrepancy in 95 bytes. Line 1960 prints POP HL (E1), while the one-line loader carries C1 (POP BC). The transcription preserves both readings.
+
+## Ranked contest entry 3 of 12, 한글 모듈, pages 30–31
+
+Restored Song Dae-yong’s MSX adapter for printing Hangul with an Apple-compatible printer, including the printed output and its BASIC demonstration. All 28 dump checksums match. Decoding the printed loader’s 120-byte string reproduces every byte of the 33-entry Hangul translation table in the assembly listing. [Entry verification](0004-03-hangul-module.json)

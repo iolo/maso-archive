@@ -1,0 +1,20 @@
+{
+  "entry": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/contest-entries/0004/03-hangul-module.json",
+    "sha256": "33665dcf3b589913a5c9916ad010a4d7d282421a4481ed95327e22d209cfa310",
+    "bytes": 12670
+  },
+  "article": "0004",
+  "pages": [
+    30,
+    31
+  ],
+  "machine": "IQ-1000",
+  "rank": 3,
+  "dump_rows_checked": 28,
+  "matching_row_checksums": 28,
+  "encoded_string_bytes": 120,
+  "matching_translation_table_bytes": 33,
+  "assembly_lines_checked": 56,
+  "basic_demonstration_lines": 8
+}
