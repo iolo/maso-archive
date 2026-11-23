@@ -291,3 +291,7 @@ Restored the six hardware and software entries, specification and feature lists,
 ## IBM & APPLE 전시판매!!, page 131
 
 Restored Elite Computer’s Apple and IBM sales advertisement and customer-service flowchart. [Page record](unlisted-131.json)
+
+## 마이크로 소프트웨어 과월호가 조금은 남았습니다., page 133
+
+Restored the magazine’s back-volume ordering notice, its stock cutoff and the dates of the two back-article indexes. [Page record](unlisted-133.json)
