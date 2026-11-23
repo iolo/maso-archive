@@ -39,3 +39,7 @@ The book notice occupies the lower-right panel under the two May errata. The cov
 ## 내가 마이크로소프트웨어의 필자가 된다면!, page 78
 
 The boxed invitation alongside the printer article asks for original programs, cards and reports, and gives the manuscript payment and return terms. The [supplementary receipt](unlisted-078.json) pins the transcription and original scan.
+
+## 애플 사용자가 사면 당장 밑천 뽑을 책, page 158
+
+Read all ten reference-book entries in the two columns below the end of MAD80. The guide gives prices, pagination and the out-of-print status of the programmer’s handbook. The [supplementary receipt](unlisted-158.json) pins the transcription and original scan.
