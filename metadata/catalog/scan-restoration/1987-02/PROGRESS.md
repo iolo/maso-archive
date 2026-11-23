@@ -227,3 +227,7 @@ Restored the Lotus 1-2-3 worksheet, formulas, command sequences and 39 transacti
 ## 데이터 베이스 : RDB의 표현수법, pages 185–189
 
 Restored the comparison of indexing in dBASE III, R:BASE 5000 and Informix 3.3. All ten numbered diagrams and the command reference on page 189 are mapped to the scans. The listing download preserves the product-specific commands. The [article receipt](0032.json) records a match across 184 files in two independent exports.
+
+## 워드 프로세서 : 아웃트라인 프로세서, pages 190–192
+
+Restored the outline processor survey and its eleven figures. The examples preserve the sample document hierarchy, baseball outline and the Ready screen as printed. Page 193 is accounted for separately as advertising. The [article receipt](0033.json) records a match across 87 files in two independent exports.

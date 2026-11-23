@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-02/packages/whole-issue/0033.json",
+    "sha256": "a05934835191f13836999944c147b383a498126a59f125fcd170cc64deda071b",
+    "bytes": 17962
+  },
+  "title": "워드 프로세서 : 아웃트라인 프로세서",
+  "toc_entry_id": "maso-1987-02-toc-0033",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0033/map.json",
+    "sha256": "a9ef681de5f82a41ef0289823b011f6c1297de68392ec37d183d4ce2e588adbb",
+    "bytes": 13607
+  },
+  "reading": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0033/reading.json",
+    "sha256": "577af8d7588a8858eac4f3f165ea7ebc59d4d52c6306211f5cfcccf8bdc2e9ad",
+    "bytes": 29269
+  },
+  "native_manifest_sha256": "a6bcc0f3ea2be55f049534bc33b17ed5a87af36d03a8e6739ca8d6b5df6a2f4c",
+  "independent_matching_files": 87
+}
