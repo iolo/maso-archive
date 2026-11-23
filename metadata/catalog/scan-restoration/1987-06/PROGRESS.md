@@ -327,3 +327,7 @@ The publisher’s back-volume notice occupies the lower right of the final C tut
 ## FOR YOUR COMPUTER · 이전안내, page 31
 
 Jin Computer’s accessories and the MAEC office relocation are separate panels. The relocation notice gives the April move date and the June changeover between telephone numbers. The [supplementary receipt](unlisted-031.json) pins the transcription and original scan.
+
+## 하나로 · 골든박스, page 50
+
+The Zemina advertisement starts below the MSX lesson and continues on page 51. Its product list distinguishes items on sale, a planned June 1 release, and made-to-order work. The [supplementary receipt](unlisted-050.json) pins the transcription and original scan.
