@@ -29,3 +29,7 @@ Checked the June answer, the five prize winners and the four blank squares in th
 ## 애독자 설문지, pages 175–176
 
 Restored both sides of the reader questionnaire, including the editorial letter, the ten June winners, the postal panel and all 33 article-rating options. The [article receipt](0034.json) records a match across 85 files in two independent exports.
+
+## Cover-to-cover source location survey
+
+Reviewed all 240 numbered scans on 20 sheets. Located body material for 40 of the 41 paginated entries. The PS/2 feature resumes on page 142, the foreign-PC feature on 187 and the ONERR listing on 238. Foldout source 89 contains both the character chart and the shopping directory’s product index. The supplied page 239 carries subscription instructions and the national distributor list. The printed contents is the only located evidence for 유럽에서 본 컴퓨터 이용. [Source location survey](source-location-survey.json)
