@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-02/packages/whole-issue/0039.json",
+    "sha256": "0c7a269580a3dc82ed3b080026e23ab001ea27e0d53445823df3972f20670aa9",
+    "bytes": 40706
+  },
+  "title": "램디스크 II",
+  "toc_entry_id": "maso-1987-02-toc-0039",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0039/map.json",
+    "sha256": "6843cf9e6bbd2c327734568b4c69860d33111889531c608214a793522c81710e",
+    "bytes": 21012
+  },
+  "reading": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0039/reading.json",
+    "sha256": "ea2097735998bfd10832dcdc7cd869080cf2570028019cc3c90c28359922eef4",
+    "bytes": 56002
+  },
+  "native_manifest_sha256": "979bc2f6996d42dc3ba61229d4c7ffeb9a28499bccd3c03b2a7d70c24dfd6f05",
+  "independent_matching_files": 169,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "001b5b8134a4d68a626b809807f905a58b790fe90736114c70c693d1e05e4dd3",
+    "bytes": 15246
+  }
+}
