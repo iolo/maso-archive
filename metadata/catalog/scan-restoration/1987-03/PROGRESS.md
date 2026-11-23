@@ -331,3 +331,7 @@ Restored Hosan’s word processor demonstration and Brother Computer’s trade-i
 ## 애독자광장, pages 140–141
 
 Restored four readers’ letters and all four editorial replies, including the fore-edge indexing proposal and the forum submission instructions. The [article receipt](0036.json) records a match across 130 files in two independent exports.
+
+## QA, pages 142–143
+
+Restored five questions and replies, both Triple Dump samples, four printed MSX graphics keys and all ten CP/M keyboard mappings. Checked the D049H loader correction against the printed 52H byte. The [article receipt](0037.json) records a match across 143 files in two independent exports.

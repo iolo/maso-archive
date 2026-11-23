@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-03/packages/whole-issue/0037.json",
+    "sha256": "47fc6d0fc299baf515de3fa55c86b6229c08810794b8570819e8c4742e10040e",
+    "bytes": 31134
+  },
+  "title": "QA",
+  "toc_entry_id": "maso-1987-03-toc-0037",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0037/map.json",
+    "sha256": "ab07eae971a6ecb6d222ca26dd2e3afe93fead7455cf2f53c0f016ba3385af52",
+    "bytes": 16916
+  },
+  "reading": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0037/reading.json",
+    "sha256": "209d116fd0e468839f9aed5ebe0c53180f635a8761453a0f2981ad024200018e",
+    "bytes": 22371
+  },
+  "native_manifest_sha256": "fa993a3f14cd6eb4e45c65e6b49ff08c550a7a5c9bbb2f1fed542c019094ec59",
+  "independent_matching_files": 143
+}
