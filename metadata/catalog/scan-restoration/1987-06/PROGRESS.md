@@ -43,3 +43,7 @@ The boxed invitation alongside the printer article asks for original programs, c
 ## 애플 사용자가 사면 당장 밑천 뽑을 책, page 158
 
 Read all ten reference-book entries in the two columns below the end of MAD80. The guide gives prices, pagination and the out-of-print status of the programmer’s handbook. The [supplementary receipt](unlisted-158.json) pins the transcription and original scan.
+
+## 애독자 설문지, pages 191–192
+
+The questionnaire preserves the printed choices, handwritten selections and comments. Its reverse gives the deadline, the ten May winners and the mailing instructions. The first two printed article numbers are both ①. A small ink loss remains in the reminder on the reverse. The [article receipt](0035.json) records a match across 85 files in two independent exports.

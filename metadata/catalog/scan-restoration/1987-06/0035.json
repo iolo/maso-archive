@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-06/packages/whole-issue/0035.json",
+    "sha256": "5103a4cd43b1a94f69a6111fd9ef2cdca5d9a1832e9b7bae471a029a74a85dc9",
+    "bytes": 19258
+  },
+  "title": "애독자 설문지",
+  "toc_entry_id": "maso-1987-06-toc-0035",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0035/map.json",
+    "sha256": "04794cc4b2e0a40b77adf75c853a2781181a8f7be48f200e21f4fd112c90c68c",
+    "bytes": 11565
+  },
+  "reading": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0035/reading.json",
+    "sha256": "cfff80c6a5e44f192e2d10a76a646b27c913c4e79896154cb599154c1d13e5f0",
+    "bytes": 15931
+  },
+  "native_manifest_sha256": "0b9e98f2b4637cc65ee29689697a3140660013390fb5d6c47b67f00c3b975a3b",
+  "independent_matching_files": 85
+}
