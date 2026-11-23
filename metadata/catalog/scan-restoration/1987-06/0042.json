@@ -1,0 +1,38 @@
+{
+  "article": {
+    "path": "archive/scans/1987-06/packages/whole-issue/0042.json",
+    "sha256": "d4476814a7808e33d18898d7272c4e34254fb908cfe7bff8f81a59fd08794fd3",
+    "bytes": 91014
+  },
+  "title": "애플 CP/M용 램상주 계산기",
+  "toc_entry_id": "maso-1987-06-toc-0042",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0042/map.json",
+    "sha256": "3dd5f25a8e4b41a0069e30b844d2c8217778010dbe540beb43ba63506454cf28",
+    "bytes": 56778
+  },
+  "reading": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0042/reading.json",
+    "sha256": "977afc7d7a03de19cc330f344db195de419dbbbc03543824cf03d3669860d15b",
+    "bytes": 181267
+  },
+  "native_manifest_sha256": "0d429ddca40afd3337f604825ca7314b31b92769dbd4a72c862cbb5a8ff703ab",
+  "independent_matching_files": 377,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "e553156d01b18c296fdd0cf0ffe46b3fceebdf81a0d81ca0fb46a68165d9d984",
+    "bytes": 56794
+  },
+  "source_dump_comparison": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0042/review/source-dump-comparison.json",
+    "sha256": "b1ccc4554cbe150f8f925713e94c476bad7f01d301d0687ddedaeecd23915a5d",
+    "bytes": 1555
+  },
+  "dump": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0042/review/listing-4.json",
+    "sha256": "e7c36e91826155b6d54468ddb170ef1c0faf9b1d5b4cec970b9f187b2db387f4",
+    "bytes": 24889
+  }
+}

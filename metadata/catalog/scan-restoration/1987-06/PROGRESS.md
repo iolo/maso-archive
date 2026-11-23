@@ -423,3 +423,7 @@ Restored the prose, four figures and 25 panels of the MAD80 2.0 dump. All 1,875 
 ## Apple CP/M calculator, listing 4 on pages 220–222
 
 Transcribed all nine columns of the printed machine-code dump from 1100 through 241F. The 4,896 bytes pass 612 row checksums, 248 column checksums and all 31 block totals. The [listing receipt](0042-dump.json) pins the transcription and decoded bytes by hash. The article's accompanying assembly source and the whole-volume export still need verification.
+
+## 애플 CP/M용 램상주 계산기, pages 204–222
+
+Restored all eleven figures, the hardware table, four listings and references. The source and the dump are two printed versions. A comparison build aligned their different keyboard routine placement, three leading zero bytes and eight additional table borders. Across the 4,877 aligned bytes, 4,857 match. Fifteen reserved bytes have nonzero dump values and five bytes differ in the menu strings. The dump continues nineteen bytes beyond the aligned source. Listing 1 also prints 20 43 ED next to JSR $ED34. The review preserves the discrepancies. The [article receipt](0042.json) records a match across 377 files in two independent exports.
