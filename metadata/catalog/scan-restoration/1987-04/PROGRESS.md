@@ -301,3 +301,7 @@ The four-computer diagram identifies Apple II, IBM, MSX and MSX2 platforms. The 
 ## 쉬운 MS-DOS(9) : 에들린과 배치파일, pages 108–117
 
 Read the original memo and all pencilled edits, the paging, move, copy and transfer sessions, the backup sidebar and DOS batch examples through DIRPRT and DISPRT. The review records the changed filename extensions, the LET2 spelling and the differing directory figures on page 116. The corrected download includes the DIRS command and its interrupted directory output together. The [article receipt](0016.json) records a match across 731 files in two independent exports.
+
+## 첨단기술이 탄생시킨 미주 점보 FILTER!, page 7
+
+Read the full-page filter advertisement, test number, product claims and sales contacts. The illustrated monitor shows a sample financial report. The [supplementary receipt](unlisted-007.json) pins the transcription and original scan.
