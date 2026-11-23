@@ -465,3 +465,7 @@ Restored both qualifications, course and enrollment information, and the former 
 Restored the Cosmic Color applications advertisement, product key and contact panel. [Page record](unlisted-081.json)
 
 The original-resolution monitor inset on page 81 reads “끊임없이 창조하는 보문전자—”. Its [page record](unlisted-081.json) now includes the checked slogan.
+
+## 미성전자 ATOM KIT, page 87
+
+Restored the Z-80 home video game kit advertisement and its four regional dealer notices. [Page record](unlisted-087.json)
