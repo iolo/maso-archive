@@ -411,3 +411,7 @@ Restored the four-book catalogue and the address side of the subscription postca
 ## 독자 의견 · 정기구독 신청서와 안내서, page 242
 
 Restored the reader feedback questions, three-publication subscription form, payment instructions and subscriber benefit on the reverse of the card. [Page record](unlisted-242.json)
+
+## BYTE전자 · COMPUTER 전산소모품 · 수리 & 중고, page 188
+
+Restored BYTE Electronics’ retail and repair shop notice under the Edlin lesson, including both shop addresses and the installment offer. [Page record](unlisted-188.json)
