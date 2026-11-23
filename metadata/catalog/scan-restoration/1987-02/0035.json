@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-02/packages/whole-issue/0035.json",
+    "sha256": "9b3b0ff0c2c9a042902e595f2b542ceaaacb5a484b41a1538029f22893725231",
+    "bytes": 32062
+  },
+  "title": "컴퓨터 역사 : 컴퓨터 통사(3) : PC이후",
+  "toc_entry_id": "maso-1987-02-toc-0035",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0035/map.json",
+    "sha256": "7d871477a6d8a896c57ec5d4ee37ba2a66cd2bd994142f18fcb2991953bf74ed",
+    "bytes": 20946
+  },
+  "reading": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0035/reading.json",
+    "sha256": "56a4c15e7ceb77e0071cf5595cc2e9b4fd24a1ad74bbd62fab786e2b3ba5b117",
+    "bytes": 24331
+  },
+  "native_manifest_sha256": "aec71289f947e95bad8f30e6f6e74bd66bfedfa469a1d702e31e3d8f2fe23f86",
+  "independent_matching_files": 156
+}

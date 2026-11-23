@@ -239,3 +239,7 @@ Restored the interviews, screen photographs and the eight-product comparison on 
 ## Book notice on page 206
 
 The lower-right panel promotes 실리콘 밸리의 열풍. The title, cover and description are recorded separately from the computer chronology. The [page receipt](unlisted-206.json) pins the source scan and the reviewed regions.
+
+## 컴퓨터 역사 : 컴퓨터 통사(3) : PC이후, pages 204–206
+
+Restored the final computer chronology installment, its photographs and its dated forecasts through the year 2000. The book notice on page 206 has its own record. The [article receipt](0035.json) records a match across 156 files in two independent exports.
