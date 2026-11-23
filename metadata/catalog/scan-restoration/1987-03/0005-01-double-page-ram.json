@@ -1,0 +1,17 @@
+{
+  "entry": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/contest-entries/0005/01-double-page-ram.json",
+    "sha256": "aa358b18aa7342ff2bcb2a360c30333a3186b6e9a08e476fd5ab4d9fc76aa7c4",
+    "bytes": 8866
+  },
+  "article": "0005",
+  "pages": [
+    50
+  ],
+  "machine": "IQ-1000",
+  "rank": "honorable mention",
+  "hex_digits": 158,
+  "printed_payload_bytes": 79,
+  "loader_iterations": 80,
+  "worked_examples": 3
+}

@@ -79,3 +79,7 @@ Restored Seong Gyeong-hun’s insert-key utility and his separate DELETE KEY sub
 ## Ranked contest entry 12 of 12, 2진수 탄생문, pages 48–49
 
 Restored Kim Yeong-han’s binary input and output functions, all three conversion examples and the BASIC demonstration that prints 정보. The Z80 instructions reproduce all 45 loader bytes. Compared the demonstration’s two DATA columns with the 160 visible cells in the enlarged printed output. [Entry verification](0004-12-binary-functions.json)
+
+## Honorable mention 1 of 20, 더블 페이지 램, page 50
+
+Restored Cha Jae-chun’s double-page RAM program and all three worked examples. The loader asks for 80 bytes, but the printed hexadecimal string contains 79 byte pairs. The [entry receipt](0005-01-double-page-ram.json) records the discrepancy for review.
