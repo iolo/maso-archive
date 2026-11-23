@@ -259,3 +259,7 @@ The June course schedule has four starting-date groups, including July and Octob
 ## BYTE SOFT WARE · 형제컴퓨터, page 189
 
 The upper advertisement announces the Mapo software shop. The lower advertisement gives the trade-in terms, equipment list, and distribution and payment details for the Sewoon shop. The [supplementary receipt](unlisted-189.json) pins the transcription and original scan.
+
+## 터보 어셈블러, pages 120–123
+
+Verified all fifteen menu descriptions and both screen figures. The F8 and F9 file types differ between the printed option menu and its explanation. Both readings are preserved. The [article receipt](0020.json) records a match across 295 files in two independent exports.

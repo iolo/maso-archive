@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-06/packages/whole-issue/0020.json",
+    "sha256": "bb9f4ed02ce070a9c357f8b1abd70ebe6f50cbd30630552a27ebd7fb5998cf21",
+    "bytes": 66184
+  },
+  "title": "터보 어셈블러",
+  "toc_entry_id": "maso-1987-06-toc-0020",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0020/map.json",
+    "sha256": "e52b5ecc0fbcda5ea27eed6a69ac17415c33ea63e96e83320594e7de41297ac8",
+    "bytes": 31686
+  },
+  "reading": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0020/reading.json",
+    "sha256": "d0622a9a12ecb8404e4d2d73a09b268f796e001beea9e1927c92917a7a1b40e8",
+    "bytes": 36222
+  },
+  "native_manifest_sha256": "acd3f066bed9d398e5be4ee23287787302a4d536b20e33a7cfad6b263c58d5ab",
+  "independent_matching_files": 295,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "05fb91a442cf73e90002481714d9ba2d2fd1a905fc0b942e0f57b03dea866e21",
+    "bytes": 74
+  }
+}
