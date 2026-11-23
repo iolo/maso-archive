@@ -287,3 +287,7 @@ The opening notice includes the May 16 date, exhibition models, weekday and holi
 ## 통합 HardCopy, pages 194–197
 
 Checked all 290 M80 source rows. All 519 initialized object bytes match the separate resident dump and all 126 printed row checksums agree across both dumps. The optional routine is printed at D800H although the prose calls DB00H. On source line 110 the PATID operand is obscured at its right end, but the symbol value 0000 is legible. The [article receipt](0040.json) records a match across 181 files in two independent exports.
+
+## 크라운版 IBM PC 베스트셀러, page 174
+
+Reviewed the twelve book panels in row order, including titles, credits, page counts, prices and cover images. The Turbo Pascal panel prints 쪽 after its price. The [supplementary receipt](unlisted-174.json) pins the transcription and original scan.
