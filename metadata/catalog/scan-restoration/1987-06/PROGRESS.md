@@ -371,3 +371,7 @@ Reviewed the dealer contacts, club membership and training notices, new releases
 ## Supplementary page verification
 
 Verified all 62 June supplementary records together against their pinned source images and evidence files, including normalized region bounds and source indices. The software catalogue contains 278 stock rows on page 18 and 202 on page 19. The volume currently has independently matching exports for 26 of its 39 articles. Thirteen articles and whole-volume verification remain.
+
+## C를 배우자(3) : C언어의 제어구조, pages 20–30
+
+Restored the preprocessor and control-flow lesson, all eleven numbered diagrams, and its printed examples. Figure 7 depicts fall-through in the right-hand diagram but repeats the left-hand break statement in the code. The count++ example on page 29 ends without a closing brace in print. The [article receipt](0008.json) records a match across 554 files in two independent exports.

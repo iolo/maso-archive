@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-06/packages/whole-issue/0008.json",
+    "sha256": "5d0707a0628b43df903ecc5bc63497eaecfdc97079378b8f1ca03ea924662b81",
+    "bytes": 127212
+  },
+  "title": "C를 배우자(3) : C언어의 제어구조",
+  "toc_entry_id": "maso-1987-06-toc-0008",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0008/map.json",
+    "sha256": "bdcab5b0b1fc5d086aee9d1e0189f988094a75a4a71b3d9a5811793db113a804",
+    "bytes": 67825
+  },
+  "reading": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0008/reading.json",
+    "sha256": "79399a827da7beff49091708da5ecca5c94d51293dd875ddb9b5a0f6f5636128",
+    "bytes": 99452
+  },
+  "native_manifest_sha256": "4d5f4523286ec7be3ecfadaa6cba8bb18d7726b772b724c23057ebc0df94e94b",
+  "independent_matching_files": 554,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "7a864bd8102d5c5d231170e178a450d76e50fd6bd487c3abed4d71cf24137dcb",
+    "bytes": 2570
+  }
+}
