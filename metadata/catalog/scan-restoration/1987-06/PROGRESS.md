@@ -391,3 +391,7 @@ Restored the Lisp and Prolog comparison table, three pull quotes, the Lotus HAL 
 ## 비글 브로스의 디 코드, pages 114–119
 
 Restored all seven figures in the Beagle Bros review. Tokenizing the LINE.SPLITTER example gives 73 Applesoft bytes before the split and two 36-byte bodies afterward. Joining those bodies with a colon reproduces the original byte for byte. Figure 4 has one indistinct line number, retained in the review notes. The [article receipt](0019.json) records a match across 184 files in two independent exports.
+
+## 스프레드시트 : 실무자를 위한 123활용(7), pages 124–129
+
+Restored the four worksheet examples, the five Release 1A and 2.0 command pairs and the separate keypad macro. The worksheet transcriptions retain the empty cell in figure 3 and the illustrated countdown with TEST, BLANK and TOTAL in figure 4. The keypad sidebar uses a forward slash before its branch target in print. The [article receipt](0021.json) records a match across 217 files in two independent exports.

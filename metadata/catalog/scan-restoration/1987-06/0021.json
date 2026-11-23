@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-06/packages/whole-issue/0021.json",
+    "sha256": "7d5269559ec0f6ca16fe3000d5e97780b6be82a0940c4724a8fe82d3b4a4c4b8",
+    "bytes": 49242
+  },
+  "title": "스프레드시트 : 실무자를 위한 123활용(7)",
+  "toc_entry_id": "maso-1987-06-toc-0021",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0021/map.json",
+    "sha256": "da01326bdf5078f975d5e1319e8b4e4f71762f37cae376e77f83f3b752840e6b",
+    "bytes": 30519
+  },
+  "reading": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0021/reading.json",
+    "sha256": "f83c5810acae46158b7039254b83f5e30dd50fb855a1c66e15b2e4c609b02342",
+    "bytes": 63283
+  },
+  "native_manifest_sha256": "556b6f37a4069faab724004a3d6a87d7412523e047bcd610673e99d59537f1f2",
+  "independent_matching_files": 217,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "2d7de4580238e51ca6e7e0dfcbd1931addfa5db34da8b4f8d990063966009df4",
+    "bytes": 284
+  }
+}
