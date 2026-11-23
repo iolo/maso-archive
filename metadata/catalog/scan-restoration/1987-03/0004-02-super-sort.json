@@ -1,0 +1,27 @@
+{
+  "entry": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/contest-entries/0004/02-super-sort.json",
+    "sha256": "f4d6d233130fe5ca46b306aea107c792f08a9208fbc464c452c8a36a9d202d84",
+    "bytes": 12783
+  },
+  "article": "0004",
+  "pages": [
+    28,
+    29
+  ],
+  "machine": "IQ-1000",
+  "rank": 2,
+  "loader_bytes_checked": 95,
+  "assembly_lines_checked": 106,
+  "matching_opcode_bytes": 94,
+  "differing_opcodes": [
+    {
+      "offset": 83,
+      "source_line": 1960,
+      "printed_instruction": "POP HL",
+      "assembled_byte": "E1",
+      "printed_loader_byte": "C1"
+    }
+  ],
+  "basic_example_lines_checked": 22
+}

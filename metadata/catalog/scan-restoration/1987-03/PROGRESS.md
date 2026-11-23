@@ -35,3 +35,7 @@ Restored the reader prize announcement, the prize tables and their sponsors, and
 ## Ranked contest entry 1 of 12, 램 디스크, pages 24–26
 
 Restored Kim Jeong-hwan’s IQ-1000 RAM disk entry, including its memory diagram, operating instructions and assembly annotations. The [entry receipt](0004-01-ram-disk.json) records 150 numbered assembly lines and 256 dump bytes. Each of the 32 eight-byte sums agrees with print. The opening screen preserves the MSX-specific glyphs as a figure.
+
+## Ranked contest entry 2 of 12, SUPER SORT, pages 28–29
+
+Restored Sim Jae-ho’s IQ-1000 sorting program, BASIC demonstration and 106-line assembly listing. The [byte comparison](0004-02-super-sort.json) found one discrepancy in 95 bytes. Line 1960 prints POP HL (E1), while the one-line loader carries C1 (POP BC). The transcription preserves both readings.
