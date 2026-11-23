@@ -143,3 +143,7 @@ Restored Kim Myeong-jun’s state save and restore utility. Checked all 94 addre
 ## Honorable mention 14 of 20, 프로그램 제네레이터, page 63
 
 Restored Lee Yeong-gyun’s program generator, both loaders and three terminal examples. All 22 bytes in the worked DATA conversion match the disk loader. The tape loader requests 83 bytes but prints only 165 encoded characters. Its final 9 has no visible partner. [Entry verification](0005-14-program-generator.json)
+
+## Honorable mention 15 of 20, 파라미터 F, page 64
+
+Restored Park Sang-jun’s DOS 3.3 field parameter and CATALOG changes. The 26-byte routine matches the assembly listing. Two patch addresses differ between the prose and the loader. Both readings are preserved. [Entry verification](0005-15-parameter-f.json)

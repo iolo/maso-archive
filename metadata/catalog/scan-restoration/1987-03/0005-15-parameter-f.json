@@ -1,0 +1,17 @@
+{
+  "entry": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/contest-entries/0005/15-parameter-f.json",
+    "sha256": "16c116ef70879eaf248cd64c62d3240d71dc7bf0c444c8aa2120429b3c0a9f28",
+    "bytes": 6887
+  },
+  "article": "0005",
+  "pages": [
+    64
+  ],
+  "machine": "TRIGEM 20XT",
+  "rank": "honorable mention",
+  "monitor_string_characters": 164,
+  "patch_regions": 9,
+  "assembled_bytes": 26,
+  "source_lines": 19
+}
