@@ -395,3 +395,7 @@ Restored the Samil Electronics 286-EXTRA advertisement, its AT configuration and
 ## 프로그램 지정공모 · 계산기 프로그램과 램상주 프로그램, page 205
 
 Restored both competition briefs and their submission criteria, including the discussion of resident programs on IBM PC, MSX, Apple and SPC-100. [Page record](unlisted-205.json)
+
+## 진컴퓨터 · 큐컴퓨터 · 삼인컴퓨터, page 206
+
+Restored three Sewoon computer shop advertisements and the cartoon about a broken abacus. The printed advertising index points to page 205 for the three shops. [Page record](unlisted-206.json)
