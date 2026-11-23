@@ -27,3 +27,7 @@ The two hardware specification tables and the four benchmark charts retain the i
 ## 편집자 노트, page 15
 
 Compared all four paragraphs below the photograph. The editors discuss the one-line contest, the new C coverage, survey feedback and the anticipated July copyright changes. The [supplementary receipt](unlisted-015.json) pins the transcription and original scan.
+
+## 쉬운 베이직(3) : READ∼DATA, pages 72–73
+
+Both annotated listings, both command examples, the introductory loop and all twelve graph rows are preserved. The 32 machine-code bytes in the Apple RESTORE example were checked against the listing. The [article receipt](0009.json) records a match across 114 files in two independent exports.

@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-04/packages/whole-issue/0009.json",
+    "sha256": "cdd7679b1801ae2b3f6669e486d45c4506de42d9d3831b997010053bb89c9959",
+    "bytes": 25026
+  },
+  "title": "쉬운 베이직(3) : READ∼DATA",
+  "toc_entry_id": "maso-1987-04-toc-0009",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0009/map.json",
+    "sha256": "26e8b6a114c52e95c270d5e423002b2b3b21fdc18883a5aa1df2bae181b334ba",
+    "bytes": 12002
+  },
+  "reading": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0009/reading.json",
+    "sha256": "97dee172a765e55f9fa959b06adf36e2ab9afce0cc8a3ba11fa9599e8a6f1463",
+    "bytes": 16220
+  },
+  "native_manifest_sha256": "1d8e1f05197b4399bced50de07c2d46485086b675f04fbb176a9c19ac4642daf",
+  "independent_matching_files": 114,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "d5b5a721c45cf789a4831a531d60e035825d40c6f1069b552d9073c81b480079",
+    "bytes": 1164
+  }
+}
