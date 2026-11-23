@@ -183,3 +183,7 @@ Transcribed the sound exercises, 96-row pitch table, register settings, four BAS
 ## 국내 유일의 전기통신 연구 종합지 電信電話研究, page 65
 
 Read the subscription copy below the BDS-C article, including the cover illustration, address, postal account and giro number. The [supplementary receipt](unlisted-065.json) pins the transcription and original scan.
+
+## BDS-C(6) : 패키지 사용법(2), pages 62–65
+
+Read and mapped the BDS-C series finale, ten CDB command entries, the compiler and linker examples, expression grammar and TARGET.C example. The bottom of page 65 is a separate magazine advertisement. The [article receipt](0007.json) records a match across 205 files in two independent exports.
