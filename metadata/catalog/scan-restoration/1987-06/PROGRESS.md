@@ -111,3 +111,7 @@ Restored all six product notices and their photographs, including the PRT-5850, 
 ## 첨단시대를 주도하는 성안당 발행 컴퓨터도서안내, page 177
 
 Read all 24 book entries in column order, including the descriptions, credits, pagination and prices. The mail-order panel gives two phone numbers and the postal transfer account. The [supplementary receipt](unlisted-177.json) pins the transcription and original scan.
+
+## 해외뉴스, pages 170–172
+
+Restored the ten hardware and software reports and the four-row Lotus release forecast. The printed projected dates and specifications are preserved as reported in June 1987. The [article receipt](0026.json) records a match across 109 files in two independent exports.
