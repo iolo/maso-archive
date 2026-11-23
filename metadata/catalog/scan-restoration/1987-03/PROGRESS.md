@@ -403,3 +403,7 @@ Restored three Sewoon computer shop advertisements and the cartoon about a broke
 ## 편집후기 · 광고색인표 · 판권, page 240
 
 Restored all six signed editorial notes, the printed advertising index and the publication details for March 1, 1987. [Page record](unlisted-240.json)
+
+## 정보시대의 책들 · 정기구독 우편엽서 앞면, page 241
+
+Restored the four-book catalogue and the address side of the subscription postcard, including its postage authorization. [Page record](unlisted-241.json)
