@@ -103,3 +103,7 @@ The five operating-system comparisons preserve their processor labels, memory li
 ## 서울 컴퓨터 시스템, page 77
 
 The Seoul Computer System panel advertises sales and commissioned business software. Its shop and phone number are preserved below the two service descriptions. The [supplementary receipt](unlisted-077.json) pins the transcription and original scan.
+
+## 기계어의 세계(7) : 스택의 사용, pages 78–80
+
+The four numbered diagrams, the stack scan and the HOME, ROM and monitor examples follow the source through the final paragraph. The cartoon below the article has its own supplementary record. The [article receipt](0011.json) records a match across 110 files in two independent exports.

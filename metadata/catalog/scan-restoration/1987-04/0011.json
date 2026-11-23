@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-04/packages/whole-issue/0011.json",
+    "sha256": "ac7147878ff6ce7e742dd515764b28579459444cee5206d86c34c61b12edbf75",
+    "bytes": 24074
+  },
+  "title": "기계어의 세계(7) : 스택의 사용",
+  "toc_entry_id": "maso-1987-04-toc-0011",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0011/map.json",
+    "sha256": "2ee332df4eaf2f6a2f626521c4dc69f8cb5d3ddde9acd702fb827eb66ed0ef86",
+    "bytes": 15174
+  },
+  "reading": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0011/reading.json",
+    "sha256": "991b1950697bb701ff5fe958999d0bbdfc5fdd30d9e9842d74b92b83bdeca390",
+    "bytes": 23750
+  },
+  "native_manifest_sha256": "17ad6885ba5165bc089a4386d8751e39e7cfc88d4cfa48789217f1ec0379f344",
+  "independent_matching_files": 110,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "ae2a57f515aed9822fad900a4504220bd6c3e768260cd053176d158dd6d1d73d",
+    "bytes": 724
+  }
+}
