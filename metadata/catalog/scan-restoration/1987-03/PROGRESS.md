@@ -123,3 +123,7 @@ Restored Lee Chan-jin’s DOS and BASIC error handler. All 32 bytes written for 
 ## Honorable mention 9 of 20, 춤추는 나비, page 58
 
 Restored Park Gyeong-won’s animated butterfly, its illustration and the author’s 21 statement explanations. The 19 shape-table fields match the loader’s memory range. The two offsets confirm that the movement shape shares the end of the butterfly’s data. [Entry verification](0005-09-dancing-butterfly.json)
+
+## Honorable mention 10 of 20, 보석, page 59
+
+Restored Jo Gyeong-u’s jewelry graphics program with its ten-byte shape table, the single and overlapping outline comparison, and the printed output. This finishes the five PC-8000 honorable mentions on pages 55–59. [Entry verification](0005-10-gems.json)
