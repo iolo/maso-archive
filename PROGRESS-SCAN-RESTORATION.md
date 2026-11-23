@@ -4,7 +4,7 @@ Updated 2026-11-24. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 ## June 1987 scan volume
 
-All 244 numbered scans have been mapped, and the four cover faces have been restored. Sixteen of the 39 articles have matching independent exports. These include all six articles in the printer feature on pages 65–85, the reader letters and answers on pages 183–187, and the reader questionnaire on pages 191–192. The printed contents, seven department headings and 27 supplementary records have also been restored. The remaining 23 articles, further supplementary material and whole-volume verification are pending. [June restoration log](metadata/catalog/scan-restoration/1987-06/PROGRESS.md)
+All 244 numbered scans have been mapped, and the four cover faces have been restored. Twenty-two of the 39 articles have matching independent exports. These include all six articles in the printer feature on pages 65–85, both DOS tutorials on pages 98–106 and all twelve entries in 정보 레이다 on pages 161–192. The printed contents, seven department headings and 35 supplementary records have also been restored. Seventeen articles, further supplementary material and whole-volume verification are pending. [June restoration log](metadata/catalog/scan-restoration/1987-06/PROGRESS.md)
 
 ## April 1987 scan volume
 
