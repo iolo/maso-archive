@@ -447,3 +447,7 @@ Checked the three source blocks in the two Turbo Pascal examples against their p
 ## 동화컴퓨터 · 電信電話硏究, page 27
 
 Restored the HEAD hardware and software notice and the journal subscription advertisement. [Page record](unlisted-027.json)
+
+## 마이크로소프트웨어 프로그램 디스켓(애플용), page 72
+
+Restored the Apple diskette catalogue, with the 1984–1986 education, business and games lists, CP/M collection and nine separately priced packages. [Page record](unlisted-072.json)
