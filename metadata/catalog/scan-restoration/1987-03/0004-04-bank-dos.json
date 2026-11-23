@@ -1,0 +1,18 @@
+{
+  "entry": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/contest-entries/0004/04-bank-dos.json",
+    "sha256": "21b8297939ec2e20e6d569d6aba138ec2a93d528741933330adf2b8dec6014f2",
+    "bytes": 13163
+  },
+  "article": "0004",
+  "pages": [
+    32,
+    33
+  ],
+  "machine": "PC-8000",
+  "rank": 1,
+  "numbered_source_lines": 40,
+  "object_segments_compared": 3,
+  "matching_object_bytes": 37,
+  "loader_write_ranges": 7
+}

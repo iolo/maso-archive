@@ -43,3 +43,7 @@ Restored Sim Jae-ho’s IQ-1000 sorting program, BASIC demonstration and 106-lin
 ## Ranked contest entry 3 of 12, 한글 모듈, pages 30–31
 
 Restored Song Dae-yong’s MSX adapter for printing Hangul with an Apple-compatible printer, including the printed output and its BASIC demonstration. All 28 dump checksums match. Decoding the printed loader’s 120-byte string reproduces every byte of the 33-entry Hangul translation table in the assembly listing. [Entry verification](0004-03-hangul-module.json)
+
+## Ranked contest entry 4 of 12, 뱅크 도스, pages 32–33
+
+Restored Park Mun-seo’s DOS 3.3 bank selector, both catalog displays, the directory diagram and all 40 source lines. All 37 object bytes in the three code segments match the BASIC loader. Two patch addresses in the source comments differ from the loader. The [entry receipt](0004-04-bank-dos.json) identifies the source for both readings.
