@@ -275,3 +275,7 @@ Checked each dated column. The new MSX utilities collection includes the June ha
 ## 현금가격 분할판매 · MSX 컴퓨터 특별취급, page 160
 
 Checked the June product lists, four sale prices, the GoldStar MSX set at 295,000 won, the shop map and the corner coupon. The [supplementary receipt](unlisted-160.json) pins the transcription and original scan.
+
+## 컴퓨터 보조장치 전문취급메이커, page 17
+
+Checked the DATA DIRECTOR panel, both power-conditioning models, the June office address and the replacement location map. The table records the full model specifications. The [supplementary receipt](unlisted-017.json) pins the transcription and original scan.
