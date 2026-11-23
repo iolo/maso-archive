@@ -163,3 +163,7 @@ Restored all twelve reports across four headings and checked the SPRINT keyboard
 ## 맥을 아직도 모르십니까?, page 141
 
 Read the MAEC service list, the LC-1200 and LC-1800 specifications, UPS features, contact and directions. Preserved product photographs and the location diagram. The [supplementary receipt](unlisted-141.json) pins the transcription and original scan.
+
+## 국내뉴스, pages 137–140
+
+Restored the domestic news and notices, both award rosters, the competition schedule and the thirteen used computer listings. Checked the column and page continuations against the four scans. The [article receipt](0032.json) records a match across 190 files in two independent exports.
