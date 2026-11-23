@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-04/packages/whole-issue/0003.json",
+    "sha256": "715df8df79cf030bf625e7577be859f2aad41e38dd605759a58b027498ef2661",
+    "bytes": 86111
+  },
+  "title": "컴퓨터 언어 : 마이크로 소프트의 퀵 베이직2",
+  "toc_entry_id": "maso-1987-04-toc-0003",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0003/map.json",
+    "sha256": "3f4c5779fd79af82198856f5408a8be2b32a6cb9ac18f6bc5bae2326c0d3d8b8",
+    "bytes": 47141
+  },
+  "reading": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0003/reading.json",
+    "sha256": "1c55ea63b30cffdefbd144247883d192a2a9484ceb1e606bfed0e817caa190de",
+    "bytes": 79960
+  },
+  "native_manifest_sha256": "d93edf3ea2b9bd8d557b88e0bc3268e1932f3cac72b61a167774c1d7eac9d0e0",
+  "independent_matching_files": 373,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "1fba68a4cbfc08ad976a5cfe59fccff91813314d6996c3ed348018ad39c83448",
+    "bytes": 1733
+  }
+}

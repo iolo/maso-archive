@@ -249,3 +249,7 @@ All 24 advertised book entries have title, credit, page count and price transcri
 ## 국내 유일의 전기통신 연구 종합지 電信電話研究, page 88
 
 The boxed advertisement below the QuickBASIC conclusion contains two cover photographs, a description of the telecommunications periodical, and direct subscription details. The [supplementary receipt](unlisted-088.json) pins the transcription and original scan.
+
+## 컴퓨터 언어 : 마이크로 소프트의 퀵 베이직2, pages 81–88
+
+The five sidebars, BASIC fragments, both benchmark tables and the Korean text-input findings are preserved. Feature requests are distinguished from implemented syntax in the surrounding reading. Page 88’s telecommunications advertisement has a separate receipt. The [article receipt](0003.json) records a match across 373 files in two independent exports.
