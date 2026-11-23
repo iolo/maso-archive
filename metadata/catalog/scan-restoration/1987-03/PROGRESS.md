@@ -215,3 +215,7 @@ Restored the Daewoo IQ 2000 advertisement, including the CPC-300 price of ₩345
 ## 사무실의 작은 정보기지 · 금성플로피디스크, page 2
 
 Restored GoldStar’s floppy disk advertisement and all seven specification rows, with the printed model names, track counts, densities and capacities. [Page record](unlisted-002.json)
+
+## Technopia · 超의 技術, page 3
+
+Restored GoldStar’s Technopia advertisement, including all twelve screen subjects, the one-megabit ROM caption and the optical-disc research copy. [Page record](unlisted-003.json)
