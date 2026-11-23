@@ -127,3 +127,7 @@ The upper advertisement lists three HEAD computer models and commissioned softwa
 ## 기계어로의 초대(8) : Z80 기계어 프로그램의 정석과 응용(1), pages 74–77
 
 Restored the BASIC example, two annotated Z80 assembly listings and three diagrams. All object-byte addresses are contiguous through D031 and D03E respectively. The carry and byte-order exercise retains its printed errors. The [article receipt](0010.json) records a match across 100 files in two independent exports.
+
+## ADBUG dump transcription, pages 38–41
+
+Listing 4 is transcribed from all twelve columns of the four-page spread. Its 4,096 bytes span $2000 through $2FFF. All 512 row checksums, 208 column checksums and 26 block totals agree. The lower edge of block 23's totals is clipped on page 41. Its surviving glyphs and the independent sums agree. The [listing receipt](0001-dump.json) identifies the page geometry, text and decoded byte digest. The rest of the ADBUG article is still in progress.

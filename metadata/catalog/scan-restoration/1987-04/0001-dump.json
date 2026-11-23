@@ -1,0 +1,14 @@
+{
+  "volume": "1987-04",
+  "step": "ADBUG listing 4",
+  "evidence": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0001/review/dump-listing.json",
+    "sha256": "73fef2cacd2f96cd68994f124ee19edea8152f808e6f35d56c478310568b6903",
+    "bytes": 23738
+  },
+  "machine_data_sha256": "d4d336f1b708028927689fbb3625aa61bd13e2840a7813244909b1c609213e74",
+  "bytes": 4096,
+  "checked_rows": 512,
+  "checked_columns": 208,
+  "checked_block_totals": 26
+}
