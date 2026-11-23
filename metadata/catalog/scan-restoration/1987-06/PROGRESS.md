@@ -323,3 +323,7 @@ The full-page Dongseo advertisement includes the company narrative, three comput
 ## 마이크로 소프트웨어 과월호가 조금은 남았읍니다, page 30
 
 The publisher’s back-volume notice occupies the lower right of the final C tutorial page. Its order instructions, address and telephone numbers were checked against this occurrence. The [supplementary receipt](unlisted-030.json) pins the transcription and original scan.
+
+## FOR YOUR COMPUTER · 이전안내, page 31
+
+Jin Computer’s accessories and the MAEC office relocation are separate panels. The relocation notice gives the April move date and the June changeover between telephone numbers. The [supplementary receipt](unlisted-031.json) pins the transcription and original scan.
