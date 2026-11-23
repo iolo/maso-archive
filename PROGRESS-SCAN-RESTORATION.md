@@ -2,6 +2,10 @@
 
 Updated 2026-11-23. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
+## April 1987 scan volume
+
+The source inventory is verified. All 246 scans match their cleanup checksums. The printed contents list the missing reader-survey postcard at page 167. Cover-to-cover restoration is in progress. [April restoration log](metadata/catalog/scan-restoration/1987-04/PROGRESS.md)
+
 ## March 1987 scan volume
 
 Restoration of the supplied March 1987 volume is complete from front cover to back cover. All 240 numbered scans and four cover faces have a recorded use. The 44 printed contents entries resolve to 34 article packages and ten headings. Thirty-two articles are readable and two are partial. The reader survey survives only as a contents entry because the postcard on pages 207–208 is missing. The MSX sector editor on pages 228–239 cites a main-menu illustration absent from the supplied article. Its menu text survives in the printed program. [March restoration log](metadata/catalog/scan-restoration/1987-03/PROGRESS.md)
