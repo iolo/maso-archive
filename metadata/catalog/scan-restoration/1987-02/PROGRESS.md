@@ -211,3 +211,7 @@ Restored the student and teacher MSX BASIC listings, four figures and the retros
 ## PC동향 : 386PC는 무엇인가?, pages 161–166
 
 Restored the six-page 80386 report, including its Goldstar and Compaq photographs, operating-mode discussion and full-page comparison of 8086, 80286 and 80386 addressing. Checked that the supplementary records on pages 167 and 168 follow the report. The [article receipt](0029.json) records a match across 112 files in two independent exports.
+
+## Dealer advertisements on pages 193, 210–211 and 228
+
+Restored the Elite Computer advertisement, both halves of the Gwanghwamun O/A System spread and the Brother Computer card advertisement. Checked the photographed hardware, dealer map, terms and connection labels against their source pages. [Page 193](unlisted-193.json) · [Page 210](unlisted-210.json) · [Page 211](unlisted-211.json) · [Page 228](unlisted-228.json)
