@@ -4,7 +4,9 @@ Updated 2026-11-23. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 ## April 1987 scan volume
 
-All four covers and the printed contents are restored. The page survey accounts for all 242 supplied numbered scans. All 37 article packages have passed independent rebuilds, including the partial reader postcard missing from pages 167–168. ADBUG on pages 20–41 includes the manual, 18 numbered figures, the command chart and all five listings. Its assembly reproduces all 3,992 initialized bytes in the printed dump. The BASIC relocation listing retains one checksum discrepancy. The 55 supplementary page records match the page survey. The April volume is assembled. Its independent export verification remains. [April restoration log](metadata/catalog/scan-restoration/1987-04/PROGRESS.md)
+Restoration of the supplied April 1987 volume is complete from front cover to back cover. All 242 numbered scans and four cover faces have a recorded use. The 41 contents entries resolve to 37 articles and four headings. The reader postcard on missing pages 167–168 is partial. The other 36 articles are readable. The export includes the printed contents and 55 supplementary records. [April restoration log](metadata/catalog/scan-restoration/1987-04/PROGRESS.md)
+
+Two independent volume builds matched byte for byte across 7,493 files. The portable export passed standalone verification, and all 24 listing downloads matched the reviewed text. The ADBUG assembly reproduces 3,992 initialized bytes in the printed dump. The BASIC relocation listing and the CP/M disk editor examples each retain a printed checksum discrepancy. [April volume receipt](metadata/catalog/scan-restoration/1987-04-whole-issue.json)
 
 ## March 1987 scan volume
 

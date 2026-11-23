@@ -409,3 +409,15 @@ Restored the playing instructions, cursor diagram, ten capture diagrams and all 
 ## April 1987 volume assembly
 
 The 41 printed contents entries resolve to 37 article packages and four section headings. Article evidence uses 207 numbered pages. The other 35 numbered pages and the four covers each have a recorded use. The 55 supplementary transcriptions include the panels on 20 pages shared with articles. The survey and ledger agree on every source. [Assembly receipt](volume-assembly.json)
+
+## April 1987 cover-to-cover verification
+
+Two builds of the April 1987 volume matched byte for byte across 7,493 files. The second used 37 independently rebuilt article packages and a rebuilt four-face cover package. The export passed standalone verification, including 24 listing downloads checked against the reviewed text. All 19 cover and volume regression tests passed. The 36 readable articles and one partial reader postcard account for every article in the contents. The card on pages 167–168 survives only as a title in the contents. [Volume verification receipt](../1987-04-whole-issue.json)
+
+To reproduce the April export from the repository root, build its components and choose a fresh output directory under `work/`.
+
+```sh
+.venv/bin/python -m tools.pdf_restore.page_issue archive/scans/1987-04/packages/issue/selection.json
+.venv/bin/python -m tools.pdf_restore.image_issue --recipe archive/scans/1987-04/packages/issue/recipe.json --output work/scan-restoration/1987-04-check
+.venv/bin/python -m tools.pdf_restore.image_issue --check --output work/scan-restoration/1987-04-check
+```
