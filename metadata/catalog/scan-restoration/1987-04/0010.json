@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-04/packages/whole-issue/0010.json",
+    "sha256": "2e69306b97eb8d0cb477fd3224420968223bbdf2cea2b501325efac1cde45ece",
+    "bytes": 23020
+  },
+  "title": "기계어로의 초대(8) : Z80 기계어 프로그램의 정석과 응용(1)",
+  "toc_entry_id": "maso-1987-04-toc-0010",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0010/map.json",
+    "sha256": "5ab30a80cca16222778193f2c4d8f7ce48cf5a6067e84879e7c83ff4f7818a31",
+    "bytes": 14739
+  },
+  "reading": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0010/reading.json",
+    "sha256": "f06ccadb0c195b0527aca1d4268de891a8098d62632a54d626be77561ea41e4e",
+    "bytes": 36575
+  },
+  "native_manifest_sha256": "72d146564a5683c7f8719ed64794635265efda313b93c2d8cd4b9cf8217007ce",
+  "independent_matching_files": 100,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "eb729bc47d41922314b83bbda6a579954f0936922bcd9af2b183ec04119ff30e",
+    "bytes": 4525
+  }
+}

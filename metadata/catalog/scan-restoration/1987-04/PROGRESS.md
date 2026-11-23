@@ -123,3 +123,7 @@ The surviving page is the Samsung OA showroom announcement. Its exhibition sched
 ## 동화컴퓨터 / 형제컴퓨터, page 161
 
 The upper advertisement lists three HEAD computer models and commissioned software. The lower advertisement gives the computer exchange terms, including the three percentages by age. The [supplementary receipt](unlisted-161.json) pins the transcription and original scan.
+
+## 기계어로의 초대(8) : Z80 기계어 프로그램의 정석과 응용(1), pages 74–77
+
+Restored the BASIC example, two annotated Z80 assembly listings and three diagrams. All object-byte addresses are contiguous through D031 and D03E respectively. The carry and byte-order exercise retains its printed errors. The [article receipt](0010.json) records a match across 100 files in two independent exports.
