@@ -1,0 +1,34 @@
+{
+  "volume": "1987-03",
+  "title": "허큘레스용 기울여 풀어쓰기 한글",
+  "stage": "guide-transcription-reviewed",
+  "pages": [
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    180
+  ],
+  "regions": 66,
+  "figures": 11,
+  "reading": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0014/guide-reading.json",
+    "sha256": "bf526a5d8281f0eb06f3deebe710f796a285b4f6d369fd8ed7d39705fcc81d68",
+    "bytes": 39925
+  },
+  "map": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0014/map.json",
+    "sha256": "fa353f391d70e3d0fe21b6d4f42bfbca7e84fe3a408f6489373aef50a45a9183",
+    "bytes": 84237
+  },
+  "review": [
+    "The printed opening on page 146 spells the board name 허클레스. The contents entry uses 허큘레스.",
+    "The guide resumes below the CLEANUP article on page 180. The line ending 기준 on page 153 continues 으로 출력하게 된다 on page 180.",
+    "Page 147 calls the two font dumps lists 13 and 14. Page 180 also assigns numbers 11–15 differently from the panel headings. The printed headings identify 11 as initialization, 12 as the Roman font, 13 as the Korean font, 14 as the message file and 15 as the font-file reader.",
+    "The article documents historical and slanted Hangul forms. The keyboard, help screen and drawn examples retain their reference regions along with explanatory captions."
+  ]
+}

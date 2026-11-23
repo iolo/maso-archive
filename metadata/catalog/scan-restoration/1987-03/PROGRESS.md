@@ -359,3 +359,7 @@ Restored the first half of the Gwanghwamun O/A System spread, including the PC-8
 ## 광화문 O/A시스템 · 개점 안내, page 151
 
 Restored the second half of the shop-opening advertisement, including all three purchaser benefits, the six map labels and the former shop name. [Page record](unlisted-151.json)
+
+## Hercules Hangul guide, pages 146–153 and 180
+
+Restored 66 regions across nine pages, including the keyboard and help screen, the four drawn samples in Kim Jeong-su’s essay, the video memory diagrams and the explanation of all sixteen listings. The sentence about the second character row on page 153 continues in the lower panel of page 180. The guide and printed panels disagree on the numbering of the font and initialization listings. Both numberings are recorded in the [guide receipt](0014-guide.json). The listing transcription is in progress.
