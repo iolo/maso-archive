@@ -51,3 +51,7 @@ Restored Park Mun-seo’s DOS 3.3 bank selector, both catalog displays, the dire
 ## Ranked contest entry 5 of 12, 변수 포인터, pages 34–35
 
 Restored Kim Myeong-jun’s variable pointer, both BASIC examples and No Byeong-yeon’s separate rose-drawing program. All 16 machine-code bytes match the one-line loader. The 185-byte memory display confirms the four addresses returned by the example and the four-character string used by both string variables. [Verification record](0004-05-variable-pointer.json)
+
+## Ranked contest entry 6 of 12, 릴로케이터, pages 36–37
+
+Restored Kim Seong-uk’s relocator, its three-stage monitor example and all 60 source lines. Decoding the 172 characters following REM reproduces all 86 machine-code bytes in the source listing. The worked example changes two addresses and leaves the ROM call at $FDED intact. [Entry verification](0004-06-relocator.json)

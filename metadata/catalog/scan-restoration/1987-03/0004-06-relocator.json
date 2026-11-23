@@ -1,0 +1,18 @@
+{
+  "entry": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/contest-entries/0004/06-relocator.json",
+    "sha256": "0e6d1af6287d1c5cb26f06d92a0d0d20de361fec879215229e7a628d5272f4f8",
+    "bytes": 13349
+  },
+  "article": "0004",
+  "pages": [
+    36,
+    37
+  ],
+  "machine": "PC-8000",
+  "rank": 3,
+  "numbered_source_lines": 60,
+  "encoded_characters": 172,
+  "matching_object_bytes": 86,
+  "monitor_listing_stages": 3
+}
