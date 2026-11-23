@@ -155,3 +155,7 @@ Checked the two specification tables, the GoldStar signature and the June dealer
 ## 정기구독 신청서 / 정기구독 안내서, page 244
 
 The reverse of the mailer has four editorial questions, the subscription form with all three annual rates, remittance instructions and the subscriber benefit. The [supplementary receipt](unlisted-244.json) pins the transcription and original scan.
+
+## 금성 테크노피아 · 반도체기술로 이룩하는 사무자동화, page 1
+
+The semiconductor advertisement shows a one-megabit DRAM, a business-sector diagram and the Technopia artwork. The scan cuts through the final company line. The [supplementary receipt](unlisted-001.json) pins the transcription and original scan.
