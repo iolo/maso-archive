@@ -115,3 +115,7 @@ Both calls for submissions are transcribed, including the submission cycle for c
 ## 편집후기 / 광고색인표, page 240
 
 Compared the seven signed notes, every printed advertiser reference, and the diskette advertisement. The index points to 전신전화연구 on page 27, which actually contains ADBUG. Page 14 shows Samsung despite the two other names indexed there. The [supplementary receipt](unlisted-240.json) pins the transcription and original scan.
+
+## 삼성 OA전시장 O·P·E·N, page 14
+
+The surviving page is the Samsung OA showroom announcement. Its exhibition schedule, map, equipment list and service numbers were compared with the scan. The advertiser index names other firms at this folio. The [supplementary receipt](unlisted-014.json) pins the transcription and original scan.
