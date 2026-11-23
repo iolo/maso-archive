@@ -459,3 +459,7 @@ Transcribed the five Apple utility columns, all three MSX lists and the ordering
 ## 국가기술자격 정보처리통신강좌안내, page 77
 
 Restored both qualifications, course and enrollment information, and the former and current academy names. [Page record](unlisted-077.json)
+
+## 보문전자 · 전자두뇌와 색의 조화, page 81
+
+Restored the Cosmic Color applications advertisement, product key and contact panel. [Page record](unlisted-081.json)
