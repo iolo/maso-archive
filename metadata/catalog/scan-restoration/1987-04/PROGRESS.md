@@ -219,3 +219,7 @@ Read the two book descriptions and mapped their separate cover reproductions bel
 ## 중고컴퓨터 교환, 매매, 수리전문, page 123
 
 Read the ATOM kit offer, console photograph, dealer maps for Jeonju, Suwon and Busan, and the Gwangju and Seoul contact details. The [supplementary receipt](unlisted-123.json) pins the transcription and original scan.
+
+## LIFE PC/16+ XT, AT, page 132
+
+Read the lower-page Life Computer System offer and both specification columns. The bulletin and debugging room above it are part of article 0031. The [supplementary receipt](unlisted-132.json) pins the transcription and original scan.
