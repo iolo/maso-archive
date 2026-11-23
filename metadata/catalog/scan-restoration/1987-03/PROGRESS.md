@@ -15,3 +15,7 @@ Checked all 44 [catalog entries against page 9](contents-page.json). Thirty-thre
 ## 특집 : 제3회 1라인 콘테스트 수상작 발표 : 1라인 콘테스트 수상작 발표, page 16
 
 Read the illustrated opening, including the eleven printed folios and all four machine groups. The [article receipt](0001.json) records a match across 18 files in two independent exports.
+
+## 애독자 설문지 모집, missing pages 207–208
+
+The partial package preserves the printed title and folio on page 9. Both donor notes identify the missing postcard. Its questions and layout remain unavailable. The [article receipt](0027.json) records a match across 12 files in two independent exports.
