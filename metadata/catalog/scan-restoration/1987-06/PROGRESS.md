@@ -167,3 +167,7 @@ The model list, three course headings, used-equipment prices, and shop details w
 ## QA, pages 185–187
 
 Reviewed all eight reader exchanges and three labelled diagrams, including the Apple keyboard correction and the 7404 and 7406 pin diagram. The [article receipt](0032.json) records a match across 219 files in two independent exports.
+
+## 기초가 튼튼한 컴퓨터! SSM-32!, page 3
+
+Reviewed the pyramid artwork, system specifications, dealer line and the claim of 42 simultaneous users. Frequencies and storage ranges follow the printed table. The [supplementary receipt](unlisted-003.json) pins the transcription and original scan.
