@@ -243,3 +243,7 @@ The boxed book and blurb at lower right follow the final batch-file transcript. 
 ## 쉬운 MS-DOS(11) 배치파일, pages 102–106
 
 Read the Edlin sessions and the successive ARCHIVE.BAT versions, including the wildcard limitation and the final example. The book advertisement on page 106 is recorded separately. The [article receipt](0017.json) records a match across 465 files in two independent exports.
+
+## 마이크로 소프트웨어 과월호 · 정보시대의 책들 · 실무 OA, page 123
+
+Page 123 has two publisher advertisements in the right column. The upper box lists back-volume indexes and ordering details. The lower panel carries the OA book cover and its blurb. The [supplementary receipt](unlisted-123.json) pins the transcription and original scan.
