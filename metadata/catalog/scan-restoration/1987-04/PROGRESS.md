@@ -241,3 +241,7 @@ The restored comparison includes three product profiles and application screens,
 ## 대은 컴퓨터 용어 실무 대사전, page 147
 
 The upper panel advertises the dictionary. The lower three columns list the publisher’s computing series. The transcription indexes each advertised title and price and the page preserves the individual blurbs and printed authors in the catalogue panels. The [supplementary receipt](unlisted-147.json) pins the transcription and original scan.
+
+## 첨단시대를 주도하는 성안당 컴퓨터도서안내, page 148
+
+All 24 advertised book entries have title, credit, page count and price transcriptions. Their descriptive blurbs are visible in the three source-backed column regions. The ordering panel is separate. The [supplementary receipt](unlisted-148.json) pins the transcription and original scan.
