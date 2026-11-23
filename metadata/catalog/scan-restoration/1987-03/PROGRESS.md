@@ -399,3 +399,7 @@ Restored both competition briefs and their submission criteria, including the di
 ## 진컴퓨터 · 큐컴퓨터 · 삼인컴퓨터, page 206
 
 Restored three Sewoon computer shop advertisements and the cartoon about a broken abacus. The printed advertising index points to page 205 for the three shops. [Page record](unlisted-206.json)
+
+## 편집후기 · 광고색인표 · 판권, page 240
+
+Restored all six signed editorial notes, the printed advertising index and the publication details for March 1, 1987. [Page record](unlisted-240.json)
