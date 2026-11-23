@@ -363,3 +363,7 @@ Reviewed the two book descriptions and cover reproductions in the lower panel be
 ## TURBO/XT, AT 가격인하!, page 19
 
 Reviewed both computer specifications, the institutional delivery list, the club meeting and map, and the four columns of software titles continued from page 18. Each catalogue line preserves the printed stock number, title, sheet count and any manual mark. The [supplementary receipt](unlisted-019.json) pins the transcription and original scan.
+
+## 글방컴퓨터 집현전 S/W회원안내, page 18
+
+Reviewed the dealer contacts, club membership and training notices, new releases and all four software catalogue columns. The catalogue continues on page 19. Stock numbers, printed spellings, sheet counts and manual flags are retained, including blank cells. The [supplementary receipt](unlisted-018.json) pins the transcription and original scan.
