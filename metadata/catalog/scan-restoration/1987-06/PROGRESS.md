@@ -151,3 +151,7 @@ Checked all four signed letters and their replies, including the sentence spanni
 ## 사무실의 작은 정보기지 — 금성플로피디스크, page 8
 
 Checked the two specification tables, the GoldStar signature and the June dealer list including the Daejeon contact. The [supplementary receipt](unlisted-008.json) pins the transcription and original scan.
+
+## 정기구독 신청서 / 정기구독 안내서, page 244
+
+The reverse of the mailer has four editorial questions, the subscription form with all three annual rates, remittance instructions and the subscriber benefit. The [supplementary receipt](unlisted-244.json) pins the transcription and original scan.
