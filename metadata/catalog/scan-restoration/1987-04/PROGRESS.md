@@ -155,3 +155,7 @@ This smaller classifieds advertisement gives the same phone number as page 154 a
 ## 복덕방, pages 153–155
 
 Restored the offers and requests, the used-equipment price guide and the new information-exchange column. Verified the two neighbouring dealer advertisements separately, including the different room numbers printed on pages 154 and 155. The [article receipt](0037.json) records a match across 80 files in two independent exports.
+
+## 해외뉴스, pages 144–146
+
+Restored all twelve reports across four headings and checked the SPRINT keyboard diagram, period prices and market forecasts. The [article receipt](0034.json) records a match across 117 files in two independent exports.
