@@ -191,3 +191,7 @@ Read and mapped the BDS-C series finale, ten CDB command entries, the compiler a
 ## IBM PC유틸리티 디스크 1번이 꽉 찼읍니다., page 71
 
 Read the complete utility disk offer, the ten program and documentation entries, their associated filenames, printed source references, price and order instructions. The [supplementary receipt](unlisted-071.json) pins the transcription and original scan.
+
+## 영수증·의뢰서·도서대금통지서, page 241
+
+Read all three detachable giro panels from left to right, including the MICR payment number, publication choices and bank-use fields. The [supplementary receipt](unlisted-241.json) pins the transcription and original scan.
