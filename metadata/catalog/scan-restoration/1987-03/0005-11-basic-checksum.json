@@ -1,0 +1,18 @@
+{
+  "entry": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/contest-entries/0005/11-basic-checksum.json",
+    "sha256": "648d90d9782f36c4508e00a274e109c8fcfb5700372d014dd33b1dcb3212661e",
+    "bytes": 7398
+  },
+  "article": "0005",
+  "pages": [
+    60
+  ],
+  "machine": "TRIGEM 20XT",
+  "rank": "honorable mention",
+  "source_lines": 34,
+  "main_command_characters": 181,
+  "inset_command_characters": 172,
+  "main_routine_bytes": 51,
+  "inset_routine_bytes": 48
+}

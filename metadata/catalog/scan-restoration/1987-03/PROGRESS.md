@@ -127,3 +127,7 @@ Restored Park Gyeong-won’s animated butterfly, its illustration and the author
 ## Honorable mention 10 of 20, 보석, page 59
 
 Restored Jo Gyeong-u’s jewelry graphics program with its ten-byte shape table, the single and overlapping outline comparison, and the printed output. This finishes the five PC-8000 honorable mentions on pages 55–59. [Entry verification](0005-10-gems.json)
+
+## Honorable mention 11 of 20, 베이직 리스트 체크썸, page 60
+
+Restored Kim Eung-seok’s BASIC listing checksum. All 51 bytes in the main loader match the addressed assembler listing. The inset has a 48-byte version that skips the three rotations and adjusts both branch offsets. Both monitor strings match their printed character counts. [Entry verification](0005-11-basic-checksum.json)

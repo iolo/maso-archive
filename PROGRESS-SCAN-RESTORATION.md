@@ -6,7 +6,7 @@ Updated 2026-11-23. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 All 240 numbered scans and four cover faces have passed the inventory check. The printed contents list the reader survey on page 207. The donor recorded a damaged postcard, and scans 207–208 are missing. [March restoration log](metadata/catalog/scan-restoration/1987-03/PROGRESS.md)
 
-The ranked contest article is restored across all 25 of its pages. Two independent exports matched across 781 files. Of the separate article’s 20 honorable mentions, the ten IQ-1000 and PC-8000 entries on pages 50–59 have individual restoration records. The March volume remains in progress. [Ranked contest article receipt](metadata/catalog/scan-restoration/1987-03/0004.json)
+The ranked contest article is restored across all 25 of its pages. Two independent exports matched across 781 files. Of the separate article’s 20 honorable mentions, the first eleven entries on pages 50–60 have individual restoration records. The March volume remains in progress. [Ranked contest article receipt](metadata/catalog/scan-restoration/1987-03/0004.json)
 
 ## February 1987 scan volume
 
