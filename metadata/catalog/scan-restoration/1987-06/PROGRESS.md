@@ -115,3 +115,7 @@ Read all 24 book entries in column order, including the descriptions, credits, p
 ## 해외뉴스, pages 170–172
 
 Restored the ten hardware and software reports and the four-row Lotus release forecast. The printed projected dates and specifications are preserved as reported in June 1987. The [article receipt](0026.json) records a match across 109 files in two independent exports.
+
+## 정보시대의 책들, page 35
+
+All five book descriptions and cover positions were checked on this June scan. The sixth rectangle carries the publisher mark and stars. The [supplementary receipt](unlisted-035.json) pins the transcription and original scan.
