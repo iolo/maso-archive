@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-04/packages/whole-issue/0005.json",
+    "sha256": "35bd051f1ee01fefc4ba009917fd9040a954ab4ca80ed97a66ca02f3ca83e245",
+    "bytes": 115069
+  },
+  "title": "어떤 프로그래밍 언어를 쓰십니까?(6) : 프로그래밍 언어의 현재와 미래",
+  "toc_entry_id": "maso-1987-04-toc-0005",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0005/map.json",
+    "sha256": "d03b84866744e1375378699a053e505f81b52be2c1da165f446abf7e7b6b85df",
+    "bytes": 72323
+  },
+  "reading": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0005/reading.json",
+    "sha256": "96da49e8239819eb35201cca83e2f488f339559d42f27a0989b6a0b40d68507a",
+    "bytes": 117130
+  },
+  "native_manifest_sha256": "2da671a78704b7a6c08647ad667bddf7e0c0d9cfe5e592749e379a2f2a8f6bf2",
+  "independent_matching_files": 501,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "79a8b71107a8c0c8c8333c785ef7a7444412cdb1e9fee001f0d194b98a895222",
+    "bytes": 1959
+  }
+}
