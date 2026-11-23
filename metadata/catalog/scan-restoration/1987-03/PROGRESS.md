@@ -311,3 +311,7 @@ Restored the Pascal, computing English and digital circuit design reviews, with 
 ## 초대합니다 · 극동시스템 컴퓨터복덕방, page 138
 
 Restored the Kukdong System advertisement and its map. The printed room number differs from the shorter notice on page 139. [Page record](unlisted-138.json)
+
+## 극동시스템 복덕방 · 삼신 컴퓨터 이전 안내, page 139
+
+Restored the two advertisements sharing the classifieds and corrections page, preserving the printed Kukdong office number and the Samsin relocation map. [Page record](unlisted-139.json)
