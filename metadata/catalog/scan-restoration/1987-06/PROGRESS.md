@@ -355,3 +355,7 @@ Reviewed the descriptions of all three periodicals, their cover photographs, ind
 ## IBM-PC 유틸리티 디스크가 하나 더 나왔습니다., page 107
 
 Reviewed both disk directories, their utility descriptions and the cited article pages. The second disk cross-references four utilities in the June volume. The [supplementary receipt](unlisted-107.json) pins the transcription and original scan.
+
+## 정보시대의 책들, page 139
+
+Reviewed the two book descriptions and cover reproductions in the lower panel beneath the MSX editor article. The [supplementary receipt](unlisted-139.json) pins the transcription and original scan.
