@@ -171,3 +171,7 @@ Reviewed all eight reader exchanges and three labelled diagrams, including the A
 ## 기초가 튼튼한 컴퓨터! SSM-32!, page 3
 
 Reviewed the pyramid artwork, system specifications, dealer line and the claim of 42 simultaneous users. Frequencies and storage ranges follow the printed table. The [supplementary receipt](unlisted-003.json) pins the transcription and original scan.
+
+## 컴퓨터타운 영동점 · 개점 광고 (왼쪽), page 4
+
+Left side of the spread on pages 4–5. Four service descriptions, the Yeongdong branch map, and its hours were read on this page. The central artwork and slogan continue on page 5. The [supplementary receipt](unlisted-004.json) pins the transcription and original scan.
