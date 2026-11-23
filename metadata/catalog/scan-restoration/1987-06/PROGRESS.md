@@ -343,3 +343,7 @@ Reviewed the opening print sample, four screen figures, card wiring photograph, 
 ## 광고를 위한 광고, page 94
 
 Reviewed the publisher’s invitation and the three boxed advertisements, including their system names, service offers and contacts. The [supplementary receipt](unlisted-094.json) pins the transcription and original scan.
+
+## 큐컴퓨터 · 선진전자 · 마이크로 컴퓨터 시스템 · 호산컴퓨터, page 95
+
+Reviewed the four advertisements, including the 256K RAM disk operating systems and the price and software examples for the Hangul card. The [supplementary receipt](unlisted-095.json) pins the transcription and original scan.
