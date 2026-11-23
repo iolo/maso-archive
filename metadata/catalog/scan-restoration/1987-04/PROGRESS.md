@@ -187,3 +187,7 @@ Read the subscription copy below the BDS-C article, including the cover illustra
 ## BDS-C(6) : 패키지 사용법(2), pages 62–65
 
 Read and mapped the BDS-C series finale, ten CDB command entries, the compiler and linker examples, expression grammar and TARGET.C example. The bottom of page 65 is a separate magazine advertisement. The [article receipt](0007.json) records a match across 205 files in two independent exports.
+
+## IBM PC유틸리티 디스크 1번이 꽉 찼읍니다., page 71
+
+Read the complete utility disk offer, the ten program and documentation entries, their associated filenames, printed source references, price and order instructions. The [supplementary receipt](unlisted-071.json) pins the transcription and original scan.
