@@ -83,3 +83,7 @@ Restored Kim Yeong-han’s binary input and output functions, all three conversi
 ## Honorable mention 1 of 20, 더블 페이지 램, page 50
 
 Restored Cha Jae-chun’s double-page RAM program and all three worked examples. The loader asks for 80 bytes, but the printed hexadecimal string contains 79 byte pairs. The [entry receipt](0005-01-double-page-ram.json) records the discrepancy for review.
+
+## 각 기종별 1,2,3등 수상작, pages 24–26 and 28–49
+
+Restored all twelve ranked submissions across four machine categories. The article uses 205 source regions on 25 pages. Checked the combined reading against every individual entry and the listing download against the assembled code. Page 27 contains advertisements. The [article receipt](0004.json) records a match across 781 files in two independent exports.

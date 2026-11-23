@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-03/packages/whole-issue/0004.json",
+    "sha256": "e0eb7a9b02e59f9455a3292c6a1e214f1277ddfe0903fd5e34bc68b20695cff7",
+    "bytes": 186126
+  },
+  "title": "각 기종별 1,2,3등 수상작",
+  "toc_entry_id": "maso-1987-03-toc-0004",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0004/map.json",
+    "sha256": "6ca0f754c40a6cff05eb41e5d0eb197d30243247e7b51dbb8fe7808f07a93f69",
+    "bytes": 104241
+  },
+  "reading": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0004/reading.json",
+    "sha256": "6c14604b5ca126458937b1dcc516121eed6a63e990b6ce098f05931bb2401a2f",
+    "bytes": 193820
+  },
+  "native_manifest_sha256": "e17ffbde60f1ae1f53317f92422616b70893221430e52f1a5dae18fce2e6a491",
+  "independent_matching_files": 781,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "b278d1aaebde4ded80b65c433e3a7b4ff40e4ec379e45041166937b33b751032",
+    "bytes": 27094
+  }
+}
