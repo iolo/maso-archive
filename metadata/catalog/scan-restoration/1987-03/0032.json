@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-03/packages/whole-issue/0032.json",
+    "sha256": "3d11ed723e1b50e8a61953f9794bc4f78a07c911d01a5ba8a3d3ce91a3cb1abf",
+    "bytes": 18602
+  },
+  "title": "정보지안내",
+  "toc_entry_id": "maso-1987-03-toc-0032",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0032/map.json",
+    "sha256": "4fbe3f10976af26e7f9ab717c341c516b38081a0fbed28c27199abd0f3819d3d",
+    "bytes": 9613
+  },
+  "reading": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0032/reading.json",
+    "sha256": "32899a2f79c9303abd7db24db9c766db46cd7e510b64b1ae7b4bfa958b57daeb",
+    "bytes": 8336
+  },
+  "native_manifest_sha256": "c5da0e3978f133ed4e36e9d6f53ff6248769a85dd24eba617a56b1e1bfbd3d23",
+  "independent_matching_files": 84
+}

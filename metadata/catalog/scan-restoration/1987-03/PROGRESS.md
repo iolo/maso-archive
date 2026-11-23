@@ -299,3 +299,7 @@ Restored the magazine’s back-volume ordering notice, its stock cutoff and the 
 ## 해외뉴스, pages 128–130
 
 Restored nine international news reports, including the three anticipated IBM models, biometric identification, the 20 MHz 80386, laptop forecasts and Soft PC. Recorded the readable Dataquest graphic labels and the limits of the printed chart. The [article receipt](0031.json) records a match across 149 files in two independent exports.
+
+## 정보지안내, page 133
+
+Restored all five periodical listings, their contacts and tables of contents. Checked the final listing across the column break and preserved the separate back-volume notice. The [article receipt](0032.json) records a match across 84 files in two independent exports.
