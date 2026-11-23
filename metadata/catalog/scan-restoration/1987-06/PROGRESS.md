@@ -331,3 +331,7 @@ Jin Computer’s accessories and the MAEC office relocation are separate panels.
 ## 하나로 · 골든박스, page 50
 
 The Zemina advertisement starts below the MSX lesson and continues on page 51. Its product list distinguishes items on sale, a planned June 1 release, and made-to-order work. The [supplementary receipt](unlisted-050.json) pins the transcription and original scan.
+
+## 모든것!! · 제미나, page 51
+
+The lower panel completes the Zemina spread begun on page 50. It gives postal ordering instructions and four prize ranks, along with their recipient counts. The [supplementary receipt](unlisted-051.json) pins the transcription and original scan.
