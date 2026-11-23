@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-06/packages/whole-issue/0024.json",
+    "sha256": "55e10c963fab629486dd79528ee292cc8905bf2eb5a90b6e40fc3fcae78df609",
+    "bytes": 55243
+  },
+  "title": "국내뉴스",
+  "toc_entry_id": "maso-1987-06-toc-0024",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0024/map.json",
+    "sha256": "04674a1ac8820088b91acd2ac923115577a925c2bbd2d84ca67d630e61a1cfb9",
+    "bytes": 30526
+  },
+  "reading": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0024/reading.json",
+    "sha256": "7481490e77a827ece554aff1b8eeff686c04b0f7ea49460914f61ab64b8a7b74",
+    "bytes": 64439
+  },
+  "native_manifest_sha256": "1683c3706f27198127248ac8db99b7da8db4d16b2ea0dd93167ec803bfaf94ff",
+  "independent_matching_files": 239
+}

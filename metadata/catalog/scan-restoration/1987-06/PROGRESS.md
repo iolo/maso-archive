@@ -227,3 +227,7 @@ Read the tax-invoice and remittance fields, the three subscription rates and the
 ## 정보시대의 책들 · 정기구독 우편엽서 앞면, page 243
 
 Checked the four book blurbs, prices, remittance details and sideways postcard. The postal validity dates are 1986-02-25 to 1988-02-24. Page 244 is the reverse. The [supplementary receipt](unlisted-243.json) pins the transcription and original scan.
+
+## 국내뉴스, pages 161–166
+
+Read the six-page domestic news department, including all 43 competition ranking rows, 12 software-award rows and the 13 used-computer entries. The software table leaves both top awards unassigned. The [article receipt](0024.json) records a match across 239 files in two independent exports.
