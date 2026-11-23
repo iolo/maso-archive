@@ -119,3 +119,7 @@ Compared the seven signed notes, every printed advertiser reference, and the dis
 ## 삼성 OA전시장 O·P·E·N, page 14
 
 The surviving page is the Samsung OA showroom announcement. Its exhibition schedule, map, equipment list and service numbers were compared with the scan. The advertiser index names other firms at this folio. The [supplementary receipt](unlisted-014.json) pins the transcription and original scan.
+
+## 동화컴퓨터 / 형제컴퓨터, page 161
+
+The upper advertisement lists three HEAD computer models and commissioned software. The lower advertisement gives the computer exchange terms, including the three percentages by age. The [supplementary receipt](unlisted-161.json) pins the transcription and original scan.
