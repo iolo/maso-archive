@@ -343,3 +343,7 @@ Restored the market column, its report on shops moving within Sewoon Arcade, and
 ## 대은 컴퓨터 (용어·실무) 대사전, page 132
 
 Restored Daeun’s computing dictionary advertisement and its 24-book catalogue, including the forthcoming C programming title. [Page record](unlisted-132.json)
+
+## 크라운版 IBM PC 베스트셀러 · APPLEⅡ, page 134
+
+Restored Crown Publishing’s two catalogue sections, including book descriptions, prices, authors and page counts where printed. [Page record](unlisted-134.json)
