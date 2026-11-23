@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-04/packages/whole-issue/0021.json",
+    "sha256": "9c942e72f2e2d7def18b455a1c3d58fac0a4e0a5df09a8a6f2cf6841e33f1585",
+    "bytes": 13793
+  },
+  "title": "베이직 체크썸",
+  "toc_entry_id": "maso-1987-04-toc-0021",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0021/map.json",
+    "sha256": "e8456d43584ce384009bddcfe78ecaf362b42ce09be9abe37d56bb086fead24c",
+    "bytes": 7254
+  },
+  "reading": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0021/reading.json",
+    "sha256": "668259cfc717c66ecbfbd4d4f94d86884b0b7cf73a2eca32f60558485b3609a6",
+    "bytes": 18235
+  },
+  "native_manifest_sha256": "679077da267c1982ab2729d386c2c2a56704649f8b0af8a657cbe18849107308",
+  "independent_matching_files": 61,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "37a17e2a4d90129555f67ca82232683eeaabffb37bb58ace9d6d831f870bc8ea",
+    "bytes": 4181
+  }
+}

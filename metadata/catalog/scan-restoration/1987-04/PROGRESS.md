@@ -79,3 +79,7 @@ The four exchanges include the five-part disk-drive inquiry. The signed hexadeci
 ## 신간안내, pages 149 and 151
 
 The seven reviews each preserve their cover, publication credits, pagination and price. The advertisement on the intervening page is outside the article. The [article receipt](0035.json) records a match across 79 files in two independent exports.
+
+## 베이직 체크썸, pages 162–163
+
+Decoded all 224 characters of the printed REM payload. Its 112 bytes agree with the machine code at $0319–$0388 in the 95-line assembly listing. The [article receipt](0021.json) records a match across 61 files in two independent exports.
