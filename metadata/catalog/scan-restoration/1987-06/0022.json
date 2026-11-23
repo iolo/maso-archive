@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-06/packages/whole-issue/0022.json",
+    "sha256": "b6faeb2792c51e2086629d7d0f2fc0c094a99e9754c82ad1d4233e839981210d",
+    "bytes": 70404
+  },
+  "title": "워드프로세서 : 스마트 워드",
+  "toc_entry_id": "maso-1987-06-toc-0022",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0022/map.json",
+    "sha256": "0160d61b6467bb848500b3570a6dc3432fcbdbde960a17430da8172dc00c19ce",
+    "bytes": 38235
+  },
+  "reading": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0022/reading.json",
+    "sha256": "325517517ab34e2e0b6d7fb4478c90fba69eeef4fbfa14cb1a0a6a09045a7e56",
+    "bytes": 55245
+  },
+  "native_manifest_sha256": "14bf9b398995098a701be7fb56aa26a4f2d6d8c88269d2dbc1ba2227170f2a96",
+  "independent_matching_files": 310
+}

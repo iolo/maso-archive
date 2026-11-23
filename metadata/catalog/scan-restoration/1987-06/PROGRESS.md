@@ -335,3 +335,7 @@ The Zemina advertisement starts below the MSX lesson and continues on page 51. I
 ## 모든것!! · 제미나, page 51
 
 The lower panel completes the Zemina spread begun on page 50. It gives postal ordering instructions and four prize ranks, along with their recipient counts. The [supplementary receipt](unlisted-051.json) pins the transcription and original scan.
+
+## 워드프로세서 : 스마트 워드, pages 130–135
+
+Reviewed the opening print sample, four screen figures, card wiring photograph, nine menu entries, thirteen special commands and printer support table. The article prints both 40 × 22 and 40 × 24 characters, and the transcription retains each in its original context. The [article receipt](0022.json) records a match across 310 files in two independent exports.
