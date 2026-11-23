@@ -387,3 +387,7 @@ Restored the 16-bit PC announcement with its nine specifications and its two rec
 ## CLEANUP 프로그램의 제작, pages 172–180
 
 Restored the DOS program segment prefix and file control block diagrams, both eight-row DEBUG dumps, the step-by-step listing panels and the complete printed CLEANUP.ASM source. The article notes the conflicting service numbers in the prose and listing. The listing download matches its reviewed source blocks. The [article receipt](0015.json) records a match across 306 files in two independent exports.
+
+## 삼일전자 · 286-EXTRA, page 201
+
+Restored the Samil Electronics 286-EXTRA advertisement, its AT configuration and the separate prices for the two XT models. [Page record](unlisted-201.json)
