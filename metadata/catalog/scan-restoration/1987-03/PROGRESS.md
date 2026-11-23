@@ -219,3 +219,7 @@ Restored GoldStar’s floppy disk advertisement and all seven specification rows
 ## Technopia · 超의 技術, page 3
 
 Restored GoldStar’s Technopia advertisement, including all twelve screen subjects, the one-megabit ROM caption and the optical-disc research copy. [Page record](unlisted-003.json)
+
+## 교육용 소프트웨어를 빌려드립니다. (1/2), page 4
+
+Restored the first page of the Soft Village spread, including the RABBIT curriculum, software-service terms and disk-drive discount. The headline continues on page 5. [Page record](unlisted-004.json)
