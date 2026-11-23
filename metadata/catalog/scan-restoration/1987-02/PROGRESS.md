@@ -243,3 +243,7 @@ The lower-right panel promotes 실리콘 밸리의 열풍. The title, cover and 
 ## 컴퓨터 역사 : 컴퓨터 통사(3) : PC이후, pages 204–206
 
 Restored the final computer chronology installment, its photographs and its dated forecasts through the year 2000. The book notice on page 206 has its own record. The [article receipt](0035.json) records a match across 156 files in two independent exports.
+
+## 파일관리 : 백업은 데이터 사랑, pages 207–211
+
+Restored the backup article, its interviews, and the three insets on tape backup, uninterruptible power and cleaning diskettes. The two-page cleaning inset includes the head diagrams, procedure and supplier credit. The advertisements on pages 210–211 have separate records. The [article receipt](0036.json) records a match across 140 files in two independent exports.

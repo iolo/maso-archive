@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-02/packages/whole-issue/0036.json",
+    "sha256": "5bae983a0251ad54f62b76f64d15a17814426ac9907ba4161961666f677040d8",
+    "bytes": 32322
+  },
+  "title": "파일관리 : 백업은 데이터 사랑",
+  "toc_entry_id": "maso-1987-02-toc-0036",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0036/map.json",
+    "sha256": "0a0c392f86d0d9c727b5bba4fa9a6fe6f6c060086d65a7e0daf955746c5d1018",
+    "bytes": 19726
+  },
+  "reading": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0036/reading.json",
+    "sha256": "aeb6fa978de76dee0459e8cd54e6c9449262c7c279140a059798802939cce1d4",
+    "bytes": 42098
+  },
+  "native_manifest_sha256": "3cff9d27e8c0b6a2cb9827a8f6d40d990f581901c957b7e7371ca4b8d1f0d22a",
+  "independent_matching_files": 140
+}
