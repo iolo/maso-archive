@@ -247,3 +247,7 @@ Restored the final computer chronology installment, its photographs and its date
 ## 파일관리 : 백업은 데이터 사랑, pages 207–211
 
 Restored the backup article, its interviews, and the three insets on tape backup, uninterruptible power and cleaning diskettes. The two-page cleaning inset includes the head diagrams, procedure and supplier credit. The advertisements on pages 210–211 have separate records. The [article receipt](0036.json) records a match across 140 files in two independent exports.
+
+## 쉬운 MS-DOS(7) : 파일 시스템 관리, pages 212–221
+
+Restored the MS-DOS directory lesson, its terminal examples and three surviving diagrams. Figure 1 retains its caption and the empty illustration area on page 213. The article is partial. The [article receipt](0038.json) records a match across 694 files in two independent exports.

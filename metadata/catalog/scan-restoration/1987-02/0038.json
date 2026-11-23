@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-02/packages/whole-issue/0038.json",
+    "sha256": "c4e6106b4df75374744e6560825ec1b325b4a88b5bdb9d99f027e1c5b75c438f",
+    "bytes": 154206
+  },
+  "title": "쉬운 MS-DOS(7) : 파일 시스템 관리",
+  "toc_entry_id": "maso-1987-02-toc-0038",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0038/map.json",
+    "sha256": "db2a950b12bd84f4e2f432243aa25d5b4f047c80d44f0e4440da38cd41e6ef7e",
+    "bytes": 76328
+  },
+  "reading": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0038/reading.json",
+    "sha256": "29caf5790ed3273724aaa6c58531bcc4f51eee45ed7bfba2088dc2471c3c9e01",
+    "bytes": 105740
+  },
+  "native_manifest_sha256": "95d9acb3500ed9f176687bff95644a39aa31cdbce10e5831638c2700263b17d9",
+  "independent_matching_files": 694,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "ab51d838d82d36d2d9b42fbf738dc0bad6d33d2d6c1eff78eeb855fbb4d33931",
+    "bytes": 5205
+  }
+}
