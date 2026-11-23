@@ -179,3 +179,7 @@ Read the Brother Computer advertisement below the final Mockingboard listing, in
 ## 컴퓨터 뮤직 : 모킹보드의 활용, pages 174–179
 
 Transcribed the sound exercises, 96-row pitch table, register settings, four BASIC listings and two assembly routines. Verified the BASIC line numbers, DATA counts and the assembly entry addresses shared between the six listings. The page 179 advertisement is cataloged separately. The [article receipt](0025.json) records a match across 269 files in two independent exports.
+
+## 국내 유일의 전기통신 연구 종합지 電信電話研究, page 65
+
+Read the subscription copy below the BDS-C article, including the cover illustration, address, postal account and giro number. The [supplementary receipt](unlisted-065.json) pins the transcription and original scan.
