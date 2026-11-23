@@ -307,3 +307,7 @@ The four product categories, importer and four dealer contacts are visible in th
 ## KPC 한국퍼스컴랜드 OPEN 특별판매, page 11
 
 Checked all three component prices and the separately printed total and sale price. The lower panel also gives the branch hours, map and phone numbers. The [supplementary receipt](unlisted-011.json) pins the transcription and original scan.
+
+## OPEN 4주년기념 각종 컴퓨터·소프트웨어, page 12
+
+Left page of the anniversary sale spread continued on page 13. The Daewoo, Samsung and GoldStar panels retain each original price, sale price and crossed-out total. The [supplementary receipt](unlisted-012.json) pins the transcription and original scan.
