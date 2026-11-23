@@ -313,3 +313,7 @@ Read both disk specification tables, the HardLock text and the regional contacts
 ## 컴퓨터는 꼭 비교해 — 소프트빌리지, page 10
 
 Left page of the Software Village spread continuing on page 11. Six photographed models have separate specification lists. The lower panels offer study software and membership. The [supplementary receipt](unlisted-010.json) pins the transcription and original scan.
+
+## 보시고 선택하십시오 — 소프트빌리지, page 11
+
+Right half of the Software Village spread on pages 10–11. Six more machines, the purchase offer and both shop maps and opening hours are present. The [supplementary receipt](unlisted-011.json) pins the transcription and original scan.
