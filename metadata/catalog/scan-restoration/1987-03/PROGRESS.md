@@ -513,3 +513,15 @@ Both sideways Pascal listings, both short examples and figures 2–9 were transc
 ## March 1987 volume assembly
 
 The [assembly receipt](volume-assembly.json) accounts for all 44 contents entries, including 34 article packages and ten headings. Article evidence uses 203 numbered pages. The other 37 numbered pages and all four cover faces have individual dispositions. The contents and 51 supplementary records include panels on 15 shared pages. Pages 139 and 180 each belong to two articles.
+
+## March 1987 cover-to-cover verification
+
+Two independent builds of the supplied volume matched byte for byte across 8,834 files. The second build used 34 independently rebuilt article packages and the independently rebuilt four-face cover package. All 16 listing downloads matched the reviewed code line for line. The export passed the standalone check and all 19 cover and volume regression tests passed. There are 32 readable articles and two partial records. The missing reader postcard at pages 207–208 and the missing figure 1 in the MSX article are documented at their respective entries. [Volume verification receipt](../1987-03-whole-issue.json)
+
+To reproduce the March export from the repository root, materialize its components and build into a fresh directory under `work/`.
+
+```sh
+.venv/bin/python -m tools.pdf_restore.page_issue archive/scans/1987-03/packages/issue/selection.json
+.venv/bin/python -m tools.pdf_restore.image_issue --recipe archive/scans/1987-03/packages/issue/recipe.json --output work/scan-restoration/1987-03-check
+.venv/bin/python -m tools.pdf_restore.image_issue --check --output work/scan-restoration/1987-03-check
+```
