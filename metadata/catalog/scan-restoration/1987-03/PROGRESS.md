@@ -473,3 +473,7 @@ Restored the Z-80 home video game kit advertisement and its four regional dealer
 ## 광화문 O/A 시스템 · 바이트전자, page 97
 
 Restored the Gwanghwamun Apple House name and telephone change and the neighboring BYTE Electronics advertisement. [Page record](unlisted-097.json)
+
+## 원을 이용한 그래픽(3), pages 209–212
+
+Restored all 21 figures and both IBM BASIC listings, including the adjacent Apple and MSX substitutions. The printed epicycloid y equation and hypocycloid denominator differ from the program code. The reading records both discrepancies. The [article receipt](0020.json) records a match across 182 files in two independent exports.

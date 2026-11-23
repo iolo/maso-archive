@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-03/packages/whole-issue/0020.json",
+    "sha256": "b500b7a43186b98f5a78a5a41735abca16894b59e69fdca42a8d61aeb70e7b39",
+    "bytes": 36351
+  },
+  "title": "원을 이용한 그래픽(3)",
+  "toc_entry_id": "maso-1987-03-toc-0020",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0020/map.json",
+    "sha256": "50adbcf1f7dfa1b7bea24c96e10d4e1b510cd3f539f7400526d2e1829f0fb191",
+    "bytes": 28586
+  },
+  "reading": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0020/reading.json",
+    "sha256": "0b174c50802d5bc0ff4189a57f3ce1d76f6e4ef153d78e6e9f52b9b9c50cf5bb",
+    "bytes": 28876
+  },
+  "native_manifest_sha256": "63ce49894d086f0b5b27eb58d033ad9a23a0774cc48daffd2adb47c4f31dc88a",
+  "independent_matching_files": 182,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "257c9959cf90d9f90db93ba4b8b57779a062d42e33985606272f0a33e89de864",
+    "bytes": 1502
+  }
+}
