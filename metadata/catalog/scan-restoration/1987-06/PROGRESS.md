@@ -51,3 +51,7 @@ The questionnaire preserves the printed choices, handwritten selections and comm
 ## 청계천 사람들, page 188
 
 Restored the Sewoon shop report, the meeting at Paldang and the profile of a printer ribbon dealer. The profile follows its two short columns into the right column above the photograph. The [article receipt](0033.json) records a match across 61 files in two independent exports.
+
+## 프린터의 주변시장, pages 77–78
+
+Restored the two-page report on Sewoon printer compatibility, ribbons, selectors and buffers, including the supplier details and quoted prices. The separate invitation for contributors on page 78 has its own receipt. The [article receipt](0004.json) records a match across 57 files in two independent exports.

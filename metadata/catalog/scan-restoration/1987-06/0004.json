@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-06/packages/whole-issue/0004.json",
+    "sha256": "bcc447cbc738ca6538a75d06fc7379889837ebd7835ad08053158ccf7661093e",
+    "bytes": 12963
+  },
+  "title": "프린터의 주변시장",
+  "toc_entry_id": "maso-1987-06-toc-0004",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0004/map.json",
+    "sha256": "e4ad861139b2304d7ece94715dc09ff7690b20d1d50e9d2e1d81d4c8aebbcfc1",
+    "bytes": 7732
+  },
+  "reading": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0004/reading.json",
+    "sha256": "fe075e8eeeac5981c3151b84f257cfd8439198fcbeb7cf5c3ac463e3006c784c",
+    "bytes": 23198
+  },
+  "native_manifest_sha256": "b725ccf1d6dc06138ad043c55b055d64d4c4efed4cbd7910e590483e222265e1",
+  "independent_matching_files": 57
+}
