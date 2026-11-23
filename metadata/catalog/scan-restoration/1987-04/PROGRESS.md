@@ -47,3 +47,7 @@ The market notices and the Data Device Electronics shop profile retain their sho
 ## 이 많은 컴퓨터를 언제 다 센다지?, page 80
 
 The drawing shows a musician facing rows of computers. Its credit names the January 1987 source and states that the publisher granted permission. The signature is preserved in the drawing. The [supplementary receipt](unlisted-080.json) pins the transcription and original scan.
+
+## 럭키금성 그룹 정보통신 부문 통합, 이전, page 131
+
+The notice occupies the shaded panel below the MSX listing. Compared its three office addresses, eight departmental and main telephone numbers, product groups and training-center map. The [supplementary receipt](unlisted-131.json) pins the transcription and original scan.
