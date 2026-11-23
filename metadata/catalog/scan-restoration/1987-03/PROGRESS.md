@@ -493,3 +493,7 @@ The [source survey](source-location-survey.json) now includes both the CLEANUP e
 ## 정보시대의 책들 · MS-DOS 핸드북, page 233
 
 Restored the two MS-DOS book notices beside the article figures. [Page record](unlisted-233.json)
+
+## 주식회사 씨스템코리아 이전안내, page 239
+
+Restored the System Korea relocation notice and the labeled Yeouido street map beneath the final MSX source panel. [Page record](unlisted-239.json)
