@@ -265,3 +265,7 @@ Four card terminals are distinguished by their printed model numbers. The centra
 ## 이제 컴퓨터를 모르면 안된대요, 아빠!, page 1
 
 The image, educational claims, CPC-300 price, and regional dealer directory belong to the Daewoo IQ 2000 advertisement. Dealer numbers were read from the original scan. The [supplementary receipt](unlisted-001.json) pins the transcription and original scan.
+
+## ASM/FORTH(7) : Z80 어셈블리어 프로그래밍(1), pages 56–61
+
+The reading covers all 25 numbered ASM/FORTH directives, the 15 operand table entries and the individual boxed code examples. The page 60 DS example retains its printed omission of a size operand. The book notice on page 61 has a separate receipt. The [article receipt](0006.json) records a match across 538 files in two independent exports.
