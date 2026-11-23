@@ -55,3 +55,7 @@ Restored Kim Myeong-jun’s variable pointer, both BASIC examples and No Byeong-
 ## Ranked contest entry 6 of 12, 릴로케이터, pages 36–37
 
 Restored Kim Seong-uk’s relocator, its three-stage monitor example and all 60 source lines. Decoding the 172 characters following REM reproduces all 86 machine-code bytes in the source listing. The worked example changes two addresses and leaves the ROM call at $FDED intact. [Entry verification](0004-06-relocator.json)
+
+## Ranked contest entry 7 of 12, 체커, pages 38–39
+
+Restored Choi Gyeong-sik’s condition checker, its five-line BASIC example and all 56 assembler source lines. The loader pairs its last printed digit with the BASIC line terminator to generate RTS. All 71 executable bytes match the listing. The monitor initializer gives A4 as $D000, while the source comment prints $0000. [Entry verification](0004-07-checker.json)

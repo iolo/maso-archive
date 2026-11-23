@@ -1,0 +1,21 @@
+{
+  "entry": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/contest-entries/0004/07-checker.json",
+    "sha256": "1862439df0219235ea35fc832cceed447f33bd3c2fcc8811b10955324d15747a",
+    "bytes": 14007
+  },
+  "article": "0004",
+  "pages": [
+    38,
+    39
+  ],
+  "machine": "TRIGEM 20XT",
+  "rank": 1,
+  "encoded_characters": 157,
+  "decoded_bytes_including_terminator_pair": 79,
+  "monitor_initializer_bytes": 8,
+  "numbered_source_lines": 56,
+  "matching_object_bytes": 71,
+  "last_object_address": "$0349",
+  "last_opcode": "60"
+}
