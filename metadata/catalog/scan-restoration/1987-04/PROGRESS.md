@@ -63,3 +63,7 @@ The five periodical listings and their addresses have been compared with the sca
 ## 애독자광장, pages 156–157
 
 All four signed letters and editorial replies are restored in order, including the TL/1 request and the discussion of eight-bit coverage. The [article receipt](0038.json) records a match across 64 files in two independent exports.
+
+## 삼인컴퓨터, page 143
+
+The lower-right panel advertises LAN installation and computer exchange. The adjoining photograph of a modem belongs to the product guide. The [supplementary receipt](unlisted-143.json) pins the transcription and original scan.
