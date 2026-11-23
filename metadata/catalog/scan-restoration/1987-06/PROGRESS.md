@@ -75,3 +75,7 @@ Read all six paragraphs, the printer feature introduction and the list of progra
 ## IBM-PC 유틸리티 디스크가 하나 더 나왔읍니다, page 16
 
 Read the publisher’s disk notice, the EXIM-6502 drive advertisement and the DACOM relocation announcement, including the dates, address and map landmarks. The [supplementary receipt](unlisted-016.json) pins the transcription and original scan.
+
+## 프로그램 지정공모 제1주제 · 제2주제, page 53
+
+The upper call invites calculator programs. The lower call requests the principles behind memory-resident programs. Both sets of submission instructions follow the page. The [supplementary receipt](unlisted-053.json) pins the transcription and original scan.
