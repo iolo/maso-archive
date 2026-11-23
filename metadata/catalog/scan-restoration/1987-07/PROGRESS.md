@@ -37,3 +37,7 @@ Reviewed all 240 numbered scans on 20 sheets. Located body material for 40 of th
 ## 유럽에서 본 컴퓨터 이용, contents page 9
 
 Preserved the printed contents entry and its reference to page 239. The article remains partial because its body could not be located in the supplied volume. The [article receipt](0045.json) records a match across 12 files in two independent exports.
+
+## 게시판, 디버깅 룸, page 161
+
+Restored the four corrections and the bulletin column, including the corrected MSX function, printer buffer price, postage and the July disk contents. Both lower advertisements have separate geometry. The [article receipt](0028.json) records a match across 33 files in two independent exports.
