@@ -87,3 +87,7 @@ Read the publisher’s recruitment notice, its qualifications, the June 20 deadl
 ## 프린터의 종류, pages 66–72
 
 Restored all six labeled mechanism diagrams, the two tables and the five-part printer selection glossary. The final glossary column ends above the next article on page 72. All six entries in the June printer feature now have independently verified exports. The [article receipt](0002.json) records a match across 184 files in two independent exports.
+
+## 내가 만일 마이크로 소프트웨어의 필자가 된다면!, page 169
+
+The full-height pencil illustration and invitation occupy the right half alongside the new product roundup. The headline differs from the invitation on page 78. The [supplementary receipt](unlisted-169.json) pins the transcription and original scan.
