@@ -227,3 +227,7 @@ Restored the first page of the Soft Village spread, including the RABBIT curricu
 ## 교육용 소프트웨어를 빌려드립니다. (2/2), page 5
 
 Restored the second page of the Soft Village spread, including RABBIT membership terms, the Yeongdong and Yeouido branch maps, mailing address and opening hours. [Page record](unlisted-005.json)
+
+## 이제 컴퓨터에 관한 일이라면 컴퓨터타운으로 오십시오., page 6
+
+Restored the Yeouido Computer Town advertisement with its departments, training centers, software membership terms, map and hours. [Page record](unlisted-006.json)
