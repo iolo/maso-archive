@@ -379,3 +379,7 @@ Restored the preprocessor and control-flow lesson, all eleven numbered diagrams,
 ## 실전 MSX(13) : 인터프리터로의 접근(5), pages 42–52
 
 Restored the MSX Math-Pack lesson and checked the six listings against their printed object columns. Pasmo reproduced all 461 initialized bytes. Listing 6 also matches the first 36 bytes of the separate dump, followed by the printed result ***+2.30. The [article receipt](0012.json) records a match across 346 files in two independent exports.
+
+## 컴퓨터 그래픽 : 그래픽 알고리즘(2) : 그래픽 패키지와 관련 알고리즘, pages 54–64
+
+Restored thirteen illustrated figures and three numbered Pascal listings. The listings contain 120, 122 and 45 consecutive lines. The CLIP.PAS columns on page 64 run right to left in line-number order. PCLIP.PAS is an outline whose three helper procedures the author leaves to the reader. The [article receipt](0013.json) records a match across 271 files in two independent exports.

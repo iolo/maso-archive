@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-06/packages/whole-issue/0013.json",
+    "sha256": "9d1c85617cb49118243ed542c76c584865ac57e0d017ebc60b167f823e3dab10",
+    "bytes": 62121
+  },
+  "title": "컴퓨터 그래픽 : 그래픽 알고리즘(2) : 그래픽 패키지와 관련 알고리즘",
+  "toc_entry_id": "maso-1987-06-toc-0013",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0013/map.json",
+    "sha256": "2cfffc3b4e8718618e78c3b853a5a9c93830b5508a557c4d1d5bc557261485b1",
+    "bytes": 39236
+  },
+  "reading": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0013/reading.json",
+    "sha256": "1fbad9eed380a281b55906a734ae217890ca4a4864a0cb7145bfd4f49e8d04be",
+    "bytes": 99760
+  },
+  "native_manifest_sha256": "8d2a12291e823e4b764970a6b2a9ae1281ad0891c6b2e59a073c6801bfe25a6e",
+  "independent_matching_files": 271,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "fe0b8829058b4daca298f7ce486cbe44f615086efb5bab21b35c637d4938b6db",
+    "bytes": 9420
+  }
+}
