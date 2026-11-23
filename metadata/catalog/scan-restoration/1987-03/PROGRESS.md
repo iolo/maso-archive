@@ -481,3 +481,7 @@ Restored all 21 figures and both IBM BASIC listings, including the adjacent Appl
 ## 애플에서의 획기적인 한글, page 21
 
 Restored the Apple Hangul board advertisement beneath the contest roster, with its four connector labels and price. [Page record](unlisted-021.json)
+
+## 오토캐드를 써보자(2), pages 194–200
+
+Checked all 90 hardware entries, the seven software disks and bonus disk, four device figures, eight printed menu screens and each numbered menu function. The [article receipt](0018.json) records a match across 226 files in two independent exports.
