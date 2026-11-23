@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-06/packages/whole-issue/0009.json",
+    "sha256": "f749d659fae11da17cb30814ac4f29996fc2e23efd046d2a532a0004306a8131",
+    "bytes": 26726
+  },
+  "title": "기계어로의 초대(10) : 검색 프로그램의 작성",
+  "toc_entry_id": "maso-1987-06-toc-0009",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0009/map.json",
+    "sha256": "5bbe5f90ce33567ef74d1ecd3c563d2ea86a81878b4add80744772a9f78585c4",
+    "bytes": 15692
+  },
+  "reading": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0009/reading.json",
+    "sha256": "fbeb819aae5f6a5e3db0e7d7a412002b0a34a8484e14115acd119e16d63f41f0",
+    "bytes": 18762
+  },
+  "native_manifest_sha256": "224e5e979a1a75f68c4f783b0ebb06ba45f31c0e4b4bf85c546f72dba5b522bf",
+  "independent_matching_files": 118,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "b7616c7784f805767a52c819a7c57e4d340b7aef4c54149cd63aa487e6afdcba",
+    "bytes": 2622
+  }
+}
