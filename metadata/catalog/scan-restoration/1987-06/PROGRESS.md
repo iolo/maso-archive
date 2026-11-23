@@ -415,3 +415,7 @@ The independent export preserves all 492 numbered SHELL.PAS lines, the batch exa
 ## MSX용 램상주 에디터, pages 136–147
 
 Reviewed both assembler modules, the machine-code dump and both BASIC file writers. Reassembly reproduced all 2,212 bytes in the BASIC writers’ C000–C8A3 range. All 277 printed row checksums agree, including the extra byte at C8A4. Page 145 skips source line number 1147 between columns. The [article receipt](0038.json) records a match across 253 files in two independent exports.
+
+## MAD80 2.0, pages 148–158
+
+Restored the prose, four figures and 25 panels of the MAD80 2.0 dump. All 1,875 intact rows pass their eight-byte checksums and all nine ROM patch preimages agree. Page 158 has a printed splice through three boundary rows and omits C950–CE9F. The article is partial. The [article receipt](0039.json) records a match across 209 files in two independent exports.

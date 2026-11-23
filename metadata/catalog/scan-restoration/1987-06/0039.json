@@ -1,0 +1,43 @@
+{
+  "article": {
+    "path": "archive/scans/1987-06/packages/whole-issue/0039.json",
+    "sha256": "4a4a71101c016eebd7150a4adab18b8e4212619de12a45f9ca75ee80e9cf80e5",
+    "bytes": 50839
+  },
+  "title": "MAD80 2.0",
+  "toc_entry_id": "maso-1987-06-toc-0039",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0039/map.json",
+    "sha256": "e9c553d9480281688d5ff2a50d615c54ba9ea6805c9224e269ef1ca1bb9a9fcb",
+    "bytes": 30406
+  },
+  "reading": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0039/reading.json",
+    "sha256": "2532619541c8b529ba85043932e862ca5535796a17a7396b6903835a3456b40f",
+    "bytes": 152373
+  },
+  "native_manifest_sha256": "a7343f000946cb0e358824cef3bbc4293127230b6e92d8ef31ed0a9ab6a78050",
+  "independent_matching_files": 209,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "0401f1c70258a3594249dce749b1cbf7ba032ad3c446feab0bbc17f7a935958a",
+    "bytes": 62030
+  },
+  "dump_verification": {
+    "verified_complete_rows": 1875,
+    "bytes_in_complete_rows": 15000,
+    "complete_row_ranges": [
+      "9000–C947",
+      "CEB0–CFFF"
+    ],
+    "partly_visible_rows": [
+      "C948",
+      "CEA0",
+      "CEA8"
+    ],
+    "missing_range": "C950–CE9F",
+    "rom_patch_preimages_checked": 9
+  }
+}
