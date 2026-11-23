@@ -365,3 +365,7 @@ Korea Computer Academy lists the subjects for two certification tracks, their au
 ## 귀하의 눈은 보호되고 있읍니까?, page 169
 
 The seven headings and the advertiser’s claims are transcribed in their original order. The bottom panel identifies the retailer, factory and printed contacts. The [supplementary receipt](unlisted-169.json) pins the transcription and original scan.
+
+## MS-DOS 핸드북, page 189
+
+The lower panel advertises the book. The BASIC listing above the panel belongs to the AutoCAD article. The [supplementary receipt](unlisted-189.json) pins the transcription and original scan.
