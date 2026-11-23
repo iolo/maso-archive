@@ -59,3 +59,7 @@ Restored the two-page report on Sewoon printer compatibility, ribbons, selectors
 ## 프린터와 유틸리티, pages 79–80
 
 Restored the comparison of printer modes, hard-copy utilities and desktop publishing, including the page-layout screenshot. The transcription follows the passage on Lotus 123 across the page break. The [article receipt](0005.json) records a match across 73 files in two independent exports.
+
+## 프린터 활용의 열쇠 제어코드, pages 81–85
+
+Restored all ten numbered BASIC examples, their printed output, three diagrams and the explanatory text. The listing download matches all 36 numbered statements. Listings 5, 7 and 8 retain their printed punctuation. The [article receipt](0006.json) records a match across 260 files in two independent exports.

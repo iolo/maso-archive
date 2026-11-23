@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-06/packages/whole-issue/0006.json",
+    "sha256": "64534efa4b990bad9cfc9c3612a9b4dcddc24fdcf2f42bfea828b74fa632af2c",
+    "bytes": 58947
+  },
+  "title": "프린터 활용의 열쇠 제어코드",
+  "toc_entry_id": "maso-1987-06-toc-0006",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0006/map.json",
+    "sha256": "6f8e82b37c36952d1e51802d32acde25e287ee8f30120ad935359651aec4ccfd",
+    "bytes": 31282
+  },
+  "reading": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0006/reading.json",
+    "sha256": "5732c6e09da8e5820b13bb1cef5ad6687583f9495d72844e86d59d3528ffb58c",
+    "bytes": 42208
+  },
+  "native_manifest_sha256": "ebdf9bb66343224b1a699ace810874e946f8d5fca38444cb5fd502e3a38c1e53",
+  "independent_matching_files": 260,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "38c2624ff96001cf9189c0b5ae6f46418cf756c2c82f2bcb15bf16e1aee4da32",
+    "bytes": 1363
+  }
+}
