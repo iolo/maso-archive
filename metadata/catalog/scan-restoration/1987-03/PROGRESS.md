@@ -485,3 +485,7 @@ Restored the Apple Hangul board advertisement beneath the contest roster, with i
 ## 오토캐드를 써보자(2), pages 194–200
 
 Checked all 90 hardware entries, the seven software disks and bonus disk, four device figures, eight printed menu screens and each numbered menu function. The [article receipt](0018.json) records a match across 226 files in two independent exports.
+
+## Article ownership on page 180
+
+The [source survey](source-location-survey.json) now includes both the CLEANUP ending and the Hercules continuation in the page owners. Independent article receipts corroborate the regions selected by each article.
