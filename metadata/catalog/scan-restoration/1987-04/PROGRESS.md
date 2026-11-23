@@ -147,3 +147,7 @@ Restored all 22 printed pages of the ADBUG feature, including its 18 numbered fi
 ## 극동시스템 컴퓨터복덕방, page 154
 
 The lower half-page advertisement accompanies the classifieds. It lists new and secondhand equipment, card prices and a fifth-floor showroom. Its room number differs from the small advertisement on the facing page. The [supplementary receipt](unlisted-154.json) pins the transcription and original scan.
+
+## 극동시스템 무료상담, page 155
+
+This smaller classifieds advertisement gives the same phone number as page 154 and prints room 1005. Both addresses are preserved as printed. The [supplementary receipt](unlisted-155.json) pins the transcription and original scan.
