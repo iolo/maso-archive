@@ -279,3 +279,7 @@ Checked the June product lists, four sale prices, the GoldStar MSX set at 295,00
 ## 컴퓨터 보조장치 전문취급메이커, page 17
 
 Checked the DATA DIRECTOR panel, both power-conditioning models, the June office address and the replacement location map. The table records the full model specifications. The [supplementary receipt](unlisted-017.json) pins the transcription and original scan.
+
+## 대우전자 컴퓨터 전시장 이전·OPEN 안내, page 167
+
+The opening notice includes the May 16 date, exhibition models, weekday and holiday hours, a street map and two contact locations. The [supplementary receipt](unlisted-167.json) pins the transcription and original scan.
