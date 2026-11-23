@@ -227,3 +227,5 @@ Read the lower-page Life Computer System offer and both specification columns. T
 ## MSX-DOS와 호환성, pages 118–122
 
 Restored the disk map, directory samples, file control block, zero-page diagrams and both technical footnotes. The printed border clips the last rows in the two directory screenshots. The separate book offer below the conclusion is preserved under page 122. The [article receipt](0017.json) records a match across 159 files in two independent exports.
+
+A closer reading of the page 132 specification table confirmed the model heading “LIFE XT-TURBO”. The revised supplementary receipt pins that reading.
