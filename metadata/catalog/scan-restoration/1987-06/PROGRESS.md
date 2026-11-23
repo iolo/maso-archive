@@ -219,3 +219,7 @@ The eight signed afterword notes, the complete advertiser index and the Young Sy
 ## 영수증 · 의뢰서 · 도서대금통지서, page 241
 
 Checked all three sections of the original bank form, their giro number, validation instructions and publisher contact. The reverse is page 242. The [supplementary receipt](unlisted-241.json) pins the transcription and original scan.
+
+## 영수증 뒷면 · 정보시대 설립목적 및 사업내용, page 242
+
+Read the tax-invoice and remittance fields, the three subscription rates and the publisher’s objectives, activities and shareholder list on the reverse of the payment form. The [supplementary receipt](unlisted-242.json) pins the transcription and original scan.
