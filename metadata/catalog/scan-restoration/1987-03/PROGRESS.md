@@ -263,3 +263,7 @@ Restored DACOM’s 9-by-9 puzzle, all 31 clues, entry rules, dates and four priz
 ## 대우전문점·제믹스랜드 개장 축하할인 대잔치, page 14
 
 Restored KPC’s store-opening advertisement, including both FC-80U sets, three drive models, the FB-202 price reduction and the retail directory. [Page record](unlisted-014.json)
+
+## 현금가격 분할판매, page 120
+
+Restored Hwasin Electronics’ graduation sale, rental terms, computer and peripheral prices, shop map and detachable CRT-filter coupon. [Page record](unlisted-120.json)
