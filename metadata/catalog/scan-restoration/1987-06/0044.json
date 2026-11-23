@@ -1,0 +1,33 @@
+{
+  "article": {
+    "path": "archive/scans/1987-06/packages/whole-issue/0044.json",
+    "sha256": "a6868cf7e63669f575d8cbe891ec87080580da5053c94473f9d4529ced786d36",
+    "bytes": 39945
+  },
+  "title": "터보 램상주 툴박스",
+  "toc_entry_id": "maso-1987-06-toc-0044",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0044/map.json",
+    "sha256": "91439da5807739a02f95e6c9abdeb72aaef21e29e93017e274dd7f55a5605110",
+    "bytes": 20187
+  },
+  "reading": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0044/reading.json",
+    "sha256": "7d6a703598841777c79cd5464eaef42614e4b8b13b7da8d173a113481b54dfd3",
+    "bytes": 50755
+  },
+  "native_manifest_sha256": "9f7f4d088b08796ad5829494f071aa75139198074a8d502f9c626907f51dc2d9",
+  "independent_matching_files": 175,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "00ed6c0a1a280ef1c8b676e9d053706b7d9f6ea4ee372258486a15104adb2757",
+    "bytes": 8073
+  },
+  "numbered_listing_lines": {
+    "ISR.PAS": 164,
+    "RES1.PAS": 37,
+    "UNDO.PAS": 24
+  }
+}

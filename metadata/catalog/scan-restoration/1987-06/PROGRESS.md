@@ -403,3 +403,7 @@ Restored both memory maps and all 382 numbered lines of the Merlin RAM-disk list
 ## 배치파일에 힘을, pages 108–113
 
 The CHECK.COM loader preserves all 135 DATA rows. Decoding the exported listing reproduced 1,080 bytes, matched every printed row checksum and matched the printed total of 113,280. The [article receipt](0037.json) records a match across 257 files in two independent exports.
+
+## 터보 램상주 툴박스, pages 223–227
+
+Reviewed the three Turbo Pascal listings against the two sideways pages and checked 164, 37 and 24 consecutive numbered lines in the download. The article preserves both compiler screens, the differing descriptions of the DOS-busy test and the four-argument hotkey example printed beside the five-argument interface. The [article receipt](0044.json) records a match across 175 files in two independent exports.
