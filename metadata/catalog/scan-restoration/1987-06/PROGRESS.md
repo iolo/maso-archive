@@ -411,3 +411,7 @@ Reviewed the three Turbo Pascal listings against the two sideways pages and chec
 ## 쉘의 구현, pages 230–237
 
 The independent export preserves all 492 numbered SHELL.PAS lines, the batch example and the typesetting note. Line 274 ends in an unfinished comment on page 235. The article is partial and the listing retains the printed syntax for volunteer review. The [article receipt](0046.json) records a match across 133 files in two independent exports.
+
+## MSX용 램상주 에디터, pages 136–147
+
+Reviewed both assembler modules, the machine-code dump and both BASIC file writers. Reassembly reproduced all 2,212 bytes in the BASIC writers’ C000–C8A3 range. All 277 printed row checksums agree, including the extra byte at C8A4. Page 145 skips source line number 1147 between columns. The [article receipt](0038.json) records a match across 253 files in two independent exports.

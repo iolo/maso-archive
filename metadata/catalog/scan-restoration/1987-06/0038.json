@@ -1,0 +1,36 @@
+{
+  "article": {
+    "path": "archive/scans/1987-06/packages/whole-issue/0038.json",
+    "sha256": "ec0e409173a01a48009aae25510380a4468c24174b1b71be6285d029a9b1ddff",
+    "bytes": 61828
+  },
+  "title": "MSX용 램상주 에디터",
+  "toc_entry_id": "maso-1987-06-toc-0038",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0038/map.json",
+    "sha256": "e22fb1d60229f5df84a33ac062b88377115c9de3e385d4b5c50afd80be137167",
+    "bytes": 36227
+  },
+  "reading": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0038/reading.json",
+    "sha256": "59cabf33a46a4af0efa8c4550bbb7a28ba7627629b71d3e1c66a98a4d9f6ed95",
+    "bytes": 115368
+  },
+  "native_manifest_sha256": "565abc132ef5bce2591b7c797a4c6895cd429fceddd2cc86108b408d64eb83e7",
+  "independent_matching_files": 253,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "fb8cb69dd0c03f740a757f39249b9f39b27d075b9cb6f845d2c7be25a18bc41c",
+    "bytes": 35042
+  },
+  "listing_verification": {
+    "dump_rows": 277,
+    "dump_bytes": 2213,
+    "dump_sha256": "058a172d994f1d55dc33c45e495e13822b11859446e50db19ba3acad55e9bc6b",
+    "reassembled_bytes_matching_basic_writer_range": 2212,
+    "reassembled_sha256": "d468a0e09888d165e5b207ff549e62469981da720c6fc155e979a036ca9c0b68",
+    "extra_printed_byte": "C8A4: 2A"
+  }
+}
