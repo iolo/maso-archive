@@ -55,3 +55,7 @@ The notice occupies the shaded panel below the MSX listing. Compared its three o
 ## 신제품소개, pages 142–143
 
 The guide retains six product entries, three product photographs, and the printer and plotter specification tables. The plotter heading and table print different model numbers. The [article receipt](0033.json) records a match across 71 files in two independent exports.
+
+## 정보지안내, page 152
+
+The five periodical listings and their addresses have been compared with the scan, including both column continuations. The [article receipt](0036.json) records a match across 44 files in two independent exports.
