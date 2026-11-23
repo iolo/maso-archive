@@ -91,3 +91,7 @@ The 434-byte dump passes all 55 row checksums, 24 column checksums and three pag
 ## QUE-XT 큐컴퓨터, page 106
 
 The boxed QUE-XT advertisement sits beneath the DOS 6.0 discussion. The business name, service promise, shop number and telephone number are visible. The [supplementary receipt](unlisted-106.json) pins the transcription and original scan.
+
+## 크라운版 IBM PC 베스트셀러 / APPLE Ⅱ, page 150
+
+This full-page publisher catalogue interrupts the new-book department. Compared eight illustrated PC entries and seven Apple titles, including their prices, page totals where printed, and the publisher contact. The [supplementary receipt](unlisted-150.json) pins the transcription and original scan.
