@@ -283,3 +283,7 @@ Restored the editors’ two standing calls for reader submissions, covering calc
 ## 국내뉴스, pages 121–124
 
 Restored the affordable-PC lead, its 12-row hardware table, the event reports, industry news and company notices. Checked the continuations across columns and retained the printed discrepancy among the development funding figures. The Life Computer System advertisement has its own record. The [article receipt](0029.json) records a match across 268 files in two independent exports.
+
+## 신제품소개, pages 126–127
+
+Restored the six hardware and software entries, specification and feature lists, vendor contacts and the Palantir 3.0 screen. The selected menu label is washed out and marked for volunteer review. The [article receipt](0030.json) records a match across 160 files in two independent exports.
