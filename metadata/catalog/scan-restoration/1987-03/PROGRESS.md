@@ -255,3 +255,7 @@ Restored the other six product panels, including the Corona’s printed 20 MB FD
 ## 미래 정보사회의 주인공이 됩시다 (1/2), page 12
 
 Restored the opening of DACOM’s puzzle spread and its 1987 account of information networks. The entry rules and crossword follow on page 13. [Page record](unlisted-012.json)
+
+## 미래 정보사회의 주인공이 됩시다 (2/2), page 13
+
+Restored DACOM’s 9-by-9 puzzle, all 31 clues, entry rules, dates and four prize tiers. The numbered cells and central DACOM panel are preserved. [Page record](unlisted-013.json)
