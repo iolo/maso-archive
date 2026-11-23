@@ -183,3 +183,7 @@ Right side of the spread on pages 4–5. The twenty-four to thirty-six month ins
 ## 科擧에 응시한 선비와 정보통신?, page 6
 
 The civil-service examination cartoon introduces the information-services advertisement. The lower-left service list includes all six entries and their English product names. The [supplementary receipt](unlisted-006.json) pins the transcription and original scan.
+
+## 큐닉스 vs IBM? · 옴니스테이션, page 7
+
+Checked the teacher-and-pupil copy, the illustration, the Omnistation photograph and claims about character handling, and the company contact line. The [supplementary receipt](unlisted-007.json) pins the transcription and original scan.
