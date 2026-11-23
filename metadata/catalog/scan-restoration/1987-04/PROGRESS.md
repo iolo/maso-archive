@@ -373,3 +373,7 @@ The lower panel advertises the book. The BASIC listing above the panel belongs t
 ## BYTE 전자 COMPUTER / 수리 & 중고 전문점탄생, page 199
 
 Two shop counters occupy the lower half of the page and give different unit numbers and telephone listings. The upper half belongs to the programming and debugging article. The [supplementary receipt](unlisted-199.json) pins the transcription and original scan.
+
+## 과월호가 조금은 남았읍니다 / 실무 OA, page 219
+
+Two upright advertisements share the right margin with the sideways CP/M disk editor listing on the left. The back-number notice names the earlier volumes used for the article index. The [supplementary receipt](unlisted-219.json) pins the transcription and original scan.
