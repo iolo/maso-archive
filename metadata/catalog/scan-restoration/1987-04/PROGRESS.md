@@ -333,3 +333,7 @@ Second page of the facing software catalogue. The five Apple utility columns and
 ## 교육용 소프트웨어를 빌려드립니다 (앞면), page 12
 
 The heading and membership offer continue on page 13. The disk labels identify two different school grades. The graphic at the foot shows both drive types. The [supplementary receipt](unlisted-012.json) pins the transcription and original scan.
+
+## 교육용 소프트웨어를 빌려드립니다 (뒷면), page 13
+
+Right half of the RABBIT advertisement begun on page 12. The two store maps, weekly closing days and membership correspondence address have distinct source regions. The [supplementary receipt](unlisted-013.json) pins the transcription and original scan.
