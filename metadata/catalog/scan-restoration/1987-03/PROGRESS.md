@@ -159,3 +159,7 @@ Restored Im In-geon’s label extension, the 29-byte routine and the two side-by
 ## Honorable mention 18 of 20, 3페이지 텍스트, page 67
 
 Restored Park Hwan-gu’s three-page main display and one-page scratch display. Verified the three byte-exchange calls and the four flag and data bytes at the end of the 60-byte loader. [Entry verification](0005-18-three-page-text.json)
+
+## Honorable mention 19 of 20, SPEED, page 68
+
+Restored Kim Yong-ung’s SPD print-speed command, its 0–255 scale, loader and assembly. Checked the count byte, all four relative branches and the two patched entry addresses. [Entry verification](0005-19-speed.json)

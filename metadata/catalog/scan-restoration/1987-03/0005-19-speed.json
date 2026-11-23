@@ -1,0 +1,16 @@
+{
+  "entry": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/contest-entries/0005/19-speed.json",
+    "sha256": "a5c40b1e0eca996cfa68f86a8bbae69563d8f66b424a2629b87fc538b42e0ae4",
+    "bytes": 6662
+  },
+  "article": "0005",
+  "pages": [
+    68
+  ],
+  "machine": "SPC-1000",
+  "rank": "honorable mention",
+  "routine_bytes": 50,
+  "relative_branches": 4,
+  "patch_regions_after_loader": 3
+}
