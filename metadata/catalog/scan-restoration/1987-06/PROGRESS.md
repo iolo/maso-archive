@@ -123,3 +123,7 @@ All five book descriptions and cover positions were checked on this June scan. T
 ## 정보시대의 책들, page 159
 
 This second impression of the five-book advertisement has its own June scan and cover coordinates. The sixth rectangle carries the publisher mark and stars. The [supplementary receipt](unlisted-159.json) pins the transcription and original scan.
+
+## 애플에서의 획기적인 한글, page 135
+
+The lower advertisement includes the board connection diagram, its four labels, the price of 90,000 won, and dealer details. The Smart Word article occupies the upper portion. The [supplementary receipt](unlisted-135.json) pins the transcription and original scan.
