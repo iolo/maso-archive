@@ -7,3 +7,7 @@ Verified all 240 numbered scan checksums and the four cover faces against the cl
 ## Four cover faces
 
 Restored the contest cover and the SKC, Hyosung and Samsung advertisements. The February and March magazines carry different cover advertisements. The March records identify the disk formats, the two Hyosung models and the SPC-1500 price. Each selected label has coordinates on its original scan. Two independent [cover builds](covers.json) matched across all eleven files.
+
+## Printed contents and page ownership
+
+Checked all 44 [catalog entries against page 9](contents-page.json). Thirty-three have identifiable body scans, ten are [section headings](headings.json), and the reader survey survives through its title and folio alone. The contest opener on page 16 has its own illustrated page. The [source survey](source-location-survey.json) accounts for each of the 240 numbered scans, including the advertisement between contest entries on page 27, the two articles sharing page 139 and the subscription mailer on pages 241–242.
