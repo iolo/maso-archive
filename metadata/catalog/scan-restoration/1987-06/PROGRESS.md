@@ -139,3 +139,7 @@ The lower bookshop advertisement includes the membership card, street map, openi
 ## 극동시스템 컴퓨터복덕방, page 181
 
 The June advertisement prints the MSX 2 price in the 200,000-won range. Its contact block and location map were checked separately. The [supplementary receipt](unlisted-181.json) pins the transcription and original scan.
+
+## BYTE 전자 COMPUTER / 수리 & 중고 전문점탄생 · dBASE 통신강의, page 97
+
+The upper sales and repair shops have separate addresses. The lower SOFTWINK advertisement gives the twelve-week course schedule and monthly fee. Both advertisements were checked against the June scan. The [supplementary receipt](unlisted-097.json) pins the transcription and original scan.
