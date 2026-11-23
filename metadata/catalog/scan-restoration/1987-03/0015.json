@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-03/packages/whole-issue/0015.json",
+    "sha256": "c0bdaa98b201695bcda78becfc6af850c0a082e5e0cc40003fddadd666935670",
+    "bytes": 70822
+  },
+  "title": "CLEANUP 프로그램의 제작",
+  "toc_entry_id": "maso-1987-03-toc-0015",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0015/map.json",
+    "sha256": "7b43e7502f8a93bd5e487804264a568cae9ff78325cdc8f77450abccf14ea840",
+    "bytes": 43431
+  },
+  "reading": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0015/reading.json",
+    "sha256": "29c1739948f68aa1ba6915bfd0092eb3cdbe8c9acdbe633614fa36dfb7aed0f5",
+    "bytes": 88093
+  },
+  "native_manifest_sha256": "1f7d7928f05a7172300ad581bfcb5d6a119afcddc560fedbbfe16828825cc711",
+  "independent_matching_files": 306,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "e93fca3cdcf036cc32880811048b91858998a0d0c5624fd01a06ac5cfb5a3525",
+    "bytes": 12945
+  }
+}

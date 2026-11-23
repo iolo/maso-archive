@@ -383,3 +383,7 @@ Restored the guide, essay, figures and all sixteen listings. The printed font ta
 ## 희망전자개발 · 국민보급형 PC, page 181
 
 Restored the 16-bit PC announcement with its nine specifications and its two recruitment notices. [Page record](unlisted-181.json)
+
+## CLEANUP 프로그램의 제작, pages 172–180
+
+Restored the DOS program segment prefix and file control block diagrams, both eight-row DEBUG dumps, the step-by-step listing panels and the complete printed CLEANUP.ASM source. The article notes the conflicting service numbers in the prose and listing. The listing download matches its reviewed source blocks. The [article receipt](0015.json) records a match across 306 files in two independent exports.

@@ -8,11 +8,11 @@ All 240 numbered scans and four cover faces have passed the inventory check. The
 
 Both contest articles are restored. The ranked article covers 25 pages, and all 20 honorable mentions on pages 50–69 have individual records. Two independent builds matched across 781 files for the ranked article and 902 for the honorable mentions. [Ranked entries](metadata/catalog/scan-restoration/1987-03/0004.json) · [Honorable mentions](metadata/catalog/scan-restoration/1987-03/0005.json)
 
-Twenty-five of the 34 article packages have passed independent rebuilds, including the partial record for the missing reader survey. The object-oriented programming lesson on pages 109–119 and all ten 정보레이다 departments on pages 121–144 are restored. Every page from 109 through 145 has a checked article or supplementary record. [Programming lesson](metadata/catalog/scan-restoration/1987-03/0013.json) · [Department and supplementary records](metadata/catalog/scan-restoration/1987-03/PROGRESS.md)
+Twenty-six of the 34 article packages have passed independent rebuilds, including the partial record for the missing reader survey. The object-oriented programming lesson on pages 109–119 and all ten 정보레이다 departments on pages 121–144 are restored. Every page from 109 through 145 has a checked article or supplementary record. [Programming lesson](metadata/catalog/scan-restoration/1987-03/0013.json) · [Department and supplementary records](metadata/catalog/scan-restoration/1987-03/PROGRESS.md)
 
 The Hercules Hangul article on pages 146–171 and 180 has passed two independent rebuilds across 512 files. All sixteen listings are transcribed, including the startup message recovered using the two printed font tables. [Article receipt](metadata/catalog/scan-restoration/1987-03/0014.json)
 
-Nine articles remain. The next in page order is CLEANUP 프로그램의 제작 on pages 172–180. The remaining supplementary pages and the independent cover-to-cover volume builds also lie ahead.
+CLEANUP 프로그램의 제작 on pages 172–180 has passed two independent rebuilds across 306 files. Eight articles remain. The next in page order is the MS-DOS Edlin lesson on pages 182–188. The remaining supplementary pages and the independent cover-to-cover volume builds also lie ahead.
 
 ## February 1987 scan volume
 
