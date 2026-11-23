@@ -339,3 +339,7 @@ The lower panel completes the Zemina spread begun on page 50. It gives postal or
 ## 워드프로세서 : 스마트 워드, pages 130–135
 
 Reviewed the opening print sample, four screen figures, card wiring photograph, nine menu entries, thirteen special commands and printer support table. The article prints both 40 × 22 and 40 × 24 characters, and the transcription retains each in its original context. The [article receipt](0022.json) records a match across 310 files in two independent exports.
+
+## 광고를 위한 광고, page 94
+
+Reviewed the publisher’s invitation and the three boxed advertisements, including their system names, service offers and contacts. The [supplementary receipt](unlisted-094.json) pins the transcription and original scan.
