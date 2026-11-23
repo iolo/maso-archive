@@ -187,3 +187,7 @@ Restored the five numbered figures, right-shift diagrams, value table and 6502 w
 ## 편집자 노트, page 15
 
 Restored all four paragraphs of the unlisted editor’s note about contest submissions, the reader survey and the balance of 8-bit and 16-bit coverage. The record includes the photograph and Nam Ju-hwan’s printed credit. [Page record](unlisted-015.json)
+
+## 정보시대의 책 · 정보시대의 책들, page 85
+
+Restored the advertisements for 실리콘 밸리의 열풍 and 실무 OA alongside the BIOS lesson. The eight source regions preserve both covers, headings and body copy. The first cover’s smallest type is marked for review. [Page record](unlisted-085.json)
