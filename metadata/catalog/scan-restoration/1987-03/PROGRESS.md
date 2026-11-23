@@ -469,3 +469,7 @@ The original-resolution monitor inset on page 81 reads “끊임없이 창조하
 ## 미성전자 ATOM KIT, page 87
 
 Restored the Z-80 home video game kit advertisement and its four regional dealer notices. [Page record](unlisted-087.json)
+
+## 광화문 O/A 시스템 · 바이트전자, page 97
+
+Restored the Gwanghwamun Apple House name and telephone change and the neighboring BYTE Electronics advertisement. [Page record](unlisted-097.json)
