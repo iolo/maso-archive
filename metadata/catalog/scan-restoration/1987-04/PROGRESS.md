@@ -329,3 +329,7 @@ Left half of the back-number software catalogue on pages 238–239. All printed 
 ## 과월호 디스켓을 판매합니다, page 239
 
 Second page of the facing software catalogue. The five Apple utility columns and the MSX utilities, games and language packages are transcribed, together with the ordering details and directions. The [supplementary receipt](unlisted-239.json) pins the transcription and original scan.
+
+## 교육용 소프트웨어를 빌려드립니다 (앞면), page 12
+
+The heading and membership offer continue on page 13. The disk labels identify two different school grades. The graphic at the foot shows both drive types. The [supplementary receipt](unlisted-012.json) pins the transcription and original scan.
