@@ -1,0 +1,34 @@
+{
+  "article": {
+    "path": "archive/scans/1987-03/packages/whole-issue/0008.json",
+    "sha256": "cdd64d33bfe47985d112817d07f08daef10ce8af427dce955d13437f011739ec",
+    "bytes": 68307
+  },
+  "title": "쉬운 베이직(2) : FOR∼NEXT",
+  "toc_entry_id": "maso-1987-03-toc-0008",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0008/map.json",
+    "sha256": "731e74b56fc92329054143983d8d1873748433b662eb2fbb423ad1c416b3f6b2",
+    "bytes": 33271
+  },
+  "reading": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0008/reading.json",
+    "sha256": "dc87d74ea4ec2a0ea1c14212d75d3751ecbdad81049e0ea49609562bbb861c7d",
+    "bytes": 29186
+  },
+  "native_manifest_sha256": "9a47e18225d507b93143c1021bcbeb946d7d86cb0396cafddf00318f95ec78c0",
+  "independent_matching_files": 307,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "f933aea81658841a22675603df792ae73c9be475528ddb560a8699ba1155aff6",
+    "bytes": 2048
+  },
+  "platform_listing_lines": {
+    "IBM PC": 16,
+    "MSX": 18,
+    "Applesoft": 18
+  },
+  "worked_examples": 4
+}

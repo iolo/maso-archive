@@ -175,3 +175,7 @@ Restored all 20 honorable mentions, five for each of the four computers. The ful
 ## 전산인의 화장실, page 86
 
 Restored the introduction and all 23 humorous glossary entries. The definition for 향상되고 진보된 continues from the foot of the left column to the head of the right. The [article receipt](0026.json) records a match across 112 files in two independent exports.
+
+## 쉬운 베이직(2) : FOR∼NEXT, pages 74–76
+
+Restored the four worked examples, loop diagram and the IBM PC, MSX and Applesoft birthday programs with their annotations. All 52 numbered program lines are present in the listing download. Example 1 retains the printed caption’s count of three and both programs’ count of five. The [article receipt](0008.json) records a match across 307 files in two independent exports.
