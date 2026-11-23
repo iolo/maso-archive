@@ -67,3 +67,7 @@ Restored all ten numbered BASIC examples, their printed output, three diagrams a
 ## 국내 프린터 시장동향, pages 72–76
 
 Restored the five manufacturer profiles, the pin-count sales table, the technology partnerships and all 18 product columns in the two-page specifications. The article and table give different speeds for PRT-5800/5850. The end of the glossary above the page 72 title belongs to the preceding article. The [article receipt](0003.json) records a match across 137 files in two independent exports.
+
+## 편집자 노트, page 15
+
+Read all six paragraphs, the printer feature introduction and the list of programs in the final paragraph. The photograph is credited to 남주환. The [supplementary receipt](unlisted-015.json) pins the transcription and original scan.
