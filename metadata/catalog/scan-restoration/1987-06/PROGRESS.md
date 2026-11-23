@@ -27,3 +27,7 @@ Located all 39 article bodies across the 244 numbered scans. Page 72 carries the
 ## 게시판·디버깅 룸, page 182
 
 Restored the bulletin, the Apple and MSX disk menus and two May errata, including the byte CD at 9735H. The left classified column has its own article owner; the lower-right OA book advertisement is mapped separately. The [article receipt](0030.json) records a match across 37 files in two independent exports.
+
+## 마이크로 소프트웨어를 정기구독 하시려면 이렇게 하십시오, page 190
+
+The three columns below the reader quiz give the subscription benefits, giro and postal payment instructions, rates and overseas contact. The [supplementary receipt](unlisted-190.json) pins the transcription and original scan.
