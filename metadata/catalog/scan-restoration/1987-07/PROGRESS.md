@@ -33,3 +33,7 @@ Restored both sides of the reader questionnaire, including the editorial letter,
 ## Cover-to-cover source location survey
 
 Reviewed all 240 numbered scans on 20 sheets. Located body material for 40 of the 41 paginated entries. The PS/2 feature resumes on page 142, the foreign-PC feature on 187 and the ONERR listing on 238. Foldout source 89 contains both the character chart and the shopping directory’s product index. The supplied page 239 carries subscription instructions and the national distributor list. The printed contents is the only located evidence for 유럽에서 본 컴퓨터 이용. [Source location survey](source-location-survey.json)
+
+## 유럽에서 본 컴퓨터 이용, contents page 9
+
+Preserved the printed contents entry and its reference to page 239. The article remains partial because its body could not be located in the supplied volume. The [article receipt](0045.json) records a match across 12 files in two independent exports.

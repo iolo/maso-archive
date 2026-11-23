@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-07/packages/whole-issue/0045.json",
+    "sha256": "01fc7937a7e84ce59dc72172c48f44e040b3cf4ebed2a6a77fe8382b88dd7605",
+    "bytes": 2643
+  },
+  "title": "유럽에서 본 컴퓨터 이용",
+  "toc_entry_id": "maso-1987-07-toc-0045",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0045/map.json",
+    "sha256": "853a20da9154e0d2ce1d97f28dec1539e76338c5a314f97c1b8a739f8cce2808",
+    "bytes": 2354
+  },
+  "reading": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0045/reading.json",
+    "sha256": "05cdcd39fd75eb845e9d5b44fef360c8168c17d4d836ac810efc6fd843c124ac",
+    "bytes": 675
+  },
+  "native_manifest_sha256": "99c484c17dbdf64e67542eae7ebd6f3a08233317d8757cc15b5e5fe9c4c4989e",
+  "independent_matching_files": 12
+}
