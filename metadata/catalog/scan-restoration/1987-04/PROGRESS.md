@@ -50,4 +50,4 @@ The drawing shows a musician facing rows of computers. Its credit names the Janu
 
 ## 럭키금성 그룹 정보통신 부문 통합, 이전, page 131
 
-The notice occupies the shaded panel below the MSX listing. Compared its three office addresses, eight departmental and main telephone numbers, product groups and training-center map. The [supplementary receipt](unlisted-131.json) pins the transcription and original scan.
+The notice occupies the shaded panel below the MSX listing. Compared its three office addresses, six department numbers and three main telephone entries, product groups and training-center map. The [supplementary receipt](unlisted-131.json) pins the transcription and original scan.
