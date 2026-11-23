@@ -415,3 +415,7 @@ Restored the reader feedback questions, three-publication subscription form, pay
 ## BYTE전자 · COMPUTER 전산소모품 · 수리 & 중고, page 188
 
 Restored BYTE Electronics’ retail and repair shop notice under the Edlin lesson, including both shop addresses and the installment offer. [Page record](unlisted-188.json)
+
+## 쉬운 MS-DOS, pages 182–188
+
+The seven-page Edlin lesson includes the editing transcript, keyboard functions, buffer diagrams and command examples. The listing download matches the reviewed command blocks. The [article receipt](0016.json) records a match across 308 files in two independent exports.

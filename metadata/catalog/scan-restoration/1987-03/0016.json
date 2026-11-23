@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-03/packages/whole-issue/0016.json",
+    "sha256": "e61444a0dcf8b5d63e867a9513b31ae8aae3f7f4e3c5cf195455540f2c624203",
+    "bytes": 70412
+  },
+  "title": "쉬운 MS-DOS",
+  "toc_entry_id": "maso-1987-03-toc-0016",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0016/map.json",
+    "sha256": "48775c09a080532391c97e859577ef79b60d88aa64e8c6ec5a3cf046201cb6b8",
+    "bytes": 41092
+  },
+  "reading": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0016/reading.json",
+    "sha256": "6a77f258741d91ceef5560064f8cfc5c80ac96a0c0b1326dec4e4532979213d2",
+    "bytes": 65848
+  },
+  "native_manifest_sha256": "db9529e83df19da97581ca8f048e1cf9854062471db9dc8e02e009eaab279fae",
+  "independent_matching_files": 308,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "cef165191d3f888913d406624ca3d3fdf701d9d9cd92cc632fbee2c65728e167",
+    "bytes": 1320
+  }
+}
