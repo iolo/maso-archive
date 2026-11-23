@@ -195,3 +195,7 @@ Restored the advertisements for 실리콘 밸리의 열풍 and 실무 OA alongsi
 ## 기계어로의 초대(7) : BIOS의 사용법, pages 82–85
 
 Restored Jeong Chan-yong’s four BIOS exercises and all four addressed Z80 listings. The object bytes run continuously from $D000 in each listing, across 36, 53, 57 and 51 bytes respectively. The three stored messages decode to the printed seventeen characters. The two book panels on page 85 have a separate source record. The [article receipt](0010.json) records a match across 202 files in two independent exports.
+
+## 과월호가 바닥나고 있습니다., page 96
+
+Restored the back-volume order notice. It points readers to the November 1985 supplement and February 1986 article index. The separate reference to April in the paragraph above belongs to the Turbo Prolog lesson. [Page record](unlisted-096.json)
