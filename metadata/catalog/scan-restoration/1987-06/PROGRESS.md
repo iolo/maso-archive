@@ -395,3 +395,7 @@ Restored all seven figures in the Beagle Bros review. Tokenizing the LINE.SPLITT
 ## 스프레드시트 : 실무자를 위한 123활용(7), pages 124–129
 
 Restored the four worksheet examples, the five Release 1A and 2.0 command pairs and the separate keypad macro. The worksheet transcriptions retain the empty cell in figure 3 and the illustrated countdown with TEST, BLANK and TOTAL in figure 4. The keypad sidebar uses a forward slash before its branch target in print. The [article receipt](0021.json) records a match across 217 files in two independent exports.
+
+## 머린 어셈블러용 램디스크, pages 198–202
+
+Restored both memory maps and all 382 numbered lines of the Merlin RAM-disk listing. Reassembling the source matched the separately keyed object column and the checked download across all 702 bytes at $8000–$82BD, including the zero at END. The byte count also agrees with the printed BSAVE length of $2BE. The [article receipt](0041.json) records a match across 143 files in two independent exports.
