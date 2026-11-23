@@ -23,3 +23,7 @@ Restored the inaugural readers’ quiz, prize and deadline, Nashua diskette phot
 ## Cover-to-cover page survey
 
 Located all 39 article bodies across the 244 numbered scans. Page 72 carries the end of the printer glossary and the beginning of the market report. The classified column continues on page 182 beside the bulletin, errata and a book advertisement. The [page survey](source-location-survey.json) also locates supplementary pages and shared panels, including the separate ten-book Apple reference guide below the MAD80 dump on page 158.
+
+## 게시판·디버깅 룸, page 182
+
+Restored the bulletin, the Apple and MSX disk menus and two May errata, including the byte CD at 9735H. The left classified column has its own article owner; the lower-right OA book advertisement is mapped separately. The [article receipt](0030.json) records a match across 37 files in two independent exports.
