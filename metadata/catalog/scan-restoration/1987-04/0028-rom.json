@@ -1,0 +1,13 @@
+{
+  "volume": "1987-04",
+  "step": "Apple keyboard listing 3",
+  "evidence": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0028/review/rom-dump.json",
+    "sha256": "e44bb1179df3af6317dc0a3498e93e82d73a58907cc224e046f32525e0ea8c65",
+    "bytes": 15058
+  },
+  "machine_data_sha256": "a12342c057b773702411409f9dde96225063b3e602163dcecb9ed436261410b8",
+  "bytes": 4096,
+  "printed_rows": 196,
+  "bytes_from_unprinted_zero_rows": 960
+}

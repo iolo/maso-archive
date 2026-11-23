@@ -389,3 +389,7 @@ The 55 supplementary page receipts match the page survey and pass source-image, 
 ## 프로그램 공장 : 프로그래밍과 디버깅, pages 190–199
 
 Restored the numerical examples, parameter-passing diagrams, BASIC unit-fraction program and both printed heapsorts. The author reports the erroneous order 2 3 1 4 5 for the Fortran version and asks readers to examine the argument passing. The text preserves the conflicting actual/formal argument labels and the printed arithmetic result on page 191. Both unit-fraction identities check exactly. The [article receipt](0027.json) records a match across 297 files in two independent exports.
+
+## 완벽한 애플 키보드를 향하여, ROM listing on pages 206–208
+
+Transcribed the 196 printed rows of listing 3. The explicit zero-fill instruction on page 207 supplies the other 960 bytes of the 4,096-byte keyboard ROM. A scan-glyph comparison exposed differences between similar key tables, including the two $70 bytes after the last displayed key. The [listing receipt](0028-rom.json) pins the page regions, transcription and reconstructed byte checksum. The article package remains in progress.
