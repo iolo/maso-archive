@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-07/packages/whole-issue/0042.json",
+    "sha256": "35b623fe069162a911ef636ab809ce846a997299db4b2e669f5649aae6468b1e",
+    "bytes": 9648
+  },
+  "title": "마이크로소프트웨어의 리스트 출력은 이렇게",
+  "toc_entry_id": "maso-1987-07-toc-0042",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0042/map.json",
+    "sha256": "a5d8d6755c8c2a734e52cd3f82c590d815aca7ffbf7c924ada3f21dafe9246af",
+    "bytes": 5832
+  },
+  "reading": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0042/reading.json",
+    "sha256": "d59967a29f1393cad213c1835fc7fcebc84c61041ebb28f6752484b8cafb6585",
+    "bytes": 5030
+  },
+  "native_manifest_sha256": "8ef8ed4d01e48d7b0edb1adae4240f6aa15c149381bf6d16f08c7804fa33b5ea",
+  "independent_matching_files": 46,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "07953e3f173e118042cb3a5daa0bf700d6c13497a970dce77fdc28fd21956427",
+    "bytes": 99
+  }
+}

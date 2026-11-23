@@ -13,3 +13,7 @@ Checked the July masthead, date, price, Hangul-card feature and spine against th
 ## Printed contents on page 9
 
 Read all three columns, including the news entries continued at the top of the center column. All 49 catalog identities map to printed entries. The 41 printed starting folios agree with the catalog. Eight unpaginated departments have separate heading records. The imprint dates this volume to July 1, 1987 and gives serial 45. [Contents receipt](contents-page.json) · [Heading receipts](headings.json)
+
+## 마이크로소프트웨어의 리스트 출력은 이렇게, page 49
+
+Restored the lower-panel column on printing the magazine’s listings. Checked both Apple control sequences and the two printed examples of letter quality. The MSX dump above has a separate article owner. The [article receipt](0042.json) records a match across 46 files in two independent exports.
