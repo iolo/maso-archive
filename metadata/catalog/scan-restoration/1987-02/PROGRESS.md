@@ -203,3 +203,7 @@ Restored the lower-page advertisement for three 16-bit computers, including both
 ## 테크닉 : MSX 고속 스프라이트, pages 153–154
 
 Restored the sprite attribute diagrams, four video-memory writes and two 17-line BASIC timing examples. List 2 preserves the displaced address on the continuation of line 70. Verified each program contains all 32 sprite pattern bytes. The [article receipt](0027.json) records a match across 91 files in two independent exports.
+
+## 컴퓨터 교육 : 교육용 프로그램의 활용, pages 155–159
+
+Restored the student and teacher MSX BASIC listings, four figures and the retrospective. Joined the split record length on line 1090 and the end of the printer loop on line 3100. Figure 3 gives the name field five bytes, while the program assigns it fifteen. Page 160 already has a separate advertisement record. The [article receipt](0028.json) records a match across 85 files in two independent exports.

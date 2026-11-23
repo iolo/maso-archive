@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-02/packages/whole-issue/0028.json",
+    "sha256": "7b30f2c9e3446e4178b10dd9829f1c006ce62f38bcbb101145837ba914e01466",
+    "bytes": 20144
+  },
+  "title": "컴퓨터 교육 : 교육용 프로그램의 활용",
+  "toc_entry_id": "maso-1987-02-toc-0028",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0028/map.json",
+    "sha256": "97ce66539a616aeb96261bd53563bbfd7e0c2627c6644d66191e9398c5d9de7b",
+    "bytes": 13592
+  },
+  "reading": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0028/reading.json",
+    "sha256": "920001006ebe7b2966a6cd0e691395c0204c92d1f5299b586d6339e21c737ce7",
+    "bytes": 28797
+  },
+  "native_manifest_sha256": "63ed0ab2b92584a4c5f015dd6086a05c042b8fd7ecd3a2329558c6185f72c1b3",
+  "independent_matching_files": 85,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "09c83699c0e4c45ebb2a477065bc7b93849647e7f01dca606446fcb4b251135c",
+    "bytes": 6537
+  }
+}
