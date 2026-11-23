@@ -367,3 +367,7 @@ Reviewed both computer specifications, the institutional delivery list, the club
 ## 글방컴퓨터 집현전 S/W회원안내, page 18
 
 Reviewed the dealer contacts, club membership and training notices, new releases and all four software catalogue columns. The catalogue continues on page 19. Stock numbers, printed spellings, sheet counts and manual flags are retained, including blank cells. The [supplementary receipt](unlisted-018.json) pins the transcription and original scan.
+
+## Supplementary page verification
+
+Verified all 62 June supplementary records together against their pinned source images and evidence files, including normalized region bounds and source indices. The software catalogue contains 278 stock rows on page 18 and 202 on page 19. The volume currently has independently matching exports for 26 of its 39 articles. Thirteen articles and whole-volume verification remain.
