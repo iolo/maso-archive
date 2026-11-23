@@ -347,3 +347,7 @@ Restored Daeun’s computing dictionary advertisement and its 24-book catalogue,
 ## 크라운版 IBM PC 베스트셀러 · APPLEⅡ, page 134
 
 Restored Crown Publishing’s two catalogue sections, including book descriptions, prices, authors and page counts where printed. [Page record](unlisted-134.json)
+
+## 도서출판 성안당 발행 컴퓨터도서안내, page 136
+
+Restored Seongandang’s 24-book catalogue, with the original descriptions, credits, prices and ordering information. [Page record](unlisted-136.json)
