@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-06/packages/whole-issue/0003.json",
+    "sha256": "61b2035a59430264f5d06bfbd0c14fd106cc1ee9b1a9b8cfedd4c2f400e75fee",
+    "bytes": 32719
+  },
+  "title": "국내 프린터 시장동향",
+  "toc_entry_id": "maso-1987-06-toc-0003",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0003/map.json",
+    "sha256": "2adab6d6d376f97eb681578207a45287aa288d34ad9160223f1c3c15a811d924",
+    "bytes": 18737
+  },
+  "reading": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0003/reading.json",
+    "sha256": "2383c5127fdc8f8be9c10d0c28654bb671cac43cc68f8445e1b4b1f2cd8fab80",
+    "bytes": 50186
+  },
+  "native_manifest_sha256": "cf01abbe9b48df1cb2943f0c859fd402a3c925ea1123cf754556c87552adb177",
+  "independent_matching_files": 137
+}

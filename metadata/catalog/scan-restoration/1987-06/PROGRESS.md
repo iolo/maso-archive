@@ -63,3 +63,7 @@ Restored the comparison of printer modes, hard-copy utilities and desktop publis
 ## 프린터 활용의 열쇠 제어코드, pages 81–85
 
 Restored all ten numbered BASIC examples, their printed output, three diagrams and the explanatory text. The listing download matches all 36 numbered statements. Listings 5, 7 and 8 retain their printed punctuation. The [article receipt](0006.json) records a match across 260 files in two independent exports.
+
+## 국내 프린터 시장동향, pages 72–76
+
+Restored the five manufacturer profiles, the pin-count sales table, the technology partnerships and all 18 product columns in the two-page specifications. The article and table give different speeds for PRT-5800/5850. The end of the glossary above the page 72 title belongs to the preceding article. The [article receipt](0003.json) records a match across 137 files in two independent exports.
