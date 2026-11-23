@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-02/packages/whole-issue/0034.json",
+    "sha256": "98e8092200e4b40249641e25173cab2e0facaf995e17e23af78e7525b7c6b13c",
+    "bytes": 23686
+  },
+  "title": "취재 : 소프트웨어를 찾아서(2) : 우리 워드프로세서 소프트웨어의 현황",
+  "toc_entry_id": "maso-1987-02-toc-0034",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0034/map.json",
+    "sha256": "48ef5ac93a0dc512461824a84d2b2f11bf07f4268edc1f564a6f271788133ce6",
+    "bytes": 19418
+  },
+  "reading": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0034/reading.json",
+    "sha256": "9a1aa6adcffddc1b8acd8ad913fcd86d50438a706d93d13caad9ae5d79b125e2",
+    "bytes": 72911
+  },
+  "native_manifest_sha256": "25f7749bff3e19fb1c28ba721f70f2b049595be638e11ad1115e93a39ecc3cb0",
+  "independent_matching_files": 107
+}

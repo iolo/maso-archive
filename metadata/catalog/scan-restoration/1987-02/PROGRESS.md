@@ -231,3 +231,7 @@ Restored the comparison of indexing in dBASE III, R:BASE 5000 and Informix 3.3. 
 ## 워드 프로세서 : 아웃트라인 프로세서, pages 190–192
 
 Restored the outline processor survey and its eleven figures. The examples preserve the sample document hierarchy, baseball outline and the Ready screen as printed. Page 193 is accounted for separately as advertising. The [article receipt](0033.json) records a match across 87 files in two independent exports.
+
+## 취재 : 소프트웨어를 찾아서(2) : 우리 워드프로세서 소프트웨어의 현황, pages 194–200
+
+Restored the interviews, screen photographs and the eight-product comparison on pages 198–200. The matrix includes the individual capability marks and preserves two offset marks in the notes. Pages 201–203 are separately documented advertisements. The [article receipt](0034.json) records a match across 107 files in two independent exports.
