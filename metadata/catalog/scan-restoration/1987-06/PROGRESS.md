@@ -83,3 +83,7 @@ The upper call invites calculator programs. The lower call requests the principl
 ## 社告 · 인재모집, page 203
 
 Read the publisher’s recruitment notice, its qualifications, the June 20 deadline and the company profile listing the founding organizations and three publishing activities. The [supplementary receipt](unlisted-203.json) pins the transcription and original scan.
+
+## 프린터의 종류, pages 66–72
+
+Restored all six labeled mechanism diagrams, the two tables and the five-part printer selection glossary. The final glossary column ends above the next article on page 72. All six entries in the June printer feature now have independently verified exports. The [article receipt](0002.json) records a match across 184 files in two independent exports.

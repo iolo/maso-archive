@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-06/packages/whole-issue/0002.json",
+    "sha256": "120ed43ea874b9fe9881881fd9846b955fc022b59dff3a31d781c079d985fab4",
+    "bytes": 42733
+  },
+  "title": "프린터의 종류",
+  "toc_entry_id": "maso-1987-06-toc-0002",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0002/map.json",
+    "sha256": "7acf62b4548b1427cd8da750fde3b2f73d9fe1be9789259ddcf46d8672bcc150",
+    "bytes": 26196
+  },
+  "reading": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0002/reading.json",
+    "sha256": "60dd2a19c16aed3296b77e3e7e8cdf78c53d4cbf320e564d643367f1d33fa722",
+    "bytes": 56953
+  },
+  "native_manifest_sha256": "1180ebc7e32e561c9d3c86b8a1e5af02671d1f757d0d68d392baa2e68d52215c",
+  "independent_matching_files": 184
+}
