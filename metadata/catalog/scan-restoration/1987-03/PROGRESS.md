@@ -451,3 +451,7 @@ Restored the HEAD hardware and software notice and the journal subscription adve
 ## 마이크로소프트웨어 프로그램 디스켓(애플용), page 72
 
 Restored the Apple diskette catalogue, with the 1984–1986 education, business and games lists, CP/M collection and nine separately priced packages. [Page record](unlisted-072.json)
+
+## 과월호 디스켓을 판매합니다 · MSX용 프로그램 디스켓, page 73
+
+Transcribed the five Apple utility columns, all three MSX lists and the ordering details. [Page record](unlisted-073.json)
