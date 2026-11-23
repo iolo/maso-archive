@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-03/packages/whole-issue/0024.json",
+    "sha256": "87d48d4f63e8ea2ed38e8144d3854cae89076f7ba0aa3dc1118fa11b0caf9441",
+    "bytes": 60938
+  },
+  "title": "MSX터보 섹터 에디터",
+  "toc_entry_id": "maso-1987-03-toc-0024",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0024/map.json",
+    "sha256": "b3c52c6f9a586645f18c8de362f1d3e152b596a912896ab1c1b4ca8d582805d5",
+    "bytes": 37304
+  },
+  "reading": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0024/reading.json",
+    "sha256": "22b7e31a90c655d4dde62aeecbcad433d6ea7bd192cd8b4303325558b35fd9d7",
+    "bytes": 89287
+  },
+  "native_manifest_sha256": "e7f39b146e5dbb443115c9724e8a654e05fe56efd6c40d9b7e8231262903a729",
+  "independent_matching_files": 259,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "6763d29182406b19ece003fca0a5c6b92b7d7312cb3c9b5892b6202b0ced1db9",
+    "bytes": 15297
+  }
+}

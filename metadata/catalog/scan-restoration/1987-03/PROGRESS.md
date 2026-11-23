@@ -505,3 +505,7 @@ Checked the 51 supplementary transcriptions and the printed contents against the
 ## CP/M에서 임의의 섹터를 읽고 쓰려면, pages 213–225
 
 The five numbered listings cover the BIOS vectors, sector access, directory display and the UCSD text-transfer program. Both sector-order tables and all 256 bytes in the printed directory example were checked. The [article receipt](0022.json) records a match across 367 files in two independent exports.
+
+## MSX터보 섹터 에디터, pages 228–239
+
+Both sideways Pascal listings, both short examples and figures 2–9 were transcribed. The program continues through the upper panel first on page 236. The article is partial because the cited main-menu figure is absent. Figures 8 and 9 retain their printed captions and screens. The [article receipt](0024.json) records a match across 259 files in two independent exports.
