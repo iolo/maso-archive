@@ -1,0 +1,24 @@
+{
+  "article": {
+    "path": "archive/scans/1987-03/packages/whole-issue/0026.json",
+    "sha256": "fd61796a047ff3efff225c941a0ed4c4286af6cfee078b252bace1a9e881d5dc",
+    "bytes": 24837
+  },
+  "title": "전산인의 화장실",
+  "toc_entry_id": "maso-1987-03-toc-0026",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0026/map.json",
+    "sha256": "d8e2c92970149e6571bfe24ae1785eb8d12e02e26876c3e688e1472495e875ec",
+    "bytes": 13232
+  },
+  "reading": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0026/reading.json",
+    "sha256": "9f50b31e8037a5cd45c5f323724463c9b5df4d0b46d2316394a37299279c0e2e",
+    "bytes": 9748
+  },
+  "native_manifest_sha256": "2529d917acc553f3431a5f520f728b0bdc465d9dacbe03644dc265609dffa1e4",
+  "independent_matching_files": 112,
+  "verified_glossary_entries": 23
+}

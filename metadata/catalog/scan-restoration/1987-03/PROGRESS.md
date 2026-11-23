@@ -171,3 +171,7 @@ Restored Jang Seok-won’s text hardcopy utility. All 45 loader bytes match the 
 ## 각 기종별 장려상 수상작, pages 50–69
 
 Restored all 20 honorable mentions, five for each of the four computers. The full article preserves every source region from the individually reviewed entries. The listing download was checked against those entries, including the distinct disk and tape versions and the marked control characters. The [article receipt](0005.json) records a match across 902 files in two independent exports.
+
+## 전산인의 화장실, page 86
+
+Restored the introduction and all 23 humorous glossary entries. The definition for 향상되고 진보된 continues from the foot of the left column to the head of the right. The [article receipt](0026.json) records a match across 112 files in two independent exports.
