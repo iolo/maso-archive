@@ -247,3 +247,7 @@ Restored all eight sections of Sim Gyu-seok’s FDT article. Checked the 231 reg
 ## 컴퓨터는 꼭 비교해 보시고 선택하십시오. (1/2), page 10
 
 Restored the left half of Soft Village’s comparison, including the six model-specific feature lists, learning software and discount coupon. [Page record](unlisted-010.json)
+
+## 컴퓨터는 꼭 비교해 보시고 선택하십시오. (2/2), page 11
+
+Restored the other six product panels, including the Corona’s printed 20 MB FDD claim, and the two branch maps. [Page record](unlisted-011.json)
