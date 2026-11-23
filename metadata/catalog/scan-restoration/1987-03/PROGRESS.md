@@ -190,4 +190,8 @@ Restored all four paragraphs of the unlisted editor’s note about contest submi
 
 ## 정보시대의 책 · 정보시대의 책들, page 85
 
-Restored the advertisements for 실리콘 밸리의 열풍 and 실무 OA alongside the BIOS lesson. The eight source regions preserve both covers, headings and body copy. The first cover’s smallest type is marked for review. [Page record](unlisted-085.json)
+Restored the advertisements for 실리콘 밸리의 열풍 and 실무 OA alongside the BIOS lesson. The nine source regions preserve both covers, headings and body copy. The first cover’s smallest type is marked for review. [Page record](unlisted-085.json)
+
+## 기계어로의 초대(7) : BIOS의 사용법, pages 82–85
+
+Restored Jeong Chan-yong’s four BIOS exercises and all four addressed Z80 listings. The object bytes run continuously from $D000 in each listing, across 36, 53, 57 and 51 bytes respectively. The three stored messages decode to the printed seventeen characters. The two book panels on page 85 have a separate source record. The [article receipt](0010.json) records a match across 202 files in two independent exports.

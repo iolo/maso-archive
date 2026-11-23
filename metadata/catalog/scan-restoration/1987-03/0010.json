@@ -1,0 +1,34 @@
+{
+  "article": {
+    "path": "archive/scans/1987-03/packages/whole-issue/0010.json",
+    "sha256": "3056f1af3a45d3ee4c88ab65332680ac04af051489e9740f3c9c8515d817cdf4",
+    "bytes": 46052
+  },
+  "title": "기계어로의 초대(7) : BIOS의 사용법",
+  "toc_entry_id": "maso-1987-03-toc-0010",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0010/map.json",
+    "sha256": "9e1cfefe7dff8cd2340bb2546861e44dd4b45b5fb4a64af7012c47909d290797",
+    "bytes": 23790
+  },
+  "reading": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0010/reading.json",
+    "sha256": "acbb2512834578add0e2f995e767cc8e540a2fb87987f5674da3599e684ed578",
+    "bytes": 38245
+  },
+  "native_manifest_sha256": "ede288664f70ef7cf3e3a04e965c8f9c2008d25bfaf30335bc712625548735bc",
+  "independent_matching_files": 202,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "c25046beae58a093fedad2123b3cb92051e952e4dd62301e90d2afadf6f62b3f",
+    "bytes": 4615
+  },
+  "verified_object_bytes_by_listing": [
+    36,
+    53,
+    57,
+    51
+  ]
+}
