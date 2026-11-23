@@ -21,3 +21,7 @@ Restored the lower-panel column on printing the magazine’s listings. Checked b
 ## 여성 프로그래머, page 187
 
 Restored the interview with programmer 고은성, including her career change, customs-refund software work and portrait. The upper panel continues the foreign-PC article from page 88. The [article receipt](0044.json) records a match across 29 files in two independent exports.
+
+## 애독자 퀴즈, page 174
+
+Checked the June answer, the five prize winners and the four blank squares in the July question. The printed deadline is July 15. The [article receipt](0033.json) records a match across 37 files in two independent exports.
