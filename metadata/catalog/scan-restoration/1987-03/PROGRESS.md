@@ -435,3 +435,7 @@ Transcribed the seven dated sections for 1981 through 1987 and their photo capti
 ## 글방 컴퓨터 · 집현전 新 S/W 140選, page 22
 
 Transcribed all 136 numbered products, including the jump from 90 to 100, the catalogue key and membership notices. [Page record](unlisted-022.json)
+
+## 글방 컴퓨터 TURBO-AT 特価187만원, page 23
+
+Restored the XT and AT configurations, twelve options, the RATS seminar and all seven delivery references. [Page record](unlisted-023.json)
