@@ -239,3 +239,7 @@ Read the DOS command options article and its full ANSI.SYS control-code table on
 ## 정보시대의 책들 · 실무 OA, page 106
 
 The boxed book and blurb at lower right follow the final batch-file transcript. The reference geometry preserves this occurrence independently of the larger advertisement on page 182. The [supplementary receipt](unlisted-106.json) pins the transcription and original scan.
+
+## 쉬운 MS-DOS(11) 배치파일, pages 102–106
+
+Read the Edlin sessions and the successive ARCHIVE.BAT versions, including the wildcard limitation and the final example. The book advertisement on page 106 is recorded separately. The [article receipt](0017.json) records a match across 465 files in two independent exports.
