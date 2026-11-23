@@ -59,3 +59,7 @@ Restored Kim Seong-uk’s relocator, its three-stage monitor example and all 60 
 ## Ranked contest entry 7 of 12, 체커, pages 38–39
 
 Restored Choi Gyeong-sik’s condition checker, its five-line BASIC example and all 56 assembler source lines. The loader pairs its last printed digit with the BASIC line terminator to generate RTS. All 71 executable bytes match the listing. The monitor initializer gives A4 as $D000, while the source comment prints $0000. [Entry verification](0004-07-checker.json)
+
+## Ranked contest entry 8 of 12, 핸드어셈블 사전, pages 40–41
+
+Restored Park Mun-seo’s assembler dictionary, both diagrams, three sets of eight LDA addressing examples and all 35 source lines. The BASIC loader and the pointer diagram agree on $AA71. Two of the 46 object bytes in the assembler listing give the pointer bytes in the opposite order. [Entry verification](0004-08-hand-assembler.json)
