@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-03/packages/whole-issue/0011.json",
+    "sha256": "0880320933a8af0c17b8ccbac63e693cdb5d01644be4a9b333703d23c1b3faa9",
+    "bytes": 137709
+  },
+  "title": "터보 프롤로그(8) : 터보 프롤로그의 특수 기능",
+  "toc_entry_id": "maso-1987-03-toc-0011",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0011/map.json",
+    "sha256": "2da5667da460c4affbdfa6448b81340cdd4ee3db706d91fa59e131440d685afb",
+    "bytes": 84048
+  },
+  "reading": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0011/reading.json",
+    "sha256": "90a3ea20f72bb06118de1c389d6a6cb6aa2f320b82f9b3dbeb7e08adcceaf696",
+    "bytes": 106645
+  },
+  "native_manifest_sha256": "adc43a3e9b2872ed133a3318b583f2d68c8cfb7a1b5026c01b8250effbb372e2",
+  "independent_matching_files": 601,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "66896f1853cc3dd22a64552836902d6f744399e67059a490973f539d64a1ab6a",
+    "bytes": 2323
+  }
+}
