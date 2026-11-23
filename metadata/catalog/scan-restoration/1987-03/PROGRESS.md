@@ -351,3 +351,7 @@ Restored Crown Publishing’s two catalogue sections, including book description
 ## 도서출판 성안당 발행 컴퓨터도서안내, page 136
 
 Restored Seongandang’s 24-book catalogue, with the original descriptions, credits, prices and ordering information. [Page record](unlisted-136.json)
+
+## 광화문 O/A시스템 · 취급품목, page 150
+
+Restored the first half of the Gwanghwamun O/A System spread, including the PC-8000 and PC-16000 model names and the offer to develop business software. [Page record](unlisted-150.json)
