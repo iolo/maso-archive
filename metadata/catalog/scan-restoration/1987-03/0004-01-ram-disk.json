@@ -1,0 +1,23 @@
+{
+  "entry": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/contest-entries/0004/01-ram-disk.json",
+    "sha256": "178ae8313000d87bf9ce17805357cf243889cf061e6e723f7ea36ab0378eefae",
+    "bytes": 16628
+  },
+  "article": "0004",
+  "pages": [
+    24,
+    25,
+    26
+  ],
+  "machine": "IQ-1000",
+  "rank": 1,
+  "dump_rows_checked": 32,
+  "dump_bytes_checked": 256,
+  "matching_row_checksums": 32,
+  "assembly_line_range": [
+    1000,
+    2490
+  ],
+  "assembly_lines_checked": 150
+}

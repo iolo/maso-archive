@@ -31,3 +31,7 @@ Transcribed the entrant, title and category on all 418 printed rows. The four ma
 ## 애독자 설문자 당첨자 발표, pages 70–71
 
 Restored the reader prize announcement, the prize tables and their sponsors, and the March collection and mailing dates. The printed introduction announces 100 winners. The [article receipt](0006.json) records a match across 108 files in two independent exports.
+
+## Ranked contest entry 1 of 12, 램 디스크, pages 24–26
+
+Restored Kim Jeong-hwan’s IQ-1000 RAM disk entry, including its memory diagram, operating instructions and assembly annotations. The [entry receipt](0004-01-ram-disk.json) records 150 numbered assembly lines and 256 dump bytes. Each of the 32 eight-byte sums agrees with print. The opening screen preserves the MSX-specific glyphs as a figure.
