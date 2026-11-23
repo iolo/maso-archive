@@ -1,0 +1,20 @@
+{
+  "entry": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/contest-entries/0005/05-line-recall.json",
+    "sha256": "83b2aa5ed212a894bf573fc56b1d4f450b8dbcdb27f456ae83a70e851c8451c4",
+    "bytes": 6846
+  },
+  "article": "0005",
+  "pages": [
+    54
+  ],
+  "machine": "IQ-1000",
+  "rank": "honorable mention",
+  "loader_bytes": 85,
+  "numbered_source_lines": 45,
+  "bios_entries_described": 3,
+  "printed_operand_discrepancies": [
+    150,
+    170
+  ]
+}

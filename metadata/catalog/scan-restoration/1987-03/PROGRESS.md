@@ -99,3 +99,7 @@ Restored Lee Won-seok’s MSX listing search and its 232-byte dump. All 29 row c
 ## Honorable mention 4 of 20, 한글·CAPS, page 53
 
 Restored Kim Seok-gon’s Hangul display-mode switch and both logic tables. All 28 bytes of the BASIC loader match the annotated Z80 source. The final NAND row has an empty input cell in print, which the transcription preserves. [Entry verification](0005-04-hangul-caps.json)
+
+## Honorable mention 5 of 20, 편타, page 54
+
+Restored Kim Cheol-su’s MSX line-recall utility, its 45-line assembly source and all three BIOS descriptions. Two instructions in the printed source name H as the register. Both corresponding opcodes in the 85-byte loader store HL. [Entry verification](0005-05-line-recall.json)
