@@ -195,3 +195,7 @@ Read the complete utility disk offer, the ten program and documentation entries,
 ## 영수증·의뢰서·도서대금통지서, page 241
 
 Read all three detachable giro panels from left to right, including the MICR payment number, publication choices and bank-use fields. The [supplementary receipt](unlisted-241.json) pins the transcription and original scan.
+
+## 독자가 정보시대에 하시고 싶은 말씀, page 242
+
+Transcribed the reverse of the giro form, annual prices, tax invoice fields and publisher statement. The shareholder list is partial because the lower edge of the supplied scan cuts through it. The [supplementary receipt](unlisted-242.json) pins the transcription and original scan.
