@@ -303,3 +303,7 @@ Verified the 58-byte line-number routine and the 34-byte delimiter scanner again
 ## NASHUA DISKETTES, page 10
 
 The four product categories, importer and four dealer contacts are visible in the full-page Nashua advertisement. The [supplementary receipt](unlisted-010.json) pins the transcription and original scan.
+
+## KPC 한국퍼스컴랜드 OPEN 특별판매, page 11
+
+Checked all three component prices and the separately printed total and sale price. The lower panel also gives the branch hours, map and phone numbers. The [supplementary receipt](unlisted-011.json) pins the transcription and original scan.
