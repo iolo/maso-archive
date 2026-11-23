@@ -497,3 +497,7 @@ Restored the two MS-DOS book notices beside the article figures. [Page record](u
 ## 주식회사 씨스템코리아 이전안내, page 239
 
 Restored the System Korea relocation notice and the labeled Yeouido street map beneath the final MSX source panel. [Page record](unlisted-239.json)
+
+## Supplementary source accounting for March 1987
+
+Checked the 51 supplementary transcriptions and the printed contents against the source survey. The [dispositions receipt](unlisted-dispositions.json) identifies 37 full pages outside article packages, 15 pages shared with an article or its title evidence, and six paired advertisements or forms. Article and cover-to-cover rebuild verification is recorded separately.
