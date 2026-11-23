@@ -399,3 +399,7 @@ Restored the four worksheet examples, the five Release 1A and 2.0 command pairs 
 ## 머린 어셈블러용 램디스크, pages 198–202
 
 Restored both memory maps and all 382 numbered lines of the Merlin RAM-disk listing. Reassembling the source matched the separately keyed object column and the checked download across all 702 bytes at $8000–$82BD, including the zero at END. The byte count also agrees with the printed BSAVE length of $2BE. The [article receipt](0041.json) records a match across 143 files in two independent exports.
+
+## 배치파일에 힘을, pages 108–113
+
+The CHECK.COM loader preserves all 135 DATA rows. Decoding the exported listing reproduced 1,080 bytes, matched every printed row checksum and matched the printed total of 113,280. The [article receipt](0037.json) records a match across 257 files in two independent exports.

@@ -1,0 +1,34 @@
+{
+  "article": {
+    "path": "archive/scans/1987-06/packages/whole-issue/0037.json",
+    "sha256": "91724a2ddf4143656f806c9172d73418b612f66243b90d5a8610df4b252ac9dc",
+    "bytes": 58918
+  },
+  "title": "배치파일에 힘을",
+  "toc_entry_id": "maso-1987-06-toc-0037",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0037/map.json",
+    "sha256": "17819000d2eb056e0a52a494f5df1ab3db83e9103222c4f97963ae0657d8e4ee",
+    "bytes": 33521
+  },
+  "reading": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0037/reading.json",
+    "sha256": "c082a3cca35b80b8c67b314f4bcf085e6c8735553498435872f482e40ba5c112",
+    "bytes": 52839
+  },
+  "native_manifest_sha256": "fd899a66b3278bac4f81861383c2f9ec5f60ba28907052b9179a7553e831f61c",
+  "independent_matching_files": 257,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "1dce0bceb4126fab633ab2ff298d375ebf6c2033051551ef2eb315461a3fa21f",
+    "bytes": 8897
+  },
+  "loader_verification": {
+    "checked_data_rows": 135,
+    "decoded_bytes": 1080,
+    "sum": 113280,
+    "sha256": "98467b1f37313f58709d081e1987ac049916c8920fe65c052249317684846a35"
+  }
+}
