@@ -71,3 +71,7 @@ Restored the five manufacturer profiles, the pin-count sales table, the technolo
 ## 편집자 노트, page 15
 
 Read all six paragraphs, the printer feature introduction and the list of programs in the final paragraph. The photograph is credited to 남주환. The [supplementary receipt](unlisted-015.json) pins the transcription and original scan.
+
+## IBM-PC 유틸리티 디스크가 하나 더 나왔읍니다, page 16
+
+Read the publisher’s disk notice, the EXIM-6502 drive advertisement and the DACOM relocation announcement, including the dates, address and map landmarks. The [supplementary receipt](unlisted-016.json) pins the transcription and original scan.
