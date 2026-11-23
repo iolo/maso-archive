@@ -59,3 +59,7 @@ The guide retains six product entries, three product photographs, and the printe
 ## 정보지안내, page 152
 
 The five periodical listings and their addresses have been compared with the scan, including both column continuations. The [article receipt](0036.json) records a match across 44 files in two independent exports.
+
+## 애독자광장, pages 156–157
+
+All four signed letters and editorial replies are restored in order, including the TL/1 request and the discussion of eight-bit coverage. The [article receipt](0038.json) records a match across 64 files in two independent exports.
