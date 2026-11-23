@@ -183,3 +183,7 @@ Restored the four worked examples, loop diagram and the IBM PC, MSX and Applesof
 ## 기계어의 세계(6) : 우회전 명령, pages 78–80
 
 Restored the five numbered figures, right-shift diagrams, value table and 6502 worked examples. All 64 values in the table satisfy the printed mask. The review notes preserve the accumulator and zero-flag inconsistencies and the unusual branch destination of figure 3. The [article receipt](0009.json) records a match across 252 files in two independent exports.
+
+## 편집자 노트, page 15
+
+Restored all four paragraphs of the unlisted editor’s note about contest submissions, the reader survey and the balance of 8-bit and 16-bit coverage. The record includes the photograph and Nam Ju-hwan’s printed credit. [Page record](unlisted-015.json)
