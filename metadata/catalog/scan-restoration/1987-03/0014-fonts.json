@@ -1,0 +1,58 @@
+{
+  "volume": "1987-03",
+  "stage": "font-dump-transcription-reviewed",
+  "source": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0014/font-reading.json",
+    "sha256": "1d1276e86689cafe2a44893262c19de81738ec7d139e8f08ea2b30a9f677fbd2",
+    "bytes": 21683
+  },
+  "map": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0014/map.json",
+    "sha256": "fa353f391d70e3d0fe21b6d4f42bfbca7e84fe3a408f6489373aef50a45a9183",
+    "bytes": 84237
+  },
+  "panels": [
+    {
+      "region_id": "l12p161a",
+      "rows": 59
+    },
+    {
+      "region_id": "l12p161b",
+      "rows": 59
+    },
+    {
+      "region_id": "l12p162a",
+      "rows": 70
+    },
+    {
+      "region_id": "l12p162b",
+      "rows": 52
+    },
+    {
+      "region_id": "l13p163a",
+      "rows": 49
+    },
+    {
+      "region_id": "l13p163b",
+      "rows": 49
+    }
+  ],
+  "listings": [
+    {
+      "number": 12,
+      "bytes": 3840,
+      "rows": 240,
+      "sha256": "903be6eea22061775ad9f5f30363f946adbfd1ebaee9059ec6a81ed8f07c62fd"
+    },
+    {
+      "number": 13,
+      "bytes": 1568,
+      "rows": 98,
+      "sha256": "dc189b025e284ad0ebe15e8663edf9446eec92f19a186c7d9cf64ba59fe98169"
+    }
+  ],
+  "review": [
+    "The Roman font dump ends at the printed row 2DD8:0FF0, giving 3,840 bytes from 0100 through 0FFF. The Korean font ends at 2DD8:0710, giving 1,568 bytes from 0100 through 071F. Neither file is padded.",
+    "On page 162 the third byte of 2DD8:0EF0 has a smudge at the foot of its second digit. F is retained with E as a possible reading. The third byte at 2DD8:0D00 reads 18 despite a broken upper stroke."
+  ]
+}

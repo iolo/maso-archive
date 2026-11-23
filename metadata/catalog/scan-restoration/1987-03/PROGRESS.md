@@ -363,3 +363,7 @@ Restored the second half of the shop-opening advertisement, including all three 
 ## Hercules Hangul guide, pages 146–153 and 180
 
 Restored 66 regions across nine pages, including the keyboard and help screen, the four drawn samples in Kim Jeong-su’s essay, the video memory diagrams and the explanation of all sixteen listings. The sentence about the second character row on page 153 continues in the lower panel of page 180. The guide and printed panels disagree on the numbering of the font and initialization listings. Both numberings are recorded in the [guide receipt](0014-guide.json). The listing transcription is in progress.
+
+## Hercules Hangul font dumps, pages 161–163
+
+Transcribed all six panels of listings 12 and 13. The 240 Roman-font rows and 98 Korean-font rows each contain sixteen bytes. Checked the row addresses from the scans, compared two character readings, visually reviewed the disagreements and recorded the smudged digit on page 162. Both byte streams were decoded from the archived text and matched the lengths and checksums in the [font receipt](0014-fonts.json).
