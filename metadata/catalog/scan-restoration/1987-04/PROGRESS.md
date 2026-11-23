@@ -341,3 +341,7 @@ Right half of the RABBIT advertisement begun on page 12. The two store maps, wee
 ## 글방 SOFTWARE HOUSE 집현전, page 42
 
 Four catalogue columns retain the printed numbering, which jumps from 90 to 100. The stars and M flags follow the original legend. The club notice and its map are separately located. The [supplementary receipt](unlisted-042.json) pins the transcription and original scan.
+
+## TURBO/XT,AT 特價販賣, page 43
+
+The facing Geulbang advertisement prints the BMDP seminar, two machine specifications, the teaching schedule, options and delivery record. A separate photograph shows the desktop and keyboard. The [supplementary receipt](unlisted-043.json) pins the transcription and original scan.
