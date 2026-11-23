@@ -419,3 +419,7 @@ Reviewed both assembler modules, the machine-code dump and both BASIC file write
 ## MAD80 2.0, pages 148–158
 
 Restored the prose, four figures and 25 panels of the MAD80 2.0 dump. All 1,875 intact rows pass their eight-byte checksums and all nine ROM patch preimages agree. Page 158 has a printed splice through three boundary rows and omits C950–CE9F. The article is partial. The [article receipt](0039.json) records a match across 209 files in two independent exports.
+
+## Apple CP/M calculator, listing 4 on pages 220–222
+
+Transcribed all nine columns of the printed machine-code dump from 1100 through 241F. The 4,896 bytes pass 612 row checksums, 248 column checksums and all 31 block totals. The [listing receipt](0042-dump.json) pins the transcription and decoded bytes by hash. The article's accompanying assembly source and the whole-volume export still need verification.

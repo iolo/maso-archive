@@ -1,0 +1,17 @@
+{
+  "listing": 4,
+  "rows": 612,
+  "column_checksums": 248,
+  "block_totals": 31,
+  "first_address": "1100",
+  "last_address": "241F",
+  "bytes": 4896,
+  "sha256": "3cca43b6b28bc0a96d6ec2d1511377177e3de494946c5d22a3d985c1c7028239",
+  "evidence": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0042/review/listing-4.json",
+    "sha256": "e7c36e91826155b6d54468ddb170ef1c0faf9b1d5b4cec970b9f187b2db387f4",
+    "bytes": 24889
+  },
+  "volume": "1987-06",
+  "toc_entry_id": "maso-1987-06-toc-0042"
+}
