@@ -211,3 +211,7 @@ Restored the Cheongun bookstore advertisement below the FDT article, including i
 ## 이제 컴퓨터를 모르면 안된대요, 아빠!, page 1
 
 Restored the Daewoo IQ 2000 advertisement, including the CPC-300 price of ₩345,000, the 128 KB and 512-color claims, and the regional dealer directory. [Page record](unlisted-001.json)
+
+## 사무실의 작은 정보기지 · 금성플로피디스크, page 2
+
+Restored GoldStar’s floppy disk advertisement and all seven specification rows, with the printed model names, track counts, densities and capacities. [Page record](unlisted-002.json)
