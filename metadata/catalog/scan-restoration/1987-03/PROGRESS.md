@@ -501,3 +501,7 @@ Restored the System Korea relocation notice and the labeled Yeouido street map b
 ## Supplementary source accounting for March 1987
 
 Checked the 51 supplementary transcriptions and the printed contents against the source survey. The [dispositions receipt](unlisted-dispositions.json) identifies 37 full pages outside article packages, 15 pages shared with an article or its title evidence, and six paired advertisements or forms. Article and cover-to-cover rebuild verification is recorded separately.
+
+## CP/M에서 임의의 섹터를 읽고 쓰려면, pages 213–225
+
+The five numbered listings cover the BIOS vectors, sector access, directory display and the UCSD text-transfer program. Both sector-order tables and all 256 bytes in the printed directory example were checked. The [article receipt](0022.json) records a match across 367 files in two independent exports.

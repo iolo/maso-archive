@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-03/packages/whole-issue/0022.json",
+    "sha256": "a7c6e7bab6f8962e6e070936dab44b264f228df86ce49e0b64762c369cf38151",
+    "bytes": 87133
+  },
+  "title": "CP/M에서 임의의 섹터를 읽고 쓰려면",
+  "toc_entry_id": "maso-1987-03-toc-0022",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0022/map.json",
+    "sha256": "f7f68ddfec664d19e4de8c3c36b6e2ed6850975f6833081000945fe57f7690f6",
+    "bytes": 44761
+  },
+  "reading": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0022/reading.json",
+    "sha256": "36912a20bcdaece630cf1ffb0fe623027c1c695ea5eaf37377f5af598dd96898",
+    "bytes": 101745
+  },
+  "native_manifest_sha256": "75904a6a94ec58a705240a8146511db01637daf534ff6017066b6b28a6ad5acf",
+  "independent_matching_files": 367,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "8bdb7a3274ba6221e25260bda759ad0340713e3aa070a83ac5481dd9f5437bcc",
+    "bytes": 14675
+  }
+}
