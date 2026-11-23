@@ -381,3 +381,7 @@ Two upright advertisements share the right margin with the sideways CP/M disk ed
 ## 캐드 : 오토캐드를 써보자(3), pages 180–189
 
 Restored the drawing-editor lesson, the labelled tablet overlay, the AutoCAD 2.5 menu tree, SETUP.LSP and the three-page CONVERT.BAS. All 125 BASIC lines are in increasing order and every explicit branch target resolves. Lines 2170 and 2180 both test $HIGHLIGHT. The opening remark says version 2.1 while the caption and output-file prompt say 2.18. The [article receipt](0026.json) records a match across 264 files in two independent exports.
+
+## Supplementary page accounting, April 1987
+
+The 55 supplementary page receipts match the page survey and pass source-image, transcription and region-geometry checks. Thirty-five pages have no article body. Twenty other pages carry supplementary material alongside an article. The separately restored contents page also carries the surviving title evidence for the missing postcard. The [disposition receipt](unlisted-dispositions.json) identifies these pages and six groups of facing pages or two-sided forms.
