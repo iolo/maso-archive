@@ -235,3 +235,7 @@ Restored the outline processor survey and its eleven figures. The examples prese
 ## 취재 : 소프트웨어를 찾아서(2) : 우리 워드프로세서 소프트웨어의 현황, pages 194–200
 
 Restored the interviews, screen photographs and the eight-product comparison on pages 198–200. The matrix includes the individual capability marks and preserves two offset marks in the notes. Pages 201–203 are separately documented advertisements. The [article receipt](0034.json) records a match across 107 files in two independent exports.
+
+## Book notice on page 206
+
+The lower-right panel promotes 실리콘 밸리의 열풍. The title, cover and description are recorded separately from the computer chronology. The [page receipt](unlisted-206.json) pins the source scan and the reviewed regions.
