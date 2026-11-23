@@ -23,3 +23,7 @@ The [page survey](source-location-survey.json) records article ownership and sup
 ## 기획 : IBM-PC 호환기종 : 벤치마크 테스트, pages 16–19
 
 The two hardware specification tables and the four benchmark charts retain the individual values for nine XT and seven AT models. The prose also mentions ten XT models, and the reading records that discrepancy. The [article receipt](0002.json) records a match across 113 files in two independent exports.
+
+## 편집자 노트, page 15
+
+Compared all four paragraphs below the photograph. The editors discuss the one-line contest, the new C coverage, survey feedback and the anticipated July copyright changes. The [supplementary receipt](unlisted-015.json) pins the transcription and original scan.
