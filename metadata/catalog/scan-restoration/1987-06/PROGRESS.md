@@ -147,3 +147,7 @@ The upper sales and repair shops have separate addresses. The lower SOFTWINK adv
 ## 애독자광장, pages 183–184
 
 Checked all four signed letters and their replies, including the sentence spanning the page turn and the editorial promise for July. The [article receipt](0031.json) records a match across 120 files in two independent exports.
+
+## 사무실의 작은 정보기지 — 금성플로피디스크, page 8
+
+Checked the two specification tables, the GoldStar signature and the June dealer list including the Daejeon contact. The [supplementary receipt](unlisted-008.json) pins the transcription and original scan.
