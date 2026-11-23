@@ -39,3 +39,7 @@ The cassette directory example and all 119 numbered MSX BASIC lines survive, inc
 ## 게시판 ,디버깅 룸, page 132
 
 The disk and tape menus and both March errata are transcribed. The lower computer advertisement is mapped separately. The [article receipt](0031.json) records a match across 45 files in two independent exports.
+
+## 청계천 사람들, page 160
+
+The market notices and the Data Device Electronics shop profile retain their shop addresses, telephone numbers and training-board photograph. The [article receipt](0040.json) records a match across 53 files in two independent exports.
