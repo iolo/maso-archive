@@ -1,0 +1,32 @@
+{
+  "volume": "1987-03",
+  "stage": "listing-transcription-reviewed",
+  "reading": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0014/listings-01-11.json",
+    "sha256": "6d514ceef14948c948429b4e5c99cf3154bcadf94acbbda2e2d0adf4c7bc27bf",
+    "bytes": 44567
+  },
+  "map": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0014/map.json",
+    "sha256": "fa353f391d70e3d0fe21b6d4f42bfbca7e84fe3a408f6489373aef50a45a9183",
+    "bytes": 84237
+  },
+  "line_counts": {
+    "1": 84,
+    "2": 34,
+    "3": 12,
+    "4": 54,
+    "5": 7,
+    "6": 35,
+    "7": 117,
+    "8": 76,
+    "9": 143,
+    "10": 425,
+    "11": 95
+  },
+  "review": [
+    "Listing 6 prints eoh_map. Listing 7 refers to neoh_map. The former table contains 127 entries, with its last seven printed at the top of the right column. The second table ends at 120 entries. The transcriptions retain those boundaries.",
+    "In listing 7 both comments for scan codes 110 and 111 say alt-F7. The guide on page 147 identifies Alt-F8 for the modern alphabet.",
+    "Listing 9 ends dot_read with pop ax although its first push is bx. Both the extra pop and the printed jc after and al,es:[di] are retained."
+  ]
+}

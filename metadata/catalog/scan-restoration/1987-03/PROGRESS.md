@@ -367,3 +367,7 @@ Restored 66 regions across nine pages, including the keyboard and help screen, t
 ## Hercules Hangul font dumps, pages 161–163
 
 Transcribed all six panels of listings 12 and 13. The 240 Roman-font rows and 98 Korean-font rows each contain sixteen bytes. Checked the row addresses from the scans, compared two character readings, visually reviewed the disagreements and recorded the smudged digit on page 162. Both byte streams were decoded from the archived text and matched the lengths and checksums in the [font receipt](0014-fonts.json).
+
+## Hercules Hangul assembly listings 1–11, pages 154–161
+
+Restored the declarations, CRT and keyboard tables, keyboard handler, display and printer routines, and initialization. Checked all 25 row addresses and counted both keyboard tables from the printed data. The old-Hangul table continues at the top of the facing column. Its printed label differs from the symbol used by the keyboard handler. The [listing receipt](0014-listings-01-11.json) records this and two other source discrepancies.
