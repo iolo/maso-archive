@@ -293,3 +293,7 @@ Restored the Lotus 1-2-3 quotation tutorial, its menu keystrokes and all eight f
 ## 이제 컴퓨터에 관한 일이라면 컴퓨터타운으로 오십시오, page 5
 
 Full-page Computer Town advertisement. The classroom, showroom and service van photographs carry separate printed captions. The opening hours include a trailing 33 in the weekday line. The map is retained with its bus routes. The [supplementary receipt](unlisted-005.json) pins the transcription and original scan.
+
+## 6가지 장점 ProStar 탄생, page 6
+
+The four-computer diagram identifies Apple II, IBM, MSX and MSX2 platforms. The six selling points, FC80U package price and dealer directory are readable. The ProStar TUBRO lettering is preserved. The [supplementary receipt](unlisted-006.json) pins the transcription and original scan.
