@@ -163,3 +163,7 @@ The semiconductor advertisement shows a one-megabit DRAM, a business-sector diag
 ## 컴퓨터(Computer)를 선택 하세요 · 극동시스템, page 2
 
 The model list, three course headings, used-equipment prices, and shop details were read on the June page. The first model paragraph prints MXS2. The [supplementary receipt](unlisted-002.json) pins the transcription and original scan.
+
+## QA, pages 185–187
+
+Reviewed all eight reader exchanges and three labelled diagrams, including the Apple keyboard correction and the 7404 and 7406 pin diagram. The [article receipt](0032.json) records a match across 219 files in two independent exports.
