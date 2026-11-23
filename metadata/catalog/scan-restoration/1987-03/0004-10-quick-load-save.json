@@ -1,0 +1,19 @@
+{
+  "entry": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/contest-entries/0004/10-quick-load-save.json",
+    "sha256": "661f287b5a6f97de29d6d2cf181cb32808939dca17a2d34fdc33c1e57b56a31a",
+    "bytes": 15352
+  },
+  "article": "0004",
+  "pages": [
+    44,
+    45
+  ],
+  "machine": "SPC-1000",
+  "rank": 1,
+  "loader_bytes": 61,
+  "matching_object_bytes": 61,
+  "numbered_source_lines": 36,
+  "patch_addresses": 9,
+  "timing_values_compared": 10
+}

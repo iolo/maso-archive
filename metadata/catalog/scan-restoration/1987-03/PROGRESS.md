@@ -67,3 +67,7 @@ Restored Park Mun-seo’s assembler dictionary, both diagrams, three sets of eig
 ## Ranked contest entry 9 of 12, 깔끔한 펑션키, pages 42–43
 
 Restored Han Hui-gu’s function keys, all eight BASIC definitions, the input-buffer diagram and the behavior when a definition is missing. The loader’s 162 characters decode to all 81 bytes in the 53-line assembler listing. [Entry verification](0004-09-function-keys.json)
+
+## Ranked contest entry 10 of 12, 퀵 LOAD & SAVE, pages 44–45
+
+Restored Jang Min-seok’s SPC-1000 cassette utility, its pulse diagram, both timing tables and the annotated Z80 listing. All 61 loader bytes match the assembler output, including the nine values used in each operating mode. [Entry verification](0004-10-quick-load-save.json)
