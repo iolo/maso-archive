@@ -207,3 +207,7 @@ The KDS panel between the notices and the used-price box gives a different room 
 ## 복덕방, pages 179–182
 
 Read the Apple, MSX, SPC and IBM-compatible classifieds, used-price table and club notices. The last two club notices and the new-column announcement share page 182 with the separate bulletin and advertisement. The [article receipt](0029.json) records a match across 136 files in two independent exports.
+
+## 마이크로 소프트웨어 과월호가 조금은 남았읍니다, page 166
+
+The boxed back-volume notice is separate from the news and moving notices. It identifies the 1985 and 1986 back-volume indexes and the publisher contact. The [supplementary receipt](unlisted-166.json) pins the transcription and original scan.
