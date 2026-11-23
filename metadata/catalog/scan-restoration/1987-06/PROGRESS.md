@@ -255,3 +255,7 @@ The advertisement below the rotated program listing has June-specific copy for d
 ## 국가기술자격 정보처리통신강좌안내, page 193
 
 The June course schedule has four starting-date groups, including July and October classes and the summer student courses. The two correspondence qualifications are listed separately. The [supplementary receipt](unlisted-193.json) pins the transcription and original scan.
+
+## BYTE SOFT WARE · 형제컴퓨터, page 189
+
+The upper advertisement announces the Mapo software shop. The lower advertisement gives the trade-in terms, equipment list, and distribution and payment details for the Sewoon shop. The [supplementary receipt](unlisted-189.json) pins the transcription and original scan.
