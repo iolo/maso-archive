@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-03/packages/whole-issue/0012.json",
+    "sha256": "a60c23111ebbf1e18606b3741f274598cf526a984bcd16ef0305d4dbadcc68f7",
+    "bytes": 209093
+  },
+  "title": "ASM/FORTH(6) : 디버거 KDT",
+  "toc_entry_id": "maso-1987-03-toc-0012",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0012/map.json",
+    "sha256": "9278d189f4884eb57aa2b3a720054e655297b0c78abbfea65b3a2b7f361210d5",
+    "bytes": 113776
+  },
+  "reading": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0012/reading.json",
+    "sha256": "99d30d8fbe5c9eac9df7f3b72ad0c862a0246ab467f7ebba4336a8bfd22925ee",
+    "bytes": 107013
+  },
+  "native_manifest_sha256": "3c41b935b5764dddafeaaa981bf071f85618617ff82836cbddba11f9528b84d0",
+  "independent_matching_files": 918,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "4cc481d39c069a81282e19c3f4412e9f18d31a466c1b9a126b49a814613f93a7",
+    "bytes": 6810
+  }
+}

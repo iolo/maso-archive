@@ -239,3 +239,7 @@ Restored Harim Electronics’ Champion-AT, Turbo 8800 II, 86XT and FT-5002 adver
 ## 늑대, 늑대가 온다!, page 8
 
 Restored TriGem’s illustrated shepherd advertisement, including its account of its 1981 exports and the five product lines. [Page record](unlisted-008.json)
+
+## ASM/FORTH(6) : 디버거 KDT, pages 98–108
+
+Restored all eight sections of Sim Gyu-seok’s FDT article. Checked the 231 region bindings, three diagrams, 15 register labels and 13 error entries. The sample byte dump matches the three displayed little-endian words, and the fill and copy examples each cover 17 bytes. The reading notes retain the KDT contents title and the faint final label query. The bookstore advertisement below the closing paragraph has a separate page record. The [article receipt](0012.json) records a match across 918 files in two independent exports.
