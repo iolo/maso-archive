@@ -203,3 +203,7 @@ Reviewed the MSX search flowchart, five short examples and all three listings. T
 ## 극동시스템 · 복덕방 무료상담, page 180
 
 The KDS panel between the notices and the used-price box gives a different room number from the advertisement on the facing page. Page 180 prints 1005. The [supplementary receipt](unlisted-180.json) pins the transcription and original scan.
+
+## 복덕방, pages 179–182
+
+Read the Apple, MSX, SPC and IBM-compatible classifieds, used-price table and club notices. The last two club notices and the new-column announcement share page 182 with the separate bulletin and advertisement. The [article receipt](0029.json) records a match across 136 files in two independent exports.
