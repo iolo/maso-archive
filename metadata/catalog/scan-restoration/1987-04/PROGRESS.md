@@ -281,3 +281,7 @@ The Champion-AT and Turbo prices exclude VAT. The 86XT recommended prices, print
 ## 어떤 프로그래밍 언어를 쓰십니까?(6) : 프로그래밍 언어의 현재와 미래, pages 44–55
 
 The sixth and final installment includes eleven numbered figures, the six-installment outline, all printed code examples and the C/Pascal comparison. The missing declaration terminator in printed program 1 is documented. The [article receipt](0005.json) records a match across 501 files in two independent exports.
+
+## BYTE SOFT WARE HOUSE 개장, page 105
+
+The lower half of page 105 is a separate BYTE shop opening advertisement. Read its announcement, address, telephone and street map. The quotation-form article ends above the frame. The [supplementary receipt](unlisted-105.json) pins the transcription and original scan.
