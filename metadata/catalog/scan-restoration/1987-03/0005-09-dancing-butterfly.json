@@ -1,0 +1,19 @@
+{
+  "entry": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/contest-entries/0005/09-dancing-butterfly.json",
+    "sha256": "0686d9c0093cc2d372c0f1f84e5c34762a23ae55e0a6944eb8fa04026794d630",
+    "bytes": 5873
+  },
+  "article": "0005",
+  "pages": [
+    58
+  ],
+  "machine": "PC-8000",
+  "rank": "honorable mention",
+  "shape_table_fields": 19,
+  "shape_offsets": [
+    6,
+    17
+  ],
+  "statement_explanations": 21
+}

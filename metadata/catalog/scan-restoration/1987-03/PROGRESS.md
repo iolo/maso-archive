@@ -119,3 +119,7 @@ Restored Jeon Jeong-hwan’s program converter, including the examples that repl
 ## Honorable mention 8 of 20, 즐거운 에러, page 57
 
 Restored Lee Chan-jin’s DOS and BASIC error handler. All 32 bytes written for the main routine match the disassembly. The printed disassembly also shows a BRK at $0320, immediately after the loader’s final byte. [Entry verification](0005-08-pleasant-error.json)
+
+## Honorable mention 9 of 20, 춤추는 나비, page 58
+
+Restored Park Gyeong-won’s animated butterfly, its illustration and the author’s 21 statement explanations. The 19 shape-table fields match the loader’s memory range. The two offsets confirm that the movement shape shares the end of the butterfly’s data. [Entry verification](0005-09-dancing-butterfly.json)
