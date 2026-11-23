@@ -391,3 +391,7 @@ Restored the DOS program segment prefix and file control block diagrams, both ei
 ## 삼일전자 · 286-EXTRA, page 201
 
 Restored the Samil Electronics 286-EXTRA advertisement, its AT configuration and the separate prices for the two XT models. [Page record](unlisted-201.json)
+
+## 프로그램 지정공모 · 계산기 프로그램과 램상주 프로그램, page 205
+
+Restored both competition briefs and their submission criteria, including the discussion of resident programs on IBM PC, MSX, Apple and SPC-100. [Page record](unlisted-205.json)
