@@ -283,3 +283,7 @@ Checked the DATA DIRECTOR panel, both power-conditioning models, the June office
 ## 대우전자 컴퓨터 전시장 이전·OPEN 안내, page 167
 
 The opening notice includes the May 16 date, exhibition models, weekday and holiday hours, a street map and two contact locations. The [supplementary receipt](unlisted-167.json) pins the transcription and original scan.
+
+## 통합 HardCopy, pages 194–197
+
+Checked all 290 M80 source rows. All 519 initialized object bytes match the separate resident dump and all 126 printed row checksums agree across both dumps. The optional routine is printed at D800H although the prose calls DB00H. On source line 110 the PATID operand is obscured at its right end, but the symbol value 0000 is legible. The [article receipt](0040.json) records a match across 181 files in two independent exports.

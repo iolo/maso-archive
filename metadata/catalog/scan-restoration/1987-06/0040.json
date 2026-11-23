@@ -1,0 +1,37 @@
+{
+  "article": {
+    "path": "archive/scans/1987-06/packages/whole-issue/0040.json",
+    "sha256": "a70c176ef4a96648401669d3ca249218cda82d075e4da7fa13e937156ad1cdcd",
+    "bytes": 41548
+  },
+  "title": "통합 HardCopy",
+  "toc_entry_id": "maso-1987-06-toc-0040",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0040/map.json",
+    "sha256": "43190198fcb31b4bb6713e45a3e1dbe090ef190c85b7fe0eebf891b2de1af79e",
+    "bytes": 20019
+  },
+  "reading": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0040/reading.json",
+    "sha256": "b05041f6f3b292a5268d605201ef030738c415709d49970e425d2fb9055030d5",
+    "bytes": 42424
+  },
+  "native_manifest_sha256": "8a75ccdab852e3ad5aff7c16899e816c4d56ee599c5d3689c248e38e51a50167",
+  "independent_matching_files": 181,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "3e20a43e724a3259d952da9ebeb61a4180adb5f0fa733ac345d66e74ef7aa8e6",
+    "bytes": 13261
+  },
+  "listing_checks": {
+    "source_lines": 290,
+    "matched_initialized_bytes": 519,
+    "resident_dump_rows": 66,
+    "optional_dump_rows": 60,
+    "checksum": "sum of eight data bytes modulo 256",
+    "resident_dump_range": "DB00–DD0F",
+    "optional_dump_range": "D800–D9DF"
+  }
+}
