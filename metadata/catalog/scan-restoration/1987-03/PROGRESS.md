@@ -355,3 +355,7 @@ Restored Seongandang’s 24-book catalogue, with the original descriptions, cred
 ## 광화문 O/A시스템 · 취급품목, page 150
 
 Restored the first half of the Gwanghwamun O/A System spread, including the PC-8000 and PC-16000 model names and the offer to develop business software. [Page record](unlisted-150.json)
+
+## 광화문 O/A시스템 · 개점 안내, page 151
+
+Restored the second half of the shop-opening advertisement, including all three purchaser benefits, the six map labels and the former shop name. [Page record](unlisted-151.json)
