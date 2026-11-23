@@ -489,3 +489,7 @@ Checked all 90 hardware entries, the seven software disks and bonus disk, four d
 ## Article ownership on page 180
 
 The [source survey](source-location-survey.json) now includes both the CLEANUP ending and the Hercules continuation in the page owners. Independent article receipts corroborate the regions selected by each article.
+
+## 정보시대의 책들 · MS-DOS 핸드북, page 233
+
+Restored the two MS-DOS book notices beside the article figures. [Page record](unlisted-233.json)
