@@ -71,3 +71,7 @@ The lower-right panel advertises LAN installation and computer exchange. The adj
 ## 과월호가 바닥나고 있습니다., page 152
 
 Compared the back-volume notice alongside the periodical listings. It directs readers to the November 1985 supplement, February 1986 index and the giro payment form. The [supplementary receipt](unlisted-152.json) pins the transcription and original scan.
+
+## QA, pages 158–159
+
+The four exchanges include the five-part disk-drive inquiry. The signed hexadecimal examples retain the different loop starts printed in the question and the reply. The [article receipt](0039.json) records a match across 93 files in two independent exports.
