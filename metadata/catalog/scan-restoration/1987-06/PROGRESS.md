@@ -235,3 +235,7 @@ Read the six-page domestic news department, including all 43 competition ranking
 ## 어려운 MS-DOS(2) : 명령어의 옵션(2), pages 98–101
 
 Read the DOS command options article and its full ANSI.SYS control-code table on pages 100–101. The figure and the downloadable command examples were checked against the four scans. The [article receipt](0016.json) records a match across 234 files in two independent exports.
+
+## 정보시대의 책들 · 실무 OA, page 106
+
+The boxed book and blurb at lower right follow the final batch-file transcript. The reference geometry preserves this occurrence independently of the larger advertisement on page 182. The [supplementary receipt](unlisted-106.json) pins the transcription and original scan.
