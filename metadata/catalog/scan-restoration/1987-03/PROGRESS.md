@@ -267,3 +267,7 @@ Restored KPC’s store-opening advertisement, including both FC-80U sets, three 
 ## 현금가격 분할판매, page 120
 
 Restored Hwasin Electronics’ graduation sale, rental terms, computer and peripheral prices, shop map and detachable CRT-filter coupon. [Page record](unlisted-120.json)
+
+## 어떤 프로그래밍 언어를 쓰십니까?(5) : 객체 지향적 프로그래밍 언어, pages 109–119
+
+Restored all four parts, the historical timeline, six numbered figures, margin illustrations and message, Pascal and Ada examples. The reading notes document the differing conditional and loop on page 118 and the printed Ada punctuation. The [article receipt](0013.json) records a match across 462 files in two independent exports.

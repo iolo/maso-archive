@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-03/packages/whole-issue/0013.json",
+    "sha256": "3204b715118fa5b85e4239395a7a351cc1ab875afeaea138acc0b1da2a7f463a",
+    "bytes": 104976
+  },
+  "title": "어떤 프로그래밍 언어를 쓰십니까?(5) : 객체 지향적 프로그래밍 언어",
+  "toc_entry_id": "maso-1987-03-toc-0013",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0013/map.json",
+    "sha256": "8a57d103c913fb1e3df9494d10157db83e7dcd4e4466ad6e32d06dc9b5887f17",
+    "bytes": 67906
+  },
+  "reading": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0013/reading.json",
+    "sha256": "01bfc1d7135a4c2f51f02304d8cfeb2a3b039dca01743f884fe4e2ef8cea975a",
+    "bytes": 127082
+  },
+  "native_manifest_sha256": "1086096dddfbf725445fbad451022dc2e8f6733c089d3d5b4834469dff811616",
+  "independent_matching_files": 462,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "22f228ef5799469f208fd59a58c525217ad54abe8f7f90f0f38478647597ad7b",
+    "bytes": 608
+  }
+}
