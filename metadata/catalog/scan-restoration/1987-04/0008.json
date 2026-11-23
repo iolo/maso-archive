@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-04/packages/whole-issue/0008.json",
+    "sha256": "b93e627936c568c8128a19550b126bc4c1ac7d90eb3484449bea28ba0c8c034d",
+    "bytes": 52646
+  },
+  "title": "C를 배우자(1) : C언어의 소개",
+  "toc_entry_id": "maso-1987-04-toc-0008",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0008/map.json",
+    "sha256": "0d0667c64350bd583efd9e082c845aacd3b75d9a87702d7fe642fe36f6529fe6",
+    "bytes": 32667
+  },
+  "reading": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0008/reading.json",
+    "sha256": "dd36a7f5f43451dc40f1fc469d6ee5c9e908272f58d61ee52c3ab6b027881bff",
+    "bytes": 48817
+  },
+  "native_manifest_sha256": "f2c0fbf366d3df45d5dac052e2c8628af44e55a25d5d5bd9425df22c659a9019",
+  "independent_matching_files": 229,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "651915842905115f4186793c7766ef38a95268944ee43fe9d35da9c896b20847",
+    "bytes": 1103
+  }
+}

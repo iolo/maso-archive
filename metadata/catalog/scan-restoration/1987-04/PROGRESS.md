@@ -207,3 +207,7 @@ Read the four book offers and prices, order instructions, reply address and post
 ## 정기구독 신청서·정기구독 안내서, page 244
 
 Transcribed the reader questionnaire, detachable subscription fields, all three annual rates, payment options, subscriber benefits and the three magazine mastheads. The [supplementary receipt](unlisted-244.json) pins the transcription and original scan.
+
+## C를 배우자(1) : C언어의 소개, pages 66–71
+
+Restored the six-page C course opener, including both diagrams, the five-book reference guide, and the numbered programs. A close view of page 70 confirms the missing closing brace in the printed Fibonacci program. The [article receipt](0008.json) records a match across 229 files in two independent exports.
