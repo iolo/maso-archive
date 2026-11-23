@@ -75,3 +75,7 @@ Restored Jang Min-seok’s SPC-1000 cassette utility, its pulse diagram, both ti
 ## Ranked contest entry 11 of 12, 개량된 삽입키, pages 46–47
 
 Restored Seong Gyeong-hun’s insert-key utility and his separate DELETE KEY submission. The two diagrams show how changing the continuation flag joins screen rows during insertion. All 69 bytes of the loader match the annotated Z80 listing. [Entry verification](0004-11-insert-key.json)
+
+## Ranked contest entry 12 of 12, 2진수 탄생문, pages 48–49
+
+Restored Kim Yeong-han’s binary input and output functions, all three conversion examples and the BASIC demonstration that prints 정보. The Z80 instructions reproduce all 45 loader bytes. Compared the demonstration’s two DATA columns with the 160 visible cells in the enlarged printed output. [Entry verification](0004-12-binary-functions.json)

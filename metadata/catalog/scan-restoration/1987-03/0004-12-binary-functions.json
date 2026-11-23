@@ -1,0 +1,20 @@
+{
+  "entry": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/contest-entries/0004/12-binary-functions.json",
+    "sha256": "1337822e45db3f69413870c23fbb44e747983b3f200aba22ac4faa5e7c1e47eb",
+    "bytes": 9419
+  },
+  "article": "0004",
+  "pages": [
+    48,
+    49
+  ],
+  "machine": "SPC-1000",
+  "rank": 3,
+  "matching_object_bytes": 45,
+  "z80_instructions": 21,
+  "basic_demo_lines": 25,
+  "glyph_data_row_pairs": 12,
+  "visible_glyph_cells_compared": 160,
+  "checked_conversion_examples": 3
+}
