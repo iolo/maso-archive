@@ -477,3 +477,7 @@ Restored the Gwanghwamun Apple House name and telephone change and the neighbori
 ## 원을 이용한 그래픽(3), pages 209–212
 
 Restored all 21 figures and both IBM BASIC listings, including the adjacent Apple and MSX substitutions. The printed epicycloid y equation and hypocycloid denominator differ from the program code. The reading records both discrepancies. The [article receipt](0020.json) records a match across 182 files in two independent exports.
+
+## 애플에서의 획기적인 한글, page 21
+
+Restored the Apple Hangul board advertisement beneath the contest roster, with its four connector labels and price. [Page record](unlisted-021.json)
