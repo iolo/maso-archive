@@ -103,3 +103,7 @@ Restored Kim Seok-gon’s Hangul display-mode switch and both logic tables. All 
 ## Honorable mention 5 of 20, 편타, page 54
 
 Restored Kim Cheol-su’s MSX line-recall utility, its 45-line assembly source and all three BIOS descriptions. Two instructions in the printed source name H as the register. Both corresponding opcodes in the 85-byte loader store HL. [Entry verification](0005-05-line-recall.json)
+
+## Contest record corrections, pages 32–33 and 53
+
+Corrected the Bank DOS review note to identify its patch comments as printed, and checked the word 프로그램 in the Hangul CAPS introduction against the enlarged source. Updated both entry receipts.
