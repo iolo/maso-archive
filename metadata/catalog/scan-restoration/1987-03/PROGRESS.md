@@ -279,3 +279,7 @@ Restored the Life Computer System advertisement below the domestic news section,
 ## 프로그램 지정공모 제1주제·제2주제, page 125
 
 Restored the editors’ two standing calls for reader submissions, covering calculator programs and methods for implementing memory-resident programs. [Page record](unlisted-125.json)
+
+## 국내뉴스, pages 121–124
+
+Restored the affordable-PC lead, its 12-row hardware table, the event reports, industry news and company notices. Checked the continuations across columns and retained the printed discrepancy among the development funding figures. The Life Computer System advertisement has its own record. The [article receipt](0029.json) records a match across 268 files in two independent exports.
