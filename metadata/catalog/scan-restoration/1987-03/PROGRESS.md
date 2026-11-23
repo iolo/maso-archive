@@ -295,3 +295,7 @@ Restored Elite Computer’s Apple and IBM sales advertisement and customer-servi
 ## 마이크로 소프트웨어 과월호가 조금은 남았습니다., page 133
 
 Restored the magazine’s back-volume ordering notice, its stock cutoff and the dates of the two back-article indexes. [Page record](unlisted-133.json)
+
+## 해외뉴스, pages 128–130
+
+Restored nine international news reports, including the three anticipated IBM models, biometric identification, the 20 MHz 80386, laptop forecasts and Soft PC. Recorded the readable Dataquest graphic labels and the limits of the printed chart. The [article receipt](0031.json) records a match across 149 files in two independent exports.
