@@ -207,3 +207,7 @@ Restored the sprite attribute diagrams, four video-memory writes and two 17-line
 ## 컴퓨터 교육 : 교육용 프로그램의 활용, pages 155–159
 
 Restored the student and teacher MSX BASIC listings, four figures and the retrospective. Joined the split record length on line 1090 and the end of the printer loop on line 3100. Figure 3 gives the name field five bytes, while the program assigns it fifteen. Page 160 already has a separate advertisement record. The [article receipt](0028.json) records a match across 85 files in two independent exports.
+
+## PC동향 : 386PC는 무엇인가?, pages 161–166
+
+Restored the six-page 80386 report, including its Goldstar and Compaq photographs, operating-mode discussion and full-page comparison of 8086, 80286 and 80386 addressing. Checked that the supplementary records on pages 167 and 168 follow the report. The [article receipt](0029.json) records a match across 112 files in two independent exports.

@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-02/packages/whole-issue/0029.json",
+    "sha256": "7e6d1c9dd960aedfcf735c5241ecd20cee6c3b5228863a4f71d1d38b638c95d9",
+    "bytes": 26114
+  },
+  "title": "PC동향 : 386PC는 무엇인가?",
+  "toc_entry_id": "maso-1987-02-toc-0029",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0029/map.json",
+    "sha256": "ef876221d5b24ea4228b2f50e6b73075aeb568b3f4c2a8c3c09027b9376e064c",
+    "bytes": 16839
+  },
+  "reading": {
+    "path": "archive/scans/1987-02/restoration/whole-issue/articles/0029/reading.json",
+    "sha256": "0df65112671ac2330fb5e78bb26b638366ec0efa02112a762e085b44ea518e4c",
+    "bytes": 52028
+  },
+  "native_manifest_sha256": "02d63af3de7c10f2a132c52cb7fce09fc0cc004ccd5d1508c313e8a58efb9dd1",
+  "independent_matching_files": 112
+}
