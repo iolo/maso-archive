@@ -351,3 +351,7 @@ Reviewed the four advertisements, including the 256K RAM disk operating systems 
 ## 정보의 보고(寶庫)가 바로 여러분 곁에 있습니다., page 96
 
 Reviewed the descriptions of all three periodicals, their cover photographs, individual prices and the publisher’s order information. The [supplementary receipt](unlisted-096.json) pins the transcription and original scan.
+
+## IBM-PC 유틸리티 디스크가 하나 더 나왔습니다., page 107
+
+Reviewed both disk directories, their utility descriptions and the cited article pages. The second disk cross-references four utilities in the June volume. The [supplementary receipt](unlisted-107.json) pins the transcription and original scan.
