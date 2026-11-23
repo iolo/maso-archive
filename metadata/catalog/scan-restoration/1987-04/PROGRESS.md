@@ -143,3 +143,7 @@ All 1,916 numbered lines of listing 3 are transcribed across 22 printed columns.
 ## 특집 : 애플 기계어 디버거 : ADBUG, pages 20–41
 
 Restored all 22 printed pages of the ADBUG feature, including its 18 numbered figures, command chart and five listings. Checked the complete source, dump and relocation program against the downloadable text. The assembly accounts for every initialized byte. The printed BASIC checksum discrepancy and physical line displacements are documented. The [article receipt](0001.json) records a match across 483 files in two independent exports.
+
+## 극동시스템 컴퓨터복덕방, page 154
+
+The lower half-page advertisement accompanies the classifieds. It lists new and secondhand equipment, card prices and a fifth-floor showroom. Its room number differs from the small advertisement on the facing page. The [supplementary receipt](unlisted-154.json) pins the transcription and original scan.
