@@ -315,3 +315,7 @@ Restored the Kukdong System advertisement and its map. The printed room number d
 ## 극동시스템 복덕방 · 삼신 컴퓨터 이전 안내, page 139
 
 Restored the two advertisements sharing the classifieds and corrections page, preserving the printed Kukdong office number and the Samsin relocation map. [Page record](unlisted-139.json)
+
+## 복덕방, pages 137–139
+
+Restored all 28 classified notices, covering the Apple, MSX, SPC-1000 and miscellaneous categories. Checked all six column or page continuations, the printed price guide and the exclusion of neighboring material. The [article receipt](0034.json) records a match across 213 files in two independent exports.
