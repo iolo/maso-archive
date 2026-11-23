@@ -191,3 +191,7 @@ Checked the teacher-and-pupil copy, the illustration, the Omnistation photograph
 ## 커서를 마음대로, pages 228–229
 
 Checked the sideways Turbo Pascal listing against both columns. The download preserves the line positions from Program Key_Beep on line 1 through the main end on line 113. Compilation on a period system remains untested. The [article receipt](0045.json) records a match across 81 files in two independent exports.
+
+## 라이프컴퓨터시스템 LIFE PC/16⁺ XT, AT, page 34
+
+The lower panel contains a two-model specification table, separate from the MSX search article above it. The floppy-drive sizes and memory units follow the advertisement. The [supplementary receipt](unlisted-034.json) pins the transcription and original scan.
