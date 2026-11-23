@@ -371,3 +371,7 @@ Transcribed all six panels of listings 12 and 13. The 240 Roman-font rows and 98
 ## Hercules Hangul assembly listings 1–11, pages 154–161
 
 Restored the declarations, CRT and keyboard tables, keyboard handler, display and printer routines, and initialization. Checked all 25 row addresses and counted both keyboard tables from the printed data. The old-Hangul table continues at the top of the facing column. Its printed label differs from the symbol used by the keyboard handler. The [listing receipt](0014-listings-01-11.json) records this and two other source discrepancies.
+
+## Hercules Hangul listings 15 and 16, pages 164–171
+
+Transcribed the font-file reader and the main resident display program through its final entry point on page 171. Their 162 and 1,172 source lines include the Korean comments, screen routines, interrupt dispatch, and file declarations. The [listing receipt](0014-listings-15-16.json) identifies both transcriptions and their source regions.

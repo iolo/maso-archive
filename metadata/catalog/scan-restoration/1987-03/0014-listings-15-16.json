@@ -1,0 +1,19 @@
+{
+  "volume": "1987-03",
+  "stage": "listing-transcription-reviewed",
+  "reading": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0014/listings-15-16.json",
+    "sha256": "88b26ac848401888cbd819a12e0602ff0d50741c25203d5c9c47a774803a730b",
+    "bytes": 45945
+  },
+  "map": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0014/map.json",
+    "sha256": "fa353f391d70e3d0fe21b6d4f42bfbca7e84fe3a408f6489373aef50a45a9183",
+    "bytes": 84237
+  },
+  "line_counts": {
+    "15": 162,
+    "16": 1172
+  },
+  "review": []
+}
