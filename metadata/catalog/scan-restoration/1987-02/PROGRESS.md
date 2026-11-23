@@ -259,3 +259,7 @@ Transcribed and mapped both books in the [page 221 panel](unlisted-221.json) and
 ## 램디스크 II, pages 222–228
 
 Transcribed the Apple RAM disk lesson, its worked session, all 279 Merlin lines, both symbol tables and the 408-byte dump. Each of the 51 row checksums and all three sets of column checksums match the printed values. The source and the dump retain their different bytes at $209B as printed. The [article receipt](0039.json) records a match across 169 files in two independent exports.
+
+## February 1987 supplementary page accounting
+
+Verified the [dispositions](unlisted-dispositions.json) of all 38 numbered pages outside the listed articles, including the contents on page 9. The 54 supplementary records also cover 17 pages shared with articles. The paired hardware advertisements, reader survey, payment slip and subscription mailer retain their page relationships.
