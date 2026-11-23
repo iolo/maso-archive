@@ -131,3 +131,7 @@ The lower advertisement includes the board connection diagram, its four labels, 
 ## MS-DOS 핸드북, page 147
 
 The MS-DOS handbook advertisement beneath the MSX listing preserves its credits, publisher contacts and price of 3,000 won. The [supplementary receipt](unlisted-147.json) pins the transcription and original scan.
+
+## 컴퓨터전문매장 개장 · 청운서림, page 232
+
+The lower bookshop advertisement includes the membership card, street map, opening hours, and programme department contact. The [supplementary receipt](unlisted-232.json) pins the transcription and original scan.
