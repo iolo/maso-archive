@@ -309,3 +309,7 @@ Read the full-page filter advertisement, test number, product claims and sales c
 ## 사무실의 작은 정보기지 — 금성플로피디스크, page 8
 
 Read both disk specification tables, the HardLock text and the regional contacts. The five 5.25-inch rows and two 3.5-inch rows retain the capacities and recording densities printed in this advertisement. The [supplementary receipt](unlisted-008.json) pins the transcription and original scan.
+
+## 컴퓨터는 꼭 비교해 — 소프트빌리지, page 10
+
+Left page of the Software Village spread continuing on page 11. Six photographed models have separate specification lists. The lower panels offer study software and membership. The [supplementary receipt](unlisted-010.json) pins the transcription and original scan.
