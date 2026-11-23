@@ -1,0 +1,16 @@
+{
+  "entry": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/contest-entries/0005/08-pleasant-error.json",
+    "sha256": "c690847678e3aa22b65d4d8e13c594dbaca113c389c56f962b2ac898bf6d7c7a",
+    "bytes": 7544
+  },
+  "article": "0005",
+  "pages": [
+    57
+  ],
+  "machine": "PC-8000",
+  "rank": "honorable mention",
+  "matching_explicit_routine_bytes": 32,
+  "disassembled_bytes": 33,
+  "patch_explanations": 3
+}

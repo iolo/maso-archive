@@ -115,3 +115,7 @@ Restored No Byeong-yeon’s BASIC search, including its literal and token search
 ## Honorable mention 7 of 20, 프로그램 변환기, page 56
 
 Restored Jeon Jeong-hwan’s program converter, including the examples that replace a character or a BASIC token. All 74 bytes decoded from its A–P string match the addressed assembly listing. [Entry verification](0005-07-program-converter.json)
+
+## Honorable mention 8 of 20, 즐거운 에러, page 57
+
+Restored Lee Chan-jin’s DOS and BASIC error handler. All 32 bytes written for the main routine match the disassembly. The printed disassembly also shows a BRK at $0320, immediately after the loader’s final byte. [Entry verification](0005-08-pleasant-error.json)
