@@ -245,3 +245,7 @@ The upper panel advertises the dictionary. The lower three columns list the publ
 ## 첨단시대를 주도하는 성안당 컴퓨터도서안내, page 148
 
 All 24 advertised book entries have title, credit, page count and price transcriptions. Their descriptive blurbs are visible in the three source-backed column regions. The ordering panel is separate. The [supplementary receipt](unlisted-148.json) pins the transcription and original scan.
+
+## 국내 유일의 전기통신 연구 종합지 電信電話研究, page 88
+
+The boxed advertisement below the QuickBASIC conclusion contains two cover photographs, a description of the telecommunications periodical, and direct subscription details. The [supplementary receipt](unlisted-088.json) pins the transcription and original scan.
