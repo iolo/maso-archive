@@ -369,3 +369,7 @@ The seven headings and the advertiser’s claims are transcribed in their origin
 ## MS-DOS 핸드북, page 189
 
 The lower panel advertises the book. The BASIC listing above the panel belongs to the AutoCAD article. The [supplementary receipt](unlisted-189.json) pins the transcription and original scan.
+
+## BYTE 전자 COMPUTER / 수리 & 중고 전문점탄생, page 199
+
+Two shop counters occupy the lower half of the page and give different unit numbers and telephone listings. The upper half belongs to the programming and debugging article. The [supplementary receipt](unlisted-199.json) pins the transcription and original scan.
