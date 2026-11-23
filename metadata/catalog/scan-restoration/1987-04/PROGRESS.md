@@ -87,3 +87,7 @@ Decoded all 224 characters of the printed REM payload. Its 112 bytes agree with 
 ## 가로세로 체크썸 III, pages 164–165
 
 The 434-byte dump passes all 55 row checksums, 24 column checksums and three page totals. The final 41 bytes agree with the second printed listing. The [article receipt](0022.json) records a match across 53 files in two independent exports.
+
+## QUE-XT 큐컴퓨터, page 106
+
+The boxed QUE-XT advertisement sits beneath the DOS 6.0 discussion. The business name, service promise, shop number and telephone number are visible. The [supplementary receipt](unlisted-106.json) pins the transcription and original scan.
