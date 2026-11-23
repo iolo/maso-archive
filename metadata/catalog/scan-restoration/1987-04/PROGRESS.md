@@ -203,3 +203,7 @@ Transcribed the reverse of the giro form, annual prices, tax invoice fields and 
 ## 정보시대의 책들 · 우편엽서, page 243
 
 Read the four book offers and prices, order instructions, reply address and postal authorization. The reply postcard is printed sideways relative to the book panel. The [supplementary receipt](unlisted-243.json) pins the transcription and original scan.
+
+## 정기구독 신청서·정기구독 안내서, page 244
+
+Transcribed the reader questionnaire, detachable subscription fields, all three annual rates, payment options, subscriber benefits and the three magazine mastheads. The [supplementary receipt](unlisted-244.json) pins the transcription and original scan.
