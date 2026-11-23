@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-06/packages/whole-issue/0019.json",
+    "sha256": "94548b5a8c6716de03fa87d03a69c0594937bfa21d7177c440c778f98a223735",
+    "bytes": 41356
+  },
+  "title": "비글 브로스의 디 코드",
+  "toc_entry_id": "maso-1987-06-toc-0019",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0019/map.json",
+    "sha256": "ac52a893c79358de633786c613c58c35e7b76e4e22ab1161bb4c0990a2e05d60",
+    "bytes": 24755
+  },
+  "reading": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0019/reading.json",
+    "sha256": "3552283b62601d458299a933ad60505c54f37ac6e534bf675d3806883832dfd8",
+    "bytes": 44559
+  },
+  "native_manifest_sha256": "c2db8c90160f5fb4e2e524e80a4adabca04048b7768fc6c1c1052c58cee323a9",
+  "independent_matching_files": 184,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "095c448d7b141a59d8d177821d23838dbf3a41c8848d79e09d113aefdde3bda3",
+    "bytes": 379
+  }
+}

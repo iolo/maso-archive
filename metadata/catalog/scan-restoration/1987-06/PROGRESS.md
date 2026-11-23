@@ -387,3 +387,7 @@ Restored thirteen illustrated figures and three numbered Pascal listings. The li
 ## 인공지능 : 인공지능용 프로그래밍 언어, pages 86–93
 
 Restored the Lisp and Prolog comparison table, three pull quotes, the Lotus HAL and QA screen captions and all nine references. The search example preserves the printed FILES KITES. The [article receipt](0014.json) records a match across 235 files in two independent exports.
+
+## 비글 브로스의 디 코드, pages 114–119
+
+Restored all seven figures in the Beagle Bros review. Tokenizing the LINE.SPLITTER example gives 73 Applesoft bytes before the split and two 36-byte bodies afterward. Joining those bodies with a colon reproduces the original byte for byte. Figure 4 has one indistinct line number, retained in the review notes. The [article receipt](0019.json) records a match across 184 files in two independent exports.
