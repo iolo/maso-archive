@@ -75,3 +75,7 @@ Compared the back-volume notice alongside the periodical listings. It directs re
 ## QA, pages 158–159
 
 The four exchanges include the five-part disk-drive inquiry. The signed hexadecimal examples retain the different loop starts printed in the question and the reply. The [article receipt](0039.json) records a match across 93 files in two independent exports.
+
+## 신간안내, pages 149 and 151
+
+The seven reviews each preserve their cover, publication credits, pagination and price. The advertisement on the intervening page is outside the article. The [article receipt](0035.json) records a match across 79 files in two independent exports.
