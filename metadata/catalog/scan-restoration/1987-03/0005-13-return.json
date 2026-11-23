@@ -1,0 +1,17 @@
+{
+  "entry": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/contest-entries/0005/13-return.json",
+    "sha256": "29efb5a581c5b33f9bc3c215bf5b6f4744227ac5cc202b8d6af25a11212f113c",
+    "bytes": 8600
+  },
+  "article": "0005",
+  "pages": [
+    62
+  ],
+  "machine": "TRIGEM 20XT",
+  "rank": "honorable mention",
+  "assembly_lines": 45,
+  "object_bytes": 94,
+  "copy_bytes": 8192,
+  "branch_targets_checked": 7
+}

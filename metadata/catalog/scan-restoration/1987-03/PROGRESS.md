@@ -135,3 +135,7 @@ Restored Kim Eung-seok’s BASIC listing checksum. All 51 bytes in the main load
 ## Honorable mention 12 of 20, TASC용 HELLO, page 61
 
 Restored Seong Chang-gyeong’s loader, the three-line example and the memory map. Its 4,007-byte range ends at $17A9 after relocation. The printed loader uses a comma between addresses where the prose gives a period. Both readings are preserved. [Entry verification](0005-12-tasc-hello.json)
+
+## Honorable mention 13 of 20, 리턴, page 62
+
+Restored Kim Myeong-jun’s state save and restore utility. Checked all 94 addressed bytes and seven relative branches. The prose alternates between Ctrl-Q and Ctrl-A for restoration. The assembly tests $91. The encoded BASIC line retains visible notation for the control characters and required trailing space, with a volunteer review note. [Entry verification](0005-13-return.json)
