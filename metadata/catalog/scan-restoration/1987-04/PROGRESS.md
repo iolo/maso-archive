@@ -325,3 +325,7 @@ Read all three figures and the three Z80 listings. Encoding their 236 instructio
 ## 마이크로소프트웨어 프로그램 디스켓 (애플용), page 238
 
 Left half of the back-number software catalogue on pages 238–239. All printed entries, month references, disk counts and prices are transcribed by table and year. The [supplementary receipt](unlisted-238.json) pins the transcription and original scan.
+
+## 과월호 디스켓을 판매합니다, page 239
+
+Second page of the facing software catalogue. The five Apple utility columns and the MSX utilities, games and language packages are transcribed, together with the ordering details and directions. The [supplementary receipt](unlisted-239.json) pins the transcription and original scan.
