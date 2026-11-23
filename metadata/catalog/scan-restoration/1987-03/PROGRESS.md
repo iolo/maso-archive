@@ -335,3 +335,7 @@ Restored four readers’ letters and all four editorial replies, including the f
 ## QA, pages 142–143
 
 Restored five questions and replies, both Triple Dump samples, four printed MSX graphics keys and all ten CP/M keyboard mappings. Checked the D049H loader correction against the printed 52H byte. The [article receipt](0037.json) records a match across 143 files in two independent exports.
+
+## 청계천 사람들, page 144
+
+Restored the market column, its report on shops moving within Sewoon Arcade, and the illustrated profile of Hyeopjin’s custom cable business. The [article receipt](0038.json) records a match across 61 files in two independent exports.
