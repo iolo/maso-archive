@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-04/packages/whole-issue/0001.json",
+    "sha256": "14ad5529da17739b325615ed542c5982c256227c79963c104502c774bb759e65",
+    "bytes": 115250
+  },
+  "title": "특집 : 애플 기계어 디버거 : ADBUG",
+  "toc_entry_id": "maso-1987-04-toc-0001",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0001/map.json",
+    "sha256": "ecb81b59b2ddba9f02cbba3ea84f1a4f6b3e1467f60d4928c7c856a79706eef9",
+    "bytes": 79409
+  },
+  "reading": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0001/reading.json",
+    "sha256": "f4b25cd5557a6a5e1d46a21ccd219871f4ecc059cfd79fcce7f8964e8815b3b1",
+    "bytes": 249168
+  },
+  "native_manifest_sha256": "bbbe2011efc611b377954983669a9ca8ffeba2e102d5d0f4f82ed01ff894aa05",
+  "independent_matching_files": 483,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "762d02a9c96b10b59e1d003d2fd56157a9b9e182144616a882c01505b1a6bdb9",
+    "bytes": 67146
+  }
+}

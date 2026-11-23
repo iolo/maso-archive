@@ -4,7 +4,7 @@ Updated 2026-11-23. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 ## April 1987 scan volume
 
-All four covers and the printed contents are restored. The page survey accounts for all 242 supplied numbered scans. Sixteen of the 37 article packages have passed independent rebuilds, including the partial reader postcard missing from pages 167–168. The 1,916-line ADBUG assembly listing on pages 33–38 reproduces all 3,992 initialized bytes in the independently checked machine-code dump. Its page 41 relocation program is transcribed, with one line checksum flagged for review. The rest of that feature, the other articles, supplementary material and volume assembly are in progress. [April restoration log](metadata/catalog/scan-restoration/1987-04/PROGRESS.md)
+All four covers and the printed contents are restored. The page survey accounts for all 242 supplied numbered scans. Seventeen of the 37 article packages have passed independent rebuilds, including the partial reader postcard missing from pages 167–168. ADBUG on pages 20–41 includes the manual, 18 numbered figures, the command chart and all five listings. Its assembly reproduces all 3,992 initialized bytes in the printed dump. The BASIC relocation listing retains one checksum discrepancy. The remaining articles, supplementary material and volume assembly are in progress. [April restoration log](metadata/catalog/scan-restoration/1987-04/PROGRESS.md)
 
 ## March 1987 scan volume
 

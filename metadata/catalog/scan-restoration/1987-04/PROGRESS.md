@@ -139,3 +139,7 @@ Both columns of listing 5 are transcribed. The checksum routine printed on page 
 ## ADBUG assembly source, pages 33–38
 
 All 1,916 numbered lines of listing 3 are transcribed across 22 printed columns. Assembling the transcription in two passes reproduced all 3,992 initialized bytes in listing 4. Five storage reservations and the gap before the final address table account for the other 104 bytes. The source record explains the detached word on page 35 and the displaced zero digits on page 36. The [listing receipt](0001-source.json) pins the text, geometry and comparison. The explanatory pages, figures and first two listings of the ADBUG article remain.
+
+## 특집 : 애플 기계어 디버거 : ADBUG, pages 20–41
+
+Restored all 22 printed pages of the ADBUG feature, including its 18 numbered figures, command chart and five listings. Checked the complete source, dump and relocation program against the downloadable text. The assembly accounts for every initialized byte. The printed BASIC checksum discrepancy and physical line displacements are documented. The [article receipt](0001.json) records a match across 483 files in two independent exports.
