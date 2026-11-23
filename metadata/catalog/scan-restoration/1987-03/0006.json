@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-03/packages/whole-issue/0006.json",
+    "sha256": "9698a9100f006c904bfa0e7c5c0ea22fddd1909c5af5695b55222d411fc87861",
+    "bytes": 24553
+  },
+  "title": "애독자 설문자 당첨자 발표",
+  "toc_entry_id": "maso-1987-03-toc-0006",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0006/map.json",
+    "sha256": "abfdd48defece7e05314eb4e8fb197df1552563c52b7f318f8b9bc38744b2fc5",
+    "bytes": 12249
+  },
+  "reading": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0006/reading.json",
+    "sha256": "2526bd08dcc6dcc3791294da3a8283491b05f43d74ea24b5f9e75cc26a40f130",
+    "bytes": 19733
+  },
+  "native_manifest_sha256": "e63bc2ea00af639b391d9be9a664c48632aea530a7a37df8b998c4cc46899dbd",
+  "independent_matching_files": 108
+}

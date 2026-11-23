@@ -27,3 +27,7 @@ Restored the judging account, all 32 prize-table entries and the separate specia
 ## 응모자 명단, pages 19–21
 
 Transcribed the entrant, title and category on all 418 printed rows. The four machine totals match the printed introduction, including repeated entries. The Brother advertisement on page 21 is mapped separately. The [article receipt](0003.json) records a match across 80 files in two independent exports.
+
+## 애독자 설문자 당첨자 발표, pages 70–71
+
+Restored the reader prize announcement, the prize tables and their sponsors, and the March collection and mailing dates. The printed introduction announces 100 winners. The [article receipt](0006.json) records a match across 108 files in two independent exports.
