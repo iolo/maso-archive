@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-07/packages/whole-issue/0044.json",
+    "sha256": "8b198133fe1fdcf3a3962ed2aa4fd8c5105a71b6f7c993903594fbd5250625e7",
+    "bytes": 6121
+  },
+  "title": "여성 프로그래머",
+  "toc_entry_id": "maso-1987-07-toc-0044",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0044/map.json",
+    "sha256": "c6465bbf6e49782e2ae5cd797bd85588eb37e28e2885652011a7da40628780d4",
+    "bytes": 4393
+  },
+  "reading": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0044/reading.json",
+    "sha256": "dfd37aed53efc1dbb69973d00a20ac1196086988f75fbdfce54d9dbce5af3307",
+    "bytes": 6871
+  },
+  "native_manifest_sha256": "f0c97d043e633c0db2eb75d27a98bea0c7d5405a115dec49ee788ff687f1b6cb",
+  "independent_matching_files": 29
+}

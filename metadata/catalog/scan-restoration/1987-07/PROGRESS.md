@@ -17,3 +17,7 @@ Read all three columns, including the news entries continued at the top of the c
 ## 마이크로소프트웨어의 리스트 출력은 이렇게, page 49
 
 Restored the lower-panel column on printing the magazine’s listings. Checked both Apple control sequences and the two printed examples of letter quality. The MSX dump above has a separate article owner. The [article receipt](0042.json) records a match across 46 files in two independent exports.
+
+## 여성 프로그래머, page 187
+
+Restored the interview with programmer 고은성, including her career change, customs-refund software work and portrait. The upper panel continues the foreign-PC article from page 88. The [article receipt](0044.json) records a match across 29 files in two independent exports.
