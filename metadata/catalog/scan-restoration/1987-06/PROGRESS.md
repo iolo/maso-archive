@@ -7,3 +7,7 @@ The [inventory receipt](inventory.json) identifies 244 numbered scans, four cove
 ## Four cover faces
 
 The front cover and spine identify the printer feature. The inside front advertises 3M diskettes, the inside back shows the two Hyosung computer models and the back gives the Samsung SPC-1500 price as ₩385,000. The [cover receipt](covers.json) identifies the selected labels, source coordinates and matching exports across all 11 cover files.
+
+## Printed contents on page 9
+
+The [contents transcription](contents-page.json) preserves 46 catalog entries in printed order, the masthead, publication credits and two illustrations. All 39 printed starting folios agree with the catalog. The [seven department headings](headings.json) identify their children. The printer feature has its own editorial introduction on page 65 as well as five separately listed articles.
