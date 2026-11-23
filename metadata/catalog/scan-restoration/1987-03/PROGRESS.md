@@ -431,3 +431,7 @@ Restored the order instructions and all seven utilities with the volume month an
 ## 국내 PC의 역사, pages 202–204
 
 Transcribed the seven dated sections for 1981 through 1987 and their photo captions. The year breaks, column continuations and the contemporary forecasts were checked on the page images. The [article receipt](0019.json) records a match across 135 files in two independent exports.
+
+## 글방 컴퓨터 · 집현전 新 S/W 140選, page 22
+
+Transcribed all 136 numbered products, including the jump from 90 to 100, the catalogue key and membership notices. [Page record](unlisted-022.json)
