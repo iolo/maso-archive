@@ -261,3 +261,7 @@ The book notice occupies the lower right corner below the Z80 installment. The b
 ## KCR시리즈로 출퇴근 관리에서 차량관리까지!, page 2
 
 Four card terminals are distinguished by their printed model numbers. The central illustration shows the reader connections. The dealer request and regional contacts are included. The [supplementary receipt](unlisted-002.json) pins the transcription and original scan.
+
+## 이제 컴퓨터를 모르면 안된대요, 아빠!, page 1
+
+The image, educational claims, CPC-300 price, and regional dealer directory belong to the Daewoo IQ 2000 advertisement. Dealer numbers were read from the original scan. The [supplementary receipt](unlisted-001.json) pins the transcription and original scan.
