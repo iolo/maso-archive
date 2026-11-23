@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-04/packages/whole-issue/0029.json",
+    "sha256": "3ff084dc10e059fdabd0076e58d2a772f3e02c25d5800a9b046c8998268a4e0a",
+    "bytes": 85390
+  },
+  "title": "터보광 : 터보 바둑",
+  "toc_entry_id": "maso-1987-04-toc-0029",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0029/map.json",
+    "sha256": "a76c5639030e8713279345baf7c41da3732d9d3dbdea48c27c166e5fe4dd1eee",
+    "bytes": 48419
+  },
+  "reading": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0029/reading.json",
+    "sha256": "61a34febe7342eea8b3b4f953bf1093ff35664de114502f57f6c506871f2bd1c",
+    "bytes": 143318
+  },
+  "native_manifest_sha256": "d1da28a45121dde5852749a06084bb57f56ff3b58048020a1081079caa0a3536",
+  "independent_matching_files": 356,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "867c87ca0f529212726cbcafa073ca225a9f8d81d0c2a623ab6243147751ae07",
+    "bytes": 47203
+  }
+}

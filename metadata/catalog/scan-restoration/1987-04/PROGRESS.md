@@ -401,3 +401,7 @@ Restored the keyboard layouts, scan matrix, all five listings, 16-row display an
 ## BDS-C로 작성한 CP/M 디스크 에디터, pages 210–221
 
 Restored the four BDS-C listings, both diagrams and six examples. In the nine sector dumps, 71 of 72 row checksums match. Example 5 on page 213 prints EB beside a visibly retouched row that sums to 57. The download preserves the editor and its three headers, including the printed octal DEL definition. The [article receipt](0023.json) records a match across 285 files in two independent exports.
+
+## 터보광 : 터보 바둑, pages 222–236
+
+Restored the playing instructions, cursor diagram, ten capture diagrams and all 22 panels of the Pascal listing. The download reproduces the reviewed 1,382 lines from PROGRAM BADUCK through END. Its four functions and 39 procedures include board display, capture detection, timekeeping, saving and replay. Delimiters, control blocks and numeric branch targets check out. Execution under period Turbo Pascal remains untested. The [article receipt](0029.json) records a match across 356 files in two independent exports.
