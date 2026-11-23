@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-04/packages/whole-issue/0024.json",
+    "sha256": "091ce89820791d6711813cae245aa3664704d1681d847cfcec7d762a1e733f49",
+    "bytes": 38146
+  },
+  "title": "컴퓨터 그래픽 : MOD를 이용한 그래픽",
+  "toc_entry_id": "maso-1987-04-toc-0024",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0024/map.json",
+    "sha256": "d690d351923fbc3eb32ec06d99eedc7b175ec052c81182c2ed6d3d4c4a36e048",
+    "bytes": 22555
+  },
+  "reading": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0024/reading.json",
+    "sha256": "c30aa06dab87167638069d0068b0d9ee82d3bcdd853fc95b3958ef246ee80cab",
+    "bytes": 30416
+  },
+  "native_manifest_sha256": "c5528cdcb8ca0008d5ad49739405b141d0698372142e4247488cfd054c874a19",
+  "independent_matching_files": 168,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "e7deae2394cf1a68b3149a9b33c00a1c10dddf3a930d038a6222b9258b48d5f8",
+    "bytes": 6386
+  }
+}

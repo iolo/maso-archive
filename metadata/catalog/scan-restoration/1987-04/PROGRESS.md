@@ -167,3 +167,7 @@ Read the MAEC service list, the LC-1200 and LC-1800 specifications, UPS features
 ## 국내뉴스, pages 137–140
 
 Restored the domestic news and notices, both award rosters, the competition schedule and the thirteen used computer listings. Checked the column and page continuations against the four scans. The [article receipt](0032.json) records a match across 190 files in two independent exports.
+
+## 컴퓨터 그래픽 : MOD를 이용한 그래픽, pages 170–173
+
+Transcribed the three IBM PC and three Apple graphics programs, the three output figures and the MSX adaptation notes. Tokenizing the three Apple listings and applying the printed checker reproduced all 109 line checksums (39, 33 and 37 respectively). The [article receipt](0024.json) records a match across 168 files in two independent exports.
