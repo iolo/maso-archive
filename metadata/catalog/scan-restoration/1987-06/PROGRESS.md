@@ -31,3 +31,7 @@ Restored the bulletin, the Apple and MSX disk menus and two May errata, includin
 ## 마이크로 소프트웨어를 정기구독 하시려면 이렇게 하십시오, page 190
 
 The three columns below the reader quiz give the subscription benefits, giro and postal payment instructions, rates and overseas contact. The [supplementary receipt](unlisted-190.json) pins the transcription and original scan.
+
+## 정보시대의 책들 · 실무 OA, page 182
+
+The book notice occupies the lower-right panel under the two May errata. The cover and its adjacent description are separately mapped. The [supplementary receipt](unlisted-182.json) pins the transcription and original scan.
