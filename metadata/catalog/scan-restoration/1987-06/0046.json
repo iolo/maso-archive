@@ -1,0 +1,29 @@
+{
+  "article": {
+    "path": "archive/scans/1987-06/packages/whole-issue/0046.json",
+    "sha256": "b0090041dfae95af1ceb2035a30584ddb85c5c1ab3e5f69400d9ec6dd4506e9c",
+    "bytes": 32976
+  },
+  "title": "쉘의 구현",
+  "toc_entry_id": "maso-1987-06-toc-0046",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0046/map.json",
+    "sha256": "f5b556d0acecc099f3208c4d55f5b1f53e2ff9d766e7e439e5cf8e03a9da8cc2",
+    "bytes": 18607
+  },
+  "reading": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0046/reading.json",
+    "sha256": "4cb7212d1cc32871889a46043f618543da9953f53308d71d45cc31f0a2c34b00",
+    "bytes": 46900
+  },
+  "native_manifest_sha256": "52687204724d97e83cdbe5578aad2b6315ac0d930079954f5cd5378313e71744",
+  "independent_matching_files": 133,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "5162f46f4b96449645769c8974f8537a9fe0b65625054bbaaca34ea48380df80",
+    "bytes": 10503
+  },
+  "printed_numbered_lines": 492
+}

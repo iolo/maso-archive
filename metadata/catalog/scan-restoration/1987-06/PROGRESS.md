@@ -407,3 +407,7 @@ The CHECK.COM loader preserves all 135 DATA rows. Decoding the exported listing 
 ## 터보 램상주 툴박스, pages 223–227
 
 Reviewed the three Turbo Pascal listings against the two sideways pages and checked 164, 37 and 24 consecutive numbered lines in the download. The article preserves both compiler screens, the differing descriptions of the DOS-busy test and the four-argument hotkey example printed beside the five-argument interface. The [article receipt](0044.json) records a match across 175 files in two independent exports.
+
+## 쉘의 구현, pages 230–237
+
+The independent export preserves all 492 numbered SHELL.PAS lines, the batch example and the typesetting note. Line 274 ends in an unfinished comment on page 235. The article is partial and the listing retains the printed syntax for volunteer review. The [article receipt](0046.json) records a match across 133 files in two independent exports.
