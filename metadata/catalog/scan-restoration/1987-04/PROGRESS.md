@@ -211,3 +211,7 @@ Transcribed the reader questionnaire, detachable subscription fields, all three 
 ## C를 배우자(1) : C언어의 소개, pages 66–71
 
 Restored the six-page C course opener, including both diagrams, the five-book reference guide, and the numbered programs. A close view of page 70 confirms the missing closing brace in the printed Fibonacci program. The [article receipt](0008.json) records a match across 229 files in two independent exports.
+
+## 정보시대의 책들, page 122
+
+Read the two book descriptions and mapped their separate cover reproductions below the MSX-DOS compatibility article. The [supplementary receipt](unlisted-122.json) pins the transcription and original scan.
