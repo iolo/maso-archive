@@ -1,0 +1,17 @@
+{
+  "entry": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/contest-entries/0005/07-program-converter.json",
+    "sha256": "fc5a9a06c7863d726dd180dac9c7823445523d6db7f668079afa00a0cfa6ae22",
+    "bytes": 7352
+  },
+  "article": "0005",
+  "pages": [
+    56
+  ],
+  "machine": "PC-8000",
+  "rank": "honorable mention",
+  "encoded_characters": 148,
+  "matching_object_bytes": 74,
+  "numbered_source_lines": 36,
+  "worked_substitutions": 2
+}

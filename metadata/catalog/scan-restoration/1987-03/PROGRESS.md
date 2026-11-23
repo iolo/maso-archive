@@ -111,3 +111,7 @@ Corrected the Bank DOS review note to identify its patch comments as printed, an
 ## Honorable mention 6 of 20, 베이직에서 찾아요, page 55
 
 Restored No Byeong-yeon’s BASIC search, including its literal and token searches, ampersand-vector example and terminal output. The 172 encoded characters in the opening listing match the separate worked example byte for byte. [Entry verification](0005-06-find-in-basic.json)
+
+## Honorable mention 7 of 20, 프로그램 변환기, page 56
+
+Restored Jeon Jeong-hwan’s program converter, including the examples that replace a character or a BASIC token. All 74 bytes decoded from its A–P string match the addressed assembly listing. [Entry verification](0005-07-program-converter.json)
