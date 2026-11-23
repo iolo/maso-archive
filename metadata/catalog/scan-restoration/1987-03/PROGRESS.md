@@ -379,3 +379,7 @@ Transcribed the font-file reader and the main resident display program through i
 ## 허큘레스용 기울여 풀어쓰기 한글, pages 146–171 and 180
 
 Restored the guide, essay, figures and all sixteen listings. The printed font tables made it possible to read the 21-line startup message in its own slanted Hangul. Its [message receipt](0014-message.json) records the 1,521 recovered bytes and the uncertain strokes in the developer credit. The listing download matches the article code blocks line for line. The [article receipt](0014.json) records a match across 512 files in two independent exports.
+
+## 희망전자개발 · 국민보급형 PC, page 181
+
+Restored the 16-bit PC announcement with its nine specifications and its two recruitment notices. [Page record](unlisted-181.json)
