@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-04/packages/whole-issue/0002.json",
+    "sha256": "41fed13c9b981a37effaf8ee8601f607a017e4355ec98f17a56ec4f02d10f368",
+    "bytes": 24463
+  },
+  "title": "기획 : IBM-PC 호환기종 : 벤치마크 테스트",
+  "toc_entry_id": "maso-1987-04-toc-0002",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0002/map.json",
+    "sha256": "468649ea9b5da96bc6b7ff7d3705943ba67071dd91d6ce4603fa460a1c990b20",
+    "bytes": 15332
+  },
+  "reading": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0002/reading.json",
+    "sha256": "276d544364a8929cbf46a2021935213a8aec25544484a5996b166d752149a92c",
+    "bytes": 34947
+  },
+  "native_manifest_sha256": "63cbd5f7559d10e14ac079dd0595cb5550b8888f1d959a34af131e20114826da",
+  "independent_matching_files": 113
+}
