@@ -207,3 +207,7 @@ Restored the six sections, six numbered figures, three program panels and the tw
 ## 컴퓨터전문매장 개장 · 청운서림, page 108
 
 Restored the Cheongun bookstore advertisement below the FDT article, including its services, membership card, Daegu street map and opening hours. [Page record](unlisted-108.json)
+
+## 이제 컴퓨터를 모르면 안된대요, 아빠!, page 1
+
+Restored the Daewoo IQ 2000 advertisement, including the CPC-300 price of ₩345,000, the 128 KB and 512-color claims, and the regional dealer directory. [Page record](unlisted-001.json)
