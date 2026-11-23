@@ -6,6 +6,8 @@ Updated 2026-11-23. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 All 240 numbered scans and four cover faces have passed the inventory check. The printed contents list the reader survey on page 207. The donor recorded a damaged postcard, and scans 207–208 are missing. [March restoration log](metadata/catalog/scan-restoration/1987-03/PROGRESS.md)
 
+The ranked contest article is restored across all 25 of its pages. Two independent exports matched across 781 files. Of the separate article’s 20 honorable mentions, the ten IQ-1000 and PC-8000 entries on pages 50–59 have individual restoration records. The March volume remains in progress. [Ranked contest article receipt](metadata/catalog/scan-restoration/1987-03/0004.json)
+
 ## February 1987 scan volume
 
 Restoration of the supplied February 1987 volume is complete from front cover to back cover. All 244 numbered pages and four cover faces have a recorded use. The 40 contents entries resolve to 36 articles and four headings. Of the 36 articles, 34 are readable and two are partial. The Turbo scheduler save prompt ends mid-statement on page 99. The MS-DOS lesson retains the caption and empty illustration area for figure 1 on page 213.
