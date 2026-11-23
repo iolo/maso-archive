@@ -423,3 +423,7 @@ The seven-page Edlin lesson includes the editing transcript, keyboard functions,
 ## 데이터베이스 : RDB의 표현수법, pages 189–193
 
 The final installment compares queries and output programming in dBASE III, R:BASE 5000 and Informix 3.3. The article preserves the eight figure captions and labels, worked examples and four-part series index. The [article receipt](0017.json) records a match across 250 files in two independent exports.
+
+## IBM-PC 유틸리티 디스켓 #1, page 193
+
+Restored the order instructions and all seven utilities with the volume month and page cited for each. [Page record](unlisted-193.json)
