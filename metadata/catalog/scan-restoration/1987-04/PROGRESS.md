@@ -11,3 +11,7 @@ The front cover identifies ADBUG and the IBM PC benchmark feature. The inside fr
 ## Printed contents and headings on page 9
 
 All 41 catalog entries have been checked against the [printed contents](contents-page.json). Each of the 37 printed starting folios agrees with the catalog. The four [department headings](headings.json) have individually identified children. The survey at page 167 has title evidence on page 9. The printed credits and the two illustrations on the contents page are recorded with their coordinates.
+
+## 애독자 설문지, contents on page 9, missing pages 167–168
+
+The title and printed folio survive on page 9. The two donor notes agree about the torn-out postcard. The partial article records those limits and preserves the surviving title and reference. The [article receipt](0041.json) records a match across 16 files in two independent exports.
