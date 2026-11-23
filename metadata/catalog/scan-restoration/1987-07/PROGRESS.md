@@ -9,3 +9,7 @@ Source files 89–92 are four intact two-panel foldouts. The filename jump to 97
 ## Four cover faces
 
 Checked the July masthead, date, price, Hangul-card feature and spine against the front cover. The remaining faces advertise SKC diskettes, DACOM-NET Service and the Samsung SPC-1500. The observations retain the torn binding edges on both inside faces. Two independent builds matched across all 11 files. [Cover receipt](covers.json)
+
+## Printed contents on page 9
+
+Read all three columns, including the news entries continued at the top of the center column. All 49 catalog identities map to printed entries. The 41 printed starting folios agree with the catalog. Eight unpaginated departments have separate heading records. The imprint dates this volume to July 1, 1987 and gives serial 45. [Contents receipt](contents-page.json) · [Heading receipts](headings.json)

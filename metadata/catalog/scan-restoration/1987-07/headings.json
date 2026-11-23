@@ -1,0 +1,101 @@
+{
+  "volume": "1987-07",
+  "headings": [
+    {
+      "evidence": {
+        "path": "archive/scans/1987-07/restoration/whole-issue/headings/maso-1987-07-toc-0001.json",
+        "sha256": "e838e89a4e165c22c46d6a76ca0432efa0e71fc3a4ff4a5eb44da259683c51ad",
+        "bytes": 862
+      },
+      "validation": {
+        "path": "archive/scans/1987-07/restoration/whole-issue/headings/maso-1987-07-toc-0001-validation.json",
+        "sha256": "c25633b7594ef734023518b42fe2bc0f2e10beac266a7f4a56cea02deda31f8e",
+        "bytes": 410
+      }
+    },
+    {
+      "evidence": {
+        "path": "archive/scans/1987-07/restoration/whole-issue/headings/maso-1987-07-toc-0004.json",
+        "sha256": "6d9f0ea7f37262a0b40a68f88c619f705d2bbe053a39856b39341fc0a635b201",
+        "bytes": 899
+      },
+      "validation": {
+        "path": "archive/scans/1987-07/restoration/whole-issue/headings/maso-1987-07-toc-0004-validation.json",
+        "sha256": "b970482d80c7c94aaec1bd48c51c9811403797f303d89353ae7b617cbaf59797",
+        "bytes": 410
+      }
+    },
+    {
+      "evidence": {
+        "path": "archive/scans/1987-07/restoration/whole-issue/headings/maso-1987-07-toc-0010.json",
+        "sha256": "d6e397f09113e93b3e830fae44d2d349a8656f5cab82f096ed5368f670f0c50b",
+        "bytes": 888
+      },
+      "validation": {
+        "path": "archive/scans/1987-07/restoration/whole-issue/headings/maso-1987-07-toc-0010-validation.json",
+        "sha256": "7b119d539c8f283f420940002fc1090b9f21600bc1f02a42152783f1c9c794ed",
+        "bytes": 410
+      }
+    },
+    {
+      "evidence": {
+        "path": "archive/scans/1987-07/restoration/whole-issue/headings/maso-1987-07-toc-0014.json",
+        "sha256": "56eaf696ba185262973257be3e4a9d08eaf9f7b7da4c1fb925a2f04903305a99",
+        "bytes": 885
+      },
+      "validation": {
+        "path": "archive/scans/1987-07/restoration/whole-issue/headings/maso-1987-07-toc-0014-validation.json",
+        "sha256": "951b5bc19e316a257cf2ce212a46b8dc07d9b13a27bdf40fb1758d704e35dcec",
+        "bytes": 410
+      }
+    },
+    {
+      "evidence": {
+        "path": "archive/scans/1987-07/restoration/whole-issue/headings/maso-1987-07-toc-0018.json",
+        "sha256": "a01ab0e772733c2c16c684e8dee08d6ef59722c5e85e2867976c0d938131a4c3",
+        "bytes": 853
+      },
+      "validation": {
+        "path": "archive/scans/1987-07/restoration/whole-issue/headings/maso-1987-07-toc-0018-validation.json",
+        "sha256": "5f1f5f1acce111c0bb473a754c105e5dd9df232152492801aced5156dde0d40e",
+        "bytes": 410
+      }
+    },
+    {
+      "evidence": {
+        "path": "archive/scans/1987-07/restoration/whole-issue/headings/maso-1987-07-toc-0022.json",
+        "sha256": "1fe2f0b9db285ee05116791d85997910f4a49b4b4348717b5964f0ace4ae177e",
+        "bytes": 1152
+      },
+      "validation": {
+        "path": "archive/scans/1987-07/restoration/whole-issue/headings/maso-1987-07-toc-0022-validation.json",
+        "sha256": "ef723e165c1d45461b6eba9cf23549a5fc32af3db3833291e7dae6e30e3a44ae",
+        "bytes": 412
+      }
+    },
+    {
+      "evidence": {
+        "path": "archive/scans/1987-07/restoration/whole-issue/headings/maso-1987-07-toc-0038.json",
+        "sha256": "105f1c9732149b49473c044a2d96a2e86f62d1b860d1f262b4ee60c0180bb889",
+        "bytes": 856
+      },
+      "validation": {
+        "path": "archive/scans/1987-07/restoration/whole-issue/headings/maso-1987-07-toc-0038-validation.json",
+        "sha256": "cedbe538a3dd7999a01883c332941c9665455cdfb58f517bcc4157273f83cc93",
+        "bytes": 410
+      }
+    },
+    {
+      "evidence": {
+        "path": "archive/scans/1987-07/restoration/whole-issue/headings/maso-1987-07-toc-0041.json",
+        "sha256": "a56846dc19dd79e8055435ddacb60aaa8a9944be44f02fad949c61fda7b45902",
+        "bytes": 919
+      },
+      "validation": {
+        "path": "archive/scans/1987-07/restoration/whole-issue/headings/maso-1987-07-toc-0041-validation.json",
+        "sha256": "e669ca4de8b7420fb93082e0a57ef4b58370d37f83fc3123795317359f869920",
+        "bytes": 410
+      }
+    }
+  ]
+}
