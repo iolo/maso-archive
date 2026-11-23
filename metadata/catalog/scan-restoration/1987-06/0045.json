@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-06/packages/whole-issue/0045.json",
+    "sha256": "83a16995562fc8aa34348abd8ca938ddd7c5e729d5bb72611e9423446d43394a",
+    "bytes": 18215
+  },
+  "title": "커서를 마음대로",
+  "toc_entry_id": "maso-1987-06-toc-0045",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0045/map.json",
+    "sha256": "19dbb367923ebe1f5a8ba109060c2cfa59d345603d5ca3d5c6a23ba6aa8f6247",
+    "bytes": 8900
+  },
+  "reading": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0045/reading.json",
+    "sha256": "e7894f070b5c861e4b5110a7dd41e01f109857ddfd3a35e93e3a5dba851955ba",
+    "bytes": 17342
+  },
+  "native_manifest_sha256": "d591e294b811c1c2988a7717b8d5621fdfb34bea6fcadb1ca0614460e17047f3",
+  "independent_matching_files": 81,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "3b50a583aaad23831ed1a6f4b03da633c0b989ebf7c639ee51da64c3922468f8",
+    "bytes": 2726
+  }
+}

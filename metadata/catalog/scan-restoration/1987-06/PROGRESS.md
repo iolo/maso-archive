@@ -187,3 +187,7 @@ The civil-service examination cartoon introduces the information-services advert
 ## 큐닉스 vs IBM? · 옴니스테이션, page 7
 
 Checked the teacher-and-pupil copy, the illustration, the Omnistation photograph and claims about character handling, and the company contact line. The [supplementary receipt](unlisted-007.json) pins the transcription and original scan.
+
+## 커서를 마음대로, pages 228–229
+
+Checked the sideways Turbo Pascal listing against both columns. The download preserves the line positions from Program Key_Beep on line 1 through the main end on line 113. Compilation on a period system remains untested. The [article receipt](0045.json) records a match across 81 files in two independent exports.
