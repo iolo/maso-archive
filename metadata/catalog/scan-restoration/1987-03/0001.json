@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-03/packages/whole-issue/0001.json",
+    "sha256": "fc2f0390efc84aa5aa04c5fbca4bdf435015303227253b7bdd56e60eaf9a6b3e",
+    "bytes": 3627
+  },
+  "title": "특집 : 제3회 1라인 콘테스트 수상작 발표 : 1라인 콘테스트 수상작 발표",
+  "toc_entry_id": "maso-1987-03-toc-0001",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0001/map.json",
+    "sha256": "c77b7da11fb87b1f024b193f8808b97f8a17f4d3481bcd54224fa13bed40c362",
+    "bytes": 3581
+  },
+  "reading": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0001/reading.json",
+    "sha256": "b18b290d198ade6b8c297c65991047f1019d827d8e7b8515b1883cc9c61ac4a8",
+    "bytes": 2112
+  },
+  "native_manifest_sha256": "84b57dce13a6ada877c14dd413409fc2aa68c8d461e458b3ec7681d6898d716a",
+  "independent_matching_files": 18
+}

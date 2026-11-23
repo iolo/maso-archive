@@ -11,3 +11,7 @@ Restored the contest cover and the SKC, Hyosung and Samsung advertisements. The 
 ## Printed contents and page ownership
 
 Checked all 44 [catalog entries against page 9](contents-page.json). Thirty-three have identifiable body scans, ten are [section headings](headings.json), and the reader survey survives through its title and folio alone. The contest opener on page 16 has its own illustrated page. The [source survey](source-location-survey.json) accounts for each of the 240 numbered scans, including the advertisement between contest entries on page 27, the two articles sharing page 139 and the subscription mailer on pages 241–242.
+
+## 특집 : 제3회 1라인 콘테스트 수상작 발표 : 1라인 콘테스트 수상작 발표, page 16
+
+Read the illustrated opening, including the eleven printed folios and all four machine groups. The [article receipt](0001.json) records a match across 18 files in two independent exports.
