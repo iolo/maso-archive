@@ -1,0 +1,24 @@
+{
+  "entry": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/contest-entries/0004/05-variable-pointer.json",
+    "sha256": "ef4f0ac2000f2ab30a0146d5ebb76c480bd0ccf9a000c40f3e76519b9157ca41",
+    "bytes": 12286
+  },
+  "article": "0004",
+  "pages": [
+    34,
+    35
+  ],
+  "machine": "PC-8000",
+  "rank": 2,
+  "numbered_source_lines": 19,
+  "matching_object_bytes": 16,
+  "memory_dump_bytes": 185,
+  "example_pointer_values_checked": [
+    2166,
+    2173,
+    2180,
+    2216
+  ],
+  "additional_program": "장미 한송이"
+}

@@ -47,3 +47,7 @@ Restored Song Dae-yong’s MSX adapter for printing Hangul with an Apple-compati
 ## Ranked contest entry 4 of 12, 뱅크 도스, pages 32–33
 
 Restored Park Mun-seo’s DOS 3.3 bank selector, both catalog displays, the directory diagram and all 40 source lines. All 37 object bytes in the three code segments match the BASIC loader. Two patch addresses in the source comments differ from the loader. The [entry receipt](0004-04-bank-dos.json) identifies the source for both readings.
+
+## Ranked contest entry 5 of 12, 변수 포인터, pages 34–35
+
+Restored Kim Myeong-jun’s variable pointer, both BASIC examples and No Byeong-yeon’s separate rose-drawing program. All 16 machine-code bytes match the one-line loader. The 185-byte memory display confirms the four addresses returned by the example and the four-character string used by both string variables. [Verification record](0004-05-variable-pointer.json)
