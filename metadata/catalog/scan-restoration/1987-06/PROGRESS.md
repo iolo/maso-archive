@@ -223,3 +223,7 @@ Checked all three sections of the original bank form, their giro number, validat
 ## 영수증 뒷면 · 정보시대 설립목적 및 사업내용, page 242
 
 Read the tax-invoice and remittance fields, the three subscription rates and the publisher’s objectives, activities and shareholder list on the reverse of the payment form. The [supplementary receipt](unlisted-242.json) pins the transcription and original scan.
+
+## 정보시대의 책들 · 정기구독 우편엽서 앞면, page 243
+
+Checked the four book blurbs, prices, remittance details and sideways postcard. The postal validity dates are 1986-02-25 to 1988-02-24. Page 244 is the reverse. The [supplementary receipt](unlisted-243.json) pins the transcription and original scan.
