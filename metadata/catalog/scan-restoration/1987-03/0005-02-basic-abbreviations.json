@@ -1,0 +1,18 @@
+{
+  "entry": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/contest-entries/0005/02-basic-abbreviations.json",
+    "sha256": "a97f75f0eae151723ed4b286e2ef85938bc79a81014ea38faf70d308720b4f28",
+    "bytes": 7784
+  },
+  "article": "0005",
+  "pages": [
+    51
+  ],
+  "machine": "IQ-1000",
+  "rank": "honorable mention",
+  "loader_bytes": 88,
+  "matching_object_bytes": 87,
+  "source_lines": 45,
+  "abbreviation_examples": 9,
+  "differing_offset": 15
+}

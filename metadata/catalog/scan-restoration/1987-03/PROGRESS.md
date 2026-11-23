@@ -87,3 +87,7 @@ Restored Cha Jae-chun’s double-page RAM program and all three worked examples.
 ## 각 기종별 1,2,3등 수상작, pages 24–26 and 28–49
 
 Restored all twelve ranked submissions across four machine categories. The article uses 205 source regions on 25 pages. Checked the combined reading against every individual entry and the listing download against the assembled code. Page 27 contains advertisements. The [article receipt](0004.json) records a match across 781 files in two independent exports.
+
+## Honorable mention 2 of 20, 베이직 명령어의 줄임꼴, page 51
+
+Restored Hwang Seong-gyu’s BASIC abbreviations, all nine examples and the 45-line annotated source. The loader and the source agree on 87 of 88 bytes. The loader’s first loop jumps to $F303, three bytes past the printed LOOP1 label. [Entry verification](0005-02-basic-abbreviations.json)
