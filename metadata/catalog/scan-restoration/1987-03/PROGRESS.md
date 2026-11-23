@@ -167,3 +167,7 @@ Restored Kim Yong-ung’s SPD print-speed command, its 0–255 scale, loader and
 ## Honorable mention 20 of 20, 텍스트 하드카피, page 69
 
 Restored Jang Seok-won’s text hardcopy utility. All 45 loader bytes match the addressed listing. The two loops print 2,048 characters. The prose prints a conflicting hexadecimal endpoint of 7FFFH. [Entry verification](0005-20-text-hardcopy.json)
+
+## 각 기종별 장려상 수상작, pages 50–69
+
+Restored all 20 honorable mentions, five for each of the four computers. The full article preserves every source region from the individually reviewed entries. The listing download was checked against those entries, including the distinct disk and tape versions and the marked control characters. The [article receipt](0005.json) records a match across 902 files in two independent exports.

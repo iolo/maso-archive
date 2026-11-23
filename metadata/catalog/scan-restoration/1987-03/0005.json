@@ -1,0 +1,31 @@
+{
+  "article": {
+    "path": "archive/scans/1987-03/packages/whole-issue/0005.json",
+    "sha256": "f83db38bcc6333181416533927bef97269a2a8608f839802a3eaf8512827ef0f",
+    "bytes": 214298
+  },
+  "title": "각 기종별 장려상 수상작",
+  "toc_entry_id": "maso-1987-03-toc-0005",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0005/map.json",
+    "sha256": "f3de0c516eae9cf62baec59736ab13081a30a1eb449eba3f1a3c324c9ae5aaff",
+    "bytes": 101995
+  },
+  "reading": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0005/reading.json",
+    "sha256": "097c26db6d9931414cf3ac87cc5c98cb40d0bf3ae0345624953038393a7f8d4e",
+    "bytes": 162632
+  },
+  "native_manifest_sha256": "722c5d3b1bba3c1896571941a9280a7aa099076c0fcbe7ed354bc2edb63ffcf3",
+  "independent_matching_files": 902,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "f7cca7efe486c4fe0c0516b143bb8ee1197c0a4103b71a27b71a883a9a769c17",
+    "bytes": 18767
+  },
+  "verified_entry_count": 20,
+  "verified_entry_regions": 230,
+  "verified_listing_regions": 51
+}
