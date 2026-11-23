@@ -1,0 +1,81 @@
+{
+  "volume": "1987-07",
+  "source_set": {
+    "path": "archive/scans/1987-07/restoration/input-qualification-01/source-set.json",
+    "sha256": "6f54421e3572fa39d7c227a4601c09f61c2e892e8c684d1e901e79d4e5e0d846",
+    "bytes": 132227
+  },
+  "queue": {
+    "path": "archive/scans/1987-07/restoration/input-qualification-01/queue.jsonl",
+    "sha256": "69041b78d65e4735e27c25f3c1fe74621fb014775c797c436f495bb5dffa99df",
+    "bytes": 45425
+  },
+  "reference_images_checked": 246,
+  "ordered_sources": 244,
+  "numbered_source_images": 240,
+  "cover_faces": 4,
+  "extras_outside_sequence": [
+    {
+      "path": "archive/scans/1987-07/extras/page019_cut.jpg",
+      "sha256": "e892ed127a9137796a7015b5b69ecb9db2fedb188c97de2a420e3306f4c10c88",
+      "bytes": 10996964
+    },
+    {
+      "path": "archive/scans/1987-07/extras/page020_cut.jpg",
+      "sha256": "b63ed921e9f93eeff14a0d8726fc171363288c52f2b1a94178866b430021a0ec",
+      "bytes": 14504767
+    }
+  ],
+  "toc_identities": 49,
+  "missing_source_filename_numbers": [
+    93,
+    94,
+    95,
+    96
+  ],
+  "foldout_sources": [
+    {
+      "path": "archive/scans/1987-07/pages/page-089.jpg",
+      "sha256": "edf53850a657b97efe3318b72e858e544091b9413a466d5b7454fe44e7c7467e",
+      "bytes": 21137900
+    },
+    {
+      "path": "archive/scans/1987-07/pages/page-090.jpg",
+      "sha256": "7d702b1dce2bd62d4ccd7364c55c529ad0221996aac4c7bb48d48b18a5ff87a0",
+      "bytes": 20424517
+    },
+    {
+      "path": "archive/scans/1987-07/pages/page-091.jpg",
+      "sha256": "266efb18e7eff5a07865b556a9f2cee69aa0479e0dff5f2ec3d0de2f77288a3a",
+      "bytes": 21040533
+    },
+    {
+      "path": "archive/scans/1987-07/pages/page-092.jpg",
+      "sha256": "05a35bafa211ebd1adc91aee19adaf872b100d136e53f14613bffc4dafb63037",
+      "bytes": 24395374
+    }
+  ],
+  "early_reading_order": [
+    24,
+    29,
+    30,
+    25,
+    26,
+    27,
+    28,
+    31
+  ],
+  "donor_notes": [
+    {
+      "path": "archive/scans/1987-07/notes/마이크로소프트웨어_043호_1987_07_손상(1).txt",
+      "sha256": "33abde6b68f812be8dab3bdefb39004f6dbc4437a4e4cb7769f0f618c4cb18bf",
+      "bytes": 60
+    },
+    {
+      "path": "archive/scans/1987-07/notes/마이크로소프트웨어_043호_1987_07_손상.txt",
+      "sha256": "33abde6b68f812be8dab3bdefb39004f6dbc4437a4e4cb7769f0f618c4cb18bf",
+      "bytes": 60
+    }
+  ],
+  "review": "Source numbers 89–92 each contain two panels. The jump to 97 alone does not establish missing leaves. The ad in source 29 occupies a provisional position before source 30, which carries printed page 26."
+}

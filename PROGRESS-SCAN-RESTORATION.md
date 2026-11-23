@@ -2,6 +2,10 @@
 
 Updated 2026-11-24. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
+## July 1987 scan volume
+
+The source inventory pass verified all 246 retained JPEGs and reconciled the 244 images in reading order with the two alternative advertisement scans. Four wide foldouts and the corrected early page order require attention during article mapping. The volume restoration is in progress. [July restoration log](metadata/catalog/scan-restoration/1987-07/PROGRESS.md)
+
 ## June 1987 scan volume
 
 Restoration of the supplied June 1987 volume is complete from front cover to back cover. All 244 numbered scans and four cover faces have a recorded use. The 46 contents entries resolve to 39 articles and seven headings. The export also includes the printed contents and 62 supplementary transcriptions. Of the 39 articles, 37 are readable and two are partial. The MAD80 dump has a splice on page 158, and the DOS shell listing on page 235 ends one comment mid-line. [June restoration log](metadata/catalog/scan-restoration/1987-06/PROGRESS.md)
