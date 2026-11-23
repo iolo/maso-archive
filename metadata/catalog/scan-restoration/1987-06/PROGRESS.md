@@ -247,3 +247,7 @@ Read the Edlin sessions and the successive ARCHIVE.BAT versions, including the w
 ## 마이크로 소프트웨어 과월호 · 정보시대의 책들 · 실무 OA, page 123
 
 Page 123 has two publisher advertisements in the right column. The upper box lists back-volume indexes and ordering details. The lower panel carries the OA book cover and its blurb. The [supplementary receipt](unlisted-123.json) pins the transcription and original scan.
+
+## 동화컴퓨터, page 113
+
+The advertisement below the rotated program listing has June-specific copy for dental insurance claims and three packaged business programs. The [supplementary receipt](unlisted-113.json) pins the transcription and original scan.
