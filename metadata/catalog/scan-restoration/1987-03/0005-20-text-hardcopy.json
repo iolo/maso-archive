@@ -1,0 +1,17 @@
+{
+  "entry": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/contest-entries/0005/20-text-hardcopy.json",
+    "sha256": "e48cf9a7d336ad30fc2bf5cf41bab2641c9728ac34df28cbea1a085c1e7e660f",
+    "bytes": 7295
+  },
+  "article": "0005",
+  "pages": [
+    69
+  ],
+  "machine": "SPC-1000",
+  "rank": "honorable mention",
+  "routine_bytes": 45,
+  "assembler_rows": 33,
+  "printed_rows": 64,
+  "characters_per_row": 32
+}

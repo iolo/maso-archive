@@ -163,3 +163,7 @@ Restored Park Hwan-gu’s three-page main display and one-page scratch display. 
 ## Honorable mention 19 of 20, SPEED, page 68
 
 Restored Kim Yong-ung’s SPD print-speed command, its 0–255 scale, loader and assembly. Checked the count byte, all four relative branches and the two patched entry addresses. [Entry verification](0005-19-speed.json)
+
+## Honorable mention 20 of 20, 텍스트 하드카피, page 69
+
+Restored Jang Seok-won’s text hardcopy utility. All 45 loader bytes match the addressed listing. The two loops print 2,048 characters. The prose prints a conflicting hexadecimal endpoint of 7FFFH. [Entry verification](0005-20-text-hardcopy.json)
