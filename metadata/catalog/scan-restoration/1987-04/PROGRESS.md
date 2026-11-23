@@ -35,3 +35,7 @@ Both annotated listings, both command examples, the introductory loop and all tw
 ## 테이프 유틸리티, pages 134–135
 
 The cassette directory example and all 119 numbered MSX BASIC lines survive, including both machine-code DATA tables. The listing download preserves the line sequence across four columns. The [article receipt](0020.json) records a match across 54 files in two independent exports.
+
+## 게시판 ,디버깅 룸, page 132
+
+The disk and tape menus and both March errata are transcribed. The lower computer advertisement is mapped separately. The [article receipt](0031.json) records a match across 45 files in two independent exports.
