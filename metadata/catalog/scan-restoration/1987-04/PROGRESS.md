@@ -273,3 +273,7 @@ The reading covers all 25 numbered ASM/FORTH directives, the 15 operand table en
 ## X-TAL SERIES 모뎀은 해외시장에서도 호평받고 있습니다, page 3
 
 The rack photograph and four smaller product photographs have separate evidence from the two specifications columns. The model qualifiers, rates and telex are retained. The [supplementary receipt](unlisted-003.json) pins the transcription and original scan.
+
+## 무엇을 망설이십니까?, page 4
+
+The Champion-AT and Turbo prices exclude VAT. The 86XT recommended prices, printer offer and dealer directory are transcribed from the printed advertisement. The [supplementary receipt](unlisted-004.json) pins the transcription and original scan.
