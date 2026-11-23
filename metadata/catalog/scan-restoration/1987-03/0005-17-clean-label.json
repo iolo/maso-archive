@@ -1,0 +1,17 @@
+{
+  "entry": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/contest-entries/0005/17-clean-label.json",
+    "sha256": "7c795a1b890e113f308e3affba13c30b2fb1678f2ddd028d321888991735a18e",
+    "bytes": 7345
+  },
+  "article": "0005",
+  "pages": [
+    66
+  ],
+  "machine": "SPC-1000",
+  "rank": "honorable mention",
+  "routine_bytes": 29,
+  "example_label_names": 6,
+  "original_example_lines": 23,
+  "revised_example_lines": 22
+}

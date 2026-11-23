@@ -151,3 +151,7 @@ Restored Park Sang-jun’s DOS 3.3 field parameter and CATALOG changes. The 26-b
 ## Honorable mention 16 of 20, 커서 체커, page 65
 
 Restored Kim Ju-yeop’s cursor checker and its Z80 source. The 60-byte loader covers $FF00–FF3B. Both calls to the decimal conversion routine and all four character-output calls match the printed source. [Entry verification](0005-16-cursor-checker.json)
+
+## Honorable mention 17 of 20, 깔끔한 LABEL, page 66
+
+Restored Im In-geon’s label extension, the 29-byte routine and the two side-by-side examples. All six labels correspond across the examples. The second listing ends its line 1130 string at the printed line boundary. [Entry verification](0005-17-clean-label.json)
