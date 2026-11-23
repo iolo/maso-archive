@@ -509,3 +509,7 @@ The five numbered listings cover the BIOS vectors, sector access, directory disp
 ## MSX터보 섹터 에디터, pages 228–239
 
 Both sideways Pascal listings, both short examples and figures 2–9 were transcribed. The program continues through the upper panel first on page 236. The article is partial because the cited main-menu figure is absent. Figures 8 and 9 retain their printed captions and screens. The [article receipt](0024.json) records a match across 259 files in two independent exports.
+
+## March 1987 volume assembly
+
+The [assembly receipt](volume-assembly.json) accounts for all 44 contents entries, including 34 article packages and ten headings. Article evidence uses 203 numbered pages. The other 37 numbered pages and all four cover faces have individual dispositions. The contents and 51 supplementary records include panels on 15 shared pages. Pages 139 and 180 each belong to two articles.
