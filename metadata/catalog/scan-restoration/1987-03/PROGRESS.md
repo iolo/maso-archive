@@ -235,3 +235,7 @@ Restored the Yeouido Computer Town advertisement with its departments, training 
 ## 무엇을 망설이십니까? · CHAMPION-AT, page 7
 
 Restored Harim Electronics’ Champion-AT, Turbo 8800 II, 86XT and FT-5002 advertisement with its prices and retail contacts. [Page record](unlisted-007.json)
+
+## 늑대, 늑대가 온다!, page 8
+
+Restored TriGem’s illustrated shepherd advertisement, including its account of its 1981 exports and the five product lines. [Page record](unlisted-008.json)
