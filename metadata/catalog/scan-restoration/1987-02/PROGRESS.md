@@ -223,3 +223,7 @@ Restored five figures, the regional MSX specifications table and all four Z80 li
 ## 스프레드시트 : 실무자를 위한 1-2-3활용, pages 178–184
 
 Restored the Lotus 1-2-3 worksheet, formulas, command sequences and 39 transactions. Each running balance and monthly category total was recalculated. The opening 343,600 plus 388,560 yields the printed closing balance of 732,160. Page 180 gives miscellaneous income code 303 where the worksheet uses 103. The [article receipt](0031.json) records a match across 140 files in two independent exports.
+
+## 데이터 베이스 : RDB의 표현수법, pages 185–189
+
+Restored the comparison of indexing in dBASE III, R:BASE 5000 and Informix 3.3. All ten numbered diagrams and the command reference on page 189 are mapped to the scans. The listing download preserves the product-specific commands. The [article receipt](0032.json) records a match across 184 files in two independent exports.
