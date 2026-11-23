@@ -1,6 +1,10 @@
 # Donated scan restoration progress
 
-Updated 2026-11-23. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
+Updated 2026-11-24. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
+
+## June 1987 scan volume
+
+The June inventory covers all 244 numbered scans, four cover faces and 46 catalog entries. The supplied scans include both sides of the questionnaire on pages 191–192. Restoration is in progress. [June restoration log](metadata/catalog/scan-restoration/1987-06/PROGRESS.md)
 
 ## April 1987 scan volume
 

@@ -1,0 +1,61 @@
+{
+  "volume": "1987-06",
+  "source_set": {
+    "path": "archive/scans/1987-06/restoration/input-01/inventory/source-set.json",
+    "sha256": "0fd3dadf59fdb2d5e28432756c62f80fc4a5edd6277e88010c53ebe01f56cd52",
+    "bytes": 133194
+  },
+  "queue": {
+    "path": "archive/scans/1987-06/restoration/input-01/inventory/queue.jsonl",
+    "sha256": "dc7b2170493c5ede7154fcc2a083158a3d5a4b571601b489d0638f290b31dde6",
+    "bytes": 42615
+  },
+  "reference_images_checked": 248,
+  "ordered_sources": 248,
+  "numbered_source_images": 244,
+  "cover_faces": 4,
+  "toc_identities": 46,
+  "unpaginated_catalog_headings": [
+    "maso-1987-06-toc-0007",
+    "maso-1987-06-toc-0010",
+    "maso-1987-06-toc-0015",
+    "maso-1987-06-toc-0018",
+    "maso-1987-06-toc-0023",
+    "maso-1987-06-toc-0036",
+    "maso-1987-06-toc-0043"
+  ],
+  "contents_sources": [
+    {
+      "path": "archive/scans/1987-06/pages/page-009.jpg",
+      "sha256": "86dad764e219222f64c145168b55aa794400473cbdf89dc9b1ca4529789c4beb",
+      "bytes": 8864146
+    }
+  ],
+  "missing_source_filename_numbers": [],
+  "donor_notes": [
+    {
+      "path": "archive/scans/1987-06/notes/마이크로소프트웨어_044호_1987_06(1).txt",
+      "sha256": "066025e85f31486b6d1c50ff8a0a3ab0828e156b146aa83076fb8def2cc87cae",
+      "bytes": 16
+    },
+    {
+      "path": "archive/scans/1987-06/notes/마이크로소프트웨어_044호_1987_06.txt",
+      "sha256": "066025e85f31486b6d1c50ff8a0a3ab0828e156b146aa83076fb8def2cc87cae",
+      "bytes": 16
+    }
+  ],
+  "original_note_reading": "191~192 뜯겨나감",
+  "survey_pages": [
+    {
+      "path": "archive/scans/1987-06/pages/page-191.jpg",
+      "sha256": "f7faacc6cde4383fb40daeecf80ede10e2f369a307da2321474165069aebf209",
+      "bytes": 6878479
+    },
+    {
+      "path": "archive/scans/1987-06/pages/page-192.jpg",
+      "sha256": "a96c59a85f47fb610b5ad1d16f4d6cd7016c4842a7596b5fca44236457c78a5f",
+      "bytes": 6044108
+    }
+  ],
+  "review": "The front cover and contents date the volume to June 1987. Page 9 gives serial 44. The original notes identify 191–192 as torn out, but both sides of the June reader questionnaire are present in the supplied sequence. The front is filled in. The reverse includes the June 15 deadline, May winners and mailing panel."
+}
