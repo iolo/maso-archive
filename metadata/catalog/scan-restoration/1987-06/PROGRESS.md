@@ -271,3 +271,7 @@ Verified the June catalog against the scan, including two blank 1984 business en
 ## 과월호 디스켓을 판매합니다 · 마이크로소프트웨어 프로그램 디스켓 (MSX용), page 239
 
 Checked each dated column. The new MSX utilities collection includes the June hardcopy utility and MAD80 version 2.0. The June advertisement gives ordering details below the tables. The [supplementary receipt](unlisted-239.json) pins the transcription and original scan.
+
+## 현금가격 분할판매 · MSX 컴퓨터 특별취급, page 160
+
+Checked the June product lists, four sale prices, the GoldStar MSX set at 295,000 won, the shop map and the corner coupon. The [supplementary receipt](unlisted-160.json) pins the transcription and original scan.
