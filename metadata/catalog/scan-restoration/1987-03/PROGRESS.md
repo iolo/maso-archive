@@ -407,3 +407,7 @@ Restored all six signed editorial notes, the printed advertising index and the p
 ## 정보시대의 책들 · 정기구독 우편엽서 앞면, page 241
 
 Restored the four-book catalogue and the address side of the subscription postcard, including its postage authorization. [Page record](unlisted-241.json)
+
+## 독자 의견 · 정기구독 신청서와 안내서, page 242
+
+Restored the reader feedback questions, three-publication subscription form, payment instructions and subscriber benefit on the reverse of the card. [Page record](unlisted-242.json)
