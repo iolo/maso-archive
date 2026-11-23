@@ -131,3 +131,7 @@ Restored the BASIC example, two annotated Z80 assembly listings and three diagra
 ## ADBUG dump transcription, pages 38–41
 
 Listing 4 is transcribed from all twelve columns of the four-page spread. Its 4,096 bytes span $2000 through $2FFF. All 512 row checksums, 208 column checksums and 26 block totals agree. The lower edge of block 23's totals is clipped on page 41. Its surviving glyphs and the independent sums agree. The [listing receipt](0001-dump.json) identifies the page geometry, text and decoded byte digest. The rest of the ADBUG article is still in progress.
+
+## ADBUG relocation program, page 41
+
+Both columns of listing 5 are transcribed. The checksum routine printed on page 163 reproduces 53 of the 54 line checksums. Line 310 prints A3 and the visible Applesoft source yields D8. The [listing receipt](0001-relocation.json) preserves that difference for review. The ADBUG article remains in progress.

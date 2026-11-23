@@ -1,0 +1,17 @@
+{
+  "volume": "1987-04",
+  "step": "ADBUG listing 5",
+  "evidence": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0001/review/relocation-listing.json",
+    "sha256": "56fd221eddab2a614a47553fcf12e076e274afcad74fad043869651270b3054d",
+    "bytes": 3449
+  },
+  "printed_lines": 54,
+  "matching_line_checksums": 53,
+  "discrepancies": {
+    "310": {
+      "printed": "A3",
+      "calculated": "D8"
+    }
+  }
+}
