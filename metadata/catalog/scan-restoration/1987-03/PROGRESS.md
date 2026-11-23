@@ -155,3 +155,7 @@ Restored Kim Ju-yeop’s cursor checker and its Z80 source. The 60-byte loader c
 ## Honorable mention 17 of 20, 깔끔한 LABEL, page 66
 
 Restored Im In-geon’s label extension, the 29-byte routine and the two side-by-side examples. All six labels correspond across the examples. The second listing ends its line 1130 string at the printed line boundary. [Entry verification](0005-17-clean-label.json)
+
+## Honorable mention 18 of 20, 3페이지 텍스트, page 67
+
+Restored Park Hwan-gu’s three-page main display and one-page scratch display. Verified the three byte-exchange calls and the four flag and data bytes at the end of the 60-byte loader. [Entry verification](0005-18-three-page-text.json)

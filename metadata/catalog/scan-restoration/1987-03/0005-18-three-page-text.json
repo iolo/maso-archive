@@ -1,0 +1,16 @@
+{
+  "entry": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/contest-entries/0005/18-three-page-text.json",
+    "sha256": "b660d9e78c7422b87620bdf7b494df0468064cf1dd80a782d738ece4e6cdfdb0",
+    "bytes": 6196
+  },
+  "article": "0005",
+  "pages": [
+    67
+  ],
+  "machine": "SPC-1000",
+  "rank": "honorable mention",
+  "routine_bytes": 60,
+  "display_pages": 4,
+  "byte_exchange_calls": 3
+}
