@@ -107,3 +107,7 @@ Restored Kim Cheol-su’s MSX line-recall utility, its 45-line assembly source a
 ## Contest record corrections, pages 32–33 and 53
 
 Corrected the Bank DOS review note to identify its patch comments as printed, and checked the word 프로그램 in the Hangul CAPS introduction against the enlarged source. Updated both entry receipts.
+
+## Honorable mention 6 of 20, 베이직에서 찾아요, page 55
+
+Restored No Byeong-yeon’s BASIC search, including its literal and token searches, ampersand-vector example and terminal output. The 172 encoded characters in the opening listing match the separate worked example byte for byte. [Entry verification](0005-06-find-in-basic.json)
