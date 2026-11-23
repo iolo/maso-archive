@@ -6,7 +6,9 @@ Updated 2026-11-23. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 All 240 numbered scans and four cover faces have passed the inventory check. The printed contents list the reader survey on page 207. The donor recorded a damaged postcard, and scans 207–208 are missing. [March restoration log](metadata/catalog/scan-restoration/1987-03/PROGRESS.md)
 
-The ranked contest article is restored across all 25 of its pages. Two independent exports matched across 781 files. Of the separate article’s 20 honorable mentions, the first eleven entries on pages 50–60 have individual restoration records. The March volume remains in progress. [Ranked contest article receipt](metadata/catalog/scan-restoration/1987-03/0004.json)
+Both contest articles are restored. The ranked article covers 25 pages, and all 20 honorable mentions on pages 50–69 have individual records. Two independent builds matched across 781 files for the ranked article and 902 for the honorable mentions. [Ranked entries](metadata/catalog/scan-restoration/1987-03/0004.json) · [Honorable mentions](metadata/catalog/scan-restoration/1987-03/0005.json)
+
+Twelve of the 34 article packages have passed independent rebuilds, including the partial record for the missing reader survey. The Turbo Prolog lesson on pages 88–96 is restored through its closing paragraph. The next article in page order is the ASM/FORTH debugger lesson on pages 98–108. Twenty-two article packages, the remaining supplementary pages and the cover-to-cover volume build still lie ahead. [Turbo Prolog article receipt](metadata/catalog/scan-restoration/1987-03/0011.json)
 
 ## February 1987 scan volume
 
