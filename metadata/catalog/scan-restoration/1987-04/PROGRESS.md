@@ -397,3 +397,7 @@ Transcribed the 196 printed rows of listing 3. The explicit zero-fill instructio
 ## 하드웨어 : 완벽한 애플 키보드를 향하여, pages 200–209
 
 Restored the keyboard layouts, scan matrix, all five listings, 16-row display and dealer panel. The three BASIC listings match all 124 printed line checksums. The Z80 source reproduces the 214 program bytes when the unprimed register exchange in print is read as its alternate-register form. The article retains the conflicting shift-bank addresses on page 203. The [article receipt](0028.json) records a match across 250 files in two independent exports.
+
+## BDS-C로 작성한 CP/M 디스크 에디터, pages 210–221
+
+Restored the four BDS-C listings, both diagrams and six examples. In the nine sector dumps, 71 of 72 row checksums match. Example 5 on page 213 prints EB beside a visibly retouched row that sums to 57. The download preserves the editor and its three headers, including the printed octal DEL definition. The [article receipt](0023.json) records a match across 285 files in two independent exports.

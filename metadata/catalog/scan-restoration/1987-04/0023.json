@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-04/packages/whole-issue/0023.json",
+    "sha256": "37006f4c55db336e3b5a172044b5629b90863eeec3cf01bed4da582e23dfc461",
+    "bytes": 67809
+  },
+  "title": "BDS-C로 작성한 CP/M 디스크 에디터",
+  "toc_entry_id": "maso-1987-04-toc-0023",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0023/map.json",
+    "sha256": "58182b108b0aaa7a668f96698999c9dd7ed8bb4177f70ffa78db5f915d728de7",
+    "bytes": 44613
+  },
+  "reading": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0023/reading.json",
+    "sha256": "6f59210affc452204b1097214aba167dc70a9c5b728b686f72715904512fa84a",
+    "bytes": 83705
+  },
+  "native_manifest_sha256": "3e322aa5fd4a4534c9660e09e42ffe0963c093a3bc5982a1cdb4f0a25376cf75",
+  "independent_matching_files": 285,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "ccb9d181ce6e2074a721aa9bf5c1344ef0cb9e0aa9a01a9f421b5f6a3941fc2c",
+    "bytes": 17393
+  }
+}
