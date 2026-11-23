@@ -263,3 +263,7 @@ The upper advertisement announces the Mapo software shop. The lower advertisemen
 ## 터보 어셈블러, pages 120–123
 
 Verified all fifteen menu descriptions and both screen figures. The F8 and F9 file types differ between the printed option menu and its explanation. Both readings are preserved. The [article receipt](0020.json) records a match across 295 files in two independent exports.
+
+## 마이크로소프트웨어 프로그램 디스켓 (애플용), page 238
+
+Verified the June catalog against the scan, including two blank 1984 business entries, the blank 1985 game entry, the revised CP/M titles and all nine language-package prices. The [supplementary receipt](unlisted-238.json) pins the transcription and original scan.
