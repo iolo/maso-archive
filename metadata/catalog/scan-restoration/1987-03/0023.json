@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-03/packages/whole-issue/0023.json",
+    "sha256": "9d75d284a033f2d1c782d6773529937481180bc0d62d151546cdd44f8d771319",
+    "bytes": 18970
+  },
+  "title": "설치 프로그램",
+  "toc_entry_id": "maso-1987-03-toc-0023",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0023/map.json",
+    "sha256": "20ae2c2a9ee8eeda49d41357f540f81bf449d13a41a0010b854a83b056f1fab8",
+    "bytes": 9299
+  },
+  "reading": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0023/reading.json",
+    "sha256": "0c9ac12efc0f66d08dc75d1a3f47a851a9d02c544aa28ab953917fd0ce7c0165",
+    "bytes": 17488
+  },
+  "native_manifest_sha256": "c8c336f987b14ad288a6fd5c50aeb4d6715634e7efaa5673a5ae3514f78d9b3a",
+  "independent_matching_files": 86,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "c401b486659b98ebb2a6d38e1fe5c92ca4dc2102e7118cbbe698c02dbfba7569",
+    "bytes": 2030
+  }
+}

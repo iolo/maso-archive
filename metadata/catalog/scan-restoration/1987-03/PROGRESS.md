@@ -439,3 +439,7 @@ Transcribed all 136 numbered products, including the jump from 90 to 100, the ca
 ## 글방 컴퓨터 TURBO-AT 特価187만원, page 23
 
 Restored the XT and AT configurations, twelve options, the RATS seminar and all seven delivery references. [Page record](unlisted-023.json)
+
+## 설치 프로그램, pages 226–227
+
+Checked the three source blocks in the two Turbo Pascal examples against their printed panels. The combined example has an unclosed comment and omits a variable declaration in print. The listing download preserves those readings. The [article receipt](0023.json) records a match across 86 files in two independent exports.
