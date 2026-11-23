@@ -15,3 +15,7 @@ All 41 catalog entries have been checked against the [printed contents](contents
 ## 애독자 설문지, contents on page 9, missing pages 167–168
 
 The title and printed folio survive on page 9. The two donor notes agree about the torn-out postcard. The partial article records those limits and preserves the surviving title and reference. The [article receipt](0041.json) records a match across 16 files in two independent exports.
+
+## Cover-to-cover source survey
+
+The [page survey](source-location-survey.json) records article ownership and supplementary material for all 242 numbered scans. Thirty-six articles have surviving body pages. The reader survey has only its contents entry. The book reviews resume on page 151 after an advertisement on page 150. The payment slips and subscription mailer occupy pages 241–244. The survey establishes where to restore each item. Article transcription and verification are tracked separately.
