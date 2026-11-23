@@ -271,3 +271,7 @@ Restored Hwasin Electronics’ graduation sale, rental terms, computer and perip
 ## 어떤 프로그래밍 언어를 쓰십니까?(5) : 객체 지향적 프로그래밍 언어, pages 109–119
 
 Restored all four parts, the historical timeline, six numbered figures, margin illustrations and message, Pascal and Ada examples. The reading notes document the differing conditional and loop on page 118 and the printed Ada punctuation. The [article receipt](0013.json) records a match across 462 files in two independent exports.
+
+## LIFE PC/16⁺ XT, AT!, page 124
+
+Restored the Life Computer System advertisement below the domestic news section, including all 15 hardware and operating-system comparison rows. [Page record](unlisted-124.json)
