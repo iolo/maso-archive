@@ -91,3 +91,7 @@ Restored all six labeled mechanism diagrams, the two tables and the five-part pr
 ## 내가 만일 마이크로 소프트웨어의 필자가 된다면!, page 169
 
 The full-height pencil illustration and invitation occupy the right half alongside the new product roundup. The headline differs from the invitation on page 78. The [supplementary receipt](unlisted-169.json) pins the transcription and original scan.
+
+## 중고컴퓨터 교환, 매매, 수리전문 · HOME VIDEO GAME KIT, page 178
+
+Read the Z-80 console advertisement, the visible game labels, the five regional dealer boxes and the Seoul supplier address. The dealer maps preserve the printed landmarks. The [supplementary receipt](unlisted-178.json) pins the transcription and original scan.
