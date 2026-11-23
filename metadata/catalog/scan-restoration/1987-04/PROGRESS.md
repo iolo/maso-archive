@@ -107,3 +107,7 @@ The Seoul Computer System panel advertises sales and commissioned business softw
 ## 기계어의 세계(7) : 스택의 사용, pages 78–80
 
 The four numbered diagrams, the stack scan and the HOME, ROM and monitor examples follow the source through the final paragraph. The cartoon below the article has its own supplementary record. The [article receipt](0011.json) records a match across 110 files in two independent exports.
+
+## 프로그램 지정공모, page 237
+
+Both calls for submissions are transcribed, including the submission cycle for calculator programs and the request for design principles for resident programs. The [supplementary receipt](unlisted-237.json) pins the transcription and original scan.
