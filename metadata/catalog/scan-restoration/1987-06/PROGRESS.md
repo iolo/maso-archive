@@ -103,3 +103,7 @@ Restored the five periodical notices, their issue designations, contents and pub
 ## 신간안내, pages 175–176
 
 Restored all seven book reviews, cover photographs, credits, page counts and prices. The page 175 guide includes the AppleWorks manual contents and the complete MSX workbook summary. The [article receipt](0028.json) records a match across 79 files in two independent exports.
+
+## 신제품안내, pages 168–169
+
+Restored all six product notices and their photographs, including the PRT-5850, the CCT-950 and the MSX Golden Box. The separate invitation for contributors on page 169 has its own receipt. The [article receipt](0025.json) records a match across 78 files in two independent exports.
