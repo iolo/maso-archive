@@ -251,3 +251,7 @@ Restored the backup article, its interviews, and the three insets on tape backup
 ## 쉬운 MS-DOS(7) : 파일 시스템 관리, pages 212–221
 
 Restored the MS-DOS directory lesson, its terminal examples and three surviving diagrams. Figure 1 retains its caption and the empty illustration area on page 213. The article is partial. The [article receipt](0038.json) records a match across 694 files in two independent exports.
+
+## Book notices on pages 221 and 223
+
+Transcribed and mapped both books in the [page 221 panel](unlisted-221.json) and the office automation book in the [page 223 panel](unlisted-223.json). Verified the two records against their source image checksums and page coordinates.
