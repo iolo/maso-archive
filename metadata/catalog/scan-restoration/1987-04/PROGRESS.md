@@ -135,3 +135,7 @@ Listing 4 is transcribed from all twelve columns of the four-page spread. Its 4,
 ## ADBUG relocation program, page 41
 
 Both columns of listing 5 are transcribed. The checksum routine printed on page 163 reproduces 53 of the 54 line checksums. Line 310 prints A3 and the visible Applesoft source yields D8. The [listing receipt](0001-relocation.json) preserves that difference for review. The ADBUG article remains in progress.
+
+## ADBUG assembly source, pages 33–38
+
+All 1,916 numbered lines of listing 3 are transcribed across 22 printed columns. Assembling the transcription in two passes reproduced all 3,992 initialized bytes in listing 4. Five storage reservations and the gap before the final address table account for the other 104 bytes. The source record explains the detached word on page 35 and the displaced zero digits on page 36. The [listing receipt](0001-source.json) pins the text, geometry and comparison. The explanatory pages, figures and first two listings of the ADBUG article remain.

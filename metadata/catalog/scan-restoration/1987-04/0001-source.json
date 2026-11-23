@@ -1,0 +1,17 @@
+{
+  "volume": "1987-04",
+  "step": "ADBUG listing 3",
+  "evidence": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0001/review/source-listing.json",
+    "sha256": "acc3026a70a40193fa3d40507f3e4a62918d64029cbc75c57c4ce9364d0c613b",
+    "bytes": 56266
+  },
+  "first_folio": 33,
+  "last_folio": 38,
+  "numbered_lines": 1916,
+  "columns": 22,
+  "matched_emitting_statements": 1568,
+  "matched_initialized_bytes": 3992,
+  "unspecified_bytes": 104,
+  "comparison_dump_sha256": "d4d336f1b708028927689fbb3625aa61bd13e2840a7813244909b1c609213e74"
+}
