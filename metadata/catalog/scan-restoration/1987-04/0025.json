@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-04/packages/whole-issue/0025.json",
+    "sha256": "63b355ccf3ef6b51cb0e95ab5c815cbca2021fb4311dcfd57bd519d5f0008466",
+    "bytes": 61705
+  },
+  "title": "컴퓨터 뮤직 : 모킹보드의 활용",
+  "toc_entry_id": "maso-1987-04-toc-0025",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0025/map.json",
+    "sha256": "532441adbcab1b14b7b927bfbb44da3487a2137d3453c42cfd2843f2fd3d7293",
+    "bytes": 34428
+  },
+  "reading": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0025/reading.json",
+    "sha256": "5c5e843bbcdefab8ca20b12e0faa785a29e021e7a0bcaf29401128d0c1f70b3a",
+    "bytes": 54395
+  },
+  "native_manifest_sha256": "6e660c6ec98ac4b93a43345ff47c6eba16f6903a560b16ac86ec50787a23ebd7",
+  "independent_matching_files": 269,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "1691064e505f2a1d9bafc7601baa74d76edc01ab6655848a95c733df8df6cbb2",
+    "bytes": 4858
+  }
+}

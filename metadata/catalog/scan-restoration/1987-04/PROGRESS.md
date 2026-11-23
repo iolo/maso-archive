@@ -175,3 +175,7 @@ Transcribed the three IBM PC and three Apple graphics programs, the three output
 ## 애플에서의 획기적인 한글, page 179
 
 Read the Brother Computer advertisement below the final Mockingboard listing, including the labeled expansion card photograph, supported programs and the printed spelling GRAPIC. The [supplementary receipt](unlisted-179.json) pins the transcription and original scan.
+
+## 컴퓨터 뮤직 : 모킹보드의 활용, pages 174–179
+
+Transcribed the sound exercises, 96-row pitch table, register settings, four BASIC listings and two assembly routines. Verified the BASIC line numbers, DATA counts and the assembly entry addresses shared between the six listings. The page 179 advertisement is cataloged separately. The [article receipt](0025.json) records a match across 269 files in two independent exports.
