@@ -111,3 +111,7 @@ The four numbered diagrams, the stack scan and the HOME, ROM and monitor example
 ## 프로그램 지정공모, page 237
 
 Both calls for submissions are transcribed, including the submission cycle for calculator programs and the request for design principles for resident programs. The [supplementary receipt](unlisted-237.json) pins the transcription and original scan.
+
+## 편집후기 / 광고색인표, page 240
+
+Compared the seven signed notes, every printed advertiser reference, and the diskette advertisement. The index points to 전신전화연구 on page 27, which actually contains ADBUG. Page 14 shows Samsung despite the two other names indexed there. The [supplementary receipt](unlisted-240.json) pins the transcription and original scan.
