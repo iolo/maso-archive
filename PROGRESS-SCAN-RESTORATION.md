@@ -8,7 +8,7 @@ All 240 numbered scans and four cover faces have passed the inventory check. The
 
 Both contest articles are restored. The ranked article covers 25 pages, and all 20 honorable mentions on pages 50–69 have individual records. Two independent builds matched across 781 files for the ranked article and 902 for the honorable mentions. [Ranked entries](metadata/catalog/scan-restoration/1987-03/0004.json) · [Honorable mentions](metadata/catalog/scan-restoration/1987-03/0005.json)
 
-Twelve of the 34 article packages have passed independent rebuilds, including the partial record for the missing reader survey. The Turbo Prolog lesson on pages 88–96 is restored through its closing paragraph. The next article in page order is the ASM/FORTH debugger lesson on pages 98–108. Twenty-two article packages, the remaining supplementary pages and the cover-to-cover volume build still lie ahead. [Turbo Prolog article receipt](metadata/catalog/scan-restoration/1987-03/0011.json)
+Thirteen of the 34 article packages have passed independent rebuilds, including the partial record for the missing reader survey. The ASM/FORTH debugger lesson on pages 98–108 matched across 918 files in two exports. The next article in page order is 객체 지향적 프로그래밍 언어 on pages 109–119. Twenty-one article packages, the remaining supplementary pages and the cover-to-cover volume build still lie ahead. [Debugger article receipt](metadata/catalog/scan-restoration/1987-03/0012.json)
 
 ## February 1987 scan volume
 
