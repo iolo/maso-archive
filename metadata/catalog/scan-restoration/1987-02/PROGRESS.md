@@ -215,3 +215,7 @@ Restored the six-page 80386 report, including its Goldstar and Compaq photograph
 ## Dealer advertisements on pages 193, 210–211 and 228
 
 Restored the Elite Computer advertisement, both halves of the Gwanghwamun O/A System spread and the Brother Computer card advertisement. Checked the photographed hardware, dealer map, terms and connection labels against their source pages. [Page 193](unlisted-193.json) · [Page 210](unlisted-210.json) · [Page 211](unlisted-211.json) · [Page 228](unlisted-228.json)
+
+## 인터프리터 분석 : 실전 MSX(10) : MSX 인터프리터로의 접근(2), pages 169–177
+
+Restored five figures, the regional MSX specifications table and all four Z80 listings. Checked 315 instruction and data rows against their addresses and 621 printed object bytes. At 03BD the bytes encode RR C where the mnemonic reads RRC. At D020 the POP DE row lacks its object byte. The review notes also identify differences between the printed examples and prose. The [article receipt](0030.json) records a match across 196 files in two independent exports.
