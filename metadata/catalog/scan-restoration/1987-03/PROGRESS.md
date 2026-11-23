@@ -419,3 +419,7 @@ Restored BYTE Electronics’ retail and repair shop notice under the Edlin lesso
 ## 쉬운 MS-DOS, pages 182–188
 
 The seven-page Edlin lesson includes the editing transcript, keyboard functions, buffer diagrams and command examples. The listing download matches the reviewed command blocks. The [article receipt](0016.json) records a match across 308 files in two independent exports.
+
+## 데이터베이스 : RDB의 표현수법, pages 189–193
+
+The final installment compares queries and output programming in dBASE III, R:BASE 5000 and Informix 3.3. The article preserves the eight figure captions and labels, worked examples and four-part series index. The [article receipt](0017.json) records a match across 250 files in two independent exports.

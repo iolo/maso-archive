@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-03/packages/whole-issue/0017.json",
+    "sha256": "607d5b3353b09997ff0e30f071930ed118869d5662d4da753e7340314ffac0f6",
+    "bytes": 55129
+  },
+  "title": "데이터베이스 : RDB의 표현수법",
+  "toc_entry_id": "maso-1987-03-toc-0017",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0017/map.json",
+    "sha256": "6f982b0f54dee8be3baf6524ce06e9f248d9c3472aab67e30b131e69eabc5209",
+    "bytes": 33660
+  },
+  "reading": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0017/reading.json",
+    "sha256": "5d4071fc2598e9672a9d8d79370a180dd7510663b4f24dde04f98bdb38a6147c",
+    "bytes": 44460
+  },
+  "native_manifest_sha256": "e83fabbf91bc94ccc7d05de2236386d21aefad2c39fadac22ecd58f466194027",
+  "independent_matching_files": 250,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "cfb4dd9b20e837f6f6ecb0f6da39ce7261a0a6ae51be73e76fd48c3c30b2aa55",
+    "bytes": 587
+  }
+}
