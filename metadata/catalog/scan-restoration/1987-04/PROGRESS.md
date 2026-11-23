@@ -51,3 +51,7 @@ The drawing shows a musician facing rows of computers. Its credit names the Janu
 ## 럭키금성 그룹 정보통신 부문 통합, 이전, page 131
 
 The notice occupies the shaded panel below the MSX listing. Compared its three office addresses, six department numbers and three main telephone entries, product groups and training-center map. The [supplementary receipt](unlisted-131.json) pins the transcription and original scan.
+
+## 신제품소개, pages 142–143
+
+The guide retains six product entries, three product photographs, and the printer and plotter specification tables. The plotter heading and table print different model numbers. The [article receipt](0033.json) records a match across 71 files in two independent exports.
