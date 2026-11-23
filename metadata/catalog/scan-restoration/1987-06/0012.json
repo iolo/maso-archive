@@ -1,0 +1,41 @@
+{
+  "article": {
+    "path": "archive/scans/1987-06/packages/whole-issue/0012.json",
+    "sha256": "b259f6bdae16be884e2848201e406c88476b2300837c41987248bbc8d7606935",
+    "bytes": 81474
+  },
+  "title": "실전 MSX(13) : 인터프리터로의 접근(5)",
+  "toc_entry_id": "maso-1987-06-toc-0012",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0012/map.json",
+    "sha256": "75300736ca40f57daad3d53cc84f7f60b11a60d0155a0f8401a4673ce07e3519",
+    "bytes": 48162
+  },
+  "reading": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0012/reading.json",
+    "sha256": "a5787e15e59246871fa121e71ea53c865cb0c4fdc5a6053fb1fd8ad3b2d697a0",
+    "bytes": 73400
+  },
+  "native_manifest_sha256": "dc85267b59b928a3ec4dca3056b649f89069f6ab627d2601f441e8281937f207",
+  "independent_matching_files": 346,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "cea3bb029f3e6e2909fd1a5d257780236d7607594c975509027ba0c1f254f247",
+    "bytes": 10395
+  },
+  "assembly_check": {
+    "assembler": "Pasmo",
+    "initialized_bytes_per_listing": [
+      283,
+      50,
+      41,
+      24,
+      27,
+      36
+    ],
+    "object_columns": "All 461 initialized bytes reproduced from the printed mnemonics and data. Relative branch targets shown with $- are absolute hexadecimal destinations in these listings. LD A.H at 3231 was assembled as LD A,H.",
+    "listing_6_1": "The dump matches the 36 initialized program bytes and contains the formatted result ***+2.30 at D024."
+  }
+}

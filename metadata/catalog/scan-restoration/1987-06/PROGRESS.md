@@ -375,3 +375,7 @@ Verified all 62 June supplementary records together against their pinned source 
 ## C를 배우자(3) : C언어의 제어구조, pages 20–30
 
 Restored the preprocessor and control-flow lesson, all eleven numbered diagrams, and its printed examples. Figure 7 depicts fall-through in the right-hand diagram but repeats the left-hand break statement in the code. The count++ example on page 29 ends without a closing brace in print. The [article receipt](0008.json) records a match across 554 files in two independent exports.
+
+## 실전 MSX(13) : 인터프리터로의 접근(5), pages 42–52
+
+Restored the MSX Math-Pack lesson and checked the six listings against their printed object columns. Pasmo reproduced all 461 initialized bytes. Listing 6 also matches the first 36 bytes of the separate dump, followed by the printed result ***+2.30. The [article receipt](0012.json) records a match across 346 files in two independent exports.
