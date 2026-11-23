@@ -267,3 +267,7 @@ Verified the [dispositions](unlisted-dispositions.json) of all 38 numbered pages
 ## 과월호 목차 내용별 분류편, pages 229–239
 
 Restored the reference key, topic and platform headings, serial installment dates and all 813 tabulated entries. The transcription carries repeated month labels into each row so pages and titles can be looked up independently. The [article receipt](0040.json) records a match across 129 files in two independent exports.
+
+## February 1987 volume assembly
+
+The [assembly receipt](volume-assembly.json) ties all 40 contents identities to 36 article packages and four headings. Articles use 206 numbered pages. The other 38 supply advertisements, the contents, editorial pages, notices and forms. The four cover faces have their own package. The volume recipe includes the 58 contents regions and 423 supplementary regions, including the panels on 17 shared pages.
