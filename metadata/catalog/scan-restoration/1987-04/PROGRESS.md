@@ -7,3 +7,7 @@ The [inventory receipt](inventory.json) pins 242 numbered scans, four cover face
 ## Four cover faces
 
 The front cover identifies ADBUG and the IBM PC benchmark feature. The inside front carries the TriGem shepherd-and-wolf advertisement. The inside back identifies the Hyosung PC-16000 and PC-8000, and the back gives the Samsung SPC-1500 price as ₩385,000. The [cover receipt](covers.json) pins the four scans, the page coordinates for the selected readings and the two matching builds.
+
+## Printed contents and headings on page 9
+
+All 41 catalog entries have been checked against the [printed contents](contents-page.json). Each of the 37 printed starting folios agrees with the catalog. The four [department headings](headings.json) have individually identified children. The survey at page 167 has title evidence on page 9. The printed credits and the two illustrations on the contents page are recorded with their coordinates.
