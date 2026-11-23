@@ -179,3 +179,7 @@ Left side of the spread on pages 4–5. Four service descriptions, the Yeongdong
 ## 컴퓨터타운 영동점 · 개점 광고 (오른쪽), page 5
 
 Right side of the spread on pages 4–5. The twenty-four to thirty-six month instalment offer, five gifts, and Yeouido branch panel belong to this half. The [supplementary receipt](unlisted-005.json) pins the transcription and original scan.
+
+## 科擧에 응시한 선비와 정보통신?, page 6
+
+The civil-service examination cartoon introduces the information-services advertisement. The lower-left service list includes all six entries and their English product names. The [supplementary receipt](unlisted-006.json) pins the transcription and original scan.
