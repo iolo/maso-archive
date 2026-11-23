@@ -337,3 +337,7 @@ The heading and membership offer continue on page 13. The disk labels identify t
 ## 교육용 소프트웨어를 빌려드립니다 (뒷면), page 13
 
 Right half of the RABBIT advertisement begun on page 12. The two store maps, weekly closing days and membership correspondence address have distinct source regions. The [supplementary receipt](unlisted-013.json) pins the transcription and original scan.
+
+## 글방 SOFTWARE HOUSE 집현전, page 42
+
+Four catalogue columns retain the printed numbering, which jumps from 90 to 100. The stars and M flags follow the original legend. The club notice and its map are separately located. The [supplementary receipt](unlisted-042.json) pins the transcription and original scan.
