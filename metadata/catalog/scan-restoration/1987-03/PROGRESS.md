@@ -455,3 +455,7 @@ Restored the Apple diskette catalogue, with the 1984–1986 education, business 
 ## 과월호 디스켓을 판매합니다 · MSX용 프로그램 디스켓, page 73
 
 Transcribed the five Apple utility columns, all three MSX lists and the ordering details. [Page record](unlisted-073.json)
+
+## 국가기술자격 정보처리통신강좌안내, page 77
+
+Restored both qualifications, course and enrollment information, and the former and current academy names. [Page record](unlisted-077.json)
