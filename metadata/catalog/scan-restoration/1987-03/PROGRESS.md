@@ -131,3 +131,7 @@ Restored Jo Gyeong-u’s jewelry graphics program with its ten-byte shape table,
 ## Honorable mention 11 of 20, 베이직 리스트 체크썸, page 60
 
 Restored Kim Eung-seok’s BASIC listing checksum. All 51 bytes in the main loader match the addressed assembler listing. The inset has a 48-byte version that skips the three rotations and adjusts both branch offsets. Both monitor strings match their printed character counts. [Entry verification](0005-11-basic-checksum.json)
+
+## Honorable mention 12 of 20, TASC용 HELLO, page 61
+
+Restored Seong Chang-gyeong’s loader, the three-line example and the memory map. Its 4,007-byte range ends at $17A9 after relocation. The printed loader uses a comma between addresses where the prose gives a period. Both readings are preserved. [Entry verification](0005-12-tasc-hello.json)

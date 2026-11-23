@@ -1,0 +1,19 @@
+{
+  "entry": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/contest-entries/0005/12-tasc-hello.json",
+    "sha256": "c61b3b088b165c7abfb97980b538ca9fb8513cd10498475f33a5ba52727f91c7",
+    "bytes": 7911
+  },
+  "article": "0005",
+  "pages": [
+    61
+  ],
+  "machine": "TRIGEM 20XT",
+  "rank": "honorable mention",
+  "relocated_bytes": 4007,
+  "source_start": "4000",
+  "source_end": "4FA6",
+  "destination_start": "0803",
+  "destination_end": "17A9",
+  "execution_address": "17B0"
+}
