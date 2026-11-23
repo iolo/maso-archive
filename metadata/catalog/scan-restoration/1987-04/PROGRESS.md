@@ -269,3 +269,7 @@ The image, educational claims, CPC-300 price, and regional dealer directory belo
 ## ASM/FORTH(7) : Z80 어셈블리어 프로그래밍(1), pages 56–61
 
 The reading covers all 25 numbered ASM/FORTH directives, the 15 operand table entries and the individual boxed code examples. The page 60 DS example retains its printed omission of a size operand. The book notice on page 61 has a separate receipt. The [article receipt](0006.json) records a match across 538 files in two independent exports.
+
+## X-TAL SERIES 모뎀은 해외시장에서도 호평받고 있습니다, page 3
+
+The rack photograph and four smaller product photographs have separate evidence from the two specifications columns. The model qualifiers, rates and telex are retained. The [supplementary receipt](unlisted-003.json) pins the transcription and original scan.
