@@ -19,3 +19,7 @@ Restored the feature opening and all three paragraphs on choosing a printer. Eac
 ## 애독자 퀴즈, page 190
 
 Restored the inaugural readers’ quiz, prize and deadline, Nashua diskette photograph and sponsor note. The subscription instructions on the lower half are separately mapped. The [article receipt](0034.json) records a match across 33 files in two independent exports.
+
+## Cover-to-cover page survey
+
+Located all 39 article bodies across the 244 numbered scans. Page 72 carries the end of the printer glossary and the beginning of the market report. The classified column continues on page 182 beside the bulletin, errata and a book advertisement. The [page survey](source-location-survey.json) also locates supplementary pages and shared panels, including the separate ten-book Apple reference guide below the MAD80 dump on page 158.
