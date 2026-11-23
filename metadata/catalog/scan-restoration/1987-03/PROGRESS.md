@@ -179,3 +179,7 @@ Restored the introduction and all 23 humorous glossary entries. The definition f
 ## 쉬운 베이직(2) : FOR∼NEXT, pages 74–76
 
 Restored the four worked examples, loop diagram and the IBM PC, MSX and Applesoft birthday programs with their annotations. All 52 numbered program lines are present in the listing download. Example 1 retains the printed caption’s count of three and both programs’ count of five. The [article receipt](0008.json) records a match across 307 files in two independent exports.
+
+## 기계어의 세계(6) : 우회전 명령, pages 78–80
+
+Restored the five numbered figures, right-shift diagrams, value table and 6502 worked examples. All 64 values in the table satisfy the printed mask. The review notes preserve the accumulator and zero-flag inconsistencies and the unusual branch destination of figure 3. The [article receipt](0009.json) records a match across 252 files in two independent exports.

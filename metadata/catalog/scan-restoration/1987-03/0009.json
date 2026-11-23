@@ -1,0 +1,31 @@
+{
+  "article": {
+    "path": "archive/scans/1987-03/packages/whole-issue/0009.json",
+    "sha256": "20a983915e6fb3d6d1645388ece414878a0103a50aa11e8147bd236262f1be73",
+    "bytes": 55479
+  },
+  "title": "기계어의 세계(6) : 우회전 명령",
+  "toc_entry_id": "maso-1987-03-toc-0009",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0009/map.json",
+    "sha256": "2b25407408f9f869f81b52c3af4c14b6d2446281d222930205d012c8726344e6",
+    "bytes": 32610
+  },
+  "reading": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0009/reading.json",
+    "sha256": "08aa16fb561e39b678317203d6703530fd98241a74a5aa57abbd098f4da22830",
+    "bytes": 32556
+  },
+  "native_manifest_sha256": "b76e6d64aed9f3d62889b87bfdb0039298553205d4e5f63d9af1cf75c6ad433b",
+  "independent_matching_files": 252,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "2be4c1032d2f348d52a024f62a2c77da459ee3a736971703a9a568798b04e0c7",
+    "bytes": 1069
+  },
+  "numbered_figures": 5,
+  "mask_ranges_verified": 8,
+  "matching_mask_values": 64
+}
