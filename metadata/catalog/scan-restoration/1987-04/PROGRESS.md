@@ -405,3 +405,7 @@ Restored the four BDS-C listings, both diagrams and six examples. In the nine se
 ## 터보광 : 터보 바둑, pages 222–236
 
 Restored the playing instructions, cursor diagram, ten capture diagrams and all 22 panels of the Pascal listing. The download reproduces the reviewed 1,382 lines from PROGRAM BADUCK through END. Its four functions and 39 procedures include board display, capture detection, timekeeping, saving and replay. Delimiters, control blocks and numeric branch targets check out. Execution under period Turbo Pascal remains untested. The [article receipt](0029.json) records a match across 356 files in two independent exports.
+
+## April 1987 volume assembly
+
+The 41 printed contents entries resolve to 37 article packages and four section headings. Article evidence uses 207 numbered pages. The other 35 numbered pages and the four covers each have a recorded use. The 55 supplementary transcriptions include the panels on 20 pages shared with articles. The survey and ledger agree on every source. [Assembly receipt](volume-assembly.json)
