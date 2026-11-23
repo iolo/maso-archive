@@ -349,3 +349,7 @@ The facing Geulbang advertisement prints the BMDP seminar, two machine specifica
 ## 내가 만일 마이크로 소프트웨어의 필자가 된다면! / 바이트전자, page 89
 
 Two independent panels share the page. The publisher requests contributions and states its manuscript return period. The Byte Electronics advertisement uses three illustrations. The [supplementary receipt](unlisted-089.json) pins the transcription and original scan.
+
+## 정보시대의 책들, page 133
+
+The publisher describes five books. The uncaptioned dark rectangle at lower right bears only the publisher mark and three stars. The [supplementary receipt](unlisted-133.json) pins the transcription and original scan.
