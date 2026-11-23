@@ -1,0 +1,51 @@
+{
+  "article": {
+    "path": "archive/scans/1987-06/packages/whole-issue/0011.json",
+    "sha256": "72dc8dcbcf966792fb253448b8c10ef92ab81a94fad62fd70ba7b3c444009df0",
+    "bytes": 40252
+  },
+  "title": "애플 인터프리터의 분석(2) : GOTO",
+  "toc_entry_id": "maso-1987-06-toc-0011",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0011/map.json",
+    "sha256": "e90aa63da1f77703167050c2efa560238982357a0fd035d28aff0deeb93f38b8",
+    "bytes": 23622
+  },
+  "reading": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0011/reading.json",
+    "sha256": "eaa2c9da0786a9949a78ce089b6372481a6c3abfda0f77ce6e051476f3c37d41",
+    "bytes": 46524
+  },
+  "native_manifest_sha256": "91b60b7b92a72fa186df9fe68aabb3fd48acc636f21e5cd93d47a158a02102cd",
+  "independent_matching_files": 175,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "aab0ac83e2facdd37ac1b1cc2f27c9c1b6152f88bf7dd0b9d09296d0e1980ba1",
+    "bytes": 1450
+  },
+  "listing_checks": {
+    "reference": "Apple2_Plus.rom",
+    "sha256": "fc3e9d41e9428534a883df5aa10eb55b73ea53d2fcbb3ee4f39bed1b07a82905",
+    "monitor_listings": {
+      "decode": {
+        "instructions": 29,
+        "matched_bytes": 58
+      },
+      "scanner": {
+        "instructions": 17,
+        "matched_bytes": 34
+      },
+      "monitor1": {
+        "instructions": 3,
+        "matched_bytes": 7
+      },
+      "monitor2": {
+        "instructions": 2,
+        "matched_bytes": 4
+      }
+    },
+    "assembler_example_difference": "Printed D9A8 stores X at $0E. The ROM and both monitor views store X at $0D."
+  }
+}

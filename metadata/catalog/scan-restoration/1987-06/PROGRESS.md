@@ -295,3 +295,7 @@ Reviewed the twelve book panels in row order, including titles, credits, page co
 ## APPLE 파스칼 GOLD, page 41
 
 The lower half of page 41 advertises Han Suchan’s 470-page book. The book cover, three sales paragraphs and the two publisher telephone numbers were checked separately. The [supplementary receipt](unlisted-041.json) pins the transcription and original scan.
+
+## 애플 인터프리터의 분석(2) : GOTO, pages 36–41
+
+Verified the 58-byte line-number routine and the 34-byte delimiter scanner against an Apple II Plus ROM. Both shorter monitor views also match. The different STX operand in figure 4 and the opposite return-branch labels in figure 5 are preserved as printed. The [article receipt](0011.json) records a match across 175 files in two independent exports.
