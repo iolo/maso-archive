@@ -99,3 +99,7 @@ Read the Z-80 console advertisement, the visible game labels, the five regional 
 ## 정보지 안내, page 173
 
 Restored the five periodical notices, their issue designations, contents and publisher contacts. Two notices continue at the head of the following column. The [article receipt](0027.json) records a match across 44 files in two independent exports.
+
+## 신간안내, pages 175–176
+
+Restored all seven book reviews, cover photographs, credits, page counts and prices. The page 175 guide includes the AppleWorks manual contents and the complete MSX workbook summary. The [article receipt](0028.json) records a match across 79 files in two independent exports.
