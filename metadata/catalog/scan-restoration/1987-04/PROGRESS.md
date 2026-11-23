@@ -321,3 +321,7 @@ Right half of the Software Village spread on pages 10–11. Six more machines, t
 ## 인터프리터 분석 : 실전 MSX(11) : 인터프리터로의 접근(3), pages 124–131
 
 Read all three figures and the three Z80 listings. Encoding their 236 instructions reproduces all 456 printed object bytes, including the contiguous command-level routine at 411F–4252. The prose and disassembly differ on the stack hook, the printer error register and the saved error-line address. The source review identifies all three differences. The [article receipt](0018.json) records a match across 269 files in two independent exports.
+
+## 마이크로소프트웨어 프로그램 디스켓 (애플용), page 238
+
+Left half of the back-number software catalogue on pages 238–239. All printed entries, month references, disk counts and prices are transcribed by table and year. The [supplementary receipt](unlisted-238.json) pins the transcription and original scan.
