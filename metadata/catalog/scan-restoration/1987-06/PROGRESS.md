@@ -199,3 +199,7 @@ The lower panel contains a two-model specification table, separate from the MSX 
 ## 기계어로의 초대(10) : 검색 프로그램의 작성, pages 32–34
 
 Reviewed the MSX search flowchart, five short examples and all three listings. The object columns account for 34 and 31 contiguous bytes respectively, and the page 34 advertisement has a separate record. The [article receipt](0009.json) records a match across 118 files in two independent exports.
+
+## 극동시스템 · 복덕방 무료상담, page 180
+
+The KDS panel between the notices and the used-price box gives a different room number from the advertisement on the facing page. Page 180 prints 1005. The [supplementary receipt](unlisted-180.json) pins the transcription and original scan.
