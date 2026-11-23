@@ -71,3 +71,7 @@ Restored Han Hui-gu’s function keys, all eight BASIC definitions, the input-bu
 ## Ranked contest entry 10 of 12, 퀵 LOAD & SAVE, pages 44–45
 
 Restored Jang Min-seok’s SPC-1000 cassette utility, its pulse diagram, both timing tables and the annotated Z80 listing. All 61 loader bytes match the assembler output, including the nine values used in each operating mode. [Entry verification](0004-10-quick-load-save.json)
+
+## Ranked contest entry 11 of 12, 개량된 삽입키, pages 46–47
+
+Restored Seong Gyeong-hun’s insert-key utility and his separate DELETE KEY submission. The two diagrams show how changing the continuation flag joins screen rows during insertion. All 69 bytes of the loader match the annotated Z80 listing. [Entry verification](0004-11-insert-key.json)

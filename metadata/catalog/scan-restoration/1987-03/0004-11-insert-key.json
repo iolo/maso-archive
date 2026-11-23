@@ -1,0 +1,18 @@
+{
+  "entry": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/contest-entries/0004/11-insert-key.json",
+    "sha256": "25e4ff260670712c28ada80ac62835733acce5bedbcf106ad2b04e59342d77e6",
+    "bytes": 13339
+  },
+  "article": "0004",
+  "pages": [
+    46,
+    47
+  ],
+  "machine": "SPC-1000",
+  "rank": 2,
+  "matching_object_bytes": 69,
+  "numbered_source_lines": 33,
+  "line_flag_diagrams": 2,
+  "companion_delete_key_listing": true
+}
