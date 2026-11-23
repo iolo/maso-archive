@@ -231,3 +231,7 @@ Restored the second page of the Soft Village spread, including RABBIT membership
 ## 이제 컴퓨터에 관한 일이라면 컴퓨터타운으로 오십시오., page 6
 
 Restored the Yeouido Computer Town advertisement with its departments, training centers, software membership terms, map and hours. [Page record](unlisted-006.json)
+
+## 무엇을 망설이십니까? · CHAMPION-AT, page 7
+
+Restored Harim Electronics’ Champion-AT, Turbo 8800 II, 86XT and FT-5002 advertisement with its prices and retail contacts. [Page record](unlisted-007.json)
