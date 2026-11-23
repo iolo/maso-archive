@@ -1,0 +1,49 @@
+{
+  "volume": "1987-04",
+  "source_set": {
+    "path": "archive/scans/1987-04/restoration/input-01/inventory/source-set.json",
+    "sha256": "7f8898d494b08e9cb04a0037bf9bd9419fe36e3979a57876c6667c5564e3a04e",
+    "bytes": 132199
+  },
+  "queue": {
+    "path": "archive/scans/1987-04/restoration/input-01/inventory/queue.jsonl",
+    "sha256": "69be61144d26fafd7b40be737ae1280baac74cf6ebdaefa51dd0a04f10bf160d",
+    "bytes": 39062
+  },
+  "reference_images_checked": 246,
+  "ordered_sources": 246,
+  "numbered_source_images": 242,
+  "cover_faces": 4,
+  "toc_identities": 41,
+  "parent_identities": [
+    "maso-1987-04-toc-0004",
+    "maso-1987-04-toc-0014",
+    "maso-1987-04-toc-0019",
+    "maso-1987-04-toc-0030"
+  ],
+  "contents_sources": [
+    {
+      "path": "archive/scans/1987-04/pages/page-009.jpg",
+      "sha256": "9e42cfb512274306dcfc248119ae2ae57b7e635c37406f8cc63af9ad21c35e2c",
+      "bytes": 6624023
+    }
+  ],
+  "missing_source_filename_numbers": [
+    167,
+    168
+  ],
+  "donor_notes": [
+    {
+      "path": "archive/scans/1987-04/notes/마이크로소프트웨어_040호_1987_04(1).txt",
+      "sha256": "b2f4242318c0b3b1129138318a662d4d3c9de730408e08f92219898f2cb87cf6",
+      "bytes": 21
+    },
+    {
+      "path": "archive/scans/1987-04/notes/마이크로소프트웨어_040호_1987_04.txt",
+      "sha256": "b2f4242318c0b3b1129138318a662d4d3c9de730408e08f92219898f2cb87cf6",
+      "bytes": 21
+    }
+  ],
+  "original_note_reading": "167~168 옆서 뜯겨나감",
+  "review": "Both donor notes identify the postcard torn out at 167–168. The cover and contents date the volume to April 1987. Page 9 gives serial number 42 and lists the reader survey at 167."
+}
