@@ -41,3 +41,7 @@ Preserved the printed contents entry and its reference to page 239. The article 
 ## 게시판, 디버깅 룸, page 161
 
 Restored the four corrections and the bulletin column, including the corrected MSX function, printer buffer price, postage and the July disk contents. Both lower advertisements have separate geometry. The [article receipt](0028.json) records a match across 33 files in two independent exports.
+
+## 청계천 사람들, page 172
+
+Restored the report from Sewoon during preparation of the version 3.0 map and the 한국컴퓨터 shop profile. The report explains the addition of the map’s shop-name index. The [article receipt](0032.json) records a match across 57 files in two independent exports.
