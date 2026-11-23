@@ -35,3 +35,7 @@ The three columns below the reader quiz give the subscription benefits, giro and
 ## 정보시대의 책들 · 실무 OA, page 182
 
 The book notice occupies the lower-right panel under the two May errata. The cover and its adjacent description are separately mapped. The [supplementary receipt](unlisted-182.json) pins the transcription and original scan.
+
+## 내가 마이크로소프트웨어의 필자가 된다면!, page 78
+
+The boxed invitation alongside the printer article asks for original programs, cards and reports, and gives the manuscript payment and return terms. The [supplementary receipt](unlisted-078.json) pins the transcription and original scan.
