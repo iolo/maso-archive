@@ -135,3 +135,7 @@ The MS-DOS handbook advertisement beneath the MSX listing preserves its credits,
 ## 컴퓨터전문매장 개장 · 청운서림, page 232
 
 The lower bookshop advertisement includes the membership card, street map, opening hours, and programme department contact. The [supplementary receipt](unlisted-232.json) pins the transcription and original scan.
+
+## 극동시스템 컴퓨터복덕방, page 181
+
+The June advertisement prints the MSX 2 price in the 200,000-won range. Its contact block and location map were checked separately. The [supplementary receipt](unlisted-181.json) pins the transcription and original scan.
