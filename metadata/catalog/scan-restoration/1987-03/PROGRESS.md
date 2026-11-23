@@ -95,3 +95,7 @@ Restored Hwang Seong-gyu’s BASIC abbreviations, all nine examples and the 45-l
 ## Honorable mention 3 of 20, SEARCH, page 52
 
 Restored Lee Won-seok’s MSX listing search and its 232-byte dump. All 29 row checksums agree with print. The dump preserves all 144 bytes of the loader’s machine-specific string, and the mapped figure preserves the appearance of its glyphs. [Entry verification](0005-03-search.json)
+
+## Honorable mention 4 of 20, 한글·CAPS, page 53
+
+Restored Kim Seok-gon’s Hangul display-mode switch and both logic tables. All 28 bytes of the BASIC loader match the annotated Z80 source. The final NAND row has an empty input cell in print, which the transcription preserves. [Entry verification](0005-04-hangul-caps.json)
