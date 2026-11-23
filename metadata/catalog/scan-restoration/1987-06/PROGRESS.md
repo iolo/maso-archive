@@ -319,3 +319,7 @@ Right page of the sale spread on pages 12–13. Both ROM PACK rows have larger p
 ## 병나지 않는 건강한 컴퓨터, page 14
 
 The full-page Dongseo advertisement includes the company narrative, three computer families and the PRO-16XT specifications along the lower edge. The [supplementary receipt](unlisted-014.json) pins the transcription and original scan.
+
+## 마이크로 소프트웨어 과월호가 조금은 남았읍니다, page 30
+
+The publisher’s back-volume notice occupies the lower right of the final C tutorial page. Its order instructions, address and telephone numbers were checked against this occurrence. The [supplementary receipt](unlisted-030.json) pins the transcription and original scan.
