@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-03/packages/whole-issue/0003.json",
+    "sha256": "1743061e3e6bbbbd13b34af1b70f2a93c778f42853cf564a7d9cb7cf004e9e94",
+    "bytes": 18832
+  },
+  "title": "응모자 명단",
+  "toc_entry_id": "maso-1987-03-toc-0003",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0003/map.json",
+    "sha256": "a94a264be7f08fac9ab061177186176e0b18b29f53f1620fd75e3af9b72dad28",
+    "bytes": 11537
+  },
+  "reading": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0003/reading.json",
+    "sha256": "eb21667a8e4c244fa03e989c295addc5617be8dbaedafad52f377d2dffaa4ed4",
+    "bytes": 33449
+  },
+  "native_manifest_sha256": "7736890d2482a71d89f4804794c9f77730e1a04f83dfa1f407c22cdd93bb1aa8",
+  "independent_matching_files": 80
+}

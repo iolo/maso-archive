@@ -23,3 +23,7 @@ The partial package preserves the printed title and folio on page 9. Both donor 
 ## 심사평, pages 17–18
 
 Restored the judging account, all 32 prize-table entries and the separate special award. Each of the four tables retains its machine, entrant, program and prize. The [article receipt](0002.json) records a match across 72 files in two independent exports.
+
+## 응모자 명단, pages 19–21
+
+Transcribed the entrant, title and category on all 418 printed rows. The four machine totals match the printed introduction, including repeated entries. The Brother advertisement on page 21 is mapped separately. The [article receipt](0003.json) records a match across 80 files in two independent exports.
