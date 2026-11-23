@@ -175,3 +175,7 @@ Reviewed the pyramid artwork, system specifications, dealer line and the claim o
 ## 컴퓨터타운 영동점 · 개점 광고 (왼쪽), page 4
 
 Left side of the spread on pages 4–5. Four service descriptions, the Yeongdong branch map, and its hours were read on this page. The central artwork and slogan continue on page 5. The [supplementary receipt](unlisted-004.json) pins the transcription and original scan.
+
+## 컴퓨터타운 영동점 · 개점 광고 (오른쪽), page 5
+
+Right side of the spread on pages 4–5. The twenty-four to thirty-six month instalment offer, five gifts, and Yeouido branch panel belong to this half. The [supplementary receipt](unlisted-005.json) pins the transcription and original scan.
