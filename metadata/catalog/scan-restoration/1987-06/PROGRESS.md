@@ -95,3 +95,7 @@ The full-height pencil illustration and invitation occupy the right half alongsi
 ## 중고컴퓨터 교환, 매매, 수리전문 · HOME VIDEO GAME KIT, page 178
 
 Read the Z-80 console advertisement, the visible game labels, the five regional dealer boxes and the Seoul supplier address. The dealer maps preserve the printed landmarks. The [supplementary receipt](unlisted-178.json) pins the transcription and original scan.
+
+## 정보지 안내, page 173
+
+Restored the five periodical notices, their issue designations, contents and publisher contacts. Two notices continue at the head of the following column. The [article receipt](0027.json) records a match across 44 files in two independent exports.
