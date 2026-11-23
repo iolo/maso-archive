@@ -79,3 +79,7 @@ Read the publisher’s disk notice, the EXIM-6502 drive advertisement and the DA
 ## 프로그램 지정공모 제1주제 · 제2주제, page 53
 
 The upper call invites calculator programs. The lower call requests the principles behind memory-resident programs. Both sets of submission instructions follow the page. The [supplementary receipt](unlisted-053.json) pins the transcription and original scan.
+
+## 社告 · 인재모집, page 203
+
+Read the publisher’s recruitment notice, its qualifications, the June 20 deadline and the company profile listing the founding organizations and three publishing activities. The [supplementary receipt](unlisted-203.json) pins the transcription and original scan.
