@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-03/packages/whole-issue/0002.json",
+    "sha256": "35f3c1ea5474523afd368ff8db27435fa4e3df1b2e862922e096ac0b65bab01a",
+    "bytes": 16520
+  },
+  "title": "심사평",
+  "toc_entry_id": "maso-1987-03-toc-0002",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0002/map.json",
+    "sha256": "4ac75526e9ab3d928b406ee262b235961dae7f4eeecb59d1191ad773172bfe7e",
+    "bytes": 8229
+  },
+  "reading": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0002/reading.json",
+    "sha256": "8c4b1cb8ebd510314281bd16703816f34b6218eeb91cf598829dc6293bb4d050",
+    "bytes": 22404
+  },
+  "native_manifest_sha256": "c1e39b61967f8d757964e42fed16dd392b34751563e44bf25bb9bdcadfa7686e",
+  "independent_matching_files": 72
+}
