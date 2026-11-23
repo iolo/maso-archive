@@ -8,7 +8,9 @@ All 240 numbered scans and four cover faces have passed the inventory check. The
 
 Both contest articles are restored. The ranked article covers 25 pages, and all 20 honorable mentions on pages 50–69 have individual records. Two independent builds matched across 781 files for the ranked article and 902 for the honorable mentions. [Ranked entries](metadata/catalog/scan-restoration/1987-03/0004.json) · [Honorable mentions](metadata/catalog/scan-restoration/1987-03/0005.json)
 
-Thirteen of the 34 article packages have passed independent rebuilds, including the partial record for the missing reader survey. The ASM/FORTH debugger lesson on pages 98–108 matched across 918 files in two exports. The next article in page order is 객체 지향적 프로그래밍 언어 on pages 109–119. Twenty-one article packages, the remaining supplementary pages and the cover-to-cover volume build still lie ahead. [Debugger article receipt](metadata/catalog/scan-restoration/1987-03/0012.json)
+Twenty-four of the 34 article packages have passed independent rebuilds, including the partial record for the missing reader survey. The object-oriented programming lesson on pages 109–119 and all ten 정보레이다 departments on pages 121–144 are restored. Every page from 109 through 145 has a checked article or supplementary record. [Programming lesson](metadata/catalog/scan-restoration/1987-03/0013.json) · [Department and supplementary records](metadata/catalog/scan-restoration/1987-03/PROGRESS.md)
+
+Ten articles remain. The next in page order is 허큘레스용 기울여 풀어쓰기 한글 on pages 146–171. The remaining supplementary pages and the independent cover-to-cover volume builds also lie ahead.
 
 ## February 1987 scan volume
 
