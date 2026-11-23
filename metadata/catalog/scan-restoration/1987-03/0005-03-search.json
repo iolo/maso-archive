@@ -1,0 +1,18 @@
+{
+  "entry": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/contest-entries/0005/03-search.json",
+    "sha256": "ea055b7ccbcaced59101ee34aed6aedd899259e9fb5866cc489d5f2b3e1c4621",
+    "bytes": 7115
+  },
+  "article": "0005",
+  "pages": [
+    52
+  ],
+  "machine": "IQ-1000",
+  "rank": "honorable mention",
+  "eight_byte_rows": 29,
+  "matching_printed_checksums": 29,
+  "dump_bytes": 232,
+  "quoted_string_bytes": 144,
+  "rom_routines": 6
+}

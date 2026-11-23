@@ -91,3 +91,7 @@ Restored all twelve ranked submissions across four machine categories. The artic
 ## Honorable mention 2 of 20, 베이직 명령어의 줄임꼴, page 51
 
 Restored Hwang Seong-gyu’s BASIC abbreviations, all nine examples and the 45-line annotated source. The loader and the source agree on 87 of 88 bytes. The loader’s first loop jumps to $F303, three bytes past the printed LOOP1 label. [Entry verification](0005-02-basic-abbreviations.json)
+
+## Honorable mention 3 of 20, SEARCH, page 52
+
+Restored Lee Won-seok’s MSX listing search and its 232-byte dump. All 29 row checksums agree with print. The dump preserves all 144 bytes of the loader’s machine-specific string, and the mapped figure preserves the appearance of its glyphs. [Entry verification](0005-03-search.json)
