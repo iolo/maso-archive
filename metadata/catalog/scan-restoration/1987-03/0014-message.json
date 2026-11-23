@@ -1,0 +1,21 @@
+{
+  "volume": "1987-03",
+  "stage": "startup-message-reviewed",
+  "map": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0014/map.json",
+    "sha256": "fa353f391d70e3d0fe21b6d4f42bfbca7e84fe3a408f6489373aef50a45a9183",
+    "bytes": 84237
+  },
+  "reading": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0014/message-reading.json",
+    "sha256": "3463f5d282b64d99795f7a6e6e47a664aec10c7c9f7d6ed869c7fbb3142336c3",
+    "bytes": 15831
+  },
+  "lines": 21,
+  "assembled_bytes": 1521,
+  "review": [
+    "All 21 printed directives were compared with the 8 by 16 glyphs from listings 12 and 13. Korean letters are expressed as hexadecimal byte literals in the transcription. The reading field renders the same sequence in modern composed Hangul. The original remains visible in its page region.",
+    "The print is dot-matrix and some strokes merge or fade. A second comparison used samples of repeated letters from the same page. The compared cells retain alternate machine readings. The short strokes in the developer credit on line 20 leave the ㅊ in 개발처 and ㅁ in 씨스템 uncertain. The chosen readings use the visible marks and the words they form.",
+    "Printed punctuation and spelling were retained. The first and eighteenth lines end in two line feeds. The last line terminates with a dollar sign."
+  ]
+}

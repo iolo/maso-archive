@@ -375,3 +375,7 @@ Restored the declarations, CRT and keyboard tables, keyboard handler, display an
 ## Hercules Hangul listings 15 and 16, pages 164–171
 
 Transcribed the font-file reader and the main resident display program through its final entry point on page 171. Their 162 and 1,172 source lines include the Korean comments, screen routines, interrupt dispatch, and file declarations. The [listing receipt](0014-listings-15-16.json) identifies both transcriptions and their source regions.
+
+## 허큘레스용 기울여 풀어쓰기 한글, pages 146–171 and 180
+
+Restored the guide, essay, figures and all sixteen listings. The printed font tables made it possible to read the 21-line startup message in its own slanted Hangul. Its [message receipt](0014-message.json) records the 1,521 recovered bytes and the uncertain strokes in the developer credit. The listing download matches the article code blocks line for line. The [article receipt](0014.json) records a match across 512 files in two independent exports.

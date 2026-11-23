@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-03/packages/whole-issue/0014.json",
+    "sha256": "adeafaf4b57df15559a73ef8867204f6e35e0080ed34dabdd6f95296024ebf57",
+    "bytes": 127743
+  },
+  "title": "허큘레스용 기울여 풀어쓰기 한글",
+  "toc_entry_id": "maso-1987-03-toc-0014",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0014/map.json",
+    "sha256": "fa353f391d70e3d0fe21b6d4f42bfbca7e84fe3a408f6489373aef50a45a9183",
+    "bytes": 84237
+  },
+  "reading": {
+    "path": "archive/scans/1987-03/restoration/whole-issue/articles/0014/reading.json",
+    "sha256": "04472832638bc84e7b5e52c5ed37ebd85abd0bdffad14d61f11a0501fb3eedcb",
+    "bytes": 309495
+  },
+  "native_manifest_sha256": "fef169a92f80cfd05805bde70177c2352910345ada64ffa9ea940df822ae3327",
+  "independent_matching_files": 512,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "6e75b179ea321288875608e51e0ee8433a8ced5b507a1a670649fc132717635e",
+    "bytes": 109132
+  }
+}
