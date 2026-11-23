@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-04/packages/whole-issue/0027.json",
+    "sha256": "23438294baa2f1f3bec9971fc4457673e6d3228bff36dd74c4703b769b145c39",
+    "bytes": 70099
+  },
+  "title": "프로그램 공장 : 프로그래밍과 디버깅",
+  "toc_entry_id": "maso-1987-04-toc-0027",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0027/map.json",
+    "sha256": "2144d721139c7e5ead5acc882d618a25e5f2dd7cbbc0d353f5d975077d0d265a",
+    "bytes": 44715
+  },
+  "reading": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0027/reading.json",
+    "sha256": "d025f56aa2ef9e33725f29bb10256056ebd6b13f6753aa25567b708963ae7303",
+    "bytes": 86929
+  },
+  "native_manifest_sha256": "541fa9f02037b2f19d5aca84b97290a64471035a3903249cae25835d339658df",
+  "independent_matching_files": 297,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "0623dbe86a1700dc5a12f3840bda46aae468efb64cc1a86dca25c4d31f27a6a3",
+    "bytes": 4292
+  }
+}

@@ -385,3 +385,7 @@ Restored the drawing-editor lesson, the labelled tablet overlay, the AutoCAD 2.5
 ## Supplementary page accounting, April 1987
 
 The 55 supplementary page receipts match the page survey and pass source-image, transcription and region-geometry checks. Thirty-five pages have no article body. Twenty other pages carry supplementary material alongside an article. The separately restored contents page also carries the surviving title evidence for the missing postcard. The [disposition receipt](unlisted-dispositions.json) identifies these pages and six groups of facing pages or two-sided forms.
+
+## 프로그램 공장 : 프로그래밍과 디버깅, pages 190–199
+
+Restored the numerical examples, parameter-passing diagrams, BASIC unit-fraction program and both printed heapsorts. The author reports the erroneous order 2 3 1 4 5 for the Fortran version and asks readers to examine the argument passing. The text preserves the conflicting actual/formal argument labels and the printed arithmetic result on page 191. Both unit-fraction identities check exactly. The [article receipt](0027.json) records a match across 297 files in two independent exports.
