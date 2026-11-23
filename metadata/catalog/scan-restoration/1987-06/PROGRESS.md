@@ -107,3 +107,7 @@ Restored all seven book reviews, cover photographs, credits, page counts and pri
 ## 신제품안내, pages 168–169
 
 Restored all six product notices and their photographs, including the PRT-5850, the CCT-950 and the MSX Golden Box. The separate invitation for contributors on page 169 has its own receipt. The [article receipt](0025.json) records a match across 78 files in two independent exports.
+
+## 첨단시대를 주도하는 성안당 발행 컴퓨터도서안내, page 177
+
+Read all 24 book entries in column order, including the descriptions, credits, pagination and prices. The mail-order panel gives two phone numbers and the postal transfer account. The [supplementary receipt](unlisted-177.json) pins the transcription and original scan.
