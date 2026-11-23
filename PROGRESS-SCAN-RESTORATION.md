@@ -4,7 +4,9 @@ Updated 2026-11-23. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 ## February 1987 scan volume
 
-All 244 numbered scans and four covers passed checksum verification. The four covers, printed contents, thirty-six of 36 listed articles and supplementary material on 54 numbered pages have been restored. Pages 1–244 each have a restored article, contents page or supplementary record. The Turbo scheduler article includes four Pascal listings. It is marked partial because a save prompt ends mid-statement on page 99. [February restoration log](metadata/catalog/scan-restoration/1987-02/PROGRESS.md)
+Restoration of the supplied February 1987 volume is complete from front cover to back cover. All 244 numbered pages and four cover faces have a recorded use. The 40 contents entries resolve to 36 articles and four headings. Of the 36 articles, 34 are readable and two are partial. The Turbo scheduler save prompt ends mid-statement on page 99. The MS-DOS lesson retains the caption and empty illustration area for figure 1 on page 213.
+
+Two independent volume builds matched across 5,492 files, and all 21 listing downloads matched the reviewed code blocks line for line. The volume includes the printed contents, 54 supplementary records and all 813 tabulated entries of the retrospective subject index. [February restoration log](metadata/catalog/scan-restoration/1987-02/PROGRESS.md) · [Volume verification](metadata/catalog/scan-restoration/1987-02-whole-issue.json)
 
 ## January 1987 scan volume
 

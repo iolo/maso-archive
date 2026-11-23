@@ -271,3 +271,15 @@ Restored the reference key, topic and platform headings, serial installment date
 ## February 1987 volume assembly
 
 The [assembly receipt](volume-assembly.json) ties all 40 contents identities to 36 article packages and four headings. Articles use 206 numbered pages. The other 38 supply advertisements, the contents, editorial pages, notices and forms. The four cover faces have their own package. The volume recipe includes the 58 contents regions and 423 supplementary regions, including the panels on 17 shared pages.
+
+## February 1987 cover-to-cover verification
+
+Both portable exports matched across 5,492 files including their manifests. The comparison used 36 independently rebuilt articles and an independently rebuilt four-face cover package. All 21 downloadable listings matched the reviewed blocks line for line. The standalone check and all 12 volume-export regression tests passed. Every supplied page has a recorded use. The two partial articles preserve the missing end of a Pascal prompt and the blank figure in the MS-DOS lesson. The [volume verification receipt](../1987-02-whole-issue.json) records the manifest and reproduction inputs.
+
+To reproduce the February export from the project root, materialize the native components and then build into a fresh directory under `work/`.
+
+```sh
+.venv/bin/python -m tools.pdf_restore.page_issue archive/scans/1987-02/packages/issue/selection.json
+.venv/bin/python -m tools.pdf_restore.image_issue --recipe archive/scans/1987-02/packages/issue/recipe.json --output work/scan-restoration/1987-02-check
+.venv/bin/python -m tools.pdf_restore.image_issue --check --output work/scan-restoration/1987-02-check
+```
