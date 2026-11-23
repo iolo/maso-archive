@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-04/packages/whole-issue/0026.json",
+    "sha256": "4b0d10b1be401eb3a44bdec59b0bc5e455b49bbed83fa82dac5012dd7cfc1e7e",
+    "bytes": 62130
+  },
+  "title": "캐드 : 오토캐드를 써보자(3)",
+  "toc_entry_id": "maso-1987-04-toc-0026",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0026/map.json",
+    "sha256": "65c1e469962d39dfa5056e2d69abec6c6fbc83c7756fae585a7c8cde8cef0b78",
+    "bytes": 41984
+  },
+  "reading": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0026/reading.json",
+    "sha256": "9b9c146b15bd9a1fce938540653b9c920f7c2becf5870a5383724b95c027d05d",
+    "bytes": 67264
+  },
+  "native_manifest_sha256": "707e539cad6c4644bfad5cb9bd8a99f9fe309edfac88bc60cdb00d52c8772c27",
+  "independent_matching_files": 264,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "d1b82f67d0d5971c9aa845e27f29368cc0a971a46afd28b80e0eb90ab6ba3ceb",
+    "bytes": 5335
+  }
+}

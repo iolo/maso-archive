@@ -377,3 +377,7 @@ Two shop counters occupy the lower half of the page and give different unit numb
 ## 과월호가 조금은 남았읍니다 / 실무 OA, page 219
 
 Two upright advertisements share the right margin with the sideways CP/M disk editor listing on the left. The back-number notice names the earlier volumes used for the article index. The [supplementary receipt](unlisted-219.json) pins the transcription and original scan.
+
+## 캐드 : 오토캐드를 써보자(3), pages 180–189
+
+Restored the drawing-editor lesson, the labelled tablet overlay, the AutoCAD 2.5 menu tree, SETUP.LSP and the three-page CONVERT.BAS. All 125 BASIC lines are in increasing order and every explicit branch target resolves. Lines 2170 and 2180 both test $HIGHLIGHT. The opening remark says version 2.1 while the caption and output-file prompt say 2.18. The [article receipt](0026.json) records a match across 264 files in two independent exports.
