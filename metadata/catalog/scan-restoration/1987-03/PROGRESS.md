@@ -323,3 +323,7 @@ Restored all 28 classified notices, covering the Apple, MSX, SPC-1000 and miscel
 ## 디버깅 룸, 게시판, page 139
 
 Restored the two February errata, including the distinction between 9800H and D800H, and the bulletin on postponed installments, contributor payments, and March diskette and tape contents. The [article receipt](0035.json) records a match across 32 files in two independent exports.
+
+## 호산컴퓨터 워드프로세서 · 형제컴퓨터 기종교환, page 145
+
+Restored Hosan’s word processor demonstration and Brother Computer’s trade-in advertisement, including both sellers’ terms and addresses. [Page record](unlisted-145.json)
