@@ -431,3 +431,19 @@ Restored all eleven figures, the hardware table, four listings and references. T
 ## June 1987 volume assembly
 
 All 46 contents entries resolve to 39 article packages and seven department headings. The ledger accounts for four cover faces, 201 numbered pages containing articles and 43 other numbered pages. Pages 72 and 182 each carry two articles. The export selection includes all 62 supplementary transcriptions, including panels on 20 article pages. Every source page agrees with the location survey. [Assembly receipt](volume-assembly.json)
+
+## June 1987 cover-to-cover verification
+
+All 244 numbered scans and all four cover faces are accounted for. The printed contents, seven headings, 39 articles and 62 supplementary transcriptions passed the volume checks. Two independent builds matched across 7,270 files, including the manifest. The second build used 39 freshly materialized article packages and a rebuilt cover package. The standalone check restricted repository access to the export and the installed schemas. All 20 downloadable listings matched the reviewed text. All 89 image-restoration regression tests passed. [Volume verification receipt](../1987-06-whole-issue.json)
+
+The volume contains 37 readable articles and two partial articles. A splice in MAD80 2.0 on page 158 obscures three rows and omits the rows from C950 through CE9F. Line 274 of the DOS shell listing on page 235 ends mid-comment. The transcriptions preserve both boundaries. [MAD80 receipt](0039.json) and [DOS shell receipt](0046.json)
+
+To reproduce the June export from the repository root, materialize the components and choose a fresh output directory under `work/`.
+
+```sh
+.venv/bin/python -m tools.pdf_restore.page_issue archive/scans/1987-06/packages/issue/selection.json
+.venv/bin/python -m tools.pdf_restore.image_issue --recipe archive/scans/1987-06/packages/issue/recipe.json --output work/scan-restoration/1987-06-check
+.venv/bin/python -m tools.pdf_restore.image_issue --check --output work/scan-restoration/1987-06-check
+```
+
+These commands use the repository's Python import path (`PYTHONPATH=.:src`).
