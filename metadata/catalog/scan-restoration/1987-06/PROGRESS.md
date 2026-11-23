@@ -291,3 +291,7 @@ Checked all 290 M80 source rows. All 519 initialized object bytes match the sepa
 ## 크라운版 IBM PC 베스트셀러, page 174
 
 Reviewed the twelve book panels in row order, including titles, credits, page counts, prices and cover images. The Turbo Pascal panel prints 쪽 after its price. The [supplementary receipt](unlisted-174.json) pins the transcription and original scan.
+
+## APPLE 파스칼 GOLD, page 41
+
+The lower half of page 41 advertises Han Suchan’s 470-page book. The book cover, three sales paragraphs and the two publisher telephone numbers were checked separately. The [supplementary receipt](unlisted-041.json) pins the transcription and original scan.
