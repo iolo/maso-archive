@@ -257,3 +257,7 @@ The five sidebars, BASIC fragments, both benchmark tables and the Korean text-in
 ## 정보시대의 책 — 실리콘 밸리의 열풍, page 61
 
 The book notice occupies the lower right corner below the Z80 installment. The book cover and the surrounding promotional text are preserved separately. The [supplementary receipt](unlisted-061.json) pins the transcription and original scan.
+
+## KCR시리즈로 출퇴근 관리에서 차량관리까지!, page 2
+
+Four card terminals are distinguished by their printed model numbers. The central illustration shows the reader connections. The dealer request and regional contacts are included. The [supplementary receipt](unlisted-002.json) pins the transcription and original scan.
