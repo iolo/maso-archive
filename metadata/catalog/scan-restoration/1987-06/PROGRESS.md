@@ -315,3 +315,7 @@ Left page of the anniversary sale spread continued on page 13. The Daewoo, Samsu
 ## 및 주변기기 할인대잔치, page 13
 
 Right page of the sale spread on pages 12–13. Both ROM PACK rows have larger prices after the arrows. The two prices under 1MEGA ROM PACK are printed without arrows. The [supplementary receipt](unlisted-013.json) pins the transcription and original scan.
+
+## 병나지 않는 건강한 컴퓨터, page 14
+
+The full-page Dongseo advertisement includes the company narrative, three computer families and the PRO-16XT specifications along the lower edge. The [supplementary receipt](unlisted-014.json) pins the transcription and original scan.
