@@ -3,3 +3,7 @@
 ## Source inventory
 
 The [inventory receipt](inventory.json) identifies 244 numbered scans, four covers and 46 catalog entries. All 248 JPEGs matched the cleanup checksums. The contents on page 9 identify June 1987 as serial 44. Both donor notes mention the removal of pages 191–192. Both scans are present and show the completed June questionnaire and its mailing side.
+
+## Four cover faces
+
+The front cover and spine identify the printer feature. The inside front advertises 3M diskettes, the inside back shows the two Hyosung computer models and the back gives the Samsung SPC-1500 price as ₩385,000. The [cover receipt](covers.json) identifies the selected labels, source coordinates and matching exports across all 11 cover files.
