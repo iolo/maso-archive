@@ -203,3 +203,7 @@ Restored the back-volume order notice. It points readers to the November 1985 su
 ## 터보 프롤로그(8) : 터보 프롤로그의 특수 기능, pages 88–96
 
 Restored the six sections, six numbered figures, three program panels and the two list-reversal examples. All 154 source regions are bound to the reading. The review notes preserve the differences between the C routine and the prose, punctuation in the editor listing and the conflicting parse-tree reference on page 96. The back-volume order notice has its own record. The [article receipt](0011.json) records a match across 601 files in two independent exports.
+
+## 컴퓨터전문매장 개장 · 청운서림, page 108
+
+Restored the Cheongun bookstore advertisement below the FDT article, including its services, membership card, Daegu street map and opening hours. [Page record](unlisted-108.json)
