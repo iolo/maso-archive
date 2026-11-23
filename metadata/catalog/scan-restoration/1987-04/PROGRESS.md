@@ -353,3 +353,7 @@ Two independent panels share the page. The publisher requests contributions and 
 ## 정보시대의 책들, page 133
 
 The publisher describes five books. The uncaptioned dark rectangle at lower right bears only the publisher mark and three stars. The [supplementary receipt](unlisted-133.json) pins the transcription and original scan.
+
+## 축 졸업·입학 현금가격 분할판매, page 136
+
+Hwasin Electronics advertises instalment and rental terms. Both price lists, the relocation map, the monitor-filter offer and the diagonal coupon are recorded. The [supplementary receipt](unlisted-136.json) pins the transcription and original scan.
