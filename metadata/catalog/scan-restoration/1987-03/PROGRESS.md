@@ -147,3 +147,7 @@ Restored Lee Yeong-gyun’s program generator, both loaders and three terminal e
 ## Honorable mention 15 of 20, 파라미터 F, page 64
 
 Restored Park Sang-jun’s DOS 3.3 field parameter and CATALOG changes. The 26-byte routine matches the assembly listing. Two patch addresses differ between the prose and the loader. Both readings are preserved. [Entry verification](0005-15-parameter-f.json)
+
+## Honorable mention 16 of 20, 커서 체커, page 65
+
+Restored Kim Ju-yeop’s cursor checker and its Z80 source. The 60-byte loader covers $FF00–FF3B. Both calls to the decimal conversion routine and all four character-output calls match the printed source. [Entry verification](0005-16-cursor-checker.json)
