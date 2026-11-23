@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-04/packages/whole-issue/0017.json",
+    "sha256": "22b4c17d7688159b005cf81d59778c5fc4b756db7f91fa5856010a86f80957a5",
+    "bytes": 36132
+  },
+  "title": "MSX-DOS와 호환성",
+  "toc_entry_id": "maso-1987-04-toc-0017",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0017/map.json",
+    "sha256": "c20778a9670449444623e2e42ac3e1a60f4ea6c509db36aa21f42f3acaf0278f",
+    "bytes": 24323
+  },
+  "reading": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0017/reading.json",
+    "sha256": "95c29d5adf97f7b1c42819675a95df9be85dcf687df7388c8449a6a47af63128",
+    "bytes": 46474
+  },
+  "native_manifest_sha256": "d213efa46a6a086bb55f17160acedd7a4bb32a78a440ef060c64d6b7bc607c2f",
+  "independent_matching_files": 159
+}

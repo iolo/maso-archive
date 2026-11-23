@@ -223,3 +223,7 @@ Read the ATOM kit offer, console photograph, dealer maps for Jeonju, Suwon and B
 ## LIFE PC/16+ XT, AT, page 132
 
 Read the lower-page Life Computer System offer and both specification columns. The bulletin and debugging room above it are part of article 0031. The [supplementary receipt](unlisted-132.json) pins the transcription and original scan.
+
+## MSX-DOS와 호환성, pages 118–122
+
+Restored the disk map, directory samples, file control block, zero-page diagrams and both technical footnotes. The printed border clips the last rows in the two directory screenshots. The separate book offer below the conclusion is preserved under page 122. The [article receipt](0017.json) records a match across 159 files in two independent exports.
