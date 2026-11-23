@@ -159,3 +159,7 @@ Restored the offers and requests, the used-equipment price guide and the new inf
 ## 해외뉴스, pages 144–146
 
 Restored all twelve reports across four headings and checked the SPRINT keyboard diagram, period prices and market forecasts. The [article receipt](0034.json) records a match across 117 files in two independent exports.
+
+## 맥을 아직도 모르십니까?, page 141
+
+Read the MAEC service list, the LC-1200 and LC-1800 specifications, UPS features, contact and directions. Preserved product photographs and the location diagram. The [supplementary receipt](unlisted-141.json) pins the transcription and original scan.
