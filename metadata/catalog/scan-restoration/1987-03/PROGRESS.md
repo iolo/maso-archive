@@ -275,3 +275,7 @@ Restored all four parts, the historical timeline, six numbered figures, margin i
 ## LIFE PC/16⁺ XT, AT!, page 124
 
 Restored the Life Computer System advertisement below the domestic news section, including all 15 hardware and operating-system comparison rows. [Page record](unlisted-124.json)
+
+## 프로그램 지정공모 제1주제·제2주제, page 125
+
+Restored the editors’ two standing calls for reader submissions, covering calculator programs and methods for implementing memory-resident programs. [Page record](unlisted-125.json)
