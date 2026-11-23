@@ -339,3 +339,7 @@ Restored five questions and replies, both Triple Dump samples, four printed MSX 
 ## 청계천 사람들, page 144
 
 Restored the market column, its report on shops moving within Sewoon Arcade, and the illustrated profile of Hyeopjin’s custom cable business. The [article receipt](0038.json) records a match across 61 files in two independent exports.
+
+## 대은 컴퓨터 (용어·실무) 대사전, page 132
+
+Restored Daeun’s computing dictionary advertisement and its 24-book catalogue, including the forthcoming C programming title. [Page record](unlisted-132.json)
