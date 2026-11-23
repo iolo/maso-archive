@@ -159,3 +159,7 @@ The reverse of the mailer has four editorial questions, the subscription form wi
 ## 금성 테크노피아 · 반도체기술로 이룩하는 사무자동화, page 1
 
 The semiconductor advertisement shows a one-megabit DRAM, a business-sector diagram and the Technopia artwork. The scan cuts through the final company line. The [supplementary receipt](unlisted-001.json) pins the transcription and original scan.
+
+## 컴퓨터(Computer)를 선택 하세요 · 극동시스템, page 2
+
+The model list, three course headings, used-equipment prices, and shop details were read on the June page. The first model paragraph prints MXS2. The [supplementary receipt](unlisted-002.json) pins the transcription and original scan.
