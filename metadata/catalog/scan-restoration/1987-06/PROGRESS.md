@@ -383,3 +383,7 @@ Restored the MSX Math-Pack lesson and checked the six listings against their pri
 ## 컴퓨터 그래픽 : 그래픽 알고리즘(2) : 그래픽 패키지와 관련 알고리즘, pages 54–64
 
 Restored thirteen illustrated figures and three numbered Pascal listings. The listings contain 120, 122 and 45 consecutive lines. The CLIP.PAS columns on page 64 run right to left in line-number order. PCLIP.PAS is an outline whose three helper procedures the author leaves to the reader. The [article receipt](0013.json) records a match across 271 files in two independent exports.
+
+## 인공지능 : 인공지능용 프로그래밍 언어, pages 86–93
+
+Restored the Lisp and Prolog comparison table, three pull quotes, the Lotus HAL and QA screen captions and all nine references. The search example preserves the printed FILES KITES. The [article receipt](0014.json) records a match across 235 files in two independent exports.

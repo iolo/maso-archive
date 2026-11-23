@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-06/packages/whole-issue/0014.json",
+    "sha256": "3644edf2e66952307c8a27cadad61d4ea162437cc75886b16d8252284f5b3e8b",
+    "bytes": 54757
+  },
+  "title": "인공지능 : 인공지능용 프로그래밍 언어",
+  "toc_entry_id": "maso-1987-06-toc-0014",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0014/map.json",
+    "sha256": "73b877ad54e85e03565d988401624aad6521ecee58ce71499d16d169ad249d95",
+    "bytes": 31936
+  },
+  "reading": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0014/reading.json",
+    "sha256": "8ad1a47ffcc98e1d1b64d9ba0cf9401b3ceb808b961dbff9a25e884c6134197a",
+    "bytes": 90356
+  },
+  "native_manifest_sha256": "4d8b90a976e08ebf0baf97293d714a5ac87ac3119c2fbc15c52e8b3a6dba7b71",
+  "independent_matching_files": 235
+}
