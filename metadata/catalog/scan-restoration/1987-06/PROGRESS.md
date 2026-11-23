@@ -211,3 +211,7 @@ Read the Apple, MSX, SPC and IBM-compatible classifieds, used-price table and cl
 ## 마이크로 소프트웨어 과월호가 조금은 남았읍니다, page 166
 
 The boxed back-volume notice is separate from the news and moving notices. It identifies the 1985 and 1986 back-volume indexes and the publisher contact. The [supplementary receipt](unlisted-166.json) pins the transcription and original scan.
+
+## 편집후기 · 광고색인표, page 240
+
+The eight signed afterword notes, the complete advertiser index and the Young System diskette advertisement were read separately. The index is transcribed as printed, including entries that disagree with the advertisements on the cited pages. The [supplementary receipt](unlisted-240.json) pins the transcription and original scan.
