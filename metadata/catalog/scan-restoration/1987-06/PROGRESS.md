@@ -215,3 +215,7 @@ The boxed back-volume notice is separate from the news and moving notices. It id
 ## 편집후기 · 광고색인표, page 240
 
 The eight signed afterword notes, the complete advertiser index and the Young System diskette advertisement were read separately. The index is transcribed as printed, including entries that disagree with the advertisements on the cited pages. The [supplementary receipt](unlisted-240.json) pins the transcription and original scan.
+
+## 영수증 · 의뢰서 · 도서대금통지서, page 241
+
+Checked all three sections of the original bank form, their giro number, validation instructions and publisher contact. The reverse is page 242. The [supplementary receipt](unlisted-241.json) pins the transcription and original scan.
