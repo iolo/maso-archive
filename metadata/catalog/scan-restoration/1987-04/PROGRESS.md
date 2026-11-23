@@ -285,3 +285,7 @@ The sixth and final installment includes eleven numbered figures, the six-instal
 ## BYTE SOFT WARE HOUSE 개장, page 105
 
 The lower half of page 105 is a separate BYTE shop opening advertisement. Read its announcement, address, telephone and street map. The quotation-form article ends above the frame. The [supplementary receipt](unlisted-105.json) pins the transcription and original scan.
+
+## 스프레드시트 : 실무자를 위한 123활용(6) : 견적서 작성, pages 96–105
+
+Restored the Lotus 1-2-3 quotation tutorial, its menu keystrokes and all eight figures. Figure 6 records 22 product models. The five selected lines reproduce the printed subtotal of 16,300,000 and total with tax of 17,930,000. The review note identifies the difference between the printed criterion in the screenshots and the setup command. The [article receipt](0013.json) records a match across 326 files in two independent exports.

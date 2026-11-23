@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-04/packages/whole-issue/0013.json",
+    "sha256": "e52ceeb0c0d22ef2b266ecc5f526107657f7544d78659f560d1d61e7efddd981",
+    "bytes": 75957
+  },
+  "title": "스프레드시트 : 실무자를 위한 123활용(6) : 견적서 작성",
+  "toc_entry_id": "maso-1987-04-toc-0013",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0013/map.json",
+    "sha256": "5b9f1a0646c3f0327e4205cc2fac39846229c2e6a82e7a770cc13d2c703c216c",
+    "bytes": 44990
+  },
+  "reading": {
+    "path": "archive/scans/1987-04/restoration/whole-issue/articles/0013/reading.json",
+    "sha256": "a6cc44f9a49f6c5e8be8a8b8dd24b05cbaec947bbbe51585873a202fa030b69b",
+    "bytes": 74391
+  },
+  "native_manifest_sha256": "7051112549afeee7634095453a9cd5662b59f36f08e2f277a2d492626dd5bca7",
+  "independent_matching_files": 326,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "16272087260b51fa1cd0f86b0d0bbc1d4008f87c521b9b5e20633235c6a48cde",
+    "bytes": 1887
+  }
+}
