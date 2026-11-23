@@ -215,3 +215,7 @@ Restored the six-page C course opener, including both diagrams, the five-book re
 ## 정보시대의 책들, page 122
 
 Read the two book descriptions and mapped their separate cover reproductions below the MSX-DOS compatibility article. The [supplementary receipt](unlisted-122.json) pins the transcription and original scan.
+
+## 중고컴퓨터 교환, 매매, 수리전문, page 123
+
+Read the ATOM kit offer, console photograph, dealer maps for Jeonju, Suwon and Busan, and the Gwangju and Seoul contact details. The [supplementary receipt](unlisted-123.json) pins the transcription and original scan.
