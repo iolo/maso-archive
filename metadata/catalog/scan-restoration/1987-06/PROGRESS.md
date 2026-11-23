@@ -11,3 +11,7 @@ The front cover and spine identify the printer feature. The inside front adverti
 ## Printed contents on page 9
 
 The [contents transcription](contents-page.json) preserves 46 catalog entries in printed order, the masthead, publication credits and two illustrations. All 39 printed starting folios agree with the catalog. The [seven department headings](headings.json) identify their children. The printer feature has its own editorial introduction on page 65 as well as five separately listed articles.
+
+## 특집 : 프린터 총점검, page 65
+
+Restored the feature opening and all three paragraphs on choosing a printer. Each of the five subsequent features has its own catalog entry. The [article receipt](0001.json) records a match across 29 files in two independent exports.

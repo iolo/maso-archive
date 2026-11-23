@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-06/packages/whole-issue/0001.json",
+    "sha256": "63b402f0b3cadc5600d19d5486caa51865739f4360ec5d11904ed8410707ea4a",
+    "bytes": 6096
+  },
+  "title": "특집 : 프린터 총점검",
+  "toc_entry_id": "maso-1987-06-toc-0001",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0001/map.json",
+    "sha256": "4ed9095b4e074cdc77161ed486cbf1b9b3c2168013d0d9bb75d81fd94d233ee1",
+    "bytes": 3912
+  },
+  "reading": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0001/reading.json",
+    "sha256": "40fd4360da809b2a0a8fc7cb5b6eb4401914c4f12e6db3938b664972033ad4e0",
+    "bytes": 4688
+  },
+  "native_manifest_sha256": "3133829fcbbaea24ef3787631bc1be26bd0b5e78d696b88830f509de030e8350",
+  "independent_matching_files": 29
+}
