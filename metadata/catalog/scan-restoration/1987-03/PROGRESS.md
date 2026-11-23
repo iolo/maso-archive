@@ -303,3 +303,7 @@ Restored nine international news reports, including the three anticipated IBM mo
 ## 정보지안내, page 133
 
 Restored all five periodical listings, their contacts and tables of contents. Checked the final listing across the column break and preserved the separate back-volume notice. The [article receipt](0032.json) records a match across 84 files in two independent exports.
+
+## 신간안내, page 135
+
+Restored the Pascal, computing English and digital circuit design reviews, with cover regions, contributor lines, prices and page counts. Preserved the circuit design author-name discrepancy between the cover and review. The [article receipt](0033.json) records a match across 59 files in two independent exports.
