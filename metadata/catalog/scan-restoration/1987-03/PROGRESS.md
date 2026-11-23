@@ -259,3 +259,7 @@ Restored the opening of DACOM’s puzzle spread and its 1987 account of informat
 ## 미래 정보사회의 주인공이 됩시다 (2/2), page 13
 
 Restored DACOM’s 9-by-9 puzzle, all 31 clues, entry rules, dates and four prize tiers. The numbered cells and central DACOM panel are preserved. [Page record](unlisted-013.json)
+
+## 대우전문점·제믹스랜드 개장 축하할인 대잔치, page 14
+
+Restored KPC’s store-opening advertisement, including both FC-80U sets, three drive models, the FB-202 price reduction and the retail directory. [Page record](unlisted-014.json)
