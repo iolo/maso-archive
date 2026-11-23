@@ -1,0 +1,348 @@
+{
+  "issue_id": "maso-1987-06",
+  "source_accounting": {
+    "path": "archive/scans/1987-06/packages/issue/accounting.json",
+    "sha256": "3f0385694e81bdf417d061807fa8accc08cb99660ecdf58d1f4664648d2934d1",
+    "bytes": 628779
+  },
+  "article_selection": {
+    "path": "archive/scans/1987-06/packages/issue/selection.json",
+    "sha256": "707e4f63957935775d620c2e4415fa86ead4d582b9560cd48643435da98dd9f6",
+    "bytes": 7794
+  },
+  "dispositions": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/dispositions.json",
+    "sha256": "f7de4a58580c83a84c91c8f5cd407de052745639c443cab33c14438151023269",
+    "bytes": 45570
+  },
+  "source_classifications": {
+    "cover": 4,
+    "advertisement": 33,
+    "table-of-contents": 1,
+    "unlisted-article": 2,
+    "unlisted-notice": 3,
+    "selected-article-source": 201,
+    "unlisted-form": 4
+  },
+  "contents": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/contents.json",
+    "sha256": "b882db3daeb523404bf94113561a4bf46b84921635c7740568de7ef308b196f7",
+    "bytes": 20865
+  },
+  "unlisted_transcriptions": [
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-001.json",
+      "sha256": "4d039f1e3fabe0f7c2ee7b3171710c7d07426a79dadc0c0f54f97634945543db",
+      "bytes": 4371
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-002.json",
+      "sha256": "0deaf16f8375891a98659b8d3ac5849af6bf438f09e79a49b10402a17c73aacc",
+      "bytes": 3850
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-003.json",
+      "sha256": "44788b11ceadb01fdb1077d5ced0696812c2f3351f04042e7361b4b97b245ad4",
+      "bytes": 4979
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-004.json",
+      "sha256": "9812f3e95f241b1df3d299c7f490919c0ef69e93e4c87565e78ef2b350043505",
+      "bytes": 5034
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-005.json",
+      "sha256": "8c5cb85795fc66062918bfdfa3c5b851ff507841b3f7b8bc15f2c034c922ab70",
+      "bytes": 4290
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-006.json",
+      "sha256": "94de229ec13f3e905211e021f8627abc380d98235119719744dca7b3726a20b3",
+      "bytes": 4653
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-007.json",
+      "sha256": "052f79f1f5a299270eb156d44f5d5c88181508ab9e1e3f380fb7184fc1a72b13",
+      "bytes": 5277
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-008.json",
+      "sha256": "be8159e6efdd98719f025548bde3f8787bb2648f6640363cf87436209e273467",
+      "bytes": 4233
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-010.json",
+      "sha256": "9bd8bdeb06094d42b37d07cf1c69a37e070601d9c3499d77ea172b07aea24008",
+      "bytes": 3442
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-011.json",
+      "sha256": "b34797cbda8d2bd8985c086c4c3e93dfd5f9063695c4c79024b9de2e54b08b9f",
+      "bytes": 6525
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-012.json",
+      "sha256": "c8d6c075b2656175b2d7e3377ef6fe679df60b0ddd3db6d1d356e78c387c46e8",
+      "bytes": 3128
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-013.json",
+      "sha256": "a2975dba770e3752cdc603b3dd9bf748728e24634501028531ecb9538f26157b",
+      "bytes": 4773
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-014.json",
+      "sha256": "d37babcc959432fcf57c072a41820948f6193e1e711e4c7c04dfc906575bc576",
+      "bytes": 5934
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-015.json",
+      "sha256": "d221de7499c5b39a9168b4e963990c564dcbd79e8cd53ea4837bf267941ffba1",
+      "bytes": 5523
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-016.json",
+      "sha256": "68ac49d4b9f72d8746f3b3117523a7d44e1cd633bb0baf85cd886ac1b62fcd4d",
+      "bytes": 4817
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-017.json",
+      "sha256": "d828d02a8bf92232c2eba3957bcf2bf62f3078c5e676738895b5ee628eb621fd",
+      "bytes": 6751
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-018.json",
+      "sha256": "89297652c7d506bfa27c9770007cf790ee9b172e85f3315081efb89f3aba0757",
+      "bytes": 10655
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-019.json",
+      "sha256": "6e6f091ff0af8c66365cf47c2e21a95e8fe140cd83b5d11fb27df332f5dfb637",
+      "bytes": 9458
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-030.json",
+      "sha256": "dea61145e654f9a549c59596e88ba83e3f59ae7816e0f4f5a9c3953bf0ea748b",
+      "bytes": 2284
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-031.json",
+      "sha256": "2e4fe66c405a614164a7828a0aa64f84856e5d5571ddc8628f2a80d83d512495",
+      "bytes": 5376
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-034.json",
+      "sha256": "62a2a2fc96b3a3752f806b1a323f0237498a5bcd63b760ee9864cf4bcaedc65b",
+      "bytes": 3531
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-035.json",
+      "sha256": "8d292c8eed5cc28330a3dd2ac40dc5d7e498bc29b1c85b0d03164abc2f04c2c0",
+      "bytes": 5180
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-041.json",
+      "sha256": "761532e7f4f5886891e95886b41b3b65b5992906e20ac3cc3f997687559bd66a",
+      "bytes": 3892
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-050.json",
+      "sha256": "22abca84381d5e8b20ae82bcd72dbb0cffb77feb193ff41ca9e35bad4e7f43c9",
+      "bytes": 4145
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-051.json",
+      "sha256": "84592d6cafabaa600722c12fb8fd65e79844bdb42f383e178335d0fc653cfa04",
+      "bytes": 3367
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-053.json",
+      "sha256": "40a1ce11308e2b71cbd398332db38185b5d61583f1f427d670199cef4e04c5a6",
+      "bytes": 6040
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-078.json",
+      "sha256": "c3d78955c26835c9941760e0fe1bb6da1967d2ad6378dd43a87c63c1e5398929",
+      "bytes": 2550
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-094.json",
+      "sha256": "1102d99cee6704b64e0d8f80134c0eca958cc010ee0d214179467a7a61a4cae8",
+      "bytes": 4402
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-095.json",
+      "sha256": "87ed2bb92eb3140d5628802ba9b623d9e5fae33260d14eee122699694194d331",
+      "bytes": 4040
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-096.json",
+      "sha256": "a15f95499b1395264d8e569730acfaf38ccb4555ac25871970802afa373353a1",
+      "bytes": 5740
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-097.json",
+      "sha256": "0e3b30ddae3bef2daa9fa7814154290d3a2aebdc289978c018f8426e6e77cd47",
+      "bytes": 5652
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-106.json",
+      "sha256": "3e9e1774f969c3479d7dbf68d26a7497e46e25d40b492d486235994a79e09868",
+      "bytes": 2024
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-107.json",
+      "sha256": "ce7ad2ddc392cb8168446a5a541244cc2d8a8d10df2d4d3fd377afa12873857f",
+      "bytes": 5310
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-113.json",
+      "sha256": "6592b2dbfed18704db00a659ec461ecd665bd89e50d8dbba041c08fcbd49894a",
+      "bytes": 3949
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-123.json",
+      "sha256": "6b3b0771edeaa18215d056de328bc944f4716af6f6f143f6edf6bf205ff92f65",
+      "bytes": 3340
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-135.json",
+      "sha256": "d24983f1c2c9c444a1d0490eb2ef20d2a2e42f47386e29727b0a588a5166838f",
+      "bytes": 3780
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-139.json",
+      "sha256": "2abce3bbe77b491d5a9a67a18fe8d5f12b0a944eac4ca9e5f2339479c1d800fa",
+      "bytes": 3520
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-147.json",
+      "sha256": "808f27ec93cbd08a1a6362b05ec9ed360793780440842cf2c3d0655310427193",
+      "bytes": 2964
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-158.json",
+      "sha256": "9fcde23f470266e96102fb78b65d5fa8bd341b0d38c5bb6bb6f7bce1ef82c66b",
+      "bytes": 4477
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-159.json",
+      "sha256": "634c47d79aaad9fee02ba0105d61560c60241fdf33ac82c95b8129ba4877d8d1",
+      "bytes": 5235
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-160.json",
+      "sha256": "cd590c52bf8a65e23809f1ada194eb80deb415dc2878ac5b24261bcf7b7bd03c",
+      "bytes": 5057
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-166.json",
+      "sha256": "6fbffc7b8eeb90d1fae449e38101f0330472255bf7a5c670295e7939e221d781",
+      "bytes": 2262
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-167.json",
+      "sha256": "f7a42a64cb6c1a7b4c966dbe5ea0445dafbaf5fb3de9a818109aee1223c78916",
+      "bytes": 5105
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-169.json",
+      "sha256": "ee6061df1f25307ee494462d36ec5246b727eadbb8bee0435a47862c22cea08b",
+      "bytes": 2610
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-174.json",
+      "sha256": "13c0fbe700f7f379531240ae99b23f0e501f06a2c768cb7d7db75d36b353341a",
+      "bytes": 9721
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-177.json",
+      "sha256": "54d1f99d10ca040c8780c13cff53e2a99e23a45d7d0cc72d86a43e062c8818cc",
+      "bytes": 7868
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-178.json",
+      "sha256": "fb308244436918bf45b8b047120f4496875fac5ca279cb095e3a46ba486c081f",
+      "bytes": 4593
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-180.json",
+      "sha256": "cbbac57bbce0125dd106850c8fe57b8ac860dd678b12199e0af0a93484f18a2c",
+      "bytes": 1924
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-181.json",
+      "sha256": "9b75ce5c588ce5d2e9b0d94bd2364b397cd5ac5ecc1c5e2fd4910ddd64c6968d",
+      "bytes": 3424
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-182.json",
+      "sha256": "c501099453476cf617d397716581f21ed66228bd9d801aac69cbfba70a876e96",
+      "bytes": 1975
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-189.json",
+      "sha256": "530be84b4df640c027b0de681db1fbe42422e1f1aedfb7bb992c08c1aaf8a228",
+      "bytes": 6858
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-190.json",
+      "sha256": "2afa3e74cb3c298931cb3cc02f6673473b30612cc0bd09bcadef35c0bc9b594c",
+      "bytes": 3581
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-193.json",
+      "sha256": "c2ccf870f01439123944e7461450dec618457c58a614d3bb9324e3acb9377a3e",
+      "bytes": 5045
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-203.json",
+      "sha256": "56c655b393858f7ddb98e0943e062e056632c930b96f1614374335f99581783b",
+      "bytes": 5028
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-232.json",
+      "sha256": "ab0865d175639b24e3eb22e741622281d85d47c3fc66a0763985420cdbd14116",
+      "bytes": 2667
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-238.json",
+      "sha256": "5b0db0d1bb7e2be3f7f906639a74b257569e0576ab1eb83b9b3c4325d9d84994",
+      "bytes": 5913
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-239.json",
+      "sha256": "1d00bae36e622479ba0d718c3b415be22ce4854515700219e28bb39f1a7171c8",
+      "bytes": 6016
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-240.json",
+      "sha256": "53b58f655dc8c13c61f15ceb213c2e1f0008f415510f66155ed995175034d724",
+      "bytes": 6121
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-241.json",
+      "sha256": "3402f5223bf2ccc6ac2c6660b1262228e86662c0a466b3f84332a1210642e4d2",
+      "bytes": 3484
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-242.json",
+      "sha256": "090fc0b8f24c4abecdaa0d8b9844a315a51e21bec458c2bc4d93c8493b5bf47a",
+      "bytes": 3658
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-243.json",
+      "sha256": "60b104ca6427d7e46d801b00f8ca1370079c8ecd535d83aee223e761de0f0181",
+      "bytes": 5009
+    },
+    {
+      "path": "archive/scans/1987-06/restoration/whole-issue/unlisted/folio-244.json",
+      "sha256": "033e1f9441be974f86815e564f32addc4b3c571fe698dafe5a7c14837a129b9b",
+      "bytes": 4015
+    }
+  ],
+  "shared_article_pages": [
+    72,
+    182
+  ]
+}
