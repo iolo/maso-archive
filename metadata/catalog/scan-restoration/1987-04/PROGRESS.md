@@ -357,3 +357,7 @@ The publisher describes five books. The uncaptioned dark rectangle at lower righ
 ## 축 졸업·입학 현금가격 분할판매, page 136
 
 Hwasin Electronics advertises instalment and rental terms. Both price lists, the relocation map, the monitor-filter offer and the diagonal coupon are recorded. The [supplementary receipt](unlisted-136.json) pins the transcription and original scan.
+
+## 국가기술자격 정보처리통신강좌안내, page 166
+
+Korea Computer Academy lists the subjects for two certification tracks, their audiences and its regular courses. The illustration depicts a discussion around a flowchart. The [supplementary receipt](unlisted-166.json) pins the transcription and original scan.
