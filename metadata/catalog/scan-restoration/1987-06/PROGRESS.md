@@ -251,3 +251,7 @@ Page 123 has two publisher advertisements in the right column. The upper box lis
 ## 동화컴퓨터, page 113
 
 The advertisement below the rotated program listing has June-specific copy for dental insurance claims and three packaged business programs. The [supplementary receipt](unlisted-113.json) pins the transcription and original scan.
+
+## 국가기술자격 정보처리통신강좌안내, page 193
+
+The June course schedule has four starting-date groups, including July and October classes and the summer student courses. The two correspondence qualifications are listed separately. The [supplementary receipt](unlisted-193.json) pins the transcription and original scan.
