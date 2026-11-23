@@ -43,3 +43,7 @@ The disk and tape menus and both March errata are transcribed. The lower compute
 ## 청계천 사람들, page 160
 
 The market notices and the Data Device Electronics shop profile retain their shop addresses, telephone numbers and training-board photograph. The [article receipt](0040.json) records a match across 53 files in two independent exports.
+
+## 이 많은 컴퓨터를 언제 다 센다지?, page 80
+
+The drawing shows a musician facing rows of computers. Its credit names the January 1987 source and states that the publisher granted permission. The signature is preserved in the drawing. The [supplementary receipt](unlisted-080.json) pins the transcription and original scan.
