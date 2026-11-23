@@ -253,3 +253,7 @@ The boxed advertisement below the QuickBASIC conclusion contains two cover photo
 ## 컴퓨터 언어 : 마이크로 소프트의 퀵 베이직2, pages 81–88
 
 The five sidebars, BASIC fragments, both benchmark tables and the Korean text-input findings are preserved. Feature requests are distinguished from implemented syntax in the surrounding reading. Page 88’s telecommunications advertisement has a separate receipt. The [article receipt](0003.json) records a match across 373 files in two independent exports.
+
+## 정보시대의 책 — 실리콘 밸리의 열풍, page 61
+
+The book notice occupies the lower right corner below the Z80 installment. The book cover and the surrounding promotional text are preserved separately. The [supplementary receipt](unlisted-061.json) pins the transcription and original scan.
