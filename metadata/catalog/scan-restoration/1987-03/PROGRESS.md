@@ -443,3 +443,7 @@ Restored the XT and AT configurations, twelve options, the RATS seminar and all 
 ## 설치 프로그램, pages 226–227
 
 Checked the three source blocks in the two Turbo Pascal examples against their printed panels. The combined example has an unclosed comment and omits a variable declaration in print. The listing download preserves those readings. The [article receipt](0023.json) records a match across 86 files in two independent exports.
+
+## 동화컴퓨터 · 電信電話硏究, page 27
+
+Restored the HEAD hardware and software notice and the journal subscription advertisement. [Page record](unlisted-027.json)
