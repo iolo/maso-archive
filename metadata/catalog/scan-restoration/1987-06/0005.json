@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-06/packages/whole-issue/0005.json",
+    "sha256": "acd811c75127c071f6daae16204cfcadfc7e5c015e436b4a8244262cdf6aea78",
+    "bytes": 16575
+  },
+  "title": "프린터와 유틸리티",
+  "toc_entry_id": "maso-1987-06-toc-0005",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0005/map.json",
+    "sha256": "a859009a4e3467c2d2c1110e054642c53774e7cde912ed81fda091c4f18696c0",
+    "bytes": 9420
+  },
+  "reading": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0005/reading.json",
+    "sha256": "f6b0c8ad352ca21fd829de01311534f77739200af21c8826803f06cec5acc322",
+    "bytes": 22141
+  },
+  "native_manifest_sha256": "1f36da408262b817b53cca9ab5be852d9b1600e1e549ff1000f874ad9c18f5ba",
+  "independent_matching_files": 73
+}

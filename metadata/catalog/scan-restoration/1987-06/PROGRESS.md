@@ -55,3 +55,7 @@ Restored the Sewoon shop report, the meeting at Paldang and the profile of a pri
 ## 프린터의 주변시장, pages 77–78
 
 Restored the two-page report on Sewoon printer compatibility, ribbons, selectors and buffers, including the supplier details and quoted prices. The separate invitation for contributors on page 78 has its own receipt. The [article receipt](0004.json) records a match across 57 files in two independent exports.
+
+## 프린터와 유틸리티, pages 79–80
+
+Restored the comparison of printer modes, hard-copy utilities and desktop publishing, including the page-layout screenshot. The transcription follows the passage on Lotus 123 across the page break. The [article receipt](0005.json) records a match across 73 files in two independent exports.
