@@ -327,3 +327,7 @@ Restored the two February errata, including the distinction between 9800H and D8
 ## 호산컴퓨터 워드프로세서 · 형제컴퓨터 기종교환, page 145
 
 Restored Hosan’s word processor demonstration and Brother Computer’s trade-in advertisement, including both sellers’ terms and addresses. [Page record](unlisted-145.json)
+
+## 애독자광장, pages 140–141
+
+Restored four readers’ letters and all four editorial replies, including the fore-edge indexing proposal and the forum submission instructions. The [article receipt](0036.json) records a match across 130 files in two independent exports.
