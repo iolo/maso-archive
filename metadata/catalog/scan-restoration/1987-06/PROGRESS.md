@@ -15,3 +15,7 @@ The [contents transcription](contents-page.json) preserves 46 catalog entries in
 ## 특집 : 프린터 총점검, page 65
 
 Restored the feature opening and all three paragraphs on choosing a printer. Each of the five subsequent features has its own catalog entry. The [article receipt](0001.json) records a match across 29 files in two independent exports.
+
+## 애독자 퀴즈, page 190
+
+Restored the inaugural readers’ quiz, prize and deadline, Nashua diskette photograph and sponsor note. The subscription instructions on the lower half are separately mapped. The [article receipt](0034.json) records a match across 33 files in two independent exports.

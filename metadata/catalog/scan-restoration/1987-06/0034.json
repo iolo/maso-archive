@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-06/packages/whole-issue/0034.json",
+    "sha256": "265e767da50798da27166df93d8043500e21bede3d436b5049cece4cab8b239c",
+    "bytes": 7079
+  },
+  "title": "애독자 퀴즈",
+  "toc_entry_id": "maso-1987-06-toc-0034",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0034/map.json",
+    "sha256": "36ca7fbe6f96118c98b02d5a4f9cac968860f80f0ef414d66e36e0376ce25d7f",
+    "bytes": 4668
+  },
+  "reading": {
+    "path": "archive/scans/1987-06/restoration/whole-issue/articles/0034/reading.json",
+    "sha256": "64f4f69c56334560d23a41cf76b96c2b8ca27fef7b885f91891cfcec7e92727a",
+    "bytes": 3833
+  },
+  "native_manifest_sha256": "9bcd61a79146114a20c6f5ac6e1f7fe06aef959292475866d3957f53787b9df6",
+  "independent_matching_files": 33
+}
