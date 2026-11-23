@@ -347,3 +347,7 @@ Reviewed the publisher’s invitation and the three boxed advertisements, includ
 ## 큐컴퓨터 · 선진전자 · 마이크로 컴퓨터 시스템 · 호산컴퓨터, page 95
 
 Reviewed the four advertisements, including the 256K RAM disk operating systems and the price and software examples for the Hangul card. The [supplementary receipt](unlisted-095.json) pins the transcription and original scan.
+
+## 정보의 보고(寶庫)가 바로 여러분 곁에 있습니다., page 96
+
+Reviewed the descriptions of all three periodicals, their cover photographs, individual prices and the publisher’s order information. The [supplementary receipt](unlisted-096.json) pins the transcription and original scan.
