@@ -335,3 +335,7 @@ Preserved the September 5 publisher move, the signed Samwoo notice and the EXIM-
 ## Sol PC/AT special sale, printed page 17
 
 Transcribed all six model and display choices, the 12-month service offer and the Libtek sales contacts. [Transcription receipt](unlisted-017.json)
+
+## 삼성 OA고객센터 오픈!, printed page 238
+
+Checked the July 9 opening date as printed in August, the six seminar dates and software topics, both time bands, the venue map and the registration extension. [Transcription receipt](unlisted-238.json)
