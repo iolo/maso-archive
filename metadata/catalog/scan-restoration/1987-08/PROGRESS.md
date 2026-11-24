@@ -235,3 +235,7 @@ A full-resolution check resolved the game labels 스핀블 and 팽권 in the 198
 ## Information department, printed pages 145–176
 
 Checked the heading, all twelve contents entries and every supplied page from 145 through 174. Eleven articles are readable. The questionnaire on the missing postcard, pages 175–176, has a contents-only partial package. Verified the native article exports, their pinned inputs and all thirteen supplementary page records against the source-location survey. [Department receipt](information-radar.json)
+
+## 애플용 256K 램디스크, printed page 195
+
+Checked the 256K RAM board, the 85,000-won price including the system diskette, the two CP/M capacities, five feature bullets and the manufacturer’s address. [Transcription receipt](unlisted-195.json)
