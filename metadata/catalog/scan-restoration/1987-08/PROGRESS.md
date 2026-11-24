@@ -323,3 +323,7 @@ Read the Dongsuh Computer account of the school outing, the three models, the sm
 ## Newtec Hightech + Design, printed page 3
 
 Transcribed the trademark notice, computer and drive badges, and the Jongno contact box. [Transcription receipt](unlisted-003.json)
+
+## Hong Ick IBM and Apple components, printed page 7
+
+Preserved the XT and AT specifications, parts list, product montage and sales contacts. [Transcription receipt](unlisted-007.json)
