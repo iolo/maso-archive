@@ -431,3 +431,7 @@ The August advertisement shows two connection labels and names WORD STAR V1.1. I
 ## 컴퓨터 꼬리 만지기 20년, printed page 127
 
 Checked the publisher’s advertisement for 컴퓨터와 우리 생활, including the three chapter descriptions, 230-page count, price and ordering information. [Transcription receipt](unlisted-127.json)
+
+## 개업안내, printed page 134
+
+The Digitech opening notice includes its services, office map, address and telephone number. [Transcription receipt](unlisted-134.json)
