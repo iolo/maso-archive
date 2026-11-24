@@ -37,3 +37,7 @@ Verified the interview and all three columns against the shaded panel. The six-w
 ## Editorial beneath the quiz on printed page 174
 
 Transcribed 취재부 설문지 in column order. It explains the redesigned form, gives examples of unconventional reader responses, and reports the previous volume's average score of 83.36, a high of 99 and a low of 10. [Editorial transcription receipt](unlisted-174.json)
+
+## Editorial on printed page 15
+
+Restored the photograph and all four editorial paragraphs, including the forthcoming move, reader requests and dial-up communications. The editorial gives 567 as the new telephone prefix. [Transcription receipt](unlisted-015.json)
