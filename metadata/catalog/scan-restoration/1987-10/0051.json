@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-10/packages/whole-issue/0051.json",
+    "sha256": "9e89c9751d3e3df885aaf83e176405a9ebdcf3741f26d1d6099204fa120f4e02",
+    "bytes": 38148
+  },
+  "title": "벡터 그래픽을 이용한 문자출력",
+  "toc_entry_id": "maso-1987-10-toc-0051",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0051/map.json",
+    "sha256": "12523b620aa0d0abe0a74e22649baa597ed926b917a55a25fe76e0058b2ef431",
+    "bytes": 29489
+  },
+  "reading": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0051/reading.json",
+    "sha256": "25d62fbf523ec1c81984c387a102138442d42837df34e333a8fe421d9d4218fb",
+    "bytes": 51855
+  },
+  "native_manifest_sha256": "7f3227affc1e2db489fb4bd16892e86dbc73c575c74a5703d2ba3b253d7edebb",
+  "independent_matching_files": 161,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "3a8a2e56341b4ddf3ef862e2befd4cf8947b0c2c85f95a57d3d416d5a08a178b",
+    "bytes": 10905
+  }
+}
