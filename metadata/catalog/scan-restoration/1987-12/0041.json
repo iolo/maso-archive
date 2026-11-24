@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-12/packages/whole-issue/0041.json",
+    "sha256": "b848f330005ecec6a4fd34a28addda75d34ec513b7e7d238e82ad5e42bd4a30c",
+    "bytes": 6195
+  },
+  "title": "애독자 111명에게 선물을 드립니다",
+  "toc_entry_id": "maso-1987-12-toc-0041",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0041/map.json",
+    "sha256": "7c80a6f70138b7e1bf3ab8963fdc3b2e4eff1463435d3de2b5b795b13e755911",
+    "bytes": 3819
+  },
+  "reading": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0041/reading.json",
+    "sha256": "93d6dc6e4aaa05266cf72b7b4326a5620e6be090022e00036de3d63f31bbc428",
+    "bytes": 3767
+  },
+  "native_manifest_sha256": "06aef9fdeefd2b5b58872cd6196d870f667dc251906ca4bf1a627ddcd563908a",
+  "independent_matching_files": 30
+}

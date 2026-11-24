@@ -31,3 +31,7 @@ Preserved the title and page reference, mailing terms and the editorial’s desc
 ## 애독자 퀴즈, printed page 190
 
 Transcribed the previous answer and its two counts, December question and hint, and mapped the prize photograph. The [article receipt](0018.json) records a match across 21 files in two independent exports.
+
+## 애독자 111명에게 선물을 드립니다, printed page 17
+
+Transcribed the drawing for 111 readers, including its deadline and twelve prize suppliers. Mapped both illustrated panels. The [article receipt](0041.json) records a match across 30 files in two independent exports.
