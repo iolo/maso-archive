@@ -197,3 +197,7 @@ Read the four book descriptions and prices, payment instructions and sideways re
 ## 정기구독 신청서 · 정기구독 안내서, page 244
 
 Read the feedback prompts, application fields, terms and publisher descriptions of all three magazines on the reverse of the mailer. The [supplementary receipt](unlisted-244.json) pins the transcription and original scan.
+
+## 과월호가 바닥나고 있읍니다, page 135
+
+Checked the order notice printed beside the DOS article and compared it with the July notice on page 238. This placement has its own page coordinates and omits the cover montage. The [supplementary receipt](unlisted-135.json) pins the transcription and original scan.
