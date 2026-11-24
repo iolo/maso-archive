@@ -327,3 +327,7 @@ Restored five reader questions and replies on expansion cards, AutoCAD, the SPC-
 ## Supplementary material on page 121
 
 Restored the Korean-made interface board advertisement below the robot competition report. [Page receipt](unlisted-121.json)
+
+## Supplementary material on page 125
+
+Restored the MEDUSA programmer advertisement, including the EPROM and one-chip device lists, price and Seoul dealers. [Page receipt](unlisted-125.json)
