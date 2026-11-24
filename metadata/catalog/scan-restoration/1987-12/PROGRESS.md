@@ -211,3 +211,7 @@ Restored the two dBASE III Plus correspondence courses and the Busan ordering in
 ## Supplementary material on page 128
 
 Restored Byte Super’s three computer offers, including the HART features, financing and 20% winter sale. [Page receipt](unlisted-128.json)
+
+## Supplementary material on page 137
+
+Restored the Crown book advertisement and checked the December dBASE, MS-DOS and Turbo C panels and prices. [Page receipt](unlisted-137.json)
