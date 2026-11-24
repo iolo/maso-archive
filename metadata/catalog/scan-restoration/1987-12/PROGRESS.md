@@ -119,3 +119,7 @@ Registered the vertical contributor invitation beside the final program listing.
 ## Supplementary material on page 232
 
 Registered the first half of the publisher’s advertisement and its three magazine descriptions. [Page receipt](unlisted-232.json)
+
+## Supplementary material on page 233
+
+Registered the second half of the publisher’s advertisement, books and software panels. [Page receipt](unlisted-233.json)
