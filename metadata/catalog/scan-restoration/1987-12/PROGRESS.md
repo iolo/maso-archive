@@ -83,3 +83,7 @@ Registered the publisher contact strip below the graphics article. [Page receipt
 ## Supplementary material on page 160
 
 Registered the seasonal computer sale advertisement, discount conditions, prices, coupon and map. [Page receipt](unlisted-160.json)
+
+## Supplementary material on page 167
+
+Registered the vertical contributor invitation beside the new-products column. [Page receipt](unlisted-167.json)
