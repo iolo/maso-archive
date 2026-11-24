@@ -147,3 +147,7 @@ Restored the Byte Electronics and Global Computer advertisements and their separ
 ## Supplementary material on page 161
 
 Restored the Life Computer advertisement and its XT-Turbo and AT specification table. [Page receipt](unlisted-161.json)
+
+## Supplementary material on page 155
+
+Checked the two qualifications, eligibility, taped lessons and all three course schedules. [Page receipt](unlisted-155.json)
