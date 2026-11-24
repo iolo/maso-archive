@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-09/packages/whole-issue/0032.json",
+    "sha256": "0243cd3b99a85fe251b668af4b8f2347e77c19f53663b5387e50e4826156eaea",
+    "bytes": 7020
+  },
+  "title": "시판에 나선 보급형 PC",
+  "toc_entry_id": "maso-1987-09-toc-0032",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0032/map.json",
+    "sha256": "abaf141ba00e3e72895022514458cec98a63b9049ae011ed182c0f5e1c0df24b",
+    "bytes": 4672
+  },
+  "reading": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0032/reading.json",
+    "sha256": "69d746e92ce28be3fbba99aafcbe51f1d0db74ef03bcdbb8e14043dc6f36bb06",
+    "bytes": 7153
+  },
+  "native_manifest_sha256": "0b593182f6df901f5a2296d9ee3f16c1b07ab2afaa301c6bc7d3a0a13264fa3e",
+  "independent_matching_files": 33
+}

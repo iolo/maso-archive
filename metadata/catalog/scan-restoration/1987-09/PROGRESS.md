@@ -53,3 +53,7 @@ Restored the three-column unlisted article and the two-drive diagram, including 
 ## PC로 상담해드립니다, printed pages 82–85
 
 Restored the four-page report omitted from the contents. It follows a Samsung appliance dealer using an IBM PC for estimates, instalment schedules and customer mail. The source records include the field report, sidebar interview, photographs, sample estimate and birthday letter, and all eight captioned SALE screens. The report also appears on the cover and as choice 9 in the reader questionnaire. [Opening](unlisted-082.json) · [Estimate](unlisted-083.json) · [Interview and screens 1–4](unlisted-084.json) · [Letter and screens 5–8](unlisted-085.json)
+
+## 시판에 나선 보급형 PC, printed page 129
+
+Checked all nine price rows, including the four HOPE configurations priced at 55, 70, 85 and 145 ten-thousand won. The report retains its photograph and the printed VAT exclusion. The final printer speed unit is faint. The [article receipt](0032.json) records a match across 33 files in two independent exports.
