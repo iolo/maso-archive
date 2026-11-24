@@ -103,3 +103,7 @@ Registered the illustrated Keukdong advertisement below the classified listings.
 ## Supplementary material on page 180
 
 Registered the Brother Computer trade-in offer, machine and software panels. [Page receipt](unlisted-180.json)
+
+## Supplementary material on page 188
+
+Registered the Seocho address notice below the debugging column. [Page receipt](unlisted-188.json)
