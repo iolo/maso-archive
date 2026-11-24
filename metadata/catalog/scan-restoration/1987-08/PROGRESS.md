@@ -155,3 +155,7 @@ All seven book notices include their descriptions, cover evidence, credits, pagi
 ## 디버깅 룸·게시판, printed pages 160–161
 
 The errata and bulletin preserve the omitted assembly passage and the corrected BASIC loader. All 176 DATA rows in the exported text match their printed row checks. The 1,408 bytes sum to the printed 135660. The [article receipt](0023.json) records a match across 94 files in two independent exports.
+
+## KDS classified-service advertisement, printed page 164
+
+Checked the framed classified-service advertisement, including the printed office number, independently of the used-price table. [Transcription receipt](unlisted-164.json)
