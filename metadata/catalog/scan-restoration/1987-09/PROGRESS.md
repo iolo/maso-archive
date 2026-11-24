@@ -177,3 +177,5 @@ Transcribed the advertised installment terms, four sale prices, MSX bundle, CRT 
 ## 신제품 안내, printed pages 148–150
 
 Restored all six reports, including Cephalo-Metrics, the Daewoo drives and monitor, ProArtist, the MSX RAM pack and the Hana word processor. Checked all three specification tables. The drive table prints 512KB per sector, and the RAM pack description equates 128 kilobytes with 1MB. Both readings follow the scans. The [article receipt](0036.json) records a match across 104 files in two independent exports.
+
+The Daewoo disk drive report on page 149 prints the computer family name across a line break as 아이큐1000/2000. Corrected the missing zero in the transcription and verified both 104-file builds again. [Revised new-products receipt](0036.json)

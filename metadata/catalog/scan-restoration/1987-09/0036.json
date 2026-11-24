@@ -1,7 +1,7 @@
 {
   "article": {
     "path": "archive/scans/1987-09/packages/whole-issue/0036.json",
-    "sha256": "ac6f52ddc7a6d4cdbc3bd4ded26eb15cf770590dd724e70db0572718f5758485",
+    "sha256": "c2b9f445b74b2dee5963e89ffef1ba4e37e0b617acdb9bddba645fdeb8710f7a",
     "bytes": 23252
   },
   "title": "신제품 안내",
@@ -15,9 +15,9 @@
   },
   "reading": {
     "path": "archive/scans/1987-09/restoration/whole-issue/articles/0036/reading.json",
-    "sha256": "3446fd9b4674afbcd03ace8f8a6167cc6c6c6555cd5c76ad91197a129bbf9d15",
-    "bytes": 27799
+    "sha256": "335e3f473ee53d7cbe4656c97e38111a3cc1b3b2af4996a5253d00011e5dbc28",
+    "bytes": 27801
   },
-  "native_manifest_sha256": "ba9a5181e3ae7f5b6842cac92e3d911c5307d19362ea8679b313ae5a4f53ca6b",
+  "native_manifest_sha256": "5d44ec4258ac680fb9a22fe42c00816012a36cfc24e04fd62419e419aa88ae37",
   "independent_matching_files": 104
 }
