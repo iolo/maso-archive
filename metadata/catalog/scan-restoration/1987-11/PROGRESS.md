@@ -271,3 +271,7 @@ Restored the Smarterm Pascal library and epicycloid demo, including both printed
 ## Supplementary material on page 190
 
 Restored 해외 걸작 만화, including its dialogue, handwritten placard and monitor message. The upper half of the page belongs to the Videx article. [Page receipt](unlisted-190.json)
+
+## 바이덱스 그래픽 패키지, hexadecimal listings on pages 198–200
+
+Transcribed the 2,092 bytes of VIDEXGR ($4000–$482B) and the 1,152 bytes of VGC.ASCII ($4800–$4C7F). Checked all 406 printed row sums, the eight column sums in each of the 22 blocks, and all 22 block totals. The evidence records the page and region for each column. Listing 2 ends with a four-byte row. The prose, assembler and BASIC listings and combined article export remain in progress. [Listing evidence](0029-hex-listings.json)

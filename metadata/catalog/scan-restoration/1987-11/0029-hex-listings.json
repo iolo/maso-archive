@@ -1,0 +1,16 @@
+{
+  "article": "maso-1987-11-0029",
+  "step": "Videx listings 2 and 4, column and row checksum verification",
+  "evidence": [
+    {
+      "path": "archive/scans/1987-11/restoration/whole-issue/articles/0029/evidence/listing-2-hex.json",
+      "sha256": "15fdb8ecd66be33626cd07e8175e32821ca03eadfd5573ee416917340089efa8",
+      "bytes": 29766
+    },
+    {
+      "path": "archive/scans/1987-11/restoration/whole-issue/articles/0029/evidence/listing-4-hex.json",
+      "sha256": "e88fe65b5291f11995c3d3e96ebc3bbcd3d7aa991ab30484de8a2a87cc451e4d",
+      "bytes": 16413
+    }
+  ]
+}
