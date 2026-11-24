@@ -433,3 +433,7 @@ Restored the seven-page grading software review, all fourteen figures, the 51-en
 ## 멋한글 2.0(1), hexadecimal listings on pages 109–115
 
 The two printed listings have been transcribed and verified. MHG contains 6,481 bytes across 811 rows. FK.SYSTEM contains 4,096 bytes across 512 rows. All 1,323 row sums, 536 column sums and 67 block totals reconcile. The checksum digit damaged at $17A0 is recorded as a reconstruction. The [listing receipt](0011-printed-dumps.json) pins both readings. The article prose, other examples and native article exports remain.
+
+## 멋한글 2.0(1), pages 98–115
+
+Restored all six sections, ten command tables, eight numbered figures and seven examples. Both verified hexadecimal listings are included in the article download. The custom cursor and character shapes remain available from their diagram regions. The 256K RAM disk advertisement on page 109 has its own supplementary record. The [article receipt](0011.json) records a match across 430 files in two independent exports.

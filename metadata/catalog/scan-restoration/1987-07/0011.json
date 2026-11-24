@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-07/packages/whole-issue/0011.json",
+    "sha256": "3980480594d3e16e4c5c21fa0410920af01172ac31f03a80930674ed40d63527",
+    "bytes": 101188
+  },
+  "title": "멋한글 2.0(1)",
+  "toc_entry_id": "maso-1987-07-toc-0011",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0011/map.json",
+    "sha256": "b222f63d7626d069a0a25eb81f82a8e4a28a2965c3ed0cee1a618a8e0dec0d47",
+    "bytes": 69506
+  },
+  "reading": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0011/reading.json",
+    "sha256": "cec66dc176c0e70116b6d965834fb6fed78cc8e25a9db9591659b21b13b37f4d",
+    "bytes": 208378
+  },
+  "native_manifest_sha256": "c074493ae5fa3152ebeff1ef8e1f65c8196413694c43f9b26cc9ecfed317a968",
+  "independent_matching_files": 430,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "275c7fdac16234099c060519873b392de697592fea964785dcaf376bde22f580",
+    "bytes": 51979
+  }
+}
