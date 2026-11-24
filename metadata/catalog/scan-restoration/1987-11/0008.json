@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-11/packages/whole-issue/0008.json",
+    "sha256": "35dd8be01b6e8dbb2a791ed8c40ec1ff70d62d8cbf76305bfb4b4b80266287ac",
+    "bytes": 36769
+  },
+  "title": "보급형의 저가격 PC현황",
+  "toc_entry_id": "maso-1987-11-toc-0008",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-11/restoration/whole-issue/articles/0008/map.json",
+    "sha256": "5b6f19338c90e0fead807cdbc4a5c85556386c18ca5506bb3fd3d238826e9667",
+    "bytes": 22961
+  },
+  "reading": {
+    "path": "archive/scans/1987-11/restoration/whole-issue/articles/0008/reading.json",
+    "sha256": "f21a8139107a20721dd9e93b7dbcc516d0c913aae7d6834c9ada3dc8734a0dba",
+    "bytes": 53732
+  },
+  "native_manifest_sha256": "b724f3b23bfeafd43705623f3de3e2aebdf9cf8e02a204551f7f1d5ffd570bbf",
+  "independent_matching_files": 156
+}
