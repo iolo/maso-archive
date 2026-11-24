@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-07/packages/whole-issue/0017.json",
+    "sha256": "dfee12abb09b683331f9787373746033331c6f64a6cc3341f0bb9f45f326c5c2",
+    "bytes": 30098
+  },
+  "title": "REPEAT∼UNTIL",
+  "toc_entry_id": "maso-1987-07-toc-0017",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0017/map.json",
+    "sha256": "2cc15012ce4feb4207a6e8719f5fd3f10414954f89b5f7bc937c995971d1ebca",
+    "bytes": 13814
+  },
+  "reading": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0017/reading.json",
+    "sha256": "b76748ad8bd4408eb30797d2ec12f584cdf30f69074e415f3f0abe0448625bc2",
+    "bytes": 21079
+  },
+  "native_manifest_sha256": "48fcd77bd2b98cb8aae252d73306a2822cf3eb581364adc46c7e6267546cdc6b",
+  "independent_matching_files": 133,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "30f634de7c9e9ac4a7e922570a88fbddcecfa21631e234e993e62d7a180b3cd7",
+    "bytes": 3745
+  }
+}

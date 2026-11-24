@@ -221,3 +221,7 @@ Read the descriptions and cover prices of the publisher’s three magazines and 
 ## CP/M의 섹터를 살펴보니, pages 122–125
 
 Restored the three sector-editor screens, their 768 bytes and all directory examples. Compared the six key mappings, startup name, read-only flags and deletion markers with the callouts. On page 125 the E.PAS marker is boxed at offset 80, while the printed note says 8C. The [article receipt](0015.json) records a match across 157 files in two independent exports.
+
+## REPEAT∼UNTIL, pages 209–211
+
+Restored both listings and all four examples. The MSX loader loops 86 times but prints only 84 bytes. The Z80 listing differs from the bytes at several instructions. The partial record preserves both versions and identifies the damaged bubble-sort output message. The [article receipt](0017.json) records a match across 133 files in two independent exports.
