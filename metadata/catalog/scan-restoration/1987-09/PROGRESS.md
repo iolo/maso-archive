@@ -255,3 +255,7 @@ Restored eleven pages of advertisements with references to their original scan r
 ## 멋한글 2.0(2), printed pages 130–135
 
 Restored the Apple utility guide and its publisher’s version note, which distinguishes the printed 2.0 from the author’s 3.4. Checked twelve hexadecimal/decimal memory boundaries, the signed number conversions and 38 assembly rows across the successful and unsuccessful DOS adaptations. The [article receipt](0014.json) records a match across 127 files in two independent exports.
+
+## WATFOR-77, printed pages 190–196
+
+Restored the WATFOR-77 review, all thirteen debugger commands and nine language topics. The three calls to SQR agree with the printed trace and its three output pairs. Both parts of the original demonstration and the literal RAED input example are preserved. The [article receipt](0023.json) records a match across 233 files in two independent exports.

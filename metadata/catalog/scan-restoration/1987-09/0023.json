@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-09/packages/whole-issue/0023.json",
+    "sha256": "c93de610c99f1cbeddc563a18e2cf5f82c89e1412b0e4c878566406453684a48",
+    "bytes": 54837
+  },
+  "title": "WATFOR-77",
+  "toc_entry_id": "maso-1987-09-toc-0023",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0023/map.json",
+    "sha256": "fe4549ad4f4c026b0c0fb49191d5875c005db06fdf94d9b83b149615ca4b0dfe",
+    "bytes": 31432
+  },
+  "reading": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0023/reading.json",
+    "sha256": "854c581110fa78d3860d2f87c3a3adc3135541afe35677d6dcf72d66a1e01d4b",
+    "bytes": 49911
+  },
+  "native_manifest_sha256": "bc826df68314bc7c57be143caf60b921b866828abfc4e24230615b3a51525135",
+  "independent_matching_files": 233,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "70a3c57eb0f5c5d8b27f1d87f1c5786230f7ce230ae1c79afccc6320bc29ac5f",
+    "bytes": 6109
+  }
+}
