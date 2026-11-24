@@ -419,3 +419,7 @@ Transcribed 33 game titles and their MSX compatibility labels, component and sof
 ## Clover cartridge and slot cleaner, printed page 103
 
 Restored the product photograph, directions A–E, offer, release date and manufacturer contact. [Transcription receipt](unlisted-103.json)
+
+## 정보시대의 책 · MS-DOS의 해설서, printed page 111
+
+Read the August handbook advertisement below the hardcopy program dump, including the three credits, 150 pages, 3,000 won price and subscription numbers. [Transcription receipt](unlisted-111.json)
