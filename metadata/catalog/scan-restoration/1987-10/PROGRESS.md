@@ -11,3 +11,7 @@ Mapped the October date and 3,000-won price, the Hangul type-design feature and 
 ## Printed contents and department headings, page 9
 
 Checked the three-column contents against all 60 catalog identities. All 47 printed page references agree with the catalog. Thirteen department headings have separate records. The printed labels 캐드 and 자료 belong to entries that the catalog combines with a single article title. The imprint identifies October 1, 1987 and serial number 48. [Contents receipt](contents-page.json) · [Department records](headings.json)
+
+## 대우전자 컴퓨터 전시장, printed page 77
+
+Transcribed the Daewoo showroom report, reviewed the photograph and restored the five-column Corona training timetable. The text preserves the May 16 relocation, classroom capacities, course durations and inquiry number. The [article receipt](0054.json) records a match across 30 files in two independent exports.

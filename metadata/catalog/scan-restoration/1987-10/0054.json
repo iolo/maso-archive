@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-10/packages/whole-issue/0054.json",
+    "sha256": "40ed03248ff65f647918de901fb6a5348479b6eb6f525ff3a74da2988428b000",
+    "bytes": 6135
+  },
+  "title": "대우전자 컴퓨터 전시장",
+  "toc_entry_id": "maso-1987-10-toc-0054",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0054/map.json",
+    "sha256": "c36254a38e3bacb65e4a5568d94e1119f3f7038599bfa39f81195c9c21800e60",
+    "bytes": 4643
+  },
+  "reading": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0054/reading.json",
+    "sha256": "51c6603332c8e0ac38e1ae0fdc787df87d133718609dfcf295833fc8a3da31a2",
+    "bytes": 9012
+  },
+  "native_manifest_sha256": "966e8c7b918cc91b1b58f35adf672b04a4d3ab54c38fde8799d40ad33a03bfb3",
+  "independent_matching_files": 30
+}
