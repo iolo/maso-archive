@@ -77,3 +77,7 @@ Restored the Samsung OA customer-center report, both photographs and the five-ro
 ## 매킨토시가 다가온다, printed pages 74–77
 
 Restored the four-page Macintosh feature, its three hardware photographs and both pairs of software illustrations. The report dates the opening of 엘렉스 to July 29 and quotes projected prices of 4.5 million won for the SE and 7.5 million won for the Macintosh II. The [article receipt](0048.json) records a match across 85 files in two independent exports.
+
+## SOFTWINK correspondence-course advertisement, printed page 90
+
+Restored the terms of both dBASE III Plus courses, including the six-week course at 20,000 won and the four-week course at 40,000 won with a library disk. [Advertisement receipt](unlisted-090.json)
