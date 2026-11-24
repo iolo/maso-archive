@@ -93,3 +93,7 @@ Checked the lower-right notice against the page shared with the SUM article, inc
 ## 여러분을 일류 필자로 모십니다., page 65
 
 Read the contributor invitation and contact details across the lower panel. The Videx article ends above the pencil illustration. The [supplementary receipt](unlisted-065.json) pins the transcription and original scan.
+
+## FOR YOUR COMPUTER, page 151
+
+Read the four disk-holder capacities, mouse specifications and dealer line in the right-hand advertising strip. The first three columns belong to the new-products article. The [supplementary receipt](unlisted-151.json) pins the transcription and original scan.
