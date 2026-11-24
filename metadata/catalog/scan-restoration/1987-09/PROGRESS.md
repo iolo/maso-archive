@@ -239,3 +239,7 @@ Restored the one-line RANDOM READ loader, all four BASIC tests, the ten-step flo
 ## 당신의 데이터는 안전합니까?, printed pages 98–102
 
 Restored the illustrated comparison of five sources of data loss and four safeguards, the main report and all eighteen numbered suggestions in the two-page sidebar. Preserved the specifications and terminology of the period. The [article receipt](0054.json) records a match across 118 files in two independent exports.
+
+## OPC and Harim advertisements, printed pages 102–103
+
+Transcribed the two 286 specifications and Harim’s dealer and department-store directories. Verified the reference image and transcription hashes for all 53 supplementary pages, the article descriptors, maps and readings for 31 articles, and the corresponding export manifests. Twelve listed articles remain before volume assembly. [OPC](unlisted-102.json) · [Harim](unlisted-103.json)
