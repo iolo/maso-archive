@@ -131,3 +131,7 @@ Restored the November calendar with its 30 dated rows, event titles, sponsors an
 ## Supplementary material on page 149
 
 Restored the Zemina MSX accessory price list and the Miseong repair shop advertisement. [Page receipt](unlisted-149.json)
+
+## Supplementary material on page 142
+
+Checked all 20 entries in the Seongandang computer book catalogue, including prices and the order line. [Page receipt](unlisted-142.json)
