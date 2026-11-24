@@ -267,3 +267,7 @@ Transcribed the pointer, structure and union lesson, nine diagrams and all three
 ## 특집 : dBASE를 빠르게, printed pages 65–72
 
 Restored the three-compiler specification table and the author’s Hangul compatibility tests. The five fields occupy 132 data bytes in the printed 133-byte record. Checked the ten keyboard mappings and the 48-line TEST.PRG, including both input and output loops. The [article receipt](0046.json) records a match across 171 files in two independent exports.
+
+## 오토캐드를 써보자, printed pages 218–224
+
+Transcribed all seven script and slide commands, the KJS.scr example, the AutoLISP function reference and all 141 numbered BPLATE lines. The drawing’s bolt-hole spacings of 6.50 and 5.50 agree with its plate dimensions and 0.75 inset. The printed delay bounds and line 126 are preserved for review. The [article receipt](0027.json) records a match across 114 files in two independent exports.
