@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-07/packages/whole-issue/0037.json",
+    "sha256": "5e32ea571205a32d12b6c4ceeae17e486ae2962fe80108f2a9a2187d3eb6160d",
+    "bytes": 34581
+  },
+  "title": "소프트웨어 소개 : 수우미양가",
+  "toc_entry_id": "maso-1987-07-toc-0037",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0037/map.json",
+    "sha256": "100914fd0ff64812a027c1db289533af7d166628d5da44dba95808fa3ab32651",
+    "bytes": 26577
+  },
+  "reading": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0037/reading.json",
+    "sha256": "79e4c55098d836d29e45d29e4f5eee5f615bf007922ee9efb8f7befa6dd19de6",
+    "bytes": 58847
+  },
+  "native_manifest_sha256": "543da6ddba28bba9d7c633f5eb1fdc2c17e3629006c2643916c91a70565c3e63",
+  "independent_matching_files": 155
+}

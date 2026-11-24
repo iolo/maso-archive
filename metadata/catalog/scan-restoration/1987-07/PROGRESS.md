@@ -425,3 +425,7 @@ The [source disposition receipt](unlisted-dispositions.json) accounts for the 46
 ## 캐드 : 오토캐드를 써보자(5) : 도면작성 명령어, pages 178–186
 
 Restored the drawing commands, six numbered figures, command/result diagrams and the AutoCAD 2.6 sidebar. The coordinate examples retain the printed values alongside their graphical results. The [article receipt](0035.json) records a match across 248 files in two independent exports.
+
+## 소프트웨어 소개 : 수우미양가, pages 202–208
+
+Restored the seven-page grading software review, all fourteen figures, the 51-entry subject report and both 48-entry class reports. The subject input grid and printed report both sum to 3,361. Every band count and weighted total in the class report reconciles. Faint numeric cells are flagged for volunteer review. The [article receipt](0037.json) records a match across 155 files in two independent exports.
