@@ -259,3 +259,7 @@ Restored the separate MS-DOS handbook offer below the graphics listing, includin
 ## Supplementary material on page 206
 
 Checked the Brother Computer card advertisement, including the AUTO VIDEX feature and its printed 600 × 400 graphics claim. The article above specifies 640 × 400. [Page receipt](unlisted-206.json)
+
+## Supplementary material on page 207
+
+Read the Samsung OA customer center transfer, exhibit and service descriptions, weekday and Saturday hours, and Gangnam station map. [Page receipt](unlisted-207.json)
