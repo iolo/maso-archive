@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-07/packages/whole-issue/0047.json",
+    "sha256": "6f89d4dfe3f2cf838becdd678f3051477e4d40872715753e74c7a5ab9e74b7a4",
+    "bytes": 30929
+  },
+  "title": "IBM의 원대한 포석 PS/2의 등장",
+  "toc_entry_id": "maso-1987-07-toc-0047",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0047/map.json",
+    "sha256": "ef1ca958c873d87800cd01d21db7e661f70a812522e2e96523f49d47b0d23ba9",
+    "bytes": 18778
+  },
+  "reading": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0047/reading.json",
+    "sha256": "12dca401d6931264337873da8ef9a3dc8f3b1aac2bcdec7d2f25dcb4ade79964",
+    "bytes": 56015
+  },
+  "native_manifest_sha256": "215ede7f10552baf87bea0d4e9745f2ebc48caf84d1d19ae94b3b2a41affd755",
+  "independent_matching_files": 133
+}

@@ -73,3 +73,7 @@ Restored the four letters with their editorial replies, including the cross-page
 ## 신제품 안내, pages 150–151
 
 Restored six product announcements and five photographs, including the published GS-386, Clipper board, modem and Talkstar specifications. Kept the right-hand retail advertisement on page 151 separate. The [article receipt](0024.json) records a match across 93 files in two independent exports.
+
+## IBM의 원대한 포석 PS/2의 등장, pages 80–83 and 142–143
+
+Rejoined the six-page PS/2 feature using both printed continuation markers. Restored the model photographs, Micro Channel diagram, 17 specification rows for five configurations and all three table footnotes. The anomalous maximum RAM figures remain as printed. The [article receipt](0047.json) records a match across 133 files in two independent exports.
