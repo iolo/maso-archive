@@ -219,3 +219,7 @@ Restored the three years of Apple business and game collections and all five tim
 ## Publisher disk catalogue, MSX and IBM-PC programs and ordering, printed page 159
 
 Restored the Apple CP/M and Hangul packages, three MSX collections, two IBM-PC collections and the separate Turbo editor offer. Checked distributor and mail-order details. [Transcription receipt](unlisted-159.json)
+
+## Seongandang computer book catalogue, printed page 154
+
+Restored all twenty individual book notices, the illustrated headline, publisher address and ordering footer. [Transcription receipt](unlisted-154.json)
