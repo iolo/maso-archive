@@ -209,3 +209,7 @@ Read the two domestic rates, four international zones and the full three-column 
 ## 편집후기 · 광고색인표, page 240
 
 Read the six signed editorial notes about June, including the fifth note across the column break. Transcribed the advertiser index with its printed page references and cover designations. The [supplementary receipt](unlisted-240.json) pins the transcription and original scan.
+
+## 솔컴퓨터 · PC/AT 특별가 판매, page 29
+
+Read the full advertisement in source file 029. Its position before printed page 26 suggests folio 25. The advertiser index on page 240 names 서울컴퓨터 at 25, while the advertisement prints 솔컴퓨터. The [supplementary receipt](unlisted-029.json) pins the transcription and original scan.
