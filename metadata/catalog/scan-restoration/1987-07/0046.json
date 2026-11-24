@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-07/packages/whole-issue/0046.json",
+    "sha256": "16e85e1eb2777b5d987872e90caed3bc4ca81903357a214cf64c8d462c29560b",
+    "bytes": 43044
+  },
+  "title": "특집 : IBM-PC용 한글카드",
+  "toc_entry_id": "maso-1987-07-toc-0046",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0046/map.json",
+    "sha256": "1072b9eb1dc1328f653816ef27e80fe5efc2b6ee3c268e4aaaaea4beccdfb355",
+    "bytes": 27426
+  },
+  "reading": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0046/reading.json",
+    "sha256": "9243b6e32ef78ea35ecdb87d82f47f5e195adaafbe865a6ebc1c3e56fb8582b7",
+    "bytes": 48793
+  },
+  "native_manifest_sha256": "00e052a056a613bb4131b98e5fe27d11f624cf5337d524db646d2fe9adb92426",
+  "independent_matching_files": 191
+}

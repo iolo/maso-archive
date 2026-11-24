@@ -265,3 +265,7 @@ Reviewed both tables and the FIND, SHIFT and FOR examples, including the worked 
 ## 애플속의 버그(1), pages 56–60
 
 Restored the floating-point examples and their two carry traces, decimal parser diagram, ONERR behavior and corrected GET diagnostics. Each of the seven printed figures has a caption linked to its page. The partial record identifies omitted crash-trigger material. The [article receipt](0007.json) records a match across 213 files in two independent exports.
+
+## 특집 : IBM-PC용 한글카드, pages 73–78
+
+Restored the Hangul-card feature with five labelled diagrams, the Omni and Sambo board profiles and the seven-bit market commentary. The printed 16-bit example decodes to the Hangul marker and field values 2, 3 and 2, matching the arrows in figure 3. The [article receipt](0046.json) records a match across 191 files in two independent exports.
