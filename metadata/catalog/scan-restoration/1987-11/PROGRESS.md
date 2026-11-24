@@ -207,3 +207,7 @@ Restored both MASH listings. Checked all 88 loader lines, 26 function-key assign
 ## Supplementary material on page 2
 
 Checked the D-Link board, fourteen software features, hardware limits, supported DOS versions and Prince System recruitment address. [Page receipt](unlisted-002.json)
+
+## Supplementary material on page 4
+
+Checked both Computer Town branch maps and telephone numbers, the ROYAL specifications and the 24-month installment offer. [Page receipt](unlisted-004.json)
