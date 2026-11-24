@@ -185,3 +185,7 @@ Restored 심명석’s one-line ONERR entry, the sample console session and both
 ## 도서대금통지서 · 영수증 · 의뢰서, page 241
 
 Read the three detachable panels from left to right. Retained their separate signatures, fields, payment identifiers and clearing marks. The [supplementary receipt](unlisted-241.json) pins the transcription and original scan.
+
+## 독자가 정보시대에 하시고 싶은 말씀, page 242
+
+Read the reverse of the payment form, including the invoice fields, three annual prices, corporate purpose and shareholder list. The [supplementary receipt](unlisted-242.json) pins the transcription and original scan.
