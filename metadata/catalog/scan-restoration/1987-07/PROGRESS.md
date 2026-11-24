@@ -385,3 +385,7 @@ Read the dated Yongsan expansion notice, location map, two service counters and 
 ## 여름방학 컴퓨터 특별기획판매 (왼쪽), page 18
 
 Read the three configurations and both prices for each model, and located the first three branch maps on the left half of the spread. The [supplementary receipt](unlisted-018.json) pins the transcription and original scan.
+
+## 여름방학 컴퓨터 특별기획판매 (오른쪽), page 19
+
+Read the HOST-1600 offer, membership and gift terms, remaining branch maps and the software-copy coupon. Comparison with the alternate cut scan confirms that the coupon survives on this numbered source. The [supplementary receipt](unlisted-019.json) pins the transcription and original scan.
