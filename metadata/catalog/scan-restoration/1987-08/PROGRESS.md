@@ -359,3 +359,7 @@ Preserved the BYTE opening announcement and the LIFE PC/16+ XT and AT comparison
 ## MSX 확장램팩, printed page 43
 
 Checked the Golden Box cartridge photograph, ten products, draw result, utility-model number and both telephone numbers beneath the MSX lesson. [Transcription receipt](unlisted-043.json)
+
+## Back-volume ordering notice, printed page 64
+
+Read the June 1985 stock cutoff, both references to published indexes, the giro instructions and the sales department address. [Transcription receipt](unlisted-064.json)
