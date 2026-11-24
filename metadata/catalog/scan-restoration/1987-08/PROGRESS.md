@@ -343,3 +343,7 @@ Checked the July 9 opening date as printed in August, the six seminar dates and 
 ## Geulbang PC-SIG disk catalog and IBM system adapters, printed page 18
 
 Verified 398 printed disk entries from 1 through 460 in their ten-column order, including the four repeated numbers. Preserved the three-model emulation matrix, board photographs, callouts and seller contacts. [Transcription receipt](unlisted-018.json)
+
+## Geulbang PC-SIG title index and mainframe adapters, printed page 19
+
+Verified 235 numbered entries from 461 through 705 and all 99 title-index references against the two-page number index. Preserved the four-column IDEAcomm specification table and both board photographs. [Transcription receipt](unlisted-019.json)
