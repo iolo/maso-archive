@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-11/packages/whole-issue/0030.json",
+    "sha256": "45e091720c57c877b705b7a325f3b9de9c7cb5adaa520e5817b1bdd82fd8c1a8",
+    "bytes": 35975
+  },
+  "title": "스마텀 터보 그래픽스",
+  "toc_entry_id": "maso-1987-11-toc-0030",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-11/restoration/whole-issue/articles/0030/map.json",
+    "sha256": "754680524c7647002603995f7f9083ab3ff066cb237927ee78f3fd6e8506cfe6",
+    "bytes": 21897
+  },
+  "reading": {
+    "path": "archive/scans/1987-11/restoration/whole-issue/articles/0030/reading.json",
+    "sha256": "0482754c60d85329500b124a507d2809c4e98b7903d628a8ea01d24e5983f107",
+    "bytes": 34712
+  },
+  "native_manifest_sha256": "c1991e97a058bc4b1335af893345973ea3e1df4e031504bf8d422b67039ee766",
+  "independent_matching_files": 155,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "1c4d1c66b9d738aa92e341cdd661084756a1a9230e34667cdd1d901e591d8763",
+    "bytes": 6632
+  }
+}
