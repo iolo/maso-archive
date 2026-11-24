@@ -181,3 +181,7 @@ Read the order notice beneath the ONERR continuation, including the cutoff date,
 ## ONERR의 뒤, pages 136–137 and 238
 
 Restored 심명석’s one-line ONERR entry, the sample console session and both annotated disassemblies. The 39-character input matches the loop bound. Checked all printed opcodes and operands and the address sequence from F2CB through F317. Page 136 names 00B1 where the listing on page 238 prints 00B7. The [article receipt](0016.json) records a match across 105 files in two independent exports.
+
+## 도서대금통지서 · 영수증 · 의뢰서, page 241
+
+Read the three detachable panels from left to right. Retained their separate signatures, fields, payment identifiers and clearing marks. The [supplementary receipt](unlisted-241.json) pins the transcription and original scan.
