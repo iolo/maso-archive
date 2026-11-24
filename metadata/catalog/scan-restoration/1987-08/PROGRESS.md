@@ -259,3 +259,7 @@ Transcribed the four AutoCAD menu macros from page 190, including the repeated s
 ## Invitation to contributors, printed page 207
 
 Transcribed the invitation, payment and manuscript return terms, and the editorial contact block below the Lotus lesson. [Transcription receipt](unlisted-207.json)
+
+## 실무자를 위한 123활용 : 마크로 실전경험, printed pages 204–207
+
+Transcribed the four worksheet grids as tab-separated cells and checked all seven named macros, including the encoded Korean year and month suffixes. The printed sample value 1782412 gives 1782.412 before rounding and 1782 afterward. The [article receipt](0035.json) records a match across 129 files in two independent exports.

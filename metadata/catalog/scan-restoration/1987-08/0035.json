@@ -1,0 +1,51 @@
+{
+  "article": {
+    "path": "archive/scans/1987-08/packages/whole-issue/0035.json",
+    "sha256": "0c0d7bed85fcb012331fd6de7915f59d1e4d18c46e0324275b77e41289312d30",
+    "bytes": 30086
+  },
+  "title": "실무자를 위한 123활용 : 마크로 실전경험",
+  "toc_entry_id": "maso-1987-08-toc-0035",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0035/map.json",
+    "sha256": "2010042cc2b28d542debc938778dcb0bb4cef3421bf8e7d8a2ef4cbf8332a98c",
+    "bytes": 17066
+  },
+  "reading": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0035/reading.json",
+    "sha256": "fbc445a0fe4e65564ca37b027c9ede99d68d84e732409456f2e24c3c3f3b98f6",
+    "bytes": 29634
+  },
+  "native_manifest_sha256": "4a5a7eab2ad1fe45d0a47096247409000784810d84518dd16dac6bdac3faad80",
+  "independent_matching_files": 129,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "16acecc947e49b76393cf854ee7c4ca130839ad44a3add49be105f622ac63c9b",
+    "bytes": 782
+  },
+  "worksheet_checks": {
+    "figures": 4,
+    "nonempty_cells": [
+      15,
+      29,
+      5,
+      11
+    ],
+    "macro_names": [
+      "\\A",
+      "\\B",
+      "\\C",
+      "\\D",
+      "\\E",
+      "\\F",
+      "\\G"
+    ],
+    "scale_example": [
+      "1782412",
+      "1782.412",
+      "1782"
+    ]
+  }
+}
