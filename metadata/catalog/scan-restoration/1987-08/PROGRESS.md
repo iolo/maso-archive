@@ -287,3 +287,7 @@ Transcribed all seven editors’ notes and the 45-entry advertiser index. The fi
 ## 주변장치 체크 유틸리티, printed pages 140–143
 
 Checked the four EQUIP.PAS procedures and their call order, the ten table rows covering all sixteen equipment bits, and both 639K memory readings in the printed run. The [article receipt](0016.json) records a match across 106 files in two independent exports.
+
+## 20만원대의 24pin 프린터 금성프린터 PT-80T, printed page 1
+
+Preserved the August PT-80T copy, five specifications and the Yeouido manufacturer contact block. [Transcription receipt](unlisted-001.json)
