@@ -107,3 +107,7 @@ Restored the overseas news reports on software coprocessors, BASIC compilers, th
 ## 영수증 · 의뢰서 · 도서대금통지서, printed page 241
 
 Checked the receipt, bank copy, payment notice and MICR number 3000696 on the front of the wide remittance slip. [Transcription receipt](unlisted-241.json)
+
+## 독자가 정보시대에 하시고 싶은 말씀, printed page 242
+
+Restored the reverse of the remittance slip, including the publisher’s shareholder list ending in 14 companies at the lower edge. [Transcription receipt](unlisted-242.json)
