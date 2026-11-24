@@ -195,3 +195,7 @@ Restored the Screen 8 printer utility, its diagrams and both output samples. All
 ## 자료구조와 알고리즘 : 변형된 리스트의 시뮬레이션, printed pages 24–34
 
 Restored the linked-list simulation feature, nine diagrams, sample run, introductory BASIC example and the 174 numbered lines of SIM.PAS. The [article receipt](0001.json) records a match across 155 files in two independent exports.
+
+## JX-80 모니터 어셈블러, printed pages 202–205
+
+Restored the JX-80 monitor article and the three listings. All 306 address-inclusive checksums match; the prose and listing endpoints are preserved as printed. The [article receipt](0026.json) records a match across 87 files in two independent exports.

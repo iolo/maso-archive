@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-12/packages/whole-issue/0026.json",
+    "sha256": "88a7dca645c4a267a2b1d8dfa8da6766e1a948ac1a921359822b7f17f9112d16",
+    "bytes": 20499
+  },
+  "title": "JX-80 모니터 어셈블러",
+  "toc_entry_id": "maso-1987-12-toc-0026",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0026/map.json",
+    "sha256": "4dd3d2f3b7cf3d2c4ed46e982fc31dae0b23dc629bcb3cd0bb87c8a8d470f487",
+    "bytes": 10401
+  },
+  "reading": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0026/reading.json",
+    "sha256": "57ff137166416b62dcdf45aba9e0455994fcbc5394d23c41018eadc9db40bb86",
+    "bytes": 44632
+  },
+  "native_manifest_sha256": "309f6fe34e95ae049cd05ae6b7cdefdfabc279860161d1bd6a843e7f072f544a",
+  "independent_matching_files": 87,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "820fcec1c9fd17b4e60af2678e6f01bbfcce8959ddf545c2c8d583a40a28cf8b",
+    "bytes": 10140
+  }
+}
