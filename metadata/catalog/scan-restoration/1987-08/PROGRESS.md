@@ -291,3 +291,7 @@ Checked the four EQUIP.PAS procedures and their call order, the ten table rows c
 ## 20만원대의 24pin 프린터 금성프린터 PT-80T, printed page 1
 
 Preserved the August PT-80T copy, five specifications and the Yeouido manufacturer contact block. [Transcription receipt](unlisted-001.json)
+
+## KPC 한국퍼스컴랜드 OPEN 특별판매, printed page 2
+
+Checked the three MSX component prices against the printed 424,270-won total and the 295,000-won sale price, the ROM coupon, showroom location and opening hours. [Transcription receipt](unlisted-002.json)
