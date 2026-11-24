@@ -1,0 +1,37 @@
+{
+  "article": {
+    "path": "archive/scans/1987-10/packages/whole-issue/0005.json",
+    "sha256": "a364c349ea20a45e45fa3a5c7ae89c9280fd1b0fb3802055ecb089b7b4f41ec1",
+    "bytes": 143864
+  },
+  "title": "C를 배우자(7) : 표준 입·출력 라이브러리",
+  "toc_entry_id": "maso-1987-10-toc-0005",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0005/map.json",
+    "sha256": "539ab50a3add7b3782234efa0a54d747ae88960df72e3146273b056e53942c35",
+    "bytes": 69888
+  },
+  "reading": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0005/reading.json",
+    "sha256": "0f67fb342ddc66df6caaa70ccd01946f837c9ce3da3f21b09942429de560bfa9",
+    "bytes": 110503
+  },
+  "native_manifest_sha256": "5179b5696ecd064754e6bbb5846be05f22332d3b41bc701c39e0550cbb9d31f9",
+  "independent_matching_files": 630,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "c6c5d97455ea44d2bdb3057c4def41a43b5c121987ca959fe5708835f0956a78",
+    "bytes": 4749
+  },
+  "source_checks": {
+    "numbered_figures": 4,
+    "numbered_programs": 2,
+    "listed_library_functions": 24,
+    "ctype_macros": 7,
+    "program_1_source_gaps_on_folio": 37,
+    "program_2_test_input": "oCt87! followed by newline",
+    "program_2_test_stdout": "OCT87!"
+  }
+}

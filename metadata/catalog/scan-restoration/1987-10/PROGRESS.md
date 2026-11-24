@@ -199,3 +199,7 @@ Restored the two-wire diagram, six usage rows, BASIC example and five assembler 
 ## Advertisements on pages 51, 107, 132, 144, 169–170 and 219
 
 Restored both advertisements beside the article on page 51 and all six standalone advertising pages. The October sale coupon is separately mapped on page 144. The Samsung customer centre on page 169 includes its hours and location map. Page 219 preserves both dBASE correspondence courses and the separate MS-DOS handbook offer. [RAM disk](unlisted-051.json) · [Sale coupon](unlisted-144.json) · [Samsung customer centre](unlisted-169.json) · [Correspondence courses](unlisted-219.json)
+
+## C를 배우자(7) : 표준 입·출력 라이브러리, printed pages 32–42
+
+Restored four numbered figures, two programs and the reference entries for 24 library functions and seven character macros. Program 1 is partial because the print cuts three lines on page 37. Program 2 compiled and converted mixed-case input to uppercase. The [article receipt](0005.json) records a match across 630 files in two independent exports.
