@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-10/packages/whole-issue/0009.json",
+    "sha256": "bb8976a4e010df35e7321882f181af0cc02b2e34d2381724464e8e102b30ff8a",
+    "bytes": 14091
+  },
+  "title": "터보 파스칼 3.01의 APPEND 버그",
+  "toc_entry_id": "maso-1987-10-toc-0009",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0009/map.json",
+    "sha256": "44d799c4c96286f7b329b22da586d6403af1ea044399fc524e06d919b616e3fb",
+    "bytes": 7682
+  },
+  "reading": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0009/reading.json",
+    "sha256": "e94cc09cb04148c3d6339af402826456655f0456a62557aa164db55493fd8910",
+    "bytes": 7142
+  },
+  "native_manifest_sha256": "83ea28f12e6935de823634fef8823a388839372f4405dd11e56d1c194d7265c1",
+  "independent_matching_files": 65,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "25109e349b9cf5775926c270f0878d282f367ae25ff563c35dd8584b801d150c",
+    "bytes": 1154
+  }
+}

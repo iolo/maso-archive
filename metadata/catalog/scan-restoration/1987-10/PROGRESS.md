@@ -63,3 +63,7 @@ Transcribed the guidance for applicants and all five rows of the university depa
 ## Supplementary panels on pages 158, 168 and 174
 
 The [Misung Electronics advertisement](unlisted-158.json) shares a page with the MSX peripherals survey, and the [contributor invitation](unlisted-168.json) sits beside the NEC report. The [survey editorial](unlisted-174.json) below the quiz records 716 reader responses, a mean score of 72.1 for September and plans for a November events calendar.
+
+## 터보 파스칼 3.01의 APPEND 버그, printed page 49
+
+Restored the Turbo Pascal 3.01A append note, its inline examples, the OpenForAppend procedure and its demonstration. The listing retains the original 66-character filename type and separate empty-file branch. The [article receipt](0009.json) records a match across 65 files in two independent exports.
