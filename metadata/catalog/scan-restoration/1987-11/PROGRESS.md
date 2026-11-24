@@ -339,3 +339,7 @@ Read the contributor invitation and printed return terms below the linked-list a
 ## Supplementary material on page 54
 
 Read the pencil-shaped contributor invitation beside the compiler address table. [Page receipt](unlisted-054.json)
+
+## Supplementary material on page 79
+
+Read the publisher’s new address, postal box, giro number and account below the Hangul standards continuation. [Page receipt](unlisted-079.json)
