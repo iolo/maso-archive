@@ -151,3 +151,7 @@ Restored four software and three hardware reports, including the four-part key t
 ## 복덕방, printed pages 159–161
 
 Restored the Apple, MSX, SPC-1000, other-platform and miscellaneous classifieds and the separate used-price guide. Rejoined street addresses and sale offers across the printed columns. The [article receipt](0027.json) records a match across 260 files in two independent exports.
+
+## Advertisements and notices on pages 148 and 160–161
+
+Q Computer announced an October 12 opening beside the separate back-volume order notice. The two KDS advertisements print the same telephone number and different office numbers, 1005 and 505. Both readings are preserved. [Page 148](unlisted-148.json) · [Page 160](unlisted-160.json) · [Page 161](unlisted-161.json)
