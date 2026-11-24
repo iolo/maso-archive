@@ -239,3 +239,7 @@ Read the Nashua media labels, importer’s address and all three dealer contacts
 ## Supplementary material on page 14
 
 Checked the 3M Olympic diskette advertisement and November dealer list, including the four regions recruiting dealers. [Page receipt](unlisted-014.json)
+
+## Supplementary material on page 18
+
+Read the first half of the LIBTEK spread. Verified all three PC/AT prices, the GM-6 mouse offer, power supply ratings and sales contact. [Page receipt](unlisted-018.json)
