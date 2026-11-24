@@ -387,3 +387,7 @@ Preserved the model-specific control labels, four-computer capacity, serial conv
 ## Bytesuper AT, XT and Apple-compatible systems, printed page 83
 
 Restored the three Bytesuper product panels, the installment terms, summer discount and seller details. [Transcription receipt](unlisted-083.json)
+
+## Advertising invitation and three small-business panels, printed page 96
+
+Restored the publisher’s invitation, three distinct classified panels, the center photograph and all advertised contact numbers. [Transcription receipt](unlisted-096.json)
