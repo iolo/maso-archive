@@ -377,3 +377,7 @@ Transcribed the July 9 opening, all six seminars with dates and times, the venue
 ## 애플용 256K 램디스크, page 109
 
 Located the ad to the right of the MHG 2.0 listing and transcribed its price, operating systems, slot and drive descriptions and supplier. The [supplementary receipt](unlisted-109.json) pins the transcription and original scan.
+
+## 컴퓨터 매장 및 A/S쎈타 증설 안내, page 225
+
+Read the dated Yongsan expansion notice, location map, two service counters and three computer schools. The [supplementary receipt](unlisted-225.json) pins the transcription and original scan.
