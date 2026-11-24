@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-12/packages/whole-issue/0039.json",
+    "sha256": "01eef59f378b2eeeb1c7eab3cbe437b661689f242740371bff9ce877a01bfb24",
+    "bytes": 18355
+  },
+  "title": "우편번호를 이용한 프로그램 공모",
+  "toc_entry_id": "maso-1987-12-toc-0039",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0039/map.json",
+    "sha256": "b0171dfd63d29ce344f46e9295871c55ea13f0241c7fe72c4493e0825e93478e",
+    "bytes": 9357
+  },
+  "reading": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0039/reading.json",
+    "sha256": "f2af216c716c1f8cb752d80467d6e8a152577f80e1813da1e07d14a74d8dc42c",
+    "bytes": 23972
+  },
+  "native_manifest_sha256": "3ea56ea27f5c0cb08731d19e01844b5e5ca813b9228033df5e674c3c773792b9",
+  "independent_matching_files": 82
+}

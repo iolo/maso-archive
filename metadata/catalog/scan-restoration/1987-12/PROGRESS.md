@@ -43,3 +43,7 @@ Transcribed the errata and bulletin, including the two-line correction to CONVER
 ## CP/M용 터보 파스칼 3.0의 버그제거, printed page 109
 
 Restored the signed MOD examples, Z80 routines and both nine-byte sequences. Verified their listing download and kept the contributor invitation separate. The [article receipt](0006.json) records a match across 77 files in two independent exports.
+
+## 우편번호를 이용한 프로그램 공모, printed pages 12–13
+
+Restored the postal-code tables and map, all entry terms and December prize amounts. Verified the three award tiers against page 13. The [article receipt](0039.json) records a match across 82 files in two independent exports.
