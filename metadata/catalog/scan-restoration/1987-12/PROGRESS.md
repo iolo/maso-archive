@@ -295,3 +295,7 @@ Restored the QUE-XT/AT advertisement in the right-hand panel of the FABS article
 ## Supplementary material on page 58
 
 Restored both BYTE Electronics panels below the payroll listing, including the separate Sewoon Plaza locations. [Page receipt](unlisted-058.json)
+
+## Supplementary material on page 59
+
+Restored MAEC’s RC-100 specifications, printer switch, power conditioner and company information. [Page receipt](unlisted-059.json)
