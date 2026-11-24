@@ -317,3 +317,7 @@ Transcribed the GOTO lesson, the line-number comparison table, six figures, four
 ## 컴퓨터 꼬리 만지기 20년, page 46
 
 Transcribed the publisher’s book notice below the MSX lesson, including the price, page count, three chapter descriptions and order information. The [supplementary receipt](unlisted-046.json) pins the transcription and original scan.
+
+## MSX 확장램팩, page 47
+
+Transcribed Zemina’s ten products, the previous contest result, the Golden Box photograph label and the contact details below listing 3. The [supplementary receipt](unlisted-047.json) pins the transcription and original scan.
