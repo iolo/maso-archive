@@ -207,3 +207,7 @@ Restored the Nashua diskette advertisement and the December importer and three-d
 ## Supplementary material on page 50
 
 Restored the two dBASE III Plus correspondence courses and the Busan ordering information below the article. [Page receipt](unlisted-050.json)
+
+## Supplementary material on page 128
+
+Restored Byte Super’s three computer offers, including the HART features, financing and 20% winter sale. [Page receipt](unlisted-128.json)
