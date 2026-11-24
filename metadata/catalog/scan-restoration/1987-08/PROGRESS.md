@@ -47,3 +47,7 @@ Transcribed all seven paragraphs and recorded the coastal photograph. The editor
 ## 중앙한글용 화일을 합치려면, printed page 202
 
 Restored 이찬진’s unlisted file-merging article, its byline, all three columns and the two-column BASIC listing with its printed checksum prefixes. Line 100 crosses the column break. [Transcription receipt](unlisted-202.json)
+
+## 유럽에서 본 컴퓨터 이용, printed pages 75–76
+
+Restored 이기성’s report on computer use in London, Switzerland and Spain, including the taxi advertisement and department-store photographs. The [article receipt](0049.json) records a match across 46 files in two independent exports.
