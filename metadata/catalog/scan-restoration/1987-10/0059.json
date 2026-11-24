@@ -1,0 +1,32 @@
+{
+  "article": {
+    "path": "archive/scans/1987-10/packages/whole-issue/0059.json",
+    "sha256": "9621172d91b4a4f37c1e56af6b161e9cc5679f590bb84d2005639279fbf2b381",
+    "bytes": 76611
+  },
+  "title": "자료 : 지능형 에디터 개발을 위한 기본에디터의 개발",
+  "toc_entry_id": "maso-1987-10-toc-0059",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0059/map.json",
+    "sha256": "ebd7ae70af9941143389b09649c65fdd71963604cf4e4c336026e7c8c87c7bac",
+    "bytes": 40522
+  },
+  "reading": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0059/reading.json",
+    "sha256": "bb2c9d2e141456763a8bf7b203fee426dd5e46036e5700f2dcae9682468be535",
+    "bytes": 53085
+  },
+  "native_manifest_sha256": "f020ae70cbc21f33c463a142a4408dc73b2632c64e31e18228226f1c24a242f6",
+  "independent_matching_files": 343,
+  "source_checks": {
+    "numbered_diagrams": 3,
+    "numbered_tables": 2,
+    "rows_per_table_excluding_headers": [
+      4,
+      4
+    ],
+    "numbered_bibliography_entries": 18
+  }
+}

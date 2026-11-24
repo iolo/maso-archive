@@ -223,3 +223,7 @@ Restored the five device sections and the text embedded in their numbered diagra
 ## 전자 자물쇠 시뮬레이션, page 54 column join
 
 Joined the word 회의적이었기 across the last two columns. Two rebuilt exports match across all 166 files. The three printed listings also match the preceding checked transcription byte for byte. [Updated article receipt](0012.json)
+
+## 자료 : 지능형 에디터 개발을 위한 기본에디터의 개발, printed pages 228–232
+
+Restored the five-author research paper, including its UNIX editor design, Hangul/English mode conversion, three architecture diagrams, two four-row tables and all 18 references. The contributor notice below the bibliography has a separate supplementary reading. The [article receipt](0059.json) records a match across 343 files in two independent exports.
