@@ -4,7 +4,7 @@ Updated 2026-11-25. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 ## November 1987 scan volume
 
-Cover-to-cover restoration is in progress. Verified all 244 numbered scans and four cover faces against their source hashes and dimensions. The printed contents has 31 articles and 13 headings. All 31 article bodies have been located, and twelve article packages have passed independent rebuilds. The reader departments on pages 143–160 now include the classifieds, letters, questions, quiz and questionnaire. The Hangul standards tables resume on page 136 and the 문어발 listing resumes on page 230. [November restoration log](metadata/catalog/scan-restoration/1987-11/PROGRESS.md)
+Cover-to-cover restoration is in progress. Verified all 244 numbered scans and four cover faces against their source hashes and dimensions. The printed contents has 31 articles and 13 headings. All 31 article bodies have been located, and fourteen article packages have passed independent rebuilds. Pages 130–135 cover 22 domestic news notices, seven product headings and six specification tables. The reader departments on pages 143–160 now include the classifieds, letters, questions, quiz and questionnaire. The Hangul standards tables resume on page 136 and the 문어발 listing resumes on page 230. [November restoration log](metadata/catalog/scan-restoration/1987-11/PROGRESS.md)
 
 ## October 1987 scan volume
 
