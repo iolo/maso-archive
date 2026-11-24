@@ -211,3 +211,7 @@ Restored the three signed letters and replies about finding articles, translatin
 ## Reader book notice and IBM-PC utility disk catalog, printed pages 165–166
 
 Preserved both book covers and the [reader notice on page 165](unlisted-165.json). Transcribed the two ten-entry disk catalogs and the ordering instructions on [page 166](unlisted-166.json), including both READ.ME entries. The January, February and March references for 붓한자루, the resident program and the Hercules Hangul utility agree with pages 69, 65 and 146 in the contents respectively.
+
+## QA, printed pages 167–170
+
+Restored all nine reader questions and editorial answers, three figures, the BASIC printer test and the Turbo C division example. Checked all six printed numeric results. The exact Alt-P display glyph remains open for volunteer review. The Q&A ends on page 170. The [article receipt](0043.json) records a match across 128 files in two independent exports.
