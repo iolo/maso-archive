@@ -375,3 +375,7 @@ Restored the IBM PC and MSX disk 3 catalogs. All 25 regions match the November p
 ## 해외뉴스, printed pages 168–171
 
 Restored the overseas technology news, including the final Apple and Motorola report next to the separately restored RAM disk advertisement. The [article receipt](0012.json) records a match across 64 files in two independent exports.
+
+## Supplementary material on page 193
+
+Restored both computer specification tables, with AT and XT prices of 2,200,000 and 950,000 won, and the service and peripheral offers. [Page receipt](unlisted-193.json)
