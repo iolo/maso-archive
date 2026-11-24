@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-07/packages/whole-issue/0006.json",
+    "sha256": "c98858896d49a5e801919a58ba7aab3aaa57c5811b2f33d616b0617256f2101a",
+    "bytes": 35547
+  },
+  "title": "애플 인터프리터의 분석(3) : GOTO(2)",
+  "toc_entry_id": "maso-1987-07-toc-0006",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0006/map.json",
+    "sha256": "8e7d102671151f69c0b5fb407724dd609f0094c9a3ed3daea9526b65e0397877",
+    "bytes": 21171
+  },
+  "reading": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0006/reading.json",
+    "sha256": "632d9b545f91d9ac04ebf3456b279dd93ffe8b33d6f6767f622383b903a2cec3",
+    "bytes": 38623
+  },
+  "native_manifest_sha256": "0af57b1e022f00d52286a4b8b0ac7fbb1abba8abe34f74cc7d37457f2ac2a95b",
+  "independent_matching_files": 160,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "a4a8f3fa97cd64c7761da959015a4090f2aa4d03d8c9577f7fdb206a123bc963",
+    "bytes": 1688
+  }
+}

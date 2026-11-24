@@ -309,3 +309,7 @@ Read the used-computer and repair advertisement above the Pascal textbook panel.
 ## 자료 : 정보교환용 부호, pages 66–71 and foldout 89
 
 Transcribed the March 1987 revision as printed, including the symbol names and positions, the 40 line-drawing characters, the 32 rows of Table 10 and the seven-bit Hangul table. The full-resolution GoldStar character-ROM chart is linked with coordinate samples for punctuation, Hangul letters, syllables and Hanja. Its remaining cells await individual transcription. The shopping index sharing the foldout belongs to the separate shopping guide. The [article receipt](0009.json) records a match across 162 files in two independent exports.
+
+## 애플 인터프리터의 분석(3) : GOTO(2), pages 50–54
+
+Transcribed the GOTO lesson, the line-number comparison table, six figures, four listings or monitor transcripts and the unnumbered flowchart. The original inequalities and the INX wording are retained in the source-linked review. Checked the relative branch destinations against the printed operands and the listing download against the assembled article. The [article receipt](0006.json) records a match across 160 files in two independent exports.
