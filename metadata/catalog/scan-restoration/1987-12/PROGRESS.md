@@ -307,3 +307,7 @@ Restored the computer accessory models and the eight-week AutoCAD correspondence
 ## 애독자광장, printed pages 181–182
 
 Restored four reader letters and the editorial replies across the page turn, including the proposal for a searchable back-volume index. The [article receipt](0015.json) records a match across 41 files in two independent exports.
+
+## Supplementary material on page 63
+
+Restored the eighth Samsung software contest notice, its December 21 to February 29 submission window and the 100-prize table. [Page receipt](unlisted-063.json)
