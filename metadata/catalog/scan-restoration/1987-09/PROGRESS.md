@@ -283,3 +283,7 @@ Restored the stack routines and all 387 numbered lines of the Pascal calculator 
 ## 비트 이미지 모드의 활용, printed pages 208–216
 
 Restored all thirteen figures, the printer-mode command table and eight BASIC, monitor and assembler listings. The BASIC DATA transcriptions agree with the corresponding 11- and 14-byte monitor routines. The two pin tests and GR hardcopy yield contiguous object listings of 214, 230 and 156 bytes. Checked their control tables, pin-test data and the 560-dot GR line width. The office moving notice below Figure 13 on page 213 has separate evidence. The [article receipt](0026.json) records a match across 171 files in two independent exports.
+
+## 늘품, printed pages 178–189
+
+Restored the computing glossary, the six-page Korean FIG-Forth cross-reference and all fourteen annotated references. The executable example and the printed stack trace both give 55 for the sum from 1 to 10. The memory map, startup screen and six-entry disk catalog retain their source geometry. The [article receipt](0022.json) records a match across 140 files in two independent exports.

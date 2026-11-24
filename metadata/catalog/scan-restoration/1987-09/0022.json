@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-09/packages/whole-issue/0022.json",
+    "sha256": "7b83d06080156c0e79701885c3df192cc25d9f1787b73397f19a40c7433b5e4c",
+    "bytes": 35408
+  },
+  "title": "늘품",
+  "toc_entry_id": "maso-1987-09-toc-0022",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0022/map.json",
+    "sha256": "7e949582bc81c57963d87b2c6ffdc37208ec6568c2b7f6aa8585df54dc82dca3",
+    "bytes": 23423
+  },
+  "reading": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0022/reading.json",
+    "sha256": "e08414f153a31f410b07891a7dc2a34483d9aff70ae840edf686e539f4fb12d7",
+    "bytes": 89247
+  },
+  "native_manifest_sha256": "25c7927360ebf170276323a203383afc8a98dea963c69aea5d3988970307633d",
+  "independent_matching_files": 140,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "55b73dde6ccb57a84ee5cffb6550bf34d2d4973fb779aa2de4251b653563e5ad",
+    "bytes": 74
+  }
+}
