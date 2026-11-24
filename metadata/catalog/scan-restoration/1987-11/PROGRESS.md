@@ -115,3 +115,7 @@ Restored seven product headings and six specification tables. The SPC-4000 headi
 ## Supplementary material on page 136
 
 Read the back-volume stock notice, its directions to the two article indexes and its postal giro order instructions below the Hangul code tables. [Page receipt](unlisted-136.json)
+
+## 해외뉴스, printed pages 137–141
+
+Restored all 14 international software and hardware reports and the spreadsheet comparison illustration, including every branch caption. The [article receipt](0013.json) records a match across 201 files in two independent exports.
