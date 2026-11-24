@@ -251,3 +251,7 @@ Transcribed three Z80 listings with 147 instruction rows and 279 distinct addres
 ## Supplementary advertisement review, pages 29, 49, 73, 80–81, 91, 135, 156, 177, 197 and 217
 
 Restored eleven pages of advertisements with references to their original scan regions. Checked the three publisher catalogs against their 27, 20 and 12 panels and preserved the dealer listings, course durations, map and product specifications on the other pages. Verified the image and evidence hashes of all 64 supplementary records. The printed contents on page 9 has its own record. Eleven listed articles and the volume build remain. [Page 73](unlisted-073.json) · [Page 156](unlisted-156.json) · [Page 177](unlisted-177.json)
+
+## 멋한글 2.0(2), printed pages 130–135
+
+Restored the Apple utility guide and its publisher’s version note, which distinguishes the printed 2.0 from the author’s 3.4. Checked twelve hexadecimal/decimal memory boundaries, the signed number conversions and 38 assembly rows across the successful and unsuccessful DOS adaptations. The [article receipt](0014.json) records a match across 127 files in two independent exports.
