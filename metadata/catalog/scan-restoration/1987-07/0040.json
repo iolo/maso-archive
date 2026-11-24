@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-07/packages/whole-issue/0040.json",
+    "sha256": "0f0df52c3c04cccf016bf0788c3543cdb4f71a9b2578bc2155bd2a48d33ae3ad",
+    "bytes": 45299
+  },
+  "title": "터보 데이터 툴박스",
+  "toc_entry_id": "maso-1987-07-toc-0040",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0040/map.json",
+    "sha256": "822d0d80dc335baa9a5f6488af1e2ff68f213193a62c7d1785e9f4bcb9d058eb",
+    "bytes": 25139
+  },
+  "reading": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0040/reading.json",
+    "sha256": "0dd996b3335f8825be3d5041cb68d3adfccafc12d083bdd259782bdec8cf5537",
+    "bytes": 97016
+  },
+  "native_manifest_sha256": "34dd1e3a26d016cd046e9e6bea8493f3a36ececf8eee1c570afb95ce53e41e44",
+  "independent_matching_files": 180,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "c462d407a1a358c27c20049942dd906d90453c08f046aaeb1975c7bbc73948b7",
+    "bytes": 22750
+  }
+}

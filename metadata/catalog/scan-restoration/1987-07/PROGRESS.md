@@ -461,3 +461,7 @@ Restored 박기홍’s guide, the thirteen diagrams and screen or printer exampl
 ## Database toolbox, printed listings on pages 231–237
 
 Restored 842 numbered lines across MSMONEY.PAS, MSVEND.PAS and three include files. The [listing receipt](0040-printed-pascal.json) identifies all seventeen source panels and their clockwise reading orientation. Page 230 explicitly says MSTRAN.PAS and MSREPO.PAS were omitted for space. The box-drawing characters on page 236 are visual transcriptions. Their original byte values are uncertain.
+
+## 터보 데이터 툴박스, pages 226–237
+
+Restored 백원장’s explanations, indexing tables, B+tree diagrams, three sample screens, references and five Pascal files. The listing download matches the 842 numbered lines. The [article receipt](0040.json) records a match across 180 files in two independent exports.
