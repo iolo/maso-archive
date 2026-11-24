@@ -339,3 +339,7 @@ Restored the seven product notices with model specifications, the MEDUSA device 
 ## 국내뉴스, printed pages 162–164
 
 Restored the domestic news digest, including the column continuations for the software-copying service, KAIST installation and corporate news. The [article receipt](0010.json) records a match across 60 files in two independent exports.
+
+## Supplementary material on page 161
+
+Restored the December education and events calendar, with the event, venue and contact identified for each of its 16 dated rows. [Page receipt](unlisted-161.json)
