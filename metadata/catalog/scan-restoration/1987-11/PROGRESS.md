@@ -355,3 +355,7 @@ Read the report on ten exhibitors and checked the photograph captions, model spe
 ## Supplementary material on page 237
 
 Read the IBM-PC and MSX utility disk 3 catalogs. They include filenames and references for the November Pascal and Mandelbrot material. [Page receipt](unlisted-237.json)
+
+## Supplementary material on page 238
+
+Read the public software and Hangul converter catalog, including the disk filenames for 여우꼬리 and 문어발. [Page receipt](unlisted-238.json)
