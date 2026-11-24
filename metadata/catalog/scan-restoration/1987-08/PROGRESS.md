@@ -111,3 +111,7 @@ Checked the receipt, bank copy, payment notice and MICR number 3000696 on the fr
 ## 독자가 정보시대에 하시고 싶은 말씀, printed page 242
 
 Restored the reverse of the remittance slip, including the publisher’s shareholder list ending in 14 companies at the lower edge. [Transcription receipt](unlisted-242.json)
+
+## 정보시대의 책들 · 정기구독 우편엽서 앞면, printed page 243
+
+Checked the four catalogue descriptions and prices, split-off postal panel, PO box, approval number and printed postal validity dates. [Transcription receipt](unlisted-243.json)
