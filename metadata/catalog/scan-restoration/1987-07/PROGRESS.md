@@ -365,3 +365,7 @@ Checked the twelve July catalogue entries, including the revised Symphony page c
 ## 대은 컴퓨터 (용어·실무) 대사전, page 158
 
 Transcribed the dictionary and the 27 entries in the July catalogue. Each book has a separate region, title, contributor reading, price and description. The [supplementary receipt](unlisted-158.json) pins the transcription and original scan.
+
+## 컴퓨터 복덕방 극동시스템 창립기념, page 14
+
+Read the anniversary date, used-computer list, business applications, three dBASE courses and contact details. The [supplementary receipt](unlisted-014.json) pins the transcription and original scan.
