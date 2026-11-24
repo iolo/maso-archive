@@ -23,3 +23,7 @@ Transcribed all five dated periodical entries. The September 29 PC Magazine revi
 ## 디버깅 룸 게시판, printed page 145
 
 Recovered the October TL/1 listing correction, six reader notices and the computer-time cartoon. The two subscription and purchase continuations join across their printed columns. The [article receipt](0017.json) records a match across 74 files in two independent exports.
+
+## Article locations across 244 numbered pages
+
+Located the bodies of all 31 listed articles and recorded the supplementary matter across the volume. The Hangul standards tables continue from page 79 to 136, and the 문어발 listing continues from page 112 to 230. Page 159 belongs to both the quiz and the questionnaire. Page 177 has an unlisted computer-diary column beside a RAM disk advertisement. [Source location survey](source-location-survey.json)
