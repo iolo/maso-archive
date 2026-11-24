@@ -281,3 +281,7 @@ Read the headline, teacher-and-pupil illustration, Hanzi MS-DOS version, product
 ## 첨단기술이 탄생시킨 미주 점보 FILTER!, page 16
 
 Checked the monitor filter, illustrated screen, patent number, test number, specifications and distributor details against the July impression. The [supplementary receipt](unlisted-016.json) pins the transcription and original scan.
+
+## KPC 한국퍼스컴랜드 OPEN 특별판매, page 17
+
+Checked the four showroom photographs, computer and monitor prices, gift offer, coupon, branch map and opening hours. The [supplementary receipt](unlisted-017.json) pins the transcription and original scan.
