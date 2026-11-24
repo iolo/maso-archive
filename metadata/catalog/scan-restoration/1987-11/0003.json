@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-11/packages/whole-issue/0003.json",
+    "sha256": "814bb6bcd911d6e36ff4fadf44debb420db45fb963370fcff06c9f9a4e01fbd0",
+    "bytes": 62290
+  },
+  "title": "자료구조와 알고리즘 : 링크드 리스트의 조작",
+  "toc_entry_id": "maso-1987-11-toc-0003",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-11/restoration/whole-issue/articles/0003/map.json",
+    "sha256": "6566d43d6cd5364ca598b9b11dc9dfcbad6164bde764318d53e639c82d606196",
+    "bytes": 37995
+  },
+  "reading": {
+    "path": "archive/scans/1987-11/restoration/whole-issue/articles/0003/reading.json",
+    "sha256": "d52fc14c89b21ca65799f5ceb69ac5e4b5fc010cdb244cd596f99916a780ae49",
+    "bytes": 66658
+  },
+  "native_manifest_sha256": "913586590d56498f2d581f11dffc599ff25a4a905e6ddb01090461d16d8c3f40",
+  "independent_matching_files": 271,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "8b0445c076920f9c0b0ba3de94707d9a6c2dfa329ecaa5e1cee3c690fe7e5abd",
+    "bytes": 2697
+  }
+}

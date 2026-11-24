@@ -411,3 +411,7 @@ Transcribed the 1,024 embedded Z80 bytes in MAND-B.BAS. All 128 eight-byte rows 
 ## Mandelbrot 그래픽, printed pages 56–62
 
 Restored both figures, the usage instructions, twelve graphics demo descriptions, the Pascal source and both MSX BASIC listings. All 184 loader lines and 455 demonstration lines reproduce the printed checks using the July checksum routine. The heart mask uses fifteen rows of thirty characters. Preserved the external Pascal include and the source spelling of each listing. MSX2 execution remains untested. The [article receipt](0005.json) records a match across 159 files in two independent exports.
+
+## 자료구조와 알고리즘 : 링크드 리스트의 조작, printed pages 34–42
+
+Restored the linked-list lesson, eight numbered diagrams, node-field labels and annotated sample run. The 145-line Applesoft listing ran against the Apple IIe enhanced ROM with the input from page 40. All eight displayed coefficient/exponent pairs agreed, including the sum X³ + 6X² + 6X. The sample-run evidence is pinned in the article descriptor. The [article receipt](0003.json) records a match across 271 files in two independent exports.
