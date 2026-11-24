@@ -59,3 +59,7 @@ Registered the repeated Keukdong computer advertisement and its offer, address a
 ## Supplementary material on page 7
 
 Registered the Newtec photograph, headline, body copy and three dealer contacts. [Page receipt](unlisted-007.json)
+
+## Supplementary material on page 8
+
+Registered the Dongseo hardware and printer advertisement and its specification and shop panels. [Page receipt](unlisted-008.json)
