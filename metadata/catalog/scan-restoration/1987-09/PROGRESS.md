@@ -165,3 +165,7 @@ Restored the collision examples, four tables, three figures and both program lis
 Restored the Nashua, Hong Ick, Intelligent AT/XT+, Keukdong System and 3M advertising pages. Source checks covered the disk dealer directory, system and board specifications, training offers and Olympic markings. [Nashua](unlisted-010.json) · [Hong Ick](unlisted-011.json) · [Intelligent systems](unlisted-012.json) · [Keukdong](unlisted-013.json) · [3M](unlisted-014.json)
 
 Restored the UNITEK page, the Geulbang spread and both LIBTEK pages. Read the six-day class schedule, both IDEA communications card comparisons, all three quantities in the software sale, and the captions and specifications for the pictured hardware. The headline at the bottom of page 18 ends at the scan edge. These ten receipts, together with the existing contents and supplementary records, account for the numbered opening pages 1–21. [UNITEK](unlisted-017.json) · [Geulbang classes and cards](unlisted-018.json) · [Remote communications cards](unlisted-019.json) · [LIBTEK systems](unlisted-020.json) · [LIBTEK expansion cards](unlisted-021.json)
+
+## 국내뉴스, printed pages 145–147
+
+Restored the domestic news briefs and both photographs. Checked the 26 model rows in the used-computer table, preserving the three empty price cells, the empty country cell and the printed ditto marks. The [article receipt](0035.json) records a match across 150 files in two independent exports.
