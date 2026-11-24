@@ -395,3 +395,7 @@ Restored the classified notices and the two-column secondhand price guide, with 
 ## Supplementary material on page 240
 
 Restored the year-end editorial notes, the staff photograph and its eight names, and the advertiser index with all 43 entries and their printed page or cover references. [Page receipt](unlisted-240.json)
+
+## 부프로그램을 전달인수로, printed pages 194–197
+
+Restored the parameter-passing tutorial, both diagrams, three demonstrations and FUNC.SET. All 187 printed listing rows are accounted for across the four programs. The [article receipt](0021.json) records a match across 79 files in two independent exports.

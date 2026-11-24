@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-12/packages/whole-issue/0021.json",
+    "sha256": "bef53d2a730871b62b6492e93f421f09b7edad69cc7d629f37ea9b3ad5ac5058",
+    "bytes": 18761
+  },
+  "title": "부프로그램을 전달인수로",
+  "toc_entry_id": "maso-1987-12-toc-0021",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0021/map.json",
+    "sha256": "7c75140d48cfead9e0e572152d4cefd84a1fdccf5c6a8ab1d29edf35df3dd925",
+    "bytes": 9883
+  },
+  "reading": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0021/reading.json",
+    "sha256": "e940b9f4fe52e48cf743383da546d1e76bffe5aa0fe4aa5dcfa87f94958b4d5f",
+    "bytes": 31626
+  },
+  "native_manifest_sha256": "2343712cd7cbb8ea113f99cbd8c74544a21aaa3f83a5af50994b75ba75946b20",
+  "independent_matching_files": 79,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "6b1892e2f1de79fa6dc36097fcb0434ad634c4fd5e8d96620cd94c46064fd0ba",
+    "bytes": 4671
+  }
+}
