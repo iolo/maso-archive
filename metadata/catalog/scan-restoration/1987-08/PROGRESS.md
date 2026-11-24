@@ -227,3 +227,7 @@ Restored all twenty individual book notices, the illustrated headline, publisher
 ## 국내뉴스, printed pages 145–147
 
 The domestic-news department includes fourteen news items, the competition photograph and four tables. The UNIX course notice and the OMNI-KS board report both resume around the schedule on page 147. The [article receipt](0018.json) records a match across 121 files in two independent exports.
+
+## Apple catalogue lettering, printed page 158
+
+A full-resolution check resolved the game labels 스핀블 and 팽권 in the 1984 and 1986 columns. The [catalogue receipt](unlisted-158.json) pins the revised transcription.
