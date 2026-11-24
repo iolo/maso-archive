@@ -465,3 +465,7 @@ Restored 842 numbered lines across MSMONEY.PAS, MSVEND.PAS and three include fil
 ## 터보 데이터 툴박스, pages 226–237
 
 Restored 백원장’s explanations, indexing tables, B+tree diagrams, three sample screens, references and five Pascal files. The listing download matches the 842 numbered lines. The [article receipt](0040.json) records a match across 180 files in two independent exports.
+
+## July 1987 volume assembly
+
+All 49 contents entries resolve to 41 articles and eight department headings. The ledger accounts for 194 numbered scans used by article packages, 46 other numbered scans, four cover faces and two unsequenced alternatives. The export selection includes the printed contents and 64 supplementary transcriptions. Source ownership agrees with the page survey. [Assembly receipt](volume-assembly.json)
