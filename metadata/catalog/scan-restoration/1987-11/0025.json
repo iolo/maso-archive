@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-11/packages/whole-issue/0025.json",
+    "sha256": "eba9868b4bdef59eafbd140e03bc1666f34a70dc8493a1679a30b133dd003594",
+    "bytes": 19197
+  },
+  "title": "X<sup>y</sup>의 구현",
+  "toc_entry_id": "maso-1987-11-toc-0025",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-11/restoration/whole-issue/articles/0025/map.json",
+    "sha256": "51861a71bb283efddfd017be4c4d6f9f387c7ff37d9e6ac15db2efaa8b0faac3",
+    "bytes": 10782
+  },
+  "reading": {
+    "path": "archive/scans/1987-11/restoration/whole-issue/articles/0025/reading.json",
+    "sha256": "b41433c0d174e4d9e156e0d48676fc05433d6f9c63c3090b60fda9577c38d6e9",
+    "bytes": 16851
+  },
+  "native_manifest_sha256": "5588b9d6e0728a651036d490eea0845d72a941011a6cd895bda780f7c1bfcbee",
+  "independent_matching_files": 85,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "1e1c571de65601a1a2225f8233c6650d349285db82ad995a85433b6bfb52a533",
+    "bytes": 2910
+  }
+}

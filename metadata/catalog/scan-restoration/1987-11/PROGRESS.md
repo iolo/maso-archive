@@ -43,3 +43,7 @@ Transcribed the separate reader-survey editorial beneath the quiz, including the
 ## Supplementary material on page 177
 
 Transcribed the unlisted computer-diary column and the adjacent Apple 256K RAM disk advertisement. The prices are 3,500 won for the diary and 85,000 won for the RAM disk with its system diskette. [Page receipt](unlisted-177.json)
+
+## X<sup>y</sup>의 구현, printed pages 178–179
+
+Restored Xʸ의 구현 with all 126 numbered lines of the real-power function, integer-power functions and test program. The download preserves the printed punctuation errors and the original row numbers. The [article receipt](0025.json) records a match across 85 files in two independent exports.
