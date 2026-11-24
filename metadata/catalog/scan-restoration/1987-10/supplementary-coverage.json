@@ -1,0 +1,574 @@
+{
+  "volume": "1987-10",
+  "source_survey": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/source-location-survey.json",
+    "sha256": "ecadfd60f60c4b5cd32a07ad5d97909b1b5e0e382ea3945484697bd0a0fd553f",
+    "bytes": 110041
+  },
+  "surveyed_folios_with_additional_material": 70,
+  "contents_page": {
+    "path": "metadata/catalog/scan-restoration/1987-10/contents-page.json",
+    "sha256": "c3821e8495b9ab2bce795f607b5abda62d3ec621b3ff1f94900f6b8ca3fa0507",
+    "bytes": 538
+  },
+  "supplementary_pages": 68,
+  "source_bound_regions": 639,
+  "reader_thanks_on_page_163": {
+    "article_receipt": {
+      "path": "metadata/catalog/scan-restoration/1987-10/0028.json",
+      "sha256": "cc3ebb965a1ba58d8573d23e23123ea6dcd03ad814c00b49100cf0fbe3689bbc",
+      "bytes": 876
+    },
+    "region_ids": [
+      "thankstitle",
+      "book",
+      "thanks"
+    ]
+  },
+  "folios": [
+    {
+      "printed_page": 1,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-001.json",
+        "sha256": "a20401838afc517042412c297dbd9b5ce7b8b9a56887a4cb9c88bb301bd29183",
+        "bytes": 416
+      }
+    },
+    {
+      "printed_page": 2,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-002.json",
+        "sha256": "876ab8650c8abc8d0ccac53e889f416ccb3c61c6d7c86691e977d7dc18954a03",
+        "bytes": 416
+      }
+    },
+    {
+      "printed_page": 3,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-003.json",
+        "sha256": "cfb065004cdf2d93dbe07765fe2ce489205ce0a180227fc7724b29e385f6a968",
+        "bytes": 416
+      }
+    },
+    {
+      "printed_page": 4,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-004.json",
+        "sha256": "406b5c633adb2e17ceb0d017b420947fc39ff491d17dad68460218312a2b49af",
+        "bytes": 415
+      }
+    },
+    {
+      "printed_page": 5,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-005.json",
+        "sha256": "5c970f2d2f1c7eb79f570c68c1ac310c1b4107ed90817e2590d7a5789c195da2",
+        "bytes": 416
+      }
+    },
+    {
+      "printed_page": 6,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-006.json",
+        "sha256": "fe52891dec0a374c8aceefcf6cb4bcd2321d4b54753a2dc803faa470dcf447b3",
+        "bytes": 416
+      }
+    },
+    {
+      "printed_page": 7,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-007.json",
+        "sha256": "2a7e70ed3e4a68b546ef18b7ce38f6578103f6cda6a7c1983562f8ecefe6c657",
+        "bytes": 416
+      }
+    },
+    {
+      "printed_page": 8,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-008.json",
+        "sha256": "18130b55e61b676c11e6eecf06bacccb688360e97cd71f4a951c12a52269267e",
+        "bytes": 416
+      }
+    },
+    {
+      "printed_page": 10,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-010.json",
+        "sha256": "b846a3e3ac78b61a031b53fcaae4fb81449e7b25994552c4894b861a3797b3b3",
+        "bytes": 416
+      }
+    },
+    {
+      "printed_page": 11,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-011.json",
+        "sha256": "462b7f7c8d03c97b98b7d25f35cef3aabab0c12a9d8048c16a015f89deabd332",
+        "bytes": 416
+      }
+    },
+    {
+      "printed_page": 12,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-012.json",
+        "sha256": "fbff7161b7329ee7b1570c342ec7f51c36d7d90de4ad1b8c67b04441c8d8b2be",
+        "bytes": 416
+      }
+    },
+    {
+      "printed_page": 13,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-013.json",
+        "sha256": "01027a2f3dd9241244eb93909222fe4761ee66b7e9fd55d103662b789edf3a55",
+        "bytes": 416
+      }
+    },
+    {
+      "printed_page": 14,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-014.json",
+        "sha256": "12a36dd8c87d938e4005d88f35bca922ce1a77d6f63c27e85d2446868e0e6b95",
+        "bytes": 416
+      }
+    },
+    {
+      "printed_page": 15,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-015.json",
+        "sha256": "f274278a15dc585554ccfda59a0280f997acda1be6853acb1738c364c3638c93",
+        "bytes": 415
+      }
+    },
+    {
+      "printed_page": 16,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-016.json",
+        "sha256": "dbf85a878c251836eb799a4e1f5d8c9eac3728774e38abed98925cb04ce752ed",
+        "bytes": 415
+      }
+    },
+    {
+      "printed_page": 17,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-017.json",
+        "sha256": "6446d006f1ac14562072d7b78da3025b2999e50cc7a5a01a24bd991bca4d2cc4",
+        "bytes": 415
+      }
+    },
+    {
+      "printed_page": 18,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-018.json",
+        "sha256": "37e6e49a7dedf4d7b385fc26394f7deadbdbd4b11de96f77aae958e4fe74e0bd",
+        "bytes": 416
+      }
+    },
+    {
+      "printed_page": 19,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-019.json",
+        "sha256": "0038563b3b1ad4b08bb2b4721f6ba78744d15403a8f86492fe7ad76661132964",
+        "bytes": 415
+      }
+    },
+    {
+      "printed_page": 25,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-025.json",
+        "sha256": "73c29c275aecacae33e8ad547ac7829dce7dd3e8417bd39558098762eafc8f59",
+        "bytes": 416
+      }
+    },
+    {
+      "printed_page": 43,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-043.json",
+        "sha256": "9e9f52ba9d41a5e447e49f28abd825bb916b4a10af4f600c21d7925d1332673b",
+        "bytes": 415
+      }
+    },
+    {
+      "printed_page": 51,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-051.json",
+        "sha256": "91a37611e1e0e3cc00197b43caaf28e81978cecc75a29a0efbe70ca62146f72a",
+        "bytes": 415
+      }
+    },
+    {
+      "printed_page": 76,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-076.json",
+        "sha256": "a0b1a59d8790ac6bb9177f5357773bdfb2028ae1a5aaeb6a0d55f7f62277c3bc",
+        "bytes": 415
+      }
+    },
+    {
+      "printed_page": 80,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-080.json",
+        "sha256": "8b0c05c9179e63ec6b15440a9231ee99df2acb4a0156b2f9cf098875da01af8b",
+        "bytes": 415
+      }
+    },
+    {
+      "printed_page": 81,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-081.json",
+        "sha256": "617098125d7cfe8fd0e370bd12b92b2b254e139c0ab27ab8732c846de893826b",
+        "bytes": 415
+      }
+    },
+    {
+      "printed_page": 87,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-087.json",
+        "sha256": "c50337bed87225b8250ee939b92719e6030e59421b82be6582bbc2e2553a9c68",
+        "bytes": 415
+      }
+    },
+    {
+      "printed_page": 92,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-092.json",
+        "sha256": "d2c5c0b0ef505016f1d45514d7bc977f5fa1f6cfcf2b998f2aab10d51a831d72",
+        "bytes": 415
+      }
+    },
+    {
+      "printed_page": 93,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-093.json",
+        "sha256": "c471f8b6fbdf98db4a0c8d31c5ec6247aa498a58c21f4209098d054307b200c8",
+        "bytes": 417
+      }
+    },
+    {
+      "printed_page": 102,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-102.json",
+        "sha256": "37adfa6ba200c2878037b22f5233f6e21f1eaab25ba41c5a7d7ba3a87f5a584f",
+        "bytes": 415
+      }
+    },
+    {
+      "printed_page": 106,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-106.json",
+        "sha256": "d195c0ea1fa1b7fac80b94a2c6b999d2c5027f93f74c679c4415010d140c8e40",
+        "bytes": 415
+      }
+    },
+    {
+      "printed_page": 107,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-107.json",
+        "sha256": "de60787e310149c07894276c83e8fc486c41b96d77a70e37f60e2cf7e957ad43",
+        "bytes": 415
+      }
+    },
+    {
+      "printed_page": 110,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-110.json",
+        "sha256": "d1dd7c8cf605eef369c3f234eb4fe26112a7c00050dc8f8018d71ab3366f8940",
+        "bytes": 415
+      }
+    },
+    {
+      "printed_page": 117,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-117.json",
+        "sha256": "6968ce592fc80685f8faf2d1b2ce7f9f9e7d84116eafd2d989071c5c3bf64540",
+        "bytes": 415
+      }
+    },
+    {
+      "printed_page": 123,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-123.json",
+        "sha256": "e816cf2f509488f8d090ce2fbb0d51946cb76ad8470030655afedb0a4b2ddb5a",
+        "bytes": 415
+      }
+    },
+    {
+      "printed_page": 129,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-129.json",
+        "sha256": "cfa69c9ae1da5edcda4372742982c92bee1b6f7957e51451182dd98e4fe0de42",
+        "bytes": 415
+      }
+    },
+    {
+      "printed_page": 130,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-130.json",
+        "sha256": "cf7b4c182da20b6996088e8b09c3dd224aaf0609e048231c6bb45245e4dae394",
+        "bytes": 415
+      }
+    },
+    {
+      "printed_page": 131,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-131.json",
+        "sha256": "52c75b0d5afca58d958768fb935e8d4e27efe01976c39ef095c2549115d5f868",
+        "bytes": 415
+      }
+    },
+    {
+      "printed_page": 132,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-132.json",
+        "sha256": "c472a18936eaa78ab89ed1c85bb9fd6de2f756f8dd8ac6a9d3c4cbb6d7516340",
+        "bytes": 416
+      }
+    },
+    {
+      "printed_page": 135,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-135.json",
+        "sha256": "07c69d11606793c8836c60d474cc46b3bc8ae8642834175cdd64672e22eeabf1",
+        "bytes": 416
+      }
+    },
+    {
+      "printed_page": 144,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-144.json",
+        "sha256": "90c6afa17bad539afb7fc18866d733a7cf8a58f6925680351982a2f79dccbf0e",
+        "bytes": 415
+      }
+    },
+    {
+      "printed_page": 148,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-148.json",
+        "sha256": "123de3a9a3760d39ad1651abac9d8c35fdbb978225f0d7932d4f8cc5e4805ba8",
+        "bytes": 415
+      }
+    },
+    {
+      "printed_page": 151,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-151.json",
+        "sha256": "50304761e70b361ec7db56a842dc90325e4bb291800e99195c224869509ccb33",
+        "bytes": 415
+      }
+    },
+    {
+      "printed_page": 157,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-157.json",
+        "sha256": "98918f4874fd9c119e1b7570ef44b106445d6f13166542c5ee7373c59a6fd301",
+        "bytes": 417
+      }
+    },
+    {
+      "printed_page": 158,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-158.json",
+        "sha256": "50adec8c174dd8dbcf6de60191ae1f3ee6496c76bb4ac44f4ede31ae162c9ed3",
+        "bytes": 415
+      }
+    },
+    {
+      "printed_page": 160,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-160.json",
+        "sha256": "7ab6762aca02cbf1b8528c73942c47a615f02f620a5fb22541a29c90f43df37a",
+        "bytes": 415
+      }
+    },
+    {
+      "printed_page": 161,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-161.json",
+        "sha256": "3f0a2ac52fe6c49bec41ff64a3541e4997d4721594271d677d8d304dbbcf19c4",
+        "bytes": 415
+      }
+    },
+    {
+      "printed_page": 165,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-165.json",
+        "sha256": "20ebbc1133b343293d1a8d8affb75268d6920661d3223763e79cb9bb9bdf2480",
+        "bytes": 415
+      }
+    },
+    {
+      "printed_page": 168,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-168.json",
+        "sha256": "78e156aba7718511dd0b6a07120ee6581294871c9898cbd95566d0ae2b6658c1",
+        "bytes": 415
+      }
+    },
+    {
+      "printed_page": 169,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-169.json",
+        "sha256": "86a3080c3ab7eedbfb0e820a05df49c2277cb6a68b2baf35061826e1443e1e4b",
+        "bytes": 416
+      }
+    },
+    {
+      "printed_page": 170,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-170.json",
+        "sha256": "8b35fdc7e7739518a190e72ff4d606a7d8aacc08a4932d33dad9505ca703c70c",
+        "bytes": 415
+      }
+    },
+    {
+      "printed_page": 171,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-171.json",
+        "sha256": "39ba6aacfffff9acde4e0876669db0ca9a3fe1fe0e61d9de1874ab332ae2d04b",
+        "bytes": 415
+      }
+    },
+    {
+      "printed_page": 174,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-174.json",
+        "sha256": "af37db9e946cf2d556057df7afe4fd3a2405ae9c8f07f7acafddc8ab50f9e586",
+        "bytes": 415
+      }
+    },
+    {
+      "printed_page": 177,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-177.json",
+        "sha256": "85ebfb6789d1082b6d1f9b092fde17f4dd0a493ab5ce075001215070f54a1a54",
+        "bytes": 415
+      }
+    },
+    {
+      "printed_page": 187,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-187.json",
+        "sha256": "eed92224904119a5a75f6c4f3be250907bbff3fafa9a7ca811b67ad70887f47a",
+        "bytes": 415
+      }
+    },
+    {
+      "printed_page": 196,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-196.json",
+        "sha256": "40da985ef298294b9dad48e8e35046753b10c720866fc06210fbf604292dda6c",
+        "bytes": 415
+      }
+    },
+    {
+      "printed_page": 197,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-197.json",
+        "sha256": "1ac073a8d905c7e77c610133d6279db5490bc682dafff8e17a193e7fbb251bad",
+        "bytes": 415
+      }
+    },
+    {
+      "printed_page": 206,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-206.json",
+        "sha256": "323a328b745d919916fae83e726a9f0f7358c37e08ed4907da3c49dcf1de0712",
+        "bytes": 415
+      }
+    },
+    {
+      "printed_page": 219,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-219.json",
+        "sha256": "c2f2d5543d5c8ac0c02ac520577e8299738b0651fc815e16c2ac54a75b3908bf",
+        "bytes": 415
+      }
+    },
+    {
+      "printed_page": 232,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-232.json",
+        "sha256": "b4f93c6df632c6e4209c04ee03472b7eb4b46f1335ea68322e1ba0d7006699e9",
+        "bytes": 415
+      }
+    },
+    {
+      "printed_page": 233,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-233.json",
+        "sha256": "692b279a0299ff038d62ef3e0f0263129eef84ea8a81862a792a98f71a3e1175",
+        "bytes": 415
+      }
+    },
+    {
+      "printed_page": 234,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-234.json",
+        "sha256": "98b3c8c0ce645df04791137b8a956733c925b157c121a69be4db20505abb052a",
+        "bytes": 416
+      }
+    },
+    {
+      "printed_page": 235,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-235.json",
+        "sha256": "dc982efc4c3760e02306db18b0a45fee201ae67f1984478fa1ca67d526eecb80",
+        "bytes": 415
+      }
+    },
+    {
+      "printed_page": 236,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-236.json",
+        "sha256": "bd12d7e4edb8b89e443dc884d494b4cfb6558eec72e3bdf4e743c89cc18a9cd8",
+        "bytes": 415
+      }
+    },
+    {
+      "printed_page": 237,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-237.json",
+        "sha256": "dc0745da19273bcb1824cdf6f88e786efd42b93245acc872ebebbff6fc93fa71",
+        "bytes": 415
+      }
+    },
+    {
+      "printed_page": 240,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-240.json",
+        "sha256": "ed100a14749399432a3bab61786dfaa9f9b90ab703630bddec9ecc085cd2c7c9",
+        "bytes": 416
+      }
+    },
+    {
+      "printed_page": 241,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-241.json",
+        "sha256": "832115a4410d6ade79ee1d32c746148073e597d35e4761b6f35cb722fd43ce68",
+        "bytes": 415
+      }
+    },
+    {
+      "printed_page": 242,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-242.json",
+        "sha256": "630a3e52108b0bab0f8ea8527f8cd0f386c66c3efbae2cee0ff4228ef5a14964",
+        "bytes": 415
+      }
+    },
+    {
+      "printed_page": 243,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-243.json",
+        "sha256": "bb0e71133408c4f77297a65f10ce3ebde0b0b28bbad6898bf4f986b74cbdece6",
+        "bytes": 415
+      }
+    },
+    {
+      "printed_page": 244,
+      "receipt": {
+        "path": "metadata/catalog/scan-restoration/1987-10/unlisted-244.json",
+        "sha256": "0934520922518c94cdd40120af7ca2a92aff098d027456910abdaa2760c4bb6d",
+        "bytes": 415
+      }
+    }
+  ]
+}

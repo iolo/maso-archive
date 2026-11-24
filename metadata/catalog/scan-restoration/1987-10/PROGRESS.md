@@ -211,3 +211,7 @@ Recorded the byline, first-person account of a protected BASIC listing, BASICA 2
 ## 전자 자물쇠 시뮬레이션, printed pages 52–55
 
 Restored the four state and flow diagrams and all three simulation listings. The Fortran and Pascal tests agree on 767795. BASIC line 340 prints M+7 where the other versions compare the digit with 7. The [article receipt](0012.json) records a match across 166 files in two independent exports.
+
+## Supplementary page coverage, October 1987
+
+Restored the remaining advertisements and catalogs on pages 80–81, 157 and 233–237. The October subscription table has eight revised overseas prices. The two-page disk catalog retains its Apple, CP/M, MSX and IBM-PC columns. Checked all 639 mapped regions across the 68 separate page records against their source pins and coordinates. The contents page and reader notice account for the other two pages in the survey. [Supplementary coverage receipt](supplementary-coverage.json) · [Subscription rates](unlisted-235.json) · [Disk catalog, first page](unlisted-236.json) · [Disk catalog, second page](unlisted-237.json)
