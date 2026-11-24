@@ -133,3 +133,7 @@ Checked the GoldStar diskette advertisement, both capacity tables and all region
 ## QA, pages 168–170
 
 Restored all six exchanges and both program listings. The July Hangul loader matches the March contest printing. All 28 March dump checksums verify, and its 120-byte string is preserved in the native MSX BASIC file as well as the reversible text listing. The [article receipt](0031.json) records a match across 197 files in two independent exports.
+
+## 독자 여러분의 성원에 감사드립니다., page 170
+
+Read the prize notice from the upper right of page 170, including the pictured book and the two contributing columns. The [supplementary receipt](unlisted-170.json) pins the transcription and original scan.
