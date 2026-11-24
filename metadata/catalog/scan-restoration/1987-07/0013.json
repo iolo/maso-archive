@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-07/packages/whole-issue/0013.json",
+    "sha256": "922fdc25ab51bfda9ddc5f6bbb64750640ef93eb093338f332a26b7d204b5260",
+    "bytes": 25571
+  },
+  "title": "도스를 넣어 드립니다",
+  "toc_entry_id": "maso-1987-07-toc-0013",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0013/map.json",
+    "sha256": "61172570d3dfbb7a778e5c814c4e124c42e005482d060f62e91eb4e5f51f893d",
+    "bytes": 13237
+  },
+  "reading": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0013/reading.json",
+    "sha256": "244b238283b7d9912947bc3e5d65965ef12bd308552296bc4458c1728b7e7772",
+    "bytes": 28104
+  },
+  "native_manifest_sha256": "319c0bc07319a4e4276fc06fffe024b5ce9c0eb3b76074f4f5672231fd7a2738",
+  "independent_matching_files": 113,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "02f175609f1a2d3f9e2c3de47c3db1435a9f634efe18eb52af5057699bdac197",
+    "bytes": 5908
+  }
+}

@@ -145,3 +145,7 @@ Read the introductory announcement and all 17 scheduled entries across the five 
 ## MS-DOS에서 음악을, pages 116–118
 
 Restored the PLAY.BAS loader, 11 score commands and all 70 numbered lines of STING.DAT. The 108 DATA rows satisfy their individual sums and the whole-program checksum of 90539. The [article receipt](0012.json) records a match across 97 files in two independent exports.
+
+## 도스를 넣어 드립니다, pages 119–121
+
+Restored the DOS disk-preparation article, sample batch file and the listing captioned AFTER.BAS. The printed loader opens PLAY.COM and its 864 bytes match the music program on pages 117–118. The disk utility itself is missing in print, so the article is partial. The [article receipt](0013.json) records a match across 113 files in two independent exports.
