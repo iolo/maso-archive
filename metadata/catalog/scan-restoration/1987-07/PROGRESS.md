@@ -321,3 +321,7 @@ Transcribed the publisher’s book notice below the MSX lesson, including the pr
 ## MSX 확장램팩, page 47
 
 Transcribed Zemina’s ten products, the previous contest result, the Golden Box photograph label and the contact details below listing 3. The [supplementary receipt](unlisted-047.json) pins the transcription and original scan.
+
+## 마이크로 소프트웨어의 리스트 출력은 이렇게, page 49
+
+Restored the magazine’s separate editorial explanation of how the Apple, MSX and IBM PC listings were printed, including both printed control-code examples and the NLQ and draft type samples. The [supplementary receipt](unlisted-049.json) pins the transcription and original scan.
