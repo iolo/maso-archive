@@ -247,3 +247,7 @@ Restored the Gem Power advertisement, the machine specification and the Seoul an
 ## Supplementary material on page 3
 
 Restored the Jongno Bookstore special exhibition advertisement and its access map. [Page receipt](unlisted-003.json)
+
+## Supplementary material on page 4
+
+Restored the first half of the Soft Village winter sale, its CPC-300 and HART offers, free gifts and seven branch maps. [Page receipt](unlisted-004.json)
