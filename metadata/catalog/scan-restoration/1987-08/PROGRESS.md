@@ -399,3 +399,7 @@ Transcribed the August 1–31 sale, all six system discounts, both disk prices a
 ## Information Age publisher and shareholders, printed page 97
 
 Read the publisher’s statement, shareholder panel and Yeouido office contact. [Transcription receipt](unlisted-097.json)
+
+## Information Age publications, left page, printed page 98
+
+Read the left half of the spread, including the three magazine profiles and their cover captions. [Transcription receipt](unlisted-098.json)
