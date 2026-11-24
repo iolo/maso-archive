@@ -201,3 +201,7 @@ Read the feedback prompts, application fields, terms and publisher descriptions 
 ## 과월호가 바닥나고 있읍니다, page 135
 
 Checked the order notice printed beside the DOS article and compared it with the July notice on page 238. This placement has its own page coordinates and omits the cover montage. The [supplementary receipt](unlisted-135.json) pins the transcription and original scan.
+
+## 마이크로 소프트웨어를 정기구독하시려면 이렇게 하십시오, page 239
+
+Read the two domestic rates, four international zones and the full three-column distributor list. This is the printed page cited by the contents for article 0045. The [supplementary receipt](unlisted-239.json) pins the transcription and original scan.
