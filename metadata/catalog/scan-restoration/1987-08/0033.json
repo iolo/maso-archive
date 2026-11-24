@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-08/packages/whole-issue/0033.json",
+    "sha256": "0d144fbb764cb00b11a4d171a6834326919f86d618401b4c49ae2a6e2b4e616a",
+    "bytes": 13537
+  },
+  "title": "도스의 버전업",
+  "toc_entry_id": "maso-1987-08-toc-0033",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0033/map.json",
+    "sha256": "3e1446c65acda6542b2c944cab3912d33daec27f0ebb208c2081e302590aa136",
+    "bytes": 8666
+  },
+  "reading": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0033/reading.json",
+    "sha256": "804fbea015e0f2635b8f7827a8d3383c22d4d358717c2468a80d81769a728eda",
+    "bytes": 25184
+  },
+  "native_manifest_sha256": "a93f20a75101a74cd0457e0324196ad33d407274bbcc8ff3ac0abc737cbad565",
+  "independent_matching_files": 57
+}

@@ -239,3 +239,7 @@ Checked the heading, all twelve contents entries and every supplied page from 14
 ## 애플용 256K 램디스크, printed page 195
 
 Checked the 256K RAM board, the 85,000-won price including the system diskette, the two CP/M capacities, five feature bullets and the manufacturer’s address. [Transcription receipt](unlisted-195.json)
+
+## 도스의 버전업, printed pages 193–195
+
+The three-page DOS history includes the contemporary OS/2 forecast, boxed introduction and printed information-year emblem. The RAM disk advertisement on page 195 has a separate checked record. The [article receipt](0033.json) records a match across 57 files in two independent exports.
