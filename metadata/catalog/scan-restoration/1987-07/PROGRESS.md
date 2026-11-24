@@ -237,3 +237,7 @@ Verified the reconstructed spacing where the hardware requirement continues into
 ## 프로그램 공장 : 해슁함수, pages 138–141
 
 Restored the 14-entry tool directory, all three address grids, both worked examples and the flowchart with its two branches. The BASIC, MS FORTRAN and Turbo Pascal listings have a checked text download. The source note records the differing RIGHT$ examples and the printed FORTRAN substring. The [article receipt](0021.json) records a match across 141 files in two independent exports.
+
+## NASHUA DISKETTES, page 10
+
+Read the four media families, importer and four distributor listings. The product montage remains linked to the same reference page. The [supplementary receipt](unlisted-010.json) pins the transcription and original scan.
