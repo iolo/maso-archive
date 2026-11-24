@@ -429,3 +429,7 @@ Restored the drawing commands, six numbered figures, command/result diagrams and
 ## 소프트웨어 소개 : 수우미양가, pages 202–208
 
 Restored the seven-page grading software review, all fourteen figures, the 51-entry subject report and both 48-entry class reports. The subject input grid and printed report both sum to 3,361. Every band count and weighted total in the class report reconciles. Faint numeric cells are flagged for volunteer review. The [article receipt](0037.json) records a match across 155 files in two independent exports.
+
+## 멋한글 2.0(1), hexadecimal listings on pages 109–115
+
+The two printed listings have been transcribed and verified. MHG contains 6,481 bytes across 811 rows. FK.SYSTEM contains 4,096 bytes across 512 rows. All 1,323 row sums, 536 column sums and 67 block totals reconcile. The checksum digit damaged at $17A0 is recorded as a reconstruction. The [listing receipt](0011-printed-dumps.json) pins both readings. The article prose, other examples and native article exports remain.

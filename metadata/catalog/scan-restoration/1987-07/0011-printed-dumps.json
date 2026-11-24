@@ -1,0 +1,31 @@
+{
+  "volume": "1987-07",
+  "toc_entry_id": "maso-1987-07-toc-0011",
+  "evidence": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0011/review/printed-dumps.json",
+    "sha256": "a86b7a098889c2579833dbbe3c3e3a1f4f8e774e2ec74f3466cb5359531b86ed",
+    "bytes": 57737
+  },
+  "listings": [
+    {
+      "listing": 1,
+      "first_address": "0828",
+      "last_address": "2178",
+      "bytes": 6481,
+      "sha256": "1f8896a8839def314a52f2e564db57aad98a777cdd1172fddf6f15387d0874d7",
+      "rows": 811,
+      "blocks": 41,
+      "column_checksums": 328
+    },
+    {
+      "listing": 2,
+      "first_address": "2000",
+      "last_address": "2FFF",
+      "bytes": 4096,
+      "sha256": "fdd22cc8a29b0a963fa62c97c15ba391e20efac6a6e3884417a349a395c6b06a",
+      "rows": 512,
+      "blocks": 26,
+      "column_checksums": 208
+    }
+  ]
+}
