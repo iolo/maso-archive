@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-08/packages/whole-issue/0003.json",
+    "sha256": "9b68e275c342fa34179133566397199f09e4a9a68051d28411b6acd8e321e298",
+    "bytes": 12994
+  },
+  "title": "기계어로의 초대(12) : 기계어로 소리를 낸다",
+  "toc_entry_id": "maso-1987-08-toc-0003",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0003/map.json",
+    "sha256": "566a9889f536fdefb458011ec3d9a3fd1bf2f6383efddd2c0793d5a618ae9b08",
+    "bytes": 8168
+  },
+  "reading": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0003/reading.json",
+    "sha256": "e4ccfdf2ed9ba3f1ae7e8fd651b74bb448fd274af3cd6411aec9b39d51dadbda",
+    "bytes": 15345
+  },
+  "native_manifest_sha256": "9c516b62dad483ef30c21358da0b8769012c73e2eb3b55dcf01d45d267a4e947",
+  "independent_matching_files": 59,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "5f084ad5c4ac96e0587197b50fc35b483cdb6910249aac2c26ad0dcb8e72ed20",
+    "bytes": 1189
+  }
+}

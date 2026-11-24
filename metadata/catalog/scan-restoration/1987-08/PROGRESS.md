@@ -63,3 +63,7 @@ Transcribed both DEBUG sessions and their margin notes. The two sessions repair 
 ## 광 디스크, printed pages 84–85
 
 Restored the six columns on phase-change and magneto-optic storage and the three illustrated captions explaining writing, reading and erasure. The [article receipt](0044.json) records a match across 43 files in two independent exports.
+
+## 기계어로의 초대(12) : 기계어로 소리를 낸다, printed pages 34–35
+
+Restored the MSX SOUND and Z80 listings, both diagrams and the assembler sidebar. Independently compared the six PSG register/value pairs and end marker across BASIC DATA, printed object bytes and assembly DB operands. All 13 bytes agree. The [article receipt](0003.json) records a match across 59 files in two independent exports.
