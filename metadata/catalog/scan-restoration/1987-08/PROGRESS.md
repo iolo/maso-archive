@@ -71,3 +71,7 @@ Restored the MSX SOUND and Z80 listings, both diagrams and the assembler sidebar
 ## 정보지 안내, printed page 153
 
 Restored six periodical entries with contents, dates, publisher addresses and contact lines. The 정보산업 and Ednet entries span columns. The [article receipt](0021.json) records a match across 48 files in two independent exports.
+
+## 애플용 EPROM 라이터 MEDUSA, printed pages 94–95
+
+Restored the MEDUSA programmer review, supported chip lists, three-board diagram and all twelve keyboard commands. The diagram’s repeated 40-pin designation follows the print. The [article receipt](0009.json) records a match across 46 files in two independent exports.

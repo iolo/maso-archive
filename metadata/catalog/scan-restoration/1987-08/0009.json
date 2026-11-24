@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-08/packages/whole-issue/0009.json",
+    "sha256": "89f425df5f72dd339853a8d27df6b07aa30e4cb768329bbd001a0f40f64cb98c",
+    "bytes": 10187
+  },
+  "title": "애플용 EPROM 라이터 MEDUSA",
+  "toc_entry_id": "maso-1987-08-toc-0009",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0009/map.json",
+    "sha256": "1eb25fa3380c17a3bd50097198ea5da2cedde38ec097ac56eec61f0d53aafa94",
+    "bytes": 7135
+  },
+  "reading": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0009/reading.json",
+    "sha256": "b1f72554471361f935f9e42df98bfa1564441e980eebe50d10bf057aa0d21c3f",
+    "bytes": 18106
+  },
+  "native_manifest_sha256": "0b090fd1377ba72a2c243b2bfb36e32504e3c861e5ccdf3458d3318f6214bf9a",
+  "independent_matching_files": 46
+}
