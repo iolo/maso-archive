@@ -387,3 +387,7 @@ Read the contest continuation and enlarged the reduced postal directory. Directo
 ## Supplementary material on page 1
 
 Read all five printer feature callouts, the product illustration and the enlarged national dealer directory. [Page receipt](unlisted-001.json)
+
+## Supplementary material on page 3
+
+Read the November SSM 88T and SSM 286 configurations, domestic sales announcement, four training dates, and enlarged headquarters and dealer listings. [Page receipt](unlisted-003.json)
