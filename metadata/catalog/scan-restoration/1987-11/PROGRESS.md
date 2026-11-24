@@ -63,3 +63,7 @@ Restored the fourth-anniversary editor’s note, its photograph and credit, and 
 ## Supplementary material on page 151
 
 Restored the illustrated DOS 3.30 book offer beside the reader letters. [Page receipt](unlisted-151.json)
+
+## 베이직 교육방법(3) : 교육내용의 구성, printed pages 180–182
+
+Transcribed 교육내용의 구성 ②, including the three-mode comparison table and its screen and line diagrams. The running header identifies it as installment 3 of the BASIC teaching series. The [article receipt](0026.json) records a match across 109 files in two independent exports.
