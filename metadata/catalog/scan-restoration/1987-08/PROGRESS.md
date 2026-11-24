@@ -363,3 +363,7 @@ Checked the Golden Box cartridge photograph, ten products, draw result, utility-
 ## Back-volume ordering notice, printed page 64
 
 Read the June 1985 stock cutoff, both references to published indexes, the giro instructions and the sales department address. [Transcription receipt](unlisted-064.json)
+
+## 대우전자 컴퓨터 전시장 이전안내, printed page 65
+
+Read the August version of the Daewoo relocation notice, including both telephone changes and the landmarks around Gangnam station. [Transcription receipt](unlisted-065.json)
