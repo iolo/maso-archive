@@ -87,3 +87,7 @@ Transcribed all classified entries and the period used-price panel across three 
 ## Supplementary material on page 16
 
 Restored the opening fourth-anniversary disk offer, the donor photograph and all nine Apple disk choices. [Page receipt](unlisted-016.json)
+
+## Supplementary material on page 17
+
+Restored the IBM-PC and MSX disk catalogs, the November application dates and the December pickup and mailing instructions. [Page receipt](unlisted-017.json)
