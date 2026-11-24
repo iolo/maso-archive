@@ -203,3 +203,7 @@ Restored both advertisements beside the article on page 51 and all six standalon
 ## C를 배우자(7) : 표준 입·출력 라이브러리, printed pages 32–42
 
 Restored four numbered figures, two programs and the reference entries for 24 library functions and seven character macros. Program 1 is partial because the print cuts three lines on page 37. Program 2 compiled and converted mixed-case input to uppercase. The [article receipt](0005.json) records a match across 630 files in two independent exports.
+
+## 리스트 살려내기, printed pages 50–51
+
+Recorded the byline, first-person account of a protected BASIC listing, BASICA 2.0 test context, figure captions and acknowledgments. The partial record identifies the editorial omission of the bypass procedure and distinguishes it from missing print. The [article receipt](0010.json) records a match across 56 files in two independent exports.

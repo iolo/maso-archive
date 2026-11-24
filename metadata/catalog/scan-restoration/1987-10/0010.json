@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-10/packages/whole-issue/0010.json",
+    "sha256": "8787662ed670e398a2641f1bddf69419e123b9309f59eaefc06823f3095d5d7e",
+    "bytes": 12903
+  },
+  "title": "리스트 살려내기",
+  "toc_entry_id": "maso-1987-10-toc-0010",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0010/map.json",
+    "sha256": "55ea8698eab7aaeec6a3b4edd1ce704af205d034387cc50446981fa571fa9f64",
+    "bytes": 8072
+  },
+  "reading": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0010/reading.json",
+    "sha256": "c7b27344ba44e2184576e6031f1efb2378dee6593a0473e371cf8f85ab906070",
+    "bytes": 6276
+  },
+  "native_manifest_sha256": "6ff122a27eeaf7ea752c715080aa0b4541b20858af6dbe234c5553230d440e39",
+  "independent_matching_files": 56
+}
