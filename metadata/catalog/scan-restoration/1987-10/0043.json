@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-10/packages/whole-issue/0043.json",
+    "sha256": "40c405989a5a4edeed09bcdf8bac50e04c088e1f52de8e5881e4ee81a3b553d9",
+    "bytes": 5204
+  },
+  "title": "IBM PC로 배우는 그래픽 학원",
+  "toc_entry_id": "maso-1987-10-toc-0043",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0043/map.json",
+    "sha256": "6fe17bff200596dc38c0bfe20560f8e2f0cb0d7d1ee2b66162b770fec8359d98",
+    "bytes": 3885
+  },
+  "reading": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0043/reading.json",
+    "sha256": "9a505157538a2ef1068f93d44be4d5c6d6a7c6cd8be71997bfd5ad8dac58cecc",
+    "bytes": 5561
+  },
+  "native_manifest_sha256": "f5bde27822b2a34aeaab9d6a2ca2ae49e9fd074474d3db229780d1579fb48c30",
+  "independent_matching_files": 25
+}

@@ -43,3 +43,7 @@ Restored the two-column NEC showroom report and photograph, including the contem
 ## 애플 매킨토시 국내판매의 향방, printed page 221
 
 Restored the report on Korean Macintosh distribution, dealer qualifications, training and the limits of the direct-sale policy. The dBASE article owns the upper panel. The [article receipt](0048.json) records a match across 24 files in two independent exports.
+
+## IBM PC로 배우는 그래픽 학원, printed page 24
+
+Restored the graphic design school report, its illustration, teaching software, timetable and tuition figures. The Apple interpreter lesson owns the upper panel. The [article receipt](0043.json) records a match across 25 files in two independent exports.
