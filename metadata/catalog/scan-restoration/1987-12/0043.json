@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-12/packages/whole-issue/0043.json",
+    "sha256": "ccc2bea41df8a8fa84e80ccb07029de95eccebd17fae7dc5ade795969c156f5f",
+    "bytes": 2608
+  },
+  "title": "세운상가 배치도 버전 4.0",
+  "toc_entry_id": "maso-1987-12-toc-0043",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0043/map.json",
+    "sha256": "d3a16d7843c90d778687fb84637cbaa8565c3c93d315edf75986c0b512c92a9d",
+    "bytes": 2048
+  },
+  "reading": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0043/reading.json",
+    "sha256": "a5ad24a8c8fb4b8bc79647210bab752c7cadbc8f7bce92664c125b5dcada0fc4",
+    "bytes": 531
+  },
+  "native_manifest_sha256": "2a38db914105c98ee2ada9c5ddf00fc5000f45e9ef3f61969dd060336d11a1ea",
+  "independent_matching_files": 12
+}

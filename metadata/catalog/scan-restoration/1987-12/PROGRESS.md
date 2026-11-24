@@ -15,3 +15,7 @@ Read the three columns and matched 49 catalog identities to the printed regions.
 ## December source-location survey
 
 Located bodies for 34 articles and surviving references for the questionnaire, Sewoon map and Korean character code table. Accounted for all 232 supplied numbered scans and mapped the unlisted Apple LIST article on 153–155 and the AutoCAD report on 144. The RAM operating system feature continues from page 72 to page 89. [Survey receipt](source-location-survey.json)
+
+## 세운상가 배치도 버전 4.0, contents page 9
+
+Preserved the printed title and page 131 reference. The donor notes identify its missing scan span. The [article receipt](0043.json) records a match across 12 files in two independent exports.
