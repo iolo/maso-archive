@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-08/packages/whole-issue/0045.json",
+    "sha256": "cd0649cb1e3240204a4381c79cdfb456d4192364cf1391b3850c1751fac4239d",
+    "bytes": 15707
+  },
+  "title": "국내시장동향",
+  "toc_entry_id": "maso-1987-08-toc-0045",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0045/map.json",
+    "sha256": "e5606d7fdfa81c1dbc733e2197b4ecbcec85c138d78287443b578bd916ea3d86",
+    "bytes": 10990
+  },
+  "reading": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0045/reading.json",
+    "sha256": "014a489c4a26f083bbe0703c520b2ea34e6105cd00748e8e529082b5045f7840",
+    "bytes": 44834
+  },
+  "native_manifest_sha256": "c7717c41769b111c8f042d80de12cf02deb09631894f87755c5d2bc8a5d72436",
+  "independent_matching_files": 68
+}

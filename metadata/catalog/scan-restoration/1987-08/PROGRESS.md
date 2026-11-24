@@ -127,3 +127,7 @@ Restored the floppy drive article and all four labeled figures. Checked the spli
 ## 과월호가 바닥나고 있습니다, printed page 93
 
 Restored the publisher’s back-volume availability notice and its two index references. The drive guide and diskette photograph have separate article ownership. [Transcription receipt](unlisted-093.json)
+
+## 국내시장동향, printed pages 87–90
+
+Restored the domestic market report, five manufacturer profiles and four tables. The product comparisons give seven floppy-drive configurations and eight hard drives. Blank chart cells and the source units remain distinguishable. The [article receipt](0045.json) records a match across 68 files in two independent exports.
