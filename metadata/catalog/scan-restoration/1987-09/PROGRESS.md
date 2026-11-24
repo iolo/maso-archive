@@ -33,3 +33,7 @@ Restored seven signed cartoons from their shared pages. Checked all eight export
 ## dBASE III Plus 통신강좌가 있다길래, printed page 110
 
 Verified the interview and all three columns against the shaded panel. The six-week correspondence course cost 20,000 won. The contents lists page 107 and prints 통신강좌가, while the article heading reads 통신강의가. The [article receipt](0031.json) records a match across 24 files in two independent exports.
+
+## Editorial beneath the quiz on printed page 174
+
+Transcribed 취재부 설문지 in column order. It explains the redesigned form, gives examples of unconventional reader responses, and reports the previous volume's average score of 83.36, a high of 99 and a low of 10. [Editorial transcription receipt](unlisted-174.json)
