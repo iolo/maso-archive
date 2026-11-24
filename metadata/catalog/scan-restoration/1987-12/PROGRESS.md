@@ -415,3 +415,7 @@ Restored the revised Hangul translator, all 96 conversion-table rows, and the en
 ## 7색깔 무지개 프린터 LQ-2500+, printed pages 73–75
 
 Restored the LQ-2500+ feature, seven color samples, font and fish examples, control panel, LCD settings and printer specifications. The [article receipt](0030.json) records a match across 54 files in two independent exports.
+
+## 제5회 마이크로 로봇 경연대회 참관기, printed pages 116–124
+
+Restored the race report, construction advice and competition rules, including the fourteen entrants and the winning second run of 38초 25. The [article receipt](0034.json) records a match across 143 files in two independent exports.

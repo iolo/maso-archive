@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-12/packages/whole-issue/0034.json",
+    "sha256": "bed64cdf00e798734dcd7fbcf9e1c11452e6da346b00f5775b2fa652e0f0d2a1",
+    "bytes": 34225
+  },
+  "title": "제5회 마이크로 로봇 경연대회 참관기",
+  "toc_entry_id": "maso-1987-12-toc-0034",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0034/map.json",
+    "sha256": "1ed8ffcac249ea5647aeae8a6ffe9121374a5076d9f226559df59cdd686175ac",
+    "bytes": 21300
+  },
+  "reading": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0034/reading.json",
+    "sha256": "2a9be89a6cbe0ea9a058e99d5385dd2544f64611a3f324a4fd37aff777c93921",
+    "bytes": 63888
+  },
+  "native_manifest_sha256": "964b0ecf3a533e5bc1d2125eb990fa8a230e6ed5f73f63f62968c656bf647a6c",
+  "independent_matching_files": 143
+}
