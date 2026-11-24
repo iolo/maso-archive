@@ -47,3 +47,7 @@ Restored the report on Korean Macintosh distribution, dealer qualifications, tra
 ## IBM PC로 배우는 그래픽 학원, printed page 24
 
 Restored the graphic design school report, its illustration, teaching software, timetable and tuition figures. The Apple interpreter lesson owns the upper panel. The [article receipt](0043.json) records a match across 25 files in two independent exports.
+
+## 애독자 퀴즈, printed page 174
+
+Restored the September answer, the October question and its Nashua diskette prize photograph. The separately titled editorial below the quiz is recorded as supplementary material. The [article receipt](0033.json) records a match across 21 files in two independent exports.
