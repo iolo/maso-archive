@@ -155,3 +155,7 @@ Restored the Apple, MSX, SPC-1000, other-platform and miscellaneous classifieds 
 ## Advertisements and notices on pages 148 and 160–161
 
 Q Computer announced an October 12 opening beside the separate back-volume order notice. The two KDS advertisements print the same telephone number and different office numbers, 1005 and 505. Both readings are preserved. [Page 148](unlisted-148.json) · [Page 160](unlisted-160.json) · [Page 161](unlisted-161.json)
+
+## 국내뉴스, printed pages 145–148
+
+Restored five news departments covering policy, events, industry, product releases and contact notices. The Jeju travel reservation report and Samsung export report each retain their illustrations. The [article receipt](0023.json) records a match across 334 files in two independent exports.
