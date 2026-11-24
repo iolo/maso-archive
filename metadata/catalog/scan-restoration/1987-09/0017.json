@@ -24,5 +24,15 @@
     "path": "listing.txt",
     "sha256": "1c7438de4c67ca27a3f6da7669abcc7096567027712bf219700ad4fe542ad539",
     "bytes": 763
+  },
+  "printed_table_checks": {
+    "address_value_rows": [
+      19,
+      20,
+      18
+    ],
+    "listing_lines": 21,
+    "matching_literal_poke_operands": 16,
+    "matching_relocated_table_entries": 15
   }
 }
