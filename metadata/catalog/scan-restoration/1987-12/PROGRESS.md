@@ -347,3 +347,7 @@ Restored the December education and events calendar, with the event, venue and c
 ## Supplementary material on page 171
 
 Restored the Apple 256K RAM disk advertisement alongside the overseas news column, including the 85,000-won price, operating systems and dealer. [Page receipt](unlisted-171.json)
+
+## Supplementary material on page 172
+
+Restored all 22 book descriptions and prices, the December introductory copy, the publisher address and the postal ordering instructions. [Page receipt](unlisted-172.json)
