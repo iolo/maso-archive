@@ -2,8 +2,8 @@
   "volume": "1987-09",
   "survey": {
     "path": "archive/scans/1987-09/restoration/whole-issue/source-location-survey.json",
-    "sha256": "5a1a76e0292bfd0d8001a2b5232c2a9ddfa100ebc10bfa8a26362e28cc5ef252",
-    "bytes": 110439
+    "sha256": "3a785ee19b90fefdb627feb36cbada08f92aeab49ac4297b8c54ccd832da6baf",
+    "bytes": 110501
   },
   "numbered_sources_checked": 244,
   "cover_faces_checked": 4,
@@ -17,6 +17,7 @@
     77,
     105,
     110,
+    170,
     196,
     232,
     233
@@ -69,11 +70,12 @@
         61,
         77,
         105,
+        170,
         196,
         232,
         233
       ],
-      "finding": "The contents lists 35, 61 and 105. Four additional pages also carry signed cartoon panels, at 77, 196, 232 and 233."
+      "finding": "The contents lists 35, 61 and 105. Five additional pages also carry signed cartoon panels, at 77, 170, 196, 232 and 233."
     }
   ]
 }

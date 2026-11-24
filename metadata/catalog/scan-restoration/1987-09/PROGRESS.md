@@ -219,3 +219,7 @@ Restored all nine reader questions and editorial answers, three figures, the BAS
 ## Material adjoining Q&A, printed pages 170–173
 
 Restored the two-panel 겔럭시안 cartoon and the Jin Computer accessory advertisement on [page 170](unlisted-170.json), the Jungang and Global advertisements on [page 171](unlisted-171.json), and the Brother trade-in and BYTE advertisements on [page 173](unlisted-173.json). Preserved the four disk-holder capacities, both Global machine specifications and all three trade-in percentages.
+
+## Eighth cartoon located, printed page 170
+
+The signature on 겔럭시안 connects it to the seven strips already restored in article 0030. Rebuilt the [cartoon article](0030.json) twice with all eight pages and nine figure regions. Both exports match across 17 files. Updated the [source survey](source-location-survey.json) and retained the accessory advertisement as the supplementary item on [page 170](unlisted-170.json).

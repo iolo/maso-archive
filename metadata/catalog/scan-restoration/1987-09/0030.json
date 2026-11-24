@@ -1,8 +1,8 @@
 {
   "article": {
     "path": "archive/scans/1987-09/packages/whole-issue/0030.json",
-    "sha256": "133f2640e717dd4a3a6b9bbc01ea442726562db8e05120ee6051ac9a3baed25f",
-    "bytes": 5390
+    "sha256": "d0503d1d2b985b4aeaaf83275642d0073652186b86e0a6aa6d1ad37e14556eeb",
+    "bytes": 6000
   },
   "title": "윤석민의 컴퓨터 만화 123",
   "toc_entry_id": "maso-1987-09-toc-0030",
@@ -10,14 +10,14 @@
   "review_status": "sample-reviewed",
   "map": {
     "path": "archive/scans/1987-09/restoration/whole-issue/articles/0030/map.json",
-    "sha256": "ae6a030b2b01ca50015802e2e50690a1a7f21827162a260ac97be3a0106f8447",
-    "bytes": 7874
+    "sha256": "b70262c7074d60fddb2379d1ff47e87fc7ab5c6e1b96f045017aeb7d868c938c",
+    "bytes": 8529
   },
   "reading": {
     "path": "archive/scans/1987-09/restoration/whole-issue/articles/0030/reading.json",
-    "sha256": "0bbf7101b826a9ffdef8dd7736d979ec1af2d42879bff8072c92975697217708",
-    "bytes": 3719
+    "sha256": "d862c7504c8a2f4948adbe8c137052772069b2c6914b7eb0dc188f4c9ebe8060",
+    "bytes": 4068
   },
-  "native_manifest_sha256": "5016a23a77db0d755759e84a6e0e896bf75e22bd1f787fcdcb246123d58ee14e",
-  "independent_matching_files": 16
+  "native_manifest_sha256": "6b164ec56d8ba5b86f2a7f73e88dccb5e7688830261a68b0b7c80a99879f5a97",
+  "independent_matching_files": 17
 }
