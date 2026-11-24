@@ -143,3 +143,7 @@ Restored the Brother Computer exchange terms, bundled equipment and shop details
 ## Supplementary material on page 157
 
 Restored the Byte Electronics and Global Computer advertisements and their separately printed contacts. [Page receipt](unlisted-157.json)
+
+## Supplementary material on page 161
+
+Restored the Life Computer advertisement and its XT-Turbo and AT specification table. [Page receipt](unlisted-161.json)
