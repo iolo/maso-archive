@@ -100,8 +100,7 @@ and private `archive/pdf/1988-01/restoration/issue-closeout-01/reproduction.json
 Keep original PDFs, ISOs, extracted source files, donated covers and TOCs too.
 A completed article does **not** make its restoration evidence disposable.
 Reading-room releases are deployment outputs, not restoration archive material.
-The volunteer reader rebuilds directly from the preserved CD/PDF packages and
-metadata; previous reader snapshots are optional.
+The volunteer reader builds from preserved CD, PDF and scan restorations and their selection records.
 `data`, `private`, `build` and `output` are compatibility links for older recipes.
 Use the canonical directories above for new work. See [storage and recovery](docs/STORAGE.md)
 for the issue layout, retention rules and reader restore command.
@@ -113,17 +112,17 @@ and cache cleanup is documented in [session cleanup](docs/STORAGE.md#session-cle
 
 ## Read the archive
 
-The current volunteer reader includes **all 21 completed PDF restoration passes**
-and **all three CDs**: 784 PDF article records plus 3,386 CD records, **4,170 total**.
-Known partial and unresolved outcomes remain visible. Its reproducible static
-data occupies about 54 GB; no previous release snapshot is required.
+The November 25 local volunteer build has **5,059 records** from all three CDs
+(3,386), 21 PDF volumes (784) and 23 JPEG scan volumes (889). The March 1984
+contents link to both restored editions. Each scan volume has a page selector
+for its covers, original page images and supplementary readings.
 
 ```sh
 python3 -m http.server 4189 --bind 127.0.0.1 --directory dist/reading-room-volunteer
 ```
 
 Open [the volunteer reading room](http://127.0.0.1:4189/#/review).
-Filter by source, issue, personal review status, title or author. Open a PDF
+Filter by source, issue, personal review status, title or author. Open a PDF or JPEG
 article's scan comparison to review regions beside corrected text and original
 OCR. **검토 메모** autosaves feedback locally; download the JSON and pass it to
 the coordinator. Nothing is submitted automatically or marked officially accepted.

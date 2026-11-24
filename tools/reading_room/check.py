@@ -46,6 +46,10 @@ def check(root, require_thumbnails=False):
         from .frozen import check_inputs
         frozen_reports = check_inputs(root, manifest)
     frozen_inputs = {r['articleId']: r for r in manifest.get('scanInputs', [])}
+    jpeg_packages = {}
+    if manifest.get('jpegVolumes'):
+        from .jpeg_collection import check_volumes
+        jpeg_packages = check_volumes(root, manifest, issues, articles)
     frozen_packages = {}
     for issue_id, summary in issues.items():
         date = issue_id.removeprefix('maso-')
@@ -119,14 +123,16 @@ def check(root, require_thumbnails=False):
             if len(entries) != 1:
                 raise ValueError('Scan TOC identity/link differs')
             package = None
-            if summary['issue_id'] in frozen_ids:
+            if article_id in jpeg_packages:
+                package = read(safe(root / 'source', jpeg_packages[article_id]))
+            elif summary['issue_id'] in frozen_ids:
                 from .frozen import check_package
                 source = frozen_inputs.get(article_id)
                 if source is None or source['packagePath'] != summary['referencePath']:
                     raise ValueError('Frozen scan input missing or inconsistent')
                 package = check_package(safe(root / 'source', source['packagePath']).parent, source['manifestSha256'])
                 frozen_packages[summary['tocEntryId']] = package
-            validate_scan(root, doc, entries[0], package=package)
+            validate_scan(root, doc, entries[0], package=package, reader_id=article_id if article_id in jpeg_packages else None)
         if summary['text']:
             text = safe(root / 'source', summary['text'])
             if digest(text) != summary['text_sha256'] or text_for(doc['blocks']).encode() != text.read_bytes():
@@ -185,7 +191,7 @@ def check(root, require_thumbnails=False):
     pilot_ids = [r['issueId'] for r in pilot_records]
     jpeg_issues = {a['issue_id'] for a in articles.values() if a.get('scanSourceKind') == 'jpeg-set'}
     if (len(set(pilot_ids)) != len(pilot_ids) or set(pilot_ids) & accounted_issues or
-            not jpeg_issues <= set(pilot_ids) | accounted_issues or
+            not jpeg_issues <= set(pilot_ids) | accounted_issues | {v['issueId'] for v in manifest.get('jpegVolumes', [])} or
             set(pilot_ids) != {id for id in issues if read(root / f'issues/{id.removeprefix("maso-")}.json').get('scanPilot')}):
         raise ValueError('Pilot issue accounting coverage differs')
     for record in pilot_records:

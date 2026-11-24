@@ -15,9 +15,9 @@ def reader_downloads(downloads):
     return [pin for pin in downloads if Path(pin['path']).name.lower() != 'raw-ocr.zip']
 
 
-def project(package, toc, *, prefix=None):
+def project(package, toc, *, prefix=None, reader_id=None):
     """Pure reader projection, also used to verify every scan field against its package."""
-    id = package['id']
+    id = reader_id or package['id']
     if toc['id'] != package['toc_entry_id']:
         raise ValueError('Scan package does not match the canonical TOC entry')
     if package['relationships']:
@@ -92,12 +92,12 @@ def project(package, toc, *, prefix=None):
     return doc, paragraphs
 
 
-def validate_scan(root, doc, toc, *, package=None):
+def validate_scan(root, doc, toc, *, package=None, reader_id=None):
     path = safe(root / 'source', doc['scan']['packagePath'])
     prefix = str(Path(doc['scan']['packagePath']).parent) if package is not None else None
     if package is None:
         package = check_export(path.parent)
-    expected, paragraphs = project(package, toc, prefix=prefix)
+    expected, paragraphs = project(package, toc, prefix=prefix, reader_id=reader_id)
     expected['scan']['packageSha256'] = digest(path)
     if expected != doc:
         # Older static snapshots mirrored every native download. Validate their

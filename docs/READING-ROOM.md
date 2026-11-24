@@ -2,6 +2,38 @@
 
 Storage: [what to preserve and where new work belongs](STORAGE.md). Historical paths remain available through compatibility links.
 
+## November 25 local volunteer build
+
+Open the [local volunteer queue](http://127.0.0.1:4189/#/review). Its source
+filters cover 1,088 CD1 records, 1,330 CD2 records, 968 CD3 records, 784 PDF
+articles and 889 scan articles. The 21 PDF volumes and 23 JPEG volumes cover
+43 distinct dates. March 1984 has two independent editions with separate review
+notes, article links and downloads. [March 1984 edition links](http://127.0.0.1:4189/#/issues/maso-1984-03/toc/maso-1984-03-toc-0001)
+
+On a scan volume’s contents screen, open **Scan pages and supplementary readings**
+to browse covers, numbered pages and retained alternatives. The selector lists
+supplementary titles where available. For example, page 153 of December 1987
+opens the unlisted Apple LIST feature. Across the 23 volumes the build includes
+5,822 source images and 960 supplementary transcription records.
+[December 1987 contents](http://127.0.0.1:4189/#/issues/maso-1987-12)
+
+To reproduce in a fresh output directory from the repository root, run
+
+```sh
+reader=dist/reading-room-volunteer-rebuild
+make export-all-volunteer-reading-room PYTHON=.venv/bin/python VOLUNTEER_OUTPUT="$reader"
+make build-volunteer-reading-room VOLUNTEER_OUTPUT="$reader"
+python3 -m http.server 4189 --bind 127.0.0.1 --directory "$reader"
+```
+
+The export checks the combined static data before publishing it to the local
+output directory. Run `make check-volunteer-reading-room PYTHON=.venv/bin/python
+VOLUNTEER_OUTPUT="$reader"` for a separate validation pass. The base under
+`work/reading-room/all-restored/base/data` can be reused between builds.
+The local build shares immutable source assets via hard links on the same
+filesystem. Record volunteer corrections through the review notebook.
+[CD/PDF inputs](../metadata/catalog/reading-room-volunteer.json) · [Scan closeouts](../metadata/catalog/reading-room-jpeg-volumes.json)
+
 ## Current publication policy — November 19, 2026
 
 The reading room is a basic sample consumer of `archive/`, not part of the

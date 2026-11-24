@@ -319,6 +319,15 @@ VOLUNTEER_RELEASE ?= reading-room-2026-10-22-all-restorations
 export-volunteer-reading-room:
 	PYTHONPATH=src:. $(PYTHON) -m tools.reading_room.rebuild export --inputs $(VOLUNTEER_INPUTS) --stages $(VOLUNTEER_STAGES) --data $(VOLUNTEER_OUTPUT)/data
 
+# Compose all restored editions from the frozen CD/PDF base and native scan volumes.
+VOLUNTEER_BASE_DATA ?= work/reading-room/all-restored/base/data
+.PHONY: export-all-volunteer-reading-room
+export-all-volunteer-reading-room:
+	@if ! test -f "$(VOLUNTEER_BASE_DATA)/manifest.json"; then \
+	  PYTHONPATH=src:. $(PYTHON) -m tools.reading_room.rebuild export --inputs "$(VOLUNTEER_INPUTS)" --stages "$(VOLUNTEER_STAGES)" --data "$(VOLUNTEER_BASE_DATA)"; \
+	fi
+	PYTHONPATH=src:. $(PYTHON) -m tools.reading_room.jpeg_collection --base "$(VOLUNTEER_BASE_DATA)" --inputs "$(VOLUNTEER_INPUTS)" --output "$(VOLUNTEER_OUTPUT)/data"
+
 build-volunteer-reading-room:
 	cd web && READING_ROOM_OUTPUT=$(VOLUNTEER_OUTPUT) READING_ROOM_BASE=$(VOLUNTEER_BASE) npm run build
 

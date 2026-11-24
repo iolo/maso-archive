@@ -61,7 +61,9 @@ def check_inputs(root, manifest):
         changes = {k: v for k, v in inputs['canonicalTitleChanges'].items() if k.startswith(row['issueId'] + '-toc-')}
         if row['canonicalTitleChanges'] != changes:
             raise ValueError('Frozen canonical title mappings differ')
-    if expected_scan_ids != set(scan_inputs):
+    jpeg_prefixes = tuple(f"jpeg-volumes/{v['issueId'].removeprefix('maso-')}/" for v in manifest.get('jpegVolumes', []))
+    pdf_inputs = {k for k, v in scan_inputs.items() if not v['packagePath'].startswith(jpeg_prefixes)}
+    if expected_scan_ids != pdf_inputs:
         raise ValueError('Frozen selected article coverage differs')
     baseline = manifest.get('cdBaseline')
     if baseline:
@@ -70,7 +72,7 @@ def check_inputs(root, manifest):
             raise ValueError('CD baseline receipt differs')
         cd = read(path)
         mutable = {'catalog.json', 'search.json', 'manifest.json'} | {
-            f'{kind}/{id.removeprefix("maso-")}.json' for id in specs for kind in ('issues', 'media')}
+            f'{kind}/{id.removeprefix("maso-")}.json' for id in set(specs) | {v['issueId'] for v in manifest.get('jpegVolumes', [])} for kind in ('issues', 'media')}
         for row in cd['manifest']['files']:
             if row['path'] not in mutable and files.get(row['path']) != row:
                 raise ValueError('Existing CD reader file changed')
@@ -123,6 +125,7 @@ def validate_report(issue, report, packages):
     if report['issueId'] != issue['issue']['id'] or len(report['entries']) != len(issue['toc']):
         raise ValueError('Frozen issue identity/count differs')
     owners, groups, sections, unresolved = {}, [], [], []
+    jpeg_ids = {a['article_id'] for a in issue.get('articles', []) if issue.get('jpegVolume') and a.get('scanSourceKind') == 'jpeg-set'}
     for toc, row in zip(issue['toc'], report['entries'], strict=True):
         if any(toc[k] != row[k] for k in ('id', 'parentId', 'depth', 'title', 'byline', 'page', 'kind')):
             raise ValueError(f'Frozen canonical TOC differs: {row["id"]}')
@@ -147,7 +150,7 @@ def validate_report(issue, report, packages):
         else:
             raise ValueError('Unsupported frozen classification')
         links = [row['articleId']] if row.get('articleId') else []
-        scan_links = [id for id in toc['articleIds'] if id.startswith('scan-')]
+        scan_links = [id for id in toc['articleIds'] if id.startswith('scan-') and id not in jpeg_ids]
         if (toc.get('restorationKind') != kind or scan_links != links or
                 toc.get('sectionRef') != row.get('sectionRef') or
                 toc.get('restorationEligibility') != row.get('eligibility')):

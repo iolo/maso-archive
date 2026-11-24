@@ -1,5 +1,9 @@
 # Progress
 
+## 2026-11-25 — Combined volunteer reader catalog and page browser
+
+Added all 889 selected JPEG article packages to the CD/PDF catalog and matched all 5,059 resulting source records against their archive identities. March 1984’s two editions have separate review routes, region images and notes. The page browser exposes the covers, full pages and supplementary readings from each scan volume. Browser checks opened all five source types and the December 1987 Apple LIST supplement. The reader test suites passed 83 Python tests and 31 web tests, with three fixture-dependent Python tests skipped. [Local build guide](docs/READING-ROOM.md)
+
 ## 2026-11-25 — Volunteer reading-room input selection
 
 Rebuilt and checked the three CD collections and all 21 PDF restoration passes. The baseline has 3,386 CD records and 784 PDF articles. Selected 23 native JPEG volumes by their restoration and migration receipts, covering 889 article packages and 5,822 source images. The March 1984 volume has both a PDF and a JPEG edition. The February 1984 donation has an image inventory and its restored articles come from the PDF pass. [CD/PDF selection](metadata/catalog/reading-room-volunteer.json) · [JPEG volume selection](metadata/catalog/reading-room-jpeg-volumes.json)

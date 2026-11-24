@@ -7,6 +7,7 @@ import { type ArticleDoc, type ArticleSummary, type Block, type Catalog, type Is
 import { ScanArticle, availabilityLabel, sectionPath, verificationLabel } from './ScanArticle'
 import { TocImages } from './TocImages'
 import { ReviewNotebook, ReviewQueue } from './VolunteerReview'
+import { articleSource } from './reviews'
 import type { TocGallery } from './data'
 
 type Theme = 'system' | 'light' | 'dark'
@@ -109,11 +110,35 @@ export function IssueCover({ issue, compact = false }: { issue: IssueSummary; co
 function Bookshelf({ catalog }: { catalog: Catalog }) {
   const groups = [...new Set(catalog.issues.map(i => i.year))]
   return <div className="bookshelf page-content"><div className="page-heading"><p className="eyebrow">월간 마이크로소프트웨어</p><h1>호 목록</h1><p>도서관 차례, CD1·CD2·CD3 전사 자료와 스캔 복원 글을 찾아보세요. CD2·CD3 묶음은 CD 날짜 표기이며 종이 잡지의 발행호와 대조 전입니다.</p></div>
-    <div className="reading-room-review-entry"><Link to="/review">자원봉사 검토 시작 →</Link><span>PDF 복원과 CD 자료를 대조하고 수정 제안을 남겨 주세요.</span></div>
+    <div className="reading-room-review-entry"><Link to="/review">자원봉사 검토 시작 →</Link><span>스캔·PDF 복원과 CD 자료를 대조하고 수정 제안을 남겨 주세요.</span></div>
     {catalog.tocGallery && <p><Link to="/toc-scans">차례 스캔 모음 <ArrowRight size={16} /></Link></p>}
     {catalog.sources && <p className="source-note">보충 글·원본 자료: {catalog.sources.filter(s => s.referencePath).map(s => <a key={s.disc} href={sourceUrl(s.referencePath!)} target="_blank" rel="noreferrer">{s.disc.toUpperCase()} 참조 자료 ↗ </a>)}</p>}
     {groups.map(year => <section key={year} className="year-section"><h2>{year || '날짜 미확인'}</h2><div className="issue-grid">{catalog.issues.filter(i => i.year === year).map(issue => <Link key={issue.id} className="issue-tile" to={issuePath(issue.id)}><IssueCover issue={issue} compact /><span className="issue-date">{issue.label}</span><strong>{issue.nativeGroup ? 'CD 날짜 묶음' : `${String(issue.month).padStart(2, '0')}월호`}</strong><span>{issue.textCount ? `읽기 자료 ${issue.textCount}편` : '차례만 있음'}</span><ArrowRight size={17} /></Link>)}</div></section>)}
   </div>
+}
+
+type VolumePageIndex = {
+  pages: { index: number; asset: string; number: number | null; face: string | null; kind: string; order: number | null; readings: { title: string; text: string }[] }[]
+  missing: number[]
+}
+
+function VolumePages({ path }: { path: string }) {
+  const [open, setOpen] = useState(false)
+  const [selected, setSelected] = useState(0)
+  const state = useDocument<VolumePageIndex>(open ? path : null)
+  const pages = state.value?.pages
+  const page = pages?.[selected]
+  return <details onToggle={e => setOpen(e.currentTarget.open)}>
+    <summary>Scan pages and supplementary readings</summary>
+    {open && (state.value && pages && page ? <>
+      {state.value.missing.length > 0 && <p>Missing pages · {state.value.missing.join(', ')}</p>}
+      <label>Source page <select value={selected} onChange={e => setSelected(Number(e.target.value))}>
+        {pages.map((p, i) => <option key={p.index} value={i}>{p.face || p.number || p.index} · {p.readings[0]?.title || p.kind}</option>)}
+      </select></label>
+      <p><a href={sourceUrl(page.asset)} target="_blank" rel="noreferrer">Open full-resolution scan <ExternalLink size={13} /></a></p>
+      {page.readings.map((r, i) => <section key={i}><h3>{r.title}</h3><p style={{ whiteSpace: 'pre-wrap' }}>{r.text}</p></section>)}
+    </> : <DataState {...state} />)}
+  </details>
 }
 
 export function IssueOverview({ issue }: { issue: IssueDoc }) {
@@ -124,6 +149,7 @@ export function IssueOverview({ issue }: { issue: IssueDoc }) {
       <p>{issue.scanPilot.note}</p>
     </section>}
     <IssueCover issue={issue.issue} />
+    {issue.jpegVolume && <VolumePages key={issue.issue.id} path={issue.jpegVolume} />}
     <TocImages key={issue.issue.id} pages={issue.tocImages} label={issue.issue.label} />
     {issue.scanRestoration && <section aria-label="호 복원 및 검토 상태"><h2>호 복원 기록</h2>
       <p>본문 {issue.scanRestoration.counts.classified_articles}편 · 묶음 제목 {issue.scanRestoration.counts.group_headings} · 절 참조 {issue.scanRestoration.counts.section_references} · 분류 미해결 {issue.scanRestoration.counts.unresolved_eligibility}</p>
@@ -133,7 +159,7 @@ export function IssueOverview({ issue }: { issue: IssueDoc }) {
       <p>판독 불확실성과 수동 비트맵 교정 대기는 각 글의 교정 기록에 남아 있습니다.</p>
     </section>}
     <p><Link to={`/review?issue=${encodeURIComponent(issue.issue.id)}`}>이 호 검토 목록 →</Link></p>
-    <section className="article-index"><h2>읽기 자료</h2>{issue.articles.length ? <ul>{issue.articles.map(article => <li key={article.article_id}><Link to={articlePath(article.article_id)}>{article.title}</Link><span>{article.sourceKind === 'scan' && article.availability ? availabilityLabel(article.availability) : statusLabel(article.status)}{article.verification && ` · ${verificationLabel(article.verification)}`}</span></li>)}</ul> : <p>이 호의 읽기 본문은 준비되지 않았습니다. 왼쪽 차례의 제목은 볼 수 있습니다.</p>}</section>
+    <section className="article-index"><h2>읽기 자료</h2>{issue.articles.length ? <ul>{issue.articles.map(article => <li key={article.article_id}><Link to={articlePath(article.article_id)}>{article.title}</Link><span>{articleSource(article)} · {article.sourceKind === 'scan' && article.availability ? availabilityLabel(article.availability) : statusLabel(article.status)}{article.verification && ` · ${verificationLabel(article.verification)}`}</span></li>)}</ul> : <p>이 호의 읽기 본문은 준비되지 않았습니다. 왼쪽 차례의 제목은 볼 수 있습니다.</p>}</section>
   </div>
 }
 
@@ -141,9 +167,10 @@ export function TocDetail({ issue, id }: { issue: IssueDoc; id: string }) {
   const entry = issue.toc.find(e => e.id === id)
   if (!entry) return <NotFound />
   return <div className="page-content"><p className="eyebrow">{issue.issue.label} · 차례 항목</p><h1>{entry.title}</h1><p className="metadata">{entry.page !== null && `${entry.page}쪽`}{entry.byline && ` · ${entry.byline}`}</p>
+    {entry.jpegTargetId && <p>Scan contents reference · <Link to={tocPath(issue.issue.id, entry.jpegTargetId)}>{issue.toc.find(t => t.id === entry.jpegTargetId)?.title}</Link></p>}
     {entry.restorationKind === 'unclassified' && <p className="notice">Restoration pending: this identity has not been classified or restored. This does not mean its source pages are missing.</p>}
     {entry.restorationKind === 'unresolved' && <p className="notice">{entry.restorationEligibility === 'eligible-canonical-toc-leaf' ? 'PDF 복원 대상이지만 본문 위치를 확인하지 못했습니다.' : 'PDF 복원의 분류 또는 본문 위치가 미해결입니다.'}</p>}
-    {entry.sectionRef ? <><p>이 항목은 아래 글 안의 절입니다.</p><Link to={sectionPath(entry.sectionRef.articleId, entry.sectionRef.blockId)}>{entry.title} 본문으로 <ArrowRight size={16} /></Link></> : entry.restorationKind === 'group-heading' ? <><p>여러 글을 묶는 차례 제목입니다.</p><ul>{issue.toc.filter(t => t.parentId === entry.id).map(t => <li key={t.id}><Link to={tocPath(issue.issue.id, t.id)}>{t.title}</Link></li>)}</ul></> : entry.articleIds.length ? <><h2>연결된 읽기 자료</h2><ul>{entry.articleIds.map(id => { const article = issue.articles.find(a => a.article_id === id); return article && <li key={id}><Link to={articlePath(id)}>{article.title} <ArrowRight size={16} /></Link></li> })}</ul></> : <p className="notice">이 차례 항목에 확인된 읽기 자료 연결이 없습니다. 차례만으로 원문 부재를 단정할 수 없습니다.</p>}
+    {entry.sectionRef ? <><p>이 항목은 아래 글 안의 절입니다.</p><Link to={sectionPath(entry.sectionRef.articleId, entry.sectionRef.blockId)}>{entry.title} 본문으로 <ArrowRight size={16} /></Link></> : entry.restorationKind === 'group-heading' ? <><p>여러 글을 묶는 차례 제목입니다.</p><ul>{issue.toc.filter(t => t.parentId === entry.id).map(t => <li key={t.id}><Link to={tocPath(issue.issue.id, t.id)}>{t.title}</Link></li>)}</ul></> : entry.articleIds.length ? <><h2>연결된 읽기 자료</h2><ul>{entry.articleIds.map(id => { const article = issue.articles.find(a => a.article_id === id); return article && <li key={id}><Link to={articlePath(id)}>{article.title} · {articleSource(article)} <ArrowRight size={16} /></Link></li> })}</ul></> : entry.jpegTargetId ? null : <p className="notice">이 차례 항목에 확인된 읽기 자료 연결이 없습니다. 차례만으로 원문 부재를 단정할 수 없습니다.</p>}
     <p className="source-note">자료마다 출처와 검토 범위가 다릅니다. 연결된 글에서 확인 상태를 확인하세요.</p></div>
 }
 

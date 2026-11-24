@@ -40,6 +40,22 @@ class ScanPilotTests(unittest.TestCase):
         path = write(root, 'ledger.json', ledger)
         return path, toc, directory, package
 
+    def test_overlapping_pdf_and_jpeg_keep_independent_review_and_media_ids(self):
+        from tools.reading_room.jpeg_collection import reader_id
+        from tools.reading_room.scan import project
+        with TemporaryDirectory() as temp:
+            _, _, _, package = self.fixture(Path(temp))
+            toc = dict(id=package['toc_entry_id'], byline=None, page=1)
+            existing, _ = project(package, toc)
+            new_id = reader_id(package['id'], shared=True)
+            jpeg, _ = project(package, toc, reader_id=new_id, prefix='jpeg-volumes/1900-01/articles/test')
+            self.assertEqual(reader_id(package['id'], shared=False), package['id'])
+            self.assertNotEqual(jpeg['article']['reference'], existing['article']['reference'])
+            self.assertNotEqual(jpeg['article']['paragraphsPath'], existing['article']['paragraphsPath'])
+            self.assertTrue(set(jpeg['article']['resources']).isdisjoint(existing['article']['resources']))
+            self.assertEqual(package['id'], existing['article']['article_id'])
+            self.assertEqual(jpeg['scan']['regions'][0]['asset']['path'].split('/')[0], 'jpeg-volumes')
+
     def test_offline_export_preserves_selected_package_and_pending_identities(self):
         with TemporaryDirectory() as temporary:
             root = Path(temporary)
