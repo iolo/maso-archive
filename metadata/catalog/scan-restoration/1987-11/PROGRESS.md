@@ -335,3 +335,7 @@ Read the low-cost PC survey and both comparison tables. The cell ledger links al
 ## Supplementary material on page 42
 
 Read the contributor invitation and printed return terms below the linked-list article. [Page receipt](unlisted-042.json)
+
+## Supplementary material on page 54
+
+Read the pencil-shaped contributor invitation beside the compiler address table. [Page receipt](unlisted-054.json)
