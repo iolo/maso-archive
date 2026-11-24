@@ -1,0 +1,54 @@
+{
+  "article": {
+    "path": "archive/scans/1987-08/packages/whole-issue/0015.json",
+    "sha256": "1dcec2c094347d6ed2c94404968b65df284ed81263f6e9ff5d5e8e2aa6240c74",
+    "bytes": 22342
+  },
+  "title": "허클레스에서 컬러 그래픽용 소프트웨어를",
+  "toc_entry_id": "maso-1987-08-toc-0015",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0015/map.json",
+    "sha256": "3c15d56c5551a21e612ad741f142d90dbfae6a3451d119ae7cd0d25fd779db98",
+    "bytes": 14259
+  },
+  "reading": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0015/reading.json",
+    "sha256": "bb046970f1ce62ed3d1e5bba29a4a1be7693aaac4be2bbba790b958c88440caa",
+    "bytes": 34811
+  },
+  "native_manifest_sha256": "106fd55a004bbe0303f0832c6ab4462a682427aedf7437ac0ef1c95458d92d59",
+  "independent_matching_files": 97,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "fda69d29b59b0298770e91430149a793f483f59709c32de25236cfe37c5194ec",
+    "bytes": 7925
+  },
+  "listing_check": {
+    "numbered_basic_lines": 134,
+    "checked_data_rows": 99,
+    "expanded_files": {
+      "SIMCGA1.COM": {
+        "checked_rows": 38,
+        "expanded_bytes": 618,
+        "sha256": "a2b2ecd82a6f62b327a3213ba7046178c4ee5b4f72620ef320416d1449ef7b6b"
+      },
+      "SIMCGA2.COM": {
+        "checked_rows": 59,
+        "expanded_bytes": 957,
+        "sha256": "e4f2e3214ddae2be5a61f0956503c5dfcb4907aa35aa1487f42fa8d4be1a8e0a"
+      },
+      "SETCGA.COM": {
+        "checked_rows": 1,
+        "expanded_bytes": 7,
+        "sha256": "173b03851db9e54e4f55b4b8f531217e8fb212454221e1ba955551bcb0189c44"
+      },
+      "SETMONO.COM": {
+        "checked_rows": 1,
+        "expanded_bytes": 7,
+        "sha256": "3d8c6d885f7636d359190dfead5cb847310c9cf140d65ee912216acf564a7256"
+      }
+    }
+  }
+}
