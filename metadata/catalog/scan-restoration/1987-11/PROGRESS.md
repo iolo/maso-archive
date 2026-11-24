@@ -203,3 +203,7 @@ Restored the publisher’s relocation notice, including the labeled street map, 
 ## MASH, printed pages 208–211
 
 Restored both MASH listings. Checked all 88 loader lines, 26 function-key assignments, the 23-byte bootstrap and continuous initialization of the 762 bytes at $9300–$95F9. The 24-line main example and twelve-line module reproduce the printed 36-line combined program after renumbering. These are transcription and address checks. Runtime behavior has not been tested. The [article receipt](0031.json) records a match across 214 files in two independent exports.
+
+## Supplementary material on page 2
+
+Checked the D-Link board, fourteen software features, hardware limits, supported DOS versions and Prince System recruitment address. [Page receipt](unlisted-002.json)
