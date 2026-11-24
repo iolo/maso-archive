@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-07/packages/whole-issue/0039.json",
+    "sha256": "246017ebcc302c48d32f1ef3d5216eccc8a7b43a05725320601af2315d24e01a",
+    "bytes": 43314
+  },
+  "title": "터보 메모철",
+  "toc_entry_id": "maso-1987-07-toc-0039",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0039/map.json",
+    "sha256": "ec0d8cc93329b6a68e1f3f3527c33cf5c2cca6760832ec9597718b2bddc69c43",
+    "bytes": 30597
+  },
+  "reading": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0039/reading.json",
+    "sha256": "1a92266c2247d526412089e5a5582f3f30f910148bf110de05107887b241aeff",
+    "bytes": 90917
+  },
+  "native_manifest_sha256": "911867ce0407f01d8e28b5ced877aaf69435ef351d77decd583268f42a7c81dc",
+  "independent_matching_files": 174,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "7b671ef0b36e880444f410405815f1a438d5b0b960c749376dab20897f3d7979",
+    "bytes": 24043
+  }
+}

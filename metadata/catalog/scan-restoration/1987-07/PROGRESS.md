@@ -453,3 +453,7 @@ Checked the four sections on transformations against the printed pages, includin
 ## MSX 탁상 메모철, listing transcription on pages 218–224
 
 Transcribed the 368 numbered lines of MEMO.LIB and 679 numbered lines of MEMO.PAS. The [listing receipt](0039-printed-pascal.json) locates each of the fourteen panels on the original pages. The margin on page 219 explains the editorial line numbers and how to enter wrapped lines. Menu padding is approximate. The prose, diagrams, screen examples and independent article builds remain pending.
+
+## 터보 메모철, pages 212–224
+
+Restored 박기홍’s guide, the thirteen diagrams and screen or printer examples, the margin note and both Pascal listings. Checked the exported download against all 1,047 numbered lines. The [article receipt](0039.json) records a match across 174 files in two independent exports.
