@@ -11,3 +11,7 @@ Reviewed the date, price, Hangul code features and cover teasers. The inside fac
 ## Printed contents on page 9
 
 Matched all 44 catalog entries to their printed regions. The 31 article starting pages agree with the catalog. The other 13 entries are headings with links to their articles. The printed contents lists the classifieds before the bulletin, although the bulletin appears first in the volume. [Contents receipt](contents-page.json) · [Heading receipts](headings.json)
+
+## 신간안내, printed page 143
+
+Transcribed the department introduction and all three book reviews, with each cover, credit, publisher and price linked to the scan. The [article receipt](0014.json) records a match across 59 files in two independent exports.
