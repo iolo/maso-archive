@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-09/packages/whole-issue/0048.json",
+    "sha256": "9250f7f5d40e12b377965abc09ff21c3a30988cad3aace6c2c403df177b6d923",
+    "bytes": 19554
+  },
+  "title": "매킨토시가 다가온다",
+  "toc_entry_id": "maso-1987-09-toc-0048",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0048/map.json",
+    "sha256": "f08a52c5a53c10c9e54f9f5ea7e1389fbeae10dd641f374a3d109ef21f2bbff1",
+    "bytes": 13958
+  },
+  "reading": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0048/reading.json",
+    "sha256": "b3ac2a0faec369673b376d729766312e0f28ab56c3e54091394f1e4e3a73762d",
+    "bytes": 31948
+  },
+  "native_manifest_sha256": "12fe0914eef15cc8158c31bee4d75baf780081d0a54db0b2eacedfa604f0f9b3",
+  "independent_matching_files": 85
+}
