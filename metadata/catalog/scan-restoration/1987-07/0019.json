@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-07/packages/whole-issue/0019.json",
+    "sha256": "7564b14724a7bd7201496ce193c7653926736cc79473966f3e1fda52d5c99935",
+    "bytes": 107121
+  },
+  "title": "쉬운 MS-DOS(12) : 배치파일 II",
+  "toc_entry_id": "maso-1987-07-toc-0019",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0019/map.json",
+    "sha256": "435b7d11a7b126073ad44825fabe04d979cb75cccc51ac885752b31c6b467a0f",
+    "bytes": 54896
+  },
+  "reading": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0019/reading.json",
+    "sha256": "b777b42d0614085ab9ece1a0e7245599b0a57fc872a6ba08786e07914df8752f",
+    "bytes": 63029
+  },
+  "native_manifest_sha256": "04fdcc86d16bb854266bbe6a0a14b1c3e6cc4d5b9fdb6de911d9ab9b144c964c",
+  "independent_matching_files": 477,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "0dee24135adcadfb23aacdecfce1eaa5b3f4c0a4c913ad1fc1c8cef1c5bff949",
+    "bytes": 3779
+  }
+}

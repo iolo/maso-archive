@@ -257,3 +257,7 @@ Read the right half of the HOST spread, including the Apple-compatible system, t
 ## 어려운 MS-DOS(3) : 도스의 정보창고, pages 132–135
 
 Restored the environment-variable lesson, its two-page MV.BAT sidebar, configuration snippets and shell output. The RAM disk assignment prints a drive letter without a colon. The separately catalogued back-issue advertisement has its own map exclusion. The [article receipt](0020.json) records a match across 261 files in two independent exports.
+
+## 쉬운 MS-DOS(12) : 배치파일 II, pages 126–131
+
+Reviewed both tables and the FIND, SHIFT and FOR examples, including the worked execution traces. Recorded the differing names in the third trace and apparent omissions in the Arch1, For1 and Review listings. Commands and output are preserved as printed text. The [article receipt](0019.json) records a match across 477 files in two independent exports.
