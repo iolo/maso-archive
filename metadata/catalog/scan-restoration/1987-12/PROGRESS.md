@@ -223,3 +223,7 @@ Restored the Xebec HDD and G7 multifunction-card advertisement, including both m
 ## Supplementary material on page 184
 
 Restored the BYTE software-house and LIFE computer advertisements, including the XT and AT comparison and dealer details. [Page receipt](unlisted-184.json)
+
+## Supplementary material on page 187
+
+Restored the computer academy’s regular, office-automation and winter course schedules. The special classes begin on December 21 and January 6. [Page receipt](unlisted-187.json)
