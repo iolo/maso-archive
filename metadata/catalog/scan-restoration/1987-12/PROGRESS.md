@@ -379,3 +379,7 @@ Restored the overseas technology news, including the final Apple and Motorola re
 ## Supplementary material on page 193
 
 Restored both computer specification tables, with AT and XT prices of 2,200,000 and 950,000 won, and the service and peripheral offers. [Page receipt](unlisted-193.json)
+
+## Supplementary material on page 231
+
+Restored Harim Electronics’ wholesale offer, hiring notice and service and dealer directory. The small dealer text and telephone digits remain available in the scan for review. [Page receipt](unlisted-231.json)
