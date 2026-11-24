@@ -239,3 +239,7 @@ Restored the FABS/GWBASIC feature, both listings, error table, sample data and t
 ## Supplementary material on page 1
 
 Restored the sideways SAS Hangul card advertisement. The comparison table gives Korean and English character rates for SCREEN0, SCREEN9 and the SAS card. [Page receipt](unlisted-001.json)
+
+## Supplementary material on page 2
+
+Restored the Gem Power advertisement, the machine specification and the Seoul and regional dealer listings. [Page receipt](unlisted-002.json)
