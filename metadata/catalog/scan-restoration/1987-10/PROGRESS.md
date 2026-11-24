@@ -195,3 +195,7 @@ Restored four diagrams, the disassemblies of OUT, POKE, SOUND, LOCATE and WAIT, 
 ## APPLE=MSX, printed pages 44–47
 
 Restored the two-wire diagram, six usage rows, BASIC example and five assembler listings. All 116 bytes of the Merlin transmitter agree with the stated save length. The two MSX receivers print identical 41-byte input routines in different assembler formats. The [article receipt](0007.json) records a match across 167 files in two independent exports.
+
+## Advertisements on pages 51, 107, 132, 144, 169–170 and 219
+
+Restored both advertisements beside the article on page 51 and all six standalone advertising pages. The October sale coupon is separately mapped on page 144. The Samsung customer centre on page 169 includes its hours and location map. Page 219 preserves both dBASE correspondence courses and the separate MS-DOS handbook offer. [RAM disk](unlisted-051.json) · [Sale coupon](unlisted-144.json) · [Samsung customer centre](unlisted-169.json) · [Correspondence courses](unlisted-219.json)
