@@ -251,3 +251,7 @@ Read the second half of the LIBTEK spread. Verified the software club fee, 2.5-m
 ## Supplementary material on page 171
 
 Preserved the Harim dealer directory and the November recruitment box with its November 10 deadline. [Page receipt](unlisted-171.json)
+
+## Supplementary material on page 205
+
+Restored the separate MS-DOS handbook offer below the graphics listing, including the book credits, price and new publisher contact. [Page receipt](unlisted-205.json)
