@@ -1,5 +1,9 @@
 # Progress
 
+## 2026-11-25 — Local volunteer build with all restored sources
+
+Built and verified `dist/reading-room-volunteer/` for local review. Its 5,059 records include 5,051 texts and 4,197 listings. The scan page browser includes 960 supplementary readings and all 5,822 supplied source images across the 23 scan volumes. Verified all 415,784 files in the data inventory, including the manifest. Browser checks covered each source collection, separate March 1984 PDF and JPEG article routes, a JPEG review region and the December 1987 unlisted Apple LIST feature. [Local build receipt](metadata/catalog/reading-room-volunteer-2026-11-25-local.json) · [Build guide](docs/READING-ROOM.md)
+
 ## 2026-11-25 — Combined volunteer reader catalog and page browser
 
 Added all 889 selected JPEG article packages to the CD/PDF catalog and matched all 5,059 resulting source records against their archive identities. March 1984’s two editions have separate review routes, region images and notes. The page browser exposes the covers, full pages and supplementary readings from each scan volume. Browser checks opened all five source types and the December 1987 Apple LIST supplement. The reader test suites passed 83 Python tests and 31 web tests, with three fixture-dependent Python tests skipped. [Local build guide](docs/READING-ROOM.md)

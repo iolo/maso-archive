@@ -1,0 +1,43 @@
+{
+  "build": "reading-room-volunteer-2026-11-25-local",
+  "output": "dist/reading-room-volunteer",
+  "selection": [
+    "metadata/catalog/reading-room-volunteer.json",
+    "metadata/catalog/reading-room-jpeg-volumes.json"
+  ],
+  "recordsBySource": {
+    "cd1": 1088,
+    "cd2": 1330,
+    "cd3": 968,
+    "pdf": 784,
+    "jpeg": 889
+  },
+  "pdfVolumes": 21,
+  "jpegVolumes": 23,
+  "counts": {
+    "issues": 176,
+    "tocEntries": 7110,
+    "articles": 5059,
+    "texts": 5051,
+    "listings": 4197,
+    "mediaRecords": 22820,
+    "covers": 173,
+    "coverAssets": 145
+  },
+  "jpegSourceImages": 5822,
+  "jpegSupplementaryTranscriptions": 960,
+  "inventoryFilesIncludingDataManifest": 415784,
+  "dataManifestSha256": "8392096aa6b31cfab2751049e4f8303e522ef2b38f93f5f9aba04028dfdc3476",
+  "appIndexSha256": "dde4c628438c23a2deb9345fae40719fe9ac5d3bc78d5362b69a8db3f7d1a2d0",
+  "verification": [
+    "Matched archive CD article identities and every PDF and JPEG article manifest to the reader.",
+    "Validated the full static inventory, issue and search links, article text, media, original page images and downloads.",
+    "Opened both March 1984 editions and a JPEG evidence region in a local browser, along with records from all three CDs and the December 1987 supplementary page selector.",
+    "Checked HTTP article and text responses for all five sources and both March edition images."
+  ],
+  "automatedTests": {
+    "pythonPassed": 83,
+    "pythonSkipped": 3,
+    "webPassed": 31
+  }
+}
