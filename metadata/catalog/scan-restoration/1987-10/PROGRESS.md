@@ -75,3 +75,7 @@ Restored both faces of the bank giro slip and the book and subscription mailer. 
 ## 디버깅 룸·게시판, printed page 166
 
 Restored eight corrections to the August and September volumes, including both printed code corrections, and four bulletin notices. The last notice gives the September 5 relocation date and the new telephone number. The [article receipt](0030.json) records a match across 86 files in two independent exports.
+
+## 정기 구독자 서비스 안내, printed pages 238–239
+
+Restored both headlines across the gutter, the photograph, the Apple, MSX and IBM PC disk plans and the allocation terms for the fourth-anniversary offer. The publisher expected roughly 400 disks to remain for new subscribers. The [article receipt](0032.json) records a match across 81 files in two independent exports.
