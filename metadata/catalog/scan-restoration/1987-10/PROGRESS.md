@@ -179,3 +179,7 @@ Restored all six teaching figures, including the four-stage flowcharts, the arit
 ## 자료구조와 알고리즘(3) : 큐의 구조와 응용, printed pages 56–61
 
 Restored the queue lesson, all seven figures, six worked city-search queue states and the Turbo Pascal listing. The city map preserves all fourteen links and the printed array formulas retain the difference between MAXQ and MAQ. The [article receipt](0013.json) records a match across 366 files in two independent exports.
+
+## Advertisements on pages 1–3, 7, 17–19 and 43
+
+Read the clockwise Trigem advertisement and checked its October dealer strip. The ITTC spread preserves the November and December course schedule and all fourteen founding institutions. The remaining pages cover the D-Link network card, the Medusa ROM writer, both pages of the Libtek catalogue and the Micro Computer Systems price table. [Trigem](unlisted-001.json) · [Course schedule](unlisted-002.json) · [Libtek spread](unlisted-018.json) · [Accounting software table](unlisted-043.json)
