@@ -7,3 +7,7 @@ Checked the SHA-256 hash and dimensions of every supplied reference image. The f
 ## Four cover faces
 
 Reviewed the date, price, Hangul code features and cover teasers. The inside faces advertise SKC diskettes and DACOM’s DNS service. The outside back shows Samsung’s SPC-1500 at 399,000 won alongside the November spine. Two independent cover builds matched across all 11 files. [Cover receipt](covers.json)
+
+## Printed contents on page 9
+
+Matched all 44 catalog entries to their printed regions. The 31 article starting pages agree with the catalog. The other 13 entries are headings with links to their articles. The printed contents lists the classifieds before the bulletin, although the bulletin appears first in the volume. [Contents receipt](contents-page.json) · [Heading receipts](headings.json)
