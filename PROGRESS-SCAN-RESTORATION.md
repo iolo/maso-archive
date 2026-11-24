@@ -4,7 +4,9 @@ Updated 2026-11-24. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 ## July 1987 scan volume
 
-The source inventory pass verified all 246 retained JPEGs and reconciled the 244 images in reading order with the two alternative advertisement scans. Four wide foldouts and the corrected early page order require attention during article mapping. The volume restoration is in progress. [July restoration log](metadata/catalog/scan-restoration/1987-07/PROGRESS.md)
+The July 1987 volume restoration is in progress. The inventory accounts for 240 numbered scans, four cover faces and two alternative advertisement scans. The cover and printed contents passes are finished. A survey of every numbered scan located bodies for 40 of the 41 paginated contents entries. [Source location survey](metadata/catalog/scan-restoration/1987-07/source-location-survey.json)
+
+Twenty article packages have matched in independent builds. Eighteen are readable. The article listed on page 239 survives only in the contents, and the disk utility on pages 119–121 has a misprinted listing that reproduces all 864 bytes of the music program on pages 117–118. Both articles have partial records. Fifteen supplementary records are verified. The remaining 21 articles, further supplementary pages and the whole-volume build are pending. [July restoration log](metadata/catalog/scan-restoration/1987-07/PROGRESS.md)
 
 ## June 1987 scan volume
 
