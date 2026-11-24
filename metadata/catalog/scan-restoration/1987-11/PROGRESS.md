@@ -307,3 +307,7 @@ Read the November seasonal headline, installment terms, 690,000-won XT offer, CR
 ## Supplementary material on page 234
 
 Read the Apple software catalogue by year, with separate education, games and utility tables. Its continuation on page 235 carries the first-half 1987 additions. [Page receipt](unlisted-234.json)
+
+## Supplementary material on page 235
+
+Reviewed the Apple, MSX and IBM-PC catalogue columns, the November Hangul converter and the new Jongno Books sales notice. The current payment number and package descriptions are transcribed from this page. [Page receipt](unlisted-235.json)
