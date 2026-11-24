@@ -1,0 +1,72 @@
+{
+  "article": {
+    "path": "archive/scans/1987-08/packages/whole-issue/0014.json",
+    "sha256": "ac5e1f3be233d1f9824477fa74d181eb182586bce97ff134642e36734456a451",
+    "bytes": 29960
+  },
+  "title": "그래픽 컨버터",
+  "toc_entry_id": "maso-1987-08-toc-0014",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0014/map.json",
+    "sha256": "9db7ba91cb43e5e9fd8f4c7b66677a39e52bd67732a7b166b218afdc8c2adc1b",
+    "bytes": 19587
+  },
+  "reading": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0014/reading.json",
+    "sha256": "9629949428a1eb232f1eac36338803879b51d7058006d7b51fa9aa188ab0dca7",
+    "bytes": 53160
+  },
+  "native_manifest_sha256": "bfb0920aa43d6533f953a5d93c04539739cb71d4b712d0b0c9f8ef67a2dd782a",
+  "independent_matching_files": 127,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "0fd58ffe6d1f489b3b277c65c3a0c7500bde054323c62df9b51cf2a9814c033d",
+    "bytes": 8133
+  },
+  "listing_checks": {
+    "numbered_lines": 233,
+    "first_line": 0,
+    "last_line": 6120,
+    "branch_references": 45,
+    "distinct_destinations": [
+      400,
+      490,
+      510,
+      670,
+      1000,
+      1390,
+      1500,
+      2000,
+      2120,
+      2170,
+      2200,
+      3000,
+      3050,
+      3100,
+      4000,
+      5000,
+      5070,
+      6000,
+      6100
+    ],
+    "menu_targets": [
+      1000,
+      2000,
+      3000,
+      4000,
+      5000,
+      6000,
+      670
+    ],
+    "tone_characters": "B*?+-. ",
+    "figures": 6,
+    "checksum_scope": "Printed prefixes transcribed. Identical statements have consistent prefixes. The original checksum algorithm was not independently reproduced.",
+    "source_notes": [
+      "Lines 1280 and 1420 have THEN clipped at the right edge. The final letter follows from Applesoft syntax.",
+      "Page 131 specifies Control-V between the quotes in line 1090.",
+      "The line 530 prefix is a single slashed zero."
+    ]
+  }
+}

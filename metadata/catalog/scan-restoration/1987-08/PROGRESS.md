@@ -473,3 +473,7 @@ Restored two Z80 examples and all five toolkit panels. Checked 26 exported symbo
 ## MSX 구조화 베이직 MSTB, printed pages 122–129
 
 Restored eight BASIC examples, thirteen error codes and the 2,977-byte monitor listing. Two independent sets of printed character samples yield the same six columns of hex. All 373 row checksums pass. An overprinted suffix after the value of PI on page 124 is marked for volunteer review. The [article receipt](0013.json) records a match across 206 files in two independent exports.
+
+## 그래픽 컨버터, printed pages 130–136
+
+Restored the six figures and the 233-line Applesoft graphics converter. All seven menu entries and every numeric branch resolve. The line 1090 Control-V instruction and the clipped THEN keywords are recorded for review. The [article receipt](0014.json) records a match across 127 files in two independent exports.
