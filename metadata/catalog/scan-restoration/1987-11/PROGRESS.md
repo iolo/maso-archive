@@ -283,3 +283,7 @@ Restored all five Videx listings, 22 numbered command descriptions, the control-
 ## Supplementary material on page 102
 
 Read the publisher’s new Seocho-dong address and phone number, plus its continuing postal box and two payment references. [Page receipt](unlisted-102.json)
+
+## Supplementary material on page 31
+
+Checked the two board photographs and the November copy for interface development, business programming and three language courses. [Page receipt](unlisted-031.json)
