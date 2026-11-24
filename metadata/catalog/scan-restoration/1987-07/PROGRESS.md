@@ -305,3 +305,7 @@ Checked the certification tracks, six eligibility groups, course durations, open
 ## 미성전자 · APPLE 파스칼 GOLD, page 162
 
 Read the used-computer and repair advertisement above the Pascal textbook panel. Both businesses have separate source regions and contact details. The [supplementary receipt](unlisted-162.json) pins the transcription and original scan.
+
+## 자료 : 정보교환용 부호, pages 66–71 and foldout 89
+
+Transcribed the March 1987 revision as printed, including the symbol names and positions, the 40 line-drawing characters, the 32 rows of Table 10 and the seven-bit Hangul table. The full-resolution GoldStar character-ROM chart is linked with coordinate samples for punctuation, Hangul letters, syllables and Hanja. Its remaining cells await individual transcription. The shopping index sharing the foldout belongs to the separate shopping guide. The [article receipt](0009.json) records a match across 162 files in two independent exports.

@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-07/packages/whole-issue/0009.json",
+    "sha256": "72f6da651a787df74afbe902f5efc40ed139ca99a9e01981247879ab5ec7a0e1",
+    "bytes": 38516
+  },
+  "title": "자료 : 정보교환용 부호",
+  "toc_entry_id": "maso-1987-07-toc-0009",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0009/map.json",
+    "sha256": "b972681a6b2f0efb3b162254a30b20030a6c2ec0e73471859d9b8af6a85d192b",
+    "bytes": 21135
+  },
+  "reading": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0009/reading.json",
+    "sha256": "a1b3fa60a2beaad6a4aab4cace75d60beb6ac055ab523e8cf338ea74f25aab52",
+    "bytes": 47978
+  },
+  "native_manifest_sha256": "2a9c12e781d9267040e9ab0f701887ab03209023c3b8d3913df1eef28e2022d6",
+  "independent_matching_files": 162
+}
