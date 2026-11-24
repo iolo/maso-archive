@@ -119,3 +119,7 @@ Read the back-volume stock notice, its directions to the two article indexes and
 ## 해외뉴스, printed pages 137–141
 
 Restored all 14 international software and hardware reports and the spreadsheet comparison illustration, including every branch caption. The [article receipt](0013.json) records a match across 201 files in two independent exports.
+
+## Supplementary material on page 141
+
+Restored the Soyee relocation notice, including the annotated map and office contact details. [Page receipt](unlisted-141.json)
