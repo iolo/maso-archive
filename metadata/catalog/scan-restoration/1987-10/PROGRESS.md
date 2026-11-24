@@ -55,3 +55,7 @@ Restored the September answer, the October question and its Nashua diskette priz
 ## 애독자 설문지, printed pages 175–176
 
 Restored both sides of the reader postcard, including the 15 winner entries, October 20 deadline, postal and fold instructions, and all 41 questionnaire choices. The [article receipt](0034.json) records a match across 105 files in two independent exports.
+
+## 컴퓨터 관련학과, printed page 167
+
+Transcribed the guidance for applicants and all five rows of the university department comparison. The three columns retain the curricula, career paths and institution lists in printed order. The [article receipt](0046.json) records a match across 52 files in two independent exports.

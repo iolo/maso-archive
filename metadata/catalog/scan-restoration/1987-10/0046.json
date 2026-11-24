@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-10/packages/whole-issue/0046.json",
+    "sha256": "701260e2e4c180cc298bd9d6a6ffa4a9711dfab501ac0bbac1599c146b4732f2",
+    "bytes": 11441
+  },
+  "title": "컴퓨터 관련학과",
+  "toc_entry_id": "maso-1987-10-toc-0046",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0046/map.json",
+    "sha256": "cc20f297f5a9e52e78072cd2ce234f842659f08c5fd0495e0588917432dcc24d",
+    "bytes": 6952
+  },
+  "reading": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0046/reading.json",
+    "sha256": "2db5899bc4ee7872e4adb1cdc3b8203b02ca6adb191fb96c68b392d1313e93cd",
+    "bytes": 12794
+  },
+  "native_manifest_sha256": "305c67512d3ae8c3dde6f63070c0c6e60c2d520d4138774c85298e8cd83a3d4f",
+  "independent_matching_files": 52
+}
