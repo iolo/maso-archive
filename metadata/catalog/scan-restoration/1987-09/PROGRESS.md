@@ -191,3 +191,7 @@ Verified the four software package names, the five additional Hangul syllables, 
 ## 디버깅 룸·게시판, printed pages 159–160
 
 Restored the August errata, the subscriber bulletin and all 699 bytes of the corrected hardcopy listing. All 88 printed row checksums, 40 column checksums and five block totals agree. September changes 430 bytes from the August dump and matches all 695 defined bytes in the August assembly listing. The [article receipt](0040.json) records a match across 78 files in two independent exports.
+
+## Advertisements below the corrections and bulletin, printed pages 159–160
+
+Restored the publisher’s back-volume stock and ordering notice on [page 159](unlisted-159.json) and the Misung Electronics sale and repair advertisement on [page 160](unlisted-160.json). The evidence records pin both original pages and the transcribed regions.
