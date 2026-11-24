@@ -27,3 +27,7 @@ Preserved the printed title, page 129 reference and cover corroboration. The cha
 ## 애독자 설문지, printed pages 9, 17 and 190
 
 Preserved the title and page reference, mailing terms and the editorial’s description of the missing reader form. The [article receipt](0019.json) records a match across 20 files in two independent exports.
+
+## 애독자 퀴즈, printed page 190
+
+Transcribed the previous answer and its two counts, December question and hint, and mapped the prize photograph. The [article receipt](0018.json) records a match across 21 files in two independent exports.
