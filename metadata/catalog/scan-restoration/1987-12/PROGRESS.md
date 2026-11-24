@@ -367,3 +367,7 @@ Restored the Hope-16000S advertisement, its national development project claim, 
 ## Supplementary material on page 189
 
 Restored the Brother Apple Hangul board and the Hosan IBM PC Myeongjo card, their advertised prices, software support and dealer details. [Page receipt](unlisted-189.json)
+
+## Supplementary material on page 237
+
+Restored the IBM PC and MSX disk 3 catalogs. All 25 regions match the November printing, including the November date that remains in the December scan footer. [Page receipt](unlisted-237.json)
