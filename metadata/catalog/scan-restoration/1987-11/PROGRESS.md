@@ -135,3 +135,7 @@ Restored the Zemina MSX accessory price list and the Miseong repair shop adverti
 ## Supplementary material on page 142
 
 Checked all 20 entries in the Seongandang computer book catalogue, including prices and the order line. [Page receipt](unlisted-142.json)
+
+## Supplementary material on page 152
+
+Restored the Brother Computer exchange terms, bundled equipment and shop details. [Page receipt](unlisted-152.json)
