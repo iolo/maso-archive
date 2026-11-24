@@ -39,3 +39,7 @@ Restored both sides of the reader survey, including its October results, Novembe
 ## Supplementary material on page 158
 
 Transcribed the separate reader-survey editorial beneath the quiz, including the editors’ account of printing problems and the readers’ average score of 81.2. [Page receipt](unlisted-158.json)
+
+## Supplementary material on page 177
+
+Transcribed the unlisted computer-diary column and the adjacent Apple 256K RAM disk advertisement. The prices are 3,500 won for the diary and 85,000 won for the RAM disk with its system diskette. [Page receipt](unlisted-177.json)
