@@ -323,3 +323,7 @@ Transcribed the MEDUSA EPROM programmer’s twelve features, compatible devices,
 ## 읽을거리 : 프린터 신기술, printed pages 99–104
 
 Restored 프린터도 컬러시대 선언 under its catalog title. The article covers six color printing technologies, dither patterns, printhead efficiency and strip-buffer page printing. Six illustration regions preserve the original Korean labels, chart scales and buffer direction. The article cites the dither figure as Figure 4, while the printed caption says Figure 1. The [article receipt](0009.json) records a match across 198 files in two independent exports.
+
+## Supplementary material on page 96
+
+Read the order instructions and address under the AT specifications. The publisher identifies the November 1986 supplement and February 1987 volume as indexes for ordering back volumes. [Page receipt](unlisted-096.json)
