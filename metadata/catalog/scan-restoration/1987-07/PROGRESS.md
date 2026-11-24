@@ -121,3 +121,7 @@ Matched the banner and showroom illustration to the left half on page 4. Read th
 ## TIME after TIME after TIME, page 6
 
 Read the MV/15000 upgrade claim, both benchmark chart legends and the 1986 Computerworld attribution. The [supplementary receipt](unlisted-006.json) pins the transcription and original scan.
+
+## TURBO/XT, AT 글방컴퓨터 新製品, page 7
+
+Read all four GBM model panels, their individual specifications, the free AutoCAD seminar and all eight July software announcements. The [supplementary receipt](unlisted-007.json) pins the transcription and original scan.
