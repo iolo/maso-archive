@@ -329,3 +329,7 @@ Restored the magazine’s separate editorial explanation of how the Apple, MSX a
 ## 실전 MSX(14) : 인터프리터로의 접근(6), pages 42–49
 
 Transcribed 정찬용’s LIST analysis with the flowchart, three ROM subroutines, checksum utility, symbols and separate 320-byte dump. All 40 printed dump checksums and 30 internal branches or calls in the 242-line assembly listing checked out. The lower panels on pages 46, 47 and 49 have separate supplementary records. The [article receipt](0005.json) records a match across 166 files in two independent exports.
+
+## 소프트웨어 하우스 탄생 · 명조체 한글카드, page 72
+
+Read the BYTE software-house opening above the Hosan card advertisement and checked the additional Hangul glyph and highlight claims in the July panel. The [supplementary receipt](unlisted-072.json) pins the transcription and original scan.
