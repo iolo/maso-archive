@@ -343,3 +343,7 @@ Read the pencil-shaped contributor invitation beside the compiler address table.
 ## Supplementary material on page 79
 
 Read the publisher’s new address, postal box, giro number and account below the Hangul standards continuation. [Page receipt](unlisted-079.json)
+
+## Supplementary material on page 89
+
+Read the BEST-XT and BEST-AT advertisement beneath the Pioneer optical-disc photograph and flagged the stylized vendor name for review. [Page receipt](unlisted-089.json)
