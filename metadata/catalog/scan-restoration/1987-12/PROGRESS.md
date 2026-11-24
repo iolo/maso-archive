@@ -255,3 +255,7 @@ Restored the first half of the Soft Village winter sale, its CPC-300 and HART of
 ## Supplementary material on page 5
 
 Restored the facing winter-sale page, its Royal and HOST system prices, installment terms, membership offer and six branch maps. [Page receipt](unlisted-005.json)
+
+## Supplementary material on page 10
+
+Restored the first half of the Royal Computer spread, including the three store services and both showroom maps. [Page receipt](unlisted-010.json)
