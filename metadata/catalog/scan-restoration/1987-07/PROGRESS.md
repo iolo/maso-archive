@@ -397,3 +397,7 @@ Read the headline and visible software boxes in the toy railway illustration. Th
 ## 여름방학맞이 대특매 — 종로서적사무기기상사, page 21
 
 Checked the standard and sale price columns against the July scan, including the two Daewoo and two Samsung configurations, and read the shop map and extension. The [supplementary receipt](unlisted-021.json) pins the transcription and original scan.
+
+## 20만원대의 24pin 프린터 금성프린터 PT-80T, page 22
+
+Read the five printed specifications, including the optional Hanja feature, character counts per line and the four body colours. Located the product photograph, sleeping-cat illustration and sales contacts. The [supplementary receipt](unlisted-022.json) pins the transcription and original scan.
