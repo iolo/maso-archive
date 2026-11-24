@@ -247,3 +247,7 @@ Read the first half of the LIBTEK spread. Verified all three PC/AT prices, the G
 ## Supplementary material on page 19
 
 Read the second half of the LIBTEK spread. Verified the software club fee, 2.5-megabit network card specifications, CPU card and keyboard offers, including the printed 40HB drive label. [Page receipt](unlisted-019.json)
+
+## Supplementary material on page 171
+
+Preserved the Harim dealer directory and the November recruitment box with its November 10 deadline. [Page receipt](unlisted-171.json)
