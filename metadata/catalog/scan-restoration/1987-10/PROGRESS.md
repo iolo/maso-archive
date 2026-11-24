@@ -131,3 +131,7 @@ Restored four signed letters and their editorial replies, including the November
 ## QA, printed pages 164–165
 
 Restored five reader questions and answers about MSX languages, debugger compatibility, disk formats, Apple CP/M text display and ProDOS booting. Joined the interrupted COPY II PLUS title across two columns. The [article receipt](0029.json) records a match across 124 files in two independent exports.
+
+## GLOBAL Computer advertisement on page 165
+
+The GLOBAL-DLX and GLOBAL-16 specifications, photograph, service and installment offers, and Seoul phone number are recorded separately beneath Q&A. [Advertisement receipt](unlisted-165.json)
