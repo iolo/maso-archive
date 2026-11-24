@@ -199,3 +199,7 @@ Restored the publisher’s back-volume stock and ordering notice on [page 159](u
 ## 복덕방, printed pages 161–163
 
 Restored all 39 boxed reader notices, the submission instructions and the used-equipment price guide. Followed offers and contact lines across column and page breaks. The two KDS advertisements have separate supplementary records. The [article receipt](0041.json) records a match across 140 files in two independent exports.
+
+## KDS advertisements, printed pages 162–163
+
+Transcribed the two advertisements beside the classifieds. Preserved the different printed room numbers, 1005 on [page 162](unlisted-162.json) and 505 on [page 163](unlisted-163.json). Two faint map labels on page 163 remain open for volunteer review.
