@@ -31,3 +31,7 @@ Restored the two printed references to this column as a partial article. The MAE
 ## 새로운 삼보 한글 NKP, printed page 154
 
 Restored the complete NKP report below the overseas news. The two command equivalents, printer spooler changes and word-wrap caveat are preserved. The [article receipt](0044.json) records a match across 33 files in two independent exports.
+
+## 늘어나는 MSX 주변기기들, printed page 158
+
+Restored the survey of MSX peripherals and the forthcoming Hangul speech cartridge. The Misung Electronics advertisement below has its own page disposition. The [article receipt](0045.json) records a match across 24 files in two independent exports.

@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-10/packages/whole-issue/0045.json",
+    "sha256": "96cee7ffcb7759f7075dd501860b2e54662e0d34845eb5bbc07aa342bc0dbe7f",
+    "bytes": 5200
+  },
+  "title": "늘어나는 MSX 주변기기들",
+  "toc_entry_id": "maso-1987-10-toc-0045",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0045/map.json",
+    "sha256": "5955d13d5077e4ccbbb3aab0cf11fc3cf5a15c51f47992aae0d0a8d61b76692a",
+    "bytes": 3520
+  },
+  "reading": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0045/reading.json",
+    "sha256": "81a67ae819c486c75a1f514280e938a45346275b7c4757d8a7c5c17145879ba9",
+    "bytes": 3927
+  },
+  "native_manifest_sha256": "acf3348f7cd0660f660abeae80121d494dca33330a907c7a6922acf6eff0e536",
+  "independent_matching_files": 24
+}
