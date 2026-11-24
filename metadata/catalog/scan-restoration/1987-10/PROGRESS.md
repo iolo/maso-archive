@@ -51,3 +51,7 @@ Restored the graphic design school report, its illustration, teaching software, 
 ## 애독자 퀴즈, printed page 174
 
 Restored the September answer, the October question and its Nashua diskette prize photograph. The separately titled editorial below the quiz is recorded as supplementary material. The [article receipt](0033.json) records a match across 21 files in two independent exports.
+
+## 애독자 설문지, printed pages 175–176
+
+Restored both sides of the reader postcard, including the 15 winner entries, October 20 deadline, postal and fold instructions, and all 41 questionnaire choices. The [article receipt](0034.json) records a match across 105 files in two independent exports.
