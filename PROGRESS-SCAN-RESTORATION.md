@@ -4,7 +4,9 @@ Updated 2026-11-24. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 ## September 1987 scan volume
 
-The source survey accounts for 244 numbered scans and four cover faces. All 43 listed articles have been located, and 41 have individually verified exports. The remaining 13 catalog entries are section headings. Two articles omitted from the printed contents have also been transcribed, on page 32 and pages 82–85. Cover-to-cover restoration is in progress. [Source survey](metadata/catalog/scan-restoration/1987-09/source-location-survey.json) · [September restoration log](metadata/catalog/scan-restoration/1987-09/PROGRESS.md)
+The source survey accounts for 244 numbered scans and four cover faces. All 43 listed articles have been located, and 42 have individually verified exports. The remaining 13 catalog entries are section headings. Two articles omitted from the printed contents have also been transcribed, on page 32 and pages 82–85. Cover-to-cover restoration is in progress. [Source survey](metadata/catalog/scan-restoration/1987-09/source-location-survey.json) · [September restoration log](metadata/catalog/scan-restoration/1987-09/PROGRESS.md)
+
+The Videx article on pages 198–207 includes all ten listings, including the graphics library and five Pascal demonstrations. [Videx article receipt](metadata/catalog/scan-restoration/1987-09/0025.json)
 
 The Korean Forth article on pages 178–189 includes both glossaries, the original Korean commands and the stack trace for summing 1 through 10. [Forth article receipt](metadata/catalog/scan-restoration/1987-09/0022.json)
 
