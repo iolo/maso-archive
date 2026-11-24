@@ -139,3 +139,7 @@ The GLOBAL-DLX and GLOBAL-16 specifications, photograph, service and installment
 ## 신제품 안내, printed pages 149–151
 
 Restored seven product announcements, six product photographs and four specifications tables. The paired TriGem models share most specifications and differ in chassis size and slot count. The [article receipt](0024.json) records a match across 162 files in two independent exports.
+
+## Life Computer System recruitment on page 151
+
+Restored the sales vacancy printed beside the Symbolics 3600 announcement, including the requested introduction, workplace and telephone. [Notice receipt](unlisted-151.json)

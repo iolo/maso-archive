@@ -1,0 +1,13 @@
+{
+  "volume": "1987-10",
+  "source_page": {
+    "path": "archive/scans/1987-10/pages/page-151.jpg",
+    "sha256": "02bd448e40f1ae35c59c193e54a052e397a5f8bdad77a0705fef3558ac0910db",
+    "bytes": 8651443
+  },
+  "evidence": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/unlisted/folio-151.json",
+    "sha256": "0ee7e6362294fafeab5935edfd5b30716c163910332a5e7bffedd0343d3bd4ce",
+    "bytes": 2291
+  }
+}
