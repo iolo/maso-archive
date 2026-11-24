@@ -469,3 +469,18 @@ Restored 백원장’s explanations, indexing tables, B+tree diagrams, three sam
 ## July 1987 volume assembly
 
 All 49 contents entries resolve to 41 articles and eight department headings. The ledger accounts for 194 numbered scans used by article packages, 46 other numbered scans, four cover faces and two unsequenced alternatives. The export selection includes the printed contents and 64 supplementary transcriptions. Source ownership agrees with the page survey. [Assembly receipt](volume-assembly.json)
+
+## July 1987 cover-to-cover verification
+
+Two independent builds of the supplied volume matched across all 6,303 files, including the manifest. The second build used 41 independently materialized article packages and a rebuilt cover set. The standalone check could access only the export and the installed schemas. All 20 downloadable listings matched the reviewed article text, and all 89 image-restoration regression tests passed. [Volume receipt](../1987-07-whole-issue.json)
+
+The volume contains 35 readable articles and six partial articles. The character-ROM chart on foldout 89 retains its full image and selected cell readings. The disk utility on pages 119–121 prints the music listing, and the MSX loader prints 84 bytes for 86 iterations. The article on page 239 survives only as a contents entry. The Apple bug article and the 보석글 Ⅱ sidebar have identified transcription omissions. Source pages, crop coordinates and review notes remain available for all six. [Chart](0009.json) · [Disk utility](0013.json) · [MSX loader](0017.json) · [Contents entry](0045.json) · [Apple article](0007.json) · [Sidebar](0043.json)
+
+The following commands reproduce the July export from the repository root with a fresh output directory under `work/`.
+
+```sh
+export PYTHONPATH=.:src
+.venv/bin/python -m tools.pdf_restore.page_issue archive/scans/1987-07/packages/issue/selection.json
+.venv/bin/python -m tools.pdf_restore.image_issue --recipe archive/scans/1987-07/packages/issue/recipe.json --output work/scan-restoration/1987-07-check
+.venv/bin/python -m tools.pdf_restore.image_issue --check --output work/scan-restoration/1987-07-check
+```

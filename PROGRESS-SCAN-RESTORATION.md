@@ -4,9 +4,9 @@ Updated 2026-11-24. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 ## July 1987 scan volume
 
-The July 1987 volume restoration is in progress. The inventory accounts for 240 numbered scans, four cover faces and two alternative advertisement scans. The cover and printed contents passes are finished. A survey of every numbered scan located bodies for 40 of the 41 paginated contents entries. [Source location survey](metadata/catalog/scan-restoration/1987-07/source-location-survey.json)
+Restoration of the supplied July 1987 volume is complete from front cover to back cover. The 49 contents entries resolve to 41 articles and eight headings. The export accounts for all 240 numbered scans, four cover faces and two alternative scans outside the reading sequence. It includes the printed contents and 64 supplementary transcriptions. Thirty-five articles are readable and six are partial. The body of 유럽에서 본 컴퓨터 이용, listed on page 239, could not be located. The article receipts identify the other gaps and preserve their source pages for volunteer review. [July restoration log](metadata/catalog/scan-restoration/1987-07/PROGRESS.md)
 
-Independent article builds matched for all 41 July 1987 article packages. Of these, 35 are readable and six are partial. The final two articles cover the MSX memo program on pages 212–224 and the database toolbox on pages 226–237. The volume ledger accounts for every supplied scan and all eight headings. The independent whole-volume build comparison and standalone export verification remain pending. [July restoration log](metadata/catalog/scan-restoration/1987-07/PROGRESS.md)
+Two independent July volume builds matched across all 6,303 files. The second build used 41 freshly materialized articles and a rebuilt cover set. The export passed standalone verification, and all 20 downloadable listings matched the reviewed article text. [July volume receipt](metadata/catalog/scan-restoration/1987-07-whole-issue.json)
 
 ## June 1987 scan volume
 
