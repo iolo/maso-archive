@@ -187,3 +187,7 @@ Restored all five international software briefs and the disk-media report. The f
 ## Hosan Myeongjo Hangul card, lower half of page 154
 
 Verified the four software package names, the five additional Hangul syllables, the price and the shop address against the advertisement. [Hangul card receipt](unlisted-154.json)
+
+## 디버깅 룸·게시판, printed pages 159–160
+
+Restored the August errata, the subscriber bulletin and all 699 bytes of the corrected hardcopy listing. All 88 printed row checksums, 40 column checksums and five block totals agree. September changes 430 bytes from the August dump and matches all 695 defined bytes in the August assembly listing. The [article receipt](0040.json) records a match across 78 files in two independent exports.

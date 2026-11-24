@@ -1,0 +1,51 @@
+{
+  "article": {
+    "path": "archive/scans/1987-09/packages/whole-issue/0040.json",
+    "sha256": "0caf476433eb7fdee97294bd6ac37241c7ac4cc00857c8059a0a57e1a2b5b22e",
+    "bytes": 17346
+  },
+  "title": "디버깅 룸·게시판",
+  "toc_entry_id": "maso-1987-09-toc-0040",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0040/map.json",
+    "sha256": "358908b51ce1896fdb3728054359e554429a23b95b9c72d3f930c52e0270b6a6",
+    "bytes": 10616
+  },
+  "reading": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0040/reading.json",
+    "sha256": "54f304bf43e5c8a40820f01d1a71730a3b56e0fa5eb9e9c45e86aadcdc5586ae",
+    "bytes": 15006
+  },
+  "native_manifest_sha256": "054ba2af667c785f59d92bed4c507ca3ee2e4e9fbc70c447850edec387c9779c",
+  "independent_matching_files": 78,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "90a3b610530f1091795ec2e0c7357c60e9790662c1a8694377b7960c0c2996b5",
+    "bytes": 3430
+  },
+  "source_checks": {
+    "byte_count": 699,
+    "address_first": "9340",
+    "address_last": "95FA",
+    "row_checksums": 88,
+    "column_checksums": 40,
+    "block_checksums": [
+      "8E",
+      "73",
+      "6E",
+      "FA",
+      "6B"
+    ],
+    "dump_sha256": "0855181fb200a16449079a06a6b3a3bd07e7bc6ccd7352fe2150cb4456b955b0",
+    "august_dump_differing_bytes": 430,
+    "august_merlin_defined_bytes": 695,
+    "august_merlin_differing_defined_bytes": 0,
+    "august_comparison_receipt": {
+      "path": "metadata/catalog/scan-restoration/1987-08/0011.json",
+      "sha256": "02d1de35862539da7c1994d732157b3a8f8ddbbe8f9599644c7bb960103a7aa5",
+      "bytes": 1686
+    }
+  }
+}
