@@ -45,3 +45,7 @@ Restored the four corrections and the bulletin column, including the corrected M
 ## 청계천 사람들, page 172
 
 Restored the report from Sewoon during preparation of the version 3.0 map and the 한국컴퓨터 shop profile. The report explains the addition of the map’s shop-name index. The [article receipt](0032.json) records a match across 57 files in two independent exports.
+
+## 세운상가 배치도 V3.0, foldout sources 89–92
+
+Restored both halves of the Sewoon floor plan, its transport and opening information, eight product categories and all 134 alphabetized directory entries. Kept the printed differences between the map and directory, including the two stall numbers given for 로얄컴퓨터 and the blank location for 석영전자. The [article receipt](0049.json) records a match across 87 files in two independent exports.
