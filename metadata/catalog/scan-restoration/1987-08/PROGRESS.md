@@ -103,3 +103,7 @@ Checked the Intelligent AT and XT+ photographs and specification tables. The Aug
 ## 해외뉴스, printed pages 151–152
 
 Restored the overseas news reports on software coprocessors, BASIC compilers, the IBM XT and a telephone survey of PS/2 buyers. The chart records ten language categories. Its BASIC bar reads 80 percent while the accompanying prose reports 85–90 percent. The [article receipt](0020.json) records a match across 61 files in two independent exports.
+
+## 영수증 · 의뢰서 · 도서대금통지서, printed page 241
+
+Checked the receipt, bank copy, payment notice and MICR number 3000696 on the front of the wide remittance slip. [Transcription receipt](unlisted-241.json)
