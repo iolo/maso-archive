@@ -231,3 +231,7 @@ The domestic-news department includes fourteen news items, the competition photo
 ## Apple catalogue lettering, printed page 158
 
 A full-resolution check resolved the game labels 스핀블 and 팽권 in the 1984 and 1986 columns. The [catalogue receipt](unlisted-158.json) pins the revised transcription.
+
+## Information department, printed pages 145–176
+
+Checked the heading, all twelve contents entries and every supplied page from 145 through 174. Eleven articles are readable. The questionnaire on the missing postcard, pages 175–176, has a contents-only partial package. Verified the native article exports, their pinned inputs and all thirteen supplementary page records against the source-location survey. [Department receipt](information-radar.json)
