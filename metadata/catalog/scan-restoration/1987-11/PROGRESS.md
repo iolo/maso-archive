@@ -195,3 +195,7 @@ The cartoon 해외 걸작 만화 shares the last AutoLISP page. The reader can c
 ## 오토 리스프의 응용 II, printed pages 162–170
 
 Transcribed the ten numbered AutoLISP listings and their examples. Checked all 32 group-code rows across the 16 entity columns on pages 164–165, the twelve reference notes, and the two listings that continue across page turns. The article is partial because the printed CRUISE and DBL source omits punctuation and closing code. The [article receipt](0023.json) records a match across 320 files in two independent exports.
+
+## Supplementary material on page 211
+
+Restored the publisher’s relocation notice, including the labeled street map, September move date and continuing Yeouido postal box. [Page receipt](unlisted-211.json)
