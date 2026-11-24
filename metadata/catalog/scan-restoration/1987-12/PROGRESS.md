@@ -55,3 +55,7 @@ Restored the revised disk application and pickup dates, photograph and both subs
 ## Supplementary material on page 6
 
 Registered the repeated Keukdong computer advertisement and its offer, address and sales panels. [Page receipt](unlisted-006.json)
+
+## Supplementary material on page 7
+
+Registered the Newtec photograph, headline, body copy and three dealer contacts. [Page receipt](unlisted-007.json)
