@@ -295,3 +295,7 @@ Read all twelve Crown book panels. The Turbo Pascal manual’s price is printed 
 ## Supplementary material on page 55
 
 Checked the Apple-compatible UNITEK-88 and XT-compatible UNITEK-16. The November directory includes Seongsin Computer City and the telephone numbers for six cities. [Page receipt](unlisted-055.json)
+
+## Supplementary material on page 98
+
+Verified the BABY AT price, hardware and software columns, and both package prices. The numbered and lettered empty entries in the accounting table remain blank. [Page receipt](unlisted-098.json)
