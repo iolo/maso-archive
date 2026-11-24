@@ -215,3 +215,7 @@ Preserved both book covers and the [reader notice on page 165](unlisted-165.json
 ## QA, printed pages 167–170
 
 Restored all nine reader questions and editorial answers, three figures, the BASIC printer test and the Turbo C division example. Checked all six printed numeric results. The exact Alt-P display glyph remains open for volunteer review. The Q&A ends on page 170. The [article receipt](0043.json) records a match across 128 files in two independent exports.
+
+## Material adjoining Q&A, printed pages 170–173
+
+Restored the two-panel 겔럭시안 cartoon and the Jin Computer accessory advertisement on [page 170](unlisted-170.json), the Jungang and Global advertisements on [page 171](unlisted-171.json), and the Brother trade-in and BYTE advertisements on [page 173](unlisted-173.json). Preserved the four disk-holder capacities, both Global machine specifications and all three trade-in percentages.
