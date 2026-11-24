@@ -63,3 +63,7 @@ Registered the Newtec photograph, headline, body copy and three dealer contacts.
 ## Supplementary material on page 8
 
 Registered the Dongseo hardware and printer advertisement and its specification and shop panels. [Page receipt](unlisted-008.json)
+
+## Supplementary material on page 33
+
+Registered the Global Computer advertisement below the sideways listing and checked all fourteen panels. [Page receipt](unlisted-033.json)
