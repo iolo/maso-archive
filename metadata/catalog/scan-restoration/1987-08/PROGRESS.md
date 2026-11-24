@@ -303,3 +303,7 @@ Checked both media specification tables, the August headline and dealer contacts
 ## NASHUA DISKETTES, printed page 10
 
 Read the three August dealers, including the Busan seller, and the direct importer contact block beneath the Nashua media photographs. [Transcription receipt](unlisted-010.json)
+
+## 컴퓨터 복덕방 극동시스템 창립기념, printed page 11
+
+Checked the July 1 anniversary date printed in the August volume, all twelve equipment labels, the ten application fields, the three dBASE training stages, office 505 and the 36-month offer. [Transcription receipt](unlisted-011.json)
