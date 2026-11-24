@@ -431,3 +431,7 @@ Recovered all three printed files including 279 numbered lines of HTRANS.C. All 
 ## C를 배우자(8) : C언어의 파일처리, printed pages 20–33
 
 Restored the twelve pages of instruction and two pages of telephone-directory source, including all 225 numbered PHONE.C lines. Both copiers, the size utility and three-record save/reload passed host tests with the documented edits. The article is partial because a program brace has no legible source and the printed programs contain defects. The [article receipt](0002.json) records a match across 349 files in two independent exports.
+
+## 여우꼬리, printed pages 113–127
+
+Restored the menu examples, three Turbo Toolbox deletion excerpts, 95 chart rows and four listings. The as-printed BASIC program generated 12,936 pairs in PC-BASIC. An independent calculation reproduced every byte, including two extra groups caused by trailing commas in DATA lines. Faint chart glyphs and the unavailable Toolbox dependencies are recorded for review. The [article receipt](0036.json) records a match across 237 files in two independent exports.

@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-11/packages/whole-issue/0036.json",
+    "sha256": "3556b7e607df4bb7ce97113151d9011afcb2921fc08160d93bee9641ba0d0c4f",
+    "bytes": 58764
+  },
+  "title": "여우꼬리",
+  "toc_entry_id": "maso-1987-11-toc-0036",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-11/restoration/whole-issue/articles/0036/map.json",
+    "sha256": "2b893817f5cee12ab9ef3957d58e6ddb66f933391fb66021bee8d2c9c4566eb8",
+    "bytes": 34369
+  },
+  "reading": {
+    "path": "archive/scans/1987-11/restoration/whole-issue/articles/0036/reading.json",
+    "sha256": "a371313564ee257ed6c2770cb41e8048ade28245776ef515588b7e691ffc387a",
+    "bytes": 127409
+  },
+  "native_manifest_sha256": "5aa0c86c354e63b08b6ce6d3fac477499f3c970da1506880db2d20376e395148",
+  "independent_matching_files": 237,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "74ae8b33af9c84db7061d8ac0b76eb4a38903db6de25eb14702710c47ddcee28",
+    "bytes": 33831
+  }
+}
