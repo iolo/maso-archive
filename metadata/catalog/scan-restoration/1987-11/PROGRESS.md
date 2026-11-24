@@ -223,3 +223,7 @@ Checked the Dongseo product range, PRO-16XT hardware specifications, printer and
 ## Supplementary material on page 7
 
 Checked both turbo mainboards, the two-column stock list, the printer test sheet and the Hong Ick sales contacts. [Page receipt](unlisted-007.json)
+
+## Supplementary material on page 8
+
+Checked the GoldStar photograph, the November KS certification badge, both media specification tables and distributor list. [Page receipt](unlisted-008.json)
