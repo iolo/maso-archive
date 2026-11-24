@@ -87,3 +87,7 @@ Transcribed the rules, three October dates, eligibility, prizes and university c
 ## 터보 파일 유틸리티, printed pages 218–223
 
 Restored the three-column introduction, compilation directions and all ten sideways panels of MWS.PAS. The download contains all 564 numbered source lines in printed order, including blank lines. Checked the panel boundaries and rejoined wrapped statements according to the instructions on page 219. The review flags uncertain punctuation and preserves the printed program without execution. The [article receipt](0038.json) records a match across 81 files in two independent exports.
+
+## 컴퓨터타운 여름방학 특별판매 (왼쪽), printed page 4
+
+Checked the left half of the Computer Town spread, its four service descriptions, the July 1 school opening date and the Yeongdong branch map. [Transcription receipt](unlisted-004.json)
