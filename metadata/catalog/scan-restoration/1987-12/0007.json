@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-12/packages/whole-issue/0007.json",
+    "sha256": "e0f131c492451c9c16fae1f28c363d96e01f872b298e5e264188a8d764579565",
+    "bytes": 40975
+  },
+  "title": "오토 리스프의 응용 III",
+  "toc_entry_id": "maso-1987-12-toc-0007",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0007/map.json",
+    "sha256": "588268b9433c0b2d1d1b3819865fdbf9f966b217e82585874152e1634e702c4b",
+    "bytes": 18752
+  },
+  "reading": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0007/reading.json",
+    "sha256": "7fa27e5fe6df441eb2495666242657e8f90f2fe5267857b8df4cff7e09466a93",
+    "bytes": 62243
+  },
+  "native_manifest_sha256": "b9175d467966e1250117b72bf0ed01378e1e63464496ccf781d7b5331419ebcd",
+  "independent_matching_files": 170,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "1bc1cf558c1bf4f9194bf0f523482fc96c514609c5bfe430c3629dd8ea382ff0",
+    "bytes": 3671
+  }
+}

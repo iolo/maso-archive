@@ -423,3 +423,7 @@ Restored the race report, construction advice and competition rules, including t
 ## 데이터쇼 '87 참관기 II= 76, printed pages 76–88
 
 Restored the second Data Show report with its thirteen pages of Japanese software coverage and all 33 numbered photograph captions. The [article receipt](0031.json) records a match across 138 files in two independent exports.
+
+## 오토 리스프의 응용 III, printed pages 138–144
+
+Restored the final AutoLISP installment, the author credit, eleven numbered listings and the sample text drawing. The publisher notice on page 144 has a separate record. The [article receipt](0007.json) records a match across 170 files in two independent exports.
