@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-08/packages/whole-issue/0043.json",
+    "sha256": "8814caa0b63cbff227ba73eb331cdb3a790445ec20df3e431aacdef490437e4e",
+    "bytes": 27383
+  },
+  "title": "하드 디스크",
+  "toc_entry_id": "maso-1987-08-toc-0043",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0043/map.json",
+    "sha256": "b21b284cb9d50c8bc3b4bb3f46ade9b379ff16efa1311bc61b3d5390a15007fd",
+    "bytes": 19274
+  },
+  "reading": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0043/reading.json",
+    "sha256": "9348736ebaf80d4987e0ced7db7eb4a37a491628a4a6d4bfa6f7dde0f5d6be43",
+    "bytes": 53754
+  },
+  "native_manifest_sha256": "861c92a5516ef14e01aadff49602bc5555597297c6a532ac38728d80d1f9a5f7",
+  "independent_matching_files": 117
+}

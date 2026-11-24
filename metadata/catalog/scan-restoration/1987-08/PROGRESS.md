@@ -139,3 +139,7 @@ Restored the MSX and Apple drive buying guide, market history, four fault catego
 ## 플로피 디스크, printed pages 72–75
 
 Restored the diskette media article, three figures, glossary and ten-row comparison table. The INITIALIZE and IBM PC/AT breaks are joined. The separate European computing column begins below the article on page 75. The [article receipt](0042.json) records a match across 68 files in two independent exports.
+
+## 하드 디스크, printed pages 77–82
+
+Restored the hard-disk article, its full-page drive anatomy, four numbered diagrams, naming sidebar and damage comparison. Checked the continuation from page 78 to page 80 across the anatomy page, and the 17-sector diagrams for 6:1 and 1:1 interleaving. The [article receipt](0043.json) records a match across 117 files in two independent exports.
