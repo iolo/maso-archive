@@ -141,3 +141,7 @@ Read the prize notice from the upper right of page 170, including the pictured b
 ## 87년은 정보통신의 해, page 171
 
 Read the introductory announcement and all 17 scheduled entries across the five printed categories. Preserved the stated months and date ranges. The [supplementary receipt](unlisted-171.json) pins the transcription and original scan.
+
+## MS-DOS에서 음악을, pages 116–118
+
+Restored the PLAY.BAS loader, 11 score commands and all 70 numbered lines of STING.DAT. The 108 DATA rows satisfy their individual sums and the whole-program checksum of 90539. The [article receipt](0012.json) records a match across 97 files in two independent exports.

@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-07/packages/whole-issue/0012.json",
+    "sha256": "e6ab6b05b38467e4184c8a563cfdb1028791704c0535fe9f879009956625cc6b",
+    "bytes": 22143
+  },
+  "title": "MS-DOS에서 음악을",
+  "toc_entry_id": "maso-1987-07-toc-0012",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0012/map.json",
+    "sha256": "42d774a368b0f365c0722d3c7dc0de2f2efb6e811bd445731dc5017c672d42fb",
+    "bytes": 11197
+  },
+  "reading": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0012/reading.json",
+    "sha256": "a2fd1c6d4710ff6c9f0991e4e7f0d2d05d7e0ae0a936ebaaff80551db9f886f7",
+    "bytes": 25604
+  },
+  "native_manifest_sha256": "8ea6778f3434f37d64419059bd2ce66ff5882ef2e99da9784a75f96e68625e0a",
+  "independent_matching_files": 97,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "cc4e997086302c7067e7e4227e88ec689d78d4ab1bdcc71264c5e6d82ed9911a",
+    "bytes": 7559
+  }
+}
