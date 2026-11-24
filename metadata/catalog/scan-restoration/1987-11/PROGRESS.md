@@ -403,3 +403,7 @@ Read the Seun merchants’ relocation greeting and all 89 signatories with a sou
 ## Supplementary page coverage check
 
 Matched all 73 supplementary folios in the source survey to the printed contents record on page 9 or to one of 72 page records. Checked the evidence file hashes, source page identities and region source indices. Eight listed articles and the whole-volume checks are still outstanding.
+
+## Mandelbrot 그래픽 machine-code listing pass, pages 59–60
+
+Transcribed the 1,024 embedded Z80 bytes in MAND-B.BAS. All 128 eight-byte rows match the address-based sum calculated by the printed loader for D000–D3FF. The separate BASIC line-check prefixes are also recorded. The Pascal source, BASIC loader, demonstration listing and article package are still under review. [Machine-code receipt](0005-z80.json)
