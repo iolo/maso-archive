@@ -105,3 +105,7 @@ Read the landscape TriGem advertisement clockwise and mapped its regions back to
 ## 흙(기술)이 좋아야 나무(품질)가 잘 자랍니다, page 2
 
 Checked the AVR product names, response time, waveform claim and Hando System contact block. The [supplementary receipt](unlisted-002.json) pins the transcription and original scan.
+
+## 3M디스켙 차이는 기술입니다., page 3
+
+Read the advertisement, distributor and branch contacts, Seoul Olympics marks and the Shark’s fin packaging note. The reliability figures are the advertiser’s claims. The [supplementary receipt](unlisted-003.json) pins the transcription and original scan.
