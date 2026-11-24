@@ -171,3 +171,7 @@ The three-page classifieds retain all five categories, the price guide and reque
 ## BEST-XT and BEST-AT advertisement, printed page 168
 
 Restored the BEST-XT and BEST-AT advertisement and checked the model names, payment terms, included supplies and contact details. [Transcription receipt](unlisted-168.json)
+
+## SOFTWINK correspondence-course advertisement, printed page 171
+
+Restored the six-week course, fees, enrollment address and curriculum, including topics spanning adjacent weeks. [Transcription receipt](unlisted-171.json)
