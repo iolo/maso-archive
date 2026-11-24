@@ -341,3 +341,7 @@ Restored the publisher’s second-disk announcement with the July reference to p
 ## 3개월완성 통신강의 · 청운서림, page 149
 
 Read the twelve-week correspondence-course table and the Daegu bookshop advertisement, membership card and map below it. The [supplementary receipt](unlisted-149.json) pins the transcription and original scan.
+
+## 방학! 사은품 증정 할인가격 분할판매, page 144
+
+Checked the July summer-sale prices, the no-card installment terms, Apple and XT model lists, MSX bundle, CRT filter coupon and location map. The [supplementary receipt](unlisted-144.json) pins the transcription and original scan.
