@@ -367,3 +367,7 @@ Read the wedding poem, editorial notes and complete printed advertiser index, re
 ## Supplementary material on page 63
 
 Read the DACOM competition terms and all eight award amounts, with the two prize categories kept in their printed order. [Page receipt](unlisted-063.json)
+
+## Supplementary material on page 97
+
+Read both independently boxed advertisements, with the book specifications and the prices and curricula for the two correspondence courses. [Page receipt](unlisted-097.json)
