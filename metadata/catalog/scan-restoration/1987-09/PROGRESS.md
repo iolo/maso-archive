@@ -143,3 +143,7 @@ The two model columns retain all 14 feature and warranty rows. Nine check marks 
 ## 디스켓 광고, printed pages 238–239
 
 Restored the diskette catalog with all 198 bulleted entries in the Apple, MSX and IBM PC sections. The price is 6,000 won per diskette. The printed order instructions and seller footer give the same giro number. The [article receipt](0044.json) records a match across 112 files in two independent exports.
+
+## Subscription rates and national distributor directory, printed page 237
+
+Checked the domestic rates, all eight overseas prices and the 42 distributor entries. The four annual overseas rates are twice the corresponding six-month rates. The address change notice and the two empty postal-code boxes are preserved. [Subscription and distributor receipt](unlisted-237.json)
