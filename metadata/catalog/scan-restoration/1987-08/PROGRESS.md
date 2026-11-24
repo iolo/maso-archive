@@ -311,3 +311,7 @@ Checked the July 1 anniversary date printed in the August volume, all twelve equ
 ## 여름방학 대잔치 각종 컴퓨터·소프트웨어, printed page 12
 
 Checked both Daewoo configurations, both Samsung configurations and the GoldStar MSX package at their printed August prices. [Transcription receipt](unlisted-012.json)
+
+## 및 주변기기 할인대잔치, printed page 13
+
+Preserved the August prices and the July 20 start date on the second half of the Jongno sale spread. [Transcription receipt](unlisted-013.json)
