@@ -423,3 +423,7 @@ Restored the product photograph, directions A–E, offer, release date and manuf
 ## 정보시대의 책 · MS-DOS의 해설서, printed page 111
 
 Read the August handbook advertisement below the hardcopy program dump, including the three credits, 150 pages, 3,000 won price and subscription numbers. [Transcription receipt](unlisted-111.json)
+
+## 애플에서의 획기적인 한글, printed page 117
+
+The August advertisement shows two connection labels and names WORD STAR V1.1. Its supported software, price and ordering details are transcribed. [Transcription receipt](unlisted-117.json)
