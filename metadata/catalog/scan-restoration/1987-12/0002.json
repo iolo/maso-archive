@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-12/packages/whole-issue/0002.json",
+    "sha256": "8211c95eeaa39597225a8c3003f5ea987b7cd097d025d47f40e99d0e2d8e7dee",
+    "bytes": 34862
+  },
+  "title": "베이직에서 ISAM을 가능하게 하는 FABS",
+  "toc_entry_id": "maso-1987-12-toc-0002",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0002/map.json",
+    "sha256": "df069ea0b0505ca6780ff7c2e946c139faf0ad3f43d6d7c15d272c4d7fb19dc0",
+    "bytes": 21249
+  },
+  "reading": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0002/reading.json",
+    "sha256": "4db7be3a9992644a8dd936569599098b6e3c47ab7a261c05fef6e1e59843ef87",
+    "bytes": 87376
+  },
+  "native_manifest_sha256": "1d9b6da139e7b07226bc19fd6f13d1ac307ad4e67d920e29bbae0006a21b9bb8",
+  "independent_matching_files": 143,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "903bd1ed3ef7188c560924831f9423d31e262bada6e6adbe746671bf244639ae",
+    "bytes": 6473
+  }
+}

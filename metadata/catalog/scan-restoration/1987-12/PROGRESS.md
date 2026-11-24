@@ -231,3 +231,7 @@ Restored the computer academy’s regular, office-automation and winter course s
 ## Supplementary material on page 242
 
 Restored the reverse of the giro form, subscription rates, publisher charter and shareholder list. [Page receipt](unlisted-242.json)
+
+## 베이직에서 ISAM을 가능하게 하는 FABS, printed pages 36–45
+
+Restored the FABS/GWBASIC feature, both listings, error table, sample data and three ordered output reports. Joined line 650 across the page turn. The [article receipt](0002.json) records a match across 143 files in two independent exports.
