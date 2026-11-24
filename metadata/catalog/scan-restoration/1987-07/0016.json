@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-07/packages/whole-issue/0016.json",
+    "sha256": "e51c4d66447e7bb30203f6cfd44a5328c0b3d61fab3b578ae94b6b598a027007",
+    "bytes": 23924
+  },
+  "title": "ONERR의 뒤",
+  "toc_entry_id": "maso-1987-07-toc-0016",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0016/map.json",
+    "sha256": "0c7c069998ddee7fdf8fd13ffbbb3faf652faf7a3693ab4909f4e735ebf0c861",
+    "bytes": 11951
+  },
+  "reading": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0016/reading.json",
+    "sha256": "c00fde135e002d07cdf7cf902232f5066a442d29be341ab3b2adb737abb0c162",
+    "bytes": 18074
+  },
+  "native_manifest_sha256": "adadc3ea784a2744a875e817fbd3cd2fa110989474bad93825b99b0c5949dd63",
+  "independent_matching_files": 105,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "77daee2016b1f79b66339caa758b0df697aa7e4e174291673454db5f9ffebf6c",
+    "bytes": 1329
+  }
+}

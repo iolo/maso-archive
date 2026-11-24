@@ -177,3 +177,7 @@ Restored the classified advertisements for five equipment groups, their transact
 ## 과월호가 바닥나고 있읍니다, page 238
 
 Read the order notice beneath the ONERR continuation, including the cutoff date, the two earlier volumes carrying article indexes, the mailing address and both telephone ranges. The [supplementary receipt](unlisted-238.json) pins the transcription and original scan.
+
+## ONERR의 뒤, pages 136–137 and 238
+
+Restored 심명석’s one-line ONERR entry, the sample console session and both annotated disassemblies. The 39-character input matches the loop bound. Checked all printed opcodes and operands and the address sequence from F2CB through F317. Page 136 names 00B1 where the listing on page 238 prints 00B7. The [article receipt](0016.json) records a match across 105 files in two independent exports.
