@@ -1,0 +1,18 @@
+{
+  "evidence": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/contents.json",
+    "sha256": "d00fa33aebf6fbbbdc3cf5477243b1e7f3fe299642493aa9630e007da7f7d6ca",
+    "bytes": 24158
+  },
+  "source_pages": [
+    {
+      "path": "archive/scans/1987-09/pages/page-009.jpg",
+      "sha256": "ddea4a0820293856547cc85801187cb1c6760f07a74a981e916d24bb88a86593",
+      "bytes": 9042652
+    }
+  ],
+  "catalog_identities": 56,
+  "printed_starting_folios": 43,
+  "printed_folio_references": 45,
+  "printed_reference_discrepancies": []
+}

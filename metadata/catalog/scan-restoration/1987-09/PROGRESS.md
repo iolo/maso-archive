@@ -7,3 +7,7 @@ Verified the dimensions and hashes of all 244 numbered scans and all four cover 
 ## Four cover faces
 
 Checked the September masthead, 3,000-won price, dBASE feature and train illustration on the front cover. The other faces advertise SKC diskettes, DACOM's DNS service and the Samsung SPC-1500. Selected printed labels and observed binding wear are recorded against the original faces. Two independent cover exports matched across 11 files. [Cover verification](covers.json)
+
+## Printed contents and department headings, page 9
+
+Checked all 56 catalog identities against the printed contents and mapped the entries to their positions in three columns. There are 43 paginated entries and 13 department headings. The cartoon has three printed references, at 35, 61 and 105. The page places “123” with the department heading 귀동냥. The catalog attaches it to the cartoon title. Both readings are preserved. The imprint dates serial 47 to September 1, 1987. [Contents receipt](contents-page.json) · [Heading receipts](headings.json)
