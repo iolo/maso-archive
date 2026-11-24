@@ -287,3 +287,7 @@ Restored all thirteen figures, the printer-mode command table and eight BASIC, m
 ## 늘품, printed pages 178–189
 
 Restored the computing glossary, the six-page Korean FIG-Forth cross-reference and all fourteen annotated references. The executable example and the printed stack trace both give 55 for the sum from 1 to 10. The memory map, startup screen and six-entry disk catalog retain their source geometry. The [article receipt](0022.json) records a match across 140 files in two independent exports.
+
+## VIDEX의 진수, printed pages 198–207
+
+Transcribed all ten BASIC, monitor, Z80 and Pascal listings and seven figures. The printer routine covers 83 consecutive bytes from $0300 to $0352. The shared graphics library, five demos and the 18 firmware entries retain their printed spellings and addresses. The hardcopy lookup range and the punctuation in LINEDEMO are recorded for review. The [article receipt](0025.json) records a match across 192 files in two independent exports.

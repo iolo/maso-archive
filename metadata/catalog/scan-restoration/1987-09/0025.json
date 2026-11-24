@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-09/packages/whole-issue/0025.json",
+    "sha256": "b64a83d241dc24adc500c4e724bc5f7e19e4fa5abd692555729d44e75a12b585",
+    "bytes": 45839
+  },
+  "title": "VIDEX의 진수",
+  "toc_entry_id": "maso-1987-09-toc-0025",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0025/map.json",
+    "sha256": "7510b5e0bbd98c1ec9ae12a4b5aa6dfe266aa7f7681cf4d212454df3d1b76408",
+    "bytes": 28771
+  },
+  "reading": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0025/reading.json",
+    "sha256": "3ebebbf328add928927084e3d9ba83739b614fae2998f93ab71b67876133c65b",
+    "bytes": 70848
+  },
+  "native_manifest_sha256": "2b8aa66a074a8e549772f4455209e6285fb205cac2e752109693ec84f07c85c0",
+  "independent_matching_files": 192,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "791ce1b0e0d7e1018b1e5cf22a13cee65bab6ecf6cc1a32ec44960a920fddad1",
+    "bytes": 15135
+  }
+}
