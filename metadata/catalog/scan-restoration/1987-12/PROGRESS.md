@@ -71,3 +71,7 @@ Registered the Global Computer advertisement below the sideways listing and chec
 ## Supplementary material on page 64
 
 Registered the DACOM information-society competition advertisement and its award and submission terms. [Page receipt](unlisted-064.json)
+
+## Supplementary material on page 109
+
+Registered the contributor invitation below the CP/M erratum and retained the pencil artwork and contact information. [Page receipt](unlisted-109.json)
