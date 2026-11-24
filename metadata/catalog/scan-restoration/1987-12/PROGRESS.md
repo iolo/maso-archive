@@ -11,3 +11,7 @@ Read the front title, December date, price, feature lines and spine, the 3M disk
 ## Printed contents on December page 9
 
 Read the three columns and matched 49 catalog identities to the printed regions. Twelve are headings and 37 have printed starting pages. The Data Show report points to page 76. Its frozen catalog field is empty although the title contains the number. The imprint prints November 1 and serial number 50 beneath the December masthead. [Contents receipt](contents-page.json) · [Heading receipts](headings.json)
+
+## December source-location survey
+
+Located bodies for 34 articles and surviving references for the questionnaire, Sewoon map and Korean character code table. Accounted for all 232 supplied numbered scans and mapped the unlisted Apple LIST article on 153–155 and the AutoCAD report on 144. The RAM operating system feature continues from page 72 to page 89. [Survey receipt](source-location-survey.json)
