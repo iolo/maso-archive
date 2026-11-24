@@ -99,3 +99,7 @@ Restored the Anaheim exhibition report, the opening artwork and photograph, six 
 ## Back-order notice on page 76
 
 The publisher directs readers to the November 1986 supplement and the February 1987 index to locate articles in earlier volumes. [Notice receipt](unlisted-076.json)
+
+## 컴퓨터를 이용한 한글 자형 설계, printed pages 65–73 and 82
+
+Restored 오일석’s ten-page Hangul type-design feature, including its continuation on page 82, fourteen numbered figures, the 16-by-24 bitmap, all five references and the three printed Metafont examples. The [article receipt](0050.json) records a match across 269 files in two independent exports.

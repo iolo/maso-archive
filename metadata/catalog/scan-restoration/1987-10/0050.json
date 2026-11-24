@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-10/packages/whole-issue/0050.json",
+    "sha256": "b6936a9eedab307497dad5dceed8a0b4cdaefe9c5a6c43dbcd96adde630afede",
+    "bytes": 60553
+  },
+  "title": "컴퓨터를 이용한 한글 자형 설계",
+  "toc_entry_id": "maso-1987-10-toc-0050",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0050/map.json",
+    "sha256": "74aeaf61150ae88ee3f8c7e0a1703f20f49cb6229ac2498dad6c2d1bd9f8ba9f",
+    "bytes": 45935
+  },
+  "reading": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0050/reading.json",
+    "sha256": "114ac29fa31a604893bfe3d91d7e0074e2634533c84a31e264fe3c46f1e0cedf",
+    "bytes": 76977
+  },
+  "native_manifest_sha256": "cc40c28cf80be7380ae96467c5e6488f9281bcbdaaa1f5bfb716471565345932",
+  "independent_matching_files": 269,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "3f2e9b35009e8280c1d4eaac169a8f412bdecac691b5fdb9a22d8f3f8af42f64",
+    "bytes": 456
+  }
+}
