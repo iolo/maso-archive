@@ -355,3 +355,7 @@ Restored all 22 book descriptions and prices, the December introductory copy, th
 ## Supplementary material on page 176
 
 Restored the Bandi Electronics interface and converter services and the Misung Electronics used-computer and monitor repair panel. [Page receipt](unlisted-176.json)
+
+## Supplementary material on page 182
+
+Restored the December reader award notice for the new BASIC program collection supplied by Youngjin. [Page receipt](unlisted-182.json)
