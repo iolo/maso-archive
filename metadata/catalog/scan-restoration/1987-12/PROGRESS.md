@@ -303,3 +303,7 @@ Restored MAEC’s RC-100 specifications, printer switch, power conditioner and c
 ## Supplementary material on page 60
 
 Restored the computer accessory models and the eight-week AutoCAD correspondence course with its price and Busan contact. [Page receipt](unlisted-060.json)
+
+## 애독자광장, printed pages 181–182
+
+Restored four reader letters and the editorial replies across the page turn, including the proposal for a searchable back-volume index. The [article receipt](0015.json) records a match across 41 files in two independent exports.
