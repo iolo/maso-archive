@@ -369,3 +369,7 @@ Transcribed the dictionary and the 27 entries in the July catalogue. Each book h
 ## 컴퓨터 복덕방 극동시스템 창립기념, page 14
 
 Read the anniversary date, used-computer list, business applications, three dBASE courses and contact details. The [supplementary receipt](unlisted-014.json) pins the transcription and original scan.
+
+## 삼성 OA고객센터 오픈!, page 79
+
+Transcribed the July 9 opening, all six seminars with dates and times, the venue map and registration information. The [supplementary receipt](unlisted-079.json) pins the transcription and original scan.
