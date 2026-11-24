@@ -155,3 +155,7 @@ Checked the two qualifications, eligibility, taped lessons and all three course 
 ## Supplementary material on page 231
 
 Read the shareholder list and replaced the former Yeouido office with the Seocho address and November telephone number. [Page receipt](unlisted-231.json)
+
+## Supplementary material on page 232
+
+Checked the left half of the spread and its three magazine descriptions against the November print. [Page receipt](unlisted-232.json)
