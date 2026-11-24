@@ -157,3 +157,7 @@ Read the book advertisement below the disk-utility article, including the handbo
 ## 해외뉴스, pages 152–154
 
 Restored all nine overseas news reports across the market, hardware and software sections, including the PS/2 disk formats, Hyundai Byturbo PC configurations and Microsoft compiler announcements. The [article receipt](0025.json) records a match across 145 files in two independent exports.
+
+## 컴퓨터 복덕방 극동시스템, page 164
+
+Restored the boxed brokerage advertisement between the reader listings and the price guide. The printed office number here is 1005, while the larger advertisement on the facing page gives 505. The [supplementary receipt](unlisted-164.json) pins the transcription and original scan.
