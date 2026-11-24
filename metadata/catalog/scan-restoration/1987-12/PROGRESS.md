@@ -331,3 +331,7 @@ Restored the Korean-made interface board advertisement below the robot competiti
 ## Supplementary material on page 125
 
 Restored the MEDUSA programmer advertisement, including the EPROM and one-chip device lists, price and Seoul dealers. [Page receipt](unlisted-125.json)
+
+## 신제품 안내, printed pages 165–167
+
+Restored the seven product notices with model specifications, the MEDUSA device table, and their photographs. The [article receipt](0011.json) records a match across 103 files in two independent exports.
