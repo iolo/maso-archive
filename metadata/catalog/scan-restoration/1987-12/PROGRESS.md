@@ -235,3 +235,7 @@ Restored the reverse of the giro form, subscription rates, publisher charter and
 ## 베이직에서 ISAM을 가능하게 하는 FABS, printed pages 36–45
 
 Restored the FABS/GWBASIC feature, both listings, error table, sample data and three ordered output reports. Joined line 650 across the page turn. The [article receipt](0002.json) records a match across 143 files in two independent exports.
+
+## Supplementary material on page 1
+
+Restored the sideways SAS Hangul card advertisement. The comparison table gives Korean and English character rates for SCREEN0, SCREEN9 and the SAS card. [Page receipt](unlisted-001.json)
