@@ -39,3 +39,7 @@ Restored the survey of MSX peripherals and the forthcoming Hangul speech cartrid
 ## 일본 PC의 대부, NEC컴퓨터 전시장, printed page 168
 
 Restored the two-column NEC showroom report and photograph, including the contemporary sales figures and five Bit-Inn locations. The [article receipt](0047.json) records a match across 21 files in two independent exports.
+
+## 애플 매킨토시 국내판매의 향방, printed page 221
+
+Restored the report on Korean Macintosh distribution, dealer qualifications, training and the limits of the direct-sale policy. The dBASE article owns the upper panel. The [article receipt](0048.json) records a match across 24 files in two independent exports.

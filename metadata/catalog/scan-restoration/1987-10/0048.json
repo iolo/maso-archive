@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-10/packages/whole-issue/0048.json",
+    "sha256": "c53e12b13af1254da9cc0e5282b8b84924e1de1aa299ee7a3307d6b4ca8861a0",
+    "bytes": 5210
+  },
+  "title": "애플 매킨토시 국내판매의 향방",
+  "toc_entry_id": "maso-1987-10-toc-0048",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0048/map.json",
+    "sha256": "a7b3dea7ab70270f1dbd030c2fd9a73004beeda2fad7d286469accc684bc730f",
+    "bytes": 3272
+  },
+  "reading": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0048/reading.json",
+    "sha256": "21255b09396e443401a3e04d957b6fc506a0c4221e3cd811688b454b24881544",
+    "bytes": 4887
+  },
+  "native_manifest_sha256": "d84725504ba74daf0fc3049c77e90cdea4cb6994da661a0658535106b1c70fc2",
+  "independent_matching_files": 24
+}
