@@ -481,3 +481,7 @@ Restored the six figures and the 233-line Applesoft graphics converter. All seve
 ## DESK-CALCULATOR, printed pages 224–237
 
 Restored three screen figures, the calculator guide, all 161 FORM.PAS lines and all 767 KIMCAL.PAS lines. Both listings pass lexical and block-balance checks. Their 37 procedure and function definitions are recorded. The original table bound and initialization range disagree. The [article receipt](0039.json) records a match across 120 files in two independent exports.
+
+## ASM/FORTH로 게임을, printed pages 178–187
+
+Restored 815 numbered lines across three MSX ASM/FORTH listings, five diagrams and two tables. The listing checks cover six 32-byte sprite patterns, three sound-register sequences and the seven calls in MAIN. The article is partial because the printed SPRLIB.TXT panels jump from line 750 to 800, leaving the setup for the BIOS transfer incomplete. The [article receipt](0030.json) records a match across 200 files in two independent exports.

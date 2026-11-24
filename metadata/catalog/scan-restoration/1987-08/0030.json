@@ -1,0 +1,52 @@
+{
+  "article": {
+    "path": "archive/scans/1987-08/packages/whole-issue/0030.json",
+    "sha256": "15e67869e734b4bf02196fb782e50fd3105aa6e239a086422ff0003af108ad6e",
+    "bytes": 47649
+  },
+  "title": "ASM/FORTH로 게임을",
+  "toc_entry_id": "maso-1987-08-toc-0030",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0030/map.json",
+    "sha256": "907b39948857c79404b299c653a2c199036eb8df052ab55f931925302ee258e5",
+    "bytes": 29062
+  },
+  "reading": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0030/reading.json",
+    "sha256": "9567ad18c1651bdae8c191beab3b5a8771813e2d053fef82339b00ad32184142",
+    "bytes": 77903
+  },
+  "native_manifest_sha256": "fa0414ee67a10073fb21030119d5ef0ebdfc0c2cd33990d36676a87fbe9810a9",
+  "independent_matching_files": 200,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "15637ce1f2fec4780764cfddb368bd33e0393ea2fbc5c2d3cf13da5e665b46ef",
+    "bytes": 15856
+  },
+  "listing_checks": {
+    "numbered_lines": {
+      "SPRLIB.TXT": 137,
+      "GAMEIO.TXT": 69,
+      "BATTLE.TXT": 609
+    },
+    "sprite_patterns": 6,
+    "sprite_bytes": 192,
+    "sound_register_sets": 3,
+    "registers_per_set": 14,
+    "main_calls_with_definitions": [
+      "INIT",
+      "JUK_M_1",
+      "PL_M_1",
+      "JUK_CHONG_M_1",
+      "PL_CHONG_M_1",
+      "BALSA_CHK",
+      "MYUNGJUNG_CHK"
+    ],
+    "printed_sprlib_jump": [
+      750,
+      800
+    ]
+  }
+}
