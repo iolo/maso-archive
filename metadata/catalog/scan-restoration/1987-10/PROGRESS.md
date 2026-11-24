@@ -187,3 +187,7 @@ Read the clockwise Trigem advertisement and checked its October dealer strip. Th
 ## 애플 인터프리터의 분석(6) : 입력문(3), printed pages 20–24
 
 Restored the three input paths, examples, flowcharts and the boxed August addendum. Verified the addresses and operand values across 73 printed assembly rows and 157 object bytes. The addendum keeps its short jump at $03F5 separate from $0380–$03CD. The [article receipt](0002.json) records a match across 174 files in two independent exports.
+
+## 실전 MSX(17) : 인터프리터로의 접근(9), printed pages 26–31
+
+Restored four diagrams, the disassemblies of OUT, POKE, SOUND, LOCATE and WAIT, and the keyword lister. The printed panel clips BASIC lines 330 and 340. The article is marked partial and both fragments remain available for review. The [article receipt](0003.json) records a match across 337 files in two independent exports.
