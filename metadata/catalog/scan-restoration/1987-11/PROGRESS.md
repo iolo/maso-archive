@@ -15,3 +15,7 @@ Matched all 44 catalog entries to their printed regions. The 31 article starting
 ## 신간안내, printed page 143
 
 Transcribed the department introduction and all three book reviews, with each cover, credit, publisher and price linked to the scan. The [article receipt](0014.json) records a match across 59 files in two independent exports.
+
+## 외지안내, printed page 144
+
+Transcribed all five dated periodical entries. The September 29 PC Magazine review continues at the top of the right column. The printed department title is 외지정보. The [article receipt](0015.json) records a match across 68 files in two independent exports.

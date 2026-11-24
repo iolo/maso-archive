@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-11/packages/whole-issue/0015.json",
+    "sha256": "d4efbc2799ff9ffbdd7052f336b7a2ebf5f39fd4c665eb47f35926ab24e0ae7b",
+    "bytes": 15043
+  },
+  "title": "외지안내",
+  "toc_entry_id": "maso-1987-11-toc-0015",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-11/restoration/whole-issue/articles/0015/map.json",
+    "sha256": "f5ab8cda08572b0c3e1df0b62c0f50f0c59bbc9e86d3a5d653e0099f06d2dc52",
+    "bytes": 7868
+  },
+  "reading": {
+    "path": "archive/scans/1987-11/restoration/whole-issue/articles/0015/reading.json",
+    "sha256": "7d303c37ce9d812d492b89143aafed86477a764bc2d9cff0cf84136ae4a1395d",
+    "bytes": 8138
+  },
+  "native_manifest_sha256": "5317425948556ca772987fa31935d00c2fdd24298f5fe3e9e58a80d7a80617ca",
+  "independent_matching_files": 68
+}
