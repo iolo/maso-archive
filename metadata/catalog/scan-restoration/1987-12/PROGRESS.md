@@ -343,3 +343,7 @@ Restored the domestic news digest, including the column continuations for the so
 ## Supplementary material on page 161
 
 Restored the December education and events calendar, with the event, venue and contact identified for each of its 16 dated rows. [Page receipt](unlisted-161.json)
+
+## Supplementary material on page 171
+
+Restored the Apple 256K RAM disk advertisement alongside the overseas news column, including the 85,000-won price, operating systems and dealer. [Page receipt](unlisted-171.json)
