@@ -289,3 +289,7 @@ Checked the four showroom photographs, computer and monitor prices, gift offer, 
 ## 소비자에게 만족을 드리는 MICRO COMPUTER · 애플에서의 획기적인 한글, page 55
 
 Transcribed the upper business-software and hardware price table and the lower Apple Hangul board advertisement, including the labelled connection photograph. The [supplementary receipt](unlisted-055.json) pins the transcription and original scan.
+
+## IBM-PC 유틸리티 디스크가 하나 더 나왔습니다., page 61
+
+Checked both columns of the two-disk directory and their program names and references against this July impression. The [supplementary receipt](unlisted-061.json) pins the transcription and original scan.
