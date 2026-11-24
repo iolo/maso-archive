@@ -69,3 +69,7 @@ Restored all seven book reviews, including their cover photographs, author and p
 ## 애독자광장, pages 166–167
 
 Restored the four letters with their editorial replies, including the cross-page ASCII C question. Checked the request for zero-filled DS regions, the May 1985 reference and the subscription delivery dates. The [article receipt](0030.json) records a match across 124 files in two independent exports.
+
+## 신제품 안내, pages 150–151
+
+Restored six product announcements and five photographs, including the published GS-386, Clipper board, modem and Talkstar specifications. Kept the right-hand retail advertisement on page 151 separate. The [article receipt](0024.json) records a match across 93 files in two independent exports.
