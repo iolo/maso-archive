@@ -103,3 +103,7 @@ Both notices give the old Yeouido and new Seocho addresses, the September 5 cuto
 Restored the 60K CP/M RAM-disk amendments and the 21-line BASIC download. All 16 literal POKE operands agree with the corresponding bytes in table 3. All 15 addresses shared by tables 2 and 4 agree after the printed offset. The author reports testing limitations for 44K CP/M. The [article receipt](0017.json) records a match across 65 files in two independent exports.
 
 The RAM-disk table check counted 19, 20 and 18 literal address/value pairs in tables 2, 3 and 4 respectively. The boxed 256-byte copy range in table 2 is recorded separately from those values. [RAM-disk verification](0017.json)
+
+## Fifth national microrobot competition notice, printed page 137
+
+Restored the rules, schedule and contact details. The October 30 final at Seoul National University judged the center-finding event by elapsed time. [Contest notice](unlisted-137.json)
