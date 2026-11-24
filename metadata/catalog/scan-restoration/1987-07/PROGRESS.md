@@ -449,3 +449,7 @@ Transcribed both Pascal programs in the graphic transformation lesson. MAT.PAS h
 ## 컴퓨터 그래픽 : 그래픽 알고리즘(3) : 그래픽 변환 알고리즘, pages 188–200
 
 Checked the four sections on transformations against the printed pages, including the matrices, ten numbered figures and both Pascal programs. The listing download matches the two reviewed program transcriptions. The [article receipt](0036.json) records a match across 185 files in two independent exports.
+
+## MSX 탁상 메모철, listing transcription on pages 218–224
+
+Transcribed the 368 numbered lines of MEMO.LIB and 679 numbered lines of MEMO.PAS. The [listing receipt](0039-printed-pascal.json) locates each of the fourteen panels on the original pages. The margin on page 219 explains the editorial line numbers and how to enter wrapped lines. Menu padding is approximate. The prose, diagrams, screen examples and independent article builds remain pending.
