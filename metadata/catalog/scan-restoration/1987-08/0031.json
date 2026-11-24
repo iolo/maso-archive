@@ -1,0 +1,39 @@
+{
+  "article": {
+    "path": "archive/scans/1987-08/packages/whole-issue/0031.json",
+    "sha256": "48c1a08ccd8602b3d7a19933aca86dc124bae36d46bd1c0d32ace2021d2eceb4",
+    "bytes": 31636
+  },
+  "title": "오토캐드를 써보자",
+  "toc_entry_id": "maso-1987-08-toc-0031",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0031/map.json",
+    "sha256": "cff3626bc23122683b49983fffbeec60137e4f339002f160ae1b1abdbe27aadc",
+    "bytes": 20106
+  },
+  "reading": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0031/reading.json",
+    "sha256": "530cd994f48fe90308258f578525371a69aa1c69e3d141d25cedfb0e935b8d82",
+    "bytes": 37603
+  },
+  "native_manifest_sha256": "3c664c650c9ca23c6a388bf72a347ab98a38c050087ea09cfa38776c1420fbda",
+  "independent_matching_files": 137,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "6b571dad928e023e1b41260b0167e4f196e80d3da113c1e39b897e6166052602",
+    "bytes": 1679
+  },
+  "listing_check": {
+    "printed_page": 190,
+    "line_count": 54,
+    "selectors": [
+      "POLYGON",
+      "FIL-2CIR",
+      "TAN-2CIR",
+      "copy-PAR"
+    ],
+    "repeated_side_count_prompts": 2
+  }
+}

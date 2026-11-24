@@ -251,3 +251,7 @@ The reference retains the DOS, batch and EDLIN command forms, separate COPY entr
 ## Global computers and G7 adapter cards, printed page 203
 
 Preserved the two dealer notices, separate bundle specifications, both product photos and the full G7-A/G7-B comparison, including the unchecked memory row. [Transcription receipt](unlisted-203.json)
+
+## 오토캐드를 써보자, printed pages 188–192
+
+Transcribed the four AutoCAD menu macros from page 190, including the repeated side-count question and printed punctuation. The screen diagram and three tablet figures retain the menu layouts, the 10-by-3 grid and the lettered calibration points. The [article receipt](0031.json) records a match across 137 files in two independent exports.
