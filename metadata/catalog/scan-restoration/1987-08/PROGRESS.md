@@ -415,3 +415,7 @@ Checked the dictionary specifications, 9,500 won price and all 27 books in three
 ## Clover MSX cartridge catalog, printed page 102
 
 Transcribed 33 game titles and their MSX compatibility labels, component and software offers, and distributor recruitment. [Transcription receipt](unlisted-102.json)
+
+## Clover cartridge and slot cleaner, printed page 103
+
+Restored the product photograph, directions A–E, offer, release date and manufacturer contact. [Transcription receipt](unlisted-103.json)
