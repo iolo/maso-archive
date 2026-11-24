@@ -171,3 +171,7 @@ Read the four international rate bands, three distributor columns and revised gi
 ## Supplementary material on page 241
 
 Read the three parts of the giro slip. Each prints the Seocho office address and the new 587 telephone number. [Page receipt](unlisted-241.json)
+
+## Supplementary material on page 242
+
+Checked the tax invoice, annual subscription prices, charter and shareholder names, including Seorin Electronics. [Page receipt](unlisted-242.json)
