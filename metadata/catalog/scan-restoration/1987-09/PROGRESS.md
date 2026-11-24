@@ -89,3 +89,7 @@ Restored the survey of business-software classes, the newspaper clippings and al
 ## 정보지 안내, printed page 155
 
 Restored the directory of six industry and vendor newsletters, their topic lists and their contact details. Two entries continue at the top of the next column. The [article receipt](0038.json) records a match across 48 files in two independent exports.
+
+## 신간안내, printed pages 157–158
+
+Restored the seven reviews and cover images, including the printed credits, publisher, page count and price for every book. The AutoCAD review discusses both versions 2.5 and 2.6. The [article receipt](0039.json) records a match across 51 files in two independent exports.
