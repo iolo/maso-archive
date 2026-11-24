@@ -399,3 +399,7 @@ Compared the BYTE artwork with the October version and read all three independen
 ## Supplementary material on page 80
 
 Read the Seun merchants’ relocation greeting and all 89 signatories with a source rectangle for each name, telephone number and supplied stall number. [Page receipt](unlisted-080.json)
+
+## Supplementary page coverage check
+
+Matched all 73 supplementary folios in the source survey to the printed contents record on page 9 or to one of 72 page records. Checked the evidence file hashes, source page identities and region source indices. Eight listed articles and the whole-volume checks are still outstanding.
