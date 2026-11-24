@@ -99,3 +99,7 @@ Registered the Keukdong offer inset between the classified columns. [Page receip
 ## Supplementary material on page 179
 
 Registered the illustrated Keukdong advertisement below the classified listings. [Page receipt](unlisted-179.json)
+
+## Supplementary material on page 180
+
+Registered the Brother Computer trade-in offer, machine and software panels. [Page receipt](unlisted-180.json)
