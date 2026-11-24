@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-12/packages/whole-issue/0001.json",
+    "sha256": "3c498c30564089a41202935de2d7a89b045079f1445e464b7e70678f99eb93d3",
+    "bytes": 38153
+  },
+  "title": "자료구조와 알고리즘 : 변형된 리스트의 시뮬레이션",
+  "toc_entry_id": "maso-1987-12-toc-0001",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0001/map.json",
+    "sha256": "1c389b9f2263d3fb9ae28bbfb4dd69ada74c0847a17c2d688e5ea61e5fc50d8e",
+    "bytes": 23810
+  },
+  "reading": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0001/reading.json",
+    "sha256": "57c5873602032fda4ff7262cfe2262c2b911be1b05db06d3e7268a6f1d6f2ff0",
+    "bytes": 98998
+  },
+  "native_manifest_sha256": "ccab567c24642fa0f3e8c3257d8e67919bbc757ba80b5b22e5f4abf1ee3d84a3",
+  "independent_matching_files": 155,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "42bd0329dae931ef837d636f4c74ec8f6aaaba8ed3de6b3c6ee097ee3f7be7f4",
+    "bytes": 5181
+  }
+}

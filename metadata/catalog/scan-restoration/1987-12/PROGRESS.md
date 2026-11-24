@@ -191,3 +191,7 @@ Transcribed the Q&A book offer and identified the illustrated Turbo C manual. [P
 ## 스크린8 하드카피, printed pages 200–201
 
 Restored the Screen 8 printer utility, its diagrams and both output samples. All 22 printed checksums agree with the transcription of the 174-byte program. The [article receipt](0025.json) records a match across 53 files in two independent exports.
+
+## 자료구조와 알고리즘 : 변형된 리스트의 시뮬레이션, printed pages 24–34
+
+Restored the linked-list simulation feature, nine diagrams, sample run, introductory BASIC example and the 174 numbered lines of SIM.PAS. The [article receipt](0001.json) records a match across 155 files in two independent exports.
