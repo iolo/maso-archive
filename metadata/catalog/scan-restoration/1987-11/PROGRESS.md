@@ -107,3 +107,7 @@ Restored the illustrated MS-DOS book offer for readers whose questions were sele
 ## 국내뉴스, printed pages 130–132
 
 Restored 22 domestic news notices, their four section headings and the exhibition photograph. The damaged approval date in the training-center notice is flagged for review. The [article receipt](0011.json) records a match across 257 files in two independent exports.
+
+## 신제품 안내, printed pages 133–135
+
+Restored seven product headings and six specification tables. The SPC-4000 heading and the adjoining Zeus 32UX copy retain their printed association. The [article receipt](0012.json) records a match across 186 files in two independent exports.
