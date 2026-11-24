@@ -85,3 +85,7 @@ Restored the terms of both dBASE III Plus courses, including the six-week course
 ## 학원가에 불어온 패키지 바람, printed pages 88–90
 
 Restored the survey of business-software classes, the newspaper clippings and all nine school entries in the regional course table. The report compares class sizes and fees, including the distinction between private schools and a 30-hour course for business users. The [article receipt](0051.json) records a match across 61 files in two independent exports.
+
+## 정보지 안내, printed page 155
+
+Restored the directory of six industry and vendor newsletters, their topic lists and their contact details. Two entries continue at the top of the next column. The [article receipt](0038.json) records a match across 48 files in two independent exports.
