@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-07/packages/whole-issue/0015.json",
+    "sha256": "abc652ae30faa3e9eb145872a76fc06af06706e987a0ca43b16fef4bbab2e32b",
+    "bytes": 35963
+  },
+  "title": "CP/M의 섹터를 살펴보니",
+  "toc_entry_id": "maso-1987-07-toc-0015",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0015/map.json",
+    "sha256": "eab657bff5ee753e6f30b1d8ce65489b689c18327e9c2a80da1ebd3021bd8d8f",
+    "bytes": 18803
+  },
+  "reading": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0015/reading.json",
+    "sha256": "f0e2bdd9ad4ff797b63f754e06f06115366ba07115b89fb41cfe276a64a40e33",
+    "bytes": 32396
+  },
+  "native_manifest_sha256": "935a8fb48d2e9ca39eae246f1f4d920edb53867455d04a2159c8d7cc327ebef9",
+  "independent_matching_files": 157,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "8fc229ecd4dc69dafc35f4e0c66d64b7467716e5f27d2f80bbaf4ddc150ac346",
+    "bytes": 4178
+  }
+}

@@ -217,3 +217,7 @@ Read the full advertisement in source file 029. Its position before printed page
 ## 정보의 보고(寶庫)가 바로 여러분 곁에 있습니다, page 24
 
 Read the descriptions and cover prices of the publisher’s three magazines and the payment details at the bottom. The [supplementary receipt](unlisted-024.json) pins the transcription and original scan.
+
+## CP/M의 섹터를 살펴보니, pages 122–125
+
+Restored the three sector-editor screens, their 768 bytes and all directory examples. Compared the six key mappings, startup name, read-only flags and deletion markers with the callouts. On page 125 the E.PAS marker is boxed at offset 80, while the printed note says 8C. The [article receipt](0015.json) records a match across 157 files in two independent exports.
