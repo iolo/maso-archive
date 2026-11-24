@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-12/packages/whole-issue/0040.json",
+    "sha256": "2330e4909b109898265c0a4ea804f007a6afade4da41e2983cd3e799cb82b180",
+    "bytes": 5337
+  },
+  "title": "정기 구독자 2000명에게 프로그램 디스켓을 드립니다",
+  "toc_entry_id": "maso-1987-12-toc-0040",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0040/map.json",
+    "sha256": "a32c4dfb9127529b0ad7d8d1382dd038b58283668955e5632a6c6744924fc6ed",
+    "bytes": 3286
+  },
+  "reading": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0040/reading.json",
+    "sha256": "d10de743e1e84cbd9659fe5ca91610408e2efad0c540b0e6d39be4765932508e",
+    "bytes": 4094
+  },
+  "native_manifest_sha256": "e6973ef3c9feab3612c8ec0fa450f3109c3912d28457fabd401772d43a54a8b3",
+  "independent_matching_files": 25
+}

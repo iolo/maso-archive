@@ -47,3 +47,7 @@ Restored the signed MOD examples, Z80 routines and both nine-byte sequences. Ver
 ## 우편번호를 이용한 프로그램 공모, printed pages 12–13
 
 Restored the postal-code tables and map, all entry terms and December prize amounts. Verified the three award tiers against page 13. The [article receipt](0039.json) records a match across 82 files in two independent exports.
+
+## 정기 구독자 2000명에게 프로그램 디스켓을 드립니다, printed page 16
+
+Restored the revised disk application and pickup dates, photograph and both subscription notices. The [article receipt](0040.json) records a match across 25 files in two independent exports.
