@@ -91,3 +91,7 @@ Registered the vertical contributor invitation beside the new-products column. [
 ## Supplementary material on page 175
 
 Registered the Dae-eun dictionary advertisement and its twenty-seven related book panels. [Page receipt](unlisted-175.json)
+
+## Supplementary material on page 178
+
+Registered the Keukdong offer inset between the classified columns. [Page receipt](unlisted-178.json)
