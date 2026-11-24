@@ -51,3 +51,7 @@ Restored the postal-code tables and map, all entry terms and December prize amou
 ## 정기 구독자 2000명에게 프로그램 디스켓을 드립니다, printed page 16
 
 Restored the revised disk application and pickup dates, photograph and both subscription notices. The [article receipt](0040.json) records a match across 25 files in two independent exports.
+
+## Supplementary material on page 6
+
+Registered the repeated Keukdong computer advertisement and its offer, address and sales panels. [Page receipt](unlisted-006.json)
