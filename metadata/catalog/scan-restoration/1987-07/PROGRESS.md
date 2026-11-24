@@ -373,3 +373,7 @@ Read the anniversary date, used-computer list, business applications, three dBAS
 ## 삼성 OA고객센터 오픈!, page 79
 
 Transcribed the July 9 opening, all six seminars with dates and times, the venue map and registration information. The [supplementary receipt](unlisted-079.json) pins the transcription and original scan.
+
+## 애플용 256K 램디스크, page 109
+
+Located the ad to the right of the MHG 2.0 listing and transcribed its price, operating systems, slot and drive descriptions and supplier. The [supplementary receipt](unlisted-109.json) pins the transcription and original scan.
