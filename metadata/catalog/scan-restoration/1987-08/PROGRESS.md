@@ -243,3 +243,7 @@ Checked the 256K RAM board, the 85,000-won price including the system diskette, 
 ## 도스의 버전업, printed pages 193–195
 
 The three-page DOS history includes the contemporary OS/2 forecast, boxed introduction and printed information-year emblem. The RAM disk advertisement on page 195 has a separate checked record. The [article receipt](0033.json) records a match across 57 files in two independent exports.
+
+## 쉬운 MS-DOS(13) : 명령어 총정리, printed pages 196–201
+
+The reference retains the DOS, batch and EDLIN command forms, separate COPY entries, all seven display modes and the printed references to the earlier lessons. Four cartoons and the closing competition announcement have their own records. The [article receipt](0034.json) records a match across 248 files in two independent exports.
