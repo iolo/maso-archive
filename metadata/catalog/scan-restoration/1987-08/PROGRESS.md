@@ -55,3 +55,7 @@ Restored 이기성’s report on computer use in London, Switzerland and Spain, 
 ## 청계천 사람들, printed page 172
 
 Restored the August holiday report and the six shop updates that amend the July Sewoon market map. The recurring invitation is retained beside the report. The [article receipt](0027.json) records a match across 32 files in two independent exports.
+
+## 터보 C의 버그제거, printed page 100
+
+Transcribed both DEBUG sessions and their margin notes. The two sessions repair floating-point division in the early TCC and TC executables. The downloadable transcript matches the reviewed code blocks. The [article receipt](0050.json) records a match across 65 files in two independent exports.

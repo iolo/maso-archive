@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-08/packages/whole-issue/0050.json",
+    "sha256": "0653b109798d21c757a4bf22383c8e14147c1b225fa51fbeec6326e93f86ff91",
+    "bytes": 14175
+  },
+  "title": "터보 C의 버그제거",
+  "toc_entry_id": "maso-1987-08-toc-0050",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0050/map.json",
+    "sha256": "138d0a53feddf7714d24ae8df032c3c8ab1df01a28c8c8877bba1ba34b4c00be",
+    "bytes": 7762
+  },
+  "reading": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0050/reading.json",
+    "sha256": "650d813685f2a7331cd57e58665a530f024161a70491c9aec5891331ab04658c",
+    "bytes": 7024
+  },
+  "native_manifest_sha256": "b602a10508118a63463381c64d0dabd91d4ae52cb700fc552a10cf5c6c588813",
+  "independent_matching_files": 65,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "2874cd5ada34eb9b617cd4991acd02bc247ad33f65f2d23e1f061bb88bd3e6ae",
+    "bytes": 705
+  }
+}
