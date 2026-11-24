@@ -187,3 +187,7 @@ All seven reader questions and editorial answers are present. The last answer re
 ## Jin Computer accessories advertisement, printed page 147
 
 Restored the computer covers, four disk-holder models, serial mouse specifications and Jin Computer contact panel. [Transcription receipt](unlisted-147.json)
+
+## OAS recruitment advertisement, printed page 150
+
+Restored the UNIX developer advertisement with COBOL and C requirements and the August 14 application deadline. [Transcription receipt](unlisted-150.json)
