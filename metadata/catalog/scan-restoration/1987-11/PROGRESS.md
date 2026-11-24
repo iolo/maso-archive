@@ -235,3 +235,7 @@ The November top panel recruits dBASE developers. Checked the replacement panel,
 ## Supplementary material on page 11
 
 Read the Nashua media labels, importer’s address and all three dealer contacts. [Page receipt](unlisted-011.json)
+
+## Supplementary material on page 14
+
+Checked the 3M Olympic diskette advertisement and November dealer list, including the four regions recruiting dealers. [Page receipt](unlisted-014.json)
