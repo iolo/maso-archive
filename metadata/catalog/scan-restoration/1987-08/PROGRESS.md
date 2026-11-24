@@ -383,3 +383,7 @@ Transcribed both BASIC listings and all five diagrams, including the four flowch
 ## MAEC Data Director CX-14 printer switch, printed page 71
 
 Preserved the model-specific control labels, four-computer capacity, serial converter range, service description and contacts. [Transcription receipt](unlisted-071.json)
+
+## Bytesuper AT, XT and Apple-compatible systems, printed page 83
+
+Restored the three Bytesuper product panels, the installment terms, summer discount and seller details. [Transcription receipt](unlisted-083.json)
