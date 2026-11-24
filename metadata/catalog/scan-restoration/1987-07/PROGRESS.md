@@ -109,3 +109,7 @@ Checked the AVR product names, response time, waveform claim and Hando System co
 ## 3M디스켙 차이는 기술입니다., page 3
 
 Read the advertisement, distributor and branch contacts, Seoul Olympics marks and the Shark’s fin packaging note. The reliability figures are the advertiser’s claims. The [supplementary receipt](unlisted-003.json) pins the transcription and original scan.
+
+## 컴퓨터타운 여름방학 특별판매 (왼쪽), page 4
+
+Read the left half of the Computer Town spread with page 5. Preserved the four service descriptions, Yeongdong branch map, class opening date and hours. The [supplementary receipt](unlisted-004.json) pins the transcription and original scan.
