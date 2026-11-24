@@ -59,3 +59,7 @@ Restored all three reader letters and editorial replies, including the illustrat
 ## Supplementary material on page 15
 
 Restored the fourth-anniversary editor’s note, its photograph and credit, and the references to the volume’s Hangul standards coverage and Data Show report. [Page receipt](unlisted-015.json)
+
+## Supplementary material on page 151
+
+Restored the illustrated DOS 3.30 book offer beside the reader letters. [Page receipt](unlisted-151.json)
