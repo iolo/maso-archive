@@ -301,3 +301,7 @@ Verified the three columns of book descriptions and the publisher’s mail order
 ## 국가기술자격 정보처리통신강좌안내, page 160
 
 Checked the certification tracks, six eligibility groups, course durations, opening times and institute address. The [supplementary receipt](unlisted-160.json) pins the transcription and original scan.
+
+## 미성전자 · APPLE 파스칼 GOLD, page 162
+
+Read the used-computer and repair advertisement above the Pascal textbook panel. Both businesses have separate source regions and contact details. The [supplementary receipt](unlisted-162.json) pins the transcription and original scan.
