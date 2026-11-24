@@ -431,3 +431,7 @@ Restored the final AutoLISP installment, the author credit, eleven numbered list
 ## 축소 지향형 곡선, printed pages 146–152
 
 Restored four BASIC listings, three four-level figures and the discussion of angle and array methods. The [article receipt](0008.json) records a match across 108 files in two independent exports.
+
+## 터보 바이덱스 윈도우 II, printed pages 206–213
+
+Restored Han In-cheol’s Turbo Videx Window II, the numbered WINDOW.SYS listing and its three assembly tables. The [article receipt](0027.json) records a match across 113 files in two independent exports.

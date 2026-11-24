@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-12/packages/whole-issue/0027.json",
+    "sha256": "c297e0901067d196a40bb6e3ccf8b95c1b96a732bd08a4c432c523f3dcc47dc2",
+    "bytes": 28253
+  },
+  "title": "터보 바이덱스 윈도우 II",
+  "toc_entry_id": "maso-1987-12-toc-0027",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0027/map.json",
+    "sha256": "8c934d9ba6b5b2e33aafd55fb97ec31b365f476b5fb201b98cba599bcba05c4a",
+    "bytes": 15349
+  },
+  "reading": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0027/reading.json",
+    "sha256": "2728a0d915a891f834ec2c8a38a97af1e4cb2376db9b7fdcbf70a470faf12bf8",
+    "bytes": 65295
+  },
+  "native_manifest_sha256": "1b22b58962b1d7307b8abfbb8e7873f79c9ac3101f64b0d6d296995a6f080e52",
+  "independent_matching_files": 113,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "cce8a31e3eb09d23bcc522820e5a2e6370361eaffc4aec1182540629f4c83b48",
+    "bytes": 15919
+  }
+}
