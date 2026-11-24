@@ -1,0 +1,35 @@
+{
+  "article": {
+    "path": "archive/scans/1987-08/packages/whole-issue/0023.json",
+    "sha256": "5fc5ed6ce22370dc99aa9abec461894dc43e1648f28afe698671e33cf4dc497e",
+    "bytes": 20931
+  },
+  "title": "디버깅 룸·게시판",
+  "toc_entry_id": "maso-1987-08-toc-0023",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0023/map.json",
+    "sha256": "72c5f3e593433dd572de6d1653067d5aa3a649f6c3d44b91813419227ab48c06",
+    "bytes": 11214
+  },
+  "reading": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0023/reading.json",
+    "sha256": "9c812f59580ec6fe5ea4b18202ad30dc2bca4705c6858dea0220c52108d1d722",
+    "bytes": 29639
+  },
+  "native_manifest_sha256": "317543bf1ef5eeaa763133c738bc1c3faa2751d0eefe0d1f87b5367b662e1333",
+  "independent_matching_files": 94,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "a36cf1e41567d03f99a56f67e9b292b3e782113637f14a8639d036745356bfb5",
+    "bytes": 9721
+  },
+  "listing_check": {
+    "data_lines": 176,
+    "data_bytes": 1408,
+    "matching_row_checks": 176,
+    "printed_checksum": 135660,
+    "observed_checksum": 135660
+  }
+}

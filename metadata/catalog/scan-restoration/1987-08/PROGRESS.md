@@ -151,3 +151,7 @@ All six articles listed on the feature divider have independently rebuilt packag
 ## 신간안내, printed pages 155 and 157
 
 All seven book notices include their descriptions, cover evidence, credits, pagination and prices. The intervening advertisement on page 156 is outside the article. The [article receipt](0022.json) records a match across 51 files in two independent exports.
+
+## 디버깅 룸·게시판, printed pages 160–161
+
+The errata and bulletin preserve the omitted assembly passage and the corrected BASIC loader. All 176 DATA rows in the exported text match their printed row checks. The 1,408 bytes sum to the printed 135660. The [article receipt](0023.json) records a match across 94 files in two independent exports.
