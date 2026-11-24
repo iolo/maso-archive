@@ -4,7 +4,9 @@ Updated 2026-11-24. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 ## September 1987 scan volume
 
-The source survey accounts for 244 numbered scans and four cover faces. All 43 listed articles have been located, and 38 have individually verified exports. The remaining 13 catalog entries are section headings. Two articles omitted from the printed contents have also been transcribed, on page 32 and pages 82–85. Cover-to-cover restoration is in progress. [Source survey](metadata/catalog/scan-restoration/1987-09/source-location-survey.json) · [September restoration log](metadata/catalog/scan-restoration/1987-09/PROGRESS.md)
+The source survey accounts for 244 numbered scans and four cover faces. All 43 listed articles have been located, and 39 have individually verified exports. The remaining 13 catalog entries are section headings. Two articles omitted from the printed contents have also been transcribed, on page 32 and pages 82–85. Cover-to-cover restoration is in progress. [Source survey](metadata/catalog/scan-restoration/1987-09/source-location-survey.json) · [September restoration log](metadata/catalog/scan-restoration/1987-09/PROGRESS.md)
+
+The stack-calculator lesson on pages 50–64 includes all 387 numbered Pascal lines and thirteen numbered figures. Its lead also promises a BASIC version that could not be located, so the article is marked partial. [Stack-calculator receipt](metadata/catalog/scan-restoration/1987-09/0008.json)
 
 The CP/M resident disk editor on pages 106–115 has a verified export. Its downloadable Z80 listing joins ten sideways panels in print order. Two independent article builds matched across all 125 files. [Disk editor receipt](metadata/catalog/scan-restoration/1987-09/0012.json)
 
