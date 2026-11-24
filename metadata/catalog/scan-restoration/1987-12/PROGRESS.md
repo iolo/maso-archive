@@ -111,3 +111,7 @@ Registered the Seocho address notice below the debugging column. [Page receipt](
 ## Supplementary material on page 205
 
 Registered the publisher address banner below the JX-80 dump. [Page receipt](unlisted-205.json)
+
+## Supplementary material on page 230
+
+Registered the vertical contributor invitation beside the final program listing. [Page receipt](unlisted-230.json)
