@@ -71,3 +71,7 @@ Transcribed 교육내용의 구성 ②, including the three-mode comparison tabl
 ## Supplementary material on page 182
 
 Transcribed the 청운서림 computer-bookshop advertisement, including its membership card, services, Daegu street map and year-round opening hours. [Page receipt](unlisted-182.json)
+
+## 중앙한글 파일의 연결, printed pages 184–185
+
+Restored both BASIC programs and both file-layout diagrams, including the merge routine split at line 40 across the page turn. The downloadable listing retains the printed filename prompts and the external printer-system file references. The [article receipt](0027.json) records a match across 75 files in two independent exports.

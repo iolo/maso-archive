@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-11/packages/whole-issue/0027.json",
+    "sha256": "f0827ffad5fa6fa6f5e00003b31d2b0cf71fc73358c659bc1f0142c26c4cb08f",
+    "bytes": 16508
+  },
+  "title": "중앙한글 파일의 연결",
+  "toc_entry_id": "maso-1987-11-toc-0027",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-11/restoration/whole-issue/articles/0027/map.json",
+    "sha256": "d6d8d1a92e9ea4b1e57c1b6ff07321531b2f976495a9214e955162d0cc0b98c4",
+    "bytes": 10656
+  },
+  "reading": {
+    "path": "archive/scans/1987-11/restoration/whole-issue/articles/0027/reading.json",
+    "sha256": "def15f295e192195eba22348eddfb2af5a9ae8d2d461ab404a200d3c46b7f940",
+    "bytes": 19078
+  },
+  "native_manifest_sha256": "3ceb09c86afe19f0e848c852c245538c8eff63bf6a78a5ce632a5d3d84142150",
+  "independent_matching_files": 75,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "3cafa4e2e2bcf366ddb0e9f72e99cb95aa59366f1da74c9a2845cfabbab3c987",
+    "bytes": 5552
+  }
+}
