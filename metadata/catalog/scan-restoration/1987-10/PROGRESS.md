@@ -259,3 +259,7 @@ Restored 이찬진’s eighteen TL/1 and Applesoft BASIC listings, three paired 
 ## C를 이용한 윈도우 시스템의 구성, printed pages 133–143
 
 Restored the Turbo C window system, its six listings, and the prose examples. Verified all 1,012 numbered rows against their panel sequences, the four DEMO.PRJ modules in printed order, and the screen, window and menu demo entry points. The text calls the project DEMO.PRG while the listing caption reads DEMO.PRJ. The header and implementation disagree on the spelling of nocursor. The [article receipt](0021.json) records a match across 365 files in two independent exports.
+
+## I/O 라이브러리, printed pages 204–218
+
+Restored IO.INC, DATE.INC and IODEMO.PAS across 24 printed panels. Checked all 1,583 numbered rows, the two keyboard implementations, the pause messages and the date conversion arithmetic across a 400-year Gregorian cycle. The final demo output row on line 513 is illegible, so the article is partial. The [article receipt](0040.json) records a match across 285 files in two independent exports.

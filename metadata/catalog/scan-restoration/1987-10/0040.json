@@ -1,0 +1,41 @@
+{
+  "article": {
+    "path": "archive/scans/1987-10/packages/whole-issue/0040.json",
+    "sha256": "27ceffd4f96b422ded8c639c05d091e95a75d575b7d68bd1038b83292ccd0f00",
+    "bytes": 70945
+  },
+  "title": "I/O 라이브러리",
+  "toc_entry_id": "maso-1987-10-toc-0040",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0040/map.json",
+    "sha256": "0925332bc72b8f1f1b4c5c6c64b57c886ac8c8eb130dffe88dc22ebc29203394",
+    "bytes": 36510
+  },
+  "reading": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0040/reading.json",
+    "sha256": "c20e9786d24798c880d4bf11e3d09c5c78bf21e95d0386f2383efe7e3b8afc8d",
+    "bytes": 146786
+  },
+  "native_manifest_sha256": "71e61e2a5d41bc20a4d6213215eac1e8d8d29b874c194359318adb97982a4ad6",
+  "independent_matching_files": 285,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "dc8d2cb3d7489533629f6e0a40660bd7b090e9a570a3c01e362165ba96a77af7",
+    "bytes": 57387
+  },
+  "source_checks": {
+    "numbered_rows_by_listing": {
+      "IO.INC": 674,
+      "DATE.INC": 394,
+      "IODEMO.PAS": 515
+    },
+    "date_algorithm_check": "Cross-checked the printed cumulative day table and Gregorian/ordinal conversion arithmetic for all 146,097 dates in a 400-year cycle from 1800 through 2199.",
+    "notes": [
+      "IODEMO.PAS includes IO.INC before DATE.INC.",
+      "The longer pause message occurs in PAUSE on line 620. The shorter message occurs in HARD_PAUSE on line 644. The prose interchanges them.",
+      "The scan leaves the final row coordinate unresolved on demo line 513."
+    ]
+  }
+}
