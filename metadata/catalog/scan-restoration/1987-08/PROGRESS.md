@@ -395,3 +395,7 @@ Restored the publisher’s invitation, three distinct classified panels, the cen
 ## Harim eighth-anniversary computer sale, printed page 86
 
 Transcribed the August 1–31 sale, all six system discounts, both disk prices and the three sections of the dealer directory. [Transcription receipt](unlisted-086.json)
+
+## Information Age publisher and shareholders, printed page 97
+
+Read the publisher’s statement, shareholder panel and Yeouido office contact. [Transcription receipt](unlisted-097.json)
