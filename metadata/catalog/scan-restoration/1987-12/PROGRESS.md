@@ -135,3 +135,7 @@ Registered the continuation of the disk catalog, including the Apple, MSX and IB
 ## Supplementary material on page 236
 
 Registered the four-disk announcement and the directory of IBM-PC disks 1 and 2. [Page receipt](unlisted-236.json)
+
+## Supplementary material on page 238
+
+Registered the SUMDOS, SNAP, PC-SHELL and Korean conversion utility notices. [Page receipt](unlisted-238.json)
