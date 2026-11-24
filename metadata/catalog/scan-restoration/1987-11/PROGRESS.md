@@ -279,3 +279,7 @@ Transcribed the 2,092 bytes of VIDEXGR ($4000–$482B) and the 1,152 bytes of VG
 ## 바이덱스 그래픽 패키지, printed pages 186–201
 
 Restored all five Videx listings, 22 numbered command descriptions, the control-key guide, routine index and demo output. The assembler has 996 source lines and 230 symbols. All 2,005 initialized bytes match the independently keyed dump. Five reserved bytes at $47D5–$47D9 carry values in the dump and default to zero in the comparison build. The source preserves both forms. The [article receipt](0029.json) records a match across 274 files in two independent exports.
+
+## Supplementary material on page 102
+
+Read the publisher’s new Seocho-dong address and phone number, plus its continuing postal box and two payment references. [Page receipt](unlisted-102.json)
