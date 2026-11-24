@@ -183,3 +183,7 @@ Checked all four book descriptions, prices and the reply-paid postcard. The prep
 ## Supplementary material on page 244
 
 Checked the reader questionnaire, subscription fields, payment instructions and all three periodical rates. [Page receipt](unlisted-244.json)
+
+## MSX용 확장 램팩의 제작, printed pages 172–176
+
+Restored the MSX RAM cartridge article, including the two-page schematic, two short Z80 examples and all 63 disassembled instructions. Verified the 107 contiguous opcode bytes and the printed branch and call destinations. The [article receipt](0024.json) records a match across 158 files in two independent exports.

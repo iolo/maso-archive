@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-11/packages/whole-issue/0024.json",
+    "sha256": "9183a8ae05869de3ce4ebe68283de80f1da6de01da31cc134a5daa9e85e1d0a6",
+    "bytes": 36169
+  },
+  "title": "MSX용 확장 램팩의 제작",
+  "toc_entry_id": "maso-1987-11-toc-0024",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-11/restoration/whole-issue/articles/0024/map.json",
+    "sha256": "e085ef90c3de413f196c8c5c911b67708ee71cefe6e96bf817c1ae1466f8f76f",
+    "bytes": 22774
+  },
+  "reading": {
+    "path": "archive/scans/1987-11/restoration/whole-issue/articles/0024/reading.json",
+    "sha256": "bbc1f704751cd3ffdf66f21f0887ea3b5ad3911946741726bacb6a1538e72271",
+    "bytes": 24264
+  },
+  "native_manifest_sha256": "82a3111a57b8e240731d260069f228333c9124ee79065fb845fa1c7034e6d24f",
+  "independent_matching_files": 158,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "52a30392a1a26a5566f6dc680f6fe7b270c5983665fafde97833f93115953c43",
+    "bytes": 1661
+  }
+}
