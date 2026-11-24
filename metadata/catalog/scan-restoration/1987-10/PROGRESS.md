@@ -79,3 +79,7 @@ Restored eight corrections to the August and September volumes, including both p
 ## 정기 구독자 서비스 안내, printed pages 238–239
 
 Restored both headlines across the gutter, the photograph, the Apple, MSX and IBM PC disk plans and the allocation terms for the fourth-anniversary offer. The publisher expected roughly 400 disks to remain for new subscribers. The [article receipt](0032.json) records a match across 81 files in two independent exports.
+
+## Editorial and publisher pages 15, 16 and 240
+
+Restored the five-paragraph editor’s note, the publisher’s September 5 relocation notice and street map, all six signed afterwords and all 43 advertiser index rows. The relocation notice explains why the old Yeouido post office box and the new Seocho street address both appear on the October mailer. [Editor’s note](unlisted-015.json) · [Relocation notice](unlisted-016.json) · [Afterwords and advertiser index](unlisted-240.json)

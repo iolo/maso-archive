@@ -4,7 +4,7 @@ Updated 2026-11-24. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 ## October 1987 scan volume
 
-Cover-to-cover restoration is in progress. The four cover faces have verified exports. The survey of all 244 numbered scans located the bodies of 46 of the 47 listed articles. Twelve article packages have verified exports, including a partial record for 청계천 사람들. The four closing forms on pages 241–244 have reviewed transcriptions. [October restoration log](metadata/catalog/scan-restoration/1987-10/PROGRESS.md)
+Cover-to-cover restoration is in progress. The four cover faces have verified exports. The survey of all 244 numbered scans located the bodies of 46 of the 47 listed articles. Fourteen article packages have verified exports, including a partial record for 청계천 사람들. The four closing forms on pages 241–244 have reviewed transcriptions. [October restoration log](metadata/catalog/scan-restoration/1987-10/PROGRESS.md)
 
 ## September 1987 scan volume
 
