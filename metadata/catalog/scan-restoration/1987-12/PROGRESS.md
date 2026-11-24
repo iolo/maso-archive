@@ -171,3 +171,7 @@ Restored the opening of the unlisted Apple LIST interpreter article, its five co
 ## Supplementary material on page 154
 
 Transcribed all five rows in each of the three LIST tables. Recorded the start and end pointers in the printed column order, including the third table’s headings. [Page receipt](unlisted-154.json)
+
+## Supplementary material on page 155
+
+Restored both Applesoft monitor examples, all ten disassembly rows at 0300–0313 and the concluding paragraphs. Mapped and transcribed the separate back-volume stock notice. [Page receipt](unlisted-155.json)
