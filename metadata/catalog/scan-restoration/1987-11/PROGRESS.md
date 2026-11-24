@@ -91,3 +91,7 @@ Restored the opening fourth-anniversary disk offer, the donor photograph and all
 ## Supplementary material on page 17
 
 Restored the IBM-PC and MSX disk catalogs, the November application dates and the December pickup and mailing instructions. [Page receipt](unlisted-017.json)
+
+## Supplementary material on page 147
+
+Restored the boxed 극동시스템 brokerage offer with its office address. [Page receipt](unlisted-147.json)
