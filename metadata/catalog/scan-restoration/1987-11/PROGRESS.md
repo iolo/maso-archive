@@ -243,3 +243,7 @@ Checked the 3M Olympic diskette advertisement and November dealer list, includin
 ## Supplementary material on page 18
 
 Read the first half of the LIBTEK spread. Verified all three PC/AT prices, the GM-6 mouse offer, power supply ratings and sales contact. [Page receipt](unlisted-018.json)
+
+## Supplementary material on page 19
+
+Read the second half of the LIBTEK spread. Verified the software club fee, 2.5-megabit network card specifications, CPU card and keyboard offers, including the printed 40HB drive label. [Page receipt](unlisted-019.json)
