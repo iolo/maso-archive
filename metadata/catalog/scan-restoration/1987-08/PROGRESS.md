@@ -79,3 +79,7 @@ Restored the MEDUSA programmer review, supported chip lists, three-board diagram
 ## 제2회 UNICOSA 연합전시회, printed page 192
 
 Transcribed the exhibition and its public lecture under the AutoCAD article. The print labels the lecture date as the venue and the auditorium as the time. Both labels are preserved. [Transcription receipt](unlisted-192.json)
+
+## 제5회 전국 마이크로 로보트 경연대회, printed page 201
+
+Transcribed the rules, three October dates, eligibility, prizes and university contact from the bottom panel of page 201. [Transcription receipt](unlisted-201.json)
