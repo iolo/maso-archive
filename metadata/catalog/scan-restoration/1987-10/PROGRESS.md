@@ -167,3 +167,7 @@ Restored the second Bill Gates interview installment, from his account of learni
 ## Ten notices on shared pages
 
 Restored the BYTE shop announcement on 92, contributor invitations on 102 and 232, the robot contest on 106, back-volume order notices on 110 and 206, the publisher and Zemina panels on 123, the October 20 school opening on 135, and the relocation advertisements on 187 and 196. The Samsung advertisement preserves the mixed Hangul and Hanja text and all six change-of-address particulars. [Robot contest](unlisted-106.json) · [Zemina](unlisted-123.json) · [Samsung relocation](unlisted-196.json)
+
+## 램상주 하드카피, printed pages 100–106
+
+Restored the installation and optional GR-removal instructions, three figures, all 325 numbered Merlin lines, the 68-symbol table and the 772-byte monitor dump. All 97 row, 40 column and five block checksums pass. The printed listings differ at five byte addresses. The receipt identifies their independent readings. The [article receipt](0016.json) records a match across 248 files in two independent exports.

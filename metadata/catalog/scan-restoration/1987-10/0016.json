@@ -1,0 +1,66 @@
+{
+  "article": {
+    "path": "archive/scans/1987-10/packages/whole-issue/0016.json",
+    "sha256": "30a172c2b18f84074e486f9d7a79afd497f4ae0f550cb5101bf44cf6f820dfab",
+    "bytes": 57626
+  },
+  "title": "램상주 하드카피",
+  "toc_entry_id": "maso-1987-10-toc-0016",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0016/map.json",
+    "sha256": "92fc8dad1d8bc789993e03a036208852316b2d4cdae56ecb2ef4505cfdf6bba1",
+    "bytes": 37295
+  },
+  "reading": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0016/reading.json",
+    "sha256": "ae4b26eb793f4cfd990ce132ae36883835d59ce2c232c79e066be3e636dbce03",
+    "bytes": 65725
+  },
+  "native_manifest_sha256": "0093c3503aefe1e7b070c32a994a46c8482d8fb2dc759a462f79430a6f255fad",
+  "independent_matching_files": 248,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "2b62daf146eccdfa72d585cf7fec332667ce7c647fb83e8d659c110695edd640",
+    "bytes": 16903
+  },
+  "source_checks": {
+    "merlin_lines": 325,
+    "merlin_sha256": "3bd8b4e5064292aabb7fbf1e51d923ac65b00065b33435231b0a8bb9fa392d65",
+    "monitor_sha256": "ae13e96118b0d1afdd87917673512115eccde5d69791d9b79ce491dbbf870dc1",
+    "bytes_per_listing": 772,
+    "row_checksums": 97,
+    "column_checksums": 40,
+    "block_checksums": [
+      "92",
+      "81",
+      "BB",
+      "33",
+      "11"
+    ],
+    "validated_symbols": 68,
+    "byte_disagreements": {
+      "92FF": {
+        "merlin": "D0",
+        "dump": "00"
+      },
+      "9302": {
+        "merlin": "D0",
+        "dump": "00"
+      },
+      "932D": {
+        "merlin": "93",
+        "dump": "94"
+      },
+      "949E": {
+        "merlin": "8D",
+        "dump": "20"
+      },
+      "949F": {
+        "merlin": "00",
+        "dump": "04"
+      }
+    }
+  }
+}
