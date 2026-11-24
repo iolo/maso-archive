@@ -349,3 +349,7 @@ Checked the July summer-sale prices, the no-card installment terms, Apple and XT
 ## 대우전자 컴퓨터 전시장 이전안내, page 201
 
 Restored the Daewoo showroom notice, including the exhibit list, map and both telephone changes announced for August 6. The [supplementary receipt](unlisted-201.json) pins the transcription and original scan.
+
+## 디버깅 룸 · 게시판 · 한방 브레인 · 욕구 충족, page 161
+
+Transcribed four corrections to the June volume, the July bulletin on contributor payments, copying and disk ordering, and both advertisements. The June LOG/USR correction and July disk sides are identified in the text. The [supplementary receipt](unlisted-161.json) pins the transcription and original scan.
