@@ -29,3 +29,7 @@ The survey cross-check now verifies that the 13 heading IDs and 43 article IDs a
 ## 윤석민의 컴퓨터 만화 123, printed pages 35, 61, 77, 105, 196 and 232–233
 
 Restored seven signed cartoons from their shared pages. Checked all eight exported crops, their captions and the two editorial introductions. The final cartoon has separate question and answer panels. The contents lists only the strips on 35, 61 and 105. The [article receipt](0030.json) records a match across 16 files in two independent exports.
+
+## dBASE III Plus 통신강좌가 있다길래, printed page 110
+
+Verified the interview and all three columns against the shaded panel. The six-week correspondence course cost 20,000 won. The contents lists page 107 and prints 통신강좌가, while the article heading reads 통신강의가. The [article receipt](0031.json) records a match across 24 files in two independent exports.

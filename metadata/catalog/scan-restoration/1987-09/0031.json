@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-09/packages/whole-issue/0031.json",
+    "sha256": "0f41aa6500df2975e5a576756cf4d5ab3ebba57a5e1f012453e3553c39487541",
+    "bytes": 5282
+  },
+  "title": "dBASE III Plus 통신강좌가 있다길래",
+  "toc_entry_id": "maso-1987-09-toc-0031",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0031/map.json",
+    "sha256": "65e08c0b30b20955047808bb679d744cd66e11f425f24fc9b0a20b6241bf690e",
+    "bytes": 3757
+  },
+  "reading": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0031/reading.json",
+    "sha256": "a11b88b70e731dd58f3487462b14bfaebe11a17d59179953ba152b6ce11f0317",
+    "bytes": 8310
+  },
+  "native_manifest_sha256": "ed937ba3038725eda7431031510a550b527783b805fa2dc510f62011cbf315a1",
+  "independent_matching_files": 24
+}
