@@ -12,7 +12,11 @@ Two independent volume builds matched across all 5,813 files. The standalone che
 
 ## December 1987 scan volume
 
-Cover-to-cover restoration is in progress. Verified the 232 numbered scans, four cover faces and 49 frozen catalog identities. Both donor notes identify missing pages 129–136 and 191–192. [December restoration log](metadata/catalog/scan-restoration/1987-12/PROGRESS.md)
+Cover-to-cover restoration of the supplied December 1987 volume is complete. All 232 numbered scans and four cover faces are accounted for. Its 49 contents entries resolve to 37 articles and 12 headings. The printed contents and 69 supplementary readings cover 70 folios. [December restoration log](metadata/catalog/scan-restoration/1987-12/PROGRESS.md) · [Page accounting](metadata/catalog/scan-restoration/1987-12/volume-assembly.json)
+
+Thirty-three articles are readable and four are partial. Pages 129–136 and 191–192 are missing, so only references survive for the Korean code table, Sewoon map and reader questionnaire. COPY II CPM has clipped text on pages 219 and 221. [Article availability](metadata/catalog/scan-restoration/1987-12-whole-issue.json)
+
+Two independent volume builds matched across 3,273 files. The standalone export check and all 89 image-restoration regression tests passed. All 16 listing downloads matched their transcriptions. The MSX RAM-card feature’s two object dumps passed all 542 row checksums. [Volume verification](metadata/catalog/scan-restoration/1987-12-whole-issue.json)
 
 ## October 1987 scan volume
 

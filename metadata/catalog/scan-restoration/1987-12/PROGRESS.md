@@ -447,3 +447,9 @@ Restored Jeong Nae-gwon’s MSX RAM-card feature, its seven listings, thirteen d
 ## December 1987 volume assembly
 
 Assembled 37 article packages, 12 section headings and all four cover faces. Matched each of the 232 supplied numbered scans to its place in the volume. The printed contents and 69 supplementary readings account for material on 70 folios, including 21 pages shared with articles. The source ledger records the missing spans 129–136 and 191–192. [Page accounting](volume-assembly.json) · [Supplementary page index](unlisted-dispositions.json)
+
+## Independent verification of the December 1987 volume
+
+Cover-to-cover restoration of the supplied December 1987 volume is complete. Rebuilt all 37 articles and the cover set from their archived inputs. Two independent volume builds matched byte for byte across 3,273 files. The standalone export check passed with repository inputs inaccessible. All 16 listing downloads matched the article transcriptions, and all 89 image-restoration regression tests passed. The exported MSX object listings cover both address ranges and satisfy all 542 printed row checksums. The eight COPY II CPM modules preserve 1,473 consecutive numbered rows across their individual line sequences. [Volume verification](../1987-12-whole-issue.json)
+
+Of the 37 article packages, 33 are readable and four are partial. Three bodies fall entirely within the missing pages. The COPY II CPM package identifies the clipped material on pages 219 and 221. Both back-cover faces retain evidence of a torn corner. [Reader questionnaire](0019.json) · [Sewoon map](0043.json) · [Korean code table](0044.json) · [COPY II CPM](0028.json) · [Cover review](covers.json)
