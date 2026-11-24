@@ -271,3 +271,7 @@ Restored the TURBO-AT and Hangul WORD-P panels, weekday training schedule and da
 ## Supplementary material on page 23
 
 Restored the TURBO-XT offer, Saturday user club notice and all eight EE SYSTEM screen captions. [Page receipt](unlisted-023.json)
+
+## 전자계산기 공학과, printed pages 126–127
+
+Restored the computer engineering column, including the readers’ corrections and the four-year, two-semester curriculum table. The [article receipt](0036.json) records a match across 44 files in two independent exports.

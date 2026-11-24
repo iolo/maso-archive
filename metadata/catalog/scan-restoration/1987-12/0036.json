@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-12/packages/whole-issue/0036.json",
+    "sha256": "2b3a70ff97e3c74b120e5ba75ff62a2d06b427bad013f2e56a8da329e1d8091c",
+    "bytes": 10340
+  },
+  "title": "전자계산기 공학과",
+  "toc_entry_id": "maso-1987-12-toc-0036",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0036/map.json",
+    "sha256": "c7cd10eb4cca7f24617ca26a9cf0fab59fc2d6468a3636be2a50ef44224b6564",
+    "bytes": 5329
+  },
+  "reading": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0036/reading.json",
+    "sha256": "530330cca6af85bb9a70a7753d3493e67299b65e65a3c073bd39d72cf379824b",
+    "bytes": 18136
+  },
+  "native_manifest_sha256": "0786738e91a35cd2a4ab27344ad2cdd65f30830e7baeec5f92ca71f07a2ec45c",
+  "independent_matching_files": 44
+}
