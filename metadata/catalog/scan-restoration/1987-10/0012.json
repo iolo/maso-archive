@@ -1,7 +1,7 @@
 {
   "article": {
     "path": "archive/scans/1987-10/packages/whole-issue/0012.json",
-    "sha256": "cf4d05b0dd9fcbd9a0dfe893b6a0e95fb8f7cd0be1c1d8c55974ce2dd09d99f6",
+    "sha256": "12c5ca71bea1faf0231ffb4e1434424abfb0a531ce5dfb887fc1b8426a15764f",
     "bytes": 37009
   },
   "title": "전자 자물쇠 시뮬레이션",
@@ -15,10 +15,10 @@
   },
   "reading": {
     "path": "archive/scans/1987-10/restoration/whole-issue/articles/0012/reading.json",
-    "sha256": "c251aeaff47e02d24f54a0559c4736f83484c440869e8dd33378d0fd5f894076",
-    "bytes": 29518
+    "sha256": "f96ff8e7144effc6a2f014bd83b9cdd66cb7d93502fc65a239c4cc2be1d630a4",
+    "bytes": 29517
   },
-  "native_manifest_sha256": "b1185e16449157080c4e8d3fa0bfb899d01713b3ff12ad06f85e875b9341138b",
+  "native_manifest_sha256": "9a0a9847324e3176d7e76add91adf50473d118606665a83c870984f9660129d6",
   "independent_matching_files": 166,
   "listing_download": {
     "path": "listing.txt",

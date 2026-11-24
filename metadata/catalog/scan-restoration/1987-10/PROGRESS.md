@@ -219,3 +219,7 @@ Restored the remaining advertisements and catalogs on pages 80–81, 157 and 233
 ## 키보드를 대신한다, printed pages 94–99
 
 Restored the five device sections and the text embedded in their numbered diagrams, including all four mouse variants, three tablet panels and two touchscreen panels. The page 96 optical mouse pad label ends mid-word in print. The closing cartoon remains attached to page 99. The [article receipt](0058.json) records a match across 142 files in two independent exports.
+
+## 전자 자물쇠 시뮬레이션, page 54 column join
+
+Joined the word 회의적이었기 across the last two columns. Two rebuilt exports match across all 166 files. The three printed listings also match the preceding checked transcription byte for byte. [Updated article receipt](0012.json)
