@@ -325,3 +325,7 @@ Transcribed Zemina’s ten products, the previous contest result, the Golden Box
 ## 마이크로 소프트웨어의 리스트 출력은 이렇게, page 49
 
 Restored the magazine’s separate editorial explanation of how the Apple, MSX and IBM PC listings were printed, including both printed control-code examples and the NLQ and draft type samples. The [supplementary receipt](unlisted-049.json) pins the transcription and original scan.
+
+## 실전 MSX(14) : 인터프리터로의 접근(6), pages 42–49
+
+Transcribed 정찬용’s LIST analysis with the flowchart, three ROM subroutines, checksum utility, symbols and separate 320-byte dump. All 40 printed dump checksums and 30 internal branches or calls in the 242-line assembly listing checked out. The lower panels on pages 46, 47 and 49 have separate supplementary records. The [article receipt](0005.json) records a match across 166 files in two independent exports.
