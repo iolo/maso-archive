@@ -447,3 +447,7 @@ Restored the five Pascal listings and the FillVRAM example across 18 folios. The
 ## November 1987 volume assembly
 
 Assembled the 31 article packages, 13 section headings and four cover faces. All 248 supplied scans have an owner or a reviewed page disposition. Twenty-seven articles are readable and four have source qualifications requiring a partial classification. [Assembly receipt](volume-assembly.json)
+
+## November 1987 cover-to-cover restoration and independent verification
+
+The complete supplied sequence contains all 244 numbered pages and four cover faces. Rebuilt all 31 article packages and the cover package independently, then assembled a second volume from them. The two volume manifests and every file they describe matched across 5,813 files in total. The standalone export check passed with repository reads restricted. All 15 listing downloads match the reviewed article text. All 89 image-restoration regression tests passed. Four articles retain partial status. [November volume verification](../1987-11-whole-issue.json)
