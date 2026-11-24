@@ -353,3 +353,7 @@ Restored the Daewoo showroom notice, including the exhibit list, map and both te
 ## 디버깅 룸 · 게시판 · 한방 브레인 · 욕구 충족, page 161
 
 Transcribed four corrections to the June volume, the July bulletin on contributor payments, copying and disk ordering, and both advertisements. The June LOG/USR correction and July disk sides are identified in the text. The [supplementary receipt](unlisted-161.json) pins the transcription and original scan.
+
+## BYTE 전자 · 컴퓨터를 교환하고 싶으십니까?, page 173
+
+Verified the BYTE shop and repair counters and transcribed the separate Brother exchange offer, three trade-in rates and Smarterm software list. The [supplementary receipt](unlisted-173.json) pins the transcription and original scan.
