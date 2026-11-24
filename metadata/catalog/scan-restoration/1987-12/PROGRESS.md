@@ -351,3 +351,7 @@ Restored the Apple 256K RAM disk advertisement alongside the overseas news colum
 ## Supplementary material on page 172
 
 Restored all 22 book descriptions and prices, the December introductory copy, the publisher address and the postal ordering instructions. [Page receipt](unlisted-172.json)
+
+## Supplementary material on page 176
+
+Restored the Bandi Electronics interface and converter services and the Misung Electronics used-computer and monitor repair panel. [Page receipt](unlisted-176.json)
