@@ -421,3 +421,7 @@ Compared both unsequenced images with the numbered scans. The cut takes out the 
 ## July supplementary source accounting
 
 The [source disposition receipt](unlisted-dispositions.json) accounts for the 46 numbered scans outside the article packages and both unsequenced cut advertisements. All 64 numbered supplementary transcriptions are pinned individually, including the twelve foldout advertising panels on pages 90–92. Page 9 has its own contents transcription and also supplies the only surviving evidence for the article listed on page 239.
+
+## 캐드 : 오토캐드를 써보자(5) : 도면작성 명령어, pages 178–186
+
+Restored the drawing commands, six numbered figures, command/result diagrams and the AutoCAD 2.6 sidebar. The coordinate examples retain the printed values alongside their graphical results. The [article receipt](0035.json) records a match across 248 files in two independent exports.

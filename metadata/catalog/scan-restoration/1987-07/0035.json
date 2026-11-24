@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-07/packages/whole-issue/0035.json",
+    "sha256": "2458de8640cbd45e46ac6f2e7e74c0a9892ab61210426fb709d8162110263366",
+    "bytes": 53329
+  },
+  "title": "캐드 : 오토캐드를 써보자(5) : 도면작성 명령어",
+  "toc_entry_id": "maso-1987-07-toc-0035",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0035/map.json",
+    "sha256": "c2ea91d752bcb4fa3837a581f40344d1369f9cdc544a0977ce4cb2b380edf6c4",
+    "bytes": 40392
+  },
+  "reading": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0035/reading.json",
+    "sha256": "3792c78d7df08d4fbc4499ed2adf6d7a7f3b01385d1070d81a3a87fa72c0e904",
+    "bytes": 59938
+  },
+  "native_manifest_sha256": "8b2ada0afb582f901bbf110e1a435018d6c7e78d90e839c703d04ab3ae12380c",
+  "independent_matching_files": 248
+}
