@@ -337,3 +337,7 @@ Read the BYTE software-house opening above the Hosan card advertisement and chec
 ## IBM-PC 유틸리티 디스크가 하나 더 나왔읍니다 · LIFE PC/16+ XT, AT, page 97
 
 Restored the publisher’s second-disk announcement with the July reference to page 61 and the separate LIFE XT/AT specification table. The [supplementary receipt](unlisted-097.json) pins the transcription and original scan.
+
+## 3개월완성 통신강의 · 청운서림, page 149
+
+Read the twelve-week correspondence-course table and the Daegu bookshop advertisement, membership card and map below it. The [supplementary receipt](unlisted-149.json) pins the transcription and original scan.
