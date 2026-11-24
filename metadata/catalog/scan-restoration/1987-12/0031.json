@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-12/packages/whole-issue/0031.json",
+    "sha256": "5735e32be4c8eacfd67e56cec6c10d114c9b10b78a5e3245d1fa02232f6cfa08",
+    "bytes": 32220
+  },
+  "title": "데이터쇼 '87 참관기 II= 76",
+  "toc_entry_id": "maso-1987-12-toc-0031",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0031/map.json",
+    "sha256": "fe3b633fb2663d52687b4457ca9635421df617d2ada8a6c94ba6da5afb90b430",
+    "bytes": 25993
+  },
+  "reading": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0031/reading.json",
+    "sha256": "fb128d3adbfa68f37a5aed363a0e72cc753df65ef2c34b119b6ee4d0e678934d",
+    "bytes": 92772
+  },
+  "native_manifest_sha256": "6e976de315320e564568ac73b02db79379f25b329796b889a175d06f70c5749f",
+  "independent_matching_files": 138
+}

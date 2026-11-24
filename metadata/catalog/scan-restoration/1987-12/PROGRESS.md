@@ -419,3 +419,7 @@ Restored the LQ-2500+ feature, seven color samples, font and fish examples, cont
 ## 제5회 마이크로 로봇 경연대회 참관기, printed pages 116–124
 
 Restored the race report, construction advice and competition rules, including the fourteen entrants and the winning second run of 38초 25. The [article receipt](0034.json) records a match across 143 files in two independent exports.
+
+## 데이터쇼 '87 참관기 II= 76, printed pages 76–88
+
+Restored the second Data Show report with its thirteen pages of Japanese software coverage and all 33 numbered photograph captions. The [article receipt](0031.json) records a match across 138 files in two independent exports.
