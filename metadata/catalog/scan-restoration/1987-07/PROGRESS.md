@@ -249,3 +249,7 @@ Read the model specifications from each table, the additional services box and t
 ## HOST-1600 · 소프트 빌리지, page 12
 
 Read the left half of the two-page HOST advertisement. The headline continues on source page 13. The system specification, asking price, Hangul software and three branch maps belong to this half. The [supplementary receipt](unlisted-012.json) pins the transcription and original scan.
+
+## HOST-800 · 호산컴퓨터시스템, page 13
+
+Read the right half of the HOST spread, including the Apple-compatible system, the gift and membership offers, the other three branch maps and headquarters and service-center details. The [supplementary receipt](unlisted-013.json) pins the transcription and original scan.
