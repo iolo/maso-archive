@@ -489,3 +489,24 @@ Restored 815 numbered lines across three MSX ASM/FORTH listings, five diagrams a
 ## August 1987 whole-volume assembly
 
 The volume ledger connects all 57 contents entries to 43 article packages and 14 section headings. Source accounting covers 242 numbered scans and four cover faces. The printed contents on page 9 and transcriptions on 70 supplementary pages document both the 50 stand-alone pages and material that shares pages with articles. The missing postcard is recorded at 175–176. [Assembly receipt](volume-assembly.json) · [Supplementary page dispositions](unlisted-dispositions.json)
+
+## August 1987 cover-to-cover verification
+
+Restoration of the supplied August 1987 volume is complete. All 246 reading positions are consecutive from the front cover through the back cover. Two whole-volume builds matched across 4,599 files, including the manifest. The second build used independently regenerated exports for all 43 articles and the four-cover package. All 20 listing downloads matched the article transcriptions. The standalone export passed verification with access restricted to the export and the installed schemas. All 89 image-restoration regression tests passed. [Volume verification receipt](../1987-08-whole-issue.json)
+
+Thirty-eight articles are readable. The following five retain source limitations for volunteer review.
+
+- On pages 104–111, 426 of the 695 comparable bytes differ between the Merlin source and the printed monitor dump. Both readings survive. [램상주 하드카피](0011.json)
+- On pages 112–121, the printed ASET instruction lacks an operand. [애플 CP/M용 램상주 툴키트](0012.json)
+- On pages 122–129, an overprinted glyph in example 3 remains uncertain. The 373 printed hex rows pass their checksums. [MSX 구조화 베이직 MSTB](0013.json)
+- The donor reported the questionnaire postcard on pages 175–176 torn out. The contents entry on page 9 and notice on page 174 document it. [애독자 설문지](0029.json)
+- On pages 178–187, two consecutive panels of SPRLIB.TXT jump from line 750 to 800, leaving the BIOS transfer setup incomplete. [ASM/FORTH로 게임을](0030.json)
+
+To reproduce the native volume export from the repository root, use a fresh output directory under `work/`.
+
+```sh
+export PYTHONPATH=.:src
+.venv/bin/python -m tools.pdf_restore.page_issue archive/scans/1987-08/packages/issue/selection.json
+.venv/bin/python -m tools.pdf_restore.image_issue --recipe archive/scans/1987-08/packages/issue/recipe.json --output work/scan-restoration/1987-08-check
+.venv/bin/python -m tools.pdf_restore.image_issue --check --output work/scan-restoration/1987-08-check
+```
