@@ -67,3 +67,7 @@ The [Misung Electronics advertisement](unlisted-158.json) shares a page with the
 ## 터보 파스칼 3.01의 APPEND 버그, printed page 49
 
 Restored the Turbo Pascal 3.01A append note, its inline examples, the OpenForAppend procedure and its demonstration. The listing retains the original 66-character filename type and separate empty-file branch. The [article receipt](0009.json) records a match across 65 files in two independent exports.
+
+## Detachable payment and subscription forms, pages 241–244
+
+Restored both faces of the bank giro slip and the book and subscription mailer. The bank slip still gives the Yeouido office address. The postcard gives the Seocho street address and retains the Yeouido post office box. All 26 transcribed regions refer to the October scans. [Remittance slip](unlisted-241.json) · [Slip reverse](unlisted-242.json) · [Book mailer](unlisted-243.json) · [Subscription form](unlisted-244.json)
