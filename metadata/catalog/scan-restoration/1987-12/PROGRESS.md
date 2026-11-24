@@ -147,3 +147,7 @@ Registered the subscription terms, rate bands and distributor directory. [Page r
 ## Supplementary material on page 241
 
 Registered all three parts of the giro payment form, including the publisher, payment number and address. [Page receipt](unlisted-241.json)
+
+## 1라인 콘테스트 공모안내, printed pages 18–21
+
+Restored the one-line BASIC contest, two-page illustration, entry form, 255-character limit, judging weights and awards. The source repeats the first-place heading in the prize table. The [article receipt](0042.json) records a match across 58 files in two independent exports.

@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-12/packages/whole-issue/0042.json",
+    "sha256": "a4c9f7401a4e3875f5947a23cefc082202a4fc190ef84098045006416590e5f0",
+    "bytes": 14227
+  },
+  "title": "1라인 콘테스트 공모안내",
+  "toc_entry_id": "maso-1987-12-toc-0042",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0042/map.json",
+    "sha256": "e3d4f857a757b67059824464446bde085ae6d663d36f6ee6a26e0a6302a97777",
+    "bytes": 8109
+  },
+  "reading": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0042/reading.json",
+    "sha256": "08ed742ae10776dbd8c1a8aac4f8ec8c079323a1780c3ed5c328811c6f028f22",
+    "bytes": 13493
+  },
+  "native_manifest_sha256": "6b985e2fc0119a5ceabda76fa260ec917d508a638df84caee42a04e06c489749",
+  "independent_matching_files": 58
+}
