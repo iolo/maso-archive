@@ -99,3 +99,7 @@ Restored the boxed 극동시스템 brokerage offer with its office address. [Pag
 ## Supplementary material on page 148
 
 Restored the separate 극동시스템 advertisement, including the computer prices, classes, card terms and location plan. Faint map labels remain flagged. [Page receipt](unlisted-148.json)
+
+## Supplementary material on page 154
+
+Restored the illustrated MS-DOS book offer for readers whose questions were selected. [Page receipt](unlisted-154.json)
