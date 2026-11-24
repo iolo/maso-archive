@@ -27,3 +27,7 @@ Restored all three columns of 취재부의 설문지, the editorial beneath the 
 ## Disk-storage feature divider, printed page 67
 
 Transcribed the title, six entries and footer. All six folios agree with contents page 9 and the catalog. The feature heading links to the page 67 reference scan. Each of the six articles has its own catalog entry. [Divider transcription](unlisted-067.json) · [Heading receipts](headings.json)
+
+## Source-location survey, pages 1–244
+
+Reviewed all 242 supplied numbered scans and verified their reference hashes. Located the bodies of 42 of 43 listed articles. The missing reader postcard accounts for the remaining entry. Seven pages carry two listed articles. The cartoon listed at page 197 appears on pages 92 and 198–201. Page 202 carries a separate technical article omitted from the contents. [Source-location survey](source-location-survey.json)

@@ -1,0 +1,66 @@
+{
+  "volume": "1987-08",
+  "survey": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/source-location-survey.json",
+    "sha256": "ed0b2c8530493f3d2eec3fa49cb5e93ac9139d4ca6ad1cb5ac88035bbd9be5d8",
+    "bytes": 109073
+  },
+  "numbered_sources_checked": 242,
+  "cover_faces_checked": 4,
+  "alternative_images": 0,
+  "located_contents_entries": 42,
+  "unavailable_body_entries": [
+    "0029"
+  ],
+  "section_headings": 14,
+  "shared_article_pages": [
+    56,
+    75,
+    92,
+    198,
+    199,
+    200,
+    201
+  ],
+  "numbered_pages_with_article_and_supplementary_material": [
+    43,
+    64,
+    93,
+    111,
+    117,
+    127,
+    134,
+    138,
+    143,
+    147,
+    150,
+    164,
+    165,
+    168,
+    171,
+    174,
+    192,
+    195,
+    201,
+    207
+  ],
+  "contents_reference_discrepancies": [
+    {
+      "toc_entry_id": "maso-1987-08-toc-0051",
+      "printed_contents_page": 197,
+      "source": {
+        "path": "archive/scans/1987-08/pages/page-197.jpg",
+        "sha256": "f6f23fc9a3717dc0581e531bafc67aa362e236a3598f89b6255a858681a3e2b1",
+        "bytes": 8883859
+      },
+      "observed_pages": [
+        92,
+        198,
+        199,
+        200,
+        201
+      ],
+      "finding": "The first cartoon and its introduction appear on page 92. Four numbered mosquito cartoons appear on pages 198 through 201. Page 197 contains three columns of DOS commands."
+    }
+  ]
+}
