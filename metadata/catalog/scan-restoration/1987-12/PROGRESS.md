@@ -159,3 +159,7 @@ Read the editor’s December assessment of IBM compatibles, 8-bit coverage, the 
 ## Supplementary material on page 190
 
 Transcribed the separately titled awards editorial beneath the quiz. It explains the readers’ and editors’ votes, identifies the two titles requested on the missing questionnaire and gives the reader award criteria. [Page receipt](unlisted-190.json)
+
+## Supplementary material on page 144
+
+Restored the separately titled AutoCAD 2.6 and Release 9 report below the AutoLISP article, including command names and the three-column continuation. [Page receipt](unlisted-144.json)
