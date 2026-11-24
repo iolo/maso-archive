@@ -97,3 +97,7 @@ Read the contributor invitation and contact details across the lower panel. The 
 ## FOR YOUR COMPUTER, page 151
 
 Read the four disk-holder capacities, mouse specifications and dealer line in the right-hand advertising strip. The first three columns belong to the new-products article. The [supplementary receipt](unlisted-151.json) pins the transcription and original scan.
+
+## 놀랐습니다! 트라이젬88+, page 1
+
+Read the landscape TriGem advertisement clockwise and mapped its regions back to the original scan. Checked the eight features, base price and dealer list. The [supplementary receipt](unlisted-001.json) pins the transcription and original scan.
