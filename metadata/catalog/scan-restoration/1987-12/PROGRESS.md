@@ -259,3 +259,7 @@ Restored the facing winter-sale page, its Royal and HOST system prices, installm
 ## Supplementary material on page 10
 
 Restored the first half of the Royal Computer spread, including the three store services and both showroom maps. [Page receipt](unlisted-010.json)
+
+## Supplementary material on page 11
+
+Restored the 20% sale and the ROMAX-V2, ROMAX-16 TURBO and V64CP specifications and dealer details. [Page receipt](unlisted-011.json)
