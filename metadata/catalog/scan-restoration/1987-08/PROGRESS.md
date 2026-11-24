@@ -391,3 +391,7 @@ Restored the three Bytesuper product panels, the installment terms, summer disco
 ## Advertising invitation and three small-business panels, printed page 96
 
 Restored the publisher’s invitation, three distinct classified panels, the center photograph and all advertised contact numbers. [Transcription receipt](unlisted-096.json)
+
+## Harim eighth-anniversary computer sale, printed page 86
+
+Transcribed the August 1–31 sale, all six system discounts, both disk prices and the three sections of the dealer directory. [Transcription receipt](unlisted-086.json)
