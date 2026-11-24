@@ -147,3 +147,7 @@ Restored the diskette catalog with all 198 bulleted entries in the Apple, MSX an
 ## Subscription rates and national distributor directory, printed page 237
 
 Checked the domestic rates, all eight overseas prices and the 42 distributor entries. The four annual overseas rates are twice the corresponding six-month rates. The address change notice and the two empty postal-code boxes are preserved. [Subscription and distributor receipt](unlisted-237.json)
+
+## 미국에서 본 PC의 활용, printed pages 225–228
+
+Restored 최재혁’s account of American university computing and bulletin boards. Checked the reading order around all seven Macintosh screenshots and the split words across columns and pages. The [article receipt](0033.json) records a match across 91 files in two independent exports.

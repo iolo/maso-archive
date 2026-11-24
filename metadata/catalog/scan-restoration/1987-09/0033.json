@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-09/packages/whole-issue/0033.json",
+    "sha256": "4db155c306fadb8f9ec36af8b6e4deca3174ae21ab982c591e98444218cf494d",
+    "bytes": 20351
+  },
+  "title": "미국에서 본 PC의 활용",
+  "toc_entry_id": "maso-1987-09-toc-0033",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0033/map.json",
+    "sha256": "e501908eb708cbd98e1569ce20f7fc07ad1191e005add94bc54f42c791821007",
+    "bytes": 14982
+  },
+  "reading": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0033/reading.json",
+    "sha256": "f147fc1c8656349caaf126095dc1d7ba1eb96b325dfe66c98b18bf85f38d9a67",
+    "bytes": 36717
+  },
+  "native_manifest_sha256": "c71cb530e5a95b5757fc8f4289e41747c6a59a3df7e6e94f368a1704411c4bb7",
+  "independent_matching_files": 91
+}
