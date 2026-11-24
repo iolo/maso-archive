@@ -275,3 +275,7 @@ Restored 해외 걸작 만화, including its dialogue, handwritten placard and m
 ## 바이덱스 그래픽 패키지, hexadecimal listings on pages 198–200
 
 Transcribed the 2,092 bytes of VIDEXGR ($4000–$482B) and the 1,152 bytes of VGC.ASCII ($4800–$4C7F). Checked all 406 printed row sums, the eight column sums in each of the 22 blocks, and all 22 block totals. The evidence records the page and region for each column. Listing 2 ends with a four-byte row. The prose, assembler and BASIC listings and combined article export remain in progress. [Listing evidence](0029-hex-listings.json)
+
+## 바이덱스 그래픽 패키지, printed pages 186–201
+
+Restored all five Videx listings, 22 numbered command descriptions, the control-key guide, routine index and demo output. The assembler has 996 source lines and 230 symbols. All 2,005 initialized bytes match the independently keyed dump. Five reserved bytes at $47D5–$47D9 carry values in the dump and default to zero in the comparison build. The source preserves both forms. The [article receipt](0029.json) records a match across 274 files in two independent exports.

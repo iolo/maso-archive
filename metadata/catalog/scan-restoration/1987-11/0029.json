@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-11/packages/whole-issue/0029.json",
+    "sha256": "7921e2767f76163fc68029e641fc39334e961a6855b6fc2b75e0428b56dd0e62",
+    "bytes": 70161
+  },
+  "title": "바이덱스 그래픽 패키지",
+  "toc_entry_id": "maso-1987-11-toc-0029",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-11/restoration/whole-issue/articles/0029/map.json",
+    "sha256": "812db698b7f8aec7a93c8ad13ab29a277c1b18f107afaf5a06d52d3149d24471",
+    "bytes": 41084
+  },
+  "reading": {
+    "path": "archive/scans/1987-11/restoration/whole-issue/articles/0029/reading.json",
+    "sha256": "f2d28681c0eac4a5d62a04ab07a979f359a2f6ca02d0b45c302fd4a4d858dcd0",
+    "bytes": 203250
+  },
+  "native_manifest_sha256": "6f17dd8a053091d721b7fc26025189a36d5f090ce40f2d938279f51087e7d047",
+  "independent_matching_files": 274,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "6fd9f46ac8b30dbf7eb8fb8c9172c4ef83b1ba8e8cb827d3bc9e7b8c34ae6eb5",
+    "bytes": 75054
+  }
+}
