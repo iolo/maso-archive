@@ -123,3 +123,7 @@ Checked the reader questions, subscription application fields, annual prices for
 ## 플로피 디스크 드라이브, printed pages 68–70
 
 Restored the floppy drive article and all four labeled figures. Checked the split sentence on the read/write head, the head-load discussion continued on page 70, and the signal and component labels against the diagrams. The [article receipt](0041.json) records a match across 72 files in two independent exports.
+
+## 과월호가 바닥나고 있습니다, printed page 93
+
+Restored the publisher’s back-volume availability notice and its two index references. The drive guide and diskette photograph have separate article ownership. [Transcription receipt](unlisted-093.json)
