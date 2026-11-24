@@ -391,3 +391,7 @@ Transcribed the printer article, both illustrated examples and all 150 numbered 
 ## 복덕방, printed pages 177–179
 
 Restored the classified notices and the two-column secondhand price guide, with the advertisements on pages 178 and 179 accounted for separately. The [article receipt](0014.json) records a match across 68 files in two independent exports.
+
+## Supplementary material on page 240
+
+Restored the year-end editorial notes, the staff photograph and its eight names, and the advertiser index with all 43 entries and their printed page or cover references. [Page receipt](unlisted-240.json)
