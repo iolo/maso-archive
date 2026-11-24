@@ -227,3 +227,7 @@ Checked both turbo mainboards, the two-column stock list, the printer test sheet
 ## Supplementary material on page 8
 
 Checked the GoldStar photograph, the November KS certification badge, both media specification tables and distributor list. [Page receipt](unlisted-008.json)
+
+## Supplementary material on page 10
+
+The November top panel recruits dBASE developers. Checked the replacement panel, service list, training, installment terms and the Yeouido office number. [Page receipt](unlisted-010.json)
