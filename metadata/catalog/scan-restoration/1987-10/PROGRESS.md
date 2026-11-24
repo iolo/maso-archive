@@ -251,3 +251,7 @@ Restored the DBF header and field tables, the example that uses the library, and
 ## I/O번지의 활용, printed pages 188–196
 
 Restored all eighteen Apple I/O listings, the connector pinout and both switch tables. Assembling all seven 6502 listings reproduced their 311 printed instruction bytes. The two copies of the bell routine and the two copies of the music routine agree. The screen and noise examples each have two different printed implementations, both preserved. The [article receipt](0037.json) records a match across 500 files in two independent exports.
+
+## TL/1의 활용, printed pages 178–187
+
+Restored 이찬진’s eighteen TL/1 and Applesoft BASIC listings, three paired Pascal examples and the benchmark table. All six printed speed ratios agree after rounding. The quiz has four solutions. Both ROM conversion permutations round-trip across all 256 byte values and 4,096 addresses. The two scroll listings retain their exchanged captions. The [article receipt](0036.json) records a match across 518 files in two independent exports.

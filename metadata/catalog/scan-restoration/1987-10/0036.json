@@ -1,0 +1,76 @@
+{
+  "article": {
+    "path": "archive/scans/1987-10/packages/whole-issue/0036.json",
+    "sha256": "88db892ba0e60f950ba06763c49b8cef63454b4c41340e6fb411326034d2e8df",
+    "bytes": 117149
+  },
+  "title": "TL/1의 활용",
+  "toc_entry_id": "maso-1987-10-toc-0036",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0036/map.json",
+    "sha256": "3172096fda12c72b278a98bd7520951e0f89a7db66b1fc8f9b8ddbe02e637ba4",
+    "bytes": 57698
+  },
+  "reading": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0036/reading.json",
+    "sha256": "1cf83771f3f78a6903d036c58674062b461120408e974208bca1075d86ba3690",
+    "bytes": 88101
+  },
+  "native_manifest_sha256": "be41119f7ea1688113828343c4aaa5fa20b5408c1f9a34e4d9d965d31084e771",
+  "independent_matching_files": 518,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "48afef10a26a290b74b5c8f74c871459486a5b6f1ba25e8135eeba9015533a5a",
+    "bytes": 15982
+  },
+  "source_checks": {
+    "numbered_rows_by_listing": [
+      44,
+      39,
+      18,
+      36,
+      14,
+      7,
+      7,
+      4,
+      10,
+      4,
+      108,
+      55,
+      26,
+      82,
+      66,
+      5,
+      84,
+      47
+    ],
+    "verified_benchmark_ratios": 6,
+    "quiz_solutions_roosters_hens_chicks": [
+      [
+        0,
+        25,
+        75
+      ],
+      [
+        4,
+        18,
+        78
+      ],
+      [
+        8,
+        11,
+        81
+      ],
+      [
+        12,
+        4,
+        84
+      ]
+    ],
+    "rom_data_values_round_tripped": 256,
+    "rom_offsets_round_tripped": 4096,
+    "object_size_hex": "0x2f8"
+  }
+}
