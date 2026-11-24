@@ -127,3 +127,7 @@ Registered the second half of the publisher’s advertisement, books and softwar
 ## Supplementary material on page 234
 
 Registered the Apple disk catalog and its education, game and utility tables. [Page receipt](unlisted-234.json)
+
+## Supplementary material on page 235
+
+Registered the continuation of the disk catalog, including the Apple, MSX and IBM-PC products. [Page receipt](unlisted-235.json)
