@@ -215,3 +215,7 @@ Checked both Computer Town branch maps and telephone numbers, the ROYAL specific
 ## Supplementary material on page 5
 
 Read the Newtec product badges and the contact box. The November advertisement lists the head office and separate Sewoon and Yongsan shops. [Page receipt](unlisted-005.json)
+
+## Supplementary material on page 6
+
+Checked the Dongseo product range, PRO-16XT hardware specifications, printer and sales counter. [Page receipt](unlisted-006.json)
