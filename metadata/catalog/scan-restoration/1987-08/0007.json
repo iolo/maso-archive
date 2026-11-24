@@ -1,0 +1,39 @@
+{
+  "article": {
+    "path": "archive/scans/1987-08/packages/whole-issue/0007.json",
+    "sha256": "8b414155f368367dc8e852f82704bc68cc7fe260fd443c709c95b59666120705",
+    "bytes": 34272
+  },
+  "title": "애플 인터프리터의 분석(4) : GET, INPUT, READ 입력문",
+  "toc_entry_id": "maso-1987-08-toc-0007",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0007/map.json",
+    "sha256": "e52fbb776a18aae25693306e6c3e521b6d56ff64e3fd0e03bea5f8950407f155",
+    "bytes": 23053
+  },
+  "reading": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0007/reading.json",
+    "sha256": "20ca6ec22e8ad914c87a0dd3a9c81a2020eec2b13ff5e48be6d0ef28832a1d3e",
+    "bytes": 50492
+  },
+  "native_manifest_sha256": "7d27d38bfd9e2adab6de604bfc260b8135f048ec24fca6e3026a9bfac514671c",
+  "independent_matching_files": 149,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "3dc0b28a339de1c6f5ade4281ff8c9340a0cc16d275e8e5dc2e4c6790cd87052",
+    "bytes": 2366
+  },
+  "source_checks": {
+    "printed_figures": 10,
+    "printed_tables": 3,
+    "rom_instruction_rows": 80,
+    "unique_printed_instruction_bytes": 178,
+    "dual_entry_offsets": [
+      "DBE8",
+      "DBE9"
+    ],
+    "decoded_dcdf_message_hex": "3f45585452412049474e4f5245440d00"
+  }
+}

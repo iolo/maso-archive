@@ -457,3 +457,7 @@ Restored the command interpreter lesson, including two diagrams, 128 ROM instruc
 ## 애플속의 버그(2) :, printed pages 44–49
 
 Restored all six sideways Merlin panels and the three checksum blocks for BANDAIDS. The two printed listings agree on all 387 bytes. All 49 row checksums, 24 column checksums and three block totals agree. The 17 relocation records end at the printed terminator. The [article receipt](0006.json) records a match across 123 files in two independent exports.
+
+## 애플 인터프리터의 분석(4) : GET, INPUT, READ 입력문, printed pages 50–56
+
+Transcribed all ten figures, three tables and the ROM listings for GET, INPUT and READ. Checked the branch targets, operand bytes and overlapping entries at DBE8 and DBE9. Figure 7 prints EGNORED while the message bytes spell IGNORED. The [article receipt](0007.json) records a match across 149 files in two independent exports.
