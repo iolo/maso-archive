@@ -119,3 +119,7 @@ Mapped 182 regions on pages 4–6, 8, 10–14, 25, 93, 129–131, 171, 177 and 1
 ## MSX2용 프린터 스풀러, printed pages 116–117
 
 Restored the MSX2 DOS printer spooler and its BASIC file maker. All 80 eight-byte rows agree with their printed checksums, covering 640 contiguous bytes. Runtime behavior was not tested. The [article receipt](0018.json) records a match across 65 files in two independent exports.
+
+## Contributor invitation on page 117
+
+The separate publisher notice below the BASIC file maker includes four paragraphs about submissions, the editorial office address and its phone number. [Notice receipt](unlisted-117.json)
