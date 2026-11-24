@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-08/packages/whole-issue/0041.json",
+    "sha256": "33f2f6183efe22fe4a9715347c2b99d67700257e5c38096ba83a95f7dd11bf9c",
+    "bytes": 16239
+  },
+  "title": "플로피 디스크 드라이브",
+  "toc_entry_id": "maso-1987-08-toc-0041",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0041/map.json",
+    "sha256": "e3dc996b612ccbdd0384f4bb4409b61e31bc9ee122de827c8c01f1ebe75076ce",
+    "bytes": 11091
+  },
+  "reading": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0041/reading.json",
+    "sha256": "c0743855c91842f7bfc7c228c0a54b89ff4446f36f2ea39faced59c79349306f",
+    "bytes": 26565
+  },
+  "native_manifest_sha256": "126ac4b2cf25134c5f3d5c17f006f9807f52bf9f7097ed541886a4b18b39704d",
+  "independent_matching_files": 72
+}

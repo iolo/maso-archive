@@ -119,3 +119,7 @@ Checked the four catalogue descriptions and prices, split-off postal panel, PO b
 ## 정기구독 신청서 / 정기구독 안내서, printed page 244
 
 Checked the reader questions, subscription application fields, annual prices for all three magazines, payment options and subscriber benefit. [Transcription receipt](unlisted-244.json)
+
+## 플로피 디스크 드라이브, printed pages 68–70
+
+Restored the floppy drive article and all four labeled figures. Checked the split sentence on the read/write head, the head-load discussion continued on page 70, and the signal and component labels against the diagrams. The [article receipt](0041.json) records a match across 72 files in two independent exports.
