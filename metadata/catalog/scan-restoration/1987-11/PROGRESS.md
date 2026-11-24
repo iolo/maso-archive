@@ -443,3 +443,7 @@ Matched 53 standalone folios to their reviewed readings and recorded seven relat
 ## 터보 파스칼 지원 시스템, printed pages 212–229
 
 Restored the five Pascal listings and the FillVRAM example across 18 folios. The original font writer produced a 2,048-byte font equal to an independent reconstruction from the 1,432 printed bytes. Both applications passed a host syntax and type check with substitutions for MSX hardware. Native graphics and I/O execution remain unverified. The [article receipt](0032.json) records a match across 288 files in two independent exports.
+
+## November 1987 volume assembly
+
+Assembled the 31 article packages, 13 section headings and four cover faces. All 248 supplied scans have an owner or a reviewed page disposition. Twenty-seven articles are readable and four have source qualifications requiring a partial classification. [Assembly receipt](volume-assembly.json)
