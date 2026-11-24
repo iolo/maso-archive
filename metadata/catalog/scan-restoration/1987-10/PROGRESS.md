@@ -107,3 +107,7 @@ Restored 오일석’s ten-page Hangul type-design feature, including its contin
 ## 벡터 그래픽을 이용한 문자출력, printed pages 83–87 and 172–173
 
 Restored the vector-lettering explanation, all three machine-specific BASIC examples and all 259 numbered lines of the sideways Turbo Pascal listing. Each of the four programs encodes the same six bytes for the letter A. The [article receipt](0051.json) records a match across 161 files in two independent exports.
+
+## Relocation advertisement on page 87
+
+PC전산 announced its September 7 move beneath the vector-lettering article’s Apple listing. The contact block, signature and street map are transcribed separately. [Advertisement receipt](unlisted-087.json)
