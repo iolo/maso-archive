@@ -49,3 +49,7 @@ Transcribed the September 5 moving date, the notice, both addresses, the street 
 ## MSX용 3.5인치 디스크 드라이브, printed page 32
 
 Restored the three-column unlisted article and the two-drive diagram, including the slot assignments and the MSX-DOS and command-interpreter version thresholds. The reader questionnaire lists it as choice 37. [Transcription receipt](unlisted-032.json)
+
+## PC로 상담해드립니다, printed pages 82–85
+
+Restored the four-page report omitted from the contents. It follows a Samsung appliance dealer using an IBM PC for estimates, instalment schedules and customer mail. The source records include the field report, sidebar interview, photographs, sample estimate and birthday letter, and all eight captioned SALE screens. The report also appears on the cover and as choice 9 in the reader questionnaire. [Opening](unlisted-082.json) · [Estimate](unlisted-083.json) · [Interview and screens 1–4](unlisted-084.json) · [Letter and screens 5–8](unlisted-085.json)
