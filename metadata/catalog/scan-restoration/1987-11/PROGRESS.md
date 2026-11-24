@@ -103,3 +103,7 @@ Restored the separate 극동시스템 advertisement, including the computer pric
 ## Supplementary material on page 154
 
 Restored the illustrated MS-DOS book offer for readers whose questions were selected. [Page receipt](unlisted-154.json)
+
+## 국내뉴스, printed pages 130–132
+
+Restored 22 domestic news notices, their four section headings and the exhibition photograph. The damaged approval date in the training-center notice is flagged for review. The [article receipt](0011.json) records a match across 257 files in two independent exports.
