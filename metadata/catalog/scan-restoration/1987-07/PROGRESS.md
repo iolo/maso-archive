@@ -393,3 +393,7 @@ Read the HOST-1600 offer, membership and gift terms, remaining branch maps and t
 ## 종로서적에는 모든 종류의 소프트웨어가 다 있지요., page 20
 
 Read the headline and visible software boxes in the toy railway illustration. The numbered image preserves the lower left of the drawing where the alternate scan has a cutout. The [supplementary receipt](unlisted-020.json) pins the transcription and original scan.
+
+## 여름방학맞이 대특매 — 종로서적사무기기상사, page 21
+
+Checked the standard and sale price columns against the July scan, including the two Daewoo and two Samsung configurations, and read the shop map and extension. The [supplementary receipt](unlisted-021.json) pins the transcription and original scan.
