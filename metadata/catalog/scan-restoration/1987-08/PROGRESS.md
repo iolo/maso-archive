@@ -207,3 +207,7 @@ Checked both certification categories, the regular and summer classes, weekly du
 ## Hwasin Electronics summer sale advertisement, printed page 144
 
 Restored the seasonal sale, model lists, four gifts, CRT filter and tear-off coupon. The August diskette price and gift list differ from July. [Transcription receipt](unlisted-144.json)
+
+## ATOM KIT and Micro Computer System advertisements, printed page 162
+
+Checked both vendors, the conversion offers, the accounting and medical package tables and their respective prices. [Transcription receipt](unlisted-162.json)
