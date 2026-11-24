@@ -7,3 +7,7 @@ Verified the hash and dimensions of every supplied image. The reading sequence h
 ## Four December cover faces
 
 Read the front title, December date, price, feature lines and spine, the 3M diskette advertisement, the surviving DACOM DNS advertisement and Samsung’s SPC-1500 advertisement. The same torn corner clips opposite sides of the back cover. The review marks the interrupted headline. Two independent cover builds matched across all 11 files. [Cover receipt](covers.json)
+
+## Printed contents on December page 9
+
+Read the three columns and matched 49 catalog identities to the printed regions. Twelve are headings and 37 have printed starting pages. The Data Show report points to page 76. Its frozen catalog field is empty although the title contains the number. The imprint prints November 1 and serial number 50 beneath the December masthead. [Contents receipt](contents-page.json) · [Heading receipts](headings.json)
