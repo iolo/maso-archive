@@ -135,3 +135,7 @@ Restored the eight opening pages. The TriGem dealer strip was read with page 1 r
 ## 베이직 교육방법(1) : 언어와 명령, printed pages 234–236
 
 Restored the editorial lesson on teaching BASIC commands, including the two contrasting HOME examples, the HOME/NEW screen diagram and all three illustrated array dimensions. The misplaced parenthesis in the prose DIM example is retained. The [article receipt](0028.json) records a match across 78 files in two independent exports.
+
+## G7 expansion card advertisement, lower half of printed page 236
+
+The two model columns retain all 14 feature and warranty rows. Nine check marks appear for G7-A and twelve for G7-B. The expansion RAM row is blank under both models. The article and advertisement use separate regions of the same scan. [G7 advertisement](unlisted-236.json)
