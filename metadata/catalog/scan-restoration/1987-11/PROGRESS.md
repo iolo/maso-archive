@@ -219,3 +219,7 @@ Read the Newtec product badges and the contact box. The November advertisement l
 ## Supplementary material on page 6
 
 Checked the Dongseo product range, PRO-16XT hardware specifications, printer and sales counter. [Page receipt](unlisted-006.json)
+
+## Supplementary material on page 7
+
+Checked both turbo mainboards, the two-column stock list, the printer test sheet and the Hong Ick sales contacts. [Page receipt](unlisted-007.json)
