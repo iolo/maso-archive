@@ -191,3 +191,7 @@ Restored the MSX RAM cartridge article, including the two-page schematic, two sh
 ## Supplementary material on page 170
 
 The cartoon 해외 걸작 만화 shares the last AutoLISP page. The reader can compare the spoken request for dinner with the message signed 쥬디 on the monitor. [Page receipt](unlisted-170.json)
+
+## 오토 리스프의 응용 II, printed pages 162–170
+
+Transcribed the ten numbered AutoLISP listings and their examples. Checked all 32 group-code rows across the 16 entity columns on pages 164–165, the twelve reference notes, and the two listings that continue across page turns. The article is partial because the printed CRUISE and DBL source omits punctuation and closing code. The [article receipt](0023.json) records a match across 320 files in two independent exports.
