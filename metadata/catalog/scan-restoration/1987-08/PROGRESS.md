@@ -135,3 +135,7 @@ Restored the domestic market report, five manufacturer profiles and four tables.
 ## 플로피 디스크 사용자 가이드, printed pages 91–93
 
 Restored the MSX and Apple drive buying guide, market history, four fault categories and diskette photograph. The cartoon on 92 and the back-volume notice on 93 have separate records. The [article receipt](0046.json) records a match across 57 files in two independent exports.
+
+## 플로피 디스크, printed pages 72–75
+
+Restored the diskette media article, three figures, glossary and ten-row comparison table. The INITIALIZE and IBM PC/AT breaks are joined. The separate European computing column begins below the article on page 75. The [article receipt](0042.json) records a match across 68 files in two independent exports.

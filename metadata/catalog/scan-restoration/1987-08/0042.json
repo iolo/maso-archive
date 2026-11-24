@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-08/packages/whole-issue/0042.json",
+    "sha256": "a3e6e79f6b38105f1a874ee9c1a8fa697d4c60b9018557d54a69929351c4d1fc",
+    "bytes": 15870
+  },
+  "title": "플로피 디스크",
+  "toc_entry_id": "maso-1987-08-toc-0042",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0042/map.json",
+    "sha256": "b649eaf63688ca03282e8eb5dcef80406052d7225f6b0c7f4a034ea5e52a9c69",
+    "bytes": 11405
+  },
+  "reading": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0042/reading.json",
+    "sha256": "cd2ef6e7337fc524b13bfc89f67e53e53da5f5197aa84a01591e7b5a3f2803ac",
+    "bytes": 23664
+  },
+  "native_manifest_sha256": "e8bb155d82d77cf64f2d31c213effe5d0c7564b374d36d7ff38b8da1fb6c1d9d",
+  "independent_matching_files": 68
+}
