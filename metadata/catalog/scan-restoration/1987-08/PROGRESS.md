@@ -99,3 +99,7 @@ Checked the right half of the Computer Town advertisement, including the 24–36
 ## Intelligent AT · Intelligent XT+, printed page 6
 
 Checked the Intelligent AT and XT+ photographs and specification tables. The August XT+ table explicitly identifies the 8088-II and two 360 KB floppy drives. [Transcription receipt](unlisted-006.json)
+
+## 해외뉴스, printed pages 151–152
+
+Restored the overseas news reports on software coprocessors, BASIC compilers, the IBM XT and a telephone survey of PS/2 buyers. The chart records ten language categories. Its BASIC bar reads 80 percent while the accompanying prose reports 85–90 percent. The [article receipt](0020.json) records a match across 61 files in two independent exports.
