@@ -427,3 +427,7 @@ Restored the second Data Show report with its thirteen pages of Japanese softwar
 ## 오토 리스프의 응용 III, printed pages 138–144
 
 Restored the final AutoLISP installment, the author credit, eleven numbered listings and the sample text drawing. The publisher notice on page 144 has a separate record. The [article receipt](0007.json) records a match across 170 files in two independent exports.
+
+## 축소 지향형 곡선, printed pages 146–152
+
+Restored four BASIC listings, three four-level figures and the discussion of angle and array methods. The [article receipt](0008.json) records a match across 108 files in two independent exports.

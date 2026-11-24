@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-12/packages/whole-issue/0008.json",
+    "sha256": "8196e3b3bf0725de000122f0c3ced4b42c700786c7f5f6a4f5c342ab65c67ff7",
+    "bytes": 26742
+  },
+  "title": "축소 지향형 곡선",
+  "toc_entry_id": "maso-1987-12-toc-0008",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0008/map.json",
+    "sha256": "00b14a77a3c7527e41bbff114b4e1823d65257e1897f93ec9ec9b15d8efba960",
+    "bytes": 13918
+  },
+  "reading": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0008/reading.json",
+    "sha256": "7ea1fe8da349b6a24a926f8e5101aa294ffe8ae3a6b7d339b6c6ced75ddd213e",
+    "bytes": 46531
+  },
+  "native_manifest_sha256": "01fe6eb6ab9c33bfa899f8b9c3f384a7d73c5c7f3ff3ec5497aea3c680648bd6",
+  "independent_matching_files": 108,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "c574c1175875497b5b55e5fb8057a460402d8a196a8f57eca7d4d67573d4b01d",
+    "bytes": 11483
+  }
+}
