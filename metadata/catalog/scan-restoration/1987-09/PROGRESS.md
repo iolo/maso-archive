@@ -19,3 +19,7 @@ Restored the quiz on the upper half of the page, including the stepper-motor ans
 ## 애독자 설문지, printed pages 175–176
 
 Restored both sides of the detachable reader form, including the ten questionnaire winners, five quiz winners, mailing panel and all 41 numbered article choices. The reading records the blue handwritten selections, comments and score of 92. Ambiguous handwriting remains linked to its source regions. The [article receipt](0020.json) records a match across 105 files in two independent exports.
+
+## Source-location survey, pages 1–244
+
+Checked all 244 numbered scans and located body pages for each of the 43 paginated entries. The dBASE correspondence column listed on page 107 is printed on page 110. The cartoon spans seven pages, four more than the contents lists. The MSX disk-drive article on page 32 and the report PC로 상담해드립니다 on pages 82–85 appear in the reader questionnaire but have no catalog identities. Both are recorded for separate transcription. The contents calls the graphics converter an editor and prints M80 for the MX-80 article. [Page survey and discrepancies](source-location-survey.json)

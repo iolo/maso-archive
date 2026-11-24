@@ -1,0 +1,79 @@
+{
+  "volume": "1987-09",
+  "survey": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/source-location-survey.json",
+    "sha256": "8928fdf26d3c057c169b5f9a165e3b883d14e99f01416f5ea7536f3834fb03b0",
+    "bytes": 110468
+  },
+  "numbered_sources_checked": 244,
+  "cover_faces_checked": 4,
+  "alternative_images": 0,
+  "located_contents_entries": 43,
+  "unavailable_body_entries": [],
+  "section_headings": 14,
+  "shared_article_pages": [
+    35,
+    61,
+    77,
+    105,
+    110,
+    196,
+    232,
+    233
+  ],
+  "numbered_pages_with_article_and_supplementary_material": [
+    29,
+    32,
+    79,
+    90,
+    102,
+    135,
+    137,
+    139,
+    154,
+    159,
+    160,
+    162,
+    163,
+    165,
+    170,
+    174,
+    213,
+    228,
+    236
+  ],
+  "contents_reference_discrepancies": [
+    {
+      "toc_entry_id": "maso-1987-09-toc-0031",
+      "printed_contents_page": 107,
+      "source": {
+        "path": "archive/scans/1987-09/pages/page-107.jpg",
+        "sha256": "a81b0cddb322215e364f7707346d73b9c5f87e1a08c0972caf3f05acab2e9152",
+        "bytes": 8419312
+      },
+      "observed_pages": [
+        110
+      ],
+      "finding": "The printed contents gives 107. The column is on the lower portion of page 110, sharing the disk editor article."
+    },
+    {
+      "toc_entry_id": "maso-1987-09-toc-0030",
+      "printed_contents_page": 35,
+      "source": {
+        "path": "archive/scans/1987-09/pages/page-035.jpg",
+        "sha256": "b733da8d17c4a0a83628a7acf825cba98983ad8d390f160060746874d858cd06",
+        "bytes": 8324269
+      },
+      "observed_pages": [
+        35,
+        61,
+        77,
+        105,
+        196,
+        232,
+        233
+      ],
+      "finding": "The contents lists 35, 61 and 105. Four additional pages also carry signed cartoon panels, at 77, 196, 232 and 233."
+    }
+  ]
+}
