@@ -227,3 +227,7 @@ Joined the word 회의적이었기 across the last two columns. Two rebuilt expo
 ## 자료 : 지능형 에디터 개발을 위한 기본에디터의 개발, printed pages 228–232
 
 Restored the five-author research paper, including its UNIX editor design, Hangul/English mode conversion, three architecture diagrams, two four-row tables and all 18 references. The contributor notice below the bibliography has a separate supplementary reading. The [article receipt](0059.json) records a match across 343 files in two independent exports.
+
+## 확장 램팩용 디스크 백업 유틸리티, printed pages 118–123
+
+Restored all four MSX listings. All 123 row checksums agree across the 977-byte dump. Assembling the RAM-pack program reproduced its 486 executable bytes using the printed data addresses and target character code. The alternative single-drive program assembled to all 140 printed bytes. The Korean message strings were transcribed separately. The [article receipt](0019.json) records a match across 222 files in two independent exports.

@@ -1,0 +1,38 @@
+{
+  "article": {
+    "path": "archive/scans/1987-10/packages/whole-issue/0019.json",
+    "sha256": "582af1a9e3a55543b6b54d88310efbb9740900e5c616cc9203e3ec0f4fc58f2c",
+    "bytes": 51006
+  },
+  "title": "확장 램팩용 디스크 백업 유틸리티",
+  "toc_entry_id": "maso-1987-10-toc-0019",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0019/map.json",
+    "sha256": "bcab130fd75644958997a2900d2deb9201551ebe0db4093b667f084e5de34c1e",
+    "bytes": 28949
+  },
+  "reading": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0019/reading.json",
+    "sha256": "7b531b7098d0c11fa929d3c64bcd44e64790cc6fe7d8a9909e80c29e96a12309",
+    "bytes": 53616
+  },
+  "native_manifest_sha256": "a2387a76fe738ba29f494f29dea71a44ff07feef979a2c1083910474fc0b9337",
+  "independent_matching_files": 222,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "bcdabe8d4c865a18fe7919d2634cbec435329dae29c3b7857ca670cb17f0d056",
+    "bytes": 14089
+  },
+  "source_checks": {
+    "listing_1_matching_instruction_bytes": 486,
+    "listing_1_range": "D100–D2E5",
+    "listing_1_comparison": "Assembled with the target 0xA2 character code and absolute addresses of the printed Korean message and work labels. Message text was read from the source and its historical encoding was not reassembled.",
+    "listing_3_matching_object_bytes": 140,
+    "listing_3_range": "0100–018B",
+    "listing_4_checked_rows": 123,
+    "listing_4_bytes": 977,
+    "listing_4_sha256": "e7ba9210750b204e3bbb67eff8fbe5fcb6a1c7b937fc7498f9d72616d2444d49"
+  }
+}
