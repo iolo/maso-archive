@@ -143,3 +143,7 @@ Restored seven product announcements, six product photographs and four specifica
 ## Life Computer System recruitment on page 151
 
 Restored the sales vacancy printed beside the Symbolics 3600 announcement, including the requested introduction, workplace and telephone. [Notice receipt](unlisted-151.json)
+
+## 해외뉴스, printed pages 152–154
+
+Restored four software and three hardware reports, including the four-part key to the expanded-memory diagram. The separate NKP column below it already has its own article receipt. The [article receipt](0025.json) records a match across 145 files in two independent exports.

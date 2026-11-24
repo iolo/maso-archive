@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-10/packages/whole-issue/0025.json",
+    "sha256": "dd27f5d145153f6758f51df6f56d0081c4e96d995ba6928e24f92bd52f198476",
+    "bytes": 33087
+  },
+  "title": "해외뉴스",
+  "toc_entry_id": "maso-1987-10-toc-0025",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0025/map.json",
+    "sha256": "652c33cfd61a264c735bdc47789af62da64b01e37883d12f9349b602ab9ae2f3",
+    "bytes": 17630
+  },
+  "reading": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0025/reading.json",
+    "sha256": "3c17adb316821f373cfe457e9c687a3f894aa4318d0ee4036be1b999b364f7a1",
+    "bytes": 30281
+  },
+  "native_manifest_sha256": "26b3496de591a3c2dba055669ae253fc694797b29837440766f35b70caa5c2cf",
+  "independent_matching_files": 145
+}
