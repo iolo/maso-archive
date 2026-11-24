@@ -461,3 +461,7 @@ Restored all six sideways Merlin panels and the three checksum blocks for BANDAI
 ## 애플 인터프리터의 분석(4) : GET, INPUT, READ 입력문, printed pages 50–56
 
 Transcribed all ten figures, three tables and the ROM listings for GET, INPUT and READ. Checked the branch targets, operand bytes and overlapping entries at DBE8 and DBE9. Figure 7 prints EGNORED while the message bytes spell IGNORED. The [article receipt](0007.json) records a match across 149 files in two independent exports.
+
+## 램상주 하드카피, printed pages 104–111
+
+Restored the demonstration, ROM excerpt, 328-line assembly, 64 symbols and 699-byte dump. All 88 row checks, 40 column checks and five totals agree with the printed dump. It differs at 426 defined addresses from the Merlin source and the printed save length is 12 bytes short. The article is marked partial for volunteer review. The [article receipt](0011.json) records a match across 147 files in two independent exports.
