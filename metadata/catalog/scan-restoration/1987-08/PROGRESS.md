@@ -283,3 +283,7 @@ Checked the domestic rates and all eight overseas amounts against the August tab
 ## Editors’ afterword and advertiser index, printed page 240
 
 Transcribed all seven editors’ notes and the 45-entry advertiser index. The final signature is flagged for volunteer review. [Transcription receipt](unlisted-240.json)
+
+## 주변장치 체크 유틸리티, printed pages 140–143
+
+Checked the four EQUIP.PAS procedures and their call order, the ten table rows covering all sixteen equipment bits, and both 639K memory readings in the printed run. The [article receipt](0016.json) records a match across 106 files in two independent exports.

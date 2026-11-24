@@ -1,0 +1,47 @@
+{
+  "article": {
+    "path": "archive/scans/1987-08/packages/whole-issue/0016.json",
+    "sha256": "1728d9286914130418536469c6e30af034603b91d1af99b5513219770a6a4fcc",
+    "bytes": 24716
+  },
+  "title": "주변장치 체크 유틸리티",
+  "toc_entry_id": "maso-1987-08-toc-0016",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0016/map.json",
+    "sha256": "9288e6d47a76dbb996937b8b56f2a5bdede8e5d4ff9d63b66ab954f2cfd34df3",
+    "bytes": 15483
+  },
+  "reading": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0016/reading.json",
+    "sha256": "a5fb58cb39950dd7684bb6f17b4da87cc5509e0eebeb03d9caf8d3cfe5e1b86a",
+    "bytes": 38197
+  },
+  "native_manifest_sha256": "98b7b789d62f8d191bbb452e819d8eba938f80dda122ca8940ce97d402a8db27",
+  "independent_matching_files": 106,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "68a771231ba49622f90e8a8352866e3bc99db3a0db3d53327b7d4f31ccddf0a6",
+    "bytes": 5430
+  },
+  "listing_check": {
+    "procedures": [
+      "MEMORY_SIZE",
+      "MEMORY_SIZE2",
+      "EQUIPMENT",
+      "BOOTSTRAP"
+    ],
+    "interrupts_hex": [
+      "12",
+      "11",
+      "19"
+    ],
+    "equipment_word_table_rows": 10,
+    "equipment_word_bits_covered": 16,
+    "printed_sample_memory_kb": [
+      639,
+      639
+    ]
+  }
+}
