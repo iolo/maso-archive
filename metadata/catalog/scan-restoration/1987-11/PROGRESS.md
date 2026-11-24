@@ -123,3 +123,7 @@ Restored all 14 international software and hardware reports and the spreadsheet 
 ## Supplementary material on page 141
 
 Restored the Soyee relocation notice, including the annotated map and office contact details. [Page receipt](unlisted-141.json)
+
+## Supplementary material on page 129
+
+Restored the November calendar with its 30 dated rows, event titles, sponsors and telephone contacts. [Page receipt](unlisted-129.json)
