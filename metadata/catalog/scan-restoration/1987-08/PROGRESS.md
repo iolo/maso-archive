@@ -95,3 +95,7 @@ Checked the left half of the Computer Town spread, its four service descriptions
 ## 컴퓨터타운 여름방학 특별판매 (오른쪽), printed page 5
 
 Checked the right half of the Computer Town advertisement, including the 24–36 month installment offer, five gifts and Yeouido branch hours. [Transcription receipt](unlisted-005.json)
+
+## Intelligent AT · Intelligent XT+, printed page 6
+
+Checked the Intelligent AT and XT+ photographs and specification tables. The August XT+ table explicitly identifies the 8088-II and two 360 KB floppy drives. [Transcription receipt](unlisted-006.json)
