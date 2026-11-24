@@ -235,3 +235,7 @@ Verified the five assembly examples, two stack diagrams, six assembler directive
 ## 애플 인터프리터의 분석(5) : 입력문(2), printed pages 22–25
 
 Restored the one-line RANDOM READ loader, all four BASIC tests, the ten-step flowchart and the ROM annotations. Its 162 encoded characters decode to 78 program bytes and a three-byte jump vector. The printed destination expression writes repeatedly to 895 and 934, contrary to the stated address ranges. The published loader is preserved with this discrepancy recorded. The [article receipt](0002.json) records a match across 129 files in two independent exports.
+
+## 당신의 데이터는 안전합니까?, printed pages 98–102
+
+Restored the illustrated comparison of five sources of data loss and four safeguards, the main report and all eighteen numbered suggestions in the two-page sidebar. Preserved the specifications and terminology of the period. The [article receipt](0054.json) records a match across 118 files in two independent exports.

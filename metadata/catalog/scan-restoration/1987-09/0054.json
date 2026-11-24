@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-09/packages/whole-issue/0054.json",
+    "sha256": "449c76cd015ac1531273bff334613d1c866d9eaeea999a63d9d846cc967298c7",
+    "bytes": 27878
+  },
+  "title": "당신의 데이터는 안전합니까?",
+  "toc_entry_id": "maso-1987-09-toc-0054",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0054/map.json",
+    "sha256": "7abf530e9fabf938439459e67793c21f9910fd40a85e6bd27872fdbacc381013",
+    "bytes": 17653
+  },
+  "reading": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0054/reading.json",
+    "sha256": "b045f1388f8a2bc600fc0f682d0ca9c39ea8a3658622cbb14d951dcb81712cba",
+    "bytes": 47480
+  },
+  "native_manifest_sha256": "3e736476a174d7503ed3365dacdbc59277c19fe7880a7c5698967a397dbe721d",
+  "independent_matching_files": 118
+}
