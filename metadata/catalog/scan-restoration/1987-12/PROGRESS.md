@@ -163,3 +163,7 @@ Transcribed the separately titled awards editorial beneath the quiz. It explains
 ## Supplementary material on page 144
 
 Restored the separately titled AutoCAD 2.6 and Release 9 report below the AutoLISP article, including command names and the three-column continuation. [Page receipt](unlisted-144.json)
+
+## Supplementary material on page 153
+
+Restored the opening of the unlisted Apple LIST interpreter article, its five command examples and the 25 printed disassembly rows from D6A5 to D6D8. [Page receipt](unlisted-153.json)
