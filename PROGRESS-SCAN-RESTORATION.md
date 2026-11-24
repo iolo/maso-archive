@@ -4,7 +4,9 @@ Updated 2026-11-24. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 ## September 1987 scan volume
 
-The source survey accounts for 244 numbered scans and four cover faces. All 43 listed articles have been located, and 37 have individually verified exports. The remaining 13 catalog entries are section headings. Two articles omitted from the printed contents have also been transcribed, on page 32 and pages 82–85. Cover-to-cover restoration is in progress. [Source survey](metadata/catalog/scan-restoration/1987-09/source-location-survey.json) · [September restoration log](metadata/catalog/scan-restoration/1987-09/PROGRESS.md)
+The source survey accounts for 244 numbered scans and four cover faces. All 43 listed articles have been located, and 38 have individually verified exports. The remaining 13 catalog entries are section headings. Two articles omitted from the printed contents have also been transcribed, on page 32 and pages 82–85. Cover-to-cover restoration is in progress. [Source survey](metadata/catalog/scan-restoration/1987-09/source-location-survey.json) · [September restoration log](metadata/catalog/scan-restoration/1987-09/PROGRESS.md)
+
+The CP/M resident disk editor on pages 106–115 has a verified export. Its downloadable Z80 listing joins ten sideways panels in print order. Two independent article builds matched across all 125 files. [Disk editor receipt](metadata/catalog/scan-restoration/1987-09/0012.json)
 
 The four listed reports on pages 74–79 and 86–90 have verified article exports. The unlisted field report on pages 82–85 has four supplementary transcriptions. The MSX Hangul tools, CP/M RAM-disk amendments and MSX assembler lesson on pages 136–143 include verified listing downloads. Sixty-four supplementary pages have transcriptions, including the editorial afterword, advertiser index and payment and subscription forms on pages 240–244. [MSX assembler verification](metadata/catalog/scan-restoration/1987-09/0018.json) · [Afterword and index](metadata/catalog/scan-restoration/1987-09/unlisted-240.json)
 

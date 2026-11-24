@@ -274,4 +274,4 @@ Transcribed all seven script and slide commands, the KJS.scr example, the AutoLI
 
 ## 램상주 디스크 에디터, printed pages 106–115
 
-Restored the CP/M disk editor, its 128-byte sample sector, command chart, two flowcharts and all ten panels of the Z80 source listing. Checked the transitions between panels, including the four right shifts across pages 114–115 in the numbered listing sequence, and the sector, full-screen and background hardcopy options. The correspondence-course report below the conclusion on page 110 has its own article record. The [article receipt](0012.json) records a match across 125 files in two independent exports.
+Restored the CP/M disk editor, its 128-byte sample sector, command chart, two flowcharts and all ten panels of the Z80 source listing. Checked the transitions between panels, including the four right shifts split across panels 7 and 8 on page 114, and the sector, full-screen and background hardcopy options. The correspondence-course report below the conclusion on page 110 has its own article record. The [article receipt](0012.json) records a match across 125 files in two independent exports.
