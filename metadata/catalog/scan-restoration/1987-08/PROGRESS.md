@@ -379,3 +379,7 @@ Restored the two ten-entry IBM-PC disk inventories, program descriptions, origin
 ## 자료구조와 알고리즘(1) : 알고리즘의 기초, printed pages 58–64
 
 Transcribed both BASIC listings and all five diagrams, including the four flowchart symbols and both linked-list examples. Verified the numbered lines and ten values in both DATA sequences. Figure 2 searches for 3 and figure 5 places 23 eighth, while the BASIC listings search for 23 and put it fourth. Preserved the printed binary midpoint calculation and PRINT I. The [article receipt](0008.json) records a match across 143 files in two independent exports.
+
+## MAEC Data Director CX-14 printer switch, printed page 71
+
+Preserved the model-specific control labels, four-computer capacity, serial converter range, service description and contacts. [Transcription receipt](unlisted-071.json)
