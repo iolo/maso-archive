@@ -307,3 +307,7 @@ Read the three August dealers, including the Busan seller, and the direct import
 ## 컴퓨터 복덕방 극동시스템 창립기념, printed page 11
 
 Checked the July 1 anniversary date printed in the August volume, all twelve equipment labels, the ten application fields, the three dBASE training stages, office 505 and the 36-month offer. [Transcription receipt](unlisted-011.json)
+
+## 여름방학 대잔치 각종 컴퓨터·소프트웨어, printed page 12
+
+Checked both Daewoo configurations, both Samsung configurations and the GoldStar MSX package at their printed August prices. [Transcription receipt](unlisted-012.json)
