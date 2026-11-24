@@ -6,7 +6,7 @@ Updated 2026-11-24. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 The July 1987 volume restoration is in progress. The inventory accounts for 240 numbered scans, four cover faces and two alternative advertisement scans. The cover and printed contents passes are finished. A survey of every numbered scan located bodies for 40 of the 41 paginated contents entries. [Source location survey](metadata/catalog/scan-restoration/1987-07/source-location-survey.json)
 
-Twenty article packages have matched in independent builds. Eighteen are readable. The article listed on page 239 survives only in the contents, and the disk utility on pages 119–121 has a misprinted listing that reproduces all 864 bytes of the music program on pages 117–118. Both articles have partial records. Fifteen supplementary records are verified. The remaining 21 articles, further supplementary pages and the whole-volume build are pending. [July restoration log](metadata/catalog/scan-restoration/1987-07/PROGRESS.md)
+Twenty-seven of the 41 article packages have matched in independent builds. Twenty-three are readable. Four are partial. The article listed on page 239 survives only in the contents, the disk utility on pages 119–121 repeats the music listing, the MSX loader on page 209 supplies 84 bytes for 86 iterations, and the 보석글 Ⅱ transcription on page 170 omits a software protection workaround. Twenty-seven supplementary records are verified, including the editorial notes, advertiser index and subscription forms at the back. Fourteen article packages, additional supplementary material and both whole-volume builds remain. [July restoration log](metadata/catalog/scan-restoration/1987-07/PROGRESS.md)
 
 ## June 1987 scan volume
 
