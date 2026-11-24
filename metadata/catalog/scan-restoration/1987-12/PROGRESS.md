@@ -311,3 +311,7 @@ Restored four reader letters and the editorial replies across the page turn, inc
 ## Supplementary material on page 63
 
 Restored the eighth Samsung software contest notice, its December 21 to February 29 submission window and the 100-prize table. [Page receipt](unlisted-063.json)
+
+## Supplementary material on page 108
+
+Restored the SAM KOREA opening notice below the RAM disk dump, including the PC-2000, PC-2100 and PC-2200 announcements. [Page receipt](unlisted-108.json)
