@@ -35,3 +35,7 @@ Restored the November question about the Hangul standard, the October answer, pr
 ## 애독자 설문지, printed pages 159–160
 
 Restored both sides of the reader survey, including its October results, November deadline, fold-and-mail instructions, printed questions and handwritten replies. The original repeats article number 6 and skips 9. Overwritten fields and one indistinct article mark have source-linked review notes. The [article receipt](0022.json) records a match across 117 files in two independent exports.
+
+## Supplementary material on page 158
+
+Transcribed the separate reader-survey editorial beneath the quiz, including the editors’ account of printing problems and the readers’ average score of 81.2. [Page receipt](unlisted-158.json)
