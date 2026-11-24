@@ -23,3 +23,7 @@ Preserved the printed title and page 131 reference. The donor notes identify its
 ## 한글·한자 표준코드표, contents page 9
 
 Preserved the printed title, page 129 reference and cover corroboration. The character table falls inside the missing span. The [article receipt](0044.json) records a match across 12 files in two independent exports.
+
+## 애독자 설문지, printed pages 9, 17 and 190
+
+Preserved the title and page reference, mailing terms and the editorial’s description of the missing reader form. The [article receipt](0019.json) records a match across 20 files in two independent exports.
