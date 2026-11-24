@@ -169,3 +169,7 @@ Restored the UNITEK page, the Geulbang spread and both LIBTEK pages. Read the si
 ## 국내뉴스, printed pages 145–147
 
 Restored the domestic news briefs and both photographs. Checked the 26 model rows in the used-computer table, preserving the three empty price cells, the empty country cell and the printed ditto marks. The [article receipt](0035.json) records a match across 150 files in two independent exports.
+
+## Hwasin Electronics autumn sale, page 144
+
+Transcribed the advertised installment terms, four sale prices, MSX bundle, CRT filter, location map and diagonal coupon. [Hwasin advertisement](unlisted-144.json)
