@@ -267,3 +267,7 @@ Read the Samsung OA customer center transfer, exhibit and service descriptions, 
 ## 스마텀 터보 그래픽스, printed pages 202–206
 
 Restored the Smarterm Pascal library and epicycloid demo, including both printed output figures and the disk filenames. The six library columns contain lines 1–258 and the two demo columns contain lines 1–61. Checked the 31-byte initializer against its declared address range. Two faint expressions in the demo are flagged for volunteer review. The [article receipt](0030.json) records a match across 155 files in two independent exports.
+
+## Supplementary material on page 190
+
+Restored 해외 걸작 만화, including its dialogue, handwritten placard and monitor message. The upper half of the page belongs to the Videx article. [Page receipt](unlisted-190.json)
