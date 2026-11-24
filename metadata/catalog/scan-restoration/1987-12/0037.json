@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-12/packages/whole-issue/0037.json",
+    "sha256": "619520a03f3da97ca81286585e7c833f3a694e38508641ec8ca92f22faaa1dd8",
+    "bytes": 4389
+  },
+  "title": "보석글II의 추가기능",
+  "toc_entry_id": "maso-1987-12-toc-0037",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0037/map.json",
+    "sha256": "ecc8c99e00de28f67a0c9d23ce2af95e776f4e6835e0b2f7f9a188ca44ea2919",
+    "bytes": 3114
+  },
+  "reading": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0037/reading.json",
+    "sha256": "363cf3d9495e525eadf18e7d18c31bd4a2016415c9480e1138ca59b2a1e4a8ca",
+    "bytes": 3348
+  },
+  "native_manifest_sha256": "040cf0d7fece73a55060572e6d2f73a0f7b6829f03ef3c4dfe46767042cf5e01",
+  "independent_matching_files": 21
+}

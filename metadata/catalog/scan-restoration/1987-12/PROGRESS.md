@@ -179,3 +179,7 @@ Restored both Applesoft monitor examples, all ten disassembly rows at 0300–031
 ## dBASE팁, printed pages 61–62
 
 Restored the four dBASE command sessions, seven-field database schema, sample records, index ordering and 100-character error. Verified the command transcript download. The [article receipt](0005.json) records a match across 45 files in two independent exports.
+
+## 보석글II의 추가기능, printed page 186
+
+Restored the 보석글 Ⅱ word-processor feature and transcribed its monthly-sales chart legend. The [article receipt](0037.json) records a match across 21 files in two independent exports.
