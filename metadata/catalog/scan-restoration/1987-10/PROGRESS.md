@@ -27,3 +27,7 @@ Located body pages for 46 of the 47 listed articles. The Hangul type-design feat
 ## 청계천 사람들, contents page 9 and questionnaire page 176
 
 Restored the two printed references to this column as a partial article. The MAEC advertisement occupies the cited page 170, and the survey located no body elsewhere in the supplied scans. The [article receipt](0031.json) records a match across 16 files in two independent exports.
+
+## 새로운 삼보 한글 NKP, printed page 154
+
+Restored the complete NKP report below the overseas news. The two command equivalents, printer spooler changes and word-wrap caveat are preserved. The [article receipt](0044.json) records a match across 33 files in two independent exports.

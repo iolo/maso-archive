@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-10/packages/whole-issue/0044.json",
+    "sha256": "3e713838f6dbd26d94630e30dedec795b2347853205679ecad54101744aa00e6",
+    "bytes": 6930
+  },
+  "title": "새로운 삼보 한글 NKP",
+  "toc_entry_id": "maso-1987-10-toc-0044",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0044/map.json",
+    "sha256": "bc4b1d7f5c0354e2bbe5762a8fa7c00f233d97fa8bd67b159d63d10050fecb97",
+    "bytes": 3892
+  },
+  "reading": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0044/reading.json",
+    "sha256": "449820b81ef354f265c652fd5572a191f5fc545f62c3a0ab344c14a72cd00c67",
+    "bytes": 3623
+  },
+  "native_manifest_sha256": "79351f330533afdf28d4e61b7da8c102bdf1108973197e4783fe3b571fd8fde7",
+  "independent_matching_files": 33,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "7cb12d6a104f100c4f31cfd3d9e98d073cf67a6d8eb3c0d2fbff77ca525d5d76",
+    "bytes": 27
+  }
+}
