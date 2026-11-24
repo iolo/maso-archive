@@ -183,3 +183,7 @@ Restored the four dBASE command sessions, seven-field database schema, sample re
 ## 보석글II의 추가기능, printed page 186
 
 Restored the 보석글 Ⅱ word-processor feature and transcribed its monthly-sales chart legend. The [article receipt](0037.json) records a match across 21 files in two independent exports.
+
+## Supplementary material on page 186
+
+Transcribed the Q&A book offer and identified the illustrated Turbo C manual. [Page receipt](unlisted-186.json)
