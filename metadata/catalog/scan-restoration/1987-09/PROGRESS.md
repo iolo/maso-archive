@@ -303,3 +303,18 @@ Restored all 591 BIOS dictionary entries, all eleven listings, the map and the f
 ## September 1987 volume assembly
 
 Matched the 56 contents entries to 43 article packages and 13 section headings. The reading sequence covers all 244 numbered pages and four cover faces. Of the numbered pages, 198 belong to listed articles. The printed contents and 64 supplementary transcriptions account for the other 46 pages and additional material on 19 shared pages. The [assembly receipt](volume-assembly.json) records the source classifications and the files used to assemble the volume.
+
+## September 1987 cover-to-cover verification
+
+Independently rebuilt all 43 article packages and the four-face cover package, then assembled a second volume from those components. Both builds matched byte for byte across 4,626 files, including the manifest. The standalone export check passed and all 21 downloadable listing files matched their article transcriptions. All 89 image-restoration regression tests passed. The archive retains the source scans, restoration text, geometry, review evidence and package recipes. Generated article images are rebuilt under `work/`. The supplied volume restoration is complete with two partial articles, on pages 50–64 and 116–128. [Volume verification](../1987-09-whole-issue.json)
+
+To reproduce the export from the repository root, choose a fresh output directory under `work/` and run the three commands below.
+
+```sh
+export PYTHONPATH=.:src
+volume=archive/scans/1987-09/packages/issue
+output=work/scan-restoration/1987-09-whole/reproduction
+.venv/bin/python -m tools.pdf_restore.page_issue "$volume/selection.json"
+.venv/bin/python -m tools.pdf_restore.image_issue --recipe "$volume/recipe.json" --output "$output"
+.venv/bin/python -m tools.pdf_restore.image_issue --check --output "$output"
+```
