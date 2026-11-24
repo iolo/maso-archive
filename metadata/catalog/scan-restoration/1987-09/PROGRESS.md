@@ -123,3 +123,7 @@ Transcribed the six signed pieces and all 47 advertiser entries. The index cites
 ## Payment insert and subscription postcard, pages 241–244
 
 Restored all three sections of the giro payment slip and the reverse-side payment, tax and publisher information. The postcard preserves four book offers, its prepaid mailing permit, four reader questions and the subscription application. The three annual rates on pages 242 and 244 agree. [Payment slip](unlisted-241.json) · [Reverse](unlisted-242.json) · [Book offers and address](unlisted-243.json) · [Application](unlisted-244.json)
+
+## 마이크로소프트의 빌 게이트, printed pages 92–97
+
+Restored the profile, 23 interview questions and answers, four photographs, six occurrences of the drawn portrait and the seven-category software table. The printed continuation notice closes this installment. The [article receipt](0053.json) records a match across 86 files in two independent exports.
