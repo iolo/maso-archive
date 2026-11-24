@@ -211,3 +211,7 @@ Checked the D-Link board, fourteen software features, hardware limits, supported
 ## Supplementary material on page 4
 
 Checked both Computer Town branch maps and telephone numbers, the ROYAL specifications and the 24-month installment offer. [Page receipt](unlisted-004.json)
+
+## Supplementary material on page 5
+
+Read the Newtec product badges and the contact box. The November advertisement lists the head office and separate Sewoon and Yongsan shops. [Page receipt](unlisted-005.json)
