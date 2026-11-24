@@ -219,3 +219,7 @@ Restored the Crown book advertisement and checked the December dBASE, MS-DOS and
 ## Supplementary material on page 145
 
 Restored the Xebec HDD and G7 multifunction-card advertisement, including both model columns and installment terms. [Page receipt](unlisted-145.json)
+
+## Supplementary material on page 184
+
+Restored the BYTE software-house and LIFE computer advertisements, including the XT and AT comparison and dealer details. [Page receipt](unlisted-184.json)
