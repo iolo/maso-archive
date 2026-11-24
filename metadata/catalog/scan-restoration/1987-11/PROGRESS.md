@@ -175,3 +175,7 @@ Read the three parts of the giro slip. Each prints the Seocho office address and
 ## Supplementary material on page 242
 
 Checked the tax invoice, annual subscription prices, charter and shareholder names, including Seorin Electronics. [Page receipt](unlisted-242.json)
+
+## Supplementary material on page 243
+
+Checked all four book descriptions, prices and the reply-paid postcard. The preprinted Yeouido postal address is retained on the card. [Page receipt](unlisted-243.json)
