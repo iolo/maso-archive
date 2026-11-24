@@ -405,3 +405,7 @@ Read the five printed specifications, including the optional Hanja feature, char
 ## 세운상가 배치도 광고 — 바이트슈퍼 외, page 90
 
 Read the four advertising panels above the foldout floor plan in upright orientation. Each panel retains its own geometry on the original landscape image. The [supplementary receipt](unlisted-090.json) pins the transcription and original scan.
+
+## 세운상가 배치도 광고 — 하림전자 외, page 91
+
+Read the four advertisements beside the July 15 floor plan, including both printed card lists and all five Harim contact numbers. The [supplementary receipt](unlisted-091.json) pins the transcription and original scan.
