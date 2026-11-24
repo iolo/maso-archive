@@ -371,3 +371,7 @@ Read the August version of the Daewoo relocation notice, including both telephon
 ## 컴퓨터 매장 및 A/S쎈타 증설 안내, printed page 66
 
 Verified the dated August 1 Yongsan expansion announcement, store map, two shop numbers and three schools. [Transcription receipt](unlisted-066.json)
+
+## IBM-PC utility disks 1 and 2, printed page 57
+
+Restored the two ten-entry IBM-PC disk inventories, program descriptions, original volume and page references and distributor instructions. [Transcription receipt](unlisted-057.json)
