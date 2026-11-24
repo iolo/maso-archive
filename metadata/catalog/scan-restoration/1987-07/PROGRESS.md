@@ -89,3 +89,7 @@ Read the July editorial on the June 19 administrative guidance and the ten-year 
 ## 과월호 디스켓 판매 변경 안내, page 41
 
 Checked the lower-right notice against the page shared with the SUM article, including the two bookstore contacts and the three machine families. The [supplementary receipt](unlisted-041.json) pins the transcription and original scan.
+
+## 여러분을 일류 필자로 모십니다., page 65
+
+Read the contributor invitation and contact details across the lower panel. The Videx article ends above the pencil illustration. The [supplementary receipt](unlisted-065.json) pins the transcription and original scan.
