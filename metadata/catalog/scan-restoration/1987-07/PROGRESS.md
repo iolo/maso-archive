@@ -285,3 +285,7 @@ Checked the monitor filter, illustrated screen, patent number, test number, spec
 ## KPC 한국퍼스컴랜드 OPEN 특별판매, page 17
 
 Checked the four showroom photographs, computer and monitor prices, gift offer, coupon, branch map and opening hours. The [supplementary receipt](unlisted-017.json) pins the transcription and original scan.
+
+## 소비자에게 만족을 드리는 MICRO COMPUTER · 애플에서의 획기적인 한글, page 55
+
+Transcribed the upper business-software and hardware price table and the lower Apple Hangul board advertisement, including the labelled connection photograph. The [supplementary receipt](unlisted-055.json) pins the transcription and original scan.
