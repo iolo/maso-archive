@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-09/packages/whole-issue/0003.json",
+    "sha256": "00c79cf95733c22e2814581eb3657ae3dd4d49f969ead31a9bb141a2179a99fa",
+    "bytes": 25748
+  },
+  "title": "실전 MSX(16) 인터프리터로의 접근(8)",
+  "toc_entry_id": "maso-1987-09-toc-0003",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0003/map.json",
+    "sha256": "18c6c74848125a6a965d2b158795b03de3cd71d0ede3fb10aef6031499176f6a",
+    "bytes": 18008
+  },
+  "reading": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0003/reading.json",
+    "sha256": "403a1518b848f454c43106a92e0e841a85eb34ca4a25d085a5a1819e0a4753f9",
+    "bytes": 43296
+  },
+  "native_manifest_sha256": "46bf61637c7ff5ab331ddd1e72b336e8d86cf6794c399747045e9b20b6ab6cd4",
+  "independent_matching_files": 103,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "0095fca77490698746a136a05027e02a76c262f0472f2c0888901b668223ec1a",
+    "bytes": 5043
+  }
+}

@@ -243,3 +243,7 @@ Restored the illustrated comparison of five sources of data loss and four safegu
 ## OPC and Harim advertisements, printed pages 102–103
 
 Transcribed the two 286 specifications and Harim’s dealer and department-store directories. Verified the reference image and transcription hashes for all 53 supplementary pages, the article descriptors, maps and readings for 31 articles, and the corresponding export manifests. Twelve listed articles remain before volume assembly. [OPC](unlisted-102.json) · [Harim](unlisted-103.json)
+
+## 실전 MSX(16) 인터프리터로의 접근(8), printed pages 26–32
+
+Transcribed three Z80 listings with 147 instruction rows and 279 distinct addressed bytes. Verified all relative jumps and agreement of overlapping bytes, including the shared TRON/TROFF operand at 6439H. Both diagrams and the source’s different BIOS address readings are preserved. The [article receipt](0003.json) records a match across 103 files in two independent exports.
