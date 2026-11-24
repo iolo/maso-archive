@@ -6,11 +6,13 @@ Updated 2026-11-24. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 Restoration is in progress. The source inventory accounts for 242 numbered scans and four cover faces. The donor records a torn-out postcard at 175–176. [August restoration log](metadata/catalog/scan-restoration/1987-08/PROGRESS.md)
 
-The source-location survey found body pages for 42 of the 43 article entries. The four covers, printed contents and 14 department headings have been checked. Twenty-five articles have individually verified packages. Twenty-four are readable and the questionnaire on the missing postcard remains partial. Twenty-seven supplementary transcriptions include the file-merger program on page 202 and both sides of the two forms on pages 241–244. [Source survey](metadata/catalog/scan-restoration/1987-08/source-location-survey.json)
+The source-location survey found body pages for 42 of the 43 article entries. The four covers, printed contents and 14 department headings have been checked. Twenty-eight articles have individually verified packages. Twenty-seven are readable and the questionnaire on the missing postcard remains partial. Twenty-nine supplementary transcriptions include the file-merger program on page 202 and both sides of the two forms on pages 241–244. [Source survey](metadata/catalog/scan-restoration/1987-08/source-location-survey.json)
 
 The restored Turbo file utility on pages 218–223 includes all 564 numbered Pascal lines. The sound lesson on pages 34–35 preserves matching data in BASIC, assembly operands and printed object bytes. All six articles in the disk-storage feature on pages 67–93 have verified packages. The corrections on pages 160–161 preserve a 1,408-byte listing whose 176 row checks and overall checksum agree with the printed values. The information department on pages 145–176 has eleven readable articles, one partial postcard entry and thirteen supplementary page records. [Department receipt](metadata/catalog/scan-restoration/1987-08/information-radar.json)
 
-Eighteen article packages, further supplementary transcriptions and the independent whole-volume builds remain. [Disk-storage feature receipt](metadata/catalog/scan-restoration/1987-08/disk-storage-feature.json) [Turbo listing receipt](metadata/catalog/scan-restoration/1987-08/0038.json) · [Sound lesson receipt](metadata/catalog/scan-restoration/1987-08/0003.json)
+The AutoCAD lesson on pages 188–192 includes four downloadable menu macros. Both DOS articles on pages 193–201 have verified packages. [AutoCAD listing receipt](metadata/catalog/scan-restoration/1987-08/0031.json) · [DOS command reference receipt](metadata/catalog/scan-restoration/1987-08/0034.json)
+
+Fifteen article packages, further supplementary transcriptions and the independent whole-volume builds remain. [Disk-storage feature receipt](metadata/catalog/scan-restoration/1987-08/disk-storage-feature.json) [Turbo listing receipt](metadata/catalog/scan-restoration/1987-08/0038.json) · [Sound lesson receipt](metadata/catalog/scan-restoration/1987-08/0003.json)
 
 ## July 1987 scan volume
 
