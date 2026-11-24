@@ -443,3 +443,7 @@ Restored Lee Jun-hee’s COPY II CPM article, all eight Pascal source files and 
 ## 특집 : MSX 확장 램카드용 오퍼레이팅 시스템, printed pages 65–72 and 89–108
 
 Restored Jeong Nae-gwon’s MSX RAM-card feature, its seven listings, thirteen diagrams and three reference tables. All 542 rows in the two object dumps passed their printed checksums, covering 4,322 bytes. The [article receipt](0038.json) records a match across 438 files in two independent exports.
+
+## December 1987 volume assembly
+
+Assembled 37 article packages, 12 section headings and all four cover faces. Matched each of the 232 supplied numbered scans to its place in the volume. The printed contents and 69 supplementary readings account for material on 70 folios, including 21 pages shared with articles. The source ledger records the missing spans 129–136 and 191–192. [Page accounting](volume-assembly.json) · [Supplementary page index](unlisted-dispositions.json)
