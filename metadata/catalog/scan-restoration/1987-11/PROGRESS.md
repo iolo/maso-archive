@@ -51,3 +51,7 @@ Restored Xʸ의 구현 with all 126 numbered lines of the real-power function, i
 ## 청계천 사람들, printed page 156
 
 Restored 초원의 빛, including the writer’s explanation for skipping the October installment, the Sewoon market report and the floppy-disk cartoon. The [article receipt](0020.json) records a match across 49 files in two independent exports.
+
+## 애독자광장, printed pages 150–151
+
+Restored all three reader letters and editorial replies, including the illustrated Hangul stroke proposal and the answer about the interrupted artificial-intelligence series. The [article receipt](0018.json) records a match across 109 files in two independent exports.
