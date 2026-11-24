@@ -411,3 +411,7 @@ Transcribed the right-hand page of the publisher spread, including book titles, 
 ## 대은 컴퓨터 (용어·실무) 대사전, printed page 101
 
 Checked the dictionary specifications, 9,500 won price and all 27 books in three columns against the August advertisement. The edition is described as containing about 13,500 headwords. [Transcription receipt](unlisted-101.json)
+
+## Clover MSX cartridge catalog, printed page 102
+
+Transcribed 33 game titles and their MSX compatibility labels, component and software offers, and distributor recruitment. [Transcription receipt](unlisted-102.json)
