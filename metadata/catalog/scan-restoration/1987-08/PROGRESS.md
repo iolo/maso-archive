@@ -199,3 +199,7 @@ Checked the BYTE shop locations, installment term, all three Brother Computer tr
 ## 신제품 안내, printed pages 148–150
 
 Nine product notices, seven photographs and four technical tables are restored. The printed Hope-1600s memory amounts differ between prose and table. The BYTE-AT table resumes at the top of page 150. The [article receipt](0019.json) records a match across 135 files in two independent exports.
+
+## 국가기술자격 정보처리통신강좌안내, printed page 156
+
+Checked both certification categories, the regular and summer classes, weekly durations and the October start date against the course announcement. [Transcription receipt](unlisted-156.json)
