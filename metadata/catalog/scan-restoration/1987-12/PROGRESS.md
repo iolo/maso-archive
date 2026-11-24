@@ -79,3 +79,7 @@ Registered the contributor invitation below the CP/M erratum and retained the pe
 ## Supplementary material on page 149
 
 Registered the publisher contact strip below the graphics article. [Page receipt](unlisted-149.json)
+
+## Supplementary material on page 160
+
+Registered the seasonal computer sale advertisement, discount conditions, prices, coupon and map. [Page receipt](unlisted-160.json)
