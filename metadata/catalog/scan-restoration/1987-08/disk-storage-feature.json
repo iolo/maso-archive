@@ -1,0 +1,98 @@
+{
+  "volume": "1987-08",
+  "divider": {
+    "path": "metadata/catalog/scan-restoration/1987-08/unlisted-067.json",
+    "sha256": "ab4af9e485f7829cdadd377823e83c30fa0479b647c3298fc88117b6db3909fc",
+    "bytes": 416
+  },
+  "articles": [
+    {
+      "article": {
+        "path": "metadata/catalog/scan-restoration/1987-08/0041.json",
+        "sha256": "f980676d397089723fd5e3424844a6f01172b713aba5f0788bde72249e9977cb",
+        "bytes": 892
+      },
+      "title": "플로피 디스크 드라이브",
+      "printed_pages": [
+        68,
+        69,
+        70
+      ],
+      "independent_matching_files": 72
+    },
+    {
+      "article": {
+        "path": "metadata/catalog/scan-restoration/1987-08/0042.json",
+        "sha256": "94361dfbd6427adccbd4f99d7b9c2f39429fd938e5ee49c06ebb10c89b21a539",
+        "bytes": 879
+      },
+      "title": "플로피 디스크",
+      "printed_pages": [
+        72,
+        73,
+        74,
+        75
+      ],
+      "independent_matching_files": 68
+    },
+    {
+      "article": {
+        "path": "metadata/catalog/scan-restoration/1987-08/0043.json",
+        "sha256": "f4c76fe4a82b566bf2c832b5b646827128d1b8de97b7632f9547e39aee8aff5d",
+        "bytes": 877
+      },
+      "title": "하드 디스크",
+      "printed_pages": [
+        77,
+        78,
+        79,
+        80,
+        81,
+        82
+      ],
+      "independent_matching_files": 117
+    },
+    {
+      "article": {
+        "path": "metadata/catalog/scan-restoration/1987-08/0044.json",
+        "sha256": "db9eeaabddb102bfdd84dce9006e031924c9f480a625bf08931b7ff5c9b34ab6",
+        "bytes": 871
+      },
+      "title": "광 디스크",
+      "printed_pages": [
+        84,
+        85
+      ],
+      "independent_matching_files": 43
+    },
+    {
+      "article": {
+        "path": "metadata/catalog/scan-restoration/1987-08/0045.json",
+        "sha256": "ba9c535fba8c8b3b017f70c11551b65e40cd4a5993e3f51c7737d7930c0d8e5e",
+        "bytes": 878
+      },
+      "title": "국내시장동향",
+      "printed_pages": [
+        87,
+        88,
+        89,
+        90
+      ],
+      "independent_matching_files": 68
+    },
+    {
+      "article": {
+        "path": "metadata/catalog/scan-restoration/1987-08/0046.json",
+        "sha256": "443b39012f43e935b9fb0772137928c6446323250a9dfcd5cf00397865516a93",
+        "bytes": 898
+      },
+      "title": "플로피 디스크 사용자 가이드",
+      "printed_pages": [
+        91,
+        92,
+        93
+      ],
+      "independent_matching_files": 57
+    }
+  ]
+}

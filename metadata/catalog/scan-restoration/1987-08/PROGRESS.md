@@ -143,3 +143,7 @@ Restored the diskette media article, three figures, glossary and ten-row compari
 ## 하드 디스크, printed pages 77–82
 
 Restored the hard-disk article, its full-page drive anatomy, four numbered diagrams, naming sidebar and damage comparison. Checked the continuation from page 78 to page 80 across the anatomy page, and the 17-sector diagrams for 6:1 and 1:1 interleaving. The [article receipt](0043.json) records a match across 117 files in two independent exports.
+
+## Disk-storage feature, pages 67–93
+
+All six articles listed on the feature divider have independently rebuilt packages. Checked each package against its source files and surveyed folios. The overlapping Europe column, cartoon and back-volume notice have separate records. The volume now has 18 verified article packages and 14 supplementary records. Twenty-five article packages, the remaining supplementary material and whole-volume verification are pending. [Feature receipt](disk-storage-feature.json)
