@@ -91,3 +91,7 @@ Restored the three-column introduction, compilation directions and all ten sidew
 ## 컴퓨터타운 여름방학 특별판매 (왼쪽), printed page 4
 
 Checked the left half of the Computer Town spread, its four service descriptions, the July 1 school opening date and the Yeongdong branch map. [Transcription receipt](unlisted-004.json)
+
+## 컴퓨터타운 여름방학 특별판매 (오른쪽), printed page 5
+
+Checked the right half of the Computer Town advertisement, including the 24–36 month installment offer, five gifts and Yeouido branch hours. [Transcription receipt](unlisted-005.json)
