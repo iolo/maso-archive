@@ -151,3 +151,7 @@ Checked the domestic rates, all eight overseas prices and the 42 distributor ent
 ## 미국에서 본 PC의 활용, printed pages 225–228
 
 Restored 최재혁’s account of American university computing and bulletin boards. Checked the reading order around all seven Macintosh screenshots and the split words across columns and pages. The [article receipt](0033.json) records a match across 91 files in two independent exports.
+
+## Jongno showroom and Byte Super advertisements, pages 228–229
+
+The relocation notice specifies a move from the third floor to the fifth floor. The following advertisement preserves the BYTE-AT, BYTE-16XT and HART illustrations and their respective feature lists. [Showroom notice](unlisted-228.json) · [Byte Super advertisement](unlisted-229.json)
