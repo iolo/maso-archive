@@ -131,3 +131,7 @@ Registered the Apple disk catalog and its education, game and utility tables. [P
 ## Supplementary material on page 235
 
 Registered the continuation of the disk catalog, including the Apple, MSX and IBM-PC products. [Page receipt](unlisted-235.json)
+
+## Supplementary material on page 236
+
+Registered the four-disk announcement and the directory of IBM-PC disks 1 and 2. [Page receipt](unlisted-236.json)
