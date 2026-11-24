@@ -81,3 +81,7 @@ Rejoined the six-page PS/2 feature using both printed continuation markers. Rest
 ## 외제 PC가 몰려온다, pages 84–88 and 187
 
 Restored the report on computer imports, including six photographs, the Macintosh and NEC specification tables and the continuation above the interview on page 187. Both printed cross-references survive in the reading. The [article receipt](0048.json) records a match across 130 files in two independent exports.
+
+## 편집자 노트, page 23
+
+Read the July editorial on the June 19 administrative guidance and the ten-year provision. Preserved the photo credit and the editorial’s period figures and wording. The [supplementary receipt](unlisted-023.json) pins the transcription and original scan.
