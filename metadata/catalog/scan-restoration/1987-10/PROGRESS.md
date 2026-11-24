@@ -207,3 +207,7 @@ Restored four numbered figures, two programs and the reference entries for 24 li
 ## 리스트 살려내기, printed pages 50–51
 
 Recorded the byline, first-person account of a protected BASIC listing, BASICA 2.0 test context, figure captions and acknowledgments. The partial record identifies the editorial omission of the bypass procedure and distinguishes it from missing print. The [article receipt](0010.json) records a match across 56 files in two independent exports.
+
+## 전자 자물쇠 시뮬레이션, printed pages 52–55
+
+Restored the four state and flow diagrams and all three simulation listings. The Fortran and Pascal tests agree on 767795. BASIC line 340 prints M+7 where the other versions compare the digit with 7. The [article receipt](0012.json) records a match across 166 files in two independent exports.

@@ -1,0 +1,49 @@
+{
+  "article": {
+    "path": "archive/scans/1987-10/packages/whole-issue/0012.json",
+    "sha256": "cf4d05b0dd9fcbd9a0dfe893b6a0e95fb8f7cd0be1c1d8c55974ce2dd09d99f6",
+    "bytes": 37009
+  },
+  "title": "전자 자물쇠 시뮬레이션",
+  "toc_entry_id": "maso-1987-10-toc-0012",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0012/map.json",
+    "sha256": "c12095b7f45dd32a6fc6a7e37070edacaf901fa033306b246156c4e435d42f0a",
+    "bytes": 21381
+  },
+  "reading": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0012/reading.json",
+    "sha256": "c251aeaff47e02d24f54a0559c4736f83484c440869e8dd33378d0fd5f894076",
+    "bytes": 29518
+  },
+  "native_manifest_sha256": "b1185e16449157080c4e8d3fa0bfb899d01713b3ff12ad06f85e875b9341138b",
+  "independent_matching_files": 166,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "e12fb7cb67f1c3a21f101876f32093c4e6ea9912a77b6376a21ed9aeb2ff05bb",
+    "bytes": 3715
+  },
+  "source_checks": {
+    "numbered_diagrams": 4,
+    "basic_numbered_lines": 30,
+    "fortran_case_labels": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "pascal_case_labels": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "printed_basic_difference_on_line": 340
+  }
+}
