@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-10/packages/whole-issue/0008.json",
+    "sha256": "2bb4900adbdb86070e458ffab18b4d7e08178acf43188a1598934416137df9e3",
+    "bytes": 9670
+  },
+  "title": "BDS-C의 버그제거",
+  "toc_entry_id": "maso-1987-10-toc-0008",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0008/map.json",
+    "sha256": "b7230ecf1cbea1560d0c92b95fba7e579c0bace64603286b749b11b34c371c1e",
+    "bytes": 5331
+  },
+  "reading": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0008/reading.json",
+    "sha256": "eca735a9ac8115e6bf79b7b51aa28363739e4d5468f0bd1ce18aeb1986f10505",
+    "bytes": 9590
+  },
+  "native_manifest_sha256": "ef0b2ba768eca8b1826518d73fd4c2d62abbac95928c574f149932e26f89798d",
+  "independent_matching_files": 45,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "d65f1c15d71a8432e32ff30c8e5c9c74d6d582047121f3d599917dce0317e704",
+    "bytes": 164
+  }
+}

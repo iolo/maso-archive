@@ -15,3 +15,7 @@ Checked the three-column contents against all 60 catalog identities. All 47 prin
 ## 대우전자 컴퓨터 전시장, printed page 77
 
 Transcribed the Daewoo showroom report, reviewed the photograph and restored the five-column Corona training timetable. The text preserves the May 16 relocation, classroom capacities, course durations and inquiry number. The [article receipt](0054.json) records a match across 30 files in two independent exports.
+
+## BDS-C의 버그제거, printed page 48
+
+Restored the BDS-C compiler compatibility note, its command invocation and all six lines of the published BASIC repair. The two bytes written by the listing agree with the stack address in the article. The [article receipt](0008.json) records a match across 45 files in two independent exports.
