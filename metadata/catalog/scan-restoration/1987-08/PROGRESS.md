@@ -43,3 +43,7 @@ Transcribed the three columns beneath the Apple interpreter lesson. The article 
 ## 편집자 노트, printed page 15
 
 Transcribed all seven paragraphs and recorded the coastal photograph. The editor connects the July floods, the recovery of the personal computer market and the decision to make PC의 활용 the magazine’s motto. [Transcription receipt](unlisted-015.json)
+
+## 중앙한글용 화일을 합치려면, printed page 202
+
+Restored 이찬진’s unlisted file-merging article, its byline, all three columns and the two-column BASIC listing with its printed checksum prefixes. Line 100 crosses the column break. [Transcription receipt](unlisted-202.json)
