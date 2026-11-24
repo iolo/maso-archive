@@ -359,3 +359,7 @@ Restored the Bandi Electronics interface and converter services and the Misung E
 ## Supplementary material on page 182
 
 Restored the December reader award notice for the new BASIC program collection supplied by Youngjin. [Page receipt](unlisted-182.json)
+
+## Supplementary material on page 183
+
+Restored the Hope-16000S advertisement, its national development project claim, six system features, manufacturer and dealer details. [Page receipt](unlisted-183.json)
