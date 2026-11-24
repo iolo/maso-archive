@@ -57,3 +57,7 @@ Restored the four-page report omitted from the contents. It follows a Samsung ap
 ## 시판에 나선 보급형 PC, printed page 129
 
 Checked all nine price rows, including the four HOPE configurations priced at 55, 70, 85 and 145 ten-thousand won. The report retains its photograph and the printed VAT exclusion. The final printer speed unit is faint. The [article receipt](0032.json) records a match across 33 files in two independent exports.
+
+## 청계천 사람들, printed page 172
+
+Restored the Busan electronics-market report and map. Checked the four shop names, the telephone numbers and the original street and landmark labels. The [article receipt](0045.json) records a match across 37 files in two independent exports.
