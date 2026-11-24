@@ -115,3 +115,7 @@ Registered the publisher address banner below the JX-80 dump. [Page receipt](unl
 ## Supplementary material on page 230
 
 Registered the vertical contributor invitation beside the final program listing. [Page receipt](unlisted-230.json)
+
+## Supplementary material on page 232
+
+Registered the first half of the publisher’s advertisement and its three magazine descriptions. [Page receipt](unlisted-232.json)
