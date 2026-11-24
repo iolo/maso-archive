@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-09/packages/whole-issue/0005.json",
+    "sha256": "a25f0058f8933233142cb35f7696d3c934aff08f4788f335a6f1636a794165e6",
+    "bytes": 29528
+  },
+  "title": "기계어로의 초대(13) : 디버깅과 스피드업",
+  "toc_entry_id": "maso-1987-09-toc-0005",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0005/map.json",
+    "sha256": "7f3217db0585bcd2f1f4cfa33689e34c88e140b503696473748de1abe4369d48",
+    "bytes": 18262
+  },
+  "reading": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0005/reading.json",
+    "sha256": "643ca31ba75767aa9a73de086d73536f0c1f52677a9ef0ecf21327a5af7608e3",
+    "bytes": 26588
+  },
+  "native_manifest_sha256": "09a74f71799a30ce62d3c3eda579f59282e62fa257a05344ab72459c2309a731",
+  "independent_matching_files": 131,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "23911cb8ea96cfc5365bbdc17835ed36c06fd19a25f155c0762b880f62550927",
+    "bytes": 360
+  }
+}

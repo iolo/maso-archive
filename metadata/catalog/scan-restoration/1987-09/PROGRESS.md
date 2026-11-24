@@ -227,3 +227,7 @@ The signature on 겔럭시안 connects it to the seven strips already restored i
 ## 고속 그래픽 에디터, printed pages 104–105
 
 The contents calls the utility an editor. The printed article is 고속 그래픽 컨버터 by 이성재. Restored the nine amendment lines and three figures, including both figures numbered 1. Verified the deletion ranges and replacements against the August AGC listing, the eight shape bytes and the question mark in the worked collision example. The [article receipt](0011.json) records a match across 80 files in two independent exports.
+
+## 기계어로의 초대(13) : 디버깅과 스피드업, printed pages 33–35
+
+Verified the five assembly examples, two stack diagrams, six assembler directives and thirteen entries in the series retrospective. The two flag-loop examples differ in their printed branch condition, NC versus NZ. The [article receipt](0005.json) records a match across 131 files in two independent exports.
