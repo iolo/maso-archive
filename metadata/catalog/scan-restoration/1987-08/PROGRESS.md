@@ -211,3 +211,7 @@ Restored the seasonal sale, model lists, four gifts, CRT filter and tear-off cou
 ## ATOM KIT and Micro Computer System advertisements, printed page 162
 
 Checked both vendors, the conversion offers, the accounting and medical package tables and their respective prices. [Transcription receipt](unlisted-162.json)
+
+## Publisher disk catalogue, Apple programs, printed page 158
+
+Restored the three years of Apple business and game collections and all five time periods in the utility table. [Transcription receipt](unlisted-158.json)
