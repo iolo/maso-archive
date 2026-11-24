@@ -67,3 +67,7 @@ Restored the illustrated DOS 3.30 book offer beside the reader letters. [Page re
 ## 베이직 교육방법(3) : 교육내용의 구성, printed pages 180–182
 
 Transcribed 교육내용의 구성 ②, including the three-mode comparison table and its screen and line diagrams. The running header identifies it as installment 3 of the BASIC teaching series. The [article receipt](0026.json) records a match across 109 files in two independent exports.
+
+## Supplementary material on page 182
+
+Transcribed the 청운서림 computer-bookshop advertisement, including its membership card, services, Daegu street map and year-round opening hours. [Page receipt](unlisted-182.json)
