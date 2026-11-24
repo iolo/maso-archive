@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-07/packages/whole-issue/0007.json",
+    "sha256": "045e9cb4ec07163758ffe2f347abecdbf0f4e52391cb85e251ece3890b3d443a",
+    "bytes": 48705
+  },
+  "title": "애플속의 버그(1)",
+  "toc_entry_id": "maso-1987-07-toc-0007",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0007/map.json",
+    "sha256": "9d567794d1afb14e7de81f38834314ec89820c06cfde6e479fc368005ff9cce3",
+    "bytes": 27351
+  },
+  "reading": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0007/reading.json",
+    "sha256": "d664fffbf4133412e919f5db61a08dd9c992303183f18f6e8e0e003afe82ba4b",
+    "bytes": 31113
+  },
+  "native_manifest_sha256": "bfb23da829f7e8edd5126b9567fc4bc53799b5d5a484a699fc08dccbfd0f0c3a",
+  "independent_matching_files": 213,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "a6358368797c0c5f9e1c9074ebf66ff81e56f19880129efc7fa10834e25d8afc",
+    "bytes": 3000
+  }
+}

@@ -261,3 +261,7 @@ Restored the environment-variable lesson, its two-page MV.BAT sidebar, configura
 ## 쉬운 MS-DOS(12) : 배치파일 II, pages 126–131
 
 Reviewed both tables and the FIND, SHIFT and FOR examples, including the worked execution traces. Recorded the differing names in the third trace and apparent omissions in the Arch1, For1 and Review listings. Commands and output are preserved as printed text. The [article receipt](0019.json) records a match across 477 files in two independent exports.
+
+## 애플속의 버그(1), pages 56–60
+
+Restored the floating-point examples and their two carry traces, decimal parser diagram, ONERR behavior and corrected GET diagnostics. Each of the seven printed figures has a caption linked to its page. The partial record identifies omitted crash-trigger material. The [article receipt](0007.json) records a match across 213 files in two independent exports.
