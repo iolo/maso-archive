@@ -205,3 +205,7 @@ Checked the order notice printed beside the DOS article and compared it with the
 ## 마이크로 소프트웨어를 정기구독하시려면 이렇게 하십시오, page 239
 
 Read the two domestic rates, four international zones and the full three-column distributor list. This is the printed page cited by the contents for article 0045. The [supplementary receipt](unlisted-239.json) pins the transcription and original scan.
+
+## 편집후기 · 광고색인표, page 240
+
+Read the six signed editorial notes about June, including the fifth note across the column break. Transcribed the advertiser index with its printed page references and cover designations. The [supplementary receipt](unlisted-240.json) pins the transcription and original scan.
