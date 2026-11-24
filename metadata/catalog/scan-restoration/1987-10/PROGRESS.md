@@ -91,3 +91,7 @@ Restored the three-column history, the color-coded processor family tree and all
 ## 신간안내, printed pages 155–156
 
 Restored seven book reviews with their cover photographs, author or translator credits, publishers, page counts and prices. The column ranges from a Korean introduction to computing to a Lattice C manual. The [article receipt](0026.json) records a match across 115 files in two independent exports.
+
+## 87 SIGGRAPH를 가다, printed pages 74–76
+
+Restored the Anaheim exhibition report, the opening artwork and photograph, six numbered vendor illustrations and the matching exhibitor contact list. The publisher’s back-order notice has its own record on page 76. The [article receipt](0053.json) records a match across 76 files in two independent exports.

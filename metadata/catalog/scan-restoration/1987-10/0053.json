@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-10/packages/whole-issue/0053.json",
+    "sha256": "03013c185bb82cc9f0c8dca7bf12283c582ed1c3f9b74e6bb0c66c45935238de",
+    "bytes": 16124
+  },
+  "title": "87 SIGGRAPH를 가다",
+  "toc_entry_id": "maso-1987-10-toc-0053",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0053/map.json",
+    "sha256": "7889c57ea878afb63b8708ad92d7622de32ac594c36da0065adc03055f6aaca9",
+    "bytes": 15320
+  },
+  "reading": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0053/reading.json",
+    "sha256": "202319a48629f890c5edb3ce8c70c696cfcbdce65b4edd42d18c0d826bfc2d94",
+    "bytes": 13124
+  },
+  "native_manifest_sha256": "f1efb78c3699e2698a6a9388d25eda3d932b710e41d87affb0e30751fa47d3ee",
+  "independent_matching_files": 76
+}
