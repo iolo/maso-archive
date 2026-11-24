@@ -375,3 +375,7 @@ Read both independently boxed advertisements, with the book specifications and t
 ## Supplementary material on page 183
 
 Read both halves of the advertisement and checked each mark in the G7-A/G7-B feature table. Dashes in the transcription indicate unmarked cells. [Page receipt](unlisted-183.json)
+
+## Supplementary material on page 12
+
+Read the competition timetable, submission address and the postal-service insert, including the six-digit diagram and Yeongwol map examples. The contest terms continue on page 13. [Page receipt](unlisted-012.json)
