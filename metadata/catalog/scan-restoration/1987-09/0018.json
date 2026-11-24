@@ -1,0 +1,42 @@
+{
+  "article": {
+    "path": "archive/scans/1987-09/packages/whole-issue/0018.json",
+    "sha256": "0ec556a7804867de3e523930c99b4acce945f8690ab4f76adf2d92e0a9997a6a",
+    "bytes": 28329
+  },
+  "title": "MSX용 어셈블러의 활용",
+  "toc_entry_id": "maso-1987-09-toc-0018",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0018/map.json",
+    "sha256": "f1625581dd333b2f9e38b8158dd9b9cc1733393546b0270a49e7c0bc943bed8e",
+    "bytes": 14007
+  },
+  "reading": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0018/reading.json",
+    "sha256": "8fc665831be671d9e06822a25ebda1b09622b4af4fa693289f7fc2e99ca3f91f",
+    "bytes": 38692
+  },
+  "native_manifest_sha256": "b0ef4d796b7f8e35500d779a024aa8cccfe49b180214aba5534c8351063709ff",
+  "independent_matching_files": 122,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "a264f0088c74e77fd7f74420293af20237b8cad660c6f82805627a8b6e0bd7d1",
+    "bytes": 2828
+  },
+  "printed_dump_checks": {
+    "l2": {
+      "rows": 24,
+      "bytes": 192
+    },
+    "l3": {
+      "rows": 4,
+      "bytes": 32
+    },
+    "l5": {
+      "rows": 13,
+      "bytes": 103
+    }
+  }
+}

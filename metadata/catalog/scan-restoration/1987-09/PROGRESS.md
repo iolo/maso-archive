@@ -111,3 +111,7 @@ Restored the rules, schedule and contact details. The October 30 final at Seoul 
 ## 터보 파스칼과 M80에 한글을, printed pages 136–137
 
 Restored both MSX BASIC programs for Hangul in Turbo Pascal and the assembler. Verified 16 numbered lines in AMENDTP.BAS and 23 in AMENDM80.BAS, including all four assembler file offsets. The second program jumps from line 170 to 190 in print. The [article receipt](0016.json) records a match across 49 files in two independent exports.
+
+## MSX용 어셈블러의 활용, printed pages 140–143
+
+Restored all six listings and the source-record diagram. All 41 printed row sums agree across the three dumps (192, 32 and 103 bytes). The separate MX-80 change list has 17 address groups. The prose gives conflicting destination ranges, both retained in the transcription. The [article receipt](0018.json) records a match across 122 files in two independent exports.
