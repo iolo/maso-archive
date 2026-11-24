@@ -11,3 +11,7 @@ Checked the masthead, date, price and disk-storage feature against the front cov
 ## Printed contents and headings, page 9
 
 Read all three columns, including the news entries continuing at the top of the middle column. All 57 identities match printed entries. All 43 starting folios agree with the catalog, and 14 unpaginated headings have their own records and child links. The imprint dates serial 46 to August 1, 1987. [Contents receipt](contents-page.json) · [Heading receipts](headings.json)
+
+## 애독자 퀴즈, printed page 174
+
+Checked the previous answer, the entry count, the current question on floppy-drive motors and the Nashua photograph against the upper panel. The [article receipt](0028.json) records a match across 21 files in two independent exports.
