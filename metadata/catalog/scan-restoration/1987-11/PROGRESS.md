@@ -351,3 +351,7 @@ Read the BEST-XT and BEST-AT advertisement beneath the Pioneer optical-disc phot
 ## 데이터쇼 '87 참관기, printed pages 81–89
 
 Read the report on ten exhibitors and checked the photograph captions, model specifications and column continuations. The final paragraph announces a separate software report for the following volume. The [article receipt](0007.json) records a match across 351 files in two independent exports.
+
+## Supplementary material on page 237
+
+Read the IBM-PC and MSX utility disk 3 catalogs. They include filenames and references for the November Pascal and Mandelbrot material. [Page receipt](unlisted-237.json)
