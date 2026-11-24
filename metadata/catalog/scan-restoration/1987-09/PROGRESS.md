@@ -127,3 +127,7 @@ Restored all three sections of the giro payment slip and the reverse-side paymen
 ## 마이크로소프트의 빌 게이트, printed pages 92–97
 
 Restored the profile, 23 interview questions and answers, four photographs, six occurrences of the drawn portrait and the seven-category software table. The printed continuation notice closes this installment. The [article receipt](0053.json) records a match across 86 files in two independent exports.
+
+## Opening advertisements, pages 1–8
+
+Restored the eight opening pages. The TriGem dealer strip was read with page 1 rotated clockwise and its geometry mapped back to the original scan. The Jongno advertisement on pages 4–5 carries a headline across the gutter. The Prince D-NET panel lists 18 software and seven hardware specifications. Both GoldStar disk tables retain the model names and capacities for all seven products. Checked each page and transcription against its receipt. [TriGem](unlisted-001.json) · [Computer Town](unlisted-002.json) · [Samsung](unlisted-003.json) · [Jongno left](unlisted-004.json) · [Jongno right](unlisted-005.json) · [Newtec](unlisted-006.json) · [Prince](unlisted-007.json) · [GoldStar](unlisted-008.json)
