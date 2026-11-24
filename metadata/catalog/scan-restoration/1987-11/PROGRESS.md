@@ -231,3 +231,7 @@ Checked the GoldStar photograph, the November KS certification badge, both media
 ## Supplementary material on page 10
 
 The November top panel recruits dBASE developers. Checked the replacement panel, service list, training, installment terms and the Yeouido office number. [Page receipt](unlisted-010.json)
+
+## Supplementary material on page 11
+
+Read the Nashua media labels, importer’s address and all three dealer contacts. [Page receipt](unlisted-011.json)
