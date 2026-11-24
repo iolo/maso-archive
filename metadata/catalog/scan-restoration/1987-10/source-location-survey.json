@@ -1,0 +1,59 @@
+{
+  "volume": "1987-10",
+  "survey": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/source-location-survey.json",
+    "sha256": "ecadfd60f60c4b5cd32a07ad5d97909b1b5e0e382ea3945484697bd0a0fd553f",
+    "bytes": 110041
+  },
+  "numbered_sources_checked": 244,
+  "cover_faces_checked": 4,
+  "alternative_images": 0,
+  "located_contents_entries": 46,
+  "unavailable_body_entries": [
+    "0031"
+  ],
+  "section_headings": 13,
+  "shared_article_pages": [
+    24,
+    154,
+    221
+  ],
+  "numbered_pages_with_article_and_supplementary_material": [
+    51,
+    76,
+    87,
+    92,
+    102,
+    106,
+    110,
+    117,
+    123,
+    135,
+    148,
+    151,
+    158,
+    160,
+    161,
+    163,
+    165,
+    168,
+    174,
+    187,
+    196,
+    206,
+    232
+  ],
+  "contents_reference_discrepancies": [
+    {
+      "toc_entry_id": "maso-1987-10-toc-0031",
+      "printed_contents_page": 170,
+      "source": {
+        "path": "archive/scans/1987-10/pages/page-170.jpg",
+        "sha256": "dcdb671e18770965d10fd2a5f4f55654daf0d2ecb4c60f5e183fa5c31b25f44b",
+        "bytes": 9123534
+      },
+      "observed_pages": [],
+      "finding": "Page 170 is a full-page MAEC advertisement. The contents names 청계천 사람들 and the reader questionnaire lists it as choice 30. No body was located in the supplied volume."
+    }
+  ]
+}

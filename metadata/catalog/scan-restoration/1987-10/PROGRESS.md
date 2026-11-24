@@ -19,3 +19,7 @@ Transcribed the Daewoo showroom report, reviewed the photograph and restored the
 ## BDS-C의 버그제거, printed page 48
 
 Restored the BDS-C compiler compatibility note, its command invocation and all six lines of the published BASIC repair. The two bytes written by the listing agree with the stack address in the article. The [article receipt](0008.json) records a match across 45 files in two independent exports.
+
+## Source-location survey, pages 1–244
+
+Located body pages for 46 of the 47 listed articles. The Hangul type-design feature resumes on page 82. The vector-lettering feature directs readers from page 86 to its fourth listing on pages 172–173, where four sideways panels contain 259 numbered Pascal lines. The contents lists 청계천 사람들 at 170, and the questionnaire repeats the title on 176. The supplied image at 170 contains a full-page MAEC advertisement. The survey records both title references and the missing body. [Page survey](source-location-survey.json)
