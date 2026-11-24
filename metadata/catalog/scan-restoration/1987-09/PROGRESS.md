@@ -295,3 +295,7 @@ Transcribed all ten BASIC, monitor, Z80 and Pascal listings and seven figures. T
 ## September 1987 supplementary page accounting
 
 Checked all 46 numbered pages outside listed articles against their contents or supplementary transcription. A further 19 pages combine article and supplementary material. The six recorded relationships include the four-page report on PC consultation services and both sides of each closing mailer. [Page dispositions](unlisted-dispositions.json)
+
+## BIOS 사전, printed pages 116–128
+
+Restored all 591 BIOS dictionary entries, all eleven listings, the map and the flowchart. The 473-line BASIC-mode and 449-line DOS-mode assembly sources reproduce every one of the 616 and 632 published bytes, respectively. All 156 printed row checksums agree. The article is partial because INPUT.BAS refers to lines missing in print and omits the label-writing step. The [article receipt](0013.json) records a match across 256 files in two independent exports.

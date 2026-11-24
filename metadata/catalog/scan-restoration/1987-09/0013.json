@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-09/packages/whole-issue/0013.json",
+    "sha256": "bcdb35bea9cd7ec5800a3229211244c28ab0ca22c326740dacbb957fecc68e89",
+    "bytes": 62507
+  },
+  "title": "BIOS 사전",
+  "toc_entry_id": "maso-1987-09-toc-0013",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0013/map.json",
+    "sha256": "1018ac54cc54413a9e6e51292e7d825a0993528a743ad67276841b4000c14379",
+    "bytes": 37550
+  },
+  "reading": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0013/reading.json",
+    "sha256": "215be90f0126b0f787a810aab669ed11c396cfe468ba02957357eaad8a48e32f",
+    "bytes": 119624
+  },
+  "native_manifest_sha256": "02b7956e0d82f00bd0075f34d7f1e2359ad4537f6f3438353a2e87d79815cfa2",
+  "independent_matching_files": 256,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "bc2ca07d5ff8e169ff043f2c7f060396715ecd56eca59cca05743dd06350ebb3",
+    "bytes": 34270
+  }
+}
