@@ -45,3 +45,7 @@ Restored the photograph and all four editorial paragraphs, including the forthco
 ## Publisher relocation notice, printed page 16
 
 Transcribed the September 5 moving date, the notice, both addresses, the street map and contact details. This notice gives 587 as the new telephone prefix, as does the imprint on page 9. [Transcription receipt](unlisted-016.json)
+
+## MSX용 3.5인치 디스크 드라이브, printed page 32
+
+Restored the three-column unlisted article and the two-drive diagram, including the slot assignments and the MSX-DOS and command-interpreter version thresholds. The reader questionnaire lists it as choice 37. [Transcription receipt](unlisted-032.json)
