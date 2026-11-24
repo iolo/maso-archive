@@ -477,3 +477,7 @@ Restored eight BASIC examples, thirteen error codes and the 2,977-byte monitor l
 ## 그래픽 컨버터, printed pages 130–136
 
 Restored the six figures and the 233-line Applesoft graphics converter. All seven menu entries and every numeric branch resolve. The line 1090 Control-V instruction and the clipped THEN keywords are recorded for review. The [article receipt](0014.json) records a match across 127 files in two independent exports.
+
+## DESK-CALCULATOR, printed pages 224–237
+
+Restored three screen figures, the calculator guide, all 161 FORM.PAS lines and all 767 KIMCAL.PAS lines. Both listings pass lexical and block-balance checks. Their 37 procedure and function definitions are recorded. The original table bound and initialization range disagree. The [article receipt](0039.json) records a match across 120 files in two independent exports.

@@ -1,0 +1,84 @@
+{
+  "article": {
+    "path": "archive/scans/1987-08/packages/whole-issue/0039.json",
+    "sha256": "12995ec61f9acfc28bbd4164b48fa5b654d1311838d9d0b825a6cbf1b80157c6",
+    "bytes": 33353
+  },
+  "title": "DESK-CALCULATOR",
+  "toc_entry_id": "maso-1987-08-toc-0039",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0039/map.json",
+    "sha256": "4f85697f3246e86d7d9f6bc6270a5171ec6a6c5b6b9da2ae0906d14abdf668cf",
+    "bytes": 19064
+  },
+  "reading": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0039/reading.json",
+    "sha256": "3f3b81391a6eeba7deb9e982c77d34dee8025e6be9658274f89f0428d399b767",
+    "bytes": 123116
+  },
+  "native_manifest_sha256": "ab90cd045023fa9c85e3c4ecbd3e8f14d28b5b81a9c5b63122dc3b4fcf66c6ac",
+  "independent_matching_files": 120,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "6cbd8a946d2acbd4f3619d303d92d4d73cfcf5b161d5aaa69a81b07d499fdb63",
+    "bytes": 49374
+  },
+  "listing_checks": {
+    "FORM.PAS": {
+      "numbered_lines": 161,
+      "first": 1,
+      "last": 161,
+      "procedure_and_function_definitions": [
+        "form",
+        "help",
+        "hh",
+        "page0",
+        "page1",
+        "page2",
+        "page3"
+      ],
+      "balanced_strings_comments_delimiters_and_blocks": true
+    },
+    "KIMCAL.PAS": {
+      "numbered_lines": 767,
+      "first": 0,
+      "last": 766,
+      "procedure_and_function_definitions": [
+        "message",
+        "clrchar",
+        "f_to_s",
+        "print_based",
+        "print_result",
+        "line_edit",
+        "moveline",
+        "rshift",
+        "is_function",
+        "token_separate",
+        "next_token",
+        "in_to_post",
+        "pop",
+        "push",
+        "isp",
+        "icp",
+        "calculate",
+        "rpush",
+        "rpop",
+        "power",
+        "fac",
+        "perm",
+        "comb",
+        "invsin",
+        "value",
+        "f_to_hl",
+        "i_to_f",
+        "shiftr",
+        "shiftl",
+        "s_to_f"
+      ],
+      "balanced_strings_comments_delimiters_and_blocks": true
+    },
+    "source_discrepancy": "KIMCAL line 032 declares table[0..9], but line 741 initializes 0 through 10. The listing is a transcription and has not been runtime-tested."
+  }
+}
