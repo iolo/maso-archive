@@ -199,3 +199,7 @@ Restored the linked-list simulation feature, nine diagrams, sample run, introduc
 ## JX-80 모니터 어셈블러, printed pages 202–205
 
 Restored the JX-80 monitor article and the three listings. All 306 address-inclusive checksums match; the prose and listing endpoints are preserved as printed. The [article receipt](0026.json) records a match across 87 files in two independent exports.
+
+## Supplementary material on page 14
+
+Restored the Nashua diskette advertisement and the December importer and three-dealer panel. [Page receipt](unlisted-014.json)
