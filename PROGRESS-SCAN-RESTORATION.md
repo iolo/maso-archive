@@ -4,7 +4,11 @@ Updated 2026-11-25. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 ## October 1987 scan volume
 
-The October 1987 assembly accounts for 244 numbered scans, four cover faces, 47 verified article packages, 13 section headings and 70 folios with supplementary readings. Five articles are partial. The whole-volume repeat and standalone export checks are pending. [October restoration log](metadata/catalog/scan-restoration/1987-10/PROGRESS.md)
+Cover-to-cover restoration of the supplied October 1987 volume is complete. All 244 numbered scans and four cover faces are accounted for. Its 60 contents entries resolve to 47 article packages and 13 section headings. All 70 folios with supplementary material have source-linked readings, including the printed contents, the reader notice on page 163 and the closing forms. [October restoration log](metadata/catalog/scan-restoration/1987-10/PROGRESS.md) · [Page accounting](metadata/catalog/scan-restoration/1987-10/volume-assembly.json)
+
+Forty-two articles are readable and five are partial. The print clips listing lines in 실전 MSX and C를 배우자. The 리스트 살려내기 transcription omits procedural passages. Only two printed references to 청계천 사람들 survive in the supplied scans. One output coordinate in the I/O 라이브러리 demo is illegible on page 218. [Partial article records](metadata/catalog/scan-restoration/1987-10-whole-issue.json)
+
+Two independent whole-volume builds matched across all 8,323 files. The standalone export check passed, all 24 listing downloads matched their article transcriptions, and all 89 image-restoration regression tests passed. [Volume verification](metadata/catalog/scan-restoration/1987-10-whole-issue.json)
 
 ## September 1987 scan volume
 

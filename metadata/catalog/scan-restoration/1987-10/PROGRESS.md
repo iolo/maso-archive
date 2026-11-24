@@ -267,3 +267,20 @@ Restored IO.INC, DATE.INC and IODEMO.PAS across 24 printed panels. Checked all 1
 ## October 1987 volume assembly
 
 Assembled all 47 article packages, 13 non-owning contents headings, and four cover faces. The ledger reconciles all 244 numbered scans in reading order. Of these, 198 supply article evidence and 46 carry other material. Checked all 70 surveyed supplementary folios against their source-linked transcriptions, including the contents on page 9 and the reader notice on page 163. [Assembly receipt](volume-assembly.json) · [Supplementary page dispositions](unlisted-dispositions.json)
+
+## October 1987 cover-to-cover verification
+
+Rebuilt all 47 articles and the cover package from the archive recipes. The second volume used those independently generated components. Its manifest and all 8,322 files listed in it matched the first export byte for byte. The standalone export check passed with access to the working archive restricted. All 24 listing downloads matched the reviewed article text. All 89 image-restoration regression tests passed. The archive retains one reference page set, source-linked text, crop geometry and review notes. The generated crops and local export are under `work/`. [Volume verification](../1987-10-whole-issue.json)
+
+The supplied October 1987 volume restoration is complete. Five articles are partial. Two have clipped code, one transcription omits procedural passages, one article body is missing and the I/O library demo has one unreadable row coordinate. The article receipts identify each limitation. [실전 MSX](0003.json) · [C를 배우자](0005.json) · [리스트 살려내기](0010.json) · [청계천 사람들](0031.json) · [I/O 라이브러리](0040.json)
+
+To reproduce the local export, run these commands from the repository root with a fresh output directory.
+
+```sh
+export PYTHONPATH=.:src
+volume=archive/scans/1987-10/packages/issue
+output=work/scan-restoration/1987-10-whole/reproduction
+.venv/bin/python -m tools.pdf_restore.page_issue "$volume/selection.json"
+.venv/bin/python -m tools.pdf_restore.image_issue --recipe "$volume/recipe.json" --output "$output"
+.venv/bin/python -m tools.pdf_restore.image_issue --check --output "$output"
+```
