@@ -239,3 +239,7 @@ Restored 박태제’s MSX Turbo Pascal library and its demonstration. Checked a
 ## 터보 바이덱스 윈도우, printed pages 108–115
 
 Restored 이찬진’s Videx window routines, demonstration, alternate console-output routine and companion example. The five sideways listing pages are mapped in original scan coordinates. Checked the four listing sequences and verified that the split-row calculation accounts for every character across a 512-byte boundary. The [article receipt](0017.json) records a match across 260 files in two independent exports.
+
+## 캐드 : 오토캐드를 써보자(8) : 오토리스트의 응용, printed pages 198–203
+
+Restored all ten AutoLISP listings and examples. The twelve stars in figure 2 reproduce the printed 34.54% area usage. Listing 7 has fifteen STAR rows, yielding 43.18%. The staircase listing ends with its outer DEFUN open. Both discrepancies are recorded for review. The [article receipt](0038.json) records a match across 288 files in two independent exports.

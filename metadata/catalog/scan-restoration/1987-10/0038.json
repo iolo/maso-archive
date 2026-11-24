@@ -1,0 +1,42 @@
+{
+  "article": {
+    "path": "archive/scans/1987-10/packages/whole-issue/0038.json",
+    "sha256": "fd345bf11b2293004fb6cce70c9763643d258ec502dbaea0daad0e51ad7def71",
+    "bytes": 65010
+  },
+  "title": "캐드 : 오토캐드를 써보자(8) : 오토리스트의 응용",
+  "toc_entry_id": "maso-1987-10-toc-0038",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0038/map.json",
+    "sha256": "1b7d5559f5106828318459633592d0adda04eb9ee785718be5508b4b96abd07a",
+    "bytes": 32575
+  },
+  "reading": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0038/reading.json",
+    "sha256": "6ae409d5c06a0e2dfdcaa7c5fed0008fc4b3eaf0da3142bf0485cb5d287ddebe",
+    "bytes": 51425
+  },
+  "native_manifest_sha256": "7212e5173c038e1a430ec0e5aa840435ce271d75468002e1991a7e10fea3c067",
+  "independent_matching_files": 288,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "1ee0807bf9a8a462c02e08e4adf9125b97c5c82a039e5b23724ee3d6edf90452",
+    "bytes": 5896
+  },
+  "source_checks": {
+    "printed_listings": 10,
+    "star_rows_in_listing_7": 15,
+    "stars_in_figure_2": 12,
+    "calculated_use_percent": {
+      "figure_2": "34.54",
+      "listing_7": "43.18"
+    },
+    "unmatched_open_parentheses": {
+      "clean": 0,
+      "loss": 0,
+      "stairs": 1
+    }
+  }
+}
