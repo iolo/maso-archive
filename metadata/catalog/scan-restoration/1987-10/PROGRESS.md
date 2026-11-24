@@ -147,3 +147,7 @@ Restored the sales vacancy printed beside the Symbolics 3600 announcement, inclu
 ## 해외뉴스, printed pages 152–154
 
 Restored four software and three hardware reports, including the four-part key to the expanded-memory diagram. The separate NKP column below it already has its own article receipt. The [article receipt](0025.json) records a match across 145 files in two independent exports.
+
+## 복덕방, printed pages 159–161
+
+Restored the Apple, MSX, SPC-1000, other-platform and miscellaneous classifieds and the separate used-price guide. Rejoined street addresses and sale offers across the printed columns. The [article receipt](0027.json) records a match across 260 files in two independent exports.
