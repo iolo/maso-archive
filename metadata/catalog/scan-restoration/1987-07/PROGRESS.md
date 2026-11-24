@@ -161,3 +161,7 @@ Restored all nine overseas news reports across the market, hardware and software
 ## 컴퓨터 복덕방 극동시스템, page 164
 
 Restored the boxed brokerage advertisement between the reader listings and the price guide. The printed office number here is 1005, while the larger advertisement on the facing page gives 505. The [supplementary receipt](unlisted-164.json) pins the transcription and original scan.
+
+## 컴퓨터복덕방 극동시스템 · 창립기념, page 165
+
+Read the foundation date, trade-in price bands, business applications, training offer, payment terms and street-map labels in the lower half of page 165. The printed office is 505. The [supplementary receipt](unlisted-165.json) pins the transcription and original scan.
