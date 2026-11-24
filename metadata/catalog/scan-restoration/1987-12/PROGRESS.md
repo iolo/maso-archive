@@ -411,3 +411,7 @@ Restored the Jonathan Sachs interview, including the introduction, six portrait 
 ## 문어발의 개선, printed pages 156–159
 
 Restored the revised Hangul translator, all 96 conversion-table rows, and the entire 299-row December C listing. Compared the revised routines with the November printing. The [article receipt](0024.json) records a match across 69 files in two independent exports.
+
+## 7색깔 무지개 프린터 LQ-2500+, printed pages 73–75
+
+Restored the LQ-2500+ feature, seven color samples, font and fish examples, control panel, LCD settings and printer specifications. The [article receipt](0030.json) records a match across 54 files in two independent exports.

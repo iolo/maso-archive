@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-12/packages/whole-issue/0030.json",
+    "sha256": "cbb4fa4aa2bb7bf856ac5186b1277d2b925a984f74c8cad2b292a62550066d33",
+    "bytes": 11847
+  },
+  "title": "7색깔 무지개 프린터 LQ-2500+",
+  "toc_entry_id": "maso-1987-12-toc-0030",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0030/map.json",
+    "sha256": "32f8659bbee6f8727e6390864c23bd627c02816a79e041a052b710836ef7460f",
+    "bytes": 8345
+  },
+  "reading": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0030/reading.json",
+    "sha256": "9c99d0cb5d463f872df3a50e6f91d3e3ca0c91dfc3225f571585b0dd0485abf3",
+    "bytes": 20335
+  },
+  "native_manifest_sha256": "ca65a19e8b585f4fd6720ca69829299811c9e03053c6bd0025a6a14dbe8d2b8c",
+  "independent_matching_files": 54
+}
