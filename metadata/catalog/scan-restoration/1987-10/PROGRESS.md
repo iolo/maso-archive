@@ -123,3 +123,7 @@ Restored the MSX2 DOS printer spooler and its BASIC file maker. All 80 eight-byt
 ## Contributor invitation on page 117
 
 The separate publisher notice below the BASIC file maker includes four paragraphs about submissions, the editorial office address and its phone number. [Notice receipt](unlisted-117.json)
+
+## 애독자광장, printed pages 162–163
+
+Restored four signed letters and their editorial replies, including the November events-column announcement and the book award notice on page 163. The [article receipt](0028.json) records a match across 121 files in two independent exports.
