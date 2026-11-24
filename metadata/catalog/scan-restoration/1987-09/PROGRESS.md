@@ -173,3 +173,7 @@ Restored the domestic news briefs and both photographs. Checked the 26 model row
 ## Hwasin Electronics autumn sale, page 144
 
 Transcribed the advertised installment terms, four sale prices, MSX bundle, CRT filter, location map and diagonal coupon. [Hwasin advertisement](unlisted-144.json)
+
+## 신제품 안내, printed pages 148–150
+
+Restored all six reports, including Cephalo-Metrics, the Daewoo drives and monitor, ProArtist, the MSX RAM pack and the Hana word processor. Checked all three specification tables. The drive table prints 512KB per sector, and the RAM pack description equates 128 kilobytes with 1MB. Both readings follow the scans. The [article receipt](0036.json) records a match across 104 files in two independent exports.
