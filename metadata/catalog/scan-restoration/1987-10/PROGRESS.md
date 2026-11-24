@@ -175,3 +175,7 @@ Restored the installation and optional GR-removal instructions, three figures, a
 ## 베이직 교육방법(2) : 교육내용의 구성, printed pages 62–64
 
 Restored all six teaching figures, including the four-stage flowcharts, the arithmetic and string assignments and all sixteen BASIC examples in the comparison table. The conditional tests retain the variable S printed beside examples that compute SU. The [article receipt](0014.json) records a match across 208 files in two independent exports.
+
+## 자료구조와 알고리즘(3) : 큐의 구조와 응용, printed pages 56–61
+
+Restored the queue lesson, all seven figures, six worked city-search queue states and the Turbo Pascal listing. The city map preserves all fourteen links and the printed array formulas retain the difference between MAXQ and MAQ. The [article receipt](0013.json) records a match across 366 files in two independent exports.

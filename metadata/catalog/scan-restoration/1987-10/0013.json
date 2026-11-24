@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-10/packages/whole-issue/0013.json",
+    "sha256": "83b3eb39890a000df91c2340403212f8776a906d707e09bf5ed238d44587a896",
+    "bytes": 80987
+  },
+  "title": "자료구조와 알고리즘(3) : 큐의 구조와 응용",
+  "toc_entry_id": "maso-1987-10-toc-0013",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0013/map.json",
+    "sha256": "9232113b3cbd818931205aeceab4ddd80f7eebe76cb38de27c50abfd9f287170",
+    "bytes": 48540
+  },
+  "reading": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0013/reading.json",
+    "sha256": "0a1a1673a424d8870e5f7fd2d11bec7b891780e55d64df3dc7f9e82154e622b7",
+    "bytes": 57610
+  },
+  "native_manifest_sha256": "ff4bdbc4ed2d3314c3cb1b61152650ce02e8a7cc90eaa542da0ae16229e95495",
+  "independent_matching_files": 366,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "0287ada48844059068f4e005dba11360d0d6a9a3968b2f2a5fc577ee86d31fce",
+    "bytes": 1444
+  }
+}
