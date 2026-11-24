@@ -403,3 +403,7 @@ Restored the parameter-passing tutorial, both diagrams, three demonstrations and
 ## Supplementary page accounting
 
 Checked the contents transcription and all 69 supplementary page records against the numbered scans. Of these 70 folios, 49 have no article owner and 21 also carry article or catalog evidence. Six groups link related panels across facing pages or the two sides of a form. [Source dispositions](unlisted-dispositions.json)
+
+## 유명한 프로그래머를 만났습니다(3) : 로터스 1-2-3의 조나단 새쉬, printed pages 110–115
+
+Restored the Jonathan Sachs interview, including the introduction, six portrait panels and the question and answer that closes above the page 115 advertisement. The [article receipt](0033.json) records a match across 74 files in two independent exports.
