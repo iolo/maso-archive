@@ -129,3 +129,7 @@ Read all four GBM model panels, their individual specifications, the free AutoCA
 ## 사무실의 작은 정보기지, page 8
 
 Checked the GoldStar diskette advertisement, both capacity tables and all regional sales contacts against the scan. The [supplementary receipt](unlisted-008.json) pins the transcription and original scan.
+
+## QA, pages 168–170
+
+Restored all six exchanges and both program listings. The July Hangul loader matches the March contest printing. All 28 March dump checksums verify, and its 120-byte string is preserved in the native MSX BASIC file as well as the reversible text listing. The [article receipt](0031.json) records a match across 197 files in two independent exports.
