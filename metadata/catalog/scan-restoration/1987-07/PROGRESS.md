@@ -65,3 +65,7 @@ Restored the five periodical entries and their contact lines. Joined the PC Club
 ## 신간안내, pages 157 and 159
 
 Restored all seven book reviews, including their cover photographs, author and publisher credits, page counts and prices. The two editorial pages are separated by a full-page advertisement. The [article receipt](0027.json) records a match across 107 files in two independent exports.
+
+## 애독자광장, pages 166–167
+
+Restored the four letters with their editorial replies, including the cross-page ASCII C question. Checked the request for zero-filled DS regions, the May 1985 reference and the subscription delivery dates. The [article receipt](0030.json) records a match across 124 files in two independent exports.
