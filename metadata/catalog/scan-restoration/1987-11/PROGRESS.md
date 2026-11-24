@@ -291,3 +291,7 @@ Checked the two board photographs and the November copy for interface developmen
 ## Supplementary material on page 43
 
 Read all twelve Crown book panels. The Turbo Pascal manual’s price is printed with the page-count unit 쪽. [Page receipt](unlisted-043.json)
+
+## Supplementary material on page 55
+
+Checked the Apple-compatible UNITEK-88 and XT-compatible UNITEK-16. The November directory includes Seongsin Computer City and the telephone numbers for six cities. [Page receipt](unlisted-055.json)
