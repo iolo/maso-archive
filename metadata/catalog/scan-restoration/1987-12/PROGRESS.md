@@ -167,3 +167,7 @@ Restored the separately titled AutoCAD 2.6 and Release 9 report below the AutoLI
 ## Supplementary material on page 153
 
 Restored the opening of the unlisted Apple LIST interpreter article, its five command examples and the 25 printed disassembly rows from D6A5 to D6D8. [Page receipt](unlisted-153.json)
+
+## Supplementary material on page 154
+
+Transcribed all five rows in each of the three LIST tables. Recorded the start and end pointers in the printed column order, including the third table’s headings. [Page receipt](unlisted-154.json)
