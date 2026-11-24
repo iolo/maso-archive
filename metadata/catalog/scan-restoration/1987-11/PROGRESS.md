@@ -255,3 +255,7 @@ Preserved the Harim dealer directory and the November recruitment box with its N
 ## Supplementary material on page 205
 
 Restored the separate MS-DOS handbook offer below the graphics listing, including the book credits, price and new publisher contact. [Page receipt](unlisted-205.json)
+
+## Supplementary material on page 206
+
+Checked the Brother Computer card advertisement, including the AUTO VIDEX feature and its printed 600 × 400 graphics claim. The article above specifies 640 × 400. [Page receipt](unlisted-206.json)
