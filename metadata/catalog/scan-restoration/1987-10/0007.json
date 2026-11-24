@@ -1,0 +1,56 @@
+{
+  "article": {
+    "path": "archive/scans/1987-10/packages/whole-issue/0007.json",
+    "sha256": "552bf26a3827c9b29da92b1fee15cbc3ae5ef74b30a7b6a3ea2236030205e766",
+    "bytes": 37822
+  },
+  "title": "APPLE=MSX",
+  "toc_entry_id": "maso-1987-10-toc-0007",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0007/map.json",
+    "sha256": "d0ae71c97859b9bc76793f8bc4017fd0e15186465c8c082e7133172b602be33f",
+    "bytes": 20183
+  },
+  "reading": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0007/reading.json",
+    "sha256": "eebe7964f2c0d4e493e66c4dbe088fda770c18e9a5625643295fb245600fe90d",
+    "bytes": 46505
+  },
+  "native_manifest_sha256": "873f772a7bd3ae68e307cbebd88e087b5fd3495ef17198a81bae5b85c9657be9",
+  "independent_matching_files": 167,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "6c8f7bbff7ec04e34b49c45a27456041fb0eb36267ebac58132e3ec58fc53220",
+    "bytes": 15193
+  },
+  "source_checks": {
+    "TO": {
+      "first_object_address": "0300",
+      "last_checked_address": "0373",
+      "contiguous_bytes": 116
+    },
+    "TO.MAC": {
+      "first_object_address": "0100",
+      "last_checked_address": "0188",
+      "contiguous_bytes": 137
+    },
+    "FORM.MAD": {
+      "first_object_address": "D000",
+      "last_checked_address": "D0B8",
+      "contiguous_bytes": 185
+    },
+    "FORM.MAC": {
+      "first_object_address": "0100",
+      "last_checked_address": "01A9",
+      "contiguous_bytes": 170
+    },
+    "DRAW.MAD": {
+      "first_object_address": "D000",
+      "last_checked_address": "D089",
+      "contiguous_bytes": 138
+    },
+    "matching_receive_subroutine_bytes": 41
+  }
+}

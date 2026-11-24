@@ -191,3 +191,7 @@ Restored the three input paths, examples, flowcharts and the boxed August addend
 ## 실전 MSX(17) : 인터프리터로의 접근(9), printed pages 26–31
 
 Restored four diagrams, the disassemblies of OUT, POKE, SOUND, LOCATE and WAIT, and the keyword lister. The printed panel clips BASIC lines 330 and 340. The article is marked partial and both fragments remain available for review. The [article receipt](0003.json) records a match across 337 files in two independent exports.
+
+## APPLE=MSX, printed pages 44–47
+
+Restored the two-wire diagram, six usage rows, BASIC example and five assembler listings. All 116 bytes of the Merlin transmitter agree with the stated save length. The two MSX receivers print identical 41-byte input routines in different assembler formats. The [article receipt](0007.json) records a match across 167 files in two independent exports.
