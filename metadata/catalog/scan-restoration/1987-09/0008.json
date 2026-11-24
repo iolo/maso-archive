@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-09/packages/whole-issue/0008.json",
+    "sha256": "fbe091e83a5c6f73d8a33a3a70108551a8625808fc0af7626022b7900752f707",
+    "bytes": 52147
+  },
+  "title": "자료구조와 알고리즘(2) : 스택과 전자계산기",
+  "toc_entry_id": "maso-1987-09-toc-0008",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0008/map.json",
+    "sha256": "d291709968110bd484bc54ea1d8e9387269a3eccdace806ac702b354085eb69b",
+    "bytes": 42685
+  },
+  "reading": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0008/reading.json",
+    "sha256": "f95507c82a40dd47134640d1bd3dc5fc85d6713b3360ba4975adc253260a79fe",
+    "bytes": 105425
+  },
+  "native_manifest_sha256": "1a4b8eb10fb92662d0ea98efb2ffd108cb38cb100ba05e1d44ecf5ea582d4e1d",
+  "independent_matching_files": 216,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "7ca3ea1d3b14f1a5124b8f3c5e06d94b64c887e2fd620fbc94135d6d8ac21ebc",
+    "bytes": 13082
+  }
+}

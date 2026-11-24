@@ -275,3 +275,7 @@ Transcribed all seven script and slide commands, the KJS.scr example, the AutoLI
 ## 램상주 디스크 에디터, printed pages 106–115
 
 Restored the CP/M disk editor, its 128-byte sample sector, command chart, two flowcharts and all ten panels of the Z80 source listing. Checked the transitions between panels, including the four right shifts split across panels 7 and 8 on page 114, and the sector, full-screen and background hardcopy options. The correspondence-course report below the conclusion on page 110 has its own article record. The [article receipt](0012.json) records a match across 125 files in two independent exports.
+
+## 자료구조와 알고리즘(2) : 스택과 전자계산기, printed pages 50–64
+
+Restored the stack routines and all 387 numbered lines of the Pascal calculator across seven panels. Checked all thirteen numbered figures, the precedence table, the two-state diagram and the page 61 boundary with the debugger cartoon. The article is partial because the lead promises a BASIC conversion that could not be located. Figure 5 assigns TEND the value 19 while the listing assigns it 20. Both are preserved. The [article receipt](0008.json) records a match across 216 files in two independent exports.
