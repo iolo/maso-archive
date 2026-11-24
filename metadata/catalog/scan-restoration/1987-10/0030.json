@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-10/packages/whole-issue/0030.json",
+    "sha256": "98646dfdf3bf54defc2caca33c257c6b952a6f62a8ccb5d8f21e0f2f520e5b40",
+    "bytes": 18545
+  },
+  "title": "디버깅 룸·게시판",
+  "toc_entry_id": "maso-1987-10-toc-0030",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0030/map.json",
+    "sha256": "8294d80928f05d5177b67204b54bac10d8163af5c6889cf403fe08dced17599b",
+    "bytes": 9859
+  },
+  "reading": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0030/reading.json",
+    "sha256": "95a6117c509db50dfa08738642fa28c65321e2ff826c93dc69b18d22afe9ca37",
+    "bytes": 12445
+  },
+  "native_manifest_sha256": "e4f7f778ff6dd8a04bea7606681cc0ba041af8cee1a01a8bda3b8a9c81a2a8bd",
+  "independent_matching_files": 86,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "fc2ebb2ccabd2bbbc9d4157db21dfc0cdc10ce2828cbdb7f18526e2760c1d6a9",
+    "bytes": 105
+  }
+}

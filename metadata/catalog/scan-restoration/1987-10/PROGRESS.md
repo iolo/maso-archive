@@ -71,3 +71,7 @@ Restored the Turbo Pascal 3.01A append note, its inline examples, the OpenForApp
 ## Detachable payment and subscription forms, pages 241–244
 
 Restored both faces of the bank giro slip and the book and subscription mailer. The bank slip still gives the Yeouido office address. The postcard gives the Seocho street address and retains the Yeouido post office box. All 26 transcribed regions refer to the October scans. [Remittance slip](unlisted-241.json) · [Slip reverse](unlisted-242.json) · [Book mailer](unlisted-243.json) · [Subscription form](unlisted-244.json)
+
+## 디버깅 룸·게시판, printed page 166
+
+Restored eight corrections to the August and September volumes, including both printed code corrections, and four bulletin notices. The last notice gives the September 5 relocation date and the new telephone number. The [article receipt](0030.json) records a match across 86 files in two independent exports.
