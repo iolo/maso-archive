@@ -277,3 +277,7 @@ Read the lower-right floppy-drive advertisement next to the Sambo card profile, 
 ## 큐닉스 vs IBM? · 옴니스테이션, page 15
 
 Read the headline, teacher-and-pupil illustration, Hanzi MS-DOS version, product and company information on the July impression. The [supplementary receipt](unlisted-015.json) pins the transcription and original scan.
+
+## 첨단기술이 탄생시킨 미주 점보 FILTER!, page 16
+
+Checked the monitor filter, illustrated screen, patent number, test number, specifications and distributor details against the July impression. The [supplementary receipt](unlisted-016.json) pins the transcription and original scan.
