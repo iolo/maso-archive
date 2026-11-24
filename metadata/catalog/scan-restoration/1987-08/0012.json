@@ -1,0 +1,46 @@
+{
+  "article": {
+    "path": "archive/scans/1987-08/packages/whole-issue/0012.json",
+    "sha256": "8447dbe6a47e8b46688f4fdd6fbede2dd154e99d670aba9584a19f8ae066cfee",
+    "bytes": 47592
+  },
+  "title": "애플 CP/M용 램상주 툴키트",
+  "toc_entry_id": "maso-1987-08-toc-0012",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0012/map.json",
+    "sha256": "6d6299f6ff2e4e2b96661f8d8ce2530e243b3ebf1cb2eada65ea9d5513cc6302",
+    "bytes": 28752
+  },
+  "reading": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0012/reading.json",
+    "sha256": "b3f45c3fb6054a0fc3ec4ac9704de6391a69655620a9095495a027d88ee64f80",
+    "bytes": 80555
+  },
+  "native_manifest_sha256": "70284fcd3c646e82d7c3c932a1af82c8dc2c67ebbd59f2f03a9c18b533d84cb6",
+  "independent_matching_files": 197,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "fa4525c3349e1ed27bcbd77d4b7316102218ed1e39849d30ca51a74200b476e5",
+    "bytes": 17876
+  },
+  "source_checks": {
+    "toolkit_public_symbols": 26,
+    "function_table_rows": 19,
+    "iocb_range_rows": 13,
+    "bios_jump_table": {
+      "HeadHome": "0xda18",
+      "SelDisk": "0xda1b",
+      "SetTrack": "0xda1e",
+      "SetSector": "0xda21",
+      "SetDMA": "0xda24",
+      "ReadSector": "0xda27",
+      "WriteSector": "0xda2a",
+      "ListStatus": "0xda2d",
+      "SectorTrans": "0xda30"
+    },
+    "sample_programs": 2,
+    "toolkit_panels": 5
+  }
+}

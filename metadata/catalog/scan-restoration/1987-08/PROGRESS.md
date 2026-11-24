@@ -465,3 +465,7 @@ Transcribed all ten figures, three tables and the ROM listings for GET, INPUT an
 ## 램상주 하드카피, printed pages 104–111
 
 Restored the demonstration, ROM excerpt, 328-line assembly, 64 symbols and 699-byte dump. All 88 row checks, 40 column checks and five totals agree with the printed dump. It differs at 426 defined addresses from the Merlin source and the printed save length is 12 bytes short. The article is marked partial for volunteer review. The [article receipt](0011.json) records a match across 147 files in two independent exports.
+
+## 애플 CP/M용 램상주 툴키트, printed pages 112–121
+
+Restored two Z80 examples and all five toolkit panels. Checked 26 exported symbols, 19 documented functions, 13 contiguous IOCB ranges and nine BIOS jump addresses. The missing operand at ExtEnter on page 120 is marked for volunteer review. The [article receipt](0012.json) records a match across 197 files in two independent exports.
