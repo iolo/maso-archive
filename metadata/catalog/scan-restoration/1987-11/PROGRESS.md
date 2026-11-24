@@ -407,3 +407,7 @@ Matched all 73 supplementary folios in the source survey to the printed contents
 ## Mandelbrot 그래픽 machine-code listing pass, pages 59–60
 
 Transcribed the 1,024 embedded Z80 bytes in MAND-B.BAS. All 128 eight-byte rows match the address-based sum calculated by the printed loader for D000–D3FF. The separate BASIC line-check prefixes are also recorded. The Pascal source, BASIC loader, demonstration listing and article package are still under review. [Machine-code receipt](0005-z80.json)
+
+## Mandelbrot 그래픽, printed pages 56–62
+
+Restored both figures, the usage instructions, twelve graphics demo descriptions, the Pascal source and both MSX BASIC listings. All 184 loader lines and 455 demonstration lines reproduce the printed checks using the July checksum routine. The heart mask uses fifteen rows of thirty characters. Preserved the external Pascal include and the source spelling of each listing. MSX2 execution remains untested. The [article receipt](0005.json) records a match across 159 files in two independent exports.

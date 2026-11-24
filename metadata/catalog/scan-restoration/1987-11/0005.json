@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-11/packages/whole-issue/0005.json",
+    "sha256": "82c611faafb3611480e36f97133b3d1bface729ddddf4885899ab7b252b855dc",
+    "bytes": 38336
+  },
+  "title": "Mandelbrot 그래픽",
+  "toc_entry_id": "maso-1987-11-toc-0005",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-11/restoration/whole-issue/articles/0005/map.json",
+    "sha256": "98060f157d7a15003e8fcc0517dc2392af378cba4075e9762b90041240711201",
+    "bytes": 21464
+  },
+  "reading": {
+    "path": "archive/scans/1987-11/restoration/whole-issue/articles/0005/reading.json",
+    "sha256": "b9525d9d886e286f4676c20d87ca3be706c57c6f6a699ce22c1cc80215d1cfa3",
+    "bytes": 60366
+  },
+  "native_manifest_sha256": "2a78b8d161a06c4e8e46ef661f07b61f8ef6aa4d9dba9a7958ad3f2da2448277",
+  "independent_matching_files": 159,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "c35591b5deaab5e713502766c925591e01a5805233f91a3375b09c243297eb82",
+    "bytes": 18839
+  }
+}
