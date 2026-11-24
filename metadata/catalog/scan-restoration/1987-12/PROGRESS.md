@@ -227,3 +227,7 @@ Restored the BYTE software-house and LIFE computer advertisements, including the
 ## Supplementary material on page 187
 
 Restored the computer academy’s regular, office-automation and winter course schedules. The special classes begin on December 21 and January 6. [Page receipt](unlisted-187.json)
+
+## Supplementary material on page 242
+
+Restored the reverse of the giro form, subscription rates, publisher charter and shareholder list. [Page receipt](unlisted-242.json)
