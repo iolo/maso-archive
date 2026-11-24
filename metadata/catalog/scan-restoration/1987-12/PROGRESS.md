@@ -267,3 +267,7 @@ Restored the 20% sale and the ROMAX-V2, ROMAX-16 TURBO and V64CP specifications 
 ## Supplementary material on page 22
 
 Restored the TURBO-AT and Hangul WORD-P panels, weekday training schedule and dated IDEA product photographs. [Page receipt](unlisted-022.json)
+
+## Supplementary material on page 23
+
+Restored the TURBO-XT offer, Saturday user club notice and all eight EE SYSTEM screen captions. [Page receipt](unlisted-023.json)
