@@ -159,3 +159,7 @@ The errata and bulletin preserve the omitted assembly passage and the corrected 
 ## KDS classified-service advertisement, printed page 164
 
 Checked the framed classified-service advertisement, including the printed office number, independently of the used-price table. [Transcription receipt](unlisted-164.json)
+
+## KDS anniversary advertisement, printed page 165
+
+Restored the KDS anniversary advertisement below the classifieds. Its printed address ends in 505호, whereas the smaller advertisement on page 164 gives 1005호. [Transcription receipt](unlisted-165.json)
