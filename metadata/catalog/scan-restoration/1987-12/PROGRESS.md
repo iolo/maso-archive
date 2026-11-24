@@ -319,3 +319,7 @@ Restored the SAM KOREA opening notice below the RAM disk dump, including the PC-
 ## Supplementary material on page 115
 
 Restored the BEST hardware and service lists, the 256KB special offer and the mobile service number. [Page receipt](unlisted-115.json)
+
+## QA, printed pages 185–186
+
+Restored five reader questions and replies on expansion cards, AutoCAD, the SPC-3000 and MSX program distribution. The [article receipt](0016.json) records a match across 36 files in two independent exports.
