@@ -1,0 +1,46 @@
+{
+  "article": {
+    "path": "archive/scans/1987-10/packages/whole-issue/0037.json",
+    "sha256": "84e6b7e18c1f3e4a26b9865d3027ba0f19dff01bdce41c562421d88a381a791d",
+    "bytes": 113020
+  },
+  "title": "I/O번지의 활용",
+  "toc_entry_id": "maso-1987-10-toc-0037",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0037/map.json",
+    "sha256": "34fa90484a1b86bd2d4330815bd4815ea878e966ae041c3cb3fd844e8ccac700",
+    "bytes": 57065
+  },
+  "reading": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0037/reading.json",
+    "sha256": "df4f543feae1b12e2831013b9247eff442d52544d008f0c227c46c32da5a0999",
+    "bytes": 87022
+  },
+  "native_manifest_sha256": "eb24e63a7876f6ae3ce833f06131bdf280fd628765f8f5007dd33cf6bcfa7fae",
+  "independent_matching_files": 500,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "1159c79863fe5f96e37b0df847bc4ac1dbd8b95c8a2c612fc1bd90ccc7111288",
+    "bytes": 14115
+  },
+  "source_checks": {
+    "assembled_bytes_by_listing": {
+      "3": 128,
+      "4": 18,
+      "7": 19,
+      "13": 46,
+      "15": 64,
+      "16": 17,
+      "18": 19
+    },
+    "screen_mode_rows": 10,
+    "matching_bell_monitor_bytes": 18,
+    "matching_music_DATA_bytes": 19,
+    "screen_BASIC_bytes": 56,
+    "screen_assembler_bytes": 46,
+    "noise_BASIC_bytes": 60,
+    "noise_assembler_bytes": 64
+  }
+}

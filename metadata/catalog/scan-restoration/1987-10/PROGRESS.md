@@ -247,3 +247,7 @@ Restored all ten AutoLISP listings and examples. The twelve stars in figure 2 re
 ## dBASE와의 대화, printed pages 220–227
 
 Restored the DBF header and field tables, the example that uses the library, and all 729 numbered rows of DB2TP.PAS across twelve sideways panels. Checked all six public procedure declarations and the program lines cited by the article. On page 222 two comments lack closing braces in print. Memo access was never implemented in the printed library. The [article receipt](0041.json) records a match across 155 files in two independent exports.
+
+## I/O번지의 활용, printed pages 188–196
+
+Restored all eighteen Apple I/O listings, the connector pinout and both switch tables. Assembling all seven 6502 listings reproduced their 311 printed instruction bytes. The two copies of the bell routine and the two copies of the music routine agree. The screen and noise examples each have two different printed implementations, both preserved. The [article receipt](0037.json) records a match across 500 files in two independent exports.
