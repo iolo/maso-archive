@@ -215,3 +215,7 @@ Restored Byte Super’s three computer offers, including the HART features, fina
 ## Supplementary material on page 137
 
 Restored the Crown book advertisement and checked the December dBASE, MS-DOS and Turbo C panels and prices. [Page receipt](unlisted-137.json)
+
+## Supplementary material on page 145
+
+Restored the Xebec HDD and G7 multifunction-card advertisement, including both model columns and installment terms. [Page receipt](unlisted-145.json)
