@@ -435,3 +435,7 @@ Restored the twelve pages of instruction and two pages of telephone-directory so
 ## 여우꼬리, printed pages 113–127
 
 Restored the menu examples, three Turbo Toolbox deletion excerpts, 95 chart rows and four listings. The as-printed BASIC program generated 12,936 pairs in PC-BASIC. An independent calculation reproduced every byte, including two extra groups caused by trailing commas in DATA lines. Faint chart glyphs and the unavailable Toolbox dependencies are recorded for review. The [article receipt](0036.json) records a match across 237 files in two independent exports.
+
+## November 1987 supplementary page accounting
+
+Matched 53 standalone folios to their reviewed readings and recorded seven relationships between facing pages or form sides. Another 20 folios contain both article and supplementary material. All 73 folios have a source-linked reading, including the printed contents. [Disposition receipt](unlisted-dispositions.json)
