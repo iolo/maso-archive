@@ -407,3 +407,7 @@ Read the left half of the spread, including the three magazine profiles and thei
 ## Information Age books and software, right page, printed page 99
 
 Transcribed the right-hand page of the publisher spread, including book titles, the one-line contest and the subscription details. [Transcription receipt](unlisted-099.json)
+
+## 대은 컴퓨터 (용어·실무) 대사전, printed page 101
+
+Checked the dictionary specifications, 9,500 won price and all 27 books in three columns against the August advertisement. The edition is described as containing about 13,500 headwords. [Transcription receipt](unlisted-101.json)
