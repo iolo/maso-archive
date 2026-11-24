@@ -319,3 +319,7 @@ Preserved the August prices and the July 20 start date on the second half of the
 ## 병나지 않는 건강한 컴퓨터, printed page 14
 
 Read the Dongsuh Computer account of the school outing, the three models, the small-print PRO-16XT specification line and the Seun sales office contacts against the August print. [Transcription receipt](unlisted-014.json)
+
+## Newtec Hightech + Design, printed page 3
+
+Transcribed the trademark notice, computer and drive badges, and the Jongno contact box. [Transcription receipt](unlisted-003.json)
