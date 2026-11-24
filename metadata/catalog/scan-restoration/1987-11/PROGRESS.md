@@ -299,3 +299,7 @@ Checked the Apple-compatible UNITEK-88 and XT-compatible UNITEK-16. The November
 ## Supplementary material on page 98
 
 Verified the BABY AT price, hardware and software columns, and both package prices. The numbered and lettered empty entries in the accounting table remain blank. [Page receipt](unlisted-098.json)
+
+## Supplementary material on page 128
+
+Read the November seasonal headline, installment terms, 690,000-won XT offer, CRT filter coupon and relocated Jongno shop map. [Page receipt](unlisted-128.json)
