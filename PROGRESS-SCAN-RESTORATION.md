@@ -2,6 +2,10 @@
 
 Updated 2026-11-25. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
+## November 1987 scan volume
+
+Cover-to-cover restoration is in progress. Verified all 244 numbered scans and four cover faces against their source hashes and dimensions. The frozen catalog contains 44 entries. [November restoration log](metadata/catalog/scan-restoration/1987-11/PROGRESS.md)
+
 ## October 1987 scan volume
 
 Cover-to-cover restoration of the supplied October 1987 volume is complete. All 244 numbered scans and four cover faces are accounted for. Its 60 contents entries resolve to 47 article packages and 13 section headings. All 70 folios with supplementary material have source-linked readings, including the printed contents, the reader notice on page 163 and the closing forms. [October restoration log](metadata/catalog/scan-restoration/1987-10/PROGRESS.md) · [Page accounting](metadata/catalog/scan-restoration/1987-10/volume-assembly.json)
