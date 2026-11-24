@@ -39,3 +39,7 @@ Restored the introduction, the three-panel computer-shop strip and all four numb
 ## 필자들이 펴낸 책 세권, printed page 56
 
 Transcribed the three columns beneath the Apple interpreter lesson. The article reviews two books from Apple enthusiasts and an IBM PC BASIC book by 이기성. The [article receipt](0048.json) records a match across 29 files in two independent exports.
+
+## 편집자 노트, printed page 15
+
+Transcribed all seven paragraphs and recorded the coastal photograph. The editor connects the July floods, the recovery of the personal computer market and the decision to make PC의 활용 the magazine’s motto. [Transcription receipt](unlisted-015.json)
