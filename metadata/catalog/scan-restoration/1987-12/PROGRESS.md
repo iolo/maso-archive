@@ -363,3 +363,7 @@ Restored the December reader award notice for the new BASIC program collection s
 ## Supplementary material on page 183
 
 Restored the Hope-16000S advertisement, its national development project claim, six system features, manufacturer and dealer details. [Page receipt](unlisted-183.json)
+
+## Supplementary material on page 189
+
+Restored the Brother Apple Hangul board and the Hosan IBM PC Myeongjo card, their advertised prices, software support and dealer details. [Page receipt](unlisted-189.json)
