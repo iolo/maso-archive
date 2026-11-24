@@ -189,3 +189,7 @@ Read the three detachable panels from left to right. Retained their separate sig
 ## 독자가 정보시대에 하시고 싶은 말씀, page 242
 
 Read the reverse of the payment form, including the invoice fields, three annual prices, corporate purpose and shareholder list. The [supplementary receipt](unlisted-242.json) pins the transcription and original scan.
+
+## 정보시대의 책들 · 우편엽서, page 243
+
+Read the four book descriptions and prices, payment instructions and sideways return-mail panel. Preserved the printed postal authorization dates, including the February 1988 expiry. The [supplementary receipt](unlisted-243.json) pins the transcription and original scan.
