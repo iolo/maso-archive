@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-10/packages/whole-issue/0057.json",
+    "sha256": "ef2ed25076e688ac130431315529d819cc5505260948a4a07388c52f598b73a6",
+    "bytes": 28145
+  },
+  "title": "마이크로소프트의 빌 게이트",
+  "toc_entry_id": "maso-1987-10-toc-0057",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0057/map.json",
+    "sha256": "9de49ed55802ca6f259655aa7d0d51bcb494088e883a6b6203066d6c4cd91e03",
+    "bytes": 18498
+  },
+  "reading": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0057/reading.json",
+    "sha256": "5f03138767c497875d871ef299f46ded5efb2c6af209f06a6af4b62fb9a4bd09",
+    "bytes": 59333
+  },
+  "native_manifest_sha256": "f099e82d64f55df7a7786509ac6a23ea637eae68d5e406e97ed94fc09cabef05",
+  "independent_matching_files": 123
+}

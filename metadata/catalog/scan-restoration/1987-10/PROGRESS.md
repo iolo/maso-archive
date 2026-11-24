@@ -159,3 +159,7 @@ Q Computer announced an October 12 opening beside the separate back-volume order
 ## 국내뉴스, printed pages 145–148
 
 Restored five news departments covering policy, events, industry, product releases and contact notices. The Jeju travel reservation report and Samsung export report each retain their illustrations. The [article receipt](0023.json) records a match across 334 files in two independent exports.
+
+## 마이크로소프트의 빌 게이트, printed pages 88–92
+
+Restored the second Bill Gates interview installment, from his account of learning to read code through his closing answer about returning to programming. Both photographs and all five repeated portraits have page-specific geometry. The [article receipt](0057.json) records a match across 123 files in two independent exports.
