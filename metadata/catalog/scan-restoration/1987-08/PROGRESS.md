@@ -295,3 +295,7 @@ Preserved the August PT-80T copy, five specifications and the Yeouido manufactur
 ## KPC 한국퍼스컴랜드 OPEN 특별판매, printed page 2
 
 Checked the three MSX component prices against the printed 424,270-won total and the 295,000-won sale price, the ROM coupon, showroom location and opening hours. [Transcription receipt](unlisted-002.json)
+
+## 사무실의 작은 정보기지 — 금성플로피디스크, printed page 8
+
+Checked both media specification tables, the August headline and dealer contacts. The five 5.25-inch rows include the 985KB 2HD-256 format. [Transcription receipt](unlisted-008.json)
