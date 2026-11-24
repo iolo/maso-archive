@@ -355,3 +355,7 @@ Transcribed the compiler comparison, its benchmark measurements, four result fig
 ## BYTE software house and LIFE PC/16+ computers, printed page 33
 
 Preserved the BYTE opening announcement and the LIFE PC/16+ XT and AT comparison, including the printed capacities, monitor specifications and contacts. [Transcription receipt](unlisted-033.json)
+
+## MSX 확장램팩, printed page 43
+
+Checked the Golden Box cartridge photograph, ten products, draw result, utility-model number and both telephone numbers beneath the MSX lesson. [Transcription receipt](unlisted-043.json)
