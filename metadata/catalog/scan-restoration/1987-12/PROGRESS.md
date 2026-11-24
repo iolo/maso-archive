@@ -323,3 +323,7 @@ Restored the BEST hardware and service lists, the 256KB special offer and the mo
 ## QA, printed pages 185–186
 
 Restored five reader questions and replies on expansion cards, AutoCAD, the SPC-3000 and MSX program distribution. The [article receipt](0016.json) records a match across 36 files in two independent exports.
+
+## Supplementary material on page 121
+
+Restored the Korean-made interface board advertisement below the robot competition report. [Page receipt](unlisted-121.json)
