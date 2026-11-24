@@ -187,3 +187,7 @@ Restored the 보석글 Ⅱ word-processor feature and transcribed its monthly-sa
 ## Supplementary material on page 186
 
 Transcribed the Q&A book offer and identified the illustrated Turbo C manual. [Page receipt](unlisted-186.json)
+
+## 스크린8 하드카피, printed pages 200–201
+
+Restored the Screen 8 printer utility, its diagrams and both output samples. All 22 printed checksums agree with the transcription of the 174-byte program. The [article receipt](0025.json) records a match across 53 files in two independent exports.

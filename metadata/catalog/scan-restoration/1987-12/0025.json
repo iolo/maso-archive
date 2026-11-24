@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-12/packages/whole-issue/0025.json",
+    "sha256": "8c6abf835e56e7723257dba78a14e681e263249c6a4fb8a834fcd81850ff4d9d",
+    "bytes": 11237
+  },
+  "title": "스크린8 하드카피",
+  "toc_entry_id": "maso-1987-12-toc-0025",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0025/map.json",
+    "sha256": "5872905e2f1c0880a6778a5a4ca8bcedfc4e2bfe5428ad51d92a3d30f145794b",
+    "bytes": 6974
+  },
+  "reading": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0025/reading.json",
+    "sha256": "81aecc5384bf496347f4553603b3559d077d20ee3873e21d1fc895c1df00e6e4",
+    "bytes": 11800
+  },
+  "native_manifest_sha256": "3aa6da41797180ce320c25f995f3303e8cbe0e9284b72268a1c9f7b40f40ccd8",
+  "independent_matching_files": 53,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "d05ee77f748c6e90c4ef50ce0218562a9c076c759cbed9f4f0569c7ac8b1fcf0",
+    "bytes": 816
+  }
+}
