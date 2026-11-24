@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-07/packages/whole-issue/0003.json",
+    "sha256": "9053f7ba8e4397305dad146029456916c624b80429b3129805535e78e5a4c0ae",
+    "bytes": 34499
+  },
+  "title": "기계어로의 초대(11) : SUM 함수의 제작",
+  "toc_entry_id": "maso-1987-07-toc-0003",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0003/map.json",
+    "sha256": "022b37771ac3b0e20dc7f2015a71aa5c90a10ed36fd45339a65179abe271d291",
+    "bytes": 19358
+  },
+  "reading": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0003/reading.json",
+    "sha256": "4a47131158392d18a7313ba37ff374a3e24e2428b4bcfb93ccba9264d31d73b5",
+    "bytes": 20568
+  },
+  "native_manifest_sha256": "c6f8c9d5010f74bffe9cf7d5acd57f00993814cae60870a84530835fdee1144d",
+  "independent_matching_files": 155,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "b95dc8fe781fb96bda371e092f9b70f5054a48945677374ee6e63b039b63fbb9",
+    "bytes": 1211
+  }
+}

@@ -49,3 +49,7 @@ Restored the report from Sewoon during preparation of the version 3.0 map and th
 ## 세운상가 배치도 V3.0, foldout sources 89–92
 
 Restored both halves of the Sewoon floor plan, its transport and opening information, eight product categories and all 134 alphabetized directory entries. Kept the printed differences between the map and directory, including the two stall numbers given for 로얄컴퓨터 and the blank location for 석영전자. The [article receipt](0049.json) records a match across 87 files in two independent exports.
+
+## 기계어로의 초대(11) : SUM 함수의 제작, pages 39–41
+
+Restored the two flow diagrams and both MSX listings. All 19 Z80 object bytes occupy consecutive addresses, the loop branches to D009, and summing 1 through 255 gives 32,640 in both algorithms. The [article receipt](0003.json) records a match across 155 files in two independent exports.
