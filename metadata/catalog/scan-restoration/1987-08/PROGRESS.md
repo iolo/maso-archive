@@ -247,3 +247,7 @@ The three-page DOS history includes the contemporary OS/2 forecast, boxed introd
 ## 쉬운 MS-DOS(13) : 명령어 총정리, printed pages 196–201
 
 The reference retains the DOS, batch and EDLIN command forms, separate COPY entries, all seven display modes and the printed references to the earlier lessons. Four cartoons and the closing competition announcement have their own records. The [article receipt](0034.json) records a match across 248 files in two independent exports.
+
+## Global computers and G7 adapter cards, printed page 203
+
+Preserved the two dealer notices, separate bundle specifications, both product photos and the full G7-A/G7-B comparison, including the unchecked memory row. [Transcription receipt](unlisted-203.json)
