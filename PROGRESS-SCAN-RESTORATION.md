@@ -4,7 +4,7 @@ Updated 2026-11-24. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 ## September 1987 scan volume
 
-The source survey accounts for 244 numbered scans and four cover faces. All 43 listed articles have been located, and 36 have individually verified exports. The remaining 13 catalog entries are section headings. Two articles omitted from the printed contents have also been transcribed, on page 32 and pages 82–85. Cover-to-cover restoration is in progress. [Source survey](metadata/catalog/scan-restoration/1987-09/source-location-survey.json) · [September restoration log](metadata/catalog/scan-restoration/1987-09/PROGRESS.md)
+The source survey accounts for 244 numbered scans and four cover faces. All 43 listed articles have been located, and 37 have individually verified exports. The remaining 13 catalog entries are section headings. Two articles omitted from the printed contents have also been transcribed, on page 32 and pages 82–85. Cover-to-cover restoration is in progress. [Source survey](metadata/catalog/scan-restoration/1987-09/source-location-survey.json) · [September restoration log](metadata/catalog/scan-restoration/1987-09/PROGRESS.md)
 
 The four listed reports on pages 74–79 and 86–90 have verified article exports. The unlisted field report on pages 82–85 has four supplementary transcriptions. The MSX Hangul tools, CP/M RAM-disk amendments and MSX assembler lesson on pages 136–143 include verified listing downloads. Sixty-four supplementary pages have transcriptions, including the editorial afterword, advertiser index and payment and subscription forms on pages 240–244. [MSX assembler verification](metadata/catalog/scan-restoration/1987-09/0018.json) · [Afterword and index](metadata/catalog/scan-restoration/1987-09/unlisted-240.json)
 
@@ -20,7 +20,7 @@ The Apple interpreter lesson on pages 22–25, Z80 debugging lesson on pages 33�
 
 The MSX interpreter lesson on pages 26–32 has three verified assembly listings. All 64 supplementary page records identified to date have been checked against their source image and evidence hashes. These include book advertisements with 27, 20 and 12 catalog panels on pages 73, 156 and 177. [Interpreter lesson](metadata/catalog/scan-restoration/1987-09/0003.json) · [Page 73 catalog](metadata/catalog/scan-restoration/1987-09/unlisted-073.json)
 
-The C lesson on pages 36–48, dBASE compiler comparison on pages 65–72, Apple Hangul guide on pages 130–135 and WATFOR-77 review on pages 190–196 have verified exports. Seven listed articles and the whole-volume build remain. [C lesson](metadata/catalog/scan-restoration/1987-09/0006.json) · [dBASE comparison](metadata/catalog/scan-restoration/1987-09/0046.json) · [Apple Hangul guide](metadata/catalog/scan-restoration/1987-09/0014.json) · [WATFOR-77](metadata/catalog/scan-restoration/1987-09/0023.json)
+The C lesson on pages 36–48, dBASE compiler comparison on pages 65–72, Apple Hangul guide on pages 130–135 and WATFOR-77 review on pages 190–196 have verified exports. The AutoCAD lesson on pages 218–224 also has a verified export, including all 141 numbered BPLATE lines. Six listed articles and the whole-volume build remain. [AutoCAD lesson](metadata/catalog/scan-restoration/1987-09/0027.json) [C lesson](metadata/catalog/scan-restoration/1987-09/0006.json) · [dBASE comparison](metadata/catalog/scan-restoration/1987-09/0046.json) · [Apple Hangul guide](metadata/catalog/scan-restoration/1987-09/0014.json) · [WATFOR-77](metadata/catalog/scan-restoration/1987-09/0023.json)
 
 ## August 1987 scan volume
 
