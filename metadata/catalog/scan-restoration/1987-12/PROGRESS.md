@@ -139,3 +139,7 @@ Registered the four-disk announcement and the directory of IBM-PC disks 1 and 2.
 ## Supplementary material on page 238
 
 Registered the SUMDOS, SNAP, PC-SHELL and Korean conversion utility notices. [Page receipt](unlisted-238.json)
+
+## Supplementary material on page 239
+
+Registered the subscription terms, rate bands and distributor directory. [Page receipt](unlisted-239.json)
