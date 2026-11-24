@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-07/packages/whole-issue/0036.json",
+    "sha256": "ed7c6d706ff33a134d0478324161fd303bb90324aed4b6184af8478840fd16a3",
+    "bytes": 45557
+  },
+  "title": "컴퓨터 그래픽 : 그래픽 알고리즘(3) : 그래픽 변환 알고리즘",
+  "toc_entry_id": "maso-1987-07-toc-0036",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0036/map.json",
+    "sha256": "865b22a0d9364b292adda022b8494dd6f45bb151b07bf4bff20362c58c74fcdb",
+    "bytes": 28693
+  },
+  "reading": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0036/reading.json",
+    "sha256": "811e4456e6371c0df92ff814f75ccada436acaa456e278e756e96147abc7a62e",
+    "bytes": 93576
+  },
+  "native_manifest_sha256": "1723bca8e238d5cdb447c5fe4e2a50faf6be2232698e6bba834efc6c5ca9ad7c",
+  "independent_matching_files": 185,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "b50cc616d71ee54d5d499e6ebe5fd24774f72f956d3fcf76c6c3d4da30204499",
+    "bytes": 8394
+  }
+}

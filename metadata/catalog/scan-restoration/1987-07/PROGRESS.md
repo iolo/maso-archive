@@ -445,3 +445,7 @@ Restored the five sections, three numbered C programs, ten numbered diagrams and
 ## Graphic transformation listings, printed pages 198–200
 
 Transcribed both Pascal programs in the graphic transformation lesson. MAT.PAS has 32 numbered lines, including a wrapped write statement. G2D.PAS has 275 numbered lines. The four sideways panels were read in their printed order, and their line ranges and source scans are recorded. The prose, equations, figures and two independent article builds remain. [Pascal listing receipt](0036-printed-pascal.json)
+
+## 컴퓨터 그래픽 : 그래픽 알고리즘(3) : 그래픽 변환 알고리즘, pages 188–200
+
+Checked the four sections on transformations against the printed pages, including the matrices, ten numbered figures and both Pascal programs. The listing download matches the two reviewed program transcriptions. The [article receipt](0036.json) records a match across 185 files in two independent exports.
