@@ -379,3 +379,7 @@ Read both halves of the advertisement and checked each mark in the G7-A/G7-B fea
 ## Supplementary material on page 12
 
 Read the competition timetable, submission address and the postal-service insert, including the six-digit diagram and Yeongwol map examples. The contest terms continue on page 13. [Page receipt](unlisted-012.json)
+
+## Supplementary material on page 13
+
+Read the contest continuation and enlarged the reduced postal directory. Directory sections II–IV keep their headings, building addresses, local exceptions, inherited prefix notation and district code ranges. [Page receipt](unlisted-013.json)
