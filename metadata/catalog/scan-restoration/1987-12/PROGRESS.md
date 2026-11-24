@@ -67,3 +67,7 @@ Registered the Dongseo hardware and printer advertisement and its specification 
 ## Supplementary material on page 33
 
 Registered the Global Computer advertisement below the sideways listing and checked all fourteen panels. [Page receipt](unlisted-033.json)
+
+## Supplementary material on page 64
+
+Registered the DACOM information-society competition advertisement and its award and submission terms. [Page receipt](unlisted-064.json)
