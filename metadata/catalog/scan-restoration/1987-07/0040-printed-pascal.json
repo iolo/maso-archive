@@ -1,0 +1,125 @@
+{
+  "toc_entry_id": "maso-1987-07-toc-0040",
+  "listing_transcription": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0040/review/printed-pascal.json",
+    "sha256": "9a66cafb48d95092d346f9ba4a73899626829a007ebdb6057b42fda3bce87987",
+    "bytes": 34228
+  },
+  "programs": [
+    {
+      "name": "MSMONEY.PAS",
+      "lines": 89,
+      "page_ranges": [
+        [
+          231,
+          1,
+          62
+        ],
+        [
+          232,
+          63,
+          89
+        ]
+      ]
+    },
+    {
+      "name": "MSVEND.PAS",
+      "lines": 399,
+      "page_ranges": [
+        [
+          232,
+          1,
+          35
+        ],
+        [
+          232,
+          36,
+          102
+        ],
+        [
+          233,
+          103,
+          169
+        ],
+        [
+          233,
+          170,
+          236
+        ],
+        [
+          234,
+          237,
+          302
+        ],
+        [
+          234,
+          303,
+          369
+        ],
+        [
+          235,
+          370,
+          399
+        ]
+      ]
+    },
+    {
+      "name": "MSBOX.PAS",
+      "lines": 11,
+      "page_ranges": [
+        [
+          235,
+          1,
+          11
+        ]
+      ]
+    },
+    {
+      "name": "MSTYPE.PAS",
+      "lines": 61,
+      "page_ranges": [
+        [
+          235,
+          1,
+          16
+        ],
+        [
+          235,
+          17,
+          61
+        ]
+      ]
+    },
+    {
+      "name": "MSLIB.PAS",
+      "lines": 282,
+      "page_ranges": [
+        [
+          235,
+          1,
+          17
+        ],
+        [
+          236,
+          18,
+          84
+        ],
+        [
+          236,
+          85,
+          151
+        ],
+        [
+          237,
+          152,
+          218
+        ],
+        [
+          237,
+          219,
+          282
+        ]
+      ]
+    }
+  ]
+}

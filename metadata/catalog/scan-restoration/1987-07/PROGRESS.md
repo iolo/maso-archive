@@ -457,3 +457,7 @@ Transcribed the 368 numbered lines of MEMO.LIB and 679 numbered lines of MEMO.PA
 ## 터보 메모철, pages 212–224
 
 Restored 박기홍’s guide, the thirteen diagrams and screen or printer examples, the margin note and both Pascal listings. Checked the exported download against all 1,047 numbered lines. The [article receipt](0039.json) records a match across 174 files in two independent exports.
+
+## Database toolbox, printed listings on pages 231–237
+
+Restored 842 numbered lines across MSMONEY.PAS, MSVEND.PAS and three include files. The [listing receipt](0040-printed-pascal.json) identifies all seventeen source panels and their clockwise reading orientation. Page 230 explicitly says MSTRAN.PAS and MSREPO.PAS were omitted for space. The box-drawing characters on page 236 are visual transcriptions. Their original byte values are uncertain.
