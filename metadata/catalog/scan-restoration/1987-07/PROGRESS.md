@@ -389,3 +389,7 @@ Read the three configurations and both prices for each model, and located the fi
 ## 여름방학 컴퓨터 특별기획판매 (오른쪽), page 19
 
 Read the HOST-1600 offer, membership and gift terms, remaining branch maps and the software-copy coupon. Comparison with the alternate cut scan confirms that the coupon survives on this numbered source. The [supplementary receipt](unlisted-019.json) pins the transcription and original scan.
+
+## 종로서적에는 모든 종류의 소프트웨어가 다 있지요., page 20
+
+Read the headline and visible software boxes in the toy railway illustration. The numbered image preserves the lower left of the drawing where the alternate scan has a cutout. The [supplementary receipt](unlisted-020.json) pins the transcription and original scan.
