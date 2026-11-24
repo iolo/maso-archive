@@ -485,3 +485,7 @@ Restored three screen figures, the calculator guide, all 161 FORM.PAS lines and 
 ## ASM/FORTH로 게임을, printed pages 178–187
 
 Restored 815 numbered lines across three MSX ASM/FORTH listings, five diagrams and two tables. The listing checks cover six 32-byte sprite patterns, three sound-register sequences and the seven calls in MAIN. The article is partial because the printed SPRLIB.TXT panels jump from line 750 to 800, leaving the setup for the BIOS transfer incomplete. The [article receipt](0030.json) records a match across 200 files in two independent exports.
+
+## August 1987 whole-volume assembly
+
+The volume ledger connects all 57 contents entries to 43 article packages and 14 section headings. Source accounting covers 242 numbered scans and four cover faces. The printed contents on page 9 and transcriptions on 70 supplementary pages document both the 50 stand-alone pages and material that shares pages with articles. The missing postcard is recorded at 175–176. [Assembly receipt](volume-assembly.json) · [Supplementary page dispositions](unlisted-dispositions.json)
