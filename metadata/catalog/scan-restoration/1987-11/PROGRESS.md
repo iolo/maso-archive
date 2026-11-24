@@ -363,3 +363,7 @@ Read the public software and Hangul converter catalog, including the disk filena
 ## Supplementary material on page 240
 
 Read the wedding poem, editorial notes and complete printed advertiser index, retaining its cover references and original page citations. [Page receipt](unlisted-240.json)
+
+## Supplementary material on page 63
+
+Read the DACOM competition terms and all eight award amounts, with the two prize categories kept in their printed order. [Page receipt](unlisted-063.json)
