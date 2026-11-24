@@ -87,3 +87,7 @@ Restored the five-paragraph editor’s note, the publisher’s September 5 reloc
 ## 마이크로프로세서의 가문, printed pages 78–79
 
 Restored the three-column history, the color-coded processor family tree and all nine chip captions. Its final paragraph preserves the author’s 1987 forecast for 64-bit and parallel processors. The [article receipt](0056.json) records a match across 65 files in two independent exports.
+
+## 신간안내, printed pages 155–156
+
+Restored seven book reviews with their cover photographs, author or translator credits, publishers, page counts and prices. The column ranges from a Korean introduction to computing to a Lattice C manual. The [article receipt](0026.json) records a match across 115 files in two independent exports.
