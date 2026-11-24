@@ -1,0 +1,36 @@
+{
+  "volume": "1987-08",
+  "source_set": {
+    "path": "archive/scans/1987-08/restoration/input-qualification-01/source-set.json",
+    "sha256": "f9442d8343884a64b9f43fa62ce50758298c1638b46a63669868a8e5d17d2a04",
+    "bytes": 132213
+  },
+  "queue": {
+    "path": "archive/scans/1987-08/restoration/input-qualification-01/queue.jsonl",
+    "sha256": "fbbb8917a99bba23b0057d8498234cefe04eff13bd1342e44f8dcc473f307089",
+    "bytes": 52522
+  },
+  "reference_images_checked": 246,
+  "ordered_sources": 246,
+  "numbered_source_images": 242,
+  "cover_faces": 4,
+  "extras_outside_sequence": [],
+  "toc_identities": 57,
+  "missing_source_filename_numbers": [
+    175,
+    176
+  ],
+  "donor_notes": [
+    {
+      "path": "archive/scans/1987-08/notes/마이크로소프트웨어_046호_1987_08(1).txt",
+      "sha256": "d2d4b4b052e4d65b516e8c4803ce1f415cf0815f23234a6cae23ec2543972d5a",
+      "bytes": 21
+    },
+    {
+      "path": "archive/scans/1987-08/notes/마이크로소프트웨어_046호_1987_08.txt",
+      "sha256": "d2d4b4b052e4d65b516e8c4803ce1f415cf0815f23234a6cae23ec2543972d5a",
+      "bytes": 21
+    }
+  ],
+  "review": "The source filenames jump from 174 to 177. The donor identifies the absent leaf as a torn-out postcard. Both neighboring images survive."
+}
