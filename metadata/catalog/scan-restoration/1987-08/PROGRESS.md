@@ -315,3 +315,7 @@ Checked both Daewoo configurations, both Samsung configurations and the GoldStar
 ## 및 주변기기 할인대잔치, printed page 13
 
 Preserved the August prices and the July 20 start date on the second half of the Jongno sale spread. [Transcription receipt](unlisted-013.json)
+
+## 병나지 않는 건강한 컴퓨터, printed page 14
+
+Read the Dongsuh Computer account of the school outing, the three models, the small-print PRO-16XT specification line and the Seun sales office contacts against the August print. [Transcription receipt](unlisted-014.json)
