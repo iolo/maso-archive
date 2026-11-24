@@ -31,3 +31,7 @@ Transcribed the title, six entries and footer. All six folios agree with content
 ## Source-location survey, pages 1–244
 
 Reviewed all 242 supplied numbered scans and verified their reference hashes. Located the bodies of 42 of 43 listed articles. The missing reader postcard accounts for the remaining entry. Seven pages carry two listed articles. The cartoon listed at page 197 appears on pages 92 and 198–201. Page 202 carries a separate technical article omitted from the contents. [Source-location survey](source-location-survey.json)
+
+## 윤석민의 컴퓨터 만화, printed pages 92 and 198–201
+
+Restored the introduction, the three-panel computer-shop strip and all four numbered mosquito cartoons. The signature and numbered captions identify the panels embedded in two other articles. The [article receipt](0051.json) records a match across 23 files in two independent exports.

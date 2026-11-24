@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-08/packages/whole-issue/0051.json",
+    "sha256": "ab4afd0ed04d36b65bf7d1ca7c3201ffa18fb1ef51dd195e6d9b111fd6148218",
+    "bytes": 5928
+  },
+  "title": "윤석민의 컴퓨터 만화",
+  "toc_entry_id": "maso-1987-08-toc-0051",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0051/map.json",
+    "sha256": "c60fcd08a833189502548f18bebabe805367f74ab1bcdde3304f082174c88bac",
+    "bytes": 7604
+  },
+  "reading": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0051/reading.json",
+    "sha256": "a2f3364ed23a05096893c2f0bc038ddbed92c6df48a3ee839ce28cc663f8a3a4",
+    "bytes": 3188
+  },
+  "native_manifest_sha256": "2b509857cd930737cc6eedc12f278df2d4e3cba8b95cba052be9ce2ea2d35a8a",
+  "independent_matching_files": 23
+}
