@@ -361,3 +361,7 @@ Verified the BYTE shop and repair counters and transcribed the separate Brother 
 ## 크라운版 IBM PC 베스트셀러, page 177
 
 Checked the twelve July catalogue entries, including the revised Symphony page count, Lotus basic manual, dBASE III Plus and the duplicated phrases in the printed sales descriptions. The [supplementary receipt](unlisted-177.json) pins the transcription and original scan.
+
+## 대은 컴퓨터 (용어·실무) 대사전, page 158
+
+Transcribed the dictionary and the 27 entries in the July catalogue. Each book has a separate region, title, contributor reading, price and description. The [supplementary receipt](unlisted-158.json) pins the transcription and original scan.
