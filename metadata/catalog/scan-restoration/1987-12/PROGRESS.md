@@ -143,3 +143,7 @@ Registered the SUMDOS, SNAP, PC-SHELL and Korean conversion utility notices. [Pa
 ## Supplementary material on page 239
 
 Registered the subscription terms, rate bands and distributor directory. [Page receipt](unlisted-239.json)
+
+## Supplementary material on page 241
+
+Registered all three parts of the giro payment form, including the publisher, payment number and address. [Page receipt](unlisted-241.json)
