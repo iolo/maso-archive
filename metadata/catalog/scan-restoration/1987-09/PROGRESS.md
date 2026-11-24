@@ -41,3 +41,7 @@ Transcribed 취재부 설문지 in column order. It explains the redesigned form
 ## Editorial on printed page 15
 
 Restored the photograph and all four editorial paragraphs, including the forthcoming move, reader requests and dial-up communications. The editorial gives 567 as the new telephone prefix. [Transcription receipt](unlisted-015.json)
+
+## Publisher relocation notice, printed page 16
+
+Transcribed the September 5 moving date, the notice, both addresses, the street map and contact details. This notice gives 587 as the new telephone prefix, as does the imprint on page 9. [Transcription receipt](unlisted-016.json)
