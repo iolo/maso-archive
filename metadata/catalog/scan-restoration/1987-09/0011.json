@@ -1,0 +1,57 @@
+{
+  "article": {
+    "path": "archive/scans/1987-09/packages/whole-issue/0011.json",
+    "sha256": "3d29c5e3a405b324970e14b3d96668c91780ace091acb829422bd552d3470c45",
+    "bytes": 17299
+  },
+  "title": "고속 그래픽 에디터",
+  "toc_entry_id": "maso-1987-09-toc-0011",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0011/map.json",
+    "sha256": "56c8a5c55d13e93f9712ac2c209ee30fcedd02cb1edc0cb3ce37f3f10665551d",
+    "bytes": 10955
+  },
+  "reading": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0011/reading.json",
+    "sha256": "2ee8dc22104ce3b1772177448cadd4fbcdf5e60703b6778c89dae04c014d36e6",
+    "bytes": 13047
+  },
+  "native_manifest_sha256": "99bda24f67460cb297f023890c6234e046d10203f6af45afb1cd1508c4f47001",
+  "independent_matching_files": 80,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "fafe52f6d0080f99104dc499a1c2b73fb75e0f72c3d7c0133f5a9666c847563a",
+    "bytes": 431
+  },
+  "source_checks": {
+    "august_article": {
+      "path": "metadata/catalog/scan-restoration/1987-08/0014.json",
+      "sha256": "f973f475f9f3020299330351d0ee448721ff5836ae98bfb9d49fe5da4ccf957b",
+      "bytes": 2022
+    },
+    "august_numbered_lines_in_deletion_ranges": 35,
+    "september_added_or_reintroduced_lines": [
+      15,
+      1100,
+      1110,
+      1500
+    ],
+    "september_replaced_lines": [
+      1050,
+      1410,
+      1560
+    ],
+    "optional_80_column_lines": [
+      1095,
+      1420
+    ],
+    "shape_table_bytes": 8,
+    "reported_times": [
+      "34:15",
+      "11:38"
+    ],
+    "diagram_example": "PEEK(234)=4 gives CG=2. August line 1450 prints the question mark shown in the September diagram."
+  }
+}
