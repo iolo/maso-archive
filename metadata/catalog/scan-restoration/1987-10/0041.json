@@ -1,0 +1,48 @@
+{
+  "article": {
+    "path": "archive/scans/1987-10/packages/whole-issue/0041.json",
+    "sha256": "16acda5e502b25656d59071aeb8010e1b66d510e13c1c4c9ffaed5f1bdd9709e",
+    "bytes": 37486
+  },
+  "title": "dBASE와의 대화",
+  "toc_entry_id": "maso-1987-10-toc-0041",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0041/map.json",
+    "sha256": "41f70cf96832b72f63a41650ad3752299c7f5041c745f3210df3a14b3934a4f3",
+    "bytes": 21329
+  },
+  "reading": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0041/reading.json",
+    "sha256": "85fb427627b8176ab437bbc14d420db4011da87bc81440d818f99ebe5568155d",
+    "bytes": 61308
+  },
+  "native_manifest_sha256": "0eaf46dd79283f62bb1c8b9d9b1b1925953d94be099e318a9dd3b3a6d3cc41b2",
+  "independent_matching_files": 155,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "970d04b624c63dedbe26a4d774d67b6c3c8ebbf57e5f038fee364ff2f0dbee00",
+    "bytes": 22383
+  },
+  "source_checks": {
+    "numbered_rows": 729,
+    "sideways_panels": 12,
+    "public_procedure_lines": {
+      "OpenDbf": 251,
+      "CloseDbf": 165,
+      "GetDbfRecord": 109,
+      "PutDbfRecord": 135,
+      "AppendDbf": 159,
+      "CreateDbf": 403
+    },
+    "demo_comment_delimiters": [
+      502,
+      728
+    ],
+    "comments_without_visible_closing_braces": [
+      67,
+      71
+    ]
+  }
+}
