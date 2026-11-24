@@ -167,3 +167,7 @@ Restored the KDS anniversary advertisement below the classifieds. Its printed ad
 ## 복덕방, printed pages 163–165
 
 The three-page classifieds retain all five categories, the price guide and requests continued across columns and pages. The two KDS advertisements on the shared pages have their own supplementary records. The [article receipt](0024.json) records a match across 137 files in two independent exports.
+
+## BEST-XT and BEST-AT advertisement, printed page 168
+
+Restored the BEST-XT and BEST-AT advertisement and checked the model names, payment terms, included supplies and contact details. [Transcription receipt](unlisted-168.json)
