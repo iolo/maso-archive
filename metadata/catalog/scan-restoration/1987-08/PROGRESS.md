@@ -183,3 +183,7 @@ The three signed letters and editorial replies include the two illustrated index
 ## QA, printed pages 169–171
 
 All seven reader questions and editorial answers are present. The last answer retains all 17 numbered steps for assembling a MAD80 project from three source files. Its final step ends above the independent course advertisement. The [article receipt](0026.json) records a match across 112 files in two independent exports.
+
+## Jin Computer accessories advertisement, printed page 147
+
+Restored the computer covers, four disk-holder models, serial mouse specifications and Jin Computer contact panel. [Transcription receipt](unlisted-147.json)
