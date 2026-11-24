@@ -107,3 +107,7 @@ The RAM-disk table check counted 19, 20 and 18 literal address/value pairs in ta
 ## Fifth national microrobot competition notice, printed page 137
 
 Restored the rules, schedule and contact details. The October 30 final at Seoul National University judged the center-finding event by elapsed time. [Contest notice](unlisted-137.json)
+
+## 터보 파스칼과 M80에 한글을, printed pages 136–137
+
+Restored both MSX BASIC programs for Hangul in Turbo Pascal and the assembler. Verified 16 numbered lines in AMENDTP.BAS and 23 in AMENDM80.BAS, including all four assembler file offsets. The second program jumps from line 170 to 190 in print. The [article receipt](0016.json) records a match across 49 files in two independent exports.

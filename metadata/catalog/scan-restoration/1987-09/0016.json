@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-09/packages/whole-issue/0016.json",
+    "sha256": "4317f8a196c916f44b744930f967e465ea3eed62f7d8d007b6ef22d2f595c2af",
+    "bytes": 11142
+  },
+  "title": "터보 파스칼과 M80에 한글을",
+  "toc_entry_id": "maso-1987-09-toc-0016",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0016/map.json",
+    "sha256": "7f4c7775e37be69f9528952d9a676be80dbf7695f6201e27f794f79e80bb1e0f",
+    "bytes": 6368
+  },
+  "reading": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0016/reading.json",
+    "sha256": "ad3e84e2a048cb1f0dfab6491313b4ac1917f288f1b6449fc6e47a97cdcf5a3d",
+    "bytes": 10883
+  },
+  "native_manifest_sha256": "20efe82c25c8a83d650f8a50e28bcb3a9ea83e776e6a9c5e60d7ef14c653c70b",
+  "independent_matching_files": 49,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "9849db057d9b90a4dace9707fac730c798d3a6c0d442f6d1a090387cb5d32cab",
+    "bytes": 923
+  }
+}
