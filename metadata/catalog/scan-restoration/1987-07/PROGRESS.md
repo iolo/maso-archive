@@ -169,3 +169,7 @@ Read the foundation date, trade-in price bands, business applications, training 
 ## 국내뉴스, pages 145–148
 
 Restored all 23 domestic news reports and the two tables. Checked the government workstation requirements, all seven domestic-production rows, and the continuation of the PS/2 monitor resolution across columns. The [article receipt](0023.json) records a match across 295 files in two independent exports.
+
+## 복덕방, pages 163–165
+
+Restored the classified advertisements for five equipment groups, their transaction terms and contacts, and the used-price guide. The two bordered brokerage advertisements have separate supplementary records. The [article receipt](0029.json) records a match across 268 files in two independent exports.
