@@ -1,0 +1,70 @@
+{
+  "article": {
+    "path": "archive/scans/1987-10/packages/whole-issue/0002.json",
+    "sha256": "c894350717f7ace027cb53c11c8c904c5bd82255e68304cd15975db921fc9299",
+    "bytes": 39789
+  },
+  "title": "애플 인터프리터의 분석(6) : 입력문(3)",
+  "toc_entry_id": "maso-1987-10-toc-0002",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0002/map.json",
+    "sha256": "2242ac9ec063a5984605c1e9e6caafe00c6e1ee4392acc22c693dc398fd31f9c",
+    "bytes": 25371
+  },
+  "reading": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0002/reading.json",
+    "sha256": "913f3cc61f5603e51be7863eb08965f6386a6456b4b545afe26541851546e3e6",
+    "bytes": 35016
+  },
+  "native_manifest_sha256": "29c785e07cba4651ca27997ee050ea11fa5d99f03bc2d72eadcae0959cfc8a75",
+  "independent_matching_files": 174,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "dd757d16a2833c23c0ff6c54d406fd5ce7696343e479cb054ee5d44ca7872eb4",
+    "bytes": 2320
+  },
+  "source_checks": {
+    "monitor": {
+      "rows": 36,
+      "byte_ranges": [
+        [
+          "0380",
+          "03CD"
+        ],
+        [
+          "03F5",
+          "03F7"
+        ]
+      ],
+      "bytes": 81,
+      "relative_targets": 4,
+      "absolute_operands": 11
+    },
+    "inputrom": {
+      "rows": 16,
+      "byte_ranges": [
+        [
+          "DC08",
+          "DC2D"
+        ]
+      ],
+      "bytes": 38,
+      "relative_targets": 4,
+      "absolute_operands": 6
+    },
+    "readrom": {
+      "rows": 21,
+      "byte_ranges": [
+        [
+          "DCA0",
+          "DCC5"
+        ]
+      ],
+      "bytes": 38,
+      "relative_targets": 3,
+      "absolute_operands": 3
+    }
+  }
+}

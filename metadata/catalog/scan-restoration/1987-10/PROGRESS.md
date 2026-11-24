@@ -183,3 +183,7 @@ Restored the queue lesson, all seven figures, six worked city-search queue state
 ## Advertisements on pages 1–3, 7, 17–19 and 43
 
 Read the clockwise Trigem advertisement and checked its October dealer strip. The ITTC spread preserves the November and December course schedule and all fourteen founding institutions. The remaining pages cover the D-Link network card, the Medusa ROM writer, both pages of the Libtek catalogue and the Micro Computer Systems price table. [Trigem](unlisted-001.json) · [Course schedule](unlisted-002.json) · [Libtek spread](unlisted-018.json) · [Accounting software table](unlisted-043.json)
+
+## 애플 인터프리터의 분석(6) : 입력문(3), printed pages 20–24
+
+Restored the three input paths, examples, flowcharts and the boxed August addendum. Verified the addresses and operand values across 73 printed assembly rows and 157 object bytes. The addendum keeps its short jump at $03F5 separate from $0380–$03CD. The [article receipt](0002.json) records a match across 174 files in two independent exports.
