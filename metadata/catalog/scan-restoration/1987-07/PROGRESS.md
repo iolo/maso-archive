@@ -229,3 +229,7 @@ Restored both listings and all four examples. The MSX loader loops 86 times but 
 ## 보석글 II, page 170
 
 Restored the boxed word-processor sidebar below QA, including the account of adoption by owners of IBM PC compatibles, the Hangul card requirement and the distribution of the second release. The partial record identifies an omitted operational passage. The [article receipt](0043.json) records a match across 40 files in two independent exports.
+
+## 보석글 II, page 170, column join
+
+Verified the reconstructed spacing where the hardware requirement continues into the third column. The [article receipt](0043.json) records a match across 40 files in two independent exports.
