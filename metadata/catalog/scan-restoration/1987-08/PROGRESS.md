@@ -83,3 +83,7 @@ Transcribed the exhibition and its public lecture under the AutoCAD article. The
 ## 제5회 전국 마이크로 로보트 경연대회, printed page 201
 
 Transcribed the rules, three October dates, eligibility, prizes and university contact from the bottom panel of page 201. [Transcription receipt](unlisted-201.json)
+
+## 터보 파일 유틸리티, printed pages 218–223
+
+Restored the three-column introduction, compilation directions and all ten sideways panels of MWS.PAS. The download contains all 564 numbered source lines in printed order, including blank lines. Checked the panel boundaries and rejoined wrapped statements according to the instructions on page 219. The review flags uncertain punctuation and preserves the printed program without execution. The [article receipt](0038.json) records a match across 81 files in two independent exports.

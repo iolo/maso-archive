@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-08/packages/whole-issue/0038.json",
+    "sha256": "695703e9be6f8e19fe8505044f61756928682f77caf3b8907d01e9920c125903",
+    "bytes": 20730
+  },
+  "title": "터보 파일 유틸리티",
+  "toc_entry_id": "maso-1987-08-toc-0038",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0038/map.json",
+    "sha256": "d9d564d68f11cfead3e5eb20f0ba9b2aa5a50947196596ba1148e8ec97a1e72c",
+    "bytes": 11923
+  },
+  "reading": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0038/reading.json",
+    "sha256": "5537054e0ee15b19076ce263bfd378a0156606863878e775db0f056cbcc93e53",
+    "bytes": 40005
+  },
+  "native_manifest_sha256": "a36a03590f04fec942c5facfb25d31626fd923a263ec4753a16e48f0955752cb",
+  "independent_matching_files": 81,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "731ec1c6bddbf89e47793bbcca94913af85ad7fd5064b25cc004381f3e1c5799",
+    "bytes": 13957
+  }
+}
