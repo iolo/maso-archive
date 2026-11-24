@@ -223,3 +223,7 @@ Restored the Apple CP/M and Hangul packages, three MSX collections, two IBM-PC c
 ## Seongandang computer book catalogue, printed page 154
 
 Restored all twenty individual book notices, the illustrated headline, publisher address and ordering footer. [Transcription receipt](unlisted-154.json)
+
+## 국내뉴스, printed pages 145–147
+
+The domestic-news department includes fourteen news items, the competition photograph and four tables. The UNIX course notice and the OMNI-KS board report both resume around the schedule on page 147. The [article receipt](0018.json) records a match across 121 files in two independent exports.
