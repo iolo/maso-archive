@@ -179,3 +179,7 @@ Checked the tax invoice, annual subscription prices, charter and shareholder nam
 ## Supplementary material on page 243
 
 Checked all four book descriptions, prices and the reply-paid postcard. The preprinted Yeouido postal address is retained on the card. [Page receipt](unlisted-243.json)
+
+## Supplementary material on page 244
+
+Checked the reader questionnaire, subscription fields, payment instructions and all three periodical rates. [Page receipt](unlisted-244.json)
