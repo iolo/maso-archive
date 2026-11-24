@@ -163,3 +163,7 @@ Checked the framed classified-service advertisement, including the printed offic
 ## KDS anniversary advertisement, printed page 165
 
 Restored the KDS anniversary advertisement below the classifieds. Its printed address ends in 505호, whereas the smaller advertisement on page 164 gives 1005호. [Transcription receipt](unlisted-165.json)
+
+## 복덕방, printed pages 163–165
+
+The three-page classifieds retain all five categories, the price guide and requests continued across columns and pages. The two KDS advertisements on the shared pages have their own supplementary records. The [article receipt](0024.json) records a match across 137 files in two independent exports.
