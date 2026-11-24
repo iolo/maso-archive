@@ -131,3 +131,7 @@ Restored the profile, 23 interview questions and answers, four photographs, six 
 ## Opening advertisements, pages 1–8
 
 Restored the eight opening pages. The TriGem dealer strip was read with page 1 rotated clockwise and its geometry mapped back to the original scan. The Jongno advertisement on pages 4–5 carries a headline across the gutter. The Prince D-NET panel lists 18 software and seven hardware specifications. Both GoldStar disk tables retain the model names and capacities for all seven products. Checked each page and transcription against its receipt. [TriGem](unlisted-001.json) · [Computer Town](unlisted-002.json) · [Samsung](unlisted-003.json) · [Jongno left](unlisted-004.json) · [Jongno right](unlisted-005.json) · [Newtec](unlisted-006.json) · [Prince](unlisted-007.json) · [GoldStar](unlisted-008.json)
+
+## 베이직 교육방법(1) : 언어와 명령, printed pages 234–236
+
+Restored the editorial lesson on teaching BASIC commands, including the two contrasting HOME examples, the HOME/NEW screen diagram and all three illustrated array dimensions. The misplaced parenthesis in the prose DIM example is retained. The [article receipt](0028.json) records a match across 78 files in two independent exports.

@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-09/packages/whole-issue/0028.json",
+    "sha256": "17cd9d8d78e1210e582f46cbd78817824fe86c8e5fae3f50802a0c5229062961",
+    "bytes": 17969
+  },
+  "title": "베이직 교육방법(1) : 언어와 명령",
+  "toc_entry_id": "maso-1987-09-toc-0028",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0028/map.json",
+    "sha256": "c22472eb99d2951e39ee5ccb95dbbde50ca4d7e2a1bfb31ebc7550a4ecc1ba86",
+    "bytes": 10718
+  },
+  "reading": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0028/reading.json",
+    "sha256": "15ecb53819b82789182467955d99a57386481f102a2be8c0e589dc0f7b609b93",
+    "bytes": 21572
+  },
+  "native_manifest_sha256": "0848db0080ca2fa2b6576e69367673cab24772ab2e9a61ac8b1139109e76ed08",
+  "independent_matching_files": 78
+}
