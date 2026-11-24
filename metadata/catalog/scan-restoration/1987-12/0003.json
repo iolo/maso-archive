@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-12/packages/whole-issue/0003.json",
+    "sha256": "75e1e32edb5f95183a78c7c499e5c9867f98d31d4359908a52988b16a1d5a775",
+    "bytes": 37576
+  },
+  "title": "dBASE로 작성한 급여관리 프로그램",
+  "toc_entry_id": "maso-1987-12-toc-0003",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0003/map.json",
+    "sha256": "dd5717932d9f7dbbf55fea897f91bb96e3ce8eeea243fcce866101242b6fc2d1",
+    "bytes": 22696
+  },
+  "reading": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0003/reading.json",
+    "sha256": "d6d3d1ed1cf1ca7cb3c61322c7420560b99146f698b9b5f5ff068a4b7eb72f90",
+    "bytes": 86505
+  },
+  "native_manifest_sha256": "4ff4a8e20657c416639cd7a09e07490ccdf717097eb8ffdf31435a074747e40d",
+  "independent_matching_files": 146,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "5ae592a61626a83048a67e36607d28ed5fa8f2801393077153ee97135de56505",
+    "bytes": 20898
+  }
+}

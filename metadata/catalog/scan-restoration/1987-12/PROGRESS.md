@@ -279,3 +279,7 @@ Restored the computer engineering column, including the readers’ corrections a
 ## 신간안내, printed pages 173–174
 
 Restored seven book notices with their covers, bibliographic details and Korean reviews. The [article receipt](0013.json) records a match across 79 files in two independent exports.
+
+## dBASE로 작성한 급여관리 프로그램, printed pages 46–58
+
+Restored the payroll article, nine figures, all 37 database fields and five dBASE listings. The original string padding remains uncertain in two screen layouts. The [article receipt](0003.json) records a match across 146 files in two independent exports.
