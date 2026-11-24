@@ -299,3 +299,7 @@ Restored both BYTE Electronics panels below the payroll listing, including the s
 ## Supplementary material on page 59
 
 Restored MAEC’s RC-100 specifications, printer switch, power conditioner and company information. [Page receipt](unlisted-059.json)
+
+## Supplementary material on page 60
+
+Restored the computer accessory models and the eight-week AutoCAD correspondence course with its price and Busan contact. [Page receipt](unlisted-060.json)
