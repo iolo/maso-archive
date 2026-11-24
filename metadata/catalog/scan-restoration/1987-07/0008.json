@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-07/packages/whole-issue/0008.json",
+    "sha256": "b8c5589d53b0bf052e2dbf79045d7f557fef4e8fd891ab26c9f38077fcf1de37",
+    "bytes": 23750
+  },
+  "title": "하드웨어 : 수동 바이덱스를 자동 바이덱스로",
+  "toc_entry_id": "maso-1987-07-toc-0008",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0008/map.json",
+    "sha256": "dd992bf9d0db6ed793a3f5662ea32de665c712378cf9e34f9d6dd3f0adde5db6",
+    "bytes": 15080
+  },
+  "reading": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0008/reading.json",
+    "sha256": "75464e8e734f567d118882f4ee653c6f617219aed2e5629b193a3cc37ea814cb",
+    "bytes": 19417
+  },
+  "native_manifest_sha256": "d9f9821211da241e98248f6366d75cd490f87858080b6c99008226a9ec281fb2",
+  "independent_matching_files": 105,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "d355de2461706c6460a87b557ba3c10382696be706dc0eb7bff4a03bb042cf19",
+    "bytes": 42
+  }
+}
