@@ -263,3 +263,7 @@ Restored the first half of the Royal Computer spread, including the three store 
 ## Supplementary material on page 11
 
 Restored the 20% sale and the ROMAX-V2, ROMAX-16 TURBO and V64CP specifications and dealer details. [Page receipt](unlisted-011.json)
+
+## Supplementary material on page 22
+
+Restored the TURBO-AT and Hangul WORD-P panels, weekday training schedule and dated IDEA product photographs. [Page receipt](unlisted-022.json)
