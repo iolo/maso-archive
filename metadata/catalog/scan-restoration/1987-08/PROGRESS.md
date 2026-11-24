@@ -427,3 +427,7 @@ Read the August handbook advertisement below the hardcopy program dump, includin
 ## 애플에서의 획기적인 한글, printed page 117
 
 The August advertisement shows two connection labels and names WORD STAR V1.1. Its supported software, price and ordering details are transcribed. [Transcription receipt](unlisted-117.json)
+
+## 컴퓨터 꼬리 만지기 20년, printed page 127
+
+Checked the publisher’s advertisement for 컴퓨터와 우리 생활, including the three chapter descriptions, 230-page count, price and ordering information. [Transcription receipt](unlisted-127.json)
