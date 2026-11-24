@@ -303,3 +303,7 @@ Verified the BABY AT price, hardware and software columns, and both package pric
 ## Supplementary material on page 128
 
 Read the November seasonal headline, installment terms, 690,000-won XT offer, CRT filter coupon and relocated Jongno shop map. [Page receipt](unlisted-128.json)
+
+## Supplementary material on page 234
+
+Read the Apple software catalogue by year, with separate education, games and utility tables. Its continuation on page 235 carries the first-half 1987 additions. [Page receipt](unlisted-234.json)
