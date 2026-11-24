@@ -75,3 +75,7 @@ Registered the DACOM information-society competition advertisement and its award
 ## Supplementary material on page 109
 
 Registered the contributor invitation below the CP/M erratum and retained the pencil artwork and contact information. [Page receipt](unlisted-109.json)
+
+## Supplementary material on page 149
+
+Registered the publisher contact strip below the graphics article. [Page receipt](unlisted-149.json)
