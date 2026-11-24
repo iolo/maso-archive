@@ -203,3 +203,7 @@ Nine product notices, seven photographs and four technical tables are restored. 
 ## 국가기술자격 정보처리통신강좌안내, printed page 156
 
 Checked both certification categories, the regular and summer classes, weekly durations and the October start date against the course announcement. [Transcription receipt](unlisted-156.json)
+
+## Hwasin Electronics summer sale advertisement, printed page 144
+
+Restored the seasonal sale, model lists, four gifts, CRT filter and tear-off coupon. The August diskette price and gift list differ from July. [Transcription receipt](unlisted-144.json)
