@@ -273,3 +273,7 @@ Restored the Hangul-card feature with five labelled diagrams, the Omni and Sambo
 ## 磁氣誘導式의 EXIM-6502, page 78
 
 Read the lower-right floppy-drive advertisement next to the Sambo card profile, with the model, seller and three telephone contacts. The [supplementary receipt](unlisted-078.json) pins the transcription and original scan.
+
+## 큐닉스 vs IBM? · 옴니스테이션, page 15
+
+Read the headline, teacher-and-pupil illustration, Hanzi MS-DOS version, product and company information on the July impression. The [supplementary receipt](unlisted-015.json) pins the transcription and original scan.
