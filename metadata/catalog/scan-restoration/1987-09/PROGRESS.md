@@ -15,3 +15,7 @@ Checked all 56 catalog identities against the printed contents and mapped the en
 ## 애독자 퀴즈, printed page 174
 
 Restored the quiz on the upper half of the page, including the stepper-motor answer, 726 responses, 633 correct entries, the September language question and the Nashua diskette photograph. The [article receipt](0019.json) records a match across 21 files in two independent exports.
+
+## 애독자 설문지, printed pages 175–176
+
+Restored both sides of the detachable reader form, including the ten questionnaire winners, five quiz winners, mailing panel and all 41 numbered article choices. The reading records the blue handwritten selections, comments and score of 92. Ambiguous handwriting remains linked to its source regions. The [article receipt](0020.json) records a match across 105 files in two independent exports.
