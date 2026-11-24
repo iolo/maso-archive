@@ -163,3 +163,7 @@ Checked the left half of the spread and its three magazine descriptions against 
 ## Supplementary material on page 233
 
 Checked the second half of the spread, software promotion and updated subscription contact. [Page receipt](unlisted-233.json)
+
+## Supplementary material on page 239
+
+Read the four international rate bands, three distributor columns and revised giro instructions on the November page. [Page receipt](unlisted-239.json)
