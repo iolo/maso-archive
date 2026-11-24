@@ -113,3 +113,7 @@ Read the advertisement, distributor and branch contacts, Seoul Olympics marks an
 ## 컴퓨터타운 여름방학 특별판매 (왼쪽), page 4
 
 Read the left half of the Computer Town spread with page 5. Preserved the four service descriptions, Yeongdong branch map, class opening date and hours. The [supplementary receipt](unlisted-004.json) pins the transcription and original scan.
+
+## 컴퓨터타운 여름방학 특별판매 (오른쪽), page 5
+
+Matched the banner and showroom illustration to the left half on page 4. Read the card terms, five gifts, Yeouido branch map and hours. The [supplementary receipt](unlisted-005.json) pins the transcription and original scan.
