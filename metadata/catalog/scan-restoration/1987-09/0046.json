@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-09/packages/whole-issue/0046.json",
+    "sha256": "ec4af5896ce12116cd495673541b4593b388baeedc491241897e12c63d5669e4",
+    "bytes": 40883
+  },
+  "title": "특집 : dBASE를 빠르게",
+  "toc_entry_id": "maso-1987-09-toc-0046",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0046/map.json",
+    "sha256": "552c38304e7adac278241be0ae419e8745047714cf7edb9df387d61d9507daff",
+    "bytes": 21890
+  },
+  "reading": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0046/reading.json",
+    "sha256": "15efebfef700a0b22c2d7ee3f5286e13e845ac9489bd39f5e21f936e58ec584b",
+    "bytes": 79816
+  },
+  "native_manifest_sha256": "f3a13ef41988b589e1b9d38315702e28f9a288602312640233fb611d3d99c9b5",
+  "independent_matching_files": 171,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "1722941d5abc5f7ec3cb7d10aa330b98fc3c9808b97bd8d29af2e550cc1bc534",
+    "bytes": 3740
+  }
+}

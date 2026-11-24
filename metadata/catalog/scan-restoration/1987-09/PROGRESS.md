@@ -263,3 +263,7 @@ Restored the WATFOR-77 review, all thirteen debugger commands and nine language 
 ## C를 배우자(6) : 스트럭쳐와 유니온, printed pages 36–48
 
 Transcribed the pointer, structure and union lesson, nine diagrams and all three C listings. Checked the 24-byte record, the 2,160 unused bytes in the array example and every branch of the ten-node tree in figures 6 and 8. The field assignment and the inconsistent input function names remain as printed. The [article receipt](0006.json) records a match across 186 files in two independent exports.
+
+## 특집 : dBASE를 빠르게, printed pages 65–72
+
+Restored the three-compiler specification table and the author’s Hangul compatibility tests. The five fields occupy 132 data bytes in the printed 133-byte record. Checked the ten keyboard mappings and the 48-line TEST.PRG, including both input and output loops. The [article receipt](0046.json) records a match across 171 files in two independent exports.
