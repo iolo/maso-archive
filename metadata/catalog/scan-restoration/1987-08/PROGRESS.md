@@ -441,3 +441,7 @@ The Digitech opening notice includes its services, office map, address and telep
 Checked all twelve catalog panels against August, including the 414-page dBASE III PLUS entry, the repeated lines in two descriptions and the printed price unit on the Turbo Pascal manual. [Transcription receipt](unlisted-177.json)
 
 The native scan on page 33 resolves the LIFE dealer label as 전시판매장. The specifications table prints GARD for the graphics-card row. Both readings are preserved. [Page 33 receipt](unlisted-033.json)
+
+## August 1987 supplementary page audit
+
+All 70 supplementary page transcriptions resolve to their surveyed source images. The audit checked 580 region bounds and source indices, each transcription digest and each reference image digest. Page 9 has its own contents record. Thirty-three of 43 article packages have verified exports. Ten article packages and the whole-volume assembly and verification remain. [Coverage receipt](supplementary-coverage.json)
