@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-09/packages/whole-issue/0009.json",
+    "sha256": "123b787eb7e314e8a369ecb7ca50063142222765d7d25a77b2eb94cf3dddcec2",
+    "bytes": 24814
+  },
+  "title": "해슁함수(2)",
+  "toc_entry_id": "maso-1987-09-toc-0009",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0009/map.json",
+    "sha256": "c36b636c0cb3159abf49800037913ea6812b34b899c9638dada1df969e3a4c25",
+    "bytes": 15452
+  },
+  "reading": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0009/reading.json",
+    "sha256": "91a314a447658c8e90f5c11b9ffe38f38e925a777c8fcc9f673374fbfa48a19d",
+    "bytes": 28676
+  },
+  "native_manifest_sha256": "2ccf179033e5690eb62645c5b7fea006e340491c5d47b2207b0f0b65aeb8fb29",
+  "independent_matching_files": 108,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "1f035fd785003588a44c7e9043f2389031bcceb092a626417175032e50172bc0",
+    "bytes": 2206
+  }
+}

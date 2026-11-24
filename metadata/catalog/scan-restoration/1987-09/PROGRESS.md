@@ -155,3 +155,7 @@ Restored 최재혁’s account of American university computing and bulletin boa
 ## Jongno showroom and Byte Super advertisements, pages 228–229
 
 The relocation notice specifies a move from the third floor to the fifth floor. The following advertisement preserves the BYTE-AT, BYTE-16XT and HART illustrations and their respective feature lists. [Showroom notice](unlisted-228.json) · [Byte Super advertisement](unlisted-229.json)
+
+## 해슁함수(2), printed pages 230–233
+
+Restored the collision examples, four tables, three figures and both program listings. Independently recalculated all seven initial hash addresses and checked the ten FORTRAN labels, 41 BASIC lines and seven pointers in figure 2. The two listings retain their different assignments in the collision branch. The [article receipt](0009.json) records a match across 108 files in two independent exports.
