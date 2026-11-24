@@ -1,0 +1,33 @@
+{
+  "volume": "1987-07",
+  "sources": [
+    {
+      "source_index": 4,
+      "source": {
+        "path": "archive/scans/1987-07/extras/page019_cut.jpg",
+        "sha256": "e892ed127a9137796a7015b5b69ecb9db2fedb188c97de2a420e3306f4c10c88",
+        "bytes": 10996964
+      },
+      "corresponding_folio": 19,
+      "evidence": {
+        "path": "archive/scans/1987-07/restoration/whole-issue/unlisted/alternate-019.json",
+        "sha256": "0ac86a806ffc9a683b4ffd85a80e02929ea70e64b306a5d0bc032816d512ea7b",
+        "bytes": 1269
+      }
+    },
+    {
+      "source_index": 5,
+      "source": {
+        "path": "archive/scans/1987-07/extras/page020_cut.jpg",
+        "sha256": "b63ed921e9f93eeff14a0d8726fc171363288c52f2b1a94178866b430021a0ec",
+        "bytes": 14504767
+      },
+      "corresponding_folio": 20,
+      "evidence": {
+        "path": "archive/scans/1987-07/restoration/whole-issue/unlisted/alternate-020.json",
+        "sha256": "11b1e67300316d0faa4601e970ada4c8dcbe36e73e7085548b688b37fc88a8bf",
+        "bytes": 1330
+      }
+    }
+  ]
+}
