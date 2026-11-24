@@ -115,3 +115,7 @@ Restored the reverse of the remittance slip, including the publisher’s shareho
 ## 정보시대의 책들 · 정기구독 우편엽서 앞면, printed page 243
 
 Checked the four catalogue descriptions and prices, split-off postal panel, PO box, approval number and printed postal validity dates. [Transcription receipt](unlisted-243.json)
+
+## 정기구독 신청서 / 정기구독 안내서, printed page 244
+
+Checked the reader questions, subscription application fields, annual prices for all three magazines, payment options and subscriber benefit. [Transcription receipt](unlisted-244.json)
