@@ -139,3 +139,7 @@ Checked all 20 entries in the Seongandang computer book catalogue, including pri
 ## Supplementary material on page 152
 
 Restored the Brother Computer exchange terms, bundled equipment and shop details. [Page receipt](unlisted-152.json)
+
+## Supplementary material on page 157
+
+Restored the Byte Electronics and Global Computer advertisements and their separately printed contacts. [Page receipt](unlisted-157.json)
