@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-11/packages/whole-issue/0004.json",
+    "sha256": "1d98adfadad0eaee44876fbe6803d52337b40abd7ef1447a3dbaa81033031cdd",
+    "bytes": 77524
+  },
+  "title": "비글 컴파일러",
+  "toc_entry_id": "maso-1987-11-toc-0004",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-11/restoration/whole-issue/articles/0004/map.json",
+    "sha256": "ffa64d108aa92a86863702a442505f6625d786893bccbe8667aac1a8e266fe54",
+    "bytes": 44160
+  },
+  "reading": {
+    "path": "archive/scans/1987-11/restoration/whole-issue/articles/0004/reading.json",
+    "sha256": "968fa297d6cd9f2f6189b3c6f5801f62ab5c407c39438beeb69e482d9f98671e",
+    "bytes": 97285
+  },
+  "native_manifest_sha256": "549e413f898685a1e2e9811bfa802531c8bf1cd158108170a264aeb99e3d9174",
+  "independent_matching_files": 328,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "0f6cf643c43bcea762e45f0bd0f89800c123c26ffdc8ec92a0cebea8aa2a5de2",
+    "bytes": 2856
+  }
+}

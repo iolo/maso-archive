@@ -415,3 +415,7 @@ Restored both figures, the usage instructions, twelve graphics demo descriptions
 ## 자료구조와 알고리즘 : 링크드 리스트의 조작, printed pages 34–42
 
 Restored the linked-list lesson, eight numbered diagrams, node-field labels and annotated sample run. The 145-line Applesoft listing ran against the Apple IIe enhanced ROM with the input from page 40. All eight displayed coefficient/exponent pairs agreed, including the sum X³ + 6X² + 6X. The sample-run evidence is pinned in the article descriptor. The [article receipt](0003.json) records a match across 271 files in two independent exports.
+
+## 비글 컴파일러, printed pages 44–54
+
+Restored the Beagle Compiler review, eight worked examples, six listings, three figures, the timing comparison and all 121 consecutive jump vectors. Five Applesoft listings tokenize. The article is partial because page 54 clips part of the relational operator description and page 50 prints TXT in the assembly routine. Both are linked to their scans for review. The [article receipt](0004.json) records a match across 328 files in two independent exports.
