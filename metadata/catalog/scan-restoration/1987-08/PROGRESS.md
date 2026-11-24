@@ -347,3 +347,7 @@ Verified 398 printed disk entries from 1 through 460 in their ten-column order, 
 ## Geulbang PC-SIG title index and mainframe adapters, printed page 19
 
 Verified 235 numbered entries from 461 through 705 and all 99 title-index references against the two-page number index. Preserved the four-column IDEAcomm specification table and both board photographs. [Transcription receipt](unlisted-019.json)
+
+## 터보베이직 VS 퀵베이직, printed pages 208–217
+
+Transcribed the compiler comparison, its benchmark measurements, four result figures and all eleven listings. Joined both continued assembly listings across their page breaks. Checked the two 65,568-byte decreases in free local memory and the matching 30,068-byte executable sizes against the printed results. The [article receipt](0036.json) records a match across 285 files in two independent exports.

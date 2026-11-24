@@ -1,0 +1,77 @@
+{
+  "article": {
+    "path": "archive/scans/1987-08/packages/whole-issue/0036.json",
+    "sha256": "91642ff269398036f82cc6028cef7a68fad3e5ae6aedbf17dbbe030283ca9765",
+    "bytes": 68103
+  },
+  "title": "터보베이직 VS 퀵베이직",
+  "toc_entry_id": "maso-1987-08-toc-0036",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0036/map.json",
+    "sha256": "a235c1b26d47ff527425c269461236b0b1d5b7fd3f72bdc85dc79108bedbe376",
+    "bytes": 33215
+  },
+  "reading": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0036/reading.json",
+    "sha256": "0ba29289a53593e6a20a1f4223aea91d942b874af63dc5742375951e531a916d",
+    "bytes": 79704
+  },
+  "native_manifest_sha256": "d749d4b0ac5a733ed33fac81c3976c89dae9a614409d4f05076a9294ce135158",
+  "independent_matching_files": 285,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "2dd6f19748b0abdbfcbefaaf5cd89e4c1e9e5a8b8b731eb2c6c42e99944cf50a",
+    "bytes": 10242
+  },
+  "listing_checks": {
+    "numbered_listings": 11,
+    "assembly_files": [
+      "HANGULE.ASM",
+      "HANINP.ASM",
+      "HANSAMBO.ASM"
+    ],
+    "include_file": "HANGULE.INC",
+    "benchmark_times_seconds": [
+      [
+        48.9386,
+        11.9702
+      ],
+      [
+        12.3582,
+        30.27
+      ],
+      [
+        224.7551,
+        332.08
+      ]
+    ],
+    "memory_display_static_local_stack": [
+      [
+        65331,
+        574672,
+        1016
+      ],
+      [
+        65331,
+        509104,
+        1016
+      ],
+      [
+        65331,
+        443536,
+        1016
+      ],
+      [
+        65331,
+        443536,
+        1016
+      ]
+    ],
+    "size_and_speed_exe_bytes": [
+      30068,
+      30068
+    ]
+  }
+}
