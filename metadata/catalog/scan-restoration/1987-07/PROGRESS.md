@@ -245,3 +245,7 @@ Read the four media families, importer and four distributor listings. The produc
 ## Intelligent AT · Intelligent XT+, page 11
 
 Read the model specifications from each table, the additional services box and the retailer address. The [supplementary receipt](unlisted-011.json) pins the transcription and original scan.
+
+## HOST-1600 · 소프트 빌리지, page 12
+
+Read the left half of the two-page HOST advertisement. The headline continues on source page 13. The system specification, asking price, Hangul software and three branch maps belong to this half. The [supplementary receipt](unlisted-012.json) pins the transcription and original scan.
