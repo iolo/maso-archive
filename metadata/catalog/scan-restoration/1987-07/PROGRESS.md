@@ -297,3 +297,7 @@ Checked both columns of the two-disk directory and their program names and refer
 ## 첨단시대를 주도하는 성안당 발행 컴퓨터도서안내, page 156
 
 Verified the three columns of book descriptions and the publisher’s mail order information on this July page. The [supplementary receipt](unlisted-156.json) pins the transcription and original scan.
+
+## 국가기술자격 정보처리통신강좌안내, page 160
+
+Checked the certification tracks, six eligibility groups, course durations, opening times and institute address. The [supplementary receipt](unlisted-160.json) pins the transcription and original scan.
