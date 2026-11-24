@@ -1,0 +1,38 @@
+{
+  "volume": "1987-07",
+  "evidence": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/unlisted/dispositions.json",
+    "sha256": "5bdfdda2be98671557ebedd910213acd02eb888bfbdb6f74901169e76c15ea81",
+    "bytes": 49444
+  },
+  "survey": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/source-location-survey.json",
+    "sha256": "d0c8257792b012265c7eb41bef29319d2f0df61cd8c2c01ebf9fb74bbf079b10",
+    "bytes": 108018
+  },
+  "sources": 48,
+  "shared_panel_pages": [
+    9,
+    41,
+    46,
+    47,
+    49,
+    65,
+    78,
+    90,
+    91,
+    92,
+    109,
+    120,
+    135,
+    151,
+    161,
+    164,
+    165,
+    170,
+    238
+  ],
+  "numbered_supplements": 64,
+  "source_groups": 5,
+  "retained_alternatives": 2
+}

@@ -417,3 +417,7 @@ Read the four panels between the shop-directory columns. Recorded the handwritte
 ## Alternate scans of July pages 19 and 20
 
 Compared both unsequenced images with the numbered scans. The cut takes out the software-copy coupon on page 19 and part of the railway illustration on the reverse, page 20. Both numbered pages preserve the missing areas. The [alternative-source receipt](alternative-sources.json) links each cut scan to its own review and the intact page transcription.
+
+## July supplementary source accounting
+
+The [source disposition receipt](unlisted-dispositions.json) accounts for the 46 numbered scans outside the article packages and both unsequenced cut advertisements. All 64 numbered supplementary transcriptions are pinned individually, including the twelve foldout advertising panels on pages 90–92. Page 9 has its own contents transcription and also supplies the only surviving evidence for the article listed on page 239.
