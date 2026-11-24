@@ -183,3 +183,7 @@ The Daewoo disk drive report on page 149 prints the computer family name across 
 ## 해외뉴스, printed pages 151–154
 
 Restored all five international software briefs and the disk-media report. The final diagram compares 2 MB, 4 MB and 10 MB media. The Excel report retains the printed row and column counts and the distinction between a projected price and a release announcement. The [article receipt](0037.json) records a match across 87 files in two independent exports.
+
+## Hosan Myeongjo Hangul card, lower half of page 154
+
+Verified the four software package names, the five additional Hangul syllables, the price and the shop address against the advertisement. [Hangul card receipt](unlisted-154.json)
