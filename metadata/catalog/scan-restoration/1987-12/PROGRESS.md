@@ -439,3 +439,7 @@ Restored Han In-cheol’s Turbo Videx Window II, the numbered WINDOW.SYS listing
 ## CP/M판 COPY II PLUS - COPY II CPM, printed pages 214–230
 
 Restored Lee Jun-hee’s COPY II CPM article, all eight Pascal source files and 1,473 numbered rows. The partial article receipt records two clipped passages on pages 219 and 221. The [article receipt](0028.json) records a match across 200 files in two independent exports.
+
+## 특집 : MSX 확장 램카드용 오퍼레이팅 시스템, printed pages 65–72 and 89–108
+
+Restored Jeong Nae-gwon’s MSX RAM-card feature, its seven listings, thirteen diagrams and three reference tables. All 542 rows in the two object dumps passed their printed checksums, covering 4,322 bytes. The [article receipt](0038.json) records a match across 438 files in two independent exports.

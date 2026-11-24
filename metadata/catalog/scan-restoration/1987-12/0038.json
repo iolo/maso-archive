@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-12/packages/whole-issue/0038.json",
+    "sha256": "d51e7f090c0c26680f226d9485aedb5f01dea82aca2ba53c6d9e45df03881520",
+    "bytes": 110908
+  },
+  "title": "특집 : MSX 확장 램카드용 오퍼레이팅 시스템",
+  "toc_entry_id": "maso-1987-12-toc-0038",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0038/map.json",
+    "sha256": "ffe7b6e745650aaeb82e88a0450e8ab90eba0831f7629bdedb7c72e8cada09cc",
+    "bytes": 59248
+  },
+  "reading": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0038/reading.json",
+    "sha256": "9da960222e85631ed770851f02f37861937fed81834623153d7920347e5b9315",
+    "bytes": 266019
+  },
+  "native_manifest_sha256": "e4fd091b7c2ae0ad0afafc19a57aa5a397e467ce23345daff025fc9060c8a9c5",
+  "independent_matching_files": 438,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "922fc272a898955da6d78f1f85615e8a690e5aed43639cd7039bd89b96cf5a52",
+    "bytes": 27163
+  }
+}
