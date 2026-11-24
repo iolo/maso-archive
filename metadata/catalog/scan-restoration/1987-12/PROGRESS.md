@@ -335,3 +335,7 @@ Restored the MEDUSA programmer advertisement, including the EPROM and one-chip d
 ## 신제품 안내, printed pages 165–167
 
 Restored the seven product notices with model specifications, the MEDUSA device table, and their photographs. The [article receipt](0011.json) records a match across 103 files in two independent exports.
+
+## 국내뉴스, printed pages 162–164
+
+Restored the domestic news digest, including the column continuations for the software-copying service, KAIST installation and corporate news. The [article receipt](0010.json) records a match across 60 files in two independent exports.
