@@ -85,3 +85,7 @@ Restored the report on computer imports, including six photographs, the Macintos
 ## 편집자 노트, page 23
 
 Read the July editorial on the June 19 administrative guidance and the ten-year provision. Preserved the photo credit and the editorial’s period figures and wording. The [supplementary receipt](unlisted-023.json) pins the transcription and original scan.
+
+## 과월호 디스켓 판매 변경 안내, page 41
+
+Checked the lower-right notice against the page shared with the SUM article, including the two bookstore contacts and the three machine families. The [supplementary receipt](unlisted-041.json) pins the transcription and original scan.
