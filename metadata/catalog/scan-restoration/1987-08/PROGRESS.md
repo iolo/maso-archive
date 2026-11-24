@@ -439,3 +439,5 @@ The Digitech opening notice includes its services, office map, address and telep
 ## 크라운版 IBM PC 베스트셀러, printed page 177
 
 Checked all twelve catalog panels against August, including the 414-page dBASE III PLUS entry, the repeated lines in two descriptions and the printed price unit on the Turbo Pascal manual. [Transcription receipt](unlisted-177.json)
+
+The native scan on page 33 resolves the LIFE dealer label as 전시판매장. The specifications table prints GARD for the graphics-card row. Both readings are preserved. [Page 33 receipt](unlisted-033.json)
