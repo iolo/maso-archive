@@ -399,3 +399,7 @@ Restored the year-end editorial notes, the staff photograph and its eight names,
 ## 부프로그램을 전달인수로, printed pages 194–197
 
 Restored the parameter-passing tutorial, both diagrams, three demonstrations and FUNC.SET. All 187 printed listing rows are accounted for across the four programs. The [article receipt](0021.json) records a match across 79 files in two independent exports.
+
+## Supplementary page accounting
+
+Checked the contents transcription and all 69 supplementary page records against the numbered scans. Of these 70 folios, 49 have no article owner and 21 also carry article or catalog evidence. Six groups link related panels across facing pages or the two sides of a form. [Source dispositions](unlisted-dispositions.json)
