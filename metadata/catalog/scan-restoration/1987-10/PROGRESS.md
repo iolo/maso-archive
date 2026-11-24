@@ -35,3 +35,7 @@ Restored the complete NKP report below the overseas news. The two command equiva
 ## 늘어나는 MSX 주변기기들, printed page 158
 
 Restored the survey of MSX peripherals and the forthcoming Hangul speech cartridge. The Misung Electronics advertisement below has its own page disposition. The [article receipt](0045.json) records a match across 24 files in two independent exports.
+
+## 일본 PC의 대부, NEC컴퓨터 전시장, printed page 168
+
+Restored the two-column NEC showroom report and photograph, including the contemporary sales figures and five Bit-Inn locations. The [article receipt](0047.json) records a match across 21 files in two independent exports.

@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-10/packages/whole-issue/0047.json",
+    "sha256": "8ba344e94dc31344326b168e858c75a46970037f3bbdd21cce986ee253ca5761",
+    "bytes": 4350
+  },
+  "title": "일본 PC의 대부, NEC컴퓨터 전시장",
+  "toc_entry_id": "maso-1987-10-toc-0047",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0047/map.json",
+    "sha256": "7d5600b6ffa514dbab79205d2f3d5f737c40aa5830a3dd5f63475fb8501270dc",
+    "bytes": 3473
+  },
+  "reading": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0047/reading.json",
+    "sha256": "c8cbc4c8844fcb4879745e25f2f5f89487b524dfc5d826d22fba3c795fa1f0a6",
+    "bytes": 6548
+  },
+  "native_manifest_sha256": "7c10a47682b15beee5a3c0e36f94d8a8655ba79709023a5e77920ba18a263f9f",
+  "independent_matching_files": 21
+}
