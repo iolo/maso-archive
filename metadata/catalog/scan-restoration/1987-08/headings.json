@@ -148,12 +148,12 @@
     {
       "evidence": {
         "path": "archive/scans/1987-08/restoration/whole-issue/headings/maso-1987-08-toc-0040.json",
-        "sha256": "0644a3a92f649dd8ff01e7789f9b7d7368cd1a091d4021ef459891ce81310d44",
-        "bytes": 1000
+        "sha256": "a41a8838cc616ed193524bd0f18a61d874615f1ad396b859844aae53fbee9977",
+        "bytes": 1229
       },
       "validation": {
         "path": "archive/scans/1987-08/restoration/whole-issue/headings/maso-1987-08-toc-0040-validation.json",
-        "sha256": "06ecec16befbe7cdf56518393f6a2d9fb1157c787f3f02d159564eafd4c09e3c",
+        "sha256": "156ee8e837da8ea3d728a8f6330bf21cb3fdb7f2c46449b6d8548d9bcbb430f8",
         "bytes": 411
       }
     },

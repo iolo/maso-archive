@@ -23,3 +23,7 @@ The contents identifies the reader questionnaire on 175. The source sequence and
 ## Editorial on printed page 174
 
 Restored all three columns of 취재부의 설문지, the editorial beneath the quiz. The editors explain their response to reader feedback and the move to a deadline on the twentieth. [Editorial transcription receipt](unlisted-174.json)
+
+## Disk-storage feature divider, printed page 67
+
+Transcribed the title, six entries and footer. All six folios agree with contents page 9 and the catalog. The feature heading links to the page 67 reference scan. Each of the six articles has its own catalog entry. [Divider transcription](unlisted-067.json) · [Heading receipts](headings.json)

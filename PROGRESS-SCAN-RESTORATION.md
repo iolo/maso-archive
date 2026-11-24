@@ -6,6 +6,8 @@ Updated 2026-11-24. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 Restoration is in progress. The source inventory accounts for 242 numbered scans and four cover faces. The donor records a torn-out postcard at 175–176. [August restoration log](metadata/catalog/scan-restoration/1987-08/PROGRESS.md)
 
+The four covers and printed contents have been checked. Two of 43 article entries have verified packages, the quiz on page 174 and the partial questionnaire on the missing postcard. The separate survey editorial on page 174 and the six-entry disk-storage feature divider on page 67 have been transcribed.
+
 ## July 1987 scan volume
 
 Restoration of the supplied July 1987 volume is complete from front cover to back cover. The 49 contents entries resolve to 41 articles and eight headings. The export accounts for all 240 numbered scans, four cover faces and two alternative scans outside the reading sequence. It includes the printed contents and 64 supplementary transcriptions. Thirty-five articles are readable and six are partial. The body of 유럽에서 본 컴퓨터 이용, listed on page 239, could not be located. The article receipts identify the other gaps and preserve their source pages for volunteer review. [July restoration log](metadata/catalog/scan-restoration/1987-07/PROGRESS.md)
