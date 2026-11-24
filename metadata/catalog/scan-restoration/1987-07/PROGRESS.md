@@ -313,3 +313,7 @@ Transcribed the March 1987 revision as printed, including the symbol names and p
 ## 애플 인터프리터의 분석(3) : GOTO(2), pages 50–54
 
 Transcribed the GOTO lesson, the line-number comparison table, six figures, four listings or monitor transcripts and the unnumbered flowchart. The original inequalities and the INX wording are retained in the source-linked review. Checked the relative branch destinations against the printed operands and the listing download against the assembled article. The [article receipt](0006.json) records a match across 160 files in two independent exports.
+
+## 컴퓨터 꼬리 만지기 20년, page 46
+
+Transcribed the publisher’s book notice below the MSX lesson, including the price, page count, three chapter descriptions and order information. The [supplementary receipt](unlisted-046.json) pins the transcription and original scan.
