@@ -79,3 +79,7 @@ Restored both BASIC programs and both file-layout diagrams, including the merge 
 ## QA, printed pages 153–154
 
 Restored four questions and answers, the Apple output diagram, the printer samples and the five-instruction listing. Checked all 11 printed bytes against the instruction addresses, opcodes and operands. The [article receipt](0019.json) records a match across 132 files in two independent exports.
+
+## 복덕방, printed pages 146–148
+
+Transcribed all classified entries and the period used-price panel across three pages. The exchange at the page turn and the remaining column continuations are joined. Faint or damaged type in the Apple price line is marked for review. The [article receipt](0016.json) records a match across 204 files in two independent exports.
