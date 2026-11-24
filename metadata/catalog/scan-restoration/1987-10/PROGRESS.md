@@ -171,3 +171,7 @@ Restored the BYTE shop announcement on 92, contributor invitations on 102 and 23
 ## 램상주 하드카피, printed pages 100–106
 
 Restored the installation and optional GR-removal instructions, three figures, all 325 numbered Merlin lines, the 68-symbol table and the 772-byte monitor dump. All 97 row, 40 column and five block checksums pass. The printed listings differ at five byte addresses. The receipt identifies their independent readings. The [article receipt](0016.json) records a match across 248 files in two independent exports.
+
+## 베이직 교육방법(2) : 교육내용의 구성, printed pages 62–64
+
+Restored all six teaching figures, including the four-stage flowcharts, the arithmetic and string assignments and all sixteen BASIC examples in the comparison table. The conditional tests retain the variable S printed beside examples that compute SU. The [article receipt](0014.json) records a match across 208 files in two independent exports.

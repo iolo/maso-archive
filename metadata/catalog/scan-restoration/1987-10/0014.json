@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-10/packages/whole-issue/0014.json",
+    "sha256": "91ff9976821032e0b1efb92c69908cd8527cc75a8ef2b1a984c7fab03a247b0f",
+    "bytes": 46148
+  },
+  "title": "베이직 교육방법(2) : 교육내용의 구성",
+  "toc_entry_id": "maso-1987-10-toc-0014",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0014/map.json",
+    "sha256": "17a8aadd1fd4d15d96ea6c9638395d519aaa7b4e2581001496bf5c56875e0645",
+    "bytes": 25812
+  },
+  "reading": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0014/reading.json",
+    "sha256": "1729318394b445225b4f71edf796e770cd173d8d19163792fb1587f6c6461d8f",
+    "bytes": 20180
+  },
+  "native_manifest_sha256": "31b2b30bfec229ee9bcb26c9d14bf376bfbd46a39d4cf94fac5628561d8b892f",
+  "independent_matching_files": 208,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "96cdbea54b64f62cf20fec97e3071e031c0b05a6beb44b83e697e6955eab7968",
+    "bytes": 1531
+  }
+}
