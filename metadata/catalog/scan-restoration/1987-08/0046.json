@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-08/packages/whole-issue/0046.json",
+    "sha256": "20a7ce41f3846ae864a847c6a0e7b7055332b939d56f602fa31687cf802b2921",
+    "bytes": 13548
+  },
+  "title": "플로피 디스크 사용자 가이드",
+  "toc_entry_id": "maso-1987-08-toc-0046",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0046/map.json",
+    "sha256": "ba90f1c7d9203ac2d15fb55e1f1bf2f23ccb3173f4abbe1bae7b6b565fc31955",
+    "bytes": 9733
+  },
+  "reading": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0046/reading.json",
+    "sha256": "572fdc0e614af94b6029b999320a7a29c2351387349b019d43ab4e4c6a00d59d",
+    "bytes": 26473
+  },
+  "native_manifest_sha256": "3278de45ff6005c4f892c2f0b97589750df733f9e37be44bbbc52574a4ff4e5c",
+  "independent_matching_files": 57
+}
