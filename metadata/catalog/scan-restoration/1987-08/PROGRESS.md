@@ -147,3 +147,7 @@ Restored the hard-disk article, its full-page drive anatomy, four numbered diagr
 ## Disk-storage feature, pages 67–93
 
 All six articles listed on the feature divider have independently rebuilt packages. Checked each package against its source files and surveyed folios. The overlapping Europe column, cartoon and back-volume notice have separate records. The volume now has 18 verified article packages and 14 supplementary records. Twenty-five article packages, the remaining supplementary material and whole-volume verification are pending. [Feature receipt](disk-storage-feature.json)
+
+## 신간안내, printed pages 155 and 157
+
+All seven book notices include their descriptions, cover evidence, credits, pagination and prices. The intervening advertisement on page 156 is outside the article. The [article receipt](0022.json) records a match across 51 files in two independent exports.
