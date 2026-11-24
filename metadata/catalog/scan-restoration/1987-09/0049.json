@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-09/packages/whole-issue/0049.json",
+    "sha256": "7e1c8a0c6720cdf319e16e82ceec7803e41f89b1e32ae0357980274099002013",
+    "bytes": 12118
+  },
+  "title": "삼성전자 OA 고객센타",
+  "toc_entry_id": "maso-1987-09-toc-0049",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0049/map.json",
+    "sha256": "7ea9148c8277f8d79a7537247ed501f59f513cb2a0b5cd80fbc0329e30011828",
+    "bytes": 7613
+  },
+  "reading": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0049/reading.json",
+    "sha256": "c3f338e81c34d1e44735127002b9b332a69579a7e35ce5888a948723eed72695",
+    "bytes": 12400
+  },
+  "native_manifest_sha256": "63f89caf74098c1cd04bc0897d93da975b4d3a207e7f9d2aad464afef1005c9c",
+  "independent_matching_files": 54
+}

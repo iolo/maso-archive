@@ -69,3 +69,7 @@ Restored the report on the second UNICOSA exhibition and its four photographs. T
 ## Contributor invitation, printed page 79
 
 Transcribed the notice beneath the Samsung course schedule, including the submission terms, the one-month return period for declined manuscripts and the editorial office address. [Notice receipt](unlisted-079.json)
+
+## 삼성전자 OA 고객센타, printed pages 78–79
+
+Restored the Samsung OA customer-center report, both photographs and the five-row course schedule. Three continuations across the columns on page 79 resolve the teacher eligibility, public enrollment and schedule paragraphs. The introduction on page 78 ends midword in print. The [article receipt](0049.json) records a match across 54 files in two independent exports.
