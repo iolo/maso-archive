@@ -469,3 +469,7 @@ Restored the demonstration, ROM excerpt, 328-line assembly, 64 symbols and 699-b
 ## 애플 CP/M용 램상주 툴키트, printed pages 112–121
 
 Restored two Z80 examples and all five toolkit panels. Checked 26 exported symbols, 19 documented functions, 13 contiguous IOCB ranges and nine BIOS jump addresses. The missing operand at ExtEnter on page 120 is marked for volunteer review. The [article receipt](0012.json) records a match across 197 files in two independent exports.
+
+## MSX 구조화 베이직 MSTB, printed pages 122–129
+
+Restored eight BASIC examples, thirteen error codes and the 2,977-byte monitor listing. Two independent sets of printed character samples yield the same six columns of hex. All 373 row checksums pass. An overprinted suffix after the value of PI on page 124 is marked for volunteer review. The [article receipt](0013.json) records a match across 206 files in two independent exports.

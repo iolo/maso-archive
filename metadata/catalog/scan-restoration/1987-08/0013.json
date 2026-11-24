@@ -1,0 +1,42 @@
+{
+  "article": {
+    "path": "archive/scans/1987-08/packages/whole-issue/0013.json",
+    "sha256": "f52c98b727059c15d2cb78f60ebc35fcafaa979108c8a108eb8bc4474ea575c3",
+    "bytes": 48934
+  },
+  "title": "MSX 구조화 베이직 MSTB",
+  "toc_entry_id": "maso-1987-08-toc-0013",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0013/map.json",
+    "sha256": "b442d71cb984294336877b0c7e5240d4fe3f2d4ac0efaf4db35014205b8e8c87",
+    "bytes": 26797
+  },
+  "reading": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0013/reading.json",
+    "sha256": "6108626c286ba17ac31e4ae7e3df2322bd5b34b7dfdb0a233c811444b87e93ae",
+    "bytes": 77072
+  },
+  "native_manifest_sha256": "2834253943d8647cd021a999f7bfd0fcdd456842e6cbc1dd1e884886a74f62c3",
+  "independent_matching_files": 206,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "f303fee996ae7ecefd4a889bfa1880e8c53469d6e8ed488d41c9c07cccb90d49",
+    "bytes": 13939
+  },
+  "source_checks": {
+    "printed_examples": 8,
+    "printed_error_codes": [
+      243,
+      255
+    ],
+    "start_address": "C000",
+    "end_address": "CBA0",
+    "printed_bsave_end": "CB88",
+    "dump_bytes": 2977,
+    "row_checksums": 373,
+    "dump_sha256": "9dacc0e9fde6a438af21bcc503fd316290aa39107176e097d117f865f32e45a3",
+    "disjoint_glyph_training_sets_agree": true
+  }
+}
