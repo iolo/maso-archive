@@ -311,3 +311,7 @@ Read the Apple software catalogue by year, with separate education, games and ut
 ## Supplementary material on page 235
 
 Reviewed the Apple, MSX and IBM-PC catalogue columns, the November Hangul converter and the new Jongno Books sales notice. The current payment number and package descriptions are transcribed from this page. [Page receipt](unlisted-235.json)
+
+## Supplementary material on page 236
+
+Checked the four-disk announcement, the file and source references for disks 1 and 2, and the publisher’s new address. The following page continues the catalogue. [Page receipt](unlisted-236.json)
