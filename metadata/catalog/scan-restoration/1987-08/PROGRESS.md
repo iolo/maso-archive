@@ -375,3 +375,7 @@ Verified the dated August 1 Yongsan expansion announcement, store map, two shop 
 ## IBM-PC utility disks 1 and 2, printed page 57
 
 Restored the two ten-entry IBM-PC disk inventories, program descriptions, original volume and page references and distributor instructions. [Transcription receipt](unlisted-057.json)
+
+## 자료구조와 알고리즘(1) : 알고리즘의 기초, printed pages 58–64
+
+Transcribed both BASIC listings and all five diagrams, including the four flowchart symbols and both linked-list examples. Verified the numbered lines and ten values in both DATA sequences. Figure 2 searches for 3 and figure 5 places 23 eighth, while the BASIC listings search for 23 and put it fourth. Preserved the printed binary midpoint calculation and PRINT I. The [article receipt](0008.json) records a match across 143 files in two independent exports.

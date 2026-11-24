@@ -1,0 +1,58 @@
+{
+  "article": {
+    "path": "archive/scans/1987-08/packages/whole-issue/0008.json",
+    "sha256": "59fc9a758ffc4b5bb55b89bf35093447a989dbd5cdb6f2cdb27f9bde1e7e12ff",
+    "bytes": 33977
+  },
+  "title": "자료구조와 알고리즘(1) : 알고리즘의 기초",
+  "toc_entry_id": "maso-1987-08-toc-0008",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0008/map.json",
+    "sha256": "342a87a21127ae5e8fc03b1c9f92e23c6ba31da52847f1685bd8a8d8f8478845",
+    "bytes": 20925
+  },
+  "reading": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0008/reading.json",
+    "sha256": "65222f18dbd29a15029306f764bb3765841d125728a9fd18dba43c9dc21791d7",
+    "bytes": 60189
+  },
+  "native_manifest_sha256": "cb42a64b2dc16e42f6ba5845fe9c7f7082078eb7d5c796494a4b75b98b280df1",
+  "independent_matching_files": 143,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "19def12bf8e32a0b123121cc43e47129ecd3631ac82232bdcadd2600b7df0f4c",
+    "bytes": 733
+  },
+  "listing_checks": {
+    "linear_BASIC_numbered_lines": 13,
+    "binary_BASIC_numbered_lines": 17,
+    "both_printed_DATA_sequences": [
+      2,
+      7,
+      12,
+      23,
+      31,
+      39,
+      42,
+      48,
+      68,
+      76
+    ],
+    "figure_5_data": [
+      1,
+      3,
+      4,
+      7,
+      8,
+      9,
+      13,
+      23,
+      25,
+      27
+    ],
+    "figure_2_search_target": 3,
+    "printed_BASIC_search_target": 23
+  }
+}
