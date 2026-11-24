@@ -57,3 +57,7 @@ Restored the two flow diagrams and both MSX listings. All 19 Z80 object bytes oc
 ## 하드웨어 : 수동 바이덱스를 자동 바이덱스로, pages 62–65
 
 Restored the parts table, four wiring and component figures, and the four-line Apple display test. Checked the 74LS259 pins and preserved the printed mode-to-address assignments. The contributor notice below the conclusion belongs to the volume’s supplementary material. The [article receipt](0008.json) records a match across 105 files in two independent exports.
+
+## 정보지안내, page 155
+
+Restored the five periodical entries and their contact lines. Joined the PC Club and Ednet entries across column breaks and retained the separate explanation of the GoldStar publication date change. The [article receipt](0026.json) records a match across 68 files in two independent exports.
