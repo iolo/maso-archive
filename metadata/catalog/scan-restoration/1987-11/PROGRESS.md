@@ -287,3 +287,7 @@ Read the publisher’s new Seocho-dong address and phone number, plus its contin
 ## Supplementary material on page 31
 
 Checked the two board photographs and the November copy for interface development, business programming and three language courses. [Page receipt](unlisted-031.json)
+
+## Supplementary material on page 43
+
+Read all twelve Crown book panels. The Turbo Pascal manual’s price is printed with the page-count unit 쪽. [Page receipt](unlisted-043.json)
