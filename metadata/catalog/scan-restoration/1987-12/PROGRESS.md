@@ -283,3 +283,7 @@ Restored seven book notices with their covers, bibliographic details and Korean 
 ## dBASE로 작성한 급여관리 프로그램, printed pages 46–58
 
 Restored the payroll article, nine figures, all 37 database fields and five dBASE listings. The original string padding remains uncertain in two screen layouts. The [article receipt](0003.json) records a match across 146 files in two independent exports.
+
+## Supplementary material on page 35
+
+Restored GoldStar’s new Mapo address, the November 18 move date and the department telephone directory. [Page receipt](unlisted-035.json)
