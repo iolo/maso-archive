@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-10/packages/whole-issue/0018.json",
+    "sha256": "b6ec6887a9dfb8b677d49cd29f7dfb873efc4d0f401fe75b250ed183b0112714",
+    "bytes": 14668
+  },
+  "title": "MSX2용 프린터 스풀러",
+  "toc_entry_id": "maso-1987-10-toc-0018",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0018/map.json",
+    "sha256": "2c52ae9113782d8cfead8805632d29deafdb055c98a0caa16b7abb21d925d7be",
+    "bytes": 8539
+  },
+  "reading": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0018/reading.json",
+    "sha256": "0f0a21bc63c37666b82032fc728e43c74467a1bc64a0ba912a11a2ba9f6f097e",
+    "bytes": 13805
+  },
+  "native_manifest_sha256": "a2fc9b2ec78be68144727297aa3f3ea6313f7e098fce206013afdcf82f00dc14",
+  "independent_matching_files": 65,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "3a2f4f67192f48276ddb912ebd7d4c41faf1c25fee6e03a107b7e77e55ca9651",
+    "bytes": 3188
+  }
+}

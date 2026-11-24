@@ -115,3 +115,7 @@ PC전산 announced its September 7 move beneath the vector-lettering article’s
 ## Seventeen advertising pages and publisher notices
 
 Mapped 182 regions on pages 4–6, 8, 10–14, 25, 93, 129–131, 171, 177 and 197. Registered repeated artwork to individual October scans and checked the changed panels. Computer Town replaces the earlier classroom photograph with the ROM AX-16TOWN offer. The Nashua importer gives a new address and telephone number, while the publisher spread still prints the Yeouido address. [Computer Town](unlisted-005.json) · [Nashua](unlisted-014.json) · [Publisher spread](unlisted-131.json)
+
+## MSX2용 프린터 스풀러, printed pages 116–117
+
+Restored the MSX2 DOS printer spooler and its BASIC file maker. All 80 eight-byte rows agree with their printed checksums, covering 640 contiguous bytes. Runtime behavior was not tested. The [article receipt](0018.json) records a match across 65 files in two independent exports.
