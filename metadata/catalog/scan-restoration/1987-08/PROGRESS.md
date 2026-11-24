@@ -255,3 +255,7 @@ Preserved the two dealer notices, separate bundle specifications, both product p
 ## 오토캐드를 써보자, printed pages 188–192
 
 Transcribed the four AutoCAD menu macros from page 190, including the repeated side-count question and printed punctuation. The screen diagram and three tablet figures retain the menu layouts, the 10-by-3 grid and the lettered calibration points. The [article receipt](0031.json) records a match across 137 files in two independent exports.
+
+## Invitation to contributors, printed page 207
+
+Transcribed the invitation, payment and manuscript return terms, and the editorial contact block below the Lotus lesson. [Transcription receipt](unlisted-207.json)
