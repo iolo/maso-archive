@@ -167,3 +167,7 @@ Checked the second half of the spread, software promotion and updated subscripti
 ## Supplementary material on page 239
 
 Read the four international rate bands, three distributor columns and revised giro instructions on the November page. [Page receipt](unlisted-239.json)
+
+## Supplementary material on page 241
+
+Read the three parts of the giro slip. Each prints the Seocho office address and the new 587 telephone number. [Page receipt](unlisted-241.json)
