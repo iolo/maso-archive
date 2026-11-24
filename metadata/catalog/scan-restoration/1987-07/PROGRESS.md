@@ -165,3 +165,7 @@ Restored the boxed brokerage advertisement between the reader listings and the p
 ## 컴퓨터복덕방 극동시스템 · 창립기념, page 165
 
 Read the foundation date, trade-in price bands, business applications, training offer, payment terms and street-map labels in the lower half of page 165. The printed office is 505. The [supplementary receipt](unlisted-165.json) pins the transcription and original scan.
+
+## 국내뉴스, pages 145–148
+
+Restored all 23 domestic news reports and the two tables. Checked the government workstation requirements, all seven domestic-production rows, and the continuation of the PS/2 monitor resolution across columns. The [article receipt](0023.json) records a match across 295 files in two independent exports.
