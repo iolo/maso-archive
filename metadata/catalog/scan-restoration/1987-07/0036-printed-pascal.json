@@ -1,0 +1,47 @@
+{
+  "toc_entry_id": "maso-1987-07-toc-0036",
+  "listing_transcription": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0036/review/printed-pascal.json",
+    "sha256": "cba8e86478c0dd69ac552c23cea4aa9c5c3417b5a15710db042d4680b002cd17",
+    "bytes": 12038
+  },
+  "programs": [
+    {
+      "name": "MAT.PAS",
+      "lines": 32,
+      "page_ranges": [
+        [
+          198,
+          1,
+          32
+        ]
+      ]
+    },
+    {
+      "name": "G2D.PAS",
+      "lines": 275,
+      "page_ranges": [
+        [
+          199,
+          1,
+          67
+        ],
+        [
+          199,
+          68,
+          134
+        ],
+        [
+          200,
+          135,
+          205
+        ],
+        [
+          200,
+          206,
+          275
+        ]
+      ]
+    }
+  ]
+}

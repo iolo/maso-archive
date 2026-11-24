@@ -441,3 +441,7 @@ Restored all six sections, ten command tables, eight numbered figures and seven 
 ## C를 배우자(4) : C의 함수와 프로그램 구조, printed pages 26–38
 
 Restored the five sections, three numbered C programs, ten numbered diagrams and storage-class table in printed order. Scans 030, 025, 026, 027 and 028 supply folios 26–30. The return and precision examples preserve their printed syntax. The [article receipt](0002.json) records a match across 225 files in two independent exports.
+
+## Graphic transformation listings, printed pages 198–200
+
+Transcribed both Pascal programs in the graphic transformation lesson. MAT.PAS has 32 numbered lines, including a wrapped write statement. G2D.PAS has 275 numbered lines. The four sideways panels were read in their printed order, and their line ranges and source scans are recorded. The prose, equations, figures and two independent article builds remain. [Pascal listing receipt](0036-printed-pascal.json)
