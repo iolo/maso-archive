@@ -351,3 +351,7 @@ Verified 235 numbered entries from 461 through 705 and all 99 title-index refere
 ## 터보베이직 VS 퀵베이직, printed pages 208–217
 
 Transcribed the compiler comparison, its benchmark measurements, four result figures and all eleven listings. Joined both continued assembly listings across their page breaks. Checked the two 65,568-byte decreases in free local memory and the matching 30,068-byte executable sizes against the printed results. The [article receipt](0036.json) records a match across 285 files in two independent exports.
+
+## BYTE software house and LIFE PC/16+ computers, printed page 33
+
+Preserved the BYTE opening announcement and the LIFE PC/16+ XT and AT comparison, including the printed capacities, monitor specifications and contacts. [Transcription receipt](unlisted-033.json)
