@@ -39,3 +39,7 @@ Transcribed the drawing for 111 readers, including its deadline and twelve prize
 ## 디버깅 룸·게시판, printed page 188
 
 Transcribed the errata and bulletin, including the two-line correction to CONVERT.PRO in the November 1987 여우꼬리 article. Verified the correction download against the printed replacement. The [article receipt](0017.json) records a match across 65 files in two independent exports.
+
+## CP/M용 터보 파스칼 3.0의 버그제거, printed page 109
+
+Restored the signed MOD examples, Z80 routines and both nine-byte sequences. Verified their listing download and kept the contributor invitation separate. The [article receipt](0006.json) records a match across 77 files in two independent exports.

@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-12/packages/whole-issue/0006.json",
+    "sha256": "0c3da5b15c0676b066705ec94e3ce023abfb08e6059a803803a95cb60071581e",
+    "bytes": 16742
+  },
+  "title": "CP/M용 터보 파스칼 3.0의 버그제거",
+  "toc_entry_id": "maso-1987-12-toc-0006",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0006/map.json",
+    "sha256": "587f76f51730026ad3f50161c65edd7173029105cfdb0c025926a39e4bf41625",
+    "bytes": 6807
+  },
+  "reading": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0006/reading.json",
+    "sha256": "5b997570f1868635e83e9d70b66419531dc1a87c0f719348e13d2211566ec890",
+    "bytes": 6430
+  },
+  "native_manifest_sha256": "05ecdf0756f6303dbbb785d368e3ecb553237ba8d73606f3fccb0c703dbddb3a",
+  "independent_matching_files": 77,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "6e1973b09130b2f33fe8e13ef5d29045af6076e0b9038cfa5f5e88b047d6d028",
+    "bytes": 521
+  }
+}
