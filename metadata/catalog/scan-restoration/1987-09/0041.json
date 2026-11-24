@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-09/packages/whole-issue/0041.json",
+    "sha256": "4489f0225e5e78787c0b069ce122234d04e0d25f5f5f4e9c1e9f7eb87e2db904",
+    "bytes": 31997
+  },
+  "title": "복덕방",
+  "toc_entry_id": "maso-1987-09-toc-0041",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0041/map.json",
+    "sha256": "49ac4a7a2bc573055662385609518e420c343127626f633aa10b3fca968197de",
+    "bytes": 16376
+  },
+  "reading": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0041/reading.json",
+    "sha256": "7cc784aca8fe5477ded55ff7eb0598a7464dcb313deca8d0a285c86cafb12b2c",
+    "bytes": 25309
+  },
+  "native_manifest_sha256": "5774cc3600e417e57738d9ef65a47a83cf928f4fcca00987d275d62855259be5",
+  "independent_matching_files": 140
+}
