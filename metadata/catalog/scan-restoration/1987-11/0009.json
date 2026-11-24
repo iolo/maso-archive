@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-11/packages/whole-issue/0009.json",
+    "sha256": "c1d5f11e1aff9577d0d76c5c1ea027e0bd3741b35e1300b17fd6d5cb6fda5594",
+    "bytes": 45700
+  },
+  "title": "읽을거리 : 프린터 신기술",
+  "toc_entry_id": "maso-1987-11-toc-0009",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-11/restoration/whole-issue/articles/0009/map.json",
+    "sha256": "7fd646696be84fc54535b88e4245472cbd943f85ac98d6932b01d3c30ad98f24",
+    "bytes": 28168
+  },
+  "reading": {
+    "path": "archive/scans/1987-11/restoration/whole-issue/articles/0009/reading.json",
+    "sha256": "9c8e382c699c680f54e28fceb04456d18a0675ba7678d4beeb544cd9ad51d9ba",
+    "bytes": 66033
+  },
+  "native_manifest_sha256": "b9d5b084073dc551b49eb5f1e0f5165bd0394553ba016abdc531985f73b79f86",
+  "independent_matching_files": 198
+}
