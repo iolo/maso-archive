@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-09/packages/whole-issue/0017.json",
+    "sha256": "608079ff65da09ce9ff788e127a44e171eb5ad60e9dce9db1ffa4d901edecf0b",
+    "bytes": 14729
+  },
+  "title": "60K CP/M용 램디스크",
+  "toc_entry_id": "maso-1987-09-toc-0017",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0017/map.json",
+    "sha256": "cb3932cfcf981e3aed8aadc470c9b5fdab24fd9bdec27f51dccc06bf0c709e2d",
+    "bytes": 9299
+  },
+  "reading": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0017/reading.json",
+    "sha256": "11e5beeaf68b075613cc64e48284b9152bf1978d2f164360142d893c93158359",
+    "bytes": 13520
+  },
+  "native_manifest_sha256": "772faf206eea95c2aadb883c6bc87dacee94875870d8a4cfb59d3f7d647ccca3",
+  "independent_matching_files": 65,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "1c7438de4c67ca27a3f6da7669abcc7096567027712bf219700ad4fe542ad539",
+    "bytes": 763
+  }
+}

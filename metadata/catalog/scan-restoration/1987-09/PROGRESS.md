@@ -97,3 +97,7 @@ Restored the seven reviews and cover images, including the printed credits, publ
 ## Publisher contact notices, printed pages 139 and 213
 
 Both notices give the old Yeouido and new Seocho addresses, the September 5 cutoff and the continuing validity of the postal box and giro details. Each printed occurrence has its own page reference and text regions. [Page 139](unlisted-139.json) · [Page 213](unlisted-213.json)
+
+## 60K CP/M용 램디스크, printed pages 138–139
+
+Restored the 60K CP/M RAM-disk amendments and the 21-line BASIC download. All 16 literal POKE operands agree with the corresponding bytes in table 3. All 15 addresses shared by tables 2 and 4 agree after the printed offset. The author reports testing limitations for 44K CP/M. The [article receipt](0017.json) records a match across 65 files in two independent exports.
