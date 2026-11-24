@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-09/packages/whole-issue/0006.json",
+    "sha256": "61141606164a8b69eee4eb5d7d3de679fd65a73515156df27005227c59752a7f",
+    "bytes": 45997
+  },
+  "title": "C를 배우자(6) : 스트럭쳐와 유니온",
+  "toc_entry_id": "maso-1987-09-toc-0006",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0006/map.json",
+    "sha256": "fb094ccf91e002fa51dba5262912e498da409c1e5e63efb8a7fb9522e1231dd4",
+    "bytes": 29822
+  },
+  "reading": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0006/reading.json",
+    "sha256": "4e7698b11a7567c00f9f2d500b697ef75f29a3475509059c3facfb44c08dca53",
+    "bytes": 109437
+  },
+  "native_manifest_sha256": "f377a8e62d6cac099becf8614d02c3faa83a8cd322f5c021ac30ff0dcea125a6",
+  "independent_matching_files": 186,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "8bacc66aff313e335aad2837f499d4f2040ade70f87ed17126dea592066768df",
+    "bytes": 3784
+  }
+}

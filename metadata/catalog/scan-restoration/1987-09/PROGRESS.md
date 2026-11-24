@@ -259,3 +259,7 @@ Restored the Apple utility guide and its publisher’s version note, which disti
 ## WATFOR-77, printed pages 190–196
 
 Restored the WATFOR-77 review, all thirteen debugger commands and nine language topics. The three calls to SQR agree with the printed trace and its three output pairs. Both parts of the original demonstration and the literal RAED input example are preserved. The [article receipt](0023.json) records a match across 233 files in two independent exports.
+
+## C를 배우자(6) : 스트럭쳐와 유니온, printed pages 36–48
+
+Transcribed the pointer, structure and union lesson, nine diagrams and all three C listings. Checked the 24-byte record, the 2,160 unused bytes in the array example and every branch of the ten-node tree in figures 6 and 8. The field assignment and the inconsistent input function names remain as printed. The [article receipt](0006.json) records a match across 186 files in two independent exports.
