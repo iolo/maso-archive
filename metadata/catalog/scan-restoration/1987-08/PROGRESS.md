@@ -403,3 +403,7 @@ Read the publisher’s statement, shareholder panel and Yeouido office contact. 
 ## Information Age publications, left page, printed page 98
 
 Read the left half of the spread, including the three magazine profiles and their cover captions. [Transcription receipt](unlisted-098.json)
+
+## Information Age books and software, right page, printed page 99
+
+Transcribed the right-hand page of the publisher spread, including book titles, the one-line contest and the subscription details. [Transcription receipt](unlisted-099.json)
