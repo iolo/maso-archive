@@ -115,3 +115,7 @@ Restored both MSX BASIC programs for Hangul in Turbo Pascal and the assembler. V
 ## MSX용 어셈블러의 활용, printed pages 140–143
 
 Restored all six listings and the source-record diagram. All 41 printed row sums agree across the three dumps (192, 32 and 103 bytes). The separate MX-80 change list has 17 address groups. The prose gives conflicting destination ranges, both retained in the transcription. The [article receipt](0018.json) records a match across 122 files in two independent exports.
+
+## Editorial afterword and advertiser index, printed page 240
+
+Transcribed the six signed pieces and all 47 advertiser entries. The index cites advertisements on pages 97 and 195, where the supplied scans instead show the Gates interview and WATFOR-77 lesson. Both printed references are preserved for review. [Afterword and index receipt](unlisted-240.json)
