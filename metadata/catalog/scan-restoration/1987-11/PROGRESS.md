@@ -419,3 +419,7 @@ Restored the linked-list lesson, eight numbered diagrams, node-field labels and 
 ## 비글 컴파일러, printed pages 44–54
 
 Restored the Beagle Compiler review, eight worked examples, six listings, three figures, the timing comparison and all 121 consecutive jump vectors. Five Applesoft listings tokenize. The article is partial because page 54 clips part of the relational operator description and page 50 prints TXT in the assembly routine. Both are linked to their scans for review. The [article receipt](0004.json) records a match across 328 files in two independent exports.
+
+## 특집1 : 한글표준안 코드에 대해서, printed pages 65–79 and 136
+
+Read all five sections, the figures, the 17-topic comparison and nine code charts. All 19 printed syllables in table II-4 match both EUC-KR decoding and decomposition through II-6. Enumerating 2,350 syllables also confirms the five missing intermediate forms discussed on page 73. The article preserves the reversed table references on 70 and the distinct font estimates on 72 and 78. The [article receipt](0033.json) records a match across 297 files in two independent exports.

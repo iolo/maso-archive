@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-11/packages/whole-issue/0033.json",
+    "sha256": "1a8b37dc85fb09d198e50169ee41bfec95ef6b477f9825ce2a617b0276c9deb2",
+    "bytes": 73172
+  },
+  "title": "특집1 : 한글표준안 코드에 대해서",
+  "toc_entry_id": "maso-1987-11-toc-0033",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-11/restoration/whole-issue/articles/0033/map.json",
+    "sha256": "686517dcbe70e69006a2824e572b4b49d54b3af84522222b4e98b228866668d0",
+    "bytes": 46527
+  },
+  "reading": {
+    "path": "archive/scans/1987-11/restoration/whole-issue/articles/0033/reading.json",
+    "sha256": "00c1ada09c2e8af761672bf233a02bd57481250609ac14737ce2feeaabaa5626",
+    "bytes": 183695
+  },
+  "native_manifest_sha256": "91a644ab35e20df61b0661b0453ebade9a5ff50552210cd48171bc7244a5318a",
+  "independent_matching_files": 297
+}
