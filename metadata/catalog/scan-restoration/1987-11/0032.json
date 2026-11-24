@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-11/packages/whole-issue/0032.json",
+    "sha256": "3445da0f8123b47cc96203915d7d008df3b6829a0da4088a0123300e8d1e7cce",
+    "bytes": 72946
+  },
+  "title": "터보 파스칼 지원 시스템",
+  "toc_entry_id": "maso-1987-11-toc-0032",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-11/restoration/whole-issue/articles/0032/map.json",
+    "sha256": "c43d551e25eac5bae17c4d8edf76104ebaa65c8edffe22037cf26218ebca44f7",
+    "bytes": 38229
+  },
+  "reading": {
+    "path": "archive/scans/1987-11/restoration/whole-issue/articles/0032/reading.json",
+    "sha256": "ae1834321c65ca9972dbf14501944b92c618a77cee2c5dc6b888470c57eaee65",
+    "bytes": 156034
+  },
+  "native_manifest_sha256": "f1dcf64d58fb4df1f86590d151a4266d271e1cd6d68899bf735986511f8c2d70",
+  "independent_matching_files": 288,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "0e92482b981dd87ca29dc291d546938042e136387e0c49c053ed27c1a1590057",
+    "bytes": 52005
+  }
+}

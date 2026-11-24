@@ -439,3 +439,7 @@ Restored the menu examples, three Turbo Toolbox deletion excerpts, 95 chart rows
 ## November 1987 supplementary page accounting
 
 Matched 53 standalone folios to their reviewed readings and recorded seven relationships between facing pages or form sides. Another 20 folios contain both article and supplementary material. All 73 folios have a source-linked reading, including the printed contents. [Disposition receipt](unlisted-dispositions.json)
+
+## 터보 파스칼 지원 시스템, printed pages 212–229
+
+Restored the five Pascal listings and the FillVRAM example across 18 folios. The original font writer produced a 2,048-byte font equal to an independent reconstruction from the 1,432 printed bytes. Both applications passed a host syntax and type check with substitutions for MSX hardware. Native graphics and I/O execution remain unverified. The [article receipt](0032.json) records a match across 288 files in two independent exports.
