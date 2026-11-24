@@ -435,3 +435,7 @@ Checked the publisher’s advertisement for 컴퓨터와 우리 생활, includin
 ## 개업안내, printed page 134
 
 The Digitech opening notice includes its services, office map, address and telephone number. [Transcription receipt](unlisted-134.json)
+
+## 크라운版 IBM PC 베스트셀러, printed page 177
+
+Checked all twelve catalog panels against August, including the 414-page dBASE III PLUS entry, the repeated lines in two descriptions and the printed price unit on the Turbo Pascal manual. [Transcription receipt](unlisted-177.json)
