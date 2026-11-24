@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-08/packages/whole-issue/0048.json",
+    "sha256": "9bdc36abe688298bc39214fe02d0aef05e5cd35aee1eddfc1fa6ef95ad76ecaa",
+    "bytes": 6153
+  },
+  "title": "필자들이 펴낸 책 세권",
+  "toc_entry_id": "maso-1987-08-toc-0048",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0048/map.json",
+    "sha256": "3ce6edeeccd0ae4ae78605937b065c93c07c3be5991946b1200148cedbe87446",
+    "bytes": 4325
+  },
+  "reading": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0048/reading.json",
+    "sha256": "c895051ef362d358085500f221bf21ef7f859d1eb0b10c66746d77e3c28ce3a5",
+    "bytes": 8009
+  },
+  "native_manifest_sha256": "d750d09f1b7e11ab1065dbb5885b1d0bd62a5c1c296ad05a8a64820328a00857",
+  "independent_matching_files": 29
+}

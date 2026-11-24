@@ -35,3 +35,7 @@ Reviewed all 242 supplied numbered scans and verified their reference hashes. Lo
 ## 윤석민의 컴퓨터 만화, printed pages 92 and 198–201
 
 Restored the introduction, the three-panel computer-shop strip and all four numbered mosquito cartoons. The signature and numbered captions identify the panels embedded in two other articles. The [article receipt](0051.json) records a match across 23 files in two independent exports.
+
+## 필자들이 펴낸 책 세권, printed page 56
+
+Transcribed the three columns beneath the Apple interpreter lesson. The article reviews two books from Apple enthusiasts and an IBM PC BASIC book by 이기성. The [article receipt](0048.json) records a match across 29 files in two independent exports.
