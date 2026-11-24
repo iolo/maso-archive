@@ -279,3 +279,7 @@ Restored the CP/M disk editor, its 128-byte sample sector, command chart, two fl
 ## 자료구조와 알고리즘(2) : 스택과 전자계산기, printed pages 50–64
 
 Restored the stack routines and all 387 numbered lines of the Pascal calculator across seven panels. Checked all thirteen numbered figures, the precedence table, the two-state diagram and the page 61 boundary with the debugger cartoon. The article is partial because the lead promises a BASIC conversion that could not be located. Figure 5 assigns TEND the value 19 while the listing assigns it 20. Both are preserved. The [article receipt](0008.json) records a match across 216 files in two independent exports.
+
+## 비트 이미지 모드의 활용, printed pages 208–216
+
+Restored all thirteen figures, the printer-mode command table and eight BASIC, monitor and assembler listings. The BASIC DATA transcriptions agree with the corresponding 11- and 14-byte monitor routines. The two pin tests and GR hardcopy yield contiguous object listings of 214, 230 and 156 bytes. Checked their control tables, pin-test data and the 560-dot GR line width. The office moving notice below Figure 13 on page 213 has separate evidence. The [article receipt](0026.json) records a match across 171 files in two independent exports.

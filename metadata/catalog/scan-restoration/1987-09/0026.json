@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-09/packages/whole-issue/0026.json",
+    "sha256": "d009b5c53f8ada109d1820870459c9441d1aa3664d6793953063e349556c169c",
+    "bytes": 38977
+  },
+  "title": "비트 이미지 모드의 활용",
+  "toc_entry_id": "maso-1987-09-toc-0026",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0026/map.json",
+    "sha256": "d70bac3732c0cff844bc90e0e20fe807c51581ff3b31e6708a269c1663d9d60c",
+    "bytes": 30811
+  },
+  "reading": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0026/reading.json",
+    "sha256": "160eabf9213d56050ac898e63d80e2844f63366e9567f388f85750939689e714",
+    "bytes": 75820
+  },
+  "native_manifest_sha256": "7590311705c79722c6d9d0998f20ad9fd5e515ab5aad5745aa14dfe2bc635403",
+  "independent_matching_files": 171,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "d5e15a7fdd75bcc5176c635eff9f5fb309be717f33ce6e3df3404ba3961e5a2b",
+    "bytes": 17607
+  }
+}
