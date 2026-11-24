@@ -387,3 +387,7 @@ Restored Harim Electronics’ wholesale offer, hiring notice and service and dea
 ## BANNER, printed pages 198–199
 
 Transcribed the printer article, both illustrated examples and all 150 numbered rows of BANNER.PAS directly from the two scans. The [article receipt](0022.json) records a match across 47 files in two independent exports.
+
+## 복덕방, printed pages 177–179
+
+Restored the classified notices and the two-column secondhand price guide, with the advertisements on pages 178 and 179 accounted for separately. The [article receipt](0014.json) records a match across 68 files in two independent exports.
