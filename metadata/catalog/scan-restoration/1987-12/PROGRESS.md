@@ -275,3 +275,7 @@ Restored the TURBO-XT offer, Saturday user club notice and all eight EE SYSTEM s
 ## 전자계산기 공학과, printed pages 126–127
 
 Restored the computer engineering column, including the readers’ corrections and the four-year, two-semester curriculum table. The [article receipt](0036.json) records a match across 44 files in two independent exports.
+
+## 신간안내, printed pages 173–174
+
+Restored seven book notices with their covers, bibliographic details and Korean reviews. The [article receipt](0013.json) records a match across 79 files in two independent exports.
