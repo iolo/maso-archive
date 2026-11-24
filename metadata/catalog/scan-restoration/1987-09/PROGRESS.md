@@ -81,3 +81,7 @@ Restored the four-page Macintosh feature, its three hardware photographs and bot
 ## SOFTWINK correspondence-course advertisement, printed page 90
 
 Restored the terms of both dBASE III Plus courses, including the six-week course at 20,000 won and the four-week course at 40,000 won with a library disk. [Advertisement receipt](unlisted-090.json)
+
+## 학원가에 불어온 패키지 바람, printed pages 88–90
+
+Restored the survey of business-software classes, the newspaper clippings and all nine school entries in the regional course table. The report compares class sizes and fees, including the distinction between private schools and a 30-hour course for business users. The [article receipt](0051.json) records a match across 61 files in two independent exports.

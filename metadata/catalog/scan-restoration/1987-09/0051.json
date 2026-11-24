@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-09/packages/whole-issue/0051.json",
+    "sha256": "14b743ac626f5bf3f2174d0ca838b278c5dd96907d875e610f50e16386732aab",
+    "bytes": 14476
+  },
+  "title": "학원가에 불어온 패키지 바람",
+  "toc_entry_id": "maso-1987-09-toc-0051",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0051/map.json",
+    "sha256": "3cf81a20fa5d8d19faa7611088dc4dc7133e67e0fb6a6e4d24285898331789d7",
+    "bytes": 8490
+  },
+  "reading": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0051/reading.json",
+    "sha256": "d558a64dbcf7e695ac31ba74a9cbfd0183e16095a99240accd88bc2d94f612f7",
+    "bytes": 24440
+  },
+  "native_manifest_sha256": "b147aafa33176d45ef657e2ed2a1d519f8d5f465383a0d94402f404082431f38",
+  "independent_matching_files": 61
+}
