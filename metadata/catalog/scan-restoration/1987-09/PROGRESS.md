@@ -299,3 +299,7 @@ Checked all 46 numbered pages outside listed articles against their contents or 
 ## BIOS 사전, printed pages 116–128
 
 Restored all 591 BIOS dictionary entries, all eleven listings, the map and the flowchart. The 473-line BASIC-mode and 449-line DOS-mode assembly sources reproduce every one of the 616 and 632 published bytes, respectively. All 156 printed row checksums agree. The article is partial because INPUT.BAS refers to lines missing in print and omits the label-writing step. The [article receipt](0013.json) records a match across 256 files in two independent exports.
+
+## September 1987 volume assembly
+
+Matched the 56 contents entries to 43 article packages and 13 section headings. The reading sequence covers all 244 numbered pages and four cover faces. Of the numbered pages, 198 belong to listed articles. The printed contents and 64 supplementary transcriptions account for the other 46 pages and additional material on 19 shared pages. The [assembly receipt](volume-assembly.json) records the source classifications and the files used to assemble the volume.
