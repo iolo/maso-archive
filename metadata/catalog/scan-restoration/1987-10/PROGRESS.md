@@ -215,3 +215,7 @@ Restored the four state and flow diagrams and all three simulation listings. The
 ## Supplementary page coverage, October 1987
 
 Restored the remaining advertisements and catalogs on pages 80–81, 157 and 233–237. The October subscription table has eight revised overseas prices. The two-page disk catalog retains its Apple, CP/M, MSX and IBM-PC columns. Checked all 639 mapped regions across the 68 separate page records against their source pins and coordinates. The contents page and reader notice account for the other two pages in the survey. [Supplementary coverage receipt](supplementary-coverage.json) · [Subscription rates](unlisted-235.json) · [Disk catalog, first page](unlisted-236.json) · [Disk catalog, second page](unlisted-237.json)
+
+## 키보드를 대신한다, printed pages 94–99
+
+Restored the five device sections and the text embedded in their numbered diagrams, including all four mouse variants, three tablet panels and two touchscreen panels. The page 96 optical mouse pad label ends mid-word in print. The closing cartoon remains attached to page 99. The [article receipt](0058.json) records a match across 142 files in two independent exports.

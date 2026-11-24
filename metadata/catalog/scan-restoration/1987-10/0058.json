@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-10/packages/whole-issue/0058.json",
+    "sha256": "38ae2a62ebf995cbd48de0564e031216abb04f30a1f59b30fd8cae2be9d369fb",
+    "bytes": 30019
+  },
+  "title": "키보드를 대신한다",
+  "toc_entry_id": "maso-1987-10-toc-0058",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0058/map.json",
+    "sha256": "8f26b611bfcb0c5482e127cfd69912f77168720df7762b16d67680c0102f1563",
+    "bytes": 25295
+  },
+  "reading": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0058/reading.json",
+    "sha256": "ef768be3f9c1bfb6d5ce366f18280d1ba45af1fd07ab25089c2bc4f69a4f9ebb",
+    "bytes": 52707
+  },
+  "native_manifest_sha256": "ce2f56f8a7b87b63a2433c3b097591157ffd71997830b287dfb8a4ea2daae7b1",
+  "independent_matching_files": 142
+}
