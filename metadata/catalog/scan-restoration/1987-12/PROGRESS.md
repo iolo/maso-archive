@@ -19,3 +19,7 @@ Located bodies for 34 articles and surviving references for the questionnaire, S
 ## 세운상가 배치도 버전 4.0, contents page 9
 
 Preserved the printed title and page 131 reference. The donor notes identify its missing scan span. The [article receipt](0043.json) records a match across 12 files in two independent exports.
+
+## 한글·한자 표준코드표, contents page 9
+
+Preserved the printed title, page 129 reference and cover corroboration. The character table falls inside the missing span. The [article receipt](0044.json) records a match across 12 files in two independent exports.

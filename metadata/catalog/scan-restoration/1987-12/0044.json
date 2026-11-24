@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-12/packages/whole-issue/0044.json",
+    "sha256": "04b6671e0d5c8b710708703f70edaf61c39c56a9720c514b925ee6bc08ee7e05",
+    "bytes": 2605
+  },
+  "title": "한글·한자 표준코드표",
+  "toc_entry_id": "maso-1987-12-toc-0044",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0044/map.json",
+    "sha256": "a2b85c9e426dfd6258f61bf2e108c181e8a00bf3cca8d08380b1a7e0ed04f9c4",
+    "bytes": 2045
+  },
+  "reading": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0044/reading.json",
+    "sha256": "dd57f7c90f11e20a681b9cf7b29d37550359042bbf94f063b5b7825f224960ed",
+    "bytes": 564
+  },
+  "native_manifest_sha256": "78092942bc4f9858bb51918cb6063e4f36f57208106bbe8577a60b245b48e616",
+  "independent_matching_files": 12
+}
