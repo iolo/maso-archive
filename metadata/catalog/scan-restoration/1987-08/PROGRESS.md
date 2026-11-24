@@ -179,3 +179,7 @@ Restored the six-week course, fees, enrollment address and curriculum, including
 ## 애독자광장, printed pages 166–168
 
 The three signed letters and editorial replies include the two illustrated indexing methods. The book notice at the foot of page 168 belongs to the letters department. The adjacent computer advertisement has a separate record. The [article receipt](0025.json) records a match across 87 files in two independent exports.
+
+## QA, printed pages 169–171
+
+All seven reader questions and editorial answers are present. The last answer retains all 17 numbered steps for assembling a MAD80 project from three source files. Its final step ends above the independent course advertisement. The [article receipt](0026.json) records a match across 112 files in two independent exports.
