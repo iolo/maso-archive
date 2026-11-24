@@ -153,3 +153,7 @@ Restored the DOS disk-preparation article, sample batch file and the listing cap
 ## 정보시대의 책 · MS-DOS의 해설서, page 120
 
 Read the book advertisement below the disk-utility article, including the handbook cover, price, credits and publisher’s ordering details. The [supplementary receipt](unlisted-120.json) pins the transcription and original scan.
+
+## 해외뉴스, pages 152–154
+
+Restored all nine overseas news reports across the market, hardware and software sections, including the PS/2 disk formats, Hyundai Byturbo PC configurations and Microsoft compiler announcements. The [article receipt](0025.json) records a match across 145 files in two independent exports.
