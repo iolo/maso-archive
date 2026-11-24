@@ -159,3 +159,7 @@ Read the shareholder list and replaced the former Yeouido office with the Seocho
 ## Supplementary material on page 232
 
 Checked the left half of the spread and its three magazine descriptions against the November print. [Page receipt](unlisted-232.json)
+
+## Supplementary material on page 233
+
+Checked the second half of the spread, software promotion and updated subscription contact. [Page receipt](unlisted-233.json)
