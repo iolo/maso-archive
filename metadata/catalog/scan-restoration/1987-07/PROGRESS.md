@@ -345,3 +345,7 @@ Read the twelve-week correspondence-course table and the Daegu bookshop advertis
 ## 방학! 사은품 증정 할인가격 분할판매, page 144
 
 Checked the July summer-sale prices, the no-card installment terms, Apple and XT model lists, MSX bundle, CRT filter coupon and location map. The [supplementary receipt](unlisted-144.json) pins the transcription and original scan.
+
+## 대우전자 컴퓨터 전시장 이전안내, page 201
+
+Restored the Daewoo showroom notice, including the exhibit list, map and both telephone changes announced for August 6. The [supplementary receipt](unlisted-201.json) pins the transcription and original scan.
