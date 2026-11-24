@@ -383,3 +383,7 @@ Restored both computer specification tables, with AT and XT prices of 2,200,000 
 ## Supplementary material on page 231
 
 Restored Harim Electronics’ wholesale offer, hiring notice and service and dealer directory. The small dealer text and telephone digits remain available in the scan for review. [Page receipt](unlisted-231.json)
+
+## BANNER, printed pages 198–199
+
+Transcribed the printer article, both illustrated examples and all 150 numbered rows of BANNER.PAS directly from the two scans. The [article receipt](0022.json) records a match across 47 files in two independent exports.

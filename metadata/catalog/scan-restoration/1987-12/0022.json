@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-12/packages/whole-issue/0022.json",
+    "sha256": "0a69bb1374d4fc133009ccfe51daa7a15ed73d6c1abbfdb00d9f03a04573d75d",
+    "bytes": 10324
+  },
+  "title": "BANNER",
+  "toc_entry_id": "maso-1987-12-toc-0022",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0022/map.json",
+    "sha256": "53aed7d8469bf1bc91bae367bb437653ea3c032bcc4a67a6320d52177761f22f",
+    "bytes": 5746
+  },
+  "reading": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0022/reading.json",
+    "sha256": "2450ae852afcb8c2709c44223216bd64222d04d5701d53ff594c3c239e6c236a",
+    "bytes": 16761
+  },
+  "native_manifest_sha256": "c555166d8965f960644475e63344d291d307af03b9e138c90becb2ea990b00a5",
+  "independent_matching_files": 47,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "38cde38719215332f15a64f691113ded05542d41f6d90718ae5582384b024737",
+    "bytes": 4638
+  }
+}
