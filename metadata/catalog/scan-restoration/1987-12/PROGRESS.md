@@ -291,3 +291,7 @@ Restored GoldStar’s new Mapo address, the November 18 move date and the depart
 ## Supplementary material on page 40
 
 Restored the QUE-XT/AT advertisement in the right-hand panel of the FABS article, including its six affiliated institutes. [Page receipt](unlisted-040.json)
+
+## Supplementary material on page 58
+
+Restored both BYTE Electronics panels below the payroll listing, including the separate Sewoon Plaza locations. [Page receipt](unlisted-058.json)
