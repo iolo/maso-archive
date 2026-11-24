@@ -67,3 +67,7 @@ Restored the six columns on phase-change and magneto-optic storage and the three
 ## 기계어로의 초대(12) : 기계어로 소리를 낸다, printed pages 34–35
 
 Restored the MSX SOUND and Z80 listings, both diagrams and the assembler sidebar. Independently compared the six PSG register/value pairs and end marker across BASIC DATA, printed object bytes and assembly DB operands. All 13 bytes agree. The [article receipt](0003.json) records a match across 59 files in two independent exports.
+
+## 정보지 안내, printed page 153
+
+Restored six periodical entries with contents, dates, publisher addresses and contact lines. The 정보산업 and Ednet entries span columns. The [article receipt](0021.json) records a match across 48 files in two independent exports.
