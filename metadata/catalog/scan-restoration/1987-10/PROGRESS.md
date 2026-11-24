@@ -163,3 +163,7 @@ Restored five news departments covering policy, events, industry, product releas
 ## 마이크로소프트의 빌 게이트, printed pages 88–92
 
 Restored the second Bill Gates interview installment, from his account of learning to read code through his closing answer about returning to programming. Both photographs and all five repeated portraits have page-specific geometry. The [article receipt](0057.json) records a match across 123 files in two independent exports.
+
+## Ten notices on shared pages
+
+Restored the BYTE shop announcement on 92, contributor invitations on 102 and 232, the robot contest on 106, back-volume order notices on 110 and 206, the publisher and Zemina panels on 123, the October 20 school opening on 135, and the relocation advertisements on 187 and 196. The Samsung advertisement preserves the mixed Hangul and Hanja text and all six change-of-address particulars. [Robot contest](unlisted-106.json) · [Zemina](unlisted-123.json) · [Samsung relocation](unlisted-196.json)
