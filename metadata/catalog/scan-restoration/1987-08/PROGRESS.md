@@ -191,3 +191,7 @@ Restored the computer covers, four disk-holder models, serial mouse specificatio
 ## OAS recruitment advertisement, printed page 150
 
 Restored the UNIX developer advertisement with COBOL and C requirements and the August 14 application deadline. [Transcription receipt](unlisted-150.json)
+
+## BYTE sales and repair shops and Brother Computer trade-in advertisements, printed page 173
+
+Checked the BYTE shop locations, installment term, all three Brother Computer trade-in percentages and the Smarterm software list. [Transcription receipt](unlisted-173.json)
