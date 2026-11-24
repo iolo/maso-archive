@@ -279,3 +279,7 @@ Transcribed the signed relocation announcement, move date and address. [Transcri
 ## 마이크로 소프트웨어를 정기구독하시려면 이렇게 하십시오, printed page 239
 
 Checked the domestic rates and all eight overseas amounts against the August table. The four annual overseas prices are 68,400, 80,400, 97,200 and 108,000 won. The directory retains the original regional headings and telephone numbers. [Transcription receipt](unlisted-239.json)
+
+## Editors’ afterword and advertiser index, printed page 240
+
+Transcribed all seven editors’ notes and the 45-entry advertiser index. The final signature is flagged for volunteer review. [Transcription receipt](unlisted-240.json)
