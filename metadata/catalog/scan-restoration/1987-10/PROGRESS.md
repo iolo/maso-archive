@@ -83,3 +83,7 @@ Restored both headlines across the gutter, the photograph, the Apple, MSX and IB
 ## Editorial and publisher pages 15, 16 and 240
 
 Restored the five-paragraph editor’s note, the publisher’s September 5 relocation notice and street map, all six signed afterwords and all 43 advertiser index rows. The relocation notice explains why the old Yeouido post office box and the new Seocho street address both appear on the October mailer. [Editor’s note](unlisted-015.json) · [Relocation notice](unlisted-016.json) · [Afterwords and advertiser index](unlisted-240.json)
+
+## 마이크로프로세서의 가문, printed pages 78–79
+
+Restored the three-column history, the color-coded processor family tree and all nine chip captions. Its final paragraph preserves the author’s 1987 forecast for 64-bit and parallel processors. The [article receipt](0056.json) records a match across 65 files in two independent exports.

@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-10/packages/whole-issue/0056.json",
+    "sha256": "4ddfed903ba5022db79daf395e7da1c46b066999f5f4a477db7efcbca41670c8",
+    "bytes": 14625
+  },
+  "title": "마이크로프로세서의 가문",
+  "toc_entry_id": "maso-1987-10-toc-0056",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0056/map.json",
+    "sha256": "b44b11a2a2a97b504d3a693e109c2c9b2e7d674c74044116977973b311c42be5",
+    "bytes": 8450
+  },
+  "reading": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0056/reading.json",
+    "sha256": "e0fca91c82b7971a7f4682c977d9fa202fc16948c500750082ff79a04d414214",
+    "bytes": 15461
+  },
+  "native_manifest_sha256": "59e9b1aef52c93e296a3c1475611fff79771fbba579dbde68007ab9c9e8c4d99",
+  "independent_matching_files": 65
+}
