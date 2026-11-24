@@ -59,3 +59,7 @@ Restored the August holiday report and the six shop updates that amend the July 
 ## 터보 C의 버그제거, printed page 100
 
 Transcribed both DEBUG sessions and their margin notes. The two sessions repair floating-point division in the early TCC and TC executables. The downloadable transcript matches the reviewed code blocks. The [article receipt](0050.json) records a match across 65 files in two independent exports.
+
+## 광 디스크, printed pages 84–85
+
+Restored the six columns on phase-change and magneto-optic storage and the three illustrated captions explaining writing, reading and erasure. The [article receipt](0044.json) records a match across 43 files in two independent exports.

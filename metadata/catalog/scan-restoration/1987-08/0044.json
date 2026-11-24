@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-08/packages/whole-issue/0044.json",
+    "sha256": "d5cefff015731c39a11d44affdc7f2ef617e5dcfffffffa054a2cb62d54688f3",
+    "bytes": 9283
+  },
+  "title": "광 디스크",
+  "toc_entry_id": "maso-1987-08-toc-0044",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0044/map.json",
+    "sha256": "88245b8360e9641409abe04837dfeba64f104464be245ac49b5af8656a02e2bc",
+    "bytes": 6487
+  },
+  "reading": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0044/reading.json",
+    "sha256": "209c9b57b662850f6b50b813e0324d48cf25e4e2606610af8683c0689acd7e0c",
+    "bytes": 22230
+  },
+  "native_manifest_sha256": "a9233bc587ee5b8884aaab937d681edb19c2d1aa591f42f329b63a54267ec7d9",
+  "independent_matching_files": 43
+}
