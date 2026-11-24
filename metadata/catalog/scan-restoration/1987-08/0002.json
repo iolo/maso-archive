@@ -1,0 +1,68 @@
+{
+  "article": {
+    "path": "archive/scans/1987-08/packages/whole-issue/0002.json",
+    "sha256": "4954817f46f7efba20133bcc0fc35147223d87969ad44df6accd3817e288c937",
+    "bytes": 52748
+  },
+  "title": "C를 배우자(5) : 포인터와 배열",
+  "toc_entry_id": "maso-1987-08-toc-0002",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0002/map.json",
+    "sha256": "9993331aa8a86c5d51a74fff58086020acc427afcc267ef4e39cf49efb1dc4a2",
+    "bytes": 31544
+  },
+  "reading": {
+    "path": "archive/scans/1987-08/restoration/whole-issue/articles/0002/reading.json",
+    "sha256": "e63ddf7d881c9f0c1affda7deef8f1af2a28db2582266e69f152733e6f0f0545",
+    "bytes": 117678
+  },
+  "native_manifest_sha256": "6727ddabcf01398a2e04cbc5898f9ba31ffc6d7185e2ce0da4a4a906428fdb2a",
+  "independent_matching_files": 218,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "b745d24f9ea58d944f34359bc68d401be8af9918400bec19eb8005c844d20d99",
+    "bytes": 3942
+  },
+  "source_checks": {
+    "figure_pages": [
+      21,
+      22,
+      22,
+      24,
+      24,
+      25,
+      30,
+      30,
+      31
+    ],
+    "program_pages": [
+      23,
+      26,
+      28,
+      31,
+      32
+    ],
+    "sort_initializers": [
+      12,
+      20,
+      4,
+      5,
+      34,
+      23,
+      11,
+      3,
+      2,
+      1
+    ],
+    "pointer_array_strings": [
+      "Soonhyang",
+      "Soonhee",
+      "Soonyoung",
+      "Soonil",
+      "Soonchul"
+    ],
+    "transcription_notes": "Compared the full prose across all thirteen pages, the nine numbered diagrams and five programs with the scans. Page 24 prints pn=c in the character-array example. On page 29 the puts example lacks a pointer increment and prints a lowercase o after the backslash. The two strlen examples mix upper and lower case. On page 32 a second mark above the separator following argv[2] in printf makes it appear to be a semicolon. Its else branch has the closing comment delimiter after puts. The final bullet prints argc[0]. Original forms are retained."
+  }
+}

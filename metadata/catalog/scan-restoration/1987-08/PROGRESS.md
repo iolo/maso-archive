@@ -445,3 +445,7 @@ The native scan on page 33 resolves the LIFE dealer label as 전시판매장. Th
 ## August 1987 supplementary page audit
 
 All 70 supplementary page transcriptions resolve to their surveyed source images. The audit checked 580 region bounds and source indices, each transcription digest and each reference image digest. Page 9 has its own contents record. Thirty-three of 43 article packages have verified exports. Ten article packages and the whole-volume assembly and verification remain. [Coverage receipt](supplementary-coverage.json)
+
+## C를 배우자(5) : 포인터와 배열, printed pages 20–32
+
+Transcribed the complete pointer and array lesson, including five C programs and nine diagrams. Checked the ten initial values in both sort programs and all five names in the pointer-array example. The comments, examples and unclear punctuation on page 32 retain their printed forms. The [article receipt](0002.json) records a match across 218 files in two independent exports.
