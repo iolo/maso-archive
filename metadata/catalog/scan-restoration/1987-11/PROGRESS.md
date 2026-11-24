@@ -395,3 +395,7 @@ Read the November SSM 88T and SSM 286 configurations, domestic sales announcemen
 ## Supplementary material on page 64
 
 Compared the BYTE artwork with the October version and read all three independent advertisements below it, including the QUE school locations and Auto Computer financing terms. [Page receipt](unlisted-064.json)
+
+## Supplementary material on page 80
+
+Read the Seun merchants’ relocation greeting and all 89 signatories with a source rectangle for each name, telephone number and supplied stall number. [Page receipt](unlisted-080.json)
