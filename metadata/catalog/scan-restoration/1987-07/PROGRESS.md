@@ -333,3 +333,7 @@ Transcribed 정찬용’s LIST analysis with the flowchart, three ROM subroutine
 ## 소프트웨어 하우스 탄생 · 명조체 한글카드, page 72
 
 Read the BYTE software-house opening above the Hosan card advertisement and checked the additional Hangul glyph and highlight claims in the July panel. The [supplementary receipt](unlisted-072.json) pins the transcription and original scan.
+
+## IBM-PC 유틸리티 디스크가 하나 더 나왔읍니다 · LIFE PC/16+ XT, AT, page 97
+
+Restored the publisher’s second-disk announcement with the July reference to page 61 and the separate LIFE XT/AT specification table. The [supplementary receipt](unlisted-097.json) pins the transcription and original scan.
