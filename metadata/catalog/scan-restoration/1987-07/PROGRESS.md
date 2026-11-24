@@ -173,3 +173,7 @@ Restored all 23 domestic news reports and the two tables. Checked the government
 ## 복덕방, pages 163–165
 
 Restored the classified advertisements for five equipment groups, their transaction terms and contacts, and the used-price guide. The two bordered brokerage advertisements have separate supplementary records. The [article receipt](0029.json) records a match across 268 files in two independent exports.
+
+## 과월호가 바닥나고 있읍니다, page 238
+
+Read the order notice beneath the ONERR continuation, including the cutoff date, the two earlier volumes carrying article indexes, the mailing address and both telephone ranges. The [supplementary receipt](unlisted-238.json) pins the transcription and original scan.
