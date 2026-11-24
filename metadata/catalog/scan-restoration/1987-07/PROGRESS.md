@@ -137,3 +137,7 @@ Restored all six exchanges and both program listings. The July Hangul loader mat
 ## 독자 여러분의 성원에 감사드립니다., page 170
 
 Read the prize notice from the upper right of page 170, including the pictured book and the two contributing columns. The [supplementary receipt](unlisted-170.json) pins the transcription and original scan.
+
+## 87년은 정보통신의 해, page 171
+
+Read the introductory announcement and all 17 scheduled entries across the five printed categories. Preserved the stated months and date ranges. The [supplementary receipt](unlisted-171.json) pins the transcription and original scan.
