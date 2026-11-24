@@ -19,3 +19,7 @@ Checked the previous answer, the entry count, the current question on floppy-dri
 ## 애독자 설문지, contents page 9, missing postcard at 175–176
 
 The contents identifies the reader questionnaire on 175. The source sequence and both donor notes confirm the two missing postcard faces. Its package is partial. The [article receipt](0029.json) records a match across 12 files in two independent exports.
+
+## Editorial on printed page 174
+
+Restored all three columns of 취재부의 설문지, the editorial beneath the quiz. The editors explain their response to reader feedback and the move to a deadline on the twentieth. [Editorial transcription receipt](unlisted-174.json)
