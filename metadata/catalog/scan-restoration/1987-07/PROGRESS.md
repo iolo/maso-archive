@@ -293,3 +293,7 @@ Transcribed the upper business-software and hardware price table and the lower A
 ## IBM-PC 유틸리티 디스크가 하나 더 나왔습니다., page 61
 
 Checked both columns of the two-disk directory and their program names and references against this July impression. The [supplementary receipt](unlisted-061.json) pins the transcription and original scan.
+
+## 첨단시대를 주도하는 성안당 발행 컴퓨터도서안내, page 156
+
+Verified the three columns of book descriptions and the publisher’s mail order information on this July page. The [supplementary receipt](unlisted-156.json) pins the transcription and original scan.
