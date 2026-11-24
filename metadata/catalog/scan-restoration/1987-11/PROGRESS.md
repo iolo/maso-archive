@@ -331,3 +331,7 @@ Read the order instructions and address under the AT specifications. The publish
 ## 보급형의 저가격 PC현황, printed pages 90–96
 
 Read the low-cost PC survey and both comparison tables. The cell ledger links all 345 product values on pages 93–96 to the reference pages. The TG-286 table ends one price description mid-line, and the national PC clock speeds differ between the prose and the XT comparison. The [article receipt](0008.json) records a match across 156 files in two independent exports.
+
+## Supplementary material on page 42
+
+Read the contributor invitation and printed return terms below the linked-list article. [Page receipt](unlisted-042.json)
