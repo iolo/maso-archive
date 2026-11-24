@@ -2,6 +2,10 @@
 
 Updated 2026-11-24. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
+## September 1987 scan volume
+
+Restoration is in progress. The September inventory covers 244 numbered scans, four cover faces and 56 catalog entries. [September restoration log](metadata/catalog/scan-restoration/1987-09/PROGRESS.md)
+
 ## August 1987 scan volume
 
 Cover-to-cover restoration of the supplied August 1987 volume is complete. All 242 numbered scans and four cover faces appear in reading order. The 57 contents entries resolve to 43 articles and 14 section headings. Thirty-eight articles are readable and five are partial. The donor reported the questionnaire postcard on pages 175–176 torn out. Its contents entry and the notice on page 174 survive. [August restoration log](metadata/catalog/scan-restoration/1987-08/PROGRESS.md)

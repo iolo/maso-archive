@@ -1,0 +1,22 @@
+{
+  "volume": "1987-09",
+  "source_set": {
+    "path": "archive/scans/1987-09/restoration/input-qualification-01/source-set.json",
+    "sha256": "c7f01c7d328b3c1ba4ae11a5525d3eebb750439137fce279fbb12528f58c1714",
+    "bytes": 133304
+  },
+  "queue": {
+    "path": "archive/scans/1987-09/restoration/input-qualification-01/queue.jsonl",
+    "sha256": "26a9e25846e88292653574cce3815444dc43c57126650c7faadb1c78116ad49b",
+    "bytes": 51380
+  },
+  "reference_images_checked": 248,
+  "ordered_sources": 248,
+  "numbered_source_images": 244,
+  "cover_faces": 4,
+  "extras_outside_sequence": [],
+  "toc_identities": 56,
+  "missing_source_filename_numbers": [],
+  "donor_notes": [],
+  "review": "All 244 numbered scans occur once in the reviewed sequence. The four cover faces occupy the first two and last two positions. No donor note accompanies this volume."
+}
