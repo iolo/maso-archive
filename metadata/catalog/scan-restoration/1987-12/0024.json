@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-12/packages/whole-issue/0024.json",
+    "sha256": "f6df3b37bd0c68d736f85ddc24a710e4e419e11af2e893717b4f703b6d42666e",
+    "bytes": 16902
+  },
+  "title": "문어발의 개선",
+  "toc_entry_id": "maso-1987-12-toc-0024",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0024/map.json",
+    "sha256": "4dab4c8225b03b9d990e7481a9321b2c6526c06f2aacb029f023629cf301e8d7",
+    "bytes": 8267
+  },
+  "reading": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0024/reading.json",
+    "sha256": "968053e9ef3aebe939ee0c611cebff026c4de3a4377f9d47edc01c1f1e0b4545",
+    "bytes": 36165
+  },
+  "native_manifest_sha256": "04d379e16213738e330fc755beb1347e5591c0a8a3a167349e3f3b428ae161ab",
+  "independent_matching_files": 69,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "e5d01dd41365b36e60108aa91fc0ee3f474a7cc412fe7af18aad34bba5b6e321",
+    "bytes": 11450
+  }
+}

@@ -407,3 +407,7 @@ Checked the contents transcription and all 69 supplementary page records against
 ## 유명한 프로그래머를 만났습니다(3) : 로터스 1-2-3의 조나단 새쉬, printed pages 110–115
 
 Restored the Jonathan Sachs interview, including the introduction, six portrait panels and the question and answer that closes above the page 115 advertisement. The [article receipt](0033.json) records a match across 74 files in two independent exports.
+
+## 문어발의 개선, printed pages 156–159
+
+Restored the revised Hangul translator, all 96 conversion-table rows, and the entire 299-row December C listing. Compared the revised routines with the November printing. The [article receipt](0024.json) records a match across 69 files in two independent exports.
