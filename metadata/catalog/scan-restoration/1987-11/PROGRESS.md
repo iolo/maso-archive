@@ -151,3 +151,7 @@ Restored the Life Computer advertisement and its XT-Turbo and AT specification t
 ## Supplementary material on page 155
 
 Checked the two qualifications, eligibility, taped lessons and all three course schedules. [Page receipt](unlisted-155.json)
+
+## Supplementary material on page 231
+
+Read the shareholder list and replaced the former Yeouido office with the Seocho address and November telephone number. [Page receipt](unlisted-231.json)
