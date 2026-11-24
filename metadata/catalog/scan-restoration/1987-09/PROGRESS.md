@@ -203,3 +203,7 @@ Restored all 39 boxed reader notices, the submission instructions and the used-e
 ## KDS advertisements, printed pages 162–163
 
 Transcribed the two advertisements beside the classifieds. Preserved the different printed room numbers, 1005 on [page 162](unlisted-162.json) and 505 on [page 163](unlisted-163.json). Two faint map labels on page 163 remain open for volunteer review.
+
+## 애독자광장, printed pages 164–165
+
+Restored the three signed letters and replies about finding articles, translating computer terminology and teaching algorithms. The two-page exchange about Apple and IBM PS/2 retains its printed reading order. The [article receipt](0042.json) records a match across 68 files in two independent exports.
