@@ -315,3 +315,7 @@ Restored the eighth Samsung software contest notice, its December 21 to February
 ## Supplementary material on page 108
 
 Restored the SAM KOREA opening notice below the RAM disk dump, including the PC-2000, PC-2100 and PC-2200 announcements. [Page receipt](unlisted-108.json)
+
+## Supplementary material on page 115
+
+Restored the BEST hardware and service lists, the 256KB special offer and the mobile service number. [Page receipt](unlisted-115.json)
