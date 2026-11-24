@@ -1,0 +1,47 @@
+{
+  "article": {
+    "path": "archive/scans/1987-10/packages/whole-issue/0021.json",
+    "sha256": "ae6bb2a493c15c3e92e9761b911e21feaac283fcf77919b3604cd895a1b6c7a5",
+    "bytes": 85535
+  },
+  "title": "C를 이용한 윈도우 시스템의 구성",
+  "toc_entry_id": "maso-1987-10-toc-0021",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0021/map.json",
+    "sha256": "d2df6a2ca76b4126e27b933b7c8e6457694168c2b73dcf6d3d8bd4d5ce5e6c31",
+    "bytes": 42544
+  },
+  "reading": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0021/reading.json",
+    "sha256": "21b75bf60c7a89e568c03da41dd804f8cf7089107c54ab6526680ccc28f7ac0c",
+    "bytes": 94826
+  },
+  "native_manifest_sha256": "f73b5435933c28dd7c5ae8c3187caadeff7e13742f67031e13addc691617f44d",
+  "independent_matching_files": 365,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "1c329800ac41d694896fc60fc5f9a041f532811b9dbb2e49136a52d825411e17",
+    "bytes": 29860
+  },
+  "source_checks": {
+    "numbered_rows_by_module": {
+      "MENU.H": 117,
+      "SCREEN.C": 216,
+      "WINDOW.C": 210,
+      "MENU.C": 274,
+      "DEMO.C": 195
+    },
+    "project_modules": [
+      "demo",
+      "screen",
+      "window",
+      "menu"
+    ],
+    "notes": [
+      "The prose on page 133 calls the project file DEMO.PRG. The listing caption on page 143 reads DEMO.PRJ.",
+      "The header prototype nocurcor and the screen implementation nocursor retain the source spellings."
+    ]
+  }
+}

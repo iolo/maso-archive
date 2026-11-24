@@ -255,3 +255,7 @@ Restored all eighteen Apple I/O listings, the connector pinout and both switch t
 ## TL/1의 활용, printed pages 178–187
 
 Restored 이찬진’s eighteen TL/1 and Applesoft BASIC listings, three paired Pascal examples and the benchmark table. All six printed speed ratios agree after rounding. The quiz has four solutions. Both ROM conversion permutations round-trip across all 256 byte values and 4,096 addresses. The two scroll listings retain their exchanged captions. The [article receipt](0036.json) records a match across 518 files in two independent exports.
+
+## C를 이용한 윈도우 시스템의 구성, printed pages 133–143
+
+Restored the Turbo C window system, its six listings, and the prose examples. Verified all 1,012 numbered rows against their panel sequences, the four DEMO.PRJ modules in printed order, and the screen, window and menu demo entry points. The text calls the project DEMO.PRG while the listing caption reads DEMO.PRJ. The header and implementation disagree on the spelling of nocursor. The [article receipt](0021.json) records a match across 365 files in two independent exports.
