@@ -155,3 +155,7 @@ Restored the one-line BASIC contest, two-page illustration, entry form, 255-char
 ## Supplementary material on page 15
 
 Read the editor’s December assessment of IBM compatibles, 8-bit coverage, the two contests, RCOS and the 38.25-second robot record. Mapped the winter photograph. [Page receipt](unlisted-015.json)
+
+## Supplementary material on page 190
+
+Transcribed the separately titled awards editorial beneath the quiz. It explains the readers’ and editors’ votes, identifies the two titles requested on the missing questionnaire and gives the reader award criteria. [Page receipt](unlisted-190.json)
