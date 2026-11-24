@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-07/packages/whole-issue/0043.json",
+    "sha256": "92e8b8ea8757fc57e409aea8fa718bf3746b4596b6677185056f9463d5d2b475",
+    "bytes": 8694
+  },
+  "title": "보석글 II",
+  "toc_entry_id": "maso-1987-07-toc-0043",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0043/map.json",
+    "sha256": "f070473821ba64c57deafbe4f2c2a12f5a2882b39abcf92111222aac9ec1ba4c",
+    "bytes": 5880
+  },
+  "reading": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0043/reading.json",
+    "sha256": "21addb731887a6d9ebb9a57f74adde93a8f7a41be1c881896bc7e34c4e686cda",
+    "bytes": 5152
+  },
+  "native_manifest_sha256": "ee145463e1176873407cb6bae9fb181c000e10750fab017035065c180da0b85a",
+  "independent_matching_files": 40
+}

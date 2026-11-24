@@ -225,3 +225,7 @@ Restored the three sector-editor screens, their 768 bytes and all directory exam
 ## REPEAT∼UNTIL, pages 209–211
 
 Restored both listings and all four examples. The MSX loader loops 86 times but prints only 84 bytes. The Z80 listing differs from the bytes at several instructions. The partial record preserves both versions and identifies the damaged bubble-sort output message. The [article receipt](0017.json) records a match across 133 files in two independent exports.
+
+## 보석글 II, page 170
+
+Restored the boxed word-processor sidebar below QA, including the account of adoption by owners of IBM PC compatibles, the Hangul card requirement and the distribution of the second release. The partial record identifies an omitted operational passage. The [article receipt](0043.json) records a match across 40 files in two independent exports.
