@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-07/packages/whole-issue/0048.json",
+    "sha256": "68da125c49fb122d4efe54f43667ad41d80ebf3863f284c5d2d9357cf432a178",
+    "bytes": 30044
+  },
+  "title": "외제 PC가 몰려온다",
+  "toc_entry_id": "maso-1987-07-toc-0048",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0048/map.json",
+    "sha256": "7f9ece5bb3211e3bcbe55c4cfeef2e33964f187773eb00e10a24e9c04ccaa02a",
+    "bytes": 18635
+  },
+  "reading": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0048/reading.json",
+    "sha256": "b3c860f7572d0c9bc75f0bc53d8661f075c84004e8b3888953a9c815192e28bd",
+    "bytes": 59332
+  },
+  "native_manifest_sha256": "8257138b82adadabd7c33e42e5719eb6b53f8b929030d2af2060c9e43949de12",
+  "independent_matching_files": 130
+}
