@@ -175,3 +175,7 @@ Transcribed all five rows in each of the three LIST tables. Recorded the start a
 ## Supplementary material on page 155
 
 Restored both Applesoft monitor examples, all ten disassembly rows at 0300–0313 and the concluding paragraphs. Mapped and transcribed the separate back-volume stock notice. [Page receipt](unlisted-155.json)
+
+## dBASE팁, printed pages 61–62
+
+Restored the four dBASE command sessions, seven-field database schema, sample records, index ordering and 100-character error. Verified the command transcript download. The [article receipt](0005.json) records a match across 45 files in two independent exports.

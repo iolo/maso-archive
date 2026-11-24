@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-12/packages/whole-issue/0005.json",
+    "sha256": "97d147921713daa834018c7fe8521aa185c4be8899975545b94607d4d092145f",
+    "bytes": 10327
+  },
+  "title": "dBASE팁",
+  "toc_entry_id": "maso-1987-12-toc-0005",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0005/map.json",
+    "sha256": "939553075b66852d40bb84ae53a939e56873d84d463edf6bdc83687de3a33249",
+    "bytes": 5095
+  },
+  "reading": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0005/reading.json",
+    "sha256": "54c2da9f665a6da266f6c291662431d764c7556a496012ebb8ffc6a9743b525e",
+    "bytes": 14623
+  },
+  "native_manifest_sha256": "06268d8017005e255362cd3f94d767f3ad3e901f6acb1a18f7b24f84e96c15f7",
+  "independent_matching_files": 45,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "350165d8c9343c8347b8bb2fbad540b172fa9bab101ba58ce278efd23398c91e",
+    "bytes": 4372
+  }
+}
