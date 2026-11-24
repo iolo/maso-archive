@@ -101,3 +101,7 @@ Read the four disk-holder capacities, mouse specifications and dealer line in th
 ## 놀랐습니다! 트라이젬88+, page 1
 
 Read the landscape TriGem advertisement clockwise and mapped its regions back to the original scan. Checked the eight features, base price and dealer list. The [supplementary receipt](unlisted-001.json) pins the transcription and original scan.
+
+## 흙(기술)이 좋아야 나무(품질)가 잘 자랍니다, page 2
+
+Checked the AVR product names, response time, waveform claim and Hando System contact block. The [supplementary receipt](unlisted-002.json) pins the transcription and original scan.
