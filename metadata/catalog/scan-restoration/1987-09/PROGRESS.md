@@ -291,3 +291,7 @@ Restored the computing glossary, the six-page Korean FIG-Forth cross-reference a
 ## VIDEX의 진수, printed pages 198–207
 
 Transcribed all ten BASIC, monitor, Z80 and Pascal listings and seven figures. The printer routine covers 83 consecutive bytes from $0300 to $0352. The shared graphics library, five demos and the 18 firmware entries retain their printed spellings and addresses. The hardcopy lookup range and the punctuation in LINEDEMO are recorded for review. The [article receipt](0025.json) records a match across 192 files in two independent exports.
+
+## September 1987 supplementary page accounting
+
+Checked all 46 numbered pages outside listed articles against their contents or supplementary transcription. A further 19 pages combine article and supplementary material. The six recorded relationships include the four-page report on PC consultation services and both sides of each closing mailer. [Page dispositions](unlisted-dispositions.json)
