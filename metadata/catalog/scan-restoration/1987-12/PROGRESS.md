@@ -87,3 +87,7 @@ Registered the seasonal computer sale advertisement, discount conditions, prices
 ## Supplementary material on page 167
 
 Registered the vertical contributor invitation beside the new-products column. [Page receipt](unlisted-167.json)
+
+## Supplementary material on page 175
+
+Registered the Dae-eun dictionary advertisement and its twenty-seven related book panels. [Page receipt](unlisted-175.json)
