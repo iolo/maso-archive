@@ -27,3 +27,7 @@ Recovered the October TL/1 listing correction, six reader notices and the comput
 ## Article locations across 244 numbered pages
 
 Located the bodies of all 31 listed articles and recorded the supplementary matter across the volume. The Hangul standards tables continue from page 79 to 136, and the 문어발 listing continues from page 112 to 230. Page 159 belongs to both the quiz and the questionnaire. Page 177 has an unlisted computer-diary column beside a RAM disk advertisement. [Source location survey](source-location-survey.json)
+
+## 애독자 퀴즈, printed pages 158–159
+
+Restored the November question about the Hangul standard, the October answer, prize photograph, submission instructions and October quiz results. The [article receipt](0021.json) records a match across 57 files in two independent exports.
