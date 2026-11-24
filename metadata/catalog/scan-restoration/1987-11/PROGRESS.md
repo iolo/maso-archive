@@ -31,3 +31,7 @@ Located the bodies of all 31 listed articles and recorded the supplementary matt
 ## 애독자 퀴즈, printed pages 158–159
 
 Restored the November question about the Hangul standard, the October answer, prize photograph, submission instructions and October quiz results. The [article receipt](0021.json) records a match across 57 files in two independent exports.
+
+## 애독자 설문지, printed pages 159–160
+
+Restored both sides of the reader survey, including its October results, November deadline, fold-and-mail instructions, printed questions and handwritten replies. The original repeats article number 6 and skips 9. Overwritten fields and one indistinct article mark have source-linked review notes. The [article receipt](0022.json) records a match across 117 files in two independent exports.
