@@ -247,3 +247,7 @@ Transcribed the two 286 specifications and Harim’s dealer and department-store
 ## 실전 MSX(16) 인터프리터로의 접근(8), printed pages 26–32
 
 Transcribed three Z80 listings with 147 instruction rows and 279 distinct addressed bytes. Verified all relative jumps and agreement of overlapping bytes, including the shared TRON/TROFF operand at 6439H. Both diagrams and the source’s different BIOS address readings are preserved. The [article receipt](0003.json) records a match across 103 files in two independent exports.
+
+## Supplementary advertisement review, pages 29, 49, 73, 80–81, 91, 135, 156, 177, 197 and 217
+
+Restored eleven pages of advertisements with references to their original scan regions. Checked the three publisher catalogs against their 27, 20 and 12 panels and preserved the dealer listings, course durations, map and product specifications on the other pages. Verified the image and evidence hashes of all 64 supplementary records. The printed contents on page 9 has its own record. Eleven listed articles and the volume build remain. [Page 73](unlisted-073.json) · [Page 156](unlisted-156.json) · [Page 177](unlisted-177.json)
