@@ -61,3 +61,7 @@ Restored the parts table, four wiring and component figures, and the four-line A
 ## 정보지안내, page 155
 
 Restored the five periodical entries and their contact lines. Joined the PC Club and Ednet entries across column breaks and retained the separate explanation of the GoldStar publication date change. The [article receipt](0026.json) records a match across 68 files in two independent exports.
+
+## 신간안내, pages 157 and 159
+
+Restored all seven book reviews, including their cover photographs, author and publisher credits, page counts and prices. The two editorial pages are separated by a full-page advertisement. The [article receipt](0027.json) records a match across 107 files in two independent exports.
