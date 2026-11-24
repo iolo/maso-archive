@@ -93,3 +93,7 @@ Restored the directory of six industry and vendor newsletters, their topic lists
 ## 신간안내, printed pages 157–158
 
 Restored the seven reviews and cover images, including the printed credits, publisher, page count and price for every book. The AutoCAD review discusses both versions 2.5 and 2.6. The [article receipt](0039.json) records a match across 51 files in two independent exports.
+
+## Publisher contact notices, printed pages 139 and 213
+
+Both notices give the old Yeouido and new Seocho addresses, the September 5 cutoff and the continuing validity of the postal box and giro details. Each printed occurrence has its own page reference and text regions. [Page 139](unlisted-139.json) · [Page 213](unlisted-213.json)
