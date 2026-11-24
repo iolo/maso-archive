@@ -139,3 +139,7 @@ Restored the editorial lesson on teaching BASIC commands, including the two cont
 ## G7 expansion card advertisement, lower half of printed page 236
 
 The two model columns retain all 14 feature and warranty rows. Nine check marks appear for G7-A and twelve for G7-B. The expansion RAM row is blank under both models. The article and advertisement use separate regions of the same scan. [G7 advertisement](unlisted-236.json)
+
+## 디스켓 광고, printed pages 238–239
+
+Restored the diskette catalog with all 198 bulleted entries in the Apple, MSX and IBM PC sections. The price is 6,000 won per diskette. The printed order instructions and seller footer give the same giro number. The [article receipt](0044.json) records a match across 112 files in two independent exports.

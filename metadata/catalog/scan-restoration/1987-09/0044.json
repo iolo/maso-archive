@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-09/packages/whole-issue/0044.json",
+    "sha256": "52200aab3cf87c870c639de44799efa518ee6fb688652579d32d90a58e46d979",
+    "bytes": 25218
+  },
+  "title": "디스켓 광고",
+  "toc_entry_id": "maso-1987-09-toc-0044",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0044/map.json",
+    "sha256": "1378073f455b8b7275398a657eed59c01124fe1a217b0a5ed37d78a7eda2c568",
+    "bytes": 13494
+  },
+  "reading": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0044/reading.json",
+    "sha256": "a7ac13647776134eccbf09b9b8b922d4f1eebe380800a4692eed2b50b46b6982",
+    "bytes": 17135
+  },
+  "native_manifest_sha256": "5fc3c39538387f50dcd3dd8b9e4fd903479784a6abcd9f470806697490c0f84c",
+  "independent_matching_files": 112
+}
