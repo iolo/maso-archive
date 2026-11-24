@@ -19,3 +19,7 @@ Transcribed the department introduction and all three book reviews, with each co
 ## 외지안내, printed page 144
 
 Transcribed all five dated periodical entries. The September 29 PC Magazine review continues at the top of the right column. The printed department title is 외지정보. The [article receipt](0015.json) records a match across 68 files in two independent exports.
+
+## 디버깅 룸 게시판, printed page 145
+
+Recovered the October TL/1 listing correction, six reader notices and the computer-time cartoon. The two subscription and purchase continuations join across their printed columns. The [article receipt](0017.json) records a match across 74 files in two independent exports.
