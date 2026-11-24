@@ -271,3 +271,7 @@ Preserved the illustrated computer, full advertising copy and both telephone num
 ## 허클레스에서 컬러 그래픽용 소프트웨어를, printed pages 137–139
 
 The 134-line BASIC generator preserves all four display utilities. All 99 data rows match their printed checksums after expanding the zero repeats. The two resident utilities decode to 618 and 957 bytes, and both display-mode switches decode to seven bytes. The [article receipt](0015.json) records a match across 97 files in two independent exports.
+
+## Open System office relocation, printed page 143
+
+Transcribed the signed relocation announcement, move date and address. [Transcription receipt](unlisted-143.json)
