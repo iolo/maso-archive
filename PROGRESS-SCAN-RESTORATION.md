@@ -2,6 +2,10 @@
 
 Updated 2026-11-24. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
+## October 1987 scan volume
+
+Cover-to-cover restoration is in progress. The source inventory covers all 244 numbered scans and four cover faces. The frozen catalog contains 60 identities. [October restoration log](metadata/catalog/scan-restoration/1987-10/PROGRESS.md)
+
 ## September 1987 scan volume
 
 Cover-to-cover restoration of the supplied September 1987 volume is complete. The reading sequence includes all 244 numbered pages and four cover faces. The 56 contents entries resolve to 43 articles and 13 section headings. The printed contents and 64 supplementary page transcriptions preserve material outside those articles, including the unlisted articles on page 32 and pages 82–85. [September restoration log](metadata/catalog/scan-restoration/1987-09/PROGRESS.md) · [Page accounting](metadata/catalog/scan-restoration/1987-09/volume-assembly.json)
