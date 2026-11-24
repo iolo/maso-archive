@@ -437,3 +437,7 @@ The two printed listings have been transcribed and verified. MHG contains 6,481 
 ## 멋한글 2.0(1), pages 98–115
 
 Restored all six sections, ten command tables, eight numbered figures and seven examples. Both verified hexadecimal listings are included in the article download. The custom cursor and character shapes remain available from their diagram regions. The 256K RAM disk advertisement on page 109 has its own supplementary record. The [article receipt](0011.json) records a match across 430 files in two independent exports.
+
+## C를 배우자(4) : C의 함수와 프로그램 구조, printed pages 26–38
+
+Restored the five sections, three numbered C programs, ten numbered diagrams and storage-class table in printed order. Scans 030, 025, 026, 027 and 028 supply folios 26–30. The return and precision examples preserve their printed syntax. The [article receipt](0002.json) records a match across 225 files in two independent exports.

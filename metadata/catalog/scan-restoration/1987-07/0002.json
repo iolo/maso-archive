@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-07/packages/whole-issue/0002.json",
+    "sha256": "5538d4e1d47771227c6943ca94567d2eaa18390915e460728470cf859e861845",
+    "bytes": 54407
+  },
+  "title": "C를 배우자(4) : C의 함수와 프로그램 구조",
+  "toc_entry_id": "maso-1987-07-toc-0002",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0002/map.json",
+    "sha256": "434f6795603087c781db07794c2f1afa2144179e8298ce8e56aecb4172de7e99",
+    "bytes": 35887
+  },
+  "reading": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0002/reading.json",
+    "sha256": "97746fbab52b5d15b372620697731eabcad5aba8a1c003da2ad75195cd8fea06",
+    "bytes": 96136
+  },
+  "native_manifest_sha256": "24799a1bdc1bda1ccd961294c3c15943430b1daa3598b7c0f7fe60790bee7bd0",
+  "independent_matching_files": 225,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "5ce912a115fbf46663ef92a1b936c33ba93954c23d76df5b26243003665ca96f",
+    "bytes": 1476
+  }
+}
