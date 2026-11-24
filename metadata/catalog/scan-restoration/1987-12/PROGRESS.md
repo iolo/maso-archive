@@ -95,3 +95,7 @@ Registered the Dae-eun dictionary advertisement and its twenty-seven related boo
 ## Supplementary material on page 178
 
 Registered the Keukdong offer inset between the classified columns. [Page receipt](unlisted-178.json)
+
+## Supplementary material on page 179
+
+Registered the illustrated Keukdong advertisement below the classified listings. [Page receipt](unlisted-179.json)
