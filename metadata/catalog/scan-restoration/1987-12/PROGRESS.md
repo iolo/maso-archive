@@ -35,3 +35,7 @@ Transcribed the previous answer and its two counts, December question and hint, 
 ## 애독자 111명에게 선물을 드립니다, printed page 17
 
 Transcribed the drawing for 111 readers, including its deadline and twelve prize suppliers. Mapped both illustrated panels. The [article receipt](0041.json) records a match across 30 files in two independent exports.
+
+## 디버깅 룸·게시판, printed page 188
+
+Transcribed the errata and bulletin, including the two-line correction to CONVERT.PRO in the November 1987 여우꼬리 article. Verified the correction download against the printed replacement. The [article receipt](0017.json) records a match across 65 files in two independent exports.
