@@ -331,3 +331,7 @@ Preserved the XT and AT specifications, parts list, product montage and sales co
 ## Publisher relocation, Samwoo move and EXIM drive, printed page 16
 
 Preserved the September 5 publisher move, the signed Samwoo notice and the EXIM-6502 advertisement. [Transcription receipt](unlisted-016.json)
+
+## Sol PC/AT special sale, printed page 17
+
+Transcribed all six model and display choices, the 12-month service offer and the Libtek sales contacts. [Transcription receipt](unlisted-017.json)
