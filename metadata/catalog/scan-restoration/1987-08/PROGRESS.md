@@ -367,3 +367,7 @@ Read the June 1985 stock cutoff, both references to published indexes, the giro 
 ## 대우전자 컴퓨터 전시장 이전안내, printed page 65
 
 Read the August version of the Daewoo relocation notice, including both telephone changes and the landmarks around Gangnam station. [Transcription receipt](unlisted-065.json)
+
+## 컴퓨터 매장 및 A/S쎈타 증설 안내, printed page 66
+
+Verified the dated August 1 Yongsan expansion announcement, store map, two shop numbers and three schools. [Transcription receipt](unlisted-066.json)
