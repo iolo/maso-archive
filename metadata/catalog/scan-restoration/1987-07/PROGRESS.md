@@ -357,3 +357,7 @@ Transcribed four corrections to the June volume, the July bulletin on contributo
 ## BYTE 전자 · 컴퓨터를 교환하고 싶으십니까?, page 173
 
 Verified the BYTE shop and repair counters and transcribed the separate Brother exchange offer, three trade-in rates and Smarterm software list. The [supplementary receipt](unlisted-173.json) pins the transcription and original scan.
+
+## 크라운版 IBM PC 베스트셀러, page 177
+
+Checked the twelve July catalogue entries, including the revised Symphony page count, Lotus basic manual, dBASE III Plus and the duplicated phrases in the printed sales descriptions. The [supplementary receipt](unlisted-177.json) pins the transcription and original scan.
