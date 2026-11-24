@@ -409,3 +409,7 @@ Read the four advertising panels above the foldout floor plan in upright orienta
 ## 세운상가 배치도 광고 — 하림전자 외, page 91
 
 Read the four advertisements beside the July 15 floor plan, including both printed card lists and all five Harim contact numbers. The [supplementary receipt](unlisted-091.json) pins the transcription and original scan.
+
+## 업체명 찾아보기 광고 — 유원전자 외, page 92
+
+Read the four panels between the shop-directory columns. Recorded the handwritten insertion in the Hapdong advertisement and the printed Zenix spelling. The [supplementary receipt](unlisted-092.json) pins the transcription and original scan.
