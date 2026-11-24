@@ -127,3 +127,7 @@ The separate publisher notice below the BASIC file maker includes four paragraph
 ## 애독자광장, printed pages 162–163
 
 Restored four signed letters and their editorial replies, including the November events-column announcement and the book award notice on page 163. The [article receipt](0028.json) records a match across 121 files in two independent exports.
+
+## QA, printed pages 164–165
+
+Restored five reader questions and answers about MSX languages, debugger compatibility, disk formats, Apple CP/M text display and ProDOS booting. Joined the interrupted COPY II PLUS title across two columns. The [article receipt](0029.json) records a match across 124 files in two independent exports.
