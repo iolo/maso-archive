@@ -135,3 +135,7 @@ Restored five reader questions and answers about MSX languages, debugger compati
 ## GLOBAL Computer advertisement on page 165
 
 The GLOBAL-DLX and GLOBAL-16 specifications, photograph, service and installment offers, and Seoul phone number are recorded separately beneath Q&A. [Advertisement receipt](unlisted-165.json)
+
+## 신제품 안내, printed pages 149–151
+
+Restored seven product announcements, six product photographs and four specifications tables. The paired TriGem models share most specifications and differ in chassis size and slot count. The [article receipt](0024.json) records a match across 162 files in two independent exports.
