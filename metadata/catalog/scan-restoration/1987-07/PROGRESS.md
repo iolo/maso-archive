@@ -269,3 +269,7 @@ Restored the floating-point examples and their two carry traces, decimal parser 
 ## 특집 : IBM-PC용 한글카드, pages 73–78
 
 Restored the Hangul-card feature with five labelled diagrams, the Omni and Sambo board profiles and the seven-bit market commentary. The printed 16-bit example decodes to the Hangul marker and field values 2, 3 and 2, matching the arrows in figure 3. The [article receipt](0046.json) records a match across 191 files in two independent exports.
+
+## 磁氣誘導式의 EXIM-6502, page 78
+
+Read the lower-right floppy-drive advertisement next to the Sambo card profile, with the model, seller and three telephone contacts. The [supplementary receipt](unlisted-078.json) pins the transcription and original scan.
