@@ -75,3 +75,7 @@ Restored six periodical entries with contents, dates, publisher addresses and co
 ## 애플용 EPROM 라이터 MEDUSA, printed pages 94–95
 
 Restored the MEDUSA programmer review, supported chip lists, three-board diagram and all twelve keyboard commands. The diagram’s repeated 40-pin designation follows the print. The [article receipt](0009.json) records a match across 46 files in two independent exports.
+
+## 제2회 UNICOSA 연합전시회, printed page 192
+
+Transcribed the exhibition and its public lecture under the AutoCAD article. The print labels the lecture date as the venue and the auditorium as the time. Both labels are preserved. [Transcription receipt](unlisted-192.json)
