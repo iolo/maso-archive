@@ -11,3 +11,7 @@ Checked the September masthead, 3,000-won price, dBASE feature and train illustr
 ## Printed contents and department headings, page 9
 
 Checked all 56 catalog identities against the printed contents and mapped the entries to their positions in three columns. There are 43 paginated entries and 13 department headings. The cartoon has three printed references, at 35, 61 and 105. The page places “123” with the department heading 귀동냥. The catalog attaches it to the cartoon title. Both readings are preserved. The imprint dates serial 47 to September 1, 1987. [Contents receipt](contents-page.json) · [Heading receipts](headings.json)
+
+## 애독자 퀴즈, printed page 174
+
+Restored the quiz on the upper half of the page, including the stepper-motor answer, 726 responses, 633 correct entries, the September language question and the Nashua diskette photograph. The [article receipt](0019.json) records a match across 21 files in two independent exports.
