@@ -231,3 +231,7 @@ Restored the five-author research paper, including its UNIX editor design, Hangu
 ## 확장 램팩용 디스크 백업 유틸리티, printed pages 118–123
 
 Restored all four MSX listings. All 123 row checksums agree across the 977-byte dump. Assembling the RAM-pack program reproduced its 486 executable bytes using the printed data addresses and target character code. The alternative single-drive program assembled to all 140 printed bytes. The Korean message strings were transcribed separately. The [article receipt](0019.json) records a match across 222 files in two independent exports.
+
+## 터보 파스칼 그래픽 툴박스, printed pages 124–128
+
+Restored 박태제’s MSX Turbo Pascal library and its demonstration. Checked all 447 library rows and 77 demo rows across ten printed panels, the lengths of seven byte-array initializers, and all four eight-byte sprite patterns. These were source checks. The programs were not run on an MSX. The [article receipt](0020.json) records a match across 153 files in two independent exports.

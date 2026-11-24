@@ -1,0 +1,51 @@
+{
+  "article": {
+    "path": "archive/scans/1987-10/packages/whole-issue/0020.json",
+    "sha256": "46e11d02cec8d8a6ad71805fff3ed3f1e123e38bb8a0a7d70e9bcb3f972a5bba",
+    "bytes": 35615
+  },
+  "title": "터보 파스칼 그래픽 툴박스",
+  "toc_entry_id": "maso-1987-10-toc-0020",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0020/map.json",
+    "sha256": "7ba94a6ba9a3b43d7c94e9e818283e01f884f0c93d5da37be8fbad512b211902",
+    "bytes": 19052
+  },
+  "reading": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0020/reading.json",
+    "sha256": "6f9435502b74918a21735e031c92f98cb3ddbd9fceacf10ecf01bb2fe2000b3c",
+    "bytes": 43408
+  },
+  "native_manifest_sha256": "90625b9646228fd29c60d48dc437ce2ddcaeaecd37ba6715ce72022c329b944c",
+  "independent_matching_files": 153,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "99b1d56fb06f7c60fc71b434e70a3996aab03aa6ac3f0bd7d4ae32c938591b70",
+    "bytes": 11933
+  },
+  "source_checks": {
+    "MTPG.PAS": {
+      "numbered_lines": 447,
+      "panels": 8,
+      "nonblank_source_lines": 339,
+      "checked_initializer_lengths": [
+        11,
+        11,
+        14,
+        23,
+        14,
+        35,
+        25
+      ],
+      "library_entry_points": 27
+    },
+    "DEMO.PAS": {
+      "numbered_lines": 77,
+      "panels": 2,
+      "nonblank_source_lines": 71,
+      "sprite_patterns": 4
+    }
+  }
+}
