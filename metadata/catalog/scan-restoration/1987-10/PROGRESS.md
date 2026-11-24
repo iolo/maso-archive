@@ -111,3 +111,7 @@ Restored the vector-lettering explanation, all three machine-specific BASIC exam
 ## Relocation advertisement on page 87
 
 PC전산 announced its September 7 move beneath the vector-lettering article’s Apple listing. The contact block, signature and street map are transcribed separately. [Advertisement receipt](unlisted-087.json)
+
+## Seventeen advertising pages and publisher notices
+
+Mapped 182 regions on pages 4–6, 8, 10–14, 25, 93, 129–131, 171, 177 and 197. Registered repeated artwork to individual October scans and checked the changed panels. Computer Town replaces the earlier classroom photograph with the ROM AX-16TOWN offer. The Nashua importer gives a new address and telephone number, while the publisher spread still prints the Yeouido address. [Computer Town](unlisted-005.json) · [Nashua](unlisted-014.json) · [Publisher spread](unlisted-131.json)
