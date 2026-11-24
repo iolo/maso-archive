@@ -175,3 +175,7 @@ Restored the BEST-XT and BEST-AT advertisement and checked the model names, paym
 ## SOFTWINK correspondence-course advertisement, printed page 171
 
 Restored the six-week course, fees, enrollment address and curriculum, including topics spanning adjacent weeks. [Transcription receipt](unlisted-171.json)
+
+## 애독자광장, printed pages 166–168
+
+The three signed letters and editorial replies include the two illustrated indexing methods. The book notice at the foot of page 168 belongs to the letters department. The adjacent computer advertisement has a separate record. The [article receipt](0025.json) records a match across 87 files in two independent exports.
