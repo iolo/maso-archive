@@ -371,3 +371,7 @@ Read the DACOM competition terms and all eight award amounts, with the two prize
 ## Supplementary material on page 97
 
 Read both independently boxed advertisements, with the book specifications and the prices and curricula for the two correspondence courses. [Page receipt](unlisted-097.json)
+
+## Supplementary material on page 183
+
+Read both halves of the advertisement and checked each mark in the G7-A/G7-B feature table. Dashes in the transcription indicate unmarked cells. [Page receipt](unlisted-183.json)
