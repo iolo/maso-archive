@@ -1,0 +1,42 @@
+{
+  "article": {
+    "path": "archive/scans/1987-09/packages/whole-issue/0002.json",
+    "sha256": "a3455a37c5ab9c3062ce5cad6a25c9bc98c8442d544ef60fbffcb4f64241cce7",
+    "bytes": 29134
+  },
+  "title": "애플 인터프리터의 분석(5) : 입력문(2)",
+  "toc_entry_id": "maso-1987-09-toc-0002",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0002/map.json",
+    "sha256": "15f867def527aab9ae5c5d3f1f569426c80f017a10039db22d1de4f0b539fb81",
+    "bytes": 18387
+  },
+  "reading": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0002/reading.json",
+    "sha256": "29b1d8b03067945b297b81c71f49abc5aa5b227549b8d5f7f226cecbfa81e823",
+    "bytes": 30645
+  },
+  "native_manifest_sha256": "6aabb4f2d9e0d07d586b1572e5fdec3960ff80306f084616c5541cc5d6d39e89",
+  "independent_matching_files": 129,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "d9a9f71f88f60fdf9a1fc039cca91d039be9ef46993040a05458d866cb2eb9f0",
+    "bytes": 569
+  },
+  "source_checks": {
+    "encoded_characters": 162,
+    "decoded_bytes": 81,
+    "body_bytes": 78,
+    "vector_bytes": "4C 80 03",
+    "helper_calls": 3,
+    "decoded_sha256": "5b50c5e975711754a9dde9a873ab72d9edb5ddb6ef81a6c5d3405ddfccff5f6c",
+    "literal_destination_addresses": [
+      895,
+      934
+    ],
+    "usage_tests": 4,
+    "flowchart_steps": 10
+  }
+}

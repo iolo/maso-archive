@@ -231,3 +231,7 @@ The contents calls the utility an editor. The printed article is 고속 그래�
 ## 기계어로의 초대(13) : 디버깅과 스피드업, printed pages 33–35
 
 Verified the five assembly examples, two stack diagrams, six assembler directives and thirteen entries in the series retrospective. The two flag-loop examples differ in their printed branch condition, NC versus NZ. The [article receipt](0005.json) records a match across 131 files in two independent exports.
+
+## 애플 인터프리터의 분석(5) : 입력문(2), printed pages 22–25
+
+Restored the one-line RANDOM READ loader, all four BASIC tests, the ten-step flowchart and the ROM annotations. Its 162 encoded characters decode to 78 program bytes and a three-byte jump vector. The printed destination expression writes repeatedly to 895 and 934, contrary to the stated address ranges. The published loader is preserved with this discrepancy recorded. The [article receipt](0002.json) records a match across 129 files in two independent exports.
