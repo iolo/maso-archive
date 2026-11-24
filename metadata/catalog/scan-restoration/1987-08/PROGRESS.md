@@ -327,3 +327,7 @@ Transcribed the trademark notice, computer and drive badges, and the Jongno cont
 ## Hong Ick IBM and Apple components, printed page 7
 
 Preserved the XT and AT specifications, parts list, product montage and sales contacts. [Transcription receipt](unlisted-007.json)
+
+## Publisher relocation, Samwoo move and EXIM drive, printed page 16
+
+Preserved the September 5 publisher move, the signed Samwoo notice and the EXIM-6502 advertisement. [Transcription receipt](unlisted-016.json)
