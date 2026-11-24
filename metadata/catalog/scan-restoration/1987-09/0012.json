@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-09/packages/whole-issue/0012.json",
+    "sha256": "69f92903abffef00f8f9a11cb6da31f8b83445ea29c69892c795eb03ba0589b3",
+    "bytes": 31774
+  },
+  "title": "램상주 디스크 에디터",
+  "toc_entry_id": "maso-1987-09-toc-0012",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0012/map.json",
+    "sha256": "f25289460c39cf3e4583fbf57a6c9b1c193aaf58f389d8973fadb03f1ecfc7ee",
+    "bytes": 22778
+  },
+  "reading": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0012/reading.json",
+    "sha256": "cd3671af84de1a9d3f968892d8215879adc0c6b78617cedc8945cae5d0cb4d2f",
+    "bytes": 65616
+  },
+  "native_manifest_sha256": "1ce00f95d13e1dc48bf36cb14e5640d5447e79c017d21cdfccb825ad333d3079",
+  "independent_matching_files": 125,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "27f36ba843b0e9a377fd66835cd64efb1b6f00ba4cee94e7947685cbf4146889",
+    "bytes": 17856
+  }
+}

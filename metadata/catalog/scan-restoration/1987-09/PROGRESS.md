@@ -271,3 +271,7 @@ Restored the three-compiler specification table and the author’s Hangul compat
 ## 오토캐드를 써보자, printed pages 218–224
 
 Transcribed all seven script and slide commands, the KJS.scr example, the AutoLISP function reference and all 141 numbered BPLATE lines. The drawing’s bolt-hole spacings of 6.50 and 5.50 agree with its plate dimensions and 0.75 inset. The printed delay bounds and line 126 are preserved for review. The [article receipt](0027.json) records a match across 114 files in two independent exports.
+
+## 램상주 디스크 에디터, printed pages 106–115
+
+Restored the CP/M disk editor, its 128-byte sample sector, command chart, two flowcharts and all ten panels of the Z80 source listing. Checked the transitions between panels, including the four right shifts across pages 114–115 in the numbered listing sequence, and the sector, full-screen and background hardcopy options. The correspondence-course report below the conclusion on page 110 has its own article record. The [article receipt](0012.json) records a match across 125 files in two independent exports.
