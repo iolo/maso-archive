@@ -1,0 +1,44 @@
+{
+  "volume": "1987-12",
+  "source_set": {
+    "path": "archive/scans/1987-12/restoration/input-qualification-01/source-set.json",
+    "sha256": "83e4702d32655b64d01651563a79c1ad43ffdd9b4837bf3c80b1c5003e33c95b",
+    "bytes": 126895
+  },
+  "queue": {
+    "path": "archive/scans/1987-12/restoration/input-qualification-01/queue.jsonl",
+    "sha256": "469ecb08eb407501c2bfd3bf1aa4651a3773faa965bdb8728445d3b55700fd7a",
+    "bytes": 45433
+  },
+  "reference_images_checked": 236,
+  "ordered_sources": 236,
+  "numbered_source_images": 232,
+  "cover_faces": 4,
+  "extras_outside_sequence": [],
+  "toc_identities": 49,
+  "missing_source_filename_numbers": [
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    191,
+    192
+  ],
+  "donor_notes": [
+    {
+      "path": "archive/scans/1987-12/notes/마이크로소프트웨어_050호_1987_12(1).txt",
+      "sha256": "c9545f2ab33c3e7be8b07e0281331668d92b225879780b5005d5b5463b6a50eb",
+      "bytes": 26
+    },
+    {
+      "path": "archive/scans/1987-12/notes/마이크로소프트웨어_050호_1987_12.txt",
+      "sha256": "c9545f2ab33c3e7be8b07e0281331668d92b225879780b5005d5b5463b6a50eb",
+      "bytes": 26
+    }
+  ],
+  "review": "Checked every hash and dimension. Both donor notes record the same ten absent pages. The rear cover has physical loss on both faces."
+}

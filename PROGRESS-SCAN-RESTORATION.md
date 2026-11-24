@@ -12,7 +12,7 @@ Two independent volume builds matched across all 5,813 files. The standalone che
 
 ## December 1987 scan volume
 
-Queued for cover-to-cover restoration after the November 1987 volume passes its whole-volume checks. The source inventory contains 232 numbered scans and four cover faces. The source filename gaps are 129–136 and 191–192. Article review will connect those gaps to the affected material. [December source review](docs/SCAN-ISSUE-1987-12.md)
+Cover-to-cover restoration is in progress. Verified the 232 numbered scans, four cover faces and 49 frozen catalog identities. Both donor notes identify missing pages 129–136 and 191–192. [December restoration log](metadata/catalog/scan-restoration/1987-12/PROGRESS.md)
 
 ## October 1987 scan volume
 
