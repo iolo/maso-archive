@@ -253,3 +253,7 @@ Read the left half of the two-page HOST advertisement. The headline continues on
 ## HOST-800 · 호산컴퓨터시스템, page 13
 
 Read the right half of the HOST spread, including the Apple-compatible system, the gift and membership offers, the other three branch maps and headquarters and service-center details. The [supplementary receipt](unlisted-013.json) pins the transcription and original scan.
+
+## 어려운 MS-DOS(3) : 도스의 정보창고, pages 132–135
+
+Restored the environment-variable lesson, its two-page MV.BAT sidebar, configuration snippets and shell output. The RAM disk assignment prints a drive letter without a colon. The separately catalogued back-issue advertisement has its own map exclusion. The [article receipt](0020.json) records a match across 261 files in two independent exports.

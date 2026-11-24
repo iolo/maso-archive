@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-07/packages/whole-issue/0020.json",
+    "sha256": "8feb2894598fe59aa884b25aa3e46152cb148baa67f439da7fe68457bc8061dd",
+    "bytes": 58516
+  },
+  "title": "어려운 MS-DOS(3) : 도스의 정보창고",
+  "toc_entry_id": "maso-1987-07-toc-0020",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0020/map.json",
+    "sha256": "130918c436bef4abb5835820b1d5157f964fd9a4d77e9fc5fa2058f3a9b1f39d",
+    "bytes": 33144
+  },
+  "reading": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0020/reading.json",
+    "sha256": "1aadd43c04513cbe8df7f078ba5748e85d42e5f565be9145118bd90d8cefc697",
+    "bytes": 38069
+  },
+  "native_manifest_sha256": "4e508240d28059d14d4fa20cd34810d5cac4a65bf57d4b1487d363ca4e6fa3ef",
+  "independent_matching_files": 261,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "094e363dd08138b70ac8b61b87dc9aec4a0af47b51d33ef581d8d9709f369c31",
+    "bytes": 993
+  }
+}
