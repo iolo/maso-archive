@@ -347,3 +347,7 @@ Read the publisher’s new address, postal box, giro number and account below th
 ## Supplementary material on page 89
 
 Read the BEST-XT and BEST-AT advertisement beneath the Pioneer optical-disc photograph and flagged the stylized vendor name for review. [Page receipt](unlisted-089.json)
+
+## 데이터쇼 '87 참관기, printed pages 81–89
+
+Read the report on ten exhibitors and checked the photograph captions, model specifications and column continuations. The final paragraph announces a separate software report for the following volume. The [article receipt](0007.json) records a match across 351 files in two independent exports.
