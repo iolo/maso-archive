@@ -107,3 +107,7 @@ Registered the Brother Computer trade-in offer, machine and software panels. [Pa
 ## Supplementary material on page 188
 
 Registered the Seocho address notice below the debugging column. [Page receipt](unlisted-188.json)
+
+## Supplementary material on page 205
+
+Registered the publisher address banner below the JX-80 dump. [Page receipt](unlisted-205.json)
