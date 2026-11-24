@@ -215,3 +215,7 @@ Checked both vendors, the conversion offers, the accounting and medical package 
 ## Publisher disk catalogue, Apple programs, printed page 158
 
 Restored the three years of Apple business and game collections and all five time periods in the utility table. [Transcription receipt](unlisted-158.json)
+
+## Publisher disk catalogue, MSX and IBM-PC programs and ordering, printed page 159
+
+Restored the Apple CP/M and Hangul packages, three MSX collections, two IBM-PC collections and the separate Turbo editor offer. Checked distributor and mail-order details. [Transcription receipt](unlisted-159.json)
