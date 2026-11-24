@@ -1,5 +1,9 @@
 # Progress
 
+## 2026-11-25 — Volunteer reading-room input selection
+
+Rebuilt and checked the three CD collections and all 21 PDF restoration passes. The baseline has 3,386 CD records and 784 PDF articles. Selected 23 native JPEG volumes by their restoration and migration receipts, covering 889 article packages and 5,822 source images. The March 1984 volume has both a PDF and a JPEG edition. The February 1984 donation has an image inventory and its restored articles come from the PDF pass. [CD/PDF selection](metadata/catalog/reading-room-volunteer.json) · [JPEG volume selection](metadata/catalog/reading-room-jpeg-volumes.json)
+
 ## 2026-11-08 — July 1995 issue closeout
 
 July's canonical TOC JSON/assets restoration pass is complete: **51 readable,
