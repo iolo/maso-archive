@@ -51,3 +51,7 @@ Restored 이찬진’s unlisted file-merging article, its byline, all three colu
 ## 유럽에서 본 컴퓨터 이용, printed pages 75–76
 
 Restored 이기성’s report on computer use in London, Switzerland and Spain, including the taxi advertisement and department-store photographs. The [article receipt](0049.json) records a match across 46 files in two independent exports.
+
+## 청계천 사람들, printed page 172
+
+Restored the August holiday report and the six shop updates that amend the July Sewoon market map. The recurring invitation is retained beside the report. The [article receipt](0027.json) records a match across 32 files in two independent exports.
