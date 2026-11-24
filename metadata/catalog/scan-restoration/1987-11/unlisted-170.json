@@ -1,0 +1,13 @@
+{
+  "volume": "1987-11",
+  "source_page": {
+    "path": "archive/scans/1987-11/pages/page-170.jpg",
+    "sha256": "e45986c66ea53c577e107083e5cc4299b9c96e3a67fd5252b0b27f14b60f9037",
+    "bytes": 7568157
+  },
+  "evidence": {
+    "path": "archive/scans/1987-11/restoration/whole-issue/unlisted/folio-170.json",
+    "sha256": "34bc9720cda3fee4704a2f0397fe2dd0f0c0d6ead39832c9b3a7b1fd08202563",
+    "bytes": 2050
+  }
+}

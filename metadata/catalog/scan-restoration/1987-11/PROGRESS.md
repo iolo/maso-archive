@@ -187,3 +187,7 @@ Checked the reader questionnaire, subscription fields, payment instructions and 
 ## MSX용 확장 램팩의 제작, printed pages 172–176
 
 Restored the MSX RAM cartridge article, including the two-page schematic, two short Z80 examples and all 63 disassembled instructions. Verified the 107 contiguous opcode bytes and the printed branch and call destinations. The [article receipt](0024.json) records a match across 158 files in two independent exports.
+
+## Supplementary material on page 170
+
+The cartoon 해외 걸작 만화 shares the last AutoLISP page. The reader can compare the spoken request for dinner with the message signed 쥬디 on the monitor. [Page receipt](unlisted-170.json)
