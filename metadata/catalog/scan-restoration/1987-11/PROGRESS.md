@@ -55,3 +55,7 @@ Restored 초원의 빛, including the writer’s explanation for skipping the Oc
 ## 애독자광장, printed pages 150–151
 
 Restored all three reader letters and editorial replies, including the illustrated Hangul stroke proposal and the answer about the interrupted artificial-intelligence series. The [article receipt](0018.json) records a match across 109 files in two independent exports.
+
+## Supplementary material on page 15
+
+Restored the fourth-anniversary editor’s note, its photograph and credit, and the references to the volume’s Hangul standards coverage and Data Show report. [Page receipt](unlisted-015.json)
