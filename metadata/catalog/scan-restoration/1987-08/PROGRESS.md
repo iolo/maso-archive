@@ -195,3 +195,7 @@ Restored the UNIX developer advertisement with COBOL and C requirements and the 
 ## BYTE sales and repair shops and Brother Computer trade-in advertisements, printed page 173
 
 Checked the BYTE shop locations, installment term, all three Brother Computer trade-in percentages and the Smarterm software list. [Transcription receipt](unlisted-173.json)
+
+## 신제품 안내, printed pages 148–150
+
+Nine product notices, seven photographs and four technical tables are restored. The printed Hope-1600s memory amounts differ between prose and table. The BYTE-AT table resumes at the top of page 150. The [article receipt](0019.json) records a match across 135 files in two independent exports.
