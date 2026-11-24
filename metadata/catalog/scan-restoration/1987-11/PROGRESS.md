@@ -391,3 +391,7 @@ Read all five printer feature callouts, the product illustration and the enlarge
 ## Supplementary material on page 3
 
 Read the November SSM 88T and SSM 286 configurations, domestic sales announcement, four training dates, and enlarged headquarters and dealer listings. [Page receipt](unlisted-003.json)
+
+## Supplementary material on page 64
+
+Compared the BYTE artwork with the October version and read all three independent advertisements below it, including the QUE school locations and Auto Computer financing terms. [Page receipt](unlisted-064.json)
