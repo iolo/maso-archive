@@ -83,3 +83,7 @@ Restored four questions and answers, the Apple output diagram, the printer sampl
 ## 복덕방, printed pages 146–148
 
 Transcribed all classified entries and the period used-price panel across three pages. The exchange at the page turn and the remaining column continuations are joined. Faint or damaged type in the Apple price line is marked for review. The [article receipt](0016.json) records a match across 204 files in two independent exports.
+
+## Supplementary material on page 16
+
+Restored the opening fourth-anniversary disk offer, the donor photograph and all nine Apple disk choices. [Page receipt](unlisted-016.json)
