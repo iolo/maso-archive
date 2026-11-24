@@ -123,3 +123,7 @@ Registered the first half of the publisher’s advertisement and its three magaz
 ## Supplementary material on page 233
 
 Registered the second half of the publisher’s advertisement, books and software panels. [Page receipt](unlisted-233.json)
+
+## Supplementary material on page 234
+
+Registered the Apple disk catalog and its education, game and utility tables. [Page receipt](unlisted-234.json)
