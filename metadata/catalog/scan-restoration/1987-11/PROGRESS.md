@@ -315,3 +315,7 @@ Reviewed the Apple, MSX and IBM-PC catalogue columns, the November Hangul conver
 ## Supplementary material on page 236
 
 Checked the four-disk announcement, the file and source references for disks 1 and 2, and the publisher’s new address. The following page continues the catalogue. [Page receipt](unlisted-236.json)
+
+## Supplementary material on page 105
+
+Transcribed the MEDUSA EPROM programmer’s twelve features, compatible devices, regular price and November 15 offer. [Page receipt](unlisted-105.json)
