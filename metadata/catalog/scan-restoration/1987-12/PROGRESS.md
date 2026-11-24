@@ -243,3 +243,7 @@ Restored the sideways SAS Hangul card advertisement. The comparison table gives 
 ## Supplementary material on page 2
 
 Restored the Gem Power advertisement, the machine specification and the Seoul and regional dealer listings. [Page receipt](unlisted-002.json)
+
+## Supplementary material on page 3
+
+Restored the Jongno Bookstore special exhibition advertisement and its access map. [Page receipt](unlisted-003.json)
