@@ -199,3 +199,7 @@ Transcribed the ten numbered AutoLISP listings and their examples. Checked all 3
 ## Supplementary material on page 211
 
 Restored the publisher’s relocation notice, including the labeled street map, September move date and continuing Yeouido postal box. [Page receipt](unlisted-211.json)
+
+## MASH, printed pages 208–211
+
+Restored both MASH listings. Checked all 88 loader lines, 26 function-key assignments, the 23-byte bootstrap and continuous initialization of the 762 bytes at $9300–$95F9. The 24-line main example and twelve-line module reproduce the printed 36-line combined program after renumbering. These are transcription and address checks. Runtime behavior has not been tested. The [article receipt](0031.json) records a match across 214 files in two independent exports.
