@@ -381,3 +381,7 @@ Located the ad to the right of the MHG 2.0 listing and transcribed its price, op
 ## 컴퓨터 매장 및 A/S쎈타 증설 안내, page 225
 
 Read the dated Yongsan expansion notice, location map, two service counters and three computer schools. The [supplementary receipt](unlisted-225.json) pins the transcription and original scan.
+
+## 여름방학 컴퓨터 특별기획판매 (왼쪽), page 18
+
+Read the three configurations and both prices for each model, and located the first three branch maps on the left half of the spread. The [supplementary receipt](unlisted-018.json) pins the transcription and original scan.
