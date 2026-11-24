@@ -427,3 +427,7 @@ Read all five sections, the figures, the 17-topic comparison and nine code chart
 ## 문어발, printed pages 106–112 and 230
 
 Recovered all three printed files including 279 numbered lines of HTRANS.C. All 192 cells of the TG-88 example agree with the computed lookup table. A host C build with DOS file-lookup adapters reproduced 67,032 shared ordinal conversions, five graphics cases and the three printed dBASE header types. The SPC-3000 table has an additional final-component slot. The [article receipt](0035.json) records a match across 177 files in two independent exports.
+
+## C를 배우자(8) : C언어의 파일처리, printed pages 20–33
+
+Restored the twelve pages of instruction and two pages of telephone-directory source, including all 225 numbered PHONE.C lines. Both copiers, the size utility and three-record save/reload passed host tests with the documented edits. The article is partial because a program brace has no legible source and the printed programs contain defects. The [article receipt](0002.json) records a match across 349 files in two independent exports.

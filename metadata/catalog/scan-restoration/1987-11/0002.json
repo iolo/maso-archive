@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-11/packages/whole-issue/0002.json",
+    "sha256": "166b72cf13d11e29c5ce2f4ff3c3b7f4bc14d784130671b3c900e64812f4ae2d",
+    "bytes": 83151
+  },
+  "title": "C를 배우자(8) : C언어의 파일처리",
+  "toc_entry_id": "maso-1987-11-toc-0002",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-11/restoration/whole-issue/articles/0002/map.json",
+    "sha256": "a89a2c484ffffef0f1bf40aba678489c1c053aee3b4d9db8da5b8061505a71d5",
+    "bytes": 46661
+  },
+  "reading": {
+    "path": "archive/scans/1987-11/restoration/whole-issue/articles/0002/reading.json",
+    "sha256": "f0a7c2561c1c5d78a9a1e669335189fe44dd6293c45b4a69053461b53ff93290",
+    "bytes": 115807
+  },
+  "native_manifest_sha256": "b61b84031b2edbbab32bf005b7594476f3f7a1d58b9cb69e013ba187a36a6b3a",
+  "independent_matching_files": 349,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "dfe418c2829a5a614347021f720b0f60b0a92753a33f5768e77c2c2538eb58c8",
+    "bytes": 8700
+  }
+}
