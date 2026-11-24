@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-07/packages/whole-issue/0021.json",
+    "sha256": "bfc7f6d77cd4b07672e80c8fba8a4ede2e3ecef85b84e00330785d7a25a80b43",
+    "bytes": 31483
+  },
+  "title": "프로그램 공장 : 해슁함수",
+  "toc_entry_id": "maso-1987-07-toc-0021",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0021/map.json",
+    "sha256": "676c22324a00cecbcc0e06c76a1395c1404b3034506a9a4e80b2f6a6886e27b4",
+    "bytes": 16998
+  },
+  "reading": {
+    "path": "archive/scans/1987-07/restoration/whole-issue/articles/0021/reading.json",
+    "sha256": "da84b242db9184e04b53db13a4b55cd4a7940ed29f369730f406eafb40468e51",
+    "bytes": 27864
+  },
+  "native_manifest_sha256": "c3a854e3d51183836727fa7fc00c509849682b5cebd5bb5a5a00fc6907639555",
+  "independent_matching_files": 141,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "6be86f97f892754334dc7f05d1a0e7ee171f948d95ec1b87e5c1bcaa7ac232eb",
+    "bytes": 999
+  }
+}

@@ -233,3 +233,7 @@ Restored the boxed word-processor sidebar below QA, including the account of ado
 ## 보석글 II, page 170, column join
 
 Verified the reconstructed spacing where the hardware requirement continues into the third column. The [article receipt](0043.json) records a match across 40 files in two independent exports.
+
+## 프로그램 공장 : 해슁함수, pages 138–141
+
+Restored the 14-entry tool directory, all three address grids, both worked examples and the flowchart with its two branches. The BASIC, MS FORTRAN and Turbo Pascal listings have a checked text download. The source note records the differing RIGHT$ examples and the printed FORTRAN substring. The [article receipt](0021.json) records a match across 141 files in two independent exports.
