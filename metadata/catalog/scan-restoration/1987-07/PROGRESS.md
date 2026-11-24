@@ -149,3 +149,7 @@ Restored the PLAY.BAS loader, 11 score commands and all 70 numbered lines of STI
 ## 도스를 넣어 드립니다, pages 119–121
 
 Restored the DOS disk-preparation article, sample batch file and the listing captioned AFTER.BAS. The printed loader opens PLAY.COM and its 864 bytes match the music program on pages 117–118. The disk utility itself is missing in print, so the article is partial. The [article receipt](0013.json) records a match across 113 files in two independent exports.
+
+## 정보시대의 책 · MS-DOS의 해설서, page 120
+
+Read the book advertisement below the disk-utility article, including the handbook cover, price, credits and publisher’s ordering details. The [supplementary receipt](unlisted-120.json) pins the transcription and original scan.
