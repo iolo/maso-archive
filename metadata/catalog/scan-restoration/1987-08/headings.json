@@ -1,0 +1,173 @@
+{
+  "volume": "1987-08",
+  "headings": [
+    {
+      "evidence": {
+        "path": "archive/scans/1987-08/restoration/whole-issue/headings/maso-1987-08-toc-0001.json",
+        "sha256": "ae26d0d7647d4684867b41a169ee4ee023b1bf438e37cd90068e5bd4332fd08b",
+        "bytes": 866
+      },
+      "validation": {
+        "path": "archive/scans/1987-08/restoration/whole-issue/headings/maso-1987-08-toc-0001-validation.json",
+        "sha256": "c7cb2e80dd8486105de9bd4102c3fb4af38c93fdc5097338d11370522162e9fd",
+        "bytes": 410
+      }
+    },
+    {
+      "evidence": {
+        "path": "archive/scans/1987-08/restoration/whole-issue/headings/maso-1987-08-toc-0004.json",
+        "sha256": "a62514355c4b1a7be25d753c23fef7e3d6d8a0e0ef44831b842f98d1ca7ddf23",
+        "bytes": 901
+      },
+      "validation": {
+        "path": "archive/scans/1987-08/restoration/whole-issue/headings/maso-1987-08-toc-0004-validation.json",
+        "sha256": "45ba3cd11e2af093e11a43d2ec00bfc444bdff53b00c16ce1b106fa335ce7e1c",
+        "bytes": 410
+      }
+    },
+    {
+      "evidence": {
+        "path": "archive/scans/1987-08/restoration/whole-issue/headings/maso-1987-08-toc-0052.json",
+        "sha256": "10f13559b5eef6ad19f611efdb3f0ee8bcdb46074e403af0e58537a483dc55bd",
+        "bytes": 839
+      },
+      "validation": {
+        "path": "archive/scans/1987-08/restoration/whole-issue/headings/maso-1987-08-toc-0052-validation.json",
+        "sha256": "968c47c0b90a4117cbb43911ee82f856933a097605e0cc96e831a6c33bfbe6a4",
+        "bytes": 410
+      }
+    },
+    {
+      "evidence": {
+        "path": "archive/scans/1987-08/restoration/whole-issue/headings/maso-1987-08-toc-0053.json",
+        "sha256": "c0f6d8554ed8c2286ad747a722125956ac4813d958abecb17c5c7a9b3ddf97ca",
+        "bytes": 839
+      },
+      "validation": {
+        "path": "archive/scans/1987-08/restoration/whole-issue/headings/maso-1987-08-toc-0053-validation.json",
+        "sha256": "d6eb5320dbbe9d4b27b62004fb14366d5017704126c90000e9513a7580d01e25",
+        "bytes": 410
+      }
+    },
+    {
+      "evidence": {
+        "path": "archive/scans/1987-08/restoration/whole-issue/headings/maso-1987-08-toc-0010.json",
+        "sha256": "79adfb27bc63f7da5484b0a189411157b9ed4245e2bb187be4e03b45a41d8e0a",
+        "bytes": 977
+      },
+      "validation": {
+        "path": "archive/scans/1987-08/restoration/whole-issue/headings/maso-1987-08-toc-0010-validation.json",
+        "sha256": "744ffec3848275828e58ca374be9df56e3a6868508b07e41a8aa49331150050b",
+        "bytes": 410
+      }
+    },
+    {
+      "evidence": {
+        "path": "archive/scans/1987-08/restoration/whole-issue/headings/maso-1987-08-toc-0017.json",
+        "sha256": "af5ad3ccdb376a1a4ae5d457d3101434bc48f4e85e36c67463ee4defbd5c27a6",
+        "bytes": 1154
+      },
+      "validation": {
+        "path": "archive/scans/1987-08/restoration/whole-issue/headings/maso-1987-08-toc-0017-validation.json",
+        "sha256": "9f2c99f242785621b4d987f56ea51c545cd464fc7c573a099cd489d4fcef0180",
+        "bytes": 412
+      }
+    },
+    {
+      "evidence": {
+        "path": "archive/scans/1987-08/restoration/whole-issue/headings/maso-1987-08-toc-0054.json",
+        "sha256": "8c9b6cc48ea5533fec19a4c9b041614ae0f1ca78863d9689fef561f145aff67a",
+        "bytes": 825
+      },
+      "validation": {
+        "path": "archive/scans/1987-08/restoration/whole-issue/headings/maso-1987-08-toc-0054-validation.json",
+        "sha256": "61fefa766fa69a109547cd638dc0a9e00bd76e43935f869550b64665b6a0ab1b",
+        "bytes": 410
+      }
+    },
+    {
+      "evidence": {
+        "path": "archive/scans/1987-08/restoration/whole-issue/headings/maso-1987-08-toc-0055.json",
+        "sha256": "5a24628934eb1425b39bb7e3edeeefa2d70f5000d30853e6310203b012568c1f",
+        "bytes": 824
+      },
+      "validation": {
+        "path": "archive/scans/1987-08/restoration/whole-issue/headings/maso-1987-08-toc-0055-validation.json",
+        "sha256": "b533f5e04f1a38627f5c09e30fb4144596d606fa25a23018ebb0d94159bf169e",
+        "bytes": 410
+      }
+    },
+    {
+      "evidence": {
+        "path": "archive/scans/1987-08/restoration/whole-issue/headings/maso-1987-08-toc-0032.json",
+        "sha256": "5294efd869d53867f51bc6557fc17c9e84bedbc1539438e7ddf097842b8ac6d2",
+        "bytes": 854
+      },
+      "validation": {
+        "path": "archive/scans/1987-08/restoration/whole-issue/headings/maso-1987-08-toc-0032-validation.json",
+        "sha256": "692bc14ce973ff4458cb7340964b9ef2c96229659997614e6c532e145f7cf30f",
+        "bytes": 410
+      }
+    },
+    {
+      "evidence": {
+        "path": "archive/scans/1987-08/restoration/whole-issue/headings/maso-1987-08-toc-0056.json",
+        "sha256": "2b160611b477364a574189b0ce18790098c35503ffe8a7c1a435f211bf5ab125",
+        "bytes": 836
+      },
+      "validation": {
+        "path": "archive/scans/1987-08/restoration/whole-issue/headings/maso-1987-08-toc-0056-validation.json",
+        "sha256": "098d239451d483fe57ae7dbcfc9473a7cc501c4780ed4aebf0730709333ab604",
+        "bytes": 410
+      }
+    },
+    {
+      "evidence": {
+        "path": "archive/scans/1987-08/restoration/whole-issue/headings/maso-1987-08-toc-0057.json",
+        "sha256": "9b6295deea4b91532f627c5aa8a269d2f81b596819a4ad84603d704023da4303",
+        "bytes": 840
+      },
+      "validation": {
+        "path": "archive/scans/1987-08/restoration/whole-issue/headings/maso-1987-08-toc-0057-validation.json",
+        "sha256": "69339686c98455068de4fba089ef56a559d70b174966838c68272263da7b23a7",
+        "bytes": 410
+      }
+    },
+    {
+      "evidence": {
+        "path": "archive/scans/1987-08/restoration/whole-issue/headings/maso-1987-08-toc-0037.json",
+        "sha256": "be2264eeb05c836a120d5033601f22ae7a4c01699362232968996a8045340af3",
+        "bytes": 857
+      },
+      "validation": {
+        "path": "archive/scans/1987-08/restoration/whole-issue/headings/maso-1987-08-toc-0037-validation.json",
+        "sha256": "49ce8094245100e08463283174cd07d65a0ec86fecf19690225daa3e88992741",
+        "bytes": 410
+      }
+    },
+    {
+      "evidence": {
+        "path": "archive/scans/1987-08/restoration/whole-issue/headings/maso-1987-08-toc-0040.json",
+        "sha256": "0644a3a92f649dd8ff01e7789f9b7d7368cd1a091d4021ef459891ce81310d44",
+        "bytes": 1000
+      },
+      "validation": {
+        "path": "archive/scans/1987-08/restoration/whole-issue/headings/maso-1987-08-toc-0040-validation.json",
+        "sha256": "06ecec16befbe7cdf56518393f6a2d9fb1157c787f3f02d159564eafd4c09e3c",
+        "bytes": 411
+      }
+    },
+    {
+      "evidence": {
+        "path": "archive/scans/1987-08/restoration/whole-issue/headings/maso-1987-08-toc-0047.json",
+        "sha256": "5ad9fc582ee8031fb9c072deb85a62c175e18d330f153b86f0a68c411e8834ad",
+        "bytes": 917
+      },
+      "validation": {
+        "path": "archive/scans/1987-08/restoration/whole-issue/headings/maso-1987-08-toc-0047-validation.json",
+        "sha256": "eb76117115b517ea04c9e726fd6c1d7ca054ced70aa60b281a456a18c602b240",
+        "bytes": 410
+      }
+    }
+  ]
+}

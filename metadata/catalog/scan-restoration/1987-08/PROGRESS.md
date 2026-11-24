@@ -7,3 +7,7 @@ Verified hashes, dimensions and reading order for all 246 supplied references. T
 ## Four cover faces
 
 Checked the masthead, date, price and disk-storage feature against the front cover. The other faces advertise 3M diskettes, DACOM-NET Service and the Samsung SPC-1500. The observations retain the visible wear on the spine and both inner binding edges. Two independent cover builds matched across 11 files. [Cover receipt](covers.json)
+
+## Printed contents and headings, page 9
+
+Read all three columns, including the news entries continuing at the top of the middle column. All 57 identities match printed entries. All 43 starting folios agree with the catalog, and 14 unpaginated headings have their own records and child links. The imprint dates serial 46 to August 1, 1987. [Contents receipt](contents-page.json) · [Heading receipts](headings.json)
