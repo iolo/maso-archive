@@ -151,3 +151,7 @@ Registered all three parts of the giro payment form, including the publisher, pa
 ## 1라인 콘테스트 공모안내, printed pages 18–21
 
 Restored the one-line BASIC contest, two-page illustration, entry form, 255-character limit, judging weights and awards. The source repeats the first-place heading in the prize table. The [article receipt](0042.json) records a match across 58 files in two independent exports.
+
+## Supplementary material on page 15
+
+Read the editor’s December assessment of IBM compatibles, 8-bit coverage, the two contests, RCOS and the 38.25-second robot record. Mapped the winter photograph. [Page receipt](unlisted-015.json)
