@@ -235,3 +235,7 @@ Restored all four MSX listings. All 123 row checksums agree across the 977-byte 
 ## 터보 파스칼 그래픽 툴박스, printed pages 124–128
 
 Restored 박태제’s MSX Turbo Pascal library and its demonstration. Checked all 447 library rows and 77 demo rows across ten printed panels, the lengths of seven byte-array initializers, and all four eight-byte sprite patterns. These were source checks. The programs were not run on an MSX. The [article receipt](0020.json) records a match across 153 files in two independent exports.
+
+## 터보 바이덱스 윈도우, printed pages 108–115
+
+Restored 이찬진’s Videx window routines, demonstration, alternate console-output routine and companion example. The five sideways listing pages are mapped in original scan coordinates. Checked the four listing sequences and verified that the split-row calculation accounts for every character across a 512-byte boundary. The [article receipt](0017.json) records a match across 260 files in two independent exports.

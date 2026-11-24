@@ -1,0 +1,58 @@
+{
+  "article": {
+    "path": "archive/scans/1987-10/packages/whole-issue/0017.json",
+    "sha256": "4e0ee1a6807c351a295bed3708ee5c9db08f3297b403b3665de32fdb1f3b13cb",
+    "bytes": 59981
+  },
+  "title": "터보 바이덱스 윈도우",
+  "toc_entry_id": "maso-1987-10-toc-0017",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0017/map.json",
+    "sha256": "3578b13011c4f7775788a7dbcb36bb9341def6c018ac8fa4978817548571202d",
+    "bytes": 34827
+  },
+  "reading": {
+    "path": "archive/scans/1987-10/restoration/whole-issue/articles/0017/reading.json",
+    "sha256": "2498c4df54cf62d79904181bd6c97abfb2bb0e9e1e178bdf768705faba52c8f6",
+    "bytes": 72305
+  },
+  "native_manifest_sha256": "6c3741a1a78baf8feb733248d3341a3ac15cfa9ea3671c4933f14020eca82e0d",
+  "independent_matching_files": 260,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "80cb5de21bef9d55e7314ae1c424b1b38dc4dac75b27af996df560c3a417694b",
+    "bytes": 21099
+  },
+  "source_checks": {
+    "listing_rows": [
+      {
+        "first_printed_number": 3,
+        "last_printed_number": 298,
+        "printed_rows": 264
+      },
+      {
+        "first_printed_number": 2,
+        "last_printed_number": 313,
+        "printed_rows": 271
+      },
+      {
+        "first_printed_number": 3,
+        "last_printed_number": 22,
+        "printed_rows": 18
+      },
+      {
+        "first_printed_number": 3,
+        "last_printed_number": 50,
+        "printed_rows": 44
+      }
+    ],
+    "screen_columns": 80,
+    "screen_rows": 24,
+    "window_slots": 20,
+    "screen_save_bytes": 5000,
+    "bank_size": 512,
+    "split_row_cases_checked": 3160
+  }
+}
