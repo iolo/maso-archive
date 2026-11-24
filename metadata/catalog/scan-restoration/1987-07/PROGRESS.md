@@ -125,3 +125,7 @@ Read the MV/15000 upgrade claim, both benchmark chart legends and the 1986 Compu
 ## TURBO/XT, AT 글방컴퓨터 新製品, page 7
 
 Read all four GBM model panels, their individual specifications, the free AutoCAD seminar and all eight July software announcements. The [supplementary receipt](unlisted-007.json) pins the transcription and original scan.
+
+## 사무실의 작은 정보기지, page 8
+
+Checked the GoldStar diskette advertisement, both capacity tables and all regional sales contacts against the scan. The [supplementary receipt](unlisted-008.json) pins the transcription and original scan.
