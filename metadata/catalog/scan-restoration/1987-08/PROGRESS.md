@@ -15,3 +15,7 @@ Read all three columns, including the news entries continuing at the top of the 
 ## 애독자 퀴즈, printed page 174
 
 Checked the previous answer, the entry count, the current question on floppy-drive motors and the Nashua photograph against the upper panel. The [article receipt](0028.json) records a match across 21 files in two independent exports.
+
+## 애독자 설문지, contents page 9, missing postcard at 175–176
+
+The contents identifies the reader questionnaire on 175. The source sequence and both donor notes confirm the two missing postcard faces. Its package is partial. The [article receipt](0029.json) records a match across 12 files in two independent exports.
