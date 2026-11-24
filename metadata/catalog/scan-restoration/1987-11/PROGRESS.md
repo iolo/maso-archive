@@ -75,3 +75,7 @@ Transcribed the 청운서림 computer-bookshop advertisement, including its memb
 ## 중앙한글 파일의 연결, printed pages 184–185
 
 Restored both BASIC programs and both file-layout diagrams, including the merge routine split at line 40 across the page turn. The downloadable listing retains the printed filename prompts and the external printer-system file references. The [article receipt](0027.json) records a match across 75 files in two independent exports.
+
+## QA, printed pages 153–154
+
+Restored four questions and answers, the Apple output diagram, the printer samples and the five-instruction listing. Checked all 11 printed bytes against the instruction addresses, opcodes and operands. The [article receipt](0019.json) records a match across 132 files in two independent exports.
