@@ -263,3 +263,7 @@ Restored the Turbo C window system, its six listings, and the prose examples. Ve
 ## I/O 라이브러리, printed pages 204–218
 
 Restored IO.INC, DATE.INC and IODEMO.PAS across 24 printed panels. Checked all 1,583 numbered rows, the two keyboard implementations, the pause messages and the date conversion arithmetic across a 400-year Gregorian cycle. The final demo output row on line 513 is illegible, so the article is partial. The [article receipt](0040.json) records a match across 285 files in two independent exports.
+
+## October 1987 volume assembly
+
+Assembled all 47 article packages, 13 non-owning contents headings, and four cover faces. The ledger reconciles all 244 numbered scans in reading order. Of these, 198 supply article evidence and 46 carry other material. Checked all 70 surveyed supplementary folios against their source-linked transcriptions, including the contents on page 9 and the reader notice on page 163. [Assembly receipt](volume-assembly.json) · [Supplementary page dispositions](unlisted-dispositions.json)
