@@ -127,3 +127,7 @@ Restored the Soyee relocation notice, including the annotated map and office con
 ## Supplementary material on page 129
 
 Restored the November calendar with its 30 dated rows, event titles, sponsors and telephone contacts. [Page receipt](unlisted-129.json)
+
+## Supplementary material on page 149
+
+Restored the Zemina MSX accessory price list and the Miseong repair shop advertisement. [Page receipt](unlisted-149.json)
