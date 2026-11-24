@@ -61,3 +61,7 @@ Checked all nine price rows, including the four HOPE configurations priced at 55
 ## 청계천 사람들, printed page 172
 
 Restored the Busan electronics-market report and map. Checked the four shop names, the telephone numbers and the original street and landmark labels. The [article receipt](0045.json) records a match across 37 files in two independent exports.
+
+## 소문난 잔치, printed pages 86–87
+
+Restored the report on the second UNICOSA exhibition and its four photographs. The opening describes 22 university clubs and later counts 23 exhibiting universities. The reading preserves both figures. The [article receipt](0050.json) records a match across 40 files in two independent exports.

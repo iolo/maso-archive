@@ -1,0 +1,23 @@
+{
+  "article": {
+    "path": "archive/scans/1987-09/packages/whole-issue/0050.json",
+    "sha256": "2312baacd642f9f473dd029dc82d9748e4be071bbc75d3d4078ba209ab0dad2a",
+    "bytes": 8522
+  },
+  "title": "소문난 잔치",
+  "toc_entry_id": "maso-1987-09-toc-0050",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0050/map.json",
+    "sha256": "25a8aced63a3b301d9fc9c3922884de97e774e43d546290b863562483ba615b5",
+    "bytes": 6494
+  },
+  "reading": {
+    "path": "archive/scans/1987-09/restoration/whole-issue/articles/0050/reading.json",
+    "sha256": "70a3957ec173b8e418cb4786577392dd80f3eb54d460a73ef0aa8d047588e9fa",
+    "bytes": 13766
+  },
+  "native_manifest_sha256": "3a8f66b8859477baabd94a33d4ba19efc312329e9b550f7d038365a8d7e90498",
+  "independent_matching_files": 40
+}
