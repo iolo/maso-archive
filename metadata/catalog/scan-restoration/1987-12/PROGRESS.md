@@ -203,3 +203,7 @@ Restored the JX-80 monitor article and the three listings. All 306 address-inclu
 ## Supplementary material on page 14
 
 Restored the Nashua diskette advertisement and the December importer and three-dealer panel. [Page receipt](unlisted-014.json)
+
+## Supplementary material on page 50
+
+Restored the two dBASE III Plus correspondence courses and the Busan ordering information below the article. [Page receipt](unlisted-050.json)
