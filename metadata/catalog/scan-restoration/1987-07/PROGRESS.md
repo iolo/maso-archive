@@ -241,3 +241,7 @@ Restored the 14-entry tool directory, all three address grids, both worked examp
 ## NASHUA DISKETTES, page 10
 
 Read the four media families, importer and four distributor listings. The product montage remains linked to the same reference page. The [supplementary receipt](unlisted-010.json) pins the transcription and original scan.
+
+## Intelligent AT · Intelligent XT+, page 11
+
+Read the model specifications from each table, the additional services box and the retailer address. The [supplementary receipt](unlisted-011.json) pins the transcription and original scan.
