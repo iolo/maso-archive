@@ -383,3 +383,7 @@ Read the competition timetable, submission address and the postal-service insert
 ## Supplementary material on page 13
 
 Read the contest continuation and enlarged the reduced postal directory. Directory sections II–IV keep their headings, building addresses, local exceptions, inherited prefix notation and district code ranges. [Page receipt](unlisted-013.json)
+
+## Supplementary material on page 1
+
+Read all five printer feature callouts, the product illustration and the enlarged national dealer directory. [Page receipt](unlisted-001.json)
