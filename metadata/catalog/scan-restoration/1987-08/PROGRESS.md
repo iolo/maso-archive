@@ -449,3 +449,7 @@ All 70 supplementary page transcriptions resolve to their surveyed source images
 ## C를 배우자(5) : 포인터와 배열, printed pages 20–32
 
 Transcribed the complete pointer and array lesson, including five C programs and nine diagrams. Checked the ten initial values in both sort programs and all five names in the pointer-array example. The comments, examples and unclear punctuation on page 32 retain their printed forms. The [article receipt](0002.json) records a match across 218 files in two independent exports.
+
+## 실전 MSX(15) : 인터프리터로의 접근(7), printed pages 36–43
+
+Restored the command interpreter lesson, including two diagrams, 128 ROM instructions and the LTRON source and dump. All 216 initialized program bytes match between the two listings and all 28 dump row checksums agree. The final eight dump bytes extend beyond the printed save range. The [article receipt](0005.json) records a match across 127 files in two independent exports.
