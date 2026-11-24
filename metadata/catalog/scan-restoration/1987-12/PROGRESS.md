@@ -287,3 +287,7 @@ Restored the payroll article, nine figures, all 37 database fields and five dBAS
 ## Supplementary material on page 35
 
 Restored GoldStar’s new Mapo address, the November 18 move date and the department telephone directory. [Page receipt](unlisted-035.json)
+
+## Supplementary material on page 40
+
+Restored the QUE-XT/AT advertisement in the right-hand panel of the FABS article, including its six affiliated institutes. [Page receipt](unlisted-040.json)
