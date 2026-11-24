@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-11/packages/whole-issue/0035.json",
+    "sha256": "15552e114db8d183747fbb11a66a2a25993a78af8919ce5fb60be1811c66fe41",
+    "bytes": 42294
+  },
+  "title": "문어발",
+  "toc_entry_id": "maso-1987-11-toc-0035",
+  "availability": "readable",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-11/restoration/whole-issue/articles/0035/map.json",
+    "sha256": "fc678fe2eae15fbfa9e53a39e40225a9406bc92206cafb43bb62483dd8c3c653",
+    "bytes": 22221
+  },
+  "reading": {
+    "path": "archive/scans/1987-11/restoration/whole-issue/articles/0035/reading.json",
+    "sha256": "2da6561153bed9886b0b84fff729d3e369d2ec7992e0f0e59d9dd171c96a747b",
+    "bytes": 73117
+  },
+  "native_manifest_sha256": "ac883c1849e24af6b1a5902859a8196664bfb0b7e4110295fc175a96bbeb3d53",
+  "independent_matching_files": 177,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "ae23425aa8d6efa5fa45aba58b57a50a07a9245a67c9d722ffce028e9fa28074",
+    "bytes": 10768
+  }
+}

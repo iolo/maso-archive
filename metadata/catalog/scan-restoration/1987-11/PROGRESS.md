@@ -423,3 +423,7 @@ Restored the Beagle Compiler review, eight worked examples, six listings, three 
 ## 특집1 : 한글표준안 코드에 대해서, printed pages 65–79 and 136
 
 Read all five sections, the figures, the 17-topic comparison and nine code charts. All 19 printed syllables in table II-4 match both EUC-KR decoding and decomposition through II-6. Enumerating 2,350 syllables also confirms the five missing intermediate forms discussed on page 73. The article preserves the reversed table references on 70 and the distinct font estimates on 72 and 78. The [article receipt](0033.json) records a match across 297 files in two independent exports.
+
+## 문어발, printed pages 106–112 and 230
+
+Recovered all three printed files including 279 numbered lines of HTRANS.C. All 192 cells of the TG-88 example agree with the computed lookup table. A host C build with DOS file-lookup adapters reproduced 67,032 shared ordinal conversions, five graphics cases and the three printed dBASE header types. The SPC-3000 table has an additional final-component slot. The [article receipt](0035.json) records a match across 177 files in two independent exports.
