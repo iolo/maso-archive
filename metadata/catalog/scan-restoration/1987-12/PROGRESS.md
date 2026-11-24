@@ -435,3 +435,7 @@ Restored four BASIC listings, three four-level figures and the discussion of ang
 ## 터보 바이덱스 윈도우 II, printed pages 206–213
 
 Restored Han In-cheol’s Turbo Videx Window II, the numbered WINDOW.SYS listing and its three assembly tables. The [article receipt](0027.json) records a match across 113 files in two independent exports.
+
+## CP/M판 COPY II PLUS - COPY II CPM, printed pages 214–230
+
+Restored Lee Jun-hee’s COPY II CPM article, all eight Pascal source files and 1,473 numbered rows. The partial article receipt records two clipped passages on pages 219 and 221. The [article receipt](0028.json) records a match across 200 files in two independent exports.

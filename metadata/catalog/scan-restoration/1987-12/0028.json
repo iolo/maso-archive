@@ -1,0 +1,28 @@
+{
+  "article": {
+    "path": "archive/scans/1987-12/packages/whole-issue/0028.json",
+    "sha256": "cdec288e0153a4eb636be1d00d93e680fd65e824679cfe2ea3c8df9d9f233ba2",
+    "bytes": 52464
+  },
+  "title": "CP/M판 COPY II PLUS - COPY II CPM",
+  "toc_entry_id": "maso-1987-12-toc-0028",
+  "availability": "partial",
+  "review_status": "sample-reviewed",
+  "map": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0028/map.json",
+    "sha256": "b655f15d2af57ccaa6901cee2d2f68bfb747189ae8ea131a4d1f79c5a2e632bd",
+    "bytes": 28571
+  },
+  "reading": {
+    "path": "archive/scans/1987-12/restoration/whole-issue/articles/0028/reading.json",
+    "sha256": "2fa462c9b19b2496a206c0c780dc454b4136d8aab16709f14f0aab006d079a13",
+    "bytes": 149265
+  },
+  "native_manifest_sha256": "c77d3b52afe75e10268184ecf1d0c4d0b5e1ac559a2794dc3d9123785124b858",
+  "independent_matching_files": 200,
+  "listing_download": {
+    "path": "listing.txt",
+    "sha256": "a46728832341b738d8ae71993f70eedafe4af814a3c4b142ccdd0b652671205d",
+    "bytes": 47125
+  }
+}
