@@ -59,3 +59,7 @@ Restored both sides of the reader postcard, including the 15 winner entries, Oct
 ## 컴퓨터 관련학과, printed page 167
 
 Transcribed the guidance for applicants and all five rows of the university department comparison. The three columns retain the curricula, career paths and institution lists in printed order. The [article receipt](0046.json) records a match across 52 files in two independent exports.
+
+## Supplementary panels on pages 158, 168 and 174
+
+The [Misung Electronics advertisement](unlisted-158.json) shares a page with the MSX peripherals survey, and the [contributor invitation](unlisted-168.json) sits beside the NEC report. The [survey editorial](unlisted-174.json) below the quiz records 716 reader responses, a mean score of 72.1 for September and plans for a November events calendar.
