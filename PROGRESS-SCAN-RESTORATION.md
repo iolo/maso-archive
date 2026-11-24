@@ -6,7 +6,9 @@ Updated 2026-11-24. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
 Restoration is in progress. The source inventory accounts for 242 numbered scans and four cover faces. The donor records a torn-out postcard at 175–176. [August restoration log](metadata/catalog/scan-restoration/1987-08/PROGRESS.md)
 
-The four covers and printed contents have been checked. Two of 43 article entries have verified packages, the quiz on page 174 and the partial questionnaire on the missing postcard. The separate survey editorial on page 174 and the six-entry disk-storage feature divider on page 67 have been transcribed.
+The source-location survey found body pages for 42 of the 43 article entries. The four covers, printed contents and 14 department headings have been checked. Thirteen articles have individually verified packages. Twelve are readable and the questionnaire on the missing postcard remains partial. Nine supplementary transcriptions include the unlisted file-merger program on page 202. [Source survey](metadata/catalog/scan-restoration/1987-08/source-location-survey.json)
+
+The restored Turbo file utility on pages 218–223 includes all 564 numbered Pascal lines. The sound lesson on pages 34–35 preserves matching data in BASIC, assembly operands and printed object bytes. Thirty article packages, further supplementary transcriptions and the independent whole-volume builds remain. [Turbo listing receipt](metadata/catalog/scan-restoration/1987-08/0038.json) · [Sound lesson receipt](metadata/catalog/scan-restoration/1987-08/0003.json)
 
 ## July 1987 scan volume
 
