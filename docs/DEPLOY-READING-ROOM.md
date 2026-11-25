@@ -30,7 +30,11 @@ verify absence; the transitional Worker filename block can then be removed.
 Keep the upload exclusion. This final cleanup is **not to run now**; unique OCR
 evidence must first be preserved in the migrated archive representation.
 
-The November 8, 2026 deployment contains all 21 completed PDF passes and all
+The November 25, 2026 local release contains **5,059 article records**, including
+3,386 CD records, 784 PDF records and 889 JPEG records from 23 scanned volumes.
+The December 1987 volume contributes 37 articles. [Verified local build](../metadata/catalog/reading-room-volunteer-2026-11-25-local.json)
+
+The November 8, 2026 deployment contained all 21 completed PDF passes and all
 three CDs: 4,170 records (784 PDF and 3,386 CD). March and July 1995 are included.
 The existing share token is retained and remains outside Git. Deployment and
 hosted verification evidence lives under
@@ -109,36 +113,48 @@ into chat, commit them, or run the deployment with shell tracing (`set -x`).
 
 ## Validate and deploy
 
-The prepared frontend is already built with relative URLs. When rebuilding it:
+Use the directory containing the verified **data export and frontend**. For the
+prepared November 25 release, set this shell variable from the repository root:
 
 ```sh
-make build-volunteer-reading-room VOLUNTEER_BASE=./
+reader=dist/reading-room-volunteer
+```
+
+To rebuild from archive inputs, use a fresh directory for both commands below.
+The first command builds the combined CD, PDF and JPEG catalog. The second
+compiles the frontend and preserves the data already in that directory.
+
+```sh
+reader=dist/reading-room-volunteer-rebuild
+make export-all-volunteer-reading-room PYTHON=.venv/bin/python VOLUNTEER_OUTPUT="$reader"
+make build-volunteer-reading-room VOLUNTEER_OUTPUT="$reader" VOLUNTEER_BASE=./
 ```
 
 Run the local dry run first. It needs neither credentials nor boto3:
 
 ```sh
-python3 tools/reading_room/deploy_cloudflare.py
+python3 tools/reading_room/deploy_cloudflare.py --output "$reader"
 ```
 
 It validates every staged data file against `data/manifest.json`, excludes OCR
 ZIPs from the upload inventory, verifies that the entry page uses relative asset
 URLs, and prints the upload size and file count. It makes no
-network requests, uploads nothing, and creates no secret. The current release
-has **274,615 files / 53.98 GB**, including 784 PDF and 3,386 CD records. Expect the full local hash pass to take
-some time.
+network requests, uploads nothing, and creates no secret. For the November 25
+release the preflight should report **5,059 articles, including 889 JPEG
+articles from 23 volumes**. It checks the selection and per-volume article
+counts before the full local hash pass.
 
 Then publish:
 
 ```sh
-.venv/bin/python tools/reading_room/deploy_cloudflare.py --apply
+.venv/bin/python tools/reading_room/deploy_cloudflare.py --output "$reader" --apply
 ```
 
 To deploy the full current reader and replace the share URL in one operation:
 
 ```sh
 .venv/bin/python tools/reading_room/deploy_cloudflare.py \
-  --output dist/reading-room-volunteer --apply --rotate-link --jobs 128
+  --output "$reader" --apply --rotate-link --jobs 128
 ```
 
 Token rotation takes effect after upload when the Worker is published. Existing
@@ -157,7 +173,7 @@ This command:
    Worker, its `ARCHIVE` R2 binding, and its `SHARE_TOKEN` secret. It disables
    Worker observability, enables the existing workers.dev endpoint, and disables
    preview URLs. It does not create a bucket, register a domain, or delete objects.
-6. Checks the hosted entry page and catalog against local hashes, checks response
+6. Checks the hosted entry page, catalog, scan volume documents and scan page indexes against local hashes, checks response
    headers, and verifies that an unlisted data URL returns 404.
 
 The initial upload may take a while because the collection has many small files.
@@ -190,14 +206,12 @@ link, including the token and the slash before `#/review`.
 
 ## Updates, recovery, and changing the link
 
-For frontend changes, rebuild and run `--apply` again. For new archive data,
-prepare and validate a new export first, then use `--output` if its location is
-different:
-
-```sh
-.venv/bin/python tools/reading_room/deploy_cloudflare.py \
-  --output dist/reading-room-volunteer-rebuild --apply
-```
+For frontend changes, rebuild the frontend in the selected directory and run
+`--apply` against it again. For new restorations, follow both rebuild commands
+and the dry run above, then publish from that same directory. A successful
+upload of an earlier export can still leave the new volumes absent. To check the
+November 25 release in the browser, open `#/issues/maso-1987-12` under the
+existing share link and look for its 37 articles.
 
 The upload is resumable: rerun the same command after an interruption. Files
 already uploaded and verified are skipped. SDK retries handle transient R2
@@ -213,10 +227,10 @@ the collection again:
 
 ```sh
 # Worker update; retain the share URL.
-.venv/bin/python tools/reading_room/deploy_cloudflare.py --apply --worker-only
+.venv/bin/python tools/reading_room/deploy_cloudflare.py --output "$reader" --apply --worker-only
 
 # Replace the share URL; old links will stop working once the Worker is deployed.
-.venv/bin/python tools/reading_room/deploy_cloudflare.py --apply --worker-only --rotate-link
+.venv/bin/python tools/reading_room/deploy_cloudflare.py --output "$reader" --apply --worker-only --rotate-link
 .venv/bin/python tools/reading_room/deploy_cloudflare.py --show-link
 ```
 
@@ -234,7 +248,7 @@ generating another link. Recover by adopting that token and redeploying:
 cp archive/operations/reading-room-deploy/share-token archive/operations/reading-room-deploy/share-token.previous
 # If this was the first deployment, skip the cp command above.
 mv archive/operations/reading-room-deploy/share-token.pending archive/operations/reading-room-deploy/share-token
-.venv/bin/python tools/reading_room/deploy_cloudflare.py --apply --worker-only
+.venv/bin/python tools/reading_room/deploy_cloudflare.py --output "$reader" --apply --worker-only
 ```
 
 The retry publishes the saved token consistently. If publication succeeded but

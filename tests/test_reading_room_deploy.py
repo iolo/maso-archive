@@ -40,7 +40,13 @@ class DeployTest(unittest.TestCase):
     def test_live_verification_identifies_client_and_checks_private_routes(self):
         token = 'a' * 43
         with self.temp_root_for_live_check() as root:
-            files = [deploy.inspect_file(root, name) for name in ('index.html', 'data/catalog.json')]
+            names = ('index.html', 'data/catalog.json', 'data/issues/1987-12.json',
+                     'data/volume-pages/1987-12.json')
+            for name in names[2:]:
+                path = root / name
+                path.parent.mkdir()
+                path.write_text('{}')
+            files = [deploy.inspect_file(root, name) for name in names]
             calls = []
             @contextmanager
             def open_request(request, timeout):
@@ -60,9 +66,14 @@ class DeployTest(unittest.TestCase):
             with patch.object(deploy, 'urlopen', side_effect=open_request), \
                     patch.object(deploy.time, 'sleep') as sleep, redirect_stdout(output):
                 deploy.verify_site(token, files)
-            self.assertEqual(len(calls), 4)
+            self.assertEqual(len(calls), 6)
+            self.assertIn(deploy.ORIGIN + '/' + token + '/data/issues/1987-12.json', calls)
             sleep.assert_called_once_with(3)
             self.assertNotIn(token, output.getvalue())
+            (root / 'data/issues/1987-12.json').write_text('{}stale')
+            with patch.object(deploy, 'urlopen', side_effect=open_request), \
+                    patch.object(deploy.time, 'sleep'), self.assertRaisesRegex(ValueError, 'live checks'):
+                deploy.verify_site(token, files)
 
     @contextmanager
     def temp_root_for_live_check(self):
@@ -75,12 +86,37 @@ class DeployTest(unittest.TestCase):
         self.root = Path(self.temp.name).resolve()
         (self.root / 'assets').mkdir()
         (self.root / 'data').mkdir()
+        metadata = self.root / 'metadata/catalog'
+        metadata.mkdir(parents=True)
+        for name, data in [('reading-room-jpeg-volumes.json', '[]'), ('reading-room-volunteer.json', '{}')]:
+            (metadata / name).write_text(data)
+        catalog_patch = patch.object(deploy, 'CATALOG_METADATA', metadata)
+        catalog_patch.start()
+        self.addCleanup(catalog_patch.stop)
+        (self.root / 'data/volunteer-inputs.json').write_text('{}')
         (self.root / 'assets/main.js').write_text('console.log("fixture")')
         (self.root / 'index.html').write_text('<script src="./assets/main.js"></script>')
         data = b'{"schemaVersion":3,"articles":[]}'
         (self.root / 'data/catalog.json').write_bytes(data)
-        manifest = {'kind': 'reading-room-static', 'files': [{'path': 'catalog.json', 'bytes': len(data), 'sha256': hashlib.sha256(data).hexdigest()}]}
+        manifest = {'kind': 'reading-room-static', 'jpegVolumes': [], 'files': [{'path': 'catalog.json', 'bytes': len(data), 'sha256': hashlib.sha256(data).hexdigest()}]}
         (self.root / 'data/manifest.json').write_text(json.dumps(manifest))
+
+    def test_stale_export_rejected_before_contacting_cloudflare(self):
+        manifest = self.root / 'data/manifest.json'
+        old = json.loads(manifest.read_bytes())
+        del old['jpegVolumes']
+        manifest.write_text(json.dumps(old))
+        with patch.object(deploy, 'credentials', return_value={}), patch.object(deploy, 's3_client') as remote:
+            with self.assertRaisesRegex(ValueError, 'make export-all-volunteer-reading-room'):
+                deploy.main(['--output', str(self.root), '--apply'])
+            remote.assert_not_called()
+
+    def test_catalog_must_contain_the_selected_articles(self):
+        pin = {'issueId': 'maso-1987-12', 'closeout': {'path': 'closeout.json'}}
+        (self.root / 'closeout.json').write_text('{"counts":{"article_packages":37}}')
+        (deploy.CATALOG_METADATA / 'reading-room-jpeg-volumes.json').write_text(json.dumps([pin]))
+        with patch.object(deploy, 'ROOT', self.root), self.assertRaisesRegex(ValueError, 'JPEG article counts'):
+            deploy.check_collection(self.root, {'jpegVolumes': [pin]})
 
     def test_dry_run_has_no_network_or_secret_side_effects(self):
         with patch.object(deploy, 'cloudflare') as api, patch.object(deploy, 's3_client') as s3, patch.object(deploy, 'save_token') as save, redirect_stdout(io.StringIO()):
@@ -113,7 +149,7 @@ class DeployTest(unittest.TestCase):
             deploy.inventory(self.root)
 
     def test_bad_hash_absolute_base_and_symlink_are_rejected(self):
-        (self.root / 'data/catalog.json').write_text('changed')
+        (self.root / 'data/catalog.json').write_text('{"articles": []}')
         with self.assertRaisesRegex(ValueError, 'manifest mismatch'):
             deploy.inventory(self.root)
         (self.root / 'index.html').write_text('<script src="/archive/assets/main.js"></script>')

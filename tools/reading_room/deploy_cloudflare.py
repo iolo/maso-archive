@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import base64
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
 import hashlib
@@ -26,6 +27,7 @@ TOKEN_FILE = ROOT / 'archive/operations/reading-room-deploy/share-token'
 WORKER_FILE = Path(__file__).with_name('cloudflare-worker.mjs')
 CACHE = 'private, no-store'
 USER_AGENT = 'maso-archive-deploy/1.0'
+CATALOG_METADATA = ROOT / 'metadata/catalog'
 
 
 @dataclass(frozen=True)
@@ -81,6 +83,32 @@ def inspect_file(root, relative, expected=None):
                 base64.b64encode(md5.digest()).decode(), content_type(path), before)
 
 
+def check_collection(root, manifest):
+    """Check publication scope against the repository, independently of the staged hashes."""
+    selected = json.loads((CATALOG_METADATA / 'reading-room-jpeg-volumes.json').read_bytes())
+    rebuild = 'Build a fresh data export with make export-all-volunteer-reading-room.'
+    if manifest.get('jpegVolumes') != selected:
+        raise ValueError(f'Staged export differs from the selected JPEG volumes. {rebuild}')
+    expected_inputs = json.loads((CATALOG_METADATA / 'reading-room-volunteer.json').read_bytes())
+    if json.loads(safe_file(root, 'data/volunteer-inputs.json').read_bytes()) != expected_inputs:
+        raise ValueError(f'Staged export differs from the selected CD/PDF inputs. {rebuild}')
+    articles = json.loads(safe_file(root, 'data/catalog.json').read_bytes())['articles']
+    scans = Counter(a['issue_id'] for a in articles if a.get('scanSourceKind') == 'jpeg-set')
+    expected_scans = {}
+    for volume in selected:
+        closeout = json.loads((ROOT / volume['closeout']['path']).read_bytes())
+        expected_scans[volume['issueId']] = closeout['counts']['article_packages']
+    if scans != expected_scans:
+        raise ValueError(f'Staged JPEG article counts differ from the volume closeouts. {rebuild}')
+    listed = {item['path'] for item in manifest['files']}
+    for issue_id in expected_scans:
+        date = issue_id.removeprefix('maso-')
+        if not {f'issues/{date}.json', f'volume-pages/{date}.json'} <= listed:
+            raise ValueError(f'Missing scan navigation files for {issue_id}. {rebuild}')
+    print(f'Publication catalog: {len(articles):,} articles, including {sum(scans.values()):,} '
+          f'JPEG articles from {len(selected)} volumes.', flush=True)
+
+
 def inventory(root):
     """Validate staged native data; publish reader assets without archival OCR ZIPs."""
     root = root.resolve()
@@ -96,6 +124,7 @@ def inventory(root):
     manifest = json.loads(manifest_file.path.read_text(encoding='utf-8'))
     if manifest.get('kind') != 'reading-room-static' or not isinstance(manifest.get('files'), list):
         raise ValueError('Not a reading-room export manifest')
+    check_collection(root, manifest)
     files = []
     seen = {'site/data/manifest.json', 'site/index.html'}
     for item in manifest['files']:
@@ -259,12 +288,15 @@ def save_token(token, path=TOKEN_FILE):
 
 def verify_site(token, files):
     by_key = {file.key: file for file in files}
+    scan_indexes = sorted(key.removeprefix('site/') for key in by_key
+                          if key.startswith('site/data/volume-pages/') and key.endswith('.json'))
+    volume_docs = ['data/issues/' + Path(index).name for index in scan_indexes]
     for attempt in range(6):
         try:
-            for relative in ('index.html', 'data/catalog.json'):
+            for relative in ('index.html', 'data/catalog.json', *volume_docs, *scan_indexes):
                 request = Request(ORIGIN + '/' + token + '/' + relative, headers={'User-Agent': USER_AGENT})
                 with urlopen(request, timeout=60) as response:
-                    digest = hashlib.sha256(response.read(by_key['site/' + relative].size)).hexdigest()
+                    digest = hashlib.sha256(response.read(by_key['site/' + relative].size + 1)).hexdigest()
                     if digest != by_key['site/' + relative].sha256:
                         raise ValueError('Hosted file checksum mismatch')
                     if response.headers.get('X-Robots-Tag') != 'noindex, nofollow, noarchive':
@@ -276,7 +308,8 @@ def verify_site(token, files):
             except HTTPError as error:
                 if error.code != 404:
                     raise ValueError('Expected 404 for unlisted path') from None
-            print('Live checks passed: index/catalog checksums, response headers, and missing-token 404.')
+            print(f'Live checks passed for index, catalog, {len(volume_docs)} scan volume documents '
+                  'and their page indexes, response headers, and missing-token 404.')
             return
         except (URLError, ValueError, TimeoutError, ConnectionError):
             if attempt == 5:

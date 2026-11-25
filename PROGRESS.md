@@ -1,5 +1,11 @@
 # Progress
 
+## 2026-11-25 — Volunteer deployment catalog mismatch
+
+The hosted catalog matched the November 8 CD/PDF catalog byte for byte, with 4,170 articles and zero JPEG articles. The hosted December 1987 contents document contained zero articles, and its scan page index returned HTTP 404. The November 25 local catalog contained all 5,059 records, including 37 from the December 1987 scans.
+
+Updated the deployment guide to use the same full export for preflight and publication. The uploader now checks the staged catalog against the selected scan volumes and their article counts. Hosted verification compares each scan volume’s contents and page index with the local files. The real CD/PDF-only export failed the new preflight as expected. All 17 uploader tests and 11 Worker tests passed. [Deployment guide](docs/DEPLOY-READING-ROOM.md)
+
 ## 2026-11-25 — Local volunteer build with all restored sources
 
 Built and verified `dist/reading-room-volunteer/` for local review. Its 5,059 records include 5,051 texts and 4,197 listings. The scan page browser includes 960 supplementary readings and all 5,822 supplied source images across the 23 scan volumes. Verified all 415,784 files in the data inventory, including the manifest. Browser checks covered each source collection, separate March 1984 PDF and JPEG article routes, a JPEG review region and the December 1987 unlisted Apple LIST feature. [Local build receipt](metadata/catalog/reading-room-volunteer-2026-11-25-local.json) · [Build guide](docs/READING-ROOM.md)
