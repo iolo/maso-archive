@@ -1,0 +1,56 @@
+{
+  "build": "reading-room-volunteer-2026-11-26-local",
+  "output": "dist/reading-room-volunteer",
+  "selection": [
+    "metadata/catalog/reading-room-volunteer.json",
+    "metadata/catalog/reading-room-jpeg-volumes.json"
+  ],
+  "comparison": "metadata/catalog/reading-room-volunteer-2026-11-25-local.json",
+  "migrationVerification": "metadata/catalog/pdf-restoration/storage-migration/conformance.json",
+  "counts": {
+    "issues": 176,
+    "tocEntries": 7110,
+    "articles": 5059,
+    "texts": 5051,
+    "listings": 4197,
+    "mediaRecords": 22820,
+    "covers": 173,
+    "coverAssets": 145
+  },
+  "recordsBySource": {
+    "cd1": 1088,
+    "cd2": 1330,
+    "cd3": 968,
+    "pdf": 784,
+    "jpeg": 889
+  },
+  "pdfVolumes": 21,
+  "scanVolumes": 23,
+  "distinctRestoredDates": 43,
+  "scanSourceImages": 5822,
+  "supplementaryTranscriptions": 960,
+  "pageReadings": 1257,
+  "pdfOcrZips": 0,
+  "preservedCoverThumbnails": 145,
+  "preservedTocAssets": 478,
+  "baseManifestSha256": "2278d97c2c84523e73b1e8ef8d38af49ceea0acd2a0dfc427c5f38c0f0bb7aa8",
+  "dataManifestSha256": "4837c40fc1ca79689b859c5989dd360bf5d23916ac8dedce936fedb224fa4b4b",
+  "appIndexSha256": "dde4c628438c23a2deb9345fae40719fe9ac5d3bc78d5362b69a8db3f7d1a2d0",
+  "inventoryFilesIncludingDataManifest": 414295,
+  "previousDataManifestSha256": "8392096aa6b31cfab2751049e4f8303e522ef2b38f93f5f9aba04028dfdc3476",
+  "previousInventoryFiles": 415784,
+  "scanPackageOcrZips": 815,
+  "verification": [
+    "Rebuilt the local reader with work and dist initially absent. Recreated the selected PDF and scan packages from archived pages and restoration records.",
+    "Matched the CD/PDF data manifest to the migration record, all 21 PDF and 23 scan volume manifests to their selections, and all three CD article identity and text-hash sets to their archived catalogs.",
+    "Checked the full published file inventory, size and SHA-256, article projections, table-of-contents and search links, source images and downloads.",
+    "Opened the review queue, one article from each CD, and the separate PDF and JPEG versions of the first March 1984 feature. Each version displayed its body and a source region.",
+    "Opened the December 1987 LIST supplementary transcription and matched the full-resolution file for page 153 to its archived SHA-256."
+  ],
+  "galleryInputs": "The exporter read the existing covers and tocs donation directories and refreshed archive/toc/images. All 145 cover thumbnails and 478 table-of-contents images matched the archived gallery pins.",
+  "automatedTests": {
+    "pythonPassed": 85,
+    "pythonSkipped": 3,
+    "webPassed": 31
+  }
+}
