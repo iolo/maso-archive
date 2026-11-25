@@ -1,5 +1,9 @@
 # Progress
 
+## 2026-11-25 — Published the combined volunteer reader
+
+Published the November 25 build to the existing volunteer share link. The hosted catalog has 5,059 article records, including 889 JPEG restorations across 23 volumes. The January 1987 volume now has 41 linked articles alongside its 49 contents entries. A browser check opened 붓한자루 from the volume screen and displayed the restored text. [Deployment receipt](metadata/catalog/reading-room-cloudflare-2026-11-25.json)
+
 ## 2026-11-25 — Volunteer deployment catalog mismatch
 
 The hosted catalog matched the November 8 CD/PDF catalog byte for byte, with 4,170 articles and zero JPEG articles. The hosted December 1987 contents document contained zero articles, and its scan page index returned HTTP 404. The November 25 local catalog contained all 5,059 records, including 37 from the December 1987 scans.

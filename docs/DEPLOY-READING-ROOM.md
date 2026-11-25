@@ -30,9 +30,9 @@ verify absence; the transitional Worker filename block can then be removed.
 Keep the upload exclusion. This final cleanup is **not to run now**; unique OCR
 evidence must first be preserved in the migrated archive representation.
 
-The November 25, 2026 local release contains **5,059 article records**, including
+The November 25, 2026 deployment contains **5,059 article records**, including
 3,386 CD records, 784 PDF records and 889 JPEG records from 23 scanned volumes.
-The December 1987 volume contributes 37 articles. [Verified local build](../metadata/catalog/reading-room-volunteer-2026-11-25-local.json)
+January 1987 contributes 41 articles, including 붓한자루 on page 69. [Deployment receipt](../metadata/catalog/reading-room-cloudflare-2026-11-25.json)
 
 The November 8, 2026 deployment contained all 21 completed PDF passes and all
 three CDs: 4,170 records (784 PDF and 3,386 CD). March and July 1995 are included.

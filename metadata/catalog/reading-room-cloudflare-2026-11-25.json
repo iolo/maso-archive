@@ -1,0 +1,30 @@
+{
+  "origin": "https://maso-archive-reading-room-volunteer.iolo.workers.dev",
+  "publishedAt": "2026-11-25T04:45:25.495424+00:00",
+  "verifiedAt": "2026-11-25T04:45:41.312489+00:00",
+  "dataManifestSha256": "8392096aa6b31cfab2751049e4f8303e522ef2b38f93f5f9aba04028dfdc3476",
+  "previousManifestSha256": "2c208334de6c77ab7b4bfaa710900018b2e5415386321caffe4bd226bbdeeb17",
+  "upload": {
+    "reusedFromPreviousManifest": 272270,
+    "uploaded": 141192,
+    "alreadyMatchingDeltaObjects": 1,
+    "uploadedBytes": 85936091062
+  },
+  "recordsBySource": {
+    "cd1": 1088,
+    "cd2": 1330,
+    "cd3": 968,
+    "pdf": 784,
+    "jpeg": 889
+  },
+  "catalogArticles": 5059,
+  "scanVolumes": 23,
+  "january1987": {
+    "tocEntries": 49,
+    "articleRecords": 41,
+    "browserArticle": "scan-maso-1987-01-toc-0002",
+    "openedRestoredText": true
+  },
+  "existingShareLinkPreserved": true,
+  "verificationScope": "Compared the hosted entry, catalog, January 1987 volume, one article document and its text with the prepared build. Followed the article link from the hosted volume in a browser and found the restored body."
+}
