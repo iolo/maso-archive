@@ -195,7 +195,9 @@ def check_preview(output, package):
 
 def validate_source(package, root=ROOT, *, inventory_pins=None):
     """Check source identity, inventory geometry and TOC eligibility without OCR."""
-    checked(root, {key: package['source'][key] for key in ('path', 'sha256', 'bytes')})
+    from .pdf_pages import mapped_pages
+    if mapped_pages(package, root) is None:
+        checked(root, {key: package['source'][key] for key in ('path', 'sha256', 'bytes')})
     checked(root, package['toc_pin'])
     if inventory_pins is None:
         if package['schema_version'] == 2:

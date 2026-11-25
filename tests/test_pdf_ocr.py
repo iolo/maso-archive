@@ -20,6 +20,30 @@ class PDFOCRTests(unittest.TestCase):
             with self.subTest(degrees=degrees):
                 self.check_shared_page(degrees)
 
+    def test_migrated_pdf_uses_pinned_png_without_donor(self):
+        from tools.pdf_restore.ocr import mapped_raster
+        from tools.pdf_restore.pdf_pages import mapped_pages, PROFILE
+        with tempfile.TemporaryDirectory() as name:
+            root = Path(name)
+            volume = root / 'archive/pdf/1984-03'
+            pages = volume / 'pages'
+            pages.mkdir(parents=True)
+            image_path = pages / 'page-001.png'
+            Image.new('RGB', (10, 15), 'red').save(image_path)
+            source = dict(path='donor.pdf', sha256='a' * 64, bytes=10)
+            page = dict(pdf_index=0, pdf_page=1, width_pt=10, height_pt=15, rotation=0,
+                        MediaBox=[0, 0, 10, 15], CropBox=[0, 0, 10, 15])
+            package = dict(schema_version=1, issue_id='maso-1984-03', source=source, pages=[page])
+            record = dict(page, image=pin(volume, 'pages/page-001.png'), scale_to=15)
+            write_json(volume / 'restoration/reference-pages.json',
+                       dict(profile=PROFILE, volume='1984-03', source=source, pages=[record]))
+            with mapped_raster(package, page, 15, mapped_pages(package, root), root) as frame:
+                self.assertEqual(frame.size, (10, 15))
+                self.assertEqual(frame.getpixel((0, 0)), (255, 0, 0))
+            Image.new('RGB', (10, 15), 'blue').save(image_path)
+            with self.assertRaisesRegex(ValueError, 'reference image differs'):
+                mapped_pages(package, root)
+
     def check_shared_page(self, degrees):
         scale_to = 4000 if degrees == 90 else 3000
         with tempfile.TemporaryDirectory() as temporary:

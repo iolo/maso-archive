@@ -37,14 +37,20 @@ def private_path(path, root):
 
 
 def verify_pin(root, record):
-    safe_path(root, record['path'])
+    path = safe_path(root, record['path'])
     if pin(root, record['path']) != record:
+        if path.parent.name == 'pages' and path.parent.parent.parent == root / 'archive/pdf':
+            from .source_raster import historical_bytes
+            historical_bytes(path.parent.parent, record)
+            return
         raise ValueError(f'Input hash/size changed: {record["path"]}')
 
 
-def atomic_json(path, value):
+def atomic_json(path, value, *, mode=None):
     """Commit a durable ledger before starting work and after every outcome."""
     with tempfile.NamedTemporaryFile(mode='w', dir=path.parent, prefix='.ledger-', delete=False) as f:
+        if mode is not None:
+            os.fchmod(f.fileno(), mode)
         json.dump(value, f, ensure_ascii=False, indent=2)
         f.write('\n')
         f.flush()
@@ -98,7 +104,7 @@ def configuration(region, overrides):
 
 def prepare(request_path, state, cache, root=ROOT, runtime=RUNTIME):
     root, runtime = Path(root).resolve(), Path(runtime).resolve()
-    state, cache = private_path(state, root), private_path(cache, root)
+    state, cache = private_path(state, root), cache_directory(root, cache)
     if state.exists():
         raise ValueError('Batch state already exists; resume it or name a new checkpoint')
     if state == cache or state.is_relative_to(cache) or cache.is_relative_to(state):
@@ -140,8 +146,14 @@ def prepare(request_path, state, cache, root=ROOT, runtime=RUNTIME):
         if not any(q['toc_entry_id'] == package['toc_entry_id'] and q['issue_id'] == package['issue_id']
                    and q['source_id'] == source['id'] for q in queue):
             raise ValueError('Article is not an existing eligible TOC entry')
-        protected.extend([item['map'], package['toc_pin'],
-                          {k: source[k] for k in ('path', 'sha256', 'bytes')}])
+        from .pdf_pages import mapped_pages
+        references = mapped_pages(package, root)
+        protected.extend([item['map'], package['toc_pin']])
+        if references is None:
+            protected.append({k: source[k] for k in ('path', 'sha256', 'bytes')})
+        else:
+            protected.extend({**record['image'], 'path': path.relative_to(root).as_posix()}
+                             for path, record in references.values())
         page_map = {p['pdf_index']: p for p in package['pages']}
         for page in page_map.values():
             original = source['pages'][page['pdf_index']]
@@ -184,6 +196,9 @@ def prepare(request_path, state, cache, root=ROOT, runtime=RUNTIME):
                 'exclusions': [r['bbox'] for r in package['excluded_regions'] if r['pdf_index'] == region['pdf_index']],
                 'toolchain': environment,
                 'config': configuration(region, {**request.get('config', {}), **overrides.get(region['id'], {})})}
+            if references is not None:
+                path, record = references[page['pdf_index']]
+                dependency['reference_page'] = {**record['image'], 'path': path.relative_to(root).as_posix()}
             tasks.append({'id': package['id'] + '/' + region['id'], 'article_id': package['id'],
                           'key': key(dependency), 'dependency': dependency,
                           'source_path': source['path'], 'map': item['map']})
@@ -228,10 +243,20 @@ def load_state(state, root, verify_environment=True):
     return plan, ledger
 
 
+def cache_directory(root, path):
+    cache = private_path(root / path, root)
+    if cache == root / 'archive/pdf/shared/restoration/batch-cache':
+        return root / 'work/cache/pdf-batch'
+    return cache
+
+
 def cache_result(cache, task):
     folder = cache / task['key']
     if not folder.exists():
-        return None
+        from .batch_observations import recover
+        recover(cache, task['key'])
+        if not folder.exists():
+            return None
     record = json.loads((folder / 'manifest.json').read_bytes())
     if record['key'] != task['key'] or record['dependency'] != task['dependency']:
         raise ValueError('Cache provenance differs')
@@ -252,9 +277,17 @@ def process_region(task, stage, scratch, root, runtime):
     dep = task['dependency']
     page, config = dep['page'], dep['config']
     page_key = key([dep['source_sha256'], page, config['scale_to']])
+    if 'reference_page' in dep:
+        page_key = key([page_key, dep['reference_page']])
     render = scratch / (page_key + '.png')
     started = time.monotonic()
-    if not render.exists():
+    if not render.exists() and 'reference_page' in dep:
+        from .pdf_pages import prepare_raster
+        reference = dep['reference_page']
+        verify_pin(root, reference)
+        with prepare_raster(safe_path(root, reference['path']), config['scale_to'], reference) as image:
+            image.save(render)
+    elif not render.exists():
         subprocess.run(['pdftoppm', '-f', str(page['pdf_page']), '-l', str(page['pdf_page']),
                         '-singlefile', '-scale-to', str(config['scale_to']), '-png',
                         str(root / task['source_path']), str(render.with_suffix(''))],
@@ -289,7 +322,7 @@ def resume(state, root=ROOT, max_tasks=None, retry=(), reason=None):
             row = ledger['tasks'][id]
             if row['status'] != 'failed' or row['failures'] >= 2:
                 raise ValueError('Retry requires one failed attempt; further recovery needs a new checkpoint')
-        cache = private_path(root / plan['cache'], root)
+        cache = cache_directory(root, plan['cache'])
         runtime = root / plan['runtime']
         with locked(cache), tempfile.TemporaryDirectory(dir=cache, prefix='.renders-') as temporary:
             attempted = 0
@@ -362,7 +395,7 @@ def resume(state, root=ROOT, max_tasks=None, retry=(), reason=None):
 def report(state, root=ROOT):
     root, state = Path(root).resolve(), Path(state).resolve()
     plan, ledger = load_state(state, root)
-    cache = root / plan['cache']
+    cache = cache_directory(root, plan['cache'])
     counts, articles, total_bytes, timing = {}, [], 0, {'render_crop_seconds': 0, 'ocr_seconds': 0}
     for task in plan['tasks']:
         status = ledger['tasks'][task['id']]['status']
@@ -424,7 +457,7 @@ def export(state, output, root=ROOT):
     with locked(state):
         plan, ledger = load_state(state, root)
         summary = report(state, root)
-        cache = root / plan['cache']
+        cache = cache_directory(root, plan['cache'])
         output.parent.mkdir(parents=True, exist_ok=True)
         with tempfile.TemporaryDirectory(dir=output.parent, prefix='.batch-export-') as temporary:
             stage = Path(temporary) / 'export'
@@ -503,7 +536,7 @@ def main():
     p = sub.add_parser('prepare')
     p.add_argument('--request', type=Path, required=True)
     p.add_argument('--state', type=Path, required=True)
-    p.add_argument('--cache', type=Path, default=ROOT / 'archive/pdf/shared/restoration/batch-cache')
+    p.add_argument('--cache', type=Path, default=ROOT / 'work/cache/pdf-batch')
     p = sub.add_parser('resume')
     p.add_argument('--state', type=Path, required=True)
     p.add_argument('--max-tasks', type=int)

@@ -1,0 +1,19 @@
+{
+  "step": "Shared OCR input preparation from archived reference pages",
+  "comparisons": [
+    {
+      "volume": "1984-03",
+      "selector": "pdf_page",
+      "number": 36,
+      "scale_to": 4000,
+      "verified_region_images": 4
+    },
+    {
+      "volume": "1983-12",
+      "selector": "source_index",
+      "number": 235,
+      "scale_to": 3000,
+      "verified_region_images": 3
+    }
+  ]
+}

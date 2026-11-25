@@ -42,8 +42,8 @@ Other printed-number fields remain unset.
 ## Files and verification
 
 - [Working-set README](../archive/scans/1984-11/README.md)
-- [Page list](../archive/scans/1984-11/page-list.csv)
-- [Generated overview](../work/scan-restoration/1984-11-migration/intake-views/review/overview.jpg) · Rebuild it and the contact sheets with `PYTHONPATH=.:src .venv/bin/python -m tools.pdf_restore.intake_views 1984-11`.
+- [Page list](../work/scan-restoration/1984-11/intake-views/page-list.csv)
+- [Generated overview](../work/scan-restoration/1984-11/intake-views/review/overview.jpg) · Rebuild it and the contact sheets with `PYTHONPATH=.:src python3 -m tools.pdf_restore.intake_views 1984-11`.
 - [Visual review](../archive/scans/1984-11/review.json)
 - [Extraction manifest](../archive/scans/1984-11/manifest.json)
 - [Fresh verification](../archive/scans/1984-11/review/verification.json)

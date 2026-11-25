@@ -1,0 +1,14 @@
+{
+  "volume": "1985-03",
+  "image_bindings": {
+    "path": "archive/pdf/1985-03/evidence/storage-migration/image-bindings.json",
+    "sha256": "fe8eacfe178cf7ac1effc159cfeb3b51d42f16eaafe877d715046324a19c56e5",
+    "bytes": 4313808
+  },
+  "distinct_images": {
+    "region": 2715,
+    "reference": 1382
+  },
+  "replayed_paths": 26820,
+  "comparison": "SHA-256 of each encoded historical image"
+}

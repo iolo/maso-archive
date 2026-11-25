@@ -43,8 +43,8 @@ Other printed-number fields remain unset.
 ## Files and verification
 
 - [Working-set README](../archive/scans/1984-03/README.md)
-- [Page list](../archive/scans/1984-03/page-list.csv)
-- [Generated overview](../work/scan-restoration/1984-03-migration/intake-views/review/overview.jpg) · Rebuild it and the contact sheets with `PYTHONPATH=.:src .venv/bin/python -m tools.pdf_restore.intake_views 1984-03`.
+- [Page list](../work/scan-restoration/1984-03/intake-views/page-list.csv)
+- [Generated overview](../work/scan-restoration/1984-03/intake-views/review/overview.jpg) · Rebuild it and the contact sheets with `PYTHONPATH=.:src python3 -m tools.pdf_restore.intake_views 1984-03`.
 - [Visual review](../archive/scans/1984-03/review.json)
 - [Extraction manifest](../archive/scans/1984-03/manifest.json)
 - [Fresh verification](../archive/scans/1984-03/review/verification.json)

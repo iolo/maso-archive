@@ -15,7 +15,8 @@ from PIL import Image, ImageCms, ImageOps, __version__ as pillow_version, featur
 from .export import ROOT, copy, digest, read, safe, write
 
 POLICY = 'thumbnail-v1'
-DEFAULT_OUTPUT = ROOT / 'archive/covers/derivatives'
+ARCHIVED_THUMBNAILS = ROOT / 'archive/covers/derivatives'
+DEFAULT_OUTPUT = ROOT / 'work/reading-room/cover-thumbnails'
 DEFAULT_CHECKPOINT = ROOT / 'archive/pdf/shared/restoration/covers'
 SETTINGS = dict(bounds=[480, 640], quality=80, optimize=True, mode='RGB',
                 orientation='exif-transpose', color='embedded-profile-to-sRGB',
@@ -43,6 +44,26 @@ def date_label(label):
 
 def pin(path):
     return dict(sha256=digest(path), bytes=path.stat().st_size)
+
+
+def cover_source(path):
+    path = Path(path)
+    if path.is_file() or not path.is_relative_to(DEFAULT_CHECKPOINT):
+        return path
+    from tools.pdf_restore.shared_history import materialize
+    shared = ROOT / 'archive/pdf/shared'
+    name = path.relative_to(shared).as_posix()
+    catalog = read(shared / 'restoration/historical-images.json')
+    expected = catalog['paths'][name]
+    output = safe(ROOT / 'work/pdf-storage-migration/shared', name)
+    if output.is_file() and digest(output) == expected:
+        return output
+    output.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=output.parent) as temp:
+        staged = Path(temp) / 'cover'
+        materialize(shared, name, staged, catalog)
+        staged.replace(output)
+    return output
 
 
 def discover(directory, checkpoint=None):
@@ -95,9 +116,10 @@ def discover(directory, checkpoint=None):
         if label in selected:
             continue  # Priority is resolved before opening/transforming the PDF image.
         path = safe(checkpoint, artifact['path'])
-        if pin(path) != {k: artifact[k] for k in ('sha256', 'bytes')}:
+        proof = pin(cover_source(path))
+        if proof != {k: artifact[k] for k in ('sha256', 'bytes')}:
             raise ValueError('Reviewed PDF cover bytes changed')
-        selected[label] = dict(kind='pdf', path=str(path.resolve()), **pin(path),
+        selected[label] = dict(kind='pdf', path=str(path.resolve()), **proof,
                                evidence=dict(ledgerSha256=digest(checkpoint / 'ledger.json'),
                                              review=review, sourceId=record['source_id']))
     return selected
@@ -117,7 +139,7 @@ def validate_thumbnail(path, record):
 
 
 def transform(source, target):
-    path = Path(source['path'])
+    path = cover_source(source['path'])
     with Image.open(path) as image:
         if image.format != 'JPEG':
             raise ValueError(f'Cover format disagrees with JPEG filename: {path.name}')
@@ -142,6 +164,26 @@ def transform(source, target):
 
 def validate_prepared(root, sources=False):
     root = Path(root)
+    if root.resolve() == ARCHIVED_THUMBNAILS:
+        scratch = ROOT / 'work'
+        scratch.mkdir(exist_ok=True)
+        with tempfile.TemporaryDirectory(dir=scratch) as temp:
+            staged = Path(temp)
+            source_manifest = safe(root, 'manifest.json')
+            shutil.copyfile(source_manifest, staged / 'manifest.json')
+            records = read(source_manifest)['records']
+            expected = {r['path'] for r in records} | {'manifest.json'}
+            if any(p.relative_to(root).as_posix() not in expected for p in root.rglob('*') if p.is_file()):
+                raise ValueError('Prepared thumbnail inventory differs')
+            for record in records:
+                source = safe(root, record['path'])
+                target = safe(staged, record['path'])
+                if source.is_file():
+                    shutil.copyfile(source, target)
+                else:
+                    original = safe(ROOT / 'archive/covers/originals', record['date'] + '.jpg')
+                    transform({**record['source'], 'path': str(original)}, target)
+            return validate_prepared(staged, sources)
     manifest = read(safe(root, 'manifest.json'))
     if manifest['policy'] != POLICY or manifest['settings'] != SETTINGS:
         raise ValueError('Thumbnail preparation settings differ; regenerate')
@@ -156,7 +198,7 @@ def validate_prepared(root, sources=False):
         if not re.fullmatch(rf'{label}-[0-9a-f]{{24}}-thumb\.jpg', record['path']):
             raise ValueError('Invalid derivative filename')
         validate_thumbnail(safe(root, record['path']), record)
-        if sources and pin(Path(record['source']['path'])) != {k: record['source'][k] for k in ('sha256', 'bytes')}:
+        if sources and pin(cover_source(record['source']['path'])) != {k: record['source'][k] for k in ('sha256', 'bytes')}:
             raise ValueError('Prepared thumbnail source changed')
     actual = {p.relative_to(root).as_posix() for p in root.rglob('*') if p.is_file()}
     if actual != paths | {'manifest.json'}:
@@ -177,6 +219,8 @@ def replace_directory(staged, output, backup):
 
 def prepare(directory=ROOT / 'covers', output=DEFAULT_OUTPUT, checkpoint=None):
     output = canonical_path(output)
+    if output == ARCHIVED_THUMBNAILS:
+        output = DEFAULT_OUTPUT
     separate(output, directory, checkpoint)
     selected = discover(directory, checkpoint)
     previous = {}
@@ -214,6 +258,8 @@ def prepare(directory=ROOT / 'covers', output=DEFAULT_OUTPUT, checkpoint=None):
 def attach_covers(output, catalog, directory, checkpoint=None, thumbnails=None):
     output = canonical_path(output)
     thumbnails = Path(thumbnails) if thumbnails is not None else DEFAULT_OUTPUT
+    if canonical_path(thumbnails) == ARCHIVED_THUMBNAILS:
+        thumbnails = DEFAULT_OUTPUT
     separate(output, directory, checkpoint, thumbnails)
     prepared = prepare(directory, thumbnails, checkpoint) if directory is not None or checkpoint is not None else {'records': []}
     records = []

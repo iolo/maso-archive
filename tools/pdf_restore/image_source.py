@@ -42,8 +42,16 @@ def validate_image_set(package, source, root=ROOT):
     descriptor = json.loads(checked_path(root, package['source']).read_bytes())
     if descriptor['kind'] != 'jpeg-set' or descriptor['issue_id'] != package['issue_id']:
         raise ValueError('Wrong JPEG source set')
-    for record in descriptor['cleanup'].values():
-        checked_path(root, record)
+    for name, record in descriptor['cleanup'].items():
+        if name == 'page-list.csv' and not (root / record['path']).is_file():
+            from tools.scan_tables import table_bytes
+            volume = root / 'archive/scans' / package['issue_id'].removeprefix('maso-')
+            relative = (volume / name).relative_to(root).as_posix()
+            data = table_bytes(volume, name)
+            if record != dict(path=relative, bytes=len(data), sha256=hashlib.sha256(data).hexdigest()):
+                raise ValueError('Recreated scan page list differs from the selected source set')
+        else:
+            checked_path(root, record)
     for record in descriptor.get('toc_inputs', []):
         checked_path(root, record)
     if source['pages'] != descriptor['pages']:
@@ -69,12 +77,12 @@ def prepare(issue, output, root=ROOT):
     manifest = json.loads((folder / 'manifest.json').read_bytes())
     review = json.loads((folder / 'review.json').read_bytes())
     cleanup = {name: pin(root, f'archive/scans/{issue}/{name}')
-               for name in ('manifest.json', 'review.json', 'page-list.csv')}
+               for name in ('manifest.json', 'review.json')}
     if review['manifestSha256'] != cleanup['manifest.json']['sha256']:
         raise ValueError('Cleanup review refers to another manifest')
     images = {i['path']: i for i in manifest['images']}
-    with (folder / 'page-list.csv').open(encoding='utf-8', newline='') as stream:
-        rows = list(csv.DictReader(stream))
+    from tools.scan_tables import table_bytes
+    rows = list(csv.DictReader(io.StringIO(table_bytes(folder, 'page-list.csv').decode('utf-8'))))
     if len(rows) != len(images) or {r['working_file'] for r in rows} != set(images):
         raise ValueError('Cleanup page list does not cover every master')
     printed = {r['path']: r['printedPage'] for r in review['printedPageSamples']}

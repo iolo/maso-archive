@@ -1,0 +1,63 @@
+{
+  "volume": "1984-03",
+  "step": "Canonical pages and independent native PDF volume rebuild before media retirement",
+  "page_map": {
+    "path": "archive/pdf/1984-03/restoration/reference-pages.json",
+    "sha256": "026beb61d7a102da17648a43670c6fc1176fcbab716b5ba6685ae023c3757020",
+    "bytes": 161495
+  },
+  "pages": 266,
+  "page_bytes": 780450385,
+  "historical_sample_pages_matched": 24,
+  "native_crops_exact": 1794,
+  "retained_native_inputs": 0,
+  "original_manifest": {
+    "path": "archive/pdf/1984-03/reference/manifest.json",
+    "sha256": "750c0869cdcae8bdc1c4bec085c53ba6679c3ce92dc088f7f78379f8ca3f812e",
+    "bytes": 1210238
+  },
+  "recipe": {
+    "path": "archive/pdf/1984-03/packages/shared-page-volume/recipe.json",
+    "sha256": "cba2c192d28929f086f6371b1fa369e9bc437371f4f97b508f4dd4bd994cc7e0",
+    "bytes": 11539
+  },
+  "native_manifest": {
+    "path": "manifest.json",
+    "sha256": "6ee37786e46b0727d25888d52a212dd83a94042ac37bed39f2ef6de67dcc1264",
+    "bytes": 1430702
+  },
+  "native_files": 6879,
+  "counts": {
+    "toc_entries": 44,
+    "classified_articles": 38,
+    "group_headings": 6,
+    "section_references": 0,
+    "unresolved_eligibility": 0,
+    "restoration_availability": {
+      "readable": 37,
+      "partial": 1,
+      "image-only": 0,
+      "failed": 0,
+      "unresolved": 0
+    },
+    "verification": {
+      "unreviewed": 0,
+      "sample-reviewed": 38,
+      "fully-reviewed": 0
+    }
+  },
+  "builds": [
+    "independent-01",
+    "repeat-01"
+  ],
+  "independent_inputs": "Canonical PNGs, reference page map, compact article inputs and volume recipe. A fresh process denied access to donor PDFs, historical package trees, prior outputs and caches.",
+  "historical_inventory": {
+    "path": "archive/pdf/1984-03/evidence/storage-migration/legacy-inventory/manifest.json",
+    "sha256": "db4f9d87c78225ab619ffc0c6e30949ae9a52350ebea81724bc01feaf997d647",
+    "bytes": 254
+  },
+  "historical_zip_paths": 446,
+  "distinct_containers": 84,
+  "distinct_container_members_checked": 11305,
+  "zip_members_missing_loose": 0
+}

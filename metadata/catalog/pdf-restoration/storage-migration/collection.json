@@ -1,0 +1,698 @@
+{
+  "volumes": [
+    {
+      "volume": "1983-11",
+      "receipts": [
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1983-11/after-cutover.json",
+          "sha256": "292bf9107fcd273d23ed8950f15116ecc469b71859f5632c8c43f824656c9add",
+          "bytes": 313
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1983-11/image-replay.json",
+          "sha256": "893fce9cf3b9b35d1a28a1ac6a79551fb361b23937877318a5418cc7190b4fc1",
+          "bytes": 393
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1983-11/independent.json",
+          "sha256": "7a1d8ae30442aa10876d74daa4eb783dfa2f057491d918f7e3e3199551bb71ad",
+          "bytes": 14142
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1983-11/media-cutover.json",
+          "sha256": "520e9969aef0d32764498b4555f984f19902b1d82a358112c32044eab07c496c",
+          "bytes": 968
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1983-11/storage.json",
+          "sha256": "f6e8024e61cecc5420a039a34db9ee99bf5147ba08dd51f80a982271c3a81a04",
+          "bytes": 527
+        }
+      ]
+    },
+    {
+      "volume": "1984-02",
+      "receipts": [
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1984-02/after-cutover.json",
+          "sha256": "21485783e59412c1cddff478437c15335e551c46141f4312bae9af067bacf93c",
+          "bytes": 313
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1984-02/image-replay.json",
+          "sha256": "a6591bb5e2eaedb2dae6e1ba13ed45a32afec47ed7b97a4465bd2f0022b7718a",
+          "bytes": 427
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1984-02/independent.json",
+          "sha256": "c04077aeaf093b88fc81a1ff0eeafd2082cf1144897b1cde0ef075b1b1965602",
+          "bytes": 15151
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1984-02/media-cutover.json",
+          "sha256": "7ef5a9029f504960bc71458525d862d3d6755d49662f7885629dfe427721dde2",
+          "bytes": 968
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1984-02/storage.json",
+          "sha256": "a33c35da6141a2e899deba6e4c54adf0886f17f346f9d5079cf604d3668eefcb",
+          "bytes": 528
+        }
+      ]
+    },
+    {
+      "volume": "1984-03",
+      "receipts": [
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1984-03/after-cutover.json",
+          "sha256": "6fc2f3664c6becce47ac1e8c9734f57093404c89ca807069bd5e2ede5205564f",
+          "bytes": 316
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1984-03/image-replay.json",
+          "sha256": "968d7609b0dfcb26e96247e90d8cc452d8626a2b9be5187a884685c1ab22c817",
+          "bytes": 423
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1984-03/independent.json",
+          "sha256": "c8c86f29165711bca63745baf044221be540426ff6e98a9b30874a6343400e6c",
+          "bytes": 2066
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1984-03/media-cutover.json",
+          "sha256": "0b1e0fecefc3fd22cdd2da53c62bbae7c88b0db4ea700b2705b3a675bf1fa0ab",
+          "bytes": 970
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1984-03/shared-ocr-inputs.json",
+          "sha256": "6ba3ee9531b849a34629a80c8b5aff7cbb67a18cc537ca2c9b08b3e541020bcc",
+          "bytes": 399
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1984-03/storage.json",
+          "sha256": "e5e5518ce5e91921b9ed0b10c7c906d4fc74e937aee078d603074e7c13c254b9",
+          "bytes": 529
+        }
+      ]
+    },
+    {
+      "volume": "1984-05",
+      "receipts": [
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1984-05/after-cutover.json",
+          "sha256": "b3781c74cff49091898944b49671fde0f7c3b94e8c7d24fad12bda5a34b7e0db",
+          "bytes": 313
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1984-05/image-replay.json",
+          "sha256": "024848571b0aa227fdb46b6aeec9ac431bf68512f9604471a232526a3ce47f76",
+          "bytes": 395
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1984-05/independent.json",
+          "sha256": "8208d8066a752a8786d399776d2365687b5e7f0a1cdaf75e28603888c1fe9648",
+          "bytes": 1730
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1984-05/media-cutover.json",
+          "sha256": "68ae323eaa97fccfc4d2335efe78682ca51a32d8af61b5dfebd340b05b45401f",
+          "bytes": 970
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1984-05/storage.json",
+          "sha256": "754bd053151d54b285300d5b363abd9da9c216ce1a2371b22d06429dfa8e9d53",
+          "bytes": 528
+        }
+      ]
+    },
+    {
+      "volume": "1984-06",
+      "receipts": [
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1984-06/after-cutover.json",
+          "sha256": "8ce76c60f8ce0444428f1214ad4112db485438256e977d4f9c780beb674b9733",
+          "bytes": 313
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1984-06/image-replay.json",
+          "sha256": "001a0590c76f83e812738eb19d509d4ddde30b57232fb21b6813a8f85b901658",
+          "bytes": 394
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1984-06/independent.json",
+          "sha256": "d1bbc493f02eb2ace292118e32699370db754e1479cab33abaa2d2dd1413158d",
+          "bytes": 15840
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1984-06/media-cutover.json",
+          "sha256": "e4f5e7f2f789a8bdd1dcff82ff1190e4b7f3dfb0da6aca619ac33b9867ee8b55",
+          "bytes": 968
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1984-06/storage.json",
+          "sha256": "7ccead55f92c1312c89d5e6d45421a532e4c18e47c54d41650c9b22d0d2a04d5",
+          "bytes": 527
+        }
+      ]
+    },
+    {
+      "volume": "1984-07",
+      "receipts": [
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1984-07/after-cutover.json",
+          "sha256": "89ff24c4904ce843df2582e4307451c1854245376d2411c699d1e54f4afc9f3a",
+          "bytes": 313
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1984-07/image-replay.json",
+          "sha256": "d6b539d52ad4c1c4af6fa17c9e9e29372339b904042aa04774acdecd456daa2a",
+          "bytes": 395
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1984-07/independent.json",
+          "sha256": "36c32d7ee904269f5fd6940ec6f8656cb4d8ea07e06b25423b057db6982adcde",
+          "bytes": 15252
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1984-07/media-cutover.json",
+          "sha256": "874e4c730a5604029cdf976ac9efb07087fc2d0b198a0f7ff0ba9778aab677bf",
+          "bytes": 968
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1984-07/storage.json",
+          "sha256": "fd415fc31861dbf43e0600a6f68f33f52b0bcbaea19a790385bb2d9be6209acd",
+          "bytes": 527
+        }
+      ]
+    },
+    {
+      "volume": "1984-08",
+      "receipts": [
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1984-08/after-cutover.json",
+          "sha256": "4fc7285cde62c9681dd7a07a0455f5c9ff16d77ff36f1c9756f3817fe7242ff5",
+          "bytes": 315
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1984-08/image-replay.json",
+          "sha256": "9d4bf5bd573d13b14afa7fe91fca32e101cec04c9e43b30b8d0912d616ccb2ac",
+          "bytes": 395
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1984-08/independent.json",
+          "sha256": "8ceee7588d3aac0f9414c092bcc9954d47e7de4999219e57ef1e60851acbe693",
+          "bytes": 1979
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1984-08/media-cutover.json",
+          "sha256": "768ed9f83462156d8802d66f2418ea54bb01a72c516daa097197d59d2d39892d",
+          "bytes": 970
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1984-08/storage.json",
+          "sha256": "296bab73f1d0f3b961da459cf980d8a152c15c18ab3f4ce9c3ef517ca2a2e20e",
+          "bytes": 529
+        }
+      ]
+    },
+    {
+      "volume": "1984-09",
+      "receipts": [
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1984-09/after-cutover.json",
+          "sha256": "6fe2a7cff77acaa31a8dddb673028681bcfad3f3e4c3343af7b593eb69525c4e",
+          "bytes": 312
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1984-09/image-replay.json",
+          "sha256": "dc2278db5cbaeb16f39de70c82f8d06c37e46c6d58ed7f597d512d3420d4fbfd",
+          "bytes": 395
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1984-09/independent.json",
+          "sha256": "0d093490f535b8d2dcd45fbf68205fcca86e721f5cda9db19923fefb9c0d8940",
+          "bytes": 1974
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1984-09/media-cutover.json",
+          "sha256": "6c9c96f7e6513df0ea5fe4e32bec86698becb1a4a77469f84cca8a230505a422",
+          "bytes": 967
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1984-09/storage.json",
+          "sha256": "cbd4f48f145983867f1ee373e1d8b77242b4ef83fe4eedd17c7d6aa26dfdbfa5",
+          "bytes": 527
+        }
+      ]
+    },
+    {
+      "volume": "1984-10",
+      "receipts": [
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1984-10/after-cutover.json",
+          "sha256": "4018e083c47600a0996cf810264272a33e4eadcf18d94c41627311cde95b71ae",
+          "bytes": 313
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1984-10/image-replay.json",
+          "sha256": "3abb9a5280e48cad1c39f49e107ae668aad95fc0c04e77a57aaa701c43c19360",
+          "bytes": 394
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1984-10/independent.json",
+          "sha256": "b39807306efdd4901dce74fb10e983a90ea8184952688b701d920648029ea141",
+          "bytes": 1975
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1984-10/media-cutover.json",
+          "sha256": "867c7c1dbfd95fa56431a02966ee89a182734a434497112c8fdcbf6ae81d7996",
+          "bytes": 968
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1984-10/storage.json",
+          "sha256": "ff6cbd44e80f1a6c190547310c99fb1b91c7d7aa8ee48733d6b084fb8e0cadf0",
+          "bytes": 527
+        }
+      ]
+    },
+    {
+      "volume": "1984-12",
+      "receipts": [
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1984-12/after-cutover.json",
+          "sha256": "e88dfdf8cf35528d75b3d3d9fc3e14725b2ba4f3d53426c097aa8d4cd3d3e19f",
+          "bytes": 313
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1984-12/image-replay.json",
+          "sha256": "7c012cb0b96ed221f46a7d221302db85571f9b1a7ba5bedb64201aabb1681cf5",
+          "bytes": 395
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1984-12/independent.json",
+          "sha256": "f310a5a948c89f43360449fc6d18bfa67bb41abb49e61a59009a84029fd035d9",
+          "bytes": 1978
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1984-12/media-cutover.json",
+          "sha256": "043866ad64f64a1db6b7193b95d5d40fd6ae404b8106637950987d2841e7db9a",
+          "bytes": 970
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1984-12/storage.json",
+          "sha256": "6ffa2768f0160b44221a716f8a090620db4150dc95e9a701f085d0d395062015",
+          "bytes": 529
+        }
+      ]
+    },
+    {
+      "volume": "1985-02",
+      "receipts": [
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1985-02/after-cutover.json",
+          "sha256": "25cdfed95359cfa010b1062b492d465b9ae39e91fdd6ab33f3f488868fde0e5b",
+          "bytes": 313
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1985-02/image-replay.json",
+          "sha256": "ed099421145214ad6c3ba2601511136f3fe7b2583f486372504f0edff300a7a5",
+          "bytes": 395
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1985-02/independent.json",
+          "sha256": "76f597e92f40ebcb796e32e4489870107aea9f9f73be66ac24cfad5de25529e4",
+          "bytes": 1979
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1985-02/media-cutover.json",
+          "sha256": "3594c800107683c958744380ec90cbb3c8f5c06f784e23cad03b1659fd7bc21a",
+          "bytes": 970
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1985-02/storage.json",
+          "sha256": "925e88703dc354f1c117c21f3b0a775e60465795052904a96b98b721dde4eac9",
+          "bytes": 529
+        }
+      ]
+    },
+    {
+      "volume": "1985-03",
+      "receipts": [
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1985-03/after-cutover.json",
+          "sha256": "3c08966415bdd716b71cfbc1b9eabe1429496b0cde698e16f8ef3b7d29d566f9",
+          "bytes": 313
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1985-03/image-replay.json",
+          "sha256": "658957f3ddb8e2ba1e9c48435d27fffc1bd08bb360397bf7e0d1ca1b329fcd63",
+          "bytes": 395
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1985-03/independent.json",
+          "sha256": "e54101b3817cc9eb9e4c51a3e4f0ade7e192b480fac2faeb385091c9639c444f",
+          "bytes": 1978
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1985-03/media-cutover.json",
+          "sha256": "d9f55da69d69cd830fd6ee4351dde1e1ce2404e947d76f23d934dc7bb1c48148",
+          "bytes": 970
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1985-03/storage.json",
+          "sha256": "f26d2e98324131f5e194a8e484b418d3c6fa5473cb75a2bae20ed14860fd7963",
+          "bytes": 529
+        }
+      ]
+    },
+    {
+      "volume": "1985-10",
+      "receipts": [
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1985-10/after-cutover.json",
+          "sha256": "8614cce1fea222f1889b269b44f29522a83e567f2203e884d60af3944af1bd24",
+          "bytes": 313
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1985-10/image-replay.json",
+          "sha256": "ee4059081e8612002f01fee2fd22e3c130a8831e5b8a76c94c19ce971f225144",
+          "bytes": 394
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1985-10/independent.json",
+          "sha256": "9fb8dfc08855b7c6c56a6e6f7810f188b95eb21aac6cd57698a71a9924efd45e",
+          "bytes": 1978
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1985-10/media-cutover.json",
+          "sha256": "3071fecbde793cda54883ce736af03d020269f2bfe1061e3f506a3645c9e10fd",
+          "bytes": 970
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1985-10/storage.json",
+          "sha256": "f5974735db103954fd0a410d2eedc00633f5a4ad607c631a1627852510e3f45c",
+          "bytes": 529
+        }
+      ]
+    },
+    {
+      "volume": "1985-11",
+      "receipts": [
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1985-11/after-cutover.json",
+          "sha256": "81d36b918768feb4f8116dc12fefa71b56a73965ff61fa2d8107ce8f61a22e19",
+          "bytes": 313
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1985-11/image-replay.json",
+          "sha256": "015dcc6e3fd5fe122d467896f757d5ab3564a618983cc92aabb38383719da259",
+          "bytes": 394
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1985-11/independent.json",
+          "sha256": "c5fb12c38c72bca264ed76fc19f467329590047df4e681768150d3b3a910d951",
+          "bytes": 1978
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1985-11/media-cutover.json",
+          "sha256": "bc41742847ff9181e502c9f681aa7c991b27a8572b9f8cde5fa1a107006ad592",
+          "bytes": 970
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1985-11/storage.json",
+          "sha256": "d7ba62bf2fd965d46987aebfbb7c4e2fa3979968fdddbb64faf9bee906c15dcd",
+          "bytes": 529
+        }
+      ]
+    },
+    {
+      "volume": "1988-01",
+      "receipts": [
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1988-01/after-cutover.json",
+          "sha256": "c1f84edc20348d63bf7ea961964b8de97ad46d097773a9f9f2b242b7825ea18a",
+          "bytes": 313
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1988-01/image-replay.json",
+          "sha256": "444778e38c736c9d643c96d99ec9625bc424cf8d4d5d235dc54c493b79b5742e",
+          "bytes": 395
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1988-01/independent.json",
+          "sha256": "ad92de6c85e66a30c00e406b405f1363ae15bceaaa7ca222fc388721e2d637d5",
+          "bytes": 1979
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1988-01/media-cutover.json",
+          "sha256": "cb5102bd8f2745946be0a17eae6dd7b083f0f557f08695fbf41823bbaab336fd",
+          "bytes": 970
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1988-01/original-closeout.json",
+          "sha256": "e4ea4adcaa416fa9e5c6dd0f538f3de22ade20b43efeb61e586ca38da63b31a6",
+          "bytes": 868
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1988-01/storage.json",
+          "sha256": "170abdef0d52ee1e8b6237ec4e5876dc9db3cba2ff9947cd9634193a11621253",
+          "bytes": 529
+        }
+      ]
+    },
+    {
+      "volume": "1991-08",
+      "receipts": [
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1991-08/after-cutover.json",
+          "sha256": "ba0be14ab4f293eb14837199d68b4831085c6d73aeaae6f531ac1f7ca0119b66",
+          "bytes": 313
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1991-08/image-replay.json",
+          "sha256": "ce684545f6671a1a64d8f3e1679db4feca634dd02bca01cddcc6f37dc2c82632",
+          "bytes": 395
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1991-08/independent.json",
+          "sha256": "0f4a981e9828c5a1332b95555e45ad644d0d6fda5d9df77c06dcf800dc2e4366",
+          "bytes": 1979
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1991-08/media-cutover.json",
+          "sha256": "f2c85d4d5d37a0b0d75b9cf5f8f561a6e9084aaa999570cd7d033b8d9d47d955",
+          "bytes": 970
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1991-08/original-closeout.json",
+          "sha256": "586ca06982c8d216e0870cf7c4fb7625422154a9eff8041065cdd63c39a0d36a",
+          "bytes": 775
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1991-08/storage.json",
+          "sha256": "6e8f4c773ea369ea4febc9650361cb82dca548c2054faf1c2d213ba750fa2453",
+          "bytes": 529
+        }
+      ]
+    },
+    {
+      "volume": "1991-09",
+      "receipts": [
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1991-09/after-cutover.json",
+          "sha256": "0da99cefe6777344907dc0b733b8625708d62d552bdf742966c9e3afbe2bdcfa",
+          "bytes": 313
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1991-09/image-replay.json",
+          "sha256": "6ade72aed5902a0776f6d68fda7a633aeb4c9554eebd012895d64406014debab",
+          "bytes": 395
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1991-09/independent.json",
+          "sha256": "2a05a924c3ce75e675209eb3ffc6d880c1bb22384844dc0291d4722892923a6c",
+          "bytes": 1978
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1991-09/media-cutover.json",
+          "sha256": "285a7bfce0ae89b07a5f8e013f08595dd8df3849f728095ab443e89d7b1288bd",
+          "bytes": 970
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1991-09/original-closeout.json",
+          "sha256": "18b40e652433c3faec122172ded061854a31fa7e9f31195ea923a4608763b78f",
+          "bytes": 775
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1991-09/storage.json",
+          "sha256": "a7c4789bb2adb0699e3f6f1f1064b273b61c68cc8fb9d79d093e53675f9dcd9d",
+          "bytes": 529
+        }
+      ]
+    },
+    {
+      "volume": "1992-12",
+      "receipts": [
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1992-12/after-cutover.json",
+          "sha256": "6ecb1e0dfac75525010bb4a107cac4c0bc81babcaef4b7b3d573ca73a8083e60",
+          "bytes": 313
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1992-12/image-replay.json",
+          "sha256": "f2e298dc740510bf71ce8b7bc3573cc59cd467ed311b20006df0fd1188ff8ed8",
+          "bytes": 395
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1992-12/independent.json",
+          "sha256": "37e8115b53651be03100c7f921417daf71458eaed70f1da5fa8e2a55b31a30a2",
+          "bytes": 1980
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1992-12/media-cutover.json",
+          "sha256": "68f7b0dcc37b6d088905d93e8794fa4550947b531611da3068265e71dc88a634",
+          "bytes": 970
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1992-12/original-closeout.json",
+          "sha256": "62910f1777f8436e14ba3e76733ae39eba18eaec22936043df95c6de68827a21",
+          "bytes": 871
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1992-12/storage.json",
+          "sha256": "9091f03f08d59ad107239f8a6833316d4edb99a9aad5e3798298c64341f718f4",
+          "bytes": 529
+        }
+      ]
+    },
+    {
+      "volume": "1993-03",
+      "receipts": [
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1993-03/after-cutover.json",
+          "sha256": "340722409bc842610d2493f58d23e147d73c4272952c8cd9c93a902c63ad20a2",
+          "bytes": 313
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1993-03/image-replay.json",
+          "sha256": "035f9c96179ca53972892e260b6dbd314f73cd7bac1dfcaec1596888f293432e",
+          "bytes": 395
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1993-03/independent.json",
+          "sha256": "5c356fa5d23dc30ec115f6c644701cceb2bb2f874870c68b7a48bc9c285a75d1",
+          "bytes": 2016
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1993-03/media-cutover.json",
+          "sha256": "d23a6a9033a3a3f86abd52c2d3c000abe7a1741348a1cec385489888604ac34b",
+          "bytes": 970
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1993-03/original-closeout.json",
+          "sha256": "5943992ec289d5f3a5343fb90d4f0ecc35b978dea5fa44656824562a6627e8e5",
+          "bytes": 903
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1993-03/storage.json",
+          "sha256": "3e1db48dda96e955c7e7725cd32145da66605d77f6839e259fee56cec28881ca",
+          "bytes": 530
+        }
+      ]
+    },
+    {
+      "volume": "1995-03",
+      "receipts": [
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1995-03/after-cutover.json",
+          "sha256": "9454c098dce46cdde942cb53abe51177f22b5f204d1d6c6b66b5fca5c264c2f7",
+          "bytes": 313
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1995-03/image-replay.json",
+          "sha256": "6d42b75b429cd45b59a77a1d2865fb3c102975fdbe3760c5323c92b559faa065",
+          "bytes": 395
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1995-03/independent.json",
+          "sha256": "5ed3a54b1f8f2beb7012e122605ed4328925a7f83564f025b5a1328ea0166459",
+          "bytes": 2019
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1995-03/media-cutover.json",
+          "sha256": "eedba32c3ab695f2ea79346f1d6974152af3eb532f038b5a2295bd9f48b3406b",
+          "bytes": 970
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1995-03/original-closeout.json",
+          "sha256": "aa900065016d5cea3a37b43b8e7a68c379af94ad8b906c57e66bfe334f7861f9",
+          "bytes": 905
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1995-03/storage.json",
+          "sha256": "126786ecad1fba6d67fafee87c218533a4ad560b7e52d4cd789717693a219a18",
+          "bytes": 529
+        }
+      ]
+    },
+    {
+      "volume": "1995-07",
+      "receipts": [
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1995-07/after-cutover.json",
+          "sha256": "507a60e828982440cb5f6557dac35357aff9b1de3b8f96aaf8bd5c73a583ba50",
+          "bytes": 313
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1995-07/image-replay.json",
+          "sha256": "3b59631e943c6efd25f47b4b1e101832723fdc7297ec4435ec9868944272328d",
+          "bytes": 396
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1995-07/independent.json",
+          "sha256": "5b402e8b481ee1422e58460c77ed0433b9a6f51c6c94d14a8ddaaf80b3c34bfc",
+          "bytes": 2058
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1995-07/media-cutover.json",
+          "sha256": "dbb9e9c7770de2d25da22ed4286146de43aecd34de4d8823965283b7839052cb",
+          "bytes": 971
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1995-07/original-closeout.json",
+          "sha256": "17b40821a42045b9e4f6d364811889ad29936427272f9944f7221b0b4d14caec",
+          "bytes": 944
+        },
+        {
+          "path": "metadata/catalog/pdf-restoration/storage-migration/1995-07/storage.json",
+          "sha256": "c28807d26c2857b8bd5277ff0d54d309b39783d467f52acac8de5b2260d70b09",
+          "bytes": 530
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "reference_pages": 6615,
+    "articles": 784,
+    "toc_entries": 1021,
+    "exact_native_crops": 58948,
+    "retained_native_inputs": 755,
+    "historical_images_replayed": 566574,
+    "historical_zip_paths": 7779,
+    "zip_members_checked": 362325,
+    "before_allocated_file_bytes": 410625380352,
+    "after_allocated_file_bytes": 111539605504,
+    "saved_allocated_file_bytes": 299085774848
+  },
+  "page_audit": {
+    "path": "metadata/catalog/pdf-restoration/storage-migration/reference-pages.json",
+    "sha256": "310ab7809d06577d486d1c2198377d42e230f9d0341d2cf04a964e9ed1f14088",
+    "bytes": 10203
+  },
+  "reader_audit": {
+    "path": "metadata/catalog/pdf-restoration/storage-migration/reader-check.json",
+    "sha256": "1c036ebd1935ac4536a94068f12e250941ff0a748790dfe7760ab72b233ca449",
+    "bytes": 564
+  },
+  "measurement": "Distinct regular-file inodes within each dated archive/pdf volume, allocated blocks times 512."
+}

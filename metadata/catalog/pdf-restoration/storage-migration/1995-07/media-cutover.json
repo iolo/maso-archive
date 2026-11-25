@@ -1,0 +1,27 @@
+{
+  "volume": "1995-07",
+  "native_manifest": {
+    "path": "manifest.json",
+    "sha256": "44579aa54c73d30c7642b291f72ace38091ab5477c44ef525db369cdc92778b4",
+    "bytes": 5123245
+  },
+  "reference": {
+    "path": "archive/pdf/1995-07/reference/storage.json",
+    "sha256": "5158429fbf50c2e9de4071e14a70e3192411716575d068963d98b39a002766c4",
+    "bytes": 615
+  },
+  "bindings": {
+    "path": "archive/pdf/1995-07/evidence/storage-migration/image-bindings.json",
+    "sha256": "7ace27e157324b1eb0e8396a9af1430cfdf46f2d598e5c8dc67e7ad14fbb6cab",
+    "bytes": 12670883
+  },
+  "historical_inventory": {
+    "path": "archive/pdf/1995-07/evidence/storage-migration/legacy-inventory/manifest.json",
+    "sha256": "6780dde92d53654a7f08dd0b0bf16bee0ab9543b90ac32bdae2690ac44c10652",
+    "bytes": 256
+  },
+  "retired_paths": 68901,
+  "retired_logical_bytes": 33484975339,
+  "retired_allocated_bytes": 33625280512,
+  "rollback": "work/pdf-storage-migration/1995-07/retired-media"
+}

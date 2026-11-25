@@ -86,23 +86,19 @@ dist/                      assembled readers
   reading-room-cd/         CD-only reader, when regenerated
 ```
 
-For a new issue, use `archive/pdf/YYYY-MM/restoration/batch-NN/` during work,
-`packages/` for checked article/batch exports, `reference/` for the final issue,
-and `evidence/` for closeout reports and comparison evidence. Keep each exported
-package self-contained: do not add notes inside a hash-manifested package.
+PDF volumes share one canonical PNG set at `archive/pdf/YYYY-MM/pages/page-NNN.png`
+in one-based PDF page order. Store original OCR, mappings, corrections and
+their provenance under `restoration/`, selected build descriptors under
+`packages/`, and unique review evidence under `evidence/`. The selection in
+`reference/storage.json` identifies the accepted native volume. Generate the
+self-contained article and volume packages, including their images, downloads
+and manifests, under `work/`.
 
-If the storage plan is adopted, older PDF issues will share one canonical
-PNG page set at `archive/pdf/YYYY-MM/pages/page-NNN.png`, numbered by one-based
-PDF page order. Articles and batches will reference those pages and record
-their image variants as recipes. The migration and verification sequence is
-in the [archive storage plan](../PLAN-ARCHIVE-STORAGE.md#older-pdf-restorations-after-adoption).
-
-Keep raw OCR, source-region mappings, corrections, review decisions, recipes,
-runtime fingerprints, failure records and required crops alongside that issue.
-OCR called a “cache” can be provenance; a model rerun need not reproduce the
-same output. Existing OCR caches, trials, screenshots and uncertain material
-were therefore retained. Only the historical TOC cache, which reconstructs
-from recorded Git blobs and checks every hash, moved to `work/`.
+The shared PDF batch cache rebuilds from the original OCR observations. The
+21 migrated PDF volumes preserve source, review and failure records. Superseded
+checkpoint presentations can be retired after checking the accepted build and
+the original review evidence. The catalog records each disposition.
+[Unified archive storage plan](../PLAN-ARCHIVE-STORAGE.md)
 
 An output belongs in `work/` only if all inputs and instructions are preserved,
 regeneration has been checked, and no correction, review or provenance relies on

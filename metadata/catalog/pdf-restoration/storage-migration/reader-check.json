@@ -1,0 +1,22 @@
+{
+  "counts": {
+    "covers": 173,
+    "tocEntries": 7110,
+    "mediaRecords": 18752,
+    "coverAssets": 145,
+    "texts": 4162,
+    "listings": 3672,
+    "articles": 4170,
+    "issues": 176
+  },
+  "pdfIssues": 21,
+  "pdfArticles": 784,
+  "preservedCdArticles": 3386,
+  "manifestSha256": "2278d97c2c84523e73b1e8ef8d38af49ceea0acd2a0dfc427c5f38c0f0bb7aa8",
+  "selection": {
+    "path": "metadata/catalog/reading-room-volunteer.json",
+    "sha256": "3e7506aa33ae899cbb3366b7c2bd6ea4e38066fd3e45a646aceed617f750126e",
+    "bytes": 6546
+  },
+  "pdf_article_zips": 0
+}

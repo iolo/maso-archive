@@ -1,0 +1,31 @@
+{
+  "volume": "1991-09",
+  "revision": "c1f478ce7724ea8f5a3ccfe81ef4896d3b9cc969",
+  "native_manifest": {
+    "path": "manifest.json",
+    "sha256": "83f25fb6b6112ba0b098ea06f4fdd65d9f33f3ca871bb3739e78089f60956aa6",
+    "bytes": 2032071
+  },
+  "validators": {
+    "assembly_dispatch.py": "8efaceaf06efb9eb370b1c3771633c837871d24295cfe6196d0fb5ef81e979af"
+  },
+  "counts": {
+    "toc_entries": 29,
+    "classified_articles": 23,
+    "group_headings": 4,
+    "section_references": 2,
+    "unresolved_eligibility": 0,
+    "restoration_availability": {
+      "readable": 23,
+      "partial": 0,
+      "image-only": 0,
+      "failed": 0,
+      "unresolved": 0
+    },
+    "verification": {
+      "unreviewed": 0,
+      "sample-reviewed": 23,
+      "fully-reviewed": 0
+    }
+  }
+}

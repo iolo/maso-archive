@@ -20,10 +20,11 @@ def verify_manifest(folder, expected, checker, issue_id, toc_entry_id=None):
         raise ValueError(f'Component identity differs: {folder}')
 
 
-def materialize(selection_path, cache):
+def materialize(selection_path, cache, destination=None):
     selection = read(selection_path)
     issue_id = selection['issue_id']
-    destination = safe_path(ROOT, selection['component_root'])
+    if destination is None:
+        destination = safe_path(ROOT, selection['component_root'])
     if not all(p.resolve().is_relative_to(ROOT / 'work') for p in (destination, cache)):
         raise ValueError('Choose native output and crop cache under work/')
     destination.mkdir(parents=True, exist_ok=True)

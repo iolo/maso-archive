@@ -1,0 +1,68 @@
+{
+  "volume": "1984-12",
+  "page_map": {
+    "path": "archive/pdf/1984-12/restoration/reference-pages.json",
+    "sha256": "37ad572f6fbd3629ee669dc29b6a6c3aa487046e203bad6095d095db6159a1ea",
+    "bytes": 157798
+  },
+  "pages": 260,
+  "page_bytes": 537281862,
+  "native_crops_exact": 1836,
+  "retained_native_inputs": 26,
+  "original_manifest": {
+    "path": "archive/pdf/1984-12/reference/manifest.json",
+    "sha256": "7f7ef22cdadb942ca7a1c66626412ac47b362ea23b3288af98b7b0c417b73343",
+    "bytes": 1200373
+  },
+  "recipe": {
+    "path": "archive/pdf/1984-12/packages/shared-page-volume/recipe.json",
+    "sha256": "6a9a79e5d60d6e9733a3ecb5ecd2993f7d98c7a5a6e91765455acdc3819c52dd",
+    "bytes": 9366
+  },
+  "native_manifest": {
+    "path": "manifest.json",
+    "sha256": "60a791a822f1624f99e7b0e73a94f3bcae16dde116be0e15dbe26d4a10f68fe1",
+    "bytes": 1410364
+  },
+  "native_files": 6508,
+  "counts": {
+    "toc_entries": 37,
+    "classified_articles": 30,
+    "group_headings": 7,
+    "section_references": 0,
+    "unresolved_eligibility": 0,
+    "restoration_availability": {
+      "readable": 30,
+      "partial": 0,
+      "image-only": 0,
+      "failed": 0,
+      "unresolved": 0
+    },
+    "verification": {
+      "unreviewed": 0,
+      "sample-reviewed": 30,
+      "fully-reviewed": 0
+    }
+  },
+  "selected_input": {
+    "issueId": "maso-1984-12",
+    "manifest": {
+      "path": "archive/pdf/1984-12/reference/manifest.json",
+      "sha256": "7f7ef22cdadb942ca7a1c66626412ac47b362ea23b3288af98b7b0c417b73343",
+      "bytes": 1200373
+    }
+  },
+  "builds": [
+    "independent-01",
+    "repeat-01"
+  ],
+  "historical_inventory": {
+    "path": "archive/pdf/1984-12/evidence/storage-migration/legacy-inventory/manifest.json",
+    "sha256": "2e802fd19921fa837e4ecc602e6ee41b8512d272ac14a81fa3ab5df10f0814cf",
+    "bytes": 254
+  },
+  "historical_zip_paths": 556,
+  "distinct_containers": 70,
+  "distinct_container_members_checked": 10512,
+  "zip_members_missing_loose": 0
+}

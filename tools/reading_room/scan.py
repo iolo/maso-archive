@@ -122,6 +122,17 @@ def stage(base, package_dir, output, covers=None, cover_checkpoint=None, thumbna
         raise ValueError('Use a separate, fresh reader output')
     if output.is_relative_to(package_dir) or package_dir.is_relative_to(output):
         raise ValueError('Output overlaps scan input')
+    from tools.pdf_restore.inventory import ROOT
+    shared = ROOT / 'archive/pdf/shared'
+    if package_dir.is_relative_to(shared / 'packages') and not (package_dir / 'raw-ocr.zip').is_file():
+        from tools.pdf_restore.shared_history import export_package
+        scratch = ROOT / 'work/pdf-storage-migration/shared'
+        scratch.mkdir(parents=True, exist_ok=True)
+        with tempfile.TemporaryDirectory(dir=scratch) as temp:
+            recovered = Path(temp) / package_dir.name
+            export_package(shared, package_dir, recovered)
+            return stage(base, recovered, output, covers, cover_checkpoint, thumbnails,
+                         tocs, toc_images, toc_reviews)
     from .covers import DEFAULT_OUTPUT, POLICY, separate
     separate(output, covers, cover_checkpoint, thumbnails or DEFAULT_OUTPUT)
     separate(thumbnails or DEFAULT_OUTPUT, base, package_dir, covers, cover_checkpoint, output)

@@ -1,0 +1,13 @@
+{
+  "volume": "1984-07",
+  "verification": {
+    "path": "archive/pdf/1984-07/evidence/storage-migration/release.json",
+    "sha256": "313d1821151196b1520aba9df592154794818971b871c90c3b8947db1ac6aee4",
+    "bytes": 703
+  },
+  "retired_paths": 29697,
+  "before_allocated_file_bytes": 9623691264,
+  "after_allocated_file_bytes": 2059964416,
+  "saved_allocated_file_bytes": 7563726848,
+  "measurement": "Distinct regular-file inodes under the dated archive directory, st_blocks times 512; excludes work and directory metadata."
+}

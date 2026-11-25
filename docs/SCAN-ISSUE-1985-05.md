@@ -41,9 +41,11 @@ Other printed-number fields remain unset.
 
 ## Files and verification
 
+Generate the review images with `PYTHONPATH=.:src python3 -m tools.pdf_restore.intake_views 1985-05`.
+
 - [Working-set README](../archive/scans/1985-05/README.md)
-- [Page list](../archive/scans/1985-05/page-list.csv)
-- [Overview](../archive/scans/1985-05/review/overview.jpg)
+- [Page list](../work/scan-restoration/1985-05/intake-views/page-list.csv)
+- [Overview](../work/scan-restoration/1985-05/intake-views/review/overview.jpg)
 - [Visual review](../archive/scans/1985-05/review.json)
 - [Extraction manifest](../archive/scans/1985-05/manifest.json)
 - [Fresh verification](../archive/scans/1985-05/review/verification.json)

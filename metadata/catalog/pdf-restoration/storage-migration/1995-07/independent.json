@@ -1,0 +1,70 @@
+{
+  "volume": "1995-07",
+  "page_map": {
+    "path": "archive/pdf/1995-07/restoration/reference-pages.json",
+    "sha256": "81f94a91a942d44bd18e2025a80c8793f46fa0644f689e1d41f2d987ee3dd077",
+    "bytes": 336093
+  },
+  "pages": 560,
+  "page_bytes": 2305196682,
+  "native_crops_exact": 6167,
+  "retained_native_inputs": 0,
+  "original_manifest": {
+    "path": "archive/pdf/1995-07/reference/manifest.json",
+    "sha256": "bdc35a140dbffb598204ce27d2e8ea5cad68c08f1dbb60a7c7d5b46efac7578b",
+    "bytes": 5143540
+  },
+  "recipe": {
+    "path": "archive/pdf/1995-07/packages/shared-page-volume/recipe.json",
+    "sha256": "0c3c32749dddaa769a742a67aca6c331ae531f6d4fdb1e4d54c95db3ee1dbd46",
+    "bytes": 45701
+  },
+  "native_manifest": {
+    "path": "manifest.json",
+    "sha256": "44579aa54c73d30c7642b291f72ace38091ab5477c44ef525db369cdc92778b4",
+    "bytes": 5123245
+  },
+  "native_files": 24193,
+  "counts": {
+    "toc_entries": 103,
+    "classified_articles": 51,
+    "group_headings": 16,
+    "section_references": 35,
+    "unresolved_eligibility": 0,
+    "restoration_availability": {
+      "readable": 51,
+      "partial": 0,
+      "image-only": 0,
+      "failed": 0,
+      "unresolved": 0
+    },
+    "verification": {
+      "unreviewed": 0,
+      "sample-reviewed": 51,
+      "fully-reviewed": 0
+    },
+    "unresolved_body_locations": 1,
+    "unrecovered_announced_media": 1
+  },
+  "selected_input": {
+    "issueId": "maso-1995-07",
+    "manifest": {
+      "path": "archive/pdf/1995-07/reference/manifest.json",
+      "sha256": "bdc35a140dbffb598204ce27d2e8ea5cad68c08f1dbb60a7c7d5b46efac7578b",
+      "bytes": 5143540
+    }
+  },
+  "builds": [
+    "independent-01",
+    "repeat-01"
+  ],
+  "historical_inventory": {
+    "path": "archive/pdf/1995-07/evidence/storage-migration/legacy-inventory/manifest.json",
+    "sha256": "6780dde92d53654a7f08dd0b0bf16bee0ab9543b90ac32bdae2690ac44c10652",
+    "bytes": 256
+  },
+  "historical_zip_paths": 718,
+  "distinct_containers": 106,
+  "distinct_container_members_checked": 39745,
+  "zip_members_missing_loose": 0
+}

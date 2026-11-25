@@ -29,8 +29,9 @@ def historical_path(volume, name):
         if path.is_file():
             return path
     index = volume / 'evidence/storage-migration/image-bindings.json'
-    if index.is_file():
-        record = indexed_paths(index, index.stat().st_mtime_ns).get(name)
+    from .revision_inventory import indexed_volume, recipes_path
+    if index.is_file() or recipes_path(volume).is_file():
+        record = indexed_volume(volume).get(name)
         if record is not None:
             folder = ROOT / 'work/scan-restoration' / (volume.name + '-migration') / 'replayed-inputs'
             target = folder / (record['sha256'] + Path(name).suffix)
@@ -71,7 +72,7 @@ def binding_index(volume):
     for path in sorted((history / 'source-views').glob('*.json')):
         spec = read(path)
         sources[spec['historical_view']['sha256']] = dict(kind='thumbnail', recipe=project_pin(path))
-    intake = history / 'intake-views.json'
+    intake = volume / 'restoration/intake-views.json'
     if intake.exists():
         for row in read(intake)['images']:
             sources[row['sha256']] = dict(kind='intake-view', recipe=project_pin(intake), path=row['path'])
@@ -90,10 +91,16 @@ def binding_index(volume):
     # Bind those exact bytes to their existing independent PDF archive.
     if volume.name == '1984-03':
         pdf = ROOT / 'archive/pdf/1984-03/reference'
-        for record in read(pdf / 'manifest.json')['files']:
+        migrated = (pdf / 'storage.json').is_file()
+        manifest = (pdf.parent / 'packages/shared-page-volume/historical-manifest.json'
+                    if migrated else pdf / 'manifest.json')
+        for record in read(manifest)['files']:
             if record['sha256'] in paths and record['sha256'] not in sources:
-                source = checked(pdf, record)
-                sources[record['sha256']] = dict(kind='pdf-archive-input', file=project_pin(source))
+                if migrated:
+                    file = {**record, 'path': (pdf.relative_to(ROOT) / record['path']).as_posix()}
+                else:
+                    file = project_pin(checked(pdf, record))
+                sources[record['sha256']] = dict(kind='pdf-archive-input', file=file)
     incident = history / 'incident-sources.json'
     if incident.exists():
         sources.update(read(incident))
@@ -130,17 +137,115 @@ def catalog(volume):
         for sha in sorted(paths.keys() & sources.keys())])
 
 
+class SupersededView(FileNotFoundError):
+    """The owner retired this historical presentation after checking the accepted volume."""
+
+
 def regenerate(binding, target):
     kind = binding['kind']
-    if kind in ('reference', 'pdf-archive-input'):
+    if kind == 'ocr-response-element':
+        import base64
+        response = read(checked(ROOT, binding['response']))
+        element, = [e for e in response['elements'] if e['id'] == binding['element_id']]
+        target.write_bytes(base64.b64decode(element['base64_encoding'], validate=True))
+    elif kind == 'pdf-reference-render':
+        from .pdf_page_views import render, write_page_render
+        volume = safe_path(ROOT / 'archive/pdf', binding['volume'])
+        if 'mask' in binding:
+            from PIL import Image
+            with TemporaryDirectory(dir=target.parent) as temp:
+                frame = Path(temp) / 'page.png'
+                write_page_render(volume, binding['view'], frame)
+                with Image.open(frame) as source:
+                    render(source, binding['mask']).save(target, format='PNG')
+        else:
+            write_page_render(volume, binding['view'], target)
+    elif kind == 'pdf-sampled-page':
+        from .source_raster import page_record, scaled
+        path = checked(ROOT, binding['file'])
+        volume = path.parent.parent
+        target.write_bytes(scaled(volume, page_record(volume, path.name), binding['scale']))
+    elif kind == 'pdf-archive-input' and not safe_path(ROOT, binding['file']['path']).is_file():
+        name = Path(binding['file']['path'])
+        volume = ROOT.joinpath(*name.parts[:3])
+        from .revision_inventory import indexed_volume
+        row = indexed_volume(volume)[Path(*name.parts[3:]).as_posix()]
+        if row['sha256'] != binding['file']['sha256']:
+            raise ValueError('Historical PDF reference differs from scan binding')
+        regenerate(row['binding'], target)
+    elif kind == 'reference' and '/evidence/storage-migration/retained-images/' in binding['file']['path']:
+        from .pdf_page_views import resolve
+        source = safe_path(ROOT, binding['file']['path'])
+        if source.exists():
+            shutil.copyfile(checked(ROOT, binding['file']), target)
+        else:
+            volume = ROOT.joinpath(*source.relative_to(ROOT).parts[:3])
+            sha = binding['file']['sha256']
+            from .revision_inventory import dispositions
+            retired, captures, rebound = dispositions(volume)
+            if sha in captures:
+                record = {**binding['file'], 'path': captures[sha]}
+                shutil.copyfile(checked(volume, record), target)
+                return
+            if sha in rebound:
+                regenerate(rebound[sha], target)
+                return
+            if sha in retired:
+                raise SupersededView(f'{volume.name} superseded checkpoint view was retired: {sha}')
+            from .pdf_page_views import recipe_path, recipes
+            views = recipe_path(volume)
+            if views.is_file() and sha in recipes(views, views.stat().st_mtime_ns):
+                resolve(volume, sha, target)
+            elif (volume / 'restoration/historical-panels.json').is_file() and sha in read(volume / 'restoration/historical-panels.json')['panels']:
+                from .historical_panels import replay
+                replay(volume, sha, target)
+            else:
+                from .pdf_volume_store import materialize_metadata
+                recipe = volume / 'packages/shared-page-volume/recipe.json'
+                spec = read(recipe)
+                record = next((row for row in spec['metadata'] if row['sha256'] == sha), None)
+                if record is None:
+                    raise FileNotFoundError(f'No historical image source for {volume.name} {sha}')
+                materialize_metadata(recipe, spec, record, target)
+    elif kind == 'reference' and binding['file']['path'].startswith('archive/pdf/'):
+        from .source_raster import historical_bytes, native_crop
+        record = binding['file']
+        source = safe_path(ROOT, record['path'])
+        volume = ROOT.joinpath(*source.relative_to(ROOT).parts[:3])
+        if source.parent == volume / 'pages' and (not source.exists() or digest(source) != record['sha256']):
+            target.write_bytes(historical_bytes(volume, record))
+        elif not source.is_file() and source.is_relative_to(volume / 'restoration/whole-issue/articles'):
+            native_crop(volume, record, target)
+        else:
+            shutil.copyfile(checked(ROOT, record), target)
+    elif kind in ('reference', 'pdf-archive-input'):
         shutil.copyfile(checked(ROOT, binding['file']), target)
     elif kind == 'region':
         geometry = read(checked(ROOT, binding['geometry']))
         frame = geometry['frames'][binding['frame']]
         region, = [r for r in frame['regions'] if r['path'] == binding['path']]
-        with render_frame(frame['page'], frame['long_edge'], frame['exclusions']) as view:
+        if geometry['profile'] == 'pdf-region-crops-v1':
+            from .pdf_geometry import reference_frame
+            rendered = reference_frame(frame)
+        else:
+            rendered = render_frame(frame['page'], frame['long_edge'], frame['exclusions'])
+        with rendered as view:
             with view.crop(region['crop_pixels']) as crop:
                 crop.save(target, format='PNG')
+    elif kind == 'pdf-historical-region':
+        from .pdf_geometry import reference_frame
+        with reference_frame(binding['frame']) as frame:
+            frame.crop(binding['crop_pixels']).save(target, format='PNG')
+    elif kind == 'pdf-review-panel':
+        from PIL import Image
+        with TemporaryDirectory(dir=target.parent) as temp:
+            parent = Path(temp) / 'parent.png'
+            regenerate(binding['parent'], parent)
+            if digest(parent) != binding['parent_sha256']:
+                raise ValueError('Historical review panel source differs')
+            with Image.open(parent) as image:
+                image.crop(binding['crop_pixels']).save(target, format=binding.get('format', 'PNG'),
+                                                       **binding.get('encoder', {}))
     elif kind == 'thumbnail':
         recipe = read(checked(ROOT, binding['recipe']))
         target.write_bytes(encode(recipe['source'], recipe))
@@ -192,11 +297,18 @@ def regenerate(binding, target):
             with draw_boxes(source,binding) as view:
                 target.write_bytes(encode_overview(view, binding))
     elif kind == 'intake-view':
-        from .intake_views import generate
-        spec = read(checked(ROOT, binding['recipe']))
-        volume = ROOT / 'archive/scans' / spec['issue']
+        from .intake_views import generate, checked_pagination
+        record = binding['recipe']
+        original = safe_path(ROOT, record['path'])
+        volume = ROOT.joinpath(*original.relative_to(ROOT).parts[:3])
+        # Historical receipts pin the same recipe at its former archive path.
+        from .intake_views import recipe_for
+        source = recipe_for(volume)
+        spec = read(checked(source.parent, {**record, 'path': source.name}))
+        if volume.name != spec['issue']:
+            raise ValueError('Historical scan intake recipe belongs to another volume')
         checked(volume, spec['manifest'])
-        checked(volume, spec['pagination'])
+        checked_pagination(volume, spec['pagination'])
         with TemporaryDirectory(dir=target.parent) as temp:
             stage = Path(temp) / 'intake'
             generate(volume, stage, spec['overview_height'])
@@ -225,17 +337,28 @@ def restore(record, output):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('volume', choices=('1984-03', '1984-11'))
+    parser.add_argument('volume', metavar='YYYY-MM')
+    parser.add_argument('--collection', choices=('scans', 'pdf'), default='scans')
     parser.add_argument('--restore', metavar='HISTORICAL_PATH')
     parser.add_argument('--output', required=True, type=Path)
     args = parser.parse_args()
-    volume = ROOT / 'archive/scans' / args.volume
+    import re
+    if not re.fullmatch(r'[0-9]{4}-[0-9]{2}', args.volume):
+        parser.error('Supply a dated archive volume')
+    volume = ROOT / 'archive' / args.collection / args.volume
     index = volume / 'evidence/storage-migration/image-bindings.json'
-    result = read(index) if args.restore and index.exists() else catalog(volume)
+    if args.collection == 'pdf':
+        from .revision_inventory import image_index
+        result = image_index(volume)
+    else:
+        result = read(index) if args.restore and index.exists() else catalog(volume)
     if args.restore:
         record = next((r for r in result['assets'] if args.restore in r['paths']), None)
         if record is None:
             parser.error(f'No verified reconstruction recorded for {args.restore}. Consult the volume media-cutover receipt.')
-        restore(record, args.output)
+        try:
+            restore(record, args.output)
+        except SupersededView as error:
+            parser.exit(1, str(error) + '\n')
     else:
         write_json(args.output, result)

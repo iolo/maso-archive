@@ -1,0 +1,68 @@
+{
+  "volume": "1988-01",
+  "page_map": {
+    "path": "archive/pdf/1988-01/restoration/reference-pages.json",
+    "sha256": "1f6e770ab2576cece9f2be2a752df94a267e2f5b6563acd4cd238f0b2472af08",
+    "bytes": 146441
+  },
+  "pages": 242,
+  "page_bytes": 526209729,
+  "native_crops_exact": 2329,
+  "retained_native_inputs": 0,
+  "original_manifest": {
+    "path": "archive/pdf/1988-01/reference/manifest.json",
+    "sha256": "229dacd1d8ec4d2c66c80ad6374d21aa6104c6a6bcc062b5559ad1db17fa7e59",
+    "bytes": 1759393
+  },
+  "recipe": {
+    "path": "archive/pdf/1988-01/packages/shared-page-volume/recipe.json",
+    "sha256": "a733799f41ed11bf46df329a2d18a8aa0ea6ae8dc8aac3569a164d476a466e17",
+    "bytes": 11661
+  },
+  "native_manifest": {
+    "path": "manifest.json",
+    "sha256": "ab1520288954856ecdab7787235fb2e221d62f24451b8c2e7dda2605376b581a",
+    "bytes": 1748183
+  },
+  "native_files": 8301,
+  "counts": {
+    "toc_entries": 51,
+    "classified_articles": 36,
+    "group_headings": 14,
+    "section_references": 0,
+    "unresolved_eligibility": 1,
+    "restoration_availability": {
+      "readable": 36,
+      "partial": 0,
+      "image-only": 0,
+      "failed": 0,
+      "unresolved": 0
+    },
+    "verification": {
+      "unreviewed": 0,
+      "sample-reviewed": 36,
+      "fully-reviewed": 0
+    }
+  },
+  "selected_input": {
+    "issueId": "maso-1988-01",
+    "manifest": {
+      "path": "archive/pdf/1988-01/reference/manifest.json",
+      "sha256": "229dacd1d8ec4d2c66c80ad6374d21aa6104c6a6bcc062b5559ad1db17fa7e59",
+      "bytes": 1759393
+    }
+  },
+  "builds": [
+    "independent-01",
+    "repeat-01"
+  ],
+  "historical_inventory": {
+    "path": "archive/pdf/1988-01/evidence/storage-migration/legacy-inventory/manifest.json",
+    "sha256": "747e3b58a80804e448b2ce8430310321f08cc20a448280245428ba4f4cdd1d99",
+    "bytes": 254
+  },
+  "historical_zip_paths": 391,
+  "distinct_containers": 59,
+  "distinct_container_members_checked": 11308,
+  "zip_members_missing_loose": 0
+}

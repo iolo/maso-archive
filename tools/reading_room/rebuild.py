@@ -4,6 +4,7 @@ from copy import deepcopy
 import json
 from pathlib import Path
 import shutil
+from tempfile import TemporaryDirectory
 
 from maso_archive.storage import canonical_path
 from tools.pdf_restore.inventory import ROOT, pin
@@ -40,7 +41,7 @@ def prepare_inputs(output=INPUTS, root=ROOT):
     """Explicit selections; never discover an arbitrary latest package revision."""
     issues = []
     for date in DATES:
-        if date in LEGACY:
+        if date in LEGACY and not (root / 'archive/pdf' / date / 'reference/storage.json').is_file():
             ledger_path = root / LEGACY[date]
             ledger = read(ledger_path)
             packages = []
@@ -56,7 +57,9 @@ def prepare_inputs(output=INPUTS, root=ROOT):
             issues.append(dict(issueId=f'maso-{date}', ledger=pin(root, LEGACY[date]), packages=packages))
         else:
             path = f'archive/pdf/{date}/reference/manifest.json'
-            issues.append(dict(issueId=f'maso-{date}', manifest=pin(root, path)))
+            storage = (root / path).with_name('storage.json')
+            manifest = {**read(storage)['native_manifest'], 'path': path} if storage.is_file() else pin(root, path)
+            issues.append(dict(issueId=f'maso-{date}', manifest=manifest))
     data = dict(schemaVersion=1, scope=f'All {len(DATES)} completed supplied-PDF passes and all three CD references; volunteer reader.',
                 toc=pin(root, 'archive/toc/current/manifest.json'),
                 discs={d: pin(root, f'archive/{d}/reference/manifest.json') for d in ('cd1', 'cd2', 'cd3')},
@@ -67,7 +70,7 @@ def prepare_inputs(output=INPUTS, root=ROOT):
     return data
 
 
-def load_issue(spec, issue, root):
+def load_issue(spec, issue, root, *, materialized=None):
     if 'ledger' in spec:
         ledger = read(checked(root, spec['ledger']))
         directories, packages = {}, {}
@@ -80,7 +83,12 @@ def load_issue(spec, issue, root):
             packages[row['tocEntryId']] = package
         report = accounting(ledger, issue['toc'], packages)
         return report, packages, directories, None
-    folder = checked(root, spec['manifest']).parent
+    if materialized is not None:
+        folder = materialized
+        if pin(folder, 'manifest.json') != {**spec['manifest'], 'path': 'manifest.json'}:
+            raise ValueError('Rebuilt PDF volume differs from selected manifest')
+    else:
+        folder = checked(root, spec['manifest']).parent
     manifest = read(folder / 'manifest.json')
     if manifest['files'] != inventory(folder):
         raise ValueError('Standalone issue inventory changed')
@@ -98,11 +106,29 @@ def load_issue(spec, issue, root):
 
 
 def add_issue(data, spec, inputs, root=ROOT):
+    if 'manifest' in spec:
+        folder = safe(root, spec['manifest']['path']).parent
+        if (folder / 'storage.json').is_file():
+            from tools.pdf_restore.pdf_volume_store import materialize
+            storage = read(folder / 'storage.json')
+            if {**spec['manifest'], 'path': 'manifest.json'} != storage['native_manifest']:
+                raise ValueError('Reader and archive select different PDF revisions')
+            recipe = checked(root, storage['recipe'])
+            scratch = root / 'work/reading-room'
+            scratch.mkdir(parents=True, exist_ok=True)
+            with TemporaryDirectory(dir=scratch) as name:
+                source = Path(name) / 'reference'
+                materialize(recipe, source)
+                return _add_issue(data, spec, inputs, root, materialized=source)
+    return _add_issue(data, spec, inputs, root)
+
+
+def _add_issue(data, spec, inputs, root, *, materialized=None):
     issue_id = spec['issueId']
     date = issue_id.removeprefix('maso-')
     print(f'Validating and copying {issue_id}', flush=True)
     issue = read(data / f'issues/{date}.json')
-    report, packages, directories, standalone = load_issue(spec, issue, root)
+    report, packages, directories, standalone = load_issue(spec, issue, root, materialized=materialized)
     if report['issueId'] != issue_id:
         raise ValueError('Selected issue identity differs')
     report = deepcopy(report)
@@ -207,7 +233,13 @@ def export(inputs_path, output, stages, root=ROOT):
     for spec in inputs['issues']:
         manifests = [spec['manifest']] if 'manifest' in spec else [p['manifest'] for p in spec['packages']]
         for record in manifests:
-            required += sum(r['bytes'] for r in read(checked(root, record))['files'])
+            descriptor = safe(root, record['path']).with_name('storage.json')
+            if 'manifest' in spec and descriptor.is_file():
+                recipe = checked(root, read(descriptor)['recipe'])
+                estimate = checked(recipe.parent, read(recipe)['historical_manifest'])
+            else:
+                estimate = checked(root, record)
+            required += sum(r['bytes'] for r in read(estimate)['files'])
     if not data.exists():
         required += sum(p.stat().st_size for disc in ('cd1', 'cd2', 'cd3')
                         for p in (root / f'archive/{disc}/reference').rglob('*') if p.is_file())

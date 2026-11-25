@@ -1,0 +1,69 @@
+{
+  "volume": "1995-03",
+  "page_map": {
+    "path": "archive/pdf/1995-03/restoration/reference-pages.json",
+    "sha256": "78c5bec5bbfc40623ca14e91879bc0cb8dc938c96571af3357a6e989d48e949e",
+    "bytes": 326877
+  },
+  "pages": 545,
+  "page_bytes": 2136742994,
+  "native_crops_exact": 4510,
+  "retained_native_inputs": 0,
+  "original_manifest": {
+    "path": "archive/pdf/1995-03/reference/manifest.json",
+    "sha256": "26af497d3ef9089e092233cdb7c918741a660ef1d1c7fe6fc2fb856c1e9763bc",
+    "bytes": 3786442
+  },
+  "recipe": {
+    "path": "archive/pdf/1995-03/packages/shared-page-volume/recipe.json",
+    "sha256": "43dd32722691228b9862282a6816ae5645e78afaa66e10c22697b7dcc71c917f",
+    "bytes": 38883
+  },
+  "native_manifest": {
+    "path": "manifest.json",
+    "sha256": "f729613b85258f58ca35a7ac00649e485d75274e8cce5be37a3a925864df8a38",
+    "bytes": 3766768
+  },
+  "native_files": 17806,
+  "counts": {
+    "toc_entries": 90,
+    "classified_articles": 53,
+    "group_headings": 19,
+    "section_references": 17,
+    "unresolved_eligibility": 0,
+    "restoration_availability": {
+      "readable": 53,
+      "partial": 0,
+      "image-only": 0,
+      "failed": 0,
+      "unresolved": 0
+    },
+    "verification": {
+      "unreviewed": 0,
+      "sample-reviewed": 53,
+      "fully-reviewed": 0
+    },
+    "unresolved_body_locations": 1
+  },
+  "selected_input": {
+    "issueId": "maso-1995-03",
+    "manifest": {
+      "path": "archive/pdf/1995-03/reference/manifest.json",
+      "sha256": "26af497d3ef9089e092233cdb7c918741a660ef1d1c7fe6fc2fb856c1e9763bc",
+      "bytes": 3786442
+    }
+  },
+  "builds": [
+    "independent-01",
+    "repeat-01"
+  ],
+  "historical_inventory": {
+    "path": "archive/pdf/1995-03/evidence/storage-migration/legacy-inventory/manifest.json",
+    "sha256": "f6870999d6cbc116cdfdf63918198edcc0d454cf84dd5d4c3bdc5f2014ea1252",
+    "bytes": 256
+  },
+  "historical_zip_paths": 417,
+  "distinct_containers": 103,
+  "distinct_container_members_checked": 28642,
+  "zip_members_missing_loose": 0
+}

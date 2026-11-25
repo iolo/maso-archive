@@ -55,7 +55,7 @@ def contact_sheets(stage, images, source=None):
     ordered = sorted(images, key=lambda row: (
         row['readingOrder'] is None, row['readingOrder'] or 0, row['path']))
     folder = stage / 'contact-sheets'
-    folder.mkdir()
+    folder.mkdir(parents=True, exist_ok=True)
     records = []
     for start in range(0, len(ordered), 30):
         batch = ordered[start:start + 30]
@@ -74,6 +74,14 @@ def contact_sheets(stage, images, source=None):
         records.append(dict(path=relative, sha256=digest(stage / relative),
                             images=[row['path'] for row in batch]))
     return records
+
+
+def ensure_sheets(source, work, manifest):
+    if all((work / row['path']).is_file() and digest(work / row['path']) == row['sha256']
+           for row in manifest['contactSheets']):
+        return
+    if contact_sheets(work, manifest['images'], source=source) != manifest['contactSheets']:
+        raise ValueError('Regenerated intake sheets differ')
 
 
 def run(recipe_path):
@@ -174,7 +182,8 @@ def run(recipe_path):
         row.pop('position')
         if digest(stage / row['path']) != row['sha256']:
             raise ValueError(f'Extracted image hash differs: {row["path"]}')
-    sheets = contact_sheets(stage, rows)
+    views = ROOT / 'work/scan-restoration' / output.name / 'intake-views'
+    sheets = contact_sheets(views, rows, source=stage)
     summary = dict(counts, sidecars=len(sidecars), notes=len(notes),
                    uniqueImages=len(rows), duplicateImages=counts['imageEntries'] - len(rows),
                    imageBytes=sum(row['bytes'] for row in rows),
@@ -189,7 +198,6 @@ def run(recipe_path):
                     images=rows, notes=notes, omittedSidecars=sidecars,
                     contactSheets=sheets)
     save(stage / 'manifest.json', manifest)
-    save(stage / 'summary.json', summary)
     if output.exists():
         raise FileExistsError(f'Destination appeared while staging: {output}')
     stage.rename(output)
@@ -240,11 +248,13 @@ def verify(output):
     for row in manifest['notes']:
         if digest(output / row['path']) != row['sha256']:
             raise ValueError(f'Working note changed: {row["path"]}')
-    recipe = output / 'evidence/storage-migration/intake-views.json'
-    views = output
+    recipe = output / 'restoration/intake-views.json'
+    views = ROOT / 'work/scan-restoration' / output.name / 'intake-views'
     if recipe.exists():
         from tools.pdf_restore.intake_views import materialize
         views = materialize(output, recipe)
+    else:
+        ensure_sheets(output, views, manifest)
     for row in manifest['contactSheets']:
         if digest(views / row['path']) != row['sha256']:
             raise ValueError(f'Contact sheet changed: {row["path"]}')

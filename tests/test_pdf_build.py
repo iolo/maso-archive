@@ -75,6 +75,48 @@ class PDFBuildTests(unittest.TestCase):
         write_json(base / 'recipe.json', recipe)
         return base / 'recipe.json'
 
+    def test_migration_rejects_rehashed_edits_to_existing_readings_and_pixels(self):
+        import shutil
+        from tools.pdf_restore import pdf_equivalence
+        from tools.pdf_restore.migrate_native_article import metadata
+        from tools.reading_room.frozen import check_package
+
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            recipe = self.fixture(root)
+            original, converted = root / 'build/original', root / 'build/converted'
+            package = build(recipe, original, root, preview=True)
+            geometry = dict(frames=[], retained_inputs=[
+                pin(original, p.relative_to(original).as_posix()) for p in original.rglob('*.png')])
+            converted.mkdir()
+            _, _, changed = metadata(original, converted, geometry)
+            for name in set(changed) | {'manifest.json'}:
+                target = root / 'history' / name
+                target.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(original / name, target)
+            spec = dict(issue_id=package['issue_id'], toc_entry_id=package['toc_entry_id'],
+                        original_manifest=pin(original, 'manifest.json'), original_metadata='history',
+                        native_manifest_sha256=pin(converted, 'manifest.json')['sha256'])
+            with patch.object(pdf_equivalence, 'ROOT', root):
+                pdf_equivalence.unchanged_reading(converted, spec)
+                path = converted / 'article.json'
+                article = json.loads(path.read_bytes())
+                article['blocks'][0]['text'] += ' changed'
+                write_json(path, article)
+                manifest = json.loads((converted / 'manifest.json').read_bytes())
+                for index, entry in enumerate(manifest['files']):
+                    if entry['path'] == 'article.json':
+                        manifest['files'][index] = pin(converted, 'article.json')
+                write_json(converted / 'manifest.json', manifest)
+                spec['native_manifest_sha256'] = pin(converted, 'manifest.json')['sha256']
+                check_package(converted, spec['native_manifest_sha256'])
+                with self.assertRaisesRegex(ValueError, 'original content or provenance'):
+                    pdf_equivalence.unchanged_reading(converted, spec)
+                pixels = next(converted.rglob('*.png'))
+                pixels.write_bytes(b'changed pixels')
+                with self.assertRaisesRegex(ValueError, 'bytes differ'):
+                    pdf_equivalence.unchanged_reading(converted, spec)
+
     def test_explicit_runtime_directory_is_pinned_and_portable(self):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)

@@ -106,6 +106,19 @@ def run_region(image, destination, config, runtime=RUNTIME):
     return elapsed
 
 
+def mapped_raster(package, page, scale_to, references, root):
+    """Prepare an unmasked page from an archived JPEG or a canonical PDF PNG."""
+    if package['schema_version'] == 2:
+        from .image_source import load_image, validate_image_set
+        descriptor = json.loads((root / package['source']['path']).read_bytes())
+        validate_image_set(package, descriptor, root)
+        image = load_image(page, root)
+        image.thumbnail((scale_to, scale_to), Image.Resampling.LANCZOS)
+        return image
+    from .pdf_pages import prepare_raster
+    return prepare_raster(references[page['pdf_index']][0], scale_to)
+
+
 def page_ocr(package_path, pdf_page, output, mode='compare', runtime=RUNTIME, scale_to=3000,
              *, source_index=None, region_ids=None):
     if type(scale_to) is not int or not 1000 <= scale_to <= 6000:
@@ -118,7 +131,9 @@ def page_ocr(package_path, pdf_page, output, mode='compare', runtime=RUNTIME, sc
     selector = page_selector(package)
     selected_number = source_index if image_input else pdf_page
     source = package['source']
-    if digest(ROOT / source['path']) != source['sha256']:
+    from .pdf_pages import mapped_pages
+    references = mapped_pages(package, ROOT)
+    if references is None and digest(ROOT / source['path']) != source['sha256']:
         raise ValueError('PDF source hash changed')
     verify_runtime(runtime)
     selected = [p for p in package['pages'] if p[selector] == selected_number]
@@ -133,12 +148,6 @@ def page_ocr(package_path, pdf_page, output, mode='compare', runtime=RUNTIME, sc
             not set(region_ids) <= {r['id'] for r in regions}):
             raise ValueError('OCR region selection must name distinct mapped regions on the chosen page')
         regions = [r for r in regions if r['id'] in region_ids]
-    original = None
-    if image_input:
-        from .image_source import load_image, validate_image_set
-        descriptor = json.loads((ROOT / source['path']).read_bytes())
-        validate_image_set(package, descriptor, ROOT)
-        original = load_image(page, ROOT)
     output = output.resolve()
     if not is_local_output(output, ROOT):
         raise ValueError('OCR outputs must stay private')
@@ -146,10 +155,9 @@ def page_ocr(package_path, pdf_page, output, mode='compare', runtime=RUNTIME, sc
         raise ValueError('OCR evidence already exists; choose a separate output')
     output.mkdir(parents=True)
     render = output / 'page.png'
-    if image_input:
-        original.thumbnail((scale_to, scale_to), Image.Resampling.LANCZOS)
-        original.save(render)
-        original.close()
+    if image_input or references is not None:
+        with mapped_raster(package, page, scale_to, references, ROOT) as raster:
+            raster.save(render)
     else:
         render_args = ['pdftoppm', '-f', str(pdf_page), '-l', str(pdf_page), '-singlefile',
                        '-scale-to', str(scale_to), '-png', str(ROOT / source['path']), str(render.with_suffix(''))]
@@ -196,6 +204,9 @@ def page_ocr(package_path, pdf_page, output, mode='compare', runtime=RUNTIME, sc
                   'render_size': dimensions, 'render_scale_to': scale_to}
         if image_input:
             config['preprocessing'] = 'JPEG decode, bounded Lanczos resize, evidenced orientation, exact crop; no enhancement'
+        if references is not None:
+            config['reference_page'] = references[page['pdf_index']][1]['image']
+            config['preprocessing'] = 'canonical PDF PNG, Lanczos if resized, upright masks and exact crop'
         if 'orientation_correction' in page:
             config['orientation_correction'] = page['orientation_correction']
         write_json(destination.with_suffix('.settings.json'), config)

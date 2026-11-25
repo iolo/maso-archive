@@ -1,0 +1,34 @@
+{
+  "volume": "1995-07",
+  "revision": "d1c45df15dfb00001f73ca6fb15e0f640adc35a4",
+  "native_manifest": {
+    "path": "manifest.json",
+    "sha256": "bdc35a140dbffb598204ce27d2e8ea5cad68c08f1dbb60a7c7d5b46efac7578b",
+    "bytes": 5143540
+  },
+  "validators": {
+    "assembly_dispatch.py": "381f12f7b88db749a37bb449c1281baa7e1489c3caa5ed7ea27cb01aad0f9365",
+    "issue_adapter.py": "1378ecf8c83aab7543da87d31be9f19c72ce1075b723acd6c6e44e9687990518"
+  },
+  "counts": {
+    "toc_entries": 103,
+    "classified_articles": 51,
+    "group_headings": 16,
+    "section_references": 35,
+    "unresolved_eligibility": 0,
+    "restoration_availability": {
+      "readable": 51,
+      "partial": 0,
+      "image-only": 0,
+      "failed": 0,
+      "unresolved": 0
+    },
+    "verification": {
+      "unreviewed": 0,
+      "sample-reviewed": 51,
+      "fully-reviewed": 0
+    },
+    "unresolved_body_locations": 1,
+    "unrecovered_announced_media": 1
+  }
+}

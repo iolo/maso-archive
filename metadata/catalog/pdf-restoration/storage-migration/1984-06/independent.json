@@ -1,0 +1,412 @@
+{
+  "volume": "1984-06",
+  "page_map": {
+    "path": "archive/pdf/1984-06/restoration/reference-pages.json",
+    "sha256": "0e7bccbcc808762a7b09f14730c9fae0118cac7c5bc8d53594a2081540489e25",
+    "bytes": 155156
+  },
+  "pages": 256,
+  "page_bytes": 859105819,
+  "native_crops_exact": 3082,
+  "retained_native_inputs": 0,
+  "original_manifest": {
+    "path": "work/pdf-storage-migration/1984-06/historical-ledger-volume/manifest.json",
+    "sha256": "ac4e4dbb56640dc530f888d97b3cfbadeaa37e73101b34181097eb035598963a",
+    "bytes": 2438851
+  },
+  "recipe": {
+    "path": "archive/pdf/1984-06/packages/shared-page-volume/recipe.json",
+    "sha256": "67db7cc7e47efd859196f3f22bebda541578ae3963d84c4592f7576df0e99ed8",
+    "bytes": 11547
+  },
+  "native_manifest": {
+    "path": "manifest.json",
+    "sha256": "a4c2f0a19278dfc8262e6be7ab07f3e04aa7b3dc63b8ecef7a824e2f6d70ae50",
+    "bytes": 2430176
+  },
+  "native_files": 11875,
+  "counts": {
+    "toc_entries": 45,
+    "classified_articles": 38,
+    "group_headings": 7,
+    "section_references": 0,
+    "unresolved_eligibility": 0,
+    "restoration_availability": {
+      "readable": 38,
+      "partial": 0,
+      "image-only": 0,
+      "failed": 0,
+      "unresolved": 0
+    },
+    "verification": {
+      "unreviewed": 0,
+      "sample-reviewed": 38,
+      "fully-reviewed": 0
+    }
+  },
+  "selected_input": {
+    "issueId": "maso-1984-06",
+    "ledger": {
+      "path": "archive/pdf/1984-06/restoration/12-1984-06-qwen/whole-issue-ledger.json",
+      "sha256": "7208d16df645e59032f85e46b8f3e0e7b3efad15b66d6bb90dc630a93a62d5f9",
+      "bytes": 32930
+    },
+    "packages": [
+      {
+        "tocEntryId": "maso-1984-06-toc-0001",
+        "articleId": "scan-maso-1984-06-toc-0001",
+        "manifest": {
+          "path": "archive/pdf/1984-06/packages/12-1984-06-qwen-batch-01/overview/manifest.json",
+          "sha256": "f1ceeb527d7be1172d6fc3c0a010a90dfa4a9dc6e7b2f8ec6bcf1b6185d8c694",
+          "bytes": 8352
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-06-toc-0002",
+        "articleId": "scan-maso-1984-06-toc-0002",
+        "manifest": {
+          "path": "archive/pdf/1984-06/packages/12-1984-06-qwen-speech-complete/manifest.json",
+          "sha256": "a36939529fb9c7d14af4cd26b9fe76c04fe26b57196d13c4bc3a84b4922830ae",
+          "bytes": 54484
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-06-toc-0003",
+        "articleId": "scan-maso-1984-06-toc-0003",
+        "manifest": {
+          "path": "archive/pdf/1984-06/packages/12-1984-06-qwen-phoneme-complete/manifest.json",
+          "sha256": "925706d978aff7456f9abfaae5e5fc81a1af84cdafe7131dab1ebd4ac0742b73",
+          "bytes": 63395
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-06-toc-0005",
+        "articleId": "scan-maso-1984-06-toc-0005",
+        "manifest": {
+          "path": "archive/pdf/1984-06/packages/12-1984-06-qwen-batch-07/clock-study-indexed/manifest.json",
+          "sha256": "9633ae82c9a62e545b1295ce6357f116bcdc89547fcc6e0eb80b3654ba909c10",
+          "bytes": 16858
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-06-toc-0006",
+        "articleId": "scan-maso-1984-06-toc-0006",
+        "manifest": {
+          "path": "archive/pdf/1984-06/packages/12-1984-06-qwen-batch-08/maze-game-indexed/manifest.json",
+          "sha256": "d586189801139fe16c8dd57b96a11b806876d59928c28de7949d805f3a0a5cc2",
+          "bytes": 14708
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-06-toc-0007",
+        "articleId": "scan-maso-1984-06-toc-0007",
+        "manifest": {
+          "path": "archive/pdf/1984-06/packages/12-1984-06-qwen-batch-09/space-animation/manifest.json",
+          "sha256": "0c18aa4fbc8e6f4a8d9962e45fd83630245350b1896f381cb6f4b4fdf018c012",
+          "bytes": 19963
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-06-toc-0008",
+        "articleId": "scan-maso-1984-06-toc-0008",
+        "manifest": {
+          "path": "archive/pdf/1984-06/packages/12-1984-06-qwen-batch-10/orchard/manifest.json",
+          "sha256": "de1decf3bcaca2846515ead4829b39723d06f3b9bcaa06075e10da7c692a9c7b",
+          "bytes": 8450
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-06-toc-0009",
+        "articleId": "scan-maso-1984-06-toc-0009",
+        "manifest": {
+          "path": "archive/pdf/1984-06/packages/12-1984-06-qwen-batch-11/spc-auto-tape/manifest.json",
+          "sha256": "6c50c959fbdf74eafd0db735f90500419767a583c287c7e4e127a3a5520660a8",
+          "bytes": 33644
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-06-toc-0010",
+        "articleId": "scan-maso-1984-06-toc-0010",
+        "manifest": {
+          "path": "archive/pdf/1984-06/packages/12-1984-06-qwen-batch-12/apple-auto-tape-source-checked/manifest.json",
+          "sha256": "77cfa78898cf18c5dec201d7adeb147fbc4fc815e6ae5fa852e12f13419cec59",
+          "bytes": 48294
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-06-toc-0011",
+        "articleId": "scan-maso-1984-06-toc-0011",
+        "manifest": {
+          "path": "archive/pdf/1984-06/packages/12-1984-06-qwen-batch-13/numbers-game/manifest.json",
+          "sha256": "4548000521aa01f54dac2eb85b293fe8f9b3416fa7d41c35f5efab817e368324",
+          "bytes": 14874
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-06-toc-0012",
+        "articleId": "scan-maso-1984-06-toc-0012",
+        "manifest": {
+          "path": "archive/pdf/1984-06/packages/12-1984-06-qwen-batch-14/car-race/manifest.json",
+          "sha256": "5e48f21c21471eeca1b948c6495a6cc96f161dcea94144106cf7ce221d91bac5",
+          "bytes": 36111
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-06-toc-0013",
+        "articleId": "scan-maso-1984-06-toc-0013",
+        "manifest": {
+          "path": "archive/pdf/1984-06/packages/12-1984-06-qwen-batch-15/address-book/manifest.json",
+          "sha256": "b55a08bd24c4286742eeb2d42ef489ef898d8018b89562d2c1a80834183f6383",
+          "bytes": 63119
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-06-toc-0014",
+        "articleId": "scan-maso-1984-06-toc-0014",
+        "manifest": {
+          "path": "archive/pdf/1984-06/packages/12-1984-06-qwen-batch-16/not-fun-game/manifest.json",
+          "sha256": "c6b49b139fa2191b2d352761fa4cd3d807a619c33acde5cd2ce2048424d68c8e",
+          "bytes": 25774
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-06-toc-0016",
+        "articleId": "scan-maso-1984-06-toc-0016",
+        "manifest": {
+          "path": "archive/pdf/1984-06/packages/12-1984-06-qwen-batch-17/z80-tutorial/manifest.json",
+          "sha256": "6918e8c1c1b0d110e7cebe39745c0cd8ec15e74354d958a6d423ed9e53ed0df6",
+          "bytes": 70911
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-06-toc-0017",
+        "articleId": "scan-maso-1984-06-toc-0017",
+        "manifest": {
+          "path": "archive/pdf/1984-06/packages/12-1984-06-qwen-batch-18/logo-tutorial/manifest.json",
+          "sha256": "fc7c8a9cba21d32723e96ad1d7b5cdcd95b31afb5d46b44fedcada7e720447ba",
+          "bytes": 53218
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-06-toc-0018",
+        "articleId": "scan-maso-1984-06-toc-0018",
+        "manifest": {
+          "path": "archive/pdf/1984-06/packages/12-1984-06-qwen-batch-19/graphics-animation/manifest.json",
+          "sha256": "79936e3717bbfd035bccc3568b2f25899404431ad0cf5a07e95e3e2484b04df9",
+          "bytes": 32101
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-06-toc-0019",
+        "articleId": "scan-maso-1984-06-toc-0019",
+        "manifest": {
+          "path": "archive/pdf/1984-06/packages/12-1984-06-qwen-batch-20/computer-graphics/manifest.json",
+          "sha256": "4bc31b8fd83898a0708f832b3971c76f9419bc99187a0f1dd2726b6234e09666",
+          "bytes": 56641
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-06-toc-0020",
+        "articleId": "scan-maso-1984-06-toc-0020",
+        "manifest": {
+          "path": "archive/pdf/1984-06/packages/12-1984-06-qwen-batch-21/basic-speed/manifest.json",
+          "sha256": "2ced9bafea7bc2d7e9f13703b28454a35fecbc36addf352bc246ce795fba8964",
+          "bytes": 28391
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-06-toc-0021",
+        "articleId": "scan-maso-1984-06-toc-0021",
+        "manifest": {
+          "path": "archive/pdf/1984-06/packages/12-1984-06-qwen-batch-22/heat-and-work/manifest.json",
+          "sha256": "a0595a2a7709f8869268d12ac06736670902bb24a6ef30d1bc7f30bb82890f9c",
+          "bytes": 38933
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-06-toc-0023",
+        "articleId": "scan-maso-1984-06-toc-0023",
+        "manifest": {
+          "path": "archive/pdf/1984-06/packages/12-1984-06-qwen-batch-24/unix/manifest.json",
+          "sha256": "ddb59b0d15979aa6b8a000b86d4078eaa87c60e499fd2bcca60f70061066d814",
+          "bytes": 82656
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-06-toc-0024",
+        "articleId": "scan-maso-1984-06-toc-0024",
+        "manifest": {
+          "path": "archive/pdf/1984-06/packages/12-1984-06-qwen-batch-25/visisum/manifest.json",
+          "sha256": "43e0bbf914b67aef9c20ba2fe1dc2921c377297460a89e72b2f66eedd5403cf4",
+          "bytes": 51388
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-06-toc-0025",
+        "articleId": "scan-maso-1984-06-toc-0025",
+        "manifest": {
+          "path": "archive/pdf/1984-06/packages/12-1984-06-qwen-batch-26/medical-insurance/manifest.json",
+          "sha256": "a9cac68d89b0609c0d52f1d40a7434241c94f9157eb1d980b38b527a73488ab9",
+          "bytes": 80565
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-06-toc-0026",
+        "articleId": "scan-maso-1984-06-toc-0026",
+        "manifest": {
+          "path": "archive/pdf/1984-06/packages/12-1984-06-qwen-batch-27/visicalc/manifest.json",
+          "sha256": "cfe58fdde7695a2828c125aa6499ab21b35d0cde74994136c9d1f77f5927f395",
+          "bytes": 88758
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-06-toc-0028",
+        "articleId": "scan-maso-1984-06-toc-0028",
+        "manifest": {
+          "path": "archive/pdf/1984-06/packages/12-1984-06-qwen-batch-28/computer-design/manifest.json",
+          "sha256": "71fe7650599bbb49c10731b2d4fe3811c621fe1b6c1a303893b63331ebf3653d",
+          "bytes": 79962
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-06-toc-0029",
+        "articleId": "scan-maso-1984-06-toc-0029",
+        "manifest": {
+          "path": "archive/pdf/1984-06/packages/12-1984-06-qwen-batch-29/relocator/manifest.json",
+          "sha256": "bebfdd802e2e6a1bb104020a298e501325184e2a28acaa3c3f73616dcd49cc13",
+          "bytes": 37789
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-06-toc-0031",
+        "articleId": "scan-maso-1984-06-toc-0031",
+        "manifest": {
+          "path": "archive/pdf/1984-06/packages/12-1984-06-qwen-batch-32/graphic-editor/manifest.json",
+          "sha256": "7301c84e9f126200a4e92dbbf930b6951d02b8049e72748bd94f33a3234728b3",
+          "bytes": 110869
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-06-toc-0032",
+        "articleId": "scan-maso-1984-06-toc-0032",
+        "manifest": {
+          "path": "archive/pdf/1984-06/packages/12-1984-06-qwen-batch-33/hangul-sort/manifest.json",
+          "sha256": "dd6b616059e42b2198ad0c484e3cc961fc5be713ef333540ef9dd8f246725e77",
+          "bytes": 68952
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-06-toc-0033",
+        "articleId": "scan-maso-1984-06-toc-0033",
+        "manifest": {
+          "path": "archive/pdf/1984-06/packages/12-1984-06-qwen-batch-34/computer-rebellion/manifest.json",
+          "sha256": "c477fd3d6f97ce4027e0f68dd18a3a6e7682108a2c6113dfbffcc156f521e2d9",
+          "bytes": 74124
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-06-toc-0034",
+        "articleId": "scan-maso-1984-06-toc-0034",
+        "manifest": {
+          "path": "archive/pdf/1984-06/packages/12-1984-06-qwen-batch-35/horse-blocking/manifest.json",
+          "sha256": "4346c25169ff0db664bf60c145d90ec713152485682446f1dce1f036c3780627",
+          "bytes": 63308
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-06-toc-0035",
+        "articleId": "scan-maso-1984-06-toc-0035",
+        "manifest": {
+          "path": "archive/pdf/1984-06/packages/12-1984-06-qwen-history-complete/manifest.json",
+          "sha256": "ee29dd065650ca3fa7660daa07bb34279448279bc986a0a972aa93d27956f5e9",
+          "bytes": 245519
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-06-toc-0036",
+        "articleId": "scan-maso-1984-06-toc-0036",
+        "manifest": {
+          "path": "archive/pdf/1984-06/packages/12-1984-06-qwen-batch-40/contest-appendix/manifest.json",
+          "sha256": "6f40a1c2b06c13bc32d6a0127b88ae3dcaeaaa63f265a9f34362771616acab97",
+          "bytes": 85953
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-06-toc-0038",
+        "articleId": "scan-maso-1984-06-toc-0038",
+        "manifest": {
+          "path": "archive/pdf/1984-06/packages/12-1984-06-qwen-batch-01/editorial/manifest.json",
+          "sha256": "54b57c6f0864dd715553f8def6254e70d293702c7517bc41c868c38d6884a496",
+          "bytes": 3820
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-06-toc-0039",
+        "articleId": "scan-maso-1984-06-toc-0039",
+        "manifest": {
+          "path": "archive/pdf/1984-06/packages/12-1984-06-qwen-batch-23/information-radar/manifest.json",
+          "sha256": "cdb16f65a9d4a3ccbe65100417648f5652bc38be733e8f1a131d9d6c79acd9c7",
+          "bytes": 116172
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-06-toc-0040",
+        "articleId": "scan-maso-1984-06-toc-0040",
+        "manifest": {
+          "path": "archive/pdf/1984-06/packages/12-1984-06-qwen-batch-30/classifieds/manifest.json",
+          "sha256": "2ebb4006b89ae6ee678ada8e69391caa60a85a6f4752f94e21c5c34b4aa71023",
+          "bytes": 19916
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-06-toc-0041",
+        "articleId": "scan-maso-1984-06-toc-0041",
+        "manifest": {
+          "path": "archive/pdf/1984-06/packages/12-1984-06-qwen-batch-31/contest-review/manifest.json",
+          "sha256": "3393dc2b57baf2afad4243352b7ef8ac5dbe96b0493d1174c3cb50137a4be224",
+          "bytes": 27955
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-06-toc-0042",
+        "articleId": "scan-maso-1984-06-toc-0042",
+        "manifest": {
+          "path": "archive/pdf/1984-06/packages/12-1984-06-qwen-batch-36/letters/manifest.json",
+          "sha256": "5ebaf13ee3c69ba5e49ca40bfd2f7ea71dd7134c3cab7a1d03fb8b34d74e428d",
+          "bytes": 37603
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-06-toc-0043",
+        "articleId": "scan-maso-1984-06-toc-0043",
+        "manifest": {
+          "path": "archive/pdf/1984-06/packages/12-1984-06-qwen-batch-37/questions-answers/manifest.json",
+          "sha256": "360bc1f3e4a89bfca5749a66c409de3584b14f479d4b4654fb002311bb67415e",
+          "bytes": 42281
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-06-toc-0044",
+        "articleId": "scan-maso-1984-06-toc-0044",
+        "manifest": {
+          "path": "archive/pdf/1984-06/packages/12-1984-06-qwen-batch-41/advertisement-index/manifest.json",
+          "sha256": "fb64842ceaa63d95249d25b02184ff0545ca189d3d52fb3f6581907fa6082822",
+          "bytes": 4052
+        }
+      }
+    ]
+  },
+  "builds": [
+    "independent-01",
+    "repeat-01"
+  ],
+  "historical_inventory": {
+    "path": "archive/pdf/1984-06/evidence/storage-migration/legacy-inventory/manifest.json",
+    "sha256": "56c13d1de9cea106fc4b7c69623c47313094d981c46a6cb094b4712119c4adc1",
+    "bytes": 254
+  },
+  "historical_zip_paths": 114,
+  "distinct_containers": 46,
+  "distinct_container_members_checked": 13497,
+  "zip_members_missing_loose": 0
+}

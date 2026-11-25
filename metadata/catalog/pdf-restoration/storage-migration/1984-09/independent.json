@@ -1,0 +1,68 @@
+{
+  "volume": "1984-09",
+  "page_map": {
+    "path": "archive/pdf/1984-09/restoration/reference-pages.json",
+    "sha256": "fc70f8055dd6bfbfd17a25ac461f606bfe4ce3636fdaa61d2c9675a6ec46970c",
+    "bytes": 161858
+  },
+  "pages": 268,
+  "page_bytes": 553178077,
+  "native_crops_exact": 1235,
+  "retained_native_inputs": 0,
+  "original_manifest": {
+    "path": "archive/pdf/1984-09/reference/manifest.json",
+    "sha256": "831a5a3bca989864a342f8e5bd96181ab00ea2ccb01ad5bd4636a06e569d2721",
+    "bytes": 841726
+  },
+  "recipe": {
+    "path": "archive/pdf/1984-09/packages/shared-page-volume/recipe.json",
+    "sha256": "bd084c63f8325c63173a565dd8ed38021a78d4d56c46e546ba094c671bc984a1",
+    "bytes": 11262
+  },
+  "native_manifest": {
+    "path": "manifest.json",
+    "sha256": "77dcbd4822a8f3fe60fec18fa84c2a0b981f0a9bb2868610bda139e98d10c8d7",
+    "bytes": 990198
+  },
+  "native_files": 4683,
+  "counts": {
+    "toc_entries": 43,
+    "classified_articles": 37,
+    "group_headings": 6,
+    "section_references": 0,
+    "unresolved_eligibility": 0,
+    "restoration_availability": {
+      "readable": 37,
+      "partial": 0,
+      "image-only": 0,
+      "failed": 0,
+      "unresolved": 0
+    },
+    "verification": {
+      "unreviewed": 0,
+      "sample-reviewed": 37,
+      "fully-reviewed": 0
+    }
+  },
+  "selected_input": {
+    "issueId": "maso-1984-09",
+    "manifest": {
+      "path": "archive/pdf/1984-09/reference/manifest.json",
+      "sha256": "831a5a3bca989864a342f8e5bd96181ab00ea2ccb01ad5bd4636a06e569d2721",
+      "bytes": 841726
+    }
+  },
+  "builds": [
+    "independent-01",
+    "repeat-01"
+  ],
+  "historical_inventory": {
+    "path": "archive/pdf/1984-09/evidence/storage-migration/legacy-inventory/manifest.json",
+    "sha256": "d5a81b7065ccda86aa474b2d03c7f18e7192c6f6960a45681b8660cffb2aeddf",
+    "bytes": 254
+  },
+  "historical_zip_paths": 303,
+  "distinct_containers": 74,
+  "distinct_container_members_checked": 7186,
+  "zip_members_missing_loose": 0
+}

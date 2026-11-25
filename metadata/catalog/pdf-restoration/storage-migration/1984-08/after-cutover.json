@@ -1,0 +1,12 @@
+{
+  "volume": "1984-08",
+  "native_manifest": {
+    "path": "manifest.json",
+    "sha256": "ef27d74869340cc3e0ed28774f47e11007dc4542ffe68b0c52c3579031d922b2",
+    "bytes": 3370490
+  },
+  "pages": 268,
+  "reader_articles": 37,
+  "scan_edition_pdf_bindings_checked": 137,
+  "scan_edition_sample_images_replayed": 3
+}

@@ -1,0 +1,32 @@
+{
+  "volume": "1992-12",
+  "revision": "063fefe49a344bb706f3898a78c3cd5becc524d0",
+  "native_manifest": {
+    "path": "manifest.json",
+    "sha256": "d63ca4b6c299d16b8f5050546c7fe52fe8b64721f28cf23f79c773eecb11366e",
+    "bytes": 2844125
+  },
+  "validators": {
+    "assembly_dispatch.py": "0db1c33e166166f5a286fb5a07155bfde4e73f606025b0327dc5c9eae48567da",
+    "issue_adapter_r03.py": "099569f54eeb82f37598018a17071426a678c3b9b20ee65a7a734d7aae23eb4c"
+  },
+  "counts": {
+    "toc_entries": 45,
+    "classified_articles": 32,
+    "group_headings": 7,
+    "section_references": 3,
+    "unresolved_eligibility": 3,
+    "restoration_availability": {
+      "readable": 30,
+      "partial": 2,
+      "image-only": 0,
+      "failed": 0,
+      "unresolved": 0
+    },
+    "verification": {
+      "unreviewed": 0,
+      "sample-reviewed": 32,
+      "fully-reviewed": 0
+    }
+  }
+}

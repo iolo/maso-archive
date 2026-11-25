@@ -1,0 +1,68 @@
+{
+  "volume": "1984-10",
+  "page_map": {
+    "path": "archive/pdf/1984-10/restoration/reference-pages.json",
+    "sha256": "c8bd654392e2955dbcb6c390ea16e062ffd19bb79ff23bde52ed41758a17fc1f",
+    "bytes": 157342
+  },
+  "pages": 260,
+  "page_bytes": 541566366,
+  "native_crops_exact": 1234,
+  "retained_native_inputs": 0,
+  "original_manifest": {
+    "path": "archive/pdf/1984-10/reference/manifest.json",
+    "sha256": "e608d5d98882f3e5d8b26d3976ad01b3486fb118a4a4973a8aa04dfb589d0539",
+    "bytes": 961190
+  },
+  "recipe": {
+    "path": "archive/pdf/1984-10/packages/shared-page-volume/recipe.json",
+    "sha256": "df2ecf63c822224ed15825a54ea7c53155ee4051fc86bc9afb88c9e3bb7a41af",
+    "bytes": 10718
+  },
+  "native_manifest": {
+    "path": "manifest.json",
+    "sha256": "e2c3599f2f1dab22e2a1bd8d434a9592767e82dce6943c9e4340d160937d70c0",
+    "bytes": 1124960
+  },
+  "native_files": 5152,
+  "counts": {
+    "toc_entries": 41,
+    "classified_articles": 35,
+    "group_headings": 6,
+    "section_references": 0,
+    "unresolved_eligibility": 0,
+    "restoration_availability": {
+      "readable": 35,
+      "partial": 0,
+      "image-only": 0,
+      "failed": 0,
+      "unresolved": 0
+    },
+    "verification": {
+      "unreviewed": 0,
+      "sample-reviewed": 35,
+      "fully-reviewed": 0
+    }
+  },
+  "selected_input": {
+    "issueId": "maso-1984-10",
+    "manifest": {
+      "path": "archive/pdf/1984-10/reference/manifest.json",
+      "sha256": "e608d5d98882f3e5d8b26d3976ad01b3486fb118a4a4973a8aa04dfb589d0539",
+      "bytes": 961190
+    }
+  },
+  "builds": [
+    "independent-01",
+    "repeat-01"
+  ],
+  "historical_inventory": {
+    "path": "archive/pdf/1984-10/evidence/storage-migration/legacy-inventory/manifest.json",
+    "sha256": "10e240dd7f7ef8b89353fbb13b643eb0bc0d14a9a7f1548986fccfa676ddaa62",
+    "bytes": 254
+  },
+  "historical_zip_paths": 377,
+  "distinct_containers": 73,
+  "distinct_container_members_checked": 8421,
+  "zip_members_missing_loose": 0
+}

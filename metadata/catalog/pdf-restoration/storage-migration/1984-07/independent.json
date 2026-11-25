@@ -1,0 +1,394 @@
+{
+  "volume": "1984-07",
+  "page_map": {
+    "path": "archive/pdf/1984-07/restoration/reference-pages.json",
+    "sha256": "23459b215939bbe3b7e17eaad963698455e72ddeeb43d957245446e4c777ceb9",
+    "bytes": 160100
+  },
+  "pages": 264,
+  "page_bytes": 886738765,
+  "native_crops_exact": 4940,
+  "retained_native_inputs": 0,
+  "original_manifest": {
+    "path": "work/pdf-storage-migration/1984-07/historical-ledger-volume/manifest.json",
+    "sha256": "0cfad40ce6ae8beb54247c066bd6dfb1356fa646dc426724f78a868e6ecd8ad3",
+    "bytes": 4201317
+  },
+  "recipe": {
+    "path": "archive/pdf/1984-07/packages/shared-page-volume/recipe.json",
+    "sha256": "9f33624714fd1bad20de9f7832b17396ad89cb66e92b31b2b7ac9d7ae5454ed5",
+    "bytes": 11013
+  },
+  "native_manifest": {
+    "path": "manifest.json",
+    "sha256": "0cecadf84958b4d406194e288a3b3d8112f26d7957c10b583d1828d122afb980",
+    "bytes": 4188644
+  },
+  "native_files": 19478,
+  "counts": {
+    "toc_entries": 42,
+    "classified_articles": 36,
+    "group_headings": 6,
+    "section_references": 0,
+    "unresolved_eligibility": 0,
+    "restoration_availability": {
+      "readable": 36,
+      "partial": 0,
+      "image-only": 0,
+      "failed": 0,
+      "unresolved": 0
+    },
+    "verification": {
+      "unreviewed": 0,
+      "sample-reviewed": 36,
+      "fully-reviewed": 0
+    }
+  },
+  "selected_input": {
+    "issueId": "maso-1984-07",
+    "ledger": {
+      "path": "archive/pdf/1984-07/restoration/12-1984-07-comparison/whole-issue-ledger.json",
+      "sha256": "c2d1458c615055d5e8ac3afc01b7f30084262d7f530a7ed058d6f66642c466ba",
+      "bytes": 29333
+    },
+    "packages": [
+      {
+        "tocEntryId": "maso-1984-07-toc-0001",
+        "articleId": "scan-maso-1984-07-toc-0001",
+        "manifest": {
+          "path": "archive/pdf/1984-07/packages/12-1984-07-comparison/z80/manifest.json",
+          "sha256": "b97102cbada05a521401024951eb64ecbfe978257f6fd2b543caacfb2550c2a9",
+          "bytes": 163558
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-07-toc-0003",
+        "articleId": "scan-maso-1984-07-toc-0003",
+        "manifest": {
+          "path": "archive/pdf/1984-07/packages/12-1984-07-comparison/apple-sound/manifest.json",
+          "sha256": "6fa8264b3437a35e79a864d29b3f38562cf31284730fdb9716827b8b98114dd9",
+          "bytes": 85700
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-07-toc-0004",
+        "articleId": "scan-maso-1984-07-toc-0004",
+        "manifest": {
+          "path": "archive/pdf/1984-07/packages/12-1984-07-comparison-batch-05/spc1000-music/manifest.json",
+          "sha256": "d522f8d17e714a6e5255620c90f9328a05be6023d3879dfc10130c58265d7701",
+          "bytes": 56325
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-07-toc-0005",
+        "articleId": "scan-maso-1984-07-toc-0005",
+        "manifest": {
+          "path": "archive/pdf/1984-07/packages/12-1984-07-comparison-batch-14/rebellion-fc100/manifest.json",
+          "sha256": "0aa9244ad930a7172add3a45238cc6c48bd5c7ce9b1e90faa9edc06bc90fd408",
+          "bytes": 33879
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-07-toc-0006",
+        "articleId": "scan-maso-1984-07-toc-0006",
+        "manifest": {
+          "path": "archive/pdf/1984-07/packages/12-1984-07-comparison-batch-15/sixth-sense-fc100/manifest.json",
+          "sha256": "54c2e6be84ddc715639093c6430fd408b3178ee0f3d7291b5d0bf8eb33bcf5b8",
+          "bytes": 21058
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-07-toc-0007",
+        "articleId": "scan-maso-1984-07-toc-0007",
+        "manifest": {
+          "path": "archive/pdf/1984-07/packages/12-1984-07-comparison-batch-16/dodgem-fc100/manifest.json",
+          "sha256": "22a550ad94a2be56e1b34756f20c057629a550db9ab1fbb93b9310e36ced0a87",
+          "bytes": 27079
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-07-toc-0008",
+        "articleId": "scan-maso-1984-07-toc-0008",
+        "manifest": {
+          "path": "archive/pdf/1984-07/packages/12-1984-07-comparison-batch-04/sum15/manifest.json",
+          "sha256": "534c8fb64e7456719e9b6e14fbc1fcb824058dbf44bc9850c38b56cf76b27da4",
+          "bytes": 12594
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-07-toc-0009",
+        "articleId": "scan-maso-1984-07-toc-0009",
+        "manifest": {
+          "path": "archive/pdf/1984-07/packages/12-1984-07-comparison-batch-17/hostage-apple/manifest.json",
+          "sha256": "48fcf8cf65ab5dd153d1d321713d9fbb8579f0aec749f95a415e1c7ba5d16168",
+          "bytes": 30535
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-07-toc-0010",
+        "articleId": "scan-maso-1984-07-toc-0010",
+        "manifest": {
+          "path": "archive/pdf/1984-07/packages/12-1984-07-comparison-batch-18/digger-apple/manifest.json",
+          "sha256": "13bc3db7697d788e01341f6cac2bc3284f414771d08d032459520810d7972270",
+          "bytes": 39115
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-07-toc-0011",
+        "articleId": "scan-maso-1984-07-toc-0011",
+        "manifest": {
+          "path": "archive/pdf/1984-07/packages/12-1984-07-comparison-batch-19/boat-exploration-spc1000/manifest.json",
+          "sha256": "f26215aa5e3fff22f708b90903b5f319ee5fc60a75563d4cceae21a19b80badd",
+          "bytes": 29067
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-07-toc-0012",
+        "articleId": "scan-maso-1984-07-toc-0012",
+        "manifest": {
+          "path": "archive/pdf/1984-07/packages/12-1984-07-comparison-batch-20/kangaroo-spc1000/manifest.json",
+          "sha256": "968a97d5d69826b35b5b502a38b1da2884bdd7d988179600bde3a675e6ff4808",
+          "bytes": 53028
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-07-toc-0013",
+        "articleId": "scan-maso-1984-07-toc-0013",
+        "manifest": {
+          "path": "archive/pdf/1984-07/packages/12-1984-07-comparison-batch-02/driving/manifest.json",
+          "sha256": "ea7f4294c3d878ca3e12808a7767028bcdc740313105ec5067123b827f152560",
+          "bytes": 6710
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-07-toc-0014",
+        "articleId": "scan-maso-1984-07-toc-0014",
+        "manifest": {
+          "path": "archive/pdf/1984-07/packages/12-1984-07-comparison-batch-21/spc1000-autorun-tape/manifest.json",
+          "sha256": "24c15829470706297cd2e76008938d9128b3cd97dcb1eed941165060b66c6047",
+          "bytes": 67252
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-07-toc-0016",
+        "articleId": "scan-maso-1984-07-toc-0016",
+        "manifest": {
+          "path": "archive/pdf/1984-07/packages/12-1984-07-comparison-batch-22/logo-workspace-files-debugging/manifest.json",
+          "sha256": "b44606282a75108a832e140df521eb7222a5d7fdb94b97c7ddc0e82567df9bc5",
+          "bytes": 52570
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-07-toc-0017",
+        "articleId": "scan-maso-1984-07-toc-0017",
+        "manifest": {
+          "path": "archive/pdf/1984-07/packages/12-1984-07-comparison-batch-23/charles-law/manifest.json",
+          "sha256": "c1eb433f71f08878214655569047349a94f9342704509ee175d65c4f9eea6f21",
+          "bytes": 32307
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-07-toc-0018",
+        "articleId": "scan-maso-1984-07-toc-0018",
+        "manifest": {
+          "path": "archive/pdf/1984-07/packages/12-1984-07-comparison/cpm-introduction/manifest.json",
+          "sha256": "41ab952dee01bf6ecbf753a1e310fba26b340d36382544e7ede4640f251310f2",
+          "bytes": 256410
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-07-toc-0019",
+        "articleId": "scan-maso-1984-07-toc-0019",
+        "manifest": {
+          "path": "archive/pdf/1984-07/packages/12-1984-07-comparison/z80-lesson/manifest.json",
+          "sha256": "c0989d5f6569be0dbfe2563cbb94d31d4be1750a329993d34c016ceeb7420281",
+          "bytes": 167868
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-07-toc-0020",
+        "articleId": "scan-maso-1984-07-toc-0020",
+        "manifest": {
+          "path": "archive/pdf/1984-07/packages/12-1984-07-comparison-batch-28/computer-graphics/manifest.json",
+          "sha256": "e81dd58c904bb163c35e8f46ce1100f9d5b1691438b5127bb7ffc3444c9d4645",
+          "bytes": 108204
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-07-toc-0021",
+        "articleId": "scan-maso-1984-07-toc-0021",
+        "manifest": {
+          "path": "archive/pdf/1984-07/packages/12-1984-07-comparison-batch-29/apple-fortran/manifest.json",
+          "sha256": "c83d7337a311a5cb6092f14d12f849fd1e85fefb549e4324d9691b2b9fde1fa2",
+          "bytes": 76201
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-07-toc-0023",
+        "articleId": "scan-maso-1984-07-toc-0023",
+        "manifest": {
+          "path": "archive/pdf/1984-07/packages/12-1984-07-comparison-batch-33/visicalc-visiplot/manifest.json",
+          "sha256": "6327825c9e0e3a001eb1fddf9f549d61ee81589d663528b827d58f5a57bf6edf",
+          "bytes": 84515
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-07-toc-0024",
+        "articleId": "scan-maso-1984-07-toc-0024",
+        "manifest": {
+          "path": "archive/pdf/1984-07/packages/12-1984-07-comparison-batch-34/data-structures/manifest.json",
+          "sha256": "2e7a4806ddbab45a2b61af80acf86bcebadcd80d7894554e7417dfd4b4b76eb9",
+          "bytes": 103245
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-07-toc-0025",
+        "articleId": "scan-maso-1984-07-toc-0025",
+        "manifest": {
+          "path": "archive/pdf/1984-07/packages/12-1984-07-comparison-batch-35/unix/manifest.json",
+          "sha256": "7d84acc8f443185fb9514170dc6a3bf57c3527aa8a859cd1a958584b59346ba4",
+          "bytes": 120482
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-07-toc-0027",
+        "articleId": "scan-maso-1984-07-toc-0027",
+        "manifest": {
+          "path": "archive/pdf/1984-07/packages/12-1984-07-comparison/music-card/manifest.json",
+          "sha256": "68e8f41b7a0745d0dae7dfcc016cd47d835b54bab4caece88284abd56cf2b847",
+          "bytes": 142907
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-07-toc-0028",
+        "articleId": "scan-maso-1984-07-toc-0028",
+        "manifest": {
+          "path": "archive/pdf/1984-07/packages/12-1984-07-comparison/hardware-design/manifest.json",
+          "sha256": "287829daf3b7a56a0cd8ff78d47eee9ea66ec0d4b411835cc4b4dc9bbadb294f",
+          "bytes": 267942
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-07-toc-0030",
+        "articleId": "scan-maso-1984-07-toc-0030",
+        "manifest": {
+          "path": "archive/pdf/1984-07/packages/12-1984-07-comparison/yut/manifest.json",
+          "sha256": "11c977f24183607adf2ba527e367f5dfebbd8d58676f17956970059718d29cbe",
+          "bytes": 149603
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-07-toc-0031",
+        "articleId": "scan-maso-1984-07-toc-0031",
+        "manifest": {
+          "path": "archive/pdf/1984-07/packages/12-1984-07-comparison/apple-thief/manifest.json",
+          "sha256": "68d89429e5b006736ab5abd9d56655a83bee9c0c6ffa4106c4d8d22200fcd7cf",
+          "bytes": 233587
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-07-toc-0032",
+        "articleId": "scan-maso-1984-07-toc-0032",
+        "manifest": {
+          "path": "archive/pdf/1984-07/packages/12-1984-07-comparison-batch-44/table-tennis/manifest.json",
+          "sha256": "925785f01a826eb09b8088c80b94015a5bf766050cc5688f874953162a727aaf",
+          "bytes": 64828
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-07-toc-0033",
+        "articleId": "scan-maso-1984-07-toc-0033",
+        "manifest": {
+          "path": "archive/pdf/1984-07/packages/12-1984-07-comparison/cashbook/manifest.json",
+          "sha256": "a9f9959fcb8b577ed222da7e3304cf78d546b00f1436e22239ae2bfe3a39175d",
+          "bytes": 191869
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-07-toc-0034",
+        "articleId": "scan-maso-1984-07-toc-0034",
+        "manifest": {
+          "path": "archive/pdf/1984-07/packages/12-1984-07-comparison/industry-history/manifest.json",
+          "sha256": "042f19d12fa22dc0381a289456493ae19cb4c6a36eabf18b94fadeb84131b404",
+          "bytes": 338401
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-07-toc-0036",
+        "articleId": "scan-maso-1984-07-toc-0036",
+        "manifest": {
+          "path": "archive/pdf/1984-07/packages/12-1984-07-comparison-batch-01/editorial/manifest.json",
+          "sha256": "9d6eb9f979c5afe53c1ebbafa42b9d07b9955f2ccaabdedabd4c785cd267370d",
+          "bytes": 7326
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-07-toc-0037",
+        "articleId": "scan-maso-1984-07-toc-0037",
+        "manifest": {
+          "path": "archive/pdf/1984-07/packages/12-1984-07-comparison/information-radar/manifest.json",
+          "sha256": "2b66d85e12d1f9bb664cc3d9aaa92a89b099e1248043e5a8ed33a1cc90f61771",
+          "bytes": 320837
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-07-toc-0038",
+        "articleId": "scan-maso-1984-07-toc-0038",
+        "manifest": {
+          "path": "archive/pdf/1984-07/packages/12-1984-07-comparison-batch-03/review-salon/manifest.json",
+          "sha256": "ee19d25ebff819c39ab53a7716555d17c03cc7fc459d4a32a1c91f16fcb0c14b",
+          "bytes": 25149
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-07-toc-0039",
+        "articleId": "scan-maso-1984-07-toc-0039",
+        "manifest": {
+          "path": "archive/pdf/1984-07/packages/12-1984-07-comparison-batch-38/contest-commentary/manifest.json",
+          "sha256": "893685b0858ac51ab2d2fde2be152469b4d632e4e2e46d9816079a9d00f747ff",
+          "bytes": 24921
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-07-toc-0040",
+        "articleId": "scan-maso-1984-07-toc-0040",
+        "manifest": {
+          "path": "archive/pdf/1984-07/packages/12-1984-07-comparison-batch-47/classified/manifest.json",
+          "sha256": "5e266554cc39a7bcbceae443c2d2050b8f4cc9fdfcf10fa9f0f9ce77b844a666",
+          "bytes": 34727
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-07-toc-0041",
+        "articleId": "scan-maso-1984-07-toc-0041",
+        "manifest": {
+          "path": "archive/pdf/1984-07/packages/12-1984-07-comparison-batch-48/qa/manifest.json",
+          "sha256": "4c9fea560ceb4aeb2046fc68379f457829023d2b1db452132ed0042a756b0afc",
+          "bytes": 48754
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-07-toc-0042",
+        "articleId": "scan-maso-1984-07-toc-0042",
+        "manifest": {
+          "path": "archive/pdf/1984-07/packages/12-1984-07-comparison-batch-54/advertising-index/manifest.json",
+          "sha256": "c8ee398dee8bcfc8f36e13d115c14a6337373844c768567ba5075d7c7a4b4b41",
+          "bytes": 18869
+        }
+      }
+    ]
+  },
+  "builds": [
+    "independent-01",
+    "repeat-01"
+  ],
+  "historical_inventory": {
+    "path": "archive/pdf/1984-07/evidence/storage-migration/legacy-inventory/manifest.json",
+    "sha256": "5ecef39359ee10b77aac9361b7a76d86705251bea49a0f681f5393b76aee9646",
+    "bytes": 255
+  },
+  "historical_zip_paths": 196,
+  "distinct_containers": 65,
+  "distinct_container_members_checked": 31196,
+  "zip_members_missing_loose": 0
+}

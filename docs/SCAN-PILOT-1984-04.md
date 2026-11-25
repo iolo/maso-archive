@@ -46,10 +46,12 @@ sheet scale. Full pagination and physical collation have not been checked.
 
 ## Files and checks
 
-- [Page list](../archive/scans/1984-04/page-list.csv): proposed reading order,
+Generate the review images with `PYTHONPATH=.:src python3 -m tools.pdf_restore.intake_views 1984-04`.
+
+- [Page list](../work/scan-restoration/1984-04/intake-views/page-list.csv): proposed reading order,
   reviewed roles, source numbers, and the twelve verified printed numbers.
-- [Contact sheet 1](../archive/scans/1984-04/contact-sheets/sheet-01.jpg) and
-  [sheet 9](../archive/scans/1984-04/contact-sheets/sheet-09.jpg): beginning,
+- [Contact sheet 1](../work/scan-restoration/1984-04/intake-views/contact-sheets/sheet-01.jpg) and
+  [sheet 9](../work/scan-restoration/1984-04/intake-views/contact-sheets/sheet-09.jpg): beginning,
   inserts, rear covers, and spine. Sheets 2–8 cover the middle of the issue.
 - [Extraction manifest](../archive/scans/1984-04/manifest.json): original
   ZIP/member mappings, hashes, dimensions, duplicate groups, and all sidecars.

@@ -76,22 +76,7 @@ def prepare(issue):
     print(json.dumps(recipe, ensure_ascii=False, indent=2))
 
 
-def assets(issue, output=None, overview_height=None):
-    root = local_path(f'archive/scans/{issue}')
-    manifest = read(root / 'manifest.json')
-    folder = (output or root) / 'review'
-    folder.mkdir(exist_ok=True)
-    sheets = manifest['contactSheets']
-    atlas = Image.new('RGB', (2100, 1275 * ((len(sheets) + 2) // 3)), '#dddddd')
-    for index, row in enumerate(sheets):
-        with Image.open((output or root) / row['path']) as image:
-            image = image.resize((700, 1275))
-            atlas.paste(image, ((index % 3) * 700, (index // 3) * 1275))
-    final_group = ((len(sheets) - 1) // 3) * 3
-    final_height = max(((len(row['images']) + 4) // 5) * 425 for row in sheets[final_group:])
-    height = (final_group // 3) * 1275 + (final_height + 1) // 2
-    atlas = atlas.crop((0, 0, 2100, overview_height or height))
-    atlas.save(folder / 'overview.jpg', quality=94)
+def pagination_samples(manifest):
     # Include source-numbered pages spread through the issue, and gap boundaries.
     available = {r['sourceFilenameNumber']: r for r in manifest['images']
                  if r['sourceFilenameNumber'] is not None}
@@ -101,24 +86,48 @@ def assets(issue, output=None, overview_height=None):
         for n in (gap - 1, gap + 1):
             if n in available:
                 sample.add(n)
-    sample = sorted(sample)
-    atlas = Image.new('RGB', (1400, 190 * ((len(sample) + 1) // 2)), '#eeeeee')
     crops = []
-    for index, number in enumerate(sample):
+    for number in sorted(sample):
         row = available[number]
+        width, height = row['dimensions']
+        boxes = [[0, height - 550, 1300, height], [width - 1300, height - 550, width, height]]
+        crops.append(dict(path=row['path'], number=number, boxes=boxes, sha256=row['sha256']))
+    return crops
+
+
+def assets(issue, output=None, overview_height=None):
+    root = local_path(f'archive/scans/{issue}')
+    manifest = read(root / 'manifest.json')
+    output = output or local_path(f'work/scan-restoration/{issue}/intake-views')
+    output.mkdir(parents=True, exist_ok=True)
+    from tools.scan_cleanup import ensure_sheets
+    ensure_sheets(root, output, manifest)
+    folder = output / 'review'
+    folder.mkdir(exist_ok=True)
+    sheets = manifest['contactSheets']
+    atlas = Image.new('RGB', (2100, 1275 * ((len(sheets) + 2) // 3)), '#dddddd')
+    for index, row in enumerate(sheets):
+        with Image.open(output / row['path']) as image:
+            image = image.resize((700, 1275))
+            atlas.paste(image, ((index % 3) * 700, (index // 3) * 1275))
+    final_group = ((len(sheets) - 1) // 3) * 3
+    final_height = max(((len(row['images']) + 4) // 5) * 425 for row in sheets[final_group:])
+    height = (final_group // 3) * 1275 + (final_height + 1) // 2
+    atlas = atlas.crop((0, 0, 2100, overview_height or height))
+    atlas.save(folder / 'overview.jpg', quality=94)
+    crops = pagination_samples(manifest)
+    atlas = Image.new('RGB', (1400, 190 * ((len(crops) + 1) // 2)), '#eeeeee')
+    for index, row in enumerate(crops):
         with Image.open(root / row['path']) as image:
-            width, height = image.size
-            boxes = [(0, height - 550, 1300, height),
-                     (width - 1300, height - 550, width, height)]
             x, y = (index % 2) * 700, (index // 2) * 190
             ImageDraw.Draw(atlas).text((x + 5, y + 3), row['path'], fill='black')
-            for side, box in enumerate(boxes):
+            for side, box in enumerate(row['boxes']):
                 thumb = ImageOps.contain(image.crop(box), (340, 160))
                 atlas.paste(thumb, (x + side * 350, y + 25))
-            crops.append(dict(path=row['path'], number=number, boxes=boxes, sha256=row['sha256']))
     atlas.save(folder / 'pagination-samples.jpg', quality=94)
-    save(folder / 'pagination-crops.json', crops)
-    print('Pagination sample candidates:', sample)
+    (folder / 'pagination-crops.json').write_text(
+        json.dumps(crops, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    print('Pagination sample candidates:', [row['number'] for row in crops])
     for note in manifest['notes']:
         data = (root / note['path']).read_bytes()
         for encoding in ('utf-8-sig', 'cp949', 'utf-16'):
@@ -140,7 +149,9 @@ def finish(issue, decision_path):
         raise ValueError('Explicit visual overview and cover review required')
     images = {row['path']: row for row in manifest['images']}
     samples = []
-    candidates = {row['number']: row for row in read(root / 'review/pagination-crops.json')}
+    custom = root / 'review/pagination-crops.json'
+    crops = read(custom) if custom.exists() else pagination_samples(manifest)
+    candidates = {row['number']: row for row in crops}
     observed = {number: number for number in decisions['confirmedPrintedNumbers']}
     observed.update({int(source): int(printed) for source, printed in
                      decisions.get('printedNumberOverrides', {}).items()})
@@ -179,17 +190,9 @@ def finish(issue, decision_path):
     roles = {row['path']: row['role'] for row in overrides}
     ordered = sorted(images.values(), key=lambda row: (
         orders[row['path']] is None, orders[row['path']] or 0, row['path']))
-    with (root / 'page-list.csv').open('x', newline='', encoding='utf-8') as stream:
-        writer = csv.writer(stream)
-        writer.writerow(['reading_order', 'source_filename_number', 'source_filename_anchor',
-                         'verified_printed_page', 'role', 'working_file', 'width', 'height',
-                         'bytes', 'sha256', 'source_entries'])
-        for row in ordered:
-            writer.writerow([orders[row['path']], row['sourceFilenameNumber'],
-                             row.get('sourceFilenameAnchor'), numbers.get(row['path']),
-                             roles.get(row['path'], row['role']), row['path'], *row['dimensions'],
-                             row['bytes'], row['sha256'], len(row['originals'])])
-    with (root / 'page-list.csv').open(newline='', encoding='utf-8') as stream:
+    from tools.scan_tables import materialize
+    tables = materialize(root)
+    with (tables / 'page-list.csv').open(newline='', encoding='utf-8') as stream:
         exported = list(csv.DictReader(stream))
     if len(exported) != len(images) or {r['working_file'] for r in exported} != set(images):
         raise ValueError('Page list does not account for every retained image')
@@ -203,6 +206,7 @@ def finish(issue, decision_path):
     print('Re-reading all source entries and checking working files.', flush=True)
     verification = verify(root)
     verification.update(pageListRows=len(ordered), reviewMappingsChecked=True)
+    (root / 'review').mkdir(exist_ok=True)
     save(root / 'review/verification.json', verification)
     summary = manifest['summary']
     gaps = ', '.join(map(str, summary['filenameGaps'])) or 'none within the observed range'
@@ -249,8 +253,8 @@ Other printed-number fields remain unset.
 ## Files and verification
 
 - [Working-set README](../archive/scans/{issue}/README.md)
-- [Page list](../archive/scans/{issue}/page-list.csv)
-- [Overview](../archive/scans/{issue}/review/overview.jpg)
+- [Page list](../work/scan-restoration/{issue}/intake-views/page-list.csv)
+- [Overview](../work/scan-restoration/{issue}/intake-views/review/overview.jpg)
 - [Visual review](../archive/scans/{issue}/review.json)
 - [Extraction manifest](../archive/scans/{issue}/manifest.json)
 - [Fresh verification](../archive/scans/{issue}/review/verification.json)
@@ -275,8 +279,9 @@ See [progress](../PROGRESS-SCANS.md) and the [plan](../PLAN-SCANS.md).
     with (root / 'README.md').open('x', encoding='utf-8') as stream:
         stream.write(f'''# {issue} clean scan working set
 
-Start with `review/overview.jpg` or the larger `contact-sheets/sheet-01.jpg` and
-subsequent sheets. `page-list.csv` contains proposed order and reviewed roles;
+Generate review files under `work/scan-restoration/{issue}/intake-views/` with
+`python3 -m tools.pdf_restore.intake_views {issue}`. The overview and contact
+sheets show the scans. The page list contains proposed order and reviewed roles, and
 blank printed-page fields are unverified. JPEG masters are byte-preserved.
 
 There are {summary['uniqueImages']} distinct scans, {summary['orderedImages']} proposed reading-order entries,

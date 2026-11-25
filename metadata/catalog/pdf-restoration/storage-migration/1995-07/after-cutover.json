@@ -1,0 +1,12 @@
+{
+  "volume": "1995-07",
+  "native_manifest": {
+    "path": "manifest.json",
+    "sha256": "44579aa54c73d30c7642b291f72ace38091ab5477c44ef525db369cdc92778b4",
+    "bytes": 5123245
+  },
+  "pages": 560,
+  "reader_articles": 51,
+  "scan_edition_pdf_bindings_checked": 0,
+  "scan_edition_sample_images_replayed": 0
+}

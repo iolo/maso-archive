@@ -1,0 +1,1735 @@
+{
+  "verified_on": "2026-11-26",
+  "status": "complete",
+  "scope": "21 previously restored PDF volumes and their shared checkpoint views. Associated scan checks cover 24 intakes and the 23 selected scan-volume packages.",
+  "pdf_volumes": {
+    "1983-11": {
+      "reference_pages": 222,
+      "articles": 35,
+      "matched_native_manifest": "1b7e0fcbd7a11acb55ea19b626cf03817f31300db533519deb95943d43ce0667",
+      "original_metadata_files_regenerated": 229,
+      "zip_worksheets_regenerated": 35,
+      "reference_pages_changed": 67,
+      "formerly_retained_article_images_rebuilt": 242,
+      "volume_images_regenerated": 1,
+      "archived_batch_observations": 1373,
+      "historical_page_views": 209,
+      "historical_review_panels": 0,
+      "historical_index_regenerated": true,
+      "active_article_descriptors_updated": 14,
+      "checkpoint_disposition": {
+        "path": "metadata/catalog/pdf-restoration/storage-migration/1983-11/checkpoint-disposition.json",
+        "sha256": "ebf72045beedc66b3047e2d21f9d1ea14ae7dec82bcd3dd79de593ca0df4cc7b",
+        "bytes": 19470
+      },
+      "superseded_checkpoint_images": 261,
+      "original_review_captures": [],
+      "current_page_inventory": {
+        "path": "archive/pdf/1983-11/restoration/reference-pages.json",
+        "sha256": "fb5e03a75b1326c7fbcc3ad24906c3467ad163a375edc509b84901917aafcf74",
+        "bytes": 162778
+      },
+      "retired_duplicate_exports": {
+        "files": 4645,
+        "bytes": 48148181,
+        "distinct_verified": 3526
+      },
+      "historical_export_records": {
+        "unique_revision_records": 42,
+        "retired_paths": 42
+      },
+      "generated_native_documents": {
+        "article.txt": 60,
+        "index.html": 60,
+        "manifest.json": 60,
+        "style.css": 60,
+        "listing.txt": 43
+      },
+      "preserved_document_exceptions": {},
+      "cutover_worksheets": {
+        "preceding_revisions": [
+          "1983-11",
+          "1984-02",
+          "1984-06",
+          "1984-07",
+          "1984-08",
+          "1984-09",
+          "1984-10",
+          "1984-12",
+          "1985-02",
+          "1985-03",
+          "1985-10",
+          "1985-11",
+          "1988-01",
+          "1991-08",
+          "1991-09",
+          "1992-12",
+          "1993-03",
+          "1995-03",
+          "1995-07"
+        ],
+        "files": [
+          {
+            "path": "release.json",
+            "sha256": "8e869c82060613d73338905a80cf2706a20f8f754d54756200c63c8433e91167",
+            "bytes": 703
+          },
+          {
+            "path": "historical-volunteer-selection.json",
+            "sha256": "f88ebfe26c5f23230cb6136022440d2d9600a4ed61c91c9ca46690e794a32af9",
+            "bytes": 61540
+          }
+        ]
+      },
+      "previous_packages": {
+        "unique_revision_records": 165,
+        "observation_paths_updated": 0,
+        "package_files_retired": 5729,
+        "package_directories": 57,
+        "distinct_files_verified": 3593
+      }
+    },
+    "1984-02": {
+      "reference_pages": 242,
+      "articles": 37,
+      "matched_native_manifest": "6bae3c25d9d1aab985aaafc45f56eb94d29204708405b858bc62e67c70655152",
+      "original_metadata_files_regenerated": 5291,
+      "zip_worksheets_regenerated": 37,
+      "reference_pages_changed": 5,
+      "formerly_retained_article_images_rebuilt": 7,
+      "volume_images_regenerated": 1,
+      "archived_batch_observations": 1786,
+      "historical_page_views": 9,
+      "historical_review_panels": 0,
+      "historical_index_regenerated": true,
+      "active_article_descriptors_updated": 1,
+      "checkpoint_disposition": {
+        "path": "metadata/catalog/pdf-restoration/storage-migration/1984-02/checkpoint-disposition.json",
+        "sha256": "5973c3d2a1b284052d4d9c02028b42f90f865bdacd8b9fe52259eb7904044a6f",
+        "bytes": 52365
+      },
+      "superseded_checkpoint_images": 711,
+      "original_review_captures": [
+        "restoration/12-1984-02-news-assemble/before-review-spacing-screenshots/news-desktop.png",
+        "restoration/12-1984-02-news-assemble/before-review-spacing-screenshots/news-mobile-prose.png",
+        "restoration/12-1984-02-news-assemble/before-review-spacing-screenshots/news-mobile.png"
+      ],
+      "current_page_inventory": {
+        "path": "archive/pdf/1984-02/restoration/reference-pages.json",
+        "sha256": "7b574367c1529a1f38b5879407743547b7a9e1e554dbf57d2e31c04945471268",
+        "bytes": 148449
+      },
+      "retired_duplicate_exports": {
+        "distinct_verified": 0
+      },
+      "historical_export_records": {},
+      "generated_native_documents": {
+        "article.txt": 62,
+        "index.html": 62,
+        "listing.txt": 34,
+        "manifest.json": 62,
+        "style.css": 62
+      },
+      "preserved_document_exceptions": {},
+      "cutover_worksheets": {
+        "preceding_revisions": [
+          "1984-02",
+          "1984-06",
+          "1984-07",
+          "1984-08",
+          "1984-09",
+          "1984-10",
+          "1984-12",
+          "1985-02",
+          "1985-03",
+          "1985-10",
+          "1985-11",
+          "1988-01",
+          "1991-08",
+          "1991-09",
+          "1992-12",
+          "1993-03",
+          "1995-03",
+          "1995-07"
+        ],
+        "files": [
+          {
+            "path": "release.json",
+            "sha256": "3757932f4262aa65803e2d8f9fd4c038dae2acb2c8b6e4503a44ede1cc059f44",
+            "bytes": 704
+          },
+          {
+            "path": "historical-volunteer-selection.json",
+            "sha256": "da44d50719cc2c46bc4581531ea1dbe10408fc8c1cedd40b5c74bcc8efe9ce63",
+            "bytes": 48772
+          }
+        ]
+      },
+      "previous_packages": {
+        "unique_revision_records": 147,
+        "observation_paths_updated": 0,
+        "package_files_retired": 8258,
+        "package_directories": 58,
+        "distinct_files_verified": 5073
+      }
+    },
+    "1984-03": {
+      "reference_pages": 266,
+      "articles": 38,
+      "matched_native_manifest": "6ee37786e46b0727d25888d52a212dd83a94042ac37bed39f2ef6de67dcc1264",
+      "original_metadata_files_regenerated": 5290,
+      "zip_worksheets_regenerated": 38,
+      "reference_pages_changed": 1,
+      "formerly_retained_article_images_rebuilt": 0,
+      "volume_images_regenerated": 1,
+      "archived_batch_observations": 1872,
+      "historical_page_views": 123,
+      "historical_review_panels": 0,
+      "historical_index_regenerated": true,
+      "active_article_descriptors_updated": 0,
+      "checkpoint_disposition": {
+        "path": "metadata/catalog/pdf-restoration/storage-migration/1984-03/checkpoint-disposition.json",
+        "sha256": "44505444dd2747dc4ef040c342e5380f466b7baf1efb211423da81fc91ed8df5",
+        "bytes": 34302
+      },
+      "superseded_checkpoint_images": 467,
+      "original_review_captures": [],
+      "current_page_inventory": {
+        "path": "archive/pdf/1984-03/restoration/reference-pages.json",
+        "sha256": "3ed3c851eaf27b6913ea16fb711238080bac03fea4c6a69cc10482c8b107757c",
+        "bytes": 161936
+      },
+      "retired_duplicate_exports": {
+        "distinct_verified": 0
+      },
+      "historical_export_records": {},
+      "generated_native_documents": {
+        "article.txt": 84,
+        "listing.txt": 51,
+        "manifest.json": 84
+      },
+      "preserved_document_exceptions": {},
+      "cutover_worksheets": {
+        "preceding_revisions": [
+          "1983-11",
+          "1984-02",
+          "1984-03",
+          "1984-05",
+          "1984-06",
+          "1984-07",
+          "1984-08",
+          "1984-09",
+          "1984-10",
+          "1984-12",
+          "1985-02",
+          "1985-03",
+          "1985-10",
+          "1985-11",
+          "1988-01",
+          "1991-08",
+          "1991-09",
+          "1992-12",
+          "1993-03",
+          "1995-03",
+          "1995-07"
+        ],
+        "files": [
+          {
+            "path": "release.json",
+            "sha256": "4ea01a38fb1a33a56c54a587f7d5c6de6f27bd469b2abfc9e3697add039ba71f",
+            "bytes": 704
+          },
+          {
+            "path": "historical-volunteer-selection.json",
+            "sha256": "797e7b657821a27abb69fb2b9394d0b84009208be3f30935392f8c85d886ac6d",
+            "bytes": 61540
+          }
+        ]
+      },
+      "previous_packages": {
+        "unique_revision_records": 4,
+        "observation_paths_updated": 0,
+        "package_files_retired": 9099,
+        "package_directories": 63,
+        "distinct_files_verified": 4992
+      }
+    },
+    "1984-05": {
+      "reference_pages": 256,
+      "articles": 36,
+      "matched_native_manifest": "fe2419e7bf2b101b5d3e538112d52b63c3275cfbddf98ea1504353df9f0684d9",
+      "original_metadata_files_regenerated": 5487,
+      "zip_worksheets_regenerated": 36,
+      "reference_pages_changed": 2,
+      "formerly_retained_article_images_rebuilt": 480,
+      "volume_images_regenerated": 1,
+      "archived_batch_observations": 2245,
+      "historical_page_views": 275,
+      "historical_review_panels": 0,
+      "historical_index_regenerated": true,
+      "active_article_descriptors_updated": 12,
+      "checkpoint_disposition": {
+        "path": "metadata/catalog/pdf-restoration/storage-migration/1984-05/checkpoint-disposition.json",
+        "sha256": "29c90b7506a4ab62699c239f0273ba2ee82ac8369cbf25f8e0801714a7890df8",
+        "bytes": 89829
+      },
+      "superseded_checkpoint_images": 1229,
+      "original_review_captures": [],
+      "current_page_inventory": {
+        "path": "archive/pdf/1984-05/restoration/reference-pages.json",
+        "sha256": "1754f92a7e8b591612e6b2eaff3bab1593aa6c54e66974d206ff930a7063b371",
+        "bytes": 166023
+      },
+      "retired_duplicate_exports": {
+        "distinct_verified": 0
+      },
+      "historical_export_records": {},
+      "generated_native_documents": {
+        "article.txt": 78,
+        "listing.txt": 63,
+        "manifest.json": 78
+      },
+      "preserved_document_exceptions": {},
+      "cutover_worksheets": {
+        "preceding_revisions": [
+          "1983-11",
+          "1984-02",
+          "1984-05",
+          "1984-06",
+          "1984-07",
+          "1984-08",
+          "1984-09",
+          "1984-10",
+          "1984-12",
+          "1985-02",
+          "1985-03",
+          "1985-10",
+          "1985-11",
+          "1988-01",
+          "1991-08",
+          "1991-09",
+          "1992-12",
+          "1993-03",
+          "1995-03",
+          "1995-07"
+        ],
+        "files": [
+          {
+            "path": "release.json",
+            "sha256": "bcbbe0334af3b39f5999a34d80fc864b37dfac61b76503d7e63b0eb800371f14",
+            "bytes": 704
+          },
+          {
+            "path": "historical-volunteer-selection.json",
+            "sha256": "bd418c44f427cb03bf80d535c7c555d692eab48b92318e6c5625df2bc85413cb",
+            "bytes": 61540
+          }
+        ]
+      },
+      "previous_packages": {
+        "unique_revision_records": 35,
+        "observation_paths_updated": 0,
+        "package_files_retired": 10057,
+        "package_directories": 61,
+        "distinct_files_verified": 5219
+      }
+    },
+    "1984-06": {
+      "reference_pages": 256,
+      "articles": 38,
+      "matched_native_manifest": "a4c2f0a19278dfc8262e6be7ab07f3e04aa7b3dc63b8ecef7a824e2f6d70ae50",
+      "original_metadata_files_regenerated": 98,
+      "zip_worksheets_regenerated": 38,
+      "reference_pages_changed": 1,
+      "formerly_retained_article_images_rebuilt": 0,
+      "volume_images_regenerated": 1,
+      "archived_batch_observations": 0,
+      "historical_page_views": 54,
+      "historical_review_panels": 0,
+      "historical_index_regenerated": true,
+      "active_article_descriptors_updated": 0,
+      "checkpoint_disposition": {
+        "path": "metadata/catalog/pdf-restoration/storage-migration/1984-06/checkpoint-disposition.json",
+        "sha256": "74ed72e79d945eccd415bbd16ae6ed87e5de7f3a5b23f4a85c6e58385830b1bb",
+        "bytes": 33510
+      },
+      "superseded_checkpoint_images": 456,
+      "original_review_captures": [],
+      "current_page_inventory": {
+        "path": "archive/pdf/1984-06/restoration/reference-pages.json",
+        "sha256": "2b4c6cafcb37020f9e291836c4cef8e10479ad92478177b06a1e0077b7ba570e",
+        "bytes": 155597
+      },
+      "retired_duplicate_exports": {
+        "distinct_verified": 0
+      },
+      "historical_export_records": {},
+      "generated_native_documents": {
+        "article.txt": 46,
+        "manifest.json": 46,
+        "listing.txt": 32
+      },
+      "preserved_document_exceptions": {},
+      "cutover_worksheets": {
+        "preceding_revisions": [
+          "1984-06",
+          "1984-07",
+          "1984-08",
+          "1984-09",
+          "1984-10",
+          "1984-12",
+          "1985-02",
+          "1985-03",
+          "1985-10",
+          "1985-11",
+          "1988-01",
+          "1991-08",
+          "1991-09",
+          "1992-12",
+          "1993-03",
+          "1995-03",
+          "1995-07"
+        ],
+        "files": [
+          {
+            "path": "release.json",
+            "sha256": "8019612575158de3305928c57ef0a21f041f91b2a891663b72d49cfb0d452207",
+            "bytes": 703
+          },
+          {
+            "path": "historical-volunteer-selection.json",
+            "sha256": "303cebbc476fc740206bb6d1d7d72b1d258c227151b888757f68da9197383649",
+            "bytes": 34959
+          }
+        ]
+      },
+      "previous_packages": {
+        "unique_revision_records": 108,
+        "package_files_retired": 21168,
+        "package_directories": 53,
+        "distinct_files_verified": 8742
+      }
+    },
+    "1984-07": {
+      "reference_pages": 264,
+      "articles": 36,
+      "matched_native_manifest": "0cecadf84958b4d406194e288a3b3d8112f26d7957c10b583d1828d122afb980",
+      "original_metadata_files_regenerated": 152,
+      "zip_worksheets_regenerated": 36,
+      "reference_pages_changed": 1,
+      "formerly_retained_article_images_rebuilt": 0,
+      "volume_images_regenerated": 1,
+      "archived_batch_observations": 0,
+      "historical_page_views": 233,
+      "historical_review_panels": 0,
+      "historical_index_regenerated": true,
+      "active_article_descriptors_updated": 0,
+      "checkpoint_disposition": {
+        "path": "metadata/catalog/pdf-restoration/storage-migration/1984-07/checkpoint-disposition.json",
+        "sha256": "bdba222dd2398ca843ad5ed061f041e4c084fef1bb5a979be5736eac69f0b273",
+        "bytes": 65910
+      },
+      "superseded_checkpoint_images": 906,
+      "original_review_captures": [],
+      "current_page_inventory": {
+        "path": "archive/pdf/1984-07/restoration/reference-pages.json",
+        "sha256": "6b5b7a321faeceaadfc293aa702a1da2175134bf7a3e919f975d9927aa301d78",
+        "bytes": 160541
+      },
+      "retired_duplicate_exports": {
+        "distinct_verified": 0
+      },
+      "historical_export_records": {},
+      "generated_native_documents": {
+        "article.txt": 65,
+        "manifest.json": 65,
+        "listing.txt": 43
+      },
+      "preserved_document_exceptions": {},
+      "cutover_worksheets": {
+        "preceding_revisions": [
+          "1984-07",
+          "1984-08",
+          "1984-09",
+          "1984-10",
+          "1984-12",
+          "1985-02",
+          "1985-03",
+          "1985-10",
+          "1985-11",
+          "1988-01",
+          "1991-08",
+          "1991-09",
+          "1992-12",
+          "1993-03",
+          "1995-03",
+          "1995-07"
+        ],
+        "files": [
+          {
+            "path": "release.json",
+            "sha256": "313d1821151196b1520aba9df592154794818971b871c90c3b8947db1ac6aee4",
+            "bytes": 703
+          },
+          {
+            "path": "historical-volunteer-selection.json",
+            "sha256": "c6196ce2610134c7133cdf0e2da032eaffce7eb69ecfaf3b8b3bcb6b771d4b8e",
+            "bytes": 20440
+          }
+        ]
+      },
+      "previous_packages": {
+        "unique_revision_records": 150,
+        "package_files_retired": 48236,
+        "package_directories": 55,
+        "distinct_files_verified": 14492
+      }
+    },
+    "1984-08": {
+      "reference_pages": 268,
+      "articles": 37,
+      "matched_native_manifest": "ef27d74869340cc3e0ed28774f47e11007dc4542ffe68b0c52c3579031d922b2",
+      "original_metadata_files_regenerated": 11912,
+      "zip_worksheets_regenerated": 37,
+      "reference_pages_changed": 1,
+      "formerly_retained_article_images_rebuilt": 0,
+      "volume_images_regenerated": 1,
+      "archived_batch_observations": 0,
+      "historical_page_views": 1143,
+      "historical_review_panels": 1434,
+      "historical_index_regenerated": true,
+      "active_article_descriptors_updated": 37,
+      "checkpoint_disposition": {
+        "path": "metadata/catalog/pdf-restoration/storage-migration/1984-08/checkpoint-disposition.json",
+        "sha256": "28d2077bf1e46c5ad99f8217ea6ad631e91674b29b585f6f0ddfac15462ba954",
+        "bytes": 107685
+      },
+      "superseded_checkpoint_images": 1477,
+      "original_review_captures": [],
+      "current_page_inventory": {
+        "path": "archive/pdf/1984-08/restoration/reference-pages.json",
+        "sha256": "3be43245b9a8dd85a834f819fe6562d446709ae74a7c996a145509e6b5efa082",
+        "bytes": 162893
+      },
+      "retired_duplicate_exports": {
+        "distinct_verified": 0
+      },
+      "historical_export_records": {},
+      "generated_native_documents": {
+        "article.txt": 70,
+        "manifest.json": 70,
+        "listing.txt": 54
+      },
+      "preserved_document_exceptions": {},
+      "cutover_worksheets": {
+        "preceding_revisions": [
+          "1984-08",
+          "1984-12",
+          "1985-02",
+          "1985-03",
+          "1985-10",
+          "1985-11",
+          "1988-01",
+          "1991-08",
+          "1991-09",
+          "1992-12",
+          "1993-03",
+          "1995-03",
+          "1995-07"
+        ],
+        "files": [
+          {
+            "path": "release.json",
+            "sha256": "f1f000edc1540ecba97707b49c6e310e6668648656216b1937a42bd9126ba207",
+            "bytes": 704
+          },
+          {
+            "path": "historical-volunteer-selection.json",
+            "sha256": "39cff536d34424f3dd4abef680f258f4b8956c37833199936a5d3fc08f647457",
+            "bytes": 6546
+          }
+        ]
+      },
+      "previous_packages": {
+        "unique_revision_records": 165,
+        "package_files_retired": 51876,
+        "package_directories": 101,
+        "distinct_files_verified": 13320
+      }
+    },
+    "1984-09": {
+      "reference_pages": 268,
+      "articles": 37,
+      "matched_native_manifest": "77dcbd4822a8f3fe60fec18fa84c2a0b981f0a9bb2868610bda139e98d10c8d7",
+      "original_metadata_files_regenerated": 3662,
+      "zip_worksheets_regenerated": 37,
+      "reference_pages_changed": 1,
+      "formerly_retained_article_images_rebuilt": 0,
+      "volume_images_regenerated": 1,
+      "archived_batch_observations": 0,
+      "historical_page_views": 421,
+      "historical_review_panels": 0,
+      "historical_index_regenerated": true,
+      "active_article_descriptors_updated": 0,
+      "checkpoint_disposition": {
+        "path": "metadata/catalog/pdf-restoration/storage-migration/1984-09/checkpoint-disposition.json",
+        "sha256": "05ceeb268af123c708fda51e87b1c18ee2cc136b6ecdcef97b516db20ecabf21",
+        "bytes": 53085
+      },
+      "superseded_checkpoint_images": 713,
+      "original_review_captures": [
+        "evidence/reader-integration-2026-10-16/september-issue.png",
+        "evidence/reader-integration-2026-10-16/september-scan.png",
+        "evidence/reader-integration-2026-10-16/september-mobile-code.png"
+      ],
+      "current_page_inventory": {
+        "path": "archive/pdf/1984-09/restoration/reference-pages.json",
+        "sha256": "76e6faa57322b51e1fd753be99d160a47652127f13f782c6e93f1e24c0f0529d",
+        "bytes": 162299
+      },
+      "retired_duplicate_exports": {
+        "distinct_verified": 0
+      },
+      "historical_export_records": {},
+      "generated_native_documents": {
+        "article.txt": 68,
+        "index.html": 55,
+        "manifest.json": 68,
+        "style.css": 55,
+        "listing.txt": 27
+      },
+      "preserved_document_exceptions": {},
+      "cutover_worksheets": {
+        "preceding_revisions": [
+          "1984-08",
+          "1984-09",
+          "1984-10",
+          "1984-12",
+          "1985-02",
+          "1985-03",
+          "1985-10",
+          "1985-11",
+          "1988-01",
+          "1991-08",
+          "1991-09",
+          "1992-12",
+          "1993-03",
+          "1995-03",
+          "1995-07"
+        ],
+        "files": [
+          {
+            "path": "release.json",
+            "sha256": "debd90f80085e68d93fb8d20c5d98044e5b086b37aec54ddb43fd79ca6a73f03",
+            "bytes": 703
+          },
+          {
+            "path": "historical-volunteer-selection.json",
+            "sha256": "51638a25848bc6a25e67fca563f08d6e3c1d84d254b87643537b164b09119c2d",
+            "bytes": 6545
+          }
+        ]
+      },
+      "previous_packages": {
+        "unique_revision_records": 329,
+        "package_files_retired": 13560,
+        "package_directories": 53,
+        "distinct_files_verified": 3520
+      }
+    },
+    "1984-10": {
+      "reference_pages": 260,
+      "articles": 35,
+      "matched_native_manifest": "e2c3599f2f1dab22e2a1bd8d434a9592767e82dce6943c9e4340d160937d70c0",
+      "original_metadata_files_regenerated": 4096,
+      "zip_worksheets_regenerated": 35,
+      "reference_pages_changed": 1,
+      "formerly_retained_article_images_rebuilt": 0,
+      "volume_images_regenerated": 1,
+      "archived_batch_observations": 0,
+      "historical_page_views": 303,
+      "historical_review_panels": 0,
+      "historical_index_regenerated": true,
+      "active_article_descriptors_updated": 0,
+      "checkpoint_disposition": {
+        "path": "metadata/catalog/pdf-restoration/storage-migration/1984-10/checkpoint-disposition.json",
+        "sha256": "a3b28025ee0d1294b2460eb80ca8a5bc6d71070a8878838f76fe7fbbb8d81aab",
+        "bytes": 29814
+      },
+      "superseded_checkpoint_images": 386,
+      "original_review_captures": [
+        "evidence/reader-integration-2026-10-19/october-scan.png",
+        "evidence/reader-integration-2026-10-19/october-issue.png",
+        "evidence/reader-integration-2026-10-19/october-mobile-scan.png",
+        "evidence/reader-integration-2026-10-19/october-mobile-review.png",
+        "evidence/reader-integration-2026-10-19/october-mobile-code.png"
+      ],
+      "current_page_inventory": {
+        "path": "archive/pdf/1984-10/restoration/reference-pages.json",
+        "sha256": "1d5b5a740820361d72be6a56770a946adf4666c9ef414af991e4b6e7298010f5",
+        "bytes": 157783
+      },
+      "retired_duplicate_exports": {
+        "files": 10991,
+        "bytes": 69527815,
+        "distinct_verified": 3854
+      },
+      "historical_export_records": {
+        "unique_revision_records": 184,
+        "retired_paths": 184
+      },
+      "generated_native_documents": {
+        "article.txt": 72,
+        "manifest.json": 72,
+        "listing.txt": 12
+      },
+      "preserved_document_exceptions": {},
+      "cutover_worksheets": {
+        "preceding_revisions": [
+          "1984-08",
+          "1984-10",
+          "1984-12",
+          "1985-02",
+          "1985-03",
+          "1985-10",
+          "1985-11",
+          "1988-01",
+          "1991-08",
+          "1991-09",
+          "1992-12",
+          "1993-03",
+          "1995-03",
+          "1995-07"
+        ],
+        "files": [
+          {
+            "path": "release.json",
+            "sha256": "d8dd14b261f03d5bbc5a51620b407ebec749ea051f7923f1b8387a9e0350d38e",
+            "bytes": 703
+          },
+          {
+            "path": "historical-volunteer-selection.json",
+            "sha256": "922b078f039b59f5b5f4214170cc5702a4186aad3709a309bf4f0279d7239477",
+            "bytes": 6545
+          }
+        ]
+      },
+      "previous_packages": {
+        "unique_revision_records": 11,
+        "package_files_retired": 7363,
+        "package_directories": 75,
+        "distinct_files_verified": 3885
+      }
+    },
+    "1984-12": {
+      "reference_pages": 260,
+      "articles": 30,
+      "matched_native_manifest": "60a791a822f1624f99e7b0e73a94f3bcae16dde116be0e15dbe26d4a10f68fe1",
+      "original_metadata_files_regenerated": 4872,
+      "zip_worksheets_regenerated": 30,
+      "reference_pages_changed": 5,
+      "formerly_retained_article_images_rebuilt": 26,
+      "volume_images_regenerated": 1,
+      "archived_batch_observations": 0,
+      "historical_page_views": 679,
+      "historical_review_panels": 0,
+      "historical_index_regenerated": true,
+      "active_article_descriptors_updated": 2,
+      "checkpoint_disposition": {
+        "path": "metadata/catalog/pdf-restoration/storage-migration/1984-12/checkpoint-disposition.json",
+        "sha256": "75fef1645e759209ebfc0561b028649a5f15152a5a85614accb838da78a23e26",
+        "bytes": 11262
+      },
+      "superseded_checkpoint_images": 147,
+      "original_review_captures": [],
+      "current_page_inventory": {
+        "path": "archive/pdf/1984-12/restoration/reference-pages.json",
+        "sha256": "47c02ea384ff76115054312e019646099a3d65f671785e01913a26729ed99259",
+        "bytes": 159994
+      },
+      "retired_duplicate_exports": {
+        "files": 18070,
+        "bytes": 1479629695,
+        "distinct_verified": 4509
+      },
+      "historical_export_records": {
+        "unique_revision_records": 37,
+        "retired_paths": 37
+      },
+      "generated_native_documents": {
+        "article.txt": 71,
+        "manifest.json": 71,
+        "listing.txt": 51
+      },
+      "preserved_document_exceptions": {
+        "historical_inventory_snapshot": 7
+      },
+      "cutover_worksheets": {
+        "preceding_revisions": [
+          "1984-12",
+          "1985-02",
+          "1985-03",
+          "1985-10",
+          "1985-11",
+          "1988-01",
+          "1991-08",
+          "1991-09",
+          "1992-12",
+          "1993-03",
+          "1995-03",
+          "1995-07"
+        ],
+        "files": [
+          {
+            "path": "release.json",
+            "sha256": "87647c7198138dceb3cf87f2ceb9d45df4ff5c1b51bb4c5357cc99fce154e857",
+            "bytes": 704
+          },
+          {
+            "path": "historical-volunteer-selection.json",
+            "sha256": "85f9767a5f3891d1af15974c7f3af8fb5a6a113d7c3d9138b1a550c40bf4d852",
+            "bytes": 6546
+          }
+        ]
+      },
+      "previous_packages": {
+        "unique_revision_records": 5,
+        "package_files_retired": 9947,
+        "package_directories": 81,
+        "distinct_files_verified": 4544
+      }
+    },
+    "1985-02": {
+      "reference_pages": 260,
+      "articles": 48,
+      "matched_native_manifest": "fc200127fb18e5d2bdf1f6c851bceed46ef79bb35fb744c81441074a269ba978",
+      "original_metadata_files_regenerated": 7855,
+      "zip_worksheets_regenerated": 48,
+      "reference_pages_changed": 1,
+      "formerly_retained_article_images_rebuilt": 0,
+      "volume_images_regenerated": 1,
+      "archived_batch_observations": 0,
+      "historical_page_views": 526,
+      "historical_review_panels": 0,
+      "historical_index_regenerated": true,
+      "active_article_descriptors_updated": 48,
+      "checkpoint_disposition": {
+        "path": "metadata/catalog/pdf-restoration/storage-migration/1985-02/checkpoint-disposition.json",
+        "sha256": "5401906eb21d5a611a45f932cd0d9afe21cd943497ebcdcfeda86f9f8b03a527",
+        "bytes": 16086
+      },
+      "superseded_checkpoint_images": 214,
+      "original_review_captures": [],
+      "current_page_inventory": {
+        "path": "archive/pdf/1985-02/restoration/reference-pages.json",
+        "sha256": "0c349c09bcb2538f106065dc80a20fb0ea5731e34e3c3861225092573f0642da",
+        "bytes": 158345
+      },
+      "retired_duplicate_exports": {
+        "files": 7647,
+        "bytes": 686702253,
+        "distinct_verified": 7454
+      },
+      "historical_export_records": {
+        "unique_revision_records": 1,
+        "retired_paths": 1
+      },
+      "generated_native_documents": {
+        "article.txt": 78,
+        "manifest.json": 78,
+        "listing.txt": 53
+      },
+      "preserved_document_exceptions": {},
+      "cutover_worksheets": {
+        "preceding_revisions": [
+          "1985-02",
+          "1985-10",
+          "1988-01",
+          "1991-08",
+          "1991-09",
+          "1992-12",
+          "1995-03",
+          "1995-07"
+        ],
+        "files": [
+          {
+            "path": "release.json",
+            "sha256": "ad6ae02be637e051d27e595367e872fd58f4d59772ed9d61b1c577f2fc630418",
+            "bytes": 704
+          },
+          {
+            "path": "historical-volunteer-selection.json",
+            "sha256": "6d0a27ec7afee5cd731479c64ee077ee5ad489e5d58ce9dc6b4c04ff156cb170",
+            "bytes": 6546
+          }
+        ]
+      },
+      "previous_packages": {
+        "unique_revision_records": 9,
+        "package_files_retired": 12841,
+        "package_directories": 82,
+        "distinct_files_verified": 7482
+      }
+    },
+    "1985-03": {
+      "reference_pages": 244,
+      "articles": 39,
+      "matched_native_manifest": "b674d303dbef1e41e08570e47b912792d6f5e662f43f03618fa7c2444abd7731",
+      "original_metadata_files_regenerated": 6953,
+      "zip_worksheets_regenerated": 39,
+      "reference_pages_changed": 1,
+      "formerly_retained_article_images_rebuilt": 0,
+      "volume_images_regenerated": 1,
+      "archived_batch_observations": 0,
+      "historical_page_views": 265,
+      "historical_review_panels": 0,
+      "historical_index_regenerated": true,
+      "active_article_descriptors_updated": 39,
+      "checkpoint_disposition": {
+        "path": "metadata/catalog/pdf-restoration/storage-migration/1985-03/checkpoint-disposition.json",
+        "sha256": "629107d8db191bfdf6b17bf9ab77524ea44e715ef76fea9293f3fa3aa6b3de56",
+        "bytes": 63462
+      },
+      "superseded_checkpoint_images": 872,
+      "original_review_captures": [],
+      "current_page_inventory": {
+        "path": "archive/pdf/1985-03/restoration/reference-pages.json",
+        "sha256": "2fa879dcb2056b4af03930b070058059d76344f75247d91044417dfd10b63469",
+        "bytes": 148599
+      },
+      "retired_duplicate_exports": {
+        "files": 6771,
+        "bytes": 509217328,
+        "distinct_verified": 6561
+      },
+      "historical_export_records": {
+        "unique_revision_records": 1,
+        "retired_paths": 1
+      },
+      "generated_native_documents": {
+        "article.txt": 72,
+        "listing.txt": 56,
+        "manifest.json": 72
+      },
+      "preserved_document_exceptions": {},
+      "cutover_worksheets": {
+        "preceding_revisions": [
+          "1985-02",
+          "1985-03",
+          "1985-10",
+          "1988-01",
+          "1991-08",
+          "1991-09",
+          "1992-12",
+          "1995-03",
+          "1995-07"
+        ],
+        "files": [
+          {
+            "path": "release.json",
+            "sha256": "75dd08d3fc571e1ffc7d9f89ab3b4969dccb5fe42e9076063c06ee3f3494d2cf",
+            "bytes": 704
+          },
+          {
+            "path": "historical-volunteer-selection.json",
+            "sha256": "a9c9aabd16101d1fcfd24e955ffa93be3588acb4d25d23e5d4411d9cf1a57ca8",
+            "bytes": 6546
+          }
+        ]
+      },
+      "previous_packages": {
+        "unique_revision_records": 6,
+        "package_files_retired": 12959,
+        "package_directories": 77,
+        "distinct_files_verified": 6597
+      }
+    },
+    "1985-10": {
+      "reference_pages": 268,
+      "articles": 35,
+      "matched_native_manifest": "f4c4e21cc9614ac5d503cd310467bd6eb5b825caae96f9657570516b83305d38",
+      "original_metadata_files_regenerated": 6742,
+      "zip_worksheets_regenerated": 35,
+      "reference_pages_changed": 1,
+      "formerly_retained_article_images_rebuilt": 0,
+      "volume_images_regenerated": 1,
+      "archived_batch_observations": 0,
+      "historical_page_views": 458,
+      "historical_review_panels": 0,
+      "historical_index_regenerated": true,
+      "active_article_descriptors_updated": 35,
+      "checkpoint_disposition": {
+        "path": "metadata/catalog/pdf-restoration/storage-migration/1985-10/checkpoint-disposition.json",
+        "sha256": "faafc08a169392e8b38fb51ab60550d3de367b7c3634828c93b4d7aecfdb2d5e",
+        "bytes": 4494
+      },
+      "superseded_checkpoint_images": 53,
+      "original_review_captures": [],
+      "current_page_inventory": {
+        "path": "archive/pdf/1985-10/restoration/reference-pages.json",
+        "sha256": "0852c41471114284fcada51f606e7850dbe6636a9eaec10393630b0c4c7003f6",
+        "bytes": 162850
+      },
+      "retired_duplicate_exports": {
+        "files": 6548,
+        "bytes": 447335186,
+        "distinct_verified": 6441
+      },
+      "historical_export_records": {
+        "unique_revision_records": 1,
+        "retired_paths": 1
+      },
+      "generated_native_documents": {
+        "article.txt": 65,
+        "listing.txt": 53,
+        "manifest.json": 65
+      },
+      "preserved_document_exceptions": {},
+      "cutover_worksheets": {
+        "preceding_revisions": [
+          "1985-10",
+          "1991-08",
+          "1992-12",
+          "1995-03",
+          "1995-07"
+        ],
+        "files": [
+          {
+            "path": "release.json",
+            "sha256": "b9c729192b59e8579272f3fa5825bcbf91947a325a69c5f80fee507d1fca9cf6",
+            "bytes": 704
+          },
+          {
+            "path": "historical-volunteer-selection.json",
+            "sha256": "fc81e1961fe16d3b1f41004a6e51fc91a33b5ba53e36f607d42bb2d3a04e807e",
+            "bytes": 6546
+          }
+        ]
+      },
+      "previous_packages": {
+        "package_files_retired": 11908,
+        "package_directories": 66,
+        "distinct_files_verified": 6440
+      }
+    },
+    "1985-11": {
+      "reference_pages": 266,
+      "articles": 39,
+      "matched_native_manifest": "ca6e480a60ae429461a614a26ef860c39cc5e13d4229d5dfb4ef23d77bfc8f72",
+      "original_metadata_files_regenerated": 7107,
+      "zip_worksheets_regenerated": 39,
+      "reference_pages_changed": 1,
+      "formerly_retained_article_images_rebuilt": 0,
+      "volume_images_regenerated": 1,
+      "archived_batch_observations": 0,
+      "historical_page_views": 554,
+      "historical_review_panels": 0,
+      "historical_index_regenerated": true,
+      "active_article_descriptors_updated": 39,
+      "checkpoint_disposition": {
+        "path": "metadata/catalog/pdf-restoration/storage-migration/1985-11/checkpoint-disposition.json",
+        "sha256": "5ebb0d6c9dae458660c8e9ad8a07937b5c515e1ec63b6e32ad781dc932bdee73",
+        "bytes": 4926
+      },
+      "superseded_checkpoint_images": 59,
+      "original_review_captures": [],
+      "current_page_inventory": {
+        "path": "archive/pdf/1985-11/restoration/reference-pages.json",
+        "sha256": "1ca333a9075828e7e1ebbb0ed638d2f05b7daf701d784123832a56174a978f8a",
+        "bytes": 161716
+      },
+      "retired_duplicate_exports": {
+        "files": 13888,
+        "bytes": 917699881,
+        "distinct_verified": 6822
+      },
+      "historical_export_records": {
+        "unique_revision_records": 1,
+        "retired_paths": 1
+      },
+      "generated_native_documents": {
+        "article.txt": 66,
+        "manifest.json": 66,
+        "listing.txt": 39
+      },
+      "preserved_document_exceptions": {},
+      "cutover_worksheets": {
+        "preceding_revisions": [
+          "1985-02",
+          "1985-03",
+          "1985-10",
+          "1985-11",
+          "1988-01",
+          "1991-08",
+          "1991-09",
+          "1992-12",
+          "1993-03",
+          "1995-03",
+          "1995-07"
+        ],
+        "files": [
+          {
+            "path": "release.json",
+            "sha256": "7143f1a6ff83fb6bbe45bd188fbc3d778a8d6d2d2753b7cd70db1220c262ae9d",
+            "bytes": 704
+          },
+          {
+            "path": "historical-volunteer-selection.json",
+            "sha256": "749defa993288965774ee51a4cf3f7d459915d6d1fb30f975ffd3c215fca1644",
+            "bytes": 6546
+          }
+        ]
+      },
+      "previous_packages": {
+        "package_files_retired": 11148,
+        "package_directories": 63,
+        "distinct_files_verified": 6824
+      }
+    },
+    "1988-01": {
+      "reference_pages": 242,
+      "articles": 36,
+      "matched_native_manifest": "ab1520288954856ecdab7787235fb2e221d62f24451b8c2e7dda2605376b581a",
+      "original_metadata_files_regenerated": 6138,
+      "zip_worksheets_regenerated": 36,
+      "reference_pages_changed": 7,
+      "formerly_retained_article_images_rebuilt": 0,
+      "volume_images_regenerated": 1,
+      "archived_batch_observations": 11,
+      "historical_page_views": 396,
+      "historical_review_panels": 0,
+      "historical_index_regenerated": true,
+      "active_article_descriptors_updated": 36,
+      "checkpoint_disposition": {
+        "path": "metadata/catalog/pdf-restoration/storage-migration/1988-01/checkpoint-disposition.json",
+        "sha256": "9cdba30354820703de8edaf283cab92dbdf6f70228caa693b61251f1b6ecd859",
+        "bytes": 78294
+      },
+      "superseded_checkpoint_images": 1078,
+      "original_review_captures": [],
+      "current_page_inventory": {
+        "path": "archive/pdf/1988-01/restoration/reference-pages.json",
+        "sha256": "d68dd4e84a63f4f42990b36f0503b2e9bbb5515e1cd75bce2574cd7d38d5c365",
+        "bytes": 149515
+      },
+      "retired_duplicate_exports": {
+        "files": 14417,
+        "bytes": 1202608465,
+        "distinct_verified": 5819
+      },
+      "historical_export_records": {
+        "unique_revision_records": 1,
+        "retired_paths": 1
+      },
+      "generated_native_documents": {
+        "article.txt": 59,
+        "listing.txt": 32,
+        "manifest.json": 59
+      },
+      "preserved_document_exceptions": {},
+      "cutover_worksheets": {
+        "preceding_revisions": [
+          "1985-10",
+          "1988-01",
+          "1991-08",
+          "1992-12",
+          "1995-03",
+          "1995-07"
+        ],
+        "files": [
+          {
+            "path": "release.json",
+            "sha256": "4dc357367bb481fb4539fd384a02a31cc4b074a51bcef0d46838f64396ec17a5",
+            "bytes": 704
+          },
+          {
+            "path": "historical-volunteer-selection.json",
+            "sha256": "67b6588eb0df0b07c29ad580608f7b739be91d6ef793891c7e126343b0b46876",
+            "bytes": 6546
+          }
+        ]
+      },
+      "previous_packages": {
+        "unique_revision_records": 9,
+        "observation_paths_updated": 0,
+        "package_files_retired": 9629,
+        "package_directories": 64,
+        "distinct_files_verified": 5840
+      }
+    },
+    "1991-08": {
+      "reference_pages": 383,
+      "articles": 28,
+      "matched_native_manifest": "b0e3af8fed3d5ec2994df3396e38e2d4b9baa8ccced8f31795b289087337f814",
+      "original_metadata_files_regenerated": 6910,
+      "zip_worksheets_regenerated": 28,
+      "reference_pages_changed": 6,
+      "formerly_retained_article_images_rebuilt": 0,
+      "volume_images_regenerated": 14,
+      "archived_batch_observations": 15,
+      "historical_page_views": 1243,
+      "historical_review_panels": 0,
+      "historical_index_regenerated": true,
+      "active_article_descriptors_updated": 28,
+      "checkpoint_disposition": {
+        "path": "metadata/catalog/pdf-restoration/storage-migration/1991-08/checkpoint-disposition.json",
+        "sha256": "9592cbc7352c60f2513c705440b36656f12de728a3f9417a61204daa06db12b6",
+        "bytes": 22926
+      },
+      "superseded_checkpoint_images": 309,
+      "original_review_captures": [],
+      "current_page_inventory": {
+        "path": "archive/pdf/1991-08/restoration/reference-pages.json",
+        "sha256": "50773d1267804ef2d426268b4e221291f17d86cb38afe197542c28e27c919cbd",
+        "bytes": 232220
+      },
+      "retired_duplicate_exports": {
+        "files": 11622,
+        "bytes": 232042541,
+        "distinct_verified": 6469
+      },
+      "historical_export_records": {
+        "unique_revision_records": 153,
+        "retired_paths": 153
+      },
+      "generated_native_documents": {
+        "article.txt": 64,
+        "manifest.json": 64,
+        "listing.txt": 25
+      },
+      "preserved_document_exceptions": {},
+      "cutover_worksheets": {
+        "preceding_revisions": [
+          "1991-08",
+          "1992-12",
+          "1995-03",
+          "1995-07"
+        ],
+        "files": [
+          {
+            "path": "release.json",
+            "sha256": "dac4db8383693bb1f0e3bf767b72d60cc3275c338489e6267b0096e955e71a27",
+            "bytes": 704
+          },
+          {
+            "path": "historical-volunteer-selection.json",
+            "sha256": "26f7cf8c7cd1a0430a762c7915ef344d3e6fe787355c5965e3786f3240edae0c",
+            "bytes": 6546
+          }
+        ]
+      },
+      "previous_packages": {
+        "unique_revision_records": 17,
+        "observation_paths_updated": 0,
+        "package_files_retired": 12762,
+        "package_directories": 68,
+        "distinct_files_verified": 6553
+      }
+    },
+    "1991-09": {
+      "reference_pages": 406,
+      "articles": 23,
+      "matched_native_manifest": "2b511c07e1b41e497b21d12887ea422b5d91ec166c44fc05e13828731d4f15f8",
+      "original_metadata_files_regenerated": 6916,
+      "zip_worksheets_regenerated": 23,
+      "reference_pages_changed": 1,
+      "formerly_retained_article_images_rebuilt": 0,
+      "volume_images_regenerated": 1,
+      "archived_batch_observations": 0,
+      "historical_page_views": 535,
+      "historical_review_panels": 474,
+      "historical_index_regenerated": true,
+      "active_article_descriptors_updated": 23,
+      "checkpoint_disposition": {
+        "path": "metadata/catalog/pdf-restoration/storage-migration/1991-09/checkpoint-disposition.json",
+        "sha256": "7077c65c9d1969d5e2893c494b5fc159506bf7cf2d08f7cfa5191e98e22f02d7",
+        "bytes": 29118
+      },
+      "superseded_checkpoint_images": 395,
+      "original_review_captures": [],
+      "current_page_inventory": {
+        "path": "archive/pdf/1991-09/restoration/reference-pages.json",
+        "sha256": "4ba37901a586dac3b0b9521c5cf6a9a945a8034e2e9cef9654dd096a5fffc223",
+        "bytes": 243997
+      },
+      "retired_duplicate_exports": {
+        "files": 12112,
+        "bytes": 179669356,
+        "distinct_verified": 6556
+      },
+      "historical_export_records": {
+        "unique_revision_records": 155,
+        "retired_paths": 155
+      },
+      "generated_native_documents": {
+        "article.txt": 61,
+        "manifest.json": 61,
+        "listing.txt": 32
+      },
+      "preserved_document_exceptions": {},
+      "cutover_worksheets": {
+        "preceding_revisions": [
+          "1985-10",
+          "1988-01",
+          "1991-08",
+          "1991-09",
+          "1992-12",
+          "1995-03",
+          "1995-07"
+        ],
+        "files": [
+          {
+            "path": "release.json",
+            "sha256": "81f9ae1ac79b1781aa97101d8fe5fc07fc417be7aeee6fa4d9493794231dcd2e",
+            "bytes": 704
+          },
+          {
+            "path": "historical-volunteer-selection.json",
+            "sha256": "cc99742d5ba3b5c075c7ad7a4adf0cacdae49d73c822c65bb58f4fec0ac16b20",
+            "bytes": 6546
+          }
+        ]
+      },
+      "previous_packages": {
+        "unique_revision_records": 27,
+        "package_files_retired": 13189,
+        "package_directories": 70,
+        "distinct_files_verified": 6671
+      }
+    },
+    "1992-12": {
+      "reference_pages": 446,
+      "articles": 32,
+      "matched_native_manifest": "ec9bcd9909e9c346825274b1a7306a548d50f40a53ccc841e0318820e94b11b0",
+      "original_metadata_files_regenerated": 9828,
+      "zip_worksheets_regenerated": 32,
+      "reference_pages_changed": 1,
+      "formerly_retained_article_images_rebuilt": 0,
+      "volume_images_regenerated": 5,
+      "archived_batch_observations": 0,
+      "historical_page_views": 1331,
+      "historical_review_panels": 747,
+      "historical_index_regenerated": true,
+      "active_article_descriptors_updated": 32,
+      "checkpoint_disposition": {
+        "path": "metadata/catalog/pdf-restoration/storage-migration/1992-12/checkpoint-disposition.json",
+        "sha256": "6d156371119226cd66e6adc9a7f9ec5ea13069281103a86d3cc4da31459bbb2d",
+        "bytes": 37254
+      },
+      "superseded_checkpoint_images": 508,
+      "original_review_captures": [],
+      "current_page_inventory": {
+        "path": "archive/pdf/1992-12/restoration/reference-pages.json",
+        "sha256": "849394bf0cb19b03a1c69f1552ede94814a5be08c17ce72a1121a3580a32cc24",
+        "bytes": 267932
+      },
+      "retired_duplicate_exports": {
+        "files": 17128,
+        "bytes": 479265125,
+        "distinct_verified": 9422
+      },
+      "historical_export_records": {
+        "unique_revision_records": 147,
+        "retired_paths": 147
+      },
+      "generated_native_documents": {
+        "article.txt": 73,
+        "listing.txt": 46,
+        "manifest.json": 73
+      },
+      "preserved_document_exceptions": {},
+      "cutover_worksheets": {
+        "preceding_revisions": [
+          "1992-12",
+          "1995-07"
+        ],
+        "files": [
+          {
+            "path": "release.json",
+            "sha256": "3c9087a619328fea62f849ab7581d5926ef371bdc5df4ff80c9b52154957e9f6",
+            "bytes": 704
+          },
+          {
+            "path": "historical-volunteer-selection.json",
+            "sha256": "780a8ebb8a44e4266a118cf03a6695c718e882337848c9a1b39b05c1e1b4f91d",
+            "bytes": 6546
+          }
+        ]
+      },
+      "previous_packages": {
+        "unique_revision_records": 33,
+        "package_files_retired": 22298,
+        "package_directories": 80,
+        "distinct_files_verified": 9531
+      }
+    },
+    "1993-03": {
+      "reference_pages": 433,
+      "articles": 41,
+      "matched_native_manifest": "4d9efdf0d718e663b0a3421c64ce8f9fc4b20c6253301384a7858a3a3f1e0ec8",
+      "original_metadata_files_regenerated": 12135,
+      "zip_worksheets_regenerated": 41,
+      "reference_pages_changed": 1,
+      "formerly_retained_article_images_rebuilt": 0,
+      "volume_images_regenerated": 26,
+      "archived_batch_observations": 0,
+      "historical_page_views": 2303,
+      "historical_review_panels": 0,
+      "historical_index_regenerated": true,
+      "active_article_descriptors_updated": 41,
+      "checkpoint_disposition": {
+        "path": "metadata/catalog/pdf-restoration/storage-migration/1993-03/checkpoint-disposition.json",
+        "sha256": "19f11e607d8210e449660d6b1ccf130448ccd4b0b051afbc918a5eb78577700b",
+        "bytes": 76422
+      },
+      "superseded_checkpoint_images": 1052,
+      "original_review_captures": [],
+      "current_page_inventory": {
+        "path": "archive/pdf/1993-03/restoration/reference-pages.json",
+        "sha256": "265ffe158139d05687f2b46a5db4d2bddef01df92c2e7d986c5e5039ce5fbef9",
+        "bytes": 260789
+      },
+      "retired_duplicate_exports": {
+        "files": 19961,
+        "bytes": 628876362,
+        "distinct_verified": 11553
+      },
+      "historical_export_records": {
+        "unique_revision_records": 206,
+        "retired_paths": 206
+      },
+      "generated_native_documents": {
+        "article.txt": 86,
+        "listing.txt": 48,
+        "manifest.json": 86
+      },
+      "preserved_document_exceptions": {},
+      "cutover_worksheets": {
+        "preceding_revisions": [
+          "1985-02",
+          "1985-03",
+          "1985-10",
+          "1988-01",
+          "1991-08",
+          "1991-09",
+          "1992-12",
+          "1993-03",
+          "1995-03",
+          "1995-07"
+        ],
+        "files": [
+          {
+            "path": "release.json",
+            "sha256": "97b13809f56d9952bd76f22aec9611aa39833901af34bf78dca505c7a3c5b80a",
+            "bytes": 704
+          },
+          {
+            "path": "historical-volunteer-selection.json",
+            "sha256": "a2c94fb086e9c631b6bb7097c49d027b93e5af753a5c5cee54eccba41bd7b260",
+            "bytes": 6546
+          }
+        ]
+      },
+      "previous_packages": {
+        "unique_revision_records": 46,
+        "package_files_retired": 23517,
+        "package_directories": 94,
+        "distinct_files_verified": 11712
+      }
+    },
+    "1995-03": {
+      "reference_pages": 545,
+      "articles": 53,
+      "matched_native_manifest": "f729613b85258f58ca35a7ac00649e485d75274e8cce5be37a3a925864df8a38",
+      "original_metadata_files_regenerated": 13566,
+      "zip_worksheets_regenerated": 53,
+      "reference_pages_changed": 1,
+      "formerly_retained_article_images_rebuilt": 0,
+      "volume_images_regenerated": 1,
+      "archived_batch_observations": 0,
+      "historical_page_views": 1883,
+      "historical_review_panels": 0,
+      "historical_index_regenerated": true,
+      "active_article_descriptors_updated": 53,
+      "checkpoint_disposition": {
+        "path": "metadata/catalog/pdf-restoration/storage-migration/1995-03/checkpoint-disposition.json",
+        "sha256": "6310f24ed24ef3bf52cab459a9ef6b65fc482ab6dc54ca15d28552f640d78b88",
+        "bytes": 117390
+      },
+      "superseded_checkpoint_images": 1621,
+      "original_review_captures": [],
+      "current_page_inventory": {
+        "path": "archive/pdf/1995-03/restoration/reference-pages.json",
+        "sha256": "0c4ce0d215a9fb78d94825f3c02906a039df6c503b8c2c3d3a5f99c4dd15b082",
+        "bytes": 327288
+      },
+      "retired_duplicate_exports": {
+        "files": 21822,
+        "bytes": 290763792,
+        "distinct_verified": 12790
+      },
+      "historical_export_records": {
+        "unique_revision_records": 381,
+        "retired_paths": 381
+      },
+      "generated_native_documents": {
+        "article.txt": 103,
+        "manifest.json": 103,
+        "listing.txt": 48
+      },
+      "preserved_document_exceptions": {},
+      "cutover_worksheets": {
+        "preceding_revisions": [
+          "1992-12",
+          "1995-03",
+          "1995-07"
+        ],
+        "files": [
+          {
+            "path": "release.json",
+            "sha256": "c17bd5ddcb21c665c4ad95e316fa4bbbbab4c7d7c295f3b7d0fb630c93c56a18",
+            "bytes": 704
+          },
+          {
+            "path": "historical-volunteer-selection.json",
+            "sha256": "4246928cdaadb9e383600a9d01d7b296690af88e7377ee77b76db95c7fe8636d",
+            "bytes": 6546
+          }
+        ]
+      },
+      "previous_packages": {
+        "unique_revision_records": 15,
+        "package_files_retired": 22885,
+        "package_directories": 99,
+        "distinct_files_verified": 12931
+      }
+    },
+    "1995-07": {
+      "reference_pages": 560,
+      "articles": 51,
+      "matched_native_manifest": "44579aa54c73d30c7642b291f72ace38091ab5477c44ef525db369cdc92778b4",
+      "original_metadata_files_regenerated": 18365,
+      "zip_worksheets_regenerated": 51,
+      "reference_pages_changed": 1,
+      "formerly_retained_article_images_rebuilt": 0,
+      "volume_images_regenerated": 1,
+      "archived_batch_observations": 0,
+      "historical_page_views": 4268,
+      "historical_review_panels": 81,
+      "historical_index_regenerated": true,
+      "active_article_descriptors_updated": 51,
+      "checkpoint_disposition": {
+        "path": "metadata/catalog/pdf-restoration/storage-migration/1995-07/checkpoint-disposition.json",
+        "sha256": "876bb1fe2fcf998491aeffc4bacc23b3461da5d65f2fed77ce7df608762447b1",
+        "bytes": 79230
+      },
+      "superseded_checkpoint_images": 1091,
+      "original_review_captures": [],
+      "current_page_inventory": {
+        "path": "archive/pdf/1995-07/restoration/reference-pages.json",
+        "sha256": "ae2d133919d8a08e935a6a8675e872c401a3d184fe79491988f6bab36ccbbfa4",
+        "bytes": 336504
+      },
+      "retired_duplicate_exports": {
+        "files": 78171,
+        "bytes": 1609089003,
+        "distinct_verified": 17576
+      },
+      "historical_export_records": {
+        "unique_revision_records": 425,
+        "retired_paths": 425
+      },
+      "generated_native_documents": {
+        "article.txt": 106,
+        "manifest.json": 106,
+        "listing.txt": 59
+      },
+      "preserved_document_exceptions": {},
+      "cutover_worksheets": {
+        "preceding_revisions": [
+          "1995-07"
+        ],
+        "files": [
+          {
+            "path": "release.json",
+            "sha256": "3179a5da505e79ff102f9062602c469d801f83228a6bb0832c7d9982c30f5fd9",
+            "bytes": 704
+          },
+          {
+            "path": "historical-volunteer-selection.json",
+            "sha256": "3190ac5debb5843e57d89c0af37322834b53f3bb0cb0a3979b981ca8e883d7e1",
+            "bytes": 6546
+          }
+        ]
+      },
+      "previous_packages": {
+        "unique_revision_records": 34,
+        "package_files_retired": 34548,
+        "package_directories": 112,
+        "distinct_files_verified": 17441
+      }
+    }
+  },
+  "shared_pdf": {
+    "historical_image_paths_regenerated": 650,
+    "historical_raw_ocr_zips_regenerated": 18,
+    "remaining_images_by_directory": {},
+    "checkpoint_fixture_files_regenerated": 182,
+    "volume_cover_thumbnails_regenerated": 21,
+    "historical_image_digests_regenerated": 185,
+    "verification": {
+      "rebuilt_distinct": 185,
+      "replayable_shared_image_paths": 650,
+      "historical_zips_replayed": 18,
+      "superseded_zips": [],
+      "superseded_view_paths": 29,
+      "reviewed_covers_discovered": 21,
+      "physical_shared_variants": 0
+    }
+  },
+  "scan_intake": {
+    "result": "passed",
+    "volumes": 24,
+    "source_archives": 59,
+    "source_images": 6070,
+    "contact_sheets": 217,
+    "regenerated_summaries": 24,
+    "regenerated_page_lists": 24,
+    "hand_selected_pagination_geometry": [
+      "1984-04",
+      "1987-07"
+    ],
+    "review_screenshots": {
+      "1984-11": 19
+    }
+  },
+  "scan_volume_manifest_checks": {
+    "1983-12": "8078bdfaac942738caaabadecc171accbb44c75b8d3adbea070a76e1d4ea7b65",
+    "1984-04": "159be6211edf25711125c059a5e4ddba6f08b511bd9da6bf9a5bc149a562ca94",
+    "1984-11": "892514104113c8901c160bb12e3a8b920c7c7a09378ac18e0ff3082a6b0d98e0",
+    "1985-01": "22c4a5e9a6cfb4687e66cb6f256b4c4b371c478a4e5075f5a7f4ffa72a2e7c90",
+    "1985-04": "b4c26262b74f134393571a4d72df402a617b753de42c5d432ece679cb698e431",
+    "1984-03": "1bb1e68b86b93bcc39283abfd769ec2718534e0962a15e85d5bfa13caf692188",
+    "1985-05": "58a0ebb5956216b0bd13ce41e8348c0a63de65f46ee56743eec88e5e1182c7f8",
+    "1985-06": "7f79f7e38e28a192aa493f3e74ff29b8c02e2bc86f6c01231a354ee2beb0fee6",
+    "1985-07": "89450b2df0a5a8d674b622377c5eaa849ea13ea063311eb73103835f43fa5466",
+    "1985-08": "7f7b0586d3b41144666f7baaa40f49cba134026eb24ac03faaca42a9ee8d6dab",
+    "1985-09": "9b94e5b3cac07eacb17949aa63b1e229f1d5e0ce76e93f5fb155c71390c53d6c",
+    "1985-12": "ffa627198c14855184ab8a0026de196e8b4c9fbbf96c2eb24aa4fb9ee88e365f",
+    "1987-01": "9767e0605816493182853a2a9536a80f9781beac97f39aa8619e5235cd1febab",
+    "1987-02": "805fa5647f29119342cc2f23f33c1608a891935e1f195345454e3e001f810375",
+    "1987-03": "c65f45b57fab1eb43a1edc533160a210906c3b1fc72c6fa8c70b5719018e5438",
+    "1987-04": "58925d8534398b78825c3c43a23ca39dbfc1d8a49233e2e48a1f120f0291f632",
+    "1987-06": "d002b7f8dc2057194c381c009edb3bc3794b958a5042c133cf41cd7abd47fc38",
+    "1987-07": "86d46b8e33f681df53972db86b54516f7f20e7289ef1a4f16f403191d0519306",
+    "1987-08": "1272f9ff738a1de421fdb9453712d2263a7ce133d961086b49ed916d7a654b60",
+    "1987-09": "268c67addcc95177be1410d95698883d1b3e8d65110c92eb34899e094459841d",
+    "1987-10": "9d22760f99f27ffe37a86e1dee181e712609abdf6a4c6f3113dee08ea5b626a3",
+    "1987-11": "72ae071b858e95658967a4061920fcee2a973ef1f32b8acc5bac470d72603f8f",
+    "1987-12": "7c149884c84ca8f8f928404f1a91fa13451cd618101cd21d3421708d2297b80b"
+  },
+  "historical_reader_template": {
+    "schemaVersion": 1,
+    "scope": "All 21 completed supplied-PDF passes and all three CD references; volunteer reader.",
+    "toc": {
+      "path": "archive/toc/current/manifest.json",
+      "sha256": "f67e3d215cdb6185c3e066bdee40d9cc6ea4c821a4563b21cc3b246bf4d1ee9a",
+      "bytes": 1237
+    },
+    "discs": {
+      "cd1": {
+        "path": "archive/cd1/reference/manifest.json",
+        "sha256": "f0c60ec00065a744922f42beaad83386b7eb1bf7fb5edc934e423ae6e1e533c6",
+        "bytes": 4816963
+      },
+      "cd2": {
+        "path": "archive/cd2/reference/manifest.json",
+        "sha256": "dbe1dbfbb787fed2e9ae0df5519a673e4defe062552f221c12747c7c406f5e5c",
+        "bytes": 109091
+      },
+      "cd3": {
+        "path": "archive/cd3/reference/manifest.json",
+        "sha256": "dcda5d327727d932b16ba5fd3555443d643853f67e0f32da7c59fb9ce7393dc5",
+        "bytes": 1921887
+      }
+    },
+    "canonicalTitleChanges": {
+      "maso-1984-09-toc-0008": {
+        "before": "바라케이드",
+        "after": "바리케이드"
+      },
+      "maso-1984-09-toc-0038": {
+        "before": "리뷰 살롱",
+        "after": "신간 안내"
+      }
+    },
+    "issues": [
+      "1983-11",
+      "1984-02",
+      "1984-03",
+      "1984-05",
+      "1984-06",
+      "1984-07",
+      "1984-08",
+      "1984-09",
+      "1984-10",
+      "1984-12",
+      "1985-02",
+      "1985-03",
+      "1985-10",
+      "1985-11",
+      "1988-01",
+      "1991-08",
+      "1991-09",
+      "1992-12",
+      "1993-03",
+      "1995-03",
+      "1995-07"
+    ],
+    "validationScope": "Frozen closeout inventories, schemas, ownership and reader projections. Original assembly reconstruction remains evidenced by issue closeouts; this build does not rerun restoration or certify human proofreading."
+  },
+  "implementation_files": {
+    "recompiled": 846,
+    "earlier_implementations": 12,
+    "cd_copy": 1
+  },
+  "combined_reader": {
+    "counts": {
+      "covers": 173,
+      "tocEntries": 7110,
+      "mediaRecords": 18752,
+      "coverAssets": 145,
+      "texts": 4162,
+      "listings": 3672,
+      "articles": 4170,
+      "issues": 176
+    },
+    "pdfIssues": 21,
+    "pdfArticles": 784,
+    "preservedCdArticles": 3386,
+    "manifestSha256": "2278d97c2c84523e73b1e8ef8d38af49ceea0acd2a0dfc427c5f38c0f0bb7aa8"
+  },
+  "scoped_tests": {
+    "tests": 410,
+    "skipped": 3,
+    "result": "passed"
+  },
+  "march_scan_historical_pdf_inputs_checked": {
+    "1984-03": 1783,
+    "1984-08": 137
+  },
+  "scan_volume_rebuilds_after_pdf_retirement": {
+    "1984-11": "892514104113c8901c160bb12e3a8b920c7c7a09378ac18e0ff3082a6b0d98e0",
+    "1984-03": "1bb1e68b86b93bcc39283abfd769ec2718534e0962a15e85d5bfa13caf692188"
+  },
+  "final_archive_file_audit": {
+    "opaque_revision_records_checked": 3119,
+    "implementation_and_temporary_records_verified": 1006
+  },
+  "temporary_files_removed": {
+    "empty_placeholders": 1,
+    "execution_locks": 428,
+    "original_temporary_records": 70
+  },
+  "historical_records_reverified_after_final_cutover": 143604
+}

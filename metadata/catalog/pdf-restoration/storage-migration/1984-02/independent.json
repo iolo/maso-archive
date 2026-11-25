@@ -1,0 +1,403 @@
+{
+  "volume": "1984-02",
+  "page_map": {
+    "path": "archive/pdf/1984-02/restoration/reference-pages.json",
+    "sha256": "7bc74428bec686ddcca3de11fc3a572cd105df748a5a7fc4aaf5c675b1c0f105",
+    "bytes": 146405
+  },
+  "pages": 242,
+  "page_bytes": 745433378,
+  "native_crops_exact": 1704,
+  "retained_native_inputs": 7,
+  "original_manifest": {
+    "path": "work/pdf-storage-migration/1984-02/historical-ledger-volume/manifest.json",
+    "sha256": "8107efc60fb2bbbb4651e4a1b3ac213dee56dde5648639b10badde90ffa37e1c",
+    "bytes": 1423787
+  },
+  "recipe": {
+    "path": "archive/pdf/1984-02/packages/shared-page-volume/recipe.json",
+    "sha256": "7205bf7c11cb596dfac40bf8b4839332fd4cd3c24877274b9c00c530ad4563e3",
+    "bytes": 11265
+  },
+  "native_manifest": {
+    "path": "manifest.json",
+    "sha256": "6bae3c25d9d1aab985aaafc45f56eb94d29204708405b858bc62e67c70655152",
+    "bytes": 1411828
+  },
+  "native_files": 6761,
+  "counts": {
+    "toc_entries": 43,
+    "classified_articles": 37,
+    "group_headings": 6,
+    "section_references": 0,
+    "unresolved_eligibility": 0,
+    "restoration_availability": {
+      "readable": 37,
+      "partial": 0,
+      "image-only": 0,
+      "failed": 0,
+      "unresolved": 0
+    },
+    "verification": {
+      "unreviewed": 0,
+      "sample-reviewed": 37,
+      "fully-reviewed": 0
+    }
+  },
+  "selected_input": {
+    "issueId": "maso-1984-02",
+    "ledger": {
+      "path": "archive/pdf/1984-02/restoration/12-1984-02-closeout/issue-progress-after.json",
+      "sha256": "1ec97678153c4ec243d0c13b77072834702ed182186064e22059f9df5d0c1649",
+      "bytes": 130278
+    },
+    "packages": [
+      {
+        "tocEntryId": "maso-1984-02-toc-0001",
+        "articleId": "scan-maso-1984-02-toc-0001",
+        "manifest": {
+          "path": "archive/pdf/1984-02/packages/12-1984-02-feature-assemble/feature/manifest.json",
+          "sha256": "6baf66b6ff5fd3af2f18c927f4c84846d1f04b0aca6cc9e0197b3d71f98772bb",
+          "bytes": 79415
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-02-toc-0003",
+        "articleId": "scan-maso-1984-02-toc-0003",
+        "manifest": {
+          "path": "archive/pdf/1984-02/packages/12-1984-02-batch-04/space-war/manifest.json",
+          "sha256": "1804b530e5034bdeb79afa712983ccd143ee21e974a5530e8cb48d3cb8ba5282",
+          "bytes": 6917
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-02-toc-0004",
+        "articleId": "scan-maso-1984-02-toc-0004",
+        "manifest": {
+          "path": "archive/pdf/1984-02/packages/12-1984-02-batch-05/flip-it/manifest.json",
+          "sha256": "d7ee255e3089999e6d0188d4c4c41157741947dcee5e777d6a0639a53ed5962e",
+          "bytes": 11400
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-02-toc-0005",
+        "articleId": "scan-maso-1984-02-toc-0005",
+        "manifest": {
+          "path": "archive/pdf/1984-02/packages/12-1984-02-batch-06/marbles/manifest.json",
+          "sha256": "52581574142176dace95d7e633774fbc86c43c070cae29056968bbd4b8764239",
+          "bytes": 7073
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-02-toc-0006",
+        "articleId": "scan-maso-1984-02-toc-0006",
+        "manifest": {
+          "path": "archive/pdf/1984-02/packages/12-1984-02-microtext-assemble/microtext/manifest.json",
+          "sha256": "6e5f41e129d7f5b24769334fef6e8e670fb88be4f68af20441e2dc0f7e88d121",
+          "bytes": 27744
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-02-toc-0007",
+        "articleId": "scan-maso-1984-02-toc-0007",
+        "manifest": {
+          "path": "archive/pdf/1984-02/packages/12-1984-02-batch-09/maze/manifest.json",
+          "sha256": "9b0b9fc0da131a9f46c37d099b07ada86dedd957f3a9a9d5112e947305cb4304",
+          "bytes": 7706
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-02-toc-0008",
+        "articleId": "scan-maso-1984-02-toc-0008",
+        "manifest": {
+          "path": "archive/pdf/1984-02/packages/12-1984-02-batch-09/dragon/manifest.json",
+          "sha256": "bd95607394348f46ddd1a671354f5cb641916f85bec95347700007d0a4f539a7",
+          "bytes": 7769
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-02-toc-0009",
+        "articleId": "scan-maso-1984-02-toc-0009",
+        "manifest": {
+          "path": "archive/pdf/1984-02/packages/12-1984-02-batch-10/bomber/manifest.json",
+          "sha256": "473e71ace713cd5c36809a9471e26c329fa3f9961bba1d771ba925f21a6f54e7",
+          "bytes": 8987
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-02-toc-0010",
+        "articleId": "scan-maso-1984-02-toc-0010",
+        "manifest": {
+          "path": "archive/pdf/1984-02/packages/12-1984-02-batch-10/jaegong/manifest.json",
+          "sha256": "c5651edf25e76b11d5273c9637d253e521476fe4b0da5a1a19ae95c4ce157b0d",
+          "bytes": 5626
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-02-toc-0011",
+        "articleId": "scan-maso-1984-02-toc-0011",
+        "manifest": {
+          "path": "archive/pdf/1984-02/packages/12-1984-02-batch-11/cube/manifest.json",
+          "sha256": "bf78c727e9e6a2c8fba57f6e8a6f79150a5c396f1d9e4614b38b7afbbb92fc24",
+          "bytes": 17867
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-02-toc-0013",
+        "articleId": "scan-maso-1984-02-toc-0013",
+        "manifest": {
+          "path": "archive/pdf/1984-02/packages/12-1984-02-batch-12/dokdo/manifest.json",
+          "sha256": "827f0540583a04a35dc8cd22c31dc3fbfcf53ce9116e0cbc53bd00117fc75448",
+          "bytes": 11421
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-02-toc-0014",
+        "articleId": "scan-maso-1984-02-toc-0014",
+        "manifest": {
+          "path": "archive/pdf/1984-02/packages/12-1984-02-batch-13/manual/manifest.json",
+          "sha256": "7737cce09869b6bd05b7d1844158c8b549147b6929a45e2f87288c46052d940b",
+          "bytes": 7897
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-02-toc-0015",
+        "articleId": "scan-maso-1984-02-toc-0015",
+        "manifest": {
+          "path": "archive/pdf/1984-02/packages/12-1984-02-batch-13/apa/manifest.json",
+          "sha256": "6d9d2025036bc5f2965af268729fb779178ae79c5d6bd82a9e3e6b413d495112",
+          "bytes": 27443
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-02-toc-0016",
+        "articleId": "scan-maso-1984-02-toc-0016",
+        "manifest": {
+          "path": "archive/pdf/1984-02/packages/12-1984-02-batch-14/pascal/manifest.json",
+          "sha256": "42126e304e661e48cc96b2eb1b893158053f2236b9f00a215a09f0c4c1332ceb",
+          "bytes": 31927
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-02-toc-0017",
+        "articleId": "scan-maso-1984-02-toc-0017",
+        "manifest": {
+          "path": "archive/pdf/1984-02/packages/12-1984-02-systems-assemble/systems/manifest.json",
+          "sha256": "6c4e1d8e64d3264d94f21cbfc3ef943ec96aaa1a4030cd894c21fd7a30f1a40a",
+          "bytes": 62874
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-02-toc-0018",
+        "articleId": "scan-maso-1984-02-toc-0018",
+        "manifest": {
+          "path": "archive/pdf/1984-02/packages/12-1984-02-batch-17/time-machine/manifest.json",
+          "sha256": "9a90c74418287dbff6dc3991b601efe429ff12cfa7eb1961f5163b66d802d705",
+          "bytes": 26241
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-02-toc-0019",
+        "articleId": "scan-maso-1984-02-toc-0019",
+        "manifest": {
+          "path": "archive/pdf/1984-02/packages/12-1984-02-batch-18/graphs/manifest.json",
+          "sha256": "aea811e3ae512743457de75090195d9fe5508af63c75a379a90394569fd3470c",
+          "bytes": 8055
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-02-toc-0021",
+        "articleId": "scan-maso-1984-02-toc-0021",
+        "manifest": {
+          "path": "archive/pdf/1984-02/packages/12-1984-02-batch-22/spc500/manifest.json",
+          "sha256": "8025b3ae57252271b047f949aa1742a099349456d4d5392303e8b5893a25d12b",
+          "bytes": 13490
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-02-toc-0022",
+        "articleId": "scan-maso-1984-02-toc-0022",
+        "manifest": {
+          "path": "archive/pdf/1984-02/packages/12-1984-02-accounting-assemble/accounting/manifest.json",
+          "sha256": "5862158ff6ad27a0a5e5522ae1fa54fd13197b0a7092867ed9cf84c800321c46",
+          "bytes": 86649
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-02-toc-0023",
+        "articleId": "scan-maso-1984-02-toc-0023",
+        "manifest": {
+          "path": "archive/pdf/1984-02/packages/12-1984-02-unix-assemble/unix/manifest.json",
+          "sha256": "0858930a8796fee2fc40d27d4f4e41080b01a223df95f00b939528d934e6369d",
+          "bytes": 43814
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-02-toc-0024",
+        "articleId": "scan-maso-1984-02-toc-0024",
+        "manifest": {
+          "path": "archive/pdf/1984-02/packages/12-1984-02-batch-27/visicalc/manifest.json",
+          "sha256": "89cdf5956c6b5ddebc0cd6a929b416c39d9de729153bcb613ca33192be9792c1",
+          "bytes": 19930
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-02-toc-0025",
+        "articleId": "scan-maso-1984-02-toc-0025",
+        "manifest": {
+          "path": "archive/pdf/1984-02/packages/12-1984-02-batch-28/programmer/manifest.json",
+          "sha256": "2a8a720d91f178716445c6b43f6db545e87a5479979b77c36bce4c124dc4bc00",
+          "bytes": 33845
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-02-toc-0026",
+        "articleId": "scan-maso-1984-02-toc-0026",
+        "manifest": {
+          "path": "archive/pdf/1984-02/packages/12-1984-02-batch-29/dbase/manifest.json",
+          "sha256": "e2f3ae56973290f44e90064ed0869aff5447969ed29e29f78af47afd6b45c3ba",
+          "bytes": 25053
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-02-toc-0028",
+        "articleId": "scan-maso-1984-02-toc-0028",
+        "manifest": {
+          "path": "archive/pdf/1984-02/packages/12-1984-02-loader-assemble/loader/manifest.json",
+          "sha256": "a38801d5dad93d7488402d4853e66a2a3d128b7a673c33a17c2cb8cea7218342",
+          "bytes": 54811
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-02-toc-0029",
+        "articleId": "scan-maso-1984-02-toc-0029",
+        "manifest": {
+          "path": "archive/pdf/1984-02/packages/12-1984-02-batch-32/monitor/manifest.json",
+          "sha256": "6e784972f314ccf861cb02aeed9d977dd34bd97ccd2b5c93eafc52682ed4b987",
+          "bytes": 17366
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-02-toc-0030",
+        "articleId": "scan-maso-1984-02-toc-0030",
+        "manifest": {
+          "path": "archive/pdf/1984-02/packages/12-1984-02-batch-33/technique/manifest.json",
+          "sha256": "385272c56ee98e172e5e2891149fa468f1a3009bbead2ddfcda2dad58744881b",
+          "bytes": 27563
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-02-toc-0031",
+        "articleId": "scan-maso-1984-02-toc-0031",
+        "manifest": {
+          "path": "archive/pdf/1984-02/packages/12-1984-02-hangul-assemble/hangul/manifest.json",
+          "sha256": "2146b592599b0ec9df533531ef9a4b1ff6a907fe0e06b0fdaa4c1524cc7757e6",
+          "bytes": 75378
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-02-toc-0032",
+        "articleId": "scan-maso-1984-02-toc-0032",
+        "manifest": {
+          "path": "archive/pdf/1984-02/packages/12-1984-02-converter-assemble/converter/manifest.json",
+          "sha256": "24974c87d79affc46b4eac03ada7f36054c2dda6b922de3fefd26dfbc20d2672",
+          "bytes": 41926
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-02-toc-0034",
+        "articleId": "scan-maso-1984-02-toc-0034",
+        "manifest": {
+          "path": "archive/pdf/1984-02/packages/12-1984-02-batch-40/snaky/manifest.json",
+          "sha256": "8639e98557c12296d6dc23d409db9923eaaa1199ab45ba28bcdde15c34849bb8",
+          "bytes": 33642
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-02-toc-0035",
+        "articleId": "scan-maso-1984-02-toc-0035",
+        "manifest": {
+          "path": "archive/pdf/1984-02/packages/12-1984-02-batch-41/monster/manifest.json",
+          "sha256": "012ab7cc21bd243a246fe796e9f98fde01fbb335db0890744cca6be3abfc8bde",
+          "bytes": 22826
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-02-toc-0036",
+        "articleId": "scan-maso-1984-02-toc-0036",
+        "manifest": {
+          "path": "archive/pdf/1984-02/packages/12-1984-02-dictionary-assemble/dictionary/manifest.json",
+          "sha256": "9d56149010da602d2e5a3338f1f0e66dd8a53fa293a7316fa6a5c5f7af42c53d",
+          "bytes": 210078
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-02-toc-0038",
+        "articleId": "scan-maso-1984-02-toc-0038",
+        "manifest": {
+          "path": "archive/pdf/1984-02/packages/12-1984-02-batch-01/editorial/manifest.json",
+          "sha256": "da98decd8ec9a88fb1ae0999dc641b0850caf8174f60224cec6ce9bd73bf554f",
+          "bytes": 6760
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-02-toc-0039",
+        "articleId": "scan-maso-1984-02-toc-0039",
+        "manifest": {
+          "path": "archive/pdf/1984-02/packages/12-1984-02-batch-19/qa/manifest.json",
+          "sha256": "1c9b5ebd4cc19da29544806c7b2233a147517d2af190f25e2083675eeefe25cb",
+          "bytes": 20801
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-02-toc-0040",
+        "articleId": "scan-maso-1984-02-toc-0040",
+        "manifest": {
+          "path": "archive/pdf/1984-02/packages/12-1984-02-batch-19/debugging/manifest.json",
+          "sha256": "9efad8f53afa725f0ebb5ab922a9bd19a8f7948a898ad8a0bcd301413a53bd11",
+          "bytes": 11134
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-02-toc-0041",
+        "articleId": "scan-maso-1984-02-toc-0041",
+        "manifest": {
+          "path": "archive/pdf/1984-02/packages/12-1984-02-news-assemble/news/manifest.json",
+          "sha256": "a326b994d50266b50858a79eea669971619f4b935079138c274b405caff988be",
+          "bytes": 53429
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-02-toc-0042",
+        "articleId": "scan-maso-1984-02-toc-0042",
+        "manifest": {
+          "path": "archive/pdf/1984-02/packages/12-1984-02-batch-39/notice/manifest.json",
+          "sha256": "86a817802f5a3511ab3e066a2627b34f196ed420cec02f868f2742221b953af5",
+          "bytes": 11914
+        }
+      },
+      {
+        "tocEntryId": "maso-1984-02-toc-0043",
+        "articleId": "scan-maso-1984-02-toc-0043",
+        "manifest": {
+          "path": "archive/pdf/1984-02/packages/12-1984-02-batch-39/review/manifest.json",
+          "sha256": "5d5ff364cea933c019fbf9d94af254b76aaf9db7eac23c2c3760b385d9abe4df",
+          "bytes": 11131
+        }
+      }
+    ]
+  },
+  "builds": [
+    "independent-01",
+    "repeat-01"
+  ],
+  "historical_inventory": {
+    "path": "archive/pdf/1984-02/evidence/storage-migration/legacy-inventory/manifest.json",
+    "sha256": "8dd0d7b166e60527e643733266de4fecee9e72b2280bc15de300b8c860bfeb92",
+    "bytes": 254
+  },
+  "historical_zip_paths": 311,
+  "distinct_containers": 65,
+  "distinct_container_members_checked": 10413,
+  "zip_members_missing_loose": 0
+}

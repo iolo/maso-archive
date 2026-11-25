@@ -244,8 +244,8 @@ def projection(ledger, accounting, articles, counts):
     return result
 
 
-def issue_schema(package):
-    schema = read(SCHEMA)
+def issue_schema(package, source=SCHEMA):
+    schema = read(source)
     if package['availability'] == 'partial':
         schema['$id'] = schema['$id'].replace('image-issue.schema', 'image-issue-partial.schema')
         schema['title'] = 'Source-accounted native JPEG issue with partial readings'
@@ -346,13 +346,26 @@ def navigation_records(package):
     return [*package['headings'], *package.get('contents_cross_references', [])]
 
 
-def build(recipe_path, output, root=ROOT):
+def build(recipe_path, output, root=ROOT, components=None):
     recipe_path, output, root = (Path(p).resolve() for p in (recipe_path,output,root))
     require(not output.exists(), 'Use a fresh issue output')
     recipe = read(recipe_path); slug(recipe['issue_id'])
+    schema_source = SCHEMA
+    revision = recipe_path.with_name('schema-revision.json')
+    if revision.is_file():
+        selection = read(revision)
+        require(checked(recipe_path.parent, selection['recipe']) == recipe_path, 'Schema selection belongs to another recipe')
+        schema_source = checked(root, selection['base_schema'])
     inputs = {k:checked(root,recipe[k]) for k in ('source','ledger','toc','accounting')}
     if 'component_selection' in recipe:
         inputs['component_selection'] = checked(root,recipe['component_selection'])
+    def component(record):
+        if components is None:
+            return checked(root, record['manifest']).parent
+        selection = read(inputs['component_selection'])
+        relative = Path(record['path']).relative_to(selection['component_root'])
+        folder = safe_path(components, relative.as_posix())
+        return checked(folder, {**record['manifest'], 'path': 'manifest.json'}).parent
     ledger, source, accounting = (read(inputs[k]) for k in ('ledger','source','accounting'))
     require(ledger['issue_id']==recipe['issue_id'] and ledger['source_accounting']['status']=='complete' and
             ledger['source_accounting']['accounting']==recipe['accounting'] and
@@ -363,20 +376,20 @@ def build(recipe_path, output, root=ROOT):
     for e in ledger['entries']:
         slug(e['toc_entry_id'])
         if e['classification'] != 'article': continue
-        folder = safe_path(root,e['package']['path'])
         require(e['package']['manifest']['path'] == e['package']['path'] + '/manifest.json', 'Article manifest path differs')
-        checked(root,e['package']['manifest']); extra_inputs.append(folder)
+        folder = component(e['package'])
+        extra_inputs.append(folder)
         require(e['toc_entry_id'] not in articles, 'Duplicate selected article')
         folders[e['toc_entry_id']] = folder
         articles[e['toc_entry_id']] = check_article(folder)
-    cover_folder = safe_path(root,ledger['cover_set']['path'])
     require(ledger['cover_set']['manifest']['path']==ledger['cover_set']['path']+'/manifest.json' and
             ledger['cover_set']['manifest']==accounting['cover_package_manifest'], 'Cover manifest binding differs')
-    checked(root,ledger['cover_set']['manifest']);extra_inputs.append(cover_folder)
+    cover_folder = component(ledger['cover_set'])
+    extra_inputs.append(cover_folder)
     covers = check_covers(cover_folder)
     counts = validate_accounting(ledger,toc_rows(inputs['toc'],recipe['issue_id']),source,accounting,articles,covers)
     package = projection(ledger,accounting,articles,counts)
-    schema = issue_schema(package)
+    schema = issue_schema(package, schema_source)
     Draft202012Validator(schema).validate(package)
     for p in source['pages']:
         extra_inputs.append(checked(root,p['image']))
@@ -406,7 +419,9 @@ def build(recipe_path, output, root=ROOT):
         if package['availability'] == 'partial' or package.get('contents_cross_references'):
             write_json(stage/'schema.json',schema)
         else:
-            shutil.copyfile(SCHEMA,stage/'schema.json')
+            shutil.copyfile(schema_source,stage/'schema.json')
+        if revision.is_file():
+            checked(stage, selection['accepted_schema'])
         write_json(stage/'issue.json',package)
         write_json(stage/'provenance.json',{k:pin(stage,n) for k,n in [('source','source.json'),('ledger','ledger.json'),
             ('toc','toc.jsonl'),('accounting','source-accounting.json'),('recipe','recipe.json'),('schema','schema.json')]})
@@ -423,11 +438,23 @@ def main():
     parser.add_argument('--recipe',type=Path)
     parser.add_argument('--output',type=Path,required=True)
     parser.add_argument('--check',action='store_true')
+    parser.add_argument('--fresh-components', action='store_true',
+                        help='Rebuild the selected articles and covers from the archive with an empty crop cache')
     args=parser.parse_args()
     if args.check:package=check_export(args.output)
     else:
         if args.recipe is None:parser.error('--recipe is required when building')
-        package=build(args.recipe,args.output)
+        if args.fresh_components:
+            from .page_issue import materialize
+            scratch = ROOT / 'work'
+            scratch.mkdir(exist_ok=True)
+            with tempfile.TemporaryDirectory(dir=scratch) as temp:
+                folder = Path(temp)
+                selection = checked(ROOT, read(args.recipe)['component_selection'])
+                materialize(selection, folder / 'cache', folder / 'components')
+                package = build(args.recipe, args.output, components=folder / 'components')
+        else:
+            package=build(args.recipe,args.output)
     print(package['id'] + ': ' + package['availability'])
 
 

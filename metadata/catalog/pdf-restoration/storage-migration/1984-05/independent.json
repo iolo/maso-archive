@@ -1,0 +1,60 @@
+{
+  "volume": "1984-05",
+  "page_map": {
+    "path": "archive/pdf/1984-05/restoration/reference-pages.json",
+    "sha256": "fdd3aec80eac60b9fed23e1c8b3e6f53c4c6baf6f40d104c6da8dcbac8e74059",
+    "bytes": 155932
+  },
+  "pages": 256,
+  "page_bytes": 645202716,
+  "native_crops_exact": 1484,
+  "retained_native_inputs": 480,
+  "original_manifest": {
+    "path": "archive/pdf/1984-05/reference/manifest.json",
+    "sha256": "d70938b003c3f2c69a33c92c5c782674a65dc2efb06e8465e5dbfc39e45a3167",
+    "bytes": 1275078
+  },
+  "recipe": {
+    "path": "archive/pdf/1984-05/packages/shared-page-volume/recipe.json",
+    "sha256": "811dfa79c525ff6ec9447d48e405a7ce32b7af36472eeff00958c3e7406f6f49",
+    "bytes": 10996
+  },
+  "native_manifest": {
+    "path": "manifest.json",
+    "sha256": "fe2419e7bf2b101b5d3e538112d52b63c3275cfbddf98ea1504353df9f0684d9",
+    "bytes": 1509538
+  },
+  "native_files": 7262,
+  "counts": {
+    "toc_entries": 42,
+    "classified_articles": 36,
+    "group_headings": 6,
+    "section_references": 0,
+    "unresolved_eligibility": 0,
+    "restoration_availability": {
+      "readable": 36,
+      "partial": 0,
+      "image-only": 0,
+      "failed": 0,
+      "unresolved": 0
+    },
+    "verification": {
+      "unreviewed": 0,
+      "sample-reviewed": 36,
+      "fully-reviewed": 0
+    }
+  },
+  "builds": [
+    "independent-01",
+    "repeat-01"
+  ],
+  "historical_inventory": {
+    "path": "archive/pdf/1984-05/evidence/storage-migration/legacy-inventory/manifest.json",
+    "sha256": "ed1a4130d20c583faacbffddb1ef2cc773283fb230fffe5c8f52c3483109917b",
+    "bytes": 254
+  },
+  "historical_zip_paths": 413,
+  "distinct_containers": 78,
+  "distinct_container_members_checked": 12048,
+  "zip_members_missing_loose": 0
+}

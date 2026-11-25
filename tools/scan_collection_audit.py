@@ -104,13 +104,21 @@ def audit(destination):
                     f'Master bytes changed: {issue}/{row["path"]}')
             require(all(o['sha256'] == row['sha256'] for o in row['originals']),
                     f'Image/source hash mismatch: {issue}/{row["path"]}')
-        intake = root / 'evidence/storage-migration/intake-views.json'
+        intake = root / 'restoration/intake-views.json'
         views = {}
         if intake.exists():
             from tools.pdf_restore.intake_views import materialize
             directory = materialize(root, intake)
             views = {row['path']: directory / row['path'] for row in read(intake)['images']}
-            views['README.md'] = root / 'evidence/storage-migration/historical/intake-README.md'
+            views['review/pagination-crops.json'] = directory / 'review/pagination-crops.json'
+            historical_readme = root / 'evidence/storage-migration/historical/intake-README.md'
+            if historical_readme.exists():
+                views['README.md'] = historical_readme
+        supplemental = root / 'restoration/review-views.json'
+        if supplemental.exists():
+            from tools.pdf_restore.scan_review_views import materialize as render_review
+            directory = render_review(root)
+            views.update({name: directory / name for name in read(supplemental)['views']})
         for row in manifest['notes'] + manifest['contactSheets']:
             require(digest(views.get(row['path'], root / row['path'])) == row['sha256'], f'Note/preview bytes changed: {issue}')
         require(Counter(p for sheet in manifest['contactSheets'] for p in sheet['images']) == Counter(images.keys()),
@@ -122,7 +130,11 @@ def audit(destination):
         printed = {r['path']: r['printedPage'] for r in review['printedPageSamples']}
         roles = {r['path']: r['role'] for r in review['roleOverrides']}
         orders = {r['path']: r['readingOrder'] for r in review.get('readingOrderOverrides', [])}
-        rows = list(csv.DictReader((root / 'page-list.csv').open(encoding='utf-8', newline='')))
+        from tools.scan_tables import materialize as render_tables
+        tables = render_tables(root)
+        views.update({name: tables / name for name in ('summary.json', 'page-list.csv')})
+        with (tables / 'page-list.csv').open(encoding='utf-8', newline='') as stream:
+            rows = list(csv.DictReader(stream))
         require(len(rows) == len(images) and {r['working_file'] for r in rows} == set(images),
                 f'Page list inventory mismatch: {issue}')
         for row in rows:

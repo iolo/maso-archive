@@ -12,7 +12,8 @@ from .inventory import ROOT, digest, write_json
 
 def legacy_files(volume):
     # These directories contain the new selected edition and migration receipts.
-    new = ('restoration/whole-issue/', 'packages/whole-issue/', 'packages/shared-page-volume/',
+    pdf_pages = ('pages/', 'restoration/reference-pages.json') if volume.parent.name == 'pdf' else ()
+    new = (*pdf_pages, 'restoration/whole-issue/', 'packages/whole-issue/', 'packages/shared-page-volume/',
            'evidence/storage-migration/')
     for path in sorted(volume.rglob('*')):
         if path.is_symlink():
@@ -23,8 +24,10 @@ def legacy_files(volume):
                 yield name, path
 
 
-def inventory(date):
-    volume = ROOT / 'archive/scans' / date
+def inventory(date, collection='scans'):
+    if collection not in ('scans', 'pdf'):
+        raise ValueError('Unknown restoration collection')
+    volume = ROOT / 'archive' / collection / date
     output = volume / 'evidence/storage-migration/legacy-inventory'
     if output.exists():
         raise ValueError(f'Inventory already present: {output}')

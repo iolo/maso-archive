@@ -1,0 +1,33 @@
+{
+  "volume": "1993-03",
+  "revision": "836992d505d2d67572e9d5927374946ee3f72164",
+  "native_manifest": {
+    "path": "manifest.json",
+    "sha256": "7207893c0714d16974301047ca38c22ab6df017fed3eb82bba77d0762fcb5b44",
+    "bytes": 3532651
+  },
+  "validators": {
+    "assembly_dispatch.py": "f9bf70ec6755d3ea762cd37972779aa9c0c70d78cb7479a8ec1d6fb00a131ef0",
+    "issue_adapter.py": "ccf69635181e9af44b91909ae0b333ca0ce9347458698200a01cbd38724beb49"
+  },
+  "counts": {
+    "toc_entries": 52,
+    "classified_articles": 41,
+    "group_headings": 7,
+    "section_references": 3,
+    "unresolved_eligibility": 0,
+    "restoration_availability": {
+      "readable": 41,
+      "partial": 0,
+      "image-only": 0,
+      "failed": 0,
+      "unresolved": 0
+    },
+    "verification": {
+      "unreviewed": 0,
+      "sample-reviewed": 41,
+      "fully-reviewed": 0
+    },
+    "unresolved_body_locations": 1
+  }
+}
