@@ -23,7 +23,7 @@ from urllib.request import Request, urlopen
 ROOT = Path(__file__).resolve().parents[2]
 NAME = 'maso-archive-reading-room-volunteer'
 ORIGIN = f'https://{NAME}.iolo.workers.dev'
-TOKEN_FILE = ROOT / 'archive/operations/reading-room-deploy/share-token'
+TOKEN_FILE = ROOT / 'tools/reading_room/.deploy/share-token'
 WORKER_FILE = Path(__file__).with_name('cloudflare-worker.mjs')
 CACHE = 'private, no-store'
 USER_AGENT = 'maso-archive-deploy/1.0'

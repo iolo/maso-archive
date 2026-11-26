@@ -1093,12 +1093,8 @@
       "to": "archive/preservation"
     },
     {
-      "from": "private/reading-room-deploy",
-      "to": "archive/operations/reading-room-deploy"
-    },
-    {
       "from": "private/reading-room-restored-review-2026-10-08",
-      "to": "archive/evidence/reading-room-restored-review-2026-10-08"
+      "to": "work/validation/reading-room-restored-review-2026-10-08"
     },
     {
       "from": "private/toc-restoration",
@@ -4826,7 +4822,7 @@
     },
     {
       "from": "output/playwright",
-      "to": "archive/evidence/playwright"
+      "to": "work/validation/playwright"
     }
   ],
   "updates": [
@@ -4834,6 +4830,16 @@
       "date": "2026-10-28",
       "record": "metadata/catalog/storage-cleanup-2026-10-28.json",
       "summary": "Six verified duplicate PDF exports are disposable validation outputs; their aliases now target work/validation/pdf-shared/."
+    },
+    {
+      "date": "2026-11-26",
+      "record": "metadata/catalog/storage-cleanup-reader-evidence-2026-11-26.json",
+      "summary": "Retired the top-level reader QA tree and its one-off preview checks. Both historical review aliases now target work/validation/."
+    },
+    {
+      "date": "2026-11-26",
+      "record": "docs/DEPLOY-READING-ROOM.md",
+      "summary": "Moved active deployment credentials and the existing share token to the private tools directory. Retired the operations tree, its deployment logs and its legacy alias."
     }
   ]
 }

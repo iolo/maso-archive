@@ -11,6 +11,9 @@
 /work/
 /dist/
 
+# Local reading-room deployment credentials and share-link recovery files
+/tools/reading_room/.deploy/
+
 # Compatibility symlinks for historical paths (also ignore the links themselves)
 /data
 /private

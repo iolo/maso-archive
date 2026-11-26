@@ -26,7 +26,7 @@ PYTHONPATH=.:src python3 -m tools.ocr_qwen.mapped \
 ```
 
 A request contains `batch_id`, optional `scale_to` (1000–6000; default 3000),
-and `articles: [{"map": {"path": "archive/evidence/.../map.json", "sha256": "...", "bytes": 123}}]`.
+and `articles: [{"map": {"path": "archive/pdf/YYYY-MM/restoration/batch-01/map.json", "sha256": "...", "bytes": 123}}]`.
 Paths are repository-relative. The adapter ceiling is three articles/twelve source
 pages; use the tighter current restoration checkpoint limits when applicable.
 It uses reviewed crops, not automatic layout or a local correction pass.

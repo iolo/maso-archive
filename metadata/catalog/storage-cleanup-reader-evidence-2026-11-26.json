@@ -1,0 +1,610 @@
+{
+  "date": "2026-11-26",
+  "scope": "Retirement of the top-level reading-room review evidence and the one-off scripts for its completed browser checks. Earlier receipts retain their original paths and hashes.",
+  "removed_directory": {
+    "path": "archive/evidence",
+    "files": 552,
+    "logical_bytes": 82868732,
+    "allocated_tree_bytes": 84480000,
+    "files_by_extension": {
+      ".cjs": 3,
+      ".js": 1,
+      ".json": 18,
+      ".log": 9,
+      ".png": 424,
+      ".txt": 75,
+      ".yml": 22
+    },
+    "inventory_sha256": "f0f1bcbf052ddd29abc20c42dc3e7f9a674844077af8a102c0fd225ae02bf5fb",
+    "inventory_encoding": "Compact UTF-8 JSON array of path, bytes and sha256 objects sorted by path, with sorted keys and no trailing newline."
+  },
+  "removed_scripts_outside_directory": [
+    {
+      "path": "archive/pdf/1983-11/restoration/11-batch-02/browser-acceptance.js",
+      "bytes": 2402,
+      "sha256": "dfef76f051850462424e04e7f72d5f4d332d90a1f22435c2729b03e15ec65f1c"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-batch-03/browser-acceptance.js",
+      "bytes": 2639,
+      "sha256": "97e43ac989b5f2c84e872795c1ff65949b34175e2d8c6d13bcce8bcbdf469361"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-batch-04/browser-acceptance.js",
+      "bytes": 3062,
+      "sha256": "927af6cb3aa3156d98561d9af5bd6383f5e994e52415c48889e1fcbb72082f84"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-batch-05/browser-acceptance.js",
+      "bytes": 3343,
+      "sha256": "9cca77b639f8e42f3b4e3ecb6d000ee22e2ab6f8fea71b87bccd773c593046f9"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-batch-06/browser-acceptance.js",
+      "bytes": 3757,
+      "sha256": "f97bd1980004099739efc672b4701373c4baf3cc5e5c0535afaa31da5cdb9e8e"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-batch-07/browser-acceptance.js",
+      "bytes": 3943,
+      "sha256": "eefa6bffdeb74b5c5447b4cdc3c29cdd28b28e01114fb8f0c172f1ec27f7e14d"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-batch-08/browser-acceptance.js",
+      "bytes": 4297,
+      "sha256": "a66fb4986578bf51739f7cddf500e03886055d84548aa1092d9ebd19512f3c2c"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-batch-09/browser-acceptance.js",
+      "bytes": 4102,
+      "sha256": "cae114b5bc531c496e7f72af75a7f4f056e51502356b7106bce43c726884eb81"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-batch-10/browser-acceptance.js",
+      "bytes": 4238,
+      "sha256": "5f064d6e38f322b4cb57849b367d026a3de984f2912710440461282429961583"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-batch-11/browser-acceptance.js",
+      "bytes": 4398,
+      "sha256": "05e7a4fec5d9533ae22477234fb19558799e78d2a08ea70ef9e9e37f83df2d96"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-batch-12/browser-acceptance.js",
+      "bytes": 4396,
+      "sha256": "1b3c12b74c43c4439439c4be362445ec35b53a48deb87f33bc2913abb376e9b4"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-batch-13/browser-acceptance.js",
+      "bytes": 4684,
+      "sha256": "a0446eb275edda82190ae54322a00f880e2ecf79d43064bab6da4309256e5403"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-batch-14/browser-acceptance.js",
+      "bytes": 3681,
+      "sha256": "abdf794b48eccc79465deb5e5a6067e714adbf8997493ed760320e093e982a64"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-batch-15/browser-acceptance.js",
+      "bytes": 3686,
+      "sha256": "4cb610d9f2e0471383d9f56a3fbcbadbd598645ae32ca1d5b8a8adfd910fb178"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-batch-16/browser-acceptance.js",
+      "bytes": 4081,
+      "sha256": "d6d49182e8357e4a6230b53cb754c7ae81e00638b2532bb6377452362defac13"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-batch-17/browser-acceptance.js",
+      "bytes": 4370,
+      "sha256": "58a2624c2b107afb5f12845347d92686b8b3913c784c55b2d58c2af20dcfac55"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-batch-18/browser-acceptance.js",
+      "bytes": 3421,
+      "sha256": "9833c64ead8dcd4aa0c900578c43f7530c83d0f558cf467cddc537c10968fb74"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-batch-19/browser-acceptance.js",
+      "bytes": 4146,
+      "sha256": "2413cee2bc68c3f3cc8db5c9c29e8d9df561195391e9c996b6014be510054f79"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-batch-20/browser-acceptance.js",
+      "bytes": 4134,
+      "sha256": "0b2ba4c0e6a1de569614c6d2e0d9c33ed877ca6b864c68f1231f43ca96480d27"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-batch-21/browser-acceptance.js",
+      "bytes": 4190,
+      "sha256": "fca5e3c69897dce26ff4d7b27aacab913f38840f98f861de6ab6bdf15a35997f"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-batch-22/browser-acceptance.js",
+      "bytes": 4155,
+      "sha256": "9c983e669d4f5a7505617d87fb6b3eaf4d94ce1f3b0ddf4fa18541fc8225efe0"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-batch-23/browser-acceptance.js",
+      "bytes": 4264,
+      "sha256": "7e9061eab895f64a72a832515fc042a7a60dac5f42a5fc2ffadbdc08e34b2284"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-batch-24/browser-acceptance.js",
+      "bytes": 4297,
+      "sha256": "58a907192a85d27ff7aa47516d5d688f9eb2625682ff034f4c941ff637b5f92c"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-batch-25/browser-acceptance.js",
+      "bytes": 4257,
+      "sha256": "0fd57cbd5ddc96182477764391755f39d03f20e92efa34e0f4933c3357e25860"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-batch-26/browser-acceptance.js",
+      "bytes": 4249,
+      "sha256": "404bb83254acd90e5a2ba3064545d04f281a3038cc769ff8e2eade5009f7d267"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-batch-27/browser-acceptance.js",
+      "bytes": 4391,
+      "sha256": "39178740912f6cc2874f7072bf41a2bff1c6c48c2f886d2db48b0ce0a7630fd4"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-batch-28/browser-acceptance.js",
+      "bytes": 4421,
+      "sha256": "f3062eb8b0a4d7b7ecfd830b18811b3a19f1ed50cf18289b51c27889f8f1ef55"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-batch-29/browser-acceptance.js",
+      "bytes": 4096,
+      "sha256": "1eb0ce3d3f7518f579fa1f497245143bba8455d234e43595c4fd8e6b758fdb3e"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-batch-30/browser-acceptance.js",
+      "bytes": 4251,
+      "sha256": "3e3cca71f7ca7bad8a88ddf6d47c5df7ece0bc456bfa6ff8ecb348565f99738c"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-batch-31/browser-acceptance.js",
+      "bytes": 4245,
+      "sha256": "ba8a88f546e8026e22ce6604f64e7359d26e7340b288f9c3888f8f0b40774dd5"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-batch-32/browser-acceptance.js",
+      "bytes": 4658,
+      "sha256": "95843bd8a60c69587e82455c23b1614422eaf0f791e6b5d81acc939a7b97ac34"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-batch-33/browser-acceptance.js",
+      "bytes": 4695,
+      "sha256": "6a3d455868ed9ab4a47ac4e807909b3b9fb5ca182f57a50ae871726faeee2598"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-batch-34/browser-acceptance.js",
+      "bytes": 4190,
+      "sha256": "758d7317ea7129123b4866ca3b775a76e0a90bd6d272d8c8461cf6c44fdc045a"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-batch-35/browser-acceptance.js",
+      "bytes": 4624,
+      "sha256": "ed9df93068ddb5dba7749f6c07ace445998677513f77a55739a72642ceb92fdc"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-batch-36/browser-acceptance.js",
+      "bytes": 5073,
+      "sha256": "45271df7766da2255440fcf6b57b585e250beec2dc4879e0374b06a87ca55e3f"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-batch-37/browser-acceptance.js",
+      "bytes": 4589,
+      "sha256": "fa501045dc7c67698069f86790bee196680b1ade6013eed9eec1b6569acd4260"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-batch-38/browser-acceptance.js",
+      "bytes": 3680,
+      "sha256": "57c9629f03d8aef8fa33dfcf522d0c9481f2449009ed314137e88cf35924b649"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-batch-39/browser-acceptance.js",
+      "bytes": 3675,
+      "sha256": "93ac7b0f4a3c96dd9c4d2000c5fe37dedcb011c49446606ca1971aa8fcc7069b"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-batch-40/browser-acceptance.js",
+      "bytes": 3690,
+      "sha256": "794c08cc60aa26012bf8d7bd2543427afdeea6c0e35b377d3c72ed013d5ff4e5"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-batch-41/browser-acceptance.js",
+      "bytes": 3691,
+      "sha256": "5faaa85a9a184bc6f98c69935f0e3d3eb02786f3b76f5508b58ac5bf6f80730d"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-batch-42/browser-acceptance.js",
+      "bytes": 3685,
+      "sha256": "5fa01dbf3d0a44a600536aa2f7661ffc8b14cfa19e7c08c4fd74ea5c97fea250"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-batch-43/browser-acceptance.js",
+      "bytes": 3656,
+      "sha256": "66ec3e3b7a2e8b90566f394e528932a25059dce92ac80b8e89629f47105e2dfa"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-batch-44/browser-acceptance.js",
+      "bytes": 4899,
+      "sha256": "94e5b5c54e9097b985014dba8aa702245258905f1dea28904d38500276cf14f4"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-batch-45/browser-acceptance.js",
+      "bytes": 4890,
+      "sha256": "a1b91d6822ac3518916c6e32b2222b3468ca287cbc057e947fd605d5633692c9"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-closeout/browser-reader-articles.js",
+      "bytes": 3620,
+      "sha256": "48aa158c5847b327698731e28b35410b58e1490f638bf10bf6fb95f150238395"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-closeout/browser-reader-extra.js",
+      "bytes": 2295,
+      "sha256": "27bd1d106bb1dc5df0dbf1174ed8d01b1c7885c42c6b75e8870d9fae3fb0466d"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-closeout/browser-reader-navigation.js",
+      "bytes": 4054,
+      "sha256": "a18566d596909a03f8750e5eb269b08670d4e946ffb46c534225cc2bd3ba90f4"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-closeout/browser-reference-navigation.js",
+      "bytes": 907,
+      "sha256": "8b468baef94454c1b623f9c21c7e32f850a9ad16bd954e46dd0c33fe8227fa19"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-closeout/browser-reference.js",
+      "bytes": 3123,
+      "sha256": "7011f916bf42265b4caef6842d24bf8f08ec2a5e054c1e0a8748e31b12f26124"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-editor-assemble/browser-acceptance.js",
+      "bytes": 4421,
+      "sha256": "afb692994811de596a5c0ff0481833cacf2a99b47c410943236b59a9d80a5a91"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-feature-assemble/browser-acceptance.js",
+      "bytes": 5422,
+      "sha256": "b3016afd9f26c14c7d9f26a112a78f95a3d5f464d901fa9778770944cfe84668"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-generator-assemble/browser-acceptance.js",
+      "bytes": 4891,
+      "sha256": "a5e6acbe3fe170bc430107be7cf857cf53a14ab1852f9e449272eade6dd5096e"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-graphic-assemble/browser-acceptance.js",
+      "bytes": 4427,
+      "sha256": "61f7024e43847bc5b3a7f8d6ee4f25cfbc81da705809760f827ccb634532c83b"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-ieee488-assemble/browser-acceptance.js",
+      "bytes": 3999,
+      "sha256": "bf6b0d271db4bb2dfd43a6589e947fcfac04feffaf98a45b87caf59376883abe"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-library-assemble/browser-acceptance.js",
+      "bytes": 4150,
+      "sha256": "7403c753a9a4fc3a5d9f6fbd4259f4d3ee4d73bb88b421f8a8ee126560147e18"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-mailing-assemble/browser-acceptance.js",
+      "bytes": 4588,
+      "sha256": "6ee4bf32953b4b1e2a39e0de216352f5b3230da093d1726b68ea6ac3a47288f4"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-radar-assemble/browser-acceptance.js",
+      "bytes": 4472,
+      "sha256": "60d113efc8615501e78abe099bd9fb2fce98056ddd3625691a82d66ab52d08d5"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-robot-assemble/browser-acceptance.js",
+      "bytes": 5277,
+      "sha256": "872a63c31a9861554046af4a196813bb2b244d6b6c673138c31b313243ee57d2"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-submarine-assemble/browser-acceptance.js",
+      "bytes": 3887,
+      "sha256": "6c6f4c65bdfc1a3413af3aea03b857a03d383b3506eb8443816afa768545bff7"
+    },
+    {
+      "path": "archive/pdf/1983-11/restoration/11-unix-assemble/browser-acceptance.js",
+      "bytes": 4770,
+      "sha256": "18c61bc99e25d039e54faf3e72f0b0910cebcbdb637906006552832ed5f3a7a2"
+    },
+    {
+      "path": "archive/pdf/1984-02/restoration/12-1984-02-accounting-assemble/browser-check.js",
+      "bytes": 5540,
+      "sha256": "ae97ab49647236f12bf4f4e63f2fc1ac9429438003251489174d1d321c129255"
+    },
+    {
+      "path": "archive/pdf/1984-02/restoration/12-1984-02-batch-01/browser-check.js",
+      "bytes": 3852,
+      "sha256": "a3e6843b0e4c89116534f89136a7b1914952e2693769aef66a2ca346d0e9dc3d"
+    },
+    {
+      "path": "archive/pdf/1984-02/restoration/12-1984-02-batch-02/browser-check.js",
+      "bytes": 3816,
+      "sha256": "efd5c75b350266963ab50b06d095cf971377c98fea541381992705309da50a6d"
+    },
+    {
+      "path": "archive/pdf/1984-02/restoration/12-1984-02-batch-03/browser-check.js",
+      "bytes": 3829,
+      "sha256": "bc40ef371bbf803c464d8a5359e2d810f6dfd3fc0ba3a47743ee97e1fdb09451"
+    },
+    {
+      "path": "archive/pdf/1984-02/restoration/12-1984-02-batch-04/browser-check.js",
+      "bytes": 3812,
+      "sha256": "5933045f61f02d6f1a849c32e60929a3b3979e162aaeb7cd53f8c72008268996"
+    },
+    {
+      "path": "archive/pdf/1984-02/restoration/12-1984-02-batch-05/browser-check.js",
+      "bytes": 3817,
+      "sha256": "2c972f99823fcbe95ac79ab165ea68629b1191295508507340bc6618faffb218"
+    },
+    {
+      "path": "archive/pdf/1984-02/restoration/12-1984-02-batch-06/browser-check.js",
+      "bytes": 3810,
+      "sha256": "3f4a980ec5f02bbf03de5656200ae3cd36e292351a8acbd797224c5e12bdb509"
+    },
+    {
+      "path": "archive/pdf/1984-02/restoration/12-1984-02-batch-07/browser-check.js",
+      "bytes": 3815,
+      "sha256": "1bdc1d26a44c0e71d88ef9770a6c3f870cae355995f38253fd442e74e2866662"
+    },
+    {
+      "path": "archive/pdf/1984-02/restoration/12-1984-02-batch-08/browser-check.js",
+      "bytes": 3574,
+      "sha256": "d9923a463327d21ab6e028635a6e9d0cb5c16da2f5f4c58eeea83ba2f1b0101f"
+    },
+    {
+      "path": "archive/pdf/1984-02/restoration/12-1984-02-batch-09/browser-check.js",
+      "bytes": 3871,
+      "sha256": "278a2ba7cad3886554d2f959db95312bd84b22a1c9e4cb925dd52c2d1e0f3e6f"
+    },
+    {
+      "path": "archive/pdf/1984-02/restoration/12-1984-02-batch-10/browser-check.js",
+      "bytes": 3872,
+      "sha256": "99d7f20ce4394bc5d4a735a46572b1dbfe59e5bf85a1b07e129af5eea44f81bb"
+    },
+    {
+      "path": "archive/pdf/1984-02/restoration/12-1984-02-batch-11/browser-check.js",
+      "bytes": 3796,
+      "sha256": "3411b0d287b95f583fa6b115c25a60809a4277bc6684f9e261b41bd3e9fb1a3f"
+    },
+    {
+      "path": "archive/pdf/1984-02/restoration/12-1984-02-batch-12/browser-check.js",
+      "bytes": 3787,
+      "sha256": "610221fe18a07ea0148121f127d44aba8a7868abe8ff6e542d4fecba452cfa58"
+    },
+    {
+      "path": "archive/pdf/1984-02/restoration/12-1984-02-batch-13/browser-check.js",
+      "bytes": 3885,
+      "sha256": "c2368af712e5bca4e6c6fe32fcc6f2ed65fe7645b57db52521861685592600c3"
+    },
+    {
+      "path": "archive/pdf/1984-02/restoration/12-1984-02-batch-13/prepare_browser.py",
+      "bytes": 1586,
+      "sha256": "d03b9e9d3063d988703a4d27b322a17bec708ff49c6bc1c4e03e47f5ea53d6c5"
+    },
+    {
+      "path": "archive/pdf/1984-02/restoration/12-1984-02-batch-14/browser-check.js",
+      "bytes": 3807,
+      "sha256": "3ef101a97f45f69734241e6ec9f1a8c4b38d73753fc3404efaaabdab6b2a11c1"
+    },
+    {
+      "path": "archive/pdf/1984-02/restoration/12-1984-02-batch-14/prepare_browser.py",
+      "bytes": 1477,
+      "sha256": "b3eedceb63db22b431bb97ee241e047d6c5bd82a8c027c5d704cf6ca5649e472"
+    },
+    {
+      "path": "archive/pdf/1984-02/restoration/12-1984-02-batch-15/browser-check.js",
+      "bytes": 3849,
+      "sha256": "f1ba34854867b591b8a340cbc7804b05b7077a6d53779d95fbd4128d927db308"
+    },
+    {
+      "path": "archive/pdf/1984-02/restoration/12-1984-02-batch-15/prepare_browser.py",
+      "bytes": 1770,
+      "sha256": "3e9c5a317f862b431d1a6e12cf120c81c9a8c6205bcb851469f9ca6403b6572e"
+    },
+    {
+      "path": "archive/pdf/1984-02/restoration/12-1984-02-batch-16/browser-check.js",
+      "bytes": 3849,
+      "sha256": "8a12471f9dc6bf8f22cb90e2be87372f763994fb9bb836ab4a896b2cfabd95a6"
+    },
+    {
+      "path": "archive/pdf/1984-02/restoration/12-1984-02-batch-16/signals-browser-check.js",
+      "bytes": 1005,
+      "sha256": "5d51825c4827db0a531147c0d9948f77565f033ad9b390304e413ba338c2e0e7"
+    },
+    {
+      "path": "archive/pdf/1984-02/restoration/12-1984-02-batch-17/browser-check.js",
+      "bytes": 3863,
+      "sha256": "0d7a016969bfb4e4521a159b15bc654b703b3f256fed533319c802cd86c0e3ec"
+    },
+    {
+      "path": "archive/pdf/1984-02/restoration/12-1984-02-batch-18/browser-check.js",
+      "bytes": 3854,
+      "sha256": "c22d7fff91827bc78070ad3e22dcc4b5c9feaf2eadb75b8bf42f675bf477abf7"
+    },
+    {
+      "path": "archive/pdf/1984-02/restoration/12-1984-02-batch-19/browser-check.js",
+      "bytes": 3928,
+      "sha256": "3be4ae02c637714edf8e38b2dc2fab246c02dd20c18d77a3a3b8b9a84b3726ab"
+    },
+    {
+      "path": "archive/pdf/1984-02/restoration/12-1984-02-batch-20/browser-check.js",
+      "bytes": 3828,
+      "sha256": "c3c1a42dc4b80ff7e367261c75abfdea072bb81cf5725e34d69551a9c4a42249"
+    },
+    {
+      "path": "archive/pdf/1984-02/restoration/12-1984-02-batch-21/browser-check.js",
+      "bytes": 3843,
+      "sha256": "747c73478a016025d19c13e9800e381d72c8fdb62d12de434243bb9d528b6527"
+    },
+    {
+      "path": "archive/pdf/1984-02/restoration/12-1984-02-batch-22/browser-check.js",
+      "bytes": 4420,
+      "sha256": "769bf0d0f56bab9beaa410dbf02b7e6f580ceaed25cac7eca273398fde21fdac"
+    },
+    {
+      "path": "archive/pdf/1984-02/restoration/12-1984-02-batch-22/prepare_browser.py",
+      "bytes": 2039,
+      "sha256": "7a60344432da00cc9208f2e9b0ce9e699cafea15ae451d300d9750b8772667d2"
+    },
+    {
+      "path": "archive/pdf/1984-02/restoration/12-1984-02-batch-23/browser-check.js",
+      "bytes": 4552,
+      "sha256": "4fe23c5e93adb902ae98cef2a89d24c2212caa1f831fc7ce245b27c7b6a9fd67"
+    },
+    {
+      "path": "archive/pdf/1984-02/restoration/12-1984-02-batch-23/prepare_browser.py",
+      "bytes": 1875,
+      "sha256": "9ff84c5177eb446fa2758c4b69294a145769d1e8ac74ec3d1c755d588c034649"
+    },
+    {
+      "path": "archive/pdf/1984-02/restoration/12-1984-02-batch-24/browser-check.js",
+      "bytes": 5628,
+      "sha256": "62efb28a3597dedfa6827cd5205240394b14d505e1de0e6e5b1bd45ec1b6590c"
+    },
+    {
+      "path": "archive/pdf/1984-02/restoration/12-1984-02-batch-24/prepare_browser.py",
+      "bytes": 3150,
+      "sha256": "8e22830cc1e43ffe017b1a496eb0d655645d88ffb62dc97b68880e5cda7d26cc"
+    },
+    {
+      "path": "archive/pdf/1984-02/restoration/12-1984-02-closeout/browser-articles.js",
+      "bytes": 3380,
+      "sha256": "f174743154dcb68f62b171bd4d49856f2e339a7bbee2f1312abcecb3fa4ac939"
+    },
+    {
+      "path": "archive/pdf/1984-02/restoration/12-1984-02-closeout/browser-final.js",
+      "bytes": 1405,
+      "sha256": "c1ae7c5be5ac3e5fd29d988d45e19c43667d43f1c9c3e6c654e0cef541ab1216"
+    },
+    {
+      "path": "archive/pdf/1984-02/restoration/12-1984-02-closeout/browser-interactions-initial.js",
+      "bytes": 7172,
+      "sha256": "3315852e01ea535ac9c4a06e5368eb6334d2ecad81b5f4e0c347b7bfbe7615f3"
+    },
+    {
+      "path": "archive/pdf/1984-02/restoration/12-1984-02-closeout/browser-interactions.js",
+      "bytes": 5645,
+      "sha256": "58fd566e72a003d69da36061c864efefdbd7c394fb959ffeefdecd52c6825cd0"
+    },
+    {
+      "path": "archive/pdf/1984-02/restoration/12-1984-02-feature-assemble/browser-check.js",
+      "bytes": 4525,
+      "sha256": "95b0812ca39896a2d1fbb56b97cdde9ab16ff5800cdcfdd7cd6a36d2e4273687"
+    },
+    {
+      "path": "archive/pdf/1984-02/restoration/12-1984-02-microtext-assemble/browser-check.js",
+      "bytes": 3888,
+      "sha256": "058c9f2a9d4d2fea94e3c52c875eae9170b1a4b730fd14969666d8d09364ab62"
+    },
+    {
+      "path": "archive/pdf/1984-02/restoration/12-1984-02-news-assemble/browser-check.js",
+      "bytes": 4405,
+      "sha256": "f764d2270a157788da81395a7067ef4393c65101058dd3c5bec9c2170acf4378"
+    },
+    {
+      "path": "archive/pdf/1984-02/restoration/12-1984-02-news-assemble/check_mobile.js",
+      "bytes": 691,
+      "sha256": "f53813adb08da0ac652ae00f7b8213dc6692fab623d66493e5759455b502abd6"
+    },
+    {
+      "path": "archive/pdf/1984-02/restoration/12-1984-02-news-assemble/check_mobile_overflow.js",
+      "bytes": 431,
+      "sha256": "f0cf5a31266e9970f34c448c3c7170139ba6fc7c58acc335cc8f2fd8e7e7f5f9"
+    },
+    {
+      "path": "archive/pdf/1984-02/restoration/12-1984-02-news-assemble/check_review.js",
+      "bytes": 299,
+      "sha256": "a3d455acc70eb30d36486eed36d10c8bef7fbe8d37d58e3c02e874bfe5ff6a91"
+    },
+    {
+      "path": "archive/pdf/1984-02/restoration/12-1984-02-news-assemble/prepare_browser.py",
+      "bytes": 1788,
+      "sha256": "768dae772da424af793f9d83c8e8ba07a10a3e74f5d5bfc1e6ca96bf44a41e62"
+    },
+    {
+      "path": "archive/pdf/1984-02/restoration/12-1984-02-systems-assemble/browser-check.js",
+      "bytes": 4472,
+      "sha256": "85a3dc18dad82f0f5b776aec5f6e960b1b4009b31669657f8a882482a145d511"
+    },
+    {
+      "path": "archive/pdf/1984-02/restoration/12-1984-02-systems-assemble/prepare_browser.py",
+      "bytes": 1992,
+      "sha256": "cdf591933a0c34627cec30d0e54c2d55c01abae3ac0baeb36100d4e057188e41"
+    },
+    {
+      "path": "archive/pdf/shared/evidence/reader-integration-2026-11-03/browser-check.js",
+      "bytes": 4558,
+      "sha256": "ab632838ef43bbaba87fb4f932a77b4f969eb77714ac317ff631e8049d140efd"
+    },
+    {
+      "path": "archive/pdf/shared/evidence/reader-integration-2026-11-03/browser-hosting.js",
+      "bytes": 2246,
+      "sha256": "aef6c91fecd56c50f2974bd028e5c576078013e7046f6774044d62c600eb16cf"
+    },
+    {
+      "path": "archive/pdf/shared/restoration/12-catalog-reconcile/browser.js",
+      "bytes": 4340,
+      "sha256": "8c124e6e4c41e9fa4e69cbae5d4a93b59bd0ef0103b36687354b3f1886e40f7f"
+    },
+    {
+      "path": "archive/scans/1984-11/evidence/reading-room-pilot-r47-2026-11-16/check-native-copies.py",
+      "bytes": 2890,
+      "sha256": "5a68adaa2b17f021ffe3ff765fdbb04ed3593bf4aedf72ef7c1724ef50103286"
+    },
+    {
+      "path": "archive/scans/1984-11/evidence/reading-room-pilot-r47-2026-11-16/save-receipt.py",
+      "bytes": 4685,
+      "sha256": "cb6908dab62ec6663ca412bd8097fc82db05512d1e3b244b3c7fee9792bdd397"
+    },
+    {
+      "path": "archive/scans/1984-11/evidence/reading-room-pilot-r50-2026-11-16/check-build.py",
+      "bytes": 3470,
+      "sha256": "2cb9400d01a6d814bb3e6f1ab920e80b79544521e5c6c4bbb1548c3ba919d317"
+    },
+    {
+      "path": "archive/scans/1984-11/evidence/reading-room-pilot-r50-2026-11-16/seal-build.py",
+      "bytes": 4952,
+      "sha256": "0b2d9c5f75f5344731cac9baae813f9e5d4ce2c40464a3d4636c6a1f7e9492ef"
+    },
+    {
+      "path": "archive/scans/1984-11/evidence/reading-room-pilot-r52-2026-11-16/browser-check.py",
+      "bytes": 2143,
+      "sha256": "e673a29f93ebe631ac6ecdbce413fad985180f28a1d099b79452376586ced6b5"
+    },
+    {
+      "path": "archive/scans/1984-11/evidence/reading-room-pilot-r52-2026-11-16/check-build.py",
+      "bytes": 3476,
+      "sha256": "8c76f6788ed58bede8ae673e3300d4e7ee4a9ece356d7dd6199e1145b5acd3d4"
+    },
+    {
+      "path": "archive/scans/1984-11/evidence/reading-room-pilot-r52-2026-11-16/seal-build.py",
+      "bytes": 4745,
+      "sha256": "21a451b866a5044391b0badba86f022501b3e4f1a414324570a24da17a887cfb"
+    }
+  ],
+  "removed_scripts_outside_directory_count": 115,
+  "removed_scripts_outside_directory_allocated_bytes": 675840,
+  "verification": {
+    "rebuilt_article_manifests": {
+      "pdf/1983-11/0012": "0682c4c6abda2ce75c4ef780a922a65bd9ea8ab7a77922d1dab7cc3b56c649fb",
+      "pdf/1984-02/0006": "6252fc7676bb71647040520565843d6a56da3e590e02fcc28802feee91a61c7d",
+      "scans/1984-11/0032": "e31978306f183f408f2affd33872634120968bc43c53c1cab4f0eef654850a8f",
+      "scans/1984-11/0034": "08e4a299e36c9e15386d372872d58fe50747709f33f0d0557ece9c8cec6cb942"
+    },
+    "method": "Rebuilt each article in a fresh working directory with native_page_store.rebuild after retirement and verified its accepted native manifest.",
+    "layout_check": "All 1,206 aliases resolve to their mapped destinations. The 516 absent PDF preservation targets reported by the preceding audit still fail the repository-wide check."
+  }
+}

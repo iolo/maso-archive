@@ -312,7 +312,7 @@ make check-volunteer-reading-room PYTHON=.venv/bin/python
 The exporter requires a fresh output data directory; see the fresh-output and
 resume instructions below. The generated collection occupies about 54 GB.
 Input selection: `metadata/catalog/reading-room-volunteer.json`.
-Build and deployment evidence: `archive/operations/reading-room-deploy/deployment-2026-11-08/`.
+The [November 8 deployment receipt](../metadata/catalog/reading-room-cloudflare-2026-11-08.json) records the hosted checks.
 The complete inventory, package projections, CD associations and download checks
 pass. Validation also passed 78 reader Python tests (81 run, three existing skips), three
 TOC migration tests, 26 frontend tests, nine Worker tests, TypeScript and production

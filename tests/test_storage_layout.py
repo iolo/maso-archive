@@ -96,6 +96,49 @@ class StorageTests(unittest.TestCase):
             self.assertEqual((root/'private/pdf-restoration/14-1984-09/batch-1/correction.txt').read_bytes(),
                              b'\xed\x95\x9c\xea\xb8\x80\n')
 
+    def test_reader_review_aliases_upgrade_only_the_retired_targets(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            self.fixture(root)
+            old_review = root/'private/reading-room-restored-review-2026-10-08'
+            old_review.mkdir()
+            self.migrate(root)
+            rows = json.loads((root/storage.MANIFEST).read_text())['moves']
+            for old, previous in storage.OLD_READER_EVIDENCE.items():
+                link = root/'archive/legacy-paths'/old
+                self.assertEqual(link.resolve(), root/'work/validation'/Path(old).name)
+                for child in link.iterdir():
+                    child.unlink()
+                link.resolve().rmdir()
+                link.unlink()
+                link.symlink_to(root/previous)
+            storage.install_compatibility(root, rows)
+            self.assertEqual(storage.verify(root)['compatibility'], 'verified')
+            (root/'output/playwright/review.txt').write_text('new review')
+            self.assertTrue((root/'work/validation/playwright/review.txt').is_file())
+            link = root/'archive/legacy-paths/output/playwright'
+            link.unlink()
+            link.symlink_to(root/'unrelated')
+            with self.assertRaisesRegex(ValueError, 'Conflicting compatibility link'):
+                storage.install_compatibility(root, rows)
+
+    def test_private_deployment_state_has_no_archive_alias(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            self.fixture(root)
+            old = root/'private/reading-room-deploy'
+            old.mkdir(mode=0o700)
+            (old/'share-token').write_bytes(b'fixture')
+            (old/'share-token').chmod(0o600)
+            self.migrate(root)
+            token = root/'tools/reading_room/.deploy/share-token'
+            self.assertEqual(token.read_bytes(), b'fixture')
+            self.assertEqual(token.stat().st_mode & 0o777, 0o600)
+            self.assertFalse((root/'archive/operations').exists())
+            self.assertFalse(old.is_symlink())
+            self.assertFalse(old.exists())
+            self.assertEqual(storage.verify(root)['compatibility'], 'verified')
+
     def test_conflicts_and_cross_tree_links_are_rejected_before_moves(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

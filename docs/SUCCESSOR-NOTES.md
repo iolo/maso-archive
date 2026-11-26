@@ -107,8 +107,7 @@ No new OCR, source correction or human acceptance is claimed. The owner
 subsequently requested Cloudflare deployment with a new random share token.
 That deployment is live; old links are revoked. Retrieve the current private URL
 with `.venv/bin/python tools/reading_room/deploy_cloudflare.py --show-link`.
-The deployment record is under
-`archive/operations/reading-room-deploy/deployment-2026-11-03/`.
+The [November 3 deployment receipt](../metadata/catalog/reading-room-cloudflare-2026-11-03.json) records the release.
 
 ## Latest restoration closeout
 

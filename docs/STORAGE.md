@@ -72,7 +72,6 @@ archive/
   covers/                  cover inventories and retained derivatives
   toolchains/ocr/           exact OCR runtime used by restoration recipes
   experiments/             retained OCR experiments
-  operations/              private deployment state and credentials
   migrations/              move journal, original code snapshot and checks
   legacy-paths/            compatibility links and older-script destinations
 work/
@@ -205,6 +204,29 @@ verification export stays outside the archive. Missing repeats are expected.
 Earlier correction/configuration variants and other unique evidence remain.
 The cleanup receipt is `metadata/catalog/storage-cleanup-2026-10-28.json`.
 
+### Retirement of sample reader QA — 2026-11-26
+
+The top-level `archive/evidence/` tree was retired. Its 552 files documented
+sample reader runs, including screenshots, test notes, downloaded article
+copies and the October 8 reading-room validation. Another 115 one-off scripts
+prepared, ran or sealed old PDF and scan previews. The dated receipts and
+historical file inventories still identify their original artifacts. Replaying
+those browser sessions from the removed files is outside the restoration
+contract. For new reader QA, write disposable output to `work/validation/`.
+Record a source correction or editorial decision with its article or volume.
+Both former review locations now resolve through their compatibility links
+into `work/validation/`. [Retirement receipt](../metadata/catalog/storage-cleanup-reader-evidence-2026-11-26.json)
+
+Other sample reader material found during this pass:
+
+| Location | Finding |
+| --- | --- |
+| `archive/migrations/build-cleanup/2026-10-14/` | 246 MiB for the compact preview collection, including 16 dated or named reading-room snapshot descriptors. The documented `restore-retired` command still uses its script and shared blobs. Retiring the collection would also retire that recovery feature. |
+| `archive/scans/1984-11/evidence/reading-room-pilot*/browser/` | Four browser folders use 3.27 MiB. The November scan cutover explicitly records 19 captures. The synthetic note exports and browser configuration accompany those captures. [Scan cutover receipt](../metadata/catalog/scan-restoration/storage-migration/1984-11/media-cutover.json) |
+| `archive/pdf/shared/evidence/reader-integration-2026-10-22/` and its November 3 counterpart | The two runs retain about 0.41 MiB of checks and logs, including a 60 KiB October browser-download folder with sample text, a listing and an exported test note. |
+| `archive/pdf/1984-09/evidence/reader-integration-2026-10-16/` and the October 1984 volume’s October 19 integration run | The two directories use 2.64 MiB. Their browser logs are candidates for retirement. Eight screenshots are explicitly identified by the [September](../metadata/catalog/pdf-restoration/storage-migration/1984-09/checkpoint-disposition.json) and [October](../metadata/catalog/pdf-restoration/storage-migration/1984-10/checkpoint-disposition.json) volume records. |
+| Repository-root `.playwright-cli/` | Outside the archive, 655 session snapshots and console logs use 14.02 MiB. Fifteen separate exports include `toc-human-decisions.json`, which needs its own retention decision. |
+
 ## Successive restoration
 
 Use this sequence for October 1984 and subsequent issues:
@@ -304,6 +326,13 @@ it retains the original source/snapshot checks and overwrite refusal. Restore
 the volunteer reader first if a retired snapshot depends on it.
 
 ## Reading-room deployment outputs
+
+On November 26 the local `archive/operations/` directory and its
+`private/reading-room-deploy` alias were retired. The credentials and existing
+share token now live under `tools/reading_room/.deploy/` (directory mode
+`0700`, files `0600`). The November 3, 8 and 25 run directories and their
+one-off scripts were removed. Dated deployment receipts remain under
+`metadata/catalog/`. [Deployment and share-link recovery](DEPLOY-READING-ROOM.md)
 
 Reading-room builds and release snapshots are generated web deployment artifacts.
 They belong in `dist/`, with optional named snapshots and their JSON hash receipts

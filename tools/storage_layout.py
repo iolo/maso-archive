@@ -24,6 +24,10 @@ PDF_VALIDATION_REPEATS = frozenset({
     'pilot-repeat', '6a-matchsticks-repeat', '6b-turbo-pascal-repeat',
     '6c-basic-column-repeat', '7-cd-comparison-repeat', '10-batch-repeat',
 })
+OLD_READER_EVIDENCE = {
+    'output/playwright': 'archive/evidence/playwright',
+    'private/reading-room-restored-review-2026-10-08': 'archive/evidence/reading-room-restored-review-2026-10-08',
+}
 
 
 def pdf_issue(name):
@@ -54,8 +58,10 @@ def destination(relative):
     if name == 'pdf-restoration' and not tail:
         # This historical container spans several canonical issue directories.
         return str(path)
-    if parent == 'output':
-        base = f'archive/evidence/{name}'
+    if f'{parent}/{name}' in OLD_READER_EVIDENCE:
+        base = f'work/validation/{name}'
+    elif parent == 'output':
+        base = f'archive/migrations/unclassified/output/{name}'
     elif name == 'pdf-restoration' and tail:
         item, *tail = tail
         issue = pdf_issue(item)
@@ -101,8 +107,8 @@ def destination(relative):
         base = f'archive/covers/evidence/{name}'
     elif name == 'ocr-qwen3-vl':
         base = 'archive/experiments/ocr-qwen3-vl'
-    elif name == 'reading-room-deploy':
-        base = 'archive/operations/reading-room-deploy'
+    elif parent == 'private' and name == 'reading-room-deploy':
+        base = 'tools/reading_room/.deploy'
     elif name == 'preservation':
         base = 'archive/preservation'
     elif name == 'build-cleanup' or name.startswith('documentation-'):
@@ -110,7 +116,7 @@ def destination(relative):
     elif name.endswith('.md'):
         base = f'archive/plans/{name}'
     else:
-        base = f'archive/evidence/{name}'
+        base = f'archive/migrations/unclassified/{parent}/{name}'
     return str(PurePosixPath(base, *tail))
 
 
@@ -190,7 +196,19 @@ def install_compatibility(root, rows):
         old, new = row['from'], row['to']
         if old == 'data':
             continue
-        _link(legacy / old, root / new)
+        link = legacy / old
+        previous = OLD_READER_EVIDENCE.get(old)
+        if previous and new == destination(old):
+            # An empty work tree must accept new files through the old path.
+            (root / new).mkdir(parents=True, exist_ok=True)
+            # Older installations can still have the October archive target.
+            # Replace only that exact symlink, leaving other conflicts visible.
+            if link.is_symlink() and link.resolve() == root / previous:
+                with tempfile.TemporaryDirectory(dir=link.parent) as tmp:
+                    staged = Path(tmp) / 'link'
+                    staged.symlink_to(os.path.relpath(root / new, link.parent))
+                    staged.replace(link)
+        _link(link, root / new)
     for name in ('private', 'build', 'output'):
         (legacy / name).mkdir(parents=True, exist_ok=True)
         old = root / name
@@ -280,6 +298,8 @@ def migrate(root=ROOT):
                                       mode=after.st_mode, bytes=after.st_size, mtime_ns=after.st_mtime_ns)) + '\n')
             log.flush()
             os.fsync(log.fileno())
+    # Relocate legacy deployment state without exposing it through an archive alias.
+    rows = [r for r in rows if r['to'] != 'tools/reading_room/.deploy']
     manifest = dict(schema_version=1, date='2026-10-16', source_git_commit=source_head,
                     policy='Retained bytes and logical paths in historical evidence are unchanged. Old root names are compatibility links; use canonical destinations for new work.',
                     moves=[{k: row[k] for k in ('from', 'to')} for row in rows])

@@ -16,8 +16,10 @@ their own right.
 
 ### Durable storage and recovery
 
-`archive/` is the final preservation output for CD, PDF and scan restorations.
-Apply the same test to every file, including JSON and text. If the project's
+`archive/` holds the preservation output for CD, PDF and scan restorations.
+This plan defines the storage contract for PDFs and scans. A unified contract
+for CD restoration is a separate planning task.
+For PDFs and scans, apply the same test to every file, including JSON and text. If the project's
 tools can generate its contents from the other archived records, with the
 donor media unavailable and without repeating restoration work, generate it
 under `work/`. Preserve what that generation needs, including source
@@ -62,6 +64,17 @@ view can move to disposable work even when its original pixels cannot be
 regenerated. Record that decision against the historical file identity.
 Generate migration worksheets under `work/`.
 
+For a PDF or scan restoration pilot, preserve the pilot as a named historical
+revision. Connect its original article identity, manifest, OCR observations,
+corrections, review findings and unresolved readings to the surviving records.
+The November 1983 PDF pilot for article 0012, 숨겨진 미로, records uncertainty
+about code lines 550 and 560. The November 1984 scan editorial on printed
+page 17 has an R01 review and an independent 29-file rebuild result. Those
+records explain what reviewers could establish at the time. When a pilot
+fed the accepted volume, verify the selected article from an empty work
+directory and check that the pilot's evidence can still be located before
+retiring repeated exports or generated crops.
+
 For example, `zip-members.json` listed each retired article ZIP and its
 members so the migration could check them against the loose files. The
 volume's historical container inventory and the article's original manifest
@@ -79,6 +92,103 @@ PYTHONPATH=.:src python3 -m tools.pdf_restore.legacy_zip_receipts pdf 1995-07 00
 The command prints the file it writes under `work/`. Use `scans` for a
 migrated scan volume. Omit the article number to regenerate the whole
 volume's worksheets.
+
+### November 26 live archive storage audit
+
+The working tree at `19cef637` held **132.29 GiB** under `archive/`.
+Regular files accounted for 131.65 GiB of allocated blocks and 128.52 GiB
+of logical contents. Directories and symlinks accounted for the remaining
+0.65 GiB. Across 1,251,664 regular-file paths, 1,249,643 distinct inodes
+held the data.
+
+| Archive area | Allocated regular-file GiB | Extra GiB in identical files within the area |
+| --- | ---: | ---: |
+| PDF, including shared dependencies | 54.49 | 7.40 |
+| Scans, including covers and inserts | 54.45 | 2.75 |
+| CD1 | 15.26 | 6.09 |
+| TOC | 3.40 | 0.15 |
+| CD3 | 1.53 | 0.53 |
+| CD2 | 0.98 | 0.13 |
+| All other top-level areas combined | 1.52 | 0.21 |
+
+The census used `lstat` without following symlinks, counted each device/inode
+once, and used 512-byte `st_blocks` units. It hashed all 1,213,292 inodes
+whose file length occurred more than once, with SHA-256 and no minimum size.
+Keeping one copy per digest accounts for **17.37 GiB** of extra allocated
+blocks across 228,936 groups, including 0.11 GiB of additional overlap
+between areas. Extra copies contain 15.67 GiB of logical data. These figures
+measure whole-file equality. Retiring a path also requires preserving its
+historical identity and resolving its consumers.
+
+**Reference pages and selections.** All 6,615 ordered PDF PNGs matched their
+current page maps by length and SHA-256. All 21 maps, recipes and independent
+rebuild receipts matched their pins. The dated PDF directories now use
+**52.63 GiB** of allocated regular-file space on the same basis as the
+103.88 GiB first-cutover measurement below. PDF pages account for 20.03 GiB.
+Across 24 scan intakes, all 6,070 source JPEGs matched their manifests,
+including 96 cover faces and 12 extras. The only additional PNGs in these
+two collections were the 11 PDF and 19 scan review captures. Both collections
+had zero loose ZIP files. All 23 selected scan recipes, selections, closeouts
+and materialized volume manifests matched their catalog hashes. February
+1984 is the additional scan intake. Full package rebuild results come from
+the [November 26 cold reader build](metadata/catalog/reading-room-volunteer-2026-11-26-local.json).
+
+**Where to recover archive space.**
+
+1. **PDF corrections are the largest exact-copy class.** Groups containing
+   a `corrections.json` account for **4.54 GiB** of the PDF overlap. For
+   example, the March 1985 article 0002 and its batch-36 rebuild carry the
+   same 89,962,108-byte correction record. The January 1988 article 0002
+   and its batch-54 rebuild have 115,110,324-byte records with different
+   segment-manifest pins. Preserve both revisions in that case. Match by
+   digest and retain the original paths used by accepted and negative checks.
+2. **March and November 1984 scan history still carries repeated metadata.**
+   Their `evidence/storage-migration/` trees occupy 2.58 GiB including directory
+   blocks. Within them, 31,204 file inodes totaling **1.70 GiB** match a file
+   elsewhere under `archive/scans/`. The historical image and ZIP worksheet
+   resolvers still read the migration inventories and bindings. Qualify a
+   replacement for those lookups before retiring duplicate payloads.
+3. **The TOC has a separate source dependency.** Its 240 main OCR input PNGs
+   occupy 2.93 GiB. For 29, a donated TOC JPEG matched an archived scan page.
+   Reapplying the saved image settings to those archived JPEGs reproduced
+   all 29 PNGs byte for byte (0.56 GiB) without running OCR. The other 211
+   originals, totaling 0.89 GiB, had no byte-identical loose file in the
+   archive. Bind or preserve their source images and verify replay before
+   counting further savings. Keep the OCR outputs and human reviews.
+
+**Consistency gaps.** `make check-storage` fails. Of its 1,206 mapped
+destinations, 683 exist, seven point to absent disposable outputs, and 516
+point to absent PDF archive paths. All 515 dated paths occur in their
+historical file inventories. The remaining path is the shared batch cache
+now generated under `work/`. The checker needs to verify recorded
+dispositions and current replacements while continuing to flag missing
+preservation inputs. [Move map](metadata/storage-layout.json) ·
+[Layout checker](tools/storage_layout.py)
+
+The plan identifies `reference/storage.json` as the common selection entry.
+All 21 PDFs and two selected scans provide it. The scan catalog selects
+20 other volumes through `packages/issue/` and December 1983 through
+`packages/issue-r18/`. Also, 22 of 24 scan intake READMEs still send
+volunteers to absent local contact sheets. Point those guides to the intake
+view generator and give both collections a common selection lookup.
+[Scan selections](metadata/catalog/reading-room-jpeg-volumes.json) ·
+[Intake view generator](tools/pdf_restore/intake_views.py)
+
+**Working space and publication.** Measured separately, `work/` used
+90.15 GiB and `dist/` used 128.96 GiB. A single inode-aware measurement
+of `archive/ work/ dist/` totaled **223.17 GiB**. The reader shared
+4,871 archived scan files (38.73 GiB) by hard link. In-place edits through
+those reader paths would modify the masters. The 815 scan `raw-ocr.zip`
+files in the reader represent 23.35 GiB of allocated file space and also
+appear in the working exports. They remain a publication-cutover item.
+The cold reader build also used the separate `covers/` and `tocs/` donor
+directories for its galleries. This audit checked local files and hashes.
+It did not repeat the cold build or verify a remote deployment or backup.
+
+After this census the November 26 cleanup removed the top-level reader QA tree,
+its obsolete preview scripts and the dated deployment runs. The existing share
+token and credentials moved outside the archive. [Reader QA cleanup](docs/STORAGE.md#retirement-of-sample-reader-qa--2026-11-26) ·
+[Deployment state](docs/STORAGE.md#reading-room-deployment-outputs)
 
 ### November 25–26 migration and verification
 

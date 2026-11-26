@@ -36,9 +36,6 @@ January 1987 contributes 41 articles, including 붓한자루 on page 69. [Deploy
 
 The November 8, 2026 deployment contained all 21 completed PDF passes and all
 three CDs: 4,170 records (784 PDF and 3,386 CD). March and July 1995 are included.
-The existing share token is retained and remains outside Git. Deployment and
-hosted verification evidence lives under
-`archive/operations/reading-room-deploy/deployment-2026-11-08/`.
 The upload verified 42,472 changed files and reused 232,143 unchanged files;
 no remote objects were deleted. The deployment receipt is
 `metadata/catalog/reading-room-cloudflare-2026-11-08.json`.
@@ -82,13 +79,14 @@ endpoint is `<account-id>.r2.cloudflarestorage.com`.
 See [R2 authentication](https://developers.cloudflare.com/r2/api/tokens/) and the
 [Worker upload API](https://developers.cloudflare.com/api/resources/workers/subresources/scripts/methods/update/).
 
-Keep credentials outside tracked files. For example, create a local file:
+Store deployment credentials and share-link state in `tools/reading_room/.deploy/`,
+beside the Python deployer. Git ignores the entire directory, including pending
+and previous tokens. From the repository root, prepare the local file.
 
 ```sh
-mkdir -p archive/operations/reading-room-deploy
-chmod 700 archive/operations/reading-room-deploy
-touch archive/operations/reading-room-deploy/credentials.env
-chmod 600 archive/operations/reading-room-deploy/credentials.env
+(umask 077 && mkdir -p tools/reading_room/.deploy && touch tools/reading_room/.deploy/credentials.env)
+chmod 700 tools/reading_room/.deploy
+chmod 600 tools/reading_room/.deploy/credentials.env
 ```
 
 Edit that file in your editor, replacing these placeholders:
@@ -103,10 +101,10 @@ export R2_SECRET_ACCESS_KEY='your-r2-secret-access-key'
 Load it into the current terminal:
 
 ```sh
-. archive/operations/reading-room-deploy/credentials.env
+. tools/reading_room/.deploy/credentials.env
 ```
 
-`archive/` is Git-ignored. Credentials are never sent to visitors,
+Credentials are never sent to visitors,
 embedded in the frontend, or stored as Worker bindings. Only the independently
 generated **share token** is installed as a Worker secret. Do not paste API keys
 into chat, commit them, or run the deployment with shell tracing (`set -x`).
@@ -198,8 +196,14 @@ After a successful deployment, obtain the link:
 
 This prints the real share URL. It is omitted from normal deployment logs.
 The random token is stored with mode `0600` in
-`archive/operations/reading-room-deploy/share-token` and is reused on later deployments.
-Back up that file privately if you want to deploy from another machine.
+`tools/reading_room/.deploy/share-token` and is reused on later deployments.
+For recovery or deployment from another machine, back up the credentials and
+current token privately. Keeping the same token preserves existing volunteer links.
+When restoring a backup from before the November 26 cleanup, recover
+`credentials.env` and `share-token` from its
+`archive/operations/reading-room-deploy/` directory into the new location
+before publishing. If the backup contains a pending token, follow the
+interrupted-publication procedure below.
 
 The bare Worker address returning **404 is expected**. Open the complete share
 link, including the token and the slash before `#/review`.
@@ -245,9 +249,9 @@ generating another link. Recover by adopting that token and redeploying:
 
 ```sh
 # First preserve the previous token if the share-token file exists:
-cp archive/operations/reading-room-deploy/share-token archive/operations/reading-room-deploy/share-token.previous
+cp tools/reading_room/.deploy/share-token tools/reading_room/.deploy/share-token.previous
 # If this was the first deployment, skip the cp command above.
-mv archive/operations/reading-room-deploy/share-token.pending archive/operations/reading-room-deploy/share-token
+mv tools/reading_room/.deploy/share-token.pending tools/reading_room/.deploy/share-token
 .venv/bin/python tools/reading_room/deploy_cloudflare.py --output "$reader" --apply --worker-only
 ```
 
