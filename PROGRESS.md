@@ -4391,7 +4391,7 @@ No reader rebuild or deployment.
   the unlocated-body notice, source/reading comparison, section links, partials,
   exact downloaded text/listing bytes, local note export, 360px mobile layout,
   all three CD routes, metadata search and nested static hosting/refresh.
-- Evidence: `archive/pdf/shared/evidence/reader-integration-2026-11-03/`.
+- The [November 3 build receipt](metadata/catalog/reading-room-volunteer-2026-11-03.json) survives the November 26 integration QA cleanup.
   Local review: `http://127.0.0.1:4189/#/review`. No OCR, source correction,
   human acceptance or deployment. PLAN-PDF collection delivery remains separate.
 
@@ -4411,8 +4411,8 @@ No reader rebuild or deployment.
   tests,TypeScript and production compilation pass. Browser review covers the
   new issue pages,scan/code/text access,review-note export and mobile layout.
 - Saved `reading-room-2026-10-22-all-restorations` with an independently checked
-  file/hash receipt. Evidence is under
-  `archive/pdf/shared/evidence/reader-integration-2026-10-22/`. Local preview:
+  file/hash receipt. The [October 22 build record](metadata/catalog/reading-room-volunteer-2026-10-22.json)
+  survives the November 26 retirement of the local QA files. Historical preview:
   `http://127.0.0.1:4189/#/review`. No deployment or new restoration/human acceptance.
 
 

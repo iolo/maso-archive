@@ -1,6 +1,6 @@
 # Reading room
 
-Storage: [what to preserve and where new work belongs](STORAGE.md). Historical paths remain available through compatibility links.
+For archive paths, disposable builds and recovery instructions, see the [storage guide](STORAGE.md).
 
 ## November 25 local volunteer build
 
@@ -382,7 +382,7 @@ it does not rerun OCR or private restoration/assembly adapters. Two explicit
 September 1984 title mappings retain original source titles alongside the current
 canonical TOC titles. Restoration packages are unchanged.
 
-Evidence and logs: `archive/pdf/shared/evidence/reader-integration-2026-11-03/`.
+The November 26 cleanup retired the local integration logs. [Reader retirement receipt](../metadata/catalog/storage-retirement-reader-previews-2026-11-26.json)
 The dated build receipt is
 [`metadata/catalog/reading-room-volunteer-2026-11-03.json`](../metadata/catalog/reading-room-volunteer-2026-11-03.json).
 Python checks report 77 passed and three existing skips (80 run); all 26 frontend
@@ -485,8 +485,7 @@ supports ordinary static hosting and hash navigation without route rewrites.
 Validation covers the full data inventory, ownership and reader projections,
 unchanged inherited files and exact new package copies; 13 focused Python tests,
 25 frontend tests, TypeScript/production compilation and browser review flows.
-Integration evidence, reproduction inputs and browser observations are retained
-under `archive/pdf/shared/evidence/reader-integration-2026-10-22/`.
+The [October 22 catalog receipt](../metadata/catalog/reading-room-volunteer-2026-10-22.json) records the integration result. The local sample QA files were retired on November 26.
 The generated intermediate `stages/` copy was removed during the owner's
 2026-10-28 cleanup. New intermediate exports default to
 `work/reading-room/volunteer-stages/` and are disposable.
@@ -979,44 +978,25 @@ the private content without a separate decision about access and rights.
 
 Twenty obsolete preview/test directories were retired, reclaiming about **108 GiB**.
 `build/` decreased from approximately 251 GiB to **143 GiB**. The removed groups
-were nine incremental June previews (the completed June reader remains), the
+were nine incremental June previews (the October pass kept the completed June reader), the
 repeated PDF pilot, three TOC validation readers, three cover-reader trials,
 three demo/nested builds, and the fallback cover-thumbnail cache.
 
-The current volunteer reader, July rebuild baseline, completed issue readers,
-CD references, canonical TOCs, prepared CD packages, and PDF restoration outputs
-remain in place. Other historical outputs with unresolved dependencies were
-kept. This was a conservative cleanup, not a claim that every remaining build
-is necessary to serve the site.
+The October audit hashed 886,430 removed regular files and preserved
+descriptors for 20 builds. Its checks covered the July baseline, 37 August
+package inputs and eight retained manifests. On November 26 the archive
+retired the 16 named reader previews and then the three TOC validation snapshots,
+along with their exclusive blobs. The compact report
+retains the original per-build hashes and byte totals. The retirement receipt
+identifies the original report and its compact replacement.
 
-The private cleanup record is `archive/migrations/build-cleanup/2026-10-14/report.json`.
-It lists every removed directory, byte totals, retained-file hashes and snapshot
-hashes. All 886,430 removed regular files were hashed; unique bytes were copied
-and checked, and identical retained copies were verified before deletion.
-Compressed inventories preserve file locations, modes, timestamps and symlinks.
-The archive (unique files plus indexes and logs) occupies about **246 MiB**.
-
-To restore one historical preview at its original path:
+The cover-thumbnail fallback is the sole surviving snapshot. Its verified output goes under
+`work/validation/retired-previews/cover-thumbnails-fallback/`.
 
 ```sh
-python3 -m tools.storage_layout restore-retired reading-room-qwen-june-through-car
+python3 -m tools.storage_layout restore-retired cover-thumbnails-fallback
 ```
 
-Restoration refuses an existing destination or changed source bytes. It requires
-free space for the full restored copy. Historical staging scripts or old preview
-URLs that refer to removed directories require restoration first. The synthetic
-demo can instead be regenerated with `make demo-reading-room`.
-
-**The compact archive is not an independent backup.** Duplicate bytes are read
-from retained `reading-room`, `reading-room-pdf-pilot`,
-`reading-room-qwen-june-complete`, `reading-room-routed-july-complete`, and
-`reading-room-volunteer` data trees; exact source paths are in the inventories.
-Keep those files unchanged along with the cleanup archive if exact historical
-restoration is required. Both the archive and generated readers are Git-ignored.
-
-Post-cleanup validation passed: the complete volunteer reader still has all
-3,643 article records; the July baseline passes its full integrity check; all
-37 August input packages validate; and eight retained manifests are unchanged.
-Four cleanup tests covered lossless file/symlink restoration and rejection of
-changed candidates, restore sources, and snapshot inventories. The logs and
-validation records are beside the cleanup report.
+For a new synthetic reader demo, use `make demo-reading-room`.
+[Reader retirement receipt](../metadata/catalog/storage-retirement-reader-previews-2026-11-26.json) ·
+[TOC snapshot retirement receipt](../metadata/catalog/storage-retirement-toc-snapshots-2026-11-26.json)

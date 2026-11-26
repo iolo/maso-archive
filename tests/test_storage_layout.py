@@ -139,6 +139,27 @@ class StorageTests(unittest.TestCase):
             self.assertFalse(old.exists())
             self.assertEqual(storage.verify(root)['compatibility'], 'verified')
 
+    def test_compat_removes_only_the_recorded_retired_alias(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            self.fixture(root)
+            self.migrate(root)
+            manifest = json.loads((root/storage.MANIFEST).read_text())
+            row = next(r for r in manifest['moves'] if r['from'] == 'build/reading-room-volunteer')
+            manifest['moves'].remove(row)
+            manifest['retired_aliases'] = [row]
+            (root/storage.MANIFEST).write_text(json.dumps(manifest))
+            with self.assertRaisesRegex(ValueError, 'compatibility differs'):
+                storage.verify(root)
+            storage.install_compatibility(root, manifest['moves'], [row])
+            self.assertEqual(storage.verify(root)['compatibility'], 'verified')
+            self.assertTrue((root/row['to']/'index.html').is_file())
+            alias = root/'archive/legacy-paths'/row['from']
+            alias.symlink_to(root/'another-reader')
+            with self.assertRaisesRegex(ValueError, 'Conflicting retired'):
+                storage.install_compatibility(root, manifest['moves'], [row])
+            self.assertTrue(alias.is_symlink())
+
     def test_conflicts_and_cross_tree_links_are_rejected_before_moves(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

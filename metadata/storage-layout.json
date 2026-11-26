@@ -9,10 +9,6 @@
       "to": "metadata"
     },
     {
-      "from": "private/PRD-reading-room-next.md",
-      "to": "archive/plans/PRD-reading-room-next.md"
-    },
-    {
       "from": "private/build-cleanup",
       "to": "archive/migrations/build-cleanup"
     },
@@ -1093,10 +1089,6 @@
       "to": "archive/preservation"
     },
     {
-      "from": "private/reading-room-restored-review-2026-10-08",
-      "to": "work/validation/reading-room-restored-review-2026-10-08"
-    },
-    {
       "from": "private/toc-restoration",
       "to": "archive/toc/restoration"
     },
@@ -1311,10 +1303,6 @@
     {
       "from": "build/cover-test-pdf.log",
       "to": "archive/covers/evidence/cover-test-pdf.log"
-    },
-    {
-      "from": "build/cover-test-reading-room.log",
-      "to": "archive/covers/evidence/cover-test-reading-room.log"
     },
     {
       "from": "build/cover-thumbnails",
@@ -4805,10 +4793,6 @@
       "to": "work/validation/pdf-shared/pilot-repeat"
     },
     {
-      "from": "build/reading-room-volunteer",
-      "to": "dist/reading-room"
-    },
-    {
       "from": "build/toc",
       "to": "archive/toc/current"
     },
@@ -4840,6 +4824,29 @@
       "date": "2026-11-26",
       "record": "docs/DEPLOY-READING-ROOM.md",
       "summary": "Moved active deployment credentials and the existing share token to the private tools directory. Retired the operations tree, its deployment logs and its legacy alias."
+    },
+    {
+      "date": "2026-11-26",
+      "record": "metadata/catalog/storage-retirement-reader-previews-2026-11-26.json",
+      "summary": "Retired four obsolete reader aliases. The original migration journal retains their historical destinations."
+    }
+  ],
+  "retired_aliases": [
+    {
+      "from": "private/PRD-reading-room-next.md",
+      "to": "archive/plans/PRD-reading-room-next.md"
+    },
+    {
+      "from": "private/reading-room-restored-review-2026-10-08",
+      "to": "work/validation/reading-room-restored-review-2026-10-08"
+    },
+    {
+      "from": "build/cover-test-reading-room.log",
+      "to": "archive/covers/evidence/cover-test-reading-room.log"
+    },
+    {
+      "from": "build/reading-room-volunteer",
+      "to": "dist/reading-room"
     }
   ]
 }

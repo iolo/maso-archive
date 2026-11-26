@@ -1,0 +1,84 @@
+{
+  "date": "2026-11-26",
+  "snapshot_date": "2026-10-14",
+  "scope": "Retire the three sample TOC validation builds and the blobs used only by those builds.",
+  "retired_files": [
+    {
+      "path": "archive/migrations/build-cleanup/2026-10-14/toc-reader-validation.json.gz",
+      "bytes": 2787280,
+      "sha256": "9e4a33975ea1d9804c435335b5b4eddc996a24833d62752cb96b80ce0cfdfcdf"
+    },
+    {
+      "path": "archive/migrations/build-cleanup/2026-10-14/toc-reader-cd1-validation.json.gz",
+      "bytes": 1282928,
+      "sha256": "6c7f8fa4f20fd11aac34a39838574727bab446b3a5be2a52cb9a2c003b5d8e49"
+    },
+    {
+      "path": "archive/migrations/build-cleanup/2026-10-14/toc-reader-scan-validation.json.gz",
+      "bytes": 2790085,
+      "sha256": "659e42ac04b05625fca3c8caa5fb86333fa86d1f6369a8dd3bc454d8eeafacb5"
+    },
+    {
+      "path": "archive/migrations/build-cleanup/2026-10-14/blobs/06290a18c27286ef17a0d91fe7d7af35cc55e0a5eef9d56ab9a52a04520db19b",
+      "bytes": 6787268,
+      "sha256": "06290a18c27286ef17a0d91fe7d7af35cc55e0a5eef9d56ab9a52a04520db19b"
+    },
+    {
+      "path": "archive/migrations/build-cleanup/2026-10-14/blobs/09340f723b7d86d3a3ffb189c2dee67320a5479b6da23faa215a7db38b52392f",
+      "bytes": 9959,
+      "sha256": "09340f723b7d86d3a3ffb189c2dee67320a5479b6da23faa215a7db38b52392f"
+    },
+    {
+      "path": "archive/migrations/build-cleanup/2026-10-14/blobs/662b1d62da66c9ea10e810cc33a6667afc3ba0357ec8fdd4a9daf820bd88517f",
+      "bytes": 23707,
+      "sha256": "662b1d62da66c9ea10e810cc33a6667afc3ba0357ec8fdd4a9daf820bd88517f"
+    },
+    {
+      "path": "archive/migrations/build-cleanup/2026-10-14/blobs/715f6d9c0d48b01cfe4d68a2dc92af33430e4389b4be73def0298f402e20a2b1",
+      "bytes": 2076482,
+      "sha256": "715f6d9c0d48b01cfe4d68a2dc92af33430e4389b4be73def0298f402e20a2b1"
+    },
+    {
+      "path": "archive/migrations/build-cleanup/2026-10-14/blobs/87a80d6ca20a6ebe6c546e7be9649fc625a8afde20eb5ed46303f39f9c4ed248",
+      "bytes": 1110815,
+      "sha256": "87a80d6ca20a6ebe6c546e7be9649fc625a8afde20eb5ed46303f39f9c4ed248"
+    },
+    {
+      "path": "archive/migrations/build-cleanup/2026-10-14/blobs/b0e43144d0c959361691ea29703fb0d82b27869319d28b10a2351874c176e9df",
+      "bytes": 332349,
+      "sha256": "b0e43144d0c959361691ea29703fb0d82b27869319d28b10a2351874c176e9df"
+    },
+    {
+      "path": "archive/migrations/build-cleanup/2026-10-14/blobs/b0eeac5a5247673303b5d1f2db9cd5c7c69b342788ddd262b7671813f462a11d",
+      "bytes": 617,
+      "sha256": "b0eeac5a5247673303b5d1f2db9cd5c7c69b342788ddd262b7671813f462a11d"
+    },
+    {
+      "path": "archive/migrations/build-cleanup/2026-10-14/blobs/c6a1895cde249cff729c4bd424a431f035592007b71b4b2eab44a8fe3acc7f70",
+      "bytes": 6794908,
+      "sha256": "c6a1895cde249cff729c4bd424a431f035592007b71b4b2eab44a8fe3acc7f70"
+    },
+    {
+      "path": "archive/migrations/build-cleanup/2026-10-14/blobs/e438ed54cc1a82e379a8b145d8db7fc0b914d3419fba445a19537c8647ba6de2",
+      "bytes": 607329,
+      "sha256": "e438ed54cc1a82e379a8b145d8db7fc0b914d3419fba445a19537c8647ba6de2"
+    },
+    {
+      "path": "archive/migrations/build-cleanup/2026-10-14/blobs/e71d1cde14ef1f408d0af7ebeddeda776bbb07f52b61cc80c0fdf038b8a36d15",
+      "bytes": 3179383,
+      "sha256": "e71d1cde14ef1f408d0af7ebeddeda776bbb07f52b61cc80c0fdf038b8a36d15"
+    }
+  ],
+  "allocated_file_bytes": 27815936,
+  "remaining_descriptor": {
+    "path": "archive/migrations/build-cleanup/2026-10-14/cover-thumbnails-fallback.json.gz",
+    "bytes": 1891,
+    "sha256": "0568c65645435df9ccb812f77aef77580c25d680bbfc42ebe23af53ab1b87af0"
+  },
+  "remaining_blob_count": 22,
+  "historical_toc_audit": {
+    "path": "archive/toc/restoration/completion-audit.json",
+    "bytes": 1952,
+    "sha256": "a2289fe23a3dde452dc984e017eac5bdce5ed4feec013a09cae642a28a8f0b41"
+  }
+}

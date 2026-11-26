@@ -190,8 +190,7 @@ scope keeps existing readers and TOC caches available between sessions.
 ### Shared evidence cleanup — 2026-10-28
 
 The owner's cleanup removed the generated reader integration `stages/` tree
-from `archive/pdf/shared/evidence/reader-integration-2026-10-22/`. Its reports,
-scripts and browser observations remain. New reader stages belong under
+from `archive/pdf/shared/evidence/reader-integration-2026-10-22/`. The November 26 follow-up retired the remaining QA files. New reader stages belong under
 `work/reading-room/`, with the default `work/reading-room/volunteer-stages/`.
 
 Six repeat exports (`pilot-repeat`, `6a-matchsticks-repeat`,
@@ -214,18 +213,20 @@ historical file inventories still identify their original artifacts. Replaying
 those browser sessions from the removed files is outside the restoration
 contract. For new reader QA, write disposable output to `work/validation/`.
 Record a source correction or editorial decision with its article or volume.
-Both former review locations now resolve through their compatibility links
-into `work/validation/`. [Retirement receipt](../metadata/catalog/storage-cleanup-reader-evidence-2026-11-26.json)
+The general Playwright alias resolves into `work/validation/`. The dated
+October 8 review alias was retired in the follow-up.
+[Initial retirement receipt](../metadata/catalog/storage-cleanup-reader-evidence-2026-11-26.json)
 
-Other sample reader material found during this pass:
-
-| Location | Finding |
-| --- | --- |
-| `archive/migrations/build-cleanup/2026-10-14/` | 246 MiB for the compact preview collection, including 16 dated or named reading-room snapshot descriptors. The documented `restore-retired` command still uses its script and shared blobs. Retiring the collection would also retire that recovery feature. |
-| `archive/scans/1984-11/evidence/reading-room-pilot*/browser/` | Four browser folders use 3.27 MiB. The November scan cutover explicitly records 19 captures. The synthetic note exports and browser configuration accompany those captures. [Scan cutover receipt](../metadata/catalog/scan-restoration/storage-migration/1984-11/media-cutover.json) |
-| `archive/pdf/shared/evidence/reader-integration-2026-10-22/` and its November 3 counterpart | The two runs retain about 0.41 MiB of checks and logs, including a 60 KiB October browser-download folder with sample text, a listing and an exported test note. |
-| `archive/pdf/1984-09/evidence/reader-integration-2026-10-16/` and the October 1984 volume’s October 19 integration run | The two directories use 2.64 MiB. Their browser logs are candidates for retirement. Eight screenshots are explicitly identified by the [September](../metadata/catalog/pdf-restoration/storage-migration/1984-09/checkpoint-disposition.json) and [October](../metadata/catalog/pdf-restoration/storage-migration/1984-10/checkpoint-disposition.json) volume records. |
-| Repository-root `.playwright-cli/` | Outside the archive, 655 session snapshots and console logs use 14.02 MiB. Fifteen separate exports include `toc-human-decisions.json`, which needs its own retention decision. |
+The follow-up removed the 16 October reader snapshots and their exclusive
+blobs, the shared PDF integration runs, and the obsolete parts of the
+volume-specific previews. The November 1984 scan and September and October
+1984 PDF review captures remain at their pinned paths. The September
+implementation bundle also contains historical PDF restoration code. The
+private reader planning draft moved to the Git-ignored
+`work/reading-room/history/PRD-reading-room-next.md`. It follows the same
+disposable-work policy as other reader drafts.
+[Disposition by file](../metadata/catalog/storage-retirement-reader-previews-2026-11-26.json) ·
+[Remaining references](progress/archive-storage-audit.md#november-26-audit-of-remaining-reading-room-references)
 
 ## Successive restoration
 
@@ -278,12 +279,12 @@ Original subtrees were renamed on the same filesystem, preserving their files,
 bytes and inode identities. The move journal is under
 `archive/migrations/storage-2026-10-16/`.
 
-The four old root names remain as symlinks. Old manifests, recipes and reports
-keep their recorded paths and hashes. Compatibility links under
-`archive/legacy-paths/` connect them to canonical locations. New files created by
-older scripts through those paths also remain in preserved storage. They are
-not duplicate copies; **deleting through a compatibility link deletes the real
-file**. Keep the links and use the canonical layout for new work.
+The old `private/`, `build/` and `output/` roots use the compatibility tree
+under `archive/legacy-paths/`. The `data/` link points directly to `metadata/`.
+Old manifests, recipes and reports keep their recorded paths and hashes.
+Writing or deleting a file through a directory alias affects its target.
+Use canonical paths for new work. Further retirement of the compatibility
+tree is deferred. [Legacy path audit](progress/archive-storage-audit.md#november-26-legacy-path-compatibility-check)
 
 ```sh
 make check-storage
@@ -319,11 +320,12 @@ copy of their original layout/code, or a separately reviewed adapter with the
 original script's hash checked. The survey also needs its temporary page images
 recreated. These historical scripts are not the workflow for a new issue.
 
-For the earlier compact preview archive, use
-`python3 -m tools.storage_layout restore-retired SNAPSHOT_NAME`. This invokes
-only the original hash-checked restore function with its repository root adapted;
-it retains the original source/snapshot checks and overwrite refusal. Restore
-the volunteer reader first if a retired snapshot depends on it.
+The October 14 store retains the cover-thumbnail fallback. Run
+`python3 -m tools.storage_layout restore-retired cover-thumbnails-fallback`
+to restore it under `work/validation/retired-previews/`. The command verifies
+the original descriptor and inputs and refuses to overwrite an existing
+output. The [archive audit log](progress/archive-storage-audit.md#november-26-retirement-of-the-october-14-toc-validation-snapshots)
+links the retirement records for the sample reader and TOC builds.
 
 ## Reading-room deployment outputs
 

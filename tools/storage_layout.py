@@ -189,9 +189,15 @@ def _link(path, target):
     path.symlink_to(os.path.relpath(target, path.parent), target_is_directory=target.is_dir())
 
 
-def install_compatibility(root, rows):
+def install_compatibility(root, rows, retired=()):
     root = Path(root).resolve()
     legacy = root / 'archive/legacy-paths'
+    for row in retired:
+        link = legacy / row['from']
+        if link.is_symlink() and link.resolve() == root / row['to']:
+            link.unlink()
+        elif link.is_symlink() or link.exists():
+            raise ValueError(f'Conflicting retired compatibility path: {link}')
     for row in rows:
         old, new = row['from'], row['to']
         if old == 'data':
@@ -232,6 +238,10 @@ def verify(root=ROOT):
             problems.append(row)
         elif not new.exists():
             (regenerable_missing if row['to'].split('/')[0] in ('work', 'dist') else problems).append(row)
+    for row in manifest.get('retired_aliases', ()):
+        link = root / 'archive/legacy-paths' / row['from']
+        if link.is_symlink() or link.exists():
+            problems.append(row)
     if problems:
         raise ValueError(f'Storage compatibility differs: {problems[:5]}')
     return {'moves': len(manifest['moves']), 'compatibility': 'verified',
@@ -242,7 +252,7 @@ def migrate(root=ROOT):
     root = Path(root).resolve()
     if (root / MANIFEST).exists():
         manifest = json.loads((root / MANIFEST).read_text())
-        install_compatibility(root, manifest['moves'])
+        install_compatibility(root, manifest['moves'], manifest.get('retired_aliases', ()))
         return verify(root)
     receipt_dir = root / 'archive/migrations/storage-2026-10-16'
     receipt_plan = receipt_dir / 'plan.json'
@@ -418,22 +428,28 @@ def restore_reader(root=ROOT, output=None, release=None):
 
 
 def restore_retired(name, root=ROOT):
-    """Run only the preserved cleanup archive's restore action with relocated roots."""
-    import importlib.util
+    """Restore the October 14 fallback cover cache into disposable working storage."""
+    from types import ModuleType
+    if name != 'cover-thumbnails-fallback':
+        raise ValueError(f'No retained October 14 snapshot: {name}')
     root = Path(root).resolve()
     path = root / 'archive/migrations/build-cleanup/2026-10-14/cleanup.py'
-    if hashlib.sha256(path.read_bytes()).hexdigest() != 'd54ec7766083b775286173b0ff5c0a5e1a6b40a16fbb1ebf09b81306f487246b':
+    source = path.read_bytes()
+    if hashlib.sha256(source).hexdigest() != 'd54ec7766083b775286173b0ff5c0a5e1a6b40a16fbb1ebf09b81306f487246b':
         raise ValueError('Historical cleanup restore implementation changed')
-    spec = importlib.util.spec_from_file_location('retired_reader_restore', path)
-    module = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(module)
-    # That script originally inferred ROOT from its depth. Leave its retained
-    # source untouched and supply the real root only in this restore adapter.
+    output = root / 'work/validation/retired-previews' / name
+    if output.parent.resolve() != output.parent:
+        raise ValueError('Snapshot output parent must not traverse symlinks')
+    output.parent.mkdir(parents=True, exist_ok=True)
+    # Load the pinned bytes without writing a Python cache into the archive.
+    module = ModuleType('retired_reader_restore')
+    module.__file__ = str(path)
+    exec(compile(source, str(path), 'exec'), module.__dict__)
     module.ROOT = root
     original_safe = module.safe
-    module.safe = lambda relative: original_safe(relative).resolve()
+    module.safe = lambda relative: output if relative == 'build/' + name else original_safe(relative).resolve()
     module.restore(name)
-    return {'restored': name}
+    return {'restored': name, 'output': output.relative_to(root).as_posix()}
 
 
 def main():
@@ -452,7 +468,12 @@ def main():
     if args.action == 'lookup':
         if not args.path:
             parser.error('lookup requires an old repository-relative path')
-        print(destination(args.path))
+        canonical = destination(args.path)
+        manifest_path = ROOT / MANIFEST
+        retired = json.loads(manifest_path.read_text()).get('retired_aliases', ()) if manifest_path.is_file() else ()
+        if any(PurePosixPath(args.path).is_relative_to(row['from']) for row in retired):
+            parser.exit(1, f'Retired compatibility path: {args.path}\n')
+        print(canonical)
     elif args.action == 'plan':
         print(json.dumps(plan(), indent=2))
     elif args.action == 'migrate':
@@ -468,8 +489,8 @@ def main():
     elif args.action == 'restore-reader':
         print(json.dumps(restore_reader(output=args.path, release=args.release)))
     elif args.action == 'compat':
-        rows = json.loads((ROOT / MANIFEST).read_text())['moves']
-        install_compatibility(ROOT, rows)
+        manifest = json.loads((ROOT / MANIFEST).read_text())
+        install_compatibility(ROOT, manifest['moves'], manifest.get('retired_aliases', ()))
         print('Historical path links installed; restore missing archive data from backup before verification.')
     else:
         print(json.dumps(verify()))

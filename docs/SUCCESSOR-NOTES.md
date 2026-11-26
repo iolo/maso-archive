@@ -101,8 +101,8 @@ from preserved packages and `metadata/catalog/reading-room-volunteer.json`.
 No reader snapshot is required. The 47 GB data tree is staged once, validated,
 then moved into `dist/`; a fully copied stage can resume finalization. Free-space
 checks precede fresh copying. Optional release snapshots remain disposable.
-See [the reader guide](READING-ROOM.md) and
-`archive/pdf/shared/evidence/reader-integration-2026-11-03/`.
+See [the reader guide](READING-ROOM.md) and the
+[November 3 build receipt](../metadata/catalog/reading-room-volunteer-2026-11-03.json).
 No new OCR, source correction or human acceptance is claimed. The owner
 subsequently requested Cloudflare deployment with a new random share token.
 That deployment is live; old links are revoked. Retrieve the current private URL

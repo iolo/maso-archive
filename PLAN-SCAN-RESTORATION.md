@@ -76,7 +76,7 @@ env PYTHONPATH=.:src python3 -m tools.pdf_restore.page_store rebuild \
 ```
 
 A separate
-[storage pilot](PLAN-ARCHIVE-STORAGE.md#second-trial-results) reproduced native
+[storage pilot](docs/progress/archive-storage-pilots.md#second-trial-results) reproduced native
 packages for 편집자 노트 and 광고 색인. Both passed the production checker from a
 separate local copy of the compact store. The issue selection reuses their maps,
 OCR and source-compared readings.
