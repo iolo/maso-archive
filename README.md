@@ -112,13 +112,18 @@ and cache cleanup is documented in [session cleanup](docs/STORAGE.md#session-cle
 
 ## Read the archive
 
-The November 25 local volunteer build has **5,059 records** from all three CDs
+Anyone can browse 176 volume and CD catalog entries in the public edition.
+The December 2, 2026 build has 5,030 article excerpts and 29 metadata-only
+records. Each excerpt contains up to three paragraphs and 1,000 characters.
+The volume list shows small cover thumbnails on 173 entries. [Open the public excerpt reading room](https://maso-archive-reading-room-excerpt.iolo.workers.dev/)
+
+The December 2 volunteer build has **5,059 records** from all three CDs
 (3,386), 21 PDF volumes (784) and 23 JPEG scan volumes (889). The March 1984
 contents link to both restored editions. Each scan volume has a page selector
 for its covers, original page images and supplementary readings.
 
 ```sh
-python3 -m http.server 4189 --bind 127.0.0.1 --directory dist/reading-room-volunteer
+python3 -m http.server 4189 --bind 127.0.0.1 --directory dist/reading-room-volunteer-20261202
 ```
 
 Open [the volunteer reading room](http://127.0.0.1:4189/#/review).
@@ -128,11 +133,12 @@ OCR. **검토 메모** autosaves feedback locally; download the JSON and pass it
 the coordinator. Nothing is submitted automatically or marked officially accepted.
 Browser data is specific to the host/port and should be exported before clearing it.
 
-The November 8 export is deployed to the dedicated Cloudflare Worker.
-The existing share link is retained. Retrieve its private URL with
+Volunteers can use their existing private share link for the December 2
+deployment. Retrieve it locally with
 `.venv/bin/python tools/reading_room/deploy_cloudflare.py --show-link`.
+[Volunteer deployment receipt](metadata/catalog/reading-room-cloudflare-2026-12-02.json)
 
-The prepared static app is `dist/reading-room-volunteer/`. It uses relative
+The default volunteer build directory is `dist/reading-room-volunteer/`. It uses relative
 asset and data URLs and works with ordinary static servers, including Python's
 `http.server` and `npx serve dist/reading-room-volunteer -l 4189`; Vite is only
 needed to build it. Rebuild the UI with

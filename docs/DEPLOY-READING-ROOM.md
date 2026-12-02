@@ -1,4 +1,44 @@
-# Deploy the volunteer reading room to Cloudflare
+# Deploy the reading rooms to Cloudflare
+
+## Public excerpt edition
+
+The separate `maso-archive-reading-room-excerpt` Worker serves the public
+edition at the root of its workers.dev address. It reads from the R2 bucket
+of the same name. The build uses the shared frontend, catalog and restoration
+data. Each excerpt contains up to three body paragraphs and 1,000 Unicode
+characters including paragraph breaks. A short article can fit within those
+limits. Records without eligible prose remain in the catalog. The public volume
+list uses metadata-stripped JPEG thumbnails up to 160 × 224 pixels, made from
+the reader's verified cover derivatives. Volumes without a cover use a
+placeholder. Each cover tile opens the volume. The December 2, 2026 build has
+5,030 excerpts, 29 metadata-only records and 145 distinct thumbnails shared by
+173 catalog entries. [Public excerpt reading room](https://maso-archive-reading-room-excerpt.iolo.workers.dev/)
+
+Use the project Python dependencies in `requirements.txt` (including Pillow)
+and install the frontend dependencies with `npm ci` in `web/`. Build into a
+fresh directory. Set `VOLUNTEER_OUTPUT` to the verified full
+reader directory whose catalog you want to use.
+
+```sh
+make build-excerpt-reading-room PYTHON=.venv/bin/python \
+  VOLUNTEER_OUTPUT=dist/reading-room-volunteer-20261202 \
+  EXCERPT_OUTPUT=dist/reading-room-excerpt-release
+```
+
+Load the four deployment variables described below from the ignored
+`tools/reading_room/.deploy/credentials.env`. They must grant Worker deployment
+access in the target account and object read/write access to the excerpt
+bucket. Run the public deployer against that same build.
+It checks the excerpt inventory, verifies R2 uploads and publishes a Worker
+that serves the exact file list for that release. The public URL requires
+no share token.
+
+```sh
+. tools/reading_room/.deploy/credentials.env
+.venv/bin/python -m tools.reading_room.deploy_excerpts --output dist/reading-room-excerpt-release --apply
+```
+
+## Volunteer edition
 
 Storage: [what to preserve and where new work belongs](STORAGE.md). Historical paths remain available through compatibility links.
 
@@ -30,7 +70,10 @@ verify absence; the transitional Worker filename block can then be removed.
 Keep the upload exclusion. This final cleanup is **not to run now**; unique OCR
 evidence must first be preserved in the migrated archive representation.
 
-The November 25, 2026 deployment contains **5,059 article records**, including
+The December 2, 2026 volunteer deployment retained the share link and verified
+all 413,483 publishable files. [December 2 deployment receipt](../metadata/catalog/reading-room-cloudflare-2026-12-02.json)
+
+The November 25, 2026 deployment contained **5,059 article records**, including
 3,386 CD records, 784 PDF records and 889 JPEG records from 23 scanned volumes.
 January 1987 contributes 41 articles, including 붓한자루 on page 69. [Deployment receipt](../metadata/catalog/reading-room-cloudflare-2026-11-25.json)
 
@@ -112,10 +155,10 @@ into chat, commit them, or run the deployment with shell tracing (`set -x`).
 ## Validate and deploy
 
 Use the directory containing the verified **data export and frontend**. For the
-prepared November 25 release, set this shell variable from the repository root:
+prepared December 2 release, set this shell variable from the repository root:
 
 ```sh
-reader=dist/reading-room-volunteer
+reader=dist/reading-room-volunteer-20261202
 ```
 
 To rebuild from archive inputs, use a fresh directory for both commands below.
@@ -137,7 +180,7 @@ python3 tools/reading_room/deploy_cloudflare.py --output "$reader"
 It validates every staged data file against `data/manifest.json`, excludes OCR
 ZIPs from the upload inventory, verifies that the entry page uses relative asset
 URLs, and prints the upload size and file count. It makes no
-network requests, uploads nothing, and creates no secret. For the November 25
+network requests, uploads nothing, and creates no secret. For the December 2
 release the preflight should report **5,059 articles, including 889 JPEG
 articles from 23 volumes**. It checks the selection and per-volume article
 counts before the full local hash pass.

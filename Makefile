@@ -337,6 +337,14 @@ check-volunteer-reading-room:
 preview-volunteer-reading-room:
 	cd web && READING_ROOM_OUTPUT=$(VOLUNTEER_OUTPUT) READING_ROOM_BASE=$(VOLUNTEER_BASE) npm run preview -- --port $(VOLUNTEER_PORT) --strictPort
 
+# The public export is projected from the same restored catalog into a fresh site.
+EXCERPT_OUTPUT ?= dist/reading-room-excerpt
+.PHONY: build-excerpt-reading-room
+build-excerpt-reading-room:
+	PYTHONPATH=src:. $(PYTHON) -m tools.reading_room.excerpts --source "$(VOLUNTEER_OUTPUT)/data" --output "$(EXCERPT_OUTPUT)"
+	cd web && READING_ROOM_OUTPUT="$(EXCERPT_OUTPUT)" READING_ROOM_BASE=./ npm run build
+	PYTHONPATH=src:. $(PYTHON) -m tools.reading_room.deploy_excerpts --output "$(EXCERPT_OUTPUT)"
+
 # Keep historical recipe paths usable after restoring the local archive.
 .PHONY: init-storage check-storage restore-volunteer-reading-room
 init-storage:

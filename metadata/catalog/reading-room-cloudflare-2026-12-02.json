@@ -1,0 +1,23 @@
+{
+  "build": "reading-room-volunteer-20261202",
+  "origin": "https://maso-archive-reading-room-volunteer.iolo.workers.dev",
+  "verifiedAt": "2026-12-02T03:40:01.406551+00:00",
+  "dataManifestSha256": "4837c40fc1ca79689b859c5989dd360bf5d23916ac8dedce936fedb224fa4b4b",
+  "previousManifestSha256": "8392096aa6b31cfab2751049e4f8303e522ef2b38f93f5f9aba04028dfdc3476",
+  "upload": {
+    "uploaded": 47304,
+    "unchanged": 366179,
+    "deleted": 0
+  },
+  "recordsBySource": {
+    "cd1": 1088,
+    "cd2": 1330,
+    "cd3": 968,
+    "pdf": 784,
+    "jpeg": 889
+  },
+  "catalogArticles": 5059,
+  "scanVolumes": 23,
+  "existingShareLinkPreserved": true,
+  "verificationScope": "Matched live SHA-256 hashes to the local build for the entry page, catalog, all 23 scan volume documents and page indexes, data manifest, both frontend assets, and one article record and text from each of CD1, CD2, CD3, PDF and JPEG. Verified the Worker privacy header and the 404 response for a catalog request without the share token."
+}

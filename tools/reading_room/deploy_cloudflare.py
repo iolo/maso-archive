@@ -224,9 +224,9 @@ def upload_files(client, bucket, files, jobs):
     print(f'Upload complete: {uploaded:,} uploaded; {skipped:,} unchanged. No objects deleted.')
 
 
-def cloudflare(creds, method, suffix, body=None, content_type='application/json'):
+def cloudflare(creds, method, suffix, body=None, content_type='application/json', *, worker=NAME):
     account = creds['CLOUDFLARE_ACCOUNT_ID']
-    request = Request(f'https://api.cloudflare.com/client/v4/accounts/{account}/workers/scripts/{NAME}{suffix}',
+    request = Request(f'https://api.cloudflare.com/client/v4/accounts/{account}/workers/scripts/{worker}{suffix}',
                       data=body, method=method, headers={
                           'Authorization': 'Bearer ' + creds['CLOUDFLARE_API_TOKEN'],
                           'Content-Type': content_type})
@@ -251,11 +251,15 @@ def worker_payload(bucket, token):
                      {'type': 'secret_text', 'name': 'SHARE_TOKEN', 'text': token}],
         'observability': {'enabled': False},
     }
+    return module_payload(metadata, WORKER_FILE.read_bytes())
+
+
+def module_payload(metadata, source):
     boundary = 'maso-' + secrets.token_hex(16)
     parts = []
     for name, filename, mime, data in [
         ('metadata', None, 'application/json', json.dumps(metadata).encode()),
-        ('worker.mjs', 'worker.mjs', 'application/javascript+module', WORKER_FILE.read_bytes()),
+        ('worker.mjs', 'worker.mjs', 'application/javascript+module', source),
     ]:
         disposition = f'Content-Disposition: form-data; name="{name}"'
         if filename:
