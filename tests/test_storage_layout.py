@@ -96,15 +96,17 @@ class StorageTests(unittest.TestCase):
             self.assertEqual((root/'private/pdf-restoration/14-1984-09/batch-1/correction.txt').read_bytes(),
                              b'\xed\x95\x9c\xea\xb8\x80\n')
 
-    def test_reader_review_aliases_upgrade_only_the_retired_targets(self):
+    def test_validation_aliases_upgrade_only_the_retired_targets(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             self.fixture(root)
             old_review = root/'private/reading-room-restored-review-2026-10-08'
             old_review.mkdir()
+            (root/'build/cd1-browser-check').mkdir()
+            (root/'build/cd1-reference-catalog-replay').mkdir()
             self.migrate(root)
             rows = json.loads((root/storage.MANIFEST).read_text())['moves']
-            for old, previous in storage.OLD_READER_EVIDENCE.items():
+            for old, previous in storage.PREVIOUS_VALIDATION_TARGETS.items():
                 link = root/'archive/legacy-paths'/old
                 self.assertEqual(link.resolve(), root/'work/validation'/Path(old).name)
                 for child in link.iterdir():

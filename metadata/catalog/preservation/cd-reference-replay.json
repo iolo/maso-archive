@@ -1,0 +1,28 @@
+{
+  "cd2": {
+    "group": "9404",
+    "conversion": {
+      "name": "bm29.wmf",
+      "status": "deferred",
+      "note": "convert: improper image header `<source>' @ error/wmf.c/ReadWMFImage/2755.\nconvert: no images defined `<preview>' @ error/deprecate.c/ConvertImageCommand/3366.\n",
+      "original_sha256": "f9d6638b640aa2a5b3e7089731e3f0065a801979caf8127f533eaaae65d8856f",
+      "preview_sha256": null
+    }
+  },
+  "cd3": {
+    "earlier_supplement_files": {
+      "blocks.json": {
+        "bytes": 189204,
+        "sha256": "4502bcd94182b8ce0b2374c34d912cd08a9d1aaee7d048b8f2dabd434c41b546"
+      },
+      "index.html": {
+        "bytes": 4194,
+        "sha256": "d7cf52346feb1b3114de33cf1432705cb14416842cecab0522a8e48185e3b305"
+      },
+      "text.txt": {
+        "bytes": 3386,
+        "sha256": "0ac64cb4c4fae3f70f0174302abac8721b458fd44a2df0258eeb937c57ac4e01"
+      }
+    }
+  }
+}

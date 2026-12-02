@@ -119,7 +119,8 @@ def check_html_links(stage):
                     f"Broken HTML link: {page.relative_to(stage)} -> {target}")
 
 
-def build_issue(issue, queue, probe_files, disc_files, rtf, resume=False, verify_existing=False, output=None):
+def build_issue(issue, queue, probe_files, disc_files, rtf, resume=False, verify_existing=False, output=None,
+                *, converter=convert_media):
     require(issue in ISSUES, "Unknown CD-native group")
     require(not (resume and verify_existing), "Choose resume or verify-existing")
     target = Path(output or OUTPUT).resolve() / "issues" / issue
@@ -147,7 +148,7 @@ def build_issue(issue, queue, probe_files, disc_files, rtf, resume=False, verify
                     f"Uninventoried media resource: {name}")
             source = checked(PROBE / name, probe_files[name])
             put(stage, f"media/{name}", source)
-            preview, status, note = convert_media(source, name)
+            preview, status, note = converter(source, name)
             if preview is not None:
                 put(stage, f"media/{name}.png", preview)
             record = {"name": name, "status": status, "note": note,

@@ -4,9 +4,11 @@ The deciding question is **whether losing a file would lose restoration work or
 our ability to explain and reproduce it**, even while an issue is unfinished.
 Completion does not make the supporting evidence disposable.
 
-The [archive storage optimization plan](../PLAN-ARCHIVE-STORAGE.md) addresses
-duplicate payloads, image evidence and repeated OCR ZIP packaging. It targets
-preservation with fewer physical copies. The December 1983 volume uses this
+The [archive storage plan](../PLAN-ARCHIVE-STORAGE.md) covers CD references,
+scanned volumes and PDFs. For CDs, a consistent set of recovery inputs and
+working native references takes priority over space savings. For scans and
+PDFs, the plan addresses duplicate page images and repeated OCR ZIP packaging.
+The December 1983 volume uses this
 model for all 51 restored articles. March and November 1984 now have checked
 shared-page volume builds. The article receipts and historical-image retirement
 progress are in the [scan restoration log](../PROGRESS-SCAN-RESTORATION.md#march-and-november-1984-shared-page-migration).
@@ -150,6 +152,122 @@ and original browser captures. Follow its `remaining_media` pin for individual
 paths. A passing native volume build and a fully migrated historical archive
 are recorded separately. Retired originals remain recoverable in
 `work/scan-restoration/YYYY-MM-migration/legacy-rollback/` during the migration.
+
+### CD1 reference and catalog replay
+
+CD1's selected step 20 reference is available at
+`archive/cd1/reference/index.html`. The December 2 cleanup checked all
+26,828 files against an isolated rebuild. The initial edition has a different
+index and stays under `archive/cd1/evidence/cd1-reference-initial/`. The
+19b packages and earlier stage checkpoints retain their original paths.
+Historical validators read their outputs and failure evidence there.
+
+The later catalog replay produced all 26,827 selected payloads byte for byte.
+Its manifest identifies a different exporter. That original manifest is kept
+at `archive/cd1/evidence/storage-cleanup-2026-12-02/catalog-replay-manifest.json`.
+The full replay and browser configuration are generated QA under
+`work/validation/`. Their historical `build/` aliases point there.
+The byte lengths, hashes, before/after allocation and verification results
+are in the [CD1 cleanup receipt](../metadata/catalog/preservation/cd1-storage-cleanup-2026-12-02.json).
+
+An older backup can hold that same manifest at
+`archive/cd1/evidence/cd1-reference-catalog-replay/manifest.json`. Check
+its length and SHA-256 against the receipt when restoring it to the current
+evidence path.
+
+To rebuild the selected reference from the repository root, use the recorded
+exporter and TOC in a fresh working directory inside the checkout. The CD1
+builder uses the preserved decoder probe, processing inventory and 19b
+handoff. The pinned Git revision supplies its code and catalog records.
+
+```sh
+mkdir -p work
+stage=$(mktemp -d work/cd1-reference.XXXXXXXX)
+git archive 6fc15db3 Makefile TOC.md tools src schemas data | tar -x -C "$stage"
+mkdir -p "$stage/private" "$stage/build"
+cp -R archive/cd1/extraction "$stage/private/cd1-probe"
+cp -R archive/cd1/evidence/cd1-processing-inventory archive/cd1/evidence/cd1-oem-pass "$stage/build/"
+make -C "$stage" import-toc
+make -C "$stage" export-cd1-reference
+cmp "$stage/build/cd1-reference/manifest.json" archive/cd1/reference/manifest.json
+make -C "$stage" check-cd1-reference
+```
+
+For the catalog replay, use the same setup in a fresh directory with revision
+`d81b7060`. That exporter restores its pinned TOC from Git. After copying
+the three input directories, run the following commands.
+
+```sh
+make -C "$stage" export-cd1-reference REFERENCE_ARGS="--output build/cd1-reference-catalog-replay"
+replay="$stage/build/cd1-reference-catalog-replay"
+cmp "$replay/manifest.json" archive/cd1/evidence/storage-cleanup-2026-12-02/catalog-replay-manifest.json
+PYTHONPATH=.:src python3 -m tools.reference.check --output "$replay"
+```
+
+Both original trees are under `work/storage-rollback/cd1-2026-12-02/`,
+outside session cleanup. Keep them until a restore from independent storage
+has been verified. Include this rollback directory in the backup while that
+check is pending. The separate CD1 transfer bundle also remains in
+`archive/preservation/cd1-transfer/`.
+
+### Rebuilding the selected CD2 and CD3 references
+
+The December 2 pass compared both selected references with fresh builds,
+including every file and directory. CD2 keeps its single-article pilot and
+January 1994 slice as distinct historical editions. CD3 keeps the decoder
+bitmaps, portable figure links and original CAB attachments at their native
+paths. The staged reader consumes the full portable trees.
+[CD2 receipt](../metadata/catalog/preservation/cd2-storage-cleanup-2026-12-02.json) ·
+[CD3 receipt](../metadata/catalog/preservation/cd3-storage-cleanup-2026-12-02.json)
+
+Two observations are needed for exact recovery. CD2's selected April group
+records the ImageMagick diagnostic for `bm29.wmf`. Replay repeats the
+conversion, checks the source hash and failure, and uses the historical note
+when only the converter's C source line numbers differ. CD3's manifest also
+includes three files from the earlier classification of `topic-0859` as a
+document tail. Their source span matches the selected June 1995 article.
+The original rendering is preserved under
+`archive/cd3/evidence/earlier-classifications/topic-0859/`. The selected
+catalog counts it once as an article. Both replay builds generate their native
+manifest and check its recorded hash before publishing to a fresh directory.
+[Replay inputs and hashes](../metadata/catalog/preservation/cd-reference-replay.json)
+
+When restoring a backup made before the December 2 pass, the original
+CD3 selected reference already contains those three files under
+`archive/cd3/reference/supplements/topic-0859/`. If the new evidence
+directory is absent, copy that directory to
+`archive/cd3/evidence/earlier-classifications/topic-0859/`. Replay checks
+each file against its recorded length and SHA-256. Include the evidence
+directory in future archive backups.
+
+From the repository root, set `disc` to `cd2` or `cd3`. This example uses
+an empty workspace, the original ISO, the preserved decoder inputs and the
+reviewed inventories. It also installs the logical paths used by the native
+checkers. It requires the project's Python dependencies, 7-Zip, ImageMagick
+and jq.
+
+```sh
+disc=cd2
+mkdir -p work
+stage=$(mktemp -d "work/$disc-recovery.XXXXXXXX")
+mkdir -p "$stage/tools" "$stage/metadata/catalog" "$stage/build" "$stage/archive/$disc/evidence"
+cp Makefile "$stage/"
+cp tools/*.py "$stage/tools/"
+cp -R src "$stage/"
+cp -R metadata/catalog/preservation "$stage/metadata/catalog/"
+ln -s metadata "$stage/data"
+cp -R "archive/$disc/extraction" "$stage/archive/$disc/"
+cp -R "archive/$disc/evidence/$disc-preservation" "$stage/archive/$disc/evidence/"
+if [ "$disc" = cd3 ]; then
+    cp -R archive/cd3/evidence/earlier-classifications "$stage/archive/cd3/evidence/"
+fi
+ln -s "../archive/$disc/evidence/$disc-preservation" "$stage/build/$disc-preservation"
+ln -s "../archive/$disc/reference" "$stage/build/$disc-reference"
+record="metadata/catalog/preservation/$disc-inventory.json"
+jq -r '.iso | "\(.sha256)  \(.path)"' "$record" | sha256sum -c - &&
+    7z x -bd -bb0 "-o$stage/masocd-${disc#cd}" "$(jq -r .iso.path "$record")" &&
+    (cd "$stage" && python3 -m tools.replay_cd_reference "$disc" && make "check-$disc-reference")
+```
 
 ## Session cleanup
 

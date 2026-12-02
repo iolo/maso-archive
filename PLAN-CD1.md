@@ -1,5 +1,11 @@
 # CD1 extraction and reading-room content plan
 
+The December 2 storage pass retained the selected step 20 reference, the
+initial edition and the 19b packages. The verified catalog replay and
+browser configuration now live under `work/validation/`. Their originals
+remain available for rollback pending an independent restore.
+[CD1 recovery procedure](docs/STORAGE.md#cd1-reference-and-catalog-replay)
+
 Storage update, 2026-10-16: retain the reference at `archive/cd1/reference/`,
 extraction at `archive/cd1/extraction/`, and packages/evidence under `archive/cd1/`.
 Catalog records now live in `metadata/`. Historical paths below remain compatible.

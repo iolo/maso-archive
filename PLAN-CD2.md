@@ -1,5 +1,10 @@
 # CD2 extraction and private reference plan
 
+The December 2 storage pass retained both pilots and all 12 native groups.
+Use the selected-reference replay to reproduce the recorded April converter
+diagnostic and the accepted manifest.
+[CD2 recovery procedure](docs/STORAGE.md#rebuilding-the-selected-cd2-and-cd3-references)
+
 Storage update, 2026-10-16: retain `archive/cd2/reference/`,
 `archive/cd2/extraction/`, and the packages/evidence under `archive/cd2/`.
 Historical paths below remain compatible. Builders refuse existing results by

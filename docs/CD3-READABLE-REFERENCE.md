@@ -12,6 +12,10 @@ extractor, application server, or database.
 
 ## Reproduce and verify
 
+For a byte-identical rebuild of the selected reference, use the tested
+replay procedure. It includes the earlier rendering of `topic-0859`
+covered by the original manifest. [CD3 recovery procedure](STORAGE.md#rebuilding-the-selected-cd2-and-cd3-references)
+
 Storage review, 2026-10-16: the completed reference remains preserved. The builder
 now refuses existing groups by default; use `--resume` to reuse verified groups,
 `--verify-existing` for comparison, or a fresh `--output` for a new revision.
@@ -30,12 +34,12 @@ their reviewed records and source pins.
 2. Run `make inventory-cd3-sources` and `make map-cd3-candidates` to check the
    original ISO, extracted tree, M14 outputs, CAB member listings, and candidate
    queue against the tracked metadata records.
-3. Run `make build-cd3-reference`. Its 18 CD-native groups build independently.
-   `make build-cd3-reference CD3_ARGS=--resume` verifies and reuses completed
-   group packages. `CD3_ARGS=--verify-existing` rebuilds all groups and requires
-   identical file bytes without replacing existing files; the completed pass met
-   the earlier reproducibility check.
-4. Run `make check-cd3-reference`. It checks 11,346 output files, all candidate
+3. For a new rendition, pass a fresh `--output` in `CD3_ARGS` to
+   `make build-cd3-reference`. Its 18 CD-native groups build independently.
+   With that output path, `--resume` reuses verified groups and
+   `--verify-existing` compares the result with a repeat build.
+4. Run `make check-cd3-reference` against the selected reference in its
+   expected location. It checks 11,346 output files, all candidate
    identities and outcomes, source topic spans, text and code whitespace against
    ordered blocks, media and CAB bytes, auxiliary topics, unassigned media, and
    every generated HTML link. The verified root manifest matches the tracked

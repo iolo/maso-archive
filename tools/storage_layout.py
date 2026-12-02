@@ -24,9 +24,11 @@ PDF_VALIDATION_REPEATS = frozenset({
     'pilot-repeat', '6a-matchsticks-repeat', '6b-turbo-pascal-repeat',
     '6c-basic-column-repeat', '7-cd-comparison-repeat', '10-batch-repeat',
 })
-OLD_READER_EVIDENCE = {
+PREVIOUS_VALIDATION_TARGETS = {
     'output/playwright': 'archive/evidence/playwright',
     'private/reading-room-restored-review-2026-10-08': 'archive/evidence/reading-room-restored-review-2026-10-08',
+    'build/cd1-browser-check': 'archive/cd1/evidence/cd1-browser-check',
+    'build/cd1-reference-catalog-replay': 'archive/cd1/evidence/cd1-reference-catalog-replay',
 }
 
 
@@ -58,7 +60,7 @@ def destination(relative):
     if name == 'pdf-restoration' and not tail:
         # This historical container spans several canonical issue directories.
         return str(path)
-    if f'{parent}/{name}' in OLD_READER_EVIDENCE:
+    if f'{parent}/{name}' in PREVIOUS_VALIDATION_TARGETS:
         base = f'work/validation/{name}'
     elif parent == 'output':
         base = f'archive/migrations/unclassified/output/{name}'
@@ -203,11 +205,11 @@ def install_compatibility(root, rows, retired=()):
         if old == 'data':
             continue
         link = legacy / old
-        previous = OLD_READER_EVIDENCE.get(old)
+        previous = PREVIOUS_VALIDATION_TARGETS.get(old)
         if previous and new == destination(old):
             # An empty work tree must accept new files through the old path.
             (root / new).mkdir(parents=True, exist_ok=True)
-            # Older installations can still have the October archive target.
+            # Older installations can still have the previous archive target.
             # Replace only that exact symlink, leaving other conflicts visible.
             if link.is_symlink() and link.resolve() == root / previous:
                 with tempfile.TemporaryDirectory(dir=link.parent) as tmp:

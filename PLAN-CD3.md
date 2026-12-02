@@ -1,5 +1,10 @@
 # CD3 extraction and private reference plan
 
+The December 2 storage pass preserved the three earlier supplement files for
+`topic-0859` needed to rebuild the selected manifest. The June 1995 native
+group lists the topic as an article.
+[CD3 recovery procedure](docs/STORAGE.md#rebuilding-the-selected-cd2-and-cd3-references)
+
 Storage update, 2026-10-16: retain `archive/cd3/reference/`,
 `archive/cd3/extraction/`, and the packages/evidence under `archive/cd3/`.
 Historical paths below remain compatible. Builders refuse existing results by

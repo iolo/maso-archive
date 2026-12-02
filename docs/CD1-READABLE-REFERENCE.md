@@ -75,6 +75,11 @@ omissions can exist in either source. Paper verification remains pending through
 
 ## Rebuild and checks
 
+To reproduce the selected manifest from a fresh working directory, use the
+step 20 exporter at `6fc15db3`. The storage guide gives the setup for the
+commands below and the separate revision for the historical catalog replay.
+[CD1 recovery procedure](STORAGE.md#cd1-reference-and-catalog-replay)
+
 ```sh
 make export-cd1-reference
 make check-cd1-reference

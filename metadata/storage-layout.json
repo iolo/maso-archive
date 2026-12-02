@@ -1122,7 +1122,7 @@
     },
     {
       "from": "build/cd1-browser-check",
-      "to": "archive/cd1/evidence/cd1-browser-check"
+      "to": "work/validation/cd1-browser-check"
     },
     {
       "from": "build/cd1-codec-review",
@@ -1210,7 +1210,7 @@
     },
     {
       "from": "build/cd1-reference-catalog-replay",
-      "to": "archive/cd1/evidence/cd1-reference-catalog-replay"
+      "to": "work/validation/cd1-reference-catalog-replay"
     },
     {
       "from": "build/cd1-reference-initial",
@@ -4829,6 +4829,11 @@
       "date": "2026-11-26",
       "record": "metadata/catalog/storage-retirement-reader-previews-2026-11-26.json",
       "summary": "Retired four obsolete reader aliases. The original migration journal retains their historical destinations."
+    },
+    {
+      "date": "2026-12-02",
+      "record": "metadata/catalog/preservation/cd1-storage-cleanup-2026-12-02.json",
+      "summary": "The verified catalog replay and browser-check configuration moved to validation storage. CD1 keeps its selected reference, initial edition, reviewed packages and stage history."
     }
   ],
   "retired_aliases": [

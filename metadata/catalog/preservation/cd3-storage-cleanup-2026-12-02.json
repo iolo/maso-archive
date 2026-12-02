@@ -1,0 +1,271 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-02",
+  "disc": "cd3",
+  "scope": "Local archive cleanup and recovery of the selected native reference.",
+  "selected_manifest": {
+    "path": "archive/cd3/reference/manifest.json",
+    "bytes": 1921887,
+    "sha256": "dcda5d327727d932b16ba5fd3555443d643853f67e0f32da7c59fb9ce7393dc5"
+  },
+  "archive_before": {
+    "files": 12926,
+    "regular_file_inodes": 12926,
+    "directories": 2479,
+    "allocated_bytes": 1653825536,
+    "allocated_regular_bytes": 1643466752,
+    "logical_file_bytes": 1610514497
+  },
+  "archive_after": {
+    "files": 12929,
+    "regular_file_inodes": 12929,
+    "directories": 2481,
+    "allocated_bytes": 1654038528,
+    "allocated_regular_bytes": 1643671552,
+    "logical_file_bytes": 1610711281
+  },
+  "archive_allocated_bytes_change": 212992,
+  "retired_paths": [],
+  "preexisting_files_hashes_and_inodes_verified": 12926,
+  "accounted_original_directories": 2479,
+  "original_roles": [
+    "extraction",
+    "evidence",
+    "reference"
+  ],
+  "duplicate_group_analysis": {
+    "extraction/main, reference/groups, reference/media-sources": {
+      "groups": 1011,
+      "extra_inodes": 2058,
+      "overlap_allocated_bytes": 351899648
+    },
+    "extraction/main, reference/groups, reference/media-sources, reference/unassigned-media": {
+      "groups": 2,
+      "extra_inodes": 10,
+      "overlap_allocated_bytes": 839680
+    },
+    "extraction/main, reference/media-sources": {
+      "groups": 41,
+      "extra_inodes": 41,
+      "overlap_allocated_bytes": 7811072
+    },
+    "extraction/main, reference/media-sources, reference/unassigned-media": {
+      "groups": 506,
+      "extra_inodes": 1021,
+      "overlap_allocated_bytes": 204836864
+    },
+    "reference/groups": {
+      "groups": 18,
+      "extra_inodes": 32,
+      "overlap_allocated_bytes": 1257472
+    },
+    "reference/groups, reference/style.css": {
+      "groups": 1,
+      "extra_inodes": 18,
+      "overlap_allocated_bytes": 73728
+    },
+    "reference/groups, reference/supplements": {
+      "groups": 1,
+      "extra_inodes": 1,
+      "overlap_allocated_bytes": 4096
+    },
+    "reference/supplements": {
+      "groups": 20,
+      "extra_inodes": 20,
+      "overlap_allocated_bytes": 81920
+    }
+  },
+  "overlap_allocated_bytes_before": 566804480,
+  "measurement": "Counted 512-byte st_blocks once per device and inode; directory blocks included in totals. Overlap uses only additional regular-file inodes with the same length and SHA-256.",
+  "source_drill": {
+    "iso": {
+      "path": "masocd-3.iso",
+      "bytes": 327081984,
+      "sha256": "7c269df8479c72919863f27b68dceb6fe8b567a18f27eb9481655e15e4ae17d0"
+    },
+    "iso_tool": "7-Zip 26.00 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-02-12",
+    "extracted_files": 137,
+    "extracted_directories": 14,
+    "verified_probe_files": {
+      "main/raw": 1572,
+      "list/raw": 3
+    },
+    "inventory": {
+      "path": "build/cd3-preservation/inventory.json",
+      "bytes": 467381,
+      "sha256": "54f49789e2085da95abd1e40dd713329e492a2d25adb1f90ecbaadac6cd2179c"
+    },
+    "candidates": {
+      "path": "build/cd3-preservation/candidates.json",
+      "bytes": 2512667,
+      "sha256": "c6d132af00484b02e0fd344e06485ee535a2386c68922025625ab19ac63647a3"
+    },
+    "decoder": {
+      "repository": "https://github.com/joncampbell123/helpdeco",
+      "revision": "b9c187a20d83a3e738d8fe073eb924a8b7264c5c",
+      "arguments": {
+        "main": [
+          "../../../../masocd-3/MASO3.M14",
+          "/g"
+        ],
+        "list": [
+          "../../../../masocd-3/LIST.M14",
+          "/g"
+        ]
+      }
+    }
+  },
+  "native_rebuild": {
+    "ordinary_build_manifest": "c67435df509c3af245e4c72b1fbdf1cce828b16bc97ad1ca5badb2d9ba22921e",
+    "recovery_observation": "A fresh ordinary build omitted only the earlier three topic-0859 supplement files. Replay included their pinned bytes before native finalization. The accepted article and supplement indexes stayed identical.",
+    "recipe": {
+      "path": "metadata/catalog/preservation/cd-reference-replay.json",
+      "bytes": 895,
+      "sha256": "7b69166982b0fe9e4ba11d7fcaf56017662c231ff2751f710554d5f488dcf089"
+    },
+    "native_check": "make check-cd3-reference",
+    "all_rebuilt_file_paths_lengths_and_hashes_match": 11347,
+    "all_rebuilt_directories_match": 2471,
+    "ordinary_build_changed_files": [
+      "manifest.json"
+    ],
+    "ordinary_build_missing_files": [
+      "supplements/topic-0859/blocks.json",
+      "supplements/topic-0859/index.html",
+      "supplements/topic-0859/text.txt"
+    ],
+    "normalized_diagnostic_or_legacy_files_replayed": true
+  },
+  "retention": "Retained native figure originals, group copies, unassigned media, CAB attachments, earlier classification, supplements and missing-target records. The complete source queue and both decoder probes remain at their historical paths.",
+  "comparison": {
+    "cab_archives_listed": 105,
+    "cab_entries_verified": 2130,
+    "selected_cab_copies_verified": 79,
+    "distinct_selected_cab_digests": 74,
+    "decoder_bitmaps_compared_to_portable_media_sources": 1570,
+    "selected_counts": {
+      "article_candidates": 968,
+      "groups": 18,
+      "success": 792,
+      "partial": 176,
+      "failed": 0,
+      "supplemental_topics": 1368,
+      "supplement_success": 1118,
+      "supplement_partial": 250,
+      "supplement_failed": 0,
+      "source_media": 1570,
+      "unassigned_media": 511,
+      "article_media_occurrences": 1139,
+      "figure_links": 971,
+      "resolved_figures": 969,
+      "copied_cab_actions": 79,
+      "output_files": 11346
+    },
+    "missing_native_relationships": {
+      "rtf_topics": 2336,
+      "article_candidates": 968,
+      "untitled_article_candidates": 1,
+      "author_bios": 12,
+      "auxiliary_topics": 1355,
+      "document_tails": 1,
+      "media_occurrences": 2384,
+      "article_media_occurrences": 1139,
+      "missing_media_occurrences": 253,
+      "figure_links": 971,
+      "resolved_figures": 969,
+      "missing_figure_sources": 8,
+      "cab_actions": 80,
+      "missing_cab_actions": 1,
+      "article_links": 1712,
+      "linked_text_only_supplements": 115,
+      "linked_author_bios": 12
+    },
+    "historical_topic_source": {
+      "byte_offset": 23035160,
+      "byte_length": 7637,
+      "sha256": "21afb578b36ac68d6634bfa40e4689b060d12e80cd63675d990869813fd61e28"
+    },
+    "added_evidence": [
+      {
+        "path": "archive/cd3/evidence/earlier-classifications/topic-0859/blocks.json",
+        "bytes": 189204,
+        "sha256": "4502bcd94182b8ce0b2374c34d912cd08a9d1aaee7d048b8f2dabd434c41b546"
+      },
+      {
+        "path": "archive/cd3/evidence/earlier-classifications/topic-0859/index.html",
+        "bytes": 4194,
+        "sha256": "d7cf52346feb1b3114de33cf1432705cb14416842cecab0522a8e48185e3b305"
+      },
+      {
+        "path": "archive/cd3/evidence/earlier-classifications/topic-0859/text.txt",
+        "bytes": 3386,
+        "sha256": "0ac64cb4c4fae3f70f0174302abac8721b458fd44a2df0258eeb937c57ac4e01"
+      }
+    ]
+  },
+  "verified_aliases": [
+    {
+      "from": "private/cd3-probe",
+      "to": "archive/cd3/extraction"
+    },
+    {
+      "from": "build/cd3-preservation",
+      "to": "archive/cd3/evidence/cd3-preservation"
+    },
+    {
+      "from": "build/cd3-reference",
+      "to": "archive/cd3/reference"
+    }
+  ],
+  "rollback": "No payload retired. Independent backup recovery was outside this local drill.",
+  "second_clean_build": {
+    "procedure": "docs/STORAGE.md#rebuilding-the-selected-cd2-and-cd3-references",
+    "manifest_sha256": "dcda5d327727d932b16ba5fd3555443d643853f67e0f32da7c59fb9ce7393dc5",
+    "native_checker": "passed"
+  },
+  "reader_validation": {
+    "source_manifest_sha256": "dcda5d327727d932b16ba5fd3555443d643853f67e0f32da7c59fb9ce7393dc5",
+    "staged_all_disc_counts": {
+      "covers": 173,
+      "tocEntries": 7110,
+      "mediaRecords": 9990,
+      "coverAssets": 145,
+      "texts": 3378,
+      "listings": 3212,
+      "articles": 3386,
+      "issues": 176
+    },
+    "required_thumbnails": true,
+    "installed_in_dist": false
+  },
+  "invalid_input_trial": {
+    "input": "altered historical supplement text",
+    "result": "rejected without publishing a destination"
+  },
+  "recovery_tools": {
+    "python": "3.14.4",
+    "pillow": "12.1.1",
+    "imagemagick": "Version: ImageMagick 7.1.2-18 Q16 x86_64 23822 https://imagemagick.org",
+    "code_sha256": {
+      "tools/replay_cd_reference.py": "f02b85f00ebd71cc4894ebe39bca8a86cfe99f8c44947d21ab8951ddfb44ae53",
+      "tools/build_cd2_reference.py": "0d5977bb57717dae13ec7c2dd7939cf80a67b426f2c9110ac45d9bdb34cade10",
+      "tools/build_cd3_reference.py": "fd653f785d7a4c34cf33d76d99a4e1eb302166e4c9ff2a1184c2cb074cf2808c",
+      "tools/verify_cd3_reference.py": "83f369654ddd27d07060e314252618a7d858f7685fba705e517d15f566ac5677"
+    }
+  },
+  "common_retention_rule": "Keep complete native references, decoder sources, distinct historical editions and their source records. Verified repeat QA belongs in working storage. Every pre-existing file was accounted for. No detached QA copy was found.",
+  "storage_outside_archive": {
+    "permanent_work_payloads_added": 0,
+    "dist_payloads_added": 0,
+    "transfer_bundles_changed": 0
+  },
+  "shared_input_checks": {
+    "transfer_sha256": "a18c40ba44c5be68316d60ccdd2210e236ff290b7d5b51149b972602151bed3a",
+    "payload_files": 7581,
+    "cd1_iso": {
+      "bytes": 351090688,
+      "sha256": "dabd54e6a516ba9e3a2c348b8d1eebddd8bd45d8be3c81c84855102a269d9a17"
+    },
+    "cd1_archive_receipt": "metadata/catalog/preservation/cd1-storage-cleanup-2026-12-02.json"
+  }
+}

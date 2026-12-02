@@ -9,6 +9,10 @@ counts, not article text.
 
 ## Reproduce and check
 
+For a byte-identical rebuild of the selected reference, use the tested
+replay procedure. It preserves the historical converter diagnostic in
+group `9404`. [CD2 recovery procedure](STORAGE.md#rebuilding-the-selected-cd2-and-cd3-references)
+
 Storage review, 2026-10-16: the completed reference remains preserved. The builder
 now refuses existing groups by default; use `--resume` to reuse verified groups,
 `--verify-existing` for comparison, or a fresh `--output` for a new revision.
@@ -27,11 +31,12 @@ revision; preserve their reviewed records and source pins.
    are recorded there.
 2. Run `make inventory-cd2-sources` and `make map-cd2-candidates` to verify the
    ISO, extracted files, decoded resources, and native candidate queue.
-3. Run `make build-cd2-reference`. Each CD-native group is an independent
-   resumable batch. Use `make build-cd2-reference CD2_ARGS=--resume` to verify
-   and reuse completed groups, or `CD2_ARGS=--verify-existing` to rebuild all
-   groups and compare all file bytes without replacing existing files.
-4. Run `make check-cd2-reference`. It checks source and output hashes, all
+3. For a new rendition, pass a fresh `--output` in `CD2_ARGS` to
+   `make build-cd2-reference`. Each CD-native group is a resumable batch.
+   With that output path, `--resume` reuses verified groups and
+   `--verify-existing` compares the result with a repeat build.
+4. Run `make check-cd2-reference` against the selected reference in its
+   expected location. It checks source and output hashes, all
    1,330 candidate identities and outcomes, article/media relationships, code
    listing bytes and whitespace, attachments, 58 supplemental topics, and every
    generated HTML link. The reviewed check covers 10,792 output files.

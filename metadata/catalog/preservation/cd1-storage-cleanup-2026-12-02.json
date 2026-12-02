@@ -1,0 +1,524 @@
+{
+  "schema_version": 1,
+  "disc": "cd1",
+  "date": "2026-12-02",
+  "scope": "Local archive cleanup and verified recovery of the selected CD1 reference and historical replay.",
+  "inputs": {
+    "iso": {
+      "bytes": 351090688,
+      "sha256": "dabd54e6a516ba9e3a2c348b8d1eebddd8bd45d8be3c81c84855102a269d9a17"
+    },
+    "extracted_files": 5828,
+    "extracted_directories": 375,
+    "probe_files": 7377,
+    "transfer": {
+      "path": "private/preservation/cd1-transfer/cd1-a0cf99712270-a18c40ba44c5.tar",
+      "bytes": 673433600,
+      "sha256": "a18c40ba44c5be68316d60ccdd2210e236ff290b7d5b51149b972602151bed3a"
+    },
+    "verified_transfer_payload_files": 7581
+  },
+  "disc_role_and_pin_check": {
+    "cd1": {
+      "iso": {
+        "path": "masocd-1.iso",
+        "bytes": 351090688,
+        "sha256": "dabd54e6a516ba9e3a2c348b8d1eebddd8bd45d8be3c81c84855102a269d9a17"
+      },
+      "selected_manifest": {
+        "bytes": 4816963,
+        "sha256": "f0c60ec00065a744922f42beaad83386b7eb1bf7fb5edc934e423ae6e1e533c6"
+      },
+      "directory_roles": [
+        "evidence",
+        "extraction",
+        "packages",
+        "reference"
+      ]
+    },
+    "cd2": {
+      "iso": {
+        "path": "masocd-2.iso",
+        "bytes": 197738496,
+        "sha256": "fc7b3047b2c6cc2555500faf43dc0b73ff877c2f5b01acdb32041615d2f31a0e"
+      },
+      "selected_manifest": {
+        "bytes": 109091,
+        "sha256": "dbe1dbfbb787fed2e9ae0df5519a673e4defe062552f221c12747c7c406f5e5c"
+      },
+      "directory_roles": [
+        "evidence",
+        "extraction",
+        "reference"
+      ]
+    },
+    "cd3": {
+      "iso": {
+        "path": "masocd-3.iso",
+        "bytes": 327081984,
+        "sha256": "7c269df8479c72919863f27b68dceb6fe8b567a18f27eb9481655e15e4ae17d0"
+      },
+      "selected_manifest": {
+        "bytes": 1921887,
+        "sha256": "dcda5d327727d932b16ba5fd3555443d643853f67e0f32da7c59fb9ce7393dc5"
+      },
+      "directory_roles": [
+        "evidence",
+        "extraction",
+        "reference"
+      ]
+    }
+  },
+  "archive_cd1_before": {
+    "directories": 103641,
+    "allocated_bytes": 16811753472,
+    "files": 227102,
+    "file_blocks": 16386285568,
+    "logical_file_bytes": 15795601545
+  },
+  "archive_cd1_after": {
+    "directories": 95124,
+    "allocated_bytes": 15639171072,
+    "files": 200274,
+    "file_blocks": 15248596992,
+    "logical_file_bytes": 14733619917
+  },
+  "archive_allocated_bytes_released": 1172582400,
+  "retained_files_checked": 200273,
+  "retained_directories_checked": 95123,
+  "retained_path_hash_and_inode_comparison": "matched",
+  "historical_reference_trials": {
+    "cd1-reference-catalog-replay": {
+      "files": 26828,
+      "directories": 8516,
+      "original_manifest_sha256": "051b55b198a270d9764e8526cde8a1c926fc62f974011149cd6d1dd6d2c7e791",
+      "changed_payloads": [],
+      "matches_at_same_path": 26827
+    },
+    "cd1-reference-initial": {
+      "files": 26828,
+      "directories": 8516,
+      "original_manifest_sha256": "38a3d33ed9bb3553be571c59c145ea2f0dce7ff070320c0aa0f9af9faab60607",
+      "changed_payloads": [
+        "index.html"
+      ],
+      "matches_at_same_path": 26826
+    }
+  },
+  "dispositions": [
+    {
+      "historical_alias": "build/cd1-reference-catalog-replay",
+      "working_output": "work/validation/cd1-reference-catalog-replay",
+      "disposition": "Retired the generated catalog replay from the archive after native export and file-by-file comparison. Its original manifest enumerates each relative path, length and SHA-256. The selected reference supplies the same payload at each path.",
+      "original_manifest": {
+        "path": "archive/cd1/evidence/storage-cleanup-2026-12-02/catalog-replay-manifest.json",
+        "bytes": 4816963,
+        "sha256": "051b55b198a270d9764e8526cde8a1c926fc62f974011149cd6d1dd6d2c7e791"
+      },
+      "source_revision": "d81b7060bb47f147f494a8eae3f93109c0e4df92",
+      "native_check": {
+        "files_checked": 26828,
+        "html_pages": 7994,
+        "local_links_checked": 81086,
+        "articles": 1088,
+        "paragraphs": 458678,
+        "listings": 3125
+      },
+      "work_validation": {
+        "directories": 8517,
+        "allocated_bytes": 1177399296,
+        "files": 26828,
+        "file_blocks": 1142505472,
+        "logical_file_bytes": 1066798555
+      },
+      "work_rollback": {
+        "directories": 8517,
+        "allocated_bytes": 1177399296,
+        "files": 26828,
+        "file_blocks": 1142505472,
+        "logical_file_bytes": 1066798555
+      },
+      "original_tree_usage": {
+        "directories": 8517,
+        "allocated_bytes": 1177399296,
+        "files": 26828,
+        "file_blocks": 1142505472,
+        "logical_file_bytes": 1066798555
+      },
+      "original_path": "archive/cd1/evidence/cd1-reference-catalog-replay"
+    },
+    {
+      "historical_alias": "build/cd1-browser-check/config.json",
+      "working_output": "work/validation/cd1-browser-check/config.json",
+      "disposition": "Browser launch setting moved to validation storage. Original UTF-8 contents are included for replay.",
+      "original_bytes": 36,
+      "sha256": "2084bf6706399cb19d6067a9783f988dda7a79492c25a589ac591a7bdf92a439",
+      "utf8_contents": "{\"allowUnrestrictedFileAccess\":true}",
+      "work_validation": {
+        "directories": 1,
+        "allocated_bytes": 8192,
+        "files": 1,
+        "file_blocks": 4096,
+        "logical_file_bytes": 36
+      },
+      "work_rollback": {
+        "directories": 1,
+        "allocated_bytes": 8192,
+        "files": 1,
+        "file_blocks": 4096,
+        "logical_file_bytes": 36
+      },
+      "original_tree_usage": {
+        "directories": 1,
+        "allocated_bytes": 8192,
+        "files": 1,
+        "file_blocks": 4096,
+        "logical_file_bytes": 36
+      },
+      "original_path": "archive/cd1/evidence/cd1-browser-check/config.json"
+    }
+  ],
+  "retained_history": {
+    "initial_reference": "Distinct historical index and exporter identity. Retained as a full native tree.",
+    "packages_and_retries": "Retained the package, sample, stage, failure and review records at their original paths. Native historical validators consume the recorded checkpoint trees.",
+    "trees_compared": {
+      "cd1-article-probe": {
+        "files": 22,
+        "logical_bytes": 15635809,
+        "matches_19b_or_step20": 6
+      },
+      "cd1-association-pass": {
+        "files": 40634,
+        "logical_bytes": 4577814258,
+        "matches_19b_or_step20": 17199,
+        "failure_records": 126,
+        "verified_stage_checkpoints": 5435,
+        "verified_stage_outputs": 24914
+      },
+      "cd1-association-sample": {
+        "files": 738,
+        "logical_bytes": 38452367,
+        "verified_stage_checkpoints": 124,
+        "verified_stage_outputs": 578,
+        "matches_19b_or_step20": 230
+      },
+      "cd1-associations": {
+        "files": 1223,
+        "logical_bytes": 18912235,
+        "verified_stage_checkpoints": 2,
+        "verified_stage_outputs": 1221,
+        "matches_19b_or_step20": 12
+      },
+      "cd1-batch": {
+        "files": 47134,
+        "logical_bytes": 4674512176,
+        "failure_records": 1087,
+        "matches_19b_or_step20": 15197,
+        "verified_stage_checkpoints": 7082,
+        "verified_stage_outputs": 32828
+      },
+      "cd1-blocks": {
+        "files": 2,
+        "logical_bytes": 249590
+      },
+      "cd1-browser-check": {
+        "files": 1,
+        "logical_bytes": 36
+      },
+      "cd1-codec-review": {
+        "files": 42,
+        "logical_bytes": 186934378,
+        "verified_stage_checkpoints": 1,
+        "verified_stage_outputs": 41
+      },
+      "cd1-font-declaration-pass": {
+        "files": 8670,
+        "logical_bytes": 331739419,
+        "matches_19b_or_step20": 8359,
+        "verified_stage_checkpoints": 15,
+        "verified_stage_outputs": 67
+      },
+      "cd1-font-declaration-review": {
+        "files": 22,
+        "logical_bytes": 52803366,
+        "verified_stage_checkpoints": 2,
+        "verified_stage_outputs": 20
+      },
+      "cd1-font-declaration-sample": {
+        "files": 671,
+        "logical_bytes": 48576975,
+        "verified_stage_checkpoints": 105,
+        "verified_stage_outputs": 546,
+        "matches_19b_or_step20": 274
+      },
+      "cd1-font-pass": {
+        "files": 10831,
+        "logical_bytes": 592294372,
+        "matches_19b_or_step20": 8932,
+        "verified_stage_checkpoints": 414,
+        "verified_stage_outputs": 1854
+      },
+      "cd1-font-review": {
+        "files": 90,
+        "logical_bytes": 383252616,
+        "verified_stage_checkpoints": 1,
+        "verified_stage_outputs": 89
+      },
+      "cd1-font-sample": {
+        "files": 570,
+        "logical_bytes": 65801432,
+        "verified_stage_checkpoints": 93,
+        "verified_stage_outputs": 453,
+        "matches_19b_or_step20": 217
+      },
+      "cd1-image-probe": {
+        "files": 58,
+        "logical_bytes": 2212473,
+        "matches_19b_or_step20": 19
+      },
+      "cd1-images": {
+        "files": 36,
+        "logical_bytes": 146348,
+        "matches_19b_or_step20": 19
+      },
+      "cd1-index": {
+        "files": 4,
+        "logical_bytes": 3615023
+      },
+      "cd1-markdown": {
+        "files": 3,
+        "logical_bytes": 185715
+      },
+      "cd1-oem-pass": {
+        "files": 8829,
+        "logical_bytes": 359087315,
+        "matches_19b_or_step20": 8829,
+        "verified_stage_checkpoints": 20,
+        "verified_stage_outputs": 89
+      },
+      "cd1-oem-sample": {
+        "files": 308,
+        "logical_bytes": 37916702,
+        "verified_stage_checkpoints": 49,
+        "verified_stage_outputs": 247,
+        "matches_19b_or_step20": 134
+      },
+      "cd1-ordinary-font-pass": {
+        "files": 8571,
+        "logical_bytes": 330353723,
+        "matches_19b_or_step20": 8251,
+        "verified_stage_checkpoints": 11,
+        "verified_stage_outputs": 49
+      },
+      "cd1-ordinary-font-review": {
+        "files": 9,
+        "logical_bytes": 24902753,
+        "verified_stage_checkpoints": 1,
+        "verified_stage_outputs": 8
+      },
+      "cd1-ordinary-font-sample": {
+        "files": 783,
+        "logical_bytes": 65277404,
+        "verified_stage_checkpoints": 134,
+        "verified_stage_outputs": 633,
+        "matches_19b_or_step20": 228
+      },
+      "cd1-paragraph": {
+        "files": 4,
+        "logical_bytes": 4485
+      },
+      "cd1-preservation": {
+        "files": 1,
+        "logical_bytes": 3111986
+      },
+      "cd1-processing-inventory": {
+        "files": 10,
+        "logical_bytes": 12263563
+      },
+      "cd1-reference-catalog-replay": {
+        "files": 26828,
+        "logical_bytes": 1066798555,
+        "matches_19b_or_step20": 26827
+      },
+      "cd1-reference-initial": {
+        "files": 26828,
+        "logical_bytes": 1066798456,
+        "matches_19b_or_step20": 26826
+      },
+      "cd1-rtf-inventory": {
+        "files": 2,
+        "logical_bytes": 7004750
+      },
+      "cd1-sample-initial": {
+        "files": 396,
+        "logical_bytes": 49159265,
+        "verified_stage_checkpoints": 65,
+        "verified_stage_outputs": 306,
+        "matches_19b_or_step20": 136,
+        "failure_records": 6
+      },
+      "cd1-second-article": {
+        "files": 44,
+        "logical_bytes": 2966185,
+        "matches_19b_or_step20": 30
+      },
+      "cd1-second-probe": {
+        "files": 1,
+        "logical_bytes": 1089593
+      },
+      "cd1-symbol-arrow-sample": {
+        "files": 417,
+        "logical_bytes": 50856999,
+        "failure_records": 2,
+        "verified_stage_checkpoints": 66,
+        "verified_stage_outputs": 339,
+        "matches_19b_or_step20": 136
+      },
+      "cd1-symbol-pass": {
+        "files": 8674,
+        "logical_bytes": 323114336,
+        "matches_19b_or_step20": 8423
+      },
+      "cd1-symbol-review": {
+        "files": 8,
+        "logical_bytes": 13754156,
+        "verified_stage_checkpoints": 1,
+        "verified_stage_outputs": 7
+      },
+      "cd1-symbol-sample": {
+        "files": 71,
+        "logical_bytes": 10833277,
+        "verified_stage_checkpoints": 11,
+        "verified_stage_outputs": 56,
+        "matches_19b_or_step20": 22
+      },
+      "cd1-text": {
+        "files": 4,
+        "logical_bytes": 6553094
+      },
+      "extraction": {
+        "files": 7377,
+        "logical_bytes": 272378566,
+        "matches_19b_or_step20": 6106
+      },
+      "packages": {
+        "files": 358,
+        "logical_bytes": 31439239,
+        "matches_19b_or_step20": 289
+      },
+      "reference": {
+        "files": 26828,
+        "logical_bytes": 1066798555,
+        "matches_19b_or_step20": 26828
+      }
+    },
+    "comparison": "Counted file paths whose length and SHA-256 also occur in the selected 19b tree or step 20 reference. Counts include self-matches in those two trees.",
+    "stage_checkpoints_verified": 13632,
+    "stage_outputs_verified": 64345,
+    "other_checkpoints_verified": 440,
+    "other_checkpoint_outputs_verified": 50168
+  },
+  "selected_rebuild": {
+    "source_revision": "6fc15db3e53c29765181899443567866bb27c4c0",
+    "toc_snapshot": "15d932cf6a34f14981b07ff875d1b5be4f43a525063c303d2d99f54169987727",
+    "native_manifest_sha256": "f0c60ec00065a744922f42beaad83386b7eb1bf7fb5edc934e423ae6e1e533c6",
+    "native_check": {
+      "files_checked": 26828,
+      "html_pages": 7994,
+      "local_links_checked": 81086,
+      "articles": 1088,
+      "paragraphs": 458678,
+      "listings": 3125
+    },
+    "inputs": [
+      {
+        "path": "metadata/catalog/batch-runs/cd1-readable-reference.json",
+        "bytes": 1801,
+        "sha256": "2eedb7967c12c05c171d42be7692274f578940f198ed715070c5026e7add8038"
+      },
+      {
+        "path": "metadata/catalog/batch-runs/cd1-oem-pass.json",
+        "bytes": 82413,
+        "sha256": "a687459e798d89e5c5de22aedb0cda4885446e3d093dc2f0252f0e96b7344ec4"
+      },
+      {
+        "path": "archive/cd1/evidence/cd1-processing-inventory/manifest.json",
+        "bytes": 22249,
+        "sha256": "245c6039515e6a2dfd35936591f248f76ad946933d6f32b72fcfd456502d9ae9"
+      },
+      {
+        "path": "archive/cd1/extraction/manifest.json",
+        "bytes": 1109026,
+        "sha256": "4fde5f744cfeb16dae303b0fae07b2bdbf5c3c12906d21e09937c13191126632"
+      },
+      {
+        "path": "metadata/catalog/batch-profiles/cd1-shared-policy.json",
+        "bytes": 6234,
+        "sha256": "ad8ee5ada955b8c8ea693b9916295333dc48db8011bf106cd8e28b742a1d4040"
+      },
+      {
+        "path": "metadata/catalog/toc-snapshots/15d932cf6a34f14981b07ff875d1b5be4f43a525063c303d2d99f54169987727.json",
+        "bytes": 2866,
+        "sha256": "89c4c52c1baa388a7d4753092049b67782c43e292a50c6a504f323592d47ccb5"
+      }
+    ],
+    "historical_decoding_tables": [
+      {
+        "path": "metadata/reference/adobe-symbol.txt",
+        "bytes": 10489,
+        "sha256": "deb78ca840a429311939b9d165890873f71fb23ef223ceeb144a6c6d641a7e52"
+      },
+      {
+        "path": "metadata/reference/microsoft-cp437.txt",
+        "bytes": 9794,
+        "sha256": "6bad4dabcdf5940227c7d81fab130dcb18a77850b5d79de28b5dc4e047b0aaac"
+      }
+    ],
+    "tool_versions": {
+      "python": "3.14.4",
+      "pillow": "12.1.1",
+      "imagemagick": "Version: ImageMagick 7.1.2-18 Q16 x86_64 23822 https://imagemagick.org"
+    }
+  },
+  "reader_staging_check": {
+    "covers": 173,
+    "tocEntries": 7110,
+    "mediaRecords": 9990,
+    "coverAssets": 145,
+    "texts": 3378,
+    "listings": 3212,
+    "articles": 3386,
+    "issues": 176
+  },
+  "cd1_aliases_verified": 41,
+  "existing_unrelated_pdf_layout_discrepancies": 516,
+  "rollback": {
+    "path": "work/storage-rollback/cd1-2026-12-02",
+    "status": "Both original trees verified on the working disk. Keep until a restore from independent storage succeeds.",
+    "independent_restore_verified": false
+  },
+  "transfer_bundle_storage": {
+    "directories": 1,
+    "allocated_bytes": 673452032,
+    "files": 3,
+    "file_blocks": 673447936,
+    "logical_file_bytes": 673434250
+  },
+  "publication": "Reader export and check ran in working storage. No publication output was installed.",
+  "reader_source_pins": [
+    {
+      "disc": "cd1",
+      "manifest_sha256": "f0c60ec00065a744922f42beaad83386b7eb1bf7fb5edc934e423ae6e1e533c6"
+    },
+    {
+      "disc": "cd2",
+      "manifest_sha256": "dbe1dbfbb787fed2e9ae0df5519a673e4defe062552f221c12747c7c406f5e5c"
+    },
+    {
+      "disc": "cd3",
+      "manifest_sha256": "dcda5d327727d932b16ba5fd3555443d643853f67e0f32da7c59fb9ce7393dc5"
+    }
+  ],
+  "reader_staging_verification": "The all-disc export with the rebuilt CD1 reference and the reader checker with required thumbnails both passed before and after the alias change.",
+  "allocation_method": "Allocated bytes include directories and regular files, using 512-byte st_blocks and counting each device and inode once per measured tree. Archive reduction excludes separate working, rollback, transfer and publication storage."
+}
