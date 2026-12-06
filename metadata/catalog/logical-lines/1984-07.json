@@ -60,6 +60,81 @@
         "joins": []
       }
     },
+    "0018": {
+      "cat": {
+        "format": "txt",
+        "joins": []
+      },
+      "cat-com": {
+        "format": "txt",
+        "joins": []
+      },
+      "cat-mbasic": {
+        "format": "txt",
+        "joins": [
+          {
+            "match": "Total 24k in 1 files,\n8k available",
+            "replacement": "Total 24k in 1 files, 8k available"
+          }
+        ]
+      },
+      "ddt": {
+        "format": "txt",
+        "joins": []
+      },
+      "directory-all": {
+        "format": "txt",
+        "joins": []
+      },
+      "directory-b": {
+        "format": "txt",
+        "joins": []
+      },
+      "directory-com": {
+        "format": "txt",
+        "joins": []
+      },
+      "dump-excerpt": {
+        "format": "txt",
+        "joins": []
+      },
+      "mft": {
+        "format": "txt",
+        "joins": []
+      },
+      "pip-console": {
+        "format": "txt",
+        "joins": []
+      },
+      "pip-echo": {
+        "format": "txt",
+        "joins": []
+      },
+      "pip-stat": {
+        "format": "txt",
+        "joins": []
+      },
+      "stat-dsk": {
+        "format": "txt",
+        "joins": []
+      },
+      "stat-mft": {
+        "format": "txt",
+        "joins": []
+      },
+      "stat-remap": {
+        "format": "txt",
+        "joins": []
+      },
+      "stat-val": {
+        "format": "txt",
+        "joins": []
+      },
+      "submit": {
+        "format": "txt",
+        "joins": []
+      }
+    },
     "0019": {
       "adc-examples": {
         "format": "asm",
