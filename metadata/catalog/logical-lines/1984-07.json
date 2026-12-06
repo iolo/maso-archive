@@ -960,8 +960,8 @@
           },
           " ",
           {
-            "decision": "Uncertain",
-            "reason": "The amount of padding inside the display string is unresolved."
+            "decision": "Keep",
+            "reason": "Blank display row in the archived listing."
           },
           {
             "decision": "Uncertain",

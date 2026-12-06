@@ -2,6 +2,8 @@
 
 ## July 1984 logical listings · 2026-12-07
 
+The thirteenth July batch restores Digger (0010) as separate BASIC, monitor-command and hex exports. Line 20 now loads DIG.OBJ. The 21 DATA values on line 40 match the loader range 770–790. The hex listing has 36 consecutively addressed rows starting at $4000. One blank row on line 560 is kept. Seven boundaries remain uncertain, including the absent operator before 9 on line 50, display-string padding and an illegible board index. July now has **112 exports and 4,443 logical lines**. Execution remains unverified.
+
 The twelfth July batch restores HOSTAGE (0009). The three DATA runs contain 144, 158 and 66 fields respectively, matching the three READ loops on lines 1080–1100. The malformed field “21-” on line 1140 is preserved. The break in the centered title on line 1070 retains uncertain spacing before its closing plus signs. July now has **109 exports and 4,263 logical lines**. Execution remains unverified.
 
 The eleventh July batch restores BOAT EXPLORATION (0011). The seven DATA records supply 12 hexadecimal bytes each, matching the nested character-definition loops on lines 700–750. The same descending music phrase is recovered in three routines. Nine display-glyph boundaries and the two adjacent PLAY commands on lines 180 and 182 retain uncertain breaks. July now has **108 exports and 4,136 logical lines**. Execution remains unverified.
