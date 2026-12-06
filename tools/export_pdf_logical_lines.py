@@ -87,7 +87,7 @@ def apply_joins(text, spec, group):
     return text
 
 
-def export(plan, output):
+def export(plan, output, reader=None):
     volume = ROOT / 'archive/pdf' / plan['volume']
     pin = read(volume / 'reference/storage.json')['recipe']
     recipe = checked(ROOT / pin['path'], pin)
@@ -105,7 +105,10 @@ def export(plan, output):
         if (data or downloads) and [hashlib.sha256(data).hexdigest()] != [d['sha256'] for d in downloads]:
             raise ValueError(f'Code blocks differ from the reference download: {key}')
         blocks = {b['id']: b['text'] for b in article['blocks'] if b['kind'] == 'code'}
+        source_groups = {g['listing_id']: g for g in corrections.get('listing_groups', [])}
+        entries = []
         for group, joins in groups.items():
+            spec = joins
             if 'block' in joins:
                 block, = [b for b in article['blocks'] if b['id'] == joins['block']]
                 rows = block['text'].splitlines()
@@ -142,12 +145,21 @@ def export(plan, output):
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_bytes(text.encode())
             counts[f'{key}/{group}'] = count
+            if reader is not None:
+                ids = [spec['block']] if 'block' in spec else source_groups[group]['block_ids']
+                entries.append(dict(blocks=ids, file=path.name, text=text, row=spec.get('rows', [1])[0]))
+        if reader is not None:
+            reader[article['id']] = sorted(entries, key=lambda entry: entry['row'])
     return counts
 
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('volume')
+    parser.add_argument('--reader', type=Path, help='Write the volunteer reader listing projection')
     args = parser.parse_args()
     plan = read(ROOT / f'metadata/catalog/logical-lines/{args.volume}.json')
-    print(export(plan, ROOT / 'work/logical-lines' / args.volume))
+    reader = {} if args.reader else None
+    print(export(plan, ROOT / 'work/logical-lines' / args.volume, reader))
+    if args.reader:
+        args.reader.write_text(json.dumps(reader, ensure_ascii=False), encoding='utf-8')

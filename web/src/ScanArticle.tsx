@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import reviewedListings from 'virtual:reviewed-listings'
 import { Link, useSearchParams, useNavigate } from 'react-router-dom'
 import { ScanRegionReview, ScanText } from './ScanRegionReview'
 import { type ArticleDoc, type Availability, type Block, type ScanData, type VerificationStatus, articlePath, dateOf, issuePath, sourceUrl, tocPath, pageForRegion, sourcePageLabel } from './data'
@@ -30,6 +31,7 @@ export function ScanReview({ scan }: { scan: ScanData }) {
 export function ScanArticle({ doc }: { doc: ArticleDoc }) {
   const scan = doc.scan!
   const article = doc.article
+  const articleListings = reviewedListings[article.article_id] || []
   const bylineBlock = doc.blocks.find(b => b.type === 'byline' && article.byline && blockText(b).includes(article.byline))
   const byline = bylineBlock ? blockText(bylineBlock) : article.byline
   const [params] = useSearchParams()
@@ -86,7 +88,7 @@ export function ScanArticle({ doc }: { doc: ArticleDoc }) {
     {scan.regions.length > 0 && <p className="review-start"><Link to={regionPath(article.article_id, scan.regions[0].id)}>원문과 나란히 검토하기 →</Link><span>쪽과 영역을 넘기며 교정문 · 원문 · 교정 전 OCR를 확인합니다.</span></p>}
     {sectionId && !section && <p className="notice">요청한 절을 찾을 수 없습니다. 아래 본문과 차례를 확인하세요.</p>}
     <nav className="article-actions" aria-label="스캔 글 자료">
-      {scan.downloads.filter(pin => pin.path.split('/').pop()?.toLowerCase() !== 'raw-ocr.zip').map(pin => <a key={pin.path} href={sourceUrl(pin.path)} download>{downloadLabel(pin.path)}</a>)}
+      {scan.downloads.filter(pin => pin.path.split('/').pop()?.toLowerCase() !== 'raw-ocr.zip').map(pin => <a key={pin.path} href={sourceUrl(pin.path)} download>{articleListings.length && pin.path.endsWith('/listing.txt') ? '인쇄 줄바꿈 원문 · UTF-8' : downloadLabel(pin.path)}</a>)}
       {scan.packagePath && <a href={sourceUrl(scan.packagePath)} target="_blank" rel="noreferrer">복원 기록</a>}
       <a href="#scan-regions" onClick={e => { e.preventDefault(); document.getElementById('scan-regions')?.scrollIntoView() }}>스캔 영역 목록</a>
     </nav>
@@ -101,9 +103,23 @@ export function ScanArticle({ doc }: { doc: ArticleDoc }) {
           {figure.caption && <figcaption>{figure.caption}</figcaption>}{regionLinks(figure.region_ids)}
         </figure>
       }
+      const listings = articleListings.filter(entry => entry.blocks.includes(block.scanBlockId || ''))
       const text = blockText(block)
       return <section key={block.id} id={block.id} tabIndex={-1} className={block.preformatted ? 'code-section' : 'scan-text'} data-scan-block={block.scanBlockId}>
-        {block.preformatted ? <pre><code>{text}</code></pre> : block.type === 'heading' || block.type === 'title' ? <h2>{text}</h2> : <ScanText text={text} />}
+        {block.preformatted ? (listings.length ? null : <pre><code>{text}</code></pre>) : block.type === 'heading' || block.type === 'title' ? <h2>{text}</h2> : <ScanText text={text} />}
+        {listings.filter(entry => entry.blocks[0] === block.scanBlockId).map(entry => <div key={entry.file}>
+          <a href={'data:text/plain;charset=utf-8,' + encodeURIComponent(entry.text)} download={entry.file}>{entry.file}</a>
+          <pre onCopy={event => {
+            const code = event.currentTarget.querySelector('code')
+            const selection = window.getSelection()
+            if (!code || !selection || selection.rangeCount !== 1) return
+            const range = selection.getRangeAt(0)
+            if (range.toString() === entry.text && code.contains(range.commonAncestorContainer)) {
+              event.clipboardData.setData('text/plain', entry.text)
+              event.preventDefault()
+            }
+          }}><code>{entry.text}</code></pre>
+        </div>)}
         {regionLinks(block.regionIds || [])}
       </section>
     })}</div>}

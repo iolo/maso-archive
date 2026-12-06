@@ -11,6 +11,15 @@ const base = process.env.READING_ROOM_BASE || '/'
 export default defineConfig({
   base,
   plugins: [
+    {
+      name: 'reviewed-listings',
+      resolveId(id) { if (id === 'virtual:reviewed-listings') return '\0' + id },
+      load(id) {
+        if (id !== '\0virtual:reviewed-listings') return
+        const file = process.env.READING_ROOM_LISTINGS
+        return 'export default ' + (file ? JSON.stringify(JSON.parse(fs.readFileSync(path.resolve(project, file), 'utf8'))) : '{}')
+      },
+    },
     react(),
     tailwindcss(),
     {

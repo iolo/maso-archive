@@ -42,7 +42,16 @@ class PDFLogicalLines(unittest.TestCase):
         plan = read(ROOT / 'metadata/catalog/logical-lines/1984-05.json')
         with TemporaryDirectory() as folder:
             root = Path(folder)
-            counts = export(plan, root)
+            reader = {}
+            counts = export(plan, root, reader)
+            displayed = {}
+            for article_id, entries in reader.items():
+                for entry in entries:
+                    path = root / article_id[-4:] / entry['file']
+                    self.assertEqual(entry['text'].encode(), path.read_bytes())
+                    self.assertTrue(entry['blocks'])
+                    displayed[str(path.relative_to(root).with_suffix(''))] = entry['text']
+            self.assertEqual(set(displayed), set(counts))
             self.assertEqual(len(counts), 173)
             self.assertEqual(sum(counts.values()), 4931)
             raccoon = (root / '0031/raccoon-basic.bas').read_text().splitlines()
