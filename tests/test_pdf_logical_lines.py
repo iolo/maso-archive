@@ -12,8 +12,8 @@ class PDFLogicalLines(unittest.TestCase):
         with TemporaryDirectory() as folder:
             root = Path(folder)
             counts = export(plan, root)
-            self.assertEqual(len(counts), 147)
-            self.assertEqual(sum(counts.values()), 3198)
+            self.assertEqual(len(counts), 152)
+            self.assertEqual(sum(counts.values()), 3668)
             wedding = (root / '0011/wedding.bas').read_text().splitlines()
             self.assertEqual(len(wedding), 43)
             self.assertIn('for J=149 to 151:', wedding[2])
@@ -46,6 +46,18 @@ class PDFLogicalLines(unittest.TestCase):
             self.assertIn('COPY TO ⟨new file⟩ STRUCTURE”\n“USE', commands)
             transcript = (root / '0019/sort-uniq-physical-rows.txt').read_text()
             self.assertIn('Ikegami Kenji\nIkegami Kenji\n', transcript)
+            reset = (root / '0001/reset-example.bas').read_text()
+            self.assertIn('\n20 \n20 POKE', reset)
+            fishing = (root / '0012/fishing.bas').read_text()
+            self.assertIn('ON OM + 1 GOSUB 550,500', fishing)
+            self.assertIn('VTAB 22: PRINT "\nHIT ANY KEY"', fishing)
+            echo = (root / '0039/echo-music-patch.bas').read_text().splitlines()
+            self.assertIn("1103 'GOTO 880", echo)
+            data_index = read(ROOT / 'archive/pdf/1984-05/restoration/whole-issue/articles/0039/corrections.json')
+            for entry in data_index['data_statements']:
+                prefix = f"{entry['printed_line']} DATA "
+                row, = [s for s in echo if s.startswith(prefix)]
+                self.assertEqual([int(n) for n in row[len(prefix):].split(',')], entry['literal_values'])
             meteor = (root / '0008/meteor.bas').read_text().splitlines()
             self.assertIn('800 IF NOT(X=R)THENQ=Q-1:CURSOR18,15:PRINTQ:GOTO70', meteor)
             self.assertIn('1455 CURSOR8,18:PRINT"GAME OVER !":CURSOR7,20:PRINT" PRESS KEY Y/N ?"', meteor)

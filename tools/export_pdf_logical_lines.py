@@ -40,7 +40,7 @@ def project(data, corrections, group, joins):
                 raise ValueError(f'Invalid physical row: {row_id}')
             if i:
                 decision = separators[i - 1]
-                if isinstance(decision, dict) and decision.get('decision') == 'Uncertain' and decision.get('reason'):
+                if isinstance(decision, dict) and decision.get('decision') in ('Keep', 'Uncertain') and decision.get('reason'):
                     parts.append('\n')
                 elif isinstance(decision, dict) and decision.get('decision') == 'Join':
                     prefix = decision['indent']
@@ -104,6 +104,8 @@ def export(plan, output):
                 extension = 'bas'
                 text = project(data, corrections, group, joins)
                 count = sum(line['listing_id'] == group for line in corrections['logical_listing_line_index'])
+                count += sum(isinstance(boundary, dict) and boundary.get('decision') == 'Keep'
+                             for decisions in joins.values() for boundary in decisions)
             path = output / key / f'{group}.{extension}'
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_bytes(text.encode())

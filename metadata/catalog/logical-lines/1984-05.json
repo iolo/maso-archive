@@ -1,6 +1,50 @@
 {
   "articles": {
     "0001": {
+      "dos-utility": {
+        "dos-utility:1045:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "dos-utility:1050:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "dos-utility:325:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "dos-utility:7210:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "dos-utility:730:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "dos-utility:880:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ]
+      },
       "function-key-example": {
         "format": "txt",
         "joins": []
@@ -20,6 +64,52 @@
           {
             "match": "(protect)\n     상태",
             "replacement": "(protect) 상태"
+          }
+        ]
+      },
+      "prompt-example": {
+        "prompt-example:10:1": [
+          {
+            "decision": "Join",
+            "indent": "                    ",
+            "separator": ""
+          }
+        ],
+        "prompt-example:30:1": [
+          {
+            "decision": "Join",
+            "indent": "                    ",
+            "separator": " "
+          }
+        ]
+      },
+      "reset-example": {
+        "reset-example:10:1": [
+          {
+            "decision": "Join",
+            "indent": "   ",
+            "separator": " "
+          }
+        ],
+        "reset-example:20:2": [
+          {
+            "decision": "Join",
+            "indent": "                    ",
+            "separator": " "
+          }
+        ],
+        "reset-example:30:1": [
+          {
+            "decision": "Join",
+            "indent": "                   ",
+            "separator": " "
+          }
+        ],
+        "reset-example:40:1": [
+          {
+            "decision": "Join",
+            "indent": "                    ",
+            "separator": " "
           }
         ]
       },
@@ -298,6 +388,162 @@
         "wedding:80:1": [
           "",
           " "
+        ]
+      }
+    },
+    "0012": {
+      "fishing": {
+        "fishing:100:1": [
+          " "
+        ],
+        "fishing:105:1": [
+          " "
+        ],
+        "fishing:110:1": [
+          " "
+        ],
+        "fishing:125:1": [
+          " ",
+          " "
+        ],
+        "fishing:1510:1": [
+          "",
+          ""
+        ],
+        "fishing:1520:1": [
+          "",
+          ""
+        ],
+        "fishing:155:1": [
+          ""
+        ],
+        "fishing:1565:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The wrapped screen string has no recoverable exact space count in the transcription."
+          }
+        ],
+        "fishing:1580:1": [
+          " "
+        ],
+        "fishing:1590:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The wrapped screen string has no recoverable exact space count in the transcription."
+          }
+        ],
+        "fishing:1610:1": [
+          ""
+        ],
+        "fishing:1620:1": [
+          " "
+        ],
+        "fishing:1630:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The wrapped screen string has no recoverable exact space count in the transcription."
+          }
+        ],
+        "fishing:1650:1": [
+          ""
+        ],
+        "fishing:165:1": [
+          ""
+        ],
+        "fishing:185:1": [
+          ""
+        ],
+        "fishing:220:1": [
+          " "
+        ],
+        "fishing:280:1": [
+          " "
+        ],
+        "fishing:285:1": [
+          ""
+        ],
+        "fishing:290:1": [
+          " "
+        ],
+        "fishing:310:1": [
+          " "
+        ],
+        "fishing:315:1": [
+          " "
+        ],
+        "fishing:320:1": [
+          " "
+        ],
+        "fishing:340:1": [
+          " "
+        ],
+        "fishing:375:1": [
+          ""
+        ],
+        "fishing:385:1": [
+          ""
+        ],
+        "fishing:400:1": [
+          ""
+        ],
+        "fishing:415:1": [
+          " "
+        ],
+        "fishing:430:1": [
+          " "
+        ],
+        "fishing:435:1": [
+          " ",
+          " "
+        ],
+        "fishing:485:1": [
+          " "
+        ],
+        "fishing:490:1": [
+          " ",
+          " ",
+          " ",
+          " ",
+          " "
+        ],
+        "fishing:580:1": [
+          " "
+        ],
+        "fishing:630:1": [
+          " "
+        ],
+        "fishing:710:1": [
+          " "
+        ],
+        "fishing:740:1": [
+          ""
+        ],
+        "fishing:770:1": [
+          " "
+        ],
+        "fishing:810:1": [
+          ""
+        ],
+        "fishing:850:1": [
+          ""
+        ],
+        "fishing:865:1": [
+          ""
+        ],
+        "fishing:870:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The wrapped screen string has no recoverable exact space count in the transcription."
+          }
+        ],
+        "fishing:880:1": [
+          " "
+        ],
+        "fishing:960:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The wrapped screen string has no recoverable exact space count in the transcription."
+          }
         ]
       }
     },
@@ -994,6 +1240,150 @@
       "middle-q40-program": {},
       "middle-q6-program": {},
       "middle-q9-program": {}
+    },
+    "0039": {
+      "echo-music-patch": {
+        "echo-music-patch:100:1": [
+          ""
+        ],
+        "echo-music-patch:1090:1": [
+          " "
+        ],
+        "echo-music-patch:1091:1": [
+          " "
+        ],
+        "echo-music-patch:1092:1": [
+          ""
+        ],
+        "echo-music-patch:1093:1": [
+          ""
+        ],
+        "echo-music-patch:1097:1": [
+          " "
+        ],
+        "echo-music-patch:1098:1": [
+          ""
+        ],
+        "echo-music-patch:1099:1": [
+          "",
+          " ",
+          ""
+        ],
+        "echo-music-patch:1101:1": [
+          "",
+          ""
+        ],
+        "echo-music-patch:1102:1": [
+          {
+            "decision": "Keep",
+            "reason": "PDF page 216 shows 1103 at the numbered left margin after 1102. Both printed lines retain their own boundaries."
+          }
+        ],
+        "echo-music-patch:110:1": [
+          " "
+        ],
+        "echo-music-patch:1110:1": [
+          " "
+        ],
+        "echo-music-patch:1112:1": [
+          ""
+        ],
+        "echo-music-patch:1113:1": [
+          "",
+          " "
+        ],
+        "echo-music-patch:1121:1": [
+          " "
+        ],
+        "echo-music-patch:1150:1": [
+          " "
+        ],
+        "echo-music-patch:1152:1": [
+          ""
+        ],
+        "echo-music-patch:1153:1": [
+          ""
+        ],
+        "echo-music-patch:1154:1": [
+          " "
+        ],
+        "echo-music-patch:1158:1": [
+          " "
+        ],
+        "echo-music-patch:1159:1": [
+          ""
+        ],
+        "echo-music-patch:1160:1": [
+          "",
+          " ",
+          "",
+          "",
+          ""
+        ],
+        "echo-music-patch:1162:1": [
+          " ",
+          " "
+        ],
+        "echo-music-patch:1180:1": [
+          " "
+        ],
+        "echo-music-patch:1182:1": [
+          ""
+        ],
+        "echo-music-patch:1183:1": [
+          "",
+          " "
+        ],
+        "echo-music-patch:1191:1": [
+          " "
+        ],
+        "echo-music-patch:1510:1": [
+          "",
+          "",
+          ""
+        ],
+        "echo-music-patch:1520:1": [
+          "",
+          "",
+          ""
+        ],
+        "echo-music-patch:1530:1": [
+          "",
+          "",
+          ""
+        ],
+        "echo-music-patch:1540:1": [
+          "",
+          "",
+          ""
+        ],
+        "echo-music-patch:1550:1": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "echo-music-patch:1560:1": [
+          "",
+          "",
+          ""
+        ],
+        "echo-music-patch:1570:1": [
+          "",
+          "",
+          ""
+        ],
+        "echo-music-patch:1580:1": [
+          "",
+          ""
+        ],
+        "echo-music-patch:5:1": [
+          " "
+        ],
+        "echo-music-patch:620:1": [
+          " "
+        ]
+      }
     },
     "0041": {
       "qa-figure1-hex": {
