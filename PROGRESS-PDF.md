@@ -2,6 +2,8 @@
 
 ## May 1984 logical listings · 2026-12-07
 
+The second batch brings the May total to **79 BASIC listing groups and 1,463 logical lines**. It adds 54 contest examples, eleven screen-formatting examples, four Q&A programs, two versions of 도망자, and 결혼행진곡. The first 71 additions have one indexed physical row per logical line. Contest blanks and placeholders remain part of the exercises. The final addition has 65 physical rows for 43 logical lines on PDF page 77. Its 22 joins distinguish keyword separators from continuations of comma-separated DATA. The three input prompts on lines 70, 80 and 100 retain the transcription's literal characters; the scan cannot establish an exact count of invisible trailing spaces. A clean replay matched all 79 files. Other May groups, including the Apple version of 도망자, remain open.
+
 The first PDF logical-line batch covers seven BASIC listings in six articles, totaling 708 numbered lines. The reviewed source for 유성을 격추시켜라 shows three physical joins across lines 800 and 1455 on PDF pages 64 and 65. The coordinates after CURSOR18, the colon before the second CURSOR, and the Y/N prompt continue without inserted spaces. Six other listings in this batch retain their existing numbered rows. The exporter checks the volume recipe, article descriptors, restoration inputs, listing download hash, and coverage of every physical row in each selected group. Run `python3 -m tools.export_pdf_logical_lines 1984-05` to regenerate the files under `work/logical-lines/1984-05/`. The remaining May listings await review. [Selected groups and separator decisions](metadata/catalog/logical-lines/1984-05.json)
 
 

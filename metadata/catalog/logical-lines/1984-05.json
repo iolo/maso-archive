@@ -1,14 +1,169 @@
 {
-  "volume": "1984-05",
   "articles": {
-    "0005": {"truth-basic": {}},
-    "0006": {"tic-basic": {}},
-    "0008": {"meteor": {
-      "meteor:800:1": [""],
-      "meteor:1455:1": ["", ""]
-    }},
-    "0010": {"biorhythm": {}},
-    "0023": {"accounting-program": {}},
-    "0026": {"light-pen-test": {}, "light-pen-application": {}}
-  }
+    "0005": {
+      "truth-basic": {}
+    },
+    "0006": {
+      "tic-basic": {}
+    },
+    "0008": {
+      "meteor": {
+        "meteor:1455:1": [
+          "",
+          ""
+        ],
+        "meteor:800:1": [
+          ""
+        ]
+      }
+    },
+    "0009": {
+      "fugitive-fc-spc": {},
+      "fugitive-general": {}
+    },
+    "0010": {
+      "biorhythm": {}
+    },
+    "0011": {
+      "wedding": {
+        "wedding:100:1": [
+          "",
+          " "
+        ],
+        "wedding:120:1": [
+          " "
+        ],
+        "wedding:150:1": [
+          " "
+        ],
+        "wedding:160:1": [
+          " "
+        ],
+        "wedding:180:1": [
+          " "
+        ],
+        "wedding:280:1": [
+          " "
+        ],
+        "wedding:30:1": [
+          " "
+        ],
+        "wedding:320:1": [
+          " ",
+          ""
+        ],
+        "wedding:330:1": [
+          " "
+        ],
+        "wedding:370:1": [
+          " "
+        ],
+        "wedding:40:1": [
+          " "
+        ],
+        "wedding:420:1": [
+          " ",
+          ""
+        ],
+        "wedding:430:1": [
+          " ",
+          ""
+        ],
+        "wedding:50:1": [
+          " "
+        ],
+        "wedding:70:1": [
+          "",
+          " "
+        ],
+        "wedding:80:1": [
+          "",
+          " "
+        ]
+      }
+    },
+    "0017": {
+      "listing-1": {},
+      "listing-1-1": {},
+      "listing-1-2": {},
+      "listing-2": {},
+      "listing-2-1": {},
+      "listing-3": {},
+      "listing-3-1": {},
+      "listing-4": {},
+      "listing-4-1": {},
+      "listing-5": {},
+      "listing-5-1": {}
+    },
+    "0023": {
+      "accounting-program": {}
+    },
+    "0026": {
+      "light-pen-application": {},
+      "light-pen-test": {}
+    },
+    "0033": {
+      "adult-q10-program": {},
+      "adult-q12-program": {},
+      "adult-q13-program": {},
+      "adult-q15-program": {},
+      "adult-q19-program": {},
+      "adult-q20-program": {},
+      "adult-q31-program": {},
+      "adult-q33-program": {},
+      "adult-q35-recursion-program": {},
+      "adult-q37-program1": {},
+      "adult-q37-program2": {},
+      "adult-q5-program": {},
+      "adult-q8-program": {},
+      "elementary-q12-program": {},
+      "elementary-q15-program": {},
+      "elementary-q18-program": {},
+      "elementary-q21-program": {},
+      "elementary-q24-program": {},
+      "elementary-q27-program": {},
+      "elementary-q30-program": {},
+      "elementary-q36-program": {},
+      "elementary-q37-program": {},
+      "elementary-q39-program": {},
+      "elementary-q9-program": {},
+      "high-q12-program": {},
+      "high-q15-program": {},
+      "high-q16-program": {},
+      "high-q19-program": {},
+      "high-q22-program": {},
+      "high-q25-program": {},
+      "high-q28-program": {},
+      "high-q29-program": {},
+      "high-q36-program": {},
+      "high-q40-program": {},
+      "high-q6-program": {},
+      "high-q9-program": {},
+      "middle-q12-program": {},
+      "middle-q16-first-program": {},
+      "middle-q18-program": {},
+      "middle-q20-program": {},
+      "middle-q21-program": {},
+      "middle-q26-program": {},
+      "middle-q27-program": {},
+      "middle-q29-program": {},
+      "middle-q3-program": {},
+      "middle-q30-program1": {},
+      "middle-q30-program2": {},
+      "middle-q33-program": {},
+      "middle-q34-program": {},
+      "middle-q36-q37-program": {},
+      "middle-q39-program": {},
+      "middle-q40-program": {},
+      "middle-q6-program": {},
+      "middle-q9-program": {}
+    },
+    "0041": {
+      "qa-list3": {},
+      "qa-list5": {},
+      "qa-list6": {},
+      "qa-list7": {}
+    }
+  },
+  "volume": "1984-05"
 }
