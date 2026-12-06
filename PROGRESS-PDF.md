@@ -2,6 +2,8 @@
 
 ## August 1984 logical listings · 2026-12-07
 
+The thirteenth August batch covers all twelve groups in 그래픽용 서브루틴 and 메아리 (0008 and 0041). The two graphics tests independently reproduce the same CIRCLE statement after joining the split value 144. The graphics dump advances by eight bytes per row from $F000 to $F140. Four keyboard dispatch branches in 메아리 restore the same address -16368. Padding inside the parenthesized prompt on line 1170 remains uncertain. August now has **260 exports and 3,040 logical lines**. Execution remains unverified.
+
 The twelfth August batch covers five listings in articles 0004–0007. Both versions of the IQ example branch to 2110. The short example subtracts X on line 2090 while the main listing adds X. The lunar lander retains an uncertain break on line 4200 where the VPOKE operand separator is missing in the transcription. The skiing game’s course label and the guessing game’s split English prompts are rejoined. August now has **248 exports and 2,197 logical lines**. Execution remains unverified.
 
 The eleventh August batch covers the five MSX BASIC examples in 수학을 통한 논리학습 (0010). In listing 2 the two indented, colon-prefixed rows continue the successful-division branch on line 1210. The three numbered DATA rows supply exactly the 29 primes from 2 through 109. Reversing the two joins reproduces all five archived listings. August now has **243 exports and 1,792 logical lines**. Execution remains unverified.

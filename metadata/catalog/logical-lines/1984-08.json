@@ -166,6 +166,27 @@
         ]
       }
     },
+    "0008": {
+      "basic-test2": {},
+      "basic-test3": {
+        "basic-test3:50:1": [
+          ""
+        ]
+      },
+      "basic-test4": {
+        "basic-test4:50:1": [
+          ""
+        ]
+      },
+      "hex-dump": {
+        "format": "txt",
+        "joins": []
+      },
+      "z80-main": {
+        "format": "txt",
+        "joins": []
+      }
+    },
     "0010": {
       "list1": {},
       "list2": {
@@ -1796,6 +1817,72 @@
         "joins": []
       },
       "yut-save-example": {
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0041": {
+      "echo-crlf": {
+        "format": "asm",
+        "joins": []
+      },
+      "echo-disassembler-dump": {
+        "format": "txt",
+        "joins": []
+      },
+      "echo-keyboard-cat-patch": {
+        "echo-keyboard-cat-patch:1170:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The continuation indent falls inside the parenthesized display message. Its padding is unresolved."
+          }
+        ],
+        "echo-keyboard-cat-patch:3040:1": [
+          {
+            "decision": "Join",
+            "indent": "     ",
+            "separator": " "
+          }
+        ],
+        "echo-keyboard-cat-patch:3110:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "echo-keyboard-cat-patch:3120:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "echo-keyboard-cat-patch:3130:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "echo-keyboard-cat-patch:3140:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ]
+      },
+      "echo-linear-equation": {},
+      "echo-monitor-display": {
+        "format": "txt",
+        "joins": []
+      },
+      "echo-pass1": {
+        "format": "txt",
+        "joins": []
+      },
+      "echo-pass2": {
         "format": "txt",
         "joins": []
       }
