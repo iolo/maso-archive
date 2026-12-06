@@ -12,8 +12,8 @@ class PDFLogicalLines(unittest.TestCase):
         with TemporaryDirectory() as folder:
             root = Path(folder)
             counts = export(plan, root)
-            self.assertEqual(len(counts), 152)
-            self.assertEqual(sum(counts.values()), 3668)
+            self.assertEqual(len(counts), 167)
+            self.assertEqual(sum(counts.values()), 3937)
             wedding = (root / '0011/wedding.bas').read_text().splitlines()
             self.assertEqual(len(wedding), 43)
             self.assertIn('for J=149 to 151:', wedding[2])
@@ -58,6 +58,15 @@ class PDFLogicalLines(unittest.TestCase):
                 prefix = f"{entry['printed_line']} DATA "
                 row, = [s for s in echo if s.startswith(prefix)]
                 self.assertEqual([int(n) for n in row[len(prefix):].split(',')], entry['literal_values'])
+            lunar = (root / '0007/lunar-basic.bas').read_text().splitlines()
+            import re
+            addresses = [int(a) for row in lunar[1:5] for a in re.findall(r'POKE (\d+),', row)]
+            self.assertEqual(addresses, list(range(790, 849)))
+            self.assertIn('330 ROT= 0: SCALE= 1: FOR C = 1 TO 100 STEP 2', lunar)
+            repeat = (root / '0016/repeat.logo').read_text()
+            self.assertEqual(repeat, 'REPEAT 10[REPEAT 4 [FORWARD 50 RIGHT 90]RIGHT 36]\n')
+            box = (root / '0016/box.logo').read_text().splitlines()
+            self.assertEqual(box[:3], ['TO BOX', 'FORWARD 40 RIGHT 90', 'FORWARD 20 RIGHT90'])
             meteor = (root / '0008/meteor.bas').read_text().splitlines()
             self.assertIn('800 IF NOT(X=R)THENQ=Q-1:CURSOR18,15:PRINTQ:GOTO70', meteor)
             self.assertIn('1455 CURSOR8,18:PRINT"GAME OVER !":CURSOR7,20:PRINT" PRESS KEY Y/N ?"', meteor)

@@ -69,6 +69,10 @@ def project_unnumbered(data, corrections, group, spec, blocks):
     expected = ''.join(blocks[block_id] for block_id in group_record['block_ids'])
     if text != expected:
         raise ValueError(f'Physical rows differ from the selected code blocks: {group}')
+    return apply_joins(text, spec, group)
+
+
+def apply_joins(text, spec, group):
     for join in spec['joins']:
         old = join['match']
         if old.count('\n') != 1 or text.count(old) != 1 or '\n' in join['replacement']:
@@ -91,12 +95,27 @@ def export(plan, output):
         article = checked(folder / 'article.json', files['article.json'])
         corrections = checked(folder / 'corrections.json', files['corrections.json'])
         data = ''.join(b['text'] for b in article['blocks'] if b['kind'] == 'code').encode()
-        download, = [d for d in article['downloads'] if d['path'] == 'listing.txt']
-        if hashlib.sha256(data).hexdigest() != download['sha256']:
+        downloads = [d for d in article['downloads'] if d['path'] == 'listing.txt']
+        if (data or downloads) and [hashlib.sha256(data).hexdigest()] != [d['sha256'] for d in downloads]:
             raise ValueError(f'Code blocks differ from the reference download: {key}')
         blocks = {b['id']: b['text'] for b in article['blocks'] if b['kind'] == 'code'}
         for group, joins in groups.items():
-            if 'format' in joins:
+            if 'block' in joins:
+                block, = [b for b in article['blocks'] if b['id'] == joins['block']]
+                rows = block['text'].splitlines()
+                first, last = joins['rows']
+                if not 1 <= first <= last <= len(rows):
+                    raise ValueError(f'Invalid source rows: {group}')
+                rows = rows[first - 1:last]
+                if 'prompts' in joins:
+                    for i, prefix in enumerate(joins['prompts']):
+                        if not rows[i].startswith(prefix):
+                            raise ValueError(f'Prompt differs: {group}')
+                        rows[i] = rows[i][len(prefix):]
+                text = apply_joins('\n'.join(rows) + '\n', joins, group)
+                extension = joins['format']
+                count = len(text.splitlines())
+            elif 'format' in joins:
                 extension = joins['format']
                 text = project_unnumbered(data, corrections, group, joins, blocks)
                 count = len(text.splitlines())
