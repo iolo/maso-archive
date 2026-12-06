@@ -12,8 +12,8 @@ class PDFLogicalLines(unittest.TestCase):
         with TemporaryDirectory() as folder:
             root = Path(folder)
             counts = export(plan, root)
-            self.assertEqual(len(counts), 170)
-            self.assertEqual(sum(counts.values()), 4585)
+            self.assertEqual(len(counts), 171)
+            self.assertEqual(sum(counts.values()), 4699)
             raccoon = (root / '0031/raccoon-basic.bas').read_text().splitlines()
             self.assertEqual(len(raccoon), 172)
             self.assertIn('50 SC=0:NU$="⟦G-r32-050⟧":NU=8:ROUND=1', raccoon)
@@ -37,6 +37,14 @@ class PDFLogicalLines(unittest.TestCase):
                 row, = [s for s in serpent.splitlines() if s.startswith(prefix)]
                 expected = entry.get('literal_tokens') or list(map(str, entry['literal_values']))
                 self.assertEqual(row[len(prefix):].split(','), expected)
+            air = (root / '0013/aircombat.bas').read_text().splitlines()
+            self.assertEqual(len(air), 114)
+            self.assertIn('810 LOCATE9,9:PRINT"PLAY AGAIN? (Y/N)"', air)
+            self.assertIn('870 NEXTA:LOCATE22,9:PRINT"Y/N";', air)
+            glyphs = read(ROOT / 'archive/pdf/1984-05/restoration/whole-issue/articles/0013/corrections.json')
+            for glyph in glyphs['glyph_definition_statements']:
+                expression = '+'.join(f'CHR$({value})' for value in glyph['literal_tokens'])
+                self.assertIn(f"{glyph['printed_line']} DEFCHR$({glyph['declared_target_token']})={expression}", air)
             wedding = (root / '0011/wedding.bas').read_text().splitlines()
             self.assertEqual(len(wedding), 43)
             self.assertIn('for J=149 to 151:', wedding[2])

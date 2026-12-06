@@ -2,6 +2,8 @@
 
 ## May 1984 logical listings · 2026-12-07
 
+The twelfth May batch restores 공중전 (article 0013, pages 84–85). All 89 continuations in the 114-line BASIC listing are joined. The replay prompt starts at column 9. One space after its question mark places Y/N at column 22, where lines 840 and 870 erase and redraw the choice. All nine DEFCHR$ expressions reproduce their indexed targets and literal arguments, including the printed &H8C. Display glyph markers remain in the export. May now has **171 groups and 4,699 logical lines**. Execution remains unverified.
+
 The eleventh May batch restores THE SERPENT (article 0004, pages 53–56). Its 449 printed rows represent 192 numbered BASIC lines. Of 257 continuations, 253 are joined. Both REPLAY prompts, the STAGE label and the blank erase string retain uncertain breaks. The export reproduces all 481 indexed decimal values and 48 hexadecimal tokens. Graphic placeholders and the printed wording remain in the listing. The volume now has **170 groups and 4,585 logical lines**. Execution remains unverified.
 
 The tenth May batch adds HAPPY WORDS (article 0032, PDF pages 211–213). Its 284 numbered BASIC lines have 126 reviewed boundaries. The article names the disk file SHAPE TABLE, confirming the space in line 40. Lines 1900 and 1910 reproduce all 124 indexed music values. Lines 45 and 1920 retain physical breaks because the display padding and the last tone value remain uncertain. The May export now covers **169 groups and 4,393 logical lines**. Execution remains unverified.
