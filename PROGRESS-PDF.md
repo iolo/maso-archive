@@ -2,6 +2,8 @@
 
 ## June 1984 logical listings · 2026-12-07
 
+The third June batch adds 17 groups from 우주 유영 (pages 60–63), 과수원 (pages 64–65) and Q&A (article 0043). The sprite example has three joins. The comma after the last DATA item on each printed statement is retained. The repeated 01 values in example line 100 warrant a separate transcription check against the scan. The main space program keeps all 95 numbered lines. Ten joins in the orchard game restore its display message, hexadecimal glyph argument and three CSR$ calls on the same scoring line. Q&A retains separate direct commands, monitor output and numbered examples. The June export now has **61 groups and 804 logical lines**.
+
 The second June batch adds 28 groups from articles 0010, 0016, 0029 and 0042. The machine-language lesson on pages 100–107 preserves standalone instructions and address-bearing assembler output. The printed second panel starts at 8503 and ends with a separate END directive. The relocation listing keeps all 297 numbered assembler rows (0000–0296). The reader correspondence restores six wraps across two BASIC examples, including the split decimal constant 21. Monitor transcripts keep their prompts and addresses. The volume now covers **44 groups and 602 logical lines**. Runtime behavior remains unverified.
 
 The LOGO 강좌 article (0017, PDF pages 108–112) has 16 reviewed groups and 77 logical lines. Comparison with the printed columns on pages 109–110 confirmed five hyphens splitting NUMBER or ANGLE. The separate row containing -1 continues the recursive COUNTDOWN call. The later printed COUNTDOWOWN spelling is preserved. The volunteer reader build now collects the reviewed PDF volume catalogs into one projection. The rest of June remains open.

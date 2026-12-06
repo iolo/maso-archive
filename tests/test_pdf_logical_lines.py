@@ -7,11 +7,19 @@ from tools.export_pdf_logical_lines import ROOT, export, read
 
 
 class PDFLogicalLines(unittest.TestCase):
-    def test_june_logo_listings(self):
+    def test_june_reviewed_groups(self):
         plan = read(ROOT / 'metadata/catalog/logical-lines/1984-06.json')
         with TemporaryDirectory() as folder:
             root = Path(folder)
             counts = export(plan, root)
+            sprite = (root / '0007/sprite-example.bas').read_text().splitlines()
+            self.assertEqual(sprite[-3], '80 SPRITE(1)=A$(1)+A$(2)+A$(3)+A$(4)')
+            self.assertTrue(sprite[-2].endswith('18, 20, 40, 40, 80, 80, 80,'))
+            orchard = (root / '0008/orchard-main.bas').read_text().splitlines()
+            self.assertTrue(any('PRINT"GAME OVER!"' in line for line in orchard))
+            score = next(line for line in orchard if line.startswith('330 '))
+            self.assertEqual(score.count('CSR$(F+3,19)'), 3)
+            self.assertIn('CURSORF+3,19:PRINT" "', score)
             relocator = (root / '0029/relocator-assembly.txt').read_text().splitlines()
             self.assertEqual([row.split()[0] for row in relocator], [f'{i:04}' for i in range(297)])
             lowercase = (root / '0042/apple-lowercase.bas').read_text().splitlines()

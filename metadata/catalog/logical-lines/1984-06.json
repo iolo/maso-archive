@@ -1,5 +1,49 @@
 {
   "articles": {
+    "0007": {
+      "space-main": {},
+      "sprite-example": {
+        "sprite-example:100:1": [
+          " "
+        ],
+        "sprite-example:80:1": [
+          ""
+        ],
+        "sprite-example:90:1": [
+          " "
+        ]
+      }
+    },
+    "0008": {
+      "orchard-main": {
+        "orchard-main:160:1": [
+          ""
+        ],
+        "orchard-main:170:1": [
+          ""
+        ],
+        "orchard-main:180:1": [
+          "",
+          ""
+        ],
+        "orchard-main:250:1": [
+          ""
+        ],
+        "orchard-main:260:1": [
+          ""
+        ],
+        "orchard-main:270:1": [
+          ""
+        ],
+        "orchard-main:330:1": [
+          "",
+          ""
+        ],
+        "orchard-main:370:1": [
+          ""
+        ]
+      }
+    },
     "0010": {
       "autosaver-disassembly": {
         "format": "txt",
@@ -221,6 +265,55 @@
         "format": "txt",
         "joins": []
       }
+    },
+    "0043": {
+      "asm-call1": {
+        "format": "asm",
+        "joins": []
+      },
+      "asm-call2": {
+        "format": "asm",
+        "joins": []
+      },
+      "def-usr-syntax": {
+        "format": "txt",
+        "joins": []
+      },
+      "exp-log-listing": {},
+      "first-listing": {},
+      "hex-monitor": {
+        "format": "txt",
+        "joins": []
+      },
+      "list5550-answer": {
+        "format": "txt",
+        "joins": []
+      },
+      "list5550-question": {
+        "format": "txt",
+        "joins": []
+      },
+      "merge-example": {
+        "format": "txt",
+        "joins": []
+      },
+      "merge-syntax": {
+        "format": "txt",
+        "joins": []
+      },
+      "save-example": {
+        "format": "txt",
+        "joins": []
+      },
+      "save-syntax": {
+        "format": "txt",
+        "joins": []
+      },
+      "usr-call-syntax": {
+        "format": "txt",
+        "joins": []
+      },
+      "usr-listing": {}
     }
   },
   "volume": "1984-06"
