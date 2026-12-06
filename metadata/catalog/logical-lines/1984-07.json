@@ -3,6 +3,117 @@
     "0004": {
       "spc1000-sound-test": {}
     },
+    "0005": {
+      "rebellion-fc100": {
+        "rebellion-fc100:1040:1": [
+          ""
+        ],
+        "rebellion-fc100:2100:1": [
+          ""
+        ],
+        "rebellion-fc100:2130:1": [
+          ""
+        ],
+        "rebellion-fc100:2200:1": [
+          ""
+        ],
+        "rebellion-fc100:270:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display glyph at the boundary is a transcription marker. Its spacing is unresolved."
+          }
+        ],
+        "rebellion-fc100:290:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display glyph at the boundary is a transcription marker. Its spacing is unresolved."
+          }
+        ],
+        "rebellion-fc100:3010:1": [
+          ""
+        ],
+        "rebellion-fc100:3020:1": [
+          ""
+        ],
+        "rebellion-fc100:3030:1": [
+          ""
+        ],
+        "rebellion-fc100:3040:1": [
+          ""
+        ],
+        "rebellion-fc100:4010:1": [
+          " "
+        ],
+        "rebellion-fc100:4999:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "rebellion-fc100:5000:1": [
+          ""
+        ],
+        "rebellion-fc100:5010:1": [
+          "",
+          ""
+        ],
+        "rebellion-fc100:6030:1": [
+          ""
+        ],
+        "rebellion-fc100:7060:1": [
+          ""
+        ],
+        "rebellion-fc100:7080:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display glyph at the boundary is a transcription marker. Its spacing is unresolved."
+          }
+        ],
+        "rebellion-fc100:7100:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display glyph at the boundary is a transcription marker. Its spacing is unresolved."
+          }
+        ],
+        "rebellion-fc100:7120:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display glyph at the boundary is a transcription marker. Its spacing is unresolved."
+          }
+        ],
+        "rebellion-fc100:7140:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display glyph at the boundary is a transcription marker. Its spacing is unresolved."
+          }
+        ],
+        "rebellion-fc100:8000:1": [
+          {
+            "decision": "Keep",
+            "reason": "Blank row following the transcribed PLAY string."
+          }
+        ],
+        "rebellion-fc100:8010:1": [
+          ""
+        ],
+        "rebellion-fc100:9000:1": [
+          " "
+        ],
+        "rebellion-fc100:9020:1": [
+          ""
+        ]
+      }
+    },
+    "0006": {
+      "sixth-sense-fc100": {}
+    },
+    "0007": {
+      "dodgem-fc100": {}
+    },
+    "0008": {
+      "sum15-fc100-basic": {}
+    },
     "0013": {
       "driving-msx-basic": {
         "driving-msx-basic:430:1": [
@@ -196,6 +307,19 @@
       },
       "pli-ret": {
         "format": "pli",
+        "joins": []
+      }
+    },
+    "0041": {
+      "qa-list-1": {},
+      "qa-list-2": {},
+      "qa-list-3": {},
+      "qa-list-4": {},
+      "qa-list-5": {},
+      "qa-list-6": {},
+      "qa-list-7": {},
+      "qa-while-template": {
+        "format": "txt",
         "joins": []
       }
     }
