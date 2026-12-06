@@ -1813,6 +1813,274 @@
       }
     },
     "0032": {
+      "happy-basic": {
+        "happy-basic:0:1": [
+          " "
+        ],
+        "happy-basic:1000:1": [
+          " ",
+          " "
+        ],
+        "happy-basic:100:1": [
+          ""
+        ],
+        "happy-basic:1120:1": [
+          " "
+        ],
+        "happy-basic:1140:1": [
+          " ",
+          " ",
+          " "
+        ],
+        "happy-basic:1150:1": [
+          " "
+        ],
+        "happy-basic:1220:1": [
+          ""
+        ],
+        "happy-basic:1230:1": [
+          " "
+        ],
+        "happy-basic:1240:1": [
+          ""
+        ],
+        "happy-basic:1400:1": [
+          ""
+        ],
+        "happy-basic:1420:1": [
+          " "
+        ],
+        "happy-basic:1450:1": [
+          " ",
+          " "
+        ],
+        "happy-basic:1470:1": [
+          " "
+        ],
+        "happy-basic:1660:1": [
+          " "
+        ],
+        "happy-basic:1730:1": [
+          " "
+        ],
+        "happy-basic:1740:1": [
+          " "
+        ],
+        "happy-basic:1830:1": [
+          " "
+        ],
+        "happy-basic:1850:1": [
+          " ",
+          " "
+        ],
+        "happy-basic:1870:1": [
+          "",
+          " "
+        ],
+        "happy-basic:1900:1": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "happy-basic:1910:1": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "happy-basic:1920:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The row ends in 144 and the continuation reads 28. The tone table suggests 128, but the separator and leading digit are unresolved."
+          }
+        ],
+        "happy-basic:1930:1": [
+          ""
+        ],
+        "happy-basic:2100:1": [
+          "",
+          "",
+          ""
+        ],
+        "happy-basic:2110:1": [
+          "",
+          "",
+          ""
+        ],
+        "happy-basic:2120:1": [
+          "",
+          "",
+          ""
+        ],
+        "happy-basic:2130:1": [
+          "",
+          "",
+          ""
+        ],
+        "happy-basic:2140:1": [
+          "",
+          "",
+          ""
+        ],
+        "happy-basic:2150:1": [
+          "",
+          "",
+          ""
+        ],
+        "happy-basic:2160:1": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "happy-basic:2170:1": [
+          "",
+          "",
+          ""
+        ],
+        "happy-basic:2180:1": [
+          "",
+          "",
+          ""
+        ],
+        "happy-basic:2190:1": [
+          "",
+          "",
+          ""
+        ],
+        "happy-basic:2200:1": [
+          "",
+          "",
+          ""
+        ],
+        "happy-basic:2210:1": [
+          "",
+          "",
+          ""
+        ],
+        "happy-basic:2220:1": [
+          "",
+          "",
+          ""
+        ],
+        "happy-basic:2230:1": [
+          "",
+          "",
+          ""
+        ],
+        "happy-basic:2240:1": [
+          "",
+          ""
+        ],
+        "happy-basic:2251:1": [
+          " "
+        ],
+        "happy-basic:2270:1": [
+          ""
+        ],
+        "happy-basic:2330:1": [
+          ""
+        ],
+        "happy-basic:2520:1": [
+          " ",
+          ""
+        ],
+        "happy-basic:2530:1": [
+          ""
+        ],
+        "happy-basic:2540:1": [
+          ""
+        ],
+        "happy-basic:2550:1": [
+          ""
+        ],
+        "happy-basic:2560:1": [
+          ""
+        ],
+        "happy-basic:2600:1": [
+          ""
+        ],
+        "happy-basic:330:1": [
+          ""
+        ],
+        "happy-basic:350:1": [
+          ""
+        ],
+        "happy-basic:360:1": [
+          " "
+        ],
+        "happy-basic:40:1": [
+          " "
+        ],
+        "happy-basic:435:1": [
+          ""
+        ],
+        "happy-basic:45:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The two blank-string markers do not establish the original padding."
+          }
+        ],
+        "happy-basic:460:1": [
+          " ",
+          ""
+        ],
+        "happy-basic:46:1": [
+          ""
+        ],
+        "happy-basic:470:1": [
+          " "
+        ],
+        "happy-basic:50:1": [
+          ""
+        ],
+        "happy-basic:615:1": [
+          ""
+        ],
+        "happy-basic:630:1": [
+          " ",
+          ""
+        ],
+        "happy-basic:640:1": [
+          " "
+        ],
+        "happy-basic:660:1": [
+          " ",
+          ""
+        ],
+        "happy-basic:680:1": [
+          " ",
+          " ",
+          "",
+          "",
+          " "
+        ],
+        "happy-basic:690:1": [
+          " ",
+          "",
+          " ",
+          " ",
+          " "
+        ],
+        "happy-basic:920:1": [
+          " "
+        ],
+        "happy-basic:930:1": [
+          " ",
+          ""
+        ],
+        "happy-basic:960:1": [
+          ""
+        ],
+        "happy-basic:970:1": [
+          ""
+        ]
+      },
       "happy-monitor": {
         "format": "txt",
         "joins": []

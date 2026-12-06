@@ -12,11 +12,21 @@ class PDFLogicalLines(unittest.TestCase):
         with TemporaryDirectory() as folder:
             root = Path(folder)
             counts = export(plan, root)
-            self.assertEqual(len(counts), 168)
-            self.assertEqual(sum(counts.values()), 4109)
+            self.assertEqual(len(counts), 169)
+            self.assertEqual(sum(counts.values()), 4393)
             raccoon = (root / '0031/raccoon-basic.bas').read_text().splitlines()
             self.assertEqual(len(raccoon), 172)
             self.assertIn('50 SC=0:NU$="⟦G-r32-050⟧":NU=8:ROUND=1', raccoon)
+            happy = (root / '0032/happy-basic.bas').read_text()
+            self.assertEqual(counts['0032/happy-basic'], 284)
+            self.assertEqual(len(happy.splitlines()), 286)
+            self.assertIn('"BLOAD SHAPE TABLE,A$6000"', happy)
+            self.assertIn('1920 DATA 255,194,171,152,144\n28\n', happy)
+            notes = read(ROOT / 'archive/pdf/1984-05/restoration/whole-issue/articles/0032/corrections.json')
+            for entry in notes['data_statements']:
+                prefix = f"{entry['printed_line']} DATA "
+                row, = [s for s in happy.splitlines() if s.startswith(prefix)]
+                self.assertEqual([int(n) for n in row[len(prefix):].split(',')], entry['literal_values'])
             wedding = (root / '0011/wedding.bas').read_text().splitlines()
             self.assertEqual(len(wedding), 43)
             self.assertIn('for J=149 to 151:', wedding[2])

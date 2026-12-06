@@ -2,6 +2,8 @@
 
 ## May 1984 logical listings · 2026-12-07
 
+The tenth May batch adds HAPPY WORDS (article 0032, PDF pages 211–213). Its 284 numbered BASIC lines have 126 reviewed boundaries. The article names the disk file SHAPE TABLE, confirming the space in line 40. Lines 1900 and 1910 reproduce all 124 indexed music values. Lines 45 and 1920 retain physical breaks because the display padding and the last tone value remain uncertain. The May export now covers **169 groups and 4,393 logical lines**. Execution remains unverified.
+
 The ninth May batch adds 너구리 (article 0031), bringing the volume to **168 groups and 4,109 logical lines**. All 89 continuation boundaries were reviewed across its 172 numbered BASIC lines. Line 50 now preserves the complete ROUND assignment. The archived graphic placeholders identify sprites whose original bytes remain unresolved. The export was checked without running the game.
 
 The eighth May batch reaches **167 groups and 3,937 logical lines**. LUNAR has 194 numbered lines across PDF pages 61–63. The review covered 118 continuation boundaries, retaining four physical breaks where display-string padding is uncertain. The opening POKE sequence addresses every location from 790 through 848. Fourteen Logo exports come from pinned prose and figure-text blocks in article 0016, which had no listing download. The author explicitly directs readers to enter the nested REPEAT command without a return. In the BOX example the prompt marks each new instruction; the unprompted 90 completes RIGHT on the preceding row. The printed RIGHT90 spelling elsewhere is retained. No execution check was performed on either dialect.
