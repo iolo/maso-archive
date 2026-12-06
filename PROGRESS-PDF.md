@@ -2,6 +2,8 @@
 
 ## July 1984 logical listings · 2026-12-07
 
+The fifteenth July batch restores table tennis (0032) with 129 joins and 30 uncertain breaks in display frames. Of the 39 character definitions, 38 have the twelve hexadecimal fields required by the loader. Line 10150 has “1C 1C” within one physical row and therefore only eleven comma-delimited fields. The export preserves it. All eleven score strings have seven fields and the movement table supplies four coordinate pairs. July now has **114 exports and 4,833 logical lines**. Execution remains unverified.
+
 The fourteenth July batch restores Kangaroo (0012). There are 298 joins, one kept blank score-legend row and eleven uncertain display-string breaks. The 35 character definitions from $80 through $A2 each contain twelve CHR$ calls. The two board DATA records each contain 45 fields. July now has **113 exports and 4,690 logical lines**. Execution remains unverified.
 
 The thirteenth July batch restores Digger (0010) as separate BASIC, monitor-command and hex exports. Line 20 now loads DIG.OBJ. The 21 DATA values on line 40 match the loader range 770–790. The hex listing has 36 consecutively addressed rows starting at $4000. One blank row on line 560 is kept. Seven boundaries remain uncertain, including the absent operator before 9 on line 50, display-string padding and an illegible board index. July now has **112 exports and 4,443 logical lines**. Execution remains unverified.
