@@ -2,6 +2,8 @@
 
 ## August 1984 logical listings · 2026-12-07
 
+The sixth August batch covers all 14 graphics listings, patches and session examples in article 0015. The wheel, changing-wheel and network programs agree on their six shared setup and coordinate lines after joining. The pie chart has six DATA values, including 70277 across a break. Its line 240 ends in + 1 on paper, while line 250 continues to + 120. The exports preserve both readings. August now has **193 exports and 1,168 logical lines**. Execution remains unverified.
+
 The fifth August batch covers all 44 Z80 examples in article 0018. Assembly addresses, tab-separated object-code fields and console output retain their printed boundaries. The SPC hex-dump addresses advance by eight bytes per row and the CP/M addresses by sixteen. The nine values shown after sorting match the input values in ascending order, including both sevens. All 44 exports match the archived source blocks byte for byte. August now has **179 exports and 1,021 logical lines**. Execution remains unverified.
 
 The fourth August batch covers all 54 FORTRAN source examples, editor screens, compiler and linker transcripts, and disk prompts in article 0016 (pages 106–111). The triangle program and compiler listing both put the FORMAT continuation marker A in column six. The END examples distinguish a cursor after END from a cursor on the following row. All 54 exports match their archived rows byte for byte. August now has **135 exports and 499 logical lines**. The printed zero-error summary and result of 42.00 are historical output. Independent execution remains unverified.
