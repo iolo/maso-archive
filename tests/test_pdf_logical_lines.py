@@ -12,6 +12,14 @@ class PDFLogicalLines(unittest.TestCase):
         with TemporaryDirectory() as folder:
             root = Path(folder)
             counts = export(plan, root)
+            tips = root / '0020'
+            self.assertIn('10 REM SUBROUTINE START\n100 REM MAIN ROUTINE START\n',
+                          (tips / 'tip1-example.txt').read_text())
+            self.assertIn('1 FOR I=1 TO 2 : NEXTI', (tips / 'tip12-example.txt').read_text())
+            self.assertIn('0818- 00 00 00\n*\n', (tips / 'tip5-dump.txt').read_text())
+            formula = (root / '0021/worked-formula.txt').read_text()
+            self.assertEqual(len(formula.splitlines()), 1)
+            self.assertTrue(formula.endswith('^ 2 / 2 : ?W 리턴\n'))
             graphics = root / '0019'
             game = (graphics / 'game2-code1.bas').read_text()
             self.assertIn('140 IF A(X,I - 1) = - 1 THEN 350\n', game)

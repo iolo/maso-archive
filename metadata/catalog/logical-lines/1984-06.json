@@ -639,6 +639,91 @@
         ]
       }
     },
+    "0020": {
+      "line-number-example": {
+        "format": "txt",
+        "joins": []
+      },
+      "tip1-example": {
+        "format": "txt",
+        "joins": [
+          {
+            "match": "SUBROUTINE\nSTART",
+            "replacement": "SUBROUTINE START"
+          },
+          {
+            "match": "MAIN ROUTINE\nSTART",
+            "replacement": "MAIN ROUTINE START"
+          }
+        ]
+      },
+      "tip12-example": {
+        "format": "txt",
+        "joins": [
+          {
+            "match": "1 TO 2 :\n       NEXTI",
+            "replacement": "1 TO 2 : NEXTI"
+          },
+          {
+            "match": "1 TO 2 :\n       NEXT ",
+            "replacement": "1 TO 2 : NEXT "
+          }
+        ]
+      },
+      "tip2-example": {
+        "format": "txt",
+        "joins": []
+      },
+      "tip4-example": {
+        "format": "txt",
+        "joins": [
+          {
+            "match": "NAME$\n       =",
+            "replacement": "NAME$ ="
+          }
+        ]
+      },
+      "tip5-dump": {
+        "format": "txt",
+        "joins": []
+      },
+      "tip7-example": {
+        "format": "txt",
+        "joins": []
+      },
+      "tip8-example": {
+        "format": "txt",
+        "joins": []
+      },
+      "tip9-example": {
+        "format": "txt",
+        "joins": [
+          {
+            "match": "THEN GOTO\n       100",
+            "replacement": "THEN GOTO 100"
+          }
+        ]
+      }
+    },
+    "0021": {
+      "worked-formula": {
+        "format": "txt",
+        "joins": [
+          {
+            "match": " ^ 2 /\n2 +",
+            "replacement": " ^ 2 / 2 +"
+          },
+          {
+            "match": " / 2 -\n(M1",
+            "replacement": " / 2 - (M1"
+          },
+          {
+            "match": " ^ 2 /\n2 :",
+            "replacement": " ^ 2 / 2 :"
+          }
+        ]
+      }
+    },
     "0029": {
       "example-1": {
         "format": "txt",
