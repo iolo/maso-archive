@@ -314,6 +314,224 @@
       },
       "cpm-97-print-hash-example": {}
     },
+    "0016": {
+      "fortran-106-destination-prompt": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-106-fort1-files": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-106-fort2-files": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-106-insert-fort1-prompt": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-106-remove-prompt": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-106-removed-prompt": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-106-transfer-prompt": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-106-welcome-command": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-106-welcome-copyright": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-106-welcome-message": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-107-crunch-block-prompt": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-107-crunch-prompt": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-107-edit-file-prompt": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-107-edit-menu": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-107-insert-menu": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-107-startup-prompt": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-107-welcome-command": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-107-welcome-copyright": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-107-welcome-message": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-108-end-screen": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-109-compile-prompt": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-109-complete-program-insert-menu": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-109-control-arrow": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-109-end-ctrl-c": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-109-end-e-position": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-109-end-nextline": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-109-quit-menu": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-109-write-file-prompt": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-109-writing-prompt": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-110-codefile-prompt": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-110-compiler-source-rows": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-110-compiler-summary": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-110-compiler-symbols": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-110-execute-prompt": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-110-execution-termination": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-110-execution-values": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-110-linked-output": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-110-linker-host-prompt": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-110-listing-file-prompt": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-110-map-file-prompt": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-110-opening-code-prompt": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-110-opening-library-prompt": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-110-reading-prompt": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-111-destination-prompt": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-111-execute-formatter-prompt": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-111-formatter-disk-prompt": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-111-insert-blank-prompt": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-111-insert-fort1-prompt": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-111-system-disk-prompt": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-111-transfer-prompt": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-complete-triangle-program": {
+        "format": "f",
+        "joins": []
+      },
+      "fortran-triangle-area-assignment": {
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-triangle-assignment-example": {
+        "format": "f",
+        "joins": []
+      },
+      "fortran-triangle-program-start": {
+        "format": "f",
+        "joins": []
+      }
+    },
     "0026": {
       "program-figure-eleven": {
         "program-figure-eleven:30:1": [

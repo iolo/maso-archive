@@ -2,6 +2,8 @@
 
 ## August 1984 logical listings · 2026-12-07
 
+The fourth August batch covers all 54 FORTRAN source examples, editor screens, compiler and linker transcripts, and disk prompts in article 0016 (pages 106–111). The triangle program and compiler listing both put the FORMAT continuation marker A in column six. The END examples distinguish a cursor after END from a cursor on the following row. All 54 exports match their archived rows byte for byte. August now has **135 exports and 499 logical lines**. The printed zero-error summary and result of 42.00 are historical output. Independent execution remains unverified.
+
 The third August batch covers the 36 CP/M and BASIC-80 examples in article 0014 (pages 91–97). Nine joins restore command syntax, BASIC statements and a startup credit. The result printed beneath the direct-mode PRINT USING command confirms that the split literal is 2.45. The separate numbered example retains both decimal placeholders in its format string. The five-row MERGE session retains its commands in order. August now has **81 exports and 368 logical lines**. Execution remains unverified.
 
 The second August batch covers all 34 Logo examples in article 0011 (pages 60–64). Six joins restore split instructions. The BOAST session prints “OF COURSE !”, confirming that the hyphen at the end of COUR- belongs to the page layout. The variable-arity example retains the displayed result THE BIG BAD WOLF on the row after the rejoined command. Reversing the six joins reproduced the archived blocks across all 34 exports. August now has **45 exports and 281 logical lines**.
