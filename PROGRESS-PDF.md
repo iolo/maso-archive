@@ -2,6 +2,8 @@
 
 ## July 1984 logical listings · 2026-12-07
 
+The sixth July batch covers the annotated VISICALC command sequence (0023, pages 164–168). Eighteen joins restore Korean explanatory text. Two restore HOME BUDGET where the column ends with a hyphen inside the name. The full name appears in the command on each affected row. The AVERAGE formula and range retain separate rows because each has its own explanation. Reversing all 18 joins reproduced the 116 archived rows exactly. July now has **63 exports and 1,466 logical lines**.
+
 The fifth July batch covers the eight BASIC graphics examples in 컴퓨터 그래픽과 친구가 되자 (0020). Nineteen joins restore plotting statements, coordinates, a decimal STEP and DATA scores. The line graph and 3-D bar graph agree on the three wrapped scores at lines 280, 360 and 390. The two bar graphs also agree on the four-vertex path at line 90. July now has **62 exports and 1,368 logical lines**. Execution remains unverified.
 
 The fourth July batch covers four FC-100 games (0005–0008) and all eight Q&A examples (0041). In 컴퓨터반란군 진압대, 18 joins restore split statements, words and music data. The repeated melody at line 8050 confirms the join in line 8010. Six breaks touching display-glyph markers remain uncertain and one blank row is kept. Line 4010 retains the printed transcription “HEN” at the branch. The other three games have distinct numbered rows throughout. The Q&A WHILE template retains its three unnumbered rows separately from the seven numbered programs. July now has **54 exports and 1,233 logical lines**. Execution remains unverified.

@@ -416,6 +416,85 @@
         ]
       }
     },
+    "0023": {
+      "visicalc-commands": {
+        "format": "txt",
+        "joins": [
+          {
+            "match": "순으로 저\n    장하겠는가",
+            "replacement": "순으로 저장하겠는가"
+          },
+          {
+            "match": "행(Row)순으\n    로 저장하겠음",
+            "replacement": "행(Row)순으로 저장하겠음"
+          },
+          {
+            "match": "Ⓡ : HOME1\n을 로드시킨다",
+            "replacement": "Ⓡ : HOME1을 로드시킨다"
+          },
+          {
+            "match": "것으로 1\n    씩 증가",
+            "replacement": "것으로 1씩 증가"
+          },
+          {
+            "match": "를 질문하는데\n    우리의 데이터",
+            "replacement": "를 질문하는데 우리의 데이터"
+          },
+          {
+            "match": "아니므로 1\n    을 그냥",
+            "replacement": "아니므로 1을 그냥"
+          },
+          {
+            "match": "것이니까\n    NORMAL로",
+            "replacement": "것이니까 NORMAL로"
+          },
+          {
+            "match": "데이터 7\n    개를 한개의",
+            "replacement": "데이터 7개를 한개의"
+          },
+          {
+            "match": "HOME BUD-\n    GET로 저장",
+            "replacement": "HOME BUDGET로 저장"
+          },
+          {
+            "match": "염두에 두고\n    왼쪽으로",
+            "replacement": "염두에 두고 왼쪽으로"
+          },
+          {
+            "match": "막대그래프로 나\n    타내준다",
+            "replacement": "막대그래프로 나타내준다"
+          },
+          {
+            "match": "TOP부분에 타\n    이틀을",
+            "replacement": "TOP부분에 타이틀을"
+          },
+          {
+            "match": "HOME BU-\n    DGET로 지정",
+            "replacement": "HOME BUDGET로 지정"
+          },
+          {
+            "match": "저장시켰으므\n    로 Series1",
+            "replacement": "저장시켰으므로 Series1"
+          },
+          {
+            "match": "저장이 되\n    었으므로",
+            "replacement": "저장이 되었으므로"
+          },
+          {
+            "match": "타이틀을 CLOTHING\n    으로 하겠음",
+            "replacement": "타이틀을 CLOTHING으로 하겠음"
+          },
+          {
+            "match": "Culture를 LOAD시\n    키겠음",
+            "replacement": "Culture를 LOAD시키겠음"
+          },
+          {
+            "match": "그림을 그리\n    겠음",
+            "replacement": "그림을 그리겠음"
+          }
+        ]
+      }
+    },
     "0024": {
       "pli-addq": {
         "format": "pli",
