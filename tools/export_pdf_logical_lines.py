@@ -18,7 +18,7 @@ def checked(path, pin):
     return json.loads(data)
 
 
-def project(data, corrections, group, joins, leading_companion=None):
+def project(data, corrections, group, joins, leading_companion=None, layout_rows=None):
     rows = [r for r in corrections['listing_line_index'] if r['listing_id'] == group]
     logical = [r for r in corrections['logical_listing_line_index'] if r['listing_id'] == group]
     if leading_companion is not None:
@@ -27,6 +27,29 @@ def project(data, corrections, group, joins, leading_companion=None):
         if fragments != leading_companion or any(r['row_kind'] != 'unnumbered' for r in prefix):
             raise ValueError(f'Leading companion differs from the physical rows: {group}')
         rows = rows[len(prefix):]
+    rem_titles = {}
+    if layout_rows:
+        retained = []
+        seen = set()
+        for row in rows:
+            row_id = row['line_id']
+            if row_id not in layout_rows:
+                retained.append(row)
+                continue
+            seen.add(row_id)
+            title = layout_rows[row_id]
+            raw = data[row['utf8_byte_start']:row['utf8_byte_end_exclusive']].decode()
+            if row['row_kind'] != 'unnumbered' or raw != title + '\n':
+                raise ValueError(f'Layout row differs: {row_id}')
+            if title:
+                prior = retained[-1]
+                prefix = data[prior['utf8_byte_start']:prior['utf8_byte_end_exclusive']].decode()
+                if prefix.split()[1:] != ['REM'] or prior['line_id'] in rem_titles:
+                    raise ValueError(f'Expected empty REM before heading: {row_id}')
+                rem_titles[prior['line_id']] = title
+        if seen != set(layout_rows):
+            raise ValueError(f'Missing layout rows: {group}')
+        rows = retained
     if not logical or [r['line_id'] for r in rows] != [p for l in logical for p in l['source_parts']]:
         raise ValueError(f'Incomplete logical coverage: {group}')
     if set(joins) != {l['line_id'] for l in logical if len(l['source_parts']) > 1}:
@@ -60,6 +83,8 @@ def project(data, corrections, group, joins, leading_companion=None):
                     parts.append(decision)
                 else:
                     raise ValueError(f'Unknown boundary decision: {row_id}')
+            if row_id in rem_titles:
+                fragment += ' ' + rem_titles[row_id]
             parts.append(fragment)
         output.append(''.join(parts))
     return '\n'.join(output) + '\n'
@@ -139,7 +164,7 @@ def export(plan, output, reader=None):
                         raise ValueError(f'Expected leading companion rows: {group}')
                     companion = blocks[source['block']].splitlines(keepends=True)[:end]
                 joins = joins.get('boundaries', joins)
-                text = project(data, corrections, group, joins, companion)
+                text = project(data, corrections, group, joins, companion, spec.get('layout_rows'))
                 count = sum(line['listing_id'] == group for line in corrections['logical_listing_line_index'])
                 count += sum(isinstance(boundary, dict) and boundary.get('decision') == 'Keep'
                              for decisions in joins.values() for boundary in decisions)

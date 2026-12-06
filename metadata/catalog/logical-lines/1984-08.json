@@ -6721,6 +6721,1855 @@
           ""
         ]
       }
+    },
+    "0032": {
+      "recalc-password-list1": {
+        "boundaries": {
+          "recalc-password-list1:1000:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-password-list1:30010:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-password-list1:30020:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-password-list1:30040:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-password-list1:30050:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-password-list1:30070:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-password-list1:30090:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-password-list1:30170:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-password-list1:30220:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-password-list1:30230:1": [
+            {
+              "decision": "Uncertain",
+              "reason": "Display spacing or the transcribed characters at this wrap remain unresolved."
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-password-list1:30240:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-password-list1:30270:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-password-list1:30290:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-password-list1:30300:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-password-list1:30310:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-password-list1:30330:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-password-list1:30340:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-password-list1:30350:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-password-list1:30370:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-password-list1:30390:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-password-list1:30400:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-password-list1:30430:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-password-list1:30460:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-password-list1:30470:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-password-list1:30480:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-password-list1:30490:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-password-list1:30500:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-password-list1:30510:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-password-list1:30530:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-password-list1:30540:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ]
+        },
+        "layout_rows": {
+          "opening:physical:13": "",
+          "opening:physical:74": "",
+          "opening:physical:101": ""
+        }
+      },
+      "recalc-main-list2": {
+        "boundaries": {
+          "recalc-main-list2:100:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:102:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:105:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:106:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:118:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:124:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:126:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:130:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:132:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:134:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:136:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:140:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:142:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:150:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:152:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:154:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:156:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:158:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:210:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:215:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:216:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:220:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:230:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:240:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:250:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:270:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:280:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:310:1": [
+            {
+              "decision": "Uncertain",
+              "reason": "Display spacing or the transcribed characters at this wrap remain unresolved."
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:321:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:322:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:324:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Uncertain",
+              "reason": "Display spacing or the transcribed characters at this wrap remain unresolved."
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:342:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:346:1": [
+            {
+              "decision": "Uncertain",
+              "reason": "Display spacing or the transcribed characters at this wrap remain unresolved."
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Uncertain",
+              "reason": "Display spacing or the transcribed characters at this wrap remain unresolved."
+            },
+            {
+              "decision": "Uncertain",
+              "reason": "Display spacing or the transcribed characters at this wrap remain unresolved."
+            }
+          ],
+          "recalc-main-list2:352:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:354:1": [
+            {
+              "decision": "Uncertain",
+              "reason": "Display spacing or the transcribed characters at this wrap remain unresolved."
+            }
+          ],
+          "recalc-main-list2:356:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:362:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:364:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:391:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:392:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:680:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Uncertain",
+              "reason": "Display spacing or the transcribed characters at this wrap remain unresolved."
+            }
+          ],
+          "recalc-main-list2:690:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:710:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:730:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:740:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:750:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:760:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:910:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:940:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:943:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:946:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:949:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:955:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:958:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:961:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:964:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:1006:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Uncertain",
+              "reason": "Display spacing or the transcribed characters at this wrap remain unresolved."
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:1008:1": [
+            {
+              "decision": "Uncertain",
+              "reason": "Display spacing or the transcribed characters at this wrap remain unresolved."
+            },
+            {
+              "decision": "Uncertain",
+              "reason": "Display spacing or the transcribed characters at this wrap remain unresolved."
+            }
+          ],
+          "recalc-main-list2:1009:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:1012:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:1100:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:1102:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:1103:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:1104:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:1106:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:1107:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:1108:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:1109:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:1155:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:1180:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:1190:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:1210:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Uncertain",
+              "reason": "Display spacing or the transcribed characters at this wrap remain unresolved."
+            }
+          ],
+          "recalc-main-list2:1211:1": [
+            {
+              "decision": "Uncertain",
+              "reason": "Display spacing or the transcribed characters at this wrap remain unresolved."
+            }
+          ],
+          "recalc-main-list2:1212:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:1215:1": [
+            {
+              "decision": "Uncertain",
+              "reason": "Display spacing or the transcribed characters at this wrap remain unresolved."
+            },
+            {
+              "decision": "Uncertain",
+              "reason": "Display spacing or the transcribed characters at this wrap remain unresolved."
+            }
+          ],
+          "recalc-main-list2:1221:1": [
+            {
+              "decision": "Uncertain",
+              "reason": "Display spacing or the transcribed characters at this wrap remain unresolved."
+            }
+          ],
+          "recalc-main-list2:1222:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:1224:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:1225:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:1226:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:1227:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:1241:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:1275:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:1300:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:1330:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:1400:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:1410:1": [
+            {
+              "decision": "Uncertain",
+              "reason": "Display spacing or the transcribed characters at this wrap remain unresolved."
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:1420:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Uncertain",
+              "reason": "Display spacing or the transcribed characters at this wrap remain unresolved."
+            }
+          ],
+          "recalc-main-list2:1450:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Uncertain",
+              "reason": "Display spacing or the transcribed characters at this wrap remain unresolved."
+            }
+          ],
+          "recalc-main-list2:1480:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:1490:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:1520:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:1540:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:1550:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:1570:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:1615:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:1640:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:1650:1": [
+            {
+              "decision": "Uncertain",
+              "reason": "Display spacing or the transcribed characters at this wrap remain unresolved."
+            }
+          ],
+          "recalc-main-list2:1700:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:1760:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:1770:1": [
+            {
+              "decision": "Uncertain",
+              "reason": "Display spacing or the transcribed characters at this wrap remain unresolved."
+            }
+          ],
+          "recalc-main-list2:1780:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:1790:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Uncertain",
+              "reason": "Display spacing or the transcribed characters at this wrap remain unresolved."
+            }
+          ],
+          "recalc-main-list2:1800:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:1810:1": [
+            {
+              "decision": "Uncertain",
+              "reason": "Display spacing or the transcribed characters at this wrap remain unresolved."
+            },
+            {
+              "decision": "Uncertain",
+              "reason": "Display spacing or the transcribed characters at this wrap remain unresolved."
+            }
+          ],
+          "recalc-main-list2:1811:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:1820:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:1830:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:1840:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:2191:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:2192:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:2220:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:2241:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:2250:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:2260:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:2280:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:2300:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:2310:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:2320:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:2330:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:2345:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:2470:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:2480:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:2510:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:2530:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:2550:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:2570:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            }
+          ],
+          "recalc-main-list2:2580:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:2610:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Uncertain",
+              "reason": "Display spacing or the transcribed characters at this wrap remain unresolved."
+            }
+          ],
+          "recalc-main-list2:6000:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:6110:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ],
+          "recalc-main-list2:7000:1": [
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "      ",
+              "separator": " "
+            }
+          ]
+        },
+        "layout_rows": {
+          "opening:physical:132": "",
+          "opening:physical:133": "MENU DISPLAY",
+          "opening:physical:134": "",
+          "opening:physical:135": "",
+          "opening:physical:146": "",
+          "opening:physical:172": "",
+          "opening:physical:173": "KEY SELECTION",
+          "opening:physical:174": "",
+          "opening:physical:175": "",
+          "opening:physical:183": "",
+          "opening:physical:207": "",
+          "opening:physical:208": "BASE DATA INPUT",
+          "opening:physical:253": "SCORE INPUT",
+          "opening:physical:254": "",
+          "opening:physical:255": "",
+          "opening:physical:292": "",
+          "opening:physical:293": "WRITE DATA TO DISK",
+          "opening:physical:294": "",
+          "opening:physical:295": "",
+          "opening:physical:332": "",
+          "opening:physical:333": "REVISION",
+          "opening:physical:334": "",
+          "opening:physical:403": "",
+          "opening:physical:405": "",
+          "opening:physical:406": "ITEMIZE AVERAGE",
+          "opening:physical:407": "",
+          "opening:physical:408": "",
+          "opening:physical:454": "",
+          "opening:physical:455": "SCORE DISTRIBUTION",
+          "opening:physical:456": "",
+          "opening:physical:457": "",
+          "opening:physical:478": "",
+          "opening:physical:515": "",
+          "opening:physical:516": "PERSONAL AVERAGE",
+          "opening:physical:517": "",
+          "opening:physical:518": "",
+          "opening:physical:542": "",
+          "ending:physical:5": "",
+          "ending:physical:6": "ROUTINE.INKEY",
+          "ending:physical:7": "",
+          "ending:physical:8": "",
+          "ending:physical:18": "",
+          "ending:physical:19": "SET DIM. ARRAY",
+          "ending:physical:25": "",
+          "ending:physical:26": "READ DATA FROM DISK",
+          "ending:physical:27": "",
+          "ending:physical:28": "",
+          "ending:physical:42": "",
+          "ending:physical:71": "CATALOG FILE",
+          "ending:physical:72": "",
+          "ending:physical:73": "",
+          "ending:physical:78": "",
+          "ending:physical:79": "ROUTINE. KEY",
+          "ending:physical:80": "",
+          "ending:physical:81": "",
+          "ending:physical:92": "",
+          "ending:physical:93": "ROUTINE. AGAIN",
+          "ending:physical:94": "",
+          "ending:physical:95": "",
+          "ending:physical:104": "",
+          "ending:physical:107": "",
+          "ending:physical:109": "ROUTINE. WAIT",
+          "ending:physical:110": "",
+          "ending:physical:111": "",
+          "ending:physical:119": "",
+          "ending:physical:120": "QUIT",
+          "ending:physical:121": "",
+          "ending:physical:122": ""
+        }
+      }
     }
   },
   "volume": "1984-08"
