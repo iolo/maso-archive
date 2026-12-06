@@ -6226,6 +6226,501 @@
         "format": "asm",
         "joins": []
       }
+    },
+    "0003": {
+      "monitor-entry": {
+        "format": "txt",
+        "joins": []
+      },
+      "shape-save": {
+        "format": "txt",
+        "joins": []
+      },
+      "sweeping-shape-hex": {
+        "format": "txt",
+        "joins": []
+      },
+      "monitor-prompt": {
+        "format": "txt",
+        "joins": []
+      },
+      "sweeping-basic": {
+        "sweeping-basic:110:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "sweeping-basic:120:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "sweeping-basic:140:1": [
+          "",
+          "",
+          " ",
+          " ",
+          " "
+        ],
+        "sweeping-basic:150:1": [
+          " "
+        ],
+        "sweeping-basic:160:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          " ",
+          "",
+          ""
+        ],
+        "sweeping-basic:170:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          " ",
+          " ",
+          " ",
+          "",
+          ""
+        ],
+        "sweeping-basic:190:1": [
+          " "
+        ],
+        "sweeping-basic:200:1": [
+          " ",
+          "",
+          " ",
+          " ",
+          "",
+          " ",
+          {
+            "decision": "Join",
+            "indent": "   ",
+            "separator": " "
+          }
+        ],
+        "sweeping-basic:210:1": [
+          {
+            "decision": "Join",
+            "indent": "   ",
+            "separator": " "
+          },
+          " ",
+          " ",
+          " ",
+          "",
+          " ",
+          " "
+        ],
+        "sweeping-basic:220:1": [
+          " "
+        ],
+        "sweeping-basic:240:1": [
+          " ",
+          "",
+          " "
+        ],
+        "sweeping-basic:250:1": [
+          " ",
+          " ",
+          " "
+        ],
+        "sweeping-basic:260:1": [
+          "",
+          " ",
+          " ",
+          " ",
+          " ",
+          " "
+        ],
+        "sweeping-basic:270:1": [
+          " ",
+          " ",
+          " "
+        ],
+        "sweeping-basic:290:1": [
+          " ",
+          {
+            "decision": "Uncertain",
+            "reason": "The original display padding cannot be counted at this boundary."
+          },
+          " ",
+          "",
+          "",
+          " "
+        ],
+        "sweeping-basic:300:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The original display padding cannot be counted at this boundary."
+          },
+          " ",
+          " ",
+          " ",
+          " ",
+          " ",
+          " "
+        ],
+        "sweeping-basic:310:1": [
+          ""
+        ],
+        "sweeping-basic:320:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "sweeping-basic:340:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "sweeping-basic:350:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The original display padding cannot be counted at this boundary."
+          },
+          {
+            "decision": "Uncertain",
+            "reason": "The original display padding cannot be counted at this boundary."
+          },
+          " ",
+          " ",
+          " ",
+          " ",
+          " "
+        ],
+        "sweeping-basic:360:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "sweeping-basic:370:1": [
+          " ",
+          " "
+        ],
+        "sweeping-basic:380:1": [
+          " "
+        ],
+        "sweeping-basic:390:1": [
+          "",
+          " ",
+          " "
+        ],
+        "sweeping-basic:420:1": [
+          " ",
+          " ",
+          " ",
+          " ",
+          " ",
+          " "
+        ],
+        "sweeping-basic:430:1": [
+          " ",
+          " ",
+          " "
+        ],
+        "sweeping-basic:440:1": [
+          " ",
+          " ",
+          " ",
+          " ",
+          " ",
+          " "
+        ],
+        "sweeping-basic:450:1": [
+          " ",
+          " "
+        ],
+        "sweeping-basic:460:1": [
+          " "
+        ],
+        "sweeping-basic:470:1": [
+          ""
+        ],
+        "sweeping-basic:490:1": [
+          " ",
+          " ",
+          " ",
+          " "
+        ],
+        "sweeping-basic:500:1": [
+          " ",
+          " "
+        ],
+        "sweeping-basic:510:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "sweeping-basic:520:1": [
+          " ",
+          "",
+          "",
+          " ",
+          " ",
+          ""
+        ],
+        "sweeping-basic:530:1": [
+          " ",
+          " "
+        ],
+        "sweeping-basic:540:1": [
+          ""
+        ],
+        "sweeping-basic:550:1": [
+          " "
+        ],
+        "sweeping-basic:570:1": [
+          " ",
+          " ",
+          " ",
+          ""
+        ],
+        "sweeping-basic:580:1": [
+          "",
+          " "
+        ],
+        "sweeping-basic:590:1": [
+          " ",
+          " ",
+          ""
+        ],
+        "sweeping-basic:600:1": [
+          "",
+          ""
+        ],
+        "sweeping-basic:610:1": [
+          "",
+          ""
+        ],
+        "sweeping-basic:620:1": [
+          " ",
+          ""
+        ],
+        "sweeping-basic:630:1": [
+          " ",
+          " ",
+          " ",
+          " "
+        ],
+        "sweeping-basic:640:1": [
+          " ",
+          " "
+        ],
+        "sweeping-basic:650:1": [
+          "",
+          " ",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "sweeping-basic:660:1": [
+          " ",
+          "",
+          " ",
+          " "
+        ],
+        "sweeping-basic:670:1": [
+          " ",
+          "",
+          "",
+          " "
+        ],
+        "sweeping-basic:690:1": [
+          " ",
+          "",
+          " "
+        ],
+        "sweeping-basic:700:1": [
+          " ",
+          " ",
+          " "
+        ],
+        "sweeping-basic:710:1": [
+          " ",
+          " "
+        ],
+        "sweeping-basic:720:1": [
+          " "
+        ],
+        "sweeping-basic:730:1": [
+          " ",
+          " ",
+          " "
+        ],
+        "sweeping-basic:760:1": [
+          " ",
+          {
+            "decision": "Uncertain",
+            "reason": "The original display padding cannot be counted at this boundary."
+          },
+          " ",
+          ""
+        ],
+        "sweeping-basic:770:1": [
+          "",
+          "",
+          "",
+          " ",
+          "",
+          ""
+        ],
+        "sweeping-basic:780:1": [
+          " ",
+          "",
+          "",
+          "",
+          "",
+          " ",
+          " ",
+          " "
+        ],
+        "sweeping-basic:790:1": [
+          "",
+          "",
+          " ",
+          ""
+        ],
+        "sweeping-basic:800:1": [
+          "",
+          " ",
+          "",
+          " "
+        ],
+        "sweeping-basic:810:1": [
+          "",
+          "",
+          " "
+        ],
+        "sweeping-basic:820:1": [
+          " ",
+          "",
+          " ",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "sweeping-basic:830:1": [
+          "",
+          "",
+          ""
+        ],
+        "sweeping-basic:840:1": [
+          "",
+          " ",
+          "",
+          " ",
+          ""
+        ],
+        "sweeping-basic:850:1": [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "sweeping-basic:860:1": [
+          " ",
+          " ",
+          " ",
+          "",
+          "",
+          ""
+        ],
+        "sweeping-basic:870:1": [
+          " ",
+          "",
+          " ",
+          " ",
+          " "
+        ],
+        "sweeping-basic:880:1": [
+          " "
+        ],
+        "sweeping-basic:890:1": [
+          "",
+          " ",
+          " ",
+          ""
+        ],
+        "sweeping-basic:900:1": [
+          " ",
+          " ",
+          " "
+        ],
+        "sweeping-basic:910:1": [
+          " ",
+          ""
+        ]
+      }
     }
   },
   "volume": "1984-08"
