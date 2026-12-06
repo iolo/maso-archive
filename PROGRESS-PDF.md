@@ -1,5 +1,9 @@
 # PDF restoration progress
 
+## August 1984 logical listings · 2026-12-07
+
+The volume inventory contains 284 declared groups and 1,159 mapped code regions across 37 restored articles. The first batch covers the mini neon sign programs (0026), SPC port examples (0027), ASMGEN template (0028), and 디버깅룸 errata (0038). Figures 10 and 12 reproduce the same 32-value DATA sequence. The August errata supply the missing division operator on July Digger line 50 and both missing 윷놀이 records at $1CC0 and $1F60. These corrections are available as separate August exports alongside the preserved July readings. August now has **11 exports and 105 logical lines**. Execution remains unverified.
+
 ## July 1984 logical listings · 2026-12-07
 
 The July 1984 logical-line pass is complete for the restored article maps. Apple Thief (0031) contributes 542 joins and 40 uncertain boundaries, including title graphics and an illegible character-data fragment. The original rows remain in the archived transcription. Coverage checks accounted for all 116 declared groups and all 1,175 mapped code regions across the 36 articles. The volunteer reading room passed clipboard and download-content checks for **116 exports and 5,590 logical lines** at a 320-pixel viewport. Apple Thief execution remains unverified.

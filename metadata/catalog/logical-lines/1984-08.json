@@ -1,0 +1,141 @@
+{
+  "articles": {
+    "0026": {
+      "program-figure-eleven": {
+        "program-figure-eleven:30:1": [
+          {
+            "decision": "Join",
+            "indent": "     ",
+            "separator": ""
+          }
+        ],
+        "program-figure-eleven:50:1": [
+          {
+            "decision": "Join",
+            "indent": "     ",
+            "separator": ""
+          }
+        ]
+      },
+      "program-figure-ten": {
+        "program-figure-ten:10:1": [
+          {
+            "decision": "Join",
+            "indent": "     ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "     ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "     ",
+            "separator": ""
+          }
+        ],
+        "program-figure-ten:50:1": [
+          {
+            "decision": "Join",
+            "indent": "     ",
+            "separator": ""
+          }
+        ]
+      },
+      "program-figure-twelve": {
+        "program-figure-twelve:10:1": [
+          {
+            "decision": "Join",
+            "indent": "     ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "     ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "     ",
+            "separator": ""
+          }
+        ],
+        "program-figure-twelve:50:1": [
+          {
+            "decision": "Join",
+            "indent": "     ",
+            "separator": ""
+          }
+        ],
+        "program-figure-twelve:60:1": [
+          {
+            "decision": "Join",
+            "indent": "     ",
+            "separator": ""
+          }
+        ]
+      }
+    },
+    "0027": {
+      "spc-LED-blink": {},
+      "spc-port-input": {}
+    },
+    "0028": {
+      "ASMGEN-input-data-template": {
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0038": {
+      "apple-thief-example": {
+        "format": "txt",
+        "joins": []
+      },
+      "mars-basic-correction": {
+        "mars-basic-correction:460:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "mars-basic-correction:50:1": [
+          {
+            "decision": "Join",
+            "indent": "   ",
+            "separator": " "
+          }
+        ]
+      },
+      "mars-hex-correction": {
+        "format": "txt",
+        "joins": []
+      },
+      "yut-missing-dump": {
+        "format": "txt",
+        "joins": []
+      },
+      "yut-save-example": {
+        "format": "txt",
+        "joins": []
+      }
+    }
+  },
+  "volume": "1984-08"
+}
