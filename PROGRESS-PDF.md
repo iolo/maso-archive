@@ -2,6 +2,8 @@
 
 ## July 1984 logical listings · 2026-12-07
 
+The seventh July batch covers 애플 포트란 (0021, pages 138–142). Its ten screen figures remain separate because the article uses CTRL-A to display the other half of the 80-column screen. The handwritten fixed-form FORTRAN export keeps the DATA continuation on a new line with A in column six. The successful compiler listing reproduces that row exactly after its listing prefix. The four-error listing has a space in the same column. All 13 exports match the archived source blocks byte for byte. July now has **76 exports and 1,581 logical lines**.
+
 The sixth July batch covers the annotated VISICALC command sequence (0023, pages 164–168). Eighteen joins restore Korean explanatory text. Two restore HOME BUDGET where the column ends with a hyphen inside the name. The full name appears in the command on each affected row. The AVERAGE formula and range retain separate rows because each has its own explanation. Reversing all 18 joins reproduced the 116 archived rows exactly. July now has **63 exports and 1,466 logical lines**.
 
 The fifth July batch covers the eight BASIC graphics examples in 컴퓨터 그래픽과 친구가 되자 (0020). Nineteen joins restore plotting statements, coordinates, a decimal STEP and DATA scores. The line graph and 3-D bar graph agree on the three wrapped scores at lines 280, 360 and 390. The two bar graphs also agree on the four-vertex path at line 90. July now has **62 exports and 1,368 logical lines**. Execution remains unverified.

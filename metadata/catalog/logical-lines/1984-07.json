@@ -416,6 +416,60 @@
         ]
       }
     },
+    "0021": {
+      "compiler-error": {
+        "format": "txt",
+        "joins": []
+      },
+      "compiler-success": {
+        "format": "txt",
+        "joins": []
+      },
+      "handwritten-fortran": {
+        "format": "f",
+        "joins": []
+      },
+      "screen-1": {
+        "format": "txt",
+        "joins": []
+      },
+      "screen-10": {
+        "format": "txt",
+        "joins": []
+      },
+      "screen-2": {
+        "format": "txt",
+        "joins": []
+      },
+      "screen-3": {
+        "format": "txt",
+        "joins": []
+      },
+      "screen-4": {
+        "format": "txt",
+        "joins": []
+      },
+      "screen-5": {
+        "format": "txt",
+        "joins": []
+      },
+      "screen-6": {
+        "format": "txt",
+        "joins": []
+      },
+      "screen-7": {
+        "format": "txt",
+        "joins": []
+      },
+      "screen-8": {
+        "format": "txt",
+        "joins": []
+      },
+      "screen-9": {
+        "format": "txt",
+        "joins": []
+      }
+    },
     "0023": {
       "visicalc-commands": {
         "format": "txt",
