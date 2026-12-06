@@ -64,11 +64,11 @@ def project(data, corrections, group, joins, leading_companion=None):
     return '\n'.join(output) + '\n'
 
 
-def project_unnumbered(data, corrections, group, spec, blocks):
+def project_physical_rows(data, corrections, group, spec, blocks):
     rows = [r for r in corrections['listing_line_index'] if r['listing_id'] == group]
     kinds = [r['row_kind'] for r in rows]
-    if not rows or kinds != spec.get('row_kinds', ['unnumbered'] * len(rows)):
-        raise ValueError(f'Unexpected unnumbered group: {group}')
+    if not rows or kinds != spec.get('row_kinds', [spec.get('row_kind', 'unnumbered')] * len(rows)):
+        raise ValueError(f'Unexpected physical row kinds: {group}')
     parts = [data[r['utf8_byte_start']:r['utf8_byte_end_exclusive']].decode() for r in rows]
     text = ''.join(parts)
     group_record, = [g for g in corrections['listing_groups'] if g['listing_id'] == group]
@@ -126,7 +126,7 @@ def export(plan, output, reader=None):
                 count = len(text.splitlines())
             elif 'format' in joins:
                 extension = joins['format']
-                text = project_unnumbered(data, corrections, group, joins, blocks)
+                text = project_physical_rows(data, corrections, group, joins, blocks)
                 count = len(text.splitlines())
             else:
                 extension = 'bas'

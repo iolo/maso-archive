@@ -2,6 +2,8 @@
 
 ## June 1984 logical listings · 2026-12-07
 
+The second June batch adds 28 groups from articles 0010, 0016, 0029 and 0042. The machine-language lesson on pages 100–107 preserves standalone instructions and address-bearing assembler output. The printed second panel starts at 8503 and ends with a separate END directive. The relocation listing keeps all 297 numbered assembler rows (0000–0296). The reader correspondence restores six wraps across two BASIC examples, including the split decimal constant 21. Monitor transcripts keep their prompts and addresses. The volume now covers **44 groups and 602 logical lines**. Runtime behavior remains unverified.
+
 The LOGO 강좌 article (0017, PDF pages 108–112) has 16 reviewed groups and 77 logical lines. Comparison with the printed columns on pages 109–110 confirmed five hyphens splitting NUMBER or ANGLE. The separate row containing -1 continues the recursive COUNTDOWN call. The later printed COUNTDOWOWN spelling is preserved. The volunteer reader build now collects the reviewed PDF volume catalogs into one projection. The rest of June remains open.
 
 ## May 1984 logical listings · 2026-12-07

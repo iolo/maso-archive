@@ -1,5 +1,78 @@
 {
   "articles": {
+    "0010": {
+      "autosaver-disassembly": {
+        "format": "txt",
+        "joins": []
+      },
+      "autosaver-hex": {
+        "format": "txt",
+        "joins": []
+      },
+      "basic-example": {},
+      "load-disassembly": {
+        "format": "txt",
+        "joins": []
+      },
+      "save-disassembly": {
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0016": {
+      "exchange-inline1": {
+        "format": "asm",
+        "joins": []
+      },
+      "exchange-inline2": {
+        "format": "asm",
+        "joins": []
+      },
+      "exchange-inline3": {
+        "format": "asm",
+        "joins": []
+      },
+      "indirect-inline1": {
+        "format": "asm",
+        "joins": []
+      },
+      "indirect-inline2": {
+        "format": "asm",
+        "joins": []
+      },
+      "listing-inline1": {
+        "format": "asm",
+        "joins": []
+      },
+      "listing-inline2": {
+        "format": "asm",
+        "joins": []
+      },
+      "listing1-main": {
+        "format": "txt",
+        "joins": []
+      },
+      "listing2-inline1": {
+        "format": "asm",
+        "joins": []
+      },
+      "listing2-inline2": {
+        "format": "asm",
+        "joins": []
+      },
+      "listing2-main1": {
+        "format": "txt",
+        "joins": []
+      },
+      "stack-inline1": {
+        "format": "asm",
+        "joins": []
+      },
+      "stack-inline2": {
+        "format": "asm",
+        "joins": []
+      }
+    },
     "0017": {
       "boxes-code": {
         "format": "logo",
@@ -90,6 +163,62 @@
       },
       "v-code": {
         "format": "logo",
+        "joins": []
+      }
+    },
+    "0029": {
+      "example-1": {
+        "format": "txt",
+        "joins": []
+      },
+      "example-2": {
+        "format": "txt",
+        "joins": []
+      },
+      "example-3": {
+        "format": "txt",
+        "joins": []
+      },
+      "example-4": {
+        "format": "txt",
+        "joins": []
+      },
+      "hex-data": {
+        "format": "txt",
+        "joins": []
+      },
+      "relocator-assembly": {
+        "format": "txt",
+        "joins": [],
+        "row_kind": "numbered"
+      }
+    },
+    "0042": {
+      "apple-lowercase": {
+        "apple-lowercase:1:1": [
+          " ",
+          " ",
+          " ",
+          ""
+        ]
+      },
+      "serpent-condition": {
+        "serpent-condition:450:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ]
+      },
+      "serpent-direction": {},
+      "serpent-y-formula": {
+        "format": "txt",
         "joins": []
       }
     }

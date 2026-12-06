@@ -12,6 +12,14 @@ class PDFLogicalLines(unittest.TestCase):
         with TemporaryDirectory() as folder:
             root = Path(folder)
             counts = export(plan, root)
+            relocator = (root / '0029/relocator-assembly.txt').read_text().splitlines()
+            self.assertEqual([row.split()[0] for row in relocator], [f'{i:04}' for i in range(297)])
+            lowercase = (root / '0042/apple-lowercase.bas').read_text().splitlines()
+            self.assertEqual(len(lowercase), 3)
+            self.assertEqual(lowercase[0].count('PEEK (176) - 21))'), 2)
+            listing = (root / '0016/listing2-main1.txt').read_text().splitlines()
+            self.assertTrue(listing[0].startswith("8503'"))
+            self.assertEqual(listing[-2:], ["8541' C9 RET", 'END'])
             logo = root / '0017'
             self.assertEqual(sum(v for k, v in counts.items() if k.startswith('0017/')), 77)
             self.assertEqual((logo / 'countdown-code.logo').read_text().splitlines(),
