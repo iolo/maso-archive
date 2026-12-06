@@ -1,5 +1,37 @@
 {
   "articles": {
+    "0001": {
+      "function-key-example": {
+        "format": "txt",
+        "joins": []
+      },
+      "iob-command-example": {
+        "format": "txt",
+        "joins": [
+          {
+            "match": "기록\n     한다.",
+            "replacement": "기록한다."
+          }
+        ]
+      },
+      "iob-error-left": {
+        "format": "txt",
+        "joins": [
+          {
+            "match": "(protect)\n     상태",
+            "replacement": "(protect) 상태"
+          }
+        ]
+      },
+      "rwts-call-example": {
+        "format": "txt",
+        "joins": []
+      },
+      "xor-example": {
+        "format": "txt",
+        "joins": []
+      }
+    },
     "0002": {
       "factorial-example": {
         "format": "lisp",
@@ -505,6 +537,37 @@
         ]
       }
     },
+    "0019": {
+      "command-glossary": {
+        "format": "txt",
+        "joins": [
+          {
+            "match": "하나로\n바꾼다.",
+            "replacement": "하나로 바꾼다."
+          }
+        ]
+      },
+      "pipe-chain-example": {
+        "format": "sh",
+        "joins": []
+      },
+      "pipe-test-example": {
+        "format": "sh",
+        "joins": []
+      },
+      "shell-procedure-rows": {
+        "format": "sh",
+        "joins": []
+      },
+      "sort-uniq-physical-rows": {
+        "format": "txt",
+        "joins": []
+      },
+      "test-sort-example": {
+        "format": "sh",
+        "joins": []
+      }
+    },
     "0020": {
       "listing-1": {
         "listing-1:220:1": [
@@ -599,6 +662,121 @@
         ]
       }
     },
+    "0021": {
+      "table-3-physical-instructions": {
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0022": {
+      "command-sequence-example": {
+        "format": "txt",
+        "joins": [
+          {
+            "match": "STRUC-\nTURE",
+            "replacement": "STRUCTURE"
+          }
+        ]
+      },
+      "conditional-loop": {
+        "format": "txt",
+        "joins": [
+          {
+            "match": "화\n    일용",
+            "replacement": "화일용"
+          },
+          {
+            "match": "지\n    정해",
+            "replacement": "지정해"
+          },
+          {
+            "match": "전부\n    처리",
+            "replacement": "전부 처리"
+          },
+          {
+            "match": "화일인\n      Process",
+            "replacement": "화일인 Process"
+          },
+          {
+            "match": "수\n      행한",
+            "replacement": "수행한"
+          },
+          {
+            "match": "증\n    가시키고",
+            "replacement": "증가시키고"
+          }
+        ]
+      },
+      "nested-conditions-example": {
+        "format": "txt",
+        "joins": []
+      },
+      "output-five-examples": {
+        "format": "txt",
+        "joins": [
+          {
+            "match": "＋\n   ＋Address",
+            "replacement": "＋ ＋Address"
+          }
+        ]
+      },
+      "sample-command-file": {
+        "format": "txt",
+        "joins": [
+          {
+            "match": "?’\n To Decision",
+            "replacement": "?’ To Decision"
+          }
+        ]
+      },
+      "selection-meal-example": {
+        "format": "txt",
+        "joins": [
+          {
+            "match": "ELSE\n I won't",
+            "replacement": "ELSE I won't"
+          }
+        ]
+      },
+      "selection-syntax": {
+        "format": "txt",
+        "joins": [
+          {
+            "match": "2.\n  OR.",
+            "replacement": "2. OR."
+          }
+        ]
+      },
+      "while-loop": {
+        "format": "txt",
+        "joins": [
+          {
+            "match": "초\n    기화",
+            "replacement": "초기화"
+          },
+          {
+            "match": "다음\n    명령",
+            "replacement": "다음 명령"
+          },
+          {
+            "match": "Process\n      A",
+            "replacement": "Process A"
+          },
+          {
+            "match": "늘리기\n    위해",
+            "replacement": "늘리기 위해"
+          },
+          {
+            "match": "증가시\n    킨",
+            "replacement": "증가시킨"
+          },
+          {
+            "match": "되\n    돌아",
+            "replacement": "되돌아"
+          }
+        ]
+      }
+    },
     "0023": {
       "accounting-program": {}
     },
@@ -667,6 +845,16 @@
     "0026": {
       "light-pen-application": {},
       "light-pen-test": {}
+    },
+    "0027": {
+      "directory-patch": {
+        "format": "txt",
+        "joins": []
+      },
+      "loader-monitor": {
+        "format": "txt",
+        "joins": []
+      }
     },
     "0030": {
       "function-basic-example": {
@@ -754,6 +942,20 @@
       "high-q25-program": {},
       "high-q28-program": {},
       "high-q29-program": {},
+      "high-q32-permutation-program": {
+        "format": "txt",
+        "joins": [],
+        "row_kinds": [
+          "unnumbered",
+          "numbered",
+          "numbered",
+          "numbered",
+          "numbered",
+          "numbered",
+          "numbered",
+          "numbered"
+        ]
+      },
       "high-q36-program": {},
       "high-q39-program": {
         "high-q39-program:310:1": [
