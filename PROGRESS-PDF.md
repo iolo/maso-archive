@@ -2,6 +2,8 @@
 
 ## August 1984 logical listings · 2026-12-07
 
+The sixteenth August batch restores all four groups in 베이직 코맨드 에디터 (0029), with a separate ]LIST command transcript. The reconstructed DATA on line 150 matches all 46 loaded machine-code bytes in the assembly listing starting at $0300. The loader’s DOS command reads BLOAD APBASIC,A$D000. Three prompt boundaries retain uncertain padding. August now has **270 exports and 3,535 logical lines**. Execution remains unverified.
+
 The fifteenth August batch restores all four listings in article 0023. All four reconstruct the same OPTION-A setting on line 15000. Split READ and WRITE command text in listing 1 is joined, while three boundaries in display strings retain uncertain spacing. Original blank rows remain accessible in the exports. August now has **265 exports and 3,384 logical lines**. Execution remains unverified.
 
 The fourteenth August batch restores the free-fall program (0017). Of 61 internal boundaries, 56 are joined and five retain uncertain string padding. The split final shape data now end in 45,4,0 and the record supplies all 20 bytes read by line 9540. The displayed coefficient 4.7 on line 330 and the calculation using 4.9 on line 8710 are preserved. August now has **261 exports and 3,096 logical lines**. Execution remains unverified.
