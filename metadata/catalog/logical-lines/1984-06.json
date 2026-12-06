@@ -3322,6 +3322,439 @@
         ]
       }
     },
+    "0034": {
+      "clover-diamond-basic": {
+        "clover-diamond-basic:1010:1": [
+          " "
+        ],
+        "clover-diamond-basic:1060:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "Continuation indentation falls inside a display string. The intended number of spaces is unresolved."
+          }
+        ],
+        "clover-diamond-basic:1070:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "Continuation indentation falls inside a display string. The intended number of spaces is unresolved."
+          },
+          {
+            "decision": "Uncertain",
+            "reason": "Continuation indentation falls inside a display string. The intended number of spaces is unresolved."
+          }
+        ],
+        "clover-diamond-basic:10:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "Continuation indentation falls inside a display string. The intended number of spaces is unresolved."
+          }
+        ],
+        "clover-diamond-basic:13:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "Continuation indentation falls inside a display string. The intended number of spaces is unresolved."
+          }
+        ],
+        "clover-diamond-basic:1520:1": [
+          " ",
+          " "
+        ],
+        "clover-diamond-basic:1560:1": [
+          " "
+        ],
+        "clover-diamond-basic:1590:1": [
+          "",
+          " ",
+          " "
+        ],
+        "clover-diamond-basic:15:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "Continuation indentation falls inside a display string. The intended number of spaces is unresolved."
+          }
+        ],
+        "clover-diamond-basic:160:1": [
+          "",
+          ""
+        ],
+        "clover-diamond-basic:170:1": [
+          "",
+          ""
+        ],
+        "clover-diamond-basic:180:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "clover-diamond-basic:18:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "Continuation indentation falls inside a display string. The intended number of spaces is unresolved."
+          }
+        ],
+        "clover-diamond-basic:190:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "clover-diamond-basic:200:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "clover-diamond-basic:2020:1": [
+          " "
+        ],
+        "clover-diamond-basic:2040:1": [
+          " ",
+          ""
+        ],
+        "clover-diamond-basic:2060:1": [
+          " "
+        ],
+        "clover-diamond-basic:20:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "Continuation indentation falls inside a display string. The intended number of spaces is unresolved."
+          }
+        ],
+        "clover-diamond-basic:210:1": [
+          "",
+          ""
+        ],
+        "clover-diamond-basic:2112:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "clover-diamond-basic:2120:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "clover-diamond-basic:2130:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "clover-diamond-basic:2160:1": [
+          ""
+        ],
+        "clover-diamond-basic:2170:1": [
+          " "
+        ],
+        "clover-diamond-basic:2172:1": [
+          {
+            "decision": "Keep",
+            "reason": "Blank row in the source transcription."
+          }
+        ],
+        "clover-diamond-basic:2200:1": [
+          " ",
+          {
+            "decision": "Keep",
+            "reason": "Blank row in the source transcription."
+          }
+        ],
+        "clover-diamond-basic:220:1": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "clover-diamond-basic:2210:1": [
+          " "
+        ],
+        "clover-diamond-basic:2220:1": [
+          " "
+        ],
+        "clover-diamond-basic:2223:1": [
+          {
+            "decision": "Keep",
+            "reason": "Blank row in the source transcription."
+          }
+        ],
+        "clover-diamond-basic:2235:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "clover-diamond-basic:2240:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Uncertain",
+            "reason": "Continuation indentation falls inside a display string. The intended number of spaces is unresolved."
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "clover-diamond-basic:2245:1": [
+          "",
+          "",
+          ""
+        ],
+        "clover-diamond-basic:228:1": [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "clover-diamond-basic:230:1": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "clover-diamond-basic:25:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "Continuation indentation falls inside a display string. The intended number of spaces is unresolved."
+          }
+        ],
+        "clover-diamond-basic:3005:1": [
+          " "
+        ],
+        "clover-diamond-basic:3010:1": [
+          ""
+        ],
+        "clover-diamond-basic:3020:1": [
+          ""
+        ],
+        "clover-diamond-basic:3030:1": [
+          " ",
+          " "
+        ],
+        "clover-diamond-basic:3033:1": [
+          " "
+        ],
+        "clover-diamond-basic:3035:1": [
+          " ",
+          " "
+        ],
+        "clover-diamond-basic:3045:1": [
+          " "
+        ],
+        "clover-diamond-basic:3047:1": [
+          " "
+        ],
+        "clover-diamond-basic:3048:1": [
+          {
+            "decision": "Join",
+            "indent": "        ",
+            "separator": " "
+          }
+        ],
+        "clover-diamond-basic:3055:1": [
+          {
+            "decision": "Keep",
+            "reason": "Blank row in the source transcription."
+          }
+        ],
+        "clover-diamond-basic:3070:1": [
+          {
+            "decision": "Join",
+            "indent": "        ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "        ",
+            "separator": ""
+          },
+          ""
+        ],
+        "clover-diamond-basic:30:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "Continuation indentation falls inside a display string. The intended number of spaces is unresolved."
+          }
+        ],
+        "clover-diamond-basic:390:1": [
+          "",
+          ""
+        ],
+        "clover-diamond-basic:4010:1": [
+          " "
+        ],
+        "clover-diamond-basic:4030:1": [
+          " "
+        ],
+        "clover-diamond-basic:4060:1": [
+          " "
+        ],
+        "clover-diamond-basic:440:1": [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "clover-diamond-basic:44:1": [
+          " "
+        ],
+        "clover-diamond-basic:45:1": [
+          ""
+        ],
+        "clover-diamond-basic:490:1": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "clover-diamond-basic:5035:1": [
+          " ",
+          "",
+          ""
+        ],
+        "clover-diamond-basic:5040:1": [
+          " "
+        ],
+        "clover-diamond-basic:50:1": [
+          ""
+        ],
+        "clover-diamond-basic:5:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "Continuation indentation falls inside a display string. The intended number of spaces is unresolved."
+          }
+        ],
+        "clover-diamond-basic:600:1": [
+          ""
+        ],
+        "clover-diamond-basic:640:1": [
+          "",
+          ""
+        ],
+        "clover-diamond-basic:670:1": [
+          ""
+        ],
+        "clover-diamond-basic:675:1": [
+          ""
+        ],
+        "clover-diamond-basic:680:1": [
+          ""
+        ],
+        "clover-diamond-basic:710:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "clover-diamond-basic:730:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "clover-diamond-basic:740:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "clover-diamond-basic:750:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "clover-diamond-basic:770:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "clover-diamond-basic:785:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "clover-diamond-basic:7:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "Continuation indentation falls inside a display string. The intended number of spaces is unresolved."
+          }
+        ],
+        "clover-diamond-basic:820:1": [
+          "",
+          "",
+          "",
+          "",
+          " "
+        ],
+        "clover-diamond-basic:8:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "Continuation indentation falls inside a display string. The intended number of spaces is unresolved."
+          }
+        ],
+        "clover-diamond-basic:9:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "Continuation indentation falls inside a display string. The intended number of spaces is unresolved."
+          }
+        ]
+      }
+    },
     "0042": {
       "apple-lowercase": {
         "apple-lowercase:1:1": [
