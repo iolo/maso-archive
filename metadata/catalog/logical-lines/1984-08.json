@@ -168,6 +168,152 @@
         "joins": []
       }
     },
+    "0014": {
+      "cpm-91-datack-command": {
+        "format": "txt",
+        "joins": []
+      },
+      "cpm-91-general-start-syntax": {
+        "format": "txt",
+        "joins": [
+          {
+            "match": "〉]\n[/M",
+            "replacement": "〉][/M"
+          }
+        ]
+      },
+      "cpm-91-inventory-command": {
+        "format": "txt",
+        "joins": []
+      },
+      "cpm-91-memory-command": {
+        "format": "txt",
+        "joins": []
+      },
+      "cpm-91-payroll-command": {
+        "format": "txt",
+        "joins": []
+      },
+      "cpm-91-startup-console": {
+        "format": "txt",
+        "joins": [
+          {
+            "match": "MICRO\n SOFT",
+            "replacement": "MICROSOFT"
+          }
+        ]
+      },
+      "cpm-92-input-command": {
+        "format": "txt",
+        "joins": []
+      },
+      "cpm-92-radix-examples": {
+        "format": "txt",
+        "joins": []
+      },
+      "cpm-92-save-command": {
+        "format": "txt",
+        "joins": []
+      },
+      "cpm-93-call-examples": {},
+      "cpm-93-if-example-program": {
+        "cpm-93-if-example-program:2:1": [
+          " ",
+          ""
+        ]
+      },
+      "cpm-93-print-example1-console": {
+        "format": "txt",
+        "joins": []
+      },
+      "cpm-93-print-example1-program": {},
+      "cpm-93-print-example2-console": {
+        "format": "txt",
+        "joins": []
+      },
+      "cpm-93-print-example2-program": {
+        "cpm-93-print-example2-program:20:1": [
+          ""
+        ]
+      },
+      "cpm-93-print-example3-console": {
+        "format": "txt",
+        "joins": [
+          {
+            "match": "2.\n45;",
+            "replacement": "2.45;"
+          }
+        ]
+      },
+      "cpm-93-print-example4-console": {
+        "format": "txt",
+        "joins": []
+      },
+      "cpm-93-print-example5-console": {
+        "format": "txt",
+        "joins": []
+      },
+      "cpm-93-print-example6-console": {
+        "format": "txt",
+        "joins": []
+      },
+      "cpm-93-resume-example": {
+        "cpm-93-resume-example:900:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ]
+      },
+      "cpm-94-def-fn-program": {},
+      "cpm-94-save-commands": {
+        "format": "txt",
+        "joins": []
+      },
+      "cpm-94-save-error-message": {
+        "format": "txt",
+        "joins": []
+      },
+      "cpm-94-substring-console": {
+        "format": "txt",
+        "joins": []
+      },
+      "cpm-94-substring-program": {},
+      "cpm-95-erase-program": {},
+      "cpm-96-hplot-example": {
+        "cpm-96-hplot-example:20:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ]
+      },
+      "cpm-96-hscrn-example": {
+        "cpm-96-hscrn-example:30:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ]
+      },
+      "cpm-96-open-applesoft-example": {},
+      "cpm-96-open-mbasic-example": {},
+      "cpm-96-two-file-example": {},
+      "cpm-96-unsupported-shape-commands": {
+        "format": "txt",
+        "joins": []
+      },
+      "cpm-97-close-example": {},
+      "cpm-97-lprint-example": {},
+      "cpm-97-merge-session": {
+        "format": "txt",
+        "joins": []
+      },
+      "cpm-97-print-hash-example": {}
+    },
     "0026": {
       "program-figure-eleven": {
         "program-figure-eleven:30:1": [
