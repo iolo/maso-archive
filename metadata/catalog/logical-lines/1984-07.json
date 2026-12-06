@@ -137,6 +137,26 @@
         ]
       }
     },
+    "0014": {
+      "assembly": {
+        "format": "txt",
+        "joins": []
+      },
+      "characters": {},
+      "fib-after": {
+        "format": "txt",
+        "joins": []
+      },
+      "fib-before": {
+        "format": "txt",
+        "joins": []
+      },
+      "music": {},
+      "patch": {
+        "format": "txt",
+        "joins": []
+      }
+    },
     "0016": {
       "crystal": {
         "format": "logo",
@@ -588,6 +608,36 @@
       },
       "pli-ret": {
         "format": "pli",
+        "joins": []
+      }
+    },
+    "0027": {
+      "music-card-hex": {
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0028": {
+      "key-input-subroutine": {
+        "format": "txt",
+        "joins": []
+      },
+      "loop-example": {
+        "format": "txt",
+        "joins": []
+      },
+      "monitor-program": {
+        "boundaries": {},
+        "format": "txt"
+      }
+    },
+    "0030": {
+      "monitor-range-command": {
+        "format": "txt",
+        "joins": []
+      },
+      "yut-hex-dump": {
+        "format": "txt",
         "joins": []
       }
     },

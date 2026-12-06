@@ -2,6 +2,8 @@
 
 ## July 1984 logical listings · 2026-12-07
 
+The eighth July batch covers the SPC-1000 tape examples (0014), music card (0027), monitor program (0028) and 윷놀이 (0030). All twelve exports match their source blocks byte for byte. Each of the 1,071 music-card dump rows starts with an address and contains eight fields. The jump from 5720 to 6000 is retained. The 832 윷놀이 dump rows preserve the three-byte first row, the one-byte final row and the gaps at 1CC0 and 1F60. The range command has its own export. All 286 printed monitor-program line numbers remain in order. July now has **88 exports and 3,811 logical lines**. Byte values and runtime behavior remain unverified.
+
 The seventh July batch covers 애플 포트란 (0021, pages 138–142). Its ten screen figures remain separate because the article uses CTRL-A to display the other half of the 80-column screen. The handwritten fixed-form FORTRAN export keeps the DATA continuation on a new line with A in column six. The successful compiler listing reproduces that row exactly after its listing prefix. The four-error listing has a space in the same column. All 13 exports match the archived source blocks byte for byte. July now has **76 exports and 1,581 logical lines**.
 
 The sixth July batch covers the annotated VISICALC command sequence (0023, pages 164–168). Eighteen joins restore Korean explanatory text. Two restore HOME BUDGET where the column ends with a hyphen inside the name. The full name appears in the command on each affected row. The AVERAGE formula and range retain separate rows because each has its own explanation. Reversing all 18 joins reproduced the 116 archived rows exactly. July now has **63 exports and 1,466 logical lines**.
