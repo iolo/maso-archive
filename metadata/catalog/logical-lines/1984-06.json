@@ -1,5 +1,31 @@
 {
   "articles": {
+    "0002": {
+      "speech-list-command": {
+        "block": "ending-input-code-a",
+        "format": "txt",
+        "joins": [],
+        "rows": [
+          1,
+          1
+        ]
+      },
+      "speech-z80": {
+        "boundaries": {},
+        "format": "txt",
+        "leading_companion": "speech-list-command"
+      }
+    },
+    "0003": {
+      "phoneme-example": {
+        "boundaries": {},
+        "format": "txt"
+      },
+      "phoneme-main": {
+        "boundaries": {},
+        "format": "txt"
+      }
+    },
     "0006": {
       "maze-main": {
         "maze-main:1020:1": [

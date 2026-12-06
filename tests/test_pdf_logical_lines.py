@@ -12,6 +12,13 @@ class PDFLogicalLines(unittest.TestCase):
         with TemporaryDirectory() as folder:
             root = Path(folder)
             counts = export(plan, root)
+            for name, step, last in [('0002/speech-z80', 10, 1370), ('0003/phoneme-example', 1, 39),
+                                     ('0003/phoneme-main', 1, 364)]:
+                lines = (root / f'{name}.txt').read_text().splitlines()
+                self.assertEqual([line[:4] for line in lines],
+                                 [f'{number:04}' for number in range(step, last + 1, step)])
+            self.assertEqual((root / '0002/speech-list-command.txt').read_text(), 'LIST\n')
+            self.assertIn('0363     NEWSP:\n0364     END START', (root / '0003/phoneme-main.txt').read_text())
             heat = (root / '0021/heat-and-work.bas').read_text()
             self.assertTrue(heat.startswith('10  REM\n'))
             self.assertIn('33,19: RETURN\n\n8100 POKE', heat)

@@ -125,12 +125,12 @@ def export(plan, output, reader=None):
                 text = apply_joins('\n'.join(rows) + '\n', joins, group)
                 extension = joins['format']
                 count = len(text.splitlines())
-            elif 'format' in joins:
+            elif 'format' in joins and 'boundaries' not in joins:
                 extension = joins['format']
                 text = project_physical_rows(data, corrections, group, joins, blocks)
                 count = len(text.splitlines())
             else:
-                extension = 'bas'
+                extension = joins.get('format', 'bas')
                 companion = None
                 if 'leading_companion' in joins:
                     source = groups[joins['leading_companion']]
@@ -138,7 +138,7 @@ def export(plan, output, reader=None):
                     if start != 1 or end < 1:
                         raise ValueError(f'Expected leading companion rows: {group}')
                     companion = blocks[source['block']].splitlines(keepends=True)[:end]
-                    joins = joins['boundaries']
+                joins = joins.get('boundaries', joins)
                 text = project(data, corrections, group, joins, companion)
                 count = sum(line['listing_id'] == group for line in corrections['logical_listing_line_index'])
                 count += sum(isinstance(boundary, dict) and boundary.get('decision') == 'Keep'
