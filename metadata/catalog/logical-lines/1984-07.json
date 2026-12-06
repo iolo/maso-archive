@@ -316,6 +316,222 @@
     "0008": {
       "sum15-fc100-basic": {}
     },
+    "0011": {
+      "boat-spc1000": {
+        "boat-spc1000:100:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "Adjacent display glyphs are transcription markers. Their boundary spacing is unresolved."
+          }
+        ],
+        "boat-spc1000:1120:1": [
+          ""
+        ],
+        "boat-spc1000:1130:1": [
+          ""
+        ],
+        "boat-spc1000:1140:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "Adjacent display glyphs are transcription markers. Their boundary spacing is unresolved."
+          }
+        ],
+        "boat-spc1000:1170:1": [
+          " "
+        ],
+        "boat-spc1000:120:1": [
+          ""
+        ],
+        "boat-spc1000:130:1": [
+          "",
+          "",
+          ""
+        ],
+        "boat-spc1000:1500:1": [
+          ""
+        ],
+        "boat-spc1000:1510:1": [
+          ""
+        ],
+        "boat-spc1000:1520:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "Adjacent display glyphs are transcription markers. Their boundary spacing is unresolved."
+          }
+        ],
+        "boat-spc1000:1530:1": [
+          "",
+          ""
+        ],
+        "boat-spc1000:1540:1": [
+          ""
+        ],
+        "boat-spc1000:1550:1": [
+          "",
+          ""
+        ],
+        "boat-spc1000:1560:1": [
+          ""
+        ],
+        "boat-spc1000:1610:1": [
+          "",
+          " "
+        ],
+        "boat-spc1000:180:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "Two PLAY commands meet here without a transcribed statement separator."
+          },
+          ""
+        ],
+        "boat-spc1000:182:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "Two PLAY commands meet here without a transcribed statement separator."
+          },
+          ""
+        ],
+        "boat-spc1000:190:1": [
+          "",
+          {
+            "decision": "Uncertain",
+            "reason": "Adjacent display glyphs are transcription markers. Their boundary spacing is unresolved."
+          }
+        ],
+        "boat-spc1000:2000:1": [
+          "",
+          ""
+        ],
+        "boat-spc1000:200:1": [
+          ""
+        ],
+        "boat-spc1000:20:1": [
+          ""
+        ],
+        "boat-spc1000:2200:1": [
+          ""
+        ],
+        "boat-spc1000:230:1": [
+          ""
+        ],
+        "boat-spc1000:3010:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "Adjacent display glyphs are transcription markers. Their boundary spacing is unresolved."
+          },
+          {
+            "decision": "Uncertain",
+            "reason": "Adjacent display glyphs are transcription markers. Their boundary spacing is unresolved."
+          },
+          {
+            "decision": "Uncertain",
+            "reason": "Adjacent display glyphs are transcription markers. Their boundary spacing is unresolved."
+          }
+        ],
+        "boat-spc1000:3020:1": [
+          "",
+          "",
+          ""
+        ],
+        "boat-spc1000:3040:1": [
+          ""
+        ],
+        "boat-spc1000:3050:1": [
+          ""
+        ],
+        "boat-spc1000:3060:1": [
+          ""
+        ],
+        "boat-spc1000:3070:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "Adjacent display glyphs are transcription markers. Their boundary spacing is unresolved."
+          }
+        ],
+        "boat-spc1000:3090:1": [
+          ""
+        ],
+        "boat-spc1000:30:1": [
+          ""
+        ],
+        "boat-spc1000:3100:1": [
+          ""
+        ],
+        "boat-spc1000:600:1": [
+          "",
+          ""
+        ],
+        "boat-spc1000:60:1": [
+          "",
+          "",
+          ""
+        ],
+        "boat-spc1000:630:1": [
+          "",
+          ""
+        ],
+        "boat-spc1000:650:1": [
+          "",
+          "",
+          ""
+        ],
+        "boat-spc1000:6:1": [
+          ""
+        ],
+        "boat-spc1000:70:1": [
+          "",
+          "",
+          ""
+        ],
+        "boat-spc1000:75:1": [
+          ""
+        ],
+        "boat-spc1000:7:1": [
+          ""
+        ],
+        "boat-spc1000:800:1": [
+          "",
+          ""
+        ],
+        "boat-spc1000:80:1": [
+          ""
+        ],
+        "boat-spc1000:810:1": [
+          "",
+          ""
+        ],
+        "boat-spc1000:820:1": [
+          "",
+          " "
+        ],
+        "boat-spc1000:830:1": [
+          "",
+          " "
+        ],
+        "boat-spc1000:840:1": [
+          "",
+          " "
+        ],
+        "boat-spc1000:850:1": [
+          "",
+          " "
+        ],
+        "boat-spc1000:860:1": [
+          "",
+          " "
+        ],
+        "boat-spc1000:90:1": [
+          "",
+          ""
+        ],
+        "boat-spc1000:95:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "Adjacent display glyphs are transcription markers. Their boundary spacing is unresolved."
+          }
+        ]
+      }
+    },
     "0013": {
       "driving-msx-basic": {
         "driving-msx-basic:430:1": [

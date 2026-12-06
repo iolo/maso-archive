@@ -2,6 +2,8 @@
 
 ## July 1984 logical listings · 2026-12-07
 
+The eleventh July batch restores BOAT EXPLORATION (0011). The seven DATA records supply 12 hexadecimal bytes each, matching the nested character-definition loops on lines 700–750. The same descending music phrase is recovered in three routines. Nine display-glyph boundaries and the two adjacent PLAY commands on lines 180 and 182 retain uncertain breaks. July now has **108 exports and 4,136 logical lines**. Execution remains unverified.
+
 The tenth July batch restores the Charles’s law BASIC listing (0017). The assignment KN = VAL (A$) confirms the split variable in the branch on line 190. The circle routine restores PY and PP, and the frame coordinates on line 9900 agree on a height of 130. Breaks beside quotes on lines 140 and 200 retain uncertain display padding. July now has **107 exports and 4,049 logical lines**. Execution remains unverified.
 
 The ninth July batch covers all 18 declared Apple sound tables (0003). Forty-one joins restore music DATA, note labels, keyboard branches and the speaker routine address. The 18 decimal bytes in table 19 reproduce table 4’s assembly bytes exactly, including the split value 198. The loader still specifies CO = 17. All twelve organ-key branches in table 17 target line 500. July now has **106 exports and 3,992 logical lines**. Execution remains unverified.
