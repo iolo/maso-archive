@@ -2,6 +2,8 @@
 
 ## July 1984 logical listings · 2026-12-07
 
+The tenth July batch restores the Charles’s law BASIC listing (0017). The assignment KN = VAL (A$) confirms the split variable in the branch on line 190. The circle routine restores PY and PP, and the frame coordinates on line 9900 agree on a height of 130. Breaks beside quotes on lines 140 and 200 retain uncertain display padding. July now has **107 exports and 4,049 logical lines**. Execution remains unverified.
+
 The ninth July batch covers all 18 declared Apple sound tables (0003). Forty-one joins restore music DATA, note labels, keyboard branches and the speaker routine address. The 18 decimal bytes in table 19 reproduce table 4’s assembly bytes exactly, including the split value 198. The loader still specifies CO = 17. All twelve organ-key branches in table 17 target line 500. July now has **106 exports and 3,992 logical lines**. Execution remains unverified.
 
 The eighth July batch covers the SPC-1000 tape examples (0014), music card (0027), monitor program (0028) and 윷놀이 (0030). All twelve exports match their source blocks byte for byte. Each of the 1,071 music-card dump rows starts with an address and contains eight fields. The jump from 5720 to 6000 is retained. The 832 윷놀이 dump rows preserve the three-byte first row, the one-byte final row and the gaps at 1CC0 and 1F60. The range command has its own export. All 286 printed monitor-program line numbers remain in order. July now has **88 exports and 3,811 logical lines**. Byte values and runtime behavior remain unverified.
