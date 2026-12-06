@@ -532,6 +532,184 @@
         "joins": []
       }
     },
+    "0018": {
+      "z80-117-ld-register-transfer": {
+        "format": "asm",
+        "joins": []
+      },
+      "z80-117-pop-de-example": {
+        "format": "asm",
+        "joins": []
+      },
+      "z80-117-pop-hl-example": {
+        "format": "asm",
+        "joins": []
+      },
+      "z80-117-push-bc-example": {
+        "format": "asm",
+        "joins": []
+      },
+      "z80-117-push-pop-transfer": {
+        "format": "asm",
+        "joins": []
+      },
+      "z80-118-jp-2000-example": {
+        "format": "asm",
+        "joins": []
+      },
+      "z80-118-jp-m-example": {
+        "format": "asm",
+        "joins": []
+      },
+      "z80-118-jp-z-example": {
+        "format": "asm",
+        "joins": []
+      },
+      "z80-118-jp-zero-example": {
+        "format": "asm",
+        "joins": []
+      },
+      "z80-118-jr-100f-example": {
+        "format": "asm",
+        "joins": []
+      },
+      "z80-119-cp-41-example": {
+        "format": "asm",
+        "joins": []
+      },
+      "z80-119-jp-2300-example": {
+        "format": "asm",
+        "joins": []
+      },
+      "z80-119-jp-hl-example": {
+        "format": "asm",
+        "joins": []
+      },
+      "z80-119-jp-loop-example": {
+        "format": "asm",
+        "joins": []
+      },
+      "z80-119-ld-b-five-example": {
+        "format": "asm",
+        "joins": []
+      },
+      "z80-120-jp-c-exit-example": {
+        "format": "asm",
+        "joins": []
+      },
+      "z80-120-ld-b-ten-example": {
+        "format": "asm",
+        "joins": []
+      },
+      "z80-123-add-30-example": {
+        "format": "asm",
+        "joins": []
+      },
+      "z80-123-ret-z-example": {
+        "format": "asm",
+        "joins": []
+      },
+      "z80-conditional-jump-examples": {
+        "format": "asm",
+        "joins": []
+      },
+      "z80-cpm-list1-assembly": {
+        "format": "txt",
+        "joins": []
+      },
+      "z80-cpm-list1-hex-dump": {
+        "format": "txt",
+        "joins": []
+      },
+      "z80-cpm-list2-assembly": {
+        "format": "txt",
+        "joins": []
+      },
+      "z80-cpm-list2-hex-dump": {
+        "format": "txt",
+        "joins": []
+      },
+      "z80-cpm-list3-assembly": {
+        "format": "txt",
+        "joins": []
+      },
+      "z80-cpm-list3-hex-dump": {
+        "format": "txt",
+        "joins": []
+      },
+      "z80-cpm-list4-assembly": {
+        "format": "txt",
+        "joins": []
+      },
+      "z80-cpm-list4-hex-dump": {
+        "format": "txt",
+        "joins": []
+      },
+      "z80-cpm-monitor": {
+        "format": "txt",
+        "joins": []
+      },
+      "z80-cpm-support-dump-05": {
+        "format": "txt",
+        "joins": []
+      },
+      "z80-cpm-support-dump-09": {
+        "format": "txt",
+        "joins": []
+      },
+      "z80-cpm-support-dump-11": {
+        "format": "txt",
+        "joins": []
+      },
+      "z80-cpm-support-list5": {
+        "format": "txt",
+        "joins": []
+      },
+      "z80-jump-address-example": {
+        "format": "txt",
+        "joins": []
+      },
+      "z80-register-indirect-examples": {
+        "format": "asm",
+        "joins": []
+      },
+      "z80-sorting-output": {
+        "format": "txt",
+        "joins": []
+      },
+      "z80-spc-list1-assembly": {
+        "format": "txt",
+        "joins": []
+      },
+      "z80-spc-list1-hex-dump": {
+        "format": "txt",
+        "joins": []
+      },
+      "z80-spc-list2-assembly": {
+        "format": "txt",
+        "joins": []
+      },
+      "z80-spc-list2-hex-dump": {
+        "format": "txt",
+        "joins": []
+      },
+      "z80-spc-list3-assembly": {
+        "format": "txt",
+        "joins": []
+      },
+      "z80-spc-list3-hex-dump": {
+        "format": "txt",
+        "joins": []
+      },
+      "z80-spc-list4-assembly": {
+        "format": "txt",
+        "joins": []
+      },
+      "z80-upper-bound-examples": {
+        "format": "asm",
+        "joins": []
+      }
+    },
     "0026": {
       "program-figure-eleven": {
         "program-figure-eleven:30:1": [
