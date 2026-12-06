@@ -28,6 +28,14 @@ class PDFLogicalLines(unittest.TestCase):
             editor = (root / '0031/graphic-editor-basic.bas').read_text().splitlines()
             self.assertIn('&HCD,&HE1,&H7', editor[0])
             self.assertTrue(any(row.startswith('4095 ') and row.endswith('GOSUB300:GOTO4010') for row in editor))
+            printers = root / '0026'
+            hangul = (printers / 'hangul-print.bas').read_text().splitlines()
+            original = (printers / 'visiprint.bas').read_text().splitlines()
+            for number in ('1480 ', '1510 ', '2220 '):
+                self.assertIn(next(row for row in original if row.startswith(number)), hangul)
+            self.assertIn('1613 PRINT T$"032수주금액";T$"060판매대수"', hangul)
+            self.assertIn('포항 대리점,,,소 계,,총 계,,', next(row for row in hangul if row.startswith('97 DATA')))
+            self.assertEqual((printers / 'dif-inspect-prompt.txt').read_text(), 'LIST\n\n')
             insurance = root / '0025'
             disease = (insurance / 'disease.bas').read_text()
             patients = (insurance / 'patients.bas').read_text()
