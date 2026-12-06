@@ -12,8 +12,11 @@ class PDFLogicalLines(unittest.TestCase):
         with TemporaryDirectory() as folder:
             root = Path(folder)
             counts = export(plan, root)
-            self.assertEqual(len(counts), 167)
-            self.assertEqual(sum(counts.values()), 3937)
+            self.assertEqual(len(counts), 168)
+            self.assertEqual(sum(counts.values()), 4109)
+            raccoon = (root / '0031/raccoon-basic.bas').read_text().splitlines()
+            self.assertEqual(len(raccoon), 172)
+            self.assertIn('50 SC=0:NU$="⟦G-r32-050⟧":NU=8:ROUND=1', raccoon)
             wedding = (root / '0011/wedding.bas').read_text().splitlines()
             self.assertEqual(len(wedding), 43)
             self.assertIn('for J=149 to 151:', wedding[2])

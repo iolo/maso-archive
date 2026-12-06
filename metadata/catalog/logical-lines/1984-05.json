@@ -1598,6 +1598,215 @@
       }
     },
     "0031": {
+      "raccoon-basic": {
+        "raccoon-basic:1000:1": [
+          ""
+        ],
+        "raccoon-basic:10020:1": [
+          "",
+          ""
+        ],
+        "raccoon-basic:100:1": [
+          ""
+        ],
+        "raccoon-basic:1030:1": [
+          ""
+        ],
+        "raccoon-basic:1070:1": [
+          ""
+        ],
+        "raccoon-basic:1080:1": [
+          ""
+        ],
+        "raccoon-basic:1090:1": [
+          ""
+        ],
+        "raccoon-basic:1100:1": [
+          ""
+        ],
+        "raccoon-basic:1110:1": [
+          ""
+        ],
+        "raccoon-basic:1140:1": [
+          ""
+        ],
+        "raccoon-basic:1180:1": [
+          ""
+        ],
+        "raccoon-basic:1210:1": [
+          ""
+        ],
+        "raccoon-basic:1214:1": [
+          ""
+        ],
+        "raccoon-basic:1241:1": [
+          ""
+        ],
+        "raccoon-basic:1260:1": [
+          ""
+        ],
+        "raccoon-basic:1270:1": [
+          ""
+        ],
+        "raccoon-basic:1280:1": [
+          " "
+        ],
+        "raccoon-basic:1291:1": [
+          ""
+        ],
+        "raccoon-basic:1391:1": [
+          ""
+        ],
+        "raccoon-basic:1530:1": [
+          ""
+        ],
+        "raccoon-basic:1540:1": [
+          ""
+        ],
+        "raccoon-basic:1550:1": [
+          ""
+        ],
+        "raccoon-basic:1560:1": [
+          ""
+        ],
+        "raccoon-basic:1570:1": [
+          ""
+        ],
+        "raccoon-basic:160:1": [
+          ""
+        ],
+        "raccoon-basic:1610:1": [
+          ""
+        ],
+        "raccoon-basic:170:1": [
+          ""
+        ],
+        "raccoon-basic:20:1": [
+          ""
+        ],
+        "raccoon-basic:260:1": [
+          ""
+        ],
+        "raccoon-basic:370:1": [
+          ""
+        ],
+        "raccoon-basic:470:1": [
+          ""
+        ],
+        "raccoon-basic:50:1": [
+          ""
+        ],
+        "raccoon-basic:530:1": [
+          ""
+        ],
+        "raccoon-basic:550:1": [
+          "",
+          " "
+        ],
+        "raccoon-basic:560:1": [
+          "",
+          " "
+        ],
+        "raccoon-basic:570:1": [
+          ""
+        ],
+        "raccoon-basic:580:1": [
+          ""
+        ],
+        "raccoon-basic:590:1": [
+          "",
+          "",
+          ""
+        ],
+        "raccoon-basic:600:1": [
+          ""
+        ],
+        "raccoon-basic:60:1": [
+          "",
+          ""
+        ],
+        "raccoon-basic:610:1": [
+          "",
+          "",
+          ""
+        ],
+        "raccoon-basic:620:1": [
+          "",
+          " "
+        ],
+        "raccoon-basic:630:1": [
+          "",
+          ""
+        ],
+        "raccoon-basic:640:1": [
+          "",
+          " "
+        ],
+        "raccoon-basic:650:1": [
+          "",
+          " "
+        ],
+        "raccoon-basic:660:1": [
+          "",
+          " "
+        ],
+        "raccoon-basic:670:1": [
+          "",
+          " "
+        ],
+        "raccoon-basic:680:1": [
+          "",
+          " "
+        ],
+        "raccoon-basic:690:1": [
+          "",
+          " "
+        ],
+        "raccoon-basic:700:1": [
+          "",
+          " "
+        ],
+        "raccoon-basic:720:1": [
+          "",
+          "",
+          " "
+        ],
+        "raccoon-basic:790:1": [
+          "",
+          "",
+          ""
+        ],
+        "raccoon-basic:820:1": [
+          "",
+          "",
+          ""
+        ],
+        "raccoon-basic:850:1": [
+          "",
+          "",
+          ""
+        ],
+        "raccoon-basic:880:1": [
+          " ",
+          "",
+          ""
+        ],
+        "raccoon-basic:90:1": [
+          ""
+        ],
+        "raccoon-basic:950:1": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "raccoon-basic:980:1": [
+          ""
+        ],
+        "raccoon-basic:990:1": [
+          ""
+        ]
+      },
       "raccoon-hex": {
         "format": "txt",
         "joins": []
