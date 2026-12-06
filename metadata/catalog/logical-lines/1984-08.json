@@ -1227,6 +1227,78 @@
         "joins": []
       }
     },
+    "0030": {
+      "CRTC-initialization-list2": {
+        "format": "txt",
+        "joins": [
+          {
+            "match": "0425\t3F283035\t0027\tCRTP40: DB 3FH,28H,30H,35H,1FH,04H,19H\t\n\t1F0419\t\t\t",
+            "replacement": "0425\t3F2830351F0419\t0027\tCRTP40: DB 3FH,28H,30H,35H,1FH,04H,19H\t"
+          },
+          {
+            "match": "042C\t1C000767\t0028\tDB 1CH,00H,07H,67H,07H,0F8H,00H\t\n\t07F800\t\t\t",
+            "replacement": "042C\t1C00076707F800\t0028\tDB 1CH,00H,07H,67H,07H,0F8H,00H\t"
+          },
+          {
+            "match": "0435\t7F50643A\t0031\tCRTP80: DB 7FH,50H,64H,3AH,1FH,04H,19H\t\n\t1F0419\t\t\t",
+            "replacement": "0435\t7F50643A1F0419\t0031\tCRTP80: DB 7FH,50H,64H,3AH,1FH,04H,19H\t"
+          },
+          {
+            "match": "043C\t1C000767\t0032\tDB 1CH,00H,07H,67H,07H,0F8H,00H\t\n\t07F800\t\t\t",
+            "replacement": "043C\t1C00076707F800\t0032\tDB 1CH,00H,07H,67H,07H,0F8H,00H\t"
+          }
+        ],
+        "row_kinds": [
+          "numbered",
+          "numbered",
+          "numbered",
+          "numbered",
+          "numbered",
+          "numbered",
+          "numbered",
+          "numbered",
+          "numbered",
+          "numbered",
+          "numbered",
+          "numbered",
+          "numbered",
+          "numbered",
+          "numbered",
+          "numbered",
+          "numbered",
+          "numbered",
+          "numbered",
+          "numbered",
+          "numbered",
+          "numbered",
+          "numbered",
+          "numbered",
+          "numbered",
+          "numbered",
+          "numbered",
+          "wrapped-continuation",
+          "numbered",
+          "wrapped-continuation",
+          "numbered",
+          "numbered",
+          "numbered",
+          "wrapped-continuation",
+          "numbered",
+          "wrapped-continuation",
+          "numbered",
+          "numbered",
+          "numbered"
+        ]
+      },
+      "character-pattern-dump-list1": {
+        "format": "txt",
+        "joins": []
+      },
+      "cursor-readback-example": {
+        "format": "asm",
+        "joins": []
+      }
+    },
     "0038": {
       "apple-thief-example": {
         "format": "txt",
