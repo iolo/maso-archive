@@ -406,6 +406,239 @@
         "joins": []
       }
     },
+    "0018": {
+      "hplot-examples": {
+        "format": "txt",
+        "joins": []
+      },
+      "list1": {
+        "block": "list1",
+        "format": "bas",
+        "joins": [
+          {
+            "match": "40 HPLOT X - 10,0 TO X,0 TO X,10\n    TO X",
+            "replacement": "40 HPLOT X - 10,0 TO X,0 TO X,10 TO X"
+          },
+          {
+            "match": "60 HPLOT X - 10,0 TO X,0 TO X,10\n    TO X",
+            "replacement": "60 HPLOT X - 10,0 TO X,0 TO X,10 TO X"
+          }
+        ],
+        "rows": [
+          3,
+          13
+        ]
+      },
+      "list1-1": {},
+      "list1-prompt": {
+        "block": "list1",
+        "format": "txt",
+        "joins": [],
+        "rows": [
+          1,
+          2
+        ]
+      },
+      "list2": {
+        "block": "list2",
+        "format": "bas",
+        "joins": [],
+        "rows": [
+          4,
+          10
+        ]
+      },
+      "list2-1": {},
+      "list2-prompt": {
+        "block": "list2",
+        "format": "txt",
+        "joins": [],
+        "rows": [
+          1,
+          3
+        ]
+      },
+      "list3": {
+        "list3:130:1": [
+          " ",
+          "",
+          " ",
+          ""
+        ],
+        "list3:140:1": [
+          " ",
+          ""
+        ],
+        "list3:160:1": [
+          " ",
+          "",
+          " ",
+          ""
+        ],
+        "list3:170:1": [
+          " ",
+          ""
+        ],
+        "list3:190:1": [
+          " "
+        ]
+      },
+      "list3-1": {},
+      "list4": {
+        "list4:40:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ]
+      },
+      "list4-1": {
+        "block": "list4-1",
+        "format": "bas",
+        "joins": [],
+        "rows": [
+          1,
+          7
+        ]
+      },
+      "list4-1-following-example": {
+        "block": "list4-1",
+        "format": "bas",
+        "joins": [],
+        "rows": [
+          8,
+          14
+        ]
+      },
+      "monitor-examples": {
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0019": {
+      "game1-code1": {},
+      "game2-code1": {
+        "game2-code1:140:1": [
+          ""
+        ],
+        "game2-code1:150:1": [
+          " "
+        ],
+        "game2-code1:20:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The closing quote is on its own indented row. The padding after RIGHT cannot be established."
+          }
+        ]
+      },
+      "hlin-example": {
+        "format": "bas",
+        "joins": []
+      },
+      "hlin-replacement": {
+        "format": "bas",
+        "joins": []
+      },
+      "horizontal-code1": {
+        "horizontal-code1:110:1": [
+          ""
+        ],
+        "horizontal-code1:120:1": [
+          ""
+        ],
+        "horizontal-code1:130:1": [
+          ""
+        ],
+        "horizontal-code1:140:1": [
+          ""
+        ]
+      },
+      "population-code": {
+        "population-code:100:1": [
+          ""
+        ],
+        "population-code:110:1": [
+          ""
+        ],
+        "population-code:120:1": [
+          ""
+        ],
+        "population-code:130:1": [
+          ""
+        ],
+        "population-code:140:1": [
+          ""
+        ]
+      },
+      "two-player-code1": {
+        "two-player-code1:110:1": [
+          " "
+        ],
+        "two-player-code1:130:1": [
+          " "
+        ],
+        "two-player-code1:270:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "two-player-code1:310:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "two-player-code1:370:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "two-player-code1:400:1": [
+          ""
+        ],
+        "two-player-code1:410:1": [
+          ""
+        ],
+        "two-player-code1:416:1": [
+          " "
+        ],
+        "two-player-code1:420:1": [
+          ""
+        ],
+        "two-player-code1:60:1": [
+          "",
+          ""
+        ],
+        "two-player-code1:70:1": [
+          "",
+          ""
+        ],
+        "two-player-code1:90:1": [
+          " ",
+          " "
+        ]
+      },
+      "vertical-code1": {
+        "vertical-code1:110:1": [
+          ""
+        ],
+        "vertical-code1:120:1": [
+          ""
+        ],
+        "vertical-code1:130:1": [
+          ""
+        ],
+        "vertical-code1:140:1": [
+          ""
+        ]
+      }
+    },
     "0029": {
       "example-1": {
         "format": "txt",

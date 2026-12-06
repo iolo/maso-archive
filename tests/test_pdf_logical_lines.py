@@ -12,6 +12,15 @@ class PDFLogicalLines(unittest.TestCase):
         with TemporaryDirectory() as folder:
             root = Path(folder)
             counts = export(plan, root)
+            graphics = root / '0019'
+            game = (graphics / 'game2-code1.bas').read_text()
+            self.assertIn('140 IF A(X,I - 1) = - 1 THEN 350\n', game)
+            self.assertIn('350 PRINT " ": PRINT "VICTORY"\n', game)
+            self.assertIn('120 DATA 291057,1424243,582934,2955999\n', (graphics / 'population-code.bas').read_text())
+            lesson = root / '0018'
+            self.assertEqual((lesson / 'list1-prompt.txt').read_bytes(), b']LIST\n\n')
+            self.assertTrue((lesson / 'list4-1.bas').read_text().endswith('70 GOTO 30\n'))
+            self.assertTrue((lesson / 'list4-1-following-example.bas').read_text().startswith('10 SCREEN 4,4,4\n'))
             maze = (root / '0006/maze-main.bas').read_text()
             self.assertEqual(counts['0006/maze-main'], 106)
             self.assertEqual(len(maze.splitlines()), 111)
