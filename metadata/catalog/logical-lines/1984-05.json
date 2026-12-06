@@ -134,6 +134,511 @@
         ]
       }
     },
+    "0004": {
+      "serpent-basic": {
+        "serpent-basic:1000:1": [
+          ""
+        ],
+        "serpent-basic:1010:1": [
+          ""
+        ],
+        "serpent-basic:1011:1": [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "serpent-basic:1030:1": [
+          "",
+          ""
+        ],
+        "serpent-basic:1040:1": [
+          ""
+        ],
+        "serpent-basic:1050:1": [
+          "",
+          "",
+          {
+            "decision": "Uncertain",
+            "reason": "Status labels are positioned with spaces inside a string. The wrap obscures the padding before STAGE."
+          }
+        ],
+        "serpent-basic:1060:1": [
+          ""
+        ],
+        "serpent-basic:1070:1": [
+          ""
+        ],
+        "serpent-basic:1080:1": [
+          ""
+        ],
+        "serpent-basic:1090:1": [
+          ""
+        ],
+        "serpent-basic:10:1": [
+          ""
+        ],
+        "serpent-basic:1100:1": [
+          ""
+        ],
+        "serpent-basic:1110:1": [
+          ""
+        ],
+        "serpent-basic:1120:1": [
+          ""
+        ],
+        "serpent-basic:1130:1": [
+          ""
+        ],
+        "serpent-basic:1140:1": [
+          ""
+        ],
+        "serpent-basic:1150:1": [
+          ""
+        ],
+        "serpent-basic:1170:1": [
+          ""
+        ],
+        "serpent-basic:1180:1": [
+          ""
+        ],
+        "serpent-basic:1200:1": [
+          ""
+        ],
+        "serpent-basic:1210:1": [
+          ""
+        ],
+        "serpent-basic:180:1": [
+          ""
+        ],
+        "serpent-basic:190:1": [
+          "",
+          ""
+        ],
+        "serpent-basic:2000:1": [
+          ""
+        ],
+        "serpent-basic:200:1": [
+          ""
+        ],
+        "serpent-basic:2010:1": [
+          "",
+          "",
+          ""
+        ],
+        "serpent-basic:2020:1": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "serpent-basic:2030:1": [
+          "",
+          "",
+          ""
+        ],
+        "serpent-basic:2050:1": [
+          "",
+          ""
+        ],
+        "serpent-basic:2060:1": [
+          "",
+          ""
+        ],
+        "serpent-basic:2080:1": [
+          ""
+        ],
+        "serpent-basic:2090:1": [
+          "",
+          ""
+        ],
+        "serpent-basic:2100:1": [
+          "",
+          ""
+        ],
+        "serpent-basic:210:1": [
+          ""
+        ],
+        "serpent-basic:2120:1": [
+          ""
+        ],
+        "serpent-basic:2140:1": [
+          ""
+        ],
+        "serpent-basic:2150:1": [
+          ""
+        ],
+        "serpent-basic:2160:1": [
+          "",
+          "",
+          ""
+        ],
+        "serpent-basic:220:1": [
+          ""
+        ],
+        "serpent-basic:230:1": [
+          ""
+        ],
+        "serpent-basic:3000:1": [
+          "",
+          "",
+          ""
+        ],
+        "serpent-basic:3020:1": [
+          "",
+          "",
+          ""
+        ],
+        "serpent-basic:3030:1": [
+          "",
+          "",
+          ""
+        ],
+        "serpent-basic:3040:1": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "serpent-basic:3050:1": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "serpent-basic:3060:1": [
+          ""
+        ],
+        "serpent-basic:3070:1": [
+          ""
+        ],
+        "serpent-basic:3080:1": [
+          ""
+        ],
+        "serpent-basic:3090:1": [
+          ""
+        ],
+        "serpent-basic:3100:1": [
+          ""
+        ],
+        "serpent-basic:3110:1": [
+          "",
+          ""
+        ],
+        "serpent-basic:3120:1": [
+          "",
+          ""
+        ],
+        "serpent-basic:3130:1": [
+          "",
+          ""
+        ],
+        "serpent-basic:3140:1": [
+          "",
+          ""
+        ],
+        "serpent-basic:3150:1": [
+          ""
+        ],
+        "serpent-basic:3170:1": [
+          "",
+          ""
+        ],
+        "serpent-basic:3190:1": [
+          "",
+          "",
+          ""
+        ],
+        "serpent-basic:3210:1": [
+          "",
+          ""
+        ],
+        "serpent-basic:3230:1": [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "serpent-basic:3250:1": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "serpent-basic:3270:1": [
+          "",
+          ""
+        ],
+        "serpent-basic:3290:1": [
+          "",
+          ""
+        ],
+        "serpent-basic:330:1": [
+          ""
+        ],
+        "serpent-basic:3310:1": [
+          "",
+          "",
+          ""
+        ],
+        "serpent-basic:3330:1": [
+          "",
+          "",
+          ""
+        ],
+        "serpent-basic:3350:1": [
+          ""
+        ],
+        "serpent-basic:3360:1": [
+          "",
+          ""
+        ],
+        "serpent-basic:3370:1": [
+          "",
+          ""
+        ],
+        "serpent-basic:3390:1": [
+          "",
+          ""
+        ],
+        "serpent-basic:3400:1": [
+          "",
+          ""
+        ],
+        "serpent-basic:350:1": [
+          ""
+        ],
+        "serpent-basic:370:1": [
+          ""
+        ],
+        "serpent-basic:380:1": [
+          "",
+          "",
+          ""
+        ],
+        "serpent-basic:390:1": [
+          "",
+          "",
+          ""
+        ],
+        "serpent-basic:40:1": [
+          "",
+          ""
+        ],
+        "serpent-basic:420:1": [
+          ""
+        ],
+        "serpent-basic:430:1": [
+          ""
+        ],
+        "serpent-basic:440:1": [
+          ""
+        ],
+        "serpent-basic:450:1": [
+          "",
+          "",
+          ""
+        ],
+        "serpent-basic:455:1": [
+          ""
+        ],
+        "serpent-basic:460:1": [
+          ""
+        ],
+        "serpent-basic:470:1": [
+          ""
+        ],
+        "serpent-basic:490:1": [
+          "",
+          "",
+          ""
+        ],
+        "serpent-basic:500:1": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "serpent-basic:5010:1": [
+          ""
+        ],
+        "serpent-basic:5020:1": [
+          "",
+          ""
+        ],
+        "serpent-basic:5030:1": [
+          "",
+          ""
+        ],
+        "serpent-basic:5070:1": [
+          ""
+        ],
+        "serpent-basic:50:1": [
+          ""
+        ],
+        "serpent-basic:5110:1": [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "serpent-basic:5120:1": [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "serpent-basic:5130:1": [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "serpent-basic:5140:1": [
+          "",
+          "",
+          ""
+        ],
+        "serpent-basic:5150:1": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "serpent-basic:5160:1": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "serpent-basic:5170:1": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "serpent-basic:5180:1": [
+          "",
+          ""
+        ],
+        "serpent-basic:5190:1": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "serpent-basic:5200:1": [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "serpent-basic:520:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The replay prompt wraps between the question mark and the selection bracket. Their spacing is unclear."
+          }
+        ],
+        "serpent-basic:5210:1": [
+          "",
+          "",
+          ""
+        ],
+        "serpent-basic:5220:1": [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "serpent-basic:5230:1": [
+          "",
+          "",
+          ""
+        ],
+        "serpent-basic:5240:1": [
+          ""
+        ],
+        "serpent-basic:5260:1": [
+          " ",
+          ""
+        ],
+        "serpent-basic:5270:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The erase string wraps immediately after the opening quote. Its full width is uncertain."
+          },
+          "",
+          ""
+        ],
+        "serpent-basic:550:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The alternate replay prompt has the same ambiguous spacing before the selection bracket."
+          }
+        ],
+        "serpent-basic:590:1": [
+          "",
+          ""
+        ],
+        "serpent-basic:6010:1": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "serpent-basic:6020:1": [
+          "",
+          ""
+        ],
+        "serpent-basic:60:1": [
+          ""
+        ],
+        "serpent-basic:6500:1": [
+          "",
+          ""
+        ],
+        "serpent-basic:6520:1": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "serpent-basic:6530:1": [
+          ""
+        ],
+        "serpent-basic:6560:1": [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "serpent-basic:70:1": [
+          ""
+        ]
+      }
+    },
     "0005": {
       "truth-basic": {}
     },

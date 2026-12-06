@@ -2,6 +2,8 @@
 
 ## May 1984 logical listings · 2026-12-07
 
+The eleventh May batch restores THE SERPENT (article 0004, pages 53–56). Its 449 printed rows represent 192 numbered BASIC lines. Of 257 continuations, 253 are joined. Both REPLAY prompts, the STAGE label and the blank erase string retain uncertain breaks. The export reproduces all 481 indexed decimal values and 48 hexadecimal tokens. Graphic placeholders and the printed wording remain in the listing. The volume now has **170 groups and 4,585 logical lines**. Execution remains unverified.
+
 The tenth May batch adds HAPPY WORDS (article 0032, PDF pages 211–213). Its 284 numbered BASIC lines have 126 reviewed boundaries. The article names the disk file SHAPE TABLE, confirming the space in line 40. Lines 1900 and 1910 reproduce all 124 indexed music values. Lines 45 and 1920 retain physical breaks because the display padding and the last tone value remain uncertain. The May export now covers **169 groups and 4,393 logical lines**. Execution remains unverified.
 
 The ninth May batch adds 너구리 (article 0031), bringing the volume to **168 groups and 4,109 logical lines**. All 89 continuation boundaries were reviewed across its 172 numbered BASIC lines. Line 50 now preserves the complete ROUND assignment. The archived graphic placeholders identify sprites whose original bytes remain unresolved. The export was checked without running the game.

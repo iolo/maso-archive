@@ -12,8 +12,8 @@ class PDFLogicalLines(unittest.TestCase):
         with TemporaryDirectory() as folder:
             root = Path(folder)
             counts = export(plan, root)
-            self.assertEqual(len(counts), 169)
-            self.assertEqual(sum(counts.values()), 4393)
+            self.assertEqual(len(counts), 170)
+            self.assertEqual(sum(counts.values()), 4585)
             raccoon = (root / '0031/raccoon-basic.bas').read_text().splitlines()
             self.assertEqual(len(raccoon), 172)
             self.assertIn('50 SC=0:NU$="⟦G-r32-050⟧":NU=8:ROUND=1', raccoon)
@@ -27,6 +27,16 @@ class PDFLogicalLines(unittest.TestCase):
                 prefix = f"{entry['printed_line']} DATA "
                 row, = [s for s in happy.splitlines() if s.startswith(prefix)]
                 self.assertEqual([int(n) for n in row[len(prefix):].split(',')], entry['literal_values'])
+            serpent = (root / '0004/serpent-basic.bas').read_text()
+            self.assertEqual(len(serpent.splitlines()), 196)
+            self.assertIn('PRINT"REPLAY?\n[Y/ ]"', serpent)
+            self.assertIn('PRINT"Thank you!"', serpent)
+            notes = read(ROOT / 'archive/pdf/1984-05/restoration/whole-issue/articles/0004/corrections.json')
+            for entry in notes['data_statements'] + notes['hex_data_statements']:
+                prefix = f"{entry['printed_line']} DATA "
+                row, = [s for s in serpent.splitlines() if s.startswith(prefix)]
+                expected = entry.get('literal_tokens') or list(map(str, entry['literal_values']))
+                self.assertEqual(row[len(prefix):].split(','), expected)
             wedding = (root / '0011/wedding.bas').read_text().splitlines()
             self.assertEqual(len(wedding), 43)
             self.assertIn('for J=149 to 151:', wedding[2])
