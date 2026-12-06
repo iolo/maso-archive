@@ -2,6 +2,8 @@
 
 ## August 1984 logical listings · 2026-12-07
 
+The ninth August batch covers all twelve shape-table examples in article 0019. The ten decimal DATA bytes in table 1 match both hexadecimal monitor examples. Table 9 rejoins the scale value 10 and two occurrences of the speaker address -16336. The distinct loader address in table 1 and the period in table 4’s coordinate pair are retained as transcribed. August now has **227 exports and 1,543 logical lines**. Execution remains unverified.
+
 The eighth August batch covers all three CRTC examples in article 0030. Four overflow rows contain only the rest of the object bytes for the preceding DB directive. Rejoining those bytes in their original table column restores the 35 numbered assembly rows. Each byte in both 16-byte register tables agrees with its DB operand. The character dump retains its 29 address-only rows. August now has **215 exports and 1,408 logical lines**. Execution remains unverified.
 
 The seventh August batch covers all 19 Q&A examples (0043). Each instruction address in listings two through nine advances by the preceding row’s byte count, confirming the row boundaries. Listing six retains the discrepancy between A2 20 and the printed operand #$10. The three numbered BASIC examples retain their original punctuation. All 19 exports match the archived code blocks byte for byte. August now has **212 exports and 1,240 logical lines**. Execution remains unverified.

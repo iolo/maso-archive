@@ -1140,6 +1140,167 @@
         "joins": []
       }
     },
+    "0019": {
+      "shape-table-figure22-monitor": {
+        "format": "txt",
+        "joins": []
+      },
+      "shape-table-table10-basic": {
+        "shape-table-table10-basic:10:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "shape-table-table10-basic:20:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ]
+      },
+      "shape-table-table3-basic": {
+        "shape-table-table3-basic:10:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ]
+      },
+      "shape-table-table4-basic": {
+        "shape-table-table4-basic:10:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "shape-table-table4-basic:130:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ]
+      },
+      "shape-table-table5-basic": {},
+      "shape-table-table6-basic": {},
+      "shape-table-table7-basic": {
+        "shape-table-table7-basic:10:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ]
+      },
+      "shape-table-table8-basic": {},
+      "shape-table-table9-basic": {
+        "shape-table-table9-basic:10:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "shape-table-table9-basic:120:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "shape-table-table9-basic:150:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "shape-table-table9-basic:190:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "shape-table-table9-basic:220:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "shape-table-table9-basic:230:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "shape-table-table9-basic:250:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "shape-table-table9-basic:330:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ]
+      },
+      "shape-table1-basic": {
+        "shape-table1-basic:10:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ]
+      },
+      "shape-table2-basic": {},
+      "shape-table2-monitor": {
+        "format": "txt",
+        "joins": []
+      }
+    },
     "0026": {
       "program-figure-eleven": {
         "program-figure-eleven:30:1": [
