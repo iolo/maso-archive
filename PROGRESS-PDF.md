@@ -1,5 +1,10 @@
 # PDF restoration progress
 
+## May 1984 logical listings · 2026-12-07
+
+The first PDF logical-line batch covers seven BASIC listings in six articles, totaling 708 numbered lines. The reviewed source for 유성을 격추시켜라 shows three physical joins across lines 800 and 1455 on PDF pages 64 and 65. The coordinates after CURSOR18, the colon before the second CURSOR, and the Y/N prompt continue without inserted spaces. Six other listings in this batch retain their existing numbered rows. The exporter checks the volume recipe, article descriptors, restoration inputs, listing download hash, and coverage of every physical row in each selected group. Run `python3 -m tools.export_pdf_logical_lines 1984-05` to regenerate the files under `work/logical-lines/1984-05/`. The remaining May listings await review. [Selected groups and separator decisions](metadata/catalog/logical-lines/1984-05.json)
+
+
 Updated 2026-11-08. This file is the status index; detailed records live under
 [`docs/progress/`](docs/progress/README.md), grouped by **magazine issue**, not
 by the calendar month in which restoration work happened.

@@ -1,0 +1,14 @@
+{
+  "volume": "1984-05",
+  "articles": {
+    "0005": {"truth-basic": {}},
+    "0006": {"tic-basic": {}},
+    "0008": {"meteor": {
+      "meteor:800:1": [""],
+      "meteor:1455:1": ["", ""]
+    }},
+    "0010": {"biorhythm": {}},
+    "0023": {"accounting-program": {}},
+    "0026": {"light-pen-test": {}, "light-pen-application": {}}
+  }
+}

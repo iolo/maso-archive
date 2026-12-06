@@ -1,0 +1,79 @@
+"""Project individually reviewed, numbered PDF listing groups from pinned source rows."""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def read(path):
+    return json.loads(path.read_bytes())
+
+
+def checked(path, pin):
+    data = path.read_bytes()
+    if len(data) != pin['bytes'] or hashlib.sha256(data).hexdigest() != pin['sha256']:
+        raise ValueError(f'Changed input: {path}')
+    return json.loads(data)
+
+
+def project(data, corrections, group, joins):
+    rows = [r for r in corrections['listing_line_index'] if r['listing_id'] == group]
+    logical = [r for r in corrections['logical_listing_line_index'] if r['listing_id'] == group]
+    if not logical or [r['line_id'] for r in rows] != [p for l in logical for p in l['source_parts']]:
+        raise ValueError(f'Incomplete logical coverage: {group}')
+    if set(joins) != {l['line_id'] for l in logical if len(l['source_parts']) > 1}:
+        raise ValueError(f'Missing or obsolete join review: {group}')
+    by_id = {r['line_id']: r for r in rows}
+    output = []
+    for line in logical:
+        ids = line['source_parts']
+        separators = joins.get(line['line_id'], [])
+        if len(separators) != len(ids) - 1:
+            raise ValueError(f'Unexpected separator count: {line["line_id"]}')
+        parts = []
+        for i, row_id in enumerate(ids):
+            row = by_id[row_id]
+            fragment = data[row['utf8_byte_start']:row['utf8_byte_end_exclusive']].decode().removesuffix('\n')
+            if not fragment or '\n' in fragment or '\r' in fragment:
+                raise ValueError(f'Invalid physical row: {row_id}')
+            if i:
+                parts.append(separators[i - 1])
+            parts.append(fragment)
+        output.append(''.join(parts))
+    return '\n'.join(output) + '\n'
+
+
+def export(plan, output):
+    volume = ROOT / 'archive/pdf' / plan['volume']
+    pin = read(volume / 'reference/storage.json')['recipe']
+    recipe = checked(ROOT / pin['path'], pin)
+    descriptors = {Path(r['descriptor']['path']).stem: r['descriptor'] for r in recipe['articles']}
+    counts = {}
+    for key, groups in plan['articles'].items():
+        pin = descriptors[key]
+        descriptor = checked(ROOT / pin['path'], pin)
+        folder = volume / 'restoration/whole-issue/articles' / key
+        files = {f['path']: f for f in descriptor['files']}
+        article = checked(folder / 'article.json', files['article.json'])
+        corrections = checked(folder / 'corrections.json', files['corrections.json'])
+        data = ''.join(b['text'] for b in article['blocks'] if b['kind'] == 'code').encode()
+        download, = [d for d in article['downloads'] if d['path'] == 'listing.txt']
+        if hashlib.sha256(data).hexdigest() != download['sha256']:
+            raise ValueError(f'Code blocks differ from the reference download: {key}')
+        for group, joins in groups.items():
+            text = project(data, corrections, group, joins)
+            path = output / key / (group + '.bas')
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_bytes(text.encode())
+            counts[group] = len(text.splitlines())
+    return counts
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('volume')
+    args = parser.parse_args()
+    plan = read(ROOT / f'metadata/catalog/logical-lines/{args.volume}.json')
+    print(export(plan, ROOT / 'work/logical-lines' / args.volume))
