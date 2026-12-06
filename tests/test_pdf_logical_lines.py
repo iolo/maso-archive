@@ -7,6 +7,37 @@ from tools.export_pdf_logical_lines import ROOT, export, read
 
 
 class PDFLogicalLines(unittest.TestCase):
+    def test_may_source_coverage(self):
+        plan = read(ROOT / 'metadata/catalog/logical-lines/1984-05.json')['articles']
+        folder = ROOT / 'archive/pdf/1984-05/restoration/whole-issue/articles'
+        articles = sorted(folder.glob('*/article.json'))
+        self.assertEqual(len(articles), 36)
+        for article in articles:
+            key = article.parent.name
+            with self.subTest(article=key):
+                specs = plan.get(key, {})
+                blocks = {b['id']: b for b in read(article)['blocks'] if b['kind'] == 'code'}
+                data = ''.join(b['text'] for b in blocks.values()).encode()
+                regions = read(article.with_name('map.json'))['regions']
+                mapped = {r['id'] for r in regions if r['kind'] == 'code'}
+                self.assertFalse(mapped - {r for b in blocks.values() for r in b['region_ids']})
+                notes = read(article.with_name('corrections.json'))
+                grouped = set()
+                for group in notes.get('listing_groups', []):
+                    name = group['listing_id']
+                    self.assertIn(name, specs)
+                    rows = [r for r in notes['listing_line_index'] if r['listing_id'] == name]
+                    physical = b''.join(data[r['utf8_byte_start']:r['utf8_byte_end_exclusive']] for r in rows)
+                    self.assertEqual(physical, ''.join(blocks[b]['text'] for b in group['block_ids']).encode())
+                    grouped.update(group['block_ids'])
+                for block_id in blocks.keys() - grouped:
+                    covered = set()
+                    for spec in specs.values():
+                        if spec.get('block') == block_id:
+                            start, end = spec['rows']
+                            covered.update(range(start, end + 1))
+                    self.assertEqual(covered, set(range(1, 1 + len(blocks[block_id]['text'].splitlines()))))
+
     def test_may_reviewed_groups(self):
         plan = read(ROOT / 'metadata/catalog/logical-lines/1984-05.json')
         with TemporaryDirectory() as folder:
