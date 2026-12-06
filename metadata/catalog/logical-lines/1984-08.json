@@ -1274,6 +1274,364 @@
         "joins": []
       }
     },
+    "0017": {
+      "freefall-main-program": {
+        "freefall-main-program:1000:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "freefall-main-program:100:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "freefall-main-program:1100:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "freefall-main-program:110:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "freefall-main-program:130:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The continuation margin falls next to a quote inside the displayed formula or label. The string padding is unresolved."
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "freefall-main-program:140:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "freefall-main-program:190:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "freefall-main-program:200:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "freefall-main-program:230:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The continuation margin falls next to a quote inside the displayed formula or label. The string padding is unresolved."
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Uncertain",
+            "reason": "The continuation margin falls next to a quote inside the displayed formula or label. The string padding is unresolved."
+          }
+        ],
+        "freefall-main-program:300:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "freefall-main-program:3210:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "freefall-main-program:330:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Uncertain",
+            "reason": "The continuation margin falls next to a quote inside the displayed formula or label. The string padding is unresolved."
+          }
+        ],
+        "freefall-main-program:6010:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "freefall-main-program:8610:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "freefall-main-program:8620:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "freefall-main-program:8630:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "freefall-main-program:8700:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "freefall-main-program:8710:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "freefall-main-program:9000:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "freefall-main-program:9010:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Uncertain",
+            "reason": "The continuation margin falls next to a quote inside the displayed formula or label. The string padding is unresolved."
+          }
+        ],
+        "freefall-main-program:910:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "freefall-main-program:930:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "freefall-main-program:9500:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "freefall-main-program:9530:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "freefall-main-program:9540:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "freefall-main-program:9550:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "freefall-main-program:9900:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ]
+      }
+    },
     "0018": {
       "z80-117-ld-register-transfer": {
         "format": "asm",

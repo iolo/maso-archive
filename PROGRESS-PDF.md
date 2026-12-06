@@ -2,6 +2,8 @@
 
 ## August 1984 logical listings · 2026-12-07
 
+The fourteenth August batch restores the free-fall program (0017). Of 61 internal boundaries, 56 are joined and five retain uncertain string padding. The split final shape data now end in 45,4,0 and the record supplies all 20 bytes read by line 9540. The displayed coefficient 4.7 on line 330 and the calculation using 4.9 on line 8710 are preserved. August now has **261 exports and 3,096 logical lines**. Execution remains unverified.
+
 The thirteenth August batch covers all twelve groups in 그래픽용 서브루틴 and 메아리 (0008 and 0041). The two graphics tests independently reproduce the same CIRCLE statement after joining the split value 144. The graphics dump advances by eight bytes per row from $F000 to $F140. Four keyboard dispatch branches in 메아리 restore the same address -16368. Padding inside the parenthesized prompt on line 1170 remains uncertain. August now has **260 exports and 3,040 logical lines**. Execution remains unverified.
 
 The twelfth August batch covers five listings in articles 0004–0007. Both versions of the IQ example branch to 2110. The short example subtracts X on line 2090 while the main listing adds X. The lunar lander retains an uncertain break on line 4200 where the VPOKE operand separator is missing in the transcription. The skiing game’s course label and the guessing game’s split English prompts are rejoined. August now has **248 exports and 2,197 logical lines**. Execution remains unverified.
