@@ -2,6 +2,8 @@
 
 ## May 1984 logical listings · 2026-12-07
 
+The thirteenth May batch restores 길 잃은 고양이 (article 0029, pages 195–197). Page 195 opens with the Apple LIST prompt, now available as a one-row transcript. The BASIC export begins with line 1. Its 231 numbered statements contain 183 reviewed joins. The opening columns indent continuation rows by four cells. Removing that indent retains the spaces within the cat picture and its dialogue. All 881 indexed DATA values were checked. May now has **173 groups and 4,931 logical lines**. Every listing group declared in the volume’s article corrections has an export. Reconciliation of additional source regions and reader coverage remains open. Execution remains unverified.
+
 The twelfth May batch restores 공중전 (article 0013, pages 84–85). All 89 continuations in the 114-line BASIC listing are joined. The replay prompt starts at column 9. One space after its question mark places Y/N at column 22, where lines 840 and 870 erase and redraw the choice. All nine DEFCHR$ expressions reproduce their indexed targets and literal arguments, including the printed &H8C. Display glyph markers remain in the export. May now has **171 groups and 4,699 logical lines**. Execution remains unverified.
 
 The eleventh May batch restores THE SERPENT (article 0004, pages 53–56). Its 449 printed rows represent 192 numbered BASIC lines. Of 257 continuations, 253 are joined. Both REPLAY prompts, the STAGE label and the blank erase string retain uncertain breaks. The export reproduces all 481 indexed decimal values and 48 hexadecimal tokens. Graphic placeholders and the printed wording remain in the listing. The volume now has **170 groups and 4,585 logical lines**. Execution remains unverified.

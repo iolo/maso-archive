@@ -12,8 +12,8 @@ class PDFLogicalLines(unittest.TestCase):
         with TemporaryDirectory() as folder:
             root = Path(folder)
             counts = export(plan, root)
-            self.assertEqual(len(counts), 171)
-            self.assertEqual(sum(counts.values()), 4699)
+            self.assertEqual(len(counts), 173)
+            self.assertEqual(sum(counts.values()), 4931)
             raccoon = (root / '0031/raccoon-basic.bas').read_text().splitlines()
             self.assertEqual(len(raccoon), 172)
             self.assertIn('50 SC=0:NU$="⟦G-r32-050⟧":NU=8:ROUND=1', raccoon)
@@ -45,6 +45,17 @@ class PDFLogicalLines(unittest.TestCase):
             for glyph in glyphs['glyph_definition_statements']:
                 expression = '+'.join(f'CHR$({value})' for value in glyph['literal_tokens'])
                 self.assertIn(f"{glyph['printed_line']} DEFCHR$({glyph['declared_target_token']})={expression}", air)
+            cat = (root / '0029/cat-program.bas').read_text().splitlines()
+            self.assertEqual(len(cat), 231)
+            self.assertTrue(cat[0].startswith('1 REM '))
+            self.assertEqual((root / '0029/cat-list-command.txt').read_text(), ' ]LIST\n')
+            self.assertIn('1020 HTAB 7: PRINT " XXXXX     X         X"', cat)
+            self.assertIn('1080 VTAB 12: HTAB 8: PRINT "I\'M A CAT GOT LOST MY WAY."', cat)
+            cat_notes = read(ROOT / 'archive/pdf/1984-05/restoration/whole-issue/articles/0029/corrections.json')
+            for entry in cat_notes['data_statements']:
+                prefix = f"{entry['printed_line']} DATA "
+                row, = [s for s in cat if s.startswith(prefix)]
+                self.assertEqual([int(n) for n in row[len(prefix):].split(',')], entry['literal_values'])
             wedding = (root / '0011/wedding.bas').read_text().splitlines()
             self.assertEqual(len(wedding), 43)
             self.assertIn('for J=149 to 151:', wedding[2])

@@ -18,9 +18,15 @@ def checked(path, pin):
     return json.loads(data)
 
 
-def project(data, corrections, group, joins):
+def project(data, corrections, group, joins, leading_companion=None):
     rows = [r for r in corrections['listing_line_index'] if r['listing_id'] == group]
     logical = [r for r in corrections['logical_listing_line_index'] if r['listing_id'] == group]
+    if leading_companion is not None:
+        first = rows[0]
+        start, end = first['utf8_byte_start'], first['utf8_byte_end_exclusive']
+        if first['row_kind'] != 'unnumbered' or data[start:end].decode() != leading_companion:
+            raise ValueError(f'Leading companion differs from the first physical row: {group}')
+        rows = rows[1:]
     if not logical or [r['line_id'] for r in rows] != [p for l in logical for p in l['source_parts']]:
         raise ValueError(f'Incomplete logical coverage: {group}')
     if set(joins) != {l['line_id'] for l in logical if len(l['source_parts']) > 1}:
@@ -121,7 +127,14 @@ def export(plan, output):
                 count = len(text.splitlines())
             else:
                 extension = 'bas'
-                text = project(data, corrections, group, joins)
+                companion = None
+                if 'leading_companion' in joins:
+                    source = groups[joins['leading_companion']]
+                    if source['rows'] != [1, 1]:
+                        raise ValueError(f'Expected one leading companion row: {group}')
+                    companion = blocks[source['block']].splitlines(keepends=True)[0]
+                    joins = joins['boundaries']
+                text = project(data, corrections, group, joins, companion)
                 count = sum(line['listing_id'] == group for line in corrections['logical_listing_line_index'])
                 count += sum(isinstance(boundary, dict) and boundary.get('decision') == 'Keep'
                              for decisions in joins.values() for boundary in decisions)
