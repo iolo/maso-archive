@@ -71,8 +71,8 @@
         "format": "txt",
         "joins": [
           {
-            "match": "(:SLOGAN)\n:COLOR",
-            "replacement": "(:SLOGAN) :COLOR"
+            "match": "(BUTLAST :SLOGAN)\n:COLOR",
+            "replacement": "(BUTLAST :SLOGAN) :COLOR"
           }
         ]
       },

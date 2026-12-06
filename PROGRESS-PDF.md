@@ -2,6 +2,8 @@
 
 ## August 1984 logical listings · 2026-12-07
 
+The second August batch covers all 34 Logo examples in article 0011 (pages 60–64). Six joins restore split instructions. The BOAST session prints “OF COURSE !”, confirming that the hyphen at the end of COUR- belongs to the page layout. The variable-arity example retains the displayed result THE BIG BAD WOLF on the row after the rejoined command. Reversing the six joins reproduced the archived blocks across all 34 exports. August now has **45 exports and 281 logical lines**.
+
 The volume inventory contains 284 declared groups and 1,159 mapped code regions across 37 restored articles. The first batch covers the mini neon sign programs (0026), SPC port examples (0027), ASMGEN template (0028), and 디버깅룸 errata (0038). Figures 10 and 12 reproduce the same 32-value DATA sequence. The August errata supply the missing division operator on July Digger line 50 and both missing 윷놀이 records at $1CC0 and $1F60. These corrections are available as separate August exports alongside the preserved July readings. August now has **11 exports and 105 logical lines**. Execution remains unverified.
 
 ## July 1984 logical listings · 2026-12-07
