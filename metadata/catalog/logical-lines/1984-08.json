@@ -1,5 +1,173 @@
 {
   "articles": {
+    "0011": {
+      "60-arithmetic": {
+        "format": "logo",
+        "joins": []
+      },
+      "60-quotient-float": {
+        "format": "txt",
+        "joins": []
+      },
+      "60-quotient-remainder": {
+        "format": "txt",
+        "joins": []
+      },
+      "60-square-definition": {
+        "format": "logo",
+        "joins": []
+      },
+      "60-square-invocation": {
+        "format": "txt",
+        "joins": []
+      },
+      "61-abs-definition": {
+        "format": "logo",
+        "joins": []
+      },
+      "61-empty-word": {
+        "format": "logo",
+        "joins": []
+      },
+      "61-list-first-butfirst": {
+        "format": "txt",
+        "joins": [
+          {
+            "match": "THIS IS A\nLIST]",
+            "replacement": "THIS IS A LIST]"
+          }
+        ]
+      },
+      "61-list-literals": {
+        "format": "txt",
+        "joins": []
+      },
+      "61-square-average": {
+        "format": "txt",
+        "joins": []
+      },
+      "61-word-combine": {
+        "format": "txt",
+        "joins": []
+      },
+      "61-word-first-last": {
+        "format": "txt",
+        "joins": []
+      },
+      "61-word-literals": {
+        "format": "txt",
+        "joins": []
+      },
+      "62-boast-definition": {
+        "format": "logo",
+        "joins": [
+          {
+            "match": "OF COUR-\nSE !",
+            "replacement": "OF COURSE !"
+          }
+        ]
+      },
+      "62-make-color-slogan": {
+        "format": "txt",
+        "joins": [
+          {
+            "match": "(:SLOGAN)\n:COLOR",
+            "replacement": "(:SLOGAN) :COLOR"
+          }
+        ]
+      },
+      "62-make-flower": {
+        "format": "txt",
+        "joins": []
+      },
+      "62-make-number": {
+        "format": "txt",
+        "joins": []
+      },
+      "62-sentence-examples": {
+        "format": "txt",
+        "joins": []
+      },
+      "62-triangle-list": {
+        "format": "txt",
+        "joins": []
+      },
+      "62-word-versus-list": {
+        "format": "txt",
+        "joins": []
+      },
+      "63-global-change": {
+        "format": "txt",
+        "joins": []
+      },
+      "63-local-demo": {
+        "format": "txt",
+        "joins": []
+      },
+      "63-new-price": {
+        "format": "logo",
+        "joins": []
+      },
+      "63-overhead-examples": {
+        "format": "txt",
+        "joins": []
+      },
+      "63-sign-first": {
+        "format": "txt",
+        "joins": [
+          {
+            "match": "[OUTPUT\n\"POSITIVE]",
+            "replacement": "[OUTPUT \"POSITIVE]"
+          }
+        ]
+      },
+      "64-boolean-examples": {
+        "format": "txt",
+        "joins": []
+      },
+      "64-comparison": {
+        "format": "txt",
+        "joins": []
+      },
+      "64-positive-definition": {
+        "format": "logo",
+        "joins": [
+          {
+            "match": "[OUTPUT\n\"TRUE]",
+            "replacement": "[OUTPUT \"TRUE]"
+          }
+        ]
+      },
+      "64-print-arity": {
+        "format": "txt",
+        "joins": []
+      },
+      "64-sign-negative": {
+        "format": "txt",
+        "joins": []
+      },
+      "64-sign-test": {
+        "format": "logo",
+        "joins": []
+      },
+      "64-variable-arity-examples": {
+        "format": "txt",
+        "joins": [
+          {
+            "match": "[BAD]\n[WOLF])",
+            "replacement": "[BAD] [WOLF])"
+          }
+        ]
+      },
+      "boast-session": {
+        "format": "txt",
+        "joins": []
+      },
+      "name-binding": {
+        "format": "txt",
+        "joins": []
+      }
+    },
     "0026": {
       "program-figure-eleven": {
         "program-figure-eleven:30:1": [
