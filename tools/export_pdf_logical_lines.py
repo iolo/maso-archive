@@ -22,11 +22,11 @@ def project(data, corrections, group, joins, leading_companion=None):
     rows = [r for r in corrections['listing_line_index'] if r['listing_id'] == group]
     logical = [r for r in corrections['logical_listing_line_index'] if r['listing_id'] == group]
     if leading_companion is not None:
-        first = rows[0]
-        start, end = first['utf8_byte_start'], first['utf8_byte_end_exclusive']
-        if first['row_kind'] != 'unnumbered' or data[start:end].decode() != leading_companion:
-            raise ValueError(f'Leading companion differs from the first physical row: {group}')
-        rows = rows[1:]
+        prefix = rows[:len(leading_companion)]
+        fragments = [data[r['utf8_byte_start']:r['utf8_byte_end_exclusive']].decode() for r in prefix]
+        if fragments != leading_companion or any(r['row_kind'] != 'unnumbered' for r in prefix):
+            raise ValueError(f'Leading companion differs from the physical rows: {group}')
+        rows = rows[len(prefix):]
     if not logical or [r['line_id'] for r in rows] != [p for l in logical for p in l['source_parts']]:
         raise ValueError(f'Incomplete logical coverage: {group}')
     if set(joins) != {l['line_id'] for l in logical if len(l['source_parts']) > 1}:
@@ -42,7 +42,8 @@ def project(data, corrections, group, joins, leading_companion=None):
         for i, row_id in enumerate(ids):
             row = by_id[row_id]
             fragment = data[row['utf8_byte_start']:row['utf8_byte_end_exclusive']].decode().removesuffix('\n')
-            if not fragment or '\n' in fragment or '\r' in fragment:
+            blank_kept = i and isinstance(separators[i - 1], dict) and separators[i - 1].get('decision') == 'Keep'
+            if (not fragment and not blank_kept) or '\n' in fragment or '\r' in fragment:
                 raise ValueError(f'Invalid physical row: {row_id}')
             if i:
                 decision = separators[i - 1]
@@ -133,9 +134,10 @@ def export(plan, output, reader=None):
                 companion = None
                 if 'leading_companion' in joins:
                     source = groups[joins['leading_companion']]
-                    if source['rows'] != [1, 1]:
-                        raise ValueError(f'Expected one leading companion row: {group}')
-                    companion = blocks[source['block']].splitlines(keepends=True)[0]
+                    start, end = source['rows']
+                    if start != 1 or end < 1:
+                        raise ValueError(f'Expected leading companion rows: {group}')
+                    companion = blocks[source['block']].splitlines(keepends=True)[:end]
                     joins = joins['boundaries']
                 text = project(data, corrections, group, joins, companion)
                 count = sum(line['listing_id'] == group for line in corrections['logical_listing_line_index'])

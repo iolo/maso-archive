@@ -12,6 +12,14 @@ class PDFLogicalLines(unittest.TestCase):
         with TemporaryDirectory() as folder:
             root = Path(folder)
             counts = export(plan, root)
+            heat = (root / '0021/heat-and-work.bas').read_text()
+            self.assertTrue(heat.startswith('10  REM\n'))
+            self.assertIn('33,19: RETURN\n\n8100 POKE', heat)
+            self.assertIn('물체의 질량', heat)
+            self.assertIn('소\nㄱ도', heat)
+            self.assertIn('177,57: HPLOT 180,60 TO 177,63', heat)
+            self.assertIn('9550 DATA 1,0,4,0,192,11,45,21,63,63,46,45,53,63,55,24,14,45,4,0\n', heat)
+            self.assertEqual((root / '0021/heat-list-prompt.txt').read_text(), ']LIST\n\n')
             tips = root / '0020'
             self.assertIn('10 REM SUBROUTINE START\n100 REM MAIN ROUTINE START\n',
                           (tips / 'tip1-example.txt').read_text())

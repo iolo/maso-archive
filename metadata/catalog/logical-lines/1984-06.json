@@ -706,6 +706,186 @@
       }
     },
     "0021": {
+      "heat-and-work": {
+        "boundaries": {
+          "heat-and-work:1000:1": [
+            " "
+          ],
+          "heat-and-work:100:1": [
+            ""
+          ],
+          "heat-and-work:1100:1": [
+            " "
+          ],
+          "heat-and-work:110:1": [
+            "",
+            ""
+          ],
+          "heat-and-work:120:1": [
+            "",
+            " "
+          ],
+          "heat-and-work:130:1": [
+            {
+              "decision": "Uncertain",
+              "reason": "The wrap separates 소 from the isolated consonant ㄱ in the transcription. Composing the intended syllable requires a glyph decision."
+            }
+          ],
+          "heat-and-work:140:1": [
+            " "
+          ],
+          "heat-and-work:190:1": [
+            ""
+          ],
+          "heat-and-work:200:1": [
+            " ",
+            " ",
+            "",
+            " ",
+            "",
+            "",
+            " "
+          ],
+          "heat-and-work:230:1": [
+            "",
+            ""
+          ],
+          "heat-and-work:300:1": [
+            " ",
+            " ",
+            "",
+            " ",
+            "",
+            "",
+            " "
+          ],
+          "heat-and-work:3210:1": [
+            "",
+            " ",
+            " ",
+            " "
+          ],
+          "heat-and-work:330:1": [
+            "",
+            "",
+            "",
+            {
+              "decision": "Uncertain",
+              "reason": "The wrap precedes a closing quote after the equals sign. The display spacing is uncertain."
+            }
+          ],
+          "heat-and-work:8010:1": [
+            {
+              "decision": "Keep",
+              "reason": "Printed blank row."
+            }
+          ],
+          "heat-and-work:8610:1": [
+            {
+              "decision": "Uncertain",
+              "reason": "The two menu choices share a print string. The spacing before the second choice is uncertain."
+            }
+          ],
+          "heat-and-work:8620:1": [
+            " "
+          ],
+          "heat-and-work:8630:1": [
+            " "
+          ],
+          "heat-and-work:8700:1": [
+            " ",
+            " ",
+            " ",
+            " ",
+            " "
+          ],
+          "heat-and-work:8710:1": [
+            " ",
+            " "
+          ],
+          "heat-and-work:9000:1": [
+            "",
+            " ",
+            " ",
+            " ",
+            " ",
+            " ",
+            " "
+          ],
+          "heat-and-work:9010:1": [
+            "",
+            ""
+          ],
+          "heat-and-work:910:1": [
+            "",
+            " ",
+            " "
+          ],
+          "heat-and-work:930:1": [
+            " "
+          ],
+          "heat-and-work:9500:1": [
+            "",
+            "",
+            " ",
+            "",
+            " ",
+            ""
+          ],
+          "heat-and-work:9510:1": [
+            " ",
+            "",
+            " ",
+            " "
+          ],
+          "heat-and-work:9530:1": [
+            " ",
+            "",
+            " "
+          ],
+          "heat-and-work:9540:1": [
+            " ",
+            " ",
+            " ",
+            " ",
+            " ",
+            ""
+          ],
+          "heat-and-work:9550:1": [
+            "",
+            ""
+          ],
+          "heat-and-work:9560:1": [
+            "",
+            " ",
+            " ",
+            " ",
+            " ",
+            ""
+          ],
+          "heat-and-work:9570:1": [
+            " ",
+            " ",
+            " ",
+            "",
+            " "
+          ],
+          "heat-and-work:9900:1": [
+            "",
+            ""
+          ]
+        },
+        "leading_companion": "heat-list-prompt"
+      },
+      "heat-list-prompt": {
+        "block": "listing1-10-140",
+        "format": "txt",
+        "joins": [],
+        "rows": [
+          1,
+          2
+        ]
+      },
       "worked-formula": {
         "format": "txt",
         "joins": [
