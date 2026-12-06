@@ -1696,6 +1696,57 @@
         "row_kind": "numbered"
       }
     },
+    "0031": {
+      "example130": {},
+      "example2030": {},
+      "example2090": {},
+      "example3010": {},
+      "example3020": {},
+      "graphic-editor-basic": {
+        "graphic-editor-basic:1:1": [
+          ""
+        ],
+        "graphic-editor-basic:4095:1": [
+          ""
+        ],
+        "graphic-editor-basic:750:1": [
+          ""
+        ]
+      },
+      "hex-routine": {
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0032": {
+      "data-example": {
+        "boundaries": {},
+        "format": "txt"
+      },
+      "hangul-sort-basic": {
+        "hangul-sort-basic:200:1": [
+          ""
+        ],
+        "hangul-sort-basic:3130:1": [
+          " "
+        ],
+        "hangul-sort-basic:3240:1": [
+          ""
+        ],
+        "hangul-sort-basic:3350:1": [
+          ""
+        ]
+      },
+      "one-data-example": {
+        "boundaries": {
+          "one-data-example:4000:1": [
+            "",
+            " "
+          ]
+        },
+        "format": "txt"
+      }
+    },
     "0042": {
       "apple-lowercase": {
         "apple-lowercase:1:1": [

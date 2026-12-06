@@ -20,6 +20,14 @@ class PDFLogicalLines(unittest.TestCase):
                                  [f'{number:04}' for number in range(step, last + 1, step)])
             self.assertEqual((root / '0002/speech-list-command.txt').read_text(), 'LIST\n')
             self.assertIn('0363     NEWSP:\n0364     END START', (root / '0003/phoneme-main.txt').read_text())
+            sort = root / '0032'
+            records = (sort / 'data-example.txt').read_text().splitlines()
+            self.assertEqual((sort / 'one-data-example.txt').read_text().splitlines(), records[:1])
+            program = (sort / 'hangul-sort-basic.bas').read_text().splitlines()
+            self.assertEqual([row.replace('␣', ' ') for row in records], program[-5:])
+            editor = (root / '0031/graphic-editor-basic.bas').read_text().splitlines()
+            self.assertIn('&HCD,&HE1,&H7', editor[0])
+            self.assertTrue(any(row.startswith('4095 ') and row.endswith('GOSUB300:GOTO4010') for row in editor))
             phone = root / '0013'
             self.assertEqual((phone / 'address-book-prompt.txt').read_bytes(), b'U\n]LIST\n\n')
             maker = (phone / 'file-maker.bas').read_text()
