@@ -2305,6 +2305,213 @@
         ]
       }
     },
+    "0025": {
+      "disease": {
+        "disease:10000:1": [
+          {
+            "decision": "Keep",
+            "reason": "Printed blank row."
+          }
+        ],
+        "disease:100:1": [
+          ""
+        ],
+        "disease:1050:1": [
+          " "
+        ],
+        "disease:1060:1": [
+          " "
+        ],
+        "disease:1100:1": [
+          ""
+        ],
+        "disease:1110:1": [
+          " "
+        ],
+        "disease:1120:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "disease:1140:1": [
+          " "
+        ],
+        "disease:1170:1": [
+          {
+            "decision": "Join",
+            "indent": "        ",
+            "separator": " "
+          }
+        ],
+        "disease:1185:1": [
+          " "
+        ],
+        "disease:1188:1": [
+          {
+            "decision": "Join",
+            "indent": "        ",
+            "separator": " "
+          }
+        ],
+        "disease:1195:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "disease:1300:1": [
+          " "
+        ],
+        "disease:1310:1": [
+          ""
+        ],
+        "disease:1320:1": [
+          "",
+          " "
+        ],
+        "disease:2005:1": [
+          " "
+        ],
+        "disease:5000:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display string crosses the paper margin. The padding at this boundary cannot be counted."
+          }
+        ],
+        "disease:5020:1": [
+          " "
+        ],
+        "disease:5022:1": [
+          "",
+          ""
+        ],
+        "disease:5110:1": [
+          {
+            "decision": "Keep",
+            "reason": "Printed blank row."
+          }
+        ],
+        "disease:5150:1": [
+          " "
+        ],
+        "disease:5175:1": [
+          {
+            "decision": "Join",
+            "indent": "        ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "        ",
+            "separator": " "
+          }
+        ],
+        "disease:5225:1": [
+          " "
+        ],
+        "disease:5606:1": [
+          " ",
+          ""
+        ],
+        "disease:5620:1": [
+          " "
+        ],
+        "disease:6515:1": [
+          " "
+        ],
+        "disease:6600:1": [
+          " "
+        ],
+        "disease:7010:1": [
+          " ",
+          {
+            "decision": "Uncertain",
+            "reason": "The display string crosses the paper margin. The padding at this boundary cannot be counted."
+          }
+        ],
+        "disease:7020:1": [
+          " "
+        ],
+        "disease:8000:1": [
+          " "
+        ]
+      },
+      "fees": {
+        "fees:100:1": [
+          ""
+        ],
+        "fees:1050:1": [
+          " "
+        ],
+        "fees:1060:1": [
+          " "
+        ],
+        "fees:1100:1": [
+          ""
+        ]
+      },
+      "patients": {
+        "patients:100:1": [
+          ""
+        ],
+        "patients:1050:1": [
+          " "
+        ],
+        "patients:1060:1": [
+          " "
+        ],
+        "patients:1100:1": [
+          ""
+        ],
+        "patients:1110:1": [
+          " "
+        ],
+        "patients:1120:1": [
+          ""
+        ],
+        "patients:1140:1": [
+          " "
+        ],
+        "patients:1170:1": [
+          {
+            "decision": "Join",
+            "indent": "        ",
+            "separator": " "
+          }
+        ],
+        "patients:1185:1": [
+          " "
+        ]
+      },
+      "prescription": {
+        "prescription:100:1": [
+          ""
+        ],
+        "prescription:1050:1": [
+          " "
+        ],
+        "prescription:1060:1": [
+          " "
+        ]
+      },
+      "union": {
+        "union:100:1": [
+          ""
+        ],
+        "union:1050:1": [
+          " "
+        ],
+        "union:1060:1": [
+          " "
+        ],
+        "union:1100:1": [
+          ""
+        ]
+      }
+    },
     "0029": {
       "example-1": {
         "format": "txt",
