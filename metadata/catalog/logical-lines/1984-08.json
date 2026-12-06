@@ -1,5 +1,171 @@
 {
   "articles": {
+    "0004": {
+      "main-listing": {
+        "main-listing:1000:1": [
+          ""
+        ],
+        "main-listing:1002:1": [
+          ""
+        ],
+        "main-listing:1010:1": [
+          ""
+        ],
+        "main-listing:110:1": [
+          ""
+        ],
+        "main-listing:2010:1": [
+          ""
+        ],
+        "main-listing:20:1": [
+          "",
+          ""
+        ],
+        "main-listing:30:1": [
+          ""
+        ],
+        "main-listing:4120:1": [
+          ""
+        ],
+        "main-listing:4130:1": [
+          ""
+        ],
+        "main-listing:520:1": [
+          ""
+        ],
+        "main-listing:70:1": [
+          ""
+        ]
+      }
+    },
+    "0005": {
+      "fc100-heat": {
+        "fc100-heat:110:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "fc100-heat:120:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          " "
+        ],
+        "fc100-heat:130:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "fc100-heat:320:1": [
+          " "
+        ],
+        "fc100-heat:490:1": [
+          ""
+        ],
+        "fc100-heat:520:1": [
+          ""
+        ],
+        "fc100-heat:530:1": [
+          " "
+        ],
+        "fc100-heat:540:1": [
+          " ",
+          ""
+        ],
+        "fc100-heat:550:1": [
+          " ",
+          ""
+        ],
+        "fc100-heat:560:1": [
+          " "
+        ],
+        "fc100-heat:640:1": [
+          ""
+        ],
+        "fc100-heat:660:1": [
+          " "
+        ],
+        "fc100-heat:670:1": [
+          ""
+        ],
+        "fc100-heat:710:1": [
+          ""
+        ],
+        "fc100-heat:730:1": [
+          " "
+        ],
+        "fc100-heat:740:1": [
+          " "
+        ],
+        "fc100-heat:750:1": [
+          ""
+        ],
+        "fc100-heat:780:1": [
+          " "
+        ],
+        "fc100-heat:790:1": [
+          " "
+        ],
+        "fc100-heat:800:1": [
+          ""
+        ]
+      }
+    },
+    "0006": {
+      "fc100-iq-main": {
+        "fc100-iq-main:1030:1": [
+          {
+            "decision": "Join",
+            "indent": "        ",
+            "separator": " "
+          }
+        ],
+        "fc100-iq-main:2080:1": [
+          " "
+        ],
+        "fc100-iq-main:2090:1": [
+          " "
+        ]
+      },
+      "level1-examples": {
+        "level1-examples:2080:1": [
+          " "
+        ],
+        "level1-examples:2090:1": [
+          " "
+        ]
+      }
+    },
+    "0007": {
+      "msx-lander": {
+        "msx-lander:4000:1": [
+          ""
+        ],
+        "msx-lander:4200:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The continuation starts with 1 where the parallel VPOKE on line 4000 separates its value with a comma. The separator is unresolved."
+          }
+        ],
+        "msx-lander:4600:1": [
+          ""
+        ],
+        "msx-lander:6240:1": [
+          ""
+        ]
+      }
+    },
     "0010": {
       "list1": {},
       "list2": {
