@@ -316,6 +316,279 @@
     "0008": {
       "sum15-fc100-basic": {}
     },
+    "0009": {
+      "hostage-apple": {
+        "hostage-apple:1000:1": [
+          " "
+        ],
+        "hostage-apple:1010:1": [
+          ""
+        ],
+        "hostage-apple:1020:1": [
+          ""
+        ],
+        "hostage-apple:1030:1": [
+          ""
+        ],
+        "hostage-apple:1060:1": [
+          ""
+        ],
+        "hostage-apple:1070:1": [
+          " ",
+          {
+            "decision": "Uncertain",
+            "reason": "The centered title has a space after the opening plus signs. Padding before the closing pair is unresolved."
+          },
+          " "
+        ],
+        "hostage-apple:1075:1": [
+          " ",
+          ""
+        ],
+        "hostage-apple:1080:1": [
+          " ",
+          " "
+        ],
+        "hostage-apple:1090:1": [
+          " ",
+          " "
+        ],
+        "hostage-apple:1100:1": [
+          ""
+        ],
+        "hostage-apple:110:1": [
+          " ",
+          " "
+        ],
+        "hostage-apple:1110:1": [
+          " "
+        ],
+        "hostage-apple:1130:1": [
+          "",
+          ""
+        ],
+        "hostage-apple:1140:1": [
+          ""
+        ],
+        "hostage-apple:1150:1": [
+          ""
+        ],
+        "hostage-apple:1160:1": [
+          ""
+        ],
+        "hostage-apple:1170:1": [
+          ""
+        ],
+        "hostage-apple:1180:1": [
+          ""
+        ],
+        "hostage-apple:1190:1": [
+          ""
+        ],
+        "hostage-apple:1200:1": [
+          ""
+        ],
+        "hostage-apple:1210:1": [
+          ""
+        ],
+        "hostage-apple:1220:1": [
+          ""
+        ],
+        "hostage-apple:1230:1": [
+          ""
+        ],
+        "hostage-apple:1240:1": [
+          "",
+          ""
+        ],
+        "hostage-apple:1250:1": [
+          ""
+        ],
+        "hostage-apple:1260:1": [
+          ""
+        ],
+        "hostage-apple:1270:1": [
+          ""
+        ],
+        "hostage-apple:1280:1": [
+          ""
+        ],
+        "hostage-apple:1290:1": [
+          ""
+        ],
+        "hostage-apple:1300:1": [
+          ""
+        ],
+        "hostage-apple:130:1": [
+          ""
+        ],
+        "hostage-apple:1310:1": [
+          ""
+        ],
+        "hostage-apple:1320:1": [
+          ""
+        ],
+        "hostage-apple:1330:1": [
+          ""
+        ],
+        "hostage-apple:1340:1": [
+          ""
+        ],
+        "hostage-apple:1350:1": [
+          ""
+        ],
+        "hostage-apple:1360:1": [
+          ""
+        ],
+        "hostage-apple:140:1": [
+          " "
+        ],
+        "hostage-apple:150:1": [
+          " "
+        ],
+        "hostage-apple:180:1": [
+          ""
+        ],
+        "hostage-apple:190:1": [
+          " "
+        ],
+        "hostage-apple:200:1": [
+          " "
+        ],
+        "hostage-apple:210:1": [
+          ""
+        ],
+        "hostage-apple:220:1": [
+          "",
+          "",
+          ""
+        ],
+        "hostage-apple:230:1": [
+          ""
+        ],
+        "hostage-apple:250:1": [
+          " ",
+          " "
+        ],
+        "hostage-apple:280:1": [
+          " "
+        ],
+        "hostage-apple:290:1": [
+          " ",
+          " "
+        ],
+        "hostage-apple:380:1": [
+          " "
+        ],
+        "hostage-apple:400:1": [
+          " "
+        ],
+        "hostage-apple:420:1": [
+          " "
+        ],
+        "hostage-apple:470:1": [
+          " ",
+          " ",
+          ""
+        ],
+        "hostage-apple:510:1": [
+          " ",
+          " ",
+          " "
+        ],
+        "hostage-apple:610:1": [
+          " "
+        ],
+        "hostage-apple:620:1": [
+          " "
+        ],
+        "hostage-apple:630:1": [
+          " "
+        ],
+        "hostage-apple:660:1": [
+          " ",
+          ""
+        ],
+        "hostage-apple:700:1": [
+          {
+            "decision": "Join",
+            "indent": "   ",
+            "separator": ""
+          }
+        ],
+        "hostage-apple:720:1": [
+          {
+            "decision": "Join",
+            "indent": "   ",
+            "separator": ""
+          }
+        ],
+        "hostage-apple:730:1": [
+          ""
+        ],
+        "hostage-apple:750:1": [
+          " "
+        ],
+        "hostage-apple:770:1": [
+          " "
+        ],
+        "hostage-apple:790:1": [
+          "",
+          " "
+        ],
+        "hostage-apple:800:1": [
+          ""
+        ],
+        "hostage-apple:810:1": [
+          ""
+        ],
+        "hostage-apple:840:1": [
+          ""
+        ],
+        "hostage-apple:850:1": [
+          "",
+          ""
+        ],
+        "hostage-apple:860:1": [
+          "",
+          ""
+        ],
+        "hostage-apple:870:1": [
+          "",
+          "",
+          ""
+        ],
+        "hostage-apple:880:1": [
+          "",
+          ""
+        ],
+        "hostage-apple:890:1": [
+          " ",
+          ""
+        ],
+        "hostage-apple:900:1": [
+          " ",
+          ""
+        ],
+        "hostage-apple:910:1": [
+          " "
+        ],
+        "hostage-apple:920:1": [
+          " "
+        ],
+        "hostage-apple:930:1": [
+          " "
+        ],
+        "hostage-apple:940:1": [
+          "",
+          " "
+        ],
+        "hostage-apple:970:1": [
+          "",
+          ""
+        ]
+      }
+    },
     "0011": {
       "boat-spc1000": {
         "boat-spc1000:100:1": [

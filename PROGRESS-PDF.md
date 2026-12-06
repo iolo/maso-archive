@@ -2,6 +2,8 @@
 
 ## July 1984 logical listings · 2026-12-07
 
+The twelfth July batch restores HOSTAGE (0009). The three DATA runs contain 144, 158 and 66 fields respectively, matching the three READ loops on lines 1080–1100. The malformed field “21-” on line 1140 is preserved. The break in the centered title on line 1070 retains uncertain spacing before its closing plus signs. July now has **109 exports and 4,263 logical lines**. Execution remains unverified.
+
 The eleventh July batch restores BOAT EXPLORATION (0011). The seven DATA records supply 12 hexadecimal bytes each, matching the nested character-definition loops on lines 700–750. The same descending music phrase is recovered in three routines. Nine display-glyph boundaries and the two adjacent PLAY commands on lines 180 and 182 retain uncertain breaks. July now has **108 exports and 4,136 logical lines**. Execution remains unverified.
 
 The tenth July batch restores the Charles’s law BASIC listing (0017). The assignment KN = VAL (A$) confirms the split variable in the branch on line 190. The circle routine restores PY and PP, and the frame coordinates on line 9900 agree on a height of 130. Breaks beside quotes on lines 140 and 200 retain uncertain display padding. July now has **107 exports and 4,049 logical lines**. Execution remains unverified.
