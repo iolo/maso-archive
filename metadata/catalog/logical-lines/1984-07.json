@@ -589,6 +589,544 @@
         ]
       }
     },
+    "0010": {
+      "digger-apple": {
+        "digger-apple:100:1": [
+          " ",
+          " ",
+          " ",
+          " ",
+          " ",
+          " ",
+          " "
+        ],
+        "digger-apple:1020:1": [
+          " "
+        ],
+        "digger-apple:1040:1": [
+          " "
+        ],
+        "digger-apple:1050:1": [
+          "",
+          ""
+        ],
+        "digger-apple:1060:1": [
+          ""
+        ],
+        "digger-apple:1070:1": [
+          " ",
+          " "
+        ],
+        "digger-apple:1080:1": [
+          " "
+        ],
+        "digger-apple:1090:1": [
+          " "
+        ],
+        "digger-apple:1100:1": [
+          "",
+          " ",
+          " "
+        ],
+        "digger-apple:110:1": [
+          " ",
+          " ",
+          " ",
+          " "
+        ],
+        "digger-apple:1110:1": [
+          " "
+        ],
+        "digger-apple:1120:1": [
+          ""
+        ],
+        "digger-apple:1130:1": [
+          " "
+        ],
+        "digger-apple:1140:1": [
+          " "
+        ],
+        "digger-apple:1170:1": [
+          " "
+        ],
+        "digger-apple:1190:1": [
+          " "
+        ],
+        "digger-apple:1200:1": [
+          "",
+          ""
+        ],
+        "digger-apple:120:1": [
+          " ",
+          "",
+          " "
+        ],
+        "digger-apple:1210:1": [
+          ""
+        ],
+        "digger-apple:1220:1": [
+          " ",
+          " ",
+          " "
+        ],
+        "digger-apple:1230:1": [
+          " "
+        ],
+        "digger-apple:1240:1": [
+          " "
+        ],
+        "digger-apple:1270:1": [
+          " "
+        ],
+        "digger-apple:1280:1": [
+          " "
+        ],
+        "digger-apple:1290:1": [
+          " "
+        ],
+        "digger-apple:1300:1": [
+          " ",
+          " ",
+          " "
+        ],
+        "digger-apple:130:1": [
+          " ",
+          ""
+        ],
+        "digger-apple:1320:1": [
+          " "
+        ],
+        "digger-apple:1350:1": [
+          "",
+          "",
+          " ",
+          "",
+          " ",
+          ""
+        ],
+        "digger-apple:1360:1": [
+          ""
+        ],
+        "digger-apple:140:1": [
+          " ",
+          ""
+        ],
+        "digger-apple:150:1": [
+          " ",
+          " "
+        ],
+        "digger-apple:160:1": [
+          " "
+        ],
+        "digger-apple:170:1": [
+          "",
+          " ",
+          "",
+          " ",
+          " "
+        ],
+        "digger-apple:180:1": [
+          " "
+        ],
+        "digger-apple:190:1": [
+          "",
+          " ",
+          " ",
+          ""
+        ],
+        "digger-apple:200:1": [
+          " ",
+          " ",
+          " "
+        ],
+        "digger-apple:20:1": [
+          "",
+          " ",
+          {
+            "decision": "Uncertain",
+            "reason": "The amount of padding inside the display string is unresolved."
+          },
+          "",
+          ""
+        ],
+        "digger-apple:210:1": [
+          "",
+          " ",
+          " "
+        ],
+        "digger-apple:230:1": [
+          " "
+        ],
+        "digger-apple:240:1": [
+          " ",
+          "",
+          "",
+          " ",
+          " "
+        ],
+        "digger-apple:250:1": [
+          "",
+          " ",
+          " ",
+          ""
+        ],
+        "digger-apple:260:1": [
+          "",
+          " ",
+          "",
+          " ",
+          " "
+        ],
+        "digger-apple:270:1": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "digger-apple:290:1": [
+          " "
+        ],
+        "digger-apple:300:1": [
+          " ",
+          " ",
+          "",
+          ""
+        ],
+        "digger-apple:30:1": [
+          " "
+        ],
+        "digger-apple:310:1": [
+          " "
+        ],
+        "digger-apple:320:1": [
+          " ",
+          " "
+        ],
+        "digger-apple:330:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "digger-apple:340:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "digger-apple:350:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          " ",
+          "",
+          " "
+        ],
+        "digger-apple:370:1": [
+          " ",
+          " ",
+          " ",
+          ""
+        ],
+        "digger-apple:380:1": [
+          " ",
+          "",
+          " "
+        ],
+        "digger-apple:400:1": [
+          "",
+          "",
+          " "
+        ],
+        "digger-apple:40:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "digger-apple:410:1": [
+          "",
+          " "
+        ],
+        "digger-apple:420:1": [
+          "",
+          " ",
+          " ",
+          "",
+          " "
+        ],
+        "digger-apple:440:1": [
+          " ",
+          " ",
+          {
+            "decision": "Uncertain",
+            "reason": "The amount of padding inside the display string is unresolved."
+          }
+        ],
+        "digger-apple:460:1": [
+          " ",
+          "",
+          "",
+          " "
+        ],
+        "digger-apple:470:1": [
+          "",
+          " ",
+          "",
+          " "
+        ],
+        "digger-apple:480:1": [
+          " ",
+          ""
+        ],
+        "digger-apple:500:1": [
+          "",
+          "",
+          " "
+        ],
+        "digger-apple:50:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The expected operator before the record width 9 is absent from the transcription."
+          }
+        ],
+        "digger-apple:51:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "digger-apple:520:1": [
+          " ",
+          "",
+          " ",
+          " "
+        ],
+        "digger-apple:52:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "digger-apple:540:1": [
+          " "
+        ],
+        "digger-apple:54:1": [
+          ""
+        ],
+        "digger-apple:550:1": [
+          " ",
+          " ",
+          "",
+          {
+            "decision": "Uncertain",
+            "reason": "The amount of padding inside the display string is unresolved."
+          }
+        ],
+        "digger-apple:560:1": [
+          " ",
+          "",
+          " ",
+          {
+            "decision": "Uncertain",
+            "reason": "The amount of padding inside the display string is unresolved."
+          },
+          " ",
+          {
+            "decision": "Uncertain",
+            "reason": "The amount of padding inside the display string is unresolved."
+          },
+          {
+            "decision": "Uncertain",
+            "reason": "The amount of padding inside the display string is unresolved."
+          }
+        ],
+        "digger-apple:570:1": [
+          " "
+        ],
+        "digger-apple:580:1": [
+          ""
+        ],
+        "digger-apple:600:1": [
+          " ",
+          "",
+          " "
+        ],
+        "digger-apple:60:1": [
+          "",
+          ""
+        ],
+        "digger-apple:610:1": [
+          "",
+          " "
+        ],
+        "digger-apple:630:1": [
+          ""
+        ],
+        "digger-apple:640:1": [
+          " "
+        ],
+        "digger-apple:650:1": [
+          ""
+        ],
+        "digger-apple:660:1": [
+          " "
+        ],
+        "digger-apple:690:1": [
+          "",
+          " "
+        ],
+        "digger-apple:700:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "An illegible span reaches the boundary of the board index."
+          },
+          " "
+        ],
+        "digger-apple:70:1": [
+          " "
+        ],
+        "digger-apple:710:1": [
+          "",
+          " "
+        ],
+        "digger-apple:720:1": [
+          " ",
+          " "
+        ],
+        "digger-apple:730:1": [
+          " ",
+          "",
+          " ",
+          " "
+        ],
+        "digger-apple:750:1": [
+          ""
+        ],
+        "digger-apple:760:1": [
+          ""
+        ],
+        "digger-apple:770:1": [
+          " ",
+          " "
+        ],
+        "digger-apple:780:1": [
+          ""
+        ],
+        "digger-apple:790:1": [
+          " "
+        ],
+        "digger-apple:800:1": [
+          " ",
+          " ",
+          " "
+        ],
+        "digger-apple:80:1": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          " "
+        ],
+        "digger-apple:810:1": [
+          " "
+        ],
+        "digger-apple:830:1": [
+          " "
+        ],
+        "digger-apple:840:1": [
+          "",
+          ""
+        ],
+        "digger-apple:850:1": [
+          ""
+        ],
+        "digger-apple:860:1": [
+          "",
+          "",
+          ""
+        ],
+        "digger-apple:870:1": [
+          ""
+        ],
+        "digger-apple:880:1": [
+          " ",
+          " ",
+          " "
+        ],
+        "digger-apple:890:1": [
+          " "
+        ],
+        "digger-apple:90:1": [
+          "",
+          ""
+        ],
+        "digger-apple:910:1": [
+          " "
+        ],
+        "digger-apple:920:1": [
+          " ",
+          " ",
+          " "
+        ],
+        "digger-apple:940:1": [
+          " "
+        ],
+        "digger-apple:950:1": [
+          ""
+        ],
+        "digger-apple:960:1": [
+          ""
+        ],
+        "digger-apple:970:1": [
+          " ",
+          " "
+        ],
+        "digger-apple:980:1": [
+          " "
+        ],
+        "digger-apple:998:1": [
+          " "
+        ]
+      },
+      "digger-hex": {
+        "format": "txt",
+        "joins": []
+      },
+      "digger-monitor": {
+        "format": "txt",
+        "joins": []
+      }
+    },
     "0011": {
       "boat-spc1000": {
         "boat-spc1000:100:1": [
