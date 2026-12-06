@@ -3309,6 +3309,1046 @@
         ]
       }
     },
+    "0033": {
+      "cashbook-basic": {
+        "cashbook-basic:1000:1": [
+          "",
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:100:1": [
+          ""
+        ],
+        "cashbook-basic:1010:1": [
+          ""
+        ],
+        "cashbook-basic:1030:1": [
+          " "
+        ],
+        "cashbook-basic:1040:1": [
+          ""
+        ],
+        "cashbook-basic:10:1": [
+          ""
+        ],
+        "cashbook-basic:1100:1": [
+          ""
+        ],
+        "cashbook-basic:1110:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:1130:1": [
+          ""
+        ],
+        "cashbook-basic:1150:1": [
+          ""
+        ],
+        "cashbook-basic:1190:1": [
+          ""
+        ],
+        "cashbook-basic:120:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:1240:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:1250:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:1300:1": [
+          ""
+        ],
+        "cashbook-basic:1330:1": [
+          " "
+        ],
+        "cashbook-basic:1360:1": [
+          " "
+        ],
+        "cashbook-basic:1380:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": " "
+          }
+        ],
+        "cashbook-basic:1390:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": " "
+          }
+        ],
+        "cashbook-basic:140:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:1410:1": [
+          "",
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": " "
+          }
+        ],
+        "cashbook-basic:1430:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:1440:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          },
+          {
+            "decision": "Uncertain",
+            "reason": "Padding inside the quoted display text is unresolved."
+          }
+        ],
+        "cashbook-basic:1460:1": [
+          ""
+        ],
+        "cashbook-basic:1470:1": [
+          ""
+        ],
+        "cashbook-basic:1490:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": " "
+          }
+        ],
+        "cashbook-basic:1500:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:1510:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:1550:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": " "
+          }
+        ],
+        "cashbook-basic:1590:1": [
+          " "
+        ],
+        "cashbook-basic:1600:1": [
+          " "
+        ],
+        "cashbook-basic:160:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:1620:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": " "
+          }
+        ],
+        "cashbook-basic:1640:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": " "
+          }
+        ],
+        "cashbook-basic:1700:1": [
+          ""
+        ],
+        "cashbook-basic:1710:1": [
+          " "
+        ],
+        "cashbook-basic:180:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "Padding inside the quoted display text is unresolved."
+          }
+        ],
+        "cashbook-basic:2000:1": [
+          "",
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:2020:1": [
+          ""
+        ],
+        "cashbook-basic:2030:1": [
+          " "
+        ],
+        "cashbook-basic:2050:1": [
+          " "
+        ],
+        "cashbook-basic:2060:1": [
+          ""
+        ],
+        "cashbook-basic:2080:1": [
+          " "
+        ],
+        "cashbook-basic:2100:1": [
+          ""
+        ],
+        "cashbook-basic:2110:1": [
+          " "
+        ],
+        "cashbook-basic:2140:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "Padding inside the quoted display text is unresolved."
+          }
+        ],
+        "cashbook-basic:2150:1": [
+          " "
+        ],
+        "cashbook-basic:2170:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "Padding inside the quoted display text is unresolved."
+          }
+        ],
+        "cashbook-basic:220:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": " "
+          }
+        ],
+        "cashbook-basic:2210:1": [
+          ""
+        ],
+        "cashbook-basic:2240:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:2250:1": [
+          " "
+        ],
+        "cashbook-basic:2260:1": [
+          ""
+        ],
+        "cashbook-basic:2270:1": [
+          " "
+        ],
+        "cashbook-basic:2300:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:230:1": [
+          " "
+        ],
+        "cashbook-basic:2310:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:2320:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "Padding inside the quoted display text is unresolved."
+          }
+        ],
+        "cashbook-basic:2330:1": [
+          ""
+        ],
+        "cashbook-basic:2340:1": [
+          " "
+        ],
+        "cashbook-basic:2350:1": [
+          ""
+        ],
+        "cashbook-basic:2370:1": [
+          " "
+        ],
+        "cashbook-basic:2400:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:240:1": [
+          ""
+        ],
+        "cashbook-basic:2420:1": [
+          ""
+        ],
+        "cashbook-basic:2440:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          },
+          ""
+        ],
+        "cashbook-basic:2460:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:2470:1": [
+          ""
+        ],
+        "cashbook-basic:2480:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:2490:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          },
+          ""
+        ],
+        "cashbook-basic:2500:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:2520:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "Padding inside the quoted display text is unresolved."
+          }
+        ],
+        "cashbook-basic:2530:1": [
+          ""
+        ],
+        "cashbook-basic:2550:1": [
+          ""
+        ],
+        "cashbook-basic:2560:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:3000:1": [
+          " "
+        ],
+        "cashbook-basic:3010:1": [
+          ""
+        ],
+        "cashbook-basic:3090:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:3100:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:310:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:3150:1": [
+          " "
+        ],
+        "cashbook-basic:3160:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "cashbook-basic:3170:1": [
+          " ",
+          " "
+        ],
+        "cashbook-basic:3200:1": [
+          " "
+        ],
+        "cashbook-basic:3210:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:3230:1": [
+          ""
+        ],
+        "cashbook-basic:3260:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:3290:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:3300:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": " "
+          }
+        ],
+        "cashbook-basic:330:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:3330:1": [
+          ""
+        ],
+        "cashbook-basic:3360:1": [
+          " "
+        ],
+        "cashbook-basic:3370:1": [
+          " "
+        ],
+        "cashbook-basic:3390:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:3420:1": [
+          ""
+        ],
+        "cashbook-basic:3460:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:3470:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:3490:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          },
+          {
+            "decision": "Uncertain",
+            "reason": "Padding inside the quoted display text is unresolved."
+          }
+        ],
+        "cashbook-basic:350:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:3530:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:3550:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": " "
+          }
+        ],
+        "cashbook-basic:3580:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:3620:1": [
+          " "
+        ],
+        "cashbook-basic:3640:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": " "
+          },
+          {
+            "decision": "Uncertain",
+            "reason": "Padding inside the quoted display text is unresolved."
+          }
+        ],
+        "cashbook-basic:3670:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": " "
+          }
+        ],
+        "cashbook-basic:3700:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:370:1": [
+          " "
+        ],
+        "cashbook-basic:3720:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": " "
+          },
+          ""
+        ],
+        "cashbook-basic:3730:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": " "
+          }
+        ],
+        "cashbook-basic:3740:1": [
+          " "
+        ],
+        "cashbook-basic:3800:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": " "
+          }
+        ],
+        "cashbook-basic:380:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:3830:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": " "
+          }
+        ],
+        "cashbook-basic:390:1": [
+          " "
+        ],
+        "cashbook-basic:4000:1": [
+          " "
+        ],
+        "cashbook-basic:4020:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": " "
+          }
+        ],
+        "cashbook-basic:4030:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:4040:1": [
+          " "
+        ],
+        "cashbook-basic:4060:1": [
+          " "
+        ],
+        "cashbook-basic:4070:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": " "
+          }
+        ],
+        "cashbook-basic:4080:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": " "
+          }
+        ],
+        "cashbook-basic:4090:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:4100:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": " "
+          }
+        ],
+        "cashbook-basic:410:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:4110:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:4130:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:420:1": [
+          " "
+        ],
+        "cashbook-basic:450:1": [
+          "",
+          ""
+        ],
+        "cashbook-basic:480:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:5000:1": [
+          "",
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:5010:1": [
+          ""
+        ],
+        "cashbook-basic:5030:1": [
+          ""
+        ],
+        "cashbook-basic:5060:1": [
+          ""
+        ],
+        "cashbook-basic:50:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:5100:1": [
+          ""
+        ],
+        "cashbook-basic:520:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "Padding inside the quoted display text is unresolved."
+          }
+        ],
+        "cashbook-basic:540:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": " "
+          }
+        ],
+        "cashbook-basic:560:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": " "
+          }
+        ],
+        "cashbook-basic:570:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:590:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:6000:1": [
+          "",
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:600:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": " "
+          }
+        ],
+        "cashbook-basic:6020:1": [
+          "",
+          ""
+        ],
+        "cashbook-basic:6040:1": [
+          ""
+        ],
+        "cashbook-basic:6070:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:6080:1": [
+          ""
+        ],
+        "cashbook-basic:6090:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "cashbook-basic:610:1": [
+          " "
+        ],
+        "cashbook-basic:6110:1": [
+          ""
+        ],
+        "cashbook-basic:6120:1": [
+          ""
+        ],
+        "cashbook-basic:6130:1": [
+          ""
+        ],
+        "cashbook-basic:6140:1": [
+          ""
+        ],
+        "cashbook-basic:6150:1": [
+          ""
+        ],
+        "cashbook-basic:6160:1": [
+          ""
+        ],
+        "cashbook-basic:6170:1": [
+          ""
+        ],
+        "cashbook-basic:6180:1": [
+          ""
+        ],
+        "cashbook-basic:6190:1": [
+          ""
+        ],
+        "cashbook-basic:6200:1": [
+          ""
+        ],
+        "cashbook-basic:620:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:630:1": [
+          " "
+        ],
+        "cashbook-basic:650:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:7000:1": [
+          " "
+        ],
+        "cashbook-basic:700:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "Padding inside the quoted display text is unresolved."
+          }
+        ],
+        "cashbook-basic:7020:1": [
+          ""
+        ],
+        "cashbook-basic:7030:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": " "
+          }
+        ],
+        "cashbook-basic:7050:1": [
+          ""
+        ],
+        "cashbook-basic:7060:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:7080:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": " "
+          }
+        ],
+        "cashbook-basic:7090:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:70:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The consecutive array declarations lack a visible separator at the boundary."
+          }
+        ],
+        "cashbook-basic:7110:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:7130:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:7150:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:7180:1": [
+          ""
+        ],
+        "cashbook-basic:720:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": " "
+          }
+        ],
+        "cashbook-basic:7220:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": " "
+          }
+        ],
+        "cashbook-basic:7230:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": " "
+          }
+        ],
+        "cashbook-basic:7240:1": [
+          ""
+        ],
+        "cashbook-basic:7280:1": [
+          ""
+        ],
+        "cashbook-basic:7290:1": [
+          " "
+        ],
+        "cashbook-basic:740:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:750:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:770:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:790:1": [
+          ""
+        ],
+        "cashbook-basic:800:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": " "
+          }
+        ],
+        "cashbook-basic:810:1": [
+          " "
+        ],
+        "cashbook-basic:820:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": " "
+          }
+        ],
+        "cashbook-basic:830:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:9000:1": [
+          ""
+        ],
+        "cashbook-basic:9020:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:90:1": [
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "  ",
+            "separator": ""
+          }
+        ],
+        "cashbook-basic:920:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "An illegible span reaches this boundary in the message."
+          }
+        ]
+      }
+    },
     "0041": {
       "qa-list-1": {},
       "qa-list-2": {},

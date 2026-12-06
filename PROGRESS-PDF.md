@@ -2,6 +2,8 @@
 
 ## July 1984 logical listings · 2026-12-07
 
+The sixteenth July batch restores the cashbook (0033). The 200 joins restore Korean prompts, DOS record commands and numeric operands. All twelve month lengths now agree with the calendar, and the conditional February assignment retains 29. Twelve breaks remain uncertain, including adjacent array declarations on line 70, an illegible message fragment on line 920 and padding in printed labels. July now has **115 exports and 5,232 logical lines**. Execution remains unverified.
+
 The fifteenth July batch restores table tennis (0032) with 129 joins and 30 uncertain breaks in display frames. Of the 39 character definitions, 38 have the twelve hexadecimal fields required by the loader. Line 10150 has “1C 1C” within one physical row and therefore only eleven comma-delimited fields. The export preserves it. All eleven score strings have seven fields and the movement table supplies four coordinate pairs. July now has **114 exports and 4,833 logical lines**. Execution remains unverified.
 
 The fourteenth July batch restores Kangaroo (0012). There are 298 joins, one kept blank score-legend row and eleven uncertain display-string breaks. The 35 character definitions from $80 through $A2 each contain twelve CHR$ calls. The two board DATA records each contain 45 fields. July now has **113 exports and 4,690 logical lines**. Execution remains unverified.
