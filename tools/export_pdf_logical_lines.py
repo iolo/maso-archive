@@ -155,11 +155,12 @@ def export(plan, output, reader=None):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('volume')
+    parser.add_argument('volumes', nargs='+')
     parser.add_argument('--reader', type=Path, help='Write the volunteer reader listing projection')
     args = parser.parse_args()
-    plan = read(ROOT / f'metadata/catalog/logical-lines/{args.volume}.json')
     reader = {} if args.reader else None
-    print(export(plan, ROOT / 'work/logical-lines' / args.volume, reader))
+    for volume in args.volumes:
+        plan = read(ROOT / f'metadata/catalog/logical-lines/{volume}.json')
+        print(export(plan, ROOT / 'work/logical-lines' / volume, reader))
     if args.reader:
         args.reader.write_text(json.dumps(reader, ensure_ascii=False), encoding='utf-8')

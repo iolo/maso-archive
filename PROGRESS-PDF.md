@@ -1,5 +1,9 @@
 # PDF restoration progress
 
+## June 1984 logical listings · 2026-12-07
+
+The LOGO 강좌 article (0017, PDF pages 108–112) has 16 reviewed groups and 77 logical lines. Comparison with the printed columns on pages 109–110 confirmed five hyphens splitting NUMBER or ANGLE. The separate row containing -1 continues the recursive COUNTDOWN call. The later printed COUNTDOWOWN spelling is preserved. The volunteer reader build now collects the reviewed PDF volume catalogs into one projection. The rest of June remains open.
+
 ## May 1984 logical listings · 2026-12-07
 
 The May 1984 volunteer reader listing pass covers 173 exports in 30 articles. The volunteer build places each reviewed listing at its source block and provides the same text as a download. Physical transcripts and scan links remain accessible. At a 320-pixel viewport Chromium reproduced every export through full-block clipboard copy, including trailing newlines, and every download link decoded to the corresponding export bytes. Verification used a local volunteer build.

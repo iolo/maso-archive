@@ -1,0 +1,98 @@
+{
+  "articles": {
+    "0017": {
+      "boxes-code": {
+        "format": "logo",
+        "joins": []
+      },
+      "countdown-code": {
+        "format": "logo",
+        "joins": [
+          {
+            "match": "NUM-\nBER",
+            "replacement": "NUMBER"
+          },
+          {
+            "match": "COUNTDOWN : NUMBER\n-1",
+            "replacement": "COUNTDOWN : NUMBER -1"
+          }
+        ]
+      },
+      "countdown-command": {
+        "format": "logo",
+        "joins": []
+      },
+      "countdown-stop-code": {
+        "format": "logo",
+        "joins": [
+          {
+            "match": "TO COUNTDOWN : NUM-\nBER",
+            "replacement": "TO COUNTDOWN : NUMBER"
+          },
+          {
+            "match": "COUNTDOWOWN : NUM-\nBER",
+            "replacement": "COUNTDOWOWN : NUMBER"
+          }
+        ]
+      },
+      "fluff-code": {
+        "format": "logo",
+        "joins": []
+      },
+      "if-syntax": {
+        "format": "txt",
+        "joins": []
+      },
+      "mystery-code": {
+        "format": "logo",
+        "joins": []
+      },
+      "mystery-command": {
+        "format": "logo",
+        "joins": []
+      },
+      "mystery-command-source": {
+        "format": "logo",
+        "joins": []
+      },
+      "poly-code": {
+        "format": "logo",
+        "joins": []
+      },
+      "polyspi-code": {
+        "format": "logo",
+        "joins": [
+          {
+            "match": "TO POLYSPI :SIDE :A-\nNGLE",
+            "replacement": "TO POLYSPI :SIDE :ANGLE"
+          },
+          {
+            "match": "POLYSPI(:SIDE+3):A-\nNGLE",
+            "replacement": "POLYSPI(:SIDE+3):ANGLE"
+          }
+        ]
+      },
+      "polyspi-command": {
+        "format": "logo",
+        "joins": []
+      },
+      "polyspi-expanded": {
+        "format": "logo",
+        "joins": []
+      },
+      "square-code": {
+        "format": "logo",
+        "joins": []
+      },
+      "tree-code": {
+        "format": "logo",
+        "joins": []
+      },
+      "v-code": {
+        "format": "logo",
+        "joins": []
+      }
+    }
+  },
+  "volume": "1984-06"
+}

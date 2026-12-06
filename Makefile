@@ -329,8 +329,8 @@ export-all-volunteer-reading-room:
 	PYTHONPATH=src:. $(PYTHON) -m tools.reading_room.jpeg_collection --base "$(VOLUNTEER_BASE_DATA)" --inputs "$(VOLUNTEER_INPUTS)" --output "$(VOLUNTEER_OUTPUT)/data"
 
 build-volunteer-reading-room:
-	$(PYTHON) -m tools.export_pdf_logical_lines 1984-05 --reader work/logical-lines/1984-05/reader.json
-	cd web && READING_ROOM_LISTINGS=work/logical-lines/1984-05/reader.json READING_ROOM_OUTPUT=$(VOLUNTEER_OUTPUT) READING_ROOM_BASE=$(VOLUNTEER_BASE) npm run build
+	$(PYTHON) -m tools.export_pdf_logical_lines $(basename $(notdir $(wildcard metadata/catalog/logical-lines/*.json))) --reader work/logical-lines/reader.json
+	cd web && READING_ROOM_LISTINGS=work/logical-lines/reader.json READING_ROOM_OUTPUT=$(VOLUNTEER_OUTPUT) READING_ROOM_BASE=$(VOLUNTEER_BASE) npm run build
 
 check-volunteer-reading-room:
 	PYTHONPATH=src:. $(PYTHON) -m tools.reading_room.rebuild check --data $(VOLUNTEER_OUTPUT)/data

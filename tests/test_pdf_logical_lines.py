@@ -7,6 +7,18 @@ from tools.export_pdf_logical_lines import ROOT, export, read
 
 
 class PDFLogicalLines(unittest.TestCase):
+    def test_june_logo_listings(self):
+        plan = read(ROOT / 'metadata/catalog/logical-lines/1984-06.json')
+        with TemporaryDirectory() as folder:
+            root = Path(folder)
+            counts = export(plan, root)
+            logo = root / '0017'
+            self.assertEqual(sum(v for k, v in counts.items() if k.startswith('0017/')), 77)
+            self.assertEqual((logo / 'countdown-code.logo').read_text().splitlines(),
+                             ['TO COUNTDOWN : NUMBER', 'PRINT : NUMBER', 'COUNTDOWN : NUMBER -1', 'END'])
+            self.assertIn('COUNTDOWOWN : NUMBER - 1', (logo / 'countdown-stop-code.logo').read_text())
+            self.assertIn('POLYSPI(:SIDE+3):ANGLE', (logo / 'polyspi-code.logo').read_text())
+
     def test_may_source_coverage(self):
         plan = read(ROOT / 'metadata/catalog/logical-lines/1984-05.json')['articles']
         folder = ROOT / 'archive/pdf/1984-05/restoration/whole-issue/articles'
