@@ -2,6 +2,8 @@
 
 ## July 1984 logical listings · 2026-12-07
 
+The second July batch covers all ten PL/I procedures in 자료구조 (0024, pages 172–174) and five Z80 examples in article 0019. The PL/I comments use consistent hanging indentation, including a three-row comment in INIT. Their physical lines are kept. The Z80 listings keep address and object-code columns, the standalone C9 byte at 853D, and the existing unreadable-address marker. All 15 exports preserve the archived row text byte for byte. July now has **25 exports and 328 logical lines**.
+
 The initial inventory found 116 declared listing groups and 1175 mapped code regions across 27 of the 36 restored articles. The first batch covers the SPC-1000 sound test (0004), MSX driving practice (0013), and five Logo procedures with three command or console examples (0016). The three joins in MSX lines 430 and 470 restore a subtraction and a two-part collision condition. All ten exports reproduce 134 logical lines from the pinned paper transcription. Execution remains unverified.
 
 ## June 1984 logical listings · 2026-12-07

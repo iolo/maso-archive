@@ -59,6 +59,70 @@
         "format": "txt",
         "joins": []
       }
+    },
+    "0019": {
+      "adc-examples": {
+        "format": "asm",
+        "joins": []
+      },
+      "add-examples": {
+        "format": "asm",
+        "joins": []
+      },
+      "alphabet": {
+        "format": "txt",
+        "joins": []
+      },
+      "binary": {
+        "format": "txt",
+        "joins": []
+      },
+      "logic-operation-samples": {
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0024": {
+      "pli-addq": {
+        "format": "pli",
+        "joins": []
+      },
+      "pli-adds": {
+        "format": "pli",
+        "joins": []
+      },
+      "pli-creat": {
+        "format": "pli",
+        "joins": []
+      },
+      "pli-delete": {
+        "format": "pli",
+        "joins": []
+      },
+      "pli-deleteq": {
+        "format": "pli",
+        "joins": []
+      },
+      "pli-deletes": {
+        "format": "pli",
+        "joins": []
+      },
+      "pli-getnode": {
+        "format": "pli",
+        "joins": []
+      },
+      "pli-init": {
+        "format": "pli",
+        "joins": []
+      },
+      "pli-insert": {
+        "format": "pli",
+        "joins": []
+      },
+      "pli-ret": {
+        "format": "pli",
+        "joins": []
+      }
     }
   },
   "volume": "1984-07"
