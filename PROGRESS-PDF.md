@@ -2,6 +2,8 @@
 
 ## July 1984 logical listings · 2026-12-07
 
+The July 1984 logical-line pass is complete for the restored article maps. Apple Thief (0031) contributes 542 joins and 40 uncertain boundaries, including title graphics and an illegible character-data fragment. The original rows remain in the archived transcription. Coverage checks accounted for all 116 declared groups and all 1,175 mapped code regions across the 36 articles. The volunteer reading room passed clipboard and download-content checks for **116 exports and 5,590 logical lines** at a 320-pixel viewport. Apple Thief execution remains unverified.
+
 The sixteenth July batch restores the cashbook (0033). The 200 joins restore Korean prompts, DOS record commands and numeric operands. All twelve month lengths now agree with the calendar, and the conditional February assignment retains 29. Twelve breaks remain uncertain, including adjacent array declarations on line 70, an illegible message fragment on line 920 and padding in printed labels. July now has **115 exports and 5,232 logical lines**. Execution remains unverified.
 
 The fifteenth July batch restores table tennis (0032) with 129 joins and 30 uncertain breaks in display frames. Of the 39 character definitions, 38 have the twelve hexadecimal fields required by the loader. Line 10150 has “1C 1C” within one physical row and therefore only eleven comma-delimited fields. The export preserves it. All eleven score strings have seven fields and the movement table supplies four coordinate pairs. July now has **114 exports and 4,833 logical lines**. Execution remains unverified.
