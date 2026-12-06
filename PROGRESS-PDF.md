@@ -2,6 +2,8 @@
 
 ## August 1984 logical listings · 2026-12-07
 
+The eighteenth August batch finishes the logical-line pass for 영어 교육용 시스템 (0013). List 1 contributes 390 logical lines and List 3 contributes 314. In List 1 the wraps split INITIALIZE and the percentage multiplier 100. In List 3 line 7030 now points to the existing line 6000. Display spacing at ambiguous bitmap boundaries remains Uncertain. The pinned August export check produced **276 exports and 4,442 logical lines**. Execution remains unverified.
+
 The seventeenth August batch covers the three introductory examples and the second full listing in 영어 교육용 시스템 (0013). The restored line 197 matches its standalone example exactly, including both SPC calls. Line 680 supplies the intact spelling 마스타 for the split word in example 300. Boundaries at unresolved bitmap fragments remain marked. The first and third full listings await review. August now has **274 exports and 3,738 logical lines**. Execution remains unverified.
 
 The sixteenth August batch restores all four groups in 베이직 코맨드 에디터 (0029), with a separate ]LIST command transcript. The reconstructed DATA on line 150 matches all 46 loaded machine-code bytes in the assembly listing starting at $0300. The loader’s DOS command reads BLOAD APBASIC,A$D000. Three prompt boundaries retain uncertain padding. August now has **270 exports and 3,535 logical lines**. Execution remains unverified.

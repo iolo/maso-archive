@@ -1010,6 +1010,1800 @@
             "reason": "The boundary touches a transcribed display fragment or closing quote with unresolved spacing."
           }
         ]
+      },
+      "english-list1": {
+        "english-list1:1000:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "english-list1:1001:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "english-list1:1002:1": [
+          " "
+        ],
+        "english-list1:1003:1": [
+          " "
+        ],
+        "english-list1:1004:1": [
+          {
+            "decision": "Join",
+            "indent": "      ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "      ",
+            "separator": " "
+          }
+        ],
+        "english-list1:1006:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "english-list1:100:1": [
+          "",
+          ""
+        ],
+        "english-list1:1010:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "english-list1:1015:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list1:10:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "english-list1:1120:1": [
+          " "
+        ],
+        "english-list1:1154:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "english-list1:1160:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list1:1170:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "english-list1:1180:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "english-list1:1185:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "english-list1:1187:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list1:1188:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "english-list1:120:1": [
+          " ",
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "english-list1:1310:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "english-list1:1325:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "english-list1:1330:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "english-list1:1335:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          },
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          },
+          "",
+          " ",
+          ""
+        ],
+        "english-list1:1340:1": [
+          ""
+        ],
+        "english-list1:1345:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "english-list1:1350:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "english-list1:1364:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list1:1365:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "english-list1:1366:1": [
+          " "
+        ],
+        "english-list1:1385:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "english-list1:1390:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list1:13:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "english-list1:1410:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "english-list1:1451:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "english-list1:1452:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list1:1462:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          " "
+        ],
+        "english-list1:1463:1": [
+          " ",
+          " ",
+          " "
+        ],
+        "english-list1:1464:1": [
+          ""
+        ],
+        "english-list1:1465:1": [
+          " "
+        ],
+        "english-list1:1471:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "english-list1:1475:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "english-list1:1480:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list1:1482:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "english-list1:1484:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "english-list1:1485:1": [
+          " ",
+          " ",
+          ""
+        ],
+        "english-list1:1490:1": [
+          " ",
+          "",
+          " "
+        ],
+        "english-list1:15000:1": [
+          ""
+        ],
+        "english-list1:1510:1": [
+          " "
+        ],
+        "english-list1:1518:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "english-list1:16010:1": [
+          " "
+        ],
+        "english-list1:16020:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list1:16030:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          },
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list1:16040:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list1:170:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list1:1830:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "english-list1:1850:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "english-list1:1920:1": [
+          "",
+          " ",
+          " "
+        ],
+        "english-list1:1950:1": [
+          ""
+        ],
+        "english-list1:2003:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "english-list1:2005:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "english-list1:200:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "english-list1:2020:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "english-list1:2050:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "english-list1:2160:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "english-list1:216:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "english-list1:2180:1": [
+          ""
+        ],
+        "english-list1:220:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list1:2230:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          " "
+        ],
+        "english-list1:2260:1": [
+          ""
+        ],
+        "english-list1:230:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list1:2370:1": [
+          "",
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "english-list1:2390:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "english-list1:240:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list1:2440:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "english-list1:2470:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "english-list1:250:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list1:2520:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "english-list1:255:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "english-list1:2570:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          " "
+        ],
+        "english-list1:2590:1": [
+          ""
+        ],
+        "english-list1:260:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "english-list1:263:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "english-list1:265:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "english-list1:2670:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          " ",
+          " "
+        ],
+        "english-list1:2700:1": [
+          ""
+        ],
+        "english-list1:270:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "english-list1:2750:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "english-list1:2770:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "english-list1:2800:1": [
+          " "
+        ],
+        "english-list1:280:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "english-list1:2840:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list1:2841:1": [
+          " "
+        ],
+        "english-list1:2846:1": [
+          " ",
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "english-list1:2925:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "english-list1:2926:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list1:2940:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "english-list1:2950:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list1:2975:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "english-list1:2995:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list1:3000:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "english-list1:3004:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "english-list1:3006:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list1:300:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          },
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list1:3025:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "english-list1:320:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list1:325:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "english-list1:3280:1": [
+          " ",
+          " ",
+          " ",
+          " "
+        ],
+        "english-list1:3290:1": [
+          ""
+        ],
+        "english-list1:3300:1": [
+          " "
+        ],
+        "english-list1:3310:1": [
+          " "
+        ],
+        "english-list1:332:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          },
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list1:3340:1": [
+          ""
+        ],
+        "english-list1:3400:1": [
+          " ",
+          ""
+        ],
+        "english-list1:340:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list1:3430:1": [
+          " "
+        ],
+        "english-list1:3450:1": [
+          " "
+        ],
+        "english-list1:3460:1": [
+          " ",
+          " ",
+          " "
+        ],
+        "english-list1:3470:1": [
+          "",
+          " "
+        ],
+        "english-list1:350:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "english-list1:360:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list1:3640:1": [
+          " "
+        ],
+        "english-list1:3660:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          },
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list1:3670:1": [
+          " "
+        ],
+        "english-list1:3820:1": [
+          " "
+        ],
+        "english-list1:3830:1": [
+          ""
+        ],
+        "english-list1:3840:1": [
+          " "
+        ],
+        "english-list1:3841:1": [
+          " "
+        ],
+        "english-list1:3842:1": [
+          ""
+        ],
+        "english-list1:3844:1": [
+          " "
+        ],
+        "english-list1:4010:1": [
+          " "
+        ],
+        "english-list1:440:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          " "
+        ],
+        "english-list1:490:1": [
+          " "
+        ],
+        "english-list1:580:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "english-list1:610:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "english-list1:620:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "english-list1:630:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "english-list1:635:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "english-list1:650:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list1:660:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list1:670:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "english-list1:810:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "english-list1:830:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list1:890:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "english-list1:900:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "english-list1:910:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "english-list1:920:1": [
+          " "
+        ],
+        "english-list1:950:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "english-list1:951:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "english-list1:953:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "english-list1:955:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "english-list1:970:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "english-list1:972:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list1:975:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "english-list1:977:1": [
+          " "
+        ]
+      },
+      "english-list3": {
+        "english-list3:10000:1": [
+          " ",
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          },
+          " ",
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list3:10010:1": [
+          "",
+          " ",
+          " "
+        ],
+        "english-list3:10020:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          },
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list3:10:1": [
+          "",
+          ""
+        ],
+        "english-list3:120:1": [
+          " "
+        ],
+        "english-list3:123:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list3:125:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list3:127:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list3:130:1": [
+          " "
+        ],
+        "english-list3:131:1": [
+          " "
+        ],
+        "english-list3:132:1": [
+          " ",
+          " ",
+          " "
+        ],
+        "english-list3:133:1": [
+          ""
+        ],
+        "english-list3:13:1": [
+          " "
+        ],
+        "english-list3:145:1": [
+          " "
+        ],
+        "english-list3:170:1": [
+          " ",
+          " ",
+          " "
+        ],
+        "english-list3:180:1": [
+          " ",
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list3:1830:1": [
+          "",
+          " ",
+          " "
+        ],
+        "english-list3:1850:1": [
+          ""
+        ],
+        "english-list3:190:1": [
+          ""
+        ],
+        "english-list3:1920:1": [
+          "",
+          " ",
+          " "
+        ],
+        "english-list3:1950:1": [
+          ""
+        ],
+        "english-list3:2003:1": [
+          "",
+          "",
+          ""
+        ],
+        "english-list3:2005:1": [
+          ""
+        ],
+        "english-list3:2020:1": [
+          "",
+          "",
+          ""
+        ],
+        "english-list3:2050:1": [
+          ""
+        ],
+        "english-list3:2160:1": [
+          "",
+          " ",
+          " "
+        ],
+        "english-list3:2180:1": [
+          ""
+        ],
+        "english-list3:2230:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "english-list3:2260:1": [
+          ""
+        ],
+        "english-list3:2370:1": [
+          "",
+          " ",
+          " "
+        ],
+        "english-list3:2390:1": [
+          ""
+        ],
+        "english-list3:2440:1": [
+          "",
+          " ",
+          " "
+        ],
+        "english-list3:2470:1": [
+          ""
+        ],
+        "english-list3:2520:1": [
+          " "
+        ],
+        "english-list3:2570:1": [
+          "",
+          " ",
+          " "
+        ],
+        "english-list3:2590:1": [
+          ""
+        ],
+        "english-list3:2670:1": [
+          "",
+          " ",
+          " "
+        ],
+        "english-list3:2700:1": [
+          ""
+        ],
+        "english-list3:2750:1": [
+          "",
+          " ",
+          " "
+        ],
+        "english-list3:2770:1": [
+          ""
+        ],
+        "english-list3:2800:1": [
+          " "
+        ],
+        "english-list3:330:1": [
+          " ",
+          " "
+        ],
+        "english-list3:332:1": [
+          " ",
+          "",
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          },
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list3:335:1": [
+          " ",
+          ""
+        ],
+        "english-list3:336:1": [
+          ""
+        ],
+        "english-list3:340:1": [
+          " ",
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          },
+          " ",
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list3:350:1": [
+          " ",
+          " ",
+          " "
+        ],
+        "english-list3:360:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list3:3640:1": [
+          " "
+        ],
+        "english-list3:3660:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          },
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list3:3670:1": [
+          " "
+        ],
+        "english-list3:3820:1": [
+          " "
+        ],
+        "english-list3:3830:1": [
+          ""
+        ],
+        "english-list3:3840:1": [
+          " "
+        ],
+        "english-list3:3841:1": [
+          " "
+        ],
+        "english-list3:3842:1": [
+          ""
+        ],
+        "english-list3:3844:1": [
+          " "
+        ],
+        "english-list3:440:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          },
+          " ",
+          " "
+        ],
+        "english-list3:490:1": [
+          " "
+        ],
+        "english-list3:580:1": [
+          " "
+        ],
+        "english-list3:6000:1": [
+          " "
+        ],
+        "english-list3:6005:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          },
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list3:6010:1": [
+          " ",
+          " "
+        ],
+        "english-list3:6020:1": [
+          "",
+          " "
+        ],
+        "english-list3:6045:1": [
+          " "
+        ],
+        "english-list3:6055:1": [
+          "",
+          " "
+        ],
+        "english-list3:6057:1": [
+          ""
+        ],
+        "english-list3:6061:1": [
+          " ",
+          " "
+        ],
+        "english-list3:6065:1": [
+          " "
+        ],
+        "english-list3:6067:1": [
+          "",
+          " "
+        ],
+        "english-list3:6069:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list3:6073:1": [
+          " ",
+          " "
+        ],
+        "english-list3:6077:1": [
+          " "
+        ],
+        "english-list3:6103:1": [
+          ""
+        ],
+        "english-list3:6107:1": [
+          "",
+          " "
+        ],
+        "english-list3:6108:1": [
+          " ",
+          " ",
+          " "
+        ],
+        "english-list3:610:1": [
+          " "
+        ],
+        "english-list3:6111:1": [
+          ""
+        ],
+        "english-list3:6114:1": [
+          ""
+        ],
+        "english-list3:6123:1": [
+          " ",
+          " "
+        ],
+        "english-list3:6129:1": [
+          "",
+          " "
+        ],
+        "english-list3:6130:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list3:6150:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          },
+          " "
+        ],
+        "english-list3:620:1": [
+          " "
+        ],
+        "english-list3:6210:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list3:6275:1": [
+          " "
+        ],
+        "english-list3:6285:1": [
+          "",
+          " "
+        ],
+        "english-list3:6290:1": [
+          " ",
+          " ",
+          " "
+        ],
+        "english-list3:6295:1": [
+          ""
+        ],
+        "english-list3:6300:1": [
+          ""
+        ],
+        "english-list3:6302:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list3:630:1": [
+          " "
+        ],
+        "english-list3:6310:1": [
+          " ",
+          " "
+        ],
+        "english-list3:6320:1": [
+          " "
+        ],
+        "english-list3:6330:1": [
+          " "
+        ],
+        "english-list3:6335:1": [
+          " "
+        ],
+        "english-list3:6340:1": [
+          " "
+        ],
+        "english-list3:6345:1": [
+          " "
+        ],
+        "english-list3:6350:1": [
+          " "
+        ],
+        "english-list3:6355:1": [
+          " "
+        ],
+        "english-list3:635:1": [
+          " "
+        ],
+        "english-list3:6360:1": [
+          " "
+        ],
+        "english-list3:6365:1": [
+          " "
+        ],
+        "english-list3:6375:1": [
+          ""
+        ],
+        "english-list3:6385:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list3:6420:1": [
+          "",
+          " "
+        ],
+        "english-list3:6425:1": [
+          ""
+        ],
+        "english-list3:6430:1": [
+          " ",
+          " "
+        ],
+        "english-list3:6435:1": [
+          " "
+        ],
+        "english-list3:6440:1": [
+          "",
+          " "
+        ],
+        "english-list3:6445:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list3:6450:1": [
+          " ",
+          " ",
+          " "
+        ],
+        "english-list3:6455:1": [
+          " "
+        ],
+        "english-list3:6465:1": [
+          " "
+        ],
+        "english-list3:6470:1": [
+          " "
+        ],
+        "english-list3:6475:1": [
+          " "
+        ],
+        "english-list3:6480:1": [
+          " "
+        ],
+        "english-list3:6495:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list3:650:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list3:660:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list3:670:1": [
+          " "
+        ],
+        "english-list3:6710:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list3:6720:1": [
+          " "
+        ],
+        "english-list3:6830:1": [
+          " ",
+          " "
+        ],
+        "english-list3:7010:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          },
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          }
+        ],
+        "english-list3:7020:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display text at this wrap leaves the spacing unresolved."
+          },
+          " "
+        ],
+        "english-list3:7030:1": [
+          ""
+        ]
       }
     },
     "0014": {
