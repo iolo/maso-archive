@@ -18,6 +18,181 @@
       }
     },
     "0009": {
+      "fugitive-apple": {
+        "fugitive-apple:1020:1": [
+          " "
+        ],
+        "fugitive-apple:1040:1": [
+          ""
+        ],
+        "fugitive-apple:1050:1": [
+          ""
+        ],
+        "fugitive-apple:1080:1": [
+          ""
+        ],
+        "fugitive-apple:1090:1": [
+          ""
+        ],
+        "fugitive-apple:1100:1": [
+          ""
+        ],
+        "fugitive-apple:1150:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The source wraps inside the display string. Its horizontal padding is not recoverable from the indexed text."
+          }
+        ],
+        "fugitive-apple:1160:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The source wraps inside the display string. Its horizontal padding is not recoverable from the indexed text."
+          }
+        ],
+        "fugitive-apple:1240:1": [
+          " "
+        ],
+        "fugitive-apple:1420:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The source wraps inside the display string. Its horizontal padding is not recoverable from the indexed text."
+          }
+        ],
+        "fugitive-apple:1430:1": [
+          ""
+        ],
+        "fugitive-apple:1440:1": [
+          ""
+        ],
+        "fugitive-apple:1450:1": [
+          ""
+        ],
+        "fugitive-apple:1470:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The source wraps inside the display string. Its horizontal padding is not recoverable from the indexed text."
+          }
+        ],
+        "fugitive-apple:1480:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The source wraps inside the display string. Its horizontal padding is not recoverable from the indexed text."
+          },
+          " "
+        ],
+        "fugitive-apple:1490:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The source wraps inside the display string. Its horizontal padding is not recoverable from the indexed text."
+          }
+        ],
+        "fugitive-apple:1500:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The source wraps inside the display string. Its horizontal padding is not recoverable from the indexed text."
+          }
+        ],
+        "fugitive-apple:1510:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The source wraps inside the display string. Its horizontal padding is not recoverable from the indexed text."
+          }
+        ],
+        "fugitive-apple:1520:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The source wraps inside the display string. Its horizontal padding is not recoverable from the indexed text."
+          }
+        ],
+        "fugitive-apple:1530:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The source wraps inside the display string. Its horizontal padding is not recoverable from the indexed text."
+          }
+        ],
+        "fugitive-apple:1540:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The source wraps inside the display string. Its horizontal padding is not recoverable from the indexed text."
+          }
+        ],
+        "fugitive-apple:1660:1": [
+          ""
+        ],
+        "fugitive-apple:1700:1": [
+          ""
+        ],
+        "fugitive-apple:1800:1": [
+          " "
+        ],
+        "fugitive-apple:1820:1": [
+          ""
+        ],
+        "fugitive-apple:1830:1": [
+          ""
+        ],
+        "fugitive-apple:1840:1": [
+          ""
+        ],
+        "fugitive-apple:1850:1": [
+          ""
+        ],
+        "fugitive-apple:1860:1": [
+          ""
+        ],
+        "fugitive-apple:1870:1": [
+          " "
+        ],
+        "fugitive-apple:1880:1": [
+          ""
+        ],
+        "fugitive-apple:1930:1": [
+          ""
+        ],
+        "fugitive-apple:1950:1": [
+          ""
+        ],
+        "fugitive-apple:2000:1": [
+          ""
+        ],
+        "fugitive-apple:2020:1": [
+          ""
+        ],
+        "fugitive-apple:2050:1": [
+          "",
+          ""
+        ],
+        "fugitive-apple:2070:1": [
+          ""
+        ],
+        "fugitive-apple:2110:1": [
+          ""
+        ],
+        "fugitive-apple:2130:1": [
+          ""
+        ],
+        "fugitive-apple:2160:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The source wraps inside the display string. Its horizontal padding is not recoverable from the indexed text."
+          }
+        ],
+        "fugitive-apple:2190:1": [
+          ""
+        ],
+        "fugitive-apple:2200:1": [
+          " "
+        ],
+        "fugitive-apple:2230:1": [
+          " "
+        ],
+        "fugitive-apple:2270:1": [
+          ""
+        ],
+        "fugitive-apple:2300:1": [
+          ""
+        ]
+      },
       "fugitive-fc-spc": {},
       "fugitive-general": {}
     },
@@ -93,7 +268,196 @@
       "listing-4": {},
       "listing-4-1": {},
       "listing-5": {},
-      "listing-5-1": {}
+      "listing-5-1": {},
+      "listing-6": {
+        "listing-6:100:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "listing-6:10:1": [
+          {
+            "decision": "Join",
+            "indent": "   ",
+            "separator": " "
+          }
+        ],
+        "listing-6:110:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "listing-6:120:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "listing-6:140:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "listing-6:150:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "listing-6:170:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "listing-6:180:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "listing-6:190:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "listing-6:200:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "listing-6:210:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "listing-6:220:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "listing-6:230:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "listing-6:250:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "listing-6:270:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "listing-6:280:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "listing-6:290:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "listing-6:300:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "listing-6:30:1": [
+          {
+            "decision": "Join",
+            "indent": "   ",
+            "separator": ""
+          }
+        ],
+        "listing-6:330:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "listing-6:340:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "listing-6:360:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "listing-6:40:1": [
+          {
+            "decision": "Join",
+            "indent": "   ",
+            "separator": ""
+          }
+        ],
+        "listing-6:60:1": [
+          {
+            "decision": "Join",
+            "indent": "   ",
+            "separator": ""
+          }
+        ],
+        "listing-6:70:1": [
+          {
+            "decision": "Join",
+            "indent": "   ",
+            "separator": " "
+          }
+        ],
+        "listing-6:80:1": [
+          {
+            "decision": "Join",
+            "indent": "   ",
+            "separator": ""
+          }
+        ]
+      }
     },
     "0023": {
       "accounting-program": {}
@@ -110,6 +474,15 @@
       "adult-q19-program": {},
       "adult-q20-program": {},
       "adult-q31-program": {},
+      "adult-q32-program": {
+        "adult-q32-program:40:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ]
+      },
       "adult-q33-program": {},
       "adult-q35-recursion-program": {},
       "adult-q37-program1": {},
@@ -136,6 +509,22 @@
       "high-q28-program": {},
       "high-q29-program": {},
       "high-q36-program": {},
+      "high-q39-program": {
+        "high-q39-program:310:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "high-q39-program:320:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ]
+      },
       "high-q40-program": {},
       "high-q6-program": {},
       "high-q9-program": {},

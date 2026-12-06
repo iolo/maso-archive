@@ -39,7 +39,20 @@ def project(data, corrections, group, joins):
             if not fragment or '\n' in fragment or '\r' in fragment:
                 raise ValueError(f'Invalid physical row: {row_id}')
             if i:
-                parts.append(separators[i - 1])
+                decision = separators[i - 1]
+                if isinstance(decision, dict) and decision.get('decision') == 'Uncertain' and decision.get('reason'):
+                    parts.append('\n')
+                elif isinstance(decision, dict) and decision.get('decision') == 'Join':
+                    prefix = decision['indent']
+                    separator = decision['separator']
+                    if not prefix or prefix.strip(' ') or not fragment.startswith(prefix) or separator not in ('', ' '):
+                        raise ValueError(f'Unexpected continuation indent: {row_id}')
+                    fragment = fragment[len(prefix):]
+                    parts.append(separator)
+                elif decision in ('', ' '):
+                    parts.append(decision)
+                else:
+                    raise ValueError(f'Unknown boundary decision: {row_id}')
             parts.append(fragment)
         output.append(''.join(parts))
     return '\n'.join(output) + '\n'
@@ -67,7 +80,7 @@ def export(plan, output):
             path = output / key / (group + '.bas')
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_bytes(text.encode())
-            counts[group] = len(text.splitlines())
+            counts[group] = sum(line['listing_id'] == group for line in corrections['logical_listing_line_index'])
     return counts
 
 
