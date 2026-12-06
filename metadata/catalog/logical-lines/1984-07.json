@@ -1,5 +1,207 @@
 {
   "articles": {
+    "0003": {
+      "applesound-table1-basic": {},
+      "applesound-table10": {
+        "applesound-table10:80:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ]
+      },
+      "applesound-table12": {
+        "applesound-table12:70:1": [
+          {
+            "decision": "Join",
+            "indent": "   ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "   ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "   ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "   ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "   ",
+            "separator": ""
+          }
+        ],
+        "applesound-table12:80:1": [
+          {
+            "decision": "Join",
+            "indent": "   ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "   ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "   ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "   ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "   ",
+            "separator": ""
+          }
+        ]
+      },
+      "applesound-table13": {
+        "format": "txt",
+        "joins": []
+      },
+      "applesound-table14": {
+        "applesound-table14:10:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "applesound-table14:20:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ]
+      },
+      "applesound-table15": {
+        "applesound-table15:10:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "applesound-table15:20:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ]
+      },
+      "applesound-table16": {},
+      "applesound-table17": {
+        "applesound-table17:100:1": [
+          " "
+        ],
+        "applesound-table17:10:1": [
+          " "
+        ],
+        "applesound-table17:110:1": [
+          " "
+        ],
+        "applesound-table17:120:1": [
+          " "
+        ],
+        "applesound-table17:130:1": [
+          " "
+        ],
+        "applesound-table17:140:1": [
+          " "
+        ],
+        "applesound-table17:150:1": [
+          " "
+        ],
+        "applesound-table17:160:1": [
+          " "
+        ],
+        "applesound-table17:170:1": [
+          " "
+        ],
+        "applesound-table17:180:1": [
+          " "
+        ],
+        "applesound-table17:20:1": [
+          "",
+          ""
+        ],
+        "applesound-table17:30:1": [
+          " ",
+          " "
+        ],
+        "applesound-table17:500:1": [
+          ""
+        ],
+        "applesound-table17:70:1": [
+          " "
+        ],
+        "applesound-table17:80:1": [
+          " "
+        ],
+        "applesound-table17:90:1": [
+          " "
+        ]
+      },
+      "applesound-table18": {
+        "applesound-table18:500:1": [
+          ""
+        ],
+        "applesound-table18:510:1": [
+          " "
+        ]
+      },
+      "applesound-table19": {
+        "applesound-table19:10:1": [
+          "",
+          ""
+        ]
+      },
+      "applesound-table2-assembly": {
+        "format": "txt",
+        "joins": []
+      },
+      "applesound-table3-assembly": {
+        "format": "txt",
+        "joins": []
+      },
+      "applesound-table4-assembly": {
+        "format": "txt",
+        "joins": []
+      },
+      "applesound-table5-assembly": {
+        "format": "txt",
+        "joins": []
+      },
+      "applesound-table6": {},
+      "applesound-table7": {
+        "applesound-table7:20:1": [
+          " "
+        ],
+        "applesound-table7:70:1": [
+          ""
+        ],
+        "applesound-table7:90:1": [
+          "",
+          ""
+        ]
+      },
+      "applesound-table8": {},
+      "applesound-table9": {}
+    },
     "0004": {
       "spc1000-sound-test": {}
     },
