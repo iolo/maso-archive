@@ -20,6 +20,14 @@ class PDFLogicalLines(unittest.TestCase):
                                  [f'{number:04}' for number in range(step, last + 1, step)])
             self.assertEqual((root / '0002/speech-list-command.txt').read_text(), 'LIST\n')
             self.assertIn('0363     NEWSP:\n0364     END START', (root / '0003/phoneme-main.txt').read_text())
+            phone = root / '0013'
+            self.assertEqual((phone / 'address-book-prompt.txt').read_bytes(), b'U\n]LIST\n\n')
+            maker = (phone / 'file-maker.bas').read_text()
+            self.assertIn('SP$ = SP$ + "\n": NEXT', maker)
+            book = (phone / 'address-book.bas').read_text()
+            self.assertIn('1000 REM * INITIAL VALUE *\n\n1010 ', book)
+            self.assertIn('TKGKDDMF RLDLQGKDU WNTLQTLDH.', book)
+            self.assertIn('PRINT WR$;"0": PRINT LF$\n', book)
             race = root / '0012'
             game = (race / 'race-basic.bas').read_text().splitlines()
             for numbers, filename in [({1070, 1080}, 'race-scroll.txt'), ({1120}, 'race-attributes.txt')]:
