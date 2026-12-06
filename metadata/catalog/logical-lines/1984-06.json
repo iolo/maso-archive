@@ -285,6 +285,226 @@
         "joins": []
       }
     },
+    "0012": {
+      "inline-in": {
+        "format": "asm",
+        "joins": []
+      },
+      "inline-ld1": {
+        "format": "asm",
+        "joins": []
+      },
+      "inline-ld2": {
+        "format": "asm",
+        "joins": []
+      },
+      "race-attributes": {
+        "format": "txt",
+        "joins": []
+      },
+      "race-basic": {
+        "race-basic:1000:1": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "race-basic:1010:1": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "race-basic:1020:1": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "race-basic:1030:1": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "race-basic:1040:1": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "race-basic:1050:1": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "race-basic:1060:1": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "race-basic:1070:1": [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "race-basic:1120:1": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "race-basic:240:1": [
+          "",
+          ""
+        ],
+        "race-basic:250:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The quoted display wraps across blank character cells. The scan does not fix the trailing padding on the first row."
+          }
+        ],
+        "race-basic:270:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The quoted display wraps across blank character cells. The scan does not fix the trailing padding on the first row."
+          }
+        ],
+        "race-basic:280:1": [
+          "",
+          ""
+        ],
+        "race-basic:300:1": [
+          " "
+        ],
+        "race-basic:320:1": [
+          ""
+        ],
+        "race-basic:340:1": [
+          ""
+        ],
+        "race-basic:350:1": [
+          ""
+        ],
+        "race-basic:360:1": [
+          "",
+          ""
+        ],
+        "race-basic:480:1": [
+          ""
+        ],
+        "race-basic:490:1": [
+          ""
+        ],
+        "race-basic:510:1": [
+          ""
+        ],
+        "race-basic:520:1": [
+          ""
+        ],
+        "race-basic:540:1": [
+          ""
+        ],
+        "race-basic:550:1": [
+          ""
+        ],
+        "race-basic:560:1": [
+          ""
+        ],
+        "race-basic:570:1": [
+          {
+            "decision": "Keep",
+            "reason": "Printed blank row."
+          }
+        ],
+        "race-basic:580:1": [
+          {
+            "decision": "Keep",
+            "reason": "Printed blank row."
+          }
+        ],
+        "race-basic:620:1": [
+          "",
+          ""
+        ],
+        "race-basic:790:1": [
+          "",
+          ""
+        ],
+        "race-basic:810:1": [
+          "",
+          ""
+        ],
+        "race-basic:830:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The quoted display wraps across blank character cells. The scan does not fix the trailing padding on the first row."
+          }
+        ],
+        "race-basic:840:1": [
+          ""
+        ],
+        "race-basic:850:1": [
+          ""
+        ],
+        "race-basic:860:1": [
+          ""
+        ],
+        "race-basic:880:1": [
+          ""
+        ],
+        "race-basic:900:1": [
+          ""
+        ],
+        "race-basic:910:1": [
+          ""
+        ],
+        "race-basic:930:1": [
+          ""
+        ],
+        "race-basic:940:1": [
+          ""
+        ],
+        "race-basic:950:1": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "race-basic:960:1": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "race-basic:970:1": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "race-basic:980:1": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "race-basic:990:1": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "race-scroll": {
+        "format": "txt",
+        "joins": []
+      }
+    },
     "0016": {
       "exchange-inline1": {
         "format": "asm",

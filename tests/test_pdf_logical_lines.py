@@ -1,4 +1,5 @@
 """The May PDF exports preserve every source row and join only reviewed boundaries."""
+import re
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
@@ -19,6 +20,14 @@ class PDFLogicalLines(unittest.TestCase):
                                  [f'{number:04}' for number in range(step, last + 1, step)])
             self.assertEqual((root / '0002/speech-list-command.txt').read_text(), 'LIST\n')
             self.assertIn('0363     NEWSP:\n0364     END START', (root / '0003/phoneme-main.txt').read_text())
+            race = root / '0012'
+            game = (race / 'race-basic.bas').read_text().splitlines()
+            for numbers, filename in [({1070, 1080}, 'race-scroll.txt'), ({1120}, 'race-attributes.txt')]:
+                source = ' '.join(row for row in game if row.partition(' ')[0] in {str(n) for n in numbers})
+                data = bytes(int(token, 16) for token in re.findall(r'&h([0-9a-f]+)', source))
+                listing = (race / filename).read_text()
+                machine = bytes.fromhex(''.join(re.findall(r'^[A-F0-9]{4}\s+([0-9A-F]+)\s', listing, re.M)))
+                self.assertEqual(data, machine + bytes([0]))
             heat = (root / '0021/heat-and-work.bas').read_text()
             self.assertTrue(heat.startswith('10  REM\n'))
             self.assertIn('33,19: RETURN\n\n8100 POKE', heat)
