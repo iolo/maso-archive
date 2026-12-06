@@ -480,6 +480,538 @@
         ]
       }
     },
+    "0013": {
+      "english-list2": {
+        "english-list2:10000:1": [
+          " ",
+          ""
+        ],
+        "english-list2:10010:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The boundary touches a transcribed display fragment or closing quote with unresolved spacing."
+          },
+          {
+            "decision": "Uncertain",
+            "reason": "The boundary touches a transcribed display fragment or closing quote with unresolved spacing."
+          }
+        ],
+        "english-list2:10020:1": [
+          "",
+          ""
+        ],
+        "english-list2:10030:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The boundary touches a transcribed display fragment or closing quote with unresolved spacing."
+          },
+          {
+            "decision": "Uncertain",
+            "reason": "The boundary touches a transcribed display fragment or closing quote with unresolved spacing."
+          }
+        ],
+        "english-list2:10040:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The boundary touches a transcribed display fragment or closing quote with unresolved spacing."
+          }
+        ],
+        "english-list2:10:1": [
+          "",
+          "",
+          ""
+        ],
+        "english-list2:110:1": [
+          "",
+          " "
+        ],
+        "english-list2:11:1": [
+          " "
+        ],
+        "english-list2:12:1": [
+          " "
+        ],
+        "english-list2:130:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The boundary touches a transcribed display fragment or closing quote with unresolved spacing."
+          },
+          {
+            "decision": "Uncertain",
+            "reason": "The boundary touches a transcribed display fragment or closing quote with unresolved spacing."
+          }
+        ],
+        "english-list2:13:1": [
+          " ",
+          " ",
+          " "
+        ],
+        "english-list2:15:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The boundary touches a transcribed display fragment or closing quote with unresolved spacing."
+          }
+        ],
+        "english-list2:16:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The boundary touches a transcribed display fragment or closing quote with unresolved spacing."
+          }
+        ],
+        "english-list2:175:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The boundary touches a transcribed display fragment or closing quote with unresolved spacing."
+          }
+        ],
+        "english-list2:17:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The boundary touches a transcribed display fragment or closing quote with unresolved spacing."
+          },
+          " ",
+          " ",
+          {
+            "decision": "Uncertain",
+            "reason": "The boundary touches a transcribed display fragment or closing quote with unresolved spacing."
+          }
+        ],
+        "english-list2:18:1": [
+          ""
+        ],
+        "english-list2:1900:1": [
+          " "
+        ],
+        "english-list2:197:1": [
+          " ",
+          " "
+        ],
+        "english-list2:198:1": [
+          " ",
+          " ",
+          " "
+        ],
+        "english-list2:199:1": [
+          ""
+        ],
+        "english-list2:19:1": [
+          " "
+        ],
+        "english-list2:2000:1": [
+          " "
+        ],
+        "english-list2:200:1": [
+          " "
+        ],
+        "english-list2:2020:1": [
+          " "
+        ],
+        "english-list2:2030:1": [
+          " "
+        ],
+        "english-list2:2040:1": [
+          " "
+        ],
+        "english-list2:2050:1": [
+          " "
+        ],
+        "english-list2:2051:1": [
+          " ",
+          " "
+        ],
+        "english-list2:2052:1": [
+          " ",
+          ""
+        ],
+        "english-list2:2053:1": [
+          ""
+        ],
+        "english-list2:2054:1": [
+          " "
+        ],
+        "english-list2:2070:1": [
+          " "
+        ],
+        "english-list2:2090:1": [
+          " ",
+          ""
+        ],
+        "english-list2:20:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The boundary touches a transcribed display fragment or closing quote with unresolved spacing."
+          }
+        ],
+        "english-list2:2100:1": [
+          " "
+        ],
+        "english-list2:210:1": [
+          "",
+          " "
+        ],
+        "english-list2:2110:1": [
+          " "
+        ],
+        "english-list2:2120:1": [
+          ""
+        ],
+        "english-list2:2130:1": [
+          " "
+        ],
+        "english-list2:21:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The boundary touches a transcribed display fragment or closing quote with unresolved spacing."
+          }
+        ],
+        "english-list2:2210:1": [
+          " ",
+          ""
+        ],
+        "english-list2:2220:1": [
+          " "
+        ],
+        "english-list2:222:1": [
+          ""
+        ],
+        "english-list2:2240:1": [
+          "",
+          " "
+        ],
+        "english-list2:2250:1": [
+          " "
+        ],
+        "english-list2:225:1": [
+          " "
+        ],
+        "english-list2:2260:1": [
+          ""
+        ],
+        "english-list2:2270:1": [
+          " "
+        ],
+        "english-list2:2280:1": [
+          " "
+        ],
+        "english-list2:2290:1": [
+          ""
+        ],
+        "english-list2:2300:1": [
+          "",
+          " "
+        ],
+        "english-list2:230:1": [
+          " "
+        ],
+        "english-list2:235:1": [
+          " "
+        ],
+        "english-list2:240:1": [
+          " "
+        ],
+        "english-list2:245:1": [
+          " "
+        ],
+        "english-list2:250:1": [
+          " "
+        ],
+        "english-list2:255:1": [
+          " "
+        ],
+        "english-list2:260:1": [
+          " "
+        ],
+        "english-list2:265:1": [
+          " "
+        ],
+        "english-list2:275:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The boundary touches a transcribed display fragment or closing quote with unresolved spacing."
+          }
+        ],
+        "english-list2:276:1": [
+          " "
+        ],
+        "english-list2:281:1": [
+          ""
+        ],
+        "english-list2:283:1": [
+          "",
+          " "
+        ],
+        "english-list2:3010:1": [
+          " "
+        ],
+        "english-list2:3020:1": [
+          " ",
+          ""
+        ],
+        "english-list2:3030:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The boundary touches a transcribed display fragment or closing quote with unresolved spacing."
+          },
+          {
+            "decision": "Uncertain",
+            "reason": "The boundary touches a transcribed display fragment or closing quote with unresolved spacing."
+          }
+        ],
+        "english-list2:30:1": [
+          "",
+          {
+            "decision": "Uncertain",
+            "reason": "The boundary touches a transcribed display fragment or closing quote with unresolved spacing."
+          }
+        ],
+        "english-list2:31:1": [
+          " ",
+          " "
+        ],
+        "english-list2:32:1": [
+          " ",
+          " ",
+          " "
+        ],
+        "english-list2:363:1": [
+          " "
+        ],
+        "english-list2:365:1": [
+          " ",
+          " "
+        ],
+        "english-list2:370:1": [
+          ""
+        ],
+        "english-list2:373:1": [
+          " ",
+          " "
+        ],
+        "english-list2:375:1": [
+          " "
+        ],
+        "english-list2:37:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The boundary touches a transcribed display fragment or closing quote with unresolved spacing."
+          },
+          {
+            "decision": "Uncertain",
+            "reason": "The boundary touches a transcribed display fragment or closing quote with unresolved spacing."
+          }
+        ],
+        "english-list2:380:1": [
+          " ",
+          " "
+        ],
+        "english-list2:383:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The boundary touches a transcribed display fragment or closing quote with unresolved spacing."
+          }
+        ],
+        "english-list2:385:1": [
+          " ",
+          " "
+        ],
+        "english-list2:388:1": [
+          " "
+        ],
+        "english-list2:40005:1": [
+          " ",
+          {
+            "decision": "Uncertain",
+            "reason": "The boundary touches a transcribed display fragment or closing quote with unresolved spacing."
+          }
+        ],
+        "english-list2:400:1": [
+          " "
+        ],
+        "english-list2:402:1": [
+          ""
+        ],
+        "english-list2:405:1": [
+          " "
+        ],
+        "english-list2:40:1": [
+          " ",
+          " ",
+          " ",
+          " ",
+          " ",
+          " "
+        ],
+        "english-list2:410:1": [
+          " "
+        ],
+        "english-list2:415:1": [
+          " "
+        ],
+        "english-list2:425:1": [
+          ""
+        ],
+        "english-list2:432:1": [
+          ""
+        ],
+        "english-list2:44:1": [
+          " "
+        ],
+        "english-list2:47:1": [
+          " "
+        ],
+        "english-list2:5005:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The boundary touches a transcribed display fragment or closing quote with unresolved spacing."
+          }
+        ],
+        "english-list2:5010:1": [
+          " ",
+          " "
+        ],
+        "english-list2:5020:1": [
+          " ",
+          " ",
+          " "
+        ],
+        "english-list2:5030:1": [
+          ""
+        ],
+        "english-list2:5040:1": [
+          " "
+        ],
+        "english-list2:5060:1": [
+          " ",
+          " "
+        ],
+        "english-list2:5070:1": [
+          ""
+        ],
+        "english-list2:5080:1": [
+          ""
+        ],
+        "english-list2:5090:1": [
+          ""
+        ],
+        "english-list2:50:1": [
+          " ",
+          {
+            "decision": "Uncertain",
+            "reason": "The boundary touches a transcribed display fragment or closing quote with unresolved spacing."
+          }
+        ],
+        "english-list2:5100:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The boundary touches a transcribed display fragment or closing quote with unresolved spacing."
+          }
+        ],
+        "english-list2:5120:1": [
+          " "
+        ],
+        "english-list2:60:1": [
+          " "
+        ],
+        "english-list2:680:1": [
+          " ",
+          " ",
+          " "
+        ],
+        "english-list2:690:1": [
+          " ",
+          ""
+        ],
+        "english-list2:6:1": [
+          " "
+        ],
+        "english-list2:700:1": [
+          " ",
+          {
+            "decision": "Uncertain",
+            "reason": "The boundary touches a transcribed display fragment or closing quote with unresolved spacing."
+          }
+        ],
+        "english-list2:705:1": [
+          ""
+        ],
+        "english-list2:723:1": [
+          ""
+        ],
+        "english-list2:725:1": [
+          " ",
+          ""
+        ],
+        "english-list2:770:1": [
+          " "
+        ],
+        "english-list2:780:1": [
+          ""
+        ],
+        "english-list2:810:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The boundary touches a transcribed display fragment or closing quote with unresolved spacing."
+          }
+        ],
+        "english-list2:820:1": [
+          ""
+        ],
+        "english-list2:825:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The boundary touches a transcribed display fragment or closing quote with unresolved spacing."
+          },
+          {
+            "decision": "Uncertain",
+            "reason": "The boundary touches a transcribed display fragment or closing quote with unresolved spacing."
+          }
+        ],
+        "english-list2:830:1": [
+          ""
+        ],
+        "english-list2:850:1": [
+          ""
+        ],
+        "english-list2:880:1": [
+          ""
+        ]
+      },
+      "example-197": {
+        "example-197:197:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ]
+      },
+      "example-300": {
+        "example-300:300:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          },
+          {
+            "decision": "Uncertain",
+            "reason": "The boundary touches a transcribed display fragment or closing quote with unresolved spacing."
+          }
+        ]
+      },
+      "example-650": {
+        "example-650:650:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The boundary touches a transcribed display fragment or closing quote with unresolved spacing."
+          }
+        ]
+      }
+    },
     "0014": {
       "cpm-91-datack-command": {
         "format": "txt",

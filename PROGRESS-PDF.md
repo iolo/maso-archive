@@ -2,6 +2,8 @@
 
 ## August 1984 logical listings · 2026-12-07
 
+The seventeenth August batch covers the three introductory examples and the second full listing in 영어 교육용 시스템 (0013). The restored line 197 matches its standalone example exactly, including both SPC calls. Line 680 supplies the intact spelling 마스타 for the split word in example 300. Boundaries at unresolved bitmap fragments remain marked. The first and third full listings await review. August now has **274 exports and 3,738 logical lines**. Execution remains unverified.
+
 The sixteenth August batch restores all four groups in 베이직 코맨드 에디터 (0029), with a separate ]LIST command transcript. The reconstructed DATA on line 150 matches all 46 loaded machine-code bytes in the assembly listing starting at $0300. The loader’s DOS command reads BLOAD APBASIC,A$D000. Three prompt boundaries retain uncertain padding. August now has **270 exports and 3,535 logical lines**. Execution remains unverified.
 
 The fifteenth August batch restores all four listings in article 0023. All four reconstruct the same OPTION-A setting on line 15000. Split READ and WRITE command text in listing 1 is joined, while three boundaries in display strings retain uncertain spacing. Original blank rows remain accessible in the exports. August now has **265 exports and 3,384 logical lines**. Execution remains unverified.
