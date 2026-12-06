@@ -12,6 +12,12 @@ class PDFLogicalLines(unittest.TestCase):
         with TemporaryDirectory() as folder:
             root = Path(folder)
             counts = export(plan, root)
+            maze = (root / '0006/maze-main.bas').read_text()
+            self.assertEqual(counts['0006/maze-main'], 106)
+            self.assertEqual(len(maze.splitlines()), 111)
+            self.assertIn('CHR$ (3) THEN 2600\n', maze)
+            self.assertIn('HLIN 0,39 A\n39: VLIN', maze)
+            self.assertIn('DI = DI + 1: IF DI > 4 THEN DI = 1\n', maze)
             sprite = (root / '0007/sprite-example.bas').read_text().splitlines()
             self.assertEqual(sprite[-3], '80 SPRITE(1)=A$(1)+A$(2)+A$(3)+A$(4)')
             self.assertTrue(sprite[-2].endswith('18, 20, 40, 40, 80, 80, 80,'))

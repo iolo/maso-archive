@@ -1,5 +1,201 @@
 {
   "articles": {
+    "0006": {
+      "maze-main": {
+        "maze-main:1020:1": [
+          " "
+        ],
+        "maze-main:1030:1": [
+          " ",
+          " ",
+          " ",
+          "",
+          " "
+        ],
+        "maze-main:1040:1": [
+          " ",
+          " ",
+          " ",
+          "",
+          ""
+        ],
+        "maze-main:1050:1": [
+          "",
+          {
+            "decision": "Uncertain",
+            "reason": "The string positions a direction or instruction on screen. The paper break does not establish the full padding."
+          }
+        ],
+        "maze-main:1051:1": [
+          ""
+        ],
+        "maze-main:1052:1": [
+          ""
+        ],
+        "maze-main:1053:1": [
+          ""
+        ],
+        "maze-main:1054:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The string positions a direction or instruction on screen. The paper break does not establish the full padding."
+          }
+        ],
+        "maze-main:1055:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The string positions a direction or instruction on screen. The paper break does not establish the full padding."
+          }
+        ],
+        "maze-main:1056:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The string positions a direction or instruction on screen. The paper break does not establish the full padding."
+          }
+        ],
+        "maze-main:1060:1": [
+          ""
+        ],
+        "maze-main:2010:1": [
+          "",
+          {
+            "decision": "Uncertain",
+            "reason": "The print ends in A before 39. The other HLIN uses AT, but the missing letter cannot be supplied as a wrap correction."
+          },
+          "",
+          " "
+        ],
+        "maze-main:2012:1": [
+          " "
+        ],
+        "maze-main:2015:1": [
+          " ",
+          " ",
+          "",
+          ""
+        ],
+        "maze-main:2017:1": [
+          " ",
+          " ",
+          "",
+          ""
+        ],
+        "maze-main:2019:1": [
+          "",
+          "",
+          ""
+        ],
+        "maze-main:2056:1": [
+          ""
+        ],
+        "maze-main:2060:1": [
+          ""
+        ],
+        "maze-main:2610:1": [
+          "",
+          " ",
+          ""
+        ],
+        "maze-main:2752:1": [
+          " "
+        ],
+        "maze-main:2754:1": [
+          ""
+        ],
+        "maze-main:2762:1": [
+          " "
+        ],
+        "maze-main:2764:1": [
+          ""
+        ],
+        "maze-main:2772:1": [
+          " "
+        ],
+        "maze-main:2774:1": [
+          ""
+        ],
+        "maze-main:2782:1": [
+          " "
+        ],
+        "maze-main:2784:1": [
+          ""
+        ],
+        "maze-main:2790:1": [
+          " "
+        ],
+        "maze-main:2792:1": [
+          "",
+          " "
+        ],
+        "maze-main:3005:1": [
+          "",
+          " "
+        ],
+        "maze-main:3010:1": [
+          " "
+        ],
+        "maze-main:3015:1": [
+          " "
+        ],
+        "maze-main:3030:1": [
+          " "
+        ],
+        "maze-main:3035:1": [
+          " "
+        ],
+        "maze-main:3040:1": [
+          " ",
+          " ",
+          ""
+        ],
+        "maze-main:3045:1": [
+          " "
+        ],
+        "maze-main:3050:1": [
+          " "
+        ],
+        "maze-main:3055:1": [
+          " "
+        ],
+        "maze-main:3060:1": [
+          " "
+        ],
+        "maze-main:3065:1": [
+          " "
+        ],
+        "maze-main:3100:1": [
+          " ",
+          "",
+          " ",
+          " "
+        ],
+        "maze-main:3110:1": [
+          ""
+        ],
+        "maze-main:4010:1": [
+          "",
+          " ",
+          "",
+          " ",
+          " ",
+          " "
+        ],
+        "maze-main:4025:1": [
+          " ",
+          ""
+        ],
+        "maze-main:4030:1": [
+          " ",
+          "",
+          ""
+        ],
+        "maze-main:4040:1": [
+          "",
+          " ",
+          ""
+        ]
+      }
+    },
     "0007": {
       "space-main": {},
       "sprite-example": {
