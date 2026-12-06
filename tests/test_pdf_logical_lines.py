@@ -28,6 +28,14 @@ class PDFLogicalLines(unittest.TestCase):
             editor = (root / '0031/graphic-editor-basic.bas').read_text().splitlines()
             self.assertIn('&HCD,&HE1,&H7', editor[0])
             self.assertTrue(any(row.startswith('4095 ') and row.endswith('GOSUB300:GOTO4010') for row in editor))
+            clock = (root / '0005/clock-main.bas').read_text().splitlines()
+            self.assertEqual(len(clock), 194)
+            self.assertTrue(any(s.startswith('970 ') and s.endswith('GOTO1090') for s in clock))
+            self.assertEqual([s.partition('PRINT')[2].strip() for s in clock if s.startswith(('570 ', '1720 '))],
+                             ['"O.K???"', '"O.K???"'])
+            tape = (root / '0009/listing2.bas').read_text()
+            self.assertIn('Do you want this program to be run again?', tape)
+            self.assertIn('&H4c,&H4f:', (root / '0009/listing8.bas').read_text())
             numbers = root / '0011'
             self.assertEqual((numbers / 'korean-prompt.txt').read_text(), ') 보기\n')
             korean = (numbers / 'numbers-korean.bas').read_text()
