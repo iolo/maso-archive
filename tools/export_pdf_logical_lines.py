@@ -58,6 +58,20 @@ def project(data, corrections, group, joins):
     return '\n'.join(output) + '\n'
 
 
+def project_unnumbered(data, corrections, group, spec):
+    rows = [r for r in corrections['listing_line_index'] if r['listing_id'] == group]
+    if not rows or any(r['row_kind'] != 'unnumbered' for r in rows):
+        raise ValueError(f'Unexpected unnumbered group: {group}')
+    parts = [data[r['utf8_byte_start']:r['utf8_byte_end_exclusive']].decode() for r in rows]
+    text = ''.join(parts)
+    for join in spec['joins']:
+        old = join['match']
+        if old.count('\n') != 1 or text.count(old) != 1 or '\n' in join['replacement']:
+            raise ValueError(f'Unnumbered join evidence changed: {group}')
+        text = text.replace(old, join['replacement'])
+    return text
+
+
 def export(plan, output):
     volume = ROOT / 'archive/pdf' / plan['volume']
     pin = read(volume / 'reference/storage.json')['recipe']
@@ -76,11 +90,18 @@ def export(plan, output):
         if hashlib.sha256(data).hexdigest() != download['sha256']:
             raise ValueError(f'Code blocks differ from the reference download: {key}')
         for group, joins in groups.items():
-            text = project(data, corrections, group, joins)
-            path = output / key / (group + '.bas')
+            if 'format' in joins:
+                extension = joins['format']
+                text = project_unnumbered(data, corrections, group, joins)
+                count = len(text.splitlines())
+            else:
+                extension = 'bas'
+                text = project(data, corrections, group, joins)
+                count = sum(line['listing_id'] == group for line in corrections['logical_listing_line_index'])
+            path = output / key / f'{group}.{extension}'
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_bytes(text.encode())
-            counts[group] = sum(line['listing_id'] == group for line in corrections['logical_listing_line_index'])
+            counts[f'{key}/{group}'] = count
     return counts
 
 

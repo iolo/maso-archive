@@ -1,5 +1,17 @@
 {
   "articles": {
+    "0002": {
+      "factorial-example": {
+        "format": "lisp",
+        "joins": [
+          {
+            "match": "(FA-\nCTORIAL",
+            "reason": "The column break divides the recursive call to the function named in DEFUN.",
+            "replacement": "(FACTORIAL"
+          }
+        ]
+      }
+    },
     "0005": {
       "truth-basic": {}
     },
@@ -459,6 +471,100 @@
         ]
       }
     },
+    "0020": {
+      "listing-1": {
+        "listing-1:220:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "listing-1:402:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "listing-1:430:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ]
+      },
+      "listing-2": {
+        "listing-2:220:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "listing-2:402:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "listing-2:430:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ]
+      },
+      "listing-3": {
+        "listing-3:220:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "listing-3:402:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "listing-3:430:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ]
+      },
+      "listing-4": {
+        "listing-4:220:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "listing-4:402:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "listing-4:430:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ]
+      }
+    },
     "0023": {
       "accounting-program": {}
     },
@@ -473,6 +579,10 @@
       "adult-q15-program": {},
       "adult-q19-program": {},
       "adult-q20-program": {},
+      "adult-q21-stack-pseudocode": {
+        "format": "txt",
+        "joins": []
+      },
       "adult-q31-program": {},
       "adult-q32-program": {
         "adult-q32-program:40:1": [
