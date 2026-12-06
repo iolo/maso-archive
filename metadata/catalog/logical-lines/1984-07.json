@@ -2832,6 +2832,483 @@
         "joins": []
       }
     },
+    "0032": {
+      "table-tennis-basic": {
+        "table-tennis-basic:10000:1": [
+          ""
+        ],
+        "table-tennis-basic:1000:1": [
+          ""
+        ],
+        "table-tennis-basic:10010:1": [
+          ""
+        ],
+        "table-tennis-basic:10020:1": [
+          ""
+        ],
+        "table-tennis-basic:10030:1": [
+          ""
+        ],
+        "table-tennis-basic:10040:1": [
+          ""
+        ],
+        "table-tennis-basic:10050:1": [
+          ""
+        ],
+        "table-tennis-basic:10060:1": [
+          ""
+        ],
+        "table-tennis-basic:10070:1": [
+          ""
+        ],
+        "table-tennis-basic:10080:1": [
+          ""
+        ],
+        "table-tennis-basic:10090:1": [
+          ""
+        ],
+        "table-tennis-basic:100:1": [
+          ""
+        ],
+        "table-tennis-basic:10100:1": [
+          ""
+        ],
+        "table-tennis-basic:1010:1": [
+          ""
+        ],
+        "table-tennis-basic:10110:1": [
+          ""
+        ],
+        "table-tennis-basic:10120:1": [
+          ""
+        ],
+        "table-tennis-basic:10130:1": [
+          ""
+        ],
+        "table-tennis-basic:10140:1": [
+          ""
+        ],
+        "table-tennis-basic:10150:1": [
+          ""
+        ],
+        "table-tennis-basic:10160:1": [
+          ""
+        ],
+        "table-tennis-basic:10170:1": [
+          ""
+        ],
+        "table-tennis-basic:10180:1": [
+          ""
+        ],
+        "table-tennis-basic:10190:1": [
+          ""
+        ],
+        "table-tennis-basic:10200:1": [
+          ""
+        ],
+        "table-tennis-basic:1020:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display-frame fragments are represented by glyph markers. Their boundary spacing is unresolved."
+          }
+        ],
+        "table-tennis-basic:10210:1": [
+          ""
+        ],
+        "table-tennis-basic:10220:1": [
+          ""
+        ],
+        "table-tennis-basic:10230:1": [
+          ""
+        ],
+        "table-tennis-basic:10240:1": [
+          ""
+        ],
+        "table-tennis-basic:10250:1": [
+          ""
+        ],
+        "table-tennis-basic:10260:1": [
+          ""
+        ],
+        "table-tennis-basic:10270:1": [
+          ""
+        ],
+        "table-tennis-basic:10280:1": [
+          ""
+        ],
+        "table-tennis-basic:10290:1": [
+          ""
+        ],
+        "table-tennis-basic:10300:1": [
+          ""
+        ],
+        "table-tennis-basic:1030:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display-frame fragments are represented by glyph markers. Their boundary spacing is unresolved."
+          }
+        ],
+        "table-tennis-basic:10310:1": [
+          ""
+        ],
+        "table-tennis-basic:10320:1": [
+          ""
+        ],
+        "table-tennis-basic:10330:1": [
+          ""
+        ],
+        "table-tennis-basic:10340:1": [
+          ""
+        ],
+        "table-tennis-basic:10350:1": [
+          ""
+        ],
+        "table-tennis-basic:10360:1": [
+          ""
+        ],
+        "table-tennis-basic:10370:1": [
+          ""
+        ],
+        "table-tennis-basic:10380:1": [
+          ""
+        ],
+        "table-tennis-basic:1040:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display-frame fragments are represented by glyph markers. Their boundary spacing is unresolved."
+          }
+        ],
+        "table-tennis-basic:1050:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display-frame fragments are represented by glyph markers. Their boundary spacing is unresolved."
+          }
+        ],
+        "table-tennis-basic:1060:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display-frame fragments are represented by glyph markers. Their boundary spacing is unresolved."
+          }
+        ],
+        "table-tennis-basic:1070:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display-frame fragments are represented by glyph markers. Their boundary spacing is unresolved."
+          }
+        ],
+        "table-tennis-basic:1080:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display-frame fragments are represented by glyph markers. Their boundary spacing is unresolved."
+          }
+        ],
+        "table-tennis-basic:1090:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display-frame fragments are represented by glyph markers. Their boundary spacing is unresolved."
+          }
+        ],
+        "table-tennis-basic:10:1": [
+          ""
+        ],
+        "table-tennis-basic:1100:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display-frame fragments are represented by glyph markers. Their boundary spacing is unresolved."
+          }
+        ],
+        "table-tennis-basic:1110:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display-frame fragments are represented by glyph markers. Their boundary spacing is unresolved."
+          }
+        ],
+        "table-tennis-basic:1120:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display-frame fragments are represented by glyph markers. Their boundary spacing is unresolved."
+          }
+        ],
+        "table-tennis-basic:1130:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display-frame fragments are represented by glyph markers. Their boundary spacing is unresolved."
+          }
+        ],
+        "table-tennis-basic:1150:1": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "table-tennis-basic:1160:1": [
+          ""
+        ],
+        "table-tennis-basic:1170:1": [
+          "",
+          "",
+          ""
+        ],
+        "table-tennis-basic:1180:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display-frame fragments are represented by glyph markers. Their boundary spacing is unresolved."
+          }
+        ],
+        "table-tennis-basic:1190:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display-frame fragments are represented by glyph markers. Their boundary spacing is unresolved."
+          }
+        ],
+        "table-tennis-basic:1200:1": [
+          ""
+        ],
+        "table-tennis-basic:120:1": [
+          ""
+        ],
+        "table-tennis-basic:1210:1": [
+          ""
+        ],
+        "table-tennis-basic:1220:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display-frame fragments are represented by glyph markers. Their boundary spacing is unresolved."
+          }
+        ],
+        "table-tennis-basic:1230:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display-frame fragments are represented by glyph markers. Their boundary spacing is unresolved."
+          }
+        ],
+        "table-tennis-basic:1240:1": [
+          ""
+        ],
+        "table-tennis-basic:130:1": [
+          ""
+        ],
+        "table-tennis-basic:140:1": [
+          "",
+          " ",
+          ""
+        ],
+        "table-tennis-basic:1500:1": [
+          "",
+          "",
+          ""
+        ],
+        "table-tennis-basic:2000:1": [
+          "",
+          ""
+        ],
+        "table-tennis-basic:20:1": [
+          "",
+          ""
+        ],
+        "table-tennis-basic:2500:1": [
+          ""
+        ],
+        "table-tennis-basic:3000:1": [
+          "",
+          ""
+        ],
+        "table-tennis-basic:3010:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display-frame fragments are represented by glyph markers. Their boundary spacing is unresolved."
+          },
+          {
+            "decision": "Uncertain",
+            "reason": "The display-frame fragments are represented by glyph markers. Their boundary spacing is unresolved."
+          },
+          "",
+          "",
+          ""
+        ],
+        "table-tennis-basic:3030:1": [
+          ""
+        ],
+        "table-tennis-basic:3040:1": [
+          "",
+          ""
+        ],
+        "table-tennis-basic:3500:1": [
+          ""
+        ],
+        "table-tennis-basic:4000:1": [
+          "",
+          "",
+          ""
+        ],
+        "table-tennis-basic:4500:1": [
+          ""
+        ],
+        "table-tennis-basic:4540:1": [
+          "",
+          ""
+        ],
+        "table-tennis-basic:5000:1": [
+          ""
+        ],
+        "table-tennis-basic:5510:1": [
+          ""
+        ],
+        "table-tennis-basic:5520:1": [
+          ""
+        ],
+        "table-tennis-basic:5530:1": [
+          ""
+        ],
+        "table-tennis-basic:5540:1": [
+          ""
+        ],
+        "table-tennis-basic:6000:1": [
+          ""
+        ],
+        "table-tennis-basic:6010:1": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "table-tennis-basic:6020:1": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "table-tennis-basic:6050:1": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "table-tennis-basic:6060:1": [
+          "",
+          "",
+          ""
+        ],
+        "table-tennis-basic:6070:1": [
+          "",
+          "",
+          ""
+        ],
+        "table-tennis-basic:6500:1": [
+          ""
+        ],
+        "table-tennis-basic:6510:1": [
+          "",
+          ""
+        ],
+        "table-tennis-basic:7010:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display-frame fragments are represented by glyph markers. Their boundary spacing is unresolved."
+          }
+        ],
+        "table-tennis-basic:7020:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display-frame fragments are represented by glyph markers. Their boundary spacing is unresolved."
+          }
+        ],
+        "table-tennis-basic:7030:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display-frame fragments are represented by glyph markers. Their boundary spacing is unresolved."
+          }
+        ],
+        "table-tennis-basic:7040:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display-frame fragments are represented by glyph markers. Their boundary spacing is unresolved."
+          }
+        ],
+        "table-tennis-basic:7050:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display-frame fragments are represented by glyph markers. Their boundary spacing is unresolved."
+          },
+          {
+            "decision": "Uncertain",
+            "reason": "The display-frame fragments are represented by glyph markers. Their boundary spacing is unresolved."
+          }
+        ],
+        "table-tennis-basic:7060:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display-frame fragments are represented by glyph markers. Their boundary spacing is unresolved."
+          }
+        ],
+        "table-tennis-basic:7070:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display-frame fragments are represented by glyph markers. Their boundary spacing is unresolved."
+          }
+        ],
+        "table-tennis-basic:7080:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display-frame fragments are represented by glyph markers. Their boundary spacing is unresolved."
+          }
+        ],
+        "table-tennis-basic:7090:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display-frame fragments are represented by glyph markers. Their boundary spacing is unresolved."
+          }
+        ],
+        "table-tennis-basic:7100:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display-frame fragments are represented by glyph markers. Their boundary spacing is unresolved."
+          }
+        ],
+        "table-tennis-basic:7110:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The display-frame fragments are represented by glyph markers. Their boundary spacing is unresolved."
+          }
+        ],
+        "table-tennis-basic:7120:1": [
+          ""
+        ],
+        "table-tennis-basic:7500:1": [
+          ""
+        ],
+        "table-tennis-basic:7510:1": [
+          "",
+          ""
+        ],
+        "table-tennis-basic:8000:1": [
+          "",
+          ""
+        ],
+        "table-tennis-basic:8010:1": [
+          ""
+        ],
+        "table-tennis-basic:9000:1": [
+          "",
+          "",
+          ""
+        ],
+        "table-tennis-basic:9100:1": [
+          ""
+        ],
+        "table-tennis-basic:9200:1": [
+          ""
+        ]
+      }
+    },
     "0041": {
       "qa-list-1": {},
       "qa-list-2": {},
