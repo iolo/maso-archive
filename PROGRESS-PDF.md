@@ -2,6 +2,8 @@
 
 ## August 1984 logical listings · 2026-12-07
 
+The eleventh August batch covers the five MSX BASIC examples in 수학을 통한 논리학습 (0010). In listing 2 the two indented, colon-prefixed rows continue the successful-division branch on line 1210. The three numbered DATA rows supply exactly the 29 primes from 2 through 109. Reversing the two joins reproduces all five archived listings. August now has **243 exports and 1,792 logical lines**. Execution remains unverified.
+
 The tenth August batch covers the ten listing groups in 기초 테크닉 코너 (0012). Both Apple programs reproduce the same welcome message after joining BASIC across the column break. The two copies of the generated POKE command on lines 40 and 80 also match. The ]LIST prompt and following blank row have a separate transcript. The closing quote on builder line 60 retains uncertain trailing padding. August now has **238 exports and 1,654 logical lines**. Execution remains unverified.
 
 The ninth August batch covers all twelve shape-table examples in article 0019. The ten decimal DATA bytes in table 1 match both hexadecimal monitor examples. Table 9 rejoins the scale value 10 and two occurrences of the speaker address -16336. The distinct loader address in table 1 and the period in table 4’s coordinate pair are retained as transcribed. August now has **227 exports and 1,543 logical lines**. Execution remains unverified.

@@ -1,5 +1,25 @@
 {
   "articles": {
+    "0010": {
+      "list1": {},
+      "list2": {
+        "list2:1210:1": [
+          {
+            "decision": "Join",
+            "indent": "                    ",
+            "separator": ""
+          },
+          {
+            "decision": "Join",
+            "indent": "                    ",
+            "separator": ""
+          }
+        ]
+      },
+      "list3": {},
+      "list4": {},
+      "swap-example": {}
+    },
     "0011": {
       "60-arithmetic": {
         "format": "logo",
