@@ -1,0 +1,65 @@
+{
+  "articles": {
+    "0004": {
+      "spc1000-sound-test": {}
+    },
+    "0013": {
+      "driving-msx-basic": {
+        "driving-msx-basic:430:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "driving-msx-basic:470:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          },
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ]
+      }
+    },
+    "0016": {
+      "crystal": {
+        "format": "logo",
+        "joins": []
+      },
+      "flag": {
+        "format": "logo",
+        "joins": []
+      },
+      "jengu": {
+        "format": "logo",
+        "joins": []
+      },
+      "pause-console": {
+        "format": "txt",
+        "joins": []
+      },
+      "pause-query": {
+        "format": "txt",
+        "joins": []
+      },
+      "rectangle": {
+        "format": "logo",
+        "joins": []
+      },
+      "shape": {
+        "format": "logo",
+        "joins": []
+      },
+      "throw": {
+        "format": "txt",
+        "joins": []
+      }
+    }
+  },
+  "volume": "1984-07"
+}

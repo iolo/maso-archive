@@ -1,5 +1,9 @@
 # PDF restoration progress
 
+## July 1984 logical listings · 2026-12-07
+
+The initial inventory found 116 declared listing groups and 1175 mapped code regions across 27 of the 36 restored articles. The first batch covers the SPC-1000 sound test (0004), MSX driving practice (0013), and five Logo procedures with three command or console examples (0016). The three joins in MSX lines 430 and 470 restore a subtraction and a two-part collision condition. All ten exports reproduce 134 logical lines from the pinned paper transcription. Execution remains unverified.
+
 ## June 1984 logical listings · 2026-12-07
 
 The June 1984 paper-derived logical-line pass is complete for the restored article maps. The final group, Clover & Diamond (article 0034), has 109 joins, four kept blank rows and 15 uncertain breaks inside display strings. Split DATA bytes and addresses are rejoined. Original physical rows remain available through the archived transcription and line index. All declared groups and mapped code regions are accounted for. The volunteer reading room passed clipboard and download-content checks for all **146 exports and 4,058 logical lines** at a 320-pixel viewport. Runtime behavior of Clover & Diamond remains unverified.
