@@ -2,6 +2,8 @@
 
 ## August 1984 logical listings · 2026-12-07
 
+The tenth August batch covers the ten listing groups in 기초 테크닉 코너 (0012). Both Apple programs reproduce the same welcome message after joining BASIC across the column break. The two copies of the generated POKE command on lines 40 and 80 also match. The ]LIST prompt and following blank row have a separate transcript. The closing quote on builder line 60 retains uncertain trailing padding. August now has **238 exports and 1,654 logical lines**. Execution remains unverified.
+
 The ninth August batch covers all twelve shape-table examples in article 0019. The ten decimal DATA bytes in table 1 match both hexadecimal monitor examples. Table 9 rejoins the scale value 10 and two occurrences of the speaker address -16336. The distinct loader address in table 1 and the period in table 4’s coordinate pair are retained as transcribed. August now has **227 exports and 1,543 logical lines**. Execution remains unverified.
 
 The eighth August batch covers all three CRTC examples in article 0030. Four overflow rows contain only the rest of the object bytes for the preceding DB directive. Rejoining those bytes in their original table column restores the 35 numbered assembly rows. Each byte in both 16-byte register tables agrees with its DB operand. The character dump retains its 29 address-only rows. August now has **215 exports and 1,408 logical lines**. Execution remains unverified.

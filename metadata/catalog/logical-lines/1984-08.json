@@ -168,6 +168,111 @@
         "joins": []
       }
     },
+    "0012": {
+      "execfile-builder": {
+        "execfile-builder:40:1": [
+          {
+            "decision": "Join",
+            "indent": "     ",
+            "separator": ""
+          }
+        ],
+        "execfile-builder:50:1": [
+          {
+            "decision": "Keep",
+            "reason": "Blank row between numbered statements."
+          }
+        ],
+        "execfile-builder:60:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The closing quote appears alone after the continuation margin. Trailing command-string padding cannot be established."
+          }
+        ],
+        "execfile-builder:80:1": [
+          {
+            "decision": "Join",
+            "indent": "     ",
+            "separator": ""
+          }
+        ]
+      },
+      "listing-one": {
+        "listing-one:130:1": [
+          {
+            "decision": "Keep",
+            "reason": "Blank row between numbered statements."
+          }
+        ],
+        "listing-one:250:1": [
+          {
+            "decision": "Join",
+            "indent": "     ",
+            "separator": ""
+          }
+        ]
+      },
+      "listing-two": {
+        "boundaries": {
+          "listing-two:130:1": [
+            {
+              "decision": "Keep",
+              "reason": "Blank row between numbered statements."
+            }
+          ],
+          "listing-two:200:1": [
+            {
+              "decision": "Join",
+              "indent": "     ",
+              "separator": " "
+            }
+          ],
+          "listing-two:250:1": [
+            {
+              "decision": "Join",
+              "indent": "     ",
+              "separator": ""
+            }
+          ]
+        },
+        "leading_companion": "listing-two-command"
+      },
+      "listing-two-command": {
+        "block": "listing-two",
+        "format": "txt",
+        "joins": [],
+        "rows": [
+          1,
+          2
+        ]
+      },
+      "loader-command": {
+        "loader-command:10:1": [
+          {
+            "decision": "Join",
+            "indent": "     ",
+            "separator": ""
+          }
+        ]
+      },
+      "monitor-input": {
+        "format": "txt",
+        "joins": []
+      },
+      "replacement-lines": {},
+      "spc-listing-one": {},
+      "spc-listing-two": {},
+      "square-demo": {},
+      "variant-listing": {
+        "variant-listing:130:1": [
+          {
+            "decision": "Join",
+            "indent": "     ",
+            "separator": " "
+          }
+        ]
+      }
+    },
     "0014": {
       "cpm-91-datack-command": {
         "format": "txt",
