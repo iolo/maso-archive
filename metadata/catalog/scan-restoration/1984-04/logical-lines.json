@@ -1,0 +1,851 @@
+{
+  "volume": "1984-04",
+  "articles": {
+    "0001": [],
+    "0003": [
+      {
+        "regions": [
+          "listing-a",
+          "listing-b",
+          "listing-c",
+          "listing-d"
+        ],
+        "format": "bas"
+      }
+    ],
+    "0004": [
+      {
+        "regions": [
+          "list-a",
+          "list-b",
+          "list-c"
+        ],
+        "format": "bas"
+      }
+    ],
+    "0005": [
+      {
+        "regions": [
+          "listing"
+        ],
+        "format": "bas"
+      }
+    ],
+    "0006": [
+      {
+        "regions": [
+          "listing"
+        ],
+        "format": "bas"
+      }
+    ],
+    "0007": [
+      {
+        "regions": [
+          "list-a",
+          "list-b",
+          "list-c"
+        ],
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "CONTROL THE MOVE-MENT OF A PADDLE",
+            "reason": "Line 1030 carries a hyphen across a physical wrap inside a quoted message. Preserve the existing visual reading."
+          }
+        ]
+      }
+    ],
+    "0008": [
+      {
+        "regions": [
+          "save"
+        ],
+        "format": "bas"
+      },
+      {
+        "regions": [
+          "load"
+        ],
+        "format": "bas"
+      },
+      {
+        "regions": [
+          "disasm-a",
+          "disasm-b"
+        ],
+        "format": "txt"
+      },
+      {
+        "regions": [
+          "listing"
+        ],
+        "format": "bas"
+      }
+    ],
+    "0009": [
+      {
+        "regions": [
+          "list-a",
+          "list-b"
+        ],
+        "format": "bas"
+      }
+    ],
+    "0010": [
+      {
+        "regions": [
+          "list-a",
+          "list-b",
+          "list-c"
+        ],
+        "format": "bas"
+      }
+    ],
+    "0011": [
+      {
+        "regions": [
+          "list-a",
+          "list-b"
+        ],
+        "format": "bas"
+      }
+    ],
+    "0012": [
+      {
+        "regions": [
+          "listing-a",
+          "p56-left",
+          "p56-right",
+          "p57-left",
+          "p57-right",
+          "p58-left",
+          "p58-right",
+          "p59-left",
+          "p59-right"
+        ],
+        "format": "bas",
+        "omit_rows": [
+          "OK",
+          "list1810-2860"
+        ]
+      }
+    ],
+    "0013": [
+      {
+        "regions": [
+          "music",
+          "program-b",
+          "program-c",
+          "data-end"
+        ],
+        "format": "bas"
+      }
+    ],
+    "0014": [
+      {
+        "regions": [
+          "listing-a",
+          "listing-b"
+        ],
+        "format": "bas"
+      }
+    ],
+    "0015": [
+      {
+        "regions": [
+          "list1-a",
+          "list1-b",
+          "list1-c",
+          "list1-d"
+        ],
+        "format": "bas"
+      },
+      {
+        "regions": [
+          "list2-a",
+          "p73-left",
+          "p73-right",
+          "p74-left",
+          "p74-right",
+          "p75-left",
+          "p75-right"
+        ],
+        "format": "bas"
+      }
+    ],
+    "0016": [
+      {
+        "regions": [
+          "p77-left",
+          "p77-right",
+          "p78-left",
+          "p78-right"
+        ],
+        "format": "bas"
+      }
+    ],
+    "0017": [],
+    "0019": [
+      {
+        "regions": [
+          "fig1"
+        ],
+        "format": "txt"
+      },
+      {
+        "regions": [
+          "fig2"
+        ],
+        "format": "txt"
+      },
+      {
+        "regions": [
+          "listing1"
+        ],
+        "format": "txt"
+      },
+      {
+        "regions": [
+          "listing2"
+        ],
+        "format": "txt"
+      },
+      {
+        "regions": [
+          "listing3"
+        ],
+        "format": "txt"
+      },
+      {
+        "regions": [
+          "listing4"
+        ],
+        "format": "txt"
+      },
+      {
+        "regions": [
+          "ascii-low"
+        ],
+        "format": "txt"
+      },
+      {
+        "regions": [
+          "ascii-high"
+        ],
+        "format": "txt"
+      }
+    ],
+    "0020": [
+      {
+        "regions": [
+          "speaker-example"
+        ],
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "30 A=PEEK(S)+PEEK(S)\n     PEEK(S)+PEEK(S)",
+            "reason": "The indented row repeats two PEEK terms. No connector is visible. Preserve both rows for review."
+          }
+        ]
+      },
+      {
+        "regions": [
+          "inverse-example"
+        ],
+        "format": "bas"
+      },
+      {
+        "regions": [
+          "string-example"
+        ],
+        "format": "bas"
+      },
+      {
+        "regions": [
+          "fn-example"
+        ],
+        "format": "bas"
+      },
+      {
+        "regions": [
+          "listing-left",
+          "listing-right"
+        ],
+        "format": "bas"
+      }
+    ],
+    "0021": [
+      {
+        "regions": [
+          "descending-list"
+        ],
+        "format": "bas",
+        "omit_rows": [
+          "]LIST",
+          "]RUN",
+          "10 9 8 7 6 5 4 3 2 1"
+        ]
+      },
+      {
+        "regions": [
+          "ascending-list"
+        ],
+        "format": "bas",
+        "omit_rows": [
+          "LIST",
+          "]RUN",
+          "1 2 3 4 5 6 7 8 9 10"
+        ]
+      },
+      {
+        "regions": [
+          "input"
+        ],
+        "format": "txt"
+      },
+      {
+        "regions": [
+          "output"
+        ],
+        "format": "txt"
+      },
+      {
+        "regions": [
+          "program"
+        ],
+        "format": "bas",
+        "omit_rows": [
+          "]LIST"
+        ]
+      }
+    ],
+    "0022": [
+      {
+        "regions": [
+          "poke1"
+        ],
+        "format": "txt"
+      },
+      {
+        "regions": [
+          "poke2"
+        ],
+        "format": "txt"
+      },
+      {
+        "regions": [
+          "monitor"
+        ],
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "A9 FF 85 D6\n       6C 58 9D",
+            "replacement": "A9 FF 85 D6 6C 58 9D",
+            "reason": "The indented bytes continue the same address record."
+          }
+        ]
+      }
+    ],
+    "0023": [
+      {
+        "regions": [
+          "list1"
+        ],
+        "format": "bas"
+      },
+      {
+        "regions": [
+          "list2"
+        ],
+        "format": "bas"
+      },
+      {
+        "regions": [
+          "list3"
+        ],
+        "format": "bas"
+      },
+      {
+        "regions": [
+          "list4"
+        ],
+        "format": "bas"
+      },
+      {
+        "regions": [
+          "list5"
+        ],
+        "format": "bas"
+      },
+      {
+        "regions": [
+          "list6"
+        ],
+        "format": "bas"
+      },
+      {
+        "regions": [
+          "list7"
+        ],
+        "format": "bas"
+      },
+      {
+        "regions": [
+          "list8"
+        ],
+        "format": "bas"
+      },
+      {
+        "regions": [
+          "list9"
+        ],
+        "format": "bas"
+      },
+      {
+        "regions": [
+          "list10"
+        ],
+        "format": "bas"
+      },
+      {
+        "regions": [
+          "apple-code"
+        ],
+        "format": "bas"
+      },
+      {
+        "regions": [
+          "other-code"
+        ],
+        "format": "bas"
+      }
+    ],
+    "0024": [
+      {
+        "regions": [
+          "list1a",
+          "list1b"
+        ],
+        "format": "bas"
+      },
+      {
+        "regions": [
+          "list2"
+        ],
+        "format": "bas"
+      },
+      {
+        "regions": [
+          "list3a",
+          "list3b",
+          "list3c"
+        ],
+        "format": "bas"
+      },
+      {
+        "regions": [
+          "list4a",
+          "list4b"
+        ],
+        "format": "bas"
+      }
+    ],
+    "0025": [
+      {
+        "regions": [
+          "stack-prog",
+          "push",
+          "pop"
+        ],
+        "format": "pas"
+      },
+      {
+        "regions": [
+          "postfix-a",
+          "postfix-b"
+        ],
+        "format": "pli",
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "SCAN: DO POSITION=1\n  BY 1 WHILE",
+            "replacement": "SCAN: DO POSITION=1 BY 1 WHILE",
+            "reason": "The PL/I loop header continues at the head of the next column on page 131. Its body begins after the semicolon."
+          }
+        ]
+      },
+      {
+        "regions": [
+          "q-prog"
+        ],
+        "format": "pas"
+      },
+      {
+        "regions": [
+          "cq-prog"
+        ],
+        "format": "pas"
+      }
+    ],
+    "0026": [
+      {
+        "regions": [
+          "pet-a",
+          "pet-b",
+          "pet-c"
+        ],
+        "format": "bas",
+        "omit_rows": [
+          "READY."
+        ]
+      },
+      {
+        "regions": [
+          "spc-a",
+          "spc-b"
+        ],
+        "format": "bas"
+      },
+      {
+        "regions": [
+          "apple-a",
+          "apple-b"
+        ],
+        "format": "bas"
+      }
+    ],
+    "0027": [
+      {
+        "regions": [
+          "asm-example"
+        ],
+        "format": "txt"
+      }
+    ],
+    "0029": [
+      {
+        "regions": [
+          "commands"
+        ],
+        "format": "txt"
+      }
+    ],
+    "0030": [
+      {
+        "regions": [
+          "menu"
+        ],
+        "format": "txt"
+      },
+      {
+        "regions": [
+          "listing-162",
+          "listing-163",
+          "listing-164",
+          "listing-165"
+        ],
+        "format": "bas"
+      }
+    ],
+    "0031": [
+      {
+        "regions": [
+          "basic-a",
+          "basic-b"
+        ],
+        "format": "bas"
+      }
+    ],
+    "0032": [
+      {
+        "regions": [
+          "query"
+        ],
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "11/21\n.AND.",
+            "replacement": "11/21 .AND.",
+            "reason": "Continuation of the printed query."
+          },
+          {
+            "decision": "Join",
+            "match": "700.OR.\nBill:number",
+            "replacement": "700.OR. Bill:number",
+            "reason": "The next predicate continues the same expression."
+          }
+        ]
+      },
+      {
+        "regions": [
+          "bad-query"
+        ],
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "11/21’\n.AND.",
+            "replacement": "11/21’ .AND.",
+            "reason": "The date predicate continues. Keep the printed spelling LI3T."
+          },
+          {
+            "decision": "Keep",
+            "match": "11/30’);\n.AND.",
+            "reason": "Preserve the explicit command continuation delimiter and following newline."
+          },
+          {
+            "decision": "Keep",
+            "match": "701);\n.AND.",
+            "reason": "Preserve the explicit command continuation delimiter and following newline."
+          }
+        ]
+      },
+      {
+        "regions": [
+          "replace-a",
+          "replace-b"
+        ],
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "with salary\n＊1·2",
+            "replacement": "with salary ＊1·2",
+            "reason": "The multiplier in the next column belongs to the quoted command."
+          },
+          {
+            "decision": "Join",
+            "match": "·AND\n·seg",
+            "replacement": "·AND·seg",
+            "reason": "The continuation completes the dotted operator. Preserve the transcribed glyphs."
+          }
+        ]
+      }
+    ],
+    "0033": [
+      {
+        "regions": [
+          "cash-a1",
+          "cash-a2",
+          "cash-b",
+          "cash-c",
+          "cash-d",
+          "cash-e1",
+          "cash-e2",
+          "cash-f",
+          "cash-g",
+          "cash-h",
+          "cash-i",
+          "cash-j",
+          "cash-k",
+          "cash-l",
+          "cash-m",
+          "cash-n",
+          "cash-o"
+        ],
+        "format": "bas",
+        "omit_rows": [
+          "READY."
+        ]
+      },
+      {
+        "regions": [
+          "month-a",
+          "month-b",
+          "month-c",
+          "month-d",
+          "month-e",
+          "month-f1",
+          "month-f2",
+          "month-g",
+          "month-h",
+          "month-i",
+          "month-j",
+          "month-k",
+          "month-l",
+          "month-m",
+          "month-n",
+          "month-o"
+        ],
+        "format": "bas",
+        "omit_rows": [
+          "READY."
+        ]
+      }
+    ],
+    "0035": [
+      {
+        "regions": [
+          "up"
+        ],
+        "format": "txt"
+      },
+      {
+        "regions": [
+          "down-code"
+        ],
+        "format": "txt"
+      },
+      {
+        "regions": [
+          "entry"
+        ],
+        "format": "txt"
+      },
+      {
+        "regions": [
+          "right1",
+          "right2"
+        ],
+        "format": "txt"
+      },
+      {
+        "regions": [
+          "left-code"
+        ],
+        "format": "txt"
+      },
+      {
+        "regions": [
+          "dump"
+        ],
+        "format": "txt"
+      },
+      {
+        "regions": [
+          "basic1",
+          "basic2"
+        ],
+        "format": "bas",
+        "omit_rows": [
+          "]LIST"
+        ]
+      }
+    ],
+    "0036": [
+      {
+        "regions": [
+          "basic"
+        ],
+        "format": "bas"
+      },
+      {
+        "regions": [
+          "algorithm"
+        ],
+        "format": "txt"
+      },
+      {
+        "regions": [
+          "concat"
+        ],
+        "format": "txt"
+      },
+      {
+        "regions": [
+          "slices"
+        ],
+        "format": "txt"
+      }
+    ],
+    "0037": [
+      {
+        "regions": [
+          "switch"
+        ],
+        "format": "bas"
+      },
+      {
+        "regions": [
+          "paddle"
+        ],
+        "format": "bas"
+      },
+      {
+        "regions": [
+          "on"
+        ],
+        "format": "txt"
+      },
+      {
+        "regions": [
+          "off"
+        ],
+        "format": "txt"
+      },
+      {
+        "regions": [
+          "timer"
+        ],
+        "format": "bas"
+      }
+    ],
+    "0039": [
+      {
+        "regions": [
+          "listing1",
+          "listing2",
+          "listing3",
+          "listing4",
+          "data"
+        ],
+        "format": "bas"
+      }
+    ],
+    "0040": [
+      {
+        "regions": [
+          "listing1",
+          "listing2",
+          "listing3"
+        ],
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "AT 10 + Y: HLIN\n    4 + X,5 + X AT 11 + Y",
+            "replacement": "AT 10 + Y: HLIN 4 + X,5 + X AT 11 + Y",
+            "reason": "The unfinished HLIN on page 212 receives its coordinates at the top of page 213. Line 300 begins separately."
+          }
+        ]
+      }
+    ],
+    "0041": [
+      {
+        "regions": [
+          "listing1",
+          "listing2",
+          "listing3",
+          "listing4",
+          "data"
+        ],
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "PRINT \"\n                    [DARK METEOR]",
+            "reason": "The next four display rows depict sprite keys inside line 1100. The exact character bytes and spacing are unresolved. Preserve the four rows as a unit."
+          }
+        ]
+      }
+    ],
+    "0042": [],
+    "0044": [],
+    "0045": [],
+    "0046": [],
+    "0047": [],
+    "0048": [
+      {
+        "regions": [
+          "vector"
+        ],
+        "format": "txt"
+      }
+    ],
+    "0049": []
+  }
+}

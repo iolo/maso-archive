@@ -1,0 +1,75 @@
+# Restore logical lines in source listings
+
+This plan covers listings transcribed from scans and page-image PDFs. CD restorations serve as verification material for paper-derived content.
+
+The deliverable is copyable code with the line boundaries of the program. The unit of review is a listing within an article. A listing can cross columns or pages. Code, commands entered at a prompt, sample output, and captions can occur together and require distinct boundaries.
+
+## 1. Inventory the restored listings
+
+Build a manifest by volume, article, listing, language or dialect, and source used for that listing. Locate the canonical transcription, existing logical-line links, and the reader or export path that emits its text. Count each listing once across repeated builds. Record unknown languages and missing source evidence. Use the actual source of a passage when a volume has both CD and paper witnesses.
+
+## 2. Classify printed boundaries
+
+Check the printed rows, column reading order, listing identity, and language syntax. Reuse reviewed physical-row links where available. Keep the original rows in the transcription or indexed source. For an adjusted break, link both sides to their ordered page regions and record the exact replacement, including spaces.
+
+Use three decisions. **Join** when the pieces belong to one logical line and the intervening characters are known. **Keep** for intentional source boundaries. **Uncertain** preserves the current break and records the question outside the code.
+
+## 3. Pilot the decisions
+
+Start with April 1984, 휴식의 시간, Listing 1. Check lines 210, 300, and 390 against the scans. Verify that the continued DATA values appear in order, every comma survives exactly once, and line 400 begins separately. Use a missing BASIC line number as a candidate signal. Include a numeric continuation, a genuinely unnumbered command, and a boundary between code and output in the review set.
+
+Next, select a listing from a scan or page-image PDF in a language without mandatory line numbers. Record the expected logical text before implementing conversion. Include whitespace inside a string and a syntax-significant newline among the regression cases. Where the evidence cannot establish the intended text, exercise the uncertain outcome.
+
+## 4. Emit and verify logical text
+
+Apply reviewed joins when generating content from canonical inputs. Build plain-text exports and reader code blocks from the same logical text. A browser's visual soft wrap requires no text edit. For stored breaks, apply the exact replacement at the identified boundary. Avoid blanket trimming, space insertion, or punctuation repair. Preserve printed typos independently of wrap decisions.
+
+Compare exported and copied code to the pilot expectations. Resolve every changed boundary back to the original rows. Check that repeated builds agree and that differences are confined to approved joins and their explicit transcription markers. Run the applicable package and export checks.
+
+## 5. Roll out by volume
+
+Extend the verified rules to new restorations and process existing listings by volume. Automate candidate discovery and proven format rules. Queue ambiguous boundaries for review. Report listings examined, confirmed joins, and unresolved cases. Close a volume's listing pass when every inventoried listing has a disposition, its available exports pass verification, and remaining uncertainties have source references for follow-up.
+
+### April 1984 pilot result
+
+Listing 1 of 휴식의 시간 has 33 numbered statements across four transcription regions. Visual review of the [first scan](archive/scans/1984-04/pages/page-071.jpg) and [second scan](archive/scans/1984-04/pages/page-072.jpg) confirmed the following decisions. Region identifiers resolve to column coordinates in the article's [map](archive/scans/1984-04/restoration/whole-issue/articles/0015/map.json).
+
+| Decision | BASIC line | Source boundary | Operation |
+| --- | --- | --- | --- |
+| Join | 210 | list1-a → list1-b | Append the fragment beginning with the comma before 44. Preserve the printed trailing comma before line 220. |
+| Join | 300 | list1-b → list1-c | Append the fragment beginning with the comma before 12. |
+| Join | 390 | list1-c → list1-d | Append the fragment beginning with 24 immediately after the preceding comma. |
+| Keep | 390 → 400 | Within list1-d | Emit a newline before the printed line number 400. |
+
+Each join consumes the transcription's continuation marker and inserts zero characters. All 32 boundaries between numbered statements are retained. There are no uncertain inter-region boundaries in this listing. The existing reader items already encode the three joins and their ordered source regions.
+
+Run `python3 tools/export_april_1984_listing_1.py` from the repository root to emit the UTF-8 BASIC listing to standard output. The exporter first compares all logical lines and region references with a replay from the four transcribed regions.
+
+### CD1 pilot result
+
+February 1989, C의 입출력 함수 및 수의 표현, [Listing 2](archive/cd1/reference/issues/1989-02/articles/8902082/index.html#listing-2). The extracted MASOCD.rtf stores six C source lines followed by a blank paragraph in topic 320, paragraphs 41–47. Each ends with an explicit RTF paragraph control. The two backslashes in the printf format string are hex-escaped characters in the RTF. Both survive as literal C source characters.
+
+Decision for this listing is Keep throughout. No stored display wrap needed joining. The reader code block and linked text download agree byte-for-byte. Copying the selected code in Chromium at a 320-pixel viewport preserved every program line and omitted the final empty paragraph. GCC in GNU89 mode compiled that clipboard text, and execution produced the article's expected two lines, “I like” and “C Programming.” This check used the local CD reference reader and host C compiler.
+
+Replay the source-to-reader regression with `python3 -m unittest discover -s tests -p 'test_cd1_logical_listing.py'`. It checks the extracted RTF span, restored paragraphs, downloadable text, and HTML code block.
+
+### June 1987 paper C pilot result
+
+Program 1 in C를 배우자(3) : C언어의 제어구조 occupies the boxed region `p1` on [page 22](archive/scans/1987-06/pages/page-022.jpg). The existing reader transcription already resolves both continuations. The [C source export](examples/scan-listings/1987-06/program-1.c) reproduces that code block byte for byte.
+
+| Decision | Printed evidence | Export |
+| --- | --- | --- |
+| Join | A drawn arrow connects the displaced fragment `FOUR);` beside the declaration of x to the comma at the end of the PF macro above it. | Place one space and `FOUR);` after that comma on the macro line. |
+| Keep | The LONG_MSG string ends its first printed row with a backslash immediately after `too`. The comment above explicitly describes the continuation. | Preserve the backslash and newline. C splices the rows, so the literal contains `toolong` without an intervening space. |
+
+The archive preserves the arrow and its placement in the scan. Neither decision requires a line number. The regression in `tests/test_paper_c_logical_listing.py` checks both boundaries and compares the export with the reader text.
+
+### April 1984 volume listing pass
+
+The pass accounted for the 43 restored articles and seven non-owning TOC headings. All 188 mapped code regions in 35 articles have ordered assignments in the [April decision record](metadata/catalog/scan-restoration/1984-04/logical-lines.json). Eight article maps have no code region. The 92 generated files include 56 numbered BASIC exports, four Pascal or PL/I examples, and 32 text exports covering assembly, commands, transcripts, output, tables and mixed examples. Scope follows the restored listing regions. Inline prose examples, photographic screen labels and the unlisted contest-results table retain their article or volume dispositions.
+
+Eight newly applied joins occur in the monitor byte record, PL/I POSTFIX loop header, database commands, and BASIC line 295 of 두더지. Two explicit Keep decisions retain database continuation delimiters and their newlines. Other numbered starts, assembler addresses, comment rows and source indentation follow the reviewed reader items. The existing multi-region joins in 휴식의 시간 and 카드 게임 remain represented by their reader item IDs and source regions. Recognized console prompts and run output embedded in BASIC listings are identified by their exact text in the decision record and omitted from the program exports.
+
+Three source-boundary uncertainties remain. Article 0007 retains the hyphen in MOVE-MENT on line 1030. Article 0020 retains the indented speaker-example row after line 30, where the scan supplies no arithmetic operator. Article 0041 retains the display rows inside line 1100 because their original graphic bytes and spacing are unresolved. The generated index also carries the article restorations’ existing qualifications, including uncertain source readings unrelated to wrapping.
+
+Run `python3 tools/export_april_1984_logical_lines.py` to generate the [local listing directory](work/logical-lines/1984-04/README.md). The exporter checks source pins, code-region coverage and reader-item order. The recipe and editorial decisions are retained in Git alongside the catalog. Generated exports, indexes and review crops belong under `work/logical-lines/1984-04/`; original scans, OCR and accepted restoration inputs remain in the volume archive. The pass verified repeat generation and matched both 휴식의 시간 programs to the emulator-tested pilot exports. Execution coverage is limited to the two pilot programs reported by the owner.

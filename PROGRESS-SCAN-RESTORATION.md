@@ -2,6 +2,10 @@
 
 Updated 2026-11-25. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
+## April 1984 logical listings · 2026-12-07
+
+The April logical-line pass accounts for 188 mapped code regions in 35 of the 43 restored articles. Its 92 regenerable listings and companion texts include eight newly reviewed joins and three retained uncertainties. Both 휴식의 시간 exports match the emulator-tested pilot copies. [Decisions and reproduction](PLAN-CODE-LINE-WRAPPING.md#april-1984-volume-listing-pass)
+
 ## November 1987 scan volume
 
 Cover-to-cover restoration of the supplied November 1987 volume is complete. All 244 numbered scans and four cover faces are accounted for. Its 44 contents entries resolve to 31 articles and 13 section headings. The printed contents and 72 supplementary page records cover all 73 folios with supplementary material. [November restoration log](metadata/catalog/scan-restoration/1987-11/PROGRESS.md) · [Page accounting](metadata/catalog/scan-restoration/1987-11/volume-assembly.json)
