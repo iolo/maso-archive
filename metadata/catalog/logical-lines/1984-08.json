@@ -1275,6 +1275,75 @@
         "format": "txt",
         "joins": []
       }
+    },
+    "0043": {
+      "absolute-load": {
+        "format": "asm",
+        "joins": []
+      },
+      "hgr-command": {},
+      "index-register-example": {
+        "format": "asm",
+        "joins": []
+      },
+      "indexed-load-example": {
+        "format": "asm",
+        "joins": []
+      },
+      "indexed-store-example": {
+        "format": "asm",
+        "joins": []
+      },
+      "indirect-x-example": {
+        "format": "asm",
+        "joins": []
+      },
+      "indirect-y-example": {
+        "format": "asm",
+        "joins": []
+      },
+      "listing-eight": {
+        "format": "txt",
+        "joins": []
+      },
+      "listing-five": {
+        "format": "txt",
+        "joins": []
+      },
+      "listing-four": {
+        "format": "txt",
+        "joins": []
+      },
+      "listing-nine": {
+        "format": "txt",
+        "joins": []
+      },
+      "listing-seven": {
+        "format": "txt",
+        "joins": []
+      },
+      "listing-six": {
+        "format": "txt",
+        "joins": []
+      },
+      "listing-three": {
+        "format": "txt",
+        "joins": []
+      },
+      "listing-two": {
+        "format": "txt",
+        "joins": []
+      },
+      "loop-commands": {},
+      "test-program-one": {},
+      "zero-page-example": {
+        "format": "asm",
+        "joins": []
+      },
+      "zero-page-load": {
+        "format": "asm",
+        "joins": []
+      }
     }
   },
   "volume": "1984-08"

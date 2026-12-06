@@ -2,6 +2,8 @@
 
 ## August 1984 logical listings · 2026-12-07
 
+The seventh August batch covers all 19 Q&A examples (0043). Each instruction address in listings two through nine advances by the preceding row’s byte count, confirming the row boundaries. Listing six retains the discrepancy between A2 20 and the printed operand #$10. The three numbered BASIC examples retain their original punctuation. All 19 exports match the archived code blocks byte for byte. August now has **212 exports and 1,240 logical lines**. Execution remains unverified.
+
 The sixth August batch covers all 14 graphics listings, patches and session examples in article 0015. The wheel, changing-wheel and network programs agree on their six shared setup and coordinate lines after joining. The pie chart has six DATA values, including 70277 across a break. Its line 240 ends in + 1 on paper, while line 250 continues to + 120. The exports preserve both readings. August now has **193 exports and 1,168 logical lines**. Execution remains unverified.
 
 The fifth August batch covers all 44 Z80 examples in article 0018. Assembly addresses, tab-separated object-code fields and console output retain their printed boundaries. The SPC hex-dump addresses advance by eight bytes per row and the CP/M addresses by sixteen. The nine values shown after sorting match the input values in ascending order, including both sevens. All 44 exports match the archived source blocks byte for byte. August now has **179 exports and 1,021 logical lines**. Execution remains unverified.
