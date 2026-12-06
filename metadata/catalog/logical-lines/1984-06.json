@@ -2966,6 +2966,362 @@
         "format": "txt"
       }
     },
+    "0033": {
+      "puzzle-basic": {
+        "puzzle-basic:10000:1": [
+          ""
+        ],
+        "puzzle-basic:1000:1": [
+          ""
+        ],
+        "puzzle-basic:10010:1": [
+          ""
+        ],
+        "puzzle-basic:10020:1": [
+          "",
+          "",
+          "",
+          {
+            "decision": "Keep",
+            "reason": "Printed blank row."
+          }
+        ],
+        "puzzle-basic:10030:1": [
+          "",
+          "",
+          ""
+        ],
+        "puzzle-basic:10040:1": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "puzzle-basic:10050:1": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "puzzle-basic:10060:1": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "puzzle-basic:10070:1": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "puzzle-basic:10080:1": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "puzzle-basic:10090:1": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "puzzle-basic:10100:1": [
+          "",
+          "",
+          ""
+        ],
+        "puzzle-basic:10110:1": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "puzzle-basic:10120:1": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "puzzle-basic:10130:1": [
+          "",
+          ""
+        ],
+        "puzzle-basic:10140:1": [
+          "",
+          ""
+        ],
+        "puzzle-basic:10150:1": [
+          "",
+          ""
+        ],
+        "puzzle-basic:10160:1": [
+          ""
+        ],
+        "puzzle-basic:10170:1": [
+          ""
+        ],
+        "puzzle-basic:10180:1": [
+          ""
+        ],
+        "puzzle-basic:10190:1": [
+          ""
+        ],
+        "puzzle-basic:10200:1": [
+          ""
+        ],
+        "puzzle-basic:10210:1": [
+          ""
+        ],
+        "puzzle-basic:10220:1": [
+          ""
+        ],
+        "puzzle-basic:10230:1": [
+          ""
+        ],
+        "puzzle-basic:10240:1": [
+          ""
+        ],
+        "puzzle-basic:10250:1": [
+          ""
+        ],
+        "puzzle-basic:10260:1": [
+          ""
+        ],
+        "puzzle-basic:10270:1": [
+          ""
+        ],
+        "puzzle-basic:10280:1": [
+          ""
+        ],
+        "puzzle-basic:10290:1": [
+          ""
+        ],
+        "puzzle-basic:10300:1": [
+          ""
+        ],
+        "puzzle-basic:10310:1": [
+          ""
+        ],
+        "puzzle-basic:10320:1": [
+          ""
+        ],
+        "puzzle-basic:1040:1": [
+          ""
+        ],
+        "puzzle-basic:200:1": [
+          ""
+        ],
+        "puzzle-basic:2040:1": [
+          ""
+        ],
+        "puzzle-basic:2100:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "puzzle-basic:210:1": [
+          ""
+        ],
+        "puzzle-basic:2130:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": ""
+          }
+        ],
+        "puzzle-basic:220:1": [
+          ""
+        ],
+        "puzzle-basic:230:1": [
+          ""
+        ],
+        "puzzle-basic:240:1": [
+          ""
+        ],
+        "puzzle-basic:250:1": [
+          ""
+        ],
+        "puzzle-basic:260:1": [
+          ""
+        ],
+        "puzzle-basic:270:1": [
+          ""
+        ],
+        "puzzle-basic:280:1": [
+          ""
+        ],
+        "puzzle-basic:290:1": [
+          " "
+        ],
+        "puzzle-basic:300:1": [
+          ""
+        ],
+        "puzzle-basic:3010:1": [
+          ""
+        ],
+        "puzzle-basic:3020:1": [
+          ""
+        ],
+        "puzzle-basic:3030:1": [
+          ""
+        ],
+        "puzzle-basic:3040:1": [
+          ""
+        ],
+        "puzzle-basic:310:1": [
+          ""
+        ],
+        "puzzle-basic:320:1": [
+          ""
+        ],
+        "puzzle-basic:330:1": [
+          ""
+        ],
+        "puzzle-basic:340:1": [
+          ""
+        ],
+        "puzzle-basic:350:1": [
+          ""
+        ],
+        "puzzle-basic:360:1": [
+          ""
+        ],
+        "puzzle-basic:370:1": [
+          ""
+        ],
+        "puzzle-basic:380:1": [
+          ""
+        ],
+        "puzzle-basic:390:1": [
+          ""
+        ],
+        "puzzle-basic:4010:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "puzzle-basic:4030:1": [
+          ""
+        ],
+        "puzzle-basic:4050:1": [
+          ""
+        ],
+        "puzzle-basic:4060:1": [
+          ""
+        ],
+        "puzzle-basic:4580:1": [
+          ""
+        ],
+        "puzzle-basic:4999:1": [
+          {
+            "decision": "Join",
+            "indent": "    ",
+            "separator": " "
+          }
+        ],
+        "puzzle-basic:5000:1": [
+          ""
+        ],
+        "puzzle-basic:5010:1": [
+          ""
+        ],
+        "puzzle-basic:5020:1": [
+          " ",
+          "",
+          " ",
+          " "
+        ],
+        "puzzle-basic:5030:1": [
+          " ",
+          ""
+        ],
+        "puzzle-basic:6010:1": [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "puzzle-basic:6030:1": [
+          ""
+        ],
+        "puzzle-basic:6060:1": [
+          ""
+        ],
+        "puzzle-basic:6080:1": [
+          ""
+        ],
+        "puzzle-basic:7080:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The title graphics on both sides are represented by transcription markers. Their boundary spacing is unresolved."
+          }
+        ],
+        "puzzle-basic:7090:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The title graphics on both sides are represented by transcription markers. Their boundary spacing is unresolved."
+          }
+        ],
+        "puzzle-basic:7100:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The title graphics on both sides are represented by transcription markers. Their boundary spacing is unresolved."
+          }
+        ],
+        "puzzle-basic:7110:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The title graphics on both sides are represented by transcription markers. Their boundary spacing is unresolved."
+          }
+        ],
+        "puzzle-basic:7120:1": [
+          {
+            "decision": "Uncertain",
+            "reason": "The title graphics on both sides are represented by transcription markers. Their boundary spacing is unresolved."
+          }
+        ],
+        "puzzle-basic:7140:1": [
+          ""
+        ],
+        "puzzle-basic:8000:1": [
+          ""
+        ],
+        "puzzle-basic:8010:1": [
+          ""
+        ],
+        "puzzle-basic:8020:1": [
+          ""
+        ],
+        "puzzle-basic:8030:1": [
+          ""
+        ],
+        "puzzle-basic:8070:1": [
+          ""
+        ],
+        "puzzle-basic:8100:1": [
+          ""
+        ],
+        "puzzle-basic:8110:1": [
+          ""
+        ],
+        "puzzle-basic:8140:1": [
+          ""
+        ],
+        "puzzle-basic:9000:1": [
+          ""
+        ],
+        "puzzle-basic:9020:1": [
+          " "
+        ]
+      }
+    },
     "0042": {
       "apple-lowercase": {
         "apple-lowercase:1:1": [

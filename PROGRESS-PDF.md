@@ -2,6 +2,8 @@
 
 ## June 1984 logical listings · 2026-12-07
 
+The seventeenth June batch restores 당신은 컴퓨터 반란 진압대 (article 0033, pages 205–209). Of 134 internal boundaries, 128 are joined, one blank row is kept and five breaks in the marked title graphics remain uncertain. The numbered header and the line-drawing characters of the board are retained. Lines 10000–10160 supply 624 hexadecimal bytes, matching the 52 glyphs of 12 bytes read by line 5020. The following 16 DATA records each supply seven decimal values. The individual glyph images remain unverified. June now has **145 exports and 3,843 logical lines**. Execution remains unverified.
+
 The sixteenth June batch restores all three programs in VISICALC 활용 (article 0026, pages 162–169). The 102 internal boundaries comprise 94 joins and eight kept blank rows. The two print programs independently confirm the row/column assignment on line 1480 and the number formatting on line 2220. The Hangul print export preserves the empty DATA fields between Korean labels and the three-digit column positions inside quoted printer commands. Each listing has a separate command transcript. June now has **144 exports and 3,642 logical lines**. Execution remains unverified.
 
 The fifteenth June batch covers all five BASIC listing groups in 의료보험 수가계산 (article 0025, pages 155–161). The disease and patient listings repeat line 1120. Comparing their printed rows confirms that the four-cell indent before 0000 in the disease transcription belongs to the continuation margin. Both exports now contain the same four-digit padding string. Of 55 internal boundaries, 51 are joined, two blank rows are kept and two breaks in display strings remain uncertain. June now has **138 exports and 3,282 logical lines**. Execution remains unverified.

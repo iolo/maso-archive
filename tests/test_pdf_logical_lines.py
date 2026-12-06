@@ -28,6 +28,20 @@ class PDFLogicalLines(unittest.TestCase):
             editor = (root / '0031/graphic-editor-basic.bas').read_text().splitlines()
             self.assertIn('&HCD,&HE1,&H7', editor[0])
             self.assertTrue(any(row.startswith('4095 ') and row.endswith('GOSUB300:GOTO4010') for row in editor))
+            puzzle = (root / '0033/puzzle-basic.bas').read_text().splitlines()
+            glyph_bytes = []
+            tiles = []
+            for row in puzzle:
+                match = re.fullmatch(r'(10\d{3}) DATA (.+)', row)
+                if match:
+                    values = match[2].split(',')
+                    if int(match[1]) < 10170:
+                        glyph_bytes.extend(int(value, 16) for value in values)
+                    else:
+                        tiles.append([int(value) for value in values])
+            self.assertEqual(len(bytes(glyph_bytes)), 52 * 12)
+            self.assertEqual([len(tile) for tile in tiles], [7] * 16)
+            self.assertIn('370 LOCATE 17,12:PRINT"│13│14│15│ *│"', puzzle)
             printers = root / '0026'
             hangul = (printers / 'hangul-print.bas').read_text().splitlines()
             original = (printers / 'visiprint.bas').read_text().splitlines()
