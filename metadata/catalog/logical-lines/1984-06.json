@@ -1457,6 +1457,81 @@
         ]
       }
     },
+    "0014": {
+      "apple": {
+        "boundaries": {
+          "apple:1050:1": [
+            ""
+          ],
+          "apple:1080:1": [
+            ""
+          ],
+          "apple:1100:1": [
+            ""
+          ],
+          "apple:1120:1": [
+            ""
+          ],
+          "apple:1160:1": [
+            ""
+          ],
+          "apple:1180:1": [
+            ""
+          ],
+          "apple:1200:1": [
+            " "
+          ],
+          "apple:1230:1": [
+            ""
+          ],
+          "apple:1260:1": [
+            ""
+          ],
+          "apple:1380:1": [
+            ""
+          ],
+          "apple:1420:1": [
+            " ",
+            " "
+          ],
+          "apple:1450:1": [
+            " "
+          ],
+          "apple:1480:1": [
+            " "
+          ],
+          "apple:1530:1": [
+            " "
+          ],
+          "apple:1580:1": [
+            ""
+          ],
+          "apple:1620:1": [
+            ""
+          ],
+          "apple:1630:1": [
+            ""
+          ],
+          "apple:1640:1": [
+            ""
+          ],
+          "apple:1700:1": [
+            ""
+          ]
+        },
+        "leading_companion": "apple-prompt"
+      },
+      "apple-prompt": {
+        "block": "apple1000-1080",
+        "format": "txt",
+        "joins": [],
+        "rows": [
+          1,
+          1
+        ]
+      },
+      "fc-spc": {}
+    },
     "0016": {
       "exchange-inline1": {
         "format": "asm",
@@ -2099,6 +2174,134 @@
             "match": " ^ 2 /\n2 :",
             "replacement": " ^ 2 / 2 :"
           }
+        ]
+      }
+    },
+    "0024": {
+      "visisum": {
+        "boundaries": {
+          "visisum:101:1": [
+            ""
+          ],
+          "visisum:160:1": [
+            {
+              "decision": "Keep",
+              "reason": "Printed blank row."
+            }
+          ],
+          "visisum:170:1": [
+            {
+              "decision": "Keep",
+              "reason": "Printed blank row."
+            }
+          ],
+          "visisum:180:1": [
+            {
+              "decision": "Keep",
+              "reason": "Printed blank row."
+            }
+          ],
+          "visisum:190:1": [
+            " "
+          ],
+          "visisum:301:1": [
+            ""
+          ],
+          "visisum:310:1": [
+            ""
+          ],
+          "visisum:390:1": [
+            " "
+          ],
+          "visisum:402:1": [
+            " ",
+            " ",
+            " "
+          ],
+          "visisum:403:1": [
+            {
+              "decision": "Join",
+              "indent": "     ",
+              "separator": ""
+            }
+          ],
+          "visisum:420:1": [
+            " "
+          ],
+          "visisum:440:1": [
+            {
+              "decision": "Join",
+              "indent": "    ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "    ",
+              "separator": " "
+            }
+          ],
+          "visisum:465:1": [
+            {
+              "decision": "Join",
+              "indent": "     ",
+              "separator": ""
+            }
+          ],
+          "visisum:8220:1": [
+            " "
+          ],
+          "visisum:8230:1": [
+            ""
+          ],
+          "visisum:8240:1": [
+            ""
+          ],
+          "visisum:8250:1": [
+            " "
+          ],
+          "visisum:8280:1": [
+            {
+              "decision": "Keep",
+              "reason": "Printed blank row."
+            }
+          ],
+          "visisum:9290:1": [
+            {
+              "decision": "Keep",
+              "reason": "Printed blank row."
+            }
+          ],
+          "visisum:9310:1": [
+            {
+              "decision": "Keep",
+              "reason": "Printed blank row."
+            }
+          ],
+          "visisum:9340:1": [
+            {
+              "decision": "Uncertain",
+              "reason": "The wrap follows the opening quote. The spacing before the printed record type is unresolved."
+            }
+          ],
+          "visisum:9350:1": [
+            ""
+          ],
+          "visisum:9390:1": [
+            {
+              "decision": "Uncertain",
+              "reason": "The wrap follows the opening quote. The spacing before the printed record type is unresolved."
+            }
+          ]
+        },
+        "leading_companion": "visisum-prompt"
+      },
+      "visisum-prompt": {
+        "block": "listing-start1",
+        "format": "txt",
+        "joins": [],
+        "rows": [
+          1,
+          2
         ]
       }
     },

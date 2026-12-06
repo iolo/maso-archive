@@ -2,6 +2,8 @@
 
 ## June 1984 logical listings · 2026-12-07
 
+The fourteenth June batch restores the Apple and FC/SPC versions of 별로 재미없는 프로그램 (article 0014, pages 96–98) and VISISUM (article 0024, pages 149–154). The Apple board game has 20 joins, including the split comparison on line 1530. In VISISUM, the 39-dash rule on line 403 continues at the column indent. Two wraps immediately after opening quotes retain uncertain spacing before VECTORS and TUPLES. Six blank rows and both printed LIST prompts remain accessible. June now has **133 exports and 3,112 logical lines**. Execution remains unverified.
+
 The thirteenth June batch restores 시계공부 (article 0005, pages 52–56) and the five BASIC examples in SPC-1000 자동 실행 테이프 (article 0009). The clock program has 194 numbered lines and 37 reviewed joins. Its intact O.K??? message on line 570 confirms where to close the same string on line 1720. The isolated 1090 after GOTO in line 970 is a branch target. Eight joins in the tape examples restore quoted commands, a split hexadecimal value and a replay question. June now has **128 exports and 2,812 logical lines**. The programs were not executed.
 
 The twelfth June batch restores both printed versions of 숫자 따오기 (article 0011, pages 76–78). The Korean and English programs have separate exports and their own command transcripts. Across both versions, 120 joins restore split words, variables and statements. The blank row after English line 3015 is kept. Two quoted-string breaks on Korean lines 3050 and 4025 remain uncertain because their trailing padding cannot be counted. The score labels on line 3050 stay in the language and spelling of each listing. June now has **122 exports and 2,596 logical lines**. Neither version was executed.
