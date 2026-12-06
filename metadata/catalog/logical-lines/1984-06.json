@@ -285,6 +285,306 @@
         "joins": []
       }
     },
+    "0011": {
+      "english-prompt": {
+        "block": "english-opening",
+        "format": "txt",
+        "joins": [],
+        "rows": [
+          1,
+          1
+        ]
+      },
+      "korean-prompt": {
+        "block": "korean-opening",
+        "format": "txt",
+        "joins": [],
+        "rows": [
+          1,
+          1
+        ]
+      },
+      "numbers-english": {
+        "boundaries": {
+          "numbers-english:1020:1": [
+            " "
+          ],
+          "numbers-english:1030:1": [
+            " ",
+            " ",
+            "",
+            ""
+          ],
+          "numbers-english:1035:1": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "numbers-english:1036:1": [
+            " ",
+            " ",
+            "",
+            " "
+          ],
+          "numbers-english:1040:1": [
+            " ",
+            " ",
+            " "
+          ],
+          "numbers-english:1042:1": [
+            "",
+            " ",
+            " ",
+            " "
+          ],
+          "numbers-english:1043:1": [
+            "",
+            " "
+          ],
+          "numbers-english:1050:1": [
+            " ",
+            ""
+          ],
+          "numbers-english:1060:1": [
+            " "
+          ],
+          "numbers-english:1065:1": [
+            "",
+            " ",
+            "",
+            " "
+          ],
+          "numbers-english:1070:1": [
+            "",
+            "",
+            " ",
+            " ",
+            ""
+          ],
+          "numbers-english:1080:1": [
+            "",
+            ""
+          ],
+          "numbers-english:2010:1": [
+            ""
+          ],
+          "numbers-english:2022:1": [
+            " ",
+            " "
+          ],
+          "numbers-english:2025:1": [
+            " ",
+            " ",
+            " ",
+            " ",
+            " ",
+            " "
+          ],
+          "numbers-english:3005:1": [
+            " "
+          ],
+          "numbers-english:3010:1": [
+            " ",
+            " "
+          ],
+          "numbers-english:3015:1": [
+            {
+              "decision": "Keep",
+              "reason": "Printed blank row."
+            }
+          ],
+          "numbers-english:3021:1": [
+            "",
+            "",
+            " "
+          ],
+          "numbers-english:3025:1": [
+            ""
+          ],
+          "numbers-english:3030:1": [
+            ""
+          ],
+          "numbers-english:3033:1": [
+            " "
+          ],
+          "numbers-english:3050:1": [
+            " ",
+            " ",
+            ""
+          ],
+          "numbers-english:3060:1": [
+            " "
+          ],
+          "numbers-english:3065:1": [
+            " ",
+            " ",
+            " ",
+            " "
+          ],
+          "numbers-english:3075:1": [
+            " "
+          ],
+          "numbers-english:3080:1": [
+            " "
+          ],
+          "numbers-english:3100:1": [
+            " ",
+            "",
+            ""
+          ],
+          "numbers-english:3105:1": [
+            " "
+          ],
+          "numbers-english:3110:1": [
+            " "
+          ],
+          "numbers-english:3120:1": [
+            " "
+          ],
+          "numbers-english:4010:1": [
+            " "
+          ],
+          "numbers-english:4015:1": [
+            " "
+          ],
+          "numbers-english:4025:1": [
+            " "
+          ],
+          "numbers-english:4030:1": [
+            " "
+          ],
+          "numbers-english:4035:1": [
+            "",
+            " "
+          ],
+          "numbers-english:4040:1": [
+            " "
+          ],
+          "numbers-english:60:1": [
+            ""
+          ],
+          "numbers-english:90:1": [
+            ""
+          ]
+        },
+        "leading_companion": "english-prompt"
+      },
+      "numbers-korean": {
+        "boundaries": {
+          "numbers-korean:1030:1": [
+            "",
+            ""
+          ],
+          "numbers-korean:1035:1": [
+            "",
+            " "
+          ],
+          "numbers-korean:1036:1": [
+            "",
+            ""
+          ],
+          "numbers-korean:1040:1": [
+            " "
+          ],
+          "numbers-korean:1050:1": [
+            ""
+          ],
+          "numbers-korean:1061:1": [
+            "",
+            " "
+          ],
+          "numbers-korean:1062:1": [
+            ""
+          ],
+          "numbers-korean:1065:1": [
+            " "
+          ],
+          "numbers-korean:1070:1": [
+            " ",
+            "",
+            ""
+          ],
+          "numbers-korean:1080:1": [
+            ""
+          ],
+          "numbers-korean:2010:1": [
+            " "
+          ],
+          "numbers-korean:2022:1": [
+            " "
+          ],
+          "numbers-korean:2025:1": [
+            "",
+            " ",
+            "",
+            " "
+          ],
+          "numbers-korean:3005:1": [
+            " "
+          ],
+          "numbers-korean:3010:1": [
+            " "
+          ],
+          "numbers-korean:3021:1": [
+            " ",
+            " "
+          ],
+          "numbers-korean:3025:1": [
+            " "
+          ],
+          "numbers-korean:3030:1": [
+            " "
+          ],
+          "numbers-korean:3033:1": [
+            " "
+          ],
+          "numbers-korean:3050:1": [
+            " ",
+            {
+              "decision": "Uncertain",
+              "reason": "The physical row ends inside the display string. The trailing padding before the closing quote is unclear."
+            }
+          ],
+          "numbers-korean:3065:1": [
+            " ",
+            " ",
+            " "
+          ],
+          "numbers-korean:3075:1": [
+            " "
+          ],
+          "numbers-korean:3080:1": [
+            " "
+          ],
+          "numbers-korean:3100:1": [
+            " "
+          ],
+          "numbers-korean:3110:1": [
+            " "
+          ],
+          "numbers-korean:3120:1": [
+            " "
+          ],
+          "numbers-korean:4010:1": [
+            " "
+          ],
+          "numbers-korean:4015:1": [
+            " "
+          ],
+          "numbers-korean:4025:1": [
+            {
+              "decision": "Uncertain",
+              "reason": "The physical row ends inside the display string. The trailing padding before the closing quote is unclear."
+            }
+          ],
+          "numbers-korean:4030:1": [
+            ""
+          ]
+        },
+        "leading_companion": "korean-prompt"
+      }
+    },
     "0012": {
       "inline-in": {
         "format": "asm",

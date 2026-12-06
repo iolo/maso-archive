@@ -28,6 +28,14 @@ class PDFLogicalLines(unittest.TestCase):
             editor = (root / '0031/graphic-editor-basic.bas').read_text().splitlines()
             self.assertIn('&HCD,&HE1,&H7', editor[0])
             self.assertTrue(any(row.startswith('4095 ') and row.endswith('GOSUB300:GOTO4010') for row in editor))
+            numbers = root / '0011'
+            self.assertEqual((numbers / 'korean-prompt.txt').read_text(), ') 보기\n')
+            korean = (numbers / 'numbers-korean.bas').read_text()
+            english = (numbers / 'numbers-english.bas').read_text()
+            self.assertIn('숫자로 답하세요.', korean)
+            self.assertIn('게임은 끝나게 되며 남은 숫자는 모두 제것입니다.', korean)
+            self.assertIn(' *YOU* : "YOU\n', english)
+            self.assertIn('I = 1 TO 50:LI(I) = I', english)
             phone = root / '0013'
             self.assertEqual((phone / 'address-book-prompt.txt').read_bytes(), b'U\n]LIST\n\n')
             maker = (phone / 'file-maker.bas').read_text()
