@@ -2,6 +2,8 @@
 
 ## August 1984 logical listings · 2026-12-07
 
+The fifteenth August batch restores all four listings in article 0023. All four reconstruct the same OPTION-A setting on line 15000. Split READ and WRITE command text in listing 1 is joined, while three boundaries in display strings retain uncertain spacing. Original blank rows remain accessible in the exports. August now has **265 exports and 3,384 logical lines**. Execution remains unverified.
+
 The fourteenth August batch restores the free-fall program (0017). Of 61 internal boundaries, 56 are joined and five retain uncertain string padding. The split final shape data now end in 45,4,0 and the record supplies all 20 bytes read by line 9540. The displayed coefficient 4.7 on line 330 and the calculation using 4.9 on line 8710 are preserved. August now has **261 exports and 3,096 logical lines**. Execution remains unverified.
 
 The thirteenth August batch covers all twelve groups in 그래픽용 서브루틴 and 메아리 (0008 and 0041). The two graphics tests independently reproduce the same CIRCLE statement after joining the split value 144. The graphics dump advances by eight bytes per row from $F000 to $F140. Four keyboard dispatch branches in 메아리 restore the same address -16368. Padding inside the parenthesized prompt on line 1170 remains uncertain. August now has **260 exports and 3,040 logical lines**. Execution remains unverified.
