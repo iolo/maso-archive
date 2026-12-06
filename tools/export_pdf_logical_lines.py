@@ -58,12 +58,17 @@ def project(data, corrections, group, joins):
     return '\n'.join(output) + '\n'
 
 
-def project_unnumbered(data, corrections, group, spec):
+def project_unnumbered(data, corrections, group, spec, blocks):
     rows = [r for r in corrections['listing_line_index'] if r['listing_id'] == group]
-    if not rows or any(r['row_kind'] != 'unnumbered' for r in rows):
+    kinds = [r['row_kind'] for r in rows]
+    if not rows or kinds != spec.get('row_kinds', ['unnumbered'] * len(rows)):
         raise ValueError(f'Unexpected unnumbered group: {group}')
     parts = [data[r['utf8_byte_start']:r['utf8_byte_end_exclusive']].decode() for r in rows]
     text = ''.join(parts)
+    group_record, = [g for g in corrections['listing_groups'] if g['listing_id'] == group]
+    expected = ''.join(blocks[block_id] for block_id in group_record['block_ids'])
+    if text != expected:
+        raise ValueError(f'Physical rows differ from the selected code blocks: {group}')
     for join in spec['joins']:
         old = join['match']
         if old.count('\n') != 1 or text.count(old) != 1 or '\n' in join['replacement']:
@@ -89,10 +94,11 @@ def export(plan, output):
         download, = [d for d in article['downloads'] if d['path'] == 'listing.txt']
         if hashlib.sha256(data).hexdigest() != download['sha256']:
             raise ValueError(f'Code blocks differ from the reference download: {key}')
+        blocks = {b['id']: b['text'] for b in article['blocks'] if b['kind'] == 'code'}
         for group, joins in groups.items():
             if 'format' in joins:
                 extension = joins['format']
-                text = project_unnumbered(data, corrections, group, joins)
+                text = project_unnumbered(data, corrections, group, joins, blocks)
                 count = len(text.splitlines())
             else:
                 extension = 'bas'

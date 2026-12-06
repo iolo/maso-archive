@@ -269,6 +269,40 @@
         ]
       }
     },
+    "0015": {
+      "comparison-ldd": {
+        "format": "txt",
+        "joins": []
+      },
+      "comparison-lddr": {
+        "format": "txt",
+        "joins": []
+      },
+      "comparison-ldi": {
+        "format": "txt",
+        "joins": []
+      },
+      "comparison-ldir": {
+        "format": "txt",
+        "joins": []
+      },
+      "listing-1": {
+        "format": "txt",
+        "joins": []
+      },
+      "listing-2": {
+        "format": "txt",
+        "joins": []
+      },
+      "listing-4": {
+        "format": "txt",
+        "joins": []
+      },
+      "listing-5": {
+        "format": "txt",
+        "joins": []
+      }
+    },
     "0017": {
       "listing-1": {},
       "listing-1-1": {},
@@ -568,9 +602,111 @@
     "0023": {
       "accounting-program": {}
     },
+    "0025": {
+      "copy-sub-editor-screen": {
+        "format": "txt",
+        "joins": []
+      },
+      "listing-1-bios-jump-table": {
+        "format": "asm",
+        "joins": []
+      },
+      "listing-10-mighty-initialize": {
+        "format": "asm",
+        "joins": []
+      },
+      "listing-11-mighty-input": {
+        "format": "asm",
+        "joins": []
+      },
+      "listing-12-mighty-output": {
+        "format": "asm",
+        "joins": []
+      },
+      "listing-13-transmit": {
+        "format": "asm",
+        "joins": []
+      },
+      "listing-14-receive": {
+        "format": "asm",
+        "joins": []
+      },
+      "listing-2-module-entry-points": {
+        "format": "asm",
+        "joins": []
+      },
+      "listing-3-example-program": {
+        "format": "asm",
+        "joins": []
+      },
+      "listing-4-pc8001-initialize": {
+        "format": "asm",
+        "joins": []
+      },
+      "listing-5-pc8001-input": {
+        "format": "asm",
+        "joins": []
+      },
+      "listing-6-pc8001-output": {
+        "format": "asm",
+        "joins": []
+      },
+      "listing-7-apple2-initialize": {
+        "format": "asm",
+        "joins": []
+      },
+      "listing-8-apple2-input": {
+        "format": "asm",
+        "joins": []
+      },
+      "listing-9-apple2-output": {
+        "format": "asm",
+        "joins": []
+      }
+    },
     "0026": {
       "light-pen-application": {},
       "light-pen-test": {}
+    },
+    "0030": {
+      "function-basic-example": {
+        "format": "txt",
+        "joins": [],
+        "row_kinds": [
+          "numbered",
+          "numbered",
+          "numbered",
+          "unnumbered"
+        ]
+      },
+      "function-monitor": {
+        "format": "txt",
+        "joins": []
+      },
+      "function-spacebar-assembly": {
+        "format": "txt",
+        "joins": []
+      },
+      "function-spacebar-monitor": {
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0031": {
+      "raccoon-hex": {
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0032": {
+      "happy-monitor": {
+        "format": "txt",
+        "joins": []
+      },
+      "happy-shape": {
+        "format": "txt",
+        "joins": []
+      }
     },
     "0033": {
       "adult-q10-program": {},
@@ -658,7 +794,27 @@
       "middle-q9-program": {}
     },
     "0041": {
+      "qa-figure1-hex": {
+        "format": "txt",
+        "joins": []
+      },
+      "qa-list1": {
+        "format": "txt",
+        "joins": []
+      },
+      "qa-list2": {
+        "format": "txt",
+        "joins": []
+      },
       "qa-list3": {},
+      "qa-list4-asm": {
+        "format": "txt",
+        "joins": []
+      },
+      "qa-list4-hex": {
+        "format": "txt",
+        "joins": []
+      },
       "qa-list5": {},
       "qa-list6": {},
       "qa-list7": {}
