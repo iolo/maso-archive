@@ -7883,3 +7883,9 @@ passage checks cover all three decisions. Separately, all 41 unnumbered
 object rows in the disassembler and 20 in the monitor start at the
 address reached by counting the preceding row's bytes. Regenerating
 the December volume reproduced all 24 article projections.
+
+April 1987 article 0001, ADBUG figure 11. Recorded Keep across all
+fifteen addressed rows in the memory display, from 7CD8 through 7D48.
+Eight byte cells precede the eight-character display field. The latter
+continues words across rows. The reader audit now recognizes this exact
+layout and verifies the address advance before recording the boundary.

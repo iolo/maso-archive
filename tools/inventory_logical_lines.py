@@ -102,6 +102,9 @@ MONITOR_ROW = re.compile(
     r'(?:[ \t]+⟦ASCII display band(?:: [^⟦⟧\r\n]+)?⟧)?[ \t]*'
 )
 
+# ADBUG displays eight byte cells followed by eight character cells.
+ADBUG_DUMP_ROW = re.compile(r'([0-9A-F]{4})- ((?:[0-9A-F]{2} ){7}[0-9A-F]{2})   [ -~]{8}')
+
 # Eight payload cells precede a colon and two check digits or a plus and four.
 CHECKSUM_ROW = re.compile(
     r'[ \t]*([0-9A-Fa-f]{4})[-:]?[ \t]+'
@@ -191,7 +194,7 @@ def addressed_boundaries(text):
     previous_end = None
     for number, line in enumerate(text.splitlines(), 1):
         match = (MONITOR_ROW.fullmatch(line) or CHECKSUM_ROW.fullmatch(line)
-                 or MOS6502_ROW.fullmatch(line))
+                 or MOS6502_ROW.fullmatch(line) or ADBUG_DUMP_ROW.fullmatch(line))
         if match:
             segment = None
             address = int(match[1], 16)
