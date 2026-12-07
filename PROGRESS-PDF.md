@@ -9950,3 +9950,9 @@ instruction and transcript boundaries. Listing 3 repeats the seven
 instruction addresses from listing 2. Listing 4 places HI and the
 debugger stop address together on the row following the run command.
 The March reader export matched its preceding build.
+
+March 1985 article 0028, short C examples and terminal output.
+Reviewed the function and declaration examples, conditional directives,
+loop and switch templates, assembly interface template and four run
+transcripts. The sort transcript displays a separately labeled result
+for each sorting unit. The March reader matched the preceding export.

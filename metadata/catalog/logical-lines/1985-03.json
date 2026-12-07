@@ -2299,7 +2299,8 @@
           "structure-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The struct header and closing brace enclose three separately terminated member declarations."
       },
       "for-end": {
         "blocks": [
@@ -2310,21 +2311,24 @@
         "preceding_prose_suffix": {
           "block": "for-start",
           "text": "expression-1;\nwhile(expression-2) {"
-        }
+        },
+        "boundary_review": "Keep all breaks. The loop header introduces its body on the following row."
       },
       "switch-template": {
         "blocks": [
           "switch-template"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Case labels distinguish alternative branches. The template gives the omission marker its own row, and the example stacks two labels before count++."
       },
       "switch-example": {
         "blocks": [
           "switch-example"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Case labels distinguish alternative branches. The template gives the omission marker its own row, and the example stacks two labels before count++."
       },
       "caller": {
         "blocks": [
@@ -2332,7 +2336,8 @@
           "caller-end"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The function heading and braces enclose separate declarations, assignments and calls."
       },
       "hanoi-code": {
         "blocks": [
@@ -2370,7 +2375,8 @@
           "library-unix-col"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each of the five rows contains a single library name."
       },
       "bios-code": {
         "blocks": [
@@ -2391,7 +2397,8 @@
           "qsort-session"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The shell invocation precedes the original data and four labeled results for sort units of one, two, four and eight characters."
       },
       "compiler-session": {
         "blocks": [
@@ -2419,14 +2426,16 @@
           "asm-caller-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The function heading and braces enclose separate declarations, assignments and calls."
       },
       "asm-caller-session": {
         "blocks": [
           "asm-caller-session"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The shell invocation, demo title and arithmetic result occupy separate rows before the returning prompt."
       },
       "casm-session": {
         "blocks": [
@@ -2454,7 +2463,8 @@
           "float-session"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each temperature row has all three fields named in the header, including the exponential representation in the third column."
       },
       "long-code": {
         "blocks": [
@@ -2469,7 +2479,8 @@
           "long-session"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The addition and division results each form a complete equation between the shell prompts."
       },
       "file-copy": {
         "blocks": [
@@ -2532,7 +2543,8 @@
           5
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each row is a complete declaration ending with a semicolon."
       },
       "pointers-7": {
         "block": "pointers",
@@ -2559,7 +2571,8 @@
           17
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each row is a complete declaration ending with a semicolon."
       },
       "pointers-19": {
         "block": "pointers",
@@ -2631,7 +2644,8 @@
           8
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The opening and closing braces frame two separate assignments."
       },
       "operators-12": {
         "block": "operators",
@@ -2708,7 +2722,8 @@
           7
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The loop header introduces its body on the following row."
       },
       "do-explanation-2": {
         "block": "do-explanation",
@@ -2726,7 +2741,8 @@
           6
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The function heading precedes the separately delimited body. In the parameterized example the argument declaration precedes the opening brace."
       },
       "function-examples-2": {
         "block": "function-examples",
@@ -2735,7 +2751,8 @@
           5
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The function heading precedes the separately delimited body. In the parameterized example the argument declaration precedes the opening brace."
       },
       "function-examples-7": {
         "block": "function-examples",
@@ -2744,7 +2761,8 @@
           11
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The function heading precedes the separately delimited body. In the parameterized example the argument declaration precedes the opening brace."
       },
       "function-io-18": {
         "block": "function-io",
@@ -2762,7 +2780,8 @@
           18
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each preprocessor directive occupies a row of its own, with the controlled program text indented beneath it."
       },
       "preprocessor-21": {
         "block": "preprocessor",
@@ -2771,7 +2790,8 @@
           23
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each preprocessor directive occupies a row of its own, with the controlled program text indented beneath it."
       },
       "restrictions-end-4": {
         "block": "restrictions-end",
@@ -2861,7 +2881,8 @@
           17
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The leading comments, INCLUDE, FUNCTION and EXTERNAL directives have separate rows. Blank rows set off the body description before ENDFUNC."
       },
       "asm-file-processing-3": {
         "block": "asm-file-processing",
@@ -2911,7 +2932,8 @@
           5
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each row is a complete declaration ending with a semicolon."
       },
       "float-usage-11": {
         "block": "float-usage",
@@ -2929,7 +2951,8 @@
           7
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each row is a complete declaration ending with a semicolon."
       },
       "long-conversions-7": {
         "block": "long-conversions",
@@ -2965,7 +2988,8 @@
           11
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The main heading is followed by separate declarations for argc and argv."
       },
       "command-line-args-20": {
         "block": "command-line-args",
