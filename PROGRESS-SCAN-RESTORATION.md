@@ -8095,3 +8095,9 @@ addresses. In both ASCII tables the decimal, hexadecimal and octal
 columns agree on each successive value from 32 through 127. Figure 1
 has one row. Rebuilt the April exports and passed the reader comparison
 for all 7,756 paper exports.
+
+April 1984 numbered BASIC listings. Verified 1,656 Keep boundaries
+across 14 exports by checking the distinct, increasing statement labels
+in each complete export. The April catalog records the first and last
+labels and the number of internal breaks for each listing. Rebuilt the
+April exports and passed all 7,756 reader comparisons.

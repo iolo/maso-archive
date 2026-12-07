@@ -33,7 +33,8 @@
           "list-b",
           "list-c"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundary_review": "Keep all 92 breaks between numbered BASIC statements. Each exported row has a distinct increasing label from 10 through 4045."
       }
     ],
     "0005": [
@@ -41,7 +42,8 @@
         "regions": [
           "listing"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundary_review": "Keep all 50 breaks between numbered BASIC statements. Each exported row has a distinct increasing label from 1 through 900."
       }
     ],
     "0006": [
@@ -49,7 +51,8 @@
         "regions": [
           "listing"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundary_review": "Keep all 48 breaks between numbered BASIC statements. Each exported row has a distinct increasing label from 10 through 250."
       }
     ],
     "0007": [
@@ -66,7 +69,8 @@
             "match": "CONTROL THE MOVE-MENT OF A PADDLE",
             "reason": "Line 1030 carries a hyphen across a physical wrap inside a quoted message. Preserve the existing visual reading."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 60 breaks between numbered BASIC statements. Each exported row has a distinct increasing label from 10 through 4990."
       }
     ],
     "0008": [
@@ -152,7 +156,8 @@
           "program-c",
           "data-end"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundary_review": "Keep all 113 breaks between numbered BASIC statements. Each exported row has a distinct increasing label from 1000 through 2130."
       }
     ],
     "0014": [
@@ -161,7 +166,8 @@
           "listing-a",
           "listing-b"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundary_review": "Keep all 87 breaks between numbered BASIC statements. Each exported row has a distinct increasing label from 10 through 880."
       }
     ],
     "0015": [
@@ -184,7 +190,8 @@
           "p75-left",
           "p75-right"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundary_review": "Keep all 171 breaks between numbered BASIC statements. Each exported row has a distinct increasing label from 100 through 1800."
       }
     ],
     "0016": [
@@ -463,14 +470,16 @@
           "list3b",
           "list3c"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundary_review": "Keep all 58 breaks between numbered BASIC statements. Each exported row has a distinct increasing label from 10 through 4990."
       },
       {
         "regions": [
           "list4a",
           "list4b"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundary_review": "Keep all 58 breaks between numbered BASIC statements. Each exported row has a distinct increasing label from 10 through 4990."
       }
     ],
     "0025": [
@@ -527,7 +536,8 @@
           "spc-a",
           "spc-b"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundary_review": "Keep all 108 breaks between numbered BASIC statements. Each exported row has a distinct increasing label from 1000 through 2090."
       },
       {
         "regions": [
@@ -567,7 +577,8 @@
           "listing-164",
           "listing-165"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundary_review": "Keep all 270 breaks between numbered BASIC statements. Each exported row has a distinct increasing label from 10 through 2710."
       }
     ],
     "0031": [
@@ -670,7 +681,8 @@
         "format": "bas",
         "omit_rows": [
           "READY."
-        ]
+        ],
+        "boundary_review": "Keep all 174 breaks between numbered BASIC statements. Each exported row has a distinct increasing label from 1 through 2480."
       },
       {
         "regions": [
@@ -694,7 +706,8 @@
         "format": "bas",
         "omit_rows": [
           "READY."
-        ]
+        ],
+        "boundary_review": "Keep all 209 breaks between numbered BASIC statements. Each exported row has a distinct increasing label from 1 through 2290."
       }
     ],
     "0035": [
@@ -813,7 +826,8 @@
           "listing4",
           "data"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundary_review": "Keep all 158 breaks between numbered BASIC statements. Each exported row has a distinct increasing label from 10 through 2000."
       }
     ],
     "0040": [
