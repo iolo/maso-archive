@@ -10301,3 +10301,11 @@ from existing prose transcriptions beside the archived figures. Listings
 keeps the function groups and joins the two halves of the final
 explanatory sentence before stuff(). Verified all three texts against
 their source blocks and all preceding volume exports against the reader.
+
+August 1991 article 0007, CompuServe Listings 1 and 2. Reviewed the
+restored menu and forum directory as reference tables. Keep the boundary
+between item 6, Travel Potpourri, at the end of a-list1 and item 7,
+Forums, at the start of b-list1-ending. Each nonblank menu row starts
+with its own item number. The 101 directory rows in b-list2 retain their
+tab-separated columns, including the empty final cell. Both listings
+already have readable text in the article.
