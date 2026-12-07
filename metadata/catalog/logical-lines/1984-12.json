@@ -2855,6 +2855,15 @@
             }
           ]
         }
+      },
+      "round-direct-mode": {
+        "block": "opening-p71-right-middle",
+        "rows": [
+          3,
+          3
+        ],
+        "format": "txt",
+        "joins": []
       }
     },
     "0004": {
@@ -3884,6 +3893,17 @@
       "p128-fig51": {
         "blocks": [
           "p128-fig51"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0018": {
+      "round-examples": {
+        "block": "p175-right-functions",
+        "rows": [
+          5,
+          7
         ],
         "format": "txt",
         "joins": []
