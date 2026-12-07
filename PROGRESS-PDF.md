@@ -10273,3 +10273,9 @@ places GRAPHICS BUFFER ADDRESS LOAD on its own row after 3250. Recorded
 that uncertain attachment in the scan catalog. Both Pascal exports match
 their PDF counterparts exactly and now cite the same boundary findings.
 Verified the separate March JPEG edition against the collection reader.
+
+March 1984 article 0036, donated scan tunnel game. Confirmed 97 numbered
+rows and six blank rows between statements. The two paper editions agree
+on the complete score and replay sequence in line 127. Line 128 starts
+the high-score calculation. The scan reader export matched its preceding
+build byte for byte.

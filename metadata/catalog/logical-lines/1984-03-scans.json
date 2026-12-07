@@ -6948,7 +6948,8 @@
             "match": "5130 FOR A = 0 TO 5: POKE - 16299,0:LO = PEEK ( - 16336) + LO = PEEK ( - 16336): FOR S = 0 TO,40: NEXT S: POKE - 16300,0:LO = PEEK ( - 16336) + LO = PEEK ( - 16336): FOR\nS = 0 TO 40: NEXT S: NEXT A",
             "replacement": "5130 FOR A = 0 TO 5: POKE - 16299,0:LO = PEEK ( - 16336) + LO = PEEK ( - 16336): FOR S = 0 TO,40: NEXT S: POKE - 16300,0:LO = PEEK ( - 16336) + LO = PEEK ( - 16336): FOR S = 0 TO 40: NEXT S: NEXT A"
           }
-        ]
+        ],
+        "boundary_review": "Keep the 97 numbered rows and the six blank rows between statements. Line 127 joins the score, game-over and replay prompts, ending with GET W$ and PRINT W$. The PDF edition independently preserves the same logical row. Keep line 128 separate."
       }
     },
     "0041": {
