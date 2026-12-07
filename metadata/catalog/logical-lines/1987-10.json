@@ -687,7 +687,14 @@
         "items": [
           "for1"
         ],
-        "format": "for"
+        "format": "for",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "C23456789 123456789 123456789 123456789 123456789\nC\nC         Electronic Lock Simulation Program\nC\nC23456789 123456789 123456789 123456789 123456789\n       WRITE(*,*) 'ELECTRONIC LOCK'\n       WRITE(*,*)\n       WRITE(*,*) 'Enter password by a number sequentially '\n       DO 100 i=1, 1000\n100    CONTINUE\n       DO 200 i=1, 20\n       WRITE(*,400)\n       READ(*,*) m\n       GO TO (1, 2, 3, 4, 5, 6) l+1\n1      IF (m.EQ.7) THEN\n             l=1\n             GO TO 200\n                   ELSE\n             l=0\n       ENDIF\n             GO TO 200\n2      IF (m.EQ.6) THEN\n             l=2\n             GO TO 200\n                   ELSE\n             l=0\n       ENDIF\n             GO TO 200\n3      IF (m.EQ.7) THEN\n             l=3\n             GO TO 200\n                   ELSE\n             l=0\n       ENDIF\n             GO TO 200\n4      IF (m.EQ.7) THEN\n             l=4\n             GO TO 200\n                   ELSE\n             l=0\n       ENDIF\n             GO TO 200\n5      IF (m.EQ.9) THEN\n             l=5\n             GO TO 200\n                   ELSE\n             l=0\n       ENDIF\n             GO TO 200\n6      IF (m.EQ.5) THEN\n             WRITE(*,400)\n             WRITE(*,*) 'UNLOCKED'\n             GO TO 300\n                   ELSE\n             l=0\n       ENDIF\n200    CONTINUE\n       WRITE(*,400)\n       WRITE(*,*) 'Who are you ? Get away right now !'\n300    STOP\n400    FORMAT(30(/))\n       END",
+            "reason": "The six numbered IF statements are distinct computed GO TO targets. Each branch has its own assignments and jumps, followed by the labeled loop end, STOP and FORMAT."
+          }
+        ]
       },
       "pas": {
         "items": [

@@ -2090,7 +2090,14 @@
         "items": [
           "p196x6"
         ],
-        "format": "for"
+        "format": "for",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "C2345678901234567890123456789012345678901234567890\n      COMMON A(100)\n      INTEGER A\n      MAXD=100\n      WRITE(*,*) 'INPUT DATUM'\n      N=INPUTD(MAXD)\n      CALL PRINT(N)\n      M=N\n      DO 100 K=M/2, 1, -1\n         CALL DOWNHEAP(K,N,m)\n100   CONTINUE\n101   IT=A(1)\n      A(1)=A(N)\n      A(N)=IT\n      N=N-1\n         CALL DOWNHEAP(1,N,m)\n      IF (N.GT.1) THEN\n         GOTO 101\n      ENDIF\n      WRITE(*,*) ' '\n      WRITE(*,*) 'SORTED ARRAY IS AS FOLLOWING:'\n      CALL PRINT(M)\n      STOP\n      END\n\n      SUBROUTINE PRINT(N)\n      COMMON A(100)\n      INTEGER A\n         DO 100 I=1, N\n            WRITE(*,101) 'DATA ',I,':',A(I)\n100      CONTINUE\n      RETURN\n101   FORMAT(1X,A5,I3,A1,I5)\n      END\n\n      FUNCTION INPUTD(MAXD)\n      COMMON A(100)\n      INTEGER A\n      INTEGER INPUTD\n         N=1\n100      READ(*,101) A(N)\n         WRITE(*,102) 'INPUT DATA',N,':',A(N)\n         N=N+1\n            IF (N.LE.MAXD.AND.A(N-1).NE.-9999) THEN\n               GOTO 100\n            ELSE\n               N=N-1\n            ENDIF\n            IF (A(N).EQ.-9999) THEN\n               N=N-1\n            ENDIF\n         INPUTD=N\n         RETURN\n101   FORMAT(I5)\n102   FORMAT(1X, A11,I3,A1,I5)\n      END\n\n      SUBROUTINE DOWNHEAP(K,N,m)\n      COMMON A(100)\n      INTEGER A\n100   IT=A(K)\n      IF (K.GT.(N/2)) THEN\n         GOTO 102\n      ENDIF\n         J=K+K\n         IF (J.LT.N) THEN\n            IF (A(J).LT.A(J+1)) THEN\n               J=J+1\n            ENDIF\n         ENDIF\n      IF (IT.GE.A(J)) THEN\n         GOTO 101\n      ENDIF\n      A(K)=A(J)\n      A(J)=IT\n      K=J\n      GOTO 100\n101   A(K)=IT\n102   RETURN\n      END",
+            "reason": "Separate labeled statements and blank rows delimit the sort, PRINT, INPUTD and DOWNHEAP routines."
+          }
+        ]
       },
       "p198x3": {
         "items": [

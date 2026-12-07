@@ -323,7 +323,14 @@
         "items": [
           "fort2a-1"
         ],
-        "format": "f"
+        "format": "f",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "      PROGRAM ELIMIN\n\n      DIMENSION A(10,10),B(10,10),X(10,10),IROW(10)\n      LOGICAL SNGULR\n\n      READ (*,*) N,M\n\n      DO 10 I=1,N\n         READ(*,*) (A(I,J),J=1,N),(B(I,J),J=1,M)\n   10 CONTINUE\n\n      CALL GAUELM(N,M,IROW,A,B,SNGULR)\n\n      IF (.NOT. SNGULR) THEN\n\n         CALL BAKSUB(N,M,IROW,A,B,X)\n\n         WRITE(*,'(///)')\n\n         DO 20 I=1,N\n            WRITE(*,1) I,(X(IROW(I),J),J=1,M)\n    1       FORMAT(' X(',I1,') = ',7F10.5)\n   20    CONTINUE\n\n      ELSE\n         WRITE(*,2)\n    2    FORMAT (' Singular Matrix')\n      ENDIF\n\n      END\n\n\n      SUBROUTINE GAUELM(N,M,IROW,A,B,SNGULR)\n      DIMENSION A(10,10), B(10,10),IROW(10)\n      LOGICAL SNGULR\n\n      SNGULR = .FALSE.\n      DO 10 I=1,N\n         IROW(I)=I\n   10 CONTINUE\n\nC     ITERATE : FORM A USING SPP AND PEP STRATEGIES\n      DO 100 I = 1,N\n         DO 150 J=I,N\n            IF (A(IROW(J),I).NE.0.) THEN\n               ITEMP   = IROW(I)\n               IROW(I) = IROW(J)\n               IROW(J) = ITEMP\n               GOTO 155\n            ENDIF\n  150    CONTINUE\n         SNGULR = .TRUE.\n         GOTO 999\n  155    CONTINUE\n\n         K = IROW(I)\n\n         ACCUM = A(K,I)\n         DO 200 J = I,N\n            A(K,J) = A(K,J) / ACCUM\n  200    CONTINUE\n\n         DO 250 IM = 1,M\n            B(K,IM) = B(K,IM) / ACCUM\n  250    CONTINUE\n\n         DO 300 J = I+1,N\n            ACCUM = A(IROW(J),I)\n            A(IROW(J),I) = 0.\n\n            DO 310 IM =1,M\n               B(IROW(J),IM) = B(IROW(J),IM) - ACCUM* B(K,IM)\n  310       CONTINUE\n\n            DO 350 II = I+1,N\n               A(IROW(J),II) = A(IROW(J),II) - ACCUM*A(K,II)\n  350       CONTINUE\n  300    CONTINUE\n  100 CONTINUE\n  999 CONTINUE\n      RETURN\n      END\n\n      SUBROUTINE BAKSUB(N,M,IROW,A,B,X)\n      DIMENSION A(10,10),B(10,10),X(10,10),IROW(10)\n      DOUBLE PRECISION ACCUM\n\nC     THIS SUBROUTINE SOLVES AX=B BY SOLVING FIRST L^C=B^\nC     (FORWARD SUBSTN) THEN U^X = CBAR (BACKWARD SUBSTN) USING\nC     A AND IROW RETURNED BY SUBROUTINE DECOMP.\n\nC     BACKWARD SUBSTITUTION : SOLVE U^X = CBAR FOR DESIRED SOLN X\n\n      DO 10 I = 1,M\n         X(IROW(N),I) = B(IROW(N),I)\n   10 CONTINUE\n\n      DO 70 INDEX = 2,N\n         I=N-INDEX+1\n         DO 60 J=1,M\n            ACCUM = DBLE(B(IROW(I),J))\n            DO 50 K=I+1,N\n               ACCUM=ACCUM-DBLE(A(IROW(I),K))*DBLE(X(IROW(K),J))\n   50       CONTINUE\n            X(IROW(I),J) = SNGL(ACCUM)\n   60    CONTINUE\n   70 CONTINUE\n      RETURN\n      END",
+            "reason": "The fixed-form rows separate declarations, assignments, loop headers, labeled statements and FORMAT records. Blank rows group the numerical steps."
+          }
+        ]
       },
       "basic3a-1": {
         "items": [
@@ -342,7 +349,14 @@
         "items": [
           "fort4a-1"
         ],
-        "format": "f"
+        "format": "f",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "      PROGRAM LINEQ\n\n      DIMENSION A(10,10),B(10,10),XBAR(10,10),S(10),IROW(10)\n      REAL LUD(10,10)\n      LOGICAL SNGULR\n\n      READ (*,'(I1)') N\n\n      DO 10 I=1,N\n         READ(*,'(8F10.2)') (A(I,J),J=1,N)\n   10 CONTINUE\n\n      READ (*,'(I1)') IP\n\n      DO 15 I=1,N\n         READ(*,'(8F10.2)') (B(I,J),J=1,IP)\n   15 CONTINUE\n\n      CALL DECOMP(N,A,LUD,IROW,SNGULR)\n      IF (SNGULR) THEN\n         WRITE(*,1)\n    1    FORMAT(' **** The Matrix is Singular. ***')\n      ELSE\n         CALL FORBAK(N,IP,LUD,IROW,B,XBAR)\n         DO 20 J=1,N\n   20       WRITE(*,2) J,(XBAR(J,K),K=1,IP)\n    2    FORMAT (1X,'X(',I1,') = ',5F13.3)\n      ENDIF\n      END\n      SUBROUTINE DECOMP(N,A,LUD,IROW,SNGULR)\n      REAL A(10,10), S(10),LUD(10,10),MTHPVT\n      INTEGER IROW(10)\n      DOUBLE PRECISION ACCUM\n      LOGICAL SNGULR\nC\nC     Given an N by N matrix A, this subroutine returns:\nC         LUD(N,N) = LU-Decomposition of A^ = L^*U^\nC         IROW(N)  = Row order vector\nC         CONDIT   = Conditon indicator (0 if singular)\nC\nC     Note : Row K of [A^:B^:S^:L^\\U^] is Row IROW(K) of\nC                           [A:B:S:LUD]\nC\nC     SNGULR is set to true if for some M all L^\\S^ ratios are<EPS.\nC     If A is not singular, CONDIT = CP(A) = L^(N,N)/S^(N)\nC\n\nC     Iitialize SNGULR,IROW AND S\n\n      EPS = 1E-10\n      SNGULR = .FALSE.\n      DO 10 I=1,N\n         IROW(I)=I\nC        ******SET S(I)= LARGEST ABS VALUE IN ROW I OF A\n         S(I)=0.\n         DO 5 J=1,N\n            S(I)=AMAX1(S(I),ABS(A(I,J)))\n    5    CONTINUE\n   10 CONTINUE\n\nC     ITERATE : FORM LUD USING SPP AND PEP STRATEGIES\n\n      DO 100 M=1,N\nC     ***** GET ENTRIES OF COLUMN M OF L^\n\n         KSTOP = M-1\n         DO 25 I=M,N\n            II = IROW(I)\n            ACCUM = DBLE(A(II,M))\n            IF (M.NE.1) THEN\n               DO 15 K=1,KSTOP\n                  ACCUM = ACCUM-DBLE(LUD(II,K))*dble(LUD(IROW(K),M)\n   15          CONTINUE\n            ENDIF\n            LUD(II,M) = SNGL(ACCUM)\n   25    CONTINUE\n\n\nC     ******* SET CONDIT = LARGEST L^/S^ RATIO OF COLUMN M OF L^\n\n         CONDIT = 0.\n         DO 30 K=M,N\n            RATIO = ABS(LUD(IROW(K),M))/S(IROW(K))\n            IF (RATIO.GE.CONDIT) THEN\n               CONDIT = RATIO\n               KPVT = K\n            ENDIF\n   30    CONTINUE\n         IF (KPVT.NE.M) THEN\n            IM = IROW(KPVT)\n            IROW(KPVT)=IROW(M)\n            IROW(M)=IM\n         ENDIF\n         IM = IROW(M)\n         MTHPVT = LUD(IM,M)\n\n         IF ((CONDIT.LE.EPS).OR.(ABS(MTHPVT).LE.EPS)) SNGULR=.TRUE.\n         IF (SNGULR .OR. (M.EQ.N)) RETURN\n\n         JSTART = M+1\n         DO 55 J=JSTART , N\n            ACCUM = DBLE(A(IM,J))\n            IF (M.NE.1) THEN\n               DO 45 K=1,KSTOP\n                  ACCUM = ACCUM-DBLE(LUD(IM,K))*dble(LUD(IROW(K),J))\n   45          CONTINUE\n            ENDIF\n            LUD(IM,J)=SNGL(ACCUM)/MTHPVT\n   55    CONTINUE\n\n  100 CONTINUE\n\n      END\n      SUBROUTINE FORBAK(N,P,LUD,IROW,B,XBAR)\n      INTEGER IROW(10),P\n      REAL B(10,10),XBAR(10,10),LUD(10,10),ITHPVT\n      DOUBLE PRECISION ACCUM\n\nC     THIS SUBROUTINE SOLVES AX=B BY SOLVING FIRST L^C=B^\nC     (FORWARD SUBSTN) THEN U^X = CBAR (BACKWARD SUBSTN) USING\nC     LUD AND IROW RETURNED BY SUBROUTINE DECOMP.\n\nC     FORWARD SUBSTITUTION SOLVE L^C = B^ FOR CBAR (PUT IN XBAR)\n      DO 40 I=1,N\n         II=IROW(I)\n         ITHPVT = LUD(II,I)\n         KSTOP = I-1\n         DO 30 J=1,P\n            ACCUM = DBLE(B(II,J))\n            IF (I.NE.1) THEN\n               DO 10 K=1,KSTOP\n                  ACCUM = ACCUM-DBLE(LUD(II,K))*DBLE(XBAR(K,J))\n   10          CONTINUE\n            ENDIF\n            XBAR(I,J) = SNGL(ACCUM)/ITHPVT\n   30    CONTINUE\n   40 CONTINUE\n      IF (N.EQ.1) RETURN\n\nC     BACKWARD SUBSTITUTION : SOLVE U^X = CBAR FOR DESIRED SOLN XBAR\n\n      DO 70 INDEX = 2,N\n         I=N-INDEX+1\n         KSTART = I+1\n         DO 60 J=1,P\n            ACCUM = DBLE(XBAR(I,J))\n            DO 50 K=KSTART,N\n               ACCUM=ACCUM-DBLE(LUD(IROW(I),K))*DBLE(XBAR(K,J))\n   50       CONTINUE\n            XBAR(I,J) = SNGL(ACCUM)\n   60    CONTINUE\n   70 CONTINUE\n      RETURN\n      END",
+            "reason": "The fixed-form rows separate declarations, assignments, loop headers, labeled statements and FORMAT records. Blank rows group the numerical steps."
+          }
+        ]
       },
       "inverse-output-1": {
         "items": [
@@ -367,7 +381,14 @@
         "items": [
           "fort6-1"
         ],
-        "format": "f"
+        "format": "f",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "      PROGRAM\n\n      DIMENSION A(10,10),B(10,10),XBAR(10,10),S(10),IROW(10)\n      REAL LUD(10,10)\n      LOGICAL SNGULR\n\n      READ (*,'(I1)') N\n\n      DO 10 I=1,N\n         READ(*,'(8F10.2)') (A(I,J),J=1,N)\n   10 CONTINUE\n\n      DO 15 I=1,N\n         DO 16 J=1,N\n            B(I,J)=0.0\n   16    CONTINUE\n         B(I,I)=1.0\n   15 CONTINUE\n\n      CALL DECOMP(N,A,LUD,IROW,SNGULR)\n      IF (SNGULR) THEN\n         WRITE(*,1)\n    1    FORMAT(' **** The Matrix is Singular. ***')\n      ELSE\n         CALL FORBAK(N,N,LUD,IROW,B,XBAR)\n\n         DT = 1.0\n         DO 30 I=1,N\n            DT = DT*LUD(IROW(I),I)\n   30    CONTINUE\n         KNT=0\n         DO 40 I=1,N\n            II=IROW(I)\n            DO 40 J=I+1,N\n               IF (II.GT.IROW(J)) KNT=KNT+1\n   40    CONTINUE\n         IF ((KNT/2)*2 .NE. KNT)   DT = -DT\n\n         WRITE(*,3) DT\n    3    FORMAT(1H0,' *** Determinant is ',F12.5//)\n         DO 20 J=1,N\n   20    WRITE(*,2) J,(XBAR(J,K),K=1,N)\n    2    FORMAT (1X,'X(',I1,') = ',5F13.3)\n      ENDIF\n      END",
+            "reason": "The fixed-form rows separate declarations, assignments, loop headers, labeled statements and FORMAT records. Blank rows group the numerical steps."
+          }
+        ]
       },
       "iteration-output-1": {
         "items": [
@@ -392,7 +413,14 @@
         "items": [
           "fort8a-1"
         ],
-        "format": "f"
+        "format": "f",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "$NOFLOATCALLS\n      PROGRAM RITER\n\n      DIMENSION A(10,10),B(10),X(10),IT(10)\n\n      READ (*,'(I1)') N\n\n      DO 10 I=1,N\n         READ(*,*) (A(I,J),J=1,N),B(I)\n   10 CONTINUE\n         READ(*,*) (IT(I), I=1,N)\n\n      CALL GAUSDL(N,IT,A,B,X)\n\n      DO 20 I=1,N\n         WRITE(*,1) I,X(I)\n    1    FORMAT(' X(',I1,') = ',F10.6)\n   20 CONTINUE\n\n      END\n\n\n      SUBROUTINE GAUSDL(N,IT,A,B,X)\n\n      DIMENSION A(10,10),B(10),X(10),XNEW(10),IT(10)\n\n\n      DO 100 I=1,N\n         X(I) = 0.\n         XNEW(I) = 0.\n  100 CONTINUE\n\n      DO 900 K = 1,100\n\n         DX = 0.0\n\n         DO 200 I=1,N\n            TEMP = 0.\n            DO 250 J=1,N\n  250          TEMP = TEMP + A(IT(I),J)*XNEW(J)\n            TEMP = TEMP - A(IT(I),IT(I))*XNEW(IT(I))\n            XNEW(IT(I)) = (B(IT(I)) - TEMP ) / A(IT(I),IT(I))\n            DTEMP = ABS(XNEW(IT(I)) - X(IT(I)))\n            IF (DTEMP.GT.DX) DX = DTEMP\n  200    CONTINUE\n\n         DO 300 I=1,N\n            X(I) = XNEW(I)\n  300    CONTINUE\n\n         IF (DX.LT.0.000001) GOTO 950\n\n  900 CONTINUE\n\n      WRITE (*,1)\n    1 FORMAT ( ' I can not find any solution.'/\n     &         ' Please change the order of equation.')\n\n  950 RETURN",
+            "reason": "The compiler directive occupies its own row. The ampersand in column six explicitly continues the quoted output arguments. Labels, assignments and routine endings retain their separate rows."
+          }
+        ]
       }
     },
     "0007": {

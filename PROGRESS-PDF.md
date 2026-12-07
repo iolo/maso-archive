@@ -6348,3 +6348,10 @@ formats. Each period in the remote-block example occupies its own
 placeholder row. October article 0012 retains the standalone labels
 between the computed GO TO and the loop terminator. All 91 reader
 article projections regenerated exactly.
+
+August and September 1985, February, April and October 1987 Fortran
+pass. Eight numerical and control-flow listings retain 727 breaks.
+The September RITER program has an explicit column-six ampersand
+before the continued output argument. February's sort sets K to 1
+on a separate row before calling DOWNHEAP. April supplies 1 directly
+in the call. All 114 reader article projections regenerated exactly.
