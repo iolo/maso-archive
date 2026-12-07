@@ -10079,3 +10079,9 @@ October 1985 article 0001. Reviewed twelve dumps using their restored
 address columns. The sector displays advance by eight bytes, including
 four displays that extend through A200. The sample and boot dumps advance
 by sixteen bytes. The October reader export matched its pre-review build.
+
+October 1985 article 0003. Reviewed five curve-fitting output examples.
+The seven candidate curves have separate result rows. The selected curve
+has one detail row per input pair. Both BASIC and FORTRAN show three
+indexed coefficients for degree two and four for degree three. The
+reader export matched the preceding October build.

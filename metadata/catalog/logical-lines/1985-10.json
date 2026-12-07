@@ -506,7 +506,8 @@
           "worked-output"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the five indexed input prompts, seven curve comparisons and five detail rows. The headings and horizontal rules separate the two tables."
       },
       "basic-curfit": {
         "blocks": [
@@ -556,28 +557,32 @@
           "basic-output-m2"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the coefficient table rows. Each of the 3 coefficients has a separate index. The determination index follows the closing rule and blank row."
       },
       "basic-output-m3": {
         "blocks": [
           "basic-output-m3"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the coefficient table rows. Each of the 4 coefficients has a separate index. The determination index follows the closing rule and blank row."
       },
       "fortran-output-m2": {
         "blocks": [
           "fortran-output-m2"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the six indexed data-pair prompts and the coefficient table rows. Each of the 3 coefficients has a separate index. The determination index follows the closing rule and blank row."
       },
       "fortran-output-m3": {
         "blocks": [
           "fortran-output-m3"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the six indexed data-pair prompts and the coefficient table rows. Each of the 4 coefficients has a separate index. The determination index follows the closing rule and blank row."
       },
       "polfit-basic-a": {
         "blocks": [
