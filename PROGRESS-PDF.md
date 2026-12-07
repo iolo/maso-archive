@@ -8391,3 +8391,11 @@ ifdef, ifndef, else and endif directives established 27 more Keep
 boundaries across eight exports. The 7,742-export audit retained all
 earlier decisions. Both macro definitions with explicit trailing
 backslashes already have individual Keep records in their catalogs.
+
+Collection C preprocessing review, DOS header paths and trailing line
+comments. November 1987 article 0002 includes sys\stat.h. March 1993
+article 0014 annotates its includes with Korean comments. Recognized
+backslashes between header path components and directives ending in
+line comments, excluding a comment ending in a continuation backslash.
+This identified 36 additional Keep boundaries in seven exports. The
+7,742-export audit preserved all prior fields and boundary decisions.
