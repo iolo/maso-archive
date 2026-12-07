@@ -1079,21 +1079,40 @@
           "a-constructor-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "CEX2Dlg::CMyDlg(CWnd* pParent /*=NULL*/)\n  : CDialog(CMyDlg::IDD, pParent)",
+            "reason": "The indented colon introduces the base-class initializer on its own row."
+          }
+        ]
       },
       "a-initialize-code": {
         "blocks": [
           "a-initialize-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [
+          {
+            "match": "  CScrollBar* pSB = (CScrollBar*) GetDlgItem(\n      IDC_SCROLLBAR1);",
+            "replacement": "  CScrollBar* pSB = (CScrollBar*) GetDlgItem(IDC_SCROLLBAR1);"
+          }
+        ]
       },
       "a-scroll-code": {
         "blocks": [
           "a-scroll-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "void CEX2Dlg::OnVScroll(UINT nSBCode,\n        UINT mPos,\n        CScrollBar* pScrollBar)",
+            "reason": "The second and third parameter declarations align on their own rows in the handler signature."
+          }
+        ]
       },
       "b-value-code": {
         "blocks": [
@@ -1107,7 +1126,12 @@
           "b-ok-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [
+          {
+            "match": "  CScrollBar* pSB = (CScrollBar*) GetDlgItem\n    (IDC_SCROLLBAR1);",
+            "replacement": "  CScrollBar* pSB = (CScrollBar*) GetDlgItem(IDC_SCROLLBAR1);"
+          }
+        ]
       },
       "b-enable-code": {
         "blocks": [

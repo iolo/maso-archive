@@ -7954,3 +7954,11 @@ examples. Kept the existing two joins in the range diagnostic and
 recorded seven Keep decisions, including the indented base-class list,
 constructor body, paired template examples and cleanup before rethrow.
 The full March reader export matched the preceding build byte for byte.
+
+March 1995 article 0039, dialog and scrollbar handlers. Reviewed all
+13 examples. Joined the GetDlgItem call in OnInitDialog and OnOK.
+The declarations split the same expression on opposite sides of the
+opening parenthesis. Four other handlers show the complete call on one
+row. Kept the aligned OnVScroll parameters and the indented base-class
+initializer. Verified the full March reader export with only the two
+recorded joins applied.
