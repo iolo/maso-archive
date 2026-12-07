@@ -9426,3 +9426,11 @@ and 42 remain Uncertain. Only one of those 71 internal continuations
 begins with digits. In maze-main line 2010 the fragment starts with
 39 followed by a colon and VLIN. Its existing uncertainty remains
 attached to line 2010. All 152 June exports matched the previous build.
+
+July 1984 articles 0018, 0027 and 0030. Recorded 2,013 Keep boundaries
+in 15 CP/M transcripts and two monitor dumps. Checked every restored
+address. The music-card dump jumps from 5720 to 6000. The Yut dump
+starts with three bytes at 07FD and skips 1CC0 and 1F60 later in the
+listing. The addressed rows establish the breaks across these gaps.
+The TYPE and PIP transcripts independently preserve the opening DUMP.ASM
+comment rows. All 116 rebuilt July exports matched the reader.

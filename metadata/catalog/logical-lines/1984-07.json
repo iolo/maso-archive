@@ -2421,11 +2421,13 @@
     "0018": {
       "cat": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 7 internal breaks. The directory rows sit between the CAT prompt and its 23-file total."
       },
       "cat-com": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 6 internal breaks. The filtered directory rows sit between the command and its 19-file total."
       },
       "cat-mbasic": {
         "format": "txt",
@@ -2434,27 +2436,33 @@
             "match": "Total 24k in 1 files,\n8k available",
             "replacement": "Total 24k in 1 files, 8k available"
           }
-        ]
+        ],
+        "boundary_review": "Keep 2 internal breaks. A single file entry separates the prompt and total."
       },
       "ddt": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 2 internal breaks. The version banner precedes the NEXT and PC headings and their values."
       },
       "directory-all": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 11 internal breaks. The command occupies its own row. Each output row starts with the drive identifier."
       },
       "directory-b": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 12 internal breaks. The command occupies its own row. Each output row starts with the drive identifier."
       },
       "directory-com": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 10 internal breaks. The command occupies its own row. Each output row starts with the drive identifier."
       },
       "dump-excerpt": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 10 internal breaks. TYPE displays separate comment rows, the origin directive and two equates. PIP repeats the same opening."
       },
       "mft": {
         "format": "txt",
@@ -2462,31 +2470,38 @@
       },
       "pip-console": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 15 internal breaks. The echoed source has individual comment and directive rows, including two final EQU rows."
       },
       "pip-echo": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 8 internal breaks. Each echoed comment carries its own semicolon. The abbreviated ORG occupies a separate row."
       },
       "pip-stat": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 4 internal breaks. The table headings, two file records and free-space total occupy distinct rows."
       },
       "stat-dsk": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 9 internal breaks. Each numeric row reports a different drive characteristic."
       },
       "stat-mft": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 3 internal breaks. The file record falls between the headings and the free-space total."
       },
       "stat-remap": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 3 internal breaks. Each row assigns a separate logical device."
       },
       "stat-val": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 10 internal breaks. The command options, attribute list and four device mapping rows have distinct labels or fields."
       },
       "submit": {
         "format": "txt",
@@ -2939,7 +2954,8 @@
     "0027": {
       "music-card-hex": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1070 internal breaks. Eight-byte addresses advance from 4000 through 5720, then resume at 6000 through 6A48."
       }
     },
     "0028": {
@@ -2963,7 +2979,8 @@
       },
       "yut-hex-dump": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 831 internal breaks. The three-byte opening at 07FD leads to 0800. The eight-byte address progression skips 1CC0 and 1F60. Explicit addresses establish the rows on both sides of each gap."
       }
     },
     "0031": {
