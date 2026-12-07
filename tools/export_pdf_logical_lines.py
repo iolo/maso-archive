@@ -496,7 +496,14 @@ def export_reading_items(plan, output, reader):
                 framed = '\n' + original['text']
                 if framed.count('\n' + old) != 1:
                     raise ValueError(f'{key}/{group}: correction target missing or ambiguous')
-                text = framed.replace('\n' + old, '\n' + item['text'].rstrip('\n') + '\n')[1:]
+                replacement = item['text'].rstrip('\n')
+                if 'replace_suffix' in spec:
+                    row, = spec['replace_rows']
+                    suffix = spec['replace_suffix']
+                    if not suffix or not row.endswith(suffix) or '\n' in replacement:
+                        raise ValueError(f'{key}/{group}: invalid single-line erratum')
+                    replacement = row[:-len(suffix)] + replacement
+                text = framed.replace('\n' + old, '\n' + replacement + '\n')[1:]
             elif 'figure_rows' in spec:
                 ids = [spec['caption']]
                 items = reading['items']

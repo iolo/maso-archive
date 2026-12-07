@@ -98,3 +98,7 @@ alongside it.
 The final volunteer reading-room build passed the 320-pixel browser
 check for all 138 July listings. Each downloaded payload and clipboard
 copy matched the generated file byte for byte.
+
+September article 0026 reprints the pointer example from article 0001.
+The corrected BASIC download uses the legible 6D bytes in lines 10, 30
+and 50.

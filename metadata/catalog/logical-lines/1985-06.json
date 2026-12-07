@@ -60,6 +60,18 @@
         "omit_rows": [
           "----- NEXT OBJECT FILE NAME IS ALEII"
         ]
+      },
+      "hello-corrected": {
+        "format": "bas",
+        "corrected_from": "hello-a-1.bas",
+        "replace_rows": [
+          "20 PRINT D$;\"BLOAD ALEROM\""
+        ],
+        "correction": {
+          "volume": "1985-09",
+          "article": "0026",
+          "item": "ale-line-1"
+        }
       }
     },
     "0004": {
@@ -816,6 +828,58 @@
           "transfer-1"
         ],
         "format": "txt"
+      },
+      "disk-loader-corrected": {
+        "format": "bas",
+        "corrected_from": "loader-1.bas",
+        "replace_rows": [
+          "10 SCREEN 0:COLOR 15,0,0:KEY OFF:CLS",
+          "20 LOCATE 11,12:PRINT\"Program Loading\"",
+          "30 BLOAD\"cas:\":' <= This is load .",
+          "40 DATA F3,3E,A8,D3,A8,21,00,A0",
+          "50 DATA 11,00,40,01,FF,1F,ED,B0",
+          "60 DATA 3E,00,32,00,A0,21,00,A0",
+          "70 DATA 11,01,A0,01,FF,1F,ED,B0",
+          "80 DATA C3,6c,4f,C9,-",
+          "90 A=&HEEA0",
+          "100 READ A$:H=VAL(\"&H\"+A$)",
+          "110 IF A$=\"-\" THEN 140",
+          "120 POKE A,H:A=A+1",
+          "130 GOTO 100",
+          "140 ' Program Begin",
+          "150 DEF USR=&HEEA0",
+          "160 A=USR(0)"
+        ],
+        "correction": {
+          "volume": "1985-09",
+          "article": "0026",
+          "item": "monitor-loader-1"
+        }
+      },
+      "transfer-corrected": {
+        "format": "txt",
+        "corrected_from": "transfer-1.txt",
+        "replace_rows": [
+          "EEA0- F3     DI",
+          "EEA1- 3EA8   LD   A,A8H",
+          "EEA3- D3A8   OUT  A8H,A",
+          "EEA5- 2100A0 LD   HL,A000H",
+          "EEA8- 110040 LD   DE,4000H",
+          "EEAB- 01FF1F LD   BC,1FFFH",
+          "EEAE- EDB0   LDIR",
+          "EEB0- 3E00   LD   A,00H",
+          "EEB2- 3200A0 LD   (A000H),A",
+          "EEB5- 2100A0 LD   HL,A000H",
+          "EEB8- 1101A0 LD   DE,A001H",
+          "EEBB- 01FF1F LD   BC,1FFFH",
+          "EEBE- EDB0   LDIR",
+          "EEC0- C36C4F JP   4F6CH"
+        ],
+        "correction": {
+          "volume": "1985-09",
+          "article": "0026",
+          "item": "machine-1"
+        }
       }
     },
     "0038": {

@@ -91,3 +91,7 @@ prompt, which have separate text downloads.
 
 All 146 August links and clipboard copies matched the generated files
 in the volunteer reading room at a 320-pixel viewport.
+
+September article 0026 supplies the missing tail of the typing game's
+line 270. Article 0039 now offers a corrected BASIC download beside the
+August text that ends the line with HC.

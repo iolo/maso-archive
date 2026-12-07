@@ -63,3 +63,22 @@ python3 -m tools.scan_cleanup --verify archive/scans/1985-09
 ```
 
 See [progress](../PROGRESS-SCANS.md) and the [plan](../PLAN-SCANS.md).
+
+### September 1985 logical-line pass
+
+The first 15 articles yield 72 exports. The numerical methods article
+separates four BASIC and four fixed-form FORTRAN listings from the
+worked results. The debugging column's damaged MSX LIST output retains
+the standalone number 18696 before lines 20 and 30.
+
+The debugging column also supplies five corrected downloads for earlier
+volumes. June article 0003 gains the revised ALE loader line 20, and
+June article 0037 gains the revised disk loader and transfer routine
+starting at 9F00. The reprint of July article 0001 resolves all three
+uncertain pointer bytes as 6D. In August article 0039 the published
+suffix replaces the trailing HC in line 270. The original listings
+and September's corrections can be inspected separately. The checksum
+correction mentions address 415B, while August's addressed rows start
+at 4150 and 4158. Its intended target remains unverified.
+
+Five September articles and the browser checks remain.

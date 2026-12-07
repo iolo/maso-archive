@@ -91,3 +91,7 @@ the printed object bytes encode one. The source export keeps all three.
 All 149 June exports matched their generated reader entries. At a
 320-pixel viewport, the decoded download and clipboard copy of each
 listing matched the generated file byte for byte.
+
+September article 0026 supplies corrected editions of the ALE loader
+and MSX monitor disk loader and transfer routine. These three downloads
+accompany the June print transcriptions in articles 0003 and 0037.

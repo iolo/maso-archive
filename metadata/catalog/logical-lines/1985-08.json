@@ -1160,6 +1160,19 @@
           "shapes-left-1"
         ],
         "format": "txt"
+      },
+      "typing-corrected": {
+        "format": "bas",
+        "corrected_from": "basic-left-1.bas",
+        "replace_rows": [
+          "270 GOSUB 300: FOR L = 1 TO 20: POKE 768,50: POKE 769,30: CALL 770: POKE 768,200: POKE 769,30: CALL 770: NEXT L:HC"
+        ],
+        "replace_suffix": "HC",
+        "correction": {
+          "volume": "1985-09",
+          "article": "0026",
+          "item": "typing-line-1"
+        }
       }
     }
   }
