@@ -8470,3 +8470,12 @@ example preserves separate omission rows and annotated case labels.
 The two list-selection handlers indent LB_GETCURSEL on an argument row.
 The bitmap example separates device-context creation, selection, copy
 and deletion. Regenerated and compared all 322 July reader entries.
+
+July 1995 article 0057, nine writer and text-image declarations.
+Compared the restored text with its mapped PDF regions. Joined the
+writeTextOn coordinate pair and the classNameIs pointer return type
+to its method name using one space at each break. Kept three breaks
+in distinct method signatures and hanging indentation. Six parameter
+or declarator breaks remain Uncertain. Rebuilt July and verified that
+only the two intended export texts changed. The collection reader audit
+passed across 7,742 paper exports.

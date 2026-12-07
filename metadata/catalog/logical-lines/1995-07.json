@@ -3215,6 +3215,13 @@
             "match": "characterTableImageFile\nName",
             "replacement": "characterTableImageFileName"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "ByteMapBasedASCIIWriter(char far *characterTableImageFileName, ColorRGB far& textColorA, byte far *currentPalette,\nText far *textPtrA = NULL)",
+            "reason": "The scan breaks the filename identifier in the preceding row, already repaired in the restored text. The remaining break follows a complete parameter and could also be a source newline."
+          }
         ]
       },
       "a-writer-destructor": {
@@ -3229,7 +3236,14 @@
           "a-writer-class-functions"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "virtual classType classTypeIs() const,\nvirtual char far *classNameIs() const",
+            "reason": "Each row begins a separate virtual method signature with the same indentation."
+          }
+        ]
       },
       "a-tableptr-prototype": {
         "blocks": [
@@ -3262,7 +3276,14 @@
           "a-change-color-prototype"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "void changeTextColorBy( ColorRGB far& textColorA,\nbyte far *currentPalette)",
+            "reason": "The next parameter starts at the left margin. The source does not distinguish an intentional parameter break from column wrapping."
+          }
+        ]
       },
       "a-row-prototype": {
         "blocks": [
@@ -3311,7 +3332,15 @@
           "a-write-prototype"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "virtual void writeTextOn(ByteMappedImage far& dest, int destX,\nint destY, int width, int height)",
+            "reason": "The proportional text reaches the column edge after destX and resumes at the left margin with destY in the same coordinate pair.",
+            "replacement": "virtual void writeTextOn(ByteMappedImage far& dest, int destX, int destY, int width, int height)"
+          }
+        ]
       },
       "a-writer-struct": {
         "blocks": [
@@ -3393,7 +3422,14 @@
           "b-framenode-declaration"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "struct FrameNode{struct Frame {int left, top, width, height;}\nframe; FrameNode far *next;} frameNode",
+            "reason": "The second row names the instance of the nested Frame type. The break after its closing brace could belong to either the declaration layout or the column."
+          }
+        ]
       },
       "b-textimage-constructor": {
         "blocks": [
@@ -3414,7 +3450,15 @@
           "b-class-functions"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "virtual classType classTypeIs() const = 0, virtual char far *\nclassNameIs() const = 0",
+            "reason": "The column splits the second virtual method between its pointer return type and its name. The two method declarations themselves are printed consecutively on the first row.",
+            "replacement": "virtual classType classTypeIs() const = 0, virtual char far * classNameIs() const = 0"
+          }
+        ]
       },
       "b-size-functions": {
         "blocks": [
@@ -3435,7 +3479,14 @@
           "b-change-text-prototype"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "void changeTextPtrBy( Text far *textPtrA,\nint startCursorPositionA = 0 )",
+            "reason": "The defaulted second parameter starts a fresh row despite space remaining on the first. The scan does not establish the source formatting."
+          }
+        ]
       },
       "b-start-prototype": {
         "blocks": [
@@ -3477,7 +3528,14 @@
           "b-change-writer-alternatives"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "void changeWriterBy( BitMapBasedWriter far *writerPtrA );\nvoid changeWriterBy( PackedPixelMapBasedWriter far\n   *writerPtrA );",
+            "reason": "The first row is a complete overload. The second overload uses a hanging indent for its pointer parameter on the third row."
+          }
+        ]
       },
       "b-numframe-prototype": {
         "blocks": [
@@ -3512,7 +3570,14 @@
           "b-copy-prototype"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "friend void copyArea(const TextImage far& src,\nconst ByteMappedImage far& dest, int srcX,\nint srcY, int width, int height, int destX, int destY)",
+            "reason": "All three rows start at the left margin and end at parameter boundaries. The scan does not distinguish deliberate parameter grouping from typesetting."
+          }
+        ]
       },
       "b-copy-alternatives": {
         "blocks": [
