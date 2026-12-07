@@ -4604,7 +4604,29 @@
           "prefix": "^(?:[0-9A-F]{4}'?)?\\t[0-9A-F '.]*\\t",
           "rows": 98,
           "continuation_pattern": "[0-9A-F]{4}'\\t[0-9A-F]{2}(?: [0-9A-F]{2}){0,2}\\t\\t\\t",
-          "object_continuations": 22
+          "object_continuations": 22,
+          "keep_after_physical_rows": [
+            [
+              1,
+              66
+            ],
+            [
+              68,
+              75
+            ],
+            [
+              77,
+              89
+            ],
+            [
+              91,
+              95
+            ],
+            [
+              97,
+              97
+            ]
+          ]
         },
         "logical_joins": [
           {

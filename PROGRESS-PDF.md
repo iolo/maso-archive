@@ -10810,3 +10810,13 @@ retained comment rows. In February 1985 article 0002, the Speed Text
 source retains 431 internal breaks. Its object-code continuation at
 90E6 remains in the archive. The collection reader audit verified all
 7,756 paper exports.
+
+Mixed listing verification across six paper volumes. August 1984
+article 0018, CP/M Listing 4, retains 93 boundaries and joins four
+DEFM strings. March 1985 article 0038 retains nine breaks between
+the ORG directive and its instruction rows. September 1987 article
+0026 retains 77 numbered boundaries, with the TABLE comment joined
+to statement 56. The July 1985 token definition, October 1987 GET
+and INPUT examples, and 56 January 1988 command syntax and example
+exports each reproduce one logical row. Verified all 62 exports
+against the restored text in the collection reader audit.

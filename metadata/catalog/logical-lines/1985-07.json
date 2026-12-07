@@ -997,7 +997,8 @@
         "scan_assembly_columns": {
           "prefix": "D0D0:45 4E C4  (?P<ordinal>428) ",
           "first": 428,
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "lisa-demo-1": {

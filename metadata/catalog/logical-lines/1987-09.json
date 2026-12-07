@@ -1674,7 +1674,13 @@
           "first": 1,
           "rows": 78,
           "object_continuations": 15,
-          "continuation_pattern": "[0-9A-F]{4}:(?: [0-9A-F]{2})+"
+          "continuation_pattern": "[0-9A-F]{4}:(?: [0-9A-F]{2})+",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              77
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -1683,7 +1689,8 @@
             "replacement": "037F: 0A 1B 5E                56 TABLE HEX 0A1B5E00B4008000 ;LF+ESC+^+m+n1+n2\n0382: 00 B4 00 80 00",
             "reason": "The unnumbered semicolon comment explains the bytes of TABLE on statement 56. The intervening row contains its remaining object bytes. After removing the printout columns, the reviewed passage matches list4.asm row 56."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 77 breaks between separately numbered statements. The existing Join places the TABLE comment on statement 56."
       },
       "list5": {
         "items": [

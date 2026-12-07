@@ -1901,7 +1901,8 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "서식 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd01-example": {
@@ -1912,7 +1913,8 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "예 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd02-syntax": {
@@ -1923,7 +1925,8 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "서식 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd02-example": {
@@ -1934,7 +1937,8 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "예 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd03-syntax": {
@@ -1950,7 +1954,8 @@
         ],
         "scan_assembly_columns": {
           "prefix": "서식 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd03-example": {
@@ -1961,7 +1966,8 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "예 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd04-syntax": {
@@ -1977,7 +1983,8 @@
         ],
         "scan_assembly_columns": {
           "prefix": "서식 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd04-example": {
@@ -1988,7 +1995,8 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "예 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd05-syntax": {
@@ -2004,7 +2012,8 @@
         ],
         "scan_assembly_columns": {
           "prefix": "서식 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd05-example": {
@@ -2015,7 +2024,8 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "예 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd06-syntax": {
@@ -2026,7 +2036,8 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "서식 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd06-example": {
@@ -2037,7 +2048,8 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "예 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd07-syntax": {
@@ -2053,7 +2065,8 @@
         ],
         "scan_assembly_columns": {
           "prefix": "서식 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd07-example": {
@@ -2064,7 +2077,8 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "예 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd08-syntax": {
@@ -2075,7 +2089,8 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "서식 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd08-example": {
@@ -2086,7 +2101,8 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "예 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd09-syntax": {
@@ -2106,7 +2122,8 @@
         ],
         "scan_assembly_columns": {
           "prefix": "서식 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd09-example": {
@@ -2117,7 +2134,8 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "예 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd10-syntax": {
@@ -2137,7 +2155,8 @@
         ],
         "scan_assembly_columns": {
           "prefix": "서식 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd10-example": {
@@ -2148,7 +2167,8 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "예 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd11-syntax": {
@@ -2159,7 +2179,8 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "서식 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd11-example": {
@@ -2170,7 +2191,8 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "예 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd12-syntax": {
@@ -2186,7 +2208,8 @@
         ],
         "scan_assembly_columns": {
           "prefix": "서식 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd12-example": {
@@ -2197,7 +2220,8 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "예 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd13-syntax": {
@@ -2213,7 +2237,8 @@
         ],
         "scan_assembly_columns": {
           "prefix": "서식 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd13-example": {
@@ -2224,7 +2249,8 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "예 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd14-syntax": {
@@ -2240,7 +2266,8 @@
         ],
         "scan_assembly_columns": {
           "prefix": "서식 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd14-example": {
@@ -2251,7 +2278,8 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "예 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd15-syntax": {
@@ -2262,7 +2290,8 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "서식 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd15-example": {
@@ -2273,7 +2302,8 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "예 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd16-syntax": {
@@ -2289,7 +2319,8 @@
         ],
         "scan_assembly_columns": {
           "prefix": "서식 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd16-example": {
@@ -2300,7 +2331,8 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "예 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd17-syntax": {
@@ -2311,7 +2343,8 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "서식 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd17-example": {
@@ -2322,7 +2355,8 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "예 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd18-syntax": {
@@ -2338,7 +2372,8 @@
         ],
         "scan_assembly_columns": {
           "prefix": "서식 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd18-example": {
@@ -2349,7 +2384,8 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "예 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd19-syntax": {
@@ -2365,7 +2401,8 @@
         ],
         "scan_assembly_columns": {
           "prefix": "서식 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd19-example": {
@@ -2376,7 +2413,8 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "예 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd20-syntax": {
@@ -2392,7 +2430,8 @@
         ],
         "scan_assembly_columns": {
           "prefix": "서식 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd20-example": {
@@ -2403,7 +2442,8 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "예 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd21-syntax": {
@@ -2419,7 +2459,8 @@
         ],
         "scan_assembly_columns": {
           "prefix": "서식 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd21-example": {
@@ -2430,7 +2471,8 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "예 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd22-syntax": {
@@ -2446,7 +2488,8 @@
         ],
         "scan_assembly_columns": {
           "prefix": "서식 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd22-example": {
@@ -2457,7 +2500,8 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "예 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd22-second-example": {
@@ -2480,7 +2524,8 @@
         ],
         "scan_assembly_columns": {
           "prefix": "서식 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd23-example": {
@@ -2491,7 +2536,8 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "예 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd24-syntax": {
@@ -2507,7 +2553,8 @@
         ],
         "scan_assembly_columns": {
           "prefix": "서식 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd24-example": {
@@ -2518,7 +2565,8 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "예 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd25-syntax": {
@@ -2534,7 +2582,8 @@
         ],
         "scan_assembly_columns": {
           "prefix": "서식 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd25-example": {
@@ -2545,7 +2594,8 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "예 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd26-syntax": {
@@ -2561,7 +2611,8 @@
         ],
         "scan_assembly_columns": {
           "prefix": "서식 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd26-example": {
@@ -2572,7 +2623,8 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "예 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd27-syntax": {
@@ -2583,7 +2635,8 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "서식 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd27-example": {
@@ -2594,7 +2647,8 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "예 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd28-syntax": {
@@ -2610,7 +2664,8 @@
         ],
         "scan_assembly_columns": {
           "prefix": "서식 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       },
       "cmd28-example": {
@@ -2621,7 +2676,8 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "예 : ",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         }
       }
     },

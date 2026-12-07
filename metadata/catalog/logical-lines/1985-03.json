@@ -3550,7 +3550,13 @@
         "scan_assembly_columns": {
           "preamble": "ORG\t0E000H\n",
           "prefix": "^[0-9A-F]{4}\\t[0-9A-F ]+\\t",
-          "rows": 9
+          "rows": 9,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              9
+            ]
+          ]
         },
         "boundary_review": "Keep all breaks. The ORG directive and nine instructions match row for row between the addressed report and source. The instruction addresses advance by their byte counts."
       }

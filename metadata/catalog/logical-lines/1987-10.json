@@ -11,7 +11,8 @@
         "format": "bas",
         "scan_assembly_columns": {
           "prefix": "(?:[①②③] |  )\\]",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         },
         "item_rows": [
           1,
@@ -35,7 +36,8 @@
         "format": "bas",
         "scan_assembly_columns": {
           "prefix": "(?:[①②③] |  )\\]",
-          "rows": 1
+          "rows": 1,
+          "keep_after_extracted_rows": []
         },
         "item_rows": [
           1,
