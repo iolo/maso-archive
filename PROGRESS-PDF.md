@@ -8413,3 +8413,11 @@ seven boundaries in the eight-row example, including the matching
 header-guard directives and the two separate omission markers. Rebuilt
 the July paper exports and verified that the volume's reader projection
 matches the combined reader, including the exact excerpt text.
+
+July 1995 article 0050, member declarations and short method examples.
+Recorded Keep for 49 boundaries across 12 excerpts. The seven member
+and control lists pair declarations with individual Korean line comments.
+The filter member m_Title retains its missing semicolon. The other five
+examples preserve method and loop structure, omission markers and
+separate calls. Rebuilt all 322 July paper exports and matched their
+reader entries against the collection projection.

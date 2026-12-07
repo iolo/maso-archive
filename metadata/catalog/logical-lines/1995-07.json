@@ -1830,14 +1830,28 @@
           "a-record-members"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "long       m_RecNo;      // 레코드 번호\nCString    m_FilePath;   // 파일 경로\nCString    m_FileName;   // 파일명\nCString    m_FileDate;   // 파일 날짜\nlong       m_FileSize;   // 파일 크기\nCString    m_SearchWord; // 검색어\nCString    m_Title;      // 제목\nCString    m_Content;    // 내용",
+            "reason": "Each row declares a distinct member and ends with its own explanatory line comment."
+          }
+        ]
       },
       "a-record-controls": {
         "blocks": [
           "a-record-controls"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "CEdit      m_ctlRecNo;      // 레코드 번호 컨트롤\nCEdit      m_ctlFilePath;   // 파일 경로 컨트롤\nCEdit      m_ctlFileName;   // 파일명 컨트롤\nCEdit      m_ctlFileDate;   // 파일 날짜 컨트롤\nCEdit      m_ctlFileSize;   // 파일 크기 컨트롤\nCComboBox  m_ctlSearchWord; // 검색어 컨트롤\nCEdit      m_ctlTitle;      // 제목 컨트롤\nCEdit      m_ctlContent;    // 내용 컨트롤",
+            "reason": "Each row declares a distinct member and ends with its own explanatory line comment."
+          }
+        ]
       },
       "b-view-init": {
         "blocks": [
@@ -1898,49 +1912,98 @@
           "b-filter-members"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "CString    m_FileName;   // 파일명\nCString    m_SearchWord; // 검색어\nint        m_AndOr;      // AND, OR\nCString    m_Title       // 제목",
+            "reason": "Each row declares a distinct member and ends with its own explanatory line comment. The last declaration lacks a printed semicolon."
+          }
+        ]
       },
       "b-filter-controls": {
         "blocks": [
           "b-filter-controls"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "CComboBox  m_ctlFileName;   // 파일명 컨트롤\nCComboBox  m_ctlSearchWord; // 검색어 컨트롤\nCComboBox  m_ctlTitle;      // 제목 컨트롤",
+            "reason": "Each row declares a distinct member and ends with its own explanatory line comment."
+          }
+        ]
       },
       "b-sort-members": {
         "blocks": [
           "b-sort-members"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "BOOL       m_FileName;   // 파일명\nBOOL       m_SearchWord; // 검색어\nBOOL       m_Title;      // 제목\nCString    m_strSort;    // 정렬 문장을 저장할 멤버 변수",
+            "reason": "Each row declares a distinct member and ends with its own explanatory line comment."
+          }
+        ]
       },
       "b-sort-controls": {
         "blocks": [
           "b-sort-controls"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "CButton    m_ctlFileName;   // 파일명 컨트롤\nCButton    m_ctlSearchWord; // 검색어 컨트롤\nCButton    m_ctlTitle;      // 제목 컨트롤",
+            "reason": "Each row declares a distinct member and ends with its own explanatory line comment."
+          }
+        ]
       },
       "b-list-members": {
         "blocks": [
           "b-list-members"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "int           m_nTotalCount; // 대화 상자 리스트에 표시될 파일 수\nint           m_CurSel;      // 대화 상자 리스트에서 선택된 파일 번호\nCStringArray* pFileList;     // 대화 상자 리스트의 데이터 버퍼 포인터",
+            "reason": "Each row declares a distinct member and ends with its own explanatory line comment."
+          }
+        ]
       },
       "b-record-view-code": {
         "blocks": [
           "b-record-view-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "void CMdbView::OnRecordDialog()\n{\n  // 내용보기 대화 상자가 떠있지 않으면\n  if(m_pRecDlg->GetSafeHwnd() == 0)\n    m_pRecDlg->Create(); // 내용보기 대화 상자를 뜨게 한다.\n  else\n    m_pRecDlg->OnEnd(); // 내용보기 대화 상자를 종료한다.\n}",
+            "reason": "The method header and braces enclose a comment, an if test, and separate Create and OnEnd branches. Each branch call ends in its own line comment."
+          }
+        ]
       },
       "b-tip3-code": {
         "blocks": [
           "b-tip3-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "// Move Last 했을 때 정상화하기 위한 부분(ODBC의 특성상)\nwhile(!m_pSet->IsEOF()){\n  m_pSet->MoveNext(); // 다음 레코드로 이동\n  m_pSet->GetStatus(m_pSet->m_RecordStatus); // 상태 얻음\n}\nm_pSet->MoveFirst();",
+            "reason": "The opening comment introduces the loop. MoveNext and GetStatus have separate end-of-line comments inside its braces, and MoveFirst follows the loop."
+          }
+        ]
       },
       "b-move-code": {
         "blocks": [
@@ -1954,7 +2017,14 @@
           "b-record-constructor"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "CRecDlg::CRecDlg(CMdbView* pView) : CDialog()\n{\n  m_pView = pView;\n  ...\n}",
+            "reason": "The constructor header is followed by its opening brace, a complete assignment, an omission marker and the closing brace."
+          }
+        ]
       },
       "b-auxiliary-code": {
         "blocks": [
@@ -1996,7 +2066,14 @@
           "b-avi-call"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "HWND hwnd = GetSafeHwnd();\n::AVIPlay(hwnd, pDoc->m_AVIFileName, 0, 0);",
+            "reason": "The first statement assigns the window handle that the second statement passes to AVIPlay."
+          }
+        ]
       },
       "b-avi-mci-code": {
         "blocks": [
@@ -2017,7 +2094,14 @@
           "b-wav-call"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "swich(Type) {\n  ...\n  case WAV:\n    m_wDeviceID = ::PlayWave(m_WaveFileName);\n    break;\n  ...\n}",
+            "reason": "The braces enclose separate omission markers, a case label, a playback assignment and a break statement. Preserve the printed spelling swich."
+          }
+        ]
       },
       "b-wav-stop-code": {
         "blocks": [
