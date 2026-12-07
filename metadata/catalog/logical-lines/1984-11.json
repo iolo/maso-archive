@@ -799,6 +799,83 @@
           ]
         }
       }
+    },
+    "0001": {
+      "a-basic-triangle": {
+        "blocks": [
+          "a-basic-triangle"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "150,10\n   TO",
+            "replacement": "150,10 TO"
+          }
+        ]
+      },
+      "c-basic-fill": {
+        "blocks": [
+          "c-basic-fill"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "b-monitor-example": {
+        "blocks": [
+          "b-monitor-example"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "그래픽모드\n          설정",
+            "replacement": "그래픽모드 설정"
+          }
+        ]
+      },
+      "b-clear-command": {
+        "blocks": [
+          "b-clear-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "d-monitor-setup": {
+        "blocks": [
+          "d-monitor-setup"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "동시\n          모드",
+            "replacement": "동시 모드"
+          },
+          {
+            "match": "화면\n          1 지우기",
+            "replacement": "화면 1 지우기"
+          }
+        ]
+      },
+      "d-white-monitor-data": {
+        "blocks": [
+          "d-white-monitor-data"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "d-clear-monitor": {
+        "blocks": [
+          "d-clear-monitor"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "d-shifted-monitor-data": {
+        "blocks": [
+          "d-shifted-monitor-data"
+        ],
+        "format": "txt",
+        "joins": []
+      }
     }
   }
 }

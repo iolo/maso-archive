@@ -439,3 +439,13 @@ for the preceding source row. Each was checked for an empty source field.
 All label, opcode, operand and comment fields matched the printout, including
 the spaces inside quoted DEFM operands. The reader projection matched both
 downloads. Assembly and clipboard verification were not run in this pass.
+
+### November 1984 Apple machine-language feature · short examples
+
+Eight exports cover the two short graphics BASIC examples and six monitor
+examples. Line 30 of the triangle program retains both coordinate pairs after
+the first point on one HPLOT line. Three joins restore the Korean annotations
+on monitor commands. The printed 44 in the fill loop, monitor prompts, return
+marks and the three omission dots in the shifted-data example remain visible.
+All eight reader projection strings matched the export files. The longer
+numbered listings and the annotated carry example still require review.
