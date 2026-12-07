@@ -336,14 +336,30 @@ def indexed_basic_inventory(folder):
                     continue
                 if group not in groups:
                     groups = [group]
-                for index in ('logical_listing_line_index', 'listing_line_index'):
-                    parts = [[row for row in corrections.get(index, []) if row.get('listing_id') == part]
-                             for part in groups]
-                    if all(parts):
-                        break
-                if not all(parts):
-                    continue
-                rows = [row for part in parts for row in part]
+                program = next((entry for entry in corrections.get('source_program_index', [])
+                                if entry.get('ordered_fragment_ids') == spec.get('blocks', [])
+                                and group in entry.get('ordered_fragment_ids', [])
+                                and entry.get('source_labels')), None)
+                if program:
+                    groups = program['ordered_fragment_ids']
+                    if group != groups[0]:
+                        continue
+                    index = 'source_basic_logical_line_index'
+                    rows = [row for row in corrections.get(index, []) if row.get('program_id') == program['id']]
+                    if not rows:
+                        index = 'source_program_index'
+                        rows = [{'printed_line': label} for label in program['source_labels']]
+                    elif [row['printed_line'] for row in rows] != program['source_labels']:
+                        raise ValueError(f'{volume}/{article}/{name}: program indexes disagree')
+                else:
+                    for index in ('logical_listing_line_index', 'listing_line_index'):
+                        parts = [[row for row in corrections.get(index, []) if row.get('listing_id') == part]
+                                 for part in groups]
+                        if all(parts):
+                            break
+                    if not all(parts):
+                        continue
+                    rows = [row for part in parts for row in part]
                 if any(type(row.get('printed_line')) is not int for row in rows):
                     continue
                 expected = [row['printed_line'] for row in rows]

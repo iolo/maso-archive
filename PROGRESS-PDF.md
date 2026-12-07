@@ -5415,3 +5415,10 @@ groups. The archived opening and ending sequences together match all
 727 numbered rows, including the four transitions. The volume catalogs
 record the group order for the collection audit and a fresh-export
 regression compares the labels in each program independently.
+
+January 1988 article 0012, BGV2. The whole-program index orders 16
+panels and identifies 155 BASIC lines. Comparing the export with all
+162 archived physical fragments verified the text of every line after
+removing the printed hex prefixes and joining the seven unlabelled
+continuations. The collection audit uses the whole-program sequence
+when the exported block order agrees with the indexed panel order.
