@@ -4913,3 +4913,11 @@ printed page 206 now have source downloads. The EQU definition and its
 JP use form one two-line example. The article also contains 24 original
 mini-monitor assembly panels on pages 207–218. Those panels still require
 source transcription and column-by-column reconciliation.
+
+September 1984 article 0030 now has a partial mini-monitor download.
+The 296 physical rows of printed pages 207–208 are transcribed in
+left-to-right column order. Page 207's final INC H falls through to
+S00599 on page 208. The two page 208 comments continued on separately
+marked semicolon rows retain those breaks. The faint branch-target
+suffixes read as -! here and need comparison with later panels. This
+pass covers four of the 24 panels. Pages 209–218 remain to transcribe.

@@ -700,6 +700,21 @@ def export(plan, output, reader=None):
                 text = reviewed_row_text(data, corrections, group, ''.join(blocks[i] for i in ids))
                 extension = spec['format']
                 count = len(text.splitlines())
+            elif 'figure_panels' in spec:
+                panels = spec['figure_panels']
+                region_ids = [panel['region'] for panel in panels]
+                wanted = {(r,) for r in region_ids}
+                figures = [f for f in article['figures'] if tuple(f['region_ids']) in wanted]
+                if not panels or [f['region_ids'][0] for f in figures] != region_ids:
+                    raise ValueError(f'{key}/{group}: figure panels missing, duplicated or out of order')
+                rows = []
+                for figure, panel in zip(figures, panels, strict=True):
+                    if figure['asset']['sha256'] != panel['sha256'] or not panel['transcript']:
+                        raise ValueError(f'{key}/{group}: changed panel or empty transcription')
+                    rows.extend(panel['transcript'])
+                text = '\n'.join(rows) + '\n'
+                count = len(rows)
+                extension = spec['format']
             elif 'panels' in spec:
                 if spec['anchor'] not in {b['id'] for b in article['blocks']}:
                     raise ValueError(f'Missing reader anchor: {group}')
@@ -862,7 +877,16 @@ def export(plan, output, reader=None):
             path.write_bytes(text.encode())
             counts[f'{key}/{group}'] = count
             if reader is not None:
-                ids = [spec['anchor']] if 'panels' in spec else [spec['block']] if 'block' in spec else spec['blocks'] if 'blocks' in spec else source_groups[group]['block_ids']
+                if 'figure_panels' in spec:
+                    ids = ['figure:' + panel['region'] for panel in spec['figure_panels']]
+                elif 'panels' in spec:
+                    ids = [spec['anchor']]
+                elif 'block' in spec:
+                    ids = [spec['block']]
+                elif 'blocks' in spec:
+                    ids = spec['blocks']
+                else:
+                    ids = source_groups[group]['block_ids']
                 entries.append(dict(blocks=ids, file=path.name, text=text, row=spec.get('rows', [1])[0]))
         if reader is not None:
             article_id = 'scan-jpeg-' + article['toc_entry_id'] if pdf_witness else article['id']
