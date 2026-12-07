@@ -1093,7 +1093,8 @@
           "code0424-0446"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 467 breaks. Each of the 447 source rows matches the end of a distinct report row in order. The report also contains 21 unnumbered address and object-byte rows."
       },
       "start-command": {
         "block": "usage-body",
@@ -1133,7 +1134,8 @@
           "source_column": 19,
           "rows": 447,
           "object_continuations": 21
-        }
+        },
+        "boundary_review": "Keep all 446 breaks. Each of the 447 source rows matches the end of a distinct report row in order. The report also contains 21 unnumbered address and object-byte rows."
       }
     },
     "0039": {
@@ -1944,7 +1946,8 @@
           "list1-0507-0579"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 580 breaks. Each of the 579 source rows matches the end of a distinct report row in order. The two additional report rows identify the source and object filenames."
       },
       "ale-source": {
         "blocks": [
@@ -1967,7 +1970,8 @@
           "first": 1,
           "prefix": "^[0-9A-F]{4}:(?:[0-9A-F]{2}(?: [0-9A-F]{2}){0,2})? +(?P<ordinal>\\d+)(?: |$)",
           "rows": 579
-        }
+        },
+        "boundary_review": "Keep all 578 breaks. Each of the 579 source rows matches the end of a distinct report row in order. The two additional report rows identify the source and object filenames."
       }
     },
     "0007": {
@@ -2843,7 +2847,8 @@
           "list1-422-432"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 434 breaks. Each of the 432 source rows matches the end of a distinct report row in order. The report also has two filename headings and a separate two-byte record at 90E6."
       },
       "list2": {
         "blocks": [
@@ -2898,7 +2903,8 @@
           "rows": 432,
           "object_continuations": 1,
           "continuation_pattern": "90E6:57 41"
-        }
+        },
+        "boundary_review": "Keep all 431 breaks. Each of the 432 source rows matches the end of a distinct report row in order. The report also has two filename headings and a separate two-byte record at 90E6."
       }
     },
     "0003": {

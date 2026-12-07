@@ -9875,3 +9875,10 @@ channel input with one printed reading. Listing 3 prints three values
 per iteration, accounting for every repeated three-field row. Checked
 article 0032's two Occam listings against their existing full-listing
 Keep records. The February export matched the preceding reader.
+
+February 1985 articles 0002, 0006 and 0041. Verified the source rows
+of SPEED TEXT, the Applesoft Line Editor and Printer Master against
+their assembler reports. All 1,458 source rows match in order.
+Printer Master has 21 additional addressed object rows, and SPEED
+TEXT has a two-byte continuation at 90E6. The February reader export
+matched the preceding build.
