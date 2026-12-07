@@ -7496,3 +7496,9 @@ align with individual assembly instructions. The database examples
 pair SELECT with USE and display three quantities at distinct screen
 coordinates. The regenerated August reader matched the baseline byte
 for byte.
+
+August 1991 article 0003, five palette routines. Keep 65 boundaries.
+The group read and write functions repeat the same register setup.
+In setrgb_one the three BYTE color parameters share an aligned row,
+followed in the body by three separate register assignments. The
+regenerated August reader matched the previous export byte for byte.

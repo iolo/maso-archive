@@ -21,35 +21,70 @@
           "b-read-group"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#define BYTE    unsigned char\n\nvoid readrgb( int port_no, int count, BYTE *buf)\n{\n    union REGS r;\n    struct SREGS s;\n\n    r.h.ah = 0x10;\n    r.h.al = 0x17;\n    r.x.bx = port_no;    /* starting register */\n    r.x.cx = count;      /* number of registers */\n    r.x.dx = FP_OFF( buf );\n    s.es = FP_SEG( buf );\n\n    int86x( 0x10, &r, &r, &s );\n}",
+            "reason": "Both group routines use the same row layout for the register declarations, buffer address assignments and int86x call."
+          }
+        ]
       },
       "b-p135-read-one": {
         "blocks": [
           "b-p135-read-one"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "void readrgb_one( int port_no, RGB *pal )\n{\n    union REGS r, o;\n\n    r.h.ah=0x10;\n    r.h.al=0x15;\n    r.x.bx=port_no;\n    int86(0x10, &r, &o);\n    pal->r = o.h.dh;\n    pal->g = o.h.ch;\n    pal->b = o.h.cl;\n}",
+            "reason": "The BIOS call precedes three separately terminated assignments for the red, green and blue results."
+          }
+        ]
       },
       "b-p135-write-one": {
         "blocks": [
           "b-p135-write-one"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#define BYTE    unsigned char\n\nvoid setrgb_one( int port_no,\n                 BYTE red, BYTE green, BYTE blue )\n{\n    union REGS r;\n\n    r.h.ah=0x10;\n    r.h.al=0x10;\n    r.x.bx=port_no;\n    r.h.dh=red;\n    r.h.ch=green;\n    r.h.cl=blue;\n    int86(0x10,&r,&r);\n}",
+            "reason": "The second parameter row groups the three BYTE color channels and aligns with the first parameter. Each channel is then assigned to its own register on a separate row."
+          }
+        ]
       },
       "b-p135-write-group": {
         "blocks": [
           "b-p135-write-group"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#define BYTE unsigned char\n\nvoid setrgb( int port_no, int count, BYTE *buf )\n{\n    union REGS r;\n    struct SREGS s;\n\n    r.h.ah = 0x10;\n    r.h.al = 0x12;\n    r.x.bx = port_no; /* starting register */\n    r.x.cx = count;   /* number of registers */\n    r.x.dx = FP_OFF( buf );\n    s.es = FP_SEG( buf );\n\n    int86x( 0x10, &r, &r, &s );\n}",
+            "reason": "Both group routines use the same row layout for the register declarations, buffer address assignments and int86x call."
+          }
+        ]
       },
       "b-p135-gray": {
         "blocks": [
           "b-p135-gray"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#define BYTE unsigned char\n\nvoid gray( int port_no, int num )\n{\n    union REGS r;\n\n    r.h.ah = 0x10;\n    r.h.al = 0x1B;\n    r.x.bx = port_no;    /* starting register */\n    r.x.cx = num;\n    int86( 0x10, &r, &r );",
+            "reason": "The register assignments each end in a semicolon. The final restored row contains the complete int86 call."
+          }
+        ]
       }
     },
     "0011": {
