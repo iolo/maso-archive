@@ -9780,3 +9780,10 @@ rows, debugger and shell exchanges, and addressed displays. The final
 DMA and FCB displays repeat the earlier row boundaries, including the
 four-byte opening FCB record at 005C. The two-row version-out fragment
 still needs a boundary check. The January export matched the preceding build.
+
+January 1985 article 0022, folio 220. Resolved the version-register
+fragment as Keep from the existing cpm-version-out crop and adjacent
+transcript. The box contains two short, right-aligned groups with free
+space to their right. Their reversed characters correspond to the
+command and response repeated below with the new register value.
+The January reader export matched the preceding build.

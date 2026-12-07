@@ -1098,9 +1098,9 @@
         "format": "txt",
         "boundaries": [
           {
-            "decision": "Uncertain",
+            "decision": "Keep",
             "match": "0000=H\n   HX-",
-            "reason": "The second register fragment is indented. Its relationship to the first is unclear."
+            "reason": "Folio 220, boxed version-register check. The crop shows two short right-aligned rows with ample space to their right. Read in reverse order, the printed groups correspond to the -XH command and its H=0000 response. The following transcript repeats that exchange with H=0022. Preserve the printed order and glyphs."
           }
         ]
       },
