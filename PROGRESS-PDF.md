@@ -8810,3 +8810,10 @@ fragments. Recorded 711 Keep boundaries. The four standalone procedures
 span rows 308–346, 262–304, 350–386 and 390–470 respectively in the
 full listing. Each replay matched its download and all 185 March reader
 entries matched after regeneration.
+
+March 1993 article 0021, menu Listings 1–4 on pages 301–304. Verified
+608 numbered rows across eleven panels and recorded 604 Keep boundaries.
+The popup and pulldown signatures continue on indented parameter rows.
+The menu text and numeric tables repeat the same two-row grouping for
+each menu. All four replays matched their downloads and all 185 March
+reader entries matched after regeneration.

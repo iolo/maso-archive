@@ -1984,7 +1984,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
-          "rows": 124
+          "rows": 124,
+          "boundary_review": "Keep all 123 boundaries between consecutive numbered rows. The xbox call aligns its second coordinate pair beneath the first."
         },
         "boundaries": [
           {
@@ -2003,7 +2004,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
-          "rows": 24
+          "rows": 24,
+          "boundary_review": "Keep all 23 boundaries between consecutive numbered rows. The xpopup and xpulldown prototypes each continue on an indented numbered row."
         },
         "boundaries": [
           {
@@ -2026,7 +2028,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
-          "rows": 352
+          "rows": 352,
+          "boundary_review": "Keep all 351 boundaries between consecutive numbered rows. The recursive xpulldown call places the remaining arguments on an indented numbered row."
         },
         "boundaries": [
           {
@@ -2047,7 +2050,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
-          "rows": 108
+          "rows": 108,
+          "boundary_review": "Keep all 107 boundaries between consecutive numbered rows. Each menu occupies two numbered rows of three strings, repeated for all six menus. The corresponding numeric initializer repeats the same grouping."
         },
         "boundaries": [
           {
