@@ -7421,3 +7421,9 @@ previously recorded joins within rows. In DEMO the printed number
 between 15 and 17 is 6. Its position and separate source text support
 keeping both boundaries. All 206 regenerated reader exports matched
 the January baseline byte for byte.
+
+January 1988 article 0003, figure 2 and listings 2–4. Keep all
+670 boundaries in the four memory dumps. The row addresses advance
+by eight throughout each dump, including across the checksum panels.
+The restored addresses use both uppercase and lowercase hex digits.
+All 206 regenerated January exports matched the previous reader.
