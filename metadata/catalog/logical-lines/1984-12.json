@@ -1334,6 +1334,507 @@
           ]
         }
       }
+    },
+    "0006": {
+      "christmas-card-basic": {
+        "format": "bas",
+        "boundaries": {
+          "christmas-card-basic:number:30": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "christmas-card-basic:number:40": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "christmas-card-basic:number:50": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "christmas-card-basic:number:60": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "christmas-card-basic:number:80": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "christmas-card-basic:number:90": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "christmas-card-basic:number:120": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "christmas-card-basic:number:900": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "christmas-card-basic:number:10010": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "christmas-card-basic:number:10020": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "christmas-card-basic:number:10030": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "christmas-card-basic:number:11010": [
+            {
+              "decision": "Uncertain",
+              "reason": "Within a quoted input prompt, the column indent does not establish the original number of spaces."
+            }
+          ],
+          "christmas-card-basic:number:11070": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "christmas-card-basic:number:14010": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "christmas-card-basic:number:14040": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "christmas-card-basic:number:14070": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "christmas-card-basic:number:14100": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "christmas-card-basic:number:14130": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "christmas-card-basic:number:14160": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "christmas-card-basic:number:14190": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "christmas-card-basic:number:14220": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "christmas-card-basic:number:14230": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "christmas-card-basic:number:14250": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "christmas-card-basic:number:14260": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "christmas-card-basic:number:14270": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "christmas-card-basic:number:14290": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "christmas-card-basic:number:15040": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "christmas-card-basic:number:20010": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "christmas-card-basic:number:20030": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "christmas-card-basic:number:21020": [
+            {
+              "decision": "Uncertain",
+              "reason": "Within a quoted input prompt, the column indent does not establish the original number of spaces."
+            }
+          ],
+          "christmas-card-basic:number:21070": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "christmas-card-basic:number:21090": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "christmas-card-basic:number:21190": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "christmas-card-basic:number:21210": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "christmas-card-basic:number:21220": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "christmas-card-basic:number:21230": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "christmas-card-basic:number:21240": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "christmas-card-basic:number:21250": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "christmas-card-basic:number:21260": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "christmas-card-basic:number:21270": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "christmas-card-basic:number:21280": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "christmas-card-basic:number:21290": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "christmas-card-basic:number:21320": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "christmas-card-basic:number:22050": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "christmas-card-basic:number:22070": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "christmas-card-basic:number:22110": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "christmas-card-basic:number:22130": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "christmas-card-basic:number:25020": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "christmas-card-basic:number:25030": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "christmas-card-basic:number:25040": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "christmas-card-basic:number:30010": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "christmas-card-basic:number:30020": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "christmas-card-basic:number:30030": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "christmas-card-basic:number:30050": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "christmas-card-basic:number:31020": [
+            {
+              "decision": "Uncertain",
+              "reason": "Within a quoted input prompt, the column indent does not establish the original number of spaces."
+            }
+          ],
+          "christmas-card-basic:number:31060": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "christmas-card-basic:number:31080": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "christmas-card-basic:number:31090": [
+            {
+              "decision": "Uncertain",
+              "reason": "Within a quoted input prompt, the column indent does not establish the original number of spaces."
+            }
+          ],
+          "christmas-card-basic:number:31110": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "christmas-card-basic:number:31120": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "christmas-card-basic:number:31130": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "christmas-card-basic:number:32040": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "christmas-card-basic:number:40030": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "christmas-card-basic:number:41020": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ]
+        }
+      }
     }
   }
 }
