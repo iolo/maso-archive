@@ -7374,3 +7374,10 @@ print a column heading before the numbered record. The index examples
 show the same seven records in different orders. The standalone
 question mark follows the index-size error before the command echo.
 The regenerated December reader matched the prior export byte for byte.
+
+December 1987 article 0003, SA-SIJAK, SA-CALC and SA-HELP. Keep
+209 boundaries. The help text between TEXT and ENDTEXT has literal
+display rows. Both the menu and help program place the final SAY and
+GET at different screen columns. The calculation routine gives each
+CASE threshold and its REPLACE action separate rows. The regenerated
+December reader matched the prior export byte for byte.

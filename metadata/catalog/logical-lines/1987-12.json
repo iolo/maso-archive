@@ -90,6 +90,13 @@
         "format": "prg",
         "omit_rows": [
           "리스트 1 : 시작 차림표 프로그램 (sa-sijak.prg)"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "*by Lee Kisung\n* 1987-9-29\nclear all\nset talk off\n******\ndo while .t.\nclear\n@ 3,0 say \"==============================================\"\n@ 4,20 say \"급 여 관 리\"\n@ 5,0 say \"==============================================\"\n@ 7,18 say \"0. 끝\"\n@ 8,18 say \"1. 급여 입력및 수정\"\n@ 9,18 say \"2. 개인별 급여및 세금 확인\"\n@ 10,18 say \"3. 도움말 \"\n@ 11,18 say \"4. 화일 목록 살피기\"\n@ 14,0 say \"==============================================\"\nstore 5 to selectnum\n*\ndo while selectnum <0 .or. selectnum >4\nstore \" \" to select\n@ 16,33 say \"어느것 (0-4) :\"\n@ 16,50 get select picture \"#\"\nread\nstore val(select) to selectnum\nenddo\n*\ndo case\ncase selectnum = 0\nclear\nuse\nreturn\ncase selectnum= 1\ndo sa-ib\nuse\ncase selectnum=2\ndo sa-chk\nuse\ncase selectnum=3\ndo sa-help\ncase selectnum= 4\ndir\nlist file like *.*\nstore \" \" to lks\n@ 24,1 say \"\n@ 24,78 get lks\nread\nendcase\nenddo .t.\n******\n*end of PG. LKDISCO.PRG",
+            "reason": "The numbered menu choices have distinct screen coordinates. Each CASE starts a separate branch. The final SAY and GET target different columns, as in SA-HELP."
+          }
         ]
       },
       "sa-ib": {
@@ -133,7 +140,14 @@
             1,
             47
           ]
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "\n*** SA-CALC.PRG ****** (for SA-SIJAK.PRG) **********\n*** 의료 보험료 계산\n*** by Lee Kisung\n\ndo case\ncase atotal < 75000\nreplace ya5 with 2800\ncase atotal < 85000\nreplace ya5 with 3200\ncase atotal < 95000\nreplace ya5 with 3600\ncase atotal < 105000\nreplace ya5 with 4000\ncase atotal < 115000\nreplace ya5 with 4400\ncase atotal < 125000\nreplace ya5 with 4800\ncase atotal < 135000\nreplace ya5 with 5200\ncase atotal < 145000\nreplace ya5 with 5600\ncase atotal < 155000\nreplace ya5 with 6000\ncase atotal < 165000\nreplace ya5 with 6400\n*\ncase atotal < 175000\nreplace ya5 with 6800\ncase atotal < 185000\nreplace ya5 with 7200\ncase atotal < 195000\nreplace ya5 with 7600\ncase atotal < 205000\nreplace ya5 with 8000\ncase atotal < 215000\nreplace ya5 with 8400\ncase atotal < 225000\nreplace ya5 with 8800\ncase atotal < 235000\nreplace ya5 with 9200\ncase atotal < 245000\nreplace ya5 with 9600\ncase atotal < 260000\nreplace ya5 with 10000\ncase atotal < 280000\nreplace ya5 with 10800\ncase atotal < 300000\nreplace ya5 with 11600\ncase atotal < 320000\nreplace ya5 with 12400\ncase atotal < 340000\nreplace ya5 with 13200\ncase atotal < 360000\nreplace ya5 with 14000\ncase atotal < 380000\nreplace ya5 with 14800\ncase atotal < 400000\nreplace ya5 with 15600\ncase atotal < 420000\nreplace ya5 with 16400\ncase atotal < 440000\nreplace ya5 with 17200\ncase atotal < 465000\nreplace ya5 with 18000\ncase atotal < 495000\nreplace ya5 with 19200\n*\ncase atotal < 525000\nreplace ya5 with 20400\ncase atotal < 555000\nreplace ya5 with 21600\ncase atotal < 585000\nreplace ya5 with 22800\ncase atotal < 615000\nreplace ya5 with 24000\ncase atotal < 645000\nreplace ya5 with 25200\ncase atotal < 675000\nreplace ya5 with 26400\ncase atotal < 705000\nreplace ya5 with 27600\ncase atotal < 745000\nreplace ya5 with 28800\n\ncase atotal < 795000\nreplace ya5 with 30800\ncase atotal < 845000\nreplace ya5 with 32800\n*\ncase atotal < 895000\nreplace ya5 with 34800\ncase atotal < 945000\nreplace ya5 with 36800\ncase atotal. < 995000\nreplace ya5 with 38800\ncase atotal < 1055000\nreplace ya5 with 40800\ncase atotal < 1125000\nreplace ya5 with 43600\ncase atotal < 1195000\nreplace ya5 with 46400\ncase atotal < 1265000\nreplace ya5 with 49200\ncase atotal < 1350000\nreplace ya5 with 52000\ncase atotal < 1450000\nreplace ya5 with 56000\ncase atotal < 1550000\nreplace ya5 with 60000\n*\ncase atotal < 1700000\nreplace ya5 with 64000\ncase atotal < 1900000\nreplace ya5 with 72000\n\n** mod(atotal,100000) 명령은 dBASEIII+ 명령이므로 III에서는 에러가남.\ncase atotal > 1900000\nif atotal/100000= int(atotal/100000)\nreplace ya5 with atotal * 0.04\nelse\nif mod(atotal,100000) < 50000\natotal= int(atotal/100000)* 100000\nelse\natotal= (int(atotal/100000)+1).* 100000\nendif\nreplace ya5 with atotal * 0.04\nendif\n* 190만 이상은 반올림 * 4%\nendcase\n* EOF: SA-CALC.PRG",
+            "reason": "Each threshold CASE occupies one row and its REPLACE action the next. The final branch has separate IF, ELSE and ENDIF commands. Asterisks introduce comments."
+          }
+        ]
       },
       "sa-chk": {
         "items": [
@@ -171,7 +185,14 @@
             28,
             60
           ]
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "*** SA-HELP.PRG ***\n*by Lee Kisung\n* 1987-9-29\nclear all\nset talk off\nclear\n\n@ 3,3 say \"===============================================\"\n@ 4,23 say \"도 움 말 \"\n@ 5,3 say \"===============================================\"\n@ 6, 1\ntext\n\n이 프로그램은 원래 하드디스크에 프로그램을 넣고, B 드라이브에\n월별 데이터를 넣도록 설계되었습니다. 프로그램을 테스트할 경우에는\nA 드라이브에 dBASEIII 프로그램과 서브디렉토리 salary를 만들면\n가능합니다. salary 디렉토리에 mslry32.dbf와 mno32.ndx가 있어야\n1월부터 입력이 가능합니다. (\\salary\\mslry32.dbf, \\salary\\mno32.ndx)\nmno32.ndx는 no항목으로 인덱스 된 것입니다.\n\n새로 데이터를 입력하거나 수정하면 확인하는 곳에서 B로 나와야합니다.\nQ로 나오면 입력된 데이터를 B드라이브에 복사하지를 못합니다.\n\nendtext\nstore \" \" to ks\n\n@ 24,1 say \"\n@ 24,78 get ks\nread\n\n*end of PG. SA-HELP.PRG",
+            "reason": "TEXT and ENDTEXT delimit literal screen output, including its line breaks and blank rows. The final SAY and GET have separate screen coordinates."
+          }
+        ]
       }
     },
     "0005": {
