@@ -6624,3 +6624,10 @@ Each window message row in the examples has its own data directive.
 The kit places pseudocode beside assembly and gives the closing End
 comments their own marker even when the instruction column is empty.
 All 20 August reader article projections regenerated exactly.
+
+September 1987 article 0012, panel1, and October 1987 article 0019,
+128K_DISK_COPY. Keep 589 and 360 boundaries respectively. Each sector
+display row from 0000 through 0070 in panel1 starts a DB directive.
+The disk copier's title box supplies line-ending bytes on every DB
+row, and the RAM control diagram aligns bits across comment rows.
+Both volumes' reader article projections regenerated exactly.
