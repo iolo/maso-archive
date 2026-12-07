@@ -33,7 +33,14 @@
           "10 & READ 100,5,Z",
           "100 PRINT A:DATA 10,20,30:PRINT A,B:DATA 40,50"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 & READ 100,5,Z\n100 PRINT A:DATA 10,20,30:PRINT A,B:DATA 40,50",
+            "reason": "Lines 10 and 100 are distinct BASIC statements. Colons separate operations within line 100."
+          }
+        ]
       },
       "E746": {
         "region": "routine",
@@ -43,7 +50,14 @@
           "JSR $DEBE",
           "JMP $E6F8"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "JSR $DD67\nJSR $E752\nJSR $DEBE\nJMP $E6F8",
+            "reason": "Each mnemonic starts a separate instruction."
+          }
+        ]
       },
       "POKE": {
         "region": "routine",
@@ -54,7 +68,14 @@
           "STA ($50),Y",
           "RTS"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "JSR $E746\nTXA\nLDY #$00\nSTA ($50),Y\nRTS",
+            "reason": "Each mnemonic starts a separate instruction."
+          }
+        ]
       }
     },
     "0003": {
@@ -65,6 +86,13 @@
         "format": "txt",
         "omit_rows": [
           "리스트 1 : 400BH 루틴과 542FH, 521CH 루틴의 내용"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": ";BASIC_INTERPRETER_LISTING 8-1\n;REC/JCYMBT 87.08.06:08.06\n;==============================\n;\n;for \"REAL WARFARE MSX\" 16th.\n;\n;1. Get two arguments that separated by comma.\n;\n400B CD 2F 54   CALL 542FH\n400E D5         PUSH DE\n400F CF         RST  08H;next=\",\"?\n4010 2C         INC  L;DB 2Ch.\n4011 CD 1C 52   CALL 521CH\n4014 C1         POP  BC\n4015 C9         RET\n;\n;1-1. FRMQNT(Get 1st arguments) subroutine.\n;\n542F CD 64 4C   CALL 4C64H;FRMEVL subroutine.\n5432 E5         PUSH HL\n5433 CD 39 54   CALL 5439H\n5436 EB         EX   DE,HL\n5437 E1         POP  HL\n5438 C9         RET\n;1-1-1.\n5439 01 8A 2F   LD   BC,2F8AH\n543C C5         PUSH BC\n543D EF         RST  28H\n543E F8         RET  M\n543F CD 93 FF   CALL FF93H\n5442 CD 71 2E   CALL 2E71H\n5445 F8         RET  M\n5446 CD B2 2F   CALL 2FB2H\n5449 01 45 32   LD   BC,3245H\n544C 11 76 80   LD   DE,8076H\n544F CD 21 2F   CALL 2F21H\n5452 D8         RET  C\n5453 01 45 65   LD   BC,6545H\n5456 11 53 60   LD   DE,6053H\n5459 CD 21 2F   CALL 2F21H\n545C D2 67 40   JP   NC,4067H\n545F 01 C5 65   LD   BC,65C5H\n5462 11 53 60   LD   DE,6053H\n5465 C3 4E 32   JP   324EH\n5468 01 0A 00   LD   BC,000AH\n546B C5         PUSH BC\n546C 50         LD   D,B\n546D 58         LD   E,B\n546E 28 26      JR   Z,$-5496\n5470 FE 2C      CP   2CH;,\n5472 28 09      JR   Z,$-547D\n5474 D5         PUSH DE\n5475 CD 5F 47   CALL 475FH\n5478 42         LD   B,D\n5479 4B         LD   C,E\n547A D1         POP  DE\n547B 28 19      JR   Z,$-5496\n547D CF         RST  08H\n547E 2C         INC  L;data ','\n547F CD 5F 47   CALL 475FH\n5482 28 12      JR   Z,$-5496\n5484 F1         POP  AF\n5485 CF         RST  08H\n5486 2C         INC  L;data ','\n5487 D5         PUSH DE\n5488 CD 69 47   CALL 4769H\n548B C2 55 40   JP   NZ,4055H;Syntax err.\n548E 7A         LD   A,D\n548F B3         OR   E;DE=0?\n5490 CA 5A 47   JP   Z,475AH;so,to 475AH\n5493 EB         EX   DE,HL\n5494 E3         EX   (SP),HL;change stack value\n5495 EB         EX   DE,HL\n5496 C5         PUSH BC\n5497 CD 95 42   CALL 4295H\n549A D1         POP  DE\n549B D5         PUSH DE\n549C C5         PUSH BC\n549D CD 95 42   CALL 4295H\n54A0 60         LD   H,B\n54A1 69         LD   L,C\n54A2 D1         POP  DE\n54A3 E7         RST  20H;[DCOMPR,bios],HL-DE?\n54A4 EB         EX   DE,HL\n54A5 DA 5A 47   JP   C,475AH;if(HL<DE)goto 475A\n54A8 D1         POP  DE\n54A9 C1         POP  BC\n54AA F1         POP  AF\n54AB E5         PUSH HL\n54AC D5         PUSH DE\n54AD 18 0E      JR   $-54BD\n;\n;1-2. GETBYT(Get 2nd argument)\n;\n5212 E5         PUSH HL\n5213 CD 8A 2F   CALL 2F8AH\n5216 EB         EX   DE,HL\n5217 E1         POP  HL\n5218 7A         LD   A,D\n5219 B7         OR   A\n521A C9         RET\n521B D7         RST  10H\n521C CD 64 4C   CALL 4C64H\n521F CD 12 52   CALL 5212H\n5222 C2 5A 47   JP   NZ,475AH\n5225 2B         DEC  HL\n5226 D7         RST  10H\n5227 7B         LD   A,E\n5228 C9         RET\n;\n;rearrangement by Jeong,ChanYong MBT\n;",
+            "reason": "Each instruction starts with its own address. Semicolon-prefixed comments identify and separate routines."
+          }
         ]
       },
       "listtwo": {
@@ -74,6 +102,13 @@
         "format": "txt",
         "omit_rows": [
           "리스트 2 : 정수형 복귀정의 루틴의 내용"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": ";BASIC_INTERPRETER_LISTING 8-2\n;REC/JCYMBT 87.08.06:08.06\n;=============================\n;\n;1. Set integer type in DAC.(for Math-Pack)\n;\n2F99 22 F8 F7   LD   (F7F8H),HL\n2F9C 3E 02      LD   A,02H;integer type\n2F9E 32 63 F6   LD   (F663H),A\n2FA1 C9         RET\n;\n;2. Illegal error entry\n;\n475A 1E 05      LD   E,05H;error code 5\n475C C3 6F 40   JP   406FH;(Illegal function)\n;",
+            "reason": "Each instruction starts with its own address. Semicolon-prefixed comments identify and separate routines."
+          }
         ]
       },
       "listthree": {
@@ -83,6 +118,13 @@
         "format": "txt",
         "omit_rows": [
           "리스트 3 : 명령어들을 처리하는 루틴들의 내용"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": ";BASIC_INTERPRETER 8-3\n;REC/JCYMBT\n;=====================\n;\n;1. LPRINT subroutine\n;\n4A1D 3E 01      LD   A,01H;printer action sign\n4A1F 32 16 F4   LD   (F416H),A;[PRTFLG,1]\n4A22 18 05      JR   $-4A29;to PRINT routine\n;\n;2. LLIST subroutine\n;\n5229 3E 01      LD   A,01H;\n522B 32 16 F4   LD   (F416H),A\n522E CD 89 FF   CALL FF89H;LIST routine\n5231 C1         POP  BC\n5232 CD 79 42   CALL 4279H\n5235 C5         PUSH BC\n;\n;3. LFILES routine\n;\n6C2A 3E 01      LD   A,01H;\n6C2C 32 16 F4   LD   (F416H),A;prtflg\n6C2F CD 7B FE   CALL FE7BH;[H.FILES]\n6C32 C3 5A 47   JP   475AH\n;\n;4. TRON routine\n;\n6438 3E AF      LD   A,AFH\n643A 32 C4 F7   LD   (F7C4H),A\n643D C9         RET\n;\n;5. TROFF routine\n;\n6439 AF         XOR  A\n643A 32 C4 F7   LD   (F7C4H),A\n643D C9         RET\n;\n;6. CMD routine & Hook-processor\n;\n7C34 CD 0D FE   CALL FE0DH\n7C37 18 3A      JR   $-7C73\n7C39 CD 12 FE   CALL FE12H\n7C3C 18 35      JR   $-7C73\n7C3E CD 17 FE   CALL FE17H\n7C41 18 30      JR   $-7C73\n7C43 CD 1C FE   CALL FE1CH\n7C46 18 2B      JR   $-7C73\n7C48 CD 21 FE   CALL FE21H\n7C4B 18 26      JR   $-7C73\n7C4D CD 26 FE   CALL FE26H\n7C50 18 21      JR   $-7C73\n7C52 CD 2B FE   CALL FE2BH\n7C55 18 1C      JR   $-7C73\n7C57 CD 30 FE   CALL FE30H\n7C5A 18 17      JR   $-7C73\n7C5C CD 35 FE   CALL FE35H\n7C5F 18 12      JR   $-7C73\n7C61 CD 3A FE   CALL FE3AH\n7C64 18 0D      JR   $-7C73\n7C66 CD 3F FE   CALL FE3FH\n7C69 18 08      JR   $-7C73\n7C6B CD 44 FE   CALL FE44H\n7C6E 18 03      JR   $-7C73\n7C70 CD 49 FE   CALL FE49H\n7C73 C3 5A 47   JP   475AH\n;\n;Illegal function call error entry\n;\n475A 1E 05      LD   E,5\n475C C3 6F 40   JP   406FH\n;",
+            "reason": "Each instruction starts with its own address. Semicolon-prefixed comments identify and separate routines."
+          }
         ]
       },
       "FRMQNT": {
@@ -98,7 +140,14 @@
           67,
           68
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "LD IX, 처리주소\nCALL 015FH",
+            "reason": "Register setup and the following transfer to the sub-ROM entry point are separate instructions."
+          }
+        ]
       },
       "subrom-jump": {
         "block": "body",
@@ -106,7 +155,14 @@
           70,
           72
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "PUSH IX\nLD IX, 처리주소\nJP 015CH",
+            "reason": "Register setup and the following transfer to the sub-ROM entry point are separate instructions."
+          }
+        ]
       }
     },
     "0005": {
@@ -467,7 +523,14 @@
           9,
           17
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "            program A\n              procedure B\n              end; (*B*)\n              procedure C\n                call B\n300번지 →     end; (*C*)\n            begin\n                call C;\n100번지 →     end. (*A*)",
+            "reason": "Indentation distinguishes the procedure bodies. The two address arrows identify separate end statements in the diagram."
+          }
+        ]
       }
     },
     "0009": {
@@ -744,7 +807,14 @@
         "items": [
           "conversion"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "]&& D 3327\n0CFF       -F301\n]&& D$FF69\n65385      -151\n]",
+            "reason": "The bracket prompts mark conversion commands, each followed by its result."
+          }
+        ]
       },
       "dostest": {
         "items": [
@@ -767,6 +837,13 @@
         "omit_rows": [
           "리스트 1 : 멋한글에서 데이빗도스의 내용을 임시로 바꾸는 사항",
           "원래의 명령 JSR $ACDA를 JSR $1849로 바꿔서 멋한글 내부로 가로챈다."
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "ACCA- JSR $B1A2\nACCD- LDY #$00\nACCF- LDA ($42),Y\nACD1- JSR $ACDA\nACD4- JSR $B1B5\nACD7- JMP $ACCA\nACDA- PHA\nACDB- JSR $B0B6\nACDE- PLA\nACDF- STA ($42),Y\nACE1- LDA #$40\nACE3- ORA $B5D5\nACE6- STA $B5D5\nACE9- JSR $B15B\nACEC- JMP $B194\n\n1849- JSR $1665    램카드 선택\n184C- LDA ($42),Y  한바이트 읽음\n184E- JSR $1656    롬 선택\n1851- JMP $ACDA",
+            "reason": "Distinct addresses mark the instructions. A blank separates the main sequence from the annotated routine at 1849."
+          }
         ]
       },
       "listing2": {
@@ -777,6 +854,13 @@
         "omit_rows": [
           "리스트 2 : 데이빗도스에서 시도한 수정사항 (실패했다.)",
           "원래의 명령 JSR $B641을 JSR $1849로 바꿔 보았다."
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "AC9E- LSR\nAC9F- BCC $ACB0\nACA1- JSR $B1B5\nACA4- JSR $BF79\nACA7- JSR $B1A2\nACAA- LDY #$00\nACAC- STA ($42),Y\nACAE- BEQ $AC91\nACB0- JSR $B1A2\nACB3- LDY #$00\nACB5- LDA ($42),Y\nACB7- JSR $B641\nACBA- JSR $B1B5\nACBD- JMP $AC91\nACC0- JSR $AF1D\n\n1849- JSR $1665    램카드 선택\n184C- LDA ($42),Y  한바이트 읽음\n184E- JSR $1656    롬 선택\n1851- JMP $B641",
+            "reason": "Distinct addresses mark the instructions. A blank separates the main sequence from the annotated routine at 1849."
+          }
         ]
       }
     },
@@ -1617,7 +1701,14 @@
       "heap-stack": {
         "block": "h",
         "excerpt": "c>set lispheap=30000\nc>set lispstack=15000",
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "c>set lispheap=30000\nc>set lispstack=15000",
+            "reason": "Each DOS prompt introduces a separate environment assignment."
+          }
+        ]
       },
       "conditional-grid": {
         "block": "h",
@@ -1671,7 +1762,14 @@
           "]LIST",
           "]"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "]10 A=10\n]HOME\n]LIST\n10 A = 10\n]NEW\n]LIST\n]",
+            "reason": "The prompts distinguish commands. LIST displays the numbered line after HOME and returns directly to the prompt after NEW."
+          }
+        ]
       }
     },
     "0040": {

@@ -7239,3 +7239,10 @@ its 591 entries consecutively. Six dumps advance by eight bytes per
 addressed row, while each of the seventeen deposits in article 0018
 listing 4 starts at an explicit address. All 22 September reader
 outputs matched after regeneration.
+
+September 1987 articles 0002, 0003, 0008, 0014, 0027 and 0028,
+fourteen interpreter, monitor and command examples. Keep 265
+boundaries. The return-address arrows mark distinct end statements.
+In article 0014 a blank separates each main instruction sequence
+from the annotated routine at 1849. All 22 September reader outputs
+matched after regeneration.
