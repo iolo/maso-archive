@@ -422,6 +422,264 @@
         "format": "bas",
         "joins": [],
         "boundary_review": "Keep all 9 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 100."
+      },
+      "chart-tool": {
+        "format": "bas",
+        "figure_panels": [
+          {
+            "region": "p182r03",
+            "sha256": "523ef748e994a1839164532f0da390ec352cca61272b26e7c2cbb8cdb3c98d6d",
+            "transcript": [
+              "5 REM     TOOL TO MAKE CHART",
+              "6 HOME",
+              "10 GOSUB 50000: REM    INIT SET",
+              "20 GOSUB 20000: REM    COMMAND INPUT",
+              "30 GOSUB 30000: REM    OUTPUT TO VIRTU",
+              "AL VRAM",
+              "40 FWL = 1",
+              "50 INPUT \" INPUT END ? (Y/N) \";ED$",
+              "60 IF ED$ = \"Y\" THEN 70",
+              "62 FWL = 0",
+              "65 GOTO 20",
+              "70 GOSUB 10000",
+              "75 VTAB 24",
+              "80 INPUT \"DO YOU WANT TO PRINT (Y/N) ?",
+              "\";OK$",
+              "90 IF OK$ = \"Y\" THEN 100",
+              "92 FWL = 0",
+              "95 GOTO 20",
+              "100 GOSUB 40000: REM  OUTPUT FROM VRAM",
+              "TO PRINTER",
+              "110 END",
+              "10000 REM ------- FROM VIRTUAL VRAM TO",
+              "VRAM",
+              "10010 REM",
+              "10020 PRINT CHR$ (12)",
+              "10030 FOR II = 0 TO 1023: POKE STVRAM +",
+              "II,32: NEXT II",
+              "10041 NN = VSTART = 1",
+              "10042 FOR K = 0 TO 2",
+              "10044 KK = STVRAM + K * 40"
+            ],
+            "joins": [
+              {
+                "match": "30 GOSUB 30000: REM    OUTPUT TO VIRTU\nAL VRAM",
+                "replacement": "30 GOSUB 30000: REM    OUTPUT TO VIRTUAL VRAM"
+              },
+              {
+                "match": "80 INPUT \"DO YOU WANT TO PRINT (Y/N) ?\n\";OK$",
+                "replacement": "80 INPUT \"DO YOU WANT TO PRINT (Y/N) ?\";OK$"
+              },
+              {
+                "match": "100 GOSUB 40000: REM  OUTPUT FROM VRAM\nTO PRINTER",
+                "replacement": "100 GOSUB 40000: REM  OUTPUT FROM VRAM TO PRINTER"
+              },
+              {
+                "match": "10000 REM ------- FROM VIRTUAL VRAM TO\nVRAM",
+                "replacement": "10000 REM ------- FROM VIRTUAL VRAM TO VRAM"
+              },
+              {
+                "match": "10030 FOR II = 0 TO 1023: POKE STVRAM +\nII,32: NEXT II",
+                "replacement": "10030 FOR II = 0 TO 1023: POKE STVRAM + II,32: NEXT II"
+              }
+            ]
+          },
+          {
+            "region": "p183r01",
+            "sha256": "07648186ac4416eeded4e03f8a3d208fc52a9ee68be5218c4c6c476181780978",
+            "transcript": [
+              "10046 FOR L = KK TO KK + 896 STEP 128",
+              "10047 FOR LL = 0 TO 39",
+              "10048 NN = NN + 1",
+              "10050 TRUE = L + LL",
+              "10051 DY = PEEK (NN)",
+              "10052 POKE TRUE,DY",
+              "10054 NEXT LL",
+              "10060 NEXT L",
+              "10070 NEXT K",
+              "10080 FOR II = 1 TO 1000: NEXT II",
+              "10090 RETURN",
+              "20000 REM ------ COMMAND INPUT -------",
+              "-",
+              "20010 REM",
+              "20015 PRINT \"-------------------------",
+              "--------------\"",
+              "20020 INPUT \" COMMAND \";CMMD$",
+              "20030 INPUT \" START POINT (X0,Y0) \";X",
+              "0,Y0",
+              "20040 IF CMMD$ = \"H\" THEN GOSUB 20090",
+              ": RETURN",
+              "20050 IF CMMD$ = \"V\" THEN GOSUB 20120",
+              ": RETURN",
+              "20060 IF CMMD$ = \"B\" THEN GOSUB 20150",
+              ": RETURN",
+              "20070 IF CMMD$ = \"I\" THEN GOSUB 20180",
+              ": RETURN",
+              "20080 RETURN",
+              "20090 INPUT \" <HLIN> NUMBER,LENGTH,S",
+              "PACE \";NX,DX,VY",
+              "20100 FHL = 1:FVL = 0",
+              "20110 RETURN",
+              "20120 INPUT \" <VLIN> NUMBER,LENGTH,S",
+              "PACE \";NY,DY,VX",
+              "20130 FVL = 1:FHL = 0",
+              "20140 RETURN",
+              "20150 INPUT \" <BOX> COLUMN,ROW (+X,+",
+              "Y) \";DX,DY",
+              "20160 FVL = 1:FHL = 1:NX = 2:NY = 2:VY =",
+              "DY = 1:VX = DX = 0:FBL = 1",
+              "20170 RETURN",
+              "20180 INPUT \" INPUT STRINGS \";INPT$",
+              "20190 FIL = 1:FHL = 0:FVL = 0",
+              "20200 RETURN",
+              "30000 REM -------OUTPUT TO VIRTUAL VR",
+              "AM --------",
+              "30010 REM",
+              "30020 PRINT \" OUTPUT TO VIRTUAL VRAM\"",
+              "30030 X = X0:Y = Y0",
+              "30040 IF FWL = 0 THEN GOSUB 30260",
+              "30050 IF FIL = 1 THEN GOSUB 30220: RETURN",
+              "30060 IF FHL < > 1 THEN 30090"
+            ],
+            "joins": [
+              {
+                "match": "20000 REM ------ COMMAND INPUT -------\n-",
+                "replacement": "20000 REM ------ COMMAND INPUT --------"
+              },
+              {
+                "match": "20015 PRINT \"-------------------------\n--------------\"",
+                "replacement": "20015 PRINT \"---------------------------------------\""
+              },
+              {
+                "match": "20030 INPUT \" START POINT (X0,Y0) \";X\n0,Y0",
+                "replacement": "20030 INPUT \" START POINT (X0,Y0) \";X0,Y0"
+              },
+              {
+                "match": "20040 IF CMMD$ = \"H\" THEN GOSUB 20090\n: RETURN",
+                "replacement": "20040 IF CMMD$ = \"H\" THEN GOSUB 20090: RETURN"
+              },
+              {
+                "match": "20050 IF CMMD$ = \"V\" THEN GOSUB 20120\n: RETURN",
+                "replacement": "20050 IF CMMD$ = \"V\" THEN GOSUB 20120: RETURN"
+              },
+              {
+                "match": "20060 IF CMMD$ = \"B\" THEN GOSUB 20150\n: RETURN",
+                "replacement": "20060 IF CMMD$ = \"B\" THEN GOSUB 20150: RETURN"
+              },
+              {
+                "match": "20070 IF CMMD$ = \"I\" THEN GOSUB 20180\n: RETURN",
+                "replacement": "20070 IF CMMD$ = \"I\" THEN GOSUB 20180: RETURN"
+              },
+              {
+                "match": "20090 INPUT \" <HLIN> NUMBER,LENGTH,S\nPACE \";NX,DX,VY",
+                "replacement": "20090 INPUT \" <HLIN> NUMBER,LENGTH,SPACE \";NX,DX,VY"
+              },
+              {
+                "match": "20120 INPUT \" <VLIN> NUMBER,LENGTH,S\nPACE \";NY,DY,VX",
+                "replacement": "20120 INPUT \" <VLIN> NUMBER,LENGTH,SPACE \";NY,DY,VX"
+              },
+              {
+                "match": "20150 INPUT \" <BOX> COLUMN,ROW (+X,+\nY) \";DX,DY",
+                "replacement": "20150 INPUT \" <BOX> COLUMN,ROW (+X,+Y) \";DX,DY"
+              },
+              {
+                "match": "20160 FVL = 1:FHL = 1:NX = 2:NY = 2:VY =\nDY = 1:VX = DX = 0:FBL = 1",
+                "replacement": "20160 FVL = 1:FHL = 1:NX = 2:NY = 2:VY = DY = 1:VX = DX = 0:FBL = 1"
+              },
+              {
+                "match": "30000 REM -------OUTPUT TO VIRTUAL VR\nAM --------",
+                "replacement": "30000 REM -------OUTPUT TO VIRTUAL VRAM --------"
+              }
+            ]
+          },
+          {
+            "region": "p183r02",
+            "sha256": "0e2d32d215b36a02511f6aada11a5a4b2e998827481bd8a2b0b731d6fdfd5d28",
+            "transcript": [
+              "30070 GOSUB 30120",
+              "30080 IF FBL = 1 THEN X = X0:Y = Y0",
+              "30090 IF FVL < > 1 THEN 30110",
+              "30100 GOSUB 30170",
+              "30110 RETURN",
+              "30120 FOR I = 1 TO NX",
+              "30130 GOSUB 30300",
+              "30140 Y = Y + VY",
+              "30150 NEXT I",
+              "30160 RETURN",
+              "30170 FOR I = 1 TO NY",
+              "30180 GOSUB 30340",
+              "30190 X = X + VX",
+              "30200 NEXT I",
+              "30210 RETURN",
+              "30220 FOR I = 1 TO LEN (INPT$)",
+              "30230 POKE X + 40 * (Y - 1) + VSTA",
+              "RT - 1, ASC ( MID$ (INPT$,I,1)) + 1",
+              "28",
+              "30240 NEXT I",
+              "30250 RETURN",
+              "30260 FOR I = 0 TO 1025",
+              "30270 POKE VSTART + I,32",
+              "30280 NEXT I",
+              "30290 RETURN",
+              "30300 FOR II = 1 TO DX",
+              "30310 POKE X + II + VSTART + 40 * (Y -",
+              "1) - 2,AX",
+              "30320 NEXT II",
+              "30330 RETURN",
+              "30340 FOR II = 1 TO DY",
+              "30350 POKE X + 40 * (Y + II - 2) + VST",
+              "ART - 1,AY",
+              "30360 NEXT II",
+              "30370 RETURN",
+              "40000 REM -------- OUTPUT FROM VRAM T",
+              "O PRINTER -------",
+              "40010 REM",
+              "40020 PR# 1",
+              "40025 PRINT",
+              "40030 FOR I = 1 TO 24",
+              "40040 FOR J = 1 TO 40",
+              "40050 VL = PEEK (J + 40 * (I - 1) - 1 +",
+              "VSTART)",
+              "40060 PRINT CHR$ (VL);",
+              "40070 NEXT J",
+              "40080 PRINT",
+              "40090 NEXT I",
+              "40100 RETURN",
+              "50000 REM ------- INIT SET --------",
+              "50010 REM",
+              "50024 STVRAM = 1024:VSTART = 16384",
+              "50030 AX = 173:AY = 201",
+              "50040 RETURN"
+            ],
+            "joins": [
+              {
+                "match": "30230 POKE X + 40 * (Y - 1) + VSTA\nRT - 1, ASC ( MID$ (INPT$,I,1)) + 1",
+                "replacement": "30230 POKE X + 40 * (Y - 1) + VSTART - 1, ASC ( MID$ (INPT$,I,1)) + 1"
+              },
+              {
+                "match": "30230 POKE X + 40 * (Y - 1) + VSTART - 1, ASC ( MID$ (INPT$,I,1)) + 1\n28",
+                "replacement": "30230 POKE X + 40 * (Y - 1) + VSTART - 1, ASC ( MID$ (INPT$,I,1)) + 128"
+              },
+              {
+                "match": "30310 POKE X + II + VSTART + 40 * (Y -\n1) - 2,AX",
+                "replacement": "30310 POKE X + II + VSTART + 40 * (Y - 1) - 2,AX"
+              },
+              {
+                "match": "30350 POKE X + 40 * (Y + II - 2) + VST\nART - 1,AY",
+                "replacement": "30350 POKE X + 40 * (Y + II - 2) + VSTART - 1,AY"
+              },
+              {
+                "match": "40000 REM -------- OUTPUT FROM VRAM T\nO PRINTER -------",
+                "replacement": "40000 REM -------- OUTPUT FROM VRAM TO PRINTER -------"
+              },
+              {
+                "match": "40050 VL = PEEK (J + 40 * (I - 1) - 1 +\nVSTART)",
+                "replacement": "40050 VL = PEEK (J + 40 * (I - 1) - 1 + VSTART)"
+              }
+            ]
+          }
+        ],
+        "boundary_review": "Keep between consecutive numbered statements, including 10044 to 10046 and 30060 to 30070 across panels. The indented 28 in statement 30230 finishes the constant 128. Horizontal spacing is represented in plain text. Repeated dash counts in the separators are approximate."
       }
     },
     "0014": {

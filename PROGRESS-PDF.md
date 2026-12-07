@@ -10662,3 +10662,12 @@ identifies p228-handwriting as a separate annotation and places
 p228-screen-labels inside p228-screen-original. Preserve the handwriting
 and screen geometry. Neither region supplies a source-program boundary.
 This accounts for all 8,190 PDF code-region labels at the linkage level.
+
+September 1984 article 0028, 작표도구, pages 182–183. The BASIC
+export chart-tool.bas projects 136 printed rows from three figure
+panels into 113 numbered statements. The 23 Join decisions include
+the two breaks in line 30230, where VSTA continues as RT and 1
+continues as 28. Keep all 112 statement boundaries, including both
+panel transitions. The recipe retains the physical rows and three
+crop digests. Separator dash counts are approximate. Program execution
+is unverified.
