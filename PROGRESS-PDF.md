@@ -7195,3 +7195,9 @@ three dumps advances by eight bytes per addressed row, including
 across checksum groups. In article 0007 the omission mark separates
 addressed excerpts and LIST shows the line number before and after
 the monitor edit. All 20 August reader outputs matched.
+
+August 1987 articles 0014 and 0030, graphics converter and three
+ASM/FORTH listings. Keep 1,044 boundaries. The converter's single-digit
+checksum prefix at line 530 still precedes a distinct BASIC line
+number. SPRLIB, GAMEIO and BATTLE each use increasing numbered
+comment rows. All 20 August reader outputs matched after regeneration.
