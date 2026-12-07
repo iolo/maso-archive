@@ -10371,3 +10371,11 @@ ending in a backslash, 17 have exact two-row Keep records. December 1992
 AUTO-PATH Listing 2 has an exact Uncertain record for the doubled
 backslash. June 1987 LONG_MSG has a Keep record covering the entire
 example, so its evidence remains in that longer catalog entry.
+
+Collection reader audit of longer catalog passages. Located 2,837 unique
+whole-row excerpts in 2,618 paper exports, including the June 1987 LONG_MSG
+example. Each result identifies the first and last export row and the
+original boundary entry. Of the passages, 2,799 carry Keep and 38 carry
+Uncertain. These counts describe catalog entries. Their reasons identify
+the particular breaks under discussion. Verified every recorded range
+against the source entry and checked all preceding inventory fields.

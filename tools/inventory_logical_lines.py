@@ -347,6 +347,24 @@ def reader_inventory(data, projection):
                     decision = decisions.get(pair)
                     if decision and counts[pair] == recipe_counts[pair] == 1:
                         reviewed.append(dict(before_row=row, decision=decision))
+                # A longer match can explain just one break inside its context.
+                # Record the passage and its recipe entry without inferring each edge.
+                padded = '\n' + '\n'.join(lines) + '\n'
+                passages = []
+                for index, boundary in enumerate(recipe['boundaries']):
+                    if not isinstance(boundary, dict) or boundary.get('decision') not in ('Keep', 'Uncertain'):
+                        continue
+                    match = boundary.get('match', '')
+                    if match.count('\n') < 2:
+                        continue
+                    needle = '\n' + match + '\n'
+                    start = padded.find(needle)
+                    if start >= 0 and padded.find(needle, start + 1) < 0:
+                        first = padded.count('\n', 0, start) + 1
+                        passages.append(dict(first_row=first, last_row=first + match.count('\n'),
+                                             boundary_index=index, decision=boundary['decision']))
+                if passages:
+                    record['catalog_passages'] = passages
                 if reviewed:
                     record['catalog_row_boundaries'] = reviewed
             spans = addressed_boundaries(listing['text'])
