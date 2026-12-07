@@ -5545,3 +5545,11 @@ shows the colon and the indented RETURN. Join those physical rows.
 Twenty further passages across the three programs retain Uncertain
 breaks inside display strings and graphic DATA fields. The rebuild
 changed only line 670 in the low-score program.
+
+November 1983 articles 0013 and 0017. In the matchstick program,
+the IF following line 270 starts a separate statement even though its
+printed label is recorded as ⟦280/290⟧. Keep both surrounding breaks.
+In the submarine program, the archived G400 graphic record on PDF page
+41 explicitly leaves the neighboring quotation marks unresolved. The
+standalone quote after line 400 retains an Uncertain boundary. Both
+decisions reproduced the previous reader text in a fresh volume export.

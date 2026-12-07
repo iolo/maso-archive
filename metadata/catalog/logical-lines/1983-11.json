@@ -242,6 +242,13 @@
             "match": "600 INPUT \"PRESS <ENTER> TO CONT\n    INUE \";A$",
             "replacement": "600 INPUT \"PRESS <ENTER> TO CONTINUE \";A$"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "270 INPUT \"SEE THE STRATEGY (Y/N) \";A$\n⟦280/290⟧ IF A$ = \"N\" THEN END\n290 IF A$ < > \"Y\" THEN 270",
+            "reason": "The input at 270 is followed by two separate IF statements. The first IF has an unresolved printed label."
+          }
         ]
       },
       "variant-125-130": {
@@ -645,6 +652,13 @@
           {
             "match": "11230 PLAY \"RRCCCDGGC+D+C+C+E+G+G+G6:RRGDEGCDC+D+G+D+G+G+C+C+C6:GG+CG+C+D+E+D+\nE+G+C+G+C+D+E+E6\"",
             "replacement": "11230 PLAY \"RRCCCDGGC+D+C+C+E+G+G+G6:RRGDEGCDC+D+G+D+G+G+C+C+C6:GG+CG+C+D+E+D+E+G+C+G+C+D+E+E6\""
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "400 LOCATEX,Y:PRINT\"⟦G400⟧\"\n\"",
+            "reason": "Archived graphic G400 has unknown character count and unresolved neighboring quote layout. The separate quote cannot be placed reliably."
           }
         ]
       }
