@@ -1292,8 +1292,13 @@
         "boundaries": [
           {
             "decision": "Uncertain",
-            "match": "100 REM **************\n        *            *",
+            "match": "100 REM **************\n        *            *\n        * NAME INPUT *\n        *            *\n        **************",
             "reason": "Printed REM title box. Original spacing and line encoding are uncertain. Preserve its displayed rows."
+          },
+          {
+            "decision": "Keep",
+            "match": "        **************\n110 CLEAR :D$ = CHR$ (4): DIM NA$(75): CALL 3327: POKE 216,0: POKE 230,32:X = FRE (0)",
+            "reason": "The bottom border finishes the REM title. Line 110 begins the next numbered statement."
           }
         ]
       },
@@ -1308,8 +1313,13 @@
         "boundaries": [
           {
             "decision": "Uncertain",
-            "match": "100 REM **************\n        *            *",
+            "match": "100 REM **************\n        *            *\n        * MARK INPUT *\n        *            *\n        *  PROGRAM.  *\n        *            *\n        **************",
             "reason": "Printed REM title box. Original spacing and line encoding are uncertain. Preserve its displayed rows."
+          },
+          {
+            "decision": "Keep",
+            "match": "        **************\n110 CALL 3327: POKE 230,32: POKE 34,24: HCOLOR= 3: CLEAR : DIM H%(75),V%(75),N%(76),K$(17),B%(10): FOR J = 1 TO 17: READ K$(J): NEXT J:J = 0",
+            "reason": "The bottom border finishes the REM title. Line 110 begins the next numbered statement."
           }
         ]
       },
@@ -1324,8 +1334,13 @@
         "boundaries": [
           {
             "decision": "Uncertain",
-            "match": "100 REM *************\n        *           *",
+            "match": "100 REM *************\n        *           *\n        * MARK EDIT *\n        *           *\n        *  PROGRAM  *\n        *           *\n        *************",
             "reason": "Printed REM title box. Original spacing and line encoding are uncertain. Preserve its displayed rows."
+          },
+          {
+            "decision": "Keep",
+            "match": "        *************\n110 CALL 3327: POKE 34,0: POKE 216,0: POKE 230,32: HCOLOR= 3: CLEAR : DIM N%(76),K$(17)",
+            "reason": "The bottom border finishes the REM title. Line 110 begins the next numbered statement."
           }
         ]
       }

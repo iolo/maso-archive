@@ -142,3 +142,10 @@ does not establish every character across the three breaks. Preserve
 all three as Uncertain. May 1985 article 0027 uses a vertical ellipsis
 between lines 140 and 200 of the sum-and-average fragment. Keep the
 ellipsis on its own row. Both exports reproduced the existing text.
+
+April 1985 article 0041, name input, mark input and mark edit programs.
+The line 100 REM title boxes contain five, seven and seven printed rows.
+The earlier Uncertain decisions now pin each entire box, including the
+blank interior rows bounded by stars. In all three programs the bottom
+border finishes the title and line 110 starts a separate BASIC statement.
+Keep that boundary. The April exports reproduce the prior reader text.
