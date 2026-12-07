@@ -365,6 +365,14 @@
           5
         ],
         "format": "txt"
+      },
+      "machine-code-checksum-example": {
+        "block": "check-example-labels",
+        "prose_rows": [
+          2,
+          5
+        ],
+        "format": "txt"
       }
     },
     "0023": {
@@ -824,7 +832,8 @@
   },
   "figure_code_regions": {
     "0022": [
-      "example"
+      "example",
+      "check-example"
     ],
     "0042": [
       "object"
@@ -836,7 +845,8 @@
   },
   "prose_example_items": {
     "0022": [
-      "example-labels"
+      "example-labels",
+      "check-example-labels"
     ],
     "0042": [
       "object-labels"

@@ -187,3 +187,9 @@ including the two May 1985 article 0026 keyboard definition tables.
 Each record includes the article package, block ID, region references,
 text digest and inclusive row spans. These spans cover only the adjacent
 addressed rows that satisfy the byte-count check.
+
+The addressed-row check also recognizes eight two-digit cells followed
+by a colon and a two-digit checksum. Only the eight data cells advance
+the address. On the 7,652-export projection this established 24,630
+additional Keep boundaries in 98 exports across 23 paper volumes.
+A page heading, malformed row or address gap interrupts the span.

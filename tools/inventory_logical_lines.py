@@ -51,10 +51,16 @@ def inventory():
 
 
 # A monitor row has an address and space-separated byte cells. Other text
-# (including commands, checksums, and disassembly) needs its own review.
+# (including commands and disassembly) needs its own review.
 MONITOR_ROW = re.compile(
     r'[ \t]*([0-9A-Fa-f]{4})(?:[ \t]*[-:][ \t]*|[ \t]+)'
     r'([0-9A-Fa-f]{2}(?:[ \t]+[0-9A-Fa-f]{2})*)[ \t]*'
+)
+
+# A trailing colon introduces the checksum, outside the eight payload cells.
+CHECKSUM_ROW = re.compile(
+    r'[ \t]*([0-9A-Fa-f]{4})-?[ \t]+'
+    r'((?:[0-9A-Fa-f]{2}[ \t]+){7}[0-9A-Fa-f]{2})[ \t]*:[0-9A-Fa-f]{2}[ \t]*'
 )
 
 # DOS DEBUG separates the two groups of eight bytes with a hyphen.
@@ -70,7 +76,7 @@ def addressed_boundaries(text):
     spans = []
     previous_end = None
     for number, line in enumerate(text.splitlines(), 1):
-        match = MONITOR_ROW.fullmatch(line)
+        match = MONITOR_ROW.fullmatch(line) or CHECKSUM_ROW.fullmatch(line)
         if match:
             segment = None
             address = int(match[1], 16)

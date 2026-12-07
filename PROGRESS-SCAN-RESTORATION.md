@@ -7795,3 +7795,9 @@ address advances by eight and both rows have eight cells plus their
 own checksum. Keep the distinct rows and the printed SUM and page
 headings. See the [July panels](archive/scans/1987-07/restoration/whole-issue/articles/0011/reading.json)
 and [December panels](archive/scans/1987-12/restoration/whole-issue/articles/0038/reading.json).
+
+December 1985 article 0022. The checksum version of the four-row
+machine-code example now has a separate export. Keep all three
+boundaries from 8000 through 8018. Each checksum follows the eight
+data cells on its own row. See the
+[paired examples](archive/scans/1985-12/restoration/whole-issue/articles/0022/reading.json).
