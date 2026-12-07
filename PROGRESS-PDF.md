@@ -4866,3 +4866,9 @@ machine-readable ledgers, and link them from the issue page.
 Record cross-issue decisions in the appropriate shared file. Preserve historical
 claims as dated observations; earlier “next” instructions are not a current queue.
 A future cleanup must preserve the source records and update affected links.
+
+The February 1984 volume's article 0036, 특별부록 : 베이직 명령어 번역용 소사전,
+now has 40 copyable BASIC examples. The article prints program rows among
+command definitions, commentary, and output. The logical-line catalog cites
+the original passages and records which annotations end each code row.
+The archived article retains the full text for comparison.

@@ -4527,6 +4527,397 @@
         ]
       }
     },
+    "0036": {
+      "abs": {
+        "blocks": [
+          "part1-abs-start"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 A=ABS(N)",
+        "format": "bas",
+        "joins": []
+      },
+      "and": {
+        "blocks": [
+          "part1-and"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 IF X=1 AND Y=5 THEN 100\n20 IF A>3 AND B>2 THEN 200",
+        "format": "bas",
+        "joins": []
+      },
+      "csng": {
+        "blocks": [
+          "part1-csng"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 CLS\n20 X=1:Y=7\n30 PRINT \"DOUBLE PRECISION 1/7=\";CDBL(X)/\nCDBL(Y)\n35 N=CDBL(X)/CDBL(Y)\n40 PRINT \"SINGLE PRECISION 1/7=\";CSNG(N)\n50 END",
+        "format": "bas",
+        "joins": [
+          {
+            "match": "CDBL(X)/\nCDBL(Y)",
+            "replacement": "CDBL(X)/CDBL(Y)"
+          }
+        ]
+      },
+      "fn": {
+        "blocks": [
+          "part2-fn"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 DEF FN A(R)=3.14*R*R\n20 PRINT \"ENTER A RADIUS OF A CIRCLE\"\n30 INPUT R\n40 C=FN A(R)\n50 PRINT \"THE CIRCUMFERENCE OF A CIRCLE\nWITH RADIUS\";R;\"IS\";C",
+        "format": "bas",
+        "joins": [
+          {
+            "match": "CIRCLE\nWITH",
+            "replacement": "CIRCLE WITH"
+          }
+        ]
+      },
+      "fre-1": {
+        "blocks": [
+          "part2-fre-start"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 HOME:FOR A=1 TO 10\n20 INPUT \"ENTER; A STRING\";A$(A)\n30 ?\"THERE IS NOW\";FRE(0);\"BYTES OI SP-\nACE LEFT\"\n40 PRINT\n50 NEXT A",
+        "format": "bas",
+        "joins": [
+          {
+            "match": "SP-\nACE",
+            "replacement": "SPACE"
+          }
+        ]
+      },
+      "fre-2": {
+        "blocks": [
+          "part2-fre-start"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 PRINT \"MEMORY\":FOR A=1 TO 10\n20 INPUT \"ENTER A STRING\";A$(A)\n50 PRINT \"THERE IS NOW\";FRE(0);\"BYTES OF\nSPACE LEFT\"\n60 NEXT A",
+        "format": "bas",
+        "joins": [
+          {
+            "match": "OF\nSPACE",
+            "replacement": "OF SPACE"
+          }
+        ]
+      },
+      "get-1": {
+        "blocks": [
+          "part2-get"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 GET X\n20 IF X=\"⟦공백1⟧\"THEN 10",
+        "format": "bas",
+        "joins": []
+      },
+      "get-2": {
+        "blocks": [
+          "part2-get"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 GET A$:IF A$=\"⟦공백2⟧\"THEN 10",
+        "format": "bas",
+        "joins": []
+      },
+      "get-3": {
+        "blocks": [
+          "part2-get"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 GET V$:IF V$=\"⟦공백3⟧\"THEN 10",
+        "format": "bas",
+        "joins": []
+      },
+      "get-4": {
+        "blocks": [
+          "part2-get"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 GET Z$:IF Z$=\"⟦공백4⟧\"GOTO 10",
+        "format": "bas",
+        "joins": []
+      },
+      "if": {
+        "blocks": [
+          "part2-if-start"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 IF X=0 GOTO1000\n20 PRINT \"X DOES NOT EQUAL 0\"\n1000 PRINT \"X EQUALS 0\"",
+        "format": "bas",
+        "joins": []
+      },
+      "input-hash": {
+        "blocks": [
+          "part2-input-hash"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10OPEN4,1,0\"READ\";READ라는 화일 4를 개방한다.\n20 INPUT #4,A; A의 값을 입력시킨다.\n30 CLOSE4 화일 4를 닫는다는 것을 나타낸다. 데이터가 적당히 로드되지 않으면 ? BAD DATA ERROR. 와 같은 에러 메시지가 나타난다.",
+        "format": "bas",
+        "joins": [],
+        "annotation_suffixes": [
+          ";READ라는 화일 4를 개방한다.",
+          "; A의 값을 입력시킨다.",
+          " 화일 4를 닫는다는 것을 나타낸다. 데이터가 적당히 로드되지 않으면 ? BAD DATA ERROR. 와 같은 에러 메시지가 나타난다."
+        ]
+      },
+      "left-string": {
+        "blocks": [
+          "part3-left-string"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 A$=\"ARTIST\"\n20 PRINT LEFT$(A$,3)",
+        "format": "bas",
+        "joins": []
+      },
+      "len": {
+        "blocks": [
+          "part3-len-start"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 PRINT \"WHAT IS YOUR NAME\"\n20 INPUT A$\n30 PRINT \"YOUR NAME CONTAINS\";\n40 PRINT LEN(A$);\"CHARACTERS\"",
+        "format": "bas",
+        "joins": []
+      },
+      "mem": {
+        "blocks": [
+          "part3-mem-start"
+        ],
+        "block_kind": "prose",
+        "excerpt": "1000 PRINT MEM,\"BYTES OF MEMORY REMAINING\"\n1001 RETURN",
+        "format": "bas",
+        "joins": []
+      },
+      "mid-string": {
+        "blocks": [
+          "part3-mid-string"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 A$=\"AUTOMATIC\"\n20 PRINT MID$(A$,5,3)",
+        "format": "bas",
+        "joins": []
+      },
+      "next": {
+        "blocks": [
+          "part3-next-start"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 FORA=1 TO 5\n20 PRINT A\n30 NEXT A",
+        "format": "bas",
+        "joins": []
+      },
+      "not": {
+        "blocks": [
+          "part3-not"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 IF NOT A=3 THEN 100",
+        "format": "bas",
+        "joins": []
+      },
+      "off-rvs": {
+        "blocks": [
+          "part3-off-rvs"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 PRINT \" RVS THIS IS A DEMO SHIFT RVS \"",
+        "format": "bas",
+        "joins": []
+      },
+      "on-error": {
+        "blocks": [
+          "part3-on-error"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 ON ERROR GOTO 100\n20 PRINT \"7 DIVIDED BY O IS\"\n39 A=7/0\n100 PRINT \"DIVISION BY ZERO IS IMPOSSIBLE\"",
+        "format": "bas",
+        "joins": []
+      },
+      "pi": {
+        "blocks": [
+          "part3-pi"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 PRINT \"THIS IS PI \";CHR$(222)",
+        "format": "bas",
+        "joins": []
+      },
+      "print-using-1": {
+        "blocks": [
+          "part3-print-using"
+        ],
+        "block_kind": "prose",
+        "excerpt": "5 X=262.2\n10 PRINT USING \"#####.##\";X",
+        "format": "bas",
+        "joins": []
+      },
+      "print-using-2": {
+        "blocks": [
+          "part3-print-using"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 A$=\"##,###.##\"\n20 X=1276.5\n30 PRINT USING A$;X",
+        "format": "bas",
+        "joins": []
+      },
+      "print-hash-1": {
+        "blocks": [
+          "part3-print-hash"
+        ],
+        "block_kind": "prose",
+        "excerpt": "1000 PRINT #1,A;\",\";B",
+        "format": "bas",
+        "joins": []
+      },
+      "print-hash-2": {
+        "blocks": [
+          "part3-print-hash"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 OPEN 1,4,0\n은 화일 #1,디바이스4(프린터),0(처음부터 기록을 의미한다.\n20 PRINT #1,K\n프린터에 K값을 적는다.\n30 CLOSE 1",
+        "format": "bas",
+        "joins": [],
+        "omit_rows": [
+          "은 화일 #1,디바이스4(프린터),0(처음부터 기록을 의미한다.",
+          "프린터에 K값을 적는다."
+        ]
+      },
+      "quote": {
+        "blocks": [
+          "part4-quote"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 A=5\n20 PRINT \"A\"\n30 PRINT A",
+        "format": "bas",
+        "joins": []
+      },
+      "read-1": {
+        "blocks": [
+          "part4-read-start"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 READ A,N$,C\n150 DATA 6,\"JOHN\",14",
+        "format": "bas",
+        "joins": []
+      },
+      "read-2": {
+        "blocks": [
+          "part4-read-start"
+        ],
+        "block_kind": "prose",
+        "excerpt": "90 FOR A=1 TO 6:READ N(A):NEXT A\n100 DATA 6,20,−1,6,4,3.",
+        "format": "bas",
+        "joins": []
+      },
+      "rem": {
+        "blocks": [
+          "part4-rem"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 REM THE PROGRAM STARTS HERE\n100 REM GAME SUBROUTINE",
+        "format": "bas",
+        "joins": []
+      },
+      "right-string-1": {
+        "blocks": [
+          "part4-right-string-start"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 PRINT RIGHT$(\"UPSTAIRS\",6)",
+        "format": "bas",
+        "joins": []
+      },
+      "right-string-2": {
+        "blocks": [
+          "part4-right-string-start"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 PRINT RIGHT$(A$,3)",
+        "format": "bas",
+        "joins": []
+      },
+      "right-string-3": {
+        "blocks": [
+          "part4-right-string-start"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 PRINT RIGHT$(\"UPSTAIRS\",X+1)",
+        "format": "bas",
+        "joins": []
+      },
+      "semicolon": {
+        "blocks": [
+          "part4-semicolon"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 PRINT \"INSTRUCTIONS FOR THE GAME\";\n20 PRINT \"ARE PRINTED BELOW\"",
+        "format": "bas",
+        "joins": []
+      },
+      "sgn": {
+        "blocks": [
+          "part4-sgn"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 A=SGN(X)\n20 PRINT A",
+        "format": "bas",
+        "joins": []
+      },
+      "spc": {
+        "blocks": [
+          "part4-spc"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 PRINT SPC(5);\"WHAT IS YOUR NAME\"",
+        "format": "bas",
+        "joins": []
+      },
+      "step-1": {
+        "blocks": [
+          "part4-step"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 FOR X=100 TO 10 STEP −10\n20 NEXT X",
+        "format": "bas",
+        "joins": []
+      },
+      "step-2": {
+        "blocks": [
+          "part4-step"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 FOR X=100 TO 10 STEP A\n20 NEXT X",
+        "format": "bas",
+        "joins": []
+      },
+      "val": {
+        "blocks": [
+          "part4-val"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 A$=\"XYZ\":B$=\"XYZ 123\":C$=\"123XYZ\"\n20 PRINT VAL(A$)\n30 PRINT VAL(B$)\n40 PRINT VAL(C$)",
+        "format": "bas",
+        "joins": []
+      },
+      "vtab": {
+        "blocks": [
+          "part5-vtab"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 VTAB6\n20 PRINT \"HELLO\"",
+        "format": "bas",
+        "joins": []
+      },
+      "ascii-conclusion": {
+        "blocks": [
+          "part5-ascii-conclusion"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 X=32\n20 PRINT X:PRINT CHR$(X)\n30 FOR A=1 TO 1000:NEXT A\n40 X=X+1\n50 GOTO 20",
+        "format": "bas",
+        "joins": []
+      }
+    },
     "0039": {
       "basic-example": {
         "blocks": [

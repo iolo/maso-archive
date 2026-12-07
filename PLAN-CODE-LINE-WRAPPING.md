@@ -103,3 +103,9 @@ containing adjacent BASIC-like rows for editorial review. These include
 genuine examples as well as data tables. Paragraph and figure review
 remains open. Browser checks covered all 92 April exports and all 173
 December 1984 exports after these changes.
+
+The paragraph review recovered 40 BASIC examples in the February 1984
+volume's article 0036, bringing that volume to 124 exports. The remaining
+flagged paragraphs include multiple-choice program fragments, console
+transcripts, and tables. Review each in article context before assigning
+a source download. Figure review remains open.
