@@ -7232,3 +7232,10 @@ listings. Keep the boundaries of 1,629 numbered source rows.
 Article 0026 listings 3 and 8 have fourteen and three additional
 object-byte rows respectively. The source numbering continues across
 them. All 22 September reader outputs matched after regeneration.
+
+September 1987 articles 0013, 0018 and 0040, eight dictionary, dump
+and deposit listings. Keep 904 boundaries. The dictionary numbers
+its 591 entries consecutively. Six dumps advance by eight bytes per
+addressed row, while each of the seventeen deposits in article 0018
+listing 4 starts at an explicit address. All 22 September reader
+outputs matched after regeneration.
