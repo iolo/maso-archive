@@ -3083,7 +3083,8 @@
           "indirect"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the 9 surviving breaks. Each procedure heading, omission marker, call to the other procedure and end occupies a distinct row."
       },
       "polynomial-a": {
         "blocks": [
@@ -5839,7 +5840,8 @@
         "block_kind": "prose",
         "excerpt": "**** SHAPE MANIPULATE ****\n     <NEED TO INIT OR LOAD FIRST>",
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the 1 surviving break. The title precedes the instruction to initialize or load."
       },
       "p227-session-initialize": {
         "blocks": [
@@ -5848,7 +5850,8 @@
         "block_kind": "prose",
         "excerpt": "CRAET,INIT,DEL,LOAD1,L2,ADD,SAVE,REV,NO\nOPTION(C,I,D,1,2,A,S,R,N,OR Q)\nPLEASE TYPE C,I,D,1,2, A,S,R,N,Q\nCRAET,INIT,DEL,LOAD1,L2,ADD,SAVE,REV,NO\nOPTION(C,I,D,1,2,A,S,R,N,OR Q) I\nWHAT IS THE NAME OF TABLE TO INITIALIZE ?\n                SHAPE\n\n NO.SHAPES TO BE ALLOWED 6\nCRAET,INIT,DEL,LOAD1,L2,ADD,SAVE,REV,NO\nOPTION(C,I,D,1,2,A,S,R,N,OR Q) C",
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the 10 surviving breaks. Each menu, prompt and response retains its screen row. The blank row separates the table name from its capacity."
       },
       "p227-session-create": {
         "blocks": [
@@ -5857,7 +5860,8 @@
         "block_kind": "prose",
         "excerpt": " ENTER STARTING COORDS\nX? 0\nPLEASE TYPE VALUE OF X FROM 1 TO 15\nX? 9\nY? 16\nPLEASE TYPE VALUE OF X FROM 1 TO 15\nY? 8\n\nMOVE PLOT CURSOR WITH KEYS\nI J K M P= PLOT Q=QUIT\n\n SAVE SHAPE (Y OR N) Y\n\n DONE WITH CREATE (Y OR N) Y\nCRAET,INIT,DEL,LOAD1,L2,ADD,SAVE,REV,NO\nOPTION(C,I,D,1,2,A,S,R,N,OR Q)",
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the 15 surviving breaks. Each coordinate prompt and retry has its own row. Cursor instructions, save confirmation and completion confirmation form separate groups."
       },
       "p227-session-load-review": {
         "blocks": [
@@ -5866,7 +5870,14 @@
         "block_kind": "prose",
         "excerpt": "1\nPLEASE TYPE C,I,D,1,2, A,S,R,N,Q\nCRAET,INIT,DEL,LOAD1,L2,ADD,SAVE,REV,NO\nOPTION(C,I,D,1,2,A,S,R,N,OR Q) 1\nSHAPE TABLE NAME ? HAN\n                CRAET,INIT,DEL,LOAD1,L2,\n                ADD,SAVE,REV,NO\nOPTION(C,I,D,1,2,A,S,R,N,OR Q) R\n HIT RETURN TO GO ON.",
         "format": "txt",
-        "joins": []
+        "joins": [
+          {
+            "match": "L2,\n                ADD,SAVE,REV,NO",
+            "replacement": "L2,ADD,SAVE,REV,NO",
+            "reason": "Line 10000 prints these options in one menu string. The same menu appears intact above."
+          }
+        ],
+        "boundary_review": "Keep the 7 surviving breaks. The menu is followed by its OPTION prompt. Line 10000 prints the full comma-separated menu in one string."
       }
     },
     "0033": {

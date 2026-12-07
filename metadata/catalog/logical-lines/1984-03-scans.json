@@ -2312,7 +2312,8 @@
           "indirect"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the 9 surviving breaks. Each procedure heading, omission marker, call to the other procedure and end occupies a distinct row."
       },
       "polynomial-a": {
         "blocks": [
@@ -3979,14 +3980,16 @@
           "p174-schema-text"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 14 screen breaks. The CREATE prompts precede eight numbered fields and a ninth row for Return."
       },
       "p177-structure-text": {
         "blocks": [
           "p177-structure-text"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 13 screen breaks. The file details precede column headings, eight field records and the total width."
       }
     },
     "0028": {
@@ -4952,28 +4955,38 @@
           "b-p227-session-title"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the 1 surviving break. The title precedes the instruction to initialize or load."
       },
       "b-p227-session-initialize": {
         "blocks": [
           "b-p227-session-initialize"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the 10 surviving breaks. Each menu, prompt and response retains its screen row. The blank row separates the table name from its capacity."
       },
       "b-p227-session-create": {
         "blocks": [
           "b-p227-session-create"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the 15 surviving breaks. Each coordinate prompt and retry has its own row. Cursor instructions, save confirmation and completion confirmation form separate groups."
       },
       "b-p227-session-load-review": {
         "blocks": [
           "b-p227-session-load-review"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [
+          {
+            "match": "L2,\n              ADD,SAVE,REV,NO",
+            "replacement": "L2,ADD,SAVE,REV,NO",
+            "reason": "Line 10000 prints these options in one menu string. The same menu appears intact above."
+          }
+        ],
+        "boundary_review": "Keep the 7 surviving breaks. The menu is followed by its OPTION prompt. Line 10000 prints the full comma-separated menu in one string."
       }
     },
     "0033": {

@@ -9302,3 +9302,12 @@ labels. Each function entry uses separate name, address and type rows.
 The session preserves the five-line indented output, its repetition and
 the intervening prompts. Kept 220 breaks per witness. All 261 rebuilt
 March entries matched the preceding reader.
+
+March 1984 article 0032, shape-editor screen transcripts. The load and
+review screen wraps its menu after L2. Line 10000 prints the full menu
+as one string and the earlier prompt repeats it intact. Joined the two
+pieces in each witness, preserving its leading indentation. Recorded
+the remaining command and response boundaries in all four transcripts.
+Also reviewed article 0020's paired recursive procedures and article
+0026's two scanned database screens. Compared all 261 entries with the
+preceding build, accounting for the two witness-specific menu joins.
