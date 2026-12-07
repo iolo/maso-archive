@@ -10153,3 +10153,9 @@ interpreter examples. The file input and output sequences put a comment
 beside each goal. The put example explicitly emits a newline between hi
 and there. The grammar program separates rule heads from indented bodies.
 Verified the October reader export against the preceding build.
+
+October 1985 articles 0007 and 0016. Compared five output examples
+with their formatting calls. List 2 emits five integer fields together,
+while list 5 prints three fields before each carriage return. Reviewed
+the three-step relocation sequence and seven direct-command examples.
+Verified the October reader export against the preceding build.

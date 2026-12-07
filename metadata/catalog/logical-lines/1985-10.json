@@ -893,7 +893,8 @@
           "result1"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. List 1 appends R$ (carriage return) after each of its five integers."
       },
       "list2": {
         "blocks": [
@@ -908,7 +909,8 @@
           "result2"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. List 2 prints five I4 fields in succession on one row following RUN."
       },
       "list3": {
         "blocks": [
@@ -923,7 +925,8 @@
           "result3"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. List 3 appends R$ after each F5.2 value."
       },
       "list4": {
         "blocks": [
@@ -938,7 +941,8 @@
           "result4"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. List 4 appends R$ after each F9.3 value."
       },
       "list5": {
         "blocks": [
@@ -958,14 +962,16 @@
           "result5"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. List 5 emits three F5.2 fields before each carriage return, yielding three rows of three."
       },
       "relocation": {
         "blocks": [
           "relocation"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. Each of the three commands has its own printed step number."
       },
       "list6": {
         "blocks": [
@@ -3010,7 +3016,8 @@
           "relocation-pokes"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. Three separate POKE commands precede NEW."
       },
       "relocation-basic": {
         "blocks": [
@@ -3039,28 +3046,32 @@
           "relocation-tape-pokes"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. Each of three address/value pairs has its own POKE command."
       },
       "jump-table-pokes": {
         "blocks": [
           "jump-table-pokes"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. Four POKE commands address consecutive locations from 392E through 3931."
       },
       "command-change-first": {
         "blocks": [
           "command-change-first"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. Each of the four numbered lines is distinct. RUN follows as a direct command."
       },
       "command-change-second": {
         "blocks": [
           "command-change-second"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. The altered keywords occupy the same four numbered rows as in the first example. RUN follows on its own row."
       },
       "reset-assembly": {
         "blocks": [
@@ -3105,7 +3116,8 @@
           "cmd-hook-pokes"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. Three POKE commands address FE0D through FE0F."
       },
       "cmd-hook-command": {
         "blocks": [
@@ -3179,7 +3191,8 @@
           "dispatcher-hook-pokes"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. Three POKE commands address FE0D through FE0F."
       },
       "dispatcher-command-a": {
         "blocks": [
