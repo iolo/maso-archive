@@ -7922,3 +7922,10 @@ decisions from numbered source rows, including the CmdLn help literals,
 Clipper command continuations, the error handler argument list and the
 port initialization calls. All 185 March reader exports matched the
 preceding build byte for byte.
+
+March 1995 article 0017, Soundex. Recorded five Keep decisions for the
+header, main listing, structure excerpt and sample output. The structure
+excerpt confirms the field boundary where the header repeats ordinal
+004. The two numbered initializer rows each supply thirteen entries.
+Verified the March 1995 reader export against the preceding build byte
+for byte, including the existing join inside the usage message.

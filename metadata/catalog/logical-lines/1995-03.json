@@ -104,6 +104,13 @@
             "match": "printf(\"Program will report\n    on similar-sounding words\\n\");",
             "replacement": "printf(\"Program will report on similar-sounding words\\n\");"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "018:   static char winx[26] = [\n019:     0, 1, 2, 3, 0, 1, 2, 0, 0, 2, 2, 4, 5,\n020:     5, 0, 1, 2, 6, 2, 3, 0, 1, 0, 2, 0, 2];",
+            "reason": "Two numbered data rows each supply thirteen entries for the 26-element array."
+          }
         ]
       },
       "backup-code": {
@@ -125,7 +132,14 @@
           "soundex-struct"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "struct soundex [\nchar prefix;        /*Prefix character*/\nunsigned int value; /*Value*/\n];",
+            "reason": "The prefix and value declarations each have their own trailing field comment."
+          }
+        ]
       },
       "soundex-command": {
         "blocks": [
@@ -139,7 +153,14 @@
           "soundex-output"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Greg: G602\nJon: J5\nGregg: G602\nJonathan: J503\nJuan: J5\nGreg and Gregg sound similar\nJon and Juan sound similar",
+            "reason": "The program prints one code per input name, then one message per matching pair."
+          }
+        ]
       },
       "soundex-header": {
         "blocks": [
@@ -154,7 +175,19 @@
           "printed_ordinals": {
             "5": 4
           }
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "004:   char prefix;\n004:   unsigned int value",
+            "reason": "Both fields carry the printed ordinal 004. The separate structure excerpt confirms one field per row."
+          },
+          {
+            "decision": "Keep",
+            "match": "008: int ret_soundex(struct\n009:     soundex *sdx, char *s);",
+            "reason": "The prototype continues on numbered row 009 with an indented parameter declaration."
+          }
+        ]
       }
     },
     "0024": {
