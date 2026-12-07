@@ -416,6 +416,15 @@ def reader_inventory(data, projection):
                     if not replacement:
                         continue
                     if text.count(replacement) != join.get('occurrences', 1):
+                        core = replacement.strip(' \t')
+                        left, right = (part.strip(' \t') for part in join['match'].split('\n'))
+                        if (replacement not in text and join.get('occurrences', 1) == 1 and left and right
+                                and core.startswith(left) and core.endswith(right)
+                                and text.count(core) == 1):
+                            start = len(replacement) - len(replacement.lstrip(' \t'))
+                            locations.append(dict(join_index=index, start_chars=[text.index(core)],
+                                                  replacement_char_range=[start, start + len(core)]))
+                            continue
                         layout = recipe.get('scan_assembly_columns', {})
                         if field == 'joins' and layout and replacement not in text and join.get('occurrences', 1) == 1:
                             prefix = re.match(layout['prefix'], replacement)

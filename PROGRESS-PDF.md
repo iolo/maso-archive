@@ -10552,3 +10552,11 @@ produced exactly the same text at that stage of the recipe. In July 1995
 article 0045 the following expression identifies the current_direction
 access. Regenerated all 14 affected witness exports and compared them
 with the reader. The standalone join-list check has 72 entries left.
+
+March 1984, January 1988 and December 1992. Located 27 standalone
+joins whose replacement text survives with different outer spacing.
+In both March witnesses the subsequent HOLE announcement joins change
+the indentation before PAR. Verified that the retained text begins and
+ends with the source fragments on either side of each reviewed break,
+occurs uniquely in the export and differs from the catalog replacement
+only by outer spaces or tabs. The standalone check has 45 entries left.
