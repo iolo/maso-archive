@@ -7981,3 +7981,12 @@ archive. For the December 1987 listings with shared items, the catalog
 slices identify each listing's own rows before the ordinal check.
 The inventory records Keep ranges by one-based position within the
 numbered source rows.
+
+July–September 1985 assembly listing verification. Verified 3,608 Keep
+boundaries in 16 July exports, 3,383 in 20 August exports and 2,010
+in ten September exports. For shared source items, the audit now
+extracts the recorded row range before replaying the listing. July's
+asm-169-1-1 preserves the break from printed 165 to 167. In August
+p64-c1-1, 104 numbered source rows establish 103 boundaries, while
+120 additional rows carry object-code continuations. The full reader
+comparison passed for 7,756 paper exports.

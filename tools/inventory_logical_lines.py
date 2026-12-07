@@ -507,10 +507,14 @@ def reader_inventory(data, projection):
             if range_field:
                 if 'items' in recipe:
                     items = []
+                    slices = recipe.get('item_slices', {})
+                    if 'item_rows' in recipe:
+                        item, = recipe['items']
+                        slices = {item: recipe['item_rows']}
                     for block_id in recipe['items']:
                         text = block_text(blocks[block_id])
-                        if block_id in recipe.get('item_slices', {}):
-                            first, last = recipe['item_slices'][block_id]
+                        if block_id in slices:
+                            first, last = slices[block_id]
                             text = '\n'.join(text.splitlines()[first - 1:last])
                         items.append({'text': text})
                     printed = logical_text(items, recipe)
