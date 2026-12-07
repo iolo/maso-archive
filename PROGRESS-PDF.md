@@ -6613,3 +6613,8 @@ listings. The printer handler separates comparisons from jumps.
 The main module pairs each REP prefix with its string instruction on
 one row and gives each included file a separate directive. All 16
 March reader article projections regenerated exactly.
+
+April 1987 article 0028, APPLE II KEYBOARD PROGRAM. Keep all 141
+boundaries. In two places the word PRESSED continues the preceding
+comment in the right column while the instruction column starts
+a separate JP or DEC. The April reader projections regenerated exactly.
