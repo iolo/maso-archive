@@ -492,7 +492,8 @@
           "opening-p101r08-text"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 41 breaks. The 8-byte rows run from 8000 through 8148."
       },
       "z80-listing-two-addressed": {
         "blocks": [
@@ -513,7 +514,8 @@
           "middle-p104r04-text"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 25 breaks. The 8-byte rows run from 8500 through 85C8."
       },
       "z80-listing-three-addressed": {
         "blocks": [
@@ -538,7 +540,8 @@
           "middle-p108r02-text"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 20 breaks. The 16-byte rows run from 1000 through 1140. The hyphen divides each row into two eight-byte groups."
       },
       "z80-listing-four-addressed": {
         "blocks": [
@@ -558,7 +561,8 @@
           "ending-p109r03-text"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 12 breaks. The 16-byte rows run from 1500 through 15C0. The hyphen divides each row into two eight-byte groups."
       },
       "z80-listing-one-source": {
         "blocks": [
@@ -680,14 +684,16 @@
           "p177r06-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 10 breaks. The 8-byte rows run from 7C9D through 7CED."
       },
       "p178r01-code": {
         "blocks": [
           "p178r01-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 10 breaks. The 8-byte rows run from 7C9D through 7CED."
       },
       "p179r03-code": {
         "blocks": [
@@ -6108,7 +6114,8 @@
               "13F6  00 00 00 00 00 00 00 00"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep all 12 breaks. The 8-byte rows run from 1396 through 13F6."
       },
       "hangul-demonstration-1": {
         "format": "bas",
@@ -6671,7 +6678,8 @@
               "E2D8  00 00 00 00 00 00 00 00"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep all 263 breaks. The 8-byte rows run from 9000 through E2D8. The second addressed range begins at E040 immediately after the row at 9598."
       },
       "list-3": {
         "format": "asm",

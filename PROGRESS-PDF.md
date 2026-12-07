@@ -9516,3 +9516,10 @@ The Pascal startup message is one instruction printed across two rows
 in a box. The scan does not establish whether the terminal or the page
 introduced the break after SYSTEM.PASCAL. Recorded Uncertain and kept
 the two visible rows. All 299 August exports matched the prior build.
+
+September 1984 articles 0018, 0027 and 0034. Verified 393 Keep
+boundaries in eight addressed dumps. The two sixteen-byte Z80 dumps
+separate each row into eight-byte groups with a hyphen. In article
+0034 List 2 the second range starts at E040 after the row at 9598.
+Checked every address transition against the restored rows. All 139
+September exports matched the existing reader.
