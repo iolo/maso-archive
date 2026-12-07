@@ -2,6 +2,8 @@
 
 ## August 1984 logical listings · 2026-12-07
 
+The twenty-second August batch covers 우주괴물 소탕작전 (0034, Flyboat), 253 logical lines. All 48 sprite expressions on lines 1350–1820 contain eight hexadecimal CHR$ values apiece. The joystick DATA on lines 150–170 supplies 99 bytes. The printed loader runs from 0 through $60 and consumes the first 97. Ambiguous display padding remains marked. August now has **285 exports and 5,649 logical lines**. Execution remains unverified.
+
 The twenty-first August batch covers 신판 UFO (0033), 308 logical lines. The character loader reads 12 fields for each character from 129 through 199. The listing supplies exactly 71 twelve-field DATA rows. One field on line 10078 retains a transcribed apostrophe before 255. Unresolved display padding is marked in the projection. August now has **284 exports and 5,396 logical lines**. Execution remains unverified.
 
 The twentieth August batch covers both RECALC listings (0032). The 58-line password program branches to the existing line 30000 and loads RECALC. The 287-line main program reunites 17 section titles with their numbered REM statements. The recipe records each intervening layout row by source ID. Line 1650 retains an uncertain boundary between PT and M in the average formula. August now has **283 exports and 5,088 logical lines**. Execution remains unverified.
