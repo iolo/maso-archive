@@ -8656,3 +8656,11 @@ page 314 the BuildCommDCB call ends near the right edge and its comment
 starts on an indented row. The page establishes where the comment was
 printed but leaves the intended break Uncertain. All 197 March reader
 entries reproduced the previous verified build.
+
+March 1995 article 0040, C++ exception handling. Added 229 Keep
+decisions across 24 excerpts. The two template examples give each
+handler its own row. The retry handler assigns a new argument before
+calling the function again. The range diagnostic retains its two
+existing joins inside the quoted message. Checked every surviving
+newline across the article's exports against the catalog matches and
+reproduced all 197 entries of the verified March reader.

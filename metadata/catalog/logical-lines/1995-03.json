@@ -1364,28 +1364,56 @@
           "a-range1-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "class string{\n  char *str;\n  int size;\npublic:\n  //...\n  class out_of_range{} // 예외 상황 클래스\n\n  char& operator[]( int i );\n  //...\n};\nchar& string::operator[]( int i )\n{\n  if( o <= i && i < size ) return str[i];\n  throw out_of_range();\n}",
+            "reason": "The string class declares its members before the subscript definition, whose bounds test and throw occupy separate rows."
+          }
+        ]
       },
       "a-range2-code": {
         "blocks": [
           "a-range2-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "class string{\n//...\n  class out_of_range{\n  public:\n    int index;\n    int range;\n    out_of_range( int i, int size ) : index( i ), range( size ){}\n  };\n}\nchar& string::operator[]( int i )\n{\n  if( 0 <= i && i < size ) return str[i];\n  throw out_of_range( i, size );\n}",
+            "reason": "The nested exception stores the index and range on separate rows. The following subscript definition tests the index before throwing."
+          }
+        ]
       },
       "a-handler-code": {
         "blocks": [
           "a-handler-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "try{\n  f();\n}\ncatch( matherr& m ){\n  m.error_message();\n}",
+            "reason": "The handler body calls error_message after the protected call and its closing brace."
+          }
+        ]
       },
       "a-basic-code": {
         "blocks": [
           "a-basic-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "class Exception_A{}; // 예외 상황 클래스\n\nvoid a()\n{\n  if(예외 상황이 발생했는지){\n    throw Exception_A();\n  }\n}\n\nvoid f()\n{\n  try{ // try 블럭\n    a();\n  }\n  catch( Exception_A ){ // 예외 처리기\n    // 예외 상황 처리\n  }\n}",
+            "reason": "The example separates the throwing function from its caller, with the handler comment on its own row."
+          }
+        ]
       },
       "a-template-code1": {
         "blocks": [
@@ -1398,6 +1426,16 @@
             "decision": "Keep",
             "match": "  try{ /*...*/ }\n  catch(X<int>::X_exception){ /*...*/ }\n  catch(X<string>::X_exception){ /*...*/ }",
             "reason": "Each template specialization has a separate catch clause after the try block."
+          },
+          {
+            "decision": "Keep",
+            "match": "template<class T> class X{\n  //...\n  class X_exception{};\n  //...\n};\nvoid f( X<int> X_i, X<string> X_s )\n{\n  try{ /*...*/ }",
+            "reason": "The nested exception declaration precedes the function with two specialized handlers."
+          },
+          {
+            "decision": "Keep",
+            "match": "  catch(X<string>::X_exception){ /*...*/ }\n  //...\n}",
+            "reason": "The nested exception declaration precedes the function with two specialized handlers."
           }
         ]
       },
@@ -1412,6 +1450,16 @@
             "decision": "Keep",
             "match": "  try{ /*...*/ }\n  catch(X_exception){ /*...*/ }",
             "reason": "The shared exception type has one catch clause on the row following the try block."
+          },
+          {
+            "decision": "Keep",
+            "match": "class X_exception{};\n\ntemplate<class T> class X{\n//...\n};\nvoid f( X<int> X_i, X<string> X_s )\n{\n  try{ /*...*/ }",
+            "reason": "The exception declaration and template class precede the function with its single handler."
+          },
+          {
+            "decision": "Keep",
+            "match": "  catch(X_exception){ /*...*/ }\n  //...\n}",
+            "reason": "The exception declaration and template class precede the function with its single handler."
           }
         ]
       },
@@ -1429,6 +1477,13 @@
             "match": "사용했으므로\n      오류가 발생했습니다.",
             "replacement": "사용했으므로 오류가 발생했습니다."
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "catch(string::out_of_range oor ){\n  cerr << \"규정된 index 범위는 0에서 \"<<oor.range<<\" 까지입니다. 귀하의 프로그램은 \"<< oor.index <<\"의 index를 사용했으므로 오류가 발생했습니다. /n\";\n  //...\n}",
+            "reason": "The handler heading, reconstructed diagnostic statement, omission comment and closing brace have distinct rows."
+          }
         ]
       },
       "a-group-classes": {
@@ -1436,28 +1491,56 @@
           "a-group-classes"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "class overflow;\nclass underflow;\nclass zerodivide;",
+            "reason": "Each row declares one exception class."
+          }
+        ]
       },
       "a-group-base": {
         "blocks": [
           "a-group-base"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "class matherr;\nclass overflow : public matherr;\nclass underflow : public matherr;\nclass zerodivide : public matherr;",
+            "reason": "The base class and each derived exception occupy separate declaration rows."
+          }
+        ]
       },
       "a-group-catch": {
         "blocks": [
           "a-group-catch"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "try{ /*...*/ }\ncatch( matherr ){ /*...*/ }",
+            "reason": "The protected block and its handler each occupy a complete row."
+          }
+        ]
       },
       "a-group-catches": {
         "blocks": [
           "a-group-catches"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "try{ /*...*/ }\ncatch( overflow ){ /*...*/ }\ncatch( matherr ){ /*...*/ }",
+            "reason": "The specific and general handlers follow the protected block on separate rows."
+          }
+        ]
       },
       "a-network-code": {
         "blocks": [
@@ -1470,6 +1553,11 @@
             "decision": "Keep",
             "match": "class network_file_error\n  : public network_error, public file_error{};",
             "reason": "The class name occupies a short row and the indented colon introduces both base classes together."
+          },
+          {
+            "decision": "Keep",
+            "match": "class network_error{};\nclass file_error{};\nclass network_file_error",
+            "reason": "Separate declarations introduce both base classes before the derived class heading."
           }
         ]
       },
@@ -1478,49 +1566,98 @@
           "a-derived-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "class matherr{\npublic:\n  virtual error_message();\n};\nclass overflow{\npublic:\n  virtual error_message(){\n    cerr << \"overflow error\\n\";\n  }\n};\n//...",
+            "reason": "The two class bodies separate access labels, method declarations and the diagnostic output statement."
+          }
+        ]
       },
       "a-rethrow-code": {
         "blocks": [
           "a-rethrow-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "f()\n{\n  try{\n    g();\n  }\n  catch( overflow ){\n    handling();\n  }\n}\n\ng()\n{\n  try{\n    h();\n  }\n  catch( matherr ){\n    if( handle가능 )\n      // handling...\n    else\n      throw;\n  }\n}\nh()\n{\n  //...\n  if( 예외 상황 발생 )\n    throw overflow;\n}",
+            "reason": "Three function definitions trace the nested calls. The conditional handling comment precedes the else branch and its rethrow."
+          }
+        ]
       },
       "b-reroute-code": {
         "blocks": [
           "b-reroute-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "try{\n  f();\n}\ncatch( overflow ){\n  // overflow 예외 상황을 처리\n}\ncatch(...){\n  throw;\n}",
+            "reason": "The typed handler and catch-all handler have separate bodies, with the rethrow inside the latter."
+          }
+        ]
       },
       "b-stack-code": {
         "blocks": [
           "b-stack-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "class stack_empty{};\ntemplate <class T> class stack{\n  //...\n\n  T pop( void );\n};\n\ntemplate <class T> T stack::pop( void )\n{\n  if( empty )\n    throw stack_empty();\n  //...\n\n}\n\n//...\nvoid f( stack<int> i_stack )\n{\n  //...\n\n  try{\n    int i = i_stack.pop();\n  }\n  catch( stack_empty ){\n    // 스택이 비어 있는 경우의 처리\n\n  }\n}",
+            "reason": "The declaration, pop definition and caller are separate groups. Both the throw and its handler have their own rows."
+          }
+        ]
       },
       "b-interface-code": {
         "blocks": [
           "b-interface-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "void f( int a )\n{\n  try{\n    //...\n  }\n  catch(x1){\n    throw;\n  }\n  catch(x2){\n    throw;\n  }\n  catch(x3){\n    throw;\n  }\n  catch(...){\n    unexpected();\n  }\n}",
+            "reason": "Each typed handler contains its own rethrow and the final catch-all calls unexpected."
+          }
+        ]
       },
       "b-all-code": {
         "blocks": [
           "b-all-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "try{ /*...*/ }\ncatch( ... ){ // catch any exception\n  // handle any exception\n}",
+            "reason": "The catch-all heading ends in a line comment and the body starts a new comment."
+          }
+        ]
       },
       "b-resource-code": {
         "blocks": [
           "b-resource-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "f()\n{\n  // file open\n\n  try{ /*...*/ }\n  catch(... ){\n    throw;\n  }\n\n  // file close;\n}",
+            "reason": "Standalone comments mark file opening and closing around the protected block and rethrow."
+          }
+        ]
       },
       "b-close-code": {
         "blocks": [
@@ -1547,6 +1684,16 @@
             "decision": "Keep",
             "match": "  fileptr( const char* n, const char* a )\n  { p = fopen( n, a ); }\n  fileptr( FILE* pp ){ p = pp; }",
             "reason": "The first constructor places its braced body on the next row. The following overload begins a new declaration."
+          },
+          {
+            "decision": "Keep",
+            "match": "class fileptr{\n  FILE * fp;\npublic:\n  fileptr( const char* n, const char* a )",
+            "reason": "The file pointer member, access label, constructors, destructor and conversion operator occupy distinct rows."
+          },
+          {
+            "decision": "Keep",
+            "match": "  fileptr( FILE* pp ){ p = pp; }\n  -fileptr(){ fclose( p ); }\n\n  operator FILE* () { return p; }\n}",
+            "reason": "The file pointer member, access label, constructors, destructor and conversion operator occupy distinct rows."
           }
         ]
       },
@@ -1555,7 +1702,14 @@
           "b-clear-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "void clear_stack( stack<int>& i_stack )\n{\n  try{\n    while(){\n      i_stack.pop();\n    }\n  }\n  catch( stack_empty ){\n    return;\n  }\n}",
+            "reason": "The loop body pops the stack. The return belongs to the subsequent exception handler."
+          }
+        ]
       },
       "b-interface-decl": {
         "blocks": [
@@ -1604,14 +1758,28 @@
           "b-scope-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "f()\n{\n  try{\n    // 블럭 1\n  }\n  catch( exception1 ){\n    // 블럭 2\n  }\n  catch( exception2 ){\n    // 블럭 3\n  }\n}",
+            "reason": "Each of the three blocks contains a separately marked comment row."
+          }
+        ]
       },
       "b-scope-fix": {
         "blocks": [
           "b-scope-fix"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "f()\n{\n  int i;\n  try{\n    // i를 사용\n  }\n  catch( exception1 ){\n    // i를 사용\n  }\n  catch( exception2 ){\n    // i를 사용\n  }\n}",
+            "reason": "The local declaration precedes the three blocks, each with its own comment about using the variable."
+          }
+        ]
       },
       "b-retry-code": {
         "blocks": [
@@ -1624,6 +1792,16 @@
             "decision": "Keep",
             "match": "  i = 9; // 새로운 값을 설정한다.\n  f( i ); // 새로 설정한 매개 변수로 함수 f의 수행을 시도한다.",
             "reason": "The assignment and the retry call each carry a separate trailing comment."
+          },
+          {
+            "decision": "Keep",
+            "match": "i = 10;\ntry{\n  f( i );\n}\ncatch( false_argument ){\n  // i 값을 분석한다.\n  i = 9; // 새로운 값을 설정한다.",
+            "reason": "The handler analyzes the argument, sets a new value and calls the function again on separate rows."
+          },
+          {
+            "decision": "Keep",
+            "match": "  f( i ); // 새로 설정한 매개 변수로 함수 f의 수행을 시도한다.\n}",
+            "reason": "The handler analyzes the argument, sets a new value and calls the function again on separate rows."
           }
         ]
       }
