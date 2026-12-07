@@ -8149,3 +8149,10 @@ place the third product on an A-marked continuation row. Kept both
 breaks. The restored text puts A at the left margin, outside the
 column-six audit. No spacing was inferred. Verified every September
 PDF reader listing against the combined projection.
+
+October 1985 article 0003, curve-fitting Fortran listing. Compiler
+rows 49 and 50 distinguish the prompt FORMAT from the READ of K. The
+worked output also shows the user entering 5 after the prompt. Kept
+the boundary. The transcribed FORMAT ends at a comma and its final
+characters remain unverified. Checked the regenerated October PDF
+exports against the combined reader.

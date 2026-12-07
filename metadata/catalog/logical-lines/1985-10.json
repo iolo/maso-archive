@@ -501,7 +501,14 @@
         ],
         "format": "f",
         "joins": [],
-        "indexed_fortran": true
+        "indexed_fortran": true,
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "49 6   FORMAT(//' Input equation #(1-7) for details or 0 for none,\n50     READ(*,'(I1)') K",
+            "reason": "Compiler rows 49 and 50 separate the prompt FORMAT from the READ of K. The worked example shows a response after the prompt. The end of the FORMAT text remains unverified."
+          }
+        ]
       },
       "basic-output-m2": {
         "blocks": [
