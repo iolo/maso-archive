@@ -9108,7 +9108,7 @@
       }
     },
     "0020": {
-      "unit-conversion-lines-10-2410": {
+      "unit-conversion-lines-10-2870": {
         "anchor": "opening-program-instructions",
         "format": "bas",
         "panels": [
@@ -10094,8 +10094,206 @@
             "segment": "opening",
             "region": "cv124-list-right",
             "sha256": "284097745137acc0b28f31f6682b075c0f5e4e022ae727b5be60cd3c761bb2f9",
-            "transcript": [
+            "heading": [
               "말 ]\""
+            ],
+            "lines": [
+              "2420 GOSUB 1420",
+              "2430 HH#=VAL(LEFT$(C$,11))",
+              {
+                "rows": [
+                  "2440 LOCATE 3,2:COLOR 1:PRINT US",
+                  "ING\"##,###,###,###.##\";HH#:LOCAT",
+                  "E 20,2:PRINT CC$(VAL(A$)):COLOR",
+                  " 0"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "2450 LOCATE 4,4:PRINT \"출력 1.cm³",
+                  " 2.m³  3.ℓ\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "2460 LOCATE 5,5:PRINT \"  4.\":GOS",
+                  "UB 1000"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "2470 GOSUB 1490",
+              {
+                "rows": [
+                  "2480 IF D$=>\"1\" OR D$<=\"4\" ON VA",
+                  "L(D$) GOTO 2500,2500,2500,2190"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "2490 IF D$=\"\" THEN 2470 ELSE BEE",
+                  "P:GOTO 2470"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "2500 GOSUB 1530",
+              "2510 EE$=LEFT$(C$,11)",
+              {
+                "rows": [
+                  "2520 FF#=VAL(EE$)/S3(VAL(A$),VAL",
+                  "(D$))"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "2530 ON ERROR GOTO 2650",
+              {
+                "rows": [
+                  "2540 LOCATE 5,10:PRINT USING\"###",
+                  ",###,###,###.##\";FF#:FOR I=1 TO",
+                  " 50:GOSUB 2610:GOSUB 2560:NEXT I:",
+                  "GOSUB 2080"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              "2550 GOTO 2570",
+              {
+                "rows": [
+                  "2560 LOCATE 23,10:PRINT S4$(VAL(",
+                  "D$)):RETURN"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "2570 GOSUB 1620",
+              {
+                "rows": [
+                  "2580 LOCATE 5,10:PRINT \"        ",
+                  "            \":FOR I=1 TO 10:GOSU",
+                  "B 2610:NEXT I"
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              "2590 GOSUB 1650",
+              "2600 GOTO 2540",
+              "2610 Y$=INKEY$",
+              "2620 IF Y$=\"Y\" GOTO 2190",
+              "2630 IF Y$=\"N\" GOTO 530",
+              {
+                "rows": [
+                  "2640 IF Y$=\"\" THEN RETURN ELSE B",
+                  "EEP:RETURN"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "2650 IF ERL=2540 THEN GOSUB 2610",
+                  ":GOSUB 1710:RESUME 2590"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "2660 CLS",
+              "2670 GOSUB 730",
+              "2680 LOCATE 2,0:PRINT \"4.넓이 \"",
+              {
+                "rows": [
+                  "2690 LOCATE 3,2:PRINT \"1.평방자(尺²)",
+                  " 2.평(坪)  3.단보(段步)\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "2700 LOCATE 3,3:PRINT \"4.\";CHR$(",
+                  "191);CHR$(201);\"(町步)  5.\":GOSUB",
+                  " 970"
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              "2710 GOSUB 960",
+              "2720 GOSUB 1010",
+              "2730 LOCATE 5,6:INPUT A$",
+              {
+                "rows": [
+                  "2740 IF A$=>\"1\" OR A$<=\"5\" ON VA",
+                  "L(A$) GOTO 2760,2760,2760,2760,5",
+                  "30"
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "2750 IF A$=\"\" THEN 2730 ELSE BEE",
+                  "P:GOTO 2730"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "2760 GOSUB 1060",
+              {
+                "rows": [
+                  "2770 LOCATE 22,10:PRINT DD$(VAL(",
+                  "A$))"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "2780 GOSUB 1100",
+              "2790 LOCATE 9,10:INPUT C$",
+              "2800 GOSUB 1140",
+              "2810 Y$=INKEY$",
+              "2820 IF Y$=\"Y\" THEN 2660",
+              "2830 IF Y$=\"N\" THEN 2860",
+              {
+                "rows": [
+                  "2840 IF Y$=\"\" THEN 2810 ELSE BEE",
+                  "P:GOTO 2810"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "2850 GOSUB 1200:GOTO 2710",
+              "2860 CLS",
+              "2870 GOSUB 1220"
             ]
           }
         ],
