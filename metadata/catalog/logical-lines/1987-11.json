@@ -231,6 +231,26 @@
         "format": "lsp",
         "boundaries": [
           {
+            "decision": "Keep",
+            "match": "(DeFun Cruz (EName I / Ent EType)\n   (TextScr)\n   (PrintEm (List \"Entity #\" I \"\\n\"))\n   (SetQ Ent (EntGet EName))\n   (ShowEnt Ent)\n   (SetQ EType (CDR (Assoc 0 Ent)))\n   (If (And (Not (Null (Assoc 66 Ent)))\n            (/= (CDR (Assoc 66 Ent)) 0))\n      (SubEntities EName)))\n\n(DeFun SubEntities (EName / L More)\n   (SetQ More T)\n   (Princ \"Attributes follow flag set.",
+            "reason": "The indented tests and calls form the body of Cruz. A blank row separates the next definition and its initial assignments."
+          },
+          {
+            "decision": "Keep",
+            "match": "     Subentities may be examined\\n\")\n   (While More\n      (SetQ L (StrCase (SubStr\n         (GetString \"Subentity (Next/<eXit",
+            "reason": "The While body starts after the status message. The nested GetString call begins on an indented row inside SubStr."
+          },
+          {
+            "decision": "Keep",
+            "match": "           to main entities>): \") 1 1)))\n      (Cond\n         ((Eq \"N\" L)\n            (SetQ EName (EntNext EName))\n            (SetQ SubEnt (EntGet EName))\n            (PrintEm (List \"Subentity:\\n\"))\n            (ShowEnt SubEnt)\n            (If (Eq (CDR (Assoc 0 SubEnt)) \"SEQEND\")\n               (ProgN\n                  (SetQ More ())\n                  (PrintEm (List \"No more subentities\\n\")))))\n         ((Or (Eq \"\" L) (Eq \"X\" L))\n            (SetQ More ()))\n         (T\n            (SetQ OK ())\n            (Princ \"\\nUnknown command.\\n\")))))\n\n(DeFun ShowEnt (Ent / E)\n   (Princ \"(\")\n   (If (Not (Null Fd))\n      (Princ \"(\" Fd))\n   (ForEach E Ent\n      (Prin1 E)\n      (If (Not (Equal E (Last Ent)))\n         (Princ \"\\n   \"))\n      (If (Not (Null Fd))\n         (ProgN\n            (Prin1 E Fd)\n            (If (Not (Equal E (Last Ent)))\n               (Princ \"\\n   \" Fd)))))\n   (Princ \")\\n\")\n   (If (Not (Null Fd))\n      (Princ \")\\n\" Fd)))\n\n(DeFun C:Cruise ()\n   (SetQ *Error* Q)\n   (StartUp)\n   (While T\n      (SetQ Lin (GetString \"Entity",
+            "reason": "Separate Cond branches and indented actions lead into ShowEnt. Blank rows delimit the definitions. The next prompt begins as an assignment inside While."
+          },
+          {
+            "decision": "Keep",
+            "match": "        (First/Last/Previous/Next/<number>/<eXit>): \"))\n      (SetQ L (StrCase (SubStr Lin 1 1)))\n      (SetQ OK T)\n      (Cond\n         ((Or (Eq \"\" L) (Eq \"X\" L))\n            (Quit))\n         ((And (>= L \"0\") (<= L \"9\"))\n            (SetQ Num (AtoI Lin))\n            (SetQ I (Max 0 (Min SSN Num))))\n         ((Eq \"L\" L)\n            (SetQ I 0))\n         ((Eq \"F\" L)\n            (SetQ I SSN))\n         ((Eq \"N\" L)\n            (If (Eq 0 I)\n               (ProgN\n                  (Princ \"Already at last entity\\n\")\n                  (SetQ OK ()))\n               (SetQ I (Max 0 (1- I)))))\n         ((Eq \"P\" L)\n            (If (Eq SSN I)\n               (ProgN\n                  (Princ \"Already at first entity\\n\")\n                  (SetQ OK ()))\n               (SetQ I (Min SSN (1+ I)))))\n         (T\n            (SetQ OK ())\n            (Princ \"\\nUnknown command.\\n\")))\n      (If OK\n         (ProgN (Cruz (SSName SS I) I)))))\n\n(DeFun Q (EM)\n   (If (Not (Eq \"quit / exit abort\" EM))\n      (Princ EM))\n   (SetQ *Error* ())\n   (If (Not (Null Fd))\n      (Close Fd))\n   (Princ))\n\n(DeFun PrintEm (Args / A)\n   (ForEach A Args\n      (Princ A))\n   (If (Not (Null Fd))\n      (ForEach A Args\n         (Princ A Fd))))\n\n DeFun Startup ()\n   (SetQ L (StrCase (SubStr\n      (GetString \"Do you want output sent to a file? <No>: \") 1\n   (SetQ Fd ())\n   (If (Or (Null Fn) (= \"\" Fn))\n      (SetQ Fn \"CRUISE.LST\"))\n   (If (Eq \"Y\" L)\n      (While (Null Fd)\n         (SetQ Fn2 (GetString (StrCat \"\\nFile name <\" Fn \">: \")\n         (If (/= Fn2 \"\")\n            (SetQ Fn Fn2))\n         (SetQ Fd (Open Fn \"w\"))\n         (If (Null Fd)\n            (Princ (\"\\nFile open error.\")))))\n   (SetQ SS (SSGet \"C\" (List -1E99 -1E99) (List 1E99 1E99)))\n   (If (Null SS)\n      (ProgN\n         (Princ \"New drawing; no entities present\\n\")\n         (Exit)))\n   (SetQ SSN (1- (SSLength SS)))\n   )\n\n(C:Cruise)",
+            "reason": "The selection branches, file output forms and error handler have separate indented rows. Startup retains the visible boundaries even where the restored forms are incomplete. The last call follows a blank row."
+          },
+          {
             "decision": "Uncertain",
             "match": "   (Princ \"Attributes follow flag set.\n     Subentities may be examined\\n\")",
             "reason": "The break separates two complete sentences in the printed status message. An intended display newline and a wrapped intersentence space are both plausible."

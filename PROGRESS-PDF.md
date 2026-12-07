@@ -6231,3 +6231,12 @@ one row, including the long HP5 and HP6 expressions. November's
 parallel-line routine repeats its point assignments inside WHILE.
 The two November entity examples each occupy a single row. All 64
 reader article projections across the three volumes regenerated exactly.
+
+November 1987 article 0023, L7A entity browser. Checked the other 121
+physical breaks across four exact source passages. Keep the nested
+tests, calls, branches and blank rows between definitions, including
+the separate assignments in the incomplete Startup text. Together
+with the two prompt joins and one uncertain sentence break, these
+decisions cover all 124 physical breaks. December 1987 article 0007
+already records all 42 breaks in CHOP and six in the FINDWORD excerpt.
+Regeneration reproduced all 31 November and December reader articles.
