@@ -12127,7 +12127,7 @@
           }
         ]
       },
-      "address-book-main-through-2160": {
+      "address-book-main-through-4390": {
         "anchor": "listings-main-listing-caption",
         "format": "bas",
         "panels": [
@@ -13267,6 +13267,299 @@
             "heading": [
               "RETURN"
             ]
+          },
+          {
+            "region": "ab162-list-left",
+            "segment": "listings",
+            "sha256": "0b43c4eb3e79cccb5ea14121dd7a37bf791d2bba7e9a0a556e8f46593d93335b",
+            "lines": [
+              "2170 PRINT \"^^^^^^^^^^^^\"",
+              "2180 PRINT WF$;0",
+              {
+                "rows": [
+                  "2190 PRINT DD$: PRINT NR: PRINT",
+                  "FR + 1"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "2200 IF FR = 0 THEN 2220",
+              {
+                "rows": [
+                  "2210 FOR I = 1 TO FR: PRINT F(I)",
+                  ": NEXT I"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "2220 PRINT RN",
+              "2225 FR = FR + 1:F(FR) = RN",
+              "2230 GOTO 2020",
+              "3000 REM",
+              "3001 REM 자료 수정 Routine",
+              "3002 REM",
+              {
+                "rows": [
+                  "3010 PRINT D$:J1$ = \"수정\":J2$ =",
+                  "J1$ + J3$"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "3020 CO = 3: GOSUB 10000",
+              {
+                "rows": [
+                  "3030 IF NA$ = \"\" THEN PRINT D$:",
+                  "RETURN"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "3040 IF RN < > 0 THEN 3080",
+              {
+                "rows": [
+                  "3050 VTAB 5: HTAB 1: PRINT BL$;B",
+                  "L$;"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "3060 PRINT E2$: PRINT E0$;",
+              "3070 GET A$: GOTO 3020",
+              "3080 PRINT RF$;RN",
+              {
+                "rows": [
+                  "3090 INPUT NC$: INPUT NA$: INPUT",
+                  "SE$: INPUT AD$"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "3100 INPUT TE$: INPUT BD$: INPUT",
+                  "DA$"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "3110 GOSUB 11000",
+              "3120 IF A$ = \"Q\" THEN 3020",
+              "3130 PRINT D$",
+              "3140 PRINT WF$;RN",
+              {
+                "rows": [
+                  "3150 PRINT NC$: PRINT NA$: PRINT",
+                  "SE$: PRINT AD$"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "3160 PRINT TE$: PRINT BD$: PRINT",
+                  "DA$"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "3170 GOTO 3020",
+              "4000 REM",
+              "4001 REM 자료 검색 menu routine",
+              "4002 REM",
+              {
+                "rows": [
+                  "4010 PRINT D$:J1$ = \"검색\":J2$ =",
+                  "J1$ + J3$"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "4020 PRINT HC$;EN$;: INVERSE",
+              "4030 PRINT ME$;\" \";J1$;\" \";NF$",
+              "4040 NORMAL",
+              {
+                "rows": [
+                  "4050 VTAB 3: HTAB 7: PRINT \"1)",
+                  "특정 이름 검색\""
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "4060 VTAB 4: HTAB 7: PRINT \"2)",
+                  "같은 성씨 검색\""
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "4070 VTAB 5: HTAB 7: PRINT \"3)"
+            ]
+          },
+          {
+            "region": "ab162-list-right",
+            "segment": "listings",
+            "sha256": "a580151afd4c46857bd13aaa2910ae09c310e00d4746513ecab27ab3e1e5bb27",
+            "lines": [
+              {
+                "rows": [
+                  "4080 VTAB 6: HTAB 7: PRINT \"4)",
+                  "x 부터 y 까지의 이름 검색\""
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "4090 VTAB 7: HTAB 7: PRINT \"5)",
+                  "모든 자료를 검색\""
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "4100 VTAB 8: HTAB 7: PRINT \"6)",
+                  "끝 냄\""
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "4110 VTAB 9: HTAB 6: PRINT \"cf:",
+                  "x,y 는 ㄱ 에서 ㅎ 까지의 자음",
+                  "\""
+                ],
+                "separators": [
+                  " ",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "4120 VTAB 11: HTAB 7: PRINT \"",
+                  "  선택 : \";"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "4130 GET B$",
+              {
+                "rows": [
+                  "4140 IF B$ < \"1\" OR B$ > \"6\" THEN",
+                  "PRINT BL$;BL$;: GOTO 4130"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "4150 IF B$ = \"6\" THEN RETURN",
+              "4160 B = VAL (B$)",
+              {
+                "rows": [
+                  "4170 ON B GOSUB 4200,4300,4330,4",
+                  "380,4470"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "4180 GOTO 4020",
+              "4200 CO = 4: GOSUB 10000",
+              {
+                "rows": [
+                  "4210 IF NA$ = \"\" THEN PRINT D$:",
+                  "RETURN"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "4220 IF RN < > 0 THEN 4260",
+              {
+                "rows": [
+                  "4230 VTAB 5: HTAB 1: PRINT BL$;B",
+                  "L$;"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "4240 PRINT E2$: PRINT E0$;",
+              "4250 GET A$: GOTO 4200",
+              "4260 PRINT RF$;RN",
+              {
+                "rows": [
+                  "4270 INPUT NC$: INPUT NA$: INPUT",
+                  "SE$: INPUT AD$"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "4280 INPUT TE$: INPUT BD$: INPUT",
+                  "DA$"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "4290 GOSUB 11000",
+              "4292 VTAB 12: HTAB 1: INVERSE",
+              {
+                "rows": [
+                  "4293 PRINT \"    계속 = any key",
+                  "/  끝냄 = Q        \";"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "4294 GET A$: NORMAL",
+              "4295 IF A$ = \"Q\" THEN RETURN",
+              "4296 GOTO 4200",
+              {
+                "rows": [
+                  "4300 VTAB 11: HTAB 20: PRINT \"성",
+                  "= \";KO$;"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "4310 INPUT \"\";NN$",
+              "4320 GOTO 4500",
+              "4330 VTAB 5: HTAB 11: GET N1$",
+              "4340 PRINT KO$;N1$;\" \";EN$;",
+              "4350 A$(C) = N1$: GOSUB 650",
+              "4360 N1 = ASC (C$(C)) - 60",
+              "4370 N2 = N1: GOTO 4500",
+              "4380 VTAB 6: HTAB 11: GET N1$",
+              "4390 PRINT KO$;N1$;\" \";EN$;"
+            ],
+            "heading": [
+              "x 부터 시작하는 이름 검색\""
+            ]
           }
         ],
         "joins": [
@@ -13281,6 +13574,10 @@
           {
             "match": "1030 IF NA$ = \"\" THEN PRINT D$:\nRETURN",
             "replacement": "1030 IF NA$ = \"\" THEN PRINT D$: RETURN"
+          },
+          {
+            "match": "4070 VTAB 5: HTAB 7: PRINT \"3)\nx 부터",
+            "replacement": "4070 VTAB 5: HTAB 7: PRINT \"3) x 부터"
           }
         ]
       }
