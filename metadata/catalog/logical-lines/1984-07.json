@@ -2045,15 +2045,36 @@
     "0016": {
       "crystal": {
         "format": "logo",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TO CRYSTAL\n  SHAPE\n  LT 45 FD 70\n  CRYSTAL\nEND",
+            "reason": "The CRYSTAL header starts the definition. Its body retains the grouped commands on each row, followed by a separate END."
+          }
+        ]
       },
       "flag": {
         "format": "logo",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TO FLAG :HEIGHT\nFORWARD :HEIGHT\nRECTANGLE (:HEIGHT/2) :HEIGHT\nBACK :HEIGHT\nEND",
+            "reason": "The FLAG header starts the definition. Its body retains the grouped commands on each row, followed by a separate END."
+          }
+        ]
       },
       "jengu": {
         "format": "logo",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TO JENGU\n  SHAPE\n  SHAPE\n  LT 90\n  JENGU\nEND",
+            "reason": "The JENGU header starts the definition. Its body retains the grouped commands on each row, followed by a separate END."
+          }
+        ]
       },
       "pause-console": {
         "format": "txt",
@@ -2065,11 +2086,25 @@
       },
       "rectangle": {
         "format": "logo",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TO RECTANGLE :HEIGHT :LENGTH\nPAUSE\nFORWARD :HEIGHT RIGHT 90\nFORWARD :LENGTH RIGHT 90\nFORWARD :HEIGHT RIGHT 90\nFORWARD :LENGTH RIGHT 90\nEND",
+            "reason": "The RECTANGLE header starts the definition. Its body retains the grouped commands on each row, followed by a separate END."
+          }
+        ]
       },
       "shape": {
         "format": "logo",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TO SHAPE\n  FD 40 RT 90 FD 40 RT 90\n  FD 20 RT 90 FD 20 RT 90\n  FD 40 RT 90 FD 10 RT 90\n  FD 10 RT 90 FD 20\nEND",
+            "reason": "The SHAPE header starts the definition. Its body retains the grouped commands on each row, followed by a separate END."
+          }
+        ]
       },
       "throw": {
         "format": "txt",

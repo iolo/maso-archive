@@ -878,6 +878,7 @@ def export(plan, output, reader=None):
                             raise ValueError(f'Prompt differs: {group}')
                         rows[i] = rows[i][len(prefix):]
                 text = apply_joins('\n'.join(rows) + '\n', joins, group)
+                text = apply_boundaries(text, joins.get('boundaries', []))
                 extension = joins['format']
                 count = len(text.splitlines())
             elif 'format' in joins and isinstance(joins.get('boundaries', []), list):

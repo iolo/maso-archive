@@ -6149,3 +6149,14 @@ including the case numbers and the keyboard instruction between the
 two CATALOG statements. The three save commands and the monitor patch
 each occupy one row. Regeneration reproduced all 24 October reader
 article projections.
+
+Logo listing pass, May–August 1984 and September 1987. The four 1984
+volumes have 35 multiline exports with 165 Keep breaks and seven
+single-row exports. The two September 1987 square examples each have
+four recorded figure rows, including the invocation after the closing
+marker in both English and Korean. In June the FLUFF excerpt ends on
+the recursive call. In August the final BOAST is a separate invocation
+after END. The row-slice exporter now checks passage decisions after
+removing prompts and applying reviewed joins. All 44 Logo downloads
+are accounted for and all 137 reader article projections across these
+five volumes regenerated exactly.

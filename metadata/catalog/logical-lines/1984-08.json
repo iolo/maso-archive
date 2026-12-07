@@ -272,7 +272,14 @@
       },
       "60-square-definition": {
         "format": "logo",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TO SQUARE :X\nOUTPUT :X*:X\nEND",
+            "reason": "The SQUARE header starts the definition. Its body retains the grouped commands on each row, followed by a separate END."
+          }
+        ]
       },
       "60-square-invocation": {
         "format": "txt",
@@ -280,7 +287,14 @@
       },
       "61-abs-definition": {
         "format": "logo",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TO ABS :X\nIF :X<0 [OUTPUT (-:X)]\nOUTPUT :X\nEND",
+            "reason": "The ABS header starts the definition. Its body retains the grouped commands on each row, followed by a separate END."
+          }
+        ]
       },
       "61-empty-word": {
         "format": "logo",
@@ -321,6 +335,13 @@
           {
             "match": "OF COUR-\nSE !",
             "replacement": "OF COURSE !"
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TO BOAST\nPRINT[WHO'S THE GREATEST?]\nIF READLIST=[ME] [PRINT[OF COURSE !] STOP]\nPRINT[NO, TRY AGAIN]\nBOAST\nEND\nBOAST",
+            "reason": "The prompts, condition and recursive call each occupy a procedure row. The final invocation follows END."
           }
         ]
       },
@@ -363,7 +384,14 @@
       },
       "63-new-price": {
         "format": "logo",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TO NEW.PRICE :P\nOTUPUT :P+:OVERHEAD\nEND",
+            "reason": "The NEW.PRICE header starts the definition. Its body retains the grouped commands on each row, followed by a separate END."
+          }
+        ]
       },
       "63-overhead-examples": {
         "format": "txt",
@@ -393,6 +421,13 @@
             "match": "[OUTPUT\n\"TRUE]",
             "replacement": "[OUTPUT \"TRUE]"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TO POSITIVE :X\nIF :X<0 [OUTPUT \"FALSE] [OUTPUT \"TRUE]\nEND",
+            "reason": "The POSITIVE header starts the definition. Its body retains the grouped commands on each row, followed by a separate END."
+          }
         ]
       },
       "64-print-arity": {
@@ -405,7 +440,14 @@
       },
       "64-sign-test": {
         "format": "logo",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TO SIGN :N\nTEST :N<0\nIFTRUE [OUTPUT \"NEGATIVE]\nIFFALSE[OUTPUT \"POSITIVE]\nEND",
+            "reason": "The SIGN header starts the definition. Its body retains the grouped commands on each row, followed by a separate END."
+          }
+        ]
       },
       "64-variable-arity-examples": {
         "format": "txt",

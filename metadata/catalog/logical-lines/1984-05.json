@@ -1620,6 +1620,13 @@
         "rows": [
           13,
           18
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TO ARCRIGHT : RADIUS : DEGREES\nREPEAT : DEGREES [FORWARD : RADIUS ＊ 0.0174 RIGHT 1]\nEND",
+            "reason": "The ARCRIGHT header starts the definition. Its body retains the grouped commands on each row, followed by a separate END."
+          }
         ]
       },
       "box": {
@@ -1643,6 +1650,13 @@
         "rows": [
           2,
           8
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TO BOX\nFORWARD 40 RIGHT 90\nFORWARD 20 RIGHT90\nFORWARD 40 RIGHT90\nFORWARD 20\nEND",
+            "reason": "The BOX header starts the definition. Its body retains the grouped commands on each row, followed by a separate END."
+          }
         ]
       },
       "circle": {
@@ -1661,6 +1675,13 @@
         "rows": [
           7,
           11
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TO CIRCLE : RADIUS\nREPEAT 360 [FORWARD : RADIUS＊0.0174 RIGHT 1]\nEND",
+            "reason": "The CIRCLE header starts the definition. Its body retains the grouped commands on each row, followed by a separate END."
+          }
         ]
       },
       "first-path": {
@@ -1670,6 +1691,13 @@
         "rows": [
           12,
           15
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "RIGHT    90\nFORWARD  10\nRIGHT    90\nFORWARD  15",
+            "reason": "Each row specifies one complete movement or turn with its argument. The command sequence traces the path in order."
+          }
         ]
       },
       "flag": {
@@ -1684,6 +1712,13 @@
         "rows": [
           4,
           9
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TO FLAG : HEIGHT\nFORWARD : HEIGHT\nRECTANGLE ( : HEIGHT /2) : HEIGHT\nBACK : HIGHT\nEND",
+            "reason": "The FLAG header starts the definition. Its body retains the grouped commands on each row, followed by a separate END."
+          }
         ]
       },
       "flower": {
@@ -1693,6 +1728,13 @@
         "rows": [
           1,
           10
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TO PETAL :SIZE\nARCRIGHT :SIZE 60\nRIGHT 120\nARCRIGHT :SIZE 60\nRIGHT 120\nEND\n\nTO FLOWER :SIZE\nREPEAT 6 [PETAL :SIZE RIGHT 60]\nEND",
+            "reason": "The helper and its caller have separate TO headers and END rows. A blank row separates the definitions."
+          }
         ]
       },
       "pinwheel": {
@@ -1702,6 +1744,13 @@
         "rows": [
           1,
           3
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TO PINWHEEL\nREPEAT 4 [BOX]\nEND",
+            "reason": "The PINWHEEL header starts the definition. Its body retains the grouped commands on each row, followed by a separate END."
+          }
         ]
       },
       "pinwheel-figure-7": {
@@ -1711,6 +1760,13 @@
         "rows": [
           2,
           6
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TO PINWHEEL\nREPEAT 8 [RIGHT 45 BOX]\nRIGHT 180\nFORWARD 50\nEND",
+            "reason": "The PINWHEEL header starts the definition. Its body retains the grouped commands on each row, followed by a separate END."
+          }
         ]
       },
       "rectangle": {
@@ -1741,6 +1797,13 @@
         "rows": [
           16,
           26
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TO RECTANGLE : HEIGHT : LENGTH\nFORWARD : HEIGHT RIGHT 90\nFORWARD : LENGTH RIGHT 90\nFORWARD : HEIGHT RIGHT 90\nFORWARD : LENGTH RIGHT 90\n END",
+            "reason": "The RECTANGLE header starts the definition. Its body retains the grouped commands on each row, followed by a separate END."
+          }
         ]
       },
       "repeat": {
@@ -1773,6 +1836,13 @@
         "rows": [
           2,
           5
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TO SQUARE\nREPEAT 4 [FORWARD 100 RIGHT 90]\nEND",
+            "reason": "The SQUARE header starts the definition. Its body retains the grouped commands on each row, followed by a separate END."
+          }
         ]
       },
       "square-input": {
@@ -1787,6 +1857,13 @@
         "rows": [
           7,
           10
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TO SQUARE : SIDE\nREPEAT 4 [FORWARD : SIDE RIGHT 90]\nEND",
+            "reason": "The SQUARE header starts the definition. Its body retains the grouped commands on each row, followed by a separate END."
+          }
         ]
       },
       "sun": {
@@ -1796,6 +1873,13 @@
         "rows": [
           1,
           10
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TO RAY :SIZE\nARCLEFT :SIZE 90\nARCRIGHT :SIZE 90\nARCLEFT :SIZE 90\nARCRIGHT :SIZE 90\nEND\n\nTO SUN :SIZE\nREPEAT 9 [RAY :SIZE RIGHT 160]\nEND",
+            "reason": "The helper and its caller have separate TO headers and END rows. A blank row separates the definitions."
+          }
         ]
       },
       "turtle-path": {
@@ -1805,6 +1889,13 @@
         "rows": [
           4,
           16
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "FORWARD    100\nRIGHT       90\nFORWARD    150\nLEFT        45\nBACK       100\nLEFT        45\nPENUP\nFORWARD     50\nPENDOWN\nFORWARD     50\nHIDETURTLE\nRIGHT       90\nBACK        79",
+            "reason": "Movements and turns retain their distances and angles. PENUP, PENDOWN and HIDETURTLE are standalone commands."
+          }
         ]
       }
     },

@@ -1589,7 +1589,14 @@
     "0017": {
       "boxes-code": {
         "format": "logo",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TO BOXES\nRSQUARE 30\nMOVE 30\nRSQUARE 20\nMOVE 20\nRSQUARE 10\nMOVE 10\nRSQUARE 5\nRIGHT 180\nPENUP\nMOVE 60\nRIGHT 180\nPENDOWN\nEND",
+            "reason": "The BOXES header starts the definition. Its body retains the grouped commands on each row, followed by a separate END."
+          }
+        ]
       },
       "countdown-code": {
         "format": "logo",
@@ -1601,6 +1608,13 @@
           {
             "match": "COUNTDOWN : NUMBER\n-1",
             "replacement": "COUNTDOWN : NUMBER -1"
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TO COUNTDOWN : NUMBER\nPRINT : NUMBER\nCOUNTDOWN : NUMBER -1\nEND",
+            "reason": "The COUNTDOWN header starts the definition. Its body retains the grouped commands on each row, followed by a separate END."
           }
         ]
       },
@@ -1619,11 +1633,25 @@
             "match": "COUNTDOWOWN : NUM-\nBER",
             "replacement": "COUNTDOWOWN : NUMBER"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TO COUNTDOWN : NUMBER\nIF : NUMBER = 0 [STOP]\nPRINT : NUMBER\nCOUNTDOWOWN : NUMBER - 1\nEND",
+            "reason": "The COUNTDOWN header starts the definition. Its body retains the grouped commands on each row, followed by a separate END."
+          }
         ]
       },
       "fluff-code": {
         "format": "logo",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TO FLUFF :SIZE\nIF :SIZE < 10 [STOP]\nTRIANGLE :SIZE\nFLUFF :SIZE - 10",
+            "reason": "The stop test precedes TRIANGLE and the recursive FLUFF call. The restored excerpt ends with that call."
+          }
+        ]
       },
       "if-syntax": {
         "format": "txt",
@@ -1631,7 +1659,14 @@
       },
       "mystery-code": {
         "format": "logo",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TO MYSTERY:NUMBER\nIF:NUMBER=0 [STOP]\nMYSTERY:NUMBER -1\nPRINT:NUMBER\nEND",
+            "reason": "The MYSTERY:NUMBER header starts the definition. Its body retains the grouped commands on each row, followed by a separate END."
+          }
+        ]
       },
       "mystery-command": {
         "format": "logo",
@@ -1643,7 +1678,14 @@
       },
       "poly-code": {
         "format": "logo",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TO POLY: SIDE: ANGLE\nFORWARD : SIDE\nRIGHT : ANGLE\nPOLY : SIDE : ANGLE\nEND",
+            "reason": "The POLY: header starts the definition. Its body retains the grouped commands on each row, followed by a separate END."
+          }
+        ]
       },
       "polyspi-code": {
         "format": "logo",
@@ -1656,6 +1698,13 @@
             "match": "POLYSPI(:SIDE+3):A-\nNGLE",
             "replacement": "POLYSPI(:SIDE+3):ANGLE"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TO POLYSPI :SIDE :ANGLE\nFORWARD :SIDE\nRIGHT :ANGLE\nPOLYSPI(:SIDE+3):ANGLE\nEND",
+            "reason": "The POLYSPI header starts the definition. Its body retains the grouped commands on each row, followed by a separate END."
+          }
         ]
       },
       "polyspi-command": {
@@ -1664,19 +1713,47 @@
       },
       "polyspi-expanded": {
         "format": "logo",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "FORWARD 0\nRIGHT 90\nFORWARD 3\nRIGHT 90\nFORWARD 6\nRIGHT 90",
+            "reason": "Each row specifies one complete movement or turn with its argument. The command sequence traces the path in order."
+          }
+        ]
       },
       "square-code": {
         "format": "logo",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TO SQUARE : SIZE\nFORWARD : SIZE\nRIGHT 90\nSQUARE : SIZE\nEND",
+            "reason": "The SQUARE header starts the definition. Its body retains the grouped commands on each row, followed by a separate END."
+          }
+        ]
       },
       "tree-code": {
         "format": "logo",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TO TREE :LENGTH\nIF :LENGTH<2 [STOP]\nLEFT 45\nFORWARD : LENGTH\nTREE :LENGTH/2\nBACK :LENGTH\nRIGHT 90\nFORWARD :LENGTH\nTREE :LENGTH/2\nBACK : LENGTH\nLEFT 45\nEND",
+            "reason": "The TREE header starts the definition. Its body retains the grouped commands on each row, followed by a separate END."
+          }
+        ]
       },
       "v-code": {
         "format": "logo",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "LEFT 45\nFORWARD : LENGTH\nBACK :LENGTH\nRIGHT 90\nFORWARD :LEGNTH\nBACK :LENGTH\nLEFT 45",
+            "reason": "Each row specifies one complete movement or turn with its argument. The command sequence traces the path in order."
+          }
+        ]
       }
     },
     "0018": {
