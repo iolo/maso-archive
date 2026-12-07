@@ -6907,3 +6907,8 @@ the repeated main header. Its second parameter declaration stops at
 int at the foot of the left column. The right column starts with an
 opening brace. Preserve the spacing across that transition as Uncertain
 and keep the other source rows. All 20 January reader projections matched.
+
+February 1987 article 0038, DOS directory and copy examples. Keep
+the drive prompts, dated directory entries, copy confirmations and
+free-space reports. In the path listing each indented continuation
+names a separate subdirectory. All February reader projections matched.

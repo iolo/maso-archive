@@ -1456,7 +1456,14 @@
         "items": [
           "f2"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>mkdir mkt\nB>mkdir eng",
+            "reason": "Each directory creation command begins at a new drive prompt."
+          }
+        ]
       },
       "f4": {
         "items": [
@@ -1468,7 +1475,14 @@
         "items": [
           "f6"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Volume in drive B has no label\nDirectory of B:\\\nMKT  <DIR> 10-16-85 8:14a\nENG  <DIR> 10-16-85 8:14a\n2 File(s) 360448 bytes free",
+            "reason": "Separate volume and directory headings precede dated file or directory records, followed by the file count and free space."
+          }
+        ]
       },
       "g2": {
         "items": [
@@ -1480,7 +1494,14 @@
         "items": [
           "g4"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Volume in drive B has no label\nDirectory of B:\\MKT\n.   <DIR> 10-16-85 8:14a\n..  <DIR> 10-16-85 8:14a\n2 File(s) 360448 bytes free",
+            "reason": "Separate volume and directory headings precede dated file or directory records, followed by the file count and free space."
+          }
+        ]
       },
       "h2": {
         "items": [
@@ -1522,13 +1543,27 @@
         "items": [
           "i1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Volume in drive B has no label\nDirectory of B:\\MKT\n.   <DIR> 10-16-85 8:14a\n..  <DIR> 10-16-85 8:14a\n2 File(s) 360448 bytes free",
+            "reason": "Separate volume and directory headings precede dated file or directory records, followed by the file count and free space."
+          }
+        ]
       },
       "i4": {
         "items": [
           "i4"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>copy con \\sample.txt\nThis is a sample file.\n^Z\n1 File(s) copied",
+            "reason": "The copy command, input text, end-of-file marker and confirmation occupy separate terminal rows."
+          }
+        ]
       },
       "i6": {
         "items": [
@@ -1540,19 +1575,40 @@
         "items": [
           "i8"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Volume in drive B has no label\nDirectory of B:\\\nMKT        <DIR> 10-16-85 8:14a\nENG        <DIR> 10-16-85 8:14a\nSAMPLE TXT   24  10-16-85 8:17a\n3 File(s) 359424 bytes free",
+            "reason": "Separate volume and directory headings precede dated file or directory records, followed by the file count and free space."
+          }
+        ]
       },
       "j2": {
         "items": [
           "j2"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>copy \\sample.txt account\n1 File(s) copied",
+            "reason": "The copy command precedes its file-count response."
+          }
+        ]
       },
       "j4": {
         "items": [
           "j4"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>dir\nVolume in drive B has no label\nDirectory of B:\\MKT\n.       <DIR> 10-16-85 8:14a\n..      <DIR> 10-16-85 8:14a\nACCOUNT   24  10-16-85 8:17a\n3 File(s) 358400 bytes free",
+            "reason": "Separate volume and directory headings precede dated file or directory records, followed by the file count and free space."
+          }
+        ]
       },
       "k2": {
         "items": [
@@ -1564,7 +1620,14 @@
         "items": [
           "k4"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>dir \\eng\nVolume in drive B has no label\nDirectory of B:\\ENG\n.       <DIR> 10-16-85 8:14a\n..      <DIR> 10-16-85 8:14a\nACCOUNT   24  10-16-85 8:17a\n3 File(s) 357376 bytes free",
+            "reason": "Separate volume and directory headings precede dated file or directory records, followed by the file count and free space."
+          }
+        ]
       },
       "m2": {
         "items": [
@@ -1588,13 +1651,27 @@
         "items": [
           "o4"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>md wp\nB>md budget\nB>md customer\nB>md sales",
+            "reason": "Each directory creation command begins at a new drive prompt."
+          }
+        ]
       },
       "o6": {
         "items": [
           "o6"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>dir\nVolume in drive B has no label\nDirectory of B:\\MKT\n.         <DIR> 10-16-85 B:14a\n..        <DIR> 10-16-85 8:14a\nACCOUNT     24  10-16-85 8:17a\nWP        <DIR> 10-16-85 8:21a\nBUDGET    <DIR> 10-16-85 8:21a\nCUSTOMER  <DIR> 10-16-85 8:21a\nSALES     <DIR> 10-16-85 8:21a\n7 File(s) 353280 bytes free",
+            "reason": "Separate volume and directory headings precede dated file or directory records, followed by the file count and free space."
+          }
+        ]
       },
       "o8": {
         "items": [
@@ -1606,7 +1683,14 @@
         "items": [
           "p2"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>dir \\eng\nVolume in drive B has no label\nDirectory of B:\\ENG\n.       <DIR> 10-16-85 8:14a\n..      <DIR> 10-16-85 8:14a\nACCOUNT   24  10-16-85 8:17a\nWP      <DIR> 10-16-85 8:22a\n4 File(s) 352256 bytes free",
+            "reason": "Separate volume and directory headings precede dated file or directory records, followed by the file count and free space."
+          }
+        ]
       },
       "p5": {
         "items": [
@@ -1632,79 +1716,170 @@
         "items": [
           "q4"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Current Directory is B:/MKT\nCommand : _",
+            "reason": "The current-directory report precedes the separately labeled command prompt. Subsequent commands and responses occupy distinct terminal rows."
+          }
+        ]
       },
       "r2": {
         "items": [
           "r2"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Current Directory is B:\\MKT\nCommand : cd ..\nCurrent Directory is B:\\\nCommand : _",
+            "reason": "The current-directory report precedes the separately labeled command prompt. Subsequent commands and responses occupy distinct terminal rows."
+          }
+        ]
       },
       "s2": {
         "items": [
           "s2"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Current Directory is B:\\\nCommand : cd eng\nCurrent Directory is B:\\ENG\nCommand : md budget\nCurrent Directory is B:\\ENG\nCommand : md schedule",
+            "reason": "The current-directory report precedes the separately labeled command prompt. Subsequent commands and responses occupy distinct terminal rows."
+          }
+        ]
       },
       "s4": {
         "items": [
           "s4"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Current Directory is B:\\ENG\nCommand : cd wp\nCurrent Directory is B:\\ENG\\WP\nCommand : copy \\eng\\account let1.doc\n1File(s) copied",
+            "reason": "The current-directory report precedes the separately labeled command prompt. Subsequent commands and responses occupy distinct terminal rows."
+          }
+        ]
       },
       "t2": {
         "items": [
           "t2"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Crruent Directory is B:\\ENG\\WP\nCommand : copy let1.doc let2.doc\n1File(s) copied\nCurrent Directory is B:\\ENG\\WP\nCommand : copy let1.doc let3.doc\n1File(s) copied\nCurrent Directory is B:\\ENG\\WP\nCommand : dir\nVolume in drive B has no label\nDirectory of B:\\ENG\\WP\n.        <DIR> 10-16-85 8:22a\n..       <DIR> 10-16-85 8:22a\nLET1 DOC   24  10-16-85 8:17a\nLET2 DOC   24  10-16-85 8:17a\nLET3 DOC   24  10-16-85 8:17a\n5File(s) 347136 bytes free",
+            "reason": "The current-directory and command rows precede a directory display. Its dated entries and final free-space report occupy separate rows."
+          }
+        ]
       },
       "t4": {
         "items": [
           "t4"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Current Directory is B:\\ENG\\WP\nCommand : copy *.* \\mkt\\wp",
+            "reason": "The current-directory report precedes the separately labeled command prompt. Subsequent commands and responses occupy distinct terminal rows."
+          }
+        ]
       },
       "t6": {
         "items": [
           "t6"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "LET1.DOC\nLET2.DOC\nLET3.DOC\n3File(s) copied",
+            "reason": "Each copied filename occupies one row before the three-file summary."
+          }
+        ]
       },
       "t8": {
         "items": [
           "t8"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Current Directory is B:\\ENG\\WP\nCommand : cd \\mkt\\wp\nCurrent Directory is B:\\MKT\\WP\nCommand : copy let?.doc rpt?.doc",
+            "reason": "The current-directory report precedes the separately labeled command prompt. Subsequent commands and responses occupy distinct terminal rows."
+          }
+        ]
       },
       "t10": {
         "items": [
           "t10"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "LET1.DOC\nLET2.DOC\nLET3.DOC\n3File(s) copied",
+            "reason": "Each copied filename occupies one row before the three-file summary."
+          }
+        ]
       },
       "u3": {
         "items": [
           "u3"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Current Directory is B:\\MKT\\WP\nCommand : copy let?.doc let?.sty",
+            "reason": "The current-directory report precedes the separately labeled command prompt. Subsequent commands and responses occupy distinct terminal rows."
+          }
+        ]
       },
       "u5": {
         "items": [
           "u5"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Current Directory is B:\\MKT\\WP\nCommand : dir\nVolume in drive B has no label\nDirectory of B:\\MKT\\WP\n.        <DIR> 10-16-85 8:21a\n..       <DIR> 10-16-85 8:21a\nLET1 DOC   24  10-16-85 8:17a\nLET2 DOC   24  10-16-85 8:17a\nLET3 DOC   24  10-16-85 8:17a\nRPT1 DOC   24  10-16-85 8:17a\nRPT2 DOC   24  10-16-85 8:17a\nRPT3 DOC   24  10-16-85 8:17a\nLET1 STY   24  10-16-85 8:17a\nLET2 STY   24  10-16-85 8:17a\nLET3 STY   24  10-16-85 8:17a\n11File(s) 337920 bytes free",
+            "reason": "The current-directory and command rows precede a directory display. Its dated entries and final free-space report occupy separate rows."
+          }
+        ]
       },
       "u7": {
         "items": [
           "u7"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Current Directory is B:\\MKT\\WP\nCommand : copy let?.doc \\mkt\\budget\\bgt?.pln",
+            "reason": "The current-directory report precedes the separately labeled command prompt. Subsequent commands and responses occupy distinct terminal rows."
+          }
+        ]
       },
       "u9": {
         "items": [
           "u9"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "LET1.DOC\nLET2.DOC\nLET3.DOC\n3File(s) copied",
+            "reason": "Each copied filename occupies one row before the three-file summary."
+          }
+        ]
       },
       "v2": {
         "items": [
@@ -1716,19 +1891,40 @@
         "items": [
           "v4"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Current Directory is B:\\MKT\\WP\nCommand : rd \\eng\\wp",
+            "reason": "The current-directory report precedes the separately labeled command prompt. Subsequent commands and responses occupy distinct terminal rows."
+          }
+        ]
       },
       "x2": {
         "items": [
           "x2"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Current Directory is B:\\MKT\\WP\nCommand : cd \\eng\nCurrent Directory is B:\\ENG\nCommand : erase wp\\*.doc",
+            "reason": "The current-directory report precedes the separately labeled command prompt. Subsequent commands and responses occupy distinct terminal rows."
+          }
+        ]
       },
       "x4": {
         "items": [
           "x4"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Current Directory is B:\\ENG\nCommand : rd wp\nCurrent Directory is B:\\ENG\nCommand : dir\nVolume in drive B has no label\nDirectory of B:\\ENG\n.         <DIR> 10-16-85 8:14a\n..        <DIR> 10-16-85 8:14a\nACCOUNT     24  10-16-85 8:17a\nBUDGET    <DIR> 10-16-85 8:24a\nSCHEDULE  <DIR> 10-16-85 8:24a\n5File(s) 338944 bytes free",
+            "reason": "The current-directory and command rows precede a directory display. Its dated entries and final free-space report occupy separate rows."
+          }
+        ]
       },
       "y2": {
         "items": [
@@ -1740,13 +1936,27 @@
         "items": [
           "y4"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Current Directory is B:\\ENG\nCommand : tree",
+            "reason": "The current-directory report precedes the separately labeled command prompt. Subsequent commands and responses occupy distinct terminal rows."
+          }
+        ]
       },
       "y6": {
         "items": [
           "y6"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Bad command or file name\nCurrent Directory is B:\\ENG\nCommand : _",
+            "reason": "The error message precedes the current-directory report and the next command prompt."
+          }
+        ]
       },
       "za2": {
         "items": [
@@ -1758,37 +1968,79 @@
         "items": [
           "zb2"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Current Directory is B:\\ENG\nCommand : path a:\\",
+            "reason": "The current-directory report precedes the separately labeled command prompt. Subsequent commands and responses occupy distinct terminal rows."
+          }
+        ]
       },
       "zc3": {
         "items": [
           "zc3"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Current Directory is B:\\ENG\nCommand : path c:\\",
+            "reason": "The current-directory report precedes the separately labeled command prompt. Subsequent commands and responses occupy distinct terminal rows."
+          }
+        ]
       },
       "zc5": {
         "items": [
           "zc5"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Current Directory is B:\\ENG\nCommand : tree",
+            "reason": "The current-directory report precedes the separately labeled command prompt. Subsequent commands and responses occupy distinct terminal rows."
+          }
+        ]
       },
       "zc7": {
         "items": [
           "zc7"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "DIRECTORY PATH LISTING\nPath : \\MKT\nSub-directories : WP\n                  BUDGET\n                  CUSTOMER\n                  SALES\nPath : \\MKT\\WP\nSub-directories : None\nPath : \\MKT\\BUDGET\nSub-directories : None\nPath : \\MKT\\CUSTOMER\nSub-directories : None\nPath : \\MKT\\SALES\nSub-directories : None\nPath : \\ENG\nSub-directories : BUDGET\n                  SCHEDULE\nPath : \\ENG\\BUDGET\nSub-directories : None\nPath : \\ENG\\SCHDULE\nSub-directories : None",
+            "reason": "Each Path heading has its own subdirectory list. Additional subdirectories align under the first name, one complete name per row."
+          }
+        ]
       },
       "zd2": {
         "items": [
           "zd2"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Current Directory is B:\\ENG\nCommand : tree /f>prn",
+            "reason": "The current-directory report precedes the separately labeled command prompt. Subsequent commands and responses occupy distinct terminal rows."
+          }
+        ]
       },
       "zd4": {
         "items": [
           "zd4"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Current Directory is \\ENG\nCommand : prompt\nB>_",
+            "reason": "The current-directory report precedes the separately labeled command prompt. Subsequent commands and responses occupy distinct terminal rows."
+          }
+        ]
       },
       "ze2": {
         "items": [
