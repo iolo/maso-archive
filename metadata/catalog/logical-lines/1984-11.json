@@ -1275,7 +1275,8 @@
             "match": "그래픽모드\n          설정",
             "replacement": "그래픽모드 설정"
           }
-        ]
+        ],
+        "boundary_review": "Keep the surviving breaks. Each monitor entry selects a separately annotated display setting."
       },
       "b-clear-command": {
         "blocks": [
@@ -1298,28 +1299,32 @@
             "match": "화면\n          1 지우기",
             "replacement": "화면 1 지우기"
           }
-        ]
+        ],
+        "boundary_review": "Keep the surviving breaks. Three switch commands precede a memory write and a range move."
       },
       "d-white-monitor-data": {
         "blocks": [
           "d-white-monitor-data"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the surviving breaks. Each monitor input specifies its own destination address."
       },
       "d-clear-monitor": {
         "blocks": [
           "d-clear-monitor"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the surviving breaks. The first entry initializes the byte copied by the second command."
       },
       "d-shifted-monitor-data": {
         "blocks": [
           "d-shifted-monitor-data"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the surviving breaks. Three addressed inputs precede the three vertically aligned omission dots."
       },
       "a-listing-3": {
         "format": "bas",
@@ -1622,7 +1627,8 @@
             "match": "테이블\n     의 다음",
             "replacement": "테이블의 다음"
           }
-        ]
+        ],
+        "boundary_review": "Keep the surviving breaks. Each instruction occupies a separate row. The final labeled load has the full Korean explanation repeated in the diagram."
       },
       "carry-example-diagram": {
         "block": "b-carry-example",
@@ -1631,7 +1637,17 @@
           14
         ],
         "format": "txt",
-        "joins": []
+        "joins": [
+          {
+            "match": "데\n                       이터",
+            "replacement": "데이터"
+          },
+          {
+            "match": "로\n                       드",
+            "replacement": "로드"
+          }
+        ],
+        "boundary_review": "Keep the two aligned ellipses beneath the instruction. Join the two comment-only continuations: the companion carry example confirms the complete words 데이터 and 로드."
       }
     },
     "0002": {

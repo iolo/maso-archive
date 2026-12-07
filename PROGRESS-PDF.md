@@ -9661,3 +9661,11 @@ across seven clock and sound exports. The clock printout numbers all
 The monitor patch advances by eight bytes per row. In all four sound
 routines, each instruction length leads to the next printed address.
 All 184 November exports matched the preceding build.
+
+November 1984 article 0001, carry diagram and graphics monitor examples.
+Joined the comment-only continuations splitting 데이터 and 로드. The
+companion instruction supplies both words intact. The second diagram
+row retains its two aligned ellipses. The six accompanying examples
+preserve distinct instructions, monitor inputs and omission marks.
+Compared all 184 November exports with the preceding build and verified
+that only the two word joins changed the reader.
