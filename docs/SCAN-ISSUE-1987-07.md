@@ -77,3 +77,17 @@ library and main program have separate downloads. The five accounting
 files retain the names printed in their Pascal headers.
 All 22 exports matched their reader entries. Fourteen mapped articles
 and the volume-wide review and browser clipboard check remain.
+
+July now has 157 exports across nineteen articles. The two Hangul utility
+dumps cross multiple columns on pages 109–115. Their row addresses advance
+by eight throughout each dump, from $0828 through $2178 in the first
+and from $2000 through $2FF8 in the second. Preserve the boundary between
+the dumps where the second one restarts at $2000.
+
+The PLAY utility's STING.DAT export removes the printed row numbers
+and preserves the blank score rows. In the DOS lesson, CONFIG.SYS,
+AUTOEXEC.BAT and MV.BAT contain just the entered file contents through
+the final F6 keystroke. In the AFTER utility, the display break in the
+two-row confirmation prompt remains uncertain. All 157 exports matched
+their reader entries. Article 0005, the volume review and clipboard
+checks remain.
