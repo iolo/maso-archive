@@ -1123,49 +1123,98 @@
           "multi-program"
         ],
         "format": "prg",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "************************************************\n*              MULTI.UDF                       *\n*       다중 선택 메뉴 프로그램                *\n*             1990.11.15                        *\n*       Developed by Noh, Joon Yang M.D.         *\n*  데이타 베이스 화일이 열린 상태만 가능함     *\n*  arow, acol … 메뉴의 좌상단 좌표              *\n*  aa … 메뉴 나열 시작 레코드 포인터           *\n*  qrow*qcol … 메뉴의 열과행(row*col)            *\n*  fdsay … 나열될 필드 메뉴 값                  *\n*  fdval … 다중 선택될 필드값                   *\n*  nn … 선택될 메뉴의 최대 갯수                 *\n*  fdmsg … 메뉴의 상단 멧세지                   *\n*                                              *\n************************************************\n\nset bord to 6,6,5,5,1,2,3,4,6,6,5,5,1,2,3,4\nuse sx\ntitlemsg='증상 선택 입력표'\n? multi(5,5,1,12,4,'sxname','sxcode',5,titlemsg)\n? multi(1,0,1,8,6,'sxname','sxcode',3,titlemsg)\n? multi(1,5,1,16,3,'sxname','sxcode',6,titlemsg)\n? multi(5,5,5,6,4,'sxname','sxcode',3,titlemsg)\nuse\n\nfunc multi    && 다중 선택 메뉴 함수\npara arow,acol,aa,qrow,qcol,fdsay,fdval,nn,fdmsg\n    aa=aa-1\n    qz=qrow*qcol\n    if aa+qz>recc()    && 화일 오픈이 안되었거나 메뉴수가 레코드보다\n        retu ''       && 많을 때는 프로그램 탈출\n    endi\n    dime rx(qz),cx(qz),srnum(nn),srgap(nn)    && 메뉴에 이용할 배열 선언\n    qn=len(&fdsay)    && 메뉴(필드값) 하나의 길이\n    set colo to w+/n\n    defi wind mxwind from arow,acol to qrow+arow+5,acol+(qn+5)*qcol+1\n    acti wind mxwind\n    set colo to w/n\n    for i=1 to qz    && 메뉴 윈도우 박스에 맞는 배열값 초기화\n        rx(i)=1+iif(mod(i,qrow)#0,mod(i,qrow),qrow)\n        cx(i)=(qn+5)*ceil(i/qrow)-qn-4\n    endf\n    wc=wcol()\n    wr=wrow()\n    fdmsg=fdmsg+'( '+str(nn,1)+'개 까지 선택가능)'\n    @ wr-1,0 say padc('[Esc]취소 [Ent]선택 [PgDn]마침 [Del]지움',wc,' ')\n    set colo to n/w\n    @ 0,0 say padc(fdmsg,wc,' ')\n    set colo to w/n\n    @ 1,0 say repl('-',wc)\n    @ wr-2,0 say repl(chr(6),wc)\n    dime bo(3)\n    stor 0 to ro,co\n    do whil !bo(1)\n        set colo to w/n\n        @ 2,0 clea to wr-3,wc\n        for i=1 to qz    && 메뉴 디스플레이\n            go i+aa\n            @ rx(i),cx(i) say padl(ltri(str(i)),2,'0')=' '+&fdsay\n        endf\n        stor 1 to i,j\n        mxval=''\n        bo(2)=.f.\n        do whil !bo(2)\n            go i+aa\n            bo(3)=iif(&fdval $ mxval,.t.,.f.)\n            sak=iif(bo(3),'n*+/w','n/w')\n            set colo to &sak\n            @ rx(i),cx(i)+3 say &fdsay\n            mk=inke(0,'mh')\n            ro=iif(mk=151,mrow(),0)\n            co=iif(mk=151,mcol(),0)\n            sak=iif(bo(3),'w*+/n','w/n')\n            set colo to &sak\n            @ rx(i),cx(i)+3 say &fdsay\n            do case    && 화살표 키에 따른 메뉴의 이동\n                case inli(mk,5,24)\n                    i=i+iif(mk=5,-1,1)\n                    i=iif(i<1,qz,iif(i>qz,1,i))\n                case inli(mk,4,19)\n                    i=i+iif(mk=4,qrow,-qrow)\n                    do case\n                        case i>qz\n                            i=i-qz+1\n                            i=iif(i=qrow+1,1,i)\n                        case i<1\n                            i=i+qz-1\n                            i=iif(i=qz-qrow,qz,i)\n                    endc\n                case inli(mk,1,6)\n                    i=iif(mk=1,1,qz)\n                case mk=7    && 전체 선택 취소\n                    stor .t. to bo(2)\n                case mk=27.or.(ro<0.or.co<0)    && 취소키를 누르거나 박스 밖에서 클릭시\n                    stor .t. to bo(1),bo(2)\n                    mxval=''\n                case mk=3\n                    stor .t. to bo(1),bo(2)\n                case mk=151.or.mk=13    && 마우스 클릭이나 리턴키를 칠 때\n                    if mk=151\n                        for k=1 to qz    && 마우스 클릭시 메뉴 선택값을 찾기 위한 루프\n                            if ro=rx(k).and.betw(co,cx(k)+3,⟦?⟧)\n                                i=k\n                            endi\n                        endf\n                    endi\n                    if &fdval $ mxval    && 재선택시 선택 취소\n                        mxval=strt(mxval,&fdval,'')\n                    else\n                        mxval=mxval+&fdval    && 선택시 코드값의 합침\n                    endi\n                    if len(mxval)/len(&fdval)=nn    && 메뉴 선택 개수 점검\n                        stor .t. to bo(2),bo(1)    && (nn개까지 선택시)\n                    endi\n            endc\n        endd !bo(2)\n    endd !bo(1)\n    rele wind mxwind\n    set colo to w/n\n    retu mxval    && 코드의 합을 받음",
+            "reason": "The framed header has a separate comment on each row. The commands and nested menu cases follow the indentation, including i=k as the body of the mouse hit test."
+          }
+        ]
       },
       "p284-listing4-code": {
         "blocks": [
           "p284-listing4-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "? at('com', 'Korean Computer—commucation Company')    …    17\n? at('com', 'Korean Computer—commucation Company', 1)    …    17\n? atc('com', 'Korean Computer—commucation Company', 1)    …    8\n? at('com', 'Korean Computer—commucation Company', 2)    …    0\n? atc('com', 'Korean Computer—commucation Company', 2)    …    17\n? atc('com', 'Korean Computer—commucation Company', 4)    …    0\n? rat('com', 'Korean Computer—commucation Company', 1)    …    17\n? occurs('com', 'Korean Computer—commucation Company')    …    1\n? occurs('COM', 'Korean Computer—commucation Company')    …    0\n? occurs('COM', upper('Korean Computer—commucation Company'))    …    3",
+            "reason": "Each query and its numeric result form a row comparing string search functions."
+          }
+        ]
       },
       "p284-listing5-code": {
         "blocks": [
           "p284-listing5-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "? chrtran('abccdeefffg', 'cdf', 'xy')    …    abxxyeeg\n? chrtran('abccdeefffg', 'cdf', 'xyz')    …    abxxyeezzzg\n? strtran('abcabxxzabk', 'ab', 'qq', 2, 1)    …    abcqqxxzabk\n? strtran('abcabxxzabk', 'ab', 'q', 2, 2)    …    abcqxxzqk\n? strtran('abcabxxzabk', 'ab', '', 2, 2)    …    abcxxzk\n? strtran('abcabxxzabk', 'ab', 'qq', 2)    …    abcqqxxzqqk\n? strtran('abcabxxzabk', 'ab', 'qq')    …    qqcqqxxzqqk\n? strtran('abcabxxzabk', 'ab')    …    cxxzk\n? stuff('abcabxxzabk', 2, 5, 'ab')    …    aabxzabk\n? stuff('abcabxxzabk', 2, 5, '')    …    axzabk",
+            "reason": "Each query and its resulting string form a separate substitution example."
+          }
+        ]
       },
       "p285-combine-code": {
         "blocks": [
           "p285-combine-code"
         ],
         "format": "prg",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "chrhap=' '\nfor i=1 to 50\n    if mod(i,7)=0.or.mod(i,8)=0\n        chrhap=chrhap+padl(ltri(str(i)),2,'0')\n    endi\nendf\n? chrhap\ni=1\nchrsplit=' '\ndo while len(chrsplit)#0\n    chrsplit=subs(chrhap,3*i-2,3)\n    ? chrsplit\n    i=i+1\nendd",
+            "reason": "The first loop builds the string and the second extracts and prints its fields. Each command occupies its own row."
+          }
+        ]
       },
       "p285-listing6-code": {
         "blocks": [
           "p285-listing6-code"
         ],
         "format": "prg",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "para file_name,srh_string,repl_string\n* file_name : : 문자열 검색 대상 화일로 어떤 화일도 가능\n* srh_string : 검색 문자열\n* repl_string : 치환 문자열\nclos all\nset echo off\nprog_out=.f.\nif !file(file_name)\n    prog_out=.t.\nelse\n    ip=fope(file_name)\n    if ip<0\n        prog_out=.t.\n    endi\nendi\nif prog_out\n    ?? chr(7)\n    ?? \"File not found or Can't open file\"\n    retu\nendi\ni=1\n=fsee(ip,0)    && 화일 포인터를 처음으로 이동.\ndo whil !feof(ip)\n    pre_fp=fsee(ip,0,1)\n    rcp=fget(ip)    && 라인별 문자열 값을 취함\n    srh_no=occu(srh_string,rcp)    && 찾을 문자열이 몇 개 있는가\n    if srh_no#0    && 있으면\n        ? rcp\n        ?\n        ? strt(rcp,srh_string,repl_string)    && 문자열 치환\n    endi\nendd\nclos all\nretu",
+            "reason": "Parameter comments, file checks, and the search loop occupy distinct command rows. The bare question mark emits a blank line between the original and replacement."
+          }
+        ]
       },
       "p286-listing7-a-code": {
         "blocks": [
           "p286-listing7-a-code"
         ],
         "format": "prg",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "clea\nset talk off\nuse ptsx1 in 1 alia ptsx1\nuse sx in 2 inde sx alia sx\nsele ptsx1\ngo top\nsxcom=sx1+sx2+sx3+sx4+sx5    && 증상 코드값을 모두 합함\nsele sx\nfor i=1 to 5\n    sxval=subs(sxcom,2*i-1,2)    && 증상 코드를 앞에서부터 쪼갬\n    if !empt(sxval)            && 코드값이 공백이 아니면\n        ? iif(seek(sxval),sxname,spac(8))    && 코드를 찾아\n    endi                                   && 인덱스 검색으로\nendf                                       && 화면 디스플레이\nclos data\nretu",
+            "reason": "The right-hand comments continue across three rows anchored to separate commands for output, the end of the conditional and the end of the loop."
+          }
+        ]
       },
       "p286-listing7-b-code": {
         "blocks": [
           "p286-listing7-b-code"
         ],
         "format": "prg",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "clea\nset talk off\nuse ptsx2 in 1 alia ptsx2\nuse sx in 2 inde sx alia sx\nsele ptsx2\ngo top\nsxcom=sxs\nsele sx\nfor i=1 to 5\n    sxval=subs(sxcom,2*i-1,2)\n    if !empt(sxval)\n        ? iif(seek(sxval),sxname,spac(8))\n    endi\nendf\nclos data\nretu",
+            "reason": "The second database example follows the same lookup loop, with its conditional, output and two closing commands on separate rows."
+          }
+        ]
       }
     },
     "0017": {

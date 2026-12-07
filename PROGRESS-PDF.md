@@ -7619,3 +7619,11 @@ for each parameter. Table 1 groups the explicit-handle and default-file
 interfaces. The project example already had a Keep decision, and the
 six DOS commands and InitIndex reference each occupy one line.
 All 129 September reader exports matched the preceding build byte for byte.
+
+September 1991 article 0015, MULTI.UDF and six accompanying examples.
+Reviewed all seven restored listings and recorded Keep for 213 boundaries.
+In listing 7(a) the Korean explanation spans the output command and two
+loop-body closing rows. Each comment is attached to a distinct command.
+The unresolved glyph in the MULTI.UDF mouse test is internal to the
+condition. The following assignment forms its body. All 129 September
+reader exports matched the preceding build byte for byte.
