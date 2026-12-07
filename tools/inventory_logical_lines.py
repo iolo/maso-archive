@@ -7,7 +7,7 @@ from pathlib import Path
 from tempfile import NamedTemporaryFile
 import json
 
-from tools.export_pdf_logical_lines import checksum_basic_source, scan_assembly_source
+from tools.export_pdf_logical_lines import checksum_basic_source, forth_definition_source, scan_assembly_source
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -404,6 +404,8 @@ def reader_inventory(data, projection):
                         try:
                             if layout:
                                 projected = scan_assembly_source(match, layout)
+                            elif recipe.get('forth_definition'):
+                                projected = forth_definition_source(match, filename)
                             elif recipe.get('basic_checksum_prefix'):
                                 projected = checksum_basic_source(match, filename)
                         except ValueError:

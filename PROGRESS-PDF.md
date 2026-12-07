@@ -10470,3 +10470,10 @@ comparing every resulting row with the reader export. April 1987
 article 0025, for example, retains all 66 numbered PRIMARY source rows.
 Each inventory link covers the extent of its own catalog decision.
 The audit retained all earlier inventory evidence.
+
+January 1987 article 0013 and February 1987 article 0008. Located the
+Keep decisions for eight Forth definitions and the recursive FACTORIAL
+example. Each input begins with the F prompt and subsequent rows have
+C prompts. Removing those prompts and the printed arrow annotations
+reproduces each complete exported definition row for row. Verified
+that only these nine reader inventory records gained a passage.

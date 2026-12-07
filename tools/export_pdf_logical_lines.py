@@ -414,6 +414,19 @@ def project_numbered_panels(spec, corrections, folder):
     return text, len(text.splitlines())
 
 
+def forth_definition_source(text, listing):
+    rows = text.splitlines()
+    statements = []
+    for index, row in enumerate(rows):
+        prompt = 'C ' if index else 'F '
+        if not row.startswith(prompt):
+            raise ValueError(f'{listing}: unexpected Forth prompt')
+        statements.append(row[len(prompt):].split('  ←', 1)[0])
+    if not statements or not statements[0].startswith(': ') or not statements[-1].endswith(';'):
+        raise ValueError(f'{listing}: incomplete Forth definition')
+    return '\n'.join(statements) + '\n'
+
+
 def checksum_basic_source(text, listing):
     statements = []
     previous = -1
@@ -641,16 +654,7 @@ def export_reading_items(plan, output, reader):
                 if 'logical_joins' in spec:
                     text = apply_joins(text, {'joins': spec['logical_joins']}, group)
                 if spec.get('forth_definition'):
-                    rows = text.splitlines()
-                    statements = []
-                    for index, row in enumerate(rows):
-                        prompt = 'C ' if index else 'F '
-                        if not row.startswith(prompt):
-                            raise ValueError(f'{key}/{group}: unexpected Forth prompt')
-                        statements.append(row[len(prompt):].split('  ←', 1)[0])
-                    if not statements[0].startswith(': ') or not statements[-1].endswith(';'):
-                        raise ValueError(f'{key}/{group}: incomplete Forth definition')
-                    text = '\n'.join(statements) + '\n'
+                    text = forth_definition_source(text, f'{key}/{group}')
                 if spec.get('basic_checksum_prefix'):
                     text = checksum_basic_source(text, f'{key}/{group}')
                 if 'numbered_rem_source' in spec:
