@@ -6901,3 +6901,9 @@ Both scans show four filenames on the first output row. Neither
 establishes whether the shell or the typesetter introduced the break
 before the remaining filenames. Preserve both as Uncertain. All 20
 January reader article projections matched.
+
+January 1987 article 0014, DIO template on page 54. The scan confirms
+the repeated main header. Its second parameter declaration stops at
+int at the foot of the left column. The right column starts with an
+opening brace. Preserve the spacing across that transition as Uncertain
+and keep the other source rows. All 20 January reader projections matched.

@@ -1180,7 +1180,24 @@
           "io-template-a",
           "io-template-b"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include \"bdscio.h\"\n#include \"dio.h\"\n    ⋮\n다른 각종 정의\n    ⋮\nmain(argc, argv)\nchar **argv;\nint argc;\n{\n    ⋮\nmain(argc, argv)\nchar **argv;\nint",
+            "reason": "Page 54 prints the two include directives, placeholders, repeated main header and parameter declarations on distinct rows. The second char declaration ends in a semicolon before the separate int row."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "int\n\n{",
+            "reason": "At the bottom of the left column the second parameter declaration ends visibly at int. The right column begins with an opening brace. The scan establishes their order but cannot establish the intended spacing or supply a missing parameter. Preserve the existing region break."
+          },
+          {
+            "decision": "Keep",
+            "match": "{\n    ⋮\n각종 변수선언\ndioinit(&argc, argv);\n    ⋮\n    처리\n    ⋮\ndioflush( );\n}\n    ⋮",
+            "reason": "The right column places the opening brace, placeholders, dioinit call, dioflush call and closing brace on separate rows."
+          }
+        ]
       },
       "filelow": {
         "items": [
