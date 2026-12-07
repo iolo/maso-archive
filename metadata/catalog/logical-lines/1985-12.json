@@ -679,6 +679,18 @@
           1000,
           7490,
           10
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "6350 'LD HL,MDATA ; \"HIT SPACE or\n6360 'LD BC,19 ; TRIG !\"",
+            "reason": "6350 and 6360 load different registers. Each instruction has its own semicolon comment; the quoted message continues in the comments."
+          },
+          {
+            "decision": "Keep",
+            "match": "7440 'DEFM 'HIT '\n7450 'DEFM 'SPACE '\n7460 'DEFM 'or '\n7470 'DEFM 'TRIG !'",
+            "reason": "Each numbered DEFM row supplies a separate quoted part of the same display message."
+          }
         ]
       },
       "block-dump": {

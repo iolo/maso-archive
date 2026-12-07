@@ -7864,3 +7864,13 @@ preserves the printed break. Only guessex.for changed in the volume
 projection. The debugger example separately retains its numbered
 trace, commands, three printed results and compiler statistics.
 The collection reader audit verified 7,740 exports.
+
+December 1985 article 0045, BLOCK assembly, pages 122–128. The
+quotation beginning in the comment at 6350 closes in the comment at
+6360. Keep the boundary: LD HL and LD BC have separate BASIC wrapper
+numbers and separate comments. The message data later uses four
+separately numbered DEFM directives. Keep all three boundaries
+between them. The recipe checks both printed passages. Regenerating
+the eight numbered-comment assembly listings in December 1985, March
+1987 and December 1987 checked 1,114 wrapper rows and reproduced all
+56 article projections in those volumes.
