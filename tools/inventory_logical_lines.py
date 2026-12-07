@@ -147,6 +147,19 @@ MOS6502_ROW = re.compile(
 )
 
 
+def fixed_form_continuations(text):
+    """Keep column-six continuations of a recognized fixed-form statement."""
+    rows = []
+    in_statement = False
+    for number, line in enumerate(text.splitlines(), 1):
+        if in_statement and re.match(r'^ {5}[A-Za-z1-9&].*\S', line):
+            rows.append(number)
+        else:
+            in_statement = bool(re.match(r'^[ 0-9]{5} [ ]*(?:FORMAT|DATA|DIMENSION)\b',
+                                         line, re.IGNORECASE))
+    return rows
+
+
 def addressed_boundaries(text):
     """Report only adjacent rows whose byte counts prove address progression."""
     spans = []
@@ -249,6 +262,10 @@ def reader_inventory(data, projection):
             spans = addressed_boundaries(listing['text'])
             if spans:
                 record['keep_addressed_rows'] = spans
+            if target.suffix in ('.f', '.for'):
+                continued = fixed_form_continuations(listing['text'])
+                if continued:
+                    record['keep_before_fixed_form_rows'] = continued
             if target.suffix == '.bas':
                 spans = numbered_basic_boundaries(listing['text'])
                 if spans:

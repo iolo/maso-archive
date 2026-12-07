@@ -252,3 +252,13 @@ The local indexed-basic-inventory.jsonl records the source index, export,
 row counts and first differing row. Differences can arise from an export
 spanning multiple groups or an intentional unnumbered row and require
 review before editing.
+
+For fixed-form Fortran, Keep the newline before a continuation marker
+in column six. The reader audit records the one-based continuation row
+when its preceding statement starts with FORMAT, DATA or DIMENSION,
+including successive marked rows of that statement. The July, August,
+October and November 1984 and September–November 1985 exports contain
+43 such boundaries across ten listings. For example, October 1984
+article 0019 uses T to continue the FORMAT for TAN, and November 1985
+article 0041 continues a single FORMAT over two ampersand-marked rows.
+These records concern line boundaries only.
