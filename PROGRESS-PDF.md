@@ -6721,3 +6721,9 @@ April–September 1985 and January–April, June–July and September–November
 Every row has separate address, byte and mnemonic fields, and each
 next address advances by the preceding instruction byte count. Reader
 article projections for every affected volume regenerated exactly.
+
+April 1985 articles 0001, 0024, 0026 and 0032, eleven monitor and
+BASIC transcripts. Keep the separate prompts and responses. In article
+0001 the dump rows advance by eight while search results each start
+with a match address. In article 0026 KEY LIST returns ten key strings,
+one per row. All 29 April reader article projections matched.

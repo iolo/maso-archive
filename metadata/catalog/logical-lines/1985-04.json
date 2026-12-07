@@ -32,7 +32,14 @@
         "items": [
           "session-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "MON\n*G003E\n*D0000 0010\n0000  C3 4A 00 C3 A4 06 C3 43\n0008  08 C3 23 08 C3 62 08 C3\n0010  02 08 C3 64 08 C3 F3 07\n*D0000\n0000  C3 4A 00 C3 A4 06 C3 43\n0008  08 C3 23 08 C3 62 08 C3\n0010  02 08 C3 64 08 C3 F3 07\n0018  C3 F3 07 C3 62 0C C3 5B\n0020  0C C3 80 00 C3 B6 00 C3\n0028  14 01 C3 34 01 C3 B9 01\n0030  C3 CD 0E C3 61 00 8B 06\n0038  C3 74 00 C3 61 00 C3 CA\n*M9000\n9000  41 42 43\n9003  00\n*D9000 9008\n9000  41 42 43 00 00 00 00 00\n9008  00 00 00 00 00 00 00 00\n*M9000\n9000  ;A ;B ;C\n9003  00\n*S0000 0A00 CD 23 08\n009C  CD 23 08\n030F  CD 23 08\n032B  CD 23 08\n0455  CD 23 08\n04DB  CD 23 08\n0580  CD 23 08\n*S0000 0A00 ;W ;R ;I ;T ;I ;N ;G\n\n0375  57 52 49 54 49 4E 47\n*R\nOK.",
+            "reason": "Asterisks introduce distinct monitor commands. Dump rows advance by eight, while each search result begins with its own matching address."
+          }
+        ]
       },
       "demo3": {
         "items": [
@@ -51,7 +58,14 @@
         "items": [
           "output3-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TOP ADDRESS (4 DIGIT) =0000\nEND ADDRESS (4 DIGIT) =0010\n\nDUMP\n0000  C3 4A 00 C3 A4 06 C3 43\n0008  08 C3 23 08 C3 62 08 C3\n0010  02 08 C3 64 08 C3 F3 07\nOK",
+            "reason": "The two input prompts precede the DUMP heading. Three eight-byte rows have addresses 0000, 0008 and 0010, followed by OK."
+          }
+        ]
       },
       "demo4": {
         "items": [
@@ -70,7 +84,14 @@
         "items": [
           "output4-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "PROMPT = ]\nOK\nMON\n]D0000 0008\n0000  C3 4A 00 C3 A4 06 C3 43\n0008  08 C3 23 08 C3 62 08 C3\n]R\nOK",
+            "reason": "The new bracket prompt introduces the dump and return commands, with two separately addressed dump rows between them."
+          }
+        ]
       },
       "demo5": {
         "items": [
@@ -90,7 +111,14 @@
           "output5-a-1",
           "output5-b-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "MON\n*G003E\n*R\nOK\nRUN\n'G' command => J\nOK\nMON\n*J003E\n*R\nOK",
+            "reason": "Each monitor invocation, command and OK response occupies a row. The G command is renamed J between the two sessions."
+          }
+        ]
       },
       "demo6": {
         "items": [
@@ -109,7 +137,14 @@
         "items": [
           "output6-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "RUN\nINPUT HEXA-DECIMAL 4 DIGIT\n0001\n0002\nOK\nRUN\nINPUT HEXA-DECIMAL 4 DIGIT\n0030\n0060\nOK",
+            "reason": "Each RUN begins a separate exchange consisting of the input prompt, a four-digit input, a four-digit result and OK."
+          }
+        ]
       },
       "demo7": {
         "items": [
@@ -676,13 +711,27 @@
         "items": [
           "run-first-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "]RUN\n\nC083- FF",
+            "reason": "A blank row separates the RUN command from the addressed C083 response."
+          }
+        ]
       },
       "run-second": {
         "items": [
           "run-second-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "]RUN\nA = 2  :B = 3  :SO A < B\nA = 1  :B = 1  :SO A = B\nA = 1  :B = 3  :SO A < B\nA = 4  :B = 5  :SO A < B\nA = 5  :B = 5  :SO A = B\nA = 2  :B = 5  :SO A < B\nA = 1  :B = 4  :SO A < B\nA = 4  :B = 1  :SO A > B",
+            "reason": "After RUN, each output row gives a complete pair of A and B values and their comparison."
+          }
+        ]
       },
       "tokens": {
         "items": [
@@ -901,7 +950,14 @@
         "items": [
           "prompt-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "RUN\n?",
+            "reason": "The question-mark input prompt follows RUN on its own row."
+          }
+        ]
       },
       "input-prompt": {
         "items": [
@@ -1028,7 +1084,14 @@
         "items": [
           "defaults-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "KEY LIST\ncolor\nauto\ngoto\nlist\nrun\ncolor 15,4,7\ncload\"\ncont\nlist.\n run\nOk",
+            "reason": "KEY LIST is followed by ten function-key strings, one per row, then Ok."
+          }
+        ]
       },
       "concentric": {
         "items": [
@@ -1083,7 +1146,14 @@
         "items": [
           "auto-cmd-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "auto\n10",
+            "reason": "The auto command produces the initial line-number prompt on the following row."
+          }
+        ]
       },
       "auto-first-1": {
         "items": [
@@ -1411,7 +1481,14 @@
         "items": [
           "commands-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "]CALL-151\n*3F2:69\n*3F3:FF\n*FB6FG\n*3F4\n03F4- 5A",
+            "reason": "CALL-151 enters the monitor. Each asterisk marks a fresh command, and the final addressed byte is the response to the 3F4 query."
+          }
+        ]
       }
     },
     "0033": {
