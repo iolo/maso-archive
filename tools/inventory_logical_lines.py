@@ -312,6 +312,11 @@ def reader_inventory(data, projection):
         key = article_id.rsplit('-', 1)[1]
         catalog = catalogs.get(output, {})
         recipes = catalog.get('articles', {}).get(key, {})
+        boundary_recipes = {
+            f"{spec.get('basename', group)}.{spec.get('format', 'bas')}": spec
+            for group, spec in recipes.items()
+            if isinstance(spec, dict) and isinstance(spec.get('boundaries'), list)
+        }
         listings = entries.get(article_id, [])
         blocks = {b['scanBlockId']: b for b in doc['blocks'] if b.get('scanBlockId')}
         anchors = set(blocks) | {'figure:' + r for f in doc['scan']['figures'] for r in f['region_ids']}
@@ -333,8 +338,8 @@ def reader_inventory(data, projection):
                 raise ValueError(f'{target}: export differs from reader')
             record = dict(**source, kind='export', blocks=listing['blocks'], path=str(target.relative_to(ROOT)),
                        format=target.suffix[1:], sha256=hashlib.sha256(content).hexdigest())
-            recipe = recipes.get(target.stem, {})
-            if isinstance(recipe, dict) and recipe.get('boundaries'):
+            recipe = boundary_recipes.get(filename)
+            if recipe:
                 decisions = {b['match']: b['decision'] for b in recipe['boundaries']
                              if isinstance(b, dict) and b.get('match', '').count('\n') == 1
                              and b.get('decision') in ('Keep', 'Uncertain')}

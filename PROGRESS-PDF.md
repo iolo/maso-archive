@@ -10411,3 +10411,11 @@ Listing 4, three stroke and degree expressions, five Korean phrases
 in the function catalogue and the shell comparison loop. Replayed
 the decisions in source order for all five exports. Each extended
 replacement occurs exactly once and preserves the existing logical text.
+
+Paper reader audit of alternate filenames, September–December 1987 and
+December 1992. Matching the recipe by its declared output basename and
+extension locates the three C++ header recipes separately from their
+implementation files and the HTRANS table separately from the C source.
+Compared all 7,745 exports with the previous inventory. The corrected
+lookup adds catalog evidence to 21 exports and retains all preceding
+matches. Source text and archived page references are preserved.
