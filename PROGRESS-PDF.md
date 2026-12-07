@@ -5480,3 +5480,9 @@ The indented row starting with 2) continues line 40. The scan ends
 the preceding row at PEEK and resumes with the closing part of the
 argument. Record Uncertain and preserve the printed break. The February
 reader projection rebuilt with identical text.
+
+March 1984 article 0036, tunnel game. The colon on the row following
+NORMAL continues line 127 with the replay prompt and GET W$. Removing
+the physical newline reproduces the full statement in the donated scan
+export character for character. The March PDF rebuild changed only
+this boundary.

@@ -6656,6 +6656,14 @@
             "match": "5130 FOR A = 0 TO 5: POKE - 16299,0:LO = PEEK ( - 16336) + LO = PEEK ( - 16336): FOR S = 0 TO 40: NEXT S: POKE - 16300,0:LO = PEEK ( - 16336) + LO = PEEK ( - 16336): FOR\nS = 0 TO 40: NEXT S: NEXT A",
             "replacement": "5130 FOR A = 0 TO 5: POKE - 16299,0:LO = PEEK ( - 16336) + LO = PEEK ( - 16336): FOR S = 0 TO 40: NEXT S: POKE - 16300,0:LO = PEEK ( - 16336) + LO = PEEK ( - 16336): FOR S = 0 TO 40: NEXT S: NEXT A"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "127 TEXT : HOME : PRINT \"YOUR SCORE>\";SC: PRINT \"HIGH SCORE>\";HS: VTAB 10: HTAB 20: FLASH: PRINT \"G A M E O V E R\": NORMAL\n: PRINT \"DO YOU WANT TO PLAY AGAIN?(Y/N)\";: GET W$: PRINT W$",
+            "replacement": "127 TEXT : HOME : PRINT \"YOUR SCORE>\";SC: PRINT \"HIGH SCORE>\";HS: VTAB 10: HTAB 20: FLASH: PRINT \"G A M E O V E R\": NORMAL: PRINT \"DO YOU WANT TO PLAY AGAIN?(Y/N)\";: GET W$: PRINT W$",
+            "reason": "The colon introduces another statement on line 127. The donated scan preserves the complete PRINT and GET sequence on that line."
+          }
         ]
       }
     },
