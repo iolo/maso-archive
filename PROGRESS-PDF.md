@@ -7907,3 +7907,12 @@ as one identifier in examples 1 and 3 and as the final argument in
 example 4. Kept the indented hprintfxy format-string row on page 340.
 Checked all 185 March exports against the preceding reader with only
 the three recorded joins applied.
+
+March 1993 article 0024, CmdLn examples and page 348 output panels.
+Checked the archived figure 1 image against CMDLN.CPP. The figure prints
+the sample switch as /zC while the help array contains /%zC. Its two
+explanatory paragraphs also break at different words from the explicit
+newline escapes. Marked the paragraph boundaries Uncertain and retained
+the figure text. Recorded Keep for the introductory layout, class and
+constructor excerpts and three result panels. All 185 March reader
+exports matched the preceding build byte for byte.

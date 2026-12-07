@@ -2501,7 +2501,14 @@
           "p345-class-fragment"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "class CmdLn {\n    char **argv, *options, *opt:\n    int argc, optEnd:\n    int argi:",
+            "reason": "The three private member declarations repeat on separate rows in CMDLN.HPP."
+          }
+        ]
       },
       "listing1": {
         "blocks": [
@@ -2546,7 +2553,14 @@
           "p346-constructor-example"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "CmdLn(int argc, char *argv[], char *options)\n{ CmdLnReset(argc, argv, options); }",
+            "reason": "The constructor signature and its inline body are separate in the full header as well."
+          }
+        ]
       },
       "p346-object-example": {
         "blocks": [
@@ -2659,21 +2673,47 @@
           "p348-result1-right"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Test the CmdLn class instance 'CL' with the following command line:\n\n    C:\\HWP20\\CMDLN.EXE /oA:B /A arg1 /B arg2\n\n    Parse for the following options:\n\n        A    with argument\n        B\n\n    Parameters parsed by 'CL' as ...\nCL.optCh:  A    CL.optArg:  arg1\nCL.optCh:  B    CL.optArg:  (null)\nCL.Argi(): 5    argv[5]:    arg2",
+            "reason": "The command line precedes the option descriptions. Each parsed option and the remaining positional argument have separate result rows."
+          }
+        ]
       },
       "p348-result2": {
         "blocks": [
           "p348-result2"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Test the CmdLn class instance 'CL' with the following command line:\n\n    C:\\HWP20\\CMDLN.EXE /oA:B: /A arg1 /B arg2\n\n    Parse for the following options:\n\n        A    with argument\n        B    with argument\n\n    Parameters parsed by 'CL' as ...\n\n        CL.optCh:  A    CL.optArg:  arg1\n        CL.optCh:  B    CL.optArg:  arg2",
+            "reason": "The B option takes an argument in this run. The two result rows report A and B separately."
+          }
+        ]
       },
       "p348-figure1-text": {
         "blocks": [
           "p348-figure1-text"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "usage: cmdln -ooptions *\nwhere 'options' consists of the letters to look for, and\n    '*' are the command line arguments to be parsed by 'options.'\n    For the purposes of this test 'o' switches are skipped.\n\nFor example, with the command line:\n\n    cmdln /oC:af:z /afnew /zC cmdfile outfile",
+            "reason": "The help array explicitly separates the usage heading, explanation and sample command with newline escapes."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "the 'options' string is 'C:af:z', which means that this particular invocation of\nthe demo will recognize 'C', 'a', 'f' and 'z' as switch options. 'C' and 'f' take\narguments, which is indicated by the colon after each in the 'options' string. Switch\noptions are introduced by '/' or '-' in DOS. The 'options' string is then used to parse\nthe rest of the command line. In this case it recognizes 'a', 'f' with argument 'new',\n'z', and 'C' with argument 'cmdfile.'\n    Run this demo with command lines similar to this example to see how it works.\nThen besure to read the notes in cmdln.cpp for complete instructions on how to use the\nCmdLn class. The source code of this demo is also found in cmdln.cpp. Be sure to study\nhow I coded the demo. You will then be ready to start coding with the CmdLn class.",
+            "reason": "The transcribed help display wraps the paragraphs at different words than the explicit newline escapes in CMDLN.CPP. The example command also differs between witnesses. Preserve the display rows pending stronger evidence about the version shown."
+          }
+        ]
       },
       "figure2": {
         "blocks": [
@@ -2681,7 +2721,14 @@
           "p348-figure2-results"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Test the CmdLn class instance 'CL' with the following command line:\n\n    C:\\BORLANDC\\BIN\\CMDLN.EXE /oC:af:z /afnew /zC cmdfile outfile\n\nParse for the following options:\n\n    C    with argument\n    a\n    f    with argument\n    z .\nParameters parsed by 'CL' as ...\n\n    CL.optCh:  a    CL.optArg:  (null)\n    CL.optCh:  f    CL.optArg:  new\n    CL.optCh:  z    CL.optArg:  (null)\n    CL.optCh:  C    CL.optArg:  cmdfile\n    CL.Argi(): 5    argv[5]:    outfile",
+            "reason": "The four recognized option descriptions and the parsed results each occupy their own output rows."
+          }
+        ]
       }
     },
     "0026": {
