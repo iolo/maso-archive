@@ -7441,3 +7441,9 @@ The dBASE dot prompts distinguish commands even where their printed
 annotations continue below. The printer settings table confirms one
 code sequence per setting. All 206 January exports matched the prior
 reader after regeneration.
+
+January 1988 articles 0002, 0007 and 0017, eight addressed examples.
+Keep 95 boundaries. In the patch table, token table, memory dump and
+five disassemblies, each next address equals the preceding address
+plus its displayed byte count. All 206 regenerated January exports
+matched the prior reader byte for byte.

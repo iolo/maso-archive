@@ -183,7 +183,14 @@
         ],
         "block_kind": "prose",
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "60- 00 01 00 FF 7F 00 00 FF\n68- 7F 00 00 FF 7F 00 00 FF\n70- FF 0D 07 8D 4C 41 4E 47",
+            "reason": "The addresses run from 60 through 70. Each next row begins immediately after the displayed bytes of the preceding row."
+          }
+        ]
       }
     },
     "0003": {
@@ -646,14 +653,28 @@
           "p47-disassembly"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": ".D6DA-   A0 01     LDY  #$01\nD6DC-    B1 9B     LDA  ($9B),Y\nD6DE-    F0 44     BEQ  $D724\nD6E0-    20 58 D8  JSR  $D858\nD6E3-    20 FB DA  JSR  $DAFB\nD6E6-    C8        INY\nD6E7-    B1 9B     LDA  ($9B),Y\nD6E9-    AA        TAX\nD6EA-    C8        INY\nD6EB-    B1 9B     LDA  ($9B),Y\nD6ED-    C5 51     CMP  $51\nD6EF-    D0 04     BNE  $D6F5\nD6F1-    E4 50     CPX  $50\nD6F3-    F0 02     BEQ  $D6F7\nD6F5-    B0 2D     BCS  $D724\nD6F7-    84 85     STY  $85\nD6F9-    20 24 ED  JSR  $ED24\nD6FC-    A9 20     LDA  #$20\nD6FE-    A4 85     LDY  $85\nD700-    29 7F     AND  #$7F\nD702-    20 5C DB  JSR  $DB5C\nD705-    A5 24     LDA  $24\nD707-    C9 21     CMP  #$21\nD709-    90 07     BCC  $D712\nD70B-    20 FB DA  JSR  $DAFB\nD70E-    A9 05     LDA  #$05\nD710-    85 24     STA  $24\nD712-    C8        INY\nD713-    B1 9B     LDA  ($9B),Y\nD715-    D0 1D     BNE  $D734\nD717-    A8        TAY\nD718-    B1 9B     LDA  ($9B),Y\nD71A-    AA        TAX\nD71B-    C8        INY\nD71C-    B1 9B     LDA  ($9B),Y\nD71E-    86 9B     STX  $9B\nD720-    85 9C     STA  $9C\nD722-    D0 B6     BNE  $D6DA\nD724-    A9 0D     LDA  #$0D\nD726-    20 5C DB  JSR  $DB5C\nD729-    4C D2 D7  JMP  $D7D2",
+            "reason": "The addresses run from D6DA through D729. Each next row begins immediately after the displayed bytes of the preceding row."
+          }
+        ]
       },
       "p48-token-table": {
         "blocks": [
           "p48-token-table"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "D0D0- 45 4E C4 46 4F D2 4E 45  E N D F O R N E\nD0D8- 58 D4 44 41 54 C1 49 4E  X T D A T A I N\nD0E0- 50 55 D4 44 45 CC 44 49  P U T D E L D I\nD0E8- CD 52 45 41 C4 47 D2 54  M R E A D G R T",
+            "reason": "The addresses run from D0D0 through D0E8. Each next row begins immediately after the displayed bytes of the preceding row."
+          }
+        ]
       },
       "p48-basic": {
         "blocks": [
@@ -702,21 +723,42 @@
           "p48-memory-dump"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0800- 00 0C 08 0A 00 83 31 2C\n0808- 32 2C 33 00 14 08 14 00\n0810- 84 41 42 00 1A 08 1E 00\n0818- 80 00 00 00 50 50 AF AF\n0820- 50 50 AF AF 50 50 AF AF\n0828- 50 50 AF AF 50 50 AF AF",
+            "reason": "The addresses run from 0800 through 0828. Each next row begins immediately after the displayed bytes of the preceding row."
+          }
+        ]
       },
       "p49-token-reader": {
         "blocks": [
           "p49-token-reader"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "D72C-    C8        INY\nD72D-    D0 02     BNE  $D731\nD72F-    E6 9E     INC  $9E\nD731-    B1 9D     LDA  ($9D),Y\nD733-    60        RTS",
+            "reason": "The addresses run from D72C through D733. Each next row begins immediately after the displayed bytes of the preceding row."
+          }
+        ]
       },
       "p49-command-reader": {
         "blocks": [
           "p49-command-reader"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "D734-    10 CC     BPL  $D702\nD736-    38        SEC\nD737-    E9 7F     SBC  #$7F\nD739-    AA        TAX\nD73A-    84 85     STY  $85\nD73C-    A0 D0     LDY  #$D0\nD73E-    84 9D     STY  $9D\nD740-    A0 CF     LDY  #$CF\nD742-    84 9E     STY  $9E\nD744-    A0 FF     LDY  #$FF\nD746-    CA        DEX\nD747-    F0 07     BEQ  $D750\nD749-    20 2C D7  JSR  $D72C\nD74C-    10 FB     BPL  $D749\nD74E-    30 F6     BMI  $D746\nD750-    A9 20     LDA  #$20\nD752-    20 5C DB  JSR  $DB5C\nD755-    20 2C D7  JSR  $D72C\nD758-    30 05     BMI  $D75F\nD75A-    20 5C DB  JSR  $DB5C\nD75D-    D0 F6     BNE  $D755\nD75F-    20 5C DB  JSR  $DB5C\nD762-    A9 20     LDA  #$20\nD764-    D0 98     BNE  $D6FE",
+            "reason": "The addresses run from D734 through D764. Each next row begins immediately after the displayed bytes of the preceding row."
+          }
+        ]
       }
     },
     "0008": {
@@ -1480,14 +1522,28 @@
           "listing1-assembly"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0D11-  AD 38 0D    LDA  $0D38\n0D14-  85 38       STA  $38\n0D16-  AD 39 0D    LDA  $0D39\n0D19-  85 39       STA  $39\n0D1B-  AD 3A 0D    LDA  $0D3A\n0D1E-  85 36       STA  $36\n0D20-  AD 3B 0D    LDA  $0D3B\n0D23-  85 37       STA  $37\n0D25-  20 EA 03    JSR  $03EA",
+            "reason": "The addresses run from 0D11 through 0D25. Each next row begins immediately after the displayed bytes of the preceding row."
+          }
+        ]
       },
       "listing2-assembly": {
         "blocks": [
           "listing2-assembly"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0D11-  A9 38       LDA  #$38\n0D13-  8D 30 BE    STA  $BE30\n0D16-  A9 0E       LDA  #$0E\n0D18-  8D 31 BE    STA  $BE31\n0D1B-  A9 52       LDA  #$52\n0D1D-  8D 32 BE    STA  $BE32\n0D20-  A9 0D       LDA  #$0D\n0D22-  8D 33 BE    STA  $BE33\n0D25-  EA          NOP\n0D26-  EA          NOP\n0D27-  EA          NOP",
+            "reason": "The addresses run from 0D11 through 0D27. Each next row begins immediately after the displayed bytes of the preceding row."
+          }
+        ]
       },
       "listing3-basic": {
         "blocks": [
