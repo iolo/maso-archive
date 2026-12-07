@@ -7252,3 +7252,9 @@ Keep 209 boundaries. PLOTDEMO and LINEDEMO both put t on its own
 declaration row before x,y. The ASCII table uses one CASE row per
 control character and space. Both passes of GRAPH repeat the same
 indented axis loops. All 22 September reader outputs matched.
+
+September 1987 article 0025, NOTE.mac and VIDEXGR.pas. Joined the
+continued Ext operand list after Readln in NOTE. Kept the annotated
+declarations, aligned initializer values and nested CASE arms in
+VIDEXGR. All 22 reader outputs were compared after regeneration.
+Only the joined Ext line changed.
