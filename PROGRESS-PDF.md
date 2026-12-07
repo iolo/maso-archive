@@ -7309,3 +7309,10 @@ row with its numbered original after applying November article 0017's
 correction. The corrected listing 14 reproduces all 66 rows of the
 original listing 15. Corrected listing 15 retains all 82 rows of the
 original listing 14, with line 1150 moved immediately before line 1070.
+
+November 1987 articles 0002, 0025, 0029, 0030, 0032 and 0036,
+sixteen numbered printouts. Keep 4,251 boundaries. Each source row
+has the next consecutive printed number, including the 996 rows of
+article 0029's assembly listing. Its assembler report follows that
+numbered range in a separate export. The regenerated November reader
+matched the previous export byte for byte.
