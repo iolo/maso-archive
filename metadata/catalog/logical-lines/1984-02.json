@@ -157,6 +157,572 @@
         "joins": []
       }
     },
+    "0003": {
+      "program": {
+        "blocks": [
+          "listing-p32",
+          "listing-p33",
+          "listing-p34",
+          "listing-p35"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "0 SCREEN0,0,0:CLS :DEF CHR$(&H80)=CHR$(&H0)+CHR$(&H18)+CHR$(&H18)+CHR$(&H24)+CHR\n$(&H24)+CHR$(&H24)+CHR$(&H24)+CHR$(&H66)+CHR$(&HA5)+CHR$(&HA5)+CHR$(&HA5)+CHR$(&",
+            "replacement": "0 SCREEN0,0,0:CLS :DEF CHR$(&H80)=CHR$(&H0)+CHR$(&H18)+CHR$(&H18)+CHR$(&H24)+CHR$(&H24)+CHR$(&H24)+CHR$(&H24)+CHR$(&H66)+CHR$(&HA5)+CHR$(&HA5)+CHR$(&HA5)+CHR$(&"
+          },
+          {
+            "match": "0 SCREEN0,0,0:CLS :DEF CHR$(&H80)=CHR$(&H0)+CHR$(&H18)+CHR$(&H18)+CHR$(&H24)+CHR$(&H24)+CHR$(&H24)+CHR$(&H24)+CHR$(&H66)+CHR$(&HA5)+CHR$(&HA5)+CHR$(&HA5)+CHR$(&\nHFF)",
+            "replacement": "0 SCREEN0,0,0:CLS :DEF CHR$(&H80)=CHR$(&H0)+CHR$(&H18)+CHR$(&H18)+CHR$(&H24)+CHR$(&H24)+CHR$(&H24)+CHR$(&H24)+CHR$(&H66)+CHR$(&HA5)+CHR$(&HA5)+CHR$(&HA5)+CHR$(&HFF)"
+          },
+          {
+            "match": "1 SCREEN0,0,0:SX=5 :SY= 5:WX=10:WY=10:AH=2:SC=0:L=10:PBW=25:BW=10:PX=127:PY=95:P\nOX=127:POY=95",
+            "replacement": "1 SCREEN0,0,0:SX=5 :SY= 5:WX=10:WY=10:AH=2:SC=0:L=10:PBW=25:BW=10:PX=127:PY=95:POX=127:POY=95"
+          },
+          {
+            "match": "8030 LOCATE12,2:GOSUB9000:PRINT\"S\";:GOSUB 9000:PRINT\"T\";:GOSUB 9000:PRINT\"A\";:GO\nSUB 9000:PRINT\"R\";:GOSUB 9000:PRINT\" \";:GOSUB 9000:PRINT\"W\";:GOSUB 9000:PRINT\"A\"",
+            "replacement": "8030 LOCATE12,2:GOSUB9000:PRINT\"S\";:GOSUB 9000:PRINT\"T\";:GOSUB 9000:PRINT\"A\";:GOSUB 9000:PRINT\"R\";:GOSUB 9000:PRINT\" \";:GOSUB 9000:PRINT\"W\";:GOSUB 9000:PRINT\"A\""
+          },
+          {
+            "match": "8030 LOCATE12,2:GOSUB9000:PRINT\"S\";:GOSUB 9000:PRINT\"T\";:GOSUB 9000:PRINT\"A\";:GOSUB 9000:PRINT\"R\";:GOSUB 9000:PRINT\" \";:GOSUB 9000:PRINT\"W\";:GOSUB 9000:PRINT\"A\"\n;:GOSUB 9000:PRINT\"R\";:GOSUB 9000:PRINT\"S\":GOSUB 9000",
+            "replacement": "8030 LOCATE12,2:GOSUB9000:PRINT\"S\";:GOSUB 9000:PRINT\"T\";:GOSUB 9000:PRINT\"A\";:GOSUB 9000:PRINT\"R\";:GOSUB 9000:PRINT\" \";:GOSUB 9000:PRINT\"W\";:GOSUB 9000:PRINT\"A\";:GOSUB 9000:PRINT\"R\";:GOSUB 9000:PRINT\"S\":GOSUB 9000"
+          },
+          {
+            "match": "9115 SOUND&O6,&O17:SOUND&O7 ,&O7:SOUND&O10,&O20:SOUND&O11,&O20:SOUND&O12,&O20:SO\nUND&O14,&O40:SOUND&O15,&O0 :RETURN",
+            "replacement": "9115 SOUND&O6,&O17:SOUND&O7 ,&O7:SOUND&O10,&O20:SOUND&O11,&O20:SOUND&O12,&O20:SOUND&O14,&O40:SOUND&O15,&O0 :RETURN"
+          }
+        ]
+      }
+    },
+    "0005": {
+      "program": {
+        "blocks": [
+          "listing-p42",
+          "listing-p43-left",
+          "listing-p43-right"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "100 CURSOR0,17:PRINTCHR$(&H90)+CHR$(&H91)+\" KEY IN \"+CHR$(&H92\n+\" PRESS CR KEY\"",
+            "replacement": "100 CURSOR0,17:PRINTCHR$(&H90)+CHR$(&H91)+\" KEY IN \"+CHR$(&H92+\" PRESS CR KEY\""
+          },
+          {
+            "match": "1690 IF K=2 OR K=5 ORK=8 OR K=10 OR K=14 OR K=17OR K=20 OR K=2\n3 THEN D=2:E=1",
+            "replacement": "1690 IF K=2 OR K=5 ORK=8 OR K=10 OR K=14 OR K=17OR K=20 OR K=23 THEN D=2:E=1"
+          },
+          {
+            "match": "1830 CURSOR 7,15:PRINT CHR$(&HA2)+\" \"+CHR$(&HA3)+\" \"+CHR$(&HA4\n);B;\"⟦공백1830⟧\"",
+            "replacement": "1830 CURSOR 7,15:PRINT CHR$(&HA2)+\" \"+CHR$(&HA3)+\" \"+CHR$(&HA4);B;\"⟦공백1830⟧\""
+          },
+          {
+            "match": "1870 CURSOR 7,17:PRINTCHR$(&HA5)+\" \"+CHR$(&HA6)+\" \"+CHR$(&HA7);\nH;\"⟦공백1870⟧\"",
+            "replacement": "1870 CURSOR 7,17:PRINTCHR$(&HA5)+\" \"+CHR$(&HA6)+\" \"+CHR$(&HA7);H;\"⟦공백1870⟧\""
+          }
+        ]
+      }
+    },
+    "0007": {
+      "program": {
+        "blocks": [
+          "listing-p53-left",
+          "listing-p53-right"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "200 Z=INT(RND(1)*4):K=-K*(Z>1)-(Z=0)-13*(Z=1):L=-L*(Z<2)-(Z=2)\n-21*(Z=3)",
+            "replacement": "200 Z=INT(RND(1)*4):K=-K*(Z>1)-(Z=0)-13*(Z=1):L=-L*(Z<2)-(Z=2)-21*(Z=3)"
+          },
+          {
+            "match": "545 SET(5,22)CHR$(&H91)+\":4  \"+CHR$(&H90)+\":2  \"+CHR$(&H93)+\n\":6  \"+CHR$(&H92)+\":8\",14",
+            "replacement": "545 SET(5,22)CHR$(&H91)+\":4  \"+CHR$(&H90)+\":2  \"+CHR$(&H93)+\":6  \"+CHR$(&H92)+\":8\",14"
+          }
+        ]
+      }
+    },
+    "0008": {
+      "program": {
+        "blocks": [
+          "listing-p54-left",
+          "listing-p54-right",
+          "listing-p55-left",
+          "listing-p55-right"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "70 IF A(W + 1,Z + 1) < > 0 THEN\nGOTO 60",
+            "replacement": "70 IF A(W + 1,Z + 1) < > 0 THEN GOTO 60"
+          },
+          {
+            "match": "75 IF ABS (W - E) < 3 AND ABS\n(Z - F) < 3 THEN GOTO 60",
+            "replacement": "75 IF ABS (W - E) < 3 AND ABS (Z - F) < 3 THEN GOTO 60"
+          },
+          {
+            "match": "130 IF INKEY$ = \"\" THEN LET C =\nC - 1",
+            "replacement": "130 IF INKEY$ = \"\" THEN LET C = C - 1"
+          },
+          {
+            "match": "150 IF INKEY$ = \"\" THEN GOTO 13\n0",
+            "replacement": "150 IF INKEY$ = \"\" THEN GOTO 130"
+          },
+          {
+            "match": "180 IF P = 1 THEN PRINT AT W,Z\n;\"⟦공백3⟧\"",
+            "replacement": "180 IF P = 1 THEN PRINT AT W,Z;\"⟦공백3⟧\""
+          },
+          {
+            "match": "190 LET W = W + (1 AND INKEY$ =\n\"6\") - (1 AND INKEY$ = \"7\")",
+            "replacement": "190 LET W = W + (1 AND INKEY$ = \"6\") - (1 AND INKEY$ = \"7\")"
+          },
+          {
+            "match": "200 LET Z = Z + (1 AND INKEY$ =\n\"8\") - (1 AND INKEY$ = \"5\")",
+            "replacement": "200 LET Z = Z + (1 AND INKEY$ = \"8\") - (1 AND INKEY$ = \"5\")"
+          },
+          {
+            "match": "210 IF A(W + 1,Z + 1) = 4 OR A(W\n+ 1,Z - 1) = 10 THEN GOTO",
+            "replacement": "210 IF A(W + 1,Z + 1) = 4 OR A(W + 1,Z - 1) = 10 THEN GOTO"
+          },
+          {
+            "match": "210 IF A(W + 1,Z + 1) = 4 OR A(W + 1,Z - 1) = 10 THEN GOTO\n1100",
+            "replacement": "210 IF A(W + 1,Z + 1) = 4 OR A(W + 1,Z - 1) = 10 THEN GOTO 1100"
+          },
+          {
+            "match": "220 IF W = X AND Z = Y THEN GOSUB\n650",
+            "replacement": "220 IF W = X AND Z = Y THEN GOSUB 650"
+          },
+          {
+            "match": "230 IF A(W + 1,Z + 1) = 2 THEN LET\nD = - 1",
+            "replacement": "230 IF A(W + 1,Z + 1) = 2 THEN LET D = - 1"
+          },
+          {
+            "match": "240 IF A(W + 1,Z + 1) = 1 THEN LET\nD = - 2",
+            "replacement": "240 IF A(W + 1,Z + 1) = 1 THEN LET D = - 2"
+          },
+          {
+            "match": "320 IF ABS (E - 1 - W) > ABS (\nF - 1 - Z) THEN LET G = 1",
+            "replacement": "320 IF ABS (E - 1 - W) > ABS (F - 1 - Z) THEN LET G = 1"
+          },
+          {
+            "match": "340 IF 0.5 < G AND E - 1)W THEN\nLET G = - 1",
+            "replacement": "340 IF 0.5 < G AND E - 1)W THEN LET G = - 1"
+          },
+          {
+            "match": "350 IF H > .5 AND F - 1 > Z THEN\nLET H = - 1",
+            "replacement": "350 IF H > .5 AND F - 1 > Z THEN LET H = - 1"
+          },
+          {
+            "match": "370 IF Q = 1 THEN LET A(E,F) =\n0",
+            "replacement": "370 IF Q = 1 THEN LET A(E,F) = 0"
+          },
+          {
+            "match": "420 IF A(E,F) = 5 THEN GOTO 110\n0",
+            "replacement": "420 IF A(E,F) = 5 THEN GOTO 1100"
+          },
+          {
+            "match": "440 IF A(E,F) = 2 THEN LET B =\n- 2",
+            "replacement": "440 IF A(E,F) = 2 THEN LET B = - 2"
+          },
+          {
+            "match": "450 IF A(E,F) = 1 THEN LET B =\n- 3",
+            "replacement": "450 IF A(E,F) = 1 THEN LET B = - 3"
+          },
+          {
+            "match": "550 LET X = INT ( RND * 20 + 1\n)",
+            "replacement": "550 LET X = INT ( RND * 20 + 1)"
+          },
+          {
+            "match": "560 LET Y = INT ( RND * 30 + 1\n)",
+            "replacement": "560 LET Y = INT ( RND * 30 + 1)"
+          },
+          {
+            "match": "570 IF ABS (X - E) < 3 AND ABS\n(Y - F) < 3 THEN GOTO 550",
+            "replacement": "570 IF ABS (X - E) < 3 AND ABS (Y - F) < 3 THEN GOTO 550"
+          },
+          {
+            "match": "670 PRINT AT 23,16;\"YOUR SCORE=\n\";S",
+            "replacement": "670 PRINT AT 23,16;\"YOUR SCORE= \";S"
+          },
+          {
+            "match": "690 IF A(X + 1,Y + 2) < 9 AND AA\n= 1 THEN LET A(X + 1,Y + 2",
+            "replacement": "690 IF A(X + 1,Y + 2) < 9 AND AA = 1 THEN LET A(X + 1,Y + 2"
+          },
+          {
+            "match": "690 IF A(X + 1,Y + 2) < 9 AND AA = 1 THEN LET A(X + 1,Y + 2\n) = 1",
+            "replacement": "690 IF A(X + 1,Y + 2) < 9 AND AA = 1 THEN LET A(X + 1,Y + 2) = 1"
+          },
+          {
+            "match": "700 IF AA = 1 THEN PRINT AT X,\nY;\"⟦공백7⟧\"",
+            "replacement": "700 IF AA = 1 THEN PRINT AT X,Y;\"⟦공백7⟧\""
+          },
+          {
+            "match": "710 IF A(X + 1,Y + 2) = 10 THEN\nPRINT AT X,Y + 1;\"⟦공백8⟧\"",
+            "replacement": "710 IF A(X + 1,Y + 2) = 10 THEN PRINT AT X,Y + 1;\"⟦공백8⟧\""
+          },
+          {
+            "match": "790 PRINT AT 23,0;\"HIGH SCORE =\n\";Z;TAB16;\"YOUR SCORE = \";S",
+            "replacement": "790 PRINT AT 23,0;\"HIGH SCORE = \";Z;TAB16;\"YOUR SCORE = \";S"
+          },
+          {
+            "match": "830 LET X = INT ( RND * 19 + 2\n)",
+            "replacement": "830 LET X = INT ( RND * 19 + 2)"
+          },
+          {
+            "match": "840 LET Y = INT ( RND * 27 + 2\n)",
+            "replacement": "840 LET Y = INT ( RND * 27 + 2)"
+          },
+          {
+            "match": "850 IF A(X,Y) = 1 OR A(X + 1,Y) =\n1 OR A(X,Y + 3) = 1 OR A(X +",
+            "replacement": "850 IF A(X,Y) = 1 OR A(X + 1,Y) = 1 OR A(X,Y + 3) = 1 OR A(X +"
+          },
+          {
+            "match": "850 IF A(X,Y) = 1 OR A(X + 1,Y) = 1 OR A(X,Y + 3) = 1 OR A(X +\n1,Y + 3) = 1 THEN GOTO 830",
+            "replacement": "850 IF A(X,Y) = 1 OR A(X + 1,Y) = 1 OR A(X,Y + 3) = 1 OR A(X + 1,Y + 3) = 1 THEN GOTO 830"
+          },
+          {
+            "match": "1010 LET A( INT ( RND * 19 + 2)\n, INT ( RND * 29 + 2)) = 2",
+            "replacement": "1010 LET A( INT ( RND * 19 + 2), INT ( RND * 29 + 2)) = 2"
+          },
+          {
+            "match": "1110 IF A(W + 1,Z + 1) = 10 THEN\nGOTO 1150",
+            "replacement": "1110 IF A(W + 1,Z + 1) = 10 THEN GOTO 1150"
+          },
+          {
+            "match": "1120 IF A(W + 1,Z + 1) = 4 THEN\nPRINT AT 12,0;\"IDIOT-YOU W",
+            "replacement": "1120 IF A(W + 1,Z + 1) = 4 THEN PRINT AT 12,0;\"IDIOT-YOU W"
+          },
+          {
+            "match": "1120 IF A(W + 1,Z + 1) = 4 THEN PRINT AT 12,0;\"IDIOT-YOU W\nALKED INTO THE DRAGON\"",
+            "replacement": "1120 IF A(W + 1,Z + 1) = 4 THEN PRINT AT 12,0;\"IDIOT-YOU WALKED INTO THE DRAGON\""
+          },
+          {
+            "match": "1130 PRINT AT 14,5;\"HE KILLED Y\nOU\"",
+            "replacement": "1130 PRINT AT 14,5;\"HE KILLED YOU\""
+          },
+          {
+            "match": "1150 PRINT AT 12,0;\"YOU FELL OV\nER THE CLIFF\"",
+            "replacement": "1150 PRINT AT 12,0;\"YOU FELL OVER THE CLIFF\""
+          },
+          {
+            "match": "1160 PRINT AT 10,0;\"HIGH SCORE\n\";ZZ;\" YOU GOT \";S; AT 16,5",
+            "replacement": "1160 PRINT AT 10,0;\"HIGH SCORE\";ZZ;\" YOU GOT \";S; AT 16,5"
+          },
+          {
+            "match": "1160 PRINT AT 10,0;\"HIGH SCORE\";ZZ;\" YOU GOT \";S; AT 16,5\n;\"YOU ARE DEAD\"",
+            "replacement": "1160 PRINT AT 10,0;\"HIGH SCORE\";ZZ;\" YOU GOT \";S; AT 16,5;\"YOU ARE DEAD\""
+          },
+          {
+            "match": "1170 IF S > = ZZ THEN PRINT AT\n18,1;\"        CHAMPION",
+            "replacement": "1170 IF S > = ZZ THEN PRINT AT 18,1;\"        CHAMPION"
+          },
+          {
+            "match": "1170 IF S > = ZZ THEN PRINT AT 18,1;\"        CHAMPION\n  \"",
+            "replacement": "1170 IF S > = ZZ THEN PRINT AT 18,1;\"        CHAMPION  \""
+          },
+          {
+            "match": "1180 IF S > = ZZ THEN LET ZZ =\nS",
+            "replacement": "1180 IF S > = ZZ THEN LET ZZ = S"
+          },
+          {
+            "match": "1190 PRINT AT 20,0;\"ANOTHER TRY\n? (Y/N)\"",
+            "replacement": "1190 PRINT AT 20,0;\"ANOTHER TRY? (Y/N)\""
+          },
+          {
+            "match": "1210 IF I$ < > \"N\" THEN GOTO 1\n200",
+            "replacement": "1210 IF I$ < > \"N\" THEN GOTO 1200"
+          }
+        ]
+      }
+    },
+    "0009": {
+      "program": {
+        "blocks": [
+          "listing-p57-left",
+          "listing-p57-right",
+          "listing-p58-left",
+          "listing-p58-right"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "180 READ I$: IF I$ = \"END\" THEN\n340",
+            "replacement": "180 READ I$: IF I$ = \"END\" THEN 340"
+          },
+          {
+            "match": "190 FOR A = 1 TO LEN (I$) - 1 STEP\n,2",
+            "replacement": "190 FOR A = 1 TO LEN (I$) - 1 STEP,2"
+          },
+          {
+            "match": "230 H = H - 48: IF H > 9 THEN H =\nH - 7",
+            "replacement": "230 H = H - 48: IF H > 9 THEN H = H - 7"
+          },
+          {
+            "match": "240 L = L - 48: IF L > 9 THEN L =\nL - 7",
+            "replacement": "240 L = L - 48: IF L > 9 THEN L = L - 7"
+          },
+          {
+            "match": "300 DATA \"252D2C2D2E35353F3F3F3\nF373535353525252525250500\"",
+            "replacement": "300 DATA \"252D2C2D2E35353F3F3F3F373535353525252525250500\""
+          },
+          {
+            "match": "310 DATA \"25253F3F24242C2D253C3'\nE2627372E2D3536363F3F2E2E00\"",
+            "replacement": "310 DATA \"25253F3F24242C2D253C3'E2627372E2D3536363F3F2E2E00\""
+          },
+          {
+            "match": "320 DATA \"1225253C3C37372E2E0500\n\"",
+            "replacement": "320 DATA \"1225253C3C37372E2E0500\""
+          },
+          {
+            "match": "350 PRINT \"HIT ANY KEY TO BEGIN.\n\"",
+            "replacement": "350 PRINT \"HIT ANY KEY TO BEGIN.\""
+          },
+          {
+            "match": "360 P = PEEK ( - 16384): IF P <\n128 GOTO 360",
+            "replacement": "360 P = PEEK ( - 16384): IF P < 128 GOTO 360"
+          },
+          {
+            "match": "450 FOR DX = (X - 1) * 6 TO (X -\n1) * 6 + 6",
+            "replacement": "450 FOR DX = (X - 1) * 6 TO (X - 1) * 6 + 6"
+          },
+          {
+            "match": "460 HPLOT DX,159 TO DX,159 - R *\n6",
+            "replacement": "460 HPLOT DX,159 TO DX,159 - R * 6"
+          },
+          {
+            "match": "480 FOR Y = 1 TO R:B(X,Y) = 5: NEXT\nY",
+            "replacement": "480 FOR Y = 1 TO R:B(X,Y) = 5: NEXT Y"
+          },
+          {
+            "match": "510 DRAW 3 AT (X - 1) * 6 + 3,15\n9 - (Y - 1) * 6 - 3",
+            "replacement": "510 DRAW 3 AT (X - 1) * 6 + 3,159 - (Y - 1) * 6 - 3"
+          },
+          {
+            "match": "560 DATA 9,8,7,5,4,3,2,0,0,1,2,\n3,4,3,3,4,5,6,5,4",
+            "replacement": "560 DATA 9,8,7,5,4,3,2,0,0,1,2,3,4,3,3,4,5,6,5,4"
+          },
+          {
+            "match": "570 DATA 4,5,6,5,4,3,3,4,3,2,1,\n0,0,2,3,4,5,7,8,9",
+            "replacement": "570 DATA 4,5,6,5,4,3,3,4,3,2,1,0,0,2,3,4,5,7,8,9"
+          },
+          {
+            "match": "590 VTAB 22: PRINT TAB( 33);: INVERSE :\nPRINT \"DIVE\";: NORMAL : PRINT \"",
+            "replacement": "590 VTAB 22: PRINT TAB( 33);: INVERSE : PRINT \"DIVE\";: NORMAL : PRINT \""
+          },
+          {
+            "match": "600 VTAB 23: PRINT TAB( 32);: INVERSE :\nPRINT \"BOMBER\";: NORMAL : PRINT \"\"",
+            "replacement": "600 VTAB 23: PRINT TAB( 32);: INVERSE : PRINT \"BOMBER\";: NORMAL : PRINT \"\""
+          },
+          {
+            "match": "620 IF SW = 1 THEN SW = - 1:F =\n230:T = 10: GOTO 640",
+            "replacement": "620 IF SW = 1 THEN SW = - 1:F = 230:T = 10: GOTO 640"
+          },
+          {
+            "match": "640 IF M1 = 5 AND SW = 1 THEN 62\n0",
+            "replacement": "640 IF M1 = 5 AND SW = 1 THEN 620"
+          },
+          {
+            "match": "650 IF M2 = 5 AND SW = - 1 THEN\n620",
+            "replacement": "650 IF M2 = 5 AND SW = - 1 THEN 620"
+          },
+          {
+            "match": "670 PRINT \"PLAYER #1\";: NORMAL :\nPRINT TAB( 11);\"SCORE:\";S1",
+            "replacement": "670 PRINT \"PLAYER #1\";: NORMAL : PRINT TAB( 11);\"SCORE:\";S1"
+          },
+          {
+            "match": "670 PRINT \"PLAYER #1\";: NORMAL : PRINT TAB( 11);\"SCORE:\";S1\n; TAB( 21);\"MISSES:\";M1",
+            "replacement": "670 PRINT \"PLAYER #1\";: NORMAL : PRINT TAB( 11);\"SCORE:\";S1; TAB( 21);\"MISSES:\";M1"
+          },
+          {
+            "match": "690 PRINT \"PLAYER #2\";: NORMAL :\nPRINT TAB( 11);\"SCORE:\";S2",
+            "replacement": "690 PRINT \"PLAYER #2\";: NORMAL : PRINT TAB( 11);\"SCORE:\";S2"
+          },
+          {
+            "match": "690 PRINT \"PLAYER #2\";: NORMAL : PRINT TAB( 11);\"SCORE:\";S2\n; TAB( 21);\"MISSES:\";M2",
+            "replacement": "690 PRINT \"PLAYER #2\";: NORMAL : PRINT TAB( 11);\"SCORE:\";S2; TAB( 21);\"MISSES:\";M2"
+          },
+          {
+            "match": "710 VTAB 21: PRINT \"COUNTDOWN:\";\nCD",
+            "replacement": "710 VTAB 21: PRINT \"COUNTDOWN:\";CD"
+          },
+          {
+            "match": "770 HCOLOR= 3: DRAW 1 AT IN - 4,\n10",
+            "replacement": "770 HCOLOR= 3: DRAW 1 AT IN - 4,10"
+          },
+          {
+            "match": "790 P = PEEK ( - 16384): IF P >\n128 THEN POKE - 16368,0: GOTO",
+            "replacement": "790 P = PEEK ( - 16384): IF P > 128 THEN POKE - 16368,0: GOTO"
+          },
+          {
+            "match": "790 P = PEEK ( - 16384): IF P > 128 THEN POKE - 16368,0: GOTO\n850",
+            "replacement": "790 P = PEEK ( - 16384): IF P > 128 THEN POKE - 16368,0: GOTO 850"
+          },
+          {
+            "match": "850 HCOLOR= 0: DRAW 1 AT IN - 4,\n10",
+            "replacement": "850 HCOLOR= 0: DRAW 1 AT IN - 4,10"
+          },
+          {
+            "match": "910 IF X < = 0 THEN X = 240: GOTO\n930",
+            "replacement": "910 IF X < = 0 THEN X = 240: GOTO 930"
+          },
+          {
+            "match": "980 IF B( INT (X / 6) + 1, INT (\n(159 - Y) / 6)) > 0 THEN 104",
+            "replacement": "980 IF B( INT (X / 6) + 1, INT ((159 - Y) / 6)) > 0 THEN 104"
+          },
+          {
+            "match": "980 IF B( INT (X / 6) + 1, INT ((159 - Y) / 6)) > 0 THEN 104\n0",
+            "replacement": "980 IF B( INT (X / 6) + 1, INT ((159 - Y) / 6)) > 0 THEN 1040"
+          },
+          {
+            "match": "1040 RX = INT (X / 6) + 1:RY = INT\n((159 - Y) / 6)",
+            "replacement": "1040 RX = INT (X / 6) + 1:RY = INT ((159 - Y) / 6)"
+          },
+          {
+            "match": "1060 FOR X = 1 TO 9:HX(X) = 0:HY\n(X) = 0: NEXT X",
+            "replacement": "1060 FOR X = 1 TO 9:HX(X) = 0:HY(X) = 0: NEXT X"
+          },
+          {
+            "match": "1080 FOR Y = - 1 TO 1: FOR X =\n- 1 TO 1",
+            "replacement": "1080 FOR Y = - 1 TO 1: FOR X = - 1 TO 1"
+          },
+          {
+            "match": "1090 IF RX + X < 1 OR RX + X > 4\n0 OR RY + Y < 1 OR RY + Y >",
+            "replacement": "1090 IF RX + X < 1 OR RX + X > 40 OR RY + Y < 1 OR RY + Y >"
+          },
+          {
+            "match": "1090 IF RX + X < 1 OR RX + X > 40 OR RY + Y < 1 OR RY + Y >\n10 THEN 1160",
+            "replacement": "1090 IF RX + X < 1 OR RX + X > 40 OR RY + Y < 1 OR RY + Y > 10 THEN 1160"
+          },
+          {
+            "match": "1100 IF B(RX + X,RY + Y) < > 1 THEN\n1160",
+            "replacement": "1100 IF B(RX + X,RY + Y) < > 1 THEN 1160"
+          },
+          {
+            "match": "1110 HX(HP) = RX + X:HY(HP) = RY +\nY",
+            "replacement": "1110 HX(HP) = RX + X:HY(HP) = RY + Y"
+          },
+          {
+            "match": "1130 IF SW = 1 THEN S1 = S1 + 1:\nGOTO 1150",
+            "replacement": "1130 IF SW = 1 THEN S1 = S1 + 1: GOTO 1150"
+          },
+          {
+            "match": "1210 DRAW 3 AT HX(FO) * 6 - 3,16\n2 - HY(FO) * 6",
+            "replacement": "1210 DRAW 3 AT HX(FO) * 6 - 3,162 - HY(FO) * 6"
+          },
+          {
+            "match": "1250 DRAW 3 AT HX(FO) * 6 - 3,16\n2 - HY(FO) * 6",
+            "replacement": "1250 DRAW 3 AT HX(FO) * 6 - 3,162 - HY(FO) * 6"
+          },
+          {
+            "match": "1330 IF B(S,Y) < > 1 THEN GOTO\n1420",
+            "replacement": "1330 IF B(S,Y) < > 1 THEN GOTO 1420"
+          },
+          {
+            "match": "1340 FOR C = Y - 1 TO 1 STEP -\n1",
+            "replacement": "1340 FOR C = Y - 1 TO 1 STEP - 1"
+          },
+          {
+            "match": "1390 B(S,C + 1) = B(S,Y):B(S,Y) =\n0",
+            "replacement": "1390 B(S,C + 1) = B(S,Y):B(S,Y) = 0"
+          },
+          {
+            "match": "1400 HCOLOR= 0: DRAW 3 AT S * 6 -\n3,162 - Y * 6",
+            "replacement": "1400 HCOLOR= 0: DRAW 3 AT S * 6 - 3,162 - Y * 6"
+          },
+          {
+            "match": "1410 HCOLOR= 3: DRAW 3 AT S * 6 -\n3,162 - (C + 1) * 6",
+            "replacement": "1410 HCOLOR= 3: DRAW 3 AT S * 6 - 3,162 - (C + 1) * 6"
+          },
+          {
+            "match": "1440 IF (S1 + S2) / HT = INT ((\nS1 + S2) / HT) THEN 1530",
+            "replacement": "1440 IF (S1 + S2) / HT = INT ((S1 + S2) / HT) THEN 1530"
+          },
+          {
+            "match": "1470 IF SW = - 1 THEN M2 = M2 +\n1",
+            "replacement": "1470 IF SW = - 1 THEN M2 = M2 + 1"
+          },
+          {
+            "match": "1490 VTAB 21: PRINT \"GAME OVER.\n\": FOR I = 1 TO 1000: NEXT",
+            "replacement": "1490 VTAB 21: PRINT \"GAME OVER.\": FOR I = 1 TO 1000: NEXT"
+          },
+          {
+            "match": "1490 VTAB 21: PRINT \"GAME OVER.\": FOR I = 1 TO 1000: NEXT\nI",
+            "replacement": "1490 VTAB 21: PRINT \"GAME OVER.\": FOR I = 1 TO 1000: NEXT I"
+          },
+          {
+            "match": "1510 PRINT \"DO YOU WANT TO PLAY\nAGAIN ? \"; GET A$",
+            "replacement": "1510 PRINT \"DO YOU WANT TO PLAY AGAIN ? \"; GET A$"
+          },
+          {
+            "match": "1525 VTAB 23: PRINT \"LOADING SHA\nPE TABLE        \"",
+            "replacement": "1525 VTAB 23: PRINT \"LOADING SHAPE TABLE        \""
+          },
+          {
+            "match": "1540 READ I$: IF I$ = \"END\" THEN\nCALL 54915: GOTO 400",
+            "replacement": "1540 READ I$: IF I$ = \"END\" THEN CALL 54915: GOTO 400"
+          },
+          {
+            "match": "1570 PRINT : PRINT \"INSTRUCTIONS\n;\"",
+            "replacement": "1570 PRINT : PRINT \"INSTRUCTIONS;\""
+          },
+          {
+            "match": "1580 PRINT \"YOU AND YOUR OPPONEN\nT ARE BOTH PRIVATES\"",
+            "replacement": "1580 PRINT \"YOU AND YOUR OPPONENT ARE BOTH PRIVATES\""
+          },
+          {
+            "match": "1590 PRINT \"IN THE KOREA ARMY: Y\nOUR MISSIONS ARE THE\";.",
+            "replacement": "1590 PRINT \"IN THE KOREA ARMY: YOUR MISSIONS ARE THE\";."
+          },
+          {
+            "match": "1600 PRINT \"SAME. TO CLEAR OUT\nA MOUNTAIN PASS TO\"",
+            "replacement": "1600 PRINT \"SAME. TO CLEAR OUT A MOUNTAIN PASS TO\""
+          },
+          {
+            "match": "1610 PRINT \"ALLOW YOUR TROOPS TO\nGET THROUGH AND\"",
+            "replacement": "1610 PRINT \"ALLOW YOUR TROOPS TO GET THROUGH AND\""
+          },
+          {
+            "match": "1620 PRINT \"DEFEAT THE ENEMY. Y\nOU ALTERNATELY DROP\"",
+            "replacement": "1620 PRINT \"DEFEAT THE ENEMY. YOU ALTERNATELY DROP\""
+          },
+          {
+            "match": "1630 PRINT \"BOMBS IN AN ATTEMPT\nTO CLEAR OUT AS MANY\";",
+            "replacement": "1630 PRINT \"BOMBS IN AN ATTEMPT TO CLEAR OUT AS MANY\";"
+          },
+          {
+            "match": "1640 PRINT \"ROCKS AS POSSIBLE.\nAS YOUR BOMB FLOATS\"",
+            "replacement": "1640 PRINT \"ROCKS AS POSSIBLE. AS YOUR BOMB FLOATS\""
+          },
+          {
+            "match": "1650 PRINT \"ACROSS THE SCREEN, H\nIT ANY KEY TO DROP IT\"",
+            "replacement": "1650 PRINT \"ACROSS THE SCREEN, HIT ANY KEY TO DROP IT\""
+          },
+          {
+            "match": "1660 PRINT \"NOTE: EACH PLAYER G\nETS TO MISS 5 TIMES.\";",
+            "replacement": "1660 PRINT \"NOTE: EACH PLAYER GETS TO MISS 5 TIMES.\";"
+          },
+          {
+            "match": "1670 PRINT \"YOU MISS IF EITHER Y\nOU FAIL TO DESTROY\"",
+            "replacement": "1670 PRINT \"YOU MISS IF EITHER YOU FAIL TO DESTROY\""
+          },
+          {
+            "match": "1680 PRINT \"ANY ROCKS OR YOU DO\nDROP YOUR BOMB AT\"",
+            "replacement": "1680 PRINT \"ANY ROCKS OR YOU DO DROP YOUR BOMB AT\""
+          },
+          {
+            "match": "1700 PRINT \"ANOTHER NOTE: THE B\nOMB 'WRAPS' AROUND\"",
+            "replacement": "1700 PRINT \"ANOTHER NOTE: THE BOMB 'WRAPS' AROUND\""
+          },
+          {
+            "match": "1710 PRINT \"THE SCREEN, TO ALLOW\nYOU TO HIT ROCKS\"",
+            "replacement": "1710 PRINT \"THE SCREEN, TO ALLOW YOU TO HIT ROCKS\""
+          },
+          {
+            "match": "1720 PRINT \"THAT WOULD OTHERWISE\nBE IMPOSSIBLE TO\"",
+            "replacement": "1720 PRINT \"THAT WOULD OTHERWISE BE IMPOSSIBLE TO\""
+          }
+        ]
+      }
+    },
     "0010": {
       "listing-p59": {
         "blocks": [
@@ -164,6 +730,268 @@
         ],
         "format": "bas",
         "joins": []
+      }
+    },
+    "0011": {
+      "program": {
+        "blocks": [
+          "listing-p61",
+          "listing-p62-left",
+          "listing-p62-right",
+          "listing-p63-left",
+          "listing-p63-right",
+          "listing-p64-left",
+          "listing-p64-right"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "10 DIM K(5,5,5),H(5,5,5),A(5,5),\nB(5,5),C(5,5),D(5,5)",
+            "replacement": "10 DIM K(5,5,5),H(5,5,5),A(5,5),B(5,5),C(5,5),D(5,5)"
+          },
+          {
+            "match": "140 INPUT \"INPUT NUMBER OF MIXES\n\";N",
+            "replacement": "140 INPUT \"INPUT NUMBER OF MIXES\";N"
+          },
+          {
+            "match": "1260 IF S$ < > \"1\" AND S$ < >\n\"2\" AND S$ < > \"3\" THEN 167",
+            "replacement": "1260 IF S$ < > \"1\" AND S$ < > \"2\" AND S$ < > \"3\" THEN 167"
+          },
+          {
+            "match": "1260 IF S$ < > \"1\" AND S$ < > \"2\" AND S$ < > \"3\" THEN 167\n0",
+            "replacement": "1260 IF S$ < > \"1\" AND S$ < > \"2\" AND S$ < > \"3\" THEN 1670"
+          },
+          {
+            "match": "1670 PRINT \"INVALID MOVE,TRY AGA\nIN\"",
+            "replacement": "1670 PRINT \"INVALID MOVE,TRY AGAIN\""
+          },
+          {
+            "match": "2190 X1 = 30:X2 = 27:X3 = 24:X4 =\n21",
+            "replacement": "2190 X1 = 30:X2 = 27:X3 = 24:X4 = 21"
+          },
+          {
+            "match": "2195 Y1 = 21:Y2 = 24:Y3 = 27:Y4 =\n30",
+            "replacement": "2195 Y1 = 21:Y2 = 24:Y3 = 27:Y4 = 30"
+          },
+          {
+            "match": "2310 PRINT \"  FRONT  RIGHT\n    DOWN(BOTTOM)\"",
+            "replacement": "2310 PRINT \"  FRONT  RIGHT    DOWN(BOTTOM)\""
+          },
+          {
+            "match": "2370 PLOT X1 - 3 * (J - 2),Y1 -\nI - 5 * (L - 2) - 3 * (J - 2",
+            "replacement": "2370 PLOT X1 - 3 * (J - 2),Y1 - I - 5 * (L - 2) - 3 * (J - 2"
+          },
+          {
+            "match": "2370 PLOT X1 - 3 * (J - 2),Y1 - I - 5 * (L - 2) - 3 * (J - 2\n)",
+            "replacement": "2370 PLOT X1 - 3 * (J - 2),Y1 - I - 5 * (L - 2) - 3 * (J - 2)"
+          },
+          {
+            "match": "2380 PLOT X2 - 3 * (J - 2),Y2 -\nI - 5 * (L - 2) - 3 * (J - 2",
+            "replacement": "2380 PLOT X2 - 3 * (J - 2),Y2 - I - 5 * (L - 2) - 3 * (J - 2"
+          },
+          {
+            "match": "2380 PLOT X2 - 3 * (J - 2),Y2 - I - 5 * (L - 2) - 3 * (J - 2\n)",
+            "replacement": "2380 PLOT X2 - 3 * (J - 2),Y2 - I - 5 * (L - 2) - 3 * (J - 2)"
+          },
+          {
+            "match": "2460 PLOT X1 + 3 * (I - 2),Y1 -\nJ - 5 * (L - 2) - 3 * (I - 2",
+            "replacement": "2460 PLOT X1 + 3 * (I - 2),Y1 - J - 5 * (L - 2) - 3 * (I - 2"
+          },
+          {
+            "match": "2460 PLOT X1 + 3 * (I - 2),Y1 - J - 5 * (L - 2) - 3 * (I - 2\n)",
+            "replacement": "2460 PLOT X1 + 3 * (I - 2),Y1 - J - 5 * (L - 2) - 3 * (I - 2)"
+          },
+          {
+            "match": "2470 PLOT X2 + 3 * (I - 2),Y2 -\nJ - 5 * (L - 2) - 3 * (I - 2",
+            "replacement": "2470 PLOT X2 + 3 * (I - 2),Y2 - J - 5 * (L - 2) - 3 * (I - 2"
+          },
+          {
+            "match": "2470 PLOT X2 + 3 * (I - 2),Y2 - J - 5 * (L - 2) - 3 * (I - 2\n)",
+            "replacement": "2470 PLOT X2 + 3 * (I - 2),Y2 - J - 5 * (L - 2) - 3 * (I - 2)"
+          },
+          {
+            "match": "2550 PLOT X1 + 3 * (4 - I),Y1 -\nJ - 5 * (L - 2) + 3 * (4 - I",
+            "replacement": "2550 PLOT X1 + 3 * (4 - I),Y1 - J - 5 * (L - 2) + 3 * (4 - I"
+          },
+          {
+            "match": "2550 PLOT X1 + 3 * (4 - I),Y1 - J - 5 * (L - 2) + 3 * (4 - I\n)",
+            "replacement": "2550 PLOT X1 + 3 * (4 - I),Y1 - J - 5 * (L - 2) + 3 * (4 - I)"
+          },
+          {
+            "match": "2560 PLOT X2 + 3 * (4 - I),Y2 -\nJ - 5 * (L - 2) + 3 * (4 - I",
+            "replacement": "2560 PLOT X2 + 3 * (4 - I),Y2 - J - 5 * (L - 2) + 3 * (4 - I"
+          },
+          {
+            "match": "2560 PLOT X2 + 3 * (4 - I),Y2 - J - 5 * (L - 2) + 3 * (4 - I\n)",
+            "replacement": "2560 PLOT X2 + 3 * (4 - I),Y2 - J - 5 * (L - 2) + 3 * (4 - I)"
+          },
+          {
+            "match": "2640 PLOT X1 - 3 * (4 - J),Y1 -\nI - 5 * (L - 2) + 3 * (4 - J",
+            "replacement": "2640 PLOT X1 - 3 * (4 - J),Y1 - I - 5 * (L - 2) + 3 * (4 - J"
+          },
+          {
+            "match": "2640 PLOT X1 - 3 * (4 - J),Y1 - I - 5 * (L - 2) + 3 * (4 - J\n)",
+            "replacement": "2640 PLOT X1 - 3 * (4 - J),Y1 - I - 5 * (L - 2) + 3 * (4 - J)"
+          },
+          {
+            "match": "2650 PLOT X2 - 3 * (4 - J),Y2 -\nI - 5 * (L - 2) + 3 * (4 - J",
+            "replacement": "2650 PLOT X2 - 3 * (4 - J),Y2 - I - 5 * (L - 2) + 3 * (4 - J"
+          },
+          {
+            "match": "2650 PLOT X2 - 3 * (4 - J),Y2 - I - 5 * (L - 2) + 3 * (4 - J\n)",
+            "replacement": "2650 PLOT X2 - 3 * (4 - J),Y2 - I - 5 * (L - 2) + 3 * (4 - J)"
+          },
+          {
+            "match": "2734 PLOT X1 + M1 - 3 * (J - 2),\nY1 - M2 - 3 * (I - 2)",
+            "replacement": "2734 PLOT X1 + M1 - 3 * (J - 2),Y1 - M2 - 3 * (I - 2)"
+          },
+          {
+            "match": "2740 PLOT X5 + M1 - 3 * (J - 2),\nY5 - M2 - 3 * (I - 2)",
+            "replacement": "2740 PLOT X5 + M1 - 3 * (J - 2),Y5 - M2 - 3 * (I - 2)"
+          },
+          {
+            "match": "2760 PLOT X2 + M1 - 3 * (J - 2),\nY2 - L - M2 - 3 * (I - 2)",
+            "replacement": "2760 PLOT X2 + M1 - 3 * (J - 2),Y2 - L - M2 - 3 * (I - 2)"
+          },
+          {
+            "match": "2770 PLOT X4 + M1 - 3 * (J - 2),\nY4 - L - M2 - 3 * (I - 2)",
+            "replacement": "2770 PLOT X4 + M1 - 3 * (J - 2),Y4 - L - M2 - 3 * (I - 2)"
+          },
+          {
+            "match": "2800 PLOT X3 + M1 - 3 * (J - 2),\nY3 - L - M2 - 3 * (I - 2)",
+            "replacement": "2800 PLOT X3 + M1 - 3 * (J - 2),Y3 - L - M2 - 3 * (I - 2)"
+          },
+          {
+            "match": "2884 PLOT X1 + M1 - 3 * (4 - J),\nY1 + M2 + M1",
+            "replacement": "2884 PLOT X1 + M1 - 3 * (4 - J),Y1 + M2 + M1"
+          },
+          {
+            "match": "2886 PLOT X5 + M1 - M2,Y5 + M2 +\nM1",
+            "replacement": "2886 PLOT X5 + M1 - M2,Y5 + M2 + M1"
+          },
+          {
+            "match": "2914 PLOT X2 + M1 - M2,Y2 + L +\nM2 + M1",
+            "replacement": "2914 PLOT X2 + M1 - M2,Y2 + L + M2 + M1"
+          },
+          {
+            "match": "2920 PLOT X4 + M1 - M2,Y4 + L +\nM2 + M1",
+            "replacement": "2920 PLOT X4 + M1 - M2,Y4 + L + M2 + M1"
+          },
+          {
+            "match": "2950 PLOT X3 + M1 - M2,Y3 + L +\nM2 + M1",
+            "replacement": "2950 PLOT X3 + M1 - M2,Y3 + L + M2 + M1"
+          },
+          {
+            "match": "2990 IF K(I,J,L) < > 1 THEN 301\n0",
+            "replacement": "2990 IF K(I,J,L) < > 1 THEN 3010"
+          },
+          {
+            "match": "3010 IF K(I,J,L) < > 15 THEN 30\n30",
+            "replacement": "3010 IF K(I,J,L) < > 15 THEN 3030"
+          },
+          {
+            "match": "3030 IF K(I,J,L) < > 4 THEN 306\n0",
+            "replacement": "3030 IF K(I,J,L) < > 4 THEN 3060"
+          },
+          {
+            "match": "3050 IF K(I,J,L) < > 9 THEN 307\n0",
+            "replacement": "3050 IF K(I,J,L) < > 9 THEN 3070"
+          },
+          {
+            "match": "3070 IF K(I,J,L) > < 2 THEN 309\n0",
+            "replacement": "3070 IF K(I,J,L) > < 2 THEN 3090"
+          }
+        ]
+      }
+    },
+    "0013": {
+      "program": {
+        "blocks": [
+          "listing-p71",
+          "listing-p72",
+          "listing-p73",
+          "listing-p74",
+          "listing-p75"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "160 DATA 90,30,87,37,85,36,82,42;78,44,73,44,72,46,74,48,73,52,65,51,61,47,58,4\n8",
+            "replacement": "160 DATA 90,30,87,37,85,36,82,42;78,44,73,44,72,46,74,48,73,52,65,51,61,47,58,48"
+          },
+          {
+            "match": "170 DATA 50,59,40,64,32,72,37,75,36,77,39,76,43,78,44,77,44,80,42,86,43,88,39,9\n5,36,95,38,97,41,97,40,99,44,99,44,101,45,102,49,100,52,101,56,101",
+            "replacement": "170 DATA 50,59,40,64,32,72,37,75,36,77,39,76,43,78,44,77,44,80,42,86,43,88,39,95,36,95,38,97,41,97,40,99,44,99,44,101,45,102,49,100,52,101,56,101"
+          },
+          {
+            "match": "190 DATA 56,128,57,130,55,134,54,134,55,137,53,138,54,140,54,142,56,146,59,144,\n61,145,63,143,66,144,67,143,66,140,69,140,69,142,72,143,72,141,71,139,",
+            "replacement": "190 DATA 56,128,57,130,55,134,54,134,55,137,53,138,54,140,54,142,56,146,59,144,61,145,63,143,66,144,67,143,66,140,69,140,69,142,72,143,72,141,71,139,"
+          },
+          {
+            "match": "210 DATA 78,93,76,87,67,81,66,79,68,80,68,76,70,73,75,70,82,65,86,61,90,60,89,5\n7,91,53,89,50,92,45,98,38,97,36,95,34,95,32,93,30,90,30",
+            "replacement": "210 DATA 78,93,76,87,67,81,66,79,68,80,68,76,70,73,75,70,82,65,86,61,90,60,89,57,91,53,89,50,92,45,98,38,97,36,95,34,95,32,93,30,90,30"
+          },
+          {
+            "match": "220 DATA 900,60,155,59,155,55,156,54,158,56,160,58,159,60,159,62,158,64,157,62,\n155,60,155,999",
+            "replacement": "220 DATA 900,60,155,59,155,55,156,54,158,56,160,58,159,60,159,62,158,64,157,62,155,60,155,999"
+          },
+          {
+            "match": "240 DATA 900,68,51,62,60,61,59,61,61,60,61,63,71,61,75,61,77,60,77,60,86,62,85,\n63,82,64,87,67,84,68,85,69,83",
+            "replacement": "240 DATA 900,68,51,62,60,61,59,61,61,60,61,63,71,61,75,61,77,60,77,60,86,62,85,63,82,64,87,67,84,68,85,69,83"
+          },
+          {
+            "match": "280 DATA 900,60,86,58,93,60,97,67,100,70,103,71,108,73,107,79,108,81,109,84,107\n,86,108,88,108",
+            "replacement": "280 DATA 900,60,86,58,93,60,97,67,100,70,103,71,108,73,107,79,108,81,109,84,107,86,108,88,108"
+          },
+          {
+            "match": "300 DATA 900,62,111,62,112,67,118,66,122,68,122,72,120,72,116,71,115,71,114,73,\n113,78,110,79,108",
+            "replacement": "300 DATA 900,62,111,62,112,67,118,66,122,68,122,72,120,72,116,71,115,71,114,73,113,78,110,79,108"
+          },
+          {
+            "match": "340 DATA 900,72,120,73,123,75,123,77,125,78,125,80,128,82,128,84,127,86,127,89,\n128,999",
+            "replacement": "340 DATA 900,72,120,73,123,75,123,77,125,78,125,80,128,82,128,84,127,86,127,89,128,999"
+          },
+          {
+            "match": "620 DATA 50,65,50,80,50,95,62,105,60,115,63,127,63,140,87,50,70,65,72,94,70,112\n,80,120,80,130,58,157",
+            "replacement": "620 DATA 50,65,50,80,50,95,62,105,60,115,63,127,63,140,87,50,70,65,72,94,70,112,80,120,80,130,58,157"
+          },
+          {
+            "match": "930 DATA\"평안북도\",\"평안남도\",\"황해도\",\"경기도\",\"충청남도\",\"전라북도\",\"전라남도\",\"함경북도\"\n,\"함경남도\"",
+            "replacement": "930 DATA\"평안북도\",\"평안남도\",\"황해도\",\"경기도\",\"충청남도\",\"전라북도\",\"전라남도\",\"함경북도\",\"함경남도\""
+          },
+          {
+            "match": "990 IFY$=B$(X) THEN GOSUB\"RIGHT\":IF I$=\"1\"ORI$=\"2\"THENA$=Y$:GOSUB350ELSEELSEGOS\nUB\"WRONG\"",
+            "replacement": "990 IFY$=B$(X) THEN GOSUB\"RIGHT\":IF I$=\"1\"ORI$=\"2\"THENA$=Y$:GOSUB350ELSEELSEGOSUB\"WRONG\""
+          },
+          {
+            "match": "1110 CLS:LOCATE12,2:PRINT\"점수\":LOCATE10,6:PRINT\"맞은답\";R:LOCATE10,8:PRINT\"틀린답\n;\";W",
+            "replacement": "1110 CLS:LOCATE12,2:PRINT\"점수\":LOCATE10,6:PRINT\"맞은답\";R:LOCATE10,8:PRINT\"틀린답;\";W"
+          },
+          {
+            "match": "1240 CIRCLE(72,43),1,120,1,0,360:CIRCLE(72,86),1,120,1,0,360:CIRCLE(76,93),1,12\n0,1,0,360:CIRCLE(80,98),1,120,1,0,360",
+            "replacement": "1240 CIRCLE(72,43),1,120,1,0,360:CIRCLE(72,86),1,120,1,0,360:CIRCLE(76,93),1,120,1,0,360:CIRCLE(80,98),1,120,1,0,360"
+          },
+          {
+            "match": "1250 CIRCLE(83,107),1,120,1,0,360:CIRCLE(61,68),1,120,1,0,360:CIRCLE(54,73),1,1\n20,1,0,360",
+            "replacement": "1250 CIRCLE(83,107),1,120,1,0,360:CIRCLE(61,68),1,120,1,0,360:CIRCLE(54,73),1,120,1,0,360"
+          },
+          {
+            "match": "1260 CIRCLE(70,114),1,120,1,0,360:CIRCLE(71,133),1,120,1,0,360:CIRCLE(59,158),1\n,120,1,0,360",
+            "replacement": "1260 CIRCLE(70,114),1,120,1,0,360:CIRCLE(71,133),1,120,1,0,360:CIRCLE(59,158),1,120,1,0,360"
+          },
+          {
+            "match": "1690 PLAY\"V10:V10\":PLAY\"O4A7F5C5F6G3A5F5#A5A5G5F5C3R5:O3F5C5-A5-F5-A5C5F5-A5-#A\n5C5C5-G5C5-#A-A-F\"",
+            "replacement": "1690 PLAY\"V10:V10\":PLAY\"O4A7F5C5F6G3A5F5#A5A5G5F5C3R5:O3F5C5-A5-F5-A5C5F5-A5-#A5C5C5-G5C5-#A-A-F\""
+          },
+          {
+            "match": "1820 PLAY\"O4+D6D3+C5A5#A5A5G5F5G5#A5A5G5F8R3:O3-#A5D3E3F5-F5-#A5C5#C5D5-#A5-G5C\n5-C5F5C5F5R3\"",
+            "replacement": "1820 PLAY\"O4+D6D3+C5A5#A5A5G5F5G5#A5A5G5F8R3:O3-#A5D3E3F5-F5-#A5C5#C5D5-#A5-G5C5-C5F5C5F5R3\""
+          },
+          {
+            "match": "1910 PLAY \"V10:V10\":PLAY \"O4C4C1F3G3A5G3F3+C4+D1+C3A3G6:O3F3R3C3R3F3R3C3R3F3R3F\n3R3C5R3\"",
+            "replacement": "1910 PLAY \"V10:V10\":PLAY \"O4C4C1F3G3A5G3F3+C4+D1+C3A3G6:O3F3R3C3R3F3R3C3R3F3R3F3R3C5R3\""
+          }
+        ]
       }
     },
     "0015": {
@@ -338,6 +1166,137 @@
         "joins": []
       }
     },
+    "0018": {
+      "calendar": {
+        "blocks": [
+          "main-10-80",
+          "main-90-160",
+          "main-170-260",
+          "main-270-360",
+          "main-370-460",
+          "main-470-720"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "280 FOR I=1 TO 42: C(I)=0: FOR J=1 TO NB: NL$(I,J)=\"\":\n    NEXT J: NEXT I",
+            "replacement": "280 FOR I=1 TO 42: C(I)=0: FOR J=1 TO NB: NL$(I,J)=\"\": NEXT J: NEXT I"
+          },
+          {
+            "match": "340 IF (Y MOD 4=0 AND Y MOD 100<>0) OR Y MOD 400=0\n    THEN LP=1 ELSE LP=0",
+            "replacement": "340 IF (Y MOD 4=0 AND Y MOD 100<>0) OR Y MOD 400=0 THEN LP=1 ELSE LP=0"
+          },
+          {
+            "match": "370 PRINT \"TO ANNOTATE A DATE, TYPE IN THE DATE ( 1 -\"\n    LD \");\"",
+            "replacement": "370 PRINT \"TO ANNOTATE A DATE, TYPE IN THE DATE ( 1 -\" LD \");\""
+          },
+          {
+            "match": "400 PRINT \"ENTER UP TO\" NB \"LINES. MAXIMUM LINE LENGTH\n    IS\" CW-1",
+            "replacement": "400 PRINT \"ENTER UP TO\" NB \"LINES. MAXIMUM LINE LENGTH IS\" CW-1"
+          }
+        ]
+      },
+      "variant-mod": {
+        "blocks": [
+          "variant-mod"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "variant-note": {
+        "blocks": [
+          "variant-note"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "variant-print": {
+        "blocks": [
+          "variant-print"
+        ],
+        "format": "bas",
+        "joins": []
+      }
+    },
+    "0019": {
+      "graphs": {
+        "blocks": [
+          "listing-p103",
+          "listing-p104"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "59/180:IFPEEK(514)=40THENF=32:\nFG=1",
+            "replacement": "59/180:IFPEEK(514)=40THENF=32:FG=1"
+          },
+          {
+            "match": "NKEY$:IFA$=\"\"THENNEXT:GOTO16EL\nSEI=5:NEXT:IFA$=CHR$(115-F)THEN4900ELSEIFA$>\"@\"ANDA$<CHR$(123)THENA$=CHR$(ASC(A$",
+            "replacement": "NKEY$:IFA$=\"\"THENNEXT:GOTO16ELSEI=5:NEXT:IFA$=CHR$(115-F)THEN4900ELSEIFA$>\"@\"ANDA$<CHR$(123)THENA$=CHR$(ASC(A$"
+          },
+          {
+            "match": "A$<CHR$(123)THENA$=CHR$(ASC(A$\n)-F):RETURNELSERETURN",
+            "replacement": "A$<CHR$(123)THENA$=CHR$(ASC(A$)-F):RETURNELSERETURN"
+          },
+          {
+            "match": "TIONS\":PRINT@325,\"TYPE:     PO\n FOR POLAR COORDINATES\":PRINT@463,\"PA     FOR PARAMETRIC EQUATIONS\":PRINT@655,",
+            "replacement": "TIONS\":PRINT@325,\"TYPE:     PO FOR POLAR COORDINATES\":PRINT@463,\"PA     FOR PARAMETRIC EQUATIONS\":PRINT@655,"
+          },
+          {
+            "match": "RAMETRIC EQUATIONS\":PRINT@655,\n\"ENTER SELECTION:  \";",
+            "replacement": "RAMETRIC EQUATIONS\":PRINT@655,\"ENTER SELECTION:  \";"
+          },
+          {
+            "match": "=\"A\"THENPRINT@P,\"ARAMETRIC\";:P\n=P+9ELSE25",
+            "replacement": "=\"A\"THENPRINT@P,\"ARAMETRIC\";:P=P+9ELSE25"
+          },
+          {
+            "match": "HENPRINT@P,A$;:P=P+1:C$=A$ELSE\n55",
+            "replacement": "HENPRINT@P,A$;:P=P+1:C$=A$ELSE55"
+          },
+          {
+            "match": "ARIABLE T: \"ELSEPRINT@448,\"ENT\nER THE RANGE FOR THETA AS MEASURED COUNTERCLOCKWISE",
+            "replacement": "ARIABLE T: \"ELSEPRINT@448,\"ENTER THE RANGE FOR THETA AS MEASURED COUNTERCLOCKWISE"
+          },
+          {
+            "match": "A AS MEASURED COUNTERCLOCKWISE\nFROM THE X-AXIS:\"",
+            "replacement": "A AS MEASURED COUNTERCLOCKWISE FROM THE X-AXIS:\""
+          },
+          {
+            "match": "EIFA$=CHR$(8)ANDLEN(IN$)>0THEN\nIN$=LEFT$(IN$,LEN(IN$)-1):P=P-1:PRINT@P,\"  \";:GOTO71ELSEIFA$<\".\"ORA$>\"9\"ORA$=\"/\"",
+            "replacement": "EIFA$=CHR$(8)ANDLEN(IN$)>0THENIN$=LEFT$(IN$,LEN(IN$)-1):P=P-1:PRINT@P,\"  \";:GOTO71ELSEIFA$<\".\"ORA$>\"9\"ORA$=\"/\""
+          },
+          {
+            "match": "71ELSEIFA$<\".\"ORA$>\"9\"ORA$=\"/\"\nTHEN71ELSEIN$=IN$+A$:PRINT@P,A$;:P=P+1:GOTO71",
+            "replacement": "71ELSEIFA$<\".\"ORA$>\"9\"ORA$=\"/\"THEN71ELSEIN$=IN$+A$:PRINT@P,A$;:P=P+1:GOTO71"
+          },
+          {
+            "match": "ETA?\"ELSEPRINT@717,\"STEP VALUE\nFOR T?\"",
+            "replacement": "ETA?\"ELSEPRINT@717,\"STEP VALUE FOR T?\""
+          },
+          {
+            "match": "SUB6000:X(NS)=X:Y(NS)=Y:NEXTIE\nLSEGOSUB5000:X(NS)=R*COS(T):Y(NS)=R*SIN(T):NEXTI",
+            "replacement": "SUB6000:X(NS)=X:Y(NS)=Y:NEXTIELSEGOSUB5000:X(NS)=R*COS(T):Y(NS)=R*SIN(T):NEXTI"
+          },
+          {
+            "match": "ENQ=ABS(SX)/DX*(NX-1):FORI=0TO\nNY-1:SET(Q,I):SET(Q+1,I):NEXTI",
+            "replacement": "ENQ=ABS(SX)/DX*(NX-1):FORI=0TONY-1:SET(Q,I):SET(Q+1,I):NEXTI"
+          },
+          {
+            "match": "ENFORI=0TONX-1:SET(I,ABS(BY)/D\nY*(NY-1)):NEXTI",
+            "replacement": "ENFORI=0TONX-1:SET(I,ABS(BY)/DY*(NY-1)):NEXTI"
+          },
+          {
+            "match": "    REDRAW THE GRAPH\":PRINTTAB\n(4)\"B     BEGIN AGAIN",
+            "replacement": "    REDRAW THE GRAPH\":PRINTTAB(4)\"B     BEGIN AGAIN"
+          },
+          {
+            "match": ":PRINT@448,\"X-MIN   \"SX;:PRINT\n@550,\"X-MAX   \"BX;:GOTO500",
+            "replacement": ":PRINT@448,\"X-MIN   \"SX;:PRINT@550,\"X-MAX   \"BX;:GOTO500"
+          }
+        ]
+      }
+    },
     "0025": {
       "syntax-example": {
         "blocks": [
@@ -359,6 +1318,21 @@
         ],
         "format": "bas",
         "joins": []
+      }
+    },
+    "0029": {
+      "program": {
+        "blocks": [
+          "listing-1",
+          "listing-2"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "700 LOCATE0,21:INPUT\"Input mode(d,) or Add.(S,E) or Cont. or Mon(m,) \";SA$,EA$:G\nOTO720",
+            "replacement": "700 LOCATE0,21:INPUT\"Input mode(d,) or Add.(S,E) or Cont. or Mon(m,) \";SA$,EA$:GOTO720"
+          }
+        ]
       }
     },
     "0030": {

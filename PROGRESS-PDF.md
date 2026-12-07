@@ -1,5 +1,21 @@
 # PDF restoration progress
 
+## February 1984 logical listings · games and mathematics
+
+Ten further articles bring coverage to 19 of 25 articles and 74
+exports. The pass records 206 additional joins. 우주전쟁 spans pages
+32–35. Its character definition splits both CHR$ and a hexadecimal
+constant. In 독도는 우리땅, the coordinate pairs in DATA continue across
+the first page transition. In 타임머신 the three sets of replacement
+lines have separate exports alongside the calendar program.
+
+Two kinds of display text remain Uncertain. In 루빅의 큐브 (0011),
+line 2300 places BACK below UP(TOP) with unresolved spacing. In the
+graph program (0019), lines 35, 45, 560, 4900 and the error handlers
+from 7000 use aligned or blank display rows inside strings. The reader
+preserves those breaks wherever the intended spacing is unclear.
+Six articles still await review.
+
 ## February 1984 logical listings · first pass
 
 The first pass covers 61 exports across nine of the 25 articles with
