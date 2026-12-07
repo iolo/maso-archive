@@ -227,3 +227,12 @@ the same 7,654 exports added 18,688 Keep boundaries in 1,166 BASIC
 exports across 38 paper witnesses. This records the boundary between
 exported statements; a wrap inside either statement needs its own
 source evidence.
+
+The numbered BASIC check also recognizes display, graphics, sound,
+file and control statements found in the exports, including LOCATE,
+VTAB, PLAY, READ and RETURN. A numbered apostrophe comment or question
+mark print statement can start a row, as can GOTO or GOSUB immediately
+followed by a target number. Against the same 7,654 exports, these
+forms established 21,301 additional Keep boundaries in 1,186 BASIC
+exports across 38 paper witnesses. Numeric-only fragments still end
+a span.
