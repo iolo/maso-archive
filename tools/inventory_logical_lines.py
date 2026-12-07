@@ -411,6 +411,19 @@ def indexed_basic_inventory(folder):
                         kind = 'matching-labels-with-reviewed-blanks'
                     else:
                         kept_blanks = []
+                source_range = None
+                if mismatch and 'block' in spec and 'rows' in spec:
+                    first, last = spec['rows']
+                    physical = [r for r in corrections.get('listing_line_index', [])
+                                if r.get('block_id') == spec['block'] and r.get('listing_id') == group]
+                    if [r.get('physical_line') for r in physical] == list(range(1, len(physical) + 1)):
+                        part = physical[first - 1:last]
+                        blocks = read(archive.with_name('article.json'))['blocks']
+                        source = next(b['text'] for b in blocks if b['id'] == spec['block'])
+                        if (1 <= first <= last <= len(physical) and lines == source.splitlines()[first - 1:last]
+                                and actual == [r.get('printed_line') for r in part]):
+                            kind = 'matching-indexed-section'
+                            source_range = [first, last]
                 retained = []
                 if kind == 'label-difference' and index == 'logical_listing_line_index' and isinstance(boundaries, dict):
                     retained = reviewed_basic_breaks(archive, corrections, rows, boundaries, lines, actual)
@@ -420,7 +433,7 @@ def indexed_basic_inventory(folder):
                            archive=str(archive.with_name('corrections.json').relative_to(ROOT)),
                            export=str(path.relative_to(ROOT)), indexed_rows=len(expected),
                            export_rows=len(actual), first_different_row=mismatch,
-                           kind=kind, reviewed_blank_rows=kept_blanks, reviewed_continuations=retained)
+                           kind=kind, source_row_range=source_range, reviewed_blank_rows=kept_blanks, reviewed_continuations=retained)
 
 
 if __name__ == '__main__':

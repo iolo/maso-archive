@@ -5430,3 +5430,10 @@ retained break and the following fragment against the archived download
 bytes. The MSX lander continuation starting with 1, for example, belongs
 to line 4200. Its unresolved separator remains in the catalog. Fifteen
 indexed comparisons still differ after accounting for these decisions.
+
+June 1984 article 0018, page 116. The list4-1 block contains two
+seven-line examples, each numbered 10 through 70. The first ends with
+GOTO 30. The next starts a graphics example with SCREEN 4,4,4. Both
+exports match their respective archived rows exactly, including the
+labels. The indexed audit now verifies cataloged row ranges against
+the block text and the physical line index.
