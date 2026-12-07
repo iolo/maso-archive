@@ -7942,3 +7942,9 @@ CommStat. to cbInQue in the WM_TIMER handler. The same assignment
 uses the complete member expression in its condition, and the preceding
 empty-queue check repeats it. Verified all March reader listings against
 the previous export with only this newline removed.
+
+March 1995 article 0034, TurtleGraphics skeleton. Joined the arguments
+to setlinestyle in thick(). The left column of archived page 354 ends
+the long row at the function name. Its three arguments and the closing
+bracket of the short inline method occupy the continuation row. Checked
+the full March reader export with just this join applied.
