@@ -1523,7 +1523,14 @@
           "a-prototype-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "· SOCKET accept(SOCKET s, struct sockaddr FAR * addr,\n    int FAR * addrlen);\n· int bind(SOCKET s, const struct sockaddr FAR * name,\n    int namelen);\n· int closesocket(SOCKET s);\n· int connect(SOCKET s, const struct sockaddr FAR * name,\n    int namelen);\n· struct hostent FAR *gethostbyaddr(const char FAR * addr,\n    int len, int type);\n· struct hostent FAR *gethostbyname(const char FAR * name);\n· int gethostname(char FAR * name, int namelen);\n· int getpeername(SOCKET s, struct sockaddr FAR * name,\n    int FAR * namelen);\n· struct protoent FAR *getprotobyname(const char FAR * name);\n· struct protoent FAR *getprotobynumber(int number);\n· struct servent FAR *getservbyname(const char FAR * name,\n    const char FAR * proto);\n· struct servent FAR *getservbyport(int port,\n    const char FAR * proto);\n· int getsockname(SOCKET s, struct sockaddr FAR * name,\n    int FAR * namelen);\n· int getsockopt(SOCKET s, int level, int optname,\n    char FAR *optval, int FAR * optlen);\n· u_long htonl(u_long hostlong);\n· u_short htons(u_short hostshort);\n· unsigned long inet_addr(const char FAR * cp);\n· char FAR *inet_ntoa(struct in_addr in);\n· int ioctlsocket(SOCKET s, long cmd, u_long FAR * argp);\n· int listen(SOCKET s, int backlog);\n· u_long ntohl(u_long netlong);\n· u_short ntohs(u_short netshort);\n· int recv(SOCKET s, char FAR * buf, int len, int flags);\n· int recvfrom(SOCKET s, char FAR * buf, int len, int flags,\n    struct sockaddr FAR * from, int fromlen);\n· int select(int nfds, fd_set FAR * readfds, fd_set FAR *writefds,\n    fd_set FAR * exceptfds, const struct timeval FAR * timeout);\n· int send(SOCKET s, const char FAR * buf, int len, int flags);\n· int sendto(SOCKET s, const char FAR * buf, int len, int flags,\n    const struct sockaddr FAR * to, int tolen);\n· int setsockopt(SOCKET s, int level, int optname,\n    char FAR * optval, int FAR optlen);\n· int shutdown(SOCKET s, int how);\n· SOCKET socket(int af, int type, int protocol);\n· int WSACleanup(void);\n· int WSAGetLastError(void);\n· void WSASetLastError(int iError);\n· int WSAStartup(WORD wVersionRequested,\n    LPWSADATA lpWSAData);",
+            "reason": "Each bullet starts a new prototype. Where parameters continue after a comma, the following row uses the same hanging indent and ends the prototype with a semicolon."
+          }
+        ]
       },
       "a-server-code": {
         "blocks": [
@@ -1536,6 +1543,16 @@
             "decision": "Keep",
             "match": "if (bind(sid, (LPSOCKADDR)&srv_ad, sizeof(srv_ad))\n    == SOCKET_ERROR) [",
             "reason": "The stream and datagram examples consistently place the error comparison on an indented row after bind."
+          },
+          {
+            "decision": "Keep",
+            "match": "#define SERV_PORT 5000;\n    /* 클라이언트 요청을 받을 포트 번호 */\nSOCKET sid, newsid;\nstruct sockaddr_in srv_ad, cli_ad;\n\nsid = socket(AF_INET, SOCK_STREAM, 0);\nif (sid == INVALID_SOCKET) [\n    /* 에러 처리 */\n]\nsrv_ad.sin_family = AF_INET;\nsrv_ad.sin_addr.s_addr = htonl(INADDR_ANY);\nsrv_ad.sin_port = htons(SERV_PORT);\nif (bind(sid, (LPSOCKADDR)&srv_ad, sizeof(srv_ad))",
+            "reason": "The declarations, address assignments, listen and accept calls have distinct rows. The bind comparison and the indented comments identify the error-test layout."
+          },
+          {
+            "decision": "Keep",
+            "match": "    == SOCKET_ERROR) [\n    /* 에러 처리 */\n]\nif (listen(sid, 1) == SOCKET_ERROR) [\n    /* 에러 처리 */\n]\nnewsid = accept(sid, (LPSOCKADDR)&cli_ad, &cli_len);\nif (newsid == INVALID_SOCKET) [\n    /* 에러 처리 */\n]",
+            "reason": "The declarations, address assignments, listen and accept calls have distinct rows. The bind comparison and the indented comments identify the error-test layout."
           }
         ]
       },
@@ -1550,6 +1567,16 @@
             "decision": "Keep",
             "match": "if (bind(sid, (LPSOCKADDR)&cli_ad, sizeof(cli_ad))\n    == SOCKET_ERROR) [",
             "reason": "The stream and datagram examples consistently place the error comparison on an indented row after bind."
+          },
+          {
+            "decision": "Keep",
+            "match": "#define SERV_ADDR \"147.46.15.103\"; /* 서버 주소 */\n#define SERV_PORT 5000;           /* 서버 포트 */\nSOCKET sid;\nstruct sockaddr_in srv_ad, cli_ad;\n\nsid = socket(AF_INET, SOCK_STREAM, 0);\nif (sid == INVALID_SOCKET) [\n    /* 에러 처리 */\n]\ncli_ad.sin_family = AF_INET;\ncli_ad.sin_addr.s_addr = htonl(INADDR_ANY);\ncli_ad.sin_port = 0;\nif (bind(sid, (LPSOCKADDR)&cli_ad, sizeof(cli_ad))",
+            "reason": "The client and server address assignments form separate groups. Both bind and connect continue with the same indented error comparison before their error blocks."
+          },
+          {
+            "decision": "Keep",
+            "match": "    == SOCKET_ERROR) [\n    /* 에러 처리 */\n]\nsrv_ad.sin_family = AF_INET;\nsrv_ad.sin_addr.s_addr = inet_addr(SERV_ADDR);\nsrv_ad.sin_port = htons(SERV_PORT);\nif (connect(sid, (LPSOCKADDR)&cli_ad, sizeof(cli_ad))\n    == SOCKET_ERROR) [\n    /* 에러 처리 */\n]",
+            "reason": "The client and server address assignments form separate groups. Both bind and connect continue with the same indented error comparison before their error blocks."
           }
         ]
       },
@@ -1686,6 +1713,16 @@
             "decision": "Keep",
             "match": "if (bind(sid, (LPSOCKADDR)&srv_ad, sizeof(srv_ad))\n    == SOCKET_ERROR) [",
             "reason": "The stream and datagram examples consistently place the error comparison on an indented row after bind."
+          },
+          {
+            "decision": "Keep",
+            "match": "#define SERV_PORT 5000\nSOCKET sid;\nstruct sockaddr_in srv_ad;\n\nsid = socket(AF_INET, SOCK_DGRAM, 0);\nif (sid == INVALID_SOCKET) [\n    /* 에러 처리 */\n]\nsrv_ad.sin_family = AF_INET;\nsrv_ad.sin_addr.s_addr = htonl(INADDR_ANY);\nsrv_ad.sin_port = htons(SERV_PORT);\nif (bind(sid, (LPSOCKADDR)&srv_ad, sizeof(srv_ad))",
+            "reason": "The datagram server repeats the stream example’s socket test, three address assignments and bind test. Its error comments each occupy their own row."
+          },
+          {
+            "decision": "Keep",
+            "match": "    == SOCKET_ERROR) [\n    /* 에러 처리 */\n]",
+            "reason": "The datagram server repeats the stream example’s socket test, three address assignments and bind test. Its error comments each occupy their own row."
           }
         ]
       },
@@ -1733,6 +1770,16 @@
             "decision": "Keep",
             "match": "if (bind(sid, (LPSOCKADDR)&cli_ad, sizeof(cli_ad))\n    == SOCKET_ERROR) [",
             "reason": "The stream and datagram examples consistently place the error comparison on an indented row after bind."
+          },
+          {
+            "decision": "Keep",
+            "match": "#define SERV_ADDR \"147.46.15.103\"\n#define SERV_PORT 5000\nSOCKET sid;\nstruct sockaddr_in srv_ad, cli_ad;\n\nsid = socket(AF_INET, SOCK_DGRAM, 0);\nif (sid == INVALID_SOCKET) [\n    /* 에러 처리 */\n]\ncli_ad.sin_family = AF_INET;\ncli_ad.sin_addr.s_addr = htonl(INADDR_ANY);\ncli_ad.sin_port = 0;\nif (bind(sid, (LPSOCKADDR)&cli_ad, sizeof(cli_ad))",
+            "reason": "The client initializes its local address before bind. The standalone comment introduces the optional server address setup and connect test. Both tests indent their comparison on the next row."
+          },
+          {
+            "decision": "Keep",
+            "match": "    == SOCKET_ERROR) [\n    /* 에러 처리 */\n]\n/* 이 이하의 코드는 옵션임 */\nsrv_ad.sin_family = AF_INET;\nsrv_ad.sin_addr.s_addr = inet_addr(SERV_ADDR);\nsrv_ad.sin_port = htons(SERV_PORT);\nif (connect(sid, (LPSOCKADDR)&srv_ad, sizeof(srv_ad))\n    == SOCKET_ERROR) [\n    /* 에러 처리 */\n]",
+            "reason": "The client initializes its local address before bind. The standalone comment introduces the optional server address setup and connect test. Both tests indent their comparison on the next row."
           }
         ]
       },
@@ -1780,6 +1827,21 @@
             "decision": "Keep",
             "match": "n = sendto(sid, buffer, n, 0,\n    (PSOCKADDR)&remote_ad, remote_len);",
             "reason": "The destination address and length occupy the same continuation position as in recvfrom."
+          },
+          {
+            "decision": "Keep",
+            "match": "char buffer[BUFSIZE];\nsockaddr_in remote_ad;\nint remote_len;\n\nn = recvfrom(sid, buffer, sizeof(buffer), 0,",
+            "reason": "The declarations precede the receive and send operations. Their address arguments use matching hanging indents, and each error test encloses its own comment."
+          },
+          {
+            "decision": "Keep",
+            "match": "    (PSOCKADDR)&remote_ad, &remote_len);\nif (n == SOCKET_ERROR) [\n    /* 에러 처리 */\n]\nn = sendto(sid, buffer, n, 0,",
+            "reason": "The declarations precede the receive and send operations. Their address arguments use matching hanging indents, and each error test encloses its own comment."
+          },
+          {
+            "decision": "Keep",
+            "match": "    (PSOCKADDR)&remote_ad, remote_len);\nif (n == SOCKET_ERROR) [\n    /* 에러 처리 */\n    ]",
+            "reason": "The declarations precede the receive and send operations. Their address arguments use matching hanging indents, and each error test encloses its own comment."
           }
         ]
       },

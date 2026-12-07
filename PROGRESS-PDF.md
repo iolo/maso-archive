@@ -8487,3 +8487,10 @@ the corresponding row. The send and receive examples repeat the same
 statement layout. Completed the WSADATA review around the previously
 recorded socket-limit and datagram-size comments. The July rebuild
 reproduced all 322 collection reader entries for the volume.
+
+July 1995 article 0047, socket prototypes and five stream, datagram
+and echo excerpts. Reviewed 135 remaining boundaries in those six
+exports. The prototype list starts each declaration with a bullet and
+indents the remaining arguments. The client and server excerpts repeat
+the bind comparison layout, and both echo calls indent their address
+arguments. Rebuilt July and matched all 322 collection reader entries.
