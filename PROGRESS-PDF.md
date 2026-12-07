@@ -7475,3 +7475,10 @@ in the article's assembly listing places carriage return and line
 feed around the whole prompt. The console transcription's period
 before abort is preserved. All 206 reader exports matched the prior
 version after applying this one join.
+
+January 1988 article 0008, MSX BASIC interpreter listing 10-1, and
+article 0034, DEBUG session. Keep 188 boundaries. In listing 10-1
+the branch diagram spans separately addressed instructions and marked
+comment rows. Address 68E1 establishes an instruction boundary even
+with its empty object-byte field. All 206 regenerated January reader
+exports matched the prior version.
