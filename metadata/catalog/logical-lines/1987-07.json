@@ -8,7 +8,14 @@
         "items": [
           "sketch"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "main()\n{\n    float number[100], ave;\n    read_num(number);\n    sort(number);\n    ave = average(number);\n    print_result(number, ave);\n}",
+            "reason": "The statement and control-flow rows preserve the example’s separate declarations, actions or branches and their indentation."
+          }
+        ]
       },
       "prog1": {
         "items": [
@@ -20,25 +27,53 @@
         "items": [
           "abs1"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "abs(x)\nint x;\n{\n    int y;\n    y = (x>0) ? x : -x;\n    return(y);\n}",
+            "reason": "The parameter declaration follows the function header on its own row. Braces, body statements and any omission marker retain their source rows."
+          }
+        ]
       },
       "abs2": {
         "items": [
           "abs2"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "abs(x)\nint x;\n{\n    if x>0 return (x);\n    else return(-x);\n}",
+            "reason": "The parameter declaration follows the function header on its own row. Braces, body statements and any omission marker retain their source rows."
+          }
+        ]
       },
       "abs3": {
         "items": [
           "abs3"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "abs(x)\nint x;\n{\n    return ((x>0) ? x : -x);\n}",
+            "reason": "The parameter declaration follows the function header on its own row. Braces, body statements and any omission marker retain their source rows."
+          }
+        ]
       },
       "testret": {
         "items": [
           "testret"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "test()\n{\n    printf(\"Before RETURN!\\n\");\n    return;\n    printf(\"After RETURN!\\n\");\n}",
+            "reason": "The statement and control-flow rows preserve the example’s separate declarations, actions or branches and their indentation."
+          }
+        ]
       },
       "doublecode": {
         "items": [
@@ -61,12 +96,26 @@
       "pointer-assignments": {
         "block": "pointer",
         "excerpt": "x=10;\npx=&x;\npy=px;\n＊py=20;",
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "x=10;\npx=&x;\npy=px;\n＊py=20;",
+            "reason": "The statement and control-flow rows preserve the example’s separate declarations, actions or branches and their indentation."
+          }
+        ]
       },
       "automatic-variable": {
         "block": "pointer",
         "excerpt": "add(a,b)\nint a,b;\n{\n    auto int sum;\n        ⋮\n}",
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "add(a,b)\nint a,b;\n{\n    auto int sum;\n        ⋮\n}",
+            "reason": "The parameter declaration follows the function header on its own row. Braces, body statements and any omission marker retain their source rows."
+          }
+        ]
       }
     },
     "0003": {

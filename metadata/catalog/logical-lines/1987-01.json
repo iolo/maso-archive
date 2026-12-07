@@ -987,7 +987,14 @@
         "items": [
           "pointer-example"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "int (*prtfn)( ); /*함수로의 포인터를 선언*/\nprtfn=0x4000; /*어드레스를 세트*/\n/*오버레이 세그먼트를 읽는다*/\nif (swapin(\"ovltst1.ovl\", 0x4000) == ERROR)\n    puts(\"overlay error!!\\n\");\n(*prtfn)(arg1, …… ) /*함수의 콜*/\n    ⋮",
+            "reason": "The omission markers occupy explicit positions among the surrounding statement and control-flow rows."
+          }
+        ]
       },
       "root-source": {
         "items": [
@@ -999,13 +1006,27 @@
         "items": [
           "overlay-one"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "/* Overlay segment source file1 ovltst1.C */\novltst1(a)\n        int     a;\n{\n        printf(\"overlay segment %d \\n\",a);\n}",
+            "reason": "The parameter declaration follows the function header on its own row. Braces, body statements and any omission marker retain their source rows."
+          }
+        ]
       },
       "overlay-two": {
         "items": [
           "overlay-two"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "/* Overlay segment source file2 ovltst2.C */\novltst2(a)\n        int     a;\n{\n        printf(\"overlay segment run==%d \\n\",a);\n        rootsub();\n}",
+            "reason": "The parameter declaration follows the function header on its own row. Braces, body statements and any omission marker retain their source rows."
+          }
+        ]
       },
       "compile-session": {
         "items": [

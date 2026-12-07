@@ -6363,3 +6363,10 @@ aligned hex tests and nested conditional operators in HEX.h retain
 their expression layout. The graphics string initializer in MIGHTY.h
 continues on three aligned rows. All 40 reader article projections
 regenerated exactly.
+
+January, April, June, July and September 1987, short C examples.
+Keep 147 breaks in 43 excerpts. June article 0008 places each define,
+undef and include on a distinct row. Its continue example keeps the
+following putchar on the same row. September article 0006 places the
+three arguments to printf on an aligned row below the format string.
+All 107 reader article projections regenerated exactly.

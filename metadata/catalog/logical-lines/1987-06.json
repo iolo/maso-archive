@@ -146,7 +146,14 @@
         "items": [
           "defines"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#define TWO 2\n#define ESC '\\033'\n#define MSG \"This is a symbolic constant def.\"",
+            "reason": "Each preprocessor directive begins a separate row, including repeated or alternate forms."
+          }
+        ]
       },
       "syntax": {
         "items": [
@@ -164,13 +171,27 @@
         "items": [
           "bool"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#define TRUE 1\n#define FALSE 0\n#define EOF -1",
+            "reason": "Each preprocessor directive begins a separate row, including repeated or alternate forms."
+          }
+        ]
       },
       "undef": {
         "items": [
           "undef"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#define ONE 1\n#define TWO 2\n#define ONE 3\n#define TWO 4\n#undef TWO\n#undef TWO",
+            "reason": "Each preprocessor directive begins a separate row, including repeated or alternate forms."
+          }
+        ]
       },
       "p1": {
         "items": [
@@ -195,7 +216,14 @@
         "items": [
           "max"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#define MAX(x,y) ((x)>(y) ? (x) : (y))\n#define ABS(x) ((x)<0 ? -(x) : (x))",
+            "reason": "Each preprocessor directive begins a separate row, including repeated or alternate forms."
+          }
+        ]
       },
       "digit": {
         "items": [
@@ -219,19 +247,40 @@
         "items": [
           "inc-examples"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <stdio.h>\n#include \"stdio.h\"\n#include \"a:stdio.h\"",
+            "reason": "Each preprocessor directive begins a separate row, including repeated or alternate forms."
+          }
+        ]
       },
       "if-template": {
         "items": [
           "if-template"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "if (조건 수식) statement;\nelse if (조건 수식) statement;\nelse statement;",
+            "reason": "The statement and control-flow rows preserve the example’s separate declarations, actions or branches and their indentation."
+          }
+        ]
       },
       "switch-template": {
         "items": [
           "switch-template"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "switch(선택 변수) {\ncase 선택값1: statement1;\ncase 선택값2: statement2;\n       ⋮           ⋮\ncase 선택값n: statement n;\ndefault: statement;\n}   /* switch */",
+            "reason": "The omission markers occupy explicit positions among the surrounding statement and control-flow rows."
+          }
+        ]
       },
       "pascal-case": {
         "items": [
@@ -249,43 +298,92 @@
         "items": [
           "for-example"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "for (i=1; i<=10; i++) {\n    sum+=i;\n    printf(\"Sum 1 thru %d : %d\", i, sum);\n}",
+            "reason": "The statement and control-flow rows preserve the example’s separate declarations, actions or branches and their indentation."
+          }
+        ]
       },
       "for-variants-part1": {
         "items": [
           "for-variants-part1"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "for (i=10; i>0; i--)\n    printf(\"%d\\n\", i);\nfor (i=1; i<100; i+=3)\n    printf(\"%d \\n\", i);",
+            "reason": "The statement and control-flow rows preserve the example’s separate declarations, actions or branches and their indentation."
+          }
+        ]
       },
       "for-variants-part3": {
         "items": [
           "for-variants-part3"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "for (ch='a'; ch<='z'; ch++)\n    putchar(ch);\nfor (r=0.0; r<=1.0; r+=0.1)\n    printf(\"%f\", r);",
+            "reason": "The statement and control-flow rows preserve the example’s separate declarations, actions or branches and their indentation."
+          }
+        ]
       },
       "for-variants-part5": {
         "items": [
           "for-variants-part5"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "for (debt=100.0; debt<150.0; debt*=1.1)\n    printf(\"Your debt is now $%.2f\\n\", debt);",
+            "reason": "The statement and control-flow rows preserve the example’s separate declarations, actions or branches and their indentation."
+          }
+        ]
       },
       "for-comma-part1": {
         "items": [
           "for-comma-part1"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "x=1;\nfnr(y=1; x<10; x++)\n    printf(\"%i\", x);",
+            "reason": "The statement and control-flow rows preserve the example’s separate declarations, actions or branches and their indentation."
+          }
+        ]
       },
       "for-comma-part3": {
         "items": [
           "for-comma-part3"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "for (i=0, j=9; i<10; i++, j--)\n    printf(\"i : %d j : %d\", i, j);",
+            "reason": "The statement and control-flow rows preserve the example’s separate declarations, actions or branches and their indentation."
+          }
+        ]
       },
       "for-comma2-part1": {
         "items": [
           "for-comma2-part1"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "i=1;\nfor (; i<10; i++) printf(\"%d\",i);",
+            "reason": "The statement and control-flow rows preserve the example’s separate declarations, actions or branches and their indentation."
+          }
+        ]
       },
       "for-comma2-part3": {
         "items": [
@@ -297,49 +395,105 @@
         "items": [
           "while-ex"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "count=1;\nwhile(count<=10) {\n    sum+=count;\n    printf(\"Sum 1 thru %d : %d\", count, sum);\n    count=count+1;\n}",
+            "reason": "The statement and control-flow rows preserve the example’s separate declarations, actions or branches and their indentation."
+          }
+        ]
       },
       "while-post": {
         "items": [
           "while-post"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "count=1;\nwhile(count++<=10) {\n    sum+=count;\n    printf(\"Sum 1 thru %d : %d\", count, sum);",
+            "reason": "The statement and control-flow rows preserve the example’s separate declarations, actions or branches and their indentation."
+          }
+        ]
       },
       "do-ex": {
         "items": [
           "do-ex"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "do {\n    ch=getchar();\n    putchar(ch);\n} while(ch!='\\n');",
+            "reason": "The statement and control-flow rows preserve the example’s separate declarations, actions or branches and their indentation."
+          }
+        ]
       },
       "equiv": {
         "items": [
           "equiv"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "initialization;\nwhile(condition) {\n    body;\n    update;\n}\nfor(initialization;condition;update)\n    body;",
+            "reason": "The statement and control-flow rows preserve the example’s separate declarations, actions or branches and their indentation."
+          }
+        ]
       },
       "break-ex": {
         "items": [
           "break-ex"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "while((ch=getchar()) !=EOF) {\n    if (ch=='\\n') break;\n    putchar(ch);\n}",
+            "reason": "The statement and control-flow rows preserve the example’s separate declarations, actions or branches and their indentation."
+          }
+        ]
       },
       "continue-ex": {
         "items": [
           "continue-ex"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "while((ch=getchar())!=EOF) {\n    if ((ch=='x') || (ch=='y'))\n    continue; putchar(ch);\n}",
+            "reason": "The IF test follows the WHILE header. Its continue and the following putchar share a printed row."
+          }
+        ]
       },
       "goto-template": {
         "items": [
           "goto-template"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "레이블: statement;\n       ⋮\n       goto 레이블;",
+            "reason": "The omission markers occupy explicit positions among the surrounding statement and control-flow rows."
+          }
+        ]
       },
       "goto-ex": {
         "items": [
           "goto-ex"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "for (···)\n    for (···)\n        for (···) {\n            ···\n            if(error_found) goto error;\n        }\n    ···\nerror: error_handler();",
+            "reason": "The omission markers occupy explicit positions among the surrounding statement and control-flow rows."
+          }
+        ]
       },
       "effects-a-1": {
         "block": "effects-a",
@@ -359,17 +513,38 @@
       "if-notes-1": {
         "block": "if-notes",
         "excerpt": "    if (x>0) y=x;\n    else if (x<0) y=-x;\n    else y++;",
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "    if (x>0) y=x;\n    else if (x<0) y=-x;\n    else y++;",
+            "reason": "The statement and control-flow rows preserve the example’s separate declarations, actions or branches and their indentation."
+          }
+        ]
       },
       "braces-1": {
         "block": "braces",
         "excerpt": "    if (조건 수식) {\n        statement;\n        if (조건 수식) statement;\n        else statement;\n    } else statement;",
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "    if (조건 수식) {\n        statement;\n        if (조건 수식) statement;\n        else statement;\n    } else statement;",
+            "reason": "The statement and control-flow rows preserve the example’s separate declarations, actions or branches and their indentation."
+          }
+        ]
       },
       "do-text-1": {
         "block": "do-text",
         "excerpt": "do\n    순환 몸체\nwhile (조건 수식);",
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "do\n    순환 몸체\nwhile (조건 수식);",
+            "reason": "The statement and control-flow rows preserve the example’s separate declarations, actions or branches and their indentation."
+          }
+        ]
       },
       "for-intro-example-2": {
         "block": "for-intro",
@@ -379,7 +554,14 @@
       "include-forms": {
         "block": "include-body",
         "excerpt": "#include〈화일이름〉\n#include“화일이름”",
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include〈화일이름〉\n#include“화일이름”",
+            "reason": "Each preprocessor directive begins a separate row, including repeated or alternate forms."
+          }
+        ]
       }
     },
     "0009": {

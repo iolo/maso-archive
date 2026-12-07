@@ -146,7 +146,14 @@
         "items": [
           "list1"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Print_Record( pnode )\nstruct phone_list    *pnode;\n{\n        printf(\"\\nName :  %20s    Phone Number :  %3d - %4d\\n\",\n                pnode->name, pnode->area_code, pnode->number);\n}       /* Print_Record */",
+            "reason": "The format string ends on the first printf row. The three arguments align under the call on the following row."
+          }
+        ]
       },
       "phone-header": {
         "items": [
@@ -268,12 +275,26 @@
       "pointer-address": {
         "block": "b36l",
         "excerpt": "int *pval, val;\nval = 3;\npval = &val;",
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "int *pval, val;\nval = 3;\npval = &val;",
+            "reason": "The statement and control-flow rows preserve the example’s separate declarations, actions or branches and their indentation."
+          }
+        ]
       },
       "tree-node": {
         "block": "b43ll",
         "excerpt": "struct phone-list {\n    char name[MAXNAME];\n    int area-code;\n    int number;\n    struct phone-list *left, *right;\n}",
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "struct phone-list {\n    char name[MAXNAME];\n    int area-code;\n    int number;\n    struct phone-list *left, *right;\n}",
+            "reason": "The member declarations occupy separate rows inside the structure."
+          }
+        ]
       }
     },
     "0008": {
