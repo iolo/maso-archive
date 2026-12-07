@@ -1236,6 +1236,16 @@
             "decision": "Uncertain",
             "match": "  if(m_nDDCurrent ==\n    LB_ERR)",
             "reason": "The question prints the analogous comparison on one row. Archived page 262 shows LB_ERR indented after the equality operator, with no row number or mark to establish why the answer breaks there."
+          },
+          {
+            "decision": "Keep",
+            "match": "void CDrPhDlg::OnDelete()\n{\n  if(m_nDDCurrent ==",
+            "reason": "The method header, braces, error message and omission marker occupy separate rows around the reviewed conditional."
+          },
+          {
+            "decision": "Keep",
+            "match": "    LB_ERR)\n    MessageBox(\"먼저 entry를 선택해라\");\n  ...\n}",
+            "reason": "The method header, braces, error message and omission marker occupy separate rows around the reviewed conditional."
           }
         ]
       },
@@ -1250,6 +1260,16 @@
             "decision": "Keep",
             "match": "PatBlt((HDC)wParam,\n       Rect.left,\n       Rect.top,\n       Rect.right - Rect.left,\n       Rect.bottom - Rect.top,\n       PATCOPY);",
             "reason": "Each argument occupies its own aligned row, ending with the raster operation. The MFC example uses the same layout."
+          },
+          {
+            "decision": "Keep",
+            "match": "HBRUSH hOldBrush; // 로컬 변수\n\ncase WM_ERASEBKGND :\n  UnrealizeObject(hBrush);\nhOldBrush = SelectObject((HDC)wParam,(HGDIOBJ)hBrush);\nGetClientRect(hwnd,&Rect);\nPatBlt((HDC)wParam,",
+            "reason": "The background erase handler selects a brush, obtains the rectangle and restores the old brush after PatBlt. Each call ends before the next begins."
+          },
+          {
+            "decision": "Keep",
+            "match": "       PATCOPY);\nSelectObject((HDC)wParam,(HGDIOBJ)hOldBrush);\nreturn TRUE;",
+            "reason": "The background erase handler selects a brush, obtains the rectangle and restores the old brush after PatBlt. Each call ends before the next begins."
           }
         ]
       },
@@ -1362,6 +1382,16 @@
             "decision": "Keep",
             "match": "  pDC->PatBlt(rect.left,\n             rect.top,\n             rect.Width(),\n             rect.Height(),\n             PATCOPY);",
             "reason": "The coordinates, dimensions and raster operation are listed one per row as in the Win32 example."
+          },
+          {
+            "decision": "Keep",
+            "match": "BOOL CSampleView::OnEraseBkgnd(CDC* pDC)\n{\n  // 브러시를 원하는 배경색으로 설정\n  CBrush backBrush(RGB(255,128,128));\n  // 원래 브러시를 저장\n  CBrush* pOldBrush = pDC->SelectObject(&backBrush);\n  CRect rect;\n  pDC->GetClipBox(&rect); // 필요한 부분을 지운다.\n  pDC->PatBlt(rect.left,",
+            "reason": "Setup comments introduce the brush and clip rectangle. The draw call precedes the separate brush restoration and return."
+          },
+          {
+            "decision": "Keep",
+            "match": "             PATCOPY);\n  pDC->SelectObject(pOldBrush);\n  return TRUE;\n}",
+            "reason": "Setup comments introduce the brush and clip rectangle. The draw call precedes the separate brush restoration and return."
           }
         ]
       },
@@ -1390,6 +1420,11 @@
             "decision": "Keep",
             "match": "  LPCSTR lpszString,        // 출력될 문자를 포함하는\n                           // 문자열 포인터\n  UNIT cdString,           // 문자열의 문자 수\n  LPINT lpDx);             // 스트링 상의 연속된 문자\n                           // 사이의 스페이스 크기 결정",
             "reason": "The continuation of each parameter comment has its own aligned comment delimiter."
+          },
+          {
+            "decision": "Keep",
+            "match": "BOOL ExtTextOut(HDC hDC,     // 출력 디바이스 컨텍스트\n  int nXstart,              // 문자열의 처음 논리 X좌표\n  int nYstart,              // 문자열의 처음 논리 Y좌표\n  UINT fuOption,\n  const RECT FAR* lprc,     // 사각형의 크기 결정\n  LPCSTR lpszString,        // 출력될 문자를 포함하는",
+            "reason": "Each parameter starts its own indented declaration row, with field descriptions alongside their corresponding parameters."
           }
         ]
       }
@@ -1420,6 +1455,16 @@
             "decision": "Keep",
             "match": "  _asm movax, wVirtKeyCode\n  _asm mov bx, wScanCode\n  Keybd_Event();",
             "reason": "Two assembly instructions load the arguments on separate rows before the call."
+          },
+          {
+            "decision": "Keep",
+            "match": "void WINAPI Keybd_Event(void);\n\nvoid SendKeyboardEvent(WORD wVirtKeyCode, WORD wScanCode)\n{\n  _asm movax, wVirtKeyCode",
+            "reason": "The prototype precedes the separate function body. The two register loads precede the keyboard event call."
+          },
+          {
+            "decision": "Keep",
+            "match": "  Keybd_Event();\n}",
+            "reason": "The prototype precedes the separate function body. The two register loads precede the keyboard event call."
           }
         ]
       },
@@ -1474,6 +1519,26 @@
             "decision": "Keep",
             "match": "DO WHILE nSkipped != n .AND. Eval(bFilter) .AND. ;\n    ! Eof() .AND. ! Bof()",
             "reason": "The semicolon continues the loop condition with the end-of-file and beginning-of-file checks."
+          },
+          {
+            "decision": "Keep",
+            "match": "USE Orders // 주문서 테이블\nUSE OrdItems INDEX OrdItems // 주문 내역 테이블 : 주문번호(ordNo)가",
+            "reason": "Separate commands select the tables and install the relation. The skipper uses distinct forward and backward branches, updates the count after each movement and returns the count after its boundary checks."
+          },
+          {
+            "decision": "Keep",
+            "match": "                             // 색인 필드임\nSET RELATION TO Orders->ordNo INTO OrdItems\nGO TOP\n....\n...<화면 초기화>...\n....\noB := TBrowseDB()\noB:goTopBlock := [ || OrdItems->dbSeek(Orders->ordNo) ]\noB:goBottomBlock := [ || OrdItems->dbSeek(Orders->ordNo + 1, ;",
+            "reason": "Separate commands select the tables and install the relation. The skipper uses distinct forward and backward branches, updates the count after each movement and returns the count after its boundary checks."
+          },
+          {
+            "decision": "Keep",
+            "match": "                 OrdItems->ordNo]) ]\n....\n...<브라우즈 초기화 및 화면 작업>...\n....\nFUNC FilterSkipper(n, bFilter)\nLOCAL nSkipped := 0\n\nIF n == 0\n  SKIP 0\n  RETURN 0\nENDIF\n\nGOTO RecNo() // 현재 bof(), eof() 속성값을 .F.로 초기화한다.\nDO WHILE nSkipped != n .AND. Eval(bFilter) .AND. ;",
+            "reason": "Separate commands select the tables and install the relation. The skipper uses distinct forward and backward branches, updates the count after each movement and returns the count after its boundary checks."
+          },
+          {
+            "decision": "Keep",
+            "match": "    ! Eof() .AND. ! Bof()\n  IF n > 0\n    SKIP 1\n    nSkipped++\n  ELSE\n    SKIP -1\n    nSkipped--\n  ENDIF\nENDDO\n\nIF Eof()\n  SKIP -1\n  nSkipped--\nELSEIF Bof()\n  nSkipped++\nELSEIF ! Eval(bFilter)\n  IF n > 0\n    SKIP -1\n    nSkipped--\n  ELSE\n    SKIP 1\n    nSkipped++\n  ENDIF\nENDIF\n\nRETURN nSkipped",
+            "reason": "Separate commands select the tables and install the relation. The skipper uses distinct forward and backward branches, updates the count after each movement and returns the count after its boundary checks."
           }
         ]
       },

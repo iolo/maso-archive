@@ -8596,3 +8596,10 @@ recordset close, filter and reopen sequence. Recorded the remaining
 22 makefile and 41 handler boundaries as Keep. The existing join in
 the search-word assignment remains in effect. The July rebuild matched
 all 322 reader entries.
+
+July 1995 articles 0038–0040, six dialog, keyboard and database
+excerpts. Recorded 81 additional Keep boundaries around the existing
+reviews. The list-selection comparison before LB_ERR remains Uncertain.
+The database skipper retains its explicit semicolon continuations as
+well as separate movement and counter-update statements. All 322 July
+reader entries matched after regeneration.
