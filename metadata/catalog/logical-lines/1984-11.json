@@ -1777,7 +1777,8 @@
         "decision": "Keep",
         "reason": "The author printed the program in LISZT format. Preserve statement and remark layout. Original BASIC separators and control bytes are uncertain.",
         "logical_index": "logical_listing_line_index",
-        "physical_index": "listing_line_index"
+        "physical_index": "listing_line_index",
+        "boundary_review": "Keep the 29 breaks in the formatted output. Line 225 lays out four separate PRINT statements. Lines 235 through 265 show underscored splits inside the text being printed. LISZTER lines 74 and 75 explain the space markers. The original BASIC separators and control bytes remain unresolved."
       },
       "liszter": {
         "blocks": [
@@ -1803,7 +1804,8 @@
         "decision": "Keep",
         "reason": "The author printed the program in LISZT format. Preserve statement and remark layout. Original BASIC separators and control bytes are uncertain.",
         "logical_index": "logical_listing_line_index",
-        "physical_index": "listing_line_index"
+        "physical_index": "listing_line_index",
+        "boundary_review": "Keep the 612 breaks in this demonstration of the formatter. Line 71 splits the print buffer, lines 74 and 75 mark spaces at the split with CHR$(95), and line 76 prints the formatted row. The [75] continuation and the closing note about control characters are part of the example."
       }
     },
     "0039": {

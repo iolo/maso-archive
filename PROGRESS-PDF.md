@@ -9638,3 +9638,12 @@ All 212 MAX PRINT source rows match the corresponding assembler fields
 exactly, including comments at repeated addresses. Recorded 422 Keep
 breaks across the two MAX PRINT exports. All 184 November reader
 entries matched the preceding build.
+
+November 1984 article 0018, MAKE LISZT and LISZTER. Verified the
+existing Keep disposition for all 641 breaks in the two formatted
+listings. Lines 71 and 74–76 of LISZTER split the print buffer, replace
+boundary spaces with underline markers and print the resulting rows.
+MAKE LISZT shows these markers in the generated POKE strings. Preserved
+this demonstrated output and the uncertainty about original BASIC
+separators and control bytes. All 184 November exports matched the
+preceding build.
