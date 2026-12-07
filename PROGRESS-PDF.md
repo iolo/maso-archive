@@ -8142,3 +8142,10 @@ operators on KEYEXCEPT through ENABLE are empty // comments. Each
 following row starts a new directive, as recorded in the menu header.
 Also checked all 492 include rows beginning a quoted or angle-bracket
 header name. Each has a closing delimiter on the same row.
+
+September 1984 article 0019, Fortran multiplication table. The WRITE
+statements for units 6 and 0 both end the first row with a comma and
+place the third product on an A-marked continuation row. Kept both
+breaks. The restored text puts A at the left margin, outside the
+column-six audit. No spacing was inferred. Verified every September
+PDF reader listing against the combined projection.

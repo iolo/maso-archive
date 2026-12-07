@@ -302,7 +302,14 @@
           "p114r03-text"
         ],
         "format": "f",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "WRITE(6,66) I,J,IXJ1,I2,J,IXJ2,\nA            I3,J,IXJ3\n10    WRITE(0,66) I,J,IXJ1,I2,J,IXJ2,\nA            I3,J,IXJ3",
+            "reason": "Both WRITE lists end the first row at the same comma and resume with the same A-marked third group. The restored text preserves the marker but does not establish its fixed-column spacing."
+          }
+        ]
       }
     },
     "0026": {
