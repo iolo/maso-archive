@@ -9862,3 +9862,9 @@ instruction lengths against every successive address in twelve BDOS
 examples. The bare final addresses in the function 27 and 29 examples
 are debugger prompts. Recorded Keep there and in five disk-display
 and command examples. The February reader matched its preceding build.
+
+February 1985 article 0039, page 107 file-output example. The existing
+page crop shows three excerpts from the consecutive-number stream.
+The jumps after 109 and after the partial 156 establish Keep at both
+boundaries. Preserved the partial numerals as printed. The February
+reader export matched its preceding build.

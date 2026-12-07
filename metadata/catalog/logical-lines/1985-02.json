@@ -1266,7 +1266,8 @@
           "file107-output"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep both breaks between the three visible excerpts. The page 107 crop shows 100–109 on the first row, part of 146 through part of 156 on the second, and 193 through part of 202 on the third. The generating loop prints consecutive integers, so the missing intervals rule out direct joins. Preserve the partial numerals at the edges."
       },
       "fn20-code": {
         "blocks": [
