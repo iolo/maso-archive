@@ -59,6 +59,95 @@
         "format": "bas"
       }
     },
+    "0009": {
+      "addr": {
+        "items": [
+          "addr"
+        ],
+        "format": "txt"
+      },
+      "onerr-list": {
+        "items": [
+          "onerr-list"
+        ],
+        "format": "txt"
+      },
+      "onerror-code": {
+        "items": [
+          "onerror-code"
+        ],
+        "format": "txt"
+      },
+      "branch-code": {
+        "items": [
+          "branch-code"
+        ],
+        "format": "txt"
+      },
+      "range-code": {
+        "items": [
+          "range-code"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "(?:[0-9A-F]{2} +)+",
+          "rows": 3
+        }
+      },
+      "fig5-a": {
+        "items": [
+          "fig5-a"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "(?:[0-9A-F]{2} +)+",
+          "rows": 4
+        },
+        "omit_rows": [
+          "A"
+        ]
+      },
+      "fig5-a1": {
+        "items": [
+          "fig5-a1"
+        ],
+        "format": "txt"
+      },
+      "fig5-a2": {
+        "items": [
+          "fig5-a2"
+        ],
+        "format": "txt"
+      },
+      "fig5-b": {
+        "items": [
+          "fig5-b"
+        ],
+        "format": "txt"
+      },
+      "int1": {
+        "items": [
+          "int1"
+        ],
+        "format": "txt"
+      },
+      "int2": {
+        "items": [
+          "int2"
+        ],
+        "format": "txt"
+      },
+      "divide-code": {
+        "items": [
+          "divide-code"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "(?:[0-9A-F]{2} +)+",
+          "rows": 2
+        }
+      }
+    },
     "0010": {
       "call8": {
         "items": [
@@ -152,6 +241,214 @@
           "rows": 29,
           "keep_blank_rows": true
         }
+      }
+    },
+    "0011": {
+      "direct-list": {
+        "items": [
+          "direct-list"
+        ],
+        "format": "txt"
+      },
+      "plus": {
+        "items": [
+          "plus"
+        ],
+        "format": "pro"
+      },
+      "size-form": {
+        "items": [
+          "size-form"
+        ],
+        "format": "pro"
+      },
+      "size-eg": {
+        "items": [
+          "size-eg"
+        ],
+        "format": "pro"
+      },
+      "prog1": {
+        "items": [
+          "prog1"
+        ],
+        "format": "pro"
+      },
+      "include-form": {
+        "items": [
+          "include-form"
+        ],
+        "format": "pro"
+      },
+      "gram": {
+        "caption": "f3-caption",
+        "region": "f3",
+        "figure_rows": [
+          "include “scan.pro”",
+          "domains",
+          "    str=string",
+          "predicates",
+          "    test(str, token1)",
+          "    start",
+          "clauses",
+          "    start :-",
+          "        readln(L), scanner(L, T),",
+          "        test(L, T)."
+        ],
+        "format": "pro"
+      },
+      "scan": {
+        "caption": "f3-caption",
+        "region": "f3",
+        "figure_rows": [
+          "domains",
+          "    token=…",
+          "    token1=…",
+          "predicates",
+          "    scanner(str, token1)",
+          "clauses",
+          "include “sdef.pro”"
+        ],
+        "format": "pro"
+      },
+      "sdef": {
+        "caption": "f3-caption",
+        "region": "f3",
+        "figure_rows": [
+          "scanner :- .."
+        ],
+        "format": "pro"
+      },
+      "project-form": {
+        "items": [
+          "project-form"
+        ],
+        "format": "pro"
+      },
+      "trail-form": {
+        "items": [
+          "trail-form"
+        ],
+        "format": "pro"
+      },
+      "librarian": {
+        "items": [
+          "librarian"
+        ],
+        "format": "txt"
+      },
+      "global-form": {
+        "items": [
+          "global-form"
+        ],
+        "format": "pro"
+      },
+      "prereq-code": {
+        "items": [
+          "prereq-code"
+        ],
+        "format": "pro"
+      },
+      "options": {
+        "items": [
+          "options"
+        ],
+        "format": "txt"
+      },
+      "plink": {
+        "items": [
+          "plink"
+        ],
+        "format": "txt"
+      },
+      "project1": {
+        "items": [
+          "project-file"
+        ],
+        "format": "prj",
+        "omit_rows": [
+          "PROJECT1.PRJ"
+        ]
+      },
+      "gbldefs": {
+        "items": [
+          "global-file"
+        ],
+        "format": "pro"
+      },
+      "main": {
+        "items": [
+          "main-file"
+        ],
+        "format": "pro"
+      },
+      "sub": {
+        "items": [
+          "sub-file"
+        ],
+        "format": "pro"
+      },
+      "link-files": {
+        "items": [
+          "link-files"
+        ],
+        "format": "txt"
+      },
+      "external-eg": {
+        "items": [
+          "external-eg"
+        ],
+        "format": "pro"
+      },
+      "toggle": {
+        "items": [
+          "toggle"
+        ],
+        "format": "pro"
+      },
+      "prog2-c": {
+        "items": [
+          "prog2"
+        ],
+        "item_rows": [
+          1,
+          5
+        ],
+        "format": "c"
+      },
+      "prog2-prolog": {
+        "items": [
+          "prog2"
+        ],
+        "item_rows": [
+          6,
+          12
+        ],
+        "format": "pro"
+      },
+      "link-c-cmd": {
+        "items": [
+          "link-c-cmd"
+        ],
+        "format": "txt"
+      },
+      "prog3": {
+        "items": [
+          "prog3"
+        ],
+        "format": "pro"
+      },
+      "reverse-append": {
+        "items": [
+          "reverse-append"
+        ],
+        "format": "pro"
+      },
+      "reverse-accum": {
+        "items": [
+          "reverse-accum"
+        ],
+        "format": "pro"
       }
     },
     "0013": {

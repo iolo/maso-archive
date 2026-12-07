@@ -95,3 +95,18 @@ the combined program on page 227 has an opening comment before the
 typed constants with no printed closing brace on that line. The export
 preserves that reading. All 43 files matched their generated reader
 entries. Nine articles with code blocks and the volume browser check remain.
+
+Articles 0009 and 0011 bring the March pass to 84 exports across nine
+articles. In the 6502 BIT lesson, Figure 5 shows how starting at 0300
+or 0302 changes the interpretation of the same bytes. The monitor views
+keep the entry addresses. The corresponding assembly example preserves
+DFB $24 on its own line before SEC.
+
+In the Turbo Prolog lesson, Figure 3 on page 90 names three files and
+draws arrows between their include directives. Each box has its own
+export, including the incomplete scanner clause. On page 92 the project
+filename labels the single content row, main+sub+. Program 2 on page 93
+switches languages after the C function's closing brace. The C routine
+and the Prolog caller have separate downloads. Printed quotes, omissions
+and punctuation remain as transcribed. All 84 exports matched the
+generated reader text. Seven articles with mapped code items remain.
