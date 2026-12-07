@@ -6844,3 +6844,8 @@ Keep the monitor exchanges, numerical output, pattern-editor rows and
 addressed instructions. In article 0005 a Return prompt precedes the
 seven unaddressed bytes following F000. A later range dump reproduces
 all eight bytes together. All 21 September reader projections matched.
+
+December 1985 articles 0010, 0014, 0017, 0022 and 0038, seven hex
+dumps. Keep the separate group headings, addressed rows, rules and
+SUM rows. The animals dump starts with a single byte at 8FFF before
+the aligned rows begin at 9000. All December reader projections matched.
