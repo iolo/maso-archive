@@ -3,6 +3,229 @@
   "source": "scans",
   "layout": "reading-items",
   "articles": {
+    "0001": {
+      "sum": {
+        "items": [
+          "p024-03"
+        ],
+        "format": "bas"
+      },
+      "SIM": {
+        "items": [
+          "p033-01",
+          "p034-01",
+          "p034-02"
+        ],
+        "format": "PAS",
+        "omit_rows": [
+          "리스트 1 : SIM.PAS"
+        ],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "56:     new(newev);\n\n57: with newev^ do",
+            "replacement": "56:     new(newev);\n57: with newev^ do",
+            "reason": "Consecutive listing panels continue on the next source row."
+          },
+          {
+            "decision": "Join",
+            "match": "119:     nextevent(arrival, 0, stop, bus);\n\n120:     if stop + gap <= stoptot then",
+            "replacement": "119:     nextevent(arrival, 0, stop, bus);\n120:     if stop + gap <= stoptot then",
+            "reason": "Consecutive listing panels continue on the next source row."
+          }
+        ],
+        "scan_assembly_columns": {
+          "prefix": " *(?P<ordinal>\\d+):(?: |$)",
+          "first": 1,
+          "rows": 174
+        }
+      }
+    },
+    "0002": {
+      "demo": {
+        "items": [
+          "p037-02"
+        ],
+        "format": "bas",
+        "omit_rows": [
+          "리스트 1:데모 프로그램"
+        ]
+      },
+      "addition": {
+        "items": [
+          "p044-02"
+        ],
+        "format": "bas",
+        "omit_rows": [
+          "리스트 2:리스트 1에 첨가된 루틴"
+        ]
+      }
+    },
+    "0003": {
+      "sa-sijak": {
+        "items": [
+          "p051-01"
+        ],
+        "format": "prg",
+        "omit_rows": [
+          "리스트 1 : 시작 차림표 프로그램 (sa-sijak.prg)"
+        ]
+      },
+      "sa-ib": {
+        "items": [
+          "p051-02",
+          "p052-01",
+          "p052-02",
+          "p053-01",
+          "p053-02",
+          "p054-01",
+          "p054-02",
+          "p055-01"
+        ],
+        "format": "prg",
+        "omit_rows": [
+          "리스트 2 : 급여 입력 및 수정 프로그램 (sa-ib.prg)"
+        ],
+        "item_slices": {
+          "p055-01": [
+            1,
+            39
+          ]
+        }
+      },
+      "sa-calc": {
+        "items": [
+          "p055-01",
+          "p055-02",
+          "p056-01"
+        ],
+        "format": "prg",
+        "omit_rows": [
+          "리스트 3 : 의료보험 계산 프로그램 (sa-calc.prg)"
+        ],
+        "item_slices": {
+          "p055-01": [
+            40,
+            61
+          ],
+          "p056-01": [
+            1,
+            47
+          ]
+        }
+      },
+      "sa-chk": {
+        "items": [
+          "p056-01",
+          "p056-02",
+          "p057-01",
+          "p057-02",
+          "p058-01"
+        ],
+        "format": "prg",
+        "omit_rows": [
+          "리스트 4 : 개인별 급여 및 세금액 확인 프로그램 (sa-chk.prg)"
+        ],
+        "item_slices": {
+          "p056-01": [
+            48,
+            63
+          ],
+          "p058-01": [
+            1,
+            27
+          ]
+        }
+      },
+      "sa-help": {
+        "items": [
+          "p058-01"
+        ],
+        "format": "prg",
+        "omit_rows": [
+          "리스트 5 : 급여관리 도움말 프로그램 (sa-help.prg)"
+        ],
+        "item_slices": {
+          "p058-01": [
+            28,
+            60
+          ]
+        }
+      }
+    },
+    "0005": {
+      "p061-03": {
+        "items": [
+          "p061-03"
+        ],
+        "format": "txt",
+        "omit_rows": [
+          "그림 1 : 샘플 데이터 (jrtest.dbf)"
+        ],
+        "omit_blocks": [
+          [
+            "sex(1)+year(4)+volume(4) 모두 9",
+            "바이트를 순서대로 정리하는데 우선 s",
+            "ex를 먼저 구분하고, 같은 sex내에서는",
+            "연도를 순서대로 나누고, 연도까지 같",
+            "은 경우는 Volume 으로 정리시키는 명",
+            "령이다."
+          ]
+        ]
+      },
+      "p061-04": {
+        "items": [
+          "p061-04"
+        ],
+        "format": "txt",
+        "omit_rows": [
+          "그림 2 : ?, disp, list 명령 테스트"
+        ],
+        "omit_blocks": [
+          [
+            "disp명령에는 trim이 작동 안된다. trim",
+            "이 작동되면 ‘Psychiatric problems’ 다",
+            "음에 바로 sex인 0이 와야 한다."
+          ]
+        ]
+      },
+      "p062-01": {
+        "items": [
+          "p062-01"
+        ],
+        "format": "txt",
+        "omit_rows": [
+          "그림 3 : 인덱스 화일을 겹쳐서 사용하기",
+          "이것은 앞의 jrsex로만 인덱스된다."
+        ],
+        "omit_blocks": [
+          [
+            "jrsex로 인덱스 되고 같은 sex에서 또 title로도 인덱스되려면 다음과 같이 하여야 한다."
+          ]
+        ]
+      },
+      "p062-02": {
+        "items": [
+          "p062-02"
+        ],
+        "format": "txt",
+        "omit_rows": [
+          "그림 4 : 100바이트가 넘는 항목의 인덱스 만들기"
+        ],
+        "omit_blocks": [
+          [
+            "dBASE 프로그램에서는 substr이 포함",
+            "된 멀티 인덱스가 가능하나 Foxplus 프",
+            "로그램에서는 에러가 발생하기 쉽다.",
+            "index on sex to jrsex로 우선 sex로 인",
+            "덱스시킨다음, copy to jr2로 jr2.dbf 화",
+            "일을 만든다. 이 jr2를 index on substr",
+            "(title, 1, 20)to jrtitle2로 하여 사용하는",
+            "것이 안전하다."
+          ]
+        ]
+      }
+    },
     "0006": {
       "example1": {
         "items": [
@@ -49,12 +272,286 @@
         "format": "txt"
       }
     },
+    "0007": {
+      "RUNACAD1": {
+        "items": [
+          "p140-04"
+        ],
+        "format": "BAT",
+        "omit_rows": [
+          "리스트1 : 배치 화일 RUNACAD1. BAT"
+        ]
+      },
+      "RUNACAD2": {
+        "items": [
+          "p141-02"
+        ],
+        "format": "BAT",
+        "omit_rows": [
+          "리스트2 : 배치 화일 RUNACAD2. BAT"
+        ]
+      },
+      "RUNACAD3": {
+        "items": [
+          "p141-04"
+        ],
+        "format": "BAT",
+        "omit_rows": [
+          "리스트3 : 배치 화일 RUNACAD3. BAT"
+        ]
+      },
+      "RUNACAD4": {
+        "items": [
+          "p141-06"
+        ],
+        "format": "BAT",
+        "omit_rows": [
+          "리스트4 : 배치 화일 RUNACAD4. BAT"
+        ]
+      },
+      "RUNACAD5": {
+        "items": [
+          "p141-09"
+        ],
+        "format": "BAT",
+        "omit_rows": [
+          "리스트5 : 배치 화일 RUNACAD5. BAT"
+        ]
+      },
+      "RUNACAD7": {
+        "items": [
+          "p142-03"
+        ],
+        "format": "BAT",
+        "omit_rows": [
+          "리스트7 : 배치 화일 RUNACAD7. BAT"
+        ]
+      },
+      "remarks": {
+        "items": [
+          "p142-04"
+        ],
+        "format": "BAT",
+        "omit_rows": [
+          "리스트8 : 주석을 담은 배치 화일"
+        ]
+      },
+      "OLD": {
+        "items": [
+          "p142-02"
+        ],
+        "format": "SCR",
+        "omit_rows": [
+          "리스트6 : 명령어 스크립트 화일",
+          "SCRIPT FILE OLD.SCR"
+        ],
+        "item_rows": [
+          1,
+          4
+        ],
+        "annotation_suffixes": [
+          "<RETURN>"
+        ]
+      },
+      "NEW": {
+        "items": [
+          "p142-02"
+        ],
+        "format": "SCR",
+        "omit_rows": [
+          "SCRIPT FILE NEW SCR"
+        ],
+        "item_rows": [
+          5,
+          8
+        ],
+        "annotation_suffixes": [
+          "<RETURN>"
+        ]
+      },
+      "CHOP": {
+        "items": [
+          "p142-07"
+        ],
+        "format": "LSP",
+        "omit_rows": [
+          "리스트9 : CHOP.LSP 화일"
+        ]
+      },
+      "chop-session": {
+        "items": [
+          "p143-02"
+        ],
+        "format": "txt",
+        "omit_rows": [
+          "리스트10 : CHOP.LSP의 실행예"
+        ]
+      },
+      "FINDWORD": {
+        "items": [
+          "p143-03"
+        ],
+        "format": "lsp",
+        "omit_rows": [
+          "리스트11 : IF 함수를 사용한 FINDWORD",
+          "A>TYPE INSOOK.TXT"
+        ]
+      }
+    },
+    "0008": {
+      "DAM-PC": {
+        "items": [
+          "p150-01",
+          "p150-02"
+        ],
+        "format": "bas",
+        "omit_rows": [
+          "리스트 1-1 : 각도법을 이용한 IBM PC 호환기종용 베이직 프로그램"
+        ],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "660 '----------------- SAUSAGE LINK\n\n670 DATA 8, .25, 90, 1, 1",
+            "replacement": "660 '----------------- SAUSAGE LINK\n670 DATA 8, .25, 90, 1, 1",
+            "reason": "Consecutive listing panels continue on the next source row."
+          }
+        ]
+      },
+      "DAM-MSX": {
+        "items": [
+          "p150-03",
+          "p151-01"
+        ],
+        "format": "bas",
+        "omit_rows": [
+          "리스트 1-2 : 각도법을 이용한 MSX 베이직 프로그램"
+        ],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "500     IF I$ = CHR$(13) THEN NEXT L\n\n510 END",
+            "replacement": "500     IF I$ = CHR$(13) THEN NEXT L\n510 END",
+            "reason": "Consecutive listing panels continue on the next source row."
+          }
+        ]
+      },
+      "DAM-Apple": {
+        "items": [
+          "p151-02",
+          "p151-03"
+        ],
+        "format": "bas",
+        "omit_rows": [
+          "리스트 1-3 : 각도법을 이용한 애플 호환기종용 베이직 프로그램"
+        ],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "450 NEXT I1\n\n460 GET A$: IF A$ = \"\" THEN 460",
+            "replacement": "450 NEXT I1\n460 GET A$: IF A$ = \"\" THEN 460",
+            "reason": "Consecutive listing panels continue on the next source row."
+          }
+        ]
+      },
+      "AEM-PC": {
+        "items": [
+          "p151-04",
+          "p152-01",
+          "p152-02"
+        ],
+        "format": "bas",
+        "omit_rows": [
+          "리스트 2 : 배열법을 이용한 IBM PC 호환기종용 베이직 프로그램"
+        ],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "430     LOCATE 1,1\n\n440     PRINT \"ENTER to continue\";",
+            "replacement": "430     LOCATE 1,1\n440     PRINT \"ENTER to continue\";",
+            "reason": "Consecutive listing panels continue on the next source row."
+          },
+          {
+            "decision": "Join",
+            "match": "1120     NEXT J\n\n1130     GOTO 1180",
+            "replacement": "1120     NEXT J\n1130     GOTO 1180",
+            "reason": "Consecutive listing panels continue on the next source row."
+          }
+        ]
+      }
+    },
     "0017": {
       "replacement": {
         "items": [
           "replacement"
         ],
         "format": "pro"
+      }
+    },
+    "0021": {
+      "DEMO1": {
+        "items": [
+          "p194-04",
+          "p195-02"
+        ],
+        "format": "pas",
+        "omit_rows": [
+          "리스트 1: 예제 프로그램 1"
+        ],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "28:          end;\n\n29:     t := ta;",
+            "replacement": "28:          end;\n29:     t := ta;",
+            "reason": "Consecutive listing panels continue on the next source row."
+          }
+        ],
+        "scan_assembly_columns": {
+          "prefix": " *(?P<ordinal>\\d+):(?: |$)",
+          "first": 1,
+          "rows": 46
+        }
+      },
+      "DEMO2": {
+        "items": [
+          "p195-03"
+        ],
+        "format": "pas",
+        "omit_rows": [
+          "리스트 2: 예제 프로그램 2"
+        ],
+        "scan_assembly_columns": {
+          "prefix": " *(?P<ordinal>\\d+):(?: |$)",
+          "first": 1,
+          "rows": 54
+        }
+      },
+      "DEMO3": {
+        "items": [
+          "p196-03"
+        ],
+        "format": "pas",
+        "omit_rows": [
+          "리스트 3: 해결된 프로그램"
+        ],
+        "scan_assembly_columns": {
+          "prefix": " *(?P<ordinal>\\d+):(?: |$)",
+          "first": 1,
+          "rows": 50
+        }
+      },
+      "FUNC": {
+        "items": [
+          "p197-02"
+        ],
+        "format": "SET",
+        "omit_rows": [
+          "리스트 4: FUNC.SET"
+        ],
+        "scan_assembly_columns": {
+          "prefix": " *(?P<ordinal>\\d+):(?: |$)",
+          "first": 1,
+          "rows": 37
+        }
       }
     },
     "0022": {
@@ -82,6 +579,85 @@
         ]
       }
     },
+    "0024": {
+      "table": {
+        "items": [
+          "p157-01",
+          "p157-02",
+          "p157-03"
+        ],
+        "format": "TBL",
+        "omit_rows": [
+          "리스트1 : 수정된 HTRANS.TBL"
+        ],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "1F     0     0     0\n\nMIGHTY-16     Graphic = 0",
+            "replacement": "1F     0     0     0\nMIGHTY-16     Graphic = 0",
+            "reason": "Consecutive listing panels continue on the next source row."
+          },
+          {
+            "decision": "Join",
+            "match": "1F     0     9     0\n\nSPC-3000     Graphic = 246",
+            "replacement": "1F     0     9     0\nSPC-3000     Graphic = 246",
+            "reason": "Consecutive listing panels continue on the next source row."
+          }
+        ],
+        "basename": "HTRANS"
+      },
+      "HTRANS": {
+        "items": [
+          "p157-04",
+          "p157-05",
+          "p158-01",
+          "p158-02",
+          "p159-01",
+          "p159-02"
+        ],
+        "format": "C",
+        "omit_rows": [
+          "리스트2 : 수정된 HTRANS.C"
+        ],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "026      { unsigned batchim: 5;  /* bitfields are allocated*/\n\n027        unsigned moeum  : 5;  /* from low to high order*/",
+            "replacement": "026      { unsigned batchim: 5;  /* bitfields are allocated*/\n027        unsigned moeum  : 5;  /* from low to high order*/",
+            "reason": "Consecutive listing panels continue on the next source row."
+          },
+          {
+            "decision": "Join",
+            "match": "052   ho = MALLOC(HANGUL);\n\n053   hgin = (char *) hi;",
+            "replacement": "052   ho = MALLOC(HANGUL);\n053   hgin = (char *) hi;",
+            "reason": "Consecutive listing panels continue on the next source row."
+          },
+          {
+            "decision": "Join",
+            "match": "113       switch(ch_type(ch)) {\n\n114         case ascii :",
+            "replacement": "113       switch(ch_type(ch)) {\n114         case ascii :",
+            "reason": "Consecutive listing panels continue on the next source row."
+          },
+          {
+            "decision": "Join",
+            "match": "170 int read_table(void)\n\n171 {",
+            "replacement": "170 int read_table(void)\n171 {",
+            "reason": "Consecutive listing panels continue on the next source row."
+          },
+          {
+            "decision": "Join",
+            "match": "236   do {\n\n237     *fname = '\\0';",
+            "replacement": "236   do {\n237     *fname = '\\0';",
+            "reason": "Consecutive listing panels continue on the next source row."
+          }
+        ],
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "rows": 299
+        }
+      }
+    },
     "0025": {
       "p201-06": {
         "items": [
@@ -90,6 +666,441 @@
         "format": "txt",
         "omit_rows": [
           "리스트 1 : 스크린8 하드카피 프로그램"
+        ]
+      }
+    },
+    "0026": {
+      "list1": {
+        "items": [
+          "p204-04"
+        ],
+        "format": "txt",
+        "omit_rows": [
+          "리스트 1"
+        ],
+        "item_rows": [
+          1,
+          12
+        ]
+      },
+      "list2": {
+        "items": [
+          "p204-04",
+          "p204-05",
+          "p204-06",
+          "p205-01",
+          "p205-02"
+        ],
+        "format": "txt",
+        "omit_rows": [
+          "리스트 2"
+        ],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "98D8 0E CD 96 00 E6 80 CD 35 :49\n\n98E0 01 CD B7 00 30 F1 AF CD :9A",
+            "replacement": "98D8 0E CD 96 00 E6 80 CD 35 :49\n98E0 01 CD B7 00 30 F1 AF CD :9A",
+            "reason": "Consecutive listing panels continue on the next source row."
+          },
+          {
+            "decision": "Join",
+            "match": "99D8 2A 33 F9 EB CD 09 4B F1 :C4\n\n99E0 32 DC F3 F1 32 DD F3 CD :3A",
+            "replacement": "99D8 2A 33 F9 EB CD 09 4B F1 :C4\n99E0 32 DC F3 F1 32 DD F3 CD :3A",
+            "reason": "Consecutive listing panels continue on the next source row."
+          },
+          {
+            "decision": "Join",
+            "match": "9C28 38 07 ED 5B 33 F9 E7 38 :96\n\n9C30 D9 C3 B5 47 ED 5B 31 F9 :D6",
+            "replacement": "9C28 38 07 ED 5B 33 F9 E7 38 :96\n9C30 D9 C3 B5 47 ED 5B 31 F9 :D6",
+            "reason": "Consecutive listing panels continue on the next source row."
+          }
+        ],
+        "item_slices": {
+          "p204-04": [
+            13,
+            28
+          ]
+        }
+      },
+      "list3": {
+        "items": [
+          "p205-03"
+        ],
+        "format": "txt",
+        "omit_rows": [
+          "리스트 3"
+        ]
+      }
+    },
+    "0027": {
+      "WINDOWTEST": {
+        "items": [
+          "p207-02"
+        ],
+        "format": "pas",
+        "omit_rows": [
+          "그림 1"
+        ]
+      },
+      "WINDOW": {
+        "items": [
+          "p210-01",
+          "p210-02",
+          "p211-01",
+          "p211-02",
+          "p212-01",
+          "p212-02"
+        ],
+        "format": "SYS",
+        "omit_rows": [
+          "리스트 1 : 윈도우를 가능하게 하는 프로시듀어들(WINDOW.SYS)"
+        ],
+        "scan_assembly_columns": {
+          "prefix": " *(?P<ordinal>\\d+):(?: |$)",
+          "first": 1,
+          "rows": 319,
+          "skip_blank_rows": true
+        },
+        "item_slices": {
+          "p212-02": [
+            1,
+            21
+          ]
+        }
+      },
+      "MAKEWIND": {
+        "items": [
+          "p212-02",
+          "p213-01"
+        ],
+        "format": "PRN",
+        "omit_rows": [
+          "리스트 2 : Make Window에서 사용된 기계어 소스(MAKEWIND.PRN)"
+        ],
+        "item_slices": {
+          "p212-02": [
+            22,
+            59
+          ],
+          "p213-01": [
+            1,
+            7
+          ]
+        }
+      },
+      "CALCADDR": {
+        "items": [
+          "p213-01"
+        ],
+        "format": "PRN",
+        "omit_rows": [
+          "리스트 3 : Calc Addr에서 사용된 기계어 소스(CALCADDR.PRN)"
+        ],
+        "item_slices": {
+          "p213-01": [
+            8,
+            55
+          ]
+        }
+      },
+      "SWAPLINE": {
+        "items": [
+          "p213-02"
+        ],
+        "format": "PRN",
+        "omit_rows": [
+          "리스트 4 : Swap Line에서 사용된 기계어 소스(SWAPLINE.PRN)"
+        ]
+      }
+    },
+    "0028": {
+      "CPS2": {
+        "items": [
+          "p219-01",
+          "p219-02",
+          "p219-03",
+          "p219-04"
+        ],
+        "format": "PAS",
+        "omit_rows": [
+          "CPS2.PAS"
+        ],
+        "scan_assembly_columns": {
+          "prefix": " *(?P<ordinal>\\d+):(?: |$)",
+          "first": 1,
+          "rows": 136,
+          "skip_blank_rows": true
+        }
+      },
+      "DEFINE": {
+        "items": [
+          "p220-01",
+          "p220-02"
+        ],
+        "format": "H",
+        "omit_rows": [
+          "DEFINE.H"
+        ],
+        "scan_assembly_columns": {
+          "prefix": " *(?P<ordinal>\\d+):(?: |$)",
+          "first": 1,
+          "rows": 111,
+          "skip_blank_rows": true
+        },
+        "item_slices": {
+          "p220-02": [
+            1,
+            49
+          ]
+        }
+      },
+      "SCREEN": {
+        "items": [
+          "p220-02",
+          "p221-01",
+          "p221-02"
+        ],
+        "format": "H",
+        "omit_rows": [
+          "SCREEN.H"
+        ],
+        "item_slices": {
+          "p220-02": [
+            50,
+            54
+          ],
+          "p221-02": [
+            1,
+            5
+          ]
+        },
+        "scan_assembly_columns": {
+          "prefix": " *(?P<ordinal>\\d+):(?: |$)",
+          "first": 1,
+          "rows": 75,
+          "skip_blank_rows": true
+        }
+      },
+      "DISK": {
+        "items": [
+          "p221-02",
+          "p222-01"
+        ],
+        "format": "H",
+        "omit_rows": [
+          "DISK.H"
+        ],
+        "item_slices": {
+          "p221-02": [
+            6,
+            64
+          ],
+          "p222-01": [
+            1,
+            39
+          ]
+        },
+        "scan_assembly_columns": {
+          "prefix": " *(?P<ordinal>\\d+):(?: |$)",
+          "first": 1,
+          "rows": 96,
+          "skip_blank_rows": true
+        }
+      },
+      "INQ": {
+        "items": [
+          "p222-01",
+          "p222-02",
+          "p223-01"
+        ],
+        "format": "H",
+        "omit_rows": [
+          "INQ.H"
+        ],
+        "item_slices": {
+          "p222-01": [
+            40,
+            62
+          ],
+          "p223-01": [
+            1,
+            46
+          ]
+        },
+        "scan_assembly_columns": {
+          "prefix": " *(?P<ordinal>\\d+):(?: |$)",
+          "first": 1,
+          "rows": 131,
+          "skip_blank_rows": true
+        }
+      },
+      "DISP": {
+        "items": [
+          "p223-01",
+          "p223-02",
+          "p224-01"
+        ],
+        "format": "H",
+        "omit_rows": [
+          "DISP.H"
+        ],
+        "item_slices": {
+          "p223-01": [
+            47,
+            62
+          ],
+          "p224-01": [
+            1,
+            46
+          ]
+        },
+        "scan_assembly_columns": {
+          "prefix": " *(?P<ordinal>\\d+):(?: |$)",
+          "first": 1,
+          "rows": 127,
+          "skip_blank_rows": true
+        }
+      },
+      "MAIN": {
+        "items": [
+          "p224-01",
+          "p224-02",
+          "p225-01",
+          "p225-02",
+          "p226-01",
+          "p226-02",
+          "p227-01"
+        ],
+        "format": "H",
+        "omit_rows": [
+          "MAIN.H"
+        ],
+        "item_slices": {
+          "p224-01": [
+            47,
+            62
+          ],
+          "p227-01": [
+            1,
+            21
+          ]
+        },
+        "scan_assembly_columns": {
+          "prefix": " *(?P<ordinal>\\d+):(?: |$)",
+          "first": 1,
+          "rows": 354,
+          "skip_blank_rows": true
+        }
+      },
+      "SED": {
+        "items": [
+          "p227-01",
+          "p227-02",
+          "p228-01",
+          "p228-02",
+          "p229-01",
+          "p229-02",
+          "p230-01",
+          "p230-02"
+        ],
+        "format": "H",
+        "omit_rows": [
+          "SED.H"
+        ],
+        "item_slices": {
+          "p227-01": [
+            22,
+            62
+          ]
+        },
+        "scan_assembly_columns": {
+          "prefix": " *(?P<ordinal>\\d+):(?: |$)",
+          "first": 1,
+          "rows": 443,
+          "skip_blank_rows": true
+        }
+      }
+    },
+    "0038": {
+      "LDIRRC": {
+        "items": [
+          "p089-04"
+        ],
+        "format": "asm",
+        "omit_rows": [
+          "리스트 3 : RCBIOS의 LDIRRC 테스트 프로그램"
+        ]
+      },
+      "INPTEST": {
+        "items": [
+          "p091-04"
+        ],
+        "format": "asm",
+        "omit_rows": [
+          "리스트 4 : INPTEST.SRC"
+        ],
+        "numbered_rem_source": [
+          110,
+          560,
+          10
+        ]
+      },
+      "RCOTEST": {
+        "items": [
+          "p099-01",
+          "p100-01",
+          "p101-01"
+        ],
+        "format": "MAC",
+        "omit_rows": [
+          "리스트 5 : RCOTEST.MAC"
+        ]
+      },
+      "QUICKKEY": {
+        "items": [
+          "p102-01",
+          "p103-01",
+          "p104-01",
+          "p105-01"
+        ],
+        "format": "MAC",
+        "omit_rows": [
+          "리스트 6 : QUICKKEY.MAC"
+        ]
+      },
+      "RCOS-dump": {
+        "items": [
+          "p106-04",
+          "p106-05",
+          "p106-06",
+          "p107-01",
+          "p107-02"
+        ],
+        "format": "txt",
+        "omit_rows": [
+          "리스트 1 : RCOS.BIN"
+        ]
+      },
+      "RCOS": {
+        "items": [
+          "p107-03"
+        ],
+        "format": "bas",
+        "omit_rows": [
+          "리스트 2 : RCOS.BAS"
+        ]
+      },
+      "RAMDISK-dump": {
+        "items": [
+          "p107-04",
+          "p107-05",
+          "p108-01",
+          "p108-02",
+          "p108-03"
+        ],
+        "format": "txt",
+        "omit_rows": [
+          "리스트 7 : RAMDISK.BIN"
         ]
       }
     }

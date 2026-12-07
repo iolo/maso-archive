@@ -74,3 +74,23 @@ retain their Korean comments. Article 0017's two-line Prolog correction
 is also available in context in the November reader. Twelve December
 articles with mapped code remain.
 All nine exports matched their display, download and browser clipboard copy.
+
+The December mapped-listing pass covers all 16 articles with code
+regions. The 67 exports include five payroll PRG files in article 0003.
+Three file boundaries occur partway down a panel. Article 0026 likewise
+starts its second monitor dump inside the panel containing List 1. Each
+dump retains the addresses and bytes printed for that list.
+
+The CP/M utility in article 0028 restarts its Pascal editor numbers for
+each include file. Each printed filename starts a separate export. The
+exporter checks every ordinal within each file and skips the unnumbered
+space at panel boundaries. Numbered empty source rows remain. Article
+0038's INPTEST assembler source occupies BASIC comment lines 110 through
+560. All 46 payloads match the export after removing their editor wrappers.
+
+The four fractal programs retain the line numbering of their respective
+BASIC dialects. The dBASE article's console transcripts preserve commands
+and results. The explanatory paragraphs after the sessions remain in the
+article text.
+All 67 displayed listings, downloads and browser clipboard copies matched
+the generated files at a 320-pixel viewport.

@@ -419,6 +419,8 @@ def scan_assembly_source(text, layout):
     source_rows = 0
     continuation_pattern = layout.get('continuation_pattern', r'     [0-9A-F]{4} (?:[0-9A-F]{2}){1,4}')
     for row in text.splitlines():
+        if not row and layout.get('skip_blank_rows'):
+            continue
         if not row and layout.get('keep_blank_rows'):
             statements.append(row)
             continue
