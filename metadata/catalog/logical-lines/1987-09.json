@@ -84,6 +84,22 @@
           "?B+10*2"
         ],
         "format": "txt"
+      },
+      "subrom-call": {
+        "block": "body",
+        "prose_rows": [
+          67,
+          68
+        ],
+        "format": "asm"
+      },
+      "subrom-jump": {
+        "block": "body",
+        "prose_rows": [
+          70,
+          72
+        ],
+        "format": "asm"
       }
     },
     "0005": {
@@ -1013,6 +1029,9 @@
     "0027": [
       "a",
       "h"
+    ],
+    "0003": [
+      "body"
     ]
   },
   "mixed_prose_regions": {
@@ -1033,6 +1052,23 @@
       "n",
       "o",
       "p"
+    ],
+    "0003": [
+      "body",
+      "bodyb",
+      "bodyc",
+      "bodyd",
+      "bodye",
+      "bodyf",
+      "bodyg",
+      "bodyh",
+      "bodyi",
+      "bodyj",
+      "bodyk",
+      "bodyl",
+      "bodym",
+      "bodyn",
+      "bodyo"
     ]
   }
 }

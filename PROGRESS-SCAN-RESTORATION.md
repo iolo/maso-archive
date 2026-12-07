@@ -7714,3 +7714,15 @@ In the PRTSTR example both DB directives start distinct lines and the
 second supplies the terminating zero. The two displayed output examples
 that follow are comparisons in the explanatory text. See the
 [restored examples](archive/scans/1987-12/restoration/whole-issue/articles/0038/reading.json).
+
+July 1987 article 0003. The USR entry example increments HL twice
+and then pushes HL. Keep all three instructions. The later POP HL and
+RET are separated by the direction to store the result in the buffer,
+so the return sequence cannot be copied as two adjacent instructions.
+See the [restored USR steps](archive/scans/1987-07/restoration/whole-issue/articles/0003/reading.json).
+
+September 1987 article 0003. The prose explicitly gives two ways to
+enter the MSX2 sub-ROM. The first example ends in CALL 015FH. The
+second starts with PUSH IX and ends in JP 015CH. Export each sequence
+separately, preserving the Korean operand placeholder in both. See the
+[sub-ROM examples](archive/scans/1987-09/restoration/whole-issue/articles/0003/reading.json).

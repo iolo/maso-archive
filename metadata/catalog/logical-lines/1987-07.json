@@ -105,6 +105,14 @@
           "basic"
         ],
         "format": "bas"
+      },
+      "usr-integer-entry": {
+        "block": "steps",
+        "prose_rows": [
+          2,
+          4
+        ],
+        "format": "asm"
       }
     },
     "0005": {
@@ -1303,6 +1311,9 @@
     "0005": [
       "h",
       "j"
+    ],
+    "0003": [
+      "steps"
     ]
   },
   "mixed_prose_regions": {
@@ -1312,6 +1323,9 @@
       "j",
       "k",
       "l"
+    ],
+    "0003": [
+      "steps"
     ]
   }
 }
