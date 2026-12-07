@@ -8253,3 +8253,11 @@ Compared the before and after row spans for every BASIC export. All
 previous spans remain covered, with 1,416 additional boundaries across
 281 exports in 38 paper witnesses. The reader audit passed across all
 7,741 exports.
+
+Collection numbered BASIC review, compact NEXT statements. April 1984
+article 0026 opens loops for I and J at lines 1150 and 1160, reads
+A(I,J) at 1170, and closes both with NEXTJ,I at 1180. Recognized a
+single attached loop variable followed by a comma, colon or row end.
+The collection comparison added 246 Keep boundaries across 45 exports
+and retained every previous span. Verified that NEXTITEM alone does
+not match this rule. The reader audit passed across 7,741 exports.
