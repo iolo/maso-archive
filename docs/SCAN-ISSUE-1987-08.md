@@ -74,3 +74,18 @@ instruction to enter a backslash for the won glyph. The bulletin
 provides two independent corrections, one for the resident calculator
 in June and one for July's AFTER listing. All thirteen files matched
 their reader entries. Fourteen mapped articles and volume checks remain.
+
+August now has 71 exports across seventeen articles. In the graphics
+converter, line 520 wraps halfway through the branch destination 3000.
+The scan confirms that its final zero belongs with the preceding 300.
+The following line 530 carries a separately printed single-digit
+checksum of 0. Its BASIC export starts at 530. All 233 statements
+retain the source text after their checksum prefixes.
+
+The AutoCAD menu lesson explicitly uses a trailing plus to continue a
+menu item and explains that spaces matter. Keep those newlines. The
+structured BASIC examples separate each program from its run session.
+The SIMCGA generator follows the code and both DATA panels in order.
+All 71 files matched the generated reader entries. Regenerating the
+April reader after the checksum change produced byte-identical output.
+Articles 0005, 0006 and 0011 and the volume checks remain.

@@ -38,6 +38,57 @@
         ]
       }
     },
+    "0003": {
+      "basic": {
+        "items": [
+          "basic"
+        ],
+        "format": "bas"
+      },
+      "asm": {
+        "items": [
+          "asm"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "[ 0-9A-F']{22}",
+          "rows": 22,
+          "keep_blank_rows": true
+        }
+      }
+    },
+    "0007": {
+      "rom1": {
+        "items": [
+          "rom1"
+        ],
+        "format": "txt"
+      },
+      "rom4": {
+        "items": [
+          "rom4"
+        ],
+        "format": "txt"
+      },
+      "example": {
+        "items": [
+          "example"
+        ],
+        "format": "txt"
+      },
+      "rom7": {
+        "items": [
+          "rom7"
+        ],
+        "format": "txt"
+      },
+      "msg": {
+        "items": [
+          "msg"
+        ],
+        "format": "txt"
+      }
+    },
     "0008": {
       "linear": {
         "items": [
@@ -48,6 +99,249 @@
       "binary": {
         "items": [
           "binary"
+        ],
+        "format": "bas"
+      }
+    },
+    "0012": {
+      "link1": {
+        "items": [
+          "link1"
+        ],
+        "format": "txt"
+      },
+      "link2": {
+        "items": [
+          "link2"
+        ],
+        "format": "txt"
+      },
+      "f5": {
+        "items": [
+          "f5"
+        ],
+        "format": "asm"
+      },
+      "assemble": {
+        "items": [
+          "assemble"
+        ],
+        "format": "txt"
+      },
+      "link3": {
+        "items": [
+          "link3"
+        ],
+        "format": "txt"
+      },
+      "ex1": {
+        "items": [
+          "ex1"
+        ],
+        "format": "asm"
+      },
+      "ex2a": {
+        "items": [
+          "ex2a"
+        ],
+        "format": "asm"
+      },
+      "kit1": {
+        "items": [
+          "kit1"
+        ],
+        "format": "asm"
+      }
+    },
+    "0013": {
+      "procSyntax": {
+        "items": [
+          "procSyntax"
+        ],
+        "format": "txt"
+      },
+      "l1": {
+        "items": [
+          "l1"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          3
+        ]
+      },
+      "l1-session": {
+        "items": [
+          "l1"
+        ],
+        "item_rows": [
+          4,
+          9
+        ],
+        "format": "txt"
+      },
+      "l2": {
+        "items": [
+          "l2"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          8
+        ]
+      },
+      "l2-session": {
+        "items": [
+          "l2"
+        ],
+        "item_rows": [
+          9,
+          14
+        ],
+        "format": "txt"
+      },
+      "l3": {
+        "items": [
+          "l3"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          12
+        ]
+      },
+      "l3-session": {
+        "items": [
+          "l3"
+        ],
+        "item_rows": [
+          13,
+          17
+        ],
+        "format": "txt"
+      },
+      "l4": {
+        "items": [
+          "l4"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          7
+        ]
+      },
+      "l4-session": {
+        "items": [
+          "l4"
+        ],
+        "item_rows": [
+          8,
+          15
+        ],
+        "format": "txt"
+      },
+      "l5": {
+        "items": [
+          "l5"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          14
+        ]
+      },
+      "l5-session": {
+        "items": [
+          "l5"
+        ],
+        "item_rows": [
+          15,
+          24
+        ],
+        "format": "txt"
+      },
+      "l6": {
+        "items": [
+          "l6"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          7
+        ]
+      },
+      "l6-session": {
+        "items": [
+          "l6"
+        ],
+        "item_rows": [
+          8,
+          13
+        ],
+        "format": "txt"
+      },
+      "l7": {
+        "items": [
+          "l7"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          4
+        ]
+      },
+      "l7-session": {
+        "items": [
+          "l7"
+        ],
+        "item_rows": [
+          5,
+          8
+        ],
+        "format": "txt"
+      },
+      "l8": {
+        "items": [
+          "l8"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          4
+        ]
+      },
+      "l8-session": {
+        "items": [
+          "l8"
+        ],
+        "item_rows": [
+          5,
+          8
+        ],
+        "format": "txt"
+      },
+      "hex1": {
+        "items": [
+          "hex1"
+        ],
+        "format": "txt"
+      }
+    },
+    "0014": {
+      "converter": {
+        "items": [
+          "src1"
+        ],
+        "format": "bas",
+        "basic_checksum_prefix": true
+      }
+    },
+    "0015": {
+      "generator": {
+        "items": [
+          "basic",
+          "data1",
+          "data2"
         ],
         "format": "bas"
       }
@@ -71,6 +365,147 @@
       "DISKPREP": {
         "items": [
           "loader"
+        ],
+        "format": "bas"
+      }
+    },
+    "0030": {
+      "SPRLIB": {
+        "items": [
+          "lib1"
+        ],
+        "format": "txt"
+      },
+      "GAMEIO": {
+        "items": [
+          "io1"
+        ],
+        "format": "txt"
+      },
+      "BATTLE": {
+        "items": [
+          "game1"
+        ],
+        "format": "txt"
+      }
+    },
+    "0031": {
+      "screen-menu": {
+        "items": [
+          "list"
+        ],
+        "format": "mnu",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "[POLYGON]^C^C(Setq Pt1 +\n(Getpoint",
+            "reason": "The article instructs the reader to end a continued menu item with a plus sign. The following newline and the spaces in the command stream are significant."
+          }
+        ]
+      }
+    },
+    "0035": {
+      "sheet1": {
+        "items": [
+          "sheet1"
+        ],
+        "format": "tsv"
+      },
+      "sheet2": {
+        "items": [
+          "sheet2"
+        ],
+        "format": "tsv"
+      },
+      "sheet3": {
+        "items": [
+          "sheet3"
+        ],
+        "format": "tsv"
+      },
+      "sheet4": {
+        "items": [
+          "sheet4"
+        ],
+        "format": "tsv"
+      }
+    },
+    "0036": {
+      "one": {
+        "items": [
+          "one"
+        ],
+        "format": "bas"
+      },
+      "two": {
+        "items": [
+          "two"
+        ],
+        "format": "bas"
+      },
+      "three": {
+        "items": [
+          "three"
+        ],
+        "format": "bas"
+      },
+      "QBMAIN": {
+        "items": [
+          "fourmain"
+        ],
+        "format": "bas"
+      },
+      "QBSUB": {
+        "items": [
+          "foursub"
+        ],
+        "format": "bas"
+      },
+      "five": {
+        "items": [
+          "five"
+        ],
+        "format": "bas"
+      },
+      "six": {
+        "items": [
+          "six"
+        ],
+        "format": "bas"
+      },
+      "inline": {
+        "items": [
+          "inline"
+        ],
+        "format": "bas"
+      },
+      "HANGULE": {
+        "items": [
+          "seven"
+        ],
+        "format": "asm"
+      },
+      "HANINP": {
+        "items": [
+          "eight"
+        ],
+        "format": "asm"
+      },
+      "hangule": {
+        "items": [
+          "nine"
+        ],
+        "format": "inc"
+      },
+      "HANSAMBO": {
+        "items": [
+          "ten"
+        ],
+        "format": "asm"
+      },
+      "eleven": {
+        "items": [
+          "eleven"
         ],
         "format": "bas"
       }
@@ -105,6 +540,20 @@
           "first": 0,
           "rows": 767
         }
+      }
+    },
+    "0050": {
+      "tcc": {
+        "items": [
+          "tcc"
+        ],
+        "format": "txt"
+      },
+      "tc": {
+        "items": [
+          "tc"
+        ],
+        "format": "txt"
       }
     }
   }
