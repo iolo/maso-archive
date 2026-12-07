@@ -9493,3 +9493,11 @@ addresses by eight. The echo disassembler prints eight data columns
 and a separate checksum column. Its transcribed A2AB row falls between
 A2A0 and A2B0 and retains its own boundary. All 299 August exports
 matched the prior reader build.
+
+August 1984 articles 0018, 0019, 0028–0030, 0041 and 0043. Verified
+125 Keep boundaries in 19 examples. Both shape tables have consecutive
+relative addresses, including the spaced hex digits in the second
+table. In article 0029 the punctuated object byte at 0330 has its own
+BRK row between 032F and 0331. The sorting transcript has nine indexed
+records before sorting and nine after it. All 299 August exports
+matched the preceding build.

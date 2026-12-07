@@ -4140,7 +4140,8 @@
     "0018": {
       "z80-117-ld-register-transfer": {
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. Distinct LD instructions copy D and E."
       },
       "z80-117-pop-de-example": {
         "format": "asm",
@@ -4156,7 +4157,8 @@
       },
       "z80-117-push-pop-transfer": {
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. PUSH and POP form two instructions."
       },
       "z80-118-jp-2000-example": {
         "format": "asm",
@@ -4216,7 +4218,8 @@
       },
       "z80-conditional-jump-examples": {
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 4 internal breaks. Each row gives a complete conditional branch with its target."
       },
       "z80-cpm-list1-assembly": {
         "format": "txt",
@@ -4260,7 +4263,8 @@
       },
       "z80-cpm-monitor": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 3 internal breaks. The A prompt precedes DDT and its two commands."
       },
       "z80-cpm-support-dump-05": {
         "format": "txt",
@@ -4284,15 +4288,18 @@
       },
       "z80-jump-address-example": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 5 internal breaks. Six instruction addresses distinguish two absolute jumps and four relative jumps."
       },
       "z80-register-indirect-examples": {
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 2 internal breaks. Three JP instructions use distinct register pairs."
       },
       "z80-sorting-output": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 20 internal breaks. The nine numbered input records and nine numbered sorted records are separated by the count and sorting message."
       },
       "z80-spc-list1-assembly": {
         "format": "txt",
@@ -4331,7 +4338,8 @@
       },
       "z80-upper-bound-examples": {
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. The comparison precedes the conditional jump."
       },
       "z80-spc-list1-source": {
         "blocks": [
@@ -4719,7 +4727,8 @@
         ],
         "block_kind": "prose",
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 10 internal breaks. The heading precedes consecutive relative addresses, one shape-table byte per row."
       },
       "two-shape-address-table": {
         "blocks": [
@@ -4730,7 +4739,8 @@
         ],
         "block_kind": "prose",
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 17 internal breaks. The heading precedes consecutive relative addresses, one shape-table byte per row."
       }
     },
     "0023": {
@@ -5503,13 +5513,15 @@
     "0028": {
       "ASMGEN-input-data-template": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 16 internal breaks. Each header introduces mapping rows terminated by END. Vertical ellipses mark omitted rows or groups."
       }
     },
     "0029": {
       "assembly-listing": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 31 internal breaks. Instruction addresses run through RTS at 032D and seven consecutive BRK rows. The dot attached to 00 at 0330 does not interrupt the address progression."
       },
       "editor-list-command": {
         "block": "main-listing-p218-left-1",
@@ -5518,7 +5530,8 @@
         "rows": [
           1,
           2
-        ]
+        ],
+        "boundary_review": "Keep 1 internal break. The LIST command precedes a blank separator."
       },
       "loader-listing": {
         "loader-listing:20:1": [
@@ -6478,7 +6491,8 @@
       },
       "cursor-readback-example": {
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 4 internal breaks. The register selection, port output, port input, memory store and return occupy distinct instruction rows."
       },
       "CRTC-initialization-list2-source": {
         "blocks": [
@@ -6567,7 +6581,8 @@
     "0041": {
       "echo-crlf": {
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 3 internal breaks. Each character load is followed by its own output call."
       },
       "echo-disassembler-dump": {
         "format": "txt",
@@ -6624,11 +6639,13 @@
       },
       "echo-pass1": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 3 internal breaks. The command precedes the pass status, counters and prompt."
       },
       "echo-pass2": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. The pass command precedes the printer query."
       }
     },
     "0043": {
@@ -6647,7 +6664,8 @@
       },
       "indexed-store-example": {
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. The load and store occupy separate instruction rows."
       },
       "indirect-x-example": {
         "format": "asm",
@@ -6701,7 +6719,8 @@
       "test-program-one": {},
       "zero-page-example": {
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. The load and store occupy separate instruction rows."
       },
       "zero-page-load": {
         "format": "asm",
