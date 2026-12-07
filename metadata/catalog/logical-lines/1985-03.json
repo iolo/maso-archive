@@ -48,7 +48,15 @@
         "format": "bas",
         "joins": [],
         "printed_example_marker": "\t③",
-        "boundary_review": "Keep the numbered BASIC statement starts. Blank rows separate the PRINT statements that display successive matrices."
+        "boundary_review": "Keep all 4 internal breaks. Every logical row starts with a distinct increasing BASIC line number. Blank separators between complete statements are removed.",
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "\n\n110 PRINT \" B = \"; & B = PNT(10)",
+            "replacement": "\n110 PRINT \" B = \"; & B = PNT(10)",
+            "reason": "Both numbered statements are complete. Keep a single newline between them."
+          }
+        ]
       },
       "example-04": {
         "block": "ex3to7-code",
@@ -59,7 +67,15 @@
         "format": "bas",
         "joins": [],
         "printed_example_marker": "\t④",
-        "boundary_review": "Keep the numbered BASIC statement starts. Blank rows separate the PRINT statements that display successive matrices."
+        "boundary_review": "Keep all 4 internal breaks. Every logical row starts with a distinct increasing BASIC line number. Blank separators between complete statements are removed.",
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "\n\n110 PRINT \" B = \"; & B = PNT(10)",
+            "replacement": "\n110 PRINT \" B = \"; & B = PNT(10)",
+            "reason": "Both numbered statements are complete. Keep a single newline between them."
+          }
+        ]
       },
       "example-05": {
         "block": "ex3to7-code",
@@ -70,7 +86,15 @@
         "format": "bas",
         "joins": [],
         "printed_example_marker": "\t⑤",
-        "boundary_review": "Keep the numbered BASIC statement starts. Blank rows separate the PRINT statements that display successive matrices."
+        "boundary_review": "Keep all 4 internal breaks. Every logical row starts with a distinct increasing BASIC line number. Blank separators between complete statements are removed.",
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "\n\n110 PRINT \" B = \"; & B = PNT(10)",
+            "replacement": "\n110 PRINT \" B = \"; & B = PNT(10)",
+            "reason": "Both numbered statements are complete. Keep a single newline between them."
+          }
+        ]
       },
       "example-06": {
         "block": "ex3to7-code",
@@ -81,7 +105,15 @@
         "format": "bas",
         "joins": [],
         "printed_example_marker": "\t⑥",
-        "boundary_review": "Keep the numbered BASIC statement starts. Blank rows separate the PRINT statements that display successive matrices."
+        "boundary_review": "Keep all 4 internal breaks. Every logical row starts with a distinct increasing BASIC line number. Blank separators between complete statements are removed.",
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "\n\n110 PRINT \" B = \"; & B = PNT(12)",
+            "replacement": "\n110 PRINT \" B = \"; & B = PNT(12)",
+            "reason": "Both numbered statements are complete. Keep a single newline between them."
+          }
+        ]
       },
       "example-07": {
         "block": "ex3to7-code",
@@ -92,7 +124,15 @@
         "format": "bas",
         "joins": [],
         "printed_example_marker": "\t⑦",
-        "boundary_review": "Keep the numbered BASIC statement starts. Blank rows separate the PRINT statements that display successive matrices."
+        "boundary_review": "Keep all 4 internal breaks. Every logical row starts with a distinct increasing BASIC line number. Blank separators between complete statements are removed.",
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "\n\n110 PRINT \" B = \"; & B = PNT(12)",
+            "replacement": "\n110 PRINT \" B = \"; & B = PNT(12)",
+            "reason": "Both numbered statements are complete. Keep a single newline between them."
+          }
+        ]
       },
       "example-08": {
         "blocks": [
@@ -101,7 +141,21 @@
         "format": "bas",
         "joins": [],
         "printed_example_marker": "\t⑧",
-        "boundary_review": "Keep the numbered BASIC statement starts. Blank rows separate the PRINT statements that display successive matrices."
+        "boundary_review": "Keep all 5 internal breaks. Every logical row starts with a distinct increasing BASIC line number. Blank separators between complete statements are removed.",
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "100 PRINT \" A = \"; & A = PNT(10)\t⑧\n\n110 PRINT \" B = \"; & B = PNT(10)",
+            "replacement": "100 PRINT \" A = \"; & A = PNT(10)\t⑧\n110 PRINT \" B = \"; & B = PNT(10)",
+            "reason": "Both numbered statements are complete. Keep a single newline between them."
+          },
+          {
+            "decision": "Join",
+            "match": "110 PRINT \" B = \"; & B = PNT(10)\n\n120 PRINT \" C = \"; & C = PNT(10)",
+            "replacement": "110 PRINT \" B = \"; & B = PNT(10)\n120 PRINT \" C = \"; & C = PNT(10)",
+            "reason": "Both numbered statements are complete. Keep a single newline between them."
+          }
+        ]
       },
       "example-09": {
         "blocks": [
@@ -325,7 +379,45 @@
             "replacement": "340 PRINT \"R^2\";: HTAB (24): PRINT \": \"; SQR (R)"
           }
         ],
-        "boundary_review": "Keep the numbered statement starts from 5 through 350. Each blank separator falls between complete numbered statements, including the separator before NEXT I at line 290."
+        "boundary_review": "Keep all 35 internal breaks. Every logical row starts with a distinct increasing BASIC line number. Blank separators between complete statements are removed.",
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "5 PRINT CHR$ (4)\"BRUN MATRICES\"\n\n10 HOME",
+            "replacement": "5 PRINT CHR$ (4)\"BRUN MATRICES\"\n10 HOME",
+            "reason": "Both numbered statements are complete. Keep a single newline between them."
+          },
+          {
+            "decision": "Join",
+            "match": "40 IF M1 > = N THEN PRINT : PRINT \"TOO FEW OBSERVATIONS \": STOP\n\n50 DIM X(N,M1),XA(M1,N),Y(N,1),B(M1,1),E(N,1),EA(1,N),S(M1,M1)",
+            "replacement": "40 IF M1 > = N THEN PRINT : PRINT \"TOO FEW OBSERVATIONS \": STOP\n50 DIM X(N,M1),XA(M1,N),Y(N,1),B(M1,1),E(N,1),EA(1,N),S(M1,M1)",
+            "reason": "Both numbered statements are complete. Keep a single newline between them."
+          },
+          {
+            "decision": "Join",
+            "match": "70 PRINT : PRINT \"INPUT THE ELEMENTS OF THE Y-VECTOR\": PRINT\n\n80 FOR I = 1 TO N",
+            "replacement": "70 PRINT : PRINT \"INPUT THE ELEMENTS OF THE Y-VECTOR\": PRINT\n80 FOR I = 1 TO N",
+            "reason": "Both numbered statements are complete. Keep a single newline between them."
+          },
+          {
+            "decision": "Join",
+            "match": "180 IF S(0,0) = 0 THEN PRINT \"THE S-MATRIX IS SINGULAR\": STOP\n\n190 PRINT : PRINT \"THE LEAST SQUARES EQUATION EQUALS \": PRINT",
+            "replacement": "180 IF S(0,0) = 0 THEN PRINT \"THE S-MATRIX IS SINGULAR\": STOP\n190 PRINT : PRINT \"THE LEAST SQUARES EQUATION EQUALS \": PRINT",
+            "reason": "Both numbered statements are complete. Keep a single newline between them."
+          },
+          {
+            "decision": "Join",
+            "match": "190 PRINT : PRINT \"THE LEAST SQUARES EQUATION EQUALS \": PRINT\n\n200 PRINT \"Y = \";B(1,1);",
+            "replacement": "190 PRINT : PRINT \"THE LEAST SQUARES EQUATION EQUALS \": PRINT\n200 PRINT \"Y = \";B(1,1);",
+            "reason": "Both numbered statements are complete. Keep a single newline between them."
+          },
+          {
+            "decision": "Join",
+            "match": "280 PRINT I; TAB( 4);Y(I,1); TAB(16);EA(1,I); TAB( 29);E(I,1)\n\n290 NEXT I: PRINT",
+            "replacement": "280 PRINT I; TAB( 4);Y(I,1); TAB(16);EA(1,I); TAB( 29);E(I,1)\n290 NEXT I: PRINT",
+            "reason": "Both numbered statements are complete. Keep a single newline between them."
+          }
+        ]
       },
       "mat-syntax": {
         "block": "usage",
@@ -353,7 +445,7 @@
             "replacement": "함 수 SGN, INT, ABS, USR, FRE, PDL, POS, SQR, RND, LOG, EXP, COS, SIN, TAN, ATN, PEEK"
           }
         ],
-        "boundary_review": "Keep the break between two separately labeled lists of operators and functions."
+        "boundary_review": "Keep one internal break. The operator list and the function list each begin with their own heading."
       }
     },
     "0002": {

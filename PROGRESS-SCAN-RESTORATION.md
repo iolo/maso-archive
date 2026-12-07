@@ -8203,3 +8203,8 @@ boundaries in eight BASIC exports. The bare 20 in the reset example,
 repeated PRINT line numbers in the accounting program, and the exam's
 out-of-order assignments and indented answer targets each start separate
 printed rows. Rebuilt the volume and matched all 30 reader entries.
+
+March 1985, article 0001. Removed 13 blank separators between numbered
+BASIC statements across matrix examples 3–8 and the regression application.
+Kept the separate operator and function headings. Rebuilt the volume and
+verified that only the 13 empty rows changed in the seven BASIC exports.
