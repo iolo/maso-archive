@@ -5883,3 +5883,18 @@ the 918 reader-linked C, C++ and header files found one other pair
 without a trailing backslash on its first row. December 1992 article
 0026 ends one printf call there and starts the next help message.
 The collection totals above now count only paths in the reader inventory.
+
+Makefile review for August 1991 article 0020, September 1991 article
+0014 and July 1995 articles 0017 and 0054. Sixteen Keep records across
+four makefiles preserve target-to-command breaks, separate commands,
+and both inline linker response files. The fifth makefile, the Taskman
+build, already has two reviewed joins between a command and its printed
+argument continuation. Command spelling and indentation follow the
+restored text.
+
+September 1991 article 0014 ends with a blank row after rc exam.exe.
+Recording a Keep decision previously consumed that row. The PDF block
+exporter now applies boundary decisions directly to the restored text.
+This also recovers the final blank row following RETURN in the same
+volume's article 0011 BASIC listing. The September makefile regression
+compares the export with the entire archived text block.

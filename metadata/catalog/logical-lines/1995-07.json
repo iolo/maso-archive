@@ -105,7 +105,34 @@
           "d-make-code"
         ],
         "format": "mak",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "edit : main.odisplay.outils.o\n  cc -oedit main.odisplay.outils.o",
+            "reason": "The target and its indented recipe start on separate rows. Each command occupies its own row."
+          },
+          {
+            "decision": "Keep",
+            "match": "main.o : main.cdefs.h\n  cc -cmain.c",
+            "reason": "The target and its indented recipe start on separate rows. Each command occupies its own row."
+          },
+          {
+            "decision": "Keep",
+            "match": "display.o : display.cdefs.hbuffer.h\n  cc -cdisplay.c",
+            "reason": "The target and its indented recipe start on separate rows. Each command occupies its own row."
+          },
+          {
+            "decision": "Keep",
+            "match": "utils.o : utils.cdefs.h\n  cc -cutils.c",
+            "reason": "The target and its indented recipe start on separate rows. Each command occupies its own row."
+          },
+          {
+            "decision": "Keep",
+            "match": "clean:\n    rmedit main.odisplay.outils.o",
+            "reason": "The target and its indented recipe start on separate rows. Each command occupies its own row."
+          }
+        ]
       },
       "d-flex-code": {
         "blocks": [
@@ -296,7 +323,34 @@
           "f-makefile-code"
         ],
         "format": "mak",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "test: main.o sample1.o sample2.o samasm.o $(LIBF)\n  cc -o test main.o sample1.o sample2.o samasm.o $(LIBF)",
+            "reason": "The target and its indented recipe start on separate rows. Each command occupies its own row."
+          },
+          {
+            "decision": "Keep",
+            "match": "main.o: main.c\n    cc -c main.c",
+            "reason": "The target and its indented recipe start on separate rows. Each command occupies its own row."
+          },
+          {
+            "decision": "Keep",
+            "match": "sample1.o: sample1.c\n      cc -c sample1.c",
+            "reason": "The target and its indented recipe start on separate rows. Each command occupies its own row."
+          },
+          {
+            "decision": "Keep",
+            "match": "sample2.o: sample2.c\n      cc -o sample2.c",
+            "reason": "The target and its indented recipe start on separate rows. Each command occupies its own row."
+          },
+          {
+            "decision": "Keep",
+            "match": "samasm.o: samasm.s\n      as -o samasm.s",
+            "reason": "The target and its indented recipe start on separate rows. Each command occupies its own row."
+          }
+        ]
       },
       "f-dos-gcc-syntax": {
         "blocks": [

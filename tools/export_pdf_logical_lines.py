@@ -5,7 +5,7 @@ import json
 import re
 from pathlib import Path
 
-from tools.export_april_1984_logical_lines import build as export_april, logical_text
+from tools.export_april_1984_logical_lines import apply_boundaries, build as export_april, logical_text
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -804,8 +804,12 @@ def export(plan, output, reader=None):
                     rows[index] = rows[index][len(prefix):]
                     text = ''.join(rows)
                 text = apply_joins(text, spec, group)
-                if any(field in spec for field in ('annotation_suffixes', 'omit_rows', 'boundaries')):
+                if 'annotation_suffixes' in spec or 'omit_rows' in spec:
                     text = logical_text([{'text': text}], spec)
+                elif spec.get('boundaries'):
+                    text = apply_boundaries(text, spec['boundaries'])
+                    if not text.endswith('\n'):
+                        text += '\n'
                 if 'scan_assembly_columns' in spec:
                     layout = spec['scan_assembly_columns']
                     preamble = layout.get('preamble', '')

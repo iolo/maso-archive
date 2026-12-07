@@ -959,7 +959,29 @@
           "himem-b-p296-list4-code-right"
         ],
         "format": "mak",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "!IF $(DEBUG)\n    $(LRF) @<<$(PROJ).lrf\n$(RT_OBJS) $(OBJS: = +^\n),$@,$(MAPFILE_D),$(LLIBS_D) $(LIBS),$(DEF_FILE) $(LFLAGS_G) $(LFLAGS_D);\n<<\n!ELSE",
+            "reason": "The conditional directive selects an inline response file. Its opening command, caret continuation, response arguments and closing double angle bracket occupy separate rows."
+          },
+          {
+            "decision": "Keep",
+            "match": "!ELSE\n    $(LRF) @<<$(PROJ).lrf\n$(RT_OBJS) $(OBJS: = +^\n),$@,$(MAPFILE_R),$(LLIBS_R) $(LIBS),$(DEF_FILE) $(LFLAGS_G) $(LFLAGS_R);\n<<\n!ENDIF",
+            "reason": "The conditional directive selects an inline response file. Its opening command, caret continuation, response arguments and closing double angle bracket occupy separate rows."
+          },
+          {
+            "decision": "Keep",
+            "match": "run: $(PROJ).exe\n    $(PROJ).exe $(RUNFLAGS)",
+            "reason": "The target and its indented recipe start on separate rows. Each command occupies its own row."
+          },
+          {
+            "decision": "Keep",
+            "match": "debug: $(PROJ).exe\n    CV $(CVFLAGS) $(PROJ).exe $(RUNFLAGS)",
+            "reason": "The target and its indented recipe start on separate rows. Each command occupies its own row."
+          }
+        ]
       }
     },
     "0029": {

@@ -654,7 +654,19 @@
           "b-p280-make"
         ],
         "format": "mak",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "exam.obj: exam.c\n    cl -c -AS -Gsw -Oas -Zpe exam.c",
+            "reason": "The target and its indented recipe start on separate rows. Each command occupies its own row."
+          },
+          {
+            "decision": "Keep",
+            "match": "exam.exe: exam.obj exam.def\n    link /NOD exam,,, libw slibcew, exam.def\n    rc exam.exe",
+            "reason": "The target and its indented recipe start on separate rows. Each command occupies its own row."
+          }
+        ]
       }
     },
     "0015": {

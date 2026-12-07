@@ -20,6 +20,18 @@ def checked_input(pin):
     return read(path)
 
 
+def apply_boundaries(text, decisions):
+    for decision in decisions:
+        old = decision['match']
+        if text.count(old) != 1:
+            raise ValueError(f'Boundary evidence changed: {old!r}')
+        if decision['decision'] == 'Join':
+            text = text.replace(old, decision['replacement'])
+        elif decision['decision'] not in ('Keep', 'Uncertain'):
+            raise ValueError('Unknown decision')
+    return text
+
+
 def logical_text(items, unit):
     text = '\n'.join(item['text'].removesuffix('\n') for item in items)
     for annotation in unit.get('annotation_suffixes', []):
@@ -30,14 +42,7 @@ def logical_text(items, unit):
         if not suffix or '\n' in suffix or count < 1 or framed.count(marker) != count:
             raise ValueError(f'Annotation evidence changed: {suffix!r}')
         text = framed.replace(marker, '\n').removesuffix('\n')
-    for decision in unit.get('boundaries', []):
-        old = decision['match']
-        if text.count(old) != 1:
-            raise ValueError(f'Boundary evidence changed: {old!r}')
-        if decision['decision'] == 'Join':
-            text = text.replace(old, decision['replacement'])
-        elif decision['decision'] not in ('Keep', 'Uncertain'):
-            raise ValueError('Unknown decision')
+    text = apply_boundaries(text, unit.get('boundaries', []))
     for block in unit.get('omit_blocks', []):
         framed = '\n' + text + '\n'
         target = '\n' + '\n'.join(block) + '\n'

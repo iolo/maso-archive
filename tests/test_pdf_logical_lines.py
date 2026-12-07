@@ -8,6 +8,19 @@ from tools.export_pdf_logical_lines import ROOT, export, read
 
 
 class PDFLogicalLines(unittest.TestCase):
+    def test_makefile_keep_preserves_final_blank_row(self):
+        plan = read(ROOT / 'metadata/catalog/logical-lines/1991-09.json')
+        group = 'b-p280-make'
+        article = '0014'
+        plan['articles'] = {article: {group: plan['articles'][article][group]}}
+        source = ROOT / 'archive/pdf/1991-09/restoration/whole-issue/articles/0014/article.json'
+        block, = (b for b in read(source)['blocks'] if b['id'] == group)
+        with TemporaryDirectory() as folder:
+            export(plan, Path(folder))
+            text = (Path(folder) / article / f'{group}.mak').read_text()
+        self.assertTrue(text.endswith('rc exam.exe\n\n'))
+        self.assertEqual(text, block['text'])
+
     def test_november_numbered_program_boundaries(self):
         plan = read(ROOT / 'metadata/catalog/logical-lines/1983-11.json')
         programs = [
@@ -250,8 +263,8 @@ class PDFLogicalLines(unittest.TestCase):
                     self.assertTrue(entry['blocks'])
                     displayed[str(path.relative_to(root).with_suffix(''))] = entry['text']
             self.assertEqual(set(displayed), set(counts))
-            self.assertEqual(len(counts), 173)
-            self.assertEqual(sum(counts.values()), 4931)
+            self.assertEqual(len(counts), 195)
+            self.assertEqual(sum(counts.values()), 5024)
             raccoon = (root / '0031/raccoon-basic.bas').read_text().splitlines()
             self.assertEqual(len(raccoon), 172)
             self.assertIn('50 SC=0:NU$="⟦G-r32-050⟧":NU=8:ROUND=1', raccoon)
