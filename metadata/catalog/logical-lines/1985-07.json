@@ -1027,7 +1027,14 @@
         "items": [
           "listing-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0300- A9 0B     LDA #$0B\n0302- 85 36     STA $36\n0304- A9 03     LDA #$03\n0306- 85 37     STA $37\n0308- 4C 51 A8  JMP $A851\n030B- 8D 23 03  STA $0323\n030E- C9 A2     CMP #$A2\n0310- F0 07     BEQ $0319\n0312- AD 23 03  LDA $0323\n0315- 20 F0 FD  JSR $FDF0\n0318- 60        RTS\n0319- AD 23 03  LDA $0323\n031C- 20 F0 FD  JSR $FDF0\n031F- 20 8E FD  JSR $FD8E\n0322- 60        RTS",
+            "reason": "Each disassembly row has an address, instruction bytes and a mnemonic field. From 0300 through the last row at 0322, each next address advances by the preceding instruction byte count."
+          }
+        ]
       }
     },
     "0018": {

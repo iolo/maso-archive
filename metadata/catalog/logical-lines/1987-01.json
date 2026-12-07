@@ -1184,25 +1184,53 @@
         "items": [
           "first-x"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0315-  A5 FE     LDA $FE\n0317-  A6 FF     LDX $FF\n0319-  18        CLC\n031A-  69 02     ADC #$02\n031C-  90 01     BCC $031F\n031E-  E8        INX\n031F-  85 AF     STA $AF\n0321-  86 B0     STX $B0\n0323-  60        RTS",
+            "reason": "Each disassembly row has an address, instruction bytes and a mnemonic field. From 0315 through the last row at 0323, each next address advances by the preceding instruction byte count."
+          }
+        ]
       },
       "second-x": {
         "items": [
           "second-x"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0315-  A5 FE     LDA $FE\n0317-  18        CLC\n0318-  69 02     ADC #$02\n031A-  A6 FF     LDX $FF\n031C-  90 01     BCC $031F\n031E-  E8        INX\n031F-  85 AF     STA $AF\n0321-  86 B0     STX $B0\n0323-  60        RTS",
+            "reason": "Each disassembly row has an address, instruction bytes and a mnemonic field. From 0315 through the last row at 0323, each next address advances by the preceding instruction byte count."
+          }
+        ]
       },
       "with-y": {
         "items": [
           "with-y"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0315-  A5 FE     LDA $FE\n0317-  18        CLC\n0318-  69 02     ADC #$02\n031A-  A4 FF     LDY $FF\n031C-  90 01     BCC $031F\n031E-  C8        INY\n031F-  85 AF     STA $AF\n0321-  84 B0     STY $B0\n0323-  60        RTS",
+            "reason": "Each disassembly row has an address, instruction bytes and a mnemonic field. From 0315 through the last row at 0323, each next address advances by the preceding instruction byte count."
+          }
+        ]
       },
       "with-memory": {
         "items": [
           "with-memory"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0315-  A5 FE     LDA $FE\n0317-  18        CLC\n0318-  69 02     ADC #$02\n031A-  85 AF     STA $AF\n031C-  90 02     BCC $0320\n031E-  E6 FF     INC $FF\n0320-  A5 FF     LDA $FF\n0322-  85 B0     STA $B0\n0324-  60        RTS",
+            "reason": "Each disassembly row has an address, instruction bytes and a mnemonic field. From 0315 through the last row at 0324, each next address advances by the preceding instruction byte count."
+          }
+        ]
       },
       "missing-op": {
         "items": [

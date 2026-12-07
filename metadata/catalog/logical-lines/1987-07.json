@@ -303,7 +303,14 @@
         "items": [
           "list3"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "D61A- A5 67    LDA $67\nD61C- A6 68    LDX $68\nD61E- A0 01    LDY #$01\nD620- 85 9B    STA $9B\nD622- 86 9C    STX $9C\nD624- B1 9B    LDA ($9B),Y\nD626- F0 1F    BEQ $D647\nD628- C8       INY\nD629- C8       INY\nD62A- A5 51    LDA $51\nD62C- D1 9B    CMP ($9B),Y\nD62E- 90 18    BCC $D648\nD630- F0 03    BEQ $D635\nD632- 88       DEY\nD633- D0 09    BNE $D63E\nD635- A5 50    LDA $50\nD637- 88       DEY\nD638- D1 9B    CMP ($9B),Y\nD63A- 90 0C    BCC $D648\nD63C- F0 0A    BEQ $D648\nD63E- 88       DEY\nD63F- B1 9B    LDA ($9B),Y\nD641- AA       TAX\nD642- 88       DEY\nD643- B1 9B    LDA ($9B),Y\nD645- B0 D7    BCS $D61E\nD647- 18       CLC\nD648- 60       RTS",
+            "reason": "Each disassembly row has an address, instruction bytes and a mnemonic field. From D61A through the last row at D648, each next address advances by the preceding instruction byte count."
+          }
+        ]
       },
       "list4": {
         "items": [
@@ -387,7 +394,14 @@
         "items": [
           "dispatch"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "E994- A5 AC     LDA $AC\nE996- 20 B0 E9  JSR $E9B0\nE999- A5 A1     LDA $A1\nE99B- 20 B0 E9  JSR $E9B0\nE99E- A5 A0     LDA $A0\nE9A0- 20 B0 E9  JSR $E9B0\nE9A3- A5 9F     LDA $9F\nE9A5- 20 B0 E9  JSR $E9B0\nE9A8- A5 9E     LDA $9E\nE9AA- 20 B5 E9  JSR $E9B5\nE9AD- 4C E6 EA  JMP $EAE6",
+            "reason": "Each disassembly row has an address, instruction bytes and a mnemonic field. From E994 through the last row at E9AD, each next address advances by the preceding instruction byte count."
+          }
+        ]
       },
       "first": {
         "items": [
@@ -866,13 +880,27 @@
         "items": [
           "rom1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "F2CB- A9 AB     LDA #$AB\nF2CD- 20 C0 DE  JSR $DEC0\nF2D0- A5 B8     LDA $B8\nF2D2- 85 F4     STA $F4\nF2D4- A5 B9     LDA $B9\nF2D6- 85 F5     STA $F5\nF2D8- 38        SEC\nF2D9- 66 D8     ROR $D8\nF2DB- A5 75     LDA $75\nF2DD- 85 F6     STA $F6\nF2DF- A5 76     LDA $76\nF2E1- 85 F7     STA $F7\nF2E3- 20 A6 D9  JSR $D9A6\nF2E6- 4C 98 D9  JMP $D998",
+            "reason": "Each disassembly row has an address, instruction bytes and a mnemonic field. From F2CB through the last row at F2E6, each next address advances by the preceding instruction byte count."
+          }
+        ]
       },
       "rom2": {
         "items": [
           "rom2"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "F2E9- 86 DE     STX $DE\nF2EB- A6 F8     LDX $F8\nF2ED- 86 DF     STX $DF\nF2EF- A5 75     LDA $75\nF2F1- 85 DA     STA $DA\nF2F3- A5 76     LDA $76\nF2F5- 85 DB     STA $DB\nF2F7- A5 79     LDA $79\nF2F9- 85 DC     STA $DC\nF2FB- A5 7A     LDA $7A\nF2FD- 85 DD     STA $DD\nF2FF- A5 F4     LDA $F4\nF301- 85 B8     STA $B8\nF303- A5 F5     LDA $F5\nF305- 85 B9     STA $B9\nF307- A5 F6     LDA $F6\nF309- 85 75     STA $75\nF30B- A5 F7     LDA $F7\nF30D- 85 76     STA $76\nF30F- 20 B7 00  JSR $00B7\nF312- 20 3E D9  JSR $D93E\nF315- 4C D2 D7  JMP $D7D2",
+            "reason": "Each disassembly row has an address, instruction bytes and a mnemonic field. From F2E9 through the last row at F315, each next address advances by the preceding instruction byte count."
+          }
+        ]
       }
     },
     "0017": {

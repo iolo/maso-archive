@@ -285,7 +285,14 @@
         "items": [
           "listing"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0350-   A9 00      LDA  #$00\n0352-   85 36      STA  $36\n0354-   A9 03      LDA  #$03\n0356-   85 37      STA  $37\n0358-   4C EA 03   JMP  $03EA",
+            "reason": "Each disassembly row has an address, instruction bytes and a mnemonic field. From 0350 through the last row at 0358, each next address advances by the preceding instruction byte count."
+          }
+        ]
       }
     },
     "0023": {

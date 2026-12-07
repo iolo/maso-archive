@@ -1077,7 +1077,14 @@
         "items": [
           "list2a"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0300- 48       PHA\n0301- 8A       TXA\n0302- 48       PHA\n0303- 98       TYA\n0304- 48       PHA\n0305- 20 42 03 JSR $0342\n0308- 20 00 C8 JSR $C800\n030B- A9 80    LDA #$80\n030D- 20 ED FD JSR $FDED\n0310- A5 36    LDA $36\n0312- 8D 40 03 STA $0340\n0315- A5 37    LDA $37\n0317- 8D 41 03 STA $0341\n031A- A9 2B    LDA #$2B\n031C- 85 36    STA $36\n031E- A9 03    LDA #$03\n0320- 85 37    STA $37\n0322- 20 EA 03 JSR $03EA\n0325- 68       PLA\n0326- A8       TAY\n0327- 68       PLA\n0328- AA       TAX\n0329- 68       PLA\n032A- 60       RTS\n032B- 8D 7B 06 STA $067B\n032E- 8A       TXA\n032F- 48       PHA\n0330- 98       TYA\n0331- 48       PHA\n0332- 20 42 03 JSR $0342\n0335- 20 C1 C8 JSR $C8C1\n0338- 68       PLA\n0339- A8       TAY\n033A- 68       PLA\n033B- AA       TAX\n033C- AD 7B 06 LDA $067B\n033F- 4C 00 C1 JMP $C100\n0342- 8D FF CF STA $CFFF\n0345- 8D 00 C3 STA $C300\n0348- A0 30    LDY #$30\n034A- 8C F8 06 STY $06F8\n034D- A2 C3    LDX #$C3\n034F- 8E F8 07 STX $07F8\n0352- 60       RTS",
+            "reason": "Each disassembly row has an address, instruction bytes and a mnemonic field. From 0300 through the last row at 0352, each next address advances by the preceding instruction byte count."
+          }
+        ]
       },
       "list2b": {
         "items": [
@@ -1160,7 +1167,14 @@
         "items": [
           "list2"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0300- A5 00     LDA $00\n0302- 2C C1 C1  BIT $C1C1\n0305- 30 FB     BMI $0302\n0307- 8D 90 C0  STA $C090\n030A- 60        RTS",
+            "reason": "Each disassembly row has an address, instruction bytes and a mnemonic field. From 0300 through the last row at 030A, each next address advances by the preceding instruction byte count."
+          }
+        ]
       },
       "list3": {
         "items": [
@@ -1213,7 +1227,14 @@
         "items": [
           "list6"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0300- 20 0C E1  JSR $E10C\n0303- A5 A1     LDA $A1\n0305- 2C C1 C1  BIT $C1C1\n0308- 30 FB     BMI $0305\n030A- 8D 90 C0  STA $C090\n030D- 60        RTS",
+            "reason": "Each disassembly row has an address, instruction bytes and a mnemonic field. From 0300 through the last row at 030D, each next address advances by the preceding instruction byte count."
+          }
+        ]
       },
       "list7": {
         "items": [

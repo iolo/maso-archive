@@ -915,7 +915,14 @@
           "list-b-1",
           "list-c-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "9000- A9 4C     LDA #$4C\n9002- 8D F5 03  STA $03F5\n9005- A9 12     LDA #$12\n9007- 8D F6 03  STA $03F6\n900A- A9 90     LDA #$90\n900C- 8D F7 03  STA $03F7\n900F- 4C 3C D4  JMP $D43C\n9012- 20 B7 00  JSR $00B7\n9015- C9 B9     CMP #$B9\n9017- F0 07     BEQ $9020\n9019- C9 50     CMP #$50\n901B- F0 03     BEQ $9020\n901D- 4C 4E 90  JMP $904E\n9020- 20 B1 00  JSR $00B1\n9023- 20 46 E7  JSR $E746\n9026- 8A        TXA\n9027- A0 00     LDY #$00\n9029- 91 50     STA ($50),Y\n902B- 20 B7 00  JSR $00B7\n902E- D0 01     BNE $9031\n9030- 60        RTS\n9031- C9 3B     CMP #$3B\n9033- F0 EB     BEQ $9020\n9035- E6 50     INC $50\n9037- D0 02     BNE $903B\n9039- E6 51     INC $51\n903B- C9 23     CMP #$23\n903D- D0 06     BNE $9045\n903F- 20 B1 00  JSR $00B1\n9042- 4C 2E 90  JMP $902E\n9045- 20 4C E7  JSR $E74C\n9048- 4C 26 90  JMP $9026\n904B- 20 B7 00  JSR $00B7\n904E- C9 BA     CMP #$BA\n9050- F0 03     BEQ $9055\n9052- 4C 77 90  JMP $9077\n9055- 20 B1 00  JSR $00B1\n9058- 20 E7 F7  JSR $F7E7\n905B- 20 BE DE  JSR $DEBE\n905E- 20 56 F2  JSR $F256\n9061- 20 B7 00  JSR $00B7\n9064- D0 01     BNE $9067\n9066- 60        RTS\n9067- C9 3B     CMP #$3B\n9069- F0 03     BEQ $906E\n906B- 4C C9 DE  JMP $DEC9\n906E- 20 B1 00  JSR $00B1\n9071- 4C D5 DA  JMP $DAD5\n9074- 20 B7 00  JSR $00B7\n9077- C9 BC     CMP #$BC\n9079- F0 07     BEQ $9082\n907B- C9 4C     CMP #$4C\n907D- F0 03     BEQ $9082\n907F- 4C C9 DE  JMP $DEC9\n9082- 20 B1 00  JSR $00B1\n9085- 90 0D     BCC $9094\n9087- F0 0B     BEQ $9094\n9089- C9 C9     CMP #$C9\n908B- F0 07     BEQ $9094\n908D- C9 2C     CMP #$2C\n908F- F0 03     BEQ $9094\n9091- 4C 96 D6  JMP $D696\n9094- 20 0C DA  JSR $DA0C\n9097- 20 1A D6  JSR $D61A\n909A- 20 B7 00  JSR $00B7\n909D- F0 16     BEQ $90B5\n909F- C9 C9     CMP #$C9\n90A1- F0 07     BEQ $90AA\n90A3- C9 2C     CMP #$2C\n90A5- F0 03     BEQ $90AA\n90A7- 4C 48 D6  JMP $D648\n90AA- 20 B1 00  JSR $00B1\n90AD- 20 0C DA  JSR $DA0C\n90B0- F0 03     BEQ $90B5\n90B2- 4C 96 D6  JMP $D696\n90B5- 68        PLA\n90B6- 68        PLA\n90B7- A5 50     LDA $50\n90B9- 05 51     ORA $51\n90BB- D0 06     BNE $90C3\n90BD- A9 FF     LDA #$FF\n90BF- 85 50     STA $50\n90C1- 85 51     STA $51\n90C3- A0 01     LDY #$01\n90C5- B1 9B     LDA ($9B),Y\n90C7- F0 44     BEQ $910D\n90C9- 20 58 D8  JSR $D858\n90CC- 20 FB DA  JSR $DAFB\n90CF- C8        INY\n90D0- B1 9B     LDA ($9B),Y\n90D2- AA        TAX\n90D3- C8        INY\n90D4- B1 9B     LDA ($9B),Y\n90D6- C5 51     CMP $51\n90D8- D0 04     BNE $90DE\n90DA- E4 50     CPX $50\n90DC- F0 02     BEQ $90E0\n90DE- B0 2D     BCS $910D\n90E0- 84 85     STY $85\n90E2- 20 24 ED  JSR $ED24\n90E5- A9 20     LDA #$20\n90E7- A4 85     LDY $85\n90E9- 29 7F     AND #$7F\n90EB- 20 5C DB  JSR $DB5C\n90EE- A5 24     LDA $24\n90F0- C9 28     CMP #$28\n90F2- 90 07     BCC $90FB\n90F4- 20 FB DA  JSR $DAFB\n90F7- A9 00     LDA #$00\n90F9- 85 24     STA $24\n90FB- C8        INY\n90FC- B1 9B     LDA ($9B),Y\n90FE- D0 1D     BNE $911D\n9100- A8        TAY\n9101- B1 9B     LDA ($9B),Y\n9103- AA        TAX\n9104- C8        INY\n9105- B1 9B     LDA ($9B),Y\n9107- 86 9B     STX $9B\n9109- 85 9C     STA $9C\n910B- D0 B6     BNE $90C3\n910D- A9 00     LDA #$00\n910F- 20 0F DB  JSR $DB0F\n9112- 4C D2 D7  JMP $D7D2\n9115- C8        INY\n9116- D0 02     BNE $911A\n9118- E6 9E     INC $9E\n911A- B1 9D     LDA ($9D),Y\n911C- 60        RTS\n911D- 10 CC     BPL $90EB\n911F- 38        SEC\n9120- E9 7F     SBC #$7F\n9122- AA        TAX\n9123- 84 85     STY $85\n9125- A0 D0     LDY #$D0\n9127- 84 9D     STY $9D\n9129- A0 CF     LDY #$CF\n912B- 84 9E     STY $9E\n912D- A0 FF     LDY #$FF\n912F- CA        DEX\n9130- F0 07     BEQ $9139\n9132- 20 2C D7  JSR $D72C\n9135- 10 FB     BPL $9132\n9137- 30 F6     BMI $912F\n9139- A9 82     LDA #$82\n913B- 20 5C DB  JSR $DB5C\n913E- 20 2C D7  JSR $D72C\n9141- 30 05     BMI $9148\n9143- 20 5C DB  JSR $DB5C\n9146- D0 F6     BNE $913E\n9148- 20 5C DB  JSR $DB5C\n914B- A9 82     LDA #$82\n914D- D0 98     BNE $90E7",
+            "reason": "Each disassembly row has an address, instruction bytes and a mnemonic field. From 9000 through the last row at 914D, each next address advances by the preceding instruction byte count."
+          }
+        ]
       },
       "test-1": {
         "items": [
@@ -1623,7 +1630,14 @@
         "items": [
           "assembled-a"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "7000- A9 00     LDA #$00\n7002- 8D 0D 70  STA $700D\n7005- A9 80     LDA #$80\n7007- 8D 0E 70  STA $700E\n700A- A9 EE     LDA #$EE\n700C- 8D 00 00  STA $0000\n700F- EE 0D 70  INC $700D\n7012- D0 F8     BNE $700C\n7014- EE 0E 70  INC $700E\n7017- AD 0E 70  LDA $700E\n701A- C9 90     CMP #$90\n701C- D0 EC     BNE $700A\n701E- 60        RTS",
+            "reason": "Each disassembly row has an address, instruction bytes and a mnemonic field. From 7000 through the last row at 701E, each next address advances by the preceding instruction byte count."
+          }
+        ]
       },
       "ger-input": {
         "items": [
@@ -1697,7 +1711,14 @@
         "items": [
           "tone-object"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "8000- 20 09 80  JSR $8009\n8003- 20 17 80  JSR $8017\n8006- 4C 00 80  JMP $8000\n8009- A9 80     LDA #$80\n800B- A0 30     LDY #$30\n800D- 88        DEY\n800E- D0 FD     BNE $800D\n8010- EE 30 C0  INC $C030\n8013- 38        SEC\n8014- D0 F5     BNE $800B\n8016- 60        RTS\n8017- A9 B0     LDA #$B0\n8019- A0 26     LDY #$26\n801B- 88        DEY\n801C- D0 FD     BNE $801B\n801E- EE 30 C0  INC $C030\n8021- 38        SEC\n8022- E9 01     SBC #$01\n8024- D0 F3     BNE $8019\n8026- 60        RTS",
+            "reason": "Each disassembly row has an address, instruction bytes and a mnemonic field. From 8000 through the last row at 8026, each next address advances by the preceding instruction byte count."
+          }
+        ]
       },
       "sweep-a": {
         "items": [
@@ -1709,7 +1730,14 @@
         "items": [
           "sweep-object"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "8000- A2 00     LDX #$00\n8002- 8E 0D 80  STX $800D\n8005- 20 0C 80  JSR $800C\n8008- CA        DEX\n8009- D0 F7     BNE $8002\n800B- 60        RTS\n800C- A9 00     LDA #$00\n800E- 8D 12 80  STA $8012\n8011- A0 00     LDY #$00\n8013- 88        DEY\n8014- D0 FD     BNE $8013\n8016- CD 30 C0  CMP $C030\n8019- 38        SEC\n801A- E9 01     SBC #$01\n801C- D0 F0     BNE $800E\n801E- 60        RTS",
+            "reason": "Each disassembly row has an address, instruction bytes and a mnemonic field. From 8000 through the last row at 801E, each next address advances by the preceding instruction byte count."
+          }
+        ]
       },
       "hex1": {
         "items": [
@@ -1814,7 +1842,14 @@
         "items": [
           "list-3"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "6000-  A2 04     LDX  #$04\n6002-  A9 08     LDA  #$08\n6004-  85 01     STA  $01\n6006-  A0 00     LDY  #$00\n6008-  84 00     STY  $00\n600A-  A9 A0     LDA  #$A0\n600C-  91 00     STA  ($00),Y\n600E-  C8        INY\n600F-  D0 F9     BNE  $600A\n6011-  E6 01     INC  $01\n6013-  CA        DEX\n6014-  D0 F4     BNE  $600A\n6016-  60        RTS\n6017-  A9 00     LDA  #$00\n6019-  8D C1 C0  STA  $C0C1\n601C-  8D C3 C0  STA  $C0C3\n601F-  A9 FF     LDA  #$FF\n6021-  8D C0 C0  STA  $C0C0\n6024-  A9 0F     LDA  #$0F\n6026-  8D C2 C0  STA  $C0C2\n6029-  A9 04     LDA  #$04\n602B-  8D C1 C0  STA  $C0C1\n602E-  8D C3 C0  STA  $C0C3\n6031-  60        RTS\n6032-  A9 00     LDA  #$00\n6034-  85 FA     STA  $FA\n6036-  85 FB     STA  $FB\n6038-  20 56 60  JSR  $6056\n603B-  E6 FA     INC  $FA\n603D-  A5 FA     LDA  $FA\n603F-  C9 0F     CMP  #$0F\n6041-  D0 F5     BNE  $6038\n6043-  60        RTS\n6044-  A9 00     LDA  #$00\n6046-  85 FA     STA  $FA\n6048-  85 FB     STA  $FB\n604A-  20 75 60  JSR  $6075\n604D-  E6 FA     INC  $FA\n604F-  A5 FA     LDA  $FA\n6051-  C9 0F     CMP  #$0F\n6053-  D0 F5     BNE  $604A\n6055-  60        RTS\n6056-  A5 FA     LDA  $FA\n6058-  8D C0 C0  STA  $C0C0\n605B-  A2 03     LDX  #$03\n605D-  8E C2 C0  STX  $C0C2\n6060-  A2 00     LDX  #$00\n6062-  8E C2 C0  STX  $C0C2\n6065-  A5 FB     LDA  $FB\n6067-  8D C0 C0  STA  $C0C0\n606A-  A9 02     LDA  #$02\n606C-  8D C2 C0  STA  $C0C2\n606F-  A9 00     LDA  #$00\n6071-  8D C2 C0  STA  $C0C2\n6074-  60        RTS\n6075-  A5 FA     LDA  $FA\n6077-  8D C0 C0  STA  $C0C0\n607A-  A2 0C     LDX  #$0C\n607C-  8E C2 C0  STX  $C0C2\n607F-  A2 00     LDX  #$00\n6081-  8E C2 C0  STX  $C0C2\n6084-  A5 FB     LDA  $FB\n6086-  8D C0 C0  STA  $C0C0\n6089-  A9 08     LDA  #$08\n608B-  8D C2 C0  STA  $C0C2\n608E-  A9 00     LDA  #$00\n6090-  8D C2 C0  STA  $C0C2\n6093-  60        RTS\n6094-  A0 00     LDY  #$00\n6096-  A2 00     LDX  #$00\n6098-  B9 93 61  LDA  $6193,Y\n609B-  9D 76 61  STA  $6176,X\n609E-  18        CLC\n609F-  98        TYA\n60A0-  69 05     ADC  #$05\n60A2-  A8        TAY\n60A3-  E8        INX\n60A4-  E0 1C     CPX  #$1C\n60A6-  D0 F0     BNE  $6098\n60A8-  A9 00     LDA  #$00\n60AA-  85 FC     STA  $FC\n60AC-  85 FD     STA  $FD\n60AE-  85 01     STA  $01\n60B0-  A9 FF     LDA  #$FF\n60B2-  85 00     STA  $00\n60B4-  A6 FC     LDX  $FC\n60B6-  BD 92 61  LDA  $6192,X\n60B9-  C9 0E     CMP  #$0E\n60BB-  B0 0F     BCS  $60CC\n60BD-  E0 46     CPX  #$46\n60BF-  90 0E     BCC  $60CF\n60C1-  A0 0C     LDY  #$0C\n60C3-  84 FA     STY  $FA\n60C5-  A0 08     LDY  #$08\n60C7-  84 FB     STY  $FB\n60C9-  4C D7 60  JMP  $60D7\n60CC-  4C 3B 61  JMP  $613B\n60CF-  A0 03     LDY  #$03\n60D1-  84 FA     STY  $FA\n60D3-  A0 02     LDY  #$02\n60D5-  84 FB     STY  $FB\n60D7-  BD 92 61  LDA  $6192,X\n60DA-  8D C0 C0  STA  $C0C0\n60DD-  A5 FA     LDA  $FA\n60DF-  8D C2 C0  STA  $C0C2\n60E2-  A0 00     LDY  #$00\n60E4-  8C C2 C0  STY  $C0C2\n60E7-  A6 FD     LDX  $FD\n60E9-  BD 76 61  LDA  $6176,X\n60EC-  8D C0 C0  STA  $C0C0\n60EF-  A5 FB     LDA  $FB\n60F1-  8D C2 C0  STA  $C0C2\n60F4-  8C C2 C0  STY  $C0C2\n60F7-  A6 FC     LDX  $FC\n60F9-  BC 96 61  LDY  $6196,X\n60FC-  BD 95 61  LDA  $6195,X\n60FF-  85 FE     STA  $FE\n6101-  A6 FD     LDX  $FD\n6103-  C0 01     CPY  #$01\n6105-  F0 1F     BEQ  $6126\n6107-  C0 02     CPY  #$02\n6109-  D0 30     BNE  $613B\n610B-  18        CLC\n610C-  BD 76 61  LDA  $6176,X\n610F-  65 FE     ADC  $FE\n6111-  9D 76 61  STA  $6176,X\n6114-  A4 FC     LDY  $FC\n6116-  B0 05     BCS  $611D\n6118-  D9 94 61  CMP  $6194,Y\n611B-  90 1E     BCC  $613B\n611D-  B9 93 61  LDA  $6193,Y\n6120-  9D 76 61  STA  $6176,X\n6123-  4C 3B 61  JMP  $613B\n6126-  38        SEC\n6127-  BD 76 61  LDA  $6176,X\n612A-  E5 FE     SBC  $FE\n612C-  9D 76 61  STA  $6176,X\n612F-  A4 FC     LDY  $FC\n6131-  90 EA     BCC  $611D\n6133-  D9 94 61  CMP  $6194,Y\n6136-  B0 03     BCS  $613B\n6138-  4C 1D 61  JMP  $611D\n613B-  18        CLC\n613C-  A5 FC     LDA  $FC\n613E-  69 05     ADC  #$05\n6140-  85 FC     STA  $FC\n6142-  E6 FD     INC  $FD\n6144-  A5 FD     LDA  $FD\n6146-  C9 1C     CMP  #$1C\n6148-  90 06     BCC  $6150\n614A-  A9 00     LDA  #$00\n614C-  85 FC     STA  $FC\n614E-  85 FD     STA  $FD\n6150-  A2 00     LDX  #$00\n6152-  20 1E FB  JSR  $FB1E\n6155-  98        TYA\n6156-  20 A8 FC  JSR  $FCA8\n6159-  2C 00 C0  BIT  $C000\n615C-  30 03     BMI  $6161\n615E-  4C AE 60  JMP  $60AE\n6161-  60        RTS\n6162-  FF        ???\n6163-  FF        ???\n6164-  FF        ???\n6165-  FF        ???\n6166-  FF        ???\n6167-  FF        ???\n6168-  FF        ???",
+            "reason": "Each disassembly row has an address, instruction bytes and a mnemonic field. From 6000 through the last row at 6168, each next address advances by the preceding instruction byte count."
+          }
+        ]
       },
       "list-4": {
         "items": [

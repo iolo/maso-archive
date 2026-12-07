@@ -1322,7 +1322,14 @@
         "items": [
           "disassembly-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0300-  20 F2 EB   JSR   $EBF2\n0303-  A5 A1      LDA   $A1\n0305-  A4 A1      LDY   $A1\n0307-  20 00 F8   JSR   $F800.\n030A-  60         RTS",
+            "reason": "Each disassembly row has an address, instruction bytes and a mnemonic field. From 0300 through the last row at 030A, each next address advances by the preceding instruction byte count."
+          }
+        ]
       }
     },
     "0020": {
@@ -1417,7 +1424,14 @@
         "items": [
           "disassembly-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "787B-  A9 3B     LDA   #$3B\n787D-  20 C0 DE  JSR   $DEC0\n7880-  20 B9 F6  JSR   $F6B9\n7883-  8D FD 02  STA   $02FD\n7886-  8E FE 02  STX   $02FE\n7889-  8C FF 02  STY   $02FF\n788C-  20 4C E7  JSR   $E74C\n788F-  8A        TXA\n7890-  85 09     STA   $09\n7892-  20 30 78  JSR   $7830\n7895-  20 57 78  JSR   $7857\n7898-  4C B0 79  JMP   $79B0",
+            "reason": "Each disassembly row has an address, instruction bytes and a mnemonic field. From 787B through the last row at 7898, each next address advances by the preceding instruction byte count."
+          }
+        ]
       }
     },
     "0024": {

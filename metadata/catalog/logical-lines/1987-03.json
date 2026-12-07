@@ -578,7 +578,14 @@
         "items": [
           "e08-er-source"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0300:20 EA 03  JSR $03EA\n0303:A5 25     LDA $25\n0305:38        SEC\n0306:E9 03     SBC #$03\n0308:85 25     STA $25\n030A:4C 3C D4  JMP $D43C\n030D:F0 F4     BEQ $0303\n030F:20 19 ED  JSR $ED19\n0312:A5 75     LDA $75\n0314:85 50     STA $50\n0316:A5 76     LDA $76\n0318:85 51     STA $51\n031A:20 1A D6  JSR $D61A\n031D:20 DA D6  JSR $D6DA\n0320:00        BRK",
+            "reason": "Each disassembly row has an address, instruction bytes and a mnemonic field. From 0300 through the last row at 0320, each next address advances by the preceding instruction byte count."
+          }
+        ]
       },
       "e09-fl-listing": {
         "items": [
@@ -1020,19 +1027,40 @@
         "items": [
           "onerr-list"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "F2D8-  38      SEC\nF2D9-  66 D8   ROR $D8\nF2DB-  A5 75   LDA $75\nF2DD-  85 F6   STA $F6",
+            "reason": "Each disassembly row has an address, instruction bytes and a mnemonic field. From F2D8 through the last row at F2DD, each next address advances by the preceding instruction byte count."
+          }
+        ]
       },
       "onerror-code": {
         "items": [
           "onerror-code"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "D412-  24 D8     BIT $D8\nD414-  10 03     BPL $D419\nD416-  4C E9 F2  JMP $F2E9\nD419-  20 FB DA  JSR $DAFB",
+            "reason": "Each disassembly row has an address, instruction bytes and a mnemonic field. From D412 through the last row at D419, each next address advances by the preceding instruction byte count."
+          }
+        ]
       },
       "branch-code": {
         "items": [
           "branch-code"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0300-  30 08     BMI $030A\n0302-  70 20     BVS $0324\n0304-  4C 00 00  JMP $0000\n0307-  4C 00 01  JMP $0100\n030A-  70 03     BVS $030F\n030C-  4C 00 02  JMP $0200\n030F-  4C 00 03  JMP $0300",
+            "reason": "Each disassembly row has an address, instruction bytes and a mnemonic field. From 0300 through the last row at 030F, each next address advances by the preceding instruction byte count."
+          }
+        ]
       },
       "range-code": {
         "items": [
@@ -1079,13 +1107,27 @@
         "items": [
           "int1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "D9A6-  A2 00  LDX #$00\nD9A8-  86 0D  STX $0D\nD9AA-  A0 00  LDY #$00\nD9AC-  84 0E  STY $0E",
+            "reason": "Each disassembly row has an address, instruction bytes and a mnemonic field. From D9A6 through the last row at D9AC, each next address advances by the preceding instruction byte count."
+          }
+        ]
       },
       "int2": {
         "items": [
           "int2"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "D9A3-  A2 3A     LDX #$3A\nD9A5-  2C A2 00  BIT $00A2\nD9A8-  86 0D     STX $0D\nD9AA-  A0 00     LDY #$00\nD9AC-  84 0E     STY $0E",
+            "reason": "Each disassembly row has an address, instruction bytes and a mnemonic field. From D9A3 through the last row at D9AC, each next address advances by the preceding instruction byte count."
+          }
+        ]
       },
       "divide-code": {
         "items": [

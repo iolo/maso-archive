@@ -83,13 +83,27 @@
         "items": [
           "inputrom"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "DC08- 20 B7 00  JSR $00B7\nDC0B- D0 1E     BNE $DC2B\nDC0D- 24 15     BIT $15\nDC0F- 50 0E     BVC $DC1F\nDC11- 20 0C FD  JSR $FD0C\nDC14- 29 7F     AND #$7F\nDC16- 8D 00 02  STA $0200\nDC19- A2 FF     LDX #$FF\nDC1B- A0 01     LDY #$01\nDC1D- D0 08     BNE $DC27\nDC1F- 30 7F     BMI $DCA0\nDC21- 20 5A DB  JSR $DB5A\nDC24- 20 DC DB  JSR $DBDC\nDC27- 86 B8     STX $B8\nDC29- 84 B9     STY $B9\nDC2B- 20 B1 00  JSR $00B1",
+            "reason": "Each disassembly row has an address, instruction bytes and a mnemonic field. From DC08 through the last row at DC2B, each next address advances by the preceding instruction byte count."
+          }
+        ]
       },
       "readrom": {
         "items": [
           "readrom"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "DCA0- 20 A3 D9  JSR $D9A3\nDCA3- C8        INY\nDCA4- AA        TAX\nDCA5- D0 12     BNE $DCB9\nDCA7- A2 2A     LDX #$2A\nDCA9- C8        INY\nDCAA- B1 B8     LDA ($B8),Y\nDCAC- F0 5F     BEQ $DD0D\nDCAE- C8        INY\nDCAF- B1 B8     LDA ($B8),Y\nDCB1- 85 7B     STA $7B\nDCB3- C8        INY\nDCB4- B1 B8     LDA ($B8),Y\nDCB6- C8        INY\nDCB7- 85 7C     STA $7C\nDCB9- B1 B8     LDA ($B8),Y\nDCBB- AA        TAX\nDCBC- 20 98 D9  JSR $D998\nDCBF- E0 83     CPX #$83\nDCC1- D0 DD     BNE $DCA0\nDCC3- 4C 2B DC  JMP $DC2B",
+            "reason": "Each disassembly row has an address, instruction bytes and a mnemonic field. From DCA0 through the last row at DCC3, each next address advances by the preceding instruction byte count."
+          }
+        ]
       }
     },
     "0003": {

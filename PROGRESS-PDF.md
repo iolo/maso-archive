@@ -6715,3 +6715,9 @@ responses on their separate rows. In program III the printed address
 010C after 0119 still begins a distinct RST instruction. Examples 7
 and 9 have four bytes per addressed dump row. All April reader article
 projections matched.
+
+April–September 1985 and January–April, June–July and September–November
+1987, 42 disassembly listings. Keep the addressed instruction rows.
+Every row has separate address, byte and mnemonic fields, and each
+next address advances by the preceding instruction byte count. Reader
+article projections for every affected volume regenerated exactly.

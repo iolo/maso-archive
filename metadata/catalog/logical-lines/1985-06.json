@@ -1445,7 +1445,14 @@
         "items": [
           "sub-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0300- A2 00     LDX #$00\n0302- BD 00 20  LDA $2000,X\n0305- 49 FF     EOR #$FF\n0307- 9D 00 20  STA $2000,X\n030A- E0 FF     CPX #$FF\n030C- F0 04     BEQ $0312\n030E- E8        INX\n030F- 4C 02 03  JMP $0302\n0312- AC 04 03  LDY $0304\n0315- C0 3F     CPY #$3F\n0317- F0 09     BEQ $0322\n0319- EE 04 03  INC $0304\n031C- EE 09 03  INC $0309\n031F- 4C 00 03  JMP $0300\n0322- A9 20     LDA #$20\n0324- 8D 04 03  STA $0304\n0327- 8D 09 03  STA $0309\n032A- 60        RTS\n032B- 00        BRK\n032C- 00        BRK\n032D- 00        BRK\n032E- 00        BRK\n032F- 00        BRK\n0330- A2 00     LDX #$00\n0332- BD 00 20  LDA $2000,X\n0335- 1D 00 40  ORA $4000,X\n0338- 9D 00 20  STA $2000,X\n033B- E0 FF     CPX #$FF\n033D- F0 04     BEQ $0343\n033F- E8        INX\n0340- 4C 32 03  JMP $0332\n0343- AC 34 03  LDY $0334\n0346- C0 3F     CPY #$3F\n0348- F0 0C     BEQ $0356\n034A- EE 34 03  INC $0334\n034D- EE 37 03  INC $0337\n0350- EE 3A 03  INC $033A\n0353- 4C 30 03  JMP $0330\n0356- A9 20     LDA #$20\n0358- 8D 34 03  STA $0334\n035B- 8D 3A 03  STA $033A\n035E- A9 40     LDA #$40\n0360- 8D 37 03  STA $0337\n0363- 60        RTS\n0364- A0 00     LDY #$00\n0366- 4C 2C FE  JMP $FE2C\n0369- FF        ???",
+            "reason": "Each disassembly row has an address, instruction bytes and a mnemonic field. From 0300 through the last row at 0369, each next address advances by the preceding instruction byte count."
+          }
+        ]
       },
       "shapes-194-1-1": {
         "items": [

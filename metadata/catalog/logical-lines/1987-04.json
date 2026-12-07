@@ -1078,13 +1078,27 @@
         "items": [
           "list"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0300- BA       TSX\n0301- BD 00 01 LDA  $0100,X\n0304- C9 81    CMP  #$81\n0306- F0 0D    BEQ  $0315\n0308- E0 F0    CPX  #$F0\n030A- B0 08    BCS  $0314\n030C- E8       INX\n030D- E8       INX\n030E- E8       INX\n030F- E8       INX\n0310- E8       INX\n0311- D0 EE    BNE  $0301\n0313- EA       NOP\n0314- 60       RTS\n0315- 9A       TXS\n0316- 68       PLA\n0317- 68       PLA\n0318- 68       PLA\n0319- 68       PLA\n031A- 68       PLA\n031B- 60       RTS",
+            "reason": "Each disassembly row has an address, instruction bytes and a mnemonic field. From 0300 through the last row at 031B, each next address advances by the preceding instruction byte count."
+          }
+        ]
       },
       "home": {
         "items": [
           "home"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0300- A9 FC  LDA  #$FC\n0302- 48     PHA\n0303- A9 57  LDA  #$57\n0305- 48     PHA\n0306- 60     RTS",
+            "reason": "Each disassembly row has an address, instruction bytes and a mnemonic field. From 0300 through the last row at 0306, each next address advances by the preceding instruction byte count."
+          }
+        ]
       },
       "first": {
         "items": [
@@ -1108,7 +1122,14 @@
         "items": [
           "rom"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "D834- B9 01 D0  LDA  $D001,Y\nD837- 48        PHA\nD838- B9 00 D0  LDA  $D000,Y\nD83B- 48        PHA\nD83C- 4C B1 00  JMP  $00B1",
+            "reason": "Each disassembly row has an address, instruction bytes and a mnemonic field. From D834 through the last row at D83C, each next address advances by the preceding instruction byte count."
+          }
+        ]
       }
     },
     "0013": {

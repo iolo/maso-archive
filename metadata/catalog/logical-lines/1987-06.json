@@ -700,19 +700,40 @@
         "items": [
           "decode"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "DA0C- A2 00     LDX #$00\nDA0E- 86 50     STX $50\nDA10- 86 51     STX $51\nDA12- B0 F7     BCS $DA0B\nDA14- E9 2F     SBC #$2F\nDA16- 85 0D     STA $0D\nDA18- A5 51     LDA $51\nDA1A- 85 5E     STA $5E\nDA1C- C9 19     CMP #$19\nDA1E- B0 D4     BCS $D9F4\nDA20- A5 50     LDA $50\nDA22- 0A        ASL\nDA23- 26 5E     ROL $5E\nDA25- 0A        ASL\nDA26- 26 5E     ROL $5E\nDA28- 65 50     ADC $50\nDA2A- 85 50     STA $50\nDA2C- A5 5E     LDA $5E\nDA2E- 65 51     ADC $51\nDA30- 85 51     STA $51\nDA32- 06 50     ASL $50\nDA34- 26 51     ROL $51\nDA36- A5 50     LDA $50\nDA38- 65 0D     ADC $0D\nDA3A- 85 50     STA $50\nDA3C- 90 02     BCC $DA40\nDA3E- E6 51     INC $51\nDA40- 20 B1 00  JSR $00B1\nDA43- 4C 12 DA  JMP $DA12",
+            "reason": "Each disassembly row has an address, instruction bytes and a mnemonic field. From DA0C through the last row at DA43, each next address advances by the preceding instruction byte count."
+          }
+        ]
       },
       "monitor1": {
         "items": [
           "monitor1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "D9A3- A2 3A     LDX #$3A\nD9A5- 2C A2 00  BIT $00A2\nD9A8- 86 0D     STX $0D",
+            "reason": "Each disassembly row has an address, instruction bytes and a mnemonic field. From D9A3 through the last row at D9A8, each next address advances by the preceding instruction byte count."
+          }
+        ]
       },
       "monitor2": {
         "items": [
           "monitor2"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "D9A6- A2 00     LDX #$00\nD9A8- 86 0D     STX $0D",
+            "reason": "Each disassembly row has an address, instruction bytes and a mnemonic field. From D9A6 through the last row at D9A8, each next address advances by the preceding instruction byte count."
+          }
+        ]
       },
       "asm": {
         "items": [
@@ -729,7 +750,14 @@
         "items": [
           "scanner"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "D9A3- A2 3A     LDX #$3A\nD9A5- 2C A2 00  BIT $00A2\nD9A8- 86 0D     STX $0D\nD9AA- A0 00     LDY #$00\nD9AC- 84 0E     STY $0E\nD9AE- A5 0E     LDA $0E\nD9B0- A6 0D     LDX $0D\nD9B2- 85 0D     STA $0D\nD9B4- 86 0E     STX $0E\nD9B6- B1 B8     LDA ($B8),Y\nD9B8- F0 E8     BEQ $D9A2\nD9BA- C5 0E     CMP $0E\nD9BC- F0 E4     BEQ $D9A2\nD9BE- C8        INY\nD9BF- C9 22     CMP #$22\nD9C1- D0 F3     BNE $D9B6\nD9C3- F0 E9     BEQ $D9AE",
+            "reason": "Each disassembly row has an address, instruction bytes and a mnemonic field. From D9A3 through the last row at D9C3, each next address advances by the preceding instruction byte count."
+          }
+        ]
       },
       "data-statement-boundaries": {
         "region": "fig2",

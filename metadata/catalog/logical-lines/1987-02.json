@@ -226,7 +226,14 @@
         "items": [
           "listing"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0300-  A9 00     LDA  #$00\n0302-  8D 81 03  STA  $0381\n0305-  8D 91 03  STA  $0391\n0308-  A9 36     LDA  #$36\n030A-  8D 80 03  STA  $0380\n030D-  8D 90 03  STA  $0390\n0310-  8D A0 03  STA  $03A0\n0313-  EA        NOP\n0314-  0E 80 03  ASL  $0380\n0317-  2E 81 03  ROL  $0381\n031A-  0E 80 03  ASL  $0380\n031D-  2E 81 03  ROL  $0381\n0320-  0E 80 03  ASL  $0380\n0323-  2E 81 03  ROL  $0381\n0326-  0E 80 03  ASL  $0380\n0329-  2E 81 03  ROL  $0381\n032C-  0E 80 03  ASL  $0380\n032F-  2E 81 03  ROL  $0381\n0332-  EA        NOP\n0333-  0E 90 03  ASL  $0390\n0336-  2E 91 03  ROL  $0391\n0339-  EA        NOP\n033A-  18        CLC\n033B-  AD A0 03  LDA  $03A0\n033E-  6D 80 03  ADC  $0380\n0341-  90 03     BCC  $0346\n0343-  EE 81 03  INC  $0381\n0346-  EA        NOP\n0347-  18        CLC\n0348-  6D 90 03  ADC  $0390\n034B-  8D 80 03  STA  $0380\n034E-  AD 91 03  LDA  $0391\n0351-  6D 81 03  ADC  $0381\n0354-  8D 81 03  STA  $0381\n0357-  60        RTS",
+            "reason": "Each disassembly row has an address, instruction bytes and a mnemonic field. From 0300 through the last row at 0357, each next address advances by the preceding instruction byte count."
+          }
+        ]
       }
     },
     "0006": {
