@@ -863,7 +863,12 @@ def reader_inventory(data, projection):
                             if boundary['decision'] == 'Join':
                                 fragments.append(span)
                             else:
-                                excerpt_spans.append(dict(**span, decision=boundary['decision']))
+                                # A final terminator closes the last row without starting another.
+                                breaks = [text.count('\n', 0, offset) + i + 2
+                                          for i, newline in enumerate(re.finditer('\n', match))
+                                          if offset + newline.start() + 1 < len(text)]
+                                excerpt_spans.append(dict(**span, decision=boundary['decision'],
+                                                          before_rows=breaks))
                 if recipe.get('items') == listing['blocks'] and len(listing['blocks']) == 1:
                     block_id = listing['blocks'][0]
                     located = {d.get('boundary_index') for d in reviewed + passages + excerpt_spans}

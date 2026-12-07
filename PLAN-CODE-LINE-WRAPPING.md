@@ -321,3 +321,13 @@ decision, with no conflicting decisions or out-of-range row numbers.
 These 243 files contain 4,803 Keep and 11 Uncertain boundaries.
 The comparison concerns retained breaks. Removed breaks and archive
 references are tracked separately in the listing records.
+
+The reader inventory also identifies internal breaks in uniquely matched
+catalog excerpts by the export row after each break. In November 1987
+article 0023, l7a.lsp, the Keep passage ends inside the GetString prompt.
+It establishes the starts of rows 15–17 even though its last row covers
+only part of the joined prompt. September 1991 articles 0014 and 0021
+each retain one Uncertain break before a trailing blank, at DEF row 11
+and CONFIG.SYS row 4. The terminating newline adds no further row.
+May 1984 article 0025 accounts for the three COPY.SUB breaks by the
+four editor inputs and the matching TYPE output.
