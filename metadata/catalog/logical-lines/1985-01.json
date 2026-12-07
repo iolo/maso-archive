@@ -406,7 +406,8 @@
             "match": "                1 * BELL DEMO\n                2       ORG $1000\n                3 BELL  EQU $FBDD\n1000:A2 05      4 START LDX #$04\n1002:20 DD FB   5 LOOP  JSR BELL\n1005:CA         6       DEX\n1006:F0 03      7       BEQ END\n1008:4C 02 03   8       JMP START\n100B:60         9 END   RTS",
             "reason": "Each source row has its own consecutive assembler statement number, including rows without object bytes."
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The assembler numbers all nine rows, including the heading, origin and BELL definition before the six addressed instructions."
       },
       "apple-bytes": {
         "items": [
@@ -433,7 +434,8 @@
             "match": "1000:A2 05 20 DD FB CA F0 03 Ⓡ\n1008:4C 02 03 60 Ⓡ 을 치거나\n\n1000:A2 05 Ⓡ\n1002:20 DD FB Ⓡ\n1005:CA Ⓡ\n1006:F0 03 Ⓡ\n1008:4C 02 03 Ⓡ\n100B:60 Ⓡ",
             "reason": "The circled Return marks each monitor entry. The blank row separates two entry methods, both starting at 1000."
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The return marker ends each input. The blank row separates the two addressed dump records from the six instruction-sized entries, which repeat the report addresses from 1000 to 100B."
       },
       "spc-demo": {
         "items": [
@@ -460,7 +462,8 @@
             "match": "0001 D000              ORG 0E000H\n0002 003E        BELL: EQU 003EH\n0003 E000 3E 05  START:LD A,5\n0004 E002 F5     LOOP: PUSH AF\n0005 E003 CD 3E 00     CALL BELL\n0006 E006 F1           POP AF\n0007 E007 3D           DEC A\n0008 E008 20 F8        JR NZ,LOOP\n0009 E009 C9           RET",
             "reason": "Each source row has its own consecutive assembler statement number, including rows without object bytes."
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. Assembler row numbers 0001 through 0009 distinguish the origin, BELL definition and seven instructions."
       },
       "spc-bytes": {
         "items": [
@@ -487,7 +490,8 @@
             "match": "3E 05 F5 CD 3E 00 F1 3D Ⓡ\n20 F8 C9 Ⓡ을 치거나\n3E 05 Ⓡ\nF5 Ⓡ\nCD 3E 00 Ⓡ\nF1 Ⓡ\n3D Ⓡ\n20 Ⓡ\n09 F8 C9 Ⓡ",
             "reason": "Each input row has a circled Return, including the short row containing just 20. The second row introduces the alternative entry method."
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. Every input row has a return marker. The second row introduces the alternative entry sequence. In that sequence the return after 20 explicitly ends the input row even though the JR instruction in the assembler report has two bytes."
       },
       "msx-demo": {
         "items": [

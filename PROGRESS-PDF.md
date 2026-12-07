@@ -9787,3 +9787,9 @@ transcript. The box contains two short, right-aligned groups with free
 space to their right. Their reversed characters correspond to the
 command and response repeated below with the new register value.
 The January reader export matched the preceding build.
+
+January 1985 article 0027, Apple and SPC bell demos. Recorded Keep
+across both nine-row assembler reports and both keyboard-entry examples.
+The return marks identify the intended submissions even where the SPC
+entry ends after 20 and the assembler groups 20 F8 into one instruction.
+The January reader export matched the preceding build.
