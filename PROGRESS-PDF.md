@@ -6746,3 +6746,10 @@ the numbered entries and individual parameter prompts. The message
 in print-program spans two numbered DTA directives. Its assembled
 data occupies three separately addressed rows before code resumes
 at 8013. All May reader article projections matched.
+
+May 1985 article 0023, eight C examples, diskette directories and
+help transcripts. Keep the indented C control bodies, old-style
+parameter declarations, tabulated filename/size rows and separate
+drive prompts. The link-command transcript still needs a decision
+on the indented continuation of its option list. All 21 May reader
+article projections matched.

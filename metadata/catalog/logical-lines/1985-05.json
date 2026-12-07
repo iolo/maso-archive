@@ -272,13 +272,27 @@
         "items": [
           "statements"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "if (a == b)\n    c = 0;\nelse\n    c = 1;\n\nwhile (!a)\n    a -= 1;\n\ndo\n    a = b++;\nwhile (b <= 10);\n\nfor (i = 10; i < c; i++)\n    a += b;\n\nswitch (a) {\n    case 1:\n    case 2: i += 3;\n    case 3: i -= 3;\n            break;\n    default: i = 0;\n             break;\n}\n\nfor (i = 0; i < b; i++) {\n    if (a[i] == 0)\n        continue;\n    j++;\n}\n\nif (n == -1)\n    return x;\n\ngo to label;\nlabel: return(i + j);\n\n;   /* null statement */",
+            "reason": "The examples indent controlled statements beneath their conditions. Labels, braces, break statements and the final commented null statement retain distinct rows."
+          }
+        ]
       },
       "ordering": {
         "items": [
           "ordering"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <header.h>\n#define name string\nTYPE0 var_name = value;    /* comment describing var_name */\n\n/* comment describing func */\nTYPE func(arg1, arg2, arg3)\nTYPE1 arg1;               /* comment describing arg1 */\nTYPE2 arg2, arg3;         /* comment describing arg2, arg3 */\n{\n    <local declaration>\n    <statements>",
+            "reason": "Preprocessor directives and the variable declaration precede a separate function header. Old-style parameter declarations each carry a comment, and separate placeholders mark the local declarations and statements."
+          }
+        ]
       },
       "arguments": {
         "items": [
@@ -340,31 +354,66 @@
         "items": [
           "dir-a"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Diskette 1\n\nPP.COM     36k    P1.COM      49k\nSTD.H       2k    CPM.H        2k\nED.COM      7k    SUBMIT.COM   2k\nMFT.COM     2k\nCC1.SUB     1k ( 1/2 CC.SUB )\nsource files\n\nDiskette 2\n\nP2.COM     45k    AS80.COM    29k\nSUBMIT.COM  2k    MFT.COM      2k\nCC2.SUB     1k ( 1/2 CC.SUB )\nobject files\n\nDiskette 3\n\nLINK.COM   26k    LIBC.80     76k\nCRTX.O      1k    SUBMIT.COM   2k\nLD.SUB      1k    PL.SUB       1k\nobject files\nCOM files",
+            "reason": "Diskette headings divide the directory into three groups. Each file size stays beside its filename in the tabulated rows, with separate file-category labels."
+          }
+        ]
       },
       "dir-b": {
         "items": [
           "dir-b"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Diskette 1 --- Total 124k\n\nPP.COM     36k    AS80.COM    29k\nP1.COM     49k    ED.COM       7k\nSUBMIT.COM  2k    CC.SUB       1k\n\nDiskette 2\nP2.COM     45k\nSTD.H       2k\nCPM.H       2k\nsour files\nobject files\nCOM files\n\nDiskette 3 --- Total 105k\n\nLINK.COM   26k    LIBC.80     76k\nCRTX.O      1k    SUBMIT.COM   2k\nLD.SUB      1k    PL.SUB       1k",
+            "reason": "Diskette headings divide the directory into three groups. Each file size stays beside its filename in the tabulated rows, with separate file-category labels."
+          }
+        ]
       },
       "define": {
         "items": [
           "define"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A>pp -help\nusage: pp -[c d#^ i* o* p? s? x 6] <files>\n\nA>",
+            "reason": "The help invocation, usage response and returning drive prompt each occupy distinct terminal rows."
+          }
+        ]
       },
       "parser-help": {
         "items": [
           "parser-help"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A>p1 -help\nusage: p1 -[a c e l m n# o* b# r# u] <file>\n\nA>",
+            "reason": "The help invocation, usage response and returning drive prompt each occupy distinct terminal rows."
+          }
+        ]
       },
       "assembly": {
         "items": [
           "assembly"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A>\nA>as80 -help\nusage: as.80 -[x o*] <files>\n\nA>",
+            "reason": "The help invocation, usage response and returning drive prompt each occupy distinct terminal rows."
+          }
+        ]
       },
       "link-command": {
         "items": [
@@ -578,7 +627,14 @@
         "items": [
           "flags-help"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A>\nA>getflag -help\nusage: getflag -[+b n#  o*  xsup] <files>\n\nA>",
+            "reason": "The help invocation, usage response and returning drive prompt each occupy distinct terminal rows."
+          }
+        ]
       },
       "console-input": {
         "items": [
