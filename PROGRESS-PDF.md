@@ -8184,3 +8184,10 @@ notes. The continuation markers include F, I, X, S and D as well as A.
 The square-root output separately shows the heading and values produced
 by FORMAT 34. Verified the regenerated October PDF exports against the
 combined reader.
+
+November 1985 article 0041, differentiation and integration examples.
+Kept the ampersand-marked rows in both FORMAT statements. The derivative
+table prints the third heading supplied by compiler row 20. In the
+integration example, rows 14 and 15 continue the same FORMAT for the
+Simpson and Romberg fields. Verified the November PDF exports against
+the combined reader.

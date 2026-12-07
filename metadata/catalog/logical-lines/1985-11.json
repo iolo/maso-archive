@@ -3001,7 +3001,14 @@
         ],
         "format": "f",
         "joins": [],
-        "indexed_fortran": true
+        "indexed_fortran": true,
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "   19 5     FORMAT(10X,5X,'FOWARD/BACKWARD',6X,'CENTRAL O(H^2)',\n   20     &           6X,'CENTRAL O(H^4)'/70('-'))",
+            "reason": "Compiler rows 19 and 20 form one FORMAT. The ampersand continues the third heading, which also appears in the output table."
+          }
+        ]
       },
       "compiler-report2": {
         "blocks": [
@@ -3044,7 +3051,14 @@
         ],
         "format": "f",
         "joins": [],
-        "indexed_fortran": true
+        "indexed_fortran": true,
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "   13 2     FORMAT(// ' Trapzoidal Method : ',F10.5 /\n   14     &           ' Simpson   Method : ',F10.5 /\n   15     &             Romberg   Method : ,F10.5 )",
+            "reason": "Compiler rows 13 through 15 form one FORMAT. Two successive ampersands introduce the Simpson and Romberg output fields after the trapezoidal field."
+          }
+        ]
       },
       "compiler-report4": {
         "blocks": [
