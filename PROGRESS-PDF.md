@@ -5042,3 +5042,12 @@ have 27 and 21 rows respectively, all Keep. They have not been assembled
 or executed. The memory maps and lookup tables are distinct from these
 excerpts. The numbered demonstration on pages 241–242 and the later
 listing panels in article 0034 still need review, as does article 0033.
+
+September 1984 article 0032, 애플 한글, Listing 2 now includes all three
+columns of page 226. Each column contains 53 eight-byte monitor rows.
+At the page turn the printed row addresses advance from 0C30 to 0C38.
+The two column transitions advance from 0DD8 to 0DE0 and from 0F80
+to 0F88. All three boundaries are Keep. The export contains 294 rows
+covering 0800 through 112F, with all six crop digests checked. Address
+continuity and byte counts have been verified. The byte readings have
+not been checked against a binary witness. Pages 227–231 remain open.
