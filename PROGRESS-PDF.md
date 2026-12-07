@@ -8631,3 +8631,12 @@ group, DS segment group and instruction-byte section. The indented error
 code may continue the exception heading, so its break remains Uncertain.
 All seven surviving boundaries have individual or span decisions and the
 earlier join inside SP=0232 is preserved. All 322 July entries matched.
+
+July 1995 catalog export boundary review finished for all 322 entries.
+119 exports have a single logical row. Of the 203 multiline exports,
+18 use structured row-range reviews and 185 have matched boundary
+records. In article 0053, Listing 2, replaying the decisions in order
+against the archived utility report verifies 12 Keep boundaries, one
+Join within the gangload field, and 43 Keep boundaries. The replay
+matches the download. All 322 rebuilt entries match the collection
+reader, including the listings with recorded Uncertain decisions.
