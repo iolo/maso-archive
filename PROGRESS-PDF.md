@@ -10967,3 +10967,11 @@ POLFIT records. The COPY transcript on page 99 preserves its uncertain
 break inside the disk-change instruction, with separate lines for the
 invocation, copy count and returning prompt. All 7,756 reader
 comparisons passed.
+
+October 1985 retained-break reconciliation. All 261 exports now have
+decisions for all 8,040 internal breaks, with 8,019 Keep and 21
+Uncertain. POO YAN preserves two unresolved quoted continuations and
+four empty rows between numbered statements. The keyboard diagram in
+the piano program retains seven uncertain breaks. In article 0019 the
+printed label 790 recurs after 980 on a separate PRINT statement.
+Rebuilt the October exports and passed all 7,756 reader comparisons.

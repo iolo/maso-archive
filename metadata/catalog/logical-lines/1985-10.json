@@ -585,7 +585,8 @@
             "match": "54 7       FORMAT(//' Details: YCALC is obtained using curve #',\n55    &             I1,':  ',A20//11X,'X-DATA',10X,'Y-DATA',\n56    &             10X,'Y-CALC',10X,'% DIFF.'/67('-'))",
             "reason": "Rows 55 and 56 continue the same FORMAT, placing the equation identifier before the four data headings."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 258 internal breaks. The FORTRAN index identifies each physical source record, including comments, FORMAT continuations and blank records."
       },
       "basic-output-m2": {
         "blocks": [
@@ -855,7 +856,8 @@
             "replacement": "1755 LOCATE 4,20:PRINT SPC(20):LOCATE 4,21:PRINT SPC(20)",
             "reason": "PDF page 163 shows a colon after SPC(20). Both LOCATE commands belong to 1755 in the physical and logical row indexes."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 145 breaks before numbered BASIC statements. The unnumbered continuations retain their separate decisions."
       },
       "player-program": {
         "blocks": [
@@ -1382,8 +1384,29 @@
             "decision": "Uncertain",
             "match": "5120 FOR T = 21 TO 23: HTAB 33: VTAB T: PRINT \"\n    \";: NEXT",
             "reason": "The break falls inside a quoted display field. The continuation indent does not establish the original padding."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "260 FOR T = 28 TO 6 STEP - 1: HTAB T: VTAB 13: PRINT RR$\" \";: FOR S = 1 TO 30: NEXT : NEXT\n",
+            "reason": "The empty row separates two numbered statements in the printout. Its source ownership is unresolved. Keep the start of the following numbered statement."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "1000 REM GAME\n",
+            "reason": "The empty row separates two numbered statements in the printout. Its source ownership is unresolved. Keep the start of the following numbered statement."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "2100 FOR K = 1 TO (8 - RO):A = PEEK ( - 16384)\n",
+            "reason": "The empty row separates two numbered statements in the printout. Its source ownership is unresolved. Keep the start of the following numbered statement."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "9020 INVERSE : HTAB 13: VTAB 23: PRINT A$;: NORMAL\n",
+            "reason": "The empty row separates two numbered statements in the printout. Its source ownership is unresolved. Keep the start of the following numbered statement."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 109 breaks before numbered BASIC statements. The unnumbered continuations retain their separate decisions."
       },
       "dump2": {
         "blocks": [
@@ -2775,7 +2798,7 @@
             "replacement": "exist or you may have specified an invalid filename or tried to create a file (in a 'tell') on a device with a full directory."
           }
         ],
-        "boundary_review": "Join the two internal breaks in the file-open explanation. Page 142, region error-session-end, shows one sentence across three aligned rows, separated by blank space from the prompt above and Entering Break below. Keep the diagnostic fields and interactive prompts on separate rows."
+        "boundary_review": "Keep all 40 internal breaks. Diagnostic headings, responses and prompts occupy separate terminal rows. Join the two internal breaks in the file-open explanation. Page 142, region error-session-end, shows one sentence across three aligned rows, separated by blank space from the prompt above and Entering Break below. Keep the diagnostic fields and interactive prompts on separate rows."
       },
       "editor-session": {
         "blocks": [
@@ -2788,7 +2811,7 @@
             "replacement": "ed> c human"
           }
         ],
-        "boundary_review": "Join the isolated editor prompt to c human on page 143. The adjacent annotation identifies predicate selection, and the later ed> c mortal shows the same command on one row. Keep the separate predicate names after w, the numbered clauses after l, and the indented body of mortal."
+        "boundary_review": "Keep all 52 internal breaks. Editor commands, predicate names and numbered clauses occupy separate rows. The indented body follows its clause head. Join the isolated editor prompt to c human on page 143. The adjacent annotation identifies predicate selection, and the later ed> c mortal shows the same command on one row. Keep the separate predicate names after w, the numbered clauses after l, and the indented body of mortal."
       },
       "interrupt-session": {
         "blocks": [
@@ -3594,7 +3617,8 @@
             "replacement": "280 PRINT \"20 PRINT \"; CHR$(34);\"!\"; CHR$(34)\n290 PRINT \"30 PRINT CHR$(5);\" CHR$(34)\"SET:2!:5555555555555555\" CHR$(34)",
             "reason": "The native index places these numbered statements consecutively. Omit the intervening empty transcript row."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 119 internal breaks. The indexed statement after 980 is printed as 790. Both PRINT statements have their own labels and emit distinct example lines."
       }
     },
     "0020": {
@@ -4695,7 +4719,8 @@
             "match": "2025 PRINT \"⟦dash band; count unknown⟧\n  ⟦dash band; count unknown⟧\n  ⟦dash band; count unknown⟧\"",
             "reason": "The string contains an archived unknown-width blank or dash band at the wrap. Its original width remains unresolved."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 82 breaks before numbered BASIC statements. The unnumbered continuations retain their separate decisions."
       },
       "listing2": {
         "blocks": [
@@ -5162,7 +5187,8 @@
             "match": "2025 PRINT \"⟦dash band; count unknown⟧\n  ⟦dash band; count unknown⟧\n  ⟦dash band; count unknown⟧\"",
             "reason": "The string contains an archived unknown-width blank or dash band at the wrap. Its original width remains unresolved."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 96 breaks before numbered BASIC statements. The unnumbered continuations retain their separate decisions."
       }
     },
     "0038": {
