@@ -5073,3 +5073,19 @@ rows retain their printed boundaries, including repeated rows of 00,
 80, 28, A8, 50 and D0 in the center column. These repetitions occupy
 distinct addresses. The export now covers 0800–2017 in 771 rows.
 Pages 230–231 remain open.
+
+### September 1984, 애플 한글, Listing 2, pages 225–231
+
+The monitor listing now covers all 21 printed columns. It starts at
+0800 and finishes with the single byte FF at 2A00. Its 1,088 full
+eight-byte rows and one final row contain 8,705 bytes. Every printed
+row is Keep, including all 20 transitions between panels. The final
+short row is intentional. All panel digests and every exported row
+address and byte count were checked. Pages 230–231 include tokenized
+program data and machine code in the same monitor format.
+
+The byte at 0830 resembles both AB and A8. The export retains the
+initial AB transcription. The second byte of row 2988 is faint at the
+left edge of the character and is transcribed as 08. The printed
+column images remain the evidence for both readings. The listing has
+not been compared with an independent binary or run on hardware.
