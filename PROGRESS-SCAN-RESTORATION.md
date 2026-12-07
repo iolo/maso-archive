@@ -8032,3 +8032,11 @@ Repeated addresses on comment rows retain their distinct printed
 ordinals. The inventory identifies the corresponding report for each
 source export and checks that both refer to the same reader blocks.
 All 7,756 paper exports passed the reader comparison.
+
+DOS COPY CON input review, April, June and July 1987. Verified the
+exact input ranges for 17 files against their restored terminal
+sessions. Each range begins after its named COPY CON command and ends
+before the terminating ^Z. The inventory records the session filename
+and inclusive input rows, including for the two April page 117 batch
+files entered during the same session. Rebuilt all three volumes and
+passed the collection reader comparison for all 7,756 paper exports.

@@ -466,6 +466,17 @@ def split_source_rows(text, spec, group):
     return text
 
 
+def copy_con_input_rows(text, command, group):
+    rows = text.splitlines()
+    if not command.lower().startswith('b>copy con ') or rows.count(command) != 1:
+        raise ValueError(f'{group}: missing or ambiguous COPY CON command')
+    start = rows.index(command) + 1
+    end = rows.index('^Z', start)
+    if end == start or any(row.startswith('B>') for row in rows[start:end]):
+        raise ValueError(f'{group}: incomplete COPY CON input')
+    return start + 1, end
+
+
 def select_panel_rows(text, span, group):
     first, last = span
     rows = text.splitlines(keepends=True)
@@ -636,15 +647,8 @@ def export_reading_items(plan, output, reader):
             elif 'copy_con' in spec:
                 session, = (entry for entry in entries if entry['file'] == spec['session'])
                 ids = session['blocks']
-                rows = session['text'].splitlines()
-                command = spec['copy_con']
-                if not command.lower().startswith('b>copy con ') or rows.count(command) != 1:
-                    raise ValueError(f'{key}/{group}: missing or ambiguous COPY CON command')
-                start = rows.index(command) + 1
-                end = rows.index('^Z', start)
-                if end == start or any(row.startswith('B>') for row in rows[start:end]):
-                    raise ValueError(f'{key}/{group}: incomplete COPY CON input')
-                text = '\n'.join(rows[start:end]) + '\n'
+                first, last = copy_con_input_rows(session['text'], spec['copy_con'], group)
+                text = '\n'.join(session['text'].splitlines()[first - 1:last]) + '\n'
             elif 'figure_rows' in spec:
                 items = reading['items']
                 if 'caption' in spec:

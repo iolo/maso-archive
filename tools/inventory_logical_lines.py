@@ -8,7 +8,7 @@ from tempfile import NamedTemporaryFile
 import json
 
 from tools.export_april_1984_logical_lines import apply_boundaries, logical_text
-from tools.export_pdf_logical_lines import apply_joins, assemble_block_text, checksum_basic_source, forth_definition_source, indexed_fortran_source, numbered_rem_source, scan_assembly_source, select_panel_rows, source_with_preamble, split_source_rows
+from tools.export_pdf_logical_lines import apply_joins, assemble_block_text, copy_con_input_rows, checksum_basic_source, forth_definition_source, indexed_fortran_source, numbered_rem_source, scan_assembly_source, select_panel_rows, source_with_preamble, split_source_rows
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -466,7 +466,7 @@ def reader_inventory(data, projection):
         listing_recipes = {
             f"{spec.get('basename', group)}.{spec.get('format', 'bas')}": spec
             for group, spec in recipes.items()
-            if isinstance(spec, dict) and ('scan_assembly_columns' in spec or any(isinstance(spec.get(field), list)
+            if isinstance(spec, dict) and ('scan_assembly_columns' in spec or 'copy_con' in spec or any(isinstance(spec.get(field), list)
                                              for field in ('boundaries', 'joins', 'logical_joins', 'figure_panels', 'panels', 'items')))
         }
         if output == '1984-04' and jpeg:
@@ -501,6 +501,13 @@ def reader_inventory(data, projection):
                 if anchor in blocks and blocks[anchor].get('regionIds')
             }
             recipe = listing_recipes.get(filename, {})
+            if 'copy_con' in recipe:
+                session, = (entry for entry in listings if entry['file'] == recipe['session'])
+                first, last = copy_con_input_rows(session['text'], recipe['copy_con'], filename)
+                entered = session['text'].splitlines()[first - 1:last]
+                if session['blocks'] != listing['blocks'] or '\n'.join(entered) + '\n' != listing['text']:
+                    raise ValueError(f'{article_id}/{filename}: COPY CON session differs')
+                record['copy_con_input'] = dict(session=session['file'], first_row=first, last_row=last)
             layout = recipe.get('scan_assembly_columns', {})
             range_field = next((field for field in ('keep_after_numbered_source_rows', 'keep_after_extracted_rows')
                                 if field in layout), None)
