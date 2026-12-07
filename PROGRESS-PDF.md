@@ -8575,3 +8575,10 @@ and vertical positioning expressions have parallel indentation. The
 makefile has two existing joins inside commands. Verified 248 Keep
 boundaries and both joins against the three downloads, then rebuilt
 all 322 July entries and compared them with the collection reader.
+
+July 1995 numbered listing pass, articles 0017, 0028, 0048 and 0066.
+Replayed all 569 ordered rows of the Bison calculator, Hangul conversion
+example, bitmap Listing 1 and OpenGL example. The five overlapping
+OpenGL rows 136–140 match on both panels and appear once in the export.
+All 565 internal breaks are retained. All four downloads matched the
+archival replay and the July rebuild reproduced all 322 reader entries.

@@ -77,7 +77,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+):",
           "first": 1,
-          "rows": 54
+          "rows": 54,
+          "boundary_review": "Keep the 53 breaks between grammar directives, individual productions and lexer or parser statements. Each precedence level has its own numbered declaration."
         },
         "boundaries": [
           {
@@ -460,7 +461,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
-          "rows": 85
+          "rows": 85,
+          "boundary_review": "Keep the 84 breaks between the separately numbered conversion steps, comments and tests. Both printf calls put the three values on a separate indented row."
         },
         "boundaries": [
           {
@@ -2169,7 +2171,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
-          "rows": 217
+          "rows": 217,
+          "boundary_review": "Keep the 216 numbered boundaries. The seven bitmap loads repeat the indent before their resource arguments. The window procedure and drawing operations retain their statement and argument rows."
         },
         "boundaries": [
           {
@@ -4416,7 +4419,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
-          "rows": 213
+          "rows": 213,
+          "boundary_review": "Keep the 212 boundaries of the ordered listing. The five repeated rows 136–140 identify the overlap between panels four and five. The three numbered dots at 164–166 are independent omission rows."
         },
         "boundaries": [
           {
