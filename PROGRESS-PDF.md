@@ -6521,3 +6521,11 @@ input and output. The main loop clips each triangle edge on its own
 row. Each keyboard branch groups the transformations of all three
 vertices on one row. All 20 July reader article projections
 regenerated exactly.
+
+March 1987 article 0022, listing 5, UCSD.PAS. Reviewed all eleven
+panel interiors. Together with their ten transitions, the exact
+matches cover all 380 breaks. The sector lookup initializer has
+eight entries per row. Both block-read calls place their arguments
+on a separate indented row. The diagnostic in the final panel
+also places its argument below writeln. All 16 March reader article
+projections regenerated exactly.

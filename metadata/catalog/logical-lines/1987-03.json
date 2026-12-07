@@ -2668,6 +2668,61 @@
             "decision": "Keep",
             "match": "    Dir_UCSD(Sdrv);\n    Repeat",
             "reason": "The last source row of l5j and the first of l5k occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "Program UCSD_File_Transfer;\n\n{ Version 7.11 }\n{ Programmer: Byun, Seong_Wan\n  / Seoul National Univ. Pre_Medical Course 2 /\n  / S.C.S.C. Apple User Club / }\n{ Created      : 1986,11,20 }\n{ Last Upgrade : 1986,12, 6 }\n\nConst\n\n  Smax = $1000 ; { Buffer Size }\n\n  {*\n   If Compiling to disk, $6000 (24 Kilo Byte)\n   *}\n\nVar { Global }\n\n  Flname, Dflname : String[30] ;\n  Bt, Tp, Ty : Integer ;\n  Buf : Array [ 0..Smax ] Of Byte ;\n  Dummy, Sdrv, Ddrv : Char ;\n  Copying : Boolean ;\n  Fil: Text ;\n\nProcedure Disk_Reset( Drv : Char );\n\n  Const\n    Reset=13;\n    Setdrv = 14; { Bdos Fn Number 14 }",
+            "reason": "The author and affiliation rows form a header. Global declarations and the two disk-reset constants occupy separate rows."
+          },
+          {
+            "decision": "Keep",
+            "match": "  Begin\n    Bdos( Reset ); { Disk Reset }\n    Bdos( Setdrv, Ord(Drv)-$41 ); { Drive Set }\n  End;\n\nProcedure Read_Apple_Sec(\n    Drv : Char;\n    Trk, Sec, Buf_Start : Integer );\n\n  Const\n    Seldrv  = 8; { Bios Fn Number }\n    Settrk  = 9;\n    Setsec  =10;\n    Setdma  =11;\n\n    Readdsk =12;\n    Writdsk =13;\n\n    Setdrv = 14; { Bdos Fn Number }\n\n    Rec:Array [0..15] Of Byte\n        =(0,30,18,6, 26,14,2,22,\n          20,8,28,16, 4,24,12,10);\n\n  Begin\n    Bdos( Setdrv, Ord(Drv)-$41 );\n      {* Bios( Seldrv, ... ) Is Not Good. *}\n    Bios( Settrk, Trk );\n    Bios( Setsec, Rec [ Sec ] );\n    Bios( Setdma, Buf_Start );",
+            "reason": "The sector lookup initializer groups eight entries per row. Each BIOS setup call is a separate statement."
+          },
+          {
+            "decision": "Keep",
+            "match": "    If Bios( Readdsk )<>0\n      Then Writeln( ^M^J^G'I/O ERROR' );\n\n    Bios( Setsec, Rec [ Sec ] + 1 );\n    Bios( Setdma, Buf_Start + 128 );\n\n    If Bios( Readdsk )<>0\n      Then Writeln( ^M^J^G'I/O ERROR' );\n\n  End;\n\nProcedure Read_UCSD_Block(\n    Drv : Char ;\n    Blockn, Bufstart : Integer );\n\n  Const\n    Sector_Map1 : Array [0..7] Of Byte\n             =( 0, 13, 11, 9, 7, 5, 3, 1 );\n    Sector_Map2 : Array [0..7] Of Byte\n             =( 14, 12, 10, 8, 6, 4, 2, 15 );\n  Var\n    Trk, Sec1, Sec2 : Integer ;\n\n  Begin\n    If Blockn>280 Then Exit;\n\n    Trk  := Blockn Div 8;\n    Sec1 := Sector_Map1 [ Blockn Mod 8 ];\n    Sec2 := Sector_Map2 [ Blockn Mod 8 ];\n\n    Read_Apple_Sec(Drv,Trk,Sec1,Bufstart);\n    Read_Apple_Sec(Drv,Trk,Sec2,Bufstart+$100);\n\n  End;",
+            "reason": "The two read checks have matching IF and THEN rows. Each sector map has its own declaration and initializer."
+          },
+          {
+            "decision": "Keep",
+            "match": "Procedure Dir_UCSD( Drive : Char );\n\n  Var\n    I, J, Nl, Num_Of_Fil, Line, Start : Integer ;\n    Volume, Filnam : String [30] ;\n\n  Begin\n\n    Clrscr;\n\n    For I:=2 To 5 Do\n      Read_UCSD_Block(\n        Drive, I, Addr( Buf [0] )+ $200*(I-2) );\n\n    Volume := '' ;\n    Nl := Addr( Buf [0] ) + 6 ;\n    For I := 1 To Buf [6] Do\n      Volume := Volume + Chr( Buf [ 6+I ] );\n    Writeln( Volume,':' );\n\n    Filnam := '';\n    Line := 1;\n    Num_Of_Fil := Buf [16];\n    If Num_Of_Fil=0 Then\n      Begin\n        Write('< NO FILES > : <CR> TO CONTINUE');\n        Read(Kbd,Dummy);\n        Writeln;\n        Exit;\n      End;\n\n    For I := 1 To Num_Of_Fil Do\n      Begin\n\n        Start := I*26 + 6;\n        Nl := Buf [ Start ];",
+            "reason": "The block-read arguments are indented below the call. Filename assembly and the empty-directory prompt occupy distinct statement rows."
+          },
+          {
+            "decision": "Keep",
+            "match": "          If Nl in [1..254] Then { Not 0, Not $Ff }\n            Begin\n              For J := 1 To Nl Do\n                Filnam := Filnam + Chr( Buf [Start+J] );\n                Writeln( Filnam );\n                Filnam := '';\n                Line := Line + 1;\n              End;\n\n          If ( Line>20 ) Or ( I = Num_Of_Fil ) Then\n            Begin\n              Write('<CR> TO CONTINUE');\n              Read( Kbd, Dummy );\n              Writeln;\n              Writeln;\n              Line := 1;\n            End;\n\n        End; {Of For I:}\n    End;\n\nType\n  Str30 = String [ 30 ];\n\nProcedure Search_File(\n    Filename : Str30;\n    Var\n      Top_Blk,\n      Btm_Blk,\n      Fil_Typ : Integer );\n\n  Const\n    Big = Maxint;\n  Var\n    I, J, Ptr, Remain, Len : Integer;",
+            "reason": "The two consecutive writeln calls each have their own row. The output parameters align under the Var keyword."
+          },
+          {
+            "decision": "Keep",
+            "match": "  Begin\n\n    Remain := Buf[ 16 ];\n    Ptr := 32;\n    Len := Length( Filename );\n\n    Repeat\n\n      If Buf [ Ptr ] = Len Then\n        Begin\n\n          For J := 1 To Len Do\n            If Chr( Buf[ Ptr+J ] )<>Filename[ J ]\n              Then J := Big;\n                {For Escape From Loop}\n\n          If J<>Big Then { If Find Name }\n            Begin\n              Top_Blk := Buf[Ptr-6] + Buf[Ptr-5]*256;\n              Btm_Blk := Buf[Ptr-4] + Buf[Ptr-3]*256;\n              Fil_Typ := Buf[Ptr-2];\n              Exit;\n            End;\n\n        End;\n\n      Ptr := Ptr + 26;\n      Remain := Remain - 1;\n\n    Until Remain=0;\n    Fil_Typ := -1;\n  End;",
+            "reason": "The starting and ending block assignments are parallel rows. The escape comment follows the sentinel assignment."
+          },
+          {
+            "decision": "Keep",
+            "match": "Procedure Process( Drive : Char );\n\n  Var\n    Bk,Bk2, I, J, Jend, Space, S, Inc : Integer;\n    Ch : Byte ;\n    Dline : String [ 255 ];\n\n  Begin\n\n    Writeln('NOW IN PROCESS , PRESS <RETURN>');\n    Readln( Dummy );\n\n    Bk := Tp + 2 ;\n    Inc := ( Hi( Smax ) Div 2 ) ;\n\n    Repeat\n      If (Sdrv=Ddrv) And Copying Then\n          Begin\n            Writeln;\n            Writeln('PUT UCSD DISK IN DRIVE :',Ddrv);\n            Writeln(' AND PRESS <RETURN> ');\n            Readln( Dummy );\n          End;\n\n      Writeln;\n      Writeln('((.....READING.....))');\n      Writeln;\n\n      For J := 0 To Inc-1 Do\n        Begin\n          Read_UCSD_Block(\n            Drive, Bk+J, Addr(Buf[0]) + $200 * J );\n        End;",
+            "reason": "The block-read call again places the arguments on an indented row. The disk prompts each have their own writeln."
+          },
+          {
+            "decision": "Keep",
+            "match": "      If Copying Then\n          Begin\n            If ( Sdrv = Ddrv ) Then\n              Begin\n                Write('PUT CP/M DISK ');\n                Writeln('IN DRIVE :',Ddrv);\n                Writeln(' AND PRESS <RETURN> ');\n                Readln( Dummy );\n              End;\n            Disk_Reset( Ddrv );\n          End;\n\n{ *** Search Mark For Debug }\n\n      Dline := ''; J:=0; Bk2:=Bk;\n      Repeat\n        I := J-1;\n        Jend := J + 1023 ; { J+=1024 }\n        While I<=Jend Do\n          Begin\n            I := I + 1;\n            Ch := Buf [ I ];\n            Case Ch Of\n              17..255 : Dline:=Dline+Chr(Ch);\n              13      : Begin\n                          Writeln(Dline);\n                          If Copying Then\n                              Writeln(Fil,Dline);\n                          Dline := '';\n                        End;\n              16      : Begin\n                          I := I + 1;\n                          Space := Buf[ I ];\n                          If Space in [32..222] Then\n                              For S := 1 To Space-32 Do\n                                  Dline := Dline + ' ';",
+            "reason": "The debug comment precedes three initializations on one row. Each character case has its own label and indented actions."
+          },
+          {
+            "decision": "Keep",
+            "match": "                        End;\n              0       : I := Jend ; { Not Jend+1 }\n            End;  { Of Case }\n          End;    { Of While }\n          J:=J+1024;\n          Bk2:=Bk2+2;\n\n        Until (Bk2 >= Bk+Inc) or (Bk2 >= Bt);\n\n      Bk := Bk + Inc ;\n\n    Until Bk>=Bt;\n  End;\n\nLabel Startline;\n\nBegin { Of Main }\n\nStartline:\n  Clrscr;\n  Gotoxy(1,4);\n  Writeln('+---------------------------------------+');\n  Writeln(':          TRANSFER PROGRAM             :');\n  Writeln(':                                       :');\n  Writeln(': <UCSD> TEXT FILE  TO <CP/M> TEXT FILE :');\n  Writeln('+---------------------------------------+');\n  Writeln;\n\n  Repeat\n    Write('SCAN ? / TRANSFER ? / QUIT ?');\n    Read( Kbd, Dummy );\n    Writeln;\n    Case Upcase( Dummy ) Of",
+            "reason": "The closing END rows identify the CASE and WHILE blocks. Each banner row uses its own writeln."
+          },
+          {
+            "decision": "Keep",
+            "match": "        'S' : Copying := False ;\n        'T' : Copying := True ;\n        'Q' : Exit;\n      End;\n    Until Upcase( Dummy ) in ['S','T'];\n\n    Repeat\n      Write('SOURCE( UCSD ) DRIVE :');\n      Sdrv := Upcase( Chr( Bdos(1) ));\n      Writeln;\n    Until Sdrv in ['A','B',^C];\n    If Sdrv=^C Then Exit;\n\n    If Copying Then\n      Begin\n        Repeat\n          Write('DESTIN( CP/M ) DRIVE :');\n          Ddrv := Upcase( Chr( Bdos(1) ));\n          Writeln;\n        Until Ddrv in ['A','B',^C];\n        If Ddrv=^C Then Exit;\n      End;\n\n    Writeln('INSERT UCSD DISK IN ',Sdrv);\n    If Copying And (Sdrv<>Ddrv) Then\n        Writeln('INSERT CP/M DISK IN ',Ddrv);\n    Writeln(' AND PRESS <RETURN>');\n    Readln( Dummy );\n\n    Dir_UCSD(Sdrv);",
+            "reason": "The scan, transfer and quit choices have separate case rows. Source and destination drive prompts use parallel repeat loops."
+          },
+          {
+            "decision": "Keep",
+            "match": "    Repeat\n\n      Write('UCSD FILENAME( OR <CR> FOR DIR):');\n      Flname:='';\n      Readln(Flname);\n      If Flname=''\n        Then Dir_UCSD(Sdrv)\n        Else\n          Begin\n            Search_File(Flname,Tp,Bt,Ty);\n            If (Ty<>3) Or (Bt-Tp<4) Then\n              Writeln\n                (^G'NOT TEXT,NOT FOUND, OR EMPTY');\n          End;\n\n    Until (Ty=3) And (Bt-Tp>=4);\n\n    If Copying Then\n      Begin\n        Write('TO WHAT FILE (CP/M) :');\n        Dflname:='';\n        Readln( Dflname );\n        If ( Sdrv = Ddrv ) Then\n          Begin\n            Writeln('PUT CP/M DISK IN DRIVE :',Ddrv);\n            Writeln(' AND PRESS <RETURN> ');\n            Readln( Dummy );\n          End;\n        Assign( Fil, Dflname );\n        Disk_Reset( Ddrv );\n        Rewrite( Fil );\n      End;\n\n    Process(Sdrv);\n\n    If Copying Then Close(Fil);\n\n    Writeln;\n    Write('WANT TRANSFER ANOTHER FILE ?(Y/N)');\n    Read( Kbd, Dummy );\n    Writeln;\n    Dummy := Upcase( Dummy );\n    If Dummy<>'N' Then Goto Startline;\n\n    Writeln('INSERT CP/M DISK IN DRIVE: A');\n    Writeln(' AND PRESS <RETURN>');\n    Readln( Dummy );\n\n    Disk_Reset('A');\n\n  End. { Of Program }",
+            "reason": "The diagnostic argument is indented below the short writeln row. The prompts, file setup calls and final disk reset have distinct statement rows."
           }
         ]
       }
