@@ -8832,3 +8832,10 @@ numbered source rows with 1,414 Keep boundaries. On page 235 the two
 parts of the get_quit comment align within its printed rules, each
 with its own ordinal. The replay matched the download and all 185
 March reader entries matched after regeneration.
+
+March 1993 article 0024, CMDLN.HPP and CMDLN.CPP on pages 345 and 347.
+Replayed both filename comments, the 156 numbered rows and the
+unnumbered blank separators. The header begins at ordinal zero and the
+test program begins at one. Recorded 175 Keep boundaries across the
+82-row and 95-row downloads, including the adjacent quoted strings in
+the help array. All 185 March reader entries matched after regeneration.

@@ -2557,7 +2557,8 @@
           "first": 0,
           "rows": 71,
           "preamble": "/* CMDLN.HPP */\n\n",
-          "keep_blank_rows": true
+          "keep_blank_rows": true,
+          "boundary_review": "Keep all 81 boundaries, including the filename comment and unnumbered blank separators. CmdLnReset continues its parameter list on the next numbered row."
         },
         "boundaries": [
           {
@@ -2702,7 +2703,8 @@
           "first": 1,
           "rows": 85,
           "preamble": "/* CMDLN.CPP */\n\n",
-          "keep_blank_rows": true
+          "keep_blank_rows": true,
+          "boundary_review": "Keep all 94 boundaries, including the filename comment and unnumbered blank separators. Adjacent quoted literals occupy separate numbered rows in the help array."
         },
         "boundaries": [
           {
