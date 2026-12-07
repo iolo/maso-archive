@@ -7182,3 +7182,9 @@ and two Pascal listings. Keep the statement rows. In article 0006
 unnumbered asterisk rules separate source sections. Two object-byte
 continuations there and 28 in article 0011 are already omitted from
 the source exports. All 20 August reader outputs matched.
+
+August 1987 articles 0006, 0011, 0012 and 0050, sixteen BASIC,
+assembly and command examples. Keep 155 boundaries. Bracket prompts
+distinguish BASIC edits from results. The assembler report places
+the byte count and error count on separate rows, and M80 and L80
+are separate invocations. All 20 August reader outputs matched.

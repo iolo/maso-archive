@@ -392,6 +392,13 @@
         "item_rows": [
           1,
           5
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10  LOMEM: 7677\n11  REM   V NAME $1DFD-$1DFE\n12  REM   V POINT $1DFF-$1E03\n20  GOSUB 100: END\n100  FOR I = 1 TO 1: RETURN",
+            "reason": "Each row starts with a distinct BASIC line number."
+          }
         ]
       },
       "basic1-session": {
@@ -402,13 +409,27 @@
           6,
           15
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "\n]RUN\n\n?RETURN WITHOUT GOSUB ERROR IN 100\n]10  LOMEM: 7678\n\n]RUN\n\n]",
+            "reason": "The bracket prompt identifies entered commands. The values and interpreter error messages each have separate display rows."
+          }
+        ]
       },
       "ret": {
         "items": [
           "ret"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "D96B- D0 FD     BNE $D96A\nD96D- A9 FF     LDA #$FF       ; $85번지에 #$FF를 넣는다\nD96F- 85 85     STA $85\nD971- 20 65 D3  JSR $D365\nD974  9A        TXS            ; X레지스터의 값을 스택포인터로 옮긴다\n                :\n                :\n                :\nD365- BA        TSX            ; 스택포인터의 값을 X레지스터로 옮긴다\nD366- E8        INX\nD367- E8        INX\nD368- E8        INX\nD369- E8        INX\nD36A- BD 01 01  LDA $0101,X\nD36D- C9 81     CMP #$81       ; ‘FOR’토큰인가?\nD36F- D0 21     BNE $D392      ; 아니면 끝낸다\nD371- A5 86     LDA $86        ; NEXT 뒤에 변수가 존재하는가?\nD373- D0 0A     BNE $D37F\nD375- BD 02 01  LDA $0102,X    ; NEXT 뒤에 변수가 존재하지 않을 때의 처리\nD378- 85 85     STA $85\nD37A- BD 03 01  LDA $0103,X\nD37D- 85 86     STA $86\nD37F- DD 03 01  CMP $0103,X    ; 상위 비교\nD382- D0 07     BNE $D38B\nD384- A5 85     LDA $85\nD386- DD 02 01  CMP $0102,X    ; 하위 비교\nD389- F0 07     BEQ $D392\nD38B- 8A        TXA\nD38C- 18        CLC            ; 스택포인터 변경작업\nD38D- 69 12     ADC #$12\nD38F- AA        TAX\nD390- D0 D8     BNE $D36A\nD392- 60        RTS",
+            "reason": "Addresses distinguish each instruction. Vertical omission marks separate the excerpt from the called routine."
+          }
+        ]
       },
       "basic2": {
         "items": [
@@ -418,6 +439,13 @@
         "item_rows": [
           1,
           3
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10  FOR I = 0 TO 2 ^ 35 - 1\n20  PRINT I\n30  NEXT",
+            "reason": "Each row starts with a distinct BASIC line number."
+          }
         ]
       },
       "basic2-session": {
@@ -428,7 +456,14 @@
           4,
           7
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "\n]RUN\n0",
+            "reason": "The bracket prompt identifies entered commands. The values and interpreter error messages each have separate display rows."
+          }
+        ]
       },
       "basic3": {
         "items": [
@@ -448,7 +483,14 @@
           2,
           10
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "\n]RUN\n7.77777778E+16\n\n]5 HIMEM:49151 :REM $BFFF\n\n]RUN\n7",
+            "reason": "The bracket prompt identifies entered commands. The values and interpreter error messages each have separate display rows."
+          }
+        ]
       },
       "dump": {
         "items": [
@@ -511,7 +553,14 @@
           329,
           331
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "\n--End assembly--",
+            "reason": "The blank separator precedes the assembler completion message."
+          }
+        ]
       }
     },
     "0007": {
@@ -599,7 +648,14 @@
         "items": [
           "call1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "POKE 38406, 0\nCALL 38110",
+            "reason": "Each CALL starts a separate command after the setup command."
+          }
+        ]
       },
       "save": {
         "items": [
@@ -618,6 +674,13 @@
         "annotation_suffixes": [
           " 〈RETURN〉",
           "〈RETURN〉"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "BLOAD SCREEN HARDCOPY\nCALL 37696",
+            "reason": "Each CALL starts a separate command after the setup command."
+          }
         ]
       },
       "demo": {
@@ -637,7 +700,14 @@
         "items": [
           "rom"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "FB78- C9 8D    CMP #$8D\nFB7A- D0 18    BNE $FB94\nFB7C- AC 00 C0 LDY $C000\nFB7F- 10 13    BPL $FB94\nFB81- 30 3A    BMI $FBBD\nFB83- D0 0F    BNE $FB94\nFB85- 2C 10 C0 BIT $C010\nFB88- AC 00 C0 LDY $C000\nFB8B- 10 FB    BPL $FB88\nFB8D- C0 83    CPY #$83\nFB8F- F0 03    BEQ $FB94\nFD91- 2C 10 C0 BIT $C010\nFB94- 4C FD FB JMP $FBFD\nFB97- 38       SEC\nFB98- 4C 2C FC JMP $FC2C\nFB9B- A8       TAY\nFB9C- B9 48 FA LDA $FA48,Y\nFB9F- 20 97 FB JSR $FB97\nFBA2- 20 0C FD JSR $FD0C\nFBA5- C9 CE    CMP #$CE\nFBA7- B0 0A    BCS $FBB3\nFBA9- C9 C9    CMP #$C9\nFBAB- 90 EA    BCC $FB97\nFBAD- C9 CC    CMP #$CC\nFBAF- F0 E6    BEQ $FB97\nFBB1- D0 E8    BNE $FB9B\nFBB3- C9 D0    CMP #$D0\nFBB5- D0 E0    BNE $FB97\nFBB7- 8D 06 96 STA $9606\nFBBA- 4C DE 94 JMP $94DE\nFBBD- 4C D0 94 JMP $94D0\nFBC0- EA       NOP\nFBC1- 48       PHA\nFBC2- 4A       LSR\nFBC3- 29 03    AND #$03\nFBC5- 09 04    ORA #$04\nFBC7- 85 29    STA $29\nFBC9- 68       PLA\nFBCA- 29 18    AND #$18\nFBCC- 90 02    BCC $FBD0",
+            "reason": "Each instruction has its own printed address and mnemonic."
+          }
+        ]
       },
       "p1": {
         "items": [
@@ -671,13 +741,27 @@
           357,
           361
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "\n--End assembly--\n699 bytes\nErrors: 0",
+            "reason": "The end marker, output size and error count are separate assembler report fields."
+          }
+        ]
       },
       "symbols": {
         "items": [
           "symbols"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Symbol table - alphabetical order:\nBASBFH   =$9603   BASBFL   =$9602   BASCALC  =$FBC1   BASH    =$29\nBASHBF   =$FF     BASL     =$28     BASLBF   =$FE     BYTE    =$939B\nCH       =$24     CHBUF    =$9604   CON1     =$94D9   CONTEND =$94D4\nCONTROL  =$94D0   CONTRTS  =$FB83   COUNT    =$9607   COUT    =$FDED\nCROUT    =$FD8E   CSWH     =$37     CSWHBF   =$9601   CSWL    =$36\nCSWLBF   =$9600   CV       =$25     CVBUF    =$9605   ESCEND  =$95DF\nESCRTS   =$FB97   FLAG     =$9606   HGR      =$9533   HIMEM   =$94D0\nHIMEMH   =$74     HIMEML   =$73     KBD      =$C000   KBDLOOP =$951C\nKBDSTRB  =$C010   LOOP     =$954F   LOOP1    =$9563   LOOP2   =$956A\nLOOP3    =$956C   LOOP4    =$9576   MAIN     =$94DE   MAINEND =$958E\nMESSAGE  =$93A8   MODE     =$0779   MOVE     =$95E2   MOVE1   =$95E4\nMOVE2    =$95F6   MSG1     =$941B   MSG2     =$9467   MSGLOOP =$93AA\nMSGLOOP1 =$93B4   MSGLOOP2 =$93B8   PRINTER  =$C100   PRTBLK  =$93BE\nPRTBLK1  =$93C2   PRTDASH  =$93CB   PRTDASH1 =$93CF   RAM     =$C083\nRESTORE  =$FF3F   ROM      =$C081   RTS      =$93CA   RTS2    =$95FA\nSAVE     =$FF4A   STORE    =$9391   TEXT     =$9547   TITLE   =$93D8",
+            "reason": "The table heading precedes aligned rows of complete symbol and address pairs."
+          }
+        ]
       },
       "dump": {
         "items": [
@@ -720,7 +804,14 @@
         "items": [
           "link1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "M80, =MOD1/R\nM80, =MOD2/R\nL80 MOD1, MOD2, EXE/N/E",
+            "reason": "Each M80 command assembles one module. The following L80 invocation links the modules on a separate command row."
+          }
+        ]
       },
       "link2": {
         "items": [
@@ -751,7 +842,14 @@
         "items": [
           "link3"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "M80, =TEST/R\nL80 TEST, RRU, TEST/N/E",
+            "reason": "Each M80 command assembles one module. The following L80 invocation links the modules on a separate command row."
+          }
+        ]
       },
       "ex1": {
         "items": [
@@ -1588,13 +1686,27 @@
         "items": [
           "tcc"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "C>rename tcc.exe tcc.xex\n\nC>debug tcc.xex\n-r\nAX=0000  BX=0002  CX=948A  DX=0000  SP=FFEE  BP=0000  SI=0000  DI=0000\nDS=0B71  ES=0B71  SS=0B71  CS=0B71  IP=0100   NV UP DI PL NZ NA PO NC\n0B71:0100 4D          DEC     BP\n-h 0b71 2420\n2F91  E751\n-e 2f91:369\n2F91:0369  0A.6\n-e 2f91:36f\n2F91:036F  06.a\n-w\nWriting 2948A bytes\n-q\n\nC>rename tcc.xex tcc.exe",
+            "reason": "DOS and DEBUG prompts distinguish commands from register displays, addressed output and write status."
+          }
+        ]
       },
       "tc": {
         "items": [
           "tc"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "C>\nC>rename tc.exe tc.xex\n\nC>debug tc.xex\n-r\nAX=0000  BX=0003  CX=8759  DX=0000  SP=FFEE  BP=0000  SI=0000  DI=0000\nDS=0B71  ES=0B71  SS=0B71  CS=0B71  IP=0100   NV UP DI PL NZ NA PO NC\n0B71:0100 4D          DEC     BP\n-h 0b71 2d01\n3872  DE70\n-e 3872:35e\n3872:035E  0A.6\n-e 3872:364\n3872:0364  06.a\n-w\nWriting 38759 bytes\n-q\n\nC>rename tc.xex tc.exe\nC>",
+            "reason": "DOS and DEBUG prompts distinguish commands from register displays, addressed output and write status."
+          }
+        ]
       }
     }
   },
