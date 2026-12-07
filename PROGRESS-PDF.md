@@ -8269,3 +8269,10 @@ the attested attached function names followed by an opening parenthesis.
 The before-and-after inventory comparison found 159 additional Keep
 boundaries across 40 listings and retained every earlier span. The
 reader audit passed across all 7,741 paper exports.
+
+Collection numbered BASIC review, IF followed immediately by a function
+call. September 1984 article 0011 uses IFPEEK in the submarine game,
+and April 1984 article 0033 uses IFVAL and IFSGN. Recognized ten
+attested function names with their opening parenthesis. The reader
+audit gained 180 Keep boundaries in 22 listings and retained every
+previously recorded numbered span across the collection.
