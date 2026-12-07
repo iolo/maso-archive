@@ -7650,3 +7650,11 @@ the restored header places the COM2 conditional opener after its else
 and endif. Header ordering is a separate unresolved source-order question.
 All 23 article exports now have a boundary review or are single-line
 examples. All 129 September exports matched the preceding reader.
+
+September 1991 articles 0014, 0019 and 0024. Joined the Korean cursor
+explanation in the Clipper help routine to its parameters comment. Kept
+the individual screen-drawing commands. Reviewed the Windows C example,
+page 279 assembly and page 381 USECOM listing. The aligned Windows
+arguments and the two assembly instructions retain their boundaries.
+All 129 reader exports matched the prior build with only the comment
+join applied.

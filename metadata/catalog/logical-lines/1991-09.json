@@ -1074,14 +1074,28 @@
           "a-windows-example"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <windows.h>\n\nlong FAR PASCAL ExamWndProc ( HWND, WORD, WORD, LONG );\n\nint PASCAL WinMain ( HANDLE hInstance,\n                    HANDLE hPrevInstance,\n                    LPSTR lpszCmdLine,\n                    int nCmdShow)\n{\n    HWND      hWnd;\n    MSG       msg;\n    WNDCLASS  wc;\n\n    if ( !hPrevInstance )\n        {\n        wc.style = NULL;\n        wc.lpfnWndProc = ExamWndProc;\n        wc.cbClsExtra = 0;\n        wc.cbWndExtra = 0;\n        wc.hInstance = hInstance;\n        wc.hIcon = LoadIcon ( NULL, IDI_APPLICATION );\n        wc.hCursor = LoadCursor ( NULL, IDC_ARROW );\n        wc.hbrBackground = COLOR_WINDOW+1;\n        wc.lpszMenuName = NULL;\n        wc.lpszClassName = \"ExamClass\";\n        RegisterClass ( &wc );\n        }\n\n    hWnd = CreateWindow ( \"ExamClass\" ,\n                         \"ExamProgram\",\n                         WS_OVERLAPPEDWINDOW,\n                         CW_USEDEFAULT,\n                         0,\n                         CW_USEDEFAULT,\n                         0,\n                         NULL,\n                         NULL,\n                         hInstance,\n                         NULL );\n    ShowWindow (hWnd, nCmdShow );\n    while ( GetMessage ( &msg, NULL, NULL, NULL ))\n        { TranslateMessage ( &msg );\n          DispatchMessage ( &msg );\n        }\n    return ( 0 );\n    }\n\nlong FAR PASCAL ExamWndProc ( HWND hWnd,\n                            WORD Message,\n                            WORD wParam,\n                            LONG lParam)\n    {\n    switch ( Message )\n        { case WM_DESTROY: PostQuitMessage ( 0 );\n                          break;\n          default: return ( DefWindowProc ( hWnd,\n                                           Message,\n                                           wParam,\n                                           lParam )\n                   break;\n        }\n    return ( NULL );\n}",
+            "reason": "The declarations and calls put successive parameters at a common indent. Each class-field assignment and message-loop statement occupies its own row."
+          }
+        ]
       },
       "b-p279-asm": {
         "blocks": [
           "b-p279-asm"
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "PUSH DS\nMOV  DS, AX",
+            "reason": "PUSH and MOV are separate instructions."
+          }
+        ]
       },
       "b-p280-def": {
         "blocks": [
@@ -1618,6 +1632,19 @@
             "match": "때 알려주는\n              함수",
             "replacement": "때 알려주는 함수"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "커서를\n                           On, Off시킬 것인가 결정",
+            "replacement": "커서를 On, Off시킬 것인가 결정",
+            "reason": "The unprefixed continuation completes the parameters comment about turning the cursor on or off."
+          },
+          {
+            "decision": "Keep",
+            "match": "⟦asterisk band⟧\nfunction hp  && 헬프를 실행시키는 부 프로그램\n⟦asterisk band⟧\n\nparameters hfile,on,mess  && 도움말을 출력시킬 화일명과 커서를 On, Off시킬 것인가 결정\nsave screen to hecrt\n\nif file(hfile)\n\n    set key 28 to    && 이전의 도움말 호출을 해제\n\n    do help2 with mess  && 도움말 화면을 부른다.\n\n    set cursor off\n    memoedit(memoread(hfile),10,15,16,64,.f.) && 화일에서 메시지 출력\n    if on=\"ON\" .or. on=\"on\" && 커서를 On시킬 것인지 알아본다.\n      set cursor on\n    endif\n    if on=\"OFF\" .or. on=\"off\"\n      set cursor off\n    endif\nelse   && 도움말 화일이 없을 때\n\n  nf(hfile)   && 오픈하려는 헬프 화일이 없을 때\n\nendif\nrestore screen from hecrt\nreturn 0\n\n⟦asterisk band⟧\nprocedure help2 && 헬프 화면을 그린다\n⟦asterisk band⟧\nParameter mess\n\n*          1     2        3        4        5        6\n*          ⟦numeric ruler⟧\n@ 07,14 say'⟦box row⟧'\n@ 08,14 say'⟦box row⟧ Esc => 도움말 마침 ⟦box row⟧'\n@ 09,14 say'⟦box row⟧'\n@ 10,14 say'⟦box row⟧'\n@ 11,14 say'⟦box row⟧'\n@ 12,14 say'⟦box row⟧'\n@ 13,14 say'⟦box row⟧'\n@ 14,14 say'⟦box row⟧'\n@ 15,14 say'⟦box row⟧'\n@ 16,14 say'⟦box row⟧'\n@ 17,14 say'⟦box row⟧'\n@ 18,14 say'⟦box row⟧ 도움말 조정키 ☞ , ,PgDn,PgUp,Ctrl+Home/End ⟦box row⟧'\n@ 19,14 say'⟦box row⟧'\n@ 08,17 say mess\nreturn\n\n⟦asterisk band⟧\nfunction nf && 오픈하고자 하는 화일을 못 찾았을 때 알려주는 함수\n⟦asterisk band⟧\nparameters nfile && 찾지 못한 화일을 전달받는다.\n\n    tone(350,4)\n    set color to /w\n    @ 14,29 to 17,57 double\n    @ 15,30 say \"             가 없군요 !!   \"\n    @ 16,30 say \" 아무키나 치면 계속 합니다 \"\n    @ 15,33 say nfile  && 전달받은 화일명을 알려준다.\n    set color to\n    inkey(0)\n\nreturn 0",
+            "reason": "The help-screen drawing commands specify one screen row per command. Each function or procedure has its own header and body."
+          }
         ]
       },
       "a-p341-dos": {
@@ -1737,7 +1764,14 @@
           "p381-listing"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "/* USECOM. C\n   activates the specified serial port.\n   Produced by Kim Hyounghoon    Computer Science Soongsil Univ.\n*/\n\n# include <stdio.h>\n# include <ctype.h>\n# include <dos.h>\n\n# define IMR       0x20    /* Interrupt Mask Register */\n# define IER_OFF   1       /* Interrupt Enable Register */\n# define MCR_OFF   4       /* Modem Control Register Offset */\n\nint   uart_base[4] = { 0x3F8, 0x2F8, 0x3E8, 0x2E8 };\nshort irq[4] =       { 0x10, 0x08, 0x10, 0x08 };\n\nvoid main(int argc, char *argv[])\n{\n    int port;\n\n    if ( (argc < 2) || !isdigit(*argv[1]) ) {\n        puts(\"Usage : usecom [com_port#]\");\n        return;\n    }\n    port = (atoi(argv[1]) + 1) % 4;\n    disable();\n    outportb(IMR, inportb(IMR) | irq[port] );\n    enable();\n    outportb(uart_base[port]+MCR_OFF, inportb(uart_base[port]+MCR_OFF) & 0xF7);\n    outportb(uart_base[port]+IER_OFF, 0);\n}",
+            "reason": "The header names the file, purpose and author on separate rows. Register constants, array declarations and port writes occupy distinct source rows."
+          }
+        ]
       }
     },
     "0026": {
