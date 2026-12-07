@@ -63,3 +63,15 @@ python3 -m tools.scan_cleanup --verify archive/scans/1985-12
 ```
 
 See [progress](../PROGRESS-SCANS.md) and the [plan](../PLAN-SCANS.md).
+
+## December 1985 logical-line pass
+
+The first 11 articles contribute 21 downloads from the pinned scan
+reading items. PROCESS B reproduces the reviewed 245-line file byte for
+byte, including the column crossings on lines 1030 and 10510. Its last
+subroutine ends as printed. The debugging column supplies four corrected
+lines for November's character editor. Its instruction to delete line 7
+remains in the accompanying prose. The corrected lines have their own
+download so the November handwriting and December erratum can both be
+consulted. All 21 downloads matched the generated reader text. Twelve
+additional articles have explicit code items pending review.

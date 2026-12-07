@@ -1,0 +1,157 @@
+{
+  "volume": "1985-12",
+  "source": "scans",
+  "layout": "reading-items",
+  "articles": {
+    "0011": {
+      "move-data": {
+        "items": [
+          "listing-main-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0012": {
+      "slot-monitor": {
+        "items": [
+          "left-list-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0013": {
+      "voice": {
+        "items": [
+          "controller-1"
+        ],
+        "format": "bas"
+      },
+      "voice-dump": {
+        "items": [
+          "dump-1"
+        ],
+        "format": "txt"
+      },
+      "voice-disassembly": {
+        "items": [
+          "annotated-1"
+        ],
+        "format": "txt"
+      }
+    },
+    "0014": {
+      "screen-editor-dump": {
+        "items": [
+          "hex174a-1"
+        ],
+        "format": "txt"
+      }
+    },
+    "0015": {
+      "process-m": {
+        "items": [
+          "hex-a-1"
+        ],
+        "format": "txt"
+      },
+      "process-b": {
+        "items": [
+          "bas182a-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0016": {
+      "poke-test": {
+        "items": [
+          "test-1"
+        ],
+        "format": "bas"
+      },
+      "continuous-poke": {
+        "items": [
+          "npoke-1"
+        ],
+        "format": "bas"
+      },
+      "move-interpreter": {
+        "items": [
+          "move-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0025": {
+      "corrected-lines": {
+        "items": [
+          "first-lines-1",
+          "handler-1",
+          "load-line-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0035": {
+      "hello": {
+        "items": [
+          "hello-1"
+        ],
+        "format": "bas"
+      },
+      "do-fid": {
+        "items": [
+          "do-fid-1"
+        ],
+        "format": "txt"
+      }
+    },
+    "0043": {
+      "dice": {
+        "items": [
+          "dice-1"
+        ],
+        "format": "bas"
+      },
+      "normal-sample": {
+        "items": [
+          "sample-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0048": {
+      "no1": {
+        "items": [
+          "list1-1"
+        ],
+        "format": "txt"
+      },
+      "no1-1": {
+        "items": [
+          "list1b-1"
+        ],
+        "format": "txt"
+      },
+      "no2": {
+        "items": [
+          "list2-1"
+        ],
+        "format": "txt"
+      }
+    },
+    "0049": {
+      "mle-iii-dump": {
+        "items": [
+          "hex-1"
+        ],
+        "format": "txt"
+      },
+      "mle-iii-config": {
+        "items": [
+          "config-1"
+        ],
+        "format": "bas"
+      }
+    }
+  }
+}
