@@ -87,34 +87,37 @@
         ]
       },
       "reset-example": {
-        "reset-example:10:1": [
-          {
-            "decision": "Join",
-            "indent": "   ",
-            "separator": " "
-          }
-        ],
-        "reset-example:20:2": [
-          {
-            "decision": "Join",
-            "indent": "                    ",
-            "separator": " "
-          }
-        ],
-        "reset-example:30:1": [
-          {
-            "decision": "Join",
-            "indent": "                   ",
-            "separator": " "
-          }
-        ],
-        "reset-example:40:1": [
-          {
-            "decision": "Join",
-            "indent": "                    ",
-            "separator": " "
-          }
-        ]
+        "boundaries": {
+          "reset-example:10:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": " "
+            }
+          ],
+          "reset-example:20:2": [
+            {
+              "decision": "Join",
+              "indent": "                    ",
+              "separator": " "
+            }
+          ],
+          "reset-example:30:1": [
+            {
+              "decision": "Join",
+              "indent": "                   ",
+              "separator": " "
+            }
+          ],
+          "reset-example:40:1": [
+            {
+              "decision": "Join",
+              "indent": "                    ",
+              "separator": " "
+            }
+          ]
+        },
+        "boundary_review": "Keep all 4 internal breaks. Both occurrences of 20 start separate printed rows. The first carries only the line number."
       },
       "rwts-call-example": {
         "format": "txt",
@@ -2392,7 +2395,10 @@
       }
     },
     "0023": {
-      "accounting-program": {}
+      "accounting-program": {
+        "boundaries": {},
+        "boundary_review": "Keep all 292 internal breaks. Every row begins a numbered statement. Both occurrences of 2582 have distinct PRINT operations. The backward steps to 2030, 2530 and 2540 also introduce complete statements."
+      }
     },
     "0025": {
       "copy-sub-editor-screen": {
@@ -3697,7 +3703,10 @@
       "elementary-q12-program": {},
       "elementary-q15-program": {},
       "elementary-q18-program": {},
-      "elementary-q21-program": {},
+      "elementary-q21-program": {
+        "boundaries": {},
+        "boundary_review": "Keep all 7 internal breaks. The repeated 40 and 30 introduce different assignments in the exercise."
+      },
       "elementary-q24-program": {},
       "elementary-q27-program": {},
       "elementary-q30-program": {},
@@ -3712,7 +3721,10 @@
       "high-q22-program": {},
       "high-q25-program": {},
       "high-q28-program": {},
-      "high-q29-program": {},
+      "high-q29-program": {
+        "boundaries": {},
+        "boundary_review": "Keep all 6 internal breaks. All seven statements carry their own numbers. Their printed order is part of the exercise."
+      },
       "high-q32-permutation-program": {
         "format": "txt",
         "joins": [],
@@ -3774,7 +3786,7 @@
         "excerpt": "10 IF A>B THEN A=A-1\n    30 ...",
         "format": "bas",
         "joins": [],
-        "boundary_review": "Keep each numbered row within the answer choice. The indented 30 is a separate continuation target."
+        "boundary_review": "Keep all 1 internal break. Keep each numbered row within the answer choice. The indented 30 is a separate continuation target."
       },
       "elementary-q33-choice-2": {
         "blocks": [
@@ -3784,7 +3796,7 @@
         "excerpt": "10 IF A=<B THEN 30\n    20 A=A-1\n    30 ...",
         "format": "bas",
         "joins": [],
-        "boundary_review": "Keep each numbered row within the answer choice. The indented 20 assignment and 30 target have their own line numbers."
+        "boundary_review": "Keep all 2 internal breaks. Keep each numbered row within the answer choice. The indented 20 assignment and 30 target have their own line numbers."
       },
       "elementary-q33-choice-3": {
         "blocks": [
@@ -3794,7 +3806,7 @@
         "excerpt": "10 IF A<B THEN 30\n    20 A=A-1\n    30 ...",
         "format": "bas",
         "joins": [],
-        "boundary_review": "Keep each numbered row within the answer choice. The indented 20 assignment and 30 target have their own line numbers."
+        "boundary_review": "Keep all 2 internal breaks. Keep each numbered row within the answer choice. The indented 20 assignment and 30 target have their own line numbers."
       },
       "elementary-q33-choice-4": {
         "blocks": [
@@ -3804,7 +3816,7 @@
         "excerpt": "10 IF B=>A THEN 30\n    20 A=A-1\n    30 ...",
         "format": "bas",
         "joins": [],
-        "boundary_review": "Keep each numbered row within the answer choice. The indented 20 assignment and 30 target have their own line numbers."
+        "boundary_review": "Keep all 2 internal breaks. Keep each numbered row within the answer choice. The indented 20 assignment and 30 target have their own line numbers."
       },
       "high-q3-choice-1": {
         "blocks": [

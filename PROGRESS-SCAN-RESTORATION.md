@@ -8197,3 +8197,9 @@ paired machine-code question and answer. The diagram's two ellipses
 share a row beneath the instruction. Both machine-code tables repeat
 the same three addresses. Rebuilt both volumes and matched their
 article entries to the collection reader.
+
+May 1984, articles 0001, 0023 and 0033. Verified 316 retained
+boundaries in eight BASIC exports. The bare 20 in the reset example,
+repeated PRINT line numbers in the accounting program, and the exam's
+out-of-order assignments and indented answer targets each start separate
+printed rows. Rebuilt the volume and matched all 30 reader entries.
