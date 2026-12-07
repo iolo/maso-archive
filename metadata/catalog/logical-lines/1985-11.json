@@ -1976,6 +1976,524 @@
         "joins": []
       }
     },
+    "0044": {
+      "comparison-play": {
+        "blocks": [
+          "comparison-play"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "comparison-sound": {
+        "blocks": [
+          "comparison-sound"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "shooting": {
+        "blocks": [
+          "shooting"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "syntax65": {
+        "blocks": [
+          "syntax65"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "syntax66": {
+        "blocks": [
+          "syntax66"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "tone": {
+        "blocks": [
+          "tone-a",
+          "tone-b"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "alltones": {
+        "blocks": [
+          "alltones"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "noise": {
+        "blocks": [
+          "noise",
+          "noise-b",
+          "noise-c"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "noise-variant": {
+        "blocks": [
+          "noise-variant"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "command67a": {
+        "blocks": [
+          "command67a"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "command67b": {
+        "blocks": [
+          "command67b"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "soundplay": {
+        "blocks": [
+          "soundplay"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "surf": {
+        "blocks": [
+          "surf"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "sirene": {
+        "blocks": [
+          "sirene-a",
+          "sirene-b",
+          "sirene-c",
+          "sirene-d"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "ufo": {
+        "blocks": [
+          "ufo-a",
+          "ufo-b",
+          "ufo-c"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "amblence": {
+        "blocks": [
+          "amblence-a",
+          "amblence-b",
+          "amblence-b2",
+          "amblence-c",
+          "amblence-d",
+          "amblence-d2"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "canon": {
+        "blocks": [
+          "canon-a",
+          "canon-b",
+          "canon-c"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "helicopter": {
+        "blocks": [
+          "helicopter-a",
+          "helicopter-b",
+          "helicopter-b2",
+          "helicopter-c",
+          "helicopter-d"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "bombing": {
+        "blocks": [
+          "bombing-a",
+          "bombing-b",
+          "bombing-c",
+          "bombing-d",
+          "bombing-e"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "shuttle": {
+        "blocks": [
+          "shuttle"
+        ],
+        "format": "bas",
+        "joins": []
+      }
+    },
+    "0045": {
+      "list1-1": {
+        "blocks": [
+          "list1-1"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "180 PRINT USING \"        &  & - && \";HEX$(I);H\nEX$(PEEK(I))",
+            "replacement": "180 PRINT USING \"        &  & - && \";HEX$(I);HEX$(PEEK(I))"
+          }
+        ]
+      },
+      "list1-2": {
+        "blocks": [
+          "list1-2"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "180 PRINT USING \"        &  & - && \";HEX$(I);H\nEX$(&HFF-PEEK(I))",
+            "replacement": "180 PRINT USING \"        &  & - && \";HEX$(I);HEX$(&HFF-PEEK(I))"
+          }
+        ]
+      },
+      "list1-3": {
+        "blocks": [
+          "list1-3"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "list1-4": {
+        "blocks": [
+          "list1-4"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "110 \" SHIFT,CTRL,GRAPH,CAPS,한\n글 ...",
+            "replacement": "110 \" SHIFT,CTRL,GRAPH,CAPS,한글 ..."
+          }
+        ]
+      },
+      "list1-5": {
+        "blocks": [
+          "list1-5"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "list1-6": {
+        "blocks": [
+          "list1-6a",
+          "list1-6b"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "command107a": {
+        "blocks": [
+          "command107a"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "command107b": {
+        "blocks": [
+          "command107b"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "list1-7": {
+        "blocks": [
+          "list1-7a",
+          "list1-7b"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "list1-8": {
+        "blocks": [
+          "list1-8a",
+          "list1-8b",
+          "list1-8c",
+          "list1-8d",
+          "list1-8e",
+          "list1-8f",
+          "list1-8g",
+          "list1-8h",
+          "list1-8i",
+          "list1-8j",
+          "list1-8k",
+          "list1-8l",
+          "list1-8m"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "1080 CLOSE:OPEN\"GRP:\" FOR OUTP\nUT AS#1",
+            "replacement": "1080 CLOSE:OPEN\"GRP:\" FOR OUTPUT AS#1"
+          },
+          {
+            "match": "1090 SPRITE$(0)=CHR$(&H80)+\"'p\n8\"+CHR$(28)+CHR$(14)+CHR$(7)+C",
+            "replacement": "1090 SPRITE$(0)=CHR$(&H80)+\"'p8\"+CHR$(28)+CHR$(14)+CHR$(7)+C"
+          },
+          {
+            "match": "1090 SPRITE$(0)=CHR$(&H80)+\"'p8\"+CHR$(28)+CHR$(14)+CHR$(7)+C\nHR$(2)",
+            "replacement": "1090 SPRITE$(0)=CHR$(&H80)+\"'p8\"+CHR$(28)+CHR$(14)+CHR$(7)+CHR$(2)"
+          },
+          {
+            "match": "1130 C=1:X=128:Y=96:PUTSPRITE0\n,(X,Y),C,0:PRESET(200,0):PRINT",
+            "replacement": "1130 C=1:X=128:Y=96:PUTSPRITE0,(X,Y),C,0:PRESET(200,0):PRINT"
+          },
+          {
+            "match": "1130 C=1:X=128:Y=96:PUTSPRITE0,(X,Y),C,0:PRESET(200,0):PRINT\n#1,\"MODE:D\":PRESET(195,10):PRI",
+            "replacement": "1130 C=1:X=128:Y=96:PUTSPRITE0,(X,Y),C,0:PRESET(200,0):PRINT#1,\"MODE:D\":PRESET(195,10):PRI"
+          },
+          {
+            "match": "1130 C=1:X=128:Y=96:PUTSPRITE0,(X,Y),C,0:PRESET(200,0):PRINT#1,\"MODE:D\":PRESET(195,10):PRI\nNT#1,USING\"###:###\";X,Y",
+            "replacement": "1130 C=1:X=128:Y=96:PUTSPRITE0,(X,Y),C,0:PRESET(200,0):PRINT#1,\"MODE:D\":PRESET(195,10):PRINT#1,USING\"###:###\";X,Y"
+          },
+          {
+            "match": "1150 PRESET(8,156):PRINT#1,\"그\n리기D,네모B,원C,선L,색칠P,기록W\"",
+            "replacement": "1150 PRESET(8,156):PRINT#1,\"그리기D,네모B,원C,선L,색칠P,기록W\""
+          },
+          {
+            "match": "1160 PRESET(4,175)=PRINT#1,\"지\n우기E,색변경SPC,다시S,끝Q,재생R\"",
+            "replacement": "1160 PRESET(4,175)=PRINT#1,\"지우기E,색변경SPC,다시S,끝Q,재생R\""
+          },
+          {
+            "match": "1180 A=STICK(0):A$=INKEY$:IF A\n$=\" \" THEN 1180",
+            "replacement": "1180 A=STICK(0):A$=INKEY$:IF A$=\" \" THEN 1180"
+          },
+          {
+            "match": "1260 IF XA<>X THEN LINE(195,10\n)-(219,19),15,BF:PRESET(195,10",
+            "replacement": "1260 IF XA<>X THEN LINE(195,10)-(219,19),15,BF:PRESET(195,10"
+          },
+          {
+            "match": "1260 IF XA<>X THEN LINE(195,10)-(219,19),15,BF:PRESET(195,10\n):PRINT#1,USING\"###\";X",
+            "replacement": "1260 IF XA<>X THEN LINE(195,10)-(219,19),15,BF:PRESET(195,10):PRINT#1,USING\"###\";X"
+          },
+          {
+            "match": "1280 IF YA<>Y THEN LINE(227,10\n)-(225,19),15,BF:PRESET(227,10",
+            "replacement": "1280 IF YA<>Y THEN LINE(227,10)-(225,19),15,BF:PRESET(227,10"
+          },
+          {
+            "match": "1280 IF YA<>Y THEN LINE(227,10)-(225,19),15,BF:PRESET(227,10\n):PRINT#1,USING\"###\";Y",
+            "replacement": "1280 IF YA<>Y THEN LINE(227,10)-(225,19),15,BF:PRESET(227,10):PRINT#1,USING\"###\";Y"
+          },
+          {
+            "match": "1320 SD=INSTR(S$,A$):IF SD=0 T\nHEN 1350",
+            "replacement": "1320 SD=INSTR(S$,A$):IF SD=0 THEN 1350"
+          },
+          {
+            "match": "1330 S=SD:LINE(240,0)-(255,9),\n15,BF:PRESET(240,0):PRINT#1,A$",
+            "replacement": "1330 S=SD:LINE(240,0)-(255,9),15,BF:PRESET(240,0):PRINT#1,A$"
+          },
+          {
+            "match": "1330 S=SD:LINE(240,0)-(255,9),15,BF:PRESET(240,0):PRINT#1,A$\n:FL=-1:GOTO 1180",
+            "replacement": "1330 S=SD:LINE(240,0)-(255,9),15,BF:PRESET(240,0):PRINT#1,A$:FL=-1:GOTO 1180"
+          },
+          {
+            "match": "1350 D=INSTR(D$,A$):IF D=0 THE\nN 1470",
+            "replacement": "1350 D=INSTR(D$,A$):IF D=0 THEN 1470"
+          },
+          {
+            "match": "1360 ON D GOTO 1380,1410,1430,\n1630,1990,1450",
+            "replacement": "1360 ON D GOTO 1380,1410,1430,1630,1990,1450"
+          },
+          {
+            "match": "1390 PUT SPRITE0,(X,Y),C,0:GOT\nO 1180",
+            "replacement": "1390 PUT SPRITE0,(X,Y),C,0:GOTO 1180"
+          },
+          {
+            "match": "1490 ON S GOTO 1500,1520,1540,\n1570,1580,1580",
+            "replacement": "1490 ON S GOTO 1500,1520,1540,1570,1580,1580"
+          },
+          {
+            "match": "1510 GOSUB 1610:LINE(X1,Y1)-(X\n2,Y2),C,B:GOTO 1180",
+            "replacement": "1510 GOSUB 1610:LINE(X1,Y1)-(X2,Y2),C,B:GOTO 1180"
+          },
+          {
+            "match": "1530 GOSUB 1610:LINE(X1,Y1)-(X\n2,Y2),C:GOTO 1180",
+            "replacement": "1530 GOSUB 1610:LINE(X1,Y1)-(X2,Y2),C:GOTO 1180"
+          },
+          {
+            "match": "1550 GOSUB 1610:R=INT(SQR((X1-\nX2)^2+(Y1-Y2)^2)):PRESET(X1,Y1",
+            "replacement": "1550 GOSUB 1610:R=INT(SQR((X1-X2)^2+(Y1-Y2)^2)):PRESET(X1,Y1"
+          },
+          {
+            "match": "1550 GOSUB 1610:R=INT(SQR((X1-X2)^2+(Y1-Y2)^2)):PRESET(X1,Y1\n)",
+            "replacement": "1550 GOSUB 1610:R=INT(SQR((X1-X2)^2+(Y1-Y2)^2)):PRESET(X1,Y1)"
+          },
+          {
+            "match": "1560 CIRCLE(X1,Y1),R,C:GOTO 11\n80",
+            "replacement": "1560 CIRCLE(X1,Y1),R,C:GOTO 1180"
+          },
+          {
+            "match": "1580 LINE(195,20)-(255,29),15,\nBF:GOTO 1180",
+            "replacement": "1580 LINE(195,20)-(255,29),15,BF:GOTO 1180"
+          },
+          {
+            "match": "1590 FL= NOT FL:PSET(X,Y),C:X1\n=X:Y1=Y:LINE(195,20)-(255,29),",
+            "replacement": "1590 FL= NOT FL:PSET(X,Y),C:X1=X:Y1=Y:LINE(195,20)-(255,29),"
+          },
+          {
+            "match": "1590 FL= NOT FL:PSET(X,Y),C:X1=X:Y1=Y:LINE(195,20)-(255,29),\n15,BF:PRESET(195,20)",
+            "replacement": "1590 FL= NOT FL:PSET(X,Y),C:X1=X:Y1=Y:LINE(195,20)-(255,29),15,BF:PRESET(195,20)"
+          },
+          {
+            "match": "1600 PRINT#1,USING\"###:###\";X,\nY:GOTO 1180",
+            "replacement": "1600 PRINT#1,USING\"###:###\";X,Y:GOTO 1180"
+          },
+          {
+            "match": "1610 FL= NOT FL:X2=X:Y2=Y:RETU\nRN",
+            "replacement": "1610 FL= NOT FL:X2=X:Y2=Y:RETURN"
+          },
+          {
+            "match": "1660 POKE &HF300+I,VAL(\"&H\"+XX\n$)",
+            "replacement": "1660 POKE &HF300+I,VAL(\"&H\"+XX$)"
+          },
+          {
+            "match": "1680 DATA 21,00,00   :'LD   HL,\n0000H",
+            "replacement": "1680 DATA 21,00,00   :'LD   HL,0000H"
+          },
+          {
+            "match": "1690 DATA 11,00,C3   :'LD   DE,\nC300H",
+            "replacement": "1690 DATA 11,00,C3   :'LD   DE,C300H"
+          },
+          {
+            "match": "1700 DATA 01,00,18   :'LD   BC,\n1800H",
+            "replacement": "1700 DATA 01,00,18   :'LD   BC,1800H"
+          },
+          {
+            "match": "1710 DATA CD,59,00   :'CALL 005\n9H",
+            "replacement": "1710 DATA CD,59,00   :'CALL 0059H"
+          },
+          {
+            "match": "1720 DATA 21,00,20   :'LD   HL,\n2000H",
+            "replacement": "1720 DATA 21,00,20   :'LD   HL,2000H"
+          },
+          {
+            "match": "1730 DATA 11,00,D8   :'LD   DE,\nD800H",
+            "replacement": "1730 DATA 11,00,D8   :'LD   DE,D800H"
+          },
+          {
+            "match": "1740 DATA 01,00,18   :'LD   BC,\n1800H",
+            "replacement": "1740 DATA 01,00,18   :'LD   BC,1800H"
+          },
+          {
+            "match": "1750 DATA CD,59,00   :'CALL 005\n9H",
+            "replacement": "1750 DATA CD,59,00   :'CALL 0059H"
+          },
+          {
+            "match": "1810 PRINT \"* TAPE를 DATA RECO\nRD에 넣으세요.\"",
+            "replacement": "1810 PRINT \"* TAPE를 DATA RECORD에 넣으세요.\""
+          },
+          {
+            "match": "1830 PRINT \"* REC+PLAY BUTTON\n을 누르고 아무키나 누르세요.\"",
+            "replacement": "1830 PRINT \"* REC+PLAY BUTTON을 누르고 아무키나 누르세요.\""
+          },
+          {
+            "match": "1850 PRINT\" ... TAPE에 기록중입니\n다.\"",
+            "replacement": "1850 PRINT\" ... TAPE에 기록중입니다.\""
+          },
+          {
+            "match": "1860 BSAVE \"CAS:\"+N$,&HC300,&H\nF2FF",
+            "replacement": "1860 BSAVE \"CAS:\"+N$,&HC300,&HF2FF"
+          },
+          {
+            "match": "1920 SPRITE$(0)=CHR$(&H80)+\"'p\n8\"+CHR$(28)+CHR$(14)+CHR$(7)+C",
+            "replacement": "1920 SPRITE$(0)=CHR$(&H80)+\"'p8\"+CHR$(28)+CHR$(14)+CHR$(7)+C"
+          },
+          {
+            "match": "1920 SPRITE$(0)=CHR$(&H80)+\"'p8\"+CHR$(28)+CHR$(14)+CHR$(7)+C\nHR$(2)",
+            "replacement": "1920 SPRITE$(0)=CHR$(&H80)+\"'p8\"+CHR$(28)+CHR$(14)+CHR$(7)+CHR$(2)"
+          },
+          {
+            "match": "2020 POKE &HF300+I,VAL(\"&H\"+A$\n)",
+            "replacement": "2020 POKE &HF300+I,VAL(\"&H\"+A$)"
+          },
+          {
+            "match": "2040 DATA 21,00,C3   :'LD   HL\n,C300H",
+            "replacement": "2040 DATA 21,00,C3   :'LD   HL,C300H"
+          },
+          {
+            "match": "2050 DATA 11,00,00   :'LD   DE\n,0H",
+            "replacement": "2050 DATA 11,00,00   :'LD   DE,0H"
+          },
+          {
+            "match": "2060 DATA 01,00,18   :'LD   BC\n,1800H",
+            "replacement": "2060 DATA 01,00,18   :'LD   BC,1800H"
+          },
+          {
+            "match": "2070 DATA CD,5C,00   :'CALL 00\n5CH",
+            "replacement": "2070 DATA CD,5C,00   :'CALL 005CH"
+          },
+          {
+            "match": "2080 DATA 21,00,D8   :'LD   HL\n,D800H",
+            "replacement": "2080 DATA 21,00,D8   :'LD   HL,D800H"
+          },
+          {
+            "match": "2090 DATA 11,00,20   :'LD   DE\n,2000H",
+            "replacement": "2090 DATA 11,00,20   :'LD   DE,2000H"
+          },
+          {
+            "match": "2100 DATA 01,00,18   :'LD   BC\n,1800H",
+            "replacement": "2100 DATA 01,00,18   :'LD   BC,1800H"
+          },
+          {
+            "match": "2110 DATA CD,5C,00   :'CALL 00\n5CH",
+            "replacement": "2110 DATA CD,5C,00   :'CALL 005CH"
+          },
+          {
+            "match": "2160 PRINT \"* TAPE를 DATA RECO\nDER에 넣으세요.\"",
+            "replacement": "2160 PRINT \"* TAPE를 DATA RECODER에 넣으세요.\""
+          },
+          {
+            "match": "2180 PRINT \" PLAY BUTTON을 누르\n고 아무키나 누르세요.\"",
+            "replacement": "2180 PRINT \" PLAY BUTTON을 누르고 아무키나 누르세요.\""
+          },
+          {
+            "match": "2200 PRINT \" ... TAPE에서 읽고 있\n읍니다.\"",
+            "replacement": "2200 PRINT \" ... TAPE에서 읽고 있읍니다.\""
+          },
+          {
+            "match": "2270 SPRITE$(0)=CHR$(&H80)+\"'p\n8\"+CHR$(28)+CHR$(14)+CHR$(7)+C",
+            "replacement": "2270 SPRITE$(0)=CHR$(&H80)+\"'p8\"+CHR$(28)+CHR$(14)+CHR$(7)+C"
+          },
+          {
+            "match": "2270 SPRITE$(0)=CHR$(&H80)+\"'p8\"+CHR$(28)+CHR$(14)+CHR$(7)+C\nHR$(2)",
+            "replacement": "2270 SPRITE$(0)=CHR$(&H80)+\"'p8\"+CHR$(28)+CHR$(14)+CHR$(7)+CHR$(2)"
+          }
+        ]
+      },
+      "hardcopy-disassembly": {
+        "blocks": [
+          "code110",
+          "code111a",
+          "code111b",
+          "code112a",
+          "code112b",
+          "code113a",
+          "code113b",
+          "code114a",
+          "code114b"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
     "0046": {
       "p199-list1": {
         "blocks": [
