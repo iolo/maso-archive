@@ -10178,3 +10178,9 @@ addressed rows in eight listings. The two relocation snapshots have a
 blank row between their 8000 and B000 regions. The monitor entry in
 article 0038 has separate commands before DE00 and after DEF8. Verified
 the October reader export against the preceding build byte for byte.
+
+October 1985 articles 0001, 0011, 0023, 0024 and 0038. Reviewed eight
+listings. Both boot disassemblies separate RET NC from LD (C059H),DE.
+Their second instruction addresses differ, C01F versus C01E. The
+matching object and mnemonic fields establish the break in both copies.
+Verified the October reader export against the preceding build.

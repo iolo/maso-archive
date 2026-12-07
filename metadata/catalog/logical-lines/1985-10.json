@@ -111,14 +111,16 @@
           "boot-disasm"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. The monitor command precedes 42 instructions. RET NC at C01E and LD (C059H),DE at C01F have separate object fields."
       },
       "read-asm": {
         "blocks": [
           "read-asm"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. The monitor command precedes sixteen separately addressed instructions beginning at 9000 and ending at 901D."
       },
       "write-basic": {
         "blocks": [
@@ -149,7 +151,8 @@
           "boot2-asm"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. The second rendering repeats C01E for RET NC and LD (C059H),DE. The first rendering places the latter at C01F. The opcode fields and parallel listing establish two rows."
       },
       "fcb": {
         "blocks": [
@@ -1799,7 +1802,8 @@
           "list4-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. Each of twenty addressed entries has its own object field. The final DA at B6DB has an unknown mnemonic but a distinct row."
       }
     },
     "0012": {
@@ -4106,7 +4110,8 @@
           "l3-code"
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. Each of the nine instructions has its own mnemonic. LDIR stands alone between the register loads and the final LD, OUT and JP."
       }
     },
     "0024": {
@@ -4115,14 +4120,16 @@
           "6502-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. Printed ordinals 1 through 9 identify the banner, origin, equate and six instruction rows."
       },
       "z80-code": {
         "blocks": [
           "z80-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. Printed ordinals 0001 through 0009 distinguish the origin and equate from the seven instruction rows."
       },
       "apple-code": {
         "blocks": [
@@ -5259,7 +5266,8 @@
           97
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. The thirteen direct commands include separate UNLOCK, SAVE and LOCK operations. LIST and POKE each occupy a final command row."
       },
       "listing4": {
         "block": "listing4",
