@@ -1120,6 +1120,13 @@
         "omit_rows": [
           "C>type runtest.bat",
           "ANSI 드라이버를 이용할 때 키 마크로와 함께 test.exe를 실행하기 위한 배치화일"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "echo off\nkey clipper/ml\ncls\nthp\nthp\ntest\nkey clipper/mc",
+            "reason": "The two identical THP invocations occupy consecutive command rows between CLS and TEST. KEY commands surround the sequence."
+          }
         ]
       },
       "debug": {

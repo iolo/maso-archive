@@ -155,7 +155,14 @@
         "items": [
           "batch"
         ],
-        "format": "bat"
+        "format": "bat",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "ECHO OFF\nREM   THIS BATCH FILE IS MAKEASM.BAT IS USED IN THE FORM\nREM       A>MAKEASM ASMFILE.ASM\nREM   AND USE THE MACRO ASSEMBER,LINKER,AND\nREM   EXE2BIN UTILITY TO CREATE AN EXECUTABLE COM FILE.\nREM\nMASM %1; >NUL\nIF ERRORLEVEL 1 GOTO ASMFAIL\nLINK %1; > NUL\nIF ERRORLEVEL 1 GOTO LINKFAIL\nIF EXIST %1.COM  DEL %1.COM\nEXE2BIN %1.EXE %1.COM\nIF NOT EXIST %1.COM GOTO COMFAIL\nECHO *\nECHO * ASSEMBLY AND LINK SUCCESSFUL,COM FILE CREATED.\nECHO *\nGOTO EXIT\n\n:ASMFILE\nECHO *\nECHO * ERROR DETECTED DURING ASSEMBLY,NO FILE CREATED.\nECHO *\nGOTO EXIT\n\n:LINKFAIL\nECHO *\nECHO * ERROR DETECTED DURING LINK PROCESS,NO FILE CREATED.\nECHO *\nGOTO EXIT\n\n:COMFAIL\nECHO *\nECHO * CAN'T CONVERT EXE TO COM FILE,NO FILE CREATED.\nECHO *\n\n:EXIT\nIF EXIST %.OBJ DEL %1.OBJ\nIF EXIST %.EXE DEL %1.EXE\nECHO ON",
+            "reason": "REM introduces each comment row. Assembly, linking and conversion have separate tests and error messages. The printed ASMFILE label occupies its own row despite the branch spelling ASMFAIL."
+          }
+        ]
       }
     },
     "0003": {

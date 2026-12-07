@@ -7,7 +7,14 @@
           "c-p168-autoexec-code"
         ],
         "format": "bat",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "@ECHO OFF\nPROMPT $P$G\nPATH C:\\WINDOWS;C:\\DOS;\nSET TEMP=C:\\WINDOWS\\TEMP",
+            "reason": "ECHO, PROMPT, PATH and SET each configure a separate aspect of the DOS session."
+          }
+        ]
       },
       "c-p168-config-code": {
         "blocks": [
@@ -2170,7 +2177,14 @@
           "p394-example"
         ],
         "format": "bat",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "@echo off\necho. >ans\necho. >>ans\necho n >>ans\nformat %1 <ans\ndel ans",
+            "reason": "Three ECHO commands build the answer file. FORMAT reads that file and DEL removes it on the following row."
+          }
+        ]
       }
     },
     "0039": {

@@ -994,6 +994,13 @@
             "match": "LIB CLIPPER,\nEXTEND",
             "replacement": "LIB CLIPPER, EXTEND"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "CLS\nClipper %1 -l\nIF NOT ERRORLEVEL 1 Plink86 FI %1, img87, dkbctr LIB CLIPPER, EXTEND",
+            "reason": "CLS and the compiler invocation precede the conditional linker command. EXTEND is the final library argument on the linker row."
+          }
         ]
       },
       "b-p347-tl-code": {
@@ -1005,6 +1012,13 @@
           {
             "match": "clipper +\nextend",
             "replacement": "clipper + extend"
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "cls\necho off\nclipper %1 -l\nif not errorlevel 1 tlink %1+img87+dkbctr ,,, clipper + extend",
+            "reason": "CLS, ECHO and the compiler invocation each occupy one row. The conditional TLINK command includes the final extend library argument."
           }
         ]
       }

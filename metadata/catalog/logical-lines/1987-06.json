@@ -597,7 +597,14 @@
         "items": [
           "batch"
         ],
-        "format": "bat"
+        "format": "bat",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TIME 시간\nCOPY %1/B + ,,",
+            "reason": "TIME and COPY start separate DOS commands."
+          }
+        ]
       },
       "for": {
         "items": [

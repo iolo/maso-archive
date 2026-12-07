@@ -111,7 +111,14 @@
           "backup-code"
         ],
         "format": "bat",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "@echo off\nc:\ncd₩windows\ncopy template.txt result.bat\ndate <template.txt | find /c \"Fri\" >result.bat\ncall result\nIf \"%answer%\"==\"1\" goto Friday\nwin %1 %2 %3\ngoto end\n:Friday\ncopy startup.grp *.reg\ncopy startup.fri *.grp\nwin %1 %2 %3\ncopy startup.grp *.fri\ncopy startup.reg *.grp\n:end",
+            "reason": "The pipeline writes result.bat and CALL runs it. The Friday branch and its labels delimit the two Windows startup paths."
+          }
+        ]
       },
       "soundex-struct": {
         "blocks": [

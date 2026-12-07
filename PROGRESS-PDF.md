@@ -5960,3 +5960,17 @@ drawing choice. Each export contains that digit and its terminating
 newline. The alternative FINDWORD definition retains the extra closing
 parenthesis in its header. Regeneration reproduced all 16 December
 reader article projections.
+
+DOS batch-file review across the paper reader. Twelve additional
+passages preserve 89 breaks in the February, June, July and September
+1987, September 1991, March 1993 and March 1995 volumes. The two
+September 1991 Clipper listings retain their joins before the final
+EXTEND library argument. February 1987 MAKEASM retains the different
+printed spellings of the ASMFAIL branch and ASMFILE label.
+
+All 59 reader-linked BAT downloads now have a listing-level account.
+Thirty have exact passage decisions, 13 have verified printed command
+ordinals, nine reproduce multiple command rows entered in COPY CON,
+and six are single commands. February 1987 article 0038 supplies the
+remaining file, whose two printed command columns read down in order.
+All nine affected volume projections regenerated against the reader.

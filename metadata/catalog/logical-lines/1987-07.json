@@ -640,7 +640,14 @@
         "items": [
           "batch"
         ],
-        "format": "bat"
+        "format": "bat",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "AFTER B:\nIF ERRORLEVEL 1 GOTO END\nSYS B:\nCOPY COMMAND.COM B:\n:END",
+            "reason": "AFTER supplies the status tested by IF. SYS and COPY execute on separate rows before the END label."
+          }
+        ]
       },
       "AFTER": {
         "items": [
@@ -1189,6 +1196,13 @@
         ],
         "omit_rows": [
           "COPY CON AUTOEXEC.BAT"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "COPY COMMAND.COM C:\\\nSET COMSPEC=C\\COMMAND.COM",
+            "reason": "COPY installs COMMAND.COM. SET defines COMSPEC on the following row."
+          }
         ]
       },
       "path": {
@@ -1201,7 +1215,14 @@
         "items": [
           "check"
         ],
-        "format": "bat"
+        "format": "bat",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "ECHO OFF\nIF %PASSWORD%==SANG GOTO START\nECHO ACCESS DENIED\nGOTO EXIT\n: START\nPROG %PASSWORD%\n: EXIT",
+            "reason": "The password test selects START. The rejection message and jump precede the START label and its PROG invocation."
+          }
+        ]
       },
       "debug": {
         "items": [
@@ -1233,6 +1254,13 @@
         ],
         "omit_rows": [
           "COPY CON MV.BAT"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "ECHO OFF\nIF %1 == 1 CD %D1%\nIF %1 == 2 CD %D2%\nIF %1 == 3 CD %D3%\nIF %1 == 4 CD %D4%\nCD",
+            "reason": "Each IF selects a different drive-directory variable. The final CD stands alone."
+          }
         ]
       },
       "sidecmd": {
