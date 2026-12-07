@@ -396,11 +396,12 @@ def reviewed_passage_breaks(boundaries, lines, actual, expected):
     return []
 
 
-def indexed_keep_spans(labels):
+def indexed_keep_spans(labels, continuations=()):
     """Keep boundaries between increasing labels aligned with the source index."""
     spans = []
+    fragments = {item['export_row'] for item in continuations}
     for row, (left, right) in enumerate(zip(labels, labels[1:]), 1):
-        if left >= right:
+        if left is None or right is None or row in fragments or row + 1 in fragments or left >= right:
             continue
         if spans and spans[-1]['last_row'] == row:
             spans[-1]['last_row'] += 1
@@ -451,7 +452,7 @@ def native_basic_inventory(folder, volume, article, archive, recipes, correction
                    indexed_groups=list(dict.fromkeys(row['group_id'] for row in rows)),
                    index='basic_logical_line_index', archive=str(archive.relative_to(ROOT)),
                    export=str(path.relative_to(ROOT)), indexed_rows=len(expected), export_rows=len(lines),
-                   keep_indexed_basic_rows=indexed_keep_spans(expected) if mismatch is None else [],
+                   keep_indexed_basic_rows=indexed_keep_spans(actual, retained) if kind != 'label-difference' else [],
                    joined_segment_labels=list(joined.values()), first_different_row=mismatch,
                    kind=kind, reviewed_continuations=retained)
 
@@ -579,7 +580,7 @@ def indexed_basic_inventory(folder):
                            archive=str(archive.with_name('corrections.json').relative_to(ROOT)),
                            export=str(path.relative_to(ROOT)), indexed_rows=len(expected),
                            export_rows=len(actual), first_different_row=mismatch,
-                           keep_indexed_basic_rows=indexed_keep_spans(actual) if kind in ('matching-labels', 'matching-indexed-section') else [],
+                           keep_indexed_basic_rows=indexed_keep_spans(actual, retained) if kind != 'label-difference' else [],
                            kind=kind, source_row_range=source_range, reviewed_blank_rows=kept_blanks, reviewed_continuations=retained)
 
 

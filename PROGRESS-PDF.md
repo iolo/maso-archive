@@ -8307,3 +8307,12 @@ in 72 exports outside the reader's statement-pattern coverage. November
 1983 article 0021, catalog-enter, provides an example at lines 2010 and
 2020, where the index establishes a new statement beginning with POP.
 Each audit record identifies its corrections file, index and source group.
+
+Collection PDF BASIC index pass, listings with reviewed continuations
+and blank rows. The indexed audit records 10,472 additional Keep
+boundaries across 64 exports where adjacent numbered statements match
+the archival sequence. November 1983 article 0021, catalog-search,
+retains the two Uncertain rows following line 3200. Compared all 478
+index records against the preceding audit and checked that the numbered
+spans exclude every reviewed continuation and blank row. All previous
+spans, source references and individual decisions were preserved.
