@@ -2805,43 +2805,113 @@
     "0024": {
       "pli-addq": {
         "format": "pli",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "ADDQ:PROC(I,Y);\n/* ADD Y TO THE I-TH QUEUE */\n DCL (I,X,F(10),R(10)) FIXED;\n CALL GETNODE(X);\n DATA(X)=Y;\n LINK(X)=0;\n IF F(I)=0 THEN DO;\n     F(I)=X;\n     R(I)=X; /* QUEUE EMPTY CASE */\n     END;\n   ELSE DO;\n     LINK(R+I))=X;\n     R(I)=Y; /* QUEUE NOT EMPTY CASE */\n     END;\nEND ADDQ;",
+            "reason": "The procedure header, statements and END retain separate rows. The empty and nonempty cases have separate indented branch bodies."
+          }
+        ]
       },
       "pli-adds": {
         "format": "pli",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "ADDS:PROC(I,Y);\n DCL (I,X,T(10)) FIXED;\n/* ADD ELEMENT Y ONTO THE STACK I */\n CALL GETNODE(X);\n DATA(X)=Y;\n LINK(X)=T(I);\n T(I)=X;\nEND ADDS;",
+            "reason": "The procedure header, statements and END retain separate rows."
+          }
+        ]
       },
       "pli-creat": {
         "format": "pli",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "CREAT:PROC(T);\n/* THIS PROGRAM CREAT A LINKED LIST */\nDCL (T,I,LINK(50)) FIXED;\nDCL DATA(50) CHAR(1);\nCALL GETNODE(I); /*GET AN AVAILABLE NODE */\nT=I;\nDATA(I)='A'; /* STORE INFORMATION INTO THE NODE */\nCALL GETNODE(I);\nLINK(T)=I; /* ATTACH FIRST NODE TO THE SECOND */\nLINK(I)=0;\nDATA(I)='B';\nEND CREAT;",
+            "reason": "The procedure header, statements and END retain separate rows."
+          }
+        ]
       },
       "pli-delete": {
         "format": "pli",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "DELETE:PROC(X,Y,T);\n/* DELETE A NODE POINTED BY X.\n   Y POINTS THE PRECEDING NODE */\nDCL (X,Y,T,LINK(50)) FIXED;\nIF Y=0 THEN T=LINK(T); /* REMOVE THE FIRST NODE */\n    ELSE LINK(Y)=LINK(X); /* REMOVE THE INTERIOR NODE */\nCALL RET(X); /* RETURN NODE THE STORAGE POOL */\nEND DELETE;",
+            "reason": "The procedure header, statements and END retain separate rows. The continued opening comment uses hanging indentation."
+          }
+        ]
       },
       "pli-deleteq": {
         "format": "pli",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "DELETEQ:PROC(I,Y);\n /* DELETE THE FIRST NODE IN THE I-TH QUEUE\n    AND SET Y TO ITS DATA FIELD */\n DCL (I,F(10),R(10),X,LINK(50)) FIXED;\n DCL ( DATA(50),Y) CHAR(1);\n IF F(I)=0 THEN CALL QUEUE_EMPTY;\n   ELSE DO;\n     X=F(I);\n     F(I)=LINK(X);\n     Y=DATA(X);\n     CALL RET(X);\n     END;\nEND DELETEQ;",
+            "reason": "The procedure header, statements and END retain separate rows. The continued opening comment uses hanging indentation."
+          }
+        ]
       },
       "pli-deletes": {
         "format": "pli",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "DELETES:PROC(I,Y);\n /* DELETE TOP NODE FROM STACK I AND SET Y TO BE THE\n    DATA FIELD OF THIS NODE */\n DCL (I,X,T(10),LINK(50)) FIXED;\n DCL( DATA(50),Y) CHAR(1);\n IF T(I)=0 THEN CALL STACK_EMPTY;\n X=T(I);\n Y=DATA(X);\n T(I)=LINK(X);\n CALL RET(X);\nEND DELETES;",
+            "reason": "The procedure header, statements and END retain separate rows. The continued opening comment uses hanging indentation."
+          }
+        ]
       },
       "pli-getnode": {
         "format": "pli",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "GETNODE:PROC(X);\n/* X IS SET TO POINT TO A FREE NODE IF THERE IS ONE ON AV */\n DCL (AV,X) FIXED;\n IF AV=0 THEN CALL NO_MORE_NODE;\n X=AV;\n AV=LINK(AV);\nEND GETNODE;",
+            "reason": "The procedure header, statements and END retain separate rows."
+          }
+        ]
       },
       "pli-init": {
         "format": "pli",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "INIT:PROC(N);\n/* INITIALIZE THE STORAGE POOL THROUGH THE LINK FIELD,TO\n   CONTAIN NODES WITH ADDRESS 1,2,3 ...N AND SET AV TO\n   POINT TO THE FIRST NODE IN THIS LIST */\n DCL (N,AV,LINK(50)) FIXED;\n DO I=1 TO N-1;\n LINK(I)=I+1;\n END;\nLINK(N)=0;\nAV=1;\nEND INIT;",
+            "reason": "The procedure header, statements and END retain separate rows. The continued opening comment uses hanging indentation."
+          }
+        ]
       },
       "pli-insert": {
         "format": "pli",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "INSERT:PROC(T,X);\n/* INSERT A NODE INTO A LINKED LIST */\nDCL (T,X,LINK(50)) FIXED;\nDCL DATA(50) CHAR(1);\nCALL GETNODE(I);\nDATA(I)='C';\nIF T=0 THEN DO;\n    T=I;\n    LINK(I)=0; /* INSERT INTO EMPTY LIST */\n    END;\n  ELSE DO;\n    LINK(I)=LINK(X); /* INSERT AFTER X */\n    LINK(X)=I;\n    END;\nEND INSERT;",
+            "reason": "The procedure header, statements and END retain separate rows. The empty and nonempty cases have separate indented branch bodies."
+          }
+        ]
       },
       "pli-ret": {
         "format": "pli",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "RET:PROC(X);\n/* X POINTS TO A NODE WHICH IS TO BE RETURNED TO\n   THE AVAILABLE SPACE LIST */\n DCL (X,AV) FIXED;\n LINK(X)=AV;\n AV=X;\nEND RET;",
+            "reason": "The procedure header, statements and END retain separate rows. The continued opening comment uses hanging indentation."
+          }
+        ]
       }
     },
     "0027": {

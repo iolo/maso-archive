@@ -6326,3 +6326,9 @@ test indentation and the consequent is indented further. The second
 DFERK declaration row aligns under the first argument. All nine PL/I
 downloads for the article now have exact boundary checks. All 26
 June reader article projections regenerated exactly.
+
+July 1984 article 0024, 자료구조, pages 172–174. Added exact passage
+checks for the 97 previously reviewed Keep breaks across all ten
+PL/I procedures. INIT has two indented continuation rows in its
+opening comment. INSERT and ADDQ each keep the two branch bodies
+distinct. All 27 July reader article projections regenerated exactly.
