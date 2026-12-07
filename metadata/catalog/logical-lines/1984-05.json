@@ -2407,59 +2407,73 @@
       },
       "listing-1-bios-jump-table": {
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 21 internal breaks. 19 rows carry an instruction or assembler directive. Comment rows retain their own markers."
       },
       "listing-10-mighty-initialize": {
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 37 internal breaks. 23 rows carry an instruction or assembler directive. 5 standalone label rows mark entry points or branch targets. Comment rows retain their own markers."
       },
       "listing-11-mighty-input": {
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 20 internal breaks. 13 rows carry an instruction or assembler directive. 2 standalone label rows mark entry points or branch targets. Comment rows retain their own markers."
       },
       "listing-12-mighty-output": {
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 12 internal breaks. 8 rows carry an instruction or assembler directive. 1 standalone label rows mark entry points or branch targets. Comment rows retain their own markers."
       },
       "listing-13-transmit": {
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 132 internal breaks. 96 rows carry an instruction or assembler directive. 13 standalone label rows mark entry points or branch targets. Comment rows retain their own markers."
       },
       "listing-14-receive": {
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 137 internal breaks. 113 rows carry an instruction or assembler directive. 14 standalone label rows mark entry points or branch targets. Comment rows retain their own markers."
       },
       "listing-2-module-entry-points": {
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 9 internal breaks. 5 rows carry an instruction or assembler directive. Comment rows retain their own markers."
       },
       "listing-3-example-program": {
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 19 internal breaks. 11 rows carry an instruction or assembler directive. 1 standalone label rows mark entry points or branch targets. Comment rows retain their own markers."
       },
       "listing-4-pc8001-initialize": {
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 26 internal breaks. 16 rows carry an instruction or assembler directive. 1 standalone label rows mark entry points or branch targets. Comment rows retain their own markers."
       },
       "listing-5-pc8001-input": {
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 27 internal breaks. 19 rows carry an instruction or assembler directive. 2 standalone label rows mark entry points or branch targets. Comment rows retain their own markers."
       },
       "listing-6-pc8001-output": {
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 12 internal breaks. 8 rows carry an instruction or assembler directive. 1 standalone label rows mark entry points or branch targets. Comment rows retain their own markers."
       },
       "listing-7-apple2-initialize": {
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 18 internal breaks. 10 rows carry an instruction or assembler directive. 1 standalone label rows mark entry points or branch targets. Comment rows retain their own markers."
       },
       "listing-8-apple2-input": {
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 27 internal breaks. 19 rows carry an instruction or assembler directive. 2 standalone label rows mark entry points or branch targets. Comment rows retain their own markers."
       },
       "listing-9-apple2-output": {
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 12 internal breaks. 8 rows carry an instruction or assembler directive. 1 standalone label rows mark entry points or branch targets. Comment rows retain their own markers."
       },
       "copy-sub": {
         "block": "continuation-copy-sub-editor-screen",
@@ -2468,7 +2482,8 @@
           17
         ],
         "format": "sub",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 3 internal breaks. The four COPY.SUB commands match the four numbered editor inputs and their TYPE output."
       }
     },
     "0026": {
@@ -4054,7 +4069,8 @@
     "0041": {
       "qa-figure1-hex": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 4 internal breaks. The five addresses advance by eight bytes."
       },
       "qa-list1": {
         "format": "txt",
@@ -4067,7 +4083,8 @@
       "qa-list3": {},
       "qa-list4-asm": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 23 internal breaks. The instruction lengths advance the program counter from 0300 through the return at 0335."
       },
       "qa-list4-hex": {
         "format": "txt",

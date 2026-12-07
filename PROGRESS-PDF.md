@@ -9378,3 +9378,11 @@ text in the Apple Fugitive listing (1150, 1160 and 1500–1540), and the
 eighth is the isolated 28 after Happy Words DATA line 1920. Their leading
 digits do not establish BASIC statement boundaries. The May export
 rebuild matched the preceding reader for all 196 entries.
+
+May 1984 article 0025, CP/M assembly listings 1–14 and COPY.SUB, and
+article 0041, Figure 1 hex and List 4 disassembly. Recorded 539 Keep
+breaks. Checked instruction and directive rows, standalone labels and
+comment markers across the CP/M listings. The four COPY.SUB commands
+also appear in the editor transcript. In the two addressed examples,
+checked every successive address against the preceding row length.
+All 196 May exports matched the preceding build.
