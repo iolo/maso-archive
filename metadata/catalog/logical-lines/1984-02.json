@@ -4916,6 +4916,24 @@
         "excerpt": "10 X=32\n20 PRINT X:PRINT CHR$(X)\n30 FOR A=1 TO 1000:NEXT A\n40 X=X+1\n50 GOTO 20",
         "format": "bas",
         "joins": []
+      },
+      "fix-positive": {
+        "blocks": [
+          "part2-fix-start"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10A=3.7865\n20B=FIX(A)\n30PRINT B",
+        "format": "bas",
+        "joins": []
+      },
+      "fix-negative": {
+        "blocks": [
+          "part2-fix-start"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10A=−3.7865\n20B=FIX(A)\n30PRINT B",
+        "format": "bas",
+        "joins": []
       }
     },
     "0039": {

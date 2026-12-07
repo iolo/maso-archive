@@ -362,6 +362,30 @@
         ],
         "format": "c",
         "joins": []
+      },
+      "if-intermediate-stage-1": {
+        "blocks": [
+          "a-p252-figure1-stage1"
+        ],
+        "block_kind": "prose",
+        "format": "txt",
+        "joins": []
+      },
+      "if-intermediate-stage-2": {
+        "blocks": [
+          "a-p252-figure1-stage2"
+        ],
+        "block_kind": "prose",
+        "format": "txt",
+        "joins": []
+      },
+      "if-intermediate-stage-3": {
+        "blocks": [
+          "a-p252-figure1-stage3"
+        ],
+        "block_kind": "prose",
+        "format": "txt",
+        "joins": []
       }
     },
     "0012": {

@@ -5332,3 +5332,15 @@ own line, followed by MOV. In the file example the restored segment on
 the prefix row differs from its neighbors, but offsets 0300, 0303,
 0304 and the printed byte lengths establish the breaks. Preserve that
 segment reading. See the [transcripts](archive/pdf/1993-03/restoration/whole-issue/articles/0016/article.json).
+
+February 1984 article 0036. The FIX discussion presents two three-line
+programs. Both use lines 10, 20 and 30. The numbered example markers and
+the article's comparison of their outputs establish the program break
+before the second line 10. Preserve the compact spellings and the minus
+sign in the second input. See the [FIX examples](archive/pdf/1984-02/restoration/whole-issue/articles/0036/article.json).
+
+September 1991 article 0011, page 252, figure 1. The three panels show
+successive states of compiler intermediate code. Their numbers are
+offsets. Each export keeps the offset rows, heading and stack state for
+that stage. In the last panel offset 6 stands alone as the destination
+of the jump at offset 4. See the [figure text](archive/pdf/1991-09/restoration/whole-issue/articles/0011/article.json).
