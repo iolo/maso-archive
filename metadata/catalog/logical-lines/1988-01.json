@@ -1144,7 +1144,26 @@
           "a-p125-debug-dump"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "0040:0010 6D 84 00 00 01 00 00 40-\n                                           26 00 26 00 30 0B",
+            "replacement": "0040:0010 6D 84 00 00 01 00 00 40-         26 00 26 00 30 0B",
+            "reason": "Page 125 aligns the six trailing bytes with offsets 001A through 001F. Preserve the two empty byte positions after the hyphen."
+          },
+          {
+            "decision": "Join",
+            "match": "0040:0030 30 0B 3A 27 08 0E 08 0E-2C 33 08 0E 3A 27\n\n                                                       02 00",
+            "replacement": "0040:0030 30 0B 3A 27 08 0E 08 0E-2C 33 08 0E 3A 27    02 00",
+            "reason": "Page 125 aligns the final pair with offsets 003E and 003F before the next addressed row at 0040."
+          },
+          {
+            "decision": "Keep",
+            "match": "-d0040:0000\n0040:0000 F8 03 E0 00 00 00 00 00-78 03 63 00 00 00 00 00\n0040:0010 6D 84 00 00 01 00 00 40-         26 00 26 00 30 0B\n0040:0020 20 39 10 19 0D 1C 44 20-30 0B 08 0E 34 05 30 0B\n0040:0030 30 0B 3A 27 08 0E 08 0E-2C 33 08 0E 3A 27    02 00\n0040:0040 2D 00 01 00 00 24 00 00-00 00 00 00 00 00 00 00\n0040:0050 0B 18 00 00 00 00 00 00-00 00 00 00 00 00 00 00\n0040:0060 07 07 00 D4 03 29 30 00-00 00 00 00 30 5C 00 00\n0040:0070 00 00 6D DB 00 00 00 00-14 14 14 14 01 01 01 01",
+            "reason": "The command precedes eight addressed rows from 0040:0000 through 0040:0070 in steps of sixteen."
+          }
+        ]
       },
       "a-p125-basic-example": {
         "blocks": [

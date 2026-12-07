@@ -7447,3 +7447,10 @@ Keep 95 boundaries. In the patch table, token table, memory dump and
 five disassemblies, each next address equals the preceding address
 plus its displayed byte count. All 206 regenerated January exports
 matched the prior reader byte for byte.
+
+January 1988 article 0014, DEBUG dump on printed page 125 (archived
+page 127). Two unaddressed fragments align with the last six byte
+positions of 0040:0010 and the last two of 0040:0030. Joined each to
+its addressed row at its printed column. The two empty byte positions
+in the first row remain empty. Compared all 206 reader exports with
+the prior version after applying exactly those two joins.
