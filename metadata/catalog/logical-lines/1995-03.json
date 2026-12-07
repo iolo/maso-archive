@@ -2359,6 +2359,31 @@
             "decision": "Keep",
             "match": "From: tia-single@marketplace.com\nSubject: TIA Single User Eval License\nReply-To: tia-single@marketplace.com\nErrors-To: tia-errors@marketplace.com\nStatus: RO",
             "reason": "Each row begins a distinct named mail header, including Errors-To at the top of the following page."
+          },
+          {
+            "decision": "Keep",
+            "match": "Status: RO\n\nTIACODE:dbc151bcce3fe9b24eb2dec5c6717a2300b2892b7b68616e612e6e6d2e6b72\n\nLogin Name: <xxxx>\nDomain Name: <xxxx.xx.xx>\nPlease save this message as a file called '.tia'",
+            "reason": "Blank rows separate the headers, license code and account fields. Login and domain have distinct labels before the instructions."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "Please save this message as a file called '.tia'\nand make at least one backup copy of this message.",
+            "reason": "On page 494 the save instruction breaks well before the column edge. The mail may already have contained this newline."
+          },
+          {
+            "decision": "Keep",
+            "match": "and make at least one backup copy of this message.\n\nYou will receive another message with complete",
+            "reason": "A blank row separates the backup instruction from the paragraph about the subsequent message."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "You will receive another message with complete\ninstallation and troubleshooting instructions and\na copy of the TIA Software License Agreement.",
+            "reason": "Both breaks in the second paragraph leave space before the column edge. The printed page does not establish whether they originated in the mail."
+          },
+          {
+            "decision": "Keep",
+            "match": "a copy of the TIA Software License Agreement.\n\n(Processed by CSD Mailbot 1.0.4 .)",
+            "reason": "A blank row separates the mailbot signature from the preceding paragraph."
           }
         ]
       },

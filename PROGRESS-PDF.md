@@ -8747,3 +8747,10 @@ the position, minimum and maximum on separate rows, and the scroll
 handler calls its base handler after the switch. The TIA gateway row
 precedes the nameserver heading. All 197 March entries matched the
 preceding reader build after regeneration.
+
+March 1995 article 0050, TIA sample mail on pages 493–494. Recorded ten
+additional Keep boundaries around the license code, account fields,
+paragraphs and signature. Three breaks within the two instruction
+paragraphs remain Uncertain. They leave substantial space at the right
+of the column and may have been present in the original mail. Verified
+all 197 March reader entries against the preceding build.
