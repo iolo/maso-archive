@@ -6371,7 +6371,8 @@
       },
       "character-pattern-dump-list1": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 127 internal breaks. All 128 addresses advance by hexadecimal 10, including rows with only the address transcribed."
       },
       "cursor-readback-example": {
         "format": "asm",
@@ -6452,7 +6453,8 @@
       },
       "yut-missing-dump": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. Two eight-byte correction rows separately fill July article 0030 gaps at 1CC0 and 1F60."
       },
       "yut-save-example": {
         "format": "txt",
@@ -6553,35 +6555,43 @@
       },
       "listing-eight": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 9 internal breaks. Each successive address advances by the preceding instruction length."
       },
       "listing-five": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 4 internal breaks. Each successive address advances by the preceding instruction length."
       },
       "listing-four": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 4 internal breaks. Each successive address advances by the preceding instruction length."
       },
       "listing-nine": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 9 internal breaks. Each successive address advances by the preceding instruction length."
       },
       "listing-seven": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 5 internal breaks. Each successive address advances by the preceding instruction length."
       },
       "listing-six": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 5 internal breaks. Each successive address advances by the preceding instruction length."
       },
       "listing-three": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 5 internal breaks. Each successive address advances by the preceding instruction length."
       },
       "listing-two": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 2 internal breaks. Each successive address advances by the preceding instruction length."
       },
       "loop-commands": {},
       "test-program-one": {},

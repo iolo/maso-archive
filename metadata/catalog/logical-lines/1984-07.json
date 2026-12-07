@@ -3020,7 +3020,7 @@
       "yut-hex-dump": {
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep 831 internal breaks. The three-byte opening at 07FD leads to 0800. The eight-byte address progression skips 1CC0 and 1F60. Explicit addresses establish the rows on both sides of each gap."
+        "boundary_review": "Keep 831 internal breaks. The three-byte opening at 07FD leads to 0800. The eight-byte address progression skips 1CC0 and 1F60. Explicit addresses establish the rows on both sides of each gap. August article 0038 prints both missing rows in its erratum."
       }
     },
     "0031": {

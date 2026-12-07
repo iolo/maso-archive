@@ -9457,3 +9457,11 @@ and Mycroft Labs. Joined each phrase. Preserved the break after the
 indented Softcard CP/M heading as Uncertain. The command and copyright
 each start their own row. Compared all 116 July exports and verified
 that only the two MFT joins changed the reader text.
+
+August 1984 addressed listings. Recorded 171 Keep boundaries in ten
+exports. Article 0030 retains all 128 character-pattern addresses in
+sixteen-byte steps, including rows whose restored text contains only
+the address. Cross-referenced article 0038's two Yut correction rows
+with July article 0030. Verified the instruction lengths in eight
+disassemblies against their next addresses. All 415 July and August
+reader entries matched the preceding exports.
