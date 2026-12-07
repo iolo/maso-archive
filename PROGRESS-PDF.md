@@ -8383,3 +8383,11 @@ where both rows contain a complete include or literal macro definition.
 Checked that a trailing backslash, an unclosed comment, an incomplete
 header name and a function-like macro fall outside this rule. The reader
 audit passed across 7,742 paper exports.
+
+Collection C preprocessing review, undefinitions and conditional
+directives. September 1991 article 0010 places the undefinitions of
+Ga, Na and Da on successive source lines. Recognizing complete undef,
+ifdef, ifndef, else and endif directives established 27 more Keep
+boundaries across eight exports. The 7,742-export audit retained all
+earlier decisions. Both macro definitions with explicit trailing
+backslashes already have individual Keep records in their catalogs.

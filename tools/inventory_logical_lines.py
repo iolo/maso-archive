@@ -147,9 +147,10 @@ MOS6502_ROW = re.compile(
 )
 
 
-# Complete header names and literal object macros occupy one preprocessing line.
-CPP_LITERAL_DIRECTIVE = re.compile(
+# Match directives with complete operands on one source row.
+CPP_COMPLETE_DIRECTIVE = re.compile(
     r'[ \t]*#[ \t]*(?:include[ \t]*(?:<[^<>\\]+>|"[^"\\]+")|'
+    r'(?:undef|ifdef|ifndef)[ \t]+[A-Za-z_][A-Za-z0-9_]*|else|endif|'
     r'define[ \t]+[A-Za-z_]\w*[ \t]+(?:[+-]?(?:0[xX][0-9A-Fa-f]+|[0-9]+)[uUlL]*|'
     r"'(?:[^'\\]|\\(?:[0-7]{1,3}|.))'))"
     r'[ \t]*(?:/\*(?:(?!\*/).)*\*/[ \t]*)?'
@@ -321,7 +322,7 @@ def reader_inventory(data, projection):
                 record['keep_addressed_rows'] = spans
             if target.suffix in ('.c', '.h', '.cpp', '.hpp'):
                 rows = listing['text'].splitlines()
-                directives = [bool(CPP_LITERAL_DIRECTIVE.fullmatch(row)) for row in rows]
+                directives = [bool(CPP_COMPLETE_DIRECTIVE.fullmatch(row)) for row in rows]
                 kept = [i for i, (left, right) in enumerate(zip(directives, directives[1:]), 2)
                         if left and right]
                 if kept:
