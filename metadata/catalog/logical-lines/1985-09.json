@@ -61,49 +61,105 @@
         "items": [
           "fig09-c-code"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "8010- 111A82  LD DE,821AH\n8013- 2605    LD H,05H\n8015- 2E14    LD L,14H\n8017- CD1A81  CALL 811AH\n801A- 2609    LD H,09H\n801C- 2C      INC L\n801D- CD1A81  CALL 811AH\n8210 0F 86 19 5E 23 56 2B EB F1 E9 4D 53 58 20 98 99\n8220 20 AB 20 76 65 72 73 69 6F 6E 20 32 2E 30 00 88\n822F: 88 20 20 8B 00 (‘ㄴ’, ‘ㄹ’)",
+            "reason": "Each instruction starts with its own address and has separate object-code and mnemonic fields."
+          }
+        ]
       },
       "fig09-d-code": {
         "items": [
           "fig09-d-code"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "8020- 2604    LD H,04H\n8022- 2C      INC L\n8023- CD1A81  CALL 811AH\n3234: 43 6F 70 79 72 69 67 68 74 20 31 39\n8240: 38 34 20 62 79 20 51 6E 69 78 00\n8026- 114B82  LD DE,824BH\n8029- 0602    LD B,02H\n802B- 2E03    LD L,03H\n802D- 2607    LD H,07H\n802F- CD1A81  CALL 811AH\n8032- 2C      INC L\n8033- 10F8    DJNZ 802DH\n824B: 89 9A 91 20 97\n8250: 9D 8F 95 9D 20 49 51 2D 31 30 30 30 00\n825D: 20 0E A3 20 20 0D A5 8C 00\n8035- 0600    LD B,00H\n8037- AF      XOR A\n8038- DDE5    PUSH IX\n803A- DDE1    POP IX\n803C- DDE5    PUSH IX\n803E- DDE1    POP IX\n8040- 3D      DEC A\n8041- 20F5    JR NZ,8038H\n8043- 10F3    DJNZ 8038H",
+            "reason": "Each instruction starts with its own address and has separate object-code and mnemonic fields."
+          }
+        ]
       },
       "fig11-a-code": {
         "items": [
           "fig11-a-code"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "80CC- E5      PUSH HL\n80CD- 21F380  LD HL,80F3H\n80D0- 1189FD  LD DE,FD89H\n80D3- 1A      LD A,(DE)\n80D4- BE      CP (HL)\n80D5- 13      INC DE\n80D6- 23      INC HL\n80D7- 2006    JR NZ,80DFH\n80F0 6F E3 C9 48 41 4E 4F 4E 00 05 81 48 41 4E 4F 46\n8100 46 00 0A 81 00 AF 32 AD FC C9 CD D8 92 3E 40 32",
+            "reason": "Each instruction starts with its own address and has separate object-code and mnemonic fields."
+          }
+        ]
       },
       "fig11-b-code": {
         "items": [
           "fig11-b-code"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "80D9- A7    AND A\n80DA- 2811  JR Z,80EDH\n80DC- 18F5  JR 80D3H\n80ED 7E  LD A,(HL)\n80EE 23  INC HL\n80EF 66  LD H,(HL)\n80F0 6F  LD L,A\n80F1 E3  EX (SP),HL\n80F2 C9  RET",
+            "reason": "Each instruction starts with its own address and has separate object-code and mnemonic fields."
+          }
+        ]
       },
       "fig12-code": {
         "items": [
           "fig12-code"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "8105 AF     XOR A,A\n8106 32ADFC LD (FCADH),A\n8109 C9     RET",
+            "reason": "Each instruction starts with its own address and has separate object-code and mnemonic fields."
+          }
+        ]
       },
       "fig13-code": {
         "items": [
           "fig13-code"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "810AH CALL 92D8H\n      LD A,40H\n      LD (FCADH),A\n      XOR A,A\n      RET",
+            "reason": "The initial CALL gives the start address. Each indented row begins a distinct instruction, ending with RET."
+          }
+        ]
       },
       "fig14-code": {
         "items": [
           "fig14-code"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "80DE- 23    INC HL\n80DF- 7E    LD A,(HL)\n80E0- A7    AND A\n80E1- 20FB  JR NZ,80DEH",
+            "reason": "Each instruction starts with its own address and has separate object-code and mnemonic fields."
+          }
+        ]
       },
       "fig15-code": {
         "items": [
           "fig15-code"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "80E3- 23   INC HL\n80E4- 23   INC HL\n80E5- 23   INC HL\n80E6- 7E   LD A,(HL)\n80E7- A7   AND A\n80E8- 20E6 JR NZ,80D0H\n80EA- E1   POP HL\n80EB- 37   SCF\n80EC- C9   RET",
+            "reason": "Each instruction starts with its own address and has separate object-code and mnemonic fields."
+          }
+        ]
       },
       "loader-1": {
         "items": [
@@ -115,7 +171,14 @@
         "items": [
           "fig16-code"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "8FE0  LD A,A8H\n      OUT (A8H),A\n      LD HL,9000H\n      LD DE,4000H\n      LD BC,00FFH\n      LDIR\n      JP 0000\n90FF / 9000",
+            "reason": "Each mnemonic starts a distinct loader instruction. The address pair following JP 0000 occupies its own annotation row."
+          }
+        ]
       },
       "fig17": {
         "items": [
@@ -135,13 +198,27 @@
         "items": [
           "fig18-a-code"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "4013 E5     PUSH HL\n4014 2189FD LD HL,FD89H\n4017 11A840 LD DE,40A8H\n401A 0605   LD B,05H\n401C 1A     LD A,(DE)\n401D BE     CP A,(HL)\n401E 200D   JR NZ,0DH, to 402DH\n4020 23     INC HL\n4021 13     INC DE\n4022 10F8   DJNZ F8H, to 401CH\n4024 CDE040 CALL 40E0H\n4027 CD3040 CALL 4030H\n402A E1     POP HL\n402B AF     XOR A,A\n402C C9     RET\n402D E1     POP HL\n402E 37     SCF\n402F C9     RET\n40E0H\n40E0 3E00   LD A,00H\n40E2 215582 LD HL,8255H\n40E5 CD0C00 CALL 000CH\n40E8 FE49   CP 49H\n40EA C8     RET Z\n40EB 18FE   JR FEH, to 40EBH\n4030 210000 LD HL,0000H\n4033 E5     PUSH HL\n4034 CD4C40 CALL 404CH\n404CH",
+            "reason": "Each instruction starts with its own address and has separate object-code and mnemonic fields."
+          }
+        ]
       },
       "fig18-b-code": {
         "items": [
           "fig18-b-code"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "4037 0620   LD B,20H\n4039 C5     PUSH BC\n403A CD6B40 CALL 406BH\n403D C1     POP BC\n403E 10F9   DJNZ F9H, to 4037H\n4040 CD9040 CALL 4090H\n4043 E1     POP HL\n4044 24     INC H\n4045 7C     LD A,H\n4046 FE18   CP 18H\n4048 C23340 JP NZ,4033H\n404B C9     RET\n404C 3E1B   LD A,1BH\n404E CD5D08 CALL 085DH\n4051 3E4B   LD A,4BH\n4053 CD5D08 CALL 085DH\n4056 AF     XOR A,A\n4057 CD5D08 CALL 085DH\n405A 3E01   LD A,01H\n405C CD5D08 CALL 085DH\n405F C9     RET\n406B 010808 LD BC,0808H\n406E CDD707 CALL 07D7H\n4071 11B040 LD DE,40B0H\n4074 EB     EX DE,HL\n4075 CB17   RL A\n4077 CB16   RL (HL)\n4079 23     INC HL\n407A 10F9   DJNZ F9H, to 4075H\n407C EB     EX DE,HL\n407D 23     INC HL\n407E 0D     DEC C\n407F C26D40 JP NZ,406DH\n4082 0608   LD B,08H\n4084 11B040 LD DE,40B0H\n4087 1A     LD A,(DE)\n4088 CD5D08 CALL 085DH\n408B 13     INC DE\n408C 10F9   DJNZ F9H, to 4087H\n408E C9     RET\n4090 3E1B   LD A,1BH\n4092 CD5D08 CALL 085DH\n4095 3E31   LD A,31H\n4097 CD5D08 CALL 085DH\n409A 3E0D   LD A,0DH\n409C CD5D08 CALL 085DH\n409F 3E0A   LD A,0AH\n40A1 CD5D08 CALL 085DH\n40A4 C9     RET",
+            "reason": "Each instruction starts with its own address and has separate object-code and mnemonic fields."
+          }
+        ]
       },
       "matrix-example-1": {
         "items": [

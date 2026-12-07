@@ -6825,3 +6825,9 @@ terminal listings. Keep the addressed instructions, assembler and
 linker reports, and dBASE commands and record rows. ZSID prints DELAY
 on a separate label row before instruction 010B. All 23 August
 reader article projections matched.
+
+September 1985 article 0001, eleven assembly excerpts from figures
+9 and 11–16 and 18. Keep the separate instructions. In figures 13
+and 16 only the first instruction carries an address, but each
+indented row starts with a mnemonic. Figure 16 closes with a separate
+address annotation. All September reader article projections matched.
