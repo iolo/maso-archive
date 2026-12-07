@@ -199,7 +199,15 @@
           "a-fc-listing"
         ],
         "format": "bas",
-        "pdf_wraps": "fc"
+        "pdf_wraps": "fc",
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "2290 PRINT\"I HOPE YOU HAD FUN. GOOD BYE\n !",
+            "replacement": "2290 PRINT\"I HOPE YOU HAD FUN. GOOD BYE !",
+            "reason": "The FC continuation supplies the space and exclamation mark. Apple line 2280 gives the identical farewell with one space before the mark."
+          }
+        ]
       },
       "apple": {
         "blocks": [
@@ -3790,6 +3798,11 @@
             "decision": "Uncertain",
             "match": "831  IF EF < 121 THEN TV = 2.0200\n     .02 * EF / 60",
             "reason": "The continuation begins with .02 and the preceding row supplies no operator."
+          },
+          {
+            "decision": "Keep",
+            "match": "1060  IF CD = 5 THEN D(I,NO + K) = EXP (D(I,J1))\n:065  IF CD < 6 THEN 1265\n1070  IF CD = 6 THEN D(I,NO + K) = LOG (D(I,J1)) / LOG (10)",
+            "reason": "The PDF lists the intervening IF statement as line 1065 between 1060 and 1070. Preserve both boundaries and the donated scan transcription of its label."
           }
         ]
       },

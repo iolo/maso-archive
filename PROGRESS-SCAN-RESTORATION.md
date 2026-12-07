@@ -7829,3 +7829,11 @@ and PAR. In both the PDF and donated scan exports, use this repeated
 format to join the announcements for holes 2, 7, 8 and 9. The exact
 replacements are recorded separately in both witness catalogs. The
 reader comparison verified the four intended edits in each export.
+
+March 1984 articles 0003 and 0023. In the FC program, the exclamation
+mark on the row after line 2290 completes the farewell. The Apple
+version gives the same message on one row and confirms the space after
+GOOD BYE. Both paper witnesses now join the FC message. In the
+regression program, the donated scan's :065 row corresponds to line
+1065 in the PDF. Keep its separate IF statement and its witness-specific
+label reading. The rebuild changed only the two FC exports.

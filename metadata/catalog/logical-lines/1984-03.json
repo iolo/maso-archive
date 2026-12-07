@@ -298,6 +298,14 @@
             "match": "2480 PRINT\"THE NUMBER I HAVE IN MIND HA\nS",
             "replacement": "2480 PRINT\"THE NUMBER I HAVE IN MIND HAS"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "2290 PRINT\"I HOPE YOU HAD FUN. GOOD BYE\n !",
+            "replacement": "2290 PRINT\"I HOPE YOU HAD FUN. GOOD BYE !",
+            "reason": "The FC continuation supplies the space and exclamation mark. Apple line 2280 gives the identical farewell with one space before the mark."
+          }
         ]
       },
       "apple": {
