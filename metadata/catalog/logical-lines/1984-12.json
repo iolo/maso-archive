@@ -387,6 +387,50 @@
         "row_kind": "numbered",
         "joins": []
       }
+    },
+    "0013": {
+      "perspective-gbasic": {
+        "blocks": [
+          "gbasic-opening-144-148",
+          "gbasic-ending-149"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "drawing-sequence": {
+        "blocks": [
+          "p133-draw-sequence"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "data-layout": {
+        "blocks": [
+          "p140-data-model"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "data-example": {
+        "blocks": [
+          "p140-data-example"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "100,-100,-100,\n    -100",
+            "replacement": "100,-100,-100,-100"
+          },
+          {
+            "match": "300,-100,100,\n    -100",
+            "replacement": "300,-100,100,-100"
+          },
+          {
+            "match": "300,-100,400,\n    -100",
+            "replacement": "300,-100,400,-100"
+          }
+        ]
+      }
     }
   }
 }
