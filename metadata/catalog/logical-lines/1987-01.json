@@ -1674,7 +1674,14 @@
           "s1val",
           "s1choose"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 REM save\"kg-sijak\"\n11 REM updated on 10-6-86 by 이 기성\n100 DIM FL$(8),HD$(8)\n110 DIM WR$(7)\n120 FX$ = \"COMPANY.DAT\"\n\n150 PRINT CHR$(4);\"OPEN \";FX$\n160 PRINT CHR$(4);\"READ \";FX$\n162 FOR JJ = 1 TO 7\n170   INPUT WR$(JJ)\n172 NEXT\n180 PRINT CHR$(4);\"CLOSE \";FX$\n\n200 REM\n210 ED = 7\n215 DATA \"kg-input\",\"kg-pay\": REM 직원 입력 및 수정, 급여 입력 및 수정\n216 DATA \"kg-sawon\",\"kg-imprt\",\"kg-end\"\n218 DATA \"kg-init\",\"files\"\n220 FOR A = 1 TO ED: READ FL$(A): NEXT\n249 DATA \"  인사. 급여 관리 \",\"직원 명세 입력 및 수정 \",\"임.직원 급여 계산\"\n250 DATA \"인사 대장 인쇄하기\"\n252 DATA \"급여 대장 인쇄하기\"\n260 DATA \"끝 \"\n262 DATA \"기초 화일 [인사.급여] 만들기 <처음에만 사용함>\"\n264 DATA \"디스켓 화일 목록 살피기 <CATALOG>\"\n280 FOR A = 0 TO ED: READ HD$(A): NEXT\n300 REM\n\n310 CALL 3327\n400 VTAB 2:HTAB 2: PRINT \"- \";ER$(2);\" \";HD$(0);\" -\";SPC(10);\"V 1.0\"\n402 VTAB 2:HTAB 70: PRINT\"LEEKS\"\n405 VTAB 4:HTAB 1: PRINT \"******************************************************************************\"\n\n410 VT = 6\n420 FOR A = 1 TO ED\n\n430 VTAB 2:HTAB 5:PRINT CHR$(9); STR$ (A);CHR$(14);\" \";HD$(A):VT = VT + 2: NEXT\n440 VTAB VT:HTAB 1: PRINT \"******************************************************************************\"\n600 VTAB 22: HTAB 1\n610 PRINT \"=> 어느 번호를 원하십니까 ?  1/7 :\"\n620 VTAB 22:HTAB 35: GET A$: PRINT A$;\n\n630 A = VAL (A$)\n631 IF A < 1 OR A > ED THEN PRINT CHR$ (7);: GOTO 620\n632 PRINT \" 잠간만 기다리세요..\"\n640 REM\n\n705 IF A = 7 THEN PRINT:PRINT :CATALOG: PRINT\"아무 키나 누르면 시작 차림표로 갑니다.\";: GET LK$:PRINT LK$: GOTO 300\n720 PRINT CHR$(13) + CHR$(4) +\"RUN \";FL$(A)",
+            "reason": "Every source statement begins with an increasing BASIC line number. The blank separators between the selected source items occur between numbered statements and can be preserved in the export."
+          }
+        ]
       },
       "s1readibm": {
         "items": [
@@ -1734,7 +1741,14 @@
           "s2write",
           "s2end"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 REM save\"c:\\tmk\\co-data\",a\n12 REM 9-22-86\n20 REM BY LEE KI-SUNG ON MAY '85\n30 DIM WR$(7),A$(7)\n40 PRINT:PRINT\"Made by Lee Kisung\"\n50 PRINT:PRINT:PRINT\" ========= COMPANY DATA   MAKER =========================\"\n100 FX$ = \"COMPANY.DAT\"\n120 FOR A = 1 TO 7:READ WR$(A):NEXT\n130 DATA \"Jang Wang Co.\",\"도산 문화사\"\n140 DATA \"739-4688\",\"739-3177\"\n150 DATA \"한 규면\",\"임 계훈\",\"김 민영\"\n160 PRINT\n200 PRINT:PRINT\" 새로운 회사의 데이타를 넣으십니까 (네= 1,   아니오= 0 ) ? \"\n210 INPUT\"                                          .................. \";LK$:IF LK$<>\"1\" THEN PRINT:END\n220 PRINT CHR$(13)\n\n230 PRINT CHR$(13)+ CHR$(4)+ \"OPEN \";FX$\n240 PRINT CHR$(4);\"WRITE \";FX$\n250 FOR J= 1 TO 7\n260   PRINT WR$(J)\n300 NEXT J\n310 PRINT CHR$(4):\"CLOSE \";FX$\n\n320 PRINT:END",
+            "reason": "Every source statement begins with an increasing BASIC line number. The blank separators between the selected source items occur between numbered statements and can be preserved in the export."
+          }
+        ]
       },
       "s2ibm": {
         "items": [

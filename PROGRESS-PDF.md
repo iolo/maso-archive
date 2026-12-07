@@ -6292,3 +6292,12 @@ address after the unfinished VPOKE and the left-hand 0 as its value.
 The following colon introduces the write to &H1B03. The catalog
 retains the physical fragment order alongside the logical statement.
 Only article 0027 changed in the February reader projection.
+
+January, February, August and September 1987, five BASIC listings
+assembled from multiple restored items. Keep all 285 boundaries
+between numbered statements. Sixteen have a blank separator in the
+export, one at each item transition. For example, the February sprite
+definitions have separate numbers 520 and 530, and August DATA rows
+1350 and 1360 each begin a complete record. The decision preserves
+these separators without treating them as additional paper source
+statements. All 83 reader article projections regenerated exactly.

@@ -1052,7 +1052,14 @@
           "l3a",
           "l3b"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0 REM -= EXAMPLE 1 =-\n1 HIMEM: 8192:D$ = CHR$ (4)\n2 IF PEEK (34560) < > 76 THEN PRINT D$\"BRUN ASP V1.0\"\n3 PRINT D$\"BLOAD GET-UTILITY\"\n10 REM -= START PROGRAM =-\n15 HOME : & PAGE1\n20 & MODE2; CLEAR 1\n25 VTAB 21: HTAB 1: PRINT \"MAIN PATTERN\";: HTAB 21: PRINT \"SUB PATTERN\"\n30 FOR I = 0 TO 130\n35 HCOLOR= 3: HPLOT 139,I TO 23 * 7,I\n40 NEXT\n45 DEF FN R(R) = RND (1) * R\n100 REM -= DRAW PATTERNS =-\n105 READ X,Y,R,C:A = X:B = Y\n110 HCOLOR= C\n115 IF R = 0 THEN 300\n120 GOSUB 1000: REM -= MAIN =-\n125 HCOLOR= 0\n130 LET A = X + 7 * 20\n135 IF C = 0 OR C = 4 THEN HCOLOR= 3\n140 GOSUB 1000: REM -= SUB =-\n145 GOTO 105\n150 DATA 10,10,10,2,10,10,5,1\n155 DATA 10,50,10,3,10,50,7,0\n160 DATA 0,0,0,0\n300 REM -= GET SPRITE =-\n305 LET BASE = 24576\n310 CALL 768;0,0,3,21,BASE\n315 LET NXT = BASE + 3 * 21\n320 CALL 768;20,0,3,21,NXT\n325 LET NXT = BASE + 3 * 21 * 2\n330 CALL 768;0,40,3,21,NXT\n335 LET NXT = BASE + 3 * 21 * 3\n340 CALL 768;20,40,3,21,NXT\n500 REM -= DEFINE SPRITE =-\n510 LET NXT = BASE + 3 * 21 * 2\n520 & SPRITE$(1) = 3,21,BASE\n\n530 & SPRITE$(2) = 3,21,NXT\n700 REM -= DRAW BACKGROUND =-\n705 VTAB 23: HTAB 9: PRINT \"HIT ANY KEY ..\";: POKE - 16368,0: WAIT - 16384,128\n710 & CLEAR 1;MODE2,1,0;ERASE\n715 FOR I = 1 TO 150\n720 HCOLOR= 3\n725 HPLOT FN R(280), FN R(192)\n730 NEXT\n735 & MOVE1 TO 3;MOVE1 TO 2\n740 FOR I = 10 TO 30\n745 & PUT#I,( FN R(35) + 3, FN R(100) + 25), FN R(2) + 1\n750 NEXT\n900 REM -= MOVE SPRITE =-\n905 FOR L = 1 TO 50\n910 LET Y = FN R(100) + 25\n915 LET P = FN R(2) + 1\n920 FOR X = - 5 TO 45\n925 & PUT#25,(X,Y),P\n930 & PROCESS\n935 NEXT X\n940 & SWAP(1,2)\n945 NEXT\n950 END :\n1000 REM -= DRAW CIRCLE =-\n1005 LET PHI = 0:Y1 = 0:X1 = R\n1010 LET PY = PHI + Y1 + Y1 + 1:XY = PY - X1 - X1 + 1\n1015 HPLOT A + X1,B + Y1 TO A - X1,B + Y1\n1020 HPLOT A + X1,B - Y1 TO A - X1,B - Y1\n1025 HPLOT A + Y1,B + X1 TO A - Y1,B + X1\n1030 HPLOT A + Y1,B - X1 TO A - Y1,B - X1\n1035 LET PHI = PY:Y1 = Y1 + 1\n1040 IF ABS (XY) < ABS (PY) THEN PHI = XY:X1 = X1 - 1\n1045 IF X1 > = Y1 THEN 1010\n1050 RETURN",
+            "reason": "Every source statement begins with an increasing BASIC line number. The blank separators between the selected source items occur between numbered statements and can be preserved in the export."
+          }
+        ]
       },
       "apple-sprite-processor": {
         "items": [

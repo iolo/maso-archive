@@ -18,7 +18,14 @@
           "testthree",
           "testfour"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 DATA AAA, 12, 13, 14\n20 DATA BBB, 22, 23, 24\n30 DATA CCC, 32, 33, 34\n40 DATA DDD, 42, 43, 44\n100 REM\n\n110 & READ 10,4: READ A\n120 PRINT A\n130 END\n200 REM\n\n210 FOR I = 10 TO 40\n220 & READ I,1,A$\n230 & READ I,4,A\n240 PRINT A$\" \"A\n250 NEXT\n260 END\n300 REM\n\n310 & READ 20,5,A\n320 END\n400 REM\n\n410 & READ 20,4,A,B$\n420 PRINT A\" \"B$",
+            "reason": "Every source statement begins with an increasing BASIC line number. The blank separators between the selected source items occur between numbered statements and can be preserved in the export."
+          }
+        ]
       },
       "pointer-example": {
         "region": "walk",
