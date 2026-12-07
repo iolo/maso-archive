@@ -10585,3 +10585,11 @@ panel text identifies the correct PRINT prompt. March 1993 article
 0014 retains the joined comment and starts the following C++ function
 on its own row. All 10,285 entries in the standalone joins and
 logical_joins lists checked here now have reader locations.
+
+September 1984 panel-level Join review. Traced all 482 join entries in
+the individual figure panels of five listings to 488 occurrences in the
+reader. Article 0040's telephone-book listing has 207 entries covering
+213 physical breaks on 108 logical rows. Each occurrence carries the
+panel region, the join entry index and the final export row. Replaying
+the existing transcriptions, omissions and cross-panel joins reproduced
+all five exports. Verified the occurrence count for each source entry.

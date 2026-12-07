@@ -338,6 +338,43 @@ def replay_join_rows(physical, joins, pending, exported):
     return locations if text.removesuffix('\n') == exported.removesuffix('\n') else {}
 
 
+def apply_tracked_joins(text, rows, joins, region=None):
+    for index, join in enumerate(joins):
+        before = join['match']
+        matches = list(re.finditer(re.escape(before), text))
+        if len(matches) != join.get('occurrences', 1) or before.count('\n') != 1 or '\n' in join['replacement']:
+            raise ValueError('Panel join differs from its recorded physical break')
+        for match in reversed(matches):
+            edge = text.count('\n', 0, match.start() + before.index('\n'))
+            rows[edge].extend(rows.pop(edge + 1))
+            if region is not None:
+                rows[edge].append(dict(region=region, join_index=index))
+        text = text.replace(before, join['replacement'])
+    return text
+
+
+def panel_join_locations(recipe, exported):
+    """Follow joins within each transcribed panel to rows in the combined export."""
+    combined = []
+    origins = []
+    for panel in recipe['figure_panels']:
+        text = '\n'.join(panel['transcript'])
+        rows = [[] for _ in panel['transcript']]
+        text = apply_tracked_joins(text, rows, panel.get('joins', []), panel['region'])
+        for line, entries in zip(text.split('\n'), rows, strict=True):
+            if line in panel.get('omit_rows', []):
+                if entries:
+                    raise ValueError('Reviewed panel join falls in an omitted row')
+                continue
+            combined.append(line)
+            origins.append(entries)
+    text = '\n'.join(combined) + '\n'
+    text = apply_tracked_joins(text, origins, recipe.get('joins', []))
+    if text != exported:
+        raise ValueError('Panel join row mapping differs from the export')
+    return [dict(**entry, export_row=row) for row, entries in enumerate(origins, 1) for entry in entries]
+
+
 def kept_rows_after_joins(physical, boundaries, target_index, exported):
     """Follow reviewed newlines outside subsequent replacement spans."""
     text = physical.removesuffix('\n')
@@ -399,7 +436,7 @@ def reader_inventory(data, projection):
             f"{spec.get('basename', group)}.{spec.get('format', 'bas')}": spec
             for group, spec in recipes.items()
             if isinstance(spec, dict) and any(isinstance(spec.get(field), list)
-                                             for field in ('boundaries', 'joins', 'logical_joins'))
+                                             for field in ('boundaries', 'joins', 'logical_joins', 'figure_panels'))
         }
         listings = entries.get(article_id, [])
         blocks = {b['scanBlockId']: b for b in doc['blocks'] if b.get('scanBlockId')}
@@ -423,6 +460,8 @@ def reader_inventory(data, projection):
             record = dict(**source, kind='export', blocks=listing['blocks'], path=str(target.relative_to(ROOT)),
                        format=target.suffix[1:], sha256=hashlib.sha256(content).hexdigest())
             recipe = listing_recipes.get(filename, {})
+            if any(panel.get('joins') for panel in recipe.get('figure_panels', [])):
+                record['catalog_panel_joins'] = panel_join_locations(recipe, listing['text'])
             for field in ('joins', 'logical_joins'):
                 joins = recipe.get(field)
                 if not isinstance(joins, list) or not joins:
