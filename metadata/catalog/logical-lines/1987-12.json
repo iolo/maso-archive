@@ -280,6 +280,13 @@
         "format": "BAT",
         "omit_rows": [
           "리스트1 : 배치 화일 RUNACAD1. BAT"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "CD \\DRAWINGS\nPATH C:\\ACAD;\\DOS;\\SYNTH\nSET ACAD=C:\\ACAD\nSET ACADCFG=C:\\ACAD\nSET ACADFREERAM=24\nSET LISPHEAP=30000\nSET LISPSTACK=5000\nACAD\nCD\\\nPATH C:\\;C:\\DOS",
+            "reason": "Each setup command configures one value or path. ACAD starts the application, then CD and PATH restore the shell environment."
+          }
         ]
       },
       "RUNACAD2": {
@@ -289,6 +296,13 @@
         "format": "BAT",
         "omit_rows": [
           "리스트2 : 배치 화일 RUNACAD2. BAT"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "CD \\DRAWINGS\nPATH C:\\ACAD;\\DOS;\\SYNTH\nSET ACAD=C:\\ACAD\nSET ACADCFG=C:\\TABLET\nSET ACADFREERAM=24\nSET LISPHEAP=30000\nSET LISPSTACK=5000\nACAD\nCD\\\nPATH C:\\;C:\\DOS",
+            "reason": "The tablet configuration is one SET command. ACAD starts the application after setup, followed by separate CD and PATH commands."
+          }
         ]
       },
       "RUNACAD3": {
@@ -298,6 +312,13 @@
         "format": "BAT",
         "omit_rows": [
           "리스트3 : 배치 화일 RUNACAD3. BAT"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "CD \\%1\nPATH C:\\ACAD;C:\\;C:\\DOS\nSET ACAD=C:\\ACAD\nSET ACADCFG=C:\\ACAD\nSET ACADFREERAM=24\nSET LISPHEAP=30000\nSET LISPSTACK=5000\nACAD\nCD\\\nPATH C:\\;C:\\DOS",
+            "reason": "CD selects the directory from %1. The search path and each environment setting occupy individual command rows before ACAD."
+          }
         ]
       },
       "RUNACAD4": {
@@ -307,6 +328,13 @@
         "format": "BAT",
         "omit_rows": [
           "리스트4 : 배치 화일 RUNACAD4. BAT"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "CD \\%1\nIF EXISTS D:\\ACAD.OVL GOTO RUNIT\nCOPY C:\\ACAD ACAD*.* D:\\\n:RUNIT\nPATH D:\\;C:\\NC\nSET ACAD=D:\\\nSET ACADCFG=C:\\TABLET\nSET LISPSTACK=8000\nACAD\nDEL D:\\ACAD*.*\nCD\\\nPATH C:\\;C:\\DOS",
+            "reason": "The overlay test branches past COPY to the RUNIT label. The D-drive path endings belong to their individual commands."
+          }
         ]
       },
       "RUNACAD5": {
@@ -316,6 +344,13 @@
         "format": "BAT",
         "omit_rows": [
           "리스트5 : 배치 화일 RUNACAD5. BAT"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "CD \\MYDATA\nSET ACAD=C:\\ACAD\nPATH C:\\ACAD\nIF %1==TABLET1 GOTO TB1\nSET ACADCFG=C:\\TAB2\nSET LISPHEAP=30000\nSET LISPSTACK=5000\nGOTO RUNIT\n:TB1\nSET ACADCFG=C: TAB1\nSET LISPSTACK=8000\nSET LISPHEAP=37000\nSET ACADFREERAM=24\n:RUNIT\nACAD\nCD\\\nPATH C:\\;C:\\DOS",
+            "reason": "The tablet test branches to TB1. Both configuration sequences reach RUNIT and invoke ACAD before the final CD and PATH commands."
+          }
         ]
       },
       "RUNACAD7": {
@@ -325,6 +360,13 @@
         "format": "BAT",
         "omit_rows": [
           "리스트7 : 배치 화일 RUNACAD7. BAT"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "CD \\%1\nSET LISPHEAP=35000\nPATH=D:\\;C:\\DOS;C:\\\nSET ACAD=D:\\  SOFTWEST\nSET ACADCFG=C:\\ACAD\\DRV\nIF EXISTS %2.DWG GOTO L1\nACAD %2 NEW\nGOTO FINISH\n:L1\nACAD %2 OLD\n:FINISH\nCD\\\nPATH C:\\;C:\\DOS",
+            "reason": "The drawing test branches to L1. NEW and OLD are arguments on their respective ACAD command rows. Both paths reach FINISH."
+          }
         ]
       },
       "remarks": {
@@ -334,6 +376,13 @@
         "format": "BAT",
         "omit_rows": [
           "리스트8 : 주석을 담은 배치 화일"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "ECHO OFF\nREM RUNACAD9.BAT - AutoCAD SETUP BATCH FILE #9\nREM USE FOR NEW/EXISTING DWG. BY TABLET & PROJECT\nREM %1=PROJECT DIRECTORY NAME\nREM %2=TABLET CONFIGURATION\nREM %3=DWG. NAME\nECHO ON",
+            "reason": "ECHO OFF and ECHO ON enclose five separately introduced REM comments, including one for each of the three parameters."
+          }
         ]
       },
       "OLD": {
@@ -376,6 +425,13 @@
         "format": "LSP",
         "omit_rows": [
           "리스트9 : CHOP.LSP 화일"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "(DEFUN C:CHOP()\n    (SETVAR \"CMDECHO\" 0)\n    (SETQ RAD2DEG (/ 360 PI 2))\n    (SETQ TXT2EDIT (SSGET))\n    (SETQ CHOPWORD (GETSTRING \"CHOP AFTER WHAT WORD?: \"))\n    (SETQ ENTNAME (SSNAME TXT2EDIT 0))\n    (SETQ ENTDATA (ENTGET ENTNAME))\n    (SETQ DOTPAIRTXT (ASSOC (QUOTE 1.0) ENTDATA))\n    (SETQ DOTPAIRHT (ASSOC (QUOTE 40.0) ENTDATA))\n    (SETQ HT (CDR DOTPAIRHT))\n    (SETQ DOTPAIRANG (ASSOC (QUOTE 50.0) ENTDATA))\n    (SETQ ROTANG (CDR DOTPAIRANG))\n    (SETQ ROTANG (* ROTANG RAD2DEG))\n    (SETQ LONGTXT (CDR DOTPAIRTXT))\n    (SETQ WORDLEN (STRLEN CHOPWORD))\n    (SETQ LONGTXTLEN (STRLEN LONGTXT))\n    (FINDWORD)\n)\n\n(DEFUN FINDWORD()\n    (SETQ COUNTER 1)\n    (SETQ TESTSTR (SUBSTR LONGTXT COUNTER WORDLEN))\n    (WHILE (NOT (EQUAL TESTSTR CHOPWORD))\n        (PROGN\n            (SETQ COUNTER (+ 1 COUNTER))\n            (SETQ TESTSTR (SUBSTR LONGTXT COUNTER WORDLEN))\n        )\n    )\n    (FINISH)\n)\n\n(DEFUN FINISH()\n    (SETQ BEFORLEN (+ COUNTER WORDLEN))\n    (SETQ BEFORTXT (SUBSTR LONGTXT 1 BEFORLEN))\n    (SETQ AFTSTART (+ 1 BEFORLEN))\n    (SETQ AFTTXT (SUBSTR LONGTXT AFTSTART))\n    (COMMAND \"CHANGE\" \"PERV\" \"\" \"\" \"\" \"\" \"\" \"\" BEFORTXT)\n    (SETQ AFTPT (GETPOINT \"STARTING POINT OF REMAINING TEXT: \"))\n    (COMMAND \"TEXT\" AFTPT HT ROTANG AFTTXT)\n    (SETVAR \"CMDECHO\" 1)\n)\n\n(PROMPT \"COMMAND: CHOP - BREAK A TEXT STRING\")",
+            "reason": "Each assignment and call is a separate form. Indented WHILE and PROGN bodies close on dedicated rows. Blank rows separate the three definitions and the final prompt."
+          }
         ]
       },
       "chop-session": {
@@ -385,6 +441,13 @@
         "format": "txt",
         "omit_rows": [
           "리스트10 : CHOP.LSP의 실행예"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Command:(load \"chop.lsp\")\nCOMMAND:CHOP - BREAK A TEXT STRING\nnil\nCommand:chop\nSelect objects:1 selected ,1 found.\nSelect objects:<return>\nCHOP AFTER WHAT WORD?:sample\nText style:STANDARD\nSTARTING POINT OF REMAINING TEXT:\n\nCommand:chop\nSelect objects:1 selected ,1 found.\nSelect objects:<return>\nCHOP AFTER WHAT WORD?:text\nText style:STANDARD\nSTARTING POINT OF REMAINING TEXT:",
+            "reason": "The load result, selections, responses and subsequent prompts occupy separate transcript rows. A blank row separates the two CHOP invocations."
+          }
         ]
       },
       "FINDWORD": {
@@ -395,6 +458,13 @@
         "omit_rows": [
           "리스트11 : IF 함수를 사용한 FINDWORD",
           "A>TYPE INSOOK.TXT"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "(defun FINDWORD))\n    (SetQ COUNTER (+ 1 COUNTER))\n    (SetQ TESTSTR (SUBSTR LONGTXT COUNTER WORDLEN))\n    (IF (= TESTSTR CHOPWORD)\n        (FINISH) (FINDWORD)\n    )\n)",
+            "reason": "The counter and substring assignments occupy separate rows before the IF. The two branch calls share the following row. The closing parentheses retain their printed rows, including the spelling of the definition header."
+          }
         ]
       }
     },

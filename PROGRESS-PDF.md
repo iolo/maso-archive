@@ -5949,3 +5949,14 @@ eight batch examples respectively with consecutive printed ordinals.
 Regeneration checks each ordinal before removing it from the download.
 In July's reviewbat, the final done occupies row 13. Its missing colon
 is a spelling issue separate from the break after goto start.
+
+December 1987 article 0007, AutoCAD listings 1–11, pages 140–143.
+Keep all 135 internal breaks across seven batch examples, two AutoLISP
+listings and the CHOP session. RUNACAD7 supplies OLD and NEW as script
+arguments on separate execution paths. Listing 6 gives each script a
+single menu choice followed by a printed RETURN marker. The restored
+article identifies 2 as the existing-drawing choice and 1 as the new
+drawing choice. Each export contains that digit and its terminating
+newline. The alternative FINDWORD definition retains the extra closing
+parenthesis in its header. Regeneration reproduced all 16 December
+reader article projections.
