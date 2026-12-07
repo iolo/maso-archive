@@ -3395,6 +3395,499 @@
         "joins": [],
         "assembly_columns": "statement-comment"
       }
+    },
+    "0012": {
+      "p110-fig1": {
+        "blocks": [
+          "p110-fig1"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "p111-ddt-version": {
+        "blocks": [
+          "p111-ddt-version"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p111-fig2": {
+        "blocks": [
+          "p111-fig2"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p112-fig3": {
+        "blocks": [
+          "p112-fig3"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p112-fig4-1": {
+        "blocks": [
+          "p112-fig4-1"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p112-fig4-2": {
+        "blocks": [
+          "p112-fig4-2"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p112-fig5-1": {
+        "blocks": [
+          "p112-fig5-1"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p112-fig5-2": {
+        "blocks": [
+          "p112-fig5-2"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p112-fig5-3": {
+        "blocks": [
+          "p112-fig5-3"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p112-fig5-4": {
+        "blocks": [
+          "p112-fig5-4"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p112-fig6-1": {
+        "blocks": [
+          "p112-fig6-1"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p112-fig6-2": {
+        "blocks": [
+          "p112-fig6-2"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p113-fig6-3": {
+        "blocks": [
+          "p113-fig6-3"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p113-fig7": {
+        "blocks": [
+          "p113-fig7"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p113-fig8": {
+        "blocks": [
+          "p113-fig8"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p113-fig9": {
+        "blocks": [
+          "p113-fig9"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p113-fig10": {
+        "blocks": [
+          "p113-fig10"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "C0Z0M1E1I0 A=06 B=FF03 D=C1FC H=02FC\n           S=0106 P=C1FF RST  07",
+            "replacement": "C0Z0M1E1I0 A=06 B=FF03 D=C1FC H=02FC S=0106 P=C1FF RST  07"
+          }
+        ]
+      },
+      "p113-fig11": {
+        "blocks": [
+          "p113-fig11"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "C0Z0M0E0I0 A=00 B=0000 D=0000 H=0000\n           S=0100 P=0100 MVI  C,02＊0102",
+            "replacement": "C0Z0M0E0I0 A=00 B=0000 D=0000 H=0000 S=0100 P=0100 MVI  C,02＊0102"
+          },
+          {
+            "match": "C0Z0M0E0I0 A=00 B=0002 D=0000 H=0000\n           S=0100 P=0102 MVI  E,41",
+            "replacement": "C0Z0M0E0I0 A=00 B=0002 D=0000 H=0000 S=0100 P=0102 MVI  E,41"
+          },
+          {
+            "match": "C0Z0M0E0I0 A=00 B=0002 D=0041 H=0000\n           S=0100 P=0104 CALL 0005",
+            "replacement": "C0Z0M0E0I0 A=00 B=0002 D=0041 H=0000 S=0100 P=0104 CALL 0005"
+          },
+          {
+            "match": "C0Z0M0E0I0 A=00 B=0002 D=0041 H=0000\n           S=00FE P=0005 JMP  8B00＊8B00",
+            "replacement": "C0Z0M0E0I0 A=00 B=0002 D=0041 H=0000 S=00FE P=0005 JMP  8B00＊8B00"
+          },
+          {
+            "match": "C0Z0M0E0I0 A=00 B=0002 D=0041 H=0000\n           S=00FE P=0100 MVI  C,02＊8B00",
+            "replacement": "C0Z0M0E0I0 A=00 B=0002 D=0041 H=0000 S=00FE P=0100 MVI  C,02＊8B00"
+          }
+        ]
+      },
+      "p114-fig12": {
+        "blocks": [
+          "p114-fig12"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p114-fig13": {
+        "blocks": [
+          "p114-fig13"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p114-fig14": {
+        "blocks": [
+          "p114-fig14"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p115-bdos-inline": {
+        "blocks": [
+          "p115-bdos-inline"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "MVI E, 41H   (E레지스터에 41을 넣음.\n             A의 아스키 코드가 41이기 때문이다.)",
+            "replacement": "MVI E, 41H   (E레지스터에 41을 넣음. A의 아스키 코드가 41이기 때문이다.)"
+          }
+        ]
+      },
+      "p115-ddt-inline": {
+        "blocks": [
+          "p115-ddt-inline"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p115-zsid-string-inline": {
+        "blocks": [
+          "p115-zsid-string-inline"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p115-zsid-inline": {
+        "blocks": [
+          "p115-zsid-inline"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p115-fig15": {
+        "blocks": [
+          "p115-fig15"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "fig16": {
+        "blocks": [
+          "p115-fig16-opening",
+          "p116-fig16-ending"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p116-fig17": {
+        "blocks": [
+          "p116-fig17"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p116-fig18": {
+        "blocks": [
+          "p116-fig18"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p116-fig19": {
+        "blocks": [
+          "p116-fig19"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p117-fig20": {
+        "blocks": [
+          "p117-fig20"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p117-fig21": {
+        "blocks": [
+          "p117-fig21"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p117-fig22": {
+        "blocks": [
+          "p117-fig22"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p117-fig23": {
+        "blocks": [
+          "p117-fig23"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p117-fig24": {
+        "blocks": [
+          "p117-fig24"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p117-fig25": {
+        "blocks": [
+          "p117-fig25"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p118-fig26": {
+        "blocks": [
+          "p118-fig26"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p118-fig27": {
+        "blocks": [
+          "p118-fig27"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p118-fig28-1": {
+        "blocks": [
+          "p118-fig28-1"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p118-fig28-2": {
+        "blocks": [
+          "p118-fig28-2"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "p120-fig29": {
+        "blocks": [
+          "p120-fig29"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p120-fig30": {
+        "blocks": [
+          "p120-fig30"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p120-fig31": {
+        "blocks": [
+          "p120-fig31"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p120-fig32": {
+        "blocks": [
+          "p120-fig32"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p121-fig33": {
+        "blocks": [
+          "p121-fig33"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p121-fig34": {
+        "blocks": [
+          "p121-fig34"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p121-fig35": {
+        "blocks": [
+          "p121-fig35"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p122-fig36": {
+        "blocks": [
+          "p122-fig36"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p122-fig37": {
+        "blocks": [
+          "p122-fig37"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p122-fig38": {
+        "blocks": [
+          "p122-fig38"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p123-fig39": {
+        "blocks": [
+          "p123-fig39"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p123-fig40": {
+        "blocks": [
+          "p123-fig40"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p123-fig41": {
+        "blocks": [
+          "p123-fig41"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p124-fig42": {
+        "blocks": [
+          "p124-fig42"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p124-fig43": {
+        "blocks": [
+          "p124-fig43"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "p124-fig44": {
+        "blocks": [
+          "p124-fig44"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p125-fig45": {
+        "blocks": [
+          "p125-fig45"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p125-fig46": {
+        "blocks": [
+          "p125-fig46"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p125-fig47": {
+        "blocks": [
+          "p125-fig47"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p126-p127-fig48-1": {
+        "block": "p126-p127-fig48-1",
+        "rows": [
+          2,
+          39
+        ],
+        "joins": [],
+        "format": "asm"
+      },
+      "p127-fig48-2": {
+        "blocks": [
+          "p127-fig48-2"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p127-fig48-3": {
+        "blocks": [
+          "p127-fig48-3"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p127-fig49": {
+        "block": "p127-fig49",
+        "rows": [
+          2,
+          16
+        ],
+        "joins": [],
+        "format": "asm"
+      },
+      "p128-fig50": {
+        "blocks": [
+          "p128-fig50"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p128-fig51": {
+        "blocks": [
+          "p128-fig51"
+        ],
+        "format": "txt",
+        "joins": []
+      }
     }
   }
 }
