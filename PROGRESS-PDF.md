@@ -6966,3 +6966,10 @@ Keep 15 boundaries. In figure 5A the SEC byte is an operand when
 execution starts at 0300 and an instruction when it starts at 0302.
 The source directive and SEC have separate rows, and both disassemblies
 show their own instruction addresses. All 16 March reader projections matched.
+
+March 1987 article 0010, assembly listings 1 through 4. Keep the
+numbered source rows, including standalone labels and the inserted
+lines 85, 91 and 92 in listing 3. In each of the first three listings,
+four unnumbered rows carry object bytes for the complete quoted DB
+operand. The existing export already strips those object rows. All
+16 March reader projections matched after regeneration.

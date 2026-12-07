@@ -1239,7 +1239,14 @@
           "rows": 14,
           "object_continuations": 4,
           "continuation_pattern": "[0-9A-F]{4} (?:[0-9A-F]{2}){1,4}"
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "D000           10        ORG 0D000H   ;시작번지.\nD000 CD6C00    20        CALL 0006CH  ;(SCREEN 0).\nD003 CD9F00    30        CALL 0009FH  ;(Q$=INPUT$(1)).\nD006 0611      40        LD B,17      ;문자 갯수.\nD008 2113D0    50        LD HL,MSG    ;문자열 주소.\nD00B           60 LOOP:\nD00B 7E        70        LD A,(HL)    ;한 자씩 A로.\nD00C CDA200    80        CALL 000A2H  ;(PRINT A).\nD00F 23        90        INC HL       ;다음 자.\nD010 10F9     100        DJNZ LOOP    ;반복.\nD012 C9       110        RET          ;복귀.\nD013          120 MSG:\nD013 4C4F5645 130        DB 'LOVE IS FOREVER!!'\nD017 20495320\nD01B 464F5245\nD01F 56455221\nD023 21\nD024          140        END",
+            "reason": "Each numbered row introduces a source instruction, directive or label. The four unnumbered address and byte rows after the string directive continue its object-code column. The complete quoted operand already appears on the numbered row."
+          }
+        ]
       },
       "list2": {
         "items": [
@@ -1253,7 +1260,14 @@
           "rows": 21,
           "object_continuations": 4,
           "continuation_pattern": "[0-9A-F]{4} (?:[0-9A-F]{2}){1,4}"
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "D000           10        ORG 0D000H   ;시작번지.\nD000 CD6C00    20        CALL 0006CH  ;(SCREEN 0)\nD003 3E0F      30        LD A,15\nD005 32E9F3    40        LD (0F3E9H),A;흰 문자.\nD008 3E01      50        LD A,1\nD00A 32EAF3    60        LD (0F3EAH),A;검은 바탕.\nD00D 32EBF3    70        LD (0F3EBH),A;검은 테두리.\nD010 CD6200    80        CALL 00062H  ;색 변경.\nD013 CD9F00    90        CALL 0009FH  ;(Q$=INPUT$(1)).\nD016 2123D0   100        LD HL,MSG    ;문자열 주소.\nD019          110 LOOP:\nD019 7E       120        LD A,(HL)    ;한 자씩 A로.\nD01A CDA200   130        CALL 000A2H  ;(PRINT A)\nD01D 23       140        INC HL       ;다음 자.\nD01E FE00     150        CP 0         ;문자열의 끝?\nD020 20F7     160        JR NZ,LOOP   ;아니면 반복.\nD022 C9       170        RET          ;복귀.\nD023          180 MSG:\nD023 4C4F5645 190        DB 'LOVE IS FOREVER!!'\nD027 20495320\nD02B 464F5245\nD02F 56455221\nD033 21\nD034 00       200        DB 0         ;문자열 끝표시.\nD035          210        END",
+            "reason": "Each numbered row introduces a source instruction, directive or label. The four unnumbered address and byte rows after the string directive continue its object-code column. The complete quoted operand already appears on the numbered row."
+          }
+        ]
       },
       "list3": {
         "items": [
@@ -1272,7 +1286,14 @@
           "object_continuations": 4,
           "continuation_pattern": "[0-9A-F]{4} (?:[0-9A-F]{2}){1,4}",
           "keep_blank_rows": true
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "D000           10        ORG 0D000H   ;시작번지.\nD000 CD6C00    20        CALL 0006CH  ;(SCREEN 0)\nD003 3E0F      30        LD A,15\nD005 32E9F3    40        LD (0F3E9H),A;흰 문자.\nD008 3E01      50        LD A,1\nD00A 32EAF3    60        LD (0F3EAH),A;검은 바탕.\nD00D 32EBF3    70        LD (0F3EBH),A;검은 테두리.\nD010 CD6200    80        CALL 00062H  ;색 변경.\nD013           85 INPUT:\nD013 CD9F00    90        CALL 0009FH  ;(Q$=INPUT$(1)).\nD016 FE42      91        CP 'B'       ;B 키에 입력?\nD018 20F9      92        JR NZ,INPUT  ;아니면 대기.\nD01A 2127D0   100        LD HL,MSG    ;문자열 주소.\nD01D          110 LOOP:\nD01D 7E       120        LD A,(HL)    ;한 자씩 A로.\nD01E CDA200   130        CALL 000A2H  ;(PRINT A)\nD021 23       140        INC HL       ;다음 자.\nD022 FE00     150        CP 0         ;문자열의 끝?\nD024 20F7     160        JR NZ,LOOP   ;아니면 반복.\nD026 C9       170        RET          ;복귀.\nD027          180 MSG:\nD027 4C4F5645 190        DB 'LOVE IS FOREVER!!'\nD02B 20495320\nD02F 464F5245\nD033 56455221\nD037 21\nD038 00       200        DB 0         ;문자열 끝표시.\nD039          210        END",
+            "reason": "Each numbered row introduces a source instruction, directive or label. The four unnumbered address and byte rows after the string directive continue its object-code column. The complete quoted operand already appears on the numbered row."
+          }
+        ]
       },
       "list4": {
         "items": [
@@ -1288,7 +1309,14 @@
           "step": 10,
           "rows": 29,
           "keep_blank_rows": true
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "D000           10        ORG 0D000H   ;시작번지.\nD000 CD6C00    20        CALL 0006CH  ;(SCREEN 0)\nD003 3E0F      30        LD A,15\nD005 32E9F3    40        LD (0F3E9H),A;흰 문자.\nD008 3E01      50        LD A,1\nD00A 32EAF3    60        LD (0F3EAH),A;검은 바탕.\nD00D 32EBF3    70        LD (0F3EBH),A;검은 테두리.\nD010 CD6200    80        CALL 00062H  ;색 변경.\nD013           90 INPUT:\nD013 CDB400   100        CALL 000B4H  ;(INPUT).\nD016 23       110        INC HL       ;문자열 처음.\nD017 7E       120        LD A,(HL)    ;문자를 A로.\nD018 FE20     130        CP ' '       ;공백을 처음 입력?\nD01A 20F7     140        JR NZ,INPUT  ;아니면 대기.\nD01C 23       150        INC HL       ;다음 문자.\nD01D 7E       160        LD A,(HL)    ;A로.\nD01E FE21     170        CP '!'       ;'!'인가?\nD020 C229D0   180        JP NZ,LOOP   ;아니면 LOOP로.\nD023 3E07     190        LD A,7       ;(beep-code).\nD025 CDA200   200        CALL 000A2H  ;벨 소리를 냄.\nD028 23       210        INC HL       ;다음 문자.\nD029          220 LOOP:\nD029 7E       230        LD A,(HL)    ;한 자씩 A로.\nD02A CDA200   240        CALL 000A2H  ;(PRINT A).\nD02D 23       250        INC HL       ;다음 자.\nD02E FE00     260        CP 0         ;문자열의 끝.\nD030 20F7     270        JR NZ,LOOP   ;아니면 반복.\nD032 C9       280        RET          ;복귀.\nD033          290        END",
+            "reason": "Each numbered row introduces a source instruction, directive or label."
+          }
+        ]
       }
     },
     "0011": {
