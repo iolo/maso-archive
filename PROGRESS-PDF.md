@@ -9805,3 +9805,10 @@ examples. The GP80M report assigns separate statement numbers to its
 object-byte continuation rows, and the Star Trek disassembly separates
 addressed records with explicit comment rows. The January reader export
 matched the preceding build.
+
+February–December 1985 numbered BASIC pass. Recorded Keep for 12,917
+breaks in 338 additional restored listings and examples across nine
+volumes. Every row of each selected export begins with a strictly
+increasing statement number. February and November had no additional
+listings meeting this criterion. Rebuilt all eleven reader exports and
+verified byte equality against their respective pre-review builds.

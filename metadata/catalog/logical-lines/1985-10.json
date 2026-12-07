@@ -4626,7 +4626,8 @@
             "replacement": "456 HOME : VTAB 12: HTAB 10: FLASH: PRINT \"NOW SORTING!\": NORMAL\n457 NA$ = NE$ + STR$ (II)",
             "reason": "The native index places these numbered statements consecutively. Omit the intervening empty transcript row."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 17 breaks between restored numbered BASIC lines. Every row starts with a statement number, increasing from 6 through 620."
       },
       "listing3": {
         "blocks": [

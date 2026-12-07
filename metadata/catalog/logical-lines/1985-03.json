@@ -1653,7 +1653,8 @@
           "inverse-sub-code-b"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 41 breaks between restored numbered BASIC lines. Every row starts with a statement number, increasing from 1000 through 1410."
       },
       "product-code": {
         "blocks": [
@@ -3312,7 +3313,8 @@
           "listing1-b"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 53 breaks between restored numbered BASIC lines. Every row starts with a statement number, increasing from 5 through 1090."
       },
       "listing2": {
         "blocks": [
@@ -3329,7 +3331,8 @@
             "match": "580 LOCATE 10 * T(G) - N / 2 - 3, 10 - P(T(G),\n0)",
             "replacement": "580 LOCATE 10 * T(G) - N / 2 - 3, 10 - P(T(G),0)"
           }
-        ]
+        ],
+        "boundary_review": "Keep all 50 breaks between restored numbered BASIC lines. Every row starts with a statement number, increasing from 5 through 1090."
       }
     },
     "0037": {
