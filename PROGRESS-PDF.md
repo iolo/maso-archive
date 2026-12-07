@@ -9900,3 +9900,10 @@ quote of ASC statement 496 and the menu suffix of statement 498.
 The page 152 scan block and adjacent object rows establish both split
 points. The last title byte is A4, and FILE is followed by A0 before
 the dash run. Verified the February reader changed only at these joins.
+
+February 1985 articles 0003, 0007, 0045, 0048, 0050 and 0055.
+Verified 578 Keep boundaries in six examples. The SIGANPEO title uses
+seven comment rows numbered zero. Its later line 130 after 170 starts
+a separate LABEL statement. The small marks beside 1530 and 2560 in
+two other BASIC listings leave the statement starts clear. The February
+reader export matched its preceding build.

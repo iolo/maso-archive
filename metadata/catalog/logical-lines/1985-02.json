@@ -606,7 +606,8 @@
           "list5b"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all twelve breaks. The printed numbers advance by ten from 1500 through 1620, including 1530 with its raised mark."
       },
       "list6": {
         "blocks": [
@@ -846,7 +847,8 @@
           "list1-txad12"
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 68 breaks. Equates and instructions start separate rows. Each heading row for the ADC 0808 section begins with a comment marker, and the transfer routines give each register save and restore its own instruction."
       },
       "list2-basic": {
         "blocks": [
@@ -2018,7 +2020,8 @@
           "menu140"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all four breaks. Each of the five actions has a leader followed by its own selection number."
       },
       "list1": {
         "blocks": [
@@ -2515,7 +2518,8 @@
             "match": "4680 PLAY \"V13O4L3DEDF10L4F6E10\", \"V12O3L3FEF6\n1OL4GAF10\"",
             "replacement": "4680 PLAY \"V13O4L3DEDF10L4F6E10\", \"V12O3L3FEF61OL4GAF10\""
           }
-        ]
+        ],
+        "boundary_review": "Keep all 376 breaks. The statement numbers increase from 1000 to 4760. The low mark following 2560 precedes the GOSUB statement on that row."
       }
     },
     "0053": {
@@ -2950,7 +2954,8 @@
         ],
         "format": "asm",
         "joins": [],
-        "block_rows": true
+        "block_rows": true,
+        "boundary_review": "Keep all eight breaks. Separate loads and increments write the patch bytes. Two CALL instructions and the final JMP each occupy a row."
       },
       "dim-command": {
         "blocks": [
@@ -5219,7 +5224,8 @@
             "match": "1048 DATA48,BCH,도,2,222324252627\n28",
             "replacement": "1048 DATA48,BCH,도,2,22232425262728"
           }
-        ]
+        ],
+        "boundary_review": "Keep all 110 breaks. Seven separately marked comment rows numbered zero form the title and credits. The later row numbered 130 after 170 starts a new LABEL statement. Preserve the printed numbering."
       },
       "run-loader": {
         "block": "input-prose",
