@@ -924,6 +924,751 @@
         "joins": []
       }
     },
+    "0008": {
+      "p179-screen1": {
+        "blocks": [
+          "p179-screen1"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p179-screen2": {
+        "blocks": [
+          "p179-screen2"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p180-screen3": {
+        "blocks": [
+          "p180-screen3"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p180-screen4": {
+        "blocks": [
+          "p180-screen4"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p180-screen5": {
+        "blocks": [
+          "p180-screen5"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p180-screen6": {
+        "blocks": [
+          "p180-screen6"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p181-screen7": {
+        "blocks": [
+          "p181-screen7"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p181-screen8": {
+        "blocks": [
+          "p181-screen8"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p181-screen9": {
+        "blocks": [
+          "p181-screen9"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p183-direct-command-example": {
+        "blocks": [
+          "p183-direct-command-example"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "listing-1": {
+        "blocks": [
+          "p185-list1"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "80 IF GUESS = NUMBER THEN PRINT \"YOU WIN!\":PRINT\n\"YOU GUESSED THE ANSWER OF \";NUMBER;\" IN \";",
+            "replacement": "80 IF GUESS = NUMBER THEN PRINT \"YOU WIN!\":PRINT \"YOU GUESSED THE ANSWER OF \";NUMBER;\" IN \";"
+          },
+          {
+            "match": "80 IF GUESS = NUMBER THEN PRINT \"YOU WIN!\":PRINT \"YOU GUESSED THE ANSWER OF \";NUMBER;\" IN \";\nCOUNT;\" TRIES. \":COUNT = 7:VINFLAG = 1",
+            "replacement": "80 IF GUESS = NUMBER THEN PRINT \"YOU WIN!\":PRINT \"YOU GUESSED THE ANSWER OF \";NUMBER;\" IN \"; COUNT;\" TRIES. \":COUNT = 7:VINFLAG = 1"
+          },
+          {
+            "match": "120 IF NOT VINFLAG THEN PRINT \"YOU'VE RUN OUT OF\nGUESSES.\": PRINT \"THE ANSWER WAS \";NUMBER",
+            "replacement": "120 IF NOT VINFLAG THEN PRINT \"YOU'VE RUN OUT OF GUESSES.\": PRINT \"THE ANSWER WAS \";NUMBER"
+          },
+          {
+            "match": "140 IF LEFT$ (ANSWER$,1) = \"Y\" THEN VINFLAG = 0:\nGOTO 20",
+            "replacement": "140 IF LEFT$ (ANSWER$,1) = \"Y\" THEN VINFLAG = 0: GOTO 20"
+          }
+        ]
+      },
+      "listing-2": {
+        "blocks": [
+          "p185-list2-intro",
+          "p185-list2-body"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "listing-3": {
+        "blocks": [
+          "p186-list3"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "listing-4": {
+        "blocks": [
+          "p186-list4",
+          "p187-list4-a",
+          "p187-list4-b",
+          "p188-list4-a",
+          "p188-list4-b",
+          "p189-list4-a",
+          "p189-list4-b",
+          "p190-list4-tail"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "5 REM ! INTEGER J,PO,SH,X,Y,IS,KB,CT,DT,D,S,ER\nC,EN,N",
+            "replacement": "5 REM ! INTEGER J,PO,SH,X,Y,IS,KB,CT,DT,D,S,ERC,EN,N"
+          },
+          {
+            "match": "24 PRINT : PRINT CHR$ (4)\"NOMONC,I,O\": SPEED=\n255: NORMAL : POKE 32,0: POKE 33,40: POKE 34",
+            "replacement": "24 PRINT : PRINT CHR$ (4)\"NOMONC,I,O\": SPEED= 255: NORMAL : POKE 32,0: POKE 33,40: POKE 34"
+          },
+          {
+            "match": "24 PRINT : PRINT CHR$ (4)\"NOMONC,I,O\": SPEED= 255: NORMAL : POKE 32,0: POKE 33,40: POKE 34\n,0: POKE 35,24: TEXT",
+            "replacement": "24 PRINT : PRINT CHR$ (4)\"NOMONC,I,O\": SPEED= 255: NORMAL : POKE 32,0: POKE 33,40: POKE 34,0: POKE 35,24: TEXT"
+          },
+          {
+            "match": "33 HOME : CLEAR : DATA 1,43380,2,43402,3,43402\n,4,43413 : DATA 5,43428,6,43439,7,43453,8,4",
+            "replacement": "33 HOME : CLEAR : DATA 1,43380,2,43402,3,43402,4,43413 : DATA 5,43428,6,43439,7,43453,8,4"
+          },
+          {
+            "match": "33 HOME : CLEAR : DATA 1,43380,2,43402,3,43402,4,43413 : DATA 5,43428,6,43439,7,43453,8,4\n3468 : DATA 9,43477,10,43486,11,43497,12,43",
+            "replacement": "33 HOME : CLEAR : DATA 1,43380,2,43402,3,43402,4,43413 : DATA 5,43428,6,43439,7,43453,8,43468 : DATA 9,43477,10,43486,11,43497,12,43"
+          },
+          {
+            "match": "33 HOME : CLEAR : DATA 1,43380,2,43402,3,43402,4,43413 : DATA 5,43428,6,43439,7,43453,8,43468 : DATA 9,43477,10,43486,11,43497,12,43\n509 : DATA 13,43529,14,43547,15,43564",
+            "replacement": "33 HOME : CLEAR : DATA 1,43380,2,43402,3,43402,4,43413 : DATA 5,43428,6,43439,7,43453,8,43468 : DATA 9,43477,10,43486,11,43497,12,43509 : DATA 13,43529,14,43547,15,43564"
+          },
+          {
+            "match": "33 HOME : CLEAR : DATA 1,43380,2,43402,3,43402,4,43413 : DATA 5,43428,6,43439,7,43453,8,43468 : DATA 9,43477,10,43486,11,43497,12,43509 : DATA 13,43529,14,43547,15,43564\n: DATA 0,53856,16,53872,22,53878,42,53898 :",
+            "replacement": "33 HOME : CLEAR : DATA 1,43380,2,43402,3,43402,4,43413 : DATA 5,43428,6,43439,7,43453,8,43468 : DATA 9,43477,10,43486,11,43497,12,43509 : DATA 13,43529,14,43547,15,43564: DATA 0,53856,16,53872,22,53878,42,53898 :"
+          },
+          {
+            "match": "33 HOME : CLEAR : DATA 1,43380,2,43402,3,43402,4,43413 : DATA 5,43428,6,43439,7,43453,8,43468 : DATA 9,43477,10,43486,11,43497,12,43509 : DATA 13,43529,14,43547,15,43564: DATA 0,53856,16,53872,22,53878,42,53898 :\nDATA 53,53909,69,53925,77,53933,90,53946",
+            "replacement": "33 HOME : CLEAR : DATA 1,43380,2,43402,3,43402,4,43413 : DATA 5,43428,6,43439,7,43453,8,43468 : DATA 9,43477,10,43486,11,43497,12,43509 : DATA 13,43529,14,43547,15,43564: DATA 0,53856,16,53872,22,53878,42,53898 : DATA 53,53909,69,53925,77,53933,90,53946"
+          },
+          {
+            "match": "54 DATA 107,53963,120,53976,133,53989 : DATA\n149,54005,163,54019,176,54032 : DATA 191",
+            "replacement": "54 DATA 107,53963,120,53976,133,53989 : DATA 149,54005,163,54019,176,54032 : DATA 191"
+          },
+          {
+            "match": "54 DATA 107,53963,120,53976,133,53989 : DATA 149,54005,163,54019,176,54032 : DATA 191\n,54047,210,54066,224,54080 : DIM EC(32,2):",
+            "replacement": "54 DATA 107,53963,120,53976,133,53989 : DATA 149,54005,163,54019,176,54032 : DATA 191 ,54047,210,54066,224,54080 : DIM EC(32,2):"
+          },
+          {
+            "match": "54 DATA 107,53963,120,53976,133,53989 : DATA 149,54005,163,54019,176,54032 : DATA 191 ,54047,210,54066,224,54080 : DIM EC(32,2):\nFOR I = 1 TO 32: FOR J = 1 TO 2: READ EC(I,",
+            "replacement": "54 DATA 107,53963,120,53976,133,53989 : DATA 149,54005,163,54019,176,54032 : DATA 191 ,54047,210,54066,224,54080 : DIM EC(32,2):FOR I = 1 TO 32: FOR J = 1 TO 2: READ EC(I,"
+          },
+          {
+            "match": "54 DATA 107,53963,120,53976,133,53989 : DATA 149,54005,163,54019,176,54032 : DATA 191 ,54047,210,54066,224,54080 : DIM EC(32,2):FOR I = 1 TO 32: FOR J = 1 TO 2: READ EC(I,\nJ): NEXT J",
+            "replacement": "54 DATA 107,53963,120,53976,133,53989 : DATA 149,54005,163,54019,176,54032 : DATA 191 ,54047,210,54066,224,54080 : DIM EC(32,2):FOR I = 1 TO 32: FOR J = 1 TO 2: READ EC(I,J): NEXT J"
+          },
+          {
+            "match": "64 NEXT I:RM = 39:ED = 38:DC = 64:CR = 13:ZR$ =\n\"0\":C$ = CHR$ (0):BP$ = CHR$ (7)",
+            "replacement": "64 NEXT I:RM = 39:ED = 38:DC = 64:CR = 13:ZR$ = \"0\":C$ = CHR$ (0):BP$ = CHR$ (7)"
+          },
+          {
+            "match": "78 SP$ = CHR$ (32):CM$ = CHR$ (33):QM$ = CHR$\n(34):LB$ = CHR$ (42):RC$ = \"NEW\":GS = 250:L",
+            "replacement": "78 SP$ = CHR$ (32):CM$ = CHR$ (33):QM$ = CHR$(34):LB$ = CHR$ (42):RC$ = \"NEW\":GS = 250:L"
+          },
+          {
+            "match": "78 SP$ = CHR$ (32):CM$ = CHR$ (33):QM$ = CHR$(34):LB$ = CHR$ (42):RC$ = \"NEW\":GS = 250:L\nS = 200: DIM GO(250,2)",
+            "replacement": "78 SP$ = CHR$ (32):CM$ = CHR$ (33):QM$ = CHR$(34):LB$ = CHR$ (42):RC$ = \"NEW\":GS = 250:LS = 200: DIM GO(250,2)"
+          },
+          {
+            "match": "89 DIM LA$(200,2):NES = 26: DIM NE$(26,2):D$ =\nCHR$ (13) + CHR$ (4):OP$ = \"OPEN \":RE$ = \"",
+            "replacement": "89 DIM LA$(200,2):NES = 26: DIM NE$(26,2):D$ = CHR$ (13) + CHR$ (4):OP$ = \"OPEN \":RE$ = \""
+          },
+          {
+            "match": "89 DIM LA$(200,2):NES = 26: DIM NE$(26,2):D$ = CHR$ (13) + CHR$ (4):OP$ = \"OPEN \":RE$ = \"\nREAD \":WR$ = \"WRITE \":CL$ = \"CLOSE \":DL$ = \"",
+            "replacement": "89 DIM LA$(200,2):NES = 26: DIM NE$(26,2):D$ = CHR$ (13) + CHR$ (4):OP$ = \"OPEN \":RE$ = \"READ \":WR$ = \"WRITE \":CL$ = \"CLOSE \":DL$ = \""
+          },
+          {
+            "match": "89 DIM LA$(200,2):NES = 26: DIM NE$(26,2):D$ = CHR$ (13) + CHR$ (4):OP$ = \"OPEN \":RE$ = \"READ \":WR$ = \"WRITE \":CL$ = \"CLOSE \":DL$ = \"\nDELETE \":AP$ = \"APPEND \":LF$ = \"LABEL.MW\"",
+            "replacement": "89 DIM LA$(200,2):NES = 26: DIM NE$(26,2):D$ = CHR$ (13) + CHR$ (4):OP$ = \"OPEN \":RE$ = \"READ \":WR$ = \"WRITE \":CL$ = \"CLOSE \":DL$ = \"DELETE \":AP$ = \"APPEND \":LF$ = \"LABEL.MW\""
+          },
+          {
+            "match": "172 T1$ = \"LINE1.MW\":T2$ = \"LINE2.MW\":X = 6:Y =\n1: GOSUB 688:IS = 1:LINE$ = \"# AUTO LINE-NO",
+            "replacement": "172 T1$ = \"LINE1.MW\":T2$ = \"LINE2.MW\":X = 6:Y = 1: GOSUB 688:IS = 1:LINE$ = \"# AUTO LINE-NO"
+          },
+          {
+            "match": "172 T1$ = \"LINE1.MW\":T2$ = \"LINE2.MW\":X = 6:Y = 1: GOSUB 688:IS = 1:LINE$ = \"# AUTO LINE-NO\nGEN. (VER.III) #\": GOSUB 698:X = 21:Y = 3: GOSUB",
+            "replacement": "172 T1$ = \"LINE1.MW\":T2$ = \"LINE2.MW\":X = 6:Y = 1: GOSUB 688:IS = 1:LINE$ = \"# AUTO LINE-NO GEN. (VER.III) #\": GOSUB 698:X = 21:Y = 3: GOSUB"
+          },
+          {
+            "match": "172 T1$ = \"LINE1.MW\":T2$ = \"LINE2.MW\":X = 6:Y = 1: GOSUB 688:IS = 1:LINE$ = \"# AUTO LINE-NO GEN. (VER.III) #\": GOSUB 698:X = 21:Y = 3: GOSUB\n688:IS = 0:LINE$ = \"BY KS PARK (8509)\": GOSUB",
+            "replacement": "172 T1$ = \"LINE1.MW\":T2$ = \"LINE2.MW\":X = 6:Y = 1: GOSUB 688:IS = 1:LINE$ = \"# AUTO LINE-NO GEN. (VER.III) #\": GOSUB 698:X = 21:Y = 3: GOSUB 688:IS = 0:LINE$ = \"BY KS PARK (8509)\": GOSUB"
+          },
+          {
+            "match": "172 T1$ = \"LINE1.MW\":T2$ = \"LINE2.MW\":X = 6:Y = 1: GOSUB 688:IS = 1:LINE$ = \"# AUTO LINE-NO GEN. (VER.III) #\": GOSUB 698:X = 21:Y = 3: GOSUB 688:IS = 0:LINE$ = \"BY KS PARK (8509)\": GOSUB\n698:T = 28",
+            "replacement": "172 T1$ = \"LINE1.MW\":T2$ = \"LINE2.MW\":X = 6:Y = 1: GOSUB 688:IS = 1:LINE$ = \"# AUTO LINE-NO GEN. (VER.III) #\": GOSUB 698:X = 21:Y = 3: GOSUB 688:IS = 0:LINE$ = \"BY KS PARK (8509)\": GOSUB 698:T = 28"
+          },
+          {
+            "match": "190 F$ = \"⟦printed space run⟧\": POKE 34,4: HOME :X = 1\n:Y = 5: GOSUB 688: INPUT \"1) Key in label wi",
+            "replacement": "190 F$ = \"⟦printed space run⟧\": POKE 34,4: HOME :X = 1:Y = 5: GOSUB 688: INPUT \"1) Key in label wi"
+          },
+          {
+            "match": "190 F$ = \"⟦printed space run⟧\": POKE 34,4: HOME :X = 1:Y = 5: GOSUB 688: INPUT \"1) Key in label wi\ndth[7] ? \";WD$: IF NOT (WD$ = \"\") THEN 200",
+            "replacement": "190 F$ = \"⟦printed space run⟧\": POKE 34,4: HOME :X = 1:Y = 5: GOSUB 688: INPUT \"1) Key in label width[7] ? \";WD$: IF NOT (WD$ = \"\") THEN 200"
+          },
+          {
+            "match": "203 X = T: GOSUB 688: PRINT F$: GOSUB 688: PRINT\nWD:X = 1:Y = Y + 1: GOSUB 688: CALL - 868: INPUT",
+            "replacement": "203 X = T: GOSUB 688: PRINT F$: GOSUB 688: PRINT WD:X = 1:Y = Y + 1: GOSUB 688: CALL - 868: INPUT"
+          },
+          {
+            "match": "203 X = T: GOSUB 688: PRINT F$: GOSUB 688: PRINT WD:X = 1:Y = Y + 1: GOSUB 688: CALL - 868: INPUT\n\"2) starting line no.[5] ? \";FR$: IF NOT (",
+            "replacement": "203 X = T: GOSUB 688: PRINT F$: GOSUB 688: PRINT WD:X = 1:Y = Y + 1: GOSUB 688: CALL - 868: INPUT \"2) starting line no.[5] ? \";FR$: IF NOT ("
+          },
+          {
+            "match": "203 X = T: GOSUB 688: PRINT F$: GOSUB 688: PRINT WD:X = 1:Y = Y + 1: GOSUB 688: CALL - 868: INPUT \"2) starting line no.[5] ? \";FR$: IF NOT (\nFR$ = \"\") THEN 212",
+            "replacement": "203 X = T: GOSUB 688: PRINT F$: GOSUB 688: PRINT WD:X = 1:Y = Y + 1: GOSUB 688: CALL - 868: INPUT \"2) starting line no.[5] ? \";FR$: IF NOT ( FR$ = \"\") THEN 212"
+          },
+          {
+            "match": "212 FR = VAL (FR$): IF 0 = > FR OR FR = > 655\n35 THEN FR = 1",
+            "replacement": "212 FR = VAL (FR$): IF 0 = > FR OR FR = > 65535 THEN FR = 1"
+          },
+          {
+            "match": "215 X = T: GOSUB 688: PRINT F$: GOSUB 688: PRINT\nFR:X = 1:Y = Y + 1: GOSUB 688: CALL - 868: INPUT",
+            "replacement": "215 X = T: GOSUB 688: PRINT F$: GOSUB 688: PRINT FR:X = 1:Y = Y + 1: GOSUB 688: CALL - 868: INPUT"
+          },
+          {
+            "match": "215 X = T: GOSUB 688: PRINT F$: GOSUB 688: PRINT FR:X = 1:Y = Y + 1: GOSUB 688: CALL - 868: INPUT\n\"3) and line no. step[5] ? \";NO$: IF NOT (",
+            "replacement": "215 X = T: GOSUB 688: PRINT F$: GOSUB 688: PRINT FR:X = 1:Y = Y + 1: GOSUB 688: CALL - 868: INPUT \"3) and line no. step[5] ? \";NO$: IF NOT ("
+          },
+          {
+            "match": "215 X = T: GOSUB 688: PRINT F$: GOSUB 688: PRINT FR:X = 1:Y = Y + 1: GOSUB 688: CALL - 868: INPUT \"3) and line no. step[5] ? \";NO$: IF NOT (\nNO$ = \"\") THEN 224",
+            "replacement": "215 X = T: GOSUB 688: PRINT F$: GOSUB 688: PRINT FR:X = 1:Y = Y + 1: GOSUB 688: CALL - 868: INPUT \"3) and line no. step[5] ? \";NO$: IF NOT ( NO$ = \"\") THEN 224"
+          },
+          {
+            "match": "224 NO = VAL (NO$): IF 0 = > NO OR NO = > 655\n35 THEN NO = 1",
+            "replacement": "224 NO = VAL (NO$): IF 0 = > NO OR NO = > 65535 THEN NO = 1"
+          },
+          {
+            "match": "227 X = T: GOSUB 688: PRINT F$: GOSUB 688: PRINT\nNO",
+            "replacement": "227 X = T: GOSUB 688: PRINT F$: GOSUB 688: PRINT NO"
+          },
+          {
+            "match": "232 POKE 34,8: HOME :CT = 70: GOSUB 725:X = 1:Y\n= 9: GOSUB 688: INPUT \"4) then, from which",
+            "replacement": "232 POKE 34,8: HOME :CT = 70: GOSUB 725:X = 1:Y= 9: GOSUB 688: INPUT \"4) then, from which"
+          },
+          {
+            "match": "232 POKE 34,8: HOME :CT = 70: GOSUB 725:X = 1:Y= 9: GOSUB 688: INPUT \"4) then, from which\nfile ? \";F$: GOSUB 725:X = 1:Y = 10: GOSUB 6",
+            "replacement": "232 POKE 34,8: HOME :CT = 70: GOSUB 725:X = 1:Y= 9: GOSUB 688: INPUT \"4) then, from which file ? \";F$: GOSUB 725:X = 1:Y = 10: GOSUB 6"
+          },
+          {
+            "match": "232 POKE 34,8: HOME :CT = 70: GOSUB 725:X = 1:Y= 9: GOSUB 688: INPUT \"4) then, from which file ? \";F$: GOSUB 725:X = 1:Y = 10: GOSUB 6\n88: CALL - 868: INPUT \"5, to.which file-",
+            "replacement": "232 POKE 34,8: HOME :CT = 70: GOSUB 725:X = 1:Y= 9: GOSUB 688: INPUT \"4) then, from which file ? \";F$: GOSUB 725:X = 1:Y = 10: GOSUB 688: CALL - 868: INPUT \"5, to.which file-"
+          },
+          {
+            "match": "232 POKE 34,8: HOME :CT = 70: GOSUB 725:X = 1:Y= 9: GOSUB 688: INPUT \"4) then, from which file ? \";F$: GOSUB 725:X = 1:Y = 10: GOSUB 688: CALL - 868: INPUT \"5, to.which file-\nname ? \";B$: IF (F$ = B$). THEN B$ = B$ + \".B",
+            "replacement": "232 POKE 34,8: HOME :CT = 70: GOSUB 725:X = 1:Y= 9: GOSUB 688: INPUT \"4) then, from which file ? \";F$: GOSUB 725:X = 1:Y = 10: GOSUB 688: CALL - 868: INPUT \"5, to.which file-name ? \";B$: IF (F$ = B$). THEN B$ = B$ + \".B"
+          },
+          {
+            "match": "232 POKE 34,8: HOME :CT = 70: GOSUB 725:X = 1:Y= 9: GOSUB 688: INPUT \"4) then, from which file ? \";F$: GOSUB 725:X = 1:Y = 10: GOSUB 688: CALL - 868: INPUT \"5, to.which file-name ? \";B$: IF (F$ = B$). THEN B$ = B$ + \".B\nAS\"",
+            "replacement": "232 POKE 34,8: HOME :CT = 70: GOSUB 725:X = 1:Y= 9: GOSUB 688: INPUT \"4) then, from which file ? \";F$: GOSUB 725:X = 1:Y = 10: GOSUB 688: CALL - 868: INPUT \"5, to.which file-name ? \";B$: IF (F$ = B$). THEN B$ = B$ + \".BAS\""
+          },
+          {
+            "match": "241 BF$ = B$ + \".MW\": IF F$ = BF$ THEN BF$ = B$ +\n\"(TXT).MW\"",
+            "replacement": "241 BF$ = B$ + \".MW\": IF F$ = BF$ THEN BF$ = B$ +\"(TXT).MW\""
+          },
+          {
+            "match": "243 POKE 34,12:X = 1:Y = 15: GOSUB 688: PRINT \"\nThank you !\":CT = 150: GOSUB 725:CT = 100: PRINT",
+            "replacement": "243 POKE 34,12:X = 1:Y = 15: GOSUB 688: PRINT \"Thank you !\":CT = 150: GOSUB 725:CT = 100: PRINT"
+          },
+          {
+            "match": "243 POKE 34,12:X = 1:Y = 15: GOSUB 688: PRINT \"Thank you !\":CT = 150: GOSUB 725:CT = 100: PRINT\n\" Now, insert the data diskette\": PRINT \"",
+            "replacement": "243 POKE 34,12:X = 1:Y = 15: GOSUB 688: PRINT \"Thank you !\":CT = 150: GOSUB 725:CT = 100: PRINT\" Now, insert the data diskette\": PRINT \""
+          },
+          {
+            "match": "243 POKE 34,12:X = 1:Y = 15: GOSUB 688: PRINT \"Thank you !\":CT = 150: GOSUB 725:CT = 100: PRINT\" Now, insert the data diskette\": PRINT \"\nand please hit [RETURN] only !\";: INPUT \"\"",
+            "replacement": "243 POKE 34,12:X = 1:Y = 15: GOSUB 688: PRINT \"Thank you !\":CT = 150: GOSUB 725:CT = 100: PRINT\" Now, insert the data diskette\": PRINT \"and please hit [RETURN] only !\";: INPUT \"\""
+          },
+          {
+            "match": "243 POKE 34,12:X = 1:Y = 15: GOSUB 688: PRINT \"Thank you !\":CT = 150: GOSUB 725:CT = 100: PRINT\" Now, insert the data diskette\": PRINT \"and please hit [RETURN] only !\";: INPUT \"\"\n;C$:DE$ = LF$: GOSUB 678: PRINT D$OP$F$",
+            "replacement": "243 POKE 34,12:X = 1:Y = 15: GOSUB 688: PRINT \"Thank you !\":CT = 150: GOSUB 725:CT = 100: PRINT\" Now, insert the data diskette\": PRINT \"and please hit [RETURN] only !\";: INPUT \"\";C$:DE$ = LF$: GOSUB 678: PRINT D$OP$F$"
+          },
+          {
+            "match": "257 DE$ = T1$: GOSUB 678: PRINT D$OP$T1$: PRINT\n\"O.K. Sir! Now processing !\": PRINT : PRINT",
+            "replacement": "257 DE$ = T1$: GOSUB 678: PRINT D$OP$T1$: PRINT \"O.K. Sir! Now processing !\": PRINT : PRINT"
+          },
+          {
+            "match": "257 DE$ = T1$: GOSUB 678: PRINT D$OP$T1$: PRINT \"O.K. Sir! Now processing !\": PRINT : PRINT\n\" Please, wait some minutes.\": PRINT : PRINT",
+            "replacement": "257 DE$ = T1$: GOSUB 678: PRINT D$OP$T1$: PRINT \"O.K. Sir! Now processing !\": PRINT : PRINT \" Please, wait some minutes.\": PRINT : PRINT"
+          },
+          {
+            "match": "257 DE$ = T1$: GOSUB 678: PRINT D$OP$T1$: PRINT \"O.K. Sir! Now processing !\": PRINT : PRINT \" Please, wait some minutes.\": PRINT : PRINT\nD$WR$T1$: PRINT RC$;",
+            "replacement": "257 DE$ = T1$: GOSUB 678: PRINT D$OP$T1$: PRINT \"O.K. Sir! Now processing !\": PRINT : PRINT \" Please, wait some minutes.\": PRINT : PRINT D$WR$T1$: PRINT RC$;"
+          },
+          {
+            "match": "269 C = CR:LN = FR: FOR I = 0 TO 1 STEP 0:RC$ =\n\"\"",
+            "replacement": "269 C = CR:LN = FR: FOR I = 0 TO 1 STEP 0:RC$ = \"\""
+          },
+          {
+            "match": "277 GET C$:C = ASC (C$): IF NOT ( LEN (RC$) =\n0) THEN 289",
+            "replacement": "277 GET C$:C = ASC (C$): IF NOT ( LEN (RC$) = 0) THEN 289"
+          },
+          {
+            "match": "290 LN$ = STR$ (LN):BL$ = SP$:C$ = LEFT$ (RC$,\n1): IF NOT (LN$ = ZR$) THEN 297",
+            "replacement": "290 LN$ = STR$ (LN):BL$ = SP$:C$ = LEFT$ (RC$,1): IF NOT (LN$ = ZR$) THEN 297"
+          },
+          {
+            "match": "300 M1$ = \"Label' stack is overflow\":M2$ = \"Curr\nent stack.is \" + STR$ (LS) + \"(E/A).\": GOTO",
+            "replacement": "300 M1$ = \"Label' stack is overflow\":M2$ = \"Current stack.is \" + STR$ (LS) + \"(E/A).\": GOTO"
+          },
+          {
+            "match": "300 M1$ = \"Label' stack is overflow\":M2$ = \"Current stack.is \" + STR$ (LS) + \"(E/A).\": GOTO\n746",
+            "replacement": "300 M1$ = \"Label' stack is overflow\":M2$ = \"Current stack.is \" + STR$ (LS) + \"(E/A).\": GOTO 746"
+          },
+          {
+            "match": "307 M1$ = \"Label width not correct\":M2$ = \"Curre\nnt width is \" + STR$ (WW): GOTO 746",
+            "replacement": "307 M1$ = \"Label width not correct\":M2$ = \"Current width is \" + STR$ (WW): GOTO 746"
+          },
+          {
+            "match": "312 L = L + 1:LA$(L,1) = LEFT$ (RC$,WD):LA$(L,2\n) = STR$ (LN + NO):C$ = \":\": IF LEFT$ (RC$",
+            "replacement": "312 L = L + 1:LA$(L,1) = LEFT$ (RC$,WD):LA$(L,2) = STR$ (LN + NO):C$ = \":\": IF LEFT$ (RC$"
+          },
+          {
+            "match": "312 L = L + 1:LA$(L,1) = LEFT$ (RC$,WD):LA$(L,2) = STR$ (LN + NO):C$ = \":\": IF LEFT$ (RC$\n,4) < > \"*000\" THEN C$ = \"REM \" + RC$",
+            "replacement": "312 L = L + 1:LA$(L,1) = LEFT$ (RC$,WD):LA$(L,2) = STR$ (LN + NO):C$ = \":\": IF LEFT$ (RC$,4) < > \"*000\" THEN C$ = \"REM \" + RC$"
+          },
+          {
+            "match": "322 RR$ = RC$:RC$ = \"\":RC$ = LEFT$ (RR$,GO(0,2)\n):GO(0,1) = 0::",
+            "replacement": "322 RR$ = RC$:RC$ = \"\":RC$ = LEFT$ (RR$,GO(0,2)):GO(0,1) = 0::"
+          },
+          {
+            "match": "327 RC$ = LN$ + BL$ + RC$: PRINT D$WR$T1$: PRINT\nRC$;: GOTO 422",
+            "replacement": "327 RC$ = LN$ + BL$ + RC$: PRINT D$WR$T1$: PRINT RC$;: GOTO 422"
+          },
+          {
+            "match": "346 M1$ = \"Branching stack is overflow\":M2$ = \"C\nurrent stack is \" + STR$ (GS) + \"(E/A).\": GOTO",
+            "replacement": "346 M1$ = \"Branching stack is overflow\":M2$ = \"Current stack is \" + STR$ (GS) + \"(E/A).\": GOTO"
+          },
+          {
+            "match": "346 M1$ = \"Branching stack is overflow\":M2$ = \"Current stack is \" + STR$ (GS) + \"(E/A).\": GOTO\n746",
+            "replacement": "346 M1$ = \"Branching stack is overflow\":M2$ = \"Current stack is \" + STR$ (GS) + \"(E/A).\": GOTO 746"
+          },
+          {
+            "match": "351 LN$ = STR$ (LN):LI$ = LN$:LI = LEN (LI$):L\nA$(0,1) = RIGHT$ (RC$,6):LA$(0,2) = RIGHT$",
+            "replacement": "351 LN$ = STR$ (LN):LI$ = LN$:LI = LEN (LI$):LA$(0,1) = RIGHT$ (RC$,6):LA$(0,2) = RIGHT$"
+          },
+          {
+            "match": "351 LN$ = STR$ (LN):LI$ = LN$:LI = LEN (LI$):LA$(0,1) = RIGHT$ (RC$,6):LA$(0,2) = RIGHT$\n(RC$,5): IF NOT ( RIGHT$ (RC$,1) < > SP$) THEN",
+            "replacement": "351 LN$ = STR$ (LN):LI$ = LN$:LI = LEN (LI$):LA$(0,1) = RIGHT$ (RC$,6):LA$(0,2) = RIGHT$(RC$,5): IF NOT ( RIGHT$ (RC$,1) < > SP$) THEN"
+          },
+          {
+            "match": "351 LN$ = STR$ (LN):LI$ = LN$:LI = LEN (LI$):LA$(0,1) = RIGHT$ (RC$,6):LA$(0,2) = RIGHT$(RC$,5): IF NOT ( RIGHT$ (RC$,1) < > SP$) THEN\n408",
+            "replacement": "351 LN$ = STR$ (LN):LI$ = LN$:LI = LEN (LI$):LA$(0,1) = RIGHT$ (RC$,6):LA$(0,2) = RIGHT$(RC$,5): IF NOT ( RIGHT$ (RC$,1) < > SP$) THEN 408"
+          },
+          {
+            "match": "356 WD$ = LA$(0,2):FR$ = RIGHT$ (WD$,4):NO$ = RIGHT$\n(FR$,2): IF NOT (NO$ = \"IF\" OR FR$ = \"THEN\"",
+            "replacement": "356 WD$ = LA$(0,2):FR$ = RIGHT$ (WD$,4):NO$ = RIGHT$(FR$,2): IF NOT (NO$ = \"IF\" OR FR$ = \"THEN\""
+          },
+          {
+            "match": "356 WD$ = LA$(0,2):FR$ = RIGHT$ (WD$,4):NO$ = RIGHT$(FR$,2): IF NOT (NO$ = \"IF\" OR FR$ = \"THEN\"\nOR FR$ = \"ELSE\") THEN 407",
+            "replacement": "356 WD$ = LA$(0,2):FR$ = RIGHT$ (WD$,4):NO$ = RIGHT$(FR$,2): IF NOT (NO$ = \"IF\" OR FR$ = \"THEN\" OR FR$ = \"ELSE\") THEN 407"
+          },
+          {
+            "match": "361 M1$ = \"If-then nesting overflow\":M2$ = \"Curr\nent stack is \" + STR$ (NES): GOTO 746",
+            "replacement": "361 M1$ = \"If-then nesting overflow\":M2$ = \"Current stack is \" + STR$ (NES): GOTO 746"
+          },
+          {
+            "match": "366 C$ = \"\":RR$ = RC$: FOR J = 1 TO WD - LI - 1:\nLI$ = \"0\" + LI$: NEXT J:LI$ = \"*\" + LI$: IF",
+            "replacement": "366 C$ = \"\":RR$ = RC$: FOR J = 1 TO WD - LI - 1:LI$ = \"0\" + LI$: NEXT J:LI$ = \"*\" + LI$: IF"
+          },
+          {
+            "match": "366 C$ = \"\":RR$ = RC$: FOR J = 1 TO WD - LI - 1:LI$ = \"0\" + LI$: NEXT J:LI$ = \"*\" + LI$: IF\nNOT (WD$ = \"ENDIF\" OR WD$ = \"ND IF\") THEN 3",
+            "replacement": "366 C$ = \"\":RR$ = RC$: FOR J = 1 TO WD - LI - 1:LI$ = \"0\" + LI$: NEXT J:LI$ = \"*\" + LI$: IF NOT (WD$ = \"ENDIF\" OR WD$ = \"ND IF\") THEN 3"
+          },
+          {
+            "match": "366 C$ = \"\":RR$ = RC$: FOR J = 1 TO WD - LI - 1:LI$ = \"0\" + LI$: NEXT J:LI$ = \"*\" + LI$: IF NOT (WD$ = \"ENDIF\" OR WD$ = \"ND IF\") THEN 3\n77",
+            "replacement": "366 C$ = \"\":RR$ = RC$: FOR J = 1 TO WD - LI - 1:LI$ = \"0\" + LI$: NEXT J:LI$ = \"*\" + LI$: IF NOT (WD$ = \"ENDIF\" OR WD$ = \"ND IF\") THEN 377"
+          },
+          {
+            "match": "378 N = N + 1:NE$(N,1) = LI$:NE$(N,2) = LI$:G =\nG + 1:GO(G,1) = LN:RR$ = LEFT$ (RC$, LEN (R",
+            "replacement": "378 N = N + 1:NE$(N,1) = LI$:NE$(N,2) = LI$:G =G + 1:GO(G,1) = LN:RR$ = LEFT$ (RC$, LEN (R"
+          },
+          {
+            "match": "378 N = N + 1:NE$(N,1) = LI$:NE$(N,2) = LI$:G =G + 1:GO(G,1) = LN:RR$ = LEFT$ (RC$, LEN (R\nC$) - 4) + \")THEN\":GO(G,2) = LI + 1 + LEN (",
+            "replacement": "378 N = N + 1:NE$(N,1) = LI$:NE$(N,2) = LI$:G =G + 1:GO(G,1) = LN:RR$ = LEFT$ (RC$, LEN (RC$) - 4) + \")THEN\":GO(G,2) = LI + 1 + LEN ("
+          },
+          {
+            "match": "378 N = N + 1:NE$(N,1) = LI$:NE$(N,2) = LI$:G =G + 1:GO(G,1) = LN:RR$ = LEFT$ (RC$, LEN (RC$) - 4) + \")THEN\":GO(G,2) = LI + 1 + LEN (\nRR$) + 2:RC$ = RR$ + SP$ + LI$",
+            "replacement": "378 N = N + 1:NE$(N,1) = LI$:NE$(N,2) = LI$:G =G + 1:GO(G,1) = LN:RR$ = LEFT$ (RC$, LEN (RC$) - 4) + \")THEN\":GO(G,2) = LI + 1 + LEN ( RR$) + 2:RC$ = RR$ + SP$ + LI$"
+          },
+          {
+            "match": "389 NE$(N,2) = LI$:RC$ = LN$ + \" GOTO \":G = G +\n1:GO(G,1) = LN:GO(G,2) = LEN (RC$) + 1:RC$ =",
+            "replacement": "389 NE$(N,2) = LI$:RC$ = LN$ + \" GOTO \":G = G + 1:GO(G,1) = LN:GO(G,2) = LEN (RC$) + 1:RC$ ="
+          },
+          {
+            "match": "389 NE$(N,2) = LI$:RC$ = LN$ + \" GOTO \":G = G + 1:GO(G,1) = LN:GO(G,2) = LEN (RC$) + 1:RC$ =\nRC$ + LI$: PRINT D$WR$T1$: PRINT RC$;",
+            "replacement": "389 NE$(N,2) = LI$:RC$ = LN$ + \" GOTO \":G = G + 1:GO(G,1) = LN:GO(G,2) = LEN (RC$) + 1:RC$ = RC$ + LI$: PRINT D$WR$T1$: PRINT RC$;"
+          },
+          {
+            "match": "410 IF NOT (C$ < > \"\" AND (LA$(0,2) = \"THEN \"\nOR LA$(0,2) = \"GOTO \" OR LA$(0,1) = \"GOSUB",
+            "replacement": "410 IF NOT (C$ < > \"\" AND (LA$(0,2) = \"THEN \" OR LA$(0,2) = \"GOTO \" OR LA$(0,1) = \"GOSUB"
+          },
+          {
+            "match": "410 IF NOT (C$ < > \"\" AND (LA$(0,2) = \"THEN \" OR LA$(0,2) = \"GOTO \" OR LA$(0,1) = \"GOSUB\n\")) THEN 415",
+            "replacement": "410 IF NOT (C$ < > \"\" AND (LA$(0,2) = \"THEN \" OR LA$(0,2) = \"GOTO \" OR LA$(0,1) = \"GOSUB \")) THEN 415"
+          },
+          {
+            "match": "411 G = G + 1:GO(G,1) = LN:GO(G,2) = LI + LEN (\nRC$) + 2::",
+            "replacement": "411 G = G + 1:GO(G,1) = LN:GO(G,2) = LI + LEN (RC$) + 2::"
+          },
+          {
+            "match": "426 PRINT D$WR$T1$: PRINT \"&\";: PRINT D$CL$:EL =\nL:EG = G: PRINT \"Doing well !\": PRINT : GOSUB",
+            "replacement": "426 PRINT D$WR$T1$: PRINT \"&\";: PRINT D$CL$:EL = L:EG = G: PRINT \"Doing well !\": PRINT : GOSUB"
+          },
+          {
+            "match": "426 PRINT D$WR$T1$: PRINT \"&\";: PRINT D$CL$:EL = L:EG = G: PRINT \"Doing well !\": PRINT : GOSUB\n725: PRINT \" PASS01 processing is finishe",
+            "replacement": "426 PRINT D$WR$T1$: PRINT \"&\";: PRINT D$CL$:EL = L:EG = G: PRINT \"Doing well !\": PRINT : GOSUB 725: PRINT \" PASS01 processing is finishe"
+          },
+          {
+            "match": "426 PRINT D$WR$T1$: PRINT \"&\";: PRINT D$CL$:EL = L:EG = G: PRINT \"Doing well !\": PRINT : GOSUB 725: PRINT \" PASS01 processing is finishe\nd !\": PRINT : PRINT \" Just a momen",
+            "replacement": "426 PRINT D$WR$T1$: PRINT \"&\";: PRINT D$CL$:EL = L:EG = G: PRINT \"Doing well !\": PRINT : GOSUB 725: PRINT \" PASS01 processing is finished !\": PRINT : PRINT \" Just a momen"
+          },
+          {
+            "match": "426 PRINT D$WR$T1$: PRINT \"&\";: PRINT D$CL$:EL = L:EG = G: PRINT \"Doing well !\": PRINT : GOSUB 725: PRINT \" PASS01 processing is finished !\": PRINT : PRINT \" Just a momen\nt !\"",
+            "replacement": "426 PRINT D$WR$T1$: PRINT \"&\";: PRINT D$CL$:EL = L:EG = G: PRINT \"Doing well !\": PRINT : GOSUB 725: PRINT \" PASS01 processing is finished !\": PRINT : PRINT \" Just a moment !\""
+          },
+          {
+            "match": "437 PRINT : PRINT D$OP$T1$:DE$ = T2$: GOSUB 678\n: PRINT D$OP$T2$:G = 1:LN = GO(G,1): FOR I =",
+            "replacement": "437 PRINT : PRINT D$OP$T1$:DE$ = T2$: GOSUB 678: PRINT D$OP$T2$:G = 1:LN = GO(G,1): FOR I ="
+          },
+          {
+            "match": "437 PRINT : PRINT D$OP$T1$:DE$ = T2$: GOSUB 678: PRINT D$OP$T2$:G = 1:LN = GO(G,1): FOR I =\n0 TO 1 STEP 0:RC$ = \"\"",
+            "replacement": "437 PRINT : PRINT D$OP$T1$:DE$ = T2$: GOSUB 678: PRINT D$OP$T2$:G = 1:LN = GO(G,1): FOR I = 0 TO 1 STEP 0:RC$ = \"\""
+          },
+          {
+            "match": "452 GET C$:C = ASC (C$): IF LEN (RC$) = 0 AND\nC = ED THEN 533",
+            "replacement": "452 GET C$:C = ASC (C$): IF LEN (RC$) = 0 AND C = ED THEN 533"
+          },
+          {
+            "match": "456 HL$ = \"\": FOR J = 1 TO 6:HC$ = MID$ (RC$,J,\n1): IF HC$ = SP$ THEN 463",
+            "replacement": "456 HL$ = \"\": FOR J = 1 TO 6:HC$ = MID$ (RC$,J,1): IF HC$ = SP$ THEN 463"
+          },
+          {
+            "match": "463 HL = VAL (HL$): FOR J = 0 TO 1 STEP 0: IF H\nL < = LN OR LN = 0 THEN 471",
+            "replacement": "463 HL = VAL (HL$): FOR J = 0 TO 1 STEP 0: IF HL < = LN OR LN = 0 THEN 471"
+          },
+          {
+            "match": "477 L = PO + WD - 1:LE = LEN (RC$) - L:LB$ = MID$\n(RC$,PO,WD): FOR J = 1 TO EL:K = K + 1: IF K",
+            "replacement": "477 L = PO + WD - 1:LE = LEN (RC$) - L:LB$ = MID$(RC$,PO,WD): FOR J = 1 TO EL:K = K + 1: IF K"
+          },
+          {
+            "match": "477 L = PO + WD - 1:LE = LEN (RC$) - L:LB$ = MID$(RC$,PO,WD): FOR J = 1 TO EL:K = K + 1: IF K\n> EL THEN K = 1",
+            "replacement": "477 L = PO + WD - 1:LE = LEN (RC$) - L:LB$ = MID$(RC$,PO,WD): FOR J = 1 TO EL:K = K + 1: IF K > EL THEN K = 1"
+          },
+          {
+            "match": "485 RL$ = LEFT$ (RC$,PO - 1) + LA$(K,2): IF NOT\n(LE = > 1) THEN 495",
+            "replacement": "485 RL$ = LEFT$ (RC$,PO - 1) + LA$(K,2): IF NOT (LE = > 1) THEN 495"
+          },
+          {
+            "match": "487 RR$ = RIGHT$ (RC$,LE): IF NOT (LE > WD AND\nLEFT$ (RR$,2) = \",*\") THEN 493",
+            "replacement": "487 RR$ = RIGHT$ (RC$,LE): IF NOT (LE > WD AND LEFT$ (RR$,2) = \",*\") THEN 493"
+          },
+          {
+            "match": "489 RC$ = RL$ + RR$:PO = LEN (RL$) + 2: GOTO 47\n7",
+            "replacement": "489 RC$ = RL$ + RR$:PO = LEN (RL$) + 2: GOTO 477"
+          },
+          {
+            "match": "498 NEXT J: IF NOT ( LEFT$ (RC$,4) < > \"*000\"\n) THEN 505",
+            "replacement": "498 NEXT J: IF NOT ( LEFT$ (RC$,4) < > \"*000\") THEN 505"
+          },
+          {
+            "match": "505 PRINT D$WR$T2$: PRINT \"<- FROM HERE, PLEASE\nCHECK IF NOT(- SYNTAX !\":M1$ = \"If*^then*^e",
+            "replacement": "505 PRINT D$WR$T2$: PRINT \"<- FROM HERE, PLEASE CHECK IF NOT(- SYNTAX !\":M1$ = \"If*^then*^e"
+          },
+          {
+            "match": "505 PRINT D$WR$T2$: PRINT \"<- FROM HERE, PLEASE CHECK IF NOT(- SYNTAX !\":M1$ = \"If*^then*^e\nlse*^endif*\":M2$ = \"Syntax error occursed !\"",
+            "replacement": "505 PRINT D$WR$T2$: PRINT \"<- FROM HERE, PLEASE CHECK IF NOT(- SYNTAX !\":M1$ = \"If*^then*^else*^endif*\":M2$ = \"Syntax error occursed !\""
+          },
+          {
+            "match": "505 PRINT D$WR$T2$: PRINT \"<- FROM HERE, PLEASE CHECK IF NOT(- SYNTAX !\":M1$ = \"If*^then*^else*^endif*\":M2$ = \"Syntax error occursed !\"\n: GOTO 746",
+            "replacement": "505 PRINT D$WR$T2$: PRINT \"<- FROM HERE, PLEASE CHECK IF NOT(- SYNTAX !\":M1$ = \"If*^then*^else*^endif*\":M2$ = \"Syntax error occursed !\": GOTO 746"
+          },
+          {
+            "match": "533 PRINT D$CL$: PRINT \"! Very good !\": PRINT :\nGOSUB 725: PRINT \" PASS02 processing is",
+            "replacement": "533 PRINT D$CL$: PRINT \"! Very good !\": PRINT : GOSUB 725: PRINT \" PASS02 processing is"
+          },
+          {
+            "match": "533 PRINT D$CL$: PRINT \"! Very good !\": PRINT : GOSUB 725: PRINT \" PASS02 processing is\nfinished !\": PRINT : PRINT \" Just",
+            "replacement": "533 PRINT D$CL$: PRINT \"! Very good !\": PRINT : GOSUB 725: PRINT \" PASS02 processing is finished !\": PRINT : PRINT \" Just"
+          },
+          {
+            "match": "533 PRINT D$CL$: PRINT \"! Very good !\": PRINT : GOSUB 725: PRINT \" PASS02 processing is finished !\": PRINT : PRINT \" Just\na moment !\": PRINT :DE$ = LF$: GOSUB 678: IF",
+            "replacement": "533 PRINT D$CL$: PRINT \"! Very good !\": PRINT : GOSUB 725: PRINT \" PASS02 processing is finished !\": PRINT : PRINT \" Just a moment !\": PRINT :DE$ = LF$: GOSUB 678: IF"
+          },
+          {
+            "match": "533 PRINT D$CL$: PRINT \"! Very good !\": PRINT : GOSUB 725: PRINT \" PASS02 processing is finished !\": PRINT : PRINT \" Just a moment !\": PRINT :DE$ = LF$: GOSUB 678: IF\nEL = 0 THEN 625",
+            "replacement": "533 PRINT D$CL$: PRINT \"! Very good !\": PRINT : GOSUB 725: PRINT \" PASS02 processing is finished !\": PRINT : PRINT \" Just a moment !\": PRINT :DE$ = LF$: GOSUB 678: IF EL = 0 THEN 625"
+          },
+          {
+            "match": "547 PRINT D$OP$LF$: PRINT D$WR$LF$:PO = 6:HL$ =\n\"\":HC$ = \"+\":RC$ = \"\":BL$ = \"\": FOR I = 1 TO",
+            "replacement": "547 PRINT D$OP$LF$: PRINT D$WR$LF$:PO = 6:HL$ = \"\":HC$ = \"+\":RC$ = \"\":BL$ = \"\": FOR I = 1 TO"
+          },
+          {
+            "match": "547 PRINT D$OP$LF$: PRINT D$WR$LF$:PO = 6:HL$ = \"\":HC$ = \"+\":RC$ = \"\":BL$ = \"\": FOR I = 1 TO\nWD + 2",
+            "replacement": "547 PRINT D$OP$LF$: PRINT D$WR$LF$:PO = 6:HL$ = \"\":HC$ = \"+\":RC$ = \"\":BL$ = \"\": FOR I = 1 TO WD + 2"
+          },
+          {
+            "match": "556 HL$ = HL$ + \"-\": NEXT I:RC$ = SP$ + HC$ + HL\n$ + HC$ + HL$ + HC$ + HL$ + HC$ + HL$ + HC$:",
+            "replacement": "556 HL$ = HL$ + \"-\": NEXT I:RC$ = SP$ + HC$ + HL$ + HC$ + HL$ + HC$ + HL$ + HC$ + HL$ + HC$:"
+          },
+          {
+            "match": "556 HL$ = HL$ + \"-\": NEXT I:RC$ = SP$ + HC$ + HL$ + HC$ + HL$ + HC$ + HL$ + HC$ + HL$ + HC$:\nFOR I = 1 TO WD - 5:BL$ = BL$ + SP$: NEXT I",
+            "replacement": "556 HL$ = HL$ + \"-\": NEXT I:RC$ = SP$ + HC$ + HL$ + HC$ + HL$ + HC$ + HL$ + HC$ + HL$ + HC$: FOR I = 1 TO WD - 5:BL$ = BL$ + SP$: NEXT I"
+          },
+          {
+            "match": "556 HL$ = HL$ + \"-\": NEXT I:RC$ = SP$ + HC$ + HL$ + HC$ + HL$ + HC$ + HL$ + HC$ + HL$ + HC$: FOR I = 1 TO WD - 5:BL$ = BL$ + SP$: NEXT I\n:LB$ = \"! *Label\": PRINT \"<<<<<< Label check",
+            "replacement": "556 HL$ = HL$ + \"-\": NEXT I:RC$ = SP$ + HC$ + HL$ + HC$ + HL$ + HC$ + HL$ + HC$ + HL$ + HC$: FOR I = 1 TO WD - 5:BL$ = BL$ + SP$: NEXT I:LB$ = \"! *Label\": PRINT \"<<<<<< Label check"
+          },
+          {
+            "match": "556 HL$ = HL$ + \"-\": NEXT I:RC$ = SP$ + HC$ + HL$ + HC$ + HL$ + HC$ + HL$ + HC$ + HL$ + HC$: FOR I = 1 TO WD - 5:BL$ = BL$ + SP$: NEXT I:LB$ = \"! *Label\": PRINT \"<<<<<< Label check\ning table >>>>>>\"",
+            "replacement": "556 HL$ = HL$ + \"-\": NEXT I:RC$ = SP$ + HC$ + HL$ + HC$ + HL$ + HC$ + HL$ + HC$ + HL$ + HC$: FOR I = 1 TO WD - 5:BL$ = BL$ + SP$: NEXT I:LB$ = \"! *Label\": PRINT \"<<<<<< Label checking table >>>>>>\""
+          },
+          {
+            "match": "568 PRINT : PRINT SPC( PO)RC$: PRINT SPC( PO)\nSP$LB$BL$LB$BL$LB$BL$LB$BL$\"!\": PRINT SPC(",
+            "replacement": "568 PRINT : PRINT SPC( PO)RC$: PRINT SPC( PO)SP$LB$BL$LB$BL$LB$BL$LB$BL$\"!\": PRINT SPC("
+          },
+          {
+            "match": "568 PRINT : PRINT SPC( PO)RC$: PRINT SPC( PO)SP$LB$BL$LB$BL$LB$BL$LB$BL$\"!\": PRINT SPC(\nPO)RC$:LB$ = \"\":LB$ = SP$ + \"!\":G = 0:EG = G",
+            "replacement": "568 PRINT : PRINT SPC( PO)RC$: PRINT SPC( PO)SP$LB$BL$LB$BL$LB$BL$LB$BL$\"!\": PRINT SPC(PO)RC$:LB$ = \"\":LB$ = SP$ + \"!\":G = 0:EG = G"
+          },
+          {
+            "match": "568 PRINT : PRINT SPC( PO)RC$: PRINT SPC( PO)SP$LB$BL$LB$BL$LB$BL$LB$BL$\"!\": PRINT SPC(PO)RC$:LB$ = \"\":LB$ = SP$ + \"!\":G = 0:EG = G\n: FOR I = 0 TO 1 STEP 0",
+            "replacement": "568 PRINT : PRINT SPC( PO)RC$: PRINT SPC( PO)SP$LB$BL$LB$BL$LB$BL$LB$BL$\"!\": PRINT SPC(PO)RC$:LB$ = \"\":LB$ = SP$ + \"!\":G = 0:EG = G: FOR I = 0 TO 1 STEP 0"
+          },
+          {
+            "match": "583 L = 0: PRINT SPC( PO);: FOR J = 0 TO 1 STEP\n0:G = G + 1: IF G > EL THEN 599",
+            "replacement": "583 L = 0: PRINT SPC( PO);: FOR J = 0 TO 1 STEP 0:G = G + 1: IF G > EL THEN 599"
+          },
+          {
+            "match": "588 IF NOT ( LEFT$ (LA$(G,1),4) < > \"*000\"). THEN\n592",
+            "replacement": "588 IF NOT ( LEFT$ (LA$(G,1),4) < > \"*000\"). THEN 592"
+          },
+          {
+            "match": "589 PRINT \" ! \"LA$(G,1);:L = L + 1:EG = EG + 1:\n:",
+            "replacement": "589 PRINT \" ! \"LA$(G,1);:L = L + 1:EG = EG + 1::"
+          },
+          {
+            "match": "600 FOR I = 1 TO WD + 1:LB$ = LB$ + SP$: NEXT I\n: IF NOT (L < > 0 AND L < 4) THEN 612",
+            "replacement": "600 FOR I = 1 TO WD + 1:LB$ = LB$ + SP$: NEXT I: IF NOT (L < > 0 AND L < 4) THEN 612"
+          },
+          {
+            "match": "605 FOR I = 1 TO 5 - L: PRINT LB$;: NEXT I: PRINT\n::",
+            "replacement": "605 FOR I = 1 TO 5 - L: PRINT LB$;: NEXT I: PRINT::"
+          },
+          {
+            "match": "613 PRINT SPC( PO)RC$: PRINT : PRINT \"* Your u\nsed labels are shown above !\": PRINT \"",
+            "replacement": "613 PRINT SPC( PO)RC$: PRINT : PRINT \"* Your used labels are shown above !\": PRINT \""
+          },
+          {
+            "match": "613 PRINT SPC( PO)RC$: PRINT : PRINT \"* Your used labels are shown above !\": PRINT \"\nand those are total <\"EG\"> E/A, (((IN \"F$\"",
+            "replacement": "613 PRINT SPC( PO)RC$: PRINT : PRINT \"* Your used labels are shown above !\": PRINT \"and those are total <\"EG\"> E/A, (((IN \"F$\""
+          },
+          {
+            "match": "613 PRINT SPC( PO)RC$: PRINT : PRINT \"* Your used labels are shown above !\": PRINT \"and those are total <\"EG\"> E/A, (((IN \"F$\"\n)))\": PRINT \" ..... Line No. From = \"FR\", S",
+            "replacement": "613 PRINT SPC( PO)RC$: PRINT : PRINT \"* Your used labels are shown above !\": PRINT \"and those are total <\"EG\"> E/A, (((IN \"F$\")))\": PRINT \" ..... Line No. From = \"FR\", S"
+          },
+          {
+            "match": "613 PRINT SPC( PO)RC$: PRINT : PRINT \"* Your used labels are shown above !\": PRINT \"and those are total <\"EG\"> E/A, (((IN \"F$\")))\": PRINT \" ..... Line No. From = \"FR\", S\nTEP = \"NO: PRINT : PRINT \" Thank you ! From",
+            "replacement": "613 PRINT SPC( PO)RC$: PRINT : PRINT \"* Your used labels are shown above !\": PRINT \"and those are total <\"EG\"> E/A, (((IN \"F$\")))\": PRINT \" ..... Line No. From = \"FR\", STEP = \"NO: PRINT : PRINT \" Thank you ! From"
+          },
+          {
+            "match": "613 PRINT SPC( PO)RC$: PRINT : PRINT \"* Your used labels are shown above !\": PRINT \"and those are total <\"EG\"> E/A, (((IN \"F$\")))\": PRINT \" ..... Line No. From = \"FR\", STEP = \"NO: PRINT : PRINT \" Thank you ! From\n[A.L.G] written by KS. PARK\": PRINT D$CL$",
+            "replacement": "613 PRINT SPC( PO)RC$: PRINT : PRINT \"* Your used labels are shown above !\": PRINT \"and those are total <\"EG\"> E/A, (((IN \"F$\")))\": PRINT \" ..... Line No. From = \"FR\", STEP = \"NO: PRINT : PRINT \" Thank you ! From [A.L.G] written by KS. PARK\": PRINT D$CL$"
+          },
+          {
+            "match": "625 PRINT : PRINT \"Doing well !\": PRINT : GOSUB\n725: PRINT \" PASS03 processing is finishe",
+            "replacement": "625 PRINT : PRINT \"Doing well !\": PRINT : GOSUB 725: PRINT \" PASS03 processing is finishe"
+          },
+          {
+            "match": "625 PRINT : PRINT \"Doing well !\": PRINT : GOSUB 725: PRINT \" PASS03 processing is finishe\nd !\": PRINT : PRINT \" Wait a littl",
+            "replacement": "625 PRINT : PRINT \"Doing well !\": PRINT : GOSUB 725: PRINT \" PASS03 processing is finished !\": PRINT : PRINT \" Wait a littl"
+          },
+          {
+            "match": "625 PRINT : PRINT \"Doing well !\": PRINT : GOSUB 725: PRINT \" PASS03 processing is finished !\": PRINT : PRINT \" Wait a littl\ne more !\": PRINT : PRINT D$AP$T2$: PRINT D$W",
+            "replacement": "625 PRINT : PRINT \"Doing well !\": PRINT : GOSUB 725: PRINT \" PASS03 processing is finished !\": PRINT : PRINT \" Wait a littl e more !\": PRINT : PRINT D$AP$T2$: PRINT D$W"
+          },
+          {
+            "match": "625 PRINT : PRINT \"Doing well !\": PRINT : GOSUB 725: PRINT \" PASS03 processing is finished !\": PRINT : PRINT \" Wait a littl e more !\": PRINT : PRINT D$AP$T2$: PRINT D$W\nR$T2$",
+            "replacement": "625 PRINT : PRINT \"Doing well !\": PRINT : GOSUB 725: PRINT \" PASS03 processing is finished !\": PRINT : PRINT \" Wait a littl e more !\": PRINT : PRINT D$AP$T2$: PRINT D$WR$T2$"
+          },
+          {
+            "match": "638 PRINT \"UNLOCK \"B$: PRINT \"SAVE \"B$: PRINT \"\nLOCK \"B$: PRINT \"POKE 34,12\": PRINT \"LIST\": PRINT",
+            "replacement": "638 PRINT \"UNLOCK \"B$: PRINT \"SAVE \"B$: PRINT \"LOCK \"B$: PRINT \"POKE 34,12\": PRINT \"LIST\": PRINT"
+          },
+          {
+            "match": "638 PRINT \"UNLOCK \"B$: PRINT \"SAVE \"B$: PRINT \"LOCK \"B$: PRINT \"POKE 34,12\": PRINT \"LIST\": PRINT\n\"INVERSE\": PRINT \"SPEED=100\": PRINT \"?\"QM$\"",
+            "replacement": "638 PRINT \"UNLOCK \"B$: PRINT \"SAVE \"B$: PRINT \"LOCK \"B$: PRINT \"POKE 34,12\": PRINT \"LIST\": PRINT \"INVERSE\": PRINT \"SPEED=100\": PRINT \"?\"QM$\""
+          },
+          {
+            "match": "638 PRINT \"UNLOCK \"B$: PRINT \"SAVE \"B$: PRINT \"LOCK \"B$: PRINT \"POKE 34,12\": PRINT \"LIST\": PRINT \"INVERSE\": PRINT \"SPEED=100\": PRINT \"?\"QM$\"\nNow, begin your task !\"QM$",
+            "replacement": "638 PRINT \"UNLOCK \"B$: PRINT \"SAVE \"B$: PRINT \"LOCK \"B$: PRINT \"POKE 34,12\": PRINT \"LIST\": PRINT \"INVERSE\": PRINT \"SPEED=100\": PRINT \"?\"QM$\"Now, begin your task !\"QM$"
+          },
+          {
+            "match": "646 PRINT \"SPEED=255\": PRINT \"NORMAL\": PRINT \"P\nOKE 34,0\"",
+            "replacement": "646 PRINT \"SPEED=255\": PRINT \"NORMAL\": PRINT \"POKE 34,0\""
+          },
+          {
+            "match": "655 PRINT D$CL$:DE$ = BF$: GOSUB 678: PRINT D$D\nL$T1$: PRINT D$\"RENAME \"T2$\",\"BF$: PRINT \"Ha",
+            "replacement": "655 PRINT D$CL$:DE$ = BF$: GOSUB 678: PRINT D$DL$T1$: PRINT D$\"RENAME \"T2$\",\"BF$: PRINT \"Ha"
+          },
+          {
+            "match": "655 PRINT D$CL$:DE$ = BF$: GOSUB 678: PRINT D$DL$T1$: PRINT D$\"RENAME \"T2$\",\"BF$: PRINT \"Ha\nve been done well !\": PRINT : GOSUB 725: PRINT",
+            "replacement": "655 PRINT D$CL$:DE$ = BF$: GOSUB 678: PRINT D$DL$T1$: PRINT D$\"RENAME \"T2$\",\"BF$: PRINT \"Have been done well !\": PRINT : GOSUB 725: PRINT"
+          },
+          {
+            "match": "655 PRINT D$CL$:DE$ = BF$: GOSUB 678: PRINT D$DL$T1$: PRINT D$\"RENAME \"T2$\",\"BF$: PRINT \"Have been done well !\": PRINT : GOSUB 725: PRINT\n\" PASS04 processing is finished !\": PRINT",
+            "replacement": "655 PRINT D$CL$:DE$ = BF$: GOSUB 678: PRINT D$DL$T1$: PRINT D$\"RENAME \"T2$\",\"BF$: PRINT \"Have been done well !\": PRINT : GOSUB 725: PRINT \" PASS04 processing is finished !\": PRINT"
+          },
+          {
+            "match": "655 PRINT D$CL$:DE$ = BF$: GOSUB 678: PRINT D$DL$T1$: PRINT D$\"RENAME \"T2$\",\"BF$: PRINT \"Have been done well !\": PRINT : GOSUB 725: PRINT \" PASS04 processing is finished !\": PRINT\n: PRINT \"and after few minutes, you'll get l",
+            "replacement": "655 PRINT D$CL$:DE$ = BF$: GOSUB 678: PRINT D$DL$T1$: PRINT D$\"RENAME \"T2$\",\"BF$: PRINT \"Have been done well !\": PRINT : GOSUB 725: PRINT \" PASS04 processing is finished !\": PRINT : PRINT \"and after few minutes, you'll get l"
+          },
+          {
+            "match": "655 PRINT D$CL$:DE$ = BF$: GOSUB 678: PRINT D$DL$T1$: PRINT D$\"RENAME \"T2$\",\"BF$: PRINT \"Have been done well !\": PRINT : GOSUB 725: PRINT \" PASS04 processing is finished !\": PRINT : PRINT \"and after few minutes, you'll get l\nist !\": POKE 34,24",
+            "replacement": "655 PRINT D$CL$:DE$ = BF$: GOSUB 678: PRINT D$DL$T1$: PRINT D$\"RENAME \"T2$\",\"BF$: PRINT \"Have been done well !\": PRINT : GOSUB 725: PRINT \" PASS04 processing is finished !\": PRINT : PRINT \"and after few minutes, you'll get list !\": POKE 34,24"
+          },
+          {
+            "match": "678 PRINT D$OP$DE$: PRINT D$CL$DE$: PRINT D$DL$\nDE$: RETURN",
+            "replacement": "678 PRINT D$OP$DE$: PRINT D$CL$DE$: PRINT D$DL$DE$: RETURN"
+          },
+          {
+            "match": "710 CT = 19:DT = 50: FOR KB = 1 TO LEN (LINE$):\nC$ = MID$ (LINE$,KB,1): IF (C$ < > SP$) THEN",
+            "replacement": "710 CT = 19:DT = 50: FOR KB = 1 TO LEN (LINE$): C$ = MID$ (LINE$,KB,1): IF (C$ < > SP$) THEN"
+          },
+          {
+            "match": "710 CT = 19:DT = 50: FOR KB = 1 TO LEN (LINE$): C$ = MID$ (LINE$,KB,1): IF (C$ < > SP$) THEN\nGOSUB 725",
+            "replacement": "710 CT = 19:DT = 50: FOR KB = 1 TO LEN (LINE$): C$ = MID$ (LINE$,KB,1): IF (C$ < > SP$) THEN GOSUB 725"
+          },
+          {
+            "match": "725 FOR C = 1 TO CT:S = PEEK (49200):DT = 3: GOSUB\n736: NEXT C: RETURN",
+            "replacement": "725 FOR C = 1 TO CT:S = PEEK (49200):DT = 3: GOSUB 736: NEXT C: RETURN"
+          },
+          {
+            "match": "746 PRINT D$CL$: PRINT D$DL$T1$: PRINT \"??? \"M1\n$\" ???\": PRINT BP$\" ??? \"M2$BP$BP$: PRINT",
+            "replacement": "746 PRINT D$CL$: PRINT D$DL$T1$: PRINT \"??? \"M1$\" ???\": PRINT BP$\" ??? \"M2$BP$BP$: PRINT"
+          },
+          {
+            "match": "746 PRINT D$CL$: PRINT D$DL$T1$: PRINT \"??? \"M1$\" ???\": PRINT BP$\" ??? \"M2$BP$BP$: PRINT\n: PRINT : PRINT : POKE 222,250",
+            "replacement": "746 PRINT D$CL$: PRINT D$DL$T1$: PRINT \"??? \"M1$\" ???\": PRINT BP$\" ??? \"M2$BP$BP$: PRINT : PRINT : PRINT : POKE 222,250"
+          },
+          {
+            "match": "759 EN = 1:ERC = PEEK (222): IF NOT ((LN = FR +\nNO)) THEN 766",
+            "replacement": "759 EN = 1:ERC = PEEK (222): IF NOT ((LN = FR + NO)) THEN 766"
+          },
+          {
+            "match": "762 ERC = 6: PRINT D$CL$: PRINT D$DL$F$: PRINT D\n$DL$T1$: GOTO 768",
+            "replacement": "762 ERC = 6: PRINT D$CL$: PRINT D$DL$F$: PRINT D$DL$T1$: GOTO 768"
+          },
+          {
+            "match": "772 PRINT \"<<<< SORRY ! ERROR FIN ! >>>>\"BP$BP\n$BP$BP$: PRINT : PRINT : POKE 34,22:X = 1:Y =",
+            "replacement": "772 PRINT \"<<<< SORRY ! ERROR FIN ! >>>>\"BP$BP$BP$BP$: PRINT : PRINT : POKE 34,22:X = 1:Y ="
+          },
+          {
+            "match": "772 PRINT \"<<<< SORRY ! ERROR FIN ! >>>>\"BP$BP$BP$BP$: PRINT : PRINT : POKE 34,22:X = 1:Y =\n23: GOSUB 688:LINE$ = \"SO, IF RESTARTING WAN",
+            "replacement": "772 PRINT \"<<<< SORRY ! ERROR FIN ! >>>>\"BP$BP$BP$BP$: PRINT : PRINT : POKE 34,22:X = 1:Y = 23: GOSUB 688:LINE$ = \"SO, IF RESTARTING WAN"
+          },
+          {
+            "match": "772 PRINT \"<<<< SORRY ! ERROR FIN ! >>>>\"BP$BP$BP$BP$: PRINT : PRINT : POKE 34,22:X = 1:Y = 23: GOSUB 688:LINE$ = \"SO, IF RESTARTING WAN\nTED, HIT [RETURN] !IF NOT, HIT ANY OTHER KEY",
+            "replacement": "772 PRINT \"<<<< SORRY ! ERROR FIN ! >>>>\"BP$BP$BP$BP$: PRINT : PRINT : POKE 34,22:X = 1:Y = 23: GOSUB 688:LINE$ = \"SO, IF RESTARTING WANTED, HIT [RETURN] !IF NOT, HIT ANY OTHER KEY"
+          },
+          {
+            "match": "772 PRINT \"<<<< SORRY ! ERROR FIN ! >>>>\"BP$BP$BP$BP$: PRINT : PRINT : POKE 34,22:X = 1:Y = 23: GOSUB 688:LINE$ = \"SO, IF RESTARTING WANTED, HIT [RETURN] !IF NOT, HIT ANY OTHER KEY\nS & [RETURN] !\": GOSUB 698: INPUT \"\";C$: IF",
+            "replacement": "772 PRINT \"<<<< SORRY ! ERROR FIN ! >>>>\"BP$BP$BP$BP$: PRINT : PRINT : POKE 34,22:X = 1:Y = 23: GOSUB 688:LINE$ = \"SO, IF RESTARTING WANTED, HIT [RETURN] !IF NOT, HIT ANY OTHER KEYS & [RETURN] !\": GOSUB 698: INPUT \"\";C$: IF"
+          },
+          {
+            "match": "772 PRINT \"<<<< SORRY ! ERROR FIN ! >>>>\"BP$BP$BP$BP$: PRINT : PRINT : POKE 34,22:X = 1:Y = 23: GOSUB 688:LINE$ = \"SO, IF RESTARTING WANTED, HIT [RETURN] !IF NOT, HIT ANY OTHER KEYS & [RETURN] !\": GOSUB 698: INPUT \"\";C$: IF\nNOT (C$ = \"\") THEN 783",
+            "replacement": "772 PRINT \"<<<< SORRY ! ERROR FIN ! >>>>\"BP$BP$BP$BP$: PRINT : PRINT : POKE 34,22:X = 1:Y = 23: GOSUB 688:LINE$ = \"SO, IF RESTARTING WANTED, HIT [RETURN] !IF NOT, HIT ANY OTHER KEYS & [RETURN] !\": GOSUB 698: INPUT \"\";C$: IF NOT (C$ = \"\") THEN 783"
+          },
+          {
+            "match": "779 EN = 0: ON (1 < = ERC) * (ERC < = 15) + 1 GOTO\n189,231",
+            "replacement": "779 EN = 0: ON (1 < = ERC) * (ERC < = 15) + 1 GOTO 189,231"
+          },
+          {
+            "match": "793 ES = 16 * ((ERC < 1) + (15 < ERC)): FOR I =\n    ES TO 32: IF NOT (ERC = EC(I,1)) THEN 808",
+            "replacement": "793 ES = 16 * ((ERC < 1) + (15 < ERC)): FOR I = ES TO 32: IF NOT (ERC = EC(I,1)) THEN 808"
+          },
+          {
+            "match": "796 K = EC(I,2):MSG$ = \"\": FOR J = 0 TO 1 STEP 0\n    :C = PEEK (K): IF NOT (C > 127) THEN 804",
+            "replacement": "796 K = EC(I,2):MSG$ = \"\": FOR J = 0 TO 1 STEP 0:C = PEEK (K): IF NOT (C > 127) THEN 804"
+          },
+          {
+            "match": "811 MSG$ = \"?? \" + MSG$: IF RIGHT$ (MSG$,5) < >\n    \"ERROR\" THEN MSG$ = MSG$ + \" ERROR\"",
+            "replacement": "811 MSG$ = \"?? \" + MSG$: IF RIGHT$ (MSG$,5) < > \"ERROR\" THEN MSG$ = MSG$ + \" ERROR\""
+          }
+        ]
+      },
+      "listing-5": {
+        "blocks": [
+          "p190-source-left",
+          "p190-source-right-init",
+          "p190-source-grammar-a",
+          "p191-source-grammar-b",
+          "p191-source-left",
+          "p191-source-right-a",
+          "p191-source-right-b",
+          "p192-source-left-a",
+          "p192-source-left-b",
+          "p192-source-right-a",
+          "p192-source-right-b",
+          "p193-source-left-a",
+          "p193-source-left-b",
+          "p193-source-right-a",
+          "p193-source-right-b",
+          "p194-source-left-a",
+          "p194-source-left-b",
+          "p194-source-right-a",
+          "p194-source-right-b",
+          "p195-source-tail"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "      IF* C$<>\"\" AND (LA$(0,2)=\"THEN \" OR LA$(0,2)=\"GOTO\n      \" OR LA$(0,1)=\"GOSUB \") THEN*",
+            "replacement": "      IF* C$<>\"\" AND (LA$(0,2)=\"THEN \" OR LA$(0,2)=\"GOTO \" OR LA$(0,1)=\"GOSUB \") THEN*"
+          },
+          {
+            "match": "      LINE$=\"SO, IF RESTARTING WANTED, HIT [RETURN] !IF NOT,\n      HIT ANY OTHER KEYs & [RETURN] !\":GOSUB *TYPWRT",
+            "replacement": "      LINE$=\"SO, IF RESTARTING WANTED, HIT [RETURN] !IF NOT, HIT ANY OTHER KEYs & [RETURN] !\":GOSUB *TYPWRT"
+          }
+        ]
+      }
+    },
     "0010": {
       "code12": {
         "blocks": [
