@@ -7903,3 +7903,14 @@ dump. The byte-count audit establishes eleven breaks. The four others
 follow 0100, 0150, 0160 and 0170 and are supported by the address
 column. Verified the reader figure against its inventory digest.
 [Archived page 216](archive/scans/1987-12/pages/page-216.jpg)
+
+April, September and December 1987 figure boundary review. In April
+article 0001, figure 10, Keep all fourteen breaks between addressed
+disassembly rows. The three rows marked ??? each occupy one byte, as
+confirmed by the next address. In September article 0012, figure 1,
+Keep all seven breaks from 0000 through 0070. The +0 through +F column
+heading establishes sixteen cells per row before the character display.
+In December article 0028, page 217 figure 6, Keep all fifteen breaks
+from 0000 through 00F0. Each row begins at the next sixteen-byte offset
+and has separate checksum and character fields. These decisions use the
+restored captions and concern row boundaries only.
