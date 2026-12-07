@@ -3666,7 +3666,8 @@
           "p110-fig1"
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each row is a complete instruction. Figure 2 repeats all four at separate addresses."
       },
       "p111-ddt-version": {
         "blocks": [
@@ -3680,98 +3681,112 @@
           "p111-fig2"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The two MVI instructions, CALL and RET appear at successive instruction addresses. The period at 0108 ends entry."
       },
       "p112-fig3": {
         "blocks": [
           "p112-fig3"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The two MVI instructions, CALL and RET appear at successive instruction addresses. The period at 0108 ends entry."
       },
       "p112-fig4-1": {
         "blocks": [
           "p112-fig4-1"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The G command and its stop response occupy separate rows."
       },
       "p112-fig4-2": {
         "blocks": [
           "p112-fig4-2"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The G command and its stop response occupy separate rows."
       },
       "p112-fig5-1": {
         "blocks": [
           "p112-fig5-1"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The D command opens each display. Each following address advances by the byte count on the preceding row, including the short opening records at 0111 and 0121 in the continued displays."
       },
       "p112-fig5-2": {
         "blocks": [
           "p112-fig5-2"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The D command opens each display. Each following address advances by the byte count on the preceding row, including the short opening records at 0111 and 0121 in the continued displays."
       },
       "p112-fig5-3": {
         "blocks": [
           "p112-fig5-3"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The D command opens each display. Each following address advances by the byte count on the preceding row, including the short opening records at 0111 and 0121 in the continued displays."
       },
       "p112-fig5-4": {
         "blocks": [
           "p112-fig5-4"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The D command opens each display. Each following address advances by the byte count on the preceding row, including the short opening records at 0111 and 0121 in the continued displays."
       },
       "p112-fig6-1": {
         "blocks": [
           "p112-fig6-1"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each L command opens an addressed disassembly. The bare 0108 after RET in the bounded display recurs as the starting address of the next display."
       },
       "p112-fig6-2": {
         "blocks": [
           "p112-fig6-2"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each L command opens an addressed disassembly. The bare 0108 after RET in the bounded display recurs as the starting address of the next display."
       },
       "p113-fig6-3": {
         "blocks": [
           "p113-fig6-3"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each L command opens an addressed disassembly. The bare 0108 after RET in the bounded display recurs as the starting address of the next display."
       },
       "p113-fig7": {
         "blocks": [
           "p113-fig7"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The move and display commands precede two matching eight-byte records and the one-byte endpoint at 0110."
       },
       "p113-fig8": {
         "blocks": [
           "p113-fig8"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The S command steps through addresses 0108 through 010D individually. The D command then displays that range in one record."
       },
       "p113-fig9": {
         "blocks": [
           "p113-fig9"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The fill and display commands precede an eight-byte record at 0200 and the endpoint at 0208."
       },
       "p113-fig10": {
         "blocks": [
@@ -3783,7 +3798,8 @@
             "match": "C0Z0M1E1I0 A=06 B=FF03 D=C1FC H=02FC\n           S=0106 P=C1FF RST  07",
             "replacement": "C0Z0M1E1I0 A=06 B=FF03 D=C1FC H=02FC S=0106 P=C1FF RST  07"
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. Each X command is followed by its own register display or edit response."
       },
       "p113-fig11": {
         "blocks": [

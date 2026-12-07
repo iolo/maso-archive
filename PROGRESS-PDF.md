@@ -9699,3 +9699,9 @@ numbered source rows. The sound-clock report numbers all 155 rows.
 The paired machine-code tables repeat the same address groups, and the
 perspective examples delimit drawing commands and DATA records. All 174
 December reader entries matched the preceding build.
+
+December 1984 article 0012, figures 1–10, pages 110–113. Recorded Keep
+for the boundaries in 16 command, source and output examples. Short dump
+rows at 0110 and 0120 end the requested ranges. The following displays
+resume at 0111 and 0121. All 174 December reader entries matched the
+preceding export.
