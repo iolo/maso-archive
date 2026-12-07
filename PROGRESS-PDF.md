@@ -7138,3 +7138,10 @@ and archive examples. Keep 57 boundaries. The two FIND commands in
 the piped search share one command row. Each ECHO command in the loop
 trace is followed by its one-word result on another row. All 20
 July reader outputs matched after regeneration.
+
+July 1987 article 0019, Table 2. Keep all 25 breaks in the comparative
+trace. The first block reproduces SHOW.BAT. The article identifies
+the following three blocks as invocation examples. In the last two,
+the right column shows the invoked batch file alongside the caller.
+Its separate ECHO and FIND rows agree with the standalone batch
+listings. All 20 July reader outputs matched after regeneration.

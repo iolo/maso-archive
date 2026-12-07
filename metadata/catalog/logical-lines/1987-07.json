@@ -1241,7 +1241,14 @@
         "items": [
           "trace"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Show.bat의 내용\necho off\nif %1==xcpt showxcpt %2\nif %1==and showand %2 %3\nfind “%1” ph\n\nB>show cust     ①\necho off\nif cust==xcpt showxcpt\nif cust==and showand\nfind “cust” ph\n\nB>show xcpt cust     ②\necho off\nif xcpt==xcpt showxcpt cust       showxcpt cust\nif xcpt==and showand cust\nfind “xcpt” ph                    echo off\n                                  find /v “cust” ph\n\nB>show and cust Jung     ③\necho off\nif and==xcpt showxcpt cust\nif and==and showand cust Jones    showand cust Jones\nfind “and” ph\n                                  echo off\n                                  find “cust” ph | find “Jung”",
+            "reason": "The article identifies Table 2 as a comparison of three invocations. Blank rows separate the SHOW source and the three cases. In cases ② and ③ the right column shows the invoked batch file beside the corresponding caller rows. Its ECHO and FIND commands occupy separate rows, as in the standalone batch files."
+          }
+        ]
       },
       "cleanup": {
         "items": [
