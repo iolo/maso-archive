@@ -47,7 +47,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
-          "rows": 379
+          "rows": 379,
+          "boundary_review": "Keep 377 boundaries, including all six transitions between panels on pages 205–208. Rows 28 and 29 form one line comment in HuffInit and use the recorded Join. All 379 printed ordinals are consecutive."
         },
         "logical_joins": [
           {

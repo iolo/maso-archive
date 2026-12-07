@@ -8782,3 +8782,10 @@ listing. Recorded 145 internal Keep boundaries in the four multiline
 exports. In Listing 2 the second panel starts at ordinal 60 with the
 body of the test on row 59. All 185 regenerated March 1993 reader
 entries matched the collection projection.
+
+March 1993 article 0013, Huffman listing on pages 205–208. Replayed
+379 consecutive numbered rows across seven panels. The existing Join
+at rows 28–29 restores the second half of the HuffInit line comment.
+Keep all 377 other boundaries, including the six panel transitions.
+The replay matched the 378-row download and all 185 March reader
+entries matched the preceding verified build.
