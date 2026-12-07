@@ -2555,6 +2555,1511 @@
         ]
       }
     },
+    "0023": {
+      "opening-basic-data": {
+        "blocks": [
+          "opening-basic-data"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "9010  DATA 130,174,134,191,165,1\n     94,143,186,139,188,175,156,1",
+            "replacement": "9010  DATA 130,174,134,191,165,194,143,186,139,188,175,156,1"
+          },
+          {
+            "match": "9010  DATA 130,174,134,191,165,194,143,186,139,188,175,156,1\n     90,178,132,148",
+            "replacement": "9010  DATA 130,174,134,191,165,194,143,186,139,188,175,156,190,178,132,148"
+          },
+          {
+            "match": "9020  DATA 190,176,205,210,230,1\n     92,220,235,240,230,200,218,2",
+            "replacement": "9020  DATA 190,176,205,210,230,192,220,235,240,230,200,218,2"
+          },
+          {
+            "match": "9020  DATA 190,176,205,210,230,192,220,235,240,230,200,218,2\n     20,210,208,225",
+            "replacement": "9020  DATA 190,176,205,210,230,192,220,235,240,230,200,218,220,210,208,225"
+          },
+          {
+            "match": "9030  DATA 35.0,81.7,42.5,98.3,5\n     2.7,82.0,34.5,95.4,56.7,84.4",
+            "replacement": "9030  DATA 35.0,81.7,42.5,98.3,52.7,82.0,34.5,95.4,56.7,84.4"
+          },
+          {
+            "match": "9030  DATA 35.0,81.7,42.5,98.3,52.7,82.0,34.5,95.4,56.7,84.4\n     ,94.3,44.3,83.3,91.4,43.5,51",
+            "replacement": "9030  DATA 35.0,81.7,42.5,98.3,52.7,82.0,34.5,95.4,56.7,84.4,94.3,44.3,83.3,91.4,43.5,51"
+          },
+          {
+            "match": "9030  DATA 35.0,81.7,42.5,98.3,52.7,82.0,34.5,95.4,56.7,84.4,94.3,44.3,83.3,91.4,43.5,51\n     .7",
+            "replacement": "9030  DATA 35.0,81.7,42.5,98.3,52.7,82.0,34.5,95.4,56.7,84.4,94.3,44.3,83.3,91.4,43.5,51.7"
+          }
+        ]
+      },
+      "opening-screen-input": {
+        "blocks": [
+          "opening-screen-input"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "opening-screen-variables": {
+        "blocks": [
+          "opening-screen-variables"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "opening-screen-matrix": {
+        "blocks": [
+          "opening-screen-matrix"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "opening-screen-data-prompt": {
+        "blocks": [
+          "opening-screen-data-prompt"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "opening-screen-counts": {
+        "blocks": [
+          "opening-screen-counts"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "opening-screen-original": {
+        "blocks": [
+          "opening-screen-original"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "opening-screen-index": {
+        "blocks": [
+          "opening-screen-index"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "examples-screen-summary": {
+        "blocks": [
+          "examples-screen-summary"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "examples-screen-menu": {
+        "blocks": [
+          "examples-screen-menu"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "examples-screen-original": {
+        "blocks": [
+          "examples-screen-original"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "examples-screen-fitted": {
+        "blocks": [
+          "examples-screen-fitted"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "examples-screen-anova": {
+        "blocks": [
+          "examples-screen-anova"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "examples-screen-correlation": {
+        "blocks": [
+          "examples-screen-correlation"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "examples-screen-prediction-input": {
+        "blocks": [
+          "examples-screen-prediction-input"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "examples-screen-prediction": {
+        "blocks": [
+          "examples-screen-prediction"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "examples-screen-xx": {
+        "blocks": [
+          "examples-screen-xx"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "examples-screen-t": {
+        "blocks": [
+          "examples-screen-t"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "examples-insurance-basic-data": {
+        "blocks": [
+          "examples-insurance-basic-data"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "9020  DATA 45,40,60,62,75,81,11\n     5,150,145,148",
+            "replacement": "9020  DATA 45,40,60,62,75,81,115,150,145,148"
+          }
+        ]
+      },
+      "listing-opening-tire-data": {
+        "blocks": [
+          "listing-opening-tire-data"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "9010  DATA 1,1,1,1,1,1,1,0,0,0,0\n     ,0,0,0",
+            "replacement": "9010  DATA 1,1,1,1,1,1,1,0,0,0,0,0,0,0"
+          },
+          {
+            "match": "9020  DATA 10,20,30,40,50,60,70,\n     0,0,0,0,0,0,0",
+            "replacement": "9020  DATA 10,20,30,40,50,60,70,0,0,0,0,0,0,0"
+          },
+          {
+            "match": "9030  DATA 0,0,0,0,0,0,0,1,1,1,1\n     ,1,1,1",
+            "replacement": "9030  DATA 0,0,0,0,0,0,0,1,1,1,1,1,1,1"
+          },
+          {
+            "match": "9040  DATA 0,0,0,0,0,0,0,10,20,3\n     0,40,50,60,70",
+            "replacement": "9040  DATA 0,0,0,0,0,0,0,10,20,30,40,50,60,70"
+          },
+          {
+            "match": "9050  DATA 9.8,12.5,14.9,16.5,22\n     .4,24.1,25.8,15.0,14.5,16.5,",
+            "replacement": "9050  DATA 9.8,12.5,14.9,16.5,22.4,24.1,25.8,15.0,14.5,16.5,"
+          },
+          {
+            "match": "9050  DATA 9.8,12.5,14.9,16.5,22.4,24.1,25.8,15.0,14.5,16.5,\n     19.1,22.3,20.8,22.4",
+            "replacement": "9050  DATA 9.8,12.5,14.9,16.5,22.4,24.1,25.8,15.0,14.5,16.5,19.1,22.3,20.8,22.4"
+          }
+        ]
+      },
+      "listing-opening-equations-data": {
+        "blocks": [
+          "listing-opening-equations-data"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "program": {
+        "blocks": [
+          "listing-opening-main-148-a",
+          "ending-main-152-a"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "11  PRINT \"========================\n     ===================\"",
+            "replacement": "11  PRINT \"===========================================\""
+          },
+          {
+            "match": "13  PRINT \"   MULTIPLE REGRESSION\n      \"",
+            "replacement": "13  PRINT \"   MULTIPLE REGRESSION \""
+          },
+          {
+            "match": "14  PRINT \"      BY SHIN DONG WAN\n       \"",
+            "replacement": "14  PRINT \"      BY SHIN DONG WAN  \""
+          },
+          {
+            "match": "16  PRINT \"  INPUT DATA: DATA MUS\n     T BE IN THE",
+            "replacement": "16  PRINT \"  INPUT DATA: DATA MUST BE IN THE"
+          },
+          {
+            "match": "16  PRINT \"  INPUT DATA: DATA MUST BE IN THE\n         FOLLOWING SEQUENCE\"",
+            "replacement": "16  PRINT \"  INPUT DATA: DATA MUST BE IN THE    FOLLOWING SEQUENCE\""
+          },
+          {
+            "match": "21  PRINT \"1 NUMBER OF OBSERVATIO\n     N AND VARIABLE       AND ETC",
+            "replacement": "21  PRINT \"1 NUMBER OF OBSERVATION AND VARIABLE       AND ETC"
+          },
+          {
+            "match": "21  PRINT \"1 NUMBER OF OBSERVATION AND VARIABLE       AND ETC\n     .\"",
+            "replacement": "21  PRINT \"1 NUMBER OF OBSERVATION AND VARIABLE       AND ETC.\""
+          },
+          {
+            "match": "22  PRINT \"  ND: NUMBER OF OBSERV\n     ATION\"",
+            "replacement": "22  PRINT \"  ND: NUMBER OF OBSERVATION\""
+          },
+          {
+            "match": "23  PRINT \"  NO: NUMBER OF ORIGIN\n     AL VARIABLE\"",
+            "replacement": "23  PRINT \"  NO: NUMBER OF ORIGINAL VARIABLE\""
+          },
+          {
+            "match": "24  PRINT \"  NT: NUMBER OF TRANSG\n     ENERATED VARIABLE\"",
+            "replacement": "24  PRINT \"  NT: NUMBER OF TRANSGENERATED VARIABLE\""
+          },
+          {
+            "match": "25  PRINT \"  NV: NUMBER OF VARIAB\n     LE IN REGRESSION       EQUA",
+            "replacement": "25  PRINT \"  NV: NUMBER OF VARIABLE IN REGRESSION       EQUA"
+          },
+          {
+            "match": "25  PRINT \"  NV: NUMBER OF VARIABLE IN REGRESSION       EQUA\n     TION\"",
+            "replacement": "25  PRINT \"  NV: NUMBER OF VARIABLE IN REGRESSION       EQUATION\""
+          },
+          {
+            "match": "26  PRINT \"  NZ: 0 IF NO ZERO INT\n     ERCEPTION\"",
+            "replacement": "26  PRINT \"  NZ: 0 IF NO ZERO INTERCEPTION\""
+          },
+          {
+            "match": "28  PRINT \"  NF: NUMBER OF CASE I\n     N LACK OF FIT             TES",
+            "replacement": "28  PRINT \"  NF: NUMBER OF CASE IN LACK OF FIT             TES"
+          },
+          {
+            "match": "28  PRINT \"  NF: NUMBER OF CASE IN LACK OF FIT             TES\n     T\"",
+            "replacement": "28  PRINT \"  NF: NUMBER OF CASE IN LACK OF FIT             TEST\""
+          },
+          {
+            "match": "29  PRINT \"      0 IF LACK OF FIT\n      TEST NOT DESIRED\": PRINT \"",
+            "replacement": "29  PRINT \"      0 IF LACK OF FIT TEST NOT DESIRED\": PRINT \""
+          },
+          {
+            "match": "29  PRINT \"      0 IF LACK OF FIT TEST NOT DESIRED\": PRINT \"\n      NL: NUMBER OF EQUATION IN L",
+            "replacement": "29  PRINT \"      0 IF LACK OF FIT TEST NOT DESIRED\": PRINT \" NL: NUMBER OF EQUATION IN L"
+          },
+          {
+            "match": "29  PRINT \"      0 IF LACK OF FIT TEST NOT DESIRED\": PRINT \" NL: NUMBER OF EQUATION IN L\n     *B=H\": PRINT \"      0 \";: PRINT",
+            "replacement": "29  PRINT \"      0 IF LACK OF FIT TEST NOT DESIRED\": PRINT \" NL: NUMBER OF EQUATION IN L*B=H\": PRINT \"      0 \";: PRINT"
+          },
+          {
+            "match": "29  PRINT \"      0 IF LACK OF FIT TEST NOT DESIRED\": PRINT \" NL: NUMBER OF EQUATION IN L*B=H\": PRINT \"      0 \";: PRINT\n      TAB( 10);\"IF TESTING L*B NO",
+            "replacement": "29  PRINT \"      0 IF LACK OF FIT TEST NOT DESIRED\": PRINT \" NL: NUMBER OF EQUATION IN L*B=H\": PRINT \"      0 \";: PRINT TAB( 10);\"IF TESTING L*B NO"
+          },
+          {
+            "match": "29  PRINT \"      0 IF LACK OF FIT TEST NOT DESIRED\": PRINT \" NL: NUMBER OF EQUATION IN L*B=H\": PRINT \"      0 \";: PRINT TAB( 10);\"IF TESTING L*B NO\n     T DESIRED\"",
+            "replacement": "29  PRINT \"      0 IF LACK OF FIT TEST NOT DESIRED\": PRINT \" NL: NUMBER OF EQUATION IN L*B=H\": PRINT \"      0 \";: PRINT TAB( 10);\"IF TESTING L*B NOT DESIRED\""
+          },
+          {
+            "match": "30  NORMAL : PRINT : PRINT \"    T\n     O CONTINUE ENTER ANY KEY\": GET",
+            "replacement": "30  NORMAL : PRINT : PRINT \"    TO CONTINUE ENTER ANY KEY\": GET"
+          },
+          {
+            "match": "30  NORMAL : PRINT : PRINT \"    TO CONTINUE ENTER ANY KEY\": GET\n     T$: HOME",
+            "replacement": "30  NORMAL : PRINT : PRINT \"    TO CONTINUE ENTER ANY KEY\": GET T$: HOME"
+          },
+          {
+            "match": "31  PRINT \"2 OBSERVATION OF ORIGI\n     NAL VARIABLE\"",
+            "replacement": "31  PRINT \"2 OBSERVATION OF ORIGINAL VARIABLE\""
+          },
+          {
+            "match": "32  PRINT \"  D(1, 1),D(2, 1),:::,\n     D(ND, 1):1 ST VAR\": PRINT \"",
+            "replacement": "32  PRINT \"  D(1, 1),D(2, 1),:::,D(ND, 1):1 ST VAR\": PRINT \""
+          },
+          {
+            "match": "32  PRINT \"  D(1, 1),D(2, 1),:::,D(ND, 1):1 ST VAR\": PRINT \"\n      ::::::::::::::::::::::::\"",
+            "replacement": "32  PRINT \"  D(1, 1),D(2, 1),:::,D(ND, 1):1 ST VAR\": PRINT \" ::::::::::::::::::::::::\""
+          },
+          {
+            "match": "33  PRINT \"  D(1,NO),D(2,NO),:::,\n     D(ND,NO):NO TH \"",
+            "replacement": "33  PRINT \"  D(1,NO),D(2,NO),:::,D(ND,NO):NO TH \""
+          },
+          {
+            "match": "34  PRINT \"   *NOTE: D(I,J) IS I\n     TH OBSERVATION",
+            "replacement": "34  PRINT \"   *NOTE: D(I,J) IS ITH OBSERVATION"
+          },
+          {
+            "match": "34  PRINT \"   *NOTE: D(I,J) IS ITH OBSERVATION\n     OF J TN ORIGINAL VARIABLE\"",
+            "replacement": "34  PRINT \"   *NOTE: D(I,J) IS ITH OBSERVATION OF J TN ORIGINAL VARIABLE\""
+          },
+          {
+            "match": "38  PRINT \"3 CODE AND INDEX OF TR\n     ANS.VAR\";: FLASH : PRINT TAB(",
+            "replacement": "38  PRINT \"3 CODE AND INDEX OF TRANS.VAR\";: FLASH : PRINT TAB("
+          },
+          {
+            "match": "38  PRINT \"3 CODE AND INDEX OF TRANS.VAR\";: FLASH : PRINT TAB(\n     32);\"IF NT > 0\": NORMAL",
+            "replacement": "38  PRINT \"3 CODE AND INDEX OF TRANS.VAR\";: FLASH : PRINT TAB(32);\"IF NT > 0\": NORMAL"
+          },
+          {
+            "match": "39  PRINT \"  CD, J1, J2: (NO+1) T\n     H VAR",
+            "replacement": "39  PRINT \"  CD, J1, J2: (NO+1) TH VAR"
+          },
+          {
+            "match": "39  PRINT \"  CD, J1, J2: (NO+1) TH VAR\n         TRNSGENERATED\"",
+            "replacement": "39  PRINT \"  CD, J1, J2: (NO+1) TH VAR    TRNSGENERATED\""
+          },
+          {
+            "match": "41  PRINT \"  CD, J1, J2: (NO+NT)T\n     H VAR",
+            "replacement": "41  PRINT \"  CD, J1, J2: (NO+NT)TH VAR"
+          },
+          {
+            "match": "41  PRINT \"  CD, J1, J2: (NO+NT)TH VAR\n         TRANSGENERATED\"",
+            "replacement": "41  PRINT \"  CD, J1, J2: (NO+NT)TH VAR    TRANSGENERATED\""
+          },
+          {
+            "match": "43  PRINT \"4 INDEX OF DEP AND IND\n     EP VARIABLE\"",
+            "replacement": "43  PRINT \"4 INDEX OF DEP AND INDEP VARIABLE\""
+          },
+          {
+            "match": "44  PRINT \"  DE   :INDEX OF DEPE\n     NDENT VAR.\"",
+            "replacement": "44  PRINT \"  DE   :INDEX OF DEPENDENT VAR.\""
+          },
+          {
+            "match": "45  PRINT \"  IN(1) :INDEX OF 1STI\n     NDEPENDENT VAR.\"",
+            "replacement": "45  PRINT \"  IN(1) :INDEX OF 1STINDEPENDENT VAR.\""
+          },
+          {
+            "match": "47  PRINT \"  IN(NV):INDEX OF NV T\n     HINDEPENDENT VAR.\"",
+            "replacement": "47  PRINT \"  IN(NV):INDEX OF NV THINDEPENDENT VAR.\""
+          },
+          {
+            "match": "50  PRINT \"    TO CONTINUE ENTER\n     ANY KEY\": GET T$: HOME",
+            "replacement": "50  PRINT \"    TO CONTINUE ENTER ANY KEY\": GET T$: HOME"
+          },
+          {
+            "match": "61  PRINT \"5 MATRIX L AND H IN TE\n     STING L*B=H\";: FLASH",
+            "replacement": "61  PRINT \"5 MATRIX L AND H IN TESTING L*B=H\";: FLASH"
+          },
+          {
+            "match": "63  PRINT \"  L( 1,0):::L(1,NV),H(\n     1):  1ST EQUATION\"",
+            "replacement": "63  PRINT \"  L( 1,0):::L(1,NV),H(1):  1ST EQUATION\""
+          },
+          {
+            "match": "64  PRINT \"  ::::::::::::::::::::\n     ::\"",
+            "replacement": "64  PRINT \"  ::::::::::::::::::::::\""
+          },
+          {
+            "match": "65  PRINT \"  L(NL,0):::L(NL,NV),H\n     (NL): NL-TH EQN\"",
+            "replacement": "65  PRINT \"  L(NL,0):::L(NL,NV),H(NL): NL-TH EQN\""
+          },
+          {
+            "match": "66  PRINT \"    *NOTE:L IS STORED\n     IN S IN PROGRAM\"",
+            "replacement": "66  PRINT \"    *NOTE:L IS STORED IN S IN PROGRAM\""
+          },
+          {
+            "match": "67  PRINT \"------------------------\n     -------------------\"",
+            "replacement": "67  PRINT \"-------------------------------------------\""
+          },
+          {
+            "match": "68  PRINT \"    FOR DATA INPUT\n      ENTER D\"",
+            "replacement": "68  PRINT \"    FOR DATA INPUT ENTER D\""
+          },
+          {
+            "match": "69  PRINT \"    TO RETURN TO FIRST\n      ENTER F\"",
+            "replacement": "69  PRINT \"    TO RETURN TO FIRST ENTER F\""
+          },
+          {
+            "match": "70  PRINT \"    TO CONTINUE  ENTER\n      ANY OTHER KEY\"",
+            "replacement": "70  PRINT \"    TO CONTINUE  ENTER ANY OTHER KEY\""
+          },
+          {
+            "match": "71  PRINT \"========================\n     ===================\"",
+            "replacement": "71  PRINT \"===========================================\""
+          },
+          {
+            "match": "85  PRINT \" KEY IN YOUR REGRESSIO\n     N DATA\"",
+            "replacement": "85  PRINT \" KEY IN YOUR REGRESSION DATA\""
+          },
+          {
+            "match": "86  PRINT \" DATA STATEMENT MUST B\n     E BETWEEN\"",
+            "replacement": "86  PRINT \" DATA STATEMENT MUST BE BETWEEN\""
+          },
+          {
+            "match": "101  PRINT \"NUMBER OF DATA\"; TAB(\n     35);ND",
+            "replacement": "101  PRINT \"NUMBER OF DATA\"; TAB(35);ND"
+          },
+          {
+            "match": "102  PRINT \"NUMBER OF ORIGINAL VA\n     RIABLE\"; TAB( 35);NO",
+            "replacement": "102  PRINT \"NUMBER OF ORIGINAL VARIABLE\"; TAB( 35);NO"
+          },
+          {
+            "match": "103  PRINT \"NUMBER OF TRANSGENETE\n     D VARIABLE\"; TAB( 35);NT",
+            "replacement": "103  PRINT \"NUMBER OF TRANSGENETED VARIABLE\"; TAB( 35);NT"
+          },
+          {
+            "match": "104  PRINT \"NUMBER OF INDEPENDENT\n      VARIABLE\"; TAB( 35);NV",
+            "replacement": "104  PRINT \"NUMBER OF INDEPENDENT VARIABLE\"; TAB( 35);NV"
+          },
+          {
+            "match": "106  IF NZ = 0 THEN PRINT \"NO Y\n      INTERCEPT\"; TAB( 35);NZ",
+            "replacement": "106  IF NZ = 0 THEN PRINT \"NO Y INTERCEPT\"; TAB( 35);NZ"
+          },
+          {
+            "match": "107  IF NZ < > 0 THEN PRINT \"YE\n     S Y INTERCEPT\"; TAB( 35);NZ",
+            "replacement": "107  IF NZ < > 0 THEN PRINT \"YES Y INTERCEPT\"; TAB( 35);NZ"
+          },
+          {
+            "match": "108  PRINT \"NUM OF EQUATION IN L*\n     B=H\"; TAB( 35);NL:NS = NV +",
+            "replacement": "108  PRINT \"NUM OF EQUATION IN L*B=H\"; TAB( 35);NL:NS = NV +"
+          },
+          {
+            "match": "108  PRINT \"NUM OF EQUATION IN L*B=H\"; TAB( 35);NL:NS = NV +\n     1",
+            "replacement": "108  PRINT \"NUM OF EQUATION IN L*B=H\"; TAB( 35);NL:NS = NV + 1"
+          },
+          {
+            "match": "109  NORMAL : PRINT : PRINT \"\n     TO CONTINUE ENTER ANY KEY\": GET",
+            "replacement": "109  NORMAL : PRINT : PRINT \" TO CONTINUE ENTER ANY KEY\": GET"
+          },
+          {
+            "match": "109  NORMAL : PRINT : PRINT \" TO CONTINUE ENTER ANY KEY\": GET\n     T$: HOME",
+            "replacement": "109  NORMAL : PRINT : PRINT \" TO CONTINUE ENTER ANY KEY\": GET T$: HOME"
+          },
+          {
+            "match": "110  DIM X(NV + 2),D(ND,NO + NT +\n     3),R(ND),FY(ND),V(ND)",
+            "replacement": "110  DIM X(NV + 2),D(ND,NO + NT + 3),R(ND),FY(ND),V(ND)"
+          },
+          {
+            "match": "111  DIM S(NV + 1,NS + NL + 1),T(\n     NV + 1,NS + NL + 1)",
+            "replacement": "111  DIM S(NV + 1,NS + NL + 1),T( NV + 1,NS + NL + 1)"
+          },
+          {
+            "match": "112  DIM MM(NO + NT + 3),CR(NO +\n     NT,NO + NT),CV(NO + NT,NO +",
+            "replacement": "112  DIM MM(NO + NT + 3),CR(NO + NT,NO + NT),CV(NO + NT,NO +"
+          },
+          {
+            "match": "112  DIM MM(NO + NT + 3),CR(NO + NT,NO + NT),CV(NO + NT,NO +\n     NT)",
+            "replacement": "112  DIM MM(NO + NT + 3),CR(NO + NT,NO + NT),CV(NO + NT,NO + NT)"
+          },
+          {
+            "match": "136  HOME : PRINT \" ORIGINAL VARI\n     ABLE\"",
+            "replacement": "136  HOME : PRINT \" ORIGINAL VARIABLE\""
+          },
+          {
+            "match": "165  PRINT \"INDEX\"; TAB( 10);\"COD\n     E\"; TAB( 20);\"J1\"; TAB( 30);",
+            "replacement": "165  PRINT \"INDEX\"; TAB( 10);\"CODE\"; TAB( 20);\"J1\"; TAB( 30);"
+          },
+          {
+            "match": "165  PRINT \"INDEX\"; TAB( 10);\"CODE\"; TAB( 20);\"J1\"; TAB( 30);\n     \"J2\"",
+            "replacement": "165  PRINT \"INDEX\"; TAB( 10);\"CODE\"; TAB( 20);\"J1\"; TAB( 30);\"J2\""
+          },
+          {
+            "match": "180  READ CD,J1,J2: PRINT NO + K;\n      TAB( 10);CD; TAB( 20);J1; TAB(",
+            "replacement": "180  READ CD,J1,J2: PRINT NO + K; TAB( 10);CD; TAB( 20);J1; TAB("
+          },
+          {
+            "match": "180  READ CD,J1,J2: PRINT NO + K; TAB( 10);CD; TAB( 20);J1; TAB(\n     30);J2",
+            "replacement": "180  READ CD,J1,J2: PRINT NO + K; TAB( 10);CD; TAB( 20);J1; TAB(30);J2"
+          },
+          {
+            "match": "205  HOME : PRINT \"TRANSGENERATED\n      VARIABLE\"",
+            "replacement": "205  HOME : PRINT \"TRANSGENERATED VARIABLE\""
+          },
+          {
+            "match": "220  PRINT \"   DEPENDENT VARIABLE\n      INDEX\"",
+            "replacement": "220  PRINT \"   DEPENDENT VARIABLE INDEX\""
+          },
+          {
+            "match": "250  PRINT \" INDEPENDENT VARIABLE\n      INDEX\"",
+            "replacement": "250  PRINT \" INDEPENDENT VARIABLE INDEX\""
+          },
+          {
+            "match": "380 S(I,J) = S(I,J) + D(K,I1) * D\n     (K,J1)",
+            "replacement": "380 S(I,J) = S(I,J) + D(K,I1) * D(K,J1)"
+          },
+          {
+            "match": "430  GOSUB 2000: REM TRIANGLIZAT\n     ION",
+            "replacement": "430  GOSUB 2000: REM TRIANGLIZATION"
+          },
+          {
+            "match": "440  GOSUB 4000: REM REG COEFFCI\n     ENT",
+            "replacement": "440  GOSUB 4000: REM REG COEFFCIENT"
+          },
+          {
+            "match": "450  GOSUB 4200: REM SIGMA AND\n     VARIANCE",
+            "replacement": "450  GOSUB 4200: REM SIGMA AND VARIANCE"
+          },
+          {
+            "match": "520  GOSUB 800: REM T OF ALPHA 0\n     .05",
+            "replacement": "520  GOSUB 800: REM T OF ALPHA 0.05"
+          },
+          {
+            "match": "550  GOSUB 850: REM T OF ALPHA\n     0.05",
+            "replacement": "550  GOSUB 850: REM T OF ALPHA 0.05"
+          },
+          {
+            "match": "580  FOR I = 1 TO NV:SI(I,I) = SQR\n     (SI(I,I) * VAR)",
+            "replacement": "580  FOR I = 1 TO NV:SI(I,I) = SQR (SI(I,I) * VAR)"
+          },
+          {
+            "match": "610  HOME : PRINT \" * SUMMARY TAB\n     LE\"",
+            "replacement": "610  HOME : PRINT \" * SUMMARY TABLE\""
+          },
+          {
+            "match": "620  PRINT \"------------------------\n     -------------------\"",
+            "replacement": "620  PRINT \"-------------------------------------------\""
+          },
+          {
+            "match": "630  PRINT \"VAR\"; TAB( 5);\"REG.CO\n     EF.\"; TAB( 15);\"STD.ERR.\"; TAB(",
+            "replacement": "630  PRINT \"VAR\"; TAB( 5);\"REG.COEF.\"; TAB( 15);\"STD.ERR.\"; TAB("
+          },
+          {
+            "match": "630  PRINT \"VAR\"; TAB( 5);\"REG.COEF.\"; TAB( 15);\"STD.ERR.\"; TAB(\n     27);\"T VALUE\"",
+            "replacement": "630  PRINT \"VAR\"; TAB( 5);\"REG.COEF.\"; TAB( 15);\"STD.ERR.\"; TAB(27);\"T VALUE\""
+          },
+          {
+            "match": "640  PRINT \"IND. \"; TAB( 7);\"95%\n     CONFIDENCE INTERVAL\"",
+            "replacement": "640  PRINT \"IND. \"; TAB( 7);\"95% CONFIDENCE INTERVAL\""
+          },
+          {
+            "match": "650  PRINT TAB( 7);\"99% CONFIDEN\n     CE INTERVAL\"",
+            "replacement": "650  PRINT TAB( 7);\"99% CONFIDENCE INTERVAL\""
+          },
+          {
+            "match": "660  PRINT \"------------------------\n     -------------------\"",
+            "replacement": "660  PRINT \"-------------------------------------------\""
+          },
+          {
+            "match": "673  IF SG = 0 THEN TB = 99999999\n     9",
+            "replacement": "673  IF SG = 0 THEN TB = 999999999"
+          },
+          {
+            "match": "680  PRINT I1; TAB( 4); INT (A(I)\n      * P + .5) / P; TAB( 15); INT",
+            "replacement": "680  PRINT I1; TAB( 4); INT (A(I) * P + .5) / P; TAB( 15); INT"
+          },
+          {
+            "match": "680  PRINT I1; TAB( 4); INT (A(I) * P + .5) / P; TAB( 15); INT\n      (SI(I,I) * P + .5) / P; TAB(",
+            "replacement": "680  PRINT I1; TAB( 4); INT (A(I) * P + .5) / P; TAB( 15); INT (SI(I,I) * P + .5) / P; TAB("
+          },
+          {
+            "match": "680  PRINT I1; TAB( 4); INT (A(I) * P + .5) / P; TAB( 15); INT (SI(I,I) * P + .5) / P; TAB(\n     27); INT (TB * P + .5) / P",
+            "replacement": "680  PRINT I1; TAB( 4); INT (A(I) * P + .5) / P; TAB( 15); INT (SI(I,I) * P + .5) / P; TAB(27); INT (TB * P + .5) / P"
+          },
+          {
+            "match": "690 LB = A(I) - T5 * SI(I,I):UB =\n     A(I) + T5 * SI(I,I)",
+            "replacement": "690 LB = A(I) - T5 * SI(I,I):UB = A(I) + T5 * SI(I,I)"
+          },
+          {
+            "match": "700  PRINT TAB( 15); INT (LB * P\n      + .5) / P; TAB( 27); INT (U",
+            "replacement": "700  PRINT TAB( 15); INT (LB * P + .5) / P; TAB( 27); INT (U"
+          },
+          {
+            "match": "700  PRINT TAB( 15); INT (LB * P + .5) / P; TAB( 27); INT (U\n     B * P + .5) / P",
+            "replacement": "700  PRINT TAB( 15); INT (LB * P + .5) / P; TAB( 27); INT (UB * P + .5) / P"
+          },
+          {
+            "match": "710 LB = A(I) - T1 * SI(I,I):UB =\n     A(I) + T1 * SI(I,I)",
+            "replacement": "710 LB = A(I) - T1 * SI(I,I):UB = A(I) + T1 * SI(I,I)"
+          },
+          {
+            "match": "715  PRINT TAB( 15); INT (LB * P\n      + .5) / P; TAB( 27); INT (U",
+            "replacement": "715  PRINT TAB( 15); INT (LB * P + .5) / P; TAB( 27); INT (U"
+          },
+          {
+            "match": "715  PRINT TAB( 15); INT (LB * P + .5) / P; TAB( 27); INT (U\n     B * P + .5) / P",
+            "replacement": "715  PRINT TAB( 15); INT (LB * P + .5) / P; TAB( 27); INT (UB * P + .5) / P"
+          },
+          {
+            "match": "719  PRINT \".....................\n     ..................\"",
+            "replacement": "719  PRINT \".......................................\""
+          },
+          {
+            "match": "720  IF INT ((I / 4 - INT (I /\n     4)) * 4 + .05) * SGN (I / 4",
+            "replacement": "720  IF INT ((I / 4 - INT (I / 4)) * 4 + .05) * SGN (I / 4"
+          },
+          {
+            "match": "720  IF INT ((I / 4 - INT (I / 4)) * 4 + .05) * SGN (I / 4\n     ) < .5 THEN GET T$",
+            "replacement": "720  IF INT ((I / 4 - INT (I / 4)) * 4 + .05) * SGN (I / 4) < .5 THEN GET T$"
+          },
+          {
+            "match": "735  PRINT \"---------------------\n     ------------------\"",
+            "replacement": "735  PRINT \"---------------------------------------\""
+          },
+          {
+            "match": "745  PRINT \"  R SQUARE\"; TAB( 25)\n     ;RQ",
+            "replacement": "745  PRINT \"  R SQUARE\"; TAB( 25);RQ"
+          },
+          {
+            "match": "751  PRINT \"  STANDARD ERROR\"; TAB(\n     25);SGM",
+            "replacement": "751  PRINT \"  STANDARD ERROR\"; TAB(25);SGM"
+          },
+          {
+            "match": "752  PRINT \"  MEAN SQ. ERROR\"; TAB(\n     25);VAR",
+            "replacement": "752  PRINT \"  MEAN SQ. ERROR\"; TAB(25);VAR"
+          },
+          {
+            "match": "754  PRINT \"  CRITICAL T 0.05\"; TAB(\n     25);T5",
+            "replacement": "754  PRINT \"  CRITICAL T 0.05\"; TAB(25);T5"
+          },
+          {
+            "match": "755  PRINT \"  CRITICAL T 0.01\"; TAB(\n     25);T1",
+            "replacement": "755  PRINT \"  CRITICAL T 0.01\"; TAB(25);T1"
+          },
+          {
+            "match": "758  PRINT \"---------------------\n     ------------------\": IF NF >",
+            "replacement": "758  PRINT \"---------------------------------------\": IF NF >"
+          },
+          {
+            "match": "758  PRINT \"---------------------------------------\": IF NF >\n     0 THEN C6 = 1: GOSUB 18000:C",
+            "replacement": "758  PRINT \"---------------------------------------\": IF NF > 0 THEN C6 = 1: GOSUB 18000:C"
+          },
+          {
+            "match": "758  PRINT \"---------------------------------------\": IF NF > 0 THEN C6 = 1: GOSUB 18000:C\n     6 = 0",
+            "replacement": "758  PRINT \"---------------------------------------\": IF NF > 0 THEN C6 = 1: GOSUB 18000:C6 = 0"
+          },
+          {
+            "match": "759  IF C1 = 1 THEN RETURN : IF\n     NL > 0C7 = 1: GOSUB 8000:C7 =",
+            "replacement": "759  IF C1 = 1 THEN RETURN : IF NL > 0C7 = 1: GOSUB 8000:C7 ="
+          },
+          {
+            "match": "759  IF C1 = 1 THEN RETURN : IF NL > 0C7 = 1: GOSUB 8000:C7 =\n     0",
+            "replacement": "759  IF C1 = 1 THEN RETURN : IF NL > 0C7 = 1: GOSUB 8000:C7 = 0"
+          },
+          {
+            "match": "760  PRINT \"    TO SEE MENU TABLE\n      ENTER ANY KEY\": GET T$: HOME",
+            "replacement": "760  PRINT \"    TO SEE MENU TABLE ENTER ANY KEY\": GET T$: HOME"
+          },
+          {
+            "match": "761  PRINT \" SELECT WHAT YOU WANT\n     \": PRINT",
+            "replacement": "761  PRINT \" SELECT WHAT YOU WANT\": PRINT"
+          },
+          {
+            "match": "784  GET A$:C1 = 0:C2 = NO + NT: IF\n     A$ = \"P\" THEN GOSUB 19000",
+            "replacement": "784  GET A$:C1 = 0:C2 = NO + NT: IF A$ = \"P\" THEN GOSUB 19000"
+          },
+          {
+            "match": "785  IF A$ = \"F\" THEN GOSUB 1000\n     0",
+            "replacement": "785  IF A$ = \"F\" THEN GOSUB 10000"
+          },
+          {
+            "match": "786  IF A$ = \"R\" THEN GOSUB 1300\n     0",
+            "replacement": "786  IF A$ = \"R\" THEN GOSUB 13000"
+          },
+          {
+            "match": "787  IF A$ = \"I\" THEN GOSUB 1100\n     0",
+            "replacement": "787  IF A$ = \"I\" THEN GOSUB 11000"
+          },
+          {
+            "match": "788  IF A$ = \"A\" THEN GOSUB 1200\n     0",
+            "replacement": "788  IF A$ = \"A\" THEN GOSUB 12000"
+          },
+          {
+            "match": "790  IF A$ = \"G\" THEN GOSUB 1400\n     0",
+            "replacement": "790  IF A$ = \"G\" THEN GOSUB 14000"
+          },
+          {
+            "match": "791  IF A$ = \"C\" THEN GOSUB 1500\n     0",
+            "replacement": "791  IF A$ = \"C\" THEN GOSUB 15000"
+          },
+          {
+            "match": "792  IF A$ = \"T\" THEN GOSUB 1600\n     0",
+            "replacement": "792  IF A$ = \"T\" THEN GOSUB 16000"
+          },
+          {
+            "match": "796  IF A$ = \"D\" THEN HOME : PRINT\n     \" ORIGINAL & TRANSGENERATED",
+            "replacement": "796  IF A$ = \"D\" THEN HOME : PRINT \" ORIGINAL & TRANSGENERATED"
+          },
+          {
+            "match": "796  IF A$ = \"D\" THEN HOME : PRINT \" ORIGINAL & TRANSGENERATED\n     VARIABLE\": GOSUB 3000",
+            "replacement": "796  IF A$ = \"D\" THEN HOME : PRINT \" ORIGINAL & TRANSGENERATED VARIABLE\": GOSUB 3000"
+          },
+          {
+            "match": "799  PRINT \"  TO RETURN TO MENU E\n     NTER ANY KEY\": GET T$: TEXT",
+            "replacement": "799  PRINT \"  TO RETURN TO MENU ENTER ANY KEY\": GET T$: TEXT"
+          },
+          {
+            "match": "799  PRINT \"  TO RETURN TO MENU ENTER ANY KEY\": GET T$: TEXT\n     : HOME : GOTO 761",
+            "replacement": "799  PRINT \"  TO RETURN TO MENU ENTER ANY KEY\": GET T$: TEXT: HOME : GOTO 761"
+          },
+          {
+            "match": "811 Z(1) = 12.706:Z(2) = 4.302:Z(\n     3) = 3.182",
+            "replacement": "811 Z(1) = 12.706:Z(2) = 4.302:Z(3) = 3.182"
+          },
+          {
+            "match": "812 Z(4) = 2.776:Z(5) = 2.571:Z(6\n     ) = 2.447",
+            "replacement": "812 Z(4) = 2.776:Z(5) = 2.571:Z(6) = 2.447"
+          },
+          {
+            "match": "813 Z(7) = 2.365:Z(8) = 2.306:Z(9\n     ) = 2.262",
+            "replacement": "813 Z(7) = 2.365:Z(8) = 2.306:Z(9) = 2.262"
+          },
+          {
+            "match": "814 Z(10) = 2.228:Z(11) = 2.201:Z\n     (12) = 2.179",
+            "replacement": "814 Z(10) = 2.228:Z(11) = 2.201:Z(12) = 2.179"
+          },
+          {
+            "match": "815 Z(13) = 2.160:Z(14) = 2.145:Z\n     (15) = 2.131",
+            "replacement": "815 Z(13) = 2.160:Z(14) = 2.145:Z(15) = 2.131"
+          },
+          {
+            "match": "816 Z(16) = 2.120:Z(17) = 2.110:Z\n     (18) = 2.101",
+            "replacement": "816 Z(16) = 2.120:Z(17) = 2.110:Z(18) = 2.101"
+          },
+          {
+            "match": "817 Z(19) = 2.093:Z(20) = 2.086:Z\n     (21) = 2.080",
+            "replacement": "817 Z(19) = 2.093:Z(20) = 2.086:Z(21) = 2.080"
+          },
+          {
+            "match": "818 Z(22) = 2.074:Z(23) = 2.069:Z\n     (24) = 2.064",
+            "replacement": "818 Z(22) = 2.074:Z(23) = 2.069:Z(24) = 2.064"
+          },
+          {
+            "match": "819 Z(25) = 2.060:Z(26) = 2.056:Z\n     (27) = 2.052",
+            "replacement": "819 Z(25) = 2.060:Z(26) = 2.056:Z(27) = 2.052"
+          },
+          {
+            "match": "820 Z(28) = 2.048:Z(29) = 2.045:Z\n     (30) = 2.042",
+            "replacement": "820 Z(28) = 2.048:Z(29) = 2.045:Z(30) = 2.042"
+          },
+          {
+            "match": "827  IF EF < 41 THEN TV = 2.105 -\n     0.0021 * EF",
+            "replacement": "827  IF EF < 41 THEN TV = 2.105 - 0.0021 * EF"
+          },
+          {
+            "match": "829  IF EF < 61 THEN TV = 2.063 -\n     0.00105 * EF",
+            "replacement": "829  IF EF < 61 THEN TV = 2.063 - 0.00105 * EF"
+          },
+          {
+            "match": "835 A1 = EF * EF - 2.143 * EF + 1\n     .696",
+            "replacement": "835 A1 = EF * EF - 2.143 * EF + 1.696"
+          },
+          {
+            "match": "861 Z(1) = 63.657:Z(2) = 9.925:Z(\n     3) = 5.841",
+            "replacement": "861 Z(1) = 63.657:Z(2) = 9.925:Z(3) = 5.841"
+          },
+          {
+            "match": "862 Z(4) = 4.604:Z(5) = 4.032:Z(6\n     ) = 3.707",
+            "replacement": "862 Z(4) = 4.604:Z(5) = 4.032:Z(6) = 3.707"
+          },
+          {
+            "match": "863 Z(7) = 3.499:Z(8) = 3.355:Z(9\n     ) = 3.250",
+            "replacement": "863 Z(7) = 3.499:Z(8) = 3.355:Z(9) = 3.250"
+          },
+          {
+            "match": "864 Z(10) = 3.169:Z(11) = 3.106:Z\n     (12) = 3.055",
+            "replacement": "864 Z(10) = 3.169:Z(11) = 3.106:Z(12) = 3.055"
+          },
+          {
+            "match": "865 Z(13) = 3.012:Z(14) = 2.977:Z\n     (15) = 2.947",
+            "replacement": "865 Z(13) = 3.012:Z(14) = 2.977:Z(15) = 2.947"
+          },
+          {
+            "match": "866 Z(16) = 2.921:Z(17) = 2.898:Z\n     (18) = 2.878",
+            "replacement": "866 Z(16) = 2.921:Z(17) = 2.898:Z(18) = 2.878"
+          },
+          {
+            "match": "867 Z(19) = 2.861:Z(20) = 2.845:Z\n     (21) = 2.831",
+            "replacement": "867 Z(19) = 2.861:Z(20) = 2.845:Z(21) = 2.831"
+          },
+          {
+            "match": "868 Z(22) = 2.819:Z(23) = 2.807:Z\n     (24) = 2.797",
+            "replacement": "868 Z(22) = 2.819:Z(23) = 2.807:Z(24) = 2.797"
+          },
+          {
+            "match": "869 Z(25) = 2.787:Z(26) = 2.779:Z\n     (27) = 2.771",
+            "replacement": "869 Z(25) = 2.787:Z(26) = 2.779:Z(27) = 2.771"
+          },
+          {
+            "match": "870 Z(28) = 2.763:Z(29) = 2.756:Z\n     (30) = 2.75",
+            "replacement": "870 Z(28) = 2.763:Z(29) = 2.756:Z(30) = 2.75"
+          },
+          {
+            "match": "877  IF EF < 41 THEN TV = 2.888 -\n     0.0046 * EF",
+            "replacement": "877  IF EF < 41 THEN TV = 2.888 - 0.0046 * EF"
+          },
+          {
+            "match": "879  IF EF < 61 THEN TV = 2.792 -\n     0.0022 * EF",
+            "replacement": "879  IF EF < 61 THEN TV = 2.792 - 0.0022 * EF"
+          },
+          {
+            "match": "881  IF EF < 121 THEN TV = 2.703 -\n     0.043 * EF / 60",
+            "replacement": "881  IF EF < 121 THEN TV = 2.703 - 0.043 * EF / 60"
+          },
+          {
+            "match": "885 A1 = EF * EF - 3.185 * EF + 4\n     .212",
+            "replacement": "885 A1 = EF * EF - 3.185 * EF + 4.212"
+          },
+          {
+            "match": "1000  REM CONSTRUCTION OF TRANS\n     GENERATED VARIABLE",
+            "replacement": "1000  REM CONSTRUCTION OF TRANSGENERATED VARIABLE"
+          },
+          {
+            "match": "1020  IF CD = 1 THEN D(I,NO + K) =\n     D(I,J1) * D(I,J2)",
+            "replacement": "1020  IF CD = 1 THEN D(I,NO + K) = D(I,J1) * D(I,J2)"
+          },
+          {
+            "match": "1030  IF CD = 2 THEN D(I,NO + K) =\n     D(I,J1) ^ J2",
+            "replacement": "1030  IF CD = 2 THEN D(I,NO + K) = D(I,J1) ^ J2"
+          },
+          {
+            "match": "1040  IF CD = 3 THEN D(I,NO + K) =\n     D(I,J1) + D(I,J2)",
+            "replacement": "1040  IF CD = 3 THEN D(I,NO + K) = D(I,J1) + D(I,J2)"
+          },
+          {
+            "match": "1050  IF CD = 4 THEN D(I,NO + K) =\n     D(I,J1) - D(I,J2)",
+            "replacement": "1050  IF CD = 4 THEN D(I,NO + K) = D(I,J1) - D(I,J2)"
+          },
+          {
+            "match": "1060  IF CD = 5 THEN D(I,NO + K) =\n      EXP (D(I,J1))",
+            "replacement": "1060  IF CD = 5 THEN D(I,NO + K) = EXP (D(I,J1))"
+          },
+          {
+            "match": "1070  IF CD = 6 THEN D(I,NO + K) =\n      LOG (D(I,J1)) / LOG (10)",
+            "replacement": "1070  IF CD = 6 THEN D(I,NO + K) = LOG (D(I,J1)) / LOG (10)"
+          },
+          {
+            "match": "1080  IF CD = 7 THEN D(I,NO + K) =\n      SQR (D(I,J1))",
+            "replacement": "1080  IF CD = 7 THEN D(I,NO + K) = SQR (D(I,J1))"
+          },
+          {
+            "match": "1090  IF CD = 8 THEN D(I,NO + K) =\n      SIN (D(I,J1))",
+            "replacement": "1090  IF CD = 8 THEN D(I,NO + K) = SIN (D(I,J1))"
+          },
+          {
+            "match": "1100  IF CD = 9 THEN D(I,NO + K) =\n      COS (D(I,J1))",
+            "replacement": "1100  IF CD = 9 THEN D(I,NO + K) = COS (D(I,J1))"
+          },
+          {
+            "match": "1110  IF CD = 10 THEN D(I,NO + K)\n      = ATN (D(I,J1))",
+            "replacement": "1110  IF CD = 10 THEN D(I,NO + K) = ATN (D(I,J1))"
+          },
+          {
+            "match": "1120  IF CD = 11 THEN D(I,NO + K)\n      = D(I,J1) + J2",
+            "replacement": "1120  IF CD = 11 THEN D(I,NO + K) = D(I,J1) + J2"
+          },
+          {
+            "match": "1130  IF CD = 12 THEN D(I,NO + K)\n      = D(I,J1) * J2",
+            "replacement": "1130  IF CD = 12 THEN D(I,NO + K) = D(I,J1) * J2"
+          },
+          {
+            "match": "1140  IF CD = 13 THEN D(I,NO + K)\n      = 1 / D(I,J)",
+            "replacement": "1140  IF CD = 13 THEN D(I,NO + K) = 1 / D(I,J)"
+          },
+          {
+            "match": "1150  IF CD = 14 THEN D(I,NO + K)\n      = D(I,J1) ^ D(I,J2)",
+            "replacement": "1150  IF CD = 14 THEN D(I,NO + K) = D(I,J1) ^ D(I,J2)"
+          },
+          {
+            "match": "1160  IF CD = 15 THEN D(I,NO + K)\n      = SQR (D(I,J1)) + SQR (D(",
+            "replacement": "1160  IF CD = 15 THEN D(I,NO + K) = SQR (D(I,J1)) + SQR (D("
+          },
+          {
+            "match": "1160  IF CD = 15 THEN D(I,NO + K) = SQR (D(I,J1)) + SQR (D(\n     I,J1) + 1)",
+            "replacement": "1160  IF CD = 15 THEN D(I,NO + K) = SQR (D(I,J1)) + SQR (D(I,J1) + 1)"
+          },
+          {
+            "match": "1170  IF CD = 16 THEN D(I,NO + K)\n      = ATN (D(I,J1) / SQR ( -",
+            "replacement": "1170  IF CD = 16 THEN D(I,NO + K) = ATN (D(I,J1) / SQR ( -"
+          },
+          {
+            "match": "1170  IF CD = 16 THEN D(I,NO + K) = ATN (D(I,J1) / SQR ( -\n     D(I,J1) * D(I,J1) + 1))",
+            "replacement": "1170  IF CD = 16 THEN D(I,NO + K) = ATN (D(I,J1) / SQR ( - D(I,J1) * D(I,J1) + 1))"
+          },
+          {
+            "match": "1180  IF CD = 17 THEN D(I,NO + K)\n      = J2 ^ D(I,J1)",
+            "replacement": "1180  IF CD = 17 THEN D(I,NO + K) = J2 ^ D(I,J1)"
+          },
+          {
+            "match": "1190  IF CD = 18 THEN D(I,NO + K)\n      = LOG (D(I,J1))",
+            "replacement": "1190  IF CD = 18 THEN D(I,NO + K) = LOG (D(I,J1))"
+          },
+          {
+            "match": "1265 MM(NO + K) = MM(NO + K) + D(\n     I,NO + K)",
+            "replacement": "1265 MM(NO + K) = MM(NO + K) + D(I,NO + K)"
+          },
+          {
+            "match": "1612 S(I,J) = SS(I,J): PRINT S(I,\n     J),I,J",
+            "replacement": "1612 S(I,J) = SS(I,J): PRINT S(I,J),I,J"
+          },
+          {
+            "match": "2110  IF J = P THEN T(P,J) = SQR\n     (S(P,J) - TS)",
+            "replacement": "2110  IF J = P THEN T(P,J) = SQR (S(P,J) - TS)"
+          },
+          {
+            "match": "2120  IF J > P THEN T(P,J) = (S(P\n     ,J) - TS) / T(P,P)",
+            "replacement": "2120  IF J > P THEN T(P,J) = (S(P,J) - TS) / T(P,P)"
+          },
+          {
+            "match": "3050 K1 = 4 * KK - 3 + C1:K2 = K1\n      + 1:K3 = K1 + 2:K4 = K1 + 3",
+            "replacement": "3050 K1 = 4 * KK - 3 + C1:K2 = K1 + 1:K3 = K1 + 2:K4 = K1 + 3"
+          },
+          {
+            "match": "3100  PRINT TAB( 1);K1; TAB( 11)\n     ;K2; TAB( 21);K3; TAB( 31);K",
+            "replacement": "3100  PRINT TAB( 1);K1; TAB( 11);K2; TAB( 21);K3; TAB( 31);K"
+          },
+          {
+            "match": "3100  PRINT TAB( 1);K1; TAB( 11);K2; TAB( 21);K3; TAB( 31);K\n     4",
+            "replacement": "3100  PRINT TAB( 1);K1; TAB( 11);K2; TAB( 21);K3; TAB( 31);K4"
+          },
+          {
+            "match": "3120  PRINT \"....................\n     ...................\"",
+            "replacement": "3120  PRINT \".......................................\""
+          },
+          {
+            "match": "3200  PRINT TAB( 1); INT (D(I,K1\n     ) * P + .5) / P; TAB( 11); INT",
+            "replacement": "3200  PRINT TAB( 1); INT (D(I,K1) * P + .5) / P; TAB( 11); INT"
+          },
+          {
+            "match": "3200  PRINT TAB( 1); INT (D(I,K1) * P + .5) / P; TAB( 11); INT\n     (D(I,K2) * P + .5) / P; TAB(",
+            "replacement": "3200  PRINT TAB( 1); INT (D(I,K1) * P + .5) / P; TAB( 11); INT (D(I,K2) * P + .5) / P; TAB("
+          },
+          {
+            "match": "3200  PRINT TAB( 1); INT (D(I,K1) * P + .5) / P; TAB( 11); INT (D(I,K2) * P + .5) / P; TAB(\n     21); INT (D(I,K3) * P + .5) /",
+            "replacement": "3200  PRINT TAB( 1); INT (D(I,K1) * P + .5) / P; TAB( 11); INT (D(I,K2) * P + .5) / P; TAB(21); INT (D(I,K3) * P + .5) /"
+          },
+          {
+            "match": "3200  PRINT TAB( 1); INT (D(I,K1) * P + .5) / P; TAB( 11); INT (D(I,K2) * P + .5) / P; TAB(21); INT (D(I,K3) * P + .5) /\n     P; TAB( 31); INT (D(I,K4) *",
+            "replacement": "3200  PRINT TAB( 1); INT (D(I,K1) * P + .5) / P; TAB( 11); INT (D(I,K2) * P + .5) / P; TAB(21); INT (D(I,K3) * P + .5) / P; TAB( 31); INT (D(I,K4) *"
+          },
+          {
+            "match": "3200  PRINT TAB( 1); INT (D(I,K1) * P + .5) / P; TAB( 11); INT (D(I,K2) * P + .5) / P; TAB(21); INT (D(I,K3) * P + .5) / P; TAB( 31); INT (D(I,K4) *\n     P + .5) / P",
+            "replacement": "3200  PRINT TAB( 1); INT (D(I,K1) * P + .5) / P; TAB( 11); INT (D(I,K2) * P + .5) / P; TAB(21); INT (D(I,K3) * P + .5) / P; TAB( 31); INT (D(I,K4) * P + .5) / P"
+          },
+          {
+            "match": "3240  PRINT \"....................\n     ...................\"",
+            "replacement": "3240  PRINT \".......................................\""
+          },
+          {
+            "match": "3250  PRINT TAB( 1); INT (MM(K1)\n      * P + .5) / P; TAB( 11); INT",
+            "replacement": "3250  PRINT TAB( 1); INT (MM(K1) * P + .5) / P; TAB( 11); INT"
+          },
+          {
+            "match": "3250  PRINT TAB( 1); INT (MM(K1) * P + .5) / P; TAB( 11); INT\n     (MM(K2) * P + .5) / P; TAB(",
+            "replacement": "3250  PRINT TAB( 1); INT (MM(K1) * P + .5) / P; TAB( 11); INT (MM(K2) * P + .5) / P; TAB("
+          },
+          {
+            "match": "3250  PRINT TAB( 1); INT (MM(K1) * P + .5) / P; TAB( 11); INT (MM(K2) * P + .5) / P; TAB(\n     21); INT (MM(K3) * P + .5) /",
+            "replacement": "3250  PRINT TAB( 1); INT (MM(K1) * P + .5) / P; TAB( 11); INT (MM(K2) * P + .5) / P; TAB(21); INT (MM(K3) * P + .5) /"
+          },
+          {
+            "match": "3250  PRINT TAB( 1); INT (MM(K1) * P + .5) / P; TAB( 11); INT (MM(K2) * P + .5) / P; TAB(21); INT (MM(K3) * P + .5) /\n     P; TAB( 31); INT (MM(K4) * P",
+            "replacement": "3250  PRINT TAB( 1); INT (MM(K1) * P + .5) / P; TAB( 11); INT (MM(K2) * P + .5) / P; TAB(21); INT (MM(K3) * P + .5) / P; TAB( 31); INT (MM(K4) * P"
+          },
+          {
+            "match": "3250  PRINT TAB( 1); INT (MM(K1) * P + .5) / P; TAB( 11); INT (MM(K2) * P + .5) / P; TAB(21); INT (MM(K3) * P + .5) / P; TAB( 31); INT (MM(K4) * P\n     ) / P",
+            "replacement": "3250  PRINT TAB( 1); INT (MM(K1) * P + .5) / P; TAB( 11); INT (MM(K2) * P + .5) / P; TAB(21); INT (MM(K3) * P + .5) / P; TAB( 31); INT (MM(K4) * P) / P"
+          },
+          {
+            "match": "3260  PRINT \"....................\n     ...................\"",
+            "replacement": "3260  PRINT \".......................................\""
+          },
+          {
+            "match": "3400  PRINT : PRINT \"    TO CONTI\n     NUE ENTER ANY KEY\": GET T$: HOME",
+            "replacement": "3400  PRINT : PRINT \"    TO CONTINUE ENTER ANY KEY\": GET T$: HOME"
+          },
+          {
+            "match": "3410 OT = NO + NT: IF K1 = OT THEN\n      RETURN",
+            "replacement": "3410 OT = NO + NT: IF K1 = OT THEN RETURN"
+          },
+          {
+            "match": "4020 B(NV) = T(NV,NV + 1) / T(NV,\n     NV)",
+            "replacement": "4020 B(NV) = T(NV,NV + 1) / T(NV,NV)"
+          },
+          {
+            "match": "4060 TS = TS + T(NV - K,NV - J) *\n     B(NV - J)",
+            "replacement": "4060 TS = TS + T(NV - K,NV - J) * B(NV - J)"
+          },
+          {
+            "match": "4080 B(NV - J) = (T(NV - K,NV + 1\n     ) - TS) / T(NV - K,NV - K)",
+            "replacement": "4080 B(NV - J) = (T(NV - K,NV + 1) - TS) / T(NV - K,NV - K)"
+          },
+          {
+            "match": "4275 RQ = (SR - MY * MY * ND) / (\n     SY - MY * MY * ND)",
+            "replacement": "4275 RQ = (SR - MY * MY * ND) / (SY - MY * MY * ND)"
+          },
+          {
+            "match": "4276  IF ND = NV THEN VAR = 0: GOTO\n     4290",
+            "replacement": "4276  IF ND = NV THEN VAR = 0: GOTO 4290"
+          },
+          {
+            "match": "8001  HOME : IF NL = 0 THEN PRINT\n     \" DATA ERROR : NL=0 IN YOUR",
+            "replacement": "8001  HOME : IF NL = 0 THEN PRINT \" DATA ERROR : NL=0 IN YOUR"
+          },
+          {
+            "match": "8001  HOME : IF NL = 0 THEN PRINT \" DATA ERROR : NL=0 IN YOUR\n      DATA\": RETURN",
+            "replacement": "8001  HOME : IF NL = 0 THEN PRINT \" DATA ERROR : NL=0 IN YOUR DATA\": RETURN"
+          },
+          {
+            "match": "8030  NEXT I: READ H(J - NV - 1):\n      PRINT : PRINT H(J - NV - 1)",
+            "replacement": "8030  NEXT I: READ H(J - NV - 1): PRINT : PRINT H(J - NV - 1)"
+          },
+          {
+            "match": "8030  NEXT I: READ H(J - NV - 1): PRINT : PRINT H(J - NV - 1)\n     : PRINT : NEXT J",
+            "replacement": "8030  NEXT I: READ H(J - NV - 1): PRINT : PRINT H(J - NV - 1): PRINT : NEXT J"
+          },
+          {
+            "match": "8035  PRINT : PRINT \" TO CONTINUE\n      ENTER ANY KEY\": GET T$:",
+            "replacement": "8035  PRINT : PRINT \" TO CONTINUE ENTER ANY KEY\": GET T$:"
+          },
+          {
+            "match": "8080  FOR I = 0 TO NL: FOR J = 0 TO\n     NL",
+            "replacement": "8080  FOR I = 0 TO NL: FOR J = 0 TO NL"
+          },
+          {
+            "match": "8090  FOR K = 1 TO NV:G(I,J) = G(\n     I,J) + T(K,NV + 1 + J) * T(K",
+            "replacement": "8090  FOR K = 1 TO NV:G(I,J) = G(I,J) + T(K,NV + 1 + J) * T(K"
+          },
+          {
+            "match": "8090  FOR K = 1 TO NV:G(I,J) = G(I,J) + T(K,NV + 1 + J) * T(K\n     ,NV + 1 + I)",
+            "replacement": "8090  FOR K = 1 TO NV:G(I,J) = G(I,J) + T(K,NV + 1 + J) * T(K,NV + 1 + I)"
+          },
+          {
+            "match": "8120  FOR I = 1 TO NL:G(I,NL + 1)\n      = 0: FOR K = 1 TO NV",
+            "replacement": "8120  FOR I = 1 TO NL:G(I,NL + 1) = 0: FOR K = 1 TO NV"
+          },
+          {
+            "match": "8130 G(I,NL + 1) = G(I,NL + 1) +\n     T(K,NV + 1) * T(K,NV + 1 + I",
+            "replacement": "8130 G(I,NL + 1) = G(I,NL + 1) + T(K,NV + 1) * T(K,NV + 1 + I"
+          },
+          {
+            "match": "8130 G(I,NL + 1) = G(I,NL + 1) + T(K,NV + 1) * T(K,NV + 1 + I\n     )",
+            "replacement": "8130 G(I,NL + 1) = G(I,NL + 1) + T(K,NV + 1) * T(K,NV + 1 + I)"
+          },
+          {
+            "match": "8160  FOR I = 1 TO NL: FOR J = 1 TO\n     NV",
+            "replacement": "8160  FOR I = 1 TO NL: FOR J = 1 TO NV"
+          },
+          {
+            "match": "8200 WS = WS + T(I,NL + 1) * T(I,\n     NL + 1)",
+            "replacement": "8200 WS = WS + T(I,NL + 1) * T(I,NL + 1)"
+          },
+          {
+            "match": "10005  PRINT \" FITTED VALUE AND R\n     ESIDUAL\"",
+            "replacement": "10005  PRINT \" FITTED VALUE AND RESIDUAL\""
+          },
+          {
+            "match": "10020 FY(I) = 0: IF NZ > 0 THEN F\n     Y(I) = A(1)",
+            "replacement": "10020 FY(I) = 0: IF NZ > 0 THEN FY(I) = A(1)"
+          },
+          {
+            "match": "10035 K1 = IN(K):K2 = K: IF NZ >\n     0 THEN K1 = IN(K + 1):K2 = K",
+            "replacement": "10035 K1 = IN(K):K2 = K: IF NZ > 0 THEN K1 = IN(K + 1):K2 = K"
+          },
+          {
+            "match": "10035 K1 = IN(K):K2 = K: IF NZ > 0 THEN K1 = IN(K + 1):K2 = K\n      + 1",
+            "replacement": "10035 K1 = IN(K):K2 = K: IF NZ > 0 THEN K1 = IN(K + 1):K2 = K + 1"
+          },
+          {
+            "match": "10040 FY(I) = FY(I) + D(I,K1) * A\n     (K2)",
+            "replacement": "10040 FY(I) = FY(I) + D(I,K1) * A(K2)"
+          },
+          {
+            "match": "10070  PRINT \"--------------------\n     --------------------\"",
+            "replacement": "10070  PRINT \"----------------------------------------\""
+          },
+          {
+            "match": "10080  PRINT \"Y\"; TAB( 10);\"FITTE\n     D Y\"; TAB( 25);\"RESIDUAL\"",
+            "replacement": "10080  PRINT \"Y\"; TAB( 10);\"FITTED Y\"; TAB( 25);\"RESIDUAL\""
+          },
+          {
+            "match": "10090  PRINT \"--------------------\n     --------------------\"",
+            "replacement": "10090  PRINT \"----------------------------------------\""
+          },
+          {
+            "match": "10100  FOR I = 1 TO ND: PRINT INT\n     (D(I,DE) * P + .5) / P; TAB(",
+            "replacement": "10100  FOR I = 1 TO ND: PRINT INT (D(I,DE) * P + .5) / P; TAB("
+          },
+          {
+            "match": "10100  FOR I = 1 TO ND: PRINT INT (D(I,DE) * P + .5) / P; TAB(\n     10); INT (FY(I) * P + .5) /",
+            "replacement": "10100  FOR I = 1 TO ND: PRINT INT (D(I,DE) * P + .5) / P; TAB(10); INT (FY(I) * P + .5) /"
+          },
+          {
+            "match": "10100  FOR I = 1 TO ND: PRINT INT (D(I,DE) * P + .5) / P; TAB(10); INT (FY(I) * P + .5) /\n     P; TAB( 25); INT (R(I) * P +",
+            "replacement": "10100  FOR I = 1 TO ND: PRINT INT (D(I,DE) * P + .5) / P; TAB(10); INT (FY(I) * P + .5) / P; TAB( 25); INT (R(I) * P +"
+          },
+          {
+            "match": "10100  FOR I = 1 TO ND: PRINT INT (D(I,DE) * P + .5) / P; TAB(10); INT (FY(I) * P + .5) / P; TAB( 25); INT (R(I) * P +\n     .5)  P: NEXT I",
+            "replacement": "10100  FOR I = 1 TO ND: PRINT INT (D(I,DE) * P + .5) / P; TAB(10); INT (FY(I) * P + .5) / P; TAB( 25); INT (R(I) * P + .5)  P: NEXT I"
+          },
+          {
+            "match": "10110  PRINT \"--------------------\n     --------------------\"",
+            "replacement": "10110  PRINT \"----------------------------------------\""
+          },
+          {
+            "match": "11095  FOR II = 1 TO NV:T(II,NS) =\n     0: NEXT II",
+            "replacement": "11095  FOR II = 1 TO NV:T(II,NS) = 0: NEXT II"
+          },
+          {
+            "match": "11200  FOR I = 1 TO NV: FOR J = I\n     TO NV",
+            "replacement": "11200  FOR I = 1 TO NV: FOR J = I TO NV"
+          },
+          {
+            "match": "11220 SI(I,J) = SI(I,J) + TI(I,K)\n      * TI(J,K)",
+            "replacement": "11220 SI(I,J) = SI(I,J) + TI(I,K) * TI(J,K)"
+          },
+          {
+            "match": "11260  PRINT \"XX MATRIX\",\"XX INVE\n     RSE\"",
+            "replacement": "11260  PRINT \"XX MATRIX\",\"XX INVERSE\""
+          },
+          {
+            "match": "11270  PRINT \"--------------------\n     --------------------\"",
+            "replacement": "11270  PRINT \"----------------------------------------\""
+          },
+          {
+            "match": "11280  FOR I = 1 TO NV: FOR J = I\n      TO NV",
+            "replacement": "11280  FOR I = 1 TO NV: FOR J = I TO NV"
+          },
+          {
+            "match": "11290  PRINT S(I,J),SI(I,J); TAB(\n     33);I; TAB( 36);J",
+            "replacement": "11290  PRINT S(I,J),SI(I,J); TAB(33);I; TAB( 36);J"
+          },
+          {
+            "match": "11320  PRINT \"--------------------\n     --------------------\"",
+            "replacement": "11320  PRINT \"----------------------------------------\""
+          },
+          {
+            "match": "11400  IF CD = 13 THEN D(I,NO + K\n     Z) = 1 / D(I,J1)",
+            "replacement": "11400  IF CD = 13 THEN D(I,NO + KZ) = 1 / D(I,J1)"
+          },
+          {
+            "match": "11520  FOR I = 1 TO N1: FOR J = N\n     1 + 1 TO NV",
+            "replacement": "11520  FOR I = 1 TO N1: FOR J = N 1 + 1 TO NV"
+          },
+          {
+            "match": "11535  FOR I = N1 + 1 TO NV: FOR\n     J = 1 TO N1",
+            "replacement": "11535  FOR I = N1 + 1 TO NV: FOR J = 1 TO N1"
+          },
+          {
+            "match": "11550  FOR I = 1 TO N2: FOR J = 1\n      TO N2",
+            "replacement": "11550  FOR I = 1 TO N2: FOR J = 1 TO N2"
+          },
+          {
+            "match": "11580  FOR I = N2 + 1 TO NV: FOR\n     J = N2 + 1 TO NV",
+            "replacement": "11580  FOR I = N2 + 1 TO NV: FOR J = N2 + 1 TO NV"
+          },
+          {
+            "match": "11611  FOR I = 1 TO NV: FOR J = 1\n      TO NV",
+            "replacement": "11611  FOR I = 1 TO NV: FOR J = 1 TO NV"
+          },
+          {
+            "match": "11612 S(I,J) = SS(I,J): PRINT S(I\n     ,J)",
+            "replacement": "11612 S(I,J) = SS(I,J): PRINT S(I,J)"
+          },
+          {
+            "match": "11620  FOR I = N1 + 1 TO NV: FOR\n     J = 1 TO N1",
+            "replacement": "11620  FOR I = N1 + 1 TO NV: FOR J = 1 TO N1"
+          },
+          {
+            "match": "11640  FOR I = 1 TO N1: FOR J = 1\n      TO N1",
+            "replacement": "11640  FOR I = 1 TO N1: FOR J = 1 TO N1"
+          },
+          {
+            "match": "11644 A1(I,J) = A1(I,J) + T(N2 +\n     K,N1 + J) * T(N2 + K,N1 + I)",
+            "replacement": "11644 A1(I,J) = A1(I,J) + T(N2 + K,N1 + J) * T(N2 + K,N1 + I)"
+          },
+          {
+            "match": "12001 RS = SR - ND * MY * MY * NZ\n     :ES = SY - SR:TS = RS + ES",
+            "replacement": "12001 RS = SR - ND * MY * MY * NZ:ES = SY - SR:TS = RS + ES"
+          },
+          {
+            "match": "12002 RF = NV - NZ:EF = ND - NV:T\n     F = RF + EF:B$ = \"R \"",
+            "replacement": "12002 RF = NV - NZ:EF = ND - NV:TF = RF + EF:B$ = \"R \""
+          },
+          {
+            "match": "12003 RM = RS / RF:FM = ES / EF:T\n     M = TS / TF: IF FR = 0 THEN",
+            "replacement": "12003 RM = RS / RF:FM = ES / EF:TM = TS / TF: IF FR = 0 THEN"
+          },
+          {
+            "match": "12003 RM = RS / RF:FM = ES / EF:TM = TS / TF: IF FR = 0 THEN\n     FR = 999999999: IF SGM = 0 GOTO",
+            "replacement": "12003 RM = RS / RF:FM = ES / EF:TM = TS / TF: IF FR = 0 THEN FR = 999999999: IF SGM = 0 GOTO"
+          },
+          {
+            "match": "12003 RM = RS / RF:FM = ES / EF:TM = TS / TF: IF FR = 0 THEN FR = 999999999: IF SGM = 0 GOTO\n     12005",
+            "replacement": "12003 RM = RS / RF:FM = ES / EF:TM = TS / TF: IF FR = 0 THEN FR = 999999999: IF SGM = 0 GOTO 12005"
+          },
+          {
+            "match": "12004  IF FM = 0 THEN FR = 999999\n     999: IF FM = 0 THEN 12005:FR",
+            "replacement": "12004  IF FM = 0 THEN FR = 999999999: IF FM = 0 THEN 12005:FR"
+          },
+          {
+            "match": "12004  IF FM = 0 THEN FR = 999999999: IF FM = 0 THEN 12005:FR\n      = RM / FM",
+            "replacement": "12004  IF FM = 0 THEN FR = 999999999: IF FM = 0 THEN 12005:FR = RM / FM"
+          },
+          {
+            "match": "12007  HOME : PRINT \"ANOVA TABLE\"\n     : PRINT",
+            "replacement": "12007  HOME : PRINT \"ANOVA TABLE\": PRINT"
+          },
+          {
+            "match": "12010  PRINT : PRINT \"------------\n     ----------------------------",
+            "replacement": "12010  PRINT : PRINT \"----------------------------------------"
+          },
+          {
+            "match": "12010  PRINT : PRINT \"----------------------------------------\n     \"",
+            "replacement": "12010  PRINT : PRINT \"----------------------------------------\""
+          },
+          {
+            "match": "12020  PRINT \"  SS\",\"DF\"; TAB( 25\n     );\"F RATIO\"",
+            "replacement": "12020  PRINT \"  SS\",\"DF\"; TAB( 25);\"F RATIO\""
+          },
+          {
+            "match": "12025  PRINT TAB( 25);\"MEAN SQ.\n     ERROR\"",
+            "replacement": "12025  PRINT TAB( 25);\"MEAN SQ. ERROR\""
+          },
+          {
+            "match": "12030  PRINT \"--------------------\n     --------------------\"",
+            "replacement": "12030  PRINT \"----------------------------------------\""
+          },
+          {
+            "match": "12080  IF SG = 0 THEN FR = 999999\n     999: IF SG = 0 GOTO 12090",
+            "replacement": "12080  IF SG = 0 THEN FR = 999999999: IF SG = 0 GOTO 12090"
+          },
+          {
+            "match": "12090  PRINT B$;:RS,RF; TAB( 25);\n     FR",
+            "replacement": "12090  PRINT B$;:RS,RF; TAB( 25);FR"
+          },
+          {
+            "match": "12100  PRINT \"E \";ES,EF; TAB( 25)\n     ;ES / EF",
+            "replacement": "12100  PRINT \"E \";ES,EF; TAB( 25);ES / EF"
+          },
+          {
+            "match": "12110  PRINT \"--------------------\n     --------------------\"",
+            "replacement": "12110  PRINT \"----------------------------------------\""
+          },
+          {
+            "match": "12125  PRINT \"--------------------\n     --------------------\": PRINT",
+            "replacement": "12125  PRINT \"----------------------------------------\": PRINT"
+          },
+          {
+            "match": "13004  INPUT \"VARIABLE OF X-AXIS=\n     \";IR: IF IR = 0 THEN FOR I =",
+            "replacement": "13004  INPUT \"VARIABLE OF X-AXIS=\";IR: IF IR = 0 THEN FOR I ="
+          },
+          {
+            "match": "13004  INPUT \"VARIABLE OF X-AXIS=\";IR: IF IR = 0 THEN FOR I =\n     1 TO ND:V(I) = FY(I): NEXT I",
+            "replacement": "13004  INPUT \"VARIABLE OF X-AXIS=\";IR: IF IR = 0 THEN FOR I = 1 TO ND:V(I) = FY(I): NEXT I"
+          },
+          {
+            "match": "13004  INPUT \"VARIABLE OF X-AXIS=\";IR: IF IR = 0 THEN FOR I = 1 TO ND:V(I) = FY(I): NEXT I\n     : GOTO 13006",
+            "replacement": "13004  INPUT \"VARIABLE OF X-AXIS=\";IR: IF IR = 0 THEN FOR I = 1 TO ND:V(I) = FY(I): NEXT I: GOTO 13006"
+          },
+          {
+            "match": "13005  FOR I = 1 TO ND:V(I) = D(I\n     ,IR): NEXT I",
+            "replacement": "13005  FOR I = 1 TO ND:V(I) = D(I,IR): NEXT I"
+          },
+          {
+            "match": "13130  IF R1 > R(I) THEN R1 = R(I\n     )",
+            "replacement": "13130  IF R1 > R(I) THEN R1 = R(I)"
+          },
+          {
+            "match": "13140  IF R2 < R(I) THEN R2 = R(I\n     )",
+            "replacement": "13140  IF R2 < R(I) THEN R2 = R(I)"
+          },
+          {
+            "match": "13190  IF V1 > V(I) THEN V1' = V(I\n     )",
+            "replacement": "13190  IF V1 > V(I) THEN V1' = V(I)"
+          },
+          {
+            "match": "13200  IF V2 < V(I) THEN V2 = V(I\n     )",
+            "replacement": "13200  IF V2 < V(I) THEN V2 = V(I)"
+          },
+          {
+            "match": "13230  VLIN 0,38 AT 2: HLIN 2,39 AT\n     38",
+            "replacement": "13230  VLIN 0,38 AT 2: HLIN 2,39 AT 38"
+          },
+          {
+            "match": "13235  PRINT \"X-AXIS VAR \";IR;\" R\n     ANGE(\"; INT (V1 * P + .5) /",
+            "replacement": "13235  PRINT \"X-AXIS VAR \";IR;\" RANGE(\"; INT (V1 * P + .5) /"
+          },
+          {
+            "match": "13235  PRINT \"X-AXIS VAR \";IR;\" RANGE(\"; INT (V1 * P + .5) /\n     P;\",\"; INT (V2 * P + .5) / P",
+            "replacement": "13235  PRINT \"X-AXIS VAR \";IR;\" RANGE(\"; INT (V1 * P + .5) / P;\",\"; INT (V2 * P + .5) / P"
+          },
+          {
+            "match": "13235  PRINT \"X-AXIS VAR \";IR;\" RANGE(\"; INT (V1 * P + .5) / P;\",\"; INT (V2 * P + .5) / P\n     ;\")\"",
+            "replacement": "13235  PRINT \"X-AXIS VAR \";IR;\" RANGE(\"; INT (V1 * P + .5) / P;\",\"; INT (V2 * P + .5) / P;\")\""
+          },
+          {
+            "match": "13236  IF IC = 0 THEN PRINT \"Y-A\n     XIS RES   RANGE(\"; INT (R1 *",
+            "replacement": "13236  IF IC = 0 THEN PRINT \"Y-AXIS RES   RANGE(\"; INT (R1 *"
+          },
+          {
+            "match": "13236  IF IC = 0 THEN PRINT \"Y-AXIS RES   RANGE(\"; INT (R1 *\n     P + .5) / P;\",\"; INT (R2 * P",
+            "replacement": "13236  IF IC = 0 THEN PRINT \"Y-AXIS RES   RANGE(\"; INT (R1 * P + .5) / P;\",\"; INT (R2 * P"
+          },
+          {
+            "match": "13236  IF IC = 0 THEN PRINT \"Y-AXIS RES   RANGE(\"; INT (R1 * P + .5) / P;\",\"; INT (R2 * P\n      + .5) / P;\")\"",
+            "replacement": "13236  IF IC = 0 THEN PRINT \"Y-AXIS RES   RANGE(\"; INT (R1 * P + .5) / P;\",\"; INT (R2 * P + .5) / P;\")\""
+          },
+          {
+            "match": "13237  IF IC > 0 THEN PRINT \"Y-A\n     XIS VAR \";IC;\" RANGE(\"; INT",
+            "replacement": "13237  IF IC > 0 THEN PRINT \"Y-AXIS VAR \";IC;\" RANGE(\"; INT"
+          },
+          {
+            "match": "13237  IF IC > 0 THEN PRINT \"Y-AXIS VAR \";IC;\" RANGE(\"; INT\n     (R1 * P + .5) / P;\",\"; INT (",
+            "replacement": "13237  IF IC > 0 THEN PRINT \"Y-AXIS VAR \";IC;\" RANGE(\"; INT (R1 * P + .5) / P;\",\"; INT ("
+          },
+          {
+            "match": "13237  IF IC > 0 THEN PRINT \"Y-AXIS VAR \";IC;\" RANGE(\"; INT (R1 * P + .5) / P;\",\"; INT (\n     R2 * P + .5) / P;\")\"",
+            "replacement": "13237  IF IC > 0 THEN PRINT \"Y-AXIS VAR \";IC;\" RANGE(\"; INT (R1 * P + .5) / P;\",\"; INT (R2 * P + .5) / P;\")\""
+          },
+          {
+            "match": "13260 II = INT (3 + 36 * (V(I) -\n     V1) / V3)",
+            "replacement": "13260 II = INT (3 + 36 * (V(I) - V1) / V3)"
+          },
+          {
+            "match": "13270 JJ = INT (3 + 36 * (R(I) -\n     R1) / R3)",
+            "replacement": "13270 JJ = INT (3 + 36 * (R(I) - R1) / R3)"
+          },
+          {
+            "match": "13530  IF R2 < R(K) THEN R2 = R(I\n     )",
+            "replacement": "13530  IF R2 < R(K) THEN R2 = R(I)"
+          },
+          {
+            "match": "14005  INPUT \"VARIABLE OF Y-AXIS=\n     \";IC",
+            "replacement": "14005  INPUT \"VARIABLE OF Y-AXIS=\";IC"
+          },
+          {
+            "match": "15010  PRINT \"CORRELATION MATRIX\"\n     : PRINT",
+            "replacement": "15010  PRINT \"CORRELATION MATRIX\": PRINT"
+          },
+          {
+            "match": "15040  FOR I = 1 TO OT: FOR J = I\n     TO OT",
+            "replacement": "15040  FOR I = 1 TO OT: FOR J = I TO OT"
+          },
+          {
+            "match": "15070 CV(I,J) = CV(I,J) + (D(K,I)\n      - MM(I)) * (D(K,J) - MM(J))",
+            "replacement": "15070 CV(I,J) = CV(I,J) + (D(K,I) - MM(I)) * (D(K,J) - MM(J))"
+          },
+          {
+            "match": "15075  NEXT K:CV(I,J) = CV(I,J) /\n     ND: NEXT J,I",
+            "replacement": "15075  NEXT K:CV(I,J) = CV(I,J) / ND: NEXT J,I"
+          },
+          {
+            "match": "15078  FOR I = 1 TO OT:: FOR J =\n     I TO OT",
+            "replacement": "15078  FOR I = 1 TO OT:: FOR J = I TO OT"
+          },
+          {
+            "match": "15080 CR(I,J) = CV(I,J) / SQR (C\n     V(I,I) * CV(J,J))",
+            "replacement": "15080 CR(I,J) = CV(I,J) / SQR (CV(I,I) * CV(J,J))"
+          },
+          {
+            "match": "15103  PRINT \"COVARIANCE\",\"CORREL\n     ATION\"; TAB( 33);I; TAB( 36)",
+            "replacement": "15103  PRINT \"COVARIANCE\",\"CORRELATION\"; TAB( 33);I; TAB( 36)"
+          },
+          {
+            "match": "15103  PRINT \"COVARIANCE\",\"CORRELATION\"; TAB( 33);I; TAB( 36)\n     ;J",
+            "replacement": "15103  PRINT \"COVARIANCE\",\"CORRELATION\"; TAB( 33);I; TAB( 36);J"
+          },
+          {
+            "match": "15105  PRINT \"--------------------\n     --------------------\"",
+            "replacement": "15105  PRINT \"----------------------------------------\""
+          },
+          {
+            "match": "15110  FOR I = 1 TO OT: FOR J = I\n      TO OT",
+            "replacement": "15110  FOR I = 1 TO OT: FOR J = I TO OT"
+          },
+          {
+            "match": "15120  PRINT CV(I,J),CR(I,J); TAB(\n     33);I; TAB( 36);J",
+            "replacement": "15120  PRINT CV(I,J),CR(I,J); TAB(33);I; TAB( 36);J"
+          },
+          {
+            "match": "15140  PRINT \"--------------------\n     --------------------\"",
+            "replacement": "15140  PRINT \"----------------------------------------\""
+          },
+          {
+            "match": "16010  PRINT \"T MATRIX\",\"T INVERS\n     E\"",
+            "replacement": "16010  PRINT \"T MATRIX\",\"T INVERSE\""
+          },
+          {
+            "match": "16015  PRINT \"--------------------\n     --------------------\"",
+            "replacement": "16015  PRINT \"----------------------------------------\""
+          },
+          {
+            "match": "16020  FOR I = 1 TO NV: FOR J = I\n      TO NV",
+            "replacement": "16020  FOR I = 1 TO NV: FOR J = I TO NV"
+          },
+          {
+            "match": "16040  PRINT T(I,J),TI(I,J); TAB(\n     33);I; TAB( 36);J",
+            "replacement": "16040  PRINT T(I,J),TI(I,J); TAB(33);I; TAB( 36);J"
+          },
+          {
+            "match": "16110  PRINT \"--------------------\n     --------------------\"",
+            "replacement": "16110  PRINT \"----------------------------------------\""
+          },
+          {
+            "match": "17030  FOR II = 1 TO NV:T(II,NS) =\n     0: NEXT II",
+            "replacement": "17030  FOR II = 1 TO NV:T(II,NS) = 0: NEXT II"
+          },
+          {
+            "match": "19060  PRINT \"INDEPENT VARIABLE \"\n     ;I - 1",
+            "replacement": "19060  PRINT \"INDEPENT VARIABLE \";I - 1"
+          },
+          {
+            "match": "19100  REM CALCULATION OF VARINC\n     E OF FITED Y",
+            "replacement": "19100  REM CALCULATION OF VARINCE OF FITED Y"
+          },
+          {
+            "match": "19252  PRINT \"--------------------\n     --------------------\"",
+            "replacement": "19252  PRINT \"----------------------------------------\""
+          },
+          {
+            "match": "19260  PRINT \"--------------------\n     --------------------\"",
+            "replacement": "19260  PRINT \"----------------------------------------\""
+          },
+          {
+            "match": "19270  PRINT \"PREDICTED VALUE\"; TAB(\n     26);PV",
+            "replacement": "19270  PRINT \"PREDICTED VALUE\"; TAB(26);PV"
+          },
+          {
+            "match": "19280  PRINT \"--------------------\n     --------------------\"",
+            "replacement": "19280  PRINT \"----------------------------------------\""
+          },
+          {
+            "match": "19295  PRINT \" -------------------\n     --------------------\"",
+            "replacement": "19295  PRINT \" ---------------------------------------\""
+          },
+          {
+            "match": "19300  PRINT \" STD ERR\"; TAB( 26)\n     ;SM",
+            "replacement": "19300  PRINT \" STD ERR\"; TAB( 26);SM"
+          },
+          {
+            "match": "19310 LB = PV - T5 * SM:UB = PV +\n     T5 * SM",
+            "replacement": "19310 LB = PV - T5 * SM:UB = PV + T5 * SM"
+          },
+          {
+            "match": "19320  PRINT \" 95% CI\"; TAB( 12);\n     LB; TAB( 26);UB",
+            "replacement": "19320  PRINT \" 95% CI\"; TAB( 12);LB; TAB( 26);UB"
+          },
+          {
+            "match": "19330 LB = PV - T1 * SM:UB = PV +\n     T1 * SM",
+            "replacement": "19330 LB = PV - T1 * SM:UB = PV + T1 * SM"
+          },
+          {
+            "match": "19340  PRINT \" 99% CI\"; TAB( 12);\n     LB; TAB( 26);UB",
+            "replacement": "19340  PRINT \" 99% CI\"; TAB( 12);LB; TAB( 26);UB"
+          },
+          {
+            "match": "19350  PRINT \"--------------------\n     --------------------\"",
+            "replacement": "19350  PRINT \"----------------------------------------\""
+          },
+          {
+            "match": "19365  PRINT \" -------------------\n     --------------------\"",
+            "replacement": "19365  PRINT \" ---------------------------------------\""
+          },
+          {
+            "match": "19370  PRINT \" STD ERR\"; TAB( 26)\n     ;SP",
+            "replacement": "19370  PRINT \" STD ERR\"; TAB( 26);SP"
+          },
+          {
+            "match": "19380 LB = PV - T5 * SP:UB = PV +\n     T5 * SP",
+            "replacement": "19380 LB = PV - T5 * SP:UB = PV + T5 * SP"
+          },
+          {
+            "match": "19390  PRINT \" 95% CI\"; TAB( 12);\n     LB; TAB( 26);UB",
+            "replacement": "19390  PRINT \" 95% CI\"; TAB( 12);LB; TAB( 26);UB"
+          },
+          {
+            "match": "19400 LB = PV - T1 * SP:UB = PV +\n     T1 * SP",
+            "replacement": "19400 LB = PV - T1 * SP:UB = PV + T1 * SP"
+          },
+          {
+            "match": "19410  PRINT \" 99% CI\"; TAB( 12);\n     LB; TAB( 26);UB",
+            "replacement": "19410  PRINT \" 99% CI\"; TAB( 12);LB; TAB( 26);UB"
+          },
+          {
+            "match": "19420  PRINT \"--------------------\n     --------------------\"",
+            "replacement": "19420  PRINT \"----------------------------------------\""
+          }
+        ]
+      }
+    },
     "0025": {
       "program": {
         "blocks": [

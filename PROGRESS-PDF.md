@@ -1,5 +1,22 @@
 # PDF restoration progress
 
+## March 1984 PDF logical listings · final pass
+
+All 97 archived code blocks across 26 articles now have listing
+assignments. The 93 exports record 1,389 joins. The regression article
+(0023) adds one program, four datasets and 17 screen examples. Both
+program panels contribute their numbered lines in archived order
+(613 in total). Each variable's DATA row has the observation count
+declared in its dataset: 16, 10, 14 or 3. For example, the first
+dataset's last response is 51.7, split on paper before the decimal
+point. Screen exports preserve the archived rows and spacing.
+
+Regression line 831 remains Uncertain. Its first row ends with 2.0200
+and the next begins with .02. Nearby formulas subtract a multiple of EF,
+but the source does not establish the missing operator. The export
+preserves the break. Earlier uncertainties are documented below.
+Program execution remains unverified.
+
 ## March 1984 PDF logical listings · games and Korean-language interpreter
 
 The second pass brings coverage to 25 of 26 articles, with 71 exports
