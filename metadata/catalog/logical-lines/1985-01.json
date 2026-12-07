@@ -367,7 +367,13 @@
           "first": 0,
           "prefix": "^(?P<ordinal>\\d{4}) [0-9A-F]{4} (?:[0-9A-F]{2}){0,4}",
           "source_column": 20,
-          "rows": 125
+          "rows": 125,
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              124
+            ]
+          ]
         },
         "boundary_review": "Keep all 124 breaks. Report numbers 0000 through 0124 are consecutive. Each numbered row ends with the corresponding restored source row, including separate comments at repeated addresses."
       },
@@ -378,7 +384,13 @@
           "first": 0,
           "prefix": "^(?P<ordinal>\\d{4}) [0-9A-F]{4} (?:[0-9A-F]{2}){0,4}",
           "source_column": 20,
-          "rows": 111
+          "rows": 111,
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              110
+            ]
+          ]
         },
         "boundary_review": "Keep all 110 breaks. Report numbers 0000 through 0110 are consecutive. Each numbered row ends with the corresponding restored source row, including separate comments at repeated addresses."
       }
@@ -1352,7 +1364,13 @@
           "first": 0,
           "prefix": "^(?P<ordinal>\\d{4}) [0-9A-F]{4} (?:[0-9A-F]{2}){0,4}",
           "source_column": 19,
-          "rows": 441
+          "rows": 441,
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              440
+            ]
+          ]
         },
         "boundary_review": "Keep all 440 breaks. Report numbers 0000 through 0440 are consecutive. Each numbered row ends with the corresponding restored source row, including separate comments at repeated addresses."
       }

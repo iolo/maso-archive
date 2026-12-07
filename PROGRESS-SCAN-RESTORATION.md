@@ -8024,3 +8024,11 @@ March article 0010 Listings 3 and 4 account for another 51 boundaries
 between numbered entries. Listing 3's four object-byte continuation
 rows follow a string directive whose printed operand is already
 complete. The collection reader audit verified all 7,756 exports.
+
+January 1985 articles 0001 and 0024. Verified 674 Keep boundaries
+by extracting the source column of each restored assembler report:
+440 in sound-source, 124 in up-source and 110 in down-source.
+Repeated addresses on comment rows retain their distinct printed
+ordinals. The inventory identifies the corresponding report for each
+source export and checks that both refer to the same reader blocks.
+All 7,756 paper exports passed the reader comparison.

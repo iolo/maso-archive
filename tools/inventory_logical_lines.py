@@ -466,8 +466,8 @@ def reader_inventory(data, projection):
         listing_recipes = {
             f"{spec.get('basename', group)}.{spec.get('format', 'bas')}": spec
             for group, spec in recipes.items()
-            if isinstance(spec, dict) and any(isinstance(spec.get(field), list)
-                                             for field in ('boundaries', 'joins', 'logical_joins', 'figure_panels', 'panels', 'items'))
+            if isinstance(spec, dict) and ('assembly_printout' in spec or any(isinstance(spec.get(field), list)
+                                             for field in ('boundaries', 'joins', 'logical_joins', 'figure_panels', 'panels', 'items')))
         }
         if output == '1984-04' and jpeg:
             listing_recipes = {
@@ -505,7 +505,13 @@ def reader_inventory(data, projection):
             range_field = next((field for field in ('keep_after_numbered_source_rows', 'keep_after_extracted_rows')
                                 if field in layout), None)
             if range_field:
-                if 'items' in recipe:
+                if 'assembly_printout' in recipe:
+                    report, = (entry for entry in listings if entry['file'] == recipe['assembly_printout'])
+                    if report['blocks'] != listing['blocks']:
+                        raise ValueError(f'{article_id}/{filename}: assembler report anchors differ')
+                    printed = report['text']
+                    record['assembly_printout'] = report['file']
+                elif 'items' in recipe:
                     items = []
                     slices = recipe.get('item_slices', {})
                     if 'item_rows' in recipe:
