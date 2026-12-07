@@ -77,3 +77,17 @@ its repeated line-zero rows in printed order.
 
 All 97 exports matched their generated reader entries byte for byte.
 Articles 0031, 0032 and 0039 and the June browser copy check remain.
+
+The June reader pass covers all 26 articles with identified code items.
+Article 0031's library example has separate definition and implementation
+downloads for modules a and b. The Lara document on page 85 is a sample
+of formatted prose in a region marked as code. Its complete text remains
+in the reading item. Article 0032 keeps the PL/I and assembly examples
+separate from compiler and linker screens. Article 0039 separates editor
+commands, successive source listings and the final assembler report.
+The final ASC string has three spaces in the source column, although
+the printed object bytes encode one. The source export keeps all three.
+
+All 149 June exports matched their generated reader entries. At a
+320-pixel viewport, the decoded download and clipboard copy of each
+listing matched the generated file byte for byte.

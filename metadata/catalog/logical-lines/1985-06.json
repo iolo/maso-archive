@@ -406,6 +406,242 @@
         "format": "bas"
       }
     },
+    "0031": {
+      "p81-nest-1": {
+        "format": "txt",
+        "items": [
+          "p81-nest-1"
+        ]
+      },
+      "p86-formatter-1": {
+        "format": "mod",
+        "items": [
+          "p86-formatter-1"
+        ]
+      },
+      "p86-format-control-1": {
+        "format": "mod",
+        "items": [
+          "p86-format-control-1"
+        ]
+      },
+      "p87-layout-a-1": {
+        "format": "mod",
+        "items": [
+          "p87-layout-a-1"
+        ]
+      },
+      "p88-hidden-1": {
+        "format": "mod",
+        "items": [
+          "p88-hidden-1"
+        ]
+      },
+      "p89-interface-1": {
+        "format": "def",
+        "items": [
+          "p89-interface-1"
+        ]
+      },
+      "p89-client-1": {
+        "format": "mod",
+        "items": [
+          "p89-client-1"
+        ]
+      },
+      "p92-get-1": {
+        "format": "txt",
+        "items": [
+          "p92-get-1"
+        ]
+      },
+      "p92-stop-1": {
+        "format": "mod",
+        "items": [
+          "p92-stop-1"
+        ]
+      },
+      "p93-count-1": {
+        "format": "mod",
+        "items": [
+          "p93-count-1"
+        ]
+      },
+      "p93-monitor-1": {
+        "format": "mod",
+        "items": [
+          "p93-monitor-1"
+        ]
+      },
+      "p94-monitor-end-1": {
+        "format": "mod",
+        "items": [
+          "p94-monitor-end-1"
+        ]
+      },
+      "p97-example-1": {
+        "format": "txt",
+        "items": [
+          "p97-example-1"
+        ]
+      },
+      "module-a": {
+        "format": "def",
+        "items": [
+          "p102-library-1"
+        ],
+        "item_rows": [
+          1,
+          4
+        ]
+      },
+      "module-b": {
+        "format": "def",
+        "items": [
+          "p102-library-1"
+        ],
+        "item_rows": [
+          5,
+          8
+        ]
+      },
+      "implementation-a": {
+        "format": "mod",
+        "items": [
+          "p102-library-1"
+        ],
+        "item_rows": [
+          9,
+          23
+        ]
+      },
+      "implementation-b": {
+        "format": "mod",
+        "items": [
+          "p102-library-1"
+        ],
+        "item_rows": [
+          24,
+          38
+        ]
+      },
+      "p102-example-1": {
+        "format": "def",
+        "items": [
+          "p102-example-1"
+        ]
+      },
+      "p102-example-3": {
+        "format": "mod",
+        "items": [
+          "p102-example-3"
+        ]
+      },
+      "p102-example-5": {
+        "format": "mod",
+        "items": [
+          "p102-example-5"
+        ]
+      },
+      "p102-example-7": {
+        "format": "def",
+        "items": [
+          "p102-example-7"
+        ]
+      },
+      "p102-example-9": {
+        "format": "mod",
+        "items": [
+          "p102-example-9"
+        ]
+      }
+    },
+    "0032": {
+      "record-1": {
+        "format": "pli",
+        "items": [
+          "record-1"
+        ]
+      },
+      "sample-1": {
+        "format": "pli",
+        "items": [
+          "sample-1"
+        ]
+      },
+      "main-1": {
+        "format": "pli",
+        "items": [
+          "main-1"
+        ]
+      },
+      "template-1": {
+        "format": "pli",
+        "items": [
+          "template-1"
+        ]
+      },
+      "external-1": {
+        "format": "pli",
+        "items": [
+          "external-1"
+        ]
+      },
+      "procedure-a-1": {
+        "format": "pli",
+        "items": [
+          "procedure-a-1"
+        ]
+      },
+      "procedure-b-1": {
+        "format": "pli",
+        "items": [
+          "procedure-b-1"
+        ]
+      },
+      "handler-1": {
+        "format": "pli",
+        "items": [
+          "handler-1"
+        ]
+      },
+      "options-1": {
+        "format": "txt",
+        "items": [
+          "options-1"
+        ]
+      },
+      "compile-screen-1": {
+        "format": "txt",
+        "items": [
+          "compile-screen-1"
+        ]
+      },
+      "link-screen-1": {
+        "format": "txt",
+        "items": [
+          "link-screen-1"
+        ]
+      },
+      "assembler-1": {
+        "format": "asm",
+        "items": [
+          "assembler-1"
+        ]
+      },
+      "pli-code-1": {
+        "format": "pli",
+        "items": [
+          "pli-code-1"
+        ]
+      },
+      "directory-a-1": {
+        "format": "txt",
+        "items": [
+          "directory-a-1"
+        ]
+      }
+    },
     "0033": {
       "asm-a-1": {
         "items": [
@@ -626,6 +862,197 @@
         "format": "txt"
       }
     },
+    "0039": {
+      "add-example-1-source-1": {
+        "format": "asm",
+        "items": [
+          "add-example-1"
+        ],
+        "item_rows": [
+          1,
+          16
+        ],
+        "scan_assembly_columns": {
+          "prefix": " *(?P<ordinal>\\d+) ",
+          "first": 1,
+          "rows": 16
+        }
+      },
+      "list-example-1-commands-1": {
+        "format": "txt",
+        "items": [
+          "list-example-1"
+        ],
+        "item_rows": [
+          1,
+          1
+        ]
+      },
+      "list-example-1-source-2": {
+        "format": "asm",
+        "items": [
+          "list-example-1"
+        ],
+        "item_rows": [
+          2,
+          17
+        ],
+        "scan_assembly_columns": {
+          "prefix": " *(?P<ordinal>\\d+) ",
+          "first": 1,
+          "rows": 16
+        }
+      },
+      "insert-example-1-commands-1": {
+        "format": "txt",
+        "items": [
+          "insert-example-1"
+        ],
+        "item_rows": [
+          1,
+          4
+        ]
+      },
+      "insert-example-1-source-5": {
+        "format": "asm",
+        "items": [
+          "insert-example-1"
+        ],
+        "item_rows": [
+          5,
+          21
+        ],
+        "scan_assembly_columns": {
+          "prefix": " *(?P<ordinal>\\d+) ",
+          "first": 1,
+          "rows": 17
+        }
+      },
+      "delete-example-1-commands-1": {
+        "format": "txt",
+        "items": [
+          "delete-example-1"
+        ],
+        "item_rows": [
+          1,
+          2
+        ]
+      },
+      "delete-example-1-source-3": {
+        "format": "asm",
+        "items": [
+          "delete-example-1"
+        ],
+        "item_rows": [
+          3,
+          18
+        ],
+        "scan_assembly_columns": {
+          "prefix": " *(?P<ordinal>\\d+) ",
+          "first": 1,
+          "rows": 16
+        }
+      },
+      "find-example-1": {
+        "format": "txt",
+        "items": [
+          "find-example-1"
+        ]
+      },
+      "change-example-1": {
+        "format": "txt",
+        "items": [
+          "change-example-1"
+        ]
+      },
+      "file-example-1": {
+        "format": "txt",
+        "items": [
+          "file-example-1"
+        ]
+      },
+      "tabs-example-b-1-commands-1": {
+        "format": "txt",
+        "items": [
+          "tabs-example-b-1"
+        ],
+        "item_rows": [
+          1,
+          2
+        ]
+      },
+      "tabs-example-b-1-source-3": {
+        "format": "asm",
+        "items": [
+          "tabs-example-b-1"
+        ],
+        "item_rows": [
+          3,
+          18
+        ],
+        "scan_assembly_columns": {
+          "prefix": " *(?P<ordinal>\\d+) ",
+          "first": 1,
+          "rows": 16
+        }
+      },
+      "tabs-example-b-1-commands-19": {
+        "format": "txt",
+        "items": [
+          "tabs-example-b-1"
+        ],
+        "item_rows": [
+          19,
+          20
+        ]
+      },
+      "tabs-example-b-1-source-21": {
+        "format": "asm",
+        "items": [
+          "tabs-example-b-1"
+        ],
+        "item_rows": [
+          21,
+          36
+        ],
+        "scan_assembly_columns": {
+          "prefix": " *(?P<ordinal>\\d+) ",
+          "first": 1,
+          "rows": 16
+        }
+      },
+      "test": {
+        "format": "asm",
+        "items": [
+          "assembly-example-1"
+        ],
+        "item_rows": [
+          1,
+          22
+        ],
+        "omit_rows": [
+          "SOURCE FILE: TEST",
+          "----- NEXT OBJECT FILE NAME IS TEST.OBJ"
+        ],
+        "scan_assembly_columns": {
+          "prefix": "[A-F0-9]{4}:(?:[A-F0-9]{2}(?: [A-F0-9]{2}){0,2})? +(?P<ordinal>\\d+) ",
+          "first": 1,
+          "rows": 16,
+          "continuation_pattern": "[A-F0-9]{4}:[A-F0-9]{2}(?: [A-F0-9]{2}){0,2}",
+          "object_continuations": 4
+        }
+      },
+      "assembly-report": {
+        "format": "txt",
+        "items": [
+          "assembly-example-1"
+        ],
+        "item_rows": [
+          23,
+          29
+        ]
+      }
+    },
     "0041": {
       "program-1": {
         "items": [
@@ -714,5 +1141,10 @@
         "format": "bas"
       }
     }
+  },
+  "prose_example_items": {
+    "0031": [
+      "p85-document-1"
+    ]
   }
 }

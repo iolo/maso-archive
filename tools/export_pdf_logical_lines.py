@@ -469,7 +469,12 @@ def export_reading_items(plan, output, reader):
         mixed = set(plan.get('mixed_prose_regions', {}).get(key, []))
         if not mixed.issubset({r['id'] for r in mapping['regions'] if r['kind'] == 'prose'}):
             raise ValueError(f'{key}: unknown mixed prose region')
-        if regions | mixed != {r for item in code.values() for r in item['region_ids']}:
+        prose_examples = set(plan.get('prose_example_items', {}).get(key, []))
+        if not prose_examples.issubset(prose):
+            raise ValueError(f'{key}: unknown prose example')
+        prose_regions = {r for item in reading['items'] if item['id'] in prose_examples
+                         for r in item['region_ids']}
+        if regions | mixed != prose_regions | {r for item in code.values() for r in item['region_ids']}:
             raise ValueError(f'{key}: incomplete mapped code coverage')
         entries = []
         for group, spec in groups.items():
