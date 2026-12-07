@@ -10011,3 +10011,9 @@ output examples. The arithmetic program repeats the same alignment
 for three argument lists. Its transcript shows three values per result
 row. The prime example emits its label and count with two calls sharing
 one output row. The May reader matched its preceding export.
+
+May 1985 articles 0001, 0026, 0037 and 0042. Reviewed ten editor,
+monitor and assembly examples. In the global editor the two menu rows
+are separate ASC strings with a DFB $8D carriage return between them.
+All three search-and-replace transcripts reproduce that break. The May
+reader export matched the preceding build.

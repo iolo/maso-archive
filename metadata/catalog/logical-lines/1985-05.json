@@ -23,7 +23,8 @@
         "item_rows": [
           7,
           8
-        ]
+        ],
+        "boundary_review": "Keep all breaks. A blank separator precedes the BASIC prompt and ampersand invocation."
       },
       "example0-1": {
         "items": [
@@ -33,7 +34,8 @@
         "item_rows": [
           1,
           6
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The search and replacement prompts each take their own input. The two menu rows match separate ASC strings with a DFB $8D carriage return between them."
       },
       "example0-7": {
         "items": [
@@ -54,7 +56,8 @@
         "item_rows": [
           13,
           20
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The search and replacement prompts each take their own input. The two menu rows match separate ASC strings with a DFB $8D carriage return between them."
       },
       "example0-21": {
         "items": [
@@ -75,7 +78,8 @@
         "item_rows": [
           27,
           34
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The search and replacement prompts each take their own input. The two menu rows match separate ASC strings with a DFB $8D carriage return between them."
       },
       "example0-35": {
         "items": [
@@ -107,7 +111,8 @@
         "item_rows": [
           3,
           10
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The BASIC and monitor prompts introduce separate commands. The addressed output starts at 0800 and 0808 with eight bytes each and ends at 0810 with one byte."
       },
       "age": {
         "items": [
@@ -1090,7 +1095,8 @@
           "first": 0,
           "rows": 75,
           "source_column": 17
-        }
+        },
+        "boundary_review": "Keep all breaks. The origin precedes the register saves. Instructions, labeled entries and data directives occupy separate rows, and END follows the final RET."
       },
       "list2-data": {
         "items": [
@@ -1131,7 +1137,8 @@
           "first": 0,
           "rows": 42,
           "source_column": 17
-        }
+        },
+        "boundary_review": "Keep all breaks. The origin precedes the register saves. Instructions, labeled entries and data directives occupy separate rows, and END follows the final RET."
       },
       "all-data": {
         "items": [
@@ -2064,7 +2071,8 @@
           "prefix": "[ 0-9A-F()]{18}(?P<ordinal>\\d{4}) ",
           "first": 1,
           "rows": 48
-        }
+        },
+        "boundary_review": "Keep all breaks. The opening heading uses separate semicolon comments. The return instruction precedes three separate storage declarations for the memory address, track and sector."
       },
       "assembly-report": {
         "items": [
@@ -2074,7 +2082,8 @@
         "item_rows": [
           49,
           50
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The leading blank row separates the report from its single labeled error count."
       }
     },
     "0038": {
@@ -2241,7 +2250,8 @@
           "rows": 83,
           "continuation_pattern": "[A-F0-9]{4}:[A-F0-9]{2}(?: [A-F0-9]{2}){0,2}",
           "object_continuations": 16
-        }
+        },
+        "boundary_review": "Keep all breaks. The heading is marked with stars. Each instruction or labeled entry starts a separate row, and successive DFB directives delimit the glyph data, including the two rows for the ampersand."
       }
     },
     "0043": {
