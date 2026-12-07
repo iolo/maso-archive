@@ -113,6 +113,30 @@ def apply_joins(text, spec, group):
     return text
 
 
+def project_numbered_panels(spec, corrections):
+    panels = {p['region_id']: p for p in corrections['source_listing_panels']}
+    output = []
+    for panel in spec['panels']:
+        source = panels[panel['region']]
+        if source['scan']['sha256'] != panel['sha256']:
+            raise ValueError(f"Changed source panel: {panel['region']}")
+        numbers = range(source['first_printed_number'], source['last_printed_number'] + 1,
+                        source['printed_number_step'])
+        for number, entry in zip(numbers, panel['lines'], strict=True):
+            if isinstance(entry, str):
+                line = entry
+            else:
+                line, *rest = entry['rows']
+                for separator, fragment in zip(entry['separators'], rest, strict=True):
+                    if separator not in ('', ' ', '\n'):
+                        raise ValueError(f'Invalid separator on line {number}')
+                    line += separator + fragment
+            if not line.startswith(f'{number} '):
+                raise ValueError(f'Expected line {number} in {panel["region"]}')
+            output.append(line)
+    return '\n'.join(output) + '\n', len(output)
+
+
 def export(plan, output, reader=None):
     volume = ROOT / 'archive/pdf' / plan['volume']
     pin = read(volume / 'reference/storage.json')['recipe']
@@ -136,7 +160,12 @@ def export(plan, output, reader=None):
         entries = []
         for group, joins in groups.items():
             spec = joins
-            if 'blocks' in spec:
+            if 'panels' in spec:
+                if spec['anchor'] not in {b['id'] for b in article['blocks']}:
+                    raise ValueError(f'Missing reader anchor: {group}')
+                text, count = project_numbered_panels(spec, corrections)
+                extension = spec['format']
+            elif 'blocks' in spec:
                 ids = spec['blocks']
                 if not ids or len(ids) != len(set(ids)):
                     raise ValueError(f'Expected distinct source blocks: {group}')
@@ -181,7 +210,7 @@ def export(plan, output, reader=None):
             path.write_bytes(text.encode())
             counts[f'{key}/{group}'] = count
             if reader is not None:
-                ids = [spec['block']] if 'block' in spec else spec['blocks'] if 'blocks' in spec else source_groups[group]['block_ids']
+                ids = [spec['anchor']] if 'panels' in spec else [spec['block']] if 'block' in spec else spec['blocks'] if 'blocks' in spec else source_groups[group]['block_ids']
                 entries.append(dict(blocks=ids, file=path.name, text=text, row=spec.get('rows', [1])[0]))
         if reader is not None:
             reader[article['id']] = sorted(entries, key=lambda entry: entry['row'])

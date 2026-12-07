@@ -210,6 +210,172 @@
         "format": "f",
         "joins": []
       }
+    },
+    "0006": {
+      "condor": {
+        "anchor": "condor-controls",
+        "format": "bas",
+        "panels": [
+          {
+            "region": "condor-listing-left",
+            "sha256": "3d7288c97e3633223093487a304d1701e7d5ed2046c5d8479f65fb0bd60de86c",
+            "lines": [
+              "1000 SCREEN 1, 2, 0",
+              "1010 WIDTH 32",
+              "1020 DEFINT A - Z",
+              "1030 C$ = CHR$ (31) + CHR$ (29)",
+              "1040 K$ (1) = \":\" + C$ + \":\" + C$ + \":\"",
+              "1050 K$ (2) = C$ + C$ + CHR$ (13)",
+              {
+                "rows": [
+                  "1060 DEF FNP ( X, Y ) = VPEEK ( BASE (5) + Y *",
+                  "32 + X )"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "1070 R = RND ( - TIME )",
+              "1080 KEY ON",
+              "1090 COLOR 15, 1, 1",
+              "1100 FOR I = 1 TO 4",
+              "1110 B$ = \"\"",
+              "1120 FOR J = 1 TO 32",
+              "1130 READ A$",
+              "1140 B$ = B$ + CHR$ ( VAL ( \"&H\" + A$ ))",
+              "1150 NEXT J",
+              "1160 SPRITE$ (I) = B$",
+              "1170 NEXT I",
+              "1180 FOR I = 384 TO 720",
+              "1190 VPOKE I, VPEEK (I) OR VPEEK (I) / 2",
+              "1200 NEXT I",
+              "1210 FOR I = 1 TO 10",
+              "1220 READ A$",
+              "1230 KEY I, A$",
+              "1240 A$ = \"\"",
+              "1250 NEXT",
+              "1260 X = 15",
+              "1270 Y = 0",
+              "1280 SC = 0",
+              "1290 T = 1",
+              "1300 CLS",
+              {
+                "rows": [
+                  "1310 D = - ( FNP ( X, Y ) = 92 ) - ( FNP ( X +",
+                  "1, Y ) = 92 )"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "1320 ON D GOSUB 1570",
+              "1330 S = STICK (0)",
+              "1340 XX = X",
+              "1350 YY = Y",
+              "1360 D = 0"
+            ]
+          },
+          {
+            "region": "condor-listing-right",
+            "sha256": "6028618bf0e20fdeb692a86ae4ffc5d0905fa8984af82b5d7456d39ac0103d7e",
+            "lines": [
+              "1370 D = - ( RND (1) > .9 )",
+              "1380 ON D GOSUB 1640",
+              "1390 D = - ( RND (1) > .7 ) + 1",
+              "1400 LOCATE RND (1) * 32, 20",
+              "1410 PRINT K$ (D)",
+              {
+                "rows": [
+                  "1420 D = - ( FNP ( X, Y ) = 92 ) - ( FNP ( X +",
+                  "1, Y ) = 92 )"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "1430 ON D GOSUB 1570",
+              {
+                "rows": [
+                  "1440 X = X - ( S = 7 ) * ( X < > 1 ) + ( S = 3",
+                  ") * ( X < > 31 )"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "1450 IF XX - X THEN T = - ( S = 3 ) * 3 - ( S",
+                  "= 7 )"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "1460 Y = Y + 1",
+              "1470 T = T + 1",
+              "1480 T = T + ( TMOD2 = 1 ) * 2",
+              {
+                "rows": [
+                  "1490 Y = Y - 2 * ( YY < > 1 ) * (( FNP ( XX, Y",
+                  "Y + 1 ) = 58 ) + ( FNP ( XX + 1, YY + 1 ) = 58",
+                  "))"
+                ],
+                "separators": [
+                  "",
+                  " "
+                ]
+              },
+              "1500 PUT SPRITE 0, ( X * 8, Y * 8 ), 12, T",
+              "1510 D = - ( Y < > 22 )",
+              "1520 ON D GOTO 1310",
+              "1530 LOCATE 15, 10",
+              "1540 PRINT \"GAME OVER\"",
+              "1550 KEY 5, CHR$ (12) + \"RUN\" + CHR$ (13)",
+              "1560 END",
+              "1570 C = RND (1) * 50 + 1",
+              "1580 LOCATE X - 1, Y",
+              "1590 PRINT C * 10",
+              "1600 SC = SC + C",
+              "1610 PLAY \"O6L32CDE\"",
+              {
+                "rows": [
+                  "1620 KEY 4, RIGHT$ ( \"0000\" + RIGHT$ ( STR$ (",
+                  "SC * 10 ), LEN ( STR$ ( SC * 10 )) - 1 ), 5 )"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "1630 RETURN",
+              "1640 LOCATE RND (1) * 32, 22",
+              "1650 PRINT \"₩\"",
+              "1660 RETURN",
+              "1670 DATA 00, 00, 00, 00, 01, 01, 19, 3D",
+              "1680 DATA 67, FF, FF, 7B, 01, 00, 01, 1E",
+              "1690 DATA 0F, 7E, DE, BE, FC, 7C, 78, FC",
+              "1700 DATA FC, FE, FF, FF, F8, 70, E0, 00",
+              "1710 DATA 00, 00, 00, 00, 00, 00, 18, 3D",
+              "1720 DATA 66, FF, FF, 7B, 01, 00, 01, 1E",
+              "1730 DATA 00, 00, 00, 00, 00, 00, 00, FC",
+              "1740 DATA F4, 76, 6F, 9F, F8, 70, E0, 00",
+              "1750 DATA F0, 7E, 7B, 7D, 3F, 3E, 1E, 3F",
+              "1760 DATA 3F, 7F, FF, FF, 1F, 0E, 07, 00",
+              "1770 DATA 00, 00, 00, 00, 80, 80, 98, BC",
+              "1780 DATA E6, FF, FF, DE, 80, 00, C0, 3C",
+              "1790 DATA 00, 00, 00, 00, 00, 00, 00, 3F",
+              "1800 DATA 2F, 6E, F6, F9, 1F, 0E, 07, 00",
+              "1810 DATA 00, 00, 00, 00, 00, 00, 18, BC",
+              "1820 DATA 66, FF, FF, DE, 80, 00, C0, 3C",
+              "1830 DATA , , SCORE , 00000, , , , , ,"
+            ]
+          }
+        ],
+        "notes": [
+          "1190 and 1200 have faint leading digits. Their positions agree with the ten-step numbering.",
+          "1650 retains the printed won sign. The collision test compares the screen cell to character code 92."
+        ]
+      }
     }
   },
   "volume": "1984-10"
