@@ -8463,3 +8463,10 @@ have three rows each: a declaration, one delegated call and End Sub.
 The other excerpts preserve distinct declarations, property assignments,
 branch endings and blank separators. Rebuilt all 322 July reader entries
 and verified that they match the collection projection.
+
+July 1995 articles 0032, 0038 and 0039, ten button, dialog and window
+examples. Recorded 80 Keep boundaries. The Visual Basic Select Case
+example preserves separate omission rows and annotated case labels.
+The two list-selection handlers indent LB_GETCURSEL on an argument row.
+The bitmap example separates device-context creation, selection, copy
+and deletion. Regenerated and compared all 322 July reader entries.

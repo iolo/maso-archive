@@ -465,14 +465,28 @@
           "a-beep-code"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Sub Command1_Click ()\n  beep\nEnd Sub",
+            "reason": "The click handler has a declaration, one Beep statement and End Sub."
+          }
+        ]
       },
       "a-array-code": {
         "blocks": [
           "a-array-code"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Sub Command1_Click (index As Integer)\n  select case index\n    case 0  ' 첫번째 배열 버튼\n      .\n      .\n    case 1  ' 두번째 배열 버튼\n    case 2  ' 세번째 배열 버튼\n  end select\nEnd Sub",
+            "reason": "The Select Case branches have separate labels with inline comments. Two individual dots mark omitted rows in the first branch, followed by the remaining cases and both terminators."
+          }
+        ]
       },
       "a-filter-syntax": {
         "blocks": [
@@ -1082,14 +1096,28 @@
           "q1-question-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "// 데이터 삽입\nvoid CDrPhDlg::OnInsert()\n{\n  char temp[256]; // 사용자로부터 데이터를 입력받기 위한 버퍼\n  ....\n  ....    // 사용자로부터 데이터를 입력받았다고 가정\n  SendDlgItemMessage(DIALING_LIST,LB_ADDSTRING,0,temp);\n}         // 데이터 삭제\nvoid CDrPhDlg::OnDelete()\n{\n  int nDDCurrent = (int)SendDlgItemMessage(DIALING_LIST,\n      LB_GETCURSEL);\n  if(nDDCurrent == LB_ERR)\n    MessageBox(\"먼저 entry를 선택해라\");\n}",
+            "reason": "The add and delete handlers have separate declarations and bodies. The list selection message is indented after the comma, and the error dialog follows its test. Preserve the omission rows and attached comments."
+          }
+        ]
       },
       "q1-select-code": {
         "blocks": [
           "q1-select-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "void CDrPhDlg::OnSelChangeXXX()\n{\n  m_nDDCurrent = GetDlgItemMessage(DIALING_LIST,\n      LB_GETCURSEL);\n                                  }",
+            "reason": "The selection handler puts LB_GETCURSEL on an indented argument row and closes the body on a separate row."
+          }
+        ]
       },
       "q3-declarations": {
         "blocks": [
@@ -1124,21 +1152,42 @@
           "q3-paint-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "void CMyDlg::OnPaint()\n{\n  CPaintDC dc(this);\n  if(IsIconic()) {\n    DefWindowProc(WM_ICONERASEBKGND,(WORD)dc.m_hDC,0L);\n    CRect rc;\n    GetClientRect(&rc);\n    rc.left = (rc.right - ::GetSystemMetrics(SM_CXICON)) > 1;\n    rc.top = (rc.bottom - ::GetSystemMetrics(SM_CYICON)) > 1;\n    HICON hIcon = AfxGetApp()->LoadIcon(IDI_MYICON);\n    dc.DrawIcon(rc.left,rc.top,hIcon);\n  }\n  // 원래 작업을 한다.\n}",
+            "reason": "The iconic branch sets up the client rectangle, adjusts the two coordinates, loads the icon and draws it in separate statements. The closing comment follows the branch."
+          }
+        ]
       },
       "q3-erase-code": {
         "blocks": [
           "q3-erase-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "BOOL CMyDlg::OnEraseBkgnd(CDC* pDC)\n{\n  if(IsIconic())\n    return TRUE;\n  else\n    return CDialog::OnEraseBkgnd(pDC);\n}",
+            "reason": "The iconic and default paths have separate indented returns around the else."
+          }
+        ]
       },
       "q3-drag-code": {
         "blocks": [
           "q3-drag-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "HCURSOR CMyDlg::OnQueryDragIcon()\n{\n  return AfxGetApp()->LoadIcon(IDI_MYICON);\n}",
+            "reason": "The single return is enclosed by a separate method header and brace rows."
+          }
+        ]
       },
       "q4-mfc-code": {
         "blocks": [
@@ -1159,7 +1208,14 @@
           "q4-ext-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "BOOL CSampleView::OnEraseBkgnd(CDC* pDC)\n{\n  // 원하는 배경색\n  COLORREF clrref = RGB(255,128,128);\n  // 새로운 배경색을 설정하고 원하는 배경색을 저장\n  COLORREF clrrefOld = pDC->SetBkColor(clrref);\n  CRect rect;\n  pDC->GetClipBox(&rect); // 필요한 부분을 지운다\n  pDC->ExtTextOut(0,0,ETO_OPAQUE,rect,NULL,0,NULL);\n  pDC->SetBkColor(clrrefOld);\n  return TRUE;\n}",
+            "reason": "The handler declares and saves the background colors, obtains the clipping rectangle, paints, restores the color and returns. The comments describe distinct operations."
+          }
+        ]
       },
       "ext-code": {
         "blocks": [
@@ -1182,7 +1238,14 @@
           "q1-question-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "::CloseWindow(hWindow);\nhWnd=FindWindow(NULL,\"HWP/WIN3.0\");\nif(hWnd == NULL)\n  hWnd=FindWindow(NULL,\"HWP/WIN3.0a\");\nif(hWnd == NULL)\n  MessageBox(HWindow,\"HWP 3.0이 실행되어 있지 않습니다.\",\n      \"에 러\",MB_OK);\nelse\n{\n  wVirKey=VkKeyScan((WORD)'o')<8|2;\n  dwOemField=((OemKeyScan((WORD)'o')&0x00FF)<16)|2;\n  SendMessage(hWnd,WM_KEYDOWN,wVirKey,dwOemField);\n        //Ctrl-O\n}",
+            "reason": "The two window searches have distinct tests. The error dialog indents its caption and flags on a continuation row. The else branch computes two values and sends a message, with a separate Ctrl-O comment."
+          }
+        ]
       },
       "q1-event-code": {
         "blocks": [
@@ -1217,7 +1280,14 @@
           "q3-question-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TClientDC *dc = new TClientDC(*this);\nTMemoryDC memdc(*dc);\nmemdc.SelectObject(*bitmap);\n...\ndc->BitBlt(5,5,bm.x,bm.y,memdc,0,0,SRCCOPY);\ndelete dc;\n...",
+            "reason": "Each device-context declaration, bitmap selection, copy and deletion is a complete statement. The two omission markers occupy separate rows."
+          }
+        ]
       }
     },
     "0040": {
