@@ -6529,3 +6529,10 @@ eight entries per row. Both block-read calls place their arguments
 on a separate indented row. The diagnostic in the final panel
 also places its argument below writeln. All 16 March reader article
 projections regenerated exactly.
+
+March 1987 article 0024, MSX-DOS sector editor MTSE.PAS. The nine
+restored panels and their transitions account for all 376 breaks.
+Keep the indented low-byte continuation of hex4. The parameter
+screen uses one writeln per parameter, and the editor's two page
+navigation branches have parallel address and page-update rows.
+All 16 March reader article projections regenerated exactly.
