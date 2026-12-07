@@ -2856,7 +2856,8 @@
             "match": "그림을 그리\n    겠음",
             "replacement": "그림을 그리겠음"
           }
-        ]
+        ],
+        "boundary_review": "Keep the 97 remaining breaks. The AVERAGE opening and range have individual explanations. The two entries of 1 answer different prompts, and the final 0, 500 and 5 set separate scale parameters. Command sequences, annotations and intervening narrative retain their own rows."
       }
     },
     "0024": {

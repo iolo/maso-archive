@@ -9442,3 +9442,11 @@ tables 2–5 and 13 against the preceding instruction length. In article
 mnemonic and object bytes establish its row. The binary example ends
 with an independently addressed C9. All 116 July exports matched the
 previously verified build.
+
+July 1984 numbered BASIC and article 0023 VisiCalc review. Across the
+44 BASIC exports, 2,604 breaks introduce numbered rows. Statement
+records account for three other Keep breaks and 120 Uncertain breaks.
+In the 98-row VisiCalc sequence, the two successive entries of 1 answer
+different prompts. The final 0, 500 and 5 specify the minimum, maximum
+and division count. Kept the 97 surviving transcript breaks. All 116
+July exports matched the previous build.
