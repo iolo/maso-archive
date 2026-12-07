@@ -5153,3 +5153,41 @@ This finishes the figure-based source listing pass for article 0034.
 The three grids on pages 239–240 give command tokens, function tokens,
 and error messages as reference tables. They remain available in the
 archived figures.
+
+### Collection logical-line pass — addressed rows in restored text
+
+September 1984, 애플 한글, Listing 2, pages 225–231: all 1,088
+boundaries in the existing 1,089-row export are Keep, including the 20
+panel transitions. The final 2A00 row starts eight bytes after 29F8.
+The readings at 0830 and 2989 remain unverified transcription notes.
+The 21 region references and crop digests are in the
+[September catalog](metadata/catalog/logical-lines/1984-09.json).
+
+The paper-reader inventory found 15,469 byte-count-supported boundaries
+in 150 existing exports across the collection. The restored caption of
+December 1987 article 0028, figure p216-02, supplies 11 further
+byte-count-supported boundaries. In that figure the full set of 15
+boundaries from 0100 through 01F0 is Keep: each row has its own offset,
+advancing by 10 hexadecimal, including the mixed-text row at 0170.
+The next line is the utility's navigation prompt. Byte readings remain
+outside this decision. See the
+[December article map](archive/scans/1987-12/restoration/whole-issue/articles/0028/map.json).
+
+For September 1984 article 0026 the archived region descriptions on
+page 164 give the SAM columns as 7160–71C0, 71C8–7228 and 7230–7290.
+Keep both column breaks. The change from SAM's 9600 row on page 171 to
+RECITER on page 172 is a listing boundary. RECITER's last addressed row
+starts at 7158 and ends at 715F on page 176. These decisions use the
+[article map](archive/pdf/1984-09/restoration/whole-issue/articles/0026/map.json)
+and [restoration notes](archive/pdf/1984-09/restoration/whole-issue/articles/0026/corrections.json).
+
+For March 1984 article 0019, 자동실행 테이프의 전모, the paper-scan
+transcriptions resolve five image-only dump figures in the PDF witness.
+On page 111 these are the game keyboard and screen examples. On page
+112 they are the snack screen and both make examples. Each has seven
+addressed rows advancing from 0300 through 0330. Keep the six interior
+boundaries in each example. Although an annotated placeholder straddles
+0328 and 0330, the new address makes 0330 a distinct row. The numbered
+legends below the screen dumps retain their own lines. Compare the
+[scan region map](archive/scans/1984-03/restoration/whole-issue/articles/0019/map.json)
+with the [PDF region map](archive/pdf/1984-03/restoration/whole-issue/articles/0019/map.json).

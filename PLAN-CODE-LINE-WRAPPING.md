@@ -150,3 +150,19 @@ to their printed regions. PROGRESS-PDF.md records uncertain glyphs,
 eight unresolved telephone-directory breaks, and character substitutions
 in the maze game. All 134 September exports passed the reader check.
 The collection-wide figure review remains open.
+
+### Collection boundary review from restored text
+
+Use restored text and existing page evidence for this pass. For an
+image-only dump, record Keep where row addresses and their progression
+identify intentional boundaries. Open a scan when a specific boundary
+remains ambiguous. Record Uncertain if the evidence is inconclusive.
+Fresh OCR, byte transcription and CD restoration are outside this pass.
+
+The reader inventory records one-based inclusive row spans under
+`keep_addressed_rows` for exports and `keep_addressed_caption_rows`
+for restored figure captions. Each interior boundary in a span is Keep:
+the following row starts exactly after the preceding row's byte cells.
+An address gap, mixed text or an unaddressed fragment ends this
+automatic evidence chain. Other boundaries require their own evidence.
+The entries retain the archive package, block or figure references.

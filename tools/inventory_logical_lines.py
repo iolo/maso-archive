@@ -50,6 +50,33 @@ def inventory():
                            code_regions=code_regions, pdf_groups=groups, source_listing_panels=panels, code_blocks_without_direct_group_link=outside)
 
 
+# A monitor row has an address and space-separated byte cells. Other text
+# (including commands, checksums, and disassembly) needs its own review.
+MONITOR_ROW = re.compile(
+    r'[ \t]*([0-9A-Fa-f]{4})(?:[ \t]*[-:][ \t]*|[ \t]+)'
+    r'([0-9A-Fa-f]{2}(?:[ \t]+[0-9A-Fa-f]{2})*)[ \t]*'
+)
+
+
+def addressed_boundaries(text):
+    """Report only adjacent rows whose byte counts prove address progression."""
+    spans = []
+    previous_end = None
+    for number, line in enumerate(text.splitlines(), 1):
+        match = MONITOR_ROW.fullmatch(line)
+        if not match:
+            previous_end = None
+            continue
+        address = int(match[1], 16)
+        if address == previous_end:
+            if spans and spans[-1]['last_row'] == number - 1:
+                spans[-1]['last_row'] = number
+            else:
+                spans.append(dict(first_row=number - 1, last_row=number))
+        previous_end = address + len(match[2].split())
+    return spans
+
+
 def reader_inventory(data, projection):
     entries = read(projection)
     tables = {p.stem: read(p).get('reviewed_tables', {}) for p in
@@ -83,8 +110,12 @@ def reader_inventory(data, projection):
             content = target.read_bytes()
             if content != listing['text'].encode():
                 raise ValueError(f'{target}: export differs from reader')
-            yield dict(**source, kind='export', blocks=listing['blocks'], path=str(target.relative_to(ROOT)),
+            record = dict(**source, kind='export', blocks=listing['blocks'], path=str(target.relative_to(ROOT)),
                        format=target.suffix[1:], sha256=hashlib.sha256(content).hexdigest())
+            spans = addressed_boundaries(listing['text'])
+            if spans:
+                record['keep_addressed_rows'] = spans
+            yield record
         files_by_region = {}
         for listing in listings:
             for anchor in listing['blocks']:
@@ -109,9 +140,13 @@ def reader_inventory(data, projection):
                     left, top, right, bottom = code['bbox']
                     if x0 <= left < right <= x1 and y0 <= top < bottom <= y1:
                         enclosed[code['id']] = sorted(filenames)
-            yield dict(**source, kind='figure', figure=figure['id'], regions=figure['region_ids'],
+            record = dict(**source, kind='figure', figure=figure['id'], regions=figure['region_ids'],
                        caption=figure.get('caption') or '', asset=figure.get('asset'), related_exports=sorted(related),
                        enclosed_code_exports=enclosed)
+            spans = addressed_boundaries(record['caption'])
+            if spans:
+                record['keep_addressed_caption_rows'] = spans
+            yield record
         for i, b in blocks.items():
             if i in used or b['type'] != 'paragraph':
                 continue
