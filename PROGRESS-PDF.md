@@ -9622,3 +9622,10 @@ numbered worksheet row under the A–E header, including rows with empty
 cells. The DIF examples distinguish filenames, ranges and final return
 keystrokes. Each disk command in the BASIC examples has its own PRINT
 statement. All 184 November exports matched the preceding build.
+
+November 1984 articles 0007 and 0010. Verified 452 Keep boundaries
+across both Penguin data tables and the low-resolution monitor listing.
+Every next address equals the preceding address plus its printed byte
+count. The shape table ends with four bytes at 5612. The monitor rows
+with unknown mnemonics retain distinct addresses through 0F33.
+All 184 November exports matched the preceding build.

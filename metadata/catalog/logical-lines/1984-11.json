@@ -563,12 +563,14 @@
       "a-penguin-shape-data": {
         "format": "txt",
         "row_kind": "hex-address-byte",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 25 breaks. The addresses advance by eight from 554A through 5612. The final row holds four bytes."
       },
       "a-penguin-input-music-data": {
         "format": "txt",
         "row_kind": "hex-address-byte",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 61 breaks. The addresses advance by eight from ED00 through EEE8."
       }
     },
     "0008": {
@@ -597,7 +599,8 @@
       },
       "a-lores-monitor": {
         "projection": "reviewed-row-text",
-        "format": "txt"
+        "format": "txt",
+        "boundary_review": "Keep all 366 breaks. Each address matches the preceding address plus its printed byte count. This includes the single-byte rows with an unknown mnemonic near the end at 0F33."
       }
     },
     "0011": {
