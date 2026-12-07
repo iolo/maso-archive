@@ -382,3 +382,13 @@ retains the separate DB name and DW handler directives. None of the
 188 reviews conflicts with a located Uncertain decision. Coverage now
 extends to all retained breaks in 691 of 1,024 article witnesses, with
 333 still requiring reconciliation. All 7,756 reader comparisons passed.
+
+Reconciled further whole-listing decisions with the reader. In 1,639
+exports the stated number of retained breaks equals the export count.
+Another 471 reviews explicitly keep every break and give the reason.
+For example, December 1984 article 0012 figure 26 separates the
+heading, its values and the successive addressed dump rows. Uncertain
+byte readings do not affect those boundaries. All 2,110 reviews agree
+with the other located decisions. Retained-break coverage now spans
+815 of 1,024 article witnesses, leaving 209 to reconcile. All 7,756
+reader comparisons passed.

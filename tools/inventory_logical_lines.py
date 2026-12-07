@@ -963,9 +963,12 @@ def reader_inventory(data, projection):
                     if matches:
                         record[f'keep_{rule}_block_transitions'] = matches
             review = recipe.get('boundary_review', '')
-            counted = re.match(r'^Keep all ([0-9]+) (?:internal )?breaks\.', review)
+            counted = re.match(r'^Keep (?:all |the )?([0-9]+) (?:(?:internal|displayed|remaining|surviving) )?'
+                               r'breaks?(?: between (?:numbered BASIC statements|restored numbered BASIC lines))?\.', review)
             if counted and int(counted[1]) == len(listing['text'].splitlines()) - 1:
                 record['counted_keep_review'] = dict(breaks=int(counted[1]), reason=review)
+            elif review.startswith(('Keep all breaks. ', 'Keep the restored row boundaries. ')):
+                record['whole_listing_keep_review'] = review
             if basic := basic_indexes.get(record['path']):
                 record['basic_index_evidence'] = dict(
                     archive=basic['archive'], index=basic['index'], groups=basic['indexed_groups'],
@@ -1496,7 +1499,7 @@ def retained_catalog_coverage(record, text):
         decisions[fragment['decision']].update(fragment['before_rows'])
     keep, uncertain = decisions.values()
     edges = set(range(2, len(text.splitlines()) + 1))
-    if record.get('counted_keep_review'):
+    if record.get('counted_keep_review') or record.get('whole_listing_keep_review'):
         keep.update(edges)
     catalog_complete = keep | uncertain == edges and not keep & uncertain
     coverage = dict(breaks=len(edges), keep=len(keep & edges), uncertain=len(uncertain & edges),
