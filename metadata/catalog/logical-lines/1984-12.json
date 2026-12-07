@@ -1116,6 +1116,29 @@
         "format": "txt",
         "joins": []
       }
+    },
+    "0015": {
+      "monte-carlo": {
+        "blocks": [
+          "p154-listing-code"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "of circle\n    X^2",
+            "replacement": "of circle X^2"
+          }
+        ]
+      },
+      "monte-carlo-output": {
+        "block": "p154-listing-output",
+        "rows": [
+          1,
+          1
+        ],
+        "format": "txt",
+        "joins": []
+      }
     }
   }
 }
