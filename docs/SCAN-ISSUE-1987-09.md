@@ -86,3 +86,23 @@ second annotation beside MOVE continues the explanation of the same
 command. The script contains seven command rows. The VIDEX Pascal files
 and NOTE.MAC use the filenames in their captions. All 47 reader entries
 matched the exported bytes. Six mapped articles and the browser check remain.
+
+The mapped-code inventory contains 21 articles. The previous estimate
+overcounted the remainder by one. Articles 0013, 0014, 0023, 0026 and
+0046 bring the catalog to 105 exports covering every mapped code item.
+Article 0014 prints three alternatives numbered 10. Each has its own
+BASIC download. In article 0026, List 4, the unnumbered comment explaining
+the printer escape sequence belongs to statement 56. Its object bytes
+continue on an intervening print row. The source places the comment beside
+the HEX directive. List 8 starts at printed ordinal 6.
+
+At a 320-pixel viewport all 105 displayed listings, downloads and clipboard
+copies matched the exports. October article 0030 corrects the explanation
+beside the FoxBASE execution command on September p. 71. The command
+itself reads the same in both volumes. October article 0028 also identifies
+lines 5 and 6 of September's AutoLISP listing as a single expression. The
+line break is valid within that expression.
+
+The separate review of listings embedded in figures and prose remains open.
+In particular, article 0002 includes code in the flowchart and ROM-routine
+figures on printed pp. 24–25.

@@ -170,6 +170,148 @@
         "format": "asm"
       }
     },
+    "0013": {
+      "input1": {
+        "items": [
+          "input1"
+        ],
+        "format": "bas"
+      },
+      "dict1": {
+        "items": [
+          "dict1"
+        ],
+        "format": "txt"
+      },
+      "dump3": {
+        "items": [
+          "dump3"
+        ],
+        "format": "txt"
+      },
+      "dump4": {
+        "items": [
+          "dump4"
+        ],
+        "format": "txt"
+      },
+      "bas5": {
+        "items": [
+          "bas5"
+        ],
+        "format": "bas"
+      },
+      "bas6": {
+        "items": [
+          "bas6"
+        ],
+        "format": "bas"
+      },
+      "bas7": {
+        "items": [
+          "bas7"
+        ],
+        "format": "bas"
+      },
+      "src8a": {
+        "items": [
+          "src8a"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": " *(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "rows": 473
+        }
+      },
+      "src9a": {
+        "items": [
+          "src9a"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": " *(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "rows": 449
+        }
+      },
+      "bas10": {
+        "items": [
+          "bas10"
+        ],
+        "format": "bas"
+      },
+      "bas11": {
+        "items": [
+          "bas11"
+        ],
+        "format": "bas"
+      }
+    },
+    "0014": {
+      "key1": {
+        "items": [
+          "keyexamples"
+        ],
+        "item_rows": [
+          1,
+          1
+        ],
+        "format": "bas"
+      },
+      "key2": {
+        "items": [
+          "keyexamples"
+        ],
+        "item_rows": [
+          2,
+          2
+        ],
+        "format": "bas"
+      },
+      "key3": {
+        "items": [
+          "keyexamples"
+        ],
+        "item_rows": [
+          3,
+          4
+        ],
+        "format": "bas"
+      },
+      "conversion": {
+        "items": [
+          "conversion"
+        ],
+        "format": "txt"
+      },
+      "dostest": {
+        "items": [
+          "dostest"
+        ],
+        "format": "bas"
+      },
+      "listing1": {
+        "items": [
+          "listing1"
+        ],
+        "format": "txt",
+        "omit_rows": [
+          "리스트 1 : 멋한글에서 데이빗도스의 내용을 임시로 바꾸는 사항",
+          "원래의 명령 JSR $ACDA를 JSR $1849로 바꿔서 멋한글 내부로 가로챈다."
+        ]
+      },
+      "listing2": {
+        "items": [
+          "listing2"
+        ],
+        "format": "txt",
+        "omit_rows": [
+          "리스트 2 : 데이빗도스에서 시도한 수정사항 (실패했다.)",
+          "원래의 명령 JSR $B641을 JSR $1849로 바꿔 보았다."
+        ]
+      }
+    },
     "0016": {
       "tp": {
         "items": [
@@ -236,6 +378,171 @@
           "sum"
         ],
         "format": "fth"
+      }
+    },
+    "0023": {
+      "dos": {
+        "items": [
+          "dos"
+        ],
+        "format": "txt"
+      },
+      "display": {
+        "items": [
+          "display"
+        ],
+        "format": "txt"
+      },
+      "goex": {
+        "items": [
+          "goex"
+        ],
+        "format": "txt"
+      },
+      "setex": {
+        "items": [
+          "setex"
+        ],
+        "format": "txt"
+      },
+      "stopex": {
+        "items": [
+          "stopex"
+        ],
+        "format": "txt"
+      },
+      "traceex": {
+        "items": [
+          "traceex"
+        ],
+        "format": "txt"
+      },
+      "unitex": {
+        "items": [
+          "unitex"
+        ],
+        "format": "txt"
+      },
+      "varex": {
+        "items": [
+          "varex"
+        ],
+        "format": "txt"
+      },
+      "logex": {
+        "items": [
+          "logex"
+        ],
+        "format": "txt"
+      },
+      "readex": {
+        "items": [
+          "readex"
+        ],
+        "format": "for"
+      },
+      "demo-compiler": {
+        "items": [
+          "demo"
+        ],
+        "item_rows": [
+          1,
+          8
+        ],
+        "format": "txt",
+        "omit_rows": [
+          "리스트 1 : 디버거 사용예"
+        ]
+      },
+      "demo": {
+        "items": [
+          "demo"
+        ],
+        "item_rows": [
+          9,
+          20
+        ],
+        "format": "for",
+        "omit_rows": [
+          "*EXTENSION* this DO loop form may not be supported by other compilers"
+        ],
+        "scan_assembly_columns": {
+          "prefix": "^(?: {5}[1-9] | {7})",
+          "rows": 10,
+          "keep_blank_rows": true
+        }
+      },
+      "demo-debugger": {
+        "items": [
+          "demo"
+        ],
+        "item_rows": [
+          21,
+          61
+        ],
+        "format": "txt"
+      },
+      "output": {
+        "items": [
+          "outputex"
+        ],
+        "item_rows": [
+          1,
+          10
+        ],
+        "format": "for"
+      },
+      "output-examples": {
+        "items": [
+          "outputex"
+        ],
+        "item_rows": [
+          11,
+          19
+        ],
+        "format": "txt"
+      },
+      "guessform": {
+        "items": [
+          "guessform"
+        ],
+        "format": "txt"
+      },
+      "guessex": {
+        "items": [
+          "guessex"
+        ],
+        "format": "for"
+      },
+      "selectex": {
+        "items": [
+          "selectex"
+        ],
+        "format": "for"
+      },
+      "atendex": {
+        "items": [
+          "atendex"
+        ],
+        "format": "for"
+      },
+      "remoteex": {
+        "items": [
+          "remoteex"
+        ],
+        "format": "for"
+      },
+      "doex": {
+        "items": [
+          "doex"
+        ],
+        "format": "for"
+      },
+      "loopex": {
+        "items": [
+          "loopex"
+        ],
+        "format": "for"
       }
     },
     "0025": {
@@ -307,6 +614,85 @@
         "basename": "GRAPH"
       }
     },
+    "0026": {
+      "list1": {
+        "items": [
+          "list1"
+        ],
+        "format": "bas"
+      },
+      "list2": {
+        "items": [
+          "list2"
+        ],
+        "format": "txt"
+      },
+      "list3": {
+        "items": [
+          "list3"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "^(?:[0-9A-F]{4}:(?: [0-9A-F]{2})* +)? *(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "rows": 76,
+          "object_continuations": 14,
+          "continuation_pattern": "[0-9A-F]{4}:(?: [0-9A-F]{2})+"
+        }
+      },
+      "list4": {
+        "items": [
+          "list4"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "^(?:[0-9A-F]{4}:(?: [0-9A-F]{2})* +)? *(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "rows": 78,
+          "object_continuations": 15,
+          "continuation_pattern": "[0-9A-F]{4}:(?: [0-9A-F]{2})+"
+        },
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "037F: 0A 1B 5E                56 TABLE HEX 0A1B5E00B4008000\n0382: 00 B4 00 80 00\n               ;LF+ESC+^+m+n1+n2",
+            "replacement": "037F: 0A 1B 5E                56 TABLE HEX 0A1B5E00B4008000 ;LF+ESC+^+m+n1+n2\n0382: 00 B4 00 80 00",
+            "reason": "The unnumbered semicolon comment explains the bytes of TABLE on statement 56. The intervening row contains its remaining object bytes."
+          }
+        ]
+      },
+      "list5": {
+        "items": [
+          "list5"
+        ],
+        "format": "bas"
+      },
+      "list6": {
+        "items": [
+          "list6"
+        ],
+        "format": "txt"
+      },
+      "list7": {
+        "items": [
+          "list7"
+        ],
+        "format": "bas"
+      },
+      "list8": {
+        "items": [
+          "list8"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "^(?:[0-9A-F]{4}:(?: [0-9A-F]{2})* +)? *(?P<ordinal>\\d+)(?: |$)",
+          "first": 6,
+          "rows": 103,
+          "object_continuations": 3,
+          "continuation_pattern": "[0-9A-F]{4}:(?: [0-9A-F]{2})+"
+        }
+      }
+    },
     "0027": {
       "KJS": {
         "items": [
@@ -363,6 +749,104 @@
           "cprog"
         ],
         "format": "c"
+      }
+    },
+    "0046": {
+      "dbiii": {
+        "items": [
+          "dbiii"
+        ],
+        "format": "txt",
+        "annotation_suffixes": [
+          "                    <--- test 프로그램을 컴파일한다.",
+          "                    <--- 컴파일한 프로그램을 링크시킨다.",
+          "                         <--- 링크되어 완성된 프로그램을 실행시킨다."
+        ]
+      },
+      "clipper-session": {
+        "items": [
+          "clipper"
+        ],
+        "format": "txt",
+        "annotation_suffixes": [
+          "                 <--- test 프로그램을 컴파일한다.",
+          "              <--- 컴파일한 프로그램을 링크시킨다.",
+          "                         <--- 링크시킨 프로그램을 실행시킨다."
+        ]
+      },
+      "config": {
+        "items": [
+          "config"
+        ],
+        "format": "sys",
+        "omit_rows": [
+          "C>type config.sys"
+        ]
+      },
+      "clipper": {
+        "items": [
+          "keys"
+        ],
+        "item_rows": [
+          1,
+          12
+        ],
+        "format": "mac",
+        "omit_rows": [
+          "C>type clipper.mac           <--- 슈퍼키용 키 마크로 정의 화일"
+        ]
+      },
+      "runtest": {
+        "items": [
+          "keys"
+        ],
+        "item_rows": [
+          13,
+          23
+        ],
+        "format": "bat",
+        "omit_rows": [
+          "C>type runtest.bat",
+          "ANSI 드라이버를 이용할 때 키 마크로와 함께 test.exe를 실행하기 위한 배치화일"
+        ]
+      },
+      "debug": {
+        "items": [
+          "debug"
+        ],
+        "format": "txt"
+      },
+      "notibm": {
+        "items": [
+          "notibm"
+        ],
+        "format": "txt"
+      },
+      "fox": {
+        "items": [
+          "fox"
+        ],
+        "format": "txt",
+        "annotation_suffixes": [
+          "          <--- test 프로그램을 컴파일한다.",
+          "               <--- 컴파일한 프로그램을 컴파일한다."
+        ],
+        "omit_rows": [
+          "                                  반드시 .prg를 붙여준다."
+        ]
+      },
+      "dbf": {
+        "items": [
+          "dbf"
+        ],
+        "format": "txt"
+      },
+      "prg": {
+        "items": [
+          "prg"
+        ],
+        "format": "prg",
+        "basename": "TEST"
       }
     }
   }
