@@ -8785,7 +8785,7 @@
       }
     },
     "0011": {
-      "u-boat-lines-1000-2000": {
+      "u-boat": {
         "anchor": "ub-control",
         "format": "bas",
         "panels": [
@@ -8932,6 +8932,176 @@
               "1980 GOSUB 2400",
               "1990 X = K(I)",
               "2000 IF NOT X THEN 2150"
+            ]
+          },
+          {
+            "region": "ub-listing-p64-left",
+            "sha256": "207cd0436bb2590dd72152ca215daf06e9e7e4033c98bd87ecccf60f3db6e6cd",
+            "lines": [
+              "2010 Y = L(I)",
+              "2020 V = Y - 2",
+              {
+                "rows": [
+                  "2030 P = (S > 500) * SGN (Z + 5 - X) *",
+                  "( INT ( RND (1) * 5) = 0) + X"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "2040 COLOR= 2",
+              "2050 PLOT X,Y",
+              "2060 K(I) = P",
+              "2070 L(I) = V",
+              "2080 COLOR= 1",
+              {
+                "rows": [
+                  "2090 IF V < 8 AND P < Z + 9 AND P > Z +",
+                  "1 THEN 2170"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "2100 IF V < 8 THEN 2140",
+              "2110 COLOR= 1",
+              "2120 PLOT P,V",
+              "2130 GOTO 2150",
+              "2140 K(I) = 0",
+              "2150 I = I + 1",
+              "2160 GOTO 1460",
+              "2170 FOR C = 1 TO 24",
+              {
+                "rows": [
+                  "2180 PLOT INT ( RND (1) * 10) + Z, INT",
+                  "( RND (1) * 4) + 3"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "2190 GOSUB 2780",
+              "2200 NEXT C",
+              "2210 J = J - 1",
+              "2220 VTAB 21",
+              "2230 HTAB 6",
+              "2240 PRINT J",
+              "2250 IF J THEN 1100",
+              "2260 PRINT",
+              "2270 PRINT \"GAME OVER. \";",
+              "2280 IF S < H THEN 2320",
+              "2290 H = S",
+              "2300 PRINT \"YOU CREATED HIGH SCORE !\"",
+              "2310 GOTO 2330",
+              "2320 PRINT \"HIGH SCORE:\"H",
+              "2330 GOSUB 2930",
+              "2340 GOTO 1040",
+              "2350 P = INT ( RND (1) * 2)",
+              {
+                "rows": [
+                  "2360 G(I) = (C + ( NOT C) * ( - 1)) * (",
+                  "INT ( RND (1) * (I / 2 + 1)) + 1)"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "2370 E(I) = C + ( NOT C) * 32",
+              "2380 F(I) = INT ( RND (1) * 27) + 10",
+              "2390 RETURN",
+              "2400 COLOR= 3",
+              "2410 HLIN 0,8 AT 1",
+              "2420 IF NOT N THEN RETURN",
+              "2430 COLOR= 0",
+              "2440 FOR D = 2 TO N STEP 2",
+              "2450 PLOT D,1",
+              "2460 NEXT D",
+              "2470 RETURN",
+              "2480 COLOR= C",
+              "2490 IF G(I) < 0 THEN 2560"
+            ]
+          },
+          {
+            "region": "ub-listing-p64-right",
+            "sha256": "16c6b33d20fcf8eae7f096c2ead658db22294ec7fc49910a18bb7f445d604170",
+            "lines": [
+              "2500 HLIN X + 4,X + 5 AT Y",
+              "2510 HLIN X + 2,X + 6 AT Y + 1",
+              "2520 HLIN X,X + 7 AT Y + 2",
+              "2530 HLIN X + 2,X + 6 AT Y + 3",
+              "2540 VLIN Y + 1,Y + 3 AT X",
+              "2550 RETURN",
+              "2560 HLIN X + 2,X + 3 AT Y",
+              "2570 HLIN X + 1,X + 5 AT Y + 1",
+              "2580 HLIN X,X + 7 AT Y + 2",
+              "2590 HLIN X + 1,X + 5 AT Y + 3",
+              "2600 VLIN Y + 1,Y + 3 AT X + 7",
+              "2610 RETURN",
+              "2620 COLOR= C",
+              "2630 PLOT X + 3,3",
+              "2640 PLOT X + 5,3",
+              "2650 PLOT X + 7,3",
+              "2660 PLOT X + 3,5",
+              "2670 PLOT X + 5,5",
+              "2680 PLOT X + 7,5",
+              "2690 HLIN X + 4,X + 6 AT 4",
+              "2700 COLOR= D",
+              "2710 HLIN X,X + 1 AT 5",
+              "2720 HLIN X + 9,X + 10 AT 5",
+              "2730 HLIN X + 1,X + 9 AT 6",
+              "2740 HLIN X + 2,X + 8 AT 7",
+              "2750 RETURN",
+              {
+                "rows": [
+                  "2760 P = PEEK (M) - PEEK (M) + PEEK",
+                  "(M) - PEEK (M) + PEEK (M) - PEEK",
+                  "(M) + PEEK (M) - PEEK (M) + PEEK",
+                  "(M) - PEEK (M) + PEEK (M) - PEEK",
+                  "(M)"
+                ],
+                "separators": [
+                  " ",
+                  " ",
+                  " ",
+                  " "
+                ]
+              },
+              "2770 RETURN",
+              {
+                "rows": [
+                  "2780 D = PEEK (M) - PEEK (M) + PEEK",
+                  "(M) - PEEK (M)"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "2790 FOR D = 1 TO 20",
+              "2800 NEXT D",
+              "2810 RETURN",
+              "2820 PRINT \"SUBMARINE\"",
+              "2830 PRINT",
+              "2840 POKE 50,63",
+              "2850 PRINT \"PADDLE(0)\";",
+              "2860 POKE 50,255",
+              "2870 PRINT \"LEFT OR RIGHT\"",
+              "2880 POKE 50,63",
+              "2890 PRINT \"BUTTON(0)\";",
+              "2900 POKE 50,255",
+              "2910 PRINT \":BOMB\"",
+              "2920 PRINT",
+              "2930 PRINT \"HIT ANY KEY.\"",
+              "2940 POKE -16368,0",
+              {
+                "rows": [
+                  "2950 IF PEEK ( -16384) < 128 THEN 29",
+                  "50"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "2960 RETURN"
             ]
           }
         ]
