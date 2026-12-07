@@ -331,3 +331,17 @@ each retain one Uncertain break before a trailing blank, at DEF row 11
 and CONFIG.SYS row 4. The terminating newline adds no further row.
 May 1984 article 0025 accounts for the three COPY.SUB breaks by the
 four editor inputs and the matching TYPE output.
+
+### Retained boundary coverage by article witness
+
+The reader audit records how many internal export breaks have explicit
+catalog row or passage decisions. It checks that every break is covered
+and that Keep and Uncertain decisions agree wherever passages overlap.
+In 424 of 1,024 article witnesses with exports, this comparison covers
+all retained breaks across all their exports. Those 3,138 exports have
+95,648 internal breaks, including 62 Uncertain. Other witnesses may
+also have evidence from indexed source rows, excerpts or format rules.
+
+May 1985 article 0023 accounts for 65 exports and 569 retained breaks.
+The sole Uncertain decision preserves the break in the LINK usage
+response before the final options and file argument.

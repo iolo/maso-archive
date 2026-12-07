@@ -952,6 +952,7 @@ def reader_inventory(data, projection):
                         s['first_row'] <= edge['after_export_row'] < s['last_row'] for s in spans)]
                     if matches:
                         record[f'keep_{rule}_block_transitions'] = matches
+            record['retained_catalog_coverage'] = retained_catalog_coverage(record, listing['text'])
             yield record
         files_by_region = {}
         for listing in listings:
@@ -1460,6 +1461,21 @@ def indexed_basic_inventory(folder):
                            export_rows=len(actual), first_different_row=mismatch,
                            keep_indexed_basic_rows=indexed_keep_spans(actual, retained) if kind != 'label-difference' else [],
                            kind=kind, source_row_range=source_range, reviewed_blank_rows=kept_blanks, reviewed_continuations=retained)
+
+
+def retained_catalog_coverage(record, text):
+    """Count retained export breaks with explicit row or passage decisions."""
+    decisions = {'Keep': set(), 'Uncertain': set()}
+    for item in record.get('catalog_row_boundaries', []):
+        if item['decision'] in decisions:
+            decisions[item['decision']].add(item['before_row'])
+    for passage in record.get('catalog_passages', []):
+        if passage['decision'] in decisions:
+            decisions[passage['decision']].update(range(passage['first_row'] + 1, passage['last_row'] + 1))
+    keep, uncertain = decisions.values()
+    edges = set(range(2, len(text.splitlines()) + 1))
+    return dict(breaks=len(edges), keep=len(keep & edges), uncertain=len(uncertain & edges),
+                complete=(keep | uncertain == edges and not keep & uncertain))
 
 
 if __name__ == '__main__':
