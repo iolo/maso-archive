@@ -529,14 +529,41 @@
           "text-colors-code"
         ],
         "format": "html",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "<BODY TEXT=\"#$$$\"> - ①\n<BODY LINK=\"#$$$\"> - ②\n<BODY VLINK=\"#$$$\"> - ③",
+            "reason": "Each numbered BODY example demonstrates a different color attribute."
+          }
+        ]
       },
       "items-code": {
         "blocks": [
           "items-code"
         ],
         "format": "html",
-        "joins": []
+        "joins": [
+          {
+            "match": "www.nca.go.kr\n/",
+            "replacement": "www.nca.go.kr/"
+          },
+          {
+            "match": "www.\nmicrosoft.com",
+            "replacement": "www.microsoft.com"
+          },
+          {
+            "match": "www.ntt.jp/\">\nNTT",
+            "replacement": "www.ntt.jp/\">NTT"
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "<UL>\n<IMG SRC = \"grnball.gif></IMG><A HREF = \"http://www.nca.go.kr/\">NCA WWW Home Page</A>BR>\n<IMG SRC = \"grnball.gif></IMG><A HREF = \"http://www.microsoft.com/\">Microsoft</A>BR>\n<IMG SRC = \"grnball.gif></IMG><A HREF = \"http://www.ntt.jp/\">NTT Home Page</A>BR>\n</UL>",
+            "reason": "Each image and its following link form a single list entry. The three entries occupy separate rows between the list tags."
+          }
+        ]
       },
       "thumbnail-code": {
         "blocks": [
@@ -550,14 +577,28 @@
           "frame-code"
         ],
         "format": "html",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "<TABLE BORDER=5>\n<TR><TD><IMG SRC = \"URL\"></TD>\n</TR>\n</TABLE>",
+            "reason": "The outer table, image cell, row end and table end occupy distinct rows."
+          }
+        ]
       },
       "long-code": {
         "blocks": [
           "long-code"
         ],
         "format": "html",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "<A HREF=\"home.html#stitle1\">Here is Small Title One</A>\n...\n<A NAME=\"stitle1\">Title One</A>",
+            "reason": "The fragment link and its named destination are separated by an omission row."
+          }
+        ]
       },
       "font-code1": {
         "blocks": [
@@ -578,7 +619,14 @@
           "hr-code"
         ],
         "format": "html",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "① <HR ALIGN=LEFT¦RIGHT¦CENTER>\n② <HR SIZE=?>(?는 픽셀 단위)\n③ <HR WIDTH=?>(?는 픽셀 단위)\n④ <HR WIDTH=?%>(?는 퍼센트)\n⑤ <HR NOSHADE>",
+            "reason": "Each numbered example describes a separate horizontal-rule attribute."
+          }
+        ]
       },
       "voice-code": {
         "blocks": [
@@ -592,14 +640,28 @@
           "four-images-code"
         ],
         "format": "html",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "<TABLE BORDER=5>\n    <TR>\n    <TD><IMG SRC = \"URL\"></TD>\n  <TD><IMG SRC = \"URL\"></TD>\n    </TR>\n    <TR>\n    <TD><IMG SRC = \"URL\"></TD>\n  <TD><IMG SRC = \"URL\"></TD>\n    </TR>\n</TABLE>",
+            "reason": "The two table rows each contain two separate image-cell rows."
+          }
+        ]
       },
       "padding-code": {
         "blocks": [
           "padding-code"
         ],
         "format": "html",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "<TABLE CELLPADDING=10 CELLSPACING=10>\n    <TR><TD>IMG SRC = \"URL\"></TD>\n    </TR>\n</TABLE>",
+            "reason": "The table opening precedes the image cell and the row and table endings."
+          }
+        ]
       },
       "install-code": {
         "blocks": [

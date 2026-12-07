@@ -6101,3 +6101,12 @@ rows in the score table. Six examples occupy one row each. The saved
 box example retains its reviewed join inside the Korean text argument,
 while allocation, assignment and reuse stay on separate rows.
 Regeneration reproduced all 19 March reader article projections.
+
+July 1995 article 0034, HTML examples. All fourteen exports are
+accounted for. The items-code region on archived PDF page 250 shows
+three image-and-link entries. Join the split before the slash in the
+NCA URL, inside the Microsoft hostname, and before the NTT link text.
+Each takes zero inserted characters. Each entry starts on its own row
+between the list tags. Other printed tag and quotation spellings are
+preserved. Only items-code.html changed in the regenerated volume.
+The rebuilt reader audit verified 7,741 downloads.
