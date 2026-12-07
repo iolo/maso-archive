@@ -1302,14 +1302,28 @@
           "c-listing1"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <stdio.h>\n#include <dir.h>\n#include <setjmp.h>\n#include <dos.h>\n#include <alloc.h>\n#include <string.h>\n#include <stdlib.h>\n#include \"mayonet.h\"\n\nchar dest[NDEST],kdest[NDEST],keybuf[KBUFSIZ],rfname[MAXPATH],sfname[MAXPATH];\nchar far   *bufaddr;\nchar huge  *pointer;\nunsigned int retry,cnt,prmt,bleng;\nint mode,cls,myaddr,alloc_flg,arg,saddr;\nunsigned long pwt1,pwt2,awt,aswtinit,iwt,swt,swtinit,wdwt;\nlong num;\nFILE *fhandle;\njmp_buf   jumper,jmpreceive;\nvoid c_break(void)                 /* ctrl hander */\n    {\n    longjmp(jumper,1);                         /* restart */\n    }\n\nvoid hard_error(void)                        /* hard error */\n    {\n    printf(\"Disk Driv Error or Device Error \\n\");\n    BELL;\n    longjmp(jumper,1);                         /* restart */\n    }\n\nvoid main(int argc,char *argv[])\n    {\n    unsigned long wait;\n    unsigned int cnt;\n    int    byte;\n    char pname[MAXPATH];\n\n    arg = 0;\n    if(argc > 1)                          /*algement exist */\n        arg = 1;                         /*set flag */\n    alloc_flg = 0;\n    setjmp(jumper);                       /*long jumper destinstion for error*/\n    ctrlbrk( (int(*)()) c_break);\n    harderr( (int(*)()) hard_error);\n    fclose(fhandle);\n\n    if(alloc_flg)\n        {\n        farfree(bufaddr);\n        alloc_flg = 0;\n        }\n    if(!arg)\n        title();                 /* disp title */\n        init();                  /*initialiation */\n\n    if(arg)                      /* if algement exist */\n        if(*argv[1] != RECEIVE)\n            commands(argc,argv,1);        /* Invoke command */\n    if(!arg || *argv[1] == RECEIVE || mode == COMMAND || mode == GET)\n        {\n        while(1)\n            {\n            byte = inportb(LCR);           /* recorver */\n            outportb(LCR,byte & ~SETBREAK); /*line */\n\n            receive();                    /* recver data */\n            for(wait = 0; wait < pwt2; wait++)\n                acknowledge();            /*sand acknowalgment */\n            switch(mode)\n                {                         /* answer talk recv */\n                case ANSWER :\n                case TALK   :    display();\n                                  break;\n                case SEND   :             /* send mail of recv */\n                case MAIL   :\n                    for(wait = 0; wait < aswtinit * 3; wait++)\n                        if(inportb(LSR) & DR)\n                            {\n                            inportb(RBR);   /*set break */\n                            wait = 0;\n                            continue;\n                            }\n                    byte = inportb(LCR);\n                    outportb(LCR,byte | SETBREAK);\n                    disksave();                 /* save file */\n                    break;\n                case GET   :\n                    display();\n                    for(prmt = 1; prmt < NDEST ;prmt++)\n                        kdest[prmt] = BLANK;      /* crear dest */\n                    kdest[0] = saddr;\n                    pointer = bufaddr;\n                    for(cnt = 0;cnt < num;cnt++)\n                        pname[cnt] = *pointer++;  /* to pname */\n                    pname[cnt] = NULL;\n                    strupr(pname);\n                    mode = SEND;\n                    msend(pname);\n                    break;\n                case COMMAND :\n                    display();\n                    pointer = bufaddr;\n                    for(cnt = 0;cnt < num;cnt++)   /* copy command from buff */\n                        keybuf[cnt] = *pointer++;\n                    keybuf[cnt++] = BLANK;         /*add */\n                    keybuf[cnt++] = '>';           /* output */\n                    keybuf[cnt++] = BLANK;\n                    keybuf[cnt] = NULL;\n                    strcpy(sfname,getenv(\"MAYONET_TEMP\")); /*work directory */\n                    strcat(sfname,\"ANSWER\");\n                    strcat(keybuf,sfname);\n                    system(keybuf);                   /* call dos command */\n                    for(prmt = 1;prmt < NDEST; prmt++)\n                        dest[prmt] = BLANK;\n                    dest[0] = saddr;\n                    strcpy(rfname,sfname);\n                    mode = ANSWER;                /* send block answer */\n                    send();\n                    unlink(rfname);\n\n                    sound(FREQ*4);\n                    for(cnt = 0;cnt < bleng;cnt++)\n                        sound(FREQ *2);\n                    for(cnt = 0;cnt < bleng;cnt++)\n                        sound(FREQ);\n                    for(cnt = 0;cnt < bleng;cnt++)\n                        nosound();\n\n                    farfree(bufaddr);\n                    alloc_flg = 0;\n                    if(arg)\n                        break;\n                }   /*switch */\n            }        /* while */\n        ENABLE_INT;\n        exit(0);\n        }   /* if */\n    }",
+            "reason": "Separate includes and global declarations precede the handlers. The switch branches and successive sound loops each have distinct statement rows."
+          }
+        ]
       },
       "d-listing2": {
         "blocks": [
           "d-listing2"
         ],
         "format": "h",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#define        MCR        0x2fc     /*modom control register addr */\n\n#else\n#define        RBR        0x3f8     /* in case of communication port 1 */\n#define        THR        0x3f8     /* see above                     */\n#define        LSR        0x3fd     /* see above                     */\n#define        LCR        0x3fb     /* see above                     */\n#define        DLL        0x3f8     /* see above                     */\n#define        DLM        0x3f9     /* see above                     */\n#define        IER        0x3f9     /* see above                     */\n#define        MSR        0x3fe     /* see above                     */\n#define        MCR        0x3fc     /* see above                     */\n\n#endif\n\n#define        DIVL       0x03      /* devisor latch LSB for 38400 baud */\n#define        DIVM       0x00      /* devisor latch MSB for 38400 baud */\n#define        LCBYTE     0x03      /* line control (stop,8data,no parrty)*/\n#define        EDAI       0x01      /* enablr data interrupt */\n#define        DR         0x01      /* data rady */\n#define        TSRE       0x40      /*trans shift data register empty*/\n#define        SETRTS     0x02      /* request to send */\n#define        SETDTR     0x01      /* data trans rady */\n#define        SETOUT2    0x08      /* output 2 signel */\n#define        SETBREAK   0x40      /*set break */\n#define        BI         0x10      /*break interrupt */\n#define        MCTS       0x10      /* crear to send */\n#define        MDSR       0x20      /*data set redy */\n#define        MRLSD      0x80      /* received line signel datact */\n\nvoid main(int argc,char *argv[]);\nvoid acknowledge(void);\nint chkack(void);\nint chkblock(void);\nint chkheader(void);\nvoid commands(int argc,char *argv[],int arg);\nint datain(void);\nvoid dataout(int data);\nvoid disksave(void);\nvoid display(void);\nvoid header(void);\nvoid init(void);\nvoid jaming(void);\nvoid c_break(void);\nvoid receive(void);\nint send(void);\nvoid msend(char *pname);\nvoid sense(void);\nvoid title(void);\nvoid typein(int argc,char *argv[],int arg);\n#define        PRMPT      \"\\n MAYONET>>\"   /* Prompt */\n#define        ENV_OPTION \" /e:640\"       /* dos environment */\n#define        KBUFSIZ    80              /* sizeof key buff */\n#define        ANSWER     'a'             /*mode answer */\n#define        TALK       't'             /*mode talk */\n#define        MAIL       'm'             /* mode mail */\n#define        SEND       's'             /*mode sand */\n#define        GET        'g'             /*mode get */\n#define        COMMAND    'c'             /*mode command */\n#define        RECEIVE    'r'             /*mode receive */\n#define        BELL       putchar('\\a')   /*ring bell */\n#define        CR         putchar('\\n')   /*cr */\n#define        ENABLE_INT inportb(RBR); outportb(MCR, SETDTR | SETOUT2)\n#define        DISABLE_INT outportb(MCR , SETDTR) /*disable interrupt */\n#define        CTL_C      0x03   /*ctrl break */\n#define        BLANK      ' '    /*spase */\n#define        START      's'    /*start block */\n#define        END        'e'    /*end block */\n#define        JAMCODE    ' '    /* jaming code */\n#define        RTYTMS     5      /* trial in sending */\n#define        NDEST      26     /* max num of dest */\n#define        WILD_CARD  '*'    /*waild _card */\n#define        HEADER0    0xff   /*head amrk 0 */\n#define        HEADER1    0xfe\n#define        HEADER2    0xfd\n#define        JAMLEN     200    /* length jaming mark */\n#define        BLKLEN     128    /* length of block */\n#define        SF_IWT     500    /* scale facter for time out count */\n#define        SF_PWT1    30     /* scale facter for pause after header */\n#define        SF_PWT2    10     /* scale facter for pause before ack */\n#define        SF_ASWT    1      /* scale facter for ack ,sens,wait */\n#define        SF_SWT     60     /* scale facter for sensing ,wait */\n#define        SF_AWT     20     /* scale facter for acknowledge wait */\n#define        SWT_I      5      /* range of sanse wait */\n#define        OWT        500    /*count for dataout */\n#define        PTWT       200    /*count for port wait*/\n#define        MAXRAND    32767  /*max num rand() */\n#define        NACK       5      /* num of acknowledge */\n#define        FREQ       440    /* before frequency for bell hz */\n#define        SF_BLENG   30     /* scale factor for bell duration */\n\n#ifndef        COM2\n\n#define        RBR        0x2f8    /*receive buffer register addr */\n#define        THR        0x2f8    /* trang halding addr */\n#define        LSR        0x2fd    /* line stat register addr */\n#define        LCR        0x2fb    /* line contl register addr */\n#define        DLL        0x2f8    /*devisor latch LSB addr */\n#define        DLM        0x2f9    /*devisor latch MSB addr */\n#define        IER        0x2f9    /* interrupt enable register addr */\n#define        MSR        0x2fe    /* modom stat addr */",
+            "reason": "Each control directive, register definition, macro and function prototype occupies a distinct row. The multi-statement ENABLE_INT macro is on one row."
+          }
+        ]
       },
       "d-listing3": {
         "blocks": [
@@ -1344,7 +1358,14 @@
           "d-listing5"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <stdio.h>\n#include <dos.h>\n#include <time.h>\n#include <stdlib.h>\n#include \"mayonet.h\"\n\nextern unsigned int  bleng;\nextern int myaddr,arg;\nextern unsigned long awt,pwt1,pwt2,aswtinit,iwt,swtinit,wdwt;\n\nvoid init()\n    {\n    int status,cts,dsr,cnt,cno,risd;\n    long time1,time2,now;\n\n    outportb(LCR,0x80);   /* set DLAB (bit 7) of LCR */\n    outportb(DLL,DIVL);   /* set */\n    outportb(DLM,DIVM);\n\n    outportb(LCR,0x00);   /* reset DLAV of LCR */\n    outportb(IER,EDAI);   /*set enable data interrupt */\n\n    outportb(LCR,LCBYTE); /* set data format */\n\n    cts = dsr = risd = 0;\n    inportb(MSR);        /* crear MSR */\n    outportb(MCR,SETRTS);\n    for(cnt = 0; cnt < PTWT; cnt++)\n        status = inportb(MSR);\n\n    if(status & MCTS)    /* if CTS connect */\n        cts = 1;\n    if(status & MDSR)    /* if DSR connset */\n        dsr = 1;\n\n    if(status & MRLSD)\n        risd = 1;\n    outportb(MCR,SETDTR); /* set DTR */\n    for(cnt = 0; cnt < PTWT; cnt++)\n        status = inportb(MSR);\n    if(status & MCTS)\n        cts = 2;\n    if(status & MDSR)\n        dsr = 2;\n\n    if(status & MRLSD)\n        risd = 2;\n    cno = cts * 9 + dsr * 3 + risd;\n    myaddr = 'A' + cno -1;   /* Get computer address */\n    if(! arg)\n        {\n        CR;\n        printf(\"COMPUTER ADDRESS : %c \\n\\n\\n\",myaddr);\n\n        outportb(MCR,SETDTR);\n\n        cnt = 0;\n        time(&time1);                   /* wait */\n        do\n            time(&time2);               /* times change */\n        while(time2 == time1);\n\n        do\n            {\n            time(&time1);\n            cnt++;\n            }while(time1 == time2);\n\n        iwt = (long) cnt * SF_IWT;       /* set speed */\n        swtinit = (long)cnt * SF_SWT;    /* for time out datain */\n        aswtinit = (long) cnt * SF_ASWT;  /* for sensing in sence */\n        pwt1 = (long) cnt * SF_PWT1;\n        pwt2 = (long)cnt * SF_PWT2;\n        awt = (long) cnt * SF_AWT;\n        bleng = cnt * SF_BLENG;\n        wdwt = (DIVM * 256 + DIVL) * PTWT; /* for wait for one word */\n        srand( (unsigned)(time(&now) * 37));\n        }\n    }",
+            "reason": "The register setup calls, port checks and timing loops each separate the controlling expression from the body."
+          }
+        ]
       },
       "d-listing6": {
         "blocks": [
@@ -1370,7 +1391,14 @@
           "d-listing7"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <dos.h>\n#include <stdlib.h>\n#include \"mayonet.h\"\n\nextern int cls,myaddr;\nextern unsigned long aswtinit;\n\nvoid acknowledge()\n    {\n    unsigned int tms;\n    unsigned long aswt,wait;\n\n    while(1)\n        {\n        aswt = aswtinit * (long) rand() / MAXRAND; /* scaning count */\n        for(wait = 0; wait < aswt ; wait++)\n            if(inportb(LSR) & DR)\n                {\n                inportb(RBR);         /* crear RBR */\n                wait = 0;\n                continue;\n                }\n        cls = 0;\n        for(tms = 0; tms < NACK ; tms ++) /* NACK byte of acknowledge */\n            {\n            dataout(myaddr);\n            if(cls)\n                break;\n            }\n        if(! cls)\n            return;\n        }\n    }",
+            "reason": "The wait loop and acknowledgment transmit loop have distinct bodies, with port access and retry tests on separate rows."
+          }
+        ]
       },
       "d-listing8": {
         "blocks": [
@@ -1391,7 +1419,14 @@
           "d-listing9"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <stdio.h>\n#include <dir.h>\n#include <dos.h>\n#include <stdlib.h>\n#include <conio.h>\n#include <ctype.h>\n#include <string.h>\n#include \"mayonet.h\"\n\nextern int mode,saddr;\nextern char far *bufaddr;\nextern long num;\nextern FILE *fhandle;\nextern char sfname[MAXPATH];\n\nvoid disksave()\n    {\n    char huge   *point;\n    char backup[MAXPATH],template[MAXPATH];\n    unsigned long cnt;\n    struct ffblk dmy;\n\n    if(mode == SEND)   /* send receive */\n    if(!findfirst(sfname,&dmy,0))\n        {\n        printf(\" %s Is Aiready Existing \\n\",sfname);\n        BELL;\n        strcpy(template,\"BACK_XXXXXX\");\n        strcpy(backup,mktemp(template));\n        if(!rename(sfname,backup));\n            printf(\" Old %s  Is Renamed  as %s \\n\",sfname,backup);\n        }\n    if(mode == MAIL)              /* mail receive */\n        {\n        strcpy(template,getenv(\"MAILPOST\"));\n        strcat(template,sfname);\n        strcat(sfname,template);\n        if(! findfirst(sfname,&dmy,0))     /* if the same */\n            {\n            printf(\" %s Is Aiready Existing \\n\",sfname);\n            BELL;\n            strcpy(template,\"MAILPOST\");  /* after back up */\n            strcat(template,\"MAIL_XXXXXX\");\n            strcpy(backup,mktemp(template));\n            if(!rename(sfname,backup));\n                printf(\" Old %s  Is Renamed  as %s \\n\",sfname,backup);\n            }\n        }\n\n    fhandle = fopen(sfname,\"wt\");\n    point = bufaddr;\n    for(cnt = 1;cnt <= num ; cnt++)   /* wait recive data into */\n        {\n        fputc(*point,fhandle);\n        if(ferror(fhandle))\n            {\n            printf(\" Disk Save Error\\n\");\n            BELL;\n            rewind(fhandle);             /* rewind of close */\n            fclose(fhandle);\n            return;\n            }\n        point++;\n        }\n    fclose(fhandle);\n    printf(\" Save as %s \\n\",sfname);\n    }",
+            "reason": "The filename checks, backup and save operations are successive statements within the mode branches."
+          }
+        ]
       },
       "d-listing10": {
         "blocks": [
@@ -1405,6 +1440,11 @@
             "match": "/* look for my\naddr */",
             "replacement": "/* look for my addr */",
             "reason": "The flush-left fragment completes the address-search comment attached to the for loop."
+          },
+          {
+            "decision": "Keep",
+            "match": "#include <dir.h>\n#include <stdio.h>\n#include <dos.h>\n#include <bios.h>\n#include \"mayonet.h\"\n\nextern long num;\nextern int mode,myaddr,saddr;\nextern char sfname[MAXPATH];\n\nint chkheader()\n    {\n    unsigned int prmt,cnt;\n    int pass,en,data,sum;\n    unsigned char *cpoint;\n\n    printf(PRMPT);   /* display prompt */\n    for(en = 0;en == 0;)              /* wait for header mark */\n        {\n        for(pass = 0;pass == 0;)\n            {\n            while(!(inportb(LSR) &DR))  /*while data not rady */\n                if( bioskey(1))\n                    {\n                    commands(0,NULL,0);\n                    printf(PRMPT);\n                    }\n                cnt = 1;\n            while((data = datain()) == HEADER0)  /* header mark, */\n                cnt++;\n                if(cnt > BLKLEN +1)             /* chk the number */\n                    if(data == HEADER1)\n                        if(datain() == HEADER2)\n                            pass = 1;\n            }\n            sum = 0;                 /* init chk sum */\n            for(prmt = 0;prmt < NDEST ; prmt++)       /* look for my addr */\n                {\n                data = datain();\n                if(data == myaddr || data == WILD_CARD);\n                en = 1;\n                sum = sum+data;\n                }\n        }\n        cpoint = (unsigned char *) &num;   /* recv num of byte */\n        for(cnt = 0; cnt <sizeof(long) ; cnt++)\n            {\n            *cpoint++ = data = datain();   /* check sum */\n            sum = sum+data;\n            }\n        cnt = 0;\n        while((sfname[cnt] = data = datain()) != NULL)\n            {\n            cnt++;\n            sum = sum + data;\n            }\n            do\n                {\n                sfname[cnt] = data = datain();\n                cnt++;\n                sum = sum+data;\n                }while(data != NULL);\n            saddr = datain();\n            sum = sum+saddr;\n            mode = datain();        /* receive sender,s address */\n            sum = sum+mode;\n            if((sum & 0xff) != datain())\n                return 1;\n                return 0;\n    }",
+            "reason": "The header polling loops contain separate reads, tests and error paths. The address-search comment ends on its loop header after the recorded join."
           }
         ]
       },
@@ -1413,49 +1453,98 @@
           "d-listing11"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <stdio.h>\n#include <alloc.h>\n#include <bios.h>\n#include \"mayonet.h\"\n\nextern char far *bufaddr;\nextern int alloc_flg;\nextern long num;\n\nint chkblock()\n    {\n    unsigned int cnt;\n    int rdata,sum,blknum,nblock;\n    char huge *point;\n\n    nblock = (int) ( num / BLKLEN ) + 1; /* receive header */\n    if((bufaddr = farmalloc((unsigned long) nblock * BLKLEN))==NULL)\n        {\n        printf(\" Insufficient Memory Error \\n\");\n        BELL;\n        return 0;\n        }\n        alloc_flg = 1;\n        point = bufaddr;          /* point point receive buff */\n        blknum = 0;\n        while(1)                 /* set = 0 vlock count */\n            {\n            rdata = datain();    /* receive block mark */\n            if(rdata == START)\n                {\n                sum = 0;\n                blknum++;\n                for(cnt = 0; cnt < BLKLEN ;cnt++)\n                    sum = sum + (*point++ = datain());\n                    if(datain() != (sum &0xff))    /* check sum */\n                        {\n                        printf(\" Check Sum Error \\n\");\n                        BELL;\n                        return 0;\n                        }\n                    }\n                else\n                   if(rdata == END)              /* end block mark */\n                      {\n                      if(nblock != blknum)    /* chk the number */\n                          {\n                          printf(\"File Length Error \\n\");\n                          BELL;\n                          return 0;\n                          }\n                      return 1;\n                      }\n                   else                    /* if block mark */\n                     {\n                     printf(\" Block Mark Error \\n\");\n                     BELL;\n                     return 0;\n                     }\n               }\n    }",
+            "reason": "Allocation is followed by separate block reads, checksum tests and return statements."
+          }
+        ]
       },
       "d-listing12": {
         "blocks": [
           "d-listing12"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <stdio.h>\n#include <ctype.h>\n#include <dir.h>\n#include <process.h>\n#include <stdlib.h>\n#include <string.h>\n#include <conio.h>\n#include <dos.h>\n#include <setjmp.h>\n#include \"mayonet.h\"\n\nextern char dest[NDEST],kdest[NDEST],keybuf[KBUFSIZ],sfname[MAXPATH];\nextern char far *bufaddr;\nextern mode;\nextern long num;\nextern jmp_buf jumper;\n\nvoid commands(int argc,char *argv[],int arg)\n    {\n    unsigned int prmt;\n    char c,uc,pname[MAXPATH];\n\n\n    CR;\n    mode = BLANK;\n    if(arg)                   /* if algument exist */\n        mode = tolower((int) * argv[1]);\n    else\n        {\n        printf(\" Type Command   :\");     /* enable interrupt */\n        ENABLE_INT;\n        gets(keybuf);\n        DISABLE_INT;                    /* disable interrupt */\n        strupr(keybuf);\n\n        if(!strcmp(keybuf,\"MAIL\"))       /* mail */\n            mode = MAIL;\n\n        if(!strcmp(keybuf,\"SEND\"))       /* send */\n            mode = SEND;\n\n        if(!strcmp(keybuf,\"TALK\"))       /* talk */\n            mode = TALK;\n\n        if(!strcmp(keybuf,\"GET\"))        /* get */\n            mode = GET;\n\n        if(!strcmp(keybuf,\"CMND\"))       /* command */\n            mode = COMMAND;\n\n        if(!strcmp(keybuf,\"DOS\"))        /* dos shell */\n            {\n            putenv(\"PROMPT = $p$g$g\");\n            spawnl(P_WAIT,getenv(\"COMSPEC\"),getenv(\"COMSPEC\"),ENV_OPTION,NULL);\n            return;\n            }\n        if(!strcmp(keybuf,\"EXIT\"))       /* end */\n            {\n            printf(\"Now , Leving MAYONET. \\n\");\n            ENABLE_INT;\n            exit(0);\n            }\n        }\n    if(mode == BLANK)\n        {\n        if(*keybuf != '\\0')\n            system(keybuf);             /* type dos command */\n            return;\n        }\n    if(arg)\n        {\n        for(prmt = 0; prmt < NDEST ;prmt++)\n            dest[prmt] = kdest[prmt] = BLANK;\n        for(prmt = 0; prmt < NDEST ;prmt++)\n            {\n            if( !isalpha(argv[2][prmt]) && argv[2][prmt] != WILD_CARD)\n                break;\n            dest[prmt] = kdest[prmt] = toupper(argv[2][prmt]);\n            }\n        }\n    else\n        {                               /* if no algument */\n        if(mode == GET)\n            printf(\" Type Source \");\n        else printf(\" Type Destination \");\n        ENABLE_INT;                     /* enable interrupt */\n        for(prmt = 0;prmt < NDEST;prmt++)\n            dest[prmt] = kdest[prmt] = BLANK;\n        for(prmt = 0;prmt < NDEST;prmt++)\n            {\n            printf(\" : \");\n            if(( c = getch()) == '\\r')\n                break;\n            if(c == CTL_C)\n                longjmp(jumper,1);\n            uc = toupper(c);\n            if(isalpha(uc) || uc == WILD_CARD)\n                kdest[prmt] = dest[prmt] = uc;\n            putchar(dest[prmt]);\n            if((mode == GET) || (mode == COMMAND))\n                break;\n            }\n            DISABLE_INT;\n            CR;\n        }\n        switch(mode)\n            {\n            case TALK  :\n                ENABLE_INT;\n                typein(argc,argv,arg);\n                DISABLE_INT;\n                strcpy(sfname,\"MESSAGE\");\n                send();\n                break;\n            case GET   :                        /* get */\n                ENABLE_INT;              /* enable interrupt */\n                typein(argc,argv,arg);\n                DISABLE_INT;\n                strcpy(sfname,\"REQUEST\");\n                send();\n                break;\n            case SEND  :                       /* send ,MAIL */\n            case MAIL  :\n                if(arg)\n                    strcpy(pname,argv[3]);\n                else\n                    {\n                    printf(\" Type File Name  : \");\n                    ENABLE_INT;\n                    gets(pname);\n                    DISABLE_INT;\n                    }\n                    strupr(pname);\n                    msend(pname);\n                    break;\n            case COMMAND :\n                ENABLE_INT;\n                typein(argc,argv,arg);\n                DISABLE_INT;\n                strcpy(sfname,\"COMMAND\");\n                send();\n              } /*case end */\n    }",
+            "reason": "Each command case has its own label and the associated input, send and break statements occupy separate rows."
+          }
+        ]
       },
       "d-listing13": {
         "blocks": [
           "d-listing13"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <string.h>\n#include <stdio.h>\n#include \"mayonet.h\"\n\nextern char keybuf[KBUFSIZ];\nextern int mode;\nextern long num;\n\nvoid typein(int argc,char *argv[],int arg)\n    {\n    unsigned int cnt;\n    char c, *convptr;\n\n    if(arg)             /* if algument exist */\n        {\n        strcpy(keybuf,argv[3]);\n        for(cnt = 0; cnt <argc ;cnt++)\n            {\n            strcat(keybuf,\" \");\n            strcat(keybuf,argv[cnt]);\n            }\n        num = (long) strlen(keybuf);      /* number of charecter */\n        }\n    else                              /* if no algument */\n        {\n        if(mode == TALK)              /* key board */\n            printf(\"Type Message   :\");\n\n        if(mode == GET)\n            printf(\"Type File Name  :\");\n\n        if(mode == COMMAND)\n            printf(\"Type Command   :\");\n\n        convptr = keybuf;             /* convert point */\n        num = 0;\n        while(( c = getchar()) != '\\n')\n            {\n            num++;\n            *convptr++ = c;\n            if(num == KBUFSIZ)\n                break;\n            }\n        }\n    }",
+            "reason": "The argument loop concatenates text in separate calls. Interactive input occupies the other branch."
+          }
+        ]
       },
       "d-listing14": {
         "blocks": [
           "d-listing14"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <stdio.h>\n#include <dir.h>\n#include <string.h>\n#include \"mayonet.h\"\n\nextern char dest[NDEST],kdest[NDEST],rfname[MAXPATH],sfname[MAXPATH];\nextern long num;\n\nvoid msend(char *pname)\n    {\n    unsigned int prmt;\n    int done,def_name;\n    char driv[MAXDRIVE],dir[MAXDIR],file[MAXFILE],ext[MAXEXT],\n        dmy_driv[MAXDRIVE],dmy_dir[MAXDIR],dmy_file[MAXFILE],\n        dmy_ext[MAXEXT];\n    struct ffblk ffblk;\n\n    strcpy(rfname,strtok(pname,\"/\")); /* get reading name */\n    strcpy(sfname,strtok(NULL,\"/\"));  /* get sending name */\n    def_name = 0;\n\n    if( *sfname == NULL)\n        def_name = 1;\n    strcpy(pname,rfname);\n    fnsplit(pname,driv,dir,dmy_file,dmy_ext);\n    done = findfirst(pname,&ffblk,0);    /* get dir */\n    if(done)\n        {\n        printf(\" File Find Failure \");\n        BELL;\n        }\n    while(!done)\n        {\n        fnsplit(ffblk.ff_name,dmy_driv,dmy_dir,file,ext);\n        fnmerge(rfname,driv,dir,file,ext);\n        if(def_name)\n            strcpy(sfname,rfname);\n        for( prmt = 0 ; prmt < NDEST ; prmt++) /* set destinstion */\n            dest[prmt] = kdest[prmt];\n\n        if(send() == 0)\n            break;\n        done = findnext(&ffblk);\n        }\n    }",
+            "reason": "The character-array declarators after ext and dmy_file are deliberately indented under the first declarator. The filename operations follow as separate statements."
+          }
+        ]
       },
       "d-listing15": {
         "blocks": [
           "d-listing15"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <stdio.h>\n#include <fcntl.h>\n#include <sys\\stat.h>\n#include <io.h>\n#include <dir.h>\n#include \"mayonet.h\"\n\nextern unsigned retry;\nextern int mode,cls;\nextern FILE *fhandle;\nextern unsigned long pwt1,swtinit,swt;\nextern long num;\nextern char rfname[MAXPATH],keybuf[KBUFSIZ];\n\n\nint send()\n    {\n    char *convptr;\n    unsigned int cnt;\n    int file,enf,sdata,sum,ihandle,blocknum;\n    unsigned long count;\n    if( (mode == MAIL) || (mode == SEND) || (mode == ANSWER))\n        file = 1;\n    else file = 0;\n    if(file )\n        {\n        if((ihandle = open(rfname,O_RDONLY)) ==-1)\n            {\n            printf(\" File Open Failure \\n\");\n            BELL;\n            return;\n            }\n        num = filelength(ihandle);\n        close(ihandle);\n        fhandle = fopen(rfname,\"rb\");\n        }\n        swt = swtinit;\n        for(retry = 0; retry < RTYTMS ; retry++)\n            {\n            if(file)   /* is file use */\n                rewind(fhandle);\n            else convptr = keybuf;   /* convt ptr */\n            sense();\n                                    /* sense the line */\n            cls = 0;\n            header();\n            if(cls == 1)\n                {\n                jaming();\n                continue;\n                }\n            for(count = 0; count < pwt1; count++)\n                ;\n                count = 0;\n                blocknum = 1;\n                for(enf = 0; enf == 0;)\n                    {\n                    dataout(START);        /* send start */\n                    printf(\" Block %d \\r\",blocknum++);\n                    sum = 0;\n                    for(cnt = 0;cnt < BLKLEN; cnt++)      /* send block data */\n                        {\n                        if(count == num)\n                            {\n                            dataout(BLANK);\n                            sum = sum+BLANK;\n                            enf = 1;\n                            }\n                        else\n                            {\n                            if(file)                 /* data block strim */\n                                sdata = fgetc(fhandle);\n                            else sdata = *convptr++;\n                                dataout(sdata);\n                                sum = sum+sdata;\n                                count++;\n                            }\n                        }\n                    dataout(sum & 0xff);\n                    if(cls == 1)\n                        break;\n                    }\n                if(cls == 1)             /* if clooision */\n                    {\n                    jaming();\n                    continue;            /* and retry */\n                    }\n                dataout(END);\n                if(cls == 1)\n                    jaming();\n                else\n                    if(chkack())\n                        break;\n                }\n              if(file)\n                fclose(fhandle);\n              if(retry == RTYTMS)\n                {\n                printf(\" End In Failure \\n\");\n                BELL;\n                return 0;\n                }\n              return 1;\n    }",
+            "reason": "The file and buffer branches, block transmission loop and checksum handling separate their control and statement rows."
+          }
+        ]
       },
       "e-listing16": {
         "blocks": [
           "e-listing16"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <stdio.h>\n#include <dos.h>\n#include <dir.h>\n#include \"mayonet.h\"\n\n\nextern char dest[NDEST],sfname[MAXPATH];\nextern unsigned long wdwt,swt;\n\n\nvoid    sense()\n    {\n    unsigned int prmt;\n    unsigned long cnt,wait;\n\n\n    CR;\n    while(1) /* while the line busy */\n        {\n        for(wait = 0; wait < swt ; wait++)  /* check line awt time */\n            {\n            if(inportb(LSR) &DR)     /* if data is on */\n                {\n                inportb(RBR);         /* clear RBR */\n                printf(\"MAYONET Is Busy   \\r\");\n                wait = 0;\n                continue;\n                }\n            }\n        outportb(MCR,0x00);           /* set DTR low mark RD marking */\n        for(cnt = 1;cnt < PTWT ; cnt++)\n            outportb(MCR,SETDTR);\n        for(cnt = 1;cnt < wdwt ; cnt++)\n            if(inportb(LSR) & BI)\n                {\n                printf(\" MAYONET Is a break \\r\");\n                inportb(RBR);\n                continue;\n                }\n            break;            /* end sending */\n        }\n        printf(\" Now Sending %s to COMPUTER \",sfname);\n        for(prmt = 0; prmt < NDEST ; prmt++)\n            if(dest[prmt] != BLANK)\n                printf(\" %c \", dest[prmt]);\n\n                CR;\n    }",
+            "reason": "The line-sensing loop separates the busy test, wait reset and port operations."
+          }
+        ]
       },
       "e-listing17": {
         "blocks": [
           "e-listing17"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <stdio.h>\n#include <dir.h>\n#include \"mayonet.h\"\n\n\nextern char dest[NDEST],sfname[MAXPATH];\nextern long num;\nextern int myaddr,mode;\n\n\nvoid   header()\n    {\n    char drive[MAXDRIVE],dir[MAXDIR],file[MAXFILE],ext[MAXEXT];\n    unsigned int prmt,cnt,data,sum;\n    unsigned char *cpoint;\n\n    for(cnt = 0 ; cnt < BLKLEN + 10 ; cnt++) /* sand block + 10 sand */\n        dataout(HEADER0);\n        dataout(HEADER1);\n        dataout(HEADER2);\n\n        sum = 0;                   /* ckeck sum init */\n        for(prmt = 0; prmt < NDEST ; prmt++)\n            {\n            dataout(data = dest[prmt]);     /* send address */\n            sum = sum+data;\n            }\n        cpoint = (unsigned char *) &num; /*send number of data */\n        for(cnt = 0;cnt <sizeof(long); cnt++)\n            {\n            dataout(data = *cpoint);\n            cpoint++;\n            sum = sum+data;\n            }\n        fnsplit(sfname,drive,dir,file,ext);\n        cnt = 0;\n        do\n            {\n            dataout(data = file[cnt]);    /* sand character */\n            cnt++;\n            sum = sum+data;\n            } while(data !=NULL);\n\n        cnt = 0;\n\n        do\n            {                        /* send ext name */\n            dataout(data = ext[cnt]);\n            cnt++;\n            sum = sum+data;\n            } while(data !=NULL);\n\n        dataout(myaddr);              /* send sender address */\n        sum = sum+myaddr;\n\n        dataout(mode);\n        sum = sum+mode;\n\n        dataout(sum & 0xff);\n\n\n        /⟦asterisk band⟧ not copy end ⟦asterisk band⟧/\n    }",
+            "reason": "Each transmitted header field and checksum update occupies a separate statement. The closing comment band is on its own row."
+          }
+        ]
       },
       "e-listing18": {
         "blocks": [
@@ -1476,7 +1565,14 @@
           "e-listing19"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <stdio.h>\n#include <dos.h>\n#include \"mayonet.h\"\n\n\nextern char dest[NDEST];\nextern unsigned long awt;\n\n\nint chkack()\n    {\n    char ack,kack,ackary[NDEST];\n    unsigned int cnt,prmta,prmtd;\n    unsigned long wait;\n\n    CR;\n\n    for(prmta = 0 ; prmta <NDEST; prmta++)\n        ackary[prmta] = BLANK;\n        prmta = 0;         /* init point */\n        kack = BLANK;\n        cnt = 0;\n        for(wait = 0; wait < awt ; wait++)\n          {\n          if(inportb(LSR) & DR)      /* data receiver */\n            {\n            ack = inportb(RBR);     /* read a data */\n            if(kack != ack)\n              {\n              kack = ack;\n              cnt =1;\n              continue;\n              }\n              cnt++;\n            }\n\n          if(cnt == NACK)\n            {\n            ackary[prmta++] = ack;\n            cnt = 0;\n            wait = 0;\n            if(prmta == NDEST)\n              break;\n            }\n          }\n        if(ackary[0] == BLANK)       /* if no aknowledge */\n          printf(\" No Station Heard You, \\n\");\n        else\n          {\n          printf(\" Receiving Station \");\n          for(prmta = 0; prmta < NDEST; prmta++)\n            {\n            if(ackary[prmta] == BLANK)\n              break;\n            printf(\" : \");\n            putchar(ackary[prmta]);\n            }\n            CR;\n          }\n        for(prmta = 0; prmta < NDEST ; prmta++)    /* compare dest */\n          for(prmtd = 0; prmtd < NDEST; prmtd++)\n            if(ackary[prmta] == dest[prmtd])\n              dest[prmtd] = BLANK;\n\n\n        for(prmtd = 0; prmtd < NDEST; prmtd++)\n          if(dest[prmtd] == WILD_CARD)\n            dest[prmtd] = BLANK;\n\n        for(prmtd = 0; prmtd < NDEST; prmtd++)\n          if(dest[prmtd] != BLANK)        /* send still exiting */\n            return 0;\n\n          return 1;\n    }",
+            "reason": "The acknowledgement comparison loops separate their nested tests, assignments and return statements."
+          }
+        ]
       },
       "e-listing20": {
         "blocks": [

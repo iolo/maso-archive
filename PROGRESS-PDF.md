@@ -7641,3 +7641,12 @@ list, and listings 4, 6, 8, 18, 20 and 21. Listing 18 deliberately places
 the empty polling-loop body on its own row. Verified all 129 September
 exports against the previous reader with only the comment join applied.
 The remaining MAYONET source boundaries still require review.
+
+September 1991 article 0018, MAYONET, remaining fourteen listings.
+Recorded Keep for 1,057 boundaries after the listing 10 comment join.
+Listing 14 aligns a three-row declaration beneath its first declarator.
+Listing 2 keeps one preprocessor directive or prototype per row, although
+the restored header places the COM2 conditional opener after its else
+and endif. Header ordering is a separate unresolved source-order question.
+All 23 article exports now have a boundary review or are single-line
+examples. All 129 September exports matched the preceding reader.
