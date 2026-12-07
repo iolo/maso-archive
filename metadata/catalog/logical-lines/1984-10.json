@@ -21166,5 +21166,8 @@
       }
     }
   },
-  "volume": "1984-10"
+  "volume": "1984-10",
+  "figure_boundary_evidence": {
+    "0027": "evidence/1984-10-memory-test-boundaries.json"
+  }
 }

@@ -1043,7 +1043,7 @@ def reader_inventory(data, projection):
         if evidence_file := catalog.get('figure_boundary_evidence', {}).get(key):
             evidence_path = Path('metadata/catalog/logical-lines') / evidence_file
             evidence = read(ROOT / evidence_path)
-            reviewed_panels = {panel['figure']: panel for panel in evidence['panels']}
+            reviewed_panels = {panel.get('figure', panel['region']): panel for panel in evidence['panels']}
         for figure in doc['scan']['figures']:
             related = {name for region in figure['region_ids'] for name in files_by_region.get(region, ())}
             enclosed = {}
@@ -1058,12 +1058,22 @@ def reader_inventory(data, projection):
                        caption=figure.get('caption') or '', asset=figure.get('asset'), related_exports=sorted(related),
                        enclosed_code_exports=enclosed)
             if panel := reviewed_panels.pop(figure['id'], None):
-                first, last = (int(address, 16) for address in panel['printed_address_range'])
-                rows = sum(end - start + 1 for start, end in panel['printed_dump_rows_in_draft'])
-                if panel['region'] not in record['regions'] or last - first != 8 * (rows - 1):
-                    raise ValueError(f'Printed dump panel differs: {panel["figure"]}')
-                record['printed_dump_review'] = dict(decision='Keep', internal_breaks=rows - 1,
-                                                     evidence=str(evidence_path), region=panel['region'])
+                if panel['region'] not in record['regions']:
+                    raise ValueError(f'Reviewed region differs: {panel["region"]}')
+                if 'first_label' in panel:
+                    if panel['sha256'] != record['asset']['sha256']:
+                        raise ValueError(f'Numbered panel asset differs: {panel["region"]}')
+                    record['numbered_figure_review'] = dict(
+                        decision='Keep', first_label=panel['first_label'], last_label=panel['last_label'],
+                        internal_breaks=panel['last_label'] - panel['first_label'],
+                        evidence=str(evidence_path), region=panel['region'])
+                else:
+                    first, last = (int(address, 16) for address in panel['printed_address_range'])
+                    rows = sum(end - start + 1 for start, end in panel['printed_dump_rows_in_draft'])
+                    if last - first != 8 * (rows - 1):
+                        raise ValueError(f'Printed dump panel differs: {panel["figure"]}')
+                    record['printed_dump_review'] = dict(decision='Keep', internal_breaks=rows - 1,
+                                                         evidence=str(evidence_path), region=panel['region'])
             spans = addressed_boundaries(record['caption'])
             if spans:
                 record['keep_addressed_caption_rows'] = spans

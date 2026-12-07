@@ -11002,3 +11002,9 @@ option inside a string. That digit belongs to the display continuation.
 October INVADER keeps its two unresolved fragments at lines 1940 and
 3120 with their panel references. Rebuilt all three volumes and passed
 all 7,756 paper reader comparisons.
+
+October 1984 article 0027, Listing 1, pages 200–202. The collection
+figure inventory now links all three memory-test assembler panels to
+the numbered boundary review. Verified the reader's three crop files
+against the recorded SHA-256 digests. The panels account for 113
+internal breaks plus the two numbered transitions. All 115 are Keep.
