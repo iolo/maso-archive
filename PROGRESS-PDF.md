@@ -9450,3 +9450,10 @@ In the 98-row VisiCalc sequence, the two successive entries of 1 answer
 different prompts. The final 0, 500 and 5 specify the minimum, maximum
 and division count. Kept the 97 surviving transcript breaks. All 116
 July exports matched the previous build.
+
+July 1984 article 0018, MFT banner, printed page 109 (scan page 113,
+region p113r27). The single-column box splits both the program title
+and Mycroft Labs. Joined each phrase. Preserved the break after the
+indented Softcard CP/M heading as Uncertain. The command and copyright
+each start their own row. Compared all 116 July exports and verified
+that only the two MFT joins changed the reader text.

@@ -2477,7 +2477,24 @@
       },
       "mft": {
         "format": "txt",
-        "joins": []
+        "joins": [
+          {
+            "match": "Single Drive File\nTransfer Program",
+            "replacement": "Single Drive File Transfer Program"
+          },
+          {
+            "match": "(C) 1980 by Mycroft\nLabs",
+            "replacement": "(C) 1980 by Mycroft Labs"
+          }
+        ],
+        "boundary_review": "Scan page 113, printed page 109, places the MFT banner in a single-column box. Join the split program title and publisher name. Keep the command and copyright on separate rows. Uncertain after Softcard CP/M: its indentation could mark a separate heading or the start of a longer title.",
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "Softcard CP/M\nSingle Drive File",
+            "reason": "The indented text could be a separate heading or the start of the program title in the narrow box on printed page 109."
+          }
+        ]
       },
       "pip-console": {
         "format": "txt",
