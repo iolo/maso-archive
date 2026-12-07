@@ -9016,3 +9016,13 @@ December 1987 article 0038, Golden Box write-mode example on page 67.
 Kept three boundaries between the LD instruction, the two control-byte
 annotations and the OUT instruction. Verified the four exported rows
 against rows 20–24 of the pinned reading after the port annotation join.
+
+December 1987 catalog listing boundary review finished for all 78
+exports in 16 articles. Rebuilt the volume and checked each file's bytes,
+article, and source block IDs against the collection reader. Checked
+adjacent exported source rows against their Keep records, including the
+numbered and addressed sequences reviewed above. Article 0006 removes
+address columns from two instruction sequences, article 0038 removes
+INPTEST's BASIC comment prefixes, and article 0005 removes an explanation
+between two commands. Their Keep evidence is recorded against the
+archived rows before those export transformations.
