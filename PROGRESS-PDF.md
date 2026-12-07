@@ -6179,3 +6179,11 @@ PDF page 132, the recursive call follows a comma near the column edge.
 Both a deliberate break between goals and a paper wrap fit the scan.
 The existing break and its region reference are retained. Regeneration
 reproduced all 25 October reader article projections.
+
+January 1987 article 0012 and February 1987 article 0007, Prolog
+sources. Eighteen multiline exports retain 199 internal breaks.
+Four exports occupy one row each. The piano example assigns one fact
+to each tone mapping. The file-open example places each body below
+its clause head. In the graphics example readchar begins a new goal
+row even where the preceding write lacks a printed comma. All 41
+reader article projections in the two volumes regenerated exactly.

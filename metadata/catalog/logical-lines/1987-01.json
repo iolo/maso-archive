@@ -233,37 +233,79 @@
         "items": [
           "program-1"
         ],
-        "format": "pro"
+        "format": "pro",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "predicates\n    run\n\nclauses\n    run :-\n        makewindow(1,20,7,\"A blue window\",2,5,10,50),\n        write(\"The characters are red\\n\"),\n        makewindow(2,184,7,\"A light cyan window\",14,55,10,20),\n        write(\"This window is light cyan\"),nl,\n        write(\"Input a integer: \"),\n        readint(_),\n        removewindow,\n        write(\"Input a integer: \"),\n        readint(_),\n        removewindow,\n        write(\"Input a integer: \"),\n        readint(_),\n        write(\"Notice where the input appears\"),nl.",
+            "reason": "The run predicate opens windows, issues prompts, reads input and removes windows on distinct goal rows."
+          }
+        ]
       },
       "program-2": {
         "items": [
           "program-2"
         ],
-        "format": "pro"
+        "format": "pro",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "predicates\n    start\n    run(real)\n    do_sums\n    set_up_windows\n    clear_windows\n\nclauses\n    start :- set_up_windows, do_sums.\n\n    set_up_windows :- makewindow(1,7,7,\"\",0,0,25,80),\n                      makewindow(1,7,7,\"Left operand\",2,5,5,25),\n                      makewindow(2,7,7,\"\",2,35,5,10),\n                      nl,write(\"  PLUS\"),\n                      makewindow(2,7,7,\"Right operand\",2,50,5,25),\n                      makewindow(3,7,7,\"Gives\",10,3,5,25),\n                      makewindow(4,7,7,\"\",20,3,5,35).\n\n    do_sums :- run(_), clear_windows, do_sums.\n\n    run(Z) :- shiftwindow(1),\n              cursor(2,1), readint(X),\n              shiftwindow(2),\n              cursor(2,10), readint(Y),\n              shiftwindow(3), Z = X+Y, cursor(2,10), write(Z),\n              shiftwindow(4),\n              write(\" Please press the space bar\"),\n              readchar(_).\n\n    clear_windows :- shiftwindow(1), clearwindow,\n                     shiftwindow(2), clearwindow,\n                     shiftwindow(3), clearwindow,\n                     shiftwindow(4), clearwindow.",
+            "reason": "The goals align under their respective rule heads. Blank rows separate window setup, input, calculation and cleanup rules."
+          }
+        ]
       },
       "program-3": {
         "items": [
           "program-3"
         ],
-        "format": "pro"
+        "format": "pro",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "goal\n    makewindow(1,7,7,\"Source\",0,0,20,35),\n    write(\"Which file do you want to copy ?\"),\n    cursor(3,8), readln(X),\n    makewindow(2,7,7,\"Destination\",0,40,20,35),\n    write(\"What is the name of the new copy?\"),\n    cursor(3,8), readln(Y),\n    concat(X,\" \",X1), concat(X1,Y,Z),\n    concat(\"copy \",Z,W),\n    makewindow(3,7,7,\"Process\",14,15,8,50),\n    write(\" Copying \",X,\" to \",Y), cursor(2,3),\n    system(W).",
+            "reason": "The source and destination prompts precede their input calls. Command construction, status display and execution are separate steps."
+          }
+        ]
       },
       "program-4": {
         "items": [
           "program-4"
         ],
-        "format": "pro"
+        "format": "pro",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "goal\n    makewindow(1,7,7,\"Timer\",8,10,12,60),\n    time(0,0,0,0), system(\"dir a:\"),\n    time(H,M,S,Hundredths),\n    write(H,\" hours \"),\n    write(M,\" minutes \"),\n    write(S,\" seconds \"),\n    write(Hundredths, \" hundreadths of second\"),nl,nl.",
+            "reason": "The goal times a directory command. The successive write calls display separate time units."
+          }
+        ]
       },
       "program-5": {
         "items": [
           "program-5"
         ],
-        "format": "pro"
+        "format": "pro",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "predicates\n    piano\n    tone(char,integer)\n\ngoal\n    piano.\n\nclauses\n    piano :- readchar(Note), tone(Note,Freq), sound(5,Freq), piano.\n\n    tone('a',131).\n    tone('w',139).\n    tone('s',147).\n    tone('e',156).\n    tone('f',175).\n    tone('t',185).\n    tone('g',196).\n    tone('y',208).\n    tone('h',220).\n    tone('u',233).\n    tone('j',247).\n    tone('k',262).\n    tone(_,5000).",
+            "reason": "Each tone mapping is a distinct fact, including the final fallback. Blank rows separate declarations, goal and clauses."
+          }
+        ]
       },
       "can-eat": {
         "items": [
           "can-eat"
         ],
-        "format": "pro"
+        "format": "pro",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "can_eat(S(F,X,G,_)) :- F=0, X=1, G=1.\ncan_eat(S(F,_,G,R)) :- F=0, G=1, R=1.\ncan_eat(S(F,X,G,_)) :- F=1, X=0, G=0.\ncan_eat(S(F,_,G,R)) :- F=1, G=0, R=0.",
+            "reason": "Four alternative state conditions each form a complete clause."
+          }
+        ]
       },
       "move-rule": {
         "items": [
@@ -281,7 +323,14 @@
         "items": [
           "cross-rule"
         ],
-        "format": "pro"
+        "format": "pro",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "cross(S(F,X,G,R), S(F1,X1,G1,R1))\n    :- F=X, F1=1-F, X1=1-F, G1=G, R1=R.",
+            "reason": "The indented second row starts the rule body with the neck operator after the complete head."
+          }
+        ]
       },
       "flatten": {
         "items": [

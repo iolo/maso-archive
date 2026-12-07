@@ -399,13 +399,27 @@
         "items": [
           "program1"
         ],
-        "format": "pro"
+        "format": "pro",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "goal\n  write(\"Before graphics\"),\n  readchar(_),\n  graphics(1,1,4),\n  line(4000,4000,10000,20000,2),\n  write(\"ordinary write during graphics mode\")\n  readchar(_),\n  text,\n  write(\"After graphics\").",
+            "reason": "Each graphics operation and input wait starts a new goal row, including the readchar following the printed write call without a comma."
+          }
+        ]
       },
       "triangle": {
         "items": [
           "triangle"
         ],
-        "format": "pro"
+        "format": "pro",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "pendown,\nforward(5000), right(120),\nforward(5000), right(120),\nforward(5000), right(120).",
+            "reason": "After pendown each of the three sides occupies one row with a forward and a turn."
+          }
+        ]
       },
       "domain": {
         "items": [
@@ -417,49 +431,105 @@
         "items": [
           "sample"
         ],
-        "format": "pro"
+        "format": "pro",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "domains\n   file=destination\ngoal\n   openwrite(destination,\"mydata.fil\"),\n   writedevice(destination),\n       ⋮\n   writedevice(screen),\n       ⋮",
+            "reason": "The file declaration and output-device calls occupy separate rows. The vertical ellipses mark omitted operations."
+          }
+        ]
       },
       "printcode": {
         "items": [
           "printcode"
         ],
-        "format": "pro"
+        "format": "pro",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "writedevice(printer),\n       ⋮\nwritedevice(screen),\n       ⋮",
+            "reason": "Each output-device change is followed by a separate omission row."
+          }
+        ]
       },
       "program2": {
         "items": [
           "program2"
         ],
-        "format": "pro"
+        "format": "pro",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "domains\n  file = myfile\npredicates\n  start\n  readin(char)\nclauses\n  start:-openwrite(myfile, \"tryfile.one\"),\n         writedevice(myfile),\n         readchar(X),\n         readin(X),\n         closefile(myfile),\n         writedevice(screen),\n         write(\"Your input has been transferred a file\").\n  readin('#') :-!.\n  readin('\\13') :-!,\n                  write(\"\\13\\10\"),\n                  readchar(X),\n                  readin(X).\n  readin(X):-write(X),\n             readchar(Y),\n             readin(Y).",
+            "reason": "The setup goals align below start. The readin clauses distinguish the stop character, carriage return and ordinary input."
+          }
+        ]
       },
       "seekcode": {
         "items": [
           "seekcode"
         ],
-        "format": "pro"
+        "format": "pro",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Text=\"A text to be written in the file\",\nopenmodify(myfile,\"some.fil\"), writedevice(myfile),\nfilepos(myfile,100,0), write(Text).",
+            "reason": "The text assignment precedes file setup. Seeking and writing share the final row."
+          }
+        ]
       },
       "program3": {
         "items": [
           "program3"
         ],
-        "format": "pro"
+        "format": "pro",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "domains\n  file = input\npredicates\n  start\n  inspect_positions\ngoal\n  start.\nclauses\n  start:-write(\"Which file do you want to work with?\"),\n         readln(FileName),\n         openread(input, FileName),\n         inspect_positions.\n  inspect_positions:-readdevice(keyboard),\n                     nl, write(\"Positions No?\"),\n                     readreal(X),\n                     readdevice(input),\n                     filepos(input, X, 0),\n                     readchar(Y),\n                     write(Y),\n                     inspect_positions.",
+            "reason": "The file-selection goals and the position-inspection loop form two groups under their respective heads."
+          }
+        ]
       },
       "existcode": {
         "items": [
           "existcode"
         ],
-        "format": "pro"
+        "format": "pro",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "open(File, Name):-\n    existfile(Name), !, openread(File, Name).\nopen(_, Name):-\n    write(\"Error: the file \", Name, \"is not found\").",
+            "reason": "Each open clause has its head on one row and its indented body on the following row."
+          }
+        ]
       },
       "program4": {
         "items": [
           "program4"
         ],
-        "format": "pro"
+        "format": "pro",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "domains\n  charlist = char*\npredicates\n  string_chlist(string, charlist)\nclauses\n  string_chlist(\"\",[]).\n  string_chlist(S, [H|T]):-frontchar(S, H, S1),\n                           string_chlist(S1, T).",
+            "reason": "The recursive string conversion follows frontchar on its own aligned row."
+          }
+        ]
       },
       "program5": {
         "items": [
           "program5"
         ],
-        "format": "pro"
+        "format": "pro",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "domains\n  tok = name(string); numb(integer); char(char)\n  toklist = tok*\npredicates\n  scanner(string, toklist)\n  maketok(string, tok)\ngoal\n  scanner(\"domains predicates goal clauses begin\", A),\n  nl, write(A).\nclauses\n  scanner(\"\", []).\n  scanner(Str, [T|R]):-fronttoken(Str , Tok, Rest),\n                       maketok(Tok, T),\n                       scanner(Rest, R).\n  maketok(S, name(S)):-isname(S).\n  maketok(S, numb(N)):-str_int(S, N).\n  maketok(S, char(C)):-str_char(S, C).",
+            "reason": "The scanner body aligns token extraction, conversion and recursion. Separate maketok clauses specify the three alternatives."
+          }
+        ]
       },
       "facts": {
         "items": [
@@ -483,7 +553,14 @@
         "items": [
           "program6"
         ],
-        "format": "pro"
+        "format": "pro",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "domains\n  lis = symbol*\npredicates\n  is_list(lis)\n  append(lis, lis, lis)\n  flatten(lis, lis)\nclauses\n  is_list([]).\n  is_list([_|B]):- is_list(B).\n\n  append([], B, B).\n  append([A|X], B, [A|Y]):- append(X, B, Y).\n\n  flatten([], []).\n  flatten([A|B], [A|Z]):- flatten(B, Z).\n  flatten([A|B], Z):- is_list(A),\n                      flatten(A, Z1),\n                      flatten(B, Z2),\n                      append(Z1, Z2, Z).",
+            "reason": "Blank rows separate the is_list, append and flatten families. The recursive flatten goals align under the rule head."
+          }
+        ]
       }
     },
     "0008": {
