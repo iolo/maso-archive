@@ -1671,7 +1671,14 @@
         "items": [
           "test-program-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "56 ' DBF8 IN   A, 0F8H  CHECK STATUS\n10 ' 3E0C LD   A, 0CH   RESTORE\n20 ' D3F8 OUT  0F8H,A   WRITE COMMAND\n30 ' DBF8 IN   A, 0F8H  STATUS READ\n40 '\n50 '\n51 ' 3E42 LD   A,42H    TRACK NUMBER TO SEEK\n52 ' D3FB OUT  0FBH,A   SET TRACK NUMBER TO\n53 '                    DATA REGISTER\n54 ' 3E1C LD   A, 1CH   SEEK COMMAND\n55 ' D3F8 OUT  0A8H,A   WRITE SEEK COMMAND",
+            "reason": "Each numbered apostrophe starts a comment row, including 56 before 10 and the continuation of the English annotation at 53."
+          }
+        ]
       },
       "diskc1": {
         "items": [
@@ -1855,7 +1862,14 @@
         "items": [
           "loader0"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0 ' ***************************\n0 ' *                         *\n0 ' *     THE FIGHTER 201     *\n0 ' *                         *\n0 ' *       INDEX 1985        *\n0 ' *                         *\n0 ' *          STAFF          *\n0 ' *     Song  Junyoung      *\n0 ' *     Kim   Younghun      *\n0 ' *     Hwang Jeonghah      *\n0 ' *     Kim   Hyunsuk       *\n0 ' *                         *\n0 ' ***************************\n100 SCREEN 0,0,0: COLOR 0: CLS\n110 CALL &H344\n130 FOR I=0 TO 9\n140 CALL &H580: CALL &H562\n150 NEXT I\n180 CALL &H1B4C\n190 CALL &HBF00\n200 CALL &HA987\n210 CALL &HB56D\n220 CALL &HBE00\n230 CALL &H3A26\n240 CALL &H4A\n250 END",
+            "reason": "Each banner row repeats the zero line number and comment marker. The program following the banner has separately numbered rows."
+          }
+        ]
       },
       "machine-listing": {
         "items": [

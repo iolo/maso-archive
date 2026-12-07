@@ -448,7 +448,14 @@
         "items": [
           "types-46"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 A$=“THIS IS A STRING”\n100 N!=100.5\n120 K%=10\n130 PI#=3,14159265358979",
+            "reason": "The two rows numbered 100 introduce different typed variables. Each assignment has its own line number."
+          }
+        ]
       },
       "multi-50": {
         "items": [
@@ -527,7 +534,14 @@
         "items": [
           "listing-15"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 REM *** ASCENDING SORT ***\n110 CLS:PRINT\"*** ASCENDING SORT ***\"\n120 PRINT\n130 INPUT\" DATA ? \";D$\n140 A$(1)=D$\n150 FORI=2TO50\n160 INPUT\"   ? \";D$\n170 IFD$=\"00\"THENI=I-1:GOTO200\n180 A$(I)=D$\n190 NEXTI\n200 FORJ=1TOI-1\n210 FORK=J+1TOI\n220 IFA$(J)<A$(K)THEN260\n230 M$=A$(J)\n240 A$(J)=A$(K)\n250 A$(K)=M$\n260 NEXTK,J\n270 PRINT:PRINT\"*** SORTED ***\"\n260 PRINT:PRINT\" \";\n290 FORL=1TOI\n300 IFL=ITHENPRINTA$(L):GOTO120\n310 PRINTA$(L);\",\"\n320 NEXTL\n330 GOTO120",
+            "reason": "The second 260 starts a PRINT statement after 270. Preserve the printed sequence of numbered statements."
+          }
+        ]
       }
     },
     "0033": {

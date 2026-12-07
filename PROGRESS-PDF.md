@@ -6276,3 +6276,11 @@ article 0036 a semicolon at the end of PRINT controls output while
 the next source row begins a distinct statement. The benchmark also
 retains its conditional directives, comment rows and section breaks.
 All 81 reader article projections regenerated exactly.
+
+December 1983, May, June, August and December 1985, and July and
+August 1987 BASIC follow-up. Ten listings retain 250 breaks. Three
+game banners repeat a zero and apostrophe on every row. December
+1983's sort prints a second line 260 after 270. August 1987 prints
+the same 10 on FOR, PRINT and NEXT. Keep the separate statements and
+their printed numbers. All 167 reader article projections regenerated
+exactly.

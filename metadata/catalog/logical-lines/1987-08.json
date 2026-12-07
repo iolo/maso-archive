@@ -204,7 +204,14 @@
       "repeated-line-numbers": {
         "block": "c42",
         "excerpt": "10 FOR I=1 TO 10\n10 PRINT I\n10 NEXT",
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 FOR I=1 TO 10\n10 PRINT I\n10 NEXT",
+            "reason": "The loop header, PRINT body and NEXT each begin with the same printed number 10."
+          }
+        ]
       },
       "trace-on": {
         "block": "a38",

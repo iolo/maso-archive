@@ -526,7 +526,14 @@
           "handler-1",
           "load-line-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "5'**********************\n6'\n8 ON ERROR GOTO 5900 : CLOSE\n9 IF MEM$(&HC006,3) <> \"｡)\" THEN LOAD \"CHRMC000\"",
+            "reason": "The apostrophe immediately follows the number on both comment rows. The two following commands each have their own number."
+          }
+        ]
       }
     },
     "0035": {

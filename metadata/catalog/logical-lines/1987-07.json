@@ -387,7 +387,14 @@
         "items": [
           "list"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "PR#3\nHGR\nHCOLOR = 3\nHPLOT 0,0 TO 100,100",
+            "reason": "The slot selection, graphics mode, color selection and plotting commands each occupy one input row."
+          }
+        ]
       }
     },
     "0011": {
