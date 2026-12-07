@@ -6973,3 +6973,10 @@ lines 85, 91 and 92 in listing 3. In each of the first three listings,
 four unnumbered rows carry object bytes for the complete quoted DB
 operand. The existing export already strips those object rows. All
 16 March reader projections matched after regeneration.
+
+March 1987 article 0012, 41 FDT debugger command forms and sessions.
+Keep 202 boundaries. The zero-step port example repeatedly displays
+IO 10 for successive inputs. In the memory dump, the character
+rendering has its own row below the bytes. Forth continuation prompts
+and stack reports distinguish input from output. All 16 March reader
+projections matched after regeneration.

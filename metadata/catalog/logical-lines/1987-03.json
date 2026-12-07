@@ -1643,31 +1643,66 @@
         "items": [
           "start-syntax"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A > f : FDT P : 화일명 (화일형은 생략해야 한다.)\n    ↑       ↑\n   옵션    옵션 (P : 는 생략가능)",
+            "reason": "Aligned pointers and legends explain the fields directly above them. Each command or display example starts its own row."
+          }
+        ]
       },
       "start-screen": {
         "items": [
           "start-screen"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A>FDT\n\nASM/FORTH FDT  version 1.4\n   (C) 1985 by Rgy & IOS\n#",
+            "reason": "Launch and debugger commands, the startup banner, status fields, symbol values and prompts have distinct screen rows."
+          }
+        ]
       },
       "load-screen": {
         "items": [
           "load-screen"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A>FDT D1\n\nASM/FORTH FDT  version 1.4\n   (C) 1985 by Rgy & IOS\n0100-0E2B  SAVE=14\nNextProg=0E2C  NextData=4190\nFREEMAX=995E  (SYMBOL IN)\n#                    〔화일에 관한 정보〕",
+            "reason": "Launch and debugger commands, the startup banner, status fields, symbol values and prompts have distinct screen rows."
+          }
+        ]
       },
       "asm-form": {
         "items": [
           "asm-form"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "# C〈RETURN〉 (파라미터를 가지지 않은 명령)\n  └명령 (1개의 문자)\n# Cp1, p2, p3〈RETURN〉 (파라미터를 가진 명령)\n  └명령 (1개의 문자)",
+            "reason": "Aligned pointers and legends explain the fields directly above them. Each command or display example starts its own row."
+          }
+        ]
       },
       "forth-form": {
         "items": [
           "forth-form"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "# F〈RETURN〉\nF 워드1 워드2 워드3 워드4 〈RETURN〉\n↑ 포쓰 디버그 모드\n  워드1∼워드4 : 포쓰 프로그램의 문법에 맞게 입력하면 된다.",
+            "reason": "Aligned pointers and legends explain the fields directly above them. Each command or display example starts its own row."
+          }
+        ]
       },
       "i-form": {
         "items": [
@@ -1676,13 +1711,27 @@
         "format": "txt",
         "omit_rows": [
           "〈형식〉"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "# I화일명. 화일형\n# I드라이브명 : 화일명.화일형",
+            "reason": "Each prompt introduces a distinct command variant. Section labels introduce the corresponding syntax."
+          }
         ]
       },
       "i-ex": {
         "items": [
           "i-ex"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#IKERNEL.HEX ← 심볼테이블을 로드하지 않는다.\n#IKERNEL ← 심볼테이블을 로드한다.",
+            "reason": "Each prompt introduces a distinct command variant. Section labels introduce the corresponding syntax."
+          }
+        ]
       },
       "r-form": {
         "items": [
@@ -1691,13 +1740,27 @@
         "format": "txt",
         "omit_rows": [
           "〈형식〉"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "# R\n# Roffset (HEX화일에 대한 오프셋 지정)\n# Raddress (오브젝트 화일을 읽어들이는 번지 지정)",
+            "reason": "Each prompt introduces a distinct command variant. Section labels introduce the corresponding syntax."
+          }
         ]
       },
       "r-eg": {
         "items": [
           "r-eg"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A>FDT\n\nASM/FORTH FDT  version 1.4\n   (C) 1985 by Rgy & IOS\n#IT1 ← 로드할 화일을 지정한다.\n#R   ← 로드명령\n0100-0E1C  SAVE=14\nNextProg=0E1D  NextData=4180\nFREEMAX=996D  (SYMBOL IN)\n#               〔로드된 T1 화일의 화일정보를 표시해 준다.〕",
+            "reason": "Launch and debugger commands, the startup banner, status fields, symbol values and prompts have distinct screen rows."
+          }
+        ]
       },
       "t-form": {
         "items": [
@@ -1721,7 +1784,14 @@
         "items": [
           "z-eg"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#IT1 ← 화일명령을 지정\n#R   ← 로드한 후에 화일의 정보를 표시\n0100-0E1C  SAVE=14\nNextProg=0E1D  NextData=4180\nFREEMAX=996D  (SYMBOL IN)\n#Z ← 화일의 정보만을 표시\n0100-0E1C  SAVE=14\nNextProg=0E1D  NextData=4180\nFREEMAX=996D  (SYMBOL IN)\n#",
+            "reason": "Launch and debugger commands, the startup banner, status fields, symbol values and prompts have distinct screen rows."
+          }
+        ]
       },
       "dot-form": {
         "items": [
@@ -1736,7 +1806,14 @@
         "items": [
           "dot-eg"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A>FDT KERNEL\n\nASM/FORTH FDT  version 1.4\n   (C) 1985 by Rgy & IOS\n0100-0E13  SAVE=14\nNextProg=0E14  NextData=4180\nFREEMAX=9975  (SYMBOL IN)\n#IKA-BA-BO ← 로드할 화일을 지정한다.\n#R ← 로드한다.\n0100-1063  SAVE=16\nNextProg=1064  NextData=4182\nFREEMAX=98BD  (SYMBOL IN)\n#.KAWEI\n  0032 ← KAWEI라는 라벨의 값\n#.BAWEI\n  0031 ← BAWEI라는 라벨의 값\n#.BO\n  0033 ← BO라는 라벨의 값\n#.+\nF 026D ← ‘+’라는 라벨은 포쓰의 워드이고, 그 값은 026D이다.\n↑ 속성 (F는 포쓰의 워드임을 나타냄)\n#.\nF 02B1",
+            "reason": "Launch and debugger commands, the startup banner, status fields, symbol values and prompts have distinct screen rows."
+          }
+        ]
       },
       "s-form": {
         "items": [
@@ -1751,7 +1828,14 @@
         "items": [
           "s-eg"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#S1000\n1000: 07 〈RETURN〉\n1001: 8D 〈RETURN〉\n1002: 99 10 ← 10을 입력한다.\n1003: 91 20 ← 20을 입력한다.\n1004: A3 . ← S명령을 끝낸다.\n#",
+            "reason": "Each addressed row is a separate debugger interaction. Prompts delimit commands even when the step is zero and the same address recurs."
+          }
+        ]
       },
       "w-form": {
         "items": [
@@ -1766,49 +1850,105 @@
         "items": [
           "w-eg"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#W100\n0100: 06C3 1234 ← 입력값\n0102: C301 5678 ← 입력값\n0104: 1044 . ← 명령의 끝\n#\n#",
+            "reason": "Each addressed row is a separate debugger interaction. Prompts delimit commands even when the step is zero and the same address recurs."
+          }
+        ]
       },
       "sw-eg": {
         "items": [
           "sw-eg"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#S100\n0100: C3 W 1234\n0102: 01 W 5678\n0104: 44\n0105: 10\n0106: 31 .\n#S",
+            "reason": "Each addressed row is a separate debugger interaction. Prompts delimit commands even when the step is zero and the same address recurs."
+          }
+        ]
       },
       "sj-eg": {
         "items": [
           "sj-eg"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#S100\n0100: 34 J 1234 ← 100H번지에 ‘JP 1234H’명령을 입력한다.\n0103: 56 C 1234 ← 103H번지에 ‘CALL 1234H’명령을 입력한다.\n0106: 31 .\n#",
+            "reason": "Each addressed row is a separate debugger interaction. Prompts delimit commands even when the step is zero and the same address recurs."
+          }
+        ]
       },
       "step-eg": {
         "items": [
           "step-eg"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#S1000,FFFF ← FFFF를 지정하면 −1과 같다.\n1000: 07\n0FFF: 06\n0FFE: 04\n0FFD: CD\n0FFC: 01 .  〔번지가 감소하고 있다.〕\n#",
+            "reason": "Each addressed row is a separate debugger interaction. Prompts delimit commands even when the step is zero and the same address recurs."
+          }
+        ]
       },
       "io-form": {
         "items": [
           "io-form"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#AI〈RETURN〉\n$",
+            "reason": "The command changes debugger mode. The following row shows the new prompt."
+          }
+        ]
       },
       "io-eg": {
         "items": [
           "io-eg"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#AI\n$S10\nIO 10: FF E5\nIO 11: FF .\n$",
+            "reason": "Each addressed row is a separate debugger interaction. Prompts delimit commands even when the step is zero and the same address recurs."
+          }
+        ]
       },
       "io-repeat-eg": {
         "items": [
           "io-repeat-eg"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#AI\n$S10,0 ← 번지 증가치를 0으로 지정한다.\nIO 10: FF E5\nIO 10: FF 00\nIO 10: FF 22\nIO 10: FF .\n$",
+            "reason": "Each addressed row is a separate debugger interaction. Prompts delimit commands even when the step is zero and the same address recurs."
+          }
+        ]
       },
       "io-mem-eg": {
         "items": [
           "io-mem-eg"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "$AM\n#",
+            "reason": "The command changes debugger mode. The following row shows the new prompt."
+          }
+        ]
       },
       "dump-form": {
         "items": [
@@ -1823,7 +1963,14 @@
         "items": [
           "dump-eg"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#D100,110\n0100: C30601C34410310041118040CD0301C3\n       C . . C D . 1 . A . . @ M . . C\n0110: 00\n\n#",
+            "reason": "Commands precede separately addressed dump rows. The aligned character rendering in the dump example belongs on its own row."
+          }
+        ]
       },
       "fill-form": {
         "items": [
@@ -1838,7 +1985,14 @@
         "items": [
           "fill-eg"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#F100,110,FF\n#D100,110\n0100: FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF\n0110: FF\n#",
+            "reason": "Commands precede separately addressed dump rows. The aligned character rendering in the dump example belongs on its own row."
+          }
+        ]
       },
       "move-form": {
         "items": [
@@ -1853,7 +2007,14 @@
         "items": [
           "move-eg"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#M100,110,1000 ← 타겟번지\n#D100,110\n0100: FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF\n0110: FF\n#D1000,1010 ← 복사된 내용을 확인한다.\n1000: FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF\n1010: FF\n#",
+            "reason": "Commands precede separately addressed dump rows. The aligned character rendering in the dump example belongs on its own row."
+          }
+        ]
       },
       "jump-form": {
         "items": [
@@ -1871,6 +2032,13 @@
         "format": "txt",
         "omit_rows": [
           "〈형식〉"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "• 한 곳의 브레이크 설정\n# G번지, 브레이크 포인트\n• 두 곳의 브레이크 설정\n# G번지, 브레이크 포인트, 브레이크 포인트",
+            "reason": "Each prompt introduces a distinct command variant. Section labels introduce the corresponding syntax."
+          }
         ]
       },
       "break-msg": {
@@ -1895,6 +2063,13 @@
         "format": "txt",
         "omit_rows": [
           "〈형식〉"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "# G, 브레이크 포인트\n# G, 브레이크 포인트, 브레이크 포인트",
+            "reason": "Each prompt introduces a distinct command variant. Section labels introduce the corresponding syntax."
+          }
         ]
       },
       "call-form": {
@@ -1904,6 +2079,13 @@
         "format": "txt",
         "omit_rows": [
           "〈형식〉"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "# C번지 [, 브레이크 포인트 [, 브레이크 포인트]]\n           ↑ 옵션             ↑ 옵션",
+            "reason": "Aligned pointers and legends explain the fields directly above them. Each command or display example starts its own row."
+          }
         ]
       },
       "return-msg": {
@@ -1925,7 +2107,14 @@
         "items": [
           "x-eg"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#X\nC0 Z0 M0 E0 I0 N0  '0\nA=00  B=0000 D=0000 H=0000\nX=0000 Y=0000 S=0000 P=0000\n#",
+            "reason": "Prompts, flag and register displays, and aligned annotations occupy distinct rows."
+          }
+        ]
       },
       "x-alt-form": {
         "items": [
@@ -1949,7 +2138,14 @@
         "items": [
           "x-flag-eg"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#XC\nC0 1  ← 1로 변경시킨다.\n↑ 현재 캐리 플래그가 0임\n#\n#X\nC1 Z0 M0 E0 I0 N0  '1  ← 1로 변경되었음 (C1)\nA=00  B=0000 D=0000 H=0000\nX=0000 Y=0000 S=0000 P=0000\n#",
+            "reason": "Prompts, flag and register displays, and aligned annotations occupy distinct rows."
+          }
+        ]
       },
       "x-reg-form": {
         "items": [
@@ -1964,43 +2160,92 @@
         "items": [
           "x-reg-eg"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#XB\nB=0000 ← 현재 BC레지스터의 값을 출력",
+            "reason": "Prompts, flag and register displays, and aligned annotations occupy distinct rows."
+          }
+        ]
       },
       "x-reg-vals": {
         "items": [
           "x-reg-vals"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "예) #XB\n    B=0000 000A ← 입력값\n    #XA\n    A=00   01 ← 입력값\n    #X\n    C1 Z0 M0 E0 I0 N0  '1\n    A=01  B=000A D=0000 H=0000\n    X=0000 Y=0000 S=0000 P=0000\n    #",
+            "reason": "Prompts, flag and register displays, and aligned annotations occupy distinct rows."
+          }
+        ]
       },
       "f-start-eg": {
         "items": [
           "f-start-eg"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#F\nF  ← F와 한 개의 스페이스를 표시한다.",
+            "reason": "The command changes debugger mode. The following row shows the new prompt."
+          }
+        ]
       },
       "f-exit": {
         "items": [
           "f-exit"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "F〈RETURN〉\n#",
+            "reason": "The command changes debugger mode. The following row shows the new prompt."
+          }
+        ]
       },
       "f-input-eg": {
         "items": [
           "f-input-eg"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "F 워드1 워드2 워드3 워드4 …〈RETURN〉\n                        (임의의 포쓰 프로그램)\nStack dump : xxxx xxxx xxxx xxxx (자동 스택 덤프)\nF 워드1 워드2 워드3 워드4 …〈RETURN〉\n                        (임의의 포쓰 프로그램)\nStack dump : EMPTY\n             ↑ 스택이 비었을 경우",
+            "reason": "Input and continuation prompts, Return markers, annotations and interpreter output distinguish the rows."
+          }
+        ]
       },
       "dump-fmt": {
         "items": [
           "dump-fmt"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Stack Dump : xxxx xxxx xxxx. (파라미터가 3개일 경우)\n             ↑    ↑    └ TOP 파라미터\n             ↑    └ 2ND 파라미터\n             └ 3RD 파라미터\nStack Dump : EMPTY (스택이 비었을 경우)",
+            "reason": "Aligned pointers and legends explain the fields directly above them. Each command or display example starts its own row."
+          }
+        ]
       },
       "define-form": {
         "items": [
           "define-form"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "• 한 행인 프로그램\n F : 정의할 워드명 워드1 워드2 … ;\n Compiled xxxx—xxxx (컴파일된 메모리의 범위)\n• 여러 행인 프로그램\n F : 정의할 워드명 워드1 워드2 〈RETURN〉\n C 워드3 워드4 워드5 〈RETURN〉\n C 워드6 워드7 워드8 ; 〈RETURN〉\n Compiled xxxx—xxxx\n F",
+            "reason": "Input and continuation prompts, Return markers, annotations and interpreter output distinguish the rows."
+          }
+        ]
       },
       "test1": {
         "items": [
@@ -2024,19 +2269,40 @@
           2,
           6
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Compiled 0E14-0E24\nF 10 TEST1 ← 실행시킨다.\nAAAAAAAAAA\nStack dump: EMPTY",
+            "reason": "Forth input, execution output, stack reports and returning prompts occupy distinct rows."
+          }
+        ]
       },
       "base-forms-a": {
         "items": [
           "base-forms-a"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "• 10진수로 덤프\n F PD〈RETURN〉\n• 부호가 붙은 10진수로 덤프\n F PS〈RETURN〉\n• 16진수로 덤프\n F PH〈RETURN〉",
+            "reason": "Each bullet introduces a separate number-display command."
+          }
+        ]
       },
       "base-eg": {
         "items": [
           "base-eg"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "F PD ← 10진수로 덤프하라는 명령이다.\n\nStack dump: EMPTY\nF 5 6 +\n\nStack dump:11 ← 10진수\nF PS ← 부호가 붙은 10진수로 덤프하라는 명령이다.\n\nStack dump: EMPTY\nF 5 6 -\n\nStack dump:-1 ← 부호가 붙은 10진수\nF PH ← 16진수로 덤프하라는 명령이다.\n\nStack dump: EMPTY\nF 5 6 +\n\nStack dump:000B ← 16진수\nF",
+            "reason": "Forth input, execution output, stack reports and returning prompts occupy distinct rows."
+          }
+        ]
       },
       "erase-form": {
         "items": [
@@ -2048,7 +2314,14 @@
         "items": [
           "cont-eg"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "F 2 3 *\nStack dump:0006\nF ..4 +\nStack dump:000A ← 6＋4의 결과\nF",
+            "reason": "Forth input, execution output, stack reports and returning prompts occupy distinct rows."
+          }
+        ]
       },
       "org-form": {
         "items": [
@@ -2060,13 +2333,27 @@
         "items": [
           "org-eg"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "F : PATCH1 워드1 워드2 워드3 워드4 ;〈RETURN〉\nF 〈RETURN〉\n# O번지 〈RETURN〉 (ORG변경)\n# F〈RETURN〉\nF : DUMMY PATCH1 ;〈RETURN〉",
+            "reason": "Forth definitions, mode changes and the origin command have separate prompts."
+          }
+        ]
       },
       "vars-eg": {
         "items": [
           "vars-eg"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "F DATA-A DS 20 ← 배열변수 DATA-A를 정의(20개 확보)한다.\nF DATA-B DSW ← 변수 DATA-B를 정의한다.\nF 20 DATA-B ! ← 20을 변수 DATA-B에 넣는다.\nStack dump: EMPTY\nF",
+            "reason": "Forth input, execution output, stack reports and returning prompts occupy distinct rows."
+          }
+        ]
       },
       "kernel-form": {
         "items": [
