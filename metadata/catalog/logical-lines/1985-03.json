@@ -402,6 +402,31 @@
         ],
         "format": "txt",
         "joins": []
+      },
+      "iocs-assembly-source": {
+        "blocks": [
+          "assembly132-left",
+          "assembly132-right",
+          "assembly133-left",
+          "assembly133-right",
+          "assembly134-left",
+          "assembly134-right",
+          "assembly135-left",
+          "assembly135-right",
+          "assembly136-left",
+          "assembly136-right",
+          "assembly137-left",
+          "assembly137-right"
+        ],
+        "format": "asm",
+        "joins": [],
+        "scan_assembly_columns": {
+          "first": 0,
+          "prefix": "^(?P<ordinal>\\d{4})\\t[0-9A-F]{4}\\t[0-9A-F]*\\t",
+          "rows": 608,
+          "object_continuations": 7,
+          "continuation_pattern": "\\t[0-9A-F]{4}\\t(?:[0-9A-F]{2}){1,4}\\t+"
+        }
       }
     },
     "0005": {
@@ -3102,6 +3127,46 @@
         ],
         "format": "txt",
         "joins": []
+      },
+      "z80-source": {
+        "blocks": [
+          "z80-left",
+          "z80-tail"
+        ],
+        "format": "asm",
+        "joins": [],
+        "scan_assembly_columns": {
+          "first": 0,
+          "prefix": "^(?P<ordinal>\\d{4})\\t[0-9A-F]{4}\\t[0-9A-F]*\\t",
+          "rows": 58
+        }
+      },
+      "6502-source": {
+        "blocks": [
+          "6502-left",
+          "6502-right",
+          "6502-tail"
+        ],
+        "format": "asm",
+        "joins": [
+          {
+            "match": "801B:\tA2 03\t42\tLDX #3 ;ARRAY S\nIZE - 1",
+            "replacement": "801B:\tA2 03\t42\tLDX #3 ;ARRAY SIZE - 1"
+          },
+          {
+            "match": "8029:\tF6 10\t50\tLOOP2 INC ARRAY,X ;ADD 1 T\nO ARRAY",
+            "replacement": "8029:\tF6 10\t50\tLOOP2 INC ARRAY,X ;ADD 1 TO ARRAY"
+          }
+        ],
+        "omit_rows": [
+          "SOURCE FILE: RANDOM",
+          "⟦하이픈 띠⟧ NEXT OBJECT FILE NAME IS RANDOM.OBJO"
+        ],
+        "scan_assembly_columns": {
+          "first": 1,
+          "prefix": "^[0-9A-F]{4}:\\t[0-9A-F ]*\\t(?P<ordinal>\\d+)\\t",
+          "rows": 54
+        }
       }
     },
     "0035": {

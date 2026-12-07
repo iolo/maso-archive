@@ -2431,6 +2431,20 @@
         ],
         "format": "txt",
         "joins": []
+      },
+      "column64-assembly-list1-source": {
+        "blocks": [
+          "column64-assembly-list1"
+        ],
+        "format": "asm",
+        "joins": [],
+        "scan_assembly_columns": {
+          "first": 0,
+          "prefix": "^(?P<ordinal>\\d{4})\\t[0-9A-F]{4}\\t[0-9A-F]*\\t",
+          "rows": 215,
+          "object_continuations": 8,
+          "continuation_pattern": "\\t[0-9A-F]{4}\\t(?:[0-9A-F]{2}){1,4}\\t+"
+        }
       }
     },
     "0028": {

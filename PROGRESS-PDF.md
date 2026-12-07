@@ -5792,3 +5792,14 @@ CP/M rows continue DEFM strings. At 2583, 25A9 and 25D8 the printed
 place the first dot directly after the G in SORTING. The source export
 checks and joins all four passages. The addressed editions retain the
 object rows. The collection audit verified 7,718 exports.
+
+December 1984 article 0024 and March 1985 articles 0002 and 0034.
+Four assembly exports now follow the numbered source columns. The
+64-column display listing has 215 source rows and eight additional
+object-byte rows following string directives. IOCS has 608 source
+rows and seven such object-byte rows. The two random-number listings
+have 58 Z80 and 54 6502 source rows. In the 6502 printout the source
+filename precedes row 1 and the object filename falls between rows
+11 and 12. Both headers remain in the addressed edition. The recipes
+check the entire ordinal sequences. Each export reproduced the text
+of every source row, and the reader audit verified 7,722 exports.
