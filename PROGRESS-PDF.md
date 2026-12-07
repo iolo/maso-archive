@@ -6481,3 +6481,10 @@ listing places framed bit descriptions alongside the shift, mask and
 assignment rows. The report branches then place their alternative
 messages on separate rows. All 36 reader article projections
 regenerated exactly.
+
+June 1987 article 0045, Key_Beep. Keep all 112 breaks. The two
+archived region texts reproduce the export exactly. The first ends
+with a delay loop whose empty body is terminated by a semicolon.
+The second starts with the separate port assignment restoring the
+original value. Each banner row has its own writeln call. All 20
+June reader article projections regenerated exactly.
