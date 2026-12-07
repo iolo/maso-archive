@@ -6684,3 +6684,9 @@ printouts. Keep the consecutive numbered statement rows, including
 comments and directives without object bytes. GP80M has a separate
 column heading before statement 1. All 22 January reader projections
 regenerated exactly.
+
+January 1985 articles 0001, 0002 and 0009, six assembler printouts.
+Keep the numbered statements, file announcements and separately
+addressed object-code rows. For every object-only row in SCROLL1,
+SEARCH and the graph subroutine, the preceding byte count leads
+exactly to its address. All 22 January reader projections matched.
