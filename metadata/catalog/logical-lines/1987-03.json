@@ -1378,7 +1378,14 @@
           "        readln(L), scanner(L, T),",
           "        test(L, T)."
         ],
-        "format": "pro"
+        "format": "pro",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "include “scan.pro”\ndomains\n    str=string\npredicates\n    test(str, token1)\n    start\nclauses\n    start :-\n        readln(L), scanner(L, T),\n        test(L, T).",
+            "reason": "Section headings and indented declarations each occupy a row. The clause head precedes two indented goal rows, with the final period after test(L, T)."
+          }
+        ]
       },
       "scan": {
         "caption": "f3-caption",
@@ -1392,7 +1399,14 @@
           "clauses",
           "include “sdef.pro”"
         ],
-        "format": "pro"
+        "format": "pro",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "domains\n    token=…\n    token1=…\npredicates\n    scanner(str, token1)\nclauses\ninclude “sdef.pro”",
+            "reason": "The domains and predicates headings precede their declarations. The include directive follows the clauses heading on a separate row."
+          }
+        ]
       },
       "sdef": {
         "caption": "f3-caption",
@@ -2476,7 +2490,14 @@
         "items": [
           "commands"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "hgc full〈RETURN〉\nv〈RETURN〉",
+            "reason": "Each command ends with its own Return keystroke."
+          }
+        ]
       },
       "listing-1": {
         "items": [

@@ -6986,3 +6986,9 @@ boundaries in the vector listing and 142 in the Pascal program.
 The 17 vector addresses advance by three bytes. Read_Disk groups
 parameters by type and repeats the indented THEN layout found in the
 separate sector-read example. All 16 March reader projections matched.
+
+March 1987 article 0011, two Prolog figure listings, and article
+0014, startup commands. Keep 15 breaks across the two source modules
+and one between the commands, each of which ends with Return. The
+figure exporter now checks boundary matches after verifying the
+source page and caption evidence. All 16 March reader outputs matched.

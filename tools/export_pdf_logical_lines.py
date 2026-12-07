@@ -597,6 +597,7 @@ def export_reading_items(plan, output, reader):
                         raise ValueError(f'{key}/{group}: figure keystroke explanation changed')
                 if spec.get('from_figure_caption') and ('\n' + figure['caption'] + '\n').count('\n' + text) != 1:
                     raise ValueError(f'{key}/{group}: missing or ambiguous rows in figure caption')
+                text = apply_boundaries(text, spec.get('boundaries', []))
             elif 'prose_rows' in spec:
                 ids = [spec['block']]
                 rows = prose[spec['block']].splitlines()
