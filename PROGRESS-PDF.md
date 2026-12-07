@@ -10279,3 +10279,10 @@ rows and six blank rows between statements. The two paper editions agree
 on the complete score and replay sequence in line 127. Line 128 starts
 the high-score calculation. The scan reader export matched its preceding
 build byte for byte.
+
+Collection catalog filename reconciliation. Matched 7,649 exports to
+distinct catalog entries by article, paper edition and filename. Twelve
+pairs share a basename across different extensions, including the 1992
+C++ sources and headers. The remaining 93 exports belong to the dedicated
+April 1984 projection. The PDF, paper C and April logical-line test
+modules passed all nine tests.
