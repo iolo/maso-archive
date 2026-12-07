@@ -792,6 +792,29 @@
             "replacement": "200 POKE&HAD6,&H60,1:POKE&HAE6,&H60,&H9:POKE&H9FC,&H80,6:RETURN"
           }
         ]
+      },
+      "handwritten-header": {
+        "blocks": [
+          "p223-handwritten-header"
+        ],
+        "block_kind": "prose",
+        "format": "txt",
+        "block_rows": true,
+        "joins": [
+          {
+            "match": "THEN\nLOAD",
+            "replacement": "THEN LOAD"
+          }
+        ]
+      },
+      "handwritten-footer": {
+        "blocks": [
+          "p223-handwritten-footer"
+        ],
+        "block_kind": "prose",
+        "format": "txt",
+        "block_rows": true,
+        "joins": []
       }
     },
     "0007": {
