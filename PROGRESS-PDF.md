@@ -8442,3 +8442,10 @@ indent after &&, and the nested SendMessage arguments are set below
 the outer call. Six accompanying prototype and message examples each
 occupy a single row. Rebuilt the July exports and compared the complete
 volume projection with the collection reader.
+
+July 1995 article 0058, eight database excerpts. Recorded the remaining
+25 Keep boundaries in the method headers, local declarations, table
+operations, IF branches and method endings. Checked that every internal
+boundary occurs exactly once across the catalog decisions for each
+excerpt. The single-row assignment has no internal break. Rebuilt all
+322 July reader entries and verified agreement with the collection build.

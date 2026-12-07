@@ -3387,6 +3387,16 @@
             "decision": "Keep",
             "match": "oForm.attach()\noForm.nextRecord()",
             "reason": "Attaching the form and advancing its record are separate method calls."
+          },
+          {
+            "decision": "Keep",
+            "match": "METHOD mouseClick(var eventInfo Event)\nvar\n  oForm Form\nendVar\n\noForm.attach()",
+            "reason": "The method header opens a local declaration section. Its closing endVar and a blank row precede the first call."
+          },
+          {
+            "decision": "Keep",
+            "match": "oForm.nextRecord()\n\nendMethod",
+            "reason": "A blank row separates nextRecord from the method terminator."
           }
         ]
       },
@@ -3415,6 +3425,11 @@
             "decision": "Keep",
             "match": "oGrid.Refresh()\noGrid.SetFocus()\noGrid.ActiveCell(oGrid.ActiveRow,1)",
             "reason": "Refresh, SetFocus and ActiveCell each act on the grid in a separate statement."
+          },
+          {
+            "decision": "Keep",
+            "match": "LOCAL oGrid\nSELECT 주문내역\nDELETE FOR EMPTY (상품코드)\nAPPEND BLANK\nREPLACE 주문번호 WITH 주문서.주문번호\noGrid = thisform.pageFrame1.Page1.grdLineItems\noGrid.Refresh()",
+            "reason": "LOCAL declares the grid variable. SELECT, DELETE, APPEND and REPLACE operate on the selected table. The assignment selects the grid object before its Refresh call."
           }
         ]
       },
@@ -3423,7 +3438,14 @@
           "b-preform-code"
         ],
         "format": "prg",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "METHOD PreformValidations() CLASS OrdNoEdit\n  IF super:PreformValidations()\n    self:owner:replaceOrdNo(self:value)\n    RETURN .T.\n  ENDIF\n  RETURN .F.",
+            "reason": "The validation method tests the superclass result, replaces the order number and returns true inside IF. The false return follows ENDIF."
+          }
+        ]
       },
       "b-replace-code": {
         "blocks": [
@@ -3436,6 +3458,11 @@
             "decision": "Keep",
             "match": "  DO WHILE ! oServer:eof\n    oServer:ordNo := newNo\n    oServer:skip()\n  ENDDO\n  self:oSFLineItemBr:Browser:refresh()",
             "reason": "The assignment and skip belong inside the loop. The browser refresh follows ENDDO."
+          },
+          {
+            "decision": "Keep",
+            "match": "METHOD ReplaceOrdNo(newNo) CLASS OrderEntry\nLOCAL oServer := self:oSFLineItemBr:server\n  DO WHILE ! oServer:eof",
+            "reason": "The method header precedes the local server declaration. The DO WHILE test then uses that server."
           }
         ]
       },
@@ -3444,7 +3471,14 @@
           "b-newitem-code"
         ],
         "format": "prg",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "METHOD newItem CLASS OrderEntry\n  self:oSFLineItemBr:Append()",
+            "reason": "The method header is followed by its single indented Append call."
+          }
+        ]
       },
       "b-wrong-assignment": {
         "blocks": [
@@ -3464,6 +3498,11 @@
             "decision": "Keep",
             "match": "  ENDIF\n  uValue := super:Notify(kNotiifyName, uDescription)\nRETURN uValue",
             "reason": "The superclass call follows the conditional assignment. RETURN then supplies the result."
+          },
+          {
+            "decision": "Keep",
+            "match": "METHOD Notify(kNotiifyName, uDescription) CLASS OrderEntry\n  LOCAL uValue AS USUAL\n  IF kNotifyName == NOTIFYAPPEND\n    self:server:ordNo := self:owner:ordNo\n  ENDIF",
+            "reason": "The notification method declares its local result before testing the notification. The order-number assignment is inside the IF and precedes ENDIF."
           }
         ]
       }
