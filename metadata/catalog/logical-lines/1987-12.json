@@ -268,7 +268,14 @@
         "scan_assembly_columns": {
           "prefix": "[0-9A-F]{4} ",
           "rows": 7
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0745 PUSH DE     ;피젯수 부호저장\n0746 CALL 070FH  ;div 연산\n0749 EX   DE,HL  ;HL에 나머지\n074A POP  DE     ;피젯수 부호복구\n074B BIT  7,D    ;Z 플래그 세트\n074D RET  Z      ;나머지를 ＋로\n074E JR   0783H  ;HL의 보수화",
+            "reason": "Each row pairs one instruction with its own explanation of the division routine."
+          }
+        ]
       },
       "compact": {
         "items": [
@@ -278,7 +285,14 @@
         "scan_assembly_columns": {
           "prefix": "[0-9A-F]{4} ",
           "rows": 6
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0745 PUSH DE\n0746 CALL 070FH\n0749 EX DE,HL\n074A POP AF ;피젯수를 ＋로\n074B OR A ;S=0면 나머지를 ＋로\n074C JR 0738H ;‘RET P’와 ‘JR 0783H’로",
+            "reason": "Each mnemonic starts a separate instruction, including the POP, OR and JR rows with inline comments."
+          }
+        ]
       },
       "old": {
         "items": [
@@ -678,7 +692,14 @@
           11,
           14
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "function g(x:read):read;\n  begin\n    g:=sin(x)\n  end;",
+            "reason": "The function header, BEGIN, assignment and END occupy separate indented rows."
+          }
+        ]
       },
       "damped-cosine-expression": {
         "block": "p194-02",
@@ -912,6 +933,13 @@
         "format": "pas",
         "omit_rows": [
           "그림 1"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "PROGRAM WINDOWTEST;\n   (*$I WINDOW.SYS *)\n      .\n      .\nBEGIN   (* MAIN *)\n   INITIALIZE;\n      .\n      .\nEND.",
+            "reason": "The repeated dots mark omitted statements in the declaration and main body. INITIALIZE is a separate call."
+          }
         ]
       },
       "WINDOW": {
@@ -1264,6 +1292,13 @@
         "format": "asm",
         "omit_rows": [
           "리스트 3 : RCBIOS의 LDIRRC 테스트 프로그램"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "LD A,5           ;Page #\nLD HL,100H       ;source address\nLD DE,6000H      ;destination address (in RC)\nLD BC,200H       ;loading bytes\nLD IY,(RCSLOT-1) ;load slot # of RC into high IY\nLD IX,LDIRRC     ;IX = calling address\nCALL CALSLT      ;Call RCBIOS (through the CALSLT (1CH))",
+            "reason": "Six LD instructions set up the registers for the final CALL. Each instruction has its own inline comment."
+          }
         ]
       },
       "INPTEST": {
@@ -1410,7 +1445,14 @@
           33,
           39
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "LD A, 10100000B (=A0H)\n  ├ 의미없음\n  ├ 페이지를 선택하므로 10\n  └ 8K길이로 분할하므로 10\nOUT (0FH), A  - I/O포트 FH에 출력.\nLD A,3        - 페이지 번호\nLD (4000H),A  - 이렇게 함으로써 구역0에 페이지3이 선택된다.",
+            "reason": "Three diagram branches explain the selector bits individually. The subsequent OUT and LD instructions each carry a separate annotation."
+          }
+        ]
       },
       "golden-box-four-zones": {
         "block": "p067-02",
@@ -1418,7 +1460,14 @@
           4,
           13
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "LD A,10100000B - 8K단위 페이지 선택신호\nOUT (0FH),A\nLD A,5\nLD (4000H),A\nLD A,4\nLD (6000H),A\nLD A,3\nLD (8000H),A\nLD A, 2\nLD (0A000H), A",
+            "reason": "The initial LD and OUT select the mode. Each following pair loads a page number and stores it at a distinct zone address."
+          }
+        ]
       },
       "golden-box-write-mode": {
         "block": "p067-02",
@@ -1442,7 +1491,14 @@
           11,
           12
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "OUT &HF, &B10100000〈RETURN〉\nPOKE &H4000, 1〈RETURN〉",
+            "reason": "The OUT and POKE commands each end with a printed return."
+          }
+        ]
       },
       "odi-ram-four-zones": {
         "block": "p068-01",
@@ -1450,7 +1506,14 @@
           22,
           29
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "LD A, 1\nOUT (0), A\nLD A, 3\nOUT (1), A\nLD A, 5\nOUT (2), A\nLD A, 7\nOUT (3), A",
+            "reason": "Four pairs of LD and OUT instructions set ports zero through three."
+          }
+        ]
       },
       "write-page-five": {
         "block": "p071-03",
@@ -1458,7 +1521,14 @@
           28,
           31
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "LD A,5 -페이지 번호\nLD E, 'A' -쓸 내용\nLD HL,6000H -주소\nCALL WRITE -페이지5에 E의 값을 쓴다.",
+            "reason": "Each instruction sets one register or calls WRITE. The aligned annotations explain the corresponding instruction."
+          }
+        ]
       },
       "screen-home-character": {
         "block": "p090-01",
@@ -1466,7 +1536,14 @@
           23,
           26
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "LD HL, 1*256+1\nCALL CALVRM\nLD A, 'A'\nCALL WTVRM2",
+            "reason": "The instructions load the position, call CALVRM, load the character and call WTVRM2 in sequence."
+          }
+        ]
       },
       "print-indented-string": {
         "block": "p090-01",
@@ -1474,7 +1551,14 @@
           67,
           70
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "LD HL, 4*256+1\nCALL PRTSTR\nDB ‘Hello’,13,10\nDB ‘My Name is PRTSTR’,13,10,0",
+            "reason": "After LD and CALL, each string starts with a separate DB directive."
+          }
+        ]
       }
     }
   },

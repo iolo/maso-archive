@@ -7353,3 +7353,10 @@ dumps each advance by eight bytes per addressed row. Three BASIC
 listings have increasing line numbers. INPTEST's printed BASIC
 comment wrappers number all 46 assembly source rows from 110 to 560.
 The regenerated December reader matched the previous export byte for byte.
+
+December 1987 articles 0006, 0021, 0027 and 0038, twelve short
+examples. Keep 60 boundaries. The three branches below the Golden Box
+selector explain separate bit fields. The two BASIC slot commands
+each end with a printed return. In WINDOWTEST the pairs of dots mark
+omitted declarations and statements. The regenerated December reader
+matched the prior export byte for byte.
