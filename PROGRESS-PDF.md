@@ -7543,3 +7543,10 @@ the /5 fragment to the preceding macro-expansion comment and the
 prototype terminator to default_func1. Kept 118 other boundaries,
 including explanatory lines with their own double-slash prefixes.
 The regenerated August reader differed only at the two joins.
+
+August 1991 article 0015, turtle graphics listings 1–3. Keep all
+174 boundaries. The header diagrams use separate comment rows. The
+implementation repeats the same four drawing calls in draw and
+set_visible, and the four demonstrations use distinct forward and
+turn statements. The regenerated August reader matched the prior
+export byte for byte.

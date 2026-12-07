@@ -1060,7 +1060,14 @@
           "b-p247-list1-right-code"
         ],
         "format": "h",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "// ⟦header band L1 A⟧\n//\n//     TURTLE.HPP : header file for turtle graphic\n//                1991. 6. 28. By Lee jaekyu\n//\n//        should be compiled & run in Turbo C++ 1.0\n//                            or Borland C++ 2.0\n// ⟦header band L1 B⟧\n#define RIGHT 0\n#define UP    90\n#define LEFT  180\n#define DOWN  270\n// ⟦angle band A⟧\n// ⟦angle vertical A⟧90도     〈각도배치〉\n// ⟦angle vertical B⟧\n// 180도 ⟦angle vertical C⟧\n// ⟦angle cross rule⟧ 0도\n// ⟦angle vertical D⟧\n// ⟦angle vertical E⟧\n// ⟦angle vertical F⟧270도\n// ⟦angle band B⟧\n// 0,0    x축    〈좌표계〉 : 화면좌표계와 같음\n// ⟦coordinate right arrow⟧\n// ⟦coordinate vertical A⟧\n// ⟦coordinate vertical B⟧y축\n// ⟦coordinate vertical C⟧\n// ⟦coordinate down mark⟧\n// ⟦coordinate band⟧\nclass TURTLE {\n  private:\n    int tx;       // 거북이의 수평위치\n    int ty;       // 거북이의 수직위치\n    int angle;    // 거북이의 방향 (단위 도 degree)\n    int color;    // 거북이의 색깔\n    int down;     // 흔적을 남길지?\n    int visible;  // 거북이를 보이게?\n  public:\n    TURTLE(int x=0,int y=0,int d=UP); // 건설자\n                                    // 디폴트 인자 사용\n    int get_tx(void) { return tx; }     // get...류\n    int get_ty(void) { return ty; }     // inline 함수들\n    int get_angle(void) { return angle; }\n    int get_color(void) { return color; }\n    int is_down(void) { return down; }\n    int is_visible(void) { return visible; }\n    void set_color(int c) { color=c; }  // set...류\n    void set_down(int d) { down=d; }\n    void set_visible(int v);\n    void init(int x,int y,int d); // 거북이의 위치 방향 초기화\n    void draw(void);             // 거북이를 그림\n    void erase(void);            // 거북이를 지움\n    void forward(int step);      // 거북이를 step만큼 전진\n    void turn(int ang);          // 거북이를 angle만큼 회전\n};  // 세미콜론 빼먹지 말 것!",
+            "reason": "The angle and coordinate diagrams use individually marked comment rows. Each member declaration has its own row, and the second constructor comment has its own // marker."
+          }
+        ]
       },
       "b-p247-commands-code": {
         "blocks": [
@@ -1092,6 +1099,13 @@
             "match": ", 또는 안보이게\n함",
             "replacement": ", 또는 안보이게 함"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "// ⟦header band L2 A⟧\n//\n//     TURTLE.CPP : implementation file for turtle graphic\n//                1991. 6. 28. By Lee jaekyu\n//\n//        should be compiled & run in Turbo C++ 1.0\n//                            or Borland C++ 2.0\n// ⟦header band L2 B⟧\n#include <graphics.h>\n#include <math.h>\n#include \"turtle.hpp\"\nTURTLE::TURTLE(int x,int y,int d) { // 건설자\n  init(x,y,d);\n  color=WHITE;\n  down=1;\n  visible=1;\n  draw();\n}\nvoid TURTLE::init(int x,int y,int d) { // 거북이의 초기화\n  tx=x;\n  ty=y;\n  angle=d;\n}\nvoid TURTLE::draw(void) { // 거북이를 그림\n  if (!visible) return;\n  setwritemode(XOR_PUT);\n  setcolor(color);\n  moveto(tx,ty-2);\n  lineto(tx+2,ty+2);\n  lineto(tx-2,ty+2);\n  lineto(tx,ty-2);\n}\nvoid TURTLE::erase(void) { // 거북이를 지움\ndraw();\n}\nvoid TURTLE::forward(int step) { // 거북이를 step만큼 앞으로\n  int x,y;\n  if (visible) erase();\n  if (down) {\n    x=int(cos(angle*M_PI/180)*step);\n    y=-int(sin(angle*M_PI/180)*step);\n    setwritemode(COPY_PUT);\n    setcolor(color);\n    line(tx,ty,tx+x,ty+y);\n  }\n  tx+=x;\n  ty+=y;\n  if (visible) draw();\n}\nvoid TURTLE::turn(int ang) { // 거북이를 ang만큼 회전시킴\n  angle+=ang;\n  if (angle<0) angle=(((-angle)/360)+1)*360+angle;\n  if (angle>359) angle%=360;\n}\nvoid TURTLE::set_visible(int v) { // 거북이를 보이게, 또는 안보이게 함\n  if (visible==v) return;\n  visible=v;\n  if (visible) draw();\n  else {\n    setwritemode(XOR_PUT);\n    setcolor(color);\n    moveto(tx,ty-2);\n    lineto(tx+2,ty+2);\n    lineto(tx-2,ty+2);\n    lineto(tx,ty-2);\n  }\n}",
+            "reason": "Each method starts with a named definition. The repeated moveto and lineto calls in draw and set_visible occupy the same sequence of separate rows."
+          }
         ]
       },
       "list3": {
@@ -1102,7 +1116,14 @@
           "b-p249-list3-right-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "// ⟦header band L3 A⟧\n//\n//     TURTDEMO.CPP : demonstration file for turtle graphic\n//                1991. 6. 28. By Lee jaekyu\n//\n//        should be compiled & run in Turbo C++ 1.0\n//                            or Borland C++ 2.0\n// ⟦header band L3 B⟧\n#include <graphics.h>\n#include <bios.h>\n#include \"turtle.hpp\"\nvoid main(void) {\n  int gd=DETECT,gm;\n  int c=0;\n  initgraph(&gd,&gm,\"\");\n  TURTLE turtle(getmaxx()/2,getmaxy()/2,UP);\n  turtle.set_visible(⟦faint argument glyph⟧);\n// Rotating Square\nfor (int i=5;i<250;i+=2) {\n  turtle.set_color(((c++)%getmaxcolor())+1);\n  turtle.forward(i);\n  turtle.turn(89);\n}\nbioskey(0);\ncleardevice();\n// Polygon\nint j;             // 변수의 문중정의\nfor (i=3;i<19;i++) {\n  turtle.init(getmaxx()/2-35,getmaxy()/2+200,RIGHT);\n  for (j=0;j<i;j++) {\n    turtle.set_color(((c++)%getmaxcolor())+1);\n    turtle.forward(70);\n    turtle.turn(360/i);\n  }\n}\nbioskey(0);\ncleardevice();\n// Spiral\nturtle.init(getmaxx()/2,getmaxy()/2,UP);\nfor (i=0;i<100;i+=1) {\n  turtle.set_color(((c++)%getmaxcolor())+1);\n  turtle.forward(i);\n  turtle.turn(25);\n}\nbioskey(0);\ncleardevice();\n// Rolling star\nturtle.init(getmaxx()/2-150,getmaxy()/2,RIGHT);\nfor (i=0;i<500;i++) {\n  turtle.set_color((c++)%(getmaxcolor()+1));\n  turtle.forward(300);\n  turtle.turn(130);\n}\nbioskey(0);\n  closegraph();\n}",
+            "reason": "The four demonstrations have distinct comment headings and repeat the set_color, forward and turn calls on separate rows. The nested polygon loop has its own closing brace."
+          }
+        ]
       }
     },
     "0018": {
