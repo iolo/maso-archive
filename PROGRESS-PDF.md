@@ -6575,3 +6575,9 @@ The December SAMPLE program continues its warm-boot comment on a
 semicolon-prefixed row. August's parallel pseudocode includes comment
 rows after the final RET. All 162 reader article projections regenerated
 exactly.
+
+January, June and December 1985 and March 1987, seven assembly
+listings. Keep all 216 breaks. The June addtwo example gives each
+argument description and annotated instruction its own row. The
+March slow-print routine has three separate DEFB rows, the last
+labeled COUNT. All 88 reader article projections regenerated exactly.

@@ -751,7 +751,14 @@
         "items": [
           "e16-cc-src1"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "    ORG 0FF00H\n    LD HL,(11EDH)\n    PUSH HL\n    LD HL,0000H\n    LD (11EDH),HL\n    POP HL\n    LD A,L\n    CALL R1\n    LD A,3AH\n    CALL 0864H\n    LD A,H\n    CALL R1\n    LD A,20H\n    CALL 0864H\n    LD (11EDH),HL\n    RET\nR1: LD B,00H\nR2: CP 10\n    JP C,R3\n    INC B\n    SUB 10\n    JP R2\nR3: LD C,A\n    LD A,B\n    ADD A,30H\n    CALL 0864H\n    LD A,C\n    ADD A,30H\n    CALL 0864H\n    RET",
+            "reason": "The R1, R2 and R3 labels share rows with their target instructions. Each character output call follows its register setup."
+          }
+        ]
       },
       "e17-cl-loader": {
         "items": [
@@ -796,7 +803,14 @@
         "items": [
           "e18-tp-src"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "      ORG 0D000H\nESC:  EXX\n      LD A,(FLAG)\n      OR A\n      JR NZ,SUBR\n      ;\nMAIN: LD BC,00H\n      LD A,0FFH\n      ;\nGO:   LD (FLAG),A\n      CALL 05D6H\n      LD HL,11EDH\n      LD DE,DATA\n      CALL DAEX\n      INC HL\n      INC DE\n      CALL DAEX\n      LD HL,0D22H\n      INC DE\n      CALL DAEX\n      EXX\n      RET\n      ;\nSUBR: CALL 003EH\n      LD BC,0404H\n      XOR A\n      JR GO\n      ;\nDAEX: LD A,(DE)\n      LD B,A\n      LD A,(HL)\n      LD (DE),A\n      LD (HL),B\n      RET\n      ;\nFLAG: DEFB 0FFH\nDATA: DEFB 000H\n      DEFB 000H\n      DEFB 000H",
+            "reason": "Semicolon rows separate the routines. The flag and three data bytes have separate DEFB directives."
+          }
+        ]
       },
       "e19-sp-loader": {
         "items": [
@@ -808,7 +822,14 @@
         "items": [
           "e19-sp-src"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "       ORG 4600H\n       ; SLOW PRINT\n       ; 1LINE CONTEST\n       ; BY KIM.Y.W\n       ; SPEED COMPILE\n       CALL 2987H\n       CP 0F5H\n       LD B,H\n       LD C,L\n       JR Z,SPEED\n       XOR A\n       JR SET1\nSPEED: CALL 496EH\n       JP Z,173AH\n       CALL 22DFH\n       DEC BC\nSET1:  LD (COUNT),A\nSPCHK: CALL 496FH\n       JR NZ,SPCHK\n       INC BC\n       JP 1B39H\n       ; DELAY\n       CALL 0870H\n       DEFB 21H\n       DEFB 00H\nCOUNT: DEFB 00H\n       CALL 1EH\n       RET Z\nDELAY: LD A,H\n       OR L\n       DEC HL\n       JR NZ,DELAY\n       RET",
+            "reason": "The delay section has its own comment and three separate DEFB directives, the third labeled COUNT."
+          }
+        ]
       },
       "e20-hc-loader": {
         "items": [
@@ -2041,7 +2062,14 @@
         "items": [
           "l2p154a"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": ";               port address\nindex           equ     03b4h\ncntrl           equ     03b8h\n;               control codes\nscrn_on         equ     8\ngrph            equ     82h\ntext            equ     20h\n;\nchr_per_row     equ     80\nneoh            equ     0eah    ;옛한글 기울여 풀어쓰기.\nneoh_2          equ     0ebh    ;새한글 기울여 풀어쓰기.\neng             equ     0ech    ;로마자 쓰기.\nkata            equ     0edh    ;현재 사용하지 않음.\nhira            equ     0eeh    ;현재 사용하지 않음.\ncsr_chr         equ     0efh    ;Cursor on/off code.\ninverse         equ     0f0h    ;Inverse on/off code.\none             equ     0f1h    ;printer 글자 크기를 최소문자로. 2/3\ntwo             equ     0f2h    ;                  표준문자로. 3/3\nthree           equ     0f3h    ;                  약간확대문자로.\nfour            equ     0f4h    ;                  최대확대문자로.\neng2            equ     0f5h    ;영문 전용 mode.\n;\next_kbd         equ     061h    ;원래 Key board interrupt(16)를 대피시킨다.\next_print       equ     062h    ;원래 print interrupt(17)를 대피 시킨다.\n;\nkey_in          equ     00h     ;Key board 입력.\nkey_status      equ     01h     ;Key board 상태.\nkbd_int         equ     16h     ;Key board interrupt 번호.\ndos_call        equ     21h     ;dos 기능호출 interrupt 번호.\nvideo_int       equ     10h     ;video interrupt 번호.\nprint_string    equ     09h     ;int 21h의 message출력 함수.\n;\ninv             equ     inverse ;inv와 nor을 모두 inverse값과 동일시 한다.\nnor             equ     inverse",
+            "reason": "Each constant has its own EQU directive. The four printer sizes have separate symbol names with aligned explanatory comments."
+          }
+        ]
       },
       "listing-3": {
         "items": [

@@ -265,7 +265,14 @@
         "items": [
           "design-hdcp-text"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": ";\n; HARD COPY ROUTINE\n;\nHDCP:   LD    HL,(SW0020)\n        LD    DE,(SW0040)\n        LD    C,0DH\n        CALL  CPMOLT\n        LD    A,(SW0030)\n        LD    B,A\nHDCP1:  LD    A,F8H\n        OR    H\n        LD    H,A\n        LD    C,(HL)\n        CALL  CPMOLT\n        INC   HL\n        DEC   DE\n        DJNZ  HDCP2-!\n        LD    C,0DH\n        CALL  CPMOLT\n        LD    A,(SW0030)\n        LD    B,A\nHDCP2:  LD    A,D\n        OR    E\n        JR    NZ,HDCP1-!\n        LD    C,0DH\n        CALL  CPMOLT\n        RET",
+            "reason": "The comment heading is followed by the labeled entry and two labeled loop instructions. Each output call and register update has its own row."
+          }
+        ]
       }
     },
     "0024": {

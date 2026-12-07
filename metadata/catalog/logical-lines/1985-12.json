@@ -659,7 +659,14 @@
         "items": [
           "concat1-1"
         ],
-        "format": "mac"
+        "format": "mac",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": ";CONCAT PROGRAM TO PRINT A ?, INPUT A STRING, ADD\n;A SUFFIX STRING, AND PRINT THE RESULT ON THE CON:\n;\n        .Z80\n;\n        EXTRN   PUTCHR\n        EXTRN   ACCEPT\n        EXTRN   INBUF\n;\n        ORG     0100H\nBDOS    EQU     5\nOUTSTR  EQU     9\nOUTCHR  EQU     2\n;\n;MAIN PROGRAM USES SUBROUTINES PUTCHR AND ACCEPT\n;\n        LD      A,3FH       ;PUT ASCII CODE FOR ? IN A\n        CALL    PUTCHR      ;PRINT IT AT THE CONSOLE\n        LD      DE,INBUF    ;POINT TO LOCAL INPUT BUFFER\n        CALL    ACCEPT      ;INPUT STRING, ADD SUFFIX + $\n        LD      C,OUTSTR    ;USE BDOS FCN # 9\n        LD      DE,INBUF+2  ;TO ECHO CONTENTS OF INBUF\n        CALL    BDOS        ;ON THE CONSOLE\n        JP      0\n;\n        END",
+            "reason": "Both title comment rows have semicolon markers. The three external symbols each have a separate EXTRN directive."
+          }
+        ]
       },
       "concat2": {
         "items": [

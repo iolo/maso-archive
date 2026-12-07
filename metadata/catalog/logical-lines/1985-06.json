@@ -1041,6 +1041,13 @@
         "format": "asm",
         "items": [
           "assembler-1"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "        title   'add two integers(functions)'\n        public  addtwo\n;       entry:\n;               p1 -> fixed(15)\n;               p2 -> fixed(15)\n;       exit:\n;               p1 -> (unchanged)\n;               p2 -> (unchanged)\n;       stack:  p1 + p2\n;\naddtwo:                 ; hl <- pointer of low addr. of p1\n        mov     e, m    ; e <- low addr. of p1\n        inx     h       ; inc hl\n        mov     d, m    ; de <- high addr. of p1\n        push    d       ; stack <- addr. of p1\n        inx     h       ; inc hl\n        mov     e, m    ; e <- low addr. of p2\n        inx     h       ; inc hl\n        mov     d, m    ; d <- high addr. of p2\n        xchg            ; hl <- addr. of p2\n        mov     c, m    ; c <- low of p2\n        inx     b       ; inc hl\n        mov     b, m    ; b <- high of p2\n        pop     h       ; hl <- addr. of p1\n        mov     e, m    ; e <- low of p1\n        inx     h       ; inc hl\n        mov     d, m    ; d <- high of p1\n        xchg            ; hl <- p1\n        dad     b       ; hl <- p1 + p2\n        pop     d       ; pop return addr.\n        push    h       ; stack <- p1 + p2\n        push    d       ; stack <- return addr.\n        ret             ; return\n        end",
+            "reason": "Each argument description is a separate comment row. The addtwo label precedes individually annotated instructions."
+          }
         ]
       },
       "pli-code-1": {
