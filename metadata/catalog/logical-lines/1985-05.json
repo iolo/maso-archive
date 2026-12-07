@@ -1586,13 +1586,27 @@
         "items": [
           "initial"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "(000) LDA #$00\n(001) STA L5+1\n(002) LDA #$80\n(003) STX L5+2\n(004) LDA #$EE\n(005) STA $0000\n(006) INC L5+1\n(007) BNE L5\n(008) INC L5+2\n(009) LDA L5+2\n(010) CMP #$90\n(011) BNE L4\n(012) RTS",
+            "reason": "Each source entry starts with its own parenthesized editor line number."
+          }
+        ]
       },
       "con": {
         "items": [
           "con"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "(013) CON3\n(003) STA L5+2",
+            "reason": "CON3 at prompt 013 selects line 003, whose replacement instruction follows at its own prompt."
+          }
+        ]
       },
       "edited-a-commands": {
         "items": [
@@ -1624,7 +1638,14 @@
         "items": [
           "mov-input"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "(004) MOV\n<SRT ADDR> $7000\n<SRT LINE> 0\n<END LINE> 12",
+            "reason": "The numbered editor command precedes distinct angle-bracketed input prompts, each naming its own parameter."
+          }
+        ]
       },
       "assembled-a": {
         "items": [
@@ -1643,31 +1664,66 @@
         "items": [
           "ger-input"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "(000) GER\n\n<SRT LINE>\n<SRT ADDR> $B1\n<END ADDR> $C8",
+            "reason": "The numbered editor command precedes distinct angle-bracketed input prompts, each naming its own parameter."
+          }
+        ]
       },
       "decoded-a": {
         "items": [
           "decoded-a"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "(000) INC $B8\n(001) BNE 02\n(002) INC $B9\n(003) LDA $6100\n(004) CMP #$3A\n(005) BCS 0A\n(006) CMP #$20\n(007) BEQ EF\n(008) SEC\n(009) SBC #$30\n(010) SEC\n(011) SBC #$D0\n(012) RTS",
+            "reason": "Each source entry starts with its own parenthesized editor line number."
+          }
+        ]
       },
       "before": {
         "items": [
           "before"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "(000) LDA $8016\n(001) STA $8017\n(002) JSR $800D\n(003) STA $8018\n(004) RTS\n(005) LDA $8017\n(006) ROR\n(007) RTS",
+            "reason": "Each source entry starts with its own parenthesized editor line number."
+          }
+        ]
       },
       "chn-a": {
         "items": [
           "chn-a"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "(008) CHN\n<ROC FROM> $8000\n<ROC TO>   $8020\n<CHN QUNT> $1000",
+            "reason": "The numbered editor command precedes distinct angle-bracketed input prompts, each naming its own parameter."
+          }
+        ]
       },
       "after": {
         "items": [
           "after"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "(000) LDA $9016\n(001) STA $9017\n(002) JSR $900D\n(003) STA $9018\n(004) RTS\n(005) LDA $9017\n(006) ROR\n(007) RTS",
+            "reason": "Each source entry starts with its own parenthesized editor line number."
+          }
+        ]
       },
       "chn-b-commands": {
         "items": [
@@ -1693,19 +1749,40 @@
         "items": [
           "print-program"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "(000) DEF COUT,FDF0\n(001) JMP L4\n(002) DTA I LIKE \n(003) DTA COMPUTER.\n(004) LDY #$00\n(005) LDA L2,Y\n(006) JSR /COUT\n(007) CMP I3,12\n(008) BEQ L11\n(009) INY\n(010) BNE L5\n(011) RTS",
+            "reason": "Each source entry starts with its own parenthesized editor line number. The message spans two distinct numbered DTA directives."
+          }
+        ]
       },
       "print-obj-a": {
         "items": [
           "print-obj-a"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "8000- 4C 13 80  JMP $8013\n8003- C9 A0 CC C9 CB\n8008- C5 A0 C3 CF CD D0 D5 D4\n8010- C5 D2 AE\n\n8013- A0 00     LDY #$00\n8015- B9 03 80  LDA $8003,Y\n8018- 20 F0 FD  JSR $FDF0\n801B- C9 AE     CMP #$AE\n801D- F0 03     BEQ $8022\n801F- C8        INY\n8020- D0 F3     BNE $8015\n8022- 60        RTS",
+            "reason": "The three data rows at 8003, 8008 and 8010 advance by their byte counts. A blank separates the data from the addressed instructions beginning at 8013."
+          }
+        ]
       },
       "tones-a": {
         "items": [
           "tones-a"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "(000) JSR /BELL1\n(001) JSR /BELL2\n(002) JMP L0\n(003) DEF SPEAK,C030\n\n(010) FEF BELL1\n(011) LDA #$80\n(012) LDY #$30\n(013) DEY\n(014) BNE L13\n(015) INC /SPEAK\n(016) SEC\n(017) BNE L12\n(018) RTS\n(020) FEF BELL2\n(021) LDA #$B0\n(022) LDY #$26\n(023) DEY\n(024) BNE L23\n(025) INC /SPEAK\n(026) SEC\n(027) SBC #$01\n(028) BNE L22\n(029) RTS",
+            "reason": "Each source entry starts with its own parenthesized editor line number. A blank separates the initial code from a numbered subroutine."
+          }
+        ]
       },
       "tone-object": {
         "items": [
@@ -1724,7 +1801,14 @@
         "items": [
           "sweep-a"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "(000) LDX #$00\n(001) STX L10+1\n(002) JSR /BELL1\n(003) DEX\n(004) BNE L1\n(005) RTS\n\n(009) FEF BELL1\n(010) LDA #$00\n(011) STA L12+1\n(012) LDY #$00\n(013) DEY\n(014) BNE L13\n(015) CMP $C030\n(016) SEC\n(017) SBC #$01\n(018) BNE L11\n(019) RTS",
+            "reason": "Each source entry starts with its own parenthesized editor line number. A blank separates the initial code from a numbered subroutine."
+          }
+        ]
       },
       "sweep-object": {
         "items": [

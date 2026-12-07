@@ -6740,3 +6740,9 @@ report rows. The trace at PC=804B lacks a step numeral but contains
 a full register snapshot. The repeated 3FE7 address belongs first to
 an empty comment and then to a CP instruction. All 29 April reader
 article projections matched.
+
+May 1985 article 0034, twelve editor and object-code examples. Keep
+the numbered entries and individual parameter prompts. The message
+in print-program spans two numbered DTA directives. Its assembled
+data occupies three separately addressed rows before code resumes
+at 8013. All May reader article projections matched.
