@@ -345,6 +345,554 @@
           }
         ]
       }
+    },
+    "0025": {
+      "inline1": {
+        "blocks": [
+          "inline1"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "inline2": {
+        "blocks": [
+          "inline2"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "inline3": {
+        "blocks": [
+          "inline3"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "ex01-code": {
+        "blocks": [
+          "ex01-code"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "20 PRINT CHR$ (27); CHR$ (68); CHR$ (\n5);",
+            "replacement": "20 PRINT CHR$ (27); CHR$ (68); CHR$ (5);"
+          },
+          {
+            "match": "30 PRINT CHR$ (10); CHR$ (21); CHR$ (\n0);\"ABC\";",
+            "replacement": "30 PRINT CHR$ (10); CHR$ (21); CHR$ (0);\"ABC\";"
+          },
+          {
+            "match": "40 PRINT CHR$ (137);\"DEF\"; CHR$ (137)\n;\"GHI\";",
+            "replacement": "40 PRINT CHR$ (137);\"DEF\"; CHR$ (137);\"GHI\";"
+          }
+        ]
+      },
+      "ex02-code": {
+        "blocks": [
+          "ex02-code"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "30 PRINT CHR$ (10); CHR$ (0);\"ABC\"; CHR$\n(137);",
+            "replacement": "30 PRINT CHR$ (10); CHR$ (0);\"ABC\"; CHR$ (137);"
+          },
+          {
+            "match": "40 PRINT \"DEF\"; CHR$ (137);\"GHI\"; CHR$\n(137);\"JKL\"",
+            "replacement": "40 PRINT \"DEF\"; CHR$ (137);\"GHI\"; CHR$ (137);\"JKL\""
+          }
+        ]
+      },
+      "ex03-code": {
+        "blocks": [
+          "ex03-code"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "20 PRINT CHR$ (27);\"D\"; CHR$ (5); CHR$\n(10);",
+            "replacement": "20 PRINT CHR$ (27);\"D\"; CHR$ (5); CHR$ (10);"
+          },
+          {
+            "match": "30 PRINT CHR$ (21); CHR$ (0);\"ABCDEF\"\n;",
+            "replacement": "30 PRINT CHR$ (21); CHR$ (0);\"ABCDEF\";"
+          },
+          {
+            "match": "40 PRINT CHR$ (137);\"GHI\"; CHR$ (137)\n;\"JKL\"",
+            "replacement": "40 PRINT CHR$ (137);\"GHI\"; CHR$ (137);\"JKL\""
+          }
+        ]
+      },
+      "ex04-code": {
+        "blocks": [
+          "ex04-code"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "20 PRINT CHR$ (27);\"D\"; CHR$ (5); CHR$\n(10);",
+            "replacement": "20 PRINT CHR$ (27);\"D\"; CHR$ (5); CHR$ (10);"
+          },
+          {
+            "match": "30 PRINT CHR$ (21); CHR$ (0);\"ABCD\"; CHR$\n(137);",
+            "replacement": "30 PRINT CHR$ (21); CHR$ (0);\"ABCD\"; CHR$ (137);"
+          },
+          {
+            "match": "40 PRINT CHR$ (160); CHR$ (137);\"EFGH\n\"",
+            "replacement": "40 PRINT CHR$ (160); CHR$ (137);\"EFGH\""
+          }
+        ]
+      },
+      "ex05-code": {
+        "blocks": [
+          "ex05-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "ex06-code": {
+        "blocks": [
+          "ex06-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "ex07-code": {
+        "blocks": [
+          "ex07-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "ex08-code": {
+        "blocks": [
+          "ex08-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "ex09-code": {
+        "blocks": [
+          "ex09-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "ex10-code": {
+        "blocks": [
+          "ex10-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "ex11-code": {
+        "blocks": [
+          "ex11-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "ex12-code": {
+        "blocks": [
+          "ex12-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "ex13-code": {
+        "blocks": [
+          "ex13-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "ex14-code": {
+        "blocks": [
+          "ex14-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "ex15-code": {
+        "blocks": [
+          "ex15-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "ex16-code-a": {
+        "blocks": [
+          "ex16-code-a"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "ex16-code-b": {
+        "blocks": [
+          "ex16-code-b"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "ex17-code": {
+        "blocks": [
+          "ex17-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "ex18-code": {
+        "blocks": [
+          "ex18-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "ex19-code": {
+        "blocks": [
+          "ex19-code"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "50 PRINT CHR$ (27);\"S\"; CHR$ (0); CHR$\n(15);",
+            "replacement": "50 PRINT CHR$ (27);\"S\"; CHR$ (0); CHR$ (15);"
+          },
+          {
+            "match": "110 PRINT CHR$ (27);\"S\"; CHR$ (0); CHR$\n(15);",
+            "replacement": "110 PRINT CHR$ (27);\"S\"; CHR$ (0); CHR$ (15);"
+          }
+        ]
+      },
+      "ex20-code": {
+        "blocks": [
+          "ex20-code"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "20 PRINT CHR$ (27);\"W\"; CHR$ (1);\"For\nyour printer\"",
+            "replacement": "20 PRINT CHR$ (27);\"W\"; CHR$ (1);\"For your printer\""
+          },
+          {
+            "match": "30 PRINT CHR$ (27);\"W\"; CHR$ (0);\"For\nyour printer\"",
+            "replacement": "30 PRINT CHR$ (27);\"W\"; CHR$ (0);\"For your printer\""
+          },
+          {
+            "match": "40 PRINT CHR$ (27);\"W\"; CHR$ (1);\"EPS\nON\"",
+            "replacement": "40 PRINT CHR$ (27);\"W\"; CHR$ (1);\"EPSON\""
+          },
+          {
+            "match": "70 PRINT CHR$ (27);\"W\"; CHR$ (0);\"EPS\nON\"",
+            "replacement": "70 PRINT CHR$ (27);\"W\"; CHR$ (0);\"EPSON\""
+          }
+        ]
+      },
+      "ex21-code": {
+        "blocks": [
+          "ex21-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "ex22-code": {
+        "blocks": [
+          "ex22-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "ex23-code": {
+        "blocks": [
+          "ex23-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "ex24-code": {
+        "blocks": [
+          "ex24-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "soft48-command1": {
+        "blocks": [
+          "soft48-command1"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "soft48-command2": {
+        "blocks": [
+          "soft48-command2"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "soft48-command3": {
+        "blocks": [
+          "soft48-command3"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0031": {
+      "dump-a": {
+        "blocks": [
+          "dump-a"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "patch-a": {
+        "blocks": [
+          "patch-a"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "dump-b": {
+        "blocks": [
+          "dump-b"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "patch-b": {
+        "blocks": [
+          "patch-b"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "symbol-dump": {
+        "blocks": [
+          "symbol-dump"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0032": {
+      "listing1-basic": {
+        "blocks": [
+          "listing1-basic"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "listing2-assembly": {
+        "blocks": [
+          "listing2-assembly"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "listing3": {
+        "blocks": [
+          "listing3-left",
+          "listing3-right"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "listing3-tail": {
+        "blocks": [
+          "listing3-tail"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0033": {
+      "listing1": {
+        "blocks": [
+          "listing1"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "listing2": {
+        "blocks": [
+          "listing2"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "listing3": {
+        "blocks": [
+          "listing3"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "listing4": {
+        "blocks": [
+          "listing4"
+        ],
+        "format": "bas",
+        "joins": []
+      }
+    },
+    "0034": {
+      "6502": {
+        "blocks": [
+          "6502-left",
+          "6502-right",
+          "6502-tail"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "801B:\tA2 03\t42\tLDX #3 ;ARRAY S\nIZE - 1",
+            "replacement": "801B:\tA2 03\t42\tLDX #3 ;ARRAY SIZE - 1"
+          },
+          {
+            "match": "8029:\tF6 10\t50\tLOOP2 INC ARRAY,X ;ADD 1 T\nO ARRAY",
+            "replacement": "8029:\tF6 10\t50\tLOOP2 INC ARRAY,X ;ADD 1 TO ARRAY"
+          }
+        ]
+      },
+      "z80": {
+        "blocks": [
+          "z80-left",
+          "z80-tail"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0035": {
+      "example1": {
+        "blocks": [
+          "example1"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "example2": {
+        "blocks": [
+          "example2"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "example3": {
+        "blocks": [
+          "example3"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "example4": {
+        "blocks": [
+          "example4"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "example5": {
+        "blocks": [
+          "example5"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "listing1": {
+        "blocks": [
+          "listing1-a",
+          "listing1-b"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "listing2": {
+        "blocks": [
+          "listing2-a",
+          "listing2-b"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "510 LOCATE 10 * F(G) - N / 2 - 3, 10 - P(F(G),\n0)",
+            "replacement": "510 LOCATE 10 * F(G) - N / 2 - 3, 10 - P(F(G),0)"
+          },
+          {
+            "match": "580 LOCATE 10 * T(G) - N / 2 - 3, 10 - P(T(G),\n0)",
+            "replacement": "580 LOCATE 10 * T(G) - N / 2 - 3, 10 - P(T(G),0)"
+          }
+        ]
+      }
+    },
+    "0037": {
+      "write-example": {
+        "blocks": [
+          "write-example"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "LDA $C081 : 2번 선택으로 쓰기 가능상태(정보를 기록\n하는 프로그램)",
+            "replacement": "LDA $C081 : 2번 선택으로 쓰기 가능상태(정보를 기록하는 프로그램)"
+          },
+          {
+            "match": "LDA $C082 : 램의 쓰기를 금지시키고 롬의 읽기상태를\n선택",
+            "replacement": "LDA $C082 : 램의 쓰기를 금지시키고 롬의 읽기상태를 선택"
+          }
+        ]
+      },
+      "read-example": {
+        "blocks": [
+          "read-example"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "LAD $C080 : 램 카드의 읽기 상태 선택(정보 읽어들이\n기)",
+            "replacement": "LAD $C080 : 램 카드의 읽기 상태 선택(정보 읽어들이기)"
+          }
+        ]
+      },
+      "monitor-commands": {
+        "blocks": [
+          "monitor-commands"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0038": {
+      "list1-code": {
+        "blocks": [
+          "list1-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "list2-code": {
+        "blocks": [
+          "list2-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "list3-code": {
+        "blocks": [
+          "list3-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "list4-code": {
+        "blocks": [
+          "list4-code"
+        ],
+        "format": "txt",
+        "joins": []
+      }
     }
   }
 }
