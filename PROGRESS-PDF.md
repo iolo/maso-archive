@@ -7671,3 +7671,9 @@ second append_obj argument and the separate return controlled by the
 con_pop test retain their breaks. Checked all 129 September exports:
 104 multiline entries have recorded boundary decisions, and 25 are
 single-line entries. All matched the previous reader byte for byte.
+
+December 1992 articles 0034 and 0036, five Clipper input examples on
+pages 413 and 415–416. Recorded Keep for 138 boundaries. In PUTDATA
+the consecutive parameter comments carry separate comment delimiters.
+In EASYPUT the three aligned comments accompany three different commands.
+All 237 December reader exports matched the preceding build byte for byte.

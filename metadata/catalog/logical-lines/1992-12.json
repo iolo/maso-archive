@@ -2151,7 +2151,14 @@
           "p413-code1"
         ],
         "format": "prg",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "@15, 15 GET m변수 1\nSET KEY 28 TO 프로시져 1\nREAD\nSET KEY 28 TO",
+            "reason": "The GET, key binding, READ and key reset are four separate commands."
+          }
+        ]
       },
       "p413-code2": {
         "blocks": [
@@ -2166,6 +2173,13 @@
           {
             "match": "    mtable[i]:=SPACE(2)+코드 화일\n              →code+SPACE(3)+코드 화일→내용",
             "replacement": "    mtable[i]:=SPACE(2)+코드 화일→code+SPACE(3)+코드 화일→내용"
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "FOR i=1 TO 코드 수\n    GO i\n    mtable[i]:=SPACE(2)+코드 화일→code+SPACE(3)+코드 화일→내용\nNEXT\n:\n:\nmnum=ACHOICE(1, 1, 15, 15, mtable)\nIF mnum ! = 0   & & 리턴키로 선택\n    m변수 1=SUBSTR(mtable[mnum], 3, 2)\nENDIF\nKEYBOARD CHR(13)",
+            "reason": "The array-building loop precedes the omission marks, selection call, conditional assignment and keyboard command."
           }
         ]
       }
@@ -2185,21 +2199,42 @@
           "p415-listing1-code"
         ],
         "format": "prg",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "**\n* EASYPUT.PRG                      *\n* ACHOICE()함수를 이용한 자료입력 *\n**\nDECLARE FD1[5]\nFD1[1] = \"사과\":FD1[2] = \"포도\":FD1[3] = \"수박\"\nFD1[4] = \"자두\":FD1[5] = \"배\"\n\nDECLARE FD2[4]\nFD2[1] = \"옥수수\":FD2[2] = \"밤\"\nFD2[3] = \"고구마\":FD2[4] = \"감자\"\n\nDECLARE FD3[3]\nFD3[1] = \"소\":FD3[2] = \"돼지\":FD3[3] = \"멍멍이\"\n\nCLEAR SCREEN\nUSE FOOD\n\nDO WHILE .T.\n    APPEND BLANK\n    @ 10, 10 SAY \"먹은것1 : \"+SPACE(10)\n    @ 12, 10 SAY \"먹는것2 : \"+SPACE(10)\n    @ 14, 10 SAY \"먹을것3 : \"+SPACE(10)\n\n    EAT1 = PUTDATA(10,20,FD1,1)   // 좌표는 10,20\n    IF EAT1=\"_ESC_\"             // 사용할 배열은 FD1\n        EXIT                   // 반전막대가 위치할 배열번호는 1\n    ENDIF\n    REPL FOOD1 WITH EAT1\n\n    EAT2 = PUTDATA(12,20,FD2,2)\n    IF EAT2=\"_ESC_\"\n        EXIT\n    ENDIF\n    REPL FOOD2 WITH EAT2\n\n    EAT3 = PUTDATA(14,20,FD3,3)\n    IF EAT3=\"_ESC_\"\n        EXIT\n    ENDIF\n    REPL FOOD3 WITH EAT3\nENDDO\n\nRETURN",
+            "reason": "Separate rows initialize each array and process three choices. Each of the aligned explanatory comments is attached to a distinct command."
+          }
+        ]
       },
       "p415-listing2-code": {
         "blocks": [
           "p415-listing2-code"
         ],
         "format": "prg",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "**\nfunction PUTDATA\n**\nPARA X,Y,USEARRAY,WH   // X,Y 자료가 입력되는 화면 좌표\n                      // USEARRARY 사용할 배열명\n                      // WH 반전막대가 위치할 곳\n\nZ1 = LEN(USEARRAY)     // 제일 긴 배열 요소의 길이를 찾아냄\nZ = LEN(USEARRAY[1])\nFOR I = 2 TO Z1\n    Z2 = LEN(USEARRAY[I])\n    IF Z < Z2\n        Z = Z2\n    ELSE\n        Z = Z\n    ENDIF\nNEXT\nA= X+1 : B= Y-2\nC= X+5 : D= Y+Z+1\n\n SAVE SCREEN TO SCR_IN\n @ A,B-1 CLEAR TO C,D\n JBOX(A,B,C,D)\n SELLE = ACHOICE(A+1,B+2,C-1,D-2,USEARRAY,.T.,\"\",WH)\n IF LASTKEY()=27\n    REST SCREEN FROM SCR_IN\n    sdata2 = SPACE(z+1)\n    @ X,Y GET SDATA2   // Esc키를 누른 경우\n                      // 직접 자료를 입력받는다.\n    READ\n    IF LASTKEY()=27    // Esc키를 한 번 더 누르면\n       SDATA2=\"_ESC_\"  // \"_ESC_\"를 리턴\n    ENDIF\n    SDATA = ALLTRIM(SDATA2)\n    RETURN (SDATA)\n\n ELSE\n    REST SCREEN FROM SCR_IN\n    SDATA = USEARRAY[SELLE]\n    SET COLOR TO /W\n    @ X,Y SAY SDATA\n    SET COLOR TO\n    RETURN (SDATA)\n ENDIF\n RETURN",
+            "reason": "The parameter annotations and the Esc description have separate // prefixes. Each return belongs to its own branch."
+          }
+        ]
       },
       "p416-listing3-code": {
         "blocks": [
           "p416-listing3-code"
         ],
         "format": "prg",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "**\n function JBOX\n**\n PARA ROW1, COL1, ROW2, COL2\n UL = CHR(212)+CHR(201)\n UR = CHR(212)+CHR(187)\n LR = CHR(212)+CHR(188)\n LL = CHR(212)+CHR(200)\n HO = CHR(212)+CHR(205)\n VE = CHR(212)+CHR(186)\n Row = Row2-Row1-1\n Col = INT((Col2-Col1)/2)-1\n If Row1=Row2\n    LR = HO\n    LL = HO\n ENDIF\n @ ROW1, COL1 CLEAR TO ROW2, COL2\n set color to\n @ ROW1, COL1 SAY UL\n @ ROW2, COL1 SAY LL\n @ ROW1, COL1+2 SAY REPLICATE(HO,COL)\n @ ROW2, COL1+2 SAY REPLICATE(HO,COL)\n IF Mod(col2-col1,2)=0\n   @ ROW1,COL2 SAY UR\n   @ ROW2,COL2 SAY LR\n   FOR XC=1 TO ROW\n     @ ROW1+XC, COL1 SAY VE\n     @ ROW1+XC, COL2 SAY VE\n   NEXT\n ELSE\n   @ ROW1,COL2-1 SAY UR\n   @ ROW2,COL2-1 SAY LR\n   FOR XC=1 TO ROW\n     @ ROW1+XC,COL1 SAY VE\n     @ ROW1+XC,COL2-1 SAY VE\n   NEXT\n ENDIF\n set color to\n RETURN 0",
+            "reason": "The coordinate commands draw distinct box edges; both parity branches have their own loops for the vertical sides."
+          }
+        ]
       }
     },
     "0037": {
