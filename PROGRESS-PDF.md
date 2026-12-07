@@ -10141,3 +10141,9 @@ between 1030 and 1040 crosses a printed source number and stays split.
 The second listing has 188 strictly increasing statement numbers and
 twelve blank rows between statements. Verified both decisions with a
 byte-for-byte comparison of the November reader exports.
+
+October 1985 articles 0010–0013, 0020 and 0035. Reviewed seven BASIC
+listings after applying their archived joins. In article 0013 several
+REM section headings precede pairs of blank rows. Article 0020 starts
+with four separately numbered line-zero comments. The October reader
+export matched the preceding build byte for byte.

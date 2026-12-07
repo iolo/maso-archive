@@ -1599,7 +1599,8 @@
             "match": "720 IF ER = 8 THEN ER$ = \"I/O ERROR\": POKE 4362\n    4,1",
             "replacement": "720 IF ER = 8 THEN ER$ = \"I/O ERROR\": POKE 43624,1"
           }
-        ]
+        ],
+        "boundary_review": "Keep the 77 numbered rows from 10 through 780 after applying the recorded joins. The 1 blank row separates numbered statements."
       }
     },
     "0011": {
@@ -1661,7 +1662,8 @@
             "match": "340 DATA 32,12,253,201,133,240,3,76,60,174,76,\n    127,179,0,201,160,16,2,41,31,76,237,253,0",
             "replacement": "340 DATA 32,12,253,201,133,240,3,76,60,174,76,127,179,0,201,160,16,2,41,31,76,237,253,0"
           }
-        ]
+        ],
+        "boundary_review": "Keep the 22 numbered rows from 5 through 340 after applying the recorded joins. The 1 blank row separates numbered statements."
       },
       "auto": {
         "blocks": [
@@ -1765,7 +1767,8 @@
             "match": "340 DATA 32,12,253,201,133,240,3,76,60,174,76,127,179,0,201,160,16,2,41,31,76,237,253,0,16\n    6,224,16,16,6,32,2,167,32,12,253,96,0",
             "replacement": "340 DATA 32,12,253,201,133,240,3,76,60,174,76,127,179,0,201,160,16,2,41,31,76,237,253,0,166,224,16,16,6,32,2,167,32,12,253,96,0"
           }
-        ]
+        ],
+        "boundary_review": "Keep the 34 numbered rows from 10 through 340 after applying the recorded joins. The 1 blank row separates numbered statements."
       },
       "list3-code": {
         "blocks": [
@@ -1929,7 +1932,8 @@
             "match": "1840 DATA 1,FF,17,11,0,18,ED,78,2F,ED,79,B,1B,7A,B\n3,20,F5,C9",
             "replacement": "1840 DATA 1,FF,17,11,0,18,ED,78,2F,ED,79,B,1B,7A,B3,20,F5,C9"
           }
-        ]
+        ],
+        "boundary_review": "Keep the 184 numbered rows from 10 through 1840 after applying the recorded joins. The 6 blank rows separate numbered statements."
       }
     },
     "0013": {
@@ -2103,7 +2107,8 @@
             "match": "670 IF A > 15 OR A < 0 THEN PRINT CHR$ (7);: POKE\n    36,( PEEK (36) - 1): GOTO 630",
             "replacement": "670 IF A > 15 OR A < 0 THEN PRINT CHR$ (7);: POKE 36,( PEEK (36) - 1): GOTO 630"
           }
-        ]
+        ],
+        "boundary_review": "Keep the 56 numbered rows from 100 through 690 after applying the recorded joins. The 13 blank rows separate numbered statements. Several pairs of blank rows follow REM section headings."
       }
     },
     "0014": {
@@ -4031,7 +4036,8 @@
             "match": "3460 LOCATE0,15:FORI=&H74TO&H7FSTEP2:PRINTCHR$(I);CHR$(I+1);\"⟦blank string; width unverified⟧\";:NEXT:FORI=&HC0TO&HC7STEP2:PRINTCHR$\n(I);CHR$(I+1);\"⟦blank string; width unverified⟧\";:NEXT",
             "replacement": "3460 LOCATE0,15:FORI=&H74TO&H7FSTEP2:PRINTCHR$(I);CHR$(I+1);\"⟦blank string; width unverified⟧\";:NEXT:FORI=&HC0TO&HC7STEP2:PRINTCHR$(I);CHR$(I+1);\"⟦blank string; width unverified⟧\";:NEXT"
           }
-        ]
+        ],
+        "boundary_review": "Keep the 351 numbered rows from 0 through 3470 after applying the recorded joins. The opening four rows each carry their own printed 0 and comment marker."
       }
     },
     "0023": {
@@ -4261,7 +4267,8 @@
             "match": "1270 IF POINT ( X1, Y1 ) = V THEN IF S = 0 THEN 1\n300 ELSE GOSUB 1380",
             "replacement": "1270 IF POINT ( X1, Y1 ) = V THEN IF S = 0 THEN 1300 ELSE GOSUB 1380"
           }
-        ]
+        ],
+        "boundary_review": "Keep the 214 numbered rows from 100 through 2230 after applying the recorded joins."
       }
     },
     "0037": {
