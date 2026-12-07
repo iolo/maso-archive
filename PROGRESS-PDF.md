@@ -8987,3 +8987,8 @@ Apple versions both insert a READ statement at 85 between 80 and 90.
 Keep all 363 boundaries between statements. The five existing panel
 joins remove blank separators while preserving the newline between
 numbered statements. All 78 December reader entries matched.
+
+December 1987 articles 0001, 0021, 0022, 0024, 0027 and 0028.
+Checked the consecutive printed row numbers in 16 restored listings and
+recorded 2,586 Keep decisions. Numbered blank rows retain their place in
+the sequence. All 78 rebuilt reader entries matched the previous projection.

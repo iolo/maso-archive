@@ -44,7 +44,8 @@
         "scan_assembly_columns": {
           "prefix": " *(?P<ordinal>\\d+):(?: |$)",
           "first": 1,
-          "rows": 174
+          "rows": 174,
+          "boundary_review": "Keep all 173 breaks between printed source rows 1 through 174."
         }
       }
     },
@@ -709,7 +710,8 @@
         "scan_assembly_columns": {
           "prefix": " *(?P<ordinal>\\d+):(?: |$)",
           "first": 1,
-          "rows": 46
+          "rows": 46,
+          "boundary_review": "Keep all 45 breaks between printed source rows 1 through 46."
         }
       },
       "DEMO2": {
@@ -723,7 +725,8 @@
         "scan_assembly_columns": {
           "prefix": " *(?P<ordinal>\\d+):(?: |$)",
           "first": 1,
-          "rows": 54
+          "rows": 54,
+          "boundary_review": "Keep all 53 breaks between printed source rows 1 through 54."
         },
         "boundaries": [
           {
@@ -744,7 +747,8 @@
         "scan_assembly_columns": {
           "prefix": " *(?P<ordinal>\\d+):(?: |$)",
           "first": 1,
-          "rows": 50
+          "rows": 50,
+          "boundary_review": "Keep all 49 breaks between printed source rows 1 through 50."
         },
         "boundaries": [
           {
@@ -765,7 +769,8 @@
         "scan_assembly_columns": {
           "prefix": " *(?P<ordinal>\\d+):(?: |$)",
           "first": 1,
-          "rows": 37
+          "rows": 37,
+          "boundary_review": "Keep all 36 breaks between printed source rows 1 through 37."
         },
         "boundaries": [
           {
@@ -828,7 +833,8 @@
         "scan_assembly_columns": {
           "prefix": " *(?P<ordinal>\\d+)(?: |$)",
           "first": 1,
-          "rows": 150
+          "rows": 150,
+          "boundary_review": "Keep all 149 breaks between printed source rows 1 through 150."
         },
         "boundaries": [
           {
@@ -915,7 +921,8 @@
         "scan_assembly_columns": {
           "prefix": "(?P<ordinal>\\d+)(?: |$)",
           "first": 1,
-          "rows": 299
+          "rows": 299,
+          "boundary_review": "Keep all 298 breaks between printed source rows 1 through 299."
         }
       }
     },
@@ -1048,7 +1055,8 @@
           "prefix": " *(?P<ordinal>\\d+):(?: |$)",
           "first": 1,
           "rows": 319,
-          "skip_blank_rows": true
+          "skip_blank_rows": true,
+          "boundary_review": "Keep all 318 breaks between printed source rows 1 through 319. Unnumbered blank separators are excluded, while numbered blank rows are retained."
         },
         "item_slices": {
           "p212-02": [
@@ -1146,7 +1154,8 @@
           "prefix": " *(?P<ordinal>\\d+):(?: |$)",
           "first": 1,
           "rows": 136,
-          "skip_blank_rows": true
+          "skip_blank_rows": true,
+          "boundary_review": "Keep all 135 breaks between printed source rows 1 through 136. Unnumbered blank separators are excluded, while numbered blank rows are retained."
         },
         "boundaries": [
           {
@@ -1169,7 +1178,8 @@
           "prefix": " *(?P<ordinal>\\d+):(?: |$)",
           "first": 1,
           "rows": 111,
-          "skip_blank_rows": true
+          "skip_blank_rows": true,
+          "boundary_review": "Keep all 110 breaks between printed source rows 1 through 111. Unnumbered blank separators are excluded, while numbered blank rows are retained."
         },
         "item_slices": {
           "p220-02": [
@@ -1209,7 +1219,8 @@
           "prefix": " *(?P<ordinal>\\d+):(?: |$)",
           "first": 1,
           "rows": 75,
-          "skip_blank_rows": true
+          "skip_blank_rows": true,
+          "boundary_review": "Keep all 74 breaks between printed source rows 1 through 75. Unnumbered blank separators are excluded, while numbered blank rows are retained."
         },
         "boundaries": [
           {
@@ -1242,7 +1253,8 @@
           "prefix": " *(?P<ordinal>\\d+):(?: |$)",
           "first": 1,
           "rows": 96,
-          "skip_blank_rows": true
+          "skip_blank_rows": true,
+          "boundary_review": "Keep all 95 breaks between printed source rows 1 through 96. Unnumbered blank separators are excluded, while numbered blank rows are retained."
         },
         "boundaries": [
           {
@@ -1276,7 +1288,8 @@
           "prefix": " *(?P<ordinal>\\d+):(?: |$)",
           "first": 1,
           "rows": 131,
-          "skip_blank_rows": true
+          "skip_blank_rows": true,
+          "boundary_review": "Keep all 130 breaks between printed source rows 1 through 131. Unnumbered blank separators are excluded, while numbered blank rows are retained."
         },
         "boundaries": [
           {
@@ -1310,7 +1323,8 @@
           "prefix": " *(?P<ordinal>\\d+):(?: |$)",
           "first": 1,
           "rows": 127,
-          "skip_blank_rows": true
+          "skip_blank_rows": true,
+          "boundary_review": "Keep all 126 breaks between printed source rows 1 through 127. Unnumbered blank separators are excluded, while numbered blank rows are retained."
         },
         "boundaries": [
           {
@@ -1348,7 +1362,8 @@
           "prefix": " *(?P<ordinal>\\d+):(?: |$)",
           "first": 1,
           "rows": 354,
-          "skip_blank_rows": true
+          "skip_blank_rows": true,
+          "boundary_review": "Keep all 353 breaks between printed source rows 1 through 354. Unnumbered blank separators are excluded, while numbered blank rows are retained."
         },
         "boundaries": [
           {
@@ -1383,7 +1398,8 @@
           "prefix": " *(?P<ordinal>\\d+):(?: |$)",
           "first": 1,
           "rows": 443,
-          "skip_blank_rows": true
+          "skip_blank_rows": true,
+          "boundary_review": "Keep all 442 breaks between printed source rows 1 through 443. Unnumbered blank separators are excluded, while numbered blank rows are retained."
         },
         "boundaries": [
           {
