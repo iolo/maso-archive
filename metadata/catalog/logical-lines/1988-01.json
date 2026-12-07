@@ -1,6 +1,504 @@
 {
   "volume": "1988-01",
   "articles": {
+    "0002": {
+      "a-figure1-code": {
+        "blocks": [
+          "a-figure1-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-figure2-code": {
+        "blocks": [
+          "a-figure2-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-figure3-code": {
+        "blocks": [
+          "a-figure3-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-figure4-code": {
+        "blocks": [
+          "a-figure4-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-figure5-code": {
+        "blocks": [
+          "a-figure5-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-figure6-code": {
+        "blocks": [
+          "a-figure6-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-figure7-code": {
+        "blocks": [
+          "a-figure7-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "list1": {
+        "blocks": [
+          "a-list1-left",
+          "a-list1-right",
+          "b-list1-184-left",
+          "b-list1-184-right",
+          "b-list1-185-left",
+          "b-list1-185-right",
+          "b-list1-186-left",
+          "b-list1-186-right",
+          "b-list1-187-left",
+          "b-list1-187-right",
+          "b-list1-188-left",
+          "b-list1-188-right",
+          "b-list1-189-left",
+          "b-list1-189-right",
+          "c-list1-190-left",
+          "c-list1-190-right",
+          "c-list1-191-left",
+          "c-list1-191-right",
+          "c-list1-192-left",
+          "c-list1-192-right",
+          "c-list1-193-left",
+          "c-list1-193-right",
+          "c-list1-194-left",
+          "c-list1-194-right",
+          "c-list1-195-left",
+          "c-list1-195-right",
+          "d-list1-196-left",
+          "d-list1-196-right",
+          "d-list1-197-left",
+          "d-list1-197-right",
+          "d-list1-198-left",
+          "d-list1-198-right",
+          "d-list1-199-left",
+          "d-list1-199-right",
+          "d-list1-200-left",
+          "d-list1-200-right",
+          "d-list1-201-left",
+          "d-list1-201-right"
+        ],
+        "format": "asm",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "rows": 3305
+        }
+      },
+      "list2": {
+        "blocks": [
+          "e-list2-202-left",
+          "e-list2-202-middle",
+          "e-list2-202-right",
+          "e-list2-203-left",
+          "e-list2-203-middle",
+          "e-list2-203-right",
+          "e-list2-204-left",
+          "e-list2-204-middle",
+          "e-list2-204-right",
+          "e-list2-205-left",
+          "e-list2-205-middle"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "list3": {
+        "blocks": [
+          "e-list3-basic205"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "    + CHR$ (4)\"RUN MAIN MENU,S\n    5\"",
+            "replacement": "    + CHR$ (4)\"RUN MAIN MENU,S5\""
+          },
+          {
+            "match": "80  HIMEM: 7420: PRINT CHR$ (13)\n    + CHR$ (4)\"RUN MAIN MENU,S5\"",
+            "replacement": "80  HIMEM: 7420: PRINT CHR$ (13) + CHR$ (4)\"RUN MAIN MENU,S5\""
+          },
+          {
+            "match": "    ^--3^--5^--7^--9^--1^--3^--5\n    ^--7^--9^--\";",
+            "replacement": "    ^--3^--5^--7^--9^--1^--3^--5^--7^--9^--\";"
+          },
+          {
+            "match": "    : VTAB 21: NORMAL : PRINT \"1\n    ^--3^--5^--7^--9^--1^--3^--5^--7^--9^--\";",
+            "replacement": "    : VTAB 21: NORMAL : PRINT \"1^--3^--5^--7^--9^--1^--3^--5^--7^--9^--\";"
+          },
+          {
+            "match": "    22: PRINT SPC( 33);: HTAB 1\n    : VTAB 21: NORMAL : PRINT \"1^--3^--5^--7^--9^--1^--3^--5^--7^--9^--\";",
+            "replacement": "    22: PRINT SPC( 33);: HTAB 1: VTAB 21: NORMAL : PRINT \"1^--3^--5^--7^--9^--1^--3^--5^--7^--9^--\";"
+          },
+          {
+            "match": "50  TEXT : HOME : INVERSE : VTAB\n    22: PRINT SPC( 33);: HTAB 1: VTAB 21: NORMAL : PRINT \"1^--3^--5^--7^--9^--1^--3^--5^--7^--9^--\";",
+            "replacement": "50  TEXT : HOME : INVERSE : VTAB 22: PRINT SPC( 33);: HTAB 1: VTAB 21: NORMAL : PRINT \"1^--3^--5^--7^--9^--1^--3^--5^--7^--9^--\";"
+          }
+        ]
+      }
+    },
+    "0003": {
+      "a-save-printer-object": {
+        "blocks": [
+          "a-save-printer-object"
+        ],
+        "format": "txt",
+        "joins": [],
+        "omit_rows": [
+          "〈RETURN〉"
+        ]
+      },
+      "a-load-printer-basic": {
+        "blocks": [
+          "a-load-printer-basic"
+        ],
+        "format": "txt",
+        "joins": [],
+        "annotation_suffixes": [
+          "〈RETURN〉"
+        ]
+      },
+      "a-printer-basic-revisions": {
+        "blocks": [
+          "a-printer-basic-revisions"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "a-save-printer-basic": {
+        "blocks": [
+          "a-save-printer-basic"
+        ],
+        "format": "txt",
+        "joins": [],
+        "annotation_suffixes": [
+          "〈RETURN〉"
+        ]
+      },
+      "a-figure2-memory-dump": {
+        "blocks": [
+          "a-figure2-memory-dump"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-execute-editor-command": {
+        "blocks": [
+          "a-execute-editor-command"
+        ],
+        "format": "txt",
+        "joins": [],
+        "annotation_suffixes": [
+          "〈RETURN〉"
+        ]
+      },
+      "a-execute-printer-command": {
+        "blocks": [
+          "a-execute-printer-command"
+        ],
+        "format": "txt",
+        "joins": [],
+        "annotation_suffixes": [
+          "〈RETURN〉"
+        ]
+      },
+      "list1": {
+        "blocks": [
+          "a-list1-208-left",
+          "a-list1-208-middle",
+          "a-list1-208-right",
+          "a-list1-209-left",
+          "a-list1-209-middle",
+          "a-list1-209-right",
+          "a-list1-210-left",
+          "a-list1-210-middle",
+          "a-list1-210-right"
+        ],
+        "format": "asm",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "rows": 771
+        }
+      },
+      "list2": {
+        "blocks": [
+          "a-list2-211-left",
+          "a-list2-211-middle",
+          "a-list2-211-right"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "list3": {
+        "blocks": [
+          "a-list3-211-left",
+          "a-list3-211-middle",
+          "a-list3-211-right",
+          "b-list3-212-left",
+          "b-list3-212-middle",
+          "b-list3-212-right"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "list4": {
+        "blocks": [
+          "b-list4-212-left",
+          "b-list4-212-middle",
+          "b-list4-212-right",
+          "b-list4-213-left",
+          "b-list4-213-middle",
+          "b-list4-213-right"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0005": {
+      "a-p30-left-vi": {
+        "blocks": [
+          "a-p30-left-vi"
+        ],
+        "format": "txt",
+        "joins": [],
+        "annotation_suffixes": [
+          "〈RETURN〉"
+        ]
+      },
+      "a-p30-middle-cc": {
+        "blocks": [
+          "a-p30-middle-cc"
+        ],
+        "format": "txt",
+        "joins": [],
+        "annotation_suffixes": [
+          "〈RETURN〉"
+        ]
+      },
+      "a-p30-middle-aout": {
+        "blocks": [
+          "a-p30-middle-aout"
+        ],
+        "format": "txt",
+        "joins": [],
+        "annotation_suffixes": [
+          "〈RETURN〉"
+        ]
+      },
+      "a-p30-middle-run": {
+        "blocks": [
+          "a-p30-middle-run"
+        ],
+        "format": "txt",
+        "joins": [],
+        "annotation_suffixes": [
+          "〈RETURN〉"
+        ]
+      },
+      "a-p30-right-include": {
+        "blocks": [
+          "a-p30-right-include"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p31-right-include1": {
+        "blocks": [
+          "a-p31-right-include1"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p31-right-include2": {
+        "blocks": [
+          "a-p31-right-include2"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p31-right-include3": {
+        "blocks": [
+          "a-p31-right-include3"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p32-left-command": {
+        "blocks": [
+          "a-p32-left-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p32-right-include": {
+        "blocks": [
+          "a-p32-right-include"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p33-middle-env": {
+        "blocks": [
+          "a-p33-middle-env"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p33-middle-config": {
+        "blocks": [
+          "a-p33-middle-config"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p33-right-tc": {
+        "blocks": [
+          "a-p33-right-tc"
+        ],
+        "format": "txt",
+        "joins": [],
+        "annotation_suffixes": [
+          "〈RETURN〉"
+        ]
+      },
+      "a-p34-left-tcc": {
+        "blocks": [
+          "a-p34-left-tcc"
+        ],
+        "format": "txt",
+        "joins": [],
+        "annotation_suffixes": [
+          "〈RETURN〉"
+        ]
+      },
+      "a-p34-left-paths": {
+        "blocks": [
+          "a-p34-left-paths"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p34-right-commands1": {
+        "blocks": [
+          "a-p34-right-commands1"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p34-right-commands2": {
+        "blocks": [
+          "a-p34-right-commands2"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-p35-left-rule": {
+        "blocks": [
+          "b-p35-left-rule"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "display.\nobj link",
+            "replacement": "display.obj link"
+          }
+        ]
+      },
+      "b-p35-middle-rules": {
+        "blocks": [
+          "b-p35-middle-rules"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "display.\nobj link",
+            "replacement": "display.obj link"
+          }
+        ]
+      },
+      "b-p35-middle-make-template": {
+        "blocks": [
+          "b-p35-middle-make-template"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "화일\n명칭",
+            "replacement": "화일 명칭"
+          }
+        ],
+        "annotation_suffixes": [
+          "〈RETURN〉"
+        ]
+      },
+      "b-p35-middle-invoke": {
+        "blocks": [
+          "b-p35-middle-invoke"
+        ],
+        "format": "txt",
+        "joins": [],
+        "annotation_suffixes": [
+          "〈RETURN〉"
+        ]
+      },
+      "b-p36-left-bad-if": {
+        "blocks": [
+          "b-p36-left-bad-if"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p36-middle-good-if": {
+        "blocks": [
+          "b-p36-middle-good-if"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p36-middle-bad-function": {
+        "blocks": [
+          "b-p36-middle-bad-function"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p36-middle-bad-pointer": {
+        "blocks": [
+          "b-p36-middle-bad-pointer"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p36-right-array": {
+        "blocks": [
+          "b-p36-right-array"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p36-right-allocated": {
+        "blocks": [
+          "b-p36-right-allocated"
+        ],
+        "format": "c",
+        "joins": []
+      }
+    },
     "0007": {
       "p47-disassembly": {
         "blocks": [
@@ -57,6 +555,90 @@
         ],
         "format": "txt",
         "joins": []
+      }
+    },
+    "0008": {
+      "p51-print256": {
+        "blocks": [
+          "p51-print256"
+        ],
+        "format": "txt",
+        "joins": [],
+        "annotation_suffixes": [
+          {
+            "suffix": " 〈RETURN〉",
+            "count": 1
+          }
+        ]
+      },
+      "p51-print65536": {
+        "blocks": [
+          "p51-print65536"
+        ],
+        "format": "txt",
+        "joins": [],
+        "annotation_suffixes": [
+          {
+            "suffix": " 〈RETURN〉",
+            "count": 1
+          }
+        ]
+      },
+      "p53-dec-cp": {
+        "blocks": [
+          "p53-dec-cp"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "p53-cp-only": {
+        "blocks": [
+          "p53-cp-only"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "p55-three-operations": {
+        "blocks": [
+          "p55-three-operations"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p55-result-classes": {
+        "blocks": [
+          "p55-result-classes"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "blist10": {
+        "blocks": [
+          "p51-list-header",
+          "p51-list-peek",
+          "p51-list-positive",
+          "p51-list-fac",
+          "p51-list-inp",
+          "p51-list-attr",
+          "p51-list-attr-fac",
+          "p51-list-stick",
+          "p51-list-strig",
+          "p51-list-signed",
+          "p51-list-pdl",
+          "p51-list-pad-opening",
+          "p52-list-pad-continuation",
+          "p52-list-option",
+          "p52-list-mask",
+          "p52-list-len",
+          "p52-list-asc",
+          "p52-list-val",
+          "p52-list-credit"
+        ],
+        "format": "txt",
+        "joins": [],
+        "omit_rows": [
+          "A>type blist10.out"
+        ]
       }
     },
     "0009": {
@@ -177,6 +759,227 @@
           "prefix": "[0-9A-F]{2}> ",
           "rows": 155
         }
+      }
+    },
+    "0013": {
+      "a-p112-commands": {
+        "blocks": [
+          "a-p112-commands"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p113-commands": {
+        "blocks": [
+          "a-p113-commands"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p113-console": {
+        "blocks": [
+          "a-p113-console"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "install-bas": {
+        "blocks": [
+          "a-install-bas-left-01",
+          "a-install-bas-right-01"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "240    if linecheck<>linesum then print \"Error in Lin\n                               e\";280 + 10 * i",
+            "replacement": "240    if linecheck<>linesum then print \"Error in Line\";280 + 10 * i"
+          },
+          {
+            "match": "270 if checksum = 16988 then print \"Successful comple\n                                  tion !\" : end",
+            "replacement": "270 if checksum = 16988 then print \"Successful completion !\" : end"
+          }
+        ]
+      },
+      "remove-bas": {
+        "blocks": [
+          "a-remove-bas-left-01",
+          "a-remove-bas-right-01",
+          "a-remove-bas-tail-left-01",
+          "a-remove-bas-tail-right-01"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "240    if linecheck <> linesum then print \"Error in L\n                               ine\";280 + 10 * i",
+            "replacement": "240    if linecheck <> linesum then print \"Error in Line\";280 + 10 * i"
+          },
+          {
+            "match": "270 if checksum = 48807 then print \"Successful Comple\n                                  tion !\" : end",
+            "replacement": "270 if checksum = 48807 then print \"Successful Completion !\" : end"
+          }
+        ]
+      },
+      "pcmap-bas": {
+        "blocks": [
+          "a-pcmap-bas-left-01",
+          "a-pcmap-bas-right-01"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "240    IF LINECHECK <> LINESUM THEN PRINT \"Error in L\n                               ine\";280 + 10 * I",
+            "replacement": "240    IF LINECHECK <> LINESUM THEN PRINT \"Error in Line\";280 + 10 * I"
+          },
+          {
+            "match": "270 IF CHECKSUM = 41055! THEN PRINT \"Successful Compl\n                                  etion !\" : END",
+            "replacement": "270 IF CHECKSUM = 41055! THEN PRINT \"Successful Completion !\" : END"
+          }
+        ]
+      },
+      "install-asm": {
+        "blocks": [
+          "a-install-asm-opening-01",
+          "a-install-asm-continuation-01"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "remove-asm": {
+        "blocks": [
+          "a-remove-asm-opening-01",
+          "b-remove-asm-continuation-01",
+          "b-remove-asm-ending-01"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "pcmap-asm": {
+        "blocks": [
+          "b-pcmap-asm-opening-01",
+          "b-pcmap-asm-continuation1-01",
+          "b-pcmap-asm-continuation2-01",
+          "b-pcmap-asm-ending-01"
+        ],
+        "format": "asm",
+        "joins": []
+      }
+    },
+    "0014": {
+      "a-p125-debug-dump": {
+        "blocks": [
+          "a-p125-debug-dump"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p125-basic-example": {
+        "blocks": [
+          "a-p125-basic-example"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "a-p126-inkey-insertion": {
+        "blocks": [
+          "a-p126-inkey-insertion"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "magickey-asm": {
+        "blocks": [
+          "a-magickey-asm-left",
+          "a-magickey-asm-right",
+          "b-magickey-asm-middle-left",
+          "b-magickey-asm-middle-right",
+          "b-magickey-asm-ending-left",
+          "b-magickey-asm-ending-right"
+        ],
+        "format": "asm",
+        "joins": [
+          {
+            "match": "020             color       equ 70h\n                                ; revers color",
+            "replacement": "020             color       equ 70h ; revers color"
+          },
+          {
+            "match": "022             cr          equ 0dh\n                            ; carriage return",
+            "replacement": "022             cr          equ 0dh ; carriage return"
+          },
+          {
+            "match": "023             lf          equ 0ah\n                                    ; line feed",
+            "replacement": "023             lf          equ 0ah ; line feed"
+          },
+          {
+            "match": "035             fcb     db 20h   dup(?)\n                        ; file control block",
+            "replacement": "035             fcb     db 20h   dup(?) ; file control block"
+          },
+          {
+            "match": "037             dta     db 80h   dup(?)\n                        ; data transfer area",
+            "replacement": "037             dta     db 80h   dup(?) ; data transfer area"
+          },
+          {
+            "match": "050             msg1 db ' Press Memory Key .\n                                        ... '",
+            "replacement": "050             msg1 db ' Press Memory Key .... '"
+          },
+          {
+            "match": "068             and al,00001001b\n                          ; Alt + righr Shift",
+            "replacement": "068             and al,00001001b ; Alt + righr Shift"
+          },
+          {
+            "match": "255                 mov byte ptr es:[di],co\n                                        lor",
+            "replacement": "255                 mov byte ptr es:[di],color"
+          },
+          {
+            "match": "302             mov word ptr cs:fcb[09],454b\n                  h   ; extension set .KEY",
+            "replacement": "302             mov word ptr cs:fcb[09],454bh   ; extension set .KEY"
+          },
+          {
+            "match": "305             mov cx,80h\n                              ; option search",
+            "replacement": "305             mov cx,80h ; option search"
+          },
+          {
+            "match": "321      gt630:     cmp bx,offset word_cell\n                                      +300h",
+            "replacement": "321      gt630:     cmp bx,offset word_cell+300h"
+          },
+          {
+            "match": "346             mov word ptr cs:int_call[2],\n                                        ax",
+            "replacement": "346             mov word ptr cs:int_call[2],ax"
+          },
+          {
+            "match": "362             mov word ptr cs:fcb[0eh],rec\n                                    ord_size",
+            "replacement": "362             mov word ptr cs:fcb[0eh],record_size"
+          },
+          {
+            "match": "411             mov word ptr cs:fcb[0eh],rec\n                                    ord_size",
+            "replacement": "411             mov word ptr cs:fcb[0eh],record_size"
+          },
+          {
+            "match": "437             msg3 db 'Magic Key installed\n                              ',lf,lf,cr,'$'",
+            "replacement": "437             msg3 db 'Magic Key installed',lf,lf,cr,'$'"
+          },
+          {
+            "match": "438             msg4 db '.KEY not Found or Lo\n                       ading Error.',lf,'$'",
+            "replacement": "438             msg4 db '.KEY not Found or Loading Error.',lf,'$'"
+          },
+          {
+            "match": "439             msg5 db 'Writing  Error.',lf,\n                                       '$'",
+            "replacement": "439             msg5 db 'Writing  Error.',lf,'$'"
+          }
+        ],
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d{3})(?: |$)",
+          "first": 1,
+          "rows": 441
+        }
+      },
+      "magickey-basic": {
+        "blocks": [
+          "b-magickey-basic-opening",
+          "b-magickey-basic-ending",
+          "b-magickey-basic-data"
+        ],
+        "format": "bas",
+        "joins": []
       }
     },
     "0016": {
@@ -506,6 +1309,1015 @@
             "replacement": "3.0 for Han Geul."
           }
         ]
+      }
+    },
+    "0020": {
+      "p100-redirection-example": {
+        "blocks": [
+          "p100-redirection-example"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p100-pipe-example": {
+        "blocks": [
+          "p100-pipe-example"
+        ],
+        "format": "txt",
+        "joins": [],
+        "annotation_suffixes": [
+          {
+            "suffix": "〈RETURN〉",
+            "count": 1
+          }
+        ]
+      },
+      "p101-sequential-one": {
+        "blocks": [
+          "p101-sequential-one"
+        ],
+        "format": "txt",
+        "joins": [],
+        "annotation_suffixes": [
+          {
+            "suffix": "〈RETURN〉",
+            "count": 1
+          }
+        ]
+      },
+      "p101-sequential-three": {
+        "blocks": [
+          "p101-sequential-three"
+        ],
+        "format": "txt",
+        "joins": [],
+        "annotation_suffixes": [
+          {
+            "suffix": "〈RETURN〉",
+            "count": 3
+          }
+        ]
+      },
+      "cmd01-syntax": {
+        "blocks": [
+          "cmd01-syntax"
+        ],
+        "format": "txt",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "서식 : ",
+          "rows": 1
+        }
+      },
+      "cmd01-example": {
+        "blocks": [
+          "cmd01-example"
+        ],
+        "format": "txt",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "예 : ",
+          "rows": 1
+        }
+      },
+      "cmd02-syntax": {
+        "blocks": [
+          "cmd02-syntax"
+        ],
+        "format": "txt",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "서식 : ",
+          "rows": 1
+        }
+      },
+      "cmd02-example": {
+        "blocks": [
+          "cmd02-example"
+        ],
+        "format": "txt",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "예 : ",
+          "rows": 1
+        }
+      },
+      "cmd03-syntax": {
+        "blocks": [
+          "cmd03-syntax"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "서식 : body[/h][/s〈시작줄〉][/e〈끝줄〉]\n  [/n] [〈화일명〉]",
+            "replacement": "서식 : body[/h][/s〈시작줄〉][/e〈끝줄〉] [/n] [〈화일명〉]"
+          }
+        ],
+        "scan_assembly_columns": {
+          "prefix": "서식 : ",
+          "rows": 1
+        }
+      },
+      "cmd03-example": {
+        "blocks": [
+          "cmd03-example"
+        ],
+        "format": "txt",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "예 : ",
+          "rows": 1
+        }
+      },
+      "cmd04-syntax": {
+        "blocks": [
+          "cmd04-syntax"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "서식 : bsave[/h] 〈HEX화일명〉 [〈BIN\n  화일명〉]",
+            "replacement": "서식 : bsave[/h] 〈HEX화일명〉 [〈BIN화일명〉]"
+          }
+        ],
+        "scan_assembly_columns": {
+          "prefix": "서식 : ",
+          "rows": 1
+        }
+      },
+      "cmd04-example": {
+        "blocks": [
+          "cmd04-example"
+        ],
+        "format": "txt",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "예 : ",
+          "rows": 1
+        }
+      },
+      "cmd05-syntax": {
+        "blocks": [
+          "cmd05-syntax"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "서식 : cal[/h] [/y〈연도〉] | 〈연도-\n  달〉]",
+            "replacement": "서식 : cal[/h] [/y〈연도〉] | 〈연도-달〉]"
+          }
+        ],
+        "scan_assembly_columns": {
+          "prefix": "서식 : ",
+          "rows": 1
+        }
+      },
+      "cmd05-example": {
+        "blocks": [
+          "cmd05-example"
+        ],
+        "format": "txt",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "예 : ",
+          "rows": 1
+        }
+      },
+      "cmd06-syntax": {
+        "blocks": [
+          "cmd06-syntax"
+        ],
+        "format": "txt",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "서식 : ",
+          "rows": 1
+        }
+      },
+      "cmd06-example": {
+        "blocks": [
+          "cmd06-example"
+        ],
+        "format": "txt",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "예 : ",
+          "rows": 1
+        }
+      },
+      "cmd07-syntax": {
+        "blocks": [
+          "cmd07-syntax"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "서식 : chkdsk [〈드라이브〉][/h] [/m]\n  [/f]",
+            "replacement": "서식 : chkdsk [〈드라이브〉][/h] [/m] [/f]"
+          }
+        ],
+        "scan_assembly_columns": {
+          "prefix": "서식 : ",
+          "rows": 1
+        }
+      },
+      "cmd07-example": {
+        "blocks": [
+          "cmd07-example"
+        ],
+        "format": "txt",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "예 : ",
+          "rows": 1
+        }
+      },
+      "cmd08-syntax": {
+        "blocks": [
+          "cmd08-syntax"
+        ],
+        "format": "txt",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "서식 : ",
+          "rows": 1
+        }
+      },
+      "cmd08-example": {
+        "blocks": [
+          "cmd08-example"
+        ],
+        "format": "txt",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "예 : ",
+          "rows": 1
+        }
+      },
+      "cmd09-syntax": {
+        "blocks": [
+          "cmd09-syntax"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "  라이브명〉] [〈타겟트 드라이브\n  명〉]",
+            "replacement": "  라이브명〉] [〈타겟트 드라이브명〉]"
+          },
+          {
+            "match": "서식 : diskcopy[/h][/v][/c][〈소스 드\n  라이브명〉] [〈타겟트 드라이브명〉]",
+            "replacement": "서식 : diskcopy[/h][/v][/c][〈소스 드라이브명〉] [〈타겟트 드라이브명〉]"
+          }
+        ],
+        "scan_assembly_columns": {
+          "prefix": "서식 : ",
+          "rows": 1
+        }
+      },
+      "cmd09-example": {
+        "blocks": [
+          "cmd09-example"
+        ],
+        "format": "txt",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "예 : ",
+          "rows": 1
+        }
+      },
+      "cmd10-syntax": {
+        "blocks": [
+          "cmd10-syntax"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "  트수〉][/s〈시작offset〉] [/e〈끝\n  offset〉][〈화일명〉]",
+            "replacement": "  트수〉][/s〈시작offset〉] [/e〈끝offset〉][〈화일명〉]"
+          },
+          {
+            "match": "서식 : dump[/h][/n][/b〈라인당 바이\n  트수〉][/s〈시작offset〉] [/e〈끝offset〉][〈화일명〉]",
+            "replacement": "서식 : dump[/h][/n][/b〈라인당 바이트수〉][/s〈시작offset〉] [/e〈끝offset〉][〈화일명〉]"
+          }
+        ],
+        "scan_assembly_columns": {
+          "prefix": "서식 : ",
+          "rows": 1
+        }
+      },
+      "cmd10-example": {
+        "blocks": [
+          "cmd10-example"
+        ],
+        "format": "txt",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "예 : ",
+          "rows": 1
+        }
+      },
+      "cmd11-syntax": {
+        "blocks": [
+          "cmd11-syntax"
+        ],
+        "format": "txt",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "서식 : ",
+          "rows": 1
+        }
+      },
+      "cmd11-example": {
+        "blocks": [
+          "cmd11-example"
+        ],
+        "format": "txt",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "예 : ",
+          "rows": 1
+        }
+      },
+      "cmd12-syntax": {
+        "blocks": [
+          "cmd12-syntax"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "서식 : expand[/h] [/r][/f]\n  [〈화일명〉]",
+            "replacement": "서식 : expand[/h] [/r][/f] [〈화일명〉]"
+          }
+        ],
+        "scan_assembly_columns": {
+          "prefix": "서식 : ",
+          "rows": 1
+        }
+      },
+      "cmd12-example": {
+        "blocks": [
+          "cmd12-example"
+        ],
+        "format": "txt",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "예 : ",
+          "rows": 1
+        }
+      },
+      "cmd13-syntax": {
+        "blocks": [
+          "cmd13-syntax"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "서식 : grep[/h][/x] [/c] [/n] [/a] “문\n  자열” [〈화일명〉]",
+            "replacement": "서식 : grep[/h][/x] [/c] [/n] [/a] “문자열” [〈화일명〉]"
+          }
+        ],
+        "scan_assembly_columns": {
+          "prefix": "서식 : ",
+          "rows": 1
+        }
+      },
+      "cmd13-example": {
+        "blocks": [
+          "cmd13-example"
+        ],
+        "format": "txt",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "예 : ",
+          "rows": 1
+        }
+      },
+      "cmd14-syntax": {
+        "blocks": [
+          "cmd14-syntax"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "서식 : head[/h] [/l〈행수〉] [/n]\n  [〈화일명〉]",
+            "replacement": "서식 : head[/h] [/l〈행수〉] [/n] [〈화일명〉]"
+          }
+        ],
+        "scan_assembly_columns": {
+          "prefix": "서식 : ",
+          "rows": 1
+        }
+      },
+      "cmd14-example": {
+        "blocks": [
+          "cmd14-example"
+        ],
+        "format": "txt",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "예 : ",
+          "rows": 1
+        }
+      },
+      "cmd15-syntax": {
+        "blocks": [
+          "cmd15-syntax"
+        ],
+        "format": "txt",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "서식 : ",
+          "rows": 1
+        }
+      },
+      "cmd15-example": {
+        "blocks": [
+          "cmd15-example"
+        ],
+        "format": "txt",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "예 : ",
+          "rows": 1
+        }
+      },
+      "cmd16-syntax": {
+        "blocks": [
+          "cmd16-syntax"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "서식 : Key[/h] [on|off] [〈펑션 키\n  번호〉, “〈문자열〉”]…",
+            "replacement": "서식 : Key[/h] [on|off] [〈펑션 키 번호〉, “〈문자열〉”]…"
+          }
+        ],
+        "scan_assembly_columns": {
+          "prefix": "서식 : ",
+          "rows": 1
+        }
+      },
+      "cmd16-example": {
+        "blocks": [
+          "cmd16-example"
+        ],
+        "format": "txt",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "예 : ",
+          "rows": 1
+        }
+      },
+      "cmd17-syntax": {
+        "blocks": [
+          "cmd17-syntax"
+        ],
+        "format": "txt",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "서식 : ",
+          "rows": 1
+        }
+      },
+      "cmd17-example": {
+        "blocks": [
+          "cmd17-example"
+        ],
+        "format": "txt",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "예 : ",
+          "rows": 1
+        }
+      },
+      "cmd18-syntax": {
+        "blocks": [
+          "cmd18-syntax"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "서식 : ls[/h] [/l] [/a] [/b] [/c] [/d]\n  [/t /s] [/r] [〈화일형태〉]",
+            "replacement": "서식 : ls[/h] [/l] [/a] [/b] [/c] [/d] [/t /s] [/r] [〈화일형태〉]"
+          }
+        ],
+        "scan_assembly_columns": {
+          "prefix": "서식 : ",
+          "rows": 1
+        }
+      },
+      "cmd18-example": {
+        "blocks": [
+          "cmd18-example"
+        ],
+        "format": "txt",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "예 : ",
+          "rows": 1
+        }
+      },
+      "cmd19-syntax": {
+        "blocks": [
+          "cmd19-syntax"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "서식 : menu[/h] [/t|/s] [/r] [/l]\n  [〈화일형태〉]",
+            "replacement": "서식 : menu[/h] [/t|/s] [/r] [/l] [〈화일형태〉]"
+          }
+        ],
+        "scan_assembly_columns": {
+          "prefix": "서식 : ",
+          "rows": 1
+        }
+      },
+      "cmd19-example": {
+        "blocks": [
+          "cmd19-example"
+        ],
+        "format": "txt",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "예 : ",
+          "rows": 1
+        }
+      },
+      "cmd20-syntax": {
+        "blocks": [
+          "cmd20-syntax"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "서식 : more[/h] /p〈행수〉]\n  [〈file 형태〉]",
+            "replacement": "서식 : more[/h] /p〈행수〉] [〈file 형태〉]"
+          }
+        ],
+        "scan_assembly_columns": {
+          "prefix": "서식 : ",
+          "rows": 1
+        }
+      },
+      "cmd20-example": {
+        "blocks": [
+          "cmd20-example"
+        ],
+        "format": "txt",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "예 : ",
+          "rows": 1
+        }
+      },
+      "cmd21-syntax": {
+        "blocks": [
+          "cmd21-syntax"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "서식 : patch[/h] [/s〈시작 offset〉]\n  〈화일명〉",
+            "replacement": "서식 : patch[/h] [/s〈시작 offset〉] 〈화일명〉"
+          }
+        ],
+        "scan_assembly_columns": {
+          "prefix": "서식 : ",
+          "rows": 1
+        }
+      },
+      "cmd21-example": {
+        "blocks": [
+          "cmd21-example"
+        ],
+        "format": "txt",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "예 : ",
+          "rows": 1
+        }
+      },
+      "cmd22-syntax": {
+        "blocks": [
+          "cmd22-syntax"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "서식 : sleep[/h] [/a[ [/b] [[시 : ]분 : ]\n  초",
+            "replacement": "서식 : sleep[/h] [/a[ [/b] [[시 : ]분 : ] 초"
+          }
+        ],
+        "scan_assembly_columns": {
+          "prefix": "서식 : ",
+          "rows": 1
+        }
+      },
+      "cmd22-example": {
+        "blocks": [
+          "cmd22-example"
+        ],
+        "format": "txt",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "예 : ",
+          "rows": 1
+        }
+      },
+      "cmd22-second-example": {
+        "blocks": [
+          "cmd22-second-example"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "cmd23-syntax": {
+        "blocks": [
+          "cmd23-syntax"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "서식 : sort[/h] [/a] [/r] [/s\n  〈옵세트〉] [〈화일 형식〉]",
+            "replacement": "서식 : sort[/h] [/a] [/r] [/s 〈옵세트〉] [〈화일 형식〉]"
+          }
+        ],
+        "scan_assembly_columns": {
+          "prefix": "서식 : ",
+          "rows": 1
+        }
+      },
+      "cmd23-example": {
+        "blocks": [
+          "cmd23-example"
+        ],
+        "format": "txt",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "예 : ",
+          "rows": 1
+        }
+      },
+      "cmd24-syntax": {
+        "blocks": [
+          "cmd24-syntax"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "서식 : tail[/h] [/s〈시작 줄번호〉 | /l\n  〈행수〉] [/n] [〈화일형식〉]",
+            "replacement": "서식 : tail[/h] [/s〈시작 줄번호〉 | /l 〈행수〉] [/n] [〈화일형식〉]"
+          }
+        ],
+        "scan_assembly_columns": {
+          "prefix": "서식 : ",
+          "rows": 1
+        }
+      },
+      "cmd24-example": {
+        "blocks": [
+          "cmd24-example"
+        ],
+        "format": "txt",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "예 : ",
+          "rows": 1
+        }
+      },
+      "cmd25-syntax": {
+        "blocks": [
+          "cmd25-syntax"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "서식 : tr[옵션…] “〈문자열1〉”\n  〈“〈문자열2〉”〉][〈화일 형식〉]",
+            "replacement": "서식 : tr[옵션…] “〈문자열1〉” 〈“〈문자열2〉”〉][〈화일 형식〉]"
+          }
+        ],
+        "scan_assembly_columns": {
+          "prefix": "서식 : ",
+          "rows": 1
+        }
+      },
+      "cmd25-example": {
+        "blocks": [
+          "cmd25-example"
+        ],
+        "format": "txt",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "예 : ",
+          "rows": 1
+        }
+      },
+      "cmd26-syntax": {
+        "blocks": [
+          "cmd26-syntax"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "서식 : uniq[/h] [/c] [/n]\n  [〈화일형식〉]",
+            "replacement": "서식 : uniq[/h] [/c] [/n] [〈화일형식〉]"
+          }
+        ],
+        "scan_assembly_columns": {
+          "prefix": "서식 : ",
+          "rows": 1
+        }
+      },
+      "cmd26-example": {
+        "blocks": [
+          "cmd26-example"
+        ],
+        "format": "txt",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "예 : ",
+          "rows": 1
+        }
+      },
+      "cmd27-syntax": {
+        "blocks": [
+          "cmd27-syntax"
+        ],
+        "format": "txt",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "서식 : ",
+          "rows": 1
+        }
+      },
+      "cmd27-example": {
+        "blocks": [
+          "cmd27-example"
+        ],
+        "format": "txt",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "예 : ",
+          "rows": 1
+        }
+      },
+      "cmd28-syntax": {
+        "blocks": [
+          "cmd28-syntax"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "서식 : wc[/h] [/p〈행수〉]\n  [〈화일 형식〉]",
+            "replacement": "서식 : wc[/h] [/p〈행수〉] [〈화일 형식〉]"
+          }
+        ],
+        "scan_assembly_columns": {
+          "prefix": "서식 : ",
+          "rows": 1
+        }
+      },
+      "cmd28-example": {
+        "blocks": [
+          "cmd28-example"
+        ],
+        "format": "txt",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "예 : ",
+          "rows": 1
+        }
+      }
+    },
+    "0021": {
+      "p106-load-command": {
+        "blocks": [
+          "p106-load-command"
+        ],
+        "format": "txt",
+        "joins": [],
+        "annotation_suffixes": [
+          {
+            "suffix": "〈RETURN〉",
+            "count": 1
+          }
+        ]
+      },
+      "p107-editor-keys": {
+        "blocks": [
+          "p107-editor-keys"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "^A, ^S, ^D, ^F, ^G,^T, ^H, ←, →, ^←,\n^→, Ins, Del, Backspace",
+            "replacement": "^A, ^S, ^D, ^F, ^G,^T, ^H, ←, →, ^←, ^→, Ins, Del, Backspace"
+          }
+        ]
+      },
+      "cmd-g-syntax": {
+        "blocks": [
+          "cmd-g-syntax"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "cmd-t-syntax": {
+        "blocks": [
+          "cmd-t-syntax"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "cmd-n-syntax": {
+        "blocks": [
+          "cmd-n-syntax"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "cmd-p-syntax": {
+        "blocks": [
+          "cmd-p-syntax"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "figure1-code": {
+        "blocks": [
+          "figure1-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "figure1-footer": {
+        "blocks": [
+          "figure1-footer"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "Symb\nol Table Size =973 Bytes",
+            "replacement": "Symbol Table Size =973 Bytes"
+          }
+        ]
+      },
+      "cmd-v-syntax": {
+        "blocks": [
+          "cmd-v-syntax"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "V [〈문번호〉 또는 〈프로시듀어 / 함수의\n이름〉]",
+            "replacement": "V [〈문번호〉 또는 〈프로시듀어 / 함수의 이름〉]"
+          }
+        ]
+      },
+      "cmd-e-syntax": {
+        "blocks": [
+          "cmd-e-syntax"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "cmd-e-enumeration": {
+        "blocks": [
+          "cmd-e-enumeration"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "cmd-e-examples": {
+        "blocks": [
+          "cmd-e-examples"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "E START . NEXT . VALUE[10]\n[3]",
+            "replacement": "E START . NEXT . VALUE[10][3]"
+          }
+        ]
+      },
+      "cmd-q-syntax": {
+        "blocks": [
+          "cmd-q-syntax"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p108-inline-code": {
+        "blocks": [
+          "p108-inline-code"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "p109-formatter-command1": {
+        "blocks": [
+          "p109-formatter-command1"
+        ],
+        "format": "txt",
+        "joins": [],
+        "annotation_suffixes": [
+          {
+            "suffix": "〈RETURN〉",
+            "count": 1
+          }
+        ]
+      },
+      "p109-formatter-command2": {
+        "blocks": [
+          "p109-formatter-command2"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p109-cli": {
+        "blocks": [
+          "p109-cli"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "D-XREF [〈입력화일〉 [〈출력화일〉]\n[/〈옵션〉] [/〈프린터화일〉]",
+            "replacement": "D-XREF [〈입력화일〉 [〈출력화일〉] [/〈옵션〉] [/〈프린터화일〉]"
+          }
+        ]
+      },
+      "figure2-menu": {
+        "blocks": [
+          "figure2-menu"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p110-default-codes": {
+        "blocks": [
+          "p110-default-codes"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p110-printer-table-left": {
+        "blocks": [
+          "p110-printer-table-left"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "Turn on Underline              27, 45,\n49",
+            "replacement": "Turn on Underline              27, 45, 49"
+          },
+          {
+            "match": "Turn off Underline             27, 45,\n48",
+            "replacement": "Turn off Underline             27, 45, 48"
+          }
+        ]
+      },
+      "p110-printer-table-right": {
+        "blocks": [
+          "p110-printer-table-right"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p110-data-fields": {
+        "blocks": [
+          "p110-data-fields"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "listing1-code": {
+        "blocks": [
+          "listing1-code"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "listing2-formatted": {
+        "blocks": [
+          "listing2-formatted"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "listing2-xref": {
+        "blocks": [
+          "listing2-xref"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "listing2-totals": {
+        "blocks": [
+          "listing2-totals"
+        ],
+        "format": "txt",
+        "joins": []
       }
     },
     "0030": {

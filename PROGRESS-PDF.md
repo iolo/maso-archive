@@ -4,6 +4,24 @@
 
 The first pass covers every restored code block in articles 0007, 0009, 0012, 0016, 0017, 0018, 0030, 0033 and 0034. The graphics editor BGV2 occupies 155 numbered BASIC lines across sixteen panels. Seven continuations split keywords, variable names, expressions or quoted strings. The unresolved graphic bands in its menu remain marked. The MSX screen commands in the Q&A section each occupy one logical line. In article 0016 the dBASE commands preserve the printed field names and delimiters, with explanatory prose available in the original article. Article 0033 retains C indentation and source newlines throughout its three files. Its DEMO transcription has ordinal 06 between 015 and 017. The exporter verifies that reading and retains the declaration on its own line. All 49 reader displays, downloads and clipboard copies matched the exported files at a 320-pixel viewport. Eight additional articles with code blocks remain.
 
+The January mapped-listing pass now covers all 330 code blocks in 17
+articles and produces 205 exports. The editor and printer assembler
+listings account for all 3,305 and 771 print ordinals respectively.
+MAGIC KEY's source index assigns 17 unnumbered continuations to specific
+statements. Joining them recovers split operands such as record_size
+and retains the trailing assembly comments. The three BASIC utility
+generators likewise join six fragments inside quoted messages.
+
+MSX-DOS command templates now keep option groups together across column
+breaks. The separate three-command sequence on p. 101 retains its
+newlines. The Pascal toolbox printer table keeps the final bytes 49
+and 48 with their respective underline commands. The printed C make
+example splits display.obj and places the link command on the same
+transcribed row as the end of that filename. Its export preserves the
+command placement as a text example. The surviving ordinal and glyph
+uncertainties remain documented in the article records. All 205 files matched
+the narrow reader display, download and browser clipboard copy.
+
 ## October 1984 logical listings · 2026-12-07
 
 The five assembler panels of 텍스트 에디터 (0028, pp. 203–205) now export as one report. All 173 numbered source records (0000–0172), including comments and empty statements, remain distinct. The object bytes and three reserved bytes advance from $FB00 to $FBFC, matching the printed 252-byte extent. The 21 symbol-table entries are preserved. The zero-error report belongs to the printed assembly. Independent execution remains unverified. All 45 October exports passed browser clipboard and download-content checks.
