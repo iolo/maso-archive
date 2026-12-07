@@ -7976,3 +7976,10 @@ the next row before a blank line. Joined the two parts without a space.
 Kept the separate mail headers across the page turn, the command and
 prompt rows, and the nameserver entries. Verified the full March reader
 export with only the field-value join applied.
+
+March 1995 articles 0030, 0033 and 0044. The Bezier and B-spline
+methods repeat the same two-row grouping in all four basis calculations.
+Kept those four boundaries, the numbered continuations in the sprite
+allocator's subscript, assignment and return cast, and the OLE class
+identifier macro argument. All eight Keep records matched the numbered
+source. The March reader export matched the preceding build byte for byte.
