@@ -1,7 +1,20 @@
 {
   "volume": "1984-04",
   "articles": {
-    "0001": [],
+    "0001": [
+      {
+        "regions": ["p21-left"],
+        "prose_item": "p21-left-4",
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 SCREEN1,1,4: OUT&H17E0,255\n20GOTO20",
+            "reason": "The graphics example ends line 10 with an OUT statement. Line 20 branches to its own printed label."
+          }
+        ]
+      }
+    ],
     "0003": [
       {
         "regions": [

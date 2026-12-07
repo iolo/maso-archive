@@ -8316,3 +8316,10 @@ retains the two Uncertain rows following line 3200. Compared all 478
 index records against the preceding audit and checked that the numbered
 spans exclude every reviewed continuation and blank row. All previous
 spans, source references and individual decisions were preserved.
+
+April 1984 article 0001, page 21, SPC-1000 graphics example. The prose
+introduces the two numbered statements as a program and then describes
+the displayed dots. Exported the program from the pinned reading item
+p21-left-4 and recorded Keep before 20GOTO20. The April replay checks
+the exact text. The reader audit verified 7,742 paper exports and has
+no remaining numbered prose candidates in this build.

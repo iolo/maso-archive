@@ -67,9 +67,9 @@ def build(output=OUTPUT, reader=None):
     for key, units in articles.items():
         catalog = read(CATALOG / f'{key}.json')
         mapping = checked_input(catalog['map'])
-        regions = {r['id']: r for r in mapping['regions'] if r['kind'] == 'code'}
-        allocated = [rid for unit in units for rid in unit['regions']]
-        if sorted(allocated) != sorted(regions):
+        regions = {r['id']: r for r in mapping['regions']}
+        allocated = [rid for unit in units if 'prose_item' not in unit for rid in unit['regions']]
+        if sorted(allocated) != sorted(r for r in regions if regions[r]['kind'] == 'code'):
             raise ValueError(f'{key}: incomplete or duplicate region allocation')
         if not units:
             continue
@@ -79,12 +79,15 @@ def build(output=OUTPUT, reader=None):
         pages = {p['source_index']: p['image']['path'] for p in mapping['pages']}
         for unit in units:
             ids = unit['regions']
-            items = [i for i in code if i['region_ids'][0] in ids]
+            if 'prose_item' in unit:
+                items = [i for i in reading['items'] if i['id'] == unit['prose_item'] and i['kind'] == 'prose']
+            else:
+                items = [i for i in code if i['region_ids'][0] in ids]
+                used.extend(i['id'] for i in items)
             if list(dict.fromkeys(r for i in items for r in i['region_ids'])) != ids:
                 raise ValueError(f'{key}: reader and source regions differ: {ids}')
-            used.extend(i['id'] for i in items)
             text = logical_text(items, unit)
-            filename = f"{key}/{ids[0]}.{unit['format']}"
+            filename = f"{key}/{unit.get('prose_item', ids[0])}.{unit['format']}"
             path = output / filename
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_bytes(text.encode())

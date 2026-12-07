@@ -12,8 +12,9 @@ class AprilLogicalLines(unittest.TestCase):
         with TemporaryDirectory() as folder:
             root = Path(folder)
             entries = build(root)
-            self.assertEqual(len(entries), 92)
-            self.assertEqual(sum(len(entry['regions']) for entry in entries), 188)
+            self.assertEqual(len(entries), 93)
+            self.assertEqual(sum(len(entry['regions']) for entry in entries), 189)
+            self.assertEqual((root / '0001/p21-left-4.bas').read_text(), '10 SCREEN1,1,4: OUT&H17E0,255\n20GOTO20\n')
             for n in (1, 2):
                 self.assertEqual((root / f'0015/list{n}-a.bas').read_text(), export_listing(n))
             mole = (root / '0040/listing1.bas').read_text()
