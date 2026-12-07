@@ -82,3 +82,18 @@ correction mentions address 415B, while August's addressed rows start
 at 4150 and 4158. Its intended target remains unverified.
 
 Five September articles and the browser checks remain.
+
+### September figure listings and reader verification
+
+The final five articles bring September to 110 exports across all 20
+articles with identified code items. In article 0001, eighteen mapped
+figures also have transcribed code items. Three pairs of panels (figures
+9, 17 and 19) contain consecutive dump addresses. Each pair now forms
+one download. The RAM-check source in article 0009 retains the comment
+diagram illustrating the slot-number bits. The MONITOR+ALPHA assembler
+listing in article 0013 keeps all 918 numbered rows, with the additional
+object bytes available in the print transcription.
+
+The 320-pixel browser check covered all 110 September downloads and
+all 56 downloads in the four earlier articles with September corrections.
+Every downloaded payload and clipboard copy matched the generated file.

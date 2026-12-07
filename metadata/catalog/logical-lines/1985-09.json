@@ -3,6 +3,175 @@
   "source": "scans",
   "layout": "reading-items",
   "articles": {
+    "0001": {
+      "list01-a-1": {
+        "items": [
+          "list01-a-1"
+        ],
+        "format": "asm"
+      },
+      "list02-a-1": {
+        "items": [
+          "list02-a-1"
+        ],
+        "format": "bas"
+      },
+      "fig08-code": {
+        "items": [
+          "fig08-code"
+        ],
+        "format": "asm"
+      },
+      "fig09": {
+        "items": [
+          "fig09-a-code",
+          "fig09-b-code"
+        ],
+        "format": "txt"
+      },
+      "fig09-c-code": {
+        "items": [
+          "fig09-c-code"
+        ],
+        "format": "txt"
+      },
+      "fig09-d-code": {
+        "items": [
+          "fig09-d-code"
+        ],
+        "format": "txt"
+      },
+      "fig11-a-code": {
+        "items": [
+          "fig11-a-code"
+        ],
+        "format": "txt"
+      },
+      "fig11-b-code": {
+        "items": [
+          "fig11-b-code"
+        ],
+        "format": "txt"
+      },
+      "fig12-code": {
+        "items": [
+          "fig12-code"
+        ],
+        "format": "txt"
+      },
+      "fig13-code": {
+        "items": [
+          "fig13-code"
+        ],
+        "format": "txt"
+      },
+      "fig14-code": {
+        "items": [
+          "fig14-code"
+        ],
+        "format": "txt"
+      },
+      "fig15-code": {
+        "items": [
+          "fig15-code"
+        ],
+        "format": "txt"
+      },
+      "loader-1": {
+        "items": [
+          "loader-1"
+        ],
+        "format": "txt"
+      },
+      "fig16-code": {
+        "items": [
+          "fig16-code"
+        ],
+        "format": "txt"
+      },
+      "fig17": {
+        "items": [
+          "fig17-a-code",
+          "fig17-b-code"
+        ],
+        "format": "txt"
+      },
+      "fig18-a-code": {
+        "items": [
+          "fig18-a-code"
+        ],
+        "format": "txt"
+      },
+      "fig18-b-code": {
+        "items": [
+          "fig18-b-code"
+        ],
+        "format": "txt"
+      },
+      "matrix-example-1": {
+        "items": [
+          "matrix-example-1"
+        ],
+        "format": "bas"
+      },
+      "list03-1": {
+        "items": [
+          "list03-1"
+        ],
+        "format": "bas"
+      },
+      "list04-1": {
+        "items": [
+          "list04-1"
+        ],
+        "format": "bas"
+      },
+      "list05-a-1": {
+        "items": [
+          "list05-a-1"
+        ],
+        "format": "bas"
+      },
+      "list06-1": {
+        "items": [
+          "list06-1"
+        ],
+        "format": "bas"
+      },
+      "list07-1": {
+        "items": [
+          "list07-1"
+        ],
+        "format": "bas"
+      },
+      "list08-1": {
+        "items": [
+          "list08-1"
+        ],
+        "format": "bas"
+      },
+      "fig19": {
+        "items": [
+          "fig19-a-code",
+          "fig19-b-code"
+        ],
+        "format": "txt"
+      },
+      "asm-a-1": {
+        "items": [
+          "asm-a-1"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d+) (?:[A-F0-9]{4}(?: (?:[A-F0-9]{2}){1,4}(?= |$))?)?",
+          "first": 1000,
+          "step": 10,
+          "rows": 291,
+          "object_continuations": 0,
+          "source_column": 19
+        }
+      }
+    },
     "0002": {
       "code-a-1": {
         "items": [
@@ -163,6 +332,71 @@
         "format": "bas"
       }
     },
+    "0009": {
+      "basic-1": {
+        "items": [
+          "basic-1"
+        ],
+        "format": "bas"
+      },
+      "ram-intro-1": {
+        "items": [
+          "ram-intro-1"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "(?:(?=[A-F0-9]{4}[' ])[A-F0-9' ]{16}| {16}|(?=;))",
+          "rows": 102,
+          "keep_blank_rows": true
+        }
+      },
+      "machine2-1": {
+        "items": [
+          "machine2-1"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": " *(?P<ordinal>\\d+) +(?:[A-F0-9]{4}(?: (?:[A-F0-9]{2}){1,4}(?= |$))?)?",
+          "first": 10,
+          "step": 10,
+          "rows": 7,
+          "object_continuations": 0,
+          "source_column": 22
+        }
+      },
+      "dump1-1": {
+        "items": [
+          "dump1-1"
+        ],
+        "format": "txt"
+      },
+      "machine3-1": {
+        "items": [
+          "machine3-1"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": " *(?P<ordinal>\\d+) +(?:[A-F0-9]{4}(?: (?:[A-F0-9]{2}){1,4}(?= |$))?)?",
+          "first": 10,
+          "step": 10,
+          "rows": 12,
+          "object_continuations": 0,
+          "source_column": 21
+        }
+      },
+      "short-dump-1": {
+        "items": [
+          "short-dump-1"
+        ],
+        "format": "txt"
+      },
+      "big-dump-1": {
+        "items": [
+          "big-dump-1"
+        ],
+        "format": "txt"
+      }
+    },
     "0010": {
       "assembly-1": {
         "items": [
@@ -177,12 +411,81 @@
         "format": "bas"
       }
     },
+    "0011": {
+      "loader-a-1": {
+        "items": [
+          "loader-a-1"
+        ],
+        "format": "bas"
+      },
+      "source-a-1": {
+        "items": [
+          "source-a-1"
+        ],
+        "format": "asm",
+        "omit_rows": [
+          "SS Z80 ASMB V1.0    0001 PAGE",
+          "E LNUM ADRS OBJECT    SOURCE STATEMENT"
+        ],
+        "scan_assembly_columns": {
+          "prefix": " *(?P<ordinal>\\d+) +(?:[A-F0-9]{4}(?: (?:[A-F0-9]{2}){1,4}(?= |$))?)?",
+          "first": 0,
+          "step": 1,
+          "rows": 233,
+          "object_continuations": 0,
+          "source_column": 19
+        }
+      }
+    },
+    "0013": {
+      "p137-c1-1": {
+        "items": [
+          "p137-c1-1"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": " *(?P<ordinal>\\d+) +(?:[A-F0-9]{4}(?: (?:[A-F0-9]{2}){1,4}(?= |$))?)?",
+          "first": 0,
+          "step": 1,
+          "rows": 918,
+          "object_continuations": 19,
+          "source_column": 20
+        }
+      }
+    },
     "0016": {
       "listing-1": {
         "items": [
           "listing-1"
         ],
         "format": "bas"
+      }
+    },
+    "0018": {
+      "assembler-1": {
+        "items": [
+          "assembler-1"
+        ],
+        "format": "asm",
+        "omit_rows": [
+          "ASMB PASS 2.",
+          "SS Z80 ASMB V1.0     0001 PAGE",
+          "E LNUM ADRS OBJECT    SOURCE STATEMENT"
+        ],
+        "scan_assembly_columns": {
+          "prefix": " *(?P<ordinal>\\d+) +(?:[A-F0-9]{4}(?: (?:[A-F0-9]{2}){1,4}(?= |$))?)?",
+          "first": 0,
+          "step": 1,
+          "rows": 23,
+          "object_continuations": 0,
+          "source_column": 24
+        }
+      },
+      "dump-1": {
+        "items": [
+          "dump-1"
+        ],
+        "format": "txt"
       }
     },
     "0019": {
@@ -489,5 +792,27 @@
         "format": "txt"
       }
     }
+  },
+  "figure_code_regions": {
+    "0001": [
+      "fig08",
+      "fig09-a",
+      "fig09-b",
+      "fig09-c",
+      "fig09-d",
+      "fig11-a",
+      "fig11-b",
+      "fig12",
+      "fig13",
+      "fig14",
+      "fig15",
+      "fig16",
+      "fig17-a",
+      "fig17-b",
+      "fig18-a",
+      "fig18-b",
+      "fig19-a",
+      "fig19-b"
+    ]
   }
 }

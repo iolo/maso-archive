@@ -479,7 +479,10 @@ def export_reading_items(plan, output, reader):
             raise ValueError(f'{key}: unknown prose example')
         prose_regions = {r for item in reading['items'] if item['id'] in prose_examples
                          for r in item['region_ids']}
-        if regions | mixed != prose_regions | {r for item in code.values() for r in item['region_ids']}:
+        figure_code = set(plan.get('figure_code_regions', {}).get(key, []))
+        if not figure_code.issubset({r['id'] for r in mapping['regions'] if r['kind'] == 'figure'}):
+            raise ValueError(f'{key}: unknown figure containing code')
+        if regions | mixed | figure_code != prose_regions | {r for item in code.values() for r in item['region_ids']}:
             raise ValueError(f'{key}: incomplete mapped code coverage')
         entries = []
         for group, spec in groups.items():
