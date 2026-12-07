@@ -3216,14 +3216,16 @@
           "opening-integer-division-example"
         ],
         "format": "f",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 2 internal breaks. Each assignment occupies a separate statement row. The final assignment illustrates the division."
       },
       "real-division-example": {
         "blocks": [
           "opening-real-division-example"
         ],
         "format": "f",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 2 internal breaks. Each assignment occupies a separate statement row. The final assignment illustrates the division."
       },
       "transcendence-demonstration": {
         "anchor": "opening-closing",
@@ -3341,7 +3343,8 @@
         ],
         "notes": [
           "All 13 FORMAT statements retain a separate fixed-form continuation record, including the digit 2 in column six for label 44. The WRITE for label 45 ends the left panel and the FORMAT starts the right. The output band follows END and is exported separately."
-        ]
+        ],
+        "boundary_review": "Keep 87 internal breaks. The 13 fixed-form continuation rows have a marker in column six. Preserve the break and column positions for the compiler. Comment banners retain their own rows."
       },
       "transcendence-output": {
         "anchor": "ending-output-caption",
@@ -3392,7 +3395,8 @@
               "  -.50       -26.477400"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep 37 internal breaks. The 13 heading/result pairs occupy distinct output rows. Blank rows separate output groups."
       },
       "square-root-example": {
         "anchor": "opening-sqrt-explanation",
@@ -3416,7 +3420,8 @@
         ],
         "notes": [
           "Keep the A-marked continuation of FORMAT 34. The separate output panel prints its SQRT(A) heading and the pair of values on successive rows."
-        ]
+        ],
+        "boundary_review": "Keep 7 internal breaks. The 1 fixed-form continuation row has a marker in column six. Preserve the break and column positions for the compiler. Comment banners retain their own rows."
       },
       "square-root-output": {
         "anchor": "opening-sqrt-explanation",
@@ -3431,7 +3436,8 @@
               "   5.0          2.236070"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep 1 internal break. The 1 heading/result pair occupies distinct output rows."
       },
       "intrinsic-demonstration": {
         "anchor": "opening-type-heading",
@@ -3639,7 +3645,8 @@
         "notes": [
           "Printed output includes two NINT results without corresponding statements in the printed source, and gives -191 for ISIGN(-191,1). Retain both readings.",
           "Keep all 17 marked FORMAT continuations. F, I, X, S and D occur in column six as well as A. For labels 20 through 23 the continuation starts with a quoted function heading before the numeric descriptors."
-        ]
+        ],
+        "boundary_review": "Keep 127 internal breaks. The 17 fixed-form continuation rows have a marker in column six. Preserve the break and column positions for the compiler. Comment banners retain their own rows."
       },
       "intrinsic-output": {
         "anchor": "opening-round-explanation",
@@ -3759,7 +3766,8 @@
         ],
         "notes": [
           "Printed output includes two NINT results without corresponding statements in the printed source, and gives -191 for ISIGN(-191,1). Retain both readings."
-        ]
+        ],
+        "boundary_review": "Keep 54 internal breaks. The 21 heading/result pairs occupy distinct output rows. Blank rows separate output groups."
       }
     },
     "0006": {

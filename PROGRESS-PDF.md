@@ -9562,3 +9562,11 @@ sequence. Its 17 additional rows carry report headings, totals and the
 symbol table. In the BASIC compiler listing the two HOME calls match
 the standalone example, and the unaddressed CALL $FADA occupies its own
 instruction row. All 111 October reader entries matched the prior build.
+
+October 1984 article 0019, Fortran mathematical functions. Recorded
+317 Keep boundaries in eight source and output exports. The three
+longer programs use 31 column-six continuation markers in total.
+Removing these breaks would move the markers into the statement text.
+The thirteen transcendental examples print thirteen heading/result
+pairs. The square-root example also prints its heading above the
+value. All 111 October exports matched the preceding build.
