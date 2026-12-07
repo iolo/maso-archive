@@ -8138,3 +8138,9 @@ March 1987 article 0010 and April 1987 article 0027. In assembly lists
 The Pascal heap sort ends at end. followed by an empty row. Keep all
 66 breaks. Rebuilt both volumes and matched all 41 article entries
 to the collection reader.
+
+April 1987, article 0018. Reviewed MSX BASIC interpreter blocks 5, 6
+and 4 on pages 126–129. Keep the 42, 77 and 197 remaining breaks.
+The restored rows distinguish first-column comments and addressed
+instructions from the previously joined indented comment continuations.
+Rebuilt the volume and matched its article entries to the collection reader.

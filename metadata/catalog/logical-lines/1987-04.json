@@ -2156,7 +2156,8 @@
             "replacement": "6317 2A A7 F6   LD HL,(F6A7H)    ;temporary for statement code. NEWSTT saves [H,L] here for input and ^C,\"LET\" saves variable pointers here, for \"FOR\" \"NEXT\" saves its text pointer here,CLEARC saves [H,L] here.",
             "reason": "Indented semicolons continue the comment beside the same disassembled instruction."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 42 internal breaks. Each logical row starts with an instruction address or a semicolon in the first column. Indented continuations of instruction comments are already joined."
       },
       "p127x2": {
         "items": [
@@ -2206,7 +2207,8 @@
             "replacement": "4B09 22 64 F8   LD (F864H),HL    ;[PTRFIL],points to file data of selected file.",
             "reason": "Indented semicolons continue the comment beside the same disassembled instruction."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 77 internal breaks. Each logical row starts with an instruction address or a semicolon in the first column. Indented continuations of instruction comments are already joined."
       },
       "p127x7": {
         "items": [
@@ -2323,7 +2325,8 @@
             "replacement": "4241 22 BC F6   LD (F6BCH),HL   ;[TEMP2],formula evaluator. must be preserved by fout and user-defined functions array variable handler temporary.",
             "reason": "Indented semicolons continue the comment beside the same disassembled instruction."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 197 internal breaks. Each logical row starts with an instruction address or a semicolon in the first column. Indented continuations of instruction comments are already joined."
       }
     },
     "0020": {
