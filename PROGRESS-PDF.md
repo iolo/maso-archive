@@ -9987,3 +9987,9 @@ multi-line examples. In primary question 27, the same integers appear
 in different row and column orders by design. In open question 20,
 each choice contains four BASIC statements ending in NEXT K. The April
 reader export matched the preceding build.
+
+April 1985 articles 0006, 0024, 0029 and 0033. Verified seven
+assembly listings. The DD and FD prefixes in article 0029 are separate
+DEFB source directives. Article 0006 spreads one explanatory comment
+across four complete instructions, each with its own operand. The
+April reader matched its preceding export.
