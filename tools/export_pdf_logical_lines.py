@@ -385,7 +385,12 @@ def export(plan, output, reader=None):
                 ids = spec['blocks']
                 if not ids or len(ids) != len(set(ids)):
                     raise ValueError(f'Expected distinct source blocks: {group}')
-                text = apply_joins(''.join(blocks[block_id] for block_id in ids), spec, group)
+                parts = [blocks[block_id] for block_id in ids]
+                if spec.get('block_rows'):
+                    text = '\n'.join(part.removesuffix('\n') for part in parts) + '\n'
+                else:
+                    text = ''.join(parts)
+                text = apply_joins(text, spec, group)
                 if 'numbered_segments' in spec:
                     segments = spec['numbered_segments']
                     if ids != [block for name in segments for block in source_groups[name]['block_ids']]:

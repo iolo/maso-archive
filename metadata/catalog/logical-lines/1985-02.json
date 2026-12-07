@@ -2555,6 +2555,149 @@
           }
         ]
       }
+    },
+    "0002": {
+      "housekeeping-basic": {
+        "blocks": [
+          "housekeeping-basic"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "list1": {
+        "blocks": [
+          "list1-sourceheader",
+          "list1-001-039",
+          "list1-040-068",
+          "list1-069",
+          "list1-070-076",
+          "list1-077-089",
+          "list1-090-097",
+          "list1-098-136",
+          "list1-137-157",
+          "list1-158-160",
+          "list1-161-164",
+          "list1-165-178",
+          "list1-179-192",
+          "list1-193-195",
+          "list1-196-219",
+          "list1-220-270",
+          "list1-271-294",
+          "list1-295-301",
+          "list1-302-305",
+          "list1-306-348",
+          "list1-349-401",
+          "list1-402-421",
+          "list1-422-432"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "list2": {
+        "blocks": [
+          "list2-left",
+          "list2-middle",
+          "list2-right"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "50  PRINT CHR$ (4)\"BLOAD SPEED\n    TEXT,A$8E00\"",
+            "replacement": "50  PRINT CHR$ (4)\"BLOAD SPEED TEXT,A$8E00\""
+          }
+        ]
+      }
+    },
+    "0003": {
+      "savem-example": {
+        "blocks": [
+          "savem-example"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "SAVEM “BACK MUSIC,” & H\n7C9D, &H7 F78",
+            "replacement": "SAVEM “BACK MUSIC,” & H7C9D, &H7 F78"
+          }
+        ],
+        "block_rows": true
+      },
+      "patch-dump": {
+        "blocks": [
+          "patch-dump"
+        ],
+        "format": "txt",
+        "joins": [],
+        "block_rows": true
+      },
+      "patch-assembly": {
+        "blocks": [
+          "patch-assembly"
+        ],
+        "format": "asm",
+        "joins": [],
+        "block_rows": true
+      },
+      "dim-command": {
+        "blocks": [
+          "dim-command"
+        ],
+        "format": "txt",
+        "joins": [],
+        "block_rows": true
+      },
+      "clear-command": {
+        "blocks": [
+          "clear-command"
+        ],
+        "format": "txt",
+        "joins": [],
+        "block_rows": true
+      },
+      "list1": {
+        "blocks": [
+          "list1-sourceheader",
+          "list1-0000-0024",
+          "list1-0025-0050",
+          "list1-0051-0077",
+          "list1-0078-0103",
+          "list1-0104-0130",
+          "list1-0131-0156",
+          "list1-0157-0183",
+          "list1-0184-0209",
+          "list1-0210-0236",
+          "list1-0237-0262",
+          "list1-0263-0289",
+          "list1-0290-0315",
+          "list1-0316-0342",
+          "list1-0343-0368",
+          "list1-0369-0395",
+          "list1-0396-0421",
+          "list1-0422-0439"
+        ],
+        "format": "txt",
+        "joins": [],
+        "block_rows": true
+      },
+      "list2": {
+        "blocks": [
+          "list2-0010-0230",
+          "list2-0240-0450",
+          "list2-0450-cont-0480"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "450 LINE (127+(S/2), 95+(C/2)) - (127+S,95+C),\n    PSET, H, BF",
+            "replacement": "450 LINE (127+(S/2), 95+(C/2)) - (127+S,95+C), PSET, H, BF"
+          },
+          {
+            "match": "460 LINE (127+(S/2), 95+(C/2)) - (127+S,95+C),\n    PSET, (1-H), B",
+            "replacement": "460 LINE (127+(S/2), 95+(C/2)) - (127+S,95+C), PSET, (1-H), B"
+          }
+        ],
+        "block_rows": true
+      }
     }
   }
 }
