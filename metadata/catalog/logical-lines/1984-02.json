@@ -5024,6 +5024,14 @@
             "match": "1030 X5 = 41:Y5 = 15:X6 = 169:Y6 =\n     15",
             "replacement": "1030 X5 = 41:Y5 = 15:X6 = 169:Y6 = 15"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "270 D = D - 1: IF D =0 THEN D = 4\n\n1030 X5 = 41:Y5 = 15:X6 = 169:Y6 = 15",
+            "replacement": "270 D = D - 1: IF D =0 THEN D = 4\n1030 X5 = 41:Y5 = 15:X6 = 169:Y6 = 15",
+            "reason": "Erratum 3 identifies these two replacement statements by number. Keep one newline between them and omit the extra printed space."
+          }
         ]
       },
       "patch-time": {

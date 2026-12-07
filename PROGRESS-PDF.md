@@ -5444,3 +5444,9 @@ segment and 100 from the ending. Its three additional rows are the
 recorded blank display rows after lines 1680, 1870 and 2030. The audit
 now follows the export recipe's numbered segment order and checks the
 Keep decisions at those positions across the complete program.
+
+February 1984 article 0040, erratum 3. The introduction identifies two
+replacement lines for 3차원의 미로, 270 and 1030. Both physical wraps
+were already joined. Remove the empty display row between the two
+statements in the copyable patch. Both complete labels now match the
+index, and the catalog retains the exact before-and-after separator.
