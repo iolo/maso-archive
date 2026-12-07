@@ -9393,3 +9393,11 @@ instruction row, even across INTER-/SECTIONS. The two assembly listings
 repeat the same two-row publication credit. In CMP16 the continued
 comments each have their own aligned semicolon. All 196 May reader
 entries matched the preceding verified export.
+
+June 1984 articles 0029, 0031 and 0043. Recorded 86 Keep breaks in
+three hex dumps and four pairs of addressed and source-only examples.
+Compared all twelve source instructions with their addressed rows.
+Examples 2 and 4 both print 13B5 after the three-byte call at 13B1.
+The article 0043 monitor dump skips 7CB5. The explicit addresses
+establish the surviving boundaries in both cases. All 152 rebuilt June
+reader entries matched the existing reader.

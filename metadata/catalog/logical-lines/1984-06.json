@@ -2973,23 +2973,28 @@
     "0029": {
       "example-1": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 2 internal breaks. The two calls and final relative jump match the three source rows."
       },
       "example-2": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 2 internal breaks. The two calls and final relative jump match the three source rows. The final printed address is 13B5 after the three-byte call at 13B1."
       },
       "example-3": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 2 internal breaks. The two calls and final absolute call match the three source rows."
       },
       "example-4": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 2 internal breaks. The two calls and final absolute call match the three source rows. The final printed address is 13B5 after the three-byte call at 13B1."
       },
       "hex-data": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 56 internal breaks. A blank row separates the addressed runs starting at 9500 and A000. Each run advances by the preceding row length."
       },
       "relocator-assembly": {
         "format": "txt",
@@ -3005,7 +3010,8 @@
         "scan_assembly_columns": {
           "prefix": "^[0-9A-F]{4} (?:[0-9A-F]{2} ){2,3} *",
           "rows": 3
-        }
+        },
+        "boundary_review": "Keep 2 internal breaks. Each source instruction corresponds to one addressed instruction in the companion listing."
       },
       "example-2-source": {
         "blocks": [
@@ -3016,7 +3022,8 @@
         "scan_assembly_columns": {
           "prefix": "^[0-9A-F]{4} (?:[0-9A-F]{2} ){2,3} *",
           "rows": 3
-        }
+        },
+        "boundary_review": "Keep 2 internal breaks. Each source instruction corresponds to one addressed instruction in the companion listing."
       },
       "example-3-source": {
         "blocks": [
@@ -3027,7 +3034,8 @@
         "scan_assembly_columns": {
           "prefix": "^[0-9A-F]{4} (?:[0-9A-F]{2} ){2,3} *",
           "rows": 3
-        }
+        },
+        "boundary_review": "Keep 2 internal breaks. Each source instruction corresponds to one addressed instruction in the companion listing."
       },
       "example-4-source": {
         "blocks": [
@@ -3038,7 +3046,8 @@
         "scan_assembly_columns": {
           "prefix": "^[0-9A-F]{4} (?:[0-9A-F]{2} ){2,3} *",
           "rows": 3
-        }
+        },
+        "boundary_review": "Keep 2 internal breaks. Each source instruction corresponds to one addressed instruction in the companion listing."
       },
       "relocator-assembly-source": {
         "blocks": [
@@ -3092,7 +3101,8 @@
       },
       "hex-routine": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 7 internal breaks. The addresses advance by eight from C000 through C038."
       }
     },
     "0032": {
@@ -3959,7 +3969,8 @@
       "first-listing": {},
       "hex-monitor": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 7 internal breaks. Each row has an explicit address. The jump from 7CAD to 7CBD leaves a gap at 7CB5. No row has been supplied for that address."
       },
       "list5550-answer": {
         "format": "txt",
