@@ -439,6 +439,1036 @@
         ],
         "format": "bas"
       }
+    },
+    "0047": {
+      "primary-q08-program": {
+        "items": [
+          "primary-q08-listing"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          3
+        ]
+      },
+      "primary-q08-choices": {
+        "items": [
+          "primary-q08-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          4,
+          4
+        ]
+      },
+      "primary-q21-program": {
+        "items": [
+          "primary-q21-listing"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          4
+        ]
+      },
+      "primary-q21-choices": {
+        "items": [
+          "primary-q21-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          5,
+          5
+        ]
+      },
+      "primary-q22-program": {
+        "items": [
+          "primary-q22-listing"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          9
+        ]
+      },
+      "primary-q22-choices": {
+        "items": [
+          "primary-q22-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          10,
+          10
+        ]
+      },
+      "primary-q23-program": {
+        "items": [
+          "primary-q23-listing"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          7
+        ]
+      },
+      "primary-q23-choices": {
+        "items": [
+          "primary-q23-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          8,
+          8
+        ]
+      },
+      "primary-q24-program": {
+        "items": [
+          "primary-q24-listing"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          3
+        ]
+      },
+      "primary-q24-choices": {
+        "items": [
+          "primary-q24-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          4,
+          4
+        ]
+      },
+      "primary-q25-program": {
+        "items": [
+          "primary-q25-listing"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          9
+        ]
+      },
+      "primary-q25-choices": {
+        "items": [
+          "primary-q25-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          10,
+          10
+        ]
+      },
+      "primary-q27-program": {
+        "items": [
+          "primary-q27-listing"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          9
+        ]
+      },
+      "primary-q27-choices": {
+        "items": [
+          "primary-q27-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          10,
+          19
+        ]
+      },
+      "primary-q28-program": {
+        "items": [
+          "primary-q28-listing"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          3
+        ]
+      },
+      "primary-q28-choices": {
+        "items": [
+          "primary-q28-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          4,
+          4
+        ]
+      },
+      "primary-q29-program": {
+        "items": [
+          "primary-q29-listing"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          10
+        ]
+      },
+      "primary-q29-choices": {
+        "items": [
+          "primary-q29-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          11,
+          14
+        ]
+      },
+      "primary-q30-program": {
+        "items": [
+          "primary-q30-listing"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          7
+        ]
+      },
+      "primary-q30-choices": {
+        "items": [
+          "primary-q30-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          8,
+          9
+        ]
+      },
+      "primary-q31-program": {
+        "items": [
+          "primary-q31-listing"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          4
+        ]
+      },
+      "primary-q31-choices": {
+        "items": [
+          "primary-q31-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          5,
+          5
+        ]
+      },
+      "primary-q32-program": {
+        "items": [
+          "primary-q32-listing"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          6
+        ]
+      },
+      "primary-q32-choices": {
+        "items": [
+          "primary-q32-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          7,
+          7
+        ]
+      },
+      "primary-q33-program": {
+        "items": [
+          "primary-q33-listing"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          7
+        ]
+      },
+      "primary-q33-choices": {
+        "items": [
+          "primary-q33-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          8,
+          8
+        ]
+      },
+      "middle-q01-program": {
+        "items": [
+          "middle-q01-listing"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          4
+        ]
+      },
+      "middle-q01-choices": {
+        "items": [
+          "middle-q01-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          5,
+          5
+        ]
+      },
+      "middle-q07-program": {
+        "items": [
+          "middle-q07-listing"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          7
+        ]
+      },
+      "middle-q07-choices": {
+        "items": [
+          "middle-q07-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          8,
+          8
+        ]
+      },
+      "middle-q15-program": {
+        "items": [
+          "middle-q15-listing"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          7
+        ]
+      },
+      "middle-q15-choices": {
+        "items": [
+          "middle-q15-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          8,
+          15
+        ]
+      },
+      "middle-q16-question": {
+        "items": [
+          "middle-q16-listing"
+        ],
+        "format": "txt"
+      },
+      "middle-q20-program": {
+        "items": [
+          "middle-q20-listing"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          1
+        ]
+      },
+      "middle-q20-choices": {
+        "items": [
+          "middle-q20-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          2,
+          3
+        ]
+      },
+      "middle-q24-question": {
+        "items": [
+          "middle-q24-listing"
+        ],
+        "format": "txt"
+      },
+      "middle-q25-program": {
+        "items": [
+          "middle-q25-listing"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          6
+        ]
+      },
+      "middle-q25-choices": {
+        "items": [
+          "middle-q25-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          7,
+          7
+        ]
+      },
+      "middle-q26-question": {
+        "items": [
+          "middle-q26-listing"
+        ],
+        "format": "txt"
+      },
+      "middle-q27-program": {
+        "items": [
+          "middle-q27-listing"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          9
+        ]
+      },
+      "middle-q27-choices": {
+        "items": [
+          "middle-q27-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          10,
+          10
+        ]
+      },
+      "middle-q28-program": {
+        "items": [
+          "middle-q28-listing"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          4
+        ]
+      },
+      "middle-q28-choices": {
+        "items": [
+          "middle-q28-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          5,
+          5
+        ]
+      },
+      "middle-q30-program": {
+        "items": [
+          "middle-q30-listing"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          11
+        ]
+      },
+      "middle-q30-choices": {
+        "items": [
+          "middle-q30-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          12,
+          23
+        ]
+      },
+      "middle-q31-program": {
+        "items": [
+          "middle-q31-listing"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          4
+        ]
+      },
+      "middle-q31-choices": {
+        "items": [
+          "middle-q31-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          5,
+          5
+        ]
+      },
+      "middle-q32-program": {
+        "items": [
+          "middle-q32-listing"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          3
+        ]
+      },
+      "middle-q32-choices": {
+        "items": [
+          "middle-q32-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          4,
+          4
+        ]
+      },
+      "high-q04-question": {
+        "items": [
+          "high-q04-listing"
+        ],
+        "format": "txt"
+      },
+      "high-q07-program": {
+        "items": [
+          "high-q07-listing"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          7
+        ]
+      },
+      "high-q07-choices": {
+        "items": [
+          "high-q07-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          8,
+          12
+        ]
+      },
+      "high-q10-program": {
+        "items": [
+          "high-q10-listing"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          7
+        ]
+      },
+      "high-q10-choices": {
+        "items": [
+          "high-q10-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          8,
+          8
+        ]
+      },
+      "high-q11-question": {
+        "items": [
+          "high-q11-listing"
+        ],
+        "format": "txt"
+      },
+      "high-q18-program": {
+        "items": [
+          "high-q18-listing"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          5
+        ]
+      },
+      "high-q18-choices": {
+        "items": [
+          "high-q18-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          6,
+          6
+        ]
+      },
+      "high-q19-program": {
+        "items": [
+          "high-q19-listing"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          7
+        ]
+      },
+      "high-q19-choices": {
+        "items": [
+          "high-q19-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          8,
+          8
+        ]
+      },
+      "high-q20-program": {
+        "items": [
+          "high-q20-listing"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          9
+        ]
+      },
+      "high-q20-choices": {
+        "items": [
+          "high-q20-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          10,
+          10
+        ]
+      },
+      "high-q22-program": {
+        "items": [
+          "high-q22-listing"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          7
+        ]
+      },
+      "high-q22-choices": {
+        "items": [
+          "high-q22-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          8,
+          8
+        ]
+      },
+      "high-q24-program": {
+        "items": [
+          "high-q24-listing"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          7
+        ]
+      },
+      "high-q24-choices": {
+        "items": [
+          "high-q24-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          8,
+          11
+        ]
+      },
+      "high-q25-program": {
+        "items": [
+          "high-q25-listing"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          5
+        ]
+      },
+      "high-q25-choices": {
+        "items": [
+          "high-q25-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          6,
+          9
+        ]
+      },
+      "high-q28-program": {
+        "items": [
+          "high-q28-listing"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          10
+        ]
+      },
+      "high-q28-choices": {
+        "items": [
+          "high-q28-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          11,
+          14
+        ]
+      },
+      "high-q29-program": {
+        "items": [
+          "high-q29-listing"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          8
+        ]
+      },
+      "high-q29-choices": {
+        "items": [
+          "high-q29-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          9,
+          12
+        ]
+      },
+      "high-q31-question": {
+        "items": [
+          "high-q31-listing"
+        ],
+        "format": "txt"
+      },
+      "high-q33-program": {
+        "items": [
+          "high-q33-listing"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          6
+        ]
+      },
+      "high-q33-choices": {
+        "items": [
+          "high-q33-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          7,
+          10
+        ]
+      },
+      "open-q02-program": {
+        "items": [
+          "open-q02-listing"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          5
+        ]
+      },
+      "open-q02-choices": {
+        "items": [
+          "open-q02-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          6,
+          9
+        ]
+      },
+      "open-q04-program": {
+        "items": [
+          "open-q04-listing"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          8
+        ]
+      },
+      "open-q04-choices": {
+        "items": [
+          "open-q04-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          9,
+          18
+        ]
+      },
+      "open-q07-program": {
+        "items": [
+          "open-q07-listing"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          6
+        ]
+      },
+      "open-q07-choices": {
+        "items": [
+          "open-q07-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          7,
+          10
+        ]
+      },
+      "open-q10-question": {
+        "items": [
+          "open-q10-listing"
+        ],
+        "format": "txt"
+      },
+      "open-q13-input": {
+        "items": [
+          "open-q13-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          1,
+          4
+        ]
+      },
+      "open-q13-program": {
+        "items": [
+          "open-q13-listing"
+        ],
+        "format": "bas",
+        "item_rows": [
+          5,
+          11
+        ]
+      },
+      "open-q13-choices": {
+        "items": [
+          "open-q13-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          12,
+          17
+        ]
+      },
+      "open-q17-program": {
+        "items": [
+          "open-q17-listing"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          7
+        ]
+      },
+      "open-q17-choices": {
+        "items": [
+          "open-q17-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          8,
+          8
+        ]
+      },
+      "open-q19-program": {
+        "items": [
+          "open-q19-listing"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          6
+        ]
+      },
+      "open-q19-choices": {
+        "items": [
+          "open-q19-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          7,
+          7
+        ]
+      },
+      "open-q20-program": {
+        "items": [
+          "open-q20-listing"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          11
+        ]
+      },
+      "open-q20-choices": {
+        "items": [
+          "open-q20-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          12,
+          28
+        ]
+      },
+      "open-q21-program": {
+        "items": [
+          "open-q21-listing"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          6
+        ]
+      },
+      "open-q21-separator": {
+        "items": [
+          "open-q21-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          7,
+          7
+        ]
+      },
+      "open-q21-second-program": {
+        "items": [
+          "open-q21-listing"
+        ],
+        "format": "bas",
+        "item_rows": [
+          8,
+          14
+        ]
+      },
+      "open-q21-choices": {
+        "items": [
+          "open-q21-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          15,
+          15
+        ]
+      },
+      "open-q22-program": {
+        "items": [
+          "open-q22-listing"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          10
+        ]
+      },
+      "open-q22-choices": {
+        "items": [
+          "open-q22-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          11,
+          17
+        ]
+      },
+      "open-q23-program": {
+        "items": [
+          "open-q23-listing"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          11
+        ]
+      },
+      "open-q23-choices": {
+        "items": [
+          "open-q23-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          12,
+          15
+        ]
+      },
+      "open-q28-program": {
+        "items": [
+          "open-q28-listing"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          3
+        ]
+      },
+      "open-q28-choices": {
+        "items": [
+          "open-q28-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          4,
+          4
+        ]
+      },
+      "open-q30-program": {
+        "items": [
+          "open-q30-listing"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          4
+        ]
+      },
+      "open-q30-choices": {
+        "items": [
+          "open-q30-listing"
+        ],
+        "format": "txt",
+        "item_rows": [
+          5,
+          5
+        ]
+      }
     }
+  },
+  "mixed_prose_regions": {
+    "0047": [
+      "questions-242b",
+      "questions-243a",
+      "questions-243b",
+      "questions-244a",
+      "questions-244b",
+      "questions-245a",
+      "questions-245b",
+      "questions-247a",
+      "questions-247b",
+      "questions-248a",
+      "questions-248b",
+      "questions-249a",
+      "questions-249b",
+      "questions-250a",
+      "questions-250b",
+      "questions-252a",
+      "questions-252b",
+      "questions-253a",
+      "questions-253b",
+      "questions-254a",
+      "questions-254b",
+      "questions-255a",
+      "questions-255b",
+      "questions-257a",
+      "questions-257b",
+      "questions-258a",
+      "questions-258b",
+      "questions-259a",
+      "questions-259b",
+      "questions-260a",
+      "questions-260b",
+      "questions-261a"
+    ]
   }
 }

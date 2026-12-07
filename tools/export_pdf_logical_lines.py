@@ -441,11 +441,26 @@ def export_reading_items(plan, output, reader):
                             for k in ('map', 'reading')]
         code = {i['id']: i for i in reading['items'] if i['kind'] == 'code'}
         prose = {i['id']: i['text'] for i in reading['items'] if i['kind'] == 'prose'}
-        used = [item for spec in groups.values() for item in spec.get('items', [])]
+        used = [item for spec in groups.values() if 'item_rows' not in spec for item in spec.get('items', [])]
+        sliced = {}
+        for spec in groups.values():
+            if 'item_rows' in spec:
+                item, = spec['items']
+                first, last = spec['item_rows']
+                if first != sliced.get(item, 0) + 1 or last < first:
+                    raise ValueError(f'{key}/{item}: overlapping or missing reader rows')
+                sliced[item] = last
+        for item, last in sliced.items():
+            if last != len(code[item]['text'].splitlines()):
+                raise ValueError(f'{key}/{item}: incomplete reader row coverage')
+            used.append(item)
         if sorted(used) != sorted(code):
             raise ValueError(f'{key}: incomplete or duplicate reader code')
         regions = {r['id'] for r in mapping['regions'] if r['kind'] == 'code'}
-        if regions != {r for item in code.values() for r in item['region_ids']}:
+        mixed = set(plan.get('mixed_prose_regions', {}).get(key, []))
+        if not mixed.issubset({r['id'] for r in mapping['regions'] if r['kind'] == 'prose'}):
+            raise ValueError(f'{key}: unknown mixed prose region')
+        if regions | mixed != {r for item in code.values() for r in item['region_ids']}:
             raise ValueError(f'{key}: incomplete mapped code coverage')
         entries = []
         for group, spec in groups.items():
@@ -473,7 +488,12 @@ def export_reading_items(plan, output, reader):
                 ids = spec['items']
                 if not ids or ids != [i for i in code if i in ids]:
                     raise ValueError(f'{key}/{group}: missing or reordered reader items')
-                text = logical_text([code[i] for i in ids], spec)
+                if 'item_rows' in spec:
+                    first, last = spec['item_rows']
+                    rows = code[ids[0]]['text'].splitlines()[first - 1:last]
+                    text = logical_text([{'text': '\n'.join(rows)}], spec)
+                else:
+                    text = logical_text([code[i] for i in ids], spec)
                 if 'scan_assembly_columns' in spec:
                     text = scan_assembly_source(text, spec['scan_assembly_columns'])
                 if 'numbered_rem_source' in spec:

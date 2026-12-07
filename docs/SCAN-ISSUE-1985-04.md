@@ -89,3 +89,15 @@ Hungry Pacman spans six. Each forms one increasing sequence of BASIC
 line numbers. Three REM title boxes in the other grade-processing
 article retain their displayed rows. Their source spacing and line
 encoding remain Uncertain. All 51 downloads matched their reader text.
+
+### Nationwide computer contest preliminary examination
+
+The appendix has 53 listing items in 32 mapped question regions. Its
+102 downloads include 47 numbered BASIC exercises. The accompanying
+material preserves answer choices, incomplete statements, and the
+spacing of alternative outputs. Open-division question 13 keeps the
+input array separate from the program and its possible outputs.
+Question 21 has two programs that both begin at line 10. Each can
+be copied separately. Concatenating each panel's exports in order
+reproduced its full archived reading item byte for byte. All 153
+April downloads matched their generated reader text.
