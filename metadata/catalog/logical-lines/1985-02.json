@@ -385,6 +385,240 @@
           }
         ]
       }
+    },
+    "0026": {
+      "listing1": {
+        "blocks": [
+          "listing1-a",
+          "listing1-b"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "1170 IF PEEK (36) = H% + LEN (P$) - 1 THEN 1\n290",
+            "replacement": "1170 IF PEEK (36) = H% + LEN (P$) - 1 THEN 1290"
+          }
+        ]
+      },
+      "listing2": {
+        "blocks": [
+          "listing2-a",
+          "listing2-b"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "integer-code": {
+        "blocks": [
+          "integer-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "real-code": {
+        "blocks": [
+          "real-code"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "1230 IF (A$<\"0\" OR A$>\"9\") AND (A$<>\"-\") AND (\nA$<>\".\") THEN 1290",
+            "replacement": "1230 IF (A$<\"0\" OR A$>\"9\") AND (A$<>\"-\") AND (A$<>\".\") THEN 1290"
+          }
+        ]
+      },
+      "mixed-code": {
+        "blocks": [
+          "mixed-code"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "1230 IF (A$<\"0\" OR A$>\"9\") AND (A$<\"A\" OR A$>\"\nZ\") AND (A$<>\"⟦공백 폭 미확인⟧\") THEN 1290",
+            "replacement": "1230 IF (A$<\"0\" OR A$>\"9\") AND (A$<\"A\" OR A$>\"Z\") AND (A$<>\"⟦공백 폭 미확인⟧\") THEN 1290"
+          }
+        ]
+      },
+      "dispatch-code": {
+        "blocks": [
+          "dispatch-code"
+        ],
+        "format": "bas",
+        "joins": []
+      }
+    },
+    "0027": {
+      "calculation": {
+        "blocks": [
+          "calculation"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "hex-example-code": {
+        "blocks": [
+          "hex-example-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "decimal-example-code": {
+        "blocks": [
+          "decimal-example-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "output-code": {
+        "blocks": [
+          "output-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "arithmetic": {
+        "blocks": [
+          "arithmetic"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0028": {
+      "key-code": {
+        "blocks": [
+          "key-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "beep-code": {
+        "blocks": [
+          "beep-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "play-code": {
+        "blocks": [
+          "play-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "listing1": {
+        "blocks": [
+          "listing1-a",
+          "listing1-b"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "listing2": {
+        "blocks": [
+          "listing2"
+        ],
+        "format": "bas",
+        "joins": []
+      }
+    },
+    "0029": {
+      "mini-monitor": {
+        "blocks": [
+          "listing-a",
+          "listing-b",
+          "listing-c",
+          "listing-d"
+        ],
+        "format": "bas",
+        "joins": []
+      }
+    },
+    "0050": {
+      "list1": {
+        "blocks": [
+          "list1"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "list2": {
+        "blocks": [
+          "list2"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "list3": {
+        "blocks": [
+          "list3"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "list4": {
+        "blocks": [
+          "list4"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "list5a": {
+        "blocks": [
+          "list5a"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "list5b": {
+        "blocks": [
+          "list5b"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "list6": {
+        "blocks": [
+          "list6"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "list7": {
+        "blocks": [
+          "list7"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "list8": {
+        "blocks": [
+          "list8"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "list9": {
+        "blocks": [
+          "list9"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "list10": {
+        "blocks": [
+          "list10"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "list11": {
+        "blocks": [
+          "list11"
+        ],
+        "format": "bas",
+        "joins": []
+      }
     }
   }
 }
