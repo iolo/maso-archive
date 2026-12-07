@@ -6784,3 +6784,8 @@ examples. Keep 110 boundaries. Both editor screens reach 8080 in
 eight-address steps. The input screen leaves that row empty and the
 insertion screen fills it partially. Each screen separates the controls
 from the memory rows. All 26 June reader article projections matched.
+
+June 1985 article 0026, page 48, HRCG prompts. The archived prompts
+region shows one count question on two rows. Its origin remains
+Uncertain. Keep the break after the response 1, where the program
+asks separately for the filename. All 26 June reader projections matched.

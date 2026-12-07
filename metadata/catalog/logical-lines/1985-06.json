@@ -503,7 +503,19 @@
         "items": [
           "prompts-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "HOW MANY ALTERNATE CHRACTER SETS\nWOULD YOU LIKE (0-9)? 1",
+            "reason": "Page 48, region prompts, prints one question on two left-aligned rows. The first row stops well before the box edge. The article describes the HRCG interaction but gives no output statement establishing the origin of this break."
+          },
+          {
+            "decision": "Keep",
+            "match": "WOULD YOU LIKE (0-9)? 1\nNAME OF CHARACTER SET 1?BYTE.SET",
+            "reason": "The answer 1 completes the count prompt. The following row asks for the name of character set 1 and records the filename response."
+          }
+        ]
       },
       "version-1": {
         "items": [
