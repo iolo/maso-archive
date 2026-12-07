@@ -2279,5 +2279,22 @@
         "boundary_review": "Keep 18 internal breaks. The A–E column header precedes consecutively numbered worksheet rows. Empty cells retain their row positions."
       }
     }
+  },
+  "figure_listing_references": {
+    "0001": {
+      "b-flow-4": {
+        "role": "flowchart",
+        "files": [
+          "b-listing-4.asm"
+        ]
+      },
+      "b-shape-data": {
+        "role": "shape table",
+        "files": [
+          "b-listing-5.asm",
+          "b-listing-6.asm"
+        ]
+      }
+    }
   }
 }

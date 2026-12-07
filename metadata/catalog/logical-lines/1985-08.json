@@ -2154,5 +2154,37 @@
     "0002": [
       "jump-map-labels"
     ]
+  },
+  "figure_listing_references": {
+    "0001": {
+      "p71-f1": {
+        "role": "flowchart and output",
+        "files": [
+          "p69-c1-1.asm"
+        ]
+      }
+    },
+    "0002": {
+      "run2": {
+        "role": "output",
+        "files": [
+          "list2-1.bas"
+        ]
+      },
+      "screen8": {
+        "role": "output",
+        "files": [
+          "list8-1.bas"
+        ]
+      }
+    },
+    "0015": {
+      "output": {
+        "role": "output",
+        "files": [
+          "program-1.bas"
+        ]
+      }
+    }
   }
 }

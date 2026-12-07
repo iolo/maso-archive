@@ -1044,6 +1044,7 @@ def reader_inventory(data, projection):
                 exports_by_page_asset.setdefault((region[page_key], digest), set()).update(filenames)
             if region.get('kind') == 'code' and page_key in region:
                 code_on_page.setdefault(region[page_key], []).append((region, filenames))
+        references = dict(catalog.get('figure_listing_references', {}).get(key, {}))
         reviewed_panels = {}
         if evidence_file := catalog.get('figure_boundary_evidence', {}).get(key):
             evidence_path = Path('metadata/catalog/logical-lines') / evidence_file
@@ -1064,6 +1065,10 @@ def reader_inventory(data, projection):
             record = dict(**source, kind='figure', figure=figure['id'], regions=figure['region_ids'],
                        caption=figure.get('caption') or '', asset=figure.get('asset'), related_exports=sorted(related),
                        enclosed_code_exports=enclosed)
+            if reference := references.pop(figure['id'], None):
+                if not set(reference['files']) <= files:
+                    raise ValueError(f'Caption references a missing listing: {figure["id"]}')
+                record['listing_reference'] = reference
             if panel := reviewed_panels.pop(figure['id'], None):
                 if panel['region'] not in record['regions']:
                     raise ValueError(f'Reviewed region differs: {panel["region"]}')
@@ -1085,6 +1090,8 @@ def reader_inventory(data, projection):
             if spans:
                 record['keep_addressed_caption_rows'] = spans
             yield record
+        if references:
+            raise ValueError(f'Missing referenced figures: {sorted(references)}')
         if reviewed_panels:
             raise ValueError(f'Missing reviewed dump figures: {sorted(reviewed_panels)}')
         for i, b in blocks.items():

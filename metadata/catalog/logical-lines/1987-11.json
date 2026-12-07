@@ -1344,5 +1344,15 @@
     "0035": [
       "session"
     ]
+  },
+  "figure_listing_references": {
+    "0003": {
+      "exec": {
+        "role": "output",
+        "files": [
+          "src.bas"
+        ]
+      }
+    }
   }
 }

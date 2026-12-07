@@ -1641,5 +1641,39 @@
     "0018": [
       "how"
     ]
+  },
+  "figure_listing_references": {
+    "0001": {
+      "list04-output": {
+        "role": "output",
+        "files": [
+          "list04-1.bas"
+        ]
+      },
+      "list05-output": {
+        "role": "output",
+        "files": [
+          "list05-a-1.bas"
+        ]
+      },
+      "list06-output": {
+        "role": "output",
+        "files": [
+          "list06-1.bas"
+        ]
+      },
+      "list07-output": {
+        "role": "output",
+        "files": [
+          "list07-1.bas"
+        ]
+      },
+      "list08-output": {
+        "role": "output",
+        "files": [
+          "list08-1.bas"
+        ]
+      }
+    }
   }
 }

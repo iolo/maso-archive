@@ -2528,5 +2528,35 @@
       "b-p347-cl-code",
       "b-p347-tl-code"
     ]
+  },
+  "figure_listing_references": {
+    "0015": {
+      "p283-listing1-image": {
+        "role": "database structure",
+        "files": [
+          "p283-schema1.txt"
+        ]
+      },
+      "p283-listing2-image": {
+        "role": "database structure",
+        "files": [
+          "p283-schema2.txt"
+        ]
+      },
+      "p283-listing3-image": {
+        "role": "function catalog",
+        "files": [
+          "p283-function-catalog.txt"
+        ]
+      }
+    },
+    "0018": {
+      "e-p338-listing18-frame": {
+        "role": "source listing",
+        "files": [
+          "e-listing18.c"
+        ]
+      }
+    }
   }
 }

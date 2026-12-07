@@ -11008,3 +11008,11 @@ figure inventory now links all three memory-test assembler panels to
 the numbered boundary review. Verified the reader's three crop files
 against the recorded SHA-256 digests. The panels account for 113
 internal breaks plus the two numbered transitions. All 115 are Keep.
+
+Caption references in the November 1984, August and September 1985,
+November 1987 and September 1991 volumes. Verified 16 figures against
+the listings named in their captions. The inventory records each
+figure's role, including execution output, flowcharts, the shape table,
+and the frame for JAMING.C on page 338. The August 1991 CompuServe
+menu and directory have their reviewed text in article 0007. Rebuilt
+the inventory and verified all 16 figure references and 7,756 exports.
