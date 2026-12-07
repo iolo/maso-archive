@@ -5674,3 +5674,13 @@ on pages 111–112 reproduce the previously reviewed address and legend
 boundaries, including the placeholder split across 0328 and 0330.
 Both witnesses now export 13 listings for this article. The reader
 audit checked 7,694 collection exports after the addition.
+
+March 1984 articles 0021 and 0030. Added four PDF assembly exports.
+Page 122 figure r32 diagrams a labeled instruction and a standalone
+comment separately. Each example has one source row. On pages 207
+and 209, the SPC-1000 character and string examples each load a
+register before calling a ROM routine. Keep the break before each
+CALL, including the printed comma after CALL 0012H. The PDF exports
+use the corresponding passages in opening-entry-a and ending-z80-a.
+All four exports match their scan counterparts. The collection reader
+audit verified 7,698 exports.

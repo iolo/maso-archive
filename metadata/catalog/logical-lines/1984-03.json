@@ -3094,6 +3094,30 @@
             "replacement": "30 PRINT : PRINT : PRINT"
           }
         ]
+      },
+      "syntax-instruction": {
+        "format": "asm",
+        "figure_panels": [
+          {
+            "region": "r32",
+            "sha256": "ad45962392a453fd666e38da41302908cc1a4615bd67abd9039c38f3592f16b0",
+            "transcript": [
+              "TITLE : LD BC, 103EH"
+            ]
+          }
+        ]
+      },
+      "syntax-comment": {
+        "format": "asm",
+        "figure_panels": [
+          {
+            "region": "r32",
+            "sha256": "ad45962392a453fd666e38da41302908cc1a4615bd67abd9039c38f3592f16b0",
+            "transcript": [
+              ";SAMPLE PROGRAM"
+            ]
+          }
+        ]
       }
     },
     "0023": {
@@ -4790,6 +4814,24 @@
           "ending-listing-three"
         ],
         "format": "txt",
+        "joins": []
+      },
+      "p207-spc-character-example": {
+        "blocks": [
+          "opening-entry-a"
+        ],
+        "block_kind": "prose",
+        "excerpt": "LD A, 44H\nCALL 0012H,\n",
+        "format": "asm",
+        "joins": []
+      },
+      "p209-z80-example": {
+        "blocks": [
+          "ending-z80-a"
+        ],
+        "block_kind": "prose",
+        "excerpt": "LD DE, START ADDRESS\nCALL 0015H\n",
+        "format": "asm",
         "joins": []
       }
     },
