@@ -339,6 +339,7 @@ def replay_join_rows(physical, joins, pending, exported):
 
 
 def apply_tracked_joins(text, rows, joins, region=None):
+    physical_breaks = list(range(1, len(rows))) if region is not None else []
     for index, join in enumerate(joins):
         before = join['match']
         matches = list(re.finditer(re.escape(before), text))
@@ -348,7 +349,7 @@ def apply_tracked_joins(text, rows, joins, region=None):
             edge = text.count('\n', 0, match.start() + before.index('\n'))
             rows[edge].extend(rows.pop(edge + 1))
             if region is not None:
-                rows[edge].append(dict(region=region, join_index=index))
+                rows[edge].append(dict(region=region, join_index=index, after_physical_row=physical_breaks.pop(edge)))
         text = text.replace(before, join['replacement'])
     return text
 

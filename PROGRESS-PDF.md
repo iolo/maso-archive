@@ -10593,3 +10593,11 @@ reader. Article 0040's telephone-book listing has 207 entries covering
 panel region, the join entry index and the final export row. Replaying
 the existing transcriptions, omissions and cross-panel joins reproduced
 all five exports. Verified the occurrence count for each source entry.
+
+September 1984 panel review, physical row references. Each of the 488
+panel Join occurrences now identifies the one-based transcript row
+immediately before its original break. Verified every location by
+tracking original newline character offsets through the ordered joins,
+including repeated matches in the telephone-book listing. The panel
+region and export row together link each side of the paper break to
+the copyable logical line.
