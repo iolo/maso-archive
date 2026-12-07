@@ -9799,3 +9799,9 @@ reports. Consecutive statement numbers distinguish the source rows.
 SEARCH, SCROLL1 and the graph subroutine also print addressed byte rows
 without a new source number. Recorded Keep for these report boundaries.
 The January reader export matched the preceding build.
+
+January 1985 articles 0002, 0003, 0016 and 0020. Recorded Keep in six
+examples. The GP80M report assigns separate statement numbers to its
+object-byte continuation rows, and the Star Trek disassembly separates
+addressed records with explicit comment rows. The January reader export
+matched the preceding build.
