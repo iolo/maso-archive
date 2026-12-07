@@ -7094,3 +7094,9 @@ June 1987, eighteen numbered assembly listings in articles 0009,
 established by 3,405 numbered rows. RAMED jumps from 1146 to 1148.
 Article 0041 has one object-byte continuation at 8197, already omitted
 from the source export. All 20 June reader outputs matched.
+
+June 1987 articles 0038–0040 and 0042, five memory dumps. Keep the
+eight-byte addressed rows. In MAD80 the partial rows at C948 and CEA0
+flank the existing note for the missing C950–CE9F range. Their addresses
+establish the boundaries while the missing bytes remain unresolved.
+All 20 June reader outputs matched after regeneration.
