@@ -539,7 +539,14 @@
           "a-p250-return-schema"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "char tag;    /* RETURN문임을 표시 */\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 250 shows the end of the excerpt without a separately identified blank source row."
+          }
+        ]
       },
       "a-p251-if-syntax": {
         "blocks": [
@@ -552,6 +559,11 @@
             "decision": "Keep",
             "match": "① 단일 조건 IF문\n    IF 조건식 THEN 수식\n        또는\n    IF 조건식 GOTO 문번호\n\n② 이중 조건 IF문\n    IF 조건식 THEN 수식\n            GOTO 문번호\n    ELSE 수식\n\n③ 복합 IF문\n    IF 조건식 THEN IF 조건식 THEN 수식\n                        ELSE 수식\n            ELSE IF 조건식 THEN 수식\n                        ELSE 수식",
             "reason": "The indentation places ELSE under its associated condition. The alternative forms show different branch nesting."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "                        ELSE 수식\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 251 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -566,6 +578,11 @@
             "decision": "Keep",
             "match": "struct if_code {\n    char    tag;        /* IF문임을 표시 */\n    unsigned false_ofs; /* 조건식이 거짓인 경우 */\n                        /* 분기해야 할 오프셋 */\n};",
             "reason": "Each field has its own declaration row. The offset description continues in a separately delimited C comment."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "};\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 251 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -574,7 +591,14 @@
           "a-p251-if-example"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "IF A>B THEN MAX=A ELSE MAX=B\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 251 shows the end of the excerpt without a separately identified blank source row."
+          }
+        ]
       },
       "a-p251-if-intermediate": {
         "blocks": [
@@ -587,6 +611,11 @@
             "decision": "Keep",
             "match": "    SYS_TEMP=A>B\n    SYS_TEMP의 값이 0이면    GOTO ELSE\n                            MAX=A\n                            GOTO END_OF_IF\n    ELSE :                  MAX=B\nEND_OF_IF :",
             "reason": "The example gives separate rows to evaluation and control transfer. Each labeled destination or loop operation starts its own row."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "END_OF_IF :\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 251 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -601,6 +630,11 @@
             "decision": "Keep",
             "match": "IF (조건식 1) THEN IF (조건식 2) THEN 수식\n                                    ELSE 수식\n             ELSE IF (조건식 3) THEN 수식\n                                    ELSE 수식",
             "reason": "The indentation places ELSE under its associated condition. The alternative forms show different branch nesting."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "                                    ELSE 수식\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 252 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -609,7 +643,14 @@
           "a-p252-dangling-if"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "IF ( ) THEN 수식 IF ( ) THEN 수식 ELSE 수식\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 252 shows the end of the excerpt without a separately identified blank source row."
+          }
+        ]
       },
       "a-p252-case-one": {
         "blocks": [
@@ -622,6 +663,11 @@
             "decision": "Keep",
             "match": "첫번째 경우 :\n        IF ( ) {\n            수식\n            IF ( ) 수식\n        }\n        ELSE 수식",
             "reason": "The indentation places ELSE under its associated condition. The alternative forms show different branch nesting."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "        ELSE 수식\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 252 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -636,6 +682,11 @@
             "decision": "Keep",
             "match": "두번째 경우 :\n        IF ( ) {\n            수식\n            IF ( ) 수식\n            ELSE 수식\n        }",
             "reason": "The indentation places ELSE under its associated condition. The alternative forms show different branch nesting."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "        }\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 252 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -650,6 +701,11 @@
             "decision": "Keep",
             "match": "            조건식 1\n            FALSE 시 GOTO ELSE1\n            조건식 2\n            FALSE 시 GOTO ELSE2\n            ⋮\n            GOTO END_OF_IF\nELSE2 :     ⋮\n            GOTO END_OF_IF\nELSE1 :     조건식 3\n            FALSE 시 GOTO ELSE3\n            ⋮\n            GOTO END_OF_IF\nELSE3 :     ⋮\nEND_OF_IF : ⋮",
             "reason": "The example gives separate rows to evaluation and control transfer. Each labeled destination or loop operation starts its own row."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "END_OF_IF : ⋮\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 253 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -658,7 +714,14 @@
           "a-p253-for-syntax"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "FOR 변수=초기치 TO 끝값 STEP 증감분\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 253 shows the end of the excerpt without a separately identified blank source row."
+          }
+        ]
       },
       "a-p253-for-schema": {
         "blocks": [
@@ -671,6 +734,11 @@
             "decision": "Keep",
             "match": "struct for_code {\n    char    tag;        /* for문임을 표시 */\n    int     l_site;     /* 제어변수의 위치 */\n    int     r_kind;     /* 끝값의 종류 */\n    int     r_site;     /* 끝값의 위치 */\n    int     step;       /* 증분 */\n    unsigned false_ofs; /* 거짓인 경우 분기해야 */\n                        /* 할 주소 */\n}",
             "reason": "Each field has its own declaration row. The offset description continues in a separately delimited C comment."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "}\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 253 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -679,7 +747,14 @@
           "a-p253-for-example"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "FOR I=1 TO 10\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 253 shows the end of the excerpt without a separately identified blank source row."
+          }
+        ]
       },
       "a-p253-for-intermediate": {
         "blocks": [
@@ -692,6 +767,11 @@
             "decision": "Keep",
             "match": "I=1\nFOR 중간코드",
             "reason": "The example gives separate rows to evaluation and control transfer. Each labeled destination or loop operation starts its own row."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "FOR 중간코드\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 253 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -700,7 +780,14 @@
           "a-p254-input-for"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "FOR I=J+1 TO KK*2\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 254 shows the end of the excerpt without a separately identified blank source row."
+          }
+        ]
       },
       "a-p254-for-intermediate": {
         "blocks": [
@@ -713,6 +800,11 @@
             "decision": "Keep",
             "match": "I=J+1          /* 시작값용 대입문 */\nSYS_TEMP=KK*2  /* 끝값용 대입문 */\nFOR 중간코드",
             "reason": "The example gives separate rows to evaluation and control transfer. Each labeled destination or loop operation starts its own row."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "FOR 중간코드\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 254 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -727,6 +819,11 @@
             "decision": "Keep",
             "match": "        FOR I = 1 to N + 1\n        ⋮\n        NEXT\n\n        (a) 입력 프로그램\n\n        I = 1\n        SYS_TEMP = N + 1\nLoop :  FOR 중간코드\n        ⋮\n        SYS_TEMP = N + 1\n        GOTO Loop\n\n        (b) 중간코드",
             "reason": "The example gives separate rows to evaluation and control transfer. Each labeled destination or loop operation starts its own row."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "        (b) 중간코드\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 254 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -741,6 +838,11 @@
             "decision": "Keep",
             "match": "    FOR K = 1 TO 2\n        INPUT A\n        IF A < 5 THEN GOSUB 10 ELSE GOSUB 20\n    NEXT K\n    END\n\n10 PRINT \"IN GOSUB 10\"\n    FOR I = 1 TO 5\n        FOR J = 1 TO I\n            PRINT \"*\";\n        NEXT J\n        PRINT\n    NEXT I\n    RETURN\n\n20 PRINT \"IN GOSUB 20\"\n    FOR I = 1 TO 5\n        FOR J = 1 TO 6-I\n            PRINT \"*\";\n        NEXT J\n        PRINT\n    NEXT I\n    RETURN",
             "reason": "The main loop calls labels 10 and 20. Each subroutine has its own nested loops and RETURN. The blank rows separate the main routine and the two subroutines."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "        FOR J = 1 TO 6-I\n            PRINT \"*\";\n        NEXT J\n        PRINT\n    NEXT I\n    RETURN\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 255 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -755,6 +857,11 @@
             "decision": "Keep",
             "match": "file_name : t4\n\n===== semi code start =============\n\n오프셋        중간코드의 의미\n------        ------------------\n0     ASSIGN   : K = 1\n7     FOR      : K =    TO 2 (else) 59\n18    INPUT    : A\n21    ASSIGN_E : SYS_TEMP = A 5 <\n44    IF       : ( false goto ) 53\n47    GOSUB    : 61\n50    GOTO     : 56\n53    GOSUB    : 125\n56    NEXT     : GOTO 7\n59    END\n\n61    PRINT    : IN GOSUB 10 COL\n68    ASSIGN   : I = 1\n75    FOR      : I =    TO 5 (else) 124\n86    ASSIGN   : J = 1\n93    FOR      : J =    TO I (else) 114\n104   PRINT    : * SEMI_COL\n111   NEXT     : GOTO 93\n114   PRINT    : NULL COL\n121   NEXT     : GOTO 75\n124   RETURN   :\n125   PRINT    : IN GOSUB 20 COL\n132   ASSIGN   : I = 1\n139   FOR      : I =    TO 5 (else) 234\n150   ASSIGN   : J = 1\n157   ASSIGN_E : SYS_TEMP = 6 I -\n180   FOR      : J =    TO SYS_TEMP (else) 224\n191   PRINT    : * SEMI_COL\n198   ASSIGN_E : SYS_TEMP = 6 I -\n221   NEXT     : GOTO 180\n224   PRINT    : NULL COL\n231   NEXT     : GOTO 139\n234   RETURN   :\n235   END\n\n===== semi code end =============\n\n\n======= pass 2 : run =====\n\n? 1                         <= Input value\nIN GOSUB 10\n*\n* *\n* * *\n* * * *\n* * * * *\n? 6                         <= Input value\nIN GOSUB 20\n* * * * *\n* * * *\n* * *\n* *\n*",
             "reason": "Distinct offsets identify intermediate instructions. The two GOSUB branches print opposite five-row star patterns, matching the two nested loops in listing 1."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "*\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 255 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -787,6 +894,11 @@
             "decision": "Keep",
             "match": "#include        <stdio.h>\n#include        \"basic.h\"\n#include        \"code.h\"\n#include        \"condit.h\"\n\nextern char             SEMI_CODE[];\nextern struct st        token;\nextern struct lbl       LABEL[MAX_LABEL];\n\n#define MAX_ST_NUM       50\nextern struct lbl       GS_LABEL[];\nstatic int              f_top;\nstatic struct f_stack {\n            unsigned for_ofs;\n            unsigned limit_ofs;\n            int      l_site;\n    };\n\n/*==================================*/\n/* make gosub code                  */\n/*==================================*/\n\ngosub_code()\n{\n    get_token();\n    if ( token.type != INTEGER )\n        errnum();\n\n    lookup_lab();\n    make_gosub_code();\n}\n\nmake_gosub_code()\n{\n    unsigned                 num;\n    struct gosub_code        gs;\n\n    num = atoi(token.name);\n    gs.tag       = GOSUB;\n    gs.gosub_ofs = 0;              /* undefined current */\n\n    append_obj(&gs, GOSUB_SIZE);\n}\n\nlookup_gosub_lab()\n{\n    int    val, site;\n\n    val = atoi(token.name);\n    site = exist_in_gs_label(val);\n    token.kind = site;\n}\n\nexist_in_gs_label(int val)\n{\n    int    i;\n\n    for ( i=0; i < MAX_LABEL; i++ ) {\n        if ( GS_LABEL[i].num == val )\n            return(i);\n        else if ( GS_LABEL[i].num == 0 ) {\n                    /* not exist, insert here */\n            GS_LABEL[i].num = val;\n            GS_LABEL[i].tag = UNSEEN;\n            GS_LABEL[i].goto_ofs = 0;/* undefined */\n    }\n    puts(\" fatal error in label\\n exceed MAX \");\n}\n\n/*==================================*/\n/*     make return code             */\n/*==================================*/\n\nreturn_code()\n{\n    char    tag = RETURN;\n    append_obj(&tag, RETURN_SIZE);\n}\n\n\n/*==================================*/\n/*     make if code                 */\n/*==================================*/\n\nif_code()\n{\n    int    cnt=0;\n    EXP    in_exp[MAX_EXP_NUM], post[MAX_EXP_NUM];\n\n    get_token();\n    while ( 1 ) {\n        if ( token.type == EOS )\n            errnum(1);\n            else if ( token.type == VAR !! token.type == INTEGER !!\n                        token.type == DELIMITER ) {\n                make_exp(in_exp, cnt);\n                cnt++;\n        }\n        else if ( ! strcmp(token.name, \"THEN\") )\n            break;\n        else\n            errnum(1);\n        get_token();\n    }\n    in_exp[cnt].type = EXP_END;\n\n    post_fix(in_exp, post);\n    make_assign_s_code(0, post);\n    if_push(get_cur_semi());\n    make_if_code();\n}\n\nmake_if_code()\n{\n    struct if_code ifc;\n\n    ifc.tag = IF;\n    ifc.false_ofs = 0;\n\n    append_obj(&ifc, IF_SIZE);\n}\n\n/*==================================*/\n/*     make else code               */\n/*==================================*/\nelse_code()\n{\n    struct goto_code        gt;\n    struct if_code          *ifc;\n    unsigned                if_ofs, if_pop();\n    gt.tag = GOTO;\n    gt.goto_ofs = 0;\n    append_obj(&gt, GOTO_SIZE);\n\n    if_ofs = if_pop();\n    ifc = ( struct if_code *) (SEMI_CODE + if_ofs);\n    ifc->false_ofs = get_cur_semi();\n}\n\n/*==================================*/\n/*     stack for if                 */\n/*==================================*/\n\nstatic unsigned if_stk[MAX_ST_NUM];\nstatic int if_top;\nif_push(unsigned ofs)\n{\n    if ( if_top > MAX_ST_NUM - 1 ) {\n        puts(\" fot stack overflow \");\n        exit(0);\n    }\n\n    if_stk[++if_top] = ofs;\n}\n\nunsigned if_pop()\n{\n    if ( if_top < 1 )\n        return(EMPTY);\n\n    return ( if_stk[if_top--] );\n}\n\ninit_if_stack()\n{\n    if_top = 0;\n}\n\n/*==================================*/\n/*     stack for else               */\n/*==================================*/\n\nstatic unsigned else_stk[MAX_ST_NUM];\nstatic int      else_top;\nelse_push(unsigned ofs)\n{\n    if ( else_top > MAX_ST_NUM - 1 ) {\n        puts(\" fot stack overflow \");\n        exit(0);\n    }\n\n    else_stk[++else_top] = ofs;\n}\n\nunsigned else_pop()\n{\n    if ( else_top < 1 )\n        return(EMPTY);\n\n    return ( else_stk[else_top--] );\n}\n\ninit_else_stack()\n{\n    else_top = 0;\n}\n    struct if_code          *ifc;\n    struct goto_code        *gt;\n      unsigned                  ofs, cur_ofs, get_cur_ofs(), if_pop();\n\n    /* set if_false_adr if exist => no else */\n\n    cur_ofs = get_cur_semi();\n\n    while ( (ofs=if_pop()) != EMPTY ) {\n        ifc = ( struct if_code *) ( SEMI_CODE + ofs);\n        ifc->false_ofs = cur_ofs;\n    }\n\n    /* set if_end_addr */\n\n    while ( (ofs=else_pop()) != EMPTY ) {\n        gt = ( struct goto_code *) ( SEMI_CODE + ofs);\n        gt->goto_ofs = cur_ofs;\n    }\n}\n\ninit_total()\n{\n    init_gs_stack();\n    init_if_stack();\n    init_else_stack();\n}\n\n/*==================================*/\n/*     make for code                */\n/*==================================*/\nfor_code()\n{\n    int    l_site;\n\n    get_loop_var(&l_site);\n    get_initial(l_site);\n    get_limit(l_site);\n}\n\n/* get loop var and '=' */\nget_loop_var(int *l_site)\n{\n    get_token();\n    if ( token.type != VAR )\n        errnum(1);\n\n    *l_site = token.kind;\n    get_token();\n    if ( token.kind != EQ )\n        errnum(1);\n}\n/* make assignment for inital value */\nget_initial(int l_site)\n{\n    int    cnt=0;\n    EXP    in_exp[MAX_EXP_NUM], post[MAX_EXP_NUM];\n\n    get_token();\n    while ( strcmp(token.name, \"TO\") && token.kind != EOS ) {\n        make_exp(in_exp, cnt);\n        cnt++;\n        get_token();\n    }\n    if ( token.kind == EOS )\n        errnum();\n    post_fix(in_exp, post);\n\n    if ( cnt < 2 )    /* r_value => ( SYM ! LIT ) */\n        make_assign_code(l_site, post);\n    else             /* r_value => expression */\n        make_assign_s_code(0, post);\n\n}\n\n/* for_ofs : addr of for start */\n/* goto_ofs : addr of assign for limit value, if exist */\n/*    if limit == ( SYM ! LIT )   for_ofs == goto_ofs */\n\nget_limit(int l_site)\n{\n    EXP    in_exp[MAX_EXP_NUM], post[MAX_EXP_NUM];\n    int    cnt=0, r_kind, r_site, step = 1;\n    unsigned for_ofs, limit_ofs;\n\n    get_token();\n    while ( 1 ) {\n        if ( token.kind == EOS )\n            break;\n        if ( !strcmp(token.name, \"STEP\") ) {\n            get_token();\n            if ( token.type != INTEGER )\n                errnum(1);\n            step = atoi(token.name);\n            break;\n        }\n\n        make_exp(in_exp, cnt);\n        cnt++;\n        get_token();\n    }\n    if ( cnt == 0 )\n        errnum();\n\n    in_exp[cnt].type = EXP_END;\n\n    post_fix(in_exp, post);\n\n    for_ofs = limit_ofs = get_cur_semi();\n\n    get_kind_and_site(post, &r_kind, &r_site);\n    if ( cnt > 1 ) {    /* r_value => expression */\n        make_assign_s_code(0, post);\n        for_ofs = get_cur_semi();\n    }\n\n    make_for_code(l_site, r_kind, r_site, step);\n    for_cpush(for_ofs, limit_ofs, l_site);\n}\n\nmake_for_code(int l_site, int r_kind, int r_site, int step)\n{\n    struct for_code        for_cd;\n    for_cd.tag = FOR;\n    for_cd.l_site = l_site;\n    for_cd.r_kind = r_kind;\n    for_cd.r_site = r_site;\n    for_cd.step   = step;\n    for_cd.false_addr = 0;\n\n    append_obj(&for_cd, FOR_SIZE);\n}\nfor_cpush(unsigned for_ofs, unsigned limit_ofs, int l_site)\n{\n    if ( f_top > MAX_ST_NUM - 1 ) {\n        puts(\" fot stack overflow \");\n        exit(0);\n    }\n\n    ++f_top;\n    f_stk[f_top].for_ofs   = for_ofs;\n    f_stk[f_top].limit_ofs = limit_ofs;\n    f_stk[f_top].l_site    = l_site;\n}\n\nstruct f_stack for_cpop()\n{\n    if ( f_top < 1 ) {\n        puts(\" fot stack empty \");\n        errnum(1);\n    }\n    return ( f_stk[f_top--] );\n}\n\ninit_for_cstack()\n{\n    f_top = 0;\n}\n\n\n/*==================================*/\n/*     make next code               */\n/*==================================*/\nnext_code()\n{\n    struct f_stack out, for_cpop();\n\n    get_token();\n/*  while ( token.type != DELIMITER )\n        ;\n*/\n    out = for_cpop();\n    if ( out.for_ofs > out.limit_ofs )    /* limit is exp */\n        append_obj(SEMI_CODE + out.limit_ofs,\n                    out.for_ofs-out.limit_ofs);\n\n    make_next_code(out.for_ofs);\n    set_false_addr(out.for_ofs);    /* set false addr of for */\n}\n\nmake_next_code(unsigned for_ofs)\n{\n    struct next_code        nt;\n\n    nt.tag     = NEXT;\n    nt.for_ofs = for_ofs;\n\n    append_obj(&nt, NEXT_SIZE);\n}\n\nset_false_addr(int for_ofs)\n{\n    struct for_code *fr = ( struct for_code *) (SEMI_CODE + for_ofs);\n\n    fr->false_addr = get_cur_semi();\n}\n/*==================================*/\nend_code()\n{\n    int    temp=BAS_END;\n\n    append_obj(&temp, 2);\n}",
             "reason": "The DELIMITER test and second append_obj argument align beneath the preceding expression. Function definitions, control bodies and instruction emissions occupy distinct rows."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "    append_obj(&temp, 2);\n}\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 259 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -849,6 +961,11 @@
             "decision": "Keep",
             "match": "#include        <conio.h>\n#include        <stdio.h>\n#include        \"basic.h\"\n#include        \"code.h\"\n#include        \"condit.h\"\n#define         MAX_ST_NUM 50\nextern          char SEMI_CODE[];\nchar            *PC;\n\n/*==================================*/\n/* PASS2 : Execution Semi Code      */\n/*==================================*/\npath2()\n{\n    int    end = FALSE;\n\n    init_for_rstack();\n\n    PC = SEMI_CODE;\n\n    while ( ! end ) {\n        switch( *PC ) {\n            case LET :\n                let_exec();\n                break;\n            case IF :\n                if_exec();\n                break;\n            case ASSIGN :\n                assign_exec();\n                break;\n            case ASSIGN_E :\n                assign_s_exec();\n                break;\n            case GOTO :\n                goto_exec();\n                break;\n            case FOR :\n                for_exec();\n                break;\n            case NEXT :\n                next_exec();\n                break;\n            case INPUT :\n                input_exec();\n                break;\n            case PRINT :\n                print_exec();\n                break;\n            case GOSUB :\n                gosub_exec();\n                break;\n            case RETURN :\n                break;\n            case BAS_END :\n            case FINISH :\n                end = TRUE;\n                break;\n            default :\n                puts(\" fatal error in path2 \\n\");\n                exit(0);\n                break;\n        }\n    }\n}\n\n\n/*==================================*/\n/*   handle if exe                  */\n/*==================================*/\n\nif_exec()\n{\n    struct if_code *ifc = (struct if_code *) PC;\n    int    l_value;\n\n    l_value = get_sym_value(0);\n\n    if ( l_value == 0 )\n        PC = SEMI_CODE + ifc->false_ofs;    /* case false */\n    else\n        PC += IF_SIZE;\n}\n\n/*==================================*/\n/*   handle goto exe                */\n/*==================================*/\ngoto_exec()\n{\n    int    *temp = (int *)(PC + 1);\n    PC = SEMI_CODE + *temp;\n}\n\n/*==================================*/\n/*   handle for exe                 */\n/*==================================*/\n\nfor_exec()\n{\n    struct for_code *fr = (struct for_code *) PC;\n    int        r_val, l_val;\n\n    l_val = get_sym_value(fr->l_site);\n    r_val = get_r_value_i(fr->r_kind, fr->r_site);\n\n    if ( l_val <= r_val ) {    /* compare Loop var to */\n        for_rpush(PC - SEMI_CODE);\n        /* limit value */\n    }\n    else\n        PC = SEMI_CODE + fr->false_addr;\n}\n/*==================================*/\n/* stack operation for statement of FOR */\n/*==================================*/\n\nstatic int      f_rtop;\nstatic unsigned f_rstk[MAX_ST_NUM];\n\nfor_rpush(unsigned for_ofs)\n{\n    if ( f_rtop > MAX_ST_NUM-1 ) {\n        puts(\" stack overflow during run \");\n        exit(0);\n    }\n\n    f_rstk[++f_rtop] = for_ofs;\n}\n\ninit_for_rstack()\n{\n    f_rtop = 0;\n}\n\nunsigned for_rpop()\n{\n    if ( f_rtop < 1 ) {\n        puts(\" stack underflow during run \");\n        return(EMPTY);\n    }\n\n    return(f_rstk[f_rtop--]);\n}\n\n\n/*==================================*/\n/*   handle next exe                */\n/*==================================*/\n\nnext_exec()\n{\n    struct next_code *nxt = (struct next_code *) PC;\n    struct for_code  *fr;\n    unsigned        for_rpop(), for_ofs;\n    int             val;\n\n    for_ofs = for_rpop();\n    if ( nxt->for_ofs != for_ofs ) { /* maybe invaid entry */\n        errnum();\n        exit(0);\n    }\n\n    PC = SEMI_CODE + nxt->for_ofs;\n\n    val = get_sym_value(fr->l_site);\n    give_symtbl(fr->l_site, val + fr->step);\n}\n\n/*==================================*/\n/*   handle input exe               */\n/*==================================*/\n\n\ninput_exec()\n{\n    struct input_code       *inp = (struct input_code *) PC;\n    int                     val, ch, x;\n    static int              disp = FALSE;\n\n    if ( wherex() == 1 ) printf(\"?\");    /* init input */\n\n    scanf(\"%d\", &val);\n    give_symtbl(inp->l_site, val);\n\n    PC += INPUT_SIZE;\n\n    if ( (ch=getchar()) != '\\n' ) {\n        ungetch(ch);\n        disp = FALSE;\n    }\n    else\n        disp = TRUE;\n}\n\n/*==================================*/\n/*   handle print exe               */\n/*==================================*/\nprint_exec()\n{\n    int             r_type;\n    char            r_str[100];\n    struct prt      *prnt = (struct prt *) PC;\n\n    switch(prnt->r_kind) {\n        case EXP_SYMBOL :\n            r_type = get_sym_type(prnt->r_site);\n            if ( r_type == INTEGER )\n                            printf(\"%d\", get_sym_value(prnt->r_site));\n            else if ( r_type == STRING ) {\n                get_sym_value_s(prnt->r_site, r_str);\n                printf(\" %s\", r_str);\n            }\n            else {\n                puts(\" error print exec \");\n                exit(0);\n            }\n            break;\n            r_type = get_lit_type(prnt->r_site);\n            if ( r_type == INTEGER )\n                printf(\" %d\", get_lit_tbl(prnt->r_site));\n            else if ( r_type == STRING ) {\n                get_lit_tbl_s(prnt->r_site, r_str);\n                printf(\" %s\", r_str);\n            }\n            else {\n                puts(\" error print exec \");\n                exit(0);\n            }\n            break;\n        case EXP_NULL :\n            break;\n        case EXP_TEMP :\n            printf(\" expression no yet \");\n            break;\n        default :\n            printf(\" error PRINT \");\n            break;\n    }\n\n    print_cntl_char(prnt->cntl);\n    PC += PRT_SIZE;\n}\n\nprint_cntl_char(int kind)\n{\n    int    i, x, limit;\n    switch( kind ) {\n        case COMMA :\n            x = wherex();\n            limit = x % 8;\n            for ( i=limit; (i%8) != 0; i++)\n                printf(\" \");\n            break;\n        case COL :\n            puts(\"\");\n            break;\n        case SEMI_COL :\n            break;\n        default :\n            puts(\" fatal error in print_cntl_char\");\n            break;\n    }\n}\n\n/*==================================*/\n/*   handle gosub exe               */\n/*==================================*/\ngosub_exec()\n{\n    unsigned        gs_ofs;\n/*  gs_ofs = get_gs_ofs(gs->label);\n*/  gs_push( (char *)gs - SEMI_CODE + GOSUB_SIZE);\n    PC = SEMI_CODE + gs->gosub_ofs;\n}\n/*==================================*/\n/*   handle return exe              */\n/*==================================*/\nreturn_exec()\n{\n    unsigned        ret_ofs, gs_pop();\n\n    ret_ofs = gs_pop();\n    if ( ret_ofs == EMPTY )\n        errnum(1);\n    PC = SEMI_CODE + ret_ofs;\n}\n\nstatic unsigned gs_stk[MAX_ST_NUM];\nstatic int gs_top;\ngs_push(unsigned site)\n{\n    if ( gs_top > MAX_ST_NUM - 1 ) {\n        puts(\" fot stack overflow \");\n        exit(0);\n    }\n\n    gs_stk[++gs_top] = site;\n}\n\nunsigned gs_pop()\n{\n    if ( gs_top < 1 )\n        return(INT_EMPTY);\n\n    return ( gs_stk[gs_top--] );\n}\n\ninit_gs_stack()\n{\n    gs_top = 0;\n}\n\n/*==================================*/\n/*   handle Let    exe              */\n/*==================================*/\n\nlet_exec()\n{}\n\n\nassign_exec()\n{\n    char            in[100];\n    int             i, r_value, l_type;\n\n    l_type = get_sym_type(asgn->l_site);\n\n    if ( l_type == INTEGER ) {\n        r_value = get_r_value_i(asgn->r_kind, asgn->r_site);\n        give_symtbl(asgn->l_site, r_value);\n    }\n    else if ( l_type == STRING ) {\n        get_r_value_s(asgn->r_kind, asgn->r_site, in);\n        give_symtbl_s(asgn->l_site, in);\n    }\n    else {\n        puts(\" error assign exe \");\n        errnum(1);\n    }\n    PC += ASGN_SIZE;\n}\n\nget_r_value_i(int r_kind, int r_site)\n{\n    int    r_val;\n\n    switch( r_kind ) {\n        case EXP_SYMBOL :\n            r_val = get_sym_value(r_site);\n            break;\n        case EXP_LITERAL :\n            r_val = get_lit_tbl(r_site);\n            break;\n        default :\n            puts(\" fatal error\\n in get_r_value \");\n            exit(0);\n    }\n    return(r_val);\n}\n\nget_r_value_s(int r_kind, int r_site, char *out)\n{\n    int    r_val;\n\n    switch( r_kind ) {\n        case EXP_SYMBOL :\n            get_sym_value_s(r_site, out);\n            break;\n        case EXP_LITERAL :\n            get_lit_tbl_s(r_site, out);\n            break;\n        default :\n            puts(\" fatal error\\n in get_r_value \");\n            exit(0);\n    }\n}\n/*  handle assign_s exe      */\n/*  include postfix caculation */\n/*==================================*/\n\nassign_s_exec()\n{\n    struct asg_s *ass = ( struct asg_s *) PC;\n    EXP    post[MAX_EXP_NUM];\n    int    ret_val;\n\n    copy_to_post(post, PC+ASGNS_SIZE, ass->len);\n    ret_val = act_comp(post);\n    give_symtbl(ass->l_site, ret_val);\n    PC += ( ASGNS_SIZE + ass->len);\n}\ncopy_to_post(EXP post[], char *start, int len)\n{\n    int    num;\n    num = len / sizeof(EXP);\n    memmove(post, start, len);\n    post[num].type= EXP_END;\n}\n\nint con_stack[10], con_top;\nint con_int_stack[10], con_int_top;\n\nint act_comp(EXP post[])\n{\n    int    i=-1, temp;\n\n    con_top = con_int_top = 0;\n\n    while ( post[++i].type != EXP_END ) {\n        switch( post[i].type ) {\n            case EXP_LITERAL :\n                con_int_push(get_lit_tbl(post[i].site));\n\n                break;\n            case EXP_SYMBOL :\n                con_int_push(get_sym_value(post[i].site));\n\n                break;\n            case EXP_DELIMITER :\n                computing( post[i].site );\n                break;\n            default :\n                printf(\" error in compare cond\");\n                break;\n        }\n    }\n    if      ( (temp = con_pop())      != INT_EMPTY )\nreturn (temp);\n    else if ( (temp = con_int_pop()) != INT_EMPTY )\n}\n\n\ncomputing(int site)\n{\n    if ( is_bool(site) )\n        bool_op(site);\n    else if ( is_logical(site) )\n        logical_op(site);\n    else    /* arithmetic */\n        arith_op(site);\n}\n\n\nis_bool(int type)\n{\n    if ( (type >= AND) && (type <= LOG_NOT) ) return(TRUE);\n    return(FALSE);\n}\n\nis_logical(int type)\n{\n    if ( type >= GT && type <= REL_NOT ) return(TRUE);\n    return(FALSE);\n}\n\n/* boolean operation 을 수행한다. */\nbool_op(int site)\n{\n    int    temp, t1, t2;\n    t1 = con_pop();\n    t2 = con_pop();\n    if ( site == AND )  temp = t1 & t2;\n    else               temp = t1 ! t2;\n    con_push(temp);\n}\n\n/* arithmetic and logical operation을 수행한다.          */\n/* for integer : integer로 변환 하여 해당 operation 수행 */\n/* for char    : strcmp() 함수 이용                      */\narith_op(int site)\n{\n    int    val1, val2, con_int_pop();\n\n    val1 = con_int_pop();\n    val2 = con_int_pop();\n\n    switch(site) {\n        case MUL :\n            val2 *= val1;\n            break;\n        case DIV :\n            val2 /= val1;\n            break;\n        case ADD :\n            break;\n        case SUB :\n            val2 -= val1;\n            break;\n        default :\n            errnum(1);\n            break;\n    }\n    con_int_push(val2);\n}\n\nlogical_op(int site)\n{\n    int    val1, val2, flag = FALSE;\n\n    val1 = con_int_pop();\n    val2 = con_int_pop();\n\n    switch(site) {\n        case GT :\n            if ( val2 > val1 )  flag = TRUE;\n            break;\n        case GE :\n            if ( val2 >= val1 )  flag = TRUE;\n            break;\n        case LT :\n            if ( val2 < val1 )  flag = TRUE;\n            break;\n        case LE :\n            if ( val2 <= val1 )  flag = TRUE;\n            break;\n        case EQ :\n            if ( val2 == val1 )  flag = TRUE;\n            break;\n        case REL_NOT :\n            if ( val2 != val1 )  flag = TRUE;\n            break;\n        default :\n            printf(\" other operation in logical  \\n\");\n            break;\n    }\n    con_push(flag);\n}\n\n/* operation의 결과에 대한 TRUE/FALSE를 저장 */\ncon_push(int value)\n{\n    con_stack[++con_top] = value;\n}\n\nint con_pop()\n{\n    if ( con_top == 0 ) return(INT_EMPTY);\n    else return(con_stack[con_top--]);\n}\ncon_int_push(int value)\n{\n    con_int_stack[++con_int_top] = value;\n}\n\nint con_int_pop()\n{\n    if ( con_int_top == 0 ) return(INT_EMPTY);\n    else return(con_int_stack[con_int_top--]);\n}",
             "reason": "The return following the con_pop test is its body despite its flush-left placement. The gs_push row closes the preceding comment before starting the live statement."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "    else return(con_int_stack[con_int_top--]);\n}\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 263 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -910,6 +1027,11 @@
             "decision": "Keep",
             "match": "⋮\n#include \"btree.h\"\n⋮\nmain()\n{\n    ⋮\n    InitIndex();\n    ⋮\n    OpenIndexFile();\n    ⋮\n    삽입, 삭제, 검색 명령어 사용;\n    ⋮\n    CloseIndexFile();\n    ⋮\n}",
             "reason": "The omission marks separate successive calls in the outlined main function. Each mark, directive, brace and statement occupies its own row."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "}\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 265 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -924,6 +1046,11 @@
             "decision": "Keep",
             "match": "SAMPLE(SAMPLE.C, BTREE.C)\nBTREE(BTREE.H, BTREE.C)",
             "reason": "Each row names a separate build target followed by its parenthesized source files."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "BTREE(BTREE.H, BTREE.C)\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 268 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -938,6 +1065,11 @@
             "decision": "Keep",
             "match": "        InitIndex();\nint MakeIndexFile(name, keylength, dupflag);\nint OpenIndexFile(ndx_name);\nint CloseIndexFile(f);\n        InsKey(f, Key, DataRef);\nint     DelKey(f, Key, DataRef);\nlong    FindKey(f, Key);\nlong    SearchKey(f, Key);\nlong    FirstKey(f);\nlong    LastKey(f);\nlong    BeforeKey(f);\nlong    NextKey(f);\nlong    PartKey(f, Key);\nlong    BeforePartKey(f, Key);\nlong    NextPartKey(f, Key);\nlong    NowRef(f);\nchar    *NowKey(f);\n        SetDefaultIndexFile(f);\n\nint closeindexfile();\n        inskey(Key, DataRef);\nint     delKey(Key, DataRef);\nlong    findkey(Key);\nlong    searchkey(Key);\nlong    firstkey();\nlong    lastkey();\nlong    beforekey();\nlong    nextkey();\nlong    partkey(Key);\nlong    beforepartkey(Key);\nlong    nextpartkey(Key);\nlong    nowref();\nchar    *nowkey();",
             "reason": "Each entry ends with a semicolon. The blank row divides the explicit file-handle interface from the default-file interface."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "char    *nowkey();\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 268 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -952,6 +1084,11 @@
             "decision": "Keep",
             "match": "DataRef=FirstKey(f);\nKey=NowKey(f);",
             "reason": "FirstKey returns the data reference and NowKey retrieves the key in a second assignment."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "Key=NowKey(f);\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 270 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -960,42 +1097,84 @@
           "b-p270-make-command"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "C:\\BTREE> MakeNdx SAMPLE.X01 90 ↵\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 270 shows the end of the excerpt without a separately identified blank source row."
+          }
+        ]
       },
       "b-p270-ins-command": {
         "blocks": [
           "b-p270-ins-command"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "C:\\BTREE> InsKey SAMPLE.X01 A 100 ↵\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 270 shows the end of the excerpt without a separately identified blank source row."
+          }
+        ]
       },
       "b-p270-listtree-command": {
         "blocks": [
           "b-p270-listtree-command"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "C:\\BTREE> ListTree SAMPLE.X01 ↵\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 270 shows the end of the excerpt without a separately identified blank source row."
+          }
+        ]
       },
       "b-p270-listnode-command": {
         "blocks": [
           "b-p270-listnode-command"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "C:\\BTREE> ListNode SAMPLE.X01 1 ↵\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 270 shows the end of the excerpt without a separately identified blank source row."
+          }
+        ]
       },
       "b-p270-find-command": {
         "blocks": [
           "b-p270-find-command"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "C:\\BTREE> FindKey SAMPLE.X01 A ↵\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 270 shows the end of the excerpt without a separately identified blank source row."
+          }
+        ]
       },
       "b-p270-del-command": {
         "blocks": [
           "b-p270-del-command"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "C:\\BTREE> DelKey SAMPLE.X01 A 100 ↵\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 270 shows the end of the excerpt without a separately identified blank source row."
+          }
+        ]
       },
       "a-open-reference-declaration": {
         "blocks": [
@@ -1361,6 +1540,11 @@
             "decision": "Keep",
             "match": "************************************************\n*              MULTI.UDF                       *\n*       다중 선택 메뉴 프로그램                *\n*             1990.11.15                        *\n*       Developed by Noh, Joon Yang M.D.         *\n*  데이타 베이스 화일이 열린 상태만 가능함     *\n*  arow, acol … 메뉴의 좌상단 좌표              *\n*  aa … 메뉴 나열 시작 레코드 포인터           *\n*  qrow*qcol … 메뉴의 열과행(row*col)            *\n*  fdsay … 나열될 필드 메뉴 값                  *\n*  fdval … 다중 선택될 필드값                   *\n*  nn … 선택될 메뉴의 최대 갯수                 *\n*  fdmsg … 메뉴의 상단 멧세지                   *\n*                                              *\n************************************************\n\nset bord to 6,6,5,5,1,2,3,4,6,6,5,5,1,2,3,4\nuse sx\ntitlemsg='증상 선택 입력표'\n? multi(5,5,1,12,4,'sxname','sxcode',5,titlemsg)\n? multi(1,0,1,8,6,'sxname','sxcode',3,titlemsg)\n? multi(1,5,1,16,3,'sxname','sxcode',6,titlemsg)\n? multi(5,5,5,6,4,'sxname','sxcode',3,titlemsg)\nuse\n\nfunc multi    && 다중 선택 메뉴 함수\npara arow,acol,aa,qrow,qcol,fdsay,fdval,nn,fdmsg\n    aa=aa-1\n    qz=qrow*qcol\n    if aa+qz>recc()    && 화일 오픈이 안되었거나 메뉴수가 레코드보다\n        retu ''       && 많을 때는 프로그램 탈출\n    endi\n    dime rx(qz),cx(qz),srnum(nn),srgap(nn)    && 메뉴에 이용할 배열 선언\n    qn=len(&fdsay)    && 메뉴(필드값) 하나의 길이\n    set colo to w+/n\n    defi wind mxwind from arow,acol to qrow+arow+5,acol+(qn+5)*qcol+1\n    acti wind mxwind\n    set colo to w/n\n    for i=1 to qz    && 메뉴 윈도우 박스에 맞는 배열값 초기화\n        rx(i)=1+iif(mod(i,qrow)#0,mod(i,qrow),qrow)\n        cx(i)=(qn+5)*ceil(i/qrow)-qn-4\n    endf\n    wc=wcol()\n    wr=wrow()\n    fdmsg=fdmsg+'( '+str(nn,1)+'개 까지 선택가능)'\n    @ wr-1,0 say padc('[Esc]취소 [Ent]선택 [PgDn]마침 [Del]지움',wc,' ')\n    set colo to n/w\n    @ 0,0 say padc(fdmsg,wc,' ')\n    set colo to w/n\n    @ 1,0 say repl('-',wc)\n    @ wr-2,0 say repl(chr(6),wc)\n    dime bo(3)\n    stor 0 to ro,co\n    do whil !bo(1)\n        set colo to w/n\n        @ 2,0 clea to wr-3,wc\n        for i=1 to qz    && 메뉴 디스플레이\n            go i+aa\n            @ rx(i),cx(i) say padl(ltri(str(i)),2,'0')=' '+&fdsay\n        endf\n        stor 1 to i,j\n        mxval=''\n        bo(2)=.f.\n        do whil !bo(2)\n            go i+aa\n            bo(3)=iif(&fdval $ mxval,.t.,.f.)\n            sak=iif(bo(3),'n*+/w','n/w')\n            set colo to &sak\n            @ rx(i),cx(i)+3 say &fdsay\n            mk=inke(0,'mh')\n            ro=iif(mk=151,mrow(),0)\n            co=iif(mk=151,mcol(),0)\n            sak=iif(bo(3),'w*+/n','w/n')\n            set colo to &sak\n            @ rx(i),cx(i)+3 say &fdsay\n            do case    && 화살표 키에 따른 메뉴의 이동\n                case inli(mk,5,24)\n                    i=i+iif(mk=5,-1,1)\n                    i=iif(i<1,qz,iif(i>qz,1,i))\n                case inli(mk,4,19)\n                    i=i+iif(mk=4,qrow,-qrow)\n                    do case\n                        case i>qz\n                            i=i-qz+1\n                            i=iif(i=qrow+1,1,i)\n                        case i<1\n                            i=i+qz-1\n                            i=iif(i=qz-qrow,qz,i)\n                    endc\n                case inli(mk,1,6)\n                    i=iif(mk=1,1,qz)\n                case mk=7    && 전체 선택 취소\n                    stor .t. to bo(2)\n                case mk=27.or.(ro<0.or.co<0)    && 취소키를 누르거나 박스 밖에서 클릭시\n                    stor .t. to bo(1),bo(2)\n                    mxval=''\n                case mk=3\n                    stor .t. to bo(1),bo(2)\n                case mk=151.or.mk=13    && 마우스 클릭이나 리턴키를 칠 때\n                    if mk=151\n                        for k=1 to qz    && 마우스 클릭시 메뉴 선택값을 찾기 위한 루프\n                            if ro=rx(k).and.betw(co,cx(k)+3,⟦?⟧)\n                                i=k\n                            endi\n                        endf\n                    endi\n                    if &fdval $ mxval    && 재선택시 선택 취소\n                        mxval=strt(mxval,&fdval,'')\n                    else\n                        mxval=mxval+&fdval    && 선택시 코드값의 합침\n                    endi\n                    if len(mxval)/len(&fdval)=nn    && 메뉴 선택 개수 점검\n                        stor .t. to bo(2),bo(1)    && (nn개까지 선택시)\n                    endi\n            endc\n        endd !bo(2)\n    endd !bo(1)\n    rele wind mxwind\n    set colo to w/n\n    retu mxval    && 코드의 합을 받음",
             "reason": "The framed header has a separate comment on each row. The commands and nested menu cases follow the indentation, including i=k as the body of the mouse hit test."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "    retu mxval    && 코드의 합을 받음\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 287 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -1375,6 +1559,11 @@
             "decision": "Keep",
             "match": "? at('com', 'Korean Computer—commucation Company')    …    17\n? at('com', 'Korean Computer—commucation Company', 1)    …    17\n? atc('com', 'Korean Computer—commucation Company', 1)    …    8\n? at('com', 'Korean Computer—commucation Company', 2)    …    0\n? atc('com', 'Korean Computer—commucation Company', 2)    …    17\n? atc('com', 'Korean Computer—commucation Company', 4)    …    0\n? rat('com', 'Korean Computer—commucation Company', 1)    …    17\n? occurs('com', 'Korean Computer—commucation Company')    …    1\n? occurs('COM', 'Korean Computer—commucation Company')    …    0\n? occurs('COM', upper('Korean Computer—commucation Company'))    …    3",
             "reason": "Each query and its numeric result form a row comparing string search functions."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "? occurs('COM', upper('Korean Computer—commucation Company'))    …    3\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 284 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -1389,6 +1578,11 @@
             "decision": "Keep",
             "match": "? chrtran('abccdeefffg', 'cdf', 'xy')    …    abxxyeeg\n? chrtran('abccdeefffg', 'cdf', 'xyz')    …    abxxyeezzzg\n? strtran('abcabxxzabk', 'ab', 'qq', 2, 1)    …    abcqqxxzabk\n? strtran('abcabxxzabk', 'ab', 'q', 2, 2)    …    abcqxxzqk\n? strtran('abcabxxzabk', 'ab', '', 2, 2)    …    abcxxzk\n? strtran('abcabxxzabk', 'ab', 'qq', 2)    …    abcqqxxzqqk\n? strtran('abcabxxzabk', 'ab', 'qq')    …    qqcqqxxzqqk\n? strtran('abcabxxzabk', 'ab')    …    cxxzk\n? stuff('abcabxxzabk', 2, 5, 'ab')    …    aabxzabk\n? stuff('abcabxxzabk', 2, 5, '')    …    axzabk",
             "reason": "Each query and its resulting string form a separate substitution example."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "? stuff('abcabxxzabk', 2, 5, '')    …    axzabk\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 284 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -1403,6 +1597,11 @@
             "decision": "Keep",
             "match": "chrhap=' '\nfor i=1 to 50\n    if mod(i,7)=0.or.mod(i,8)=0\n        chrhap=chrhap+padl(ltri(str(i)),2,'0')\n    endi\nendf\n? chrhap\ni=1\nchrsplit=' '\ndo while len(chrsplit)#0\n    chrsplit=subs(chrhap,3*i-2,3)\n    ? chrsplit\n    i=i+1\nendd",
             "reason": "The first loop builds the string and the second extracts and prints its fields. Each command occupies its own row."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "endd\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 285 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -1417,6 +1616,11 @@
             "decision": "Keep",
             "match": "para file_name,srh_string,repl_string\n* file_name : : 문자열 검색 대상 화일로 어떤 화일도 가능\n* srh_string : 검색 문자열\n* repl_string : 치환 문자열\nclos all\nset echo off\nprog_out=.f.\nif !file(file_name)\n    prog_out=.t.\nelse\n    ip=fope(file_name)\n    if ip<0\n        prog_out=.t.\n    endi\nendi\nif prog_out\n    ?? chr(7)\n    ?? \"File not found or Can't open file\"\n    retu\nendi\ni=1\n=fsee(ip,0)    && 화일 포인터를 처음으로 이동.\ndo whil !feof(ip)\n    pre_fp=fsee(ip,0,1)\n    rcp=fget(ip)    && 라인별 문자열 값을 취함\n    srh_no=occu(srh_string,rcp)    && 찾을 문자열이 몇 개 있는가\n    if srh_no#0    && 있으면\n        ? rcp\n        ?\n        ? strt(rcp,srh_string,repl_string)    && 문자열 치환\n    endi\nendd\nclos all\nretu",
             "reason": "Parameter comments, file checks, and the search loop occupy distinct command rows. The bare question mark emits a blank line between the original and replacement."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "retu\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 285 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -1431,6 +1635,11 @@
             "decision": "Keep",
             "match": "clea\nset talk off\nuse ptsx1 in 1 alia ptsx1\nuse sx in 2 inde sx alia sx\nsele ptsx1\ngo top\nsxcom=sx1+sx2+sx3+sx4+sx5    && 증상 코드값을 모두 합함\nsele sx\nfor i=1 to 5\n    sxval=subs(sxcom,2*i-1,2)    && 증상 코드를 앞에서부터 쪼갬\n    if !empt(sxval)            && 코드값이 공백이 아니면\n        ? iif(seek(sxval),sxname,spac(8))    && 코드를 찾아\n    endi                                   && 인덱스 검색으로\nendf                                       && 화면 디스플레이\nclos data\nretu",
             "reason": "The right-hand comments continue across three rows anchored to separate commands for output, the end of the conditional and the end of the loop."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "retu\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 286 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -1445,6 +1654,11 @@
             "decision": "Keep",
             "match": "clea\nset talk off\nuse ptsx2 in 1 alia ptsx2\nuse sx in 2 inde sx alia sx\nsele ptsx2\ngo top\nsxcom=sxs\nsele sx\nfor i=1 to 5\n    sxval=subs(sxcom,2*i-1,2)\n    if !empt(sxval)\n        ? iif(seek(sxval),sxname,spac(8))\n    endi\nendf\nclos data\nretu",
             "reason": "The second database example follows the same lookup loop, with its conditional, output and two closing commands on separate rows."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "retu\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 286 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       }
@@ -1461,6 +1675,11 @@
             "decision": "Keep",
             "match": "/***\n프로그램 명 : MENUSYS.PRG\n작성자      : 안 영재\n작성일      : 1991년 8월 18일\n목적        : 풀다운 메뉴 작성\n컴파일      : CLIPPER MENUSYS.PRG\n*/\n\n// 헤더 화일\n\n#include \"menusys.h\"\n// 박스를 그리기 위한 값(단선)\n// 다른 모양으로 그리기 위해서는 값을 변경한다.\n\n#define boxstring CHR(218)+CHR(196)+CHR(191)+;\n                  CHR(179)+CHR(217)+CHR(196)+;\n                  CHR(192)+CHR(179)+CHR( 32)\n\nSTATIC ACHOICES := {}\nSTATIC NHPOS, NVPOS, NMAXROW, NMAXCOL\n\nFUNCTION PullDown( aBar, aOptions, nTopRow, lShadow )\n\n  LOCAL nTtlWid, nTtlUsed, i, j, nPad\n  LOCAL sMainScrn, lCancMode, lLooping := .t.\n\n  // 각각의 메뉴 아이템을 표시할 화면 x 좌표값\n  LOCAL aBarCol[LEN(aBar)]\n\n  // 각 부메뉴의 최대 길이값 저장을 위한 배열\n  LOCAL aBarWidth[LEN(aBar)]\n\n  // 화면상에 박스를 그리기 위한 시작좌표를 저장하기 위한 배열\n  LOCAL aBoxLoc[LEN(aBar)]\n\n  // 마지막으로 선택되었던 각 부메뉴를 저장하기 위한 배열\n  LOCAL aLastSel[LEN(aBar)]\n\n  // 메뉴에서 사용할 색상을 위한 배열\n\n  LOCAL aColors := IF( ISCOLOR(), {\"W+/BG\", \"W+/N\", \"W/BG\", \"N/BG\",;\n                                  \"N+/BG\", \"W+/N\"}, ;\n                                 {\"W+/N\", \"W+/N\", \"W+/N\", \"N/W\",;\n                                  \"W/N\", \"N/W\" } )\n\n  nMaxRow := MAXROW()\n  nMaxCol := MAXCOL()\n\n  // 메뉴바의 세로 위치값 설정\n  // 함수 호출시 파라메터에서 넘겨지지 않으면, 디폴트 값으로(0) 설정\n  nTopRow := IF( nTopRow == NIL, 0, nTopRow )\n\n  // 최종 선택 메뉴 기억값을 초기화(모두 1로 설정)\n  AFILL(aLastSel,1)\n  aChoices := aOptions\n\n  // 메뉴 바에서 각 메뉴 아이템의 위치를 정하기 위한 루틴\n  nTtlWid := 0\n  aBarCol[1] := 0\n  nTtlUsed := LEN( aBar[1] )\n  AEVAL( aBar, ;\n        {|x,i| aBarCol[i]:= nTtlUsed,nTtlUsed+= (LEN(aBar[i]))}, ;\n        2, LEN(aBar)-1 )\n\n  // 각 부메뉴의 최대 길이를 구하기 위한 루틴\n  AFILL(aBarWidth,1)\n  AEVAL( aChoices, { |x,i| _ftWidest( @i, aChoices, @aBarWidth ) } )\n\n  // 각 메뉴 아이템의 박스 왼쪽 모서리 값을 구하기 위한 루틴.\n  AEVAL( aChoices, { |x,i| _ftLocat( i, aBarCol,;\n                                  aBarWidth, @aBoxLoc, nMaxCol ) } )\n\n  // 메뉴바 표시\n  SETCOLOR( aColors[4] )\n  @ nTopRow, 0\n  AEVAL( aBar, { |x,i| Devpos(nTopRow, aBarCol[i]), Devout(aBar[i]) })\n\n  // 풀다운 메뉴의 메인루틴\n  SAVE SCREEN TO sMainScrn\n// 최초로 선택된 메뉴와 부메뉴\nnHpos := 1; nVpos := 1\nDO WHILE lLooping\n  RESTORE SCREEN FROM sMainScrn\n  SETCOLOR( aColors[2] )\n  @ nTopRow, aBarCol[nHpos] SAY aBar[nHpos]\n\n  // 그림자 효과를 낸다.\n  // 그림자 효과를 없애려면 함수 호출시 lShadow값에 .f.를 지정한다.\n  IF lShadow == NIL .OR. lShadow\n    FT_SHADOW( nTopRow+1, aBoxLoc[nHpos], LEN(aChoices[nHpos,1])+;\n               nTopRow+2, aBarWidth[nHpos]+aBoxLoc[nHpos]+1 )\n  ENDIF\n  SETCOLOR( aColors[5] )\n\n  // 현재 메뉴 아이템에 속한 부메뉴 아이템을 위한 상자를 그린다.\n  @ nTopRow+1, aBoxLoc[nHpos], LEN(aChoices[nHpos,1])+nTopRow+2,;\n    aBarWidth[nHpos]+1+aBoxLoc[nHpos] BOX boxstring\n  SETCOLOR( aColors[1] +\",\"+ aColors[6] +\",,,\"+ aColors[5] )\n\n  // 메뉴를 선택받는다.\n  nVpos := ACHOICE( nTopRow+2, aBoxLoc[nHpos]+1, LEN(aChoices[nHpos,1])+;\n                   nTopRow+2, aBarWidth[nHpos]+aBoxLoc[nHpos],;\n                   aChoices[nHpos,1], aChoices[nHpos,3], \"_ftAcUdf\",;\n                   aLastSel[nHpos] )\n  DO CASE\n    CASE LASTKEY() == RIGHTARROW\n      // 오른쪽 화살표가 눌린 경우에는\n      // 현재의 메뉴 위치를 저장한다.\n      aLastSel[nHpos] := nVpos\n      // 만일 지금의 메뉴가 마지막 메뉴 요소이면\n      // 첫번째 메뉴 아이템으로 설정한다.\n      IF( nHpos == LEN( aChoices ), nHpos := 1, nHpos := nHpos + 1 )\n    CASE LASTKEY() == LEFTARROW\n      // 왼쪽 화살표가 눌린 경우에는\n      // 현재의 메뉴 위치를 저장한다.\n      aLastSel[nHpos] := nVpos\n      // 만일 지금의 메뉴가 첫번째 메뉴 요소이면\n      // 마지막 메뉴 아이템으로 설정한다.\n      IF( nHpos == 1, nHpos := LEN( aChoices ), nHpos := nHpos - 1 )\n    CASE LASTKEY() == HOME\n      // 〈Home〉키가 눌리면\n      // 현재의 부메뉴 아이템 중 선택가능한 첫번째 요소로\n      // 반전막대를 이동한다.\n      nHpos := 1\n    CASE LASTKEY() == END\n      // 〈End〉키가 눌리면\n      // 현재의 부메뉴 아이템 중 선택가능한 마지막 요소로\n      // 반전막대를 이동한다.\n      nHpos := LEN( aChoices )\n    CASE LASTKEY() == ENTER\n      // 〈Enter〉키가 눌리면\n      // 현재의 메뉴 위치를 저장한 후 현 부메뉴에 해당하는\n      // 함수를 실행한다.\n      aLastSel[nHpos] := nVpos\n      IF aChoices[nHpos,2,nVpos] != NIL\n        lLooping := EVAL( aChoices[nHpos,2,nVpos] )\n      ENDIF\n  ENDCASE\nENDDO\nRESTORE SCREEN FROM sMainScrn\nRETURN NIL\n\nFUNCTION _ftAcUdf( nMode )\n  // ACHOICE() 함수에서 사용할 사용자 정의함수.\n  LOCAL nRtnVal := RESUME\n  DO CASE\n    CASE nMode == HITTOP\n      // 메뉴 요소중 마지막으로 이동.\n      KEYBOARD CHR( CTRLEND )\n    CASE nMode == HITBOTTOM\n      // 메뉴 요소중 처음으로 이동.\n      KEYBOARD CHR( CTRLHOME )\n    CASE nMode == KEYEXCEPT\n      // 현 위치의 메뉴 실행.\n      nRtnVal := MAKESELECT\n  ENDCASE\n  RETURN nRtnVal\n\nSTATIC FUNCTION _ftWidest( i, aChoices, aBarWidth )\n  // 각 부메뉴 요소의 최대 길이를 구하기 위한 함수.\n  AEVAL(aChoices[i,1],{|a,b| aBarWidth[i] := ;\n             MAX( aBarWidth[i],LEN(aChoices[i,1,b])) })\n  RETURN NIL\nSTATIC FUNCTION _ftLocat( i, aBarCol, aBarWidth, aBoxLoc, nMaxCol )\n  // 각 부메뉴를 표시하기 위해 박스좌표를 구하기 위한 함수.\n  aBoxLoc[i] := IF( aBarCol[i] + aBarWidth[i] + 4 > nMaxCol + 1,;\n                    nMaxCol - 3 - aBarWidth[i], aBarCol[i] )\n  RETURN NIL\n\nFUNCTION FillMenu( aArray, cMenuOption, bBlock, lAvailable )\n  // 풀다운 메뉴를 사용하기 위해 각각의 메뉴이름, 선택가능여부,\n  // 선택시 실행할 함수 또는 프로시져 배열에 저장한다.\n  AADD( aArray[1], cMenuOption )\n  AADD( aArray[2], bBlock )\n  AADD( aArray[3], lAvailable )\n  RETURN NIL\n// eof",
             "reason": "Trailing semicolons mark deliberate continuation rows in boxstring, the color array and the menu calls. Each CASE and its actions occupy separate rows, as do comments with repeated // prefixes."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "// eof\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 295 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -1475,6 +1694,11 @@
             "decision": "Keep",
             "match": "/⟦asterisk band⟧8\n프로그램 명 : MENUSYS.H\n작성자      : 안영재\n작성일      : 1991년 8월 18일\n목적        : 풀다운 메뉴의 작성을 위한 MENUSYS.PRG의 헤더화일\n*/\n\n#define LEFTARROW 19  // 왼쪽 화살표\n#define RIGHTARROW 4  // 오른쪽 화살표\n#define ENTER     13  // 엔터키\n#define CTRLEND   23  // Ctrl-End\n#define CTRLHOME  29  // Ctrl-Home\n#define HOME       1  // Home\n#define END        6  // End\n#define TAB        9  // Tab\n#define SHIFTTAB 271  // Shift-Tab\n#define PGUP      18  // PgUp\n#define PGDN       3  // PgDn\n#define ESCAPE    27  // ESC\n#define HITTOP     1  // ACHOICE() 함수를 위한\n#define HITBOTTOM  2  // 키 정의.\n#define KEYEXCEPT  3  //\n#define NEXTITEM   3  //\n#define RESUME     2  //\n#define MAKESELECT 1  //\n#define ABORT      0  //\n#define DISABLE    0  //\n#define ENABLE     1  //\n#define SCNONE     0  // 커서 감춤\n#define SCNORMAL   1  // 정상 커서\n\n//eof",
             "reason": "The opening banner separates its labeled fields by row. Each #define assigns one named constant, including where a Korean comment continues beside the next directive."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "//eof\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 295 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -1489,6 +1713,11 @@
             "decision": "Keep",
             "match": "/***\n작성자      : 안 영재\n작성일      : 1991년 8월 18일\n목적        : 풀다운 메뉴의 작성\n컴파일      : CLIPPER DBASE.PRG\n링크        : RTLINK FI DBASE.OBJ+MENUSYS.OBJ LIB NANFOR\n*/\n\n// 메뉴바에 사용할 탑메뉴\nLOCAL aBar := { \" Set Up \", \" Create \", \" Update \", \" Position \",;\n                \" Retrieve \", \" Organize \", \" Modify \", \" Tools \" }\n\n// 위에서 선언한 탑메뉴의 수만큼 부메뉴 배열을 만든다.\nLOCAL aOptions[ LEN( aBar ) ]\nAEVAL( aBar, { |x,i| aOptions[i] := { {},{},{} } } )\n\n// 첫번째 메뉴 요소 'Set Up'을 위한 부메뉴\nFillMenu( aOptions[1], ' Database file ', {|| .t. }, .t. )\nFillMenu( aOptions[1], '⟦rule⟧', {|| .t. }, .f. )\nFillMenu( aOptions[1], ' Format for Screen ', {|| .t. }, .t. )\nFillMenu( aOptions[1], ' Query ', {|| .t. }, .t. )\nFillMenu( aOptions[1], '⟦rule⟧', {|| .t. }, .f. )\nFillMenu( aOptions[1], ' Catalog ', {|| .t. }, .t. )\nFillMenu( aOptions[1], ' View ', {|| .t. }, .t. )\nFillMenu( aOptions[1], '⟦rule⟧', {|| .t. }, .f. )\nFillMenu( aOptions[1], ' Quit dBASE III PLUS ', {|| .f. }, .t. )\n// 두번째 메뉴 요소 'Create'를 위한 부메뉴\nFillMenu( aOptions[2], ' Database file ', {|| .t. }, .t. )\nFillMenu( aOptions[2], ' Format ', {|| .t. }, .t. )\nFillMenu( aOptions[2], ' View ', {|| .t. }, .t. )\nFillMenu( aOptions[2], ' Query ', {|| .t. }, .t. )\nFillMenu( aOptions[2], ' Report ', {|| .t. }, .t. )\nFillMenu( aOptions[2], ' Label ', {|| .t. }, .t. )\n\n// 세번째 메뉴 요소 'Update'를 위한 부메뉴\nFillMenu( aOptions[3], ' Append ', {|| .t. }, .t. )\nFillMenu( aOptions[3], '⟦rule⟧', {|| .t. }, .f. )\nFillMenu( aOptions[3], ' Edit ', {|| .t. }, .t. )\nFillMenu( aOptions[3], ' Display ', {|| .t. }, .t. )\nFillMenu( aOptions[3], '⟦rule⟧', {|| .t. }, .f. )\nFillMenu( aOptions[3], ' Browse ', {|| .t. }, .t. )\nFillMenu( aOptions[3], ' Replace ', {|| .t. }, .t. )\nFillMenu( aOptions[3], '⟦rule⟧', {|| .t. }, .f. )\nFillMenu( aOptions[3], ' Delete ', {|| .t. }, .t. )\nFillMenu( aOptions[3], ' Recall ', {|| .t. }, .t. )\nFillMenu( aOptions[3], ' Pack ', {|| .t. }, .t. )\n\n// 네번째 메뉴 요소 'Position'을 위한 부메뉴\nFillMenu( AOptions[4], ' Seek ', {|| .t. }, .t. )\nFillMenu( AOptions[4], '⟦rule⟧', {|| .f. }, .f. )\nFillMenu( AOptions[4], ' Locate ', {|| .t. }, .t. )\nFillMenu( AOptions[4], ' Continue ', {|| .t. }, .t. )\nFillMenu( AOptions[4], '⟦rule⟧', {|| .t. }, .f. )\nFillMenu( AOptions[4], ' Skip ', {|| .t. }, .t. )\nFillMenu( AOptions[4], ' Goto Record ', {|| .t. }, .t. )\n\n// 다섯번째 메뉴 요소 'Retrive'를 위한 부메뉴\nFillMenu( aOptions[5], ' List ', {|| .t. }, .t. )\nFillMenu( aOptions[5], ' Display ', {|| .t. }, .t. )\nFillMenu( aOptions[5], ' Report ', {|| .t. }, .t. )\nFillMenu( aOptions[5], ' Label ', {|| .t. }, .t. )\nFillMenu( aOptions[5], '⟦rule⟧', {|| .t. }, .f. )\nFillMenu( aOptions[5], ' Sum ', {|| .t. }, .t. )\nFillMenu( aOptions[5], ' Average ', {|| .t. }, .t. )\nFillMenu( aOptions[5], ' Count ', {|| .t. }, .t. )\n\n// 여섯번째 메뉴 요소 'Organize'를 위한 부메뉴\nFillMenu( aOptions[6], ' Index ', {|| .t. }, .t. )\nFillMenu( aOptions[6], ' Sort ', {|| .t. }, .t. )\nFillMenu( aOptions[6], '⟦rule⟧', {|| .t. }, .f. )\nFillMenu( aOptions[6], ' Copy ', {|| .t. }, .t. )\n\n// 일곱번째 메뉴 요소 'Modify'를 위한 부메뉴\nFillMenu( aOptions[7], ' Database file ', {|| .t. }, .t. )\nFillMenu( aOptions[7], ' Format ', {|| .t. }, .t. )\nFillMenu( aOptions[7], ' View ', {|| .t. }, .t. )\nFillMenu( aOptions[7], ' Query ', {|| .t. }, .t. )\nFillMenu( aOptions[7], ' Report ', {|| .t. }, .t. )\nFillMenu( aOptions[7], ' Label ', {|| .t. }, .t. )\n\n// 여덟번째 메뉴 요소 'Tools'를 위한 부메뉴\nFillMenu( aOptions[8], ' Set drive ', {|| .t. }, .t. )\nFillMenu( aOptions[8], ' Copy file ', {|| .t. }, .t. )\nFillMenu( aOptions[8], ' Directory ', {|| .t. }, .t. )\nFillMenu( aOptions[8], ' Rename ', {|| .t. }, .t. )\nFillMenu( aOptions[8], ' Erase ', {|| .t. }, .t. )\nFillMenu( aOptions[8], ' List structure ', {|| .t. }, .t. )\nFillMenu( aOptions[8], '⟦rule⟧', {|| .t. }, .f. )\nFillMenu( aOptions[8], ' Import ', {|| .t. }, .t. )\nFillMenu( aOptions[8], ' Export ', {|| .t. }, .t. )\n\n// 화면 하단에 상황선을 그린다.\nIF ISCOLOR()\n  SETCOLOR(\"W+/B\")\nELSE\n  SETCOLOR(\"W/N\")\nENDIF\nCLS\nIF ISCOLOR()\n  SETCOLOR(\"N/BG\")\nELSE\n  SETCOLOR(\"N/W\")\nENDIF\n@ 24, 0 SAY \" 풀다운메뉴 데모 |\" + PADC(\"마이크로소프트웨어\", 50)\n@ 24,69 SAY \"| \"+DTOC( DATE() )+\" \"\n\n// 풀다운 메뉴 호출\nPullDown( aBar, aOptions )\nSET COLOR TO\nSETCURSOR(1)\nCLS\nQUIT\n\n// eof",
             "reason": "The top menu array explicitly continues after a trailing semicolon. Each FillMenu call then defines one menu item, with stand-alone comments separating the eight groups."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "// eof\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 296 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -1497,14 +1726,28 @@
           "p293-link-command"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "RTLINK FI DBASE.OBJ+MENUSYS.OBJ LIB NANFOR\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 293 shows the end of the excerpt without a separately identified blank source row."
+          }
+        ]
       },
       "p293-example-call": {
         "blocks": [
           "p293-example-call"
         ],
         "format": "prg",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "FillMenu(aOptions[2], ‘Database file’, {|| MyFunc()}, .t.)\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 293 shows the end of the excerpt without a separately identified blank source row."
+          }
+        ]
       }
     },
     "0018": {
@@ -1519,6 +1762,11 @@
             "decision": "Keep",
             "match": "A> mayonet4 ⏎\nMAYONET>>",
             "reason": "The entered DOS command is followed by the MAYONET prompt on its own row."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "MAYONET>>\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 322 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -1527,7 +1775,14 @@
           "b-p323-command-example"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "A> mayonet4 talk ab HELLO ⏎\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 323 shows the end of the excerpt without a separately identified blank source row."
+          }
+        ]
       },
       "c-listing1": {
         "blocks": [
@@ -1540,6 +1795,11 @@
             "decision": "Keep",
             "match": "#include <stdio.h>\n#include <dir.h>\n#include <setjmp.h>\n#include <dos.h>\n#include <alloc.h>\n#include <string.h>\n#include <stdlib.h>\n#include \"mayonet.h\"\n\nchar dest[NDEST],kdest[NDEST],keybuf[KBUFSIZ],rfname[MAXPATH],sfname[MAXPATH];\nchar far   *bufaddr;\nchar huge  *pointer;\nunsigned int retry,cnt,prmt,bleng;\nint mode,cls,myaddr,alloc_flg,arg,saddr;\nunsigned long pwt1,pwt2,awt,aswtinit,iwt,swt,swtinit,wdwt;\nlong num;\nFILE *fhandle;\njmp_buf   jumper,jmpreceive;\nvoid c_break(void)                 /* ctrl hander */\n    {\n    longjmp(jumper,1);                         /* restart */\n    }\n\nvoid hard_error(void)                        /* hard error */\n    {\n    printf(\"Disk Driv Error or Device Error \\n\");\n    BELL;\n    longjmp(jumper,1);                         /* restart */\n    }\n\nvoid main(int argc,char *argv[])\n    {\n    unsigned long wait;\n    unsigned int cnt;\n    int    byte;\n    char pname[MAXPATH];\n\n    arg = 0;\n    if(argc > 1)                          /*algement exist */\n        arg = 1;                         /*set flag */\n    alloc_flg = 0;\n    setjmp(jumper);                       /*long jumper destinstion for error*/\n    ctrlbrk( (int(*)()) c_break);\n    harderr( (int(*)()) hard_error);\n    fclose(fhandle);\n\n    if(alloc_flg)\n        {\n        farfree(bufaddr);\n        alloc_flg = 0;\n        }\n    if(!arg)\n        title();                 /* disp title */\n        init();                  /*initialiation */\n\n    if(arg)                      /* if algement exist */\n        if(*argv[1] != RECEIVE)\n            commands(argc,argv,1);        /* Invoke command */\n    if(!arg || *argv[1] == RECEIVE || mode == COMMAND || mode == GET)\n        {\n        while(1)\n            {\n            byte = inportb(LCR);           /* recorver */\n            outportb(LCR,byte & ~SETBREAK); /*line */\n\n            receive();                    /* recver data */\n            for(wait = 0; wait < pwt2; wait++)\n                acknowledge();            /*sand acknowalgment */\n            switch(mode)\n                {                         /* answer talk recv */\n                case ANSWER :\n                case TALK   :    display();\n                                  break;\n                case SEND   :             /* send mail of recv */\n                case MAIL   :\n                    for(wait = 0; wait < aswtinit * 3; wait++)\n                        if(inportb(LSR) & DR)\n                            {\n                            inportb(RBR);   /*set break */\n                            wait = 0;\n                            continue;\n                            }\n                    byte = inportb(LCR);\n                    outportb(LCR,byte | SETBREAK);\n                    disksave();                 /* save file */\n                    break;\n                case GET   :\n                    display();\n                    for(prmt = 1; prmt < NDEST ;prmt++)\n                        kdest[prmt] = BLANK;      /* crear dest */\n                    kdest[0] = saddr;\n                    pointer = bufaddr;\n                    for(cnt = 0;cnt < num;cnt++)\n                        pname[cnt] = *pointer++;  /* to pname */\n                    pname[cnt] = NULL;\n                    strupr(pname);\n                    mode = SEND;\n                    msend(pname);\n                    break;\n                case COMMAND :\n                    display();\n                    pointer = bufaddr;\n                    for(cnt = 0;cnt < num;cnt++)   /* copy command from buff */\n                        keybuf[cnt] = *pointer++;\n                    keybuf[cnt++] = BLANK;         /*add */\n                    keybuf[cnt++] = '>';           /* output */\n                    keybuf[cnt++] = BLANK;\n                    keybuf[cnt] = NULL;\n                    strcpy(sfname,getenv(\"MAYONET_TEMP\")); /*work directory */\n                    strcat(sfname,\"ANSWER\");\n                    strcat(keybuf,sfname);\n                    system(keybuf);                   /* call dos command */\n                    for(prmt = 1;prmt < NDEST; prmt++)\n                        dest[prmt] = BLANK;\n                    dest[0] = saddr;\n                    strcpy(rfname,sfname);\n                    mode = ANSWER;                /* send block answer */\n                    send();\n                    unlink(rfname);\n\n                    sound(FREQ*4);\n                    for(cnt = 0;cnt < bleng;cnt++)\n                        sound(FREQ *2);\n                    for(cnt = 0;cnt < bleng;cnt++)\n                        sound(FREQ);\n                    for(cnt = 0;cnt < bleng;cnt++)\n                        nosound();\n\n                    farfree(bufaddr);\n                    alloc_flg = 0;\n                    if(arg)\n                        break;\n                }   /*switch */\n            }        /* while */\n        ENABLE_INT;\n        exit(0);\n        }   /* if */\n    }",
             "reason": "Separate includes and global declarations precede the handlers. The switch branches and successive sound loops each have distinct statement rows."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "        }   /* if */\n    }\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 332 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -1554,6 +1814,11 @@
             "decision": "Keep",
             "match": "#define        MCR        0x2fc     /*modom control register addr */\n\n#else\n#define        RBR        0x3f8     /* in case of communication port 1 */\n#define        THR        0x3f8     /* see above                     */\n#define        LSR        0x3fd     /* see above                     */\n#define        LCR        0x3fb     /* see above                     */\n#define        DLL        0x3f8     /* see above                     */\n#define        DLM        0x3f9     /* see above                     */\n#define        IER        0x3f9     /* see above                     */\n#define        MSR        0x3fe     /* see above                     */\n#define        MCR        0x3fc     /* see above                     */\n\n#endif\n\n#define        DIVL       0x03      /* devisor latch LSB for 38400 baud */\n#define        DIVM       0x00      /* devisor latch MSB for 38400 baud */\n#define        LCBYTE     0x03      /* line control (stop,8data,no parrty)*/\n#define        EDAI       0x01      /* enablr data interrupt */\n#define        DR         0x01      /* data rady */\n#define        TSRE       0x40      /*trans shift data register empty*/\n#define        SETRTS     0x02      /* request to send */\n#define        SETDTR     0x01      /* data trans rady */\n#define        SETOUT2    0x08      /* output 2 signel */\n#define        SETBREAK   0x40      /*set break */\n#define        BI         0x10      /*break interrupt */\n#define        MCTS       0x10      /* crear to send */\n#define        MDSR       0x20      /*data set redy */\n#define        MRLSD      0x80      /* received line signel datact */\n\nvoid main(int argc,char *argv[]);\nvoid acknowledge(void);\nint chkack(void);\nint chkblock(void);\nint chkheader(void);\nvoid commands(int argc,char *argv[],int arg);\nint datain(void);\nvoid dataout(int data);\nvoid disksave(void);\nvoid display(void);\nvoid header(void);\nvoid init(void);\nvoid jaming(void);\nvoid c_break(void);\nvoid receive(void);\nint send(void);\nvoid msend(char *pname);\nvoid sense(void);\nvoid title(void);\nvoid typein(int argc,char *argv[],int arg);\n#define        PRMPT      \"\\n MAYONET>>\"   /* Prompt */\n#define        ENV_OPTION \" /e:640\"       /* dos environment */\n#define        KBUFSIZ    80              /* sizeof key buff */\n#define        ANSWER     'a'             /*mode answer */\n#define        TALK       't'             /*mode talk */\n#define        MAIL       'm'             /* mode mail */\n#define        SEND       's'             /*mode sand */\n#define        GET        'g'             /*mode get */\n#define        COMMAND    'c'             /*mode command */\n#define        RECEIVE    'r'             /*mode receive */\n#define        BELL       putchar('\\a')   /*ring bell */\n#define        CR         putchar('\\n')   /*cr */\n#define        ENABLE_INT inportb(RBR); outportb(MCR, SETDTR | SETOUT2)\n#define        DISABLE_INT outportb(MCR , SETDTR) /*disable interrupt */\n#define        CTL_C      0x03   /*ctrl break */\n#define        BLANK      ' '    /*spase */\n#define        START      's'    /*start block */\n#define        END        'e'    /*end block */\n#define        JAMCODE    ' '    /* jaming code */\n#define        RTYTMS     5      /* trial in sending */\n#define        NDEST      26     /* max num of dest */\n#define        WILD_CARD  '*'    /*waild _card */\n#define        HEADER0    0xff   /*head amrk 0 */\n#define        HEADER1    0xfe\n#define        HEADER2    0xfd\n#define        JAMLEN     200    /* length jaming mark */\n#define        BLKLEN     128    /* length of block */\n#define        SF_IWT     500    /* scale facter for time out count */\n#define        SF_PWT1    30     /* scale facter for pause after header */\n#define        SF_PWT2    10     /* scale facter for pause before ack */\n#define        SF_ASWT    1      /* scale facter for ack ,sens,wait */\n#define        SF_SWT     60     /* scale facter for sensing ,wait */\n#define        SF_AWT     20     /* scale facter for acknowledge wait */\n#define        SWT_I      5      /* range of sanse wait */\n#define        OWT        500    /*count for dataout */\n#define        PTWT       200    /*count for port wait*/\n#define        MAXRAND    32767  /*max num rand() */\n#define        NACK       5      /* num of acknowledge */\n#define        FREQ       440    /* before frequency for bell hz */\n#define        SF_BLENG   30     /* scale factor for bell duration */\n\n#ifndef        COM2\n\n#define        RBR        0x2f8    /*receive buffer register addr */\n#define        THR        0x2f8    /* trang halding addr */\n#define        LSR        0x2fd    /* line stat register addr */\n#define        LCR        0x2fb    /* line contl register addr */\n#define        DLL        0x2f8    /*devisor latch LSB addr */\n#define        DLM        0x2f9    /*devisor latch MSB addr */\n#define        IER        0x2f9    /* interrupt enable register addr */\n#define        MSR        0x2fe    /* modom stat addr */",
             "reason": "Each control directive, register definition, macro and function prototype occupies a distinct row. The multi-statement ENABLE_INT macro is on one row."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "#define        MSR        0x2fe    /* modom stat addr */\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 332 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -1568,6 +1833,11 @@
             "decision": "Keep",
             "match": "mayonet4\ntitle\ninit\nsend\nmsend\nsense\nheader\ndataout\njaming\nchkack\ntypein\nreceive\nchkheade\nchkblock\ndatain\nacknowle\ndisksave\ndisplay\ncommands",
             "reason": "Each row names a separate module in the project."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "commands\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 333 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -1582,6 +1852,11 @@
             "decision": "Keep",
             "match": "#include <stdio.h>\n#include \"mayonet.h\"\n\nvoid title()\n    {\n    printf(\"\\n ⟦asterisk band⟧\");\n    printf(\"\\n *    MAYONET      VER. 4.21       1989              *\");\n    printf(\"\\n ⟦asterisk band⟧\");\n    printf(\"\\n *      by Miss Zenaida R. Burce and Dr. Sato Saga   *\");\n    printf(\"\\n * Naga College Founddation Computer Center,Naga City *\");\n    printf(\"\\n ⟦asterisk band⟧\");\n    CR;\n    }",
             "reason": "Each printf emits a separate title row. The two asterisk bands each occur inside a complete call."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "    }\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 333 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -1596,6 +1871,11 @@
             "decision": "Keep",
             "match": "#include <stdio.h>\n#include <dos.h>\n#include <time.h>\n#include <stdlib.h>\n#include \"mayonet.h\"\n\nextern unsigned int  bleng;\nextern int myaddr,arg;\nextern unsigned long awt,pwt1,pwt2,aswtinit,iwt,swtinit,wdwt;\n\nvoid init()\n    {\n    int status,cts,dsr,cnt,cno,risd;\n    long time1,time2,now;\n\n    outportb(LCR,0x80);   /* set DLAB (bit 7) of LCR */\n    outportb(DLL,DIVL);   /* set */\n    outportb(DLM,DIVM);\n\n    outportb(LCR,0x00);   /* reset DLAV of LCR */\n    outportb(IER,EDAI);   /*set enable data interrupt */\n\n    outportb(LCR,LCBYTE); /* set data format */\n\n    cts = dsr = risd = 0;\n    inportb(MSR);        /* crear MSR */\n    outportb(MCR,SETRTS);\n    for(cnt = 0; cnt < PTWT; cnt++)\n        status = inportb(MSR);\n\n    if(status & MCTS)    /* if CTS connect */\n        cts = 1;\n    if(status & MDSR)    /* if DSR connset */\n        dsr = 1;\n\n    if(status & MRLSD)\n        risd = 1;\n    outportb(MCR,SETDTR); /* set DTR */\n    for(cnt = 0; cnt < PTWT; cnt++)\n        status = inportb(MSR);\n    if(status & MCTS)\n        cts = 2;\n    if(status & MDSR)\n        dsr = 2;\n\n    if(status & MRLSD)\n        risd = 2;\n    cno = cts * 9 + dsr * 3 + risd;\n    myaddr = 'A' + cno -1;   /* Get computer address */\n    if(! arg)\n        {\n        CR;\n        printf(\"COMPUTER ADDRESS : %c \\n\\n\\n\",myaddr);\n\n        outportb(MCR,SETDTR);\n\n        cnt = 0;\n        time(&time1);                   /* wait */\n        do\n            time(&time2);               /* times change */\n        while(time2 == time1);\n\n        do\n            {\n            time(&time1);\n            cnt++;\n            }while(time1 == time2);\n\n        iwt = (long) cnt * SF_IWT;       /* set speed */\n        swtinit = (long)cnt * SF_SWT;    /* for time out datain */\n        aswtinit = (long) cnt * SF_ASWT;  /* for sensing in sence */\n        pwt1 = (long) cnt * SF_PWT1;\n        pwt2 = (long)cnt * SF_PWT2;\n        awt = (long) cnt * SF_AWT;\n        bleng = cnt * SF_BLENG;\n        wdwt = (DIVM * 256 + DIVL) * PTWT; /* for wait for one word */\n        srand( (unsigned)(time(&now) * 37));\n        }\n    }",
             "reason": "The register setup calls, port checks and timing loops each separate the controlling expression from the body."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "    }\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 333 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -1629,6 +1909,11 @@
             "decision": "Keep",
             "match": "#include <dos.h>\n#include <stdlib.h>\n#include \"mayonet.h\"\n\nextern int cls,myaddr;\nextern unsigned long aswtinit;\n\nvoid acknowledge()\n    {\n    unsigned int tms;\n    unsigned long aswt,wait;\n\n    while(1)\n        {\n        aswt = aswtinit * (long) rand() / MAXRAND; /* scaning count */\n        for(wait = 0; wait < aswt ; wait++)\n            if(inportb(LSR) & DR)\n                {\n                inportb(RBR);         /* crear RBR */\n                wait = 0;\n                continue;\n                }\n        cls = 0;\n        for(tms = 0; tms < NACK ; tms ++) /* NACK byte of acknowledge */\n            {\n            dataout(myaddr);\n            if(cls)\n                break;\n            }\n        if(! cls)\n            return;\n        }\n    }",
             "reason": "The wait loop and acknowledgment transmit loop have distinct bodies, with port access and retry tests on separate rows."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "    }\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 334 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -1643,6 +1928,11 @@
             "decision": "Keep",
             "match": "#include <stdio.h>\n#include \"mayonet.h\"\n\nextern int mode;\nextern long num;\nextern char far *bufaddr;\n\nvoid display()\n    {\n    char huge *point;\n    unsigned int count;\n    point = bufaddr;    /* point point receitve buffer */\n    if(mode == ANSWER)\n        {\n        printf(\" Result \\n\");\n        printf(\" ⟦rule⟧\\n\");\n        }\n    if(mode == TALK)\n        printf(\"Message          :\");\n    if(mode == GET)\n        printf(\" Requested File :\");\n    if(mode == COMMAND)\n        printf(\"Command          :\");\n\n    for(count = 0; count < num ; count++)\n        {\n        putchar(*point);\n        point++;\n        }\n    CR;\n    CR;\n    }",
             "reason": "The mode tests label distinct output branches, followed by the character display loop."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "    }\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 334 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -1657,6 +1947,11 @@
             "decision": "Keep",
             "match": "#include <stdio.h>\n#include <dir.h>\n#include <dos.h>\n#include <stdlib.h>\n#include <conio.h>\n#include <ctype.h>\n#include <string.h>\n#include \"mayonet.h\"\n\nextern int mode,saddr;\nextern char far *bufaddr;\nextern long num;\nextern FILE *fhandle;\nextern char sfname[MAXPATH];\n\nvoid disksave()\n    {\n    char huge   *point;\n    char backup[MAXPATH],template[MAXPATH];\n    unsigned long cnt;\n    struct ffblk dmy;\n\n    if(mode == SEND)   /* send receive */\n    if(!findfirst(sfname,&dmy,0))\n        {\n        printf(\" %s Is Aiready Existing \\n\",sfname);\n        BELL;\n        strcpy(template,\"BACK_XXXXXX\");\n        strcpy(backup,mktemp(template));\n        if(!rename(sfname,backup));\n            printf(\" Old %s  Is Renamed  as %s \\n\",sfname,backup);\n        }\n    if(mode == MAIL)              /* mail receive */\n        {\n        strcpy(template,getenv(\"MAILPOST\"));\n        strcat(template,sfname);\n        strcat(sfname,template);\n        if(! findfirst(sfname,&dmy,0))     /* if the same */\n            {\n            printf(\" %s Is Aiready Existing \\n\",sfname);\n            BELL;\n            strcpy(template,\"MAILPOST\");  /* after back up */\n            strcat(template,\"MAIL_XXXXXX\");\n            strcpy(backup,mktemp(template));\n            if(!rename(sfname,backup));\n                printf(\" Old %s  Is Renamed  as %s \\n\",sfname,backup);\n            }\n        }\n\n    fhandle = fopen(sfname,\"wt\");\n    point = bufaddr;\n    for(cnt = 1;cnt <= num ; cnt++)   /* wait recive data into */\n        {\n        fputc(*point,fhandle);\n        if(ferror(fhandle))\n            {\n            printf(\" Disk Save Error\\n\");\n            BELL;\n            rewind(fhandle);             /* rewind of close */\n            fclose(fhandle);\n            return;\n            }\n        point++;\n        }\n    fclose(fhandle);\n    printf(\" Save as %s \\n\",sfname);\n    }",
             "reason": "The filename checks, backup and save operations are successive statements within the mode branches."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "    printf(\" Save as %s \\n\",sfname);\n    }\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 334 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -1677,6 +1972,11 @@
             "decision": "Keep",
             "match": "#include <dir.h>\n#include <stdio.h>\n#include <dos.h>\n#include <bios.h>\n#include \"mayonet.h\"\n\nextern long num;\nextern int mode,myaddr,saddr;\nextern char sfname[MAXPATH];\n\nint chkheader()\n    {\n    unsigned int prmt,cnt;\n    int pass,en,data,sum;\n    unsigned char *cpoint;\n\n    printf(PRMPT);   /* display prompt */\n    for(en = 0;en == 0;)              /* wait for header mark */\n        {\n        for(pass = 0;pass == 0;)\n            {\n            while(!(inportb(LSR) &DR))  /*while data not rady */\n                if( bioskey(1))\n                    {\n                    commands(0,NULL,0);\n                    printf(PRMPT);\n                    }\n                cnt = 1;\n            while((data = datain()) == HEADER0)  /* header mark, */\n                cnt++;\n                if(cnt > BLKLEN +1)             /* chk the number */\n                    if(data == HEADER1)\n                        if(datain() == HEADER2)\n                            pass = 1;\n            }\n            sum = 0;                 /* init chk sum */\n            for(prmt = 0;prmt < NDEST ; prmt++)       /* look for my addr */\n                {\n                data = datain();\n                if(data == myaddr || data == WILD_CARD);\n                en = 1;\n                sum = sum+data;\n                }\n        }\n        cpoint = (unsigned char *) &num;   /* recv num of byte */\n        for(cnt = 0; cnt <sizeof(long) ; cnt++)\n            {\n            *cpoint++ = data = datain();   /* check sum */\n            sum = sum+data;\n            }\n        cnt = 0;\n        while((sfname[cnt] = data = datain()) != NULL)\n            {\n            cnt++;\n            sum = sum + data;\n            }\n            do\n                {\n                sfname[cnt] = data = datain();\n                cnt++;\n                sum = sum+data;\n                }while(data != NULL);\n            saddr = datain();\n            sum = sum+saddr;\n            mode = datain();        /* receive sender,s address */\n            sum = sum+mode;\n            if((sum & 0xff) != datain())\n                return 1;\n                return 0;\n    }",
             "reason": "The header polling loops contain separate reads, tests and error paths. The address-search comment ends on its loop header after the recorded join."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "    }\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 335 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -1691,6 +1991,11 @@
             "decision": "Keep",
             "match": "#include <stdio.h>\n#include <alloc.h>\n#include <bios.h>\n#include \"mayonet.h\"\n\nextern char far *bufaddr;\nextern int alloc_flg;\nextern long num;\n\nint chkblock()\n    {\n    unsigned int cnt;\n    int rdata,sum,blknum,nblock;\n    char huge *point;\n\n    nblock = (int) ( num / BLKLEN ) + 1; /* receive header */\n    if((bufaddr = farmalloc((unsigned long) nblock * BLKLEN))==NULL)\n        {\n        printf(\" Insufficient Memory Error \\n\");\n        BELL;\n        return 0;\n        }\n        alloc_flg = 1;\n        point = bufaddr;          /* point point receive buff */\n        blknum = 0;\n        while(1)                 /* set = 0 vlock count */\n            {\n            rdata = datain();    /* receive block mark */\n            if(rdata == START)\n                {\n                sum = 0;\n                blknum++;\n                for(cnt = 0; cnt < BLKLEN ;cnt++)\n                    sum = sum + (*point++ = datain());\n                    if(datain() != (sum &0xff))    /* check sum */\n                        {\n                        printf(\" Check Sum Error \\n\");\n                        BELL;\n                        return 0;\n                        }\n                    }\n                else\n                   if(rdata == END)              /* end block mark */\n                      {\n                      if(nblock != blknum)    /* chk the number */\n                          {\n                          printf(\"File Length Error \\n\");\n                          BELL;\n                          return 0;\n                          }\n                      return 1;\n                      }\n                   else                    /* if block mark */\n                     {\n                     printf(\" Block Mark Error \\n\");\n                     BELL;\n                     return 0;\n                     }\n               }\n    }",
             "reason": "Allocation is followed by separate block reads, checksum tests and return statements."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "    }\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 335 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -1705,6 +2010,11 @@
             "decision": "Keep",
             "match": "#include <stdio.h>\n#include <ctype.h>\n#include <dir.h>\n#include <process.h>\n#include <stdlib.h>\n#include <string.h>\n#include <conio.h>\n#include <dos.h>\n#include <setjmp.h>\n#include \"mayonet.h\"\n\nextern char dest[NDEST],kdest[NDEST],keybuf[KBUFSIZ],sfname[MAXPATH];\nextern char far *bufaddr;\nextern mode;\nextern long num;\nextern jmp_buf jumper;\n\nvoid commands(int argc,char *argv[],int arg)\n    {\n    unsigned int prmt;\n    char c,uc,pname[MAXPATH];\n\n\n    CR;\n    mode = BLANK;\n    if(arg)                   /* if algument exist */\n        mode = tolower((int) * argv[1]);\n    else\n        {\n        printf(\" Type Command   :\");     /* enable interrupt */\n        ENABLE_INT;\n        gets(keybuf);\n        DISABLE_INT;                    /* disable interrupt */\n        strupr(keybuf);\n\n        if(!strcmp(keybuf,\"MAIL\"))       /* mail */\n            mode = MAIL;\n\n        if(!strcmp(keybuf,\"SEND\"))       /* send */\n            mode = SEND;\n\n        if(!strcmp(keybuf,\"TALK\"))       /* talk */\n            mode = TALK;\n\n        if(!strcmp(keybuf,\"GET\"))        /* get */\n            mode = GET;\n\n        if(!strcmp(keybuf,\"CMND\"))       /* command */\n            mode = COMMAND;\n\n        if(!strcmp(keybuf,\"DOS\"))        /* dos shell */\n            {\n            putenv(\"PROMPT = $p$g$g\");\n            spawnl(P_WAIT,getenv(\"COMSPEC\"),getenv(\"COMSPEC\"),ENV_OPTION,NULL);\n            return;\n            }\n        if(!strcmp(keybuf,\"EXIT\"))       /* end */\n            {\n            printf(\"Now , Leving MAYONET. \\n\");\n            ENABLE_INT;\n            exit(0);\n            }\n        }\n    if(mode == BLANK)\n        {\n        if(*keybuf != '\\0')\n            system(keybuf);             /* type dos command */\n            return;\n        }\n    if(arg)\n        {\n        for(prmt = 0; prmt < NDEST ;prmt++)\n            dest[prmt] = kdest[prmt] = BLANK;\n        for(prmt = 0; prmt < NDEST ;prmt++)\n            {\n            if( !isalpha(argv[2][prmt]) && argv[2][prmt] != WILD_CARD)\n                break;\n            dest[prmt] = kdest[prmt] = toupper(argv[2][prmt]);\n            }\n        }\n    else\n        {                               /* if no algument */\n        if(mode == GET)\n            printf(\" Type Source \");\n        else printf(\" Type Destination \");\n        ENABLE_INT;                     /* enable interrupt */\n        for(prmt = 0;prmt < NDEST;prmt++)\n            dest[prmt] = kdest[prmt] = BLANK;\n        for(prmt = 0;prmt < NDEST;prmt++)\n            {\n            printf(\" : \");\n            if(( c = getch()) == '\\r')\n                break;\n            if(c == CTL_C)\n                longjmp(jumper,1);\n            uc = toupper(c);\n            if(isalpha(uc) || uc == WILD_CARD)\n                kdest[prmt] = dest[prmt] = uc;\n            putchar(dest[prmt]);\n            if((mode == GET) || (mode == COMMAND))\n                break;\n            }\n            DISABLE_INT;\n            CR;\n        }\n        switch(mode)\n            {\n            case TALK  :\n                ENABLE_INT;\n                typein(argc,argv,arg);\n                DISABLE_INT;\n                strcpy(sfname,\"MESSAGE\");\n                send();\n                break;\n            case GET   :                        /* get */\n                ENABLE_INT;              /* enable interrupt */\n                typein(argc,argv,arg);\n                DISABLE_INT;\n                strcpy(sfname,\"REQUEST\");\n                send();\n                break;\n            case SEND  :                       /* send ,MAIL */\n            case MAIL  :\n                if(arg)\n                    strcpy(pname,argv[3]);\n                else\n                    {\n                    printf(\" Type File Name  : \");\n                    ENABLE_INT;\n                    gets(pname);\n                    DISABLE_INT;\n                    }\n                    strupr(pname);\n                    msend(pname);\n                    break;\n            case COMMAND :\n                ENABLE_INT;\n                typein(argc,argv,arg);\n                DISABLE_INT;\n                strcpy(sfname,\"COMMAND\");\n                send();\n              } /*case end */\n    }",
             "reason": "Each command case has its own label and the associated input, send and break statements occupy separate rows."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "    }\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 336 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -1719,6 +2029,11 @@
             "decision": "Keep",
             "match": "#include <string.h>\n#include <stdio.h>\n#include \"mayonet.h\"\n\nextern char keybuf[KBUFSIZ];\nextern int mode;\nextern long num;\n\nvoid typein(int argc,char *argv[],int arg)\n    {\n    unsigned int cnt;\n    char c, *convptr;\n\n    if(arg)             /* if algument exist */\n        {\n        strcpy(keybuf,argv[3]);\n        for(cnt = 0; cnt <argc ;cnt++)\n            {\n            strcat(keybuf,\" \");\n            strcat(keybuf,argv[cnt]);\n            }\n        num = (long) strlen(keybuf);      /* number of charecter */\n        }\n    else                              /* if no algument */\n        {\n        if(mode == TALK)              /* key board */\n            printf(\"Type Message   :\");\n\n        if(mode == GET)\n            printf(\"Type File Name  :\");\n\n        if(mode == COMMAND)\n            printf(\"Type Command   :\");\n\n        convptr = keybuf;             /* convert point */\n        num = 0;\n        while(( c = getchar()) != '\\n')\n            {\n            num++;\n            *convptr++ = c;\n            if(num == KBUFSIZ)\n                break;\n            }\n        }\n    }",
             "reason": "The argument loop concatenates text in separate calls. Interactive input occupies the other branch."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "    }\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 336 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -1733,6 +2048,11 @@
             "decision": "Keep",
             "match": "#include <stdio.h>\n#include <dir.h>\n#include <string.h>\n#include \"mayonet.h\"\n\nextern char dest[NDEST],kdest[NDEST],rfname[MAXPATH],sfname[MAXPATH];\nextern long num;\n\nvoid msend(char *pname)\n    {\n    unsigned int prmt;\n    int done,def_name;\n    char driv[MAXDRIVE],dir[MAXDIR],file[MAXFILE],ext[MAXEXT],\n        dmy_driv[MAXDRIVE],dmy_dir[MAXDIR],dmy_file[MAXFILE],\n        dmy_ext[MAXEXT];\n    struct ffblk ffblk;\n\n    strcpy(rfname,strtok(pname,\"/\")); /* get reading name */\n    strcpy(sfname,strtok(NULL,\"/\"));  /* get sending name */\n    def_name = 0;\n\n    if( *sfname == NULL)\n        def_name = 1;\n    strcpy(pname,rfname);\n    fnsplit(pname,driv,dir,dmy_file,dmy_ext);\n    done = findfirst(pname,&ffblk,0);    /* get dir */\n    if(done)\n        {\n        printf(\" File Find Failure \");\n        BELL;\n        }\n    while(!done)\n        {\n        fnsplit(ffblk.ff_name,dmy_driv,dmy_dir,file,ext);\n        fnmerge(rfname,driv,dir,file,ext);\n        if(def_name)\n            strcpy(sfname,rfname);\n        for( prmt = 0 ; prmt < NDEST ; prmt++) /* set destinstion */\n            dest[prmt] = kdest[prmt];\n\n        if(send() == 0)\n            break;\n        done = findnext(&ffblk);\n        }\n    }",
             "reason": "The character-array declarators after ext and dmy_file are deliberately indented under the first declarator. The filename operations follow as separate statements."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "    }\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 337 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -1747,6 +2067,11 @@
             "decision": "Keep",
             "match": "#include <stdio.h>\n#include <fcntl.h>\n#include <sys\\stat.h>\n#include <io.h>\n#include <dir.h>\n#include \"mayonet.h\"\n\nextern unsigned retry;\nextern int mode,cls;\nextern FILE *fhandle;\nextern unsigned long pwt1,swtinit,swt;\nextern long num;\nextern char rfname[MAXPATH],keybuf[KBUFSIZ];\n\n\nint send()\n    {\n    char *convptr;\n    unsigned int cnt;\n    int file,enf,sdata,sum,ihandle,blocknum;\n    unsigned long count;\n    if( (mode == MAIL) || (mode == SEND) || (mode == ANSWER))\n        file = 1;\n    else file = 0;\n    if(file )\n        {\n        if((ihandle = open(rfname,O_RDONLY)) ==-1)\n            {\n            printf(\" File Open Failure \\n\");\n            BELL;\n            return;\n            }\n        num = filelength(ihandle);\n        close(ihandle);\n        fhandle = fopen(rfname,\"rb\");\n        }\n        swt = swtinit;\n        for(retry = 0; retry < RTYTMS ; retry++)\n            {\n            if(file)   /* is file use */\n                rewind(fhandle);\n            else convptr = keybuf;   /* convt ptr */\n            sense();\n                                    /* sense the line */\n            cls = 0;\n            header();\n            if(cls == 1)\n                {\n                jaming();\n                continue;\n                }\n            for(count = 0; count < pwt1; count++)\n                ;\n                count = 0;\n                blocknum = 1;\n                for(enf = 0; enf == 0;)\n                    {\n                    dataout(START);        /* send start */\n                    printf(\" Block %d \\r\",blocknum++);\n                    sum = 0;\n                    for(cnt = 0;cnt < BLKLEN; cnt++)      /* send block data */\n                        {\n                        if(count == num)\n                            {\n                            dataout(BLANK);\n                            sum = sum+BLANK;\n                            enf = 1;\n                            }\n                        else\n                            {\n                            if(file)                 /* data block strim */\n                                sdata = fgetc(fhandle);\n                            else sdata = *convptr++;\n                                dataout(sdata);\n                                sum = sum+sdata;\n                                count++;\n                            }\n                        }\n                    dataout(sum & 0xff);\n                    if(cls == 1)\n                        break;\n                    }\n                if(cls == 1)             /* if clooision */\n                    {\n                    jaming();\n                    continue;            /* and retry */\n                    }\n                dataout(END);\n                if(cls == 1)\n                    jaming();\n                else\n                    if(chkack())\n                        break;\n                }\n              if(file)\n                fclose(fhandle);\n              if(retry == RTYTMS)\n                {\n                printf(\" End In Failure \\n\");\n                BELL;\n                return 0;\n                }\n              return 1;\n    }",
             "reason": "The file and buffer branches, block transmission loop and checksum handling separate their control and statement rows."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "    }\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 337 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -1761,6 +2086,11 @@
             "decision": "Keep",
             "match": "#include <stdio.h>\n#include <dos.h>\n#include <dir.h>\n#include \"mayonet.h\"\n\n\nextern char dest[NDEST],sfname[MAXPATH];\nextern unsigned long wdwt,swt;\n\n\nvoid    sense()\n    {\n    unsigned int prmt;\n    unsigned long cnt,wait;\n\n\n    CR;\n    while(1) /* while the line busy */\n        {\n        for(wait = 0; wait < swt ; wait++)  /* check line awt time */\n            {\n            if(inportb(LSR) &DR)     /* if data is on */\n                {\n                inportb(RBR);         /* clear RBR */\n                printf(\"MAYONET Is Busy   \\r\");\n                wait = 0;\n                continue;\n                }\n            }\n        outportb(MCR,0x00);           /* set DTR low mark RD marking */\n        for(cnt = 1;cnt < PTWT ; cnt++)\n            outportb(MCR,SETDTR);\n        for(cnt = 1;cnt < wdwt ; cnt++)\n            if(inportb(LSR) & BI)\n                {\n                printf(\" MAYONET Is a break \\r\");\n                inportb(RBR);\n                continue;\n                }\n            break;            /* end sending */\n        }\n        printf(\" Now Sending %s to COMPUTER \",sfname);\n        for(prmt = 0; prmt < NDEST ; prmt++)\n            if(dest[prmt] != BLANK)\n                printf(\" %c \", dest[prmt]);\n\n                CR;\n    }",
             "reason": "The line-sensing loop separates the busy test, wait reset and port operations."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "    }\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 338 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -1775,6 +2105,11 @@
             "decision": "Keep",
             "match": "#include <stdio.h>\n#include <dir.h>\n#include \"mayonet.h\"\n\n\nextern char dest[NDEST],sfname[MAXPATH];\nextern long num;\nextern int myaddr,mode;\n\n\nvoid   header()\n    {\n    char drive[MAXDRIVE],dir[MAXDIR],file[MAXFILE],ext[MAXEXT];\n    unsigned int prmt,cnt,data,sum;\n    unsigned char *cpoint;\n\n    for(cnt = 0 ; cnt < BLKLEN + 10 ; cnt++) /* sand block + 10 sand */\n        dataout(HEADER0);\n        dataout(HEADER1);\n        dataout(HEADER2);\n\n        sum = 0;                   /* ckeck sum init */\n        for(prmt = 0; prmt < NDEST ; prmt++)\n            {\n            dataout(data = dest[prmt]);     /* send address */\n            sum = sum+data;\n            }\n        cpoint = (unsigned char *) &num; /*send number of data */\n        for(cnt = 0;cnt <sizeof(long); cnt++)\n            {\n            dataout(data = *cpoint);\n            cpoint++;\n            sum = sum+data;\n            }\n        fnsplit(sfname,drive,dir,file,ext);\n        cnt = 0;\n        do\n            {\n            dataout(data = file[cnt]);    /* sand character */\n            cnt++;\n            sum = sum+data;\n            } while(data !=NULL);\n\n        cnt = 0;\n\n        do\n            {                        /* send ext name */\n            dataout(data = ext[cnt]);\n            cnt++;\n            sum = sum+data;\n            } while(data !=NULL);\n\n        dataout(myaddr);              /* send sender address */\n        sum = sum+myaddr;\n\n        dataout(mode);\n        sum = sum+mode;\n\n        dataout(sum & 0xff);\n\n\n        /⟦asterisk band⟧ not copy end ⟦asterisk band⟧/\n    }",
             "reason": "Each transmitted header field and checksum update occupies a separate statement. The closing comment band is on its own row."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "    }\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 338 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -1789,6 +2124,11 @@
             "decision": "Keep",
             "match": "#include <dos.h>\n#include <stdio.h>\n#include <stdlib.h>\n#include \"mayonet.h\"\n\n\nextern unsigned long swt,swtinit;\n\n\nvoid jaming()\n    {\n    unsigned int prmt;\n    CR;\n\n    printf(\" Collision Error \\n\");\n    BELL;\n\n    for(prmt = 0 ; prmt < JAMLEN ; prmt++)  /* sand jaming code */\n      {\n      while((inportb(LSR) & TSRE) == 0)\n          ;\n          outportb(THR,JAMCODE);\n      }\n    swt = swtinit + (swtinit * SWT_I * (long)rand()) / MAXRAND;\n    }",
             "reason": "The solitary semicolon is the empty while body. The following port write is a separate statement."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "    }\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 338 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -1803,6 +2143,11 @@
             "decision": "Keep",
             "match": "#include <stdio.h>\n#include <dos.h>\n#include \"mayonet.h\"\n\n\nextern char dest[NDEST];\nextern unsigned long awt;\n\n\nint chkack()\n    {\n    char ack,kack,ackary[NDEST];\n    unsigned int cnt,prmta,prmtd;\n    unsigned long wait;\n\n    CR;\n\n    for(prmta = 0 ; prmta <NDEST; prmta++)\n        ackary[prmta] = BLANK;\n        prmta = 0;         /* init point */\n        kack = BLANK;\n        cnt = 0;\n        for(wait = 0; wait < awt ; wait++)\n          {\n          if(inportb(LSR) & DR)      /* data receiver */\n            {\n            ack = inportb(RBR);     /* read a data */\n            if(kack != ack)\n              {\n              kack = ack;\n              cnt =1;\n              continue;\n              }\n              cnt++;\n            }\n\n          if(cnt == NACK)\n            {\n            ackary[prmta++] = ack;\n            cnt = 0;\n            wait = 0;\n            if(prmta == NDEST)\n              break;\n            }\n          }\n        if(ackary[0] == BLANK)       /* if no aknowledge */\n          printf(\" No Station Heard You, \\n\");\n        else\n          {\n          printf(\" Receiving Station \");\n          for(prmta = 0; prmta < NDEST; prmta++)\n            {\n            if(ackary[prmta] == BLANK)\n              break;\n            printf(\" : \");\n            putchar(ackary[prmta]);\n            }\n            CR;\n          }\n        for(prmta = 0; prmta < NDEST ; prmta++)    /* compare dest */\n          for(prmtd = 0; prmtd < NDEST; prmtd++)\n            if(ackary[prmta] == dest[prmtd])\n              dest[prmtd] = BLANK;\n\n\n        for(prmtd = 0; prmtd < NDEST; prmtd++)\n          if(dest[prmtd] == WILD_CARD)\n            dest[prmtd] = BLANK;\n\n        for(prmtd = 0; prmtd < NDEST; prmtd++)\n          if(dest[prmtd] != BLANK)        /* send still exiting */\n            return 0;\n\n          return 1;\n    }",
             "reason": "The acknowledgement comparison loops separate their nested tests, assignments and return statements."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "          return 1;\n    }\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 339 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -1817,6 +2162,11 @@
             "decision": "Keep",
             "match": "#include <stdio.h>\n#include <setjmp.h>\n#include <dos.h>\n#include <conio.h>\n#include \"mayonet.h\"\n\n\nextern jmp_buf   jmpreceive;\nextern unsigned long iwt;\nint   datain()\n    {\n    unsigned long cnt1;\n\n    cnt1 = 0;   /* init count */\n    while( ! (inportb(LSR) & DR))   /* while data not ready */\n        if(cnt1++ > iwt)\n            longjmp(jmpreceive,1);\n        return (inportb(RBR));\n    }",
             "reason": "The receive-ready test encloses the timeout check. The longjmp call and the final port read each occupy a distinct statement row."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "    }\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 339 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -1831,6 +2181,11 @@
             "decision": "Keep",
             "match": "#include <stdio.h>\n#include <dos.h>\n#include \"mayonet.h\"\n\n\nextern int cls;\n\n\nvoid   dataout(int data)\n    {\n    unsigned int cnt;\nwhile((inportb(LSR) & TSRE)==0)   /* a wait TSRE ready */\n   outportb(THR,data);                /* send byte */\n   for(cnt = 0;cnt < OWT; cnt++)\n      if((inportb(LSR) & DR))         /* if data ready */\n        if(inportb(RBR) != data)\n          break;\n        else return;\n\n   cls = 1;                         /* set collision flag */\n   return ;\n   }",
             "reason": "The nested status and data tests lead to separate break and return statements; the closing rows set the collision flag and return."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "   }\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 339 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       }
@@ -1862,6 +2217,11 @@
             "decision": "Keep",
             "match": "⟦asterisk band⟧\nfunction hp  && 헬프를 실행시키는 부 프로그램\n⟦asterisk band⟧\n\nparameters hfile,on,mess  && 도움말을 출력시킬 화일명과 커서를 On, Off시킬 것인가 결정\nsave screen to hecrt\n\nif file(hfile)\n\n    set key 28 to    && 이전의 도움말 호출을 해제\n\n    do help2 with mess  && 도움말 화면을 부른다.\n\n    set cursor off\n    memoedit(memoread(hfile),10,15,16,64,.f.) && 화일에서 메시지 출력\n    if on=\"ON\" .or. on=\"on\" && 커서를 On시킬 것인지 알아본다.\n      set cursor on\n    endif\n    if on=\"OFF\" .or. on=\"off\"\n      set cursor off\n    endif\nelse   && 도움말 화일이 없을 때\n\n  nf(hfile)   && 오픈하려는 헬프 화일이 없을 때\n\nendif\nrestore screen from hecrt\nreturn 0\n\n⟦asterisk band⟧\nprocedure help2 && 헬프 화면을 그린다\n⟦asterisk band⟧\nParameter mess\n\n*          1     2        3        4        5        6\n*          ⟦numeric ruler⟧\n@ 07,14 say'⟦box row⟧'\n@ 08,14 say'⟦box row⟧ Esc => 도움말 마침 ⟦box row⟧'\n@ 09,14 say'⟦box row⟧'\n@ 10,14 say'⟦box row⟧'\n@ 11,14 say'⟦box row⟧'\n@ 12,14 say'⟦box row⟧'\n@ 13,14 say'⟦box row⟧'\n@ 14,14 say'⟦box row⟧'\n@ 15,14 say'⟦box row⟧'\n@ 16,14 say'⟦box row⟧'\n@ 17,14 say'⟦box row⟧'\n@ 18,14 say'⟦box row⟧ 도움말 조정키 ☞ , ,PgDn,PgUp,Ctrl+Home/End ⟦box row⟧'\n@ 19,14 say'⟦box row⟧'\n@ 08,17 say mess\nreturn\n\n⟦asterisk band⟧\nfunction nf && 오픈하고자 하는 화일을 못 찾았을 때 알려주는 함수\n⟦asterisk band⟧\nparameters nfile && 찾지 못한 화일을 전달받는다.\n\n    tone(350,4)\n    set color to /w\n    @ 14,29 to 17,57 double\n    @ 15,30 say \"             가 없군요 !!   \"\n    @ 16,30 say \" 아무키나 치면 계속 합니다 \"\n    @ 15,33 say nfile  && 전달받은 화일명을 알려준다.\n    set color to\n    inkey(0)\n\nreturn 0",
             "reason": "The help-screen drawing commands specify one screen row per command. Each function or procedure has its own header and body."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "    inkey(0)\n\nreturn 0\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 344 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -1876,6 +2236,11 @@
             "decision": "Keep",
             "match": "A>dkby ⏎\nA>m ⏎",
             "reason": "Each command starts at an A drive prompt and ends with a printed return."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "A>m ⏎\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 341 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -1890,6 +2255,11 @@
             "decision": "Keep",
             "match": "FILES=30\nBUFFERS=30\nSHELL=C:\\COMMAND.COM /P /E:512",
             "reason": "FILES and BUFFERS set separate counts. SHELL names the command interpreter and supplies its options together."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "SHELL=C:\\COMMAND.COM /P /E:512\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 342 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -1904,6 +2274,11 @@
             "decision": "Keep",
             "match": "☞ Type EXIT to return to M\nD:\\MEMBER>",
             "reason": "The instruction to type EXIT is followed by the shell prompt on its own row."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "D:\\MEMBER>\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 346 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -1912,14 +2287,28 @@
           "b-p347-plink-command"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "C:\\CLIPPER>CL “프로그램 이름”\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 347 shows the end of the excerpt without a separately identified blank source row."
+          }
+        ]
       },
       "b-p347-tlink-command": {
         "blocks": [
           "b-p347-tlink-command"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "C:\\CLIPPER>TL “프로그램 이름”\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 347 shows the end of the excerpt without a separately identified blank source row."
+          }
+        ]
       },
       "b-p347-cl-code": {
         "blocks": [
@@ -1937,6 +2326,11 @@
             "decision": "Keep",
             "match": "CLS\nClipper %1 -l\nIF NOT ERRORLEVEL 1 Plink86 FI %1, img87, dkbctr LIB CLIPPER, EXTEND",
             "reason": "CLS and the compiler invocation precede the conditional linker command. EXTEND is the final library argument on the linker row."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "IF NOT ERRORLEVEL 1 Plink86 FI %1, img87, dkbctr LIB CLIPPER, EXTEND\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 347 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       },
@@ -1956,6 +2350,11 @@
             "decision": "Keep",
             "match": "cls\necho off\nclipper %1 -l\nif not errorlevel 1 tlink %1+img87+dkbctr ,,, clipper + extend",
             "reason": "CLS, ECHO and the compiler invocation each occupy one row. The conditional TLINK command includes the final extend library argument."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "if not errorlevel 1 tlink %1+img87+dkbctr ,,, clipper + extend\n\n",
+            "reason": "Only the final blank row is uncertain. PDF page 347 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
       }

@@ -8940,3 +8940,12 @@ The configuration example and two command examples end before prose,
 and USECOM.C ends inside a shaded panel. None of the eight endings
 identifies a final source blank. Preserved the archived blank rows as
 Uncertain. All 129 September reader entries matched after regeneration.
+
+September 1991 catalog export boundary review finished for 129 entries.
+Checked the final 73 uncovered boundaries against the mapped page
+endings in articles 0011, 0012, 0015 and 0017–0019. The terminal
+examples distinguish the printed Enter symbol from the space below
+the last command, and three Clipper listings end with explicit EOF
+comments. The trailing blanks remain Uncertain. A clean build verified
+every catalog download against the collection reader and accounted
+for every surviving internal newline.
