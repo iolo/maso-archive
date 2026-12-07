@@ -8242,3 +8242,14 @@ DIR.C (221 Keep, one Uncertain) and TxtMenu.C (431 Keep). Rebuilt
 both volumes and matched their 38 reader entries. The collection
 retained-boundary audit now covers all 7,756 exports in 1,024 article
 witnesses. Both paper pilot regressions passed.
+
+Collection volunteer reader build after retained-boundary reconciliation.
+The production build succeeded and all 7,756 regenerated text exports
+matched both their reader projection and the audited SHA-256 digests.
+
+April 1987 article 0001 figure 11 and December 1987 article 0028
+figure 4 are dump screen examples in restored captions. Keep the 14
+breaks between successive eight-byte addresses in the first. Keep
+all 15 breaks between addresses 0100 through 01F0 in the second:
+even the mixed text at 0170 has its own address in the sixteen-byte
+progression. These judgments concern row boundaries only.
