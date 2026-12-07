@@ -7724,3 +7724,10 @@ supply complementary evidence for the allocation call and the compact
 EOF branches. Kept the independently dated sample records, including the
 spacing in the malformed input example. All 237 December exports matched
 the preceding reader with only the recorded substitutions applied.
+
+December 1992 article 0015, C++ lighting and solid-object examples.
+Joined 23 paper wraps in five short declarations and five header or
+implementation files. The headers confirm the intact parameter names
+direction_a and location_a. The three axis rotations repeat the same
+two-argument call with a different coordinate. All 237 December exports
+matched the preceding reader after applying the recorded joins.

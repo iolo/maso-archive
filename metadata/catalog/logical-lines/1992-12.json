@@ -1195,7 +1195,15 @@
           "a-p245-light-ctor-full"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "light(int status_a, const v3double &direction_a,\ndouble lux_a)",
+            "replacement": "light(int status_a, const v3double &direction_a, double lux_a)",
+            "reason": "The flush-left fragment continues the preceding parameter, argument or expression."
+          }
+        ]
       },
       "a-p245-light-copyctor": {
         "blocks": [
@@ -1216,7 +1224,15 @@
           "a-p245-light-set-full"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "void set(int status_a, const v3double &direction\n_a, int lux_a)",
+            "replacement": "void set(int status_a, const v3double &direction_a, int lux_a)",
+            "reason": "The flush-left fragment continues the preceding parameter, argument or expression."
+          }
+        ]
       },
       "a-p245-light-set-copy": {
         "blocks": [
@@ -1377,14 +1393,30 @@
           "b-p248-sobject-ctor-solid"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "sobject(const solid &shape_a, const v3double &\nlocation_a, const v3double &direction_a)",
+            "replacement": "sobject(const solid &shape_a, const v3double &location_a, const v3double &direction_a)",
+            "reason": "The flush-left fragment continues the preceding parameter, argument or expression."
+          }
+        ]
       },
       "b-p248-sobject-ctor-file": {
         "blocks": [
           "b-p248-sobject-ctor-file"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "sobject(char *shapefile, const v3double &location\n_a, const v3double &direction_a)",
+            "replacement": "sobject(char *shapefile, const v3double &location_a, const v3double &direction_a)",
+            "reason": "The flush-left fragment continues the preceding parameter, argument or expression."
+          }
+        ]
       },
       "b-p248-sobject-dtor": {
         "blocks": [
@@ -1412,7 +1444,15 @@
           "b-p249-sobject-insert"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "friend sspace &operator <<(sspace &lval, sobject\n&rval)",
+            "replacement": "friend sspace &operator <<(sspace &lval, sobject &rval)",
+            "reason": "The flush-left fragment continues the preceding parameter, argument or expression."
+          }
+        ]
       },
       "clrctrl-header": {
         "block": "b-list1",
@@ -1422,7 +1462,15 @@
         ],
         "format": "hpp",
         "joins": [],
-        "basename": "clrctrl"
+        "basename": "clrctrl",
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "                int getshadedcolor(int color, double\nillumination);",
+            "replacement": "                int getshadedcolor(int color, double illumination);",
+            "reason": "The flush-left fragment continues the preceding parameter, argument or expression."
+          }
+        ]
       },
       "clrctrl": {
         "block": "b-list1",
@@ -1441,7 +1489,27 @@
         ],
         "format": "hpp",
         "joins": [],
-        "basename": "sspace"
+        "basename": "sspace",
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "&direction_a, int lux_a)\n                        {status = status_a; direction =\ndirection_a; lux = lux_a;};",
+            "replacement": "&direction_a, int lux_a)\n                        {status = status_a; direction = direction_a; lux = lux_a;};",
+            "reason": "The flush-left fragment continues the preceding parameter, argument or expression."
+          },
+          {
+            "decision": "Join",
+            "match": "                void set(int status_a, const v3double\n&direction_a, int lux_a)",
+            "replacement": "                void set(int status_a, const v3double &direction_a, int lux_a)",
+            "reason": "The flush-left fragment continues the preceding parameter, argument or expression."
+          },
+          {
+            "decision": "Join",
+            "match": "                        {status = status_a; direction =\ndirection_a; lux = lux_a;};",
+            "replacement": "                        {status = status_a; direction = direction_a; lux = lux_a;};",
+            "reason": "The flush-left fragment continues the preceding parameter, argument or expression."
+          }
+        ]
       },
       "sspace": {
         "block": "b-list2",
@@ -1456,6 +1524,38 @@
             "replacement": "%d lights",
             "occurrences": 2
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "        rval.color = colorctrl->getshadedcolor(rval.color,\nbrightness);",
+            "replacement": "        rval.color = colorctrl->getshadedcolor(rval.color, brightness);",
+            "reason": "The flush-left fragment continues the preceding parameter, argument or expression."
+          },
+          {
+            "decision": "Join",
+            "match": "* lightptr[i].direction) / (abs(tv3double) *\nabs(lightptr[i].direction)) + 1) / 2) );",
+            "replacement": "* lightptr[i].direction) / (abs(tv3double) * abs(lightptr[i].direction)) + 1) / 2) );",
+            "reason": "The flush-left fragment continues the preceding parameter, argument or expression."
+          },
+          {
+            "decision": "Join",
+            "match": "                        bright += (lightptr[i].lux * ((-(tv3double\n* lightptr[i].direction) / (abs(tv3double) * abs(lightptr[i].direction)) + 1) / 2) );",
+            "replacement": "                        bright += (lightptr[i].lux * ((-(tv3double * lightptr[i].direction) / (abs(tv3double) * abs(lightptr[i].direction)) + 1) / 2) );",
+            "reason": "The flush-left fragment continues the preceding parameter, argument or expression."
+          },
+          {
+            "decision": "Join",
+            "match": "                if ((lightptr = new light[lightnum = lightnum_a])\n== NULL)",
+            "replacement": "                if ((lightptr = new light[lightnum = lightnum_a]) == NULL)",
+            "reason": "The flush-left fragment continues the preceding parameter, argument or expression."
+          },
+          {
+            "decision": "Join",
+            "match": "        if ((lightptr = new light[lightnum = lightnum_a]) ==\nNULL)",
+            "replacement": "        if ((lightptr = new light[lightnum = lightnum_a]) == NULL)",
+            "reason": "The flush-left fragment continues the preceding parameter, argument or expression."
+          }
         ]
       },
       "sobject-header": {
@@ -1466,7 +1566,15 @@
         ],
         "format": "hpp",
         "joins": [],
-        "basename": "sobject"
+        "basename": "sobject",
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "                : object(shapefile, location_a,\ndirection_a), error(\"class sobject error:\")",
+            "replacement": "                : object(shapefile, location_a, direction_a), error(\"class sobject error:\")",
+            "reason": "The flush-left fragment continues the preceding parameter, argument or expression."
+          }
+        ]
       },
       "sobject": {
         "block": "b-list3",
@@ -1480,6 +1588,56 @@
             "match": "%d\ntemp colors",
             "replacement": "%d temp colors",
             "occurrences": 1
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "                                = lval.getcolorctrl().getshadedcolor(\nrval.shape.getplane(j).color, brightness);",
+            "replacement": "                                = lval.getcolorctrl().getshadedcolor(rval.shape.getplane(j).color, brightness);",
+            "reason": "The flush-left fragment continues the preceding parameter, argument or expression."
+          },
+          {
+            "decision": "Join",
+            "match": "                        rval.tempvertex[j].rotate(Z_AXIS,\ntcamera.direction.z);",
+            "replacement": "                        rval.tempvertex[j].rotate(Z_AXIS, tcamera.direction.z);",
+            "reason": "The flush-left fragment continues the preceding parameter, argument or expression."
+          },
+          {
+            "decision": "Join",
+            "match": "                        rval.tempvertex[j].rotate(Y_AXIS,\ntcamera.direction.y);",
+            "replacement": "                        rval.tempvertex[j].rotate(Y_AXIS, tcamera.direction.y);",
+            "reason": "The flush-left fragment continues the preceding parameter, argument or expression."
+          },
+          {
+            "decision": "Join",
+            "match": "                        rval.tempvertex[j].rotate(X_AXIS,\ntcamera.direction.x);",
+            "replacement": "                        rval.tempvertex[j].rotate(X_AXIS, tcamera.direction.x);",
+            "reason": "The flush-left fragment continues the preceding parameter, argument or expression."
+          },
+          {
+            "decision": "Join",
+            "match": "                        rval.tempvertex[j].x = tcamera.location.x\n- rval.tempvertex[j].x;",
+            "replacement": "                        rval.tempvertex[j].x = tcamera.location.x - rval.tempvertex[j].x;",
+            "reason": "The flush-left fragment continues the preceding parameter, argument or expression."
+          },
+          {
+            "decision": "Join",
+            "match": "                        rval.tempvertex[j].rotate(Z_AXIS,\nrval.direction.z);",
+            "replacement": "                        rval.tempvertex[j].rotate(Z_AXIS, rval.direction.z);",
+            "reason": "The flush-left fragment continues the preceding parameter, argument or expression."
+          },
+          {
+            "decision": "Join",
+            "match": "                        rval.tempvertex[j].rotate(Y_AXIS,\nrval.direction.y);",
+            "replacement": "                        rval.tempvertex[j].rotate(Y_AXIS, rval.direction.y);",
+            "reason": "The flush-left fragment continues the preceding parameter, argument or expression."
+          },
+          {
+            "decision": "Join",
+            "match": "                        rval.tempvertex[j].rotate(X_AXIS,\nrval.direction.x);",
+            "replacement": "                        rval.tempvertex[j].rotate(X_AXIS, rval.direction.x);",
+            "reason": "The flush-left fragment continues the preceding parameter, argument or expression."
           }
         ]
       },
