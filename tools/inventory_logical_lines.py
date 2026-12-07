@@ -439,6 +439,16 @@ def reader_inventory(data, projection):
                                         offset >= 0 and framed.find(needle, offset + 1) < 0):
                                     locations.append(dict(join_index=index, start_chars=[offset],
                                                           replacement_source_column=column))
+                                elif ('ordinal' in prefix.groupdict() and layout.get('first') == 1
+                                      and layout.get('rows') == len(text.splitlines()) and row.strip()
+                                      and column >= prefix.end() and not replacement[prefix.end():column].strip()):
+                                    ordinal = int(prefix['ordinal'])
+                                    rows = text.splitlines(keepends=True)
+                                    if 1 <= ordinal <= len(rows) and rows[ordinal - 1].startswith(row):
+                                        offset = sum(map(len, rows[:ordinal - 1]))
+                                        locations.append(dict(join_index=index, start_chars=[offset],
+                                                              replacement_source_column=column,
+                                                              printed_ordinal=ordinal))
                         continue
                     offsets = [m.start() for m in re.finditer(re.escape(replacement), text)]
                     locations.append(dict(join_index=index, start_chars=offsets))

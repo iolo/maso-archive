@@ -10560,3 +10560,11 @@ the indentation before PAR. Verified that the retained text begins and
 ends with the source fragments on either side of each reviewed break,
 occurs uniquely in the export and differs from the catalog replacement
 only by outer spaces or tabs. The standalone check has 45 entries left.
+
+August 1984 article 0030, January 1988 article 0014 and March 1993
+article 0015. Located 22 standalone joins using the printed ordinal
+and the exact source text at the start of the corresponding export
+row. In the March listing, repeated drawing calls at different
+ordinals have identical text. Replayed all three listings from their
+restored blocks and verified the complete 35-, 441- and 1,415-row
+exports. The standalone join-list check has 23 entries left.
