@@ -10444,3 +10444,13 @@ five Uncertain HTML breaks, among them the instruction continuing after
 Control</I> and the credit after &copy;. The other two Uncertain breaks
 are the July 1984 Softcard heading and the August 1985 PRINT C fragment.
 Verified the end and start of the adjacent rows for every added record.
+
+Collection audit of reviewed passages beginning or ending within an
+export row or at the final newline. Located 109 September 1991 Uncertain
+passages and 11 Keep passages across six other paper volumes. For
+example, the September catalog records the closing brace and following
+blank line of a-example.cpp together. December 1992 article 0012
+preserves the split direct_con expression. Verified every character
+range against its catalog entry and confirmed all earlier inventory
+fields were retained. Each range identifies the reviewed passage;
+its original reason explains which break is at issue.
