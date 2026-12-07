@@ -6894,3 +6894,10 @@ the separate worksheet operations. Page 220, region keys2, brackets
 the three short rows of the SUM formula beside one explanation. They
 show opening the formula, selecting the range and confirming it.
 All 20 January reader article projections matched.
+
+January 1987 article 0019, directory listings on pages 114 and 115.
+Keep four boundaries between commands and the start of output.
+Both scans show four filenames on the first output row. Neither
+establishes whether the shell or the typesetter introduced the break
+before the remaining filenames. Preserve both as Uncertain. All 20
+January reader article projections matched.
