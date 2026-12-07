@@ -245,7 +245,14 @@
         "items": [
           "home"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "home()\n{\n    putchar('\\033');  /* ESC 문자 */\n    putchar('H');\n}",
+            "reason": "The two putchar statements send separate characters between the braces."
+          }
+        ]
       },
       "choices": {
         "items": [
@@ -257,13 +264,37 @@
         "items": [
           "ifdef"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#ifdef 심볼명\n  〈확장 문장들〉\n#else\n  〈확장 문장들〉\n#endif",
+            "reason": "The two alternatives each follow a separate preprocessor directive."
+          }
+        ]
       },
       "dump": {
         "items": [
           "dump"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#ifdef DEBUG\n    printf(\"dump IVAL = %d\",ival)",
+            "reason": "The DEBUG directive ends before the C statement."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "    printf(\"dump IVAL = %d\",ival)\n    ;",
+            "reason": "In scan region dump on source page 37 the semicolon aligns with printf below the closing parenthesis near the column edge. Both a wrap and a separately placed statement terminator fit the page. The article explains conditional compilation without specifying this spacing."
+          },
+          {
+            "decision": "Keep",
+            "match": "    ;\n#endif",
+            "reason": "The endif directive starts on its own row after the terminated statement."
+          }
+        ]
       },
       "mytype": {
         "items": [
@@ -275,7 +306,14 @@
         "items": [
           "mydecl"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "int i, j;\nmytype i, j;",
+            "reason": "The two type names introduce separate declarations."
+          }
+        ]
       },
       "mydef": {
         "items": [
@@ -287,13 +325,27 @@
         "items": [
           "string"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "typedef char *string;\nstring name, mesg;",
+            "reason": "The typedef ends before the declaration that uses the new type."
+          }
+        ]
       },
       "pair": {
         "items": [
           "pair"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "typedef struct pair {\n               char a;\n               int b;\n          } PAIRTYPE;\npair x, y;",
+            "reason": "Each member occupies a row. The closing brace and typedef name precede the separate variable declaration."
+          }
+        ]
       },
       "struct": {
         "items": [
@@ -1447,19 +1499,40 @@
         "items": [
           "args2"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "int x, y;\n  /* 생성시킬 윈도우의 위치 */\nint width, height;\n  /* 윈도우의 크기 */",
+            "reason": "Each pair of variables is followed by its own explanatory comment row."
+          }
+        ]
       },
       "struct2": {
         "items": [
           "struct2"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "struct menu-str {\n    char *body;\n      /* 메뉴 문자열 */\n    void (*func)( );\n      /* 메뉴가 선택될 경우 실행될 함수의 포인터 */\n};",
+            "reason": "The string and function-pointer members each have an explanatory comment on the following row."
+          }
+        ]
       },
       "ptr": {
         "items": [
           "ptr"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "void (*func)( );\nvoid prinf( );\nfunc=printf;\n(*func)(\"C\");",
+            "reason": "Two declarations precede the pointer assignment and indirect call."
+          }
+        ]
       },
       "h1l": {
         "items": [

@@ -6370,3 +6370,11 @@ undef and include on a distinct row. Its continue example keeps the
 following putchar on the same row. September article 0006 places the
 three arguments to printf on an aligned row below the format string.
 All 107 reader article projections regenerated exactly.
+
+October 1987 articles 0005 and 0021, nine short C examples. The
+DEBUG example on source page 37 has one Uncertain break. The
+semicolon begins at the same indent as printf on the next row.
+The scan and discussion leave its intended placement unclear.
+Keep the surrounding directives on separate rows. The other eight
+examples retain their declarations, statements and explanatory
+comments. All 24 October reader article projections regenerated exactly.
