@@ -10852,3 +10852,10 @@ alongside the printed BASIC label and the decision reason. These
 include 384 Uncertain breaks and 40 Keep breaks. In May 1984 article
 0004 the replay prompt remains split before the selection bracket
 because its spacing is unresolved. All 478 indexed comparisons passed.
+
+Indexed BASIC Join provenance. Replayed 139 complete exports from
+digest-checked listing text and their ordered physical row indexes.
+The audit records both row IDs and the resulting export row for 4,779
+confirmed joins. Of those, 3,261 insert no character and 1,518 insert
+one space. Explicit indentation removals retain the exact removed
+prefix in the inventory. All 478 indexed BASIC comparisons passed.

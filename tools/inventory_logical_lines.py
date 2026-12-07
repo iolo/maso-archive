@@ -8,7 +8,7 @@ from tempfile import NamedTemporaryFile
 import json
 
 from tools.export_april_1984_logical_lines import apply_boundaries, logical_text
-from tools.export_pdf_logical_lines import apply_joins, assemble_block_text, copy_con_input_rows, checksum_basic_source, forth_definition_source, indexed_fortran_source, numbered_rem_source, scan_assembly_source, select_panel_rows, source_with_preamble, split_source_rows
+from tools.export_pdf_logical_lines import apply_joins, assemble_block_text, copy_con_input_rows, checksum_basic_source, forth_definition_source, indexed_fortran_source, numbered_rem_source, project, scan_assembly_source, select_panel_rows, source_with_preamble, split_source_rows
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -1013,6 +1013,42 @@ def reader_inventory(data, projection):
         raise ValueError(f'Missing reader articles: {sorted(set(entries) - seen_articles)}')
 
 
+def indexed_join_locations(archive, corrections, group, rows, decisions, exported):
+    """Replay an indexed BASIC group and locate each join in its source rows."""
+    if not rows or not all(row.get('listing_id') == group and 'line_id' in row for row in rows):
+        return []
+    reviewed = {row['line_id']: row.get('physical_line_ids', row.get('source_parts', []))
+                for row in rows}
+    wrapped = {line for line, ids in reviewed.items() if len(ids) > 1}
+    if not wrapped or wrapped != set(decisions):
+        return []
+    article = read(archive.with_name('article.json'))
+    source = ''.join(b['text'] for b in article['blocks'] if b['kind'] == 'code').encode()
+    digest = hashlib.sha256(source).hexdigest()
+    if not any(d['path'] == 'listing.txt' and d['sha256'] == digest for d in article['downloads']):
+        return []
+    physical = [r['line_id'] for r in corrections['listing_line_index'] if r['listing_id'] == group]
+    if physical != [part for ids in reviewed.values() for part in ids]:
+        return []
+    if project(source, corrections, group, decisions) != exported:
+        return []
+    locations = []
+    export_row = 1
+    for line, ids in reviewed.items():
+        for i, decision in enumerate(decisions.get(line, [])):
+            if isinstance(decision, dict) and decision['decision'] != 'Join':
+                export_row += 1
+                continue
+            location = dict(export_row=export_row, source_rows=ids[i:i + 2])
+            if isinstance(decision, dict):
+                location.update(separator=decision['separator'], removed_indent=decision['indent'])
+            else:
+                location['separator'] = decision
+            locations.append(location)
+        export_row += 1
+    return locations
+
+
 def reviewed_basic_breaks(archive, corrections, rows, decisions, lines, labels):
     """Locate retained continuations by statement label and archived fragment bytes."""
     blocks = read(archive.with_name('article.json'))
@@ -1248,7 +1284,11 @@ def indexed_basic_inventory(folder):
                     retained = reviewed_passage_breaks(boundaries, lines, actual, expected)
                     if retained:
                         kind = 'matching-labels-with-reviewed-continuations'
+                joins = []
+                if index == 'logical_listing_line_index' and isinstance(boundaries, dict):
+                    joins = indexed_join_locations(archive, corrections, group, rows, boundaries, path.read_text())
                 yield dict(volume=volume, article=article, medium='pdf', group=group, indexed_groups=groups, index=index,
+                           indexed_joins=joins,
                            archive=str(archive.with_name('corrections.json').relative_to(ROOT)),
                            export=str(path.relative_to(ROOT)), indexed_rows=len(expected),
                            export_rows=len(actual), first_different_row=mismatch,
