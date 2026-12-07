@@ -300,7 +300,19 @@
           "prefix": "(?P<ordinal>\\d{4}) [0-9A-F]{4}(?: [0-9A-F]{2,8}(?= |$))?",
           "source_column": 21,
           "object_continuations": 0
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0086 EA3C CDC3E9     DEALNN:CALL INPTOB ;'LD\n0087 EA3F 59         LD E,C ;'dd,nn",
+            "reason": "Both numbered instructions have semicolon comments containing apostrophes."
+          },
+          {
+            "decision": "Keep",
+            "match": "0188 EAF4 E603       $EAF4:AND 3 ;'for JR\n0189 EAF6 87         $EAF6:ADD A,A ;'cc",
+            "reason": "Both numbered instructions have semicolon comments containing apostrophes."
+          }
+        ]
       },
       "styx-monitor": {
         "items": [
@@ -313,7 +325,14 @@
           "prefix": "(?P<ordinal>\\d{4}) [0-9A-F]{4}(?: [0-9A-F]{2,8}(?= |$))?",
           "source_column": 21,
           "object_continuations": 20
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0266 F9AA EB         JAPRL': EX   DE,HL\n0267 F9AB CDB5FD     APRLP: CALL CRHLD'",
+            "reason": "The apostrophes belong to a label and a CALL operand on separately numbered instructions."
+          }
+        ]
       }
     },
     "0022": {

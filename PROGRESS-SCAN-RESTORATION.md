@@ -7874,3 +7874,12 @@ between them. The recipe checks both printed passages. Regenerating
 the eight numbered-comment assembly listings in December 1985, March
 1987 and December 1987 checked 1,114 wrapper rows and reproduced all
 56 article projections in those volumes.
+
+December 1985 article 0018, STYX. Keep the breaks after input rows
+0086 and 0188: each following row has its own number, instruction and
+comment delimiter. In the monitor, keep the break after 0266: the
+apostrophes in JAPRL' and CRHLD' are part of symbol names. Exact
+passage checks cover all three decisions. Separately, all 41 unnumbered
+object rows in the disassembler and 20 in the monitor start at the
+address reached by counting the preceding row's bytes. Regenerating
+the December volume reproduced all 24 article projections.
