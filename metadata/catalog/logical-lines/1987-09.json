@@ -507,7 +507,13 @@
         "scan_assembly_columns": {
           "prefix": "(?P<ordinal>\\d+)(?: |$)",
           "first": 1,
-          "rows": 387
+          "rows": 387,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              386
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -717,7 +723,13 @@
         "scan_assembly_columns": {
           "prefix": " *(?P<ordinal>\\d+)(?: |$)",
           "first": 1,
-          "rows": 473
+          "rows": 473,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              472
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -735,7 +747,13 @@
         "scan_assembly_columns": {
           "prefix": " *(?P<ordinal>\\d+)(?: |$)",
           "first": 1,
-          "rows": 449
+          "rows": 449,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              448
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -1283,7 +1301,13 @@
         "scan_assembly_columns": {
           "prefix": "^(?: {5}[1-9] | {7})",
           "rows": 10,
-          "keep_blank_rows": true
+          "keep_blank_rows": true,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              10
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -1624,7 +1648,13 @@
           "first": 1,
           "rows": 76,
           "object_continuations": 14,
-          "continuation_pattern": "[0-9A-F]{4}:(?: [0-9A-F]{2})+"
+          "continuation_pattern": "[0-9A-F]{4}:(?: [0-9A-F]{2})+",
+          "keep_after_extracted_rows": [
+            [
+              1,
+              75
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -1704,7 +1734,13 @@
           "first": 6,
           "rows": 103,
           "object_continuations": 3,
-          "continuation_pattern": "[0-9A-F]{4}:(?: [0-9A-F]{2})+"
+          "continuation_pattern": "[0-9A-F]{4}:(?: [0-9A-F]{2})+",
+          "keep_after_extracted_rows": [
+            [
+              1,
+              102
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -1750,7 +1786,13 @@
         "scan_assembly_columns": {
           "prefix": "(?P<ordinal>\\d+)(?: |$)",
           "first": 1,
-          "rows": 141
+          "rows": 141,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              140
+            ]
+          ]
         },
         "boundaries": [
           {

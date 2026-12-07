@@ -675,7 +675,13 @@
           "prefix": "[ A-F0-9]{14} *(?P<ordinal>\\d+) ",
           "first": 10,
           "step": 10,
-          "rows": 25
+          "rows": 25,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              24
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -710,7 +716,13 @@
           "prefix": "[ A-F0-9]{14} *(?P<ordinal>\\d+) ",
           "first": 10,
           "step": 10,
-          "rows": 22
+          "rows": 22,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              21
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -769,7 +781,13 @@
         "scan_assembly_columns": {
           "prefix": "[0-9A-F]{4}:[ A-F0-9]{8} *(?P<ordinal>\\d+) ",
           "first": 1,
-          "rows": 6
+          "rows": 6,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              5
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -905,7 +923,13 @@
           "prefix": "[ A-F0-9]{12} *(?P<ordinal>\\d+) ",
           "first": 10,
           "step": 10,
-          "rows": 31
+          "rows": 31,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              30
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -924,7 +948,13 @@
           "prefix": "[ A-F0-9]{12} *(?P<ordinal>\\d+) ",
           "first": 10,
           "step": 10,
-          "rows": 25
+          "rows": 25,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              24
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -943,7 +973,13 @@
           "prefix": "[ A-F0-9]{12} *(?P<ordinal>\\d+) ",
           "first": 10,
           "step": 10,
-          "rows": 24
+          "rows": 24,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              23
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -963,7 +999,13 @@
           "first": 10,
           "step": 1,
           "rows": 32,
-          "variable_step": true
+          "variable_step": true,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              31
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -1010,7 +1052,13 @@
           "prefix": "(?P<ordinal>\\d+)(?: |$)",
           "first": 1,
           "step": 1,
-          "rows": 120
+          "rows": 120,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              119
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -1029,7 +1077,13 @@
           "prefix": "(?P<ordinal>\\d+)(?: |$)",
           "first": 1,
           "step": 1,
-          "rows": 122
+          "rows": 122,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              121
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -1048,7 +1102,13 @@
           "prefix": "(?P<ordinal>\\d+)(?: |$)",
           "first": 1,
           "step": 1,
-          "rows": 45
+          "rows": 45,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              44
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -1290,7 +1350,13 @@
         "scan_assembly_columns": {
           "prefix": "(?P<ordinal>\\d+): ",
           "first": 1,
-          "rows": 3
+          "rows": 3,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              2
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -1346,7 +1412,13 @@
         "scan_assembly_columns": {
           "prefix": "(?P<ordinal>\\d+): ",
           "first": 1,
-          "rows": 5
+          "rows": 5,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              4
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -1402,7 +1474,13 @@
         "scan_assembly_columns": {
           "prefix": "(?P<ordinal>\\d+): ",
           "first": 1,
-          "rows": 7
+          "rows": 7,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              6
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -1496,7 +1574,13 @@
         "scan_assembly_columns": {
           "prefix": "(?P<ordinal>\\d+): ",
           "first": 1,
-          "rows": 9
+          "rows": 9,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              8
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -1597,7 +1681,13 @@
         "scan_assembly_columns": {
           "prefix": "(?P<ordinal>\\d+): ",
           "first": 1,
-          "rows": 10
+          "rows": 10,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              9
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -2007,7 +2097,13 @@
           "prefix": "(?P<ordinal>\\d+)(?: |$)",
           "first": 1,
           "step": 1,
-          "rows": 250
+          "rows": 250,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              249
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -2029,6 +2125,12 @@
           "rows": 1314,
           "missing_ordinals": [
             1147
+          ],
+          "keep_after_extracted_rows": [
+            [
+              1,
+              1313
+            ]
           ]
         },
         "boundaries": [
@@ -2202,7 +2304,13 @@
           "prefix": "[ A-F0-9]{14} *(?P<ordinal>\\d+) ",
           "first": 10,
           "step": 10,
-          "rows": 290
+          "rows": 290,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              289
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -2251,7 +2359,13 @@
           "step": 1,
           "rows": 382,
           "object_continuations": 1,
-          "continuation_pattern": "8197: 00"
+          "continuation_pattern": "8197: 00",
+          "keep_after_extracted_rows": [
+            [
+              1,
+              381
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -2368,7 +2482,13 @@
           "prefix": "(?P<ordinal>\\d+)(?: |$)",
           "first": 1,
           "step": 1,
-          "rows": 164
+          "rows": 164,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              163
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -2387,7 +2507,13 @@
           "prefix": "(?P<ordinal>\\d+)(?: |$)",
           "first": 1,
           "step": 1,
-          "rows": 37
+          "rows": 37,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              36
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -2406,7 +2532,13 @@
           "prefix": "(?P<ordinal>\\d+)(?: |$)",
           "first": 1,
           "step": 1,
-          "rows": 24
+          "rows": 24,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              23
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -2442,7 +2574,13 @@
           "prefix": "(?P<ordinal>\\d+)(?: |$)",
           "first": 1,
           "step": 1,
-          "rows": 492
+          "rows": 492,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              491
+            ]
+          ]
         },
         "boundaries": [
           {

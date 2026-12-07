@@ -364,7 +364,13 @@
         "format": "asm",
         "scan_assembly_columns": {
           "prefix": "[0-9A-F]{4} ",
-          "rows": 7
+          "rows": 7,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              6
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -381,7 +387,13 @@
         "format": "asm",
         "scan_assembly_columns": {
           "prefix": "[0-9A-F]{4} ",
-          "rows": 6
+          "rows": 6,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              5
+            ]
+          ]
         },
         "boundaries": [
           {

@@ -288,7 +288,13 @@
         "scan_assembly_columns": {
           "prefix": "[ 0-9A-F']{22}",
           "rows": 22,
-          "keep_blank_rows": true
+          "keep_blank_rows": true,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              25
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -320,7 +326,13 @@
         "format": "asm",
         "scan_assembly_columns": {
           "prefix": "[ 0-9A-F']{22}",
-          "rows": 166
+          "rows": 166,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              165
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -556,7 +568,13 @@
               316,
               323
             ]
-          }
+          },
+          "keep_after_extracted_rows": [
+            [
+              1,
+              325
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -773,7 +791,13 @@
           "first": 1,
           "rows": 328,
           "object_continuations": 28,
-          "continuation_pattern": "[0-9A-F]{4}:(?: [0-9A-F]{2})+"
+          "continuation_pattern": "[0-9A-F]{4}:(?: [0-9A-F]{2})+",
+          "keep_after_extracted_rows": [
+            [
+              1,
+              327
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -1738,7 +1762,13 @@
         "scan_assembly_columns": {
           "prefix": "(?P<ordinal>\\d{3})(?: |$)",
           "first": 1,
-          "rows": 161
+          "rows": 161,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              160
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -1756,7 +1786,13 @@
         "scan_assembly_columns": {
           "prefix": "(?P<ordinal>\\d{3})(?: |$)",
           "first": 0,
-          "rows": 767
+          "rows": 767,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              766
+            ]
+          ]
         },
         "boundaries": [
           {

@@ -8015,3 +8015,12 @@ existing joins complete the NEWCLOCK jump comment and the SMALL KEY 2
 IOCB comment. The reading of the NEWCLOCK comment opening remains
 uncertain. The reader audit replayed both joins and preserved the seven
 unnumbered blank rows in NEWCLOCK. All 7,756 export comparisons passed.
+
+1987 source-row review across the March, April and June–December
+volumes. In 127 listings an existing Keep passage reproduced the
+complete export after the recorded printout columns and omitted rows
+were removed. Verified 19,941 retained boundaries from those passages.
+March article 0010 Listings 3 and 4 account for another 51 boundaries
+between numbered entries. Listing 3's four object-byte continuation
+rows follow a string directive whose printed operand is already
+complete. The collection reader audit verified all 7,756 exports.
