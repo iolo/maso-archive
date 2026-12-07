@@ -1286,6 +1286,45 @@
         "format": "txt",
         "joins": []
       }
+    },
+    "0018": {
+      "make-liszt": {
+        "blocks": [
+          "a-make-liszt"
+        ],
+        "format": "txt",
+        "joins": [],
+        "decision": "Keep",
+        "reason": "The author printed the program in LISZT format. Preserve statement and remark layout. Original BASIC separators and control bytes are uncertain.",
+        "logical_index": "logical_listing_line_index",
+        "physical_index": "listing_line_index"
+      },
+      "liszter": {
+        "blocks": [
+          "a-liszter",
+          "b-146-left-listing",
+          "b-146-right-listing",
+          "b-147-left-listing",
+          "b-147-right-listing",
+          "b-148-left-listing",
+          "b-148-right-listing",
+          "b-149-left-listing",
+          "b-149-right-listing",
+          "b-150-left-listing",
+          "b-150-right-listing",
+          "b-151-left-listing",
+          "b-151-right-listing",
+          "c-152-left-listing",
+          "c-152-right-listing",
+          "c-153-listing"
+        ],
+        "format": "txt",
+        "joins": [],
+        "decision": "Keep",
+        "reason": "The author printed the program in LISZT format. Preserve statement and remark layout. Original BASIC separators and control bytes are uncertain.",
+        "logical_index": "logical_listing_line_index",
+        "physical_index": "listing_line_index"
+      }
     }
   }
 }

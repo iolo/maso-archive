@@ -488,3 +488,14 @@ retain both cycle columns and the Korean loop annotations in their printouts.
 The two organ programs contain 503 and 421 source rows. All source fields
 were compared with the printouts and all eleven files matched the reader
 projection. Assembly, runtime and clipboard checks were not run in this pass.
+
+### 리스즈트 · November 1984 · MAKE LISZT and LISZTER, pages 145–153
+
+The author explains that LISZT omits colons and LET, separates remarks and
+indents loops. LISZTER itself was printed in that format. Both downloads
+therefore preserve the formatted statements as text. Original executable
+separators, remark tokens and control bytes remain uncertain. The 17
+numbered MAKE LISZT groups cover 30 physical rows. The 170 LISZTER groups
+cover 613 rows across 16 blocks, including ten bracketed continuations.
+The ordered row IDs, archived group texts, downloads and reader projection
+agreed throughout. The original rows remain linked to their scan regions.
