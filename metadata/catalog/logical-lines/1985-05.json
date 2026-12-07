@@ -3,10 +3,488 @@
   "source": "scans",
   "layout": "reading-items",
   "articles": {
+    "0008": {
+      "apple-list-1": {
+        "items": [
+          "apple-list-1"
+        ],
+        "format": "txt"
+      },
+      "spc-list-1": {
+        "items": [
+          "spc-list-1"
+        ],
+        "format": "bas"
+      },
+      "msx-list-1": {
+        "items": [
+          "msx-list-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0017": {
+      "expression-1": {
+        "items": [
+          "expression-1"
+        ],
+        "format": "txt"
+      },
+      "program-a-1": {
+        "items": [
+          "program-a-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0018": {
+      "figure-one": {
+        "items": [
+          "figone-list-1"
+        ],
+        "format": "txt"
+      },
+      "list-one": {
+        "items": [
+          "listone-1"
+        ],
+        "format": "bas"
+      },
+      "checksum": {
+        "items": [
+          "asm-a-1",
+          "asm-b-1"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d{4}) [0-9A-F]{4}(?: (?:[0-9A-F]{2}){1,4}(?= |$))?",
+          "first": 0,
+          "rows": 67,
+          "source_column": 23
+        }
+      }
+    },
     "0019": {
       "listing-1": {
         "items": [
           "listing-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0025": {
+      "apple-demo-1": {
+        "items": [
+          "apple-demo-1"
+        ],
+        "format": "bas"
+      },
+      "spc-demo-1": {
+        "items": [
+          "spc-demo-1"
+        ],
+        "format": "bas"
+      },
+      "command-disassembly": {
+        "items": [
+          "init-1",
+          "poke-1",
+          "print-1",
+          "list-a-1",
+          "list-b-1",
+          "list-c-1"
+        ],
+        "format": "txt"
+      },
+      "test-1": {
+        "items": [
+          "test-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0026": {
+      "list1": {
+        "items": [
+          "list1-1"
+        ],
+        "format": "bas"
+      },
+      "list2": {
+        "items": [
+          "list2a-1",
+          "list2b-1"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d{4}) [0-9A-F]{4}(?: (?:[0-9A-F]{2}){1,4}(?= |$))?",
+          "first": 0,
+          "rows": 75,
+          "source_column": 17
+        }
+      },
+      "list2-data": {
+        "items": [
+          "list2-data-1"
+        ],
+        "format": "txt"
+      },
+      "list3": {
+        "items": [
+          "list3-1"
+        ],
+        "format": "bas"
+      },
+      "all": {
+        "items": [
+          "all-a-1",
+          "all-b-1"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d{4}) [0-9A-F]{4}(?: (?:[0-9A-F]{2}){1,4}(?= |$))?",
+          "first": 0,
+          "rows": 42,
+          "source_column": 17
+        }
+      },
+      "all-data": {
+        "items": [
+          "all-data-1"
+        ],
+        "format": "txt"
+      }
+    },
+    "0027": {
+      "p60-l2-1": {
+        "items": [
+          "p60-l2-1"
+        ],
+        "format": "bas"
+      },
+      "p60-r2-1": {
+        "items": [
+          "p60-r2-1"
+        ],
+        "format": "bas"
+      },
+      "p60-r4-1": {
+        "items": [
+          "p60-r4-1"
+        ],
+        "format": "bas"
+      },
+      "p61-l1-1": {
+        "items": [
+          "p61-l1-1"
+        ],
+        "format": "bas"
+      },
+      "p61-l5-1": {
+        "items": [
+          "p61-l5-1"
+        ],
+        "format": "bas"
+      },
+      "p61-l7-1": {
+        "items": [
+          "p61-l7-1"
+        ],
+        "format": "bas"
+      },
+      "p61-r3-1": {
+        "items": [
+          "p61-r3-1"
+        ],
+        "format": "bas"
+      },
+      "p62-l2-1": {
+        "items": [
+          "p62-l2-1"
+        ],
+        "format": "bas"
+      },
+      "p62-l6-1": {
+        "items": [
+          "p62-l6-1"
+        ],
+        "format": "bas"
+      },
+      "p62-r2-1": {
+        "items": [
+          "p62-r2-1"
+        ],
+        "format": "bas"
+      },
+      "p62-r5-1": {
+        "items": [
+          "p62-r5-1"
+        ],
+        "format": "bas"
+      },
+      "p63-r2-1": {
+        "items": [
+          "p63-r2-1"
+        ],
+        "format": "bas"
+      },
+      "p63-r4-1": {
+        "items": [
+          "p63-r4-1"
+        ],
+        "format": "txt"
+      },
+      "p63-r6-1": {
+        "items": [
+          "p63-r6-1"
+        ],
+        "format": "txt"
+      },
+      "p63-r8-1": {
+        "items": [
+          "p63-r8-1"
+        ],
+        "format": "bas"
+      },
+      "p64-l1-1": {
+        "items": [
+          "p64-l1-1"
+        ],
+        "format": "bas"
+      },
+      "p64-l3-1": {
+        "items": [
+          "p64-l3-1"
+        ],
+        "format": "bas"
+      },
+      "p64-l5-1": {
+        "items": [
+          "p64-l5-1"
+        ],
+        "format": "bas"
+      },
+      "p64-l7-1": {
+        "items": [
+          "p64-l7-1"
+        ],
+        "format": "bas"
+      },
+      "p65-r3-1": {
+        "items": [
+          "p65-r3-1"
+        ],
+        "format": "bas"
+      },
+      "p65-r5-1": {
+        "items": [
+          "p65-r5-1"
+        ],
+        "format": "bas"
+      },
+      "p66-l2-1": {
+        "items": [
+          "p66-l2-1"
+        ],
+        "format": "bas"
+      },
+      "p66-l4-1": {
+        "items": [
+          "p66-l4-1"
+        ],
+        "format": "bas"
+      },
+      "p67-l5-1": {
+        "items": [
+          "p67-l5-1"
+        ],
+        "format": "bas"
+      },
+      "p67-l7-1": {
+        "items": [
+          "p67-l7-1"
+        ],
+        "format": "bas"
+      },
+      "p67-r2-1": {
+        "items": [
+          "p67-r2-1"
+        ],
+        "format": "bas"
+      },
+      "p67-r4-1": {
+        "items": [
+          "p67-r4-1"
+        ],
+        "format": "bas"
+      },
+      "p67-r6-1": {
+        "items": [
+          "p67-r6-1"
+        ],
+        "format": "bas"
+      },
+      "p67-r8-1": {
+        "items": [
+          "p67-r8-1"
+        ],
+        "format": "bas"
+      },
+      "p67-r10-1": {
+        "items": [
+          "p67-r10-1"
+        ],
+        "format": "bas"
+      },
+      "p70-l1-1": {
+        "items": [
+          "p70-l1-1"
+        ],
+        "format": "bas"
+      },
+      "p70-l3-1": {
+        "items": [
+          "p70-l3-1"
+        ],
+        "format": "bas"
+      },
+      "p70-l5-1": {
+        "items": [
+          "p70-l5-1"
+        ],
+        "format": "bas"
+      },
+      "p71-l4-1": {
+        "items": [
+          "p71-l4-1"
+        ],
+        "format": "bas"
+      },
+      "p71-r2-1": {
+        "items": [
+          "p71-r2-1"
+        ],
+        "format": "txt"
+      },
+      "p72-l2-1": {
+        "items": [
+          "p72-l2-1"
+        ],
+        "format": "bas"
+      },
+      "p72-l5-1": {
+        "items": [
+          "p72-l5-1"
+        ],
+        "format": "txt"
+      },
+      "p72-r1-1": {
+        "items": [
+          "p72-r1-1"
+        ],
+        "format": "txt"
+      },
+      "p72-r5-1": {
+        "items": [
+          "p72-r5-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0029": {
+      "list1": {
+        "items": [
+          "list1"
+        ],
+        "format": "bas"
+      },
+      "list2": {
+        "items": [
+          "list2"
+        ],
+        "format": "txt",
+        "boundaries": [
+          {
+            "match": "100 REM   *************\n          *           *",
+            "decision": "Keep",
+            "reason": "The unnumbered rows draw a multi-line title inside the printed listing."
+          }
+        ]
+      },
+      "list3": {
+        "items": [
+          "list3"
+        ],
+        "format": "bas"
+      },
+      "list4": {
+        "items": [
+          "list4"
+        ],
+        "format": "txt",
+        "boundaries": [
+          {
+            "match": "100 REM   **************\n          *            *",
+            "decision": "Keep",
+            "reason": "The unnumbered rows draw a multi-line title inside the printed listing."
+          }
+        ]
+      },
+      "list5": {
+        "items": [
+          "list5"
+        ],
+        "format": "txt",
+        "boundaries": [
+          {
+            "match": "630 PRINT E$;\"02\";\"번호\";E$;\"06\";\"이 름\";\n8: PRINT E$;T; CHR$ (11);K$(J); CHR$ (1);: NEXT J",
+            "decision": "Uncertain",
+            "reason": "Intervening numbered material may be missing. The fragment cannot be attached to the preceding statement."
+          }
+        ]
+      },
+      "list6": {
+        "items": [
+          "list6"
+        ],
+        "format": "txt",
+        "boundaries": [
+          {
+            "match": "275 FOR J = 1 TO 12: READ K$(J): NEXT : DATA 도덕,국어,국사,사회,수학,과학,체육,\nYTE 남음\"",
+            "decision": "Uncertain",
+            "reason": "Intervening numbered material may be missing. The fragment cannot be attached to the preceding statement."
+          }
+        ]
+      },
+      "list7": {
+        "items": [
+          "list7"
+        ],
+        "format": "bas"
+      },
+      "list8": {
+        "items": [
+          "list8"
+        ],
+        "format": "bas"
+      }
+    },
+    "0030": {
+      "list1": {
+        "items": [
+          "list1"
+        ],
+        "format": "bas"
+      },
+      "list2": {
+        "items": [
+          "list2"
+        ],
+        "format": "bas"
+      },
+      "list3": {
+        "items": [
+          "list3"
         ],
         "format": "bas"
       }

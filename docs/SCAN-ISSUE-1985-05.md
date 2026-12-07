@@ -75,3 +75,18 @@ a line-numbered interpreter can replace earlier credits as later
 line-zero entries arrive. Its 1,710-row addressed dump has a separate
 text download. Every export matched its generated reader entry byte
 for byte. Fourteen further articles have identified code items to review.
+
+Eight more articles bring May to 82 exports across 15 articles.
+Articles 0018 and 0026 supply three Z80 source listings spanning six
+panels. Their 67, 75 and 42 numbered assembler rows include the
+printed blank source lines. Article 0025's six addressed panels form
+one disassembly. Article 0027's successive BASIC examples remain
+separate so copying a revision does not overwrite another example.
+
+Article 0029 retains the title artwork in listings 2 and 4. Two
+boundaries remain Uncertain. In listing 5 the fragment beginning
+`8: PRINT` resembles the end of listing 6's line 670. In listing 6
+the fragment after DATA resembles the end of the memory report in
+listing 5's line 310. Neither preceding statement supplies the missing
+beginning, so each fragment remains on its own row pending scan review.
+All 82 exports matched their generated reader text byte for byte.
