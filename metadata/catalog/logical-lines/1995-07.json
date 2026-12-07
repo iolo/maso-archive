@@ -2710,7 +2710,14 @@
           "a-tasks-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "hwnd = GetWindow(hWndDlg, GW_HWNDFIRST);\nwhile (hwnd) [\n  if ((hwnd != hWndDlg) && IsWindowVisible(hwnd) &&\n    !GetWindow(hwnd, GW_OWNER))[\n      char buf[128];\n\n      GetWindowText(hwnd, (LPSTR)buf, 128);\n      SendMessage(listbox, LB_SETITEMDATA,\n        LOWORD(SendMessage(listbox, LB_ADDSTRING, 0,\n        (LPARAM)buf)), hwnd);\n  ]\n  hwnd = GetWindow(hwnd, GW_HWNDNEXT);\n]",
+            "reason": "The loop body indents the second visibility test after && and the nested SendMessage arguments under their call. The buffer declaration, blank separator, calls, window advance and closing delimiters each retain their own rows."
+          }
+        ]
       },
       "a-switch-prototype": {
         "blocks": [

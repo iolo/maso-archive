@@ -8435,3 +8435,10 @@ filter expression, MCI call and bitmap prototype. Recorded 79 Keep
 boundaries and one Uncertain. The filter assignment before strFilter.Left
 has equal indentation on both rows, leaving its source newline unclear.
 The July rebuild reproduced all 322 reader entries.
+
+July 1995 article 0054, Taskman window-enumeration excerpt. Recorded
+Keep for its 12 boundaries. The visibility test continues at a deeper
+indent after &&, and the nested SendMessage arguments are set below
+the outer call. Six accompanying prototype and message examples each
+occupy a single row. Rebuilt the July exports and compared the complete
+volume projection with the collection reader.
