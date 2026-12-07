@@ -3364,6 +3364,583 @@
           }
         ]
       }
+    },
+    "0044": {
+      "list1": {
+        "blocks": [
+          "list1-184",
+          "list1-185-left",
+          "list1-185-right",
+          "list1-186-left",
+          "list1-186-right",
+          "list1-187-left",
+          "list1-187-right"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "8 HOME:VTAB(12):PRINT\"INSERT DATA DISKETTE AND\nPRESS <CR>...\":INPUT \"\",C:RESET",
+            "replacement": "8 HOME:VTAB(12):PRINT\"INSERT DATA DISKETTE AND PRESS <CR>...\":INPUT \"\",C:RESET"
+          },
+          {
+            "match": "10 DIM CLASS(20),NAM(20),SUMPOINT(1400),XT(140\n0),SORTTOTAL(70),XTSORT(70),TOTAL(70),POINT(70",
+            "replacement": "10 DIM CLASS(20),NAM(20),SUMPOINT(1400),XT(1400),SORTTOTAL(70),XTSORT(70),TOTAL(70),POINT(70"
+          },
+          {
+            "match": "0),SORTTOTAL(70),XTSORT(70),TOTAL(70),POINT(70\n,20),POSIT(70),WPOSIT(70),TOTAL2(20),TCL",
+            "replacement": "0),SORTTOTAL(70),XTSORT(70),TOTAL(70),POINT(70,20),POSIT(70),WPOSIT(70),TOTAL2(20),TCL"
+          },
+          {
+            "match": ",20),POSIT(70),WPOSIT(70),TOTAL2(20),TCL\nASS(15)",
+            "replacement": ",20),POSIT(70),WPOSIT(70),TOTAL2(20),TCLASS(15)"
+          },
+          {
+            "match": "35 HOME:VTAB(12):PRINT \"THIS IS THE FISRT ACTI\nON OF CREATE NEW FILE...\":PRINT",
+            "replacement": "35 HOME:VTAB(12):PRINT \"THIS IS THE FISRT ACTION OF CREATE NEW FILE...\":PRINT"
+          },
+          {
+            "match": "50 FOR I=1 TO ITEM:PRINT \"NAME OF ITEM? \";I;\":\n\";:INPUT NAM(I):NEXT I:GOSUB 1500",
+            "replacement": "50 FOR I=1 TO ITEM:PRINT \"NAME OF ITEM? \";I;\":\";:INPUT NAM(I):NEXT I:GOSUB 1500"
+          },
+          {
+            "match": "70 HOME:VTAB(9):PRINT \"COMMAND...\":PRINT:PRINT\n\"A. ADD DATA\":PRINT \"E. EDIT\":PRINT \"P. PRINT",
+            "replacement": "70 HOME:VTAB(9):PRINT \"COMMAND...\":PRINT:PRINT \"A. ADD DATA\":PRINT \"E. EDIT\":PRINT \"P. PRINT"
+          },
+          {
+            "match": "\"A. ADD DATA\":PRINT \"E. EDIT\":PRINT \"P. PRINT\nDATA\":PRINT \"D. DELETE ALL TEXT FILE\":P",
+            "replacement": "\"A. ADD DATA\":PRINT \"E. EDIT\":PRINT \"P. PRINT DATA\":PRINT \"D. DELETE ALL TEXT FILE\":P"
+          },
+          {
+            "match": "DATA\":PRINT \"D. DELETE ALL TEXT FILE\":P\nRINT \"S. SORT DATA\":PRINT \"C. CHANGE DATA DISK",
+            "replacement": "DATA\":PRINT \"D. DELETE ALL TEXT FILE\":PRINT \"S. SORT DATA\":PRINT \"C. CHANGE DATA DISK"
+          },
+          {
+            "match": "RINT \"S. SORT DATA\":PRINT \"C. CHANGE DATA DISK\nETTE\":PRINT \"Q. QUIT\":PRINT:INPUT \"SELECT ONE.",
+            "replacement": "RINT \"S. SORT DATA\":PRINT \"C. CHANGE DATA DISKETTE\":PRINT \"Q. QUIT\":PRINT:INPUT \"SELECT ONE."
+          },
+          {
+            "match": "ETTE\":PRINT \"Q. QUIT\":PRINT:INPUT \"SELECT ONE.\n.. \",CMD",
+            "replacement": "ETTE\":PRINT \"Q. QUIT\":PRINT:INPUT \"SELECT ONE... \",CMD"
+          },
+          {
+            "match": "170 IF CMD=\"P\" THEN GOSUB 500:GOSUB 3000:GOTO\n70",
+            "replacement": "170 IF CMD=\"P\" THEN GOSUB 500:GOSUB 3000:GOTO 70"
+          },
+          {
+            "match": "180 IF CMD=\"D\" THEN PRINT:INPUT \"DELETE ALL TE\nXT FILES? Y/N? \",YN:IF YN<>\"Y\" THEN 70 ELSE GO",
+            "replacement": "180 IF CMD=\"D\" THEN PRINT:INPUT \"DELETE ALL TEXT FILES? Y/N? \",YN:IF YN<>\"Y\" THEN 70 ELSE GO"
+          },
+          {
+            "match": "XT FILES? Y/N? \",YN:IF YN<>\"Y\" THEN 70 ELSE GO\nSUB 7000:RUN",
+            "replacement": "XT FILES? Y/N? \",YN:IF YN<>\"Y\" THEN 70 ELSE GOSUB 7000:RUN"
+          },
+          {
+            "match": "500 GOSUB 4000:OPEN\"I\",#1,\"SORT\":INPUT#1,WSTUD\n:CLOSE:WSTUD2=0",
+            "replacement": "500 GOSUB 4000:OPEN\"I\",#1,\"SORT\":INPUT#1,WSTUD:CLOSE:WSTUD2=0"
+          },
+          {
+            "match": "510 FOR I=1 TO SCLASS:WSTUD2=WSTUD2+TCLASS(I):\nNEXT I",
+            "replacement": "510 FOR I=1 TO SCLASS:WSTUD2=WSTUD2+TCLASS(I):NEXT I"
+          },
+          {
+            "match": "520 IF WSTUD<>WSTUD2 THEN POP :PRINT:PRINT \"SO\nRTING FILE NOT MATCHED...\":PRINT\"PLEASE SORT D",
+            "replacement": "520 IF WSTUD<>WSTUD2 THEN POP :PRINT:PRINT \"SORTING FILE NOT MATCHED...\":PRINT\"PLEASE SORT D"
+          },
+          {
+            "match": "RTING FILE NOT MATCHED...\":PRINT\"PLEASE SORT D\nATA FILE IN MAIN MENU...\":PRINT:PRINT\"PR",
+            "replacement": "RTING FILE NOT MATCHED...\":PRINT\"PLEASE SORT DATA FILE IN MAIN MENU...\":PRINT:PRINT\"PR"
+          },
+          {
+            "match": "ATA FILE IN MAIN MENU...\":PRINT:PRINT\"PR\nESS <CR> TO CONTINUE...\";:INPUT \"\",C:GOTO 70",
+            "replacement": "ATA FILE IN MAIN MENU...\":PRINT:PRINT\"PRESS <CR> TO CONTINUE...\";:INPUT \"\",C:GOTO 70"
+          },
+          {
+            "match": "1000 BET=0:HOME:INPUT \"NAME OF CLASS? (*,**)\n<CR> TO EXIT \",CL:IF CL=\"\" THEN RETURN",
+            "replacement": "1000 BET=0:HOME:INPUT \"NAME OF CLASS? (*,**) <CR> TO EXIT \",CL:IF CL=\"\" THEN RETURN"
+          },
+          {
+            "match": "1002 FOR I=1 TO SCLASS:IF CLASS(I)=CL THEN MAT\nCH=1:ORDER=I",
+            "replacement": "1002 FOR I=1 TO SCLASS:IF CLASS(I)=CL THEN MATCH=1:ORDER=I"
+          },
+          {
+            "match": "1004 IF MATCH=1 THEN PRINT:INPUT \"FILE ALREADY\nEXISTS... OVERWRITE? Y/N? \",YN:IF YN<>\"Y\" THE",
+            "replacement": "1004 IF MATCH=1 THEN PRINT:INPUT \"FILE ALREADY EXISTS... OVERWRITE? Y/N? \",YN:IF YN<>\"Y\" THE"
+          },
+          {
+            "match": "EXISTS... OVERWRITE? Y/N? \",YN:IF YN<>\"Y\" THE\nN 1000 ELSE BET=1",
+            "replacement": "EXISTS... OVERWRITE? Y/N? \",YN:IF YN<>\"Y\" THEN 1000 ELSE BET=1"
+          },
+          {
+            "match": "1010 INPUT \"HOW MANY STUDENTS? \",STUD:IF STUD=\n0 THEN 1000 ELSE PRINT",
+            "replacement": "1010 INPUT \"HOW MANY STUDENTS? \",STUD:IF STUD=0 THEN 1000 ELSE PRINT"
+          },
+          {
+            "match": "1020 FOR J=1 TO ITEM:PRINT \"NO. \";J;\" \";NAM(J)\n;\" \";:PRINT TAB(23);:INPUT \"\",POINT(I,J)",
+            "replacement": "1020 FOR J=1 TO ITEM:PRINT \"NO. \";J;\" \";NAM(J);\" \";:PRINT TAB(23);:INPUT \"\",POINT(I,J)"
+          },
+          {
+            "match": "1025 IF POINT(I,J)<0 THEN I=I-1:PRINT:GOTO 102\n0",
+            "replacement": "1025 IF POINT(I,J)<0 THEN I=I-1:PRINT:GOTO 1020"
+          },
+          {
+            "match": "1510 FOR I=1 TO ITEM:PRINT#1,NAM(I):NEXT I:CLO\nSE:RETURN",
+            "replacement": "1510 FOR I=1 TO ITEM:PRINT#1,NAM(I):NEXT I:CLOSE:RETURN"
+          },
+          {
+            "match": "1710 FOR I=1 TO ITEM:INPUT#1,NAM(I):NEXT I:CLO\nSE:RETURN",
+            "replacement": "1710 FOR I=1 TO ITEM:INPUT#1,NAM(I):NEXT I:CLOSE:RETURN"
+          },
+          {
+            "match": "2000 INPUT \"NAME OF CLASS? (#,##) (<CR> TO EX\nIT) \",CL:IF CL=\"\" THEN RETURN",
+            "replacement": "2000 INPUT \"NAME OF CLASS? (#,##) (<CR> TO EXIT) \",CL:IF CL=\"\" THEN RETURN"
+          },
+          {
+            "match": "2010 INPUT \"NUMBER? (<0> TO EXIT) \",SNUM:IF SN\nUM=0 AND ED=1 THEN GOSUB 4120:GOTO 2000 ELSE I",
+            "replacement": "2010 INPUT \"NUMBER? (<0> TO EXIT) \",SNUM:IF SNUM=0 AND ED=1 THEN GOSUB 4120:GOTO 2000 ELSE I"
+          },
+          {
+            "match": "UM=0 AND ED=1 THEN GOSUB 4120:GOTO 2000 ELSE I\nF SNUM=0 AND ED=0 THEN 2000",
+            "replacement": "UM=0 AND ED=1 THEN GOSUB 4120:GOTO 2000 ELSE IF SNUM=0 AND ED=0 THEN 2000"
+          },
+          {
+            "match": "2020 PRINT:FOR I=1 TO ITEM:PRINT USING\"####\";P\nOINT(SNUM,I);:NEXT I:PRINT",
+            "replacement": "2020 PRINT:FOR I=1 TO ITEM:PRINT USING\"####\";POINT(SNUM,I);:NEXT I:PRINT"
+          },
+          {
+            "match": "2025 INPUT \"DO YOU WANT TO EDIT THIS DATA? Y/N\n\",YN:IF YN<>\"Y\" THEN 2010",
+            "replacement": "2025 INPUT \"DO YOU WANT TO EDIT THIS DATA? Y/N\",YN:IF YN<>\"Y\" THEN 2010"
+          },
+          {
+            "match": "2030 FOR I=1 TO ITEM:PRINT \"NO. \";I;\" \";NAM(I)\n;\" \";:INPUT POINT(SNUM,I):NEXT I:ED=1",
+            "replacement": "2030 FOR I=1 TO ITEM:PRINT \"NO. \";I;\" \";NAM(I);\" \";:INPUT POINT(SNUM,I):NEXT I:ED=1"
+          },
+          {
+            "match": "3000 PRINT:INPUT \"NAME OF CLASS? <CR> TO EXIT\n\",CL:IF CL=\"\" THEN RETURN",
+            "replacement": "3000 PRINT:INPUT \"NAME OF CLASS? <CR> TO EXIT\",CL:IF CL=\"\" THEN RETURN"
+          },
+          {
+            "match": "3050 FOR I=1 TO STUD:INPUT#1,SORTTOTAL(I):INPU\nT#1,XTSORT(I):IF SORTTOTAL(I)=0 THEN EMPTY=EMP",
+            "replacement": "3050 FOR I=1 TO STUD:INPUT#1,SORTTOTAL(I):INPUT#1,XTSORT(I):IF SORTTOTAL(I)=0 THEN EMPTY=EMP"
+          },
+          {
+            "match": "T#1,XTSORT(I):IF SORTTOTAL(I)=0 THEN EMPTY=EMP\nTY+1",
+            "replacement": "T#1,XTSORT(I):IF SORTTOTAL(I)=0 THEN EMPTY=EMPTY+1"
+          },
+          {
+            "match": "3080 FOR I=1 TO STUD:FOR J=1 TO ITEM:INPUT#1,P\nOINT(I,J):NEXT J:NEXT I",
+            "replacement": "3080 FOR I=1 TO STUD:FOR J=1 TO ITEM:INPUT#1,POINT(I,J):NEXT J:NEXT I"
+          },
+          {
+            "match": "3530 FOR I=1 TO ITEM:LPRINT USING\"##\";I;:LPRIN\nT TAB(4) NAM(I):NEXT I:LPRINT",
+            "replacement": "3530 FOR I=1 TO ITEM:LPRINT USING\"##\";I;:LPRINT TAB(4) NAM(I):NEXT I:LPRINT"
+          },
+          {
+            "match": "3550 FOR I=1 TO ITEM:LPRINT USING\"####\";I;:NEX\nT I",
+            "replacement": "3550 FOR I=1 TO ITEM:LPRINT USING\"####\";I;:NEXT I"
+          },
+          {
+            "match": "3570 LPRINT \" TOT. AVE. DG. DG\":LPRINT STRING$\n(79,\"-\"):SUM=0",
+            "replacement": "3570 LPRINT \" TOT. AVE. DG. DG\":LPRINT STRING$(79,\"-\"):SUM=0"
+          },
+          {
+            "match": "3580 FOR I=1 TO STUD:LPRINT USING\"##\";I;:FOR J\n=1 TO ITEM:LPRINT USING\"####\";POINT(I,J);:NEXT",
+            "replacement": "3580 FOR I=1 TO STUD:LPRINT USING\"##\";I;:FOR J=1 TO ITEM:LPRINT USING\"####\";POINT(I,J);:NEXT"
+          },
+          {
+            "match": "=1 TO ITEM:LPRINT USING\"####\";POINT(I,J);:NEXT\nJ:LPRINT USING\"#####\";TOTAL(I);:LPRINT",
+            "replacement": "=1 TO ITEM:LPRINT USING\"####\";POINT(I,J);:NEXT J:LPRINT USING\"#####\";TOTAL(I);:LPRINT"
+          },
+          {
+            "match": "J:LPRINT USING\"#####\";TOTAL(I);:LPRINT\nUSING\"###.#\";TOTAL(I)/ITEM;:LPRINT USING\"###\";",
+            "replacement": "J:LPRINT USING\"#####\";TOTAL(I);:LPRINT USING\"###.#\";TOTAL(I)/ITEM;:LPRINT USING\"###\";"
+          },
+          {
+            "match": "USING\"###.#\";TOTAL(I)/ITEM;:LPRINT USING\"###\";\nPOSIT(I);",
+            "replacement": "USING\"###.#\";TOTAL(I)/ITEM;:LPRINT USING\"###\";POSIT(I);"
+          },
+          {
+            "match": "3630 GOSUB 9000:LPRINT:LPRINT \"NO.\" TAB(6) \"IT\nEM\" TAB(20) \"TOTAL\" TAB(26) \"AVERAGE\"",
+            "replacement": "3630 GOSUB 9000:LPRINT:LPRINT \"NO.\" TAB(6) \"ITEM\" TAB(20) \"TOTAL\" TAB(26) \"AVERAGE\""
+          },
+          {
+            "match": "3660 FOR I=1 TO ITEM:LPRINT USING\"##\";I;:LPRIN\nT TAB(6) NAM(I) TAB(20);",
+            "replacement": "3660 FOR I=1 TO ITEM:LPRINT USING\"##\";I;:LPRINT TAB(6) NAM(I) TAB(20);"
+          },
+          {
+            "match": "3680 LPRINT USING\"####\";TOTAL2(I);:LPRINT TAB(\n26);:LPRINT USING\"##.##\";(TOTAL2(I)/(STUD-EMPT",
+            "replacement": "3680 LPRINT USING\"####\";TOTAL2(I);:LPRINT TAB(26);:LPRINT USING\"##.##\";(TOTAL2(I)/(STUD-EMPT"
+          },
+          {
+            "match": "26);:LPRINT USING\"##.##\";(TOTAL2(I)/(STUD-EMPT\nY)*100+.5)/100:NEXT I",
+            "replacement": "26);:LPRINT USING\"##.##\";(TOTAL2(I)/(STUD-EMPTY)*100+.5)/100:NEXT I"
+          },
+          {
+            "match": "3700 FOR I=1 TO ITEM:XSUM=XSUM+TOTAL2(I):NEXT\nI",
+            "replacement": "3700 FOR I=1 TO ITEM:XSUM=XSUM+TOTAL2(I):NEXT I"
+          },
+          {
+            "match": "3710 LPRINT:LPRINT \"TOTAL\" TAB(19);:LPRINT USI\nNG\"######\";XSUM;:LPRINT TAB(26);:LPRINT USING\"#",
+            "replacement": "3710 LPRINT:LPRINT \"TOTAL\" TAB(19);:LPRINT USING\"######\";XSUM;:LPRINT TAB(26);:LPRINT USING\"#"
+          },
+          {
+            "match": "NG\"######\";XSUM;:LPRINT TAB(26);:LPRINT USING\"#\n#.##\";(XSUM/(STUD-EMPTY)*100+.5)/100/ITE",
+            "replacement": "NG\"######\";XSUM;:LPRINT TAB(26);:LPRINT USING\"##.##\";(XSUM/(STUD-EMPTY)*100+.5)/100/ITE"
+          },
+          {
+            "match": "#.##\";(XSUM/(STUD-EMPTY)*100+.5)/100/ITE\nM:LPRINT:LPRINT:GOSUB 6000:RETURN",
+            "replacement": "#.##\";(XSUM/(STUD-EMPTY)*100+.5)/100/ITEM:LPRINT:LPRINT:GOSUB 6000:RETURN"
+          },
+          {
+            "match": "4000 IF BET=1 THEN 4040 ELSE OPEN\"I\",#1,\"NAME\n\":INPUT#1,SCLASS",
+            "replacement": "4000 IF BET=1 THEN 4040 ELSE OPEN\"I\",#1,\"NAME\":INPUT#1,SCLASS"
+          },
+          {
+            "match": "4010 FOR I=1 TO SCLASS:INPUT#1,CLASS(I):INPUT#\n1,TCLASS(I):NEXT I",
+            "replacement": "4010 FOR I=1 TO SCLASS:INPUT#1,CLASS(I):INPUT#1,TCLASS(I):NEXT I"
+          },
+          {
+            "match": "4030 SCLASS=SCLASS+1:CLASS(SCLASS)=CL:TCLASS(S\nCLASS)=STUD",
+            "replacement": "4030 SCLASS=SCLASS+1:CLASS(SCLASS)=CL:TCLASS(SCLASS)=STUD"
+          },
+          {
+            "match": "4110 FOR I=1 TO SCLASS:PRINT#1,CLASS(I):PRINT#\n1,TCLASS(I):NEXT I:CLOSE",
+            "replacement": "4110 FOR I=1 TO SCLASS:PRINT#1,CLASS(I):PRINT#1,TCLASS(I):NEXT I:CLOSE"
+          },
+          {
+            "match": "4120 FOR I=1 TO STUD:TOTAL(I)=0:FOR J=1 TO ITE\nM:TOTAL(I)=TOTAL(I)+POINT(I,J):NEXT J:XTSORT(I",
+            "replacement": "4120 FOR I=1 TO STUD:TOTAL(I)=0:FOR J=1 TO ITEM:TOTAL(I)=TOTAL(I)+POINT(I,J):NEXT J:XTSORT(I"
+          },
+          {
+            "match": "M:TOTAL(I)=TOTAL(I)+POINT(I,J):NEXT J:XTSORT(I\n)=POINT(I,1)*1000+POINT(I,2):SORTTOTAL(I",
+            "replacement": "M:TOTAL(I)=TOTAL(I)+POINT(I,J):NEXT J:XTSORT(I)=POINT(I,1)*1000+POINT(I,2):SORTTOTAL(I"
+          },
+          {
+            "match": ")=POINT(I,1)*1000+POINT(I,2):SORTTOTAL(I\n)=TOTAL(I):NEXT I",
+            "replacement": ")=POINT(I,1)*1000+POINT(I,2):SORTTOTAL(I)=TOTAL(I):NEXT I"
+          },
+          {
+            "match": "4250 IF SORTTOTAL(J)>SORTTOTAL(J+D) OR (SORTTO\nTAL(J)=SORTTOTAL(J+D) AND XTSORT(J)>=XTSORT(J+",
+            "replacement": "4250 IF SORTTOTAL(J)>SORTTOTAL(J+D) OR (SORTTOTAL(J)=SORTTOTAL(J+D) AND XTSORT(J)>=XTSORT(J+"
+          },
+          {
+            "match": "TAL(J)=SORTTOTAL(J+D) AND XTSORT(J)>=XTSORT(J+\nD)) THEN 4280",
+            "replacement": "TAL(J)=SORTTOTAL(J+D) AND XTSORT(J)>=XTSORT(J+D)) THEN 4280"
+          },
+          {
+            "match": "4260 SWAP SORTTOTAL(J),SORTTOTAL(J+D):SWAP XTS\nORT(J),XTSORT(J+D):J=J-D",
+            "replacement": "4260 SWAP SORTTOTAL(J),SORTTOTAL(J+D):SWAP XTSORT(J),XTSORT(J+D):J=J-D"
+          },
+          {
+            "match": "4310 FOR I=1 TO STUD:PRINT#1,SORTTOTAL(I):PRIN\nT#1,XTSORT(I):NEXT I",
+            "replacement": "4310 FOR I=1 TO STUD:PRINT#1,SORTTOTAL(I):PRINT#1,XTSORT(I):NEXT I"
+          },
+          {
+            "match": "4330 FOR I=1 TO STUD:FOR J=1 TO ITEM:PRINT#1,P\nOINT(I,J):NEXT J:NEXT I",
+            "replacement": "4330 FOR I=1 TO STUD:FOR J=1 TO ITEM:PRINT#1,POINT(I,J):NEXT J:NEXT I"
+          },
+          {
+            "match": "5020 FOR I=1 TO SCLASS:INPUT#1,CLASS(I):INPUT#\n1,TCLASS(I):NEXT I:CLOSE",
+            "replacement": "5020 FOR I=1 TO SCLASS:INPUT#1,CLASS(I):INPUT#1,TCLASS(I):NEXT I:CLOSE"
+          },
+          {
+            "match": "5040 FOR I=1 TO SCLASS:OPEN\"I\",#1,\"T\"+CLASS(I)\n:INPUT#1,STEMP",
+            "replacement": "5040 FOR I=1 TO SCLASS:OPEN\"I\",#1,\"T\"+CLASS(I):INPUT#1,STEMP"
+          },
+          {
+            "match": "5050 FOR J=1 TO STEMP:TEMP=TEMP+1:INPUT#1,SUMP\nOINT(TEMP):INPUT#1,XT(TEMP):NEXT J:CLOSE:NEXT",
+            "replacement": "5050 FOR J=1 TO STEMP:TEMP=TEMP+1:INPUT#1,SUMPOINT(TEMP):INPUT#1,XT(TEMP):NEXT J:CLOSE:NEXT"
+          },
+          {
+            "match": "OINT(TEMP):INPUT#1,XT(TEMP):NEXT J:CLOSE:NEXT\nI",
+            "replacement": "OINT(TEMP):INPUT#1,XT(TEMP):NEXT J:CLOSE:NEXT I"
+          },
+          {
+            "match": "5250 IF SUMPOINT(J)>SUMPOINT(J+D) OR (SUMPOINT\n(J)=SUMPOINT(J+D) AND XT(J)>=XT(J+D)) THEN 528",
+            "replacement": "5250 IF SUMPOINT(J)>SUMPOINT(J+D) OR (SUMPOINT(J)=SUMPOINT(J+D) AND XT(J)>=XT(J+D)) THEN 528"
+          },
+          {
+            "match": "(J)=SUMPOINT(J+D) AND XT(J)>=XT(J+D)) THEN 528\n0",
+            "replacement": "(J)=SUMPOINT(J+D) AND XT(J)>=XT(J+D)) THEN 5280"
+          },
+          {
+            "match": "5260 SWAP SUMPOINT(J),SUMPOINT(J+D):SWAP XT(J)\n,XT(J+D):J=J-D",
+            "replacement": "5260 SWAP SUMPOINT(J),SUMPOINT(J+D):SWAP XT(J),XT(J+D):J=J-D"
+          },
+          {
+            "match": "5310 FOR I=1 TO TEMP:PRINT#1,SUMPOINT(I):PRINT\n#1,XT(I):NEXT I:CLOSE:RETURN",
+            "replacement": "5310 FOR I=1 TO TEMP:PRINT#1,SUMPOINT(I):PRINT#1,XT(I):NEXT I:CLOSE:RETURN"
+          },
+          {
+            "match": "5500 PRINT:PRINT \"CHANGE DISKETTE AND PRESS <C\nR>...\":WAIT &HE000,128:RESET:FILES:RUN",
+            "replacement": "5500 PRINT:PRINT \"CHANGE DISKETTE AND PRESS <CR>...\":WAIT &HE000,128:RESET:FILES:RUN"
+          },
+          {
+            "match": "6000 LPRINT \" 0\" TAB(9) \": \";:W=0:FOR I=1 TO S\nTUD:IF TOTAL(I)=0 THEN LPRINT \"*\";:W=W+1",
+            "replacement": "6000 LPRINT \" 0\" TAB(9) \": \";:W=0:FOR I=1 TO STUD:IF TOTAL(I)=0 THEN LPRINT \"*\";:W=W+1"
+          },
+          {
+            "match": "6025 LPRINT USING\"##\";I;:LPRINT\"<=\";:LPRINT US\nING\"###\";IM;:LPRINT \" : \";",
+            "replacement": "6025 LPRINT USING\"##\";I;:LPRINT\"<=\";:LPRINT USING\"###\";IM;:LPRINT \" : \";"
+          },
+          {
+            "match": "6030 FOR J=1 TO STUD:IF TOTAL(J)/ITEM+.5>I AND\nTOTAL(J)/ITEM+.5<=IM THEN LPRINT \"*\";:W=W+1",
+            "replacement": "6030 FOR J=1 TO STUD:IF TOTAL(J)/ITEM+.5>I AND TOTAL(J)/ITEM+.5<=IM THEN LPRINT \"*\";:W=W+1"
+          },
+          {
+            "match": "7000 KILL \"ITEM\":GOSUB 4000:FOR I=1 TO SCLASS:\nKILL \"T\"+CLASS(I):NEXT I",
+            "replacement": "7000 KILL \"ITEM\":GOSUB 4000:FOR I=1 TO SCLASS:KILL \"T\"+CLASS(I):NEXT I"
+          },
+          {
+            "match": "7510 IF ERL=500 THEN PRINT:PRINT \"SORT FILE NO\nT EXISTS...\":PRINT \"PLEASE MAKE SORT FILE IN M",
+            "replacement": "7510 IF ERL=500 THEN PRINT:PRINT \"SORT FILE NOT EXISTS...\":PRINT \"PLEASE MAKE SORT FILE IN M"
+          },
+          {
+            "match": "T EXISTS...\":PRINT \"PLEASE MAKE SORT FILE IN M\nAIN MENU...\":PRINT:PRINT\"PRESS <CR> TO C",
+            "replacement": "T EXISTS...\":PRINT \"PLEASE MAKE SORT FILE IN MAIN MENU...\":PRINT:PRINT\"PRESS <CR> TO C"
+          },
+          {
+            "match": "AIN MENU...\":PRINT:PRINT\"PRESS <CR> TO C\nONTINUE.....\";:INPUT \"\",C:RESUME 70",
+            "replacement": "AIN MENU...\":PRINT:PRINT\"PRESS <CR> TO CONTINUE.....\";:INPUT \"\",C:RESUME 70"
+          },
+          {
+            "match": "7520 IF ERL=3040 THEN PRINT:PRINT \"FILE NOT EX\nISTS....\":PRINT \"PRESS <CR> TO CONTINUE....\":I",
+            "replacement": "7520 IF ERL=3040 THEN PRINT:PRINT \"FILE NOT EXISTS....\":PRINT \"PRESS <CR> TO CONTINUE....\":I"
+          },
+          {
+            "match": "ISTS....\":PRINT \"PRESS <CR> TO CONTINUE....\":I\nNPUT \"\",C:RESUME 70",
+            "replacement": "ISTS....\":PRINT \"PRESS <CR> TO CONTINUE....\":INPUT \"\",C:RESUME 70"
+          },
+          {
+            "match": "7530 PRINT \"DISK WRITE PROTECTED... INSERT ANO\nTHER DATA DISKETTE...\":PRINT\"PRESS <CR> TO CON",
+            "replacement": "7530 PRINT \"DISK WRITE PROTECTED... INSERT ANOTHER DATA DISKETTE...\":PRINT\"PRESS <CR> TO CON"
+          },
+          {
+            "match": "THER DATA DISKETTE...\":PRINT\"PRESS <CR> TO CON\nTINUE...\";:INPUT \"\",C:RUN",
+            "replacement": "THER DATA DISKETTE...\":PRINT\"PRESS <CR> TO CONTINUE...\";:INPUT \"\",C:RUN"
+          },
+          {
+            "match": "8000 FOR I=1 TO STUD:XR=POINT(I,1)*1000+POINT(\nI,2)",
+            "replacement": "8000 FOR I=1 TO STUD:XR=POINT(I,1)*1000+POINT(I,2)"
+          },
+          {
+            "match": "8040 IF TOTAL(I)<SORTTOTAL(MID) THEN LOWER=M\nID+1 ELSE IF TOTAL(I)>SORTTOTAL(MID) THEN UPPE",
+            "replacement": "8040 IF TOTAL(I)<SORTTOTAL(MID) THEN LOWER=MID+1 ELSE IF TOTAL(I)>SORTTOTAL(MID) THEN UPPE"
+          },
+          {
+            "match": "ID+1 ELSE IF TOTAL(I)>SORTTOTAL(MID) THEN UPPE\nR=MID-1 ELSE RES=MID:FOUND=1",
+            "replacement": "ID+1 ELSE IF TOTAL(I)>SORTTOTAL(MID) THEN UPPER=MID-1 ELSE RES=MID:FOUND=1"
+          },
+          {
+            "match": "8043 IF FOUND=1 AND TOTAL(I)=SORTTOTAL(RES+1)\nAND XR<XTSORT(RES) THEN RES=RES+1:GOTO 8043",
+            "replacement": "8043 IF FOUND=1 AND TOTAL(I)=SORTTOTAL(RES+1) AND XR<XTSORT(RES) THEN RES=RES+1:GOTO 8043"
+          },
+          {
+            "match": "8045 IF FOUND=1 AND TOTAL(I)=SORTTOTAL(RES\n-1) AND XR>=XTSORT(RES-1) THEN RES=RES-1:GOTO",
+            "replacement": "8045 IF FOUND=1 AND TOTAL(I)=SORTTOTAL(RES-1) AND XR>=XTSORT(RES-1) THEN RES=RES-1:GOTO"
+          },
+          {
+            "match": "-1) AND XR>=XTSORT(RES-1) THEN RES=RES-1:GOTO\n8045",
+            "replacement": "-1) AND XR>=XTSORT(RES-1) THEN RES=RES-1:GOTO 8045"
+          },
+          {
+            "match": "8052 OPEN\"I\",#1,\"SORT\":INPUT#1,WSTUD:FOR I=1 T\nO WSTUD:INPUT#1,SUMPOINT(I):INPUT#1,XT(I):NEXT",
+            "replacement": "8052 OPEN\"I\",#1,\"SORT\":INPUT#1,WSTUD:FOR I=1 TO WSTUD:INPUT#1,SUMPOINT(I):INPUT#1,XT(I):NEXT"
+          },
+          {
+            "match": "O WSTUD:INPUT#1,SUMPOINT(I):INPUT#1,XT(I):NEXT\nI:CLOSE",
+            "replacement": "O WSTUD:INPUT#1,SUMPOINT(I):INPUT#1,XT(I):NEXT I:CLOSE"
+          },
+          {
+            "match": "8070 FOR I=1 TO STUD:XR=POINT(I,1)*1000+POINT(\nI,2)",
+            "replacement": "8070 FOR I=1 TO STUD:XR=POINT(I,1)*1000+POINT(I,2)"
+          },
+          {
+            "match": "8110 IF TOTAL(I)<SUMPOINT(MID) THEN LOWER=MID+\n1 ELSE IF TOTAL(I)>SUMPOINT(MID) THEN UPPER=MI",
+            "replacement": "8110 IF TOTAL(I)<SUMPOINT(MID) THEN LOWER=MID+1 ELSE IF TOTAL(I)>SUMPOINT(MID) THEN UPPER=MI"
+          },
+          {
+            "match": "1 ELSE IF TOTAL(I)>SUMPOINT(MID) THEN UPPER=MI\nD-1 ELSE RES=MID:FOUND=1",
+            "replacement": "1 ELSE IF TOTAL(I)>SUMPOINT(MID) THEN UPPER=MID-1 ELSE RES=MID:FOUND=1"
+          },
+          {
+            "match": "8113 IF FOUND=1 AND TOTAL(I)=SUMPOINT(RES+1)\nAND XR<XT(RES) THEN RES=RES+1:GOTO 8113",
+            "replacement": "8113 IF FOUND=1 AND TOTAL(I)=SUMPOINT(RES+1) AND XR<XT(RES) THEN RES=RES+1:GOTO 8113"
+          },
+          {
+            "match": "8115 IF FOUND=1 AND TOTAL(I)=SUMPOINT(RES-1)\nAND XR>=XT(RES-1) THEN RES=RES-1:GOTO 8115",
+            "replacement": "8115 IF FOUND=1 AND TOTAL(I)=SUMPOINT(RES-1) AND XR>=XT(RES-1) THEN RES=RES-1:GOTO 8115"
+          },
+          {
+            "match": "9010 FOR J=1 TO STUD:TOTAL2(I)=TOTAL2(I)+POINT\n(J,I):NEXT J:NEXT I:RETURN",
+            "replacement": "9010 FOR J=1 TO STUD:TOTAL2(I)=TOTAL2(I)+POINT(J,I):NEXT J:NEXT I:RETURN"
+          }
+        ]
+      },
+      "list2": {
+        "blocks": [
+          "list2-188-left",
+          "list2-188-right",
+          "list2-189-left",
+          "list2-189-right"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "15 DIM CLASS(20),CLASS2(20),TCLASS(20),SORTTOT\nAL(70),XTSORT(70),TOTAL(70),POINT(70,20),REPEA",
+            "replacement": "15 DIM CLASS(20),CLASS2(20),TCLASS(20),SORTTOTAL(70),XTSORT(70),TOTAL(70),POINT(70,20),REPEA"
+          },
+          {
+            "match": "AL(70),XTSORT(70),TOTAL(70),POINT(70,20),REPEA\nT(20),NAM2(20),POINT2(70,20),NAM(20),SIG",
+            "replacement": "AL(70),XTSORT(70),TOTAL(70),POINT(70,20),REPEAT(20),NAM2(20),POINT2(70,20),NAM(20),SIG"
+          },
+          {
+            "match": "T(20),NAM2(20),POINT2(70,20),NAM(20),SIG\nN(20,2)",
+            "replacement": "T(20),NAM2(20),POINT2(70,20),NAM(20),SIGN(20,2)"
+          },
+          {
+            "match": "40 HOME:VTAB(12):PRINT \"INSERT DATA DISKETTE <\nB:> DUPLICATE DISKETTE <A:>\"",
+            "replacement": "40 HOME:VTAB(12):PRINT \"INSERT DATA DISKETTE <B:> DUPLICATE DISKETTE <A:>\""
+          },
+          {
+            "match": "45 PRINT:PRINT\"TYPE <CR> TO CONTINUE...\":INPUT\n\"\",C:PRINT:RESET",
+            "replacement": "45 PRINT:PRINT\"TYPE <CR> TO CONTINUE...\":INPUT \"\",C:PRINT:RESET"
+          },
+          {
+            "match": "60 FOR I=1 TO SCLASS:INPUT#1,CLASS(I):INPUT#1,\nTCLASS(I):NEXT I:CLOSE",
+            "replacement": "60 FOR I=1 TO SCLASS:INPUT#1,CLASS(I):INPUT#1,TCLASS(I):NEXT I:CLOSE"
+          },
+          {
+            "match": "95 PRINT \"NOW READ DATA FILE....⟦spaces⟧CLASS= \"+CL\nASS(I)",
+            "replacement": "95 PRINT \"NOW READ DATA FILE....⟦spaces⟧CLASS= \"+CLASS(I)"
+          },
+          {
+            "match": "150 FOR J=1 TO TCLASS(I):INPUT#1,TOTAL(J):NEXT\nJ",
+            "replacement": "150 FOR J=1 TO TCLASS(I):INPUT#1,TOTAL(J):NEXT J"
+          },
+          {
+            "match": "210 HOME:VTAB(12):PRINT \"INSERT NEW DATA DISKE\nTTE IN <B:> AND TYPE <CR>...\"",
+            "replacement": "210 HOME:VTAB(12):PRINT \"INSERT NEW DATA DISKETTE IN <B:> AND TYPE <CR>...\""
+          },
+          {
+            "match": "233 FOR I=1 TO SCLASS2:INPUT#1,CLASS2(I):INPUT\n#1,TC:NEXT I",
+            "replacement": "233 FOR I=1 TO SCLASS2:INPUT#1,CLASS2(I):INPUT#1,TC:NEXT I"
+          },
+          {
+            "match": "242 IF M<>SCLASS THEN PRINT:PRINT\"NOT MATCHED\nDATA DISKETTE....\":PRINT \"INSERT RIGHT DISKETT",
+            "replacement": "242 IF M<>SCLASS THEN PRINT:PRINT\"NOT MATCHED DATA DISKETTE....\":PRINT \"INSERT RIGHT DISKETT"
+          },
+          {
+            "match": "DATA DISKETTE....\":PRINT \"INSERT RIGHT DISKETT\nE IN <B:>....\":PRINT:PRINT \"PRESS <CR> T",
+            "replacement": "DATA DISKETTE....\":PRINT \"INSERT RIGHT DISKETTE IN <B:>....\":PRINT:PRINT \"PRESS <CR> T"
+          },
+          {
+            "match": "E IN <B:>....\":PRINT:PRINT \"PRESS <CR> T\nO CONTINUE.....\":INPUT \"\",C:GOTO 210",
+            "replacement": "E IN <B:>....\":PRINT:PRINT \"PRESS <CR> TO CONTINUE.....\":INPUT \"\",C:GOTO 210"
+          },
+          {
+            "match": "260 FOR J=1 TO ITEM2:INPUT#1,NAM2(J):NEXT J:CL\nOSE",
+            "replacement": "260 FOR J=1 TO ITEM2:INPUT#1,NAM2(J):NEXT J:CLOSE"
+          },
+          {
+            "match": "263 IF LEFT$(NAM(J),3)=LEFT$(NAM2(I),3) THEN S\nIGN(I,1)=1:SIGN(I,2)=J:REPEAT(J)=REPEAT(J)+1",
+            "replacement": "263 IF LEFT$(NAM(J),3)=LEFT$(NAM2(I),3) THEN SIGN(I,1)=1:SIGN(I,2)=J:REPEAT(J)=REPEAT(J)+1"
+          },
+          {
+            "match": "267 IF SIGN(I,1)=0 THEN INC=INC+1:SIGN(I,2)=IT\nEM+INC:NAM(ITEM+INC)=NAM2(I):REPEAT(ITEM+INC)=",
+            "replacement": "267 IF SIGN(I,1)=0 THEN INC=INC+1:SIGN(I,2)=ITEM+INC:NAM(ITEM+INC)=NAM2(I):REPEAT(ITEM+INC)="
+          },
+          {
+            "match": "EM+INC:NAM(ITEM+INC)=NAM2(I):REPEAT(ITEM+INC)=\n1",
+            "replacement": "EM+INC:NAM(ITEM+INC)=NAM2(I):REPEAT(ITEM+INC)=1"
+          },
+          {
+            "match": "275 PRINT\"NOW READ DATA FILE....⟦spaces⟧CLASS= \"+C\nLASS(I)",
+            "replacement": "275 PRINT\"NOW READ DATA FILE....⟦spaces⟧CLASS= \"+CLASS(I)"
+          },
+          {
+            "match": "350 FOR J=1 TO STUD2:INPUT#1,SORTTOTAL(J):INPU\nT#1,XTSORT(J):NEXT J",
+            "replacement": "350 FOR J=1 TO STUD2:INPUT#1,SORTTOTAL(J):INPUT#1,XTSORT(J):NEXT J"
+          },
+          {
+            "match": "360 FOR J=1 TO STUD2:FOR K=1 TO ITEM2:INPUT#1,\nPOINT2(J,K)",
+            "replacement": "360 FOR J=1 TO STUD2:FOR K=1 TO ITEM2:INPUT#1,POINT2(J,K)"
+          },
+          {
+            "match": "400 POINT(K,SIGN(J,2))=POINT(K,SIGN(J,2))+POIN\nT2(K,J)",
+            "replacement": "400 POINT(K,SIGN(J,2))=POINT(K,SIGN(J,2))+POINT2(K,J)"
+          },
+          {
+            "match": "1000 PRINT\"NOW WRITE DESTINATION FILE....⟦spaces⟧CL\nASS= \"+CLASS(I)",
+            "replacement": "1000 PRINT\"NOW WRITE DESTINATION FILE....⟦spaces⟧CLASS= \"+CLASS(I)"
+          },
+          {
+            "match": "1510 FOR I=1 TO ITEM:PRINT#1,NAM(I):NEXT I:CLO\nSE",
+            "replacement": "1510 FOR I=1 TO ITEM:PRINT#1,NAM(I):NEXT I:CLOSE"
+          },
+          {
+            "match": "1530 FOR I=1 TO SCLASS:PRINT#1,CLASS(I):PRINT#\n1,TCLASS(I):NEXT I:CLOSE",
+            "replacement": "1530 FOR I=1 TO SCLASS:PRINT#1,CLASS(I):PRINT#1,TCLASS(I):NEXT I:CLOSE"
+          },
+          {
+            "match": "1545 PRINT\"NOW READ DATA FILE....⟦spaces⟧CLASS=\"+CL\nASS(I)",
+            "replacement": "1545 PRINT\"NOW READ DATA FILE....⟦spaces⟧CLASS=\"+CLASS(I)"
+          },
+          {
+            "match": "1660 SORTTOTAL(J)=TOTAL(J):XTSORT(J)=POINT(J,1\n)*1000+POINT(J,2)",
+            "replacement": "1660 SORTTOTAL(J)=TOTAL(J):XTSORT(J)=POINT(J,1)*1000+POINT(J,2)"
+          },
+          {
+            "match": "1750 IF SORTTOTAL(K)>SORTTOTAL(K+D) OR (SORTTO\nTAL(K)=SORTTOTAL(K+D) AND XTSORT(K)>=XTSORT(K+",
+            "replacement": "1750 IF SORTTOTAL(K)>SORTTOTAL(K+D) OR (SORTTOTAL(K)=SORTTOTAL(K+D) AND XTSORT(K)>=XTSORT(K+"
+          },
+          {
+            "match": "TAL(K)=SORTTOTAL(K+D) AND XTSORT(K)>=XTSORT(K+\nD)) THEN 1780",
+            "replacement": "TAL(K)=SORTTOTAL(K+D) AND XTSORT(K)>=XTSORT(K+D)) THEN 1780"
+          },
+          {
+            "match": "1760 SWAP SORTTOTAL(K),SORTTOTAL(K+D):SWAP XTS\nORT(K),XTSORT(K+D):K=K-D",
+            "replacement": "1760 SWAP SORTTOTAL(K),SORTTOTAL(K+D):SWAP XTSORT(K),XTSORT(K+D):K=K-D"
+          },
+          {
+            "match": "1800 PRINT\"NOW WRITE TEXT FILE....⟦spaces⟧CLASS= \"\n+CLASS(I):OPEN\"O\",#1,\"T\"+CLASS(I):PRINT#1,TCLA",
+            "replacement": "1800 PRINT\"NOW WRITE TEXT FILE....⟦spaces⟧CLASS= \"+CLASS(I):OPEN\"O\",#1,\"T\"+CLASS(I):PRINT#1,TCLA"
+          },
+          {
+            "match": "+CLASS(I):OPEN\"O\",#1,\"T\"+CLASS(I):PRINT#1,TCLA\nSS(I)",
+            "replacement": "+CLASS(I):OPEN\"O\",#1,\"T\"+CLASS(I):PRINT#1,TCLASS(I)"
+          },
+          {
+            "match": "1810 FOR J=1 TO TCLASS(I):PRINT#1,SORTTOTAL(J)\n:PRINT#1,XTSORT(J):NEXT J",
+            "replacement": "1810 FOR J=1 TO TCLASS(I):PRINT#1,SORTTOTAL(J):PRINT#1,XTSORT(J):NEXT J"
+          },
+          {
+            "match": "1820 FOR J=1 TO TCLASS(I):PRINT#1,TOTAL(J):NEX\nT J",
+            "replacement": "1820 FOR J=1 TO TCLASS(I):PRINT#1,TOTAL(J):NEXT J"
+          },
+          {
+            "match": "1830 FOR J=1 TO TCLASS(I):FOR K=1 TO ITEM:PRIN\nT#1,POINT(J,K):NEXT K:NEXT J",
+            "replacement": "1830 FOR J=1 TO TCLASS(I):FOR K=1 TO ITEM:PRINT#1,POINT(J,K):NEXT K:NEXT J"
+          },
+          {
+            "match": "2000 PRINT:PRINT \"NOT MATCHED DATA DISKETTE...\n.\":PRINT \"INSERT RIGHT DISKETTE...\":PRINT:PRIN",
+            "replacement": "2000 PRINT:PRINT \"NOT MATCHED DATA DISKETTE....\":PRINT \"INSERT RIGHT DISKETTE...\":PRINT:PRIN"
+          },
+          {
+            "match": ".\":PRINT \"INSERT RIGHT DISKETTE...\":PRINT:PRIN\nT \"PRESS <CR> TO CONTINUE...\":INPUT \"\",C",
+            "replacement": ".\":PRINT \"INSERT RIGHT DISKETTE...\":PRINT:PRINT \"PRESS <CR> TO CONTINUE...\":INPUT \"\",C"
+          }
+        ]
+      }
+    },
+    "0045": {
+      "list2": {
+        "blocks": [
+          "list2-202-middle",
+          "list2-202-right"
+        ],
+        "format": "txt",
+        "joins": []
+      }
     }
   }
 }
