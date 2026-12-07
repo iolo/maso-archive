@@ -3119,7 +3119,7 @@
           }
         ]
       },
-      "telephone-book-through-2510": {
+      "telephone-book-through-4750": {
         "format": "bas",
         "figure_panels": [
           {
@@ -3333,12 +3333,456 @@
             "sha256": "bde76a3859811d8a5cde8e12320725cb45f9d4d22da711db6e4a7388a5a68f69",
             "transcript": [
               ";\"0\": INPUT LF$:LF = VAL (L",
-              "    F$)"
+              "    F$)",
+              "2530 IF LF = 0 THEN PRINT : PRINT",
+              "    CL$: RETURN",
+              "2540 FOR I = 1 TO LF: PRINT RE$;",
+              "    I: INPUT N1$: INPUT N2$",
+              "2570 IF N1$ + N2$ = NA$ THEN 259",
+              "    0",
+              "2580 NEXT I: PRINT CL$: RETURN",
+              "2590 NR = I: INPUT PH$: INPUT AD$",
+              "    : PRINT CL$: RETURN",
+              "3000 REM * 입 력 *",
+              "3010 CALL HO: HTAB 12: PRINT I$;",
+              "    \"**\";N$;\" \";CO$(1);\" \";I$;\"*",
+              "    *\";N$: VTAB 4: HTAB 3: PRINT",
+              "    CO$: GOSUB 7000: GOSUB 7200:",
+              "    NA$ = A1$ + A2$: VTAB 14: HTAB",
+              "    5: PRINT WT$: GOSUB 2500",
+              "3070 IF NR = 0 THEN 3200",
+              "3100 REM * ALREADY EXIST *",
+              "3110 PRINT K$;NA$;\"씨는 이미있",
+              "    읍니다. \": PRINT \"아무키나 ㄴ",
+              "    ㅜ르세요 \";: GET Y$: GOTO 200",
+              "    0",
+              "3200 REM * NOT EXIST IN F-1 *",
+              "3210 GOSUB 7400: VTAB 21: HTAB 1",
+              "    0: PRINT \"",
+              "데이타 보관중",
+              "\"",
+              "3220 REM * SEARCH BLANK *",
+              "3230 PRINT OP$: IF LF = 0 THEN 3",
+              "    280",
+              "3240 FOR I = 1 TO LF",
+              "3250 PRINT RE$;I: INPUT N1$",
+              "3260 IF LEFT$ (N1$,1) = \" \" THEN",
+              "    NR = I: GOTO 3300",
+              "3270 NEXT I: IF LF = MX THEN PRINT",
+              "    : PRINT CL$: GOTO 3500",
+              "3280 LF = LF + 1:NR = LF:LF$ = STR$",
+              "    (LF): PRINT WR$;\"0\": PRINT L",
+              "    F$",
+              "3300 REM * WREIT DATA IN F-1 *",
+              "3310 POKE 34,20: VTAB 1: PRINT W",
+              "    R$;NR: PRINT A1$: PRINT A2$:",
+              "    PRINT A3$: PRINT A4$: PRINT",
+              "    CL$: GOTO 2000",
+              "3500 REM * 기억 장소 확인",
+              "    *",
+              "3510 PRINT : PRINT \" 용량초과",
+              "     \": PRINT \" 더이상 기억 하",
+              "    ㄹ수없읍니다 . \";: GET Y$: GOTO",
+              "    2000",
+              "4000 REM * 열 거 *",
+              "4010 CALL HO: VTAB 1: HTAB 15: PRINT",
+              "    I$;\"**\";N$;\" \";CO$(2);\" \";I$",
+              "    ;\"**\";N$: VTAB 5: HTAB 1: FOR",
+              "    I = 1 TO 20: PRINT \"==\";: NEXT",
+              "    I",
+              "4020 VTAB 9: HTAB 1: PRINT \"1) ㅁ",
+              "    ㅗ든 이름 열거 \": VTAB 12:",
+              "    HTAB 1: PRINT \"3) 특정 이",
+              "    름 열거 \": VTAB 16: HTAB 1",
+              "    : FOR I = 1 TO 20: PRINT \"==",
+              "    \";: NEXT I",
+              "4030 POKE 34,5: VTAB 18: HTAB 1:",
+              "    PRINT \"어느 것을 원하시",
+              "    ㅂ니까 ?\";: GET Y$",
+              "4050 IF Y$ = \"1\" THEN 4100",
+              "4060 IF Y$ = \"3\" THEN 4500",
+              "4070 GOTO 2000",
+              "4100 REM * 모든 이름 열거 *",
+              "4110 CALL HO:CT = 0: HTAB 14: PRINT"
             ],
             "joins": [
               {
                 "match": "UT LF$:LF = VAL (L\n    F$)",
                 "replacement": "UT LF$:LF = VAL (LF$)"
+              },
+              {
+                "match": "THEN PRINT : PRINT\n    CL$: RETURN",
+                "replacement": "THEN PRINT : PRINT CL$: RETURN"
+              },
+              {
+                "match": " TO LF: PRINT RE$;\n    I: INPUT N1$: INPUT ",
+                "replacement": " TO LF: PRINT RE$;I: INPUT N1$: INPUT "
+              },
+              {
+                "match": "N2$ = NA$ THEN 259\n    0",
+                "replacement": "N2$ = NA$ THEN 2590"
+              },
+              {
+                "match": "PUT PH$: INPUT AD$\n    : PRINT CL$: RETURN",
+                "replacement": "PUT PH$: INPUT AD$: PRINT CL$: RETURN"
+              },
+              {
+                "match": "HTAB 12: PRINT I$;\n    \"**\";N$;\" \";CO$(1);\"",
+                "replacement": "HTAB 12: PRINT I$;\"**\";N$;\" \";CO$(1);\""
+              },
+              {
+                "match": "\";CO$(1);\" \";I$;\"*\n    *\";N$: VTAB 4: HTAB ",
+                "replacement": "\";CO$(1);\" \";I$;\"**\";N$: VTAB 4: HTAB "
+              },
+              {
+                "match": "B 4: HTAB 3: PRINT\n    CO$: GOSUB 7000: GOS",
+                "replacement": "B 4: HTAB 3: PRINT CO$: GOSUB 7000: GOS"
+              },
+              {
+                "match": " 7000: GOSUB 7200:\n    NA$ = A1$ + A2$: VTA",
+                "replacement": " 7000: GOSUB 7200: NA$ = A1$ + A2$: VTA"
+              },
+              {
+                "match": "A2$: VTAB 14: HTAB\n    5: PRINT WT$: GOSUB ",
+                "replacement": "A2$: VTAB 14: HTAB 5: PRINT WT$: GOSUB "
+              },
+              {
+                "match": "INT K$;NA$;\"씨는 이미있\n    읍니다. \": PRINT \"아무키나 ",
+                "replacement": "INT K$;NA$;\"씨는 이미있읍니다. \": PRINT \"아무키나 "
+              },
+              {
+                "match": ". \": PRINT \"아무키나 ㄴ\n    ㅜ르세요 \";: GET Y$: GOT",
+                "replacement": ". \": PRINT \"아무키나 누르세요 \";: GET Y$: GOT"
+              },
+              {
+                "match": ": GET Y$: GOTO 200\n    0",
+                "replacement": ": GET Y$: GOTO 2000"
+              },
+              {
+                "match": "0: VTAB 21: HTAB 1\n    0: PRINT \"",
+                "replacement": "0: VTAB 21: HTAB 10: PRINT \""
+              },
+              {
+                "match": ": IF LF = 0 THEN 3\n    280",
+                "replacement": ": IF LF = 0 THEN 3280"
+              },
+              {
+                "match": "(N1$,1) = \" \" THEN\n    NR = I: GOTO 3300",
+                "replacement": "(N1$,1) = \" \" THEN NR = I: GOTO 3300"
+              },
+              {
+                "match": "LF = MX THEN PRINT\n    : PRINT CL$: GOTO 35",
+                "replacement": "LF = MX THEN PRINT : PRINT CL$: GOTO 35"
+              },
+              {
+                "match": "NR = LF:LF$ = STR$\n    (LF): PRINT WR$;\"0\":",
+                "replacement": "NR = LF:LF$ = STR$ (LF): PRINT WR$;\"0\":"
+              },
+              {
+                "match": "T WR$;\"0\": PRINT L\n    F$",
+                "replacement": "T WR$;\"0\": PRINT LF$"
+              },
+              {
+                "match": "0: VTAB 1: PRINT W\n    R$;NR: PRINT A1$: PR",
+                "replacement": "0: VTAB 1: PRINT WR$;NR: PRINT A1$: PR"
+              },
+              {
+                "match": "NT A1$: PRINT A2$:\n    PRINT A3$: PRINT A4$",
+                "replacement": "NT A1$: PRINT A2$: PRINT A3$: PRINT A4$"
+              },
+              {
+                "match": ": PRINT A4$: PRINT\n    CL$: GOTO 2000",
+                "replacement": ": PRINT A4$: PRINT CL$: GOTO 2000"
+              },
+              {
+                "match": "500 REM * 기억 장소 확인\n    *",
+                "replacement": "500 REM * 기억 장소 확인 *"
+              },
+              {
+                "match": "INT : PRINT \" 용량초과\n     \": PRINT \" 더이상 기억 하",
+                "replacement": "INT : PRINT \" 용량초과  \": PRINT \" 더이상 기억 하"
+              },
+              {
+                "match": ": PRINT \" 더이상 기억 하\n    ㄹ수없읍니다 . \";: GET Y$:",
+                "replacement": ": PRINT \" 더이상 기억 할수없읍니다 . \";: GET Y$:"
+              },
+              {
+                "match": ". \";: GET Y$: GOTO\n    2000",
+                "replacement": ". \";: GET Y$: GOTO 2000"
+              },
+              {
+                "match": " 1: HTAB 15: PRINT\n    I$;\"**\";N$;\" \";CO$(2",
+                "replacement": " 1: HTAB 15: PRINT I$;\"**\";N$;\" \";CO$(2"
+              },
+              {
+                "match": ";\" \";CO$(2);\" \";I$\n    ;\"**\";N$: VTAB 5: HT",
+                "replacement": ";\" \";CO$(2);\" \";I$;\"**\";N$: VTAB 5: HT"
+              },
+              {
+                "match": "TAB 5: HTAB 1: FOR\n    I = 1 TO 20: PRINT \"",
+                "replacement": "TAB 5: HTAB 1: FOR I = 1 TO 20: PRINT \""
+              },
+              {
+                "match": " PRINT \"==\";: NEXT\n    I",
+                "replacement": " PRINT \"==\";: NEXT I"
+              },
+              {
+                "match": "TAB 1: PRINT \"1) ㅁ\n    ㅗ든 이름 열거 \": VTAB 12:",
+                "replacement": "TAB 1: PRINT \"1) 모든 이름 열거 \": VTAB 12:"
+              },
+              {
+                "match": " 이름 열거 \": VTAB 12:\n    HTAB 1: PRINT \"3) 특정",
+                "replacement": " 이름 열거 \": VTAB 12: HTAB 1: PRINT \"3) 특정"
+              },
+              {
+                "match": " 1: PRINT \"3) 특정 이\n    름 열거 \": VTAB 16: HTA",
+                "replacement": " 1: PRINT \"3) 특정 이름 열거 \": VTAB 16: HTA"
+              },
+              {
+                "match": "\": VTAB 16: HTAB 1\n    : FOR I = 1 TO 20: P",
+                "replacement": "\": VTAB 16: HTAB 1: FOR I = 1 TO 20: P"
+              },
+              {
+                "match": "1 TO 20: PRINT \"==\n    \";: NEXT I",
+                "replacement": "1 TO 20: PRINT \"==\";: NEXT I"
+              },
+              {
+                "match": ": VTAB 18: HTAB 1:\n    PRINT \"어느 것을 원하시",
+                "replacement": ": VTAB 18: HTAB 1: PRINT \"어느 것을 원하시"
+              },
+              {
+                "match": ": PRINT \"어느 것을 원하시\n    ㅂ니까 ?\";: GET Y$",
+                "replacement": ": PRINT \"어느 것을 원하십니까 ?\";: GET Y$"
+              }
+            ]
+          },
+          {
+            "region": "p250r01",
+            "sha256": "7875ab7ddb59722a315c59003d48f4d77f8cf3d0aba9f7a32d9c43e6847e4f90",
+            "transcript": [
+              "A$;I$;\"**\";N$;\" 모두 열거 \"",
+              "    ;I$;\"**\"N$: POKE 34,2: HOME",
+              "    : PRINT F$: PRINT OP$",
+              "4150 FOR I = 1 TO LF: PRINT RE$;",
+              "    I: INPUT N1$",
+              "4170 IF LEFT$ (N1$,1) = \" \" THEN",
+              "    4210",
+              "4175 CT = CT + 1",
+              "4180 INPUT N2$: INPUT PH$: PRINT",
+              "    I$;CT;N$;\"  \";K$;N1$;N2$;A$;",
+              "    TAB( 15);PH$;A$:DP$(CT) = P",
+              "    H$: IF CT = 9 THEN GOSUB 43",
+              "    00",
+              "4210 NEXT I: PRINT CL$: PRINT : PRINT",
+              "    : PRINT : VTAB (23): PRINT ;",
+              "    A$;\"<\"I$;\"E\";N$;\">XITE   <\";",
+              "    I$;\"N\";N$;\">UMBER \";",
+              "4220 GET Y$: IF Y$ = M$ THEN 422",
+              "    0",
+              "4225 GOSUB 5030",
+              "4230 GOTO 4220",
+              "4300 REM * 일시정지 *",
+              "4310 PRINT CL$: PRINT : PRINT : PRINT",
+              "    A$;\"<\"I$;\"E\";N$;\">XITE   <\";",
+              "    I$;\"N\";N$;\">UMBER  <\";I$;\"CR",
+              "    \";N$;\">RETURN\";: GET Y$: GOTO",
+              "    5000",
+              "4500 REM * 특정 인 열거 *",
+              "4510 HOME : PRINT F$: VTAB 9: HTAB",
+              "    1: PRINT \"",
+              "1) 성      3) 이름",
+              "ㅁ        5) 성 과 이름 \": VTAB",
+              "    14: HTAB 1: FOR I = 1 TO 20:",
+              "    PRINT \"==\";: NEXT I: VTAB 1",
+              "    6: HTAB 1: PRINT \"어느 것으",
+              "    ㄹ알고 계십니까 ?\";",
+              "4530 GET Y$",
+              "4540 IF Y$ = \"1\" THEN 4600",
+              "4550 IF Y$ = \"3\" THEN 4700",
+              "4560 IF Y$ = \"5\" THEN 4800",
+              "4570 PRINT G$;: GOTO 4530",
+              "4600 REM * 성 *",
+              "4610 VTAB 4: PRINT F$: VTAB 4: HTAB",
+              "    3: PRINT CO$: GOSUB 7000:CT =",
+              "    0: VTAB 13: HTAB 3: PRINT WT",
+              "    $: PRINT : PRINT : PRINT OP$",
+              "    : FOR I = 1 TO LF: PRINT RE$",
+              "    ;I: INPUT N1$",
+              "4630 IF N1$ < > A1$ THEN 4650",
+              "4635 CT = CT + 1",
+              "4640 INPUT N2$: INPUT PH$: INPUT",
+              "    AD$:NA$ = N1$ + N2$: PRINT I",
+              "    $;CT;N$;\" \";K$;NA$;A$; TAB(",
+              "    15);PH$: PRINT TAB( 3);K$;A",
+              "    D$;A$:DP$(CT) = PH$: IF CT =",
+              "    3 THEN GOSUB 4300",
+              "4650 NEXT I: PRINT CL$: PRINT : PRINT",
+              "    A$;\"<\"I$;\"E\";N$;\">XITE   <\";",
+              "    I$;\"N\";N$;\">UMBER \";",
+              "4660 GET Y$: IF Y$ = M$ THEN GOTO",
+              "    4660",
+              "4665 GOSUB 5030",
+              "4670 GOTO 4660",
+              "4700 REM * 이름 *",
+              "4710 VTAB 4: PRINT F$: VTAB 4: HTAB",
+              "    3: PRINT CO$: GOSUB 7200:CT =",
+              "    0: VTAB 13: HTAB 3: PRINT WT",
+              "    $: PRINT OP$: FOR I = 1 TO L",
+              "    F: PRINT RE$;I: INPUT N1$: INPUT",
+              "    N2$",
+              "4740 IF N2$ < > A2$ THEN 4770",
+              "4750 CT = CT + 1"
+            ],
+            "joins": [
+              {
+                "match": ";\"**\";N$;\" 모두 열거 \"\n    ;I$;\"**\"N$: POKE 34,",
+                "replacement": ";\"**\";N$;\" 모두 열거 \";I$;\"**\"N$: POKE 34,"
+              },
+              {
+                "match": "$: POKE 34,2: HOME\n    : PRINT F$: PRINT OP",
+                "replacement": "$: POKE 34,2: HOME: PRINT F$: PRINT OP"
+              },
+              {
+                "match": " TO LF: PRINT RE$;\n    I: INPUT N1$",
+                "replacement": " TO LF: PRINT RE$;I: INPUT N1$"
+              },
+              {
+                "match": "(N1$,1) = \" \" THEN\n    4210",
+                "replacement": "(N1$,1) = \" \" THEN 4210"
+              },
+              {
+                "match": ": INPUT PH$: PRINT\n    I$;CT;N$;\"  \";K$;N1$",
+                "replacement": ": INPUT PH$: PRINT I$;CT;N$;\"  \";K$;N1$"
+              },
+              {
+                "match": "  \";K$;N1$;N2$;A$;\n    TAB( 15);PH$;A$:DP$(",
+                "replacement": "  \";K$;N1$;N2$;A$;TAB( 15);PH$;A$:DP$("
+              },
+              {
+                "match": "PH$;A$:DP$(CT) = P\n    H$: IF CT = 9 THEN G",
+                "replacement": "PH$;A$:DP$(CT) = PH$: IF CT = 9 THEN G"
+              },
+              {
+                "match": " = 9 THEN GOSUB 43\n    00",
+                "replacement": " = 9 THEN GOSUB 4300"
+              },
+              {
+                "match": "CL$: PRINT : PRINT\n    : PRINT : VTAB (23):",
+                "replacement": "CL$: PRINT : PRINT : PRINT : VTAB (23):"
+              },
+              {
+                "match": "VTAB (23): PRINT ;\n    A$;\"<\"I$;\"E\";N$;\">XI",
+                "replacement": "VTAB (23): PRINT ;A$;\"<\"I$;\"E\";N$;\">XI"
+              },
+              {
+                "match": "E\";N$;\">XITE   <\";\n    I$;\"N\";N$;\">UMBER \";",
+                "replacement": "E\";N$;\">XITE   <\";I$;\"N\";N$;\">UMBER \";",
+                "occurrences": 2
+              },
+              {
+                "match": "F Y$ = M$ THEN 422\n    0",
+                "replacement": "F Y$ = M$ THEN 4220"
+              },
+              {
+                "match": "NT : PRINT : PRINT\n    A$;\"<\"I$;\"E\";N$;\">XI",
+                "replacement": "NT : PRINT : PRINT A$;\"<\"I$;\"E\";N$;\">XI"
+              },
+              {
+                "match": "E\";N$;\">XITE   <\";\n    I$;\"N\";N$;\">UMBER  <",
+                "replacement": "E\";N$;\">XITE   <\";I$;\"N\";N$;\">UMBER  <"
+              },
+              {
+                "match": "\">UMBER  <\";I$;\"CR\n    \";N$;\">RETURN\";: GET",
+                "replacement": "\">UMBER  <\";I$;\"CR\";N$;\">RETURN\";: GET"
+              },
+              {
+                "match": "RN\";: GET Y$: GOTO\n    5000",
+                "replacement": "RN\";: GET Y$: GOTO 5000"
+              },
+              {
+                "match": "T F$: VTAB 9: HTAB\n    1: PRINT \"",
+                "replacement": "T F$: VTAB 9: HTAB 1: PRINT \""
+              },
+              {
+                "match": " 5) 성 과 이름 \": VTAB\n    14: HTAB 1: FOR I = ",
+                "replacement": " 5) 성 과 이름 \": VTAB 14: HTAB 1: FOR I = "
+              },
+              {
+                "match": ": FOR I = 1 TO 20:\n    PRINT \"==\";: NEXT I:",
+                "replacement": ": FOR I = 1 TO 20: PRINT \"==\";: NEXT I:"
+              },
+              {
+                "match": "\";: NEXT I: VTAB 1\n    6: HTAB 1: PRINT \"어느",
+                "replacement": "\";: NEXT I: VTAB 16: HTAB 1: PRINT \"어느"
+              },
+              {
+                "match": "AB 1: PRINT \"어느 것으\n    ㄹ알고 계십니까 ?\";",
+                "replacement": "AB 1: PRINT \"어느 것을알고 계십니까 ?\";"
+              },
+              {
+                "match": "T F$: VTAB 4: HTAB\n    3: PRINT CO$: GOSUB ",
+                "replacement": "T F$: VTAB 4: HTAB 3: PRINT CO$: GOSUB ",
+                "occurrences": 2
+              },
+              {
+                "match": "$: GOSUB 7000:CT =\n    0: VTAB 13: HTAB 3: ",
+                "replacement": "$: GOSUB 7000:CT = 0: VTAB 13: HTAB 3: "
+              },
+              {
+                "match": ": HTAB 3: PRINT WT\n    $: PRINT : PRINT : P",
+                "replacement": ": HTAB 3: PRINT WT$: PRINT : PRINT : P"
+              },
+              {
+                "match": " PRINT : PRINT OP$\n    : FOR I = 1 TO LF: P",
+                "replacement": " PRINT : PRINT OP$: FOR I = 1 TO LF: P"
+              },
+              {
+                "match": "1 TO LF: PRINT RE$\n    ;I: INPUT N1$",
+                "replacement": "1 TO LF: PRINT RE$;I: INPUT N1$"
+              },
+              {
+                "match": ": INPUT PH$: INPUT\n    AD$:NA$ = N1$ + N2$:",
+                "replacement": ": INPUT PH$: INPUT AD$:NA$ = N1$ + N2$:"
+              },
+              {
+                "match": "N1$ + N2$: PRINT I\n    $;CT;N$;\" \";K$;NA$;A",
+                "replacement": "N1$ + N2$: PRINT I$;CT;N$;\" \";K$;NA$;A"
+              },
+              {
+                "match": " \";K$;NA$;A$; TAB(\n    15);PH$: PRINT TAB( ",
+                "replacement": " \";K$;NA$;A$; TAB( 15);PH$: PRINT TAB( "
+              },
+              {
+                "match": "PRINT TAB( 3);K$;A\n    D$;A$:DP$(CT) = PH$:",
+                "replacement": "PRINT TAB( 3);K$;AD$;A$:DP$(CT) = PH$:"
+              },
+              {
+                "match": "CT) = PH$: IF CT =\n    3 THEN GOSUB 4300",
+                "replacement": "CT) = PH$: IF CT = 3 THEN GOSUB 4300"
+              },
+              {
+                "match": "CL$: PRINT : PRINT\n    A$;\"<\"I$;\"E\";N$;\">XI",
+                "replacement": "CL$: PRINT : PRINT A$;\"<\"I$;\"E\";N$;\">XI"
+              },
+              {
+                "match": " Y$ = M$ THEN GOTO\n    4660",
+                "replacement": " Y$ = M$ THEN GOTO 4660"
+              },
+              {
+                "match": "$: GOSUB 7200:CT =\n    0: VTAB 13: HTAB 3: ",
+                "replacement": "$: GOSUB 7200:CT = 0: VTAB 13: HTAB 3: "
+              },
+              {
+                "match": ": HTAB 3: PRINT WT\n    $: PRINT OP$: FOR I ",
+                "replacement": ": HTAB 3: PRINT WT$: PRINT OP$: FOR I "
+              },
+              {
+                "match": "P$: FOR I = 1 TO L\n    F: PRINT RE$;I: INPU",
+                "replacement": "P$: FOR I = 1 TO LF: PRINT RE$;I: INPU"
+              },
+              {
+                "match": ": INPUT N1$: INPUT\n    N2$",
+                "replacement": ": INPUT N1$: INPUT N2$"
               }
             ]
           }
@@ -3347,6 +3791,10 @@
           {
             "match": "PRINT RE$\n;\"0\": INPUT LF$",
             "replacement": "PRINT RE$;\"0\": INPUT LF$"
+          },
+          {
+            "match": "HTAB 14: PRINT\nA$;I$",
+            "replacement": "HTAB 14: PRINT A$;I$"
           }
         ]
       }

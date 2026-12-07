@@ -4986,3 +4986,16 @@ checks its cross-column join against the exact text after panel-local
 joins. The catalog also records Korean glyphs split within syllables,
 including 잠까 / ㄴ만 in line 1015 and 언 / ㅡ in line 2040. The export
 reads 잠깐만 and 어느. The next statement to transcribe is line 2530.
+
+The September 1984 article 0040 Listing 2 transcription now reaches line
+4750 on printed page 250. Line 2570's branch destination breaks after
+259 and continues with a solitary zero. Its export reads THEN 2590.
+Line 4110 joins across the page turn, with PRINT at the foot of page 249
+and its first operand A$ at the top of page 250.
+
+The partial export has 98 numbered statements and 102 text rows. Two
+breaks each in lines 3210 and 4510 remain Uncertain. In both, a quoted
+display field runs across rows with irregular alignment. The spacing of
+the centered Korean message on page 249 and the menu on page 250 is
+unresolved. The archive retains their panel images and row transcripts.
+The next statement is 4760, which spans both columns on page 250.
