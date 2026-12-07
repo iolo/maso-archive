@@ -5135,3 +5135,21 @@ keywords and printed expressions. Counts of repeated decorative signs
 and padding within prompts are approximate. The programs have not been
 run on an SPC-1000 or compared to an independent binary. 리스트 3,
 starting in the right column of page 244, remains open.
+
+### September 1984, 한글 베이직 프로그램, 리스트 3, pages 244–246
+
+All seven panels of the Z80 listing are available as assembly source
+and as an addressed listing with the printed machine bytes. Each export
+has 372 lines, including the ORG directive, 362 addressed rows, and
+nine standalone semicolon comment lines. All six column or page
+transitions are Keep. The byte lengths advance continuously from DE00
+through E047 (584 bytes). In particular, the final row on page 245 is
+INC HL at DF63, followed on page 246 by LD (HL),0A4H at DF64. At E013
+the enlarged scan reads JP Z,$6487, consistent with the printed CA8764.
+The source retains the published numeric labels and relative branch
+notation. Assembly and execution remain unverified.
+
+This finishes the figure-based source listing pass for article 0034.
+The three grids on pages 239–240 give command tokens, function tokens,
+and error messages as reference tables. They remain available in the
+archived figures.
