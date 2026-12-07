@@ -8762,3 +8762,15 @@ Uncertain. The continuing expressions have separate printed ordinals,
 but resume at the left margin inside an operand. Keep the other 307
 numbered boundaries and all seven breaks in the short entry excerpt.
 All 197 March reader entries matched after regeneration.
+
+March 1995 article 0016 and catalog export reconciliation. Verified all
+199 numbered rows against the listing download. Reviewed the remaining
+boundaries in four companion excerpts. On page 239 two short field
+comments follow long statements and their breaks remain Uncertain.
+
+The March 1995 catalog export boundary review is finished for 197
+entries. Matched every download to its reader text and every March
+reader entry to the collection projection. Of these, 37 exports have
+one logical row, 20 have whole-listing range decisions, and exact text
+matches cover every remaining newline in the other 140. The regenerated
+March reader reproduced the preceding build.

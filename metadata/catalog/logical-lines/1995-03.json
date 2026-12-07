@@ -105,7 +105,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
-          "rows": 199
+          "rows": 199,
+          "boundary_review": "Keep all 198 boundaries between the 199 consecutively numbered rows, including standalone comments and numbered blank separators."
         },
         "boundaries": [
           {
@@ -120,14 +121,48 @@
           "com-entry-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "NewCOMHead3[0] = 0xE9; /* JMP */\nNewCOMHead3[1] = (oldfsize -3)%256;\nNewCOMHead3[2] = (oldfsize -3)/256;\n/* write to file */\nfseek(fin,0L,SEEK_SET);\nfwrite(NewCOMHead3,3,1,fin);",
+            "reason": "The three assignments, standalone comment and two complete calls each occupy a separate row."
+          }
+        ]
       },
       "exe-entry-code": {
         "blocks": [
           "exe-entry-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "unsigned int wEXEHead[14];\n    .\n    .\n    .\n/* 실행 파일의 크기 저장*/\n*(wEXEHead+1) = newfsize %512;\n*(wEXEHead+2) = (newfsize +511)/512;\n\n/* 새 진입 주소 만들기 */\n*(wEXEHead+10)=(oldfsize - *(wEXEHead+4)*16)%0xFFFF;",
+            "reason": "The declaration, omission marks, comments and complete statements occupy separate rows."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "*(wEXEHead+10)=(oldfsize - *(wEXEHead+4)*16)%0xFFFF;\n/*IP*/",
+            "reason": "On page 239 the short field comment follows a long statement at the left margin. It could be a displaced trailing comment or a separate source row."
+          },
+          {
+            "decision": "Keep",
+            "match": "/*IP*/\n*(wEXEHead+11)=((oldfsize - *(wEXEHead+4)*16)/0xFFFF)<12;",
+            "reason": "The declaration, omission marks, comments and complete statements occupy separate rows."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "*(wEXEHead+11)=((oldfsize - *(wEXEHead+4)*16)/0xFFFF)<12;\n/*CS*/",
+            "reason": "On page 239 the short field comment follows a long statement at the left margin. It could be a displaced trailing comment or a separate source row."
+          },
+          {
+            "decision": "Keep",
+            "match": "/*CS*/\n\n/* 새 헤더를 쓴다 */\nfseek(fin,0L,SEEK_SET);\nfwrite(wEXEHead,14,2,fin);(fwrite(wEXEHead,14,2,fin);)",
+            "reason": "The declaration, omission marks, comments and complete statements occupy separate rows."
+          }
+        ]
       },
       "stack-code": {
         "blocks": [
@@ -140,6 +175,16 @@
             "decision": "Keep",
             "match": "BEGIN: MOV AX,CS ; 스택 조정 (COM형의 경우는\n       MOV SS,AX ; 필요 없는 코드)\n       MOV SP,0FFFEh",
             "reason": "The comment continues beside the next MOV instruction. Each of the three instructions occupies its own row."
+          },
+          {
+            "decision": "Keep",
+            "match": "    .\n    .\n    .\nBEGIN: MOV AX,CS ; 스택 조정 (COM형의 경우는",
+            "reason": "Each omission mark has its own row before and after the instruction group."
+          },
+          {
+            "decision": "Keep",
+            "match": "       MOV SP,0FFFEh\n    .\n    .\n    .",
+            "reason": "Each omission mark has its own row before and after the instruction group."
           }
         ]
       },
@@ -159,6 +204,21 @@
             "decision": "Keep",
             "match": "MAIN: POP BX ; 스택에서 'DATA'의 주소를 꺼내\n    .        ; BX 레지스터에 둔다",
             "reason": "The indented omission dot carries the continuation of the POP comment. The repeated dot rows establish the excerpt layout."
+          },
+          {
+            "decision": "Keep",
+            "match": "    .\n    .\n    .\n    CALL MAIN ; 스택에 리턴 번지를 넣는다",
+            "reason": "The omission marks, blank separators and labeled rows distinguish the successive fragments."
+          },
+          {
+            "decision": "Keep",
+            "match": "VAR1 db ?\n    .\n    .\n    .\n\nMAIN: POP BX ; 스택에서 'DATA'의 주소를 꺼내",
+            "reason": "The omission marks, blank separators and labeled rows distinguish the successive fragments."
+          },
+          {
+            "decision": "Keep",
+            "match": "    .        ; BX 레지스터에 둔다\n    .\n    .\n\n    MOV AX, CS:[BX+offset VAR1 - DATA] ; 변수 사용 시\n    .\n    .",
+            "reason": "The omission marks, blank separators and labeled rows distinguish the successive fragments."
           }
         ]
       }
