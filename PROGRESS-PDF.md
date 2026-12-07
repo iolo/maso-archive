@@ -9999,3 +9999,9 @@ boundaries across four assembly listings. The monitor's standalone
 SKIP row falls between completed word directives and symbol definitions.
 The function-key listing gives each keyword its own delimited DEFM
 string. The April reader export matched the preceding build.
+
+May 1985 articles 0023 and 0034. Reviewed 23 C, terminal and assembler
+editor examples. The inserted NOP has its own numbered row in the
+editor display. The C comparisons distinguish a loop with a separately
+indented increment from the single-row pointer-copy loop. The May
+reader export matched its preceding build.

@@ -464,7 +464,8 @@
         "item_rows": [
           1,
           2
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The first row is a bare shell prompt. The next prompt introduces a complete TYPE command and filename."
       },
       "cc": {
         "items": [
@@ -567,7 +568,8 @@
         "item_rows": [
           1,
           2
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The first row is a bare shell prompt. The next prompt introduces a complete TYPE command and filename."
       },
       "cpm": {
         "items": [
@@ -577,7 +579,8 @@
         "item_rows": [
           3,
           15
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The message declaration and the putfmt call supply the two displayed messages. The format begins and ends with newline escapes."
       },
       "cpm-session": {
         "items": [
@@ -587,7 +590,8 @@
         "item_rows": [
           16,
           20
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The message declaration and the putfmt call supply the two displayed messages. The format begins and ends with newline escapes."
       },
       "file-io": {
         "items": [
@@ -679,7 +683,8 @@
         "item_rows": [
           1,
           14
-        ]
+        ],
+        "boundary_review": "Keep all breaks. Two defines precede the function. The if and else each introduce an indented assignment before the return."
       },
       "annotated-output": {
         "items": [
@@ -699,7 +704,8 @@
         "item_rows": [
           1,
           2
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The first row is a bare shell prompt. The next prompt introduces a complete TYPE command and filename."
       },
       "anlink": {
         "items": [
@@ -709,7 +715,8 @@
         "item_rows": [
           3,
           12
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The two initialized operands and the call to addint lead to one formatted equation on its own output row."
       },
       "type-addint": {
         "items": [
@@ -739,7 +746,8 @@
         "item_rows": [
           26,
           29
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The two initialized operands and the call to addint lead to one formatted equation on its own output row."
       },
       "type-z80": {
         "items": [
@@ -799,7 +807,8 @@
         "item_rows": [
           1,
           11
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The loop condition precedes its indented increment. The return statement follows on a separate row outside the loop."
       },
       "count-second": {
         "items": [
@@ -809,7 +818,8 @@
         "item_rows": [
           12,
           20
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The loop condition precedes its indented increment. The return statement follows on a separate row outside the loop."
       },
       "div-first": {
         "items": [
@@ -819,7 +829,8 @@
         "item_rows": [
           21,
           28
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The function heading, parameter declaration, division assignment and return each occupy separate rows within the displayed function structure."
       },
       "div-second": {
         "items": [
@@ -829,7 +840,8 @@
         "item_rows": [
           29,
           35
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The function heading, parameter declaration, division assignment and return each occupy separate rows within the displayed function structure."
       },
       "strcpy-first": {
         "items": [
@@ -839,7 +851,8 @@
         "item_rows": [
           36,
           46
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The function heading precedes its parameter declaration. The indexed loop has a separate increment, while the pointer loop fits on a single row."
       },
       "strcpy-second": {
         "items": [
@@ -849,7 +862,8 @@
         "item_rows": [
           47,
           51
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The function heading precedes its parameter declaration. The indexed loop has a separate increment, while the pointer loop fits on a single row."
       },
       "type-prime": {
         "items": [
@@ -859,7 +873,8 @@
         "item_rows": [
           1,
           2
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The first row is a bare shell prompt. The next prompt introduces a complete TYPE command and filename."
       },
       "prime": {
         "items": [
@@ -927,7 +942,8 @@
           10,
           11
         ],
-        "format": "c"
+        "format": "c",
+        "boundary_review": "Keep all breaks. A complete control header introduces its own indented statement on the following row."
       },
       "open-file": {
         "block": "x159b1-0",
@@ -935,7 +951,8 @@
           17,
           18
         ],
-        "format": "c"
+        "format": "c",
+        "boundary_review": "Keep all breaks. A complete control header introduces its own indented statement on the following row."
       },
       "seek-read": {
         "block": "x159b1-0",
@@ -943,7 +960,8 @@
           28,
           30
         ],
-        "format": "c"
+        "format": "c",
+        "boundary_review": "Keep all breaks. A complete control header introduces its own indented statement on the following row."
       },
       "putfmt-example": {
         "block": "x160b0-0",
@@ -959,7 +977,8 @@
           19,
           20
         ],
-        "format": "c"
+        "format": "c",
+        "boundary_review": "Keep all breaks. A complete control header introduces its own indented statement on the following row."
       },
       "putch-loop": {
         "block": "x160b0-0",
@@ -1758,7 +1777,8 @@
         "item_rows": [
           1,
           3
-        ]
+        ],
+        "boundary_review": "Keep all breaks. INS10 and LIST each start at their own (004) prompt."
       },
       "edited-a-listing": {
         "items": [
@@ -1768,7 +1788,8 @@
         "item_rows": [
           4,
           17
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The editor numbers each instruction from (000) through (013), including the inserted NOP at (010)."
       },
       "del": {
         "items": [
@@ -1876,7 +1897,8 @@
         "item_rows": [
           1,
           5
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The CHN command prompts separately for the start, end and change quantity."
       },
       "chn-b-listing": {
         "items": [
@@ -1886,7 +1908,8 @@
         "item_rows": [
           6,
           13
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The relocated listing numbers its eight instructions from (000) through (007)."
       },
       "print-program": {
         "items": [
