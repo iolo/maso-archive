@@ -7822,3 +7822,10 @@ operator. Line 20020 includes a blank inside the displayed prompt. In
 Microtext line 2220 the PDF and donated scan retain their respective
 readings of the quoted field. Regeneration reproduced all 131 entries in
 the current JPEG reader projection.
+
+March 1984 article 0007, golf program. Holes 1, 3, 4, 5 and 6 have
+intact announcement strings with three spaces between the hole number
+and PAR. In both the PDF and donated scan exports, use this repeated
+format to join the announcements for holes 2, 7, 8 and 9. The exact
+replacements are recorded separately in both witness catalogs. The
+reader comparison verified the four intended edits in each export.

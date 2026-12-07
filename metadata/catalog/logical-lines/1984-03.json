@@ -1510,6 +1510,32 @@
             "match": "1200 GET A$: IF A$ = \"Y\" THEN FOR A = 1 TO NP:S(A) = 0: NEXT A\n    : GOTO 710",
             "replacement": "1200 GET A$: IF A$ = \"Y\" THEN FOR A = 1 TO NP:S(A) = 0: NEXT A: GOTO 710"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "HOLE #2\n    PAR 2\"",
+            "replacement": "HOLE #2   PAR 2\"",
+            "reason": "All five intact hole announcements place three spaces before PAR. Apply the same spacing to the wrapped announcement."
+          },
+          {
+            "decision": "Join",
+            "match": "HOLE #7\n    PAR 3\"",
+            "replacement": "HOLE #7   PAR 3\"",
+            "reason": "All five intact hole announcements place three spaces before PAR. Apply the same spacing to the wrapped announcement."
+          },
+          {
+            "decision": "Join",
+            "match": "HOLE #8\n    PAR 3\"",
+            "replacement": "HOLE #8   PAR 3\"",
+            "reason": "All five intact hole announcements place three spaces before PAR. Apply the same spacing to the wrapped announcement."
+          },
+          {
+            "decision": "Join",
+            "match": "HOLE #9\n    PAR 4\"",
+            "replacement": "HOLE #9   PAR 4\"",
+            "reason": "All five intact hole announcements place three spaces before PAR. Apply the same spacing to the wrapped announcement."
+          }
         ]
       }
     },
