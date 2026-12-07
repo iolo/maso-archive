@@ -7152,3 +7152,9 @@ separate rows in the binary multiplication example. The decimal
 parser trace compares two sets of flags beside the same instructions.
 The character-definition examples each supply their own operands.
 All 20 July reader outputs matched after regeneration.
+
+July 1987 articles 0003, 0005 and 0012, six interpreter, symbol,
+dump and usage examples. Keep 200 boundaries. Each of the eighteen
+symbol rows contains two address/name pairs. The dump advances by
+eight bytes from DB00 through DC38, covering the requested range
+through DC3F. All 20 July reader outputs matched after regeneration.

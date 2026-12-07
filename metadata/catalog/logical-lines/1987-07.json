@@ -227,7 +227,14 @@
           2,
           4
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "    INC HL\n    INC HL\n    PUSH HL",
+            "reason": "Two successive INC HL instructions advance the pointer twice before PUSH HL saves it."
+          }
+        ]
       }
     },
     "0005": {
@@ -267,13 +274,27 @@
         "items": [
           "l1a"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": ";BASIC_INTERPRETER BLOCK 6-1 (LIST-rt.)\n;REC/JCYMBT 87.06.02:06.02\n;======================================\n;\n522E CD 89 FF  CALL FF89H       ;Call hook-list\n5231 C1        POP BC\n5232 CD 79 42  CALL 4279H\n5235 C5        PUSH BC\n5236 21 FF FF  LD HL,FFFFH      ;direct line #.\n5239 22 1C F4  LD (F41CH),HL    ;set.\n523C E1        POP HL           ;peek BC.\n523D D1        POP DE\n523E 4E        LD C,(HL)\n523F 23        INC HL\n5240 46        LD B,(HL)\n5241 23        INC HL           ;BC<=(HL,HL+1)\n5242 78        LD A,B\n5243 B1        OR C             ;BC=0 ?\n5244 CA 1F 41  JP Z,411FH       ;so,command-pro.\n5247 CD 4A 01  CALL 014AH\n524A CC BA 00  CALL Z,00BAH     ;call stop-pro.\n524D C5        PUSH BC\n524E 4E        LD C,(HL)\n524F 23        INC HL\n5250 46        LD B,(HL)\n5251 23        INC HL           ;BC<=(line #)\n5252 C5        PUSH BC\n5253 E3        EX (SP),HL\n5254 EB        EX DE,HL\n5255 E7        RST 20H\n5256 C1        POP BC\n5257 DA 1E 41  JP C,411EH       ;command-pro.\n525A E3        EX (SP),HL\n525B E5        PUSH HL\n525C C5        PUSH BC\n525D EB        EX DE,HL\n525E 22 B5 F6  LD (F6B5H),HL\n5261 CD 12 34  CALL 3412H       ;print string\n5264 E1        POP HL\n5265 7E        LD A,(HL)\n5266 FE 09     CP 09H           ;tab code\n5268 28 03     JR Z,$-526D\n526A 3E 20     LD A,20H         ;blank\n526C DF        RST 18H          ;out.\n526D CD 84 52  CALL 5284H\n5270 21 5E F5  LD HL,F55EH\n5273 CD 7B 52  CALL 527BH\n5276 CD 28 73  CALL 7328H\n5279 18 BB     JR $-5236\n527B 7E        LD A,(HL)\n527C B7        OR A\n527D C8        RET Z\n527E CD 67 73  CALL 7367H\n5281 23        INC HL\n5282 18 F7     JR $-527B\n;\n;BASIC_INTERPRETER BLOCK 6-1 end.\n;\"LIST\" routine for \"REAL WARFARE MSX\"\n;(C) 1987 by Jeong,Chanyong",
+            "reason": "Each LIST routine instruction begins with an address. Semicolon rows delimit the commentary."
+          }
+        ]
       },
       "l2a": {
         "items": [
           "l2a"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": ";BASIC_INTERPRETER BLOCK 6-2\n;REC/JCYMBT 87.06.03:06.03\n;===========================\n;\n;Print string subroutine\n; HL<=string address.\n;\n527B 7E        LD A,(HL)        ;peek string\n527C B7        OR A             ;zero ?\n527D C8        RET Z            ;so,return\n527E CD 67 73  CALL 7367H\n5281 23        INC HL           ;next\n5282 18 F7     JR $-527B        ;repeat roop\n;\n;Move line_buffer subroutine\n;\n5284 01 5E F5  LD BC,F55EH      ;buffer\n5287 16 FF     LD D,FFH         ;buffer-size\n5289 AF        XOR A\n528A 32 64 F6  LD (F664H),A\n528D 18 04     JR $-5293\n528F 03        INC BC\n5290 23        INC HL\n5291 15        DEC D\n5292 C8        RET Z\n5293 7E        LD A,(HL)        ;peek\n5294 B7        OR A             ;check end\n5295 02        LD (BC),A        ;move\n5296 C8        RET Z\n5297 FE 0B     CP 0BH\n5299 38 25     JR C,$-52C0\n529B FE 20     CP 20H           ;blank ?\n;\n;Next column (init. cursor_position)\n;\n7328 CD E9 FE  CALL FEE9H\n732B 3E 0D     LD A,0DH         ;cr.\n732D DF        RST 18H\n732E 3E 0A     LD A,0AH         ;lf.\n7330 DF        RST 18H\n7331 CD 4A 01  CALL 014AH       ;I/O ?\n7334 28 02     JR Z,$-7338\n7336 AF        XOR A\n7337 C9        RET\n;\n7338 3A 16 F4  LD A,(F416H)\n733B B7        OR A             ;PRTFLG=0 ?\n733C 28 05     JR Z,$-7343      ;so,skip\n733E AF        XOR A\n733F 32 15 F4  LD (F415H),A     ;LPTPOS<=0\n7342 C9        RET\n;\n7343 32 61 F6  LD (F661H),A     ;TTYPOS<=0\n7346 C9        RET\n7347 D7        RST 10H\n7348 E5        PUSH HL\n7349 CD 98 01  CALL 0198H\n734C 28 0C     JR Z,$-735A\n734E CD 9F 00  CALL 009FH\n7351 F5        PUSH AF\n7352 CD 25 66  CALL 6625H\n7355 F1        POP AF\n7356 5F        LD E,A\n7357 CD 21 68  CALL 6821H\n735A 21 D6 3F  LD HL,3FD6H\n735D 22 F8 F7  LD (F7F8H),HL\n7360 3E 03     LD A,03H;\n7362 32 63 F6  LD (F663H),A\n7365 E1        POP HL\n7366 C9        RET\n7367 DF        RST 18H\n7368 FE 0A     CP 0AH;\n736A C0        RET NZ\n736B 3E 0D     LD A,0DH;\n736D DF        RST 18H\n736E CD 31 73  CALL 7331H\n7371 3E 0A     LD A,0AH;\n7373 C9        RET\n;\n;BASIC_INTERPRETER BLOCK 6-2 end.\n;SUBROUT. OF \"LIST\"/\"REAL WARFARE MSX\"\n;(C) 1987 by Jeong,Chanyong",
+            "reason": "Each instruction has its own address. Semicolon-prefixed rows introduce the LIST subroutines and describe their registers."
+          }
+        ]
       },
       "l3a": {
         "items": [
@@ -297,13 +318,27 @@
         "items": [
           "sym"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Symbols:\n0010  $CHRGTR       FF89  H_LIST\n3412  $LINOUT       DBEB’ LISTER\n5284  $SETBUF       DBFF’ LOOPIN\nDC42’ BUFF2         DB9F’ NOSTR\nDB4F’ DIRECT        DB9E’ STREND\nDC3C’ FLAG          DBA4’ SUMOUT\nFF11  H_DIRD        00BA  $ISCNTC\nDC39’ LISEXT        527B  $PRTSTR\nDC16’ LOOP1         DC3D’ BUFF1\nDB38’ NOACT         DB61’ DIRE1\nDB7C’ SLOOP         DB68’ EXIT\nDB71’ SUMINI        DBD4’ HEX1\n7328  $INICUR       F55E  LINBUF\n0018  $OUTDO        DC02’ LOOP\nDB09’ ACT           DB85’ NEXT\nDBD7’ CRLF          DBE5’ PEEKCOD\nDBDE’ EQOUT         DB8C’ STRNXT\nDBCE’ HEX           DBCA’ SUMPRO",
+            "reason": "Each row below the heading contains two complete address and symbol pairs in aligned columns."
+          }
+        ]
       },
       "dump1": {
         "items": [
           "dump1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "-DSDB00.DC3F\nDB00 F3 18 06 23 23 7E B7 28 :B4\nDB08 2F 21 11 FF 11 3D DC 01 :8B\nDB10 05 00 ED B0 21 89 FF 11 :5C\nDB18 42 DC 01 05 00 ED B0 21 :E2\nDB20 11 FF 11 4F DB 36 C3 23 :67\nDB28 73 23 72 21 89 FF 11 EB :AD\nDB30 DB 36 C3 23 73 23 72 C9 :C8\nDB38 21 3D DC 11 11 FF 01 05 :61\nDB40 00 ED B0 21 42 DC 11 89 :76\nDB48 FF 01 05 00 ED B0 C9 C5 :30\nDB50 D5 E5 F5 DD E5 FD E5 AF :02\nDB58 32 3C DC 21 5E F5 D7 30 :C5\nDB60 07 D7 38 FD 2B CD 71 DB :57\nDB68 FD E1 DD E1 F1 E1 D1 C1 :00\nDB70 C9 16 00 06 FF 23 7E 2B :B0\nDB78 FE 27 28 28 CD E5 DB 20 :22\nDB80 04 3C 3D 28 1F FE 22 20 :04\nDB88 16 CD CA DB 23 7E FE 22 :49\nDB90 28 0C FE 20 38 08 CD CA :29\nDB98 DB 10 F1 2B 18 06 2B CD :1D\nDBA0 CA DB 10 D8 7A F5 3A 3C :72\nDBA8 DC B7 CC DE DB F1 F5 E6 :E4\nDBB0 F0 0F 0F 0F 0F CD CE DB :A2\nDBB8 DF F1 E6 0F CD CE DB DF :1A\nDBC0 3A 3C DC B7 20 18 CD D7 :E5\nDBC8 DB C9 82 0F 57 C9 FE 0A :5D\nDBD0 38 02 C6 07 C6 30 C9 3E :04\nDBD8 0D DF 3E 0A DF C9 3E 3E :58\nDBE0 DF 3E 20 DF C9 D5 C5 D7 :56\nDBE8 C1 D1 C9 C8 7E FE 4C C0 :AB\nDBF0 23 F1 C5 D5 E5 F5 DD E5 :4A\nDBF8 FD E5 3E 01 32 3C DC 2A :95\nDC00 76 F6 CD BA 00 4E 23 46 :AA\nDC08 23 79 B0 28 2C C5 4E 23 :D6\nDC10 46 23 C5 CD 84 52 21 5D :4F\nDC18 F5 CD 71 DB E1 CD 12 34 :02\nDC20 3E 20 DF 21 5E F5 CD 7B :F9\nDC28 52 CD 28 73 E1 18 D3 E1 :67\nDC30 23 7E B7 20 E1 C1 E1 18 :13\nDC38 C9 C3 68 DB 00 C3 4F DB :BC",
+            "reason": "The dump command is followed by eight-byte rows addressed from DB00 through DC38, reaching its requested end at DC3F."
+          }
+        ]
       }
     },
     "0006": {
@@ -919,7 +954,14 @@
         "items": [
           "usage"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "PLAY [문자열[/K]]\nPLAY [화일이름/F [/K]]",
+            "reason": "Both syntax variants begin with PLAY. The second selects a filename with /F."
+          }
+        ]
       },
       "cmd2": {
         "items": [
