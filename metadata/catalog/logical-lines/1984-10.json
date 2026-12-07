@@ -8783,6 +8783,79 @@
           }
         ]
       }
+    },
+    "0011": {
+      "u-boat-lines-1000-1500": {
+        "anchor": "ub-control",
+        "format": "bas",
+        "panels": [
+          {
+            "region": "ub-listing-p63-left",
+            "sha256": "e94f90910eeebb673698abf0cc1c7b2ace646b9c9cd0640e3e7b08b96aaeb7a3",
+            "lines": [
+              "1000 TEXT",
+              "1010 CALL -936",
+              "1020 GOSUB 2820",
+              "1030 M = -16336",
+              "1040 S = 0",
+              "1050 J = 3",
+              "1060 GR",
+              "1070 CALL -936",
+              "1080 PRINT \"SHIP:3\";",
+              "1090 PRINT TAB(21)\"SCORE:0\"",
+              "1100 N = 8",
+              "1110 Z = 15",
+              "1120 FOR I = 0 TO 3",
+              "1130 B(I) = 0",
+              "1140 K(I) = 0",
+              "1150 GOSUB 2350",
+              "1160 NEXT I",
+              "1170 FOR I = 0 TO 39",
+              "1180 COLOR= 3 - (I > 7",
+              "1190 HLIN 0,39 AT I",
+              "1200 NEXT I",
+              "1210 GOSUB 2400",
+              "1220 P = SGN ( PDL (0) - 127)",
+              "1230 X = Z",
+              "1240 Z = X + P",
+              "1250 IF Z < 0 OR Z > 29 THEN Z = X",
+              "1260 C = 3",
+              "1270 D = 3",
+              "1280 GOSUB 2620",
+              "1290 X = Z",
+              "1300 C = 15",
+              "1310 D = 5",
+              "1320 GOSUB 2620",
+              {
+                "rows": [
+                  "1330 IF PEEK ( -16287) < 128 THEN 14",
+                  "50"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "1340 FOR C = 0 TO 3",
+              "1350 IF NOT B(C) THEN 1380",
+              "1360 NEXT C",
+              "1370 GOTO 1450",
+              "1380 B(C) = 8",
+              "1390 A(C) = Z + (P > 0) * 10",
+              "1400 N = N - 2",
+              "1410 GOSUB 2400",
+              "1420 COLOR= 0",
+              "1430 PLOT A(C),8",
+              "1440 GOSUB 2760",
+              "1450 I = 0",
+              "1460 IF I = 4 THEN 1220",
+              "1470 X = E(I)",
+              "1480 Y = F(I)",
+              "1490 V = X + G(I)",
+              "1500 E(I) = V"
+            ]
+          }
+        ]
+      }
     }
   },
   "volume": "1984-10"
