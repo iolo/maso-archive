@@ -1066,8 +1066,15 @@ def reader_inventory(data, projection):
                        caption=figure.get('caption') or '', asset=figure.get('asset'), related_exports=sorted(related),
                        enclosed_code_exports=enclosed)
             if reference := references.pop(figure['id'], None):
-                if not set(reference['files']) <= files:
+                if not set(reference.get('files', [])) <= files:
                     raise ValueError(f'Caption references a missing listing: {figure["id"]}')
+                for block_id in reference.get('blocks', []):
+                    page_numbers = {regions[r][page_key] for r in figure['region_ids']}
+                    source_regions = [r for r in blocks[block_id]['regionIds']
+                                      if regions[r][page_key] in page_numbers]
+                    if not source_regions:
+                        raise ValueError(f'Figure and reference block have no common page: {block_id}')
+                    record.setdefault('reference_block_regions', {})[block_id] = source_regions
                 record['listing_reference'] = reference
             if panel := reviewed_panels.pop(figure['id'], None):
                 if panel['region'] not in record['regions']:

@@ -1710,5 +1710,39 @@
         "reason": "Three rows of displayed output numbered across the grid."
       }
     }
+  },
+  "figure_listing_references": {
+    "0007": {
+      "a-p159-list1-image": {
+        "role": "menu",
+        "blocks": [
+          "a-list1"
+        ]
+      },
+      "b-p160-list1-image": {
+        "role": "menu",
+        "blocks": [
+          "b-list1-ending"
+        ]
+      },
+      "b-p161-list1-image": {
+        "role": "menu",
+        "blocks": [
+          "b-list1-ending"
+        ]
+      },
+      "b-p161-list2-image": {
+        "role": "forum directory",
+        "blocks": [
+          "b-list2"
+        ]
+      },
+      "b-p162-list2-image": {
+        "role": "forum directory",
+        "blocks": [
+          "b-list2"
+        ]
+      }
+    }
   }
 }

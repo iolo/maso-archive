@@ -11016,3 +11016,9 @@ figure's role, including execution output, flowcharts, the shape table,
 and the frame for JAMING.C on page 338. The August 1991 CompuServe
 menu and directory have their reviewed text in article 0007. Rebuilt
 the inventory and verified all 16 figure references and 7,756 exports.
+
+August 1991 article 0007, CompuServe Listings 1 and 2, pages 159–162.
+All five menu and forum-directory figures now identify their restored
+article block and both column regions on the same printed page. Verified
+the menu transition from item 6 (Travel Potpourri) to item 7 (Forums)
+and the directory's 101 tab-separated rows with its final empty cell.
