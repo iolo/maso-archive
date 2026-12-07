@@ -8021,3 +8021,11 @@ for sx and sy, with the print breaks on opposite sides of the arrow.
 The buffer argument shows the intact image-to-table access before its
 own split member name. Verified the full July reader export with only
 these six joins applied.
+
+July 1995 article 0035, Visual Basic grid control. Reviewed all 19
+examples, including the existing joins in the getter and setter
+signatures. The paired push and pop routines confirm a separate row
+for each coordinate. The click and keypress handlers repeat the same
+two statements to show and focus the text box. Recorded seven Keep
+decisions, including the omission in the keydown handler. Verified
+the full July reader export byte for byte against the preceding build.

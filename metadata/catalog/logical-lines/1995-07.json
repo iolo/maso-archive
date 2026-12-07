@@ -689,6 +689,13 @@
             "match": "Function get_grid_val(grd As Grid, ByVal Row As Integer,\n  ByVal Col As Integer) As String",
             "replacement": "Function get_grid_val(grd As Grid, ByVal Row As Integer, ByVal Col As Integer) As String"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "  grd.Row = r\n  grd.Col = c",
+            "reason": "The getter restores the saved row and column with separate assignments, as does the setter."
+          }
         ]
       },
       "globals-code": {
@@ -703,7 +710,14 @@
           "click-code"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "    g_text.Visible = True\n    g_text.SetFocus",
+            "reason": "Showing the text box and giving it focus are separate statements, repeated in the keypress handler."
+          }
+        ]
       },
       "grid-gotfocus-code": {
         "blocks": [
@@ -717,7 +731,14 @@
           "keypress-code"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "    g_text.Visible = True\n    g_text.SetFocus",
+            "reason": "The same two statements appear in the click handler."
+          }
+        ]
       },
       "text-focus-code": {
         "blocks": [
@@ -731,7 +752,14 @@
           "keydown-code"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "    Call g_text_gotfocus\n(.....이하 생략.....)\n  End Select",
+            "reason": "The printed omission occupies a row between the focus call and End Select."
+          }
+        ]
       },
       "init-code": {
         "blocks": [
@@ -750,6 +778,13 @@
             "match": "Sub set_grid_val(ByVal gval As String, grd As Grid,\n    ByVal Row As Integer, ByVal Col As Integer)",
             "replacement": "Sub set_grid_val(ByVal gval As String, grd As Grid, ByVal Row As Integer, ByVal Col As Integer)"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "  grd.Row = r\n  grd.Col = c",
+            "reason": "The setter restores the saved coordinates with the same two assignments as the getter."
+          }
         ]
       },
       "pop-code": {
@@ -757,14 +792,28 @@
           "pop-code"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "  grd.Row = gridrow\n  grd.Col = gridcol",
+            "reason": "Each assignment restores one coordinate saved by the push routine."
+          }
+        ]
       },
       "push-code": {
         "blocks": [
           "push-code"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "  gridrow = grd.Row\n  gridcol = grd.Col",
+            "reason": "The routine saves one coordinate per statement. The pop routine reverses the assignments."
+          }
+        ]
       },
       "formload-code": {
         "blocks": [
