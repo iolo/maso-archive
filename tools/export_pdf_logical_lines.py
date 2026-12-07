@@ -39,7 +39,7 @@ def project(data, corrections, group, joins, leading_companion=None, layout_rows
             seen.add(row_id)
             title = layout_rows[row_id]
             raw = data[row['utf8_byte_start']:row['utf8_byte_end_exclusive']].decode()
-            if row['row_kind'] != 'unnumbered' or raw != title + '\n':
+            if (row['row_kind'] != 'unnumbered' and (title or row['row_kind'] != 'visual-blank')) or raw != title + '\n':
                 raise ValueError(f'Layout row differs: {row_id}')
             if title:
                 prior = retained[-1]
@@ -50,14 +50,15 @@ def project(data, corrections, group, joins, leading_companion=None, layout_rows
         if seen != set(layout_rows):
             raise ValueError(f'Missing layout rows: {group}')
         rows = retained
-    if not logical or [r['line_id'] for r in rows] != [p for l in logical for p in l['source_parts']]:
+    parts_key = 'physical_line_ids' if logical and 'physical_line_ids' in logical[0] else 'source_parts'
+    if not logical or [r['line_id'] for r in rows] != [p for l in logical for p in l[parts_key]]:
         raise ValueError(f'Incomplete logical coverage: {group}')
-    if set(joins) != {l['line_id'] for l in logical if len(l['source_parts']) > 1}:
+    if set(joins) != {l['line_id'] for l in logical if len(l[parts_key]) > 1}:
         raise ValueError(f'Missing or obsolete join review: {group}')
     by_id = {r['line_id']: r for r in rows}
     output = []
     for line in logical:
-        ids = line['source_parts']
+        ids = line[parts_key]
         separators = joins.get(line['line_id'], [])
         if len(separators) != len(ids) - 1:
             raise ValueError(f'Unexpected separator count: {line["line_id"]}')

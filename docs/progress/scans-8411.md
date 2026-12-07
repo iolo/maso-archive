@@ -377,3 +377,15 @@ The volunteer reader build now projects 비트 패턴 from the selected native
 article. The recipe records the exact text on both sides of each of the 38
 joins. At a 320-pixel viewport, Chromium Ctrl+C, the rendered code block and
 the download payload all matched the independently generated 41-line BASIC file.
+
+### 기초 테크닉 코너 · November 1984 · six BASIC examples
+
+The three original examples and their three SPC-1000 adaptations now export
+separately. Their 58 numbered statements use the archived physical-row links.
+Six joins reconstruct the split quotations and control statements. The original
+listing 1 drops four columns of continuation indentation at each join. Its
+SPC-1000 counterpart retains the space before the zero in COLOR 0. Listing 2
+omits two rows explicitly indexed as visual blanks. Both quotation attribution
+markers remain in the output. All six reader projection strings matched the
+corresponding BASIC exports. Browser clipboard and runtime checks remain open
+for these examples.

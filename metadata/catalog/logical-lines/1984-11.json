@@ -163,6 +163,64 @@
           }
         ]
       }
+    },
+    "0016": {
+      "code-1": {
+        "format": "bas",
+        "boundaries": {
+          "code-1:n20": [
+            {
+              "decision": "Join",
+              "indent": "    ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "    ",
+              "separator": ""
+            }
+          ],
+          "code-1:n70": [
+            {
+              "decision": "Join",
+              "indent": "    ",
+              "separator": ""
+            }
+          ]
+        }
+      },
+      "code-2": {
+        "format": "bas",
+        "boundaries": {},
+        "layout_rows": {
+          "code-2:r03": "",
+          "code-2:r08": ""
+        }
+      },
+      "code-3": {
+        "format": "bas",
+        "boundaries": {}
+      },
+      "code-1-1": {
+        "format": "bas",
+        "boundaries": {
+          "code-1-1:n20": [
+            "",
+            ""
+          ],
+          "code-1-1:n70": [
+            ""
+          ]
+        }
+      },
+      "code-2-1": {
+        "format": "bas",
+        "boundaries": {}
+      },
+      "code-3-1": {
+        "format": "bas",
+        "boundaries": {}
+      }
     }
   }
 }
