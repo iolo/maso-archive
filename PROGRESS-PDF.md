@@ -7557,3 +7557,10 @@ into message and error clauses. Listings 6 and 7 repeat the same
 seven indexed assignments. The separate explanatory rows in listings
 2, 6 and 8 carry their own comment markers. The regenerated August
 reader matched the prior export byte for byte.
+
+August 1991 article 0018, listings 1, 3 and 9. Keep 326 boundaries.
+Listing 1 repeats the same three-row test for each required file.
+Listing 3 repeats the DBVIEW test and its exit path. Listing 9 marks
+both rows of its explanation of the input fields with comment
+prefixes. The regenerated August reader matched the prior export
+byte for byte.

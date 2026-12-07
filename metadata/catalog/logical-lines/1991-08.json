@@ -1179,7 +1179,14 @@
           "a-p272-list1-code"
         ],
         "format": "prg",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "para fname1, fname2, fname3\n* fname1:fmt file   (ex.patient.fmt)\n* fname2:set file   (ex.patient.set)\n* fname3:origin file (ex.patient.dbf)\nclos all\nset talk off\nprogout=.f.\nif !file(fname1)\n   progout=.t.\nendi\nif !file(fname2)\n   progout=.t.\nendi\nif !file(fname3)\n   progout=.t.\nendi\nip=fopen(fname1)\nif ip<0   && 화일을 열 수 없을 때\n   progout=.t.\nendi\nif progout\n   ?? chr(7)\n   @ 12,20 say \"File not found or can't open...\"\n   read\n   clos all\n   retu\nendi\ndefi wind wd from 10,2 to 14,78\nacti wind wd\nuse &fname2 in 2\nuse &fname3 in 3\nsele 2\nz=recc()\ngo top\ndime r(z),c(z)\ni=1\n=fsee(ip,0)   && 화일 포인터를 맨 처음으로 이동시킴\ndo while !feof(ip)\n   pre_fp=fsee(ip,0,1)\n   rcp=fget(ip)\n   post_fp=fsee(ip,0,1)\n   if ' GET '$rcp\n      pp=at('@',rcp)+2\n      r(i)=subs(rcp,pp,2)\n      c(i)=subs(rcp,pp+3,2)\n      @ 0,0 say padc(rcp+':  r(i)='+r(i)+', c(i)='+c(i),wcol(),' ')\n      sele 3\n      @ 1,0 say spac(wcol())\n      @ 1,2 say 'field name: '+fiel(i)\n      @ 1,28 say 'field type: '+type(fiel(i))\n      @ 1,65 say 'Len: '+ltri(str(fsiz(fiel(i))))\n      sele 2\n      @ 2,2 say 'field_name: ' get field_name\n      @ 2,28 say 'field_pict: ' get field_type\n      @ 2,65 say '(Y/N): ' get field_add\n      read\n      if read()=12\n         exit\n      endi\n      if read()=6   && PgUp\n         =fsee(ip,-(post_fp-pre_fp),1)\n         i=i-1\n         skip-1\n         loop\n      endi\n      repl field_len with val(r(i))\n      repl field_dec with val(c(i))\n      i=i+1\n      skip\n      if eof()\n         exit\n      endi\n   endi\nendd\nclos all\nclea all\nretu",
+            "reason": "The three file-existence tests repeat the IF, assignment and ENDI rows. The subsequent GET fields have separate screen coordinates, followed by READ."
+          }
+        ]
       },
       "a-p272-append-array-syntax": {
         "blocks": [
@@ -1279,7 +1286,14 @@
           "a-p274-list3-code-right"
         ],
         "format": "prg",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "⟦decorative rule⟧\nproc dbaped\n para isgood\n @ 00,00 say spac(wcol())\n @ 01,23 clea to 01,79\n set colo to n*/w\n @ 01,35 say iif(isgood,'수정입력','추가입력')\n set colo to w/n\n ?? sys(2002,1)\n mgo=recn()\n if !isgood\n   scat to v blan\n   @ 01,45 say padc(ltri(str(recc()+1))+'/'+ltri(str(recc()+1)),10,' ')\n   for i=1 to z\n      do dbdisp\n   endf\n endi\n km1=' F1 HomeEnd  Up Down ^W PgUpPgDn'\n km2='도움처음 끝 상향하향저장진단치료'\n ?? helkey(km1,km2)\n i=1\n stor .f. to saved\n do whil i<=z\n   mvi=v(i)\n   @ r(i),c(i) get v(i) pict pic(i) mess sub(i)+' (을)를 입력하세요'\n   read\n   mk=last()\n   if mk=27\n      go mgo\n      ?? sys(2002)\n      retu\n   endi\n   if mk=28.and.!betw(i,11,16)\n      ?? mwait('<F1>키에 의한 입력이 안됩니다.')\n      loop\n   endi\n   do case\n      case i=1.and.upda().and.!isgood  && 중복 입력을 확인하기 위함\n         set order to i\n         if seek(v(i))\n            ?? mwait('방금 입력된 자료는 중복됨.확인요!')\n            set order to ki\n            ?? sys(2002)\n            retu\n         endi\n      case i=5.and.!empt(v(i))  && 주민번호 입력 제어\n         midno=left(v(i),6)\n         midno=ctod(left(midno,2)+'.'+subs(midno,3,2)+'.'+righ(midno,2))\n         msex=val(subs(v(i),8,1))\n         if day(midno)=0.or.!inli(msex,1,2)\n            ?? mwait('주민번호 입력이 잘못되었습니다.')\n            v(i)=mvi\n            loop\n         endi\n      case betw(i,11,16)  && 병명,치료 소프트 검색 입력\n         doseek=.f.\n         doseek=iif(mk=28,.t.,.f.)\n         if upda()\n            doseek=.t.\n         endi\n         if doseek\n            sele iif(betw(i,11,13),2,3)\n            mchoice=iif(betw(i,11,13),'# 진단명 선택란','# 치료 선택란')\n            v(i)=upper(left(v(i),1))+subs(v(i),2)\n            if !seek(v(i))\n               if recn(0)#0\n                  go recn(0)\n                  if !dbview(r(i)-2,c(i),5,'egnm',mchoice,'[Enter]선택 [Esc]취소')\n                     sele patient\n                     loop\n                  endi\n               else\n                  ?? mwait('찾고자 하는 자료 없음')\n                  sele patient\n                  loop\n               endi\n            else\n               if mk=28\n                  if !dbview(r(i)-2,c(i),5,'egnm',mchoice,'[Enter]선택 [Esc]취소')\n                     sele patient\n                     loop\n                  endi\n               endi\n            endi\n            v(i)=egnm\n            sele patient\n         endi\n      endc\n      do dbdisp\n      do case\n         case mk=5.or.mk=19\n            i=i-1\n            i=iif(i=0,1,i)\n         case mk=23\n            saved=.t.\n            exit\n         case mk=1.or.mk=6\n            i=iif(mk=1,1,z)\n         case mk=18.or.mk=3\n            i=iif(mk=18,11,14)\n         othe\n            i=i+1\n      endc\n   endd i<=z\n   if !saved\n      saved=yes('저장하시겠습니까?',2)\n   endi\n   if saved\n      if !isgood\n         appe blan\n      else\n         go mgo\n      endi\n      gath from v\n   else\n      go mgo\n   endi\n   ?? sys(2002)\n retu",
+            "reason": "The two DBVIEW tests repeat the same SELECT, LOOP and ENDI rows. The CASE branches for record navigation each contain separate actions."
+          }
+        ]
       },
       "a-p274-range-syntax": {
         "blocks": [
@@ -1401,7 +1415,14 @@
           "b-p279-list9-code-right"
         ],
         "format": "prg",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "⟦dotted omission band⟧\nselect 1\nuse &use_dbf index &use_idx1,&use_idx2\nselect 2\nuse dis.dbf index dis.ntx\nselect 3\nuse tx.dbf index tx.ntx\n⟦dotted omission band⟧    && 질병명과 치료명 화일의 작업 영역을 각각\n⟦dotted omission band⟧    && 2, 3으로 정하고 프로그램 시작\nfunction dbaped\n⟦dotted omission band⟧ 중 약 ⟦dotted omission band⟧\n  if i=1.and.updated()\n    set order to i\n    seek v[i]\n    if found()\n      mwait('방금 입력된 자료는 중복됨.확인요!')\n      set order to ki\n      set cursor off\n      return ''\n    endif\n  endif    && 여기까지는 지난호 소스와 동일함\n  if (i>=11.and.i<=16).and.updated()    && i 변수가 진단과 치료명의\n                                      && 필드에 있고 자료 갱신되면\n    select if(i<=13,2,3)    && 작업 영역 선택\n    set softseek on    && 소프트 검색을 정하고\n    upmsg=if(i<=13,'진단명 선택란','치료명 선택란')\n    v[i]=left(upper(v[i],1)+substr(v[i],2) && 첫자를 대문자로 바꾸고\n    seek v[i]\n    if !eof()    && 소프트 검색에 성공하였을때\n      if !dbview(r[11]-3,c[i],8,'egnm',upmsg,'[Esc]취소 [Enter]선택')\n        v[i]=mvi\n        select 1\n        loop\n      endif\n      v[i]=egnm\n      else    && 소프트 검색에 실패하였을때\n        mwait('찾고자 하는 자료가 없습니다.')\n        v[i]=space(30)\n        select 1\n        loop\n      endif\n      select 1 .\n    endif\n    dbdisp()\n⟦dotted omission band⟧ 중 약 ⟦dotted omission band⟧\nreturn ''\nfunc dbview\n parameter a2,b2,zc,ffsay,upmsg,dnmsg,mds\n  mds=iif(pcount()=7,.t.,.f.)\n  fsz=len(&ffsay)    && 스크롤될 데이타의 길이를 정함\n  set cursor off\n  scr=savescreen(a2-3,b2-2,a2+zc+2,b2+fsz+1)\n  mbox(a2-3,b2-2,a2+zc+2,b2+fsz+1)\n  @ a2-2,b2-1 say padr(upmsg,fsz+2,' ')\n  @ a2-1,b2-1 say replicate(chr(6),fsz+2)\n  @ a2+zc,b2-1 say replicate(chr(6),fsz+2)\n  @ a2+zc+1,b2-1 say padc(dnmsg,fsz+2,' ')\n  if bof().or.eof()\n    if bof()\n      go top\n    else\n      go bottom\n    endif\n  endif\n  mgoto=recno()\n  declare ed[3]\n  store .f. to ed[1],ed[2],ed[3]\n  store 0 to j,kp\n  do while !ed[1]\n    @ a2,b2-1 clear to a2+zc-1,b2+fsz\n    top_go=recno()\n    for j=0 to zc-1\n      @ a2+j,b2-1 say iif(deleted(),'*',' ')+&ffsay\n      skip\n      if eof()\n        go bottom\n        exit\n      endif\n    next\n    go top_go\n    j=0\n    ed[2]=.f.\n    do while !ed[2]\n      @ a2+j,b2-1 say iif(dele(),'*',' ')\n      set color to n/w\n      @ a2+j,b2 say &ffsay\n      kp=inkey(0)\n      set color to w/n\n      @ a2+j,b2 say &ffsay\n      ed[2]=iif(kp=1.or.kp=6.or.kp=18.or.kp=3,.t.,.f.)\n      do case\n        case kp=13\n          store .t. to ed[1],ed[2],ed[3]\n        case kp=27\n          go mgoto\n          store .t. to ed[1],ed[2]\n        case kp=7.and.mds    && mds 변수가 참이면 레코드를 지울 수 있음\n          if deleted()\n            recall\n          else\n            delete\n          endif\n        case kp=5.or.kp=19.or.kp=24.or.kp=27\n          skip iif(kp=5.or.kp=19,-1,1)\n          if !(bof().or.eof())\n            j=j+iif(kp=5.or.kp=19,-1,1)\n            if j=iif(kp=5.or.kp=19,-1,zc)\n              j=j+iif(kp=5.or.kp=19,1,-1)\n              scroll(a2,b2-1,a2+zc-1,b2+fsz,if(kp=5.or.kp=19,-1,+1))\n            endif\n          endif\n        case kp=1\n          go top\n        case kp=6\n          go bottom\n          skip-zc+1\n        case kp=18.or.kp=3\n          skip iif(kp=18,-zc,zc)-j\n      endcase\n      if bof().or.eof()\n        tone(600,1)\n        if bof()\n          go top\n        else\n          go bottom\n        endif\n      endif\n    enddo !ed[2]\n  enddo !ed[1]\n  restscreen(a2-3,b2-2,a2+zc+2,b2+fsz+1,scr)\n  set color to w/n\n  set cursor on\nreturn ed[3]",
+            "reason": "The two introductory omission rows each carry their own marker, and the continued field explanation repeats the && comment prefix. DBVIEW assigns each key-handling case and action a separate row."
+          }
+        ]
       }
     },
     "0019": {
