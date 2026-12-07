@@ -6246,3 +6246,8 @@ three excerpts. The member function aligns the alternatives in its
 cond form. The two cons examples and four setq assignments each
 occupy a row. All 20 January reader article projections regenerated
 exactly.
+
+May 1984 article 0002, Lisp factorial example. Keep the breaks after
+the definition header and the base case. The recursive call still
+joins the paper-split function name FACTORIAL. All 30 May reader
+article projections regenerated exactly.

@@ -131,6 +131,13 @@
             "reason": "The column break divides the recursive call to the function named in DEFUN.",
             "replacement": "(FACTORIAL"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "(DEFUN FACTORIAL (N)\n    (COND (EQUAL N 1) 1)\n          (T (TIMES N(FACTORIAL (DIFFERENCE N 1)))))",
+            "reason": "The function header precedes the indented conditional. Its recursive case starts on a separate aligned row after the base case."
+          }
         ]
       }
     },
