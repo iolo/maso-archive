@@ -5199,3 +5199,10 @@ have an explicit aligned address and the second advances by eight.
 The [boundary records](metadata/catalog/logical-lines/evidence/1984-09-sam-reciter-boundaries.json)
 give the source text digest, figure reference and row spans for each panel.
 Gaps in a span can reflect damaged address glyphs in the draft text.
+
+A second pass on the same September SAM and RECITER panels established
+327 additional within-panel Keep boundaries. The surrounding addresses
+advance by eight per intervening row, and each intervening address label
+agrees in at least three of four positions. Nine panel transitions also
+have explicit end and start addresses eight bytes apart. The boundary
+records distinguish this evidence from directly adjacent readable addresses.
