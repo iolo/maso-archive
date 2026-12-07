@@ -1528,21 +1528,42 @@
           "a-custom-enum"
         ],
         "format": "tex",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "% 아이템 라벨 재정의\n\\renewcommand[\\labelenumi][$\\star$]\n\\renewcommand[\\labelenumii][\\Alph[enumii]]\n\\begin[enumerate] % 레벨 1의 시작\n\\item IBM-PC\n\\begin[enumerate] % 레벨 2의 시작\n\\item 386DX\n\\item 486DX\n\\end[enumerate] % 레벨 2의 끝\n\\item APPLE COMPUTER\n\\item AMIGA\n\\end[enumerate] % 레벨 1의 끝",
+            "reason": "The comment, label definitions, nested lists and individual items start separate rows. The inline level comments end with their environment rows."
+          }
+        ]
       },
       "a-counter-code": {
         "blocks": [
           "a-counter-code"
         ],
         "format": "tex",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "\\newcounter[my] % 새로운 카운터 파라미터 설정\n\\setcounter[my][1] % 초기치 설정, 초기치는 1\n\\newcommand[\\mychapter][1][ % 새로운 명령 정의 시작\n[\\Large\\it Chapter (\\arabic[my]). #1] % 출력 양식 지정\n\\stepcounter[my] % 카운트 증가\n] % 명령 정의 끝\n\\mychapter[Example A]\n\\mychapter[Example B]",
+            "reason": "Each percent comment ends at the physical newline. The two example invocations follow the macro definition on separate rows."
+          }
+        ]
       },
       "a-font-code": {
         "blocks": [
           "a-font-code"
         ],
         "format": "tex",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "How [\\it do you do....]\n[\\bf Windows,] UNIX, OS/2, DOS [\\it etc...]\n[\\Large\\tt Large Type Writer.]\n[\\tt\\it This font is TYPE WRITER + ITALIC]",
+            "reason": "Each row demonstrates a distinct combination of font commands and sample text."
+          }
+        ]
       },
       "font-size-commands": {
         "blocks": [
@@ -1550,7 +1571,14 @@
           "a-font-size-commands-right"
         ],
         "format": "tex",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "\\tiny\n\\scriptsize\n\\footnotesize\n\\small\n\\normalsize\n\\large\n\\Large\n\\LARGE\n\\huge\n\\Huge",
+            "reason": "Each row contains one size command. Read the left column before the right, preserving case distinctions."
+          }
+        ]
       },
       "a-newfont-syntax": {
         "blocks": [
@@ -1564,14 +1592,28 @@
           "a-newfont-code"
         ],
         "format": "tex",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "\\newfont[\\BoldItalic][cmmib10 scaled \\magstep3]\n[\\BoldItalic abcdefghijklmnopqrstuvwxyz]",
+            "reason": "The font definition precedes the row applying it to the alphabet."
+          }
+        ]
       },
       "a-korean-font-commands": {
         "blocks": [
           "a-korean-font-commands"
         ],
         "format": "tex",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "\\bf 대한민국\n\\sl 대한민국\n\\sf 대한민국\n\\tt 대한민국\n\\sf\\bf 대한민국",
+            "reason": "Each row applies a different font selection to the same Korean sample."
+          }
+        ]
       },
       "a-setlength-syntax": {
         "blocks": [
@@ -1585,14 +1627,28 @@
           "a-enum-code"
         ],
         "format": "tex",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "\\begin[enumerate]\n\\item IBM-PC\n\\begin[enumerate]\n\\item 386DX\n\\item 486DX\n\\end[enumerate]\n\\item APPLE COMPUTER\n\\item AMIGA\n\\end[enumerate]",
+            "reason": "List items and nested environment delimiters start separate rows."
+          }
+        ]
       },
       "a-input-sidebar-code": {
         "blocks": [
           "a-input-sidebar-code"
         ],
         "format": "tex",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "\\documentstyle [11pt,a4wide]{book}\n\\begin{document}\n\\input chapter1\n\\input chapter2\n\\input chapter3\n\\end{document}",
+            "reason": "Each input directive names one chapter within the document environment."
+          }
+        ]
       },
       "a-raisebox-code": {
         "blocks": [
@@ -1606,7 +1662,14 @@
           "a-table3-col1"
         ],
         "format": "tex",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "명령\n\\arabic{counter}\n\\Alph{counter}\n\\alph{counter}\n\\Roman{counter}\n\\roman{counter}",
+            "reason": "The heading precedes five separate counter-format commands."
+          }
+        ]
       },
       "a-parbox-code": {
         "blocks": [
@@ -1632,6 +1695,13 @@
             "match": "사태 진전의\n중대성을",
             "replacement": "사태 진전의 중대성을"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "\\newsavebox[\\ms]\n\\savebox\\[ms] [\\parbox][3cm] [...전쟁이 끝났을 때, 사태 진전의 중대성을 깨달은...]]\n\\usebox[\\ms] \\hspace[10mm] \\usebox[ms]",
+            "reason": "Box allocation, assignment and reuse occupy separate rows. The Korean text inside the assigned box is already joined."
+          }
         ]
       },
       "a-tabular-syntax": {
@@ -1639,14 +1709,28 @@
           "a-tabular-syntax"
         ],
         "format": "tex",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "\\begin{tabular}[pos]{col}\n.\n내용\n.\n\\end{tabular}",
+            "reason": "The opening and closing environment rows enclose the content placeholder and its two dot rows."
+          }
+        ]
       },
       "a-tabular-code": {
         "blocks": [
           "a-tabular-code"
         ],
         "format": "tex",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "This is\n\\begin[tabular][t][l¦r¦c]\n\\hline\n12.22 & Computer & 대한민국 \\\\[5mm]\n5.22 & \\LaTEX & 한국 \\\\\n1212.33 & March & [\\it Maso] \\\\\n\\hline\n\\end[tabular]\nTable",
+            "reason": "The three data rows have explicit row terminators. The rules and environment delimiters occupy separate rows."
+          }
+        ]
       },
       "b-multicolumn-syntax": {
         "blocks": [
@@ -1660,21 +1744,42 @@
           "b-multicolumn-code"
         ],
         "format": "tex",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "\\begin[tabular][llll]\n\\multicolumn[4][c][성적표] \\\\[2mm]\n\\hline\nName & Kor & Math & Eng \\\\\nPark & 88 & 66 & 34 \\\\\nKim & 89 & 50 & 50 \\\\\nLee & 65 & 40 & 89 \\\\\n\\end[tabular]",
+            "reason": "Each heading or score row ends with its own row terminator. The rule and environment delimiters also start separate rows."
+          }
+        ]
       },
       "b-separator-code": {
         "blocks": [
           "b-separator-code"
         ],
         "format": "tex",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "\\begin[tabular][r@[:]l¦r@[.]l]\n12 & 12 & 0 & 345 \\\\\n12 & 56 & 10 & 2 \\\\\n11 & 2 & 123 & 45 \\\\\n\\end[tabular]",
+            "reason": "Each of the three four-field rows ends with a row terminator. The separator definitions remain in the opening row."
+          }
+        ]
       },
       "b-table-environment-code": {
         "blocks": [
           "b-table-environment-code"
         ],
         "format": "tex",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "\\begin{table}[t]\n\\begin{tabular}\n.\n.\n.\n\\end{tabular}\n\\caption{text}\n\\end{table}",
+            "reason": "The nested environments, three omission rows and caption each occupy separate source rows."
+          }
+        ]
       }
     }
   },

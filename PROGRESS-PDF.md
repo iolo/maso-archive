@@ -6093,3 +6093,11 @@ items correspond to the line, heart and erasing-pen exports. Keep all
 five rows, then draws the two halves on separate rows that meet at
 point 5. The erasing pen's five coordinate pairs belong to one pen
 definition. Regeneration reproduced all 24 October reader projections.
+
+March 1995 article 0053, TeX examples. All 21 exports are accounted
+for. Fifteen multiline examples retain 85 internal breaks, including
+the ends of percent comments in the counter definition and individual
+rows in the score table. Six examples occupy one row each. The saved
+box example retains its reviewed join inside the Korean text argument,
+while allocation, assignment and reuse stay on separate rows.
+Regeneration reproduced all 19 March reader article projections.
