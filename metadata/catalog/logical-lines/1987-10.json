@@ -293,7 +293,8 @@
             "match": "340 PRINTRIGHT$(\"000\"+HEX$(PEEK(AD)+PEEK(AD+\n)*256),4)",
             "reason": "The printed right edge cuts off this expression. The following row continues the numbered statement, but the intervening text is unresolved."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 25 breaks before numbered statements 110 through 350. The two unnumbered fragments within 330 and the one within 340 retain their Uncertain decisions."
       }
     },
     "0005": {
@@ -1453,6 +1454,11 @@
             "match": "V2.0\n\nCALL",
             "replacement": "V2.0\nCALL",
             "reason": "The standalone RETURN key label terminates BLOAD. CALL begins a separate command."
+          },
+          {
+            "decision": "Keep",
+            "match": "BLOAD SCREEN HARDCOPY V2.0\nCALL 37616",
+            "reason": "BLOAD loads the named file. CALL invokes the loaded routine in a second command. Each command has a printed RETURN key label."
           }
         ]
       },

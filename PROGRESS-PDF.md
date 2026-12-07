@@ -9026,3 +9026,13 @@ address columns from two instruction sequences, article 0038 removes
 INPTEST's BASIC comment prefixes, and article 0005 removes an explanation
 between two commands. Their Keep evidence is recorded against the
 archived rows before those export transformations.
+
+November 1987 verification. Rebuilt all 82 files and matched them to
+the collection reader. In 16 listings, checked 4,251 Keep boundaries
+by matching every printed ordinal and its source text to the export.
+
+October 1987 articles 0003 and 0016. Recorded the 25 boundaries before
+numbered statements 110–350 in KEYWORD-TOKEN LISTER. The three clipped
+continuations within 330 and 340 remain Uncertain. Kept the command
+break between BLOAD and CALL in the screen hardcopy instructions.
+Rebuilt the volume and matched its reader output to the preceding build.
