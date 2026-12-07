@@ -448,12 +448,14 @@ def indexed_basic_inventory(folder):
                     for decision in boundaries:
                         if decision['decision'] not in ('Uncertain', 'Keep'):
                             continue
-                        pair = decision['match'].split('\n')
-                        if len(pair) != 2:
+                        passage = decision['match'].split('\n')
+                        if len(passage) < 2:
                             continue
-                        positions = [i + 1 for i in range(len(lines) - 1) if lines[i:i + 2] == pair]
+                        positions = [i for i, line in enumerate(lines) if line == passage[0]
+                                     and lines[i:i + len(passage)] == passage]
                         if len(positions) == 1:
-                            candidates.append(dict(export_row=positions[0] + 1, **decision))
+                            candidates.extend(dict(export_row=positions[0] + offset + 1, **decision)
+                                              for offset in range(1, len(passage)))
                     skipped = {item['export_row'] for item in candidates}
                     if candidates and [n for i, n in enumerate(actual, 1) if i not in skipped] == expected:
                         retained = candidates

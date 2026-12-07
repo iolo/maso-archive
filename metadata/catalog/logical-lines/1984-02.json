@@ -3612,6 +3612,48 @@
             "match": ":PRINT@448,\"X-MIN   \"SX;:PRINT\n@550,\"X-MAX   \"BX;:GOTO500",
             "replacement": ":PRINT@448,\"X-MIN   \"SX;:PRINT@550,\"X-MAX   \"BX;:GOTO500"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "35 Z=0:CLS:IFB$=\"A\"THENPRINT@22,\"PARAMETRIC EQUATIONS\n\n         THIS OPTION WILL GRAPH EQUATIONS OF THE FORM:\n                         X = F(T)\n                         Y = F(T)\":GOTO50",
+            "reason": "The printed display rows inside this BASIC statement have unresolved string spacing."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "45 PRINT@23,\"POLAR COORDINATES\n\n         THIS OPTION WILL GRAPH THE POLAR COORDINATES\n                FOR EQUATIONS OF THE FORM:\n                     R = F(THETA)\"",
+            "reason": "The printed display rows inside this BASIC statement have unresolved string spacing."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "560 PRINT@66,CHR$(23)\"POLAR AND PARAMETRIC OPTIONS\":PRINT@324,\"PRESS   TO\n\":PRINTTAB(4)\"L     DISPLAY LIMITS\":PRINTTAB(4)\"R     REDRAW THE GRAPH\":PRINTTAB(4)\"B     BEGIN AGAIN\n\n\":PRINTTAB(3)\"PRESS  SHIFT S  TO STOP\";:GOTO510",
+            "reason": "The printed display rows inside this BASIC statement have unresolved string spacing."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "4900 CLS:ONERRORGOTO0:PRINT@982,\"PRESENTED BY KIPS CO. 1983\n                       ALL RIGHTS RESERVED\":END",
+            "reason": "The printed display rows inside this BASIC statement have unresolved string spacing."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "7000 CLS:PRINTCHR$(23);:IFERR/2+1=2THENPRINT\"A SYNTAX ERROR HAS OCCURRED\n\nIN LINE \"ERL\".  TYPE SHIFT S,\n\nTHEN TYPE:   LIST\"ERL\"<ENTER>.\n\nCHECK THE EQUATION(S) FOR\n\nCORRECT PUNCTUATION, ETC.\n\nWHEN THE ERROR IS FOUND,\n\nRETYPE THE LINE.\":RESUME7090",
+            "reason": "The printed display rows inside this BASIC statement have unresolved string spacing."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "7010 IFERR/2+1=5THENPRINT\"AN ILLEGAL FUNCTION CALL\n\nHAS OCCURRED IN LINE \"ERL\".\n\nCAREFULLY SELECT THE DOMAIN\n\nTO EXCLUDE VALUES WHICH PRODUCE\n\nROOTS OF NEGATIVE NUMBERS.\";:RESUME7100",
+            "reason": "The printed display rows inside this BASIC statement have unresolved string spacing."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "7020 IFERR/2+1=11THENPRINT\"DIVISION BY ZERO HAS BEEN\n\nATTEMPTED IN LINE \"ERL\".\n\nCAREFULLY SELECT THE DOMAIN\n\nTO EXCLUDE VALUES WHICH PRODUCE\n\nDENOMINATORS OF ZERO.\";:RESUME7100",
+            "reason": "The printed display rows inside this BASIC statement have unresolved string spacing."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "7040 PRINT@128,\"AN ERROR HAS OCCURRED.\n\nTHE ERROR CODE IS \"ERR/2+1\",\n\nTHE ERROR LINE IS \"ERL\".\n\nREFER TO THE APPENDIX B OF THE\n\nLEVEL II REFERENCE MANUAL\n\nFOR MORE INFORMATION.\":RESUME7100",
+            "reason": "The printed display rows inside this BASIC statement have unresolved string spacing."
+          }
         ]
       }
     },

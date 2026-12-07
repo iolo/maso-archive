@@ -5464,3 +5464,13 @@ follows the opening quote at the end of line 12010. Preserve that break
 as Uncertain because the display spacing is unresolved. The catalog
 records the indexed fragment IDs and text, checked against their archived
 byte ranges, and the audit matches the complete numbered sequence.
+
+Indexed BASIC comparison closeout. November 1983 articles 0021 and
+0035 and February 1984 article 0019 now pin the exact passages described
+in the earlier uncertainty reviews. The numeric continuation in the
+mailing program's line 7200 remains part of the quoted instruction.
+CATALOG SEARCH retains the detached fragment following line 3200.
+The graph program preserves its aligned display strings. Both volume
+exports reproduced the previous reader text. All 455 comparisons in
+the indexed BASIC audit now have a disposition, including 56 with
+reviewed continuations and seven with reviewed blank rows.

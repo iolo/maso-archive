@@ -7778,6 +7778,11 @@
             "match": "3050 PRINT : PRINT \"CURRENT TYPE (F=FICT;N=NON-FICT) : \";TP$\n\n3060 PRINT : PRINT \"CHANGE ENTRY (Y/N) ?\";: INPUT \" \";M$",
             "replacement": "3050 PRINT : PRINT \"CURRENT TYPE (F=FICT;N=NON-FICT) : \";TP$\n3060 PRINT : PRINT \"CHANGE ENTRY (Y/N) ?\";: INPUT \" \";M$",
             "reason": "Adjacent indexed BASIC statements flank an empty layout row."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "3200 PRINT : PRINT \"CHANGE ENTRY (Y/N) ?\";: INPUT \" \";M$\n\n     LL::N-NORMAL::T-TALL) : \";SZ $",
+            "reason": "Line 3200 ends a complete input statement. The blank row and apparent size-prompt fragment have no verified attachment."
           }
         ]
       }
@@ -9467,6 +9472,128 @@
           {
             "match": "50060 PRINT CHR$(15)CHR$(27)CHR$(115)CHR$(95)STRING$(69,\" \"); : GOSUB 50069 : RE\nTURN         ' UNDERLINE",
             "replacement": "50060 PRINT CHR$(15)CHR$(27)CHR$(115)CHR$(95)STRING$(69,\" \"); : GOSUB 50069 : RETURN         ' UNDERLINE"
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "270 PRINT : PRINT : PRINT TAB(20)\"* 원하시는 내용의 번호를 쳐주십⟦분할 글자⟧\n    오  ==> \";",
+            "reason": "Split glyphs or display spacing prevent establishing the exact text across this break."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "1100 PRINT TAB(15)\"만일 수정사항이 있으시면 해당 항목의 번호⟦분할 글자⟧\n    ⟦분할 글자⟧ 쳐주십시오 !!!\"",
+            "reason": "Split glyphs or display spacing prevent establishing the exact text across this break."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "4060 L=5 : C=10 : GOSUB 50010 : PRINT \"*** 보시고 싶은 자료의 코드 ⟦분할 글자⟧\n는 이름을 입력하여 주십시오 ***\"",
+            "reason": "Split glyphs or display spacing prevent establishing the exact text across this break."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "4090 L=16 : C=13 : GOSUB 50010 : PRINT \"* 하나의 RECORD만 보시려면 그 ⟦분할 글자⟧\n⟦분할 글자⟧드번호 XXXX 또는 이름X ...\"",
+            "reason": "Split glyphs or display spacing prevent establishing the exact text across this break."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "5090 PRINT TAB(17)\"보관용으로 하시겠으면 XXXX-XXXX , 우편용이면 X\n⟦판독불명⟧ ....\"",
+            "reason": "Split glyphs or display spacing prevent establishing the exact text across this break."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "5160 IF LEN(VFLD$(1))=9 AND MID$(VFLD$(1),5,1)=\"⟦판독불명⟧\" AND VAL(LEFT$(VFLD$(1),4))>999 AND VAL(LEFT$(VFLD$(1),4))<10000 AND VAL(RIGHT$(VFLD$(1),4))>999 AND VAL(RIGHT$(VFLD$(1),4))<10000 AND VAL(LEFT$(VFLD$(1),4))<=VAL(RIGHT$(VFLD$(1),4)) THEN 53\n⟦판독불명⟧",
+            "reason": "Split glyphs or display spacing prevent establishing the exact text across this break."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "7070 PRINT:PRINT:PRINT \"1. 용도 : 방문객이나 거래처의 주소 성명 ⟦분할 글자⟧\n⟦판독불명⟧등을 기록해 두었다가\"",
+            "reason": "Split glyphs or display spacing prevent establishing the exact text across this break."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "7200 PRINT \"     각 DATA 값을 코드 이름 근무처 전화번호 우편번호 ⟦분할 글자⟧\n200 주소순으로 입력하여\"",
+            "reason": "Split glyphs or display spacing prevent establishing the exact text across this break."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "7210 PRINT \"     주십시오. 만일 수정사항이 있으시면 해당항목⟦분할 글자⟧\n⟦분할 글자⟧ 번호를 치시면 수정 \"",
+            "reason": "Split glyphs or display spacing prevent establishing the exact text across this break."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "7230 PRINT \"     SAVE 하고 다시 기록할 수 있는 상태로 되며 코드⟦분할 글자⟧\n⟦분할 글자⟧ 5개 이상 띄어 쓰는\"",
+            "reason": "Split glyphs or display spacing prevent establishing the exact text across this break."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "7240 PRINT \"     경우에는 '아직 빈자리가 많이 있다'는 MESSAGE로 ⟦분할 글자⟧\n⟦분할 글자⟧의를 환기시켜 줍니다.\"",
+            "reason": "Split glyphs or display spacing prevent establishing the exact text across this break."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "7260 PRINT \"     수정하시고 싶은 항목번호를 치고 수정하면 됩⟦분할 글자⟧\n다.\"",
+            "reason": "Split glyphs or display spacing prevent establishing the exact text across this break."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "7280 PRINT \"    삭제하시고 싶은 코드번호 또는 이름뒤에 코드 ⟦분할 글자⟧\n표번호(1-9)를 붙여서\"",
+            "reason": "Split glyphs or display spacing prevent establishing the exact text across this break."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "7310 PRINT \"    하나의 RECORD 또는 일련의 RECORD를 화면에 DISPLAY ⟦분할 글자⟧\n⟦분할 글자⟧ 수 있습니다.\"",
+            "reason": "Split glyphs or display spacing prevent establishing the exact text across this break."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "7390 PRINT \"   5) 자료 PRINT : 하나의 RECORD나 일련의 RECORD를 PRINT⟦분할 글자⟧ ⟦분할 글자⟧\n볼수 있다.\"",
+            "reason": "Split glyphs or display spacing prevent establishing the exact text across this break."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "7480 PRINT TAB(6) \"*\n*\"",
+            "reason": "Split glyphs or display spacing prevent establishing the exact text across this break."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "7500 PRINT TAB(6) \"*\n*\"",
+            "reason": "Split glyphs or display spacing prevent establishing the exact text across this break."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "7520 C=30:L=23:GOSUB 50010:PRINT\"**** 'RETURN KEY'를 치시오 =====>\";:INPUT \"\n\",A$",
+            "reason": "Split glyphs or display spacing prevent establishing the exact text across this break."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "10040 L=21 : C=10 : GOSUB 50010 : PRINT \"* '\"VFLD$(1)\"'는 이미 '\"BNAM$\"'라⟦분할 글자⟧\n⟦분할 글자⟧ 이름으로 기록되어 있습니다. !!! \"; : FOR I=1 TO 1000 : NEXT I :RETURN",
+            "reason": "Split glyphs or display spacing prevent establishing the exact text across this break."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "10050 L=21 : C=15 : GOSUB 50010 : PRINT \"* '\"VFLD$(1)\"'로는 아무것도 기⟦분할 글자⟧ ⟦분할 글자⟧\n⟦분할 글자⟧되어 있지 않습니다 !!!\"; : FOR I=1 TO 1000 : NEXT I : L=20 : C=15 : GOSUB 50010 : GOSUB 50160 : RETURN",
+            "reason": "Split glyphs or display spacing prevent establishing the exact text across this break."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "10060 L=21 : C=20 : GOSUB 50010 : PRINT \"* 아직 앞에 빈자리가 많습니⟦분할 글자⟧\n⟦분할 글자⟧ !!! \"; : FOR I=1 TO 1000 : NEXT I : RETURN",
+            "reason": "Split glyphs or display spacing prevent establishing the exact text across this break."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "10065 L=21 : C=20 : GOSUB 50010 : PRINT \"* 위의 자료는 완전히 삭제되⟦분할 글자⟧\n⟦분할 글자⟧었습니다 !!!\" : FOR I=1 TO 1000 : NEXT I : RETURN",
+            "reason": "Split glyphs or display spacing prevent establishing the exact text across this break."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "10075 L=18 : C=12 : GOSUB 50010 : PRINT \"!!! MAIN MENU로 가시려면 항상 ⟦분할 글자⟧\n⟦분할 글자⟧항목에서 'RETURN KEY'를 !!!\" : L=19 : C=10 : GOSUB 50010 : GOSUB 50060 :RETURN",
+            "reason": "Split glyphs or display spacing prevent establishing the exact text across this break."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "20020 CD$(4)=\"대 기 업\" : CD$(5)=\"중 소 기 업\" : CD$(6)=\"학교 및 학⟦분할 글자⟧\n⟦분할 글자⟧ 등 교육기관\"",
+            "reason": "Split glyphs or display spacing prevent establishing the exact text across this break."
           }
         ]
       }
