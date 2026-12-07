@@ -10619,3 +10619,11 @@ filename against the reader exports. The inventory now reports these
 links explicitly and reserves pending for groups lacking full coverage
 by either kind of anchor. These statuses describe source linkage;
 boundary evidence remains in the individual listing records.
+
+Collection PDF code-block check. Located all 2,297 archived code blocks
+outside the listing-group links in reader exports for 189 articles
+across 13 volumes. Matched each by volume, article and block ID, then
+verified that its reader region IDs exist in the corresponding archived
+article map. PDF export inventory records now retain those ordered
+region IDs per block so a reviewer can follow a logical listing back
+to the page even when it has no direct listing-group entry.

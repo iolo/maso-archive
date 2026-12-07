@@ -479,6 +479,11 @@ def reader_inventory(data, projection):
                 raise ValueError(f'{target}: export differs from reader')
             record = dict(**source, kind='export', blocks=listing['blocks'], path=str(target.relative_to(ROOT)),
                        format=target.suffix[1:], sha256=hashlib.sha256(content).hexdigest())
+            if not jpeg:
+                record['block_regions'] = {
+                    anchor: blocks[anchor]['regionIds'] for anchor in listing['blocks']
+                    if anchor in blocks and blocks[anchor].get('regionIds')
+                }
             recipe = listing_recipes.get(filename, {})
             if any(panel.get('joins') for panel in recipe.get('figure_panels', [])):
                 record['catalog_panel_joins'] = panel_join_locations(recipe, listing['text'])
