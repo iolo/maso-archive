@@ -392,7 +392,19 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 85
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "066:   printf(\" uni:%x --> kssm:%x --> uni:%x\\n\",\n067:     uni, kssm, uni2);",
+            "reason": "The three values follow the format string on a separately numbered row. The loop repeats this layout."
+          },
+          {
+            "decision": "Keep",
+            "match": "076:       printf(\" uni:%x --> kssm:%x --> uni:%x\\n\",\n077:         uni, kssm, uni2);",
+            "reason": "The range test repeats the earlier two-row printf with the same argument order."
+          }
+        ]
       }
     },
     "0032": {
@@ -3222,7 +3234,24 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 213
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "089:    gldAspectRatio = (GLdouble)glnWidth /\n090:     GLdouble)glnHeight;",
+            "reason": "The quotient continues on the next numbered row after the division operator."
+          },
+          {
+            "decision": "Keep",
+            "match": "163:  GLfloat glfMf15[] = {-0.77f, -0.14f, 0.5f};\n164: .\n165: .\n166: .\n167:  GLfloat glfOr21[] = {1.0f, -0.76f, 1.0f};",
+            "reason": "Three individually numbered omission dots separate two sets of complete coordinate declarations."
+          },
+          {
+            "decision": "Keep",
+            "match": "187:  glMaterialfv(GL_FRONT, GL_AMBIENT_AND_DIFFUSE,\n188:   glfMaterialColor);",
+            "reason": "The material color argument occupies its own numbered row after the two enumerated arguments."
+          }
+        ]
       }
     }
   },

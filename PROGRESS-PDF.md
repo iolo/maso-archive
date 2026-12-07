@@ -8051,3 +8051,10 @@ input-dialog arguments, the break between response table and handler,
 the find-next statements, the paired text and bitmap clipboard sequences
 and the separate unlock calls. Verified six Keep records and compared
 the full July reader export byte for byte with the preceding build.
+
+July 1995 articles 0028 and 0066. The Unicode conversion test repeats
+the same numbered two-row printf in its range loop. The OpenGL listing
+numbers the continued aspect ratio and material calls, and gives each
+of the three omission dots between coordinate sets a separate row.
+Recorded five Keep decisions and verified the July reader export byte
+for byte against the preceding build.
