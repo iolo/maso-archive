@@ -112,6 +112,849 @@
         "joins": []
       }
     },
+    "0013": {
+      "a-p217-simple-grammar": {
+        "blocks": [
+          "a-p217-simple-grammar"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p217-simple-structure": {
+        "blocks": [
+          "a-p217-simple-structure"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p217-expression-grammar": {
+        "blocks": [
+          "a-p217-expression-grammar"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p217-expression-structure": {
+        "blocks": [
+          "a-p217-expression-structure"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p217-expression-example": {
+        "blocks": [
+          "a-p217-expression-example"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "a-p217-print-grammar": {
+        "blocks": [
+          "a-p217-print-grammar"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p218-print-structure": {
+        "blocks": [
+          "a-p218-print-structure"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p218-print-example": {
+        "blocks": [
+          "a-p218-print-example"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "a-p218-print-split": {
+        "blocks": [
+          "a-p218-print-split"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "a-p218-expression-comparison": {
+        "blocks": [
+          "a-p218-expression-comparison"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p218-input-grammar": {
+        "blocks": [
+          "a-p218-input-grammar"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p218-input-structure": {
+        "blocks": [
+          "a-p218-input-structure"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p218-input-example": {
+        "blocks": [
+          "a-p218-input-example"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "a-p218-input-split": {
+        "blocks": [
+          "a-p218-input-split"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "a-p219-goto-grammar": {
+        "blocks": [
+          "a-p219-goto-grammar"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p219-goto-structure": {
+        "blocks": [
+          "a-p219-goto-structure"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "figure3-program": {
+        "block": "a-p219-figure3-program-output",
+        "rows": [
+          1,
+          4
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "figure3-session": {
+        "block": "a-p219-figure3-program-output",
+        "rows": [
+          5,
+          8
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p219-label-structure": {
+        "blocks": [
+          "a-p219-label-structure"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p220-figure4-code": {
+        "blocks": [
+          "a-p220-figure4-code"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "배열의 현재\n          오프셋을",
+            "replacement": "배열의 현재 오프셋을"
+          },
+          {
+            "match": "GOTO용\n          중간코드가",
+            "replacement": "GOTO용 중간코드가"
+          }
+        ]
+      },
+      "a-p220-figure5-code": {
+        "blocks": [
+          "a-p220-figure5-code"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "문장 번호가\n        num_hd에",
+            "replacement": "문장 번호가 num_hd에"
+          },
+          {
+            "match": "오프셋을 얻어\n          GOTO 중간코드가",
+            "replacement": "오프셋을 얻어 GOTO 중간코드가"
+          },
+          {
+            "match": "저장되어 있는 곳에\n            이 값을",
+            "replacement": "저장되어 있는 곳에 이 값을"
+          }
+        ]
+      },
+      "a-p220-figure6-code-first": {
+        "blocks": [
+          "a-p220-figure6-code-first"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "a-p220-figure6-code-goto": {
+        "blocks": [
+          "a-p220-figure6-code-goto"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "a-p220-number-structure": {
+        "blocks": [
+          "a-p220-number-structure"
+        ],
+        "format": "c",
+        "joins": [
+          {
+            "match": "기억용 링크드\n                        리스트의 헤더",
+            "replacement": "기억용 링크드 리스트의 헤더"
+          }
+        ]
+      },
+      "a-p220-figure7-code": {
+        "blocks": [
+          "a-p220-figure7-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "a-p221-figure8-code": {
+        "blocks": [
+          "a-p221-figure8-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p221-output-code": {
+        "blocks": [
+          "a-p221-output-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "list1": {
+        "blocks": [
+          "a-p221-list1-left",
+          "a-p221-list1-right",
+          "b-p222-code-left",
+          "b-p222-code-right",
+          "b-p223-code-left",
+          "b-p223-code-right",
+          "b-p224-code-left",
+          "b-p224-code-right"
+        ],
+        "format": "c",
+        "joins": [
+          {
+            "match": "LABEL[i].num,\nLABEL[i].goto_ofs)",
+            "replacement": "LABEL[i].num, LABEL[i].goto_ofs)"
+          }
+        ]
+      }
+    },
+    "0014": {
+      "ins-declaration": {
+        "blocks": [
+          "a-p226-ins-declaration",
+          "a-p227-ins-parameters"
+        ],
+        "format": "c",
+        "joins": [
+          {
+            "match": "데이타의 위\n           치 */",
+            "replacement": "데이타의 위치 */"
+          },
+          {
+            "match": "인덱스 화일의\n        화일 핸들",
+            "replacement": "인덱스 화일의 화일 핸들"
+          }
+        ]
+      },
+      "a-p227-del-declaration": {
+        "blocks": [
+          "a-p227-del-declaration"
+        ],
+        "format": "c",
+        "joins": [
+          {
+            "match": "화일 핸\n                들 */",
+            "replacement": "화일 핸들 */"
+          },
+          {
+            "match": "데이타의 위\n                   치 */",
+            "replacement": "데이타의 위치 */"
+          }
+        ]
+      },
+      "a-p227-list1-code": {
+        "blocks": [
+          "a-p227-list1-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p232-list2-code": {
+        "blocks": [
+          "b-p232-list2-code"
+        ],
+        "format": "c",
+        "joins": []
+      }
+    },
+    "0015": {
+      "a-p241-class-code": {
+        "blocks": [
+          "a-p241-class-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "protect-code": {
+        "blocks": [
+          "a-p241-protect-code",
+          "a-p242-protect-code-tail"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p242-impl-code": {
+        "blocks": [
+          "a-p242-impl-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p242-scope-syntax": {
+        "blocks": [
+          "a-p242-scope-syntax"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "parent-child-code": {
+        "blocks": [
+          "a-p242-parent-child-code",
+          "a-p243-parent-child-code-tail"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p243-private-error-code": {
+        "blocks": [
+          "a-p243-private-error-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p243-inheritance-syntax": {
+        "blocks": [
+          "a-p243-inheritance-syntax"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "지정자〉 〈선조클\n래스의 형명〉 {",
+            "replacement": "지정자〉 〈선조클래스의 형명〉 {"
+          }
+        ]
+      },
+      "a-p244-get-div-code": {
+        "blocks": [
+          "a-p244-get-div-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p244-macro-code": {
+        "blocks": [
+          "a-p244-macro-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p244-macro-call-code": {
+        "blocks": [
+          "a-p244-macro-call-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "expanded-code": {
+        "blocks": [
+          "a-p244-expanded-code-left",
+          "a-p244-expanded-code-right"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p244-parenthesized-macro-code": {
+        "blocks": [
+          "a-p244-parenthesized-macro-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p244-parenthesized-result-code": {
+        "blocks": [
+          "a-p244-parenthesized-result-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "inline-code": {
+        "blocks": [
+          "a-p244-inline-code-head",
+          "a-p245-inline-code-tail"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p245-cpp-source-code": {
+        "blocks": [
+          "a-p245-cpp-source-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p245-expanded-source-code": {
+        "blocks": [
+          "a-p245-expanded-source-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p245-default-code": {
+        "blocks": [
+          "a-p245-default-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-p246-default-error-code": {
+        "blocks": [
+          "b-p246-default-error-code"
+        ],
+        "format": "cpp",
+        "joins": [
+          {
+            "match": "r : 그냥 상수\n                             가 와야 함",
+            "replacement": "r : 그냥 상수가 와야 함"
+          }
+        ]
+      },
+      "b-p246-default-order-code": {
+        "blocks": [
+          "b-p246-default-order-code"
+        ],
+        "format": "cpp",
+        "joins": [
+          {
+            "match": "트의 뒷부분에 와\n야 함",
+            "replacement": "트의 뒷부분에 와야 함"
+          }
+        ]
+      },
+      "b-p246-mixed-declaration-code": {
+        "blocks": [
+          "b-p246-mixed-declaration-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-p246-redeclare-code": {
+        "blocks": [
+          "b-p246-redeclare-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-p246-fixed-code": {
+        "blocks": [
+          "b-p246-fixed-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "list1": {
+        "blocks": [
+          "b-p247-list1-left-code",
+          "b-p247-list1-right-code"
+        ],
+        "format": "h",
+        "joins": []
+      },
+      "b-p247-commands-code": {
+        "blocks": [
+          "b-p247-commands-code"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "ib\\cs lib\n\\graphics",
+            "replacement": "ib\\cs lib\\graphics"
+          }
+        ]
+      },
+      "list2": {
+        "blocks": [
+          "b-p248-list2-left-code",
+          "b-p248-list2-right-code"
+        ],
+        "format": "cpp",
+        "joins": [
+          {
+            "match": ", 또는 안보이게\n함",
+            "replacement": ", 또는 안보이게 함"
+          }
+        ]
+      },
+      "list3": {
+        "blocks": [
+          "b-p248-list3-left-code",
+          "b-p248-list3-right-code",
+          "b-p249-list3-left-code",
+          "b-p249-list3-right-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      }
+    },
+    "0018": {
+      "a-p271-empty-syntax": {
+        "blocks": [
+          "a-p271-empty-syntax"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p271-scatter-syntax": {
+        "blocks": [
+          "a-p271-scatter-syntax"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "list〉] TO\n〈arrary〉 ",
+            "replacement": "list〉] TO 〈arrary〉"
+          }
+        ]
+      },
+      "a-p271-gather-syntax": {
+        "blocks": [
+          "a-p271-gather-syntax"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "〉 ¦MEMVAR\n[FIELDS〈f",
+            "replacement": "〉 ¦MEMVAR [FIELDS〈f"
+          }
+        ]
+      },
+      "a-p271-copy-syntax": {
+        "blocks": [
+          "a-p271-copy-syntax"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "ry〉 [FIEL\nDS]〈field",
+            "replacement": "ry〉 [FIELDS]〈field"
+          },
+          {
+            "match": "[FOR〈expL\n1〉] [WHIL",
+            "replacement": "[FOR〈expL1〉] [WHIL"
+          }
+        ]
+      },
+      "list1": {
+        "blocks": [
+          "a-p272-list1-code"
+        ],
+        "format": "prg",
+        "joins": []
+      },
+      "a-p272-append-array-syntax": {
+        "blocks": [
+          "a-p272-append-array-syntax"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": " 〈arrary〉\n[FOR〈expL",
+            "replacement": " 〈arrary〉 [FOR〈expL"
+          }
+        ]
+      },
+      "a-p272-replace-syntax": {
+        "blocks": [
+          "a-p272-replace-syntax"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "eld〉 WITH\n〈expr〉 [A",
+            "replacement": "eld〉 WITH 〈expr〉 [A"
+          }
+        ]
+      },
+      "a-p272-append-blank-syntax": {
+        "blocks": [
+          "a-p272-append-blank-syntax"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p272-intensity-syntax": {
+        "blocks": [
+          "a-p272-intensity-syntax"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p272-lastkey-syntax": {
+        "blocks": [
+          "a-p272-lastkey-syntax"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p273-readkey-syntax": {
+        "blocks": [
+          "a-p273-readkey-syntax"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p273-updated-syntax": {
+        "blocks": [
+          "a-p273-updated-syntax"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p273-get-syntax": {
+        "blocks": [
+          "a-p273-get-syntax"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "ar〉 [OPTI\nONS]",
+            "replacement": "ar〉 [OPTIONS]"
+          }
+        ]
+      },
+      "list2": {
+        "blocks": [
+          "a-p273-list2-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p273-picture-syntax": {
+        "blocks": [
+          "a-p273-picture-syntax"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "list3": {
+        "blocks": [
+          "a-p274-list3-code-left",
+          "a-p274-list3-code-right"
+        ],
+        "format": "prg",
+        "joins": []
+      },
+      "a-p274-range-syntax": {
+        "blocks": [
+          "a-p274-range-syntax"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p275-valid-syntax": {
+        "blocks": [
+          "a-p275-valid-syntax"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p275-when-syntax": {
+        "blocks": [
+          "a-p275-when-syntax"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p275-default-syntax": {
+        "blocks": [
+          "a-p275-default-syntax"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p275-message-syntax": {
+        "blocks": [
+          "a-p275-message-syntax"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p275-window-syntax": {
+        "blocks": [
+          "a-p275-window-syntax"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "list4": {
+        "blocks": [
+          "a-p275-list4-code"
+        ],
+        "format": "prg",
+        "joins": []
+      },
+      "list5": {
+        "blocks": [
+          "b-p276-list5-code"
+        ],
+        "format": "prg",
+        "joins": []
+      },
+      "list6": {
+        "blocks": [
+          "b-p276-list6-code"
+        ],
+        "format": "prg",
+        "joins": []
+      },
+      "list7": {
+        "blocks": [
+          "b-p276-list7-code"
+        ],
+        "format": "prg",
+        "joins": []
+      },
+      "list8": {
+        "blocks": [
+          "b-p277-list8-code"
+        ],
+        "format": "prg",
+        "joins": []
+      },
+      "list9": {
+        "blocks": [
+          "b-p278-list9-code-left",
+          "b-p278-list9-code-right",
+          "b-p279-list9-code-left",
+          "b-p279-list9-code-right"
+        ],
+        "format": "prg",
+        "joins": []
+      }
+    },
+    "0019": {
+      "p285-alias-code": {
+        "blocks": [
+          "p285-alias-code"
+        ],
+        "format": "prg",
+        "joins": []
+      },
+      "p285-example1-code": {
+        "blocks": [
+          "p285-example1-code"
+        ],
+        "format": "prg",
+        "joins": []
+      },
+      "list1": {
+        "blocks": [
+          "p286-list1-code-main",
+          "p286-list1-code-display"
+        ],
+        "format": "prg",
+        "joins": []
+      },
+      "p286-list2-code": {
+        "blocks": [
+          "p286-list2-code"
+        ],
+        "format": "prg",
+        "joins": []
+      },
+      "p286-example2-code": {
+        "blocks": [
+          "p286-example2-code"
+        ],
+        "format": "prg",
+        "joins": []
+      }
+    },
+    "0020": {
+      "himem-a-p291-structure-code": {
+        "blocks": [
+          "himem-a-p291-structure-code"
+        ],
+        "format": "asm",
+        "joins": [
+          {
+            "match": "데이타의 길이,\n                      32비트 숫자",
+            "replacement": "데이타의 길이, 32비트 숫자"
+          }
+        ]
+      },
+      "list1": {
+        "blocks": [
+          "himem-a-p292-list1-code-left",
+          "himem-a-p292-list1-code-right",
+          "himem-a-p293-list1-code-left",
+          "himem-a-p293-list1-code-right",
+          "himem-b-p294-list1-code-left",
+          "himem-b-p294-list1-code-right"
+        ],
+        "format": "asm",
+        "joins": [
+          {
+            "match": "High Memory Manager Test\n                    Program 2.0",
+            "replacement": "High Memory Manager Test Program 2.0"
+          },
+          {
+            "match": "High Memory Manager is\n                    Installed - Version",
+            "replacement": "High Memory Manager is Installed - Version"
+          }
+        ]
+      },
+      "list2": {
+        "blocks": [
+          "himem-b-p294-list2-code-left",
+          "himem-b-p294-list2-code-right"
+        ],
+        "format": "h",
+        "joins": []
+      },
+      "list3": {
+        "blocks": [
+          "himem-b-p294-list3-code-left",
+          "himem-b-p294-list3-code-right",
+          "himem-b-p295-list3-code-left",
+          "himem-b-p295-list3-code-right"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "list4": {
+        "blocks": [
+          "himem-b-p296-list4-code-left",
+          "himem-b-p296-list4-code-right"
+        ],
+        "format": "mak",
+        "joins": []
+      }
+    },
     "0029": {
       "p351-date-command": {
         "blocks": [
@@ -162,6 +1005,13 @@
       "b-read-group",
       "b-p135-write-group",
       "b-p135-gray"
+    ],
+    "0014": [
+      "a-p226-ins-declaration",
+      "a-p227-ins-parameters",
+      "a-p227-del-declaration",
+      "a-p227-list1-code",
+      "b-p232-list2-code"
     ]
   }
 }

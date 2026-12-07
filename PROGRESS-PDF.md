@@ -13,6 +13,18 @@ unavailable in the transcription. All 20 reader displays, clipboard copies and
 downloads matched the exports at a 320-pixel viewport. Six articles with code
 remain for review.
 
+The August mapped-listing pass covers all 148 code blocks in 11 articles
+and produces 116 exports. In article 0013, the interpreter implementation
+follows eight panels on pages 221–224. Figure 3 has separate program and
+session exports. Figure 7 retains its unnumbered BASIC statements. In the
+HIMEM example, two assembly string literals continue on the following row.
+The Fox syntax examples recover split words such as FIELDS and OPTIONS,
+while the program examples retain explicit semicolon continuations and the
+printed omission markers. The B+ tree insertion declaration and parameters
+follow the order verified against the archived download. At a 320-pixel
+viewport all 116 reader displays, downloads and clipboard copies matched
+the exported bytes.
+
 ## January 1988 logical listings · 2026-12-07
 
 The first pass covers every restored code block in articles 0007, 0009, 0012, 0016, 0017, 0018, 0030, 0033 and 0034. The graphics editor BGV2 occupies 155 numbered BASIC lines across sixteen panels. Seven continuations split keywords, variable names, expressions or quoted strings. The unresolved graphic bands in its menu remain marked. The MSX screen commands in the Q&A section each occupy one logical line. In article 0016 the dBASE commands preserve the printed field names and delimiters, with explanatory prose available in the original article. Article 0033 retains C indentation and source newlines throughout its three files. Its DEMO transcription has ordinal 06 between 015 and 017. The exporter verifies that reading and retains the declaration on its own line. All 49 reader displays, downloads and clipboard copies matched the exported files at a 320-pixel viewport. Eight additional articles with code blocks remain.
