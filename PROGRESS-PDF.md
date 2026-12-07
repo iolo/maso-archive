@@ -5214,3 +5214,13 @@ repeats the same damaged label. The paper shows 75F0 followed by 75F8.
 The boundary records now identify the printed address ranges for all
 39 panels and retain the separate listing break between 9600 and the
 RECITER range command on page 172.
+
+The row-boundary review of both image-only listings is complete. In
+each of the 39 panels, the archived data-row count agrees with the
+printed start and end addresses at eight-byte intervals. SAM has 1,173
+addressed rows and 1,172 Keep boundaries. RECITER has 792 addressed
+rows and 791 Keep boundaries. These totals include panel transitions.
+The boundary records map the printed rows to draft line spans, skipping
+the SAM heading, RECITER range command, and blank draft lines. The short
+terminal SAM row at 9600 counts as one row. Payload glyphs retain their
+existing verification status.
