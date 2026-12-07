@@ -8198,3 +8198,8 @@ FORMAT statements 3, 5 and 7. The worked output confirms the best-fit
 message across compiler rows 45 and 46. Rows 55 and 56 continue one
 FORMAT through its four data headings. Verified all October PDF reader
 exports against the combined projection.
+
+September 1984 article 0032, 애플 한글 Listing 2. Added the two
+unverified glyph notes to the listing recipe with their panel IDs.
+Rechecked the address progression across the 21 panels from 0800 to
+2A00. Verified that the September exports match the combined reader.

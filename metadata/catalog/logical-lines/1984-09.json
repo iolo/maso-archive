@@ -5867,6 +5867,11 @@
               "2A00- FF"
             ]
           }
+        ],
+        "notes": [
+          "Keep all 1,088 boundaries, including the 20 panel transitions. The addressed rows advance by eight through the final row at 2A00.",
+          "Unverified transcription at 0830 (p225r03): AB is retained. A8 is the other reported reading.",
+          "Unverified transcription at 2989 (p231r03): the second byte of row 2988 is retained as 08. The left edge of the glyph is faint."
         ]
       }
     },
