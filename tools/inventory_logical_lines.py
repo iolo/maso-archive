@@ -284,6 +284,30 @@ def block_text(block):
                    + ('\n' if para.get('terminated') else '') for para in block['paragraphs'])
 
 
+def kept_rows_after_joins(physical, boundaries, target_index, exported):
+    """Follow reviewed newlines outside subsequent replacement spans."""
+    text = physical.removesuffix('\n')
+    positions = []
+    for index, boundary in enumerate(boundaries):
+        match = boundary['match']
+        start = text.find(match)
+        if start < 0 or text.find(match, start + 1) >= 0:
+            return None
+        if index == target_index:
+            positions = [start + offset for offset, char in enumerate(match) if char == '\n']
+        if boundary['decision'] == 'Join':
+            end = start + len(match)
+            if any(start <= offset < end for offset in positions):
+                return None
+            replacement = boundary['replacement']
+            delta = len(replacement) - len(match)
+            positions = [offset + delta if offset >= end else offset for offset in positions]
+            text = text[:start] + replacement + text[end:]
+    if not positions or text.removesuffix('\n') + '\n' != exported:
+        return None
+    return [text.count('\n', 0, offset) + 2 for offset in positions]
+
+
 def source_block_transitions(listing, blocks):
     """Locate block edges only when all source rows replay the entire export."""
     ids = listing['blocks']
@@ -487,6 +511,18 @@ def reader_inventory(data, projection):
                                 fragments.append(span)
                             else:
                                 excerpt_spans.append(dict(**span, decision=boundary['decision']))
+                if recipe.get('items') == listing['blocks'] and len(listing['blocks']) == 1:
+                    block_id = listing['blocks'][0]
+                    located = {d.get('boundary_index') for d in reviewed + passages + excerpt_spans}
+                    for index, boundary in enumerate(recipe['boundaries']):
+                        if (index in located or boundary['decision'] != 'Keep' or
+                                boundary['match'] in counts or boundary['match'] in listing['text']):
+                            continue
+                        rows = kept_rows_after_joins(block_text(blocks[block_id]), recipe['boundaries'],
+                                                    index, listing['text'])
+                        if rows and rows == list(range(rows[0], rows[-1] + 1)):
+                            passages.append(dict(first_row=rows[0] - 1, last_row=rows[-1],
+                                                 boundary_index=index, decision='Keep'))
                 if excerpt_spans:
                     record['catalog_passage_fragments'] = excerpt_spans
                 if fragments:

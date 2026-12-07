@@ -10508,3 +10508,12 @@ method share an identical body. The preceding double lux_a parameter
 locates the joined constructor body at row 31 of sspace.hpp. Replayed
 the header recipe against its restored block and verified identical
 export text. The comparison added 12 reader locations.
+
+January, February and November 1987. Traced five Keep passages whose
+edge text changes during a later Join. Replayed the ordered recipe
+from its restored source block, tracked the surviving newlines and
+compared the full result to the export. January article 0032 keeps
+the breaks before the second monitor command and CTRL-C. February
+article 0027 keeps the numbered statements after the reconstructed
+VPOKE. November article 0023 keeps the AutoLISP passages at rows
+17–55 and 55–123 around the joined prompt strings.
