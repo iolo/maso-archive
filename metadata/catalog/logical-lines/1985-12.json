@@ -101,6 +101,109 @@
         "format": "bas"
       }
     },
+    "0017": {
+      "mini-dos": {
+        "items": [
+          "asm191-1"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "first": 1,
+          "rows": 751,
+          "prefix": "(?P<ordinal>\\d+) "
+        }
+      },
+      "mini-dos-dump": {
+        "items": [
+          "hex198c-1"
+        ],
+        "format": "txt"
+      }
+    },
+    "0018": {
+      "disassembler": {
+        "items": [
+          "list1-210-left-1"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "first": 0,
+          "rows": 1341,
+          "prefix": "(?P<ordinal>\\d{4}) [0-9A-F]{4}(?: [0-9A-F]{2,8}(?= |$))?",
+          "source_column": 21,
+          "object_continuations": 41
+        }
+      },
+      "input": {
+        "items": [
+          "list2-223-left-1"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "first": 0,
+          "rows": 279,
+          "prefix": "(?P<ordinal>\\d{4}) [0-9A-F]{4}(?: [0-9A-F]{2,8}(?= |$))?",
+          "source_column": 21,
+          "object_continuations": 0
+        }
+      },
+      "styx-monitor": {
+        "items": [
+          "list3-226-left-1"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "first": 0,
+          "rows": 1071,
+          "prefix": "(?P<ordinal>\\d{4}) [0-9A-F]{4}(?: [0-9A-F]{2,8}(?= |$))?",
+          "source_column": 21,
+          "object_continuations": 20
+        }
+      }
+    },
+    "0022": {
+      "bell-6502": {
+        "items": [
+          "bell-1"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "first": 1,
+          "rows": 9,
+          "prefix": ".{14}(?P<ordinal>\\d) "
+        }
+      },
+      "bell-z80": {
+        "items": [
+          "z-list-1"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "first": 1,
+          "rows": 9,
+          "prefix": "(?P<ordinal>\\d{4})  (?:[0-9A-F]{4}(?: [0-9A-F]{2})*)?",
+          "source_column": 22
+        }
+      },
+      "apple-dump": {
+        "items": [
+          "apple1-1"
+        ],
+        "format": "txt"
+      },
+      "spc-dump": {
+        "items": [
+          "spc1-1"
+        ],
+        "format": "txt"
+      },
+      "basic-monitor": {
+        "items": [
+          "mon1-1"
+        ],
+        "format": "bas"
+      }
+    },
     "0025": {
       "corrected-lines": {
         "items": [

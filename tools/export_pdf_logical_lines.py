@@ -2,6 +2,7 @@
 import argparse
 import hashlib
 import json
+import re
 from pathlib import Path
 
 from tools.export_april_1984_logical_lines import logical_text
@@ -411,6 +412,26 @@ def project_numbered_panels(spec, corrections, folder):
     return text, len(text.splitlines())
 
 
+def scan_assembly_source(text, layout):
+    statements = []
+    continuations = 0
+    for row in text.splitlines():
+        if layout.get('object_continuations') and re.fullmatch(r'     [0-9A-F]{4} (?:[0-9A-F]{2}){1,4}', row):
+            continuations += 1
+            continue
+        prefix = re.match(layout['prefix'], row)
+        ordinal = layout['first'] + len(statements)
+        if prefix is None or int(prefix['ordinal']) != ordinal:
+            raise ValueError(f'Unexpected assembly columns at ordinal {ordinal}: {row}')
+        start = layout.get('source_column', prefix.end())
+        if row[prefix.end():start].strip() or prefix.end() > start:
+            raise ValueError(f'Unexpected assembly gutter at ordinal {ordinal}: {row}')
+        statements.append(row[start:])
+    if len(statements) != layout['rows'] or continuations != layout.get('object_continuations', 0):
+        raise ValueError('Assembly printout extent changed')
+    return '\n'.join(statements) + '\n'
+
+
 def export_reading_items(plan, output, reader):
     catalog = ROOT / 'metadata/catalog/scan-restoration' / plan['volume']
     counts = {}
@@ -439,6 +460,8 @@ def export_reading_items(plan, output, reader):
                 if not ids or ids != [i for i in code if i in ids]:
                     raise ValueError(f'{key}/{group}: missing or reordered reader items')
                 text = logical_text([code[i] for i in ids], spec)
+                if 'scan_assembly_columns' in spec:
+                    text = scan_assembly_source(text, spec['scan_assembly_columns'])
                 if 'numbered_rem_source' in spec:
                     first, last, step = spec['numbered_rem_source']
                     statements = []

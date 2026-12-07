@@ -89,3 +89,17 @@ The eight spaces inside its blank-string constant survive export.
 All 60 December downloads matched the generated reader text. Five
 code-bearing articles and the volume-wide embedded-example and browser
 checks remain.
+
+### Mini DOS, Styx Monitor and the input guide
+
+Mini DOS retains all 751 source lines and matches the archived source
+review after removing the printed ordinal. The three Z80 listings
+on pages 210–236 yield 1,341, 279 and 1,071 source lines. The first
+and third printouts include 41 and 20 additional rows containing only
+object bytes. Those rows remain in the archive. Each numbered row
+with an empty source field becomes a blank assembly line.
+
+The input guide includes both nine-line bell examples, the Apple and SPC
+dumps and the MSX BASIC monitor. All 70 December downloads matched their
+reader text. The MSX feature and the program-protection article still
+require review, including the latter's image-only listings 6 and 7.
