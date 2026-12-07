@@ -127,3 +127,10 @@ pairs each of four expressions with its Korean gloss on the same row.
 The EXECUTE discussion explicitly identifies three equivalent examples
 and explains each beside its invocation. Keep the five internal breaks
 in these two annotated text exports.
+
+September 1985 article 0012, CP/M editor tutorial. Keep the two pattern
+command forms on separate rows. The six-row replacement session preserves
+the command, both prompts and their answers, the annotated confirmation,
+the count and the continuation prompt. The file-insertion example shows
+four period-terminated facts, one per row below FILE INSERT. All three
+text exports retain their restored block references in the September catalog.

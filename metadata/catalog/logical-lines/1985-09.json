@@ -799,6 +799,23 @@
         ],
         "format": "txt"
       }
+    },
+    "0012": {
+      "pattern-command-forms": {
+        "block": "replace-1",
+        "excerpt": ": PA R[S]\n: PA D[S]",
+        "format": "txt"
+      },
+      "pattern-replace-session": {
+        "block": "replace-screen-labels",
+        "excerpt": ":PA RS\nPATTERN :know\nREPLACE :####\nY 입력(∧는 커서의 위치)\n002 PATTERNS CHANGED.\nC/R TO CONTINUE",
+        "format": "txt"
+      },
+      "inserted-facts": {
+        "block": "file-screen-labels",
+        "excerpt": "same(a,b) .\nsame(b,c) .\nsame(c,d) .\nsame(b,d) .",
+        "format": "txt"
+      }
     }
   },
   "figure_code_regions": {
