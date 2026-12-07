@@ -2609,6 +2609,701 @@
           "Line 150 splits the hexadecimal character code &HDD between the two Ds. Line 691 starts a separate statement at the head of the final column. Line 10 reads BUG BADER while line 40 displays BUG VADER."
         ]
       }
+    },
+    "0012": {
+      "devastator": {
+        "anchor": "de-closing",
+        "format": "bas",
+        "panels": [
+          {
+            "region": "de-listing-p66-left",
+            "sha256": "57755af5dba29612f390d0dde031e2fcf2090ab63492fe892b5c1c98eaef7710",
+            "lines": [
+              "0 LOMEM: 24576",
+              {
+                "rows": [
+                  "5 TEXT : HOME : VTAB 10: HTAB 15: PRINT",
+                  "\"READING DATA\""
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "10 GOSUB 8000",
+              {
+                "rows": [
+                  "15 HGR : POKE - 16302,0:EX = 140:EY =",
+                  "90:Q = 1:DL = 10"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "20 SCALE= 1: ROT= 0",
+              "25 CALL 6400",
+              {
+                "rows": [
+                  "30 HCOLOR= 7: HPLOT 0,100 TO 91,100 TO",
+                  "91,130 TO 189,130 TO 189,100 TO 279",
+                  ",100"
+                ],
+                "separators": [
+                  " ",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "35 HPLOT 91,100 TO 0,191: HPLOT 189,10",
+                  "0 TO 279,191"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "40 HPLOT 91,130 TO 30,191: HPLOT 189,1",
+                  "30 TO 249,191"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "45 GOTO 3999",
+              "50 I = I + 1: IF I > 3 THEN I = 1",
+              "55 ON I GOTO 100,200,300",
+              {
+                "rows": [
+                  "100 HCOLOR= 7: GOSUB 1000: HCOLOR= 4: GOSUB",
+                  "3000: RETURN"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "200 HCOLOR= 7: GOSUB 2000: HCOLOR= 4: GOSUB",
+                  "1000: RETURN"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "300 HCOLOR= 7: GOSUB 3000: HCOLOR= 4: GOSUB",
+                  "2000: RETURN"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "1000 HPLOT 0,105 TO 84,105: HPLOT 86,1",
+                  "07 TO 86,132: HPLOT 88,134 TO 190,1",
+                  "34: HPLOT 192,132 TO 192,106: HPLOT",
+                  "195,105 TO 279,105"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  " "
+                ]
+              },
+              "1010 RETURN",
+              {
+                "rows": [
+                  "2000 HPLOT 0,125 TO 63,125: HPLOT 65,1",
+                  "27 TO 65,153: HPLOT 69,155 TO 210,1",
+                  "55: HPLOT 212,152 TO 212,127: HPLOT",
+                  "216,125 TO 279,125"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  " "
+                ]
+              },
+              "2010 RETURN",
+              {
+                "rows": [
+                  "3000 HPLOT 0,155 TO 33,155: HPLOT 35,1",
+                  "57 TO 35,183: HPLOT 38,185 TO 241,1",
+                  "85: HPLOT 243,182 TO 243,157: HPLOT",
+                  "245,155 TO 279,155"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  " "
+                ]
+              },
+              "3010 RETURN",
+              "3999 X = 140:Y = 90",
+              {
+                "rows": [
+                  "4000 HCOLOR= 0: SCALE= 1: DRAW 1 AT X,",
+                  "Y:PX = X:PY = Y"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "4010 X = PDL (0)",
+              {
+                "rows": [
+                  "4020 Y = PDL (1): IF Y > 124 THEN Y =",
+                  "124"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "4030 IF Y < 6 THEN Y = 6",
+              "4040 IF Y > 95 AND X < 165 THEN 4060",
+              {
+                "rows": [
+                  "4050 IF Y > 94 THEN HCOLOR= 7:X = PX:",
+                  "Y = PY: DRAW 1 AT PX,PY: GOSUB 50"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "4060 HCOLOR= 7: DRAW 1 AT X,Y",
+              "4070 GOSUB 50",
+              "4090 IF ABS (EY - Y) > 9 THEN 4120",
+              {
+                "rows": [
+                  "4100 IF T = 3 AND EX - X > 3 AND EX -",
+                  "X < 13 AND ABS (EY - Y) < 6 THEN 5000"
+                ],
+                "separators": [
+                  " "
+                ]
+              }
+            ]
+          },
+          {
+            "region": "de-listing-p66-right",
+            "sha256": "5ac4122c7021e02626ca75a4416edb10be3d463ef4b5293257a320fad8cd96f3",
+            "lines": [
+              {
+                "rows": [
+                  "4110 IF T = 4 AND EX - X > - 9 AND EX",
+                  "- X < 13 THEN 5000"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "4120 IF F = 0 THEN 4140",
+              {
+                "rows": [
+                  "4130 HCOLOR= 0: SCALE= SC: DRAW SS AT",
+                  "EX,EY"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "4140 W = INT ( RND (1) * 2) + 1: IF W =",
+                  "2 THEN W = - 1"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "4150 EX = EX + W * INT ( RND (1) * 30)",
+                  ":EY = EY + W * INT ( RND (1) * 20)"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "4160 IF EX < 0 THEN EX = 0",
+              "4170 IF EX > 260 THEN EX = 260",
+              "4180 IF EY < 8 THEN EY = 8",
+              "4190 IF EY > 121 THEN EY = 121",
+              "4200 IF EX > 95 AND EX < 165 THEN 4220",
+              "4210 IF EY > 90 THEN EY = 90",
+              {
+                "rows": [
+                  "4220 DI = DI + Q * INT ( RND (1) * 20)",
+                  ": IF DI > 100 THEN DI = 100: IF INT",
+                  "( RND (1) * 2) = 0 THEN Q = - 1"
+                ],
+                "separators": [
+                  "",
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "4230 IF DI < 0 THEN DI = 0: IF INT ( RND",
+                  "(1) * 2) = 0 THEN Q = 1"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "4240 IF DI < 30 THEN SC = 1:SS = 2",
+              {
+                "rows": [
+                  "4250 IF DI > 30 AND DI < 70 THEN SC =",
+                  "2:SS = 2"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "4260 IF DI > 71 THEN SC = 1:SS = 3",
+              {
+                "rows": [
+                  "4270 HCOLOR= 7: SCALE= SC: DRAW SS AT",
+                  "EX,EY"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "4280 T = SS + SC",
+              "4290 F = 1",
+              "4300 TI = TI + 1",
+              "4310 IF TI > DL THEN 10000",
+              "4320 CALL 6400",
+              "4330 GOTO 4000",
+              "5000 HCOLOR= 0: DRAW 1 AT X,Y",
+              {
+                "rows": [
+                  "5010 HCOLOR= 7: FOR I = SC TO SC + 15:",
+                  "SCALE= I: DRAW SS AT EX,EY: POKE 6",
+                  "952,15 + I: POKE 6953,3: CALL 6954:",
+                  "NEXT"
+                ],
+                "separators": [
+                  " ",
+                  "",
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "5020 HCOLOR= 0: FOR I = SC TO SC + 15:",
+                  "SCALE= I: DRAW SS AT EX,EY: POKE 6",
+                  "952,30 + I: POKE 6953,3: CALL 6954:",
+                  "NEXT"
+                ],
+                "separators": [
+                  " ",
+                  "",
+                  " "
+                ]
+              },
+              "5030 SR = SR + 10 * (101 - DI)",
+              "5040 CALL 6400",
+              "5050 DI = 0",
+              {
+                "rows": [
+                  "5060 EX = INT ( RND (1) * 60) + 95:EY =",
+                  "INT ( RND (1) * 80): HCOLOR= 7"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "5070 FOR I = 20 TO 1 STEP - 1: ROT= 1",
+                  ".05 * I - 1: SCALE= I: DRAW 2 AT EX",
+                  ",EY: POKE 6952,I + 40: POKE 6953,3:",
+                  "CALL 6954: NEXT"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "5080 HCOLOR= 0: FOR I = 20 TO 1 STEP -",
+                  "1: ROT= 1.05 * I - 1: SCALE= I: DRAW",
+                  "2 AT EX,EY: POKE 6952,20 + I: POKE",
+                  "6953,3: CALL 6954: NEXT"
+                ],
+                "separators": [
+                  " ",
+                  " ",
+                  " "
+                ]
+              }
+            ]
+          },
+          {
+            "region": "de-listing-p67-left",
+            "sha256": "a8c57d537fee5d2f334e6f28fa2c960b1d497afc9fbf5ee031b9517b3dc3e809",
+            "lines": [
+              "5090 DD = DD + 1",
+              {
+                "rows": [
+                  "5100 IF (DD / 4) = INT (DD / 4) THEN",
+                  "DL = DL - 2"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "5110 IF DL < 2 THEN DL = 2",
+              "5120 TI = 0",
+              "5130 GOTO 20",
+              "8000 I = 768",
+              "8010 POKE 232,0: POKE 233,3",
+              "8020 READ A: IF A = - 1 THEN 9030",
+              "8030 POKE I,A:I = I + 1: GOTO 8020",
+              {
+                "rows": [
+                  "9000 DATA 3,0,8,0,31,0,43,0,45,45,45,4",
+                  "5,45,64,36,164,146,82,41,45,45,45,4",
+                  "5,221,219,219,219,210,54,54,0"
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "9010 DATA 36,37,45,45,46,54,54,55,63,6",
+                  "3,60,36,0,36,36,45,36,45,45,36,45,4",
+                  "5,45,54,45,45,54,45,54,54,54,54,63"
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "9020 DATA 54,63,63,54,63,63,63,36,63,6",
+                  "3,36,63,36,36,0,-1"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "9030 AD = 6448",
+              {
+                "rows": [
+                  "9040 FOR I = 0 TO 1: FOR J = 0 TO 1: FOR",
+                  "K = 0 TO 7: POKE AD + (I * 16 + J *",
+                  "8) + K,32 + (4 * K) + I: NEXT : NEXT",
+                  ": NEXT"
+                ],
+                "separators": [
+                  " ",
+                  " ",
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "9050 FOR K = 0 TO 7: POKE AD + (I * 16",
+                  ") + K,32 + (4 * K) + I: NEXT"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "9060 FOR Q = 0 TO 4: FOR J = 0 TO 7: IF",
+                  "(Q / 2) = INT (Q / 2) THEN W = 0: GOTO",
+                  "9080"
+                ],
+                "separators": [
+                  " ",
+                  " "
+                ]
+              },
+              "9070 W = 1",
+              {
+                "rows": [
+                  "9080 POKE AD + (I * 15) + 10 + J + (8 *",
+                  "Q),128 * W"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "9090 NEXT : NEXT",
+              {
+                "rows": [
+                  "9299 FOR I = 6400 TO 6447: READ A: POKE",
+                  "I,A: NEXT : GOTO 9399"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "9300 DATA 32,74,255,169,0,168,170,133,",
+                  "0,164,0,185, 48, 25,133,4,185,88,25",
+                  ",133,3,160,17,189"
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "9310 DATA 128,25,17,3,145,3,232,200,1",
+                  "92,23,208,243,230,0,165,0,201,40,20",
+                  "8,221, 32,63,255,96"
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "9399 FOR I = 6528 TO 6974: READ A: POKE",
+                  "I,A: NEXT : RETURN"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "9400 DATA 0,0,124,15,0,0,0,64,15,124,0",
+                  ",0,0,112,1,96,3,0,0,60,14,0,15,0,0,",
+                  "14,31,56,28,0,0,7,59,124,56,0,64,3,",
+                  "119,111,112,0,64,1,6,96,96,0,96,1,6",
+                  ",96,96,1,112,0,7,96,64,3"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "9410 DATA 56,0,3,48,0,7,24,0,3,48,0,6,",
+                  "24,0,3,24,0,6,28,0,7,24,0,14,12,0,6",
+                  ",24,0,12,14,0,6,48,0,28,6,0,102,55,",
+                  "0,24,6,0,110,60,0,24,6,0,124,124,0,",
+                  "24,6,0,56,64,1,24"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              }
+            ]
+          },
+          {
+            "region": "de-listing-p67-right",
+            "sha256": "4498f959517bd1ca99843ddf9abe8c2b50f00755dbdc093e916e60938ec4d2e1",
+            "lines": [
+              {
+                "rows": [
+                  "9420 DATA 6,0,112,0,3,24,6,0,96,1,0,2",
+                  "4,6,0,64,1,0,24,6,0,96,7,0,24,14,0,",
+                  "112,12,0,28,12,0,48,12,0,12,28,0,24",
+                  ",24,0,14,24,0,24,24,0,6,24,0,24,28,",
+                  "0,6,56,0,56,12,0,7"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "9430 DATA 112,0,48,14,64,3,96,1,112,6",
+                  ",96,1,64,1,96,7,96,0,64,3,96,3,112,",
+                  "0,0,7,96,3,56,0,0,14,96,3,28,0,0,60",
+                  ",96,1,15,0,0,112,1,96,3,0,0,64,15,1",
+                  "24,0,0,0,0,124,15,0,0"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "9500 DATA 32,74,255,169,0,133,1,133,5,",
+                  "162,5,181,78,149,6,202,208,249,169,",
+                  "0,133,4,32,180,26,230,4,165,4,201,1",
+                  "27,208,245,230,1,165,1,201,3,208,23",
+                  "3,169,0,133,4"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "9510 DATA 32,219,26,230,4,165,4,201,",
+                  "127,208,245,230,5,165,5,201,5,208,2",
+                  "33,32 ,63,255,96,32,255,26,41,63,20",
+                  "1,39,16,247,170,189,48,25 ,133,3,18",
+                  "9,88, 25 ,133,2,32,255"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "9520 DATA 26,41,7,201,7,240,247,24,10",
+                  "5,17,168,32 ,255,26,145,2,96,32,255",
+                  ",26,41,63,201,39,16,247,170,189,48,",
+                  "25,133,3,189,88,25,133,2,32,255,26,",
+                  "41,63,201,39,16"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "9530 DATA 247,168,32,255,26,145,2,96,",
+                  "32,14,27,133,12,32,14,27,10,10,10,1",
+                  "0,5,12,96,56,165,7,101,10,101,11,13",
+                  "3,6,162,4,181,6,149,7,202,16,249,16",
+                  "5,6,41,15,141,48,192,96"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "9600 DATA 0,0,173,48,192,136,208,5,206",
+                  ",41,27,240,9,202,208,245,174,40,27,",
+                  "76,42,27,96"
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "10000 HCOLOR= 7: SCALE= 1: FOR I = 127",
+                  "TO 20 STEP - 5: ROT= I: DRAW 2 AT",
+                  "135,I: HCOLOR= 0: ROT= I + 5: DRAW",
+                  "2 AT 135,I + 5: HCOLOR= 7: NEXT"
+                ],
+                "separators": [
+                  " ",
+                  " ",
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "10010 FOR I = 1 TO 7 STEP 2: HPLOT 135",
+                  "+ I,0 TO 135 + I,130: HPLOT 135 -",
+                  "I,0 TO 135 - I,130: NEXT"
+                ],
+                "separators": [
+                  " ",
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "10020 CALL 6768: HOME : VTAB 21: HTAB",
+                  "7: PRINT \"YOU MADE \"SR\" POINTS BEFO",
+                  "RE\"; VTAB 22: HTAB 9: PRINT \"PLANET",
+                  "ARY DESTRUCTION\""
+                ],
+                "separators": [
+                  " ",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "10030 VTAB 23: PRINT \"PRESS BUTTON (0)",
+                  "FOR ANOTHER CHANCE TO \";"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "10040 VTAB 24: HTAB 15: PRINT \"SAVE EA",
+                  "RTH\";"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "10050 POKE - 16301,0",
+              {
+                "rows": [
+                  "10060 IF PEEK ( - 16287) > 127 THEN 1",
+                  "0060"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "10070 IF PEEK ( - 16287) < 128 THEN 1",
+                  "0070"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "10080 CLEAR : GOTO 15"
+            ]
+          }
+        ],
+        "notes": [
+          "5080 starts in de-listing-p66-right. Its last two rows come from de-listing-p67-left. The leading 2 on page 67 is the shape argument to DRAW.",
+          "10030 joins the quoted prompt with a space between (0) and FOR. The following numbered line prints the remainder of the message."
+        ]
+      }
     }
   },
   "volume": "1984-10"
