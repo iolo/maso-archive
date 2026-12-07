@@ -12127,7 +12127,7 @@
           }
         ]
       },
-      "address-book-main-through-10110": {
+      "address-book-main": {
         "anchor": "listings-main-listing-caption",
         "format": "bas",
         "panels": [
@@ -14253,6 +14253,491 @@
                 ]
               }
             ]
+          },
+          {
+            "region": "ab165-list-right",
+            "segment": "ending",
+            "sha256": "b4bf9a6d22da5975b43cab3c46f2ab7ec3d1b923ff8d8222270b80553eaadb11",
+            "lines": [
+              "10120 IF NA$ < > \"\" THEN 10200",
+              "10130 VTAB 3: HTAB 12",
+              "10140 PRINT LI$;: HTAB 1",
+              {
+                "rows": [
+                  "10150 PRINT \" 자료  \";J2$;\"  끝내",
+                  "겠읍니까 ? (Y/N)\";"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "10160 HTAB 32: GET A$",
+              "10170 IF A$ = \"Y\" THEN RETURN",
+              {
+                "rows": [
+                  "10180 IF A$ = \"N\" THEN VTAB 4: HTAB",
+                  "1: PRINT LI$: GOTO 10070"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "10190 PRINT BL$;BL$;: GOTO 10160",
+              "10200 VTAB 3: HTAB 11: PRINT LI$",
+              "10210 VTAB 3: HTAB 12",
+              "10220 T = VAL ( RIGHT$ (NA$,1))",
+              {
+                "rows": [
+                  "10230 IF T = 0 THEN PRINT KO$;N",
+                  "A$;: GOTO 10250"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "10240 PRINT KO$; LEFT$ (NA$, LEN",
+                  "(NA$) - 1);\" <\";T;\">\";"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "10250 HTAB 26: PRINT EN$;\"Right",
+                  "? (Y/N)\";"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "10260 HTAB 35: GET A$",
+              "10270 HTAB 26: PRINT LI$",
+              "10280 IF A$ < > \"Y\" THEN 10070",
+              "10290 GOSUB 600",
+              "10300 GOSUB 700",
+              "10310 RETURN",
+              "11000 REM",
+              "11001 REM 자료 입출력 Routine",
+              "11002 REM",
+              "11010 PRINT D$",
+              "11100 IF CO < > 1 THEN 11200",
+              {
+                "rows": [
+                  "11110 SE$ = \"\":AD$ = \"\":TE$ = \"",
+                  "-\""
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "11120 BD$ = \"YY/MM/DD\":DA$ = \"*\"",
+              "11200 VTAB 4: HTAB 1",
+              "11210 PRINT \"2) 성별 : \";",
+              {
+                "rows": [
+                  "11220 IF SE$ = \"M\" THEN PRINT \"",
+                  "남\";"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "11230 IF SE$ = \"F\" THEN PRINT \"",
+                  "여\";"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "11240 IF CO < > 4 THEN HTAB 28",
+                  ": PRINT \"<남=M /여=F>\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "11300 VTAB 5: HTAB 1: PRINT LI$;",
+              "11310 VTAB 5: HTAB 1",
+              {
+                "rows": [
+                  "11320 PRINT \"3) 주소 : \";KO$;AD",
+                  "$;EN$"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "11400 VTAB 6: HTAB 1",
+              "11410 PRINT \"4) 전화 : \";",
+              {
+                "rows": [
+                  "11420 IF TE$ < > \"*\" THEN PRINT",
+                  "TE$;"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "11430 IF CO < > 4 THEN HTAB 28"
+            ]
+          },
+          {
+            "region": "ab166-list-left",
+            "segment": "ending",
+            "sha256": "4358141eb3cbc1d9b8db5bd53e290d7f7776860392285217ab89c28572e4a74c",
+            "lines": [
+              "11500 VTAB 7: HTAB 1",
+              {
+                "rows": [
+                  "11510 PRINT \"5) 생일 : \"; LEFT$",
+                  "(BD$,8);"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "11515 HTAB 23: PRINT \"     \";",
+              {
+                "rows": [
+                  "11520 IF LEN (BD$) = 10 THEN HTAB",
+                  "23: PRINT \"(음)\";"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "11525 PRINT",
+              {
+                "rows": [
+                  "11530 IF CO < > 4 THEN PRINT \"",
+                  "      음력인 경우는  YY/MM/",
+                  "DD/*\""
+                ],
+                "separators": [
+                  " ",
+                  ""
+                ]
+              },
+              "11600 VTAB 9: HTAB 1",
+              "11610 PRINT \"6) 비고 : \";LI$",
+              "11620 VTAB 9",
+              {
+                "rows": [
+                  "11630 IF DA$ = \"*\" AND CO < > 4",
+                  "THEN HTAB 28: PRINT \"< 없으",
+                  "면 * >\""
+                ],
+                "separators": [
+                  " ",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "11640 IF DA$ < > \"*\" THEN HTAB",
+                  "12: PRINT KO$;DA$;EN$;"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "11650 IF CO = 4 THEN RETURN",
+              "11660 IF CO = 1 THEN 12200",
+              {
+                "rows": [
+                  "11700 LE$ = NA$ + AD$ + TE$ + BD$",
+                  "+ DA$"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "11710 IF LEN (LE$) < 114 THEN 1",
+                  "1760"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "11720 VTAB 11: HTAB 40: PRINT LI",
+                  "$;"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "11725 VTAB 11: HTAB 5",
+              "11730 PRINT BL$;BL$;E3$",
+              "11740 PRINT \"       \";E0$;",
+              "11750 GET A$",
+              {
+                "rows": [
+                  "11755 VTAB 11: HTAB 1: PRINT LI$",
+                  "; LEFT$ (LI$,39);"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "11756 GOTO 12200",
+              "11760 VTAB 12: HTAB 1: INVERSE",
+              {
+                "rows": [
+                  "11770 PRINT BL$;\"   이상이 없으",
+                  "면  (Y/N/Q)  ,Q=취소    \";: NORMAL"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "11780 VTAB 12: HTAB 21: GET A$",
+              {
+                "rows": [
+                  "11790 IF A$ = \"Y\" OR A$ = \"Q\" THEN",
+                  "VTAB 11: PRINT D$: RETURN"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "11800 IF A$ = \"N\" THEN 12200",
+              "11810 PRINT BL$;BL$;: GOTO 11780",
+              "12200 VTAB 4: HTAB 12:T$ = SE$",
+              "12210 GET SE$",
+              {
+                "rows": [
+                  "12220 IF SE$ = CR$ AND T$ < > \"",
+                  "\" THEN SE$ = T$: GOTO 12300"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "12230 IF SE$ < > \"M\" AND SE$ <",
+                  "> \"F\" THEN PRINT BL$;BL$;:",
+                  "GOTO 12210"
+                ],
+                "separators": [
+                  " ",
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "12240 IF SE$ = \"M\" THEN PRINT \"",
+                  "남\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "12250 IF SE$ = \"F\" THEN PRINT \""
+            ],
+            "heading": [
+              ": PRINT \"< 없으면 * >\""
+            ]
+          },
+          {
+            "region": "ab166-list-right",
+            "segment": "ending",
+            "sha256": "2c57b7fe9f83333fbd521130d895b71c9d85daead980916314fa35be81fe432c",
+            "lines": [
+              "12300 T$ = AD$",
+              {
+                "rows": [
+                  "12310 VTAB 5: HTAB 12: PRINT KO$",
+                  ";"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "12320 INPUT \"\";AD$",
+              {
+                "rows": [
+                  "12330 IF AD$ = \"\" AND T$ < > \"\"",
+                  "THEN AD$ = T$: GOTO 12400"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "12340 IF AD$ = \"\" THEN PRINT BL",
+                  "$;BL$;: GOTO 12310"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "12345 VTAB 5: HTAB 12: PRINT LEFT$",
+                  "(LI$,27);"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "12350 VTAB 5: HTAB 12: PRINT KO$",
+                  ";AD$;EN$;"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "12400 T$ = TE$",
+              "12410 VTAB 6: HTAB 12",
+              "12420 INPUT \"\";TE$",
+              {
+                "rows": [
+                  "12430 IF TE$ = \"\" AND T$ = \"",
+                  "\" THEN TE$ = \"*\": GOTO 12450"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "12440 IF TE$ = \"\" THEN TE$ = T$:",
+                  "GOTO 12500"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "12450 VTAB 6: HTAB 12: PRINT \"",
+                  "        \";"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "12460 IF TE$ = \"*\" THEN 12500",
+              "12470 HTAB 12: PRINT TE$",
+              "12500 T$ = BD$",
+              {
+                "rows": [
+                  "12510 VTAB 7: HTAB 12: INPUT \"\";",
+                  "BD$"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "12520 IF BD$ = \"\" AND T$ = \"YY/M",
+                  "M/DD\" THEN PRINT BL$;BL$;: GOTO",
+                  "12510"
+                ],
+                "separators": [
+                  "",
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "12530 IF BD$ = \"\" THEN BD$ = T$:",
+                  "GOTO 12600"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "12540 A = LEN (BD$)",
+              {
+                "rows": [
+                  "12550 IF A < > 8 AND A < > 10 THEN",
+                  "PRINT BL$;BL$;: GOTO 12510"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "12560 VTAB 7: HTAB 12",
+              {
+                "rows": [
+                  "12570 IF A = 8 THEN PRINT BD$;\"",
+                  "       \""
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "12580 IF A = 10 THEN PRINT LEFT$",
+                  "(BD$,8);\"  (음)\""
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "12600 T$ = DA$",
+              {
+                "rows": [
+                  "12610 VTAB 9: HTAB 12: PRINT KO$",
+                  ";"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "12620 INPUT \"\";DA$",
+              {
+                "rows": [
+                  "12630 IF DA$ = \"\" THEN DA$ = T$:",
+                  "GOTO 12660"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "12640 VTAB 9: HTAB 12: PRINT LI$",
+                  ";LI$;"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "12650 IF DA$ < > \"*\" THEN VTAB",
+                  "9: HTAB 12: PRINT KO$;DA$;EN",
+                  "$"
+                ],
+                "separators": [
+                  " ",
+                  ""
+                ]
+              },
+              "12660 GOTO 11700"
+            ],
+            "heading": [
+              "여\""
+            ]
           }
         ],
         "joins": [
@@ -14275,6 +14760,14 @@
           {
             "match": "제목을 기입하십시\n오.\"",
             "replacement": "제목을 기입하십시오.\""
+          },
+          {
+            "match": "11430 IF CO < > 4 THEN HTAB 28\n: PRINT \"< 없으면 * >\"",
+            "replacement": "11430 IF CO < > 4 THEN HTAB 28: PRINT \"< 없으면 * >\""
+          },
+          {
+            "match": "12250 IF SE$ = \"F\" THEN PRINT \"\n여\"",
+            "replacement": "12250 IF SE$ = \"F\" THEN PRINT \"여\""
           }
         ]
       }
