@@ -1968,7 +1968,14 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 124
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "78:             xbox((x1+x2)/2-i-1,(y1+y2)/2-1-j,\n79:                  (x1+x2)/2+1+i,(y1+y2)/2+1+j,n-20);",
+            "reason": "The xbox call aligns its second coordinate pair beneath the first."
+          }
+        ]
       },
       "listing2": {
         "blocks": [
@@ -1980,7 +1987,14 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 24
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "21: int  xpopup    (int x,int x2,int y,\n22:                 char *menu[],int old,int line);\n23: int  xpulldown (int x,int x2,int y,char *menu[],int num[],\n24:                 int count,int start,int old,int line);",
+            "reason": "The xpopup and xpulldown prototypes each continue on an indented numbered row."
+          }
+        ]
       },
       "listing3": {
         "blocks": [
@@ -1996,7 +2010,14 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 352
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "327:                  old=xpulldown(x+4,0,y+sel+1,menu,num,\n328:                     count,-(num[now+sel-1])-1,1,line);",
+            "reason": "The recursive xpulldown call places the remaining arguments on an indented numbered row."
+          }
+        ]
       },
       "listing4": {
         "blocks": [
@@ -2010,7 +2031,14 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 108
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "32:            { \"XsOFT\"    ,\"File\"   ,\"Edit\"  ,\n33:              \"Run\"      ,\"Compile\",\"\"         },\n34:            { \"First\"    ,\"Second\" ,\"Third\" ,\n35:              \"F~ourth\"  ,\"\"        ,\"\"        },\n36:            { \"Computer\",\"Human\"   ,\"Animal\"  ,\n37:              \"Other\"   ,\"\"        ,\"\"        },\n38:            { \"Dos\"     ,\"Windows\" ,\"OS/2\"    ,\n39:              \"System\"  ,\"\"        ,\"\"        },\n40:            { \"LRMe\"    ,\"Park\"    ,\"Kim\"     ,\n41:              \"Cho\"     ,\"Lee\"     ,\"\"        },\n42:            { \"Left\"    ,\"Right\"   ,\"Middle\"  ,\n43:              \"etc\"     ,\"soubau\"  ,\"\"        } };",
+            "reason": "Each menu occupies two numbered rows of three strings, repeated for all six menus."
+          }
+        ]
       }
     },
     "0022": {

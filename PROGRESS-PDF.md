@@ -7880,3 +7880,9 @@ groups three strings per row. The paired examples put one month and
 its number word on each row. The page 300 excerpt ends at August.
 The FILE declaration keeps a separate row for each field and comment.
 All 185 March reader exports matched the previous build byte for byte.
+
+March 1993 article 0021, listings 1–4. Verified 608 numbered rows.
+Recorded Keep for the aligned xbox coordinates, the xpopup and xpulldown
+prototypes, the recursive xpulldown call, and the six menu initializers.
+Each initializer places three strings on each of two numbered rows.
+All 185 March reader exports matched the preceding build byte for byte.
