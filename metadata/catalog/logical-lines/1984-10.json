@@ -6818,6 +6818,33 @@
             ]
           }
         ]
+      },
+      "compiled-home-source": {
+        "blocks": [
+          "opening-compiled-line-explanation"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 HOME",
+        "format": "bas",
+        "joins": []
+      },
+      "compiled-home-calls": {
+        "blocks": [
+          "opening-compiled-line-explanation"
+        ],
+        "block_kind": "prose",
+        "excerpt": "CALL $530\nCALL $HOM",
+        "format": "asm",
+        "joins": []
+      },
+      "switch-c-entry-order": {
+        "blocks": [
+          "ending-switch-c"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 A=1 : B=2\n30 PRINT A, B\n20 PRINT“A+B”, A+B",
+        "format": "bas",
+        "joins": []
       }
     },
     "0029": {

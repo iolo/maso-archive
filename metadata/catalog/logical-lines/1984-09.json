@@ -41,6 +41,51 @@
         ],
         "format": "bas",
         "joins": []
+      },
+      "if-else-subroutines": {
+        "blocks": [
+          "p64r04-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 IF A=B THEN GOSUB 100 ELSE GOSUB 200",
+        "format": "bas",
+        "joins": []
+      },
+      "apple-subroutine-branches": {
+        "blocks": [
+          "p64r04-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 IF A=B THEN GOSUB 100 : GOTO 30\n20 GOSUB 200\n30",
+        "format": "bas",
+        "joins": []
+      },
+      "indexed-branch": {
+        "blocks": [
+          "p64r05-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 ON N GOTO 100, 200, 300, 400\n20 GOTO 500",
+        "format": "bas",
+        "joins": []
+      },
+      "conditional-colon": {
+        "blocks": [
+          "p64r05-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 IF A=1 THEN HOME : PRINT A\n20 PRINT A+1",
+        "format": "bas",
+        "joins": []
+      },
+      "flag-branch": {
+        "blocks": [
+          "p65r01-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 IF A THEN GOTO 100",
+        "format": "bas",
+        "joins": []
       }
     },
     "0007": {
@@ -503,6 +548,440 @@
         "blocks": [
           "p179r04-code"
         ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0020": {
+      "beep": {
+        "blocks": [
+          "opening-p115r08-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "BEEP 100, 250",
+        "format": "txt",
+        "joins": []
+      },
+      "chain": {
+        "blocks": [
+          "opening-p115r10-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "100 CHAIN \"PROG2\"\n",
+        "format": "bas",
+        "joins": []
+      },
+      "chain-at": {
+        "blocks": [
+          "opening-p115r10-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "100 CHAIN \"PROG 2\", 200",
+        "format": "bas",
+        "joins": []
+      },
+      "chain-delete": {
+        "blocks": [
+          "opening-p115r10-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "100 CHAIN \"PROG2\", DELETE 1000-1050",
+        "format": "bas",
+        "joins": []
+      },
+      "chain-merge": {
+        "blocks": [
+          "opening-p115r10-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "100 CHAIN MERGE \"PROG2\"",
+        "format": "bas",
+        "joins": []
+      },
+      "common": {
+        "blocks": [
+          "opening-p116r02-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "100 COMMON A, B, C, D( ), G$\n110 CHAIN \"PROG 3\"",
+        "format": "bas",
+        "joins": []
+      },
+      "chain-all": {
+        "blocks": [
+          "opening-p116r02-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "100 CHAIN \"PROG3\", ALL",
+        "format": "bas",
+        "joins": []
+      },
+      "defdbl": {
+        "blocks": [
+          "opening-p116r03-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 DEFDBL L-P",
+        "format": "bas",
+        "joins": []
+      },
+      "defstr": {
+        "blocks": [
+          "opening-p116r03-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 DEFSTR A\n20 A=\"MICRO SOFTWARE\"",
+        "format": "bas",
+        "joins": []
+      },
+      "defint": {
+        "blocks": [
+          "opening-p116r03-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 DEFINT I-M, W-Z",
+        "format": "bas",
+        "joins": []
+      },
+      "def-usr": {
+        "blocks": [
+          "opening-p116r04-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "200 DEF USR0=24000\n205 Y=1\n210 X=USR0(Y/2.89)\n215 PRINT X",
+        "format": "bas",
+        "joins": []
+      },
+      "error": {
+        "blocks": [
+          "opening-p117r02-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 S=10\n20 T=5\n30 ERROR S+T\n40 END",
+        "format": "bas",
+        "joins": []
+      },
+      "on-error": {
+        "blocks": [
+          "opening-p117r02-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "110 ON ERROR GOTO 400\n120 INPUT \"WHAT IS YOUR BIT\";B\n130 IF B>5000 THEN ERROR 210\n400 IF ERR=210 THEN PRINT\"HOUSE LIMIT IS $5000\"\n410 IF ERL=130 THEN RESUME 120",
+        "format": "bas",
+        "joins": []
+      },
+      "field": {
+        "blocks": [
+          "opening-p117r05-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 OPEN \"R\", #1, \"PHONELST\", 35\n20 FIELD #1, 25 AS NAME$, 10 AS PHONENBR$",
+        "format": "bas",
+        "joins": []
+      },
+      "overlapping-fields": {
+        "blocks": [
+          "opening-p117r05-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 OPEN \"R\", #1, \"PHONELST\", 35\n15 FIELD #1, 2 AS RECNBR$, 33 AS DUMMY$\n20 FIELD #1, 25 AS NAME$, 10 AS PHONENBR$",
+        "format": "bas",
+        "joins": []
+      },
+      "get": {
+        "blocks": [
+          "opening-p117r06-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 OPEN \"R\", #1, \"VENDOR\", 85\n20 FIELD #1, 20 AS VENDNAME$, 30 AS ADDR$, 35 AS CITY$\n30 GET #1\n40 PRINT VENDNAME$, ADDR$, CITY$",
+        "format": "bas",
+        "joins": []
+      },
+      "lset-rset": {
+        "blocks": [
+          "opening-p117r08-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 OPEN \"R\", #1, \"FILE\", 32\n20 FIELD #1, 20 AS N$, 4 AS A$, 8 AS P$\n30 X$=\"MICRO\"\n40 AMT=1000\n50 TEL$=\"783-2296\"\n60 RSET N$=X$\n70 LSET A$=MKS$(AMT)\n80 LSET P$=TEL$\n90 PUT#1, 1",
+        "format": "bas",
+        "joins": []
+      },
+      "name": {
+        "blocks": [
+          "opening-p118r05-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "NAME \"ACCTS\" AS \"LEDGER\"",
+        "format": "txt",
+        "joins": []
+      },
+      "option-base": {
+        "blocks": [
+          "opening-p118r06-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 OPTION BASE 1\n20 DIM A(10), B(10)",
+        "format": "bas",
+        "joins": []
+      },
+      "swap": {
+        "blocks": [
+          "opening-p119r02-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 A$=\"ONE\":B$=\"TWO\"\n20 SWAP A$, B$\n30 PRINT A$, B$",
+        "format": "bas",
+        "joins": []
+      },
+      "mks": {
+        "blocks": [
+          "opening-p119r06-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "90 AMT=1001\n100 FIELD#1, 8 AS D$, 20 AS N$\n110 LSET D$=MKS$(AMT)\n120 LSET N$=A$\n130 PUT #1",
+        "format": "bas",
+        "joins": []
+      },
+      "cvs": {
+        "blocks": [
+          "opening-p119r08-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "70 FIELD #1, 4 ASN$, 12 AS B$\n80 GET #1\n90 Y=CVS(N$)",
+        "format": "bas",
+        "joins": []
+      },
+      "numeric-conversions": {
+        "blocks": [
+          "opening-p119r09-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 PRINT CINT(45.67)\n20 PRINT CDBL(454,67)\n30 PRINT CSNG(975,3421#)",
+        "format": "bas",
+        "joins": []
+      },
+      "oct-hex": {
+        "blocks": [
+          "opening-p119r10-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 PRINT OCT$(24)\n20 PRINT HEX$(32)",
+        "format": "bas",
+        "joins": []
+      },
+      "input-string": {
+        "blocks": [
+          "opening-p120r01-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 X$=INPUT$(5)\n20 PRINT X$",
+        "format": "bas",
+        "joins": []
+      },
+      "instr": {
+        "blocks": [
+          "opening-p120r02-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 X$=\"ABCDER\"\n20 Y$=\"B\"\n30 PRINT INSTR(X$, Y$);INSTR(4, X$, Y$)",
+        "format": "bas",
+        "joins": []
+      },
+      "space": {
+        "blocks": [
+          "opening-p120r03-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 FOR I=1 TO 5\n20 X$=SPACE$(I)\n30 PRINT X$;I\n40 NEXT I",
+        "format": "bas",
+        "joins": []
+      },
+      "string": {
+        "blocks": [
+          "opening-p120r04-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 PRINT STRING$(10, 45)\n20 PRINT STRING$(10, \"X\")",
+        "format": "bas",
+        "joins": []
+      },
+      "lpos": {
+        "blocks": [
+          "opening-p120r06-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "100 IF LPOS(X)>60 THEN LPRINT CHR$(13)",
+        "format": "bas",
+        "joins": []
+      },
+      "loc": {
+        "blocks": [
+          "opening-p120r07-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "200 IF LOC(1)>50 THEN STOP",
+        "format": "bas",
+        "joins": []
+      },
+      "varptr": {
+        "blocks": [
+          "opening-p120r08-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "100 X=USR(VARPTR(Y))",
+        "format": "bas",
+        "joins": []
+      },
+      "scrn": {
+        "blocks": [
+          "opening-p120r09-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 GR\n20 COLOR=13\n30 PLOT 10,15\n40 PRINT SCRN(10, 15)",
+        "format": "bas",
+        "joins": []
+      },
+      "erl": {
+        "blocks": [
+          "opening-p120r12-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 A=1\n20 B=SQR(A)\n30 C=1",
+        "format": "bas",
+        "joins": []
+      },
+      "button": {
+        "blocks": [
+          "opening-p120r13-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 IF BUTTON(0) THEN PRINT \"BOOM\"",
+        "format": "bas",
+        "joins": []
+      },
+      "pdl": {
+        "blocks": [
+          "opening-p120r14-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 PRINT PDL(0):GOTO10",
+        "format": "bas",
+        "joins": []
+      },
+      "eof": {
+        "blocks": [
+          "ending-p121r02-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 OPEN \"I\", 1, \"DATA\"\n20 WHILE NOT EOF(1)\n……\n100 WEND",
+        "format": "bas",
+        "joins": []
+      },
+      "usr": {
+        "blocks": [
+          "ending-p121r06-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "40 B=T*SIN(Y)\n50 C=USR(B/2)\n60 D=USR(B/3)",
+        "format": "bas",
+        "joins": []
+      },
+      "applesoft-run": {
+        "blocks": [
+          "opening-p115r10-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "100 RUN PROG 2",
+        "format": "bas",
+        "joins": []
+      },
+      "write-test-file": {
+        "blocks": [
+          "opening-p118r02-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 OPEN#1, \"O\", \"TEST\"\n20 PRINT #1, \"MICRO, SOFTWARE\"\n30 CLOSE#1",
+        "format": "bas",
+        "joins": []
+      },
+      "read-test-field": {
+        "blocks": [
+          "opening-p118r02-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 OPEN#1, \"I\", \"TEST\"\n20 INPUT#1, A$\n30 PRINT A$\n40 CLOSE #1",
+        "format": "bas",
+        "joins": []
+      },
+      "read-test-line": {
+        "blocks": [
+          "opening-p118r02-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 OPEN #1, \"I\", \"TEST\"\n20 LINE INPUT #1, A$\n30 PRINT A$\n40 CLOSE #1",
+        "format": "bas",
+        "joins": []
+      },
+      "randomize": {
+        "blocks": [
+          "opening-p118r08-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 RANDOMIZE\n20 PRINT RND",
+        "format": "bas",
+        "joins": []
+      },
+      "system-session": {
+        "blocks": [
+          "opening-p119r03-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "SYSTEM\nA>",
+        "format": "txt",
+        "joins": []
+      },
+      "while-example": {
+        "blocks": [
+          "opening-p119r04-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 WHITE N>10\n:\n50 N=N+1\n60 WEND",
+        "format": "bas",
+        "joins": []
+      },
+      "for-example": {
+        "blocks": [
+          "opening-p119r04-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10FOR N=0 TO 9\n:\n60 NEXT N",
+        "format": "bas",
+        "joins": []
+      },
+      "fix-session": {
+        "blocks": [
+          "ending-p121r03-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "PRINT FIX(58.75), FIX(-58.75)\n58  -58",
+        "format": "txt",
+        "joins": []
+      },
+      "fre-session": {
+        "blocks": [
+          "ending-p121r04-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "PRINT FRE(0)\n14542",
+        "format": "txt",
+        "joins": []
+      },
+      "sgn-session": {
+        "blocks": [
+          "ending-p121r05-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "PRINT 100, 0, -200\n1, 0, -1",
         "format": "txt",
         "joins": []
       }

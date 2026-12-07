@@ -4878,3 +4878,16 @@ from elementary question 33, high-school questions 3 and 31, and adult
 question 29. Each file contains one answer choice. Printed operators,
 ellipsis placeholders, variable case, and row order are preserved,
 including in choices the question asks the reader to identify as incorrect.
+
+The September 1984 volume now includes five inline branching examples
+from article 0013 and 48 BASIC examples, commands, and console excerpts
+from article 0020. The LINE INPUT comparison on page 118 has three
+separate program downloads. The printed RUN and NEW commands and the
+two distinct readback results remain visible in their archived context.
+The WRITE example with repeated example labels and the INKEY$ fragment
+at the foot of page 119 still require review.
+
+In the October 1984 volume, article 0017 now includes the BASIC HOME
+statement, its two printed assembly calls, and the compiler's /C switch
+example. The latter preserves the statement order 10, 30, 20, which is
+the behavior the accompanying explanation demonstrates.
