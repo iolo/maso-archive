@@ -924,6 +924,115 @@
         "joins": []
       }
     },
+    "0010": {
+      "code12": {
+        "blocks": [
+          "code12"
+        ],
+        "format": "asm",
+        "joins": [],
+        "indexed_assembly_rows": true
+      },
+      "code15": {
+        "blocks": [
+          "code15"
+        ],
+        "format": "asm",
+        "joins": [],
+        "indexed_assembly_rows": true
+      },
+      "code23": {
+        "blocks": [
+          "code23"
+        ],
+        "format": "asm",
+        "joins": [],
+        "indexed_assembly_rows": true
+      },
+      "code25": {
+        "blocks": [
+          "code25"
+        ],
+        "format": "asm",
+        "joins": [],
+        "indexed_assembly_rows": true
+      },
+      "screen27-text": {
+        "blocks": [
+          "screen27-text"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "code36": {
+        "blocks": [
+          "code36"
+        ],
+        "format": "asm",
+        "joins": [],
+        "indexed_assembly_rows": true
+      },
+      "code37": {
+        "blocks": [
+          "code37"
+        ],
+        "format": "asm",
+        "joins": [],
+        "indexed_assembly_rows": true
+      },
+      "code38": {
+        "blocks": [
+          "code38"
+        ],
+        "format": "asm",
+        "joins": [],
+        "indexed_assembly_rows": true
+      },
+      "vdp-utility-routines": {
+        "blocks": [
+          "listing139a",
+          "listing139b",
+          "listing140a",
+          "listing140b",
+          "listing141a",
+          "listing141b",
+          "listing141c",
+          "listing142a",
+          "listing142b",
+          "listing142c",
+          "listing143a",
+          "listing143b",
+          "listing143c",
+          "listing144a",
+          "listing144b",
+          "listing144c",
+          "listing145a",
+          "listing145b",
+          "listing145c",
+          "listing146a",
+          "listing146b",
+          "listing146c",
+          "listing147a",
+          "listing147b",
+          "listing147c",
+          "listing148a",
+          "listing148b",
+          "listing148c",
+          "listing149a",
+          "listing149b",
+          "listing149c",
+          "listing150a",
+          "listing150b",
+          "listing150c",
+          "listing151a",
+          "listing151b",
+          "listing151c"
+        ],
+        "format": "asm",
+        "joins": [],
+        "indexed_assembly_rows": true
+      }
+    },
     "0013": {
       "listing1": {
         "blocks": [

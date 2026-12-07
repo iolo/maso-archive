@@ -181,6 +181,27 @@ def numbered_assembly_source(text, entries, spaces):
     return '\n'.join(statements) + '\n'
 
 
+def assembly_from_indexed_rows(text, corrections, blocks):
+    rows = [r for r in corrections['assembly_row_index'] if r['block_id'] in blocks]
+    if text.splitlines() != [r['transcription_excerpt'] for r in rows]:
+        raise ValueError('Assembly row index differs from the printed panels')
+    source_fields = {}
+    for field in corrections['assembly_field_index']:
+        if field['field'] in ('directive', 'mnemonic', 'label', 'operand', 'comment'):
+            key = field['block_id'], field['transcription_row']
+            source_fields.setdefault(key, []).append(field)
+    statements = []
+    for row in rows:
+        key = row['block_id'], row['transcription_row']
+        first = min(source_fields[key], key=lambda field: field['utf8_byte_start'])
+        offset = first['utf8_byte_start'] - row['utf8_byte_start']
+        statement = row['transcription_excerpt'].encode()[offset:].decode()
+        if offset < 0 or not statement.startswith(first['transcription_excerpt']):
+            raise ValueError(f'Assembly source field differs: {key}')
+        statements.append(statement)
+    return '\n'.join(statements) + '\n'
+
+
 def assembly_source_fields(text, corrections, block):
     rows = [r for r in corrections['assembly_physical_row_index'] if r['block_id'] == block]
     headers = [r for r in corrections['assembly_header_index'] if r['block_id'] == block]
@@ -508,6 +529,8 @@ def export(plan, output, reader=None):
                 if 'numbered_assembly_index' in spec:
                     text = numbered_assembly_source(text, corrections[spec['numbered_assembly_index']],
                                                     spec['space_at_wrap'])
+                if spec.get('indexed_assembly_rows'):
+                    text = assembly_from_indexed_rows(text, corrections, ids)
                 if spec.get('indexed_source_statement'):
                     headers = [r['transcription_excerpt'] for r in corrections['assembly_header_index']
                                if r['block_id'] in ids]
