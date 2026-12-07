@@ -6206,3 +6206,11 @@ its two retract calls. Substituting those two rows for the single
 specified row reproduces the entire 601-row corrected CONVERT export.
 All 31 reader article projections regenerated exactly. This accounts
 for the last four of the 68 reader-linked PRO downloads.
+
+November 1987 article 0023, AutoLISP entity browser, archived page
+167. Two GetString prompts continue onto indented rows inside the
+quoted text. Restore one space in “eXit to main entities” and before
+the parenthesized choices following “Entity”. The Princ message
+breaks between two complete sentences. Its intended display spacing
+remains Uncertain. The catalog retains both physical rows for each
+decision. Only l7a.lsp changed in the November reader projection.

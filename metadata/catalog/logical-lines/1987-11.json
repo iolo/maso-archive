@@ -228,7 +228,26 @@
         "items": [
           "l7a"
         ],
-        "format": "lsp"
+        "format": "lsp",
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "   (Princ \"Attributes follow flag set.\n     Subentities may be examined\\n\")",
+            "reason": "The break separates two complete sentences in the printed status message. An intended display newline and a wrapped intersentence space are both plausible."
+          },
+          {
+            "decision": "Join",
+            "match": "         (GetString \"Subentity (Next/<eXit\n           to main entities>): \") 1 1)))",
+            "replacement": "         (GetString \"Subentity (Next/<eXit to main entities>): \") 1 1)))",
+            "reason": "The printed continuation is indented relative to the call and completes the same GetString prompt. Restore one space between the prompt words."
+          },
+          {
+            "decision": "Join",
+            "match": "      (SetQ Lin (GetString \"Entity\n        (First/Last/Previous/Next/<number>/<eXit>): \"))",
+            "replacement": "      (SetQ Lin (GetString \"Entity (First/Last/Previous/Next/<number>/<eXit>): \"))",
+            "reason": "The printed continuation is indented relative to the call and completes the same GetString prompt. Restore one space between the prompt words."
+          }
+        ]
       },
       "del-form": {
         "items": [
