@@ -9888,3 +9888,9 @@ boundaries across three hex listings with marked separators. Every
 printed address advances by eight, including D600 with its small
 address-side mark. The final row at 6920 in article 0052 contains
 four bytes. The February reader matched its preceding export.
+
+February 1985 articles 0003 and 0010. Verified 501 Keep boundaries
+across three assembler reports using their statement numbers, filename
+headings and addressed object rows. Article 0007's separate MLE report
+has two unnumbered string fragments after statements 496 and 498 that
+need individual review. The February export matched its preceding build.

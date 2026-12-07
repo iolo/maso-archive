@@ -944,14 +944,16 @@
           "gosub-b"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 35 breaks. Rows 1 through 34 each carry a consecutive source number. The source filename and object filename occupy two additional report rows."
       },
       "goto": {
         "blocks": [
           "goto"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 19 breaks. Rows 1 through 18 each carry a consecutive source number. The source and object filename announcements are separate report rows."
       },
       "msx-code": {
         "blocks": [
@@ -2980,7 +2982,8 @@
         ],
         "format": "txt",
         "joins": [],
-        "block_rows": true
+        "block_rows": true,
+        "boundary_review": "Keep all 447 breaks. The column heading precedes 440 consecutively numbered statements, 0000 through 0439. Seven additional object-only rows each begin with a distinct address, from 7F58 through 7F74."
       },
       "list2": {
         "blocks": [
