@@ -1326,7 +1326,34 @@
           "b-direction-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "    ((struct enemyinfo huge*)(target->other))\n    ->old_direction) % 4;",
+            "reason": "Archived page 339 indents the member access. Repeated casts fill similar widths throughout the routine, so alignment alone cannot distinguish source indentation from a column wrap."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "      ((struct enemyinfo huge*)(target->other))->\n          old_direction = S_UP;",
+            "reason": "Archived page 339 indents the member access. Repeated casts fill similar widths throughout the routine, so alignment alone cannot distinguish source indentation from a column wrap."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "      ((struct enemyinfo huge*)(target->other))->\n          old_direction = S_LEFT;",
+            "reason": "Archived page 339 indents the member access. Repeated casts fill similar widths throughout the routine, so alignment alone cannot distinguish source indentation from a column wrap."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "      ((struct enemyinfo huge*)(target->other))->\n          old_direction = S_DOWN;",
+            "reason": "Archived page 339 indents the member access. Repeated casts fill similar widths throughout the routine, so alignment alone cannot distinguish source indentation from a column wrap."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "      ((struct enemyinfo huge*)(target->other))->\n          old_direction = S_RIGHT;",
+            "reason": "Archived page 339 indents the member access. Repeated casts fill similar widths throughout the routine, so alignment alone cannot distinguish source indentation from a column wrap."
+          }
+        ]
       },
       "b-chase-code": {
         "blocks": [

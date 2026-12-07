@@ -8113,3 +8113,12 @@ addressed prose blocks. Compared the March 1993, March 1995 and July
 1995 article projections in the combined build with their separately
 verified volume exports. This checks delivery of the recorded decisions;
 the editorial review of individual boundaries continues.
+
+Collection C/C++ member-access review. Seven remaining row breaks
+immediately before or after an arrow occur in the .c, .cpp and .h
+exports. March 1995 article 0044 numbers both GetMainWindow calls and
+their continuation rows separately. Kept both. July 1995 article 0045
+prints five indented old_direction accesses on archived page 339. The
+four switch arms repeat the same long cast, so the identical breaks
+could also follow the column width. Recorded all five as Uncertain.
+Compared both regenerated volume exports with the combined reader.

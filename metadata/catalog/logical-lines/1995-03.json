@@ -1617,6 +1617,16 @@
             "decision": "Keep",
             "match": "15: REGDATA(clsid,\n16:   \"[B6B58B60-B9C3-101B-B3FF-86C8A0834EDE]\")",
             "reason": "The class identifier is the indented second argument on the next numbered row."
+          },
+          {
+            "decision": "Keep",
+            "match": "55: GetMainWindow()->\n56:   SetClientWindow(new MinWin(0));",
+            "reason": "Both window setup calls place the method name on a separate numbered source row."
+          },
+          {
+            "decision": "Keep",
+            "match": "65: GetMainWindow()->\n66:   SetMenuDescr(TMenuDescr(100));",
+            "reason": "Both window setup calls place the method name on a separate numbered source row."
           }
         ]
       }
