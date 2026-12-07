@@ -8865,3 +8865,11 @@ with surrounding white space. The trailing blank row in the archived
 text remains Uncertain. Matched every download to its reader entry,
 checked coverage of every surviving newline against the text matches
 or whole-listing reviews, and verified the collection reader projection.
+
+December 1992 articles 0015 and 0017. Checked all 237 exports against
+a clean build using their catalog filenames. The three C++ header
+ranges each include the blank separator between the final header guard
+and the implementation filename in the same archived block. Recorded
+Keep for those three boundaries and for the end of the shape array
+member before its structure closes on page 274. All 237 regenerated
+reader entries matched the collection projection.

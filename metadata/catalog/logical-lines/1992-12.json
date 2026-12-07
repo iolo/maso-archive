@@ -1578,6 +1578,11 @@
             "decision": "Keep",
             "match": "// clrctrl.hpp\n\n#ifndef CLRCTRL_HPP\n#define CLRCTRL_HPP\n\n// interface ---------------------------------------------------\n\nclass colorcontroler\n{\n        public:\n                colorcontroler()\n                        {};\n                ~colorcontroler()\n                        {};\n\n                colorcontroler &get()\n                        {return *this;};\n                int getshadedcolor(int color, double illumination);\n};\n\n#endif CLRCTRL_HPP",
             "reason": "The constructor, destructor and getter each place the inline body below the signature."
+          },
+          {
+            "decision": "Keep",
+            "match": "#endif CLRCTRL_HPP\n",
+            "reason": "The blank row separates the header guard from the following implementation filename in the same printed listing. The header export includes that separator."
           }
         ]
       },
@@ -1629,6 +1634,11 @@
             "decision": "Keep",
             "match": "// sspace.hpp\n\n#ifndef SSPACE_HPP\n#define SSPACE_HPP\n\n#include \"error.hpp\"\n#include \"vector.hpp\"\n#include \"pixel.hpp\"\n#include \"line.hpp\"\n#include \"plane.hpp\"\n#include \"screen.hpp\"\n#include \"space.hpp\"\n#include \"splane.hpp\"\n#include \"solid.hpp\"\n#include \"object.hpp\"\n#include \"clrctrl.hpp\"\n\n// interface ---------------------------------------------------\n\nclass light\n{\n        public:\n                int status;\n                v3double direction;\n                double lux;\n\n                light()\n                        {status = INACTIVE;};\n                light(int status_a, const v3double &direction_a,\n                        double lux_a)\n                        {status = status_a; direction = direction_a; lux = lux_a;};\n                light(const light &light_a)\n                        {status = light_a.status;\n                                direction = light_a.direction;\n                                lux = light_a.lux;};\n                ~light()\n                        {};\n\n                void set(int status_a, const v3double &direction_a, int lux_a)\n                        {status = status_a; direction = direction_a; lux = lux_a;};\n                void set(const light &light_a)\n                        {status = light_a.status;\n                                direction = light_a.direction;\n                                lux = light_a.lux;};\n                light &get()\n                        {return *this;};\n                light operator =(const light &rval)\n                        {set(rval); return *this;};\n};\n\nclass sspace : public space\n{\n        protected:\n                int lightnum;\n                light *lightptr;\n                colorcontroler *colorctrl;\n                error_handler error;\n\n        public:\n                sspace(int camera_a = 0, int lightnum_a = 0);\n                ~sspace();\n\n                void setlightnum(int lightnum_a);\n                void setlight(int index, const light &light_a);\n                void setcolorctrl(colorcontroler *colorctrl_a)\n                        {colorctrl = colorctrl_a;};\n                int getlightnum()\n                        {return lightnum;};\n                light &getlight(int index)\n                        {return lightptr[index];};\n                colorcontroler &getcolorctrl()\n                        {return *colorctrl;};\n                sspace &get()\n                        {return *this;};\n                double getillumination(v3double *edge);\n                sspace &operator <<(plane3d &rval);\n};\n\n#endif SSPACE_HPP",
             "reason": "The getters repeat the pattern of an indented return body following the signature. Member declarations and header guards occupy distinct rows."
+          },
+          {
+            "decision": "Keep",
+            "match": "#endif SSPACE_HPP\n",
+            "reason": "The blank row separates the header guard from the following implementation filename in the same printed listing. The header export includes that separator."
           }
         ]
       },
@@ -1704,6 +1714,11 @@
             "decision": "Keep",
             "match": "// sobject.hpp\n\n#ifndef SOBJECT_HPP\n#define SOBJECT_HPP\n\n#include \"error.hpp\"\n#include \"vector.hpp\"\n#include \"pixel.hpp\"\n#include \"line.hpp\"\n#include \"plane.hpp\"\n#include \"screen.hpp\"\n#include \"space.hpp\"\n#include \"splane.hpp\"\n#include \"solid.hpp\"\n#include \"object.hpp\"\n#include \"clrctrl.hpp\"\n#include \"sspace.hpp\"\n\n// interface ---------------------------------------------------\n\nclass sobject : public object\n{\n        protected:\n                int tempcolornum;\n                int *tempcolorptr;\n                error_handler error;\n\n        public:\n                sobject()\n                        : error(\"class sobject error:\")\n                        {tempcolornum = 0;};\n                sobject(const solid &shape_a,\n                        const v3double &location_a,\n                        const v3double &direction_a)\n                : object(shape_a, location_a, direction_a),\n                        error(\"class sobject error:\")\n\n                        {tempcolornum = 0;};\n                sobject(char *shapefile, const v3double\n                        &location_a, const v3double &direction_a)\n                : object(shapefile, location_a, direction_a), error(\"class sobject error:\")\n                        {tempcolornum = 0;};\n                ~sobject();\n\n                void settempcolornum(int tempcolornum_a);\n                sobject &get()\n                        {return *this;};\n                friend sspace &operator <<(sspace &lval,\n                        sobject &rval);\n};\n\n#endif SOBJECT_HPP",
             "reason": "The solid constructor aligns two vector arguments below its first parameter. Its base and error initializers precede the indented body."
+          },
+          {
+            "decision": "Keep",
+            "match": "#endif SOBJECT_HPP\n",
+            "reason": "The blank row separates the header guard from the following implementation filename in the same printed listing. The header export includes that separator."
           }
         ]
       },
@@ -2069,6 +2084,11 @@
             "decision": "Keep",
             "match": "struct seven_type {\n  int sco,rot_n,co;\n  int shape[4][3][2];",
             "reason": "The two fields repeat the separate declarations in example 1."
+          },
+          {
+            "decision": "Keep",
+            "match": "  int shape[4][3][2];\n};",
+            "reason": "The array member declaration ends before the closing structure delimiter."
           }
         ]
       },
