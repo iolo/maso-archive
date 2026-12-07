@@ -2692,21 +2692,42 @@
           "a-scene-code"
         ],
         "format": "wrl",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#VRML V1.0 ascii\nSeparator {\n  DirectionalLight {\n    direction 0 0 -1 #Light shining from viewer into scene\n  }\n  PerspectiveCamera {\n    position -8.6 2.1 5.6\n  orientation -0.1352 -0.9831 -0.1233 1.1417\n  focalDistance   10.84\n}\nSeparator { #The red sphere\n  Material {\n    diffuseColor 1 0 0 #Red\n  }\n  Translation { translation 3 0 1 }\n    Sphere { radius 2.3 }\n  }\n  Separator { #The blue cube\n    Material {\ndiffuseColor 0 0 1 #Blue\n    }\n    Transform {\ntranslation -2.4 .2 1\nrotation 0 1 1 .9\n    }\n    Cube {}\n  }\n}",
+            "reason": "The VRML header and the light, camera, material and transform fields begin on distinct rows. Each field retains all of its numeric components. Closing braces delimit nodes even where indentation varies."
+          }
+        ]
       },
       "a-anchor-template": {
         "blocks": [
           "a-anchor-template"
         ],
         "format": "wrl",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "WWWAnchor {\n  name ” ” #SFString\n  description ” ” #SFString\n  map NONE #SFEnum\n}",
+            "reason": "The name, description and map fields each have a separate row and an inline field-type comment."
+          }
+        ]
       },
       "b-inline-template": {
         "blocks": [
           "b-inline-template"
         ],
         "format": "wrl",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "WWWInline {\n  name ” ” #SFString\n  bboxSize 0 0 0 #SFVec3f\n  bboxCenter 0 0 0 #SFVec3f\n}",
+            "reason": "The name, bboxSize and bboxCenter fields each occupy a separate row. Both bounding-box vectors retain their three components."
+          }
+        ]
       }
     },
     "0065": {

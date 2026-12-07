@@ -6043,3 +6043,11 @@ article 0031, October article 0038 and November article 0023, 59
 menu rows explicitly end in a plus before the next command fragment.
 The October MKBL entry ends at OOPS, and MKEX begins a separate item.
 Regeneration reproduced all 75 article projections in the four volumes.
+
+July 1995 article 0063, VRML scene and node templates. Keep all 35
+internal breaks in the scene, WWWAnchor and WWWInline exports. The
+scene's camera orientation retains four values on one row. The two
+bounding-box fields each retain their three components. Inline field
+type and color comments end on the rows they describe. The generic
+DEF node template occupies one row. Regeneration reproduced all 26
+July reader article projections.
