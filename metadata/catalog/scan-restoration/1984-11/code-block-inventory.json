@@ -1,0 +1,1356 @@
+{
+  "volume": "1984-11",
+  "selection": "archive/scans/1984-11/packages/shared-page-volume/selection.json",
+  "scope": "Selected native code blocks. A block may contain several examples or continue another block. Listing identities and boundaries require review.",
+  "articles": [
+    {
+      "article": "0001",
+      "title": "특집I : 애플베이직에서 기계어로",
+      "source": "archive/scans/1984-11/restoration/whole-issue/articles/0001/article.json",
+      "sha256": "938c3419af2c2779045eccd8476d089e2e40923f596487b7e34493841683ab69",
+      "blocks": [
+        {
+          "block": "a-basic-triangle",
+          "regions": [
+            "a-p020-basic-triangle"
+          ],
+          "pages": [
+            "page-020.jpg"
+          ]
+        },
+        {
+          "block": "a-listing-1",
+          "regions": [
+            "a-p021-listing-1"
+          ],
+          "pages": [
+            "page-021.jpg"
+          ]
+        },
+        {
+          "block": "a-listing-2",
+          "regions": [
+            "a-p021-listing-2-start",
+            "a-p022-listing-2-rest"
+          ],
+          "pages": [
+            "page-021.jpg",
+            "page-022.jpg"
+          ]
+        },
+        {
+          "block": "a-listing-3",
+          "regions": [
+            "a-p023-listing-3-left",
+            "a-p023-listing-3-right"
+          ],
+          "pages": [
+            "page-023.jpg"
+          ]
+        },
+        {
+          "block": "b-carry-example",
+          "regions": [
+            "b-p024-carry-example"
+          ],
+          "pages": [
+            "page-024.jpg"
+          ]
+        },
+        {
+          "block": "b-listing-4",
+          "regions": [
+            "b-p024-listing-4-start",
+            "b-p025-listing-4-rest"
+          ],
+          "pages": [
+            "page-024.jpg",
+            "page-025.jpg"
+          ]
+        },
+        {
+          "block": "b-listing-5",
+          "regions": [
+            "b-p026-listing-5"
+          ],
+          "pages": [
+            "page-026.jpg"
+          ]
+        },
+        {
+          "block": "b-listing-6",
+          "regions": [
+            "b-p027-listing-6-start",
+            "b-p028-listing-6-rest"
+          ],
+          "pages": [
+            "page-027.jpg",
+            "page-028.jpg"
+          ]
+        },
+        {
+          "block": "b-monitor-example",
+          "regions": [
+            "b-p029-monitor-example"
+          ],
+          "pages": [
+            "page-029.jpg"
+          ]
+        },
+        {
+          "block": "b-clear-command",
+          "regions": [
+            "b-p029-clear-command"
+          ],
+          "pages": [
+            "page-029.jpg"
+          ]
+        },
+        {
+          "block": "c-basic-fill",
+          "regions": [
+            "c-p031-basic-example"
+          ],
+          "pages": [
+            "page-031.jpg"
+          ]
+        },
+        {
+          "block": "c-listing-7",
+          "regions": [
+            "c-p032-listing-7-start",
+            "c-p033-listing-7-rest"
+          ],
+          "pages": [
+            "page-032.jpg",
+            "page-033.jpg"
+          ]
+        },
+        {
+          "block": "c-listing-8",
+          "regions": [
+            "c-p034-listing-8"
+          ],
+          "pages": [
+            "page-034.jpg"
+          ]
+        },
+        {
+          "block": "d-monitor-setup",
+          "regions": [
+            "d-p037-setup"
+          ],
+          "pages": [
+            "page-037.jpg"
+          ]
+        },
+        {
+          "block": "d-white-monitor-data",
+          "regions": [
+            "d-p037-white-data"
+          ],
+          "pages": [
+            "page-037.jpg"
+          ]
+        },
+        {
+          "block": "d-clear-monitor",
+          "regions": [
+            "d-p037-clear"
+          ],
+          "pages": [
+            "page-037.jpg"
+          ]
+        },
+        {
+          "block": "d-shifted-monitor-data",
+          "regions": [
+            "d-p037-shift-data"
+          ],
+          "pages": [
+            "page-037.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "article": "0002",
+      "title": "특집II : 기계어로 음악구현",
+      "source": "archive/scans/1984-11/restoration/whole-issue/articles/0002/article.json",
+      "sha256": "89962c011075b2364e8703bab26b100bcf8e7458783ff1f7de2f513ceeb9ca4e",
+      "blocks": [
+        {
+          "block": "a-routine-example",
+          "regions": [
+            "a-p042-listing-1"
+          ],
+          "pages": [
+            "page-042.jpg"
+          ]
+        },
+        {
+          "block": "a-basic-example",
+          "regions": [
+            "a-p044-basic-example"
+          ],
+          "pages": [
+            "page-044.jpg"
+          ]
+        },
+        {
+          "block": "a-goodmusic-listing",
+          "regions": [
+            "a-p045-listing-left",
+            "a-p045-listing-right",
+            "b-p046-goodmusic-rest"
+          ],
+          "pages": [
+            "page-045.jpg",
+            "page-046.jpg"
+          ]
+        },
+        {
+          "block": "b-timing-analysis",
+          "regions": [
+            "b-p046-time-listing"
+          ],
+          "pages": [
+            "page-046.jpg"
+          ]
+        },
+        {
+          "block": "b-organ-shape-listing",
+          "regions": [
+            "b-p051-listing-left",
+            "b-p051-listing-right",
+            "c-p052-shape-left",
+            "c-p052-shape-right",
+            "c-p053-shape-left",
+            "c-p053-shape-right",
+            "c-p054-shape-left",
+            "c-p054-shape-right",
+            "c-p055-shape-end"
+          ],
+          "pages": [
+            "page-051.jpg",
+            "page-052.jpg",
+            "page-053.jpg",
+            "page-054.jpg",
+            "page-055.jpg"
+          ]
+        },
+        {
+          "block": "c-organ-performance-listing",
+          "regions": [
+            "c-p055-organ-start",
+            "c-p055-organ-right",
+            "c-p056-organ-left",
+            "c-p056-organ-right",
+            "c-p057-organ-left",
+            "c-p057-organ-right",
+            "d-p058-organ-left",
+            "d-p058-organ-right"
+          ],
+          "pages": [
+            "page-055.jpg",
+            "page-056.jpg",
+            "page-057.jpg",
+            "page-058.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "article": "0004",
+      "title": "개구리",
+      "source": "archive/scans/1984-11/restoration/whole-issue/articles/0004/article.json",
+      "sha256": "d23da080be63305c7ce20b1a8a0700b083b00c9a874c92e45ac28c128278cbe4",
+      "blocks": [
+        {
+          "block": "frog-program",
+          "regions": [
+            "p067-listing-left",
+            "p067-listing-right",
+            "p068-listing-left",
+            "p068-listing-right",
+            "p069-listing-left",
+            "p069-listing-right"
+          ],
+          "pages": [
+            "page-067.jpg",
+            "page-068.jpg",
+            "page-069.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "article": "0005",
+      "title": "3차원 우주전쟁",
+      "source": "archive/scans/1984-11/restoration/whole-issue/articles/0005/article.json",
+      "sha256": "f2fa41cb84286d1489f3a8b0f6c78ee31f51b34840d0a52298a00a301d753a96",
+      "blocks": [
+        {
+          "block": "space-fight-program",
+          "regions": [
+            "p070-listing",
+            "p071-listing-left",
+            "p071-listing-right",
+            "p072-listing-left",
+            "p072-listing-right",
+            "p073-listing-left",
+            "p073-listing-right",
+            "p074-listing-left",
+            "p074-listing-middle",
+            "p074-listing-right"
+          ],
+          "pages": [
+            "page-070.jpg",
+            "page-071.jpg",
+            "page-072.jpg",
+            "page-073.jpg",
+            "page-074.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "article": "0006",
+      "title": "미로II",
+      "source": "archive/scans/1984-11/restoration/whole-issue/articles/0006/article.json",
+      "sha256": "1ba34f58999a9e718a350b439f11687292caaed75925f202f8a23748b70ccb50",
+      "blocks": [
+        {
+          "block": "maze-program",
+          "regions": [
+            "p076-listing",
+            "p077-listing-left",
+            "p077-listing-right"
+          ],
+          "pages": [
+            "page-076.jpg",
+            "page-077.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "article": "0007",
+      "title": "아기펭귄",
+      "source": "archive/scans/1984-11/restoration/whole-issue/articles/0007/article.json",
+      "sha256": "510fbf96ae6a5e50cc23823c8fadc52a0718685db998002bd6f74190038b2d9a",
+      "blocks": [
+        {
+          "block": "a-penguin-shape-data",
+          "regions": [
+            "a-p081-list1"
+          ],
+          "pages": [
+            "page-081.jpg"
+          ]
+        },
+        {
+          "block": "a-penguin-input-music-data",
+          "regions": [
+            "a-p081-list2-left",
+            "a-p081-list2-right"
+          ],
+          "pages": [
+            "page-081.jpg"
+          ]
+        },
+        {
+          "block": "a-penguin-basic",
+          "regions": [
+            "a-p081-list3-opening",
+            "a-p082-list3-left",
+            "a-p082-list3-right",
+            "a-p083-list3-left",
+            "a-p083-list3-right",
+            "b-p084-list3-left",
+            "b-p084-list3-right",
+            "b-p085-list3-left",
+            "b-p085-list3-right"
+          ],
+          "pages": [
+            "page-081.jpg",
+            "page-082.jpg",
+            "page-083.jpg",
+            "page-084.jpg",
+            "page-085.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "article": "0008",
+      "title": "컨닝",
+      "source": "archive/scans/1984-11/restoration/whole-issue/articles/0008/article.json",
+      "sha256": "d8954b148b8d081b971f077d6f9f22c43704d8fb84e7781f1b9beb59c44012db",
+      "blocks": [
+        {
+          "block": "cunning-program",
+          "regions": [
+            "p087-listing-left",
+            "p087-listing-right",
+            "p088-listing-left",
+            "p088-listing-right",
+            "p089-listing-left",
+            "p089-listing-right"
+          ],
+          "pages": [
+            "page-087.jpg",
+            "page-088.jpg",
+            "page-089.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "article": "0009",
+      "title": "배고픈 거미",
+      "source": "archive/scans/1984-11/restoration/whole-issue/articles/0009/article.json",
+      "sha256": "5f41aa01b846ecd0a349e63f87122719be4e9e1382ad8fd2582ca8aa891fb3d4",
+      "blocks": [
+        {
+          "block": "hungry-spider-program",
+          "regions": [
+            "p090-listing",
+            "p091-listing-left",
+            "p091-listing-right",
+            "p092-listing-left",
+            "p092-listing-right"
+          ],
+          "pages": [
+            "page-090.jpg",
+            "page-091.jpg",
+            "page-092.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "article": "0010",
+      "title": "로즈런너",
+      "source": "archive/scans/1984-11/restoration/whole-issue/articles/0010/article.json",
+      "sha256": "37b564297c330434180a3773e4c51fde8fddba0ed1988cefb921b54c34bf723e",
+      "blocks": [
+        {
+          "block": "a-lores-bootstrap",
+          "regions": [
+            "a-p094-bootstrap"
+          ],
+          "pages": [
+            "page-094.jpg"
+          ]
+        },
+        {
+          "block": "a-lores-basic",
+          "regions": [
+            "a-p094-basic-left",
+            "a-p094-basic-right",
+            "a-p095-basic-left",
+            "a-p095-basic-right",
+            "a-p096-basic-left",
+            "a-p096-basic-right",
+            "a-p097-basic-left",
+            "a-p097-basic-right",
+            "a-p098-basic-final"
+          ],
+          "pages": [
+            "page-094.jpg",
+            "page-095.jpg",
+            "page-096.jpg",
+            "page-097.jpg",
+            "page-098.jpg"
+          ]
+        },
+        {
+          "block": "a-lores-monitor",
+          "regions": [
+            "a-p098-monitor-opening",
+            "b-p099-monitor-left",
+            "b-p099-monitor-right",
+            "b-p100-monitor-left",
+            "b-p100-monitor-right",
+            "b-p101-monitor-left",
+            "b-p101-monitor-right"
+          ],
+          "pages": [
+            "page-098.jpg",
+            "page-099.jpg",
+            "page-100.jpg",
+            "page-101.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "article": "0011",
+      "title": "깡통이 통-통-통",
+      "source": "archive/scans/1984-11/restoration/whole-issue/articles/0011/article.json",
+      "sha256": "add53cc2cf5d924bf5f22b9c8edab978ae00fe65310e33b81e7e0861175dd00f",
+      "blocks": [
+        {
+          "block": "kang-tong-program",
+          "regions": [
+            "p103-listing",
+            "p104-listing-left",
+            "p104-listing-right"
+          ],
+          "pages": [
+            "page-103.jpg",
+            "page-104.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "article": "0013",
+      "title": "수학을 통한 논리학습",
+      "source": "archive/scans/1984-11/restoration/whole-issue/articles/0013/article.json",
+      "sha256": "54ba6f69df8cb27ebfc24af5c1824301f30b4b4809d25df4c42d09a2c0750884",
+      "blocks": [
+        {
+          "block": "math-list1",
+          "regions": [
+            "p111-listing1-left",
+            "p111-listing1-right"
+          ],
+          "pages": [
+            "page-111.jpg"
+          ]
+        },
+        {
+          "block": "math-list2",
+          "regions": [
+            "p112-listing2"
+          ],
+          "pages": [
+            "page-112.jpg"
+          ]
+        },
+        {
+          "block": "math-list3",
+          "regions": [
+            "p114-listing3-left",
+            "p114-listing3-right"
+          ],
+          "pages": [
+            "page-114.jpg"
+          ]
+        },
+        {
+          "block": "math-list4",
+          "regions": [
+            "p115-listing4"
+          ],
+          "pages": [
+            "page-115.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "article": "0014",
+      "title": "비트 패턴",
+      "source": "archive/scans/1984-11/restoration/whole-issue/articles/0014/article.json",
+      "sha256": "4fdfdefcdb1d2f76f01d05c65f24f0a21fa1e7748380a1b9aa8808abe1f12653",
+      "blocks": [
+        {
+          "block": "listing-block",
+          "regions": [
+            "code-a",
+            "code-b",
+            "code-c"
+          ],
+          "pages": [
+            "page-116.jpg",
+            "page-117.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "article": "0015",
+      "title": "애플 포트란",
+      "source": "archive/scans/1984-11/restoration/whole-issue/articles/0015/article.json",
+      "sha256": "f89fea511ef39fd05e0a943c19e617a7caadc02586a92e6804fe667a8166b236",
+      "blocks": [
+        {
+          "block": "p118-statement-form-block",
+          "regions": [
+            "p118-statement-form"
+          ],
+          "pages": [
+            "page-118.jpg"
+          ]
+        },
+        {
+          "block": "p119-statement-examples-block",
+          "regions": [
+            "p119-statement-examples"
+          ],
+          "pages": [
+            "page-119.jpg"
+          ]
+        },
+        {
+          "block": "p119-function-form-block",
+          "regions": [
+            "p119-function-form"
+          ],
+          "pages": [
+            "page-119.jpg"
+          ]
+        },
+        {
+          "block": "p119-function-example-block",
+          "regions": [
+            "p119-function-example"
+          ],
+          "pages": [
+            "page-119.jpg"
+          ]
+        },
+        {
+          "block": "p119-subroutine-form-block",
+          "regions": [
+            "p119-subroutine-form"
+          ],
+          "pages": [
+            "page-119.jpg"
+          ]
+        },
+        {
+          "block": "p120-sub-example-block",
+          "regions": [
+            "p120-sub-example"
+          ],
+          "pages": [
+            "page-120.jpg"
+          ]
+        },
+        {
+          "block": "p120-compiler-main-block",
+          "regions": [
+            "p120-compiler-main"
+          ],
+          "pages": [
+            "page-120.jpg"
+          ]
+        },
+        {
+          "block": "p121-compiler-write-block",
+          "regions": [
+            "p121-compiler-write"
+          ],
+          "pages": [
+            "page-121.jpg"
+          ]
+        },
+        {
+          "block": "p121-compiler-rad-block",
+          "regions": [
+            "p121-compiler-rad"
+          ],
+          "pages": [
+            "page-121.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "article": "0016",
+      "title": "기초 테크닉 코너",
+      "source": "archive/scans/1984-11/restoration/whole-issue/articles/0016/article.json",
+      "sha256": "eeef47170fae270e9e4de0a24bde88632ecbb206ed86b5357da1b1ffff765230",
+      "blocks": [
+        {
+          "block": "code-1-block",
+          "regions": [
+            "code-1"
+          ],
+          "pages": [
+            "page-122.jpg"
+          ]
+        },
+        {
+          "block": "code-2-block",
+          "regions": [
+            "code-2"
+          ],
+          "pages": [
+            "page-123.jpg"
+          ]
+        },
+        {
+          "block": "code-3-block",
+          "regions": [
+            "code-3"
+          ],
+          "pages": [
+            "page-124.jpg"
+          ]
+        },
+        {
+          "block": "code-1-1-block",
+          "regions": [
+            "code-1-1"
+          ],
+          "pages": [
+            "page-124.jpg"
+          ]
+        },
+        {
+          "block": "code-2-1-block",
+          "regions": [
+            "code-2-1"
+          ],
+          "pages": [
+            "page-124.jpg"
+          ]
+        },
+        {
+          "block": "code-3-1-block",
+          "regions": [
+            "code-3-1"
+          ],
+          "pages": [
+            "page-124.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "article": "0018",
+      "title": "리스즈트",
+      "source": "archive/scans/1984-11/restoration/whole-issue/articles/0018/article.json",
+      "sha256": "bfde64e121408482cd99bffcf94ed526c76f90898d791e739fa10f08089887a7",
+      "blocks": [
+        {
+          "block": "a-make-liszt",
+          "regions": [
+            "a-p145-make-listing"
+          ],
+          "pages": [
+            "page-145.jpg"
+          ]
+        },
+        {
+          "block": "a-liszter",
+          "regions": [
+            "a-p145-liszter-opening"
+          ],
+          "pages": [
+            "page-145.jpg"
+          ]
+        },
+        {
+          "block": "b-146-left-listing",
+          "regions": [
+            "b-p146-left-listing"
+          ],
+          "pages": [
+            "page-146.jpg"
+          ]
+        },
+        {
+          "block": "b-146-right-listing",
+          "regions": [
+            "b-p146-right-listing"
+          ],
+          "pages": [
+            "page-146.jpg"
+          ]
+        },
+        {
+          "block": "b-147-left-listing",
+          "regions": [
+            "b-p147-left-listing"
+          ],
+          "pages": [
+            "page-147.jpg"
+          ]
+        },
+        {
+          "block": "b-147-right-listing",
+          "regions": [
+            "b-p147-right-listing"
+          ],
+          "pages": [
+            "page-147.jpg"
+          ]
+        },
+        {
+          "block": "b-148-left-listing",
+          "regions": [
+            "b-p148-left-listing"
+          ],
+          "pages": [
+            "page-148.jpg"
+          ]
+        },
+        {
+          "block": "b-148-right-listing",
+          "regions": [
+            "b-p148-right-listing"
+          ],
+          "pages": [
+            "page-148.jpg"
+          ]
+        },
+        {
+          "block": "b-149-left-listing",
+          "regions": [
+            "b-p149-left-listing"
+          ],
+          "pages": [
+            "page-149.jpg"
+          ]
+        },
+        {
+          "block": "b-149-right-listing",
+          "regions": [
+            "b-p149-right-listing"
+          ],
+          "pages": [
+            "page-149.jpg"
+          ]
+        },
+        {
+          "block": "b-150-left-listing",
+          "regions": [
+            "b-p150-left-listing"
+          ],
+          "pages": [
+            "page-150.jpg"
+          ]
+        },
+        {
+          "block": "b-150-right-listing",
+          "regions": [
+            "b-p150-right-listing"
+          ],
+          "pages": [
+            "page-150.jpg"
+          ]
+        },
+        {
+          "block": "b-151-left-listing",
+          "regions": [
+            "b-p151-left-listing"
+          ],
+          "pages": [
+            "page-151.jpg"
+          ]
+        },
+        {
+          "block": "b-151-right-listing",
+          "regions": [
+            "b-p151-right-listing"
+          ],
+          "pages": [
+            "page-151.jpg"
+          ]
+        },
+        {
+          "block": "c-152-left-listing",
+          "regions": [
+            "c-p152-left-listing"
+          ],
+          "pages": [
+            "page-152.jpg"
+          ]
+        },
+        {
+          "block": "c-152-right-listing",
+          "regions": [
+            "c-p152-right-listing"
+          ],
+          "pages": [
+            "page-152.jpg"
+          ]
+        },
+        {
+          "block": "c-153-listing",
+          "regions": [
+            "c-p153-listing"
+          ],
+          "pages": [
+            "page-153.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "article": "0019",
+      "title": "전산개발 시스템 연구",
+      "source": "archive/scans/1984-11/restoration/whole-issue/articles/0019/article.json",
+      "sha256": "5db46071636d6bcc1d4964959dbd184ec13cc92b015d7520f385d84995122e31",
+      "blocks": []
+    },
+    {
+      "article": "0020",
+      "title": "의료보험 수가계산",
+      "source": "archive/scans/1984-11/restoration/whole-issue/articles/0020/article.json",
+      "sha256": "d5b856bf99e9f8614ccb5b4eff0c78bdea3856199d9c1cdc0950fc7c7ca035b5",
+      "blocks": [
+        {
+          "block": "a-medical-fee-program",
+          "regions": [
+            "a-p163-listing",
+            "a-p164-listing",
+            "a-p165-listing",
+            "b-p166-listing",
+            "b-p167-listing",
+            "b-p168-listing"
+          ],
+          "pages": [
+            "page-163.jpg",
+            "page-164.jpg",
+            "page-165.jpg",
+            "page-166.jpg",
+            "page-167.jpg",
+            "page-168.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "article": "0021",
+      "title": "어음 거래 관리",
+      "source": "archive/scans/1984-11/restoration/whole-issue/articles/0021/article.json",
+      "sha256": "3ace75679c762335c69d6448895615bbad744b5ebf8ab430be855df6ddd06ef0",
+      "blocks": [
+        {
+          "block": "menu",
+          "regions": [
+            "p170-menu-left",
+            "p170-menu-right"
+          ],
+          "pages": [
+            "page-170.jpg"
+          ]
+        },
+        {
+          "block": "list1",
+          "regions": [
+            "p170-list1",
+            "p171-list1"
+          ],
+          "pages": [
+            "page-170.jpg",
+            "page-171.jpg"
+          ]
+        },
+        {
+          "block": "list2",
+          "regions": [
+            "p171-list2",
+            "p172-list2"
+          ],
+          "pages": [
+            "page-171.jpg",
+            "page-172.jpg"
+          ]
+        },
+        {
+          "block": "list3",
+          "regions": [
+            "p172-list3",
+            "p173-list3-left",
+            "p173-list3-right"
+          ],
+          "pages": [
+            "page-172.jpg",
+            "page-173.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "article": "0022",
+      "title": "ISAM",
+      "source": "archive/scans/1984-11/restoration/whole-issue/articles/0022/article.json",
+      "sha256": "d5b8af98c91f4a8fa03feecaf5f7065f96ed48f7160c91b625b5d0ed4ff52d74",
+      "blocks": [
+        {
+          "block": "listing1",
+          "regions": [
+            "p178-listing1-left",
+            "p178-listing1-right"
+          ],
+          "pages": [
+            "page-178.jpg"
+          ]
+        },
+        {
+          "block": "listing2",
+          "regions": [
+            "p179-listing2-left",
+            "p179-listing2-right"
+          ],
+          "pages": [
+            "page-179.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "article": "0023",
+      "title": "비지캘크 한계의 극복",
+      "source": "archive/scans/1984-11/restoration/whole-issue/articles/0023/article.json",
+      "sha256": "bb6d8bb09893aa3b070702b0a1d3c58c4c93dd09882da0e650aa4ee33e190f9a",
+      "blocks": []
+    },
+    {
+      "article": "0024",
+      "title": "텍스트 화일이란?",
+      "source": "archive/scans/1984-11/restoration/whole-issue/articles/0024/article.json",
+      "sha256": "4333f8c479621a7216ee2115c49bda7a2f68320874aa47aca57d68394a8a2d6c",
+      "blocks": [
+        {
+          "block": "b-text-file-menu",
+          "regions": [
+            "b-p193-listing-left",
+            "b-p193-listing-right",
+            "b-p194-listing-left",
+            "b-p194-listing-right",
+            "b-p195-listing-left",
+            "b-p195-listing-right"
+          ],
+          "pages": [
+            "page-193.jpg",
+            "page-194.jpg",
+            "page-195.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "article": "0026",
+      "title": "애플 EPROM 프로그래머의 제작",
+      "source": "archive/scans/1984-11/restoration/whole-issue/articles/0026/article.json",
+      "sha256": "d19035f30ceb575c0178f9b43a882f2aa131f1847da94389830804d23fa3aea2",
+      "blocks": [
+        {
+          "block": "a-p201-poke-format",
+          "regions": [
+            "a-p201-poke-format"
+          ],
+          "pages": [
+            "page-201.jpg"
+          ]
+        },
+        {
+          "block": "b-eprom-program",
+          "regions": [
+            "b-p204-listing"
+          ],
+          "pages": [
+            "page-204.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "article": "0027",
+      "title": "MAX-PRINT",
+      "source": "archive/scans/1984-11/restoration/whole-issue/articles/0027/article.json",
+      "sha256": "1b7ab7fe7d226dede406b90c95905a5539fe963dc2a942e1484c93a982b9272e",
+      "blocks": [
+        {
+          "block": "max-print-z80",
+          "regions": [
+            "p206-asm",
+            "p207-asm-left",
+            "p207-asm-right",
+            "p208-asm-left",
+            "p208-asm-right"
+          ],
+          "pages": [
+            "page-206.jpg",
+            "page-207.jpg",
+            "page-208.jpg"
+          ]
+        },
+        {
+          "block": "example-1",
+          "regions": [
+            "p208-basic-1"
+          ],
+          "pages": [
+            "page-208.jpg"
+          ]
+        },
+        {
+          "block": "unassigned-basic-panel",
+          "regions": [
+            "p208-basic-unassigned"
+          ],
+          "pages": [
+            "page-208.jpg"
+          ]
+        },
+        {
+          "block": "example-2",
+          "regions": [
+            "p208-basic-2"
+          ],
+          "pages": [
+            "page-208.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "article": "0029",
+      "title": "공모총평",
+      "source": "archive/scans/1984-11/restoration/whole-issue/articles/0029/article.json",
+      "sha256": "5ee75a4637132a4a672d97e7fe59bfcde2bfdcca10cd74a1db16216cf7872c47",
+      "blocks": []
+    },
+    {
+      "article": "0030",
+      "title": "SPC-CLOCK",
+      "source": "archive/scans/1984-11/restoration/whole-issue/articles/0030/article.json",
+      "sha256": "c6895eb1a8a867400ee3613b60fa79dacf4f0f674bdd355c66e64da4bc698d22",
+      "blocks": [
+        {
+          "block": "monitor-patch",
+          "regions": [
+            "p214-patch-bytes"
+          ],
+          "pages": [
+            "page-214.jpg"
+          ]
+        },
+        {
+          "block": "clock-z80",
+          "regions": [
+            "p214-asm-left",
+            "p214-asm-right",
+            "p215-asm-left",
+            "p215-asm-right",
+            "p216-asm-left",
+            "p216-asm-right",
+            "p217-asm-final"
+          ],
+          "pages": [
+            "page-214.jpg",
+            "page-215.jpg",
+            "page-216.jpg",
+            "page-217.jpg"
+          ]
+        },
+        {
+          "block": "auto-execution",
+          "regions": [
+            "p217-autoload"
+          ],
+          "pages": [
+            "page-217.jpg"
+          ]
+        },
+        {
+          "block": "analog-clock",
+          "regions": [
+            "p217-basic-opening",
+            "p217-basic-continuation"
+          ],
+          "pages": [
+            "page-217.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "article": "0031",
+      "title": "사운드 키보드",
+      "source": "archive/scans/1984-11/restoration/whole-issue/articles/0031/article.json",
+      "sha256": "4e16b4945a1694fa134471a06f09a628b4c5153ceee9f854b36f10d052d18df5",
+      "blocks": [
+        {
+          "block": "sound-1",
+          "regions": [
+            "p221-listing-1"
+          ],
+          "pages": [
+            "page-221.jpg"
+          ]
+        },
+        {
+          "block": "sound-2",
+          "regions": [
+            "p221-listing-2-opening",
+            "p221-listing-2-final"
+          ],
+          "pages": [
+            "page-221.jpg"
+          ]
+        },
+        {
+          "block": "sound-3",
+          "regions": [
+            "p221-listing-3"
+          ],
+          "pages": [
+            "page-221.jpg"
+          ]
+        },
+        {
+          "block": "sound-4",
+          "regions": [
+            "p221-listing-4"
+          ],
+          "pages": [
+            "page-221.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "article": "0032",
+      "title": "읽을거리 : 통합 소프트웨어",
+      "source": "archive/scans/1984-11/restoration/whole-issue/articles/0032/article.json",
+      "sha256": "f92c8fffe64d56a133f5a6d5be08289868a6a0bef5bbbe0be67226ffa17335b3",
+      "blocks": []
+    },
+    {
+      "article": "0034",
+      "title": "편집자 노트",
+      "source": "archive/scans/1984-11/restoration/whole-issue/articles/0034/article.json",
+      "sha256": "cedfb38546c80069779dec540c003eaa6a59752ef3f395afc1e6c66b56a0243b",
+      "blocks": []
+    },
+    {
+      "article": "0035",
+      "title": "정보 레이다",
+      "source": "archive/scans/1984-11/restoration/whole-issue/articles/0035/article.json",
+      "sha256": "dcdd101b1f5d86c27a046471a9fa5b2d2ab2fc4b2d044c789014209f60c1dae9",
+      "blocks": []
+    },
+    {
+      "article": "0036",
+      "title": "메아리",
+      "source": "archive/scans/1984-11/restoration/whole-issue/articles/0036/article.json",
+      "sha256": "f92b73cddfdbf0908048a62d442c4e67e27d8cb1daf73de7ed68c626ee8ec6cb",
+      "blocks": [
+        {
+          "block": "hangul-sort",
+          "regions": [
+            "p223-hangul-listing-left",
+            "p223-hangul-listing-right"
+          ],
+          "pages": [
+            "page-223.jpg"
+          ]
+        },
+        {
+          "block": "graphics-machine",
+          "regions": [
+            "p224-graphics-machine-left",
+            "p224-graphics-machine-middle",
+            "p224-graphics-machine-right"
+          ],
+          "pages": [
+            "page-224.jpg"
+          ]
+        },
+        {
+          "block": "graphics-example",
+          "regions": [
+            "p224-graphics-example"
+          ],
+          "pages": [
+            "page-224.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "article": "0037",
+      "title": "디버깅 룸",
+      "source": "archive/scans/1984-11/restoration/whole-issue/articles/0037/article.json",
+      "sha256": "89c95738f65cd742b8ed9b9186d3f36e26cc2df1641b24821838802e7524b35f",
+      "blocks": [
+        {
+          "block": "invader1940",
+          "regions": [
+            "p225-invader-1940"
+          ],
+          "pages": [
+            "page-225.jpg"
+          ]
+        },
+        {
+          "block": "invader2130",
+          "regions": [
+            "p225-invader-2130"
+          ],
+          "pages": [
+            "page-225.jpg"
+          ]
+        },
+        {
+          "block": "invader2830",
+          "regions": [
+            "p225-invader-2830"
+          ],
+          "pages": [
+            "page-225.jpg"
+          ]
+        },
+        {
+          "block": "invader2870",
+          "regions": [
+            "p225-invader-2870"
+          ],
+          "pages": [
+            "page-225.jpg"
+          ]
+        },
+        {
+          "block": "invader3120",
+          "regions": [
+            "p225-invader-3120"
+          ],
+          "pages": [
+            "page-225.jpg"
+          ]
+        },
+        {
+          "block": "uboat1180",
+          "regions": [
+            "p225-uboat-1180"
+          ],
+          "pages": [
+            "page-225.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "article": "0038",
+      "title": "복덕방",
+      "source": "archive/scans/1984-11/restoration/whole-issue/articles/0038/article.json",
+      "sha256": "c5b47e39d70b4e58a861e96c186552b4215084db0589ee14d8272983eab0ef1c",
+      "blocks": []
+    },
+    {
+      "article": "0039",
+      "title": "Q&A",
+      "source": "archive/scans/1984-11/restoration/whole-issue/articles/0039/article.json",
+      "sha256": "a26dd9140e4478af72366277eb47d405c3a4ce4f94b1e12a1e4138514d73fd9b",
+      "blocks": []
+    },
+    {
+      "article": "0040",
+      "title": "광고색인",
+      "source": "archive/scans/1984-11/restoration/whole-issue/articles/0040/article.json",
+      "sha256": "1b0a6971905b3d5da7557a4b22e8c2561418a107593192e834182788282ce105",
+      "blocks": []
+    }
+  ]
+}

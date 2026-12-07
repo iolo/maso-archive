@@ -361,3 +361,14 @@ including the quoted spaces on line 1370 and the unclear mark recorded in
 the comment on line 1220. Export SHA-256 is
 `9e1d60cdcdd1ec33addf1312bdb8414ac5cce79af08e2c063016fe18dc4cc1c1`.
 November reader clipboard verification and the remaining listing inventory are pending.
+
+### November 1984 selected code-block inventory
+
+The [inventory](../../metadata/catalog/scan-restoration/1984-11/code-block-inventory.json)
+indexes 103 native code blocks across 25 of the 34 selected articles. Each block
+has ordered region IDs and page-image references. All 34 article inputs matched
+their selected descriptor hashes, and all 25 native listing downloads matched
+their recorded lengths and SHA-256 hashes. The other nine articles have no
+native code block or listing download. The 103 blocks are candidates for
+listing-level review. Some blocks contain several examples and others may
+continue across blocks. Embedded examples in prose still need screening.
