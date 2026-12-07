@@ -1363,7 +1363,14 @@
           "a-enter-code"
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "; 보호 모드 진입 예\n;\nLMSW\nAND AX,\nSMSW\nMOV AX, CR0\nAND AX,\nMOV CR0, AX",
+            "reason": "The two comment rows precede distinct instruction mnemonics. Each incomplete AND operand is followed by a new instruction."
+          }
+        ]
       },
       "b-protect-listing": {
         "blocks": [
@@ -1374,8 +1381,56 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
-          "rows": 317
-        }
+          "rows": 317,
+          "boundary_review": "Keep 307 boundaries between numbered source rows. The nine separately recorded Uncertain breaks are within selector operands, descriptor-size expressions and descriptor initializers."
+        },
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "081:   mov ax, Selector<SupervisorData + 2,\n082: GDT_Selector, Supervisor>",
+            "reason": "The continuation has a separate printed ordinal but starts inside an unfinished operand at the left margin. The page does not establish the intended source newline."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "085:   mov ax, Selector<SupervisorData + 1,\n086: GDT_Selector, Supervisor>",
+            "reason": "The continuation has a separate printed ordinal but starts inside an unfinished operand at the left margin. The page does not establish the intended source newline."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "088:   mov ax, Selector<SupervisorData,\n089: GDT_Selector, Supervisor>",
+            "reason": "The continuation has a separate printed ordinal but starts inside an unfinished operand at the left margin. The page does not establish the intended source newline."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "150: G_P_DescriptorReg Desc_Reg<DescriptorSize\n151: * GlobalDescriptorSlot, 0>",
+            "reason": "The continuation has a separate printed ordinal but starts inside an unfinished operand at the left margin. The page does not establish the intended source newline."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "152: I_P_DescriptorReg Desc_Reg<DescriptorSize\n153: * InterruptDescriptorSlot, 0>",
+            "reason": "The continuation has a separate printed ordinal but starts inside an unfinished operand at the left margin. The page does not establish the intended source newline."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "296:   G_P_DescriptorTable1 Seg_Desc<0ffffh, 0, 0,\n297: 09eh, 00000000b, 0>",
+            "reason": "The continuation has a separate printed ordinal but starts inside an unfinished operand at the left margin. The page does not establish the intended source newline."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "300:   G_P_DescriptorTable2 Seg_Desc<0fff⟦illegible⟧, 0, 0,\n301: 092h, 11000000b, 0>",
+            "reason": "The continuation has a separate printed ordinal but starts inside an unfinished operand at the left margin. The page does not establish the intended source newline."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "304:   G_P_DescriptorTable3 Seg_Desc<0fff⟦gap⟧h, 0,\n305: 0bh, 092h, 11000000b, 0>",
+            "reason": "The continuation has a separate printed ordinal but starts inside an unfinished operand at the left margin. The page does not establish the intended source newline."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "308:   G_P_DescriptorTable4 Seg_Desc<01000h, 0,\n309: 0h, 092h, 00000000b, 0>",
+            "reason": "The continuation has a separate printed ordinal but starts inside an unfinished operand at the left margin. The page does not establish the intended source newline."
+          }
+        ]
       }
     },
     "0038": {

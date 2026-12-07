@@ -8754,3 +8754,11 @@ paragraphs and signature. Three breaks within the two instruction
 paragraphs remain Uncertain. They leave substantial space at the right
 of the column and may have been present in the original mail. Verified
 all 197 March reader entries against the preceding build.
+
+March 1995 article 0035, protected-mode listing and entry excerpt.
+Replayed all 317 numbered rows against the download. Nine breaks inside
+selector operands, descriptor sizes and descriptor initializers remain
+Uncertain. The continuing expressions have separate printed ordinals,
+but resume at the left margin inside an operand. Keep the other 307
+numbered boundaries and all seven breaks in the short entry excerpt.
+All 197 March reader entries matched after regeneration.
