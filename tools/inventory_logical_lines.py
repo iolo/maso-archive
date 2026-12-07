@@ -57,6 +57,13 @@ MONITOR_ROW = re.compile(
     r'([0-9A-Fa-f]{2}(?:[ \t]+[0-9A-Fa-f]{2})*)[ \t]*'
 )
 
+# DOS DEBUG separates the two groups of eight bytes with a hyphen.
+DEBUG_ROW = re.compile(
+    r'[ \t]*([0-9A-Fa-f]{4}):([0-9A-Fa-f]{4})[ \t]+'
+    r'(?:[0-9A-Fa-f]{2}[ \t]+){7}[0-9A-Fa-f]{2}-'
+    r'(?:[0-9A-Fa-f]{2}[ \t]+){7}[0-9A-Fa-f]{2}[ \t]*'
+)
+
 
 def addressed_boundaries(text):
     """Report only adjacent rows whose byte counts prove address progression."""
@@ -64,16 +71,23 @@ def addressed_boundaries(text):
     previous_end = None
     for number, line in enumerate(text.splitlines(), 1):
         match = MONITOR_ROW.fullmatch(line)
-        if not match:
+        if match:
+            segment = None
+            address = int(match[1], 16)
+            width = len(match[2].split())
+        elif match := DEBUG_ROW.fullmatch(line):
+            segment = int(match[1], 16)
+            address = int(match[2], 16)
+            width = 16
+        else:
             previous_end = None
             continue
-        address = int(match[1], 16)
-        if address == previous_end:
+        if (segment, address) == previous_end:
             if spans and spans[-1]['last_row'] == number - 1:
                 spans[-1]['last_row'] = number
             else:
                 spans.append(dict(first_row=number - 1, last_row=number))
-        previous_end = address + len(match[2].split())
+        previous_end = (segment, address + width)
     return spans
 
 

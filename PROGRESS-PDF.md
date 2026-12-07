@@ -5301,3 +5301,12 @@ and argv_del continues below without another ordinal. The argument
 belongs to the same call, but how to represent the doubled backslash
 in logical source remains Uncertain. Preserve both glyphs and the break.
 See the [article evidence](archive/pdf/1992-12/restoration/whole-issue/articles/0026/article.json).
+
+December 1992 article 0026, figure 4, page 363. The upper and lower
+hex panels have 12 and 18 rows respectively, each 16 bytes wide.
+Keep all 28 internal row breaks in the hex displays and their aligned
+ASCII displays. All six backslashes at ASCII row ends correspond to
+a final 5C byte in the hex column. The upper panel's DEBUG command
+occupies its own line. The reader audit recognizes these segmented
+addresses and checks progression within the same segment. See the
+[figure 4 blocks](archive/pdf/1992-12/restoration/whole-issue/articles/0026/article.json).
