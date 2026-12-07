@@ -7998,3 +7998,11 @@ condition. In the order-entry examples the record movement, grid calls,
 loop terminator and notification return delimit separate operations.
 Recorded eight Keep decisions and checked the full July reader export
 byte for byte against the preceding build.
+
+July 1995 articles 0038 and 0039, Windows Q&A. The question prints
+the selection test on one row. In the answer, archived page 262 shows
+LB_ERR indented below the comparison operator. The reason for the
+break remains Uncertain. Recorded six Keep decisions for the two PatBlt
+argument lists, parameter comments, message map and declarations, and
+the keyboard event wrapper. The full July reader export matched the
+preceding build byte for byte.

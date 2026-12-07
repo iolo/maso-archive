@@ -831,14 +831,28 @@
           "q1-delete-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "  if(m_nDDCurrent ==\n    LB_ERR)",
+            "reason": "The question prints the analogous comparison on one row. Archived page 262 shows LB_ERR indented after the equality operator, with no row number or mark to establish why the answer breaks there."
+          }
+        ]
       },
       "q4-brush-code": {
         "blocks": [
           "q4-brush-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "PatBlt((HDC)wParam,\n       Rect.left,\n       Rect.top,\n       Rect.right - Rect.left,\n       Rect.bottom - Rect.top,\n       PATCOPY);",
+            "reason": "Each argument occupies its own aligned row, ending with the raster operation. The MFC example uses the same layout."
+          }
+        ]
       },
       "q1-question-code": {
         "blocks": [
@@ -859,14 +873,28 @@
           "q3-declarations"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "afx_msg void OnPaint();\nafx_msg BOOL OnEraseBkgnd(CDC* pDC);\nafx_msg HCURSOR OnQueryDragIcon();",
+            "reason": "Each declaration names one handler in the companion message map."
+          }
+        ]
       },
       "q3-message-map": {
         "blocks": [
           "q3-message-map"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "ON_WM_PAINT();\nON_WM_ERASEBKGND();\nON_WM_QUERYDRAGICON();",
+            "reason": "The three macro invocations correspond individually to the three handler declarations."
+          }
+        ]
       },
       "q3-paint-code": {
         "blocks": [
@@ -894,7 +922,14 @@
           "q4-mfc-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "  pDC->PatBlt(rect.left,\n             rect.top,\n             rect.Width(),\n             rect.Height(),\n             PATCOPY);",
+            "reason": "The coordinates, dimensions and raster operation are listed one per row as in the Win32 example."
+          }
+        ]
       },
       "q4-ext-code": {
         "blocks": [
@@ -908,7 +943,14 @@
           "ext-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "  LPCSTR lpszString,        // 출력될 문자를 포함하는\n                           // 문자열 포인터\n  UNIT cdString,           // 문자열의 문자 수\n  LPINT lpDx);             // 스트링 상의 연속된 문자\n                           // 사이의 스페이스 크기 결정",
+            "reason": "The continuation of each parameter comment has its own aligned comment delimiter."
+          }
+        ]
       }
     },
     "0039": {
@@ -924,7 +966,14 @@
           "q1-event-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "  _asm movax, wVirtKeyCode\n  _asm mov bx, wScanCode\n  Keybd_Event();",
+            "reason": "Two assembly instructions load the arguments on separate rows before the call."
+          }
+        ]
       },
       "q1-imports-code": {
         "blocks": [
