@@ -190,7 +190,14 @@
         "items": [
           "figone-list-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "8000  ;A ;B ;C ;D ;E ;F ;G ;H\n8008  ;I ;J ;K ;L ;M ;N ;O ;P\n8010  ;Q ;R ;S ;T ;U ;V ;W ;X\n8018  ;Y ;Z 00 00 00 00 00 00\n\n8000  41 42 43 44 45 46 47 48\n8008  49 4A 4B 4C 4D 4E 4F 50\n8010  51 52 53 54 55 56 57 58\n8018  59 5A 00 00 00 00 00 00\n8020  00 00 00 00 00 00 00 00\n8028  00 00 00 00 00 00 00 00\n8030  00 00 00 00 00 00 00 00\n8038  00 00 00 00 00 00 00 00",
+            "reason": "Each addressed row covers eight bytes. A blank separates the character entry from the hexadecimal display, both starting at 8000."
+          }
+        ]
       },
       "list-one": {
         "items": [
@@ -1440,13 +1447,27 @@
         "items": [
           "p72-l5-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "FOR S=1 TO SC\nPRINT \" \";\nNEXT I",
+            "reason": "FOR, PRINT and NEXT occupy separate statement rows. The variable on NEXT differs from the FOR variable, but NEXT still starts a distinct statement."
+          }
+        ]
       },
       "p72-r1-1": {
         "items": [
           "p72-r1-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "220\n230 CLS\n240 PRINT \"<< 그래프 >>\"\n250 PRINT STRING$(25,\"-\")\n260 FOR I=1 TO N\n270 SC=INT(D(I)/(MX/20)\n280 PRINT I;\" \";\n290 PRINT STRING$(SC,\"◆\");\n300 PRINT D(I)\n310 NEXT I\n320 PRINT STRING$(25,\"-\")\n330 PRINT\n340 PRINT \"합계=\";S\n350 PRINT \"평균=\";AV\n360 END",
+            "reason": "Every row starts with a distinct BASIC line number, increasing by ten from the bare 220 to 360 END. Line 280 starts a PRINT statement even though the preceding expression has an unmatched parenthesis."
+          }
+        ]
       },
       "p72-r5-1": {
         "items": [

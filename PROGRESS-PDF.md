@@ -6759,3 +6759,10 @@ link-command, shows an indented continuation inside the terminal
 transcript box. It could be a linker-emitted newline or a magazine
 wrap. Record Uncertain for that break and Keep for the four prompt
 and spacing boundaries. All May reader article projections matched.
+
+May 1985 articles 0018 and 0027, one byte-entry diagram and two
+BASIC excerpts. Keep all 28 breaks. The diagram restarts at 8000
+when it switches from character input to hexadecimal output. On
+page 72 the independent line number on 280 PRINT establishes the
+break after the unmatched parenthesis in line 270. All 21 May
+reader article projections matched.
