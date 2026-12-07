@@ -7082,3 +7082,9 @@ boundaries. Repeated editor line numbers show the original and edited
 versions on separate rows. COPY CON transcripts delimit batch input
 with control-Z before the copy status, and directory output displays
 one file per row. All 25 April reader outputs matched after regeneration.
+
+June 1987 article 0017, 27 DOS batch examples and EDLIN transcripts.
+Keep 121 boundaries. The warning ending in “or” has a separate
+numbered PAUSE command below it. The corresponding run shows the
+key prompt on the following display row. All 20 June reader outputs
+matched after regeneration.

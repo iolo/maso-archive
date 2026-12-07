@@ -1048,25 +1048,53 @@
         "items": [
           "tools"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A>copy find.exe b:\n       1 File(s) copied\nA>copy sort.exe b:\n       1 File(s) copied\nA>copy more.com b:\n       1 File(s) copied",
+            "reason": "Drive prompts, submitted commands and the resulting status or output each occupy their own rows."
+          }
+        ]
       },
       "edcopy": {
         "items": [
           "edcopy"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A>copy edlin.com b:\n       1 File(s) copied",
+            "reason": "Drive prompts, submitted commands and the resulting status or output each occupy their own rows."
+          }
+        ]
       },
       "changedrive": {
         "items": [
           "changedrive"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A>b:\nB>_",
+            "reason": "Drive prompts, submitted commands and the resulting status or output each occupy their own rows."
+          }
+        ]
       },
       "samplecode": {
         "items": [
           "samplecode"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>copy con p.doc\nThis is a sample file.\n^Z\n       1 File(s) copied\nB>copy p.doc p.bak\n       1 File(s) copied\nB>copy p.doc p.old\n       1 File(s) copied\nB>copy p.* q.*\nP.DOC\nP.BAK\nP.OLD\n       3 File(s) copied",
+            "reason": "COPY CON starts input and control-Z ends it before DOS reports the copy result."
+          }
+        ]
       },
       "sample": {
         "session": "samplecode.txt",
@@ -1077,7 +1105,14 @@
         "items": [
           "mkarchive"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>copy con archive.bat\ncopy %1 a:%1\n^Z\n       1 File(s) copied",
+            "reason": "COPY CON starts input and control-Z ends it before DOS reports the copy result."
+          }
+        ]
       },
       "archive": {
         "session": "mkarchive.txt",
@@ -1094,7 +1129,14 @@
         "items": [
           "copyout"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>copy p.doc a:p.doc\n       1 File(s) copied",
+            "reason": "Drive prompts, submitted commands and the resulting status or output each occupy their own rows."
+          }
+        ]
       },
       "echosyn": {
         "items": [
@@ -1111,13 +1153,27 @@
           "prefix": "(?P<ordinal>\\d+): ",
           "first": 1,
           "rows": 3
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1: echo off\n2: echo Archive Procedure\n3: copy %1 a:%1",
+            "reason": "Editor line numbers delimit individual batch commands. In the later versions the warning ending in “or” is followed by a separate PAUSE command."
+          }
+        ]
       },
       "edtrans": {
         "items": [
           "edtrans"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>edlin archive.bat\nEnd of input file\n*i\n    1:*echo off\n    2:*echo Archive Procedure\n    3:*〈Ctrl-Break〉\n*e",
+            "reason": "EDLIN prompts and numbered edit rows distinguish entered commands, old text and replacement input."
+          }
+        ]
       },
       "newrun": {
         "items": [
@@ -1129,7 +1185,14 @@
         "items": [
           "res"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>echo off\nArchive Procedure\n       1 File(s) copied",
+            "reason": "Drive prompts, submitted commands and the resulting status or output each occupy their own rows."
+          }
+        ]
       },
       "pausesyn": {
         "items": [
@@ -1146,19 +1209,40 @@
           "prefix": "(?P<ordinal>\\d+): ",
           "first": 1,
           "rows": 5
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1: echo off\n2: echo Archive Procedure\n3: echo Make sure archive diskette is in drive A\n4: pause\n5: copy %1 a:%1",
+            "reason": "Editor line numbers delimit individual batch commands. In the later versions the warning ending in “or” is followed by a separate PAUSE command."
+          }
+        ]
       },
       "edin": {
         "items": [
           "edin"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>edlin archive.bat\nEnd of input file\n*3i\n    3:*echo Make sure archive diskette is in drive A\n    4:*pause\n    5:*〈Ctrl-Break〉\n*e",
+            "reason": "EDLIN prompts and numbered edit rows distinguish entered commands, old text and replacement input."
+          }
+        ]
       },
       "after": {
         "items": [
           "after"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>archive p.doc\nB>echo off\nArchive Procedure\nMake sure archive diskette is in drive A\nStrike a key when ready ... _",
+            "reason": "The batch file prints each message with ECHO. PAUSE produces its own key prompt on the next display row."
+          }
+        ]
       },
       "one": {
         "items": [
@@ -1181,19 +1265,40 @@
           "prefix": "(?P<ordinal>\\d+): ",
           "first": 1,
           "rows": 7
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1: echo off\n2: echo Archive Procedure\n3: echo Make sure archive diskette is in drive A\n4: pause\n5: if exist a:%1 echo a:%1 exists Press CTRL-BREAK to cancel, or\n6: pause\n7: copy %1 a:%1",
+            "reason": "Editor line numbers delimit individual batch commands. In the later versions the warning ending in “or” is followed by a separate PAUSE command."
+          }
+        ]
       },
       "ed5trans": {
         "items": [
           "ed5trans"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>edlin archive.bat\nEnd of input file\n*5i\n    5:*if exist a:%1 echo a:%1 exists. Press CTRL-BREAK to cancel, or\n    6:*pause\n    7:*〈Ctrl-Break〉\n*e",
+            "reason": "EDLIN prompts and numbered edit rows distinguish entered commands, old text and replacement input."
+          }
+        ]
       },
       "run5out": {
         "items": [
           "run5out"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>archive p.doc\nB>echo off\nArchive Procedure\nMake sure archive diskette is in drive A\nStrike a key when ready ... _",
+            "reason": "The batch file prints each message with ECHO. PAUSE produces its own key prompt on the next display row."
+          }
+        ]
       },
       "warn": {
         "items": [
@@ -1211,13 +1316,27 @@
         "items": [
           "testrun"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>erase a:p.doc\nB>archive p.doc",
+            "reason": "Drive prompts, submitted commands and the resulting status or output each occupy their own rows."
+          }
+        ]
       },
       "out5": {
         "items": [
           "out5"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>echo off\nArchive Procedure\nMake sure archive diskette is in drive A\nStrike a key when ready ... _",
+            "reason": "The batch file prints each message with ECHO. PAUSE produces its own key prompt on the next display row."
+          }
+        ]
       },
       "pressout": {
         "items": [
@@ -1240,19 +1359,40 @@
           "prefix": "(?P<ordinal>\\d+): ",
           "first": 1,
           "rows": 9
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1: echo off\n2: echo Archive Procedure\n3: echo Make sure archive diskette is in drive A\n4: pause\n5: if not exist a:%1 goto safe\n6: echo a:%1 exists. Press CTRL-BREAK to cancel, or\n7: pause\n8: :safe\n9: copy %1 a:%1",
+            "reason": "Editor line numbers delimit individual batch commands. In the later versions the warning ending in “or” is followed by a separate PAUSE command."
+          }
+        ]
       },
       "finaledit": {
         "items": [
           "finaledit"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>edlin archive.bat\nEnd of input file\n*5,5,6c\n*5\n    5:*if exist a:%1 echo a:%1 exists. Press CTRL-BREAK to cancel, or\n    5:*→→→〈Ins〉not 〈F2〉egoto safe\n*6\n    6:*if exist a:%1 echo a:%1 exists. Press CTRL-BREAK to cancel, or\n    6:*〈F4〉e〈F4〉e〈F3〉\n*8i\n    8:*:safe\n    9:*〈Ctrl-Break〉\n*e",
+            "reason": "EDLIN prompts and numbered edit rows distinguish entered commands, old text and replacement input."
+          }
+        ]
       },
       "running": {
         "items": [
           "running"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>archive p.doc\nB>echo off\nArchive Procedure\nMake sure archive diskette is in drive A\nStrike a key when ready ... _",
+            "reason": "The batch file prints each message with ECHO. PAUSE produces its own key prompt on the next display row."
+          }
+        ]
       },
       "running2": {
         "items": [
@@ -1270,7 +1410,14 @@
         "items": [
           "absentout"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>archive p.bak\nB>echo off\nArchive Procedure\nMake sure archive diskette is in drive A\nStrike a key when ready ... _",
+            "reason": "The batch file prints each message with ECHO. PAUSE produces its own key prompt on the next display row."
+          }
+        ]
       },
       "copy2": {
         "items": [
@@ -1282,13 +1429,27 @@
         "items": [
           "wildout"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>archive p.*\nB>echo off\nArchive Procedure\nMake sure archive diskette is in drive A\nStrike a key when ready ... _",
+            "reason": "The batch file prints each message with ECHO. PAUSE produces its own key prompt on the next display row."
+          }
+        ]
       },
       "wildout2": {
         "items": [
           "wildout2"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "a:p.* exists. Press CTRL-BREAK to cancel, or\nStrike a key when ready ... _",
+            "reason": "The batch file prints each message with ECHO. PAUSE produces its own key prompt on the next display row."
+          }
+        ]
       },
       "version6": {
         "items": [
@@ -1299,19 +1460,40 @@
           "prefix": "(?P<ordinal>\\d+): ",
           "first": 1,
           "rows": 10
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1: echo off\n2: echo Archive Procedure\n3: echo Make sure archive diskette is in drive A\n4: pause\n5: if not exist a:%1 goto safe\n6: echo a:%1 exists. Press CTRL-BREAK to cancel, or\n7: pause\n8: :safe\n9: copy %1 a:%1\n10: if exist a:%1 erase %1",
+            "reason": "Editor line numbers delimit individual batch commands. In the later versions the warning ending in “or” is followed by a separate PAUSE command."
+          }
+        ]
       },
       "appendtrans": {
         "items": [
           "appendtrans"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>edlin archive.bat\nEnd of input file\n*10i\n    10:*if exist a:%1 erase %1\n    11:*〈Ctrl-Break〉\n*e",
+            "reason": "EDLIN prompts and numbered edit rows distinguish entered commands, old text and replacement input."
+          }
+        ]
       },
       "finalrun": {
         "items": [
           "finalrun"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>archive p.doc\nB>echo off\nArchive Procedure\nMake sure archive diskette is in drive A\nStrike a key when ready ... _",
+            "reason": "The batch file prints each message with ECHO. PAUSE produces its own key prompt on the next display row."
+          }
+        ]
       },
       "finalwarn": {
         "items": [
@@ -1323,7 +1505,14 @@
         "items": [
           "diro"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>dir p.doc\n  Volume in drive B has no label\n  Directory of B:\\\nFile not found",
+            "reason": "Drive prompts, submitted commands and the resulting status or output each occupy their own rows."
+          }
+        ]
       }
     },
     "0019": {
