@@ -634,6 +634,148 @@
         "joins": []
       }
     },
+    "0024": {
+      "6502-code": {
+        "blocks": [
+          "6502-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "z80-code": {
+        "blocks": [
+          "z80-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "apple-code": {
+        "blocks": [
+          "apple-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "spc-code": {
+        "blocks": [
+          "spc-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "msx-code": {
+        "blocks": [
+          "msx-code"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "1000 LINE INPUT \"START ADDRESS=&H\" ; ST$ : ST\n = VAL ( \"&H\" + ST$ ) : LINE INPUT \"E N D ADD",
+            "replacement": "1000 LINE INPUT \"START ADDRESS=&H\" ; ST$ : ST = VAL ( \"&H\" + ST$ ) : LINE INPUT \"E N D ADD"
+          },
+          {
+            "match": "1000 LINE INPUT \"START ADDRESS=&H\" ; ST$ : ST = VAL ( \"&H\" + ST$ ) : LINE INPUT \"E N D ADD\nRESS=&H\" ; EN$ : EN = VAL ( \"&H\" + EN$ ) : PR",
+            "replacement": "1000 LINE INPUT \"START ADDRESS=&H\" ; ST$ : ST = VAL ( \"&H\" + ST$ ) : LINE INPUT \"E N D ADDRESS=&H\" ; EN$ : EN = VAL ( \"&H\" + EN$ ) : PR"
+          },
+          {
+            "match": "1000 LINE INPUT \"START ADDRESS=&H\" ; ST$ : ST = VAL ( \"&H\" + ST$ ) : LINE INPUT \"E N D ADDRESS=&H\" ; EN$ : EN = VAL ( \"&H\" + EN$ ) : PR\nINT",
+            "replacement": "1000 LINE INPUT \"START ADDRESS=&H\" ; ST$ : ST = VAL ( \"&H\" + ST$ ) : LINE INPUT \"E N D ADDRESS=&H\" ; EN$ : EN = VAL ( \"&H\" + EN$ ) : PRINT"
+          },
+          {
+            "match": "1010 FOR I = ST TO EN STEP 8 : PRINT RIGHT$ (\n \"000\" + HEX$ ( I ), 4 ) ; : CS = 0",
+            "replacement": "1010 FOR I = ST TO EN STEP 8 : PRINT RIGHT$ ( \"000\" + HEX$ ( I ), 4 ) ; : CS = 0"
+          },
+          {
+            "match": "1020 FOR J= I TO I + 7 : P = PEEK ( J ) : CS\n= CS + P :PRINT\" \" ;RIGHT$ (\"0\" + HEX$ (P) ,2",
+            "replacement": "1020 FOR J= I TO I + 7 : P = PEEK ( J ) : CS = CS + P :PRINT\" \" ;RIGHT$ (\"0\" + HEX$ (P) ,2"
+          },
+          {
+            "match": "1020 FOR J= I TO I + 7 : P = PEEK ( J ) : CS = CS + P :PRINT\" \" ;RIGHT$ (\"0\" + HEX$ (P) ,2\n ) ; : NEXT : PRINT \":\" ; RIGHT$ ( \"0\" + HEX$",
+            "replacement": "1020 FOR J= I TO I + 7 : P = PEEK ( J ) : CS = CS + P :PRINT\" \" ;RIGHT$ (\"0\" + HEX$ (P) ,2 ) ; : NEXT : PRINT \":\" ; RIGHT$ ( \"0\" + HEX$"
+          },
+          {
+            "match": "1020 FOR J= I TO I + 7 : P = PEEK ( J ) : CS = CS + P :PRINT\" \" ;RIGHT$ (\"0\" + HEX$ (P) ,2 ) ; : NEXT : PRINT \":\" ; RIGHT$ ( \"0\" + HEX$\n (CS) ,2 ) : NEXT : PRINT : GOTO 1000",
+            "replacement": "1020 FOR J= I TO I + 7 : P = PEEK ( J ) : CS = CS + P :PRINT\" \" ;RIGHT$ (\"0\" + HEX$ (P) ,2 ) ; : NEXT : PRINT \":\" ; RIGHT$ ( \"0\" + HEX$ (CS) ,2 ) : NEXT : PRINT : GOTO 1000"
+          }
+        ]
+      }
+    },
+    "0025": {
+      "tape-command": {
+        "blocks": [
+          "tape-command"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "WOPEN “화일명” : PRINT#1, “LOAD : RUN” :\nCLOSE : END",
+            "replacement": "WOPEN “화일명” : PRINT#1, “LOAD : RUN” : CLOSE : END"
+          }
+        ]
+      },
+      "tape-list1": {
+        "blocks": [
+          "tape-list1"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "tape-list2": {
+        "blocks": [
+          "tape-list2"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "1 WOPEN\"JADONG\":PRINT#1,\"LOAD:\nPOKE&H3ABB,&HC9:POKE&H0450,&HC",
+            "replacement": "1 WOPEN\"JADONG\":PRINT#1,\"LOAD:POKE&H3ABB,&HC9:POKE&H0450,&HC"
+          },
+          {
+            "match": "1 WOPEN\"JADONG\":PRINT#1,\"LOAD:POKE&H3ABB,&HC9:POKE&H0450,&HC\n9,POKE&H1B23,&HC9:RUN\":CLOSE:E",
+            "replacement": "1 WOPEN\"JADONG\":PRINT#1,\"LOAD:POKE&H3ABB,&HC9:POKE&H0450,&HC9,POKE&H1B23,&HC9:RUN\":CLOSE:E"
+          },
+          {
+            "match": "1 WOPEN\"JADONG\":PRINT#1,\"LOAD:POKE&H3ABB,&HC9:POKE&H0450,&HC9,POKE&H1B23,&HC9:RUN\":CLOSE:E\nND",
+            "replacement": "1 WOPEN\"JADONG\":PRINT#1,\"LOAD:POKE&H3ABB,&HC9:POKE&H0450,&HC9,POKE&H1B23,&HC9:RUN\":CLOSE:END"
+          }
+        ]
+      },
+      "pattern-list": {
+        "blocks": [
+          "pattern-list"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "config-menu": {
+        "blocks": [
+          "config-menu"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "config-prompt": {
+        "blocks": [
+          "config-prompt"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "config-input": {
+        "blocks": [
+          "config-input"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "config-result": {
+        "blocks": [
+          "config-result"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
     "0026": {
       "basic-code": {
         "blocks": [
