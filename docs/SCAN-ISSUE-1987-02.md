@@ -77,3 +77,17 @@ structure across three lines, with interpreter prompts removed.
 
 All 81 files matched their generated reader entries byte for byte.
 Seven articles and the browser clipboard check remain.
+
+Four more articles bring February to 161 exports across 18 articles.
+The Apple Sprite Processor listing retains all 1,541 numbered source
+rows. For example, the D0 byte at the top of the second panel on page
+138 finishes the preceding DCI directive. It remains in the archived
+printout. GET UTILITY has 84 numbered rows and RAM DISK ][ has 279.
+
+The DOS tutorial's two-column directory exercise now reads down the
+first column and then down the second. Its eleven commands enter MKT
+and ENG before creating their respective children. In the PROMPT
+example the printed wrap after $p is joined directly to $_, the DOS
+directive that puts the command prompt on a new display line.
+All 161 exports matched their generated reader entries. Articles 0001,
+0010 and 0011 and the browser copy check remain.

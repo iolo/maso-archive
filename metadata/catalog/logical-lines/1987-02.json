@@ -421,6 +421,82 @@
         "format": "bas"
       }
     },
+    "0025": {
+      "l1a": {
+        "items": [
+          "l1a"
+        ],
+        "format": "bas"
+      },
+      "l1b": {
+        "items": [
+          "l1b"
+        ],
+        "format": "bas"
+      },
+      "monitor": {
+        "items": [
+          "monitor"
+        ],
+        "format": "txt"
+      },
+      "get-utility": {
+        "items": [
+          "l2a",
+          "l2b"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "(?:[A-F0-9]{4}:(?: [A-F0-9]{2}){0,3})? *(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "rows": 84,
+          "keep_blank_rows": true,
+          "continuation_pattern": "[A-F0-9]{4}:(?: [A-F0-9]{2}){1,8}",
+          "object_continuations": 0
+        }
+      },
+      "sprite-example": {
+        "items": [
+          "l3a",
+          "l3b"
+        ],
+        "format": "bas"
+      },
+      "apple-sprite-processor": {
+        "items": [
+          "asm137b",
+          "asm138a",
+          "asm138b",
+          "asm139a",
+          "asm139b",
+          "asm140a",
+          "asm140b",
+          "asm141a",
+          "asm141b",
+          "asm142a",
+          "asm142b",
+          "asm143a",
+          "asm143b",
+          "asm144a",
+          "asm144b",
+          "asm145a",
+          "asm145b",
+          "asm146a",
+          "asm146b",
+          "asm147a",
+          "asm147b"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "(?:[A-F0-9]{4}:(?: [A-F0-9]{2}){0,3})? *(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "rows": 1541,
+          "keep_blank_rows": true,
+          "continuation_pattern": "[A-F0-9]{4}:(?: [A-F0-9]{2}){1,8}",
+          "object_continuations": 66
+        }
+      }
+    },
     "0026": {
       "apple": {
         "items": [
@@ -473,6 +549,63 @@
           "teacher1"
         ],
         "format": "bas"
+      }
+    },
+    "0030": {
+      "save": {
+        "items": [
+          "save"
+        ],
+        "format": "txt"
+      },
+      "load": {
+        "items": [
+          "load"
+        ],
+        "format": "txt"
+      },
+      "user": {
+        "items": [
+          "user"
+        ],
+        "format": "txt"
+      },
+      "poke": {
+        "items": [
+          "poke"
+        ],
+        "format": "txt"
+      },
+      "asm1a": {
+        "items": [
+          "asm1a"
+        ],
+        "format": "txt"
+      },
+      "asm2a": {
+        "items": [
+          "asm2a"
+        ],
+        "format": "txt"
+      },
+      "asm3": {
+        "items": [
+          "asm3"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "(?:[A-F0-9]{4}(?: (?:[A-F0-9]{2}){1,4})?)? +(?P<ordinal>\\d+) ?",
+          "first": 10,
+          "variable_step": true,
+          "rows": 47,
+          "keep_blank_rows": true
+        }
+      },
+      "asm4": {
+        "items": [
+          "asm4"
+        ],
+        "format": "txt"
       }
     },
     "0031": {
@@ -553,6 +686,441 @@
       "ifxref": {
         "items": [
           "ifxref"
+        ],
+        "format": "txt"
+      }
+    },
+    "0038": {
+      "d2": {
+        "items": [
+          "d2"
+        ],
+        "format": "txt"
+      },
+      "d4": {
+        "items": [
+          "d4"
+        ],
+        "format": "txt"
+      },
+      "d6": {
+        "items": [
+          "d6"
+        ],
+        "format": "txt"
+      },
+      "d8": {
+        "items": [
+          "d8"
+        ],
+        "format": "txt"
+      },
+      "f2": {
+        "items": [
+          "f2"
+        ],
+        "format": "txt"
+      },
+      "f4": {
+        "items": [
+          "f4"
+        ],
+        "format": "txt"
+      },
+      "f6": {
+        "items": [
+          "f6"
+        ],
+        "format": "txt"
+      },
+      "g2": {
+        "items": [
+          "g2"
+        ],
+        "format": "txt"
+      },
+      "g4": {
+        "items": [
+          "g4"
+        ],
+        "format": "txt"
+      },
+      "h2": {
+        "items": [
+          "h2"
+        ],
+        "format": "txt"
+      },
+      "h4": {
+        "items": [
+          "h4"
+        ],
+        "format": "txt"
+      },
+      "h6": {
+        "items": [
+          "h6"
+        ],
+        "format": "txt"
+      },
+      "h8": {
+        "items": [
+          "h8"
+        ],
+        "format": "txt"
+      },
+      "h10": {
+        "items": [
+          "h10"
+        ],
+        "format": "txt"
+      },
+      "h12": {
+        "items": [
+          "h12"
+        ],
+        "format": "txt"
+      },
+      "i1": {
+        "items": [
+          "i1"
+        ],
+        "format": "txt"
+      },
+      "i4": {
+        "items": [
+          "i4"
+        ],
+        "format": "txt"
+      },
+      "i6": {
+        "items": [
+          "i6"
+        ],
+        "format": "txt"
+      },
+      "i8": {
+        "items": [
+          "i8"
+        ],
+        "format": "txt"
+      },
+      "j2": {
+        "items": [
+          "j2"
+        ],
+        "format": "txt"
+      },
+      "j4": {
+        "items": [
+          "j4"
+        ],
+        "format": "txt"
+      },
+      "k2": {
+        "items": [
+          "k2"
+        ],
+        "format": "txt"
+      },
+      "k4": {
+        "items": [
+          "k4"
+        ],
+        "format": "txt"
+      },
+      "m2": {
+        "items": [
+          "m2"
+        ],
+        "format": "txt"
+      },
+      "n2": {
+        "items": [
+          "n2"
+        ],
+        "format": "txt"
+      },
+      "o2": {
+        "items": [
+          "o2"
+        ],
+        "format": "txt"
+      },
+      "o4": {
+        "items": [
+          "o4"
+        ],
+        "format": "txt"
+      },
+      "o6": {
+        "items": [
+          "o6"
+        ],
+        "format": "txt"
+      },
+      "o8": {
+        "items": [
+          "o8"
+        ],
+        "format": "txt"
+      },
+      "p2": {
+        "items": [
+          "p2"
+        ],
+        "format": "txt"
+      },
+      "p5": {
+        "items": [
+          "p5"
+        ],
+        "format": "txt"
+      },
+      "q2": {
+        "items": [
+          "q2"
+        ],
+        "format": "txt",
+        "boundaries": [
+          {
+            "match": "$p\n$_",
+            "decision": "Join",
+            "replacement": "$p$_",
+            "reason": "The DOS prompt command continues with its own newline directive. The following transcript shows the command prompt on the next display row."
+          }
+        ]
+      },
+      "q4": {
+        "items": [
+          "q4"
+        ],
+        "format": "txt"
+      },
+      "r2": {
+        "items": [
+          "r2"
+        ],
+        "format": "txt"
+      },
+      "s2": {
+        "items": [
+          "s2"
+        ],
+        "format": "txt"
+      },
+      "s4": {
+        "items": [
+          "s4"
+        ],
+        "format": "txt"
+      },
+      "t2": {
+        "items": [
+          "t2"
+        ],
+        "format": "txt"
+      },
+      "t4": {
+        "items": [
+          "t4"
+        ],
+        "format": "txt"
+      },
+      "t6": {
+        "items": [
+          "t6"
+        ],
+        "format": "txt"
+      },
+      "t8": {
+        "items": [
+          "t8"
+        ],
+        "format": "txt"
+      },
+      "t10": {
+        "items": [
+          "t10"
+        ],
+        "format": "txt"
+      },
+      "u3": {
+        "items": [
+          "u3"
+        ],
+        "format": "txt"
+      },
+      "u5": {
+        "items": [
+          "u5"
+        ],
+        "format": "txt"
+      },
+      "u7": {
+        "items": [
+          "u7"
+        ],
+        "format": "txt"
+      },
+      "u9": {
+        "items": [
+          "u9"
+        ],
+        "format": "txt"
+      },
+      "v2": {
+        "items": [
+          "v2"
+        ],
+        "format": "txt"
+      },
+      "v4": {
+        "items": [
+          "v4"
+        ],
+        "format": "txt"
+      },
+      "x2": {
+        "items": [
+          "x2"
+        ],
+        "format": "txt"
+      },
+      "x4": {
+        "items": [
+          "x4"
+        ],
+        "format": "txt"
+      },
+      "y2": {
+        "items": [
+          "y2"
+        ],
+        "format": "txt"
+      },
+      "y4": {
+        "items": [
+          "y4"
+        ],
+        "format": "txt"
+      },
+      "y6": {
+        "items": [
+          "y6"
+        ],
+        "format": "txt"
+      },
+      "za2": {
+        "items": [
+          "za2"
+        ],
+        "format": "txt"
+      },
+      "zb2": {
+        "items": [
+          "zb2"
+        ],
+        "format": "txt"
+      },
+      "zc3": {
+        "items": [
+          "zc3"
+        ],
+        "format": "txt"
+      },
+      "zc5": {
+        "items": [
+          "zc5"
+        ],
+        "format": "txt"
+      },
+      "zc7": {
+        "items": [
+          "zc7"
+        ],
+        "format": "txt"
+      },
+      "zd2": {
+        "items": [
+          "zd2"
+        ],
+        "format": "txt"
+      },
+      "zd4": {
+        "items": [
+          "zd4"
+        ],
+        "format": "txt"
+      },
+      "ze2": {
+        "items": [
+          "ze2"
+        ],
+        "format": "bat",
+        "boundaries": [
+          {
+            "match": "md mkt       md sales\nmd eng       md \\eng\\wp\ncd mkt       cd \\eng\nmd wp        md budget\nmd budget    md schedule\nmd customer",
+            "decision": "Join",
+            "replacement": "md mkt\nmd eng\ncd mkt\nmd wp\nmd budget\nmd customer\nmd sales\nmd \\eng\\wp\ncd \\eng\nmd budget\nmd schedule",
+            "reason": "Read down each printed command column. The first column enters mkt before creating its children. The second finishes those children and switches to eng."
+          }
+        ]
+      }
+    },
+    "0039": {
+      "zeros": {
+        "items": [
+          "zeros"
+        ],
+        "format": "txt"
+      },
+      "savecmd": {
+        "items": [
+          "savecmd"
+        ],
+        "format": "txt"
+      },
+      "runcmd": {
+        "items": [
+          "runcmd"
+        ],
+        "format": "txt"
+      },
+      "example": {
+        "items": [
+          "example"
+        ],
+        "format": "txt"
+      },
+      "ram-disk": {
+        "items": [
+          "asm224a",
+          "asm224b",
+          "asm225a",
+          "asm225b",
+          "asm226a",
+          "asm226b",
+          "asm227a"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "(?:[A-F0-9]{4}:(?: [A-F0-9]{2}){0,3})? *(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "rows": 279,
+          "keep_blank_rows": true,
+          "continuation_pattern": "[A-F0-9]{4}:(?: [A-F0-9]{2}){1,8}",
+          "object_continuations": 4
+        },
+        "omit_rows": [
+          ":ASM"
+        ]
+      },
+      "ram-disk-dump": {
+        "items": [
+          "dumpa",
+          "dumpb",
+          "dumpc"
         ],
         "format": "txt"
       }
