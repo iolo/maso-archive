@@ -10319,3 +10319,11 @@ DEFDBL, CGINIT, WAIT, NEW and POP keywords. Comparing the inventory
 before and after the pass established 616 additional Keep boundaries
 in 113 exports across 30 paper witnesses. Every preceding numbered
 BASIC boundary count was retained.
+
+February–May 1984, numbered BASIC loop counters. March article 0004
+opens nested loops with FORR1 and FORC1 and closes them with NEXTC1
+and NEXTR1. Accept a digit suffix on the counter when the following
+character ends the statement or separates counters. Comparing individual
+boundary positions across all 7,745 exports confirmed 62 additional Keep
+decisions in nine listings and preserved every earlier numbered BASIC
+decision. The March PDF and scan witnesses were checked separately.
