@@ -1,0 +1,647 @@
+{
+  "volume": "1988-01",
+  "articles": {
+    "0007": {
+      "p47-disassembly": {
+        "blocks": [
+          "p47-disassembly"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p48-token-table": {
+        "blocks": [
+          "p48-token-table"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p48-basic": {
+        "blocks": [
+          "p48-basic"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "p48-list-example": {
+        "blocks": [
+          "p48-list-example"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p48-monitor-commands": {
+        "blocks": [
+          "p48-monitor-commands"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p48-memory-dump": {
+        "blocks": [
+          "p48-memory-dump"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p49-token-reader": {
+        "blocks": [
+          "p49-token-reader"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p49-command-reader": {
+        "blocks": [
+          "p49-command-reader"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0009": {
+      "p58-peek-example": {
+        "blocks": [
+          "p58-peek-example"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "A=PEEK(30) ;30번지의 값을 꺼내서\n  숫자방 A에 넣어라.",
+            "replacement": "A=PEEK(30) ;30번지의 값을 꺼내서 숫자방 A에 넣어라."
+          }
+        ],
+        "annotation_suffixes": [
+          " ;30번지의 값을 꺼내서 숫자방 A에 넣어라."
+        ]
+      },
+      "p58-int-example": {
+        "blocks": [
+          "p58-int-example"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "B=INT(ABS(E));숫자방 E의 값을 절\n  대화하여(이 값을 다시) 정수화",
+            "replacement": "B=INT(ABS(E));숫자방 E의 값을 절대화하여(이 값을 다시) 정수화"
+          },
+          {
+            "match": "정수화\n  해서 숫자방 B에 넣어라.",
+            "replacement": "정수화 해서 숫자방 B에 넣어라."
+          }
+        ],
+        "annotation_suffixes": [
+          ";숫자방 E의 값을 절대화하여(이 값을 다시) 정수화 해서 숫자방 B에 넣어라."
+        ]
+      },
+      "p58-flow-basic": {
+        "blocks": [
+          "p58-flow-basic"
+        ],
+        "format": "bas",
+        "joins": []
+      }
+    },
+    "0012": {
+      "p86-save-command": {
+        "blocks": [
+          "p86-save-command"
+        ],
+        "format": "txt",
+        "joins": [],
+        "annotation_suffixes": [
+          " 〈RETURN〉"
+        ]
+      },
+      "p86-grp-command": {
+        "blocks": [
+          "p86-grp-command"
+        ],
+        "format": "txt",
+        "joins": [],
+        "annotation_suffixes": [
+          "〈RETURN〉"
+        ]
+      },
+      "BGV2": {
+        "blocks": [
+          "p88-list-left-01",
+          "p88-list-left-02",
+          "p88-list-left-03",
+          "p88-list-left-04",
+          "p88-list-left-05",
+          "p88-list-left-06",
+          "p88-list-left-07",
+          "p88-list-left-08",
+          "p88-list-right-01",
+          "p88-list-right-02",
+          "p88-list-right-03",
+          "p88-list-right-04",
+          "p88-list-right-05",
+          "p88-list-right-06",
+          "p88-list-right-07",
+          "p88-list-right-08"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "8D> 60 SCREEN 0:COLOR 15,1,1:KEYOFF:FILES:PRINT:PRI\nNT",
+            "replacement": "8D> 60 SCREEN 0:COLOR 15,1,1:KEYOFF:FILES:PRINT:PRINT"
+          },
+          {
+            "match": "82> 70 PRINT\"⟦left horizontal band; count/identity unverified⟧ M E N U ⟦right horizontal band; count/identity unverified⟧\n\":PRINT",
+            "replacement": "82> 70 PRINT\"⟦left horizontal band; count/identity unverified⟧ M E N U ⟦right horizontal band; count/identity unverified⟧\":PRINT"
+          },
+          {
+            "match": "C6> 142 INPUT\">Picture file name(except '.ext')\";FF\n$:PRINT",
+            "replacement": "C6> 142 INPUT\">Picture file name(except '.ext')\";FF$:PRINT"
+          },
+          {
+            "match": "91> 600 IFKY=192 THEN BSAVE PF$+\".P12\",0,&HBFFF,S:\nRETURN",
+            "replacement": "91> 600 IFKY=192 THEN BSAVE PF$+\".P12\",0,&HBFFF,S:RETURN"
+          },
+          {
+            "match": "25> 1190   C1=INT(R*3/4+.5)*4+INT(G*3/4+.5)*32+INT\n(B*3/4+.5)",
+            "replacement": "25> 1190   C1=INT(R*3/4+.5)*4+INT(G*3/4+.5)*32+INT(B*3/4+.5)"
+          },
+          {
+            "match": "CA> 1220   C2=INT(R*1/2+.5)*4+INT(G*1/2+.5)*32+INT\n(B*1/2+.5)",
+            "replacement": "CA> 1220   C2=INT(R*1/2+.5)*4+INT(G*1/2+.5)*32+INT(B*1/2+.5)"
+          },
+          {
+            "match": "5D> 1260 COPY(DX,DY-42)-(DX+125,DY+83)TO PF$+\".CUB\n\"",
+            "replacement": "5D> 1260 COPY(DX,DY-42)-(DX+125,DY+83)TO PF$+\".CUB\""
+          }
+        ],
+        "scan_assembly_columns": {
+          "prefix": "[0-9A-F]{2}> ",
+          "rows": 155
+        }
+      }
+    },
+    "0016": {
+      "p60-fields-example": {
+        "blocks": [
+          "p60-fields-example"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p60-mail-commands": {
+        "blocks": [
+          "p60-mail-commands"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": " .copy to wslist.mrg delimited with\n  “〈return〉;각 필드에 ”를 삽입하여",
+            "replacement": " .copy to wslist.mrg delimited with “〈return〉;각 필드에 ”를 삽입하여"
+          }
+        ],
+        "annotation_suffixes": [
+          " 〈return〉 ;maillist 화일",
+          "〈return〉;각 필드에 ”를 삽입하여"
+        ],
+        "omit_rows": [
+          "                        을 연다.",
+          "         wslist.mrg로 복사한다."
+        ]
+      },
+      "p61-shop-commands": {
+        "blocks": [
+          "p61-shop-commands"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": " .copy to shopnum.csv fields quantit\ny, unitprice;delimited with ,〈return〉;qu",
+            "replacement": " .copy to shopnum.csv fields quantity, unitprice;delimited with ,〈return〉;qu"
+          },
+          {
+            "match": "me, units, dept, dtoc(date);delimited w\nith ”〈return〉;item.name, units, dept, dt",
+            "replacement": "me, units, dept, dtoc(date);delimited with ”〈return〉;item.name, units, dept, dt"
+          },
+          {
+            "match": " .copy to shopchar.csv fields item.na\nme, units, dept, dtoc(date);delimited with ”〈return〉;item.name, units, dept, dt",
+            "replacement": " .copy to shopchar.csv fields item.name, units, dept, dtoc(date);delimited with ”〈return〉;item.name, units, dept, dt"
+          }
+        ],
+        "annotation_suffixes": [
+          "〈return〉;shoplist 화일",
+          "〈return〉;item.name, units, dept, dt",
+          "〈return〉;qu"
+        ],
+        "omit_rows": [
+          "                       을 연다.",
+          "oc(date) 필드사이에 ”를 삽입하여 sh",
+          "opchar.csv로 복사한다.",
+          "antity, unitprice 필드사이에 ’를 삽입하",
+          "여 shopnum.csv로 복사한다."
+        ]
+      },
+      "p62-sdf-commands": {
+        "blocks": [
+          "p62-sdf-commands"
+        ],
+        "format": "txt",
+        "joins": [],
+        "annotation_suffixes": [
+          " 〈return〉 ;드라이",
+          " 〈return〉 ;shoplist 화",
+          " ;shoplist"
+        ],
+        "omit_rows": [
+          "                  브를 B로 지정한다.",
+          "                         일을 연다.",
+          "    화일을 sdf형식으로 복사한다."
+        ]
+      },
+      "p62-type-command": {
+        "blocks": [
+          "p62-type-command"
+        ],
+        "format": "txt",
+        "joins": [],
+        "annotation_suffixes": [
+          " 〈return〉;B드라"
+        ],
+        "omit_rows": [
+          "  이브의 shoplist.dat를 출력한다."
+        ]
+      },
+      "p62-use-numbers": {
+        "blocks": [
+          "p62-use-numbers"
+        ],
+        "format": "txt",
+        "joins": [],
+        "annotation_suffixes": [
+          "〈return〉;numbers화일"
+        ]
+      },
+      "p62-append-command": {
+        "blocks": [
+          "p62-append-command"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": " .append from numbers.dat sdf〈retu\nrn〉;텍스트 화일인 numbers.dat를 nu",
+            "replacement": " .append from numbers.dat sdf〈return〉;텍스트 화일인 numbers.dat를 nu"
+          }
+        ],
+        "omit_rows": [
+          "을 연다.",
+          "    mbers에 추가시킨다."
+        ],
+        "annotation_suffixes": [
+          "〈return〉;텍스트 화일인 numbers.dat를 nu"
+        ]
+      },
+      "p62-word-copy-commands": {
+        "blocks": [
+          "p62-word-copy-commands"
+        ],
+        "format": "txt",
+        "joins": [],
+        "annotation_suffixes": [
+          "〈return〉;shoplist 화일",
+          "〈return〉;shoplis"
+        ],
+        "omit_rows": [
+          "                       을 연다.",
+          "     t 화일을 sdf형식으로 변환하여",
+          "     wp.txt 화일에 복사한다."
+        ]
+      },
+      "p62-report-commands": {
+        "blocks": [
+          "p62-report-commands"
+        ],
+        "format": "txt",
+        "joins": [],
+        "annotation_suffixes": [
+          "〈return〉;shoplist 화일",
+          "〈return〉;텍스",
+          "〈return〉;모든 키보드",
+          "〈return〉;레포"
+        ],
+        "omit_rows": [
+          "                       을 연다.",
+          "        트 화일인 outfile을 만든다.",
+          "        입력과 화면에 표시된 내용",
+          "        을 outfile화일에 기록한다.",
+          "        트 화일인 shopform의 내용",
+          "        을 outfile.txt로 복사한다."
+        ]
+      },
+      "p63-off-quit-commands": {
+        "blocks": [
+          "p63-off-quit-commands"
+        ],
+        "format": "txt",
+        "joins": [],
+        "annotation_suffixes": [
+          "〈return〉; ‘set altern",
+          "〈return〉;디베이스에서 도스로"
+        ],
+        "omit_rows": [
+          "          ate on’기능을 오프시킨다.",
+          "               빠져 나온다."
+        ]
+      },
+      "p63-direct-report-command": {
+        "blocks": [
+          "p63-direct-report-command"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": " .report form shopform to file outfile.\n  txt〈return〉",
+            "replacement": " .report form shopform to file outfile.txt〈return〉"
+          }
+        ],
+        "annotation_suffixes": [
+          "〈return〉"
+        ]
+      }
+    },
+    "0017": {
+      "p90-bsave-meot": {
+        "blocks": [
+          "p90-bsave-meot"
+        ],
+        "format": "txt",
+        "joins": [],
+        "omit_rows": [
+          "〈RETURN〉"
+        ]
+      },
+      "listing1-assembly": {
+        "blocks": [
+          "listing1-assembly"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "listing2-assembly": {
+        "blocks": [
+          "listing2-assembly"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "listing3-basic": {
+        "blocks": [
+          "listing3-basic"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "listing4-basic": {
+        "blocks": [
+          "listing4-basic"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "p91-save-meot": {
+        "blocks": [
+          "p91-save-meot"
+        ],
+        "format": "txt",
+        "joins": [],
+        "annotation_suffixes": [
+          "〈RETURN〉"
+        ]
+      },
+      "p91-run-meot": {
+        "blocks": [
+          "p91-run-meot"
+        ],
+        "format": "txt",
+        "joins": [],
+        "annotation_suffixes": [
+          "〈RETURN〉"
+        ]
+      },
+      "p91-bsave-han2-a": {
+        "blocks": [
+          "p91-bsave-han2-a"
+        ],
+        "format": "txt",
+        "joins": [],
+        "omit_rows": [
+          "〈RETURN〉"
+        ]
+      },
+      "p91-save-han1": {
+        "blocks": [
+          "p91-save-han1"
+        ],
+        "format": "txt",
+        "joins": [],
+        "annotation_suffixes": [
+          "〈RETURN〉"
+        ]
+      },
+      "p91-run-han1": {
+        "blocks": [
+          "p91-run-han1"
+        ],
+        "format": "txt",
+        "joins": [],
+        "annotation_suffixes": [
+          "〈RETURN〉"
+        ]
+      },
+      "p91-bsave-han2-b": {
+        "blocks": [
+          "p91-bsave-han2-b"
+        ],
+        "format": "txt",
+        "joins": [],
+        "omit_rows": [
+          "〈RETURN〉"
+        ]
+      },
+      "p91-save-han2": {
+        "blocks": [
+          "p91-save-han2"
+        ],
+        "format": "txt",
+        "joins": [],
+        "annotation_suffixes": [
+          "〈RETURN〉"
+        ]
+      },
+      "p91-run-han2": {
+        "blocks": [
+          "p91-run-han2"
+        ],
+        "format": "txt",
+        "joins": [],
+        "annotation_suffixes": [
+          "〈RETURN〉"
+        ]
+      }
+    },
+    "0018": {
+      "listing": {
+        "blocks": [
+          "listing"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "THEN CLOSE\n:PRINT",
+            "replacement": "THEN CLOSE:PRINT"
+          },
+          {
+            "match": "cannot be am\nended.",
+            "replacement": "cannot be amended."
+          },
+          {
+            "match": "3.0 for Han\nGeul.",
+            "replacement": "3.0 for Han Geul."
+          }
+        ]
+      }
+    },
+    "0030": {
+      "save-command": {
+        "blocks": [
+          "save-command"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": " : V\nDP(9)",
+            "replacement": " : VDP(9)"
+          },
+          {
+            "match": "화일명”,\n0,",
+            "replacement": "화일명”, 0,"
+          }
+        ],
+        "annotation_suffixes": [
+          " 〈RETURN〉"
+        ]
+      },
+      "load-command": {
+        "blocks": [
+          "load-command"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": " : V\nDP(9)",
+            "replacement": " : VDP(9)"
+          },
+          {
+            "match": "BLOAD “화일\n명”",
+            "replacement": "BLOAD “화일명”"
+          }
+        ],
+        "annotation_suffixes": [
+          " 〈RETURN〉"
+        ]
+      },
+      "printer-command": {
+        "blocks": [
+          "printer-command"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0033": {
+      "a-environment-settings": {
+        "blocks": [
+          "a-environment-settings"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "Include directories: c:\\tc\\inc;c:\\\nuser",
+            "replacement": "Include directories: c:\\tc\\inc;c:\\user"
+          }
+        ]
+      },
+      "a-figure4-screen-text": {
+        "blocks": [
+          "a-figure4-screen-text"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "DEMO": {
+        "blocks": [
+          "b-demo-c-code-a",
+          "b-demo-c-code-b"
+        ],
+        "format": "c",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d{2,3})(?: |$)",
+          "first": 1,
+          "rows": 168,
+          "printed_ordinals": {
+            "16": 6
+          }
+        }
+      },
+      "graph": {
+        "blocks": [
+          "a-graph-h-code"
+        ],
+        "format": "h",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d{3})(?: |$)",
+          "first": 1,
+          "rows": 63
+        }
+      },
+      "graphic": {
+        "blocks": [
+          "a-graphic-h-code-a",
+          "a-graphic-h-code-b",
+          "a-graphic-h-code-c",
+          "b-graphic-h-code-d",
+          "b-graphic-h-code-e",
+          "b-graphic-h-code-f",
+          "b-graphic-h-code-g"
+        ],
+        "format": "h",
+        "joins": [
+          {
+            "match": "define the circle\n                                                                */",
+            "replacement": "define the circle */"
+          }
+        ],
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d{3})(?: |$)",
+          "first": 1,
+          "rows": 458
+        }
+      }
+    },
+    "0034": {
+      "message-example": {
+        "blocks": [
+          "message-example"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "debug-code": {
+        "blocks": [
+          "debug-code"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    }
+  }
+}

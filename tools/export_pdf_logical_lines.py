@@ -440,7 +440,8 @@ def scan_assembly_source(text, layout):
             actual = int(prefix['ordinal'])
             if actual >= ordinal:
                 ordinal = actual
-        if prefix is None or (ordinal is not None and int(prefix['ordinal']) != ordinal):
+        expected = layout.get('printed_ordinals', {}).get(str(ordinal), ordinal)
+        if prefix is None or (expected is not None and int(prefix['ordinal']) != expected):
             raise ValueError(f'Unexpected assembly columns at ordinal {ordinal}: {row}')
         start = layout.get('source_column', prefix.end())
         if row[prefix.end():start].strip() or prefix.end() > start:
@@ -703,6 +704,10 @@ def export(plan, output, reader=None):
                         raise ValueError(f'Preceding listing fragment differs: {group}')
                     text = prefix['text'] + '\n' + text
                 text = apply_joins(text, spec, group)
+                if 'annotation_suffixes' in spec or 'omit_rows' in spec:
+                    text = logical_text([{'text': text}], spec)
+                if 'scan_assembly_columns' in spec:
+                    text = scan_assembly_source(text, spec['scan_assembly_columns'])
                 if 'numbered_segments' in spec:
                     segments = spec['numbered_segments']
                     if ids != [block for name in segments for block in source_groups[name]['block_ids']]:
