@@ -7577,3 +7577,10 @@ trailing operands of the nested high-memory test to the DB directive
 in HITEST.ASM. In the C listing the continued printf arguments repeat
 the same alignment across the handle tests. The regenerated August
 reader differed only at the DB operand join.
+
+August 1991 cataloged reader exports, closing coverage check.
+Regenerated all 116 exports. Each of the 76 multiline exports has
+boundary records. The other 40 have at most one line. Eight exports
+changed during the review. Applying the recorded joins to the
+pre-review reader removed 18 physical breaks and reproduced the
+complete regenerated reader, including the retained uncertain breaks.
