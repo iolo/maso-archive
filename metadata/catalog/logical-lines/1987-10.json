@@ -1379,6 +1379,13 @@
         "format": "tl",
         "omit_rows": [
           "TL/1"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "VAR I,J\nBEGIN\n  FOR I:=1 TO 10 DO {\n    FOR J:=1 TO 10 DO {\n      WRITE(0:I,CRLF)}\n      WRITE(0:CRLF)}\nEND\nFOR I:=1 TO 10 DO { }",
+            "reason": "The nested FOR loops each precede their body. The final empty loop is a separate example after END."
+          }
         ]
       },
       "ex1b": {
@@ -1388,6 +1395,13 @@
         "format": "pas",
         "omit_rows": [
           "파스칼"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "VAR I,J : INTEGER;\nBEGIN\n  FOR I:=1 TO DO\n    BEGIN\n      FOR J:=1 TO 10 DO\n        WRITELN\n    END\nEND.\nFOR I:=1 TO 10 DO;",
+            "reason": "The nested Pascal loops and the final empty loop are separate rows."
+          }
         ]
       },
       "ex2a": {
@@ -1397,6 +1411,13 @@
         "format": "tl",
         "omit_rows": [
           "TL/1"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "PROC A\nFUNC B\nVAR I,J,K\nBEGIN\n  I:=1\n  J:=2\n  A(I,J)\n  K:=B(I,J)\nEND\n  A(I,J)\n  BEGIN\n    WRITE(0:I,J)\n  END\n  B(I,J)\n  BEGIN\n    RETURN I+J\n  END",
+            "reason": "The declarations, calls and two subprogram bodies each have their own rows."
+          }
         ]
       },
       "ex2b": {
@@ -1406,6 +1427,13 @@
         "format": "pas",
         "omit_rows": [
           "파스칼"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Procedure A(I,J);\nbegin\n  write(I,J)\nend;\nFunction B(I,J);\nbegin\n  B:=I+J\nend;\nbegin\n  I:=1;\n  J:=2;\n  A(I,J);\n  K:=B(I,J)\nend.",
+            "reason": "The procedure and function definitions precede the main block. Each call starts a separate statement."
+          }
         ]
       },
       "ex3a": {
@@ -1415,6 +1443,13 @@
         "format": "tl",
         "omit_rows": [
           "TL/1"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "CASE A OF\n  1 B:=A\n  2 {B:=A+1\n     WRITE(0:CRLF)}\n  3 B:=A+2\nELSE B:=A+3",
+            "reason": "The numbered case alternatives are distinct branches. The indented WRITE remains inside the second branch."
+          }
         ]
       },
       "ex3b": {
@@ -1424,25 +1459,53 @@
         "format": "pas",
         "omit_rows": [
           "파스칼"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "case A of\n  1:B:=A\n  2:begin\n      B:=A+1;\n      writeln\n    end\n  3:B:=A+2\n  4..9:B:=A+3",
+            "reason": "The second case has a compound body. Its assignments and output remain separate from the following case labels."
+          }
         ]
       },
       "rem": {
         "items": [
           "rem"
         ],
-        "format": "tl"
+        "format": "tl",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A:=100\nB:=3\nC:=A/B\nD:=MOD",
+            "reason": "The division is followed by a separate assignment reading MOD."
+          }
+        ]
       },
       "calls": {
         "items": [
           "calls"
         ],
-        "format": "tl"
+        "format": "tl",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "CALL (AH, AL, A, X, Y)\nUSR (AH, AL, A, X, Y)",
+            "reason": "CALL and USR are two separate signatures."
+          }
+        ]
       },
       "dos": {
         "items": [
           "dos"
         ],
-        "format": "tl"
+        "format": "tl",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "WRITE(0:\"CATALOG\")\n        〈Ctrl D〉를 누른다.\nWRITE(0:ASCII(13),\"CATALOG\")",
+            "reason": "The indented Ctrl D instruction is an annotation between two WRITE examples."
+          }
+        ]
       },
       "save": {
         "items": [

@@ -6140,3 +6140,12 @@ and within the planner's parenthetical instruction. Preserve the
 blank row separating the HTTP response header from its body.
 Only the table and second formula changed in this pass. The rebuilt
 reader audit verified 7,741 downloads.
+
+October 1987 article 0036, TL/1의 활용. Across 18 numbered listings and
+two erratum exports, all 784 internal breaks precede a printed line
+number. The erratum's out-of-sequence labels retain their source
+order. Nine unnumbered TL/1 and Pascal examples have 62 Keep breaks,
+including the case numbers and the keyboard instruction between the
+two CATALOG statements. The three save commands and the monitor patch
+each occupy one row. Regeneration reproduced all 24 October reader
+article projections.
