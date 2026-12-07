@@ -6033,3 +6033,13 @@ breaks. Keep the nested menu and MENUITEM boundaries. The bitmap
 resource occupies one row. In July the 65 printed ordinals establish
 the Taskman resource rows, including the continued version strings.
 These decisions account for all six RC downloads.
+
+March, August, October and November 1987, project files and AutoCAD
+menus. In March article 0011 the complete project entry main+sub+
+occupies one row. In October article 0021 each of the four DEMO
+project rows names a separately restored C module. Across the three
+MNU exports and DEMO.PRJ, all 101 internal breaks are Keep. In August
+article 0031, October article 0038 and November article 0023, 59
+menu rows explicitly end in a plus before the next command fragment.
+The October MKBL entry ends at OOPS, and MKEX begins a separate item.
+Regeneration reproduced all 75 article projections in the four volumes.

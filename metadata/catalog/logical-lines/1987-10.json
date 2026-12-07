@@ -1344,7 +1344,14 @@
           "prj"
         ],
         "format": "prj",
-        "basename": "demo"
+        "basename": "demo",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "demo\nscreen\nwindow\nmenu",
+            "reason": "Each row names a separate module. The article supplies matching demo.c, screen.c, window.c and menu.c listings."
+          }
+        ]
       }
     },
     "0030": {
@@ -1854,7 +1861,14 @@
         "items": [
           "menu5"
         ],
-        "format": "mnu"
+        "format": "mnu",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "***BUTTONS\n    |\n    |\n    |\n    |\n***AUX1\n    |\n    |\n    |\n    |\n***SCREEN\n    |\n**S\n[AUTOCAD]$S=S\n[* * * *]$S=OSNAPB\n    |\n    |\n    |\n[LOSS]^C^C$S=LOSS\n    |\n    |\n    |\n    |\n**LOSS 3\n[MKBL]^C^CAREA;E;\\+\n(COMMAND \"ATTDEF\" \"\" \"AREA\" \"\" (GETVAR \"AREA\"));\\;;+\nBLOCK;\\\\C;\\\\;+\nOOPS;\n[MKEX]^C^CATTEXT;SDF;LOSS;AREA;\n[LOSSLOAD]^C^C(LOAD \"LOSS\");\n[LOSSRATE]^C^CLOSS;\n    |\n    |\n    |\n    |\n***TABLET1\n    |\n    |\n    |",
+            "reason": "The section headings and vertical omission marks each occupy separate rows. MKBL continues through three plus-ended rows to OOPS. The subsequent bracketed commands start separate menu items."
+          }
+        ]
       },
       "tmpl": {
         "items": [

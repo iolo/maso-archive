@@ -264,7 +264,14 @@
         "items": [
           "l9"
         ],
-        "format": "mnu"
+        "format": "mnu",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "[COPYPARA]^C^C(setq A (getreal \"Enter distance to copy in inches:\")); +\n(setq P1 (getpoint \"Enter first point on exsiting line:\")); +\nLINE;Nea;@;;(setq P1 (getpoint));@; +\n(setq P2 (getpoint \"Enter next point on existing line:\")); +\nLINE;Nea;@;;(setq P2 (getpoint));@; +\n(setq A1 (+ (/ P1 2) (angle P1 P2))); +\n(setq P2 (polar P1 A1 A)); +\nCOPY;!P1;;@;!P2;",
+            "reason": "The COPYPARA menu command has seven explicit plus-ended continuation rows, followed by the COPY action."
+          }
+        ]
       },
       "tab-example": {
         "items": [
