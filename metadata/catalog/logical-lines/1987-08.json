@@ -81,6 +81,130 @@
         "format": "txt"
       }
     },
+    "0006": {
+      "basic1": {
+        "items": [
+          "basic1"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          5
+        ]
+      },
+      "basic1-session": {
+        "items": [
+          "basic1"
+        ],
+        "item_rows": [
+          6,
+          15
+        ],
+        "format": "txt"
+      },
+      "ret": {
+        "items": [
+          "ret"
+        ],
+        "format": "txt"
+      },
+      "basic2": {
+        "items": [
+          "basic2"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          3
+        ]
+      },
+      "basic2-session": {
+        "items": [
+          "basic2"
+        ],
+        "item_rows": [
+          4,
+          7
+        ],
+        "format": "txt"
+      },
+      "basic3": {
+        "items": [
+          "basic3"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          1
+        ]
+      },
+      "basic3-session": {
+        "items": [
+          "basic3"
+        ],
+        "item_rows": [
+          2,
+          10
+        ],
+        "format": "txt"
+      },
+      "dump": {
+        "items": [
+          "dump"
+        ],
+        "format": "txt"
+      },
+      "panel1": {
+        "items": [
+          "panel1"
+        ],
+        "format": "asm",
+        "item_rows": [
+          1,
+          328
+        ],
+        "scan_assembly_columns": {
+          "prefix": "^(?:[0-9A-F]{4}:(?: [0-9A-F]{2})* +)? *(?P<ordinal>\\d+)(?:  |$)",
+          "first": 1,
+          "rows": 326,
+          "object_continuations": 2,
+          "continuation_pattern": "[0-9A-F]{4}:(?: [0-9A-F]{2})+",
+          "unnumbered_source_row": {
+            "printed": "                     ************************************************",
+            "ordinals": [
+              105,
+              211,
+              222,
+              231,
+              239,
+              246,
+              252,
+              259,
+              265,
+              271,
+              277,
+              283,
+              290,
+              297,
+              303,
+              310,
+              316,
+              323
+            ]
+          }
+        }
+      },
+      "panel1-report": {
+        "items": [
+          "panel1"
+        ],
+        "item_rows": [
+          329,
+          331
+        ],
+        "format": "txt"
+      }
+    },
     "0007": {
       "rom1": {
         "items": [
@@ -125,6 +249,100 @@
           "binary"
         ],
         "format": "bas"
+      }
+    },
+    "0011": {
+      "call1": {
+        "items": [
+          "call1"
+        ],
+        "format": "txt"
+      },
+      "save": {
+        "items": [
+          "save"
+        ],
+        "format": "txt",
+        "annotation_suffixes": [
+          "〈RETURN〉"
+        ]
+      },
+      "load": {
+        "items": [
+          "load"
+        ],
+        "format": "txt",
+        "annotation_suffixes": [
+          " 〈RETURN〉",
+          "〈RETURN〉"
+        ]
+      },
+      "demo": {
+        "items": [
+          "demo"
+        ],
+        "format": "bas"
+      },
+      "rom": {
+        "items": [
+          "rom"
+        ],
+        "format": "txt"
+      },
+      "p1": {
+        "items": [
+          "p1"
+        ],
+        "format": "asm",
+        "item_rows": [
+          1,
+          356
+        ],
+        "scan_assembly_columns": {
+          "prefix": "^(?:[0-9A-F]{4}:(?: [0-9A-F]{2})* +)? *(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "rows": 328,
+          "object_continuations": 28,
+          "continuation_pattern": "[0-9A-F]{4}:(?: [0-9A-F]{2})+"
+        }
+      },
+      "p1-report": {
+        "items": [
+          "p1"
+        ],
+        "item_rows": [
+          357,
+          361
+        ],
+        "format": "txt"
+      },
+      "symbols": {
+        "items": [
+          "symbols"
+        ],
+        "format": "txt"
+      },
+      "dump": {
+        "items": [
+          "dump"
+        ],
+        "format": "txt"
+      },
+      "dump-erratum": {
+        "format": "txt",
+        "corrected_from": "dump.txt",
+        "correction": {
+          "volume": "1987-09",
+          "article": "0040",
+          "items": [
+            "one",
+            "two",
+            "three",
+            "four",
+            "five"
+          ]
+        },
+        "replace_entire_listing": true
       }
     },
     "0012": {

@@ -95,3 +95,19 @@ source and the monitor dump. All 166 LTRON rows use a 22-character
 address and object-code gutter. The assembler export starts at the source
 column and preserves label and instruction indentation. The August export
 now generates 74 listings. Articles 0006 and 0011 and the volume checks remain.
+
+Articles 0006 and 0011 finish the August mapped listing pass. The three
+BANDAIDS BASIC examples each have a separate run transcript. The assembly
+source keeps all 326 statements, including 18 unnumbered rows of asterisks.
+Each occupies exactly one gap between consecutive source ordinals. Two
+object-only rows belong to the preceding statements. The hardcopy source
+keeps 328 numbered statements, with 28 object-only continuations. Both
+assembly reports have their own text exports.
+
+September 1987 article 0040 identifies the August hardcopy dump on p. 111
+as erroneous and reprints List 4 in five panels. Article 0011 provides
+both the August dump and the September replacement as separate downloads.
+The August catalog now covers all 20 articles with mapped code regions
+and generates 94 files.
+At a 320-pixel viewport, all 94 rendered listings, downloads and clipboard
+copies matched the generated files.

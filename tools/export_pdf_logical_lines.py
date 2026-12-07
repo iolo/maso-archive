@@ -425,6 +425,12 @@ def scan_assembly_source(text, layout):
         if layout.get('object_continuations') and re.fullmatch(continuation_pattern, row):
             continuations += 1
             continue
+        unnumbered = layout.get('unnumbered_source_row', {})
+        if ordinal in unnumbered.get('ordinals', []) and row == unnumbered['printed']:
+            statements.append(row.lstrip())
+            source_rows += 1
+            ordinal += layout.get('step', 1)
+            continue
         prefix = re.match(layout['prefix'], row)
         while ordinal in layout.get('missing_ordinals', []):
             ordinal += layout.get('step', 1)
@@ -500,15 +506,19 @@ def export_reading_items(plan, output, reader):
                 correction = spec['correction']
                 record = read(catalog.parent / correction['volume'] / (correction['article'] + '.json'))
                 reference = checked(ROOT / record['reading']['path'], record['reading'])
-                item, = (i for i in reference['items'] if i['id'] == correction['item'])
+                item_ids = correction['items'] if 'items' in correction else [correction['item']]
+                witnesses = [i for i in reference['items'] if i['id'] in item_ids]
+                if not witnesses or [i['id'] for i in witnesses] != item_ids:
+                    raise ValueError(f'{key}/{group}: missing or reordered erratum items')
                 if 'row_edits' in spec:
+                    item, = witnesses
                     if item['text'].rstrip('\n') != correction['witness']:
                         raise ValueError(f'{key}/{group}: erratum wording changed')
                     edits = spec['row_edits']
                 else:
-                    if item['kind'] != 'code':
+                    if any(i['kind'] != 'code' for i in witnesses):
                         raise ValueError(f'{key}/{group}: expected replacement code')
-                    replacement = item['text'].rstrip('\n')
+                    replacement = '\n'.join(i['text'].rstrip('\n') for i in witnesses)
                     if 'replace_suffix' in spec:
                         row, = spec['replace_rows']
                         suffix = spec['replace_suffix']
