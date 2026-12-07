@@ -8183,3 +8183,9 @@ plotting program. Kept the numbered statement boundaries. The arithmetic
 fragment after 831, divisor after 1270 and two breaks within the prompt
 at 20020 remain Uncertain. Compared the rebuilt reader entries and
 verified that only the selected blank rows changed in the four exports.
+
+April 1987, article 0023, DSKED-F.c. Reviewed the 578-row CP/M disk
+editor. Keep its 577 breaks, including the repeated argument-list
+indentation in the switch cases and the conditional expressions split
+before the question mark. Rebuilt April and matched all 25 reader entries.
+The refreshed collection reader audit checked 7,756 exports.

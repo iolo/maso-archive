@@ -2498,7 +2498,8 @@
             "match": "           if(instr[j]=='\"'){\n             for(j++; instr[j]!='\"'&&",
             "reason": "The if opens a compound statement. The indented for loop starts its body. Each double quote is a complete character constant enclosed in single quotes."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 577 internal breaks. The declarations, argument lists and conditional expressions have indented continuation rows. Repeated calls in the switch cases follow the same pattern. Function headers, parameter declarations, braces and comment paragraphs occupy separate rows."
       },
       "VIDEX": {
         "items": [
