@@ -9586,3 +9586,10 @@ figure prints the same university name on eight separate rows. Checked
 the page 207 dump addresses in eight-byte steps and all 18 consecutive
 decimal addresses in the page 209 table. All 111 October exports
 matched the preceding build.
+
+October 1984 article 0014, Sum and Mean value, Lists 2 and 3. Recorded
+493 Keep breaks. The final 213 rows match exactly from CP 40H through
+END, including five message labels followed by five complete string
+directives. Earlier, List 2 echoes the input with an additional CALL
+ACCPRT. List 3 has its own BDOS support routines. All 111 October
+exports matched the preceding build.
