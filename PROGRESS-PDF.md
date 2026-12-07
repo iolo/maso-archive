@@ -7550,3 +7550,10 @@ implementation repeats the same four drawing calls in draw and
 set_visible, and the four demonstrations use distinct forward and
 turn statements. The regenerated August reader matched the prior
 export byte for byte.
+
+August 1991 article 0018, listings 2 and 4–8. Keep all 157
+boundaries. Semicolons explicitly continue the screen input commands
+into message and error clauses. Listings 6 and 7 repeat the same
+seven indexed assignments. The separate explanatory rows in listings
+2, 6 and 8 carry their own comment markers. The regenerated August
+reader matched the prior export byte for byte.

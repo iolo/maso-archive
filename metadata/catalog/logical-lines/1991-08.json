@@ -1257,7 +1257,14 @@
           "a-p273-list2-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "use patient.dbf <Enter>    && 화일을 연다\nscatter to v <Enter>       && 모든 필드값이 배열 v로 전송\ndisplay memory <Enter>     && 메모리 변수값을 확인한다.\nrelease all <Enter>        && 설정된 모든 메모리 변수를 해제\nscatter memvar <Enter>     && 필드 변수값을 메모리에 올린다\nuse <Enter>               && 화일을 닫는다\ndisplay memory <Enter>     && 메모리 변수값을 확인한다.\nrelease all <Enter>\nscatter to v fields pt_name, sex, juso, dx1, tx1 <Enter>\n                   && 일정 필드를 국한시켜 배열 v에 순서대로 저장\n.display memory <Enter>\nrelease all <Enter>\nscatter to v blank <Enter> && 필드값을 배열 v에 공백으로 저장\ndisplay memory <Enter>",
+            "reason": "Each Enter marker ends a command. The indented explanation of SCATTER TO V FIELDS starts with its own && marker."
+          }
+        ]
       },
       "a-p273-picture-syntax": {
         "blocks": [
@@ -1321,35 +1328,70 @@
           "a-p275-list4-code"
         ],
         "format": "prg",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "clea\nset talk off\nset date ansi\nset bord to 6,6,5,5,1,2,3,4\nv1=spac(20)\nv2=spac(4)\nv3=spac(5)\nv4={  .  .  }\nv5={  .  .  }\nv6=spac(10)\n@ 03,05 say '1.  ' get v1 pict '@S10' ;\n  mess '수평스크롤 입력란'\n@ 05,05 say '2.  ' get v2 pict '@M ,외래,응급,전원' ;\n  mess 'Multiple choice(외래,응급,전원) 입력란'\n@ 07,05 say '3.  ' get v3 pict '@!' ;\n  mess '알파벳 대문자 입력란'\n@ 09,05 say '4.  ' get v4 rang {90.01.05},date() ;\n  mess '허용범위 입력란'\n@ 11,05 say '5.  ' get v5 vali !betw(dow(v5),2,5) ;\n  mess '조건(토,일요일은 입력 안됨) 만족 입력란' ;\n  erro '입력이 잘못되었습니다.'\n@ 13,05 say '6.  ' get v6 when !empt(v2) ;\n  mess '2번 입력이 된 경우에만 입력 허용'\nread\nclea\nfor i=1 to 6\n   vv='v'+str(i,1)\n   ? &vv\nendf",
+            "reason": "The six SAY/GET fields have distinct coordinates. Semicolons mark intentional continuations before MESS and ERRO clauses."
+          }
+        ]
       },
       "list5": {
         "blocks": [
           "b-p276-list5-code"
         ],
         "format": "prg",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "set date ansi\nidno=space(14)\n@ 5,5 say '주민번호: ' get idno picture '999999-9999999' ;\nvalid fxidno(idno) message '주민번호를 입력하세요. ' ;\nerror '입력이 잘못되었군요. '\nread\nfunction fxidno    && 올바른 주민번호 입력을 체크하는 함수\n parameter midno    && 주민번호가 함수의 인수로 받음\n  isgood=.t.\n  if empt(midno)    && 주민번호를 입력하지 않은 경우\n    return .t.\n  endi\n  midno1=left(midno,6)\n  midno1=left(midno1,2)+'.'+subs(midno1,3,2)+'.'+righ(midno1,2)\n  midno1=ctod(midno1)    && 번호의 앞부분을 날짜형태로 바꿈\n  midno2=val(subs(midno,8,1))    && 뒷부분 첫 숫자를 수치형태로 바꿈\n  if day(midno1)=0.or.!inli(midno2,1,2)\n    isgood=.f.\n  endi\nreturn isgood",
+            "reason": "The GET and VALID rows end with continuation semicolons. READ precedes a separately declared validation function."
+          }
+        ]
       },
       "list6": {
         "blocks": [
           "b-p276-list6-code"
         ],
         "format": "prg",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "set talk off\ndime kind(7)\n kind(1)='관현악'\n kind(2)='협주곡'\n kind(3)='성악곡'\n kind(4)='오페라'\n kind(5)='독주곡'\n kind(6)='실내악'\n kind(7)='종교곡'\nkd=spac(1)\n@ 5,5 say '곡의종류: ' get kd pict '9' valid betw(val(kd),1,7) ;\nmess '1)관현악 2)협주곡 3)성악곡 4)오페라 5)독주곡 6)실내악 7)종교곡' ;\nerro '입력이 잘못되었습니다. '\nread\n@ 5,15 say iif(kd=' ',spac(6),kind(val(kd)))    && 취소키가 눌려질 때\n                    && 공백값을 받고 그렇지 않으면 배열값을 받음",
+            "reason": "Seven indexed assignments initialize the menu. Semicolons continue the GET and MESS rows, and the final comment row has its own && marker."
+          }
+        ]
       },
       "list7": {
         "blocks": [
           "b-p276-list7-code"
         ],
         "format": "prg",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "set talk off\nset bord to 6,6,5,5,1,2,3,4\ndime kind(7)\n kind(1)='관현악'\n kind(2)='협주곡'\n kind(3)='성악곡'\n kind(4)='오페라'\n kind(5)='독주곡'\n kind(6)='실내악'\n kind(7)='종교곡'\nkd=spac(6)\n@ 5,5 say '곡의종류: ' get kd ;\nmess '〈F1〉키로 팝업 메뉴에 의한 데이타 선택 입력이 됩니다. '\nread\nif last()=27    && 〈Esc〉키가 눌렸을 때\n  retu\nendi\nif last()=28    && 〈F1〉키가 눌렸을 때\n  @ 3,16 menu kind,7,7\n  read menu to choice\n  if choice=0    && 메뉴가 올라온 뒤 〈Esc〉키가 눌렸을 때\n    retu\n  endi\n  @ 5,16 say kind(choice)    && 선택된 값 디스플레이",
+            "reason": "The seven indexed assignments repeat listing 6. A semicolon continues GET into MESS, and separate IF blocks handle Escape and F1."
+          }
+        ]
       },
       "list8": {
         "blocks": [
           "b-p277-list8-code"
         ],
         "format": "prg",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "set talk off\nset bord to 6,6,5,5,1,2,3,4,6,6,5,5,1,2,3,4\nuse patient in 1 alia patient\nuse dis in 2 inde dis1, dis2 alia dis\n && dis1.idx는 영어명, dis2는 한글명으로 인덱스\nsele patient\ndisnm=spac(30)\npout=.f.\ndo whil !pout\n  mvi=disnm\n  @ 5,5 say '병명: ' get disnm ;\n    mess '질병명을 입력하세요(영어,한글 모두 가능)'\n  read\n  if last()=27    && 〈Esc〉키로 프로그램 탈출\n    retu\n  endi\n  if upda()    && 데이타가 갱신되면\n    if isdi(disnm)    && 입력된 자료의 첫자가 숫자이면\n      disnm=spac(30)\n      loop\n    endi\n    sele dis\n    if isup(disnm).or.islo(disnm)    && 입력된 데이타가 알파벳일 때\n      disnm=uppe(left(disnm,1))+subs(disnm,2)\n      ffdd='egnm'\n      set orde to 1\n    else    && 입력된 데이타가 한글일 때\n      ffdd='hgnm'\n      set orde to 2\n    endi\n    if !seek(disnm)    && 병명을 찾지 못할 때\n      if recn(0)=0    && 소프트 검색에 실패시\n        ?? mwait('찾고자 하는 자료 없음')\n        disnm=spac(30)\n        sele patient\n        loop\n      endi\n      go recn(0)    && 소프트 검색에 성공한 레코드로 이동\n      if !dbview(5,5,6,ffdd,'병명 선택','[Enter]선택 [Esc]취소')\n        sele patient\n        disnm=mvi\n        loop\n      endi\n    endi\n    disnm=&ffdd\n    sele patient\n  endi\n  exit\nendd !pout\n@ 5,5 say '병명: '+disnm\nretu\nfunc mwait\n ⟦dotted omission band⟧ 지난호 patient.prg에 있음\nretu ''\nfunc bofeof\n ⟦dotted omission band⟧ 지난호 patient.prg에 있음\nretu ''\nfunc dbview    && 레코드 스크롤 메뉴 함수\n ⟦dotted omission band⟧ 지난호 patient.prg에 있음\nretu",
+            "reason": "The two index choices occupy separate conditional branches. The indented index explanation starts with &&. The three helper functions each have a separate omission marker and return row."
+          }
+        ]
       },
       "list9": {
         "blocks": [
