@@ -208,7 +208,8 @@
             "match": "92 PRINT\"⟦GP42-092a⟧        OR N FOR NO\"\n98 GET A$ : IF A$=\"\" THEN 98\n100 IF A$=\"Y\" THEN 110",
             "reason": "Both restorations place the GET statement between PRINT at 92 and IF at 100. They differ on its line number."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 134 breaks before numbered BASIC statements. The two consecutive statements labeled 590 retain their separate rows."
       },
       "spc": {
         "blocks": [
@@ -231,7 +232,8 @@
             "replacement": "2290 PRINT\"I HOPE YOU HAD FUN. GOOD BYE !",
             "reason": "The FC continuation supplies the space and exclamation mark. Apple line 2280 gives the identical farewell with one space before the mark."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 150 breaks before numbered BASIC statements."
       },
       "apple": {
         "blocks": [
@@ -1297,7 +1299,8 @@
             "replacement": "HOLE #9   PAR 4\"",
             "reason": "All five intact hole announcements place three spaces before PAR. Apply the same spacing to the wrapped announcement."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 112 breaks before numbered BASIC statements."
       }
     },
     "0008": {
@@ -1306,7 +1309,8 @@
           "spotlight-dreidel"
         ],
         "format": "bas",
-        "pdf_wraps": "listing-a"
+        "pdf_wraps": "listing-a",
+        "boundary_review": "Keep the 115 breaks before numbered BASIC statements."
       }
     },
     "0009": {
@@ -1830,7 +1834,8 @@
             "match": "4010 HOME : PRINT \"YOU SOLVED IT\n    !\": PRINT : PRINT \"IT WAS SCRAMBLED \"SC\" TIMES, \": PRINT \"AND YOU SOLVED IT IN \"MO\" MOVES. \"",
             "reason": "The exclamation mark continues a quoted message with unresolved padding."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 85 breaks before numbered BASIC statements. Other breaks retain their individually recorded decisions."
       }
     },
     "0012": {
@@ -1866,7 +1871,8 @@
             "match": "40 IF K = 0 THEN HOME : PRINT \"\n    END OF PROGRAM\": END",
             "reason": "The indented END OF PROGRAM message follows an open quote with unresolved padding."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 22 breaks before numbered BASIC statements. Other breaks retain their individually recorded decisions."
       },
       "hex-input": {
         "blocks": [
@@ -3928,7 +3934,8 @@
             "match": "12010 PRINT\"n\";:GOSUB12370:PRINT\" \";:GOSUB12370:PRINT\"k\";:GOSUB12370:PRINT\"\n\";:GOSUB12370",
             "reason": "The quoted display field spans the break with unresolved width."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 255 breaks before numbered BASIC statements. Other breaks retain their individually recorded decisions."
       }
     },
     "0026": {
@@ -6961,7 +6968,8 @@
             "reason": "The corresponding PDF correction in word-correction-a preserves one space before the closing quote. MID$ extracts one character for this comparison.",
             "replacement": "2220 IF MID$ (L$(LIN),C7,1) = \" \" THEN C7 = 1"
           }
-        ]
+        ],
+        "boundary_review": "Keep the 4 breaks before numbered BASIC statements."
       },
       "underground-monster": {
         "blocks": [
@@ -7007,7 +7015,8 @@
             "match": "100DEFCHR$ (128)=CHR$ (&HFF)+CHR$(&H81)+CHR$ (&H81)+CHR$ (&H81)+CHR$ (&H81)+CHR$ (&H81)+CHR$ (&H81+CHR$ (&H81)+CHR$ (&H81 +CHR$ (&H81)+CHR$ (&H81)+CHR\n$ (&HFF)",
             "replacement": "100DEFCHR$ (128)=CHR$ (&HFF)+CHR$(&H81)+CHR$ (&H81)+CHR$ (&H81)+CHR$ (&H81)+CHR$ (&H81)+CHR$ (&H81+CHR$ (&H81)+CHR$ (&H81 +CHR$ (&H81)+CHR$ (&H81)+CHR$ (&HFF)"
           }
-        ]
+        ],
+        "boundary_review": "Keep the 1 break before numbered BASIC statements."
       },
       "p257-a3-monitor-example": {
         "blocks": [

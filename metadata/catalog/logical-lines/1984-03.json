@@ -226,7 +226,8 @@
             "match": "92 PRINT\"⟦GP42-092a⟧        OR N FOR NO\"\n99 GET A$ : IF A$=\"\" THEN 98\n100 IF A$=\"Y\" THEN 110",
             "reason": "Both restorations place the GET statement between PRINT at 92 and IF at 100. They differ on its line number."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 134 breaks before numbered BASIC statements. The two consecutive statements labeled 590 retain their separate rows."
       },
       "spc": {
         "blocks": [
@@ -363,7 +364,8 @@
             "replacement": "2290 PRINT\"I HOPE YOU HAD FUN. GOOD BYE !",
             "reason": "The FC continuation supplies the space and exclamation mark. Apple line 2280 gives the identical farewell with one space before the mark."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 150 breaks before numbered BASIC statements."
       },
       "apple": {
         "blocks": [
@@ -1608,7 +1610,8 @@
             "replacement": "HOLE #9   PAR 4\"",
             "reason": "All five intact hole announcements place three spaces before PAR. Apply the same spacing to the wrapped announcement."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 112 breaks before numbered BASIC statements."
       }
     },
     "0008": {
@@ -1622,7 +1625,8 @@
             "match": "660 IF C<1 GOSUB 1130: PRINT @ 768,\"컴퓨터가 이겼읍니다.\"\n    :GOTO1180",
             "replacement": "660 IF C<1 GOSUB 1130: PRINT @ 768,\"컴퓨터가 이겼읍니다.\":GOTO1180"
           }
-        ]
+        ],
+        "boundary_review": "Keep the 115 breaks before numbered BASIC statements."
       }
     },
     "0009": {
@@ -4833,7 +4837,8 @@
           "listing-ending-a:unnumbered:17": "E2,13:PRINT SPC(30):LOCATE28,11:PRINT SPC(30):RESUME 10100",
           "listing-ending-a:unnumbered:18": "1\":COLOR 0",
           "listing-ending-a:unnumbered:19": "(30):RESUME 11390"
-        }
+        },
+        "boundary_review": "Keep the 255 breaks before numbered BASIC statements. Other breaks retain their individually recorded decisions."
       }
     },
     "0028": {
@@ -7374,7 +7379,8 @@
             "match": ")+CHR\n$ (",
             "replacement": ")+CHR$ ("
           }
-        ]
+        ],
+        "boundary_review": "Keep the 1 break before numbered BASIC statements."
       },
       "monitor-example": {
         "blocks": [

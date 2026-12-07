@@ -9266,3 +9266,10 @@ table definitions, monitor commands, recursive procedure examples and
 short instruction sequences. Their restored text agrees on 38 internal
 breaks. Recorded Keep separately for each witness. All 261 rebuilt
 reader entries matched their collection projections.
+
+March 1984 numbered BASIC review. Recorded 767 Keep decisions in six
+PDF exports and 878 in nine scan exports. In each PET listing two
+successive statements labeled 590 retain their own rows. Line 100 in
+the character-definition example starts directly with DEFCHR$ after its
+number. Five additional breaks across the two witnesses matched earlier
+individual decisions. All 261 rebuilt entries reproduced the prior reader.
