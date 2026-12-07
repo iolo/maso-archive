@@ -330,13 +330,15 @@
         "regions": [
           "input"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundary_review": "Keep all 7 internal breaks. The RUN command precedes the dimension prompt and the separately labeled input fields."
       },
       {
         "regions": [
           "output"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundary_review": "Keep all 16 internal breaks. The report title, rules and column headings frame ten numbered student records and a total row."
       },
       {
         "regions": [
@@ -359,7 +361,8 @@
         "regions": [
           "poke2"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundary_review": "Keep one internal break. Each POKE is a complete command with its own address and value."
       },
       {
         "regions": [
@@ -373,7 +376,8 @@
             "replacement": "A9 FF 85 D6 6C 58 9D",
             "reason": "The indented bytes continue the same address record."
           }
-        ]
+        ],
+        "boundary_review": "Keep one internal break. Each monitor entry begins with its own address and colon."
       }
     ],
     "0023": [
@@ -489,7 +493,8 @@
           "push",
           "pop"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundary_review": "Keep all 19 internal breaks. The declarations precede the PUSH and POP procedures. Each procedure has a separate heading, body and terminator."
       },
       {
         "regions": [
@@ -504,19 +509,22 @@
             "replacement": "SCAN: DO POSITION=1 BY 1 WHILE",
             "reason": "The PL/I loop header continues at the head of the next column on page 131. Its body begins after the semicolon."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 31 internal breaks. After the recorded column join, the declaration fields occupy separate indented rows. Comments, labeled loops, calls and END statements delimit the procedure body."
       },
       {
         "regions": [
           "q-prog"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundary_review": "Keep all 21 internal breaks. The declarations precede ADDQ and RETQ. Each procedure separates the queue test, index update and item assignment."
       },
       {
         "regions": [
           "cq-prog"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundary_review": "Keep all 21 internal breaks. ADDQ and RET each separate the circular index update, queue test and item assignment."
       }
     ],
     "0026": [
@@ -552,7 +560,8 @@
         "regions": [
           "asm-example"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundary_review": "Keep all 11 internal breaks. Each module heading, omission mark, symbol declaration and load instruction occupies its own row."
       }
     ],
     "0029": [
@@ -560,7 +569,8 @@
         "regions": [
           "commands"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundary_review": "Keep all 2 internal breaks. Each row gives a distinct pr invocation and its output destination."
       }
     ],
     "0030": [
@@ -568,7 +578,8 @@
         "regions": [
           "menu"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundary_review": "Keep all 10 internal breaks. The catalog title precedes seven numbered choices, the available-memory report and the selection prompt. A blank row separates the report from the prompt."
       },
       {
         "regions": [
@@ -715,38 +726,44 @@
         "regions": [
           "up"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundary_review": "Keep all 21 internal breaks. The monitor invocation and listing commands occupy separate rows. Each disassembled instruction starts at its own printed address."
       },
       {
         "regions": [
           "down-code"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundary_review": "Keep all 26 internal breaks. The monitor invocation and listing commands occupy separate rows. Each disassembled instruction starts at its own printed address."
       },
       {
         "regions": [
           "entry"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundary_review": "Keep all 3 internal breaks. Each row gives a hexadecimal address, its decimal equivalent and a scroll direction."
       },
       {
         "regions": [
           "right1",
           "right2"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundary_review": "Keep all 21 internal breaks. The monitor invocation and listing commands occupy separate rows. Each disassembled instruction starts at its own printed address."
       },
       {
         "regions": [
           "left-code"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundary_review": "Keep all 24 internal breaks. The monitor invocation and listing commands occupy separate rows. Each disassembled instruction starts at its own printed address."
       },
       {
         "regions": [
           "dump"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundary_review": "Keep all 20 internal breaks. Each monitor range command precedes its own addressed records. The next range starts after the final partial record of the preceding range."
       },
       {
         "regions": [
@@ -776,13 +793,15 @@
         "regions": [
           "concat"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundary_review": "Keep all 3 internal breaks. Each assignment creates the intermediate string used by the following assignment."
       },
       {
         "regions": [
           "slices"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundary_review": "Keep all 5 internal breaks. The allocation precedes five MID$ assignments to distinct offsets."
       }
     ],
     "0037": [
@@ -877,7 +896,8 @@
         "regions": [
           "vector"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundary_review": "Keep all 4 internal breaks. Four numbered BASIC statements precede the separate monitor entry at address 300."
       }
     ],
     "0049": []

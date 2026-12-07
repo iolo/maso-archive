@@ -8101,3 +8101,11 @@ across 14 exports by checking the distinct, increasing statement labels
 in each complete export. The April catalog records the first and last
 labels and the number of internal breaks for each listing. Rebuilt the
 April exports and passed all 7,756 reader comparisons.
+
+April 1984 articles 0021, 0022, 0025, 0027, 0029, 0030, 0035,
+0036 and 0048. Verified 267 retained breaks in 20 exports against
+command prompts, report records, source indentation and monitor
+addresses. Article 0025 retains the prior Join inside the PL/I SCAN
+loop header. Article 0048 separates the four BASIC statements from the
+monitor entry at 300. Rebuilt the April exports and passed all 7,756
+reader comparisons.
