@@ -169,10 +169,19 @@ def project_numbered_panels(spec, corrections, folder):
 
 
 def export(plan, output, reader=None):
-    volume = ROOT / 'archive/pdf' / plan['volume']
-    pin = read(volume / 'reference/storage.json')['recipe']
-    recipe = checked(ROOT / pin['path'], pin)
-    descriptors = {Path(r['descriptor']['path']).stem: r['descriptor'] for r in recipe['articles']}
+    source = plan.get('source', 'pdf')
+    if source not in ('pdf', 'scans'):
+        raise ValueError(f'Unknown paper source: {source}')
+    volume = ROOT / 'archive' / source / plan['volume']
+    storage = read(volume / 'reference/storage.json')
+    if source == 'scans':
+        pin = storage['selection']
+        selection = checked(ROOT / pin['path'], pin)
+        descriptors = {Path(r['path']).stem: r for r in selection['page_store_articles']}
+    else:
+        pin = storage['recipe']
+        recipe = checked(ROOT / pin['path'], pin)
+        descriptors = {Path(r['descriptor']['path']).stem: r['descriptor'] for r in recipe['articles']}
     counts = {}
     for key, groups in plan['articles'].items():
         pin = descriptors[key]

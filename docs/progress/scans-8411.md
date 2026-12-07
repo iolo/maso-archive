@@ -372,3 +372,8 @@ their recorded lengths and SHA-256 hashes. The other nine articles have no
 native code block or listing download. The 103 blocks are candidates for
 listing-level review. Some blocks contain several examples and others may
 continue across blocks. Embedded examples in prose still need screening.
+
+The volunteer reader build now projects 비트 패턴 from the selected native
+article. The recipe records the exact text on both sides of each of the 38
+joins. At a 320-pixel viewport, Chromium Ctrl+C, the rendered code block and
+the download payload all matched the independently generated 41-line BASIC file.

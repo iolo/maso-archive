@@ -1,0 +1,168 @@
+{
+  "volume": "1984-11",
+  "source": "scans",
+  "articles": {
+    "0014": {
+      "bit-pattern": {
+        "blocks": [
+          "listing-block"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "=0:N=0:X=14:\nY=17:X0=0:Y0",
+            "replacement": "=0:N=0:X=14:Y=17:X0=0:Y0"
+          },
+          {
+            "match": "C=0:D=0:C$=\"\n\":D$=\"\":DIMC",
+            "replacement": "C=0:D=0:C$=\"\":D$=\"\":DIMC"
+          },
+          {
+            "match": "2):FORI=128T\nO223:PRINTCH",
+            "replacement": "2):FORI=128TO223:PRINTCH"
+          },
+          {
+            "match": "\"DEF NUMBER(\n128~223)\";C$",
+            "replacement": "\"DEF NUMBER(128~223)\";C$"
+          },
+          {
+            "match": "$):IFN<128OR\nN>223THENBEE",
+            "replacement": "$):IFN<128ORN>223THENBEE"
+          },
+          {
+            "match": "10:LINE(I,12\n)-(I+10,180)",
+            "replacement": "10:LINE(I,12)-(I+10,180)"
+          },
+          {
+            "match": "B:NEXT:FOR I\n=13TO90STEP7",
+            "replacement": "B:NEXT:FOR I=13TO90STEP7"
+          },
+          {
+            "match": ",I*2)-(90,I*\n2),PSET,1:NE",
+            "replacement": ",I*2)-(90,I*2),PSET,1:NE"
+          },
+          {
+            "match": "T\"NO. BIT\":F\nORI=1TO12:LO",
+            "replacement": "T\"NO. BIT\":FORI=1TO12:LO"
+          },
+          {
+            "match": "+2:PRINTUSIN\nG\"##.. \";I;:",
+            "replacement": "+2:PRINTUSING\"##.. \";I;:"
+          },
+          {
+            "match": "T\"<EXPLAIN>\"\n:LOCATE21,3:",
+            "replacement": "T\"<EXPLAIN>\":LOCATE21,3:"
+          },
+          {
+            "match": "INT:ESC\":LOC\nATE21,4:PRIN",
+            "replacement": "INT:ESC\":LOCATE21,4:PRIN"
+          },
+          {
+            "match": "Q\":LOCATE21,\n5:PRINT\"DEFI",
+            "replacement": "Q\":LOCATE21,5:PRINT\"DEFI"
+          },
+          {
+            "match": "CATE21,6:PRI\nNT\"END:E\"",
+            "replacement": "CATE21,6:PRINT\"END:E\""
+          },
+          {
+            "match": "T\"<PROGRAMER\n>\":LOCATE21,",
+            "replacement": "T\"<PROGRAMER>\":LOCATE21,"
+          },
+          {
+            "match": "\"LEE SANGWOO\n\":LOCATE21,1",
+            "replacement": "\"LEE SANGWOO\":LOCATE21,1"
+          },
+          {
+            "match": "<ADRESS>\":LO\nCATE21,12:PR",
+            "replacement": "<ADRESS>\":LOCATE21,12:PR"
+          },
+          {
+            "match": "KMIDDLE\":LOC\nATE21,13:PRI",
+            "replacement": "KMIDDLE\":LOCATE21,13:PRI"
+          },
+          {
+            "match": "L\":LOCATE21,\n14:PRINT\"T:4",
+            "replacement": "L\":LOCATE21,14:PRINT\"T:4"
+          },
+          {
+            "match": "=0:IFC$=\"\"GO\nTO1140ELSEIF",
+            "replacement": "=0:IFC$=\"\"GOTO1140ELSEIF"
+          },
+          {
+            "match": "$(29)THENC=-\n10:D=0:GOTO1",
+            "replacement": "$(29)THENC=-10:D=0:GOTO1"
+          },
+          {
+            "match": "$(28)THENC=1\n0:D=0:GOTO13",
+            "replacement": "$(28)THENC=10:D=0:GOTO13"
+          },
+          {
+            "match": "$(30)THENC=0\n:D=-14:GOTO1",
+            "replacement": "$(30)THENC=0:D=-14:GOTO1"
+          },
+          {
+            "match": "R$(31)THENC=\n0:D=14:GOTO1",
+            "replacement": "R$(31)THENC=0:D=14:GOTO1"
+          },
+          {
+            "match": "X0=X/10:Z0=2\n^((4-(INT(X/",
+            "replacement": "X0=X/10:Z0=2^((4-(INT(X/"
+          },
+          {
+            "match": "ENPAINT(X,Y+\n1),1:C(Y0,X0",
+            "replacement": "ENPAINT(X,Y+1),1:C(Y0,X0"
+          },
+          {
+            "match": "E(X-3,Y-4)-(\nX+5,Y+8),PRE",
+            "replacement": "E(X-3,Y-4)-(X+5,Y+8),PRE"
+          },
+          {
+            "match": "(Y0,X0)=0:PS\nET(X,Y,1)",
+            "replacement": "(Y0,X0)=0:PSET(X,Y,1)"
+          },
+          {
+            "match": "RINTHEX$(C);\nHEX$(D):D(Y0",
+            "replacement": "RINTHEX$(C);HEX$(D):D(Y0"
+          },
+          {
+            "match": "+C:Y=Y+D:PSE\nT(X,Y,1):GOT",
+            "replacement": "+C:Y=Y+D:PSET(X,Y,1):GOT"
+          },
+          {
+            "match": "$+CHR$(D(I))\n:NEXT:DEFCHR",
+            "replacement": "$+CHR$(D(I)):NEXT:DEFCHR"
+          },
+          {
+            "match": "INPUT\"LINE N\nUMBER(~999)\"",
+            "replacement": "INPUT\"LINE NUMBER(~999)\""
+          },
+          {
+            "match": "L(D$):IF C<1\nORC>999THENB",
+            "replacement": "L(D$):IF C<1ORC>999THENB"
+          },
+          {
+            "match": "RINTC;\" DEFC\nHR$(\"+MID$(S",
+            "replacement": "RINTC;\" DEFCHR$(\"+MID$(S"
+          },
+          {
+            "match": "INT\"CHR$(\"+M\nID$(STR$(D(I",
+            "replacement": "INT\"CHR$(\"+MID$(STR$(D(I"
+          },
+          {
+            "match": ",CSRLIN:PRIN\nT\"  \"",
+            "replacement": ",CSRLIN:PRINT\"  \""
+          },
+          {
+            "match": "1)+CHR$(13)+\n\"R.\"+CHR$(13",
+            "replacement": "1)+CHR$(13)+\"R.\"+CHR$(13"
+          },
+          {
+            "match": "0,10:PRINT\"P\nUSH FUNCTION",
+            "replacement": "0,10:PRINT\"PUSH FUNCTION"
+          }
+        ]
+      }
+    }
+  }
+}
