@@ -629,6 +629,15 @@
       "listing2": {
         "projection": "reviewed-row-text",
         "format": "bas"
+      },
+      "isam-record-lookup": {
+        "block": "diagram",
+        "rows": [
+          1,
+          19
+        ],
+        "format": "txt",
+        "joins": []
       }
     },
     "0024": {

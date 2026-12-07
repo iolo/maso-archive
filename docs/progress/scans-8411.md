@@ -565,3 +565,12 @@ reports 33 lines and zero errors. It belongs to the historical compiler run.
 The numeric table preserves the printed precision and tabs between columns.
 All seven files matched their complete archived blocks, including the final
 newlines and uncertainty markers, and matched their reader text.
+
+### ISAM · November 1984 · page 176
+
+Figure 1 is a worked record lookup. The text download keeps the four memory
+index entries and four disk records on separate rows, followed by the sample
+program input and the description of the returned record. Each index number
+and name matched its corresponding disk record. All 19 rows matched the
+archived figure transcription and the reader projection. The adjacent numbered
+operation steps describe the algorithm in prose.
