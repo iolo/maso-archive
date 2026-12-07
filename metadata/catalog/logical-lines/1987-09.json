@@ -1086,6 +1086,13 @@
         "format": "sys",
         "omit_rows": [
           "C>type config.sys"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "files=20\nbuffers=24\ndevice=ansi.sys",
+            "reason": "FILES and BUFFERS each set one count. DEVICE loads the ANSI driver on a third row."
+          }
         ]
       },
       "clipper": {

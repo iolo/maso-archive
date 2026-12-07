@@ -386,7 +386,14 @@
           "a-p33-middle-config"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "files=10\nbuffers=20",
+            "reason": "FILES and BUFFERS set separate DOS configuration values."
+          }
+        ]
       },
       "a-p33-right-tc": {
         "blocks": [
@@ -450,6 +457,13 @@
           {
             "match": "display.\nobj link",
             "replacement": "display.obj link"
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "① calc.exe : parse.obj eval.obj display.obj link parse eval display, calc;\n② parse.obj : parse.c def1.h\nmsc parse;\n③ eval.obj : eval.c def1.h def2.h\nmsc eval;\n④ display.obj : display.c def2.h\nmsc display;",
+            "reason": "Page 35 numbers four target rules. Each of the three object targets has its own MSC command on the next row. Both printed copies of the first rule place link directly after obj on the same row."
           }
         ]
       },

@@ -5919,3 +5919,20 @@ PL and LD each occupy a single row. April 1987 article 0007 preserves
 the three commands to compile, link and rename the target. The October
 1987 WINDOW.SUB file is a Turbo Pascal include. The reader audit
 verified 7,741 downloads after adding COPY.SUB.
+
+DOS configuration examples in September 1987 article 0046, January
+1988 article 0005, September 1991 articles 0019 and 0021, and March
+1993 article 0001. Keep all 12 breaks between consecutive directives.
+The July 1995 article 0053 INI excerpt has six further Keep boundaries
+between its comment, section headings, settings and printed omission.
+Regeneration reproduced the 97 reader article projections for these
+five volumes.
+
+January 1988 article 0005, page 35. The left and middle examples both
+wrap inside display.obj and print the link command immediately after
+obj on the same row. The existing join recovers the filename. The
+article describes a tab before a recipe, but neither printed example
+supplies a break there. The export preserves this discrepancy. Keep
+the six subsequent boundaries in the numbered example, where the
+three object targets each have a separate MSC command. The two page
+regions are b-p35-left-rule and b-p35-middle-rules.

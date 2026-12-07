@@ -1700,7 +1700,14 @@
           "a-ini-example"
         ],
         "format": "ini",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": ";CTRL_PC.IMI 내용\n[HASANG]\nHostName = Sun1\nPortNo = 4000\n   :   :\n[COMMON]\nNewID = 00000",
+            "reason": "The comment, section headings and individual settings occupy separate rows. The printed omission between PortNo and the COMMON section occupies its own row."
+          }
+        ]
       },
       "a-ini-system-code": {
         "blocks": [

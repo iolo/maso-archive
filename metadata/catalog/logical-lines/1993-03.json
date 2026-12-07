@@ -14,7 +14,14 @@
           "c-p168-config-code"
         ],
         "format": "sys",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "FILES=20\nBUFFERS=20\nDEVICE=C:\\WINDOWS\\HIMEM.SYS\nDEVICE=C:\\WINDOWS\\EMM386.EXE 1024\nDOS=HIGH, UMB\nSTACKS=9, 256",
+            "reason": "Each row starts a directive. HIMEM and EMM386 have separate DEVICE rows, and the numeric arguments stay with EMM386 and STACKS."
+          }
+        ]
       }
     },
     "0013": {
