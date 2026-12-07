@@ -2441,6 +2441,537 @@
         "joins": []
       }
     },
+    "0016": {
+      "ram-copy-listing": {
+        "blocks": [
+          "ram-copy-listing"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "command-editor": {
+        "blocks": [
+          "command-editor"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "1010 '    COMMAND EDITOR PROGRA\nM",
+            "replacement": "1010 '    COMMAND EDITOR PROGRAM"
+          },
+          {
+            "match": "1030 '             by Shin Dong\n-youn",
+            "replacement": "1030 '             by Shin Dong-youn"
+          },
+          {
+            "match": "1070 LINE INPUT \"* 바꾸고 싶은 명령\n어를 입력하시오.\";CM$",
+            "replacement": "1070 LINE INPUT \"* 바꾸고 싶은 명령어를 입력하시오.\";CM$"
+          },
+          {
+            "match": "1220 PRINT \" ?그런 명령어는 없읍니다.\n 다시 확인해 주세요.\"",
+            "replacement": "1220 PRINT \" ?그런 명령어는 없읍니다. 다시 확인해 주세요.\""
+          },
+          {
+            "match": "1240 BEEP:PRINT \"새로운 명령어를 입력\n해 주세요. 단 명령어의 첫자는 바꿀수 없읍니",
+            "replacement": "1240 BEEP:PRINT \"새로운 명령어를 입력해 주세요. 단 명령어의 첫자는 바꿀수 없읍니"
+          },
+          {
+            "match": "해 주세요. 단 명령어의 첫자는 바꿀수 없읍니\n다.\"",
+            "replacement": "해 주세요. 단 명령어의 첫자는 바꿀수 없읍니다.\""
+          },
+          {
+            "match": "1250 PRINT\"(\"+CM$+\")> \"+LEFT$(C\nM$,1);",
+            "replacement": "1250 PRINT\"(\"+CM$+\")> \"+LEFT$(CM$,1);"
+          },
+          {
+            "match": "1270 IF LEN(A$)+1<>LEN(CM$) THE\nN BEEP:PRINT \" ?새로운 명령어와 전 명",
+            "replacement": "1270 IF LEN(A$)+1<>LEN(CM$) THEN BEEP:PRINT \" ?새로운 명령어와 전 명"
+          },
+          {
+            "match": "N BEEP:PRINT \" ?새로운 명령어와 전 명\n령어의 길이는 같아야 합니다.\":GOTO 1240",
+            "replacement": "N BEEP:PRINT \" ?새로운 명령어와 전 명령어의 길이는 같아야 합니다.\":GOTO 1240"
+          },
+          {
+            "match": "1310 IF I=LEN(CM$) THEN AS=AS+&\nH80",
+            "replacement": "1310 IF I=LEN(CM$) THEN AS=AS+&H80"
+          },
+          {
+            "match": "1350 PRINT \" 이제 \"+CM$+\" 는 \"+LE\nFT$(CM$,1)+A$+\" 로 바꾸어 졌읍니다.\"",
+            "replacement": "1350 PRINT \" 이제 \"+CM$+\" 는 \"+LEFT$(CM$,1)+A$+\" 로 바꾸어 졌읍니다.\""
+          },
+          {
+            "match": "1370 DATA A,AUTO,AND,ABS,ATN,ASC,\nATTR$",
+            "replacement": "1370 DATA A,AUTO,AND,ABS,ATN,ASC,ATTR$"
+          },
+          {
+            "match": "1380 DATA B,BASE,BSAVE,BLOAD,BE\nEP,BIN$",
+            "replacement": "1380 DATA B,BASE,BSAVE,BLOAD,BEEP,BIN$"
+          },
+          {
+            "match": "1390 DATA C,CALL,CLOSE,COPY,CON\nT,CLEAR,CLOAD,CSAVE,CSRLIN,CINT",
+            "replacement": "1390 DATA C,CALL,CLOSE,COPY,CONT,CLEAR,CLOAD,CSAVE,CSRLIN,CINT"
+          },
+          {
+            "match": "T,CLEAR,CLOAD,CSAVE,CSRLIN,CINT\n,CSNG,CDBL,CVI,CVS,CVD,COS,CHR$",
+            "replacement": "T,CLEAR,CLOAD,CSAVE,CSRLIN,CINT,CSNG,CDBL,CVI,CVS,CVD,COS,CHR$"
+          },
+          {
+            "match": ",CSNG,CDBL,CVI,CVS,CVD,COS,CHR$\n,CIRCLE,COLOR,CLS,CMD",
+            "replacement": ",CSNG,CDBL,CVI,CVS,CVD,COS,CHR$,CIRCLE,COLOR,CLS,CMD"
+          },
+          {
+            "match": "1400 DATA D,DELETE,DATA,DIM,DEF\nSTR,DEFINT,DEFSNG,DEFDBL,DSKO$,",
+            "replacement": "1400 DATA D,DELETE,DATA,DIM,DEFSTR,DEFINT,DEFSNG,DEFDBL,DSKO$,"
+          },
+          {
+            "match": "STR,DEFINT,DEFSNG,DEFDBL,DSKO$,\nDEF,DSKI$,DSKF,DRAW",
+            "replacement": "STR,DEFINT,DEFSNG,DEFDBL,DSKO$,DEF,DSKI$,DSKF,DRAW"
+          },
+          {
+            "match": "1410 DATA E,ELSE,END,ERASE,ERRO\nR,ERL,ERR,EXP,EOF,EQV",
+            "replacement": "1410 DATA E,ELSE,END,ERASE,ERROR,ERL,ERR,EXP,EOF,EQV"
+          },
+          {
+            "match": "1420 DATA F,FOR,FIELD,FILES,FN,\nFRE,FIX,FPOS",
+            "replacement": "1420 DATA F,FOR,FIELD,FILES,FN,FRE,FIX,FPOS"
+          },
+          {
+            "match": "1430 DATA G,GOTO,GO TO,GOSUB,GE\nT",
+            "replacement": "1430 DATA G,GOTO,GO TO,GOSUB,GET"
+          },
+          {
+            "match": "1450 DATA I,INPUT,IF,INSTR,INT,\nINP,IMP,INKEY$,IPL",
+            "replacement": "1450 DATA I,INPUT,IF,INSTR,INT,INP,IMP,INKEY$,IPL"
+          },
+          {
+            "match": "1480 DATA L,LPRINT,LLIST,LPOS,L\nET,LOCATE,LINE,LOAD,LSET,LIST,L",
+            "replacement": "1480 DATA L,LPRINT,LLIST,LPOS,LET,LOCATE,LINE,LOAD,LSET,LIST,L"
+          },
+          {
+            "match": "ET,LOCATE,LINE,LOAD,LSET,LIST,L\nFILES,LOG,LOC,LEN,LEFT$,LOF",
+            "replacement": "ET,LOCATE,LINE,LOAD,LSET,LIST,LFILES,LOG,LOC,LEN,LEFT$,LOF"
+          },
+          {
+            "match": "1490 DATA M,MOTOR,MERGE,MOD,MKI\n$,MKS$,MKD$,MID$,MAX",
+            "replacement": "1490 DATA M,MOTOR,MERGE,MOD,MKI$,MKS$,MKD$,MID$,MAX"
+          },
+          {
+            "match": "1510 DATA O,OPEN,OUT,ON,OR,OCT$\n,OFF",
+            "replacement": "1510 DATA O,OPEN,OUT,ON,OR,OCT$,OFF"
+          },
+          {
+            "match": "1520 DATA P,PRINT,PUT,POKE,POS,\nPEEK,PSET,PRESET,POINT,PAINT,PD",
+            "replacement": "1520 DATA P,PRINT,PUT,POKE,POS,PEEK,PSET,PRESET,POINT,PAINT,PD"
+          },
+          {
+            "match": "PEEK,PSET,PRESET,POINT,PAINT,PD\nL,PAD,PLAY",
+            "replacement": "PEEK,PSET,PRESET,POINT,PAINT,PDL,PAD,PLAY"
+          },
+          {
+            "match": "1540 DATA R,RETURN,READ,RUN,RES\nTORE,REM,RESUME,RSET,RIGHT$,RND",
+            "replacement": "1540 DATA R,RETURN,READ,RUN,RESTORE,REM,RESUME,RSET,RIGHT$,RND"
+          },
+          {
+            "match": "TORE,REM,RESUME,RSET,RIGHT$,RND\n,RENUM",
+            "replacement": "TORE,REM,RESUME,RSET,RIGHT$,RND,RENUM"
+          },
+          {
+            "match": "1550 DATA S,SCREEN,SPRITE,STOP,\nSWAP,SET,SAVE,SPC(,STEP,SGN,SQR",
+            "replacement": "1550 DATA S,SCREEN,SPRITE,STOP,SWAP,SET,SAVE,SPC(,STEP,SGN,SQR"
+          },
+          {
+            "match": "SWAP,SET,SAVE,SPC(,STEP,SGN,SQR\n,SIN,STR$,STRING$,SPACE$,SOUND,",
+            "replacement": "SWAP,SET,SAVE,SPC(,STEP,SGN,SQR,SIN,STR$,STRING$,SPACE$,SOUND,"
+          },
+          {
+            "match": ",SIN,STR$,STRING$,SPACE$,SOUND,\nSTICK,STRIG",
+            "replacement": ",SIN,STR$,STRING$,SPACE$,SOUND,STICK,STRIG"
+          },
+          {
+            "match": "1560 DATA T,THEN,TRON,TROFF,TAB\n(,TO,TIME,TAN",
+            "replacement": "1560 DATA T,THEN,TRON,TROFF,TAB(,TO,TIME,TAN"
+          },
+          {
+            "match": "1580 DATA V,VAL,VARPTR,VDP,VPOK\nE,VPEEK",
+            "replacement": "1580 DATA V,VAL,VARPTR,VDP,VPOKE,VPEEK"
+          }
+        ]
+      },
+      "error-editor": {
+        "blocks": [
+          "error-editor"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "1020 '                 PROGR\nAM",
+            "replacement": "1020 '                 PROGRAM"
+          },
+          {
+            "match": "1040 '          by Shin Dong\n-youn",
+            "replacement": "1040 '          by Shin Dong-youn"
+          },
+          {
+            "match": "1070 SCREEN 0:COLOR 15,1,1:KEYO\nFF",
+            "replacement": "1070 SCREEN 0:COLOR 15,1,1:KEYOFF"
+          },
+          {
+            "match": "1130 PRINT\"보기의 에러메시지중 바꾸고\n싶은것의 CODE를 골라 입력하세요.\"",
+            "replacement": "1130 PRINT\"보기의 에러메시지중 바꾸고 싶은것의 CODE를 골라 입력하세요.\""
+          },
+          {
+            "match": "1170 PRINT USING \" CODE ## - &\n⟦빈칸 폭 미확인⟧&\";I;ER",
+            "replacement": "1170 PRINT USING \" CODE ## - &⟦빈칸 폭 미확인⟧&\";I;ER"
+          },
+          {
+            "match": "⟦빈칸 폭 미확인⟧&\";I;ER\n$(I)",
+            "replacement": "⟦빈칸 폭 미확인⟧&\";I;ER$(I)"
+          },
+          {
+            "match": "1290 LOCATE 0,18:PRINT USING \"\n⟦빈칸 폭 미확인⟧&",
+            "replacement": "1290 LOCATE 0,18:PRINT USING \"⟦빈칸 폭 미확인⟧&"
+          },
+          {
+            "match": "⟦빈칸 폭 미확인⟧&\n⟦빈칸 폭 미확인⟧&\";ER$(C)",
+            "replacement": "⟦빈칸 폭 미확인⟧&⟦빈칸 폭 미확인⟧&\";ER$(C)"
+          },
+          {
+            "match": "1320 IF LEN(ER$(C))<LEN(A$) THE\nN FOR H=0 TO 10:LOCATE 4,18:PRI",
+            "replacement": "1320 IF LEN(ER$(C))<LEN(A$) THEN FOR H=0 TO 10:LOCATE 4,18:PRI"
+          },
+          {
+            "match": "N FOR H=0 TO 10:LOCATE 4,18:PRI\nNT\"Massege too long!\":LOCATE 4,1",
+            "replacement": "N FOR H=0 TO 10:LOCATE 4,18:PRINT\"Massege too long!\":LOCATE 4,1"
+          },
+          {
+            "match": "NT\"Massege too long!\":LOCATE 4,1\n8:PRINT \"",
+            "replacement": "NT\"Massege too long!\":LOCATE 4,18:PRINT \""
+          },
+          {
+            "match": "8:PRINT \"\n⟦빈칸 폭 미확인⟧\":NEXT:GOTO 1290",
+            "replacement": "8:PRINT \"⟦빈칸 폭 미확인⟧\":NEXT:GOTO 1290"
+          },
+          {
+            "match": "1510 DATA Subscript out of rang\ne",
+            "replacement": "1510 DATA Subscript out of range"
+          },
+          {
+            "match": "1580 DATA String formula too co\nmplex",
+            "replacement": "1580 DATA String formula too complex"
+          },
+          {
+            "match": "1600 DATA Undefined user functi\non",
+            "replacement": "1600 DATA Undefined user function"
+          },
+          {
+            "match": "1750 DATA Direct statement in f\nile",
+            "replacement": "1750 DATA Direct statement in file"
+          }
+        ]
+      },
+      "pattern-slot-command": {
+        "blocks": [
+          "pattern-slot-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "pattern-screen-command": {
+        "blocks": [
+          "pattern-screen-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "pattern-vram": {
+        "blocks": [
+          "pattern-vram"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "150 FOR I=BASE(7)+ASC(\"A\")*8\n TO BASE(7)+ASC(\"A\")*8+7",
+            "replacement": "150 FOR I=BASE(7)+ASC(\"A\")*8 TO BASE(7)+ASC(\"A\")*8+7"
+          }
+        ]
+      },
+      "pattern-ram": {
+        "blocks": [
+          "pattern-ram"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "160 FOR I=&H1B49+ASC(\"A\")*8\n TO &H1B49+ASC(\"A\")*8+7",
+            "replacement": "160 FOR I=&H1B49+ASC(\"A\")*8 TO &H1B49+ASC(\"A\")*8+7"
+          }
+        ]
+      },
+      "relocation-pokes": {
+        "blocks": [
+          "relocation-pokes"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "relocation-basic": {
+        "blocks": [
+          "relocation-basic"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "memory-before": {
+        "blocks": [
+          "memory-before"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "memory-after": {
+        "blocks": [
+          "memory-after"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "relocation-tape-pokes": {
+        "blocks": [
+          "relocation-tape-pokes"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "jump-table-pokes": {
+        "blocks": [
+          "jump-table-pokes"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "command-change-first": {
+        "blocks": [
+          "command-change-first"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "command-change-second": {
+        "blocks": [
+          "command-change-second"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "reset-assembly": {
+        "blocks": [
+          "reset-assembly"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "circle-basic": {
+        "blocks": [
+          "circle-basic"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "circle-end-command": {
+        "blocks": [
+          "circle-end-command"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "cmd-error-command": {
+        "blocks": [
+          "cmd-error-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "cmd-characters-assembly": {
+        "blocks": [
+          "cmd-characters-assembly"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "cmd-hook-pokes": {
+        "blocks": [
+          "cmd-hook-pokes"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "cmd-hook-command": {
+        "blocks": [
+          "cmd-hook-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "cmd-fixed-assembly": {
+        "blocks": [
+          "cmd-fixed-assembly"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "cmda-command1": {
+        "blocks": [
+          "cmda-command1"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "cmda-command2": {
+        "blocks": [
+          "cmda-command2"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "cmda-peek": {
+        "blocks": [
+          "cmda-peek"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "cmdb-command": {
+        "blocks": [
+          "cmdb-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "print-a-assembly": {
+        "blocks": [
+          "print-a-assembly"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "print-b-assembly": {
+        "blocks": [
+          "print-b-assembly"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "dispatcher-first": {
+        "blocks": [
+          "dispatcher-first"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "dispatcher-hook-pokes": {
+        "blocks": [
+          "dispatcher-hook-pokes"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "dispatcher-command-a": {
+        "blocks": [
+          "dispatcher-command-a"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "dispatcher-command-again": {
+        "blocks": [
+          "dispatcher-command-again"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "dispatcher-fixed": {
+        "blocks": [
+          "dispatcher-fixed"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "register-save-assembly": {
+        "blocks": [
+          "register-save-assembly"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "base-command": {
+        "blocks": [
+          "base-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "csry-command": {
+        "blocks": [
+          "csry-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "function-key-off": {
+        "blocks": [
+          "function-key-off"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "function-key-peek": {
+        "blocks": [
+          "function-key-peek"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "function-key-on": {
+        "blocks": [
+          "function-key-on"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "function-key-poke0": {
+        "blocks": [
+          "function-key-poke0"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "function-key-poke1": {
+        "blocks": [
+          "function-key-poke1"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "fnkstr-command": {
+        "blocks": [
+          "fnkstr-command"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "FOR I = &HF87F TO I+160:PRINT CHR$(PEEK(I));:\nNEXT",
+            "replacement": "FOR I = &HF87F TO I+160:PRINT CHR$(PEEK(I));:NEXT"
+          }
+        ]
+      },
+      "csrsw-command": {
+        "blocks": [
+          "csrsw-command"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
     "0018": {
       "clear-example": {
         "blocks": [
