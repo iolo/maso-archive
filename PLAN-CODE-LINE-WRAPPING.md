@@ -193,3 +193,12 @@ by a colon and a two-digit checksum. Only the eight data cells advance
 the address. On the 7,652-export projection this established 24,630
 additional Keep boundaries in 98 exports across 23 paper volumes.
 A page heading, malformed row or address gap interrupts the span.
+
+For Z80 disassembly with a four-digit address, hyphen, packed object
+bytes and a recognized mnemonic, the reader audit measures the packed
+field in bytes. The next addressed row must start exactly that many
+bytes later. This establishes 698 additional Keep boundaries across
+27 exports in seven paper volumes. It also links addressed spans in
+the restored descriptions of September 1985 article 0001, figures
+11 (second panel), 14 and 15, to their existing listing exports.
+Instruction semantics and operand readings are outside this check.

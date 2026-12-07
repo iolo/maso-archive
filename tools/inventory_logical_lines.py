@@ -71,6 +71,16 @@ DEBUG_ROW = re.compile(
 )
 
 
+# Z80 monitor listings place packed object bytes before the instruction.
+Z80_ROW = re.compile(
+    r'[ \t]*([0-9A-Fa-f]{4})-[ \t]*((?:[0-9A-Fa-f]{2}){1,4})[ \t]+'
+    r'(?:ADC|ADD|AND|BIT|CALL|CCF|CP|CPD|CPDR|CPI|CPIR|CPL|DAA|DEC|DI|DJNZ|EI|'
+    r'EX|EXX|HALT|IM|IN|INC|IND|INDR|INI|INIR|JP|JR|LD|LDD|LDDR|LDI|LDIR|NEG|'
+    r'NOP|OR|OTDR|OTIR|OUT|OUTD|OUTI|POP|PUSH|RES|RET|RETI|RETN|RL|RLA|RLC|'
+    r'RLCA|RLD|RR|RRA|RRC|RRCA|RRD|RST|SBC|SCF|SET|SLA|SRA|SRL|SUB|XOR)\b.*'
+)
+
+
 def addressed_boundaries(text):
     """Report only adjacent rows whose byte counts prove address progression."""
     spans = []
@@ -81,6 +91,10 @@ def addressed_boundaries(text):
             segment = None
             address = int(match[1], 16)
             width = len(match[2].split())
+        elif match := Z80_ROW.fullmatch(line):
+            segment = None
+            address = int(match[1], 16)
+            width = len(bytes.fromhex(match[2]))
         elif match := DEBUG_ROW.fullmatch(line):
             segment = int(match[1], 16)
             address = int(match[2], 16)
