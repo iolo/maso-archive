@@ -3356,6 +3356,258 @@
           }
         ]
       }
+    },
+    "0029": {
+      "ph209-listing5": {
+        "anchor": "ending-listing5-caption",
+        "format": "bas",
+        "panels": [
+          {
+            "region": "ph209-listing5",
+            "segment": "ending",
+            "sha256": "39c007f0c7811c049a4c0ad39b37774d5fa48f99c8bfcb3b0eee2af1a2fe73b5",
+            "lines": [
+              "60000 FOR I = ST TO EN:PE = PEEK (I)",
+              "60001 PE$ = CHR$ (PE)",
+              {
+                "rows": [
+                  "60002 PRINT I;: HTAB 8: PRINT PE;: HTAB",
+                  "15: PRINT PE$"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "60003 NEXT"
+            ]
+          }
+        ]
+      },
+      "ph209-listing6": {
+        "anchor": "ending-listing6-caption",
+        "format": "bas",
+        "panels": [
+          {
+            "region": "ph209-listing6",
+            "segment": "ending",
+            "sha256": "bcefd514c75800f0edc21a49624723281c62c85dde28e39b9eab032aaca28a00",
+            "lines": [
+              "60000 HOME : LIST 63999,",
+              {
+                "rows": [
+                  "61000 AN = PEEK (175) + PEEK (176) *",
+                  "256:EN = AN - 26"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "61100 INPUT \"LEAST BYTE:\";I1$",
+              "61200 INPUT \"MOST  BYTE:\";I2$",
+              "61300 I1 = VAL (I1$):I2 = VAL (I2$)",
+              {
+                "rows": [
+                  "61400 POKE EN,I1: POKE EN + 1,I2: GOTO",
+                  "60000"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "63999 REM",
+              "65535 REM KYUNG HEE UNIVERSITY"
+            ]
+          }
+        ]
+      },
+      "ph210-listing7": {
+        "anchor": "ending-listing7-caption",
+        "format": "bas",
+        "panels": [
+          {
+            "region": "ph210-listing7",
+            "segment": "ending",
+            "sha256": "9b5ecd342e4c06ee3ffd0c1df17fcf3e6d9e56fdff7cd90bee7d092f57b6fec3",
+            "lines": [
+              "200 REM START ADDRESS",
+              "300 DATA START",
+              "60000 FOR I = 2048 TO 10000",
+              {
+                "rows": [
+                  "61000 IF PEEK (I) = 131 THEN PRINT",
+                  "\"START = \";I + 1: END"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "62000 NEXT"
+            ]
+          }
+        ]
+      },
+      "ph211-listing8": {
+        "anchor": "ending-listing8-caption",
+        "format": "bas",
+        "panels": [
+          {
+            "region": "ph211-listing8",
+            "segment": "ending",
+            "sha256": "c6a47070326226883f811005bfac75ebb9760b498c1c4d678c3e59675c38593b",
+            "lines": [
+              {
+                "rows": [
+                  "0 DATA ...............................",
+                  "........."
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "1 START = 2048 + 6: HOME",
+              "2 VTAB 3: FOR I = 1 TO 40",
+              "3 PRINT \"DATA : \";: GET G$",
+              "4 POKE ST + I - 1, ASC (G$)",
+              {
+                "rows": [
+                  "5 HOME : RESTORE : READ R$: PRINT R$:P",
+                  "= PEEK ( - 16336) + PEEK ( - 163",
+                  "36)"
+                ],
+                "separators": [
+                  " ",
+                  ""
+                ]
+              },
+              "6 NEXT : PRINT : PRINT : LIST"
+            ]
+          }
+        ]
+      },
+      "ph211-listing9": {
+        "anchor": "ending-listing9-caption",
+        "format": "bas",
+        "panels": [
+          {
+            "region": "ph211-listing9",
+            "segment": "ending",
+            "sha256": "36b81b2ac340c5a7ff96bd165821063309a55903913b25ec3e901906424f028d",
+            "lines": [
+              "0 REM *******KYUNG HEE UNIVERSITY",
+              "1 POKE 2049,1",
+              "2 LIST"
+            ]
+          }
+        ]
+      },
+      "ph209-p0-inline": {
+        "anchor": "ending-p0-execution",
+        "format": "bas",
+        "panels": [
+          {
+            "region": "ph209-p0-inline",
+            "segment": "ending",
+            "sha256": "55f2c27c04db54333bfb78aad60a8c2019d84ada7f1ae62c85257be7a625cb55",
+            "lines": [
+              "0 REM  KIM GUY MAN",
+              {
+                "rows": [
+                  "60000 FOR I = 2049 TO 2066:PE = PEEK",
+                  "(I)"
+                ],
+                "separators": [
+                  " "
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "ph209-poke-inline": {
+        "anchor": "ending-p0-results",
+        "format": "txt",
+        "panels": [
+          {
+            "region": "ph209-poke-inline",
+            "segment": "ending",
+            "sha256": "8e085963e6aa407192ef28b0055e3ae8c35b38b12c643d60948e7ae9c9962aa6",
+            "lines": [],
+            "heading": [
+              "POKE 2051, 1"
+            ]
+          }
+        ],
+        "notes": [
+          "Keep the single unnumbered direct-mode command separate from the numbered program."
+        ]
+      },
+      "ph207-listing1": {
+        "anchor": "opening-listing1-caption",
+        "format": "txt",
+        "panels": [
+          {
+            "region": "ph207-listing1",
+            "segment": "opening",
+            "sha256": "e2b132ab76721c18a3c3238fb8f686951f3a0d9069fd01ad2528346e43138058",
+            "lines": [
+              "0 REM THIS IS EDIT TECHNIQUE",
+              "1 REM"
+            ],
+            "trailer": [
+              "",
+              "",
+              "",
+              "       THIS IS EDIT TECHNIQUE"
+            ]
+          }
+        ],
+        "notes": [
+          "Displayed LIST transcript. The article identifies CTRL-J in line 1. Vertical displacement and indentation represent the printed display; the original control-byte count is uncertain."
+        ]
+      },
+      "ph207-listing2": {
+        "anchor": "opening-listing2-caption",
+        "format": "bas",
+        "panels": [
+          {
+            "region": "ph207-listing2",
+            "segment": "opening",
+            "sha256": "93958882bc37c0c07b531dc084ef24a9fdac2a46b66291b723020ac9c889a4ee",
+            "lines": [
+              "0 REM *******HIDDEN TECHNIQUE",
+              "1 REM *******HIDDEN TECHNIQUE"
+            ]
+          }
+        ]
+      },
+      "ph207-rem-code": {
+        "anchor": "opening-edit-following",
+        "format": "bas",
+        "panels": [
+          {
+            "region": "ph207-rem-code",
+            "segment": "opening",
+            "sha256": "2350d790ad7c5aebe071c3e60af869355dc4597cb437684f29397eeee4e95fc5",
+            "lines": [
+              "1 REM KIM"
+            ]
+          }
+        ]
+      },
+      "ph208-integer-code": {
+        "anchor": "opening-line-introduction",
+        "format": "bas",
+        "panels": [
+          {
+            "region": "ph208-integer-code",
+            "segment": "opening",
+            "sha256": "a2c43a4e9256be4b380e03af5b9fce640dcde5239859ff497b79e4eaee15f78b",
+            "lines": [
+              "10 A = INT (B)"
+            ]
+          }
+        ]
+      }
     }
   },
   "volume": "1984-10"
