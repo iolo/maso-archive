@@ -63,3 +63,19 @@ python3 -m tools.scan_cleanup --verify archive/scans/1987-03
 ```
 
 See [progress](../PROGRESS-SCANS.md) and the [plan](../PLAN-SCANS.md).
+
+## Paper listing logical-line pass
+
+The March 1987 article transcriptions contain 312 code items across 16
+articles. This counts transcription blocks. One program can span several
+blocks, and diagram or prose examples require separate review.
+
+The first 24 exports cover the mapped code items in articles 0008, 0013,
+0016 and 0020. The three birthday programs in 0008 each follow a single
+BASIC line-number sequence across several scan regions. In 0016, the editor
+assigns successive line numbers to the three rows of the sentence beginning
+“Please check the spreadsheets”. Keep those breaks in the input and display
+examples. In 0020 the hypocycloid and epicycloid programs are separate
+listings. Their platform adaptation notes remain in the article captions.
+All 24 files matched the generated reader entries byte for byte. The March
+pass and its browser copy check remain open.

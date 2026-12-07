@@ -1,0 +1,159 @@
+{
+  "volume": "1987-03",
+  "source": "scans",
+  "layout": "reading-items",
+  "articles": {
+    "0008": {
+      "ex1-repeated": {
+        "items": [
+          "ex1-repeated"
+        ],
+        "format": "bas"
+      },
+      "ex1-loop": {
+        "items": [
+          "ex1-loop"
+        ],
+        "format": "bas"
+      },
+      "sum-code": {
+        "items": [
+          "sum-code"
+        ],
+        "format": "bas"
+      },
+      "step-code": {
+        "items": [
+          "step-code"
+        ],
+        "format": "bas"
+      },
+      "ex3": {
+        "items": [
+          "ex3"
+        ],
+        "format": "bas"
+      },
+      "ex4": {
+        "items": [
+          "ex4"
+        ],
+        "format": "bas"
+      },
+      "pc1": {
+        "items": [
+          "pc1"
+        ],
+        "format": "bas"
+      },
+      "ms1": {
+        "items": [
+          "ms1"
+        ],
+        "format": "bas"
+      },
+      "ap1": {
+        "items": [
+          "ap1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0013": {
+      "format": {
+        "items": [
+          "format"
+        ],
+        "format": "txt"
+      },
+      "index": {
+        "items": [
+          "index"
+        ],
+        "format": "txt"
+      },
+      "mail-message": {
+        "items": [
+          "mail-message"
+        ],
+        "format": "txt"
+      },
+      "mail-code": {
+        "items": [
+          "mail-code"
+        ],
+        "format": "pas"
+      },
+      "symbol": {
+        "items": [
+          "symbol"
+        ],
+        "format": "txt"
+      },
+      "iftrue": {
+        "items": [
+          "iftrue"
+        ],
+        "format": "txt"
+      },
+      "loop": {
+        "items": [
+          "loop"
+        ],
+        "format": "pas"
+      },
+      "ada": {
+        "items": [
+          "ada"
+        ],
+        "format": "ads"
+      }
+    },
+    "0016": {
+      "memoInput": {
+        "items": [
+          "memoInput"
+        ],
+        "format": "txt"
+      },
+      "memoList": {
+        "items": [
+          "memoList"
+        ],
+        "format": "txt"
+      },
+      "fullMemo": {
+        "items": [
+          "fullMemo"
+        ],
+        "format": "txt"
+      },
+      "changes": {
+        "items": [
+          "changes"
+        ],
+        "format": "txt"
+      },
+      "last": {
+        "items": [
+          "last"
+        ],
+        "format": "txt"
+      }
+    },
+    "0020": {
+      "hypolist": {
+        "items": [
+          "hypolist"
+        ],
+        "format": "bas"
+      },
+      "epilist": {
+        "items": [
+          "epilist"
+        ],
+        "format": "bas"
+      }
+    }
+  }
+}
