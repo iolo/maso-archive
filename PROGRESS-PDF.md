@@ -8203,3 +8203,9 @@ September 1984 article 0032, 애플 한글 Listing 2. Added the two
 unverified glyph notes to the listing recipe with their panel IDs.
 Rechecked the address progression across the 21 panels from 0800 to
 2A00. Verified that the September exports match the combined reader.
+
+September 1984 article 0032, 애플 한글 Listing 1. The reader audit now
+recognizes assignments to Hangul variable names. It records one Keep
+span across all seven numbered rows, including the score, average and
+name assignments. Verified that a Hangul name without an assignment
+does not qualify by itself and reran the collection reader audit.

@@ -202,7 +202,7 @@ NUMBERED_BASIC = re.compile(
     r'LOCATE|VTAB|HTAB|CLS|SCREEN|TEXT|NORMAL|INVERSE|COLOR|PLOT|HPLOT|HGR|'
     r'LINE|CIRCLE|PSET|PAINT|DRAW|XDRAW|HLIN|VLIN|PUTSPRITE|PLAY|SOUND|BEEP)\b|'
     r"['?]|(?:GOTO|GOSUB)(?=[0-9])|"
-    r'(?:LET[ \t]+)?[A-Z][A-Z0-9]*[$%#!]?[ \t]*'
+    r'(?:LET[ \t]+)?(?:[A-Z][A-Z0-9]*|[가-힣]+)[$%#!]?[ \t]*'
     r'(?:\([^():\r\n]+\)[ \t]*)?=[ \t]*[^ \t:])',
     re.I,
 )

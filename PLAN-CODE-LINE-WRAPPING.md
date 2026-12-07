@@ -262,3 +262,8 @@ October and November 1984 and September–November 1985 exports contain
 article 0019 uses T to continue the FORMAT for TAN, and November 1985
 article 0041 continues a single FORMAT over two ampersand-marked rows.
 These records concern line boundaries only.
+
+Numbered BASIC assignments can also start with a Hangul variable name.
+In September 1984 article 0032, Listing 1, the numeric assignments and
+the string assignment to 성명$ continue the numbered sequence through
+line 70. Require the same equals sign and value as for ASCII names.
