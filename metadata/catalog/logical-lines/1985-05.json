@@ -419,7 +419,24 @@
         "items": [
           "link-command"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A>\nA>link -help\nusage: link -[a b## c db## dr# d eb* ed* et* h l*^ o* r tb## t",
+            "reason": "The initial drive prompt, command invocation and usage response occupy separate terminal rows."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "usage: link -[a b## c db## dr# d eb* ed* et* h l*^ o* r tb## t\n        u*^ x#] <files>",
+            "reason": "Page 163, region link-command, shows the second row indented under the usage response inside the transcript box. The options form one synopsis, but the scan does not establish whether the linker emitted the newline or the magazine wrapped it."
+          },
+          {
+            "decision": "Keep",
+            "match": "        u*^ x#] <files>\n\nA>",
+            "reason": "A blank row separates the completed synopsis from the returning drive prompt."
+          }
+        ]
       },
       "type-cc": {
         "items": [
