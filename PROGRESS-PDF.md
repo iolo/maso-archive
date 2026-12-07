@@ -5271,3 +5271,9 @@ alphabet listing between explanatory paragraphs. Those quotations
 are separate examples in the discussion. See the
 [May article](archive/pdf/1984-05/restoration/whole-issue/articles/0015/article.json)
 and [July article](archive/pdf/1984-07/restoration/whole-issue/articles/0019/article.json).
+
+September 1991 article 0018, figures 28 and 32. The captions and
+yes/no branches identify flowcharts for CHKBLOCK and SEND. Their RET
+labels are branch outcomes. The stacked words in the diagram nodes do
+not establish assembly listing boundaries. See the
+[article figures](archive/pdf/1991-09/restoration/whole-issue/articles/0018/article.json).

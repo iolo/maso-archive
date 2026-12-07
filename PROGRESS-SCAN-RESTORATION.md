@@ -7726,3 +7726,12 @@ enter the MSX2 sub-ROM. The first example ends in CALL 015FH. The
 second starts with PUSH IX and ends in JP 015CH. Export each sequence
 separately, preserving the Korean operand placeholder in both. See the
 [sub-ROM examples](archive/scans/1987-09/restoration/whole-issue/articles/0003/reading.json).
+
+September 1987 article 0006. Thirteen C excerpts in the structure and
+union lesson now have exports. The successive phone-list definitions
+introduce different layouts. The later definition adds a next pointer.
+The symbol-table examples likewise progress from individual fields to
+a union and then a tagged union. Keep each definition separate at its
+closing declarator. The final output example retains each conditional
+and its indented printf statement. See the
+[restored lesson](archive/scans/1987-09/restoration/whole-issue/articles/0006/reading.json).

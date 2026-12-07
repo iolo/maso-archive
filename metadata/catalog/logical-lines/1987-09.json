@@ -153,6 +153,110 @@
           "list3"
         ],
         "format": "c"
+      },
+      "average-structure": {
+        "block": "b38l",
+        "prose_rows": [
+          1,
+          4
+        ],
+        "format": "c"
+      },
+      "average-array-declaration": {
+        "block": "b38l",
+        "prose_rows": [
+          10,
+          10
+        ],
+        "format": "c"
+      },
+      "average-array-definition": {
+        "block": "b38l",
+        "prose_rows": [
+          16,
+          19
+        ],
+        "format": "c"
+      },
+      "phone-structure": {
+        "block": "b38l",
+        "prose_rows": [
+          25,
+          29
+        ],
+        "format": "c"
+      },
+      "linked-node": {
+        "block": "b42m",
+        "prose_rows": [
+          1,
+          4
+        ],
+        "format": "c"
+      },
+      "linked-phone-structure": {
+        "block": "b42m",
+        "prose_rows": [
+          10,
+          15
+        ],
+        "format": "c"
+      },
+      "symbol-fields": {
+        "block": "b45m",
+        "prose_rows": [
+          5,
+          10
+        ],
+        "format": "c"
+      },
+      "symbol-union": {
+        "block": "b45m",
+        "prose_rows": [
+          14,
+          21
+        ],
+        "format": "c"
+      },
+      "symbol-integer-assignment": {
+        "block": "b45m",
+        "prose_rows": [
+          25,
+          25
+        ],
+        "format": "c"
+      },
+      "tagged-symbol": {
+        "block": "b45m",
+        "prose_rows": [
+          31,
+          39
+        ],
+        "format": "c"
+      },
+      "tagged-integer-assignment": {
+        "block": "b45m",
+        "prose_rows": [
+          43,
+          44
+        ],
+        "format": "c"
+      },
+      "symbol-character-assignment": {
+        "block": "b45m",
+        "prose_rows": [
+          48,
+          48
+        ],
+        "format": "c"
+      },
+      "print-tagged-symbol": {
+        "block": "b45m",
+        "prose_rows": [
+          52,
+          59
+        ],
+        "format": "c"
       }
     },
     "0008": {
@@ -1032,6 +1136,11 @@
     ],
     "0003": [
       "body"
+    ],
+    "0006": [
+      "b38l",
+      "b42m",
+      "b45m"
     ]
   },
   "mixed_prose_regions": {
@@ -1069,6 +1178,17 @@
       "bodym",
       "bodyn",
       "bodyo"
+    ],
+    "0006": [
+      "b38l",
+      "b42m",
+      "b42r",
+      "b43l",
+      "b45m",
+      "b45r",
+      "b46l",
+      "b46m",
+      "b46r"
     ]
   }
 }
