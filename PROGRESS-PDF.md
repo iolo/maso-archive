@@ -8421,3 +8421,10 @@ The filter member m_Title retains its missing semicolon. The other five
 examples preserve method and loop structure, omission markers and
 separate calls. Rebuilt all 322 July paper exports and matched their
 reader entries against the collection projection.
+
+July 1995 article 0050, seven view and dialog methods. Reviewed 105
+boundaries from the restored examples. Retained separate statements,
+branch comments, omission markers, and the explanatory Korean rows in
+the record handlers. The filter constructor places its base initializer
+on its own indented line. Rebuilt and compared all 322 July exports
+with the collection reader projection.

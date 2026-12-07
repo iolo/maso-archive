@@ -1858,7 +1858,14 @@
           "b-view-init"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "void CMdbView::OnInitialUpdate()\n{\n  m_pSet = &GetDocument()->m_mdbSet;\n  m_pSrchSet = &GetDocument()->m_srchSet;\n  m_pFNSet = &GetDocument()->m_fnSet;\n  m_pTitleSet = &GetDocument()->m_titleSet;\n\n  //SearchWord Open\n  if(!m_pSrchSet->Open()) // 검색어 테이블 레코드 세트\n    return;\n  if(!m_pFNSet->Open()) // 파일명 테이블 레코드 세트\n    return;\n  if(!m_pTitleSet->Open()) // 제목 테이블 레코드 세트\n    return;\n  ...\n  ...\n}",
+            "reason": "The four pointer assignments precede a blank separator and three separate Open tests, each followed by its indented return. The two final omission markers are printed separately."
+          }
+        ]
       },
       "b-filter-menu": {
         "blocks": [
@@ -1884,14 +1891,28 @@
           "b-record-add"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "void CRecDlg::OnRecordAdd()\n//추가 버튼을 클릭했을 때 호출\n{\n  if(m_Mode !=0) return;\n  m_Mode = IDC_RECORD_ADD; // 추가 모드로 세팅\n  SetWindowText(\"레코드 추가\");\n  MyDlgReadOnly(FALSE); // 컨트롤에 입력할 수 있다.\n  MyButtonEnableWindow(IDC_RECORD_ADD);\n  //추가 시 버튼 들의 인에이블 처리\n\n  추가하기 위해 모든 컨트롤을 지운다.\n}",
+            "reason": "The opening comment, mode check, assignments and control calls occupy distinct rows. The final Korean instruction follows a blank separator and describes the omitted control-clearing operation."
+          }
+        ]
       },
       "b-record-ok": {
         "blocks": [
           "b-record-ok"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "void CRecDlg::OnOK()\n  // 확인 버튼을 클릭했을 때 호출\n{\n  ...\n  // 수정 모드일 때\n  if(m_Mode == IDC_RECORD_EDIT)\n  {\n    ...\n  }\n  else // 추가 모드일 때\n  {\n    m_pView->m_pSet->AddNew();\n  }\n  MyUpdateData(TRUE); // 컨트롤에서 데이터 멤버로 데이터 이동\n\n  TRY\n  {\n    m_pView->m_pSet->Update();\n  }\n  CATCH(CDBException, e)\n  {\n    AfxMessageBox(e->m_strError);\n    return;\n  }\n  END_CATCH\n  ...\n  보조 테이블 갱신\n}",
+            "reason": "The edit and add branches and the TRY and CATCH blocks each have distinct braces and statements. The final Korean instruction describes the auxiliary table update after the omission marker."
+          }
+        ]
       },
       "b-filename-combo": {
         "blocks": [
@@ -2010,7 +2031,14 @@
           "b-move-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "BOOL CMdbView::OnMove(UINT nIDMoveCommand)\n{\n  ...\n  BOOL bReturn = CRecordView::OnMove(nIDMoveCommand);\n  if(m_pRecDlg->GetSafeHwnd() !=0){\n    //내용보기 대화 상자가 떠있으면.\n    m_pRecDlg->MyUpdateData(FALSE);\n    //내용보기 대화 상자의 멤버 변수에서 컨트롤로 데이터 이동\n  }\n  화면이 단일 화면이고 AVI, WAV일 때 레코드 이동하면 중지시키는 처리\n  ...\n}",
+            "reason": "The indented view-update call and its two surrounding comments are inside the conditional. The Korean instruction following the closing brace describes the omitted playback handling."
+          }
+        ]
       },
       "b-record-constructor": {
         "blocks": [
@@ -2031,14 +2059,28 @@
           "b-auxiliary-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "void CRecDlg::MyAddTableControl()\n{\n  //m_pFNSet // FILENAME 테이블 관리\n  CString strFileName = \"FileName = '\" + m_FileName + \"'\";\n  m_pView->m_pFNSet->Close();\n  m_pView->m_pFNSet->m_strFilter =strFileName;\n  m_pView->m_pFNSet->Open();\n  if(m_pView->m_pFNSet->IsEOF())\n  {\n    m_pView->m_pFNSet->AddNew();\n    m_pView->m_pFNSet->m_FileName =m_FileName;\n    m_pView->m_pFNSet->m_TCount = 1;\n    m_pView->m_pFNSet->Update();\n  }else{\n    m_pView->m_pFNSet->Edit();\n    m_pView->m_pFNSet->m_TCount++;\n    m_pView->m_pFNSet->Update();\n  }\n  m_pView->m_pFNSet->Close();\n  m_pView->m_pFNSet->m_strFilter =\"\";\n  m_pView->m_pFNSet->Open();\n}",
+            "reason": "After the filter setup the two branches add or edit the filename record. Their assignments, Update calls and the final Close, filter reset and Open are separate statements."
+          }
+        ]
       },
       "b-filter-constructor": {
         "blocks": [
           "b-filter-constructor"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "// 뷰 클래스와 통신하기 위한 생성자\nCFilterDlg::CFilterDlg(CMdbView* pView)\n  : CDialog(CFilterDlg::IDD, GetParent())\n{\n  m_pView = pView;\n}",
+            "reason": "The opening comment precedes the constructor signature. The indented colon starts the base initializer, followed by the braced body and its pointer assignment."
+          }
+        ]
       },
       "b-filter-create-code": {
         "blocks": [
@@ -2052,7 +2094,14 @@
           "b-sort-processing-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "void CSortDlg::OnOK()\n{\n// TODO: Add extra validation here\n\n  if(m_FileName)          //파일명으로 정렬할 때\n    m_strSort = \"FileName\";\n    else if(m_SearchWord) //검색어로 정렬할 때\n      m_strSort = \"SearchWord\";\n    else if(m_Title)      //제목으로 정렬할 때\n      m_strSort = \"Title\";\n    else                 //정렬하지 않을 때\n      m_strSort = \"\";\n\n  CDialog::OnOK();\n}",
+            "reason": "Each sorting condition ends with a comment, followed by its separate assignment. Blank rows separate the conditional sequence from the final base-class call."
+          }
+        ]
       },
       "b-avi-signature": {
         "blocks": [
