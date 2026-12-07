@@ -15919,13 +15919,17 @@
       }
     },
     "0034": {
-      "pyramid-through-2890": {
+      "pyramid-through-3610": {
         "anchor": "opening-variables",
         "format": "bas",
         "joins": [
           {
             "match": "2590 PLAY \"O3C5RCRERERGRGRCRCR-B\nR-BR-BR-BCRO5\"",
             "replacement": "2590 PLAY \"O3C5RCRERERGRGRCRCR-BR-BR-BR-BCRO5\""
+          },
+          {
+            "match": "3260 DATA 0,0,2,A,2A,A,2,0,22,72\n,22,0",
+            "replacement": "3260 DATA 0,0,2,A,2A,A,2,0,22,72,22,0"
           }
         ],
         "panels": [
@@ -17318,6 +17322,583 @@
             ],
             "heading": [
               "R-BR-BR-BCRO5\""
+            ]
+          },
+          {
+            "region": "py230-code-left",
+            "segment": "ending",
+            "sha256": "875c768d78e2fc8702936b2e29433730d40d3f88bc288aebd6ecd8a7bd36bc59",
+            "lines": [
+              "2900 NEXT",
+              {
+                "rows": [
+                  "2910 CLS:PLAY \"R9RRR\":PLAY 150:P",
+                  "LAY\"O5:O4\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "2920 SCREEN 2,2,0:CLS:PRINT \"▶ ▶",
+                  "▶ ▶ ▶ ▶ ▶ ▶ ▶ ▶ ▶ ▶ ▶ ▶ ▶ \": PR",
+                  "INT SPC(29);\"▼\":PRINT \"▲  !!",
+                  "축하합니다      !!  \":PRINT SPC",
+                  "(29);\"▼\":PRINT \"▲ ◀ ◀ ◀ ◀ ◀ ◀ ◀",
+                  "◀ ◀ ◀ ◀ ◀ ◀ ◀ \""
+                ],
+                "separators": [
+                  " ",
+                  "",
+                  " ",
+                  "",
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "2930 SCREEN 2,3,0:CLS:PRINT \" ▶",
+                  "▶ ▶ ▶ ▶ ▶ ▶ ▶ ▶ ▶ ▶ ▶ ▶ ▶ ▶\": PR",
+                  "INT \"▲\";SPC(29):PRINT \"                   ",
+                  "                   ▼\":PRINT \"▲\"",
+                  ";SPC(29):PRINT \" ◀ ◀ ◀ ◀ ◀ ◀ ◀ ◀",
+                  "◀ ◀ ◀ ◀ ◀ ◀ ▼\""
+                ],
+                "separators": [
+                  "",
+                  "",
+                  " ",
+                  "",
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "3000 PLAY \"C5E4C0RC3-G-A-GC5E4C0",
+                  "RC3-G-A-G:C5E4C0RC3-G-A-GC5E4C0R",
+                  "C3-G-A-G\""
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3010 PLAY \"D5F4D0RD3-G-A-GD5F4D0",
+                  "RD3-G-A-G:D5F4D0RD3-G-A-GD5F4D0R",
+                  "D3-G-A-G\""
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3020 PLAY \"C5E4C0RC3-G-A-GC5E4C0",
+                  "RC3-G-A-G:C5E4C0RC3-G-A-GC5E4C0R",
+                  "C3-G-A-G\""
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3030 PLAY \"D5F4D0RD3-G-A-G2R0-G1",
+                  "R-GR-A3-BC5R5:D5F4D0RD3-G-A-G2R0",
+                  "-G3-F-E-DC5R5\""
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              "3040 TT=200:PT=1:PA=PA+1",
+              {
+                "rows": [
+                  "3050 PRINT \" ▶ 계속할까요 (Y/N)?\"",
+                  ":"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3060 A$=INKEY$(1):IFA$=\"Y\"THEN S",
+                  "CREEN 1,1,0:GOTO 360ELSEIFA$=\"N\"",
+                  "THENSCREEN0,0,0:CLEAR:END"
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              "3070 GOTO 3060",
+              "3080 ' #### STOP ##############",
+              "3090 FOR ST=0 TO 1000:NEXT",
+              {
+                "rows": [
+                  "3100 IF INP(&H8000)=239 THEN BEE",
+                  "P:RETURN ELSE GOTO 3100"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "3110 ' #### DEFCHR$ ###########",
+              "3120 RESTORE 3140",
+              {
+                "rows": [
+                  "3130 FOR I=128 TO 180:PT$=\"\":FOR",
+                  "J=1 TO 12:READ RP$:PT$=PT$+CHR$",
+                  "(VAL(\"&H\"+RP$)):NEXT:DEFCHR$(I)=",
+                  "PT$:NEXT:RETURN"
+                ],
+                "separators": [
+                  " ",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3140 DATA 0,0,1,5,15,55,55,15,5,",
+                  "1,0,0"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3150 DATA 0,0,80,A0,A8,AA,AA,A8,",
+                  "A0,80,0,0"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3160 DATA 0,0,0,18,0,3C,0,7E,0,F",
+                  "F,0,0"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3170 DATA 0,0,FF,0,7E,0,3C,0,18,",
+                  "0,0,0"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3180 DATA 0,0,3,C,30,C0,C0,30,C,",
+                  "3,0,0"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3190 DATA FB,FB,FB,0,DF,DF,DF,0,",
+                  "EF,EF,EF,0"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3200 DATA 38,54,BA,C6,EE,EE,D6,F",
+                  "E,FE,7C,3F,00"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3210 DATA F0,F8,F4,F2,F1,F0,F0,F",
+                  "1,F2,F4,F8,F0"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3220 DATA 38,38,38,10,7C,7C,7C,3",
+                  "8,28,28,28,0"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3230 DATA 38,38,38,10,7C,5C,7C,3",
+                  "8,28,28,28,0"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3240 DATA 38,38,38,10,7C,5C,74,3",
+                  "8,28,28,28,0"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3250 DATA 18,66,99,66,18,18,18,1",
+                  "8,18,38,18,38"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "3260 DATA 0,0,2,A,2A,A,2,0,22,72"
+            ]
+          },
+          {
+            "region": "py230-code-right",
+            "segment": "ending",
+            "sha256": "3ec9cebbc6e06e72c6a25f9ab4b73d4779f4d5904856fafd5efdc9b813f0ae3c",
+            "lines": [
+              {
+                "rows": [
+                  "3270 DATA 0,0,2,A,2A,A,2,0,2,72,",
+                  "2,0"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3280 DATA 0,10,38,10,54,FE,54,10",
+                  ",38,10,0,0"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3290 DATA 0,3C,12,9,5,2B,55,FF,A",
+                  "5,DB,A5,FF"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3300 DATA FF,11,11,22,22,FF,0,7E",
+                  ",40,7E,40,7E"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3310 DATA 0,0,81,81,42,42,24,24,",
+                  "18,18,0,0"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3320 DATA 0,0,C0,30,C,3,3,C,30,C",
+                  "0,0,0"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3330 DATA 0,0,18,18,24,24,42,42,",
+                  "81,81,0,0"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3340 DATA 4,22,22,26,52,8A,8A,0,",
+                  "40,40,40,7E"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3350 DATA 2,9,F5,85,F7,85,F1,0,7",
+                  "E,2,2,2"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3360 DATA 4,FA,22,26,52,8A,8A,0,",
+                  "7E,42,42,7E"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3370 DATA 0,10,10,28,44,82,0,FE,",
+                  "10,10,10,0"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3380 DATA 4,22,FA,22,52,8A,8A,AA",
+                  ",22,FE,2,0"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3390 DATA 0,FE,2,2,2,2,2,12,12,1",
+                  "0,FF,0"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3400 DATA 4,22,22,52,8A,8A,8B,0,",
+                  "40,40,40,7E"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3410 DATA 0,0,10,10,28,44,82,92,",
+                  "10,10,FE,0"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3420 DATA 10,FE,28,44,82,0,FF,0,",
+                  "7C,82,82,7C"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3430 DATA 2,9,5,F5,1D,15,1D,25,4",
+                  "5,85,5,1"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3440 DATA 10,10,28,44,92,10,FE,0",
+                  ",7C,4,4,4"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3450 DATA 4,22,FA,72,8B,72,0,7E,",
+                  "2,7E,40,7E"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3460 DATA 4,2,FA,2A,2A,2A,2A,53,",
+                  "A2,2,2,2"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3470 DATA 0,3C,42,42,42,3C,0,8,4",
+                  "4,24,24,FF"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3480 DATA 4,2,FA,82,82,82,82,88,",
+                  "82,FA,2,2"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3490 DATA 4,2,22,22,52,8A,8A,8A,",
+                  "8A,8A,2,2"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3500 DATA 7E,40,7E,40,7E,0,FF,0,",
+                  "7E,2,2,2"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3510 DATA 2,91,4F,79,4F,79,1,7F,",
+                  "1,7F,40,7F"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3520 DATA 10,FE,28,44,82,0,FE,10",
+                  ",FE,2,2,2"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3530 DATA 24,FA,2,72,8A,8A,8A,8B",
+                  ",72,2,2,2"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3540 DATA 24,FA,2,72,8A,8B,72,0,",
+                  "82,FE,82,FE"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3550 DATA 4,2,82,82,82,82,82,86,",
+                  "9A,E2,2,2"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3560 DATA 4,2,FA,52,52,53,FA,0,4",
+                  "0,40,40,7E"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3570 DATA 2,9,F5,15,25,6D,95,95,",
+                  "95,95,5,1"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3580 DATA 4,2,FA,22,22,22,53,8A,",
+                  "0,FE,2,2"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3590 DATA 4,22,2,FA,22,22,22,52,",
+                  "8B,8A,8A,2"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3600 DATA 0,18,24,42,81,0,FF,0,7",
+                  "E,81,81,7E"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3610 DATA 2,71,8B,89,8B,71,0,41,",
+                  "41,7F,41,7F"
+                ],
+                "separators": [
+                  ""
+                ]
+              }
+            ],
+            "heading": [
+              ",22,0"
             ]
           }
         ]
