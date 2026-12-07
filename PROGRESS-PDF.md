@@ -7866,3 +7866,10 @@ with their counterparts in listing 5. Each pair has the same row count
 after a label differs. Verified the 516 numbered rows of listing 5 and
 recorded Keep for the two separate commands in each page 268 build
 example. All 185 March exports matched the previous reader byte for byte.
+
+March 1993 article 0019, font editor. Reviewed the point structure, two
+flowchart assignments and seven numbered C listings. The exporter checked
+375 numbered rows. The printed ordinals confirm intentional breaks in
+coordinate tests and drawing calls, including listing 3's one coordinate
+pair per row in curvetol. All 185 March reader exports matched the
+preceding build byte for byte.

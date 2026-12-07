@@ -1694,21 +1694,42 @@
           "a-p278-font-struct"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "struct dott {\n    int x1; int y1; /* 시작점 저장 */\n    int x2; int y2; /* 제어점 저장 */\n    int x3; int y3; /* 제어점 저장 */\n    int x4; int y4; /* 끝점 저장 */};\nstruct dott jeom[100], start_p[100];",
+            "reason": "The structure groups x and y on one row for each of four points, then declares the two arrays separately."
+          }
+        ]
       },
       "a-p280-flow-jeom": {
         "blocks": [
           "a-p280-flow-jeom"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "jeom[count].x1=x;\njeom[count].y1=y;",
+            "reason": "The diagram stores x and y in separate jeom assignments."
+          }
+        ]
       },
       "a-p280-flow-start-p": {
         "blocks": [
           "a-p280-flow-start-p"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "start_p[start_count].x1=x;\nstart_p[start_count].y1=y;",
+            "reason": "The diagram stores x and y in separate start_p assignments."
+          }
+        ]
       },
       "listing1": {
         "blocks": [
@@ -1721,7 +1742,14 @@
           "prefix": "^(?P<ordinal>\\d+)(?:: ?| |$)",
           "first": 1,
           "rows": 69
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "39:                     if((x>=start_p[i].x1-9)&&(x<=start_p[i].x1+9)\n40:                     &&(y>=start_p[i].y1-9)&&(y<=start_p[i].y1+9))",
+            "reason": "Consecutive printed source numbers and aligned continuation rows delimit the coordinate arguments or tests in this expression."
+          }
+        ]
       },
       "listing2": {
         "blocks": [
@@ -1734,7 +1762,14 @@
           "prefix": "^(?P<ordinal>\\d+)(?:: ?| |$)",
           "first": 1,
           "rows": 80
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "18:                     if((x>=start_p[i].x1-9)&&\n19:                        (x<=start_p[i].x1+9)&&\n20:                        (y>=start_p[i].y1-9)&&\n21:                        (y<=start_p[i].y1+9))",
+            "reason": "Consecutive printed source numbers and aligned continuation rows delimit the coordinate arguments or tests in this expression."
+          }
+        ]
       },
       "listing3": {
         "blocks": [
@@ -1747,7 +1782,14 @@
           "prefix": "^(?P<ordinal>\\d+)(?:: ?| |$)",
           "first": 1,
           "rows": 69
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "39:                 curvetol(jeom[i-1].x1,jeom[i-1].y1,\n40:                          jeom[i-1].x2,jeom[i-1].y2,\n41:                          jeom[i-1].x3,jeom[i-1].y3,\n42:                          jeom[i-1].x4,jeom[i-1].y4,\n43:                          3,1,11);",
+            "reason": "Consecutive printed source numbers and aligned continuation rows delimit the coordinate arguments or tests in this expression."
+          }
+        ]
       },
       "listing4": {
         "blocks": [
@@ -1760,7 +1802,14 @@
           "prefix": "^(?P<ordinal>\\d+)(?:: ?| |$)",
           "first": 1,
           "rows": 37
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "06:        if((link_x==jeom[j].x1)&&(link_y==jeom[j].y1)\n07:                               &&(jeom[j-1].x2==0))",
+            "reason": "Consecutive printed source numbers and aligned continuation rows delimit the coordinate arguments or tests in this expression."
+          }
+        ]
       },
       "listing5": {
         "blocks": [
@@ -1772,7 +1821,14 @@
           "prefix": "^(?P<ordinal>\\d+)(?:: ?| |$)",
           "first": 1,
           "rows": 40
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "09:    line(jeom[i].x1,jeom[i].y1,\n10:        jeom[i+1].x1,jeom[i+1].y1);",
+            "reason": "Consecutive printed source numbers and aligned continuation rows delimit the coordinate arguments or tests in this expression."
+          }
+        ]
       },
       "listing6": {
         "blocks": [
@@ -1786,7 +1842,14 @@
           "prefix": "^(?P<ordinal>\\d+)(?:: ?| |$)",
           "first": 1,
           "rows": 59
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "15:    curvetol(jeom[i].x1,jeom[i].y1,jeom[i].x2,jeom[i].y2,\n16:             jeom[i].x3,jeom[i].y3,jeom[i].x4,jeom[i].y4,\n17:             3,1,11);",
+            "reason": "Consecutive printed source numbers and aligned continuation rows delimit the coordinate arguments or tests in this expression."
+          }
+        ]
       },
       "listing7": {
         "blocks": [
@@ -1798,7 +1861,14 @@
           "prefix": "^(?P<ordinal>\\d+)(?:: ?| |$)",
           "first": 1,
           "rows": 21
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "04: if((i==count)&&(jeom[i-1].x1!=999)\n05:              &&(jeom[i-1].x2!=0)&&(pro!=1))",
+            "reason": "Consecutive printed source numbers and aligned continuation rows delimit the coordinate arguments or tests in this expression."
+          }
+        ]
       }
     },
     "0021": {
