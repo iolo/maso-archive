@@ -1172,14 +1172,28 @@
           "a-template-code1"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "  try{ /*...*/ }\n  catch(X<int>::X_exception){ /*...*/ }\n  catch(X<string>::X_exception){ /*...*/ }",
+            "reason": "Each template specialization has a separate catch clause after the try block."
+          }
+        ]
       },
       "a-template-code2": {
         "blocks": [
           "a-template-code2"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "  try{ /*...*/ }\n  catch(X_exception){ /*...*/ }",
+            "reason": "The shared exception type has one catch clause on the row following the try block."
+          }
+        ]
       },
       "a-range-report-code": {
         "blocks": [
@@ -1230,7 +1244,14 @@
           "a-network-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "class network_file_error\n  : public network_error, public file_error{};",
+            "reason": "The class name occupies a short row and the indented colon introduces both base classes together."
+          }
+        ]
       },
       "a-derived-code": {
         "blocks": [
@@ -1286,14 +1307,28 @@
           "b-close-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "catch(... ){\n  // file close;\n  throw;\n}",
+            "reason": "The cleanup comment has its own line delimiter. The bare throw on the following row rethrows the exception."
+          }
+        ]
       },
       "b-fileptr-code": {
         "blocks": [
           "b-fileptr-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "  fileptr( const char* n, const char* a )\n  { p = fopen( n, a ); }\n  fileptr( FILE* pp ){ p = pp; }",
+            "reason": "The first constructor places its braced body on the next row. The following overload begins a new declaration."
+          }
+        ]
       },
       "b-clear-code": {
         "blocks": [
@@ -1328,7 +1363,14 @@
           "b-defaults-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "set_unexpected( terminate );\nset_terminate( abort );",
+            "reason": "Each handler registration is a separate semicolon-terminated call."
+          }
+        ]
       },
       "b-own-code": {
         "blocks": [
@@ -1356,7 +1398,14 @@
           "b-retry-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "  i = 9; // 새로운 값을 설정한다.\n  f( i ); // 새로 설정한 매개 변수로 함수 f의 수행을 시도한다.",
+            "reason": "The assignment and the retry call each carry a separate trailing comment."
+          }
+        ]
       }
     },
     "0041": {

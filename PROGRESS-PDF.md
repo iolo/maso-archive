@@ -7948,3 +7948,9 @@ to setlinestyle in thick(). The left column of archived page 354 ends
 the long row at the function name. Its three arguments and the closing
 bracket of the short inline method occupy the continuation row. Checked
 the full March reader export with just this join applied.
+
+March 1995 article 0040, C++ exception handling. Reviewed all 30 reader
+examples. Kept the existing two joins in the range diagnostic and
+recorded seven Keep decisions, including the indented base-class list,
+constructor body, paired template examples and cleanup before rethrow.
+The full March reader export matched the preceding build byte for byte.
