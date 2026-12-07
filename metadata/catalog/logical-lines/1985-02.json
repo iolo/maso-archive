@@ -859,7 +859,8 @@
           "list2-output"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The INPUT at line 30 and PRINT C at line 80 account for the alternating channel prompts and result rows. The loop returns to a final A: prompt."
       },
       "list3-basic": {
         "blocks": [
@@ -874,7 +875,8 @@
           "list3-output"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Line 150 prints three values per iteration. Each of the 23 output rows contains exactly three fields, including repeated readings."
       }
     },
     "0049": {
@@ -1056,14 +1058,16 @@
           "qa-table"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The heading identifies ten array positions and two bounds. Each following row shows a new partition state, ending with the sorted array."
       },
       "cpm-format": {
         "blocks": [
           "cpm-format"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The field names, decimal offsets and hexadecimal positions form three aligned table rows."
       }
     },
     "0041": {

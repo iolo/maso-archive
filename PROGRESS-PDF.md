@@ -9868,3 +9868,10 @@ page crop shows three excerpts from the consecutive-number stream.
 The jumps after 109 and after the partial 156 establish Keep at both
 boundaries. Preserved the partial numerals as printed. The February
 reader export matched its preceding build.
+
+February 1985 articles 0017 and 0048. Recorded Keep for two tables and
+both converter output examples. The BASIC loop in listing 2 alternates
+channel input with one printed reading. Listing 3 prints three values
+per iteration, accounting for every repeated three-field row. Checked
+article 0032's two Occam listings against their existing full-listing
+Keep records. The February export matched the preceding reader.
