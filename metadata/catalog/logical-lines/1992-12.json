@@ -2309,8 +2309,45 @@
             "decision": "Keep",
             "match": "        for (i=0; i<7&&(strncmp(resource[i],cline[1], \\\n            strlen(cline[1]))!=0); i++);",
             "reason": "The trailing backslash explicitly continues the source line. The next row completes strncmp inside the for condition."
+          },
+          {
+            "decision": "Join",
+            "match": "        fprintf(stderr, \"%s : Too many arguments\\n\",\ncline[0]);",
+            "replacement": "        fprintf(stderr, \"%s : Too many arguments\\n\", cline[0]);",
+            "reason": "The archived row index assigns this unnumbered continuation to printed label 0298. The continuation completes the expression on that row."
+          },
+          {
+            "decision": "Join",
+            "match": "        fprintf(stderr, \"%s: Too many arguments\\n\",\ncline[0]);",
+            "replacement": "        fprintf(stderr, \"%s: Too many arguments\\n\", cline[0]);",
+            "reason": "The archived row index assigns this unnumbered continuation to printed label 0335. The continuation completes the expression on that row."
+          },
+          {
+            "decision": "Join",
+            "match": "    for (i=0; strstr(com[i-1], \"end\")==NULL && i<LINE; i++)\n{",
+            "replacement": "    for (i=0; strstr(com[i-1], \"end\")==NULL && i<LINE; i++) {",
+            "reason": "The archived row index assigns this unnumbered continuation to printed label 0374. Page 300 places the opening brace in the number gutter after the loop header reaches the edge of the panel."
+          },
+          {
+            "decision": "Join",
+            "match": "    while (*t!='!'&& *t!='>'&& *t!='<'&& *t!='=' &&\n*t!=NULL)",
+            "replacement": "    while (*t!='!'&& *t!='>'&& *t!='<'&& *t!='=' && *t!=NULL)",
+            "reason": "The archived row index assigns this unnumbered continuation to printed label 0515. The continuation completes the expression on that row."
+          },
+          {
+            "decision": "Join",
+            "match": "            fprintf(stderr, \"%s: Invalid argument\\n\",\ncline[1]);",
+            "replacement": "            fprintf(stderr, \"%s: Invalid argument\\n\", cline[1]);",
+            "reason": "The archived row index assigns this unnumbered continuation to printed label 0871. The continuation completes the expression on that row."
+          },
+          {
+            "decision": "Join",
+            "match": "            printf(\"%02d:%02d:%02d\\n\", ti1.quot, ti2.quot,\nti2.rem);",
+            "replacement": "            printf(\"%02d:%02d:%02d\\n\", ti1.quot, ti2.quot, ti2.rem);",
+            "reason": "The archived row index assigns this unnumbered continuation to printed label 1025. The continuation completes the expression on that row."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 844 breaks between consecutive printed labels 0221–1065. Seven unnumbered continuations join their preceding rows in the surviving six-page fragment."
       }
     },
     "0024": {

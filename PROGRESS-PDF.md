@@ -8907,3 +8907,15 @@ labels across 28 regions against all 822 exported rows, allowing for
 layout whitespace. Labels 631 and 632 share the existing Join in the
 col_6 local declaration. Keep the other 821 boundaries. All 237
 December reader entries matched after regeneration.
+
+December 1992 catalog export boundary review finished for all 237
+entries. In article 0023 the surviving shell fragment spans PDF pages
+300–305 and printed labels 0221–1065. Joined six further unnumbered
+continuations, including the opening brace carried into the gutter
+under 0374. All 845 reconstructed rows exactly matched the grouped
+archived transcription. The original opening remains unavailable.
+
+A clean December build matched every catalog download and reader entry.
+Verified coverage of all surviving newlines using exact text matches or
+whole-listing reviews. Only shell-fragment.c changed in the collection
+reader and the inventory audit ran across 7,742 exports.
