@@ -3682,6 +3682,16 @@
             "decision": "Keep",
             "match": "END_RESOPONSE_TABLE;\n\nLRESULT TDatabaseWindow::EvFindMsg(WPARAM, LPARAM lParam)",
             "reason": "A blank row separates the response table terminator from the handler definition."
+          },
+          {
+            "decision": "Keep",
+            "match": "DEFINE_RESPONSE_TABLE1(TDatabaseWindow, TFrameWindow)\n  ...\nEV_TEGISTERED(FINDMSGSTRING, EvFindMsg)\n  ...\nEND_RESOPONSE_TABLE;",
+            "reason": "The response-table entries and omission rows precede the separate event method. Its dialog and flag tests contain complete calls and assignments before the return."
+          },
+          {
+            "decision": "Keep",
+            "match": "LRESULT TDatabaseWindow::EvFindMsg(WPARAM, LPARAM lParam)\n[\n  if (SearchDialog)\n  [\n    SearhcDailog->UpdataData(lParam);\n    if(SearchData.Flags & FR_DIALOGTERM)\n    [\n      SeaaarchDialog = 0;\n    ] else DoSearch();\n  ]\n  return 0;\n]",
+            "reason": "The response-table entries and omission rows precede the separate event method. Its dialog and flag tests contain complete calls and assignments before the return."
           }
         ]
       },
@@ -3696,6 +3706,16 @@
             "decision": "Keep",
             "match": "  SearchDialog->UpdataData();\n  SearchData.Flags¦=FR_FINDNEXT;\n  DoSeaarch();",
             "reason": "Updating the dialog data, setting the find-next flag and invoking the search are separate statements."
+          },
+          {
+            "decision": "Keep",
+            "match": "void TDatabaseWindow::CmEditFindNext()\n[\n  SearchDialog->UpdataData();",
+            "reason": "The command handler updates the dialog data, sets the find-next flag and calls the search routine in order."
+          },
+          {
+            "decision": "Keep",
+            "match": "  DoSeaarch();\n]",
+            "reason": "The command handler updates the dialog data, sets the find-next flag and calls the search routine in order."
           }
         ]
       },
@@ -3710,6 +3730,11 @@
             "decision": "Keep",
             "match": "TInputDialog(this, \"Patient name\",\n             \"Enter the Patient’ name : \", patientName,\n             sizeof(paaatientName)).Execute();",
             "reason": "The prompt and buffer size are indented to align with the constructor arguments. Execute follows the closing parenthesis."
+          },
+          {
+            "decision": "Keep",
+            "match": "char patientName[33] = \"\";\nTInputDialog(this, \"Patient name\",",
+            "reason": "The buffer declaration ends before the input dialog constructor starts."
           }
         ]
       },
@@ -3724,6 +3749,11 @@
             "decision": "Keep",
             "match": "clip.EmptyClipboard();\nclip.SetClipboardData(CF_TEXT, hGlobbalMem);\nclip.CloseClipboard();",
             "reason": "The text and bitmap examples both empty the clipboard, set its data and close it on separate rows."
+          },
+          {
+            "decision": "Keep",
+            "match": "TClipboard clip;\nclip = OpenClipboard();\nclip.OpenClipboard();\nclip.EmptyClipboard();",
+            "reason": "The clipboard declaration and open calls precede the separate empty, text transfer and close operations."
           }
         ]
       },
@@ -3745,6 +3775,11 @@
             "decision": "Keep",
             "match": "GlobalUnlock(hClipMemory);\nGlobalUnlock(hMyMemory);",
             "reason": "Each unlock corresponds to a separately locked handle."
+          },
+          {
+            "decision": "Keep",
+            "match": "hMyMemory = GlobalAlloc(GHND, GlobalSize(hClipMemory));\nlpClipMemory = GlobalLock(hClipMemory);\nlpMyMemory = GlobalLock(hMyMemory);\nwhile(lpMyMemory ++ = *lpClipMemory++);\nGlobalUnlock(hClipMemory);",
+            "reason": "Allocation precedes the two locks. The copy loop ends before the two separate unlocks."
           }
         ]
       },
@@ -3759,6 +3794,11 @@
             "decision": "Keep",
             "match": "clip.EmptyClipboard();\nclip.SetClipboardData(CF_BITMAP, hBitmap);\nclip.CloseClipboard();",
             "reason": "The bitmap example repeats the three-statement sequence in the text example with a different clipboard format."
+          },
+          {
+            "decision": "Keep",
+            "match": "clip = OpenClipboard();\nclip.OpenClipboard();\nclip.EmptyClipboard();",
+            "reason": "The open operations precede emptying the clipboard, transferring the bitmap and closing the clipboard."
           }
         ]
       },

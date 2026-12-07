@@ -8603,3 +8603,9 @@ reviews. The list-selection comparison before LB_ERR remains Uncertain.
 The database skipper retains its explicit semicolon continuations as
 well as separate movement and counter-update statements. All 322 July
 reader entries matched after regeneration.
+
+July 1995 article 0055, six partially reviewed editor excerpts. Recorded
+the 28 remaining Keep boundaries. The input buffer declaration precedes
+the dialog constructor. The clipboard handlers open, empty, transfer
+and close in separate statements, and the memory-copy loop ends before
+the two unlocks. Rebuilt and compared all 322 July reader entries.
