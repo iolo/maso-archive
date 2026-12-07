@@ -63,3 +63,18 @@ python3 -m tools.scan_cleanup --verify archive/scans/1987-01
 ```
 
 See [progress](../PROGRESS-SCANS.md) and the [plan](../PLAN-SCANS.md).
+
+### January 1987 logical-line pass
+
+The first 15 articles yield 114 downloads. The Pascal source for
+붓한자루 combines 48 consecutive transcription panels. Removing only
+the numbered review gutter from the 48 hash-verified panel files
+reproduced every one of its 2,617 exported rows, including empty lines.
+The transcription record documents the cropped help strings and faint
+readings. DirectoryDemo combines the opening declarations, four
+procedures or functions and the main program from six printed listings.
+The three BASIC graphing variants in article 0033 remain separate.
+
+All 114 generated files matched their reader entries byte for byte.
+Articles 0013, 0018, 0032, 0039 and 0046 and the January browser
+clipboard check remain.
