@@ -10202,3 +10202,10 @@ after the predicate list is printed alone above c human. The adjacent
 annotation describes predicate selection, and the later ed> c mortal
 demonstrates the same command. Joined the prompt and command with one
 space. Verified that this was the only October reader change.
+
+October 1985 pages 99 and 237. The disk-change instruction is indented
+across two rows within a wider column. Recorded its internal break as
+Uncertain. The sound data occupy a single box aligned in two rows of
+seven values beside the address. Kept those rows and the discrepancy
+with the prose count of sixteen. The October reader export matched its
+preceding build byte for byte.

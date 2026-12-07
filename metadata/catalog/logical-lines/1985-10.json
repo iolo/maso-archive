@@ -175,7 +175,15 @@
           "drive-example"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "  Insert diskett for drive B:\n    and strike a key when ready",
+            "reason": "On page 99 the second part of the prompt starts farther to the right, with room remaining in the column. Both rows form one instruction. The printed layout does not establish whether the original program emitted a newline here."
+          }
+        ],
+        "boundary_review": "Keep the COPY command, copy count and returning drive prompt on distinct rows. Preserve the uncertain break within the disk-change instruction."
       },
       "annotated-assembly": {
         "blocks": [
@@ -257,7 +265,8 @@
           "write-data237"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the two rows of seven values. Page 237 places the address outside one box and aligns the values in seven columns within it. The prose describes sixteen register values, but the box shows fourteen. Preserve the displayed grid."
       },
       "write-example": {
         "blocks": [
