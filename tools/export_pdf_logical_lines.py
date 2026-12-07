@@ -5,7 +5,7 @@ import json
 import re
 from pathlib import Path
 
-from tools.export_april_1984_logical_lines import logical_text
+from tools.export_april_1984_logical_lines import build as export_april, logical_text
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -863,6 +863,9 @@ if __name__ == '__main__':
     args = parser.parse_args()
     reader = {} if args.reader else None
     for volume in args.volumes:
+        if volume == '1984-04':
+            print(f'April 1984: {len(export_april(reader=reader))} listing exports')
+            continue
         plan = read(ROOT / f'metadata/catalog/logical-lines/{volume}.json')
         print(export(plan, ROOT / 'work/logical-lines' / volume, reader))
     if args.reader:

@@ -1,4 +1,7 @@
 """Inventory paper-source listing coverage from article maps and PDF group indexes."""
+import argparse
+import hashlib
+import re
 from collections import Counter
 from pathlib import Path
 from tempfile import NamedTemporaryFile
@@ -47,13 +50,66 @@ def inventory():
                            code_regions=code_regions, pdf_groups=groups, source_listing_panels=panels, code_blocks_without_direct_group_link=outside)
 
 
+def reader_inventory(data, projection):
+    entries = read(projection)
+    seen_articles = set()
+    statement = re.compile(r'^\s*\d{1,5}\s+(?:PRINT|FOR|REM|IF|NEXT|INPUT|GOTO|DATA|POKE|DIM|HOME|GOSUB|END)\b', re.I)
+    for path in sorted((data / 'articles').glob('scan-*.json')):
+        article_id = path.stem
+        doc = read(path)
+        summary = doc['article']
+        volume = summary['issue_id'].removeprefix('maso-')
+        jpeg = summary.get('scanSourceKind') == 'jpeg-set'
+        output = volume + '-scans' if article_id.startswith('scan-jpeg-') else volume
+        key = article_id.rsplit('-', 1)[1]
+        listings = entries.get(article_id, [])
+        blocks = {b['scanBlockId']: b for b in doc['blocks'] if b.get('scanBlockId')}
+        anchors = set(blocks) | {'figure:' + r for f in doc['scan']['figures'] for r in f['region_ids']}
+        used = {i for listing in listings for i in listing['blocks']}
+        missing = [i for i, b in blocks.items() if b.get('preformatted') and i not in used]
+        if missing:
+            raise ValueError(f'{article_id}: uncovered preformatted blocks {missing}')
+        files = set()
+        source = dict(volume=volume, medium='scans' if jpeg else 'pdf', article=article_id,
+                      package=doc['scan']['packagePath'])
+        for listing in listings:
+            filename = listing['file']
+            if filename in files or listing['blocks'][0] not in anchors:
+                raise ValueError(f'{article_id}/{filename}: duplicate file or missing reader anchor')
+            files.add(filename)
+            target = ROOT / 'work/logical-lines' / output / key / filename
+            content = target.read_bytes()
+            if content != listing['text'].encode():
+                raise ValueError(f'{target}: export differs from reader')
+            yield dict(**source, kind='export', blocks=listing['blocks'], path=str(target.relative_to(ROOT)),
+                       format=target.suffix[1:], sha256=hashlib.sha256(content).hexdigest())
+        for i, b in blocks.items():
+            if i in used or b['type'] != 'paragraph':
+                continue
+            rows = '\n'.join(''.join(r.get('text', '') for r in p['runs']) for p in b['paragraphs']).splitlines()
+            if any(statement.match(left) and statement.match(right) for left, right in zip(rows, rows[1:])):
+                yield dict(**source, kind='prose-candidate', block=i)
+        seen_articles.add(article_id)
+    if set(entries) - seen_articles:
+        raise ValueError(f'Missing reader articles: {sorted(set(entries) - seen_articles)}')
+
+
 if __name__ == '__main__':
-    output = ROOT / 'work/logical-lines/collection-inventory.jsonl'
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--reader-audit', action='store_true', help='Check the volunteer reader and inventory its exports')
+    args = parser.parse_args()
+    folder = ROOT / 'work/logical-lines'
+    if args.reader_audit:
+        records = reader_inventory(ROOT / 'dist/reading-room-volunteer/data', folder / 'reader.json')
+        output = folder / 'reader-inventory.jsonl'
+    else:
+        records = inventory()
+        output = folder / 'collection-inventory.jsonl'
     output.parent.mkdir(parents=True, exist_ok=True)
     counts = Counter()
     with NamedTemporaryFile('w', encoding='utf-8', dir=output.parent, delete=False) as stream:
-        for entry in inventory():
+        for entry in records:
             stream.write(json.dumps(entry, ensure_ascii=False) + '\n')
-            counts[entry['medium']] += 1
+            counts[entry.get('kind', entry['medium'])] += 1
     Path(stream.name).replace(output)
     print(dict(counts))

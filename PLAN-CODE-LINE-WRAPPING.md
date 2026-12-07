@@ -78,3 +78,28 @@ Run `python3 tools/export_april_1984_logical_lines.py` to generate the [local li
 ### Collection inventory
 
 Run `python3 -m tools.inventory_logical_lines` to regenerate `work/logical-lines/collection-inventory.jsonl`. The initial sweep found 890 mapped scan article records and 784 PDF article records. It lists the source map and its code regions, PDF groups selected for export, pending group IDs and code blocks lacking a direct block or region link. Counts describe source records; a volume with both witnesses appears under both media. This inventory is a starting point for the volume review. Supplements, earlier article layouts, indirect unit links and code embedded in prose or figures require reconciliation with each volume's restoration plan.
+
+### Collection reader coverage check · 2026-12-07
+
+After building the volunteer reading room, run
+`python3 -m tools.inventory_logical_lines --reader-audit`. The generated
+`work/logical-lines/reader-inventory.jsonl` identifies each export by
+volume, witness, article, native package, reader blocks, format and
+digest. The check compares every export with its reader text, looks
+for missing anchors and checks preformatted blocks for coverage.
+
+The first reconciliation found that the normal reader build omitted the
+April 1984 projection. It now includes all 92 April exports. December
+1984 article 0020 now includes the initialization example, patch table
+and Tiny BASIC interpreter across pages 189–204. The initialization
+comment continues with REFRESH MEMORY. In the interpreter, the comment
+at the page 189–190 boundary keeps its printed semicolons and newline;
+the source index marks the continuation as deferred. The p203-left
+comment ending MEMOF retains the archived uncertainty.
+
+The check accounted for 7,351 exports in 1,010 article witnesses and
+all 11,531 preformatted reader blocks. It also flagged 45 paragraphs
+containing adjacent BASIC-like rows for editorial review. These include
+genuine examples as well as data tables. Paragraph and figure review
+remains open. Browser checks covered all 92 April exports and all 173
+December 1984 exports after these changes.

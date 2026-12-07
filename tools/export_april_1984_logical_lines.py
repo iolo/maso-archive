@@ -52,7 +52,7 @@ def logical_text(items, unit):
     return '\n'.join(rows).removesuffix('\n') + '\n'
 
 
-def build(output=OUTPUT):
+def build(output=OUTPUT, reader=None):
     plan = read(CATALOG / 'logical-lines.json')
     inventory = read(CATALOG / 'inventory.json')
     articles = plan['articles']
@@ -83,6 +83,9 @@ def build(output=OUTPUT):
             path = output / filename
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_bytes(text.encode())
+            if reader is not None:
+                reader.setdefault(mapping['id'], []).append(dict(
+                    blocks=[item['id'] for item in items], file=path.name, text=text, row=1))
             report.append(dict(file=filename, article=mapping['title'], regions=ids,
                                pages=list(dict.fromkeys(pages[regions[r]['source_index']] for r in ids)),
                                lines=len(text.splitlines()), sha256=hashlib.sha256(path.read_bytes()).hexdigest(),

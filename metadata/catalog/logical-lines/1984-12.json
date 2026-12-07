@@ -399,6 +399,62 @@
         ],
         "format": "bas",
         "joins": []
+      },
+      "crtc-initialization": {
+        "blocks": [
+          "p188-fig8-code"
+        ],
+        "format": "asm",
+        "joins": [
+          {
+            "match": ";MODIFY START ADDRESS OF\n                    REFRESH MEMORY",
+            "replacement": ";MODIFY START ADDRESS OF REFRESH MEMORY"
+          }
+        ]
+      },
+      "patch-table": {
+        "blocks": [
+          "p189-patch-table"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "tiny-basic": {
+        "blocks": [
+          "p189-tiny-code",
+          "p190-left",
+          "p190-right",
+          "p191-left",
+          "p191-right",
+          "p192-left",
+          "p192-right",
+          "p193-left",
+          "p193-right",
+          "p194-left",
+          "p194-right",
+          "p195-left",
+          "p195-right",
+          "p196-left",
+          "p196-right",
+          "p197-left",
+          "p197-right",
+          "p198-left",
+          "p198-right",
+          "p199-left",
+          "p199-right",
+          "p200-left",
+          "p200-right",
+          "p201-left",
+          "p201-right",
+          "p202-left",
+          "p202-right",
+          "p203-left",
+          "p203-right",
+          "p204-left",
+          "p204-right"
+        ],
+        "format": "asm",
+        "joins": []
       }
     },
     "0027": {
