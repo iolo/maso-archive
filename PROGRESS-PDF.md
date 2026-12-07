@@ -5711,3 +5711,13 @@ In Listing 2 the operandless ORG stands between EQU and the first LDY.
 In Listing 3 the printed row numbers advance through 01–18, including
 the address gap from D00E to D012. The recipes check both transitions.
 Regenerating both March witnesses reproduced all 53 article projections.
+
+March 1984 article 0035, 한글 워드 프로세서 프로그램. The PDF's
+listing-a block splits line 3160 after the minus sign in an HPLOT
+coordinate. The scan export places the 6 and the following TO on
+the same statement. Join with one space before 6. Also remove 44
+empty layout rows between numbered statements. Each pair of labels
+occurs on adjacent rows in the scan export, and the PDF recipe checks
+the individual surrounding passages. The repeated export changed only
+this program. Its PDF source still ends during 3190; the scan listing
+continues through 4150. The display-string break at 1050 is Uncertain.
