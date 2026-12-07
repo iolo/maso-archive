@@ -5855,3 +5855,12 @@ fall outside the source sequence. In SPEED TEXT the unnumbered
 90E6 row carries two further object bytes between source rows 425
 and 426. The printout retains it. All 1,266 exported rows match
 their source fields and the reader audit verified 7,740 exports.
+
+December 1992 articles 0011 and 0023. Ten additional Keep records
+cover explicit backslash continuations in the project report and
+shell C listings. The following rows supply function arguments or
+continue conditions. Across the volume's C and header exports, all
+18 trailing-backslash boundaries now have exact passage decisions:
+17 Keep and one Uncertain where the restored AUTO-PATH text has two
+backslashes before the next argument. Regeneration reproduced all 19
+December article projections.

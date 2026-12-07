@@ -185,7 +185,14 @@
           "b-list4-tail"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "    fprintf(outfile,\"PROJECT NAME  : %s\\n\",\\\n            data_file_header.project_name);",
+            "reason": "The trailing backslash explicitly continues the source line. The next row supplies the final fprintf argument."
+          }
+        ]
       },
       "a-p208-yes-example": {
         "blocks": [
@@ -1194,6 +1201,51 @@
             "decision": "Keep",
             "match": "                    fprintf(stderr, \"limit: Improper or unknown\\\n                        scale factor.\\n\");",
             "reason": "The trailing backslash explicitly continues the diagnostic string. The leading spaces on the following row are part of the string."
+          },
+          {
+            "decision": "Keep",
+            "match": "    while (((op = *CNumop) == '+' || op == '-') && \\\n        *(CNumop+1) == NULL) {",
+            "reason": "The trailing backslash explicitly continues the source line. The next row completes the right operand of &&."
+          },
+          {
+            "decision": "Keep",
+            "match": "    while (((op = *CNumop) == '*' || op == '/') \\\n        && *(CNumop+1) == NULL) {",
+            "reason": "The trailing backslash explicitly continues the source line. The next row continues the while condition with &&."
+          },
+          {
+            "decision": "Keep",
+            "match": "    if ((*CNumop=='('||*CNumop=='+'||*CNumop=='-' \\\n        ||*CNumop=='*'||*CNumop=='/') && *(CNumop+1)==NULL) {",
+            "reason": "The trailing backslash explicitly continues the source line. The next row continues the condition with ||."
+          },
+          {
+            "decision": "Keep",
+            "match": "        printf(\"\\n  [%2d] %s %5d %s\\n\", II+1, \\\n            state,J[II].pid,J[II].str);",
+            "reason": "The trailing backslash explicitly continues the source line. The next row supplies the remaining printf arguments."
+          },
+          {
+            "decision": "Keep",
+            "match": "            if (!(strncmp(resource[i], cline[1], \\\n                strlen(cline[1])))) {",
+            "reason": "The trailing backslash explicitly continues the source line. The next row supplies the length argument to strncmp."
+          },
+          {
+            "decision": "Keep",
+            "match": "            if (!(strncmp(resource[i],cline[1],\\\n                strlen(cline[1])))) {",
+            "reason": "The trailing backslash explicitly continues the source line. The next row supplies the length argument to strncmp."
+          },
+          {
+            "decision": "Keep",
+            "match": "                    fprintf(stderr,\"limit: %s: Can't set limit\\n\",\\\n                        resource[i]);",
+            "reason": "The trailing backslash explicitly continues the source line. The next row supplies the resource name to fprintf."
+          },
+          {
+            "decision": "Keep",
+            "match": "        printf(\"%-15s %d %s\\n\", resource[i], \\\n            (re->rlim_cur)/1024, \"kbyte\");",
+            "reason": "The trailing backslash explicitly continues the source line. The next row supplies the size and unit to printf."
+          },
+          {
+            "decision": "Keep",
+            "match": "        for (i=0; i<7&&(strncmp(resource[i],cline[1], \\\n            strlen(cline[1]))!=0); i++);",
+            "reason": "The trailing backslash explicitly continues the source line. The next row completes strncmp inside the for condition."
           }
         ]
       }
