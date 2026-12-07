@@ -7889,3 +7889,8 @@ fifteen addressed rows in the memory display, from 7CD8 through 7D48.
 Eight byte cells precede the eight-character display field. The latter
 continues words across rows. The reader audit now recognizes this exact
 layout and verifies the address advance before recording the boundary.
+
+March 1987 article 0024, figures 5–8. The reader audit now reproduces
+the 60 reviewed Keep boundaries directly from the restored decimal
+offsets. Each figure gives one span from caption row 4 through 19.
+The caption heading and the trailing editor commands lie outside it.

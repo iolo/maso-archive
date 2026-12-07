@@ -105,6 +105,9 @@ MONITOR_ROW = re.compile(
 # ADBUG displays eight byte cells followed by eight character cells.
 ADBUG_DUMP_ROW = re.compile(r'([0-9A-F]{4})- ((?:[0-9A-F]{2} ){7}[0-9A-F]{2})   [ -~]{8}')
 
+# The MSX sector editor prefixes eight bytes and a text column with a decimal offset.
+SECTOR_EDITOR_ROW = re.compile(r' {0,2}([0-9]{1,3}) : (?:[0-9A-F]{2} ){7}[0-9A-F]{2}  [^\r\n]{8}')
+
 # Eight payload cells precede a colon and two check digits or a plus and four.
 CHECKSUM_ROW = re.compile(
     r'[ \t]*([0-9A-Fa-f]{4})[-:]?[ \t]+'
@@ -199,6 +202,10 @@ def addressed_boundaries(text):
             segment = None
             address = int(match[1], 16)
             width = len(match[2].split())
+        elif match := SECTOR_EDITOR_ROW.fullmatch(line):
+            segment = "sector-offset"
+            address = int(match[1])
+            width = 8
         elif match := Z80_ROW.fullmatch(line):
             segment = None
             address = int(match[1], 16)
