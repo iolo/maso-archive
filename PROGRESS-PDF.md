@@ -9124,3 +9124,10 @@ statements. The monitor transcript already records both multiline
 deposits and the prompts that separate them. Recorded three Keep
 boundaries in the INI and SG prose examples. Compared all 206 January
 reader entries with the prior build, accounting for the four removed rows.
+
+January 1987 article 0002, 붓한자루, pages 79–106. Checked the hashes
+of all 48 archived panel transcriptions and matched every numbered row
+from 1 through 2617 to the Pascal export, including empty rows. Recorded
+2,616 Keep boundaries and linked the panel review receipt. It identifies
+the curved continuation arrows and the cropped help-message endings.
+The 206-entry January reader reproduced the preceding build.
