@@ -8714,3 +8714,11 @@ the structure in the longer class example. Page 358 confirms the
 existing Join inside DataStack.Pop() and shows the multiplication
 starting a more deeply indented row after the array subscript. Kept
 that break. All 197 rebuilt March reader entries matched.
+
+March 1995 articles 0028 and 0031, nine Windows control and frame
+excerpts. Recorded 92 Keep boundaries and one Join. Page 331 wraps the
+constructor between int and leftTopHeightA. Both numbered versions
+keep this parameter together. The edit control's standalone SendMessage
+example repeats the indented argument break in OnChar. Of 197 March
+reader entries only the constructor signature changed. Updated the
+collection reader and ran its inventory audit across 7,742 exports.

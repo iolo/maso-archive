@@ -263,7 +263,14 @@
           "a-register-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "BOOL CDerivedEdit::RegisterControlClass()\n[\n    WNDCLASS wcls;\n\n    // 이미 등록된 \"edit\" 클래스의 정보를 끄집어 낸다.\n    if (!::GetClassInfo(NULL, \"edit\", &wcls))\n        return FALSE;\n    // \"edit\" 클래스의 프로시저 루틴을 보관해 둔다.\n    CEditRegister::lpfnSuperWndProc = wcls.lpfnWndProc;\n\n    // \"DerEdit\" 클래스가 이미 등록되어 있는지 확인한다.\n    static const char ClassName[] = \"DerEdit\";\n\n    if (::GetClassInfo(AfxGetInstanceHandle(),\n        ClassName, &wcls))\n        return (wcls.lpfnWndProc ==\n            (WNDPROC)CEditRegister::DerivedEditProc);\n    // 이미 등록되어 있으면 리턴한다.\n\n    // 윈도우 클래스의 필드를 새 값으로 넣는다.\n    wcls.lpfnWndProc = CEditRegister::DerivedEditProc;\n    wcls.hInstance = AfxGetInstanceHandle();\n    wcls.lpszClassName = ClassName;\n    return (RegisterClass(&wcls) != 0); // 등록한다.\n\n]",
+            "reason": "The class lookup and procedure comparison indent their remaining operands. The field assignments and registration return each occupy a separate row."
+          }
+        ]
       },
       "a-createwindow-code": {
         "blocks": [
@@ -312,7 +319,14 @@
           "a-derivedproc-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "LRESULT CALLBACK __export\nCEditRegister::DerivedEditProc(HWND hWnd, UINT msg,\n    WPARAM wParam, LPARAM lParam)\n[\n    // CEditRegister 객체를 생성하고 현재 윈도우에 Attach시킨다.\n    CEditRegister* pEdit = new CEditRegister(hWnd);\n\n    // AfxWndProc로 윈도우 프로시저를 돌려놓는다.\n    ::SetWindowLong(hWnd, GWL_WNDPROC, (DWORD)AfxWndProc);\n\n    // AfxWndProc로 제어를 옮긴다.\n    return ::CallWindowProc(AfxWndProc, hWnd, msg,\n        wParam, lParam);\n]",
+            "reason": "The callback heading and forwarding call each group wParam and lParam on an indented continuation. The standalone comments introduce the three implementation steps."
+          }
+        ]
       },
       "a-attach-code": {
         "blocks": [
@@ -337,6 +351,13 @@
           {
             "match": "UINT\nnFlags)",
             "replacement": "UINT nFlags)"
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "void CDerivedEdit::OnChar(UINT nChar, UINT nRepCnt, UINT nFlags)\n[\n    // TODO: Add your message handler code here and/or\n    // call default\n    WORD type=0;\n\n    if (nChar >= '0' && nChar <= '9')\n        type = DES_NUMBERS;\n    else if (nChar >= 'A' && nChar <= 'Z') // 영어 대문자인 경우\n        type = DES_LETTERS;\n    else if (nChar >= 'a' && nChar <= 'z') // 영어 소문자인 경우\n        type = DES_LETTERS;\n\n    if (m_Style & type) [\n        GetParent()->SendMessage(WM_COMMAND, GetDlgCtrlID(),\n            MAKELONG(m_hWnd, DES_INPUT));\n        CEdit::OnChar(nChar, nRepCnt, nFlags); // 문자입력 허가\n    ]\n    else BadInput();\n]",
+            "reason": "The character-class tests have separate branch bodies. The final SendMessage argument starts on an indented row as in the standalone notification excerpt."
           }
         ]
       },
@@ -364,7 +385,14 @@
           "b-dialog-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "class CEditDlg : public CDialog\n[\n// Construction\npublic:\n    CEditDlg(CView* pView); // standard constructor\n    CView* m_pView; // View Class를 사용하기 위해 저장됨\n\n    CEdit& Edit1() [ return *(CEdit *)GetDlgItem(IDC_EDIT1); ]\n    CEdit& Edit2() [ return *(CEdit *)GetDlgItem(IDC_EDIT2); ]\n\n// Dialog Data\n    //[[AFX_DATA(CEditDlg)\n    enum [ IDD = IDD_EDITDLG2 ];0\n    // NOTE: the ClassWizard will add data members here\n    //]]AFX_DATA\n\n// Implementation\nprotected:\n    // DDX/DDV support\n    virtual void DoDataExchange(CDataExchange* pDX);\n\n    // Generated message map functions\n    //[[AFX_MSG(CEditDlg)\n        afx_msg void OnIllegalChar();\n        afx_msg void OnInputChar1();\n        afx_msg void OnInputChar2();\n    virtual void OnOK();\n    //]]AFX_MSG\n    DECLARE_MESSAGE_MAP()\n];",
+            "reason": "The class groups its constructor, accessors, dialog data and message declarations under separate headings. Each handler has its own declaration."
+          }
+        ]
       },
       "b-listing1": {
         "blocks": [
@@ -395,7 +423,14 @@
           "b-notify-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "GetParent()->SendMessage(WM_COMMAND, GetDlgCtrlID(),\n    MAKELONG(m_hWnd, DES_INPUT));",
+            "reason": "The full OnChar handler repeats this same break before the indented final argument."
+          }
+        ]
       },
       "b-inputchar-code": {
         "blocks": [
@@ -689,14 +724,29 @@
           "a-fields-signature"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "int leftTopWidth, leftTopHeight\nint rightBottomWidth, rightBottomHeight",
+            "reason": "Each corner has its own pair of width and height fields and its own int declaration."
+          }
+        ]
       },
       "a-constructor-signature": {
         "blocks": [
           "a-constructor-signature"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "ByteMapBasedWindowFrame(int leftTopWidthA, int\nleftTopHeightA, int rightBottomWidthA, int rightBottomHeightA)",
+            "replacement": "ByteMapBasedWindowFrame(int leftTopWidthA, int leftTopHeightA, int rightBottomWidthA, int rightBottomHeightA)",
+            "reason": "On page 331 the second parameter name starts flush left on the next row while its type ends the preceding row. The next name would exceed the column width. Both numbered versions of the constructor keep this type and name together."
+          }
+        ]
       },
       "a-destructor-signature": {
         "blocks": [
@@ -710,14 +760,28 @@
           "a-identity-signature"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "virtual classType classTypeIs() const = 0\nvirtual char far *classNameIs() const = 0",
+            "reason": "Each virtual query starts a new declaration and names its own return type."
+          }
+        ]
       },
       "a-sizes-signature": {
         "blocks": [
           "a-sizes-signature"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "int leftTopWidthIs() const\nint leftTopHeightIs() const\nint rightBottomWidthIs() const\nint rightBottomHeightIs() const",
+            "reason": "Each row declares a separate dimension accessor."
+          }
+        ]
       },
       "a-palette-signature": {
         "blocks": [
