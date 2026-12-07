@@ -684,6 +684,94 @@
           33,
           36
         ]
+      },
+      "block-scope": {
+        "block": "x153a0-1",
+        "prose_rows": [
+          3,
+          7
+        ],
+        "format": "c"
+      },
+      "allocate-node": {
+        "block": "x158b1-0",
+        "prose_rows": [
+          7,
+          7
+        ],
+        "format": "c"
+      },
+      "free-node": {
+        "block": "x158b1-0",
+        "prose_rows": [
+          11,
+          11
+        ],
+        "format": "c"
+      },
+      "decode-format": {
+        "block": "x159a0-0",
+        "prose_rows": [
+          7,
+          9
+        ],
+        "format": "c"
+      },
+      "encode-input": {
+        "block": "x159a0-0",
+        "prose_rows": [
+          14,
+          17
+        ],
+        "format": "c"
+      },
+      "create-file": {
+        "block": "x159b1-0",
+        "prose_rows": [
+          10,
+          11
+        ],
+        "format": "c"
+      },
+      "open-file": {
+        "block": "x159b1-0",
+        "prose_rows": [
+          17,
+          18
+        ],
+        "format": "c"
+      },
+      "seek-read": {
+        "block": "x159b1-0",
+        "prose_rows": [
+          28,
+          30
+        ],
+        "format": "c"
+      },
+      "putfmt-example": {
+        "block": "x160b0-0",
+        "prose_rows": [
+          16,
+          16
+        ],
+        "format": "c"
+      },
+      "getfmt-loop": {
+        "block": "x160b0-0",
+        "prose_rows": [
+          19,
+          20
+        ],
+        "format": "c"
+      },
+      "putch-loop": {
+        "block": "x160b0-0",
+        "prose_rows": [
+          25,
+          25
+        ],
+        "format": "c"
       }
     },
     "0025": {
@@ -1455,6 +1543,13 @@
     "0026": [
       "f4a-labels",
       "f4b-labels"
+    ],
+    "0023": [
+      "x153a0-1",
+      "x158b1-0",
+      "x159a0-0",
+      "x159b1-0",
+      "x160b0-0"
     ]
   },
   "figure_code_regions": {
@@ -1464,6 +1559,16 @@
     "0026": [
       "f4a",
       "f4b"
+    ]
+  },
+  "mixed_prose_regions": {
+    "0023": [
+      "x153a0",
+      "x158b1",
+      "x159a0",
+      "x159b1",
+      "x160a0",
+      "x160b0"
     ]
   }
 }

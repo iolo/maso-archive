@@ -7744,3 +7744,11 @@ alternative implementations. Preserve their original variable case
 and the semicolon following the array version's for loop. The old-style
 main declaration includes the article's Korean function-body placeholder.
 See the [restored lesson](archive/scans/1987-08/restoration/whole-issue/articles/0002/reading.json).
+
+May 1985 article 0023. Eleven C excerpts cover block scope, memory
+allocation, formatted conversion and file I/O. In the encode example
+the second predicate aligns beneath the first and the error call has
+its own indentation. Keep those source lines. The create and open
+examples are separate calls with distinct failure actions. The restored
+loop spellings and ellipses remain visible. See the
+[article reading text](archive/scans/1985-05/restoration/whole-issue/articles/0023/reading.json).
