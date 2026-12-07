@@ -928,6 +928,194 @@
           }
         }
       }
+    },
+    "0008": {
+      "spin-ball-basic": {
+        "format": "bas",
+        "boundaries": {
+          "spin-ball-basic:10:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "spin-ball-basic:70:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "spin-ball-basic:80:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "spin-ball-basic:100:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "spin-ball-basic:160:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "spin-ball-basic:180:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "spin-ball-basic:190:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "spin-ball-basic:200:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "spin-ball-basic:310:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "spin-ball-basic:350:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ]
+        }
+      },
+      "spin-obj": {
+        "blocks": [
+          "opening-listing-obj79",
+          "opening-listing-obj80",
+          "opening-listing-obj81"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "shape1-obj": {
+        "blocks": [
+          "opening-listing-shape181",
+          "opening-listing-shape182"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "spin-shapes": {
+        "blocks": [
+          "opening-listing-shapes82",
+          "opening-listing-shapes83",
+          "ending-listing-shapes84",
+          "ending-listing-shapes85",
+          "ending-listing-shapes86",
+          "ending-listing-shapes87"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0009": {
+      "speedway-run": {
+        "format": "bas",
+        "boundaries": {
+          "speedway-run:110:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "speedway-run:120:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "speedway-run:190:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ]
+        }
+      },
+      "crowded-speedway": {
+        "blocks": [
+          "opening-listing-hex90",
+          "opening-listing-hex91",
+          "opening-listing-hex92",
+          "opening-listing-hex93",
+          "ending-listing-hex94",
+          "ending-listing-hex95",
+          "ending-listing-hex96",
+          "ending-listing-hex97"
+        ],
+        "format": "txt",
+        "joins": []
+      }
     }
   }
 }
