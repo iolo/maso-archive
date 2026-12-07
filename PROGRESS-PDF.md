@@ -9409,3 +9409,11 @@ source-only row, including the banner comments and final END. In the
 three monitor disassemblies and two race routines, every successive
 address matches the preceding instruction length. All 152 June exports
 matched the preceding build.
+
+June 1984, command transcripts and teaching examples. Recorded 122 Keep
+breaks across 23 exports. Article 0020 restarts line 1 for an alternative
+POKE example and shows two monitor ranges for the storage comparison.
+Article 0016 gives the repeated register operations separate addresses.
+Reviewed the LIST prompts, numbered graphics examples and step-switch
+display against their restored rows. All 152 June exports matched the
+preceding build.

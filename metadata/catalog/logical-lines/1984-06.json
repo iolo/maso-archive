@@ -1434,7 +1434,8 @@
         "rows": [
           1,
           3
-        ]
+        ],
+        "boundary_review": "Keep 2 internal breaks. U precedes the LIST prompt and a blank separator."
       },
       "file-maker": {
         "file-maker:10:1": [
@@ -1569,7 +1570,8 @@
       },
       "listing1-main": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 25 internal breaks. The origin directive introduces addressed instruction rows. A blank row separates input from the calls to PRT."
       },
       "listing2-inline1": {
         "format": "asm",
@@ -1581,7 +1583,8 @@
       },
       "listing2-main1": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 40 internal breaks. Addresses distinguish repeated increments, exchanges and print calls. Blank rows separate the exchange examples and END follows the return."
       },
       "stack-inline1": {
         "format": "asm",
@@ -1765,7 +1768,8 @@
     "0018": {
       "hplot-examples": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 2 internal breaks. Each Korean ordinal introduces its own plotting example."
       },
       "list1": {
         "block": "list1",
@@ -1794,7 +1798,8 @@
         "rows": [
           1,
           2
-        ]
+        ],
+        "boundary_review": "Keep 1 internal break. The LIST command ends before the blank separator."
       },
       "list2": {
         "block": "list2",
@@ -1814,7 +1819,8 @@
         "rows": [
           1,
           3
-        ]
+        ],
+        "boundary_review": "Keep 2 internal breaks. The LIST command ends before the blank separator. A standalone prompt precedes LIST."
       },
       "list3": {
         "list3:130:1": [
@@ -1873,7 +1879,8 @@
       },
       "monitor-examples": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 3 internal breaks. Each numbered caption introduces one monitor command."
       }
     },
     "0019": {
@@ -2002,7 +2009,8 @@
     "0020": {
       "line-number-example": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 4 internal breaks. The blank row separates the 10/20 and 1/2 versions."
       },
       "tip1-example": {
         "format": "txt",
@@ -2015,7 +2023,8 @@
             "match": "MAIN ROUTINE\nSTART",
             "replacement": "MAIN ROUTINE START"
           }
-        ]
+        ],
+        "boundary_review": "Keep 2 internal breaks. The branch and both numbered REM statements have distinct line numbers."
       },
       "tip12-example": {
         "format": "txt",
@@ -2028,11 +2037,13 @@
             "match": "1 TO 2 :\n       NEXT ",
             "replacement": "1 TO 2 : NEXT "
           }
-        ]
+        ],
+        "boundary_review": "Keep 1 internal break. The cross and circle identify two separately numbered alternatives."
       },
       "tip2-example": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. The two PRINT examples carry distinct line numbers."
       },
       "tip4-example": {
         "format": "txt",
@@ -2041,19 +2052,23 @@
             "match": "NAME$\n       =",
             "replacement": "NAME$ ="
           }
-        ]
+        ],
+        "boundary_review": "Keep 1 internal break. The cross and circle identify two separately numbered alternatives."
       },
       "tip5-dump": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 24 internal breaks. Two monitor commands request distinct address ranges. Each dump advances in eight-byte rows. Blank rows separate the command entries and output."
       },
       "tip7-example": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. The cross and circle identify two separately numbered alternatives."
       },
       "tip8-example": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 2 internal breaks. The two alternatives both start at line 1. The second also has a line 2 that uses the assigned variables."
       },
       "tip9-example": {
         "format": "txt",
@@ -2062,7 +2077,8 @@
             "match": "THEN GOTO\n       100",
             "replacement": "THEN GOTO 100"
           }
-        ]
+        ],
+        "boundary_review": "Keep 1 internal break. The cross and circle identify two separately numbered alternatives."
       }
     },
     "0021": {
@@ -2244,7 +2260,8 @@
         "rows": [
           1,
           2
-        ]
+        ],
+        "boundary_review": "Keep 1 internal break. The LIST command ends before the blank separator."
       },
       "worked-formula": {
         "format": "txt",
@@ -2389,7 +2406,8 @@
         "rows": [
           1,
           2
-        ]
+        ],
+        "boundary_review": "Keep 1 internal break. The LIST command ends before the blank separator."
       }
     },
     "0025": {
@@ -2659,7 +2677,8 @@
         "rows": [
           1,
           2
-        ]
+        ],
+        "boundary_review": "Keep 1 internal break. The LIST command ends before the blank separator."
       },
       "hangul-print": {
         "boundaries": {
@@ -2862,7 +2881,8 @@
         "rows": [
           1,
           2
-        ]
+        ],
+        "boundary_review": "Keep 1 internal break. The LIST command ends before the blank separator."
       },
       "visiprint": {
         "boundaries": {
@@ -2972,7 +2992,8 @@
         "rows": [
           1,
           2
-        ]
+        ],
+        "boundary_review": "Keep 1 internal break. The LIST command ends before the blank separator."
       }
     },
     "0029": {
@@ -3966,7 +3987,8 @@
       },
       "asm-call2": {
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. The accumulator load precedes the separate CALL instruction."
       },
       "def-usr-syntax": {
         "format": "txt",
@@ -4017,7 +4039,8 @@
         "block_kind": "prose",
         "excerpt": "어드레스\t데이터\n0001\t00\n0002\t00\n0000\tC3\n⋮\n",
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 4 internal breaks. The address and data headings precede three distinct address/value pairs and a vertical ellipsis."
       }
     }
   },
