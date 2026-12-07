@@ -648,7 +648,8 @@
         ],
         "format": "asm",
         "joins": [],
-        "indexed_source_statement": true
+        "indexed_source_statement": true,
+        "boundary_review": "Keep the indexed source row boundaries. The archived statement index identifies 107 source rows across the five panels, from the character editor banner through END."
       },
       "p227-symbol-table": {
         "blocks": [
@@ -1706,7 +1707,8 @@
         ],
         "format": "asm",
         "joins": [],
-        "indexed_assembly_rows": true
+        "indexed_assembly_rows": true,
+        "boundary_review": "Keep the indexed source row boundaries. The archived row and field indexes identify 7 source rows. The closing statement is END."
       },
       "code15": {
         "blocks": [
@@ -1714,7 +1716,8 @@
         ],
         "format": "asm",
         "joins": [],
-        "indexed_assembly_rows": true
+        "indexed_assembly_rows": true,
+        "boundary_review": "Keep the indexed source row boundaries. The archived row and field indexes identify 13 source rows. The closing statement is RET."
       },
       "code23": {
         "blocks": [
@@ -1722,7 +1725,8 @@
         ],
         "format": "asm",
         "joins": [],
-        "indexed_assembly_rows": true
+        "indexed_assembly_rows": true,
+        "boundary_review": "Keep the indexed source row boundaries. The archived row and field indexes identify 4 source rows. The closing statement is OUT (99H),A."
       },
       "code25": {
         "blocks": [
@@ -1745,7 +1749,8 @@
         ],
         "format": "asm",
         "joins": [],
-        "indexed_assembly_rows": true
+        "indexed_assembly_rows": true,
+        "boundary_review": "Keep the indexed source row boundaries. The archived row and field indexes identify 7 source rows. The closing statement is IN A,(98H)."
       },
       "code37": {
         "blocks": [
@@ -1753,7 +1758,8 @@
         ],
         "format": "asm",
         "joins": [],
-        "indexed_assembly_rows": true
+        "indexed_assembly_rows": true,
+        "boundary_review": "Keep the indexed source row boundaries. The archived row and field indexes identify 9 source rows. The closing statement is IN A,(98H)."
       },
       "code38": {
         "blocks": [
@@ -1761,7 +1767,8 @@
         ],
         "format": "asm",
         "joins": [],
-        "indexed_assembly_rows": true
+        "indexed_assembly_rows": true,
+        "boundary_review": "Keep the indexed source row boundaries. The archived row and field indexes identify 3 source rows. The closing statement is RET."
       },
       "vdp-utility-routines": {
         "blocks": [
@@ -1805,7 +1812,8 @@
         ],
         "format": "asm",
         "joins": [],
-        "indexed_assembly_rows": true
+        "indexed_assembly_rows": true,
+        "boundary_review": "Keep the indexed source row boundaries. The row and field indexes identify 653 source rows on pages 139–151, including standalone semicolon comments and the closing END directive."
       }
     },
     "0013": {
@@ -2827,7 +2835,8 @@
         ],
         "format": "asm",
         "joins": [],
-        "indexed_assembly_rows": true
+        "indexed_assembly_rows": true,
+        "boundary_review": "Keep the indexed source row boundaries. The archived row and field indexes identify 9 source rows. The closing statement is END."
       },
       "z80-code": {
         "blocks": [
@@ -2835,7 +2844,8 @@
         ],
         "format": "asm",
         "joins": [],
-        "indexed_assembly_rows": true
+        "indexed_assembly_rows": true,
+        "boundary_review": "Keep the indexed source row boundaries. The archived row and field indexes identify 9 source rows. The closing statement is RET."
       },
       "checksum-code": {
         "blocks": [

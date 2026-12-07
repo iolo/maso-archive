@@ -10091,3 +10091,9 @@ and the 1,025-entry assembly listing on pages 243–249. The exporter
 matched the numbered entries to their physical fragments, including
 space-bearing wraps at entries 86 and 87. The reader export matched the
 preceding build.
+
+November 1985 articles 0006, 0010 and 0029. Reviewed the indexed
+character editor listing on pages 225–227, the VDP utility on pages
+139–151, six shorter VDP examples and the two bell programs. Verified
+the restored statements against the archive indexes and compared the
+November reader exports byte for byte.
