@@ -430,3 +430,12 @@ uses 20 joins across 119 physical rows. Each join consumes one column of
 continuation indentation and uses the separator recorded for that boundary.
 All 99 exported statements matched the archived logical readings, including
 the split value 12 in DATA line 2040.
+
+### SPC-CLOCK · November 1984 · Z80 assembler listing
+
+The 305-row compiler-style printout and its 288 numbered assembly source
+rows now have separate exports. Seventeen rows carry additional object bytes
+for the preceding source row. Each was checked for an empty source field.
+All label, opcode, operand and comment fields matched the printout, including
+the spaces inside quoted DEFM operands. The reader projection matched both
+downloads. Assembly and clipboard verification were not run in this pass.

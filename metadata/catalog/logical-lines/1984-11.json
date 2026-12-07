@@ -614,6 +614,21 @@
       "analog-clock": {
         "projection": "reviewed-row-text",
         "format": "bas"
+      },
+      "clock-z80-printout": {
+        "blocks": [
+          "clock-z80"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "clock-z80": {
+        "blocks": [
+          "clock-z80"
+        ],
+        "format": "asm",
+        "assembler_group": "clock-z80",
+        "joins": []
       }
     },
     "0031": {

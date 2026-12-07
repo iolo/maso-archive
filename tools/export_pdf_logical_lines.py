@@ -137,6 +137,31 @@ def reviewed_row_text(data, corrections, group, block_text):
     return '\n'.join(lines) + '\n'
 
 
+def assembler_source(text, units):
+    rows = text.splitlines(keepends=True)
+    lines = []
+    offset = 0
+    for unit in units:
+        count = len(unit['physical_line_ids'])
+        group = rows[offset:offset + count]
+        if not group or ''.join(group).removesuffix('\n') != unit['logical_text']:
+            raise ValueError(f'Assembler source group changed: {unit["line_id"]}')
+        number, _, _, *fields = group[0].removesuffix('\n').split('\t')
+        if len(fields) != 4 or int(number) != unit['printed_line']:
+            raise ValueError(f'Assembler columns changed: {unit["line_id"]}')
+        for continuation in group[1:]:
+            index, address, data, *tail = continuation.removesuffix('\n').split('\t')
+            if index or not address or not bytes.fromhex(data) or tail != ['', '', '', '']:
+                raise ValueError(f'Expected an object-byte continuation: {unit["line_id"]}')
+        while fields and fields[-1] == '':
+            fields.pop()
+        lines.append('\t'.join(fields))
+        offset += count
+    if offset != len(rows):
+        raise ValueError('Incomplete assembler printout coverage')
+    return '\n'.join(lines) + '\n'
+
+
 def fixed_form_source(text, spec):
     header, *rows = text.splitlines()
     if header != spec['compiler_header'] or len(rows) != spec['compiler_rows']:
@@ -260,6 +285,10 @@ def export(plan, output, reader=None):
                 if not ids or len(ids) != len(set(ids)):
                     raise ValueError(f'Expected distinct source blocks: {group}')
                 text = apply_joins(''.join(blocks[block_id] for block_id in ids), spec, group)
+                if 'assembler_group' in spec:
+                    units = [u for u in corrections['logical_listing_line_index']
+                             if u['listing_id'] == spec['assembler_group']]
+                    text = assembler_source(text, units)
                 if 'compiler_header' in spec:
                     text = fixed_form_source(text, spec)
                 extension = spec['format']
