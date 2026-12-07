@@ -471,7 +471,8 @@
           {
             "decision": "Uncertain",
             "match": "return( 0);\n}\n\n",
-            "reason": "Only the trailing blank is uncertain. The last text row is followed by space before the lower listing border. No row number or other mark identifies a final source blank."
+            "reason": "Only the trailing blank is uncertain. The last text row is followed by space before the lower listing border. No row number or other mark identifies a final source blank.",
+            "trailing_blank_only": true
           }
         ]
       },
@@ -490,7 +491,8 @@
           {
             "decision": "Uncertain",
             "match": "return(0);\n}\n\n",
-            "reason": "Only the trailing blank is uncertain. The last text row is followed by space before the lower listing border. No row number or other mark identifies a final source blank."
+            "reason": "Only the trailing blank is uncertain. The last text row is followed by space before the lower listing border. No row number or other mark identifies a final source blank.",
+            "trailing_blank_only": true
           }
         ]
       },
@@ -528,7 +530,8 @@
           {
             "decision": "Uncertain",
             "match": "    return( i < 14 );\n}\n\n",
-            "reason": "Only the trailing blank is uncertain. The last text row is followed by space before the lower listing border. No row number or other mark identifies a final source blank."
+            "reason": "Only the trailing blank is uncertain. The last text row is followed by space before the lower listing border. No row number or other mark identifies a final source blank.",
+            "trailing_blank_only": true
           }
         ]
       }
@@ -842,7 +845,8 @@
           {
             "decision": "Uncertain",
             "match": "        FOR J = 1 TO 6-I\n            PRINT \"*\";\n        NEXT J\n        PRINT\n    NEXT I\n    RETURN\n\n",
-            "reason": "Only the final blank row is uncertain. PDF page 255 shows the end of the excerpt without a separately identified blank source row."
+            "reason": "Only the final blank row is uncertain. PDF page 255 shows the end of the excerpt without a separately identified blank source row.",
+            "trailing_blank_only": true
           }
         ]
       },
@@ -898,7 +902,8 @@
           {
             "decision": "Uncertain",
             "match": "    append_obj(&temp, 2);\n}\n\n",
-            "reason": "Only the final blank row is uncertain. PDF page 259 shows the end of the excerpt without a separately identified blank source row."
+            "reason": "Only the final blank row is uncertain. PDF page 259 shows the end of the excerpt without a separately identified blank source row.",
+            "trailing_blank_only": true
           }
         ]
       },
@@ -965,7 +970,8 @@
           {
             "decision": "Uncertain",
             "match": "    else return(con_int_stack[con_int_top--]);\n}\n\n",
-            "reason": "Only the final blank row is uncertain. PDF page 263 shows the end of the excerpt without a separately identified blank source row."
+            "reason": "Only the final blank row is uncertain. PDF page 263 shows the end of the excerpt without a separately identified blank source row.",
+            "trailing_blank_only": true
           }
         ]
       },
@@ -1451,7 +1457,8 @@
           {
             "decision": "Uncertain",
             "match": "    return ( NULL );\n}\n\n",
-            "reason": "Only the final blank row is uncertain. The scan shows space between the listing and its border or the following prose, with no printed row label to establish a blank source row."
+            "reason": "Only the final blank row is uncertain. The scan shows space between the listing and its border or the following prose, with no printed row label to establish a blank source row.",
+            "trailing_blank_only": true
           }
         ]
       },
@@ -1831,7 +1838,8 @@
           {
             "decision": "Uncertain",
             "match": "        }   /* if */\n    }\n\n",
-            "reason": "Only the final blank row is uncertain. PDF page 332 shows the end of the excerpt without a separately identified blank source row."
+            "reason": "Only the final blank row is uncertain. PDF page 332 shows the end of the excerpt without a separately identified blank source row.",
+            "trailing_blank_only": true
           }
         ]
       },
@@ -1983,7 +1991,8 @@
           {
             "decision": "Uncertain",
             "match": "    printf(\" Save as %s \\n\",sfname);\n    }\n\n",
-            "reason": "Only the final blank row is uncertain. PDF page 334 shows the end of the excerpt without a separately identified blank source row."
+            "reason": "Only the final blank row is uncertain. PDF page 334 shows the end of the excerpt without a separately identified blank source row.",
+            "trailing_blank_only": true
           }
         ]
       },
@@ -2179,7 +2188,8 @@
           {
             "decision": "Uncertain",
             "match": "          return 1;\n    }\n\n",
-            "reason": "Only the final blank row is uncertain. PDF page 339 shows the end of the excerpt without a separately identified blank source row."
+            "reason": "Only the final blank row is uncertain. PDF page 339 shows the end of the excerpt without a separately identified blank source row.",
+            "trailing_blank_only": true
           }
         ]
       },
@@ -2253,7 +2263,8 @@
           {
             "decision": "Uncertain",
             "match": "    inkey(0)\n\nreturn 0\n\n",
-            "reason": "Only the final blank row is uncertain. PDF page 344 shows the end of the excerpt without a separately identified blank source row."
+            "reason": "Only the final blank row is uncertain. PDF page 344 shows the end of the excerpt without a separately identified blank source row.",
+            "trailing_blank_only": true
           }
         ]
       },

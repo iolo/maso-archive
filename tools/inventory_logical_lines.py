@@ -872,6 +872,10 @@ def reader_inventory(data, projection):
                                 breaks = [text.count('\n', 0, offset) + i + 2
                                           for i, newline in enumerate(re.finditer('\n', match))
                                           if offset + newline.start() + 1 < len(text)]
+                                if boundary.get('trailing_blank_only'):
+                                    if not text.endswith(match) or not match.endswith('\n\n') or not breaks:
+                                        raise ValueError(f'{filename}: trailing blank passage differs')
+                                    breaks = breaks[-1:]
                                 excerpt_spans.append(dict(**span, decision=boundary['decision'],
                                                           before_rows=breaks))
                 if recipe.get('items') == listing['blocks'] and len(listing['blocks']) == 1:
@@ -1477,12 +1481,14 @@ def retained_catalog_coverage(record, text):
     for passage in record.get('catalog_passages', []):
         if passage['decision'] in decisions:
             decisions[passage['decision']].update(range(passage['first_row'] + 1, passage['last_row'] + 1))
+    for fragment in record.get('catalog_passage_fragments', []):
+        decisions[fragment['decision']].update(fragment['before_rows'])
     keep, uncertain = decisions.values()
     edges = set(range(2, len(text.splitlines()) + 1))
     catalog_complete = keep | uncertain == edges and not keep & uncertain
     coverage = dict(breaks=len(edges), keep=len(keep & edges), uncertain=len(uncertain & edges),
                     complete=catalog_complete)
-    supported = set()
+    supported = set(edges) if record.get('copy_con_input') else set()
     for key in ('keep_addressed_rows', 'keep_numbered_basic_rows'):
         for span in record.get(key, []):
             supported.update(range(span['first_row'] + 1, span['last_row'] + 1))

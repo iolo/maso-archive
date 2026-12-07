@@ -355,3 +355,12 @@ numbers. For printouts with joins the audit maps each surviving
 physical break to the corresponding export row. An explicit Uncertain
 reading takes precedence over a format-based Keep candidate. The 413
 other witnesses still need reconciliation with the remaining evidence.
+
+Including uniquely located catalog excerpts and verified COPY CON input
+raises retained-break coverage to 629 article witnesses, comprising
+4,401 exports and 155,984 internal breaks. In eleven September 1991
+listings the archived review explicitly identifies only the final blank
+as Uncertain. Their catalog passages include earlier rows to locate
+the excerpt uniquely. The audit assigns that decision to the final
+blank alone and verifies the passage against the end of the export.
+All 7,756 exports passed the reader comparison.
