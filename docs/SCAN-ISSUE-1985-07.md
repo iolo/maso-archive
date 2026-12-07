@@ -77,3 +77,24 @@ listing already agrees with the July correction at that line.
 All 60 July downloads and all ten downloads in May article 0029 passed
 the 320-pixel browser test. Each download payload and clipboard copy
 matched its generated file byte for byte.
+
+### July assembler listings and source coverage
+
+The remaining ten code-bearing articles bring July to 138 exports
+across 24 articles. The SPC listings in articles 0002 and 0003 have
+five and three object-only continuation rows respectively. Article
+0025's five assembler examples have separate report downloads.
+Article 0001 separates the four-line BBB program from the cassette
+commands, its reloaded listing and the output of RUN.
+
+Article 0003 has a gap on printed page 170. The right column goes
+directly from ordinal 0165 to 0167. The dump row beginning at F0E0
+supplies bytes 3E 01 at F0E3 (LD A,1). The assembly also refers to
+TGPSET without defining it in the surviving text. The exact spelling
+and placement of a label on the missing row remain uncertain. The
+source download preserves the gap and the addressed dump is available
+alongside it.
+
+The final volunteer reading-room build passed the 320-pixel browser
+check for all 138 July listings. Each downloaded payload and clipboard
+copy matched the generated file byte for byte.
