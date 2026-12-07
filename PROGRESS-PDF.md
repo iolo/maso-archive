@@ -8058,3 +8058,10 @@ numbers the continued aspect ratio and material calls, and gives each
 of the three omission dots between coordinate sets a separate row.
 Recorded five Keep decisions and verified the July reader export byte
 for byte against the preceding build.
+
+July 1995 article 0057, character table image filename parameter.
+The writer constructor splits characterTableImageFileName before Name,
+while the table-changing method splits the same identifier after
+character. Joined both using the complementary spellings. Kept the
+matching three-row argument layout of the two copyArea overloads.
+Verified the full July reader export with only the two joins applied.

@@ -2672,7 +2672,12 @@
           "a-writer-constructor"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [
+          {
+            "match": "characterTableImageFile\nName",
+            "replacement": "characterTableImageFileName"
+          }
+        ]
       },
       "a-writer-destructor": {
         "blocks": [
@@ -2700,7 +2705,12 @@
           "a-change-table-prototype"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [
+          {
+            "match": "*character\nTableImageFileName",
+            "replacement": "*characterTableImageFileName"
+          }
+        ]
       },
       "a-color-prototype": {
         "blocks": [
@@ -2971,7 +2981,14 @@
           "b-copy-alternatives"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "friend void copyArea(const TextImage far& src,\n     const BitMappedImage far& dest, int srcX,\n     int srcY, int width, int height, int destX, int destY);\nfriend void copyArea(const TextImage far& src,\n     const PackedPixelMappedImage far& dest, int srcX,\n     int srcY, int width, int height, int destX, int destY);",
+            "reason": "Both overloads group the source, destination and remaining coordinates on the same three aligned rows."
+          }
+        ]
       }
     },
     "0058": {
