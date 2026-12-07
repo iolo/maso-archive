@@ -5277,3 +5277,11 @@ yes/no branches identify flowcharts for CHKBLOCK and SEND. Their RET
 labels are branch outcomes. The stacked words in the diagram nodes do
 not establish assembly listing boundaries. See the
 [article figures](archive/pdf/1991-09/restoration/whole-issue/articles/0018/article.json).
+
+September 1991 article 0012. The fifteen index-file reference entries
+now have individual declaration excerpts. Keep the old-style argument
+declarations on separate lines below the function name. Join four
+physical breaks inside Korean parameter comments in MakeIndexFile,
+InsKey and DelKey. The next-part reference prints BeforePartKey in its
+declaration and retains that spelling. See the
+[reference entries](archive/pdf/1991-09/restoration/whole-issue/articles/0012/article.json).

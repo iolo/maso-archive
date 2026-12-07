@@ -434,6 +434,160 @@
         ],
         "format": "txt",
         "joins": []
+      },
+      "a-open-reference-declaration": {
+        "blocks": [
+          "a-open-reference"
+        ],
+        "block_kind": "prose",
+        "excerpt": "int OpenIndexFile(filename)\nchar *filename; /* 열어주고자 하는 인덱스 화일의 이름 */\n",
+        "format": "c",
+        "joins": []
+      },
+      "a-find-reference-declaration": {
+        "blocks": [
+          "a-find-reference"
+        ],
+        "block_kind": "prose",
+        "excerpt": "long FindKey(f, Key)\nint f; /* 찾고자 하는 키가 있는 인덱스 화일의 화일 핸들 */\nchar *Key; /* 찾고자 하는 인덱스 문자열 */\n",
+        "format": "c",
+        "joins": []
+      },
+      "a-beforepart-reference-declaration": {
+        "blocks": [
+          "a-beforepart-reference"
+        ],
+        "block_kind": "prose",
+        "excerpt": "long BeforePartKey(f, Key)\nint f; /* 인덱스 화일의 화일 핸들 */\nchar *Key; /* 찾고자 하는 인덱스 문자열 */\n",
+        "format": "c",
+        "joins": []
+      },
+      "a-p266-search-reference-declaration": {
+        "blocks": [
+          "a-p266-search-reference"
+        ],
+        "block_kind": "prose",
+        "excerpt": "long SearchKey(f, Key)\nint f; /* 찾고자 하는 키가 있는 인덱스 화일의 화일 핸들 */\nchar *Key; /* 찾고자 하는 인덱스 문자열 */\n",
+        "format": "c",
+        "joins": []
+      },
+      "a-p266-first-reference-declaration": {
+        "blocks": [
+          "a-p266-first-reference"
+        ],
+        "block_kind": "prose",
+        "excerpt": "long FirstKey(f)\nint f; /* 인덱스 화일의 화일 핸들 */\n",
+        "format": "c",
+        "joins": []
+      },
+      "a-p266-last-reference-declaration": {
+        "blocks": [
+          "a-p266-last-reference"
+        ],
+        "block_kind": "prose",
+        "excerpt": "long LastKey(f)\nint f; /* 인덱스 화일의 화일 핸들 */\n",
+        "format": "c",
+        "joins": []
+      },
+      "a-p266-before-reference-declaration": {
+        "blocks": [
+          "a-p266-before-reference"
+        ],
+        "block_kind": "prose",
+        "excerpt": "long BeforeKey(f)\nint f; /* 인덱스 화일의 화일 핸들 */\n",
+        "format": "c",
+        "joins": []
+      },
+      "a-p266-next-reference-declaration": {
+        "blocks": [
+          "a-p266-next-reference"
+        ],
+        "block_kind": "prose",
+        "excerpt": "long NextKey(f)\nint f; /* 인덱스 화일의 화일 핸들 */\n",
+        "format": "c",
+        "joins": []
+      },
+      "a-p266-part-reference-declaration": {
+        "blocks": [
+          "a-p266-part-reference"
+        ],
+        "block_kind": "prose",
+        "excerpt": "long PartKey(f, Key)\nint f; /* 찾고자 하는 키가 있는 인덱스 화일의 화일 핸들 */\nchar *Key; /* 찾고자 하는 인덱스 문자열 */\n",
+        "format": "c",
+        "joins": []
+      },
+      "a-p267-nextpart-reference-declaration": {
+        "blocks": [
+          "a-p267-nextpart-reference"
+        ],
+        "block_kind": "prose",
+        "excerpt": "long BeforePartKey(f, Key)\nint f; /* 인덱스 화일의 화일 핸들 */\nchar *Key; /* 찾고자 하는 인덱스 문자열 */\n",
+        "format": "c",
+        "joins": []
+      },
+      "a-p268-init-reference-declaration": {
+        "blocks": [
+          "a-p268-init-reference"
+        ],
+        "block_kind": "prose",
+        "excerpt": "InitIndex()\n",
+        "format": "c",
+        "joins": []
+      },
+      "a-p268-make-reference-declaration": {
+        "blocks": [
+          "a-p268-make-reference"
+        ],
+        "block_kind": "prose",
+        "excerpt": "int MakeIndexFile(filename, len, dupflag)\nchar *filename; /* 새로 만들고자 하는 인덱스 화일의 화일\n이름 */\nint len; /* 인덱스 키의 최대 길이 */\nint dupflag; /* 이 인덱스 화일에서 중복되는 키를 허용\n할 것인가? 허용하면 1, 아니면 0 */\n",
+        "format": "c",
+        "joins": [
+          {
+            "match": "화일\n이름",
+            "replacement": "화일 이름"
+          },
+          {
+            "match": "허용\n할",
+            "replacement": "허용할"
+          }
+        ]
+      },
+      "a-p269-close-reference-declaration": {
+        "blocks": [
+          "a-p269-close-reference"
+        ],
+        "block_kind": "prose",
+        "excerpt": "int CloseIndexFile(f)\nint f; /* 닫아 주고자 하는 인덱스 화일의 화일 핸들 */\n",
+        "format": "c",
+        "joins": []
+      },
+      "a-p269-ins-reference-declaration": {
+        "blocks": [
+          "a-p269-ins-reference"
+        ],
+        "block_kind": "prose",
+        "excerpt": "InsKey(f, Key, ref)\nint f; /* 삽입하고자 하는 인덱스 화일의 화일 핸들 */\nchar *Key; /* 삽입하고자 하는 인덱스 문자열 */\nlong ref; /* 데이타 화일에서 이 키를 갖고 있는 데이타의\n위치 */\n",
+        "format": "c",
+        "joins": [
+          {
+            "match": "데이타의\n위치",
+            "replacement": "데이타의 위치"
+          }
+        ]
+      },
+      "a-p269-del-reference-declaration": {
+        "blocks": [
+          "a-p269-del-reference"
+        ],
+        "block_kind": "prose",
+        "excerpt": "int DelKey(f, Key, ref)\nint f; /* 삭제하고자 하는 인덱스 화일의 화일 핸들 */\nchar *Key; /* 삭제하고자 하는 인덱스 문자열 */\nlong ref; /* 데이타 화일에서 이 키를 갖고 있는 데이타의\n위치 */\n",
+        "format": "c",
+        "joins": [
+          {
+            "match": "데이타의\n위치",
+            "replacement": "데이타의 위치"
+          }
+        ]
       }
     },
     "0014": {
