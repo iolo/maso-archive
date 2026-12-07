@@ -8177,3 +8177,10 @@ compiler transcript both place A in continuation column six on the
 second FORMAT row. Compiler row 8 starts STOP. Recorded Keep in both
 exports and retained the visible punctuation at the end of the LONG
 field. Verified the August PDF projections against the combined reader.
+
+October 1984 article 0019, square-root and intrinsic function examples.
+Recorded Keep for 18 fixed-form FORMAT continuations in the panel
+notes. The continuation markers include F, I, X, S and D as well as A.
+The square-root output separately shows the heading and values produced
+by FORMAT 34. Verified the regenerated October PDF exports against the
+combined reader.

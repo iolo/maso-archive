@@ -3392,6 +3392,9 @@
               "     A         F6.1,5X,F13.6)"
             ]
           }
+        ],
+        "notes": [
+          "Keep the A-marked continuation of FORMAT 34. The separate output panel prints its SQRT(A) heading and the pair of values on successive rows."
         ]
       },
       "square-root-output": {
@@ -3613,7 +3616,8 @@
           }
         ],
         "notes": [
-          "Printed output includes two NINT results without corresponding statements in the printed source, and gives -191 for ISIGN(-191,1). Retain both readings."
+          "Printed output includes two NINT results without corresponding statements in the printed source, and gives -191 for ISIGN(-191,1). Retain both readings.",
+          "Keep all 17 marked FORMAT continuations. F, I, X, S and D occur in column six as well as A. For labels 20 through 23 the continuation starts with a quoted function heading before the numeric descriptors."
         ]
       },
       "intrinsic-output": {
