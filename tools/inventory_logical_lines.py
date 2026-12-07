@@ -119,6 +119,7 @@ DEBUG_ROW = re.compile(
 Z80_ROW = re.compile(
     r'[ \t]*([0-9A-Fa-f]{4})(?:[ \t]*[-:][ \t]*|[ \t]+)'
     r'((?:[0-9A-Fa-f]{2}){1,4}|[0-9A-Fa-f]{2}(?:[ \t]+[0-9A-Fa-f]{2}){1,3})[ \t]+'
+    r'(?:\$(?i:\1):[ \t]+)?'  # Some rows repeat the address as an assembly label.
     r'(?:ADC|ADD|AND|BIT|CALL|CCF|CP|CPD|CPDR|CPI|CPIR|CPL|DAA|DEC|DI|DJNZ|EI|'
     r'EX|EXX|HALT|IM|IN|INC|IND|INDR|INI|INIR|JP|JR|LD|LDD|LDDR|LDI|LDIR|NEG|'
     r'NOP|OR|OTDR|OTIR|OUT|OUTD|OUTI|POP|PUSH|RES|RET|RETI|RETN|RL|RLA|RLC|'

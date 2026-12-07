@@ -5573,3 +5573,12 @@ at the backslash after `Improper or unknown`. The next row's indentation
 is inside the continued C string. The other two split output strings
 found by this check, in article 0026, already have explicit Keep records.
 Regenerating the volume reproduced its existing reader projection.
+
+September 1984 article 0034 and January 1985 article 0016. Some
+Z80 rows repeat their address as a label before the instruction, as
+in `6684 3D      $6684: DEC A`. Matching the label to the address
+and checking the byte count against the next row established 66
+additional Keep boundaries. Six belong to the conversion routine,
+six to the high-ASCII routine, 22 to List 3, and 32 to the January
+star disassembly. The reader audit covered 7,686 exports and retained
+all previously recorded addressed boundaries.
