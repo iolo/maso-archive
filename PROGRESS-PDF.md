@@ -5582,3 +5582,21 @@ additional Keep boundaries. Six belong to the conversion routine,
 six to the high-ASCII routine, 22 to List 3, and 32 to the January
 star disassembly. The reader audit covered 7,686 exports and retained
 all previously recorded addressed boundaries.
+
+September 1984 article 0034, page 238, and January 1985 article 0016,
+pages 128–131. Reviewed the rows outside the addressed spans in three
+Z80 listings. Keep the opening ORG directive on its own line in each.
+Its operand matches the first instruction address (6461H, 6684H and
+E0E0H respectively). Keep each standalone semicolon as a comment row.
+In every case with instructions on both sides, the preceding object's
+byte count leads exactly to the following instruction address.
+
+| Listing and archived evidence | Comment rows in export (one-based) | Boundaries reviewed, all Keep |
+| --- | --- | ---: |
+| Conversion routine, p238r02 | None | 26 of 26 |
+| High-ASCII routine, p238r04 | 12 | 20 of 20 |
+| Star disassembly, star-asm-128a-text through star-asm-131b-text | 13, 21, 60, 74, 128, 161, 172, 213, 243, 253, 292, 313, 323 | 322 of 322 |
+
+The last star comment follows the return at E2BEH and ends the listing.
+These dispositions cover the 368 boundaries between restored rows,
+including 30 at directives and comments outside the addressed spans.
