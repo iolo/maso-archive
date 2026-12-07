@@ -7744,3 +7744,10 @@ the col_min initializer to the local declaration in col_6. Recorded Keep
 for the paired coordinate definitions and rectangle diagram in part_pic.
 All 237 December reader exports matched the preceding reader with only
 the declaration join applied.
+
+December 1992 article 0014, XIMs and the page 237 debugging examples.
+Recorded Keep for 664 boundaries in four exports. The two for examples
+show the effect of braces and the read examples show how to inspect the
+return value. Both date-format calls in XIMs indent the arguments beneath
+the format string. Its help array has one menu entry per row. All 237
+December reader exports matched the previous build byte for byte.
