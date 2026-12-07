@@ -10335,3 +10335,13 @@ the row beginning 10010 DATAAF,20 follows 10000 DATAF2,F4. Requiring a
 comma and a second two-digit hex field identified 39 additional Keep
 boundaries across the four exports. Compared boundary positions across
 all 7,745 paper exports and verified every earlier BASIC Keep position.
+
+Collection check of punctuation-led BASIC fragments between numbered
+rows. In 2,133 reader BASIC exports, 11 such rows began with a comma,
+semicolon, plus, asterisk, slash or closing parenthesis. All 11 already
+have Uncertain evidence. Display-string padding accounts for ten
+(November 1983 mailing lines 7480 and 7500, June 1984 Clover & Diamond
+lines 10, 13, 15, 18, 20, 25 and 30, and July 1984 HOSTAGE line 1070).
+October 1987 article 0003 Listing 5 line 340 has a clipped expression
+between PEEK(AD+ and the next row's closing parenthesis. Retained the
+physical break in each case.
