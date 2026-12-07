@@ -926,55 +926,118 @@
         "items": [
           "dos"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "WATFOR>!dir b:\n\n Volume in drive B is LATTICE_V1\n Directory of B:\\\n\nSK       COM    36318   1-01-80   1:34a\nSKN      COM    30968   1-01-80   1:34a\nSKC      COM    26286   1-01-80   1:34a\nSKM      COM    16401   1-01-80   1:34a\nSK       HLP    43520  10-09-84   4:21p\nSKINST   COM    44971   7-23-84   4:53p\nSKINST   MSG     3456   7-12-84   2:03p\nREAD     ME!     2275  10-30-84   2:48p\nDIAL     DOC      980  10-17-84  11:25a\nTEST     ASM      436   1-01-80  12:10a\nDAEHYUK  AHN       31   1-01-80  12:09a\n       11 File(s)    150528 bytes free\nWATFOR>\nWATFOR>!skc",
+            "reason": "The directory command precedes headings, one file per row, the summary and returning WATFOR prompts."
+          }
+        ]
       },
       "display": {
         "items": [
           "display"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "DEBUG>display\nDEBUG>DIS 8:2\nDEBUG>display .\nDEBUG>dis -5:+12\nDEBUG>d 100:+14\nDEBUG>dis *",
+            "reason": "Each DEBUG prompt marks a separate input row, including additional values entered after SET."
+          }
+        ]
       },
       "goex": {
         "items": [
           "goex"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "DEBUG>go\nDEBUG>GO 12\nDEBUG>go -1\nDEBUG>go +2",
+            "reason": "Each DEBUG prompt marks a separate input row, including additional values entered after SET."
+          }
+        ]
       },
       "setex": {
         "items": [
           "setex"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "DEBUG>SET 1.5\nDEBUG>SET A 3.14159,2*4.234,7*65.1654\nDEBUG>set a 3.1415926\nDEBUG>4.243, -4.243\nDEBUG>7*56.2341\nDEBUG>set a(5) 73.33\nDEBUG>SET L .TRUE.\nDEBUG>SET C 'mbc'\nDEBUG>set c(4:6) 'fed'\nDEBUG>SET D(2)(4:5) 'hg'",
+            "reason": "Each DEBUG prompt marks a separate input row, including additional values entered after SET."
+          }
+        ]
       },
       "stopex": {
         "items": [
           "stopex"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "DEBUG>STOP 130\nDEBUG>stop .\nDEBUG>STO 10:20\nDEBUG>stop -5:+10\nDEBUG>stop calls\nDEBUG>sto off",
+            "reason": "Each DEBUG prompt marks a separate input row, including additional values entered after SET."
+          }
+        ]
       },
       "traceex": {
         "items": [
           "traceex"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "DEBUG>trace\nDEBUG>tr call\nDEBUG>TRAC 101:134\nDEBUG>TRACE -10:.\nDEBUG>trace 123\nDEBUG>TRA 99:+14\nDEBUG>trace off",
+            "reason": "Each DEBUG prompt marks a separate input row, including additional values entered after SET."
+          }
+        ]
       },
       "unitex": {
         "items": [
           "unitex"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "DEBUG>unit\n1   a:\\CUSTOM.REC\n6   TERMINAL\n5   TERMINAL\nDEBUG>UNIT 1\nFILE=    A:\\CUSTOM.REC\nRECL=    80\nBLANKS=  null\nSTATUS=  unknown\nACCESS=  sequential\nFORM=    formatted\nREC=     1\nIOSTAT=  0",
+            "reason": "Each query has a new prompt. The response lists one unit, property or typed variable per row."
+          }
+        ]
       },
       "varex": {
         "items": [
           "varex"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "DEBUG>?\nREAL          X(1:4500)    !<array>\nREAL          Y(1:4500)    !<array>\nINTEGER       M            !    12345\nINTEGER       JJ           !        4\nINTEGER       J            !     2999\nCHARACTER*9   A            !location\nCHARACTER*8   B(1:10)      !<array>\nDEBUG>?X(12)\nREAL          X(12)        ! 7.2765456\nDEBUG>?a(4:8)\nCHARACTER*5   A(4:8)       !ation\nDEBUG>?b(2)(3:4)\nCHARACTER*2   B(2)(3:4)    !od\nDEBUG>?M,J,X(11)\nINTEGER       M            !    12345\nINTEGER       J            !     2999\nREAL          X(11)        ! 3.2636464\nDEBUG>?(Z)M,J\nINTEGER       M            ! 000000435\nINTEGER       J            ! 000002422",
+            "reason": "Each query has a new prompt. The response lists one unit, property or typed variable per row."
+          }
+        ]
       },
       "logex": {
         "items": [
           "logex"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "DEBUG>logio\nlogging unit(s)6\nDEBUG>LOG 6 OFF\nDEBUG>log 2 on\nDEBUG>log 3\n\nDEBUG>GO\n2<This is record 1\n3>This is record 1\n2<this is record 2\n3>this is record 2",
+            "reason": "The prompts delimit logging commands. Unit and direction markers distinguish each record read or written."
+          }
+        ]
       },
       "readex": {
         "items": [
@@ -1000,6 +1063,13 @@
         "format": "txt",
         "omit_rows": [
           "리스트 1 : 디버거 사용예"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "WATFOR77/DEBUG/TYPE DEMO\n WATFOR-77 V1.3 - WATCOM Systems Inc.\n Licensee: University of Waterloo\n Report problems to: Glenn Anderson\n                     DCS\nWATFOR-77 V1.3 (c) 1985 - WATCOM Systems Inc. 86/05/01 00:07:28",
+            "reason": "The invocation precedes the startup banner, license and contact lines. DCS is aligned beneath the contact name."
+          }
         ]
       },
       "demo": {
@@ -1018,7 +1088,14 @@
           "prefix": "^(?: {5}[1-9] | {7})",
           "rows": 10,
           "keep_blank_rows": true
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "       *   DEMO PROGRAM\n     1         INTEGER I,J,SQR\n     2         DO I=0,2\n*EXTENSION* this DO loop form may not be supported by other compilers\n     3           J=SQR(I)\n     4           PRINT *,I,J\n     5         ENDDO\n     6         END\n\n     7           INTEGER FUNCTION SQR(N)\n     8           SQR=N*N\n     9           END",
+            "reason": "Numbered source statements run from 1 to 9. The extension diagnostic after statement 2 occupies a separate compiler-output row."
+          }
+        ]
       },
       "demo-debugger": {
         "items": [
@@ -1028,7 +1105,14 @@
           21,
           61
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "\nDebugger entered at MAIN PROGRAM\n2: DOI=0,2\nDEBUG>TRACE\nDEBUG>GO\n3: J=SQR(I)\nDebugger entered at SQR\n7: INTEGERFUNCTIONSQR(N)\n8: SQR=N*N\n9: END\nReturned from SQR\n4: PRINT*,I,J\n          0          0\n5: ENDDO\n3: J=SQR(I)\nDebugger entered at SQR\n7: INTEGERFUNCTIONSQR(N)\n8: SQR=N*N\n9: END\nReturned from SQR\n4: PRINT*,I,J\n          1          1\n5: ENDDO\n3: J=SQR(I)\nDebugger entered at SQR\n7: INTEGERFUNCTIONSQR(N)\n8: SQR=N*N\n9: END\nReturned from SQR\n4: PRINT*,I,J\n          2          4\n5: ENDDO\n6: END\nReturned from MAIN PROGRAM\n\nCompile time:              01.97   Execution time:       52.89\nSize of object code:         356   Number of extensions:     1\nSize of local data area(s):  133   Number of warnings:       0\nSize of global data area:      0   Number of errors:         0\nObject/Dynamic bytes free: 484518/2966   Statements Executed: 20",
+            "reason": "Statement numbers, function entry and return messages, printed pairs and final statistics occupy distinct trace rows."
+          }
+        ]
       },
       "output": {
         "items": [
@@ -1038,7 +1122,14 @@
           1,
           10
         ],
-        "format": "for"
+        "format": "for",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "      PRINT,X,Y,Z\n      PRINT*,X,Y,Z\n      PRINT '(3F12.6)',X,Y,Z\n      PRINT '    (F12.6) This is for X',X\n      PRINT 100,X,Y,Z\n  100 FORMAT(3F12.6)\n      WRITE(*,*)X,Y,Z\n      WRITE(6,200)X,Y,Z\n  200 FORMAT(3F12.6)",
+            "reason": "Each PRINT, WRITE and labeled FORMAT is a separate Fortran statement."
+          }
+        ]
       },
       "output-examples": {
         "items": [
@@ -1048,13 +1139,27 @@
           11,
           19
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "      PRINT '(''The number       is an integer'',TL19,''12345'')\"\n결과: The number 12345 is an integer\n      PRINT '(1H<,I5,SP,I5,SS,I5,1H>)',1,2,3\n결과: <    1   +2    3>\n      PRINT '(1H<,L3,L5,1H>)',.TRUE.,.FALSE.\n결과: <  T    F>\n      PRINT '(1H(,A5,A8,1H))','ABCDEFG','123'\n결과: (ABCDE     123)",
+            "reason": "Each PRINT statement is followed by a labeled result row."
+          }
+        ]
       },
       "guessform": {
         "items": [
           "guessform"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "GUESS [:block-label]\n  STATMENT(S)\nADMIT\n  STATMENT(S)\nADMIT\n    ⋮\nADMIT\n  STATMENT(S)\nEND GUESS",
+            "reason": "GUESS, ADMIT and END GUESS delimit the indented statement groups."
+          }
+        ]
       },
       "guessex": {
         "items": [

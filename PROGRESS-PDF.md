@@ -7207,3 +7207,9 @@ Keep 53 boundaries. The nested union uses one declaration per member,
 and the tagged assignment sets the type and integer value on separate
 rows. Each type test in the print example precedes its indented
 printf call. All 22 September reader outputs matched after regeneration.
+
+September 1987 article 0023, fifteen WATFOR-77 examples. Keep 166
+boundaries. Repeated DEBUG prompts identify separate input rows even
+when they supply further values to SET. In the demonstration listing,
+the compiler extension diagnostic sits between statements 2 and 3.
+All 22 September reader outputs matched after regeneration.
