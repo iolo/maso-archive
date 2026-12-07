@@ -9169,3 +9169,11 @@ listing exports whose statement numbers increase on every row. Counts
 include the March scan and PDF separately, each with 31 reviewed listings
 and 1,151 boundaries. Rebuilt the nine affected catalogs and compared all
 1,343 downloads byte for byte with their respective collection entries.
+
+1984–1985 addressed dump review. Verified 5,325 Keep boundaries in
+29 paper-derived exports by checking that each address advances by the
+preceding record length. March 1984 scan and PDF counts are separate.
+September 1984 애플 한글 has 1,088 such breaks from 0800 through 2A00.
+Its two previously reported glyph disagreements remain unverified.
+All 1,847 downloads rebuilt from the eleven affected catalogs matched
+their collection reader entries.

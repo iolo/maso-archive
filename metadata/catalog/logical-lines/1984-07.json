@@ -1120,7 +1120,8 @@
       },
       "digger-hex": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 35 breaks between addressed records. Each row address advances by the preceding record length, from 4000 through 4118."
       },
       "digger-monitor": {
         "format": "txt",

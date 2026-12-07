@@ -132,7 +132,8 @@
           "conclusion-interpreter-dump-c"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 511 breaks between addressed records. Each row address advances by the preceding record length, from 0000 through 1FF0."
       },
       "conclusion-support-dump-a": {
         "blocks": [
@@ -2848,14 +2849,16 @@
           "opening-additional-dump"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 2 breaks between addressed records. Each row address advances by the preceding record length, from 0300 through 0310."
       },
       "ending-snack-keyboard-dump": {
         "blocks": [
           "ending-snack-keyboard-dump"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 8 breaks between addressed records. Each row address advances by the preceding record length, from 0300 through 0340."
       },
       "opening-screen-code-image": {
         "format": "txt",
@@ -3115,7 +3118,8 @@
           "machine-byte-dump"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 2 breaks between addressed records. Each row address advances by the preceding record length, from 8000 through 8010."
       },
       "basic-loader": {
         "blocks": [

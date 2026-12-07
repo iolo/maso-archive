@@ -7360,7 +7360,8 @@
               "0830- 02 00 BC 00 00 00 FF FF"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep all 6 breaks between addressed records. Each row address advances by the preceding record length, from 0800 through 0830."
       },
       "ph211-figure11": {
         "anchor": "ending-figure11-caption",
@@ -7381,7 +7382,8 @@
               "0830- 02 00 BC 00 00 00 FF FF"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep all 6 breaks between addressed records. Each row address advances by the preceding record length, from 0800 through 0830."
       }
     },
     "0024": {

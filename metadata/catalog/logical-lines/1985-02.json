@@ -966,7 +966,8 @@
           "listing2"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 1 breaks between addressed records. Each row address advances by the preceding record length, from 1000 through 1008."
       },
       "apple-entry-code": {
         "blocks": [
@@ -7172,7 +7173,8 @@
           "dump76-right"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 164 breaks between addressed records. Each row address advances by the preceding record length, from 6000 through 6520."
       }
     }
   }

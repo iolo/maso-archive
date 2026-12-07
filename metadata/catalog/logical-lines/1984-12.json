@@ -1336,7 +1336,8 @@
           "ending-listing-shapes87"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 892 breaks between addressed records. Each row address advances by the preceding record length, from 6000 through 7BE0."
       }
     },
     "0009": {
@@ -1398,7 +1399,8 @@
           "ending-listing-hex97"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 1215 breaks between addressed records. Each row address advances by the preceding record length, from 4400 through 69F8."
       }
     },
     "0015": {

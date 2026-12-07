@@ -159,7 +159,8 @@
           "p54r01-text"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 80 breaks between addressed records. Each row address advances by the preceding record length, from 6000 through 6280."
       },
       "inferno-obj-hex": {
         "blocks": [
@@ -168,7 +169,8 @@
           "p54r05-text"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 138 breaks between addressed records. Each row address advances by the preceding record length, from 6290 through 66E0."
       }
     },
     "0011": {
@@ -188,7 +190,8 @@
           "p58r03-text"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 91 breaks between addressed records. Each row address advances by the preceding record length, from 554A through 5822."
       },
       "submarine-enemy-hex": {
         "blocks": [
@@ -197,14 +200,16 @@
           "p59r02-text"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 128 breaks between addressed records. Each row address advances by the preceding record length, from E500 through E900."
       },
       "submarine-background-hex": {
         "blocks": [
           "p59r04-text"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 49 breaks between addressed records. Each row address advances by the preceding record length, from F000 through F188."
       }
     },
     "0015": {
@@ -5936,7 +5941,8 @@
           "Keep all 1,088 boundaries, including the 20 panel transitions. The addressed rows advance by eight through the final row at 2A00.",
           "Unverified transcription at 0830 (p225r03): AB is retained. A8 is the other reported reading.",
           "Unverified transcription at 2989 (p231r03): the second byte of row 2988 is retained as 08. The left edge of the glyph is faint."
-        ]
+        ],
+        "boundary_review": "Keep all 1088 breaks between addressed records. Each row address advances by the preceding record length, from 0800 through 2A00."
       }
     },
     "0034": {

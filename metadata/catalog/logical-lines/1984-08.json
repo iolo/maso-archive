@@ -6447,7 +6447,8 @@
       },
       "mars-hex-correction": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 35 breaks between addressed records. Each row address advances by the preceding record length, from 4000 through 4118."
       },
       "yut-missing-dump": {
         "format": "txt",
@@ -6604,7 +6605,8 @@
       },
       "sweeping-shape-hex": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 207 breaks between addressed records. Each row address advances by the preceding record length, from 6000 through 6678."
       },
       "monitor-prompt": {
         "format": "txt",

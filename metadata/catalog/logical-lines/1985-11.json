@@ -2740,7 +2740,8 @@
           "listing3"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 3 breaks between addressed records. Each row address advances by the preceding record length, from 0800 through 0818."
       }
     },
     "0018": {
@@ -2814,7 +2815,8 @@
           "dump-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 3 breaks between addressed records. Each row address advances by the preceding record length, from 8000 through 8018."
       },
       "6502-code": {
         "blocks": [
@@ -2837,7 +2839,8 @@
           "checksum-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 3 breaks between addressed records. Each row address advances by the preceding record length, from 8000 through 8018."
       },
       "apple-code": {
         "blocks": [
