@@ -139,6 +139,8 @@ def project_numbered_panels(spec, corrections, folder):
             elif ('source_physical_text_rows' in source
                   and sum(bool(row) for row in rows) != source['source_physical_text_rows']):
                 raise ValueError(f"Transcript row count differs: {panel['region']}")
+            if panel.get('joins'):
+                rows = apply_joins('\n'.join(rows), panel, panel['region']).split('\n')
             output.extend(rows)
             continue
         numbers = source.get('printed_number_labels')
