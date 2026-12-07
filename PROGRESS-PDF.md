@@ -5845,3 +5845,13 @@ closes the listing before the assembler totals and symbol table.
 The 173-row assembly export matches each numbered source field.
 It uses the same pinned panels as the full report. The collection
 reader audit verified 7,736 exports.
+
+September 1984 article 0014 (TAK), February 1985 articles 0002
+(SPEED TEXT) and 0006 (ALE), and March 1985 article 0018 (RESTORE).
+Four assembly source exports contain respectively 216, 432, 579 and
+39 consecutively numbered rows. Keep numbered comments even when
+the assembler gives several the same address. The object-file banners
+fall outside the source sequence. In SPEED TEXT the unnumbered
+90E6 row carries two further object bytes between source rows 425
+and 426. The printout retains it. All 1,266 exported rows match
+their source fields and the reader audit verified 7,740 exports.

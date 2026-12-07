@@ -1824,6 +1824,29 @@
         ],
         "format": "txt",
         "joins": []
+      },
+      "ale-source": {
+        "blocks": [
+          "list1-0001-0069",
+          "list1-0070-0142",
+          "list1-0143-0215",
+          "list1-0216-0288",
+          "list1-0289-0361",
+          "list1-0362-0433",
+          "list1-0434-0506",
+          "list1-0507-0579"
+        ],
+        "format": "asm",
+        "joins": [],
+        "omit_rows": [
+          "SOURCE FILE: ALE",
+          "⟦dash band: count unknown⟧ NEXT OBJECT FILE NAME IS ALE.OBJ0"
+        ],
+        "scan_assembly_columns": {
+          "first": 1,
+          "prefix": "^[0-9A-F]{4}:(?:[0-9A-F]{2}(?: [0-9A-F]{2}){0,2})? +(?P<ordinal>\\d+)(?: |$)",
+          "rows": 579
+        }
       }
     },
     "0007": {
@@ -2712,6 +2735,46 @@
             "replacement": "50  PRINT CHR$ (4)\"BLOAD SPEED TEXT,A$8E00\""
           }
         ]
+      },
+      "speed-text-source": {
+        "blocks": [
+          "list1-sourceheader",
+          "list1-001-039",
+          "list1-040-068",
+          "list1-069",
+          "list1-070-076",
+          "list1-077-089",
+          "list1-090-097",
+          "list1-098-136",
+          "list1-137-157",
+          "list1-158-160",
+          "list1-161-164",
+          "list1-165-178",
+          "list1-179-192",
+          "list1-193-195",
+          "list1-196-219",
+          "list1-220-270",
+          "list1-271-294",
+          "list1-295-301",
+          "list1-302-305",
+          "list1-306-348",
+          "list1-349-401",
+          "list1-402-421",
+          "list1-422-432"
+        ],
+        "format": "asm",
+        "joins": [],
+        "omit_rows": [
+          "SOURCE FILE: SPEED TEXT SOURCE",
+          "⟦leader band⟧ NEXT OBJECT FILE NAME IS SPEED TEXT"
+        ],
+        "scan_assembly_columns": {
+          "first": 1,
+          "prefix": "^[0-9A-F]{4}:(?:[0-9A-F]{2}(?: [0-9A-F]{2}){0,2})? +(?P<ordinal>\\d+)(?: |$)",
+          "rows": 432,
+          "object_continuations": 1,
+          "continuation_pattern": "90E6:57 41"
+        }
       }
     },
     "0003": {

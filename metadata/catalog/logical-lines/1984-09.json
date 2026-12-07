@@ -405,6 +405,25 @@
         ],
         "format": "txt",
         "joins": []
+      },
+      "tak-source": {
+        "blocks": [
+          "p76r03-text",
+          "p77r01-text",
+          "p77r02-text"
+        ],
+        "format": "asm",
+        "joins": [],
+        "omit_rows": [
+          "SOURCE FILE: TAK",
+          "NEXT OBJECT FILE NAME IS TAK.OBJ0",
+          "*** SUCCESSFUL ASSEMBLY: NO ERRORS"
+        ],
+        "scan_assembly_columns": {
+          "first": 1,
+          "prefix": "^[0-9A-F]{4}:(?:[0-9A-F]{2}(?: [0-9A-F]{2}){0,2})? +(?P<ordinal>\\d+)(?: |$)",
+          "rows": 216
+        }
       }
     },
     "0018": {

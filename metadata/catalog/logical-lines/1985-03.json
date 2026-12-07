@@ -847,6 +847,22 @@
         ],
         "format": "txt",
         "joins": []
+      },
+      "restore-source": {
+        "blocks": [
+          "list2"
+        ],
+        "format": "asm",
+        "joins": [],
+        "omit_rows": [
+          "SOURCE FILE: RESTORE",
+          "⟦decorative band⟧ NEXT OBJECT FILE NAME IS RESTORE(N)"
+        ],
+        "scan_assembly_columns": {
+          "first": 1,
+          "prefix": "^[0-9A-F]{4}:(?:[0-9A-F]{2}(?: [0-9A-F]{2}){0,2})? +(?P<ordinal>\\d+)(?: |$)",
+          "rows": 39
+        }
       }
     },
     "0019": {
