@@ -134,9 +134,9 @@ def project_numbered_panels(spec, corrections, folder):
                 cells = [row.split('- ', 1) for row in dump]
                 if ([address for address, _ in cells] != source['source_dump_addresses']
                         or sum(len(bytes.fromhex(data)) for _, data in cells) != source['source_dump_bytes']
-                        or len([row for row in rows[:-len(dump)] if row]) != source['source_command_lines']):
+                        or len([row for row in rows[:-len(dump)] if row]) != source.get('source_command_lines', 0)):
                     raise ValueError(f"Dump layout differs: {panel['region']}")
-            elif len(rows) != source['source_physical_text_rows']:
+            elif sum(bool(row) for row in rows) != source['source_physical_text_rows']:
                 raise ValueError(f"Transcript row count differs: {panel['region']}")
             output.extend(rows)
             continue

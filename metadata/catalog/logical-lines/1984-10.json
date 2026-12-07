@@ -3680,6 +3680,168 @@
             ]
           }
         ]
+      },
+      "ph209-figure4": {
+        "anchor": "ending-figure4-caption",
+        "format": "txt",
+        "panel_index": "source_terminal_images",
+        "panels": [
+          {
+            "region": "ph209-figure4",
+            "segment": "ending",
+            "sha256": "6ef4c72bb6b759009070214b5c3308a20aa5dee6e674e83d60a7d712d5507c7c",
+            "transcript": [
+              "2049  19",
+              "2050  8",
+              "2051  0",
+              "2052  0",
+              "2053  178    2",
+              "2054  32",
+              "2055  75     K",
+              "2056  73     I",
+              "2057  77     M",
+              "2058  32",
+              "2059  71     G",
+              "2060  85     U",
+              "2061  89     Y",
+              "2062  32",
+              "2063  77     M",
+              "2064  65     A",
+              "2065  78     N",
+              "2066  0"
+            ]
+          }
+        ]
+      },
+      "ph209-figure5": {
+        "anchor": "ending-figure5-caption",
+        "format": "txt",
+        "panel_index": "source_terminal_images",
+        "panels": [
+          {
+            "region": "ph209-figure5",
+            "segment": "ending",
+            "sha256": "cc498657fdcacdfa3dd469362deeb552de01cb9ec07f1aaac29bae512d3045f3",
+            "transcript": [
+              "63999  REM",
+              "65535  REM KYUNG HEE UNIVERSITY",
+              "LEAST BYTE:0",
+              "MOST  BYTE:0",
+              "",
+              "63999  REM",
+              "0  REM KYUNG HEE UNIVERSITY"
+            ]
+          }
+        ]
+      },
+      "ph211-figure8": {
+        "anchor": "ending-figure8-caption",
+        "format": "txt",
+        "panel_index": "source_terminal_images",
+        "panels": [
+          {
+            "region": "ph211-figure8",
+            "segment": "ending",
+            "sha256": "1560cb3642488320ead7c077249a5bddb51096b5f1d5394e64b6ba7303eb15ca",
+            "heading": [
+              "DATA : PROGRAMMING TECHNIQUE (EDIT HIDDEN POKE)"
+            ],
+            "lines": [
+              {
+                "rows": [
+                  "0 DATA PROGRAMMING TECHNIQUE (EDIT HID",
+                  "DEN POKE)"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "1 START = 2048 + 6: HOME",
+              "2 VTAB 3: FOR I = 1 TO 40 .",
+              "3 PRINT \"DATA : \";: GET G$",
+              "4 POKE ST + I - 1, ASC (G$)",
+              {
+                "rows": [
+                  "5 HOME : RESTORE : READ R$: PRINT R$:P",
+                  "= PEEK ( - 16336) + PEEK ( - 163",
+                  "36)"
+                ],
+                "separators": [
+                  " ",
+                  ""
+                ]
+              },
+              "6 NEXT : PRINT : PRINT : LIST"
+            ]
+          }
+        ],
+        "notes": [
+          "A dot follows 40 in the output row for line 2. The source Listing 8 has no dot there; its identity as a typed character or print mark is uncertain."
+        ]
+      },
+      "ph211-figure9": {
+        "anchor": "ending-figure9-caption",
+        "format": "txt",
+        "panel_index": "source_terminal_images",
+        "panels": [
+          {
+            "region": "ph211-figure9",
+            "segment": "ending",
+            "sha256": "a5decbb86b9724e830814ef062e5194b9e2f0241fdacd0ac361f1855d4887034",
+            "transcript": [
+              "KYUNG HEE UNIVERSITY",
+              "KYUNG HEE UNIVERSITY",
+              "KYUNG HEE UNIVERSITY",
+              "KYUNG HEE UNIVERSITY",
+              "KYUNG HEE UNIVERSITY",
+              "KYUNG HEE UNIVERSITY",
+              "KYUNG HEE UNIVERSITY",
+              "KYUNG HEE UNIVERSITY"
+            ]
+          }
+        ]
+      },
+      "ph211-figure10": {
+        "anchor": "ending-figure10-caption",
+        "format": "txt",
+        "panel_index": "source_terminal_images",
+        "panels": [
+          {
+            "region": "ph211-figure10",
+            "segment": "ending",
+            "sha256": "d1e0216364c7852169bb0b162b7f1b5705d0966a151e2775c16df81b3979b65d",
+            "transcript": [
+              "0800- 00 22 08 00 00 B2 08 08",
+              "0808- 08 08 08 08 08 4B 59 55",
+              "0810- 4E 47 20 48 45 45 20 55",
+              "0818- 4E 49 56 45 52 53 49 54",
+              "0820- 59 00 2E 08 01 00 B9 32",
+              "0828- 30 34 39 2C 31 00 34 08",
+              "0830- 02 00 BC 00 00 00 FF FF"
+            ]
+          }
+        ]
+      },
+      "ph211-figure11": {
+        "anchor": "ending-figure11-caption",
+        "format": "txt",
+        "panel_index": "source_terminal_images",
+        "panels": [
+          {
+            "region": "ph211-figure11",
+            "segment": "ending",
+            "sha256": "5ebb1e3fcc7144194d3afa584884c69e8a4bb7756b73204b221842edc8158351",
+            "transcript": [
+              "0800- 00 01 08 00 00 B2 08 08",
+              "0808- 08 08 08 08 08 4B 59 55",
+              "0810- 4E 47 20 48 45 45 20 55",
+              "0818- 4E 49 56 45 52 53 49 54",
+              "0820- 59 00 2E 08 01 00 B9 32",
+              "0828- 30 34 39 2C 31 00 34 08",
+              "0830- 02 00 BC 00 00 00 FF FF"
+            ]
+          }
+        ]
       }
     }
   },
