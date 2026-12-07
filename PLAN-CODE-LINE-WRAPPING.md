@@ -202,3 +202,12 @@ bytes later. This establishes 698 additional Keep boundaries across
 the restored descriptions of September 1985 article 0001, figures
 11 (second panel), 14 and 15, to their existing listing exports.
 Instruction semantics and operand readings are outside this check.
+
+For monitor rows with a 6502 mnemonic and one to three separate hex
+byte cells, count those cells and compare the resulting next address
+with the following row. This includes single-byte return instructions
+with no operand. Comparing the old and new audit spans on the same
+7,653 exports established 3,651 additional Keep boundaries in 132
+exports across 30 paper witnesses. All previous addressed spans still
+hold. The check establishes row boundaries without validating opcode
+or operand readings.

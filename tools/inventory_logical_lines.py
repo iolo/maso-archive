@@ -81,12 +81,24 @@ Z80_ROW = re.compile(
 )
 
 
+# A 6502 monitor lists one to three object bytes in individual cells.
+MOS6502_ROW = re.compile(
+    r'[ \t]*([0-9A-Fa-f]{4})(?:[ \t]*[-:][ \t]*|[ \t]+)'
+    r'([0-9A-Fa-f]{2}(?:[ \t]+[0-9A-Fa-f]{2}){0,2})[ \t]+'
+    r'(?:ADC|AND|ASL|BCC|BCS|BEQ|BIT|BMI|BNE|BPL|BRK|BVC|BVS|CLC|CLD|CLI|CLV|'
+    r'CMP|CPX|CPY|DEC|DEX|DEY|EOR|INC|INX|INY|JMP|JSR|LDA|LDX|LDY|LSR|NOP|ORA|'
+    r'PHA|PHP|PLA|PLP|ROL|ROR|RTI|RTS|SBC|SEC|SED|SEI|STA|STX|STY|TAX|TAY|TSX|'
+    r'TXA|TXS|TYA)\b.*'
+)
+
+
 def addressed_boundaries(text):
     """Report only adjacent rows whose byte counts prove address progression."""
     spans = []
     previous_end = None
     for number, line in enumerate(text.splitlines(), 1):
-        match = MONITOR_ROW.fullmatch(line) or CHECKSUM_ROW.fullmatch(line)
+        match = (MONITOR_ROW.fullmatch(line) or CHECKSUM_ROW.fullmatch(line)
+                 or MOS6502_ROW.fullmatch(line))
         if match:
             segment = None
             address = int(match[1], 16)
