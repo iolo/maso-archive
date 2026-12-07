@@ -9138,3 +9138,11 @@ hex examples. The monitor addresses advance by the instruction lengths.
 The two 8000 examples have the same four records with and without
 checksums. Listing 7 ends with a partial record at 0820. All 118
 rebuilt December entries matched the collection reader.
+
+December 1985 articles 0002, 0017, 0018 and 0022. The assembler
+printout row numbers establish 4,512 Keep boundaries across twelve
+source exports. The disassembler and Styx Monitor printouts include
+41 and 20 additional unnumbered rows of emitted bytes, respectively.
+Article 0042 explicitly demonstrates a MACRO-80 printout, so its 28
+boundaries retain the addressed byte rows following MSG1. Rebuilt all
+118 December reader entries and matched them to the preceding build.

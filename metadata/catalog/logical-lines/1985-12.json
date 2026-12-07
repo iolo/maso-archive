@@ -105,7 +105,8 @@
           "step": 10,
           "rows": 31,
           "prefix": "(?P<ordinal>\\d{4})[ 0-9A-F]{13}",
-          "source_column": 17
+          "source_column": 17,
+          "boundary_review": "Keep all 30 breaks between printed source rows 1000 through 1300 in steps of 10."
         }
       },
       "table-18": {
@@ -118,7 +119,8 @@
           "step": 10,
           "rows": 95,
           "prefix": "(?P<ordinal>\\d{4})[ 0-9A-F]{13}",
-          "source_column": 17
+          "source_column": 17,
+          "boundary_review": "Keep all 94 breaks between printed source rows 1000 through 1940 in steps of 10."
         }
       },
       "table-19": {
@@ -144,7 +146,8 @@
           "step": 10,
           "rows": 32,
           "prefix": "(?P<ordinal>\\d{4})[ 0-9A-F]{13}",
-          "source_column": 17
+          "source_column": 17,
+          "boundary_review": "Keep all 31 breaks between printed source rows 1000 through 1310 in steps of 10."
         }
       },
       "table-22": {
@@ -170,7 +173,8 @@
           "step": 10,
           "rows": 71,
           "prefix": "(?P<ordinal>\\d{4})[ 0-9A-F]{13}",
-          "source_column": 17
+          "source_column": 17,
+          "boundary_review": "Keep all 70 breaks between printed source rows 1000 through 1700 in steps of 10."
         }
       },
       "table-25": {
@@ -183,7 +187,8 @@
           "step": 10,
           "rows": 17,
           "prefix": "(?P<ordinal>\\d{4})[ 0-9A-F]{13}",
-          "source_column": 17
+          "source_column": 17,
+          "boundary_review": "Keep all 16 breaks between printed source rows 1000 through 1160 in steps of 10."
         }
       },
       "bios-vdp": {
@@ -196,7 +201,8 @@
           "step": 1,
           "rows": 818,
           "prefix": "(?=[ ]*(?P<ordinal>\\d+) )[ 0-9A-F='*]{22}",
-          "source_column": 22
+          "source_column": 22,
+          "boundary_review": "Keep all 817 breaks between printed source rows 1 through 818 in steps of 1."
         }
       }
     },
@@ -447,7 +453,8 @@
         "scan_assembly_columns": {
           "first": 1,
           "rows": 751,
-          "prefix": "(?P<ordinal>\\d+) "
+          "prefix": "(?P<ordinal>\\d+) ",
+          "boundary_review": "Keep all 750 breaks between printed source rows 1 through 751 in steps of 1."
         }
       },
       "mini-dos-dump": {
@@ -475,7 +482,8 @@
           "rows": 1341,
           "prefix": "(?P<ordinal>\\d{4}) [0-9A-F]{4}(?: [0-9A-F]{2,8}(?= |$))?",
           "source_column": 21,
-          "object_continuations": 41
+          "object_continuations": 41,
+          "boundary_review": "Keep all 1340 breaks between printed source rows 0 through 1340 in steps of 1. The 41 unnumbered object-code continuation rows belong to the assembler printout."
         }
       },
       "input": {
@@ -488,7 +496,8 @@
           "rows": 279,
           "prefix": "(?P<ordinal>\\d{4}) [0-9A-F]{4}(?: [0-9A-F]{2,8}(?= |$))?",
           "source_column": 21,
-          "object_continuations": 0
+          "object_continuations": 0,
+          "boundary_review": "Keep all 278 breaks between printed source rows 0 through 278 in steps of 1."
         },
         "boundaries": [
           {
@@ -513,7 +522,8 @@
           "rows": 1071,
           "prefix": "(?P<ordinal>\\d{4}) [0-9A-F]{4}(?: [0-9A-F]{2,8}(?= |$))?",
           "source_column": 21,
-          "object_continuations": 20
+          "object_continuations": 20,
+          "boundary_review": "Keep all 1070 breaks between printed source rows 0 through 1070 in steps of 1. The 20 unnumbered object-code continuation rows belong to the assembler printout."
         },
         "boundaries": [
           {
@@ -533,7 +543,8 @@
         "scan_assembly_columns": {
           "first": 1,
           "rows": 9,
-          "prefix": ".{14}(?P<ordinal>\\d) "
+          "prefix": ".{14}(?P<ordinal>\\d) ",
+          "boundary_review": "Keep all 8 breaks between printed source rows 1 through 9 in steps of 1."
         }
       },
       "bell-z80": {
@@ -545,7 +556,8 @@
           "first": 1,
           "rows": 9,
           "prefix": "(?P<ordinal>\\d{4})  (?:[0-9A-F]{4}(?: [0-9A-F]{2})*)?",
-          "source_column": 22
+          "source_column": 22,
+          "boundary_review": "Keep all 8 breaks between printed source rows 1 through 9 in steps of 1."
         }
       },
       "apple-dump": {
@@ -848,7 +860,14 @@
           2,
           30
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "SAMPLE　MACRO-80 3.44　09-Dec-81　PAGE 1\n                   ;SAMPLE (PROGRAM TO SHOW OF BDOS FCN #9)\n                   ;\n                           TITLE   SAMPLE\n                           SUBTTL  STRING\n                   ;\n                           .Z80\n0000'                      ASEG\n                   ;\n                           ORG     0100H\n0005               BDOS    EQU     5\n0009               OUTSTR  EQU     9\n                   ;\n0100  0E 09                LD      C,OUTSTR ;PUT FCN # IN C REGISTER\n0102  11 010B              LD      DE,MSG1  ;PUT POINTER TO STRING IN DE\n0105  CD 0005              CALL    BDOS     ;CALL BDOS FCN #9\n0108  C3 0000              JP      0        ;RETURN TO CP/M OR MSXDOS\n                                            ;WITH WARM BOOT\n010B  4D 59 20 46  MSG1:   DEFB    'MY FIRST MACHINE LANGUAGE PROGRAM!$'\n010F  49 52 53 54\n0113  20 4D 41 43\n0117  48 49 4E 45\n011B  20 4C 41 4E\n011F  47 55 41 47\n0123  45 20 50 52\n0127  4F 47 52 41\n012B  4D 21 24\n                   ;\n                           END",
+            "reason": "This example shows the assembler printout. The indented comment starts with its own semicolon. MSG1 is a single DEFB statement, followed by separate addressed object-code rows from 010F through 012B."
+          }
+        ]
       }
     },
     "0043": {
