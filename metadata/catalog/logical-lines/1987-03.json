@@ -3,6 +3,341 @@
   "source": "scans",
   "layout": "reading-items",
   "articles": {
+    "0004": {
+      "ram-dump": {
+        "items": [
+          "ram-dump"
+        ],
+        "format": "txt"
+      },
+      "ram-asm1": {
+        "items": [
+          "ram-asm1"
+        ],
+        "format": "asm",
+        "numbered_rem_source": [
+          1000,
+          2490,
+          10
+        ]
+      },
+      "sort-loader": {
+        "items": [
+          "sort-loader"
+        ],
+        "format": "bas"
+      },
+      "sort-basic1": {
+        "items": [
+          "sort-basic1"
+        ],
+        "format": "bas"
+      },
+      "sort-asm1": {
+        "items": [
+          "sort-asm1"
+        ],
+        "format": "asm",
+        "numbered_rem_source": [
+          1020,
+          2070,
+          10
+        ]
+      },
+      "hang-demo": {
+        "items": [
+          "hang-demo"
+        ],
+        "format": "bas"
+      },
+      "hang-dump1": {
+        "items": [
+          "hang-dump1"
+        ],
+        "format": "txt"
+      },
+      "hang-asm1": {
+        "items": [
+          "hang-asm1"
+        ],
+        "format": "asm",
+        "numbered_rem_source": [
+          1000,
+          1550,
+          10
+        ]
+      },
+      "bank-loader": {
+        "items": [
+          "bank-loader"
+        ],
+        "format": "bas"
+      },
+      "bank-examples": {
+        "items": [
+          "bank-examples"
+        ],
+        "format": "txt"
+      },
+      "bank-source": {
+        "items": [
+          "bank-source"
+        ],
+        "format": "asm",
+        "omit_rows": [
+          "----- NEXT OBJECT FILE NAME IS BANK DOS.OBJ0",
+          "----- NEXT OBJECT FILE NAME IS BANK DOS.OBJ1",
+          "----- NEXT OBJECT FILE NAME IS BANK DOS.OBJ2"
+        ],
+        "scan_assembly_columns": {
+          "prefix": "[0-9A-F]{4}:[ A-F0-9]{12}(?P<ordinal> *\\d+) ",
+          "first": 1,
+          "rows": 40
+        }
+      },
+      "var-loader": {
+        "items": [
+          "var-loader"
+        ],
+        "format": "bas"
+      },
+      "var-ex1": {
+        "items": [
+          "var-ex1"
+        ],
+        "format": "bas"
+      },
+      "var-rose": {
+        "items": [
+          "var-rose"
+        ],
+        "format": "bas"
+      },
+      "var-ex2": {
+        "items": [
+          "var-ex2"
+        ],
+        "format": "bas"
+      },
+      "var-monitor": {
+        "items": [
+          "var-monitor"
+        ],
+        "format": "txt"
+      },
+      "var-source": {
+        "items": [
+          "var-source"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "[0-9A-F]{4}:[ A-F0-9]{11}(?P<ordinal> *\\d+) ",
+          "first": 1,
+          "rows": 19
+        }
+      },
+      "rel-loader": {
+        "items": [
+          "rel-loader"
+        ],
+        "format": "bas"
+      },
+      "rel-monitor": {
+        "items": [
+          "rel-monitor"
+        ],
+        "format": "txt"
+      },
+      "rel-source": {
+        "items": [
+          "rel-source"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "[0-9A-F]{4}:[ A-F0-9]{10}(?P<ordinal> *\\d+) ",
+          "first": 1,
+          "rows": 60
+        }
+      },
+      "ck-loader": {
+        "items": [
+          "ck-loader"
+        ],
+        "format": "bas"
+      },
+      "ck-test": {
+        "items": [
+          "ck-test"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          6
+        ],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "I = I +\n      0.1",
+            "replacement": "I = I + 0.1",
+            "reason": "The indented decimal continues the addition on line 10. Line 20 starts the next statement."
+          }
+        ]
+      },
+      "ck-session": {
+        "items": [
+          "ck-test"
+        ],
+        "item_rows": [
+          7,
+          11
+        ],
+        "format": "txt"
+      },
+      "ck-source": {
+        "items": [
+          "ck-source"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "[0-9A-F]{4}:[ A-F0-9]{10}(?P<ordinal> *\\d+) ",
+          "first": 1,
+          "rows": 56
+        }
+      },
+      "hd-loader": {
+        "items": [
+          "hd-loader"
+        ],
+        "format": "bas"
+      },
+      "hd-zero": {
+        "items": [
+          "hd-zero"
+        ],
+        "format": "txt"
+      },
+      "hd-dec": {
+        "items": [
+          "hd-dec"
+        ],
+        "format": "txt"
+      },
+      "hd-hex": {
+        "items": [
+          "hd-hex"
+        ],
+        "format": "txt"
+      },
+      "hd-source": {
+        "items": [
+          "hd-source"
+        ],
+        "format": "asm",
+        "omit_rows": [
+          "----- NEXT OBJECT FILE NAME IS MICRO ASSEMBLER.OBJ0"
+        ],
+        "scan_assembly_columns": {
+          "prefix": "[0-9A-F]{4}:[ A-F0-9]{10}(?P<ordinal> *\\d+) ",
+          "first": 1,
+          "rows": 35
+        }
+      },
+      "fn-loader": {
+        "items": [
+          "fn-loader"
+        ],
+        "format": "bas"
+      },
+      "fn-demo": {
+        "items": [
+          "fn-demo"
+        ],
+        "format": "bas"
+      },
+      "fn-source": {
+        "items": [
+          "fn-source"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "[0-9A-F]{4}:[ A-F0-9]{10}(?P<ordinal> *\\d+) ",
+          "first": 1,
+          "rows": 53
+        }
+      },
+      "ql-loader": {
+        "items": [
+          "ql-loader"
+        ],
+        "format": "bas"
+      },
+      "ql-source": {
+        "items": [
+          "ql-source"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d{4}):[ A-F0-9]{18}",
+          "first": 1000,
+          "step": 10,
+          "rows": 36
+        }
+      },
+      "in-loader": {
+        "items": [
+          "in-loader"
+        ],
+        "format": "bas"
+      },
+      "in-delete": {
+        "items": [
+          "in-delete"
+        ],
+        "format": "bas"
+      },
+      "in-source": {
+        "items": [
+          "in-source"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d{4}):[ A-F0-9]{13}",
+          "first": 1000,
+          "step": 10,
+          "rows": 33
+        }
+      },
+      "bi-loader": {
+        "items": [
+          "bi-loader"
+        ],
+        "format": "bas"
+      },
+      "bi-functions": {
+        "items": [
+          "bi-functions"
+        ],
+        "format": "txt"
+      },
+      "bi-output": {
+        "items": [
+          "bi-output"
+        ],
+        "format": "txt"
+      },
+      "bi-source": {
+        "items": [
+          "bi-source"
+        ],
+        "format": "asm"
+      },
+      "bi-demo": {
+        "items": [
+          "bi-demo"
+        ],
+        "format": "bas"
+      }
+    },
     "0008": {
       "ex1-repeated": {
         "items": [

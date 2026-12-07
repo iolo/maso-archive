@@ -141,3 +141,14 @@ first mapping table in Listing 6. The assembly download begins that
 table with eoh_map. All 202 files matched their reader entries.
 Articles 0004 and 0005, the figure and prose review, and the browser
 clipboard check remain.
+
+Article 0004 adds 42 exports from the first utility collection. The
+condition-check example wraps BASIC line 10 immediately after the plus
+sign. The scan shows the continuation beginning with 0.1 and the next
+statement numbered 20. Join with one space and keep the later RUN and
+two output rows in a transcript. The unusual printed CALL 809I remains.
+The assembly exports retain source labels, including JUMP1 and JUMP2
+beside the Insert Key listing's object bytes. Numbered comment wrappers
+and the assembler's object-file notices remain in the archive.
+All 244 exports across fifteen articles matched their reader entries.
+Article 0005 and the volume-wide checks remain.
