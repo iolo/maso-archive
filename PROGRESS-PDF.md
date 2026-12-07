@@ -7751,3 +7751,10 @@ show the effect of braces and the read examples show how to inspect the
 return value. Both date-format calls in XIMs indent the arguments beneath
 the format string. Its help array has one menu entry per row. All 237
 December reader exports matched the previous build byte for byte.
+
+December 1992 articles 0032, 0037, 0042 and 0044. Reviewed five
+listings and recorded Keep for 90 boundaries. The unnumbered BASIC
+module has distinct Type fields, Global declarations and comments.
+The page 416 DEBUG script supplies 000B on the row following RCX.
+Both E commands carry an explicit 0100 address. Preserved that reading.
+All 237 December reader exports matched the previous build byte for byte.

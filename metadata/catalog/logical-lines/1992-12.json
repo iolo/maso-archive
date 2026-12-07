@@ -3134,7 +3134,14 @@
           "b-p411-listing-right"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "'별도의 정의가 없는 한 모든 변수를 정수로 선언\nDefInt A-Z\n\n'C의 스트럭쳐에 해당\nType basic\n    name As String * 6   '교사 이름\n    item As String * 4   '과목 이름\n    time As String * 54  '시수 스트링\n    dum  As String * 14  '덤\n    nl   As String * 2   '라인 피드 문자열\nEnd Type\n\nType shakelimit\n    techercode As Integer\n    weekcode   As Integer\n    timecode   As Integer\nEnd Type\n\nGlobal bas As basic\nGlobal sha(100) As shakelimit\n\n'시수표 배열 선언\nGlobal sisu_time(45, 500)\n'시간표 배열 선언\nGlobal time_table(45, 100)\n\n'데이타 화일 패스\nGlobal path$\n'한 학년당 최대 학급수\nGlobal maxx\nGlobal animation\n\n'요일명\nGlobal weekname(8)                As String * 3\n'교사코드에 대한 교사명\nGlobal techername(-1 To 300)      As String * 6\n'교사코드에 대한 과목코드 스트링\nGlobal techeritem(-1 To 300)      As String * 15\n'교사코드에 대한 주당 수업시수\nGlobal techerweektime(-1 To 300)\n'과목코드에 대한 교사명\nGlobal item_techer(-1 To 500)     As String * 6\n'과목코드에 대한 과목명\nGlobal itemname(-1 To 500)        As String * 4\n'3시간 연속배정을 피하기 위한 배열\nGlobal t123(300)    As String * 8\n\n'과목코드에 대한 교사코드\nGlobal techercode(-1 To 500)\n'임시 변수\nGlobal maya, i, j, k\n'교사수, 과목수\n\nGlobal techercount, itemcount\n'시간 흔들기의 첫 요일과 끝 요일\nGlobal week1, week2\n'시수표와 시간표 바탕색\n\nGlobal Const paper = 7\n'고정된 시간색\nGlobal Const fixed = 9\n'배정된 시간색\nGlobal Const used = 11\n'현재 교사의 시간\nGlobal Const red = 12\n'사용 불가 시간색\nGlobal Const unuseable = 14",
+            "reason": "Each Type member and Global declaration occupies its own row. Apostrophes introduce complete comments, including the comments preceding the global constants."
+          }
+        ]
       }
     },
     "0034": {
@@ -3235,7 +3242,14 @@
           "p422-config-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "[386 Enh]\nEMMEXCLUDE=A000-CFFF",
+            "reason": "The bracketed section heading is followed by a separate configuration assignment."
+          }
+        ]
       }
     },
     "0042": {
@@ -3257,6 +3271,13 @@
             "match": "제 5 대 수칙 : 방위는 전쟁 시라도 반드시 5시 30분이면\n        퇴근한다.",
             "replacement": "제 5 대 수칙 : 방위는 전쟁 시라도 반드시 5시 30분이면 퇴근한다."
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "# include 〈연합군 본부〉\nvoid main ()\n{\n전쟁이 시작됐다.\n전쟁 시 방위는 다음 5대 수칙을 따른다.\nDO {\n제 1 대 수칙 : 방위는 전쟁시에 도시락을 흔들어 적의 레이다를 교란시킨다.\n제 2 대 수칙 : 방위는 전쟁 시에 적의 동사무소를 점령한다.\n제 3 대 수칙 : 방위는 적의 여부대를 만났을 때 몸으로 적의 부대를 무력화시킨다.\n제 4 대 수칙 : 방위는 적의 포로로 잡혀 적의 식량을 축낸다.\n제 5 대 수칙 : 방위는 전쟁 시라도 반드시 5시 30분이면 퇴근한다.\n    } while (전쟁이 끝날 때까지)\n전쟁을 이겼다 !!!\n}",
+            "reason": "Each numbered rule is a separate sentence inside the loop. The loop condition and final exclamation occupy separate rows."
+          }
         ]
       }
     },
@@ -3266,14 +3287,28 @@
           "p416-debug-script"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "N FOF.COM\nE 0100 B2 0C B4 05 CD 21 B8 00\nE 0100 4C CD 21\nRCX\n000B\nW\nQ",
+            "reason": "Each DEBUG command starts on its own row. The value 000B answers RCX. Both E commands explicitly give an address, including the repeated 0100."
+          }
+        ]
       },
       "p416-commands": {
         "blocks": [
           "p416-commands"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "MODE LPT1=COM1\n\nFOF\n\nMODE LPT1",
+            "reason": "The two MODE commands surround the FOF invocation. Blank rows separate the commands."
+          }
+        ]
       }
     }
   },
