@@ -3207,6 +3207,294 @@
         ]
       }
     },
+    "0047": {
+      "figure1": {
+        "blocks": [
+          "machine-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "poke-command": {
+        "blocks": [
+          "poke-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "save-basic-command": {
+        "blocks": [
+          "save-basic-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "save-data-command": {
+        "blocks": [
+          "save-data-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "list1-basic": {
+        "blocks": [
+          "basic-a",
+          "basic-b",
+          "basic-c",
+          "basic-d",
+          "basic-e",
+          "basic-f",
+          "basic-g",
+          "basic-h"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "9 IF PEEK ( &HA000 ) = 0 THEN CA\nLL &H27 : CALL &H2A",
+            "replacement": "9 IF PEEK ( &HA000 ) = 0 THEN CALL &H27 : CALL &H2A"
+          },
+          {
+            "match": "1100 TI = ( PEEK ( &H36 ) + PEEK\n( &H37 ) * 256 ) / 60",
+            "replacement": "1100 TI = ( PEEK ( &H36 ) + PEEK ( &H37 ) * 256 ) / 60"
+          },
+          {
+            "match": "1150 IF SCRN$ ( 24, 7, 2 ) = \"60\n\" THEN TM = TM + 1 : PO = 0 : LO",
+            "replacement": "1150 IF SCRN$ ( 24, 7, 2 ) = \"60\" THEN TM = TM + 1 : PO = 0 : LO"
+          },
+          {
+            "match": "1150 IF SCRN$ ( 24, 7, 2 ) = \"60\" THEN TM = TM + 1 : PO = 0 : LO\nCATE 24, 7 : PRINT\" 0\"",
+            "replacement": "1150 IF SCRN$ ( 24, 7, 2 ) = \"60\" THEN TM = TM + 1 : PO = 0 : LOCATE 24, 7 : PRINT\" 0\""
+          },
+          {
+            "match": "1200 IF PO = 0 THEN POKE &H36, 0\n, 0",
+            "replacement": "1200 IF PO = 0 THEN POKE &H36, 0, 0"
+          },
+          {
+            "match": "1240 IF Q$ = \"I\" THEN GX = LX :\nGY = LY : LY = LY - 2 : CO = 1",
+            "replacement": "1240 IF Q$ = \"I\" THEN GX = LX : GY = LY : LY = LY - 2 : CO = 1"
+          },
+          {
+            "match": "1250 IF Q$ = \"K\" THEN GX = LX :\nGY = LY : LY = LY + 2 : CO = 1",
+            "replacement": "1250 IF Q$ = \"K\" THEN GX = LX : GY = LY : LY = LY + 2 : CO = 1"
+          },
+          {
+            "match": "1260 IF Q$ = \"J\" THEN GX = LX :\nGY = LY : LX = LX - 2 : CO = 1",
+            "replacement": "1260 IF Q$ = \"J\" THEN GX = LX : GY = LY : LX = LX - 2 : CO = 1"
+          },
+          {
+            "match": "1270 IF Q$ = \"L\" THEN GX = LX :\nGY = LY : LX = LX + 2 : CO = 1",
+            "replacement": "1270 IF Q$ = \"L\" THEN GX = LX : GY = LY : LX = LX + 2 : CO = 1"
+          },
+          {
+            "match": "1280 IF Q$ = \"H\" THEN SCREEN 2,\n2, 1 : GOSUB 2410 : PLAY 200 : P",
+            "replacement": "1280 IF Q$ = \"H\" THEN SCREEN 2, 2, 1 : GOSUB 2410 : PLAY 200 : P"
+          },
+          {
+            "match": "1280 IF Q$ = \"H\" THEN SCREEN 2, 2, 1 : GOSUB 2410 : PLAY 200 : P\nLAY \"GGGFEGGAFA+CAGGAFA+CBAGAGEC",
+            "replacement": "1280 IF Q$ = \"H\" THEN SCREEN 2, 2, 1 : GOSUB 2410 : PLAY 200 : PLAY \"GGGFEGGAFA+CAGGAFA+CBAGAGEC"
+          },
+          {
+            "match": "1280 IF Q$ = \"H\" THEN SCREEN 2, 2, 1 : GOSUB 2410 : PLAY 200 : PLAY \"GGGFEGGAFA+CAGGAFA+CBAGAGEC\nEGGGAB+C\" : SCREEN 1, 1, 1",
+            "replacement": "1280 IF Q$ = \"H\" THEN SCREEN 2, 2, 1 : GOSUB 2410 : PLAY 200 : PLAY \"GGGFEGGAFA+CAGGAFA+CBAGAGECEGGGAB+C\" : SCREEN 1, 1, 1"
+          },
+          {
+            "match": "1290 IF Q$=\"I\" AND SCRN$(LX,LY+1\n,1)=\"⟦테두리검사1⟧\" OR Q$=\"K\" AND SCRN$(LX,L",
+            "replacement": "1290 IF Q$=\"I\" AND SCRN$(LX,LY+1,1)=\"⟦테두리검사1⟧\" OR Q$=\"K\" AND SCRN$(LX,L"
+          },
+          {
+            "match": "1290 IF Q$=\"I\" AND SCRN$(LX,LY+1,1)=\"⟦테두리검사1⟧\" OR Q$=\"K\" AND SCRN$(LX,L\nY,1)=\"⟦테두리검사2⟧\" OR Q$=\"J\" AND SCRN$(LX+",
+            "replacement": "1290 IF Q$=\"I\" AND SCRN$(LX,LY+1,1)=\"⟦테두리검사1⟧\" OR Q$=\"K\" AND SCRN$(LX,LY,1)=\"⟦테두리검사2⟧\" OR Q$=\"J\" AND SCRN$(LX+"
+          },
+          {
+            "match": "1290 IF Q$=\"I\" AND SCRN$(LX,LY+1,1)=\"⟦테두리검사1⟧\" OR Q$=\"K\" AND SCRN$(LX,LY,1)=\"⟦테두리검사2⟧\" OR Q$=\"J\" AND SCRN$(LX+\n1,LY,1)=\"⟦테두리검사3⟧\" OR Q$=\"L\" AND SCRN$(",
+            "replacement": "1290 IF Q$=\"I\" AND SCRN$(LX,LY+1,1)=\"⟦테두리검사1⟧\" OR Q$=\"K\" AND SCRN$(LX,LY,1)=\"⟦테두리검사2⟧\" OR Q$=\"J\" AND SCRN$(LX+1,LY,1)=\"⟦테두리검사3⟧\" OR Q$=\"L\" AND SCRN$("
+          },
+          {
+            "match": "1290 IF Q$=\"I\" AND SCRN$(LX,LY+1,1)=\"⟦테두리검사1⟧\" OR Q$=\"K\" AND SCRN$(LX,LY,1)=\"⟦테두리검사2⟧\" OR Q$=\"J\" AND SCRN$(LX+1,LY,1)=\"⟦테두리검사3⟧\" OR Q$=\"L\" AND SCRN$(\nLX,LY,1)=\"⟦테두리검사4⟧\" THEN LX = XX : LY =",
+            "replacement": "1290 IF Q$=\"I\" AND SCRN$(LX,LY+1,1)=\"⟦테두리검사1⟧\" OR Q$=\"K\" AND SCRN$(LX,LY,1)=\"⟦테두리검사2⟧\" OR Q$=\"J\" AND SCRN$(LX+1,LY,1)=\"⟦테두리검사3⟧\" OR Q$=\"L\" AND SCRN$(LX,LY,1)=\"⟦테두리검사4⟧\" THEN LX = XX : LY ="
+          },
+          {
+            "match": "1290 IF Q$=\"I\" AND SCRN$(LX,LY+1,1)=\"⟦테두리검사1⟧\" OR Q$=\"K\" AND SCRN$(LX,LY,1)=\"⟦테두리검사2⟧\" OR Q$=\"J\" AND SCRN$(LX+1,LY,1)=\"⟦테두리검사3⟧\" OR Q$=\"L\" AND SCRN$(LX,LY,1)=\"⟦테두리검사4⟧\" THEN LX = XX : LY =\nYY : BEEP : GOTO 1060",
+            "replacement": "1290 IF Q$=\"I\" AND SCRN$(LX,LY+1,1)=\"⟦테두리검사1⟧\" OR Q$=\"K\" AND SCRN$(LX,LY,1)=\"⟦테두리검사2⟧\" OR Q$=\"J\" AND SCRN$(LX+1,LY,1)=\"⟦테두리검사3⟧\" OR Q$=\"L\" AND SCRN$(LX,LY,1)=\"⟦테두리검사4⟧\" THEN LX = XX : LY = YY : BEEP : GOTO 1060"
+          },
+          {
+            "match": "1310 IF SCRN$(4,4,8)=\"⟦그림검사1⟧\"\nAND SCRN$(4,5,8)=\"⟦그림검사2⟧\" AND",
+            "replacement": "1310 IF SCRN$(4,4,8)=\"⟦그림검사1⟧\" AND SCRN$(4,5,8)=\"⟦그림검사2⟧\" AND"
+          },
+          {
+            "match": "1310 IF SCRN$(4,4,8)=\"⟦그림검사1⟧\" AND SCRN$(4,5,8)=\"⟦그림검사2⟧\" AND\nSCRN$(4,6,8)=\"⟦그림검사3⟧\" AND SCRN",
+            "replacement": "1310 IF SCRN$(4,4,8)=\"⟦그림검사1⟧\" AND SCRN$(4,5,8)=\"⟦그림검사2⟧\" AND SCRN$(4,6,8)=\"⟦그림검사3⟧\" AND SCRN"
+          },
+          {
+            "match": "1310 IF SCRN$(4,4,8)=\"⟦그림검사1⟧\" AND SCRN$(4,5,8)=\"⟦그림검사2⟧\" AND SCRN$(4,6,8)=\"⟦그림검사3⟧\" AND SCRN\n$(4,7,8)=\"⟦그림검사4⟧\" AND SCRN$(4,",
+            "replacement": "1310 IF SCRN$(4,4,8)=\"⟦그림검사1⟧\" AND SCRN$(4,5,8)=\"⟦그림검사2⟧\" AND SCRN$(4,6,8)=\"⟦그림검사3⟧\" AND SCRN$(4,7,8)=\"⟦그림검사4⟧\" AND SCRN$(4,"
+          },
+          {
+            "match": "1310 IF SCRN$(4,4,8)=\"⟦그림검사1⟧\" AND SCRN$(4,5,8)=\"⟦그림검사2⟧\" AND SCRN$(4,6,8)=\"⟦그림검사3⟧\" AND SCRN$(4,7,8)=\"⟦그림검사4⟧\" AND SCRN$(4,\n8,8)=\"⟦그림검사5⟧\" AND SCRN$(4,9,8)",
+            "replacement": "1310 IF SCRN$(4,4,8)=\"⟦그림검사1⟧\" AND SCRN$(4,5,8)=\"⟦그림검사2⟧\" AND SCRN$(4,6,8)=\"⟦그림검사3⟧\" AND SCRN$(4,7,8)=\"⟦그림검사4⟧\" AND SCRN$(4,8,8)=\"⟦그림검사5⟧\" AND SCRN$(4,9,8)"
+          },
+          {
+            "match": "1310 IF SCRN$(4,4,8)=\"⟦그림검사1⟧\" AND SCRN$(4,5,8)=\"⟦그림검사2⟧\" AND SCRN$(4,6,8)=\"⟦그림검사3⟧\" AND SCRN$(4,7,8)=\"⟦그림검사4⟧\" AND SCRN$(4,8,8)=\"⟦그림검사5⟧\" AND SCRN$(4,9,8)\n=\"⟦그림검사6⟧\" THEN 1320 ELSE 1060",
+            "replacement": "1310 IF SCRN$(4,4,8)=\"⟦그림검사1⟧\" AND SCRN$(4,5,8)=\"⟦그림검사2⟧\" AND SCRN$(4,6,8)=\"⟦그림검사3⟧\" AND SCRN$(4,7,8)=\"⟦그림검사4⟧\" AND SCRN$(4,8,8)=\"⟦그림검사5⟧\" AND SCRN$(4,9,8)=\"⟦그림검사6⟧\" THEN 1320 ELSE 1060"
+          },
+          {
+            "match": "⟦그림검사7뒤⟧\" AND SCRN$ ( 4, 11, 8 ) =\n\"⟦그림검사8⟧\" THEN 1940",
+            "replacement": "⟦그림검사7뒤⟧\" AND SCRN$ ( 4, 11, 8 ) = \"⟦그림검사8⟧\" THEN 1940"
+          },
+          {
+            "match": "1360 P2$ = SCRN$ ( LX, LY + 1 ,\n2 )",
+            "replacement": "1360 P2$ = SCRN$ ( LX, LY + 1 , 2 )"
+          },
+          {
+            "match": "1600 LINE ( 0, 0 ) - ( 31, 15 ),\n\"⟦LINE문자1600⟧\", BF",
+            "replacement": "1600 LINE ( 0, 0 ) - ( 31, 15 ), \"⟦LINE문자1600⟧\", BF"
+          },
+          {
+            "match": "1610 LINE ( 0, 0 ) - ( 31, 15 ),\n\"0\", B",
+            "replacement": "1610 LINE ( 0, 0 ) - ( 31, 15 ), \"0\", B"
+          },
+          {
+            "match": "1630 LINE ( 19, 5 ) - ( 28, 9 ),\n\" \", BF",
+            "replacement": "1630 LINE ( 19, 5 ) - ( 28, 9 ), \" \", BF"
+          },
+          {
+            "match": "1660 LINE ( 19, 5 ) - ( 28, 9 ),\n\"⟦LINE문자1660⟧\", B",
+            "replacement": "1660 LINE ( 19, 5 ) - ( 28, 9 ), \"⟦LINE문자1660⟧\", B"
+          },
+          {
+            "match": "1720 FOR I = 1 TO 100 : NEXT I :\nBEEP",
+            "replacement": "1720 FOR I = 1 TO 100 : NEXT I : BEEP"
+          },
+          {
+            "match": "1820 RN = INT ( RND ( 0 ) * 4 )\n+ 1",
+            "replacement": "1820 RN = INT ( RND ( 0 ) * 4 ) + 1"
+          },
+          {
+            "match": "1840 IF RN = 1 THEN GX = LX : GY\n= LY : LY = LY - 2 : CO = 1",
+            "replacement": "1840 IF RN = 1 THEN GX = LX : GY = LY : LY = LY - 2 : CO = 1"
+          },
+          {
+            "match": "1850 IF RN = 2 THEN GX = LX : GY\n= LY : LX = LX + 2 : CO = 1",
+            "replacement": "1850 IF RN = 2 THEN GX = LX : GY = LY : LX = LX + 2 : CO = 1"
+          },
+          {
+            "match": "1860 IF RN = 3 THEN GX = LX : GY\n= LY : LX = LX - 2 : CO = 1",
+            "replacement": "1860 IF RN = 3 THEN GX = LX : GY = LY : LX = LX - 2 : CO = 1"
+          },
+          {
+            "match": "1870 IF RN = 4 THEN GX = LX : GY\n= LY : LY = LY + 2 : CO = 1",
+            "replacement": "1870 IF RN = 4 THEN GX = LX : GY = LY : LY = LY + 2 : CO = 1"
+          },
+          {
+            "match": "1890 IF RN = 1 AND SCRN$ ( LX, L\nY + 1, 1 ) = \"⟦테두리검사5⟧\" OR RN = 2 AND S",
+            "replacement": "1890 IF RN = 1 AND SCRN$ ( LX, LY + 1, 1 ) = \"⟦테두리검사5⟧\" OR RN = 2 AND S"
+          },
+          {
+            "match": "1890 IF RN = 1 AND SCRN$ ( LX, LY + 1, 1 ) = \"⟦테두리검사5⟧\" OR RN = 2 AND S\nCRN$ ( LX, LY, 1 ) = \"⟦테두리검사6⟧\" OR RN =",
+            "replacement": "1890 IF RN = 1 AND SCRN$ ( LX, LY + 1, 1 ) = \"⟦테두리검사5⟧\" OR RN = 2 AND SCRN$ ( LX, LY, 1 ) = \"⟦테두리검사6⟧\" OR RN ="
+          },
+          {
+            "match": "1890 IF RN = 1 AND SCRN$ ( LX, LY + 1, 1 ) = \"⟦테두리검사5⟧\" OR RN = 2 AND SCRN$ ( LX, LY, 1 ) = \"⟦테두리검사6⟧\" OR RN =\n3 AND SCRN$ ( LX + 1, LY, 1 ) =",
+            "replacement": "1890 IF RN = 1 AND SCRN$ ( LX, LY + 1, 1 ) = \"⟦테두리검사5⟧\" OR RN = 2 AND SCRN$ ( LX, LY, 1 ) = \"⟦테두리검사6⟧\" OR RN = 3 AND SCRN$ ( LX + 1, LY, 1 ) ="
+          },
+          {
+            "match": "1890 IF RN = 1 AND SCRN$ ( LX, LY + 1, 1 ) = \"⟦테두리검사5⟧\" OR RN = 2 AND SCRN$ ( LX, LY, 1 ) = \"⟦테두리검사6⟧\" OR RN = 3 AND SCRN$ ( LX + 1, LY, 1 ) =\n\"⟦테두리검사7⟧\" OR RN = 4 AND SCRN$ ( LX, L",
+            "replacement": "1890 IF RN = 1 AND SCRN$ ( LX, LY + 1, 1 ) = \"⟦테두리검사5⟧\" OR RN = 2 AND SCRN$ ( LX, LY, 1 ) = \"⟦테두리검사6⟧\" OR RN = 3 AND SCRN$ ( LX + 1, LY, 1 ) = \"⟦테두리검사7⟧\" OR RN = 4 AND SCRN$ ( LX, L"
+          },
+          {
+            "match": "1890 IF RN = 1 AND SCRN$ ( LX, LY + 1, 1 ) = \"⟦테두리검사5⟧\" OR RN = 2 AND SCRN$ ( LX, LY, 1 ) = \"⟦테두리검사6⟧\" OR RN = 3 AND SCRN$ ( LX + 1, LY, 1 ) = \"⟦테두리검사7⟧\" OR RN = 4 AND SCRN$ ( LX, L\nY, 1 ) = \"⟦테두리검사8⟧\" THEN LX = XX : LY =",
+            "replacement": "1890 IF RN = 1 AND SCRN$ ( LX, LY + 1, 1 ) = \"⟦테두리검사5⟧\" OR RN = 2 AND SCRN$ ( LX, LY, 1 ) = \"⟦테두리검사6⟧\" OR RN = 3 AND SCRN$ ( LX + 1, LY, 1 ) = \"⟦테두리검사7⟧\" OR RN = 4 AND SCRN$ ( LX, LY, 1 ) = \"⟦테두리검사8⟧\" THEN LX = XX : LY ="
+          },
+          {
+            "match": "1890 IF RN = 1 AND SCRN$ ( LX, LY + 1, 1 ) = \"⟦테두리검사5⟧\" OR RN = 2 AND SCRN$ ( LX, LY, 1 ) = \"⟦테두리검사6⟧\" OR RN = 3 AND SCRN$ ( LX + 1, LY, 1 ) = \"⟦테두리검사7⟧\" OR RN = 4 AND SCRN$ ( LX, LY, 1 ) = \"⟦테두리검사8⟧\" THEN LX = XX : LY =\nYY : GOTO 1800",
+            "replacement": "1890 IF RN = 1 AND SCRN$ ( LX, LY + 1, 1 ) = \"⟦테두리검사5⟧\" OR RN = 2 AND SCRN$ ( LX, LY, 1 ) = \"⟦테두리검사6⟧\" OR RN = 3 AND SCRN$ ( LX + 1, LY, 1 ) = \"⟦테두리검사7⟧\" OR RN = 4 AND SCRN$ ( LX, LY, 1 ) = \"⟦테두리검사8⟧\" THEN LX = XX : LY = YY : GOTO 1800"
+          },
+          {
+            "match": "1940 LINE ( 0, 0 ) - ( 31, 15 ),\n\" \", B",
+            "replacement": "1940 LINE ( 0, 0 ) - ( 31, 15 ), \" \", B"
+          },
+          {
+            "match": "1960 LINE ( M1, M1 ) - ( 31 - M1\n, 15 - M1 ), \" \", 0, B",
+            "replacement": "1960 LINE ( M1, M1 ) - ( 31 - M1, 15 - M1 ), \" \", 0, B"
+          },
+          {
+            "match": "1970 LINE ( M, M ) - ( 31 - M, 1\n5 - M ), \"0\", 1, B",
+            "replacement": "1970 LINE ( M, M ) - ( 31 - M, 15 - M ), \"0\", 1, B"
+          },
+          {
+            "match": "2050 LINE ( M, M ) - ( 31 - M, 1\n5 - M ), \" \", 0, B",
+            "replacement": "2050 LINE ( M, M ) - ( 31 - M, 15 - M ), \" \", 0, B"
+          },
+          {
+            "match": "2060 IF PEEK ( &H554A ) = &HFF T\nHEN CALL &H13B0 : CGINIT",
+            "replacement": "2060 IF PEEK ( &H554A ) = &HFF THEN CALL &H13B0 : CGINIT"
+          },
+          {
+            "match": "2150 IF X > 31 THEN Y = Y + 2 :\nX = 19",
+            "replacement": "2150 IF X > 31 THEN Y = Y + 2 : X = 19"
+          },
+          {
+            "match": "2170 IF PR$ = \"x\" THEN LOCATE X,\nY : PRINT TM ; : X = 25",
+            "replacement": "2170 IF PR$ = \"x\" THEN LOCATE X, Y : PRINT TM ; : X = 25"
+          },
+          {
+            "match": "2180 IF PR$ = \"y\" THEN LOCATE X,\nY : PRINT INT ( TS ) ; : X = 29",
+            "replacement": "2180 IF PR$ = \"y\" THEN LOCATE X, Y : PRINT INT ( TS ) ; : X = 29"
+          },
+          {
+            "match": "2210 IF S = 32 THEN X = 15 : Y =\n9",
+            "replacement": "2210 IF S = 32 THEN X = 15 : Y = 9"
+          },
+          {
+            "match": "2270 IF YN$ <> \"Y\" AND YN$ <> \"N\n\" THEN 2250",
+            "replacement": "2270 IF YN$ <> \"Y\" AND YN$ <> \"N\" THEN 2250"
+          },
+          {
+            "match": "2280 IF YN$ = \"Y\" THEN CLEAR : G\nOTO 2890",
+            "replacement": "2280 IF YN$ = \"Y\" THEN CLEAR : GOTO 2890"
+          },
+          {
+            "match": "2900 INPUT \"HOW MANY MIXING [20<\nX>60]:\", RD",
+            "replacement": "2900 INPUT \"HOW MANY MIXING [20<X>60]:\", RD"
+          },
+          {
+            "match": "2910 IF RD < 20 OR RD > 60 THEN\nLOCATE 0, 14 : PRINT SPC ( 31 )",
+            "replacement": "2910 IF RD < 20 OR RD > 60 THEN LOCATE 0, 14 : PRINT SPC ( 31 )"
+          },
+          {
+            "match": "2910 IF RD < 20 OR RD > 60 THEN LOCATE 0, 14 : PRINT SPC ( 31 )\n: GOTO 2890",
+            "replacement": "2910 IF RD < 20 OR RD > 60 THEN LOCATE 0, 14 : PRINT SPC ( 31 ) : GOTO 2890"
+          },
+          {
+            "match": "2990 DATA A2,A,A,A,G,F,F,E,D,D,F\n,A,+D,+D,+D,+C,#A,#A,A,G,G,A,#A,",
+            "replacement": "2990 DATA A2,A,A,A,G,F,F,E,D,D,F,A,+D,+D,+D,+C,#A,#A,A,G,G,A,#A,"
+          },
+          {
+            "match": "2990 DATA A2,A,A,A,G,F,F,E,D,D,F,A,+D,+D,+D,+C,#A,#A,A,G,G,A,#A,\nA,#A,A,+#C,#A,A,A,G,F,F,#E,D,E,E",
+            "replacement": "2990 DATA A2,A,A,A,G,F,F,E,D,D,F,A,+D,+D,+D,+C,#A,#A,A,G,G,A,#A,A,#A,A,+#C,#A,A,A,G,F,F,#E,D,E,E"
+          },
+          {
+            "match": "2990 DATA A2,A,A,A,G,F,F,E,D,D,F,A,+D,+D,+D,+C,#A,#A,A,G,G,A,#A,A,#A,A,+#C,#A,A,A,G,F,F,#E,D,E,E\n,E,E,E,E,E,G,F,#E,D,D,D,D,D5",
+            "replacement": "2990 DATA A2,A,A,A,G,F,F,E,D,D,F,A,+D,+D,+D,+C,#A,#A,A,G,G,A,#A,A,#A,A,+#C,#A,A,A,G,F,F,#E,D,E,E,E,E,E,E,E,G,F,#E,D,D,D,D,D5"
+          }
+        ]
+      },
+      "list2-hex": {
+        "blocks": [
+          "hex-a",
+          "hex-b",
+          "hex-c",
+          "hex-d",
+          "hex-e",
+          "hex-f",
+          "hex-g",
+          "hex-h",
+          "hex-i"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
     "0048": {
       "coin-basic": {
         "blocks": [
