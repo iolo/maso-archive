@@ -8,6 +8,30 @@ from tools.export_pdf_logical_lines import ROOT, export, read
 
 
 class PDFLogicalLines(unittest.TestCase):
+    def test_november_numbered_program_boundaries(self):
+        plan = read(ROOT / 'metadata/catalog/logical-lines/1983-11.json')
+        programs = [
+            ('0022', 'program', 'gun-man'),
+            ('0024', 'program', 'mark'),
+            ('0025', 'program', 'digits18'),
+            ('0026', 'program', 'equation-main'),
+            ('0028', 'program', 'english-main'),
+            ('0030', 'gil-editor', 'gil-editor-main'),
+        ]
+        with TemporaryDirectory() as folder:
+            output = Path(folder)
+            export(plan, output)
+            for article, filename, group in programs:
+                with self.subTest(article=article, group=group):
+                    source = ROOT / 'archive/pdf/1983-11/restoration/whole-issue/articles' / article
+                    rows = read(source / 'corrections.json')['listing_line_index']
+                    expected = [row['printed_line'] for row in rows if row['listing_id'] == group]
+                    self.assertTrue(expected)
+                    lines = (output / article / f'{filename}.bas').read_text().splitlines()
+                    self.assertEqual(len(lines), len(expected))
+                    for line, number in zip(lines, expected):
+                        self.assertRegex(line, rf'^\s*{number}(?!\d)')
+
     def test_june_reviewed_groups(self):
         plan = read(ROOT / 'metadata/catalog/logical-lines/1984-06.json')
         with TemporaryDirectory() as folder:

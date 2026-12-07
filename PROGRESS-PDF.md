@@ -5382,3 +5382,10 @@ The last 22 resolve through the archived listing indexes for November
 the two ending blocks belong to the same medical calculator export as
 the opening blocks. In January 1988 the unit IDs lead to indexed source
 blocks for each panel. These links establish identity for boundary review.
+
+November 1983 articles 0022, 0024, 0025, 0026, 0028 and 0030. The six
+main BASIC exports reproduce the complete ordered series of printed
+line labels in their archived listing indexes. A fresh export checked
+895 numbered rows and the 889 boundaries between them. The regression
+compares each program separately so an inline example sharing a line
+number with the main program cannot substitute for that program's row.
