@@ -10637,3 +10637,12 @@ document describing the Lara editor. Its restored prose item
 p85-document-1 preserves the memo. The inventory now retains block
 region links for 3,765 scan exports. The other 29 scan exports use
 explicit figure anchors.
+
+PDF code-region reconciliation. The block links account for 7,920 of
+8,190 mapped code regions. Verified another 213 through ordered panel
+recipes. In October 1984 article 0004, for example, the reader anchors
+BREAKOUT at a caption, while the assembly source runs through twelve
+panels on pages 35–40. The reader audit checks each panel region's asset
+digest against the recipe. It records 220 distinct panel regions across
+81 exports. There are 57 mapped code regions outside these two linkage
+methods, including already reviewed image-only material.

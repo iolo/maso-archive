@@ -451,7 +451,7 @@ def reader_inventory(data, projection):
             f"{spec.get('basename', group)}.{spec.get('format', 'bas')}": spec
             for group, spec in recipes.items()
             if isinstance(spec, dict) and any(isinstance(spec.get(field), list)
-                                             for field in ('boundaries', 'joins', 'logical_joins', 'figure_panels'))
+                                             for field in ('boundaries', 'joins', 'logical_joins', 'figure_panels', 'panels'))
         }
         if output == '1984-04' and jpeg:
             listing_recipes = {
@@ -465,6 +465,7 @@ def reader_inventory(data, projection):
         missing = [i for i, b in blocks.items() if b.get('preformatted') and i not in used]
         if missing:
             raise ValueError(f'{article_id}: uncovered preformatted blocks {missing}')
+        region_assets = {r['id']: r.get('asset', {}) for r in doc['scan']['regions']}
         files = set()
         source = dict(volume=volume, medium='scans' if jpeg else 'pdf', article=article_id,
                       package=doc['scan']['packagePath'])
@@ -486,6 +487,16 @@ def reader_inventory(data, projection):
             recipe = listing_recipes.get(filename, {})
             if any(panel.get('joins') for panel in recipe.get('figure_panels', [])):
                 record['catalog_panel_joins'] = panel_join_locations(recipe, listing['text'])
+            if recipe.get('panels'):
+                panel_regions = []
+                for panel in recipe['panels']:
+                    region = panel['region']
+                    if panel.get('segment'):
+                        region = f"{panel['segment']}-{region}"
+                    if region_assets.get(region, {}).get('sha256') != panel['sha256']:
+                        raise ValueError(f'{article_id}/{filename}: panel asset differs for {region}')
+                    panel_regions.append(region)
+                record['panel_regions'] = panel_regions
             if output == '1984-04' and jpeg:
                 if filename not in listing_recipes:
                     raise ValueError(f'April listing recipe missing for {key}/{filename}')
