@@ -1155,7 +1155,32 @@
           "joined-display"
         ],
         "format": "c",
-        "joins": []
+        "joins": [
+          {
+            "match": "character_list[i].\n        current_direction",
+            "replacement": "character_list[i].current_direction"
+          },
+          {
+            "match": "image->\n      imagetable[index]->sx",
+            "replacement": "image->imagetable[index]->sx"
+          },
+          {
+            "match": "image\n      ->imagetable[index]->sy",
+            "replacement": "image->imagetable[index]->sy"
+          },
+          {
+            "match": "image->\n    imagetable[index]->sx",
+            "replacement": "image->imagetable[index]->sx"
+          },
+          {
+            "match": "image->\n    imagetable[index]->sy",
+            "replacement": "image->imagetable[index]->sy"
+          },
+          {
+            "match": "imagetable[index]->\n    buffer",
+            "replacement": "imagetable[index]->buffer"
+          }
+        ]
       },
       "b-direction-code": {
         "blocks": [

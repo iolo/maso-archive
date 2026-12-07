@@ -8013,3 +8013,11 @@ three member accesses split immediately after a dot or arrow. The General
 structure lists max_image, other and current_image as fields, and the
 animation loops repeat the intact access pattern. Checked the entire
 July reader export against the previous build with only these four joins.
+
+July 1995 article 0045, DisplaySprite. Joined six breaks in member
+accesses. The index calculation repeats current_direction on an intact
+row. The clipping test and the drawing call use the same image table
+for sx and sy, with the print breaks on opposite sides of the arrow.
+The buffer argument shows the intact image-to-table access before its
+own split member name. Verified the full July reader export with only
+these six joins applied.
