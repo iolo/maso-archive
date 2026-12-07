@@ -6654,3 +6654,9 @@ and output rows. Every disassembly address follows the preceding row's
 byte count, even where the mnemonic reads ???. The tune dump covers
 0340 through 03BF in sixteen eight-byte rows. The December reader
 article projections regenerated exactly.
+
+December 1983 articles 0034, 0035 and 0043, nine text listings.
+Keep the separate Pascal examples, graphics commands, 256 addressed
+dump rows and 763 numbered assembly rows. The assembly listing jumps
+from 3000 to 3020, with distinct instructions on both sides. All 33
+December reader article projections regenerated exactly.
