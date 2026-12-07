@@ -10147,3 +10147,9 @@ listings after applying their archived joins. In article 0013 several
 REM section headings precede pairs of blank rows. Article 0020 starts
 with four separately numbered line-zero comments. The October reader
 export matched the preceding build byte for byte.
+
+October 1985 article 0014. Reviewed 22 Prolog source, grammar and
+interpreter examples. The file input and output sequences put a comment
+beside each goal. The put example explicitly emits a newline between hi
+and there. The grammar program separates rule heads from indented bodies.
+Verified the October reader export against the preceding build.
