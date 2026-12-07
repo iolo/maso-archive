@@ -8044,3 +8044,10 @@ declarations repeat the same four-row grouping of source and destination
 parameters. Recorded these and the standalone comments in the bitmap
 and palette examples. Verified the six Keep records and compared the
 full July reader export byte for byte against the preceding build.
+
+July 1995 article 0055, editor and clipboard examples. Reviewed all
+22 excerpts, including eight single-row prototypes. Kept the aligned
+input-dialog arguments, the break between response table and handler,
+the find-next statements, the paired text and bitmap clipboard sequences
+and the separate unlock calls. Verified six Keep records and compared
+the full July reader export byte for byte with the preceding build.

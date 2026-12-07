@@ -2439,28 +2439,56 @@
           "a-find-response-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "END_RESOPONSE_TABLE;\n\nLRESULT TDatabaseWindow::EvFindMsg(WPARAM, LPARAM lParam)",
+            "reason": "A blank row separates the response table terminator from the handler definition."
+          }
+        ]
       },
       "a-find-next-code": {
         "blocks": [
           "a-find-next-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "  SearchDialog->UpdataData();\n  SearchData.Flags¦=FR_FINDNEXT;\n  DoSeaarch();",
+            "reason": "Updating the dialog data, setting the find-next flag and invoking the search are separate statements."
+          }
+        ]
       },
       "a-input-code": {
         "blocks": [
           "a-input-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TInputDialog(this, \"Patient name\",\n             \"Enter the Patient’ name : \", patientName,\n             sizeof(paaatientName)).Execute();",
+            "reason": "The prompt and buffer size are indented to align with the constructor arguments. Execute follows the closing parenthesis."
+          }
+        ]
       },
       "a-clipboard-put-code": {
         "blocks": [
           "a-clipboard-put-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "clip.EmptyClipboard();\nclip.SetClipboardData(CF_TEXT, hGlobbalMem);\nclip.CloseClipboard();",
+            "reason": "The text and bitmap examples both empty the clipboard, set its data and close it on separate rows."
+          }
+        ]
       },
       "a-clipboard-get-code": {
         "blocks": [
@@ -2474,14 +2502,28 @@
           "a-memory-copy-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "GlobalUnlock(hClipMemory);\nGlobalUnlock(hMyMemory);",
+            "reason": "Each unlock corresponds to a separately locked handle."
+          }
+        ]
       },
       "a-bitmap-put-code": {
         "blocks": [
           "a-bitmap-put-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "clip.EmptyClipboard();\nclip.SetClipboardData(CF_BITMAP, hBitmap);\nclip.CloseClipboard();",
+            "reason": "The bitmap example repeats the three-statement sequence in the text example with a different clipboard format."
+          }
+        ]
       },
       "a-bitmap-get-code": {
         "blocks": [
