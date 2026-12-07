@@ -6606,3 +6606,10 @@ mapping and keyboard routines and 76 in the display and printer mode
 routines. Listing 7 pairs separate comparison and jump instructions.
 Listing 8 gives each setting its own MOV row and each routine its own
 comment heading. All 16 March reader article projections matched.
+
+March 1987 article 0014, Listings 9, 10, 11, 15 and 16. Keep 2,017
+boundaries across the dot graphics, printer, font and main module
+listings. The printer handler separates comparisons from jumps.
+The main module pairs each REP prefix with its string instruction on
+one row and gives each included file a separate directive. All 16
+March reader article projections regenerated exactly.
