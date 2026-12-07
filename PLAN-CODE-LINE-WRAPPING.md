@@ -287,3 +287,19 @@ labels case-insensitively. The reader inventory records the destination
 row as keep_before_batch_labels. In February 1987 makeasm.bat the
 printed GOTO ASMFAIL and :ASMFILE disagree, so this rule supplies no
 decision for that label.
+
+### Restored DOS batch export coverage
+
+The 52 BAT exports from February 1987 through March 1995 contain 309
+boundaries between exported rows. Compared each boundary with the
+catalog's Keep passages, individual row decisions, or the exact input
+range from the archived COPY CON session. These account for 307 Keep
+boundaries. Six single-row files have no internal break.
+
+The two remaining boundaries both have explicit Uncertain decisions
+in the September 1991 catalog, article 0019, page 347. In each linker
+example the last library name joins the linker command, while the
+trailing blank row has no independently identified source row.
+February 1987 article 0038 has a different layout: ze2.bat orders six
+commands from the left column before five from the right. Its ten
+resulting command boundaries are Keep.
