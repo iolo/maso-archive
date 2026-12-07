@@ -835,6 +835,62 @@
         "notes": [
           "0201 has printed object bytes 3E 0A and an empty instruction field. DEFB transcribes the bytes in the source export. The internal LIST 1 comment follows the page. The main loop calls ASCGET at 0919 and tests 40H at 091C."
         ]
+      },
+      "alphabetical-rows-1-43": {
+        "anchor": "middle-alphabet-caption",
+        "format": "asm",
+        "panels": [
+          {
+            "segment": "middle",
+            "region": "mc83-alpha-left",
+            "sha256": "5119af421da05065e479b4155f69f7ab0fa5af6ca2b986f05f5d801aa1a88ae9",
+            "transcript": [
+              "ADC A,(HL)",
+              "ADC A,(IX+IND)",
+              "ADC A,(IY+IND)",
+              "ADC A,A",
+              "ADC A,B",
+              "ADC A,C",
+              "ADC A,D",
+              "ADC A,E",
+              "ADC A,H",
+              "ADC A,L",
+              "ADC A,N",
+              "ADC HL,BC",
+              "ADC HL,DE",
+              "ADC HL,HL",
+              "ADC HL,SP",
+              "ADD A,(HL)",
+              "ADD A,(IX+IND)",
+              "ADD A,(IY+IND)",
+              "ADD A,A",
+              "ADD A,B",
+              "ADD A,C",
+              "ADD A,D",
+              "ADD A,E",
+              "ADD A,H",
+              "ADD A,L",
+              "ADD A,N",
+              "ADD HL,BC",
+              "ADD HL,DE",
+              "ADD HL,HL",
+              "ADD HL,SP",
+              "ADD IX,BC",
+              "ADD IX,DE",
+              "ADD IX,IX",
+              "ADD IX,SP",
+              "ADD IY,BC",
+              "ADD IY,DE",
+              "ADD IY,IY",
+              "ADD IY,SP",
+              "AND (HL)",
+              "AND (IX+IND)",
+              "AND (IY+IND)",
+              "AND A",
+              "AND B"
+            ]
+          }
+        ]
       }
     },
     "0015": {
