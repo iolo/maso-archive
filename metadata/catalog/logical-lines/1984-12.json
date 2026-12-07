@@ -1207,6 +1207,89 @@
         "format": "txt",
         "joins": []
       }
+    },
+    "0029": {
+      "biorhythm-complete-BASIC": {
+        "format": "bas",
+        "boundaries": {
+          "biorhythm-complete-BASIC:printed:40": [
+            ""
+          ],
+          "biorhythm-complete-BASIC:printed:70": [
+            ""
+          ],
+          "biorhythm-complete-BASIC:printed:92": [
+            ""
+          ],
+          "biorhythm-complete-BASIC:printed:94": [
+            ""
+          ],
+          "biorhythm-complete-BASIC:printed:96": [
+            ""
+          ],
+          "biorhythm-complete-BASIC:printed:140": [
+            "",
+            ""
+          ],
+          "biorhythm-complete-BASIC:printed:170": [
+            ""
+          ],
+          "biorhythm-complete-BASIC:printed:200": [
+            "",
+            "",
+            ""
+          ],
+          "biorhythm-complete-BASIC:printed:210": [
+            ""
+          ],
+          "biorhythm-complete-BASIC:printed:220": [
+            ""
+          ],
+          "biorhythm-complete-BASIC:printed:230": [
+            "",
+            ""
+          ],
+          "biorhythm-complete-BASIC:printed:250": [
+            ""
+          ],
+          "biorhythm-complete-BASIC:printed:270": [
+            ""
+          ],
+          "biorhythm-complete-BASIC:printed:290": [
+            ""
+          ],
+          "biorhythm-complete-BASIC:printed:300": [
+            ""
+          ],
+          "biorhythm-complete-BASIC:printed:310": [
+            ""
+          ],
+          "biorhythm-complete-BASIC:printed:320": [
+            ""
+          ],
+          "biorhythm-complete-BASIC:printed:380": [
+            "",
+            ""
+          ],
+          "biorhythm-complete-BASIC:printed:390": [
+            "",
+            ""
+          ],
+          "biorhythm-complete-BASIC:printed:400": [
+            ""
+          ],
+          "biorhythm-complete-BASIC:printed:440": [
+            ""
+          ],
+          "biorhythm-complete-BASIC:printed:460": [
+            ""
+          ],
+          "biorhythm-complete-BASIC:printed:510": [
+            "",
+            ""
+          ]
+        }
+      }
     }
   }
 }
