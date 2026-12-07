@@ -64,3 +64,16 @@ python3 -m tools.scan_cleanup --verify archive/scans/1987-07
 ```
 
 See [progress](../PROGRESS-SCANS.md) and the [plan](../PLAN-SCANS.md).
+
+## Paper listing logical-line pass
+
+The initial 22 exports cover six of twenty articles with mapped code.
+The MAT and G2D graphics listings and the two MEMO listings carry the
+magazine's own entry instructions. It asks readers to omit the numbers
+added for typing and to enter an unnumbered overflow row without
+pressing Return, starting at its first non-space character. Their
+canonical transcriptions already implement this layout. The memo
+library and main program have separate downloads. The five accounting
+files retain the names printed in their Pascal headers.
+All 22 exports matched their reader entries. Fourteen mapped articles
+and the volume-wide review and browser clipboard check remain.

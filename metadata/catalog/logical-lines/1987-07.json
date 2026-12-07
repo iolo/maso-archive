@@ -1,0 +1,151 @@
+{
+  "volume": "1987-07",
+  "source": "scans",
+  "layout": "reading-items",
+  "articles": {
+    "0002": {
+      "sketch": {
+        "items": [
+          "sketch"
+        ],
+        "format": "c"
+      },
+      "prog1": {
+        "items": [
+          "prog1"
+        ],
+        "format": "c"
+      },
+      "abs1": {
+        "items": [
+          "abs1"
+        ],
+        "format": "c"
+      },
+      "abs2": {
+        "items": [
+          "abs2"
+        ],
+        "format": "c"
+      },
+      "abs3": {
+        "items": [
+          "abs3"
+        ],
+        "format": "c"
+      },
+      "testret": {
+        "items": [
+          "testret"
+        ],
+        "format": "c"
+      },
+      "doublecode": {
+        "items": [
+          "doublecode"
+        ],
+        "format": "c"
+      },
+      "prog2": {
+        "items": [
+          "prog2"
+        ],
+        "format": "c"
+      },
+      "prog3": {
+        "items": [
+          "prog3"
+        ],
+        "format": "c"
+      }
+    },
+    "0008": {
+      "list": {
+        "items": [
+          "list"
+        ],
+        "format": "bas"
+      }
+    },
+    "0021": {
+      "basic": {
+        "items": [
+          "basic"
+        ],
+        "format": "bas"
+      },
+      "fortran": {
+        "items": [
+          "fortran"
+        ],
+        "format": "for"
+      },
+      "pascal": {
+        "items": [
+          "pascal"
+        ],
+        "format": "pas"
+      }
+    },
+    "0036": {
+      "MAT": {
+        "items": [
+          "matsource"
+        ],
+        "format": "pas"
+      },
+      "G2D": {
+        "items": [
+          "g1"
+        ],
+        "format": "pas"
+      }
+    },
+    "0039": {
+      "memo": {
+        "items": [
+          "p218code1"
+        ],
+        "format": "lib"
+      },
+      "MEMO": {
+        "items": [
+          "p221code1"
+        ],
+        "format": "pas"
+      }
+    },
+    "0040": {
+      "MSMONEY": {
+        "items": [
+          "msmoney1"
+        ],
+        "format": "pas"
+      },
+      "MSVEND": {
+        "items": [
+          "vendor1"
+        ],
+        "format": "pas"
+      },
+      "MSBOX": {
+        "items": [
+          "msbox1"
+        ],
+        "format": "pas"
+      },
+      "MSTYPE": {
+        "items": [
+          "mstype1"
+        ],
+        "format": "pas"
+      },
+      "MSLIB": {
+        "items": [
+          "mslib1"
+        ],
+        "format": "pas"
+      }
+    }
+  }
+}
