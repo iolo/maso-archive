@@ -7163,3 +7163,9 @@ July 1987 article 0039, Pascal MEMO-PAD listing. Keep 367 boundaries.
 The 48 font bytes occupy six rows of eight. The second INLINE row
 aligns with the first operand, and standalone labels introduce the
 date, time and display branches. All 20 July reader outputs matched.
+
+August 1987 article 0002, twelve C examples. Keep 63 boundaries.
+Each brace-enclosed group initializes one row of the integer array,
+and the two name-array examples put one string on each row. The
+function examples put parameter declarations below the heading.
+All 20 August reader outputs matched after regeneration.
