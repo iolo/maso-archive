@@ -3285,7 +3285,8 @@
           "list4-code"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 22 breaks. The printer modes each have a separate case arm with a complete write call. Indented branch bodies and labeled end rows distinguish the case and enclosing else block."
       },
       "wait90-example": {
         "blocks": [
@@ -3363,7 +3364,8 @@
           "list6-main"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 44 breaks. The putch and getch routines each end on a labeled row. The main block places the redirected operations and the four console writeln calls on separate rows, matching the four result rows in the transcript."
       },
       "list6-output": {
         "blocks": [
@@ -3615,7 +3617,8 @@
           "list11-main3"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 121 breaks. Each definition has a separate declaration row, including the standalone compiler directive. Indented loop bodies, complete assignments and labeled end rows distinguish the matrix routines and the main output loop."
       },
       "io102-example": {
         "blocks": [

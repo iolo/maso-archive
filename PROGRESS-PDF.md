@@ -9849,3 +9849,10 @@ additional entries, including the Hanoi compiler, linker and debugger
 transcripts. The two CAT displays account for the printed totals of
 22 and 11 files across their directory rows. The February reader export
 matched the preceding build.
+
+February 1985 article 0038, Pascal listings 4, 6 and 11. Recorded Keep
+for the 187 remaining source boundaries in these examples. Listing 6
+separates its redirected output from four console writes, matching
+the four results in its transcript. Every multi-line reader entry in
+article 0038 now has a boundary review. The February export matched
+the preceding reader build.
