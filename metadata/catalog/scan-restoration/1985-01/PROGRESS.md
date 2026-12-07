@@ -269,3 +269,11 @@ downloads. The assembler printouts retain their address and byte columns.
 All articles with mapped code regions have export recipes, and every local
 download matched its generated reader text. Embedded examples and browser
 clipboard verification remain open.
+
+### January 1985 · reader clipboard verification
+
+At a 320-pixel viewport, Chromium copied all 141 listings across 22 articles
+through the reader using Ctrl+C. For each listing, the clipboard text matched
+the displayed code, the download matched the display, and the UTF-8 digest
+matched the generated file. This includes the spacing in the one-line organ
+program and the retained register-display break in CP/M 입문.
