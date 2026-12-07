@@ -9294,3 +9294,11 @@ Checked five monitor examples in each witness. The address at 0330
 establishes a new record even where the representation splits a Korean
 placeholder or the annotated address 9600. Kept 67 boundaries per
 witness. All 261 rebuilt entries matched the preceding reader.
+
+March 1984 article 0001, command table, function table and interpreter
+session. Both witnesses preserve the same 103 command-table rows and
+93 function-table rows. The directives for GO and TO have distinct
+labels. Each function entry uses separate name, address and type rows.
+The session preserves the five-line indented output, its repetition and
+the intervening prompts. Kept 220 breaks per witness. All 261 rebuilt
+March entries matched the preceding reader.

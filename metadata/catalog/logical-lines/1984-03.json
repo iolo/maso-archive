@@ -12,7 +12,8 @@
             "match": "IF LARGE; INCLUDE ONLY\n                                   IN 8K+VERSION",
             "replacement": "IF LARGE; INCLUDE ONLY IN 8K+VERSION"
           }
-        ]
+        ],
+        "boundary_review": "Keep all 102 breaks. The DB command names and DW handler addresses occupy separate directive rows. GO and TO have individual labels, as do DEF and FN. Conditional directives frame the optional commands."
       },
       "interpreter-system-function-table-start": {
         "blocks": [
@@ -28,7 +29,8 @@
             "match": "1D61 00      DB 0           END OF FUNCTION\n                            TABLE",
             "replacement": "1D61 00      DB 0           END OF FUNCTION TABLE"
           }
-        ]
+        ],
+        "boundary_review": "Keep all 92 breaks. The header defines three rows per function with a DB name, a DW address and a DB type. The final conditional reserves space before the zero terminator."
       },
       "interpreter-system-screen-listing": {
         "blocks": [
@@ -183,7 +185,8 @@
           48
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 26 breaks. The run command precedes a five-row indented display. Each question and response has its own transcript row, including the retry and the final refusal."
       },
       "interpreter-system-command-table-format": {
         "format": "txt",
