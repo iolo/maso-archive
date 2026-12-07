@@ -193,6 +193,247 @@
         ],
         "format": "txt",
         "joins": []
+      },
+      "apple-animation-1": {
+        "anchor": "cap1",
+        "format": "bas",
+        "panels": [
+          {
+            "region": "ta92-list1",
+            "sha256": "42f321c52a28e294f84032284d17c704f4cd828c8db191fed6ac10791990b126",
+            "lines": [
+              "0 REM LIST 1.",
+              "5 HOME",
+              "10 A$ = \"COMPUTER\"",
+              "20 VTAB 12: HTAB 16",
+              "30 PRINT A$",
+              "40 A$ = MID$ (A$,2,7) + LEFT$ (A$,1)",
+              "50 FOR T = 1 TO 500: NEXT T",
+              "60 GOTO 20"
+            ]
+          }
+        ]
+      },
+      "apple-animation-2": {
+        "anchor": "cap2",
+        "format": "bas",
+        "panels": [
+          {
+            "region": "ta92-list2",
+            "sha256": "55a3f721795e558a61629741c52e9bf32eb5600a5beba3b4b09a1ad6e4fa3e63",
+            "lines": [
+              "5 REM LIST 2.",
+              "10 HOME : INPUT \"STRING:\";A$",
+              "20 HOME",
+              "30 X = LEN (A$)",
+              "40 T = (40 - X) / 2",
+              "50 VTAB 12: HTAB T: PRINT A$",
+              {
+                "rows": [
+                  "60 A$ = MID$ (A$,2,X - 1) + LEFT$ (A$",
+                  ",1)"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "70 GOTO 50"
+            ]
+          }
+        ]
+      },
+      "apple-animation-3": {
+        "anchor": "cap3",
+        "format": "bas",
+        "panels": [
+          {
+            "region": "ta93-list3",
+            "sha256": "c97c7358b74becf0a9645b4d55c3a8fb4d3ec289fb728f77fe21dedb368207dd",
+            "lines": [
+              "5 REM LIST 3.",
+              "10 INPUT \"STRING:\";A$",
+              "20 HOME",
+              "30 X = LEN (A$)",
+              "40 T = 40 - X",
+              "45 FOR K = T TO 1 STEP - 1",
+              "50 VTAB 12: HTAB K: PRINT A$;\" \"",
+              "60 NEXT",
+              "70 END"
+            ]
+          }
+        ]
+      },
+      "apple-animation-4": {
+        "anchor": "cap4",
+        "format": "bas",
+        "panels": [
+          {
+            "region": "ta94-list4",
+            "sha256": "4de9e9d2e961751b07132f6ccac8950c9f1403fe47f6bdb785dbc441a414b041",
+            "lines": [
+              "5 REM LIST 4.",
+              "10 HOME : INPUT \"STRING:\";A$",
+              "20 HOME :L = LEN (A$)",
+              "30 FOR T = 1 TO L",
+              "31 VTAB 1: HTAB 20",
+              "32 PRINT \" \"",
+              "40 FOR K = 1 TO T",
+              "50 VTAB T - K + 1: HTAB 20",
+              "60 B$ = MID$ (A$,K,1)",
+              "70 PRINT B$",
+              "80 NEXT K",
+              "90 NEXT T",
+              "100 HOME : GOTO 30"
+            ]
+          }
+        ]
+      },
+      "apple-animation-5": {
+        "anchor": "cap5",
+        "format": "bas",
+        "panels": [
+          {
+            "region": "ta94-list5",
+            "sha256": "c7298e228deee3b3250dfa34d678ba01dfe62e4086d21b4ab62b133b6ba1b0e2",
+            "lines": [
+              "5 REM LIST 5.",
+              "10 HOME",
+              "20 DATA \" [0] \",\"0---0\",\" [O] \"",
+              "30 DATA \" [O] \",\"0---0\",\" [0] \"",
+              "40 X = INT ( RND (1) * 30) + 1",
+              "50 FOR I = 1 TO 6",
+              "60 READ A$",
+              "70 PRINT \"I\"; TAB( X);A$; TAB( 39);\"I\"",
+              "80 NEXT",
+              "90 Y = INT ( RND (1) * 8)",
+              "100 FOR I = 1 TO Y",
+              "110 PRINT \"I\"; TAB( 39);\"I\"",
+              "120 NEXT",
+              "130 RESTORE",
+              "140 GOTO 40"
+            ]
+          }
+        ],
+        "notes": [
+          "The rounded and rectangular glyphs in the car DATA are represented as 0 and O respectively. Their original character values are uncertain."
+        ]
+      },
+      "spc-animation-1": {
+        "anchor": "spc-note",
+        "format": "bas",
+        "panels": [
+          {
+            "region": "ta95-spc1",
+            "sha256": "33bce0e1843a9ebd6ea8675d2b396c5b4775f9480b75db70ff47d636e4c542e7",
+            "lines": [
+              "0 REM LIST 1-1",
+              "5 CLS",
+              "10 A$=\"COMPUTER\"",
+              "20 LOCATE 10,6",
+              "30 PRINT A$",
+              "40 A$=MID$(A$,2,7)+LEFT$(A$,1)",
+              "50 FORT=1TO500:NEXT T",
+              "60 GOTO20"
+            ]
+          }
+        ]
+      },
+      "spc-animation-2": {
+        "anchor": "spc-note",
+        "format": "bas",
+        "panels": [
+          {
+            "region": "ta95-spc2",
+            "sha256": "62b9fae321f24140569fac4da475681667b0bfdcd70168961df3229ff98b5414",
+            "lines": [
+              "10 REM LIST2-1",
+              "20 INPUT \"STRING\";A$",
+              "30 CLS",
+              "40 X=LEN(A$)",
+              "50 T=(32-X)/2",
+              "60 LOCATE T,7:PRINTA$",
+              "70 A$=MID$(A$,2,X-1)+LEFT$(A$,1)",
+              "80 GOTO 60"
+            ]
+          }
+        ]
+      },
+      "spc-animation-3": {
+        "anchor": "spc-note",
+        "format": "bas",
+        "panels": [
+          {
+            "region": "ta95-spc3",
+            "sha256": "222410f36a3c96718faaf58b97fafdaf778b2e145af9a54bfd7bde362bb71a6f",
+            "lines": [
+              "10 REM LIST 3-1",
+              "15 CLS",
+              "20 INPUT \"STRING\"; A$",
+              "30 CLS",
+              "40 X=LEN(A$)",
+              "50 T=32-X",
+              "60 FORK=T TO 0 STEP -1",
+              "70 LOCATE K,7:PRINT A$;\" \"",
+              "80 NEXTK",
+              "100 END"
+            ]
+          }
+        ]
+      },
+      "spc-animation-4": {
+        "anchor": "spc-note",
+        "format": "bas",
+        "panels": [
+          {
+            "region": "ta95-spc4",
+            "sha256": "20157a83693149a2a5cbbf3e2139226a6dc241991bec1a217ea8cf162e9ed265",
+            "lines": [
+              "5 REM LIST 4-1",
+              "10 CLS:INPUT \"STRING:\";A$",
+              "20 CLS:L=LEN(A$)",
+              "30 FOR T=1 TO L",
+              "31 LOCATE 15,1",
+              "32 PRINT \" \"",
+              "40 FOR K=1 TO T",
+              "50 LOCATE 15,T-K+2",
+              "60 B$=MID$(A$,K,1)",
+              "70 PRINT B$",
+              "80 NEXT K",
+              "90 NEXT T",
+              "100 CLS:GOTO 30"
+            ]
+          }
+        ]
+      },
+      "spc-animation-5": {
+        "anchor": "spc-note",
+        "format": "bas",
+        "panels": [
+          {
+            "region": "ta95-spc5",
+            "sha256": "eb305cbf8904d527b53534211149a3c978432fb558b7526b70a6efd0ff7da258",
+            "lines": [
+              "5 REM LIST 5-1",
+              "10 CLS",
+              "20 DATA\" [0] \",\"0---0\",\" [O] \"",
+              "30 DATA\" [O] \",\"0---0\",\" [0] \"",
+              "40 X=INT(RND(1)*23)+1",
+              "50 FOR I=1TO 6",
+              "60 READ A$",
+              "70 PRINT\"I\";TAB(X);A$;TAB(29);\"I\"",
+              "80 NEXT",
+              "90 Y=INT(RND(1)*8)",
+              "100 FOR I=1TOY",
+              "110 PRINT\"I\";TAB(29);\"I\"",
+              "120 NEXT",
+              "130 RESTORE",
+              "140 GOTO40"
+            ]
+          }
+        ],
+        "notes": [
+          "The rounded and rectangular glyphs in the car DATA are represented as 0 and O respectively. Their original character values are uncertain."
+        ]
       }
     },
     "0019": {
