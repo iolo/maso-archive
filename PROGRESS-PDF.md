@@ -4884,8 +4884,11 @@ from article 0013 and 48 BASIC examples, commands, and console excerpts
 from article 0020. The LINE INPUT comparison on page 118 has three
 separate program downloads. The printed RUN and NEW commands and the
 two distinct readback results remain visible in their archived context.
-The WRITE example with repeated example labels and the INKEY$ fragment
-at the foot of page 119 still require review.
+Page 118 prints 예) before each of the two WRITE example statements.
+The source export keeps both numbered rows together and the console
+export preserves RUN and its quoted output. The INKEY$ example ends at
+20 IF ASC(A$)=13 at the foot of page 119. Page 120 opens with INPUT$,
+so the INKEY$ download preserves the two-row fragment as printed.
 
 In the October 1984 volume, article 0017 now includes the BASIC HOME
 statement, its two printed assembly calls, and the compiler's /C switch

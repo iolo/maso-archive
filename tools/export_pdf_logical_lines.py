@@ -747,6 +747,14 @@ def export(plan, output, reader=None):
                     if not first or rows[first - 1] != pivot['previous'] or rows[-1] != pivot['last']:
                         raise ValueError(f'Column boundary differs: {group}')
                     text = '\n'.join(rows[first:] + rows[:first]) + '\n'
+                for annotation in spec.get('row_prefixes', []):
+                    rows = text.splitlines(keepends=True)
+                    index = annotation['row'] - 1
+                    prefix = annotation['prefix']
+                    if not prefix or not 0 <= index < len(rows) or not rows[index].startswith(prefix):
+                        raise ValueError(f'Printed row prefix differs: {group}')
+                    rows[index] = rows[index][len(prefix):]
+                    text = ''.join(rows)
                 text = apply_joins(text, spec, group)
                 if 'annotation_suffixes' in spec or 'omit_rows' in spec:
                     text = logical_text([{'text': text}], spec)

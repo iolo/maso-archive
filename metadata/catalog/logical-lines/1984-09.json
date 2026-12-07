@@ -984,6 +984,43 @@
         "excerpt": "PRINT 100, 0, -200\n1, 0, -1",
         "format": "txt",
         "joins": []
+      },
+      "write-example": {
+        "blocks": [
+          "opening-p118r04-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "예) 10 A$=\"MICRO\":B$=\"SOFTWARE\"\n예) 20 WRITE A$, B$",
+        "format": "bas",
+        "joins": [],
+        "row_prefixes": [
+          {
+            "row": 1,
+            "prefix": "예) "
+          },
+          {
+            "row": 2,
+            "prefix": "예) "
+          }
+        ]
+      },
+      "write-session": {
+        "blocks": [
+          "opening-p118r04-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "RUN\n\"MICRO\", \"SOFTWARE\"",
+        "format": "txt",
+        "joins": []
+      },
+      "inkey-fragment": {
+        "blocks": [
+          "opening-p119r11-text"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 A$=INKEY$\n20 IF ASC(A$)=13",
+        "format": "bas",
+        "joins": []
       }
     }
   },
