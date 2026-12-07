@@ -9629,3 +9629,12 @@ Every next address equals the preceding address plus its printed byte
 count. The shape table ends with four bytes at 5612. The monitor rows
 with unknown mnemonics retain distinct addresses through 0F33.
 All 184 November exports matched the preceding build.
+
+November 1984 numbered BASIC exports and article 0027 MAX PRINT.
+Checked all 51 .bas exports. All 3,791 rows start with line numbers,
+strictly increasing within each export, establishing 3,740 internal
+boundaries. This count excludes the formatted LISZTER text listings.
+All 212 MAX PRINT source rows match the corresponding assembler fields
+exactly, including comments at repeated addresses. Recorded 422 Keep
+breaks across the two MAX PRINT exports. All 184 November reader
+entries matched the preceding build.

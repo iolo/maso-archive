@@ -951,7 +951,8 @@
     "0027": {
       "max-print-z80": {
         "projection": "reviewed-row-text",
-        "format": "txt"
+        "format": "txt",
+        "boundary_review": "Keep all 211 breaks. Each source row exactly matches the corresponding assembler row after the address and object fields. Repeated addresses on the comment and label rows preserve separate source records."
       },
       "example-1": {
         "projection": "reviewed-row-text",
@@ -977,7 +978,8 @@
         "scan_assembly_columns": {
           "prefix": "^[0-9A-F]{4}'?\\t[0-9A-F]*\\t",
           "rows": 212
-        }
+        },
+        "boundary_review": "Keep all 211 breaks. Each source row exactly matches the corresponding assembler row after the address and object fields. Repeated addresses on the comment and label rows preserve separate source records."
       }
     },
     "0030": {
