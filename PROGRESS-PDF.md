@@ -10209,3 +10209,8 @@ Uncertain. The sound data occupy a single box aligned in two rows of
 seven values beside the address. Kept those rows and the discrepancy
 with the prose count of sixteen. The October reader export matched its
 preceding build byte for byte.
+
+November 1985 article 0043, page 61. The Pascal editor INSERT prompt
+uses two hanging indents within bracketed key descriptions. Joined the
+DEL description to “Line” and the ESC key to “Escapes”. Verified that
+only these two breaks changed in the November reader export.

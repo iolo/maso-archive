@@ -3185,7 +3185,17 @@
           "menu61"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [
+          {
+            "match": "〈DEL〉 a\nLine]",
+            "replacement": "〈DEL〉 a Line]"
+          },
+          {
+            "match": "〈ESC〉\nEscapes]",
+            "replacement": "〈ESC〉 Escapes]"
+          }
+        ],
+        "boundary_review": "Join the two indented continuation rows of the INSERT prompt on page 61. The first completes the DEL description and the second supplies the ESC action before the closing bracket."
       },
       "listing61": {
         "blocks": [
