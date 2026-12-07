@@ -4852,6 +4852,235 @@
         "notes": [
           "Printed changes to Listing 2. Missing numbers refer to the base listing. Spacing inside padded Korean output strings is estimated from the character grid."
         ]
+      },
+      "menu-program": {
+        "anchor": "opening-menu-caption",
+        "format": "bas",
+        "panels": [
+          {
+            "segment": "opening",
+            "region": "mi167-menu-code",
+            "sha256": "8f3a778c82fe605013c38d632611cfcc74501f84e4910d562eee0ab75cef3c26",
+            "lines": [
+              "0 REM (MES-4)",
+              "34 SP = 100",
+              {
+                "rows": [
+                  "35 SP$ = \"\": FOR A = 1 TO SP:SP$ = SP$ + \" \": NEXT A:P1$ = \"\": FOR A = 1 TO",
+                  "40:P1$ = P1$ + \"-\": NEXT A"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "50 ED = 6",
+              "60 DIM HD$(ED),FL$(ED)",
+              "100 DATA \"    보    고    서     수    합\"",
+              "110 DATA \"표    준    단   가   표\"",
+              "120 DATA \"병   명   분   류   표\"",
+              "125 DATA \"진   료   비   명세 서\"",
+              "126 DATA \"진   료   비   총 괄 표\"",
+              "127 DATA \"조    합   목    록   표\"",
+              "130 DATA \"RERURN    TO   MENUE.\"",
+              "200 FOR A = 0 TO ED: READ HD$(A): NEXT A",
+              "300 DATA \"MES-4-1\",\"MES-4-2\",\"MES-4-3\",\"MES-4-4\",\"MES-4-5\",\"OPTION-A\"",
+              {
+                "rows": [
+                  "310 FOR A = 1 TO ED: READ A$:FL$(A) = A$: FOR B = 1 TO LEN (A$) + 2:FL$",
+                  "(A) = FL$(A) + CHR$ (8): NEXT B:FL$(A) = FL$(A) + CHR$ (13)"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "320 NEXT A",
+              "400 CALL 3327: POKE 34,24",
+              {
+                "rows": [
+                  "410 VTAB 1: HTAB 1: FOR A = 1 TO 40: PRINT \"*\";: NEXT A: VTAB 2: HTAB 1:",
+                  "PRINT \"*\";: HTAB 40: PRINT \"*\";: VTAB 3: HTAB 1: PRINT \"*\";: HTAB 40",
+                  ": PRINT \"*\";: VTAB 4: HTAB 1: FOR A = 1 TO 40: PRINT \"*\";: NEXT A"
+                ],
+                "separators": [
+                  " ",
+                  ""
+                ]
+              }
+            ]
+          },
+          {
+            "segment": "opening",
+            "region": "mi168-menu-code",
+            "sha256": "14ce356473f54a4b6e42e0a2447f5da3db9f1d9bd3a491a139322e6ed6361763",
+            "lines": [
+              "420 VTAB 2: HTAB 5: PRINT HD$(0);",
+              {
+                "rows": [
+                  "430 VT = 7: FOR A = 1 TO ED: VTAB VT: HTAB 5: PRINT CHR$ (9); STR$ (A); CHR$",
+                  "(14);\" \";HD$(A):VT = VT + 2: NEXT A"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "450 VTAB 20: HTAB 15: PRINT \"WHICH : 1/\";ED;\"  ? \";:QI$ = \"NN203301\": GOSUB",
+                  "5000"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "460 IF RT < 1 OR RT > ED THEN PRINT CHR$ (7);: GOTO 450",
+              "465 FL = RT",
+              "480 VTAB 22: HTAB 10: PRINT HD$(RT)",
+              {
+                "rows": [
+                  "490 VTAB 20: HTAB 1: PRINT SPC( 40);: VTAB 20: HTAB 15: PRINT \"<- -> ?\"",
+                  ";:QI$ = \"AN202501\": GOSUB 5000"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "500 IF SW = - 1 THEN VT = 20:ET = 23:HT = 1: GOSUB 10000: GOTO 450",
+              "600 PRINT CHR$ (13); CHR$ (4);\"RUN \";FL$(FL)",
+              "700 END",
+              {
+                "rows": [
+                  "5000 IF LEN (QI$) < > 8 THEN VTAB 3: HTAB 10: PRINT \"PARAMETER ERROR!",
+                  "\": FOR X = 1 TO 1000: NEXT X: VTAB 3: HTAB 10: PRINT SPC( 25);: RETURN"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "5010 FU$ = LEFT$ (QI$,1):LN = VAL ( RIGHT$ (QI$,2)):SW = 0:X5 = LN",
+              {
+                "rows": [
+                  "5020 VT = VAL ( MID$ (QI$,3,2)):HT = VAL ( MID$ (QI$,5,2)):RT$ = \"\":RT =",
+                  "0:XT = VT:YT = HT:X1 = 0:SW = 0"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "5022 IF FU$ = \"H\" THEN VTAB XT: HTAB YT:RT$ = CHR$ (11): PRINT RT$; SPC(",
+                  "INT (LN / 2)); CHR$ (1);: VTAB XT: HTAB YT: PRINT RT$;:X5 = LN - 1:X",
+                  "1 = 1: GOTO 6700"
+                ],
+                "separators": [
+                  " ",
+                  ""
+                ]
+              },
+              "5025 VTAB XT: HTAB YT: PRINT LEFT$ (P1$,LN)",
+              "5100 VTAB VT: HTAB HT: GET X$:X = ASC (X$)",
+              "5110 IF X = 13 OR X$ = \":\" OR X$ = \",\" THEN PRINT CHR$ (7);: GOTO 5100",
+              "5120 IF X = 27 THEN 5600",
+              "5122 IF X = 21 THEN SW = 1: GOTO 6500: REM (CURSOR+1)",
+              "5130 IF X = 8 THEN SW = - 1: GOTO 6500: REM (CURSOR-1)",
+              "5140 IF X > 31 THEN 5170",
+              "5145 IF FU$ = \"H\" AND (X = 1 OR X = 11) THEN 5175",
+              {
+                "rows": [
+                  "5150 FOR X2 = 1 TO CP: IF X = CT%(X2) THEN X3 = X2:X2 = CP: POP : PRINT",
+                  "CHR$ (1);: ON X3 GOTO 21000,22000,24000,26000,27000,28000"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "5160 NEXT X2: PRINT CHR$ (7);: GOTO 5100",
+              "5170 IF FU$ < > \"H\" THEN 5180",
+              {
+                "rows": [
+                  "5175 VTAB XT: HTAB YT: PRINT CHR$ (11); SPC( INT (LN / 2)); CHR$ (1);:",
+                  "VTAB XT: HTAB YT:X1 = X1 + 1:RT$ = RT$ + X$: PRINT RT$;: IF X1 < X5 THEN",
+                  "6700"
+                ],
+                "separators": [
+                  " ",
+                  " "
+                ]
+              },
+              "5178 GOTO 5200",
+              "5180 RT$ = RT$ + X$: PRINT X$;:X1 = X1 + 1:HT = HT + 1",
+              "5190 IF X1 < X5 THEN 5100",
+              "5200 GET X$:X = ASC (X$): IF X = (27) THEN 5600",
+              "5205 IF X = 21 THEN SW = 1: GOTO 5220",
+              "5207 IF X = 8 THEN SW = - 1: GOTO 5220",
+              "5210 GOSUB 9000: GOTO 5200",
+              "5220 IF FU$ = \"N\" THEN RT = VAL (RT$)",
+              {
+                "rows": [
+                  "5225 IF FU$ = \"H\" THEN RT$ = RT$ + CHR$ (1): VTAB XT: HTAB YT: PRINT CHR$",
+                  "(11); SPC( INT (LN / 2)); CHR$ (1);: VTAB XT: HTAB YT: PRINT RT$;"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "5230 RETURN",
+              "5600 IF FU$ < > \"H\" THEN 5609",
+              "5602 IF X1 < 2 THEN GOSUB 9000: GOTO 6700",
+              "5604 IF X1 = 2 THEN 5022",
+              {
+                "rows": [
+                  "5606 X1 = X1 - 1:RT$ = LEFT$ (RT$, LEN (RT$) - 1): VTAB XT: HTAB YT: PRINT",
+                  "CHR$ (11); SPC( INT (LN / 2)); CHR$ (1);: VTAB XT: HTAB YT: PRINT R",
+                  "T$;: GOTO 6700"
+                ],
+                "separators": [
+                  " ",
+                  ""
+                ]
+              },
+              "5609 IF X1 < 1 THEN GOSUB 9000: GOTO 5100",
+              "5610 IF X1 = 1 THEN 5020",
+              {
+                "rows": [
+                  "5620 HT = HT - 1:X1 = X1 - 1:RT$ = LEFT$ (RT$, LEN (RT$) - 1): VTAB VT: HTAB",
+                  "HT + 1: PRINT \"-\";: GOTO 5100"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "6500 IF FU$ = \"N\" THEN 6600",
+              "6510 RT$ = RT$ + LEFT$ (SP$,X5):RT$ = LEFT$ (RT$,X5)",
+              {
+                "rows": [
+                  "6515 IF FU$ = \"H\" THEN RT$ = RT$ + CHR$ (1): VTAB XT: HTAB YT: PRINT CHR$",
+                  "(11); SPC( INT (LN / 2)); CHR$ (1);"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "6520 VTAB XT: HTAB YT: PRINT RT$;: RETURN",
+              {
+                "rows": [
+                  "6600 RT = VAL (RT$):RT$ = LEFT$ (SP$,LN) + RT$:RT$ = RIGHT$ (RT$,LN): GOTO",
+                  "6520"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "6700 GET X$:X = ASC (X$): IF X = 13 THEN PRINT CHR$ (7);: GOTO 6700",
+              "6710 GOTO 5120",
+              "9000 PRINT CHR$ (7);: RETURN",
+              "10000 FOR C = VT TO ET: VTAB C: HTAB 1: PRINT SPC( 40);: NEXT C: RETURN"
+            ]
+          }
+        ],
+        "notes": [
+          "The last fragment of line 410 comes from the top of mi168-menu-code. Its leading colon follows HTAB 40 without an inserted character. Line 130 retains the printed RERURN TO MENUE. Spacing in the screen-title strings is estimated from the printed grid."
+        ]
       }
     }
   },
