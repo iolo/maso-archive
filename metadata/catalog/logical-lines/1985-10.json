@@ -1388,6 +1388,865 @@
         ]
       }
     },
+    "0037": {
+      "listing1": {
+        "blocks": [
+          "listing1"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "7 NE$ = \"SORT NAME\":D$ = CHR$ (4\n  ):WR$ = D$ + \"WRITE \":RE$ =",
+            "replacement": "7 NE$ = \"SORT NAME\":D$ = CHR$ (4):WR$ = D$ + \"WRITE \":RE$ ="
+          },
+          {
+            "match": "7 NE$ = \"SORT NAME\":D$ = CHR$ (4):WR$ = D$ + \"WRITE \":RE$ =\n  D$ + \"READ \":OP$ = D$ + \"OPE",
+            "replacement": "7 NE$ = \"SORT NAME\":D$ = CHR$ (4):WR$ = D$ + \"WRITE \":RE$ = D$ + \"READ \":OP$ = D$ + \"OPE"
+          },
+          {
+            "match": "7 NE$ = \"SORT NAME\":D$ = CHR$ (4):WR$ = D$ + \"WRITE \":RE$ = D$ + \"READ \":OP$ = D$ + \"OPE\n  N \":CL$ = D$ + \"CLOSE \"",
+            "replacement": "7 NE$ = \"SORT NAME\":D$ = CHR$ (4):WR$ = D$ + \"WRITE \":RE$ = D$ + \"READ \":OP$ = D$ + \"OPEN \":CL$ = D$ + \"CLOSE \""
+          },
+          {
+            "match": "10 DIM K1(33): DIM K2(33): DIM K\n  3(20)",
+            "replacement": "10 DIM K1(33): DIM K2(33): DIM K3(20)"
+          },
+          {
+            "match": "30 RESTORE : FOR K = 1 TO 33: READ\n  K1(K): NEXT",
+            "replacement": "30 RESTORE : FOR K = 1 TO 33: READ K1(K): NEXT"
+          },
+          {
+            "match": "50 DATA 179.5,89.5,0,0,0,0,0,166\n  5,269.5,3352.5,2677.5,990,13",
+            "replacement": "50 DATA 179.5,89.5,0,0,0,0,0,1665,269.5,3352.5,2677.5,990,13"
+          },
+          {
+            "match": "50 DATA 179.5,89.5,0,0,0,0,0,1665,269.5,3352.5,2677.5,990,13\n  27.5,4702.5,202,67,112,22,31",
+            "replacement": "50 DATA 179.5,89.5,0,0,0,0,0,1665,269.5,3352.5,2677.5,990,1327.5,4702.5,202,67,112,22,31"
+          },
+          {
+            "match": "50 DATA 179.5,89.5,0,0,0,0,0,1665,269.5,3352.5,2677.5,990,1327.5,4702.5,202,67,112,22,31\n  4.5,292,247,44.5,134.5,2002.",
+            "replacement": "50 DATA 179.5,89.5,0,0,0,0,0,1665,269.5,3352.5,2677.5,990,1327.5,4702.5,202,67,112,22,314.5,292,247,44.5,134.5,2002."
+          },
+          {
+            "match": "50 DATA 179.5,89.5,0,0,0,0,0,1665,269.5,3352.5,2677.5,990,1327.5,4702.5,202,67,112,22,314.5,292,247,44.5,134.5,2002.\n  5,315,652.5,2340,157,4365,30",
+            "replacement": "50 DATA 179.5,89.5,0,0,0,0,0,1665,269.5,3352.5,2677.5,990,1327.5,4702.5,202,67,112,22,314.5,292,247,44.5,134.5,2002.5,315,652.5,2340,157,4365,30"
+          },
+          {
+            "match": "50 DATA 179.5,89.5,0,0,0,0,0,1665,269.5,3352.5,2677.5,990,1327.5,4702.5,202,67,112,22,314.5,292,247,44.5,134.5,2002.5,315,652.5,2340,157,4365,30\n  15,4027.5,224.5,3690",
+            "replacement": "50 DATA 179.5,89.5,0,0,0,0,0,1665,269.5,3352.5,2677.5,990,1327.5,4702.5,202,67,112,22,314.5,292,247,44.5,134.5,2002.5,315,652.5,2340,157,4365,3015,4027.5,224.5,3690"
+          },
+          {
+            "match": "60 DATA 12,6,0,0,0,0,0,.5,18,1,.\n  8,.3,.4,1.4,13.5,4.5,7.5,1.5",
+            "replacement": "60 DATA 12,6,0,0,0,0,0,.5,18,1,.8,.3,.4,1.4,13.5,4.5,7.5,1.5"
+          },
+          {
+            "match": "60 DATA 12,6,0,0,0,0,0,.5,18,1,.8,.3,.4,1.4,13.5,4.5,7.5,1.5\n  ,21,19.5,16.5,3,9,.6,.1,.2,.",
+            "replacement": "60 DATA 12,6,0,0,0,0,0,.5,18,1,.8,.3,.4,1.4,13.5,4.5,7.5,1.5,21,19.5,16.5,3,9,.6,.1,.2,."
+          },
+          {
+            "match": "60 DATA 12,6,0,0,0,0,0,.5,18,1,.8,.3,.4,1.4,13.5,4.5,7.5,1.5,21,19.5,16.5,3,9,.6,.1,.2,.\n  7,10.5,1.3,.9,1.2,15,1.1",
+            "replacement": "60 DATA 12,6,0,0,0,0,0,.5,18,1,.8,.3,.4,1.4,13.5,4.5,7.5,1.5,21,19.5,16.5,3,9,.6,.1,.2,.7,10.5,1.3,.9,1.2,15,1.1"
+          },
+          {
+            "match": "65 HOME : VTAB 8: HTAB 5: INPUT\n  \"NUMBER OF PERSON TO SORT=\";",
+            "replacement": "65 HOME : VTAB 8: HTAB 5: INPUT \"NUMBER OF PERSON TO SORT=\";"
+          },
+          {
+            "match": "65 HOME : VTAB 8: HTAB 5: INPUT \"NUMBER OF PERSON TO SORT=\";\n  Q2",
+            "replacement": "65 HOME : VTAB 8: HTAB 5: INPUT \"NUMBER OF PERSON TO SORT=\"; Q2"
+          },
+          {
+            "match": "70 DIM C$(5): DIM A$(Q2): DIM B(\n  Q2)",
+            "replacement": "70 DIM C$(5): DIM A$(Q2): DIM B(Q2)"
+          },
+          {
+            "match": "88 VTAB 12: HTAB 10: PRINT \"READ\n  DATA\"",
+            "replacement": "88 VTAB 12: HTAB 10: PRINT \"READ DATA\""
+          },
+          {
+            "match": "90 PRINT OP$;NE$;\",L50,D1\": FOR\n  Q = 1 TO Q2: PRINT RE$;NE$;\"",
+            "replacement": "90 PRINT OP$;NE$;\",L50,D1\": FOR Q = 1 TO Q2: PRINT RE$;NE$;\""
+          },
+          {
+            "match": "90 PRINT OP$;NE$;\",L50,D1\": FOR Q = 1 TO Q2: PRINT RE$;NE$;\"\n  ,R\"Q",
+            "replacement": "90 PRINT OP$;NE$;\",L50,D1\": FOR Q = 1 TO Q2: PRINT RE$;NE$;\",R\"Q"
+          },
+          {
+            "match": "110 PRINT D$: VTAB 1: PRINT Q: GOSUB\n  130: NEXT Q",
+            "replacement": "110 PRINT D$: VTAB 1: PRINT Q: GOSUB 130: NEXT Q"
+          },
+          {
+            "match": "160 L = LEN (A$) - 1: FOR I 2 TO\n  L",
+            "replacement": "160 L = LEN (A$) - 1: FOR I 2 TO L"
+          },
+          {
+            "match": "162 K3(I) = ASC ( MID$ (A$,I,1))\n  :K3(I) = K3(I) - 57: IF K3(I",
+            "replacement": "162 K3(I) = ASC ( MID$ (A$,I,1)):K3(I) = K3(I) - 57: IF K3(I"
+          },
+          {
+            "match": "162 K3(I) = ASC ( MID$ (A$,I,1)):K3(I) = K3(I) - 57: IF K3(I\n  ) = - 14 THEN K3(I) = 1",
+            "replacement": "162 K3(I) = ASC ( MID$ (A$,I,1)):K3(I) = K3(I) - 57: IF K3(I) = - 14 THEN K3(I) = 1"
+          },
+          {
+            "match": "165 REM FIGURE FOR EACH CHARACTE\n  R",
+            "replacement": "165 REM FIGURE FOR EACH CHARACTER"
+          },
+          {
+            "match": "180 GOSUB 340: IF AL > 2 OR N >\n  3 OR O > L THEN 350",
+            "replacement": "180 GOSUB 340: IF AL > 2 OR N > 3 OR O > L THEN 350"
+          },
+          {
+            "match": "200 O = O + 1:N = N + 1: IF K3(O)\n  = - 25 THEN 180",
+            "replacement": "200 O = O + 1:N = N + 1: IF K3(O) = - 25 THEN 180"
+          },
+          {
+            "match": "240 O = O + 1:TT = TT + K1(K3(O))\n  :O = O + 1: IF O > L THEN 18",
+            "replacement": "240 O = O + 1:TT = TT + K1(K3(O)):O = O + 1: IF O > L THEN 18"
+          },
+          {
+            "match": "240 O = O + 1:TT = TT + K1(K3(O)):O = O + 1: IF O > L THEN 18\n  0",
+            "replacement": "240 O = O + 1:TT = TT + K1(K3(O)):O = O + 1: IF O > L THEN 180"
+          },
+          {
+            "match": "250 IF K3(O) = - 25 THEN O = O -\n  1: GOTO 180",
+            "replacement": "250 IF K3(O) = - 25 THEN O = O - 1: GOTO 180"
+          },
+          {
+            "match": "260 IF K2(K3(O)) < 1.5 THEN GOSUB\n  332:TT = TT + K2(K3(O)): GOTO",
+            "replacement": "260 IF K2(K3(O)) < 1.5 THEN GOSUB 332:TT = TT + K2(K3(O)): GOTO"
+          },
+          {
+            "match": "260 IF K2(K3(O)) < 1.5 THEN GOSUB 332:TT = TT + K2(K3(O)): GOTO\n  180",
+            "replacement": "260 IF K2(K3(O)) < 1.5 THEN GOSUB 332:TT = TT + K2(K3(O)): GOTO 180"
+          },
+          {
+            "match": "290 IF K3(O) = - 25 THEN O = O -\n  1: GOTO 180",
+            "replacement": "290 IF K3(O) = - 25 THEN O = O - 1: GOTO 180"
+          },
+          {
+            "match": "310 IF K3(O) = - 25 THEN O = O -\n  1:TT = TT + K2(K3(O)): GOTO",
+            "replacement": "310 IF K3(O) = - 25 THEN O = O - 1:TT = TT + K2(K3(O)): GOTO"
+          },
+          {
+            "match": "310 IF K3(O) = - 25 THEN O = O - 1:TT = TT + K2(K3(O)): GOTO\n  180",
+            "replacement": "310 IF K3(O) = - 25 THEN O = O - 1:TT = TT + K2(K3(O)): GOTO 180"
+          },
+          {
+            "match": "320 IF K1(K3(O)) > = 315 THEN O\n  = O - 1:TT = TT + K2(K3(O))",
+            "replacement": "320 IF K1(K3(O)) > = 315 THEN O = O - 1:TT = TT + K2(K3(O))"
+          },
+          {
+            "match": "320 IF K1(K3(O)) > = 315 THEN O = O - 1:TT = TT + K2(K3(O))\n  : GOTO 180",
+            "replacement": "320 IF K1(K3(O)) > = 315 THEN O = O - 1:TT = TT + K2(K3(O)): GOTO 180"
+          },
+          {
+            "match": "332 O = O + 1: IF O > L THEN O =\n  O - 1: RETURN",
+            "replacement": "332 O = O + 1: IF O > L THEN O = O - 1: RETURN"
+          },
+          {
+            "match": "334 IF K3(O) = - 25 THEN O = O -\n  1: RETURN",
+            "replacement": "334 IF K3(O) = - 25 THEN O = O - 1: RETURN"
+          },
+          {
+            "match": "336 IF K1(K3(O)) < 315 THEN POP\n  :O = O - 2: GOTO 180",
+            "replacement": "336 IF K1(K3(O)) < 315 THEN POP:O = O - 2: GOTO 180"
+          },
+          {
+            "match": "344 AL = AL + 1:T1$ = \"00000\" + STR$\n  (TT * 10):T1$ = RIGHT$ (T1$",
+            "replacement": "344 AL = AL + 1:T1$ = \"00000\" + STR$ (TT * 10):T1$ = RIGHT$ (T1$"
+          },
+          {
+            "match": "344 AL = AL + 1:T1$ = \"00000\" + STR$ (TT * 10):T1$ = RIGHT$ (T1$\n  ,5):T2$ = T2$ + T1$",
+            "replacement": "344 AL = AL + 1:T1$ = \"00000\" + STR$ (TT * 10):T1$ = RIGHT$ (T1$,5):T2$ = T2$ + T1$"
+          },
+          {
+            "match": "360 T2$ = T2$ + \"00000\":T2$ = LEFT$\n  (T2$,15)",
+            "replacement": "360 T2$ = T2$ + \"00000\":T2$ = LEFT$ (T2$,15)"
+          },
+          {
+            "match": "370 AQ = AQ + 1:A$(AQ) = T2$:AL =\n  0:T2$ = \"\":B(AQ) = Q: RETURN",
+            "replacement": "370 AQ = AQ + 1:A$(AQ) = T2$:AL = 0:T2$ = \"\":B(AQ) = Q: RETURN"
+          },
+          {
+            "match": "456 HOME : VTAB 12: HTAB 10: FLASH\n  : PRINT \"NOW SORTING!\": NORMAL",
+            "replacement": "456 HOME : VTAB 12: HTAB 10: FLASH: PRINT \"NOW SORTING!\": NORMAL"
+          },
+          {
+            "match": "470 AI = VAL ( LEFT$ (A$(H),10))\n  :AJ = VAL ( LEFT$ (A$(V),10",
+            "replacement": "470 AI = VAL ( LEFT$ (A$(H),10)):AJ = VAL ( LEFT$ (A$(V),10"
+          },
+          {
+            "match": "470 AI = VAL ( LEFT$ (A$(H),10)):AJ = VAL ( LEFT$ (A$(V),10\n  ))",
+            "replacement": "470 AI = VAL ( LEFT$ (A$(H),10)):AJ = VAL ( LEFT$ (A$(V),10))"
+          },
+          {
+            "match": "474 IF AI > AJ THEN GOSUB 500: GOTO\n  478",
+            "replacement": "474 IF AI > AJ THEN GOSUB 500: GOTO 478"
+          },
+          {
+            "match": "476 IF VAL ( RIGHT$ (A$(H),5)) >\n  VAL ( RIGHT$ (A$(V),5)) THEN",
+            "replacement": "476 IF VAL ( RIGHT$ (A$(H),5)) > VAL ( RIGHT$ (A$(V),5)) THEN"
+          },
+          {
+            "match": "476 IF VAL ( RIGHT$ (A$(H),5)) > VAL ( RIGHT$ (A$(V),5)) THEN\n  GOSUB 500",
+            "replacement": "476 IF VAL ( RIGHT$ (A$(H),5)) > VAL ( RIGHT$ (A$(V),5)) THEN GOSUB 500"
+          },
+          {
+            "match": "478 H = H - M1: IF H > = 1 THEN\n  468",
+            "replacement": "478 H = H - M1: IF H > = 1 THEN 468"
+          },
+          {
+            "match": "500 U$ = A$(H):A$(H) = A$(V):A$(V\n  ) = U$:U = B(H):B(H) = B(V):",
+            "replacement": "500 U$ = A$(H):A$(H) = A$(V):A$(V) = U$:U = B(H):B(H) = B(V):"
+          },
+          {
+            "match": "500 U$ = A$(H):A$(H) = A$(V):A$(V) = U$:U = B(H):B(H) = B(V):\n  B(V) = U: RETURN",
+            "replacement": "500 U$ = A$(H):A$(H) = A$(V):A$(V) = U$:U = B(H):B(H) = B(V): B(V) = U: RETURN"
+          },
+          {
+            "match": "561 VTAB 12: HTAB 10: FLASH : PRINT\n  \"NOW PRINTING!\": NORMAL",
+            "replacement": "561 VTAB 12: HTAB 10: FLASH : PRINT \"NOW PRINTING!\": NORMAL"
+          },
+          {
+            "match": "570 FOR U = 1 TO 4: INPUT C$(U):\n  NEXT : PRINT D$",
+            "replacement": "570 FOR U = 1 TO 4: INPUT C$(U): NEXT : PRINT D$"
+          },
+          {
+            "match": "585 IF K0 = 5 OR K0 = 11 OR K0 =\n  17 OR K0 = 23 OR K0 = 29 OR",
+            "replacement": "585 IF K0 = 5 OR K0 = 11 OR K0 = 17 OR K0 = 23 OR K0 = 29 OR"
+          },
+          {
+            "match": "585 IF K0 = 5 OR K0 = 11 OR K0 = 17 OR K0 = 23 OR K0 = 29 OR\n  K0 = 35 OR K0 = 41 THEN PRINT",
+            "replacement": "585 IF K0 = 5 OR K0 = 11 OR K0 = 17 OR K0 = 23 OR K0 = 29 OR K0 = 35 OR K0 = 41 THEN PRINT"
+          },
+          {
+            "match": "585 IF K0 = 5 OR K0 = 11 OR K0 = 17 OR K0 = 23 OR K0 = 29 OR K0 = 35 OR K0 = 41 THEN PRINT\n  :K0 = K0 + 1",
+            "replacement": "585 IF K0 = 5 OR K0 = 11 OR K0 = 17 OR K0 = 23 OR K0 = 29 OR K0 = 35 OR K0 = 41 THEN PRINT:K0 = K0 + 1"
+          },
+          {
+            "match": "587 IF K0 > 47 THEN FOR K = 1 TO\n  59 - K0: PRINT : NEXT :K0 =",
+            "replacement": "587 IF K0 > 47 THEN FOR K = 1 TO 59 - K0: PRINT : NEXT :K0 ="
+          },
+          {
+            "match": "587 IF K0 > 47 THEN FOR K = 1 TO 59 - K0: PRINT : NEXT :K0 =\n  1",
+            "replacement": "587 IF K0 > 47 THEN FOR K = 1 TO 59 - K0: PRINT : NEXT :K0 = 1"
+          },
+          {
+            "match": "592 PRINT C$(1); SPC( 7);C$(2); SPC(\n  12 - LEN (C$(3)));C$(3); SPC(",
+            "replacement": "592 PRINT C$(1); SPC( 7);C$(2); SPC(12 - LEN (C$(3)));C$(3); SPC("
+          },
+          {
+            "match": "592 PRINT C$(1); SPC( 7);C$(2); SPC(12 - LEN (C$(3)));C$(3); SPC(\n  12 - LEN (C$(4)));C$(4)",
+            "replacement": "592 PRINT C$(1); SPC( 7);C$(2); SPC(12 - LEN (C$(3)));C$(3); SPC(12 - LEN (C$(4)));C$(4)"
+          },
+          {
+            "match": "2000 P$ = CHR$ (27):L$ = P$ + \"L\n  \":N$ = P$ + \"N\"",
+            "replacement": "2000 P$ = CHR$ (27):L$ = P$ + \"L\":N$ = P$ + \"N\""
+          },
+          {
+            "match": "2010 PRINT SPC( 15);L$\"직 원\n  명 부\";N$; PRINT SPC( 14",
+            "replacement": "2010 PRINT SPC( 15);L$\"직 원 명 부\";N$; PRINT SPC( 14"
+          },
+          {
+            "match": "2010 PRINT SPC( 15);L$\"직 원 명 부\";N$; PRINT SPC( 14\n  );\"⟦equals band; count unknown⟧\": PRINT",
+            "replacement": "2010 PRINT SPC( 15);L$\"직 원 명 부\";N$; PRINT SPC( 14);\"⟦equals band; count unknown⟧\": PRINT"
+          },
+          {
+            "match": "2010 PRINT SPC( 15);L$\"직 원 명 부\";N$; PRINT SPC( 14);\"⟦equals band; count unknown⟧\": PRINT\n  : PRINT : PRINT",
+            "replacement": "2010 PRINT SPC( 15);L$\"직 원 명 부\";N$; PRINT SPC( 14);\"⟦equals band; count unknown⟧\": PRINT: PRINT : PRINT"
+          },
+          {
+            "match": "2020 PRINT SPC( 1);\"성 명\"; SPC(\n  7);\"부 서 명\"; SPC( 6);\"사",
+            "replacement": "2020 PRINT SPC( 1);\"성 명\"; SPC(7);\"부 서 명\"; SPC( 6);\"사"
+          },
+          {
+            "match": "2020 PRINT SPC( 1);\"성 명\"; SPC(7);\"부 서 명\"; SPC( 6);\"사\n  번\"; SPC( 5);\"입 사 일\"",
+            "replacement": "2020 PRINT SPC( 1);\"성 명\"; SPC(7);\"부 서 명\"; SPC( 6);\"사 번\"; SPC( 5);\"입 사 일\""
+          }
+        ]
+      },
+      "listing2": {
+        "blocks": [
+          "listing2"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "84 FOR K = 1 TO 3:NA$ = NE$ + STR$\n  (K): PRINT OP$;NA$;\",L21,D2\"",
+            "replacement": "84 FOR K = 1 TO 3:NA$ = NE$ + STR$ (K): PRINT OP$;NA$;\",L21,D2\""
+          },
+          {
+            "match": "84 FOR K = 1 TO 3:NA$ = NE$ + STR$ (K): PRINT OP$;NA$;\",L21,D2\"\n  : NEXT K",
+            "replacement": "84 FOR K = 1 TO 3:NA$ = NE$ + STR$ (K): PRINT OP$;NA$;\",L21,D2\": NEXT K"
+          },
+          {
+            "match": "90 PRINT OP$;NE$;\",L50,D1\": FOR\n  Q = 1 TO Q2: POKE 43624,1: PRINT",
+            "replacement": "90 PRINT OP$;NE$;\",L50,D1\": FOR Q = 1 TO Q2: POKE 43624,1: PRINT"
+          },
+          {
+            "match": "90 PRINT OP$;NE$;\",L50,D1\": FOR Q = 1 TO Q2: POKE 43624,1: PRINT\n  RE$;NE$;\",R\"Q",
+            "replacement": "90 PRINT OP$;NE$;\",L50,D1\": FOR Q = 1 TO Q2: POKE 43624,1: PRINT RE$;NE$;\",R\"Q"
+          },
+          {
+            "match": "370 SO = VAL ( LEFT$ (T2$,1)): IF\n  SO = 0 THEN S(1) = S(1) + 1:",
+            "replacement": "370 SO = VAL ( LEFT$ (T2$,1)): IF SO = 0 THEN S(1) = S(1) + 1:"
+          },
+          {
+            "match": "370 SO = VAL ( LEFT$ (T2$,1)): IF SO = 0 THEN S(1) = S(1) + 1:\n  SM = S(1):NA$ = NE$ + \"1\": GOTO",
+            "replacement": "370 SO = VAL ( LEFT$ (T2$,1)): IF SO = 0 THEN S(1) = S(1) + 1: SM = S(1):NA$ = NE$ + \"1\": GOTO"
+          },
+          {
+            "match": "370 SO = VAL ( LEFT$ (T2$,1)): IF SO = 0 THEN S(1) = S(1) + 1: SM = S(1):NA$ = NE$ + \"1\": GOTO\n  374",
+            "replacement": "370 SO = VAL ( LEFT$ (T2$,1)): IF SO = 0 THEN S(1) = S(1) + 1: SM = S(1):NA$ = NE$ + \"1\": GOTO 374"
+          },
+          {
+            "match": "371 IF SO > 2 THEN S(3) = S(3) +\n  1:SM = S(3):NA$ = NE$ + \"3\":",
+            "replacement": "371 IF SO > 2 THEN S(3) = S(3) + 1:SM = S(3):NA$ = NE$ + \"3\":"
+          },
+          {
+            "match": "371 IF SO > 2 THEN S(3) = S(3) + 1:SM = S(3):NA$ = NE$ + \"3\":\n  GOTO 374",
+            "replacement": "371 IF SO > 2 THEN S(3) = S(3) + 1:SM = S(3):NA$ = NE$ + \"3\": GOTO 374"
+          },
+          {
+            "match": "372 S(2) = S(2) + 1:SM = S(2):NA$\n  = NE$ + \"2\"",
+            "replacement": "372 S(2) = S(2) + 1:SM = S(2):NA$ = NE$ + \"2\""
+          },
+          {
+            "match": "374 POKE 43624,2: PRINT WR$;NA$;\n  \",R\"SM: PRINT T2$: PRINT Q: PRINT",
+            "replacement": "374 POKE 43624,2: PRINT WR$;NA$; \",R\"SM: PRINT T2$: PRINT Q: PRINT"
+          },
+          {
+            "match": "374 POKE 43624,2: PRINT WR$;NA$; \",R\"SM: PRINT T2$: PRINT Q: PRINT\n  D$",
+            "replacement": "374 POKE 43624,2: PRINT WR$;NA$; \",R\"SM: PRINT T2$: PRINT Q: PRINT D$"
+          },
+          {
+            "match": "451 S(0) = S(1): FOR I = 2 TO 3: IF\n  S(0) < S(I) THEN S(0) = S(I)",
+            "replacement": "451 S(0) = S(1): FOR I = 2 TO 3: IF S(0) < S(I) THEN S(0) = S(I)"
+          },
+          {
+            "match": "453 DIM C$(5): DIM A$(S(0)): DIM\n  B(S(0))",
+            "replacement": "453 DIM C$(5): DIM A$(S(0)): DIM B(S(0))"
+          },
+          {
+            "match": "456 HOME : VTAB 12: HTAB 10: FLASH\n  : PRINT \"NOW SORTING!\": NORMAL",
+            "replacement": "456 HOME : VTAB 12: HTAB 10: FLASH: PRINT \"NOW SORTING!\": NORMAL"
+          },
+          {
+            "match": "458 POKE 43624,2:AQ = S(II): PRINT\n  WR$;NA$;\",R0\": PRINT AQ: PRINT",
+            "replacement": "458 POKE 43624,2:AQ = S(II): PRINT WR$;NA$;\",R0\": PRINT AQ: PRINT"
+          },
+          {
+            "match": "458 POKE 43624,2:AQ = S(II): PRINT WR$;NA$;\",R0\": PRINT AQ: PRINT\n  D$: IF AQ = 0 THEN 620",
+            "replacement": "458 POKE 43624,2:AQ = S(II): PRINT WR$;NA$;\",R0\": PRINT AQ: PRINT D$: IF AQ = 0 THEN 620"
+          },
+          {
+            "match": "459 FOR JJ = 1 TO AQ: PRINT RE$;\n  NA$;\",R\"JJ: INPUT A$(JJ): INPUT",
+            "replacement": "459 FOR JJ = 1 TO AQ: PRINT RE$;NA$;\",R\"JJ: INPUT A$(JJ): INPUT"
+          },
+          {
+            "match": "459 FOR JJ = 1 TO AQ: PRINT RE$;NA$;\",R\"JJ: INPUT A$(JJ): INPUT\n  B(JJ): PRINT D$: NEXT JJ",
+            "replacement": "459 FOR JJ = 1 TO AQ: PRINT RE$;NA$;\",R\"JJ: INPUT A$(JJ): INPUT B(JJ): PRINT D$: NEXT JJ"
+          }
+        ]
+      },
+      "listing3": {
+        "blocks": [
+          "listing3"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "7 NE$ = \"SORT NAME\":D$ = CHR$ (4\n  ):WR$ = D$ + \"WRITE \":RE$ =",
+            "replacement": "7 NE$ = \"SORT NAME\":D$ = CHR$ (4):WR$ = D$ + \"WRITE \":RE$ ="
+          },
+          {
+            "match": "7 NE$ = \"SORT NAME\":D$ = CHR$ (4):WR$ = D$ + \"WRITE \":RE$ =\n  D$ + \"READ \":OP$ = D$ + \"OPE",
+            "replacement": "7 NE$ = \"SORT NAME\":D$ = CHR$ (4):WR$ = D$ + \"WRITE \":RE$ = D$ + \"READ \":OP$ = D$ + \"OPE"
+          },
+          {
+            "match": "7 NE$ = \"SORT NAME\":D$ = CHR$ (4):WR$ = D$ + \"WRITE \":RE$ = D$ + \"READ \":OP$ = D$ + \"OPE\n  N \":CL$ = D$ + \"CLOSE \"",
+            "replacement": "7 NE$ = \"SORT NAME\":D$ = CHR$ (4):WR$ = D$ + \"WRITE \":RE$ = D$ + \"READ \":OP$ = D$ + \"OPEN \":CL$ = D$ + \"CLOSE \""
+          },
+          {
+            "match": "10 DIM K1(33): DIM K2(33): DIM K\n  3(20)",
+            "replacement": "10 DIM K1(33): DIM K2(33): DIM K3(20)"
+          },
+          {
+            "match": "30 RESTORE : FOR K = 1 TO 33: READ\n  K1(K): NEXT",
+            "replacement": "30 RESTORE : FOR K = 1 TO 33: READ K1(K): NEXT"
+          },
+          {
+            "match": "50 DATA 179.5,89.5,0,0,0,0,0,166\n  5,269.5,3352.5,2677.5,990,13",
+            "replacement": "50 DATA 179.5,89.5,0,0,0,0,0,1665,269.5,3352.5,2677.5,990,13"
+          },
+          {
+            "match": "50 DATA 179.5,89.5,0,0,0,0,0,1665,269.5,3352.5,2677.5,990,13\n  27.5,4702.5,202,67,112,22,31",
+            "replacement": "50 DATA 179.5,89.5,0,0,0,0,0,1665,269.5,3352.5,2677.5,990,1327.5,4702.5,202,67,112,22,31"
+          },
+          {
+            "match": "50 DATA 179.5,89.5,0,0,0,0,0,1665,269.5,3352.5,2677.5,990,1327.5,4702.5,202,67,112,22,31\n  4.5,292,247,44.5,134.5,2002.",
+            "replacement": "50 DATA 179.5,89.5,0,0,0,0,0,1665,269.5,3352.5,2677.5,990,1327.5,4702.5,202,67,112,22,314.5,292,247,44.5,134.5,2002."
+          },
+          {
+            "match": "50 DATA 179.5,89.5,0,0,0,0,0,1665,269.5,3352.5,2677.5,990,1327.5,4702.5,202,67,112,22,314.5,292,247,44.5,134.5,2002.\n  5,315,652.5,2340,157,4365,30",
+            "replacement": "50 DATA 179.5,89.5,0,0,0,0,0,1665,269.5,3352.5,2677.5,990,1327.5,4702.5,202,67,112,22,314.5,292,247,44.5,134.5,2002.5,315,652.5,2340,157,4365,30"
+          },
+          {
+            "match": "50 DATA 179.5,89.5,0,0,0,0,0,1665,269.5,3352.5,2677.5,990,1327.5,4702.5,202,67,112,22,314.5,292,247,44.5,134.5,2002.5,315,652.5,2340,157,4365,30\n  15,4027.5,224.5,3690",
+            "replacement": "50 DATA 179.5,89.5,0,0,0,0,0,1665,269.5,3352.5,2677.5,990,1327.5,4702.5,202,67,112,22,314.5,292,247,44.5,134.5,2002.5,315,652.5,2340,157,4365,3015,4027.5,224.5,3690"
+          },
+          {
+            "match": "60 DATA 12,6,0,0,0,0,0,.5,18,1,.\n  8,.3,.4,1.4,13.5,4.5,7.5,1.5",
+            "replacement": "60 DATA 12,6,0,0,0,0,0,.5,18,1,.8,.3,.4,1.4,13.5,4.5,7.5,1.5"
+          },
+          {
+            "match": "60 DATA 12,6,0,0,0,0,0,.5,18,1,.8,.3,.4,1.4,13.5,4.5,7.5,1.5\n  ,21,19.5,16.5,3,9,.6,.1,.2,.",
+            "replacement": "60 DATA 12,6,0,0,0,0,0,.5,18,1,.8,.3,.4,1.4,13.5,4.5,7.5,1.5,21,19.5,16.5,3,9,.6,.1,.2,."
+          },
+          {
+            "match": "60 DATA 12,6,0,0,0,0,0,.5,18,1,.8,.3,.4,1.4,13.5,4.5,7.5,1.5,21,19.5,16.5,3,9,.6,.1,.2,.\n  7,10.5,1.3,.9,1.2,15,1.1",
+            "replacement": "60 DATA 12,6,0,0,0,0,0,.5,18,1,.8,.3,.4,1.4,13.5,4.5,7.5,1.5,21,19.5,16.5,3,9,.6,.1,.2,.7,10.5,1.3,.9,1.2,15,1.1"
+          },
+          {
+            "match": "65 HOME : VTAB 8: HTAB 5: INPUT\n  \"NUMBER OF PERSON TO SORT=\";",
+            "replacement": "65 HOME : VTAB 8: HTAB 5: INPUT \"NUMBER OF PERSON TO SORT=\";"
+          },
+          {
+            "match": "65 HOME : VTAB 8: HTAB 5: INPUT \"NUMBER OF PERSON TO SORT=\";\n  Q2",
+            "replacement": "65 HOME : VTAB 8: HTAB 5: INPUT \"NUMBER OF PERSON TO SORT=\"; Q2"
+          },
+          {
+            "match": "84 FOR K = 1 TO 3:NA$ = NE$ + STR$\n  (K): PRINT OP$;NA$;\",L21,D2\"",
+            "replacement": "84 FOR K = 1 TO 3:NA$ = NE$ + STR$ (K): PRINT OP$;NA$;\",L21,D2\""
+          },
+          {
+            "match": "84 FOR K = 1 TO 3:NA$ = NE$ + STR$ (K): PRINT OP$;NA$;\",L21,D2\"\n  : NEXT K",
+            "replacement": "84 FOR K = 1 TO 3:NA$ = NE$ + STR$ (K): PRINT OP$;NA$;\",L21,D2\": NEXT K"
+          },
+          {
+            "match": "88 VTAB 12: HTAB 10: PRINT \"READ\n  DATA\"",
+            "replacement": "88 VTAB 12: HTAB 10: PRINT \"READ DATA\""
+          },
+          {
+            "match": "90 PRINT OP$;NE$;\",L50,D1\": FOR\n  Q = 1 TO Q2: POKE 43624,1: PRINT",
+            "replacement": "90 PRINT OP$;NE$;\",L50,D1\": FOR Q = 1 TO Q2: POKE 43624,1: PRINT"
+          },
+          {
+            "match": "90 PRINT OP$;NE$;\",L50,D1\": FOR Q = 1 TO Q2: POKE 43624,1: PRINT\n  RE$;NE$;\",R\"Q",
+            "replacement": "90 PRINT OP$;NE$;\",L50,D1\": FOR Q = 1 TO Q2: POKE 43624,1: PRINT RE$;NE$;\",R\"Q"
+          },
+          {
+            "match": "110 PRINT D$: VTAB 1: PRINT Q: GOSUB\n  130: NEXT Q",
+            "replacement": "110 PRINT D$: VTAB 1: PRINT Q: GOSUB 130: NEXT Q"
+          },
+          {
+            "match": "160 L = LEN (A$) - 1: FOR I 2 TO\n  L",
+            "replacement": "160 L = LEN (A$) - 1: FOR I 2 TO L"
+          },
+          {
+            "match": "162 K3(I) = ASC ( MID$ (A$,I,1))\n  :K3(I) = K3(I) - 57: IF K3(I",
+            "replacement": "162 K3(I) = ASC ( MID$ (A$,I,1)):K3(I) = K3(I) - 57: IF K3(I"
+          },
+          {
+            "match": "162 K3(I) = ASC ( MID$ (A$,I,1)):K3(I) = K3(I) - 57: IF K3(I\n  ) = - 14 THEN K3(I) = 1",
+            "replacement": "162 K3(I) = ASC ( MID$ (A$,I,1)):K3(I) = K3(I) - 57: IF K3(I) = - 14 THEN K3(I) = 1"
+          },
+          {
+            "match": "165 REM FIGURE FOR EACH CHARACTE\n  R",
+            "replacement": "165 REM FIGURE FOR EACH CHARACTER"
+          },
+          {
+            "match": "180 GOSUB 340: IF AL > 2 OR N >\n  3 OR O > L THEN 350",
+            "replacement": "180 GOSUB 340: IF AL > 2 OR N > 3 OR O > L THEN 350"
+          },
+          {
+            "match": "200 O = O + 1:N = N + 1: IF K3(O)\n  = - 25 THEN 180",
+            "replacement": "200 O = O + 1:N = N + 1: IF K3(O) = - 25 THEN 180"
+          },
+          {
+            "match": "240 O = O + 1:TT = TT + K1(K3(O))\n  :O = O + 1: IF O > L THEN 18",
+            "replacement": "240 O = O + 1:TT = TT + K1(K3(O)):O = O + 1: IF O > L THEN 18"
+          },
+          {
+            "match": "240 O = O + 1:TT = TT + K1(K3(O)):O = O + 1: IF O > L THEN 18\n  0",
+            "replacement": "240 O = O + 1:TT = TT + K1(K3(O)):O = O + 1: IF O > L THEN 180"
+          },
+          {
+            "match": "250 IF K3(O) = - 25 THEN O = O -\n  1: GOTO 180",
+            "replacement": "250 IF K3(O) = - 25 THEN O = O - 1: GOTO 180"
+          },
+          {
+            "match": "260 IF K2(K3(O)) < 1.5 THEN GOSUB\n  332:TT = TT + K2(K3(O)): GOTO",
+            "replacement": "260 IF K2(K3(O)) < 1.5 THEN GOSUB 332:TT = TT + K2(K3(O)): GOTO"
+          },
+          {
+            "match": "260 IF K2(K3(O)) < 1.5 THEN GOSUB 332:TT = TT + K2(K3(O)): GOTO\n  180",
+            "replacement": "260 IF K2(K3(O)) < 1.5 THEN GOSUB 332:TT = TT + K2(K3(O)): GOTO 180"
+          },
+          {
+            "match": "290 IF K3(O) = - 25 THEN O = O -\n  1: GOTO 180",
+            "replacement": "290 IF K3(O) = - 25 THEN O = O - 1: GOTO 180"
+          },
+          {
+            "match": "310 IF K3(O) = - 25 THEN O = O -\n  1:TT = TT + K2(K3(O)): GOTO",
+            "replacement": "310 IF K3(O) = - 25 THEN O = O - 1:TT = TT + K2(K3(O)): GOTO"
+          },
+          {
+            "match": "310 IF K3(O) = - 25 THEN O = O - 1:TT = TT + K2(K3(O)): GOTO\n  180",
+            "replacement": "310 IF K3(O) = - 25 THEN O = O - 1:TT = TT + K2(K3(O)): GOTO 180"
+          },
+          {
+            "match": "320 IF K1(K3(O)) > = 315 THEN O\n  = O - 1:TT = TT + K2(K3(O))",
+            "replacement": "320 IF K1(K3(O)) > = 315 THEN O = O - 1:TT = TT + K2(K3(O))"
+          },
+          {
+            "match": "320 IF K1(K3(O)) > = 315 THEN O = O - 1:TT = TT + K2(K3(O))\n  : GOTO 180",
+            "replacement": "320 IF K1(K3(O)) > = 315 THEN O = O - 1:TT = TT + K2(K3(O)): GOTO 180"
+          },
+          {
+            "match": "332 O = O + 1: IF O > L THEN O =\n  O - 1: RETURN",
+            "replacement": "332 O = O + 1: IF O > L THEN O = O - 1: RETURN"
+          },
+          {
+            "match": "334 IF K3(O) = - 25 THEN O = O -\n  1: RETURN",
+            "replacement": "334 IF K3(O) = - 25 THEN O = O - 1: RETURN"
+          },
+          {
+            "match": "336 IF K1(K3(O)) < 315 THEN POP\n  :O = O - 2: GOTO 180",
+            "replacement": "336 IF K1(K3(O)) < 315 THEN POP:O = O - 2: GOTO 180"
+          },
+          {
+            "match": "344 AL = AL + 1:T1$ = \"00000\" + STR$\n  (TT * 10):T1$ = RIGHT$ (T1$",
+            "replacement": "344 AL = AL + 1:T1$ = \"00000\" + STR$ (TT * 10):T1$ = RIGHT$ (T1$"
+          },
+          {
+            "match": "344 AL = AL + 1:T1$ = \"00000\" + STR$ (TT * 10):T1$ = RIGHT$ (T1$\n  ,5):T2$ = T2$ + T1$",
+            "replacement": "344 AL = AL + 1:T1$ = \"00000\" + STR$ (TT * 10):T1$ = RIGHT$ (T1$,5):T2$ = T2$ + T1$"
+          },
+          {
+            "match": "360 T2$ = T2$ + \"00000\":T2$ = LEFT$\n  (T2$,15)",
+            "replacement": "360 T2$ = T2$ + \"00000\":T2$ = LEFT$ (T2$,15)"
+          },
+          {
+            "match": "370 SO = VAL ( LEFT$ (T2$,1)): IF\n  SO = 0 THEN S(1) = S(1) + 1:",
+            "replacement": "370 SO = VAL ( LEFT$ (T2$,1)): IF SO = 0 THEN S(1) = S(1) + 1:"
+          },
+          {
+            "match": "370 SO = VAL ( LEFT$ (T2$,1)): IF SO = 0 THEN S(1) = S(1) + 1:\n  SM = S(1):NA$ = NE$ + \"1\": GOTO",
+            "replacement": "370 SO = VAL ( LEFT$ (T2$,1)): IF SO = 0 THEN S(1) = S(1) + 1: SM = S(1):NA$ = NE$ + \"1\": GOTO"
+          },
+          {
+            "match": "370 SO = VAL ( LEFT$ (T2$,1)): IF SO = 0 THEN S(1) = S(1) + 1: SM = S(1):NA$ = NE$ + \"1\": GOTO\n  374",
+            "replacement": "370 SO = VAL ( LEFT$ (T2$,1)): IF SO = 0 THEN S(1) = S(1) + 1: SM = S(1):NA$ = NE$ + \"1\": GOTO 374"
+          },
+          {
+            "match": "371 IF SO > 2 THEN S(3) = S(3) +\n  1:SM = S(3):NA$ = NE$ + \"3\":",
+            "replacement": "371 IF SO > 2 THEN S(3) = S(3) + 1:SM = S(3):NA$ = NE$ + \"3\":"
+          },
+          {
+            "match": "371 IF SO > 2 THEN S(3) = S(3) + 1:SM = S(3):NA$ = NE$ + \"3\":\n  GOTO 374",
+            "replacement": "371 IF SO > 2 THEN S(3) = S(3) + 1:SM = S(3):NA$ = NE$ + \"3\": GOTO 374"
+          },
+          {
+            "match": "372 S(2) = S(2) + 1:SM = S(2):NA$\n  = NE$ + \"2\"",
+            "replacement": "372 S(2) = S(2) + 1:SM = S(2):NA$ = NE$ + \"2\""
+          },
+          {
+            "match": "374 POKE 43624,2: PRINT WR$;NA$;\n  \",R\"SM: PRINT T2$: PRINT Q: PRINT",
+            "replacement": "374 POKE 43624,2: PRINT WR$;NA$; \",R\"SM: PRINT T2$: PRINT Q: PRINT"
+          },
+          {
+            "match": "374 POKE 43624,2: PRINT WR$;NA$; \",R\"SM: PRINT T2$: PRINT Q: PRINT\n  D$",
+            "replacement": "374 POKE 43624,2: PRINT WR$;NA$; \",R\"SM: PRINT T2$: PRINT Q: PRINT D$"
+          },
+          {
+            "match": "451 S(0) = S(1): FOR I = 2 TO 3: IF\n  S(0) < S(I) THEN S(0) = S(I)",
+            "replacement": "451 S(0) = S(1): FOR I = 2 TO 3: IF S(0) < S(I) THEN S(0) = S(I)"
+          },
+          {
+            "match": "453 DIM C$(5): DIM A$(S(0)): DIM\n  B(S(0))",
+            "replacement": "453 DIM C$(5): DIM A$(S(0)): DIM B(S(0))"
+          },
+          {
+            "match": "456 HOME : VTAB 12: HTAB 10: FLASH\n  : PRINT \"NOW SORTING!\": NORMAL",
+            "replacement": "456 HOME : VTAB 12: HTAB 10: FLASH: PRINT \"NOW SORTING!\": NORMAL"
+          },
+          {
+            "match": "458 POKE 43624,2:AQ = S(II): PRINT\n  WR$;NA$;\",R0\": PRINT AQ: PRINT",
+            "replacement": "458 POKE 43624,2:AQ = S(II): PRINT WR$;NA$;\",R0\": PRINT AQ: PRINT"
+          },
+          {
+            "match": "458 POKE 43624,2:AQ = S(II): PRINT WR$;NA$;\",R0\": PRINT AQ: PRINT\n  D$: IF AQ = 0 THEN 620",
+            "replacement": "458 POKE 43624,2:AQ = S(II): PRINT WR$;NA$;\",R0\": PRINT AQ: PRINT D$: IF AQ = 0 THEN 620"
+          },
+          {
+            "match": "459 FOR JJ = 1 TO AQ: PRINT RE$;\n  NA$;\",R\"JJ: INPUT A$(JJ): INPUT",
+            "replacement": "459 FOR JJ = 1 TO AQ: PRINT RE$;NA$;\",R\"JJ: INPUT A$(JJ): INPUT"
+          },
+          {
+            "match": "459 FOR JJ = 1 TO AQ: PRINT RE$;NA$;\",R\"JJ: INPUT A$(JJ): INPUT\n  B(JJ): PRINT D$: NEXT JJ",
+            "replacement": "459 FOR JJ = 1 TO AQ: PRINT RE$;NA$;\",R\"JJ: INPUT A$(JJ): INPUT B(JJ): PRINT D$: NEXT JJ"
+          },
+          {
+            "match": "470 AI = VAL ( LEFT$ (A$(H),10))\n  :AJ = VAL ( LEFT$ (A$(V),10",
+            "replacement": "470 AI = VAL ( LEFT$ (A$(H),10)):AJ = VAL ( LEFT$ (A$(V),10"
+          },
+          {
+            "match": "470 AI = VAL ( LEFT$ (A$(H),10)):AJ = VAL ( LEFT$ (A$(V),10\n  ))",
+            "replacement": "470 AI = VAL ( LEFT$ (A$(H),10)):AJ = VAL ( LEFT$ (A$(V),10))"
+          },
+          {
+            "match": "474 IF AI > AJ THEN GOSUB 500: GOTO\n  478",
+            "replacement": "474 IF AI > AJ THEN GOSUB 500: GOTO 478"
+          },
+          {
+            "match": "476 IF VAL ( RIGHT$ (A$(H),5)) >\n  VAL ( RIGHT$ (A$(V),5)) THEN",
+            "replacement": "476 IF VAL ( RIGHT$ (A$(H),5)) > VAL ( RIGHT$ (A$(V),5)) THEN"
+          },
+          {
+            "match": "476 IF VAL ( RIGHT$ (A$(H),5)) > VAL ( RIGHT$ (A$(V),5)) THEN\n  GOSUB 500",
+            "replacement": "476 IF VAL ( RIGHT$ (A$(H),5)) > VAL ( RIGHT$ (A$(V),5)) THEN GOSUB 500"
+          },
+          {
+            "match": "478 H = H - M1: IF H > = 1 THEN\n  468",
+            "replacement": "478 H = H - M1: IF H > = 1 THEN 468"
+          },
+          {
+            "match": "500 U$ = A$(H):A$(H) = A$(V):A$(V\n  ) = U$:U = B(H):B(H) = B(V):",
+            "replacement": "500 U$ = A$(H):A$(H) = A$(V):A$(V) = U$:U = B(H):B(H) = B(V):"
+          },
+          {
+            "match": "500 U$ = A$(H):A$(H) = A$(V):A$(V) = U$:U = B(H):B(H) = B(V):\n  B(V) = U: RETURN",
+            "replacement": "500 U$ = A$(H):A$(H) = A$(V):A$(V) = U$:U = B(H):B(H) = B(V): B(V) = U: RETURN"
+          },
+          {
+            "match": "561 VTAB 12: HTAB 10: FLASH : PRINT\n  \"NOW PRINTING!\": NORMAL",
+            "replacement": "561 VTAB 12: HTAB 10: FLASH : PRINT \"NOW PRINTING!\": NORMAL"
+          },
+          {
+            "match": "570 FOR U = 1 TO 4: INPUT C$(U):\n  NEXT : PRINT D$",
+            "replacement": "570 FOR U = 1 TO 4: INPUT C$(U): NEXT : PRINT D$"
+          },
+          {
+            "match": "585 IF K0 = 5 OR K0 = 11 OR K0 =\n  17 OR K0 = 23 OR K0 = 29 OR",
+            "replacement": "585 IF K0 = 5 OR K0 = 11 OR K0 = 17 OR K0 = 23 OR K0 = 29 OR"
+          },
+          {
+            "match": "585 IF K0 = 5 OR K0 = 11 OR K0 = 17 OR K0 = 23 OR K0 = 29 OR\n  K0 = 35 OR K0 = 41 THEN PRINT",
+            "replacement": "585 IF K0 = 5 OR K0 = 11 OR K0 = 17 OR K0 = 23 OR K0 = 29 OR K0 = 35 OR K0 = 41 THEN PRINT"
+          },
+          {
+            "match": "585 IF K0 = 5 OR K0 = 11 OR K0 = 17 OR K0 = 23 OR K0 = 29 OR K0 = 35 OR K0 = 41 THEN PRINT\n  :K0 = K0 + 1",
+            "replacement": "585 IF K0 = 5 OR K0 = 11 OR K0 = 17 OR K0 = 23 OR K0 = 29 OR K0 = 35 OR K0 = 41 THEN PRINT:K0 = K0 + 1"
+          },
+          {
+            "match": "587 IF K0 > 47 THEN FOR K = 1 TO\n  59 - K0: PRINT : NEXT :K0 =",
+            "replacement": "587 IF K0 > 47 THEN FOR K = 1 TO 59 - K0: PRINT : NEXT :K0 ="
+          },
+          {
+            "match": "587 IF K0 > 47 THEN FOR K = 1 TO 59 - K0: PRINT : NEXT :K0 =\n  1",
+            "replacement": "587 IF K0 > 47 THEN FOR K = 1 TO 59 - K0: PRINT : NEXT :K0 = 1"
+          },
+          {
+            "match": "592 PRINT C$(1); SPC( 7);C$(2); SPC(\n  12 - LEN (C$(3)));C$(3); SPC(",
+            "replacement": "592 PRINT C$(1); SPC( 7);C$(2); SPC(12 - LEN (C$(3)));C$(3); SPC("
+          },
+          {
+            "match": "592 PRINT C$(1); SPC( 7);C$(2); SPC(12 - LEN (C$(3)));C$(3); SPC(\n  12 - LEN (C$(4)));C$(4)",
+            "replacement": "592 PRINT C$(1); SPC( 7);C$(2); SPC(12 - LEN (C$(3)));C$(3); SPC(12 - LEN (C$(4)));C$(4)"
+          },
+          {
+            "match": "2000 P$ = CHR$ (27):L$ = P$ + \"L\n  \":N$ = P$ + \"N\"",
+            "replacement": "2000 P$ = CHR$ (27):L$ = P$ + \"L\":N$ = P$ + \"N\""
+          },
+          {
+            "match": "2010 PRINT SPC( 15);L$\"직 원\n  명 부\";N$; PRINT SPC( 14",
+            "replacement": "2010 PRINT SPC( 15);L$\"직 원 명 부\";N$; PRINT SPC( 14"
+          },
+          {
+            "match": "2010 PRINT SPC( 15);L$\"직 원 명 부\";N$; PRINT SPC( 14\n  );\"⟦equals band; count unknown⟧\": PRINT",
+            "replacement": "2010 PRINT SPC( 15);L$\"직 원 명 부\";N$; PRINT SPC( 14);\"⟦equals band; count unknown⟧\": PRINT"
+          },
+          {
+            "match": "2010 PRINT SPC( 15);L$\"직 원 명 부\";N$; PRINT SPC( 14);\"⟦equals band; count unknown⟧\": PRINT\n  : PRINT : PRINT",
+            "replacement": "2010 PRINT SPC( 15);L$\"직 원 명 부\";N$; PRINT SPC( 14);\"⟦equals band; count unknown⟧\": PRINT: PRINT : PRINT"
+          },
+          {
+            "match": "2020 PRINT SPC( 1);\"성 명\"; SPC(\n  7);\"부 서 명\"; SPC( 6);\"사",
+            "replacement": "2020 PRINT SPC( 1);\"성 명\"; SPC(7);\"부 서 명\"; SPC( 6);\"사"
+          },
+          {
+            "match": "2020 PRINT SPC( 1);\"성 명\"; SPC(7);\"부 서 명\"; SPC( 6);\"사\n  번\"; SPC( 5);\"입 사 일\"",
+            "replacement": "2020 PRINT SPC( 1);\"성 명\"; SPC(7);\"부 서 명\"; SPC( 6);\"사 번\"; SPC( 5);\"입 사 일\""
+          }
+        ]
+      }
+    },
+    "0038": {
+      "listing1": {
+        "block": "listing1",
+        "rows": [
+          1,
+          17
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "32715 INPUT \"* To text filename converted ?\n:\";F$:F$=F$+\".MW\"",
+            "replacement": "32715 INPUT \"* To text filename converted ?:\";F$:F$=F$+\".MW\""
+          }
+        ]
+      },
+      "listing2": {
+        "block": "listing2",
+        "rows": [
+          1,
+          73
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "32612 REM INPUT \"* The text filename converted ?\n:\";F$:F$=F$+\".MW\"",
+            "replacement": "32612 REM INPUT \"* The text filename converted ?:\";F$:F$=F$+\".MW\""
+          },
+          {
+            "match": "32613 INPUT \"* Start address disasmble\nwanted(Hex)?:\";ST$",
+            "replacement": "32613 INPUT \"* Start address disasmble wanted(Hex)?:\";ST$"
+          },
+          {
+            "match": "32614 INPUT \"* and the End address\n(Hex)?:\";TA$",
+            "replacement": "32614 INPUT \"* and the End address (Hex)?:\";TA$"
+          },
+          {
+            "match": "32619 HOME:POKE 33,33 :REM Window\nwidth set.",
+            "replacement": "32619 HOME:POKE 33,33 :REM Window width set."
+          },
+          {
+            "match": "32622 SLOW=PEEK(58):SHIGH=PEEK(59):REM Pointer\nsaved.",
+            "replacement": "32622 SLOW=PEEK(58):SHIGH=PEEK(59):REM Pointer saved."
+          },
+          {
+            "match": "32623 POKE 58,LOW: POKE 59,HIGH :REM Program\npointer set.",
+            "replacement": "32623 POKE 58,LOW: POKE 59,HIGH :REM Program pointer set."
+          },
+          {
+            "match": "32625 CALL -1840 :REM $F8D0 =\nDisasemble 1 line >",
+            "replacement": "32625 CALL -1840 :REM $F8D0 = Disasemble 1 line >"
+          },
+          {
+            "match": "32626 LNG=PEEK(47)+1 :REM $2F =\nInstruction lngth >",
+            "replacement": "32626 LNG=PEEK(47)+1 :REM $2F = Instruction lngth >"
+          },
+          {
+            "match": "32627 LOW=LOW+LNG:IF LOW>255 THEN\nLOW=0:HIGH=HIGH+1",
+            "replacement": "32627 LOW=LOW+LNG:IF LOW>255 THEN LOW=0:HIGH=HIGH+1"
+          },
+          {
+            "match": "32628 POKE 58,LOW:POKE 59,HIGH:IF\n(PEEK(59)*256+PEEK(58))>TAIL THEN 32630",
+            "replacement": "32628 POKE 58,LOW:POKE 59,HIGH:IF (PEEK(59)*256+PEEK(58))>TAIL THEN 32630"
+          },
+          {
+            "match": "32630 POKE 58,SLOW+1:POKE 59,SHIGH:REM Pointer\nreset.",
+            "replacement": "32630 POKE 58,SLOW+1:POKE 59,SHIGH:REM Pointer reset."
+          },
+          {
+            "match": "32632 PRINT \"* Disasmble and texting finished\n!\":POKE 33,40",
+            "replacement": "32632 PRINT \"* Disasmble and texting finished !\":POKE 33,40"
+          },
+          {
+            "match": "32646 PRINT \"? Please, rekeyin the address in\nhex. !\"",
+            "replacement": "32646 PRINT \"? Please, rekeyin the address in hex. !\""
+          },
+          {
+            "match": "32647 PRINT\"? Becase of this\ncharacter.\";:INVERSE:PRINTK$:NORMAL:GOTO 32613",
+            "replacement": "32647 PRINT\"? Becase of this character.\";:INVERSE:PRINTK$:NORMAL:GOTO 32613"
+          }
+        ]
+      },
+      "listing2-commands": {
+        "block": "listing2",
+        "rows": [
+          74,
+          80
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "INVERSE:PRINT\"* Now saving named as 'DSKDISA'\n!\":NORMAL",
+            "replacement": "INVERSE:PRINT\"* Now saving named as 'DSKDISA' !\":NORMAL"
+          },
+          {
+            "match": "PRINT:PRINT:INVERSE:SPEED=100:PRINT\"Now, You can\nrun !!!\":SPEED=255:NORMAL",
+            "replacement": "PRINT:PRINT:INVERSE:SPEED=100:PRINT\"Now, You can run !!!\":SPEED=255:NORMAL"
+          }
+        ]
+      },
+      "new": {
+        "block": "listing3",
+        "rows": [
+          1,
+          1
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "listing3": {
+        "block": "listing3",
+        "rows": [
+          2,
+          84
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "94 ANS$=ANS$+MID$(JIN$,FN\nIN(HHEX)+1,1)+MID$(JIN$,FN MO(HHEX)+1,1)",
+            "replacement": "94 ANS$=ANS$+MID$(JIN$,FN IN(HHEX)+1,1)+MID$(JIN$,FN MO(HHEX)+1,1)"
+          },
+          {
+            "match": "97 ANS$=ANS$+MID$(JIN$,FN\nIN(LHEX)+1,1)+MID$(JIN$,FN MO(LHEX)+1,1)",
+            "replacement": "97 ANS$=ANS$+MID$(JIN$,FN IN(LHEX)+1,1)+MID$(JIN$,FN MO(LHEX)+1,1)"
+          },
+          {
+            "match": "110 ? \"? Pleanse, rekeyin the address in HEX.\n!\"",
+            "replacement": "110 ? \"? Pleanse, rekeyin the address in HEX. !\""
+          },
+          {
+            "match": "111 ? \"? Becanse of this character.\";:INVERSE:?\nK$:NORMAL",
+            "replacement": "111 ? \"? Becanse of this character.\";:INVERSE:? K$:NORMAL"
+          }
+        ]
+      },
+      "listing3-commands": {
+        "block": "listing3",
+        "rows": [
+          85,
+          97
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "listing4": {
+        "block": "listing4",
+        "rows": [
+          1,
+          34
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "indentation-example": {
+        "block": "indentation-example",
+        "rows": [
+          1,
+          3
+        ],
+        "format": "bas",
+        "joins": [],
+        "prompts": [
+          "(예) "
+        ]
+      }
+    },
     "0039": {
       "replace-example": {
         "blocks": [
