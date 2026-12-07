@@ -1611,6 +1611,58 @@
             ]
           }
         ]
+      },
+      "machine-code-order-rows-1-32": {
+        "anchor": "ending-machine-caption",
+        "format": "asm",
+        "panels": [
+          {
+            "segment": "ending",
+            "region": "mc87-machine-left",
+            "sha256": "613cdaa0fa56375b311a42fad604e9e76a40971fa9f3ee09454a10b43ef6d704",
+            "transcript": [
+              "NOP",
+              "LD BC,NN",
+              "LD (BC),A",
+              "INC BC",
+              "INC B",
+              "DEC B",
+              "LD B,N",
+              "RLCA",
+              "EX AF,AF'",
+              "ADD HL,BC",
+              "LD A,(BC)",
+              "DEC BC",
+              "INC C",
+              "DEC C",
+              "LD C,N",
+              "RRCA"
+            ]
+          },
+          {
+            "segment": "ending",
+            "region": "mc87-machine-right",
+            "sha256": "809a7d8f69f55b0908164d86ef4cf10cb4b67b0b013b770e9af94123e692e5e0",
+            "transcript": [
+              "DJNZ DIS",
+              "LD DE,NN",
+              "LD (DE),A",
+              "INC DE",
+              "INC D",
+              "DEC D",
+              "LD D,N",
+              "RLA",
+              "JR DIS",
+              "ADD HL,DE",
+              "LD A,(DE)",
+              "DEC DE",
+              "INC E",
+              "DEC E",
+              "LD E,N",
+              "RRA"
+            ]
+          }
+        ]
       }
     },
     "0015": {
