@@ -79,3 +79,15 @@ the second, with an unmatched closing parenthesis later in the
 expression. The two-row text download preserves those characters.
 All 119 exports matched their generated reader entries byte for byte.
 Articles 0001 and 0008 and the August browser copy check remain.
+
+The final two articles bring August to 146 exports across 23 articles.
+In article 0001 the assembler printouts include both unnumbered source
+and deliberately inserted line numbers such as 1431 between 1430 and
+1440. Each inserted statement survives extraction. The two dumps
+beginning at 3D76 remain separate because their message bytes differ.
+Article 0008's four DDT entry sessions each end at an address prompt.
+Their instruction downloads exclude the opening commands and final
+prompt, which have separate text downloads.
+
+All 146 August links and clipboard copies matched the generated files
+in the volunteer reading room at a 320-pixel viewport.

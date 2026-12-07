@@ -415,7 +415,7 @@ def project_numbered_panels(spec, corrections, folder):
 def scan_assembly_source(text, layout):
     statements = []
     continuations = 0
-    ordinal = layout['first']
+    ordinal = layout.get('first')
     source_rows = 0
     continuation_pattern = layout.get('continuation_pattern', r'     [0-9A-F]{4} (?:[0-9A-F]{2}){1,4}')
     for row in text.splitlines():
@@ -428,14 +428,19 @@ def scan_assembly_source(text, layout):
         prefix = re.match(layout['prefix'], row)
         while ordinal in layout.get('missing_ordinals', []):
             ordinal += layout.get('step', 1)
-        if prefix is None or int(prefix['ordinal']) != ordinal:
+        if prefix and layout.get('variable_step') and source_rows:
+            actual = int(prefix['ordinal'])
+            if actual >= ordinal:
+                ordinal = actual
+        if prefix is None or (ordinal is not None and int(prefix['ordinal']) != ordinal):
             raise ValueError(f'Unexpected assembly columns at ordinal {ordinal}: {row}')
         start = layout.get('source_column', prefix.end())
         if row[prefix.end():start].strip() or prefix.end() > start:
             raise ValueError(f'Unexpected assembly gutter at ordinal {ordinal}: {row}')
         statements.append(row[start:])
         source_rows += 1
-        ordinal += layout.get('step', 1)
+        if ordinal is not None:
+            ordinal += layout.get('step', 1)
     if source_rows != layout['rows'] or continuations != layout.get('object_continuations', 0):
         raise ValueError('Assembly printout extent changed')
     return '\n'.join(statements) + '\n'
