@@ -352,10 +352,15 @@ def reader_inventory(data, projection):
                 padded = '\n' + '\n'.join(lines) + '\n'
                 passages = []
                 for index, boundary in enumerate(recipe['boundaries']):
-                    if not isinstance(boundary, dict) or boundary.get('decision') not in ('Keep', 'Uncertain'):
+                    if not isinstance(boundary, dict) or boundary.get('decision') not in ('Keep', 'Uncertain', 'Join'):
                         continue
                     match = boundary.get('match', '')
-                    if match.count('\n') < 2:
+                    if boundary['decision'] == 'Join':
+                        replacement = boundary.get('replacement', '')
+                        if not replacement or replacement.count('\n') >= match.count('\n'):
+                            continue
+                        match = replacement
+                    elif match.count('\n') < 2:
                         continue
                     needle = '\n' + match + '\n'
                     start = padded.find(needle)

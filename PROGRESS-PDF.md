@@ -10379,3 +10379,10 @@ original boundary entry. Of the passages, 2,799 carry Keep and 38 carry
 Uncertain. These counts describe catalog entries. Their reasons identify
 the particular breaks under discussion. Verified every recorded range
 against the source entry and checked all preceding inventory fields.
+
+Collection reader audit of Join decisions. Matched 231 cataloged
+replacements to unique whole-row passages in 90 paper exports across
+22 witnesses. The catalog entry at each recorded index preserves the
+physical rows. Verified that each replacement has fewer newlines than
+its source and exactly matches the identified export rows. Compared
+all preceding inventory records and fields with the previous audit.
