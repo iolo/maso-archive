@@ -163,7 +163,8 @@
           "monitor-entry"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. CALL enters the monitor. The two starred address prompts begin records at 6000 and 6008."
       },
       "save-binary": {
         "blocks": [
@@ -486,7 +487,8 @@
           "decimal-example-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. RETURN marks the end of each of the three submissions."
       },
       "output-code": {
         "blocks": [
@@ -659,7 +661,8 @@
           5
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The OK prompt and run command precede three individually numbered results."
       }
     },
     "0032": {
@@ -721,7 +724,8 @@
             "match": "AND  /\\\nOR   \\/\nEOR  > <\nNOT  NOT",
             "reason": "Each row pairs one named operator with its notation. The backslashes in the AND and OR entries are part of the displayed operators."
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. Each row pairs one named operator with its notation."
       },
       "sequential-example": {
         "blocks": [
@@ -752,7 +756,8 @@
             "match": "CHAN c1, c2 :  --채널의 선언\n VAR x :       --x의 지역변수 선언\n SER Q         --순차 프로세스\n  c1 ?x        --c1로 부터 x를 읽음\n  c2 !x*x      --c2로 x²을 출력",
             "reason": "After joining the four wrapped comments, the channel declaration, variable declaration, process heading, input and output each occupy a separate row."
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The declarations and SEQ-style process header precede two separately indented channel operations, each with its own comment."
       },
       "alternate-example": {
         "blocks": [
@@ -783,7 +788,8 @@
             "match": "WHILE TRUE --영구적인 반복\n VAR x :   --x의 지역변수 선언\n ALT       --아래의 둘중 하나만 선택\n  c1 ?x    --c1으로 부터 메시지 읽음\n   c3 !x   --c3로 출력\n  c2 ?x    --c2로 부터 메시지 읽음\n   c3 !x   --c3로 출력",
             "reason": "The loop and ALT introduce two input guards. Each guard precedes its own indented output. The four comment continuations belong to their respective code rows."
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The two input guards under ALT each introduce a more deeply indented output operation."
       },
       "parallel-example": {
         "blocks": [
@@ -797,7 +803,8 @@
             "match": "VAR array[1000] :  --배열 선언\nPAR i=[0 FOR 1000]--동시 수행\n array[i] : = 0    --배정",
             "reason": "The array declaration precedes the replicated PAR. Its indented assignment is the replicated process."
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The array declaration precedes the PAR header and its indented assignment."
       },
       "if-example": {
         "blocks": [
@@ -824,7 +831,8 @@
             "match": "IF\n i=1 --“참이면” 아래 문장만 실행\n  out1 !x\n i=2 --“참”이면 아래 문장만 실행\n  out2 !x\n i=3 --“참”이면 아래 문장만 실행\n  out3 !x",
             "reason": "Each condition precedes its own indented output. The three explanatory comments stay with their conditions."
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. Each of the three conditions introduces an indented channel output."
       }
     },
     "0048": {
@@ -875,14 +883,16 @@
           "example-left"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Assembler rows 0000 through 0007 each contain a directive or instruction."
       },
       "example-right": {
         "blocks": [
           "example-right"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Assembler rows 0000 through 0006 distinguish both DEFB directives and the subsequent instructions."
       }
     },
     "0010": {
@@ -905,21 +915,24 @@
           "q02-code"
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. DEC sets up the following conditional JR instruction."
       },
       "a02-code": {
         "blocks": [
           "a02-code"
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The three register operations precede a separate conditional branch."
       },
       "a03-code": {
         "blocks": [
           "a03-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Three circled item numbers each introduce a separate printer command."
       },
       "gosub-printout": {
         "blocks": [
@@ -959,7 +972,8 @@
           "listing1"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The source-number column counts 1 through 9, including the heading and directives."
       },
       "listing2": {
         "blocks": [
@@ -974,7 +988,8 @@
           "apple-entry-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Return marks delimit each entry. The blank row separates the two longer records from the six instruction-sized entries."
       },
       "spc-basic-code": {
         "blocks": [
@@ -989,7 +1004,8 @@
           "listing3"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The report numbers the directives and instructions from 0001 through 0009."
       },
       "listing4": {
         "blocks": [
@@ -1004,7 +1020,8 @@
           "spc-entry-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Every submission ends with a return mark, including the single-byte 20 row in the alternative sequence."
       },
       "msx-basic-code": {
         "blocks": [

@@ -9830,3 +9830,10 @@ April, May and July–November 1985 disassembly pass. Recorded Keep for
 bytes and mnemonic. Across each break the byte count exactly predicts
 the next address, including all 704 breaks in October's listing
 beginning at 0803. All seven reader exports matched the prior builds.
+
+February 1985 articles 0010, 0011, 0027, 0032, 0049, 0050 and 0052.
+Recorded Keep for seventeen short examples. The process examples use
+indentation to pair conditions and channel inputs with their outputs.
+Return marks delimit keyboard submissions even where the same bytes
+appear in different groups in the assembler report. The February reader
+matched its preceding export.
