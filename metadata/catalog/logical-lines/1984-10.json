@@ -7933,6 +7933,103 @@
           }
         ]
       }
+    },
+    "0010": {
+      "turtle-hunt-lines-10-180": {
+        "anchor": "opening-tu-program",
+        "format": "bas",
+        "panels": [
+          {
+            "segment": "opening",
+            "region": "tu-listing-opening",
+            "sha256": "cbea6fd2823e1b931d6bb63d66e046387b5ff59d0337d30ca32e50301e90cb1d",
+            "lines": [
+              {
+                "rows": [
+                  "10 CONSOLE0,16,0,0:SCREEN1,1,1:CLS:LOCATE10,2:",
+                  "COLOR1:PRINT"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "20 LOCATE8,14:PRINT",
+              {
+                "rows": [
+                  "30 PLAY\"s9m20000L8o5egagegagggaeeeggafggafegag",
+                  "ggaeeeee\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "40 LOCATE9,7:PRINT\"WAIT A MOMENT !\":COLOR0",
+              "50 GOTO1720",
+              "60 SCREEN3,2,2",
+              "70 SC=0:MO=30:MK=0",
+              {
+                "rows": [
+                  "80 LOCATE8,1:COLOR1:PRINT\"SC: \";SC:LOCATE12,3:",
+                  "PRINTMO"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "90 LINE(116,85)-(105,100),1:LINE(117,85)-(106,",
+                  "100),1"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "100 LINE(109,92)-(104,99),1:LINE(111,93)-(105,",
+                  "102),1"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "110 A$=INKEY$:IFA$<>\"\"THEN300",
+              {
+                "rows": [
+                  "120 LINE(116,85)-(117,85),4:LINE(117,85)-(106,",
+                  "100),4"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "130 LINE(109,92)-(104,99),4:LINE(111,93)-(105,",
+                  "102),4"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "140 LINE(116,85)-(145,100),1:LINE(117,85)-(146",
+                  ",100),1"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "150 LINE(123,85)-(128,88),3,BF",
+              "160 P=INT(RND(1)*4)+1",
+              "170 IFP=2THEN160",
+              "180 LOCATE2,12:COLORP:PRINT\"HIT ANY KEY\""
+            ]
+          }
+        ]
+      }
     }
   },
   "volume": "1984-10"
