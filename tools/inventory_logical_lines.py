@@ -467,7 +467,7 @@ def reader_inventory(data, projection):
             f"{spec.get('basename', group)}.{spec.get('format', 'bas')}": spec
             for group, spec in recipes.items()
             if isinstance(spec, dict) and any(isinstance(spec.get(field), list)
-                                             for field in ('boundaries', 'joins', 'logical_joins', 'figure_panels', 'panels'))
+                                             for field in ('boundaries', 'joins', 'logical_joins', 'figure_panels', 'panels', 'items'))
         }
         if output == '1984-04' and jpeg:
             listing_recipes = {
@@ -502,6 +502,19 @@ def reader_inventory(data, projection):
             }
             recipe = listing_recipes.get(filename, {})
             layout = recipe.get('scan_assembly_columns', {})
+            if 'keep_after_numbered_source_rows' in layout:
+                items = []
+                for block_id in recipe['items']:
+                    text = block_text(blocks[block_id])
+                    if block_id in recipe.get('item_slices', {}):
+                        first, last = recipe['item_slices'][block_id]
+                        text = '\n'.join(text.splitlines()[first - 1:last])
+                    items.append({'text': text})
+                replay = scan_assembly_source(logical_text(items, recipe), layout)
+                spans = layout['keep_after_numbered_source_rows']
+                if replay != listing['text'] or spans != [[1, len(replay.splitlines()) - 1]]:
+                    raise ValueError(f'{article_id}/{filename}: numbered listing rows differ')
+                record['keep_after_numbered_source_rows'] = spans
             if 'keep_after_physical_rows' in layout:
                 ids = listing['blocks']
                 parts = [block_text(blocks[block_id]) for block_id in ids]

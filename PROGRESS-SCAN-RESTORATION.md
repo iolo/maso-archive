@@ -7969,3 +7969,15 @@ exports. Keep those breaks. June 1987 menu1.bat, for example, jumps
 back to :START and conditionally branches to :L2 through :L6. Each
 target begins its own row. The reader audit verified all 7,756 paper
 exports and recorded the destination row numbers in its inventory.
+
+### December 1985 and December 1987 numbered source listings
+
+Verified 4,512 Keep boundaries in 12 December 1985 exports and 2,586
+in 16 December 1987 exports. The reader audit reconstructs the ordered
+source rows from their restored items and checks the complete export.
+For the December 1985 disassembler, the ordinal range is 0 through
+1340. The 41 unnumbered object-code continuation rows remain in the
+archive. For the December 1987 listings with shared items, the catalog
+slices identify each listing's own rows before the ordinal check.
+The inventory records Keep ranges by one-based position within the
+numbered source rows.

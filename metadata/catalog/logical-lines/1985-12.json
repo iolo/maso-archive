@@ -112,7 +112,13 @@
           "rows": 31,
           "prefix": "(?P<ordinal>\\d{4})[ 0-9A-F]{13}",
           "source_column": 17,
-          "boundary_review": "Keep all 30 breaks between printed source rows 1000 through 1300 in steps of 10."
+          "boundary_review": "Keep all 30 breaks between printed source rows 1000 through 1300 in steps of 10.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              30
+            ]
+          ]
         }
       },
       "table-18": {
@@ -126,7 +132,13 @@
           "rows": 95,
           "prefix": "(?P<ordinal>\\d{4})[ 0-9A-F]{13}",
           "source_column": 17,
-          "boundary_review": "Keep all 94 breaks between printed source rows 1000 through 1940 in steps of 10."
+          "boundary_review": "Keep all 94 breaks between printed source rows 1000 through 1940 in steps of 10.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              94
+            ]
+          ]
         }
       },
       "table-19": {
@@ -153,7 +165,13 @@
           "rows": 32,
           "prefix": "(?P<ordinal>\\d{4})[ 0-9A-F]{13}",
           "source_column": 17,
-          "boundary_review": "Keep all 31 breaks between printed source rows 1000 through 1310 in steps of 10."
+          "boundary_review": "Keep all 31 breaks between printed source rows 1000 through 1310 in steps of 10.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              31
+            ]
+          ]
         }
       },
       "table-22": {
@@ -181,7 +199,13 @@
           "rows": 71,
           "prefix": "(?P<ordinal>\\d{4})[ 0-9A-F]{13}",
           "source_column": 17,
-          "boundary_review": "Keep all 70 breaks between printed source rows 1000 through 1700 in steps of 10."
+          "boundary_review": "Keep all 70 breaks between printed source rows 1000 through 1700 in steps of 10.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              70
+            ]
+          ]
         }
       },
       "table-25": {
@@ -195,7 +219,13 @@
           "rows": 17,
           "prefix": "(?P<ordinal>\\d{4})[ 0-9A-F]{13}",
           "source_column": 17,
-          "boundary_review": "Keep all 16 breaks between printed source rows 1000 through 1160 in steps of 10."
+          "boundary_review": "Keep all 16 breaks between printed source rows 1000 through 1160 in steps of 10.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              16
+            ]
+          ]
         }
       },
       "bios-vdp": {
@@ -209,7 +239,13 @@
           "rows": 818,
           "prefix": "(?=[ ]*(?P<ordinal>\\d+) )[ 0-9A-F='*]{22}",
           "source_column": 22,
-          "boundary_review": "Keep all 817 breaks between printed source rows 1 through 818 in steps of 1."
+          "boundary_review": "Keep all 817 breaks between printed source rows 1 through 818 in steps of 1.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              817
+            ]
+          ]
         }
       }
     },
@@ -470,7 +506,13 @@
           "first": 1,
           "rows": 751,
           "prefix": "(?P<ordinal>\\d+) ",
-          "boundary_review": "Keep all 750 breaks between printed source rows 1 through 751 in steps of 1."
+          "boundary_review": "Keep all 750 breaks between printed source rows 1 through 751 in steps of 1.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              750
+            ]
+          ]
         }
       },
       "mini-dos-dump": {
@@ -499,7 +541,13 @@
           "prefix": "(?P<ordinal>\\d{4}) [0-9A-F]{4}(?: [0-9A-F]{2,8}(?= |$))?",
           "source_column": 21,
           "object_continuations": 41,
-          "boundary_review": "Keep all 1340 breaks between printed source rows 0 through 1340 in steps of 1. The 41 unnumbered object-code continuation rows belong to the assembler printout."
+          "boundary_review": "Keep all 1340 breaks between printed source rows 0 through 1340 in steps of 1. The 41 unnumbered object-code continuation rows belong to the assembler printout.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              1340
+            ]
+          ]
         }
       },
       "input": {
@@ -513,7 +561,13 @@
           "prefix": "(?P<ordinal>\\d{4}) [0-9A-F]{4}(?: [0-9A-F]{2,8}(?= |$))?",
           "source_column": 21,
           "object_continuations": 0,
-          "boundary_review": "Keep all 278 breaks between printed source rows 0 through 278 in steps of 1."
+          "boundary_review": "Keep all 278 breaks between printed source rows 0 through 278 in steps of 1.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              278
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -539,7 +593,13 @@
           "prefix": "(?P<ordinal>\\d{4}) [0-9A-F]{4}(?: [0-9A-F]{2,8}(?= |$))?",
           "source_column": 21,
           "object_continuations": 20,
-          "boundary_review": "Keep all 1070 breaks between printed source rows 0 through 1070 in steps of 1. The 20 unnumbered object-code continuation rows belong to the assembler printout."
+          "boundary_review": "Keep all 1070 breaks between printed source rows 0 through 1070 in steps of 1. The 20 unnumbered object-code continuation rows belong to the assembler printout.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              1070
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -560,7 +620,13 @@
           "first": 1,
           "rows": 9,
           "prefix": ".{14}(?P<ordinal>\\d) ",
-          "boundary_review": "Keep all 8 breaks between printed source rows 1 through 9 in steps of 1."
+          "boundary_review": "Keep all 8 breaks between printed source rows 1 through 9 in steps of 1.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              8
+            ]
+          ]
         }
       },
       "bell-z80": {
@@ -573,7 +639,13 @@
           "rows": 9,
           "prefix": "(?P<ordinal>\\d{4})  (?:[0-9A-F]{4}(?: [0-9A-F]{2})*)?",
           "source_column": 22,
-          "boundary_review": "Keep all 8 breaks between printed source rows 1 through 9 in steps of 1."
+          "boundary_review": "Keep all 8 breaks between printed source rows 1 through 9 in steps of 1.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              8
+            ]
+          ]
         }
       },
       "apple-dump": {
