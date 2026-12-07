@@ -879,7 +879,14 @@
         "block_kind": "prose",
         "excerpt": "10 OPEN \"I\", 1, \"DATA\"\n20 WHILE NOT EOF(1)\n……\n100 WEND",
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "20 WHILE NOT EOF(1)\n……\n100 WEND",
+            "reason": "The tutorial places an omission marker on its own row between numbered statements in the loop."
+          }
+        ]
       },
       "usr": {
         "blocks": [
@@ -951,7 +958,14 @@
         "block_kind": "prose",
         "excerpt": "10 WHITE N>10\n:\n50 N=N+1\n60 WEND",
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 WHITE N>10\n:\n50 N=N+1",
+            "reason": "The tutorial places an omission marker on its own row between numbered statements in the loop."
+          }
+        ]
       },
       "for-example": {
         "blocks": [
@@ -960,7 +974,14 @@
         "block_kind": "prose",
         "excerpt": "10FOR N=0 TO 9\n:\n60 NEXT N",
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10FOR N=0 TO 9\n:\n60 NEXT N",
+            "reason": "The tutorial places an omission marker on its own row between numbered statements in the loop."
+          }
+        ]
       },
       "fix-session": {
         "blocks": [

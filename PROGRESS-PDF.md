@@ -5486,3 +5486,10 @@ NORMAL continues line 127 with the replay prompt and GET W$. Removing
 the physical newline reproduces the full statement in the donated scan
 export character for character. The March PDF rebuild changed only
 this boundary.
+
+September 1984 article 0020, loop examples on pages 119 and 121.
+The WHILE syntax diagram places a colon on its own row where the loop
+body belongs. The two numbered examples repeat that convention, and
+the EOF example uses a horizontal ellipsis. Keep both boundaries
+around each marker. The three exports gained a final newline through
+the reviewed-text exporter and preserve every interior row.
