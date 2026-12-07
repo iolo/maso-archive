@@ -779,7 +779,14 @@
         "items": [
           "figcode"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "struct complex_type *func_1();\n\nmain()\n{\n    struct complex_type *ptr;\n    int tmp;\n    ...\n    ptr = func_1();\n    ...\n    tmp = func_2();\n}   /* main */\n\nstruct complex_type *func_1();\n{\n    ...\n}   /* func_1 */\n\nfunc_2()\n{\n    ...\n}   /* func_2 */",
+            "reason": "Explicit placeholder rows mark omitted code within the three function bodies."
+          }
+        ]
       },
       "hello": {
         "items": [
@@ -835,13 +842,27 @@
         "items": [
           "fib"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "main()\n{\n    int f1,f2,f3,i;\n\n    f1 = f2 = 1;\n    printf(\" Fibo num 0: %d\\n Fibo num 1: %d\\n\", f1, f2);\n\n    for (i=2; i<=10; i++) {\n        f3 = f1 + f2;\n        printf(\" Fibo num %d : %d\\n\", i, f3);\n        f1 = f2;\n        f2 = f3;\n    } /* for */\n\n    /* main */",
+            "reason": "The loop has separate rows for calculating, printing and advancing the sequence. Blank rows separate initialization and the loop."
+          }
+        ]
       },
       "chars": {
         "items": [
           "chars"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "main()\n{\n    char c;\n    int i;\n\n    i = 1;\n    while ( (i <= 80) && ((c = getchar()) != '\\n')) {\n        putchar(c);\n        if (i == 40) putchar('\\n');\n        i++;\n    }   /* while */\n\n}       /* main */",
+            "reason": "The output, conditional newline and increment have distinct rows inside the while loop."
+          }
+        ]
       },
       "assign": {
         "items": [

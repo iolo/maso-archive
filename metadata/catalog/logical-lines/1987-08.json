@@ -20,7 +20,14 @@
         "items": [
           "p3"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include        \"stdio.h\"\n\nstatic char     mesg1[] = \"What is your name?\";\nstatic char     mesg2[] = \"Your name is as follows :\";\nstatic char     errmsg[] = \"error in function gets()\";\n\n/************** program 3 *****************/\n/*  demonstrate the usage of gets()      */\n\nmain()\n{\n        char    name[40];\n\n        puts( mesg1 );\n        if ( gets( name ) != NULL ) {\n                puts( mesg2 );\n                puts( name );\n        } else                  /* error in reading a string */\n                puts( errmsg );\n}",
+            "reason": "Each message declaration occupies one row. The indented puts calls belong to separate success and error branches."
+          }
+        ]
       },
       "p4": {
         "items": [

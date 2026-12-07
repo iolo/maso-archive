@@ -6387,3 +6387,11 @@ both expressions reach the column edge. Page 28 also splits the
 quoted diagnostic between “open” and “data.txt”; the restored text
 already joins those words with a space. All 121 reader article
 projections regenerated exactly.
+
+May 1985 and January, April, July, August and October 1987, fifteen
+C listings. Keep 227 breaks. January's two overlay calls show the
+statement boundaries even where the restored messages lack closing
+quotes. July's static-variable example calls the same function on
+three successive rows. October's two home definitions have separate
+conditional compilation directives. All 130 reader article
+projections regenerated exactly.

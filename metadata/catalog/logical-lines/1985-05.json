@@ -270,7 +270,14 @@
         "items": [
           "arguments"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "main()       /* test power function */\n{\n    int i;\n    for (i = 0; i < 10; ++i)\n        putfmt(\"%i %i %i¥n\", i, power(2, i), power(-3, i));\n}\npower(x, n)  /* raise x to n-th power; n > 0 */\nint x, n;\n{\n    int p;\n    for (p = 1; n > 0; --n)\n        p *= x;\n    return(p);\n}",
+            "reason": "The power function starts after main. Its parameter declaration and loop body occupy separate rows."
+          }
+        ]
       },
       "type-trans": {
         "items": [
@@ -438,7 +445,14 @@
         "items": [
           "filter"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <std.h>\n\nmain(ac, av)    /* copy av[1] to av[2] */\nBYTES  ac;\nTEXT   *av[];\n{\n    COUNT  n;\n    FILE   inf, outf;\n    TEXT   buf[BUFSIZE];\n\n    inf = open(av[1], READ, 1);\n    outf = create(av[2], WRITE, 1);\n    while ((n = read(inf, buf, BUFSIZE)) > 0)\n        write(outf, buf, n);\n    close(inf);\n    close(outf);\n}",
+            "reason": "The file declarations and open calls are separate. The write call is indented below the read loop."
+          }
+        ]
       },
       "type-cpm": {
         "items": [
@@ -474,13 +488,27 @@
         "items": [
           "file-io"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <std.h>\n\nmain(ac, av)       /* copy text file to stdout */\nBYTES  ac;         /* buffered line by line    */\nTEXT   **av;\n{\n    IMPORT FIO  *fopen(), stdin;\n    COUNT  n;\n    FIO  fio, *pfio;\n    TEXT  buf[BUFSIZE];\n\n    if (ac > 1)\n        pfio = fopen(&fio, av[1], READ);\n    else\n        pfio = &stdin;\n    while (n = getl(pfio, buf, BUFSIZE))\n        putlin(buf, n);\n}",
+            "reason": "The buffered-input examples keep each parameter declaration, stream selection branch and loop body on its own row."
+          }
+        ]
       },
       "finit": {
         "items": [
           "finit"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <std.h>\n\nmain(ac, av)\nBYTES  ac;\nTEXT   **av;\n{\n    FIO  fin;\n\n    if ((fin._fd = open(av[1], READ, 0)) < 0)\n        error(\"can't open \", av[1]);\n    else\n        finit(&fin, fin._fd, READ);\n    pass1();\n    lseek(fin._fd, 0L, 0);\n    finit(&fin, fin._fd, READ);\n    pass2();\n}",
+            "reason": "The two passes are separate calls with seek and reinitialization statements between them."
+          }
+        ]
       },
       "command-tail": {
         "items": [

@@ -258,7 +258,14 @@
         "items": [
           "choices"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#define ESC '\\033'\n#ifdef ANSI\nhome()\n{\n    putchar(ESC);\n    putchar('H');\n}\n#endif\n#ifdef VT100\nhome()\n{\n    putchar(ESC);\n    putchar('0');\n    }\n#endif",
+            "reason": "Separate preprocessor directives enclose two home definitions. Each sends two characters in separate calls."
+          }
+        ]
       },
       "ifdef": {
         "items": [
@@ -478,7 +485,14 @@
         "items": [
           "prog4"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include        <stdio.h>\n#include        <ctype.h>\n\nmain()\n{\n        char    c;\n\n        while( (c=getchar()) != '\\n' ) {\n                if( isalpha(c) )\n                        putchar( isupper(c) ? c : toupper(c) );\n                else putchar( c );\n        }\n\n}       /* main */",
+            "reason": "The indented putchar beneath the alphabetic test and the following else branch occupy separate rows."
+          }
+        ]
       },
       "cc": {
         "items": [

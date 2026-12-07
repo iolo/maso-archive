@@ -969,13 +969,27 @@
         "items": [
           "filelow"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include \"bdscio.h\"\n#include \"dio.h\"\n#define ^z ox1a\nmain(argc,argv)\nchar **argv;\nint argc;\n{\n    char c;\n    dioinit(&argc,argv)\n    do{\n        c=getchar();\n        putchar(tolower(c));\n       }\n    while (c!=^z);\n    dioflush();\n}",
+            "reason": "Each directive has its own row. The do body closes before the while condition and the flush call."
+          }
+        ]
       },
       "wild-template": {
         "items": [
           "wild-template"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "main(argc, argv)\nchar **argv;\nint argc;\n{\n    ⋮\n    각종 변수정의\n    ⋮\n    if (wildexp(&argc, &argv) == ERROR)\n        exit(puts(\"wildexp overflow\"));\n    dioinit(&argc, argv) /*만일 DIO를 사용하고 있으면\n                           여기에 쓴다*/\n    ⋮\n}",
+            "reason": "The second comment row aligns beneath the first comment after dioinit. The omission markers each occupy distinct rows."
+          }
+        ]
       },
       "wild-delete": {
         "items": [
@@ -1000,7 +1014,14 @@
         "items": [
           "root-source"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <bdscio.h>\nmain()\n{\n    int (*prtfn)();\n    prtfn = 0x4000;\n    printf(\"ROOT segment start!\\n\");\n    if(swapin(\"ovltst1.ovl\",0x4000) == ERROR)\n            puts(\"overlay error!\\n\");\n    (*prtfn)(1);\n    if(swapin(\"ovltst2.ovl\",0x4000) == ERROR)\n            puts(\"overlay error!\\n);\n    (*prtfn)(2);\n    printf(\"ROOT segment end!\\n\");\n}\nrootsub()\n}\n    puts(\"ROOT subroutine running!\\n);\n}",
+            "reason": "The two overlay loads and calls follow the same sequence of separate statements. The missing closing quotes in two messages do not obscure the following statement boundaries."
+          }
+        ]
       },
       "overlay-one": {
         "items": [

@@ -92,13 +92,27 @@
         "items": [
           "prog2"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "main()\n{\n    int a, b;\n    a = 2;  b = 3;\n    printf(\"Before swapping a : %d  b : %d\\n\", a, b);\n    swap(&a, &b);\n    printf(\"After swapping  a : %d  b : %d\\n\", a, b);\n}\n\nswap(x, y)\nint *x, *y;\n{\n    int temp;\n    temp = *x;\n    *x = *y;\n    *y = temp;\n}       /* swap */",
+            "reason": "A blank row separates main and swap. Each pointer assignment has its own row in swap."
+          }
+        ]
       },
       "prog3": {
         "items": [
           "prog3"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "main()\n{\n    called();\n    called();\n    called();\n}\n\ncalled()\n{\n    static int still = 1;\n    int now = 1;\n\n    printf(\"still = %d,  now = %d\\n\", still++, now++);\n}       /* called */",
+            "reason": "Three calls occupy three rows. The static and automatic declarations are distinct rows in the called function."
+          }
+        ]
       },
       "pointer-assignments": {
         "block": "pointer",
