@@ -8055,3 +8055,12 @@ boundaries between a referenced DOS label and the command reached
 through that label. In June article 0017, both archive procedures jump
 to :safe and execute the following COPY. The reader inventory records
 the command row for each verified break. All 7,756 exports passed.
+
+August 1985 article 0010, Fortran sample inputs. The dimension in each
+first row agrees with the number of equations that follow. Each
+equation has one coefficient per unknown and one right-hand value.
+The catalog now matches the complete input passages and records all
+seven internal breaks as Keep. Together with the 69 indexed breaks in
+July 1987 STING.dat, this accounts for all 76 retained boundaries in
+the three DAT exports. Rebuilt the August exports and checked all
+7,756 paper exports against the reader.

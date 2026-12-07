@@ -1477,7 +1477,13 @@
           1,
           4
         ],
-        "boundary_review": "Keep the restored row boundaries. The first row gives the dimension. Each following row supplies one equation with its right-hand side."
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "3\n   -1.0       1.0      -4.0       0.0\n    2.0       2.0       0.0       1.0\n    3.0       3.0       2.0       0.5",
+            "reason": "Keep the restored row boundaries. The first row gives the dimension. Each following row supplies one equation with its right-hand side."
+          }
+        ]
       },
       "fortran-sample1-1-output": {
         "items": [
@@ -1499,7 +1505,13 @@
           1,
           5
         ],
-        "boundary_review": "Keep the restored row boundaries. The first row gives the dimension. Each following row supplies one equation with its right-hand side."
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "4\n    2.0       6.0       0.0      -2.0      -2.0\n   -2.0      -7.0      -3.0       4.0      13.0\n   -1.0      -2.0       0.0      -1.0      -7.0\n    0.0       2.0      10.0       5.0      10.0",
+            "reason": "Keep the restored row boundaries. The first row gives the dimension. Each following row supplies one equation with its right-hand side."
+          }
+        ]
       },
       "fortran-sample2-1-output": {
         "items": [
