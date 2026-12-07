@@ -8999,3 +8999,9 @@ the existing Join within the function result declaration. Replayed the
 four restored rows against the pinned reading and verified the three-line
 export. Article 0006's two addressed instruction sequences and article
 0038's numbered INPTEST source already have full Keep records.
+
+December 1987 articles 0024 and 0026. Checked HTRANS.TBL on page 157
+and List 2 on pages 204–205 against their pinned readings and reader
+exports. Recorded 119 Keep boundaries in the three-machine table and
+224 in the dump. All three tables run from 00 to 1F. The dump runs
+from 9770 to 9E70 in eight-byte steps across five restored panels.

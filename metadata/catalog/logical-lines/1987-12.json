@@ -876,7 +876,8 @@
             "reason": "Consecutive listing panels continue on the next source row."
           }
         ],
-        "basename": "HTRANS"
+        "basename": "HTRANS",
+        "boundary_review": "Keep all 119 remaining breaks. Each of the three machine sections introduces its own HEX, JA, MO and BAT columns and contains 32 keyed records from 00 through 1F. The legend, markers, attribution and insertion instruction occupy separate rows around those sections."
       },
       "HTRANS": {
         "items": [
@@ -1007,7 +1008,8 @@
             13,
             28
           ]
-        }
+        },
+        "boundary_review": "Keep all 224 breaks between the 225 addressed rows. Addresses advance by eight from 9770 through 9E70. The three panel joins preserve the break between adjacent records."
       },
       "list3": {
         "items": [
