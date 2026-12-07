@@ -8901,3 +8901,9 @@ pairs in Listing 3 occupy one logical row each. In Listing 2 two help
 strings retain explicit continuations and the doubled backslash inside
 label 202 remains Uncertain. The three exports have 508 Keep boundaries
 and one Uncertain boundary. All 237 December reader entries matched.
+
+December 1992 article 0029, my_diz.c. Verified 823 consecutive printed
+labels across 28 regions against all 822 exported rows, allowing for
+layout whitespace. Labels 631 and 632 share the existing Join in the
+col_6 local declaration. Keep the other 821 boundaries. All 237
+December reader entries matched after regeneration.

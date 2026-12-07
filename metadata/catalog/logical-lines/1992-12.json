@@ -3469,7 +3469,8 @@
             "match": "/*  sx : start x    sy : start y\n    ex : end x      ey : end y                   */\n/*  (*sx,*sy)\n         0+\n         \n         \n         +0\n                                 (*ex,*ey)      */",
             "reason": "The comment pairs start and end coordinate definitions on separate rows and locates both corners of the rectangle in the diagram."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 821 surviving boundaries. All 823 printed labels across 28 regions match the 822 exported rows after the recorded Join between labels 631 and 632 in the col_6 declaration."
       },
       "assembler": {
         "blocks": [
