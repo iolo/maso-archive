@@ -3422,6 +3422,1005 @@
         ]
       }
     },
+    "0043": {
+      "list1": {
+        "blocks": [
+          "basic-a",
+          "basic-b",
+          "basic-c",
+          "basic-d",
+          "basic-e",
+          "basic-f",
+          "basic-g",
+          "basic-h",
+          "basic-i",
+          "basic-j",
+          "basic-k",
+          "basic-l",
+          "basic-m",
+          "basic-n"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "5 BEEP:PLAY \"V15\":PLAY 1500:POKE\n&HECD,&HD5:PRINTCHR$(22)",
+            "replacement": "5 BEEP:PLAY \"V15\":PLAY 1500:POKE &HECD,&HD5:PRINTCHR$(22)"
+          },
+          {
+            "match": "30 IF PEEK(&H554A)<> &HB GOSUB\"GR\nAPH\"",
+            "replacement": "30 IF PEEK(&H554A)<> &HB GOSUB\"GRAPH\""
+          },
+          {
+            "match": "52 LOCATE 3,15:PRINT\"⟦점수그래픽⟧\":LOCATE\n16,15:PRINT\"EN=\":LOCATE27,15:PRI",
+            "replacement": "52 LOCATE 3,15:PRINT\"⟦점수그래픽⟧\":LOCATE 16,15:PRINT\"EN=\":LOCATE27,15:PRI"
+          },
+          {
+            "match": "52 LOCATE 3,15:PRINT\"⟦점수그래픽⟧\":LOCATE 16,15:PRINT\"EN=\":LOCATE27,15:PRI\nNT\"⟦윤곽사람형⟧\";MA:LOCATE10,0:PRINTST;\"st",
+            "replacement": "52 LOCATE 3,15:PRINT\"⟦점수그래픽⟧\":LOCATE 16,15:PRINT\"EN=\":LOCATE27,15:PRINT\"⟦윤곽사람형⟧\";MA:LOCATE10,0:PRINTST;\"st"
+          },
+          {
+            "match": "52 LOCATE 3,15:PRINT\"⟦점수그래픽⟧\":LOCATE 16,15:PRINT\"EN=\":LOCATE27,15:PRINT\"⟦윤곽사람형⟧\";MA:LOCATE10,0:PRINTST;\"st\nage\"",
+            "replacement": "52 LOCATE 3,15:PRINT\"⟦점수그래픽⟧\":LOCATE 16,15:PRINT\"EN=\":LOCATE27,15:PRINT\"⟦윤곽사람형⟧\";MA:LOCATE10,0:PRINTST;\"stage\""
+          },
+          {
+            "match": "60 X=15:Y=14:KX=15:KY=2:SY=14:SE\n$=SCRN$(X,Y,2):SD$=\"\":S$=\"\":LOCA",
+            "replacement": "60 X=15:Y=14:KX=15:KY=2:SY=14:SE$=SCRN$(X,Y,2):SD$=\"\":S$=\"\":LOCA"
+          },
+          {
+            "match": "60 X=15:Y=14:KX=15:KY=2:SY=14:SE$=SCRN$(X,Y,2):SD$=\"\":S$=\"\":LOCA\nTEX,Y:PRINT\"⟦윤곽사람형⟧\"",
+            "replacement": "60 X=15:Y=14:KX=15:KY=2:SY=14:SE$=SCRN$(X,Y,2):SD$=\"\":S$=\"\":LOCATEX,Y:PRINT\"⟦윤곽사람형⟧\""
+          },
+          {
+            "match": "100 EN=EN-.1:A=0:S$=SCRN$(X,Y+1,\n2):IF LEFT$(S$,1)=\"⟦세로네모형⟧\"OR RIGHT$(S",
+            "replacement": "100 EN=EN-.1:A=0:S$=SCRN$(X,Y+1,2):IF LEFT$(S$,1)=\"⟦세로네모형⟧\"OR RIGHT$(S"
+          },
+          {
+            "match": "100 EN=EN-.1:A=0:S$=SCRN$(X,Y+1,2):IF LEFT$(S$,1)=\"⟦세로네모형⟧\"OR RIGHT$(S\n$,1)=\"⟦세로네모형⟧\"ORY=14THENRETURN:ELSEY=Y",
+            "replacement": "100 EN=EN-.1:A=0:S$=SCRN$(X,Y+1,2):IF LEFT$(S$,1)=\"⟦세로네모형⟧\"OR RIGHT$(S$,1)=\"⟦세로네모형⟧\"ORY=14THENRETURN:ELSEY=Y"
+          },
+          {
+            "match": "100 EN=EN-.1:A=0:S$=SCRN$(X,Y+1,2):IF LEFT$(S$,1)=\"⟦세로네모형⟧\"OR RIGHT$(S$,1)=\"⟦세로네모형⟧\"ORY=14THENRETURN:ELSEY=Y\n+1:",
+            "replacement": "100 EN=EN-.1:A=0:S$=SCRN$(X,Y+1,2):IF LEFT$(S$,1)=\"⟦세로네모형⟧\"OR RIGHT$(S$,1)=\"⟦세로네모형⟧\"ORY=14THENRETURN:ELSEY=Y+1:"
+          },
+          {
+            "match": "101 LOCATEX,Y-1:PRINTSE$:SE$=S$:\nLOCATE X,Y:PRINT\"⟦윤곽사람형⟧\":IF SE$=\"⟦뾰족형⟧\"",
+            "replacement": "101 LOCATEX,Y-1:PRINTSE$:SE$=S$:LOCATE X,Y:PRINT\"⟦윤곽사람형⟧\":IF SE$=\"⟦뾰족형⟧\""
+          },
+          {
+            "match": "101 LOCATEX,Y-1:PRINTSE$:SE$=S$:LOCATE X,Y:PRINT\"⟦윤곽사람형⟧\":IF SE$=\"⟦뾰족형⟧\"\nGOSUB3000",
+            "replacement": "101 LOCATEX,Y-1:PRINTSE$:SE$=S$:LOCATE X,Y:PRINT\"⟦윤곽사람형⟧\":IF SE$=\"⟦뾰족형⟧\"GOSUB3000"
+          },
+          {
+            "match": "102 IF LEFT$(S$,1)=\"⟦좌향반원형⟧\"ORLEFT$(S$\n,1)=\"⟦우향반원형⟧\"ORRIGHT$(S$,1)=\"⟦우향반원형⟧\"ORRIGHT",
+            "replacement": "102 IF LEFT$(S$,1)=\"⟦좌향반원형⟧\"ORLEFT$(S$,1)=\"⟦우향반원형⟧\"ORRIGHT$(S$,1)=\"⟦우향반원형⟧\"ORRIGHT"
+          },
+          {
+            "match": "102 IF LEFT$(S$,1)=\"⟦좌향반원형⟧\"ORLEFT$(S$,1)=\"⟦우향반원형⟧\"ORRIGHT$(S$,1)=\"⟦우향반원형⟧\"ORRIGHT\n$(S$,1)=\"⟦좌향반원형⟧\"THEN \"END\"",
+            "replacement": "102 IF LEFT$(S$,1)=\"⟦좌향반원형⟧\"ORLEFT$(S$,1)=\"⟦우향반원형⟧\"ORRIGHT$(S$,1)=\"⟦우향반원형⟧\"ORRIGHT$(S$,1)=\"⟦좌향반원형⟧\"THEN \"END\""
+          },
+          {
+            "match": "110 LOCATE19,15:PRINTINT(EN):LOC\nATE5,15:PRINTSC:IFINT(RND(1)*25)",
+            "replacement": "110 LOCATE19,15:PRINTINT(EN):LOCATE5,15:PRINTSC:IFINT(RND(1)*25)"
+          },
+          {
+            "match": "110 LOCATE19,15:PRINTINT(EN):LOCATE5,15:PRINTSC:IFINT(RND(1)*25)\n=1 THENN=INT(RND(1)*20)+3:M=INT(",
+            "replacement": "110 LOCATE19,15:PRINTINT(EN):LOCATE5,15:PRINTSC:IFINT(RND(1)*25)=1 THENN=INT(RND(1)*20)+3:M=INT("
+          },
+          {
+            "match": "110 LOCATE19,15:PRINTINT(EN):LOCATE5,15:PRINTSC:IFINT(RND(1)*25)=1 THENN=INT(RND(1)*20)+3:M=INT(\nRND(1)*7)+6:IF SCRN$(N,M,2)=\"  \"",
+            "replacement": "110 LOCATE19,15:PRINTINT(EN):LOCATE5,15:PRINTSC:IFINT(RND(1)*25)=1 THENN=INT(RND(1)*20)+3:M=INT(RND(1)*7)+6:IF SCRN$(N,M,2)=\"  \""
+          },
+          {
+            "match": "110 LOCATE19,15:PRINTINT(EN):LOCATE5,15:PRINTSC:IFINT(RND(1)*25)=1 THENN=INT(RND(1)*20)+3:M=INT(RND(1)*7)+6:IF SCRN$(N,M,2)=\"  \"\nTHEN LOCATE N,M:PRINT\"⟦뾰족형⟧\"",
+            "replacement": "110 LOCATE19,15:PRINTINT(EN):LOCATE5,15:PRINTSC:IFINT(RND(1)*25)=1 THENN=INT(RND(1)*20)+3:M=INT(RND(1)*7)+6:IF SCRN$(N,M,2)=\"  \" THEN LOCATE N,M:PRINT\"⟦뾰족형⟧\""
+          },
+          {
+            "match": "210 X=X-1:S$=SCRN$(X,Y,1):IF X<1\nOR S$=\"⟦세로네모형⟧\" THENX=X+1:RETURN",
+            "replacement": "210 X=X-1:S$=SCRN$(X,Y,1):IF X<1 OR S$=\"⟦세로네모형⟧\" THENX=X+1:RETURN"
+          },
+          {
+            "match": "230 IF S$=\"⟦반전꺾임형⟧\"ANDEN>1000ANDKY<>14\nGOSUB1000",
+            "replacement": "230 IF S$=\"⟦반전꺾임형⟧\"ANDEN>1000ANDKY<>14 GOSUB1000"
+          },
+          {
+            "match": "240 IF S$=\"⟦반전꺾임형⟧\"ANDEN<1000THENX=X+1\n:RETURN",
+            "replacement": "240 IF S$=\"⟦반전꺾임형⟧\"ANDEN<1000THENX=X+1:RETURN"
+          },
+          {
+            "match": "245 LOCATEX+1,Y:PRINTSE$:IF S$=\"\n⟦우향반원형⟧\"THEN \"END\"",
+            "replacement": "245 LOCATEX+1,Y:PRINTSE$:IF S$=\"⟦우향반원형⟧\"THEN \"END\""
+          },
+          {
+            "match": "250 SE$=SCRN$(X,Y,2):LOCATEX,Y:P\nRINT\"⟦윤곽사람형⟧\":IF SE$=\"⟦뾰족형⟧\"GOSUB3000",
+            "replacement": "250 SE$=SCRN$(X,Y,2):LOCATEX,Y:PRINT\"⟦윤곽사람형⟧\":IF SE$=\"⟦뾰족형⟧\"GOSUB3000"
+          },
+          {
+            "match": "310 X=X+1:S$=SCRN$(X+1,Y,1):IF X\n>22OR S$=\"⟦세로네모형⟧\" THENX=X-1:RETURN",
+            "replacement": "310 X=X+1:S$=SCRN$(X+1,Y,1):IF X>22OR S$=\"⟦세로네모형⟧\" THENX=X-1:RETURN"
+          },
+          {
+            "match": "325 LOCATEX-1,Y:PRINTSE$:IFS$=\"⟦좌향반원형⟧\n\"THEN\"END\"",
+            "replacement": "325 LOCATEX-1,Y:PRINTSE$:IFS$=\"⟦좌향반원형⟧\"THEN\"END\""
+          },
+          {
+            "match": "350 SE$=SCRN$(X,Y,2):LOCATEX,Y:P\nRINT\"⟦윤곽사람형⟧\":IFSE$=\"⟦뾰족형⟧\"GOSUB3000",
+            "replacement": "350 SE$=SCRN$(X,Y,2):LOCATEX,Y:PRINT\"⟦윤곽사람형⟧\":IFSE$=\"⟦뾰족형⟧\"GOSUB3000"
+          },
+          {
+            "match": "410 Y=Y-1:S$=SCRN$(X,Y,2):IF Y<4\nOR LEFT$(S$,1)=\"⟦세로네모형⟧\"ORRIGHT$(S$,1",
+            "replacement": "410 Y=Y-1:S$=SCRN$(X,Y,2):IF Y<4 OR LEFT$(S$,1)=\"⟦세로네모형⟧\"ORRIGHT$(S$,1"
+          },
+          {
+            "match": "410 Y=Y-1:S$=SCRN$(X,Y,2):IF Y<4 OR LEFT$(S$,1)=\"⟦세로네모형⟧\"ORRIGHT$(S$,1\n)=\"⟦세로네모형⟧\"THEN Y=Y+1:RETURN",
+            "replacement": "410 Y=Y-1:S$=SCRN$(X,Y,2):IF Y<4 OR LEFT$(S$,1)=\"⟦세로네모형⟧\"ORRIGHT$(S$,1)=\"⟦세로네모형⟧\"THEN Y=Y+1:RETURN"
+          },
+          {
+            "match": "425 LOCATEX,Y+1:PRINTSE$:IF LEFT\n$(S$,1)=\"⟦좌향반원형⟧\"ORLEFT$(S$,1)=\"⟦우향반원형⟧\"ORRI",
+            "replacement": "425 LOCATEX,Y+1:PRINTSE$:IF LEFT$(S$,1)=\"⟦좌향반원형⟧\"ORLEFT$(S$,1)=\"⟦우향반원형⟧\"ORRI"
+          },
+          {
+            "match": "425 LOCATEX,Y+1:PRINTSE$:IF LEFT$(S$,1)=\"⟦좌향반원형⟧\"ORLEFT$(S$,1)=\"⟦우향반원형⟧\"ORRI\nGHT$(S$,1)=\"⟦우향반원형⟧\"ORRIGHT$(S$,1)=\"⟦좌향반원형⟧\"",
+            "replacement": "425 LOCATEX,Y+1:PRINTSE$:IF LEFT$(S$,1)=\"⟦좌향반원형⟧\"ORLEFT$(S$,1)=\"⟦우향반원형⟧\"ORRIGHT$(S$,1)=\"⟦우향반원형⟧\"ORRIGHT$(S$,1)=\"⟦좌향반원형⟧\""
+          },
+          {
+            "match": "425 LOCATEX,Y+1:PRINTSE$:IF LEFT$(S$,1)=\"⟦좌향반원형⟧\"ORLEFT$(S$,1)=\"⟦우향반원형⟧\"ORRIGHT$(S$,1)=\"⟦우향반원형⟧\"ORRIGHT$(S$,1)=\"⟦좌향반원형⟧\"\nTHEN \"END\"",
+            "replacement": "425 LOCATEX,Y+1:PRINTSE$:IF LEFT$(S$,1)=\"⟦좌향반원형⟧\"ORLEFT$(S$,1)=\"⟦우향반원형⟧\"ORRIGHT$(S$,1)=\"⟦우향반원형⟧\"ORRIGHT$(S$,1)=\"⟦좌향반원형⟧\" THEN \"END\""
+          },
+          {
+            "match": "450 SE$=S$:LOCATEX,Y:PRINT\"⟦윤곽사람형⟧\":I\nF SE$=\"⟦뾰족형⟧\"GOSUB 3000",
+            "replacement": "450 SE$=S$:LOCATEX,Y:PRINT\"⟦윤곽사람형⟧\":IF SE$=\"⟦뾰족형⟧\"GOSUB 3000"
+          },
+          {
+            "match": "1000 C=C-1:EN=EN-(EN/10):IF C=0T\nHENLOCATE 0,14:PRINT\"⟦역상기호형⟧ \":LOCATE",
+            "replacement": "1000 C=C-1:EN=EN-(EN/10):IF C=0THENLOCATE 0,14:PRINT\"⟦역상기호형⟧ \":LOCATE"
+          },
+          {
+            "match": "1000 C=C-1:EN=EN-(EN/10):IF C=0THENLOCATE 0,14:PRINT\"⟦역상기호형⟧ \":LOCATE\n19,15:PRINTINT(EN):GOTO\"NEXT\"",
+            "replacement": "1000 C=C-1:EN=EN-(EN/10):IF C=0THENLOCATE 0,14:PRINT\"⟦역상기호형⟧ \":LOCATE 19,15:PRINTINT(EN):GOTO\"NEXT\""
+          },
+          {
+            "match": "1010 SOUND6,20:SOUND7,55:SOUND8,\n16:SOUND12,5:SOUND13,0:LOCATE C,",
+            "replacement": "1010 SOUND6,20:SOUND7,55:SOUND8,16:SOUND12,5:SOUND13,0:LOCATE C,"
+          },
+          {
+            "match": "1010 SOUND6,20:SOUND7,55:SOUND8,16:SOUND12,5:SOUND13,0:LOCATE C,\n14:PRINT\"⟦역상기호형⟧ \":RETURN",
+            "replacement": "1010 SOUND6,20:SOUND7,55:SOUND8,16:SOUND12,5:SOUND13,0:LOCATE C,14:PRINT\"⟦역상기호형⟧ \":RETURN"
+          },
+          {
+            "match": "2000 LOCATE 3,15:PRINT\"⟦점수그래픽⟧\";SC:LO\nCATE 16,15:PRINT\"EN=\";INT(EN):LO",
+            "replacement": "2000 LOCATE 3,15:PRINT\"⟦점수그래픽⟧\";SC:LOCATE 16,15:PRINT\"EN=\";INT(EN):LO"
+          },
+          {
+            "match": "2000 LOCATE 3,15:PRINT\"⟦점수그래픽⟧\";SC:LOCATE 16,15:PRINT\"EN=\";INT(EN):LO\nCATE27,15:PRINT\"⟦윤곽사람형⟧\";MA:RETURN",
+            "replacement": "2000 LOCATE 3,15:PRINT\"⟦점수그래픽⟧\";SC:LOCATE 16,15:PRINT\"EN=\";INT(EN):LOCATE27,15:PRINT\"⟦윤곽사람형⟧\";MA:RETURN"
+          },
+          {
+            "match": "3000 SE$=\"  \":SC=SC+INT(RND(1)*5\n0)+50:EN=EN+RND(1)*250:SOUND1,1:",
+            "replacement": "3000 SE$=\"  \":SC=SC+INT(RND(1)*50)+50:EN=EN+RND(1)*250:SOUND1,1:"
+          },
+          {
+            "match": "3000 SE$=\"  \":SC=SC+INT(RND(1)*50)+50:EN=EN+RND(1)*250:SOUND1,1:\nSOUND0,20:SOUND7,62:SOUND8,16:SO",
+            "replacement": "3000 SE$=\"  \":SC=SC+INT(RND(1)*50)+50:EN=EN+RND(1)*250:SOUND1,1:SOUND0,20:SOUND7,62:SOUND8,16:SO"
+          },
+          {
+            "match": "3000 SE$=\"  \":SC=SC+INT(RND(1)*50)+50:EN=EN+RND(1)*250:SOUND1,1:SOUND0,20:SOUND7,62:SOUND8,16:SO\nUND12,10:SOUND13,0:RETURN",
+            "replacement": "3000 SE$=\"  \":SC=SC+INT(RND(1)*50)+50:EN=EN+RND(1)*250:SOUND1,1:SOUND0,20:SOUND7,62:SOUND8,16:SOUND12,10:SOUND13,0:RETURN"
+          },
+          {
+            "match": "4010 GOSUB\"CLS2\":LOCATE7,7:PRINT\n\"* bonus game *\":SOUND7,60:SOUND",
+            "replacement": "4010 GOSUB\"CLS2\":LOCATE7,7:PRINT\"* bonus game *\":SOUND7,60:SOUND"
+          },
+          {
+            "match": "4010 GOSUB\"CLS2\":LOCATE7,7:PRINT\"* bonus game *\":SOUND7,60:SOUND\n8,10:SOUND9,10:SOUND1,2:SOUND3,2",
+            "replacement": "4010 GOSUB\"CLS2\":LOCATE7,7:PRINT\"* bonus game *\":SOUND7,60:SOUND8,10:SOUND9,10:SOUND1,2:SOUND3,2"
+          },
+          {
+            "match": "4010 GOSUB\"CLS2\":LOCATE7,7:PRINT\"* bonus game *\":SOUND7,60:SOUND8,10:SOUND9,10:SOUND1,2:SOUND3,2\n:FORI=1TO255:SOUND0,I:SOUND2,ABS",
+            "replacement": "4010 GOSUB\"CLS2\":LOCATE7,7:PRINT\"* bonus game *\":SOUND7,60:SOUND8,10:SOUND9,10:SOUND1,2:SOUND3,2:FORI=1TO255:SOUND0,I:SOUND2,ABS"
+          },
+          {
+            "match": "4010 GOSUB\"CLS2\":LOCATE7,7:PRINT\"* bonus game *\":SOUND7,60:SOUND8,10:SOUND9,10:SOUND1,2:SOUND3,2:FORI=1TO255:SOUND0,I:SOUND2,ABS\n(255-I):FORJ=1TO10:NEXT:NEXT:SOU",
+            "replacement": "4010 GOSUB\"CLS2\":LOCATE7,7:PRINT\"* bonus game *\":SOUND7,60:SOUND8,10:SOUND9,10:SOUND1,2:SOUND3,2:FORI=1TO255:SOUND0,I:SOUND2,ABS(255-I):FORJ=1TO10:NEXT:NEXT:SOU"
+          },
+          {
+            "match": "4010 GOSUB\"CLS2\":LOCATE7,7:PRINT\"* bonus game *\":SOUND7,60:SOUND8,10:SOUND9,10:SOUND1,2:SOUND3,2:FORI=1TO255:SOUND0,I:SOUND2,ABS(255-I):FORJ=1TO10:NEXT:NEXT:SOU\nND7,63:LOCATE7,7:PRINT\"",
+            "replacement": "4010 GOSUB\"CLS2\":LOCATE7,7:PRINT\"* bonus game *\":SOUND7,60:SOUND8,10:SOUND9,10:SOUND1,2:SOUND3,2:FORI=1TO255:SOUND0,I:SOUND2,ABS(255-I):FORJ=1TO10:NEXT:NEXT:SOUND7,63:LOCATE7,7:PRINT\""
+          },
+          {
+            "match": "4011 LOCATE 5,7:PRINT\"you must d\nodge a '⟦별형⟧' \":LOCATE 5,9:PRINT\"w",
+            "replacement": "4011 LOCATE 5,7:PRINT\"you must dodge a '⟦별형⟧' \":LOCATE 5,9:PRINT\"w"
+          },
+          {
+            "match": "4011 LOCATE 5,7:PRINT\"you must dodge a '⟦별형⟧' \":LOCATE 5,9:PRINT\"w\natch out !!\":LOCATE3,10:PRINT\"be",
+            "replacement": "4011 LOCATE 5,7:PRINT\"you must dodge a '⟦별형⟧' \":LOCATE 5,9:PRINT\"watch out !!\":LOCATE3,10:PRINT\"be"
+          },
+          {
+            "match": "4011 LOCATE 5,7:PRINT\"you must dodge a '⟦별형⟧' \":LOCATE 5,9:PRINT\"watch out !!\":LOCATE3,10:PRINT\"be\ncause '⟦별형⟧' is very fast\":LOCATE5",
+            "replacement": "4011 LOCATE 5,7:PRINT\"you must dodge a '⟦별형⟧' \":LOCATE 5,9:PRINT\"watch out !!\":LOCATE3,10:PRINT\"because '⟦별형⟧' is very fast\":LOCATE5"
+          },
+          {
+            "match": "4011 LOCATE 5,7:PRINT\"you must dodge a '⟦별형⟧' \":LOCATE 5,9:PRINT\"watch out !!\":LOCATE3,10:PRINT\"because '⟦별형⟧' is very fast\":LOCATE5\n,12:PRINT\"push the [B] key\";:IF",
+            "replacement": "4011 LOCATE 5,7:PRINT\"you must dodge a '⟦별형⟧' \":LOCATE 5,9:PRINT\"watch out !!\":LOCATE3,10:PRINT\"because '⟦별형⟧' is very fast\":LOCATE5,12:PRINT\"push the [B] key\";:IF"
+          },
+          {
+            "match": "4011 LOCATE 5,7:PRINT\"you must dodge a '⟦별형⟧' \":LOCATE 5,9:PRINT\"watch out !!\":LOCATE3,10:PRINT\"because '⟦별형⟧' is very fast\":LOCATE5,12:PRINT\"push the [B] key\";:IF\nINKEY$=\"B\"THEN CLSELSEGOTO4011",
+            "replacement": "4011 LOCATE 5,7:PRINT\"you must dodge a '⟦별형⟧' \":LOCATE 5,9:PRINT\"watch out !!\":LOCATE3,10:PRINT\"because '⟦별형⟧' is very fast\":LOCATE5,12:PRINT\"push the [B] key\";:IF INKEY$=\"B\"THEN CLSELSEGOTO4011"
+          },
+          {
+            "match": "4020 POKE&H991,&HC9:X=15:Y=14:SE\n$=\"  \":S$=\"\":Y1=0:Y2=0:SD$=\"\":LO",
+            "replacement": "4020 POKE&H991,&HC9:X=15:Y=14:SE$=\"  \":S$=\"\":Y1=0:Y2=0:SD$=\"\":LO"
+          },
+          {
+            "match": "4020 POKE&H991,&HC9:X=15:Y=14:SE$=\"  \":S$=\"\":Y1=0:Y2=0:SD$=\"\":LO\nCATEX,Y:PRINT\"⟦윤곽사람형⟧\":FORI=1TO30:LOC",
+            "replacement": "4020 POKE&H991,&HC9:X=15:Y=14:SE$=\"  \":S$=\"\":Y1=0:Y2=0:SD$=\"\":LOCATEX,Y:PRINT\"⟦윤곽사람형⟧\":FORI=1TO30:LOC"
+          },
+          {
+            "match": "4020 POKE&H991,&HC9:X=15:Y=14:SE$=\"  \":S$=\"\":Y1=0:Y2=0:SD$=\"\":LOCATEX,Y:PRINT\"⟦윤곽사람형⟧\":FORI=1TO30:LOC\nATEINT(RND(1)*29)+1,INT(RND(1)*1",
+            "replacement": "4020 POKE&H991,&HC9:X=15:Y=14:SE$=\"  \":S$=\"\":Y1=0:Y2=0:SD$=\"\":LOCATEX,Y:PRINT\"⟦윤곽사람형⟧\":FORI=1TO30:LOCATEINT(RND(1)*29)+1,INT(RND(1)*1"
+          },
+          {
+            "match": "4020 POKE&H991,&HC9:X=15:Y=14:SE$=\"  \":S$=\"\":Y1=0:Y2=0:SD$=\"\":LOCATEX,Y:PRINT\"⟦윤곽사람형⟧\":FORI=1TO30:LOCATEINT(RND(1)*29)+1,INT(RND(1)*1\n4)+1:PRINT\"⟦세로네모형⟧\":NEXT",
+            "replacement": "4020 POKE&H991,&HC9:X=15:Y=14:SE$=\"  \":S$=\"\":Y1=0:Y2=0:SD$=\"\":LOCATEX,Y:PRINT\"⟦윤곽사람형⟧\":FORI=1TO30:LOCATEINT(RND(1)*29)+1,INT(RND(1)*14)+1:PRINT\"⟦세로네모형⟧\":NEXT"
+          },
+          {
+            "match": "4030 ON AGOSUB 4200,4300,4400,40\n35",
+            "replacement": "4030 ON AGOSUB 4200,4300,4400,4035"
+          },
+          {
+            "match": "4035 A=0:IFY<>14 THEN S$=SCRN$(X\n,Y+1,2):IF LEFT$(S$,1)<>\"⟦세로네모형⟧\"ANDRI",
+            "replacement": "4035 A=0:IFY<>14 THEN S$=SCRN$(X,Y+1,2):IF LEFT$(S$,1)<>\"⟦세로네모형⟧\"ANDRI"
+          },
+          {
+            "match": "4035 A=0:IFY<>14 THEN S$=SCRN$(X,Y+1,2):IF LEFT$(S$,1)<>\"⟦세로네모형⟧\"ANDRI\nGHT$(S$,1)<>\"⟦세로네모형⟧\" THENLOCATEX,Y:PR",
+            "replacement": "4035 A=0:IFY<>14 THEN S$=SCRN$(X,Y+1,2):IF LEFT$(S$,1)<>\"⟦세로네모형⟧\"ANDRIGHT$(S$,1)<>\"⟦세로네모형⟧\" THENLOCATEX,Y:PR"
+          },
+          {
+            "match": "4035 A=0:IFY<>14 THEN S$=SCRN$(X,Y+1,2):IF LEFT$(S$,1)<>\"⟦세로네모형⟧\"ANDRIGHT$(S$,1)<>\"⟦세로네모형⟧\" THENLOCATEX,Y:PR\nINTSE$:Y=Y+1:SE$=SCRN$(X,Y,2):LO",
+            "replacement": "4035 A=0:IFY<>14 THEN S$=SCRN$(X,Y+1,2):IF LEFT$(S$,1)<>\"⟦세로네모형⟧\"ANDRIGHT$(S$,1)<>\"⟦세로네모형⟧\" THENLOCATEX,Y:PRINTSE$:Y=Y+1:SE$=SCRN$(X,Y,2):LO"
+          },
+          {
+            "match": "4035 A=0:IFY<>14 THEN S$=SCRN$(X,Y+1,2):IF LEFT$(S$,1)<>\"⟦세로네모형⟧\"ANDRIGHT$(S$,1)<>\"⟦세로네모형⟧\" THENLOCATEX,Y:PRINTSE$:Y=Y+1:SE$=SCRN$(X,Y,2):LO\nCATE X,Y:PRINT\"⟦윤곽사람형⟧\"",
+            "replacement": "4035 A=0:IFY<>14 THEN S$=SCRN$(X,Y+1,2):IF LEFT$(S$,1)<>\"⟦세로네모형⟧\"ANDRIGHT$(S$,1)<>\"⟦세로네모형⟧\" THENLOCATEX,Y:PRINTSE$:Y=Y+1:SE$=SCRN$(X,Y,2):LOCATE X,Y:PRINT\"⟦윤곽사람형⟧\""
+          },
+          {
+            "match": "4036 IF LEFT$(S$,1)=\"⟦사선형⟧\"ORLEFT$(S\n$,1)=\"⟦반대사선형⟧\"ORRIGHT$(S$,1)=\"⟦반대사선형⟧\"ORRIGH",
+            "replacement": "4036 IF LEFT$(S$,1)=\"⟦사선형⟧\"ORLEFT$(S$,1)=\"⟦반대사선형⟧\"ORRIGHT$(S$,1)=\"⟦반대사선형⟧\"ORRIGH"
+          },
+          {
+            "match": "4036 IF LEFT$(S$,1)=\"⟦사선형⟧\"ORLEFT$(S$,1)=\"⟦반대사선형⟧\"ORRIGHT$(S$,1)=\"⟦반대사선형⟧\"ORRIGH\nT$(S$,1)=\"⟦사선형⟧\"THEN \"END1\"",
+            "replacement": "4036 IF LEFT$(S$,1)=\"⟦사선형⟧\"ORLEFT$(S$,1)=\"⟦반대사선형⟧\"ORRIGHT$(S$,1)=\"⟦반대사선형⟧\"ORRIGHT$(S$,1)=\"⟦사선형⟧\"THEN \"END1\""
+          },
+          {
+            "match": "4060 IF INT(RND(1)*23)=0THENN=IN\nT(RND(1)*26)+2:M=INT(RND(1)*13)+",
+            "replacement": "4060 IF INT(RND(1)*23)=0THENN=INT(RND(1)*26)+2:M=INT(RND(1)*13)+"
+          },
+          {
+            "match": "4060 IF INT(RND(1)*23)=0THENN=INT(RND(1)*26)+2:M=INT(RND(1)*13)+\n1:IF SCRN$(N,M,2)=\"  \"THEN LOCAT",
+            "replacement": "4060 IF INT(RND(1)*23)=0THENN=INT(RND(1)*26)+2:M=INT(RND(1)*13)+1:IF SCRN$(N,M,2)=\"  \"THEN LOCAT"
+          },
+          {
+            "match": "4060 IF INT(RND(1)*23)=0THENN=INT(RND(1)*26)+2:M=INT(RND(1)*13)+1:IF SCRN$(N,M,2)=\"  \"THEN LOCAT\nEN,M:PRINT\"⟦뾰족형⟧\"",
+            "replacement": "4060 IF INT(RND(1)*23)=0THENN=INT(RND(1)*26)+2:M=INT(RND(1)*13)+1:IF SCRN$(N,M,2)=\"  \"THEN LOCATEN,M:PRINT\"⟦뾰족형⟧\""
+          },
+          {
+            "match": "4100 LOCATEX1,Y1:PRINTSD$:IF X>X\n1THENX1=X1+1:ELSE X1=X1-1",
+            "replacement": "4100 LOCATEX1,Y1:PRINTSD$:IF X>X1THENX1=X1+1:ELSE X1=X1-1"
+          },
+          {
+            "match": "4110 IF Y>Y1THENY1=Y1+1:ELSEY1=Y\n1-1",
+            "replacement": "4110 IF Y>Y1THENY1=Y1+1:ELSEY1=Y1-1"
+          },
+          {
+            "match": "4120 SD$=SCRN$(X1,Y1,2):IFLEFT$(\nSD$,1)=\"⟦사선형⟧\"ORLEFT$(SD$,1)=\"⟦반대사선형⟧\"ORRI",
+            "replacement": "4120 SD$=SCRN$(X1,Y1,2):IFLEFT$(SD$,1)=\"⟦사선형⟧\"ORLEFT$(SD$,1)=\"⟦반대사선형⟧\"ORRI"
+          },
+          {
+            "match": "4120 SD$=SCRN$(X1,Y1,2):IFLEFT$(SD$,1)=\"⟦사선형⟧\"ORLEFT$(SD$,1)=\"⟦반대사선형⟧\"ORRI\nGHT$(SD$,1)=\"⟦사선형⟧\"ORRIGHT$(SD$,1)=\"",
+            "replacement": "4120 SD$=SCRN$(X1,Y1,2):IFLEFT$(SD$,1)=\"⟦사선형⟧\"ORLEFT$(SD$,1)=\"⟦반대사선형⟧\"ORRIGHT$(SD$,1)=\"⟦사선형⟧\"ORRIGHT$(SD$,1)=\""
+          },
+          {
+            "match": "4120 SD$=SCRN$(X1,Y1,2):IFLEFT$(SD$,1)=\"⟦사선형⟧\"ORLEFT$(SD$,1)=\"⟦반대사선형⟧\"ORRIGHT$(SD$,1)=\"⟦사선형⟧\"ORRIGHT$(SD$,1)=\"\n⟦반대사선형⟧\"THEN \"END1\"",
+            "replacement": "4120 SD$=SCRN$(X1,Y1,2):IFLEFT$(SD$,1)=\"⟦사선형⟧\"ORLEFT$(SD$,1)=\"⟦반대사선형⟧\"ORRIGHT$(SD$,1)=\"⟦사선형⟧\"ORRIGHT$(SD$,1)=\"⟦반대사선형⟧\"THEN \"END1\""
+          },
+          {
+            "match": "4130 LOCATEX1,Y1:PRINT\"⟦별형⟧\":GOTO\n4060",
+            "replacement": "4130 LOCATEX1,Y1:PRINT\"⟦별형⟧\":GOTO 4060"
+          },
+          {
+            "match": "4210 X=X-1:S$=SCRN$(X,Y,1):IFX<1\nOR S$=\"⟦세로네모형⟧\"THENX=X+1:RETURN",
+            "replacement": "4210 X=X-1:S$=SCRN$(X,Y,1):IFX<1 OR S$=\"⟦세로네모형⟧\"THENX=X+1:RETURN"
+          },
+          {
+            "match": "4230 LOCATE X+1,Y:PRINTSE$:SE$=S\nCRN$(X,Y,2):LOCATE X,Y:PRINT\"⟦윤곽사람형⟧\"",
+            "replacement": "4230 LOCATE X+1,Y:PRINTSE$:SE$=SCRN$(X,Y,2):LOCATE X,Y:PRINT\"⟦윤곽사람형⟧\""
+          },
+          {
+            "match": "4230 LOCATE X+1,Y:PRINTSE$:SE$=SCRN$(X,Y,2):LOCATE X,Y:PRINT\"⟦윤곽사람형⟧\"\n:IF SE$=\"⟦뾰족형⟧\"GOSUB3000",
+            "replacement": "4230 LOCATE X+1,Y:PRINTSE$:SE$=SCRN$(X,Y,2):LOCATE X,Y:PRINT\"⟦윤곽사람형⟧\":IF SE$=\"⟦뾰족형⟧\"GOSUB3000"
+          },
+          {
+            "match": "4310 X=X+1:S$=SCRN$(X+1,Y,1):IFX\n>29OR S$=\"⟦세로네모형⟧\"THENX=X-1:RETURN",
+            "replacement": "4310 X=X+1:S$=SCRN$(X+1,Y,1):IFX>29OR S$=\"⟦세로네모형⟧\"THENX=X-1:RETURN"
+          },
+          {
+            "match": "4330 LOCATE X-1,Y:PRINTSE$:SE$=S\nCRN$(X,Y,2):LOCATE X,Y:PRINT\"⟦윤곽사람형⟧\"",
+            "replacement": "4330 LOCATE X-1,Y:PRINTSE$:SE$=SCRN$(X,Y,2):LOCATE X,Y:PRINT\"⟦윤곽사람형⟧\""
+          },
+          {
+            "match": "4330 LOCATE X-1,Y:PRINTSE$:SE$=SCRN$(X,Y,2):LOCATE X,Y:PRINT\"⟦윤곽사람형⟧\"\n:IF SE$=\"⟦뾰족형⟧\"GOSUB3000",
+            "replacement": "4330 LOCATE X-1,Y:PRINTSE$:SE$=SCRN$(X,Y,2):LOCATE X,Y:PRINT\"⟦윤곽사람형⟧\":IF SE$=\"⟦뾰족형⟧\"GOSUB3000"
+          },
+          {
+            "match": "4410 Y=Y-1:S$=SCRN$(X,Y,2):IFY<1\nOR LEFT$(S$,1)=\"⟦세로네모형⟧\"ORRIGHT$(S$,1)",
+            "replacement": "4410 Y=Y-1:S$=SCRN$(X,Y,2):IFY<1 OR LEFT$(S$,1)=\"⟦세로네모형⟧\"ORRIGHT$(S$,1)"
+          },
+          {
+            "match": "4410 Y=Y-1:S$=SCRN$(X,Y,2):IFY<1 OR LEFT$(S$,1)=\"⟦세로네모형⟧\"ORRIGHT$(S$,1)\n=\"⟦세로네모형⟧\"THENY=Y+1:RETURN",
+            "replacement": "4410 Y=Y-1:S$=SCRN$(X,Y,2):IFY<1 OR LEFT$(S$,1)=\"⟦세로네모형⟧\"ORRIGHT$(S$,1)=\"⟦세로네모형⟧\"THENY=Y+1:RETURN"
+          },
+          {
+            "match": "4425 IF LEFT$(S$,1)=\"⟦사선형⟧\"ORLEFT$(S\n$,1)=\"⟦반대사선형⟧\"ORRIGHT$(S$,1)=\"⟦반대사선형⟧\"ORRIGH",
+            "replacement": "4425 IF LEFT$(S$,1)=\"⟦사선형⟧\"ORLEFT$(S$,1)=\"⟦반대사선형⟧\"ORRIGHT$(S$,1)=\"⟦반대사선형⟧\"ORRIGH"
+          },
+          {
+            "match": "4425 IF LEFT$(S$,1)=\"⟦사선형⟧\"ORLEFT$(S$,1)=\"⟦반대사선형⟧\"ORRIGHT$(S$,1)=\"⟦반대사선형⟧\"ORRIGH\nT$(S$,1)=\"⟦사선형⟧\"THEN \"END1\"",
+            "replacement": "4425 IF LEFT$(S$,1)=\"⟦사선형⟧\"ORLEFT$(S$,1)=\"⟦반대사선형⟧\"ORRIGHT$(S$,1)=\"⟦반대사선형⟧\"ORRIGHT$(S$,1)=\"⟦사선형⟧\"THEN \"END1\""
+          },
+          {
+            "match": "4430 LOCATE X,Y+1:PRINTSE$:SE$=S\n$:LOCATEX,Y:PRINT\"⟦윤곽사람형⟧\":IF SE$=\"⟦뾰족형⟧",
+            "replacement": "4430 LOCATE X,Y+1:PRINTSE$:SE$=S$:LOCATEX,Y:PRINT\"⟦윤곽사람형⟧\":IF SE$=\"⟦뾰족형⟧"
+          },
+          {
+            "match": "4430 LOCATE X,Y+1:PRINTSE$:SE$=S$:LOCATEX,Y:PRINT\"⟦윤곽사람형⟧\":IF SE$=\"⟦뾰족형⟧\n\"GOSUB 3000",
+            "replacement": "4430 LOCATE X,Y+1:PRINTSE$:SE$=S$:LOCATEX,Y:PRINT\"⟦윤곽사람형⟧\":IF SE$=\"⟦뾰족형⟧\"GOSUB 3000"
+          },
+          {
+            "match": "4510 LOCATE4,7:PRINT\"your bonus\ngame is end\":SOUND7,60:SOUND8,10",
+            "replacement": "4510 LOCATE4,7:PRINT\"your bonus game is end\":SOUND7,60:SOUND8,10"
+          },
+          {
+            "match": "4510 LOCATE4,7:PRINT\"your bonus game is end\":SOUND7,60:SOUND8,10\n:SOUND9,10:SOUND1,2:SOUND3,2:FOR",
+            "replacement": "4510 LOCATE4,7:PRINT\"your bonus game is end\":SOUND7,60:SOUND8,10:SOUND9,10:SOUND1,2:SOUND3,2:FOR"
+          },
+          {
+            "match": "4510 LOCATE4,7:PRINT\"your bonus game is end\":SOUND7,60:SOUND8,10:SOUND9,10:SOUND1,2:SOUND3,2:FOR\nI=1TO255:SOUND0,I:SOUND2,ABS(255",
+            "replacement": "4510 LOCATE4,7:PRINT\"your bonus game is end\":SOUND7,60:SOUND8,10:SOUND9,10:SOUND1,2:SOUND3,2:FOR I=1TO255:SOUND0,I:SOUND2,ABS(255"
+          },
+          {
+            "match": "4510 LOCATE4,7:PRINT\"your bonus game is end\":SOUND7,60:SOUND8,10:SOUND9,10:SOUND1,2:SOUND3,2:FOR I=1TO255:SOUND0,I:SOUND2,ABS(255\n-I):FORJ=1TO10:NEXT:NEXT:SOUND7,",
+            "replacement": "4510 LOCATE4,7:PRINT\"your bonus game is end\":SOUND7,60:SOUND8,10:SOUND9,10:SOUND1,2:SOUND3,2:FOR I=1TO255:SOUND0,I:SOUND2,ABS(255-I):FORJ=1TO10:NEXT:NEXT:SOUND7,"
+          },
+          {
+            "match": "4510 LOCATE4,7:PRINT\"your bonus game is end\":SOUND7,60:SOUND8,10:SOUND9,10:SOUND1,2:SOUND3,2:FOR I=1TO255:SOUND0,I:SOUND2,ABS(255-I):FORJ=1TO10:NEXT:NEXT:SOUND7,\n63:LOCATE4,7:PRINT\"",
+            "replacement": "4510 LOCATE4,7:PRINT\"your bonus game is end\":SOUND7,60:SOUND8,10:SOUND9,10:SOUND1,2:SOUND3,2:FOR I=1TO255:SOUND0,I:SOUND2,ABS(255-I):FORJ=1TO10:NEXT:NEXT:SOUND7,63:LOCATE4,7:PRINT\""
+          },
+          {
+            "match": "5000 LOCATEKX,KY:PRINT\"  \":KX=\nX",
+            "replacement": "5000 LOCATEKX,KY:PRINT\"  \":KX=X"
+          },
+          {
+            "match": "5005 IF SY=14 THEN SY=3:SX=KX:SD\n$=\"\"",
+            "replacement": "5005 IF SY=14 THEN SY=3:SX=KX:SD$=\"\""
+          },
+          {
+            "match": "5010 SY=SY+1:IF SX>XTHENT=-1:ELS\nET=+1",
+            "replacement": "5010 SY=SY+1:IF SX>XTHENT=-1:ELSET=+1"
+          },
+          {
+            "match": "5020 SX=SX+T:SD$=SCRN$(SX,SY,2):\nLOCATESX,SY:PRINT\"⟦검은덩이형⟧\"",
+            "replacement": "5020 SX=SX+T:SD$=SCRN$(SX,SY,2):LOCATESX,SY:PRINT\"⟦검은덩이형⟧\""
+          },
+          {
+            "match": "5030 IF LEFT$(SD$,1)=\"⟦사선형⟧\"ORLEFT$(\nSD$,1)=\"⟦반대사선형⟧\"ORRIGHT$(SD$,1)=\"⟦사선형⟧\"OR",
+            "replacement": "5030 IF LEFT$(SD$,1)=\"⟦사선형⟧\"ORLEFT$(SD$,1)=\"⟦반대사선형⟧\"ORRIGHT$(SD$,1)=\"⟦사선형⟧\"OR"
+          },
+          {
+            "match": "5030 IF LEFT$(SD$,1)=\"⟦사선형⟧\"ORLEFT$(SD$,1)=\"⟦반대사선형⟧\"ORRIGHT$(SD$,1)=\"⟦사선형⟧\"OR\nRIGHT$(SD$,1)=\"⟦반대사선형⟧\"THEN \"END\"",
+            "replacement": "5030 IF LEFT$(SD$,1)=\"⟦사선형⟧\"ORLEFT$(SD$,1)=\"⟦반대사선형⟧\"ORRIGHT$(SD$,1)=\"⟦사선형⟧\"OR RIGHT$(SD$,1)=\"⟦반대사선형⟧\"THEN \"END\""
+          },
+          {
+            "match": "5040 LOCATEKX,KY:PRINT\"⟦날개형⟧\":RET\nURN",
+            "replacement": "5040 LOCATEKX,KY:PRINT\"⟦날개형⟧\":RETURN"
+          },
+          {
+            "match": "6001 IF ST>7THENC=8ELSEC=20-(ST*\n2)",
+            "replacement": "6001 IF ST>7THENC=8ELSEC=20-(ST*2)"
+          },
+          {
+            "match": "6010 FORI=13TO0STEP-1:LOCATE0,I:\nPRINT\"⟦역상기호형⟧\":LOCATE0,I+1:PRINT\"⟦가로대형⟧\":",
+            "replacement": "6010 FORI=13TO0STEP-1:LOCATE0,I:PRINT\"⟦역상기호형⟧\":LOCATE0,I+1:PRINT\"⟦가로대형⟧\":"
+          },
+          {
+            "match": "6010 FORI=13TO0STEP-1:LOCATE0,I:PRINT\"⟦역상기호형⟧\":LOCATE0,I+1:PRINT\"⟦가로대형⟧\":\nLOCATE0,I+2:PRINT\" ⟦사선형⟧ \";:SOUND7,54",
+            "replacement": "6010 FORI=13TO0STEP-1:LOCATE0,I:PRINT\"⟦역상기호형⟧\":LOCATE0,I+1:PRINT\"⟦가로대형⟧\":LOCATE0,I+2:PRINT\" ⟦사선형⟧ \";:SOUND7,54"
+          },
+          {
+            "match": "6010 FORI=13TO0STEP-1:LOCATE0,I:PRINT\"⟦역상기호형⟧\":LOCATE0,I+1:PRINT\"⟦가로대형⟧\":LOCATE0,I+2:PRINT\" ⟦사선형⟧ \";:SOUND7,54\n:SOUND1,I*19:SOUND6,I*18:SOUND8,",
+            "replacement": "6010 FORI=13TO0STEP-1:LOCATE0,I:PRINT\"⟦역상기호형⟧\":LOCATE0,I+1:PRINT\"⟦가로대형⟧\":LOCATE0,I+2:PRINT\" ⟦사선형⟧ \";:SOUND7,54:SOUND1,I*19:SOUND6,I*18:SOUND8,"
+          },
+          {
+            "match": "6010 FORI=13TO0STEP-1:LOCATE0,I:PRINT\"⟦역상기호형⟧\":LOCATE0,I+1:PRINT\"⟦가로대형⟧\":LOCATE0,I+2:PRINT\" ⟦사선형⟧ \";:SOUND7,54:SOUND1,I*19:SOUND6,I*18:SOUND8,\n16:SOUND12,10:SOUND13,0:FORJ=1TO",
+            "replacement": "6010 FORI=13TO0STEP-1:LOCATE0,I:PRINT\"⟦역상기호형⟧\":LOCATE0,I+1:PRINT\"⟦가로대형⟧\":LOCATE0,I+2:PRINT\" ⟦사선형⟧ \";:SOUND7,54:SOUND1,I*19:SOUND6,I*18:SOUND8,16:SOUND12,10:SOUND13,0:FORJ=1TO"
+          },
+          {
+            "match": "6010 FORI=13TO0STEP-1:LOCATE0,I:PRINT\"⟦역상기호형⟧\":LOCATE0,I+1:PRINT\"⟦가로대형⟧\":LOCATE0,I+2:PRINT\" ⟦사선형⟧ \";:SOUND7,54:SOUND1,I*19:SOUND6,I*18:SOUND8,16:SOUND12,10:SOUND13,0:FORJ=1TO\n800:NEXT:NEXT",
+            "replacement": "6010 FORI=13TO0STEP-1:LOCATE0,I:PRINT\"⟦역상기호형⟧\":LOCATE0,I+1:PRINT\"⟦가로대형⟧\":LOCATE0,I+2:PRINT\" ⟦사선형⟧ \";:SOUND7,54:SOUND1,I*19:SOUND6,I*18:SOUND8,16:SOUND12,10:SOUND13,0:FORJ=1TO800:NEXT:NEXT"
+          },
+          {
+            "match": "6020 A$=CHR$(142)+STRING$(26,143\n)+CHR$(144):B$=CHR$(145)+STRING$",
+            "replacement": "6020 A$=CHR$(142)+STRING$(26,143)+CHR$(144):B$=CHR$(145)+STRING$"
+          },
+          {
+            "match": "6020 A$=CHR$(142)+STRING$(26,143)+CHR$(144):B$=CHR$(145)+STRING$\n(26,146)+CHR$(147):SE$=\"  \"",
+            "replacement": "6020 A$=CHR$(142)+STRING$(26,143)+CHR$(144):B$=CHR$(145)+STRING$(26,146)+CHR$(147):SE$=\"  \""
+          },
+          {
+            "match": "6030 FORI=0TO28:LOCATEI,0:PRINTS\nE$:SE$=SCRN$(I+1,0,2):LOCATEI+1,",
+            "replacement": "6030 FORI=0TO28:LOCATEI,0:PRINTSE$:SE$=SCRN$(I+1,0,2):LOCATEI+1,"
+          },
+          {
+            "match": "6030 FORI=0TO28:LOCATEI,0:PRINTSE$:SE$=SCRN$(I+1,0,2):LOCATEI+1,\n0:PRINT\"⟦역상기호형⟧\":IF IMOD2=1 THENAA$=A",
+            "replacement": "6030 FORI=0TO28:LOCATEI,0:PRINTSE$:SE$=SCRN$(I+1,0,2):LOCATEI+1,0:PRINT\"⟦역상기호형⟧\":IF IMOD2=1 THENAA$=A"
+          },
+          {
+            "match": "6030 FORI=0TO28:LOCATEI,0:PRINTSE$:SE$=SCRN$(I+1,0,2):LOCATEI+1,0:PRINT\"⟦역상기호형⟧\":IF IMOD2=1 THENAA$=A\n$:ELSEAA$=B$",
+            "replacement": "6030 FORI=0TO28:LOCATEI,0:PRINTSE$:SE$=SCRN$(I+1,0,2):LOCATEI+1,0:PRINT\"⟦역상기호형⟧\":IF IMOD2=1 THENAA$=A$:ELSEAA$=B$"
+          },
+          {
+            "match": "6040 LOCATE2,1:PRINTAA$:SOUND7,6\n2:SOUND12,10:SOUND1,20:SOUND13,0",
+            "replacement": "6040 LOCATE2,1:PRINTAA$:SOUND7,62:SOUND12,10:SOUND1,20:SOUND13,0"
+          },
+          {
+            "match": "6040 LOCATE2,1:PRINTAA$:SOUND7,62:SOUND12,10:SOUND1,20:SOUND13,0\n:FORJ=1TO400:NEXT:NEXT:LOCATEI,0",
+            "replacement": "6040 LOCATE2,1:PRINTAA$:SOUND7,62:SOUND12,10:SOUND1,20:SOUND13,0:FORJ=1TO400:NEXT:NEXT:LOCATEI,0"
+          },
+          {
+            "match": "6040 LOCATE2,1:PRINTAA$:SOUND7,62:SOUND12,10:SOUND1,20:SOUND13,0:FORJ=1TO400:NEXT:NEXT:LOCATEI,0\n:PRINTSE$",
+            "replacement": "6040 LOCATE2,1:PRINTAA$:SOUND7,62:SOUND12,10:SOUND1,20:SOUND13,0:FORJ=1TO400:NEXT:NEXT:LOCATEI,0:PRINTSE$"
+          },
+          {
+            "match": "6050 FORI=1TO14:LOCATE30,I-1:PRI\nNT\"  \":LOCATE30,I:PRINT\"⟦역상기호형⟧\":FORJ",
+            "replacement": "6050 FORI=1TO14:LOCATE30,I-1:PRINT\"  \":LOCATE30,I:PRINT\"⟦역상기호형⟧\":FORJ"
+          },
+          {
+            "match": "6050 FORI=1TO14:LOCATE30,I-1:PRINT\"  \":LOCATE30,I:PRINT\"⟦역상기호형⟧\":FORJ\n=I*17 TO((I+1)*17)-1:SOUND0,J:SO",
+            "replacement": "6050 FORI=1TO14:LOCATE30,I-1:PRINT\"  \":LOCATE30,I:PRINT\"⟦역상기호형⟧\":FORJ=I*17 TO((I+1)*17)-1:SOUND0,J:SO"
+          },
+          {
+            "match": "6050 FORI=1TO14:LOCATE30,I-1:PRINT\"  \":LOCATE30,I:PRINT\"⟦역상기호형⟧\":FORJ=I*17 TO((I+1)*17)-1:SOUND0,J:SO\nUND1,0:SOUND7,62:SOUND8,12:NEXT:",
+            "replacement": "6050 FORI=1TO14:LOCATE30,I-1:PRINT\"  \":LOCATE30,I:PRINT\"⟦역상기호형⟧\":FORJ=I*17 TO((I+1)*17)-1:SOUND0,J:SOUND1,0:SOUND7,62:SOUND8,12:NEXT:"
+          },
+          {
+            "match": "6050 FORI=1TO14:LOCATE30,I-1:PRINT\"  \":LOCATE30,I:PRINT\"⟦역상기호형⟧\":FORJ=I*17 TO((I+1)*17)-1:SOUND0,J:SOUND1,0:SOUND7,62:SOUND8,12:NEXT:\nNEXT:SOUND8,16:SOUND6,22:SOUND7,",
+            "replacement": "6050 FORI=1TO14:LOCATE30,I-1:PRINT\"  \":LOCATE30,I:PRINT\"⟦역상기호형⟧\":FORJ=I*17 TO((I+1)*17)-1:SOUND0,J:SOUND1,0:SOUND7,62:SOUND8,12:NEXT:NEXT:SOUND8,16:SOUND6,22:SOUND7,"
+          },
+          {
+            "match": "6050 FORI=1TO14:LOCATE30,I-1:PRINT\"  \":LOCATE30,I:PRINT\"⟦역상기호형⟧\":FORJ=I*17 TO((I+1)*17)-1:SOUND0,J:SOUND1,0:SOUND7,62:SOUND8,12:NEXT:NEXT:SOUND8,16:SOUND6,22:SOUND7,\n55:SOUND12,40:SOUND13,0:FORI=0TO",
+            "replacement": "6050 FORI=1TO14:LOCATE30,I-1:PRINT\"  \":LOCATE30,I:PRINT\"⟦역상기호형⟧\":FORJ=I*17 TO((I+1)*17)-1:SOUND0,J:SOUND1,0:SOUND7,62:SOUND8,12:NEXT:NEXT:SOUND8,16:SOUND6,22:SOUND7,55:SOUND12,40:SOUND13,0:FORI=0TO"
+          },
+          {
+            "match": "6050 FORI=1TO14:LOCATE30,I-1:PRINT\"  \":LOCATE30,I:PRINT\"⟦역상기호형⟧\":FORJ=I*17 TO((I+1)*17)-1:SOUND0,J:SOUND1,0:SOUND7,62:SOUND8,12:NEXT:NEXT:SOUND8,16:SOUND6,22:SOUND7,55:SOUND12,40:SOUND13,0:FORI=0TO\n28:OUT&H1080+I,0:NEXT",
+            "replacement": "6050 FORI=1TO14:LOCATE30,I-1:PRINT\"  \":LOCATE30,I:PRINT\"⟦역상기호형⟧\":FORJ=I*17 TO((I+1)*17)-1:SOUND0,J:SOUND1,0:SOUND7,62:SOUND8,12:NEXT:NEXT:SOUND8,16:SOUND6,22:SOUND7,55:SOUND12,40:SOUND13,0:FORI=0TO 28:OUT&H1080+I,0:NEXT"
+          },
+          {
+            "match": "6060 LOCATE30,14:PRINT\"⟦下向세갈래형⟧\":FORI=\n0 TO11:OUT&H1080+I,PEEK(&H55AA+I",
+            "replacement": "6060 LOCATE30,14:PRINT\"⟦下向세갈래형⟧\":FORI=0 TO11:OUT&H1080+I,PEEK(&H55AA+I"
+          },
+          {
+            "match": "6060 LOCATE30,14:PRINT\"⟦下向세갈래형⟧\":FORI=0 TO11:OUT&H1080+I,PEEK(&H55AA+I\n):OUT&H1090+I,PEEK(&H55B6+I):FOR",
+            "replacement": "6060 LOCATE30,14:PRINT\"⟦下向세갈래형⟧\":FORI=0 TO11:OUT&H1080+I,PEEK(&H55AA+I):OUT&H1090+I,PEEK(&H55B6+I):FOR"
+          },
+          {
+            "match": "6060 LOCATE30,14:PRINT\"⟦下向세갈래형⟧\":FORI=0 TO11:OUT&H1080+I,PEEK(&H55AA+I):OUT&H1090+I,PEEK(&H55B6+I):FOR\nJ=1TO100:NEXT:NEXT:SOUND7,63:ST=",
+            "replacement": "6060 LOCATE30,14:PRINT\"⟦下向세갈래형⟧\":FORI=0 TO11:OUT&H1080+I,PEEK(&H55AA+I):OUT&H1090+I,PEEK(&H55B6+I):FOR J=1TO100:NEXT:NEXT:SOUND7,63:ST="
+          },
+          {
+            "match": "6060 LOCATE30,14:PRINT\"⟦下向세갈래형⟧\":FORI=0 TO11:OUT&H1080+I,PEEK(&H55AA+I):OUT&H1090+I,PEEK(&H55B6+I):FOR J=1TO100:NEXT:NEXT:SOUND7,63:ST=\nST+1:FORI=1TO17:LOCATE6+I,7:PRIN",
+            "replacement": "6060 LOCATE30,14:PRINT\"⟦下向세갈래형⟧\":FORI=0 TO11:OUT&H1080+I,PEEK(&H55AA+I):OUT&H1090+I,PEEK(&H55B6+I):FOR J=1TO100:NEXT:NEXT:SOUND7,63:ST=ST+1:FORI=1TO17:LOCATE6+I,7:PRIN"
+          },
+          {
+            "match": "6060 LOCATE30,14:PRINT\"⟦下向세갈래형⟧\":FORI=0 TO11:OUT&H1080+I,PEEK(&H55AA+I):OUT&H1090+I,PEEK(&H55B6+I):FOR J=1TO100:NEXT:NEXT:SOUND7,63:ST=ST+1:FORI=1TO17:LOCATE6+I,7:PRIN\nTMID$(\"very very good !!\",I,1):G",
+            "replacement": "6060 LOCATE30,14:PRINT\"⟦下向세갈래형⟧\":FORI=0 TO11:OUT&H1080+I,PEEK(&H55AA+I):OUT&H1090+I,PEEK(&H55B6+I):FOR J=1TO100:NEXT:NEXT:SOUND7,63:ST=ST+1:FORI=1TO17:LOCATE6+I,7:PRINTMID$(\"very very good !!\",I,1):G"
+          },
+          {
+            "match": "6060 LOCATE30,14:PRINT\"⟦下向세갈래형⟧\":FORI=0 TO11:OUT&H1080+I,PEEK(&H55AA+I):OUT&H1090+I,PEEK(&H55B6+I):FOR J=1TO100:NEXT:NEXT:SOUND7,63:ST=ST+1:FORI=1TO17:LOCATE6+I,7:PRINTMID$(\"very very good !!\",I,1):G\nOSUB20010:NEXT:SOUND7,255:",
+            "replacement": "6060 LOCATE30,14:PRINT\"⟦下向세갈래형⟧\":FORI=0 TO11:OUT&H1080+I,PEEK(&H55AA+I):OUT&H1090+I,PEEK(&H55B6+I):FOR J=1TO100:NEXT:NEXT:SOUND7,63:ST=ST+1:FORI=1TO17:LOCATE6+I,7:PRINTMID$(\"very very good !!\",I,1):GOSUB20010:NEXT:SOUND7,255:"
+          },
+          {
+            "match": "6061 COLOR2:FORI=1TOINT(RND(1)*1\n00)+50:SOUND6,I:SOUND7,55:SOUND8",
+            "replacement": "6061 COLOR2:FORI=1TOINT(RND(1)*100)+50:SOUND6,I:SOUND7,55:SOUND8"
+          },
+          {
+            "match": "6061 COLOR2:FORI=1TOINT(RND(1)*100)+50:SOUND6,I:SOUND7,55:SOUND8\n,16:SOUND12, 2:SOUND13,1:FORJ=1T",
+            "replacement": "6061 COLOR2:FORI=1TOINT(RND(1)*100)+50:SOUND6,I:SOUND7,55:SOUND8,16:SOUND12, 2:SOUND13,1:FORJ=1T"
+          },
+          {
+            "match": "6061 COLOR2:FORI=1TOINT(RND(1)*100)+50:SOUND6,I:SOUND7,55:SOUND8,16:SOUND12, 2:SOUND13,1:FORJ=1T\nO50:NEXT:SC=SC+1:EN=EN+1:LOCATE5",
+            "replacement": "6061 COLOR2:FORI=1TOINT(RND(1)*100)+50:SOUND6,I:SOUND7,55:SOUND8,16:SOUND12, 2:SOUND13,1:FORJ=1TO50:NEXT:SC=SC+1:EN=EN+1:LOCATE5"
+          },
+          {
+            "match": "6061 COLOR2:FORI=1TOINT(RND(1)*100)+50:SOUND6,I:SOUND7,55:SOUND8,16:SOUND12, 2:SOUND13,1:FORJ=1TO50:NEXT:SC=SC+1:EN=EN+1:LOCATE5\n,15:PRINTSC:LOCATE19,15:PRINTINT",
+            "replacement": "6061 COLOR2:FORI=1TOINT(RND(1)*100)+50:SOUND6,I:SOUND7,55:SOUND8,16:SOUND12, 2:SOUND13,1:FORJ=1TO50:NEXT:SC=SC+1:EN=EN+1:LOCATE5,15:PRINTSC:LOCATE19,15:PRINTINT"
+          },
+          {
+            "match": "6061 COLOR2:FORI=1TOINT(RND(1)*100)+50:SOUND6,I:SOUND7,55:SOUND8,16:SOUND12, 2:SOUND13,1:FORJ=1TO50:NEXT:SC=SC+1:EN=EN+1:LOCATE5,15:PRINTSC:LOCATE19,15:PRINTINT\n(EN):NEXT:SOUND7,63:FORI=1TO4:LO",
+            "replacement": "6061 COLOR2:FORI=1TOINT(RND(1)*100)+50:SOUND6,I:SOUND7,55:SOUND8,16:SOUND12, 2:SOUND13,1:FORJ=1TO50:NEXT:SC=SC+1:EN=EN+1:LOCATE5,15:PRINTSC:LOCATE19,15:PRINTINT(EN):NEXT:SOUND7,63:FORI=1TO4:LO"
+          },
+          {
+            "match": "6061 COLOR2:FORI=1TOINT(RND(1)*100)+50:SOUND6,I:SOUND7,55:SOUND8,16:SOUND12, 2:SOUND13,1:FORJ=1TO50:NEXT:SC=SC+1:EN=EN+1:LOCATE5,15:PRINTSC:LOCATE19,15:PRINTINT(EN):NEXT:SOUND7,63:FORI=1TO4:LO\nCATE5,15:PRINT\"      \":LOCATE19,1",
+            "replacement": "6061 COLOR2:FORI=1TOINT(RND(1)*100)+50:SOUND6,I:SOUND7,55:SOUND8,16:SOUND12, 2:SOUND13,1:FORJ=1TO50:NEXT:SC=SC+1:EN=EN+1:LOCATE5,15:PRINTSC:LOCATE19,15:PRINTINT(EN):NEXT:SOUND7,63:FORI=1TO4:LOCATE5,15:PRINT\"      \":LOCATE19,1"
+          },
+          {
+            "match": "6062 LOCATE19,15:PRINT\"      \":F\nORJ=1TO100:NEXT:BEEP:LOCATE5,15:",
+            "replacement": "6062 LOCATE19,15:PRINT\"      \":FORJ=1TO100:NEXT:BEEP:LOCATE5,15:"
+          },
+          {
+            "match": "6062 LOCATE19,15:PRINT\"      \":FORJ=1TO100:NEXT:BEEP:LOCATE5,15:\nPRINTSC:LOCATE19,15:PRINTINT(EN)",
+            "replacement": "6062 LOCATE19,15:PRINT\"      \":FORJ=1TO100:NEXT:BEEP:LOCATE5,15:PRINTSC:LOCATE19,15:PRINTINT(EN)"
+          },
+          {
+            "match": "6062 LOCATE19,15:PRINT\"      \":FORJ=1TO100:NEXT:BEEP:LOCATE5,15:PRINTSC:LOCATE19,15:PRINTINT(EN)\n:FORJ=1TO200:NEXT:NEXT:COLOR0",
+            "replacement": "6062 LOCATE19,15:PRINT\"      \":FORJ=1TO100:NEXT:BEEP:LOCATE5,15:PRINTSC:LOCATE19,15:PRINTINT(EN):FORJ=1TO200:NEXT:NEXT:COLOR0"
+          },
+          {
+            "match": "6065 IF ST=3 OR ST=5 OR ST=8 THE\nN MA=MA+1:GOTO \"BONUS\"",
+            "replacement": "6065 IF ST=3 OR ST=5 OR ST=8 THEN MA=MA+1:GOTO \"BONUS\""
+          },
+          {
+            "match": "6070 GOSUB \"CLS\":FORI=0TO31:FORJ\n=6TO10:LOCATEI,J:PRINT\"⟦세로네모형⟧\":SOUND0",
+            "replacement": "6070 GOSUB \"CLS\":FORI=0TO31:FORJ=6TO10:LOCATEI,J:PRINT\"⟦세로네모형⟧\":SOUND0"
+          },
+          {
+            "match": "6070 GOSUB \"CLS\":FORI=0TO31:FORJ=6TO10:LOCATEI,J:PRINT\"⟦세로네모형⟧\":SOUND0\n,I*(J-2):SOUND1,0:SOUND7,62:SOUN",
+            "replacement": "6070 GOSUB \"CLS\":FORI=0TO31:FORJ=6TO10:LOCATEI,J:PRINT\"⟦세로네모형⟧\":SOUND0,I*(J-2):SOUND1,0:SOUND7,62:SOUN"
+          },
+          {
+            "match": "6070 GOSUB \"CLS\":FORI=0TO31:FORJ=6TO10:LOCATEI,J:PRINT\"⟦세로네모형⟧\":SOUND0,I*(J-2):SOUND1,0:SOUND7,62:SOUN\nD12,10:SOUND13,1:NEXT:NEXT",
+            "replacement": "6070 GOSUB \"CLS\":FORI=0TO31:FORJ=6TO10:LOCATEI,J:PRINT\"⟦세로네모형⟧\":SOUND0,I*(J-2):SOUND1,0:SOUND7,62:SOUND12,10:SOUND13,1:NEXT:NEXT"
+          },
+          {
+            "match": "6080 FORI=30TO1STEP-1:FORJ=7TO9:\nLOCATEI,J:PRINT\" \":SOUND0,I*(J-1",
+            "replacement": "6080 FORI=30TO1STEP-1:FORJ=7TO9:LOCATEI,J:PRINT\" \":SOUND0,I*(J-1"
+          },
+          {
+            "match": "6080 FORI=30TO1STEP-1:FORJ=7TO9:LOCATEI,J:PRINT\" \":SOUND0,I*(J-1\n):NEXT:NEXT",
+            "replacement": "6080 FORI=30TO1STEP-1:FORJ=7TO9:LOCATEI,J:PRINT\" \":SOUND0,I*(J-1):NEXT:NEXT"
+          },
+          {
+            "match": "6090 FORI=1TO30:LOCATEI,8:PRINTM\nID$(\"⟦날개형⟧ ** next stage ** ⟦사선조각형⟧",
+            "replacement": "6090 FORI=1TO30:LOCATEI,8:PRINTMID$(\"⟦날개형⟧ ** next stage ** ⟦사선조각형⟧"
+          },
+          {
+            "match": "⟦날개조각형⟧\",I,1):SOUND1,I:SOUND8,16:SOU\nND12,10:SOUND13,0:SOUND7,62:FORJ",
+            "replacement": "⟦날개조각형⟧\",I,1):SOUND1,I:SOUND8,16:SOUND12,10:SOUND13,0:SOUND7,62:FORJ"
+          },
+          {
+            "match": "⟦날개조각형⟧\",I,1):SOUND1,I:SOUND8,16:SOUND12,10:SOUND13,0:SOUND7,62:FORJ\n=1 TO200:NEXT:NEXT",
+            "replacement": "⟦날개조각형⟧\",I,1):SOUND1,I:SOUND8,16:SOUND12,10:SOUND13,0:SOUND7,62:FORJ=1 TO200:NEXT:NEXT"
+          },
+          {
+            "match": "6100 IX=31:IY=11:IQ=-1:IW=-1:IE=\n1:IL=32:IU=5:GOSUB 9070:GOTO 50",
+            "replacement": "6100 IX=31:IY=11:IQ=-1:IW=-1:IE=1:IL=32:IU=5:GOSUB 9070:GOTO 50"
+          },
+          {
+            "match": "7010 FORI=20TO 40:SOUND6,I:SOUND\n8,16:SOUND7,55:SOUND12,30:SOUND1",
+            "replacement": "7010 FORI=20TO 40:SOUND6,I:SOUND8,16:SOUND7,55:SOUND12,30:SOUND1"
+          },
+          {
+            "match": "7010 FORI=20TO 40:SOUND6,I:SOUND8,16:SOUND7,55:SOUND12,30:SOUND1\n3,1:IF IMOD2=0 THENLOCATEX,Y:PRI",
+            "replacement": "7010 FORI=20TO 40:SOUND6,I:SOUND8,16:SOUND7,55:SOUND12,30:SOUND13,1:IF IMOD2=0 THENLOCATEX,Y:PRI"
+          },
+          {
+            "match": "7010 FORI=20TO 40:SOUND6,I:SOUND8,16:SOUND7,55:SOUND12,30:SOUND13,1:IF IMOD2=0 THENLOCATEX,Y:PRI\nNT\"⟦윤곽사람형⟧\":ELSE LOCATE X,Y:PRINT\"⟦下向세갈래형⟧\"",
+            "replacement": "7010 FORI=20TO 40:SOUND6,I:SOUND8,16:SOUND7,55:SOUND12,30:SOUND13,1:IF IMOD2=0 THENLOCATEX,Y:PRINT\"⟦윤곽사람형⟧\":ELSE LOCATE X,Y:PRINT\"⟦下向세갈래형⟧\""
+          },
+          {
+            "match": "7020 FORJ=1TO20:NEXT:NEXT:FORI=1\nTO1000:NEXT:SOUND7,63:SOUND8,10",
+            "replacement": "7020 FORJ=1TO20:NEXT:NEXT:FORI=1 TO1000:NEXT:SOUND7,63:SOUND8,10"
+          },
+          {
+            "match": "7110 CLS:IF HS<SCTHENLOCATE3,5:P\nRINT\"you made a new record!!\":SO",
+            "replacement": "7110 CLS:IF HS<SCTHENLOCATE3,5:PRINT\"you made a new record!!\":SO"
+          },
+          {
+            "match": "7110 CLS:IF HS<SCTHENLOCATE3,5:PRINT\"you made a new record!!\":SO\nUND7,62:SOUND1,1:SOUND0,11:SOUND",
+            "replacement": "7110 CLS:IF HS<SCTHENLOCATE3,5:PRINT\"you made a new record!!\":SOUND7,62:SOUND1,1:SOUND0,11:SOUND"
+          },
+          {
+            "match": "7110 CLS:IF HS<SCTHENLOCATE3,5:PRINT\"you made a new record!!\":SOUND7,62:SOUND1,1:SOUND0,11:SOUND\n8,16:SOUND12,50:SOUND13,1:FORI=1",
+            "replacement": "7110 CLS:IF HS<SCTHENLOCATE3,5:PRINT\"you made a new record!!\":SOUND7,62:SOUND1,1:SOUND0,11:SOUND8,16:SOUND12,50:SOUND13,1:FORI=1"
+          },
+          {
+            "match": "7110 CLS:IF HS<SCTHENLOCATE3,5:PRINT\"you made a new record!!\":SOUND7,62:SOUND1,1:SOUND0,11:SOUND8,16:SOUND12,50:SOUND13,1:FORI=1\nTO2000:NEXT:HS=SC",
+            "replacement": "7110 CLS:IF HS<SCTHENLOCATE3,5:PRINT\"you made a new record!!\":SOUND7,62:SOUND1,1:SOUND0,11:SOUND8,16:SOUND12,50:SOUND13,1:FORI=1 TO2000:NEXT:HS=SC"
+          },
+          {
+            "match": "7120 LOCATE 3,8:PRINT\"hi-score\";\nHS",
+            "replacement": "7120 LOCATE 3,8:PRINT\"hi-score\";HS"
+          },
+          {
+            "match": "7130 LOCATE 3,10:PRINT\"your scor\ne\";SC",
+            "replacement": "7130 LOCATE 3,10:PRINT\"your score\";SC"
+          },
+          {
+            "match": "7140 LOCATE 5,14:PRINT\"once agai\nn?\";:A$=INKEY$(1):IF A$=\"Y\"THEN",
+            "replacement": "7140 LOCATE 5,14:PRINT\"once again?\";:A$=INKEY$(1):IF A$=\"Y\"THEN"
+          },
+          {
+            "match": "7140 LOCATE 5,14:PRINT\"once again?\";:A$=INKEY$(1):IF A$=\"Y\"THEN\n45:ELSEIF A$=\"N\" THEN POKE&H991,",
+            "replacement": "7140 LOCATE 5,14:PRINT\"once again?\";:A$=INKEY$(1):IF A$=\"Y\"THEN 45:ELSEIF A$=\"N\" THEN POKE&H991,"
+          },
+          {
+            "match": "7140 LOCATE 5,14:PRINT\"once again?\";:A$=INKEY$(1):IF A$=\"Y\"THEN 45:ELSEIF A$=\"N\" THEN POKE&H991,\n&HD9:POKE&HECD,&HD5:CLS:FORI=1TO",
+            "replacement": "7140 LOCATE 5,14:PRINT\"once again?\";:A$=INKEY$(1):IF A$=\"Y\"THEN 45:ELSEIF A$=\"N\" THEN POKE&H991,&HD9:POKE&HECD,&HD5:CLS:FORI=1TO"
+          },
+          {
+            "match": "7140 LOCATE 5,14:PRINT\"once again?\";:A$=INKEY$(1):IF A$=\"Y\"THEN 45:ELSEIF A$=\"N\" THEN POKE&H991,&HD9:POKE&HECD,&HD5:CLS:FORI=1TO\n 10:LOCATEI+10,6:PRINTMID$(\"good",
+            "replacement": "7140 LOCATE 5,14:PRINT\"once again?\";:A$=INKEY$(1):IF A$=\"Y\"THEN 45:ELSEIF A$=\"N\" THEN POKE&H991,&HD9:POKE&HECD,&HD5:CLS:FORI=1TO 10:LOCATEI+10,6:PRINTMID$(\"good"
+          },
+          {
+            "match": "7140 LOCATE 5,14:PRINT\"once again?\";:A$=INKEY$(1):IF A$=\"Y\"THEN 45:ELSEIF A$=\"N\" THEN POKE&H991,&HD9:POKE&HECD,&HD5:CLS:FORI=1TO 10:LOCATEI+10,6:PRINTMID$(\"good\n bye !\",I,1):GOSUB 20010:NEXT:EN",
+            "replacement": "7140 LOCATE 5,14:PRINT\"once again?\";:A$=INKEY$(1):IF A$=\"Y\"THEN 45:ELSEIF A$=\"N\" THEN POKE&H991,&HD9:POKE&HECD,&HD5:CLS:FORI=1TO 10:LOCATEI+10,6:PRINTMID$(\"good bye !\",I,1):GOSUB 20010:NEXT:EN"
+          },
+          {
+            "match": "7140 LOCATE 5,14:PRINT\"once again?\";:A$=INKEY$(1):IF A$=\"Y\"THEN 45:ELSEIF A$=\"N\" THEN POKE&H991,&HD9:POKE&HECD,&HD5:CLS:FORI=1TO 10:LOCATEI+10,6:PRINTMID$(\"good bye !\",I,1):GOSUB 20010:NEXT:EN\nD",
+            "replacement": "7140 LOCATE 5,14:PRINT\"once again?\";:A$=INKEY$(1):IF A$=\"Y\"THEN 45:ELSEIF A$=\"N\" THEN POKE&H991,&HD9:POKE&HECD,&HD5:CLS:FORI=1TO 10:LOCATEI+10,6:PRINTMID$(\"good bye !\",I,1):GOSUB 20010:NEXT:END"
+          },
+          {
+            "match": "9000 LABEL \"CLS\":PLAY\"V5\":POKE&H\n991,&HC9:JX=32",
+            "replacement": "9000 LABEL \"CLS\":PLAY\"V5\":POKE&H991,&HC9:JX=32"
+          },
+          {
+            "match": "9010 FORIX=0TO14STEP2:JX=JX-2:LO\nCATEJX,0:PRINT\"⟦가방형⟧\":LOCATEIX,0:PR",
+            "replacement": "9010 FORIX=0TO14STEP2:JX=JX-2:LOCATEJX,0:PRINT\"⟦가방형⟧\":LOCATEIX,0:PR"
+          },
+          {
+            "match": "9010 FORIX=0TO14STEP2:JX=JX-2:LOCATEJX,0:PRINT\"⟦가방형⟧\":LOCATEIX,0:PR\nINT\"⟦가방형⟧\":FORIY=2TO15:LOCATEIX,IY:",
+            "replacement": "9010 FORIX=0TO14STEP2:JX=JX-2:LOCATEJX,0:PRINT\"⟦가방형⟧\":LOCATEIX,0:PRINT\"⟦가방형⟧\":FORIY=2TO15:LOCATEIX,IY:"
+          },
+          {
+            "match": "9010 FORIX=0TO14STEP2:JX=JX-2:LOCATEJX,0:PRINT\"⟦가방형⟧\":LOCATEIX,0:PRINT\"⟦가방형⟧\":FORIY=2TO15:LOCATEIX,IY:\nPRINT\" ⟦검은방울형⟧ \":LOCATEIX,IY-1:PRINT\"",
+            "replacement": "9010 FORIX=0TO14STEP2:JX=JX-2:LOCATEJX,0:PRINT\"⟦가방형⟧\":LOCATEIX,0:PRINT\"⟦가방형⟧\":FORIY=2TO15:LOCATEIX,IY:PRINT\" ⟦검은방울형⟧ \":LOCATEIX,IY-1:PRINT\""
+          },
+          {
+            "match": "9011 LOCATEJX,IY:PRINT\" ⟦검은방울형⟧ \":LOCAT\nEJX,IY-1:PRINT\"   \":BEEPJX*3:NEXT",
+            "replacement": "9011 LOCATEJX,IY:PRINT\" ⟦검은방울형⟧ \":LOCATEJX,IY-1:PRINT\"   \":BEEPJX*3:NEXT"
+          },
+          {
+            "match": "9015 LOCATE IX,15:PRINT\"  \":LOCA\nTEIX,0:PRINT\"  \":LOCATEJX,15:PRI",
+            "replacement": "9015 LOCATE IX,15:PRINT\"  \":LOCATEIX,0:PRINT\"  \":LOCATEJX,15:PRI"
+          },
+          {
+            "match": "9015 LOCATE IX,15:PRINT\"  \":LOCATEIX,0:PRINT\"  \":LOCATEJX,15:PRI\nNT\"  \":LOCATEJX,0:PRINT\"  \":NEXT",
+            "replacement": "9015 LOCATE IX,15:PRINT\"  \":LOCATEIX,0:PRINT\"  \":LOCATEJX,15:PRINT\"  \":LOCATEJX,0:PRINT\"  \":NEXT"
+          },
+          {
+            "match": "9015 LOCATE IX,15:PRINT\"  \":LOCATEIX,0:PRINT\"  \":LOCATEJX,15:PRINT\"  \":LOCATEJX,0:PRINT\"  \":NEXT\n:BEEP0",
+            "replacement": "9015 LOCATE IX,15:PRINT\"  \":LOCATEIX,0:PRINT\"  \":LOCATEJX,15:PRINT\"  \":LOCATEJX,0:PRINT\"  \":NEXT:BEEP0"
+          },
+          {
+            "match": "9030 FORK=0 TO6:FORI=KTO64STEP6:\nLINE(I,0)-(I,32),PSET,0:BEEPI:NE",
+            "replacement": "9030 FORK=0 TO6:FORI=KTO64STEP6:LINE(I,0)-(I,32),PSET,0:BEEPI:NE"
+          },
+          {
+            "match": "9030 FORK=0 TO6:FORI=KTO64STEP6:LINE(I,0)-(I,32),PSET,0:BEEPI:NE\nXT:FORI=KTO32STEP6:LINE(0,I)-(64",
+            "replacement": "9030 FORK=0 TO6:FORI=KTO64STEP6:LINE(I,0)-(I,32),PSET,0:BEEPI:NEXT:FORI=KTO32STEP6:LINE(0,I)-(64"
+          },
+          {
+            "match": "9030 FORK=0 TO6:FORI=KTO64STEP6:LINE(I,0)-(I,32),PSET,0:BEEPI:NEXT:FORI=KTO32STEP6:LINE(0,I)-(64\n,I),PSET,0:BEEPI:NEXT:NEXT:BEEP0",
+            "replacement": "9030 FORK=0 TO6:FORI=KTO64STEP6:LINE(I,0)-(I,32),PSET,0:BEEPI:NEXT:FORI=KTO32STEP6:LINE(0,I)-(64,I),PSET,0:BEEPI:NEXT:NEXT:BEEP0"
+          },
+          {
+            "match": "9030 FORK=0 TO6:FORI=KTO64STEP6:LINE(I,0)-(I,32),PSET,0:BEEPI:NEXT:FORI=KTO32STEP6:LINE(0,I)-(64,I),PSET,0:BEEPI:NEXT:NEXT:BEEP0\n:CLS:RETURN",
+            "replacement": "9030 FORK=0 TO6:FORI=KTO64STEP6:LINE(I,0)-(I,32),PSET,0:BEEPI:NEXT:FORI=KTO32STEP6:LINE(0,I)-(64,I),PSET,0:BEEPI:NEXT:NEXT:BEEP0:CLS:RETURN"
+          },
+          {
+            "match": "9050 POKE&H991,&HC9:FORI=1TO31:L\nOCATE I,15:PRINTCHR$(255):LOCATE",
+            "replacement": "9050 POKE&H991,&HC9:FORI=1TO31:LOCATE I,15:PRINTCHR$(255):LOCATE"
+          },
+          {
+            "match": "9050 POKE&H991,&HC9:FORI=1TO31:LOCATE I,15:PRINTCHR$(255):LOCATE\n I-1,15:PRINTCHR$(32):NEXT",
+            "replacement": "9050 POKE&H991,&HC9:FORI=1TO31:LOCATE I,15:PRINTCHR$(255):LOCATE I-1,15:PRINTCHR$(32):NEXT"
+          },
+          {
+            "match": "9060 IX=31:IY=15:IQ=-1:IW=-1:IE=\n1:IL=32:IU=15",
+            "replacement": "9060 IX=31:IY=15:IQ=-1:IW=-1:IE=1:IL=32:IU=15"
+          },
+          {
+            "match": "9090 IFIE=1THENIY=IY+IW:ELSEIX=I\nX+IQ:",
+            "replacement": "9090 IFIE=1THENIY=IY+IW:ELSEIX=IX+IQ:"
+          },
+          {
+            "match": "9091 LOCATEIX,IY:PRINTCHR$(255):\nLOCATEIN,IM:PRINT\" \"",
+            "replacement": "9091 LOCATEIX,IY:PRINTCHR$(255):LOCATEIN,IM:PRINT\" \""
+          },
+          {
+            "match": "9110 IF IE=1THEN IL=IL-1:IW=-IW:\nELSEIU=IU-1:IQ=-IQ",
+            "replacement": "9110 IF IE=1THEN IL=IL-1:IW=-IW:ELSEIU=IU-1:IQ=-IQ"
+          },
+          {
+            "match": "9130 IF IL=0ORIU=0THENBEEP0:LOCA\nTEIX,IY:PRINT\" \":POKE&H991,&HD9:",
+            "replacement": "9130 IF IL=0ORIU=0THENBEEP0:LOCATEIX,IY:PRINT\" \":POKE&H991,&HD9:"
+          },
+          {
+            "match": "9130 IF IL=0ORIU=0THENBEEP0:LOCATEIX,IY:PRINT\" \":POKE&H991,&HD9:\nRETURN",
+            "replacement": "9130 IF IL=0ORIU=0THENBEEP0:LOCATEIX,IY:PRINT\" \":POKE&H991,&HD9:RETURN"
+          },
+          {
+            "match": "⟦반복뾰족띠⟧\":LOCATE4,2:PRINT\n\"⟦반복뾰족띠⟧\"",
+            "replacement": "⟦반복뾰족띠⟧\":LOCATE4,2:PRINT\"⟦반복뾰족띠⟧\""
+          },
+          {
+            "match": "10015 FORI=0 TO 4:FORJ=0TO1:BEEP\n:LOCATEI+(J*27),0:PRINTMID$(\"⟦장식띠첫조각⟧",
+            "replacement": "10015 FORI=0 TO 4:FORJ=0TO1:BEEP:LOCATEI+(J*27),0:PRINTMID$(\"⟦장식띠첫조각⟧"
+          },
+          {
+            "match": "⟦장식띠끝조각⟧\",I+1,1):LOCATEI+(J*27),1:PRIN\nTMID$(\"⟦그래픽⟧FA⟦테두리⟧\",I+1,1):LOCATEI+(J*",
+            "replacement": "⟦장식띠끝조각⟧\",I+1,1):LOCATEI+(J*27),1:PRINTMID$(\"⟦그래픽⟧FA⟦테두리⟧\",I+1,1):LOCATEI+(J*"
+          },
+          {
+            "match": "⟦장식띠끝조각⟧\",I+1,1):LOCATEI+(J*27),1:PRINTMID$(\"⟦그래픽⟧FA⟦테두리⟧\",I+1,1):LOCATEI+(J*\n27),2:PRINTMID$(\"⟦테두리⟧CLUB⟦테두리⟧\",I+1,1):G",
+            "replacement": "⟦장식띠끝조각⟧\",I+1,1):LOCATEI+(J*27),1:PRINTMID$(\"⟦그래픽⟧FA⟦테두리⟧\",I+1,1):LOCATEI+(J*27),2:PRINTMID$(\"⟦테두리⟧CLUB⟦테두리⟧\",I+1,1):G"
+          },
+          {
+            "match": "⟦장식띠끝조각⟧\",I+1,1):LOCATEI+(J*27),1:PRINTMID$(\"⟦그래픽⟧FA⟦테두리⟧\",I+1,1):LOCATEI+(J*27),2:PRINTMID$(\"⟦테두리⟧CLUB⟦테두리⟧\",I+1,1):G\nOSUB 20010:NEXT:NEXT:SOUND7,63:P",
+            "replacement": "⟦장식띠끝조각⟧\",I+1,1):LOCATEI+(J*27),1:PRINTMID$(\"⟦그래픽⟧FA⟦테두리⟧\",I+1,1):LOCATEI+(J*27),2:PRINTMID$(\"⟦테두리⟧CLUB⟦테두리⟧\",I+1,1):GOSUB 20010:NEXT:NEXT:SOUND7,63:P"
+          },
+          {
+            "match": "⟦장식띠끝조각⟧\",I+1,1):LOCATEI+(J*27),1:PRINTMID$(\"⟦그래픽⟧FA⟦테두리⟧\",I+1,1):LOCATEI+(J*27),2:PRINTMID$(\"⟦테두리⟧CLUB⟦테두리⟧\",I+1,1):GOSUB 20010:NEXT:NEXT:SOUND7,63:P\nLAY \"V10\"",
+            "replacement": "⟦장식띠끝조각⟧\",I+1,1):LOCATEI+(J*27),1:PRINTMID$(\"⟦그래픽⟧FA⟦테두리⟧\",I+1,1):LOCATEI+(J*27),2:PRINTMID$(\"⟦테두리⟧CLUB⟦테두리⟧\",I+1,1):GOSUB 20010:NEXT:NEXT:SOUND7,63:PLAY \"V10\""
+          },
+          {
+            "match": "10020 FORI=1 TO 4:LOCATE 13+(I),\n1:PRINTCHR$(179+I):FORJ=1 TO &H7",
+            "replacement": "10020 FORI=1 TO 4:LOCATE 13+(I),1:PRINTCHR$(179+I):FORJ=1 TO &H7"
+          },
+          {
+            "match": "10020 FORI=1 TO 4:LOCATE 13+(I),1:PRINTCHR$(179+I):FORJ=1 TO &H7\n0:BEEPJ:BEEPABS(127-J):NEXT:NEXT",
+            "replacement": "10020 FORI=1 TO 4:LOCATE 13+(I),1:PRINTCHR$(179+I):FORJ=1 TO &H70:BEEPJ:BEEPABS(127-J):NEXT:NEXT"
+          },
+          {
+            "match": "10020 FORI=1 TO 4:LOCATE 13+(I),1:PRINTCHR$(179+I):FORJ=1 TO &H70:BEEPJ:BEEPABS(127-J):NEXT:NEXT\n:BEEP0",
+            "replacement": "10020 FORI=1 TO 4:LOCATE 13+(I),1:PRINTCHR$(179+I):FORJ=1 TO &H70:BEEPJ:BEEPABS(127-J):NEXT:NEXT:BEEP0"
+          },
+          {
+            "match": "10030 LOCATE 0,4:PRINT\"음악을 원\n하나요? (Y/N)\";:A$=INKEY$(0):I",
+            "replacement": "10030 LOCATE 0,4:PRINT\"음악을 원하나요? (Y/N)\";:A$=INKEY$(0):I"
+          },
+          {
+            "match": "10030 LOCATE 0,4:PRINT\"음악을 원하나요? (Y/N)\";:A$=INKEY$(0):I\nF A$=\"N\" THEN PLAY\"V0\":POKE&HECD",
+            "replacement": "10030 LOCATE 0,4:PRINT\"음악을 원하나요? (Y/N)\";:A$=INKEY$(0):IF A$=\"N\" THEN PLAY\"V0\":POKE&HECD"
+          },
+          {
+            "match": "10030 LOCATE 0,4:PRINT\"음악을 원하나요? (Y/N)\";:A$=INKEY$(0):IF A$=\"N\" THEN PLAY\"V0\":POKE&HECD\n ,&HC9:ELSEIFA$=\"Y\" THENPOKE &HEC",
+            "replacement": "10030 LOCATE 0,4:PRINT\"음악을 원하나요? (Y/N)\";:A$=INKEY$(0):IF A$=\"N\" THEN PLAY\"V0\":POKE&HECD ,&HC9:ELSEIFA$=\"Y\" THENPOKE &HEC"
+          },
+          {
+            "match": "10030 LOCATE 0,4:PRINT\"음악을 원하나요? (Y/N)\";:A$=INKEY$(0):IF A$=\"N\" THEN PLAY\"V0\":POKE&HECD ,&HC9:ELSEIFA$=\"Y\" THENPOKE &HEC\nD,&HD5:ELSE GOTO 10030",
+            "replacement": "10030 LOCATE 0,4:PRINT\"음악을 원하나요? (Y/N)\";:A$=INKEY$(0):IF A$=\"N\" THEN PLAY\"V0\":POKE&HECD ,&HC9:ELSEIFA$=\"Y\" THENPOKE &HECD,&HD5:ELSE GOTO 10030"
+          },
+          {
+            "match": "10040 PLAY 400:PLAY\"C3-CD-DE-EF-\nFG-GA-AB-B+CC\"",
+            "replacement": "10040 PLAY 400:PLAY\"C3-CD-DE-EF-FG-GA-AB-B+CC\""
+          },
+          {
+            "match": "10050 LOCATE 5,5:PRINT\"콘돌을 조\n심하세요!\":LOCATE0,6:PRINT\"⟦윤곽사람형⟧- 슈",
+            "replacement": "10050 LOCATE 5,5:PRINT\"콘돌을 조심하세요!\":LOCATE0,6:PRINT\"⟦윤곽사람형⟧- 슈"
+          },
+          {
+            "match": "10050 LOCATE 5,5:PRINT\"콘돌을 조심하세요!\":LOCATE0,6:PRINT\"⟦윤곽사람형⟧- 슈\n퍼맨\":LOCATE15,6:PRINT\"⟦날개형⟧ - 콘돌",
+            "replacement": "10050 LOCATE 5,5:PRINT\"콘돌을 조심하세요!\":LOCATE0,6:PRINT\"⟦윤곽사람형⟧- 슈퍼맨\":LOCATE15,6:PRINT\"⟦날개형⟧ - 콘돌"
+          },
+          {
+            "match": "10050 LOCATE 5,5:PRINT\"콘돌을 조심하세요!\":LOCATE0,6:PRINT\"⟦윤곽사람형⟧- 슈퍼맨\":LOCATE15,6:PRINT\"⟦날개형⟧ - 콘돌\n\":LOCATE0,7:PRINT\"⟦검은덩이형⟧ - 바위\":LOCAT",
+            "replacement": "10050 LOCATE 5,5:PRINT\"콘돌을 조심하세요!\":LOCATE0,6:PRINT\"⟦윤곽사람형⟧- 슈퍼맨\":LOCATE15,6:PRINT\"⟦날개형⟧ - 콘돌\":LOCATE0,7:PRINT\"⟦검은덩이형⟧ - 바위\":LOCAT"
+          },
+          {
+            "match": "10050 LOCATE 5,5:PRINT\"콘돌을 조심하세요!\":LOCATE0,6:PRINT\"⟦윤곽사람형⟧- 슈퍼맨\":LOCATE15,6:PRINT\"⟦날개형⟧ - 콘돌\":LOCATE0,7:PRINT\"⟦검은덩이형⟧ - 바위\":LOCAT\nE15,7:PRINT\"⟦뾰족형⟧ - 숲\":LOCATE 0,8:P",
+            "replacement": "10050 LOCATE 5,5:PRINT\"콘돌을 조심하세요!\":LOCATE0,6:PRINT\"⟦윤곽사람형⟧- 슈퍼맨\":LOCATE15,6:PRINT\"⟦날개형⟧ - 콘돌\":LOCATE0,7:PRINT\"⟦검은덩이형⟧ - 바위\":LOCATE15,7:PRINT\"⟦뾰족형⟧ - 숲\":LOCATE 0,8:P"
+          },
+          {
+            "match": "10050 LOCATE 5,5:PRINT\"콘돌을 조심하세요!\":LOCATE0,6:PRINT\"⟦윤곽사람형⟧- 슈퍼맨\":LOCATE15,6:PRINT\"⟦날개형⟧ - 콘돌\":LOCATE0,7:PRINT\"⟦검은덩이형⟧ - 바위\":LOCATE15,7:PRINT\"⟦뾰족형⟧ - 숲\":LOCATE 0,8:P\nRINT\"⟦역상기호형⟧ - 산\"",
+            "replacement": "10050 LOCATE 5,5:PRINT\"콘돌을 조심하세요!\":LOCATE0,6:PRINT\"⟦윤곽사람형⟧- 슈퍼맨\":LOCATE15,6:PRINT\"⟦날개형⟧ - 콘돌\":LOCATE0,7:PRINT\"⟦검은덩이형⟧ - 바위\":LOCATE15,7:PRINT\"⟦뾰족형⟧ - 숲\":LOCATE 0,8:PRINT\"⟦역상기호형⟧ - 산\""
+          },
+          {
+            "match": "10060 LOCATE 0,10:PRINT\"RIGHT [Z\n] ⟦윤곽사람형⟧ LEFT [V]\":LOCATE8,11:PRI",
+            "replacement": "10060 LOCATE 0,10:PRINT\"RIGHT [Z] ⟦윤곽사람형⟧ LEFT [V]\":LOCATE8,11:PRI"
+          },
+          {
+            "match": "10060 LOCATE 0,10:PRINT\"RIGHT [Z] ⟦윤곽사람형⟧ LEFT [V]\":LOCATE8,11:PRI\nNT\"날기 - [SPACE]\"",
+            "replacement": "10060 LOCATE 0,10:PRINT\"RIGHT [Z] ⟦윤곽사람형⟧ LEFT [V]\":LOCATE8,11:PRINT\"날기 - [SPACE]\""
+          },
+          {
+            "match": "10070 :FORI=1 TO 25:LOCATE 0,13:\nPRINTLEFT$(\" * game start - [S]",
+            "replacement": "10070 :FORI=1 TO 25:LOCATE 0,13:PRINTLEFT$(\" * game start - [S]"
+          },
+          {
+            "match": "10070 :FORI=1 TO 25:LOCATE 0,13:PRINTLEFT$(\" * game start - [S]\nkey *\",I);SPC(ABS(I-25)):FORJ=(I",
+            "replacement": "10070 :FORI=1 TO 25:LOCATE 0,13:PRINTLEFT$(\" * game start - [S] key *\",I);SPC(ABS(I-25)):FORJ=(I"
+          },
+          {
+            "match": "10070 :FORI=1 TO 25:LOCATE 0,13:PRINTLEFT$(\" * game start - [S] key *\",I);SPC(ABS(I-25)):FORJ=(I\n-1)*10 TO I*10-1:SOUND7,62:SOUND",
+            "replacement": "10070 :FORI=1 TO 25:LOCATE 0,13:PRINTLEFT$(\" * game start - [S] key *\",I);SPC(ABS(I-25)):FORJ=(I-1)*10 TO I*10-1:SOUND7,62:SOUND"
+          },
+          {
+            "match": "10070 :FORI=1 TO 25:LOCATE 0,13:PRINTLEFT$(\" * game start - [S] key *\",I);SPC(ABS(I-25)):FORJ=(I-1)*10 TO I*10-1:SOUND7,62:SOUND\n8,8 :SOUND1,0:SOUND0,J:NEXT:IFIN",
+            "replacement": "10070 :FORI=1 TO 25:LOCATE 0,13:PRINTLEFT$(\" * game start - [S] key *\",I);SPC(ABS(I-25)):FORJ=(I-1)*10 TO I*10-1:SOUND7,62:SOUND8,8 :SOUND1,0:SOUND0,J:NEXT:IFIN"
+          },
+          {
+            "match": "10070 :FORI=1 TO 25:LOCATE 0,13:PRINTLEFT$(\" * game start - [S] key *\",I);SPC(ABS(I-25)):FORJ=(I-1)*10 TO I*10-1:SOUND7,62:SOUND8,8 :SOUND1,0:SOUND0,J:NEXT:IFIN\nKEY$<>\"S\" THEN NEXT:GOTO 10070",
+            "replacement": "10070 :FORI=1 TO 25:LOCATE 0,13:PRINTLEFT$(\" * game start - [S] key *\",I);SPC(ABS(I-25)):FORJ=(I-1)*10 TO I*10-1:SOUND7,62:SOUND8,8 :SOUND1,0:SOUND0,J:NEXT:IFINKEY$<>\"S\" THEN NEXT:GOTO 10070"
+          },
+          {
+            "match": "10080 SOUND7,63:GOSUB\"CLS2\":RETU\nRN",
+            "replacement": "10080 SOUND7,63:GOSUB\"CLS2\":RETURN"
+          },
+          {
+            "match": "⟦모래시계연속띠⟧\":LOCATE0,15:P\nRINT\"⟦가로대형⟧\";",
+            "replacement": "⟦모래시계연속띠⟧\":LOCATE0,15:PRINT\"⟦가로대형⟧\";"
+          },
+          {
+            "match": "10110 LOCATE25,3:PRINT\" ⟦선조각형⟧ \":LOCAT\nE25,4:PRINT\" ⟦선조각형⟧ \":LOCATE25,5:PRINT",
+            "replacement": "10110 LOCATE25,3:PRINT\" ⟦선조각형⟧ \":LOCATE25,4:PRINT\" ⟦선조각형⟧ \":LOCATE25,5:PRINT"
+          },
+          {
+            "match": "10110 LOCATE25,3:PRINT\" ⟦선조각형⟧ \":LOCATE25,4:PRINT\" ⟦선조각형⟧ \":LOCATE25,5:PRINT\n\" ⟦선조각형⟧ \":LOCATE25,6:PRINT\"⟦선조각형⟧ \":LOCATE",
+            "replacement": "10110 LOCATE25,3:PRINT\" ⟦선조각형⟧ \":LOCATE25,4:PRINT\" ⟦선조각형⟧ \":LOCATE25,5:PRINT\" ⟦선조각형⟧ \":LOCATE25,6:PRINT\"⟦선조각형⟧ \":LOCATE"
+          },
+          {
+            "match": "10110 LOCATE25,3:PRINT\" ⟦선조각형⟧ \":LOCATE25,4:PRINT\" ⟦선조각형⟧ \":LOCATE25,5:PRINT\" ⟦선조각형⟧ \":LOCATE25,6:PRINT\"⟦선조각형⟧ \":LOCATE\n25,7:PRINT\"⟦선조각형⟧ \":LOCATE25,8:PRIN",
+            "replacement": "10110 LOCATE25,3:PRINT\" ⟦선조각형⟧ \":LOCATE25,4:PRINT\" ⟦선조각형⟧ \":LOCATE25,5:PRINT\" ⟦선조각형⟧ \":LOCATE25,6:PRINT\"⟦선조각형⟧ \":LOCATE 25,7:PRINT\"⟦선조각형⟧ \":LOCATE25,8:PRIN"
+          },
+          {
+            "match": "10110 LOCATE25,3:PRINT\" ⟦선조각형⟧ \":LOCATE25,4:PRINT\" ⟦선조각형⟧ \":LOCATE25,5:PRINT\" ⟦선조각형⟧ \":LOCATE25,6:PRINT\"⟦선조각형⟧ \":LOCATE 25,7:PRINT\"⟦선조각형⟧ \":LOCATE25,8:PRIN\nT\"⟦선조각형⟧\":LOCATE25, 9:PRINT\"⟦선조각형⟧\":",
+            "replacement": "10110 LOCATE25,3:PRINT\" ⟦선조각형⟧ \":LOCATE25,4:PRINT\" ⟦선조각형⟧ \":LOCATE25,5:PRINT\" ⟦선조각형⟧ \":LOCATE25,6:PRINT\"⟦선조각형⟧ \":LOCATE 25,7:PRINT\"⟦선조각형⟧ \":LOCATE25,8:PRINT\"⟦선조각형⟧\":LOCATE25, 9:PRINT\"⟦선조각형⟧\":"
+          },
+          {
+            "match": "10110 LOCATE25,3:PRINT\" ⟦선조각형⟧ \":LOCATE25,4:PRINT\" ⟦선조각형⟧ \":LOCATE25,5:PRINT\" ⟦선조각형⟧ \":LOCATE25,6:PRINT\"⟦선조각형⟧ \":LOCATE 25,7:PRINT\"⟦선조각형⟧ \":LOCATE25,8:PRINT\"⟦선조각형⟧\":LOCATE25, 9:PRINT\"⟦선조각형⟧\":\nLOCATE25,10:PRINT\"⟦선조각형⟧ \"",
+            "replacement": "10110 LOCATE25,3:PRINT\" ⟦선조각형⟧ \":LOCATE25,4:PRINT\" ⟦선조각형⟧ \":LOCATE25,5:PRINT\" ⟦선조각형⟧ \":LOCATE25,6:PRINT\"⟦선조각형⟧ \":LOCATE 25,7:PRINT\"⟦선조각형⟧ \":LOCATE25,8:PRINT\"⟦선조각형⟧\":LOCATE25, 9:PRINT\"⟦선조각형⟧\":LOCATE25,10:PRINT\"⟦선조각형⟧ \""
+          },
+          {
+            "match": "10120 LOCATE25,11:PRINT\"⟦선조각형⟧ \":L\nOCATE25,12:PRINT\"⟦선조각형⟧ \":LOCATE25",
+            "replacement": "10120 LOCATE25,11:PRINT\"⟦선조각형⟧ \":LOCATE25,12:PRINT\"⟦선조각형⟧ \":LOCATE25"
+          },
+          {
+            "match": "10120 LOCATE25,11:PRINT\"⟦선조각형⟧ \":LOCATE25,12:PRINT\"⟦선조각형⟧ \":LOCATE25\n,13:PRINT\"⟦선조각형⟧\":LOCATE25,14:PRI",
+            "replacement": "10120 LOCATE25,11:PRINT\"⟦선조각형⟧ \":LOCATE25,12:PRINT\"⟦선조각형⟧ \":LOCATE25,13:PRINT\"⟦선조각형⟧\":LOCATE25,14:PRI"
+          },
+          {
+            "match": "10120 LOCATE25,11:PRINT\"⟦선조각형⟧ \":LOCATE25,12:PRINT\"⟦선조각형⟧ \":LOCATE25,13:PRINT\"⟦선조각형⟧\":LOCATE25,14:PRI\nNT\"⟦선조각별형⟧\":LOCATEC,14:PRINT\"⟦역상기호형⟧\"",
+            "replacement": "10120 LOCATE25,11:PRINT\"⟦선조각형⟧ \":LOCATE25,12:PRINT\"⟦선조각형⟧ \":LOCATE25,13:PRINT\"⟦선조각형⟧\":LOCATE25,14:PRINT\"⟦선조각별형⟧\":LOCATEC,14:PRINT\"⟦역상기호형⟧\""
+          },
+          {
+            "match": "10120 LOCATE25,11:PRINT\"⟦선조각형⟧ \":LOCATE25,12:PRINT\"⟦선조각형⟧ \":LOCATE25,13:PRINT\"⟦선조각형⟧\":LOCATE25,14:PRINT\"⟦선조각별형⟧\":LOCATEC,14:PRINT\"⟦역상기호형⟧\"\n:IF ST>11GOSUB10210:GOTO 10123",
+            "replacement": "10120 LOCATE25,11:PRINT\"⟦선조각형⟧ \":LOCATE25,12:PRINT\"⟦선조각형⟧ \":LOCATE25,13:PRINT\"⟦선조각형⟧\":LOCATE25,14:PRINT\"⟦선조각별형⟧\":LOCATEC,14:PRINT\"⟦역상기호형⟧\":IF ST>11GOSUB10210:GOTO 10123"
+          },
+          {
+            "match": "10121 ON STGOSUB10200,10201,1020\n2,10203,10204,10205,10206,10207,",
+            "replacement": "10121 ON STGOSUB10200,10201,10202,10203,10204,10205,10206,10207,"
+          },
+          {
+            "match": "10121 ON STGOSUB10200,10201,10202,10203,10204,10205,10206,10207,\n10208,10209,10210",
+            "replacement": "10121 ON STGOSUB10200,10201,10202,10203,10204,10205,10206,10207,10208,10209,10210"
+          },
+          {
+            "match": "10123 FORI=0TO7:READA$:LOCATE3,I\n+5:PRINTA$:NEXT:BEEP",
+            "replacement": "10123 FORI=0TO7:READA$:LOCATE3,I+5:PRINTA$:NEXT:BEEP"
+          },
+          {
+            "match": "10140 MU$=\"O4-G2-G-GC5GF2ED+C5G\nG \"",
+            "replacement": "10140 MU$=\"O4-G2-G-GC5GF2ED+C5GG \""
+          },
+          {
+            "match": "10150 PLAY220:PLAY\"V11\"+MU$+\":V9\nR1\"+MU$+\":V8R2\"+MU$:RETURN",
+            "replacement": "10150 PLAY220:PLAY\"V11\"+MU$+\":V9R1\"+MU$+\":V8R2\"+MU$:RETURN"
+          },
+          {
+            "match": "20000 LABEL\"SO\":SOUND 0,149:SOUN\nD1,149:SOUND2,149:SOUND3,146:SOU",
+            "replacement": "20000 LABEL\"SO\":SOUND 0,149:SOUND1,149:SOUND2,149:SOUND3,146:SOU"
+          },
+          {
+            "match": "20000 LABEL\"SO\":SOUND 0,149:SOUND1,149:SOUND2,149:SOUND3,146:SOU\nND4,146:SOUND5,146:SOUND6,249:SO",
+            "replacement": "20000 LABEL\"SO\":SOUND 0,149:SOUND1,149:SOUND2,149:SOUND3,146:SOUND4,146:SOUND5,146:SOUND6,249:SO"
+          },
+          {
+            "match": "20000 LABEL\"SO\":SOUND 0,149:SOUND1,149:SOUND2,149:SOUND3,146:SOUND4,146:SOUND5,146:SOUND6,249:SO\nUND7,249:SOUND8,249:SOUND8,249:S",
+            "replacement": "20000 LABEL\"SO\":SOUND 0,149:SOUND1,149:SOUND2,149:SOUND3,146:SOUND4,146:SOUND5,146:SOUND6,249:SOUND7,249:SOUND8,249:SOUND8,249:S"
+          },
+          {
+            "match": "20000 LABEL\"SO\":SOUND 0,149:SOUND1,149:SOUND2,149:SOUND3,146:SOUND4,146:SOUND5,146:SOUND6,249:SOUND7,249:SOUND8,249:SOUND8,249:S\nOUND9,249:SOUND10,249:SOUND11,24",
+            "replacement": "20000 LABEL\"SO\":SOUND 0,149:SOUND1,149:SOUND2,149:SOUND3,146:SOUND4,146:SOUND5,146:SOUND6,249:SOUND7,249:SOUND8,249:SOUND8,249:SOUND9,249:SOUND10,249:SOUND11,24"
+          },
+          {
+            "match": "20000 LABEL\"SO\":SOUND 0,149:SOUND1,149:SOUND2,149:SOUND3,146:SOUND4,146:SOUND5,146:SOUND6,249:SOUND7,249:SOUND8,249:SOUND8,249:SOUND9,249:SOUND10,249:SOUND11,24\n9:SOUND12,249:SOUND13,8:RETURN",
+            "replacement": "20000 LABEL\"SO\":SOUND 0,149:SOUND1,149:SOUND2,149:SOUND3,146:SOUND4,146:SOUND5,146:SOUND6,249:SOUND7,249:SOUND8,249:SOUND8,249:SOUND9,249:SOUND10,249:SOUND11,249:SOUND12,249:SOUND13,8:RETURN"
+          },
+          {
+            "match": "20010 SOUND6,125:SOUND7,55:SOUND\n8,16:SOUND12,3:SOUND13,1:FORJ=1",
+            "replacement": "20010 SOUND6,125:SOUND7,55:SOUND8,16:SOUND12,3:SOUND13,1:FORJ=1"
+          },
+          {
+            "match": "20010 SOUND6,125:SOUND7,55:SOUND8,16:SOUND12,3:SOUND13,1:FORJ=1\nTO200:NEXT:RETURN",
+            "replacement": "20010 SOUND6,125:SOUND7,55:SOUND8,16:SOUND12,3:SOUND13,1:FORJ=1 TO200:NEXT:RETURN"
+          },
+          {
+            "match": "60000 LABEL \"GRAPH\":GOSUB\"CLS\":C\nLS",
+            "replacement": "60000 LABEL \"GRAPH\":GOSUB\"CLS\":CLS"
+          },
+          {
+            "match": "⟦체커조각⟧⟦체커조각⟧DEFINITION DAT\nA NOW!!⟦체커조각⟧",
+            "replacement": "⟦체커조각⟧⟦체커조각⟧DEFINITION DATA NOW!!⟦체커조각⟧"
+          },
+          {
+            "match": "60010 J=0:Q=1:FORI=1 TO &HC0:J=J\n+Q:LOCATE 0,0",
+            "replacement": "60010 J=0:Q=1:FORI=1 TO &HC0:J=J+Q:LOCATE 0,0"
+          },
+          {
+            "match": "60020 PRINT LEFT$(A$,I):BEEPJ:BE\nEPABS(J-127):IF J=0 OR J=127 THE",
+            "replacement": "60020 PRINT LEFT$(A$,I):BEEPJ:BEEPABS(J-127):IF J=0 OR J=127 THE"
+          },
+          {
+            "match": "60020 PRINT LEFT$(A$,I):BEEPJ:BEEPABS(J-127):IF J=0 OR J=127 THE\nN Q=-Q:",
+            "replacement": "60020 PRINT LEFT$(A$,I):BEEPJ:BEEPABS(J-127):IF J=0 OR J=127 THEN Q=-Q:"
+          },
+          {
+            "match": "60040 FORI=0 TO 2:LOCATE 0,6:COL\nOR I:PRINT\"PUSH PLAY BUTTON !!\":",
+            "replacement": "60040 FORI=0 TO 2:LOCATE 0,6:COLOR I:PRINT\"PUSH PLAY BUTTON !!\":"
+          },
+          {
+            "match": "60040 FORI=0 TO 2:LOCATE 0,6:COLOR I:PRINT\"PUSH PLAY BUTTON !!\":\nPLAY\"O5CC-C-CCC-C-CCC-C-C\":COLOR",
+            "replacement": "60040 FORI=0 TO 2:LOCATE 0,6:COLOR I:PRINT\"PUSH PLAY BUTTON !!\":PLAY\"O5CC-C-CCC-C-CCC-C-C\":COLOR"
+          },
+          {
+            "match": "60040 FORI=0 TO 2:LOCATE 0,6:COLOR I:PRINT\"PUSH PLAY BUTTON !!\":PLAY\"O5CC-C-CCC-C-CCC-C-C\":COLOR\n0:LOCATE 0,6:PRINT\"",
+            "replacement": "60040 FORI=0 TO 2:LOCATE 0,6:COLOR I:PRINT\"PUSH PLAY BUTTON !!\":PLAY\"O5CC-C-CCC-C-CCC-C-C\":COLOR 0:LOCATE 0,6:PRINT\""
+          },
+          {
+            "match": "60050 COLOR2:GOSUB\"SO\":LOCATE0,5\n:LOAD",
+            "replacement": "60050 COLOR2:GOSUB\"SO\":LOCATE0,5:LOAD"
+          },
+          {
+            "match": "60060 FORI=0 TO13:SOUND1,0:NEXT:\nBEEP:CGINIT:COLOR0",
+            "replacement": "60060 FORI=0 TO13:SOUND1,0:NEXT:BEEP:CGINIT:COLOR0"
+          },
+          {
+            "match": "60070 LOCATE 0,15:PRINT\"push the\n any key !!!\";:A$=INKEY$(1)",
+            "replacement": "60070 LOCATE 0,15:PRINT\"push the any key !!!\";:A$=INKEY$(1)"
+          },
+          {
+            "match": "60080 RESTORE60100:FORI=0TO29:RE\nADA$:A=VAL(\"&H\"+A$):POKE&H13C0+I",
+            "replacement": "60080 RESTORE60100:FORI=0TO29:READA$:A=VAL(\"&H\"+A$):POKE&H13C0+I"
+          },
+          {
+            "match": "60080 RESTORE60100:FORI=0TO29:READA$:A=VAL(\"&H\"+A$):POKE&H13C0+I\n ,A:NEXT:RETURN",
+            "replacement": "60080 RESTORE60100:FORI=0TO29:READA$:A=VAL(\"&H\"+A$):POKE&H13C0+I ,A:NEXT:RETURN"
+          },
+          {
+            "match": "60100 DATA 01,82,80,16,01,ED,78,\nFE",
+            "replacement": "60100 DATA 01,82,80,16,01,ED,78,FE"
+          },
+          {
+            "match": "60110 DATA FB,28,0E,14,FE,EF,28,\n09",
+            "replacement": "60110 DATA FB,28,0E,14,FE,EF,28,09"
+          },
+          {
+            "match": "60120 DATA 14,0B,ED,78,FE,FB,28,\n01",
+            "replacement": "60120 DATA 14,0B,ED,78,FE,FB,28,01"
+          }
+        ]
+      },
+      "list2": {
+        "blocks": [
+          "hex-a",
+          "hex-b",
+          "hex-c",
+          "hex-d",
+          "hex-e",
+          "hex-f"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
     "0044": {
       "method1": {
         "blocks": [
