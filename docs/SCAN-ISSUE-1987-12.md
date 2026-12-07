@@ -63,3 +63,14 @@ python3 -m tools.scan_cleanup --verify archive/scans/1987-12
 ```
 
 See [progress](../PROGRESS-SCANS.md) and the [plan](../PLAN-SCANS.md).
+
+## Logical-line restoration
+
+The first December pass covers articles 0006, 0017, 0022 and 0025.
+BANNER.PAS continues from ordinal 66 at the foot of one panel to 67 in
+the next. All 150 editor ordinals are accounted for. The two Pascal MOD
+examples retain the minus signs as transcribed, and the Z80 routines
+retain their Korean comments. Article 0017's two-line Prolog correction
+is also available in context in the November reader. Twelve December
+articles with mapped code remain.
+All nine exports matched their display, download and browser clipboard copy.

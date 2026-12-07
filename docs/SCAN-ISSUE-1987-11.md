@@ -64,3 +64,24 @@ python3 -m tools.scan_cleanup --verify archive/scans/1987-11
 ```
 
 See [progress](../PROGRESS-SCANS.md) and the [plan](../PLAN-SCANS.md).
+
+## Logical-line restoration
+
+The November pass covers all 15 articles with mapped code and four
+examples embedded in prose. The C translator in article 0035 resumes on
+p. 230. Its five panels form HTRANS.c, and the three code-table panels
+form HTRANS.tbl. The VIDEX assembly listing in article 0029 contains 996
+consecutively numbered statements. Its byte count and error report have
+their own download. The deletion excerpts in article 0036 retain their
+line numbers so readers can locate the specified lines in the originals.
+
+Article 0023's Listing 9 and 10 images illustrate the resulting geometry.
+Their source exports use the accompanying text. The DBL transcription
+ends inside the function. CRUISE also contains incomplete expressions.
+These exports retain the surviving text.
+
+December article 0017 replaces printed line 112 of CONVERT.PRO with two
+retract statements. The November reader includes both versions. A
+line-by-line comparison confirmed that the replacement is the only
+difference. All 82 exports matched the displayed text, download and
+clipboard copy at a 320-pixel viewport.

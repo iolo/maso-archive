@@ -1,0 +1,668 @@
+{
+  "volume": "1987-11",
+  "source": "scans",
+  "layout": "reading-items",
+  "articles": {
+    "0002": {
+      "itoa": {
+        "items": [
+          "itoa"
+        ],
+        "format": "c"
+      },
+      "struct1": {
+        "items": [
+          "struct1"
+        ],
+        "format": "c"
+      },
+      "openeg": {
+        "items": [
+          "openeg"
+        ],
+        "format": "c"
+      },
+      "cp1": {
+        "items": [
+          "cp1"
+        ],
+        "format": "c"
+      },
+      "cp2": {
+        "items": [
+          "cp2"
+        ],
+        "format": "c"
+      },
+      "createx": {
+        "items": [
+          "createx"
+        ],
+        "format": "c"
+      },
+      "len": {
+        "items": [
+          "len"
+        ],
+        "format": "c"
+      },
+      "hdr": {
+        "items": [
+          "hdr"
+        ],
+        "format": "h",
+        "basename": "phone",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "rows": 10
+        }
+      },
+      "book1": {
+        "items": [
+          "book1"
+        ],
+        "format": "c",
+        "basename": "phone",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "rows": 225
+        }
+      },
+      "file-pointer": {
+        "block": "fields",
+        "excerpt": "#include <stdio.h>\nFILE *fp;",
+        "format": "c"
+      }
+    },
+    "0003": {
+      "src": {
+        "items": [
+          "src"
+        ],
+        "format": "bas"
+      }
+    },
+    "0004": {
+      "speed": {
+        "items": [
+          "speed"
+        ],
+        "format": "bas"
+      },
+      "demo": {
+        "items": [
+          "demo"
+        ],
+        "format": "bas"
+      },
+      "main": {
+        "items": [
+          "main"
+        ],
+        "format": "bas"
+      },
+      "sub": {
+        "items": [
+          "sub"
+        ],
+        "format": "bas"
+      },
+      "assembly": {
+        "items": [
+          "assembly"
+        ],
+        "format": "asm"
+      },
+      "patch": {
+        "items": [
+          "patch"
+        ],
+        "format": "bas"
+      },
+      "relocate": {
+        "block": "reloc",
+        "excerpt": "1 IF PEEK(104) <>64 THEN POKE 16384, 0: POKE 104, 64: PRINT CHR$(4) “RUN TESTPROGRAM”",
+        "format": "bas"
+      },
+      "run-address": {
+        "block": "reloc",
+        "excerpt": "RUN 화일명, A$4000\nRUN 화일명, A$6000",
+        "format": "txt"
+      }
+    },
+    "0005": {
+      "pas": {
+        "items": [
+          "pas"
+        ],
+        "format": "pas",
+        "basename": "MAND"
+      },
+      "loader": {
+        "items": [
+          "loader"
+        ],
+        "format": "bas",
+        "basename": "MAND-B"
+      },
+      "show": {
+        "items": [
+          "show"
+        ],
+        "format": "bas",
+        "basename": "GRPSHOW"
+      }
+    },
+    "0019": {
+      "listing": {
+        "items": [
+          "listing"
+        ],
+        "format": "txt"
+      }
+    },
+    "0023": {
+      "ent-syntax": {
+        "items": [
+          "ent-syntax"
+        ],
+        "format": "txt"
+      },
+      "ent1": {
+        "items": [
+          "ent1"
+        ],
+        "format": "lsp"
+      },
+      "ent2": {
+        "items": [
+          "ent2"
+        ],
+        "format": "lsp"
+      },
+      "six": {
+        "items": [
+          "six"
+        ],
+        "format": "txt"
+      },
+      "l1": {
+        "items": [
+          "l1"
+        ],
+        "format": "txt"
+      },
+      "l3": {
+        "items": [
+          "l3"
+        ],
+        "format": "txt"
+      },
+      "l4": {
+        "items": [
+          "l4"
+        ],
+        "format": "txt"
+      },
+      "l2-left": {
+        "items": [
+          "l2-left"
+        ],
+        "format": "txt"
+      },
+      "l5": {
+        "items": [
+          "l5"
+        ],
+        "format": "txt"
+      },
+      "l6": {
+        "items": [
+          "l6"
+        ],
+        "format": "txt"
+      },
+      "l7a": {
+        "items": [
+          "l7a"
+        ],
+        "format": "lsp"
+      },
+      "del-form": {
+        "items": [
+          "del-form"
+        ],
+        "format": "txt"
+      },
+      "mod-form": {
+        "items": [
+          "mod-form"
+        ],
+        "format": "txt"
+      },
+      "l8a": {
+        "items": [
+          "l8a"
+        ],
+        "format": "txt"
+      },
+      "upd-form": {
+        "items": [
+          "upd-form"
+        ],
+        "format": "txt"
+      },
+      "table-form": {
+        "items": [
+          "table-form"
+        ],
+        "format": "txt"
+      },
+      "l9": {
+        "items": [
+          "l9"
+        ],
+        "format": "mnu"
+      },
+      "tab-example": {
+        "items": [
+          "tab-example"
+        ],
+        "format": "txt"
+      },
+      "search-form": {
+        "items": [
+          "search-form"
+        ],
+        "format": "txt"
+      },
+      "l10": {
+        "items": [
+          "l10"
+        ],
+        "format": "lsp"
+      }
+    },
+    "0024": {
+      "example1": {
+        "items": [
+          "example1"
+        ],
+        "format": "asm"
+      },
+      "example2": {
+        "items": [
+          "example2"
+        ],
+        "format": "asm"
+      },
+      "listing-a": {
+        "items": [
+          "listing-a"
+        ],
+        "format": "txt"
+      }
+    },
+    "0025": {
+      "real": {
+        "items": [
+          "real"
+        ],
+        "format": "INC",
+        "basename": "PW_REAL",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "rows": 35
+        }
+      },
+      "int": {
+        "items": [
+          "int"
+        ],
+        "format": "INC",
+        "basename": "PW_INT",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "rows": 61
+        }
+      },
+      "demo": {
+        "items": [
+          "demo"
+        ],
+        "format": "PAS",
+        "basename": "PW_TEST",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "rows": 30
+        }
+      }
+    },
+    "0027": {
+      "merge": {
+        "items": [
+          "merge"
+        ],
+        "format": "bas"
+      },
+      "printer": {
+        "items": [
+          "printer"
+        ],
+        "format": "bas"
+      }
+    },
+    "0029": {
+      "asm1": {
+        "items": [
+          "asm1"
+        ],
+        "format": "asm",
+        "item_rows": [
+          1,
+          996
+        ],
+        "scan_assembly_columns": {
+          "prefix": "^(?:[0-9A-F]{4}:(?: [0-9A-F]{2})* +)? *(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "rows": 996
+        }
+      },
+      "assembly-report": {
+        "items": [
+          "asm1"
+        ],
+        "item_rows": [
+          997,
+          1001
+        ],
+        "format": "txt"
+      },
+      "hex4000": {
+        "items": [
+          "hex4000"
+        ],
+        "format": "txt"
+      },
+      "convert": {
+        "items": [
+          "convert"
+        ],
+        "format": "bas"
+      },
+      "hex4800": {
+        "items": [
+          "hex4800"
+        ],
+        "format": "txt"
+      },
+      "demo-a": {
+        "items": [
+          "demo-a"
+        ],
+        "format": "bas"
+      }
+    },
+    "0030": {
+      "example": {
+        "items": [
+          "example"
+        ],
+        "format": "pas"
+      },
+      "l1a": {
+        "items": [
+          "l1a"
+        ],
+        "format": "PAS",
+        "basename": "SMTGRP",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d+):(?: |$)",
+          "first": 1,
+          "rows": 258
+        }
+      },
+      "l2a": {
+        "items": [
+          "l2a"
+        ],
+        "format": "PAS",
+        "basename": "CIRCLE",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d+):(?: |$)",
+          "first": 1,
+          "rows": 61
+        }
+      }
+    },
+    "0031": {
+      "listing1-a": {
+        "items": [
+          "listing1-a"
+        ],
+        "format": "bas"
+      },
+      "main": {
+        "items": [
+          "main"
+        ],
+        "format": "bas"
+      },
+      "modules": {
+        "items": [
+          "modules"
+        ],
+        "format": "bas"
+      },
+      "combined": {
+        "items": [
+          "combined"
+        ],
+        "format": "bas"
+      }
+    },
+    "0032": {
+      "test": {
+        "items": [
+          "test"
+        ],
+        "format": "pas"
+      },
+      "io1": {
+        "items": [
+          "io1"
+        ],
+        "format": "TSS",
+        "basename": "TURBOIO",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "rows": 195
+        }
+      },
+      "gr1": {
+        "items": [
+          "gr1"
+        ],
+        "format": "TSS",
+        "basename": "GRAPHIC",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "rows": 531
+        }
+      },
+      "pa1": {
+        "items": [
+          "pa1"
+        ],
+        "format": "PAS",
+        "basename": "PATTEDIT",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "rows": 501
+        }
+      },
+      "mf1": {
+        "items": [
+          "mf1"
+        ],
+        "format": "PAS",
+        "basename": "MAKEFONT",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "rows": 202
+        }
+      },
+      "gd1": {
+        "items": [
+          "gd1"
+        ],
+        "format": "PAS",
+        "basename": "GRAFDEMO",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "rows": 217
+        }
+      }
+    },
+    "0035": {
+      "MIGHTY": {
+        "items": [
+          "header"
+        ],
+        "format": "h"
+      },
+      "HTRANS-table": {
+        "items": [
+          "tblfile",
+          "tblfileb",
+          "tblfilec"
+        ],
+        "format": "tbl",
+        "basename": "HTRANS"
+      },
+      "HTRANS": {
+        "items": [
+          "c1",
+          "c2",
+          "c3",
+          "c4",
+          "c5"
+        ],
+        "format": "c"
+      },
+      "session": {
+        "block": "session",
+        "excerpt": "C>htrans\n\n**************************\n  Hangul Code Translator\n**************************\n\n < Available Code Types >\n\n    1. TG-88(QNIX)\n    2. MIGHTY-16\n    3. SPC-3000\n\n* Source *\nCode Type : 1\nFile Name : sample.doc\n\n* Target *\nCode Type : 2\nFile Name : sample.mty\n\nTranslate Graphic? <y>\n\nWorking...Complete.\n\nTranslate Another File? <n>",
+        "format": "txt"
+      }
+    },
+    "0036": {
+      "edit1": {
+        "items": [
+          "edit1"
+        ],
+        "format": "txt"
+      },
+      "edit2": {
+        "items": [
+          "edit2"
+        ],
+        "format": "txt"
+      },
+      "edit3": {
+        "items": [
+          "edit3"
+        ],
+        "format": "txt"
+      },
+      "c1": {
+        "items": [
+          "c1"
+        ],
+        "format": "PRO",
+        "basename": "CONVERT",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "rows": 600
+        }
+      },
+      "pd1": {
+        "items": [
+          "pd1"
+        ],
+        "format": "INC",
+        "basename": "PULLDOWN",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "rows": 242
+        }
+      },
+      "mk1": {
+        "items": [
+          "mk1"
+        ],
+        "format": "PRO",
+        "basename": "CODEMAKE",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "rows": 103
+        }
+      },
+      "basic": {
+        "items": [
+          "basic"
+        ],
+        "format": "BAS",
+        "basename": "CODEMAKE"
+      },
+      "CONVERT-erratum": {
+        "format": "PRO",
+        "corrected_from": "CONVERT.PRO",
+        "correction": {
+          "volume": "1987-12",
+          "article": "0017",
+          "item": "replacement"
+        },
+        "replace_rows": [
+          "      retract(db(_,_)),!,"
+        ]
+      }
+    }
+  },
+  "mixed_prose_regions": {
+    "0002": [
+      "fields",
+      "fieldsb"
+    ],
+    "0004": [
+      "reloc"
+    ],
+    "0035": [
+      "session"
+    ]
+  },
+  "prose_example_items": {
+    "0002": [
+      "fields"
+    ],
+    "0004": [
+      "reloc"
+    ],
+    "0035": [
+      "session"
+    ]
+  }
+}

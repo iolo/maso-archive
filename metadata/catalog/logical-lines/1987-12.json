@@ -1,0 +1,97 @@
+{
+  "volume": "1987-12",
+  "source": "scans",
+  "layout": "reading-items",
+  "articles": {
+    "0006": {
+      "example1": {
+        "items": [
+          "example1"
+        ],
+        "format": "pas"
+      },
+      "example2": {
+        "items": [
+          "example2"
+        ],
+        "format": "pas"
+      },
+      "routine": {
+        "items": [
+          "routine"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "[0-9A-F]{4} ",
+          "rows": 7
+        }
+      },
+      "compact": {
+        "items": [
+          "compact"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "[0-9A-F]{4} ",
+          "rows": 6
+        }
+      },
+      "old": {
+        "items": [
+          "old"
+        ],
+        "format": "txt"
+      },
+      "new": {
+        "items": [
+          "new"
+        ],
+        "format": "txt"
+      }
+    },
+    "0017": {
+      "replacement": {
+        "items": [
+          "replacement"
+        ],
+        "format": "pro"
+      }
+    },
+    "0022": {
+      "BANNER": {
+        "format": "PAS",
+        "items": [
+          "p199-01",
+          "p199-02"
+        ],
+        "omit_rows": [
+          "리스트1 : BANNER.PAS"
+        ],
+        "scan_assembly_columns": {
+          "prefix": " *(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "rows": 150
+        },
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": " 66       set_count:=0;  temp_str:='';\n\n 67       for k:=0 to 13 do if matrix[k,i] then set_count:=set_count+1;",
+            "replacement": " 66       set_count:=0;  temp_str:='';\n 67       for k:=0 to 13 do if matrix[k,i] then set_count:=set_count+1;",
+            "reason": "The unnumbered space between panels separates consecutive editor rows 66 and 67. Keep the two source statements on separate lines."
+          }
+        ]
+      }
+    },
+    "0025": {
+      "p201-06": {
+        "items": [
+          "p201-06"
+        ],
+        "format": "txt",
+        "omit_rows": [
+          "리스트 1 : 스크린8 하드카피 프로그램"
+        ]
+      }
+    }
+  }
+}
