@@ -114,7 +114,7 @@ def apply_joins(text, spec, group):
 
 
 def project_numbered_panels(spec, corrections):
-    panels = {p['region_id']: p for p in corrections['source_listing_panels']}
+    panels = {p['region_id']: p for p in corrections[spec.get('panel_index', 'source_listing_panels')]}
     output = []
     for panel in spec['panels']:
         source = panels[panel['region']]
@@ -124,6 +124,7 @@ def project_numbered_panels(spec, corrections):
         if numbers is None:
             numbers = range(source['first_printed_number'], source['last_printed_number'] + 1,
                             source['printed_number_step'])
+        output.extend(panel.get('heading', []))
         for number, entry in zip(numbers, panel['lines'], strict=True):
             if isinstance(entry, str):
                 line = entry
@@ -133,9 +134,11 @@ def project_numbered_panels(spec, corrections):
                     if separator not in ('', ' ', '\n'):
                         raise ValueError(f'Invalid separator on line {number}')
                     line += separator + fragment
-            if not line.startswith(f'{number} '):
+            label, _, _ = line.partition(' ')
+            if not label.isascii() or not label.isdigit() or int(label) != number:
                 raise ValueError(f'Expected line {number} in {panel["region"]}')
             output.append(line)
+        output.extend(panel.get('trailer', []))
     return '\n'.join(output) + '\n', len(output)
 
 

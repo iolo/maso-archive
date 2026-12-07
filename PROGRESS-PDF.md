@@ -2,6 +2,8 @@
 
 ## October 1984 logical listings · 2026-12-07
 
+The five assembler panels of 텍스트 에디터 (0028, pp. 203–205) now export as one report. All 173 numbered source records (0000–0172), including comments and empty statements, remain distinct. The object bytes and three reserved bytes advance from $FB00 to $FBFC, matching the printed 252-byte extent. The 21 symbol-table entries are preserved. The zero-error report belongs to the printed assembly. Independent execution remains unverified. All 45 October exports passed browser clipboard and download-content checks.
+
 The SPC-1000 text editor (0028, printed p. 203) now exports its BASIC integration statement as line 0. The printed POKE address reads &HB13, and the CLEAR address &HFB00 agrees with the entry point in the article. Both commands occupy one printed row. All 44 October exports passed the browser clipboard and download checks. The five assembler-output panels on pp. 203–205 still require transcription.
 
 The text-animation examples in 기초 테크닉 코너 (0015, printed pp. 92–95) add ten programs and 107 numbered lines. Apple listing 2 wraps inside LEFT$ on line 60. The corresponding SPC listing prints the complete expression on line 70, confirming the join before the comma. The car drawings retain their printed spacing and the recipe flags the uncertain character identities in the DATA strings. All 43 October exports passed the browser clipboard and download checks. Execution remains unverified.
