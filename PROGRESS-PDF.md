@@ -4872,3 +4872,9 @@ now has 40 copyable BASIC examples. The article prints program rows among
 command definitions, commentary, and output. The logical-line catalog cites
 the original passages and records which annotations end each code row.
 The archived article retains the full text for comparison.
+
+In the May 1984 volume, article 0033 now offers 16 separate BASIC fragments
+from elementary question 33, high-school questions 3 and 31, and adult
+question 29. Each file contains one answer choice. Printed operators,
+ellipsis placeholders, variable case, and row order are preserved,
+including in choices the question asks the reader to identify as incorrect.

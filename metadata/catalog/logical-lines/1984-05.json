@@ -3528,7 +3528,151 @@
       "middle-q39-program": {},
       "middle-q40-program": {},
       "middle-q6-program": {},
-      "middle-q9-program": {}
+      "middle-q9-program": {},
+      "elementary-q33-choice-1": {
+        "blocks": [
+          "opening-elementary-q33-prompt-alternatives"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 IF A>B THEN A=A-1\n    30 ...",
+        "format": "bas",
+        "joins": []
+      },
+      "elementary-q33-choice-2": {
+        "blocks": [
+          "opening-elementary-q33-prompt-alternatives"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 IF A=<B THEN 30\n    20 A=A-1\n    30 ...",
+        "format": "bas",
+        "joins": []
+      },
+      "elementary-q33-choice-3": {
+        "blocks": [
+          "opening-elementary-q33-prompt-alternatives"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 IF A<B THEN 30\n    20 A=A-1\n    30 ...",
+        "format": "bas",
+        "joins": []
+      },
+      "elementary-q33-choice-4": {
+        "blocks": [
+          "opening-elementary-q33-prompt-alternatives"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 IF B=>A THEN 30\n    20 A=A-1\n    30 ...",
+        "format": "bas",
+        "joins": []
+      },
+      "high-q3-choice-1": {
+        "blocks": [
+          "middle-high-q1-q3-alternatives"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 FOR I=1 TO 100*100\n    20 X=X+1\n    30 NEXT I",
+        "format": "bas",
+        "joins": []
+      },
+      "high-q3-choice-2": {
+        "blocks": [
+          "middle-high-q1-q3-alternatives"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 FOR I=1 TO 10000\n    20 X=X+1\n    30 NEXT I",
+        "format": "bas",
+        "joins": []
+      },
+      "high-q3-choice-3": {
+        "blocks": [
+          "middle-high-q1-q3-alternatives"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 I1=1\n    20 I2=10000\n    30 FOR I=I1 TO I2\n    40 X=X+I1\n    50 NEXT I",
+        "format": "bas",
+        "joins": []
+      },
+      "high-q3-choice-4": {
+        "blocks": [
+          "middle-high-q1-q3-alternatives"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 I1=1\n    20 I2=10000\n    30 FOR I=I1 TO I2\n    40 X=X+1\n    50 NEXT I",
+        "format": "bas",
+        "joins": []
+      },
+      "high-q31-choice-1": {
+        "blocks": [
+          "later-high-q31-alternatives1-2"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 DIM A(10)\n    20 FOR I=1 TO 10\n    30 READ A(I)\n    40 NEXT I",
+        "format": "bas",
+        "joins": []
+      },
+      "high-q31-choice-2": {
+        "blocks": [
+          "later-high-q31-alternatives1-2"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 DIM A(10,10)\n    20 FOR I=1 TO 10\n    30 FOR J=1 TO 10\n    40 READ A(I,J)\n    50 NEXT J\n    60 NEXT I",
+        "format": "bas",
+        "joins": []
+      },
+      "high-q31-choice-3": {
+        "blocks": [
+          "later-high-q31-alternatives3-4"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 DIM A(10)\n    20 FOR I=0 TO 10\n    30 READ A(I)\n    40 NEXT I",
+        "format": "bas",
+        "joins": []
+      },
+      "high-q31-choice-4": {
+        "blocks": [
+          "later-high-q31-alternatives3-4"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 DIM A(10,10)\n    20 FOR I=0 TO 10\n    30 FOR J=0 TO 10\n    40 READ A(I,J)\n    50 NEXT J\n    60 NEXT I",
+        "format": "bas",
+        "joins": []
+      },
+      "adult-q29-choice-1": {
+        "blocks": [
+          "later-adult-q29-program-alternatives"
+        ],
+        "block_kind": "prose",
+        "excerpt": "100 FOR i=1 TO 3\n    200 FOR j=1 TO 3\n    300 PRINT S(i,j);\n    400 NEXT J\n    500 PRINT\n    600 NEXT i",
+        "format": "bas",
+        "joins": []
+      },
+      "adult-q29-choice-2": {
+        "blocks": [
+          "later-adult-q29-program-alternatives"
+        ],
+        "block_kind": "prose",
+        "excerpt": "100 FOR i=1 TO 3\n    200 FOR j=1 TO 3\n    300 PRINT S(j,i);\n    400 NEXT j\n    500 PRINT\n    600 NEXT i",
+        "format": "bas",
+        "joins": []
+      },
+      "adult-q29-choice-3": {
+        "blocks": [
+          "later-adult-q29-program-alternatives"
+        ],
+        "block_kind": "prose",
+        "excerpt": "100 FOR j=1 TO 3\n    200 FOR i=1 TO 3\n    300 PRINT S(j,i);\n    400 NEXT i\n    500 PRINT\n    600 NEXT j",
+        "format": "bas",
+        "joins": []
+      },
+      "adult-q29-choice-4": {
+        "blocks": [
+          "later-adult-q29-program-alternatives"
+        ],
+        "block_kind": "prose",
+        "excerpt": "100 FOR i=1 TO 3\n    200 FOR j=1 TO 3\n    300 PRINT S(j,i);\n    400 NEXT i\n    500 PRINT\n    600 NEXT j",
+        "format": "bas",
+        "joins": []
+      }
     },
     "0039": {
       "echo-music-patch": {
