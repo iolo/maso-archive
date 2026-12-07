@@ -131,7 +131,8 @@ def export(plan, output, reader=None):
         if (data or downloads) and [hashlib.sha256(data).hexdigest()] != [d['sha256'] for d in downloads]:
             raise ValueError(f'Code blocks differ from the reference download: {key}')
         blocks = {b['id']: b['text'] for b in article['blocks'] if b['kind'] == 'code'}
-        source_groups = {g['listing_id']: g for g in corrections.get('listing_groups', [])}
+        source_groups = {(g['listing_id'] if 'listing_id' in g else g['id']): g
+                         for g in corrections.get('listing_groups', [])}
         entries = []
         for group, joins in groups.items():
             spec = joins
