@@ -9087,3 +9087,11 @@ thirteen session transcripts. Matched each definition to the archived
 F and C input prompts and each test session to its compiler report,
 input and stack output. All 206 rebuilt volume entries matched the
 collection reader.
+
+February 1987 articles 0001, 0008, 0025, 0027, 0032 and 0038.
+Recorded the surviving row boundaries in seven examples, including the
+assembler report, the three prompted FACTORIAL inputs and the directory
+creation script. After reading the two DOS command columns in order,
+all eleven MD and CD commands occupy separate rows. Checked the monitor
+deposit, numbered BASIC and index commands after their existing joins.
+All 170 rebuilt downloads matched their collection reader entries.

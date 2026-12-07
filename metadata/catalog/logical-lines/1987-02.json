@@ -149,7 +149,14 @@
             42
           ]
         },
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Macros:\nName        Lines\nMESGOUT     3\n\nSegments and Groups:\nName        Size  Align  Combine  Class\nBIOS_DATA   0070  AT     0040\nCODE_SEG    0374  PARA   NONE\nINTERRUPT   0070  AT     0000\nSCREEN      0000  AT     B000\n\nSymbols:\nName          Type     Value  Attr\nALT           Number   0008\nCALC          N PROC   0284   CODE_SEG   Length = 0049\nCHECK         L NEAR   0291   CODE_SEG\nCLOCK         N PROC   0221   CODE_SEG   Length = 0063\nCOPY_RIGHT    L BYTE   0103   CODE_SEG\nCOUNT500      L WORD   01E7   CODE_SEG\nCTRL_N_FLAG   L WORD   01DD   CODE_SEG\nCURSOR        L WORD   01E9   CODE_SEG\nDISPLAY       L WORD   01ED   CODE_SEG   Length = 0005\nDONT_RECALC   L NEAR   0244   CODE_SEG\nENDCLOCK      L NEAR   027D   CODE_SEG\nFIRST         L NEAR   0100   CODE_SEG\nGET_TIME      L NEAR   0340   CODE_SEG\nINSTALL       L NEAR   02CD   CODE_SEG\nINT9LOC       Number   0024\nKB_FLAG       Number   0417\nLOAD_CLOCK    N PROC   02CD   CODE_SEG   Length = 00A7\nLSHIFT        Number   0002\nMESG_1        L BYTE   0135   CODE_SEG\nMESG_2        L BYTE   0162   CODE_SEG\nMESG_3        L BYTE   0182   CODE_SEG\nMESG_4        L BYTE   01B4   CODE_SEG\nNEWINT9       N PROC   01F7   CODE_SEG   Length = 002A\nOLDINT9       L DWORD  01DF   CODE_SEG\nOLD_TIME_INT  L WORD   01E3   CODE_SEG   Length = 0002\nRETURN        L NEAR   0217   CODE_SEG\nSCAN_HIGH     L NEAR   0270   CODE_SEG\nSCAN_LOW      L NEAR   0268   CODE_SEG\nTIMER_HIGH    L WORD   006E   BIOS_DATA\nTIMER_INT     L WORD   0070   INTERRUPT\nTIMER_LOW     L WORD   006C   BIOS_DATA\nVALID_TIME    L NEAR   029B   CODE_SEG\nVIDEO_PORT    L WORD   01EB   CODE_SEG\n\n315 Source Lines\n330 Total Lines\n59 Symbols\n\n48596 Bytes symbol space free\n\n0 Warning Errors\n0 Severe Errors",
+            "reason": "The macro, segment and symbol tables have distinct headings and one entry per row. The source counts, free symbol space and error counts form separate summary groups."
+          }
+        ]
       },
       "makeasm": {
         "items": [
@@ -693,6 +700,13 @@
         "forth_definition": true,
         "omit_rows": [
           ""
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "F : FACTORIAL DUP 1 =\nC -IF DUP 1- FACTORIAL *\nC THEN ;",
+            "reason": "The F prompt starts the definition. Two C prompts introduce the recursive branch and its closing THEN."
+          }
         ]
       }
     },
@@ -1159,6 +1173,11 @@
             "match": "*300:20 B1 00 20 F8 E6 86 4C E7 86 07 20\n4C E7 8E 2F 03 .. .. .. .. ..",
             "replacement": "*300:20 B1 00 20 F8 E6 86 4C E7 86 07 20 4C E7 8E 2F 03 .. .. .. .. ..",
             "reason": "The unprompted row supplies successive byte values and omission marks for the same 300 deposit. A separate monitor entry would require a new prompt and deposit delimiter."
+          },
+          {
+            "decision": "Keep",
+            "match": "]CALL-151\n*300:20 B1 00 20 F8 E6 86 4C E7 86 07 20 4C E7 8E 2F 03 .. .. .. .. ..\n*<CTRL-C>\n]BSAVE GET UTILITY,A$300,L$70 <RETURN>",
+            "reason": "CALL-151 enters the monitor, the 300 deposit is one entry, Control-C returns to BASIC, and BSAVE is a separate command."
           }
         ]
       },
@@ -1231,7 +1250,14 @@
           3,
           4
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 LET PAR=900\n20 DEF FN SYS(F)=34560+F*3",
+            "reason": "Line 10 assigns PAR and line 20 defines SYS. Both have their own BASIC labels."
+          }
+        ]
       }
     },
     "0026": {
@@ -1323,6 +1349,11 @@
             "match": "70 TIME= 0:VPOKE &H1B00,50:VPOKE\n0:VPOKE &H1B03,15          &H1B02,",
             "replacement": "70 TIME= 0:VPOKE &H1B00,50:VPOKE &H1B02,0:VPOKE &H1B03,15",
             "reason": "Page 157 places the address and comma at the far right of the continuation row. They supply the missing address after the second VPOKE, and the left fragment begins with its value 0 before the third VPOKE. Line 80 resumes the numbered sequence."
+          },
+          {
+            "decision": "Keep",
+            "match": "10 SCREEN 2,2:CLS:B$=\"\"\n20 FOR I= 0 TO 31\n30 READ A$\n40 B$=B$+CHR$(VAL(\"&H\"+A$))\n50 NEXT I\n60 SPRITE$(0)=B$\n70 TIME= 0:VPOKE &H1B00,50:VPOKE &H1B02,0:VPOKE &H1B03,15\n80 FOR I= 0 TO 255\n90 VPOKE&H1B01,I\n100 NEXT I\n110 B#=TIME\n120 SCREEN 0:PRINT B#/60\n130 END\n140 DATA FF,FF,FF,FF,FF,FF,FF,FF\n150 DATA FF,FF,FF,FF,FF,FF,FF,FF\n160 DATA FF,FF,FF,FF,FF,FF,FF,FF\n170 DATA FF,FF,FF,FF,FF,FF,FF,FF",
+            "reason": "The labels increase by ten from 10 through 170. The restored VPOKE operands all belong to line 70 between the sprite assignment and the FOR loop."
           }
         ]
       }
@@ -1554,6 +1585,11 @@
             "match": ".INDEX ON 〈필드를 토대로 한 식〉\n TO 〈화일명〉",
             "replacement": ".INDEX ON 〈필드를 토대로 한 식〉 TO 〈화일명〉",
             "reason": "TO introduces the destination filename of the same INDEX ON command. The continuation has no dot prompt, while the following SET INDEX command has its own prompt and heading."
+          },
+          {
+            "decision": "Keep",
+            "match": "작성\n.INDEX ON 〈필드를 토대로 한 식〉 TO 〈화일명〉\n설정과 교체\n.SET INDEX TO 〈화일명〉",
+            "reason": "Each of the two headings precedes its own dot-prompt command. The destination filename completes the INDEX ON row."
           }
         ]
       },
@@ -2246,6 +2282,11 @@
             "decision": "Join",
             "replacement": "md mkt\nmd eng\ncd mkt\nmd wp\nmd budget\nmd customer\nmd sales\nmd \\eng\\wp\ncd \\eng\nmd budget\nmd schedule",
             "reason": "Read down each printed command column. The first column enters mkt before creating its children. The second finishes those children and switches to eng."
+          },
+          {
+            "decision": "Keep",
+            "match": "md mkt\nmd eng\ncd mkt\nmd wp\nmd budget\nmd customer\nmd sales\nmd \\eng\\wp\ncd \\eng\nmd budget\nmd schedule",
+            "reason": "Each MD creates one directory and each CD changes the working directory for later commands. Preserve each command row after reading the two columns in order."
           }
         ]
       }
