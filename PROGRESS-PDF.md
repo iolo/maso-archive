@@ -7658,3 +7658,9 @@ page 279 assembly and page 381 USECOM listing. The aligned Windows
 arguments and the two assembly instructions retain their boundaries.
 All 129 reader exports matched the prior build with only the comment
 join applied.
+
+September 1991 article 0010, Hangul composition and keyboard input.
+Reviewed ehan.c, ehan2.c, combine.c and key.c. Recorded Keep for 766
+boundaries. Parallel keyboard tables repeat the same column groupings,
+and the keypad comments label the values directly beneath them. All
+129 September reader exports matched the previous build byte for byte.
