@@ -532,6 +532,11 @@ def reader_inventory(data, projection):
                         printed = apply_boundaries(printed, recipe.get('boundaries', []))
                 extracted = source_with_preamble(printed, layout, filename)
                 edges = len(extracted.splitlines()) - 1
+                if range_field == 'keep_after_numbered_source_rows' and layout.get('keep_blank_rows'):
+                    numbered_layout = {**layout, 'skip_blank_rows': True, 'keep_blank_rows': False}
+                    numbered = scan_assembly_source(printed, numbered_layout)
+                    edges = len(numbered.splitlines()) - 1
+                    record['unnumbered_blank_rows'] = len(extracted.splitlines()) - len(numbered.splitlines())
                 replay = split_source_rows(extracted, recipe, filename)
                 spans = layout[range_field]
                 if replay != listing['text'] or spans != ([[1, edges]] if edges else []):

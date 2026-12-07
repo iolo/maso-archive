@@ -7998,3 +7998,12 @@ June article 0039 supplies a direct comparison: the insertion example
 adds BEQ LOOP as a seventeenth source row, and deleting that row
 restores the sixteen-row layout. The reader audit replayed the source
 items and passed all 7,756 paper export comparisons.
+
+January and February 1987 numbered listings. Replayed 110 Keep
+boundaries across three January exports and 3,097 across eight
+February exports. The full text comparison includes unnumbered blank
+rows. A separate ordinal check counts only boundaries between source
+entries. In February article 0025, apple-sprite-processor has 1,541
+numbered entries and retains 20 unnumbered blanks. The 66 extra rows
+carrying object bytes remain in the source evidence. All 7,756 paper
+exports passed the reader comparison.
