@@ -8119,3 +8119,11 @@ algorithm panel shows matching hanging indents for two assignments
 inside PACK-SELECTED-STRING. Both opening rows end short of the right
 edge. Keep those continuations in the formatted pseudocode. Rebuilt
 the April exports and verified all 7,756 paper exports against the reader.
+
+January, March, June, October and November 1987. Verified the 2,616
+retained boundaries of brush.pas and replayed five erratum exports
+against the original listings and published correction items. For
+calculator-erratum.asm the replacement changes eight original rows
+to fourteen, yielding 1,066 retained boundaries. In October lst5.bas,
+25 breaks precede numbered statements and three continuation breaks
+remain Uncertain. All 7,756 reader comparisons passed.

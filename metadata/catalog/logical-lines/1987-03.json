@@ -4141,7 +4141,7 @@
             ]
           }
         ],
-        "boundary_review": "Keep the separate rows for the relocated begin and start label. The corrected loop places write directly after do, the label precedes files_screen, and begin follows the local variable declaration. Other boundaries follow the reviewed MTSE.pas listing."
+        "boundary_review": "Keep all 376 internal breaks. Keep the separate rows for the relocated begin and start label. The corrected loop places write directly after do, the label precedes files_screen, and begin follows the local variable declaration. Other boundaries follow the reviewed MTSE.pas listing."
       }
     }
   },

@@ -108,7 +108,7 @@
             "reason": "The following writeln starts a separate help-screen row. The preceding line ending is incomplete in the restored text."
           }
         ],
-        "boundary_review": "Keep all 2,616 breaks between numbered Pascal rows, including numbered blank rows. The 48 reviewed panels retain the printed row numbers and place arrowed continuations on their indicated rows. Cropped line endings retain their transcription uncertainties.",
+        "boundary_review": "Keep all 2616 internal breaks. Keep all 2,616 breaks between numbered Pascal rows, including numbered blank rows. The 48 reviewed panels retain the printed row numbers and place arrowed continuations on their indicated rows. Cropped line endings retain their transcription uncertainties.",
         "boundary_evidence": "metadata/catalog/scan-restoration/1987-01/0002-listing-transcription.json"
       }
     },
