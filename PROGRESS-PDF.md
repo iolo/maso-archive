@@ -7929,3 +7929,10 @@ excerpt confirms the field boundary where the header repeats ordinal
 004. The two numbered initializer rows each supply thirteen entries.
 Verified the March 1995 reader export against the preceding build byte
 for byte, including the existing join inside the usage message.
+
+March 1995 article 0016, stack and variable excerpts and the numbered
+assembly listing. Recorded four Keep decisions. A comment spans two MOV
+instructions in the stack excerpt. The variable excerpt and the numbered
+listing both give the continuation of the CALL comment its own semicolon.
+A later comment continues beside an omission dot in the variable excerpt.
+The full March reader export matched the preceding build byte for byte.

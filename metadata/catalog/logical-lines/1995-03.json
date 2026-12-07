@@ -53,7 +53,14 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 199
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "020:         CALL MAIN ; 스택에 리턴 번지를 넣는다\n021:                   ; 즉 'DATA'의 번지가 스택에",
+            "reason": "The second numbered row has its own comment delimiter and aligns with the CALL comment, as in the variable excerpt."
+          }
+        ]
       },
       "com-entry-code": {
         "blocks": [
@@ -74,14 +81,33 @@
           "stack-code"
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "BEGIN: MOV AX,CS ; 스택 조정 (COM형의 경우는\n       MOV SS,AX ; 필요 없는 코드)\n       MOV SP,0FFFEh",
+            "reason": "The comment continues beside the next MOV instruction. Each of the three instructions occupies its own row."
+          }
+        ]
       },
       "variable-code": {
         "blocks": [
           "variable-code"
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "    CALL MAIN ; 스택에 리턴 번지를 넣는다\n              ; 즉 'DATA'의 번지가 스택에\nDATA:         ; 데이터 부분\nVAR1 db ?",
+            "reason": "The standalone semicolon continues the CALL comment. The DATA label and VAR1 declaration follow on separate rows."
+          },
+          {
+            "decision": "Keep",
+            "match": "MAIN: POP BX ; 스택에서 'DATA'의 주소를 꺼내\n    .        ; BX 레지스터에 둔다",
+            "reason": "The indented omission dot carries the continuation of the POP comment. The repeated dot rows establish the excerpt layout."
+          }
+        ]
       }
     },
     "0017": {
