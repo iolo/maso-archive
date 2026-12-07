@@ -4727,6 +4727,38 @@
             "match": "660 PRINT D$;\"RUN CATALOG BOOKSH\n    ELF\"",
             "replacement": "660 PRINT D$;\"RUN CATALOG BOOKSHELF\""
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "60 PRINT TAB( 8);: INVERSE : PRINT \"LIBRARY CATALOG PROGRAM\": NORMAL\n\n90 FOR I = 1 TO 3000: NEXT",
+            "replacement": "60 PRINT TAB( 8);: INVERSE : PRINT \"LIBRARY CATALOG PROGRAM\": NORMAL\n90 FOR I = 1 TO 3000: NEXT",
+            "reason": "Adjacent indexed BASIC statements flank an empty layout row."
+          },
+          {
+            "decision": "Join",
+            "match": "140 PRINT : PRINT \"SUBJECT, OR A COMBINATION OF THESE KEYS.\"\n\n150 PRINT",
+            "replacement": "140 PRINT : PRINT \"SUBJECT, OR A COMBINATION OF THESE KEYS.\"\n150 PRINT",
+            "reason": "Adjacent indexed BASIC statements flank an empty layout row."
+          },
+          {
+            "decision": "Join",
+            "match": "230 IF ASC ( MID$ (DN$,I,1)) < 48 OR ASC ( MID$ (DN$,I,1)) > 57 THEN PRINT : GOTO 190\n\n240 NEXT I",
+            "replacement": "230 IF ASC ( MID$ (DN$,I,1)) < 48 OR ASC ( MID$ (DN$,I,1)) > 57 THEN PRINT : GOTO 190\n240 NEXT I",
+            "reason": "Adjacent indexed BASIC statements flank an empty layout row."
+          },
+          {
+            "decision": "Join",
+            "match": "280 PRINT \"DO YOU WANT TO :\": PRINT\n\n290 PRINT SPC( 2);\"(1) ENTER BOOKS IN CATALOG\"",
+            "replacement": "280 PRINT \"DO YOU WANT TO :\": PRINT\n290 PRINT SPC( 2);\"(1) ENTER BOOKS IN CATALOG\"",
+            "reason": "Adjacent indexed BASIC statements flank an empty layout row."
+          },
+          {
+            "decision": "Join",
+            "match": "570 PRINT D$;\"RUN CATALOG ENTER\"\n\n580 PRINT",
+            "replacement": "570 PRINT D$;\"RUN CATALOG ENTER\"\n580 PRINT",
+            "reason": "Adjacent indexed BASIC statements flank an empty layout row."
+          }
         ]
       },
       "catalog-list": {
@@ -4823,6 +4855,14 @@
           {
             "match": "380 PRINT D$;\"WRITE LIBREC-120,R\n    0\"",
             "replacement": "380 PRINT D$;\"WRITE LIBREC-120,R0\""
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "320 PRINT \"PRESS ANY KEY WHEN YOU ARE READY. \";: GET T$: PRINT\n\n330 HIMEM: 38400",
+            "replacement": "320 PRINT \"PRESS ANY KEY WHEN YOU ARE READY. \";: GET T$: PRINT\n330 HIMEM: 38400",
+            "reason": "Adjacent indexed BASIC statements flank an empty layout row."
           }
         ]
       },
@@ -6368,6 +6408,56 @@
             "match": "2430 INVERSE : PRINT \" BOOK HEIGHT : \";: NORMAL : PRINT \" \";\n     SZ$: PRINT",
             "replacement": "2430 INVERSE : PRINT \" BOOK HEIGHT : \";: NORMAL : PRINT \" \";SZ$: PRINT"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "600 PRINT \" EXAMPLE : \";: NORMAL\n\n610 PRINT \" SHAKESPEARE\"",
+            "replacement": "600 PRINT \" EXAMPLE : \";: NORMAL\n610 PRINT \" SHAKESPEARE\"",
+            "reason": "Adjacent indexed BASIC statements flank an empty layout row."
+          },
+          {
+            "decision": "Join",
+            "match": "1150 HOME : PRINT \"CATEGORY : \";SC$(DV,( VAL (C$) * 10) + 1)\n\n1160 PRINT",
+            "replacement": "1150 HOME : PRINT \"CATEGORY : \";SC$(DV,( VAL (C$) * 10) + 1)\n1160 PRINT",
+            "reason": "Adjacent indexed BASIC statements flank an empty layout row."
+          },
+          {
+            "decision": "Join",
+            "match": "1540 PRINT \"TITLE  : \";TL$: PRINT\n\n1550 PRINT \"AUTHOR : \";AU$: PRINT",
+            "replacement": "1540 PRINT \"TITLE  : \";TL$: PRINT\n1550 PRINT \"AUTHOR : \";AU$: PRINT",
+            "reason": "Adjacent indexed BASIC statements flank an empty layout row."
+          },
+          {
+            "decision": "Join",
+            "match": "1550 PRINT \"AUTHOR : \";AU$: PRINT\n\n1560 PRINT \"NUMBER OF AUTHORS :\";NA: PRINT",
+            "replacement": "1550 PRINT \"AUTHOR : \";AU$: PRINT\n1560 PRINT \"NUMBER OF AUTHORS :\";NA: PRINT",
+            "reason": "Adjacent indexed BASIC statements flank an empty layout row."
+          },
+          {
+            "decision": "Join",
+            "match": "2110 PRINT \"ERROR FOUND CODE \";ER: PRINT \"ON LINE \"; PEEK (218) + PEEK (219) * 256: END\n\n2120 PRINT D$;\"OPEN LIBREC-120,L120\"",
+            "replacement": "2110 PRINT \"ERROR FOUND CODE \";ER: PRINT \"ON LINE \"; PEEK (218) + PEEK (219) * 256: END\n2120 PRINT D$;\"OPEN LIBREC-120,L120\"",
+            "reason": "Adjacent indexed BASIC statements flank an empty layout row."
+          },
+          {
+            "decision": "Join",
+            "match": "2250 PRINT : PRINT \"THIS DISK CONTAINS \";RN;\" BOOK RECORDS.\": FOR LV = 1 TO 1000: NEXT : PRINT\n\n2260 MT = 0",
+            "replacement": "2250 PRINT : PRINT \"THIS DISK CONTAINS \";RN;\" BOOK RECORDS.\": FOR LV = 1 TO 1000: NEXT : PRINT\n2260 MT = 0",
+            "reason": "Adjacent indexed BASIC statements flank an empty layout row."
+          },
+          {
+            "decision": "Join",
+            "match": "2410 INVERSE : PRINT \" TITLE  :\";: NORMAL : PRINT \" \";TL$: PRINT\n\n2420 INVERSE : PRINT \" AUTHOR :\";: NORMAL : PRINT \" \";AU$: PRINT",
+            "replacement": "2410 INVERSE : PRINT \" TITLE  :\";: NORMAL : PRINT \" \";TL$: PRINT\n2420 INVERSE : PRINT \" AUTHOR :\";: NORMAL : PRINT \" \";AU$: PRINT",
+            "reason": "Adjacent indexed BASIC statements flank an empty layout row."
+          },
+          {
+            "decision": "Join",
+            "match": "2420 INVERSE : PRINT \" AUTHOR :\";: NORMAL : PRINT \" \";AU$: PRINT\n\n2430 INVERSE : PRINT \" BOOK HEIGHT : \";: NORMAL : PRINT \" \";SZ$: PRINT",
+            "replacement": "2420 INVERSE : PRINT \" AUTHOR :\";: NORMAL : PRINT \" \";AU$: PRINT\n2430 INVERSE : PRINT \" BOOK HEIGHT : \";: NORMAL : PRINT \" \";SZ$: PRINT",
+            "reason": "Adjacent indexed BASIC statements flank an empty layout row."
+          }
         ]
       },
       "catalog-search": {
@@ -7632,6 +7722,62 @@
           {
             "match": "3800 PRINT D$;\"WRITE LIBREC-120,\n     R0\"",
             "replacement": "3800 PRINT D$;\"WRITE LIBREC-120,R0\""
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "610 IF LEFT$ (TL$,LT) = TT$ THEN HI = 1: NORMAL :TE = 1: GOSUB 2330: IF MOD < > 1 THEN PRINT \"CONTINUE SEARCH (Y/N) ?\";: INPUT \" \";X$: IF X$ = \"N\" THEN 270\n\n620 IF TE = 0 THEN 710",
+            "replacement": "610 IF LEFT$ (TL$,LT) = TT$ THEN HI = 1: NORMAL :TE = 1: GOSUB 2330: IF MOD < > 1 THEN PRINT \"CONTINUE SEARCH (Y/N) ?\";: INPUT \" \";X$: IF X$ = \"N\" THEN 270\n620 IF TE = 0 THEN 710",
+            "reason": "Adjacent indexed BASIC statements flank an empty layout row."
+          },
+          {
+            "decision": "Join",
+            "match": "980 PRINT : PRINT \"INSERT CATALOG DATA DISK #\";DD;\" IN DRIVE\n\n990 PRINT : PRINT \"PRESS ANY KEY WHEN YOU ARE READY.\": GET T$: PRINT",
+            "replacement": "980 PRINT : PRINT \"INSERT CATALOG DATA DISK #\";DD;\" IN DRIVE\n990 PRINT : PRINT \"PRESS ANY KEY WHEN YOU ARE READY.\": GET T$: PRINT",
+            "reason": "Adjacent indexed BASIC statements flank an empty layout row."
+          },
+          {
+            "decision": "Join",
+            "match": "1210 IF AU$ = NM$(NN - 1) THEN HI = 1: NORMAL : GOSUB 2330: IF MOD < > 1 THEN PRINT \"CONTINUE SEARCH(Y/N) ?\";: INPUT \" \";X$: IF X$ = \"N\" THEN 270\n\n1220 NEXT I",
+            "replacement": "1210 IF AU$ = NM$(NN - 1) THEN HI = 1: NORMAL : GOSUB 2330: IF MOD < > 1 THEN PRINT \"CONTINUE SEARCH(Y/N) ?\";: INPUT \" \";X$: IF X$ = \"N\" THEN 270\n1220 NEXT I",
+            "reason": "Adjacent indexed BASIC statements flank an empty layout row."
+          },
+          {
+            "decision": "Join",
+            "match": "1540 FOR I = 1 TO 4000: NEXT I: HOME\n\n1550 PRINT : PRINT \"THE SEARCH CAN BE PERFORMED ON THE\": PRINT \"DIVISION, CATEGORY, OR SUBCATEGORY\": PRINT \"LEVEL.\"",
+            "replacement": "1540 FOR I = 1 TO 4000: NEXT I: HOME\n1550 PRINT : PRINT \"THE SEARCH CAN BE PERFORMED ON THE\": PRINT \"DIVISION, CATEGORY, OR SUBCATEGORY\": PRINT \"LEVEL.\"",
+            "reason": "Adjacent indexed BASIC statements flank an empty layout row."
+          },
+          {
+            "decision": "Join",
+            "match": "2050 SF = 1: GOSUB 2530: GOTO 280\n\n2060 HOME : VTAB (5)",
+            "replacement": "2050 SF = 1: GOSUB 2530: GOTO 280\n2060 HOME : VTAB (5)",
+            "reason": "Adjacent indexed BASIC statements flank an empty layout row."
+          },
+          {
+            "decision": "Join",
+            "match": "2250 SP = 1: GOSUB 2530: GOTO 280\n\n2260 PRINT D$;\"CLOSE LIBREC-120\": REM END SEARCH-RETURN TO CATALOG MASTER.",
+            "replacement": "2250 SP = 1: GOSUB 2530: GOTO 280\n2260 PRINT D$;\"CLOSE LIBREC-120\": REM END SEARCH-RETURN TO CATALOG MASTER.",
+            "reason": "Adjacent indexed BASIC statements flank an empty layout row."
+          },
+          {
+            "decision": "Join",
+            "match": "2460 IF CN$ = \"400\" THEN PRINT \"SCIENCE FICTION\": GOTO 2490\n\n2470 IF CN$ = \"500\" THEN PRINT \"SHORT STORY/COLLECTION\": GOTO 2490",
+            "replacement": "2460 IF CN$ = \"400\" THEN PRINT \"SCIENCE FICTION\": GOTO 2490\n2470 IF CN$ = \"500\" THEN PRINT \"SHORT STORY/COLLECTION\": GOTO 2490",
+            "reason": "Adjacent indexed BASIC statements flank an empty layout row."
+          },
+          {
+            "decision": "Join",
+            "match": "2880 BS = 0:BN$ = LEFT$ (BL$,15)\n\n2890 PRINT : PRINT \"BOOK IS NOW CHECKED IN.\": PRINT : PRINT \"SHELVE AT LOCATION \";LC$: GOTO 3470",
+            "replacement": "2880 BS = 0:BN$ = LEFT$ (BL$,15)\n2890 PRINT : PRINT \"BOOK IS NOW CHECKED IN.\": PRINT : PRINT \"SHELVE AT LOCATION \";LC$: GOTO 3470",
+            "reason": "Adjacent indexed BASIC statements flank an empty layout row."
+          },
+          {
+            "decision": "Join",
+            "match": "3050 PRINT : PRINT \"CURRENT TYPE (F=FICT;N=NON-FICT) : \";TP$\n\n3060 PRINT : PRINT \"CHANGE ENTRY (Y/N) ?\";: INPUT \" \";M$",
+            "replacement": "3050 PRINT : PRINT \"CURRENT TYPE (F=FICT;N=NON-FICT) : \";TP$\n3060 PRINT : PRINT \"CHANGE ENTRY (Y/N) ?\";: INPUT \" \";M$",
+            "reason": "Adjacent indexed BASIC statements flank an empty layout row."
           }
         ]
       }
@@ -9368,6 +9514,14 @@
           {
             "match": "130 IF J>15 THEN J=2*INT(I/2)+1\n    ELSE J=2*INT(I/4)+1",
             "replacement": "130 IF J>15 THEN J=2*INT(I/2)+1 ELSE J=2*INT(I/4)+1"
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "120 IF I=0 GOTO 290          '조가 하나로\n\n130 IF J>15 THEN J=2*INT(I/2)+1 ELSE J=2*INT(I/4)+1",
+            "replacement": "120 IF I=0 GOTO 290          '조가 하나로\n130 IF J>15 THEN J=2*INT(I/2)+1 ELSE J=2*INT(I/4)+1",
+            "reason": "Adjacent indexed BASIC statements flank an empty layout row."
           }
         ]
       },

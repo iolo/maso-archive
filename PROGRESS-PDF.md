@@ -5394,3 +5394,10 @@ The indexed BASIC audit found exact ordered label matches in 380 PDF
 exports across 11 volumes, covering 10,894 internal boundaries. Another
 89 group-to-export comparisons differed. Their first differing rows are
 recorded in the generated inventory for follow-up.
+
+November 1983 articles 0021 and 0037. Remove 24 empty layout rows
+between pairs of statements adjacent in the archived BASIC indexes.
+The catalog retains each pair and its replacement, with one newline
+between the statements. CATALOG MASTER, ENTER, LIST and sorting
+program 3 now match their complete label series. CATALOG SEARCH still
+contains an unnumbered fragment after line 3200.
