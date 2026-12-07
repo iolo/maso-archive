@@ -183,7 +183,14 @@
         "items": [
           "quoted-examples"
         ],
-        "format": "lisp"
+        "format": "lisp",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "(cons 'A '(B C))\n(cons (car '(A B C))(cdr '(A B C)))",
+            "reason": "Each row contains a complete cons example. The second constructs the pair from car and cdr."
+          }
+        ]
       },
       "setq-form": {
         "items": [
@@ -195,13 +202,27 @@
         "items": [
           "setq-examples"
         ],
-        "format": "lisp"
+        "format": "lisp",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "(setq X 'ABC)\n(setq Y '(A B C))\n(setq Z (car '(A B C)))\n(setq A Z)",
+            "reason": "Each row assigns a different variable. The final assignment uses the value of Z from the preceding row."
+          }
+        ]
       },
       "member": {
         "items": [
           "member"
         ],
-        "format": "lisp"
+        "format": "lisp",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "(defun member(atm lis)\n  (cond ((null lis) nil)\n        ((eq atom(car lis)) t)\n        (t (member atom(cdr lis)))))",
+            "reason": "The function body starts on the second row. The indented equality and recursive cases each start a new cond clause."
+          }
+        ]
       },
       "cond-form": {
         "items": [

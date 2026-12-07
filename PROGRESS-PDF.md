@@ -6240,3 +6240,9 @@ with the two prompt joins and one uncertain sentence break, these
 decisions cover all 124 physical breaks. December 1987 article 0007
 already records all 42 breaks in CHOP and six in the FINDWORD excerpt.
 Regeneration reproduced all 31 November and December reader articles.
+
+January 1987 article 0011, Lisp examples. Seven Keep decisions cover
+three excerpts. The member function aligns the alternatives in its
+cond form. The two cons examples and four setq assignments each
+occupy a row. All 20 January reader article projections regenerated
+exactly.
