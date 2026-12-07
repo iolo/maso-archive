@@ -135,8 +135,15 @@
             353,
             354
           ],
-          "keep_blank_rows": true
-        }
+          "keep_blank_rows": true,
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              315
+            ]
+          ]
+        },
+        "boundary_review": "Keep between the 316 numbered source entries. Row 58 includes the reviewed comment fragment. The recorded listing-column exclusions cover object bytes and expanded instructions, and seven unnumbered blank rows remain in the export."
       },
       "report": {
         "items": [
@@ -1012,8 +1019,15 @@
           "prefix": "(?:[0-9A-F]{4}'?[ 0-9A-F']{0,14})?",
           "source_column": 20,
           "rows": 236,
-          "keep_blank_rows": true
-        }
+          "keep_blank_rows": true,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              263
+            ]
+          ]
+        },
+        "boundary_review": "Keep the extracted instruction, directive, comment and blank rows after joining the IOCB comment. Consecutive comment rows each start with a semicolon. The DB and DW configuration entries are separate directives, and PRGEND and END occupy separate rows."
       },
       "dump": {
         "items": [
@@ -1496,7 +1510,13 @@
           "first": 10,
           "variable_step": true,
           "rows": 47,
-          "keep_blank_rows": true
+          "keep_blank_rows": true,
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              46
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -1504,7 +1524,8 @@
             "match": "                 10;RAM_INTERPRETER TRANSFERENCE 0.1\n                 20;CRE/JCYMBT 87.01.08\n                 30;================================\n                 40;\n                 42;for MSX,MSX2\n                 44;\nFFFF             50 SLTSEL EQU 0FFFFH\nD000             60 ORG 0D000H\nD000 F3          70 DI\nD001 3AFFFF      80 LD A,(SLTSEL)\nD004 2F          90 CPL\nD005 FEA0       100 CP 0A0H\nD007 210000     110 LD HL,0000H\nD00A 110090     120 LD DE,9000H\nD00D 010040     130 LD BC,4000H\nD010 C5         140 PUSH BC\nD011 D5         150 PUSH DE\nD012 E5         160 PUSH HL\nD013 EDB0       170 LDIR\nD015 3EA2       180 LD A,0A2H\nD017 2804       190 JR Z,EX1\nD019 D3A8       200 OUT (0A8H),A\nD01B 1803       210 JR SK1\nD01D            220 EX1:\nD01D 32FFFF     230 LD (SLTSEL),A\nD020            240 SK1:\nD020            250 POP DE\nD021 E1         260 POP HL\nD022 C1         270 POP BC\nD023 EDB0       280 LDIR\nD025 210040     290 LD HL,4000H\nD028 110090     300 LD DE,9000H\nD02B 010040     310 LD BC,4000H\nD02E EDB0       320 LDIR\nD030 3EAA       330 LD A,0AAH\nD032 2804       340 JR Z,EX2\nD034 D3A8       350 OUT (0A8H),A\nD036 1803       360 JR SK2\nD038            370 EX2:\nD038 32FFFF     380 LD (SLTSEL),A\nD03B            390 SK2:\nD03B 210090     400 LD HL,9000H\nD03E 110040     410 LD DE,4000H\nD041 010040     420 LD BC,4000H\nD044 EDB0       430 LDIR\nD046 C9         440 RET\nD047            450 END",
             "reason": "The EX and SK branch targets are standalone labels. Each directive, instruction and header comment occupies its own row."
           }
-        ]
+        ],
+        "boundary_review": "Keep the boundaries between the 47 numbered entries, including the EX and SK labels. The existing Keep passage reproduces the entire panel."
       },
       "asm4": {
         "items": [

@@ -8007,3 +8007,11 @@ entries. In February article 0025, apple-sprite-processor has 1,541
 numbered entries and retains 20 unnumbered blanks. The 66 extra rows
 carrying object bytes remain in the source evidence. All 7,756 paper
 exports passed the reader comparison.
+
+February 1987 assembly listings NEWCLOCK, SMALL KEY 2 and RAM_INTERPRETER.
+Verified 315 boundaries between numbered NEWCLOCK entries, 263 between
+SMALL KEY 2 export rows and 46 between RAM_INTERPRETER entries. The
+existing joins complete the NEWCLOCK jump comment and the SMALL KEY 2
+IOCB comment. The reading of the NEWCLOCK comment opening remains
+uncertain. The reader audit replayed both joins and preserved the seven
+unnumbered blank rows in NEWCLOCK. All 7,756 export comparisons passed.
