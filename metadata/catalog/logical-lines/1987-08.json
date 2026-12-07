@@ -140,6 +140,11 @@
           4
         ],
         "format": "c"
+      },
+      "array-and-index": {
+        "block": "a22-2",
+        "excerpt": "int num[5]\nint i;",
+        "format": "c"
       }
     },
     "0003": {

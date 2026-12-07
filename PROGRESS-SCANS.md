@@ -103,3 +103,13 @@ July 1987's reordered block and damaged alternatives, and December 1987's torn
 rear cover require the issue-specific findings; do not
 silently infer repair or absence from those names. OCR restoration and reading-room
 integration remain separate work.
+
+June–September 1987 C tutorial excerpts. The June article 0008 gives two
+alternative include directives. July article 0002 shows four successive
+pointer assignments and a separate function skeleton with an automatic
+variable. August article 0002 introduces two variables for its memory
+diagram, establishing a break after int num[5] despite the missing
+semicolon. September article 0006 presents a three-statement pointer
+example and a six-row tree-node declaration. Keep all 17 internal
+boundaries across these six excerpts. Exact excerpts and source block
+references are in the dated logical-line catalogs.

@@ -257,6 +257,16 @@
           59
         ],
         "format": "c"
+      },
+      "pointer-address": {
+        "block": "b36l",
+        "excerpt": "int *pval, val;\nval = 3;\npval = &val;",
+        "format": "c"
+      },
+      "tree-node": {
+        "block": "b43ll",
+        "excerpt": "struct phone-list {\n    char name[MAXNAME];\n    int area-code;\n    int number;\n    struct phone-list *left, *right;\n}",
+        "format": "c"
       }
     },
     "0008": {

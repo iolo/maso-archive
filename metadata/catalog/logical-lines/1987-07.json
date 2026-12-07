@@ -57,6 +57,16 @@
           "prog3"
         ],
         "format": "c"
+      },
+      "pointer-assignments": {
+        "block": "pointer",
+        "excerpt": "x=10;\npx=&x;\npy=px;\n＊py=20;",
+        "format": "c"
+      },
+      "automatic-variable": {
+        "block": "pointer",
+        "excerpt": "add(a,b)\nint a,b;\n{\n    auto int sum;\n        ⋮\n}",
+        "format": "c"
       }
     },
     "0003": {

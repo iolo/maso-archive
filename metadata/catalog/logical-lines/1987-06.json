@@ -305,6 +305,11 @@
         "block": "for-intro",
         "excerpt": "for (첨자 변수 초기화 문;경계 조건문;첨자 변수 수정문)\n    순환몸체",
         "format": "txt"
+      },
+      "include-forms": {
+        "block": "include-body",
+        "excerpt": "#include〈화일이름〉\n#include“화일이름”",
+        "format": "c"
       }
     },
     "0009": {
