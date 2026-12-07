@@ -1,6 +1,382 @@
 {
   "volume": "1985-03",
   "articles": {
+    "0001": {
+      "addition-basic": {
+        "blocks": [
+          "addition-basic"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "addition-mat": {
+        "blocks": [
+          "addition-mat"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "example-01": {
+        "block": "ex12-code",
+        "rows": [
+          1,
+          3
+        ],
+        "format": "bas",
+        "joins": [],
+        "printed_example_marker": "\t①"
+      },
+      "example-02": {
+        "block": "ex12-code",
+        "rows": [
+          6,
+          9
+        ],
+        "format": "bas",
+        "joins": [],
+        "printed_example_marker": "\t②"
+      },
+      "example-03": {
+        "block": "ex3to7-code",
+        "rows": [
+          1,
+          6
+        ],
+        "format": "bas",
+        "joins": [],
+        "printed_example_marker": "\t③"
+      },
+      "example-04": {
+        "block": "ex3to7-code",
+        "rows": [
+          8,
+          13
+        ],
+        "format": "bas",
+        "joins": [],
+        "printed_example_marker": "\t④"
+      },
+      "example-05": {
+        "block": "ex3to7-code",
+        "rows": [
+          15,
+          20
+        ],
+        "format": "bas",
+        "joins": [],
+        "printed_example_marker": "\t⑤"
+      },
+      "example-06": {
+        "block": "ex3to7-code",
+        "rows": [
+          22,
+          27
+        ],
+        "format": "bas",
+        "joins": [],
+        "printed_example_marker": "\t⑥"
+      },
+      "example-07": {
+        "block": "ex3to7-code",
+        "rows": [
+          29,
+          34
+        ],
+        "format": "bas",
+        "joins": [],
+        "printed_example_marker": "\t⑦"
+      },
+      "example-08": {
+        "blocks": [
+          "ex8-code"
+        ],
+        "format": "bas",
+        "joins": [],
+        "printed_example_marker": "\t⑧"
+      },
+      "example-09": {
+        "blocks": [
+          "ex9-code"
+        ],
+        "format": "bas",
+        "joins": [],
+        "printed_example_marker": "\t⑨"
+      },
+      "example-10": {
+        "blocks": [
+          "ex10-code"
+        ],
+        "format": "bas",
+        "joins": [],
+        "printed_example_marker": "\t⑩"
+      },
+      "example-11": {
+        "blocks": [
+          "ex11-code"
+        ],
+        "format": "bas",
+        "joins": [],
+        "printed_example_marker": "\t⑪"
+      },
+      "example-12": {
+        "blocks": [
+          "ex12b-code",
+          "ex12b-tail"
+        ],
+        "format": "bas",
+        "joins": [],
+        "printed_example_marker": "\t⑫"
+      },
+      "example-13": {
+        "blocks": [
+          "ex13-code"
+        ],
+        "format": "bas",
+        "joins": [],
+        "printed_example_marker": "\t⑬"
+      },
+      "example-14": {
+        "block": "ex14to15-code",
+        "rows": [
+          1,
+          7
+        ],
+        "format": "bas",
+        "joins": [],
+        "printed_example_marker": "\t⑭"
+      },
+      "example-15": {
+        "block": "ex14to15-code",
+        "rows": [
+          9,
+          14
+        ],
+        "format": "bas",
+        "joins": [],
+        "printed_example_marker": "\t⑮"
+      },
+      "example-16": {
+        "blocks": [
+          "ex16-code"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "30 & A = A * (10 ^ 5):A = INT (\n   A)\t⑯",
+            "replacement": "30 & A = A * (10 ^ 5):A = INT (A)\t⑯"
+          }
+        ],
+        "printed_example_marker": "\t⑯"
+      },
+      "example-17": {
+        "blocks": [
+          "ex17-code"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "10 DIM A(2,3),B(2,3),C(2,3),D(2,\n   3)",
+            "replacement": "10 DIM A(2,3),B(2,3),C(2,3),D(2,3)"
+          }
+        ],
+        "printed_example_marker": "\t⑰"
+      },
+      "matrices-dump": {
+        "blocks": [
+          "dump1-col1",
+          "dump1-col2",
+          "dump1-col3",
+          "dump2-col1",
+          "dump2-col2",
+          "dump2-col3"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "application": {
+        "blocks": [
+          "application-code-col1",
+          "application-code-col2",
+          "application-code-col3"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "20 INPUT \"NUMBER OF OBSERVATIONS\n   ? \";N",
+            "replacement": "20 INPUT \"NUMBER OF OBSERVATIONS ? \";N"
+          },
+          {
+            "match": "30 INPUT \"NUMBER OF INDEPENDENT\n   VARIABLES ? \";M:M1 = M + 1",
+            "replacement": "30 INPUT \"NUMBER OF INDEPENDENT VARIABLES ? \";M:M1 = M + 1"
+          },
+          {
+            "match": "40 IF M1 > = N THEN PRINT : PRINT\n   \"TOO FEW OBSERVATIONS \": STOP",
+            "replacement": "40 IF M1 > = N THEN PRINT : PRINT \"TOO FEW OBSERVATIONS \": STOP"
+          },
+          {
+            "match": "50 DIM X(N,M1),XA(M1,N),Y(N,1),B\n   (M1,1),E(N,1),EA(1,N),S(M1,M",
+            "replacement": "50 DIM X(N,M1),XA(M1,N),Y(N,1),B(M1,1),E(N,1),EA(1,N),S(M1,M"
+          },
+          {
+            "match": "50 DIM X(N,M1),XA(M1,N),Y(N,1),B(M1,1),E(N,1),EA(1,N),S(M1,M\n   1)",
+            "replacement": "50 DIM X(N,M1),XA(M1,N),Y(N,1),B(M1,1),E(N,1),EA(1,N),S(M1,M1)"
+          },
+          {
+            "match": "60 DIM V1(1,1),V2(1,1),H(M1,1),J\n   (1,N)",
+            "replacement": "60 DIM V1(1,1),V2(1,1),H(M1,1),J(1,N)"
+          },
+          {
+            "match": "70 PRINT : PRINT \"INPUT THE ELEM\n   ENTS OF THE Y-VECTOR\": PRINT",
+            "replacement": "70 PRINT : PRINT \"INPUT THE ELEMENTS OF THE Y-VECTOR\": PRINT"
+          },
+          {
+            "match": "90 PRINT \"ELEMENT \";I;\" ? \";: INPUT\n   \"\";Y(I,1):X(I,1) = 1",
+            "replacement": "90 PRINT \"ELEMENT \";I;\" ? \";: INPUT \"\";Y(I,1):X(I,1) = 1"
+          },
+          {
+            "match": "120 PRINT : PRINT \"INPUT THE ELE\n    MENTS OF THE X\";J - 1;\"-VECT",
+            "replacement": "120 PRINT : PRINT \"INPUT THE ELEMENTS OF THE X\";J - 1;\"-VECT"
+          },
+          {
+            "match": "120 PRINT : PRINT \"INPUT THE ELEMENTS OF THE X\";J - 1;\"-VECT\n    OR\": PRINT",
+            "replacement": "120 PRINT : PRINT \"INPUT THE ELEMENTS OF THE X\";J - 1;\"-VECTOR\": PRINT"
+          },
+          {
+            "match": "140 PRINT \"ELEMENT \";I;\" ? \";: INPUT\n    \"\";X(I,J)",
+            "replacement": "140 PRINT \"ELEMENT \";I;\" ? \";: INPUT \"\";X(I,J)"
+          },
+          {
+            "match": "170 & XA = TRN(X):S = XA.X:S = N\n    EINV(S):H = XA.Y:B = S.H",
+            "replacement": "170 & XA = TRN(X):S = XA.X:S = NEINV(S):H = XA.Y:B = S.H"
+          },
+          {
+            "match": "180 IF S(0,0) = 0 THEN PRINT \"T\n    HE S-MATRIX IS SINGULAR\": STOP",
+            "replacement": "180 IF S(0,0) = 0 THEN PRINT \"THE S-MATRIX IS SINGULAR\": STOP"
+          },
+          {
+            "match": "190 PRINT : PRINT \"THE LEAST SQU\n    ARES EQUATION EQUALS \": PRINT",
+            "replacement": "190 PRINT : PRINT \"THE LEAST SQUARES EQUATION EQUALS \": PRINT"
+          },
+          {
+            "match": "210 FOR J = 2 TO M1: IF B(J,1) >\n    = 0 THEN PRINT \"+\";",
+            "replacement": "210 FOR J = 2 TO M1: IF B(J,1) > = 0 THEN PRINT \"+\";"
+          },
+          {
+            "match": "240 & E = X.B:EA = TRN(E):E = Y -\n    E",
+            "replacement": "240 & E = X.B:EA = TRN(E):E = Y - E"
+          },
+          {
+            "match": "250 PRINT \"** THE TABLE OF RESID\n    UALS **\": PRINT",
+            "replacement": "250 PRINT \"** THE TABLE OF RESIDUALS **\": PRINT"
+          },
+          {
+            "match": "260 PRINT \"NO\"; TAB( 4);\"OBSERVE\n    D Y\"; TAB( 16);\"ESTIMATED Y\"",
+            "replacement": "260 PRINT \"NO\"; TAB( 4);\"OBSERVED Y\"; TAB( 16);\"ESTIMATED Y\""
+          },
+          {
+            "match": "260 PRINT \"NO\"; TAB( 4);\"OBSERVED Y\"; TAB( 16);\"ESTIMATED Y\"\n    ; TAB( 29);\"RESIDUAL\"",
+            "replacement": "260 PRINT \"NO\"; TAB( 4);\"OBSERVED Y\"; TAB( 16);\"ESTIMATED Y\"; TAB( 29);\"RESIDUAL\""
+          },
+          {
+            "match": "280 PRINT I; TAB( 4);Y(I,1); TAB(\n    16);EA(1,I); TAB( 29);E(I,1)",
+            "replacement": "280 PRINT I; TAB( 4);Y(I,1); TAB(16);EA(1,I); TAB( 29);E(I,1)"
+          },
+          {
+            "match": "310 PRINT \"STANDARD DEV. RESIDUA\n    LS: \"; SQR (V1(1,1) / (N - M",
+            "replacement": "310 PRINT \"STANDARD DEV. RESIDUALS: \"; SQR (V1(1,1) / (N - M"
+          },
+          {
+            "match": "310 PRINT \"STANDARD DEV. RESIDUALS: \"; SQR (V1(1,1) / (N - M\n    1))",
+            "replacement": "310 PRINT \"STANDARD DEV. RESIDUALS: \"; SQR (V1(1,1) / (N - M1))"
+          },
+          {
+            "match": "320 & J = (1):V2 = J.Y:V2 = V2 /\n    (N):E = Y - (V2(1,1)):EA = T",
+            "replacement": "320 & J = (1):V2 = J.Y:V2 = V2 / (N):E = Y - (V2(1,1)):EA = T"
+          },
+          {
+            "match": "320 & J = (1):V2 = J.Y:V2 = V2 / (N):E = Y - (V2(1,1)):EA = T\n    RN(E):V2 = EA.E",
+            "replacement": "320 & J = (1):V2 = J.Y:V2 = V2 / (N):E = Y - (V2(1,1)):EA = TRN(E):V2 = EA.E"
+          },
+          {
+            "match": "330 R = (V2(1,1) - V1(1,1)) / V2(\n    1,1): IF R < 0 THEN R = 0",
+            "replacement": "330 R = (V2(1,1) - V1(1,1)) / V2(1,1): IF R < 0 THEN R = 0"
+          },
+          {
+            "match": "340 PRINT \"R^2\";: HTAB (24): PRINT\n    \": \"; SQR (R)",
+            "replacement": "340 PRINT \"R^2\";: HTAB (24): PRINT \": \"; SQR (R)"
+          }
+        ]
+      }
+    },
+    "0002": {
+      "listing1": {
+        "blocks": [
+          "listing1-left",
+          "listing1-right"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "70 IF MD = 2 THEN PRINT \"BASIC \"; ELSE PRINT \"\nEXTRA \";",
+            "replacement": "70 IF MD = 2 THEN PRINT \"BASIC \"; ELSE PRINT \"EXTRA \";"
+          },
+          {
+            "match": "160 PRINT \"TOP ADRESS : \";RIGHT$(\"000\"+HEX$(ST\n),4)",
+            "replacement": "160 PRINT \"TOP ADRESS : \";RIGHT$(\"000\"+HEX$(ST),4)"
+          },
+          {
+            "match": "170 PRINT \"END ADRESS : \";RIGHT$(\"000\"+HEX$(ST\n+LN),4)",
+            "replacement": "170 PRINT \"END ADRESS : \";RIGHT$(\"000\"+HEX$(ST+LN),4)"
+          }
+        ]
+      },
+      "listing2": {
+        "blocks": [
+          "listing2-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "listing3": {
+        "blocks": [
+          "listing3-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "listing4": {
+        "blocks": [
+          "listing4-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "listing5": {
+        "blocks": [
+          "listing5-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "iocs-assembly": {
+        "blocks": [
+          "assembly132-left",
+          "assembly132-right",
+          "assembly133-left",
+          "assembly133-right",
+          "assembly134-left",
+          "assembly134-right",
+          "assembly135-left",
+          "assembly135-right",
+          "assembly136-left",
+          "assembly136-right",
+          "assembly137-left",
+          "assembly137-right"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
     "0005": {
       "p19-6502-code": {
         "blocks": [

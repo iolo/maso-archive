@@ -457,6 +457,11 @@ def export(plan, output, reader=None):
                 count = sum(line['listing_id'] == group for line in corrections['logical_listing_line_index'])
                 count += sum(isinstance(boundary, dict) and boundary.get('decision') == 'Keep'
                              for decisions in joins.values() for boundary in decisions)
+            if 'printed_example_marker' in spec:
+                marker = spec['printed_example_marker'] + '\n'
+                if text.count(marker) != 1:
+                    raise ValueError(f'Printed example marker differs: {group}')
+                text = text.replace(marker, '\n')
             path = output / key / f'{group}.{extension}'
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_bytes(text.encode())
