@@ -154,7 +154,14 @@
         "items": [
           "run1-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "INPUT MESSAGE: Saving :\nOK\nSAVE \"TEST\"\nPUSH RECORD & PLAY BUTTON\nSaving :TEST\nOK",
+            "reason": "Separate prompt, OK, SAVE, tape instruction and saving status rows record the exchange."
+          }
+        ]
       },
       "list2-1": {
         "items": [
@@ -212,7 +219,14 @@
         "items": [
           "run5-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "RUN\nOK\nSAVE \"PROTECT SAVE\"\nPUSH RECORD & PLAY BUTTON\nOK",
+            "reason": "RUN and SAVE each have separate command and response rows."
+          }
+        ]
       },
       "list6-1": {
         "items": [
@@ -231,7 +245,14 @@
         "items": [
           "run6-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "RUN\nOK\nLOAD\nPUSH PLAY BUTTON\nFOUND:PROTECT SAVE\nLOADING:PROTECT SAVE\nOK",
+            "reason": "The LOAD command precedes separate tape, discovery and loading status rows."
+          }
+        ]
       },
       "list7-1": {
         "items": [
@@ -250,7 +271,14 @@
         "items": [
           "run7-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "RUN\nPROMPT = ]\nOK\nMON\n]",
+            "reason": "RUN sets the prompt, and MON displays the new bracket prompt on its own row."
+          }
+        ]
       },
       "list8-1": {
         "items": [
@@ -269,7 +297,14 @@
         "items": [
           "run8-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "MON\n]J003E\n]A0000 000F\n0000  C3 4A 00 C3 A4 06 C3 43\n000B  08 C3 23 08 C3 62 0B C3\n]G0000 000F 4A\n0001  4A\n]NF000\nF000  00\n]C\nOK",
+            "reason": "Bracket-prefixed commands introduce addressed monitor output, followed by the exit command and OK."
+          }
+        ]
       },
       "list9-1": {
         "items": [
@@ -314,7 +349,14 @@
         "items": [
           "run11-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "RUN\nLENGTH = 0\nMICRO\nLENGTH = 10\nSOFT\nLENGTH = 20\nWARE\nLENGTH = 30\nIOCS\nLENGTH = 40\nKEY BEEP\nLENGTH = 50\nLAST\nOK",
+            "reason": "Each LENGTH value precedes its own message row. The values advance by ten until LAST."
+          }
+        ]
       },
       "list12-1": {
         "items": [
@@ -333,7 +375,14 @@
         "items": [
           "run12-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "RUN\n          G\n          A\n          M\n          E\n\n          O\n          V\n          E\n          R\nOK",
+            "reason": "GAME and OVER are displayed vertically, one letter per row, with a blank row separating the words."
+          }
+        ]
       },
       "list13-1": {
         "items": [
@@ -951,19 +1000,40 @@
         "items": [
           "example1-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "-INEWFILE.TXT\n-S400\n0400 08 41\n0401 D0 42\n0402 D3 43\n0403 01 44\n0404 67 45\n0405 3A 46\n0406 00 47\n0407 53 48\n0408 78 0A\n0409 02 0D\n040A FE 1A",
+            "reason": "Two DDT commands precede separately addressed byte edits from 0400 to 040A."
+          }
+        ]
       },
       "example2-1": {
         "items": [
           "example2-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "-G100\n*0120\n-G0\nA>DIR NEWFILE.TXT\nA:NEWFILE.TXT\nA>TYPE NEWFILE.TXT\n\nABCDEFGH",
+            "reason": "The run commands, breakpoint, directory listing and TYPE response occupy separate terminal rows."
+          }
+        ]
       },
       "example3a-1": {
         "items": [
           "example3a-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A>DDT NEWFILE.TXT\n-D80.8F\n0080 41 42 43 44 45 46 47 48\n0088 0A 0D 1A 51 01 CD 8C 00",
+            "reason": "The two commands precede eight-byte rows at 0080 and 0088."
+          }
+        ]
       },
       "list2-1-commands": {
         "items": [
@@ -1003,7 +1073,14 @@
         "items": [
           "example4-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A>DDT TEST106.DDT\n-ISAMPLE.TXT\n-S7D\n007D 00 03\n007E 00 00\n007F 00 00",
+            "reason": "The DDT invocation and filename and memory commands precede byte edits at three consecutive addresses."
+          }
+        ]
       },
       "list3-1-commands": {
         "items": [
@@ -1141,7 +1218,14 @@
         "items": [
           "result1-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "X( 1 ) =    1.2500\nX( 2 ) =   -0.7500\nX( 3 ) =   -0.5000",
+            "reason": "Each indexed X value has its own result row."
+          }
+        ]
       },
       "sample2-1": {
         "items": [
@@ -1392,7 +1476,14 @@
         "items": [
           "session-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "*6800G\nENTER RANGE OF DISASSEMBLY:1700.1EAF                          ①\nENTER STARTING ADDRESS:1704                                    ②\nCMD:1733W,182FS,189EL,18B6S,193FL,195ES,1986H,1CCDL,1CDEH,1E11L,1EAFH   ③",
+            "reason": "The monitor command precedes three separately labeled prompts, each with its own response and circled reference."
+          }
+        ]
       },
       "sample-1": {
         "items": [
@@ -1647,7 +1738,14 @@
         "items": [
           "monitor-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "CALL-151\n*4000:3E 00 7E 00 80 00 86 00\n*4008:8F 00 9E 00 AC 00 BB 00\n*4010:C5 00 CC ......>",
+            "reason": "CALL-151 precedes three asterisk-prefixed monitor entries with addresses increasing by eight."
+          }
+        ]
       },
       "bsave-1": {
         "items": [

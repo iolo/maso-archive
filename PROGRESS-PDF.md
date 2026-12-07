@@ -6807,3 +6807,9 @@ boundaries. The 248 data rows in article 0003 advance by eight across
 the repeated column headings and Sum rows. The 512 rows in article
 0040 advance by eight from B000 to BFF8. All 24 July reader article
 projections matched.
+
+August 1985 articles 0002, 0008, 0010, 0021 and 0039, fourteen
+transcripts and result displays. Keep the command and response rows.
+RUN example 12 prints GAME OVER vertically, including the empty row
+between words. Example 11 alternates length values and messages.
+All August reader article projections matched.
