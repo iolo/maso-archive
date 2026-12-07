@@ -9417,3 +9417,12 @@ Article 0016 gives the repeated register operations separate addresses.
 Reviewed the LIST prompts, numbered graphics examples and step-switch
 display against their restored rows. All 152 June exports matched the
 preceding build.
+
+June 1984 numbered BASIC pass. Matched the surviving rows of all 60
+exports to their statement-specific decisions, including the nested
+boundary maps. Of 2,757 internal breaks, 2,686 introduce a numbered
+statement, 29 are explicit Keep decisions within a statement group,
+and 42 remain Uncertain. Only one of those 71 internal continuations
+begins with digits. In maze-main line 2010 the fragment starts with
+39 followed by a colon and VLIN. Its existing uncertainty remains
+attached to line 2010. All 152 June exports matched the previous build.
