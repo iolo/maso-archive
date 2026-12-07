@@ -1663,6 +1663,348 @@
           }
         ]
       }
+    },
+    "0006": {
+      "input136-monitor": {
+        "blocks": [
+          "input136-monitor"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "input136-bsave": {
+        "blocks": [
+          "input136-bsave"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "BSAVE ALE, A$9010, L$3EF\nRETURN",
+            "replacement": "BSAVE ALE, A$9010, L$3EF RETURN"
+          }
+        ]
+      },
+      "usage136-monitor": {
+        "blocks": [
+          "usage136-monitor"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "usage136-brun": {
+        "blocks": [
+          "usage136-brun"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "usage136-amp": {
+        "blocks": [
+          "usage136-amp"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "data-example": {
+        "blocks": [
+          "data-example"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "list1": {
+        "blocks": [
+          "list1-0001-0069",
+          "list1-0070-0142",
+          "list1-0143-0215",
+          "list1-0216-0288",
+          "list1-0289-0361",
+          "list1-0362-0433",
+          "list1-0434-0506",
+          "list1-0507-0579"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0007": {
+      "input139-bsave": {
+        "blocks": [
+          "input139-bsave"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "BSAVE MLE. OBJ0, A$4000, L$\n9DC RETURN",
+            "replacement": "BSAVE MLE. OBJ0, A$4000, L$9DC RETURN"
+          }
+        ]
+      },
+      "input139-monitor": {
+        "blocks": [
+          "input139-monitor"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "input140-save": {
+        "blocks": [
+          "input140-save"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "usage140-run": {
+        "blocks": [
+          "usage140-run"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "menu140": {
+        "blocks": [
+          "menu140"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "list1": {
+        "blocks": [
+          "list1-0004-0053",
+          "list1-0054-0108",
+          "list1-0109-0163",
+          "list1-0164-0218",
+          "list1-0219-0272",
+          "list1-0273-0326",
+          "list1-0327-0380",
+          "list1-0381-0433",
+          "list1-0434-0487",
+          "list1-0488-0498",
+          "list1-0498cont-0510",
+          "list1-0510cont-0546",
+          "list1-0547-0600",
+          "list1-0601-0654",
+          "list1-0655-0708",
+          "list1-0709-0762",
+          "list1-0763-0816",
+          "list1-0817-0870",
+          "list1-0871-0924",
+          "list1-0925-0978",
+          "list1-0979-1032",
+          "list1-1033-1086",
+          "list1-1087-1140",
+          "list1-1141-1149"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "430E:          421 * SECOND CHAR INPUTTED-NOW STOR\nE",
+            "replacement": "430E:          421 * SECOND CHAR INPUTTED-NOW STORE"
+          },
+          {
+            "match": "438A:C5 CE D4  488         ASC \"ENTER    START AD\nDR   \"",
+            "replacement": "438A:C5 CE D4  488         ASC \"ENTER    START ADDR   \""
+          },
+          {
+            "match": "439E:C5 CE D4  490         ASC \"ENTER    NUM OF C\nOLS   \"",
+            "replacement": "439E:C5 CE D4  490         ASC \"ENTER    NUM OF COLS   \""
+          },
+          {
+            "match": "43B2:A0 A8 D8  492         ASC \"        (X,D,I,<\n-,->,;,/,^E)  FILE LEN \"",
+            "replacement": "43B2:A0 A8 D8  492         ASC \"        (X,D,I,<-,->,;,/,^E)  FILE LEN \""
+          },
+          {
+            "match": "43D4:C5 D8 C9  494         ASC \"EXIT    - CONTRO\nL E    FILE LEN \"",
+            "replacement": "43D4:C5 D8 C9  494         ASC \"EXIT    - CONTROL E    FILE LEN \""
+          },
+          {
+            "match": "4415:CC CF C1  500         ASC \"LOAD     BINARY F\nILE ⟦dash band: count unknown⟧ 3\"",
+            "replacement": "4415:CC CF C1  500         ASC \"LOAD     BINARY FILE ⟦dash band: count unknown⟧ 3\""
+          },
+          {
+            "match": "442C:D3 C1 D6  502         ASC \"SAVE     FILE TO\nDISC ⟦dash band: count unknown⟧ 4\"",
+            "replacement": "442C:D3 C1 D6  502         ASC \"SAVE     FILE TO DISC ⟦dash band: count unknown⟧ 4\""
+          },
+          {
+            "match": "4443:C5 C4 C9  504         ASC \"EDIT/LIST WORKFIL\nE - 2\"",
+            "replacement": "4443:C5 C4 C9  504         ASC \"EDIT/LIST WORKFILE - 2\""
+          },
+          {
+            "match": "445A:C5 D8 C9  506         ASC \"EXIT     TO MONIT\nOR ⟦dash band: count unknown⟧ 5\"",
+            "replacement": "445A:C5 D8 C9  506         ASC \"EXIT     TO MONITOR ⟦dash band: count unknown⟧ 5\""
+          },
+          {
+            "match": "4471:C5 CE D4  508         ASC \"ENTER    SELECTIO\nN - \"",
+            "replacement": "4471:C5 CE D4  508         ASC \"ENTER    SELECTION - \""
+          },
+          {
+            "match": "4489:57 4F 52  512 WN1     DFB $57,$4F,$52,$4B,$4\n6,$49,$4C,$45,$60,$60,$57,$49,$4C,$4C",
+            "replacement": "4489:57 4F 52  512 WN1     DFB $57,$4F,$52,$4B,$46,$49,$4C,$45,$60,$60,$57,$49,$4C,$4C"
+          },
+          {
+            "match": "4498:42 45 60  514 WN2     DFB $42,$45,$60,$44,$4\n5,$53,$54,$52,$4F,$59,$45,$44",
+            "replacement": "4498:42 45 60  514 WN2     DFB $42,$45,$60,$44,$45,$53,$54,$52,$4F,$59,$45,$44"
+          },
+          {
+            "match": "44A5:C9 CE D3  516         ASC \"INSERT   FILE DIS\nK (CR) \"",
+            "replacement": "44A5:C9 CE D3  516         ASC \"INSERT   FILE DISK (CR) \""
+          }
+        ]
+      },
+      "list2": {
+        "blocks": [
+          "list2-0100-0300",
+          "list2-0310-0430",
+          "list2-0440-0460"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "130 D$ = CHR$ (4): HOME : VTAB 12: HTAB\n10: PRINT \"ONE MOMENT PLEASE...\"; PRINT",
+            "replacement": "130 D$ = CHR$ (4): HOME : VTAB 12: HTAB 10: PRINT \"ONE MOMENT PLEASE...\"; PRINT"
+          },
+          {
+            "match": "10: PRINT \"ONE MOMENT PLEASE...\"; PRINT\nD$\"BLOAD MLE.OBJ0\"",
+            "replacement": "10: PRINT \"ONE MOMENT PLEASE...\"; PRINT D$\"BLOAD MLE.OBJ0\""
+          },
+          {
+            "match": "150 A$ = \"3F5:4C 00 03 N 300:20 7B DD 2\n0 52 E7 A6 50 A5 51 4C 41 F9 N 430E",
+            "replacement": "150 A$ = \"3F5:4C 00 03 N 300:20 7B DD 20 52 E7 A6 50 A5 51 4C 41 F9 N 430E"
+          },
+          {
+            "match": "0 52 E7 A6 50 A5 51 4C 41 F9 N 430E\n:20 DC 49 N 49DC:CE 72 43 A0 09 20",
+            "replacement": "0 52 E7 A6 50 A5 51 4C 41 F9 N 430E:20 DC 49 N 49DC:CE 72 43 A0 09 20"
+          },
+          {
+            "match": ":20 DC 49 N 49DC:CE 72 43 A0 09 20\nE4 FB AD 30 C0 60 N D823G\"",
+            "replacement": ":20 DC 49 N 49DC:CE 72 43 A0 09 20 E4 FB AD 30 C0 60 N D823G\""
+          },
+          {
+            "match": "160 FOR I = 1 TO LEN (A$): POKE 511 +\nI, ASC ( MID$ (A$,I,1)) + 128: NEXT",
+            "replacement": "160 FOR I = 1 TO LEN (A$): POKE 511 + I, ASC ( MID$ (A$,I,1)) + 128: NEXT"
+          },
+          {
+            "match": "I, ASC ( MID$ (A$,I,1)) + 128: NEXT\n: POKE 72,0: CALL - 144",
+            "replacement": "I, ASC ( MID$ (A$,I,1)) + 128: NEXT : POKE 72,0: CALL - 144"
+          },
+          {
+            "match": "200 PRINT : HOME : PRINT D$\"CATALOG\": PRINT\n: PRINT",
+            "replacement": "200 PRINT : HOME : PRINT D$\"CATALOG\": PRINT : PRINT"
+          },
+          {
+            "match": "210 N = PEEK (16369): PRINT \"ENTER ’EX\nIT’ TO RETURN TO MENU\"; PRINT : PRINT",
+            "replacement": "210 N = PEEK (16369): PRINT \"ENTER ’EXIT’ TO RETURN TO MENU\"; PRINT : PRINT"
+          },
+          {
+            "match": "IT’ TO RETURN TO MENU\"; PRINT : PRINT\n\"ENTER FILE NAME \";: INPUT F$: IF F",
+            "replacement": "IT’ TO RETURN TO MENU\"; PRINT : PRINT \"ENTER FILE NAME \";: INPUT F$: IF F"
+          },
+          {
+            "match": "\"ENTER FILE NAME \";: INPUT F$: IF F\n$ = \"\" THEN F$ = \"NO NAME\"",
+            "replacement": "\"ENTER FILE NAME \";: INPUT F$: IF F$ = \"\" THEN F$ = \"NO NAME\""
+          },
+          {
+            "match": "250 L% = PEEK (16370) + 256 * PEEK (1\n6371)",
+            "replacement": "250 L% = PEEK (16370) + 256 * PEEK (16371)"
+          },
+          {
+            "match": "260 BA = PEEK (16372) + 256 * PEEK (1\n6373):L0 = BA - 256 * INT (BA / 25",
+            "replacement": "260 BA = PEEK (16372) + 256 * PEEK (16373):L0 = BA - 256 * INT (BA / 25"
+          },
+          {
+            "match": "6373):L0 = BA - 256 * INT (BA / 25\n6):HI = INT (BA / 256): POKE 6,L0:",
+            "replacement": "6373):L0 = BA - 256 * INT (BA / 256):HI = INT (BA / 256): POKE 6,L0:"
+          },
+          {
+            "match": "6):HI = INT (BA / 256): POKE 6,L0:\nPOKE 7,HI",
+            "replacement": "6):HI = INT (BA / 256): POKE 6,L0: POKE 7,HI"
+          },
+          {
+            "match": "270 HOME : VTAB 12: HTAB 6: PRINT \"BSA\nVING \"F$\",A$\";: & BA: PRINT \",L$\";:",
+            "replacement": "270 HOME : VTAB 12: HTAB 6: PRINT \"BSAVING \"F$\",A$\";: & BA: PRINT \",L$\";:"
+          },
+          {
+            "match": "VING \"F$\",A$\";: & BA: PRINT \",L$\";:\n& L%: PRINT",
+            "replacement": "VING \"F$\",A$\";: & BA: PRINT \",L$\";: & L%: PRINT"
+          },
+          {
+            "match": "280 POKE 41795,7: POKE 41796,0: POKE 4\n1798,6: POKE 41799,0",
+            "replacement": "280 POKE 41795,7: POKE 41796,0: POKE 41798,6: POKE 41799,0"
+          },
+          {
+            "match": "300 POKE 41795,115: POKE 41796,170: POKE\n41798,114: POKE 41799,170",
+            "replacement": "300 POKE 41795,115: POKE 41796,170: POKE 41798,114: POKE 41799,170"
+          },
+          {
+            "match": "330 HOME : VTAB 12: HTAB 10: PRINT \"BL\nOADING \"F$",
+            "replacement": "330 HOME : VTAB 12: HTAB 10: PRINT \"BLOADING \"F$"
+          },
+          {
+            "match": "340 AD = 20480:L0 = AD - 256 * INT (AD\n/ 256):HI = INT (AD / 256): POKE",
+            "replacement": "340 AD = 20480:L0 = AD - 256 * INT (AD / 256):HI = INT (AD / 256): POKE"
+          },
+          {
+            "match": "/ 256):HI = INT (AD / 256): POKE\n43634,L0: POKE 43635,HI",
+            "replacement": "/ 256):HI = INT (AD / 256): POKE 43634,L0: POKE 43635,HI"
+          },
+          {
+            "match": "350 POKE 41853,6: POKE 41854,170: POKE\n41856,7: POKE 41857,0",
+            "replacement": "350 POKE 41853,6: POKE 41854,170: POKE 41856,7: POKE 41857,0"
+          },
+          {
+            "match": "370 POKE 41853,114: POKE 41854,170: POKE\n41856,115: POKE 41857,170",
+            "replacement": "370 POKE 41853,114: POKE 41854,170: POKE 41856,115: POKE 41857,170"
+          },
+          {
+            "match": "390 LN = PEEK (43616) + 256 * PEEK (4\n3617)",
+            "replacement": "390 LN = PEEK (43616) + 256 * PEEK (43617)"
+          },
+          {
+            "match": "400 HOME : VTAB 12: HTAB 6: PRINT F$\",\nA$\";: & BA: PRINT \",L$\";: & LN: PRINT",
+            "replacement": "400 HOME : VTAB 12: HTAB 6: PRINT F$\",A$\";: & BA: PRINT \",L$\";: & LN: PRINT"
+          },
+          {
+            "match": "A$\";: & BA: PRINT \",L$\";: & LN: PRINT\n\" BLOADED\": PRINT : PRINT : VTAB 20",
+            "replacement": "A$\";: & BA: PRINT \",L$\";: & LN: PRINT \" BLOADED\": PRINT : PRINT : VTAB 20"
+          },
+          {
+            "match": "\" BLOADED\": PRINT : PRINT : VTAB 20\n: HTAB 7: PRINT \"PRESS ANY KEY TO C",
+            "replacement": "\" BLOADED\": PRINT : PRINT : VTAB 20 : HTAB 7: PRINT \"PRESS ANY KEY TO C"
+          },
+          {
+            "match": ": HTAB 7: PRINT \"PRESS ANY KEY TO C\nONTINUE\": GET A$: PRINT A$",
+            "replacement": ": HTAB 7: PRINT \"PRESS ANY KEY TO CONTINUE\": GET A$: PRINT A$"
+          },
+          {
+            "match": "410 JP% = PEEK (16374) + 256 * PEEK (\n16375)",
+            "replacement": "410 JP% = PEEK (16374) + 256 * PEEK (16375)"
+          },
+          {
+            "match": "440 EC% = PEEK (222): HOME : VTAB 11: HTAB\n12",
+            "replacement": "440 EC% = PEEK (222): HOME : VTAB 11: HTAB 12"
+          },
+          {
+            "match": "450 POKE 41795,115: POKE 41796,170: POKE\n41798,114: POKE 41799,170: POKE 418",
+            "replacement": "450 POKE 41795,115: POKE 41796,170: POKE 41798,114: POKE 41799,170: POKE 418"
+          },
+          {
+            "match": "41798,114: POKE 41799,170: POKE 418\n53,114: POKE 41854,170: POKE 41856,",
+            "replacement": "41798,114: POKE 41799,170: POKE 41853,114: POKE 41854,170: POKE 41856,"
+          },
+          {
+            "match": "53,114: POKE 41854,170: POKE 41856,\n115: POKE 41857,170: REM FIX DOS",
+            "replacement": "53,114: POKE 41854,170: POKE 41856,115: POKE 41857,170: REM FIX DOS"
+          },
+          {
+            "match": "460 PRINT \"DISK ERROR CODE \";EC%: PRINT\n: HTAB 14: INPUT \"PRESS RETURN \";A$",
+            "replacement": "460 PRINT \"DISK ERROR CODE \";EC%: PRINT : HTAB 14: INPUT \"PRESS RETURN \";A$"
+          },
+          {
+            "match": ": HTAB 14: INPUT \"PRESS RETURN \";A$\n: GOTO 180",
+            "replacement": ": HTAB 14: INPUT \"PRESS RETURN \";A$ : GOTO 180"
+          }
+        ]
+      }
     }
   }
 }
