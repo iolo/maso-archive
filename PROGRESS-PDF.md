@@ -5401,3 +5401,10 @@ The catalog retains each pair and its replacement, with one newline
 between the statements. CATALOG MASTER, ENTER, LIST and sorting
 program 3 now match their complete label series. CATALOG SEARCH still
 contains an unnumbered fragment after line 3200.
+
+June and August 1984 indexed BASIC review. Six exports contain twelve
+empty rows already recorded as Keep in the line-specific recipes. The
+audit checks each empty row's position after its indexed statement and
+compares the full sequence. This accounts for the differences in
+numbers-english, visiprint, hangul-print, listing-one, listing-two
+and medical-list3. The remaining 79 comparisons still need review.

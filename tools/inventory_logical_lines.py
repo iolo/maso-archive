@@ -338,15 +338,32 @@ def indexed_basic_inventory(folder):
                 if not rows or any(type(row.get('printed_line')) is not int for row in rows):
                     continue
                 expected = [row['printed_line'] for row in rows]
+                lines = path.read_text().splitlines()
                 actual = [int(m[1]) if (m := re.match(r'^\s*([0-9]+)', line)) else None
-                          for line in path.read_text().splitlines()]
+                          for line in lines]
                 mismatch = next((i for i, pair in enumerate(itertools.zip_longest(expected, actual,
                                       fillvalue=object()), 1) if pair[0] != pair[1]), None)
+                kind = 'label-difference' if mismatch else 'matching-labels'
+                kept_blanks = []
+                boundaries = spec.get('boundaries', spec)
+                if (mismatch and index == 'logical_listing_line_index' and '' in lines
+                        and isinstance(boundaries, dict)):
+                    expanded = []
+                    for row in rows:
+                        expanded.append(row['printed_line'])
+                        decisions = boundaries.get(row.get('line_id'), [])
+                        if decisions and isinstance(decisions[-1], dict) and decisions[-1].get('decision') == 'Keep':
+                            expanded.append(None)
+                            kept_blanks.append(len(expanded))
+                    if expanded == actual and kept_blanks == [i for i, line in enumerate(lines, 1) if not line]:
+                        kind = 'matching-labels-with-reviewed-blanks'
+                    else:
+                        kept_blanks = []
                 yield dict(volume=volume, article=article, medium='pdf', group=group, index=index,
                            archive=str(archive.with_name('corrections.json').relative_to(ROOT)),
                            export=str(path.relative_to(ROOT)), indexed_rows=len(expected),
                            export_rows=len(actual), first_different_row=mismatch,
-                           kind='label-difference' if mismatch else 'matching-labels')
+                           kind=kind, reviewed_blank_rows=kept_blanks)
 
 
 if __name__ == '__main__':
