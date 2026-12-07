@@ -1,0 +1,891 @@
+{
+  "volume": "1991-09",
+  "articles": {
+    "0007": {
+      "p229-eps-listing": {
+        "blocks": [
+          "p229-eps-listing"
+        ],
+        "format": "eps",
+        "joins": []
+      }
+    },
+    "0008": {
+      "a-example": {
+        "blocks": [
+          "a-example"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-constexam": {
+        "blocks": [
+          "a-constexam"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-block-scope-example": {
+        "blocks": [
+          "a-block-scope-example"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p235-constexam-usage": {
+        "blocks": [
+          "a-p235-constexam-usage"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p236-inheritance": {
+        "blocks": [
+          "a-p236-inheritance"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p236-int-initializer": {
+        "blocks": [
+          "a-p236-int-initializer"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p236-member-initializer": {
+        "blocks": [
+          "a-p236-member-initializer"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p236-out-of-line": {
+        "blocks": [
+          "a-p236-out-of-line"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p236-build": {
+        "blocks": [
+          "a-p236-build"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p237-lifecycle": {
+        "blocks": [
+          "a-p237-lifecycle"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p237-lifecycle-output": {
+        "blocks": [
+          "a-p237-lifecycle-output"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p237-malloc": {
+        "blocks": [
+          "a-p237-malloc"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p238-new-delete": {
+        "blocks": [
+          "a-p238-new-delete"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p238-delete-array-template": {
+        "blocks": [
+          "a-p238-delete-array-template"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p238-reference": {
+        "blocks": [
+          "a-p238-reference"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p239-swap-pointer": {
+        "blocks": [
+          "a-p239-swap-pointer"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p239-swap-reference": {
+        "blocks": [
+          "a-p239-swap-reference"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p239-swap-call": {
+        "blocks": [
+          "a-p239-swap-call"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p239-scanf": {
+        "blocks": [
+          "a-p239-scanf"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-p240-reftest": {
+        "blocks": [
+          "b-p240-reftest"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-p240-parameter-bindings": {
+        "blocks": [
+          "b-p240-parameter-bindings"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-p240-dynamic-reference": {
+        "blocks": [
+          "b-p240-dynamic-reference"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-p240-initialization": {
+        "blocks": [
+          "b-p240-initialization"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-p240-const-prototype": {
+        "blocks": [
+          "b-p240-const-prototype"
+        ],
+        "format": "cpp",
+        "joins": [
+          {
+            "match": "Addr이라는 클래\n                                스가 있을 때...",
+            "replacement": "Addr이라는 클래스가 있을 때..."
+          }
+        ]
+      }
+    },
+    "0010": {
+      "ehan": {
+        "blocks": [
+          "a-EHAN.C"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "ehan2": {
+        "blocks": [
+          "b-EHAN2.C"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "combine": {
+        "blocks": [
+          "b-COMBINE.C"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "key": {
+        "blocks": [
+          "b-KEY.C"
+        ],
+        "format": "c",
+        "joins": []
+      }
+    },
+    "0011": {
+      "a-p250-return-schema": {
+        "blocks": [
+          "a-p250-return-schema"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p251-if-syntax": {
+        "blocks": [
+          "a-p251-if-syntax"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p251-if-schema": {
+        "blocks": [
+          "a-p251-if-schema"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p251-if-example": {
+        "blocks": [
+          "a-p251-if-example"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "a-p251-if-intermediate": {
+        "blocks": [
+          "a-p251-if-intermediate"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p252-nested-if": {
+        "blocks": [
+          "a-p252-nested-if"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p252-dangling-if": {
+        "blocks": [
+          "a-p252-dangling-if"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p252-case-one": {
+        "blocks": [
+          "a-p252-case-one"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p252-case-two": {
+        "blocks": [
+          "a-p252-case-two"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p253-figure2-text": {
+        "blocks": [
+          "a-p253-figure2-text"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p253-for-syntax": {
+        "blocks": [
+          "a-p253-for-syntax"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p253-for-schema": {
+        "blocks": [
+          "a-p253-for-schema"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p253-for-example": {
+        "blocks": [
+          "a-p253-for-example"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "a-p253-for-intermediate": {
+        "blocks": [
+          "a-p253-for-intermediate"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p254-input-for": {
+        "blocks": [
+          "a-p254-input-for"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "a-p254-for-intermediate": {
+        "blocks": [
+          "a-p254-for-intermediate"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p254-figure3-text": {
+        "blocks": [
+          "a-p254-figure3-text"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p255-listing1-code": {
+        "blocks": [
+          "a-p255-listing1-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "a-p255-listing2-text": {
+        "blocks": [
+          "a-p255-listing2-text"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "code3": {
+        "blocks": [
+          "b-code3-c"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "run": {
+        "blocks": [
+          "b-run-c"
+        ],
+        "format": "c",
+        "joins": []
+      }
+    },
+    "0012": {
+      "a-p265-figure2-code": {
+        "blocks": [
+          "a-p265-figure2-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p268-project-code": {
+        "blocks": [
+          "a-p268-project-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p268-table1-code": {
+        "blocks": [
+          "a-p268-table1-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p270-pointer-code": {
+        "blocks": [
+          "b-p270-pointer-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p270-make-command": {
+        "blocks": [
+          "b-p270-make-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-p270-ins-command": {
+        "blocks": [
+          "b-p270-ins-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-p270-listtree-command": {
+        "blocks": [
+          "b-p270-listtree-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-p270-listnode-command": {
+        "blocks": [
+          "b-p270-listnode-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-p270-find-command": {
+        "blocks": [
+          "b-p270-find-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-p270-del-command": {
+        "blocks": [
+          "b-p270-del-command"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0014": {
+      "a-windows-example": {
+        "blocks": [
+          "a-windows-example"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p279-asm": {
+        "blocks": [
+          "b-p279-asm"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "b-p280-def": {
+        "blocks": [
+          "b-p280-def"
+        ],
+        "format": "def",
+        "joins": []
+      },
+      "b-p280-make": {
+        "blocks": [
+          "b-p280-make"
+        ],
+        "format": "mak",
+        "joins": []
+      }
+    },
+    "0015": {
+      "multi-program": {
+        "blocks": [
+          "multi-program"
+        ],
+        "format": "prg",
+        "joins": []
+      },
+      "p284-listing4-code": {
+        "blocks": [
+          "p284-listing4-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p284-listing5-code": {
+        "blocks": [
+          "p284-listing5-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p285-combine-code": {
+        "blocks": [
+          "p285-combine-code"
+        ],
+        "format": "prg",
+        "joins": []
+      },
+      "p285-listing6-code": {
+        "blocks": [
+          "p285-listing6-code"
+        ],
+        "format": "prg",
+        "joins": []
+      },
+      "p286-listing7-a-code": {
+        "blocks": [
+          "p286-listing7-a-code"
+        ],
+        "format": "prg",
+        "joins": []
+      },
+      "p286-listing7-b-code": {
+        "blocks": [
+          "p286-listing7-b-code"
+        ],
+        "format": "prg",
+        "joins": []
+      }
+    },
+    "0017": {
+      "menusys-program": {
+        "blocks": [
+          "menusys-program"
+        ],
+        "format": "prg",
+        "joins": []
+      },
+      "menusys-header": {
+        "blocks": [
+          "menusys-header"
+        ],
+        "format": "h",
+        "joins": []
+      },
+      "dbase-program": {
+        "blocks": [
+          "dbase-program"
+        ],
+        "format": "prg",
+        "joins": []
+      },
+      "p293-link-command": {
+        "blocks": [
+          "p293-link-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p293-example-call": {
+        "blocks": [
+          "p293-example-call"
+        ],
+        "format": "prg",
+        "joins": []
+      }
+    },
+    "0018": {
+      "b-p322-interactive-command": {
+        "blocks": [
+          "b-p322-interactive-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-p323-command-example": {
+        "blocks": [
+          "b-p323-command-example"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "c-listing1": {
+        "blocks": [
+          "c-listing1"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "d-listing2": {
+        "blocks": [
+          "d-listing2"
+        ],
+        "format": "h",
+        "joins": []
+      },
+      "d-listing3": {
+        "blocks": [
+          "d-listing3"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "d-listing4": {
+        "blocks": [
+          "d-listing4"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "d-listing5": {
+        "blocks": [
+          "d-listing5"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "d-listing6": {
+        "blocks": [
+          "d-listing6"
+        ],
+        "format": "c",
+        "joins": [],
+        "start_at_row": {
+          "first": "#include <dir.h>",
+          "previous": "    }",
+          "last": "        {"
+        }
+      },
+      "d-listing7": {
+        "blocks": [
+          "d-listing7"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "d-listing8": {
+        "blocks": [
+          "d-listing8"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "d-listing9": {
+        "blocks": [
+          "d-listing9"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "d-listing10": {
+        "blocks": [
+          "d-listing10"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "d-listing11": {
+        "blocks": [
+          "d-listing11"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "d-listing12": {
+        "blocks": [
+          "d-listing12"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "d-listing13": {
+        "blocks": [
+          "d-listing13"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "d-listing14": {
+        "blocks": [
+          "d-listing14"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "d-listing15": {
+        "blocks": [
+          "d-listing15"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "e-listing16": {
+        "blocks": [
+          "e-listing16"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "e-listing17": {
+        "blocks": [
+          "e-listing17"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "e-listing18": {
+        "blocks": [
+          "e-listing18"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "e-listing19": {
+        "blocks": [
+          "e-listing19"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "e-listing20": {
+        "blocks": [
+          "e-listing20"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "e-listing21": {
+        "blocks": [
+          "e-listing21"
+        ],
+        "format": "c",
+        "joins": []
+      }
+    },
+    "0019": {
+      "a-listing1": {
+        "blocks": [
+          "a-listing1"
+        ],
+        "format": "prg",
+        "joins": [
+          {
+            "match": "화일에서 메시지\n                                             출력",
+            "replacement": "화일에서 메시지 출력"
+          },
+          {
+            "match": "때 알려주는\n              함수",
+            "replacement": "때 알려주는 함수"
+          }
+        ]
+      },
+      "a-p341-dos": {
+        "blocks": [
+          "a-p341-dos"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p342-config": {
+        "blocks": [
+          "a-p342-config"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-p346-shell-example": {
+        "blocks": [
+          "b-p346-shell-example"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-p347-plink-command": {
+        "blocks": [
+          "b-p347-plink-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-p347-tlink-command": {
+        "blocks": [
+          "b-p347-tlink-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-p347-cl-code": {
+        "blocks": [
+          "b-p347-cl-code"
+        ],
+        "format": "bat",
+        "joins": [
+          {
+            "match": "LIB CLIPPER,\nEXTEND",
+            "replacement": "LIB CLIPPER, EXTEND"
+          }
+        ]
+      },
+      "b-p347-tl-code": {
+        "blocks": [
+          "b-p347-tl-code"
+        ],
+        "format": "bat",
+        "joins": [
+          {
+            "match": "clipper +\nextend",
+            "replacement": "clipper + extend"
+          }
+        ]
+      }
+    },
+    "0021": {
+      "a-p351-config": {
+        "blocks": [
+          "a-p351-config"
+        ],
+        "format": "sys",
+        "joins": []
+      }
+    },
+    "0024": {
+      "p381-listing": {
+        "blocks": [
+          "p381-listing"
+        ],
+        "format": "c",
+        "joins": []
+      }
+    },
+    "0026": {
+      "a-p391-sys-command": {
+        "blocks": [
+          "a-p391-sys-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p392-setbk-command": {
+        "blocks": [
+          "a-p392-setbk-command"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    }
+  },
+  "reference_block_order": {
+    "0008": [
+      "a-example",
+      "a-constexam",
+      "a-p235-constexam-usage",
+      "a-p236-inheritance",
+      "a-p236-int-initializer",
+      "a-p236-member-initializer",
+      "a-p236-out-of-line",
+      "a-p236-build",
+      "a-p237-lifecycle",
+      "a-p237-lifecycle-output",
+      "a-block-scope-example",
+      "a-p237-malloc",
+      "a-p238-new-delete",
+      "a-p238-delete-array-template",
+      "a-p238-reference",
+      "a-p239-swap-pointer",
+      "a-p239-swap-reference",
+      "a-p239-swap-call",
+      "a-p239-scanf",
+      "b-p240-reftest",
+      "b-p240-parameter-bindings",
+      "b-p240-dynamic-reference",
+      "b-p240-initialization",
+      "b-p240-const-prototype"
+    ],
+    "0015": [
+      "p284-listing4-code",
+      "p284-listing5-code",
+      "p285-combine-code",
+      "p285-listing6-code",
+      "p286-listing7-a-code",
+      "p286-listing7-b-code",
+      "multi-program"
+    ],
+    "0017": [
+      "p293-link-command",
+      "p293-example-call",
+      "menusys-program",
+      "menusys-header",
+      "dbase-program"
+    ],
+    "0019": [
+      "a-p341-dos",
+      "a-p342-config",
+      "a-listing1",
+      "b-p346-shell-example",
+      "b-p347-plink-command",
+      "b-p347-tlink-command",
+      "b-p347-cl-code",
+      "b-p347-tl-code"
+    ]
+  }
+}

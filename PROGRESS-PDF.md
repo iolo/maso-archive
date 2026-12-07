@@ -1,5 +1,24 @@
 # PDF restoration progress
 
+## September 1991 logical listings · 2026-12-07
+
+All 111 archived code blocks across 13 articles have reader exports.
+Five joins recover three comment continuations and the final library
+argument in each of the two page 347 batch files. In MAYONET Listing 6
+(page 333), the archived block begins with the body of a loop and ends
+with its opening brace. The export begins with the includes and the
+definition of receive(), then places the body inside its loop. Both
+original column regions remain linked from article 0018. The BASIC
+interpreter sample retains unnumbered statements between its numbered
+subroutine entry points. The emitted intermediate code and sample run
+remain in their own transcript.
+
+Four articles use a reference download order recorded in the archived
+listing indexes. All reference download digests verified. All 111 reader
+displays, clipboard copies and downloads matched the export files at a
+320-pixel viewport. Source glyph qualifications and partial listings
+remain available in the article records. Program execution was untested.
+
 ## August 1991 logical listings · 2026-12-07
 
 The first pass covers 21 paper transcription blocks in articles 0003, 0011,

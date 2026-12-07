@@ -706,6 +706,15 @@ def export(plan, output, reader=None):
                     if not source['text'].rstrip('\n').endswith('\n' + prefix['text']):
                         raise ValueError(f'Preceding listing fragment differs: {group}')
                     text = prefix['text'] + '\n' + text
+                if 'start_at_row' in spec:
+                    pivot = spec['start_at_row']
+                    rows = text.rstrip('\n').split('\n')
+                    if rows.count(pivot['first']) != 1:
+                        raise ValueError(f'Ambiguous column boundary: {group}')
+                    first = rows.index(pivot['first'])
+                    if not first or rows[first - 1] != pivot['previous'] or rows[-1] != pivot['last']:
+                        raise ValueError(f'Column boundary differs: {group}')
+                    text = '\n'.join(rows[first:] + rows[:first]) + '\n'
                 text = apply_joins(text, spec, group)
                 if 'annotation_suffixes' in spec or 'omit_rows' in spec:
                     text = logical_text([{'text': text}], spec)
