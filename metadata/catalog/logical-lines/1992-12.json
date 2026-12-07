@@ -391,8 +391,8 @@
           },
           {
             "decision": "Join",
-            "match": "        if(c<0 || c>9999)\n          { c=get_string(infile,dat);\n            if(c==EOF){ farfree((void far *)pp);\nreturn(NULL); }",
-            "replacement": "        if(c<0 || c>9999)\n          { c=get_string(infile,dat);\n            if(c==EOF){ farfree((void far *)pp); return(NULL); }",
+            "match": "        if(c<0 || c>9999)\n          { c=get_string(infile,dat);\n            if(c==EOF){ farfree((void far *)pp);\nreturn(NULL); }\n            continue;\n          }\n        else pp->cycle_no=c;",
+            "replacement": "        if(c<0 || c>9999)\n          { c=get_string(infile,dat);\n            if(c==EOF){ farfree((void far *)pp); return(NULL); }\n            continue;\n          }\n        else pp->cycle_no=c;",
             "reason": "The flush-left continuation completes the same declaration, call or compact branch as its preceding row."
           },
           {
@@ -635,8 +635,8 @@
           },
           {
             "decision": "Join",
-            "match": "degree[d_index +\n1]",
-            "replacement": "degree[d_index + 1]",
+            "match": "                        s->angle[b_index] = degree[d_index +\n1];",
+            "replacement": "                        s->angle[b_index] = degree[d_index + 1];",
             "reason": "The flush-left fragment completes the preceding argument, comparison, index or assignment."
           },
           {
@@ -763,8 +763,8 @@
           },
           {
             "decision": "Join",
-            "match": "number =\ns->stroke",
-            "replacement": "number = s->stroke",
+            "match": "                        r->result[k].number =\ns->stroke[i].D_max;",
+            "replacement": "                        r->result[k].number = s->stroke[i].D_max;",
             "reason": "The flush-left fragment completes the preceding argument, comparison, index or assignment."
           },
           {
@@ -811,8 +811,8 @@
           },
           {
             "decision": "Join",
-            "match": "\n\ns->stroke[i].direct[",
-            "replacement": "\ns->stroke[i].direct[",
+            "match": "j] =\n\ns->stroke[i].direct[\nj];",
+            "replacement": "j] =\ns->stroke[i].direct[\nj];",
             "reason": "Archived logical_listing_row_index groups the continuation under printed label 36."
           },
           {
@@ -840,8 +840,8 @@
           },
           {
             "decision": "Join",
-            "match": "분\n할하는",
-            "replacement": "분할하는",
+            "match": "D—투영일 때 라인 함수. 선분의 길이와 _detail의 값에 비례해서 분\n할하는 개수가 늘어난다. 일정한 개수로 분할하는 것보다 좀 더 효율적",
+            "replacement": "D—투영일 때 라인 함수. 선분의 길이와 _detail의 값에 비례해서 분할하는 개수가 늘어난다. 일정한 개수로 분할하는 것보다 좀 더 효율적",
             "reason": "The Korean description continues within the same function entry."
           },
           {
@@ -858,8 +858,8 @@
           },
           {
             "decision": "Join",
-            "match": "그래픽\n모드",
-            "replacement": "그래픽 모드",
+            "match": "initgraph와 변수의 쓰임이 같다. gd는 그래픽 디바이스, gm은 그래픽\n모드, path는 BGI 드라이버가 있는 디렉토리까지의 경로이다.",
+            "replacement": "initgraph와 변수의 쓰임이 같다. gd는 그래픽 디바이스, gm은 그래픽 모드, path는 BGI 드라이버가 있는 디렉토리까지의 경로이다.",
             "reason": "The Korean description continues within the same function entry."
           },
           {
@@ -870,8 +870,8 @@
           },
           {
             "decision": "Join",
-            "match": "호출한\n다",
-            "replacement": "호출한다",
+            "match": "_fov에만 값을 직접 대입하는 이유는 setproject()가 제일 먼저 실행되어야 하는데 setproject() 함수는 setfov() 함수를 내부에서 호출한\n다. 그 때 _fov의 값은 미정 상태이기 때문이다.",
+            "replacement": "_fov에만 값을 직접 대입하는 이유는 setproject()가 제일 먼저 실행되어야 하는데 setproject() 함수는 setfov() 함수를 내부에서 호출한다. 그 때 _fov의 값은 미정 상태이기 때문이다.",
             "reason": "The Korean description continues within the same function entry."
           },
           {
@@ -894,8 +894,8 @@
           },
           {
             "decision": "Join",
-            "match": "행\n렬을",
-            "replacement": "행렬을",
+            "match": "카메라의 위치와 목표점을 정한다. 그리고 시좌표로 변환하기 위한 행\n렬을 구한다. 변환 행렬을 구하는 방법은 다른 책을 참고하기 바란다.",
+            "replacement": "카메라의 위치와 목표점을 정한다. 그리고 시좌표로 변환하기 위한 행렬을 구한다. 변환 행렬을 구하는 방법은 다른 책을 참고하기 바란다.",
             "reason": "The Korean description continues within the same function entry."
           },
           {
@@ -930,8 +930,8 @@
           },
           {
             "decision": "Join",
-            "match": "없\n다",
-            "replacement": "없다",
+            "match": "D—투영에서 선분을 분할하는 정도를 결정한다. detail 값이 클수록 선이 매끄럽게 되나, 4 이상일 경우는 속도만 느려질 뿐 이득이 별로 없\n다.",
+            "replacement": "D—투영에서 선분을 분할하는 정도를 결정한다. detail 값이 클수록 선이 매끄럽게 되나, 4 이상일 경우는 속도만 느려질 뿐 이득이 별로 없다.",
             "reason": "The Korean description continues within the same function entry."
           },
           {
@@ -2330,8 +2330,8 @@
           },
           {
             "decision": "Join",
-            "match": "    while (*t!='!'&& *t!='>'&& *t!='<'&& *t!='=' &&\n*t!=NULL)",
-            "replacement": "    while (*t!='!'&& *t!='>'&& *t!='<'&& *t!='=' && *t!=NULL)",
+            "match": "    cl[0] = ct;\n    while (*t!='!'&& *t!='>'&& *t!='<'&& *t!='=' &&\n*t!=NULL)",
+            "replacement": "    cl[0] = ct;\n    while (*t!='!'&& *t!='>'&& *t!='<'&& *t!='=' && *t!=NULL)",
             "reason": "The archived row index assigns this unnumbered continuation to printed label 0515. The continuation completes the expression on that row."
           },
           {

@@ -10403,3 +10403,11 @@ sensor_date.da_day branch identifies the Join at row 320. Extended both
 catalog matches with their original surrounding statements. Replayed the
 ordered recipe against the two restored source blocks and verified the
 same logical text and unique reader locations for both decisions.
+
+December 1992 articles 0011, 0012, 0013 and 0023. Located the ten
+remaining repeated Join replacements in the paper reader inventory.
+Restored neighboring rows distinguish the similar numeric checks in
+Listing 4, three stroke and degree expressions, five Korean phrases
+in the function catalogue and the shell comparison loop. Replayed
+the decisions in source order for all five exports. Each extended
+replacement occurs exactly once and preserves the existing logical text.
