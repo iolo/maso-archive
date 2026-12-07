@@ -6086,3 +6086,10 @@ definition spreads its keyword arguments over separate rows, while
 move: x1 and: y1 is a single method header. The employee class sketch
 has separate abbreviated method declarations, each ending in an
 ellipsis. Regeneration reproduced all 19 December reader projections.
+
+October 1987 article 0050, METAFONT examples. The three archived code
+items correspond to the line, heart and erasing-pen exports. Keep all
+16 internal breaks. The heart pairs the x and y equations on each of
+five rows, then draws the two halves on separate rows that meet at
+point 5. The erasing pen's five coordinate pairs belong to one pen
+definition. Regeneration reproduced all 24 October reader projections.

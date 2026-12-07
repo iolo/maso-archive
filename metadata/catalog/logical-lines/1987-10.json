@@ -1982,19 +1982,40 @@
         "items": [
           "linecode"
         ],
-        "format": "mf"
+        "format": "mf",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "x1 = x4 = 0;\nx2 = x5 = d;\nx3 = x6 = 2d;\ny1 = y2 = y3 = h;\ny4 = y5 = y6 = 0;\ncpen;  9 draw 1..6;",
+            "reason": "Each coordinate equation ends at its semicolon. The pen selection and drawing command share the final row."
+          }
+        ]
       },
       "heartcode": {
         "items": [
           "heartcode"
         ],
-        "format": "mf"
+        "format": "mf",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "x1 = 100;       y1 = 162;\nx2 = 200 - x8 = 140;  y2 = y8 = 178;\nx3 = 200 - x7 = 185;  y3 = y7 = 125;\nx4 = 200 - x6 = 161;  y4 = y6 = 57;\nx5 = 100;       y5 = 0;\ndraw 1{50,40}..2..3..4..5{-50,-36};\ndraw 5{-50,36}..6..7..8..1{50,-40}.",
+            "reason": "The x and y equations for each control point share a row. The two complete draw commands meet at point 5 and occupy separate rows."
+          }
+        ]
       },
       "erasecode": {
         "items": [
           "erasecode"
         ],
-        "format": "mf"
+        "format": "mf",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "x1 = 0;    y1 = -20;\nx2 = 50;   y2 = 0;\nx3 = 100;  y3 = 20;\ncpen; 150 draw 2;\nepen(0,0)(-1,1)(-2,2)(-3,3)(-4,4)#;\ndraw 1..3.",
+            "reason": "The first three rows pair x and y assignments. The circular pen command, the erasing pen definition and the final draw are separate rows."
+          }
+        ]
       }
     },
     "0051": {
