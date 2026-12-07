@@ -1119,7 +1119,8 @@
           "50 PRINT FNA(E):END"
         ],
         "from_figure_caption": true,
-        "format": "bas"
+        "format": "bas",
+        "boundary_review": "Keep all 4 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 50."
       },
       "screen-korean-basic": {
         "region": "screen",
@@ -1131,7 +1132,8 @@
           "50 표시 함수A(E):끝"
         ],
         "from_figure_caption": true,
-        "format": "bas"
+        "format": "bas",
+        "boundary_review": "Keep all 4 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 50."
       },
       "screen-session": {
         "region": "screen",

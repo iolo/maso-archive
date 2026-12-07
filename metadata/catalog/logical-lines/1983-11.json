@@ -40,14 +40,16 @@
         "annotation_suffixes": [
           "                    ← 새로 추가된 행",
           " ← 새로 추가된 행"
-        ]
+        ],
+        "boundary_review": "Keep all 4 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 30."
       },
       "segment-02-renumbering-after": {
         "blocks": [
           "segment-02-renumbering-after"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 4 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 50."
       }
     },
     "0012": {
@@ -256,7 +258,8 @@
           "variant-125-130"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 1 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 125 through 130."
       },
       "variant-330": {
         "blocks": [
@@ -286,7 +289,8 @@
             "match": "520 IFB<0.2THENCURSOR0,2:PRINT\n    \"GAME OVER-\";INT(S):GOTO540",
             "replacement": "520 IFB<0.2THENCURSOR0,2:PRINT \"GAME OVER-\";INT(S):GOTO540"
           }
-        ]
+        ],
+        "boundary_review": "Keep all 34 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 590."
       }
     },
     "0015": {
@@ -301,7 +305,8 @@
             "match": "240 IF X>9 THEN PRINT \"OUT OF RANGE!!!\":\n    GOTO 220",
             "replacement": "240 IF X>9 THEN PRINT \"OUT OF RANGE!!!\": GOTO 220"
           }
-        ]
+        ],
+        "boundary_review": "Keep all 50 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 480."
       }
     },
     "0016": {
@@ -981,7 +986,8 @@
             "match": "1806 E = A:H = B:A = A1:B = B1:I =\n     I + 15: GOTO 1750",
             "replacement": "1806 E = A:H = B:A = A1:B = B1:I = I + 15: GOTO 1750"
           }
-        ]
+        ],
+        "boundary_review": "Keep all 72 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 1880."
       }
     },
     "0019": {
@@ -1766,7 +1772,8 @@
             "match": "1500 PRINT \" COMPETENT      MEDICAL ADVICE.\": PRINT : PRINT \"THIS COMPUTER PROGRAM IS NOT\n     A\"",
             "replacement": "1500 PRINT \" COMPETENT      MEDICAL ADVICE.\": PRINT : PRINT \"THIS COMPUTER PROGRAM IS NOT A\""
           }
-        ]
+        ],
+        "boundary_review": "Keep all 140 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 1520."
       }
     },
     "0021": {
@@ -2033,7 +2040,8 @@
             "match": "290 DATA \"BOOKS NOTABLE FOR BINDINGS\",\"NOTABLE ILLUST & MATLS\",\"NOTABLE OWNERSHIP OR ORIGIN\",\"WORKS NOTABLE FOR CONTENT\",\"BOOKS NOTABLE FOR FO\n    RMAT\"",
             "replacement": "290 DATA \"BOOKS NOTABLE FOR BINDINGS\",\"NOTABLE ILLUST & MATLS\",\"NOTABLE OWNERSHIP OR ORIGIN\",\"WORKS NOTABLE FOR CONTENT\",\"BOOKS NOTABLE FOR FORMAT\""
           }
-        ]
+        ],
+        "boundary_review": "Keep all 27 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 290."
       },
       "sc-seq-list-1": {
         "blocks": [
@@ -2318,7 +2326,8 @@
             "match": "290 DATA \"ITALY\",\"SPAIN & PORTUGAL\",\"RUSSIA & FINLAND\",\" SCANDANAVIA\",\"OTHER GEOGRAPHIC\n    AL AREAS\"",
             "replacement": "290 DATA \"ITALY\",\"SPAIN & PORTUGAL\",\"RUSSIA & FINLAND\",\" SCANDANAVIA\",\"OTHER GEOGRAPHICAL AREAS\""
           }
-        ]
+        ],
+        "boundary_review": "Keep all 27 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 290."
       },
       "sc-seq-list-2": {
         "blocks": [
@@ -2636,7 +2645,8 @@
             "match": "290 DATA \"ZOROASTRIANISM\",\"JUDAISM\",\"ISLAM & RELIGIONS DERIVED FROM IT\",\"*\",\"OTHER RELI\n    GIONS\"",
             "replacement": "290 DATA \"ZOROASTRIANISM\",\"JUDAISM\",\"ISLAM & RELIGIONS DERIVED FROM IT\",\"*\",\"OTHER RELIGIONS\""
           }
-        ]
+        ],
+        "boundary_review": "Keep all 27 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 290."
       },
       "sc-seq-list-3": {
         "blocks": [
@@ -2925,7 +2935,8 @@
             "match": "290 DATA \"ETIQUETTE (MANNERS)\",\"* \",\"* \",\"FOLKLORE\",\"CUSTO\n    MS OF WAR & DIPLOMACY\"",
             "replacement": "290 DATA \"ETIQUETTE (MANNERS)\",\"* \",\"* \",\"FOLKLORE\",\"CUSTOMS OF WAR & DIPLOMACY\""
           }
-        ]
+        ],
+        "boundary_review": "Keep all 27 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 290."
       },
       "sc-seq-list-4": {
         "blocks": [
@@ -3202,7 +3213,8 @@
             "match": "290 DATA \"SINO-TIBETAN & OTHER\",\"AFRICAN LANGS\",\"N AMER NATIVE LANGS\",\"S AMER NATIVE L\n    ANGS\",\"OTHER LANGS\"",
             "replacement": "290 DATA \"SINO-TIBETAN & OTHER\",\"AFRICAN LANGS\",\"N AMER NATIVE LANGS\",\"S AMER NATIVE LANGS\",\"OTHER LANGS\""
           }
-        ]
+        ],
+        "boundary_review": "Keep all 27 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 290."
       },
       "sc-seq-list-5": {
         "blocks": [
@@ -3479,7 +3491,8 @@
             "match": "290 DATA \"OTHER INVERTEBRATES\",\"CHORDATA\",\"COLD BLOODED VERTEBRATES\",\"AVES(BIRDS)\",\"MAM\n    MALIA\"",
             "replacement": "290 DATA \"OTHER INVERTEBRATES\",\"CHORDATA\",\"COLD BLOODED VERTEBRATES\",\"AVES(BIRDS)\",\"MAMMALIA\""
           }
-        ]
+        ],
+        "boundary_review": "Keep all 27 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 290."
       },
       "sc-seq-list-6": {
         "blocks": [
@@ -3801,7 +3814,8 @@
             "match": "290 DATA \"ROOFING\",\"UTILITIES\",\"HVAC\",\"DETAIL FINISHING\",\"*\n    \"",
             "replacement": "290 DATA \"ROOFING\",\"UTILITIES\",\"HVAC\",\"DETAIL FINISHING\",\"*\""
           }
-        ]
+        ],
+        "boundary_review": "Keep all 27 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 290."
       },
       "sc-seq-list-7": {
         "blocks": [
@@ -4355,7 +4369,8 @@
             "match": "290 DATA \"SIND-TIBETAN & OTHER ASIAN\",\"AFRICAN LITS\",\"N AMER NATIVE LITS\",\"S AMER NATIV\n    E LITS\",\"OTHER LITS\"",
             "replacement": "290 DATA \"SIND-TIBETAN & OTHER ASIAN\",\"AFRICAN LITS\",\"N AMER NATIVE LITS\",\"S AMER NATIVE LITS\",\"OTHER LITS\""
           }
-        ]
+        ],
+        "boundary_review": "Keep all 27 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 290."
       },
       "sc-seq-list-9": {
         "blocks": [
@@ -4604,7 +4619,8 @@
             "match": "290 DATA \"NEW GUINEA\",\"OTHER PRTS OF PACFC-POLYNSIA\",\"ATLANTIC O ISL\",\"ARCTIC ISLANDS & ANTARCTICA\",\"EXTRATERRESTRIA\n    L WORLDS\"",
             "replacement": "290 DATA \"NEW GUINEA\",\"OTHER PRTS OF PACFC-POLYNSIA\",\"ATLANTIC O ISL\",\"ARCTIC ISLANDS & ANTARCTICA\",\"EXTRATERRESTRIAL WORLDS\""
           }
-        ]
+        ],
+        "boundary_review": "Keep all 27 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 290."
       },
       "catalog-master": {
         "blocks": [
@@ -5140,7 +5156,8 @@
             "match": "930 PRINT \"NO BOOK RECORDS FOUND ON THIS DISK\": FOR K = 1 TO\n    2000: NEXT K",
             "replacement": "930 PRINT \"NO BOOK RECORDS FOUND ON THIS DISK\": FOR K = 1 TO 2000: NEXT K"
           }
-        ]
+        ],
+        "boundary_review": "Keep all 94 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 950."
       },
       "catalog-bookshelf": {
         "blocks": [
@@ -7812,7 +7829,8 @@
             "match": "2430 BEEP 3, 0:LINE (215, 60) - (245, 100),\n    4, BF:FORK =0TO500 : NEXT",
             "replacement": "2430 BEEP 3, 0:LINE (215, 60) - (245, 100),4, BF:FORK =0TO500 : NEXT"
           }
-        ]
+        ],
+        "boundary_review": "Keep all 49 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 2000 through 2490."
       }
     },
     "0024": {
@@ -7847,7 +7865,8 @@
             "match": "1735 IF K4>100 THEN LOCATE 18,8:PRINT\"       \"\n    :GOTO 1730",
             "replacement": "1735 IF K4>100 THEN LOCATE 18,8:PRINT\"       \":GOTO 1730"
           }
-        ]
+        ],
+        "boundary_review": "Keep all 243 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 3560."
       }
     },
     "0025": {
@@ -7999,7 +8018,8 @@
             "match": "10840 FOR I = 1 TO 4:A = INT (C(I) / 10000):A(I) = C(I) - A * 10000:C(I + 1) = C\n    (I + 1) + A: NEXT",
             "replacement": "10840 FOR I = 1 TO 4:A = INT (C(I) / 10000):A(I) = C(I) - A * 10000:C(I + 1) = C(I + 1) + A: NEXT"
           }
-        ]
+        ],
+        "boundary_review": "Keep all 85 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10000 through 10850."
       }
     },
     "0026": {
@@ -8622,7 +8642,8 @@
             "match": "436 PRINT : PRINT \"        CONTAINING    (\"V(3)\",\"V(4)\")\":\n    RETURN",
             "replacement": "436 PRINT : PRINT \"        CONTAINING    (\"V(3)\",\"V(4)\")\":RETURN"
           }
-        ]
+        ],
+        "boundary_review": "Keep all 183 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 100 through 436."
       }
     },
     "0028": {
@@ -8790,7 +8811,8 @@
             "match": "2690 DATA \"Did you like that Italian    ice cream?                      Yes. Can I have ----- ?\",\"extras\",\"a few more\",\"a little more\",\"more so\",\"C\",\"A LITTLE MO\nRE\"",
             "replacement": "2690 DATA \"Did you like that Italian    ice cream?                      Yes. Can I have ----- ?\",\"extras\",\"a few more\",\"a little more\",\"more so\",\"C\",\"A LITTLE MORE\""
           }
-        ]
+        ],
+        "boundary_review": "Keep all 200 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 5 through 3000."
       }
     },
     "0029": {
@@ -8991,7 +9013,8 @@
             "match": "570 LABEL \"L-DELETE\":T1=32-SX%:TC$=SCRN$(SX%,SY%,T1):IF SX%>S1% THEN SX%=SX%-1:T\nC$=TC$+\" \"",
             "replacement": "570 LABEL \"L-DELETE\":T1=32-SX%:TC$=SCRN$(SX%,SY%,T1):IF SX%>S1% THEN SX%=SX%-1:TC$=TC$+\" \""
           }
-        ]
+        ],
+        "boundary_review": "Keep all 129 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 1300."
       }
     },
     "0031": {
@@ -9007,28 +9030,32 @@
           "segment-01-direct-memory-10-90"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 8 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 90."
       },
       "segment-01-bit-pattern-1-80": {
         "blocks": [
           "segment-01-bit-pattern-1-80"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 9 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 1 through 80."
       },
       "segment-01-colors-1-60": {
         "blocks": [
           "segment-01-colors-1-60"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 7 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 1 through 60."
       },
       "segment-01-mixed-colors-1-60": {
         "blocks": [
           "segment-01-mixed-colors-1-60"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 7 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 1 through 60."
       },
       "segment-02-line-command-1": {
         "blocks": [
@@ -9056,14 +9083,16 @@
           "segment-02-hcolor-settings-1-60"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 7 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 1 through 60."
       },
       "segment-02-hcolor-improved-1-50": {
         "blocks": [
           "segment-02-hcolor-improved-1-50"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 6 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 1 through 50."
       },
       "segment-02-animated-squares-1-170": {
         "blocks": [
@@ -9087,7 +9116,8 @@
             "match": "110 HPLOT 140-A, 96-A TO 140+A, 96-A TO 140+A, 96+A TO 140-A, 96+A\n    TO 140-A, 96-A",
             "replacement": "110 HPLOT 140-A, 96-A TO 140+A, 96-A TO 140+A, 96+A TO 140-A, 96+A TO 140-A, 96-A"
           }
-        ]
+        ],
+        "boundary_review": "Keep all 17 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 1 through 170."
       },
       "segment-02-memory-peek-110-130": {
         "block": "segment-02-memory-peek-110-130",
@@ -9096,7 +9126,8 @@
           3
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 2 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 110 through 130."
       },
       "segment-02-memory-initialize-commands": {
         "blocks": [
@@ -9110,7 +9141,8 @@
           "segment-02-memory-subroutine-1-140"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 15 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 1 through 140."
       }
     },
     "0034": {
@@ -9618,7 +9650,8 @@
           "program-1"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 28 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 100 through 380."
       },
       "program-1-output": {
         "blocks": [
@@ -9637,7 +9670,8 @@
             "match": "170 IF J>15 THEN J=2*INT(I/2)+1 ELSE\n    J=2*INT(I/4)+1",
             "replacement": "170 IF J>15 THEN J=2*INT(I/2)+1 ELSE J=2*INT(I/4)+1"
           }
-        ]
+        ],
+        "boundary_review": "Keep all 30 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 320."
       },
       "program-2-output": {
         "blocks": [
@@ -9700,7 +9734,8 @@
             "match": "18 PRINT@(6,40),\"FIRST NAME\":PRINT@(6,53),\"..........\":PRINT@(6,53),;:LINEINPUTS\n$:IFLEN(S$)<=10THEN20",
             "replacement": "18 PRINT@(6,40),\"FIRST NAME\":PRINT@(6,53),\"..........\":PRINT@(6,53),;:LINEINPUTS$:IFLEN(S$)<=10THEN20"
           }
-        ]
+        ],
+        "boundary_review": "Keep all 12 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 8 through 20."
       },
       "segment-01-last-one-menu": {
         "blocks": [

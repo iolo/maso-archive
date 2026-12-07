@@ -9177,3 +9177,8 @@ September 1984 애플 한글 has 1,088 such breaks from 0800 through 2A00.
 Its two previously reported glyph disagreements remain unverified.
 All 1,847 downloads rebuilt from the eleven affected catalogs matched
 their collection reader entries.
+
+November and December 1983 numbered BASIC review. Recorded 1,679 Keep
+boundaries in 35 November listings and eight in two December listings.
+Every reviewed export has an increasing BASIC statement number on each
+row. All 198 rebuilt downloads matched their collection reader entries.
