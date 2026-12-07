@@ -7069,3 +7069,10 @@ runs continuously from line 1 through 1916, and the article 0022
 excerpt runs from 214 through 236. Both listings in article 0010
 advance by ten below the object-code column heading. All 25 April
 reader outputs matched after regeneration.
+
+April 1987 articles 0001, 0003 and 0022, five listings. Keep the
+trace instructions and register snapshots on their addressed rows,
+and the QuickBASIC function statements and include directives on
+their own rows. Both hex dumps advance by eight throughout. The
+two-byte row at 95B0 ends at the requested 95B1. All 25 April
+reader outputs matched after regeneration.
