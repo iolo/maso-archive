@@ -7735,3 +7735,12 @@ a union and then a tagged union. Keep each definition separate at its
 closing declarator. The final output example retains each conditional
 and its indented printf statement. See the
 [restored lesson](archive/scans/1987-09/restoration/whole-issue/articles/0006/reading.json).
+
+August 1987 article 0002. Thirteen inline C examples now have exports.
+The text compares grouped and flat initializers with both complete and
+partial data. Keep each nested brace group on its own row and each
+alternative in its own file. The two strlen examples likewise define
+alternative implementations. Preserve their original variable case
+and the semicolon following the array version's for loop. The old-style
+main declaration includes the article's Korean function-body placeholder.
+See the [restored lesson](archive/scans/1987-08/restoration/whole-issue/articles/0002/reading.json).
