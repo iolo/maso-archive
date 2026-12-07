@@ -434,7 +434,14 @@
           "a-example1"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "int nComDev;\n\nnComDev = OpenComm(................\"COM1\", 2048, 2048);\nif (nComDev <0)\n  Error(); // 에러 처리",
+            "reason": "The declaration and blank separator precede the OpenComm assignment, error test and indented error handler."
+          }
+        ]
       },
       "a-example2": {
         "blocks": [
@@ -446,6 +453,13 @@
             "match": "발생한 데이터를\n  재배치 시킬",
             "replacement": "발생한 데이터를 재배치 시킬"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "typedef struct tagDCB          /* dcb */\n[\n  BYTE Id;                    // 통신 포트의 디바이스 핸들\n  UINT BaudRate;              // 통신 포트 속도\n  BYTE ByteSize;              // 데이터 비트 크기(4~8)\n  BYTE Parity;                // 패리티 체크\n  BYTE StopBits;              // 중지비트(1, 1.5, 2)\n  UINT RlsTimeout;            // RLSD 타임 아웃\n  UINT CtsTimeout;            // CTS 타임 아웃\n  UINT DsrTimeout;            // DSR 타임 아웃\n  UINT fBinary :1;            // 2진 모드\n  UINT fRtsDisable :1;        // RTS 신호의 사용 여부\n  UINT fParity :1;            // 패리티 체크 사용 여부\n  UINT fOutxCtsFlow :1; // CTS 핸드 쉐이킹(Handshaking)\n  UINT fOutxDsrFlow :1;       // DSR 핸드 쉐이킹\n  UINT fDummy :2;\n  UINT fDtrDisable :1;        // DTR 신호 사용 여부\n  UINT fOutX :1;              // 전송 X-ON/X-OFF 사용 여부\n  UINT fInX :1; /             / 수신 X-ON/X-OFF 사용 여부\n  UINT fPeChar :1;            // 패리티 에러가 발생한 데이터를 재배치 시킬 것인가?\n  UINT fNull :1;              // NULL 문자 무시?\n  UINT fChEvt :1;             // Rx 문자 사용 여부\n  UINT fDtrflow :1;           // 수신 시 DTR 핸드 쉐이킹\n  UINT fRtsflow :1;           // 수신 시 RTS 핸드 쉐이킹\n  UINT fDummy2 :1;\n  char XonChar;              // Tx와 Rx를 X-ON 문자로 한다.\n  char XoffChar;             // Tx와 Rx를 X-OFF 문자로 한다.\n  UINT XonLim;               // XOn 시작\n  UINT XoffLim;              // XOff 시작\n  char PeChar;               // 패리티 에러 재배치 시 사용\n  char EofChar;              // 데이터의 끝으로 받아들일 문자\n  char EvtChar;              // 이벤트를 발생시킬 문자\n  UINT TxDelay;              // 사용되지 않는다.\n] DCB;",
+            "reason": "The DCB declaration places one field on each row between the opening delimiter and the closing typedef name. Many field descriptions begin with a line comment."
+          }
         ]
       },
       "a-example4": {
@@ -453,35 +467,80 @@
           "a-example4"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "int GetCommState(idComDev, lpDCB)\n현재 통신 포트의 상태를 구한다.\n\nint idComDev // 통신 포트의 핸들\nDCB FAR* lpDCB // DCB 구조체의 주소\n\n// 리턴값: 성공하면 0을, 실패하면 0보다 작은 값을 리턴한다.\n\nint BuildCommDCB(lpszDef, lpDCB)\n// lpszDef로 지정한 값으로 DCB를 만든다.\n\nLPCSTR lpszDef // 디바이스 초기화 문자열\nDCB FAR* lpDCB // DCB 구조체의 주소\n\n// 리턴값: 성공하면 0을, 실패하면 -1을 리턴한다.",
+            "reason": "The two function entries each start with a signature and description, followed by separate parameter and return-value rows."
+          }
+        ]
       },
       "a-example5": {
         "blocks": [
           "a-example5"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "int nComDev;\nint nErr;\nDCB CommDCB;\n\nnErr = OpenComm(\"COM2\", 2048, 2048); // 통신 포트를 연다.\nif (nErr <0) // 성공 여부 체크\n  Error(); // 에러 처리\nnComDev = nErr;\n\nnErr = BuildCommDCB(\"COM2:9600,n,8,1\", &CommDCB);",
+            "reason": "Declarations, the port-opening sequence and the blank separators precede the DCB setup call."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "nErr = BuildCommDCB(\"COM2:9600,n,8,1\", &CommDCB);\n            // DCB를 만든다.",
+            "reason": "In page 314 region a-example5 the call ends near the column edge and its comment follows on an indented row. Other calls have trailing comments, but this complete comment could also stand alone."
+          },
+          {
+            "decision": "Keep",
+            "match": "            // DCB를 만든다.\nif (nErr <0) // 에러 체크\n  Error(); // 에러 처리\nCommDCB.Id = nComDev;\n\nnErr = SetCommState(&CommDCB) // 통신 포트 설정\nif (nErr <0) // 에러 체크\n  Error(); // 에러 처리",
+            "reason": "The comment ends before the next error test. Both error calls are indented beneath their tests and a blank row separates the two configuration stages."
+          }
+        ]
       },
       "a-example7": {
         "blocks": [
           "a-example7"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "int FlushComm(idComDev, fnQueue)\n// 지정한 idComDev의 입출력큐 내의 데이터를 모두 지운다.\n\nint idComDev // 디바이스 핸들\nint fnQueue // 삭제할 큐의 종류\n// 0이면 출력큐, 1이면 입력큐\n\n// 리턴값 = 0 : 함수 실행 성공\n// 리턴값 <0 : 디바이스 핸들이나 fnQueue값이 틀렸다.\n// 리턴값 >0 : 에러 발생.",
+            "reason": "The queue selector has its own value note. Each return case starts a fresh line comment."
+          }
+        ]
       },
       "a-example8": {
         "blocks": [
           "a-example8"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "int ReadComm(idComDev, lpvBuf, cbRead)\n// 통신 포트에서 데이터를 읽는다.\n\nint idComDev // 디바이스 핸들\nvoid FAR* lpvBuf // 데이터를 읽을 버퍼\nint cbRead // 읽을 데이터의 수\n\n// 리턴값: 읽은 바이트의 수를 리턴한다.\n//   만약 에러가 발생하면 음수를 리턴한다.\n//   25바이트를 읽었을 때 에러가 없다면 25를,\n//   읽는중에 에러가 발생하면 -25를 리턴한다.\n//   병렬 포트에서 데이터를 읽을 때는 항상 0을 리턴한다.",
+            "reason": "The ReadComm signature has three separate parameter entries. Every row of the return-value explanation starts its own line comment."
+          }
+        ]
       },
       "a-example9": {
         "blocks": [
           "a-example9"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "int WriteComm(nComDev, lpBuffer, cbWrite)\n// 데이터 블럭을 통신포트에 전송한다.\n\nint nComDev // 통신 포트 디바이스 핸들\nconst void FAR* lpBuffer // 전송할 데이터 버퍼의 주소\nint cbWrite // 전송할 데이터 버퍼의 크기\n\n// 리턴값: 전송한 바이트의 수를 리턴 한다.\n//   만약 에러가 발생하면 음수를 리턴 한다.\n//   25바이트를 전송했을 때 에러가 없다면 25를\n//  에러가 발생하면 -25를 리턴한다.",
+            "reason": "The WriteComm signature has three separate parameter entries. The two parts of the 25-byte example each start a line comment."
+          }
+        ]
       },
       "a-example10": {
         "blocks": [
@@ -493,6 +552,13 @@
             "match": "nReadNum = (CommStat.cbInQue >1024) ? 1024 : CommStat.\ncbInQue;",
             "replacement": "nReadNum = (CommStat.cbInQue >1024) ? 1024 : CommStat.cbInQue;"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "COMSTAT CommStat;\nint nReadNum;\nint nCommDev;\nchar szBuffer[1024];\nint nCommErr;\n.\n.\n.\n// WM_TIMER 메시지 발생\ncase WM_TIMER :\n// 통신 포트의 상태를 읽는다.\nGetCommError(nCommDev, &CommStat);\n// 입력큐가 비어 있으면 빠져나온다.\nif (CommStat.cbInQue ==0)\nbreak;\n// 입력큐 내의 데이터가 szBuffer의 크기보다 큰지 검사\nnReadNum = (CommStat.cbInQue >1024) ? 1024 : CommStat.cbInQue;\n\n// 통신 포트에서 데이터를 읽는다.\nnReadNum = ReadComm(nCommDev, szBuffer, nReadNum);\n// 읽은 데이터의 수가 음수면 에러가 발생한 경우다.\nif (nReadNum <0) [\n// nReadNum을 양수로 만든다.\nnReadNum = -nReadNum;\n// 에러 코드를 구한다.\nnCommErr = GetCommError(nCommDev, &CommStat);\n// 에러 처리\nError(nCommErr);\n]\n// 읽은 데이터를 처리한다.\nDispatch(szBuffer, nReadNum);\nbreak;",
+            "reason": "Declarations and omission rows precede the timer case. The handler alternates standalone comments with queue tests, reads, error handling and dispatch."
+          }
         ]
       },
       "a-example11": {
@@ -500,7 +566,14 @@
           "a-example11"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "FlushComm(hCommDev, 0); // 송신큐를 비운다.\nFlushComm(hCommDev, 1); // 수신큐를 비운다.\nCloseComm(hCommDev); // 통신 포트를 닫는다.",
+            "reason": "The two queue flushes and the port close each end with their own line comment."
+          }
+        ]
       },
       "a-example3-source": {
         "block": "a-example3",
@@ -509,7 +582,14 @@
           12
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "DCB ComDCB;\n\nComDCB.ID = nComDev; // OpenCom()으로 얻은 핸들로 지정한다.\nComDCB.BaudRate = CBR_9600; // 통신 포트 속도는 9600BPS\nComDCB.ByteSize = 8; // 데이터 비트 = 8비트\nComDCB.Parity = NOPARITY; // 패리티 체크는 하지 않음\nComDCB.StopBits = ONESTOPBIT; // 중지비트 = 1\n    .\n    .\n    .\nif (SetCommState(&ComDCB) <0) // 통신 포트 초기화\n  Error(); // 에러 처리",
+            "reason": "The port settings each have their own annotated assignment. Three omission rows precede the status test and indented error call."
+          }
+        ]
       },
       "a-example3-reference": {
         "block": "a-example3",
@@ -518,7 +598,14 @@
           19
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "int SetCommState(lpDCB)\n통신 포트를 lpDCB로 초기화한다.\n\nDCB FAR* lpDCB // DCB의 주소\n\n// 리턴값: 성공하면 0을, 실패하면 0보다 작은 값을 리턴한다.",
+            "reason": "The signature, description, parameter and return-value note occupy separate rows with blank separators."
+          }
+        ]
       }
     },
     "0030": {

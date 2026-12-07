@@ -8648,3 +8648,11 @@ a line comment. Joining those rows would put the next argument inside
 the preceding comment. Each TIA server row pairs a hostname with its
 address. Regenerated all 197 March reader entries and matched them
 against the collection reader.
+
+March 1995 article 0029, serial communications examples. Reviewed all
+147 internal boundaries in the 11 multiline exports. Keep 146, including
+the separately commented return cases for ReadComm and WriteComm. On
+page 314 the BuildCommDCB call ends near the right edge and its comment
+starts on an indented row. The page establishes where the comment was
+printed but leaves the intended break Uncertain. All 197 March reader
+entries reproduced the previous verified build.
