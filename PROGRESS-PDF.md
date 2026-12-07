@@ -8856,3 +8856,12 @@ The second memory range starts partway through the addressed row at
 the repeated address. In the help panel a blank row separates the
 sample command from the paragraph with existing Uncertain decisions.
 All 185 March reader entries matched after regeneration.
+
+March 1993 catalog export boundary review finished for all 185 entries.
+The four remaining article 0021 excerpts on pages 294 and 299–300 have
+122 additional Keep boundaries. Their comments align within printed
+rules inset from the column. On page 338 the declaration stands alone
+with surrounding white space. The trailing blank row in the archived
+text remains Uncertain. Matched every download to its reader entry,
+checked coverage of every surviving newline against the text matches
+or whole-listing reviews, and verified the collection reader projection.
