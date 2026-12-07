@@ -214,6 +214,31 @@
           "list6"
         ],
         "format": "txt"
+      },
+      "goto-token-scan": {
+        "region": "fig1",
+        "figure_rows": [
+          "1000 GOTO 5 4 3 A : PRINT \" A B"
+        ],
+        "format": "txt"
+      },
+      "data-quoted-colon": {
+        "region": "fig5",
+        "figure_rows": [
+          "10 DATA A,\"B:C\",D:PRINT \"EF\"",
+          "20 DATA X,\"YZ"
+        ],
+        "format": "bas"
+      },
+      "delimiter-tests": {
+        "region": "smallflow",
+        "figure_rows": [
+          "LDA ($B8),Y",
+          "BEQ $D9A2",
+          "CMP $0E",
+          "BEQ $D9A9"
+        ],
+        "format": "asm"
       }
     },
     "0007": {
@@ -451,6 +476,18 @@
           "dump2p115c3"
         ],
         "format": "txt"
+      },
+      "special-character-keystrokes": {
+        "region": "special",
+        "format": "txt",
+        "figure_rows": [
+          "10 PRINT \"12345",
+          "20 PRINT \"〈CTRL-P〉1〈CTRL-P〉2〈CTRL-P〉3〈CTRL-P〉4〈CTRL-P〉5"
+        ],
+        "input_evidence": {
+          "block": "cursor",
+          "excerpt": "다음에서 20번 행은 10번 행의 각 문자 앞에 〈CTRL-P〉를 입력시켜 특수문자를 출력한 것이다."
+        }
       }
     },
     "0012": {

@@ -7585,6 +7585,15 @@ preserve the Korean strings in both programs. June 1987 article 0019
 adds the D.BUG figure 7 session, including the mistyped PRIMT, and its
 final LIST result. October 1987 article 0012 provides the four numbered
 statements from the loop diagram, with the arrows preserved in the image.
-The July 1987 article 0011 special-character screenshot still requires
-glyph review. Its second PRINT line contains five visible marks after the
-quotation mark which are absent from the existing caption transcription.
+July 1987 article 0011 explains the five device-specific glyphs on page
+107. To enter line 20, the user presses CTRL-P before each of the digits
+1 through 5. The keystroke transcript records those inputs in the
+article’s notation. The figure preserves the shapes displayed by the
+editor. The glyphs’ Unicode equivalents remain uncertain.
+
+June 1987 article 0011 and July 1987 article 0006 now have six figure
+exports from the BASIC interpreter series. The DATA examples keep the
+colon inside the quoted field and the intentionally open final quotation.
+The GOTO examples preserve the separated tokens used by the diagrams.
+The two assembly tests retain the instruction and branch on separate
+lines as printed.

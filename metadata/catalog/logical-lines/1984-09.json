@@ -1022,6 +1022,53 @@
         "format": "bas",
         "joins": []
       }
+    },
+    "0030": {
+      "origin-example": {
+        "blocks": [
+          "p206-directives"
+        ],
+        "block_kind": "prose",
+        "excerpt": "ORG 1000H",
+        "format": "asm",
+        "joins": []
+      },
+      "equate-example": {
+        "blocks": [
+          "p206-directives"
+        ],
+        "block_kind": "prose",
+        "excerpt": "ABC EQU 0300H\nJP ABC",
+        "format": "asm",
+        "joins": []
+      },
+      "define-byte": {
+        "blocks": [
+          "p206-directives"
+        ],
+        "block_kind": "prose",
+        "excerpt": "SVA DEFB 10H",
+        "format": "asm",
+        "joins": []
+      },
+      "define-word": {
+        "blocks": [
+          "p206-directives"
+        ],
+        "block_kind": "prose",
+        "excerpt": "SVSP DEFW 8000H",
+        "format": "asm",
+        "joins": []
+      },
+      "reserve-buffer": {
+        "blocks": [
+          "p206-directives"
+        ],
+        "block_kind": "prose",
+        "excerpt": "BUFF DEFS 0100H",
+        "format": "asm",
+        "joins": []
+      }
     }
   },
   "volume": "1984-09"

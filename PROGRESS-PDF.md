@@ -4907,3 +4907,9 @@ numbered statements in the annotated walkthrough in both paper
 witnesses. Statement 1310 begins immediately after statement 1300
 on one printed row. Both remain independently copyable logical lines.
 All 242 March exports passed the reader copy and download check.
+
+In September 1984 article 0030, five assembler directive examples on
+printed page 206 now have source downloads. The EQU definition and its
+JP use form one two-line example. The article also contains 24 original
+mini-monitor assembly panels on pages 207–218. Those panels still require
+source transcription and column-by-column reconciliation.
