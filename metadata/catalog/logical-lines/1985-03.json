@@ -3206,6 +3206,340 @@
           }
         ]
       }
+    },
+    "0048": {
+      "coin-basic": {
+        "blocks": [
+          "basic-a",
+          "basic-b",
+          "basic-c",
+          "basic-d",
+          "basic-e",
+          "basic-f",
+          "basic-g",
+          "basic-h",
+          "basic-i"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "1170 DATA 07,1F,3F,7F,71,F5,F5,F1,FF,FF,E0,7F,\n7F,3F,1F,07",
+            "replacement": "1170 DATA 07,1F,3F,7F,71,F5,F5,F1,FF,FF,E0,7F,7F,3F,1F,07"
+          },
+          {
+            "match": "1180 DATA E0,F8,FC,FE,8E,AF,AF,8F,FF,FF,07,FE,\nFE,FC,F8,E0",
+            "replacement": "1180 DATA E0,F8,FC,FE,8E,AF,AF,8F,FF,FF,07,FE,FE,FC,F8,E0"
+          },
+          {
+            "match": "1200 DATA 01,03,03,07,07,0D,0D,0D,0F,0F,0C,07,\n07,03,03,01",
+            "replacement": "1200 DATA 01,03,03,07,07,0D,0D,0D,0F,0F,0C,07,07,03,03,01"
+          },
+          {
+            "match": "1210 DATA 80,C0,C0,E0,E0,B0,B0,B0,F0,F0,30,E0,\nE0,C0,C0,80",
+            "replacement": "1210 DATA 80,C0,C0,E0,E0,B0,B0,B0,F0,F0,30,E0,E0,C0,C0,80"
+          },
+          {
+            "match": "1230 DATA 00,00,00,00,00,00,00,00,00,00,00,00,\n00,00,00,00",
+            "replacement": "1230 DATA 00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00"
+          },
+          {
+            "match": "1240 DATA 40,20,20,10,10,08,08,08,08,08,08,10,\n10,20,20,40",
+            "replacement": "1240 DATA 40,20,20,10,10,08,08,08,08,08,08,10,10,20,20,40"
+          },
+          {
+            "match": "1260 DATA 02,04,04,08,08,10,10,10,10,10,10,08,\n08,04,04,02",
+            "replacement": "1260 DATA 02,04,04,08,08,10,10,10,10,10,10,08,08,04,04,02"
+          },
+          {
+            "match": "1270 DATA 00,00,00,00,00,00,00,00,00,00,00,00,\n00,00,00,00",
+            "replacement": "1270 DATA 00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00"
+          },
+          {
+            "match": "1290 DATA 07,1F,3F,7F,7F,FF,BB,92,AB,BB,BA,7F,\n7F,3F,1F,07",
+            "replacement": "1290 DATA 07,1F,3F,7F,7F,FF,BB,92,AB,BB,BA,7F,7F,3F,1F,07"
+          },
+          {
+            "match": "1300 DATA E0,F8,FC,FE,FE,FF,15,F5,3B,D5,35,FE,\nFE,FC,F8,E0",
+            "replacement": "1300 DATA E0,F8,FC,FE,FE,FF,15,F5,3B,D5,35,FE,FE,FC,F8,E0"
+          },
+          {
+            "match": "1320 DATA 01,03,03,07,07,0F,0A,0A,0A,0A,0A,0F,\n07,03,03,01",
+            "replacement": "1320 DATA 01,03,03,07,07,0F,0A,0A,0A,0A,0A,0F,07,03,03,01"
+          },
+          {
+            "match": "1330 DATA 80,C0,C0,E0,E0,F0,50,50,50,50,50,E0,\nE0,C0,C0,80",
+            "replacement": "1330 DATA 80,C0,C0,E0,E0,F0,50,50,50,50,50,E0,E0,C0,C0,80"
+          },
+          {
+            "match": "1350 DATA 01,01,01,01,01,01,01,01,01,01,01,01,\n01,01,01,01",
+            "replacement": "1350 DATA 01,01,01,01,01,01,01,01,01,01,01,01,01,01,01,01"
+          },
+          {
+            "match": "1360 DATA 80,80,80,80,80,80,80,80,80,80,80,80,\n80,80,80,80",
+            "replacement": "1360 DATA 80,80,80,80,80,80,80,80,80,80,80,80,80,80,80,80"
+          },
+          {
+            "match": "1380 DATA 00,00,00,00,00,00,00,07,1F,7B,FD,FD,\n7B,1F,07,00",
+            "replacement": "1380 DATA 00,00,00,00,00,00,00,07,1F,7B,FD,FD,7B,1F,07,00"
+          },
+          {
+            "match": "1390 DATA 00,00,00,00,00,00,00,E0,B8,DE,FF,BF,\nDE,B8,E0,00",
+            "replacement": "1390 DATA 00,00,00,00,00,00,00,E0,B8,DE,FF,BF,DE,B8,E0,00"
+          },
+          {
+            "match": "1410 DATA 00,00,00,00,00,00,00,00,00,00,00,00,\n80,60,18,07",
+            "replacement": "1410 DATA 00,00,00,00,00,00,00,00,00,00,00,00,80,60,18,07"
+          },
+          {
+            "match": "1420 DATA 00,00,00,00,00,00,00,00,00,00,00,00,\n01,06,18,E0",
+            "replacement": "1420 DATA 00,00,00,00,00,00,00,00,00,00,00,00,01,06,18,E0"
+          },
+          {
+            "match": "1440 DATA 00,00,00,00,03,04,0C,0C,0C,0B,08,08,\n08,08,08,08",
+            "replacement": "1440 DATA 00,00,00,00,03,04,0C,0C,0C,0B,08,08,08,08,08,08"
+          },
+          {
+            "match": "1450 DATA 00,00,00,00,C0,20,30,30,30,D0,10,10,\n10,10,10,10",
+            "replacement": "1450 DATA 00,00,00,00,C0,20,30,30,30,D0,10,10,10,10,10,10"
+          },
+          {
+            "match": "1470 DATA 00,00,00,00,00,00,00,00,10,20,20,40,\n40,80,80,80",
+            "replacement": "1470 DATA 00,00,00,00,00,00,00,00,10,20,20,40,40,80,80,80"
+          },
+          {
+            "match": "1480 DATA 00,00,00,00,00,00,00,00,08,04,04,02,\n02,01,01,01",
+            "replacement": "1480 DATA 00,00,00,00,00,00,00,00,08,04,04,02,02,01,01,01"
+          },
+          {
+            "match": "1500 DATA 00,00,00,01,06,08,10,10,20,20,1C,03,\n00,00,00,00",
+            "replacement": "1500 DATA 00,00,00,01,06,08,10,10,20,20,1C,03,00,00,00,00"
+          },
+          {
+            "match": "1510 DATA 00,00,00,80,60,10,08,08,04,04,38,C0,\n00,00,00,00",
+            "replacement": "1510 DATA 00,00,00,80,60,10,08,08,04,04,38,C0,00,00,00,00"
+          },
+          {
+            "match": "1530 DATA 00,00,00,00,00,01,02,04,04,03,00,00,\n00,00,00,00",
+            "replacement": "1530 DATA 00,00,00,00,00,01,02,04,04,03,00,00,00,00,00,00"
+          },
+          {
+            "match": "1540 DATA 00,00,00,00,00,80,40,20,20,C0,00,00,\n00,00,00,00",
+            "replacement": "1540 DATA 00,00,00,00,00,80,40,20,20,C0,00,00,00,00,00,00"
+          },
+          {
+            "match": "1560 DATA 00,00,00,00,00,00,01,02,02,01,00,00,\n00,00,00,00",
+            "replacement": "1560 DATA 00,00,00,00,00,00,01,02,02,01,00,00,00,00,00,00"
+          },
+          {
+            "match": "1570 DATA 00,00,00,00,00,00,80,40,40,80,00,00,\n00,00,00,00",
+            "replacement": "1570 DATA 00,00,00,00,00,00,80,40,40,80,00,00,00,00,00,00"
+          },
+          {
+            "match": "1590 DATA 00,00,00,00,00,00,00,00,00,00,00,00,\n00,00,00,00",
+            "replacement": "1590 DATA 00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00"
+          },
+          {
+            "match": "1600 DATA 00,00,00,00,00,00,00,00,00,00,00,00,\n00,00,00,00",
+            "replacement": "1600 DATA 00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00"
+          },
+          {
+            "match": "1620 DATA 07,1E,3F,7F,7F,FD,FB,F7,FF,FF,FE,7D,\n7B,3F,1F,07",
+            "replacement": "1620 DATA 07,1E,3F,7F,7F,FD,FB,F7,FF,FF,FE,7D,7B,3F,1F,07"
+          },
+          {
+            "match": "1630 DATA E0,F8,FC,FE,FE,BF,DF,EF,FF,FF,7F,BE,\nDE,FC,F8,E0",
+            "replacement": "1630 DATA E0,F8,FC,FE,FE,BF,DF,EF,FF,FF,7F,BE,DE,FC,F8,E0"
+          },
+          {
+            "match": "1650 DATA 07,1F,3F,7F,7B,F5,F5,F5,FF,FF,E0,70,\n78,3C,1F,07",
+            "replacement": "1650 DATA 07,1F,3F,7F,7B,F5,F5,F5,FF,FF,E0,70,78,3C,1F,07"
+          },
+          {
+            "match": "1660 DATA E0,F8,FC,FE,DE,AF,AF,AF,FF,FF,07,0E,\n1E,3C,F8,E0",
+            "replacement": "1660 DATA E0,F8,FC,FE,DE,AF,AF,AF,FF,FF,07,0E,1E,3C,F8,E0"
+          },
+          {
+            "match": "1680 DATA 00,00,00,00,00,00,00,00,00,00,00,00,\nC0,E0,B0,98",
+            "replacement": "1680 DATA 00,00,00,00,00,00,00,00,00,00,00,00,C0,E0,B0,98"
+          },
+          {
+            "match": "1690 DATA 00,00,00,00,00,00,00,00,00,00,00,00,\n03,07,0D,19",
+            "replacement": "1690 DATA 00,00,00,00,00,00,00,00,00,00,00,00,03,07,0D,19"
+          },
+          {
+            "match": "1710 DATA 00,00,00,00,00,00,00,00,C0,E0,B0,98,\n1C,1F,3F,37",
+            "replacement": "1710 DATA 00,00,00,00,00,00,00,00,C0,E0,B0,98,1C,1F,3F,37"
+          },
+          {
+            "match": "1720 DATA 00,00,00,00,00,00,00,00,03,07,0D,19,\n38,F8,FC,EC",
+            "replacement": "1720 DATA 00,00,00,00,00,00,00,00,03,07,0D,19,38,F8,FC,EC"
+          },
+          {
+            "match": "1740 DATA 00,00,00,00,C0,E0,B0,98,1C,1F,3F,37,\n7B,7D,5F,6F",
+            "replacement": "1740 DATA 00,00,00,00,C0,E0,B0,98,1C,1F,3F,37,7B,7D,5F,6F"
+          },
+          {
+            "match": "1750 DATA 00,00,00,00,03,07,0D,19,38,F8,FC,EC,\nDE,BE,FA,F6",
+            "replacement": "1750 DATA 00,00,00,00,03,07,0D,19,38,F8,FC,EC,DE,BE,FA,F6"
+          },
+          {
+            "match": "1770 DATA C0,E0,B0,98,1C,1F,3F,37,7B,7D,5F,6F,\n32,18,0C,07",
+            "replacement": "1770 DATA C0,E0,B0,98,1C,1F,3F,37,7B,7D,5F,6F,32,18,0C,07"
+          },
+          {
+            "match": "1780 DATA 03,07,0D,19,38,F8,FC,EC,DE,BE,FA,F6,\n4C,18,30,E0",
+            "replacement": "1780 DATA 03,07,0D,19,38,F8,FC,EC,DE,BE,FA,F6,4C,18,30,E0"
+          },
+          {
+            "match": "1800 DATA E1,C7,6F,5F,38,71,73,73,71,32,19,0C,\n07,0F,FE,7E",
+            "replacement": "1800 DATA E1,C7,6F,5F,38,71,73,73,71,32,19,0C,07,0F,FE,7E"
+          },
+          {
+            "match": "1810 DATA A7,F7,BA,1A,04,B2,6A,6A,B2,0A,F4,08,\nF0,70,3F,3E",
+            "replacement": "1810 DATA A7,F7,BA,1A,04,B2,6A,6A,B2,0A,F4,08,F0,70,3F,3E"
+          },
+          {
+            "match": "1830 DATA 01,06,19,E6,88,E6,F6,FE,FF,FF,FF,FF,\n7F,1F,07,01",
+            "replacement": "1830 DATA 01,06,19,E6,88,E6,F6,FE,FF,FF,FF,FF,7F,1F,07,01"
+          },
+          {
+            "match": "1840 DATA 80,60,98,E6,F1,E7,99,61,81,01,01,01,\n26,18,60,80",
+            "replacement": "1840 DATA 80,60,98,E6,F1,E7,99,61,81,01,01,01,26,18,60,80"
+          },
+          {
+            "match": "2210 LINE ( 30 , 150 ) - ( 250 , 158 ) , 1 , B\nF",
+            "replacement": "2210 LINE ( 30 , 150 ) - ( 250 , 158 ) , 1 , BF"
+          },
+          {
+            "match": "2230 PRINT#1 , \"CHANCE\" ; CH ; \": UP\" ; UP ; \"\n: DOWN\" ; DW",
+            "replacement": "2230 PRINT#1 , \"CHANCE\" ; CH ; \": UP\" ; UP ; \": DOWN\" ; DW"
+          },
+          {
+            "match": "2290 LINE ( 90 , 90 ) - STEP ( 72 , 8 ) , 1 ,\nBF",
+            "replacement": "2290 LINE ( 90 , 90 ) - STEP ( 72 , 8 ) , 1 , BF"
+          },
+          {
+            "match": "2320 IF STRIG ( 0 ) AND SW = 0 THEN SW = - 1 :\nGX = X : GY =0",
+            "replacement": "2320 IF STRIG ( 0 ) AND SW = 0 THEN SW = - 1 : GX = X : GY =0"
+          },
+          {
+            "match": "2400 IF RND ( 1 ) > .95 AND ABS ( CR ) = 2 THE\nN CR = - CR",
+            "replacement": "2400 IF RND ( 1 ) > .95 AND ABS ( CR ) = 2 THEN CR = - CR"
+          },
+          {
+            "match": "2430 IF CK > 7 OR CK < 0 THEN CK = - ( CK < 0\n) * 7",
+            "replacement": "2430 IF CK > 7 OR CK < 0 THEN CK = - ( CK < 0 ) * 7"
+          },
+          {
+            "match": "2440 IF ABS ( CX - BX ) < 10 AND ABS ( CR ) =\n2 THEN CR = - SGN ( CR ) * 8",
+            "replacement": "2440 IF ABS ( CX - BX ) < 10 AND ABS ( CR ) = 2 THEN CR = - SGN ( CR ) * 8"
+          },
+          {
+            "match": "2450 IF CX =< 44 OR CX >= 196 THEN IF ABS ( CR\n) = 8 THEN CX = CX + CR : GOTO 3800 ELSE CX =",
+            "replacement": "2450 IF CX =< 44 OR CX >= 196 THEN IF ABS ( CR ) = 8 THEN CX = CX + CR : GOTO 3800 ELSE CX ="
+          },
+          {
+            "match": "2450 IF CX =< 44 OR CX >= 196 THEN IF ABS ( CR ) = 8 THEN CX = CX + CR : GOTO 3800 ELSE CX =\nCX - CR : CR = - CR : CS = - CS",
+            "replacement": "2450 IF CX =< 44 OR CX >= 196 THEN IF ABS ( CR ) = 8 THEN CX = CX + CR : GOTO 3800 ELSE CX = CX - CR : CR = - CR : CS = - CS"
+          },
+          {
+            "match": "2480 PUT SPRITE 3 , ( CX , 100 ) , 14 , C0 ( C\nK )",
+            "replacement": "2480 PUT SPRITE 3 , ( CX , 100 ) , 14 , C0 ( CK )"
+          },
+          {
+            "match": "2490 PUT SPRITE 4 , ( CX , 100 ) , 8 , C1 ( CK\n)",
+            "replacement": "2490 PUT SPRITE 4 , ( CX , 100 ) , 8 , C1 ( CK )"
+          },
+          {
+            "match": "2720 IF PLAY ( 0 ) = 0 THEN PLAY \"V10T255S9M10\n000=GY;B64\"",
+            "replacement": "2720 IF PLAY ( 0 ) = 0 THEN PLAY \"V10T255S9M10000=GY;B64\""
+          },
+          {
+            "match": "2730 PUT SPRITE 1 , ( GX , 124 - GY * 8 ) , 4\n, 10 + GY",
+            "replacement": "2730 PUT SPRITE 1 , ( GX , 124 - GY * 8 ) , 4 , 10 + GY"
+          },
+          {
+            "match": "2880 IF D1 < 0 THEN SD = SD - DW : CS = - CS :\nGOTO 2960",
+            "replacement": "2880 IF D1 < 0 THEN SD = SD - DW : CS = - CS : GOTO 2960"
+          },
+          {
+            "match": "3040 LINE ( 80 , 80 ) - STEP ( 150 , 8 ) , 1 ,\nBF",
+            "replacement": "3040 LINE ( 80 , 80 ) - STEP ( 150 , 8 ) , 1 , BF"
+          },
+          {
+            "match": "3260 LINE ( 150 , 40 ) - STEP ( 60 , 8 ) , 1 ,\nBF",
+            "replacement": "3260 LINE ( 150 , 40 ) - STEP ( 60 , 8 ) , 1 , BF"
+          },
+          {
+            "match": "3380 IF INT ( DV / 5 ) * 5 = DV THEN PLAY \" \"\n, \"V10T255O1CDCD\" : GOTO 3400",
+            "replacement": "3380 IF INT ( DV / 5 ) * 5 = DV THEN PLAY \" \" , \"V10T255O1CDCD\" : GOTO 3400"
+          },
+          {
+            "match": "3400 PUT SPRITE 2 , ( CX , 100 ) , 13 , 16 + D\nV * 5",
+            "replacement": "3400 PUT SPRITE 2 , ( CX , 100 ) , 13 , 16 + DV * 5"
+          },
+          {
+            "match": "3510 IF BO = 0 THEN PSET ( 90 , 90 ) , 1 : PRI\nNT#1 , \"NO BONUS\" : PLAY \"T100L32O4DE\" : GOTO",
+            "replacement": "3510 IF BO = 0 THEN PSET ( 90 , 90 ) , 1 : PRINT#1 , \"NO BONUS\" : PLAY \"T100L32O4DE\" : GOTO"
+          },
+          {
+            "match": "3510 IF BO = 0 THEN PSET ( 90 , 90 ) , 1 : PRINT#1 , \"NO BONUS\" : PLAY \"T100L32O4DE\" : GOTO\n3570",
+            "replacement": "3510 IF BO = 0 THEN PSET ( 90 , 90 ) , 1 : PRINT#1 , \"NO BONUS\" : PLAY \"T100L32O4DE\" : GOTO 3570"
+          },
+          {
+            "match": "3740 PUT SPRITE 5 , ( YX , 96 - ( INT ( CU / 5\n) * 5 = CU ) * 4 ) , YC ( YN ) + 10 , 21",
+            "replacement": "3740 PUT SPRITE 5 , ( YX , 96 - ( INT ( CU / 5 ) * 5 = CU ) * 4 ) , YC ( YN ) + 10 , 21"
+          },
+          {
+            "match": "3750 IF INT ( CU / 5 ) * 5 = CU THEN PLAY \"V15\nT255L64O6CDD\"",
+            "replacement": "3750 IF INT ( CU / 5 ) * 5 = CU THEN PLAY \"V15T255L64O6CDD\""
+          },
+          {
+            "match": "3810 PUT SPRITE 3 , ( CX , 100 ) , 14 , C0 ( C\nK )",
+            "replacement": "3810 PUT SPRITE 3 , ( CX , 100 ) , 14 , C0 ( CK )"
+          },
+          {
+            "match": "3820 PUT SPRITE 4 , ( CX , 100 ) , 8 , C1 ( CK\n)",
+            "replacement": "3820 PUT SPRITE 4 , ( CX , 100 ) , 8 , C1 ( CK )"
+          },
+          {
+            "match": "3920 P$ = \"T80V10O5S9M1000L16FFGGFFCDDFGABO6CD\nDDDFCO5CF\"",
+            "replacement": "3920 P$ = \"T80V10O5S9M1000L16FFGGFFCDDFGABO6CDDDDFCO5CF\""
+          },
+          {
+            "match": "3970 PUT SPRITE I + 1 , ( 80 + I * 30 , 100 )\n, YC ( I ) + 10 , 21",
+            "replacement": "3970 PUT SPRITE I + 1 , ( 80 + I * 30 , 100 ) , YC ( I ) + 10 , 21"
+          },
+          {
+            "match": "4020 IF YC ( 0 ) = YC ( 1 ) AND YC ( 1 ) = YC\n( 2 ) THEN 4150",
+            "replacement": "4020 IF YC ( 0 ) = YC ( 1 ) AND YC ( 1 ) = YC ( 2 ) THEN 4150"
+          },
+          {
+            "match": "4060 PUT SPRITE I + 1 , ( 86 + I * 30 , 209 )\n, YC ( I ) , 21",
+            "replacement": "4060 PUT SPRITE I + 1 , ( 86 + I * 30 , 209 ) , YC ( I ) , 21"
+          },
+          {
+            "match": "4090 SD = SD + YC ( 0 ) * 10 + YC ( 1 ) + YC (\n2 ) * .1",
+            "replacement": "4090 SD = SD + YC ( 0 ) * 10 + YC ( 1 ) + YC ( 2 ) * .1"
+          },
+          {
+            "match": "4100 LINE ( 50 , 40 ) - STEP ( 32 , 8 ) , 1 ,\nBF",
+            "replacement": "4100 LINE ( 50 , 40 ) - STEP ( 32 , 8 ) , 1 , BF"
+          },
+          {
+            "match": "4200 PUT SPRITE I + 1 , ( 86 + I * 30 , 209 )\n, YC ( I ) , 21",
+            "replacement": "4200 PUT SPRITE I + 1 , ( 86 + I * 30 , 209 ) , YC ( I ) , 21"
+          },
+          {
+            "match": "4330 PLAY \"T255V15M1000L4O4CCO5CCO4ABFDS9GDGDE\n\"",
+            "replacement": "4330 PLAY \"T255V15M1000L4O4CCO5CCO4ABFDS9GDGDE\""
+          },
+          {
+            "match": "4420 IF INKEY$ = CHR$ ( 13 ) THEN RUN ELSE 442\n0",
+            "replacement": "4420 IF INKEY$ = CHR$ ( 13 ) THEN RUN ELSE 4420"
+          }
+        ]
+      }
     }
   }
 }
