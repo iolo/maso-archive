@@ -7805,3 +7805,10 @@ boundaries in five mouse-control and measurement-plan examples and
 AUTOPATH listing 1. The three menu loops scan separate strings for
 shortcut keys. The drive-selection cases separate labels, assignments
 and breaks. All 237 December exports matched the preceding reader.
+
+December 1992 article 0012, listings 1 and 2. Matched all 69 restored
+rows of listing 1 individually against the archived p219-list1 numbered
+row index after its three recorded wrap corrections. Listing 2 stores x
+and y separately and advances the point index on the y assignment.
+All 237 December reader exports matched the previous build byte for byte.
+The December inventory has 133 multiline and 104 single-line exports.

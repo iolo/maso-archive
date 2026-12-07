@@ -686,6 +686,11 @@
             "match": "prey) <\nREL_THRESH",
             "replacement": "prey) < REL_THRESH",
             "reason": "The flush-left fragment completes the preceding argument, comparison, index or assignment."
+          },
+          {
+            "decision": "Keep",
+            "match": "#include <math.h>\n#include \"global.h\"\n\npre_threshold(Stroke_Type *s)\n{\n        int     j,k;\n        int     compx,compy;\n\n        k = 0;\n        s->trans[k].x = compx = s->source[0].x;\n        s->trans[k++].y = compy = s->source[0].y;\n\n        for(j = 1; j < s->S_max; j++){\n                if(Outthreshold(compx,compy,s->source[j].x,s->source[j].y)){\n                        s->trans[k].x = compx = s->source[j].x;\n                        s->trans[k++].y = compy = s->source[j].y;\n                } /* 임계값의 범위 밖에 있으면 해당 점을 저장 */\n        }\n        s->T_max = k;              /* 처리된 후 점들의 수 저장 */\n}\n\nOutthreshold(int prex,int prey,int curx,int cury)\n{\n        if((abs(curx - prex) < REL_THRESH) && (abs(cury - prey) < REL_THRESH))\n                return(FALSE);\n        else\n                return(TRUE);\n}",
+            "reason": "The loop records x and y on consecutive assignment rows, incrementing k on the y row. The threshold comparison controls two distinct return branches."
           }
         ]
       },
@@ -727,6 +732,11 @@
             "match": "                        line(x1,y1,x2,y2);\n/* 이전 점과 입력된 점을 연결 */",
             "replacement": "                        line(x1,y1,x2,y2); /* 이전 점과 입력된 점을 연결 */",
             "reason": "Archived logical_listing_row_index groups the continuation under printed label 49."
+          },
+          {
+            "decision": "Keep",
+            "match": "#include        <math.h>\n#include        <time.h>\n#include        <graphics.h>\n#include        \"global.h\"\n\nGet_stroke(Stroke_Type *s)\n{\n        int button,doubleclick = 0;\n        int x1,y1,x2,y2,n;\n        int min_x,min_y,max_x,max_y;\n        time_t oldtime,newtime;\n\n        time(&oldtime);\n        do {\n                time(&newtime);\n                if (difftime(newtime,oldtime) > WAIT)\n                        return(OVERTIME);\n             /* 마우스 입력이 없거나 입력된 후 일정한 시간이\n             지나면 더 이상 입력이 없음을 나타냄으로 복귀한다. */\n                button = GetPosition(&x1,&y1);\n                if (MenuRegion(x1,y1) || ScrollRegion(x1,y1))\n                        return(OVERTIME);\n         /* 마우스의 입력이 메뉴 영역이나 스크롤 영역이면 복귀한다.\n                      */\n        } while (button == 0);\n\n        hidecursor();\n        n = 0;\n        min_x = max_x = x1;\n        min_y = max_y = y1;\n\n        while ((button = GetPosition(&x2,&y2)) == 1) {\n/* 입력된 점이 메뉴 영역이나 스크롤 영역이면 입력을 마친다 */\n                if (MenuRegion(x2,y2) || ScrollRegion(x2,y2)) {\n                        showcursor();\n                        s->S_max = n;\n                        if(n > 1) return(TRUE);\n                        else return(FALSE);\n                }\n                if (abs(x1 - x2) > 1 || abs(y1 - y2) > 2){\n                        if(min_x > x2) min_x = x2;\n                        if(max_x < x2) max_x = x2;\n                        if(min_y > y2) min_y = y2;\n                        if(max_y < y2) max_y = y2;\n\n                        hidecursor();\n                        s->source[n].x = x2; /* 입력된 점을 저장 */\n                        s->source[n++].y = y2;\n                        line(x1,y1,x2,y2); /* 이전 점과 입력된 점을 연결 */\n                        showcursor();\n                }\n                x1 = x2;\n                y1 = y2;\n        }\n\n        showcursor();\n        s->range.left = min_x;       /* 획의 범위를 저장 */\n        s->range.right = max_x;\n        s->range.top = min_y;\n        s->range.bottom = max_y;\n\n        if((s->S_max = n) > 1) return(TRUE);\n        return(FALSE);\n}\n\nScrollRegion(int x,int y)\n{\n        return(0);\n}",
+            "reason": "Each of the 69 exported rows corresponds to one numbered row in the archived p219-list1 logical listing index."
           }
         ]
       },
