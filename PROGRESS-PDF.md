@@ -10184,3 +10184,10 @@ listings. Both boot disassemblies separate RET NC from LD (C059H),DE.
 Their second instruction addresses differ, C01F versus C01E. The
 matching object and mnemonic fields establish the break in both copies.
 Verified the October reader export against the preceding build.
+
+October 1985 article 0009. Joined the displaced closing quote and
+comment of DCI statement 241. The companion dump supplies the trailing
+space after ADDRESS. Verified that this join is the only change in the
+October reader export. Reviewed the indexed assembly and FORTRAN records
+in articles 0001 and 0003, the D20D correction in article 0016, and
+118 numbered assembly remarks in article 0018.

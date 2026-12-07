@@ -183,7 +183,8 @@
         ],
         "format": "asm",
         "joins": [],
-        "indexed_assembly_fields": true
+        "indexed_assembly_fields": true,
+        "boundary_review": "Keep the 137 restored source rows identified by the archived assembly fields. The closing CHAR equate, comment, DEFM string and END directive each occupy a separate row."
       },
       "boot-new-dump": {
         "blocks": [
@@ -613,7 +614,8 @@
         ],
         "format": "f",
         "joins": [],
-        "indexed_fortran": true
+        "indexed_fortran": true,
+        "boundary_review": "Keep the fixed-form source records identified by the FORTRAN index. Each C in column one starts a separate comment record, including the three-row explanation of forward and backward substitution."
       }
     },
     "0004": {
@@ -1467,8 +1469,13 @@
           {
             "match": "244          DCI \" +0 +1 +2\n    +3 +4 +5 +6 +7 \" ;32",
             "replacement": "244          DCI \" +0 +1 +2 +3 +4 +5 +6 +7 \" ;32"
+          },
+          {
+            "match": "241          DCI \"END ADDRESS\n    \" ;E",
+            "replacement": "241          DCI \"END ADDRESS \" ;E"
           }
-        ]
+        ],
+        "boundary_review": "Keep the 253 numbered source rows. Join the closing quote and comment to statement 241. The companion dump ends the ADDRESS string with a space before NONSTOP, supporting the trailing space inside the quote."
       }
     },
     "0010": {
@@ -3242,7 +3249,8 @@
           "dispatcher-fixed"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the ten addressed instruction rows. The crossed-out and handwritten instructions at D20D are alternate readings at the same address. D20E begins RET."
       },
       "register-save-assembly": {
         "blocks": [
@@ -3372,7 +3380,8 @@
           "assembly-source"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the 118 numbered assembly remarks, from the origin at 1000 through END at 4999."
       }
     },
     "0019": {
