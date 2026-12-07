@@ -63,3 +63,17 @@ python3 -m tools.scan_cleanup --verify archive/scans/1985-06
 ```
 
 See [progress](../PROGRESS-SCANS.md) and the [plan](../PLAN-SCANS.md).
+
+### June 1985 logical-line pass
+
+The first pass covers 23 of the 26 articles with identified code items.
+It yields 97 exports. Article 0004's 966 numbered Z80 assembler rows
+retain their labels, comments and source indentation. RAMNOTE's symbol
+report has its own download. In article 0028 the decimal and hexadecimal
+examples each have four BASIC lines followed by a separate output block.
+Several output values consist entirely of digits. Treating those digits
+as line numbers would put results in the program. Article 0044 retains
+its repeated line-zero rows in printed order.
+
+All 97 exports matched their generated reader entries byte for byte.
+Articles 0031, 0032 and 0039 and the June browser copy check remain.

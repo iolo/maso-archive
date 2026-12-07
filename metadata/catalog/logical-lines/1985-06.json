@@ -1,0 +1,718 @@
+{
+  "volume": "1985-06",
+  "source": "scans",
+  "layout": "reading-items",
+  "articles": {
+    "0002": {
+      "asc-a-1": {
+        "items": [
+          "asc-a-1"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "[A-F0-9]{4}:(?:[A-F0-9]{2}(?: [A-F0-9]{2}){0,2})? +(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "rows": 113
+        }
+      },
+      "dump-a-1": {
+        "items": [
+          "dump-a-1"
+        ],
+        "format": "txt"
+      },
+      "basic-a-1": {
+        "items": [
+          "basic-a-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0003": {
+      "patches-a-1": {
+        "items": [
+          "patches-a-1"
+        ],
+        "format": "txt"
+      },
+      "hello-a-1": {
+        "items": [
+          "hello-a-1"
+        ],
+        "format": "bas"
+      },
+      "dump-a-1": {
+        "items": [
+          "dump-a-1"
+        ],
+        "format": "txt"
+      },
+      "source-a-1": {
+        "items": [
+          "source-a-1"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "[A-F0-9]{4}:(?:[A-F0-9]{2}(?: [A-F0-9]{2}){0,2})? +(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "rows": 320
+        },
+        "omit_rows": [
+          "----- NEXT OBJECT FILE NAME IS ALEII"
+        ]
+      }
+    },
+    "0004": {
+      "out-table-1": {
+        "items": [
+          "out-table-1"
+        ],
+        "format": "bas"
+      },
+      "source-154-1-1": {
+        "items": [
+          "source-154-1-1"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d{4}) [0-9A-F]{4}(?: (?:[0-9A-F]{2}){1,4}(?= |$))?",
+          "source_column": 20,
+          "first": 0,
+          "rows": 966
+        }
+      }
+    },
+    "0006": {
+      "apple-a-1": {
+        "items": [
+          "apple-a-1"
+        ],
+        "format": "bas"
+      },
+      "spc-a-1": {
+        "items": [
+          "spc-a-1"
+        ],
+        "format": "bas"
+      },
+      "msx-a-1": {
+        "items": [
+          "msx-a-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0011": {
+      "apple-list-1": {
+        "items": [
+          "apple-list-1"
+        ],
+        "format": "txt"
+      },
+      "spc-list-1": {
+        "items": [
+          "spc-list-1"
+        ],
+        "format": "bas"
+      },
+      "msx-list-1": {
+        "items": [
+          "msx-list-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0012": {
+      "example-1": {
+        "items": [
+          "example-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0020": {
+      "main-1": {
+        "items": [
+          "main-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0021": {
+      "program-1": {
+        "items": [
+          "program-1"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d{4}) [0-9A-F]{4}(?: (?:[0-9A-F]{2}){1,4}(?= |$))?",
+          "source_column": 17,
+          "first": 0,
+          "rows": 34
+        }
+      }
+    },
+    "0022": {
+      "lower-test-1": {
+        "items": [
+          "lower-test-1"
+        ],
+        "format": "txt"
+      },
+      "upper-test-1": {
+        "items": [
+          "upper-test-1"
+        ],
+        "format": "txt"
+      },
+      "long-example-1": {
+        "items": [
+          "long-example-1"
+        ],
+        "format": "bas"
+      },
+      "poke-1": {
+        "items": [
+          "poke-1"
+        ],
+        "format": "txt"
+      },
+      "short-example-1": {
+        "items": [
+          "short-example-1"
+        ],
+        "format": "bas"
+      },
+      "test-program-1": {
+        "items": [
+          "test-program-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0024": {
+      "example-one-1": {
+        "items": [
+          "example-one-1"
+        ],
+        "format": "bas"
+      },
+      "example-two-1": {
+        "items": [
+          "example-two-1"
+        ],
+        "format": "bas"
+      },
+      "example-three-1": {
+        "items": [
+          "example-three-1"
+        ],
+        "format": "bas"
+      },
+      "example-four-1": {
+        "items": [
+          "example-four-1"
+        ],
+        "format": "bas"
+      },
+      "example-five-1": {
+        "items": [
+          "example-five-1"
+        ],
+        "format": "bas"
+      },
+      "example-six-1": {
+        "items": [
+          "example-six-1"
+        ],
+        "format": "bas"
+      },
+      "tume-a-1": {
+        "items": [
+          "tume-a-1"
+        ],
+        "format": "txt"
+      },
+      "clear-a-1": {
+        "items": [
+          "clear-a-1"
+        ],
+        "format": "txt"
+      },
+      "rnd-1": {
+        "items": [
+          "rnd-1"
+        ],
+        "format": "txt"
+      },
+      "wave-a-1": {
+        "items": [
+          "wave-a-1"
+        ],
+        "format": "txt"
+      }
+    },
+    "0025": {
+      "example-1": {
+        "items": [
+          "example-1"
+        ],
+        "format": "txt"
+      }
+    },
+    "0026": {
+      "save-1": {
+        "items": [
+          "save-1"
+        ],
+        "format": "txt"
+      },
+      "prompts-1": {
+        "items": [
+          "prompts-1"
+        ],
+        "format": "txt"
+      },
+      "version-1": {
+        "items": [
+          "version-1"
+        ],
+        "format": "txt"
+      },
+      "load-1": {
+        "items": [
+          "load-1"
+        ],
+        "format": "txt"
+      },
+      "save-final-1": {
+        "items": [
+          "save-final-1"
+        ],
+        "format": "txt"
+      },
+      "display-1": {
+        "items": [
+          "display-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0028": {
+      "keyboard-1": {
+        "items": [
+          "keyboard-1"
+        ],
+        "format": "bas"
+      },
+      "key-test-1": {
+        "items": [
+          "key-test-1"
+        ],
+        "format": "bas"
+      },
+      "address-example-1": {
+        "items": [
+          "address-example-1"
+        ],
+        "format": "bas"
+      },
+      "unused-example-1": {
+        "items": [
+          "unused-example-1"
+        ],
+        "format": "bas"
+      },
+      "decimal-1": {
+        "items": [
+          "decimal-1"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          4
+        ]
+      },
+      "decimal-1-output": {
+        "items": [
+          "decimal-1"
+        ],
+        "format": "txt",
+        "item_rows": [
+          5,
+          9
+        ]
+      },
+      "hex-example-1": {
+        "items": [
+          "hex-example-1"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          4
+        ]
+      },
+      "hex-example-1-output": {
+        "items": [
+          "hex-example-1"
+        ],
+        "format": "txt",
+        "item_rows": [
+          5,
+          9
+        ]
+      },
+      "line-example-1": {
+        "items": [
+          "line-example-1"
+        ],
+        "format": "bas"
+      },
+      "asc-1-1": {
+        "items": [
+          "asc-1-1"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "[A-F0-9]{4}:(?:[A-F0-9]{2}(?: [A-F0-9]{2}){0,2})? +(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "rows": 430
+        },
+        "omit_rows": [
+          "SOURCE FILE: BASIC MONITOR",
+          "----- NEXT OBJECT FILE NAME IS BASIC MONITOR.OBJ0",
+          "### SUCCESSFUL ASSEMBLY: NO ERRORS"
+        ]
+      },
+      "demo-1-1": {
+        "items": [
+          "demo-1-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0029": {
+      "a65-1": {
+        "items": [
+          "a65-1"
+        ],
+        "format": "bas"
+      },
+      "b71-1": {
+        "items": [
+          "b71-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0033": {
+      "asm-a-1": {
+        "items": [
+          "asm-a-1"
+        ],
+        "format": "asm",
+        "item_rows": [
+          1,
+          270
+        ],
+        "omit_rows": [
+          "SOURCE FILE: RAMNOTE",
+          "----- NEXT OBJECT FILE NAME IS RAMNOTE.OBJ0",
+          "----- NEXT OBJECT FILE NAME IS RAMNOTE.OBJ1",
+          "----- NEXT OBJECT FILE NAME IS RAMNOTE.OBJ2"
+        ],
+        "scan_assembly_columns": {
+          "prefix": "[A-F0-9]{4}:(?:[A-F0-9]{2}(?: [A-F0-9]{2}){0,2})? +(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "rows": 265,
+          "continuation_pattern": "[A-F0-9]{4}:[A-F0-9]{2}(?: [A-F0-9]{2}){0,2}",
+          "object_continuations": 1
+        }
+      },
+      "symbol-report": {
+        "items": [
+          "asm-a-1"
+        ],
+        "format": "txt",
+        "item_rows": [
+          271,
+          284
+        ]
+      },
+      "loader-a-1": {
+        "items": [
+          "loader-a-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0034": {
+      "asm-a-1": {
+        "items": [
+          "asm-a-1"
+        ],
+        "format": "asm",
+        "omit_rows": [
+          "SOURCE FILE: BOX",
+          "----- NEXT OBJECT FILE NAME IS BOX.OBJ0"
+        ],
+        "scan_assembly_columns": {
+          "prefix": "[A-F0-9]{4}:(?:[A-F0-9]{2}(?: [A-F0-9]{2}){0,2})? +(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "rows": 275,
+          "continuation_pattern": "[A-F0-9]{4}:[A-F0-9]{2}(?: [A-F0-9]{2}){0,2}",
+          "object_continuations": 1
+        }
+      },
+      "example1-1": {
+        "items": [
+          "example1-1"
+        ],
+        "format": "bas"
+      },
+      "example2-1": {
+        "items": [
+          "example2-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0037": {
+      "ds-sample-1": {
+        "items": [
+          "ds-sample-1"
+        ],
+        "format": "txt"
+      },
+      "ds-end-1": {
+        "items": [
+          "ds-end-1"
+        ],
+        "format": "txt"
+      },
+      "dp-first-1": {
+        "items": [
+          "dp-first-1"
+        ],
+        "format": "txt"
+      },
+      "dp-next-1": {
+        "items": [
+          "dp-next-1"
+        ],
+        "format": "txt"
+      },
+      "set-sample-1": {
+        "items": [
+          "set-sample-1"
+        ],
+        "format": "txt"
+      },
+      "write-a-1": {
+        "items": [
+          "write-a-1"
+        ],
+        "format": "txt"
+      },
+      "list-a-1": {
+        "items": [
+          "list-a-1"
+        ],
+        "format": "txt"
+      },
+      "verify-a-1": {
+        "items": [
+          "verify-a-1"
+        ],
+        "format": "txt"
+      },
+      "move-a-1": {
+        "items": [
+          "move-a-1"
+        ],
+        "format": "txt"
+      },
+      "search-example-1": {
+        "items": [
+          "search-example-1"
+        ],
+        "format": "txt"
+      },
+      "go-example-1": {
+        "items": [
+          "go-example-1"
+        ],
+        "format": "txt"
+      },
+      "register-a-1": {
+        "items": [
+          "register-a-1"
+        ],
+        "format": "txt"
+      },
+      "loader-1": {
+        "items": [
+          "loader-1"
+        ],
+        "format": "bas"
+      },
+      "dump-178-1-1": {
+        "items": [
+          "dump-178-1-1"
+        ],
+        "format": "txt"
+      },
+      "entry-1": {
+        "items": [
+          "entry-1"
+        ],
+        "format": "bas"
+      },
+      "check-1": {
+        "items": [
+          "check-1"
+        ],
+        "format": "bas"
+      },
+      "transfer-1": {
+        "items": [
+          "transfer-1"
+        ],
+        "format": "txt"
+      }
+    },
+    "0038": {
+      "pocket-1": {
+        "items": [
+          "pocket-1"
+        ],
+        "format": "bas"
+      },
+      "menu-1": {
+        "items": [
+          "menu-1"
+        ],
+        "format": "txt"
+      },
+      "directory-1": {
+        "items": [
+          "directory-1"
+        ],
+        "format": "txt"
+      },
+      "starter-a-1": {
+        "items": [
+          "starter-a-1"
+        ],
+        "format": "bas"
+      },
+      "main-a-1": {
+        "items": [
+          "main-a-1"
+        ],
+        "format": "bas"
+      },
+      "sub-1": {
+        "items": [
+          "sub-1"
+        ],
+        "format": "txt"
+      },
+      "shapes-194-1-1": {
+        "items": [
+          "shapes-194-1-1"
+        ],
+        "format": "txt"
+      }
+    },
+    "0041": {
+      "program-1": {
+        "items": [
+          "program-1"
+        ],
+        "format": "bas"
+      },
+      "monitor-1": {
+        "items": [
+          "monitor-1"
+        ],
+        "format": "txt"
+      },
+      "dump-a-1": {
+        "items": [
+          "dump-a-1"
+        ],
+        "format": "txt"
+      },
+      "patches-1": {
+        "items": [
+          "patches-1"
+        ],
+        "format": "txt"
+      }
+    },
+    "0044": {
+      "basic-a-1": {
+        "items": [
+          "basic-a-1"
+        ],
+        "format": "bas"
+      },
+      "dump-220-1-1": {
+        "items": [
+          "dump-220-1-1"
+        ],
+        "format": "txt"
+      }
+    },
+    "0045": {
+      "dream-a-1": {
+        "items": [
+          "dream-a-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0046": {
+      "dump-a-1": {
+        "items": [
+          "dump-a-1"
+        ],
+        "format": "txt"
+      }
+    },
+    "0047": {
+      "one-a-1": {
+        "items": [
+          "one-a-1"
+        ],
+        "format": "bas"
+      },
+      "two-1": {
+        "items": [
+          "two-1"
+        ],
+        "format": "bas"
+      },
+      "three-a-1": {
+        "items": [
+          "three-a-1"
+        ],
+        "format": "bas"
+      },
+      "four-1": {
+        "items": [
+          "four-1"
+        ],
+        "format": "bas"
+      },
+      "five-a-1": {
+        "items": [
+          "five-a-1"
+        ],
+        "format": "bas"
+      }
+    }
+  }
+}
