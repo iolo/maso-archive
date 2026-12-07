@@ -10166,3 +10166,9 @@ Hanoi and money examples the nl goals account for the individual move
 and denomination rows. The rebuilt reader export matched the preceding
 October build. The editor prompt and error-explanation transcripts still
 require separate review.
+
+October 1985 articles 0001, 0008, 0010, 0012, 0025 and 0038. Reviewed
+ten short examples. RETURN markers distinguish successive tape, save and
+configuration entries. In article 0001 the boot message runs across the
+character columns of separate addressed dump rows. The October reader
+export matched the preceding build byte for byte.

@@ -23,7 +23,8 @@
           "files-output"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. The FILES command precedes two directory rows. Each filename and extension remains together."
       },
       "sector-output": {
         "blocks": [
@@ -155,14 +156,16 @@
           "fcb"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. The initial 00 occupies its own row before C0A0. The following addresses C0B0 and C0C0 each start a new dump row."
       },
       "error": {
         "blocks": [
           "error"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. The excerpt starts within a dump row. C080 and C090 introduce distinct rows, even though their character columns continue the boot message."
       },
       "drive-example": {
         "blocks": [
@@ -219,7 +222,8 @@
         "format": "txt",
         "block_rows": true,
         "joins": [],
-        "excerpt": "COPY CON AUTOEXEC.BAT\nBASIC GRAPH 〈RETURN〉"
+        "excerpt": "COPY CON AUTOEXEC.BAT\nBASIC GRAPH 〈RETURN〉",
+        "boundary_review": "Keep the restored row boundaries. COPY CON opens AUTOEXEC.BAT. The following BASIC GRAPH input ends with a printed RETURN."
       }
     },
     "0002": {
@@ -1003,7 +1007,8 @@
           "tape-commands"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. Each address range ends with W and its own RETURN marker."
       },
       "disk-command-a": {
         "blocks": [
@@ -1465,7 +1470,8 @@
           "monitor-commands"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. Both rows begin with the monitor prompt and give separate address/data entries."
       },
       "basic": {
         "blocks": [
@@ -1798,7 +1804,8 @@
           "save-commands"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. SAVE and SAVEM each end with a printed RETURN."
       },
       "dump": {
         "blocks": [
@@ -4234,7 +4241,8 @@
           "config-input"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. Both the CTRL-Q entry and the following hexadecimal value end with RETURN."
       },
       "config-result": {
         "blocks": [
@@ -5198,7 +5206,8 @@
             "match": "PRINT:PRINT:INVERSE:SPEED=100:PRINT\"Now, You can\nrun !!!\":SPEED=255:NORMAL",
             "replacement": "PRINT:PRINT:INVERSE:SPEED=100:PRINT\"Now, You can run !!!\":SPEED=255:NORMAL"
           }
-        ]
+        ],
+        "boundary_review": "Keep the restored row boundaries. The UNLOCK, SAVE and LOCK commands each occupy a row between the two display statements."
       },
       "new": {
         "block": "listing3",
@@ -5285,7 +5294,8 @@
         "block_kind": "prose",
         "format": "txt",
         "block_rows": true,
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. The numbered PRINT example and the annotated input each have their own row. Separate rows identify the two mode keys, output heading and resulting Korean sentence."
       }
     },
     "0039": {
