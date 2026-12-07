@@ -169,10 +169,13 @@ MOS6502_ROW = re.compile(
 
 
 # Match directives with complete operands on one source row.
+CPP_INTEGER = r'[+-]?(?:0[xX][0-9A-Fa-f]+|[0-9]+)[uUlL]*'
 CPP_COMPLETE_DIRECTIVE = re.compile(
     r'[ \t]*#[ \t]*(?:include[ \t]*(?:<[^<>\\]+(?:\\[^<>\\]+)*>|"[^"\\]+(?:\\[^"\\]+)*")|'
     r'(?:define|undef|ifdef|ifndef|if)[ \t]+[A-Za-z_][A-Za-z0-9_]*|else|endif|'
-    r'define[ \t]+[A-Za-z_]\w*[ \t]+(?:[+-]?(?:0[xX][0-9A-Fa-f]+|[0-9]+)[uUlL]*|'
+    r'define[ \t]+[A-Za-z_]\w*[ \t]+(?:'
+    rf'{CPP_INTEGER}|\([ \t]*{CPP_INTEGER}[ \t]*\)|{CPP_INTEGER}[ \t]*[+*][ \t]*{CPP_INTEGER}|'
+    r'(?:unsigned|signed)[ \t]+(?:char|short|int|long)|struct[ \t]+[A-Za-z_]\w*|'
     r'[A-Za-z_][A-Za-z0-9_]*|"(?:[^"\\]|\\.)*"|'
     r"'(?:[^'\\]|\\(?:[0-7]{1,3}|.))'))"
     r'[ \t]*(?:/\*(?:(?!\*/).)*\*/[ \t]*|//.*(?<!\\))?'

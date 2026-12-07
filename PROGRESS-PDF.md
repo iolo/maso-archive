@@ -10828,3 +10828,11 @@ and symbol table. In MAC1, verified 67 Keep boundaries and the Join
 after source row 66. The carriage return, line feed and dollar-sign
 terminator complete the DB operand list beginning with 'NO FILE'.
 The collection reader comparison passed for all 7,756 paper exports.
+
+C preprocessor review in the November and December 1987 and March
+1993 volumes. Eight additional boundaries across four exports separate
+complete adjacent directives. The checks now recognize type macros
+such as unsigned char, parenthesized integer constants and sums or
+products of two integer constants. Compared the reader inventory
+before and after the change. Only the eight Keep positions changed;
+all 7,756 export comparisons passed.
