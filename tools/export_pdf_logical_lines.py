@@ -161,6 +161,23 @@ def apple_assembler_source(text, rows):
     return '\n'.join(lines) + '\n'
 
 
+def assembly_statement_columns(text, rows):
+    if text.splitlines() != [row['text'] for row in rows]:
+        raise ValueError('Assembler printout differs from indexed rows')
+    lines = []
+    for row in rows:
+        address, data, number, statement, comment = row['text'].split('\t')
+        kind = row['assembly_row_kind']
+        if kind == 'source-header' and not any((address, data, number, comment)):
+            continue
+        if kind == 'machine-byte-wrap' and not any((number, statement, comment)) and bytes.fromhex(data):
+            continue
+        if kind != 'numbered-source-line' or int(number) != row['printed_line'] or not statement:
+            raise ValueError(f'Unexpected assembler source row: {row["line_id"]}')
+        lines.append(statement + ('\t' + comment if comment else ''))
+    return '\n'.join(lines) + '\n'
+
+
 def indexed_assembly_columns(text, rows, cycle_table):
     if ''.join(row['text'] for row in rows) != text:
         raise ValueError('Indexed assembly columns differ from the printout')
@@ -335,7 +352,10 @@ def export(plan, output, reader=None):
                                    for name, boundaries in segments.items())
                 if 'assembly_columns' in spec:
                     rows = [r for r in corrections['listing_line_index'] if r['listing_id'] == group]
-                    text = indexed_assembly_columns(text, rows, spec['assembly_columns'] == 'cycles')
+                    if spec['assembly_columns'] == 'statement-comment':
+                        text = assembly_statement_columns(text, rows)
+                    else:
+                        text = indexed_assembly_columns(text, rows, spec['assembly_columns'] == 'cycles')
                 if 'apple_assembler_group' in spec:
                     rows = [r for r in corrections['listing_line_index']
                             if r['listing_id'] == spec['apple_assembler_group']]

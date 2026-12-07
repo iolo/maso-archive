@@ -2856,6 +2856,545 @@
           ]
         }
       }
+    },
+    "0004": {
+      "opening-p48-load-code": {
+        "blocks": [
+          "opening-p48-load-code"
+        ],
+        "format": "asm",
+        "joins": [
+          {
+            "match": "LDY #$01; Y레지스터에는 행의\n  번호를 담는다.",
+            "replacement": "LDY #$01; Y레지스터에는 행의 번호를 담는다."
+          },
+          {
+            "match": "LDA YVERTH,Y; 테이블에서\n  시작 상위 바이트 참조",
+            "replacement": "LDA YVERTH,Y; 테이블에서 시작 상위 바이트 참조"
+          },
+          {
+            "match": "STA HIRESH; 제로 페이\n  지에 저장",
+            "replacement": "STA HIRESH; 제로 페이지에 저장"
+          },
+          {
+            "match": "LDA YVERTL,Y; 테이블에서\n  시작 하위 바이트 참조",
+            "replacement": "LDA YVERTL,Y; 테이블에서 시작 하위 바이트 참조"
+          },
+          {
+            "match": "STA HIRESL; 제로 페이지에\n  저장",
+            "replacement": "STA HIRESL; 제로 페이지에 저장"
+          }
+        ]
+      },
+      "opening-p48-store-code": {
+        "blocks": [
+          "opening-p48-store-code"
+        ],
+        "format": "asm",
+        "joins": [
+          {
+            "match": "STA (HIRESL),Y; Y레지스터\n  =3",
+            "replacement": "STA (HIRESL),Y; Y레지스터=3"
+          }
+        ]
+      },
+      "opening-p49-draw-pair": {
+        "blocks": [
+          "opening-p49-draw-pair"
+        ],
+        "format": "asm",
+        "joins": [
+          {
+            "match": "LDA (SHPL,X); 도형정의표에\n  서 한 바이트 읽어옴",
+            "replacement": "LDA (SHPL,X); 도형정의표에서 한 바이트 읽어옴"
+          },
+          {
+            "match": "STA (HIRESL),Y; 고밀도 화면\n  용 메모리에 그 바이트를 보냄",
+            "replacement": "STA (HIRESL),Y; 고밀도 화면용 메모리에 그 바이트를 보냄"
+          }
+        ]
+      },
+      "opening-p50-getadr": {
+        "blocks": [
+          "opening-p50-getadr"
+        ],
+        "format": "asm",
+        "joins": [
+          {
+            "match": "GETADR LDA YVERTL,Y;\n  라인의 하위 바이트를 참조",
+            "replacement": "GETADR LDA YVERTL,Y; 라인의 하위 바이트를 참조"
+          },
+          {
+            "match": "ADC HORIZ; 라인\n  의 변위를 더함",
+            "replacement": "ADC HORIZ; 라인의 변위를 더함"
+          },
+          {
+            "match": "STA HIRESL; 제\n  로 페이지에 저장",
+            "replacement": "STA HIRESL; 제로 페이지에 저장"
+          },
+          {
+            "match": "LDA YVERTH,Y;\n  상위 바이트를 참조",
+            "replacement": "LDA YVERTH,Y; 상위 바이트를 참조"
+          }
+        ]
+      },
+      "opening-p50-setup": {
+        "blocks": [
+          "opening-p50-setup"
+        ],
+        "format": "asm",
+        "joins": [
+          {
+            "match": "SSETUP LDA #>SHIP; 도형정\n  의표의 하위 바이트 로드",
+            "replacement": "SSETUP LDA #>SHIP; 도형정의표의 하위 바이트 로드"
+          },
+          {
+            "match": "LDA #<SHIP; 도형정\n  의 표의 상위 바이트 로드",
+            "replacement": "LDA #<SHIP; 도형정의 표의 상위 바이트 로드"
+          },
+          {
+            "match": "STA HORIZ; 10번째 열\n  에서 도형이 시작",
+            "replacement": "STA HORIZ; 10번째 열에서 도형이 시작"
+          },
+          {
+            "match": "STA DEPTH; 도형의\n  세로길이가 8",
+            "replacement": "STA DEPTH; 도형의 세로길이가 8"
+          },
+          {
+            "match": "STA SLNGH; 도형의\n  가로 길이가 3",
+            "replacement": "STA SLNGH; 도형의 가로 길이가 3"
+          },
+          {
+            "match": "STA TEMP; 그림 그리\n  기 루틴에서는 라인을 하나 그릴 때마-",
+            "replacement": "STA TEMP; 그림 그리기 루틴에서는 라인을 하나 그릴 때마-"
+          },
+          {
+            "match": "기 루틴에서는 라인을 하나 그릴 때마-\n  다 SLNGH를 줄여가므로 다음번",
+            "replacement": "기 루틴에서는 라인을 하나 그릴 때마다 SLNGH를 줄여가므로 다음번"
+          },
+          {
+            "match": "다 SLNGH를 줄여가므로 다음번\n  그릴 때 이를 다시 복구시키기 위해",
+            "replacement": "다 SLNGH를 줄여가므로 다음번 그릴 때 이를 다시 복구시키기 위해"
+          },
+          {
+            "match": "그릴 때 이를 다시 복구시키기 위해\n  사용.",
+            "replacement": "그릴 때 이를 다시 복구시키기 위해 사용."
+          }
+        ]
+      },
+      "opening-p51-draw": {
+        "blocks": [
+          "opening-p51-draw"
+        ],
+        "format": "asm",
+        "joins": [
+          {
+            "match": "JSR GETADR; 그 행의 고\n  밀도 화면용 메모리의 시작 위치 발견",
+            "replacement": "JSR GETADR; 그 행의 고밀도 화면용 메모리의 시작 위치 발견"
+          },
+          {
+            "match": "STA SLNGH; 다음 행을\n  위해 가로길이 재설정.",
+            "replacement": "STA SLNGH; 다음 행을 위해 가로길이 재설정."
+          },
+          {
+            "match": "DRAW 2 LDA (SHPL,X); 도형\n  정의표에서 데이터 로드",
+            "replacement": "DRAW 2 LDA (SHPL,X); 도형정의표에서 데이터 로드"
+          },
+          {
+            "match": "STA (HIRESL),Y; 화\n  면에 점을 그림",
+            "replacement": "STA (HIRESL),Y; 화면에 점을 그림"
+          },
+          {
+            "match": "INC SHPL; 도형 정의표\n  의 다음 위치 설정",
+            "replacement": "INC SHPL; 도형 정의표의 다음 위치 설정"
+          },
+          {
+            "match": "INY; 화면상의 다음 위치\n    설정",
+            "replacement": "INY; 화면상의 다음 위치 설정"
+          },
+          {
+            "match": "DEC SLNGH; SLNGH\n    줄임",
+            "replacement": "DEC SLNGH; SLNGH 줄임"
+          },
+          {
+            "match": "BNE DRAW 2; SLNGH\n  =0이면 다음행으로 넘어감.",
+            "replacement": "BNE DRAW 2; SLNGH=0이면 다음행으로 넘어감."
+          },
+          {
+            "match": "INC TVERT; 다음라인으\n  로 수직위치를 증가시킴",
+            "replacement": "INC TVERT; 다음라인으로 수직위치를 증가시킴"
+          },
+          {
+            "match": "BNE DRAW; 모든 행이\n    끝났는가?",
+            "replacement": "BNE DRAW; 모든 행이 끝났는가?"
+          }
+        ]
+      },
+      "middle-p53-xdraw": {
+        "blocks": [
+          "middle-p53-xdraw"
+        ],
+        "format": "asm",
+        "joins": [
+          {
+            "match": "STA SLNGH; 다음 행을\n    위해 가로길이 재설정",
+            "replacement": "STA SLNGH; 다음 행을 위해 가로길이 재설정"
+          },
+          {
+            "match": "XDRAW 2 LDA (SHPL,X); 도\n  형정의표에서 데이터 로드",
+            "replacement": "XDRAW 2 LDA (SHPL,X); 도형정의표에서 데이터 로드"
+          },
+          {
+            "match": "EOR (HIRESL),Y; 화\n  면 데이터와 EOR",
+            "replacement": "EOR (HIRESL),Y; 화면 데이터와 EOR"
+          },
+          {
+            "match": "STA (HIRESL),Y; 화\n  면에 그림",
+            "replacement": "STA (HIRESL),Y; 화면에 그림"
+          },
+          {
+            "match": "INC SHPL; 도형 정의표\n  의 다음 바이트 지정",
+            "replacement": "INC SHPL; 도형 정의표의 다음 바이트 지정"
+          },
+          {
+            "match": "INY; 화면의 다음 바이트\n    지정",
+            "replacement": "INY; 화면의 다음 바이트 지정"
+          },
+          {
+            "match": "DEC SLNGH; 가로길이\n    감소",
+            "replacement": "DEC SLNGH; 가로길이 감소"
+          },
+          {
+            "match": "BNE XDRAW 2; 그 행이\n    끝났는가?",
+            "replacement": "BNE XDRAW 2; 그 행이 끝났는가?"
+          },
+          {
+            "match": "INC TVERT; 그러면 다\n  음 행으로",
+            "replacement": "INC TVERT; 그러면 다음 행으로"
+          },
+          {
+            "match": "DEC DEPTH; DEPTH\n  를 1줄임",
+            "replacement": "DEC DEPTH; DEPTH를 1줄임"
+          },
+          {
+            "match": "BNE XDRAW; 모든 행을\n    지웠는가?",
+            "replacement": "BNE XDRAW; 모든 행을 지웠는가?"
+          }
+        ]
+      },
+      "middle-p55-xbase": {
+        "blocks": [
+          "middle-p55-xbase"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "middle-p55-xoff": {
+        "blocks": [
+          "middle-p55-xoff"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "middle-p55-setup": {
+        "blocks": [
+          "middle-p55-setup"
+        ],
+        "format": "asm",
+        "joins": [
+          {
+            "match": "LDA XBASE,Y; 테이블\n    에서 수평 바이트 변위",
+            "replacement": "LDA XBASE,Y; 테이블에서 수평 바이트 변위"
+          },
+          {
+            "match": "에서 수평 바이트 변위\n    구하기",
+            "replacement": "에서 수평 바이트 변위 구하기"
+          },
+          {
+            "match": "LDX XOFF,Y; 도형 넘버\n    찾기",
+            "replacement": "LDX XOFF,Y; 도형 넘버 찾기"
+          },
+          {
+            "match": "LDA SHPLO,X; 도형 정\n    의표의 하위 바이트를",
+            "replacement": "LDA SHPLO,X; 도형 정의표의 하위 바이트를"
+          },
+          {
+            "match": "의표의 하위 바이트를\n    얻기 위한 인덱스",
+            "replacement": "의표의 하위 바이트를 얻기 위한 인덱스"
+          },
+          {
+            "match": "STA SHPL; 제로페이지에\n    하위 바이트 저장",
+            "replacement": "STA SHPL; 제로페이지에 하위 바이트 저장"
+          },
+          {
+            "match": "LDA #<SHAPES; 도형정\n    의표의 상위 바이트 구",
+            "replacement": "LDA #<SHAPES; 도형정의표의 상위 바이트 구"
+          },
+          {
+            "match": "의표의 상위 바이트 구\n    함",
+            "replacement": "의표의 상위 바이트 구함"
+          },
+          {
+            "match": "STA SHPH; 제로 페이지\n    에 상위 바이트 저장",
+            "replacement": "STA SHPH; 제로 페이지에 상위 바이트 저장"
+          }
+        ]
+      },
+      "middle-p55-shplo": {
+        "blocks": [
+          "middle-p55-shplo"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "middle-p56-xbase": {
+        "blocks": [
+          "middle-p56-xbase"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "middle-p56-xoff": {
+        "blocks": [
+          "middle-p56-xoff"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "middle-p56-shplo": {
+        "blocks": [
+          "middle-p56-shplo"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "middle-p56-shphi": {
+        "blocks": [
+          "middle-p56-shphi"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "middle-p56-patch": {
+        "blocks": [
+          "middle-p56-patch"
+        ],
+        "format": "asm",
+        "joins": [
+          {
+            "match": "LDA SHPHI,X; 도형정의표 하이\n  바이트를 얻는 인덱스",
+            "replacement": "LDA SHPHI,X; 도형정의표 하이 바이트를 얻는 인덱스"
+          },
+          {
+            "match": "STA SHPH; 제로페이지에 하이바\n  이트 저장",
+            "replacement": "STA SHPH; 제로페이지에 하이바이트 저장"
+          }
+        ]
+      },
+      "middle-p57-clear-code": {
+        "blocks": [
+          "middle-p57-clear-code"
+        ],
+        "format": "asm",
+        "joins": [
+          {
+            "match": "CLRSCR LDA #$00; 화면 지우\n  기 시작할 위치 지정",
+            "replacement": "CLRSCR LDA #$00; 화면 지우기 시작할 위치 지정"
+          },
+          {
+            "match": "STA HIRESL; $2000\n  (페이지1)에서 시작",
+            "replacement": "STA HIRESL; $2000 (페이지1)에서 시작"
+          },
+          {
+            "match": "CLR 1 LDY #$00; 첫 부분부\n  터 지우기 시작",
+            "replacement": "CLR 1 LDY #$00; 첫 부분부터 지우기 시작"
+          },
+          {
+            "match": "LDA #$00; 검은 색으\n  로 지우기 위해 0을 로드",
+            "replacement": "LDA #$00; 검은 색으로 지우기 위해 0을 로드"
+          },
+          {
+            "match": "CLR 2 STA (HIRESL),Y; 화\n  면 메모리에 저장",
+            "replacement": "CLR 2 STA (HIRESL),Y; 화면 메모리에 저장"
+          },
+          {
+            "match": "BNE CLR 2; 256 바이\n  트 모두를 끝냈나?",
+            "replacement": "BNE CLR 2; 256 바이트 모두를 끝냈나?"
+          },
+          {
+            "match": "INC HIRESH; 그렇다\n  면 다음 페이지로",
+            "replacement": "INC HIRESH; 그렇다면 다음 페이지로"
+          },
+          {
+            "match": "CMP #$40; 모두 끝났\n  는가?",
+            "replacement": "CMP #$40; 모두 끝났는가?"
+          },
+          {
+            "match": "BCC CLR 1; 아니라면\n  다음 256바이트 시작",
+            "replacement": "BCC CLR 1; 아니라면 다음 256바이트 시작"
+          }
+        ]
+      },
+      "middle-p58-clear-line-code": {
+        "blocks": [
+          "middle-p58-clear-line-code"
+        ],
+        "format": "asm",
+        "joins": [
+          {
+            "match": "LDY #$00; 0번째 컬럼부\n    터 시작",
+            "replacement": "LDY #$00; 0번째 컬럼부터 시작"
+          },
+          {
+            "match": "LOOP STA $2000,Y; 0번 라인의\n    주소",
+            "replacement": "LOOP STA $2000,Y; 0번 라인의 주소"
+          },
+          {
+            "match": "STA $2400,Y; 1번 라인의\n    주소",
+            "replacement": "STA $2400,Y; 1번 라인의 주소"
+          },
+          {
+            "match": "STA $2800,Y; 2번 라인의\n    주소",
+            "replacement": "STA $2800,Y; 2번 라인의 주소"
+          },
+          {
+            "match": "⋮        ⋮; 어떤 라인의주\n    소",
+            "replacement": "⋮        ⋮; 어떤 라인의주소"
+          },
+          {
+            "match": "CPY #$28; 화면 오른쪽컬\n    럼까지 그렸나.?",
+            "replacement": "CPY #$28; 화면 오른쪽컬럼까지 그렸나.?"
+          }
+        ]
+      },
+      "ending-p59-draw": {
+        "blocks": [
+          "ending-p59-draw"
+        ],
+        "format": "asm",
+        "joins": [
+          {
+            "match": "*BASE ADDR: HIRESL,\n  HIRESH",
+            "replacement": "*BASE ADDR: HIRESL, HIRESH"
+          },
+          {
+            "match": "*LENGTH IN X DIRECTION:\n  LNGH",
+            "replacement": "*LENGTH IN X DIRECTION: LNGH"
+          },
+          {
+            "match": "DRAW LDX #00;\n  X레지스터를 0으로",
+            "replacement": "DRAW LDX #00; X레지스터를 0으로"
+          },
+          {
+            "match": "DRAW 2 LDA (SHPL,X);\n  도형정의표에서 데이터얻음",
+            "replacement": "DRAW 2 LDA (SHPL,X); 도형정의표에서 데이터얻음"
+          },
+          {
+            "match": "EOR (HIRESL),Y;\n  화면 데이터와 EOR",
+            "replacement": "EOR (HIRESL),Y; 화면 데이터와 EOR"
+          },
+          {
+            "match": "STA (HIRESL),Y;\n  다시 화면에 표시",
+            "replacement": "STA (HIRESL),Y; 다시 화면에 표시"
+          },
+          {
+            "match": "LDA HIRESH;\n  다음 라인으로 가기 위해 $",
+            "replacement": "LDA HIRESH; 다음 라인으로 가기 위해 $"
+          },
+          {
+            "match": "다음 라인으로 가기 위해 $\n  400더함",
+            "replacement": "다음 라인으로 가기 위해 $400더함"
+          },
+          {
+            "match": "ADC #$04;\n  상위 바이트에 $4를 더함",
+            "replacement": "ADC #$04; 상위 바이트에 $4를 더함"
+          },
+          {
+            "match": "상위 바이트에 $4를 더함\n  으로 $400더한 효과",
+            "replacement": "상위 바이트에 $4를 더함으로 $400더한 효과"
+          },
+          {
+            "match": "STA HIRESH;\n  계산 결과 기록",
+            "replacement": "STA HIRESH; 계산 결과 기록"
+          },
+          {
+            "match": "INC SHPL;\n  도형의 다음 데이터",
+            "replacement": "INC SHPL; 도형의 다음 데이터"
+          },
+          {
+            "match": "CMP #$40;\n  그 컬럼은 끝났나?",
+            "replacement": "CMP #$40; 그 컬럼은 끝났나?"
+          },
+          {
+            "match": "BCC DRAW2;\n  아니면 다음 바이트로",
+            "replacement": "BCC DRAW2; 아니면 다음 바이트로"
+          },
+          {
+            "match": "SBC #$20;\n  그렇다면 베이스 어드레스로",
+            "replacement": "SBC #$20; 그렇다면 베이스 어드레스로"
+          },
+          {
+            "match": "STA HIRESH;\n  데이터 기록",
+            "replacement": "STA HIRESH; 데이터 기록"
+          },
+          {
+            "match": "DEC LNGH;\n  다음 컬럼, 따라서 길이(LE-",
+            "replacement": "DEC LNGH; 다음 컬럼, 따라서 길이(LE-"
+          },
+          {
+            "match": "다음 컬럼, 따라서 길이(LE-\n  NGTH) 줄임",
+            "replacement": "다음 컬럼, 따라서 길이(LENGTH) 줄임"
+          },
+          {
+            "match": "BEQ DRAW3;\n  끝났나?",
+            "replacement": "BEQ DRAW3; 끝났나?"
+          },
+          {
+            "match": "INY;\n  다음 X위치에 그림",
+            "replacement": "INY; 다음 X위치에 그림"
+          },
+          {
+            "match": "BNE DRAW2;\n  항상 DRAW2로 가게 된다.",
+            "replacement": "BNE DRAW2; 항상 DRAW2로 가게 된다."
+          }
+        ]
+      },
+      "ending-p62-basic": {
+        "blocks": [
+          "ending-p62-basic"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "20 TVERT=PDL(1): IF TVERT>1\n  83 THEN TVERT=183",
+            "replacement": "20 TVERT=PDL(1): IF TVERT>183 THEN TVERT=183"
+          }
+        ]
+      },
+      "middle-p56-list1": {
+        "blocks": [
+          "middle-p56-list1"
+        ],
+        "format": "asm",
+        "joins": [],
+        "assembly_columns": "statement-comment"
+      },
+      "middle-p56-list2": {
+        "blocks": [
+          "middle-p56-list2"
+        ],
+        "format": "asm",
+        "joins": [],
+        "assembly_columns": "statement-comment"
+      },
+      "ending-list3-assembly": {
+        "blocks": [
+          "ending-list3-assembly"
+        ],
+        "format": "asm",
+        "joins": [],
+        "assembly_columns": "statement-comment"
+      }
     }
   }
 }
