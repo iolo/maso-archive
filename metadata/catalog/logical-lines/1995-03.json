@@ -238,7 +238,14 @@
           "a-cwnd-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "CWnd::Create(lpszClassName, // 등록된 윈도우 클래스 이름\n    lpszWindowName, // 윈도우 캡션에 나타날 타이틀\n    dwStyle, // 윈도우 스타일\n    rect, // 윈도우가 나타날 좌표\n    pParentWnd, // Parent 윈도우의 CWnd 클래스 포인터\n    nID, // 차일드 윈도우의 ID값\n    pContext) // 윈도우 컨텍스트",
+            "reason": "Each CWnd::Create argument ends with a line comment describing the parameter."
+          }
+        ]
       },
       "a-register-code": {
         "blocks": [
@@ -252,21 +259,42 @@
           "a-createwindow-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "hwnd = CreateWindow(szAppName, // 등록된 윈도우 클래스 이름\n    \"The Sample Program\", // 윈도우 Caption에 나타날 타이틀\n    WS_OVERLAPPEDWINDOW, // 윈도우 스타일\n    0, // 윈도우가 나타날 x 좌표\n    0, // 윈도우가 나타날 y 좌표\n    600, // 윈도우의 너비\n    400, // 윈도우의 높이\n    hWndParent, // Parent Window의 handle\n    NULL, // 윈도우 메뉴 handle\n    hInstance, // 프로그램 Instance handle\n    NULL); // 생성 파라미터",
+            "reason": "Each argument has its own trailing line comment identifying its role in CreateWindow."
+          }
+        ]
       },
       "a-cedit-code": {
         "blocks": [
           "a-cedit-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "CEdit m_Edit;\n\nm_Edit.Create(WS_CHILD ...);",
+            "reason": "A blank row separates the control declaration from its Create call."
+          }
+        ]
       },
       "a-superproc-code": {
         "blocks": [
           "a-superproc-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Class CEditRegister : public CDerivedEdit\n[\n    ...\nprotected:\n    virtual WNDPROC* GetSuperWndProcAddr();\n\n    ...\n]\nWNDPROC* CEditRegister::GetSuperWndProcAddr()\n[\n    return &lpfnSuperWndProc;\n]",
+            "reason": "The class declaration and the out-of-class method definition both place their delimiters on separate rows. The excerpt preserves the access specifier, omission markers and blank separator."
+          }
+        ]
       },
       "a-derivedproc-code": {
         "blocks": [
@@ -280,7 +308,14 @@
           "a-attach-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "class CEditRegister : public CDerivedEdit\n[\npublic:\n    CEditRegister(HWND hWnd) [ Attach(hWnd); ];\n    ...\n]",
+            "reason": "The class header, opening delimiter, access specifier, inline constructor, omission marker and closing delimiter occupy separate rows."
+          }
+        ]
       },
       "b-onchar-code": {
         "blocks": [
@@ -355,7 +390,14 @@
           "b-inputchar-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "void CEditDlg::OnInputChar()\n[\n    CString s;\n\n    Edit1().GetWindowText(s);\n    ((CMaso1View*)m_pView)->Display(s); // 화면에 Display시킨다.\n\n    TRACE(\"edit1 =%s\\n\", (const char*) s);\n]",
+            "reason": "The handler separates its local declaration, edit-control read, view update and trace call. The blank rows separate these groups."
+          }
+        ]
       },
       "b-style-code": {
         "blocks": [
@@ -1637,7 +1679,14 @@
           "a-platforms"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "SUN/SPARC Solaris 2.x, SunOs 4.1.x\n386/486 BSDI 1.x, SCO, LINUX\nDEC Alpha OSF/1 2.0\nDEC ULTRIX 4.3\nIBM RS/6000 AIX 3.2\nSGI IRIX 4.0\nHP 9000 HPUX 9.0",
+            "reason": "Each row identifies a supported machine family and its operating systems."
+          }
+        ]
       },
       "a-terminal-output": {
         "blocks": [
@@ -1712,7 +1761,14 @@
           "b-news-servers"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "news.snu.ac.kr (147.46.80.5)\nusenet.hana.nm.kr (128.134.1.5)",
+            "reason": "Each row pairs a server name with its parenthesized address."
+          }
+        ]
       }
     },
     "0051": {

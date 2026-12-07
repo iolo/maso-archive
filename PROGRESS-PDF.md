@@ -8640,3 +8640,11 @@ against the archived utility report verifies 12 Keep boundaries, one
 Join within the gangload field, and 43 Keep boundaries. The replay
 matches the download. All 322 rebuilt entries match the collection
 reader, including the listings with recorded Uncertain decisions.
+
+March 1995 articles 0028 and 0050. Recorded 49 Keep boundaries across
+six Windows control excerpts and two TIA reference lists. In particular,
+the CreateWindow and CWnd::Create examples annotate each parameter with
+a line comment. Joining those rows would put the next argument inside
+the preceding comment. Each TIA server row pairs a hostname with its
+address. Regenerated all 197 March reader entries and matched them
+against the collection reader.
