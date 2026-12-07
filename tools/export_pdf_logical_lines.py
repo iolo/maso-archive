@@ -439,6 +439,15 @@ def export_reading_items(plan, output, reader):
                 if not ids or ids != [i for i in code if i in ids]:
                     raise ValueError(f'{key}/{group}: missing or reordered reader items')
                 text = logical_text([code[i] for i in ids], spec)
+                if 'numbered_rem_source' in spec:
+                    first, last, step = spec['numbered_rem_source']
+                    statements = []
+                    for number, row in zip(range(first, last + 1, step), text.splitlines(), strict=True):
+                        prefix = f"{number} '"
+                        if not row.startswith(prefix):
+                            raise ValueError(f'{key}/{group}: unexpected assembly wrapper on {number}')
+                        statements.append(row[len(prefix):])
+                    text = '\n'.join(statements) + '\n'
             path = output / key / f"{group}.{spec['format']}"
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_bytes(text.encode())

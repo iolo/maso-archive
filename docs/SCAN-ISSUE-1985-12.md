@@ -75,3 +75,17 @@ remains in the accompanying prose. The corrected lines have their own
 download so the November handwriting and December erratum can both be
 consulted. All 21 downloads matched the generated reader text. Twelve
 additional articles have explicit code items pending review.
+
+### Animation, games, MACRO-80 and Pascal
+
+Seven more articles add 39 downloads. The three MACRO-80 modules
+match the lines in the archived example review. The block-breaking
+game's assembly source removes the numbered BASIC comment prefix from
+all 650 rows, checking each ordinal from 1000 to 7490. Its BASIC loader
+and addressed dump are separate downloads. The Pascal lesson includes
+short examples embedded in prose as well as the labeled code blocks.
+The eight spaces inside its blank-string constant survive export.
+
+All 60 December downloads matched the generated reader text. Five
+code-bearing articles and the volume-wide embedded-example and browser
+checks remain.

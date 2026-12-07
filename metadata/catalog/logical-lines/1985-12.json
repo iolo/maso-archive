@@ -3,6 +3,26 @@
   "source": "scans",
   "layout": "reading-items",
   "articles": {
+    "0010": {
+      "animation": {
+        "items": [
+          "basic-a-1"
+        ],
+        "format": "bas"
+      },
+      "banimation": {
+        "items": [
+          "hex155a-1"
+        ],
+        "format": "txt"
+      },
+      "back": {
+        "items": [
+          "back-a-1"
+        ],
+        "format": "txt"
+      }
+    },
     "0011": {
       "move-data": {
         "items": [
@@ -105,6 +125,62 @@
         "format": "txt"
       }
     },
+    "0038": {
+      "bingo": {
+        "items": [
+          "basic-a-1"
+        ],
+        "format": "bas"
+      },
+      "all": {
+        "items": [
+          "all-a-1"
+        ],
+        "format": "txt"
+      },
+      "animals": {
+        "items": [
+          "animals-a-1"
+        ],
+        "format": "txt"
+      }
+    },
+    "0039": {
+      "ski": {
+        "items": [
+          "code1-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0040": {
+      "ice-block": {
+        "items": [
+          "listing-a-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0042": {
+      "sample": {
+        "items": [
+          "sample-1"
+        ],
+        "format": "mac"
+      },
+      "concat1": {
+        "items": [
+          "concat1-1"
+        ],
+        "format": "mac"
+      },
+      "concat2": {
+        "items": [
+          "concat2a-1"
+        ],
+        "format": "mac"
+      }
+    },
     "0043": {
       "dice": {
         "items": [
@@ -117,6 +193,170 @@
           "sample-1"
         ],
         "format": "bas"
+      }
+    },
+    "0044": {
+      "declarations": {
+        "items": [
+          "declarations-1"
+        ],
+        "format": "pas"
+      },
+      "invalid": {
+        "items": [
+          "invalid-1"
+        ],
+        "format": "pas"
+      },
+      "circle": {
+        "items": [
+          "circle-1"
+        ],
+        "format": "pas"
+      },
+      "fields": {
+        "items": [
+          "fields-1"
+        ],
+        "format": "pas"
+      },
+      "format": {
+        "items": [
+          "format-1"
+        ],
+        "format": "pas"
+      },
+      "money": {
+        "items": [
+          "money-1"
+        ],
+        "format": "pas"
+      },
+      "demo-a": {
+        "items": [
+          "demo-a-1"
+        ],
+        "format": "pas"
+      },
+      "copy": {
+        "items": [
+          "copy-1"
+        ],
+        "format": "pas"
+      },
+      "str-example": {
+        "items": [
+          "str-example-1"
+        ],
+        "format": "pas"
+      },
+      "assign-code": {
+        "items": [
+          "assign-code-1"
+        ],
+        "format": "pas"
+      },
+      "test-vars": {
+        "items": [
+          "test-vars-1"
+        ],
+        "format": "pas"
+      },
+      "expr-code": {
+        "items": [
+          "expr-code-1"
+        ],
+        "format": "pas"
+      },
+      "const-a-1-example-1": {
+        "block": "const-a-1",
+        "excerpt": "PI=3.141592654",
+        "format": "pas"
+      },
+      "strings-a-1-example-1": {
+        "block": "strings-a-1",
+        "excerpt": "Char:='A'; 또는\nAlpha:='String';",
+        "format": "pas"
+      },
+      "strings-b-2-example-1": {
+        "block": "strings-b-2",
+        "excerpt": "OurString:='P';",
+        "format": "pas"
+      },
+      "strings-b-4-example-1": {
+        "block": "strings-b-4",
+        "excerpt": "Temp:=length(OurString);\nwriteln('The length of OurString is:', Temp);",
+        "format": "pas"
+      },
+      "strings-b-4-example-2": {
+        "block": "strings-b-4",
+        "excerpt": "writeln('The length of OurString is;', length(OurString));",
+        "format": "pas"
+      },
+      "copy-a-1-example-1": {
+        "block": "copy-a-1",
+        "excerpt": "writeln('I read', copy(OurString, 1, 13), '.');",
+        "format": "pas"
+      },
+      "strings-c-3-example-1": {
+        "block": "strings-c-3",
+        "excerpt": "TempStr:=concat('I eat an', copy(OurString, 27, 5), 'everyday.');\nwriteln(TempStr);",
+        "format": "pas"
+      },
+      "strings-c-3-example-2": {
+        "block": "strings-c-3",
+        "excerpt": "delete(OurString,27,6);\nwriteln(OurString);",
+        "format": "pas"
+      },
+      "strings-c-4-example-1": {
+        "block": "strings-c-4",
+        "excerpt": "insert('Apple', OurString, 27);\nwriteln(OurString);",
+        "format": "pas"
+      },
+      "strings-d-2-example-1": {
+        "block": "strings-d-2",
+        "excerpt": "Temp:=pos('co', OurString);",
+        "format": "pas"
+      },
+      "strings-d-3-example-1": {
+        "block": "strings-d-3",
+        "excerpt": "insert('Apple', OurString, pos('co', OurString));",
+        "format": "pas"
+      },
+      "expression-a-1-example-1": {
+        "block": "expression-a-1",
+        "excerpt": "SUM:=5+9;",
+        "format": "pas"
+      },
+      "expr-end-2-example-1": {
+        "block": "expr-end-2",
+        "excerpt": "Percent:=SubTotal / Total * 100\nPercent:=(SubTotal/Total)*100;",
+        "format": "pas"
+      }
+    },
+    "0045": {
+      "block": {
+        "items": [
+          "basic121a-1"
+        ],
+        "format": "bas"
+      },
+      "block-source": {
+        "items": [
+          "asm122a-1"
+        ],
+        "format": "asm",
+        "numbered_rem_source": [
+          1000,
+          7490,
+          10
+        ]
+      },
+      "block-dump": {
+        "items": [
+          "hex128a-1"
+        ],
+        "format": "txt"
       }
     },
     "0048": {
