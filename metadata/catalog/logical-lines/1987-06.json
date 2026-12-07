@@ -65,6 +65,256 @@
         "format": "bas"
       }
     },
+    "0009": {
+      "frag1": {
+        "items": [
+          "frag1"
+        ],
+        "format": "asm"
+      },
+      "frag2": {
+        "items": [
+          "frag2"
+        ],
+        "format": "asm"
+      },
+      "frag3": {
+        "items": [
+          "frag3"
+        ],
+        "format": "asm"
+      },
+      "frag4": {
+        "items": [
+          "frag4"
+        ],
+        "format": "asm"
+      },
+      "frag5": {
+        "items": [
+          "frag5"
+        ],
+        "format": "asm"
+      },
+      "list1": {
+        "items": [
+          "list1"
+        ],
+        "format": "asm",
+        "omit_rows": [
+          "Addr Obj-Code  Line *** Source Statement ***"
+        ],
+        "scan_assembly_columns": {
+          "prefix": "[ A-F0-9]{14} *(?P<ordinal>\\d+) ",
+          "first": 10,
+          "step": 10,
+          "rows": 25
+        }
+      },
+      "list2": {
+        "items": [
+          "list2"
+        ],
+        "format": "bas"
+      },
+      "list3": {
+        "items": [
+          "list3"
+        ],
+        "format": "asm",
+        "omit_rows": [
+          "Addr Obj-Code  Line *** Source Statement ***"
+        ],
+        "scan_assembly_columns": {
+          "prefix": "[ A-F0-9]{14} *(?P<ordinal>\\d+) ",
+          "first": 10,
+          "step": 10,
+          "rows": 22
+        }
+      }
+    },
+    "0011": {
+      "decode": {
+        "items": [
+          "decode"
+        ],
+        "format": "txt"
+      },
+      "monitor1": {
+        "items": [
+          "monitor1"
+        ],
+        "format": "txt"
+      },
+      "monitor2": {
+        "items": [
+          "monitor2"
+        ],
+        "format": "txt"
+      },
+      "asm": {
+        "items": [
+          "asm"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "[0-9A-F]{4}:[ A-F0-9]{8} *(?P<ordinal>\\d+) ",
+          "first": 1,
+          "rows": 6
+        }
+      },
+      "scanner": {
+        "items": [
+          "scanner"
+        ],
+        "format": "txt"
+      }
+    },
+    "0013": {
+      "sample": {
+        "items": [
+          "sample"
+        ],
+        "format": "pas"
+      },
+      "listing-1": {
+        "items": [
+          "pas1a"
+        ],
+        "format": "pas",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "step": 1,
+          "rows": 120
+        }
+      },
+      "listing-2": {
+        "items": [
+          "pas2a"
+        ],
+        "format": "pas",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "step": 1,
+          "rows": 122
+        }
+      },
+      "listing-3": {
+        "items": [
+          "pas3a"
+        ],
+        "format": "pas",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "step": 1,
+          "rows": 45
+        }
+      }
+    },
+    "0016": {
+      "exit": {
+        "items": [
+          "exit"
+        ],
+        "format": "txt",
+        "annotation_suffixes": [
+          "〈RETURN〉"
+        ]
+      },
+      "cc": {
+        "items": [
+          "cc"
+        ],
+        "format": "txt"
+      },
+      "copy": {
+        "items": [
+          "copy"
+        ],
+        "format": "txt"
+      },
+      "batch": {
+        "items": [
+          "batch"
+        ],
+        "format": "bat"
+      },
+      "for": {
+        "items": [
+          "for"
+        ],
+        "format": "txt"
+      },
+      "for2": {
+        "items": [
+          "for2"
+        ],
+        "format": "txt"
+      },
+      "von": {
+        "items": [
+          "von"
+        ],
+        "format": "txt"
+      },
+      "voff": {
+        "items": [
+          "voff"
+        ],
+        "format": "txt"
+      },
+      "vol": {
+        "items": [
+          "vol"
+        ],
+        "format": "txt"
+      },
+      "bon": {
+        "items": [
+          "bon"
+        ],
+        "format": "txt"
+      },
+      "cmd": {
+        "items": [
+          "cmd"
+        ],
+        "format": "txt"
+      },
+      "ps": {
+        "items": [
+          "ps"
+        ],
+        "format": "txt"
+      },
+      "pd": {
+        "items": [
+          "pd"
+        ],
+        "format": "txt"
+      },
+      "fun": {
+        "items": [
+          "fun"
+        ],
+        "format": "txt"
+      },
+      "clear": {
+        "items": [
+          "clear"
+        ],
+        "format": "txt"
+      },
+      "keycmds": {
+        "items": [
+          "keycmds"
+        ],
+        "format": "txt"
+      }
+    },
     "0019": {
       "bad": {
         "items": [
@@ -85,6 +335,377 @@
         "format": "bas"
       }
     },
+    "0020": {
+      "start": {
+        "items": [
+          "start"
+        ],
+        "format": "txt",
+        "annotation_suffixes": [
+          "〈RETURN〉"
+        ]
+      },
+      "debug": {
+        "items": [
+          "debug"
+        ],
+        "format": "txt",
+        "annotation_suffixes": [
+          "〈RETURN〉"
+        ]
+      },
+      "go": {
+        "items": [
+          "go"
+        ],
+        "format": "txt",
+        "annotation_suffixes": [
+          "〈RETURN〉"
+        ]
+      }
+    },
+    "0021": {
+      "c1": {
+        "items": [
+          "c1"
+        ],
+        "format": "txt"
+      },
+      "c2": {
+        "items": [
+          "c2"
+        ],
+        "format": "txt"
+      },
+      "c3": {
+        "items": [
+          "c3"
+        ],
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "/wcs\n\n~",
+            "reason": "The text explicitly leaves cell C5 empty to receive the width and places the tilde in C6."
+          }
+        ]
+      },
+      "c4": {
+        "items": [
+          "c4"
+        ],
+        "format": "txt"
+      },
+      "c5": {
+        "items": [
+          "c5"
+        ],
+        "format": "txt"
+      }
+    },
+    "0037": {
+      "timea": {
+        "items": [
+          "timea"
+        ],
+        "format": "bat"
+      },
+      "space": {
+        "items": [
+          "space"
+        ],
+        "format": "bat"
+      },
+      "free": {
+        "items": [
+          "free"
+        ],
+        "format": "bat"
+      },
+      "filesize": {
+        "items": [
+          "filesize"
+        ],
+        "format": "bat"
+      },
+      "copy": {
+        "items": [
+          "copy"
+        ],
+        "format": "bat"
+      },
+      "memory": {
+        "items": [
+          "memory"
+        ],
+        "format": "bat"
+      },
+      "link": {
+        "items": [
+          "link"
+        ],
+        "format": "bat"
+      },
+      "menu1": {
+        "items": [
+          "menu1"
+        ],
+        "format": "bat"
+      },
+      "ver": {
+        "items": [
+          "ver"
+        ],
+        "format": "bat"
+      },
+      "video": {
+        "items": [
+          "video"
+        ],
+        "format": "bat"
+      },
+      "levels1": {
+        "items": [
+          "levels1"
+        ],
+        "format": "bat"
+      },
+      "CHECK": {
+        "items": [
+          "bas1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0038": {
+      "setup": {
+        "items": [
+          "setup1"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "step": 1,
+          "rows": 250
+        }
+      },
+      "RAMED": {
+        "items": [
+          "ram1"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "step": 1,
+          "rows": 1314,
+          "missing_ordinals": [
+            1147
+          ]
+        }
+      },
+      "bin1": {
+        "items": [
+          "bin1"
+        ],
+        "format": "txt"
+      },
+      "bas4": {
+        "items": [
+          "bas4"
+        ],
+        "format": "bas"
+      },
+      "bas5": {
+        "items": [
+          "bas5"
+        ],
+        "format": "bas"
+      }
+    },
+    "0039": {
+      "save-disk": {
+        "block": "b",
+        "excerpt": "BSAVE “MAD80-2”, &H9000, &HCFFF, &HCF28〈RETURN〉",
+        "format": "txt",
+        "annotation_suffixes": [
+          "〈RETURN〉"
+        ]
+      },
+      "save-tape": {
+        "block": "b",
+        "excerpt": "BSAVE “CAS:MAD80-2”, &H9000, &HCFFF, &HCF28〈RETURN〉",
+        "format": "txt",
+        "annotation_suffixes": [
+          "〈RETURN〉"
+        ]
+      },
+      "load-disk": {
+        "block": "b",
+        "excerpt": "BLOAD “MAD80-2”,R〈RETURN〉",
+        "format": "txt",
+        "annotation_suffixes": [
+          "〈RETURN〉"
+        ]
+      },
+      "load-tape": {
+        "block": "b",
+        "excerpt": "BLOAD “CAS:”,R〈RETURN〉",
+        "format": "txt",
+        "annotation_suffixes": [
+          "〈RETURN〉"
+        ]
+      },
+      "MAD80": {
+        "items": [
+          "dump1"
+        ],
+        "format": "txt"
+      }
+    },
+    "0040": {
+      "save": {
+        "items": [
+          "save"
+        ],
+        "format": "txt",
+        "annotation_suffixes": [
+          "〈RETURN〉"
+        ]
+      },
+      "clear": {
+        "items": [
+          "clear"
+        ],
+        "format": "txt",
+        "annotation_suffixes": [
+          "〈RETURN〉"
+        ]
+      },
+      "load": {
+        "items": [
+          "load"
+        ],
+        "format": "txt",
+        "annotation_suffixes": [
+          "〈RETURN〉"
+        ]
+      },
+      "poke": {
+        "items": [
+          "poke"
+        ],
+        "format": "txt",
+        "annotation_suffixes": [
+          "〈RETURN〉"
+        ]
+      },
+      "HCOPY": {
+        "items": [
+          "src0"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "[ A-F0-9]{14} *(?P<ordinal>\\d+) ",
+          "first": 10,
+          "step": 10,
+          "rows": 290
+        }
+      },
+      "dump20": {
+        "items": [
+          "dump20"
+        ],
+        "format": "txt"
+      },
+      "dump30": {
+        "items": [
+          "dump30"
+        ],
+        "format": "txt"
+      }
+    },
+    "0041": {
+      "asm1": {
+        "items": [
+          "asm1"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "(?:[0-9A-F]{4}:(?: [0-9A-F]{2})*)? +(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "step": 1,
+          "rows": 382,
+          "object_continuations": 1,
+          "continuation_pattern": "8197: 00"
+        }
+      }
+    },
+    "0042": {
+      "list1": {
+        "items": [
+          "list1"
+        ],
+        "format": "txt"
+      },
+      "list2": {
+        "items": [
+          "list2"
+        ],
+        "format": "asm"
+      },
+      "src1": {
+        "items": [
+          "src1"
+        ],
+        "format": "asm"
+      },
+      "calculator-dump": {
+        "items": [
+          "dump1"
+        ],
+        "format": "txt"
+      }
+    },
+    "0044": {
+      "ISR": {
+        "items": [
+          "isr1"
+        ],
+        "format": "pas",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "step": 1,
+          "rows": 164
+        }
+      },
+      "RES1": {
+        "items": [
+          "clock"
+        ],
+        "format": "pas",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "step": 1,
+          "rows": 37
+        }
+      },
+      "UNDO": {
+        "items": [
+          "undo"
+        ],
+        "format": "pas",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "step": 1,
+          "rows": 24
+        }
+      }
+    },
     "0045": {
       "list1": {
         "items": [
@@ -92,6 +713,31 @@
         ],
         "format": "pas"
       }
+    },
+    "0046": {
+      "SHELL": {
+        "items": [
+          "s1"
+        ],
+        "format": "pas",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "step": 1,
+          "rows": 492
+        }
+      }
     }
+  },
+  "prose_example_items": {
+    "0039": [
+      "b"
+    ]
+  },
+  "mixed_prose_regions": {
+    "0039": [
+      "b",
+      "c"
+    ]
   }
 }

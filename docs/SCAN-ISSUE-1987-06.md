@@ -73,3 +73,17 @@ shows an intentional edit from one BASIC line numbered 10 to two lines
 numbered 10 and 11. Each version has its own export. Article 0045 keeps
 the Key_Beep Pascal program together. All fourteen files matched their
 reader entries. Seventeen mapped articles and the volume checks remain.
+
+June now has 93 exports across seventeen articles. The Pascal listings
+preserve indentation and blank source lines after removal of the
+printer's row numbers. The resident-program lesson keeps ISR.PAS,
+RES1.PAS and UNDO.PAS separate. RAMED's numbered source skips 1147
+between two comment rows. The export follows the available sequence.
+In the MAD80 dump the partial rows at C948 and CEA0 bracket a gap.
+The download retains the transcription's explicit missing-range marker.
+
+The Lotus macro lesson explicitly leaves C5 empty for the user's column
+width and places a tilde in C6. Keep the blank row between /wcs and the
+tilde in the export. All 93 generated files matched their reader
+entries byte for byte. Articles 0008, 0012 and 0017 and the volume
+review and clipboard checks remain.
