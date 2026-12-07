@@ -2278,7 +2278,14 @@
           "source-example"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "800E'  CA 8015'             JP     Z,JMP  ;IF A=1 THEN JMP\n8011'  3D                   DEC    A      ;A=A-1\n8012'  C3 8008'             JP     LOOP",
+            "reason": "The branch, decrement and following jump each have an address and an instruction. The address reading on the decrement does not affect its row boundary."
+          }
+        ]
       },
       "machine-byte-dump": {
         "blocks": [
@@ -3920,7 +3927,14 @@
           "p208-listing2"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "             ZERO  EQU 0\n                   ORG\n850 A0 01          LDY #NO",
+            "reason": "The EQU and ORG directives each occupy a row. The following addressed LDY starts the instruction listing."
+          }
+        ]
       },
       "p209-z80-example": {
         "blocks": [
@@ -3934,7 +3948,14 @@
           "p209-listing3"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 D00E 22 9D FE        LD (PEA),HL\n11 D012 2B              DEC HL",
+            "reason": "The printed statement numbers advance from 10 to 11, and each row has its own instruction despite the address gap."
+          }
+        ]
       }
     },
     "0032": {

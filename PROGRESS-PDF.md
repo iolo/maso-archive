@@ -5698,3 +5698,16 @@ rows, including a split hex literal and the dollar sign of CHR$.
 Keep the break before line 200 and end its PRINT at the closing quote
 before the article resumes. The monitor example is one command with
 the PDF's full-width prompt. The reader audit checked 7,704 exports.
+
+March 1984 articles 0021 and 0030, assembly source examples. The two
+paper restorations agree on all 14 breaks in article 0021's example.
+Its ORG, standalone comment, addressed instruction rows and END are
+distinct. At DEC A the PDF reads 0011' and the scan reads 8011'.
+Both catalog recipes check the surrounding rows as Keep.
+
+Article 0030's Listings 1–3 retain respectively 4, 16 and 17 breaks
+in each witness. Listing 1 pairs each instruction with its object bytes.
+In Listing 2 the operandless ORG stands between EQU and the first LDY.
+In Listing 3 the printed row numbers advance through 01–18, including
+the address gap from D00E to D012. The recipes check both transitions.
+Regenerating both March witnesses reproduced all 53 article projections.
