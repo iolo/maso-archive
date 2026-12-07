@@ -5886,7 +5886,8 @@
           "ending-adc-equates"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 23 breaks. Each Korean instruction comment and clock count shares its instruction row. The clock heading, blank separator and final total of 104 have separate table rows."
       },
       "adc-program": {
         "blocks": [
@@ -5925,7 +5926,8 @@
           "     0체크                        7",
           "                                    4",
           "                               10"
-        ]
+        ],
+        "boundary_review": "Keep all 20 breaks. Four port and mask equates precede the initialization and sampling loop. Each source row matches one row of the annotated table."
       }
     },
     "0035": {

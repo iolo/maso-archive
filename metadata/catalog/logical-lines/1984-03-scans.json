@@ -4995,7 +4995,8 @@
           "b-figure28-8080-program"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 22 breaks. The 21 nonempty rows match the equates and instructions in the PDF source export after spacing and case are accounted for. Blank rows separate the equates, initialization and sampling loop."
       }
     },
     "0035": {

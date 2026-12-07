@@ -9311,3 +9311,11 @@ the remaining command and response boundaries in all four transcripts.
 Also reviewed article 0020's paired recursive procedures and article
 0026's two scanned database screens. Compared all 261 entries with the
 preceding build, accounting for the two witness-specific menu joins.
+
+March 1984 article 0033, analog-to-digital converter. Matched the
+21 source rows to the annotated instruction table and to the scan
+transcription, allowing for case and spacing in the comparison. The
+scan retains blank rows between the equates, initialization and loop.
+The PDF table retains its clock heading and the printed total of 104.
+Recorded 65 Keep boundaries across three exports. All 261 rebuilt
+March reader entries matched the preceding build.
