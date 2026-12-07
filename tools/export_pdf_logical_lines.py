@@ -114,6 +114,29 @@ def apply_joins(text, spec, group):
     return text
 
 
+def reviewed_row_text(data, corrections, group, block_text):
+    rows = [r for r in corrections['listing_line_index'] if r['listing_id'] == group]
+    units = [u for u in corrections['logical_listing_line_index'] if u['listing_id'] == group]
+    ordered = [i for unit in units for i in unit['physical_line_ids']]
+    if not units or ordered != [r['line_id'] for r in rows] or len(set(ordered)) != len(ordered):
+        raise ValueError(f'Incomplete reviewed row coverage: {group}')
+    fragments = {}
+    for row in rows:
+        raw = data[row['utf8_byte_start']:row['utf8_byte_end_exclusive']].decode()
+        if raw != row['text']:
+            raise ValueError(f'Physical text differs: {row["line_id"]}')
+        fragments[row['line_id']] = raw
+    if ''.join(fragments.values()) != block_text:
+        raise ValueError(f'Physical rows differ from the reader blocks: {group}')
+    lines = []
+    for unit in units:
+        line = ''.join(fragments[i].removesuffix('\n') for i in unit['physical_line_ids'])
+        if line != unit['logical_text'] or '\n' in line:
+            raise ValueError(f'Logical reading differs: {unit["line_id"]}')
+        lines.append(line)
+    return '\n'.join(lines) + '\n'
+
+
 def fixed_form_source(text, spec):
     header, *rows = text.splitlines()
     if header != spec['compiler_header'] or len(rows) != spec['compiler_rows']:
@@ -222,7 +245,12 @@ def export(plan, output, reader=None):
         entries = []
         for group, joins in groups.items():
             spec = joins
-            if 'panels' in spec:
+            if spec.get('projection') == 'reviewed-row-text':
+                ids = source_groups[group]['block_ids']
+                text = reviewed_row_text(data, corrections, group, ''.join(blocks[i] for i in ids))
+                extension = spec['format']
+                count = len(text.splitlines())
+            elif 'panels' in spec:
                 if spec['anchor'] not in {b['id'] for b in article['blocks']}:
                     raise ValueError(f'Missing reader anchor: {group}')
                 text, count = project_numbered_panels(spec, corrections, folder)

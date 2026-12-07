@@ -449,6 +449,190 @@
         "format": "bas",
         "joins": []
       }
+    },
+    "0004": {
+      "frog-program": {
+        "projection": "reviewed-row-text",
+        "format": "bas"
+      }
+    },
+    "0005": {
+      "space-fight-program": {
+        "projection": "reviewed-row-text",
+        "format": "bas"
+      }
+    },
+    "0006": {
+      "maze-program": {
+        "projection": "reviewed-row-text",
+        "format": "bas"
+      }
+    },
+    "0007": {
+      "a-penguin-basic": {
+        "projection": "reviewed-row-text",
+        "format": "bas"
+      }
+    },
+    "0008": {
+      "cunning-program": {
+        "projection": "reviewed-row-text",
+        "format": "bas"
+      }
+    },
+    "0009": {
+      "hungry-spider-program": {
+        "projection": "reviewed-row-text",
+        "format": "bas"
+      }
+    },
+    "0010": {
+      "a-lores-bootstrap": {
+        "projection": "reviewed-row-text",
+        "format": "txt"
+      },
+      "a-lores-basic": {
+        "projection": "reviewed-row-text",
+        "format": "bas"
+      },
+      "a-lores-monitor": {
+        "projection": "reviewed-row-text",
+        "format": "txt"
+      }
+    },
+    "0011": {
+      "kang-tong-program": {
+        "projection": "reviewed-row-text",
+        "format": "bas"
+      }
+    },
+    "0013": {
+      "math-list1": {
+        "projection": "reviewed-row-text",
+        "format": "bas"
+      },
+      "math-list2": {
+        "projection": "reviewed-row-text",
+        "format": "bas"
+      },
+      "math-list3": {
+        "projection": "reviewed-row-text",
+        "format": "bas"
+      },
+      "math-list4": {
+        "projection": "reviewed-row-text",
+        "format": "bas"
+      }
+    },
+    "0020": {
+      "a-medical-fee-program": {
+        "projection": "reviewed-row-text",
+        "format": "bas"
+      }
+    },
+    "0021": {
+      "menu": {
+        "projection": "reviewed-row-text",
+        "format": "bas"
+      },
+      "list1": {
+        "projection": "reviewed-row-text",
+        "format": "bas"
+      },
+      "list2": {
+        "projection": "reviewed-row-text",
+        "format": "bas"
+      },
+      "list3": {
+        "projection": "reviewed-row-text",
+        "format": "bas"
+      }
+    },
+    "0022": {
+      "listing1": {
+        "projection": "reviewed-row-text",
+        "format": "bas"
+      },
+      "listing2": {
+        "projection": "reviewed-row-text",
+        "format": "bas"
+      }
+    },
+    "0024": {
+      "b-text-file-menu": {
+        "projection": "reviewed-row-text",
+        "format": "bas"
+      }
+    },
+    "0026": {
+      "a-poke-example": {
+        "projection": "reviewed-row-text",
+        "format": "txt"
+      },
+      "b-eprom-program": {
+        "projection": "reviewed-row-text",
+        "format": "bas"
+      }
+    },
+    "0027": {
+      "max-print-z80": {
+        "projection": "reviewed-row-text",
+        "format": "txt"
+      },
+      "example-1": {
+        "projection": "reviewed-row-text",
+        "format": "bas"
+      },
+      "unassigned-basic-panel": {
+        "projection": "reviewed-row-text",
+        "format": "bas"
+      },
+      "example-2": {
+        "projection": "reviewed-row-text",
+        "format": "bas"
+      }
+    },
+    "0030": {
+      "monitor-patch": {
+        "projection": "reviewed-row-text",
+        "format": "txt"
+      },
+      "auto-execution": {
+        "projection": "reviewed-row-text",
+        "format": "bas"
+      },
+      "analog-clock": {
+        "projection": "reviewed-row-text",
+        "format": "bas"
+      }
+    },
+    "0031": {
+      "sound-1": {
+        "projection": "reviewed-row-text",
+        "format": "txt"
+      },
+      "sound-2": {
+        "projection": "reviewed-row-text",
+        "format": "txt"
+      },
+      "sound-3": {
+        "projection": "reviewed-row-text",
+        "format": "txt"
+      },
+      "sound-4": {
+        "projection": "reviewed-row-text",
+        "format": "txt"
+      }
+    },
+    "0036": {
+      "graphics-machine": {
+        "projection": "reviewed-row-text",
+        "format": "txt"
+      },
+      "graphics-example": {
+        "projection": "reviewed-row-text",
+        "format": "bas"
+      }
     }
   }
 }

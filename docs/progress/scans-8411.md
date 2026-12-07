@@ -409,3 +409,14 @@ The old 1940 retains the space before SUB and the replacement joins GO to SUB.
 All twelve files and reader projection strings matched their archived logical
 readings exactly. The original O/0 qualification and printed quotation marks
 are retained. Browser clipboard checks are pending for these variants.
+
+### November 1984 · archived logical-row replay
+
+37 additional exports reproduce 4,314 archived logical rows, including 844
+joins. For each group the exporter checks the ordered physical row IDs,
+the exact byte slices of the native listing download, the complete reader
+block text, and every recorded logical reading. The retained regions and
+byte offsets identify both sides of each join. This covers BASIC programs
+as well as monitor, assembly and hexadecimal examples. All 65 November
+export files now match their reader projection strings. Additional listing
+groups, embedded examples and browser clipboard checks remain open.
