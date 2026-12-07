@@ -764,6 +764,14 @@
           "dump-1"
         ],
         "format": "txt"
+      },
+      "monitor-memory-example": {
+        "block": "memory-labels",
+        "prose_rows": [
+          2,
+          9
+        ],
+        "format": "txt"
       }
     },
     "0010": {
@@ -1175,5 +1183,15 @@
         }
       }
     }
+  },
+  "figure_code_regions": {
+    "0009": [
+      "memory"
+    ]
+  },
+  "prose_example_items": {
+    "0009": [
+      "memory-labels"
+    ]
   }
 }

@@ -7663,3 +7663,20 @@ row, followed by 8240. Each row has an explicit label. Keep the break
 and preserve the recorded address. The reader audit now links matching
 addressed spans in prose to exports from the same region. See the
 [restored figure text](archive/scans/1985-09/restoration/whole-issue/articles/0001/reading.json).
+
+July 1985 article 0001, damaged-line comparison. Both F6C2 rows are
+Keep. The intervening heading identifies the second as the state after
+BLOAD. The export includes the heading and the explanations beside each
+pointer row. August 1985 article 0009, figure 2, shows the same memory
+first as a single checksummed row and then as individual address/value
+pairs. Keep the two displays and the gap from 0802 to 0806 in the second.
+See the [July comparison](archive/scans/1985-07/restoration/whole-issue/articles/0001/reading.json)
+and [August example](archive/scans/1985-08/restoration/whole-issue/articles/0009/reading.json).
+
+December 1985 article 0022's machine-code example has four distinct
+eight-byte rows, from 8000 through 8018. In article 0042 figure 8, the
+assembler prints object bytes for one DEFB string across nine addressed
+rows from 010B through 012B. Keep those rows in the assembler listing.
+The existing SAMPLE source export preserves the entire quoted string
+on its single DEFB line. See the [machine-code example](archive/scans/1985-12/restoration/whole-issue/articles/0022/reading.json)
+and [SAMPLE listing](archive/scans/1985-12/restoration/whole-issue/articles/0042/reading.json).

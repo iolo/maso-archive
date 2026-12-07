@@ -341,6 +341,14 @@
           "mon1-1"
         ],
         "format": "bas"
+      },
+      "machine-code-example": {
+        "block": "example-labels",
+        "prose_rows": [
+          2,
+          5
+        ],
+        "format": "txt"
       }
     },
     "0023": {
@@ -468,6 +476,14 @@
           "concat2a-1"
         ],
         "format": "mac"
+      },
+      "sample-assembler-listing": {
+        "block": "object-labels",
+        "prose_rows": [
+          2,
+          30
+        ],
+        "format": "txt"
       }
     },
     "0043": {
@@ -784,5 +800,21 @@
         "format": "bas"
       }
     }
+  },
+  "figure_code_regions": {
+    "0022": [
+      "example"
+    ],
+    "0042": [
+      "object"
+    ]
+  },
+  "prose_example_items": {
+    "0022": [
+      "example-labels"
+    ],
+    "0042": [
+      "object-labels"
+    ]
   }
 }

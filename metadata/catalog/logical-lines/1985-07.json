@@ -285,6 +285,14 @@
           13
         ],
         "format": "txt"
+      },
+      "damaged-line-comparison": {
+        "block": "damagedline-labels",
+        "prose_rows": [
+          1,
+          7
+        ],
+        "format": "txt"
       }
     },
     "0002": {
@@ -1230,7 +1238,8 @@
       "memory124-labels",
       "before-labels",
       "after-labels",
-      "tab14-labels"
+      "tab14-labels",
+      "damagedline-labels"
     ],
     "0022": [
       "errors-4"
@@ -1250,7 +1259,8 @@
       "memory124",
       "before",
       "after",
-      "tab14"
+      "tab14",
+      "damagedline"
     ],
     "0023": [
       "dump-sample"
