@@ -345,3 +345,19 @@ Tracked result: [1984-11-contents-classification.json](../../metadata/catalog/sc
 Next: R07, verify the feature transition using sources 037–041 and relevant
 neighbors, then restore at most six opening views of feature I. JPEG segment
 assembly needs integration before its first use; issue export remains pending.
+
+### Logical-line export · 비트 패턴 · printed pages 116–117
+
+Run `python3 tools/export_november_1984_bit_pattern.py` to generate
+`work/logical-lines/1984-11/0014/bit-pattern.bas`. The exporter uses the
+archived batch-02 listing review. Its region and regional row fields locate
+both sides of every boundary in panels code-a, code-b and code-c.
+
+The 79 physical rows yield 41 numbered statements, with 38 zero-character
+joins and 40 retained statement boundaries. Line 1090 continues directly
+from the final asterisk on page 116 to the digit 2 on page 117. A comparison
+against all three reviewed panel text files reproduced every exported character,
+including the quoted spaces on line 1370 and the unclear mark recorded in
+the comment on line 1220. Export SHA-256 is
+`9e1d60cdcdd1ec33addf1312bdb8414ac5cce79af08e2c063016fe18dc4cc1c1`.
+November reader clipboard verification and the remaining listing inventory are pending.
