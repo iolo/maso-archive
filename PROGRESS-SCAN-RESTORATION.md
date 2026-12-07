@@ -7894,3 +7894,12 @@ March 1987 article 0024, figures 5–8. The reader audit now reproduces
 the 60 reviewed Keep boundaries directly from the restored decimal
 offsets. Each figure gives one span from caption row 4 through 19.
 The caption heading and the trailing editor commands lie outside it.
+
+December 1987 article 0028, page 216, figure 4 (CPS2.PAS). Keep all
+15 internal breaks in caption rows 5–20. Each row has its own address
+from 0100 through 01F0 in steps of 0010, including the mixed byte and
+text fields at 0170. The page number and navigation prompt bound the
+dump. The byte-count audit establishes eleven breaks. The four others
+follow 0100, 0150, 0160 and 0170 and are supported by the address
+column. Verified the reader figure against its inventory digest.
+[Archived page 216](archive/scans/1987-12/pages/page-216.jpg)
