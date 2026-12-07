@@ -5987,8 +5987,87 @@
             "decision": "Uncertain",
             "match": "60040 FORI=0 TO 2:LOCATE 0,6:COLOR I:PRINT\"PUSH PLAY BUTTON !!\":PLAY\"O5CC-C-CCC-C-CCC-C-C\":COLOR 0:LOCATE 0,6:PRINT\"\n       \":FORJ=1 TO 300:NEXT:NEXT",
             "reason": "The wrap lies within a display field whose exact spacing is unresolved."
+          },
+          {
+            "decision": "Join",
+            "match": "120 IF INT(RND(1)*7)=1 GOSUB5000\n\n140 GOTO 70",
+            "replacement": "120 IF INT(RND(1)*7)=1 GOSUB5000\n140 GOTO 70",
+            "reason": "The next numbered statement begins after an empty separator. One newline preserves its boundary."
+          },
+          {
+            "decision": "Join",
+            "match": "6061 COLOR2:FORI=1TOINT(RND(1)*100)+50:SOUND6,I:SOUND7,55:SOUND8,16:SOUND12, 2:SOUND13,1:FORJ=1TO50:NEXT:SC=SC+1:EN=EN+1:LOCATE5,15:PRINTSC:LOCATE19,15:PRINTINT(EN):NEXT:SOUND7,63:FORI=1TO4:LOCATE5,15:PRINT\"      \":LOCATE19,1\n\n6062 LOCATE19,15:PRINT\"      \":FORJ=1TO100:NEXT:BEEP:LOCATE5,15:PRINTSC:LOCATE19,15:PRINTINT(EN):FORJ=1TO200:NEXT:NEXT:COLOR0",
+            "replacement": "6061 COLOR2:FORI=1TOINT(RND(1)*100)+50:SOUND6,I:SOUND7,55:SOUND8,16:SOUND12, 2:SOUND13,1:FORJ=1TO50:NEXT:SC=SC+1:EN=EN+1:LOCATE5,15:PRINTSC:LOCATE19,15:PRINTINT(EN):NEXT:SOUND7,63:FORI=1TO4:LOCATE5,15:PRINT\"      \":LOCATE19,1\n6062 LOCATE19,15:PRINT\"      \":FORJ=1TO100:NEXT:BEEP:LOCATE5,15:PRINTSC:LOCATE19,15:PRINTINT(EN):FORJ=1TO200:NEXT:NEXT:COLOR0",
+            "reason": "The next numbered statement begins after an empty separator. One newline preserves its boundary."
+          },
+          {
+            "decision": "Join",
+            "match": "7010 FORI=20TO 40:SOUND6,I:SOUND8,16:SOUND7,55:SOUND12,30:SOUND13,1:IF IMOD2=0 THENLOCATEX,Y:PRINT\"⟦윤곽사람형⟧\":ELSE LOCATE X,Y:PRINT\"⟦下向세갈래형⟧\"\n\n7020 FORJ=1TO20:NEXT:NEXT:FORI=1 TO1000:NEXT:SOUND7,63:SOUND8,10",
+            "replacement": "7010 FORI=20TO 40:SOUND6,I:SOUND8,16:SOUND7,55:SOUND12,30:SOUND13,1:IF IMOD2=0 THENLOCATEX,Y:PRINT\"⟦윤곽사람형⟧\":ELSE LOCATE X,Y:PRINT\"⟦下向세갈래형⟧\"\n7020 FORJ=1TO20:NEXT:NEXT:FORI=1 TO1000:NEXT:SOUND7,63:SOUND8,10",
+            "reason": "The next numbered statement begins after an empty separator. One newline preserves its boundary."
+          },
+          {
+            "decision": "Join",
+            "match": "7030 MA=MA-1:IFEN<300THENEN=1000\n\n7040 IF MA=0THEN \"AGAIN\"",
+            "replacement": "7030 MA=MA-1:IFEN<300THENEN=1000\n7040 IF MA=0THEN \"AGAIN\"",
+            "reason": "The next numbered statement begins after an empty separator. One newline preserves its boundary."
+          },
+          {
+            "decision": "Join",
+            "match": "9011 LOCATEJX,IY:PRINT\" ⟦검은방울형⟧ \":LOCATEJX,IY-1:PRINT\"   \":BEEPJX*3:NEXT\n\n9015 LOCATE IX,15:PRINT\"  \":LOCATEIX,0:PRINT\"  \":LOCATEJX,15:PRINT\"  \":LOCATEJX,0:PRINT\"  \":NEXT:BEEP0",
+            "replacement": "9011 LOCATEJX,IY:PRINT\" ⟦검은방울형⟧ \":LOCATEJX,IY-1:PRINT\"   \":BEEPJX*3:NEXT\n9015 LOCATE IX,15:PRINT\"  \":LOCATEIX,0:PRINT\"  \":LOCATEJX,15:PRINT\"  \":LOCATEJX,0:PRINT\"  \":NEXT:BEEP0",
+            "reason": "The next numbered statement begins after an empty separator. One newline preserves its boundary."
+          },
+          {
+            "decision": "Join",
+            "match": "10892 DATA\"⟦공간도형필드⟧\n\n10893 DATA\"⟦공간도형필드⟧",
+            "replacement": "10892 DATA\"⟦공간도형필드⟧\n10893 DATA\"⟦공간도형필드⟧",
+            "reason": "The next numbered statement begins after an empty separator. One newline preserves its boundary."
+          },
+          {
+            "decision": "Join",
+            "match": "10896 DATA\"⟦공간도형필드⟧\n\n10897 DATA\"⟦공간도형필드⟧",
+            "replacement": "10896 DATA\"⟦공간도형필드⟧\n10897 DATA\"⟦공간도형필드⟧",
+            "reason": "The next numbered statement begins after an empty separator. One newline preserves its boundary."
+          },
+          {
+            "decision": "Join",
+            "match": "10901 DATA\"⟦공간도형필드⟧\n\n10902 DATA\"⟦공간도형필드⟧",
+            "replacement": "10901 DATA\"⟦공간도형필드⟧\n10902 DATA\"⟦공간도형필드⟧",
+            "reason": "The next numbered statement begins after an empty separator. One newline preserves its boundary."
+          },
+          {
+            "decision": "Join",
+            "match": "10902 DATA\"⟦공간도형필드⟧\n\n10903 DATA\"⟦공간도형필드⟧",
+            "replacement": "10902 DATA\"⟦공간도형필드⟧\n10903 DATA\"⟦공간도형필드⟧",
+            "reason": "The next numbered statement begins after an empty separator. One newline preserves its boundary."
+          },
+          {
+            "decision": "Join",
+            "match": "10903 DATA\"⟦공간도형필드⟧\n\n10904 DATA\"⟦공간도형필드⟧",
+            "replacement": "10903 DATA\"⟦공간도형필드⟧\n10904 DATA\"⟦공간도형필드⟧",
+            "reason": "The next numbered statement begins after an empty separator. One newline preserves its boundary."
+          },
+          {
+            "decision": "Join",
+            "match": "10904 DATA\"⟦공간도형필드⟧\n\n10905 DATA\"⟦공간도형필드⟧",
+            "replacement": "10904 DATA\"⟦공간도형필드⟧\n10905 DATA\"⟦공간도형필드⟧",
+            "reason": "The next numbered statement begins after an empty separator. One newline preserves its boundary."
+          },
+          {
+            "decision": "Join",
+            "match": "10905 DATA\"⟦공간도형필드⟧\n\n10906 DATA\"⟦공간도형필드⟧",
+            "replacement": "10905 DATA\"⟦공간도형필드⟧\n10906 DATA\"⟦공간도형필드⟧",
+            "reason": "The next numbered statement begins after an empty separator. One newline preserves its boundary."
+          },
+          {
+            "decision": "Join",
+            "match": "10906 DATA\"⟦공간도형필드⟧\n\n10907 DATA⟦공간도형필드⟧",
+            "replacement": "10906 DATA\"⟦공간도형필드⟧\n10907 DATA⟦공간도형필드⟧",
+            "reason": "The next numbered statement begins after an empty separator. One newline preserves its boundary."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 268 breaks before numbered BASIC statements. The 13 unresolved continuation breaks retain their individual Uncertain decisions."
       },
       "list2": {
         "blocks": [
@@ -6895,8 +6974,51 @@
             "match": "670 HTAB 20 - LEN (A$) / 2: PRINT A$;\nRETURN",
             "replacement": "670 HTAB 20 - LEN (A$) / 2: PRINT A$: RETURN",
             "reason": "Page 221 shows a colon after A$ and an indented RETURN in the centering routine on line 670."
+          },
+          {
+            "decision": "Join",
+            "match": "30 PRINT CHR$ (4);\"BLOAD LOW SCORE.B\"\n\n35 HIMEM: 8192: POKE 232,0: POKE 233,64",
+            "replacement": "30 PRINT CHR$ (4);\"BLOAD LOW SCORE.B\"\n35 HIMEM: 8192: POKE 232,0: POKE 233,64",
+            "reason": "The next numbered statement begins after an empty separator. One newline preserves its boundary."
+          },
+          {
+            "decision": "Join",
+            "match": "35 HIMEM: 8192: POKE 232,0: POKE 233,64\n\n40 TEXT : DIM B(12),SC(10,3),X(15),Y(15)",
+            "replacement": "35 HIMEM: 8192: POKE 232,0: POKE 233,64\n40 TEXT : DIM B(12),SC(10,3),X(15),Y(15)",
+            "reason": "The next numbered statement begins after an empty separator. One newline preserves its boundary."
+          },
+          {
+            "decision": "Join",
+            "match": "40 TEXT : DIM B(12),SC(10,3),X(15),Y(15)\n\n45 TEXT : HOME : PRINT \"⟦더하기기호띠1⟧",
+            "replacement": "40 TEXT : DIM B(12),SC(10,3),X(15),Y(15)\n45 TEXT : HOME : PRINT \"⟦더하기기호띠1⟧",
+            "reason": "The next numbered statement begins after an empty separator. One newline preserves its boundary."
+          },
+          {
+            "decision": "Join",
+            "match": "50 VTAB 2:A$ = \"LOW SCORE II\": GOSUB 670:A$ = \"BY JUNGBOSIDAE\": GOSUB 670:A$ = \"1-1-85\": GOSUB 670\n\n55 GOTO 330",
+            "replacement": "50 VTAB 2:A$ = \"LOW SCORE II\": GOSUB 670:A$ = \"BY JUNGBOSIDAE\": GOSUB 670:A$ = \"1-1-85\": GOSUB 670\n55 GOTO 330",
+            "reason": "The next numbered statement begins after an empty separator. One newline preserves its boundary."
+          },
+          {
+            "decision": "Join",
+            "match": "370 FOR W = 1 TO 12:B(W) = 1: NEXT : RESTORE\n\n375 REM ** SET SCREEN **",
+            "replacement": "370 FOR W = 1 TO 12:B(W) = 1: NEXT : RESTORE\n375 REM ** SET SCREEN **",
+            "reason": "The next numbered statement begins after an empty separator. One newline preserves its boundary."
+          },
+          {
+            "decision": "Join",
+            "match": "455 IF C = 1 AND PL$(J) = \"APPLE II\" THEN FOR W = 1 TO 3000: NEXT : GOTO 470\n\n460 HOME : PRINT : INPUT \"SELECT NUMBER TO FLIPPED (A,B) : \";A$(1),A$(2)",
+            "replacement": "455 IF C = 1 AND PL$(J) = \"APPLE II\" THEN FOR W = 1 TO 3000: NEXT : GOTO 470\n460 HOME : PRINT : INPUT \"SELECT NUMBER TO FLIPPED (A,B) : \";A$(1),A$(2)",
+            "reason": "The next numbered statement begins after an empty separator. One newline preserves its boundary."
+          },
+          {
+            "decision": "Join",
+            "match": "525 FOR W = 1 TO R:TS = TS + SC(W,J): NEXT\n\n530 HOME : IF I > 1 THEN PRINT PL$(J)\"’S SCORE AFTER \";I;\" ROUNDS : \";TS:TS = 0: GOTO 540",
+            "replacement": "525 FOR W = 1 TO R:TS = TS + SC(W,J): NEXT\n530 HOME : IF I > 1 THEN PRINT PL$(J)\"’S SCORE AFTER \";I;\" ROUNDS : \";TS:TS = 0: GOTO 540",
+            "reason": "The next numbered statement begins after an empty separator. One newline preserves its boundary."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 127 breaks before numbered BASIC statements. The 8 unresolved continuation breaks retain their individual Uncertain decisions."
       }
     },
     "0047": {
@@ -7216,8 +7338,21 @@
             "decision": "Uncertain",
             "match": "2980 DATA ⟦그림DATA2980왼쪽⟧ RESISTANCE SOFT\n⟦그림DATA2980행2왼쪽⟧,⟦그림DATA2980행2오른쪽⟧\n⟦그림DATA2980행3⟧",
             "reason": "Graphic fields cross the printed break. The transcription preserves the markers, but their original widths and encoded characters are unresolved."
+          },
+          {
+            "decision": "Join",
+            "match": "2180 IF PR$ = \"y\" THEN LOCATE X, Y : PRINT INT ( TS ) ; : X = 29\n\n2190 LOCATE X, Y",
+            "replacement": "2180 IF PR$ = \"y\" THEN LOCATE X, Y : PRINT INT ( TS ) ; : X = 29\n2190 LOCATE X, Y",
+            "reason": "The next numbered statement begins after an empty separator. One newline preserves its boundary."
+          },
+          {
+            "decision": "Join",
+            "match": "2310 BY$ = \" BYE!! BYE!! \"\n\n2320 LOCATE 7, 7",
+            "replacement": "2310 BY$ = \" BYE!! BYE!! \"\n2320 LOCATE 7, 7",
+            "reason": "The next numbered statement begins after an empty separator. One newline preserves its boundary."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 208 breaks before numbered BASIC statements. The 17 unresolved continuation breaks retain their individual Uncertain decisions."
       },
       "list2-hex": {
         "blocks": [

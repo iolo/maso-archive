@@ -8222,3 +8222,10 @@ statements, including the continuation beginning with 256. February
 through April 1985: reviewed six BASIC exports with 779 numbered
 statement breaks and 21 recorded Uncertain breaks. Rebuilt the three
 volumes and matched all 88 article entries to the collection reader.
+
+February 1985 article 0036 and March 1985 articles 0043, 0046 and
+0047. Removed 35 blank separators before numbered BASIC statements.
+Kept all 825 breaks before numbered statements and preserved the 40
+Uncertain continuation breaks, including the plus-sign display in the
+low-score listing. Rebuilt both volumes and verified that only empty
+rows were deleted in the four affected reader exports.

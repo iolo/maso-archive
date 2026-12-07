@@ -7296,8 +7296,87 @@
             "decision": "Uncertain",
             "match": "1730 IF A = 2 THEN S$ = \" SUBTRACTION\n    \"",
             "reason": "The break falls inside a quoted display field. The continuation indent does not establish the original padding."
+          },
+          {
+            "decision": "Join",
+            "match": "120 LOMEM: 26000: ROT= 0: SCALE= 1:P = - 16368: DIM R(20),AN(7,20),NR(2), E(7),TN(8),N$(11): ONERR GOTO 2250\n\n130 TEXT : HOME : NORMAL : SPEED= 255: POKE 32,9: VTAB 7",
+            "replacement": "120 LOMEM: 26000: ROT= 0: SCALE= 1:P = - 16368: DIM R(20),AN(7,20),NR(2), E(7),TN(8),N$(11): ONERR GOTO 2250\n130 TEXT : HOME : NORMAL : SPEED= 255: POKE 32,9: VTAB 7",
+            "reason": "The next numbered statement begins after an empty separator. One newline preserves its boundary."
+          },
+          {
+            "decision": "Join",
+            "match": "170 S = 21 - INT ( LEN (S$) / 2): RETURN\n\n180 REM DRAW S$",
+            "replacement": "170 S = 21 - INT ( LEN (S$) / 2): RETURN\n180 REM DRAW S$",
+            "reason": "The next numbered statement begins after an empty separator. One newline preserves its boundary."
+          },
+          {
+            "decision": "Join",
+            "match": "200 BX = BX + 7 + 7 * AN: NEXT : RETURN\n\n210 REM DRAW SCORE",
+            "replacement": "200 BX = BX + 7 + 7 * AN: NEXT : RETURN\n210 REM DRAW SCORE",
+            "reason": "The next numbered statement begins after an empty separator. One newline preserves its boundary."
+          },
+          {
+            "decision": "Join",
+            "match": "220 S$ = N$ + \", THIS IS TRY \" + STR$ (TRY) + \" ON PROBLEM \" +. STR$ (W) + \".\": GOSUB 170:X = (S - 1) * 7:Y = AY(0) - 8 * (A = 4): GOSUB 190: RETURN\n\n230 S$ = \"SO FAR YOU HAVE \" + STR$ (NR(1) + NR(2)) + \" RIGHT OUT OF \" + STR$ (W - 1) + \".\": GOSUB 170:X = (S - 1) * 7:Y = Y + 16: GOSUB 190: RETURN",
+            "replacement": "220 S$ = N$ + \", THIS IS TRY \" + STR$ (TRY) + \" ON PROBLEM \" +. STR$ (W) + \".\": GOSUB 170:X = (S - 1) * 7:Y = AY(0) - 8 * (A = 4): GOSUB 190: RETURN\n230 S$ = \"SO FAR YOU HAVE \" + STR$ (NR(1) + NR(2)) + \" RIGHT OUT OF \" + STR$ (W - 1) + \".\": GOSUB 170:X = (S - 1) * 7:Y = Y + 16: GOSUB 190: RETURN",
+            "reason": "The next numbered statement begins after an empty separator. One newline preserves its boundary."
+          },
+          {
+            "decision": "Join",
+            "match": "230 S$ = \"SO FAR YOU HAVE \" + STR$ (NR(1) + NR(2)) + \" RIGHT OUT OF \" + STR$ (W - 1) + \".\": GOSUB 170:X = (S - 1) * 7:Y = Y + 16: GOSUB 190: RETURN\n\n240 REM MULT. LINE",
+            "replacement": "230 S$ = \"SO FAR YOU HAVE \" + STR$ (NR(1) + NR(2)) + \" RIGHT OUT OF \" + STR$ (W - 1) + \".\": GOSUB 170:X = (S - 1) * 7:Y = Y + 16: GOSUB 190: RETURN\n240 REM MULT. LINE",
+            "reason": "The next numbered statement begins after an empty separator. One newline preserves its boundary."
+          },
+          {
+            "decision": "Join",
+            "match": "250 TT = UL + L * (UL = 0): FOR T = AX(TT) TO AX STEP 14: XDRAW 1 AT T,AY(TT): NEXT T:UL = L * (UL = 0): IF R(20) = 0 THEN SR = 0:R = 0:RG = 0: RETURN\n\n260 REM R/G ERASE",
+            "replacement": "250 TT = UL + L * (UL = 0): FOR T = AX(TT) TO AX STEP 14: XDRAW 1 AT T,AY(TT): NEXT T:UL = L * (UL = 0): IF R(20) = 0 THEN SR = 0:R = 0:RG = 0: RETURN\n260 REM R/G ERASE",
+            "reason": "The next numbered statement begins after an empty separator. One newline preserves its boundary."
+          },
+          {
+            "decision": "Join",
+            "match": "610 IF CA$ = AN$ THEN L = LL: GOTO 680\n\n620 TT = 0:L = LL: IF TRY = 2 THEN 730",
+            "replacement": "610 IF CA$ = AN$ THEN L = LL: GOTO 680\n620 TT = 0:L = LL: IF TRY = 2 THEN 730",
+            "reason": "The next numbered statement begins after an empty separator. One newline preserves its boundary."
+          },
+          {
+            "decision": "Join",
+            "match": "900 IF TRY > 1 THEN NEXT W: GOTO 2050\n\n910 REM ANSWER",
+            "replacement": "900 IF TRY > 1 THEN NEXT W: GOTO 2050\n910 REM ANSWER",
+            "reason": "The next numbered statement begins after an empty separator. One newline preserves its boundary."
+          },
+          {
+            "decision": "Join",
+            "match": "1670 PRINT : PRINT TAB( 16)\"2. SUBTRACTION\": PRINT : PRINT TAB( 16)\"3. BOTH\": PRINT : PRINT TAB( 16)\"4. MULTIPLICATION\": PRINT : PRINT TAB(16)\"5. LONG DIVISION\": PRINT : PRINT : PRINT : PRINT \"YOUR CHOICE? > \";\n\n1680 FOR T = 0 TO 7:AX(T) = 0:AY(T) = 0:E(T) = 0: NEXT :RY = 0:TY = 0:BY = 0:AX = 0:TN$ = \"\":BN$ = \"\":TD = 0:BD = 0:TN = 0:BN = 0:BM = 0:AN = 0",
+            "replacement": "1670 PRINT : PRINT TAB( 16)\"2. SUBTRACTION\": PRINT : PRINT TAB( 16)\"3. BOTH\": PRINT : PRINT TAB( 16)\"4. MULTIPLICATION\": PRINT : PRINT TAB(16)\"5. LONG DIVISION\": PRINT : PRINT : PRINT : PRINT \"YOUR CHOICE? > \";\n1680 FOR T = 0 TO 7:AX(T) = 0:AY(T) = 0:E(T) = 0: NEXT :RY = 0:TY = 0:BY = 0:AX = 0:TN$ = \"\":BN$ = \"\":TD = 0:BD = 0:TN = 0:BN = 0:BM = 0:AN = 0",
+            "reason": "The next numbered statement begins after an empty separator. One newline preserves its boundary."
+          },
+          {
+            "decision": "Join",
+            "match": "1700 PRINT A$: HOME : VTAB 7: INVERSE\n\n1710 REM SIZE",
+            "replacement": "1700 PRINT A$: HOME : VTAB 7: INVERSE\n1710 REM SIZE",
+            "reason": "The next numbered statement begins after an empty separator. One newline preserves its boundary."
+          },
+          {
+            "decision": "Join",
+            "match": "1970 IF A = 5 THEN Y = Y + 8:S$ = \"  AND\": GOSUB 190:Y = Y + 8:S$ = \"  END TEST\": GOSUB 190:Y = Y + 14:S$ = \"U MOVE UP\": GOSUB 190:Y = Y + 8\n\n1980 IF A = 5 THEN S$ = \"  ERASE LINE\": GOSUB 190:Y = Y + 14:S$ = \"D MOVE DOWN\": GOSUB 190:Y = Y + 8:S$ = \"  DRAW LINE\": GOSUB 190:Y = Y + 14:S$ = CHR$ (107) + \" MOVE RIGHT\": GOSUB 190",
+            "replacement": "1970 IF A = 5 THEN Y = Y + 8:S$ = \"  AND\": GOSUB 190:Y = Y + 8:S$ = \"  END TEST\": GOSUB 190:Y = Y + 14:S$ = \"U MOVE UP\": GOSUB 190:Y = Y + 8\n1980 IF A = 5 THEN S$ = \"  ERASE LINE\": GOSUB 190:Y = Y + 14:S$ = \"D MOVE DOWN\": GOSUB 190:Y = Y + 8:S$ = \"  DRAW LINE\": GOSUB 190:Y = Y + 14:S$ = CHR$ (107) + \" MOVE RIGHT\": GOSUB 190",
+            "reason": "The next numbered statement begins after an empty separator. One newline preserves its boundary."
+          },
+          {
+            "decision": "Join",
+            "match": "2230 VTAB 23: PRINT TAB( 9)\"PRESS A KEY TO CONTINUE\": POKE P,0: FOR T = 1 TO 2:TT = RND (1):T = 1 + ( PEEK ( - 16384) > 128): NEXT T: HOME : RETURN\n\n2240 REM ERR",
+            "replacement": "2230 VTAB 23: PRINT TAB( 9)\"PRESS A KEY TO CONTINUE\": POKE P,0: FOR T = 1 TO 2:TT = RND (1):T = 1 + ( PEEK ( - 16384) > 128): NEXT T: HOME : RETURN\n2240 REM ERR",
+            "reason": "The next numbered statement begins after an empty separator. One newline preserves its boundary."
+          },
+          {
+            "decision": "Join",
+            "match": "2260 IF ER = 254 OR ER = 255 THEN RESUME\n\n2270 IF ER = 6 THEN HOME : VTAB 10: HTAB 8: FLASH : PRINT \" SHAPE TABLE NOT ON DISK\": PRINT : HTAB 2: PRINT \" INSERT CORRECT DISK AND PRESS A KEY\";: NORMAL : GET A$: PRINT : HOME : GOTO 20",
+            "replacement": "2260 IF ER = 254 OR ER = 255 THEN RESUME\n2270 IF ER = 6 THEN HOME : VTAB 10: HTAB 8: FLASH : PRINT \" SHAPE TABLE NOT ON DISK\": PRINT : HTAB 2: PRINT \" INSERT CORRECT DISK AND PRESS A KEY\";: NORMAL : GET A$: PRINT : HOME : GOTO 20",
+            "reason": "The next numbered statement begins after an empty separator. One newline preserves its boundary."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 222 breaks before numbered BASIC statements. The 2 unresolved continuation breaks retain their individual Uncertain decisions."
       },
       "listing2": {
         "blocks": [
