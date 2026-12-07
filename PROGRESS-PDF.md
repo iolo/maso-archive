@@ -6881,3 +6881,10 @@ addressed arithmetic instructions, and separate BASIC and batch
 commands. In the missing-op exercise the one-byte entry at 0350
 establishes the next row at 0351 despite the question-mark mnemonic.
 All 20 January reader article projections matched.
+
+January 1987 articles 0018, 0032 and 0043, patch rows, three dumps
+and the monitor deposit example. In article 0032 the 6000 and 6012
+commands each span three printed rows but end in one explicit Return.
+Join the four internal breaks and keep the three command boundaries.
+The original fragments remain in the catalog. Across 20 regenerated
+reader articles only deposit.txt changed, with all tokens preserved.
