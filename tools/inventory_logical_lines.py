@@ -7,7 +7,7 @@ from pathlib import Path
 from tempfile import NamedTemporaryFile
 import json
 
-from tools.export_april_1984_logical_lines import logical_text
+from tools.export_april_1984_logical_lines import apply_boundaries, logical_text
 from tools.export_pdf_logical_lines import apply_joins, assemble_block_text, checksum_basic_source, forth_definition_source, indexed_fortran_source, numbered_rem_source, scan_assembly_source
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -503,14 +503,22 @@ def reader_inventory(data, projection):
             recipe = listing_recipes.get(filename, {})
             layout = recipe.get('scan_assembly_columns', {})
             if 'keep_after_numbered_source_rows' in layout:
-                items = []
-                for block_id in recipe['items']:
-                    text = block_text(blocks[block_id])
-                    if block_id in recipe.get('item_slices', {}):
-                        first, last = recipe['item_slices'][block_id]
-                        text = '\n'.join(text.splitlines()[first - 1:last])
-                    items.append({'text': text})
-                replay = scan_assembly_source(logical_text(items, recipe), layout)
+                if 'items' in recipe:
+                    items = []
+                    for block_id in recipe['items']:
+                        text = block_text(blocks[block_id])
+                        if block_id in recipe.get('item_slices', {}):
+                            first, last = recipe['item_slices'][block_id]
+                            text = '\n'.join(text.splitlines()[first - 1:last])
+                        items.append({'text': text})
+                    printed = logical_text(items, recipe)
+                else:
+                    ids = recipe['blocks']
+                    parts = [block_text(blocks[block_id]) for block_id in ids]
+                    printed = assemble_block_text(ids, parts, recipe, filename)
+                    printed = apply_joins(printed, recipe, filename)
+                    printed = apply_boundaries(printed, recipe.get('boundaries', []))
+                replay = scan_assembly_source(printed, layout)
                 spans = layout['keep_after_numbered_source_rows']
                 if replay != listing['text'] or spans != [[1, len(replay.splitlines()) - 1]]:
                     raise ValueError(f'{article_id}/{filename}: numbered listing rows differ')

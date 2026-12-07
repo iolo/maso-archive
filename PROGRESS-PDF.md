@@ -10757,3 +10757,11 @@ sequence once. Rows 164–166 each retain their printed omission dot.
 The numbered-row audit now uses the exporter's overlap check for
 multi-panel listings. Rebuilt the July exports and verified the
 collection reader projection against all 7,756 exports.
+
+January 1988 numbered source verification. Seven listings in articles
+0002, 0003, 0012, 0014 and 0033 retain 5,354 breaks between numbered
+source rows. The reader audit replays the archived block text and
+recorded wrap decisions before checking the complete numbered sequence
+and export. In article 0033 DEMO, the sixteenth source row has printed
+label 6 between 15 and 17. Its two neighboring boundaries are Keep.
+The full collection reader comparison passed for 7,756 exports.

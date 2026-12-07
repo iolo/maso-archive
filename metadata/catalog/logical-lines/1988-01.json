@@ -159,7 +159,13 @@
           "prefix": "(?P<ordinal>\\d+)(?: |$)",
           "first": 1,
           "rows": 3305,
-          "boundary_review": "Keep all 3304 boundaries between extracted source rows. The printed source rows run from 1 through 3305."
+          "boundary_review": "Keep all 3304 boundaries between extracted source rows. The printed source rows run from 1 through 3305.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              3304
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -353,7 +359,13 @@
           "prefix": "(?P<ordinal>\\d+)(?: |$)",
           "first": 1,
           "rows": 771,
-          "boundary_review": "Keep all 770 boundaries between extracted source rows. The printed source rows run from 1 through 771."
+          "boundary_review": "Keep all 770 boundaries between extracted source rows. The printed source rows run from 1 through 771.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              770
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -1061,7 +1073,13 @@
         "scan_assembly_columns": {
           "prefix": "[0-9A-F]{2}> ",
           "rows": 155,
-          "boundary_review": "Keep all 154 boundaries between extracted source rows. The BASIC statements have distinct line numbers increasing from 10 through 20030. Each numbered row also has its own two-digit hexadecimal prefix."
+          "boundary_review": "Keep all 154 boundaries between extracted source rows. The BASIC statements have distinct line numbers increasing from 10 through 20030. Each numbered row also has its own two-digit hexadecimal prefix.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              154
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -1376,7 +1394,13 @@
           "prefix": "(?P<ordinal>\\d{3})(?: |$)",
           "first": 1,
           "rows": 441,
-          "boundary_review": "Keep all 440 boundaries between extracted source rows. The printed source rows run from 1 through 441. The recorded wraps within numbered rows are joined before checking those boundaries."
+          "boundary_review": "Keep all 440 boundaries between extracted source rows. The printed source rows run from 1 through 441. The recorded wraps within numbered rows are joined before checking those boundaries.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              440
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -3010,7 +3034,13 @@
           "printed_ordinals": {
             "16": 6
           },
-          "boundary_review": "Keep all 167 boundaries between numbered source rows. The printed source rows run from 1 through 168. The sixteenth row is printed as 6 between 15 and 17 and carries its own source text."
+          "boundary_review": "Keep all 167 boundaries between numbered source rows. The printed source rows run from 1 through 168. The sixteenth row is printed as 6 between 15 and 17 and carries its own source text.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              167
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -3030,7 +3060,13 @@
           "prefix": "(?P<ordinal>\\d{3})(?: |$)",
           "first": 1,
           "rows": 63,
-          "boundary_review": "Keep all 62 boundaries between numbered source rows. The printed source rows run from 1 through 63."
+          "boundary_review": "Keep all 62 boundaries between numbered source rows. The printed source rows run from 1 through 63.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              62
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -3061,7 +3097,13 @@
           "prefix": "(?P<ordinal>\\d{3})(?: |$)",
           "first": 1,
           "rows": 458,
-          "boundary_review": "Keep all 457 boundaries between numbered source rows. The printed source rows run from 1 through 458. The recorded wraps within numbered rows are joined before checking those boundaries."
+          "boundary_review": "Keep all 457 boundaries between numbered source rows. The printed source rows run from 1 through 458. The recorded wraps within numbered rows are joined before checking those boundaries.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              457
+            ]
+          ]
         },
         "boundaries": [
           {
