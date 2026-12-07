@@ -4369,7 +4369,8 @@
               "SHFADR FBF7"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep 189 internal breaks. All 173 source rows match the source export in order. The report also includes the pass and page headings, column labels, byte/error totals and symbol table."
       },
       "editor-source": {
         "numbered_panels_from": "editor-assembly-report",
@@ -4379,7 +4380,8 @@
           "prefix": "^(?P<ordinal>\\d{4}) [0-9A-F]{4}(?: (?:[0-9A-F]{2}){0,4})?",
           "source_column": 19,
           "rows": 173
-        }
+        },
+        "boundary_review": "Keep 172 internal breaks. All 173 rows match the source fields of the editor assembly report in sequence."
       }
     },
     "0007": {
@@ -6708,7 +6710,8 @@
               "06906 Bytes Free"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep 2 internal breaks. Compiler version, copyright and free memory each have their own row."
       },
       "cp106-fatal-output": {
         "anchor": "opening-compiled-files",
@@ -6724,7 +6727,8 @@
               "06562 Bytes Free"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep 1 internal break. The error count precedes a separate memory report."
       },
       "cp106-link-logo": {
         "anchor": "opening-link-instructions",
@@ -6741,7 +6745,8 @@
               "Created: 17-Feb-82"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep 2 internal breaks. The linker version, copyright and creation date occupy separate rows."
       },
       "cp106-link-summary": {
         "anchor": "opening-link-complete-description",
@@ -6758,7 +6763,8 @@
               "[424D   4322       6B]"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep 2 internal breaks. The data range, free memory and bracketed values occupy distinct rows."
       },
       "cp106-assembly-listing": {
         "anchor": "opening-compiled-line-explanation",
@@ -6803,7 +6809,8 @@
         ],
         "notes": [
           "Keep the unaddressed CALL $FADA on its own row. Only BASIC labels 10, 20 and 40 are printed in this excerpt. Column spacing is represented in plain text."
-        ]
+        ],
+        "boundary_review": "Keep 27 internal breaks. Numbered BASIC statements introduce compiler output rows. CALL $FADA has its own mnemonic even though its address field is empty. The label and call at 0017 also occupy separate rows."
       },
       "cp109-errors": {
         "anchor": "ending-error-caption",
@@ -6843,7 +6850,8 @@
               "        Unimplemented command"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep 25 internal breaks. Each code introduces a diagnostic. The indented alternatives under WE distinguish the two missing loop delimiters. SI likewise has two indented explanations."
       },
       "cp110-undefined-output": {
         "anchor": "ending-global-modules-and-saving",
@@ -6869,7 +6877,8 @@
               "28240 Bytes Free"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep 11 internal breaks. The diagnostic and data range precede the library and symbol table. The final two rows separately report the undefined count and available memory."
       },
       "compiled-home-source": {
         "blocks": [
@@ -6887,7 +6896,8 @@
         "block_kind": "prose",
         "excerpt": "CALL $530\nCALL $HOM",
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. The two calls match separate instruction rows at 0014 and 0017 in the compiler listing."
       },
       "switch-c-entry-order": {
         "blocks": [

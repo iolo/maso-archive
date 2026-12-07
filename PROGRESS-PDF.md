@@ -9555,3 +9555,10 @@ Recorded 1,424 Keep boundaries across nine exports. Compared the two
 on 699 entries. The remaining entry prints IN A,(N) in one ordering and
 IN A,N in the other. Both versions establish the same single-instruction
 boundary. All 111 October exports matched the existing reader.
+
+October 1984 articles 0017 and 0028. Recorded 432 Keep boundaries in
+ten exports. All 173 editor source rows match the assembler report in
+sequence. Its 17 additional rows carry report headings, totals and the
+symbol table. In the BASIC compiler listing the two HOME calls match
+the standalone example, and the unaddressed CALL $FADA occupies its own
+instruction row. All 111 October reader entries matched the prior build.
