@@ -679,7 +679,8 @@
           19
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 18 internal breaks. The memory and disk field labels precede four name/index pairs and four disk records. Each pair refers to the matching numbered record. The final lookup annotations occupy separate rows."
       }
     },
     "0024": {
@@ -1094,7 +1095,8 @@
     "0036": {
       "graphics-machine": {
         "projection": "reviewed-row-text",
-        "format": "txt"
+        "format": "txt",
+        "boundary_review": "Keep 39 internal breaks. All 40 addresses advance by eight from D000 through D138."
       },
       "graphics-example": {
         "projection": "reviewed-row-text",
@@ -1934,7 +1936,8 @@
           32
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 2 internal breaks. The editor title, escape-key help and command prompt occupy separate screen rows."
       },
       "lode-runner-play-level": {
         "block": "q1-answer",
@@ -1952,7 +1955,8 @@
           41
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 40 internal breaks. The volume heading precedes 40 entries. Each has its own file type and sector count, including entries whose names resemble section headings."
       },
       "graforth-menu-output": {
         "block": "menu",

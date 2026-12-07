@@ -9669,3 +9669,11 @@ row retains its two aligned ellipses. The six accompanying examples
 preserve distinct instructions, monitor inputs and omission marks.
 Compared all 184 November exports with the preceding build and verified
 that only the two word joins changed the reader.
+
+November 1984 articles 0022, 0036 and 0039. Verified 99 Keep breaks
+in the ISAM lookup figure, graphics dump, Graforth catalog and Lode
+Runner editor prompt. All four memory name/index pairs correspond to
+the numbered disk records. The graphics addresses advance by eight
+through D138. Each of the 40 catalog entries has a file type and
+sector count, including the decorative section names. All 184 November
+exports matched the preceding build.
