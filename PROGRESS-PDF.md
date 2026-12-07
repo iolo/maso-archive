@@ -8036,3 +8036,11 @@ comment, the visibility handler ending, the checkbox result branches,
 and the file dialog cancellation handler. The existing filter-string
 join remains in the fourth form. Verified the full July reader export
 byte for byte against the preceding build.
+
+July 1995 article 0048, WinG and GDI examples. Kept the break after
+MAKEINTRESOURCE in the icon load and seven bitmap loads. Each argument
+starts a separately numbered row. The two printed WinGStretchBlt
+declarations repeat the same four-row grouping of source and destination
+parameters. Recorded these and the standalone comments in the bitmap
+and palette examples. Verified the six Keep records and compared the
+full July reader export byte for byte against the preceding build.

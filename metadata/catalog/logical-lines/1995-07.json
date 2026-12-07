@@ -1462,14 +1462,28 @@
           "a-palette-create-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "  ghPal = WinGCreateHalftonePalette();\n        // 하프톤 팔레트를 생성한다.\n  spDib = DibOpenFile (\"test.bmp\");\n        // TEST.BMP라는 그림 파일을 DIB로 읽어들인다.",
+            "reason": "Each assignment is followed by its own indented comment describing the palette or bitmap operation."
+          }
+        ]
       },
       "a-bitmap-create-code": {
         "blocks": [
           "a-bitmap-create-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "  StretchDIBits (WinGDC, 0, 0, DibWidth(pCurrentDIB),\n      // WinG 비트맵에 DIB를 복사\n   DibHeight(pCurrentDIB), 0, 0, DibWidth(pCurrentDIB),\n   DibHeight(pCurrentDIB), DibPtr(pCurrentDIB),\n   DibInfo(pCurrentDIB), CurrentDIBUsage, SRCCOPY);",
+            "reason": "The copy annotation has its own comment delimiter between the destination and remaining arguments."
+          }
+        ]
       },
       "a-timer-code": {
         "blocks": [
@@ -1490,7 +1504,14 @@
           "b-api-bitblt-prototype"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "- 선언: BOOL WinGStretchBlt (HDC hdcDest,int nXOriginDest,\n        int nYOriginDest, int nWidthDest, int nHeightDest,\n    HDC hdcSrc, int nXOriginSrc, int nYOriginSrc,\n        int nWidthSrc, int nHeightSrc)",
+            "reason": "The companion printed declaration repeats the same destination and source parameter groups across four rows."
+          }
+        ]
       },
       "b-listing1": {
         "blocks": [
@@ -1502,7 +1523,19 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 217
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "023:   wc.hIcon = LoadIcon (hInst, MAKEINTRESOURCE\n024:       (IDI_MAIN));",
+            "reason": "The macro argument has its own source number. Seven bitmap loads repeat the same break after MAKEINTRESOURCE."
+          },
+          {
+            "decision": "Keep",
+            "match": "072:  shRoad[0] = LoadBitmap (ghInstance, MAKEINTRESOURCE\n073:         (IDB_ROAD1));\n074:  shRoad[1] = LoadBitmap (ghInstance, MAKEINTRESOURCE\n075:         (IDB_ROAD2));\n076:  shRoad[2] = LoadBitmap (ghInstance, MAKEINTRESOURCE\n077:         (IDB_ROAD3));\n078:  shCar[0] = LoadBitmap (ghInstance, MAKEINTRESOURCE\n079:         (IDB_CARM));\n080:  shCar[1] = LoadBitmap (ghInstance, MAKEINTRESOURCE\n081:         (IDB_CAR));\n082:  shTree[0] = LoadBitmap (ghInstance, MAKEINTRESOURCE\n083:         (IDB_TREEM));\n084:  shTree[1] = LoadBitmap (ghInstance, MAKEINTRESOURCE\n085:         (IDB_TREE));",
+            "reason": "Seven consecutive bitmap loads each place the resource identifier on a second numbered row."
+          }
+        ]
       },
       "joined-listing2": {
         "blocks": [
@@ -1559,7 +1592,14 @@
           "b-api-stretch-prototype"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "- 선언: BOOL WinGStretchBlt (HDC hdcDest,int nXOriginDest,\n        int nYOriginDest, int nWidthDest, int nHeightDest,\n        HDC hdcSrc, int nXOriginSrc, int nYOriginSrc,\n        int nWidthSrc, int nHeightSrc)",
+            "reason": "The destination and source device contexts start parallel parameter groups, each continued on the next row."
+          }
+        ]
       }
     },
     "0049": {
