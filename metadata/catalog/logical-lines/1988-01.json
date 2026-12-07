@@ -168,6 +168,13 @@
             "match": "50  TEXT : HOME : INVERSE : VTAB\n    22: PRINT SPC( 33);: HTAB 1: VTAB 21: NORMAL : PRINT \"1^--3^--5^--7^--9^--1^--3^--5^--7^--9^--\";",
             "replacement": "50  TEXT : HOME : INVERSE : VTAB 22: PRINT SPC( 33);: HTAB 1: VTAB 21: NORMAL : PRINT \"1^--3^--5^--7^--9^--1^--3^--5^--7^--9^--\";"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10  HIMEM: 2394: ONERR GOTO 80\n30  PRINT \"BLOAD EDOBJ.SYSTEM,S5\"\n\n50  TEXT : HOME : INVERSE : VTAB 22: PRINT SPC( 33);: HTAB 1: VTAB 21: NORMAL : PRINT \"1^--3^--5^--7^--9^--1^--3^--5^--7^--9^--\";\n60  CALL 7936: HOME\n80  HIMEM: 7420: PRINT CHR$ (13) + CHR$ (4)\"RUN MAIN MENU,S5\"",
+            "reason": "The BASIC statements have distinct line numbers increasing from 10 through 80. A blank separates the BLOAD command from the screen setup."
+          }
         ]
       },
       "patch-table": {
@@ -205,7 +212,14 @@
           "a-printer-basic-revisions"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "60 PRINT “BLOAD PRTOBJ1. SYSTEM”\n580 CALL 8192",
+            "reason": "The BASIC statements have distinct line numbers increasing from 60 through 580."
+          }
+        ]
       },
       "a-save-printer-basic": {
         "blocks": [
@@ -597,7 +611,14 @@
           "p48-basic"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10  DATA 1,2,3\n20  INPUT AB\n30  END",
+            "reason": "The BASIC statements have distinct line numbers increasing from 10 through 30."
+          }
+        ]
       },
       "p48-list-example": {
         "blocks": [
@@ -759,7 +780,14 @@
           "p58-flow-basic"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 SU = 5\n20 SU = SU + 2\n30 PRINT SU\n35 H = H + SU\n40 IF S < = 76 THEN 20\n50 PRINT H",
+            "reason": "The BASIC statements have distinct line numbers increasing from 10 through 50."
+          }
+        ]
       }
     },
     "0012": {
@@ -836,7 +864,14 @@
         "scan_assembly_columns": {
           "prefix": "[0-9A-F]{2}> ",
           "rows": 155
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "00> 10 'BGV 0.2\n00> 20 'REC/JCYMBT 86.10.22:87.11.03\n00> 22 '⟦repeated \"=\" band; count unverified⟧\n00> 30 '(C) Jeong,Chan-yong MBT 1987\n00> 32 '(C) ASCII 1986,1987\n00> 40 '\nFA> 50 DEFINT A-Z:ON STRIG GOSUB 10000:STRIG(0) ON\nB9> 52 ON ERROR GOTO 20000\n8D> 60 SCREEN 0:COLOR 15,1,1:KEYOFF:FILES:PRINT:PRINT\n82> 70 PRINT\"⟦left horizontal band; count/identity unverified⟧ M E N U ⟦right horizontal band; count/identity unverified⟧\":PRINT\n6D> 90 PRINT\"1...1/4 Devision        ; .PIC => .1-4\n43> 100 PRINT\"2...Peek in 1/4.picture ; .1-4 => .64\nC6> 110 PRINT\"3...Make circle         ; .64  => .P12\n82> 120 PRINT\"4...Move circle         ; Need .P12\n38> 130 PRINT\"5...Make cube           ; .1-4 => .CUB\n4D> 140 PRINT\"6...Move cube           ; Need .CUB\n6F> 141 PRINT:PRINT\nC6> 142 INPUT\">Picture file name(except '.ext')\";FF$:PRINT\n7C> 144 IF FF$<>\"\" THEN PF$=FF$ ELSE PF$=\"INKO\n42> 150 NM=VAL(INPUT$(1)):IFNM=0THENBEEP:GOTO150\n6C> 160 SCREEN 8:COLOR ,0,0:CLS\nDF> 170 ON NM GOSUB 190,270,400,860,1090,1280\n4C> 180 GOTO 60\n00> 190 ' 1(4 devision)\n61> 200 BLOAD PF$+\".PIC\",S\nAD> 210 FORY=0TO105\n3A> 220 FORX=0TO127\n77> 230   PSET(X,Y),POINT(X+X,Y+Y)\n5C> 240 NEXTX,Y\nA1> 250 COPY(0,0)-(127,105)TO PF$+\".1-4\"\nFE> 260 RETURN\n00> 270 ' 4(select)\nD9> 280 COPY PF$+\".1-4\" TO (0,0)\n1D> 290 X=0:Y=0\n2B> 300 LINE(X,Y)-(X+63,Y+63),255,B,XOR\nB3> 310 A$=INKEY$:IFA$=\"\"THEN310\n2B> 320 LINE(X,Y)-(X+63,Y+63),255,B,XOR\n5C> 330 IFA$=CHR$(28)THENX=(X+1)AND255\nBC> 340 IFA$=CHR$(29)THENX=(X-1)AND255\nDF> 350 IFA$=CHR$(30)THENY=(Y-1)AND255\nEC> 360 IFA$=CHR$(31)THENY=(Y+1)AND255\n9C> 370 IFA$<>CHR$(13)THEN300\n83> 380 COPY(X,Y)-(X+63,Y+63) TO PF$+\".64\"\nFE> 390 RETURN\n00> 400 ' 5\n02> 410 DEFDBL P-R:DEFDBL C:DEFDBL S\n81> 420 SETPAGE 1,1:GOSUB 740\n46> 430 COPY PF$+\".64\" TO (0,0),,TPSET\n79> 440 CIRCLE(32,32),32,255\n39> 450 LINE(0,0)-(63,63),255,B\n31> 460 PAINT(1,1),255\nFD> 470 PAINT(62,1),255\nCA> 480 PAINT(62,62),255\n6C> 490 PAINT(1,62),255\n45> 500 CIRCLE(32,32),32,0\n38> 510 LINE(0,0)-(63,63),0,B\n24> 520 PAINT(1,1),0\n57> 530 PAINT(62,1),0\n8A> 540 PAINT(62,62),0\n11> 550 PAINT(1,62),0\n00> 560 '\n20> 570 KX=64:KY=0:P=ATN(1)*4:R=P/6\n92> 580 GOSUB 620:R=R+P/6\n98> 590 KX=KX+64:IF KX=256 THEN KY=KY+64:KX=0\n91> 600 IFKY=192 THEN BSAVE PF$+\".P12\",0,&HBFFF,S:RETURN\nDF> 610 GOTO 580\n00> 620 '\nFD> 630 S=SIN(R):C=COS(R)\nC8> 640 FOR I=0 TO 63\nCA> 650 FOR J=0 TO 63\nB3> 660 DX=J-32:DY=I-32\n93> 670   IF DX*DX+DY*DY>1023 THEN CC=0:GOTO 710\n28> 680 X=C*DX-S*DY\nF5> 690 Y=S*DX+C*DY\n10> 700   CC=POINT(X+32,Y+32)\n68> 710   PSET(KX+J,KY+I),CC\n12> 720 NEXT J,I\nFE> 730 RETURN\nF2> 740 LINE(0,0)-(255,211),4,BF\n1A> 750 FOR X=0 TO 211 STEP2\n81> 760   LINE(X,0)-(0,X),32\nCD> 770 NEXT\n72> 780 T=1\nAC> 790 FORX=212 TO255 STEP2\n92> 800   LINE(X,0)-(T,211),32\nE8> 810 T=T+2:NEXT:Y=1\nF5> 820 FOR X=T TO 255 STEP2\n41> 830   LINE(255,Y)-(X,211),32\nE7> 840 Y=Y+2:NEXT\nFE> 850 RETURN\n00> 860 ' 6(rotation)\nB7> 870 COLOR 15,0,0:SCREEN8\nBF> 880 SETPAGE 1,1\nE4> 890 BLOAD PF$+\".P12\",S\nDE> 900 SETPAGE 0,0\nF3> 910 N=0:X=0:Y=100\n60> 920 S=-9:F=1\nAD> 930 ONINTERVAL=4GOSUB970\nC2> 940 INTERVALON\nD8> 950 IFINKEY$<>\" \"THEN950\n07> 960 INTERVAL OFF:RETURN\nB6> 970 X=(X+3)AND255\nC6> 980 S=S+F\nE7> 990 Y=Y+S:IFS=8THENS=-9\n38> 1000 XX=(NAND3)*64:YY=(N\\4)*64\n3F> 1010 TY=DY-Y\n70> 1020 IFTY<0THEN1040\n7E> 1030 LINE(DX,Y+64)-(DX+63,DY+63),0,BF:GOTO1050\n6B> 1040 LINE(DX,DY)-(DX+63,Y-1),0,BF\n52> 1050 LINE(DX,DY)-(DX+3,DY+63),0,BF\n60> 1060 COPY(XX,YY)-(XX+63,YY+63),1TO(X,Y)\n0B> 1070 DX=X:DY=Y\nA9> 1080 N=(N+1)MOD12:RETURN\n00> 1090 ' 7(cube)\n80> 1100 COLOR ,0,0:SCREEN 8:DEFINT A-Z\nD9> 1110 COPY PF$+\".1-4\" TO (0,0)\n12> 1120 COPY(22,5)-(105,88)TO(60,106)\nD0> 1130 LINE(0,0)-(127,105),0,BF\n51> 1140 DX=60:DY=106\nFF> 1150 FORI=0TO83STEP2\n4B> 1160 FORJ=0TO83\n10> 1170   C=POINT(DX+J,DY+83-I)\nC4> 1180   R=(CAND&H1C)\\4:G=C\\32:B=CAND3\n25> 1190   C1=INT(R*3/4+.5)*4+INT(G*3/4+.5)*32+INT(B*3/4+.5)\n9D> 1200   C=POINT(DX+I,DY+J)\nC4> 1210   R=(CAND&H1C)\\4:G=C\\32:B=CAND3\nCA> 1220   C2=INT(R*1/2+.5)*4+INT(G*1/2+.5)*32+INT(B*1/2+.5)\nFE> 1230   PSET(DX+1+I\\2+J,DY-1-I\\2),C1\nA1> 1240   PSET(DX+84+I\\2,DY-I\\2+J),C2\n12> 1250 NEXTJ,I\n5D> 1260 COPY(DX,DY-42)-(DX+125,DY+83)TO PF$+\".CUB\"\nFE> 1270 RETURN\n00> 1280 ' 8\nB7> 1290 COLOR 15,0,0:SCREEN 8\n29> 1300 VDP(9)=VDP(9) OR 2\n80> 1310 COPY(0,0)-(255,127) TO (0,128)\nCA> 1320 COPY PF$+\".CUB\" TO (128,84)\nD8> 1330 COPY(128,80)-(253,125) TO (170,210)\n5E> 1340 COPY(128,126)-(211,209) TO (170,0)\n35> 1350 COPY(128,84)-(253,209) TO (2,216)\n82> 1360 COPY(128,84)-(253,209) TO (44,0),,TPSET\n02> 1370 COPY(128,0)-(169,125) TO (2,42)\nC0> 1380 COPY(128,84)-(253,209) TO (2,126),,TPSET\nF6> 1390 VDP(24)=N\n9D> 1400 N=(N+1)AND 255\n7B> 1410 FOR I=0 TO 10:NEXT\n39> 1420 IFINKEY$<>\" \"THEN1390\nF5> 1430 VDP(9)=VDP(9)AND &HFD\nFE> 1440 RETURN\n00> 10000 'strig interrupt for MENU\n25> 10010 RETURN 60\n00> 20000 'error interrupt\n95> 20010 SCREEN 0:PRINT\"? Not found file ...\"\n0A> 20020 PRINT\"Hiy any key ...\":Q$=INPUT$(1)\nF7> 20030 RESUME 60",
+            "reason": "The BASIC statements have distinct line numbers increasing from 10 through 20030. Each numbered row also has its own two-digit hexadecimal prefix."
+          }
+        ]
       }
     },
     "0013": {
@@ -876,6 +911,13 @@
             "match": "270 if checksum = 16988 then print \"Successful comple\n                                  tion !\" : end",
             "replacement": "270 if checksum = 16988 then print \"Successful completion !\" : end"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100. '⟦horizontal comment band; count/identity unverified⟧ basic program to create INSTALL.COM\n110 open \"INSTALL.COM\" as #1 len = 1\n120 field #1,1 as a$\n130 checksum = 0\n140 for i = 1 to 27\n150    linesum = 0\n160    for j = 1 to 8\n170       read byte\n180       checksum = checksum + byte\n190       linesum = linesum + byte\n200       if (byte < 256) then lset a$ = chr$(byte)\n210       put #1\n220    next j\n230    read linecheck\n240    if linecheck<>linesum then print \"Error in Line\";280 + 10 * i\n241    if i <> 1 goto 250\n242      lset a$ = chr$(0)\n243      for k = 1 to 1152\n244        put #1\n245      next k\n250 next i\n260 close\n270 if checksum = 16988 then print \"Successful completion !\" : end\n280 print \"COM file is not valid !\" : end\n290 data 233, 224, 4, 0, 0, 0, 0, 0, 461\n300 data 0, 0, 13, 10, 78, 111, 32, 114, 358\n310 data 111, 111, 109, 32, 102, 111, 114, 32, 722\n320 data 109, 111, 114, 101, 13, 10, 36, 32, 526\n330 data 32, 32, 32, 32, 32, 32, 32, 32, 256\n340 data 32, 32, 32, 32, 32, 32, 32, 32, 256\n350 data 32, 32, 32, 32, 32, 32, 32, 32, 256\n360 data 32, 32, 32, 32, 32, 32, 32, 32, 256\n370 data 32, 32, 32, 32, 32, 32, 32, 32, 256\n380 data 32, 32, 32, 32, 32, 32, 32, 32, 256\n390 data 32, 32, 32, 261, 128, 252, 68, 116, 911\n400 data 5, 46, 255, 46, 134, 5, 14, 7, 512\n410 data 254, 207, 207, 180, 68, 50, 255, 205, 1426\n420 data 26, 128, 255, 255, 116, 5, 198, 6, 989\n430 data 133, 5, 1, 191, 3, 1, 38, 131, 503\n440 data 61, 32, 114, 9, 180, 9, 141, 22, 568\n450 data 138, 5, 205, 33, 195, 38, 139, 5, 758\n460 data 38, 255, 5, 177, 2, 211, 224, 5, 917\n470 data 5, 1, 139, 248, 38, 140, 13, 46, 630\n480 data 161, 44, 0, 38, 137, 69, 2, 30, 481\n490 data 51, 192, 142, 216, 51, 246, 14, 7, 919\n500 data 141, 62, 133, 1, 185, 0, 2, 252, 776\n510 data 250, 243, 165, 251, 31, 128, 62, 133, 1263\n520 data 5, 0, 116, 21, 184, 26, 53, 205, 610\n530 data 33, 137, 30, 134, 5, 140, 6, 136, 621\n540 data 5, 180, 37, 141, 22, 211, 5, 205, 806\n550 data 33, 186, 227, 5, 205, 39, 0, 0, 695",
+            "reason": "The BASIC statements have distinct line numbers increasing from 100 through 550."
+          }
         ]
       },
       "remove-bas": {
@@ -895,6 +937,13 @@
             "match": "270 if checksum = 48807 then print \"Successful Comple\n                                  tion !\" : end",
             "replacement": "270 if checksum = 48807 then print \"Successful Completion !\" : end"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 '⟦horizontal comment band; count/identity unverified⟧ basic program to create REMOVE.COM\n110 open \"REMOVE.COM\" as #1 len = 1\n120 field #1,1 as a$\n130 checksum = 0\n140 for i = 1 to 69\n150    linesum = 0\n160    for j = 1 to 8\n170       read byte\n180    checksum = checksum + byte\n190       linesum = linesum + byte\n200       if (byte < 256) then lset a$ = chr$(byte)\n210       put #1\n220    next j\n230    read linecheck\n240    if linecheck <> linesum then print \"Error in Line\";280 + 10 * i\n250 next i\n260 close\n270 if checksum = 48807 then print \"Successful Completion !\" : end\n280 print \".COM file is not valid !\" : end\n290 data 233, 202, 0, 32, 32, 32, 32, 32, 595\n300 data 32, 32, 32, 32, 32, 32, 32, 32, 256\n310 data 32, 32, 32, 32, 32, 32, 32, 32, 256\n320 data 32, 32, 32, 32, 32, 32, 32, 32, 256\n330 data 32, 32, 32, 32, 32, 32, 32, 32, 256\n340 data 32, 32, 32, 32, 32, 32, 32, 32, 256\n350 data 32, 32, 32, 32, 32, 32, 32, 13, 237\n360 data 10, 78, 111, 110, 101, 32, 105, 110, 657\n370 data 115, 116, 97, 108, 108, 101, 100, 13, 758\n380 data 10, 36, 13, 10, 68, 101, 105, 110, 453\n390 data 115, 116, 97, 108, 108, 97, 116, 105, 862\n400 data 111, 110, 32, 102, 97, 105, 108, 101, 766\n410 data 100, 13, 10, 36, 13, 10, 78, 117, 377\n420 data 109, 98, 101, 114, 32, 111, 102, 32, 699\n430 data 105, 110, 115, 116, 97, 108, 108, 97, 856\n440 data 116, 105, 111, 110, 115, 58, 32, 36, 683\n450 data 13, 10, 80, 114, 101, 115, 115, 32, 580\n460 data 69, 78, 84, 69, 82, 32, 116, 111, 641\n470 data 32, 114, 101, 109, 111, 118, 101, 44, 730\n480 data 32, 69, 83, 67, 32, 116, 111, 32, 542\n490 data 97, 98, 111, 114, 116, 13, 10, 36, 595\n500 data 13, 10, 68, 101, 105, 110, 115, 116, 638\n510 data 97, 108, 108, 97, 116, 105, 111, 110, 852\n520 data 32, 99, 111, 109, 112, 108, 101, 116, 788\n530 data 101, 100, 13, 10, 36, 0, 0, 0, 260\n540 data 0, 0, 0, 0, 0, 180, 68, 50, 298\n550 data 255, 205, 26, 128, 255, 255, 116, 9, 1249\n560 data 141, 22, 55, 1, 180, 9, 205, 33, 646\n570 data 195, 180, 9, 141, 22, 100, 1, 205, 853\n580 data 33, 38, 161, 3, 1, 163, 203, 1, 603\n590 data 232, 211, 0, 232, 30, 1, 232, 27, 965\n600 data 1, 232, 227, 0, 180, 9, 141, 22, 812\n610 data 128, 1, 205, 33, 180, 0, 205, 22, 774\n620 data 60, 13, 116, 5, 60, 27, 117, 244, 642\n630 data 195, 30, 142, 30, 199, 1, 190, 133, 920\n640 data 1, 46, 140, 6, 197, 1, 51, 192, 634\n650 data 142, 192, 51, 255, 185, 0, 2, 250, 1077\n660 data 243, 165, 251, 142, 192, 64, 38, 128, 1223\n670 data 62, 0, 0, 77, 117, 245, 38, 59, 598\n680 data 6, 1, 0, 117, 238, 46, 140, 6, 554\n690 data 201, 1, 46, 142, 30, 197, 1, 46, 664\n700 data 139, 54, 203, 1, 78, 177, 2, 211, 865\n710 data 230, 129, 198, 5, 1, 139, 28, 75, 805\n720 data 142, 195, 38, 3, 30, 3, 0, 67, 478\n730 data 142, 195, 67, 38, 59, 30, 1, 0, 532\n740 data 117, 237, 140, 200, 59, 216, 116, 44, 1129\n750 data 46, 161, 201, 1, 142, 192, 38, 3, 784\n760 data 6, 3, 0, 64, 142, 192, 38, 128, 573\n770 data 62, 0, 0, 90, 116, 209, 38, 59, 574\n780 data 30, 1, 0, 117, 233, 139, 208, 64, 792\n790 data 142, 192, 180, 73, 205, 33, 114, 21, 960\n800 data 139, 194, 235, 216, 142, 68, 2, 180, 1176\n810 data 73, 205, 33, 114, 8, 142, 4, 180, 759\n820 data 73, 205, 33, 115, 8, 31, 141, 22, 628\n830 data 74, 1, 233, 39, 255, 31, 142, 6, 781\n840 data 197, 1, 38, 255, 14, 3, 1, 141, 650\n850 data 22, 168, 1, 233, 22, 255, 212, 10, 923\n860 data 5, 48, 48, 128, 252, 48, 116, 8, 653\n870 data 80, 138, 212, 180, 2, 205, 33, 88, 938\n880 data 180, 2, 138, 208, 205, 33, 195, 252, 1213\n890 data 139, 14, 203, 1, 191, 5, 1, 30, 584\n900 data 38, 142, 29, 46, 140, 30, 199, 1, 625\n910 data 190, 130, 0, 128, 124, 254, 1, 118, 945\n920 data 17, 81, 138, 76, 254, 50, 237, 73, 926\n930 data 172, 180, 2, 138, 208, 205, 33, 226, 1164\n940 data 247, 89, 232, 7, 0, 131, 199, 4, 909\n950 data 226, 214, 31, 195, 180, 2, 178, 13, 1039\n960 data 205, 33, 180, 2, 178, 10, 205, 33, 846\n970 data 195, 0, 0, 0, 0, 0, 0, 0, 195",
+            "reason": "The BASIC statements have distinct line numbers increasing from 100 through 970."
+          }
         ]
       },
       "pcmap-bas": {
@@ -911,6 +960,13 @@
           {
             "match": "270 IF CHECKSUM = 41055! THEN PRINT \"Successful Compl\n                                  etion !\" : END",
             "replacement": "270 IF CHECKSUM = 41055! THEN PRINT \"Successful Completion !\" : END"
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 '⟦horizontal comment band; count/identity unverified⟧ basic program to create PCMAP.COM\n110 OPEN \"PCMAP.COM\" AS #1 LEN = 1\n120 FIELD #1,1 AS A$\n130 CHECKSUM = 0\n140 FOR I = 1 TO 59\n150    LINESUM = 0\n160    FOR J = 1 TO 8\n170       READ BYTE\n180    CHECKSUM = CHECKSUM + BYTE\n190       LINESUM = LINESUM + BYTE\n200       IF (BYTE < 256) THEN LSET A$ = CHR$(BYTE)\n210       PUT #1\n220    NEXT J\n230    READ LINECHECK\n240    IF LINECHECK <> LINESUM THEN PRINT \"Error in Line\";280 + 10 * I\n250 NEXT I\n260 CLOSE\n270 IF CHECKSUM = 41055! THEN PRINT \"Successful Completion !\" : END\n280 PRINT \".COM file is not valid !\" : END\n290 DATA 233, 136, 0, 32, 32, 32, 32, 32, 529\n300 DATA 32, 32, 32, 32, 32, 32, 32, 32, 256\n310 DATA 32, 32, 32, 32, 32, 32, 32, 32, 256\n320 DATA 32, 32, 32, 32, 32, 32, 32, 32, 256\n330 DATA 32, 32, 32, 32, 32, 32, 32, 32, 256\n340 DATA 32, 32, 32, 32, 32, 32, 32, 32, 256\n350 DATA 32, 32, 00, 13, 10, 36, 26, 32, 181\n360 DATA 32, 32, 32, 32, 32, 32, 32, 32, 256\n370 DATA 32, 32, 32, 32, 32, 32, 32, 83, 307\n380 DATA 101, 103, 109, 101, 110, 116, 32, 80, 752\n390 DATA 97, 114, 97, 103, 114, 97, 112, 104, 838\n400 DATA 115, 32, 32, 32, 32, 80, 114, 111, 548\n410 DATA 103, 114, 97, 109, 13, 10, 36, 67, 549\n420 DATA 79, 77, 77, 65, 78, 68, 46, 67, 557\n430 DATA 79, 77, 40, 85, 110, 107, 110, 111, 719\n440 DATA 119, 110, 41, 40, 70, 114, 101, 101, 696\n450 DATA 41, 32, 82, 32, 32, 32, 32, 32, 265\n460 DATA 36, 0, 0, 186, 3, 1, 180, 9, 415\n470 DATA 205, 33, 180, 48, 205, 33, 60, 3, 767\n480 DATA 114, 4, 254, 6, 138, 1, 51, 219, 787\n490 DATA 142, 195, 38, 128, 62, 0, 0, 77, 642\n500 DATA 116, 3, 67, 235, 243, 139, 195, 64, 1062\n510 DATA 38, 139, 14, 1, 0, 59, 193, 117, 561\n520 DATA 241, 139, 22, 2, 0, 252, 191, 213, 1060\n530 DATA 2, 38, 139, 14, 1, 0, 160, 137, 491\n540 DATA 1, 10, 192, 116, 17, 254, 200, 11, 801\n550 DATA 201, 116, 6, 139, 53, 59, 208, 116, 896\n560 DATA 25, 131, 199, 17, 235, 235, 254, 6, 1102\n570 DATA 137, 1, 139, 193, 11, 201, 117, 3, 802\n580 DATA 139, 195, 64, 137, 5, 199, 69, 2, 810\n590 DATA 0, 0, 38, 139, 54, 3, 0, 67, 301\n600 DATA 139, 195, 3, 222, 1, 117, 2, 190, 869\n610 DATA 123, 1, 11, 201, 117, 6, 185, 6, 650\n620 DATA 0, 235, 23, 144, 59, 193, 117, 97, 868\n630 DATA 38, 139, 54, 60, 0, 128, 62, 137, 618\n640 DATA 1, 1, 117, 20, 190, 103, 1, 185, 618\n650 DATA 11, 0, 131, 199, 4, 14, 7, 243, 609\n660 DATA 164, 176, 36, 170, 14, 31, 235, 65, 891\n670 DATA 128, 62, 138, 1, 0, 116, 48, 78, 571\n680 DATA 86, 31, 59, 14, 1, 0, 117, 39, 347\n690 DATA 70, 86, 31, 51, 246, 70, 78, 173, 805\n700 DATA 11, 192, 117, 250, 173, 139, 238, 77, 1197\n710 DATA 172, 10, 192, 117, 251, 78, 139, 206, 1165\n720 DATA 78, 59, 245, 116, 5, 128, 60, 92, 783\n730 DATA 117, 246, 70, 43, 206, 235, 187, 14, 1118\n740 DATA 31, 185, 9, 0, 190, 114, 1, 235, 765\n750 DATA 177, 142, 195, 59, 218, 116, 3, 233, 1143\n760 DATA 67, 255, 186, 71, 1, 180, 9, 205, 974\n770 DATA 33, 190, 213, 2, 138, 14, 137, 1, 728\n780 DATA 50, 237, 232, 25, 0, 232, 22, 0, 798\n790 DATA 139, 214, 180, 9, 205, 33, 131, 198, 1109\n800 DATA 13, 186, 100, 1, 180, 9, 205, 33, 727\n810 DATA 226, 232, 180, 76, 205, 33, 173, 232, 1357\n820 DATA 8, 0, 186, 129, 1, 180, 9, 205, 718\n830 DATA 33, 195, 80, 138, 196, 232, 1, 0, 875\n840 DATA 88, 80, 81, 177, 4, 210, 232, 89, 961\n850 DATA 232, 3, 0, 88, 36, 15, 4, 144, 522\n860 DATA 39, 20, 64, 39, 82, 138, 208, 180, 770\n870 DATA 2, 205, 33, 90, 195, 0, 0, 0, 525",
+            "reason": "The BASIC statements have distinct line numbers increasing from 100 through 870."
           }
         ]
       },
@@ -955,7 +1011,14 @@
           "a-p125-basic-example"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 CLS\n20 DEF SEG=&H40\n30 PRINT \"0040:0010\":PRINT \"0040:0020\":PRINT \"0040:0030 \"\n40 FOR K= &H1A TO &H3D\n50 M=INT(K/16):N=K-M*16\n60 HE$=HEX$(PEEK(K))\n70 IF LEN(HE$)=1 THEN HE$=\"0\"+HE$\n80 LOCATE M,N*3+11:PRINT HE$\n90 LOCATE M,N+60:PRINT CHR$(PEEK(K))\n100 NEXT K\n110 GOTO 40",
+            "reason": "The BASIC statements have distinct line numbers increasing from 10 through 110."
+          }
+        ]
       },
       "a-p126-inkey-insertion": {
         "blocks": [
@@ -1064,7 +1127,14 @@
           "b-magickey-basic-data"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 CLS:PRINT \" Checking Data ⟦dot band; count unverified⟧\"\n20 FOR M = 1000 TO 1680 STEP 10\n30 READ DTA$:SUM=0\n40 FOR N = 1 TO 48 STEP 3\n50 SUM=SUM+VAL(\"&h\"+MID$(DTA$,N,2))\n60 NEXT N\n70 IF SUM<>VAL(\"&h\"+RIGHT$(DTA$,3)) THEN 90\n80 NEXT M:GOTO 110\n90 BEEP:CLS:PRINT \" Error ⟦dot band; count unverified⟧\":PRINT M;\"DATA \";DTA$\n100 END\n110 BEEP:CLS:PRINT \" Creating ⟦dot band; count unverified⟧\":RESTORE\n120 OPEN \"MAGICKEY.COM\" AS #1 LEN=1\n130 FIELD #1,1 AS A$\n140 LSET A$=CHR$(233):PUT #1\n150 LSET A$=CHR$(161):PUT #1\n160 LSET A$=CHR$(5):PUT #1\n170 FOR L = 3 TO 831:LSET A$=CHR$(0):PUT #1:NEXT L\n180 FOR M = 1000 TO 1680 STEP 10\n190 READ DTA$\n200 FOR N = 1 TO 48 STEP 3\n210 LSET A$=CHR$(VAL(\"&h\"+MID$(DTA$,N,3))):PUT #1\n220 NEXT N,M:CLOSE\n230 BEEP:CLS:PRINT \" Cleated  MAGICKEY.COM\":END\n1000 DATA 20 50 72 65 73 73 20 4D 65 6D 6F 72 79 20 4B 65 596\n1010 DATA 79 20 2E 2E 2E 2E 20 20 57 6F 72 64 20 3A 20 50 3F7\n1020 DATA 53 51 52 57 56 1E 06 9C 2E FF 1E 03 01 B8 00 00 46A\n1030 DATA 8E D8 B8 00 B0 8E C0 A0 17 04 24 09 3C 09 75 0C 5CA\n1040 DATA 2E C6 06 11 01 01 A1 1C 04 A3 1A 04 2E 80 3E 11 38C\n1050 DATA 01 00 75 06 E8 28 00 EB 1D 90 2E 80 3E 11 01 01 423\n1060 DATA 75 09 E8 8B 01 E8 65 00 EB 0C 90 2E 80 3E 11 01 5C4\n1070 DATA 02 75 03 E8 DD 00 07 1F 5E 5F 5A 59 5B 58 CF E8 63F\n1080 DATA 4A 01 83 FA 00 74 45 BF 12 01 B9 30 00 2E 39 15 4B8\n1090 DATA 74 0F 83 C7 10 E2 F6 2E A1 07 01 A3 1A 04 EB 2C 664\n1100 DATA 90 BB 04 00 47 47 B9 0F 00 2E 8A 05 B4 00 3D 00 453\n1110 DATA 00 74 0C 89 87 1A 04 47 43 43 E2 ED 83 EB 02 C7 681\n1120 DATA 06 1A 04 1E 00 83 C3 1A 89 1E 1C 04 C3 E8 FC 00 510\n1130 DATA 83 FA 00 74 7D 80 FE 1C 75 2F 2E 8B 3E 0D 01 BB 66C\n1140 DATA 12 04 B9 2E 00 2E 8A 37 26 88 35 43 47 E2 F6 2E 55F\n1150 DATA C6 06 10 01 00 2E C6 06 11 01 00 80 FA 0D 74 06 3EA\n1160 DATA 2E C6 06 11 01 03 EB 4A 90 BB 12 01 B9 30 00 2E 4B9\n1170 DATA 39 17 74 19 83 C3 10 E2 F6 BB 12 01 B9 30 00 2E, 5F0\n1180 DATA 83 3F 00 74 08 83 C3 10 E2 F5 83 EB 10 2E 89 17 6B7\n1190 DATA 83 C3 02 2E 89 1E 09 01 B9 0E 00 2E 80 3F 00 74. 44F\n1200 DATA 03 43 E2 F7 2E 89 1E 0B 01 2E C6 06 11 01 02 E8 4F6\n1210 DATA 9E 00 C3 E8 76 00 83 FA 00 74 6D 2E 8B 36 0B 01 618\n1220 DATA 80 FA 0D 74 5D 81 FA 7F 0E 75 15 2E 8B 36 09 01 5E3\n1230 DATA 83 EE 02 B9 10 00 2E C6 04 00 46 E2 F9 EB 43 90 713\n1240 DATA 81 FA 0A 1C 75 02 B2 0D 80 FE 4B 74 05 80 FA 08 69B\n1250 DATA 75 14 2E 3B 36 09 01 74 01 4E 2E C6 04 00 2E 89 3A4\n1260 DATA 36 0B 01 EB 23 90 80 FA 00 74 1D 2E A1 09 01 05 4C9\n1270 DATA 0F 00 3B F0 74 12 2E 88 14 46 2E 89 36 0B 01 EB 4B3\n1280 DATA 07 90 2E C6 06 11 01 01 E8 25 00 C3 8B 1E 1A 04 43B\n1290 DATA 2E 89 1E 07 01 3B 1E 1C 04 75 06 BA 00 00 EB 0F 385\n1300 DATA 90 81 C3 00 04 8B 17 8B 0E 1C 04 89 0E 1A 04 C3 4AB\n1310 DATA 2E 80 3E 10 01 00 75 1B 2E 8B 3E 0D 01 BB 12 04 363\n1320 DATA B9 2E 00 26 8A 15 2E 88 17 43 47 E2 F6 2E C6 06 6D5\n1330 DATA 10 01 01 2E 80 3E 11 01 01 75 1D BB 40 04 2E 8B 35B\n1340 DATA 3E 0D 01 B9 17 00 2E 8A 17 26 88 15 47 26 C6 05 3E6\n1350 DATA 70 47 43 E2 F1 EB 2C 90 BB 57 04 2E 8B 3E 0D 01 68F\n1360 DATA B9 08 00 2E 8A 17 26 88 15 83 C7 02 43 E2 F4 2E 5E6\n1370 DATA 8B 1E 09 01 B9 0E 00 2E 8A 17 26 88 15 83 C7 02 458\n1380 DATA 43 E2 F4 C3 B8 03 00 CD 10 BA 3C 08 B4 09 CD 21 71D\n1390 DATA B8 00 B0 8E C0 2E 8A 26 3C 08 26 38 26 00 00 74 4D0\n1400 DATA 07 2E C7 06 0D 01 00 80 B8 00 00 8E C0 26 A1 00 45D\n1410 DATA 02 3D 00 00 74 09 2E C6 06 0F 01 01 EB 08 90 26 370\n1420 DATA 8C 0E 00 02 8C C8 2E C7 06 65 00 4B 45 2E C6 06 4DA\n1430 DATA 67 00 59 8E C0 B9 80 00 BB 82 00 2E 8B 17 80 FE 6D2\n1440 DATA 0D 74 2C 80 FA 2F 75 24 80 FE 77 74 30 80 FE 57 75D\n1450 DATA 74 2B 80 FE 43 74 05 80 FE 63 75 10 BB 12 01 81 68E\n1460 DATA FB 12 04 74 1B 26 C6 07 00 43 EB F3 43 E2 CC 2E 6D3\n1470 DATA 80 3E 5D 00 20 74 09 E8 3B 00 EB 04 90 E8 A3 00 5E5\n1480 DATA BA 5C 00 B4 10 CD 21 2E 80 3E 0F 01 01 75 02 CD 509\n1490 DATA 20 FA B8 00 00 8E D8 A1 24 00 2E A3 03 01 A1 26 599\n1500 DATA 00 2E A3 05 01 C7 06 24 00 5F 04 8C 0E 26 00 FB 3E6\n1510 DATA BA A4 06 CD 27 BA 5C 00 B4 0F CD 21 FE C0 74 44 795\n1520 DATA B0 00 2E A2 7C 00 2E C7 06 6A 00 10 00 BB 12 01 43F\n1530 DATA 81 FB 12 04 74 4C BA 5C 00 B4 14 CD 21 3C 00 74 5CE\n1540 DATA 04 3C 03 75 12 B9 10 00 BE 80 00 2E 8A 04 26 88 43B\n1550 DATA 07 43 46 E2 F6 EB D9 81 FB 12 04 74 25 26 C6 07 74A\n1560 DATA 00 43 EB F3 B9 08 00 BF 01 00 2E 8A 95 5C 00 80 5CB\n1570 DATA FA 20 74 07 B4 02 CD 21 47 E2 EF BA 54 08 B4 09 724\n1580 DATA CD 21 C3 2E 80 3E 0F 01 00 74 50 BA 5C 00 B4 16 551\n1590 DATA CD 21 FE C0 74 3E B0 00 2E A2 7C 00 2E C7 06 6A 6BF\n1600 DATA 00 10 00 BB 12 01 81 FB 12 04 74 2F 26 83 3F 00 3FB\n1610 DATA 74 1D B9 10 00 BF 80 00 26 8A 17 2E 88 15 47 43 4B5\n1620 DATA E2 F6 BA 5C 00 B4 15 CD 21 3C 00 75 07 EB D7 83 7A2\n1630 DATA C3 10 EB D2 BA 76 08 B4 09 CD 21 C3 4D 61 67 69 7B4\n1640 DATA 63 20 4B 65 79 20 20 69 6E 73 74 61 6C 6C 65 64 5AC\n1650 DATA 0A 0A 0D 24 2E 4B 45 59 20 6E 6F 74 20 46 6F 75 417\n1660 DATA 6E 64 20 6F 72 20 4C 6F 61 64 69 6E 67 20 45 72 588\n1670 DATA 72 72 6F 72 2E 0A 24 00 00 00 00 00 00 00 00 00 221\n1680 DATA 72 72 6F 72 2E 0A 24 00 00 00 00 00 00 00 00 00 221",
+            "reason": "The BASIC statements have distinct line numbers increasing from 10 through 1680."
+          }
+        ]
       }
     },
     "0016": {
@@ -1284,14 +1354,28 @@
           "listing3-basic"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 PRINT CHR$ (4)\"BLOAD MEOT.PRO\"\n20 CALL 2108: POKE 103,01: POKE 104,64",
+            "reason": "The BASIC statements have distinct line numbers increasing from 10 through 20."
+          }
+        ]
       },
       "listing4-basic": {
         "blocks": [
           "listing4-basic"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 HOME : PRINT CHR$ (4)\"BLOAD HAN1.PRO\"\n20 CALL 3327\n30 POKE 103,01: POKE 104,64: POKE 16384,0",
+            "reason": "The BASIC statements have distinct line numbers increasing from 10 through 30."
+          }
+        ]
       },
       "p91-save-meot": {
         "blocks": [
@@ -1392,6 +1476,13 @@
           {
             "match": "3.0 for Han\nGeul.",
             "replacement": "3.0 for Han Geul."
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 '\n20 ' Turbo Pascal 3.0 for Han Geul\n30 '\n40 '   1987 / 9 / 14\n50 '\n60 '     By Jung Nae Kwon\n70 '\n80 OPEN \"TURBO.COM\" AS#1 LEN=1\n90 FIELD#1,1 AS D$\n100 AD=&H2591-&H100+1\n110 GET#1,AD:A$=D$:GET#1\n120 IF A$<>CHR$(&HE6) OR D$<>CHR$(&H7F) THEN CLOSE:PRINT\"Sorry\":PRINT\"this Turbo Pascal cannot be amended.\":END\n130 LSET D$=CHR$(0)\n140 PUT#1,AD:PUT#1\n150 CLOSE\n160 PRINT \"Now, you have Turbo Pascal 3.0 for Han Geul.\"",
+            "reason": "The BASIC statements have distinct line numbers increasing from 10 through 160."
           }
         ]
       }

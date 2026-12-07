@@ -7427,3 +7427,10 @@ January 1988 article 0003, figure 2 and listings 2–4. Keep all
 by eight throughout each dump, including across the checksum panels.
 The restored addresses use both uppercase and lowercase hex digits.
 All 206 regenerated January exports matched the previous reader.
+
+January 1988, thirteen BASIC listings in articles 0002, 0003, 0007,
+0009, 0012, 0013, 0014, 0017 and 0018. Keep 500 boundaries.
+Every statement has an increasing line number. BGV2 also supplies
+a hexadecimal prefix for each of its 155 rows. In article 0002 listing
+3, a blank separates BLOAD from the numbered screen setup. All 206
+regenerated January exports matched the previous reader byte for byte.
