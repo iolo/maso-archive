@@ -8707,3 +8707,10 @@ The initialization and value handlers separate each operation from
 its explanatory line comment. The printed slash rules retain their
 existing unverified character-count notes. All 197 regenerated March
 reader entries matched the preceding verified build.
+
+March 1995 article 0034, seven C++ turtle graphics and interpreter
+excerpts. Recorded 99 Keep boundaries. The short input loop repeats
+the structure in the longer class example. Page 358 confirms the
+existing Join inside DataStack.Pop() and shows the multiplication
+starting a more deeply indented row after the array subscript. Kept
+that break. All 197 rebuilt March reader entries matched.

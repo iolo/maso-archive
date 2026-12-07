@@ -914,6 +914,13 @@
             "match": "setlinestyle\n    (0, 0xffff, 3);",
             "replacement": "setlinestyle(0, 0xffff, 3);"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "...\n#include \"hanlib.h\"\n#include \"hanin.h\"\n\n#define HANLA\n#include \"HFORTH.HPP\"\n\nclass HanInit [ // 생성자에 인자가 없으면 초기화가 되지 않는다.\npublic:\n  HanInit(int i) [\n     ...\n  ]\n  -HanInit() [ closehan(); ]\n] Hanla(1);  // FORTH의 생성자가 호출되기 전에 한글 입출력을 초기화\n\nclass TurtleGraphics : FORTH [\nprivate:\n  ...\n  static void thick()  [ linestyle = 3; setlinestyle(0, 0xffff, 3); ]\n  ...\n  public:\nTurtleGraphics(char *HelpFile, char *InitFile) :\n  FORTH(HelpFile) [\n  ...\n  Dictionary.Add(\"굵게\", thick);\n  ...\n]\nvoid run() [\n  char commandline[256];\n  do [\n    ...\n    evaluate(getln(commandline));\n  ] while (!QUIT);       // 명령행을 되풀이해 통역\n  prints(\"끝냅니다...\\n\");\n  ]\n];\n\nTurtleGraphics turtle(\"HTURTLE.HLP\", \"HTURTLE.INI\");\n\nmain() [\n  ...\n  turtle.run();\n  return 0;\n]",
+            "reason": "The constructor initializer, dictionary registration, input loop and main routine have separate rows. The shorter input excerpt repeats the loop boundaries."
+          }
         ]
       },
       "a-more-code": {
@@ -925,6 +932,13 @@
           {
             "match": "mini language ?\n          (M)\"",
             "replacement": "mini language ? (M)\""
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "→ #include \"HFORTH.HPP\"\n→ FORTH mini(\"HFORTH.HLP\", \"MINI.INI\");\n\n  main(int argc, char* argv[])\n      // access command-line arguments\n  [\n    ...\n    while (source.getline(buffer, buffer_size)) [\n    cout <buffer <\"\\n\";\n    if (++line_count == 22) [\n      line_count = 0;\n      gotoxy(1, 24);\n→     cout <\"\\n\\nContinue? (Y/N) Or start mini language ? (M)\";\n      char ch;\n      do ch = upper(getch());\n→     while ((ch != 'Y') && (ch != 'N') && (ch != 'M'));\n      switch (ch) [\n      case 'N': source.close();\n      return 0;\n→     case 'M': clrscr();\n→       mini.run();\n      case 'Y': gotoxy(1, 24);\n      ]\n    ]\n  ]\n  ...\n]",
+            "reason": "The marked additions introduce the mini interpreter and its menu choice. Case labels, the input loop condition and calls occupy distinct rows, including the separately marked mini.run call."
           }
         ]
       },
@@ -947,7 +961,14 @@
           "a-hanla-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#ifdef HANLA\n  #define prints(str) hprintf(\"%s\", str)\n  #define getln(str) hgets(str)\n#else\n  #define prints(str) printf(\"%s\", str)\n  #define getln(str) gets(str)\n#endif",
+            "reason": "Each conditional directive and macro definition needs a separate preprocessor row."
+          }
+        ]
       },
       "a-dictionary-code": {
         "blocks": [
@@ -968,7 +989,14 @@
           "a-input-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "char commandline[256];\ndo [\n  ...\n  evaluate(getln(commandline));\n] while (!QUIT);",
+            "reason": "The declaration, loop heading, omission marker, evaluate call and terminating test repeat the rows in the longer turtle skeleton."
+          }
+        ]
       },
       "a-init-code": {
         "blocks": [
@@ -1010,7 +1038,14 @@
           "b-constructor-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "FORTH( char *HelpFile_NAME) [\n    ...\n    ...\n]\nFORTH( char *HelpFile_NAME, char *InitFile_NAME) [\n    FORTH( HelpFile_NAME);\n  strcpy( InitFileName, InitFile_NAME);\n]",
+            "reason": "The two overloads have separate bodies. The second calls the first and then copies the initialization filename in a separate statement."
+          }
+        ]
       },
       "b-triangle-definition": {
         "blocks": [
@@ -1042,6 +1077,13 @@
           {
             "match": "DataStack.\n    Pop()]",
             "replacement": "DataStack.Pop()]"
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "static void drawto() [ int y = (int) DataStack.Pop();\n    int x = (int) DataStack.Pop();\n    if (PenDown)\n      lineto( x_offset + x/scale, y_offset - y/scale);\n    else moveto( x_offset+x/scale, y_offset-y/scale); ]\nstatic void SinStar() [ DataStack.Push( (sin16384[ DataStack.Pop()]\n        *DataStack.Pop()) /16384); ]\n...\nDictionary.Add( \"로.그어\", drawto);\nDictionary.Add( \"sin*\", SinStar);",
+            "reason": "The drawing branches precede SinStar. On page 358 the multiplication starts a more deeply indented row after the complete array subscript. The omission marker and two dictionary registrations each occupy a separate row."
           }
         ]
       },
@@ -1190,7 +1232,14 @@
           "b-right-cpp-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "static void right() [ showturtle();\n    *heading += DataStack.Pop();\n    if (*heading>0) *heading %= 360;\n    else *heading = *heading-*heading/360*360+360;\n    showturtle(); ]",
+            "reason": "The routine displays the turtle before and after its heading update. The positive and alternative heading calculations occupy separate rows."
+          }
+        ]
       },
       "b-right-add-code": {
         "blocks": [
