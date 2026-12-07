@@ -214,7 +214,14 @@
           "opening-pet-listing-a"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "92 PRINT\"⟦GP42-092a⟧        OR N FOR NO\"\n99 GET A$ : IF A$=\"\" THEN 98\n100 IF A$=\"Y\" THEN 110",
+            "reason": "Both restorations place the GET statement between PRINT at 92 and IF at 100. They differ on its line number."
+          }
+        ]
       },
       "spc": {
         "blocks": [

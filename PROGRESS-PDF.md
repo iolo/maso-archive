@@ -5721,3 +5721,12 @@ occurs on adjacent rows in the scan export, and the PDF recipe checks
 the individual surrounding passages. The repeated export changed only
 this program. Its PDF source still ends during 3190; the scan listing
 continues through 4150. The display-string break at 1050 is Uncertain.
+
+March 1984 article 0003, 추리력테스트. Compared the ordered line labels
+of the four platform listings between the PDF and scan exports. All
+150 Apple, 151 FC and 30 SPC rows agree in their labels. Of the 135
+PET rows, only row 31 differs. The GET statement between 92 and 100
+is labeled 99 in the PDF and 98 in the scan. Keep both boundaries in
+each witness. The recipes check the exact passage and preserve each
+reading. Regenerating both witnesses reproduced all 53 March article
+projections. This comparison covers statement starts only.
