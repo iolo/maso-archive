@@ -9812,3 +9812,9 @@ volumes. Every row of each selected export begins with a strictly
 increasing statement number. February and November had no additional
 listings meeting this criterion. Rebuilt all eleven reader exports and
 verified byte equality against their respective pre-review builds.
+
+February–December 1985 addressed hex records. Recorded Keep for 13,639
+boundaries in 92 restored entries. Each successive printed address equals
+the previous address plus its byte count, excluding any trailing checksum.
+Each entry records its first and last row addresses and the final row
+width. All eleven reader exports matched their preceding builds.

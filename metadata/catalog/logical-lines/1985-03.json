@@ -466,7 +466,8 @@
           "p20-dump-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 6 addressed row boundaries. Row starts run from 0000 to 0030. Each next address equals the preceding address plus its byte-field count. The final row contains 8 byte fields."
       },
       "p20-spc-code": {
         "blocks": [
@@ -665,7 +666,8 @@
           "q9-list2"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 7 addressed row boundaries. Row starts run from 13B0 to 13E8. Each next address equals the preceding address plus its byte-field count. The final row contains 8 byte fields."
       },
       "q9-list3": {
         "blocks": [
@@ -3087,7 +3089,8 @@
           "dump-a"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 7 addressed row boundaries. Row starts run from 12A6 to 12DE. Each next address equals the preceding address plus its byte-field count. The final row contains 8 byte fields."
       },
       "patch-a": {
         "blocks": [
@@ -3101,14 +3104,16 @@
           "dump-b"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 2 addressed row boundaries. Row starts run from 1336 to 1346. Each next address equals the preceding address plus its byte-field count. The final row contains 8 byte fields."
       },
       "patch-b": {
         "blocks": [
           "patch-b"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 2 addressed row boundaries. Row starts run from 1336 to 1346. Each next address equals the preceding address plus its byte-field count. The final row contains 8 byte fields."
       },
       "symbol-dump": {
         "blocks": [
@@ -5754,7 +5759,8 @@
           "hex-f"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 192 addressed row boundaries. Row starts run from 554A to 5B4A. Each next address equals the preceding address plus its byte-field count. The final row contains 8 byte fields."
       },
       "save-prose-2": {
         "block": "save-prose",
@@ -6656,7 +6662,8 @@
           "machine-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 7 addressed row boundaries. Row starts run from 13AE to 13E6. Each next address equals the preceding address plus its byte-field count. The final row contains 8 byte fields."
       },
       "poke-command": {
         "blocks": [

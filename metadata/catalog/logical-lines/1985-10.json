@@ -171,7 +171,8 @@
           "boot-new-dump"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 15 addressed row boundaries. Row starts run from C000 to C0F0. Each next address equals the preceding address plus its byte-field count. The final row contains 16 byte fields."
       },
       "boot-write-basic": {
         "blocks": [
@@ -446,7 +447,8 @@
           "hex243-right"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 295 addressed row boundaries. Row starts run from 8C00 to 9538. Each next address equals the preceding address plus its byte-field count. The final row contains 8 byte fields."
       },
       "assembly-source": {
         "blocks": [
@@ -951,7 +953,8 @@
           "dump"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 91 addressed row boundaries. Row starts run from 2000 to 22D8. Each next address equals the preceding address plus its byte-field count. The final row contains 1 byte fields."
       }
     },
     "0008": {
@@ -1341,7 +1344,8 @@
           "example1"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 19 addressed row boundaries. Row starts run from 9400 to 9498. Each next address equals the preceding address plus its byte-field count. The final row contains 8 byte fields."
       },
       "example2": {
         "blocks": [
@@ -1764,7 +1768,8 @@
           "dump"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 2 addressed row boundaries. Row starts run from 13B0 to 13C0. Each next address equals the preceding address plus its byte-field count. The final row contains 8 byte fields."
       },
       "basic": {
         "blocks": [
@@ -3254,7 +3259,8 @@
           "hex-dump"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 25 addressed row boundaries. Row starts run from E000 to E0C8. Each next address equals the preceding address plus its byte-field count. The final row contains 6 byte fields."
       },
       "assembly-source": {
         "blocks": [
@@ -3447,7 +3453,8 @@
           "hex-dump"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 184 addressed row boundaries. Row starts run from 5542 to 5B02. Each next address equals the preceding address plus its byte-field count. The final row contains 8 byte fields."
       },
       "basic-opening": {
         "blocks": [
@@ -4019,14 +4026,16 @@
           "apple-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 30 addressed row boundaries. Row starts run from 9000 to 90F0. Each next address equals the preceding address plus its byte-field count. The final row contains 4 byte fields."
       },
       "spc-code": {
         "blocks": [
           "spc-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 17 addressed row boundaries. Row starts run from 45B1 to 4639. Each next address equals the preceding address plus its byte-field count. The final row contains 8 byte fields."
       },
       "msx-code": {
         "blocks": [
@@ -4163,7 +4172,8 @@
           "dump1"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 32 addressed row boundaries. Row starts run from 1E19 to 1F18. Each next address equals the preceding address plus its byte-field count. The final row contains 6 byte fields."
       },
       "dump2": {
         "blocks": [

@@ -996,7 +996,8 @@
           "listing4"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 1 addressed row boundaries. Row starts run from E000 to E008. Each next address equals the preceding address plus its byte-field count. The final row contains 8 byte fields."
       },
       "spc-entry-code": {
         "blocks": [
@@ -2881,7 +2882,8 @@
         ],
         "format": "txt",
         "joins": [],
-        "block_rows": true
+        "block_rows": true,
+        "boundary_review": "Keep all 7 addressed row boundaries. Row starts run from 1396 to 13CE. Each next address equals the preceding address plus its byte-field count. The final row contains 8 byte fields."
       },
       "patch-assembly": {
         "blocks": [
@@ -4213,7 +4215,8 @@
           "list2-202-right"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 49 addressed row boundaries. Row starts run from 554A to 56D2. Each next address equals the preceding address plus its byte-field count. The final row contains 8 byte fields."
       },
       "list1": {
         "blocks": [

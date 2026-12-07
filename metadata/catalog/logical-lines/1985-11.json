@@ -2584,7 +2584,8 @@
           "p251-machine-right"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 127 addressed row boundaries. Row starts run from D600 to D9F8. Each next address equals the preceding address plus its byte-field count. The final row contains 8 byte fields."
       }
     },
     "0015": {
@@ -2854,7 +2855,8 @@
           "spc-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 17 addressed row boundaries. Row starts run from 45B1 to 4639. Each next address equals the preceding address plus its byte-field count. The final row contains 8 byte fields."
       },
       "msx-code": {
         "blocks": [
