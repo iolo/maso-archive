@@ -2160,7 +2160,8 @@
           "query-variable-second"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. Bindings, interpreter responses and continuation prompts occupy distinct rows."
       },
       "anonymous-query": {
         "blocks": [
@@ -2181,7 +2182,8 @@
           "cycle-query"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. The query and its no response occupy distinct rows."
       },
       "rule-head-body": {
         "blocks": [
@@ -2209,14 +2211,16 @@
           "female-facts"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. Each fact ends in a period and a blank precedes the final query."
       },
       "female-result": {
         "blocks": [
           "female-result"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. Bindings, interpreter responses and continuation prompts occupy distinct rows."
       },
       "ans-facts": {
         "blocks": [
@@ -2244,7 +2248,8 @@
           "ans-result"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. Bindings, interpreter responses and continuation prompts occupy distinct rows."
       },
       "ans-more": {
         "blocks": [
@@ -2258,7 +2263,8 @@
           "backtrack-facts"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. Each fact ends in a period and a blank precedes the final query."
       },
       "example1-rule": {
         "blocks": [
@@ -2302,14 +2308,16 @@
             "match": "?-own(namsu, book(micro_software, jungbosidae,\n_)).",
             "replacement": "?-own(namsu, book(micro_software, jungbosidae, _))."
           }
-        ]
+        ],
+        "boundary_review": "Keep the restored row boundaries. Each row begins with a query prompt."
       },
       "list-examples": {
         "blocks": [
           "list-examples"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. Each row is a complete bracketed list."
       },
       "member-rules": {
         "blocks": [
@@ -2337,7 +2345,8 @@
           "member-result"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. Bindings, interpreter responses and continuation prompts occupy distinct rows."
       },
       "go-rules": {
         "blocks": [
@@ -2412,14 +2421,16 @@
           "cut-result"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. Bindings, interpreter responses and continuation prompts occupy distinct rows."
       },
       "cut-example": {
         "blocks": [
           "cut-example"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. The query follows separate period-terminated clauses."
       },
       "not-rules": {
         "blocks": [
@@ -2483,28 +2494,32 @@
           "sentence-tests"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. Bindings, interpreter responses and continuation prompts occupy distinct rows."
       },
       "output-session": {
         "blocks": [
           "output-session"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. Each write query precedes its result. The nl goal separates infix output from the display of the compound term."
       },
       "input-session": {
         "blocks": [
           "input-session"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. The input, binding and continuation prompt have separate rows."
       },
       "put-session": {
         "blocks": [
           "put-session"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. The nl goal separates the hi and there output rows."
       },
       "get-session": {
         "blocks": [
@@ -2518,21 +2533,24 @@
           "file-output-example"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. Each goal has its own inline comment. Commas connect goals across intentional row breaks."
       },
       "file-input-example": {
         "blocks": [
           "file-input-example"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. Each goal has its own inline comment. Commas connect goals across intentional row breaks."
       },
       "consult-examples": {
         "blocks": [
           "consult-examples"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. Each consult call ends with its own period."
       },
       "listing-move-session": {
         "blocks": [
@@ -2560,7 +2578,8 @@
           "functor-session"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. Bindings, interpreter responses and continuation prompts occupy distinct rows."
       },
       "arg-session": {
         "blocks": [
@@ -2602,7 +2621,8 @@
           "repeat-example"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. The query follows separate period-terminated clauses."
       },
       "trace-session": {
         "blocks": [
@@ -2651,7 +2671,8 @@
           "syllogism-session"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. The query follows separate period-terminated clauses."
       },
       "money-session": {
         "blocks": [
@@ -2709,7 +2730,8 @@
         "block_kind": "prose",
         "format": "txt",
         "block_rows": true,
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. Each production has its own left-hand side and arrow."
       }
     },
     "0016": {
