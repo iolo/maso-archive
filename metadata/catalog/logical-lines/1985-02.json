@@ -6968,6 +6968,18 @@
             "match": "R \"ER\" IN LINE \"LN\".\": PRINT : PRINT\n    \"PROGRAM IS ENDED.\": END",
             "replacement": "R \"ER\" IN LINE \"LN\".\": PRINT : PRINT \"PROGRAM IS ENDED.\": END"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "1660 POKE P,0: HOME :S$ = \"HELLO, \" + N$ + \". WELCOME TO\": GOSUB 170: PRINT TAB( S)S$: PRINT : PRINT : PRINT : HTAB 13: INVERSE : PRINT \" MATH MARATHON \": NORMAL : PRINT : PRINT : PRINT : PRINT \"WE HAVE      1. ADDITION\n    \"",
+            "reason": "The break falls inside a quoted display field. The continuation indent does not establish the original padding."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "1730 IF A = 2 THEN S$ = \" SUBTRACTION\n    \"",
+            "reason": "The break falls inside a quoted display field. The continuation indent does not establish the original padding."
+          }
         ]
       },
       "listing2": {

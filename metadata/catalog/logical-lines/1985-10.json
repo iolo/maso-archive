@@ -1257,6 +1257,24 @@
             "match": "10120 DATA 0,0,52,74,127,2,4,0,0,0,96,16,127,9,6,0,14,10,10,122,46,42,127,126,0,0,0,15,21,53,127,63,126,118,118,118,118,126,126,126,63,63,57,57,63,63,63,63,48,8,28,34,34,34,28,0: REM\n    242-",
             "replacement": "10120 DATA 0,0,52,74,127,2,4,0,0,0,96,16,127,9,6,0,14,10,10,122,46,42,127,126,0,0,0,15,21,53,127,63,126,118,118,118,118,126,126,126,63,63,57,57,63,63,63,63,48,8,28,34,34,34,28,0: REM 242-"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "210 FOR T = 31 TO 2 STEP - 1: HTAB T: VTAB 22: PRINT Q$;\" \";: HTAB T: VTAB 23: PRINT W$;\"\n    \";: IF PEEK ( - 16384) > 128 THEN 1000",
+            "replacement": "210 FOR T = 31 TO 2 STEP - 1: HTAB T: VTAB 22: PRINT Q$;\" \";: HTAB T: VTAB 23: PRINT W$;\" \";: IF PEEK ( - 16384) > 128 THEN 1000",
+            "reason": "Line 150 clears one cell before each moving string. Line 210 reverses direction and prints one space after Q$. Use the same one-cell erasure after W$."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "240 FOR T = 5 TO 10: HTAB 14: VTAB T: PRINT \"\n    \": HTAB 14: VTAB T + 1: PRINT \"POO YAN\": FOR S = 1 TO 70: NEXT S,T",
+            "reason": "The break falls inside a quoted display field. The continuation indent does not establish the original padding."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "5120 FOR T = 21 TO 23: HTAB 33: VTAB T: PRINT \"\n    \";: NEXT",
+            "reason": "The break falls inside a quoted display field. The continuation indent does not establish the original padding."
+          }
         ]
       },
       "dump2": {

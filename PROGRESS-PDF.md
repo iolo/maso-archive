@@ -5553,3 +5553,10 @@ In the submarine program, the archived G400 graphic record on PDF page
 41 explicitly leaves the neighboring quotation marks unresolved. The
 standalone quote after line 400 retains an Uncertain boundary. Both
 decisions reproduced the previous reader text in a fresh volume export.
+
+October 1985 article 0008, POO YAN. Line 150 moves two strings to
+the right with one space before each. Line 210 moves them left and
+prints one space after Q$. Restore the corresponding one-space field
+after W$. Lines 240 and 5120 retain unresolved padding. February 1985
+article 0036 also retains two uncertain string breaks in Math Marathon.
+Only POO YAN line 210 changed in the two volume exports.
