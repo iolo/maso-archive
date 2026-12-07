@@ -275,7 +275,8 @@
             "match": "30 A=PEEK(S)+PEEK(S)\n     PEEK(S)+PEEK(S)",
             "reason": "The indented row repeats two PEEK terms. No connector is visible. Preserve both rows for review."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 3 breaks before numbered BASIC statements. The unnumbered rows retain their separately recorded Uncertain decisions."
       },
       {
         "regions": [
@@ -787,7 +788,8 @@
         "regions": [
           "algorithm"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundary_review": "Keep all 52 internal breaks. The collector uses separate rows for procedure headings, statements and comments. In PACK-SELECTED-STRING the two assignment continuations align at the same deeper indent, with space available to the right of both opening rows in the printed panel."
       },
       {
         "regions": [
@@ -880,10 +882,11 @@
         "boundaries": [
           {
             "decision": "Uncertain",
-            "match": "PRINT \"\n                    [DARK METEOR]",
+            "match": "1100 LOCATE0,7:         PRINT \"\n                    [DARK METEOR]       I\n                    [ENEMY SHIP]     J + K\n                    [OPEN METEOR]      M\n                    [HIT METEOR]     FIRE' '\"",
             "reason": "The next four display rows depict sprite keys inside line 1100. The exact character bytes and spacing are unresolved. Preserve the four rows as a unit."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 179 breaks before numbered BASIC statements. The unnumbered rows retain their separately recorded Uncertain decisions."
       }
     ],
     "0042": [],

@@ -8109,3 +8109,13 @@ addresses. Article 0025 retains the prior Join inside the PL/I SCAN
 loop header. Article 0048 separates the four BASIC statements from the
 monitor entry at 300. Rebuilt the April exports and passed all 7,756
 reader comparisons.
+
+April 1984 retained-break pass. All 93 paper exports now have a
+disposition for every internal break: 4,182 Keep and five Uncertain.
+The speaker example retains the break before the repeated PEEK terms.
+AIR SHIP retains four unresolved display breaks inside line 1100 and
+resumes numbered statements at 1120. In article 0036 the archived
+algorithm panel shows matching hanging indents for two assignments
+inside PACK-SELECTED-STRING. Both opening rows end short of the right
+edge. Keep those continuations in the formatted pseudocode. Rebuilt
+the April exports and verified all 7,756 paper exports against the reader.
