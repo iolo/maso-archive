@@ -7025,8 +7025,14 @@
             "decision": "Join",
             "match": "LOT X + 6,Y - 12 TO X + 6,Y - 10\n\n3150 GOTO 1330",
             "replacement": "LOT X + 6,Y - 12 TO X + 6,Y - 10\n3150 GOTO 1330"
+          },
+          {
+            "decision": "Uncertain",
+            "match": "1050 PRINT \"        HYUN ,M, H\n           \"",
+            "reason": "The closing quote is on an indented row. The printed display width is unresolved in both paper versions."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 219 breaks before numbered BASIC statements. The break inside the display literal at 1050 remains Uncertain."
       }
     },
     "0036": {

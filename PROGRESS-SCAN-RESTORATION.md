@@ -8163,3 +8163,10 @@ have 161 Keep boundaries leading into numbered source rows, including
 the otherwise empty 2640. The break after statement 3250 remains
 Uncertain because the following annotation has no comment delimiter.
 Rebuilt both March sources and matched all 53 reader entries.
+
+March 1984, article 0035, Hangul word processor. Reviewed both paper
+versions. Keep the breaks before the numbered BASIC statements. The
+closing quote at 1050 has unresolved display padding in both versions.
+Removed the extra blank separator before 3380 and 3410 in the JPEG
+export. Compared all 53 rebuilt March article entries and verified
+those two separators were the only reader text changes.

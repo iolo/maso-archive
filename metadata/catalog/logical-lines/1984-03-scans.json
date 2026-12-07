@@ -6575,8 +6575,21 @@
             "decision": "Uncertain",
             "match": "1050 PRINT \"        HYUN ,M, H\n           \"",
             "reason": "The display literal closes on an indented row. Its width is unresolved."
+          },
+          {
+            "decision": "Join",
+            "match": "3370 Y = Y - 15:X = 264 - RI * 12\n\n3380 RETURN",
+            "replacement": "3370 Y = Y - 15:X = 264 - RI * 12\n3380 RETURN",
+            "reason": "The blank separator falls between complete, separately numbered BASIC statements. Preserve one newline between them."
+          },
+          {
+            "decision": "Join",
+            "match": "3400 X = LE * 12:Y = Y + 15: RETURN\n\n3410 L = 0: HCOLOR= 0: HPLOT X,Y TO X + 12,Y:X = X + 12: IF X > 264 - RI * 12 THEN GOSUB 1860",
+            "replacement": "3400 X = LE * 12:Y = Y + 15: RETURN\n3410 L = 0: HCOLOR= 0: HPLOT X,Y TO X + 12,Y:X = X + 12: IF X > 264 - RI * 12 THEN GOSUB 1860",
+            "reason": "The blank separator falls between complete, separately numbered BASIC statements. Preserve one newline between them."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 315 breaks before numbered BASIC statements. The break inside the display literal at 1050 remains Uncertain."
       }
     },
     "0036": {
