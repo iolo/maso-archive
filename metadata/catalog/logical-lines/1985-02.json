@@ -156,6 +156,235 @@
           }
         ]
       }
+    },
+    "0052": {
+      "monitor-entry": {
+        "blocks": [
+          "monitor-entry"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "save-binary": {
+        "blocks": [
+          "save-binary"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "save-basic": {
+        "blocks": [
+          "save-basic"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "list1": {
+        "blocks": [
+          "list1-left",
+          "list1-right"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "170 IF CK < > 4288 THEN PRINT \"ERROR\nIN DATA\": END",
+            "replacement": "170 IF CK < > 4288 THEN PRINT \"ERROR IN DATA\": END"
+          },
+          {
+            "match": "220 IF CK < > 265976 THEN PRINT \"ERR\nOR IN MACHINE LANGUAGE\": END",
+            "replacement": "220 IF CK < > 265976 THEN PRINT \"ERROR IN MACHINE LANGUAGE\": END"
+          }
+        ]
+      },
+      "list2": {
+        "blocks": [
+          "dump-a-top",
+          "dump-a-bottom",
+          "dump-b-top",
+          "dump-b-bottom",
+          "dump-c-top",
+          "dump-c-bottom",
+          "dump-d-top",
+          "dump-d-bottom",
+          "dump-e-top",
+          "dump-e-bottom",
+          "dump-f-top",
+          "dump-f-bottom"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0054": {
+      "command-clear": {
+        "blocks": [
+          "command-clear"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "command-save": {
+        "blocks": [
+          "command-save"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "command-savem": {
+        "blocks": [
+          "command-savem"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "SAVEM “ASTEROID BELT : M”, &H C100,\n&HD9FF",
+            "replacement": "SAVEM “ASTEROID BELT : M”, &H C100, &HD9FF"
+          }
+        ]
+      },
+      "command-run": {
+        "blocks": [
+          "command-run"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "list1": {
+        "blocks": [
+          "list1"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "list2": {
+        "blocks": [
+          "dump-a",
+          "dump-b",
+          "dump-c",
+          "dump-d",
+          "dump-e",
+          "dump-f",
+          "dump-g",
+          "dump-h",
+          "dump-i",
+          "dump-j",
+          "dump-k",
+          "dump-l",
+          "dump-m",
+          "dump-n",
+          "dump-o",
+          "dump-p",
+          "dump-q"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0056": {
+      "list1": {
+        "blocks": [
+          "list-a",
+          "list-b",
+          "list-c",
+          "list-d",
+          "list-e"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "1320 IF VPEEK ( 6145 + A + B * 32 ) < > 32 THE\nN 1300",
+            "replacement": "1320 IF VPEEK ( 6145 + A + B * 32 ) < > 32 THEN 1300"
+          },
+          {
+            "match": "1390 IF VPEEK ( 6145 + A + B * 32 ) < > 32 THE\nN 1370",
+            "replacement": "1390 IF VPEEK ( 6145 + A + B * 32 ) < > 32 THEN 1370"
+          },
+          {
+            "match": "1470 IF VPEEK ( 6145 + P + L * 32 ) < > 32 THE\nN 1460",
+            "replacement": "1470 IF VPEEK ( 6145 + P + L * 32 ) < > 32 THEN 1460"
+          },
+          {
+            "match": "1540 PLAY \"L8O3B04EEFL16EFL8G6R8O3B04EEFL16EFL\n8GF\"",
+            "replacement": "1540 PLAY \"L8O3B04EEFL16EFL8G6R8O3B04EEFL16EFL8GF\""
+          },
+          {
+            "match": "1630 ON A GOSUB 1910, 1910, 1830, 1910, 1910,\n1910, 1850, 1910",
+            "replacement": "1630 ON A GOSUB 1910, 1910, 1830, 1910, 1910, 1910, 1850, 1910"
+          },
+          {
+            "match": "1670 IF G > 0 AND VPEEK ( 6145 + X + ( Y - 1 )\n* 32 ) < > 100 THEN LOCATE X, Y : PRINT \" \" :",
+            "replacement": "1670 IF G > 0 AND VPEEK ( 6145 + X + ( Y - 1 ) * 32 ) < > 100 THEN LOCATE X, Y : PRINT \" \" :"
+          },
+          {
+            "match": "* 32 ) < > 100 THEN LOCATE X, Y : PRINT \" \" :\nY = Y - 1 : GOTO 1720",
+            "replacement": "* 32 ) < > 100 THEN LOCATE X, Y : PRINT \" \" : Y = Y - 1 : GOTO 1720"
+          },
+          {
+            "match": "1680 IF VPEEK ( 6145 + X + ( Y + 1 ) * 32 ) <\n> 100 THEN LOCATE X, Y : PRINT \" \" : Y = Y + 1",
+            "replacement": "1680 IF VPEEK ( 6145 + X + ( Y + 1 ) * 32 ) < > 100 THEN LOCATE X, Y : PRINT \" \" : Y = Y + 1"
+          },
+          {
+            "match": "1710 IF VPEEK ( 6145 + M + N * 32 ) < > 97 AND\nS > 2000 THEN LOCATE M, N : PRINT \"c\"",
+            "replacement": "1710 IF VPEEK ( 6145 + M + N * 32 ) < > 97 AND S > 2000 THEN LOCATE M, N : PRINT \"c\""
+          },
+          {
+            "match": "1830 IF VPEEK ( 6145 + X + 1 + Y * 32 ) < > 10\n0 THEN LOCATE X, Y : PRINT \" \" : X = X + 1 : G",
+            "replacement": "1830 IF VPEEK ( 6145 + X + 1 + Y * 32 ) < > 100 THEN LOCATE X, Y : PRINT \" \" : X = X + 1 : G"
+          },
+          {
+            "match": "0 THEN LOCATE X, Y : PRINT \" \" : X = X + 1 : G\n= 0",
+            "replacement": "0 THEN LOCATE X, Y : PRINT \" \" : X = X + 1 : G = 0"
+          },
+          {
+            "match": "1850 IF VPEEK ( 6145 + X - 1 + Y * 32 ) < > 10\n0 THEN LOCATE X, Y : PRINT \" \" : X = X - 1 : G",
+            "replacement": "1850 IF VPEEK ( 6145 + X - 1 + Y * 32 ) < > 100 THEN LOCATE X, Y : PRINT \" \" : X = X - 1 : G"
+          },
+          {
+            "match": "0 THEN LOCATE X, Y : PRINT \" \" : X = X - 1 : G\n= 0",
+            "replacement": "0 THEN LOCATE X, Y : PRINT \" \" : X = X - 1 : G = 0"
+          },
+          {
+            "match": "1860 IF VPEEK ( 6145 + X + Y * 32 ) = 97 THEN\nS = S + 10 : H = H + 1",
+            "replacement": "1860 IF VPEEK ( 6145 + X + Y * 32 ) = 97 THEN S = S + 10 : H = H + 1"
+          },
+          {
+            "match": "1900 IF VPEEK ( 6145 + X + ( Y + 1 ) * 32 ) =\n100 THEN G = 10 : RETURN 1720",
+            "replacement": "1900 IF VPEEK ( 6145 + X + ( Y + 1 ) * 32 ) = 100 THEN G = 10 : RETURN 1720"
+          },
+          {
+            "match": "2780 IF L > 3 AND VPEEK ( 6145 + P + ( L - 1 )\n* 32 ) < > 97 THEN LOCATE P, L : PRINT \" \" :",
+            "replacement": "2780 IF L > 3 AND VPEEK ( 6145 + P + ( L - 1 ) * 32 ) < > 97 THEN LOCATE P, L : PRINT \" \" :"
+          },
+          {
+            "match": "* 32 ) < > 97 THEN LOCATE P, L : PRINT \" \" :\nL = L - 1 : RETURN",
+            "replacement": "* 32 ) < > 97 THEN LOCATE P, L : PRINT \" \" : L = L - 1 : RETURN"
+          },
+          {
+            "match": "2800 IF P < 27 AND VPEEK ( 6145 + P + 1 + L *\n32 ) < > 97 THEN LOCATE P, L : PRINT \" \" : P =",
+            "replacement": "2800 IF P < 27 AND VPEEK ( 6145 + P + 1 + L * 32 ) < > 97 THEN LOCATE P, L : PRINT \" \" : P ="
+          },
+          {
+            "match": "32 ) < > 97 THEN LOCATE P, L : PRINT \" \" : P =\nP + 1 : RETURN",
+            "replacement": "32 ) < > 97 THEN LOCATE P, L : PRINT \" \" : P = P + 1 : RETURN"
+          },
+          {
+            "match": "2820 IF L < 20 AND VPEEK ( 6145 + P + ( L + 1\n) * 32 ) < > 97 THEN LOCATE P, L : PRINT \" \" :",
+            "replacement": "2820 IF L < 20 AND VPEEK ( 6145 + P + ( L + 1 ) * 32 ) < > 97 THEN LOCATE P, L : PRINT \" \" :"
+          },
+          {
+            "match": ") * 32 ) < > 97 THEN LOCATE P, L : PRINT \" \" :\nL = L + 1 : RETURN",
+            "replacement": ") * 32 ) < > 97 THEN LOCATE P, L : PRINT \" \" : L = L + 1 : RETURN"
+          },
+          {
+            "match": "2840 IF P > 1 AND VPEEK ( 6145 + P - 1 + L * 3\n2 ) < > 97 THEN LOCATE P, L : PRINT \" \" : P =",
+            "replacement": "2840 IF P > 1 AND VPEEK ( 6145 + P - 1 + L * 32 ) < > 97 THEN LOCATE P, L : PRINT \" \" : P ="
+          },
+          {
+            "match": "2 ) < > 97 THEN LOCATE P, L : PRINT \" \" : P =\nP - 1 : RETURN",
+            "replacement": "2 ) < > 97 THEN LOCATE P, L : PRINT \" \" : P = P - 1 : RETURN"
+          }
+        ]
+      }
     }
   }
 }
