@@ -531,6 +531,8 @@ def reader_inventory(data, projection):
                 ids = listing['blocks']
                 parts = [block_text(blocks[block_id]) for block_id in ids]
                 printed = assemble_block_text(ids, parts, recipe, filename)
+                printed = apply_joins(printed, recipe, filename)
+                printed = apply_boundaries(printed, recipe.get('boundaries', []))
                 physical = scan_assembly_source(printed, layout)
                 origins = [[i] for i in range(1, len(physical.splitlines()) + 1)]
                 replay = apply_tracked_joins(physical, origins, recipe.get('logical_joins', []))

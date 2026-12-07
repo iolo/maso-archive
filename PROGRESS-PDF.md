@@ -10782,3 +10782,13 @@ source on rows 2–102 and its session on 103–108. The ranges account
 for every printed row once, including the transition between the two
 panels of Listing 2. All 145 internal Keep boundaries replayed.
 The complete collection reader comparison passed for 7,756 exports.
+
+March 1993 article 0013 and March 1995 articles 0017, 0028, 0033
+and 0035. Five listing replays account for 925 Keep, four Join and
+nine Uncertain decisions between numbered rows. The HuffInit comment
+joins after row 28 and the Soundex message after physical row 69.
+Article 0028 also has a wrap within a numbered row before the
+numbered-row check. The protected-mode listing preserves nine uncertain
+breaks in selector operands and descriptor declarations, each linked
+to its original excerpt. The collection reader audit passed all 7,756
+export comparisons.

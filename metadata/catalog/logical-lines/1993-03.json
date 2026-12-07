@@ -48,7 +48,17 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 379,
-          "boundary_review": "Keep 377 boundaries, including all six transitions between panels on pages 205–208. Rows 28 and 29 form one line comment in HuffInit and use the recorded Join. All 379 printed ordinals are consecutive."
+          "boundary_review": "Keep 377 boundaries, including all six transitions between panels on pages 205–208. Rows 28 and 29 form one line comment in HuffInit and use the recorded Join. All 379 printed ordinals are consecutive.",
+          "keep_after_physical_rows": [
+            [
+              1,
+              27
+            ],
+            [
+              29,
+              378
+            ]
+          ]
         },
         "logical_joins": [
           {
