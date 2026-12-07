@@ -8215,3 +8215,10 @@ the MLE object listing, the DDT table and the April hex dump. The
 assembler report contains 215 numbered rows and eight object-only rows.
 The hex dump has four address runs beginning at 0300, 0800, 4000 and
 6F00. Rebuilt all four volumes and matched their 110 reader entries.
+
+March 1984 plotting program, both sources. The inventory now excludes
+an explicitly Uncertain single-row boundary when recognizing numbered
+statements, including the continuation beginning with 256. February
+through April 1985: reviewed six BASIC exports with 779 numbered
+statement breaks and 21 recorded Uncertain breaks. Rebuilt the three
+volumes and matched all 88 article entries to the collection reader.

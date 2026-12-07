@@ -3907,7 +3907,8 @@
             "match": "9100 PRINT \"⟦가로 대시띠⟧\n⟦가로 대시띠⟧\";\nRETURN",
             "reason": "The archived horizontal band has an unresolved glyph count. Preserve its display rows. The separate RETURN row has no verified statement separator."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 37 breaks before numbered BASIC statements. Their labels increase throughout the listing. The 3 remaining breaks are covered by the recorded Uncertain decisions."
       },
       "dict": {
         "blocks": [
@@ -4100,7 +4101,8 @@
             "match": "1550 PRINT TAB(6);\"⟦가로 대시띠⟧\n⟦가로 대시띠⟧\"",
             "reason": "The archived horizontal band has an unresolved glyph count. Preserve its display rows."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 163 breaks before numbered BASIC statements. Their labels increase throughout the listing. The 2 remaining breaks are covered by the recorded Uncertain decisions."
       },
       "dmake": {
         "blocks": [
@@ -4711,7 +4713,8 @@
             "match": "2900 PRINT \"     ⟦가로 대시띠⟧\n ⟦가로 대시띠⟧\"",
             "reason": "The archived horizontal band has an unresolved glyph count. Preserve its display rows."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 289 breaks before numbered BASIC statements. Their labels increase throughout the listing. The 8 remaining breaks are covered by the recorded Uncertain decisions."
       },
       "check": {
         "blocks": [
@@ -4932,7 +4935,8 @@
             "match": "20 BW$=\"                         \":BS$=\"\n      \"",
             "reason": "All four initializers wrap the quoted BS$ field. The repeated layout does not establish its encoded width."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 204 breaks before numbered BASIC statements. Their labels increase throughout the listing. The 1 remaining break is covered by the recorded Uncertain decisions."
       },
       "p175-startup-2": {
         "block": "p175-startup",

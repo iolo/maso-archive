@@ -1008,6 +1008,8 @@ def reader_inventory(data, projection):
             if (before or between) and target.suffix.lower() == '.bas':
                 continuation_rows = {item['before_row'] for item in
                                      record.get('basic_index_evidence', {}).get('continuations', [])}
+                continuation_rows.update(item['before_row'] for item in record.get('catalog_row_boundaries', [])
+                                         if item['decision'] == 'Uncertain')
                 for passage in record.get('catalog_passages', []):
                     if passage['decision'] == 'Uncertain':
                         continuation_rows.update(range(passage['first_row'] + 1, passage['last_row'] + 1))
