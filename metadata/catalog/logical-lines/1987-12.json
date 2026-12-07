@@ -192,6 +192,13 @@
             "은 경우는 Volume 으로 정리시키는 명",
             "령이다."
           ]
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": ".use b:jrtest\n.list stru\nStructure for database : B:jrtest.dbf\nNumber of data records : 7\nDate of last update : 10/21/87\nField Field name Type Width Dec\n1 AUTHOR Character 65\n2 SEX Character 1\n3 YEAR Character 4\n4 TITLE Character 150\n5 JOURNAL Character 60\n6 VOLUME Character 4\n7 PAGE Character 10\n** Total ** 295\n\n.list author,sex,year,volume\nRecord# author sex year volume\n1 Kim minyung 0 1987 001\n2 Chai Hyunsoon 0 1988 007\n3 Kim Hyunchul 1 1987 001\n4 Kim Hyunchul 1 1988 002\n5 Kim hyunchul 1 1988 007\n6 Kim hyunsook 0 1989 009\n7 Lee kisung 1 1987 11\n\n.index on sex + year + volume to jrtest1\n7 records indexed\n.list sex,year,volume,author\nRecord# sex year volume author\n1 0 1987 001 Kim mimnyung\n2 0 1988 007 Chai Hyunsoon\n6 0 1989 009 Kim hyunsook\n3 1 1987 001 Kim Hyunchul\n7 1 1987 11 Lee kisung\n4 1 1988 002 Kim Hyunchul\n5 1 1988 007 Kim hyunchul",
+            "reason": "The field definitions and each of the seven records occupy separate rows under their column headings. The index command and its count have distinct rows."
+          }
         ]
       },
       "p061-04": {
@@ -208,6 +215,13 @@
             "이 작동되면 ‘Psychiatric problems’ 다",
             "음에 바로 sex인 0이 와야 한다."
           ]
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": ". 1\n. ? trim(title), sex,year\nPsychiatric Problems  0  1987\n. 1\n. disp trim(title), sex,year\nRecord#  trim(title)          sex  year\n      1  Psychiatric Problems  0  1987\n. 1\n. ? substr(title,1,10), sex, year\nPsychiatri  0  1987\n. 1\n. disp substr(title,1,10), sex, year\nRecord#  substr(title,1,10)  sex  year\n      1  Psychiatri          0  1987\n. use",
+            "reason": "The four trials each start by selecting record 1. The question-mark commands print a value row, while DISP supplies a heading before the numbered record."
+          }
         ]
       },
       "p062-01": {
@@ -223,6 +237,18 @@
           [
             "jrsex로 인덱스 되고 같은 sex에서 또 title로도 인덱스되려면 다음과 같이 하여야 한다."
           ]
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": ". index on sex to jrsex\n7 records indexed\n. list sex, substr(title,1,10), substr(author,1,6) year\nRecord# sex substr(title,1,10) substr(author,1,6) year\n1 0 Psychiatri Kim mi 1987\n2 0 The story Chai H 1988\n6 0 Phsician. Kim hy 1989\n3 1 Psychiatry Kim Hy 1987\n4 1 Phsician. Kim Hy 1988\n5 1 Phisician. Kim hy 1988\n7 1 BASIC Lang Lee ki 1987\n\n. use jrtest\n. index on substr(title,1,10)\nEnter destination index file: jrjemok\n7 records indexed\n\n. list sex, substr(title,1,15), substr(author,1,10)\nRecord# sex substr(title,1,15) substr(author,1,10)\n7 1 BASIC Language Lee kisung\n4 1 Phsician. Kim Hyunch\n5 1 Phsician. Kim hyunch\n6 0 Phsician. Kim hyunso\n1 0 Psychiatrc Pro Kim minyun\n3 1 Psychiatry. Kim Hyunch\n2 0 The story of my Chai Hyuns\n\n. use\n. use jrtest index jrsex, jrjemok",
+            "reason": "Each LIST produces a heading and seven separate records. The destination-index prompt and indexing confirmations form separate session rows."
+          },
+          {
+            "decision": "Keep",
+            "match": ". list sex, substr(title,1,15), substr(author,1,10)\nRecord# sex substr(title,1,15) substr(author,1,10)\n1 0 Psychiatric Pro Kim minyun\n2 0 The story of my Chai Hyuns\n6 0 Phsician. Kim hyunso\n3 1 Psychiatry. Kim Hyunch\n4 1 Phsician. Kim Hyunch\n5 1 Phisician. Kim hyunch\n7 1 BASIC Language Lee kisung\n\n. use\n. use jrtest\n. index on sex + substr(title,1,10) to jrsexje\n7 records indexed\n. use jrtest index jrsexje\n. list sex, substr(title,1,15), substr(author,1,10)\nRecord# sex substr(title,1,15) substr(author,1,10)\n6 0 Phsician. Kim hyunso\n1 0 Psychiatrc Pro Kim minyun\n2 0 The story of my Chai Hyuns\n7 1 BASIC Language Lee kisung\n4 1 Phsician. Kim Hyunch\n5 1 Phsician. Kim hyunch\n3 1 Psychiatry. Kim Hyunch",
+            "reason": "Each LIST produces a heading and seven separate records. The destination-index prompt and indexing confirmations form separate session rows."
+          }
         ]
       },
       "p062-02": {
@@ -244,6 +270,13 @@
             "(title, 1, 20)to jrtitle2로 하여 사용하는",
             "것이 안전하다."
           ]
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": ".index on title to jrtitle\nIndex is too big (100 char maximum)\n?\nindex on title to jrtitle\nDo you want some help? (Y/N) No\n.index on substr(title,1,20) to jrtitle\n7 records indexed\n.list sex, title\nRecord# sex title\n7 1 BASIC Language\n4 1 Phsician.\n5 1 Phsician.\n6 0 Phsician.\n1 0 Psychiatric Problems\n3 1 Psychiatry.\n2 0 The story of my lovely son.\n.index on sex + substr(title,1,20) to jrtitle1\n7 records indexed\n.list sex, title\nRecord# sex title\n6 0 Phsician\n1 0 Psychiatric Problems\n2 0 The story of my lovely son.\n7 1 BASIC Language\n4 1 Phsician.\n5 1 Phsician.\n3 1 Psychiatry.",
+            "reason": "The index-size error, question mark, echoed command and help prompt occupy separate rows. Both successful indexes are followed by a count and a seven-record listing."
+          }
         ]
       }
     },

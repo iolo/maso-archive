@@ -7367,3 +7367,10 @@ crosses two inline comments, but the rows at 000B and 000C carry
 distinct instructions and object bytes. CALCADDR similarly prints
 four consecutive RRCA instructions at four separate addresses. The
 regenerated December reader matched the prior export byte for byte.
+
+December 1987 article 0005, figures 1–4 on pages 61–62. Keep the
+command and output rows in all four dBASE sessions. The DISP examples
+print a column heading before the numbered record. The index examples
+show the same seven records in different orders. The standalone
+question mark follows the index-size error before the command echo.
+The regenerated December reader matched the prior export byte for byte.
