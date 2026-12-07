@@ -1711,7 +1711,14 @@
           "a-jpeg-build"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "C:\\JPEG5>copy makefile.mc6 makefile\nC:\\JPEG5>copy jconfig.mc6 makefile\nC:\\JPEG5>nmake",
+            "reason": "Each row begins with the DOS prompt. Two copy commands precede the build command."
+          }
+        ]
       },
       "a-jpeg-command": {
         "blocks": [
@@ -1760,7 +1767,19 @@
           "b-filter-menu"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [
+          {
+            "match": "m_FilterDlgStruct.m_SearchWord=\n      FilterDlg.m_SearchWord;",
+            "replacement": "m_FilterDlgStruct.m_SearchWord=FilterDlg.m_SearchWord;"
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "    m_pSet->Close();\n    m_pSet->m_strFilter =strFilter;\n    m_pSet->Open();",
+            "reason": "The recordset closes, receives the filter and reopens in three statements. The auxiliary table example repeats this sequence."
+          }
+        ]
       },
       "b-record-add": {
         "blocks": [
@@ -1921,7 +1940,14 @@
           "b-wav-stop-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "::mciSendCommand(pDoc->m_wDeviceID, MCI_STOP, 0, NULL);\n::mciSendCommand(pDec->m_wDeviceID, MCI_CLOSE, 0, NULL);",
+            "reason": "The first call stops playback and the second closes the device."
+          }
+        ]
       },
       "b-bitmap-paint-signature": {
         "blocks": [

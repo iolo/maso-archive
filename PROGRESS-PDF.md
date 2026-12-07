@@ -8073,3 +8073,10 @@ both recvfrom and sendto. Kept those six breaks and the separately
 delimited comments on the two WSADATA fields. Verified all seven Keep
 records and compared the July reader export byte for byte with the
 preceding build.
+
+July 1995 article 0050, filter dialog and multimedia examples. Joined
+the search-word assignment in OnFilter. Its three neighboring field
+copies each occupy one row, and the search-word field has the longest
+name. Kept the DOS build commands, the two playback shutdown calls,
+and the three statements that replace the recordset filter. Compared
+the full July reader export with the preceding build plus the one join.
