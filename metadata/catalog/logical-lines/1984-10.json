@@ -8335,7 +8335,9 @@
                 ],
                 "separators": [
                   "\n"
-                ]
+                ],
+                "decision": "Uncertain",
+                "reason": "Page 52 ends the numbered row at E and starts the next with SUB 2830. The intervening text or separator is unresolved."
               },
               "1950 IF XA <= 0 THEN 2010",
               "1960 LOCATE XA - 1,YA",
@@ -8481,7 +8483,9 @@
                 ],
                 "separators": [
                   "\n"
-                ]
+                ],
+                "decision": "Uncertain",
+                "reason": "Page 53 closes the first PLAY string after g64. The next row begins with 64f64 and ends with another quotation mark. The page gives no reliable separator."
               },
               "3130 COLOR 2",
               "3140 PRINT",

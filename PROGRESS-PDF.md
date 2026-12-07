@@ -5250,3 +5250,11 @@ statement is 2880. The export joins before the closing parenthesis and
 retains the printed expression, including both opening parentheses.
 The two original rows and the panel digest remain in the
 [October listing catalog](metadata/catalog/logical-lines/1984-10.json).
+
+October 1984 article 0008, Invader 84, printed pages 52–53. Two
+rechecked boundaries remain Uncertain. On page 52 line 1940 ends at E
+and the next row starts with SUB 2830. Page 53 closes the first string
+of line 3120 before the next row starts with 64f64 and ends in another
+quotation mark. Neither page supplies enough text to establish how the
+fragments connect. The catalog records each decision beside its original
+rows and panel reference. Both breaks remain visible in the export.
