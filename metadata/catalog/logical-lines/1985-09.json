@@ -48,7 +48,14 @@
           "fig09-a-code",
           "fig09-b-code"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "8000 41 42 10 80 CC 80 00 00 00 00 00 00 00 00 00 00\n8010 11 1A 82 26 05 2E 14 CD 1A 81 26 09 2C CD 1A 81\n8020 26 04 2C CD 1A 81 11 4B 82 06 02 2E 03 26 07 CD\n8030 1A 81 2C 10 F8 06 00 AF DD E5 DD E1 DD E5 DD E1\n8040 3D 20 F5 10 F3 3E F7 32 A4 FD 32 DB FD 32 E0 FD\n8050 32 E5 FD 32 C0 FF CD 38 01 0F 0F 0F 0F E6 03 4F\n8060 06 00 21 C1 FC 09 B6 4F 23 23 23 23 7E 0F 0F E6\n8070 0C B1 32 A5 FD 32 DC FD 32 E1 FD 32 E6 FD 32 C1\n8080 FF 21 2A 81 22 A6 FD 21 C1 8F 22 DD FD 21 D0 8F\n8090 22 E2 FD 21 DB 8F 22 E7 FD 21 D0 9F 22 C2 FF 3E\n80A0 40 32 AD FC CD 8A 92 AF 77 23 77 21 E6 1C 06 04\n80B0 AF CD 4D 00 23 10 F9 21 46 82 11 0B 86 06 04 1A\n80C0 2F 0F 0F BE C2 14 81 13 23 10 F4 C9 E5 21 F3 80\n80D0 11 89 FD 1A BE 13 23 20 06 A7 28 11 18 F5 23 7E\n80E0 A7 20 FB 23 23 23 7E A7 20 E6 E1 37 C9 7E 23 66\n80F0 6F E3 C9 48 41 4E 4F 4E 00 05 81 48 41 4E 4F 46\n8100 46 00 0A 81 00 AF 32 AD FC C9 CD D8 92 3E 40 32\n8110 AD FC AF C9 3E C9 32 DB FD C9 1A 13 A7 C8 D5 4F\n8120 CD A0 8C D1 24 18 F3 C3 D2 95 47 3A AD FC A7 20\n8130 49 3A AF FC FE 02 30 42 CD 5F 8C 78 CD AB 00 30\n8140 32 20 0F 21 A7 FC 7E A7 48 C2 83 81 78 FE 20 DA\n8150 19 8B CD 88 81 CD A8 81 CD C2 81 CD 1C 8C 3A DD\n8160 F3 3D 32 61 F6 C1 D1 E1 E1 D9 F1 C1 D1 E1 D9 D5\n8170 C5 D9 C9 CD 8A 92 36 00 18 EB CD 8A 92 36 00 23\n8180 36 00 C9 CD 8F 09 18 D3 F5 FE 86 38 17 FE A7 30\n8190 13 21 73 82 D6 86 5F 16 00 19 7E 47 CD 8A 92 23\n81A0 36 01 F1 C9 06 00 F1 C9 57 0E 00 2A DC F3 E5 7C\n81B0 3D 20 04 0E 01 18 08 3A B0 F3 BC 20 02 0E 02 E1\n81C0 7A C9 F5 2A DC F3 CD 19 8D BD 28 04 38 06 18 0E\n81D0 78 A7 28 0A CD 8A 92 36 00 23 36 00 F1 C9 CD 8A\n81E0 92 E5 6E 26 00 29 29 54 5D 29 29 29 19 78 E6 1F\n81F0 87 5F 16 00 19 11 A0 82 19 7E E3 77 E1 23 5E 16\n8200 00 CB 23 3A AF FC FE 02 28 05 21 B9 85 18 03 21\n8210 0F 86 19 5E 23 56 2B EB F1 E9 4D 53 58 20 98 99\n8220 20 AB 20 76 65 72 73 69 6F 6E 20 32 2E 30 00 88\n8230 20 20 8B 00 43 6F 70 79 72 69 67 68 74 20 31 39\n8240 38 34 20 62 79 20 51 6E 69 78 00 89 9A 91 20 97\n8250 9D 8F 95 9D 20 49 51 2D 31 30 30 30 00 20 0E A3\n8260 20 20 0D A5 8C 00 FF FF FF FF FF FF FF FF FF FF",
+            "reason": "The 39 addressed byte rows run from 8000 to the final row at 8260. Every successive address equals the preceding address plus the number of displayed bytes."
+          }
+        ]
       },
       "fig09-c-code": {
         "items": [
@@ -115,7 +122,14 @@
           "fig17-a-code",
           "fig17-b-code"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "9000 41 42 00 00 13 40 00 00 00 00 00 00 00 00 00 00\n9010 C3 F2 40 E5 21 89 FD 11 A8 40 06 05 1A BE 20 0D\n9020 23 13 10 F8 CD E0 40 CD 30 40 E1 AF C9 E1 37 C9\n9030 21 00 00 E5 CD 4C 40 06 20 C5 CD 6B 40 C1 10 F9\n9040 CD 90 40 E1 24 7C FE 18 C2 33 40 C9 3E 1B CD 5D\n9050 08 3E 4B CD 5D 08 AF CD 5D 08 3E 01 CD 5D 08 C9\n9060 3E 0D CD 5D 08 3E 0A CD 5D 08 C9 01 08 08 CD D7\n9070 07 11 B0 40 EB CB 17 CB 16 23 10 F9 EB 23 0D C2\n9080 6D 40 06 08 11 B0 40 1A CD 5D 08 13 10 F9 C9 00\n9090 3E 1B CD 5D 08 3E 31 CD 5D 08 3E 0D CD 5D 08 3E\n90A0 0A CD 5D 08 C9 E1 37 C9 4C 43 4F 50 59 00 00 00\n90B0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00\n90C0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00\n90D0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00\n90E0 3E 00 21 55 82 CD 0C 00 FE 49 C8 18 FE 00 FF FF",
+            "reason": "The 15 addressed byte rows run from 9000 to the final row at 90E0. Every successive address equals the preceding address plus the number of displayed bytes."
+          }
+        ]
       },
       "fig18-a-code": {
         "items": [
@@ -225,7 +239,14 @@
           "fig19-a-code",
           "fig19-b-code"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "8FE0 3E A8 D3 A8 21 00 90 11 00 40 01 00 02 ED B0 3E\n8FF0 A0 D3 A8 C3 00 00 00 FF 00 FF 00 FF 00 FF 00 FF\n9000 41 42 00 00 13 40 00 00 00 00 00 00 00 00 00 00\n9010 00 00 40 E5 21 89 FD 11 E9 41 06 03 1A BE C2 2B\n9020 40 23 13 10 F7 E1 CD 2D 40 AF C9 37 C9 DD 21 E2\n9030 41 7E FE 28 C2 C6 41 23 7E FE 41 DA C6 41 FE 5A\n9040 D2 C6 41 DD 77 00 23 7E FE 30 DA C6 41 FE 39 38\n9050 0E FE EF 28 29 FE 41 DA C6 41 FE 5A D2 C6 41 DD\n9060 77 01 23 7E FE 30 DA C6 41 FE 39 DA 62 40 FE EF\n9070 28 0C FE 41 DA C6 41 FE 5A D2 C6 41 18 E4 DD 36\n9080 02 08 23 7E FE F2 CC BF 41 FE 41 DA C6 41 FE 5A\n9090 D2 C6 41 DD 77 03 23 7E FE 30 38 27 FE 39 38 0A\n90A0 FE 41 DA C6 41 FE 5A D2 C6 41 DD 77 04 23 7E FE\n90B0 30 38 F7 FE 39 38 F6 FE 41 DA C6 41 FE 5A D2 C6\n90C0 41 18 EA FE 29 C2 C6 41 DD 36 05 08 23 E5 CD 58\n90D0 41 22 EC 41 ED 43 EE 41 32 F0 41 DD 23 DD 23 DD\n90E0 23 CD 58 41 22 F1 41 ED 43 F3 41 32 F5 41 ED 5B\n90F0 EC 41 ED 4B EE 41 B8 C2 D4 41 1A BE C2 D4 41 13\n9100 23 10 F7 2A F1 41 ED 5B EC 41 ED 4B EE 41 0B ED\n9110 B0 DD 7E 03 FE 00 E1 C8 E5 2A EC 41 3A F0 41 FE\n9120 01 20 09 4E 23 46 23 CD 9F 41 E1 C9 4E 23 46 23\n9130 3D F5 5E 23 56 23 E5 21 00 00 3E 10 29 EB ED 6A\n9140 EB 30 04 09 30 01 13 3D 20 F2 E5 C1 E1 F1 3D F5\n9150 20 E0 F1 CD 9F 41 E1 C9 2A C4 F6 ED 5B C6 F6 7D\n9160 BB 30 35 7E DD BE 02 28 12 23 23 23 4E 23 46 23\n9170 AF 23 0B B9 20 FA B8 20 F7 18 E4 23 7E DD BE 00\n9180 28 04 23 23 18 E6 23 7E DD BE 01 28 03 23 18 DC\n9190 23 4E 23 46 23 7E 23 C9 7C BA 20 C7 C3 D4 41 7E\n91A0 FE 00 28 0B CB 7F 20 04 CB FF 18 02 CB BF 77 3E\n91B0 08 23 3D 20 FC 0B 79 B7 20 E5 78 B7 20 E1 C9 DD\n91C0 36 06 01 23 7E C9 FD 21 00 00 DD 21 6F 40 1E 02\n91D0 CD 1C 00 C9 FD 21 00 00 DD 21 6F 40 1E 05 CD 1C\n91E0 00 C9 00 00 00 00 00 00 00 4D 41 54 00 00 00 00\n91F0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+            "reason": "The 34 addressed byte rows run from 8FE0 to the final row at 91F0. Every successive address equals the preceding address plus the number of displayed bytes."
+          }
+        ]
       },
       "asm-a-1": {
         "items": [
@@ -536,7 +557,14 @@
         "items": [
           "dump1-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "C000 3E A8 D3 A8 21 00 80 11 00 40 01 00 40 ED B0 C3\nC010 00 00 FF FF FF FF FF FF FF FF FF FF FF FF FF FF",
+            "reason": "The 2 addressed byte rows run from C000 to the final row at C010. Every successive address equals the preceding address plus the number of displayed bytes."
+          }
+        ]
       },
       "machine3-1": {
         "items": [
@@ -556,13 +584,27 @@
         "items": [
           "short-dump-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "C000 21 00 40 E5 CD 1A C0 E1 D8 CD 24 00 21 00 80 11\nC010 00 40 01 00 40 ED B0 C3 00 00 FF FF FF FF FF FF",
+            "reason": "The 2 addressed byte rows run from C000 to the final row at C010. Every successive address equals the preceding address plus the number of displayed bytes."
+          }
+        ]
       },
       "big-dump-1": {
         "items": [
           "big-dump-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "C000 21 00 40 E5 CD 1A C0 E1 D8 CD 24 00 21 00 80 11\nC010 00 40 01 00 40 ED B0 C3 00 00 22 E4 FF AF 21 C1\nC020 FC E5 B6 32 E0 FF 2A E4 FF CD 0C 00 2F 32 E2 FF\nC030 5F 3A E0 FF 2A E4 FF CD 14 00 3A E0 FF 2A E4 FF\nC040 CD 0C 00 21 E2 FF BE 20 27 2F 5F 3A E0 FF 2A E4\nC050 FF CD 14 00 2A E4 FF 24 24 24 24 22 E4 FF 7C FE\nC060 40 28 32 FE 80 28 2E FE C0 28 2A 3A E0 FF 18 B6\nC070 E1 E5 7E FE 80 20 10 3A E0 FF C6 04 32 E0 FF E6\nC080 0C B7 3A E0 FF 20 9F E1 2C E5 3A E0 FF 3C E6 03\nC090 B7 28 07 18 8D 3A E0 FF E1 C9 37 E1 C9 00 00 00",
+            "reason": "The 10 addressed byte rows run from C000 to the final row at C090. Every successive address equals the preceding address plus the number of displayed bytes."
+          }
+        ]
       }
     },
     "0010": {
@@ -674,7 +716,14 @@
         "items": [
           "dump-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "D000 F3 F5 C5 01 00 80 ED 78\nD008 FE EB 28 05 C1 F1 FB ED\nD010 4D C1 F1 22 28 D0 21 62\nD018 14 E3 22 30 D0 2A 28 D0\nD020 FB ED 4D 00 00 00 00 00\nD028 00 00 00 00 00 00 00 00\nD030 00 00 00 00 00 00 00 00\nD038 00 00 00 00 00 00 00 00",
+            "reason": "The 8 addressed byte rows run from D000 to the final row at D038. Every successive address equals the preceding address plus the number of displayed bytes."
+          }
+        ]
       },
       "paint-example": {
         "block": "how-7",

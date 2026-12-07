@@ -79,7 +79,14 @@
         "items": [
           "t16-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A000 18 06 18 21 18 38 18 53 CD 86 A0 21 CA A0 11 A2\nA010 A0 01 C0 03 ED B0 21 A2 A0 11 62 A4 01 28 00 ED\nA020 B0 CD 93 A0 C9 CD 86 A0 21 C9 A0 22 A0 A0 06 18\nA030 CD 74 A0 2B ED B8 12 D9 10 F6 CD 93 A0 C9 CD 86\nA040 A0 21 89 A4 11 B1 A4 01 C0 03 ED B8 21 8A A4 11\nA050 CA A0 01 28 00 ED B0 CD 93 A0 C9 CD 86 A0 21 A2\nA060 A0 22 A0 A0 06 18 CD 74 A0 23 ED B0 12 D9 10 F6\nA070 CD 93 A0 C9 D9 01 27 00 2A A0 A0 11 28 00 19 22\nA080 A0 A0 5D 54 1A C9 21 00 00 11 CA A0 01 C0 03 CD\nA090 59 00 C9 21 CA A0 11 00 00 01 C0 03 CD 5C 00 C9",
+            "reason": "The 10 addressed byte rows run from A000 to the final row at A090. Every successive address equals the preceding address plus the number of displayed bytes."
+          }
+        ]
       },
       "table-17": {
         "items": [

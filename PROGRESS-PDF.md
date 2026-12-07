@@ -6696,3 +6696,9 @@ disassembly and entry examples. Keep the eight-byte rows in the two
 long dumps, whose addresses advance by eight throughout. The circled
 Return in the SPC example establishes even the one-byte input row.
 All 22 January reader projections regenerated exactly.
+
+August, September and December 1985, twelve whitespace-delimited
+hex dumps. Keep the addressed rows in all twelve, including the 256
+rows of the August rom1-1 export. Each address transition agrees
+with the preceding byte count. All three volumes' reader article
+projections regenerated exactly.
