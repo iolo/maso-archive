@@ -570,6 +570,16 @@ def export_reading_items(plan, output, reader):
                     if not statements[0].startswith(': ') or not statements[-1].endswith(';'):
                         raise ValueError(f'{key}/{group}: incomplete Forth definition')
                     text = '\n'.join(statements) + '\n'
+                if spec.get('basic_checksum_prefix'):
+                    statements = []
+                    previous = -1
+                    for row in text.splitlines():
+                        match = re.fullmatch(r'[0-9A-F]{2}-(\d+) (.*)', row)
+                        if not match or int(match[1]) <= previous:
+                            raise ValueError(f'{key}/{group}: unexpected BASIC checksum row')
+                        previous = int(match[1])
+                        statements.append(row[3:])
+                    text = '\n'.join(statements) + '\n'
                 if 'numbered_rem_source' in spec:
                     first, last, step = spec['numbered_rem_source']
                     statements = []

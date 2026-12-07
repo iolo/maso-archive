@@ -76,3 +76,18 @@ corrections. Article 0039 keeps the signed hexadecimal results with
 their immediate-mode commands. All 21 files matched the generated
 reader entries. Nineteen code-bearing articles and the volume-wide
 review and browser check remain.
+
+The next six articles bring April to 80 exports across eleven articles.
+On page 83 the explanation of the FnCount return value spans three
+printed comment rows beside two statements. The definition export joins
+the comment beside the assignment and keeps End Def on its own line.
+The later call has a separate export. The underscore in the QuickBASIC
+string example explicitly continues the conditional, so keep its break.
+
+The graphics article's three Apple listings have 39, 33 and 37 numbered
+lines. Removing the two hexadecimal checksum digits and hyphen recovers
+each BASIC line exactly. The two MSX assembly listings preserve the
+source column, including labels. The Apple monitor examples retain
+their addresses. The two April reader builds agreed byte for byte and
+all 80 files matched their reader entries. Thirteen mapped articles and
+the volume-wide review and browser clipboard check remain.

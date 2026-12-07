@@ -3,6 +3,301 @@
   "source": "scans",
   "layout": "reading-items",
   "articles": {
+    "0003": {
+      "fncount": {
+        "items": [
+          "fncount"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          12
+        ],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "    FnCount = X                    '이렇게 함수의 결과를\nEnd Def                            '함수의 이름에 넣어야\n                                   '한다.",
+            "replacement": "    FnCount = X                    '이렇게 함수의 결과를 함수의 이름에 넣어야 한다.\nEnd Def",
+            "reason": "Page 83 aligns a three-row explanatory comment beside the assignment. End Def remains a separate statement."
+          }
+        ]
+      },
+      "fncount-use": {
+        "items": [
+          "fncount"
+        ],
+        "item_rows": [
+          13,
+          17
+        ],
+        "format": "bas",
+        "omit_blocks": [
+          [
+            " .",
+            " .",
+            " ."
+          ]
+        ]
+      },
+      "basica-fn": {
+        "items": [
+          "basica-fn"
+        ],
+        "format": "bas"
+      },
+      "quick-fn": {
+        "items": [
+          "quick-fn"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          4
+        ]
+      },
+      "quick-fn-use": {
+        "items": [
+          "quick-fn"
+        ],
+        "item_rows": [
+          5,
+          9
+        ],
+        "format": "bas",
+        "omit_blocks": [
+          [
+            " .",
+            " .",
+            " ."
+          ]
+        ]
+      },
+      "quick-str": {
+        "items": [
+          "quick-str"
+        ],
+        "format": "bas"
+      },
+      "call-max": {
+        "items": [
+          "call-max"
+        ],
+        "format": "txt"
+      },
+      "get-max": {
+        "items": [
+          "get-max"
+        ],
+        "format": "bas"
+      },
+      "absolute": {
+        "items": [
+          "absolute"
+        ],
+        "format": "txt"
+      },
+      "interrupt": {
+        "items": [
+          "interrupt"
+        ],
+        "format": "txt"
+      },
+      "include": {
+        "items": [
+          "include"
+        ],
+        "format": "bas",
+        "omit_blocks": [
+          [
+            "  .",
+            "  .",
+            "  ."
+          ]
+        ]
+      },
+      "int5": {
+        "items": [
+          "int5"
+        ],
+        "format": "bas"
+      },
+      "dos-convert": {
+        "items": [
+          "dos-convert"
+        ],
+        "format": "txt"
+      },
+      "cmd-file": {
+        "items": [
+          "cmd-file"
+        ],
+        "format": "bas"
+      },
+      "env-path": {
+        "items": [
+          "env-path"
+        ],
+        "format": "bas"
+      },
+      "path-example": {
+        "items": [
+          "path-example"
+        ],
+        "format": "txt"
+      },
+      "env-set": {
+        "items": [
+          "env-set"
+        ],
+        "format": "bas"
+      },
+      "line-input": {
+        "items": [
+          "line-input"
+        ],
+        "format": "bas"
+      },
+      "base": {
+        "items": [
+          "base"
+        ],
+        "format": "bas"
+      }
+    },
+    "0005": {
+      "c-sum": {
+        "items": [
+          "c-sum"
+        ],
+        "format": "c"
+      },
+      "p-sum": {
+        "items": [
+          "p-sum"
+        ],
+        "format": "pas"
+      },
+      "c-branch": {
+        "items": [
+          "c-branch"
+        ],
+        "format": "c"
+      },
+      "struct": {
+        "items": [
+          "struct"
+        ],
+        "format": "c"
+      },
+      "prog1": {
+        "items": [
+          "prog1"
+        ],
+        "format": "c"
+      },
+      "operator-list": {
+        "items": [
+          "operator-list"
+        ],
+        "format": "txt"
+      },
+      "ternary": {
+        "items": [
+          "ternary"
+        ],
+        "format": "c"
+      },
+      "max": {
+        "items": [
+          "max"
+        ],
+        "format": "c"
+      },
+      "macro-left": {
+        "items": [
+          "macro-left"
+        ],
+        "format": "asm"
+      },
+      "macro-right": {
+        "items": [
+          "macro-right"
+        ],
+        "format": "asm"
+      },
+      "assignment": {
+        "items": [
+          "assignment"
+        ],
+        "format": "txt"
+      },
+      "exception-a": {
+        "items": [
+          "exception-a"
+        ],
+        "format": "ada"
+      },
+      "exception-b": {
+        "items": [
+          "exception-b"
+        ],
+        "format": "ada"
+      },
+      "exception-c": {
+        "items": [
+          "exception-c"
+        ],
+        "format": "ada"
+      },
+      "mail-code": {
+        "items": [
+          "mail-code"
+        ],
+        "format": "ada"
+      },
+      "task-code": {
+        "items": [
+          "task-code"
+        ],
+        "format": "txt"
+      },
+      "x": {
+        "items": [
+          "x"
+        ],
+        "format": "txt"
+      },
+      "abc": {
+        "items": [
+          "abc"
+        ],
+        "format": "txt"
+      },
+      "evaluate-one": {
+        "items": [
+          "evaluate-one"
+        ],
+        "format": "txt"
+      },
+      "evaluate-two": {
+        "items": [
+          "evaluate-two"
+        ],
+        "format": "txt"
+      },
+      "reorder": {
+        "items": [
+          "reorder"
+        ],
+        "format": "txt"
+      },
+      "blocks-ex": {
+        "items": [
+          "blocks-ex"
+        ],
+        "format": "txt"
+      }
+    },
     "0008": {
       "figcode": {
         "items": [
@@ -103,10 +398,153 @@
         "format": "bas"
       }
     },
+    "0010": {
+      "basic": {
+        "items": [
+          "basic"
+        ],
+        "format": "bas"
+      },
+      "asm2": {
+        "items": [
+          "asm2"
+        ],
+        "format": "asm",
+        "omit_rows": [
+          "Addr Obj-Code  Line *** Source Statement ***"
+        ],
+        "scan_assembly_columns": {
+          "prefix": "[ 0-9A-F]{14} *(?P<ordinal>\\d+) ",
+          "first": 10,
+          "step": 10,
+          "rows": 35
+        }
+      },
+      "asm3": {
+        "items": [
+          "asm3"
+        ],
+        "format": "asm",
+        "omit_rows": [
+          "Addr Obj-Code  Line *** Source Statement ***"
+        ],
+        "scan_assembly_columns": {
+          "prefix": "[ 0-9A-F]{14} *(?P<ordinal>\\d+) ",
+          "first": 10,
+          "step": 10,
+          "rows": 45
+        }
+      }
+    },
+    "0011": {
+      "list": {
+        "items": [
+          "list"
+        ],
+        "format": "txt"
+      },
+      "home": {
+        "items": [
+          "home"
+        ],
+        "format": "txt"
+      },
+      "first": {
+        "items": [
+          "first"
+        ],
+        "format": "txt",
+        "omit_rows": [
+          "①"
+        ]
+      },
+      "second": {
+        "items": [
+          "second"
+        ],
+        "format": "txt",
+        "omit_rows": [
+          "②"
+        ]
+      },
+      "rom": {
+        "items": [
+          "rom"
+        ],
+        "format": "txt"
+      }
+    },
     "0020": {
       "tape-dir": {
         "items": [
           "a"
+        ],
+        "format": "bas"
+      }
+    },
+    "0024": {
+      "line140": {
+        "items": [
+          "line140"
+        ],
+        "format": "bas"
+      },
+      "cycle": {
+        "items": [
+          "cycle"
+        ],
+        "format": "bas"
+      },
+      "pc1": {
+        "items": [
+          "pc1"
+        ],
+        "format": "bas"
+      },
+      "apple1": {
+        "items": [
+          "apple1"
+        ],
+        "format": "bas",
+        "basic_checksum_prefix": true
+      },
+      "pc2": {
+        "items": [
+          "pc2"
+        ],
+        "format": "bas"
+      },
+      "apple2": {
+        "items": [
+          "apple2"
+        ],
+        "format": "bas",
+        "basic_checksum_prefix": true
+      },
+      "pc3": {
+        "items": [
+          "pc3"
+        ],
+        "format": "bas"
+      },
+      "apple3": {
+        "items": [
+          "apple3"
+        ],
+        "format": "bas",
+        "basic_checksum_prefix": true
+      }
+    },
+    "0026": {
+      "p181x6": {
+        "items": [
+          "p181x6"
+        ],
+        "format": "lsp"
+      },
+      "p187x2": {
+        "items": [
+          "p187x2"
         ],
         "format": "bas"
       }

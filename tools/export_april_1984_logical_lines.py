@@ -36,6 +36,12 @@ def logical_text(items, unit):
             text = text.replace(old, decision['replacement'])
         elif decision['decision'] not in ('Keep', 'Uncertain'):
             raise ValueError('Unknown decision')
+    for block in unit.get('omit_blocks', []):
+        framed = '\n' + text + '\n'
+        target = '\n' + '\n'.join(block) + '\n'
+        if not block or framed.count(target) != 1:
+            raise ValueError(f'Printed block missing or ambiguous: {block!r}')
+        text = framed.replace(target, '\n')[1:-1]
     rows = text.split('\n')
     for console_row in unit.get('omit_rows', []):
         if rows.count(console_row) != 1:
