@@ -2282,7 +2282,8 @@
             "match": "STRUC-\nTURE",
             "replacement": "STRUCTURE"
           }
-        ]
+        ],
+        "boundary_review": "Keep 7 internal breaks. Each quoted command occupies a separate row."
       },
       "conditional-loop": {
         "format": "txt",
@@ -2311,11 +2312,13 @@
             "match": "증\n    가시키고",
             "replacement": "증가시키고"
           }
-        ]
+        ],
+        "boundary_review": "Keep 14 internal breaks. Asterisks introduce separate explanatory comments between commands. SKIP and DO Process A occupy distinct branches."
       },
       "nested-conditions-example": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 8 internal breaks. Indentation pairs each ELSE and ENDIF with its IF."
       },
       "output-five-examples": {
         "format": "txt",
@@ -2324,7 +2327,8 @@
             "match": "＋\n   ＋Address",
             "replacement": "＋ ＋Address"
           }
-        ]
+        ],
+        "boundary_review": "Keep 4 internal breaks. Circled numbers identify five separate commands."
       },
       "sample-command-file": {
         "format": "txt",
@@ -2333,7 +2337,8 @@
             "match": "?’\n To Decision",
             "replacement": "?’ To Decision"
           }
-        ]
+        ],
+        "boundary_review": "Keep 55 internal breaks. Each opening prose row carries its own comment marker. The repeated question-mark commands produce separate output rows, and the nested branches have distinct closing commands."
       },
       "selection-meal-example": {
         "format": "txt",
@@ -2351,7 +2356,8 @@
             "match": "2.\n  OR.",
             "replacement": "2. OR."
           }
-        ]
+        ],
+        "boundary_review": "Keep 4 internal breaks. The condition, branch bodies, optional ELSE and final ENDIF each occupy a row."
       },
       "while-loop": {
         "format": "txt",
@@ -2380,7 +2386,8 @@
             "match": "되\n    돌아",
             "replacement": "되돌아"
           }
-        ]
+        ],
+        "boundary_review": "Keep 16 internal breaks. Comment markers distinguish annotations from commands. The increment precedes the loop terminator."
       }
     },
     "0023": {
@@ -3359,7 +3366,8 @@
       },
       "raccoon-hex": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 123 internal breaks. All 124 row addresses advance by twelve bytes from 554A through 5B0E."
       }
     },
     "0032": {
@@ -3633,7 +3641,8 @@
       },
       "happy-monitor": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 4 internal breaks. Two monitor commands frame the sound dump. The addressed output starts at 0303, 0308 and 0310."
       },
       "happy-shape": {
         "format": "txt",

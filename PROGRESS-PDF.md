@@ -9352,3 +9352,10 @@ dump, and four function-key examples. Verified every eight-byte address
 step in the 160-row function-key dump. The loader's last row starts at
 A477, a separately addressed patch. All 196 May exports matched the
 previously checked reader export byte for byte.
+
+May 1984 articles 0022, 0031 and 0032. Recorded 235 Keep boundaries
+across seven command-file examples, the raccoon hex table and the Happy
+Words sound monitor session. SAMPLE.CMD prefixes each introductory
+comment row with an asterisk and uses separate question-mark commands
+for blank display lines. Checked all 124 raccoon row addresses at
+twelve-byte intervals. All 196 May exports matched the prior build.
