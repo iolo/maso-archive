@@ -7285,3 +7285,11 @@ between source rows. The source numbers increase across the restored
 columns, including in the listings with variable numbering increments.
 Article 0016 also has 46 addressed rows containing only object bytes.
 The regenerated October reader matched the previous export byte for byte.
+
+October 1987 articles 0002, 0005, 0007, 0013, 0016, 0019, 0020,
+0037, 0038 and 0044, 22 command, source and output examples. Keep 67
+boundaries. The RUN prompt and input response occupy separate rows.
+The two graphics examples each give a literal call followed by a
+variable-based example. The STAR output repeats a complete record on
+every row. The regenerated October reader matched the prior export
+byte for byte.

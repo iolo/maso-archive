@@ -50,6 +50,13 @@
         "item_rows": [
           2,
           4
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "  ]RUN\n  ?1,2,3",
+            "reason": "RUN starts the program. The question mark on the next row prompts for the three input values."
+          }
         ]
       },
       "read": {
@@ -466,13 +473,27 @@
         "items": [
           "sortd"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "sort d↵ 또는 sort D↵\n〈6개의 정수를 입력시킨다.〉",
+            "reason": "The command row gives two spellings. The bracketed row instructs the operator what to enter."
+          }
+        ]
       },
       "sortn": {
         "items": [
           "sortn"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "sort n↵ 또는 sort N↵\n〈6개의 스트링을 입력시킨다.〉",
+            "reason": "The command row gives two spellings. The bracketed row instructs the operator what to enter."
+          }
+        ]
       },
       "eof": {
         "items": [
@@ -551,7 +572,14 @@
         "items": [
           "msc"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "msc program ;\nlink program, COBLIB.LIB",
+            "reason": "The two commands invoke the compiler and linker in sequence."
+          }
+        ]
       }
     },
     "0007": {
@@ -667,7 +695,14 @@
           "BLOAD TO",
           "BLOAD 화일명"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "BLOAD TO\nBLOAD 화일명",
+            "reason": "Each BLOAD starts a command with its own file argument."
+          }
+        ]
       },
       "msx-receive": {
         "region": "usage",
@@ -910,7 +945,14 @@
         "items": [
           "reset"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "front←0;\nrear←0;",
+            "reason": "Each row assigns a value to a separate queue index and ends with a semicolon."
+          }
+        ]
       },
       "get": {
         "items": [
@@ -946,19 +988,40 @@
         "items": [
           "tests"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "• if front = rear then Queue_Empty;\n• if (rear+1) mod 8 = front then Queue_Full;",
+            "reason": "Each bullet gives a complete condition and its queue state."
+          }
+        ]
       },
       "init0": {
         "items": [
           "init0"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "front ← 0;\nrear ← 0;",
+            "reason": "Each row assigns a value to a separate queue index and ends with a semicolon."
+          }
+        ]
       },
       "init1": {
         "items": [
           "init1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "front ← 1;\nrear ← 1;",
+            "reason": "Each row assigns a value to a separate queue index and ends with a semicolon."
+          }
+        ]
       },
       "incfront": {
         "items": [
@@ -1361,7 +1424,14 @@
         "items": [
           "edit"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "20행 : HIMEM $9540\n46행 : ORG $9390\n142행 : ORG $9540\n187행 : BEQ MAINEND",
+            "reason": "Each correction begins with the number of the source row to edit."
+          }
+        ]
       },
       "add": {
         "items": [
@@ -1398,7 +1468,14 @@
         "scan_assembly_columns": {
           "prefix": "(?:〈RETURN〉 |(?=BLOAD))",
           "rows": 2
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "BLOAD SCREEN HARDCOPY NO GR\n〈RETURN〉 CALL 37776",
+            "reason": "The printed return separates BLOAD from the following CALL command."
+          }
+        ]
       },
       "ngmon": {
         "items": [
@@ -1608,6 +1685,13 @@
             "suffix": "〈RETURN〉",
             "count": 2
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A〉M80, =SECT / R\nA〉L80 SECT / N, SECT / E",
+            "reason": "Both the assembler and linker invocations start at a drive prompt."
+          }
         ]
       },
       "cmd": {
@@ -1683,7 +1767,14 @@
         "scan_assembly_columns": {
           "prefix": "(?:예 : |     )",
           "rows": 2
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "예 : Draw(‘C11BM128,24G24D48’)\n     X := ‘R96H24U48’; Draw(X)",
+            "reason": "The first example calls the procedure with a literal. The second assigns a string and calls the procedure with that variable."
+          }
+        ]
       },
       "playex": {
         "items": [
@@ -1693,7 +1784,14 @@
         "scan_assembly_columns": {
           "prefix": "(?:예 : |     )",
           "rows": 2
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "예 : Play(‘CDEFGAB’)\n     X := ‘CDEFGAB’; Play(X)",
+            "reason": "The first example calls the procedure with a literal. The second assigns a string and calls the procedure with that variable."
+          }
+        ]
       },
       "p1": {
         "items": [
@@ -2422,7 +2520,14 @@
         "items": [
           "mon"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "]CALL-151\n*D000<D000.FFFFM\n*C083\nC083- 00\n*C083:1E\n*FBDD:A9 A0 85\n*FBE0:FF A5 FF A8 8D 30 C0 88\n*FBE8:D0 FD C6 FF D0 F3 60",
+            "reason": "CALL enters the monitor. The asterisks mark commands and the C083 response occupies a separate row."
+          }
+        ]
       },
       "pitch": {
         "items": [
@@ -2439,6 +2544,13 @@
           {
             "suffix": " 〈RETURN〉",
             "count": 3
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "HCOLOR=3:FOR X=0 TO 279:HPLOT X,0 TO X,159:NEXT\nHGR2\nGR",
+            "reason": "A printed return terminates each graphics command row."
           }
         ]
       },
@@ -2722,13 +2834,27 @@
         "items": [
           "out1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Command: (MEM)\n\nNodes:       1024\nFree nodes:  467\nSegments:    2\nAllocate:    512\nCollections: 4\nFree heap:   29996\nnil",
+            "reason": "The command, blank separator, labeled memory statistics and final nil result form separate display rows."
+          }
+        ]
       },
       "out2": {
         "items": [
           "out2"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Command: (mem)\n\nNodes:       2560\nFree nodes:  279\nSegments:    5\nAllocate:    512\nCollections: 19\nSwap-ins:    0\nPage file:   504\nFree heap:   2752\nnil",
+            "reason": "The command, blank separator, labeled memory statistics and final nil result form separate display rows."
+          }
+        ]
       },
       "atom": {
         "items": [
@@ -2772,13 +2898,27 @@
         "items": [
           "tmpl"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "BL:NAME C010000\nAREA    N015002",
+            "reason": "Each template row names a field and supplies its format."
+          }
+        ]
       },
       "stars": {
         "items": [
           "stars"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "STAR      449.03\nSTAR      449.03\nSTAR      449.03\nSTAR      449.03\nSTAR      449.03\nSTAR      449.03\nSTAR      449.03\nSTAR      449.03\nSTAR      449.03\nSTAR      449.03\nSTAR      449.03\nSTAR      449.03\nSTAR      449.03\nSTAR      449.03\nSTAR      449.03",
+            "reason": "Every STAR row repeats the same complete name and area record."
+          }
+        ]
       },
       "loss": {
         "items": [
@@ -2797,7 +2937,14 @@
         "items": [
           "total"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Command: (LOAD \"LOSS\")\nC:LOSS\n\nCommand: LOSS\nSELECT BOUNDRY:\nArea = 15600.0000, Perimeter = 500.0000\n\nUSE RATE = 34.54%\nLOSS RATE = 65.46%",
+            "reason": "Separate prompts and responses record loading and running LOSS. The report gives use and loss rates on separate rows."
+          }
+        ]
       },
       "stairs": {
         "items": [
@@ -2935,7 +3082,14 @@
         "items": [
           "cmd"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "HP  → NKP\nTHP → NKP G",
+            "reason": "The two mappings have distinct inputs and outputs."
+          }
+        ]
       }
     },
     "0050": {
