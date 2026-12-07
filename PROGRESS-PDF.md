@@ -9837,3 +9837,9 @@ indentation to pair conditions and channel inputs with their outputs.
 Return marks delimit keyboard submissions even where the same bytes
 appear in different groups in the assembler report. The February reader
 matched its preceding export.
+
+February 1985 article 0038, Pascal examples. Reviewed declarations,
+control structures, INLINE instruction rows, and source/output pairs.
+Each result in listings 1–3 matches a separate writeln call. The INLINE
+examples keep the individual assembly instructions on separate rows
+within the Pascal call. The February reader matched its preceding build.

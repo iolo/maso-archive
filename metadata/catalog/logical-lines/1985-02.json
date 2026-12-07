@@ -2992,14 +2992,16 @@
           "const86-example"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each definition has a name, a value or type, and its own terminating semicolon."
       },
       "type87-example": {
         "blocks": [
           "type87-example"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each definition has a name, a value or type, and its own terminating semicolon."
       },
       "var87-example": {
         "blocks": [
@@ -3020,42 +3022,48 @@
           "compound87-example"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The block delimiters frame separately indented executable statements or a statement placeholder."
       },
       "repeat87-example": {
         "blocks": [
           "repeat87-example"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The block delimiters frame separately indented executable statements or a statement placeholder."
       },
       "while87-example": {
         "blocks": [
           "while87-example"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The loop header ends with DO and its indented body follows on a separate row."
       },
       "for87-up": {
         "blocks": [
           "for87-up"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The loop header ends with DO and its indented body follows on a separate row."
       },
       "for87-down": {
         "blocks": [
           "for87-down"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The loop header ends with DO and its indented body follows on a separate row."
       },
       "if87-example": {
         "blocks": [
           "if87-example"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each alternative has a distinct branch row. Indentation or an explicit case label identifies the associated statement."
       },
       "case87-example": {
         "blocks": [
@@ -3063,42 +3071,48 @@
           "case88-end"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each alternative has a distinct branch row. Indentation or an explicit case label identifies the associated statement."
       },
       "bits88-declarations": {
         "blocks": [
           "bits88-declarations"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each row declares one named routine with its own parameter list and terminating semicolon."
       },
       "shift88-declarations": {
         "blocks": [
           "shift88-declarations"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each row declares one named routine with its own parameter list and terminating semicolon."
       },
       "bytes88-declarations": {
         "blocks": [
           "bytes88-declarations"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each row declares one named routine with its own parameter list and terminating semicolon."
       },
       "list1-code": {
         "blocks": [
           "list1-code"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Blank lines separate the program heading, declarations and body. Each assignment or procedure call occupies a distinct row between begin and end."
       },
       "list1-output": {
         "blocks": [
           "list1-output"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The shell invocation opens the transcript. Each following result corresponds to a separate writeln call in the paired source."
       },
       "binary88-before": {
         "blocks": [
@@ -3126,21 +3140,24 @@
           "move88-declarations"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each row declares one named routine with its own parameter list and terminating semicolon."
       },
       "list2-code": {
         "blocks": [
           "list2-code"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Blank lines separate the program heading, declarations and body. Each assignment or procedure call occupies a distinct row between begin and end."
       },
       "list2-output": {
         "blocks": [
           "list2-output"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The shell invocation opens the transcript. Each following result corresponds to a separate writeln call in the paired source."
       },
       "length89-declaration": {
         "blocks": [
@@ -3196,14 +3213,16 @@
           "list3-code"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Blank lines separate the program heading, declarations and body. Each assignment or procedure call occupies a distinct row between begin and end."
       },
       "list3-output": {
         "blocks": [
           "list3-output"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The shell invocation opens the transcript. Each following result corresponds to a separate writeln call in the paired source."
       },
       "close89-declaration": {
         "blocks": [
@@ -3273,7 +3292,8 @@
           "wait90-example"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The omission markers, two constant definitions and complete WAIT call occupy separate rows."
       },
       "memavail90-declaration": {
         "blocks": [
@@ -3308,28 +3328,32 @@
           "inline91-example"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Within INLINE, each new instruction starts its own row with a quoted mnemonic. The aligned continuation rows preserve the instruction boundaries inside one Pascal call."
       },
       "list5-code": {
         "blocks": [
           "list5-code"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Within INLINE, each new instruction starts its own row with a quoted mnemonic. The aligned continuation rows preserve the instruction boundaries inside one Pascal call."
       },
       "ports91-example": {
         "blocks": [
           "ports91-example"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each source row ends a separate statement with a semicolon."
       },
       "redirect91-example": {
         "blocks": [
           "redirect91-example"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each source row ends a separate statement with a semicolon."
       },
       "list6-program": {
         "blocks": [
@@ -3506,7 +3530,8 @@
           "list9-output"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The five iteration counts and results correspond to five passes through the loop. The shell prompts and blank separator delimit the run."
       },
       "module97-command": {
         "blocks": [
@@ -3553,7 +3578,8 @@
           "list10-output"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The invocation precedes one arithmetic result from writeln, then a blank row and the next shell prompt."
       },
       "list11-program": {
         "blocks": [
@@ -3582,7 +3608,8 @@
           "io102-example"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each source row ends a separate statement with a semicolon."
       },
       "link102-command": {
         "blocks": [
