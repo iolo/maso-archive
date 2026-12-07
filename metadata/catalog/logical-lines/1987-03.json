@@ -1021,7 +1021,14 @@
         "items": [
           "addr"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "BIT $20      24 20\nBIT $1234    2C 34 12",
+            "reason": "The two BIT addressing modes have separate operands and machine encodings."
+          }
+        ]
       },
       "onerr-list": {
         "items": [
@@ -1070,7 +1077,14 @@
         "scan_assembly_columns": {
           "prefix": "(?:[0-9A-F]{2} +)+",
           "rows": 3
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "AD 50 03   LDA $0350\n2C 51 03   BIT $0351\nF0 20      BEQ $0348",
+            "reason": "LDA, BIT and BEQ have separate opcode rows."
+          }
+        ]
       },
       "fig5-a": {
         "items": [
@@ -1083,25 +1097,53 @@
         },
         "omit_rows": [
           "A"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A\n18     CLC\n24     DFB $24\n38     SEC\n65 50  ADC $50",
+            "reason": "The panel label precedes four source rows. DFB emits a byte on its own row even though one execution path consumes the following SEC byte as its operand."
+          }
         ]
       },
       "fig5-a1": {
         "items": [
           "fig5-a1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "300G → 0300-  18     CLC\n       0301-  24 38  BIT $38\n       0303-  65 50  ADC $50",
+            "reason": "From entry 0300 the three disassembled instructions begin at 0300, 0301 and 0303."
+          }
+        ]
       },
       "fig5-a2": {
         "items": [
           "fig5-a2"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "302G → 0302-  38     SEC\n       0303-  65 50  ADC $50",
+            "reason": "From entry 0302 the SEC and ADC instructions start at successive addresses."
+          }
+        ]
       },
       "fig5-b": {
         "items": [
           "fig5-b"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B\n300G → 0300-  18     CLC\n       0301-  90 01  BCC $0304\n303G → 0303-  38     SEC\n       0304-  65 50  ADC $50",
+            "reason": "The panel label precedes addressed instruction rows. Arrows mark the two entry points."
+          }
+        ]
       },
       "int1": {
         "items": [
@@ -1137,7 +1179,14 @@
         "scan_assembly_columns": {
           "prefix": "(?:[0-9A-F]{2} +)+",
           "rows": 2
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "4E 01 05  LSR $0501\n6E 00 05  ROR $0500",
+            "reason": "LSR and ROR are separate instructions operating on successive bytes of the value."
+          }
+        ]
       }
     },
     "0010": {

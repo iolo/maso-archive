@@ -6960,3 +6960,9 @@ the input and the first listing, then lines 13–15 in the expanded memo.
 The editor numbers establish these breaks. Commands, status messages
 and returning prompts occupy separate rows. All 16 March reader
 projections matched after regeneration.
+
+March 1987 article 0009, seven assembly and disassembly examples.
+Keep 15 boundaries. In figure 5A the SEC byte is an operand when
+execution starts at 0300 and an instruction when it starts at 0302.
+The source directive and SEC have separate rows, and both disassemblies
+show their own instruction addresses. All 16 March reader projections matched.
