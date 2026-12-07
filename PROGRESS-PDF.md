@@ -5864,3 +5864,13 @@ continue conditions. Across the volume's C and header exports, all
 17 Keep and one Uncertain where the restored AUTO-PATH text has two
 backslashes before the next argument. Regeneration reproduced all 19
 December article projections.
+
+Collection check for explicit C source continuations. Across 559 C
+exports, 334 C++ exports and 29 headers, 19 rows end in a literal
+backslash. The June 1987 article 0008 pilot accounts for one Keep.
+December 1992 articles 0011 and 0023 account for the other 18 decisions
+above. This check covers literal backslashes at the end of restored
+rows. Separately, the August 1991 page 220 Figure 7 and September 1991
+page 255 Listing 1 BASIC recipes already preserve their unnumbered
+statements. Regeneration reproduced all 24 reader article projections
+across those two volumes.
