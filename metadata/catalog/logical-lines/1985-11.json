@@ -1723,7 +1723,8 @@
             "match": "      LINE$=\"SO, IF RESTARTING WANTED, HIT [RETURN] !IF NOT,\n      HIT ANY OTHER KEYs & [RETURN] !\":GOSUB *TYPWRT",
             "replacement": "      LINE$=\"SO, IF RESTARTING WANTED, HIT [RETURN] !IF NOT, HIT ANY OTHER KEYs & [RETURN] !\":GOSUB *TYPWRT"
           }
-        ]
+        ],
+        "boundary_review": "Keep the boundaries between all twenty source panels on pages 190–195. The grammar diagram continues with separately marked ! rows. FR=VAL(FR$) ends before the range check, and the error-routines heading ends before *ERRMSG. The two recorded joins within panels complete quoted strings. Standalone labels and IF*, ELSE* and ENDIF* directives retain their rows."
       }
     },
     "0010": {

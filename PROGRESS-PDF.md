@@ -10214,3 +10214,9 @@ November 1985 article 0043, page 61. The Pascal editor INSERT prompt
 uses two hanging indents within bracketed key descriptions. Joined the
 DEL description to “Line” and the ESC key to “Escapes”. Verified that
 only these two breaks changed in the November reader export.
+
+November 1985 article 0008, listing 5. Checked all nineteen transitions
+between the twenty source panels on pages 190–195. The range check
+starts a new instruction after the FR assignment. The final panel begins
+with the ERRMSG label after the preceding heading. Kept these boundaries
+and verified the two existing string joins in the reader build.
