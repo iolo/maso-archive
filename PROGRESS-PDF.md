@@ -4935,3 +4935,19 @@ consistent with the earlier JR operands. Other unusual readings remain
 in place, including S013110 on page 211 and CALL 01000 on page 212.
 The right edge of two comment rows at S02900 on page 210 is faint. The
 final letters in TO and AND are inferred. Pages 213–218 remain open.
+
+The September 1984 article 0030 mini-monitor transcription covers all 24
+panels on printed pages 207–218, through the final END directive. The
+catalog retains 1,718 physical rows. Two joins and the exclusion of one
+terminal login notification yield 1,715 logical source lines. The login
+appears between two CRT40 data rows on page 213 and remains in the panel
+transcript. On page 217 the command prompt string continues with KEYIN
+ANY KEY on the next printed row. The following DB starts a new statement.
+
+The 24 region IDs, their order, and the image digests were checked against
+the archived article and published crops. This is a source transcription.
+Assembly and execution remain unverified. For review, page 213 prints
+SETBPC in the command table while its routine starts SETBKP. The PROM64
+OUT operand on page 216 reads (44H0,A with an indistinct closing glyph.
+The unresolved quotation on the EROR1 string and clipped MASTE comment on
+page 218 retain the visible text.

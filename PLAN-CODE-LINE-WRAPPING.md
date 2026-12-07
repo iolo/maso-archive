@@ -139,3 +139,9 @@ screen. Each of the three pages of listing 13 points to its transmit
 program, and each of the three pages of listing 14 to its receive program.
 A region match locates a transcription for inspection. Figures with partial
 overlap or transcriptions on another page still need article-level review.
+
+September 1984 article 0030's mini-monitor now spans all 24 original
+listing panels. Its catalog records the page 212 comment join, the page
+217 quoted-string join, and a terminal login printed inside the page 213
+data table. The figure audit still identifies image-only listings in
+September articles 0032, 0033, 0034, 0040, and 0043.
