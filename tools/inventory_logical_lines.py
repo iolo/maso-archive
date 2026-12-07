@@ -357,29 +357,39 @@ def reader_inventory(data, projection):
                     if decision and counts[pair] == recipe_counts[pair] == 1:
                         reviewed.append(dict(before_row=row, decision=decision))
                 layout = recipe.get('scan_assembly_columns', {})
+                numbered_passages = []
                 if layout.get('first') == 1 and layout.get('rows') == len(lines):
                     prefix = re.compile(layout['prefix'])
+                    printed_ordinals = layout.get('printed_ordinals', {})
                     for index, boundary in enumerate(recipe['boundaries']):
                         if boundary.get('decision') not in ('Keep', 'Uncertain'):
                             continue
                         printed = boundary['match'].split('\n')
-                        if len(printed) != 2 or 'ordinal' not in prefix.groupindex:
+                        if len(printed) < 2 or 'ordinal' not in prefix.groupindex:
                             continue
-                        left, right = (prefix.match(line) for line in printed)
-                        if not left or not right:
+                        matches = [prefix.match(line) for line in printed]
+                        if not all(matches):
                             continue
-                        row = int(right['ordinal'])
-                        if not 2 <= row <= len(lines) or int(left['ordinal']) != row - 1:
+                        first = int(matches[0]['ordinal'])
+                        last = first + len(printed) - 1
+                        if not 1 <= first <= last <= len(lines):
                             continue
-                        source_pair = [line[layout.get('source_column', m.end()):]
-                                  for line, m in zip(printed, (left, right))]
-                        if lines[row - 2:row] == source_pair:
-                            reviewed.append(dict(before_row=row, decision=boundary['decision'],
-                                                 boundary_index=index))
+                        for n, line, match in zip(range(first, last + 1), printed, matches):
+                            ordinal = printed_ordinals.get(str(n), n)
+                            start = layout.get('source_column', match.end())
+                            if int(match['ordinal']) != ordinal or line[start:] != lines[n - 1]:
+                                break
+                        else:
+                            if len(printed) == 2:
+                                reviewed.append(dict(before_row=last, decision=boundary['decision'],
+                                                     boundary_index=index))
+                            elif len(printed) < len(lines):
+                                numbered_passages.append(dict(first_row=first, last_row=last,
+                                                              boundary_index=index, decision=boundary['decision']))
                 # A longer match can explain just one break inside its context.
                 # Record the passage and its recipe entry without inferring each edge.
                 padded = '\n' + '\n'.join(lines) + '\n'
-                passages = []
+                passages = numbered_passages
                 if recipe.get('indexed_fortran') and len(listing['blocks']) == 1:
                     block_id = listing['blocks'][0]
                     corrections = read((data / 'source' / source['package']).with_name('corrections.json'))

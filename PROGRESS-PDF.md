@@ -10484,3 +10484,10 @@ checking the entire reconstructed source against each reader export.
 October CURFIT rows 4–5 continue the DIMENSION declaration in column
 six. Rows 49–50 separate the prompt FORMAT from the following READ.
 The inventory preserves the printed row ranges for all seven decisions.
+
+March 1993, March 1995 and July 1995 numbered printout excerpts.
+Matched every printed ordinal and its remaining source text for 23
+additional Keep records. The March 1995 Soundex header prints 004 twice.
+The catalog identifies the second occurrence as source row 5, and the
+two declarations match their respective exported rows. Recorded that
+boundary and the numbered passages without changing the source text.
