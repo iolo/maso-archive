@@ -8374,3 +8374,12 @@ October 1984 article 0019, square-root example, keeps the assignment
 to S, the WRITE and the labeled FORMAT on separate rows. The marker A
 in the next row continues that FORMAT. Checked that the two sets of
 boundary decisions are disjoint in the 7,742-export reader audit.
+
+Collection C and C++ review, adjacent preprocessing directives. March
+1985 article 0028 includes bdscio.h and dio.h on successive lines.
+April 1987 article 0023 defines each ASCII control character separately.
+The audit records 597 Keep boundaries in 114 exports across 15 volumes
+where both rows contain a complete include or literal macro definition.
+Checked that a trailing backslash, an unclosed comment, an incomplete
+header name and a function-like macro fall outside this rule. The reader
+audit passed across 7,742 paper exports.
