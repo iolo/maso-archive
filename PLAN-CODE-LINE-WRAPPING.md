@@ -443,3 +443,20 @@ the figure also links to the export using that crop. This identified
 81 additional figure records across 12 volumes, including six March
 1984 article 0019 dump and screen-code panels. Regenerated the inventory
 of 12,830 figures and verified that existing associations survived.
+
+## Collection logical-line pass completed
+
+The final inventory covers 7,756 paper exports in 1,024 article witnesses
+across 43 dated volumes. The 3,794 scan and 3,962 PDF exports account
+for 289,995 Keep and 923 Uncertain internal boundaries after joins.
+Each regenerated export matched the reader projection and its audited
+digest. The production reader build, full volunteer reader package
+check and eight logical-line regression tests passed.
+
+The mapped-region reconciliation in PROGRESS-PDF.md includes the
+image-only listing panels and the dispositions for annotations and
+reference material. The figure inventory retains the archive links
+for these decisions. The September 1984 애플 한글 dump retains all
+1,088 addressed boundaries and its two unverified glyph notes.
+CDs served as verification material. Future paper restorations can
+reuse the same review and export checks.
