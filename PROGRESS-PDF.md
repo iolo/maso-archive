@@ -9182,3 +9182,11 @@ November and December 1983 numbered BASIC review. Recorded 1,679 Keep
 boundaries in 35 November listings and eight in two December listings.
 Every reviewed export has an increasing BASIC statement number on each
 row. All 198 rebuilt downloads matched their collection reader entries.
+
+November 1983 articles 0029, 0031, 0034, 0037, 0038, 0040 and 0041.
+Recorded 109 Keep boundaries in 26 examples. The control structures
+use indentation to show loop bodies and nested branches. The sorting
+transcripts separate numbered inputs from the result with a blank row.
+Menu choices, flowchart steps, spreadsheet inputs and PIO modes each
+retain their distinct rows. All 107 rebuilt November entries matched
+the collection reader.

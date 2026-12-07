@@ -8821,28 +8821,32 @@
           "demo"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 2 internal breaks. The program heading, BEGIN and END occupy separate rows."
       },
       "if-simple": {
         "blocks": [
           "if-simple"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 2 internal breaks. The condition and its two indented branches occupy separate rows."
       },
       "if-compound": {
         "blocks": [
           "if-compound"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 8 internal breaks. Each branch has its own BEGIN and END around the indented body."
       },
       "if-nested": {
         "blocks": [
           "if-nested"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 5 internal breaks. The second IF is indented inside the first ELSE branch."
       },
       "quadratic-program": {
         "blocks": [
@@ -8877,21 +8881,24 @@
           "repeat-template"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 2 internal breaks. REPEAT and UNTIL delimit the body."
       },
       "repeat-example": {
         "blocks": [
           "repeat-example"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 3 internal breaks. Two distinct assignments fall between REPEAT and UNTIL."
       },
       "while-template": {
         "blocks": [
           "while-template"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 1 internal breaks. The statement is indented beneath WHILE."
       },
       "convert-start": {
         "blocks": [
@@ -8917,49 +8924,56 @@
           "fortran-increasing"
         ],
         "format": "f",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 2 internal breaks. The DO header targets the labeled CONTINUE after the body."
       },
       "basic-increasing": {
         "blocks": [
           "basic-increasing"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 2 internal breaks. FOR and NEXT delimit the loop body."
       },
       "pascal-decreasing": {
         "blocks": [
           "pascal-decreasing"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 1 internal breaks. The statement is the body of the preceding DOWNTO loop."
       },
       "fortran-decreasing": {
         "blocks": [
           "fortran-decreasing"
         ],
         "format": "f",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 2 internal breaks. The DO header targets the labeled CONTINUE after the body."
       },
       "case-template": {
         "blocks": [
           "case-template"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 8 internal breaks. Each branch has a label and indented statement. The omission marker and END occupy separate rows."
       },
       "case-toll-example": {
         "blocks": [
           "case-toll-example"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 9 internal breaks. Each vehicle class introduces its own toll assignment."
       },
       "if-toll-example": {
         "blocks": [
           "if-toll-example"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 6 internal breaks. Each condition introduces a separate toll assignment."
       }
     },
     "0030": {
@@ -9076,7 +9090,8 @@
           "segment-02-line-commands-3-4"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 1 internal breaks. Each graphics command row sets a color before drawing its line."
       },
       "segment-02-hcolor-settings-1-60": {
         "blocks": [
@@ -9134,7 +9149,8 @@
           "segment-02-memory-initialize-commands"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 2 internal breaks. Each row starts a fresh POKE. The first two rows pair commands with colons."
       },
       "segment-02-memory-subroutine-1-140": {
         "blocks": [
@@ -9186,7 +9202,8 @@
           "save-format-keystrokes"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 2 internal breaks. The three inputs open storage, select save and supply the filename."
       },
       "save-inventory-keystrokes": {
         "blocks": [
@@ -9200,14 +9217,16 @@
           "dif-keystrokes"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 6 internal breaks. Each input has its own explanation, from loading the inventory through selecting the range and reloading the DIF file."
       },
       "clear-keystrokes-start": {
         "blocks": [
           "clear-keystrokes-start"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 4 internal breaks. Each clear action has its own field annotation. The final command loads the format file."
       }
     },
     "0035": {
@@ -9658,7 +9677,8 @@
           "program-1-output"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 7 internal breaks. A count prompt precedes numbered input records. A blank row separates them from the sorted result."
       },
       "program-2": {
         "blocks": [
@@ -9678,7 +9698,8 @@
           "program-2-output"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 7 internal breaks. A count prompt precedes numbered input records. A blank row separates them from the sorted result."
       },
       "program-3": {
         "blocks": [
@@ -9705,7 +9726,8 @@
           "program-3-output"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 9 internal breaks. A count prompt precedes numbered input records. A blank row separates them from the sorted result."
       }
     },
     "0038": {
@@ -9714,7 +9736,8 @@
           "segment-01-flowchart-transcript"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 5 internal breaks. Each numbered row is a separate flowchart step."
       },
       "segment-01-generated-basic": {
         "blocks": [
@@ -9742,7 +9765,8 @@
           "segment-01-last-one-menu"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 6 internal breaks. Each menu option ends with its own selection number."
       },
       "segment-02-quic-procedures": {
         "blocks": [
@@ -9793,7 +9817,8 @@
           "disassembled-example"
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 4 internal breaks. Each mnemonic starts a separate instruction, including the two OUT operations."
       },
       "hex-listing": {
         "blocks": [
@@ -9810,7 +9835,8 @@
           "segment-01-pio-modes"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 3 internal breaks. Each row names a different numbered PIO mode."
       },
       "robot-hex": {
         "blocks": [
