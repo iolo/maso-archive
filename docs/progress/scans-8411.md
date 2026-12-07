@@ -574,3 +574,10 @@ program input and the description of the returned record. Each index number
 and name matched its corresponding disk record. All 19 rows matched the
 archived figure transcription and the reader projection. The adjacent numbered
 operation steps describe the algorithm in prose.
+
+### Logical listing clipboard verification · 1984-11
+
+At a 320-pixel viewport, Chromium opened all 27 articles with configured
+logical listings and copied each of their 183 exports using keyboard selection
+and Ctrl+C. The clipboard text matched the displayed code, the decoded download
+matched the display, and its UTF-8 digest matched the local export in every case.
