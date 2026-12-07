@@ -546,3 +546,13 @@ all 155 current exports across 26 articles. Each rendered code block, decoded
 download payload and clipboard string matched its UTF-8 file. This includes
 all 47 additions since the earlier browser pass, including the prose-anchored
 Q&A and text-file examples. Further embedded-region screening remains open.
+
+### 비지캘크 한계의 극복 · November 1984 · pages 181–184
+
+Seven command sequences preserve the keystrokes for DIF save/load, formula
+entry and block transfer. List bullets are removed from command starts.
+Return-key marks and Korean annotations remain. Thirteen companion figures
+preserve the input data, worksheet formulas and screen results row for row,
+including the fifteen addition formulas and fifteen subtraction formulas.
+All 20 exports matched their reader projections. The figure exports were
+also checked against every row of the original native transcription.

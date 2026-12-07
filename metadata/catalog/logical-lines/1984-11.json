@@ -1828,6 +1828,219 @@
         "format": "txt",
         "joins": []
       }
+    },
+    "0023": {
+      "dif-save": {
+        "block": "setup",
+        "rows": [
+          3,
+          6
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "formula-entry": {
+        "block": "setup",
+        "rows": [
+          12,
+          15
+        ],
+        "format": "txt",
+        "joins": [],
+        "prompts": [
+          "•",
+          "•",
+          "•",
+          "•"
+        ]
+      },
+      "dif-load": {
+        "block": "load-procedure",
+        "rows": [
+          5,
+          7
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "save-block1": {
+        "block": "transfer",
+        "rows": [
+          5,
+          9
+        ],
+        "format": "txt",
+        "joins": [],
+        "prompts": [
+          "•",
+          "•",
+          "•",
+          "•",
+          "•"
+        ]
+      },
+      "save-block2": {
+        "block": "transfer",
+        "rows": [
+          11,
+          15
+        ],
+        "format": "txt",
+        "joins": [],
+        "prompts": [
+          "•",
+          "•",
+          "•",
+          "•",
+          "•"
+        ]
+      },
+      "load-block1": {
+        "block": "transfer",
+        "rows": [
+          17,
+          19
+        ],
+        "format": "txt",
+        "joins": [],
+        "prompts": [
+          "•",
+          "•",
+          "•"
+        ]
+      },
+      "load-block2": {
+        "block": "transfer",
+        "rows": [
+          22,
+          25
+        ],
+        "format": "txt",
+        "joins": [],
+        "prompts": [
+          "•",
+          "•",
+          "•",
+          "•"
+        ]
+      },
+      "p181-figure1-text": {
+        "block": "p181-figure1-text",
+        "rows": [
+          1,
+          30
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p182-figure2-text": {
+        "block": "p182-figure2-text",
+        "rows": [
+          1,
+          4
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p182-figure3-text": {
+        "block": "p182-figure3-text",
+        "rows": [
+          1,
+          8
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p182-figure4-text": {
+        "block": "p182-figure4-text",
+        "rows": [
+          1,
+          8
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p182-figure5-text": {
+        "block": "p182-figure5-text",
+        "rows": [
+          1,
+          8
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p183-figure6-text": {
+        "block": "p183-figure6-text",
+        "rows": [
+          1,
+          8
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p183-figure7-text": {
+        "block": "p183-figure7-text",
+        "rows": [
+          1,
+          8
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p183-figure8-1-text": {
+        "block": "p183-figure8-1-text",
+        "rows": [
+          1,
+          8
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p183-figure8-2-text": {
+        "block": "p183-figure8-2-text",
+        "rows": [
+          1,
+          8
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p183-figure8-3-text": {
+        "block": "p183-figure8-3-text",
+        "rows": [
+          1,
+          8
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p183-figure9-text": {
+        "block": "p183-figure9-text",
+        "rows": [
+          1,
+          19
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p184-figure10-text": {
+        "block": "p184-figure10-text",
+        "rows": [
+          1,
+          19
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p184-figure11-text": {
+        "block": "p184-figure11-text",
+        "rows": [
+          1,
+          19
+        ],
+        "format": "txt",
+        "joins": []
+      }
     }
   }
 }
