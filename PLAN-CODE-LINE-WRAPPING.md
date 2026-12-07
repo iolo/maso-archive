@@ -109,3 +109,12 @@ volume's article 0036, bringing that volume to 124 exports. The remaining
 flagged paragraphs include multiple-choice program fragments, console
 transcripts, and tables. Review each in article context before assigning
 a source download. Figure review remains open.
+
+In the March 1984 volume, article 0015 now has separate character-code,
+conversion, and glyph examples. Both paper witnesses preserve the
+syntax-error demonstration and the printed FC-100 line 60 punctuation,
+including adjacent ampersands across a wrap in the DATA list. Article
+0023's three DATA examples retain their printed omissions. The variable
+labels beside them remain in the archive. The reader audit records the
+two Centronics pin columns and the BASIC token lookup table as tables
+and checks their text digests before applying those decisions again.

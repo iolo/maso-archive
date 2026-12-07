@@ -1701,6 +1701,263 @@
         ],
         "format": "bas",
         "pdf_wraps": "conversion-listing-a"
+      },
+      "hex-input": {
+        "blocks": [
+          "bases-c"
+        ],
+        "block_kind": "prose",
+        "excerpt": "110 INPUT \"ENTER A\n    4-DIGIT HEX NUMBER\"\n    ;H$",
+        "format": "bas",
+        "joins": [
+          {
+            "match": "PUT \"ENTER A\n    4-DIGIT HEX NU",
+            "replacement": "PUT \"ENTER A 4-DIGIT HEX NU"
+          },
+          {
+            "match": " HEX NUMBER\"\n    ;H$",
+            "replacement": " HEX NUMBER\";H$"
+          }
+        ]
+      },
+      "hex-prompt": {
+        "blocks": [
+          "bases-c"
+        ],
+        "block_kind": "prose",
+        "excerpt": "110 PRINT \"ENTER A\n    4-DIGIT HEX NUMBER\";\n    INPUT H$",
+        "format": "bas",
+        "joins": [
+          {
+            "match": "INT \"ENTER A\n    4-DIGIT HEX NU",
+            "replacement": "INT \"ENTER A 4-DIGIT HEX NU"
+          },
+          {
+            "match": "HEX NUMBER\";\n    INPUT H$",
+            "replacement": "HEX NUMBER\";INPUT H$"
+          }
+        ]
+      },
+      "ascii-bracket": {
+        "blocks": [
+          "ascii-a"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 PRINT CHR$(91)",
+        "format": "bas",
+        "joins": []
+      },
+      "quote-error": {
+        "blocks": [
+          "ascii-c"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 PRINT \"\"ASCII\"\"",
+        "format": "bas",
+        "joins": []
+      },
+      "quote-character": {
+        "blocks": [
+          "ascii-c"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 PRINT CHR$(34)+\n    \"ASCII\"+CHR$(34)",
+        "format": "bas",
+        "joins": [
+          {
+            "match": "NT CHR$(34)+\n    \"ASCII\"+CHR$(3",
+            "replacement": "NT CHR$(34)+\"ASCII\"+CHR$(3"
+          }
+        ]
+      },
+      "ascii-range": {
+        "blocks": [
+          "ascii-c"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 FOR I=0 TO 255\n20 PRINT I;TAB(5);\n    CHR$(I)\n30 NEXT I",
+        "format": "bas",
+        "joins": [
+          {
+            "match": "NT I;TAB(5);\n    CHR$(I)",
+            "replacement": "NT I;TAB(5);CHR$(I)"
+          }
+        ]
+      },
+      "password": {
+        "blocks": [
+          "ascii-c"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 INPUT \"INPUT YOU-\n    R PASSWORD\";A$\n20 PRINT A$",
+        "format": "bas",
+        "joins": [
+          {
+            "match": " \"INPUT YOU-\n    R PASSWORD\";A$",
+            "replacement": " \"INPUT YOUR PASSWORD\";A$"
+          }
+        ]
+      },
+      "space-count": {
+        "blocks": [
+          "ascii-c"
+        ],
+        "block_kind": "prose",
+        "excerpt": "30 PRINT LEN(A$)-\n    LEN(\"A5\")-LEN(\"777\")",
+        "format": "bas",
+        "joins": [
+          {
+            "match": "INT LEN(A$)-\n    LEN(\"A5\")-LEN(",
+            "replacement": "INT LEN(A$)-LEN(\"A5\")-LEN("
+          }
+        ]
+      },
+      "card-suits": {
+        "blocks": [
+          "ascii-c"
+        ],
+        "block_kind": "prose",
+        "excerpt": "PRINT CHR$(&H90)+\n    CHR$(&H9B)+CHR$(&H\n    9C)+CHR$(&H9D)",
+        "format": "txt",
+        "joins": [
+          {
+            "match": " CHR$(&H90)+\n    CHR$(&H9B)+CHR",
+            "replacement": " CHR$(&H90)+CHR$(&H9B)+CHR"
+          },
+          {
+            "match": "H9B)+CHR$(&H\n    9C)+CHR$(&H9D)",
+            "replacement": "H9B)+CHR$(&H9C)+CHR$(&H9D)"
+          }
+        ]
+      },
+      "calendar": {
+        "blocks": [
+          "ascii-c"
+        ],
+        "block_kind": "prose",
+        "excerpt": "PRINT CHR$(&HA0)+\n    CHR$(&H20)+CHR$(&H\n    20)+CHR$(&H20)+CHR$\n    (&HA2)+…",
+        "format": "txt",
+        "joins": [
+          {
+            "match": " CHR$(&HA0)+\n    CHR$(&H20)+CHR",
+            "replacement": " CHR$(&HA0)+CHR$(&H20)+CHR"
+          },
+          {
+            "match": "H20)+CHR$(&H\n    20)+CHR$(&H20)",
+            "replacement": "H20)+CHR$(&H20)+CHR$(&H20)"
+          },
+          {
+            "match": "$(&H20)+CHR$\n    (&HA2)+…",
+            "replacement": "$(&H20)+CHR$(&HA2)+…"
+          }
+        ]
+      },
+      "spc-define-glyph": {
+        "blocks": [
+          "bit-pattern-a"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 DEF CHR$(&HD0)=\n    CHR$(&HFF)+CHR$(&H\n    81)+CHR$(&H81)+CHR$\n    (&H81)+CHR$(&H81)+CH\n    R$(&H81)+CHR$(&H81)+\n    CHR$(&H81)+CHR$(&H81)\n    +CHR$(&H81)+CHR$(&H\n    FF)",
+        "format": "bas",
+        "joins": [
+          {
+            "match": " CHR$(&HD0)=\n    CHR$(&HFF)+CHR",
+            "replacement": " CHR$(&HD0)=CHR$(&HFF)+CHR"
+          },
+          {
+            "match": "HFF)+CHR$(&H\n    81)+CHR$(&H81)",
+            "replacement": "HFF)+CHR$(&H81)+CHR$(&H81)"
+          },
+          {
+            "match": "$(&H81)+CHR$\n    (&H81)+CHR$(&H",
+            "replacement": "$(&H81)+CHR$(&H81)+CHR$(&H"
+          },
+          {
+            "match": "HR$(&H81)+CH\n    R$(&H81)+CHR$(",
+            "replacement": "HR$(&H81)+CHR$(&H81)+CHR$("
+          },
+          {
+            "match": "+CHR$(&H81)+\n    CHR$(&H81)+CHR",
+            "replacement": "+CHR$(&H81)+CHR$(&H81)+CHR"
+          },
+          {
+            "match": ")+CHR$(&H81)\n    +CHR$(&H81)+CH",
+            "replacement": ")+CHR$(&H81)+CHR$(&H81)+CH"
+          },
+          {
+            "match": "H81)+CHR$(&H\n    FF)",
+            "replacement": "H81)+CHR$(&HFF)"
+          }
+        ]
+      },
+      "spc-position": {
+        "blocks": [
+          "bit-pattern-c"
+        ],
+        "block_kind": "prose",
+        "excerpt": "20 INPUT X,Y\n30 LOCATE X,Y\n40 PRINT CHR$(&HD0)",
+        "format": "bas",
+        "joins": []
+      },
+      "apple-glyph": {
+        "blocks": [
+          "bit-pattern-c"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 HOME:HGR\n20 FOR I=8192 TO 14366\n    STEP 1024\n30 READ X\n40 POKE I,X\n50 NEXT I:END\n60 DATA 127,65,65,65,\n    65,65,127",
+        "format": "bas",
+        "joins": [
+          {
+            "match": "192 TO 14366\n    STEP 1024",
+            "replacement": "192 TO 14366 STEP 1024"
+          },
+          {
+            "match": "27,65,65,65,\n    65,65,127",
+            "replacement": "27,65,65,65,65,65,127"
+          }
+        ]
+      },
+      "fc-glyph": {
+        "blocks": [
+          "bit-pattern-e"
+        ],
+        "block_kind": "prose",
+        "excerpt": "10 CLS:SCREEN 3,2,\n    2:OUT &H71,0:OUT\n    &H61,0\n20 FOR I=&H7000 TO &\n    H700B\n30 READ A:POKE I,A\n    :NEXT I\n40 CLS:PRINT CHR$\n    (&H80)\n50 GOTO 50\n60 DATA &HFF,&H81,\n    &H81,&H81,&H81,&H81 &\n    H81,&H81,&H81,&H81, &\n    &H81,&HFF",
+        "format": "bas",
+        "joins": [
+          {
+            "match": ":SCREEN 3,2,\n    2:OUT &H71,0:O",
+            "replacement": ":SCREEN 3,2,2:OUT &H71,0:O"
+          },
+          {
+            "match": "T &H71,0:OUT\n    &H61,0",
+            "replacement": "T &H71,0:OUT &H61,0"
+          },
+          {
+            "match": "=&H7000 TO &\n    H700B",
+            "replacement": "=&H7000 TO &H700B"
+          },
+          {
+            "match": "D A:POKE I,A\n    :NEXT I",
+            "replacement": "D A:POKE I,A:NEXT I"
+          },
+          {
+            "match": "S:PRINT CHR$\n    (&H80)",
+            "replacement": "S:PRINT CHR$(&H80)"
+          },
+          {
+            "match": "A &HFF,&H81,\n    &H81,&H81,&H81",
+            "replacement": "A &HFF,&H81,&H81,&H81,&H81"
+          },
+          {
+            "match": ",&H81,&H81 &\n    H81,&H81,&H81,",
+            "replacement": ",&H81,&H81 &H81,&H81,&H81,"
+          },
+          {
+            "match": "&H81,&H81, &\n    &H81,&HFF",
+            "replacement": "&H81,&H81, &&H81,&HFF"
+          }
+        ]
       }
     },
     "0018": {
@@ -3407,6 +3664,46 @@
           }
         ],
         "block_rows": true
+      },
+      "regression-input-example": {
+        "blocks": [
+          "a-example-data"
+        ],
+        "block_kind": "prose",
+        "excerpt": "9000 DATA 16,3,0,2,0,0\tND,NO,NT,NV,NZ,NL\n9010 DATA 130,…… 148\tX₁\n9020 DATA 190,……,225\tX₂\n9030 DATA 35.0,……,51.7\tY\n9040 DATA 3,1,2\tDE,IN(1),IN(2)",
+        "format": "bas",
+        "joins": [],
+        "annotation_suffixes": [
+          "\tND,NO,NT,NV,NZ,NL",
+          "\tX₁",
+          "\tX₂",
+          "\tY",
+          "\tDE,IN(1),IN(2)"
+        ]
+      },
+      "alternate-input-example": {
+        "blocks": [
+          "b-annotated-data"
+        ],
+        "block_kind": "prose",
+        "excerpt": "9000 DATA 16,3,0,1,0,0\n9010 DATA 130,……,148\n9020 DATA 190,……,225\n9030 DATA 35.0……5.7\n9040 DATA 3,2",
+        "format": "bas",
+        "joins": []
+      },
+      "tire-data-key": {
+        "blocks": [
+          "c-tire-data-key"
+        ],
+        "block_kind": "prose",
+        "excerpt": "9010 DATA D(1,1), D(2,1), …, D(14,1) : 독립변수1\n9020 DATA D(1,2), D(2,2), …, D(14,2) : 독립변수2\n9030 DATA D(1,3), D(2,3), …, D(14,3) : 독립변수3\n9040 DATA D(1,4), D(2,4), …, D(14,4) : 독립변수4",
+        "format": "bas",
+        "joins": [],
+        "annotation_suffixes": [
+          " : 독립변수1",
+          " : 독립변수2",
+          " : 독립변수3",
+          " : 독립변수4"
+        ]
       }
     },
     "0025": {
@@ -6456,6 +6753,24 @@
         ],
         "format": "txt",
         "joins": []
+      }
+    }
+  },
+  "reviewed_tables": {
+    "0031": {
+      "a-p211-centronics-pin-left": {
+        "sha256": "1675e280ba91788edd1a5970c1a144d53a12d9775493314815a233198fb370cf",
+        "reason": "Centronics connector pins 1–18 and signal names."
+      },
+      "a-p211-centronics-pin-right": {
+        "sha256": "b3675a65467e51cc167173a89c2dec00f6d94423039a81348770a097d16515a8",
+        "reason": "Centronics connector pins 19–36 and signal names."
+      }
+    },
+    "0042": {
+      "command-table-search": {
+        "sha256": "505741901c74abd3ead81652c3a78648db5a555eb509f30bb34e3eb1419b0127",
+        "reason": "Intermediate token values paired with BASIC keywords."
       }
     }
   }

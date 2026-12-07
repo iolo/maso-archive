@@ -52,6 +52,8 @@ def inventory():
 
 def reader_inventory(data, projection):
     entries = read(projection)
+    tables = {p.stem: read(p).get('reviewed_tables', {}) for p in
+              (ROOT / 'metadata/catalog/logical-lines').glob('*.json')}
     seen_articles = set()
     statement = re.compile(r'^\s*\d{1,5}\s+(?:PRINT|FOR|REM|IF|NEXT|INPUT|GOTO|DATA|POKE|DIM|HOME|GOSUB|END)\b', re.I)
     for path in sorted((data / 'articles').glob('scan-*.json')):
@@ -86,9 +88,14 @@ def reader_inventory(data, projection):
         for i, b in blocks.items():
             if i in used or b['type'] != 'paragraph':
                 continue
-            rows = '\n'.join(''.join(r.get('text', '') for r in p['runs']) for p in b['paragraphs']).splitlines()
+            text = '\n'.join(''.join(r.get('text', '') for r in p['runs']) for p in b['paragraphs'])
+            rows = text.splitlines()
             if any(statement.match(left) and statement.match(right) for left, right in zip(rows, rows[1:])):
-                yield dict(**source, kind='prose-candidate', block=i)
+                review = tables.get(output, {}).get(key, {}).get(i)
+                if review and hashlib.sha256(text.encode()).hexdigest() == review['sha256']:
+                    yield dict(**source, kind='reviewed-table', block=i, **review)
+                else:
+                    yield dict(**source, kind='prose-candidate', block=i)
         seen_articles.add(article_id)
     if set(entries) - seen_articles:
         raise ValueError(f'Missing reader articles: {sorted(set(entries) - seen_articles)}')

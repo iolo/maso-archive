@@ -4894,3 +4894,10 @@ In the October 1984 volume, article 0017 now includes the BASIC HOME
 statement, its two printed assembly calls, and the compiler's /C switch
 example. The latter preserves the statement order 10, 30, 20, which is
 the behavior the accompanying explanation demonstrates.
+
+March 1984 articles 0015 and 0023 gained 17 inline source exports per
+witness in the PDF and JPEG readers. In article 0015 the Apple II loop
+keeps STEP 1024 on its FOR line. The FC-100 example keeps the printed
+DATA punctuation, including the doubled ampersand visible across the
+last wrap. Article 0023 keeps each illustrative DATA row and omits its
+adjacent variable label from the source download.
