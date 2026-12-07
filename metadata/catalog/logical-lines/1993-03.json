@@ -48,7 +48,15 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 379
-        }
+        },
+        "logical_joins": [
+          {
+            "decision": "Join",
+            "match": "읽어서\n   통계치를",
+            "replacement": "읽어서 통계치를",
+            "reason": "The second fragment completes the Korean // comment describing how HuffInit gathers frequency statistics."
+          }
+        ]
       }
     },
     "0014": {

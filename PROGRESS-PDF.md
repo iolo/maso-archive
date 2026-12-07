@@ -7818,3 +7818,9 @@ March 1993 articles 0026, 0029, 0034 and 0039. Recorded Keep for
 from 00B0 to 01F0 at intervals of 0x10. The DEBUG transcript separates
 register prompts and input. Page 311 gives each code-block evaluation
 its own row. All 185 March reader exports matched the previous build.
+
+March 1993 article 0013, Huffman table source on pages 205–208.
+Joined the unprefixed continuation of the Korean line comment above
+HuffInit after extraction of the numbered source rows. The AC and DC
+routines retain their parallel declarations, loops and table updates.
+All 185 March exports matched the prior reader with only that join applied.
