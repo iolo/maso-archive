@@ -9944,3 +9944,9 @@ March 1985 articles 0002, 0018 and 0034. Matched 759 restored source
 rows in IOCS, RESTORE and the two RANDOM routines to their assembler
 reports. The IOCS report contains seven additional addressed rows of
 object bytes. The March reader export matched its preceding build.
+
+March 1985 article 0027, debugger listings 1–11. Recorded Keep for the
+instruction and transcript boundaries. Listing 3 repeats the seven
+instruction addresses from listing 2. Listing 4 places HI and the
+debugger stop address together on the row following the run command.
+The March reader export matched its preceding build.

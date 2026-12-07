@@ -2160,28 +2160,32 @@
           "list1-code"
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each instruction matches one of the first three addressed rows in listing 3."
       },
       "list2": {
         "blocks": [
           "list2-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The A command begins entry. The seven instruction addresses recur in listing 3, and the bare 010F closes the entry display."
       },
       "list3": {
         "blocks": [
           "list3-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The L command displays seven addressed instructions corresponding to the preceding entry session."
       },
       "list4": {
         "blocks": [
           "list4-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The G command precedes the HI output and stop address, which share the second row."
       },
       "list5": {
         "blocks": [
@@ -2189,7 +2193,8 @@
           "list5-session-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The addressed period closes assembly. The shell save and reload commands precede a debugger banner, column headings, values, run command and output."
       },
       "list6": {
         "blocks": [
@@ -2197,28 +2202,32 @@
           "list6-tail-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The shell invocation and load summary precede the A command. Each instruction has a separate address through the period prompt at 0118."
       },
       "list7": {
         "blocks": [
           "list7-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The output band shares a row with the stop address. Blank rows separate it from G0 and the shell save command."
       },
       "list8": {
         "blocks": [
           "list8-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The entry command precedes fourteen addressed instructions and a period prompt at 011A."
       },
       "list9": {
         "blocks": [
           "list9-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The debugger invocation, banner and A command precede the addressed instructions and the period prompt at 0112."
       },
       "list10": {
         "blocks": [
@@ -2226,7 +2235,8 @@
           "list10-right-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The period prompt at 0106 ends instruction entry. G0, SAVE and TEST5 each start a separate command row."
       },
       "list11": {
         "blocks": [
@@ -2234,7 +2244,8 @@
           "list11-right-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The period prompt at 010A ends entry. G0 and the shell commands occupy distinct rows, including a bare shell prompt before TEST6."
       },
       "list1-explanation-16": {
         "block": "list1-explanation",
