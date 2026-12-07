@@ -472,6 +472,16 @@
       "a-penguin-basic": {
         "projection": "reviewed-row-text",
         "format": "bas"
+      },
+      "a-penguin-shape-data": {
+        "format": "txt",
+        "row_kind": "hex-address-byte",
+        "joins": []
+      },
+      "a-penguin-input-music-data": {
+        "format": "txt",
+        "row_kind": "hex-address-byte",
+        "joins": []
       }
     },
     "0008": {
@@ -632,6 +642,147 @@
       "graphics-example": {
         "projection": "reviewed-row-text",
         "format": "bas"
+      },
+      "hangul-sort": {
+        "format": "bas",
+        "boundaries": {
+          "hangul-sort:u19": [
+            {
+              "decision": "Join",
+              "indent": " ",
+              "separator": ""
+            }
+          ],
+          "hangul-sort:u20": [
+            {
+              "decision": "Join",
+              "indent": " ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": " ",
+              "separator": " "
+            }
+          ],
+          "hangul-sort:u21": [
+            {
+              "decision": "Join",
+              "indent": " ",
+              "separator": " "
+            }
+          ],
+          "hangul-sort:u24": [
+            {
+              "decision": "Join",
+              "indent": " ",
+              "separator": ""
+            }
+          ],
+          "hangul-sort:u26": [
+            {
+              "decision": "Join",
+              "indent": " ",
+              "separator": " "
+            }
+          ],
+          "hangul-sort:u33": [
+            {
+              "decision": "Join",
+              "indent": " ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": " ",
+              "separator": ""
+            }
+          ],
+          "hangul-sort:u34": [
+            {
+              "decision": "Join",
+              "indent": " ",
+              "separator": ""
+            }
+          ],
+          "hangul-sort:u35": [
+            {
+              "decision": "Join",
+              "indent": " ",
+              "separator": ""
+            }
+          ],
+          "hangul-sort:u48": [
+            {
+              "decision": "Join",
+              "indent": " ",
+              "separator": ""
+            }
+          ],
+          "hangul-sort:u61": [
+            {
+              "decision": "Join",
+              "indent": " ",
+              "separator": ""
+            }
+          ],
+          "hangul-sort:u72": [
+            {
+              "decision": "Join",
+              "indent": " ",
+              "separator": ""
+            }
+          ],
+          "hangul-sort:u73": [
+            {
+              "decision": "Join",
+              "indent": " ",
+              "separator": " "
+            }
+          ],
+          "hangul-sort:u84": [
+            {
+              "decision": "Join",
+              "indent": " ",
+              "separator": ""
+            }
+          ],
+          "hangul-sort:u85": [
+            {
+              "decision": "Join",
+              "indent": " ",
+              "separator": ""
+            }
+          ],
+          "hangul-sort:u87": [
+            {
+              "decision": "Join",
+              "indent": " ",
+              "separator": ""
+            }
+          ],
+          "hangul-sort:u91": [
+            {
+              "decision": "Join",
+              "indent": " ",
+              "separator": " "
+            }
+          ],
+          "hangul-sort:u95": [
+            {
+              "decision": "Join",
+              "indent": " ",
+              "separator": ""
+            }
+          ],
+          "hangul-sort:u98": [
+            {
+              "decision": "Join",
+              "indent": " ",
+              "separator": ""
+            }
+          ]
+        }
       }
     }
   }

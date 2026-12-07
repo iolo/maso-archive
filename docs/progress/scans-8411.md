@@ -420,3 +420,13 @@ byte offsets identify both sides of each join. This covers BASIC programs
 as well as monitor, assembly and hexadecimal examples. All 65 November
 export files now match their reader projection strings. Additional listing
 groups, embedded examples and browser clipboard checks remain open.
+
+### November 1984 · 아기펭귄 data tables and 메아리 Hangul sort
+
+Both 아기펭귄 hex tables keep one row per printed address. Decoding each
+row verified contiguous coverage from 554A through 5615 and ED00 through
+EEEF, including the four-byte final shape row. The Hangul sort in 메아리
+uses 20 joins across 119 physical rows. Each join consumes one column of
+continuation indentation and uses the separator recorded for that boundary.
+All 99 exported statements matched the archived logical readings, including
+the split value 12 in DATA line 2040.
