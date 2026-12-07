@@ -2,6 +2,8 @@
 
 ## September 1984 logical listings · 2026-12-07
 
+The second September batch covers seven articles (0007–0011, 0015, 0017). All 14 BASIC listings retain strictly increasing numbered rows. The archive already reunites the two-region statements at 몽타쥬 line 640 and 공포의 게떼 line 7200. The five accompanying hex dumps retain one addressed row per line. Each subsequent address agrees with the preceding byte count. All 23 September exports matched their reader entries byte for byte, totaling 1,552 logical lines. Execution remains unverified.
+
 The September inventory contains 116 mapped code blocks across 16 of 37 restored articles. The first batch covers 운석격파 (0006) and ON...GOTO의 활용 (0013). The six meteor-game blocks form one 118-line program numbered 10 through 1180 in steps of ten. Each numbered row is complete. The three control-flow examples retain their separate numbering and printed placeholder statements. The pinned export and reader projection produced four listings and 138 logical lines. Execution remains unverified.
 
 ## August 1984 logical listings · 2026-12-07

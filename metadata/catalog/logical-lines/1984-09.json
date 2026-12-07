@@ -42,6 +42,194 @@
         "format": "bas",
         "joins": []
       }
+    },
+    "0007": {
+      "montage-basic": {
+        "blocks": [
+          "p42r11-text-01",
+          "p43r01-text-01",
+          "p43r02-text-01",
+          "p43-line640-joined",
+          "p43r03-text-01",
+          "p43r04-text-01",
+          "p44r01-text-01",
+          "p44r02-text-01"
+        ],
+        "format": "bas",
+        "joins": []
+      }
+    },
+    "0008": {
+      "barricade-basic": {
+        "blocks": [
+          "p46r06-text-01",
+          "p47r01-text-01",
+          "p47r02-text-01",
+          "p47r03-text-01",
+          "p47r04-text-01"
+        ],
+        "format": "bas",
+        "joins": []
+      }
+    },
+    "0009": {
+      "crabs-msx-basic": {
+        "blocks": [
+          "p48r05-text-01",
+          "p48r06-text-01",
+          "p48r07-text-01",
+          "p49r04-text-01",
+          "p49-line7200-joined",
+          "p49r05-text-01",
+          "p49r06-text-01"
+        ],
+        "format": "bas",
+        "joins": []
+      }
+    },
+    "0010": {
+      "inferno-applesoft-basic": {
+        "blocks": [
+          "p51r03-text",
+          "p52r01-text",
+          "p52r02-text",
+          "p53r01-text",
+          "p53r02-text"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "inferno-shapes-hex": {
+        "blocks": [
+          "p53r04-text",
+          "p53r05-text",
+          "p53r06-text",
+          "p54r01-text"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "inferno-obj-hex": {
+        "blocks": [
+          "p54r03-text",
+          "p54r04-text",
+          "p54r05-text"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0011": {
+      "submarine-spc-basic": {
+        "blocks": [
+          "p56r07-text",
+          "p57r01-text",
+          "p57r02-text"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "submarine-shapes-hex": {
+        "blocks": [
+          "p58r02-text",
+          "p58r03-text"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "submarine-enemy-hex": {
+        "blocks": [
+          "p58r05-text",
+          "p59r01-text",
+          "p59r02-text"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "submarine-background-hex": {
+        "blocks": [
+          "p59r04-text"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0015": {
+      "math-list-1": {
+        "blocks": [
+          "opening-p80r06-text",
+          "opening-p80r07-text",
+          "opening-p80r08-text"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "math-list-2": {
+        "blocks": [
+          "opening-p82r14-text",
+          "opening-p82r15-text",
+          "opening-p82r16-text"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "math-list-3": {
+        "blocks": [
+          "opening-p83r08-text",
+          "opening-p83r09-text",
+          "opening-p83r10-text"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "math-list-4": {
+        "blocks": [
+          "ending-p84r13-text",
+          "ending-p84r14-text",
+          "ending-p84r15-text"
+        ],
+        "format": "bas",
+        "joins": []
+      }
+    },
+    "0017": {
+      "technique-list-1": {
+        "blocks": [
+          "p94r03-text"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "technique-list-2": {
+        "blocks": [
+          "p95r02-text"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "technique-list-3": {
+        "blocks": [
+          "p95r05-text",
+          "p95r06-text"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "technique-list-1-1": {
+        "blocks": [
+          "p96r04-text"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "technique-list-1-2": {
+        "blocks": [
+          "p96r06-text",
+          "p96r07-text"
+        ],
+        "format": "bas",
+        "joins": []
+      }
     }
   },
   "volume": "1984-09"
