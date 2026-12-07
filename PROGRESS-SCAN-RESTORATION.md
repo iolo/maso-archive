@@ -7623,3 +7623,17 @@ rows filled with E5. The alternating filename and allocation rows
 explain the two-line directory entries. See the
 [original reading items](archive/scans/1987-04/restoration/whole-issue/articles/0017/reading.json)
 and [export definitions](metadata/catalog/logical-lines/1987-04.json).
+
+June 1985 article 0002. The MLEⅡ input and insert screens each have
+17 addressed rows, from 8000 through 8080. Keep all 16 boundaries in
+each screen. On the insert screen, 8040 has a gap at the cursor and
+8080 is only partly filled. The next offset and the separate FILE LEN
+status line establish their boundaries. The two exports preserve the
+wide digit groups as restored. See the
+[screen text](archive/scans/1985-06/restoration/whole-issue/articles/0002/reading.json).
+
+July 1985 article 0023. Keep the PD00000040 command on its own line
+and all nine response rows, from 0000 through 0040. Each response
+contains eight byte cells followed by a colon and checksum. The
+`pd-dump-example.txt` export preserves that separator. See the
+[command transcript](archive/scans/1985-07/restoration/whole-issue/articles/0023/reading.json).

@@ -645,6 +645,11 @@
           "source_column": 21,
           "object_continuations": 0
         }
+      },
+      "pd-dump-example": {
+        "block": "dump-sample-labels",
+        "excerpt": "PD00000040\n0000 C3 4A 00 C3 A4 06 C3 43:80\n0008 08 C3 23 08 C3 62 08 C3:E6\n0010 02 08 C3 64 08 C3 F3 07:F6\n0018 C3 F3 07 C3 62 0C C3 5B:0C\n0020 0C C3 80 00 C3 B6 00 C3:8B\n0028 14 01 C3 34 01 C3 B9 01:8A\n0030 C3 CD 0E C3 61 00 AA 7B:E7\n0038 C3 74 00 C3 61 00 C3 CA:E8\n0040 06 C3 95 10 C3 99 10 C3:9D",
+        "format": "txt"
       }
     },
     "0025": {
@@ -1140,11 +1145,17 @@
     ],
     "0022": [
       "errors-4"
+    ],
+    "0023": [
+      "dump-sample-labels"
     ]
   },
   "figure_code_regions": {
     "0001": [
       "result133"
+    ],
+    "0023": [
+      "dump-sample"
     ]
   },
   "mixed_prose_regions": {
