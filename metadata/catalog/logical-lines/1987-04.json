@@ -457,7 +457,14 @@
         "items": [
           "one-forth"
         ],
-        "format": "fth"
+        "format": "fth",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": ": WORD  'S' C0 ;\n: WORD  53H C0 ;",
+            "reason": "Two independent definitions show the character literal and its hexadecimal equivalent. Each ends in a semicolon."
+          }
+        ]
       },
       "one-word": {
         "items": [

@@ -301,7 +301,14 @@
         "items": [
           "kernel-definitions"
         ],
-        "format": "fth"
+        "format": "fth",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": ": / /MOD DROP2ND ;\n: MOD /MOD DROP ;",
+            "reason": "Each colon definition ends on its own row with a semicolon."
+          }
+        ]
       },
       "second-dump": {
         "items": [
@@ -337,19 +344,40 @@
         "items": [
           "select-calculator"
         ],
-        "format": "fth"
+        "format": "fth",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": ": CACULATE\n  SELECT\n      +\n      -\n      *\n      /\n  ENDSELECT\n  EXECUTE ;",
+            "reason": "The four arithmetic alternatives occupy distinct rows between SELECT and ENDSELECT. EXECUTE ends the definition."
+          }
+        ]
       },
       "weekdays": {
         "items": [
           "weekdays"
         ],
-        "format": "fth"
+        "format": "fth",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": ": SUNDAY \"SUNDAY\" ;\n: MONDAY \"MONDAY\" ;\n: TUESDAY \"TUESDAY\" ;\n: WEDNESDAY \"WEDNESDAY\" ;\n: THURSDAY \"THURSDAY\" ;\n: FRIDAY \"FRIDAY\" ;\n: SATURDAY \"SATURDAY\" ;\n\n: WEEKDAY\n  SELECT\n      SUNDAY MONDAY TUESDAY WEDNESDAY THURSDAY FRIDAY SATURDAY\n  ENDSELECT\n  EXECUTE ;\n: DISPLAY_WEEKDAY\n  7 DO\n      I WEEKDAY SPRINT SPACE\n  LOOP ;",
+            "reason": "Seven individual day definitions precede the selector. Its seven names share one row. DISPLAY_WEEKDAY begins a separate definition."
+          }
+        ]
       },
       "case-calculator": {
         "items": [
           "case-calculator"
         ],
-        "format": "fth"
+        "format": "fth",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": ": CALCULATE\n  CASE\n      'A' +\n      'S' -\n      'M' *\n      'D' /\n      NOCASE DDROP\n  ENDCASE\n  EXECUTE ;",
+            "reason": "Each quoted selector and arithmetic word share a row. The fallback and end of the case have separate rows."
+          }
+        ]
       },
       "five-a": {
         "items": [

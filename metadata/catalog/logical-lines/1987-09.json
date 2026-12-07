@@ -551,7 +551,14 @@
         "items": [
           "sum"
         ],
-        "format": "fth"
+        "format": "fth",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": ": 이어더해 0 올 올 1+ 맞\n          맴 가 + 돌아\n          . ;",
+            "reason": "The opening definition and loop setup share the first row. The indented loop body and final printing word occupy the next two rows."
+          }
+        ]
       },
       "square": {
         "region": "f1",

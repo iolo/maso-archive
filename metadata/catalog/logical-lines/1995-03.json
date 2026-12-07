@@ -665,7 +665,14 @@
           "a-turtle-commands"
         ],
         "format": "fth",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "다이아몬드\n400 깃발  400 여섯깃발 바람개비\n400 3 각형  400 5 각형  400 7 각형\n화면지워\n5 2 별  7 2 별  7 3 별  8 3 별  9 2 별\n9 4 별  10 3 별  11 3 별  11 5 별\n화면지워\n다각형자랑4\n다각형자랑5\n다각형자랑12\n화면지워\n30 400 4 나무\n20 250 5 나무\n20 250 6 나무\n화면지워\n50 비늘크기 !  9 용\n20 비늘크기 !  12 용",
+            "reason": "The drawing examples group related calls on each row. Screen-clearing calls occupy separate rows between groups."
+          }
+        ]
       },
       "a-hanla-code": {
         "blocks": [
@@ -707,14 +714,28 @@
           "a-postfix-code"
         ],
         "format": "fth",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "22 33 +\n22 33 로.그어",
+            "reason": "The two examples supply the same operands to different words."
+          }
+        ]
       },
       "b-move-code": {
         "blocks": [
           "b-move-code"
         ],
         "format": "fth",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": ": 만큼.가 ( x y -- )\n  거북보여\n  세로위치 @ + ( x y+y )\n베껴 세로위치 ! ( x y+y )\n바꿔 가로위치 @ + ( y+y x+x )\n베껴 가로위치 ! ( y+y x+x )\n바꿔 ( x+x y+y )\n로.그어\n거북보여 ;",
+            "reason": "Coordinate calculations and stores retain their individual stack comments."
+          }
+        ]
       },
       "b-constructor-code": {
         "blocks": [
@@ -768,42 +789,84 @@
           "b-coordinate-variables"
         ],
         "format": "fth",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "무른값 가로위치\n무른값 세로위치",
+            "reason": "Each row declares a separate coordinate variable."
+          }
+        ]
       },
       "b-screen-code": {
         "blocks": [
           "b-screen-code"
         ],
         "format": "fth",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": ": 쪼갠화면 ( -- )  8 줄화면 화면지워 ;\n: 온화면 ( -- )  30 줄화면 화면지워 ;",
+            "reason": "Each screen mode is a complete colon definition on its own row."
+          }
+        ]
       },
       "b-home-code": {
         "blocks": [
           "b-home-code"
         ],
         "format": "fth",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": ": 제자리로 ( -- )\n  거북보여\n  0 방향 !\n  0 가로위치 !\n  0 세로위치 !\n  0 0 로._\n  거북보여 ;",
+            "reason": "The three assignments reset heading and coordinates on successive rows before the turtle is repositioned."
+          }
+        ]
       },
       "b-clear-code": {
         "blocks": [
           "b-clear-code"
         ],
         "format": "fth",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": ": 화면지워 ( -- )\n  붓들어 제자리로 화면지워 ;",
+            "reason": "The header gives the stack effect and the following row supplies the definition body."
+          }
+        ]
       },
       "b-replace-code": {
         "blocks": [
           "b-replace-code"
         ],
         "format": "fth",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "온화면\n  11 굳은값 한값\n  : 시험1  .\" 시험1 \" 한값 . ;\n  말펴\n  22 굳은값 한값\n  : 시험2  .\" 시험2 \" 한값 . ;\n  말펴\n  시험1 시험2",
+            "reason": "The two constant definitions and their test words occupy separate rows."
+          }
+        ]
       },
       "b-turn-right-code": {
         "blocks": [
           "b-turn-right-code"
         ],
         "format": "fth",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": ": 도.오른쪽     ( 각도 -- )\n    거북보여    ( -- 각도 )\n    방향       ( -- 각도 주소 )\n    @          ( -- 각도 방향값 )\n    +          ( -- 새방향 )\n    베껴       ( -- 새방향 새방향 )\n    0          ( -- 새방향 새방향 0 )\n    <          ( -- 새방향 깃발 )\n    면         ( -- 새방향 )           ( 새각도가 0보다 작으면 )\n      이제부터( -- 새방향 )\n        360    ( -- 새방향 360 )\n        +      ( -- 새새방향 )\n        베껴   ( -- 새새방향 새새방향 )\n        -1     ( -- 새새방향 새새방향 -1 )\n        >      ( -- 새새방향 깃발 )\n    · 까지     ( -- 새새방향 )         ( 새새각도가 -1보다 클 때까지 )\n    아니면     ( -- 새방향 )           ( 새각도가 0 이상이면 )\n      360      ( -- 새방향 360 )       ( 360 으로 나눈 나머지는 )\n      나머지   ( -- 새새방향 )         ( 0 이상 360 미만 값 )\n    라         ( -- 새새방향 )\n    방향       ( -- 새새방향 주소 )\n    !          ( -- )\n    거북보여 ; ( -- )",
+            "reason": "Each successive operation has an aligned stack-state annotation, including the numeric operands and comparison words."
+          }
+        ]
       },
       "b-turn-left-code": {
         "blocks": [
@@ -817,21 +880,42 @@
           "b-forward-code"
         ],
         "format": "fth",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": ": 앞으로 ( 1 -- )\n  베껴 ( 1 1 )\n  방향 @ sin* ( 1 dx )\n  바꿔 ( dx 1 )\n  방향 @ cos* ( dx dy )\n  만큼.가 ;\n\n: 뒤로 ( 거리 -- )\n  -1 * 앞으로 ;",
+            "reason": "The coordinate computations each retain the comment describing their stack result."
+          }
+        ]
       },
       "b-circle-code": {
         "blocks": [
           "b-circle-code"
         ],
         "format": "fth",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": ": __오른쪽.활꼴 ( 거리 횟수 -- )\n  0 맴 5 도.오른쪽 베껴 앞으로 5 도.오른쪽 돌아 버려 ;\n\n: 오른쪽.활꼴 ( 반지름 각도 -- )\n  바꿔 31416 * 180000 / ( 각도 거리 ) ( 활꼴을 10도씩 나누어 그림 )\n  ( 2* *r* /360*10 = *r* /18 )\n  베껴 >되 ( 되돌이더미에 거리를 갈무리 )\n  건너 10 / ( 각도 거리 횟수 )\n  __오른쪽.활꼴 ( 각도 )\n  10 나머지 ( 각도_나머지 )\n  베껴 되> ( 각도_나머지 각도_나머지 거리 )\n  ( 10으로 나눈 나머지 각도에 해당하는 거리만큼 앞으로 감 )\n  * 10 / 앞으로 ( 각도_나머지 )\n도.오른쪽 ;\n\n: 오른쪽.원 ( 반지름 -- ) 360 오른쪽.활꼴 ;",
+            "reason": "Blank rows separate the three definitions. Full parenthesized explanation rows remain separate from the computations they describe."
+          }
+        ]
       },
       "b-dragon-code": {
         "blocks": [
           "b-dragon-code"
         ],
         "format": "fth",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": ": 용 ( 나이 -- )\n  베껴 0 = 면 비늘크기 @ 앞으로\n    아니면 베껴 0 > 면 베껴 1 - 되불러 ( 나이-1 용 )\n      90 도.오른쪽\n      1 건너 - 되불러 ( 1-나이 용 )\n    아니면 -1 건너 - 되불러 ( -1-나이 용 )\n      90 도.왼쪽\n      1 건너 + 되불러 ( 1+나이 용 )\n  라 라\n버려 ;",
+            "reason": "The recursive calls occupy distinct branches with indented turn commands."
+          }
+        ]
       },
       "b-right-cpp-code": {
         "blocks": [

@@ -6160,3 +6160,14 @@ after END. The row-slice exporter now checks passage decisions after
 removing prompts and applying reviewed joins. All 44 Logo downloads
 are accounted for and all 137 reader article projections across these
 five volumes regenerated exactly.
+
+Forth source review, January–April and September 1987 and March 1995.
+All 49 FTH downloads are accounted for through exact passage checks,
+recorded figure rows, checked interpreter prompts or single-row
+definitions and calls. January's weekday selector lists seven names
+together after seven separate word definitions. February's factorial
+has an opening F prompt and two C continuation prompts. In the March
+1995 right-turn routine even a lone number or operator occupies a
+source row alongside its stack annotation. The English and Korean
+September square examples both place the invocation after the
+definition terminator. The six volume projections regenerated exactly.

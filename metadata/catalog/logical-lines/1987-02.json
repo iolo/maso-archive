@@ -491,31 +491,66 @@
         "items": [
           "constants"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "ANALOG_DATA    EQU    1000H\nINITIA_DATA    EQU    1234H\n\n              .\n              .\n              .\n              .\n\n... ANALOG_DATA @\n... INITIA_DATA ANALOG_DATA ! ...",
+            "reason": "Two named equates precede four omission rows and two separate examples of using the equates."
+          }
+        ]
       },
       "setters": {
         "items": [
           "setters"
         ],
-        "format": "fth"
+        "format": "fth",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": ": SET_SOURCE_FCB SOURCEFCB SETFCB ;\n: SET_TARGET_FCB TARGETFCB SETFCB ;\n: SET_STANDARD_FCB STDFCB SETFCB ;",
+            "reason": "Each file-control-block setter is a complete colon definition ending on the same row."
+          }
+        ]
       },
       "list1": {
         "items": [
           "list1"
         ],
-        "format": "fth"
+        "format": "fth",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "READLIB\n\n: MAIN\n  STDFCB SETFCB\n  OPEN\n        -IF \"File not found\" SPRINT REBOOT\n        THEN\n  STDDMA SETDMA\n  BEGIN\n        READ\n        IF STDDMA 128 SPRINT\n  REPEAT ;\n\n        XSYM\n        END MAIN",
+            "reason": "OPEN precedes the file-error test. READ and conditional printing occupy separate loop rows. XSYM and END MAIN follow the definition."
+          }
+        ]
       },
       "list2": {
         "items": [
           "list2"
         ],
-        "format": "fth"
+        "format": "fth",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "READLIB\n\nSOURCEFCB EQU STDFCB\nTARGETFCB DS  38\n\n: SET_SOURCEFCB SOURCEFCB SETFCB ;\n: SET_TARGETFCB TARGETFCB SETFCB ;\n\n: INPUT_SOURCE_FILE_NAME\n  SET_SOURCEFCB\n  BEGIN\n        BEGIN\n           \"Type source file name:\"SPRINT\n           SINPUT MAKEFCB\n           -IF \"File name error\" SPRINT CRLF\n        REPEAT\n        OPEN\n           -IF \"No file\" SPRINT CRLF\n  REPEAT ;\n\n: INPUT_TARGET_FILE_NAME\n  SET_TARGETFCB\n  BEGIN\n        \"Type target file name:\" SPRINT\n        SINPUT MAKEFCB\n        -IF \"File name error\" SPRINT CRLF\n  REPEAT\n  DELETE DROP\n  MAKE\n        -IF \"Directory full\" SPRINT REBOOT\n        THEN ;\n\n: MAIN\n  INPUT_SOURCE_FILE_NAME INPUT_TARGET_FILE_NAME\n  STDDMA SETDMA\n  BEGIN\n        SET_SOURCEFCB\n        READ\n           IF SET_TARGETFCB\n                WRITE\n                   -IF \"Disk full\" SPRINT REBOOT\n                   THEN\n  REPEAT\n  SET_TARGETFCB CLOSE DROP ;\n\n        XSYM\n        END MAIN",
+            "reason": "The source and target name prompts lead into separate input loops. The copy loop switches file-control blocks before reading or writing. Each conditional error message stays on its own row."
+          }
+        ]
       },
       "list3": {
         "items": [
           "list3"
         ],
-        "format": "fth"
+        "format": "fth",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "READLIB\n\nOLDFCB EQU STDFCB\nNEWFCB EQU STDFCB + 16\n\n: MAIN\n  OLDFCB SETFCB\n  BEGIN\n        \"New old file name: \" SPRINT SINPUT MAKEFCB\n  UNTIL\n  NEWFCB SETFCB\n  BEGIN\n        \"Type new file name: \" SPRINT SINPUT MAKEFCB\n  UNTIL\n  STDFCB SETFCB\n  RENAME\n        -IF \"File not found\" SPRINT CRLF\n        THEN ;\n\n        XSYM\n        END MAIN",
+            "reason": "The old and new file-control blocks each precede a separate input loop. RENAME and its error test follow those loops."
+          }
+        ]
       },
       "factorial": {
         "items": [
