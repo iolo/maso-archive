@@ -567,6 +567,8 @@ def reader_inventory(data, projection):
                 if replay != listing['text'] or spans != ([[1, edges]] if edges else []):
                     raise ValueError(f'{article_id}/{filename}: numbered listing rows differ')
                 record[range_field] = spans
+                if extracted == replay and not record.get('unnumbered_blank_rows') and edges:
+                    record['keep_extracted_export_rows'] = dict(first_row=1, last_row=edges + 1)
             if 'keep_after_physical_rows' in layout:
                 physical = scan_assembly_source(printed, layout)
                 origins = [[i] for i in range(1, len(physical.splitlines()) + 1)]
@@ -577,6 +579,9 @@ def reader_inventory(data, projection):
                 if replay != listing['text'] or sorted(expected + uncertain) != [rows[-1] for rows in origins[:-1]]:
                     raise ValueError(f'{article_id}/{filename}: numbered source boundary mismatch')
                 record['keep_after_physical_rows'] = spans
+                record['uncertain_before_export_rows'] = [i for i, rows in enumerate(origins[:-1], 2)
+                                                          if rows[-1] in uncertain]
+                record['physical_export_row_count'] = len(origins)
                 if uncertain:
                     record['uncertain_after_physical_rows'] = uncertain
             if any(panel.get('joins') for panel in recipe.get('figure_panels', [])):
@@ -1474,8 +1479,27 @@ def retained_catalog_coverage(record, text):
             decisions[passage['decision']].update(range(passage['first_row'] + 1, passage['last_row'] + 1))
     keep, uncertain = decisions.values()
     edges = set(range(2, len(text.splitlines()) + 1))
-    return dict(breaks=len(edges), keep=len(keep & edges), uncertain=len(uncertain & edges),
-                complete=(keep | uncertain == edges and not keep & uncertain))
+    catalog_complete = keep | uncertain == edges and not keep & uncertain
+    coverage = dict(breaks=len(edges), keep=len(keep & edges), uncertain=len(uncertain & edges),
+                    complete=catalog_complete)
+    supported = set()
+    for key in ('keep_addressed_rows', 'keep_numbered_basic_rows'):
+        for span in record.get(key, []):
+            supported.update(range(span['first_row'] + 1, span['last_row'] + 1))
+    if span := record.get('keep_extracted_export_rows'):
+        supported.update(range(span['first_row'] + 1, span['last_row'] + 1))
+    if record.get('physical_export_row_count') == len(text.splitlines()):
+        physical_uncertain = set(record['uncertain_before_export_rows'])
+        uncertain.update(physical_uncertain)
+        supported.update(edges - physical_uncertain)
+    for key in ('keep_before_batch_labels', 'keep_after_batch_labels', 'keep_before_preprocessor_rows',
+                'keep_before_fixed_form_statements', 'keep_before_fixed_form_rows'):
+        supported.update(record.get(key, []))
+    # An explicit unresolved reading takes precedence over a format-based candidate.
+    keep.update(supported - uncertain)
+    coverage['with_format_evidence'] = dict(keep=len(keep & edges), uncertain=len(uncertain & edges),
+                                            complete=(keep | uncertain == edges and not keep & uncertain))
+    return coverage
 
 
 if __name__ == '__main__':

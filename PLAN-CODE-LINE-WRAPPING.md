@@ -345,3 +345,13 @@ also have evidence from indexed source rows, excerpts or format rules.
 May 1985 article 0023 accounts for 65 exports and 569 retained breaks.
 The sole Uncertain decision preserves the break in the LINK usage
 response before the final options and file argument.
+
+Combining those decisions with the reader's checked format evidence
+accounts for all retained breaks in 611 of the 1,024 article witnesses.
+Their 4,104 exports contain 149,893 internal breaks, including 94
+Uncertain. This adds 187 witnesses to the catalog-only comparison.
+For addressed dumps and numbered BASIC rows the spans use export row
+numbers. For printouts with joins the audit maps each surviving
+physical break to the corresponding export row. An explicit Uncertain
+reading takes precedence over a format-based Keep candidate. The 413
+other witnesses still need reconciliation with the remaining evidence.
