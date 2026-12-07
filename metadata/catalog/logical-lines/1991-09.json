@@ -1248,6 +1248,11 @@
             "decision": "Keep",
             "match": "#include <windows.h>\n\nlong FAR PASCAL ExamWndProc ( HWND, WORD, WORD, LONG );\n\nint PASCAL WinMain ( HANDLE hInstance,\n                    HANDLE hPrevInstance,\n                    LPSTR lpszCmdLine,\n                    int nCmdShow)\n{\n    HWND      hWnd;\n    MSG       msg;\n    WNDCLASS  wc;\n\n    if ( !hPrevInstance )\n        {\n        wc.style = NULL;\n        wc.lpfnWndProc = ExamWndProc;\n        wc.cbClsExtra = 0;\n        wc.cbWndExtra = 0;\n        wc.hInstance = hInstance;\n        wc.hIcon = LoadIcon ( NULL, IDI_APPLICATION );\n        wc.hCursor = LoadCursor ( NULL, IDC_ARROW );\n        wc.hbrBackground = COLOR_WINDOW+1;\n        wc.lpszMenuName = NULL;\n        wc.lpszClassName = \"ExamClass\";\n        RegisterClass ( &wc );\n        }\n\n    hWnd = CreateWindow ( \"ExamClass\" ,\n                         \"ExamProgram\",\n                         WS_OVERLAPPEDWINDOW,\n                         CW_USEDEFAULT,\n                         0,\n                         CW_USEDEFAULT,\n                         0,\n                         NULL,\n                         NULL,\n                         hInstance,\n                         NULL );\n    ShowWindow (hWnd, nCmdShow );\n    while ( GetMessage ( &msg, NULL, NULL, NULL ))\n        { TranslateMessage ( &msg );\n          DispatchMessage ( &msg );\n        }\n    return ( 0 );\n    }\n\nlong FAR PASCAL ExamWndProc ( HWND hWnd,\n                            WORD Message,\n                            WORD wParam,\n                            LONG lParam)\n    {\n    switch ( Message )\n        { case WM_DESTROY: PostQuitMessage ( 0 );\n                          break;\n          default: return ( DefWindowProc ( hWnd,\n                                           Message,\n                                           wParam,\n                                           lParam )\n                   break;\n        }\n    return ( NULL );\n}",
             "reason": "The declarations and calls put successive parameters at a common indent. Each class-field assignment and message-loop statement occupies its own row."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "    return ( NULL );\n}\n\n",
+            "reason": "Only the final blank row is uncertain. The scan shows space between the listing and its border or the following prose, with no printed row label to establish a blank source row."
           }
         ]
       },
@@ -1262,6 +1267,11 @@
             "decision": "Keep",
             "match": "PUSH DS\nMOV  DS, AX",
             "reason": "PUSH and MOV are separate instructions."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "MOV  DS, AX\n\n",
+            "reason": "Only the final blank row is uncertain. The scan shows space between the listing and its border or the following prose, with no printed row label to establish a blank source row."
           }
         ]
       },
@@ -1276,6 +1286,11 @@
             "decision": "Keep",
             "match": "NAME        Exam\nEXETYPE     WINDOWS\nSTUB        'WINSTUB.EXE'\nDESCRIPTION ' Example Program '\nCODE        PRELOAD    MOVEABLE    DISCARDABLE\nDATA        PRELOAD    MOVEABLE    MULTIPLE\nHEAPSIZE    512\nSTACKSIZE   5000\nEXPORTS\n            ExamWndProc",
             "reason": "The directive names start separate rows. All attributes remain with CODE or DATA on their respective rows. ExamWndProc is the indented entry under EXPORTS."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "            ExamWndProc\n\n",
+            "reason": "Only the final blank row is uncertain. The scan shows space between the listing and its border or the following prose, with no printed row label to establish a blank source row."
           }
         ]
       },
@@ -1295,6 +1310,21 @@
             "decision": "Keep",
             "match": "exam.exe: exam.obj exam.def\n    link /NOD exam,,, libw slibcew, exam.def\n    rc exam.exe",
             "reason": "The target and its indented recipe start on separate rows. Each command occupies its own row."
+          },
+          {
+            "decision": "Keep",
+            "match": "all: exam.exe\n\nexam.obj: exam.c",
+            "reason": "The blank row separates adjacent makefile rules. The next target starts at the left margin."
+          },
+          {
+            "decision": "Keep",
+            "match": "    cl -c -AS -Gsw -Oas -Zpe exam.c\n\nexam.exe: exam.obj exam.def",
+            "reason": "The blank row separates adjacent makefile rules. The next target starts at the left margin."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "    rc exam.exe\n\n",
+            "reason": "Only the final blank row is uncertain. The scan shows space between the listing and its border or the following prose, with no printed row label to establish a blank source row."
           }
         ]
       }

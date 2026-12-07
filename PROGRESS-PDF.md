@@ -8926,3 +8926,10 @@ two line feeds as a transcription separator and leaves original spacing
 unverified. Recorded the final blank in each export as Uncertain and
 preserved it. All 129 regenerated September reader entries matched the
 collection projection.
+
+September 1991 article 0014, Windows example and companion listings.
+Recorded four Keep boundaries around the two blank separators between
+makefile rules. The printed endings of the C, assembly, definition and
+makefile excerpts show space before the panel edge or prose. The four
+trailing blanks remain Uncertain and are preserved. All 129 September
+reader entries matched after regeneration.
