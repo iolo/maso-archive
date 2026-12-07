@@ -449,3 +449,12 @@ on monitor commands. The printed 44 in the fill loop, monitor prompts, return
 marks and the three omission dots in the shifted-data example remain visible.
 All eight reader projection strings matched the export files. The longer
 numbered listings and the annotated carry example still require review.
+
+### November Apple machine-language feature · Listing 3
+
+The BASIC bird drawing now exports as 18 numbered statements. The 27 joins
+remove the recorded continuation indents. Two indexed visual blanks fall
+between statements. In line 100 the split O/F reads OF, while O/FF in line
+140 reads OFF. The DATA row preserves all 36 values, including the wrapped
+71 and 69 and the final 255,255. All line numbers, the DATA sequence, both
+offset spellings and agreement with the reader projection were checked.

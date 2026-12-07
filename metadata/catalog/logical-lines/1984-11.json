@@ -875,6 +875,164 @@
         ],
         "format": "txt",
         "joins": []
+      },
+      "a-listing-3": {
+        "format": "bas",
+        "boundaries": {
+          "a:listing-3:n80": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "a:listing-3:n90": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": " "
+            }
+          ],
+          "a:listing-3:n100": [
+            {
+              "decision": "Join",
+              "indent": "    ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "    ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "    ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "    ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "    ",
+              "separator": " "
+            }
+          ],
+          "a:listing-3:n120": [
+            {
+              "decision": "Join",
+              "indent": "    ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "    ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "    ",
+              "separator": ""
+            }
+          ],
+          "a:listing-3:n130": [
+            {
+              "decision": "Join",
+              "indent": "    ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "    ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "    ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "    ",
+              "separator": " "
+            }
+          ],
+          "a:listing-3:n140": [
+            {
+              "decision": "Join",
+              "indent": "    ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "    ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "    ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "    ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "    ",
+              "separator": " "
+            }
+          ],
+          "a:listing-3:n180": [
+            {
+              "decision": "Join",
+              "indent": "    ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "    ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "    ",
+              "separator": ""
+            }
+          ]
+        },
+        "layout_rows": {
+          "a:listing-3:r023": "",
+          "a:listing-3:r040": ""
+        }
       }
     }
   }
