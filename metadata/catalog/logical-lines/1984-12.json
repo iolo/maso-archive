@@ -2228,6 +2228,23 @@
         "format": "txt",
         "joins": []
       }
+    },
+    "0028": {
+      "relocator-main-hex": {
+        "format": "txt",
+        "row_kind": "opaque-hex-address-and-byte-fields",
+        "joins": []
+      },
+      "relocator-data2-hex": {
+        "format": "txt",
+        "row_kind": "opaque-hex-address-and-byte-fields",
+        "joins": []
+      },
+      "relocator-data3-hex": {
+        "format": "txt",
+        "row_kind": "opaque-hex-address-and-byte-fields",
+        "joins": []
+      }
     }
   }
 }
