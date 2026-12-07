@@ -10946,3 +10946,8 @@ join recipe against its physical-row references. Across 73 exports,
 all 3,242 expected occurrences have both source rows. The indexed BASIC
 audit now checks the occurrence count for each recipe and the number
 of source references per occurrence. All 478 comparisons passed.
+
+March 1995 article 0017, backup-code.bat. Keep the boundary after
+:Friday. The preceding conditional jump targets that label and the
+following COPY command starts the Friday backup. The collection
+reader comparison passed for all 7,756 exports.

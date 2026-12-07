@@ -8049,3 +8049,9 @@ has seven verified breaks between complete preprocessor directives,
 including the four include rows at 20–23. The December article 0028
 files with uppercase H extensions contain Pascal declarations and
 procedures. All 7,756 paper exports passed the reader comparison.
+
+February, June and July 1987 batch listings. Verified 20 Keep
+boundaries between a referenced DOS label and the command reached
+through that label. In June article 0017, both archive procedures jump
+to :safe and execute the following COPY. The reader inventory records
+the command row for each verified break. All 7,756 exports passed.

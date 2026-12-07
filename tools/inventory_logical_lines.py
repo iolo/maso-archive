@@ -915,6 +915,12 @@ def reader_inventory(data, projection):
                 kept = batch_label_boundaries(listing['text'])
                 if kept:
                     record['keep_before_batch_labels'] = kept
+                    lines = listing['text'].splitlines()
+                    commands = [row + 1 for row in kept if row < len(lines) and
+                                re.match(r'^\s*@?(?:echo|copy|if|goto|shift|cls|check|prog)\s+\S',
+                                         lines[row], re.I)]
+                    if commands:
+                        record['keep_after_batch_labels'] = commands
             if target.suffix in ('.c', '.C', '.h', '.cpp', '.hpp'):
                 rows = listing['text'].splitlines()
                 directives = [bool(CPP_COMPLETE_DIRECTIVE.fullmatch(row)) for row in rows]
