@@ -501,6 +501,17 @@ def reader_inventory(data, projection):
                 if anchor in blocks and blocks[anchor].get('regionIds')
             }
             recipe = listing_recipes.get(filename, {})
+            layout = recipe.get('scan_assembly_columns', {})
+            if 'keep_after_physical_rows' in layout:
+                block_id, = listing['blocks']
+                physical = scan_assembly_source(block_text(blocks[block_id]), layout)
+                origins = [[i] for i in range(1, len(physical.splitlines()) + 1)]
+                replay = apply_tracked_joins(physical, origins, recipe.get('logical_joins', []))
+                spans = layout['keep_after_physical_rows']
+                expected = [i for first, last in spans for i in range(first, last + 1)]
+                if replay != listing['text'] or expected != [rows[-1] for rows in origins[:-1]]:
+                    raise ValueError(f'{article_id}/{filename}: numbered source boundary mismatch')
+                record['keep_after_physical_rows'] = spans
             if any(panel.get('joins') for panel in recipe.get('figure_panels', [])):
                 record['catalog_panel_joins'] = panel_join_locations(recipe, listing['text'])
             panels = recipe.get('figure_panels') or recipe.get('panels')

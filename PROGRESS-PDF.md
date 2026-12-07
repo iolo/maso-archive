@@ -10731,3 +10731,12 @@ The indexed BASIC check accounted for all 478 comparisons, including
 indexed sections. The regenerated collection inventory covers 890 scan
 and 784 PDF article maps. These checks verify export fidelity and
 source links. Collection-wide boundary disposition remains under review.
+
+July 1995 article 0054, Taskman Listings 1–3. The reader audit now
+replays all 250 within-listing breaks from the archived numbered rows.
+Listing 1 keeps 175 breaks in the C source and Listing 2 keeps 64 in
+the resource script. In the makefile, printed rows 4–5 form the
+compiler invocation and rows 11–12 form the linker invocation. Nine
+other breaks survive, including the blank rows separating targets.
+The checked ranges identify each retained break by its preceding
+physical row. The full reader audit passed for 7,756 paper exports.
