@@ -7340,3 +7340,9 @@ retract calls. Compared the entire corrected export with the original
 after that substitution. All 82 regenerated exports matched the prior
 reader. There are 72 multiline exports with boundary records, nine
 single-line exports and one checked erratum variant.
+
+December 1987 articles 0021, 0027 and 0028, twelve numbered
+printouts. Keep all 1,921 boundaries between numbered source rows.
+The printed numbers run consecutively within each listing, including
+across panels that share a page with the next listing. The regenerated
+December reader matched the prior export byte for byte.
