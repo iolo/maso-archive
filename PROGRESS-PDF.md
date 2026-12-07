@@ -9332,3 +9332,10 @@ March 1984 article 0020, binary search and polynomial addition. Joined
 seven prose breaks in the Pascal comments and six in the PL/I comments
 in each witness. Kept the separate M and N definitions and control-flow
 rows. Both the PDF and scan recipes passed the logical-line exporter.
+
+May 1984 article 0001. Recorded 13 Keep boundaries across the function-key
+patch, IOB command and error tables, RWTS call, and XOR calculation. The
+addresses, command values, mnemonics and operand roles establish each row
+from restored text. All 196 rebuilt May entries matched the reader.
+The volunteer reading-room build following the March article 0020 comment
+joins also passed.
