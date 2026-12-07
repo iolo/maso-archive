@@ -6459,3 +6459,10 @@ from the standalone procedure. Dir places its filename and extension
 output in parallel loops, then explains the two arguments to its
 example call on separate comment rows. All 37 reader article
 projections regenerated exactly.
+
+July 1987 article 0040, 터보 데이터 툴박스, MSTYPE.PAS. Keep all
+60 breaks. The explanatory comment looks like wrapped prose in the
+restored text. On source page 236 its heading has ordinal 42, every
+text row has its own ordinal, the blank paragraph separator is 59
+and the closing delimiter lies on 61. All 20 July reader article
+projections regenerated exactly.

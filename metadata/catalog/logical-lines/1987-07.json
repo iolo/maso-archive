@@ -1567,7 +1567,14 @@
         "items": [
           "mstype1"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "{////////////////////////////////////////////////////////////////\n //                        MSTYPE.PAS                          //\n //              Copyright 1987 by Wonjang Baek                //\n ///////////////////////////////////////////////////////////////}\nconst\n  VendFileName     =  'SAVEND.DAT';    {거래처 마스터 파일}\n  VendIndexName    =  'SAVEND.IDX';    {거래처 코드 인덱스}\n  TranFileName     =  'SATRAN.DAT';    {실적 파일}\n  Tra1IndexName    =  'SATRA1.IDX';    {거래처 코드로 인덱스}\n  Tra2IndexName    =  'SATRA2.IDX';    {날자로 인덱스}\n\ntype\n  VendRec = record\n              Status    : integer;\n              VendCode  : string[5];  {업체 코드}\n              VendName  : string[20]; {업체 명}\n              ChiefName : string[10]; {대표자}\n              VendType  : string[10]; {업 종}\n              TaxNo     : string[12]; {사업자 등록번호}\n              Address   : string[40]; {주소}\n              Option    : string[10]; {비고}\n              EndDate   : string[6];  {최종 마감일}\n              Remain    : real;       {마감 잔액}\n            end;\n  TranRec = record\n              Status    : integer;\n              VendCode  : string[5];  {업체 코드}\n              TranItem  : string[20]; {내 역}\n              TranType  : string[10]; {규 격}\n              TranDate  : string[6];  {입고일}\n              ItemUnit  : string[5];  {단 위}\n              Qty       : real;       {수 량}\n              Weight    : real;       {중 량}\n              UPrice    : real;       {단 가}\n              Tprice    : real;       {입고액}\n              PayQty    : real;       {지불액}\n              PayType   : string[5];  {지불방법}\n              Option    : string[10]; {비 고}\n            end;\n\n\n(* 데이터 파일의 레코드 선언시 유의할 점\n\n   툴박스가 데이터 파일에서 레코드를 삭제하는 경우에는, 실제로\n디스크에서 그 레코드가 차지하는 부분을 삭제하는 것이\n아니라, 해당 레코드의 앞부분 2 바이트를 이용하여 삭제 표시를 해\n둔다. 삭제되지 않은 레코드는 이 값(앞의 2 바이트)이 보통 0으로\n하고, 0이 아니면 삭제된 레코드임을 알 수 있다. 사실 이 값은\n삭제 여부를 표시할 뿐만아니라 삭제된 레코드만을 스택으로 잇는\n포인터 역할도 겸하고, 이 스택의 헤드포인터는 시스템 레코드(레코드\n0)의 처음 2 바이트가 담당한다. AddRec procedure에서는 먼저 이\n스택 포인터가 Nil( -1로서 nil을 표시한다 )인지를 체크하여, Nil이\n아니면 파일을 확장하지않고, 스택 포인터가 지시하는 레코드(즉,\n삭제된 레코드)에 채운 다음, 스택이 비게되면 그 때부터 파일을 확장\n한다. 툴박스에서 삭제된 레코드를 큐가 아닌 스택으로 다루는 것은\n헤드 포인터 하나만으로 추가, 삭제를 쉽게 할 수 있다는 점\n때문이지만, 이로 인하여 여러 레코드를 삭제했다가 다시 입력하면\n순서가 뒤 바뀌게 된다(스택은 LIFO 이기 때문).\n\n   이러한 이유로 모든 데이터 파일의 레코드는 최초의 필드를\n시스템에서 사용할 수 있도록 integer형으로 선언해야 한다. *)",
+            "reason": "Source page 236 assigns ordinals 01 through 61 to this listing. Region mstype17 continues from the first record through the explanatory comment. Even its paragraph space has an ordinal (59), and the closing delimiter is on row 61. Preserve each numbered source row."
+          }
+        ]
       },
       "MSLIB": {
         "items": [
