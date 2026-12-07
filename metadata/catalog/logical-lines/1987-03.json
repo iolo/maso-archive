@@ -285,6 +285,11 @@
             "match": "I = I +\n      0.1",
             "replacement": "I = I + 0.1",
             "reason": "The indented decimal continues the addition on line 10. Line 20 starts the next statement."
+          },
+          {
+            "decision": "Keep",
+            "match": "10  CALL 809I = 5: PRINT I:I = I + 0.1: POKE 7,255: CALL 795\n20 I = 4\n30 I = 5\n40 I = 6\n50 I = I - 1",
+            "reason": "The statement numbers advance by ten from 10 through 50. The existing join completes line 10 before the assignment on line 20."
           }
         ]
       },
@@ -1092,6 +1097,11 @@
             "match": "1190         IF I<100\n             GOTO DLYLP\n             ELSE RETURN",
             "replacement": "1190         IF I<100 GOTO DLYLP ELSE RETURN",
             "reason": "Both indented branches belong to BASIC line 1190. The parallel example expresses this conditional in one numbered statement."
+          },
+          {
+            "decision": "Keep",
+            "match": "1000 '\n1010 ' PROGRAM DEMO\n1020 '\n1030 #START: BEEP\n1040         GOSUB PREASY\n1050         GOSUB PRLABELING\n1060         GOSUB PRDEMO\n1070         GOSUB DELAY\n1080         GOTO START\n1090 :\n1100 #PREASY:PRINT\"EASY \";\n1110         RETURN\n1120 #PRLABELING\n1130         PRINT\"LABELING\n1140         RETURN\n1150 #PRDEMO:PRINT\"DEMO\"\n1160         RETURN\n1170 #DELAY: I=0\n1180 #DLYLP: I=I+1\n1190         IF I<100 GOTO DLYLP ELSE RETURN\n1200 :\n1210         END",
+            "reason": "The statement numbers advance by ten from 1000 through 1210. The existing join completes line 1190 before the separator on line 1200."
           }
         ]
       },

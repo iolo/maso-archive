@@ -9110,3 +9110,9 @@ BANK DOS changes two comments within the original 40 rows. In MTSE the
 start label precedes files_screen, and begin follows the local variable
 declaration. The corrected listing retains 377 rows. All 310 rebuilt
 March entries matched the collection reader.
+
+March 1987 articles 0004 and 0005. Recorded 25 Keep boundaries in
+ck-test and e17-cl-ex2 after their joins within BASIC lines 10 and
+1190. For six assembly listings, matched every exported row to its
+printed, numbered BASIC comment and verified all 412 existing Keep
+boundaries. The 310-entry March rebuild reproduced the preceding reader.
