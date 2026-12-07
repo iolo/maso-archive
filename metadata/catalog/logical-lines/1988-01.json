@@ -2547,7 +2547,14 @@
           "figure1-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "  var\n    isum, i, ilength, addr : integer;\n    item : array [1..20] of char;\n\n  begin\n1   writeln(’Input item name’);\n2   readln(item);\n3   writeln(’Input item length’);\n4   readln(ilength);\n5   isum := 0;\n6   for i := 1 to ilength do\n      begin",
+            "reason": "The six debugger statement numbers mark executable statements. Listing 1 also places the loop body BEGIN on a separate row."
+          }
+        ]
       },
       "figure1-footer": {
         "blocks": [
@@ -2558,6 +2565,13 @@
           {
             "match": "Symb\nol Table Size =973 Bytes",
             "replacement": "Symbol Table Size =973 Bytes"
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "                                                                         Symbol Table Size =973 Bytes\nBreak at: $2A69:$2CD9, Statement 1\n*",
+            "reason": "The symbol-table size, breakpoint report and asterisk prompt are separate debugger output rows."
           }
         ]
       },
@@ -2657,7 +2671,14 @@
           "figure2-menu"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "         Pascal Xref/Listing Formatter  -  - Version 6.0 30 June 1985\n\n\nXREF drive:program.pas program.out [/options/drive:printer default file name]\n where options are :\n\nStrd  S -  - Reference RESERVED words only or include Standard IDENTIFIERS\nOn    L -  - Produce Source Listing\nOff      U - Underline keywords\nOn       C - Capitalize keywords\nOff      H - HighLight keywords\nOn       F - Draws vertical bar (!) from Begin to End, Case to End\nOn    X -  - Produce Xref Listing\nAlpha B -  - Produce both Numeric & Alphabetic listing of\n             Functions, Procedures & Includes files\n130   W -  - Wide Listing 132 characters\nCmprs    N - Normal or Compressed characters\n      P -  - Assign command sequences for your printer (default is Epson)\n60    8 -  - Long Listing 8 Lines/inch\n      E -  - Execute your commands\n\nEnter options L - U - C - H - F - X - B - W - N - P - 8 - S - E:",
+            "reason": "The menu aligns option keys in a column. The continuation of option B is indented under its description as a second display row."
+          }
+        ]
       },
       "p110-default-codes": {
         "blocks": [
@@ -2715,21 +2736,42 @@
           "p110-data-fields"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Standard Identifiers =True/False\nListing              =True/False\nUnderLine            =True/False\nHighlight            =True/False\nCapitalize           =True/False\nCompressed           =True/False\nNormal               =True/False\nFormat               =True/False\nReserved Words Only  =True/False\nBoth (sort)          =True/False\nAlphabetic (sort)    =True/False\nNumerical (sort)     =True/False\n8 Lines Per Inch     =True/False\n6 Lines per Inch     =True/False\nWide Print (130c/l)   =True/False\nXref                 =True/False",
+            "reason": "Each row names one formatter setting and gives its True/False choices."
+          }
+        ]
       },
       "listing1-code": {
         "blocks": [
           "listing1-code"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "program hash(input, output);\n\nvar\n  isum, i, ilength, addr : integer;\n  item : array [1..20] of char;\n\nbegin\n  writeln(’Input item name’);\n  readln(item);\n  writeln(’Input item length’);\n  readln(ilength);\n  isum := 0;\n  for i := 1 to ilength do\n    begin\n      isum := isum + ord(item[i]);\n    end;\n  writeln(isum);\n  addr := isum mod 12;\n  writeln(addr);\nend.",
+            "reason": "The formatter printout numbers the corresponding twenty source rows, including blank rows 2 and 6 and the loop-body BEGIN on row 14."
+          }
+        ]
       },
       "listing2-formatted": {
         "blocks": [
           "listing2-formatted"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Line : D   Statement\n\n 1 :   0   PROGRAM hash(INPUT, OUTPUT);\n 2 :   0\n 3 :   0   VAR\n 4 :   0   isum, i, ilength, ADDR : INTEGER;\n 5 :   0   item : ARRAY [1..20] OF CHAR;\n 6 :   0\n 7 :   1   BEGIN\n 8 :   1    | WRITELN(’Input item name’);\n 9 :   1    | READLN(item);\n10 :   1    | WRITELN(’Input item length’);\n11 :   1    | READLN(ilength);\n12 :   1    | isum := 0;\n13 :   1    | FOR i := 1 TO ilength DO\n14 :   2    | BEGIN\n15 :   2    |  | isum := isum + ORD(item[i]\n16 :   1    | END;\n17 :   1    | WRITELN(isum);\n18 :   1    | ADDR := isum MOD 12;\n19 :   1    | WRITELN(ADDR);\n20 :   0   END.",
+            "reason": "The formatter marks all twenty source rows with consecutive line numbers and a separate nesting-depth column. Row 16 begins END after the incomplete text displayed on row 15."
+          }
+        ]
       },
       "listing2-xref": {
         "blocks": [

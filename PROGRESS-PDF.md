@@ -7454,3 +7454,10 @@ positions of 0040:0010 and the last two of 0040:0030. Joined each to
 its addressed row at its printed column. The two empty byte positions
 in the first row remain empty. Compared all 206 reader exports with
 the prior version after applying exactly those two joins.
+
+January 1988 article 0021, six Pascal source, debugger and formatter
+examples. Keep 89 boundaries. The formatter numbers all twenty HASH
+source rows, including the two blank rows and the loop-body BEGIN.
+In the menu the second display row for option B aligns under the
+description. All 206 regenerated January exports matched the prior
+reader byte for byte.
