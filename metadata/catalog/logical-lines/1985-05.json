@@ -3,6 +3,126 @@
   "source": "scans",
   "layout": "reading-items",
   "articles": {
+    "0001": {
+      "original0-1": {
+        "items": [
+          "original0"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          6
+        ]
+      },
+      "original0-7": {
+        "items": [
+          "original0"
+        ],
+        "format": "txt",
+        "item_rows": [
+          7,
+          8
+        ]
+      },
+      "example0-1": {
+        "items": [
+          "example0"
+        ],
+        "format": "txt",
+        "item_rows": [
+          1,
+          6
+        ]
+      },
+      "example0-7": {
+        "items": [
+          "example0"
+        ],
+        "format": "bas",
+        "item_rows": [
+          7,
+          12
+        ]
+      },
+      "example0-13": {
+        "items": [
+          "example0"
+        ],
+        "format": "txt",
+        "item_rows": [
+          13,
+          20
+        ]
+      },
+      "example0-21": {
+        "items": [
+          "example0"
+        ],
+        "format": "bas",
+        "item_rows": [
+          21,
+          26
+        ]
+      },
+      "example0-27": {
+        "items": [
+          "example0"
+        ],
+        "format": "txt",
+        "item_rows": [
+          27,
+          34
+        ]
+      },
+      "example0-35": {
+        "items": [
+          "example0"
+        ],
+        "format": "bas",
+        "item_rows": [
+          35,
+          40
+        ]
+      },
+      "monitor0-1": {
+        "items": [
+          "monitor0"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          2
+        ]
+      },
+      "monitor0-3": {
+        "items": [
+          "monitor0"
+        ],
+        "format": "txt",
+        "item_rows": [
+          3,
+          10
+        ]
+      },
+      "age": {
+        "items": [
+          "age-source"
+        ],
+        "format": "asm",
+        "omit_rows": [
+          "SOURCE FILE: AGE",
+          "----- NEXT OBJECT FILE NAME IS AGEM",
+          "*** SUCCESSFUL ASSEMBLY: NO ERRORS"
+        ],
+        "scan_assembly_columns": {
+          "prefix": "[A-F0-9]{4}:(?:[A-F0-9]{2}(?: [A-F0-9]{2}){0,2})? +(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "rows": 1136,
+          "continuation_pattern": "[A-F0-9]{4}:[A-F0-9]{2}(?: [A-F0-9]{2}){0,2}",
+          "object_continuations": 137
+        }
+      }
+    },
     "0008": {
       "apple-list-1": {
         "items": [
@@ -90,6 +210,480 @@
           "continuation_pattern": "[A-F0-9]{4}:[A-F0-9]{2}(?: [A-F0-9]{2}){0,2}",
           "object_continuations": 8
         }
+      }
+    },
+    "0023": {
+      "sample-1": {
+        "items": [
+          "sample-1"
+        ],
+        "format": "c"
+      },
+      "statements": {
+        "items": [
+          "statements"
+        ],
+        "format": "txt"
+      },
+      "ordering": {
+        "items": [
+          "ordering"
+        ],
+        "format": "txt"
+      },
+      "arguments": {
+        "items": [
+          "arguments"
+        ],
+        "format": "c"
+      },
+      "type-trans": {
+        "items": [
+          "dimension"
+        ],
+        "format": "txt",
+        "item_rows": [
+          1,
+          1
+        ]
+      },
+      "trans": {
+        "items": [
+          "dimension"
+        ],
+        "format": "c",
+        "item_rows": [
+          2,
+          16
+        ]
+      },
+      "trans-session": {
+        "items": [
+          "dimension"
+        ],
+        "format": "txt",
+        "item_rows": [
+          17,
+          23
+        ]
+      },
+      "copy-a": {
+        "items": [
+          "copy-a"
+        ],
+        "format": "c"
+      },
+      "dir-a": {
+        "items": [
+          "dir-a"
+        ],
+        "format": "txt"
+      },
+      "dir-b": {
+        "items": [
+          "dir-b"
+        ],
+        "format": "txt"
+      },
+      "define": {
+        "items": [
+          "define"
+        ],
+        "format": "txt"
+      },
+      "parser-help": {
+        "items": [
+          "parser-help"
+        ],
+        "format": "txt"
+      },
+      "assembly": {
+        "items": [
+          "assembly"
+        ],
+        "format": "txt"
+      },
+      "link-command": {
+        "items": [
+          "link-command"
+        ],
+        "format": "txt"
+      },
+      "type-cc": {
+        "items": [
+          "submit"
+        ],
+        "format": "txt",
+        "item_rows": [
+          1,
+          2
+        ]
+      },
+      "cc": {
+        "items": [
+          "submit"
+        ],
+        "format": "sub",
+        "item_rows": [
+          3,
+          12
+        ]
+      },
+      "type-ld": {
+        "items": [
+          "submit"
+        ],
+        "format": "txt",
+        "item_rows": [
+          13,
+          13
+        ]
+      },
+      "ld": {
+        "items": [
+          "submit"
+        ],
+        "format": "sub",
+        "item_rows": [
+          14,
+          15
+        ]
+      },
+      "type-pl": {
+        "items": [
+          "submit"
+        ],
+        "format": "txt",
+        "item_rows": [
+          16,
+          16
+        ]
+      },
+      "pl": {
+        "items": [
+          "submit"
+        ],
+        "format": "sub",
+        "item_rows": [
+          17,
+          18
+        ]
+      },
+      "submit-prompt": {
+        "items": [
+          "submit"
+        ],
+        "format": "txt",
+        "item_rows": [
+          19,
+          19
+        ]
+      },
+      "submit-example": {
+        "items": [
+          "submit-example"
+        ],
+        "format": "txt"
+      },
+      "filter": {
+        "items": [
+          "filter"
+        ],
+        "format": "c"
+      },
+      "type-cpm": {
+        "items": [
+          "cpm-console"
+        ],
+        "format": "txt",
+        "item_rows": [
+          1,
+          2
+        ]
+      },
+      "cpm": {
+        "items": [
+          "cpm-console"
+        ],
+        "format": "c",
+        "item_rows": [
+          3,
+          15
+        ]
+      },
+      "cpm-session": {
+        "items": [
+          "cpm-console"
+        ],
+        "format": "txt",
+        "item_rows": [
+          16,
+          20
+        ]
+      },
+      "file-io": {
+        "items": [
+          "file-io"
+        ],
+        "format": "c"
+      },
+      "finit": {
+        "items": [
+          "finit"
+        ],
+        "format": "c"
+      },
+      "command-tail": {
+        "items": [
+          "command-tail"
+        ],
+        "format": "c"
+      },
+      "type-getflag": {
+        "items": [
+          "flags"
+        ],
+        "format": "txt",
+        "item_rows": [
+          1,
+          1
+        ]
+      },
+      "getflag": {
+        "items": [
+          "flags"
+        ],
+        "format": "c",
+        "item_rows": [
+          2,
+          53
+        ]
+      },
+      "getflag-prompt": {
+        "items": [
+          "flags"
+        ],
+        "format": "txt",
+        "item_rows": [
+          54,
+          54
+        ]
+      },
+      "flags-help": {
+        "items": [
+          "flags-help"
+        ],
+        "format": "txt"
+      },
+      "console-input": {
+        "items": [
+          "console-input-anl"
+        ],
+        "format": "c",
+        "item_rows": [
+          1,
+          14
+        ]
+      },
+      "annotated-output": {
+        "items": [
+          "console-input-anl"
+        ],
+        "format": "txt",
+        "item_rows": [
+          15,
+          52
+        ]
+      },
+      "type-anlink": {
+        "items": [
+          "link-main"
+        ],
+        "format": "txt",
+        "item_rows": [
+          1,
+          2
+        ]
+      },
+      "anlink": {
+        "items": [
+          "link-main"
+        ],
+        "format": "c",
+        "item_rows": [
+          3,
+          12
+        ]
+      },
+      "type-addint": {
+        "items": [
+          "link-main"
+        ],
+        "format": "txt",
+        "item_rows": [
+          13,
+          13
+        ]
+      },
+      "addint": {
+        "items": [
+          "link-main"
+        ],
+        "format": "s",
+        "item_rows": [
+          14,
+          25
+        ]
+      },
+      "anlink-session": {
+        "items": [
+          "link-main"
+        ],
+        "format": "txt",
+        "item_rows": [
+          26,
+          29
+        ]
+      },
+      "type-z80": {
+        "items": [
+          "link-caller"
+        ],
+        "format": "txt",
+        "item_rows": [
+          1,
+          1
+        ]
+      },
+      "z80": {
+        "items": [
+          "link-caller"
+        ],
+        "format": "lib",
+        "item_rows": [
+          2,
+          24
+        ]
+      },
+      "type-z80test": {
+        "items": [
+          "link-caller"
+        ],
+        "format": "txt",
+        "item_rows": [
+          25,
+          25
+        ]
+      },
+      "z80test": {
+        "items": [
+          "link-caller"
+        ],
+        "format": "anl",
+        "item_rows": [
+          26,
+          50
+        ]
+      },
+      "z80test-prompt": {
+        "items": [
+          "link-caller"
+        ],
+        "format": "txt",
+        "item_rows": [
+          51,
+          51
+        ]
+      },
+      "count-first": {
+        "items": [
+          "style-a"
+        ],
+        "format": "c",
+        "item_rows": [
+          1,
+          11
+        ]
+      },
+      "count-second": {
+        "items": [
+          "style-a"
+        ],
+        "format": "c",
+        "item_rows": [
+          12,
+          20
+        ]
+      },
+      "div-first": {
+        "items": [
+          "style-a"
+        ],
+        "format": "c",
+        "item_rows": [
+          21,
+          28
+        ]
+      },
+      "div-second": {
+        "items": [
+          "style-a"
+        ],
+        "format": "c",
+        "item_rows": [
+          29,
+          35
+        ]
+      },
+      "strcpy-first": {
+        "items": [
+          "style-a"
+        ],
+        "format": "c",
+        "item_rows": [
+          36,
+          46
+        ]
+      },
+      "strcpy-second": {
+        "items": [
+          "style-a"
+        ],
+        "format": "c",
+        "item_rows": [
+          47,
+          51
+        ]
+      },
+      "type-prime": {
+        "items": [
+          "sieve"
+        ],
+        "format": "txt",
+        "item_rows": [
+          1,
+          2
+        ]
+      },
+      "prime": {
+        "items": [
+          "sieve"
+        ],
+        "format": "c",
+        "item_rows": [
+          3,
+          32
+        ]
+      },
+      "prime-session": {
+        "items": [
+          "sieve"
+        ],
+        "format": "txt",
+        "item_rows": [
+          33,
+          36
+        ]
       }
     },
     "0025": {
@@ -509,6 +1103,150 @@
         "format": "bas"
       }
     },
+    "0034": {
+      "initial": {
+        "items": [
+          "initial"
+        ],
+        "format": "txt"
+      },
+      "con": {
+        "items": [
+          "con"
+        ],
+        "format": "txt"
+      },
+      "edited-a-commands": {
+        "items": [
+          "edited-a"
+        ],
+        "format": "txt",
+        "item_rows": [
+          1,
+          3
+        ]
+      },
+      "edited-a-listing": {
+        "items": [
+          "edited-a"
+        ],
+        "format": "txt",
+        "item_rows": [
+          4,
+          17
+        ]
+      },
+      "del": {
+        "items": [
+          "del"
+        ],
+        "format": "txt"
+      },
+      "mov-input": {
+        "items": [
+          "mov-input"
+        ],
+        "format": "txt"
+      },
+      "assembled-a": {
+        "items": [
+          "assembled-a"
+        ],
+        "format": "txt"
+      },
+      "ger-input": {
+        "items": [
+          "ger-input"
+        ],
+        "format": "txt"
+      },
+      "decoded-a": {
+        "items": [
+          "decoded-a"
+        ],
+        "format": "txt"
+      },
+      "before": {
+        "items": [
+          "before"
+        ],
+        "format": "txt"
+      },
+      "chn-a": {
+        "items": [
+          "chn-a"
+        ],
+        "format": "txt"
+      },
+      "after": {
+        "items": [
+          "after"
+        ],
+        "format": "txt"
+      },
+      "chn-b-commands": {
+        "items": [
+          "chn-b"
+        ],
+        "format": "txt",
+        "item_rows": [
+          1,
+          5
+        ]
+      },
+      "chn-b-listing": {
+        "items": [
+          "chn-b"
+        ],
+        "format": "txt",
+        "item_rows": [
+          6,
+          13
+        ]
+      },
+      "print-program": {
+        "items": [
+          "print-program"
+        ],
+        "format": "txt"
+      },
+      "print-obj-a": {
+        "items": [
+          "print-obj-a"
+        ],
+        "format": "txt"
+      },
+      "tones-a": {
+        "items": [
+          "tones-a"
+        ],
+        "format": "txt"
+      },
+      "tone-object": {
+        "items": [
+          "tone-object"
+        ],
+        "format": "txt"
+      },
+      "sweep-a": {
+        "items": [
+          "sweep-a"
+        ],
+        "format": "txt"
+      },
+      "sweep-object": {
+        "items": [
+          "sweep-object"
+        ],
+        "format": "txt"
+      },
+      "hex1": {
+        "items": [
+          "hex1"
+        ],
+        "format": "txt"
+      }
+    },
     "0035": {
       "program": {
         "items": [
@@ -518,6 +1256,39 @@
           "listing-5"
         ],
         "format": "bas"
+      }
+    },
+    "0037": {
+      "test-program-1": {
+        "items": [
+          "test-program-1"
+        ],
+        "format": "bas"
+      },
+      "diskc1": {
+        "items": [
+          "disk-program-1"
+        ],
+        "format": "asm",
+        "item_rows": [
+          1,
+          48
+        ],
+        "scan_assembly_columns": {
+          "prefix": "[ 0-9A-F()]{18}(?P<ordinal>\\d{4}) ",
+          "first": 1,
+          "rows": 48
+        }
+      },
+      "assembly-report": {
+        "items": [
+          "disk-program-1"
+        ],
+        "format": "txt",
+        "item_rows": [
+          49,
+          50
+        ]
       }
     },
     "0038": {

@@ -103,3 +103,19 @@ consecutively numbered assembler statements across two panels. ROUTINE
 contains 83 and accompanies a separate BASIC listing. The printouts
 retain all eight and fifteen object-byte continuation rows respectively.
 All 85 exports across 17 articles matched their reader entries.
+
+### May 1985 reader and clipboard verification
+
+All 21 articles with identified code items now have exports. AGE
+contributes 1,136 numbered assembler rows. Its 137 object-only rows
+remain in the archived printout. DISKC1 contributes 48 source rows.
+Its assembler report and the adjacent numbered BASIC comments have
+separate downloads. In the editor lesson, parenthesized line references
+are significant to commands such as L5+1. The text exports retain them.
+
+The CP/M lesson separates C and assembly examples, submit files,
+shell commands and program output. The printed trans.c and ltob
+excerpts end before a closing brace. Their exports preserve that limit.
+All 174 downloads matched their reader entries byte for byte. At a
+320-pixel viewport, each link's decoded payload and each clipboard copy
+matched its generated file in the volunteer reading room.
