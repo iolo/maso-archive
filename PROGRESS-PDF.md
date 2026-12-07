@@ -6594,3 +6594,9 @@ the aligned bit diagram and the semicolon-prefixed continuations after
 ANA M and NOROOM. Keep all 48 breaks in CLEANUP, whose explanatory
 comments span separate instructions. All 37 reader article projections
 for the two volumes regenerated exactly.
+
+March 1987 article 0014, Listings 1 and 4. Keep all 84 breaks in
+Listing 1, where each symbol declaration repeats PUBLIC, and all 54
+in Listing 4, where even the unlabeled second printer buffer allocation
+starts with its own DB directive. All 16 March reader article
+projections regenerated exactly.
