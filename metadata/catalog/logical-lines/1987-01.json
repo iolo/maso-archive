@@ -1958,6 +1958,46 @@
             "decision": "Keep",
             "match": "end;\n\nbegin  { main program }",
             "reason": "The last source row of list5end and the first of list6 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "program DirectoryDemo;\n\ntype\n  UserSpec   = string[64];\n  Registers  = record\n                 AX,BX,CX,DX,BP,SI,DI,DS,ES,Flags : Integer;\n               end;\n  FileName   = string[13];\n  DTAPointer = ^DTARecord;\n  DTARecord  = record\n                 DOSReserved : array[1..21] of byte;\n                 Attribute   : byte;\n                 FileTime,     { special format }\n                 FileDate,     {    \"       \"   }\n                 SizeLow,\n                 SizeHigh    : integer;\n                 FoundName   : array[1..13] of char;\n               end;\n\nconst\n  NUL        = ^@;   { character 0             }\n  SeekAttrib = $10;  { files & sub-directories }\n\nvar\n  TransferRec : DTAPointer;\n  MatchPtrn   : UserSpec;\n  RetName     : FileName;\n  FilSize     : Real;\n  Count       : Integer;\n  NoFind,\n  LastFile,\n  SubDirec    : Boolean;",
+            "reason": "The DTA fields FileTime and FileDate have aligned comments, followed by SizeLow and SizeHigh in the same integer declaration."
+          },
+          {
+            "decision": "Keep",
+            "match": "procedure PointDTA(Var DTARec : DTAPointer);\n\nconst  GetDTA = $2F00;  { function number }\n\nvar\n  Regs : Registers;\n\nbegin\n  Regs.AX := GetDTA;\n  MsDos(Regs);\n  DTARec := Ptr(Regs.ES, Regs.BX);\nend;",
+            "reason": "The register setup, DOS call and pointer assignment each occupy a separate row."
+          },
+          {
+            "decision": "Keep",
+            "match": "function SizeOfFile(HiWord, Loword : Integer) : Real;\n\nvar\n  BigNo, Size : Real;\n\nbegin\n  BigNo := (MaxInt * 2.0) + 2;\n  if HiWord < 0  then Size := (BigNo + HiWord) * BigNo\n                 else Size := HiWord * BigNo;\n  if LoWord >= 0 then Size := Size + LoWord\n                 else Size := Size + (BigNo + LoWord);\n  SizeOfFile := Size\nend;",
+            "reason": "Both high-word and low-word tests put ELSE on an aligned row of its own."
+          },
+          {
+            "decision": "Keep",
+            "match": "procedure FindFirst(    Pattern : UserSpec;\n                    Var Found   : FileName;\n                    Var Size    : Real;\n                    Var NoMatch : Boolean;\n                    Var LastOne : Boolean;\n                    Var SubDir  : Boolean);\n\nconst  FindFirst = $4E00;  { function number }\n\ntype\n  ASCIIZ = array[1..64] of char;\n\nvar\n  FileSpec : ASCIIZ;\n  Regs     : Registers;\n  PosInStr,\n  Count    : Integer;\n  FoundLen : Byte absolute Found;\n\nbegin\n  for PosInStr := 1 to length(Pattern) do\n    FileSpec[PosInStr] := Pattern[PosInStr];\n  FileSpec[length(Pattern) + 1] := NUL;\n  with Regs do\n    begin\n      DS := Seg(FileSpec);\n      DX := Ofs(FileSpec);\n      CX := SeekAttrib;\n      AX := FindFirst;\n      MsDos(Regs);\n      if (Flags and 1) > 0 then\n        begin\n          case AX of\n               2 : begin  { No match }\n                     NoMatch := True;\n                     LastOne := True;\n                   end;\n              18 : begin  { No more files }\n                     NoMatch := False;\n                     LastOne := True;\n                   end;",
+            "reason": "Each FindFirst parameter occupies an aligned row. Error cases 2 and 18 use parallel assignment blocks."
+          },
+          {
+            "decision": "Keep",
+            "match": "else\n              writeln(^G'Can''t interpret error return code');\n              Halt;\n            end;  { end of case }\n          end\n        else\n          begin  { No error return code }\n            NoMatch := False;\n            LastOne := False;\n          end;\n      end;  { end of with Regs }\n\n      if (not NoMatch) then\n      with TransferRec^ do\n      begin\n        Found := FoundName;\n        Count := 0;\n        While Found[Count] <> NUL do Count := Count + 1;\n        FoundLen := Count;\n        for Count := length(Found) + 1 to 13\n          do Found := Found + ' ';\n        if (Attribute and SeekAttrib) > 0\n          then SubDir := True\n          else SubDir := False;\n        if not SubDir\n          then Size := SizeOfFile(SizeHigh, SizeLow)\n          else Size := 0.0;\n      end;  { end of with TransferRec }\nend;",
+            "reason": "The successful search sets both flags on separate rows. The attribute and size tests separate their THEN and ELSE clauses."
+          },
+          {
+            "decision": "Keep",
+            "match": "procedure FindNext(Var Found   : FileName;\n                   Var Size    : Real;\n                   Var LastOne : Boolean;\n                   Var SubDir  : Boolean);\n\nconst  FindNext = $4F00;  { function number }\n\nvar\n  Regs     : Registers;\n  Count    : Integer;\n  FoundLen : Byte absolute Found;\n\nbegin\n  with Regs do\n    begin\n      AX := FindNext;\n      MsDos(Regs);\n      if (Flags and 1) > 0 then\n        if AX = 18 then LastOne := True\n        else\n          begin\n            writeln(^G'Cant''t interpret error return code');\n            Halt;\n          end\n      else LastOne := False;\n    end;  { end of with Regs }\n\n    with TransferRec^ do\n    begin\n      Found := FoundName;\n      Count := 0;",
+            "reason": "FindNext repeats the aligned parameter declarations. Register calls, error handling and initial name assignments occupy separate statement rows."
+          },
+          {
+            "decision": "Keep",
+            "match": "While Found[Count] <> NUL do Count := Count + 1;\n      FoundLen := Count;\n      for Count := length(Found) + 1 to 13\n        do Found := Found + ' ';\n      if (Attribute and SeekAttrib) > 0\n        then SubDir := True\n        else SubDir := False;\n      if not SubDir\n        then Size := SizeOfFile(SizeHigh, SizeLow)\n        else Size := 0.0;\n    end;  { end of with TransferRec }\nend;",
+            "reason": "The count loop and following length assignment repeat the FindFirst layout. The name-padding loop has an indented DO row."
+          },
+          {
+            "decision": "Keep",
+            "match": "begin  { main program }\n  ClrScr;\n  writeln(' Demonstration of Directory Search Calls ');\n  writeln;\n  write(' Input Find pattern : ');\n  readln(MatchPtrn);\n  writeln;\n  Count := 0;\n  PointDTA(TransferRec);\n  FindFirst(MatchPtrn, RetName, FilSize, NoFind, LastFile, SubDirec);\n  if NoFind or LastFile\n    then writeln('File not found.')\n    else\n      begin\n        while (not LastFile) do\n          begin\n            if SubDirec then LowVideo;\n            write(RetName,'  ',FilSize:8:0,'   ');\n            NormVideo;\n            Count := Count + 1;\n            if (Count mod 3) = 0 then writeln;\n            FindNext(RetName, FilSize, LastFile, SubDirec);\n          end;\n      end;\n\n  if (Count mod 3) <> 0 then writeln;\n  writeln;\n  write('--- ', Count, ' Files or ');\n  LowVideo;\n  write('Sub-Directories');\n  NormVideo;\n  writeln(' found ---');\nend.",
+            "reason": "The main loop prints a name and size, advances the count and calls FindNext on separate rows. The final message changes video mode between its output calls."
           }
         ]
       }

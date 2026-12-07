@@ -6498,3 +6498,11 @@ groups with a distinct annotated instruction. MTSE follows prog2
 with prog4, preserving the FOR header before its BEGIN. All 101
 reader article projections regenerated exactly. Internal boundaries
 within the panels remain a separate review step for these programs.
+
+January 1987 article 0048, DirectoryDemo. Checked 195 interior breaks
+in the eight restored regions. Together with the region transitions
+and their blank separators the decisions cover all 207 breaks.
+FindFirst and FindNext repeat the same parameter alignment, padding
+loop and attribute test. The file-size routine places both ELSE
+clauses under their corresponding THEN. All 20 January reader
+article projections regenerated exactly.
