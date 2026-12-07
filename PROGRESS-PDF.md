@@ -8331,3 +8331,11 @@ single-block listing, the reader now displays the listing once with
 its download and scan-region links. Loaded the production build in
 Chromium and verified one copy of line 20 and exact agreement between
 the rendered code, the download contents and the two-line BASIC export.
+
+September 1985 article 0001, addressed figure labels. Verified that all
+30 runs of progressing addresses in 15 restored label blocks occur at
+unique positions in their associated exports. The reader inventory now
+records the one-based starting export row for each match, tracing 199
+Keep boundaries to both sets of rows. For example, figure 17 panel B
+rows 1–12 correspond to rows 4–15 of fig17.txt. The collection reader
+audit passed across 7,742 paper exports.

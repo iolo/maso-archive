@@ -328,9 +328,14 @@ def reader_inventory(data, projection):
                 for listing in listings:
                     if listing['file'] not in neighbors:
                         continue
-                    exported = '\n' + listing['text'].rstrip('\n') + '\n'
-                    covered = [span for span in spans if
-                               '\n' + '\n'.join(rows[span['first_row'] - 1:span['last_row']]) + '\n' in exported]
+                    exported = listing['text'].splitlines()
+                    covered = []
+                    for span in spans:
+                        excerpt = rows[span['first_row'] - 1:span['last_row']]
+                        starts = [i for i, line in enumerate(exported) if line == excerpt[0]
+                                  and exported[i:i + len(excerpt)] == excerpt]
+                        if starts:
+                            covered.append(dict(**span, export_first_rows=[i + 1 for i in starts]))
                     if covered:
                         matches[listing['file']] = covered
                 yield dict(**source, kind='addressed-prose', block=i, regions=regions,
