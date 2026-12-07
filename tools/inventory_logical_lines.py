@@ -363,7 +363,8 @@ def reader_inventory(data, projection):
                     match = boundary.get('match', '')
                     if boundary['decision'] == 'Join':
                         replacement = boundary.get('replacement', '')
-                        if not replacement or replacement.count('\n') >= match.count('\n'):
+                        # Reading down printed columns can retain or increase the row count.
+                        if not replacement or replacement == match:
                             continue
                         match = replacement
                     elif match.count('\n') < 2:

@@ -10427,3 +10427,11 @@ ordinal. September article 0026 Listing 4 puts the TABLE comment on
 source row 56. Its intervening addressed row at 0382 carries object
 bytes for that statement. The catalog retains both printed rows and
 now gives the export location beside the original reason.
+
+November 1983 article 0041 and February 1987 article 0038. The reader
+audit now locates both cataloged Join passages that restore column order
+without reducing the number of rows. Verified that robot-hex retains
+all 28 addressed records and advances by eight from 0100 through 01D8.
+In ze2.bat the six commands in the left column precede the five in the
+right column. Checked all eleven commands against their original column
+positions and verified that only these two inventory records changed.
