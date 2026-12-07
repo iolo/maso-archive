@@ -7612,3 +7612,14 @@ The Forth commands, filename prompt with typed input, compilation
 report, and stack responses each occupy their own transcript lines.
 The right-hand annotations belong to the lines they explain. See the
 [restored transcripts](archive/scans/1987-02/restoration/whole-issue/articles/0008/reading.json).
+
+April 1987 article 0017, MSX-DOS and CP/M directory examples. The dump
+figures have short device-status captions, while the adjacent prose
+regions contain the full restored displays. Both now have plain-text
+exports. Keep the MSX-DOS column heading and the 23 addressed rows
+from 000 through 160 hexadecimal. The CP/M display has 21 rows of 16
+bytes each. Keep the 20 internal boundaries, including the three final
+rows filled with E5. The alternating filename and allocation rows
+explain the two-line directory entries. See the
+[original reading items](archive/scans/1987-04/restoration/whole-issue/articles/0017/reading.json)
+and [export definitions](metadata/catalog/logical-lines/1987-04.json).
