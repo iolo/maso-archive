@@ -1,0 +1,359 @@
+{
+  "volume": "1985-11",
+  "articles": {
+    "0005": {
+      "p200-save-command": {
+        "blocks": [
+          "p200-save-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p200-clear-command": {
+        "blocks": [
+          "p200-clear-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p201-load-commands": {
+        "blocks": [
+          "p201-load-commands"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p201-call-examples": {
+        "blocks": [
+          "p201-call-examples"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "list1": {
+        "blocks": [
+          "p201-list1-a",
+          "p202-list1-b",
+          "p202-list1-c"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "200 IF (SU MOD 256) <> A THEN PRINT\" DATA ERROR IN\nLINE \";L:END",
+            "replacement": "200 IF (SU MOD 256) <> A THEN PRINT\" DATA ERROR IN LINE \";L:END"
+          },
+          {
+            "match": "300 PRINT\"BSAVE\";CHR$(34);\"CAS:LPTOUT\";CHR$(34);\",\n&hD000,&hD150\"",
+            "replacement": "300 PRINT\"BSAVE\";CHR$(34);\"CAS:LPTOUT\";CHR$(34);\",&hD000,&hD150\""
+          }
+        ]
+      },
+      "list2": {
+        "blocks": [
+          "p202-list2-a",
+          "p203-list2-b",
+          "p203-list2-c",
+          "p204-list2-d",
+          "p204-list2-e",
+          "p205-list2-f"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "1120 ' D000- CDCFD0        CALL PRTSET ;Set the line\ns of the printer in 8/27inch",
+            "replacement": "1120 ' D000- CDCFD0        CALL PRTSET ;Set the lines of the printer in 8/27inch"
+          },
+          {
+            "match": "1180 ' D006- CDBAD0        CALL ESC2 ;Set a bit im\nage mode",
+            "replacement": "1180 ' D006- CDBAD0        CALL ESC2 ;Set a bit image mode"
+          },
+          {
+            "match": "1200 '                    ; Print of the lower 4 bi\nts of the upper 4bytes",
+            "replacement": "1200 '                    ; Print of the lower 4 bits of the upper 4bytes"
+          },
+          {
+            "match": "1220 ' D00A- 0620          LD   B,20H ;Length of 1\nline",
+            "replacement": "1220 ' D00A- 0620          LD   B,20H ;Length of 1 line"
+          },
+          {
+            "match": "1230 ' D00C- 2E00          LD   L,0H ;adrress of u\npper 4 bytes",
+            "replacement": "1230 ' D00C- 2E00          LD   L,0H ;adrress of upper 4 bytes"
+          },
+          {
+            "match": "1310 ' D018- ED67          RRD ; saving a lower nibb\nle",
+            "replacement": "1310 ' D018- ED67          RRD ; saving a lower nibble"
+          },
+          {
+            "match": "1330 ' D01B- CD93D0        CALL PUFF ; 4bits => 8bit\ns",
+            "replacement": "1330 ' D01B- CD93D0        CALL PUFF ; 4bits => 8bits"
+          },
+          {
+            "match": "1350 ' D01F- CD93D0        CALL PUFF ; 4bytes=> 8byt\nes",
+            "replacement": "1350 ' D01F- CD93D0        CALL PUFF ; 4bytes=> 8bytes"
+          },
+          {
+            "match": "1420 '                    ; Print of the lower 4bit\ns of th upper 4bytes",
+            "replacement": "1420 '                    ; Print of the lower 4bits of th upper 4bytes"
+          },
+          {
+            "match": "1470 ' D030- CD93D0        CALL PUFF ; 4bits => 8bit\ns",
+            "replacement": "1470 ' D030- CD93D0        CALL PUFF ; 4bits => 8bits"
+          },
+          {
+            "match": "1490 ' D034- CD93D0        CALL PUFF ; 4bytes=> 8byt\nes",
+            "replacement": "1490 ' D034- CD93D0        CALL PUFF ; 4bytes=> 8bytes"
+          },
+          {
+            "match": "1600 '                    ; Print of the upper 4bit\ns of the lower 4bytes",
+            "replacement": "1600 '                    ; Print of the upper 4bits of the lower 4bytes"
+          },
+          {
+            "match": "1610 ' D047- CDBAD0        CALL ESC2 ;Set a bit imag\ne mode",
+            "replacement": "1610 ' D047- CDBAD0        CALL ESC2 ;Set a bit image mode"
+          },
+          {
+            "match": "1820 '                    ; Print of the lower 4bit\ns of the lower 4bytes",
+            "replacement": "1820 '                    ; Print of the lower 4bits of the lower 4bytes"
+          }
+        ]
+      }
+    },
+    "0018": {
+      "delete-code": {
+        "blocks": [
+          "delete-code"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "DELETE 10250-10320 : DELETE 10120 : DELETE 113\n40-11390",
+            "replacement": "DELETE 10250-10320 : DELETE 10120 : DELETE 11340-11390"
+          }
+        ]
+      },
+      "codea": {
+        "blocks": [
+          "codea"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "1040 P0=M:P1=32:P2=-2:P3=175:P4=25:P5=8:P6=1:P7=6:\nS=0",
+            "replacement": "1040 P0=M:P1=32:P2=-2:P3=175:P4=25:P5=8:P6=1:P7=6:S=0"
+          },
+          {
+            "match": "10180 DRAW\"BM=X;,=Y;C=C;S4L1D1R2U2L2D1\":GOSUB 1250\n0",
+            "replacement": "10180 DRAW\"BM=X;,=Y;C=C;S4L1D1R2U2L2D1\":GOSUB 12500"
+          },
+          {
+            "match": "12110 A$=MID$(\"LIN   ERAS  BOX   FILL PAINT CIRCL\nE\",M*6-5,6)",
+            "replacement": "12110 A$=MID$(\"LIN   ERAS  BOX   FILL PAINT CIRCLE\",M*6-5,6)"
+          }
+        ]
+      }
+    },
+    "0019": {
+      "output3": {
+        "blocks": [
+          "output3"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "assembly": {
+        "blocks": [
+          "assembly"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "output5": {
+        "blocks": [
+          "output5"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "example-code": {
+        "blocks": [
+          "example-code"
+        ],
+        "format": "bas",
+        "joins": []
+      }
+    },
+    "0030": {
+      "code1": {
+        "blocks": [
+          "code1"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "code2": {
+        "blocks": [
+          "code2"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "code3": {
+        "blocks": [
+          "code3"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "code4": {
+        "blocks": [
+          "code4"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "code5": {
+        "blocks": [
+          "code5"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "code6": {
+        "blocks": [
+          "code6"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "code7": {
+        "blocks": [
+          "code7"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "code8": {
+        "blocks": [
+          "code8"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "code9": {
+        "blocks": [
+          "code9"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "code10": {
+        "blocks": [
+          "code10"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0031": {
+      "assembly1": {
+        "blocks": [
+          "assembly1"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "assembly2": {
+        "blocks": [
+          "assembly2"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "replacements": {
+        "blocks": [
+          "replacements"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0042": {
+      "code1": {
+        "blocks": [
+          "code1"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "code2": {
+        "blocks": [
+          "code2"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "code3": {
+        "blocks": [
+          "code3"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0043": {
+      "menu61": {
+        "blocks": [
+          "menu61"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "listing61": {
+        "blocks": [
+          "listing61"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "directive62": {
+        "blocks": [
+          "directive62"
+        ],
+        "format": "pas",
+        "joins": []
+      }
+    },
+    "0046": {
+      "p199-list1": {
+        "blocks": [
+          "p199-list1"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "120 IF S/2 = INT(S/2) THEN PRINT \"SIDE MUST BE AN\nODD NUMBER\" : GOTO 110",
+            "replacement": "120 IF S/2 = INT(S/2) THEN PRINT \"SIDE MUST BE AN ODD NUMBER\" : GOTO 110"
+          },
+          {
+            "match": "130 IF S < 3 THEN PRINT \"SIDE MUST BE 3 OR LARGER\"\n : GOTO 110",
+            "replacement": "130 IF S < 3 THEN PRINT \"SIDE MUST BE 3 OR LARGER\" : GOTO 110"
+          }
+        ]
+      },
+      "p199-list2": {
+        "blocks": [
+          "p199-list2"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "p199-list3": {
+        "blocks": [
+          "p199-list3"
+        ],
+        "format": "bas",
+        "joins": []
+      }
+    }
+  }
+}
