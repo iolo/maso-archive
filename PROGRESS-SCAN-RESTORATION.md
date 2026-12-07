@@ -7597,3 +7597,18 @@ colon inside the quoted field and the intentionally open final quotation.
 The GOTO examples preserve the separated tokens used by the diagrams.
 The two assembly tests retain the instruction and branch on separate
 lines as printed.
+
+March 1987 article 0024, sector editor figures 5–8. Keep all 60
+boundaries inside the four displayed dumps. In each figure, caption
+lines 4–19 show decimal offsets 0 through 120 in steps of eight. The
+rightmost characters display the same bytes as text, even where a Pascal
+identifier continues on the following row. The command menu starts a
+separate screen line after offset 120. See the
+[restored captions](archive/scans/1987-03/restoration/whole-issue/articles/0024/reading.json).
+
+February 1987 article 0008, figures `example` and `results`. Keep the
+six breaks in the FCB example and the four in the factorial example.
+The Forth commands, filename prompt with typed input, compilation
+report, and stack responses each occupy their own transcript lines.
+The right-hand annotations belong to the lines they explain. See the
+[restored transcripts](archive/scans/1987-02/restoration/whole-issue/articles/0008/reading.json).
