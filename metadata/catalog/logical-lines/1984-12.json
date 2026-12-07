@@ -368,6 +368,25 @@
         "format": "txt",
         "joins": []
       }
+    },
+    "0002": {
+      "motor-test": {
+        "format": "asm",
+        "row_kind": "unnumbered",
+        "joins": []
+      },
+      "program-hex": {
+        "format": "txt",
+        "row_kind": "unnumbered",
+        "joins": []
+      }
+    },
+    "0003": {
+      "robot-monitor": {
+        "format": "txt",
+        "row_kind": "numbered",
+        "joins": []
+      }
     }
   }
 }
