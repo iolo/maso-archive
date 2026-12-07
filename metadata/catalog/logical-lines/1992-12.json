@@ -1188,6 +1188,13 @@
             "match": "            fprintf(stderr, \"%s: No such file or\ndirectory\\n\", cline[1]);",
             "replacement": "            fprintf(stderr, \"%s: No such file or directory\\n\", cline[1]);"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "                    fprintf(stderr, \"limit: Improper or unknown\\\n                        scale factor.\\n\");",
+            "reason": "The trailing backslash explicitly continues the diagnostic string. The leading spaces on the following row are part of the string."
+          }
         ]
       }
     },

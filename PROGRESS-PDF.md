@@ -5567,3 +5567,9 @@ previously documented Uncertain breaks and the Keep between 7540 and
 7545. Repeated telephone and confirmation prompts differ in alignment
 and do not establish the padding in these fields. A fresh volume export
 reproduced the existing reader projection.
+
+December 1992 article 0023, shell listing, pages 300–305. Recorded Keep
+at the backslash after `Improper or unknown`. The next row's indentation
+is inside the continued C string. The other two split output strings
+found by this check, in article 0026, already have explicit Keep records.
+Regenerating the volume reproduced its existing reader projection.
