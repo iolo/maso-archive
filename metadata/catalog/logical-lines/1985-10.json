@@ -143,6 +143,93 @@
         "joins": []
       }
     },
+    "0009": {
+      "example1": {
+        "blocks": [
+          "example1"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "example2": {
+        "blocks": [
+          "example2",
+          "example2-total"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "monitor-entry": {
+        "blocks": [
+          "monitor-entry"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "monitor-command": {
+        "blocks": [
+          "monitor-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "tape-command": {
+        "blocks": [
+          "tape-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "disk-command": {
+        "blocks": [
+          "disk-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "dump": {
+        "blocks": [
+          "dump"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "example-command": {
+        "blocks": [
+          "example-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "assembly": {
+        "blocks": [
+          "assembly"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "4 *          BY SONG WON-SHIK\n    1985.7",
+            "replacement": "4 *          BY SONG WON-SHIK 1985.7"
+          },
+          {
+            "match": "231 *        Y = TOKEN NUM\n    BER",
+            "replacement": "231 *        Y = TOKEN NUMBER"
+          },
+          {
+            "match": "240 MES      DCI \"START ADDRESS \"\n    ;1",
+            "replacement": "240 MES      DCI \"START ADDRESS \" ;1"
+          },
+          {
+            "match": "242          DCI \"NONSTOP PRINT?(Y/\n    N) \" ;1C",
+            "replacement": "242          DCI \"NONSTOP PRINT?(Y/N) \" ;1C"
+          },
+          {
+            "match": "244          DCI \" +0 +1 +2\n    +3 +4 +5 +6 +7 \" ;32",
+            "replacement": "244          DCI \" +0 +1 +2 +3 +4 +5 +6 +7 \" ;32"
+          }
+        ]
+      }
+    },
     "0010": {
       "monitor-commands": {
         "blocks": [
@@ -470,6 +557,154 @@
         ],
         "format": "txt",
         "joins": []
+      }
+    },
+    "0012": {
+      "save-commands": {
+        "blocks": [
+          "save-commands"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "dump": {
+        "blocks": [
+          "dump"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "basic": {
+        "blocks": [
+          "basic"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "80 CLEAR:SCREEN0,0,0:CGINIT:BEEP:PRINTCHR$(22):CLE\nAR&HC000",
+            "replacement": "80 CLEAR:SCREEN0,0,0:CGINIT:BEEP:PRINTCHR$(22):CLEAR&HC000"
+          },
+          {
+            "match": "90 COLOR2:CLS:PRINT:PRINT\"   Select a function to\ndraw !\":PRINT",
+            "replacement": "90 COLOR2:CLS:PRINT:PRINT\"   Select a function to draw !\":PRINT"
+          },
+          {
+            "match": "200 LINE(0,0)-(63,31),PSET,4,B:LINE(0,5)-(63,5),PS\nET,4",
+            "replacement": "200 LINE(0,0)-(63,31),PSET,4,B:LINE(0,5)-(63,5),PSET,4"
+          },
+          {
+            "match": "220 W$=INKEY$(1):IFW$<\"0\"ORW$>\"9\"THEN220ELSEW=VAL(\nW$)",
+            "replacement": "220 W$=INKEY$(1):IFW$<\"0\"ORW$>\"9\"THEN220ELSEW=VAL(W$)"
+          },
+          {
+            "match": "230 LOCATE4,W+2:COLOR3:PRINTSCRN$(4,W+2,3):COLOR2:\nIFW=9THENSCREEN0,0,5:GOSUB\"RE\":GOTO480",
+            "replacement": "230 LOCATE4,W+2:COLOR3:PRINTSCRN$(4,W+2,3):COLOR2:IFW=9THENSCREEN0,0,5:GOSUB\"RE\":GOTO480"
+          },
+          {
+            "match": "250 LOCATE4,13:PRINT\"Type scaling factor (y/x)\":LO\nCATE4,14:INPUT SF",
+            "replacement": "250 LOCATE4,13:PRINT\"Type scaling factor (y/x)\":LOCATE4,14:INPUT SF"
+          },
+          {
+            "match": "290 LOCATE4,13:PRINT\" 1 UNIT ?\":LOCATE4,14:INPUT U\nN",
+            "replacement": "290 LOCATE4,13:PRINT\" 1 UNIT ?\":LOCATE4,14:INPUT UN"
+          },
+          {
+            "match": "340 ON W GOSUB\"?1\",\"?2\",\"?3\",\"?4\",\"?5,6\",\"?5,6\",\"?\n7,8\",\"?7,8\"",
+            "replacement": "340 ON W GOSUB\"?1\",\"?2\",\"?3\",\"?4\",\"?5,6\",\"?5,6\",\"?7,8\",\"?7,8\""
+          },
+          {
+            "match": "360 SCREEN 0,0,5:LINE(0,95)-(255,95),PSET,1:LINE(1\n27,0)-(127,191),PSET,1",
+            "replacement": "360 SCREEN 0,0,5:LINE(0,95)-(255,95),PSET,1:LINE(127,0)-(127,191),PSET,1"
+          },
+          {
+            "match": "460 ON W GOSUB\"P123\",\"P123\",\"P123\",\"P45\",\"P45\",\"P6\n\",\"P78\",\"P78\"",
+            "replacement": "460 ON W GOSUB\"P123\",\"P123\",\"P123\",\"P45\",\"P45\",\"P6\",\"P78\",\"P78\""
+          },
+          {
+            "match": "490 IF INKEY$(0)=\"Y\"THENRUNELSEIF INKEY$(0)=\"N\"THE\nNSCREEN0,0,0:COLOR0:CLS:ENDELSEGOTO490",
+            "replacement": "490 IF INKEY$(0)=\"Y\"THENRUNELSEIF INKEY$(0)=\"N\"THENSCREEN0,0,0:COLOR0:CLS:ENDELSEGOTO490"
+          },
+          {
+            "match": "950 LABEL\"P78\":IF W=7THENCC=0ELSEIFW=8THENCC=PAI(1\n)/2",
+            "replacement": "950 LABEL\"P78\":IF W=7THENCC=0ELSEIFW=8THENCC=PAI(1)/2"
+          },
+          {
+            "match": "1180 IFA$=\"Y\"THEN\"MEMORY\"ELSEIFA$<>\"N\"THENBEEP:GOT\nO1170",
+            "replacement": "1180 IFA$=\"Y\"THEN\"MEMORY\"ELSEIFA$<>\"N\"THENBEEP:GOTO1170"
+          },
+          {
+            "match": "1200 IFA$=\"Y\"THEN\"HC\"ELSEIFA$<>\"N\"THENBEEP:GOTO119\n0",
+            "replacement": "1200 IFA$=\"Y\"THEN\"HC\"ELSEIFA$<>\"N\"THENBEEP:GOTO1190"
+          },
+          {
+            "match": "1280 FORI=0TO&H17FF:POKEI+MO,INP(I):OUTI,255-INP(I\n)",
+            "replacement": "1280 FORI=0TO&H17FF:POKEI+MO,INP(I):OUTI,255-INP(I)"
+          },
+          {
+            "match": "1290 NEXT:CALL&H13B0:FORI=0TO383:OUTI,0:NEXT:GOTO1\n190",
+            "replacement": "1290 NEXT:CALL&H13B0:FORI=0TO383:OUTI,0:NEXT:GOTO1190"
+          },
+          {
+            "match": "1430 LOCATE1,0:PRINT\"Do you want S/L?\":A$=INKEY$(1\n):IFA$=\"L\"THEN\"LOAD\"ELSEIFA$<>\"S\"THENBEEP:GOTO1430",
+            "replacement": "1430 LOCATE1,0:PRINT\"Do you want S/L?\":A$=INKEY$(1):IFA$=\"L\"THEN\"LOAD\"ELSEIFA$<>\"S\"THENBEEP:GOTO1430"
+          },
+          {
+            "match": "1440 MEM$(&H37E,23)=\" Push record button !!\"+CHR$(\n0)",
+            "replacement": "1440 MEM$(&H37E,23)=\" Push record button !!\"+CHR$(0)"
+          },
+          {
+            "match": "1450 LOCATE1,0:PRINT\"MODE(1/2)?\n\";A$=INKEY$(1)",
+            "replacement": "1450 LOCATE1,0:PRINT\"MODE(1/2)?\";A$=INKEY$(1)"
+          },
+          {
+            "match": "1490 LOCATE0,0:PRINT\"\n \";LOCATE1,0:PRINT\"File name?\";:NA$=\"\"",
+            "replacement": "1490 LOCATE0,0:PRINT\" \";LOCATE1,0:PRINT\"File name?\";:NA$=\"\""
+          },
+          {
+            "match": "1510 IFA$=CHR$(8)ANDNA$<>\"\"THENPRINTCHR$(29);\" \";C\nHR$(29);:NA$=LEFT$(NA$,LEN(NA$)-1)",
+            "replacement": "1510 IFA$=CHR$(8)ANDNA$<>\"\"THENPRINTCHR$(29);\" \";CHR$(29);:NA$=LEFT$(NA$,LEN(NA$)-1)"
+          },
+          {
+            "match": "1530 IFA$=>\" \"AND LEN(NA$)<16THENPRINTA$;:NA$=NA$+\nA$",
+            "replacement": "1530 IFA$=>\" \"AND LEN(NA$)<16THENPRINTA$;:NA$=NA$+A$"
+          },
+          {
+            "match": "1590 A$=\"PUSH PLAY BUTTON\"+CHR$(0)+\"PUSH RECORD &\n\"+CHR$(0)",
+            "replacement": "1590 A$=\"PUSH PLAY BUTTON\"+CHR$(0)+\"PUSH RECORD &\"+CHR$(0)"
+          },
+          {
+            "match": "1600 MEM$(&H37E,LEN(A$))=A$:MEM$(&H375,8)=\" Name :\n \"",
+            "replacement": "1600 MEM$(&H37E,LEN(A$))=A$:MEM$(&H375,8)=\" Name : \""
+          },
+          {
+            "match": "1620 LOCATE0,0:PRINT\" Wait a minutes !!\n\"",
+            "replacement": "1620 LOCATE0,0:PRINT\" Wait a minutes !!\""
+          },
+          {
+            "match": "1650 LABEL\"LOAD\":A$=\" Push play button !!\"+CHR$(0)\n:MEM$(&H37E,LEN(A$))=A$",
+            "replacement": "1650 LABEL\"LOAD\":A$=\" Push play button !!\"+CHR$(0):MEM$(&H37E,LEN(A$))=A$"
+          },
+          {
+            "match": "1680 CLS:LOCATE0,0:CALL&H2E0:LOCATE0,0:PRINT\" Wait\n a minutes !!     \"",
+            "replacement": "1680 CLS:LOCATE0,0:CALL&H2E0:LOCATE0,0:PRINT\" Wait a minutes !!     \""
+          },
+          {
+            "match": "1750 LOCATE0,1:PRINT\" File name : \";:POKE&HF000,&H\n11,&H97,&H13,&HC3,&H15,0:CALL&HF000:CALL&H2A",
+            "replacement": "1750 LOCATE0,1:PRINT\" File name : \";:POKE&HF000,&H11,&H97,&H13,&HC3,&H15,0:CALL&HF000:CALL&H2A"
+          },
+          {
+            "match": "1820 FORI=0TO17:READA$:MO=VAL(\"&H\"+A$):POKE&H13B0+\nI,MO:NEXT",
+            "replacement": "1820 FORI=0TO17:READA$:MO=VAL(\"&H\"+A$):POKE&H13B0+I,MO:NEXT"
+          },
+          {
+            "match": "1830 FORI=1TO20:CALL&H13B0:BEEP:NEXT:FORI=0TO1000:\nNEXT:RETURN",
+            "replacement": "1830 FORI=1TO20:CALL&H13B0:BEEP:NEXT:FORI=0TO1000:NEXT:RETURN"
+          },
+          {
+            "match": "1840 DATA 1,FF,17,11,0,18,ED,78,2F,ED,79,B,1B,7A,B\n3,20,F5,C9",
+            "replacement": "1840 DATA 1,FF,17,11,0,18,ED,78,2F,ED,79,B,1B,7A,B3,20,F5,C9"
+          }
+        ]
       }
     },
     "0013": {
