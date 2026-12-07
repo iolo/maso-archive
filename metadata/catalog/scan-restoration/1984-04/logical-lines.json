@@ -210,43 +210,50 @@
         "regions": [
           "fig2"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundary_review": "Keep one internal break. The label, opcode, operand and comment headings precede one example instruction."
       },
       {
         "regions": [
           "listing1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundary_review": "Keep all 24 internal breaks. EQU and ORG directives, instructions and semicolon-prefixed comment rows occupy separate report rows. The indented comment continuations each carry their own semicolon."
       },
       {
         "regions": [
           "listing2"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundary_review": "Keep all 7 internal breaks. ORG precedes the separately addressed instructions, and PAGE follows RET."
       },
       {
         "regions": [
           "listing3"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundary_review": "Keep all 15 internal breaks. The standalone semicolon comment continues the explanation of register B. A blank separates RET from the complete DB string. Each following object-code row carries its own address."
       },
       {
         "regions": [
           "listing4"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundary_review": "Keep all 19 internal breaks. Each instruction has a separate address. A blank separates RET from the string declaration. The object-code rows have successive addresses, followed by a separate zero-byte declaration."
       },
       {
         "regions": [
           "ascii-low"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundary_review": "Keep all 49 internal breaks. The title and column headings precede one character per row. Decimal, hexadecimal and octal values identify the same consecutive character codes."
       },
       {
         "regions": [
           "ascii-high"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundary_review": "Keep all 49 internal breaks. The title and column headings precede one character per row. Decimal, hexadecimal and octal values identify the same consecutive character codes."
       }
     ],
     "0020": [

@@ -8087,3 +8087,11 @@ are Uncertain because the printout supplies no source ordinal for the
 blank itself. The reader inventory records their exact export positions
 after removing object-code continuation rows. All 7,756 reader
 comparisons passed.
+
+April 1984 article 0019. Verified all 164 retained breaks across eight
+exports. Each continued assembler comment starts with its own semicolon.
+The object-byte continuations following a DB string carry separate
+addresses. In both ASCII tables the decimal, hexadecimal and octal
+columns agree on each successive value from 32 through 127. Figure 1
+has one row. Rebuilt the April exports and passed the reader comparison
+for all 7,756 paper exports.
