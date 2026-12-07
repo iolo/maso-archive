@@ -524,6 +524,18 @@ def export_reading_items(plan, output, reader):
                         raise ValueError(f'{key}/{group}: correction target missing or ambiguous')
                     framed = framed.replace(before, after)
                 text = framed[1:]
+            elif 'copy_con' in spec:
+                session, = (entry for entry in entries if entry['file'] == spec['session'])
+                ids = session['blocks']
+                rows = session['text'].splitlines()
+                command = spec['copy_con']
+                if not command.lower().startswith('b>copy con ') or rows.count(command) != 1:
+                    raise ValueError(f'{key}/{group}: missing or ambiguous COPY CON command')
+                start = rows.index(command) + 1
+                end = rows.index('^Z', start)
+                if end == start or any(row.startswith('B>') for row in rows[start:end]):
+                    raise ValueError(f'{key}/{group}: incomplete COPY CON input')
+                text = '\n'.join(rows[start:end]) + '\n'
             elif 'figure_rows' in spec:
                 ids = [spec['caption']]
                 items = reading['items']

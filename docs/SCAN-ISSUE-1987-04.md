@@ -91,3 +91,18 @@ source column, including labels. The Apple monitor examples retain
 their addresses. The two April reader builds agreed byte for byte and
 all 80 files matched their reader entries. Thirteen mapped articles and
 the volume-wide review and browser clipboard check remain.
+
+Five further articles bring April to 175 exports across sixteen articles.
+In the DOS lesson, each COPY CON session identifies the filename and
+ends the file input with ^Z. The batch downloads contain the intervening
+command lines. On page 117 a single transcript creates both DIRPRT.BAT
+and DISPRT.BAT. Each has its own export.
+
+The spreadsheet lesson's closing example prints five prompts on two
+rows without cell addresses. Whether the break represents two macro
+cells or a column wrap is uncertain. Keep the break. The CP/M disk
+editor's three headers have separate exports. The Fortran examples
+retain their fixed-column indentation. BADUCK follows the two columns
+of each page from 226 through 236 in one Pascal file. All 175 exports
+matched the generated reader text byte for byte. Eight mapped articles
+and the volume-wide review and browser clipboard check remain.

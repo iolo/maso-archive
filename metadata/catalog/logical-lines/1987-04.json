@@ -474,12 +474,506 @@
         "format": "txt"
       }
     },
+    "0013": {
+      "delete-line": {
+        "items": [
+          "delete-line"
+        ],
+        "format": "txt"
+      },
+      "product-sheet": {
+        "items": [
+          "format1",
+          "format2",
+          "format3",
+          "colwidth"
+        ],
+        "format": "txt"
+      },
+      "quotation-sheet": {
+        "items": [
+          "quote1",
+          "quote2",
+          "quote3",
+          "quote4",
+          "quote5",
+          "quote6",
+          "quote7"
+        ],
+        "format": "txt"
+      },
+      "insert-row": {
+        "items": [
+          "insert-row"
+        ],
+        "format": "txt"
+      },
+      "sort-commands": {
+        "items": [
+          "sort-commands"
+        ],
+        "format": "txt"
+      },
+      "save-command": {
+        "items": [
+          "save-command"
+        ],
+        "format": "txt"
+      },
+      "extract": {
+        "items": [
+          "extract"
+        ],
+        "format": "txt"
+      },
+      "add": {
+        "items": [
+          "add"
+        ],
+        "format": "txt"
+      },
+      "delete": {
+        "items": [
+          "delete"
+        ],
+        "format": "txt"
+      },
+      "macro": {
+        "items": [
+          "macro"
+        ],
+        "format": "txt",
+        "omit_rows": [
+          "{새로운 상품의 추가}는"
+        ],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "{?}~{right}{?}~{right}{?}~\n{right}{?}~{right}{?}~",
+            "reason": "The scan prints the five prompts over two rows without worksheet cell addresses. The break could represent successive macro cells or a column wrap."
+          }
+        ]
+      }
+    },
+    "0016": {
+      "path": {
+        "items": [
+          "path"
+        ],
+        "format": "txt"
+      },
+      "edlin": {
+        "items": [
+          "edlin"
+        ],
+        "format": "txt"
+      },
+      "eof": {
+        "items": [
+          "eof"
+        ],
+        "format": "txt"
+      },
+      "print-ex": {
+        "items": [
+          "print-ex"
+        ],
+        "format": "txt"
+      },
+      "tab1": {
+        "items": [
+          "tab1"
+        ],
+        "format": "txt"
+      },
+      "p109x4": {
+        "items": [
+          "p109x4"
+        ],
+        "format": "txt"
+      },
+      "p109x6": {
+        "items": [
+          "p109x6"
+        ],
+        "format": "txt"
+      },
+      "p109x9": {
+        "items": [
+          "p109x9"
+        ],
+        "format": "txt"
+      },
+      "p109x12": {
+        "items": [
+          "p109x12"
+        ],
+        "format": "txt"
+      },
+      "p109x14": {
+        "items": [
+          "p109x14"
+        ],
+        "format": "txt"
+      },
+      "p110x2": {
+        "items": [
+          "p110x2"
+        ],
+        "format": "txt"
+      },
+      "p110x4": {
+        "items": [
+          "p110x4"
+        ],
+        "format": "txt"
+      },
+      "p110x6": {
+        "items": [
+          "p110x6"
+        ],
+        "format": "txt"
+      },
+      "p110x8": {
+        "items": [
+          "p110x8"
+        ],
+        "format": "txt"
+      },
+      "p110x11": {
+        "items": [
+          "p110x11"
+        ],
+        "format": "txt"
+      },
+      "p110x13": {
+        "items": [
+          "p110x13"
+        ],
+        "format": "txt"
+      },
+      "p110x15": {
+        "items": [
+          "p110x15"
+        ],
+        "format": "txt"
+      },
+      "p110x17": {
+        "items": [
+          "p110x17"
+        ],
+        "format": "txt"
+      },
+      "p110x20": {
+        "items": [
+          "p110x20"
+        ],
+        "format": "txt"
+      },
+      "p110x22": {
+        "items": [
+          "p110x22"
+        ],
+        "format": "txt"
+      },
+      "p111x6": {
+        "items": [
+          "p111x6"
+        ],
+        "format": "txt"
+      },
+      "p111x9": {
+        "items": [
+          "p111x9"
+        ],
+        "format": "txt"
+      },
+      "p111x16": {
+        "items": [
+          "p111x16"
+        ],
+        "format": "txt"
+      },
+      "p111x18": {
+        "items": [
+          "p111x18"
+        ],
+        "format": "txt"
+      },
+      "p112x6": {
+        "items": [
+          "p112x6"
+        ],
+        "format": "txt"
+      },
+      "p112x8": {
+        "items": [
+          "p112x8"
+        ],
+        "format": "txt"
+      },
+      "p112x11": {
+        "items": [
+          "p112x11"
+        ],
+        "format": "txt"
+      },
+      "p112x15": {
+        "items": [
+          "p112x15"
+        ],
+        "format": "txt"
+      },
+      "p113x1": {
+        "items": [
+          "p113x1"
+        ],
+        "format": "txt"
+      },
+      "p113x3": {
+        "items": [
+          "p113x3"
+        ],
+        "format": "txt"
+      },
+      "p114x6": {
+        "items": [
+          "p114x6"
+        ],
+        "format": "txt"
+      },
+      "p114x9": {
+        "items": [
+          "p114x9"
+        ],
+        "format": "txt"
+      },
+      "letr1": {
+        "session": "p114x9.txt",
+        "copy_con": "B>copy con letr1.doc",
+        "format": "txt"
+      },
+      "p114x13": {
+        "items": [
+          "p114x13"
+        ],
+        "format": "txt"
+      },
+      "dirlet": {
+        "session": "p114x13.txt",
+        "copy_con": "B>copy con dirlet.bat",
+        "format": "bat"
+      },
+      "p114x15": {
+        "items": [
+          "p114x15"
+        ],
+        "format": "txt"
+      },
+      "p114x19": {
+        "items": [
+          "p114x19"
+        ],
+        "format": "txt"
+      },
+      "p115x2": {
+        "items": [
+          "p115x2"
+        ],
+        "format": "txt"
+      },
+      "dirlet-revised": {
+        "session": "p115x2.txt",
+        "copy_con": "B>copy con dirlet.bat",
+        "format": "bat"
+      },
+      "p115x4": {
+        "items": [
+          "p115x4"
+        ],
+        "format": "txt"
+      },
+      "p115x6": {
+        "items": [
+          "p115x6"
+        ],
+        "format": "txt"
+      },
+      "p115x12": {
+        "items": [
+          "p115x12"
+        ],
+        "format": "txt"
+      },
+      "prnt": {
+        "session": "p115x12.txt",
+        "copy_con": "B>copy con prnt.bat",
+        "format": "bat"
+      },
+      "p115x14": {
+        "items": [
+          "p115x14"
+        ],
+        "format": "txt"
+      },
+      "p115x16": {
+        "items": [
+          "p115x16"
+        ],
+        "format": "txt"
+      },
+      "p115x21": {
+        "items": [
+          "p115x21"
+        ],
+        "format": "txt"
+      },
+      "dirs": {
+        "session": "p115x21.txt",
+        "copy_con": "B>copy con dirs.bat",
+        "format": "bat"
+      },
+      "p115x23": {
+        "items": [
+          "p115x23"
+        ],
+        "format": "txt"
+      },
+      "p116x3": {
+        "items": [
+          "p116x3"
+        ],
+        "format": "txt"
+      },
+      "p116x5": {
+        "items": [
+          "p116x5"
+        ],
+        "format": "txt"
+      },
+      "p116x8": {
+        "items": [
+          "p116x8"
+        ],
+        "format": "txt"
+      },
+      "autoexec": {
+        "session": "p116x8.txt",
+        "copy_con": "B>copy con a:autoexec.bat",
+        "format": "bat"
+      },
+      "p116x10": {
+        "items": [
+          "p116x10"
+        ],
+        "format": "txt"
+      },
+      "p117x2": {
+        "items": [
+          "p117x2"
+        ],
+        "format": "txt"
+      },
+      "dirprt": {
+        "session": "p117x2.txt",
+        "copy_con": "B>copy con dirprt.bat",
+        "format": "bat"
+      },
+      "disprt": {
+        "session": "p117x2.txt",
+        "copy_con": "B>copy con disprt.bat",
+        "format": "bat"
+      },
+      "p117x4": {
+        "items": [
+          "p117x4"
+        ],
+        "format": "txt"
+      },
+      "p117x6": {
+        "items": [
+          "p117x6"
+        ],
+        "format": "txt"
+      },
+      "p117x8": {
+        "items": [
+          "p117x8"
+        ],
+        "format": "txt"
+      },
+      "p117x10": {
+        "items": [
+          "p117x10"
+        ],
+        "format": "txt"
+      },
+      "p117x12": {
+        "items": [
+          "p117x12"
+        ],
+        "format": "txt"
+      },
+      "p117x14": {
+        "items": [
+          "p117x14"
+        ],
+        "format": "txt"
+      },
+      "p117x16": {
+        "items": [
+          "p117x16"
+        ],
+        "format": "txt"
+      }
+    },
     "0020": {
       "tape-dir": {
         "items": [
           "a"
         ],
         "format": "bas"
+      }
+    },
+    "0023": {
+      "link": {
+        "items": [
+          "p210x11"
+        ],
+        "format": "txt"
+      },
+      "exbin": {
+        "items": [
+          "p213x15"
+        ],
+        "format": "c",
+        "omit_rows": [
+          "exbin.c"
+        ]
+      },
+      "DSKED-F": {
+        "items": [
+          "p214x2"
+        ],
+        "format": "c"
+      },
+      "VIDEX": {
+        "items": [
+          "p220x2"
+        ],
+        "format": "h"
+      },
+      "ASCII": {
+        "items": [
+          "p221x2"
+        ],
+        "format": "h"
+      },
+      "HEX": {
+        "items": [
+          "p221x7"
+        ],
+        "format": "h"
       }
     },
     "0024": {
@@ -549,6 +1043,104 @@
         "format": "bas"
       }
     },
+    "0027": {
+      "p193x6": {
+        "items": [
+          "p193x6"
+        ],
+        "format": "for"
+      },
+      "p193x9": {
+        "items": [
+          "p193x9"
+        ],
+        "format": "bas"
+      },
+      "p194x2": {
+        "items": [
+          "p194x2"
+        ],
+        "format": "for"
+      },
+      "p194x5": {
+        "items": [
+          "p194x5"
+        ],
+        "format": "bas"
+      },
+      "p194x15": {
+        "items": [
+          "p194x15"
+        ],
+        "format": "for"
+      },
+      "p195x2": {
+        "items": [
+          "p195x2"
+        ],
+        "format": "pas"
+      },
+      "p195x5": {
+        "items": [
+          "p195x5"
+        ],
+        "format": "txt"
+      },
+      "p196x3": {
+        "items": [
+          "p196x3"
+        ],
+        "format": "bas"
+      },
+      "p196x6": {
+        "items": [
+          "p196x6"
+        ],
+        "format": "for"
+      },
+      "p198x3": {
+        "items": [
+          "p198x3"
+        ],
+        "format": "pas",
+        "omit_rows": [
+          "A"
+        ]
+      },
+      "add-register": {
+        "block": "p190x9",
+        "excerpt": "ADD    A, B",
+        "format": "asm"
+      },
+      "sum-steps": {
+        "block": "p190x9",
+        "excerpt": "A = A + B\nA = A + C\nA = A + D",
+        "format": "txt"
+      },
+      "count-loop": {
+        "block": "p192x3",
+        "excerpt": "FOR I = 1 TO N/2\n    X = X + 1\nNEXT I",
+        "format": "bas"
+      },
+      "iterate": {
+        "block": "p192x4",
+        "excerpt": "step1  I = 1\nstep2  While I< N do steps 3-6\nstep3  b = g(bo)\nstep4  If b = bo then output(b) : stop\nstep5  I = I + 1\nstep6  bo = b\nstep7  stop",
+        "format": "txt"
+      },
+      "test-convergence": {
+        "block": "p192x4",
+        "excerpt": "step4  IF |b-bo| < 10⁻⁵ then output(b) : stop",
+        "format": "txt"
+      }
+    },
+    "0029": {
+      "BADUCK": {
+        "items": [
+          "listing-226-0"
+        ],
+        "format": "pas"
+      }
+    },
     "0031": {
       "bank-dos-bulletin": {
         "items": [
@@ -577,5 +1169,25 @@
         "format": "txt"
       }
     }
+  },
+  "prose_example_items": {
+    "0027": [
+      "p190x9",
+      "p192x3",
+      "p192x4"
+    ]
+  },
+  "mixed_prose_regions": {
+    "0027": [
+      "p190x9",
+      "p191x1",
+      "p191x2",
+      "p191x3",
+      "p192x1",
+      "p192x3",
+      "p192x4",
+      "p192x5",
+      "p192x7"
+    ]
   }
 }
