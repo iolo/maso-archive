@@ -1676,7 +1676,7 @@
         "block_kind": "prose",
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep each numbered field on a separate row under its database heading. The two schema reports contain seven and three fields respectively."
+        "boundary_review": "Keep all 21 internal breaks. Keep each numbered field on a separate row under its database heading. The two schema reports contain seven and three fields respectively."
       },
       "p283-schema2": {
         "blocks": [
@@ -1685,7 +1685,7 @@
         "block_kind": "prose",
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the two numbered field definitions, index command and total on separate rows."
+        "boundary_review": "Keep all 6 internal breaks. Keep the two numbered field definitions, index command and total on separate rows."
       },
       "p283-function-catalog": {
         "blocks": [
@@ -1699,7 +1699,7 @@
             "replacement": "chrtran(), strtran(), stuff()를"
           }
         ],
-        "boundary_review": "Keep each printed function group. Join the explanatory sentence where the list of replacement functions continues with stuff()."
+        "boundary_review": "Keep all 9 internal breaks. Keep each printed function group. Join the explanatory sentence where the list of replacement functions continues with stuff()."
       }
     },
     "0017": {

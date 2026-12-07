@@ -17,7 +17,7 @@
             "reason": "On page 269 the indented continuation occupies only the name column. The hostname and port sit on the first row of this entry."
           }
         ],
-        "boundary_review": "Keep the other 96 boundaries. Each record has a name, hostname, address field and port. Some address fields are empty. Kerovnia ends page 268 and Kingdoms starts page 269 with a separate hostname and port."
+        "boundary_review": "Keep all 96 internal breaks. Keep the other 96 boundaries. Each record has a name, hostname, address field and port. Some address fields are empty. Kerovnia ends page 268 and Kingdoms starts page 269 with a separate hostname and port."
       },
       "b-telnet-command": {
         "blocks": [

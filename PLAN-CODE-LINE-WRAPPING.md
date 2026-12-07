@@ -416,3 +416,14 @@ retained breaks as Keep. The checks include the six blank rows in
 TUNNEL and the four separately printed opening comments labeled 0 in
 October 1985 article 0020. Rebuilt the five volume projections and
 passed all 7,756 reader comparisons.
+
+Retained-break reconciliation across the November 1983, August 1984,
+May and June 1985, September 1991 and March 1995 volumes. Checked the
+remaining 15 exports and accounted for 570 breaks. The May 1985 mark
+listings preserve their title banners and the two cataloged Uncertain
+continuations. The August compiler ordinals confirm the FORMAT
+continuation in the triangle example. All 97 March directory records
+have four tab-separated fields, including records with empty address
+fields. Rebuilt all six volume projections. All 7,756 paper exports
+matched the reader, and every retained break in these six volumes has
+a disposition. Collection coverage reached 966 of 1,024 witnesses.

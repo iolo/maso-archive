@@ -13,7 +13,7 @@
             "replacement": "DECREMENT ITERATION COUNT"
           }
         ],
-        "boundary_review": "Keep the column heading and each instruction on a separate row. COUNT completes the comment beside DEC A and has no instruction or label of its own."
+        "boundary_review": "Keep all 17 internal breaks. Keep the column heading and each instruction on a separate row. COUNT completes the comment beside DEC A and has no instruction or label of its own."
       },
       "segment-01-basic-multiply-example": {
         "blocks": [
@@ -28,7 +28,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the two header rows and all nine addressed instruction rows. The start of each instruction follows the object bytes on the preceding row."
+        "boundary_review": "Keep all 10 internal breaks. Keep the two header rows and all nine addressed instruction rows. The start of each instruction follows the object bytes on the preceding row."
       },
       "machine-dump": {
         "blocks": [

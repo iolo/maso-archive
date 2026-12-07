@@ -665,7 +665,7 @@
           5,
           9
         ],
-        "boundary_review": "Keep the leading blank and four result rows. Each of lines 10 through 40 ends with PRINT and produces one displayed hexadecimal result."
+        "boundary_review": "Keep all 4 internal breaks. Keep the leading blank and four result rows. Each of lines 10 through 40 ends with PRINT and produces one displayed hexadecimal result."
       },
       "hex-example-1": {
         "items": [
@@ -687,7 +687,7 @@
           5,
           9
         ],
-        "boundary_review": "Keep the leading blank and four decimal result rows. Each corresponds to one conversion followed by PRINT in the companion listing."
+        "boundary_review": "Keep all 4 internal breaks. Keep the leading blank and four decimal result rows. Each corresponds to one conversion followed by PRINT in the companion listing."
       },
       "line-example-1": {
         "items": [
@@ -1299,7 +1299,7 @@
           271,
           284
         ],
-        "boundary_review": "Keep the heading and symbol table rows. Twelve rows contain four address/name pairs each, followed by the final 34 YSAV pair."
+        "boundary_review": "Keep all 13 internal breaks. Keep the heading and symbol table rows. Twelve rows contain four address/name pairs each, followed by the final 34 YSAV pair."
       },
       "loader-a-1": {
         "items": [

@@ -3684,7 +3684,8 @@
             "match": "6.  82 10    FORMAT(' HIGH = ',F4.0,' LONG =\n7.  82      A      F4.0,' SPACE = ',F5.2)\n8.  82       STOP",
             "reason": "The program and compiler rows 6 and 7 both show A in continuation column six. STOP starts a separate statement on compiler row 8. The visible FORMAT punctuation is retained."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 10 internal breaks. Compiler ordinals 0 through 9 establish the separate source records. The FORMAT continuation carries A in column six."
       },
       "fortran-110-compiler-summary": {
         "format": "txt",
@@ -3782,7 +3783,8 @@
             "match": "10    FORMAT(' HIGH = ',F4.0,' LONG =\n     A      F4.0,' SPACE = ',F5.2)\n      STOP",
             "reason": "The program and compiler rows 6 and 7 both show A in continuation column six. STOP starts a separate statement on compiler row 8. The visible FORMAT punctuation is retained."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 9 internal breaks. Compiler ordinals 0 through 9 establish the separate source records. The FORMAT continuation carries A in column six."
       },
       "fortran-triangle-area-assignment": {
         "format": "txt",
