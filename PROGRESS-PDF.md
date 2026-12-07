@@ -8407,3 +8407,9 @@ directives. Recognizing the closed strings and single-token replacements
 established 24 additional Keep boundaries across 11 exports. Checked
 escaped quotation marks and an incomplete string. The collection reader
 audit preserved all earlier decisions across 7,742 paper exports.
+
+July 1995 article 0050, Tip 2 header excerpt. Recorded Keep for all
+seven boundaries in the eight-row example, including the matching
+header-guard directives and the two separate omission markers. Rebuilt
+the July paper exports and verified that the volume's reader projection
+matches the combined reader, including the exact excerpt text.

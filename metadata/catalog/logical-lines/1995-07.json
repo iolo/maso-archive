@@ -1816,7 +1816,14 @@
           "a-tip2-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#ifndef __MDBVIEW_H__\n#define __MDBVIEW_H__\n...\nclass CMdbView : public CRecordView\n{\n...\n}\n#endif //#ifndef __MDBVIEW_H__",
+            "reason": "The opening guard tests and defines __MDBVIEW_H__ on separate directive lines. The two printed ellipses mark omitted passages before and inside the class. The closing brace and the final endif each occupy their own line."
+          }
+        ]
       },
       "a-record-members": {
         "blocks": [
