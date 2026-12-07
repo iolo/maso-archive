@@ -214,7 +214,8 @@
           "dump-f-bottom"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 292 breaks. Printed addresses advance by eight from 6000 through 6920. Raised and low separator marks occur inside data rows. The final row contains four bytes."
       }
     },
     "0054": {
@@ -280,7 +281,8 @@
           "dump-q"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 800 breaks. Printed addresses advance by eight from C100 through DA00. The small mark beside D600 occurs between the address and its eight data fields. Other marked separators occur within rows."
       }
     },
     "0056": {
@@ -1335,7 +1337,8 @@
           "list1-right"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 29 breaks. Printed addresses advance by eight from 0300 through 03E8. The dot between 36 and 8D at 0318 separates two byte fields. The following record starts at 0320."
       },
       "list2": {
         "blocks": [

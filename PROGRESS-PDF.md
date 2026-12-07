@@ -9882,3 +9882,9 @@ their assembler reports. All 1,458 source rows match in order.
 Printer Master has 21 additional addressed object rows, and SPEED
 TEXT has a two-byte continuation at 90E6. The February reader export
 matched the preceding build.
+
+February 1985 articles 0047, 0052 and 0054. Verified 1,121 Keep
+boundaries across three hex listings with marked separators. Every
+printed address advances by eight, including D600 with its small
+address-side mark. The final row at 6920 in article 0052 contains
+four bytes. The February reader matched its preceding export.
