@@ -1980,6 +1980,476 @@
           "Display-string spacing in lines 25, 285, 325, 335 and 360 is inferred from the printed character grid. Line 580 is faded, particularly the digits following 7030."
         ]
       }
+    },
+    "0016": {
+      "math-list-1": {
+        "anchor": "list1-caption",
+        "format": "bas",
+        "panels": [
+          {
+            "region": "ml98-list1-left",
+            "sha256": "9f581aa76df31182910a8265040f14bb3fd2518615240b5303ed8a8ac59153b4",
+            "lines": [
+              "1000 REM MSX MATH. LIST-1",
+              "1010 DIM D(8)",
+              {
+                "rows": [
+                  "1020 DEF FNMD(T,U)",
+                  "=T-U*INT(T/U)"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "1030 DEF FND$(D)",
+                  "=LEFT$(\" /\"+STR$(D),",
+                  "18*SGN(D-1))"
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              "1040 '",
+              "1050 CLS",
+              "1060 PRINT",
+              {
+                "rows": [
+                  "1070 PRINT\"( A*X + B ) < ( C*",
+                  "X + D )\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "1080 PRINT\"( E*X + F ) < ( G*",
+                  "X + H )\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "1090 PRINT",
+              "1100 '",
+              "1110 I$=\"ABCDEFGH\"",
+              "1120 FOR I=1 TO 8",
+              "1130 PRINT MID$(I$,I,1);\"=\";",
+              "1140 INPUT D(I)",
+              "1150 IF I MOD 4=0 THEN PRINT",
+              "1160 NEXT",
+              "1170 '",
+              "1180 E=D(1)-D(3):F=D(4)-D(2)",
+              "1190 G=D(5)-D(7):H=D(8)-D(6)",
+              "1200 '",
+              {
+                "rows": [
+                  "1210 IF E<0 THEN S$=\" > \"",
+                  "ELSE S$=\" < \""
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "1220 IF G<0 THEN Z$=\" > \"",
+                  "ELSE Z$=\" < \""
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "1230 '",
+              "1240 T=E : U=F :GOSUB 1690",
+              "1250 N=SGN(F/E)*ABS(F/T)"
+            ]
+          },
+          {
+            "region": "ml98-list1-middle",
+            "sha256": "f128dad6bf95a813a06eecc7cbf0508bee05cfaed8ba7460a209d5b333c307db",
+            "lines": [
+              "1260 D=ABS(E/T)",
+              "1270 '",
+              "1280 T=G : U=H :GOSUB 1690",
+              "1290 P=SGN(H/G)*ABS(H/T)",
+              "1300 V=ABS(G/T)",
+              "1310 '",
+              {
+                "rows": [
+                  "1320 IF S$=Z$",
+                  "THEN GOSUB 1400"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "1330 IF S$<>Z$",
+                  "THEN GOSUB 1510"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "1340 '",
+              "1350 PRINT A$",
+              "1360 PRINT",
+              "1370 '",
+              "1380 END",
+              "1390 '",
+              "1400 REM--------------------",
+              "1410 '",
+              "1420 IF S$=\" < \" THEN 1470",
+              {
+                "rows": [
+                  "1430 IF N/D < P/V",
+                  "THEN N=P : D=V"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "1440 A$=",
+                  "\"X\"+S$+STR$(N)+FND$(D)"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "1450 RETURN",
+              "1460 '",
+              {
+                "rows": [
+                  "1470 IF N/D > P/V THEN N=P :",
+                  "D=V"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "1480 A$=",
+                  "\"X\"+S$+STR$(N)+FND$(D)"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "1490 RETURN",
+              "1500 '",
+              "1510 REM--------------------",
+              "1520 '"
+            ]
+          },
+          {
+            "region": "ml98-list1-right",
+            "sha256": "c633c0b7c5f3ffc1779d1a80bc1097d404bf97026da6f5f9f019c2a0b208b3a7",
+            "lines": [
+              "1530 IF S$=\" < \" THEN 1590",
+              "1540 IF N/D >= P/V THEN 1640",
+              {
+                "rows": [
+                  "1550 A$=STR$(N)+FND$(D)+\" < X",
+                  "< \""
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "1560 A$=A$+STR$(P)+R$+FND$(V)",
+              "1570 RETURN",
+              "1580 '",
+              "1590 IF N/D <= P/V THEN 1640",
+              {
+                "rows": [
+                  "1600 A$=",
+                  "A$+STR$(P)+FND$(V)",
+                  "+\" < X < \""
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              "1610 A$=A$+STR$(N)+FND$(D)",
+              "1620 RETURN",
+              "1630 '",
+              "1640 REM--------------------",
+              "1650 '",
+              "1660 A$=\"---- NO ----\"",
+              "1670 RETURN",
+              "1680 '",
+              "1690 REM--------------------",
+              "1700 '",
+              "1710 T=ABS(T)",
+              "1720 U=ABS(U)",
+              "1730 '",
+              "1740 IF U=0 THEN 1780",
+              "1750 T=FNMD(T,U)",
+              "1760 SWAP T,U",
+              "1770 GOTO 1740",
+              "1780 RETURN",
+              "1790 '",
+              "1800 REM--------------------"
+            ]
+          }
+        ],
+        "notes": [
+          "1550 joins the two parts of the quoted inequality with a space between X and <. Line 1560 prints R$ in the expression."
+        ]
+      },
+      "math-list-2": {
+        "anchor": "list2-caption",
+        "format": "bas",
+        "panels": [
+          {
+            "region": "ml99-list2-left",
+            "sha256": "7e80ddf56f260a74dca37aa2613f017f6ea257aa95cfa997d1a17685cb6bfc25",
+            "lines": [
+              "1000 REM MSX MATH. LIST-2",
+              "1010 DIM D(6)",
+              {
+                "rows": [
+                  "1020 DEF FNMD(T,U)",
+                  "=T-U*INT(T/U)"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "1030 '",
+              "1040 CLS",
+              "1050 PRINT\" A*X + B*Y = C\"",
+              "1060 PRINT\" D*X + E*Y = F\"",
+              "1070 PRINT",
+              "1080 '",
+              "1090 '",
+              "1100 M$=\"ABCDEF\"",
+              "1110 '",
+              "1120 FOR I=1 TO 6",
+              "1130 IF I = 4 THEN PRINT",
+              "1140 PRINT MID$(M$,I,1);\"=\";",
+              "1150 INPUT D(I)",
+              "1160 NEXT",
+              "1170 '",
+              "1180 GOSUB 1470 : Q=D",
+              "1190 GOSUB 1470 : X=D",
+              "1200 GOSUB 1470 : Y=D",
+              "1210 '"
+            ]
+          },
+          {
+            "region": "ml99-list2-middle",
+            "sha256": "81b4f071198e11e06fdd3383276a8bed71f373bbe859f7861552cab408448fa4",
+            "lines": [
+              "1220 S=X:B=Q:GOSUB1320:X$=S$",
+              "1230 S=Y:B=Q:GOSUB1320:Y$=S$",
+              "1240 '",
+              "1250 PRINT",
+              "1260 PRINT\" X= \";X$",
+              "1270 PRINT\" Y= \";Y$",
+              "1280 PRINT",
+              "1290 '",
+              "1300 END",
+              "1310 '",
+              "1320 REM--------------------",
+              "1330 '",
+              "1340 T=ABS(S)",
+              "1350 U=ABS(B)",
+              "1360 '",
+              "1370 IF U=0 THEN 1410",
+              "1380 T=FNMD(T,U)",
+              "1390 SWAP T,U",
+              "1400 GOTO 1370",
+              {
+                "rows": [
+                  "1410 S$=",
+                  "STR$(SGN(S/B)*ABS(S/T))"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "1420 B=ABS(B/T)",
+              {
+                "rows": [
+                  "1430 IF B<>1",
+                  "THEN S$=S$+\" /\"+STR$(B)"
+                ],
+                "separators": [
+                  " "
+                ]
+              }
+            ]
+          },
+          {
+            "region": "ml99-list2-right",
+            "sha256": "51e9028425e8bbb728cad5952b887eaf6b8235dfa5c68f07b40b657e1557b416",
+            "lines": [
+              "1440 '",
+              "1450 RETURN",
+              "1460 '",
+              "1470 REM--------------------",
+              "1480 '",
+              "1490 D=0",
+              "1500 FOR I=1 TO 2",
+              "1510 F=1",
+              "1520 FOR J=1 TO 2",
+              "1530 READ P",
+              "1540 F=F*D(P)",
+              "1550 NEXT",
+              "1560 D=D+SGN(1.5-I)*F",
+              "1570 NEXT",
+              "1580 RETURN",
+              "1590 '",
+              "1600 DATA 1,5,2,4",
+              "1610 DATA 3,5,2,6",
+              "1620 DATA 1,6,3,4",
+              "1630 '",
+              "1640 REM--------------------"
+            ]
+          }
+        ],
+        "notes": [
+          "1430 starts at the foot of the middle column and continues with THEN at the head of the right column."
+        ]
+      },
+      "math-list-3": {
+        "anchor": "list3-caption",
+        "format": "bas",
+        "panels": [
+          {
+            "region": "ml102-list3-left",
+            "sha256": "7b97b272fa3f4f53de6e630fa0243599e6ba2de2535a679a99883286189ae6c7",
+            "lines": [
+              "1000 REM MSX MATH. LIST-3",
+              "1010 '",
+              {
+                "rows": [
+                  "1012 DEF FNMD(T,U)",
+                  "=T-U*INT(T/U)"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "1014 '",
+              "1020 CLS",
+              "1030 PRINT\" A*X+B*Y+C*Z=D\"",
+              "1040 PRINT\" E*X+F*Y+G*Z=H\"",
+              "1050 PRINT\" I*X+J*Y+K*Z=L\"",
+              "1060 PRINT",
+              "1070 '",
+              "1080 DIM D(12)",
+              "1090 M$=\"ABCDEFGHIJKL\"",
+              "1100 '",
+              "1110 FOR I=1 TO 12",
+              "1120 IF I=5 OR I=9 THEN PRINT",
+              "1130 PRINTMID$(M$,I,1);\"=\";",
+              "1140 INPUT D(I)",
+              "1150 NEXT",
+              "1160 '",
+              "1170 GOSUB 1490:Q=D",
+              "1180 GOSUB 1490:X=D",
+              "1190 GOSUB 1490:Y=D",
+              "1200 GOSUB 1490:Z=D",
+              "1210 '",
+              "1220 S=X:B=Q:GOSUB1340:X$=S$",
+              "1230 S=Y:B=Q:GOSUB1340:Y$=S$"
+            ]
+          },
+          {
+            "region": "ml102-list3-middle",
+            "sha256": "a7394300962efdb4da844216ab97177003423479562cc35b0f72231040b31737",
+            "lines": [
+              "1240 S=Z:B=Q:GOSUB1340:Z$=S$",
+              "1250 '",
+              "1260 PRINT",
+              "1270 PRINT\"X= \";X$",
+              "1280 PRINT\"Y= \";Y$",
+              "1290 PRINT\"Z= \";Z$",
+              "1300 PRINT",
+              "1310 '",
+              "1320 END",
+              "1330 '",
+              "1340 REM--------------------",
+              "1350 '",
+              "1360 T=ABS(U)",
+              "1370 U=ABS(B)",
+              "1380 '",
+              "1390 IF U=0 THEN 1430",
+              "1400 T=FNMD(T,U)",
+              "1410 SWAP T,U",
+              "1420 GOTO 1390",
+              {
+                "rows": [
+                  "1430 S$=",
+                  "STR$(SGN(S/B)*ABS(S/T))"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "1440 B=ABS(B/T)",
+              {
+                "rows": [
+                  "1450 IF B<>1",
+                  "THEN S$=S$+\" /\"+STR$(B)"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "1460 '",
+              "1470 RETURN",
+              "1480 '"
+            ]
+          },
+          {
+            "region": "ml102-list3-right",
+            "sha256": "954be71f3ecea392e8296ab8307db5c4ab27445bf7333a8ea39673b568150052",
+            "lines": [
+              "1490 REM--------------------",
+              "1500 '",
+              "1510 D=0",
+              "1520 FOR I=1 TO 6",
+              "1530 F=1",
+              "1540 FOR J=1 TO 3",
+              "1550 READ P",
+              "1560 F=F*D(P)",
+              "1570 NEXT",
+              "1580 D=D+SGN(3.5-I)*F",
+              "1590 NEXT",
+              "1600 RETURN",
+              "1610 '",
+              "1620 DATA 1,6,11,2,7,9,3,5,10",
+              "1630 DATA 1,7,10,2,5,11,3,6,9",
+              "1640 '",
+              "1650 DATA2,7,12,3,8,10,4,6,11",
+              "1660 DATA2,8,11,3,6,12,4,7,10",
+              "1670 '",
+              "1680 DATA 1,8,11,3,5,12,4,7,9",
+              "1690 DATA 1,7,12,3,8,9,4,5,11",
+              "1700 '",
+              "1710 DATA 1,6,12,2,8,9,4,5,10",
+              "1720 DATA 1,8,10,2,5,12,4,6,9",
+              "1730 '",
+              "1740 REM--------------------"
+            ]
+          }
+        ],
+        "notes": [
+          "1360 reads T=ABS(U). The corresponding statement in List 2 reads T=ABS(S)."
+        ]
+      }
     }
   },
   "volume": "1984-10"
