@@ -5224,3 +5224,8 @@ The boundary records map the printed rows to draft line spans, skipping
 the SAM heading, RECITER range command, and blank draft lines. The short
 terminal SAM row at 9600 counts as one row. Payload glyphs retain their
 existing verification status.
+
+January 1988 article 0002. The patch table in prose block
+`a-patch-table` now has a plain-text export. Its hexadecimal offsets
+60, 68 and 70 advance by the eight cells on each row. Keep both breaks.
+See the [article evidence](archive/pdf/1988-01/restoration/whole-issue/articles/0002/article.json).

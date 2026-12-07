@@ -177,6 +177,11 @@ def reader_inventory(data, projection):
             if i in used or b['type'] != 'paragraph':
                 continue
             text = '\n'.join(''.join(r.get('text', '') for r in p['runs']) for p in b['paragraphs'])
+            spans = addressed_boundaries(text)
+            if spans:
+                yield dict(**source, kind='addressed-prose', block=i,
+                           regions=b.get('regionIds', []), keep_addressed_rows=spans,
+                           sha256=hashlib.sha256(text.encode()).hexdigest())
             rows = text.splitlines()
             if any(statement.match(left) and statement.match(right) for left, right in zip(rows, rows[1:])):
                 review = tables.get(output, {}).get(key, {}).get(i)

@@ -180,3 +180,10 @@ In the March 1987 volume, the captions for article 0004's `hang-loader`
 and article 0005's `e03-sr-loader` each contain one numbered BASIC
 statement followed by an editorial explanation of the quoted glyphs.
 The caption break ends the listing in each case.
+
+The reader audit checks prose blocks outside the exports for addressed
+rows as well. The first pass found 202 Keep boundaries in 28 blocks,
+including the two May 1985 article 0026 keyboard definition tables.
+Each record includes the article package, block ID, region references,
+text digest and inclusive row spans. These spans cover only the adjacent
+addressed rows that satisfy the byte-count check.

@@ -148,6 +148,14 @@
             "replacement": "50  TEXT : HOME : INVERSE : VTAB 22: PRINT SPC( 33);: HTAB 1: VTAB 21: NORMAL : PRINT \"1^--3^--5^--7^--9^--1^--3^--5^--7^--9^--\";"
           }
         ]
+      },
+      "patch-table": {
+        "blocks": [
+          "a-patch-table"
+        ],
+        "block_kind": "prose",
+        "format": "txt",
+        "joins": []
       }
     },
     "0003": {
