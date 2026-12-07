@@ -8261,3 +8261,11 @@ single attached loop variable followed by a comma, colon or row end.
 The collection comparison added 246 Keep boundaries across 45 exports
 and retained every previous span. Verified that NEXTITEM alone does
 not match this rule. The reader audit passed across 7,741 exports.
+
+Collection numbered BASIC review, compact PRINT expressions. April
+1984 article 0012 prints its high-score heading with PRINTTAB(10),
+and article 0011 uses PRINTCHR$ for a display character. Recognized
+the attested attached function names followed by an opening parenthesis.
+The before-and-after inventory comparison found 159 additional Keep
+boundaries across 40 listings and retained every earlier span. The
+reader audit passed across all 7,741 paper exports.
