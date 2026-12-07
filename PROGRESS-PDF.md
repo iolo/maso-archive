@@ -9401,3 +9401,11 @@ Examples 2 and 4 both print 13B5 after the three-byte call at 13B1.
 The article 0043 monitor dump skips 7CB5. The explicit addresses
 establish the surviving boundaries in both cases. All 152 rebuilt June
 reader entries matched the existing reader.
+
+June 1984 articles 0010, 0012 and 0029. Verified 688 Keep boundaries
+across seven exports. The relocator assembler numbers every row from
+0000 through 0296. Each source field exactly matches the corresponding
+source-only row, including the banner comments and final END. In the
+three monitor disassemblies and two race routines, every successive
+address matches the preceding instruction length. All 152 June exports
+matched the preceding build.

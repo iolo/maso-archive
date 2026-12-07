@@ -402,7 +402,8 @@
     "0010": {
       "autosaver-disassembly": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 28 internal breaks. Each successive address advances by the preceding instruction length. The monitor command occupies its own row."
       },
       "autosaver-hex": {
         "format": "txt",
@@ -412,11 +413,13 @@
       "basic-example": {},
       "load-disassembly": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 17 internal breaks. Each successive address advances by the preceding instruction length. The monitor command occupies its own row."
       },
       "save-disassembly": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 12 internal breaks. Each successive address advances by the preceding instruction length. The monitor command occupies its own row. Keep the blank separators in the transcript."
       }
     },
     "0011": {
@@ -734,7 +737,8 @@
       },
       "race-attributes": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 13 internal breaks. Each successive address advances by the preceding instruction length. Keep the blank separators in the transcript."
       },
       "race-basic": {
         "race-basic:1000:1": [
@@ -936,7 +940,8 @@
       },
       "race-scroll": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 26 internal breaks. Each successive address advances by the preceding instruction length."
       }
     },
     "0013": {
@@ -2999,7 +3004,8 @@
       "relocator-assembly": {
         "format": "txt",
         "joins": [],
-        "row_kind": "numbered"
+        "row_kind": "numbered",
+        "boundary_review": "Keep 296 internal breaks. Assembler sequence numbers 0000 through 0296 identify each row. All 297 source fields match the source-only export line for line."
       },
       "example-1-source": {
         "blocks": [
@@ -3079,7 +3085,8 @@
           "first": 0,
           "prefix": "^(?P<ordinal>\\d{4})\\t[0-9A-F]{4}\\t[0-9A-F]*\\t",
           "rows": 297
-        }
+        },
+        "boundary_review": "Keep 296 internal breaks. Assembler sequence numbers 0000 through 0296 identify each row. All 297 source fields match the source-only export line for line."
       }
     },
     "0031": {
