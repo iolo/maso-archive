@@ -9190,3 +9190,12 @@ transcripts separate numbered inputs from the result with a blank row.
 Menu choices, flowchart steps, spreadsheet inputs and PIO modes each
 retain their distinct rows. All 107 rebuilt November entries matched
 the collection reader.
+
+November 1983 articles 0003, 0040 and 0041, hex listings. The robot
+dump placed rows 0170–01D8 before 0100–0168. Reordered these two runs
+and verified the entire 353-row sequence from 0100 through 0C00 in
+eight-byte steps. Compared each original row with its new position.
+Verified the disassembler dump including its unread cell at A618 and
+the checksummed dump starting at 3200. Recorded 539 Keep boundaries
+across the three exports. All 107 reader entries matched the preceding
+build after accounting for the robot dump's row order.

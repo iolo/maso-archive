@@ -29,7 +29,8 @@
           "segment-01-machine-dump-right"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 62 breaks. Addressed records advance by 8 from 3200 through 33F0."
       },
       "segment-02-renumbering-before": {
         "blocks": [
@@ -9826,7 +9827,8 @@
           "hex-listing-right"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 125 breaks. Addressed records advance by 16 from A2E8 through AA88. The three title rows precede the dump. The unread byte at A618 occupies one cell."
       }
     },
     "0041": {
@@ -9851,7 +9853,16 @@
           "segment-02-hex-197-right"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "0170 0F 0F 0F 0F 0F 0F 0F 0F\n0178 0F 0F 0F 0F 0F 0F 0F 0F\n0180 0F 0F 0F 0F 0F 0F 0F 0F\n0188 0F 0F 0F 0F 0F 0F 0F 0F\n0190 0F 0F 0F 0F 0F 0F 0F 0F\n0198 0F 0F 0F 0F 0F 0F 0F 0F\n01A0 0F 0F 0F 0F 0F 0F 0F 0F\n01A8 0F 0F 0F 0F 0F 0F 0F 0F\n01B0 0F 0F 2F 2F 0F 0F 0F 0F\n01B8 0F 0F 0F 0F 0F 0F 0F 0F\n01C0 0F 0F 2F 2F 0F 0F 0F 0F\n01C8 0F 0F 0F 0F 0F 0F 0F 0F\n01D0 0F 0F 2F 2F 0F 0F 0F 0F\n01D8 0F 0F 0F 0F 0F 0F 0F 0F\n0100 00 00 00 31 FF 1E 3E 4F\n0108 D3 02 3E 0F D3 03 CD 28\n0110 09 21 00 10 36 FF 11 01\n0118 10 01 FF 0F ED B0 CD 2C\n0120 09 CD 28 09 CD 28 09 06\n0128 2F DB 00 E6 01 28 FA 10\n0130 F8 CD 2C 09 3A 00 1F B7\n0138 CA 03 07 C3 03 02 0F 0F\n0140 0F 0F 0F 0F 0F 0F 0F 0F\n0148 0F 0F 0F 0F 0F 0F 0F 0F\n0150 0F 0F 0F 0F 0F 0F 0F 0F\n0158 0F 0F 0F 0F 0F 0F 0F 0F\n0160 0F 0F 0F 0F 0F 0F 0F 0F\n0168 0F 0F 0F 0F 0F 0F 0F 0F",
+            "replacement": "0100 00 00 00 31 FF 1E 3E 4F\n0108 D3 02 3E 0F D3 03 CD 28\n0110 09 21 00 10 36 FF 11 01\n0118 10 01 FF 0F ED B0 CD 2C\n0120 09 CD 28 09 CD 28 09 06\n0128 2F DB 00 E6 01 28 FA 10\n0130 F8 CD 2C 09 3A 00 1F B7\n0138 CA 03 07 C3 03 02 0F 0F\n0140 0F 0F 0F 0F 0F 0F 0F 0F\n0148 0F 0F 0F 0F 0F 0F 0F 0F\n0150 0F 0F 0F 0F 0F 0F 0F 0F\n0158 0F 0F 0F 0F 0F 0F 0F 0F\n0160 0F 0F 0F 0F 0F 0F 0F 0F\n0168 0F 0F 0F 0F 0F 0F 0F 0F\n0170 0F 0F 0F 0F 0F 0F 0F 0F\n0178 0F 0F 0F 0F 0F 0F 0F 0F\n0180 0F 0F 0F 0F 0F 0F 0F 0F\n0188 0F 0F 0F 0F 0F 0F 0F 0F\n0190 0F 0F 0F 0F 0F 0F 0F 0F\n0198 0F 0F 0F 0F 0F 0F 0F 0F\n01A0 0F 0F 0F 0F 0F 0F 0F 0F\n01A8 0F 0F 0F 0F 0F 0F 0F 0F\n01B0 0F 0F 2F 2F 0F 0F 0F 0F\n01B8 0F 0F 0F 0F 0F 0F 0F 0F\n01C0 0F 0F 2F 2F 0F 0F 0F 0F\n01C8 0F 0F 0F 0F 0F 0F 0F 0F\n01D0 0F 0F 2F 2F 0F 0F 0F 0F\n01D8 0F 0F 0F 0F 0F 0F 0F 0F",
+            "reason": "Read the 0100–0168 records before 0170–01D8. The next row begins at 01E0. Each address advances by eight across both print-column breaks."
+          }
+        ],
+        "boundary_review": "Keep all 352 breaks. Addressed records advance by 8 from 0100 through 0C00."
       }
     }
   }
