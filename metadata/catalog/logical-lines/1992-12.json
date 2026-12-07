@@ -617,6 +617,12 @@
             "decision": "Keep",
             "match": "s->trans[j].x,\ns->trans[j].y);",
             "reason": "PDF page 219, printed page 209, listing 3. The four arguments occupy numbered rows 12 through 15. The printer placed the label 15: after the comma on row 14. Row 16 closes the loop."
+          },
+          {
+            "decision": "Join",
+            "match": "        theta = (float)(dif_y) / (float)(dif_x);\n/* tangent(x) */",
+            "replacement": "        theta = (float)(dif_y) / (float)(dif_x); /* tangent(x) */",
+            "reason": "Archived logical_listing_row_index groups the continuation under printed label 76."
           }
         ],
         "annotation_suffixes": [
@@ -684,6 +690,18 @@
             "match": "ScrollRegion(x2,\ny2)",
             "replacement": "ScrollRegion(x2,y2)",
             "reason": "The flush-left fragment completes the preceding argument, comparison, index or assignment."
+          },
+          {
+            "decision": "Join",
+            "match": "                        s->source[n].x = x2;\n/* 입력된 점을 저장 */",
+            "replacement": "                        s->source[n].x = x2; /* 입력된 점을 저장 */",
+            "reason": "Archived logical_listing_row_index groups the continuation under printed label 47."
+          },
+          {
+            "decision": "Join",
+            "match": "                        line(x1,y1,x2,y2);\n/* 이전 점과 입력된 점을 연결 */",
+            "replacement": "                        line(x1,y1,x2,y2); /* 이전 점과 입력된 점을 연결 */",
+            "reason": "Archived logical_listing_row_index groups the continuation under printed label 49."
           }
         ]
       },
@@ -708,20 +726,8 @@
           },
           {
             "decision": "Join",
-            "match": "direct_con[j] =\n\ns->stroke",
-            "replacement": "direct_con[j] = s->stroke",
-            "reason": "The flush-left fragment completes the preceding argument, comparison, index or assignment."
-          },
-          {
-            "decision": "Join",
             "match": "number =\ns->stroke",
             "replacement": "number = s->stroke",
-            "reason": "The flush-left fragment completes the preceding argument, comparison, index or assignment."
-          },
-          {
-            "decision": "Join",
-            "match": "direct_con[r->result[k].number +\nj] =\n\ns->stroke[i].direct[\nj];",
-            "replacement": "direct_con[r->result[k].number + j] = s->stroke[i].direct[j];",
             "reason": "The flush-left fragment completes the preceding argument, comparison, index or assignment."
           },
           {
@@ -741,6 +747,41 @@
             "match": "end_pos +\n2))",
             "replacement": "end_pos + 2))",
             "reason": "The flush-left fragment completes the preceding argument, comparison, index or assignment."
+          },
+          {
+            "decision": "Join",
+            "match": "\n\ns->stroke[i].direct[j];",
+            "replacement": "\ns->stroke[i].direct[j];",
+            "reason": "Archived logical_listing_row_index groups the continuation under printed label 19."
+          },
+          {
+            "decision": "Join",
+            "match": "\n\nif(s->stroke[i].trans[s->stroke[i].T_max - 1].y <",
+            "replacement": "\nif(s->stroke[i].trans[s->stroke[i].T_max - 1].y <",
+            "reason": "Archived logical_listing_row_index groups the continuation under printed label 21."
+          },
+          {
+            "decision": "Join",
+            "match": "                        else\nif(s->stroke[i].trans[s->stroke[i].T_max - 1].y>",
+            "replacement": "                        else if(s->stroke[i].trans[s->stroke[i].T_max - 1].y>",
+            "reason": "Archived logical_listing_row_index groups the continuation under printed label 24."
+          },
+          {
+            "decision": "Join",
+            "match": "\n\nr->result[k].direct_con[r->result[k].number +",
+            "replacement": "\nr->result[k].direct_con[r->result[k].number +",
+            "reason": "Archived logical_listing_row_index groups the continuation under printed label 34."
+          },
+          {
+            "decision": "Join",
+            "match": "\n\ns->stroke[i].direct[",
+            "replacement": "\ns->stroke[i].direct[",
+            "reason": "Archived logical_listing_row_index groups the continuation under printed label 36."
+          },
+          {
+            "decision": "Keep",
+            "match": "direct_con[r->result[k].number +\nj] =\ns->stroke[i].direct[\nj];",
+            "reason": "Printed labels 34 through 37 each start a distinct source row, including the two array-index continuations."
           }
         ]
       }

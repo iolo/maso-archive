@@ -7790,3 +7790,12 @@ The inline getters place their bodies beneath their signatures, and
 tsolid.set aligns one argument per row. The demonstration rotates the
 object around each axis in a separate statement. All 237 December
 reader exports matched the previous build byte for byte.
+
+December 1992 article 0012, printed row-label audit for listings 1, 3
+and 5. Corrected two earlier joins that crossed distinct numbered rows
+in listing 5. Rows 18–19 separate the two sides of an assignment, and
+34–37 split two array indices across four rows. Removed the extra empty
+lines where a label and its text occupied separate physical rows.
+Joined the trailing comments under labels 47 and 49 in listing 1 and
+76 in listing 3. Checked all 237 exports against the prior reader with
+the targeted row-label corrections applied.
