@@ -1245,73 +1245,157 @@
         "items": [
           "ds-sample-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "-DS 1000\n1000 00 00 00 00 00 00 00 57 :57\n1008 00 00 00 84 82 81 85 00 :0C\n1010 00 80 83 00 5B 5A 54 58 :64\n1018 55 53 00 56 00 00 00 00 :FE\n1020 00 00 50 00 52 00 59 00 :FB\n1028 51 00 5C 00 00 23 7D FE :4B\n1030 18 C0 21 F0 FB C9 E5 D5 :67\n1038 C5 CD C2 FD CD 6A 0D 20 :B5\n1040 0B CD DA 09 CD 6A 0D 28 :27\n1048 FB CD 27 0A 21 9B FC 7E :2F\n1050 FE 04 20 02 36 00 2A FA :7E\n1058 F3 4E CD 2D 10 22 FA F3 :5A\n1060 79 C3 DB 08 E5 21 00 00 :25\n1068 CD FB 03 E1 C9 F3 D3 A0 :DB\n1070 F5 7B D3 A1 FB F1 C9 3E :D7\n1078 0E D3 A0 DB A2 C9 AF 1E :94\n1080 55 CD 6D 10 5F 3C CD 6D :74\n1088 10 1E BE 3E 07 CD 6D 10 :7B\n1090 5F 3C CD 6D 10 01 D0 07 :BD\n1098 CD 9E 10 C3 BD 04 0B E3 :ED\n10A0 E3 78 B1 20 F9          :25",
+            "reason": "The command precedes addressed output. The row addresses advance by eight, including the transition to the last row."
+          }
+        ]
       },
       "ds-end-1": {
         "items": [
           "ds-end-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "-DS 1000.1040\n1000 00 00 00 00 00 00 00 57 :57\n1008 00 00 00 84 82 81 85 00 :0C\n1010 00 80 83 00 5B 5A 54 58 :64\n1018 55 53 00 56 00 00 00 00 :FE\n1020 00 00 50 00 52 00 59 00 :FB\n1028 51 00 5C 00 00 23 7D FE :4B\n1030 18 C0 21 F0 FB C9 E5 D5 :67\n1038 C5 CD C2 FD CD 6A 0D 20 :B5\n1040 0B                      :0B",
+            "reason": "The command precedes addressed output. The row addresses advance by eight, including the transition to the last row."
+          }
+        ]
       },
       "dp-first-1": {
         "items": [
           "dp-first-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "-DP 1000.1040\n1000 00 00 00 00 00 00 00 57 .......W\n1008 00 00 00 84 82 81 85 00 ....\n1010 00 80 83 00 5B 5A 54 58 ..[ZTX\n1018 55 53 00 56 00 00 00 00 US.V....\n1020 00 00 50 00 52 00 59 00 ..P.R.Y.\n1028 51 00 5C 00 00 23 7D FE Q.\\..#}~\n1030 18 C0 21 F0 FB C9 E5 D5 .@!p{IeU\n1038 C5 CD C2 FD CD 6A 0D 20 EMB}Mj.\n1040 0B",
+            "reason": "The command precedes addressed output. The row addresses advance by eight, including the transition to the last row."
+          }
+        ]
       },
       "dp-next-1": {
         "items": [
           "dp-next-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "-DP 1000\n1000 00 00 00 00 00 00 00 57 .......W\n1008 00 00 00 84 82 81 85 00 ....\n1010 00 80 83 00 5B 5A 54 58 ..[ZTX\n1018 55 53 00 56 00 00 00 00 US.V....\n1020 00 00 50 00 52 00 59 00 ..P.R.Y.\n1028 51 00 5C 00 00 23 7D FE Q.\\..#}~\n1030 18 C0 21 F0 FB C9 E5 D5 .@!p{IeU\n1038 C5 CD C2 FD CD 6A 0D 20 EMB}Mj.\n1040 0B",
+            "reason": "The command precedes addressed output. The row addresses advance by eight, including the transition to the last row."
+          }
+        ]
       },
       "set-sample-1": {
         "items": [
           "set-sample-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "-S 9000\n9000 FF 33\n           3\n9001 FF 34\n           4\n9002 00 35\n           5\n9003 00 36\n           6\n9004 FF 37\n           7\n9005 FF 3\n           8\n9006 00 41\n           A\n9007 00 42\n           B\n9008 FF",
+            "reason": "Each addressed edit is followed by its own indented character echo. The alternating pattern repeats from 9000 through 9007 before the next address prompt."
+          }
+        ]
       },
       "write-a-1": {
         "items": [
           "write-a-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "-W 9000.9040\n9000:00 00 00 00 00 00 00 00\n9008:FF FF 00 00 FF FF 00 00\n9010:FF FF 00 00 FF FF 00 00\n9018:FF FF 00 00 FF FF 00 00\n9020:FF FF 00 00 FF FF 00 00\n9028:FF FF 00 00 FF FF 00 00\n9030:FF FF 00 00 FF FF 00 00\n9038:FF FF 00 00 FF FF 00 00\n9040:FF",
+            "reason": "The command precedes addressed output. The row addresses advance by eight, including the transition to the last row."
+          }
+        ]
       },
       "list-a-1": {
         "items": [
           "list-a-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "-L5000\n5000- 00       NOP\n5001- 00       NOP\n5002- 00       NOP\n5003- 00       NOP\n5004- 00       NOP\n5005- 00       NOP\n5006- 00       NOP\n5007- 00       NOP\n5008- 3E01     LD   A,01H\n500A- 3270EF   LD   (EF70H),A\n500D- 2A00EF   LD   HL,(EF00H)\n5010- 7E       LD   A,(HL)\n5011- FECB     CP   CBH\n5013- C22350   JP   NZ,5023H\n5016- CD9F50   CALL 509FH\n5019- 010056   LD   BC,5600H\n501C- ED4372EF LD   (EF72H),BC\n5020- C30051   JP   5100H\n5023- FEDD     CP   DDH\n5025- C25150   JP   NZ,5051H\n5028- 23       INC  HL\n\n-L\n5029- 7E       LD   A,(HL)\n502A- FECB     CP   CBH\n502C- C24450   JP   NZ,5044H\n502F- CDA050   CALL 50A0H\n5032- CDA050   CALL 50A0H\n5035- 00       NOP\n5036- 00       NOP\n5037- 00       NOP\n5038- 23       INC  HL\n5039- 23       INC  HL\n503A- 00       NOP\n503B- 7C       LD   A,H\n503C- BA       CP   D\n503D- ED4372EF LD   (EF72H),BC\n5041- C30051   JP   5100H\n5044- CDA050   CALL 50A0H\n5047- 01E059   LD   BC,59E0H\n504A- ED4372EF LD   (EF72H),BC\n504E- C30051   JP   5100H\n5051- FEED     CP   EDH\n5053- C26450   JP   NZ,5064H",
+            "reason": "Each disassembly row begins with its own address, opcode bytes and mnemonic. Monitor commands and blank lines separate output groups where present."
+          }
+        ]
       },
       "verify-a-1": {
         "items": [
           "verify-a-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "-W 8000.803F\n8000:00 00 00 00 FF FF 00 00\n8008:FF FF 00 00 FF FF 00 00\n8010:FF FF 00 00 FF FF 00 00\n8018:FF FF 00 00 FF FF 00 00\n8020:FF FF 00 00 FF FF 00 00\n8028:FF FF 00 00 FF FF 00 00\n8030:FF FF 00 00 FF FF 00 00\n8038:FF FF 00 00 FF FF 00 00\n\n-W 4000.403F\n4000:41 42 6C 4F 00 00 00 00\n4008:00 00 00 00 00 00 00 00\n4010:00 00 00 00 00 00 00 00\n4018:00 00 00 00 00 00 00 00\n4020:7C CD 50 4B 7D CD 50 4B\n4028:C9 00 00 00 00 00 00 00\n4030:3E 1D 32 05 EF ED 5B 02\n4038:EF 2A 00 EF 06 00 3E 00\n\n-V 4000<8000.803F\n8000-00 (41)       8011-FF (00)\n8001-00 (42)       8014-FF (00)\n8002-00 (6C)       8015-FF (00)\n8003-00 (4F)       8018-FF (00)\n8004-FF (00)       8019-FF (00)\n8005-FF (00)       801C-FF (00)\n8008-FF (00)       801D-FF (00)\n8009-FF (00)       8020-FF (7C)\n800C-FF (00)       8021-FF (CD)\n800D-FF (00)       8022-00 (50)\n8010-FF (00)       8023-00 (4B)\n8024-FF (7D)       8033-00 (05)\n8025-FF (CD)       8034-FF (EF)\n8026-00 (50)       8035-FF (ED)\n8027-00 (4B)       8036-00 (5B)\n8028-FF (C9)       8037-00 (02)\n8029-FF (00)       8038-FF (EF)\n802C-FF (00)       8039-FF (2A)\n802D-FF (00)       803B-00 (EF)\n8030-FF (3E)       803C-FF (06)\n8031-FF (1D)       803D-FF (00)\n8032-00 (32)       803E-00 (3E)",
+            "reason": "Two addressed memory displays precede the verify command, whose comparison results align in address/value columns."
+          }
+        ]
       },
       "move-a-1": {
         "items": [
           "move-a-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "-W 4000.403F\n4000:41 42 6C 4F 00 00 00 00\n4008:00 00 00 00 00 00 00 00\n4010:00 00 00 00 00 00 00 00\n4018:00 00 00 00 00 00 00 00\n4020:7C CD 50 4B 7D CD 50 4B\n4028:C9 00 00 00 00 00 00 00\n4030:3E 1D 32 05 EF ED 5B 02\n4038:EF 2A 00 EF 06 00 3E 00\n\n-W 9000.903F\n9000:FF FF 00 00 FF FF 00 00\n9008:FF FF 00 00 FF FF 00 00\n9010:FF FF 00 00 FF FF 00 00\n9018:FF FF 00 00 FF FF 00 00\n9020:FF FF 00 00 FF FF 00 00\n9028:FF FF 00 00 FF FF 00 00\n9030:FF FF 00 00 FF FF 00 00\n9038:FF FF 00 00 FF FF 00 00\n\n-M 9000<4000.403F\n\n-W 9000.903F\n9000:41 42 6C 4F 00 00 00 00\n9008:00 00 00 00 00 00 00 00\n9010:00 00 00 00 00 00 00 00\n9018:00 00 00 00 00 00 00 00\n9020:7C CD 50 4B 7D CD 50 4B\n9028:C9 00 00 00 00 00 00 00\n9030:3E 1D 32 05 EF ED 5B 02\n9038:EF 2A 00 EF 06 00 3E 00",
+            "reason": "Separate commands show the source and destination blocks, perform the move and display the destination again. Each memory row starts with its address."
+          }
+        ]
       },
       "search-example-1": {
         "items": [
           "search-example-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "-Z:00 EE EE EE .\n\n-P<0000.FFFF\nEF3F- 00   NOP\nEF40- 00   NOP\nEF41- EEEE XOR EEH\nEF43- EEFF XOR FFH\nEF45- FF   RST 38H\nEF46- 00   NOP\nEF47- 00   NOP\nEF48- FF   RST 38H\nEF49- FF   RST 38H\nEF4A- 00   NOP\nEF4B- 00   NOP\nEF4C- FF   RST 38H\nEF4D- FF   RST 38H\nEF4E- 00   NOP\nEF4F- 00   NOP\nEF50- F7   RST 30H\nEF51- 00   NOP\nEF52- B3   OR  E\nEF53- 80   ADD A,B\nEF54- C9   RET\nEF55- FF   RST 38H",
+            "reason": "Each disassembly row begins with its own address, opcode bytes and mnemonic. Monitor commands and blank lines separate output groups where present."
+          }
+        ]
       },
       "go-example-1": {
         "items": [
           "go-example-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "-G 4F6C\nMSX Monitor ver 1.0\nUser area &h8000-&hEEFF\n1985/4,27 By KOPEC.",
+            "reason": "The go command precedes separate banner rows naming the monitor version, user area and author."
+          }
+        ]
       },
       "register-a-1": {
         "items": [
           "register-a-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "-X\n\n A=20 F=00 SZ H PNC SP=F37E IY=0030\nHL=F000 DE=F100 BC=0000 IX=0B03\n-O\nA=20 11\n\n-U\nF=42 22\n\n-X\n\n A=11 F=22 SZ H PNC SP=F37E IY=01BB\nHL=4BAE DE=F100 BC=0000 IX=4C50\n-H\nHL=4BAE 33 44\n\n-K\nDE=F100 55 66\n\n-X\n\n A=11 F=42 SZ H PNC SP=F37E IY=01BB\nHL=3344 DE=5566 BC=0000 IX=4C50\n-Q\nBC=0000 77 88\n\n-T\nIX=4C50 99 AA\n\n-X\n\n A=11 F=42 SZ H PNC SP=F37E IY=01BB\nHL=4BAE DE=5566 BC=7788 IX=99AA\n-Y\nIY=0110 BB CC\n\n-X\n\n A=11 F=42 SZ H PNC SP=F37E IY=BBCC\nHL=4BAE DE=5566 BC=7788 IX=4C50",
+            "reason": "Every X display repeats a two-row register layout, with A and flags first and HL, DE, BC and IX on the second row. Register edit commands and responses occupy distinct rows."
+          }
+        ]
       },
       "loader-1": {
         "items": [
@@ -1369,7 +1453,14 @@
         "items": [
           "transfer-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "EEA0- F3     DI\nEEA1- 3EA8   LD   A,A8H\nEEA3- D3A8   OUT  A8H,A\nEEA5- 2100A0 LD   HL,A000H\nEEA8- 110040 LD   DE,4000H\nEEAB- 01FF1F LD   BC,1FFFH\nEEAE- EDB0   LDIR\nEEB0- 3E00   LD   A,00H\nEEB2- 3200A0 LD   (A000H),A\nEEB5- 2100A0 LD   HL,A000H\nEEB8- 1101A0 LD   DE,A001H\nEEBB- 01FF1F LD   BC,1FFFH\nEEBE- EDB0   LDIR\nEEC0- C36C4F JP   4F6CH",
+            "reason": "Each disassembly row begins with its own address, opcode bytes and mnemonic. Monitor commands and blank lines separate output groups where present."
+          }
+        ]
       },
       "disk-loader-corrected": {
         "format": "bas",

@@ -6772,3 +6772,9 @@ program and editor listings. Keep the separate compiler option rows,
 drive-prefixed directory output, menu entries and numbered search
 results. Each FILE response repeats separate used and remaining byte
 counts. All June reader article projections matched.
+
+June 1985 article 0037, thirteen MSX Monitor examples. Keep the
+commands, addressed rows and character echoes. Each X response repeats
+the same two-row register layout. Each edit from 9000 through 9007
+places a character beneath the edited value. All 26 June reader
+article projections matched.
