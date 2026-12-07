@@ -6618,3 +6618,9 @@ April 1987 article 0028, APPLE II KEYBOARD PROGRAM. Keep all 141
 boundaries. In two places the word PRESSED continues the preceding
 comment in the right column while the instruction column starts
 a separate JP or DEC. The April reader projections regenerated exactly.
+
+August 1987 article 0012, ex1, ex2a and kit1. Keep all 472 breaks.
+Each window message row in the examples has its own data directive.
+The kit places pseudocode beside assembly and gives the closing End
+comments their own marker even when the instruction column is empty.
+All 20 August reader article projections regenerated exactly.
