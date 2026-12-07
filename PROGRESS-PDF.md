@@ -5324,3 +5324,11 @@ between 09b8 and 09C0 and between 1AE8 and 1AF0. Each following
 address advances by eight. Keep the ordinary spacing around the
 checksum summaries and page headings. See the
 [archived listing](archive/pdf/1988-01/restoration/whole-issue/articles/0002/article.json).
+
+March 1993 article 0016, pages 242–243. Each of the two DEBUG
+disassemblies has nine addressed display rows. Keep all eight internal
+breaks in each display. DEBUG shows the single-byte CS prefix on its
+own line, followed by MOV. In the file example the restored segment on
+the prefix row differs from its neighbors, but offsets 0300, 0303,
+0304 and the printed byte lengths establish the breaks. Preserve that
+segment reading. See the [transcripts](archive/pdf/1993-03/restoration/whole-issue/articles/0016/article.json).

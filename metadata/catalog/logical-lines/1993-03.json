@@ -631,14 +631,28 @@
           "a-p243-debug-tail"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0ED0:0000 BA580F    MOV    DX,0F58\n0ED0:0003 2E        CS:\n0ED0:0004 8916BA01  MOV    [01BA],DX\n0ED0:0008 B430      MOV    AH,30\n0ED0:000A CD21      INT    21\n0ED0:000C 8B2E0200  MOV    BP,[0002]\n0ED0:0010 8B1E2C00  MOV    BX,[002C]\n0ED0:0014 8EDA      MOV    DS,DX\n0ED0:0016 A37D00    MOV    [007D],AX",
+            "reason": "Each debugger display row has its own offset. Each following offset advances by the preceding object-byte count, including the separately displayed CS prefix."
+          }
+        ]
       },
       "a-p243-debug-file": {
         "blocks": [
           "a-p243-debug-file"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0E9D:0300 BA8800    MOV    DX,0088\n0ED0:0303 2E        CS:\n0E9D:0304 8916BA01  MOV    [01BA],DX\n0E9D:0308 B430      MOV    AH,30\n0E9D:030A CD21      INT    21\n0E9D:030C 8B2E0200  MOV    BP,[0002]\n0E9D:0310 8B1E2C00  MOV    BX,[002C]\n0E9D:0314 8EDA      MOV    DS,DX\n0E9D:0316 A37D00    MOV    [007D],AX",
+            "reason": "Each debugger display row has its own offset. Each following offset advances by the preceding object-byte count, including the separately displayed CS prefix."
+          }
+        ]
       },
       "b-p244-near-forward": {
         "blocks": [
