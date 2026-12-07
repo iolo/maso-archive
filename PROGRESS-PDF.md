@@ -10115,3 +10115,10 @@ and catalog examples. The page 212 catalog lists thirteen files, while
 the selection screen assigns keys A through G to seven entries. On page
 227 each symbol-table row contains two symbol/address pairs. The November
 reader export matched its preceding build byte for byte.
+
+November 1985 articles 0014, 0015, 0017, 0019, 0031 and 0041–0045
+(excluding 0044). Reviewed nineteen command, source and output examples.
+Article 0041 groups derivative results by order and integration results
+by method. Article 0042 has two distinct three-instruction examples
+with matching row addresses. Verified the November reader export against
+the preceding build byte for byte.

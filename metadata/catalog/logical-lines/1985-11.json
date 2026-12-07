@@ -2518,21 +2518,24 @@
           "p248-example1-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. ORG precedes three instructions at A000, A003 and A006."
       },
       "p248-example1-terminal": {
         "blocks": [
           "p248-example1-terminal"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. The CALL command, returned value 16384 and OK prompt occupy distinct rows."
       },
       "p249-example2-assembly": {
         "blocks": [
           "p249-example2-assembly"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. ORG precedes four instructions at A010, A013, A015 and A018."
       },
       "p249-example2-basic": {
         "blocks": [
@@ -2634,7 +2637,8 @@
           "p253-load-run-commands"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. CLOAD and RUN each end with a printed RETURN marker."
       },
       "basic-program": {
         "blocks": [
@@ -2719,7 +2723,8 @@
           "code4"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. Each of the two addressed entries ends with its own RETURN marker."
       },
       "code5": {
         "blocks": [
@@ -2834,7 +2839,8 @@
           "output5"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. LIST, the STAR response and the OK prompt are distinct."
       },
       "example-code": {
         "blocks": [
@@ -3011,7 +3017,8 @@
           "assembly1"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. Each of the five addresses from C033 through C03D begins a complete instruction."
       },
       "assembly2": {
         "blocks": [
@@ -3025,7 +3032,8 @@
           "replacements"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. Each row gives a complete old and new address pair."
       }
     },
     "0041": {
@@ -3042,7 +3050,8 @@
           "output1"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. Four rows labeled by derivative order each contain three results under the method headings."
       },
       "fortran-header2": {
         "blocks": [
@@ -3071,14 +3080,16 @@
           "compiler-report2"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. The pass status occupies the first row and the count of 113 source lines occupies the second."
       },
       "output2": {
         "blocks": [
           "output2"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. Four rows labeled by derivative order each contain three results under the method headings."
       },
       "basic3a": {
         "blocks": [
@@ -3093,7 +3104,8 @@
           "output3"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. The interval prompt precedes three separate results, one for each named integration method."
       },
       "fortran-header4": {
         "blocks": [
@@ -3122,14 +3134,16 @@
           "compiler-report4"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. The pass status occupies the first row and the count of 106 source lines occupies the second."
       },
       "output4": {
         "blocks": [
           "output4"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. The interval prompt precedes three separate results, one for each named integration method."
       }
     },
     "0042": {
@@ -3146,14 +3160,16 @@
           "code2"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. The LD, CALL and RET instructions begin at A000, A002 and A005 respectively."
       },
       "code3": {
         "blocks": [
           "code3"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. The LD, CALL and RET instructions begin at A000, A002 and A005 respectively."
       }
     },
     "0043": {
@@ -3169,7 +3185,8 @@
           "listing61"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. The Pascal program heading, declaration, block delimiters and four input/output rows are distinct. The readin and writeln on the same row share a semicolon."
       },
       "directive62": {
         "blocks": [
@@ -3419,7 +3436,8 @@
           "list1-6b"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. Each of the nine numbered remarks contains its own addressed instruction."
       },
       "command107a": {
         "blocks": [
@@ -3441,7 +3459,8 @@
           "list1-7b"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. Each of the nine numbered remarks contains its own addressed instruction."
       },
       "list1-8": {
         "blocks": [
