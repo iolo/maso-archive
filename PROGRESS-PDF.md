@@ -5600,3 +5600,23 @@ byte count leads exactly to the following instruction address.
 The last star comment follows the return at E2BEH and ends the listing.
 These dispositions cover the 368 boundaries between restored rows,
 including 30 at directives and comments outside the addressed spans.
+
+September 1984 article 0034, List 3, pages 244–246. All 371 boundaries
+between restored rows are Keep. The 372 export rows match the seven
+catalog panel transcripts in reading order, from p244r03 to p246r03.
+Address progression establishes 350 boundaries directly. The opening
+ORG names DE00H, the first instruction address. Nine standalone comment
+rows account for another 18 boundaries. At DF90 the single object byte
+FD accompanies the directive DB 0FDH, between the one-byte NOP at DF8F
+and LD A,H at DF91. Both edges of the directive are Keep.
+
+March 1984 article 0001, interpreter function table. The scan block
+a-function-table and PDF block interpreter-system-function-table-start
+produce byte-identical 93-row exports. Keep all 92 existing breaks in
+each. The opening eight comment rows describe the table format. After
+the EQU directive, each entry occupies three addressed rows for its
+name, routine address and type. The final conditional has two separate
+DB directives and an ENDIF, followed by the addressed terminator and
+a page comment. This structure establishes the boundaries even where
+a transcribed address interrupts progression, as at 1C5A in the RND
+entry. The repeated DB on the addressed LOG row remains as transcribed.
