@@ -8,7 +8,7 @@ from tempfile import NamedTemporaryFile
 import json
 
 from tools.export_april_1984_logical_lines import apply_boundaries, logical_text
-from tools.export_pdf_logical_lines import apply_joins, assemble_block_text, checksum_basic_source, forth_definition_source, indexed_fortran_source, numbered_rem_source, scan_assembly_source
+from tools.export_pdf_logical_lines import apply_joins, assemble_block_text, checksum_basic_source, forth_definition_source, indexed_fortran_source, numbered_rem_source, scan_assembly_source, select_panel_rows
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -516,11 +516,15 @@ def reader_inventory(data, projection):
                     ids = recipe['blocks']
                     parts = [block_text(blocks[block_id]) for block_id in ids]
                     printed = assemble_block_text(ids, parts, recipe, filename)
+                    if 'panel_rows' in recipe:
+                        printed = select_panel_rows(printed, recipe['panel_rows'], filename)
+                        record['panel_rows'] = recipe['panel_rows']
                     printed = apply_joins(printed, recipe, filename)
                     printed = apply_boundaries(printed, recipe.get('boundaries', []))
                 replay = scan_assembly_source(printed, layout)
                 spans = layout['keep_after_numbered_source_rows']
-                if replay != listing['text'] or spans != [[1, len(replay.splitlines()) - 1]]:
+                edges = len(replay.splitlines()) - 1
+                if replay != listing['text'] or spans != ([[1, edges]] if edges else []):
                     raise ValueError(f'{article_id}/{filename}: numbered listing rows differ')
                 record['keep_after_numbered_source_rows'] = spans
             if 'keep_after_physical_rows' in layout:

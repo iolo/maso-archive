@@ -450,6 +450,14 @@ def checksum_basic_source(text, listing):
     return '\n'.join(statements) + '\n'
 
 
+def select_panel_rows(text, span, group):
+    first, last = span
+    rows = text.splitlines(keepends=True)
+    if not 1 <= first <= last <= len(rows):
+        raise ValueError(f'Invalid panel row range: {group}')
+    return ''.join(rows[first - 1:last])
+
+
 def assemble_block_text(ids, parts, spec, group):
     for block_id, overlap in spec.get('repeated_panel_rows', {}).items():
         index = ids.index(block_id)
@@ -801,11 +809,7 @@ def export(plan, output, reader=None):
                         raise ValueError(f'Preceding listing fragment differs: {group}')
                     text = prefix['text'] + '\n' + text
                 if 'panel_rows' in spec:
-                    first, last = spec['panel_rows']
-                    rows = text.splitlines(keepends=True)
-                    if not 1 <= first <= last <= len(rows):
-                        raise ValueError(f'Invalid panel row range: {group}')
-                    text = ''.join(rows[first - 1:last])
+                    text = select_panel_rows(text, spec['panel_rows'], group)
                 if 'start_at_row' in spec:
                     pivot = spec['start_at_row']
                     rows = text.rstrip('\n').split('\n')

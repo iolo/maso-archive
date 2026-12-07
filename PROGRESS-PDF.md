@@ -10773,3 +10773,12 @@ the recorded wraps before checking the 1,414 breaks between numbered
 rows. In March 1995 article 0033, Listings 1 and 2 preserve the same
 three-row ARG layout. The collection reader inventory records the
 verified ranges and all 7,756 exports passed the reader comparison.
+
+March 1993 article 0017, Listings 1 and 2 on pages 253 and 257.
+Verified the six exports against their numbered panel ranges. Each
+listing opens with a single file command. Listing 1 contains C source
+on rows 2–30 and its shell session on 31–43. Listing 2 contains C
+source on rows 2–102 and its session on 103–108. The ranges account
+for every printed row once, including the transition between the two
+panels of Listing 2. All 145 internal Keep boundaries replayed.
+The complete collection reader comparison passed for 7,756 exports.

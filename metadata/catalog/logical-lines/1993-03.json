@@ -1416,7 +1416,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
-          "rows": 1
+          "rows": 1,
+          "keep_after_numbered_source_rows": []
         }
       },
       "listing1-source": {
@@ -1433,7 +1434,13 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 2,
           "rows": 29,
-          "boundary_review": "Keep all 28 internal boundaries. The loop gives each shared-memory operation, error branch and output statement separate numbered rows."
+          "boundary_review": "Keep all 28 internal boundaries. The loop gives each shared-memory operation, error branch and output statement separate numbered rows.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              28
+            ]
+          ]
         }
       },
       "listing1-session": {
@@ -1450,7 +1457,13 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 31,
           "rows": 13,
-          "boundary_review": "Keep all 12 internal boundaries. Two shell commands precede ten separate identifier and sequence reports and a final prompt."
+          "boundary_review": "Keep all 12 internal boundaries. Two shell commands precede ten separate identifier and sequence reports and a final prompt.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              12
+            ]
+          ]
         }
       },
       "listing2-file-command": {
@@ -1467,7 +1480,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
-          "rows": 1
+          "rows": 1,
+          "keep_after_numbered_source_rows": []
         }
       },
       "listing2-source": {
@@ -1485,7 +1499,13 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 2,
           "rows": 101,
-          "boundary_review": "Keep all 100 internal boundaries. The declarations and definitions follow the same numbered sequence across both panels. The second panel opens with the indented body of the count test."
+          "boundary_review": "Keep all 100 internal boundaries. The declarations and definitions follow the same numbered sequence across both panels. The second panel opens with the indented body of the count test.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              100
+            ]
+          ]
         }
       },
       "listing2-session": {
@@ -1503,7 +1523,13 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 103,
           "rows": 6,
-          "boundary_review": "Keep all 5 internal boundaries. The compile, send and receive commands, their output and the final prompt have separate ordinals."
+          "boundary_review": "Keep all 5 internal boundaries. The compile, send and receive commands, their output and the final prompt have separate ordinals.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              5
+            ]
+          ]
         }
       }
     },
