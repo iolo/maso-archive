@@ -277,3 +277,13 @@ through the reader using Ctrl+C. For each listing, the clipboard text matched
 the displayed code, the download matched the display, and the UTF-8 digest
 matched the generated file. This includes the spacing in the one-line organ
 program and the retained register-display break in CP/M 입문.
+
+### January 1985 · commands embedded in prose
+
+Four articles supply fourteen additional excerpts, including Star Trek tape
+commands, the Apple disk and tape commands for BELL, and equivalent decimal
+and hexadecimal BSAVE examples. In the CP/M tutorial, RST ends one paper row
+and its operand 7 starts the next. The following sentence repeats RST 7,
+confirming the join. The exporter checks that each selected excerpt occurs
+once in its pinned prose item. All 155 downloads matched the generated reader
+text and had a corresponding block in the assembled reader.

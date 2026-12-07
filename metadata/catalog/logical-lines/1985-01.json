@@ -255,6 +255,16 @@
           "msx-demo-1"
         ],
         "format": "bas"
+      },
+      "bell-disk-save": {
+        "block": "apple-entry-rest-2",
+        "excerpt": "BSAVE BELL, A$1000, L$CⓇ",
+        "format": "txt"
+      },
+      "bell-tape-save": {
+        "block": "apple-entry-rest-2",
+        "excerpt": "1000.100BWⓇ",
+        "format": "txt"
       }
     },
     "0028": {
@@ -268,6 +278,21 @@
         "items": [
           "remark-list-1"
         ],
+        "format": "txt"
+      },
+      "bsave-syntax": {
+        "block": "dos-right-3",
+        "excerpt": "BSAVE filename, startaddress, length",
+        "format": "txt"
+      },
+      "bsave-decimal": {
+        "block": "dos-right-3",
+        "excerpt": "BSAVE GAME, A8192, L1024",
+        "format": "txt"
+      },
+      "bsave-hex": {
+        "block": "dos-right-3",
+        "excerpt": "BSAVE GAME, A$2000, L$400",
         "format": "txt"
       }
     },
@@ -379,6 +404,21 @@
           "star-music-text"
         ],
         "format": "bas"
+      },
+      "auto": {
+        "block": "star-save-text",
+        "excerpt": "AUTO 1010 Ⓡ",
+        "format": "txt"
+      },
+      "save-basic": {
+        "block": "star-save-text",
+        "excerpt": "SAVE “제목”Ⓡ",
+        "format": "txt"
+      },
+      "save-machine": {
+        "block": "star-save-text",
+        "excerpt": "SAVEM “제목”, &HDB00, &HFEFF Ⓡ",
+        "format": "txt"
       }
     },
     "0022": {
@@ -625,6 +665,44 @@
         "items": [
           "cpm-dma-2-text"
         ],
+        "format": "txt"
+      },
+      "erase-command": {
+        "block": "cpm-fcb-text",
+        "excerpt": "A>ERASE DEL.COM Ⓡ",
+        "format": "txt"
+      },
+      "load-fcb-address": {
+        "block": "cpm-erase-a-text",
+        "excerpt": "LXI D, 5C",
+        "format": "txt"
+      },
+      "call-bdos": {
+        "block": "cpm-erase-a-text",
+        "excerpt": "CALL 5",
+        "format": "txt"
+      },
+      "restart": {
+        "block": "cpm-erase-a-text",
+        "excerpt": "RST\n7",
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "RST\n7",
+            "replacement": "RST 7",
+            "reason": "The operand starts the next prose row. The following sentence repeats RST 7."
+          }
+        ]
+      },
+      "ddt-bbb": {
+        "block": "cpm-bbb-a-text",
+        "excerpt": "A>DDT A：BBB.XXX Ⓡ",
+        "format": "txt"
+      },
+      "ddt-rename": {
+        "block": "cpm-bbb-b-text",
+        "excerpt": "A>DDT RENAME.XXX Ⓡ",
         "format": "txt"
       }
     },

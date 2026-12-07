@@ -307,7 +307,8 @@ def export_reading_items(plan, output, reader):
         mapping, reading = [checked(ROOT / descriptor[k]['path'], descriptor[k])
                             for k in ('map', 'reading')]
         code = {i['id']: i for i in reading['items'] if i['kind'] == 'code'}
-        used = [item for spec in groups.values() for item in spec['items']]
+        prose = {i['id']: i['text'] for i in reading['items'] if i['kind'] == 'prose'}
+        used = [item for spec in groups.values() for item in spec.get('items', [])]
         if sorted(used) != sorted(code):
             raise ValueError(f'{key}: incomplete or duplicate reader code')
         regions = {r['id'] for r in mapping['regions'] if r['kind'] == 'code'}
@@ -315,10 +316,17 @@ def export_reading_items(plan, output, reader):
             raise ValueError(f'{key}: incomplete mapped code coverage')
         entries = []
         for group, spec in groups.items():
-            ids = spec['items']
-            if not ids or ids != [i for i in code if i in ids]:
-                raise ValueError(f'{key}/{group}: missing or reordered reader items')
-            text = logical_text([code[i] for i in ids], spec)
+            if 'excerpt' in spec:
+                ids = [spec['block']]
+                excerpt = spec['excerpt']
+                if not excerpt or prose[spec['block']].count(excerpt) != 1:
+                    raise ValueError(f'{key}/{group}: missing or ambiguous prose excerpt')
+                text = logical_text([{'text': excerpt}], spec)
+            else:
+                ids = spec['items']
+                if not ids or ids != [i for i in code if i in ids]:
+                    raise ValueError(f'{key}/{group}: missing or reordered reader items')
+                text = logical_text([code[i] for i in ids], spec)
             path = output / key / f"{group}.{spec['format']}"
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_bytes(text.encode())
