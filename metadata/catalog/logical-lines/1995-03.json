@@ -1483,6 +1483,45 @@
           {
             "match": "CAM\nUsergroup Manager",
             "replacement": "CAM Usergroup Manager"
+          },
+          {
+            "match": "name=\n  \"password2\"",
+            "replacement": "name=\"password2\""
+          },
+          {
+            "match": "VALUE=\n  \"Register\"",
+            "replacement": "VALUE=\"Register\""
+          },
+          {
+            "match": "VALUE=\n  \"Clear\"",
+            "replacement": "VALUE=\"Clear\""
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "name=\"phone\">\n<p>",
+            "reason": "The paragraph tag starts at the left margin after a complete control near the column edge. A separately written tag and a print wrap are both plausible."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "cols=60></textarea>\n<P>",
+            "reason": "The paragraph tag starts at the left margin after a complete control near the column edge. A separately written tag and a print wrap are both plausible."
+          },
+          {
+            "decision": "Keep",
+            "match": "<title>CAD/CAM User Group Register</title>\n<h1>CAD/CAM User Group Register</h1>\n<form method=POST action=\"/cgi-bin/register\">\ninput type=\"hidden\" name=\"usergroup\" value=\"cadcam\">\n<hr>\nReal Name input size=40 name=\"realname\"><p>\nE-mail Address input size=40 name=\"emailaddr\"><p>\nYour URL( if any )input size=40 name=\"urladdr\"><p>\nUserName input size=20 name=\"username\"><p>\nPassword input type=password size=20 name=\"password\">\nPassword Re-enterinput type=password size=20 name=\"password2\"><p>\nYour Phone Number( xxx-xxx-xxxx ) input size=25 name=\"phone\">",
+            "reason": "The page heading, form setup and successive labeled input fields occupy separate rows."
+          },
+          {
+            "decision": "Keep",
+            "match": "<p>\nYour Fax Number( xxx-xxx-xxxx )input size=20 name=\"fax\"><p>\nName of your organization<p>\n<textarea name=\"business\" rows=2 cols=60></textarea><p>\nAddress of your organization <P>\n<textarea name=\"businessaddr\" rows=3 cols=60></textarea>",
+            "reason": "The fax field, organization prompts and their text areas start separate rows."
+          },
+          {
+            "decision": "Keep",
+            "match": "<P>\n<hr>\nTo send form, press this button: INPUT TYPE=submit VALUE=\"Register\">. <P>\nTo clear form, press this button: INPUT TYPE=reset VALUE=\"Clear\">.\n</form>\n<hr>\nimg src=\"/gifs/up.gif> <a href=\"cadcam.html\">Go to CAD/CAM User Group Home Page</a><p>\n<address>img src=\"/flute/mail.gif\">\n<a href=\"mailto:flute@chopin.kist.re.kr\">Message to CAD/CAM Usergroup Manager</a></address>",
+            "reason": "The rule, two button prompts, closing form and navigation links occupy distinct rows."
           }
         ]
       },

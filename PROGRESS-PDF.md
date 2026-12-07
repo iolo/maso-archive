@@ -6110,3 +6110,12 @@ Each takes zero inserted characters. Each entry starts on its own row
 between the list tags. Other printed tag and quotation spellings are
 preserved. Only items-code.html changed in the regenerated volume.
 The rebuilt reader audit verified 7,741 downloads.
+
+March 1995 article 0051, CAD/CAM registration form, Listing 3. The
+a-list3 region on archived PDF page 506 confirms three wraps between
+an equals sign and its quoted value. Join password2, Register and
+Clear to their attributes without inserting spaces. Two standalone
+paragraph tags remain Uncertain. Both begin at the left margin after
+complete controls near the column edge. The other logical breaks
+are Keep. Only the registration form changed in the March reader
+projection. The rebuilt reader audit verified 7,741 downloads.
