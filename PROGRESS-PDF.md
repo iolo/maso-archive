@@ -9793,3 +9793,9 @@ across both nine-row assembler reports and both keyboard-entry examples.
 The return marks identify the intended submissions even where the SPC
 entry ends after 20 and the assembler groups 20 F8 into one instruction.
 The January reader export matched the preceding build.
+
+January 1985 articles 0001, 0002, 0009 and 0028. Reviewed seven assembler
+reports. Consecutive statement numbers distinguish the source rows.
+SEARCH, SCROLL1 and the graph subroutine also print addressed byte rows
+without a new source number. Recorded Keep for these report boundaries.
+The January reader export matched the preceding build.
