@@ -10477,3 +10477,10 @@ example. Each input begins with the F prompt and subsequent rows have
 C prompts. Removing those prompts and the printed arrow annotations
 reproduces each complete exported definition row for row. Verified
 that only these nine reader inventory records gained a passage.
+
+October 1985 article 0003 and November 1985 article 0041. Located seven
+Keep passages by replaying the archived Fortran field indexes and
+checking the entire reconstructed source against each reader export.
+October CURFIT rows 4–5 continue the DIMENSION declaration in column
+six. Rows 49–50 separate the prompt FORMAT from the following READ.
+The inventory preserves the printed row ranges for all seven decisions.

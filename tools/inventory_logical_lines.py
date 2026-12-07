@@ -7,7 +7,7 @@ from pathlib import Path
 from tempfile import NamedTemporaryFile
 import json
 
-from tools.export_pdf_logical_lines import checksum_basic_source, forth_definition_source, scan_assembly_source
+from tools.export_pdf_logical_lines import checksum_basic_source, forth_definition_source, indexed_fortran_source, scan_assembly_source
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -278,6 +278,11 @@ def numbered_basic_boundaries(text):
     return spans
 
 
+def block_text(block):
+    return ''.join(''.join(run.get('text', '') for run in para['runs'])
+                   + ('\n' if para.get('terminated') else '') for para in block['paragraphs'])
+
+
 def source_block_transitions(listing, blocks):
     """Locate block edges only when all source rows replay the entire export."""
     ids = listing['blocks']
@@ -286,10 +291,7 @@ def source_block_transitions(listing, blocks):
     rows = []
     transitions = []
     for index, block_id in enumerate(ids):
-        paragraphs = blocks[block_id]['paragraphs']
-        text = ''.join(''.join(r.get('text', '') for r in p['runs'])
-                       + ('\n' if p.get('terminated') else '') for p in paragraphs)
-        panel = text.splitlines()
+        panel = block_text(blocks[block_id]).splitlines()
         if not panel:
             return []
         if index:
@@ -378,6 +380,22 @@ def reader_inventory(data, projection):
                 # Record the passage and its recipe entry without inferring each edge.
                 padded = '\n' + '\n'.join(lines) + '\n'
                 passages = []
+                if recipe.get('indexed_fortran') and len(listing['blocks']) == 1:
+                    block_id = listing['blocks'][0]
+                    corrections = read((data / 'source' / source['package']).with_name('corrections.json'))
+                    physical = block_text(blocks[block_id])
+                    if indexed_fortran_source(physical, corrections, block_id) != listing['text']:
+                        raise ValueError(f'{filename}: indexed Fortran source differs from export')
+                    printed = '\n' + physical.rstrip('\n') + '\n'
+                    for index, boundary in enumerate(recipe['boundaries']):
+                        if boundary.get('decision') not in ('Keep', 'Uncertain'):
+                            continue
+                        match = '\n' + boundary['match'] + '\n'
+                        start = printed.find(match)
+                        if start >= 0 and printed.find(match, start + 1) < 0:
+                            first = printed.count('\n', 0, start) + 1
+                            passages.append(dict(first_row=first, last_row=first + match.count('\n') - 2,
+                                                 boundary_index=index, decision=boundary['decision']))
                 fragments = []
                 excerpt_spans = []
                 for index, boundary in enumerate(recipe['boundaries']):
