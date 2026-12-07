@@ -6403,3 +6403,11 @@ one quoted name per row. November's two copy programs keep the input
 and output operations together on the loop row and put each close
 call on a separate row. All 76 reader article projections regenerated
 exactly.
+
+January article 0014, September article 0006 and October article
+0005 of 1987. Three C programs retain 259 breaks. September's phone
+directory repeats the Print_Record excerpt with all three printf
+arguments on the row below the format string. October's integer and
+string branches each place the sorting call below its own comment.
+January's usage banner prints its rows with separate puts calls.
+All 66 reader article projections regenerated exactly.

@@ -995,7 +995,14 @@
         "items": [
           "wild-delete"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include<bdscio.h>\n#define ERROR -1\n\nmain(argc,argv)\nchar **argv;\nint argc;\n{\n        int i;\n\n        if (wildexp(&argc) == ERROR)\n            exit (puts(\"wildexp buffer overflow\"));\n\n        puts(\"yoiko soft#3 file delete program Vers 1.2 \\n\");\n        puts(\"           Copyright(C) dec. 07 86 By OK\\n\\n\");\n\n        if (argc == 2) usage ();\n        argv[argc] = 0;\n        for(i=1; argv[i] !=0; i++) {\n            puts(argv[i]);\n\n            if ((i % 4) == 0) putchar('\\n');\n\n                        putchar('\\t');\n                }\n        }\n        putchar('\\n');\n\n        puts(\"\\n All right? (Y or N) \");\n        if (toupper(getchar()) != 'y')\n                exit(puts(\"\\n\\nDEL ABORTES!!!!!!\\n\"));\n\n        for (i=1; argv[i] != 0; i++)\n                if(unlink(argv[i]) == ERROR)\n                        printf(\"\\n%s file nothing\",argv[i]);\n}\n\nusage()\n{\n        puts(\"\\nyoiko no input format is \\n\");\n        puts(\"*****************************************************\\n\");\n        puts(\"* A>DEL filename1 [filename2...][!filename3...]     *\\n\");\n        puts(\"*                                                   *\\n\");\n        puts(\"* filename1&2: delete file name (max:200 files)     *\\n\");\n        puts(\"* !filename3 :except filename3 from in filename1&2  *\\n\");\n        puts(\"*******************************************************\");\n\n        puts(\"\\nWONDERFUL!!! You may wildcards on filename.\\n\");\n        puts(\"For example,\\n\");\n        puts(\"A>del *.crl !deff?.crl\\n\");\n        puts(\"DEL delete all of names '.crl'.\\n\");\n        puts(\"    expect deff.crl,deff2.crl and deff3.crl(if any).\\n\\n\"\n\n        exit();\n}",
+            "reason": "The usage banner has one puts call per row. The final incomplete puts precedes a blank row and a distinct exit call."
+          }
+        ]
       },
       "pointer-example": {
         "items": [
