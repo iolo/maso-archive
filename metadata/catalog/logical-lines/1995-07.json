@@ -3624,7 +3624,14 @@
           "a-dosbox-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "swich(message) {\n  case WM_COMMAND :\n// 이 부분은 Win32를 쓸 때를 대비한 부분이다. 32비트 프로그래밍에\n// 대비해 이렇게 쓰는 습관을 들이는 것이 좋다. 메시지에 관한\n// 자세한 설명은 본문을 참고하라.\n  #if defined (_WIN32)\n    wmId = LOWORD(wParam);\n    wmEvent = HIWORD(uParam);\n  #else\n    wmId = uParam;\n    wmEvent = HIWORD(lParam);\n  #endif\n  switch(wmId) {\n    case IDM_ABOUT:\n      ...\n      break;\n    case IDM_EXIT:\n      DestroyWindow(hWnd);\n      break;\n    default:\n      return(DefWindowProc(hWnd, message,\n        uParam, lParam));\n    }\n    break;\n  case WM_DESTROY:\n    PostQuitMessage(0);\n    break;\n  default:\n    return(DefWindowProc(hWnd, message, uParam, lParam));\n  }\n  return(0);\n}",
+            "reason": "The separately prefixed comment rows precede a conditional compilation block. Each branch assigns the command and notification on separate rows. Within the nested switch, the first default handler indents its remaining arguments after the comma. The outer default handler fits its call on one row."
+          }
+        ]
       },
       "a-code16": {
         "blocks": [

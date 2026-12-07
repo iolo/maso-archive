@@ -8449,3 +8449,10 @@ operations, IF branches and method endings. Checked that every internal
 boundary occurs exactly once across the catalog decisions for each
 excerpt. The single-row assignment has no internal break. Rebuilt all
 322 July reader entries and verified agreement with the collection build.
+
+July 1995 articles 0063 and 0065. Verified all 35 internal boundaries
+in the four VRML excerpts against their existing decisions. Reviewed
+the 32-row Windows message handler and recorded its 31 Keep boundaries,
+including the hanging indent within the nested default handler. Checked
+all 39 internal boundaries across the three article 0065 examples and
+rebuilt all 322 July reader entries with exact collection agreement.
