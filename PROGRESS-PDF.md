@@ -7799,3 +7799,9 @@ lines where a label and its text occupied separate physical rows.
 Joined the trailing comments under labels 47 and 49 in listing 1 and
 76 in listing 3. Checked all 237 exports against the prior reader with
 the targeted row-label corrections applied.
+
+December 1992 articles 0011 and 0026. Recorded Keep for 474 remaining
+boundaries in five mouse-control and measurement-plan examples and
+AUTOPATH listing 1. The three menu loops scan separate strings for
+shortcut keys. The drive-selection cases separate labels, assignments
+and breaks. All 237 December exports matched the preceding reader.
