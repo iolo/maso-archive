@@ -129,7 +129,13 @@
           "first": 1,
           "rows": 1136,
           "continuation_pattern": "[A-F0-9]{4}:[A-F0-9]{2}(?: [A-F0-9]{2}){0,2}",
-          "object_continuations": 137
+          "object_continuations": 137,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              1135
+            ]
+          ]
         },
         "boundary_review": "Keep all 1,135 breaks. Each non-comment row begins an instruction or directive, optionally with a label. The closing token table repeats DFB for each byte group. The two menu strings are separated by a DFB carriage return, matching the displayed menu."
       }
@@ -238,7 +244,13 @@
           "prefix": "(?P<ordinal>\\d{4}) [0-9A-F]{4}(?: (?:[0-9A-F]{2}){1,4}(?= |$))?",
           "first": 0,
           "rows": 67,
-          "source_column": 23
+          "source_column": 23,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              66
+            ]
+          ]
         },
         "boundary_review": "Keep all 66 breaks. The opening comment frame has its own marked rows. CHKPRT, COLPRT and PRTON each have a standalone label row. DMPSB2 shares its row with CALL CHKPRT."
       }
@@ -275,7 +287,13 @@
           "first": 1,
           "rows": 113,
           "continuation_pattern": "[A-F0-9]{4}:[A-F0-9]{2}(?: [A-F0-9]{2}){0,2}",
-          "object_continuations": 8
+          "object_continuations": 8,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              112
+            ]
+          ]
         },
         "boundary_review": "Keep all 112 breaks. The leading equates define separate symbols. The plus sign after the immediate character marker is the LDA operand. Each final address prompt is a labeled ASC directive followed by a separate zero-byte directive."
       }

@@ -235,7 +235,13 @@
         "scan_assembly_columns": {
           "preamble": "ORG 0F000H\n",
           "prefix": "^(?:(?:[0-9A-F]{4}|FO(?:A[6789]|E[12346]))[ \\t]+(?:[0-9A-F]{2}){1,4}[ \\t]+|(?=;[ \\t]*$))",
-          "rows": 212
+          "rows": 212,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              212
+            ]
+          ]
         },
         "boundary_review": "Keep 212 remaining breaks. The 213 source fields match the assembler rows in order."
       }
@@ -4364,7 +4370,13 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "^(?:[0-9A-F]{4}'?)?\\t[0-9A-F '.]*\\t",
-          "rows": 12
+          "rows": 12,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              11
+            ]
+          ]
         },
         "boundary_review": "Keep 11 remaining breaks. The 12 source fields match the assembler rows in order."
       },
@@ -4378,7 +4390,13 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "^(?:[0-9A-F]{4}'?)?\\t[0-9A-F '.]*\\t",
-          "rows": 23
+          "rows": 23,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              22
+            ]
+          ]
         },
         "boundary_review": "Keep 22 remaining breaks. The 23 source fields match the assembler rows in order."
       },
@@ -4394,7 +4412,13 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "^(?:[0-9A-F]{4}'?)?\\t[0-9A-F '.]*\\t",
-          "rows": 28
+          "rows": 28,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              27
+            ]
+          ]
         },
         "boundary_review": "Keep 27 remaining breaks. The 28 source fields match the assembler rows in order."
       },
@@ -4436,7 +4460,13 @@
           "prefix": "^(?:[0-9A-F]{4}'?)?\\t[0-9A-F '.]*\\t",
           "rows": 95,
           "continuation_pattern": "[0-9A-F]{4}'\\t[0-9A-F]{2}(?: [0-9A-F]{2}){0,2}\\t\\t\\t",
-          "object_continuations": 26
+          "object_continuations": 26,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              94
+            ]
+          ]
         },
         "boundary_review": "Keep 94 remaining breaks. The 95 source fields match the assembler rows in order. The assembler also prints 26 separately addressed object-only rows."
       },
@@ -4461,7 +4491,13 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "^(?:[0-9A-F]{4}'?)?\\t[0-9A-F '.]*\\t",
-          "rows": 44
+          "rows": 44,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              43
+            ]
+          ]
         },
         "boundary_review": "Keep 43 remaining breaks. The 44 source fields match the assembler rows in order."
       },
@@ -4475,7 +4511,13 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "^(?:[0-9A-F]{4}'?)?\\t[0-9A-F '.]*\\t",
-          "rows": 11
+          "rows": 11,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              10
+            ]
+          ]
         },
         "boundary_review": "Keep 10 remaining breaks. The 11 source fields match the assembler rows in order."
       },
@@ -4492,7 +4534,13 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "^(?:[0-9A-F]{4}'?)?\\t[0-9A-F '.]*\\t",
-          "rows": 22
+          "rows": 22,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              21
+            ]
+          ]
         },
         "boundary_review": "Keep 21 remaining breaks. The 22 source fields match the assembler rows in order."
       },
@@ -4510,7 +4558,13 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "^(?:[0-9A-F]{4}'?)?\\t[0-9A-F '.]*\\t",
-          "rows": 27
+          "rows": 27,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              26
+            ]
+          ]
         },
         "boundary_review": "Keep 26 remaining breaks. The 27 source fields match the assembler rows in order."
       },
@@ -6536,7 +6590,13 @@
         "scan_assembly_columns": {
           "prefix": "^(?:[0-9A-F]{4})?\\t(?:[0-9A-F]*|\\(0000\\))\\t(?P<ordinal>\\d{4})\\t",
           "first": 1,
-          "rows": 35
+          "rows": 35,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              34
+            ]
+          ]
         },
         "boundary_review": "Keep 34 remaining breaks. The 35 source fields match the assembler rows in order."
       }

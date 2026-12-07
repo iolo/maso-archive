@@ -726,7 +726,13 @@
         "scan_assembly_columns": {
           "first": 1,
           "prefix": "^[0-9A-F]{4}:(?:[0-9A-F]{2}(?: [0-9A-F]{2}){0,2})? +(?P<ordinal>\\d+)(?: |$)",
-          "rows": 216
+          "rows": 216,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              215
+            ]
+          ]
         },
         "boundary_review": "Keep 215 internal breaks. All 216 source rows match the assembler listing in sequence. The report also identifies the source file, object file and assembly result on three separate rows."
       }
@@ -853,7 +859,13 @@
           "prefix": "^(?:[0-9A-F]{4}'?)?\\t[0-9A-F ']*\\t",
           "continuation_pattern": "[0-9A-F]{4}'\\t[0-9A-F]{2}(?: [0-9A-F]{2}){0,2}",
           "object_continuations": 43,
-          "rows": 95
+          "rows": 95,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              94
+            ]
+          ]
         },
         "boundary_review": "Keep 94 internal breaks. All 95 source rows match the assembler listing in sequence. The addressed listing includes 43 additional rows containing only object bytes."
       },
@@ -873,7 +885,13 @@
           "prefix": "^(?:[0-9A-F]{4}'?)?\\t[0-9A-F ']*\\t",
           "continuation_pattern": "[0-9A-F]{4}'\\t[0-9A-F]{2}(?: [0-9A-F]{2}){0,2}",
           "object_continuations": 20,
-          "rows": 73
+          "rows": 73,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              72
+            ]
+          ]
         },
         "boundary_review": "Keep 72 internal breaks. All 73 source rows match the assembler listing in sequence. The addressed listing includes 20 additional rows containing only object bytes."
       },
@@ -898,7 +916,13 @@
           "prefix": "^(?:[0-9A-F]{4}'?)?\\t[0-9A-F ']*\\t",
           "continuation_pattern": "[0-9A-F]{4}'\\t[0-9A-F]{2}(?: [0-9A-F]{2}){0,2}",
           "object_continuations": 43,
-          "rows": 134
+          "rows": 134,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              133
+            ]
+          ]
         },
         "boundary_review": "Keep 133 internal breaks. All 134 source rows match the assembler listing in sequence. The addressed listing includes 43 additional rows containing only object bytes."
       },
@@ -918,7 +942,13 @@
           "prefix": "^(?:[0-9A-F]{4}'?)?\\t[0-9A-F ']*\\t",
           "continuation_pattern": "[0-9A-F]{4}'\\t[0-9A-F]{2}(?: [0-9A-F]{2}){0,2}",
           "object_continuations": 20,
-          "rows": 71
+          "rows": 71,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              70
+            ]
+          ]
         },
         "boundary_review": "Keep 70 internal breaks. All 71 source rows match the assembler listing in sequence. The addressed listing includes 20 additional rows containing only object bytes."
       }

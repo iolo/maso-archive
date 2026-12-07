@@ -1139,7 +1139,13 @@
           "prefix": "^(?P<ordinal>\\d{4}) [0-9A-F]{4} (?:[0-9A-F]{2}){0,4}",
           "source_column": 19,
           "rows": 447,
-          "object_continuations": 21
+          "object_continuations": 21,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              446
+            ]
+          ]
         },
         "boundary_review": "Keep all 446 breaks. Each of the 447 source rows matches the end of a distinct report row in order. The report also contains 21 unnumbered address and object-byte rows."
       }
@@ -1976,7 +1982,13 @@
         "scan_assembly_columns": {
           "first": 1,
           "prefix": "^[0-9A-F]{4}:(?:[0-9A-F]{2}(?: [0-9A-F]{2}){0,2})? +(?P<ordinal>\\d+)(?: |$)",
-          "rows": 579
+          "rows": 579,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              578
+            ]
+          ]
         },
         "boundary_review": "Keep all 578 breaks. Each of the 579 source rows matches the end of a distinct report row in order. The two additional report rows identify the source and object filenames."
       }
@@ -2920,7 +2932,13 @@
           "prefix": "^[0-9A-F]{4}:(?:[0-9A-F]{2}(?: [0-9A-F]{2}){0,2})? +(?P<ordinal>\\d+)(?: |$)",
           "rows": 432,
           "object_continuations": 1,
-          "continuation_pattern": "90E6:57 41"
+          "continuation_pattern": "90E6:57 41",
+          "keep_after_extracted_rows": [
+            [
+              1,
+              431
+            ]
+          ]
         },
         "boundary_review": "Keep all 431 breaks. Each of the 432 source rows matches the end of a distinct report row in order. The report also has two filename headings and a separate two-byte record at 90E6."
       }

@@ -522,7 +522,10 @@ def reader_inventory(data, projection):
                         printed = select_panel_rows(printed, recipe['panel_rows'], filename)
                         record['panel_rows'] = recipe['panel_rows']
                     printed = apply_joins(printed, recipe, filename)
-                    printed = apply_boundaries(printed, recipe.get('boundaries', []))
+                    if 'omit_rows' in recipe or 'annotation_suffixes' in recipe:
+                        printed = logical_text([{'text': printed}], recipe)
+                    else:
+                        printed = apply_boundaries(printed, recipe.get('boundaries', []))
                 extracted = source_with_preamble(printed, layout, filename)
                 edges = len(extracted.splitlines()) - 1
                 replay = split_source_rows(extracted, recipe, filename)

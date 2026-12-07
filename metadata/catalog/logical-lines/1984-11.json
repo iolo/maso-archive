@@ -978,7 +978,13 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "^[0-9A-F]{4}'?\\t[0-9A-F]*\\t",
-          "rows": 212
+          "rows": 212,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              211
+            ]
+          ]
         },
         "boundary_review": "Keep all 211 breaks. Each source row exactly matches the corresponding assembler row after the address and object fields. Repeated addresses on the comment and label rows preserve separate source records."
       }

@@ -452,7 +452,13 @@
           "prefix": "^(?P<ordinal>\\d{4})\\t[0-9A-F]{4}\\t[0-9A-F]*\\t",
           "rows": 608,
           "object_continuations": 7,
-          "continuation_pattern": "\\t[0-9A-F]{4}\\t(?:[0-9A-F]{2}){1,4}\\t+"
+          "continuation_pattern": "\\t[0-9A-F]{4}\\t(?:[0-9A-F]{2}){1,4}\\t+",
+          "keep_after_extracted_rows": [
+            [
+              1,
+              607
+            ]
+          ]
         },
         "boundary_review": "Keep all 607 breaks. Each of the 608 source rows matches the end of a distinct assembler report row in order. Seven further report rows have addresses and object bytes only, between 0379 and 039C."
       }
@@ -904,7 +910,13 @@
         "scan_assembly_columns": {
           "first": 1,
           "prefix": "^[0-9A-F]{4}:(?:[0-9A-F]{2}(?: [0-9A-F]{2}){0,2})? +(?P<ordinal>\\d+)(?: |$)",
-          "rows": 39
+          "rows": 39,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              38
+            ]
+          ]
         },
         "boundary_review": "Keep all 38 breaks. Each of the 39 source rows matches the end of a distinct assembler report row in order. The source filename and next object filename occupy their own report rows."
       }
@@ -3342,7 +3354,13 @@
         "scan_assembly_columns": {
           "first": 0,
           "prefix": "^(?P<ordinal>\\d{4})\\t[0-9A-F]{4}\\t[0-9A-F]*\\t",
-          "rows": 58
+          "rows": 58,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              57
+            ]
+          ]
         },
         "boundary_review": "Keep all 57 breaks. Each of the 58 source rows matches the end of a distinct assembler report row in order. All 58 report rows correspond to individual source rows, including the opening comment band."
       },
@@ -3370,7 +3388,13 @@
         "scan_assembly_columns": {
           "first": 1,
           "prefix": "^[0-9A-F]{4}:\\t[0-9A-F ]*\\t(?P<ordinal>\\d+)\\t",
-          "rows": 54
+          "rows": 54,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              53
+            ]
+          ]
         },
         "boundary_review": "Keep all 53 breaks. Each of the 54 source rows matches the end of a distinct assembler report row in order. Two additional report rows identify the source and object filenames."
       }

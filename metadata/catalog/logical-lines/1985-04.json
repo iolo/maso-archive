@@ -22,7 +22,13 @@
           "first": 0,
           "rows": 420,
           "prefix": "(?P<ordinal>\\d{4}) [0-9A-F]{4}(?: [0-9A-F]{2,8}(?= |$))?",
-          "source_column": 19
+          "source_column": 19,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              419
+            ]
+          ]
         },
         "omit_rows": [
           "LNUM ADRS OBJECT   SOURCE STATEMENT"
@@ -856,7 +862,13 @@
         "scan_assembly_columns": {
           "first": 0,
           "rows": 108,
-          "prefix": "(?P<ordinal>\\d{4}) [0-9A-F]{4}(?: [0-9A-F]{2,8}(?= |$))? *"
+          "prefix": "(?P<ordinal>\\d{4}) [0-9A-F]{4}(?: [0-9A-F]{2,8}(?= |$))? *",
+          "keep_after_extracted_rows": [
+            [
+              1,
+              107
+            ]
+          ]
         },
         "boundary_review": "Keep all 107 breaks. The POINT heading uses separately marked comment rows. Equates, labeled entry instructions and subsequent instructions have separate rows through the final JP and comment."
       },
@@ -1822,7 +1834,13 @@
           "rows": 367,
           "prefix": "(?P<ordinal>\\d{4}) [0-9A-F]{4}(?: [0-9A-F]{2,8}(?= |$))?",
           "source_column": 19,
-          "object_continuations": 61
+          "object_continuations": 61,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              366
+            ]
+          ]
         },
         "omit_rows": [
           "E LNUM ADRS OBJECT    SOURCE STATEMENT"
@@ -1849,7 +1867,13 @@
           "rows": 353,
           "prefix": "(?P<ordinal>\\d{4}) [0-9A-F]{4}(?: [0-9A-F]{2,8}(?= |$))?",
           "source_column": 19,
-          "object_continuations": 10
+          "object_continuations": 10,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              352
+            ]
+          ]
         },
         "boundary_review": "Keep all 352 breaks. Three separate jump instructions follow ORG. The version and credit text each occupy their own DEFM directive, and END follows the last jump."
       },

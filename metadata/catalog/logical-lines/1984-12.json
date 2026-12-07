@@ -2495,7 +2495,13 @@
           "prefix": "^(?P<ordinal>\\d{4})\\t[0-9A-F]{4}\\t[0-9A-F]*\\t",
           "rows": 215,
           "object_continuations": 8,
-          "continuation_pattern": "\\t[0-9A-F]{4}\\t(?:[0-9A-F]{2}){1,4}\\t+"
+          "continuation_pattern": "\\t[0-9A-F]{4}\\t(?:[0-9A-F]{2}){1,4}\\t+",
+          "keep_after_extracted_rows": [
+            [
+              1,
+              214
+            ]
+          ]
         },
         "boundary_review": "Keep all 214 boundaries. The 215 source rows correspond to numbered report entries 0000 through 0214."
       }

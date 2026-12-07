@@ -3039,7 +3039,13 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "^[0-9A-F]{4} (?:[0-9A-F]{2} ){2,3} *",
-          "rows": 3
+          "rows": 3,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              2
+            ]
+          ]
         },
         "boundary_review": "Keep 2 internal breaks. Each source instruction corresponds to one addressed instruction in the companion listing."
       },
@@ -3051,7 +3057,13 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "^[0-9A-F]{4} (?:[0-9A-F]{2} ){2,3} *",
-          "rows": 3
+          "rows": 3,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              2
+            ]
+          ]
         },
         "boundary_review": "Keep 2 internal breaks. Each source instruction corresponds to one addressed instruction in the companion listing."
       },
@@ -3063,7 +3075,13 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "^[0-9A-F]{4} (?:[0-9A-F]{2} ){2,3} *",
-          "rows": 3
+          "rows": 3,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              2
+            ]
+          ]
         },
         "boundary_review": "Keep 2 internal breaks. Each source instruction corresponds to one addressed instruction in the companion listing."
       },
@@ -3075,7 +3093,13 @@
         "joins": [],
         "scan_assembly_columns": {
           "prefix": "^[0-9A-F]{4} (?:[0-9A-F]{2} ){2,3} *",
-          "rows": 3
+          "rows": 3,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              2
+            ]
+          ]
         },
         "boundary_review": "Keep 2 internal breaks. Each source instruction corresponds to one addressed instruction in the companion listing."
       },
@@ -3108,7 +3132,13 @@
         "scan_assembly_columns": {
           "first": 0,
           "prefix": "^(?P<ordinal>\\d{4})\\t[0-9A-F]{4}\\t[0-9A-F]*\\t",
-          "rows": 297
+          "rows": 297,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              296
+            ]
+          ]
         },
         "boundary_review": "Keep 296 internal breaks. Assembler sequence numbers 0000 through 0296 identify each row. All 297 source fields match the source-only export line for line."
       }

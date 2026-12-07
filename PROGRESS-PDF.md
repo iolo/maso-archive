@@ -10801,3 +10801,12 @@ comments and unnumbered blank separators. The GetColour listing
 retains its blank separator and the break before the NthPos argument.
 The March exports rebuilt successfully and the reader audit verified
 all 7,756 paper exports.
+
+Assembly listing verification across nine volumes. Replayed 6,580
+previously reviewed Keep boundaries in 36 paper-derived exports from
+June, August, September, November and December 1984 and February through
+May 1985. The checks use the extracted source row positions, including
+retained comment rows. In February 1985 article 0002, the Speed Text
+source retains 431 internal breaks. Its object-code continuation at
+90E6 remains in the archive. The collection reader audit verified all
+7,756 paper exports.
