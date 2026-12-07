@@ -8682,3 +8682,12 @@ On page 428 the final RoundRect radius occupies its own indented row.
 The full listing groups both radii but breaks the argument list
 elsewhere, leaving the intended excerpt boundary unclear. All 197
 March reader entries matched after regeneration.
+
+March 1995 numbered listing pass, articles 0017, 0028, 0030, 0031,
+0041 and 0044. Replayed 868 archived rows in ten exports. Verified
+855 Keep boundaries and three existing joins in the Soundex output
+message and two application comments. The Soundex header prints
+ordinal 004 twice for distinct declarations. The Soundex source, both
+curve listings and the graphics program retain their gaps in numbering.
+Each replay matched its download and all 197 rebuilt March entries
+matched the verified reader.

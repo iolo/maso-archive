@@ -132,7 +132,8 @@
           "rows": 89,
           "missing_ordinals": [
             16
-          ]
+          ],
+          "boundary_review": "Keep 87 boundaries between separately numbered source rows. The 1 recorded join removes a printed break. The printed sequence skips 16."
         },
         "logical_joins": [
           {
@@ -209,7 +210,8 @@
           "rows": 9,
           "printed_ordinals": {
             "5": 4
-          }
+          },
+          "boundary_review": "Keep 8 boundaries between separately numbered source rows. Both rows printed as 004 have distinct declarations."
         },
         "boundaries": [
           {
@@ -378,7 +380,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
-          "rows": 141
+          "rows": 141,
+          "boundary_review": "Keep 139 boundaries between separately numbered source rows. The 2 recorded joins remove printed breaks."
         },
         "logical_joins": [
           {
@@ -630,7 +633,8 @@
           "rows": 139,
           "missing_ordinals": [
             136
-          ]
+          ],
+          "boundary_review": "Keep 138 boundaries between separately numbered source rows. The printed sequence skips 136."
         }
       },
       "b-listing2": {
@@ -645,7 +649,8 @@
           "rows": 56,
           "missing_ordinals": [
             55
-          ]
+          ],
+          "boundary_review": "Keep 55 boundaries between separately numbered source rows. The printed sequence skips 55."
         },
         "boundaries": [
           {
@@ -751,7 +756,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
-          "rows": 74
+          "rows": 74,
+          "boundary_review": "Keep 73 boundaries between separately numbered source rows."
         }
       },
       "b-listing2": {
@@ -763,7 +769,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
-          "rows": 80
+          "rows": 80,
+          "boundary_review": "Keep 79 boundaries between separately numbered source rows."
         }
       },
       "b-listing3": {
@@ -775,7 +782,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
-          "rows": 11
+          "rows": 11,
+          "boundary_review": "Keep 10 boundaries between separately numbered source rows."
         }
       }
     },
@@ -1943,7 +1951,8 @@
           "rows": 192,
           "missing_ordinals": [
             36
-          ]
+          ],
+          "boundary_review": "Keep 191 boundaries between separately numbered source rows. The printed sequence skips 36."
         }
       },
       "b-instance-code": {
@@ -1978,7 +1987,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
-          "rows": 76
+          "rows": 76,
+          "boundary_review": "Keep 75 boundaries between separately numbered source rows."
         },
         "boundaries": [
           {
