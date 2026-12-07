@@ -3827,28 +3827,32 @@
             "match": "C0Z0M0E0I0 A=00 B=0002 D=0041 H=0000\n           S=00FE P=0100 MVI  C,02＊8B00",
             "replacement": "C0Z0M0E0I0 A=00 B=0002 D=0041 H=0000 S=00FE P=0100 MVI  C,02＊8B00"
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The T3 command produces three register states with successive program counters. Each command and register response has its own row."
       },
       "p114-fig12": {
         "blocks": [
           "p114-fig12"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. NEXT and PC head a separate values row. D100 introduces eight-byte records from 0100 through 0158."
       },
       "p114-fig13": {
         "blocks": [
           "p114-fig13"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The H command has one response containing both results."
       },
       "p114-fig14": {
         "blocks": [
           "p114-fig14"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The single A is program output. Blank rows delimit the sixteen addressed dump records before DDT prints its banner, headings and values."
       },
       "p115-bdos-inline": {
         "blocks": [
@@ -3860,35 +3864,40 @@
             "match": "MVI E, 41H   (E레지스터에 41을 넣음.\n             A의 아스키 코드가 41이기 때문이다.)",
             "replacement": "MVI E, 41H   (E레지스터에 41을 넣음. A의 아스키 코드가 41이기 때문이다.)"
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. Each instruction shares its row with its own parenthetical explanation."
       },
       "p115-ddt-inline": {
         "blocks": [
           "p115-ddt-inline"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The entry instructions precede four addressed instructions and the stop marker at 309."
       },
       "p115-zsid-string-inline": {
         "blocks": [
           "p115-zsid-string-inline"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The S300 introduction, string entry and stop marker at 30F each occupy a row."
       },
       "p115-zsid-inline": {
         "blocks": [
           "p115-zsid-inline"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Four instructions start at 300, 302, 305 and 308, followed by the stop marker at 309."
       },
       "p115-fig15": {
         "blocks": [
           "p115-fig15"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The addressed instructions end at RET. The bare 0108 closes entry before G100 produces the single A."
       },
       "fig16": {
         "blocks": [
@@ -3896,21 +3905,24 @@
           "p116-fig16-ending"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Blank rows delimit the addressed dump. The last record reads 01F0 after 00E0 but has its own address and sixteen fields. The following shell command produces A."
       },
       "p116-fig17": {
         "blocks": [
           "p116-fig17"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The invocation, version banner, three headings and their three values occupy four rows."
       },
       "p116-fig18": {
         "blocks": [
           "p116-fig18"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each D command begins a distinct display. Short records at 0110 and 0120 end the bounded commands, and subsequent commands resume at 0111 and 0121."
       },
       "p116-fig19": {
         "blocks": [

@@ -9705,3 +9705,9 @@ for the boundaries in 16 command, source and output examples. Short dump
 rows at 0110 and 0120 end the requested ranges. The following displays
 resume at 0111 and 0121. All 174 December reader entries matched the
 preceding export.
+
+December 1984 article 0012, figures 11–18 and four inline examples.
+Recorded Keep for the restored boundaries. Figure 16's last dump row
+reads 01F0 after 00E0. Its own address and sixteen fields establish
+the row boundary independently of that discrepancy. All 174 December
+reader entries matched the preceding export.
