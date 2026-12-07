@@ -4134,6 +4134,214 @@
       "z80-upper-bound-examples": {
         "format": "asm",
         "joins": []
+      },
+      "z80-spc-list1-source": {
+        "blocks": [
+          "opening-z80-119-list1-assembly-first-p119r19",
+          "opening-z80-119-list1-assembly-second-p119r20"
+        ],
+        "format": "asm",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?:[0-9A-F]{4}'?)?\\t[0-9A-F '.]*\\t",
+          "rows": 12
+        }
+      },
+      "z80-spc-list2-source": {
+        "blocks": [
+          "opening-z80-120-list2-assembly-first-p120r04",
+          "opening-z80-120-list2-assembly-second-p120r05",
+          "opening-z80-120-list2-assembly-third-p120r06"
+        ],
+        "format": "asm",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?:[0-9A-F]{4}'?)?\\t[0-9A-F '.]*\\t",
+          "rows": 23
+        }
+      },
+      "z80-spc-list3-source": {
+        "blocks": [
+          "opening-z80-120-list3-opening-first-p120r10",
+          "opening-z80-120-list3-opening-second-p120r11",
+          "opening-z80-120-list3-opening-third-p120r12",
+          "opening-z80-121-list3-ending-first-p121r03",
+          "opening-z80-121-list3-ending-second-p121r04"
+        ],
+        "format": "asm",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?:[0-9A-F]{4}'?)?\\t[0-9A-F '.]*\\t",
+          "rows": 28
+        }
+      },
+      "z80-spc-list4-source": {
+        "blocks": [
+          "ending-z80-125-spc-list4-left-01-01-p125r06",
+          "ending-z80-125-spc-list4-left-02-01-p125r07",
+          "ending-z80-125-spc-list4-left-02-02-p125r08",
+          "ending-z80-125-spc-list4-left-02-03-p125r09",
+          "ending-z80-125-spc-list4-left-03-01-p125r10",
+          "ending-z80-125-spc-list4-left-03-02-p125r11",
+          "ending-z80-125-spc-list4-left-03-03-p125r12",
+          "ending-z80-125-spc-list4-left-03-04-p125r13",
+          "ending-z80-125-spc-list4-left-04-01-p125r14",
+          "ending-z80-125-spc-list4-left-04-02-p125r15",
+          "ending-z80-125-spc-list4-left-04-03-p125r16",
+          "ending-z80-125-spc-list4-left-05-01-p125r17",
+          "ending-z80-125-spc-list4-left-06-01-p125r18",
+          "ending-z80-125-spc-list4-left-07-01-p125r19",
+          "ending-z80-125-spc-list4-right-01-01-p125r21",
+          "ending-z80-125-spc-list4-right-01-02-p125r22",
+          "ending-z80-125-spc-list4-right-01-03-p125r23",
+          "ending-z80-125-spc-list4-right-02-01-p125r24",
+          "ending-z80-125-spc-list4-right-03-01-p125r25",
+          "ending-z80-125-spc-list4-right-04-01-p125r26",
+          "ending-z80-125-spc-list4-right-04-02-p125r27",
+          "ending-z80-125-spc-list4-right-05-01-p125r28",
+          "ending-z80-125-spc-list4-right-05-02-p125r29",
+          "ending-z80-125-spc-list4-right-06-01-p125r30",
+          "ending-z80-125-spc-list4-right-07-01-p125r31",
+          "ending-z80-125-spc-list4-right-08-01-p125r32",
+          "ending-z80-125-spc-list4-right-09-01-p125r33",
+          "ending-z80-125-spc-list4-right-09-02-p125r34",
+          "ending-z80-125-spc-list4-right-10-01-p125r35"
+        ],
+        "format": "asm",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?:[0-9A-F]{4}'?)?\\t[0-9A-F '.]*\\t",
+          "rows": 95,
+          "continuation_pattern": "[0-9A-F]{4}'\\t[0-9A-F]{2}(?: [0-9A-F]{2}){0,2}\\t\\t\\t",
+          "object_continuations": 26
+        }
+      },
+      "z80-cpm-support-list5-source": {
+        "blocks": [
+          "ending-z80-126-cpm-support-01-01-p126r05",
+          "ending-z80-126-cpm-support-02-01-p126r06",
+          "ending-z80-126-cpm-support-03-01-p126r07",
+          "ending-z80-126-cpm-support-04-01-p126r08",
+          "ending-z80-126-cpm-support-04-02-p126r09",
+          "ending-z80-126-cpm-support-06-01-p126r11",
+          "ending-z80-126-cpm-support-06-02-p126r12",
+          "ending-z80-126-cpm-support-07-01-p126r13",
+          "ending-z80-126-cpm-support-08-01-p126r14",
+          "ending-z80-126-cpm-support-08-02-p126r15",
+          "ending-z80-126-cpm-support-10-01-p126r17",
+          "ending-z80-126-cpm-support-12-01-p126r19",
+          "ending-z80-126-cpm-support-12-02-p126r20",
+          "ending-z80-126-cpm-support-final-01-p126r22"
+        ],
+        "format": "asm",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?:[0-9A-F]{4}'?)?\\t[0-9A-F '.]*\\t",
+          "rows": 44
+        }
+      },
+      "z80-cpm-list1-source": {
+        "blocks": [
+          "ending-z80-126-cpm-list1-org-01-p126r24",
+          "ending-z80-126-cpm-list1-part-01-01-p126r25",
+          "ending-z80-126-cpm-list1-part-01-02-p126r26"
+        ],
+        "format": "asm",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?:[0-9A-F]{4}'?)?\\t[0-9A-F '.]*\\t",
+          "rows": 11
+        }
+      },
+      "z80-cpm-list2-source": {
+        "blocks": [
+          "ending-z80-126-cpm-list2-org-01-p126r29",
+          "ending-z80-126-cpm-list2-part-01-01-p126r30",
+          "ending-z80-126-cpm-list2-part-02-01-p126r31",
+          "ending-z80-126-cpm-list2-part-02-02-p126r32",
+          "ending-z80-126-cpm-list2-part-03-01-p126r33",
+          "ending-z80-126-cpm-list2-part-03-02-p126r34"
+        ],
+        "format": "asm",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?:[0-9A-F]{4}'?)?\\t[0-9A-F '.]*\\t",
+          "rows": 22
+        }
+      },
+      "z80-cpm-list3-source": {
+        "blocks": [
+          "ending-z80-126-cpm-list3-org-01-p126r37",
+          "ending-z80-126-cpm-list3-part-01-01-p126r38",
+          "ending-z80-126-cpm-list3-part-01-02-p126r39",
+          "ending-z80-126-cpm-list3-part-02-01-p126r40",
+          "ending-z80-126-cpm-list3-part-02-02-p126r41",
+          "ending-z80-126-cpm-list3-part-03-01-p126r42",
+          "ending-z80-127-cpm-list3-final-01-p127r03"
+        ],
+        "format": "asm",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?:[0-9A-F]{4}'?)?\\t[0-9A-F '.]*\\t",
+          "rows": 27
+        }
+      },
+      "z80-cpm-list4-source": {
+        "blocks": [
+          "ending-z80-127-cpm-list4-org-01-p127r06",
+          "ending-z80-127-cpm-list4-opening-01-p127r07-merged-opening-source-rows",
+          "ending-z80-127-cpm-list4-left-01-01-p127r14",
+          "ending-z80-127-cpm-list4-left-02-01-p127r15",
+          "ending-z80-127-cpm-list4-left-02-02-p127r16",
+          "ending-z80-127-cpm-list4-left-02-03-p127r17",
+          "ending-z80-127-cpm-list4-left-02-04-p127r18",
+          "ending-z80-127-cpm-list4-left-03-01-p127r19",
+          "ending-z80-127-cpm-list4-left-03-02-p127r20",
+          "ending-z80-127-cpm-list4-right-01-01-p127r22",
+          "ending-z80-127-cpm-list4-right-02-01-p127r23",
+          "ending-z80-127-cpm-list4-right-03-01-p127r24",
+          "ending-z80-127-cpm-list4-right-04-01-p127r25",
+          "ending-z80-127-cpm-list4-right-04-02-p127r26",
+          "ending-z80-127-cpm-list4-right-04-03-p127r27",
+          "ending-z80-127-cpm-list4-right-05-01-p127r28",
+          "ending-z80-127-cpm-list4-right-05-02-p127r29",
+          "ending-z80-127-cpm-list4-right-06-01-p127r30",
+          "ending-z80-127-cpm-list4-right-06-02-p127r31",
+          "ending-z80-127-cpm-list4-right-07-01-p127r32",
+          "ending-z80-127-cpm-list4-right-07-02-p127r33",
+          "ending-z80-127-cpm-list4-right-08-01-p127r34",
+          "ending-z80-127-cpm-list4-right-09-01-p127r35",
+          "ending-z80-127-cpm-list4-right-10-01-p127r36",
+          "ending-z80-127-cpm-list4-right-11-01-p127r37",
+          "ending-z80-127-cpm-list4-right-11-02-p127r38",
+          "ending-z80-127-cpm-list4-right-12-01-p127r39"
+        ],
+        "format": "asm",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?:[0-9A-F]{4}'?)?\\t[0-9A-F '.]*\\t",
+          "rows": 98,
+          "continuation_pattern": "[0-9A-F]{4}'\\t[0-9A-F]{2}(?: [0-9A-F]{2}){0,2}\\t\\t\\t",
+          "object_continuations": 22
+        },
+        "logical_joins": [
+          {
+            "match": "HMS:\tDEFM\t'THIS IS SORTING\n\t\tPROGRAM.$'",
+            "replacement": "HMS:\tDEFM\t'THIS IS SORTING PROGRAM.$'"
+          },
+          {
+            "match": "DT:\tDEFM\t' <----- DATA\n\t\tOF # $'",
+            "replacement": "DT:\tDEFM\t' <----- DATA OF # $'"
+          },
+          {
+            "match": "NM:\tDEFM\t'TOTAL NUMBER\n\t\tIS $'",
+            "replacement": "NM:\tDEFM\t'TOTAL NUMBER IS $'"
+          },
+          {
+            "match": "EJ:\tDEFM\t'AFTER SORTING\n\t\t.......  $'",
+            "replacement": "EJ:\tDEFM\t'AFTER SORTING.......  $'"
+          }
+        ]
       }
     },
     "0019": {

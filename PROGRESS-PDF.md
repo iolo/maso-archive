@@ -5783,3 +5783,12 @@ to the printouts. Standalone labels remain source rows, and the
 source exports inherit the reviewed joins inside the DEFM strings.
 Each export was compared with the source columns of its addressed
 counterpart. The reader audit verified 7,709 exports.
+
+August 1984 기계어 강좌, article 0018. Added nine Z80 source exports
+for SPC and CP/M Listings 1–4 and the CP/M support routines. The two
+Listing 4 printouts contain 48 rows with only object bytes. Four more
+CP/M rows continue DEFM strings. At 2583, 25A9 and 25D8 the printed
+20H byte establishes one space at the wrap. At 25F3 the bytes 47 2E
+place the first dot directly after the G in SORTING. The source export
+checks and joins all four passages. The addressed editions retain the
+object rows. The collection audit verified 7,718 exports.
