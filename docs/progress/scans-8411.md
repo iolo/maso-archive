@@ -400,3 +400,12 @@ continuation A in column 6 on compiler row 18. The newline after row 17 is
 therefore Keep. Every statement body matched its compiler field across all
 33 rows. The unresolved blanks in FORMAT remain marked. The reader projection
 built successfully. Clipboard and compilation were not checked in this pass.
+
+### 디버깅 룸 · November 1984 · page 225
+
+The five 인베이더-84 errata and the U보트를 격침하라 erratum each have separate
+old and replacement BASIC exports. Six joins recover the indexed line readings.
+The old 1940 retains the space before SUB and the replacement joins GO to SUB.
+All twelve files and reader projection strings matched their archived logical
+readings exactly. The original O/0 qualification and printed quotation marks
+are retained. Browser clipboard checks are pending for these variants.

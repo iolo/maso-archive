@@ -309,6 +309,146 @@
         },
         "joins": []
       }
+    },
+    "0037": {
+      "invader1940-old": {
+        "block": "invader1940",
+        "rows": [
+          1,
+          2
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "1940 IF O=O AND(RND(1)*10)>E\nSUB 2830",
+            "replacement": "1940 IF O=O AND(RND(1)*10)>E SUB 2830"
+          }
+        ]
+      },
+      "invader1940-replacement": {
+        "block": "invader1940",
+        "rows": [
+          3,
+          4
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "1940 IF O=O AND(RND(1)*10)>E THEN GO\nSUB 2830",
+            "replacement": "1940 IF O=O AND(RND(1)*10)>E THEN GOSUB 2830"
+          }
+        ]
+      },
+      "invader2130-old": {
+        "block": "invader2130",
+        "rows": [
+          1,
+          1
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "invader2130-replacement": {
+        "block": "invader2130",
+        "rows": [
+          2,
+          2
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "invader2830-old": {
+        "block": "invader2830",
+        "rows": [
+          1,
+          1
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "invader2830-replacement": {
+        "block": "invader2830",
+        "rows": [
+          2,
+          2
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "invader2870-old": {
+        "block": "invader2870",
+        "rows": [
+          1,
+          2
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "2870 IF YD>11 AND POINT((XD*16+8\n)=2 THEN 3280",
+            "replacement": "2870 IF YD>11 AND POINT((XD*16+8)=2 THEN 3280"
+          }
+        ]
+      },
+      "invader2870-replacement": {
+        "block": "invader2870",
+        "rows": [
+          3,
+          4
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "2870 IF YD>11 AND POINT((XD*16+8), 162\n)=2 THEN 3280",
+            "replacement": "2870 IF YD>11 AND POINT((XD*16+8), 162)=2 THEN 3280"
+          }
+        ]
+      },
+      "invader3120-old": {
+        "block": "invader3120",
+        "rows": [
+          1,
+          2
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "3120 PLAY “o3a64b64c64d64e64f64g64r4g64”\n64f64e64d64c64b64a64r4a64”",
+            "replacement": "3120 PLAY “o3a64b64c64d64e64f64g64r4g64”64f64e64d64c64b64a64r4a64”"
+          }
+        ]
+      },
+      "invader3120-replacement": {
+        "block": "invader3120",
+        "rows": [
+          3,
+          4
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "3120 PLAY “o3a64b64c64d64e64f64g64r4g64”, “o5g\n64f64e64d64c64b64a64r4a64”",
+            "replacement": "3120 PLAY “o3a64b64c64d64e64f64g64r4g64”, “o5g64f64e64d64c64b64a64r4a64”"
+          }
+        ]
+      },
+      "uboat1180-old": {
+        "block": "uboat1180",
+        "rows": [
+          1,
+          1
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "uboat1180-replacement": {
+        "block": "uboat1180",
+        "rows": [
+          2,
+          2
+        ],
+        "format": "bas",
+        "joins": []
+      }
     }
   }
 }
