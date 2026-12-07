@@ -130,7 +130,8 @@
           "volume": "1985-09",
           "article": "0026",
           "item": "ale-line-1"
-        }
+        },
+        "boundary_review": "Keep all 9 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 90."
       }
     },
     "0004": {
@@ -596,7 +597,8 @@
         "item_rows": [
           1,
           4
-        ]
+        ],
+        "boundary_review": "Keep all 3 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 40."
       },
       "decimal-1-output": {
         "items": [
@@ -616,7 +618,8 @@
         "item_rows": [
           1,
           4
-        ]
+        ],
+        "boundary_review": "Keep all 3 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 40."
       },
       "hex-example-1-output": {
         "items": [
@@ -1527,7 +1530,8 @@
           "volume": "1985-09",
           "article": "0026",
           "item": "monitor-loader-1"
-        }
+        },
+        "boundary_review": "Keep all 15 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 160."
       },
       "transfer-corrected": {
         "format": "txt",

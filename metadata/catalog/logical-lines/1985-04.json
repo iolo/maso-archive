@@ -866,7 +866,8 @@
         "item_rows": [
           1,
           3
-        ]
+        ],
+        "boundary_review": "Keep all 2 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 1 through 3."
       },
       "renum-list-4": {
         "items": [
@@ -886,7 +887,8 @@
         "item_rows": [
           8,
           10
-        ]
+        ],
+        "boundary_review": "Keep all 2 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 30."
       },
       "renum-list-11": {
         "items": [
@@ -935,7 +937,8 @@
         "item_rows": [
           2,
           7
-        ]
+        ],
+        "boundary_review": "Keep all 5 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 3 through 30."
       },
       "var-list-8": {
         "items": [
@@ -1010,7 +1013,8 @@
         "item_rows": [
           2,
           7
-        ]
+        ],
+        "boundary_review": "Keep all 5 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 60."
       },
       "renum2-8": {
         "items": [
@@ -1046,7 +1050,8 @@
         "item_rows": [
           2,
           7
-        ]
+        ],
+        "boundary_review": "Keep all 5 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 60."
       },
       "renum-repeat-8": {
         "items": [
@@ -1144,7 +1149,8 @@
         "item_rows": [
           2,
           8
-        ]
+        ],
+        "boundary_review": "Keep all 6 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 70."
       },
       "use-loop-9": {
         "items": [
@@ -1217,7 +1223,8 @@
         "item_rows": [
           2,
           8
-        ]
+        ],
+        "boundary_review": "Keep all 6 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 70."
       },
       "x-loop-9": {
         "items": [
@@ -1253,7 +1260,8 @@
         "item_rows": [
           2,
           7
-        ]
+        ],
+        "boundary_review": "Keep all 5 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 60."
       },
       "cone-program-8": {
         "items": [
@@ -1344,7 +1352,8 @@
         "item_rows": [
           2,
           10
-        ]
+        ],
+        "boundary_review": "Keep all 8 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 90."
       },
       "finished-11": {
         "items": [
@@ -1392,7 +1401,8 @@
         "item_rows": [
           5,
           13
-        ]
+        ],
+        "boundary_review": "Keep all 8 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 90."
       },
       "loaded-14": {
         "items": [
@@ -2049,7 +2059,8 @@
         "item_rows": [
           1,
           3
-        ]
+        ],
+        "boundary_review": "Keep all 2 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 30."
       },
       "primary-q08-choices": {
         "items": [
@@ -2069,7 +2080,8 @@
         "item_rows": [
           1,
           4
-        ]
+        ],
+        "boundary_review": "Keep all 3 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 40."
       },
       "primary-q21-choices": {
         "items": [
@@ -2089,7 +2101,8 @@
         "item_rows": [
           1,
           9
-        ]
+        ],
+        "boundary_review": "Keep all 8 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 99."
       },
       "primary-q22-choices": {
         "items": [
@@ -2109,7 +2122,8 @@
         "item_rows": [
           1,
           7
-        ]
+        ],
+        "boundary_review": "Keep all 6 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 70."
       },
       "primary-q23-choices": {
         "items": [
@@ -2129,7 +2143,8 @@
         "item_rows": [
           1,
           3
-        ]
+        ],
+        "boundary_review": "Keep all 2 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 30."
       },
       "primary-q24-choices": {
         "items": [
@@ -2149,7 +2164,8 @@
         "item_rows": [
           1,
           9
-        ]
+        ],
+        "boundary_review": "Keep all 8 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 90."
       },
       "primary-q25-choices": {
         "items": [
@@ -2169,7 +2185,8 @@
         "item_rows": [
           1,
           9
-        ]
+        ],
+        "boundary_review": "Keep all 8 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 90."
       },
       "primary-q27-choices": {
         "items": [
@@ -2189,7 +2206,8 @@
         "item_rows": [
           1,
           3
-        ]
+        ],
+        "boundary_review": "Keep all 2 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 30."
       },
       "primary-q28-choices": {
         "items": [
@@ -2209,7 +2227,8 @@
         "item_rows": [
           1,
           10
-        ]
+        ],
+        "boundary_review": "Keep all 9 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 220."
       },
       "primary-q29-choices": {
         "items": [
@@ -2229,7 +2248,8 @@
         "item_rows": [
           1,
           7
-        ]
+        ],
+        "boundary_review": "Keep all 6 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 70."
       },
       "primary-q30-choices": {
         "items": [
@@ -2249,7 +2269,8 @@
         "item_rows": [
           1,
           4
-        ]
+        ],
+        "boundary_review": "Keep all 3 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 40."
       },
       "primary-q31-choices": {
         "items": [
@@ -2269,7 +2290,8 @@
         "item_rows": [
           1,
           6
-        ]
+        ],
+        "boundary_review": "Keep all 5 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 60."
       },
       "primary-q32-choices": {
         "items": [
@@ -2289,7 +2311,8 @@
         "item_rows": [
           1,
           7
-        ]
+        ],
+        "boundary_review": "Keep all 6 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 60."
       },
       "primary-q33-choices": {
         "items": [
@@ -2329,7 +2352,8 @@
         "item_rows": [
           1,
           7
-        ]
+        ],
+        "boundary_review": "Keep all 6 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 70."
       },
       "middle-q07-choices": {
         "items": [
@@ -2349,7 +2373,8 @@
         "item_rows": [
           1,
           7
-        ]
+        ],
+        "boundary_review": "Keep all 6 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 70."
       },
       "middle-q15-choices": {
         "items": [
@@ -2448,7 +2473,8 @@
         "item_rows": [
           1,
           9
-        ]
+        ],
+        "boundary_review": "Keep all 8 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 90."
       },
       "middle-q27-choices": {
         "items": [
@@ -2468,7 +2494,8 @@
         "item_rows": [
           1,
           4
-        ]
+        ],
+        "boundary_review": "Keep all 3 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 40."
       },
       "middle-q28-choices": {
         "items": [
@@ -2508,7 +2535,8 @@
         "item_rows": [
           1,
           4
-        ]
+        ],
+        "boundary_review": "Keep all 3 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 40."
       },
       "middle-q31-choices": {
         "items": [
@@ -2528,7 +2556,8 @@
         "item_rows": [
           1,
           3
-        ]
+        ],
+        "boundary_review": "Keep all 2 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 30."
       },
       "middle-q32-choices": {
         "items": [
@@ -2581,7 +2610,8 @@
         "item_rows": [
           1,
           7
-        ]
+        ],
+        "boundary_review": "Keep all 6 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 70."
       },
       "high-q10-choices": {
         "items": [
@@ -2614,7 +2644,8 @@
         "item_rows": [
           1,
           5
-        ]
+        ],
+        "boundary_review": "Keep all 4 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 50."
       },
       "high-q18-choices": {
         "items": [
@@ -2634,7 +2665,8 @@
         "item_rows": [
           1,
           7
-        ]
+        ],
+        "boundary_review": "Keep all 6 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 70."
       },
       "high-q19-choices": {
         "items": [
@@ -2654,7 +2686,8 @@
         "item_rows": [
           1,
           9
-        ]
+        ],
+        "boundary_review": "Keep all 8 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 90."
       },
       "high-q20-choices": {
         "items": [
@@ -2674,7 +2707,8 @@
         "item_rows": [
           1,
           7
-        ]
+        ],
+        "boundary_review": "Keep all 6 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 100 through 999."
       },
       "high-q22-choices": {
         "items": [
@@ -2787,7 +2821,8 @@
         "item_rows": [
           1,
           6
-        ]
+        ],
+        "boundary_review": "Keep all 5 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 60."
       },
       "high-q33-choices": {
         "items": [
@@ -2807,7 +2842,8 @@
         "item_rows": [
           1,
           5
-        ]
+        ],
+        "boundary_review": "Keep all 4 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 50."
       },
       "open-q02-choices": {
         "items": [
@@ -2827,7 +2863,8 @@
         "item_rows": [
           1,
           8
-        ]
+        ],
+        "boundary_review": "Keep all 7 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 110."
       },
       "open-q04-choices": {
         "items": [
@@ -2847,7 +2884,8 @@
         "item_rows": [
           1,
           6
-        ]
+        ],
+        "boundary_review": "Keep all 5 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 60."
       },
       "open-q07-choices": {
         "items": [
@@ -2890,7 +2928,8 @@
         "item_rows": [
           5,
           11
-        ]
+        ],
+        "boundary_review": "Keep all 6 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 70."
       },
       "open-q13-choices": {
         "items": [
@@ -2910,7 +2949,8 @@
         "item_rows": [
           1,
           7
-        ]
+        ],
+        "boundary_review": "Keep all 6 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 70."
       },
       "open-q17-choices": {
         "items": [
@@ -2930,7 +2970,8 @@
         "item_rows": [
           1,
           6
-        ]
+        ],
+        "boundary_review": "Keep all 5 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 60."
       },
       "open-q19-choices": {
         "items": [
@@ -2970,7 +3011,8 @@
         "item_rows": [
           1,
           6
-        ]
+        ],
+        "boundary_review": "Keep all 5 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 60."
       },
       "open-q21-separator": {
         "items": [
@@ -3010,7 +3052,8 @@
         "item_rows": [
           1,
           10
-        ]
+        ],
+        "boundary_review": "Keep all 9 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 90."
       },
       "open-q22-choices": {
         "items": [
@@ -3030,7 +3073,8 @@
         "item_rows": [
           1,
           11
-        ]
+        ],
+        "boundary_review": "Keep all 10 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 200."
       },
       "open-q23-choices": {
         "items": [
@@ -3050,7 +3094,8 @@
         "item_rows": [
           1,
           3
-        ]
+        ],
+        "boundary_review": "Keep all 2 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 30."
       },
       "open-q28-choices": {
         "items": [
@@ -3070,7 +3115,8 @@
         "item_rows": [
           1,
           4
-        ]
+        ],
+        "boundary_review": "Keep all 3 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 40."
       },
       "open-q30-choices": {
         "items": [

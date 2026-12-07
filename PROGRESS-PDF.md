@@ -9155,3 +9155,10 @@ November 1985 numbered BASIC review. Verified 962 Keep boundaries in
 32 listings whose exported rows each begin with an increasing BASIC
 line number. All 269 rebuilt entries for November and December matched
 the collection reader.
+
+February–October 1985 numbered BASIC review. Recorded 4,373 Keep
+boundaries across 228 paper-derived listings. Every exported row in
+these listings begins with a strictly increasing BASIC statement number.
+Each catalog record identifies the first and last labels and the number
+of breaks. Rebuilt all nine volumes and matched all 1,879 downloads
+byte for byte against the collection reader.

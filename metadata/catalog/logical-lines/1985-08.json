@@ -1291,7 +1291,8 @@
         "item_rows": [
           1,
           7
-        ]
+        ],
+        "boundary_review": "Keep all 6 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 4000 through 4060."
       },
       "sample2-1-output": {
         "items": [
@@ -1895,7 +1896,8 @@
           "volume": "1985-09",
           "article": "0026",
           "item": "typing-line-1"
-        }
+        },
+        "boundary_review": "Keep all 56 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 490."
       }
     }
   },

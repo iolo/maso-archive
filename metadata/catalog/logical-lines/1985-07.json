@@ -187,7 +187,8 @@
         "item_rows": [
           1,
           4
-        ]
+        ],
+        "boundary_review": "Keep all 3 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 40."
       },
       "tape-session": {
         "items": [
@@ -207,7 +208,8 @@
         "item_rows": [
           10,
           13
-        ]
+        ],
+        "boundary_review": "Keep all 3 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 40."
       },
       "bbb-run": {
         "items": [
@@ -334,7 +336,8 @@
           "volume": "1985-09",
           "article": "0026",
           "item": "pointers-1"
-        }
+        },
+        "boundary_review": "Keep all 8 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 90."
       },
       "cassette-save-command": {
         "block": "result133-labels",

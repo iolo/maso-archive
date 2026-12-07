@@ -12,7 +12,8 @@
         "item_rows": [
           1,
           6
-        ]
+        ],
+        "boundary_review": "Keep all 5 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 60."
       },
       "original0-7": {
         "items": [
@@ -42,7 +43,8 @@
         "item_rows": [
           7,
           12
-        ]
+        ],
+        "boundary_review": "Keep all 5 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 60."
       },
       "example0-13": {
         "items": [
@@ -62,7 +64,8 @@
         "item_rows": [
           21,
           26
-        ]
+        ],
+        "boundary_review": "Keep all 5 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 60."
       },
       "example0-27": {
         "items": [
@@ -82,7 +85,8 @@
         "item_rows": [
           35,
           40
-        ]
+        ],
+        "boundary_review": "Keep all 5 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 60."
       },
       "monitor0-1": {
         "items": [
@@ -92,7 +96,8 @@
         "item_rows": [
           1,
           2
-        ]
+        ],
+        "boundary_review": "Keep all 1 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 20."
       },
       "monitor0-3": {
         "items": [
@@ -1500,7 +1505,8 @@
           3,
           6
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundary_review": "Keep all 3 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 40."
       }
     },
     "0029": {
@@ -1618,7 +1624,8 @@
           "volume": "1985-07",
           "article": "0012",
           "item": "line640-1"
-        }
+        },
+        "boundary_review": "Keep all 119 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 100 through 1290."
       },
       "list6-corrected": {
         "format": "bas",
@@ -1631,7 +1638,8 @@
           "volume": "1985-07",
           "article": "0012",
           "item": "rank-fix-1"
-        }
+        },
+        "boundary_review": "Keep all 129 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 100 through 1220."
       }
     },
     "0030": {
