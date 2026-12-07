@@ -10627,3 +10627,13 @@ verified that its reader region IDs exist in the corresponding archived
 article map. PDF export inventory records now retain those ordered
 region IDs per block so a reviewer can follow a logical listing back
 to the page even when it has no direct listing-group entry.
+
+Scan article-map coverage. Verified 5,781 mapped code regions against
+the reader export block IDs and their ordered region IDs. This includes
+22 regions in the January 1987 revised article maps for 0009, 0011 and
+0029, matched through their catalog map paths. The one other region
+marked code, June 1985 article 0031 page 85, is the English sample
+document describing the Lara editor. Its restored prose item
+p85-document-1 preserves the memo. The inventory now retains block
+region links for 3,765 scan exports. The other 29 scan exports use
+explicit figure anchors.
