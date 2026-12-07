@@ -90,3 +90,16 @@ the fragment after DATA resembles the end of the memory report in
 listing 5's line 310. Neither preceding statement supplies the missing
 beginning, so each fragment remains on its own row pending scan review.
 All 82 exports matched their generated reader text byte for byte.
+
+Scan review confirmed both gaps in article 0029. In listing 5 the
+bottom left of source index 86 ends with line 630. The top right opens
+mid-loop before line 650. In listing 6 the bottom right of source
+index 87 ends with a comma in line 275. Index 88 begins with the tail
+of a quoted memory report. The archive shows the edges of all four
+panels. The precise missing text remains uncertain in both listings.
+
+Articles 0022 and 0042 add three downloads. CHKSUM contains 113
+consecutively numbered assembler statements across two panels. ROUTINE
+contains 83 and accompanies a separate BASIC listing. The printouts
+retain all eight and fifteen object-byte continuation rows respectively.
+All 85 exports across 17 articles matched their reader entries.

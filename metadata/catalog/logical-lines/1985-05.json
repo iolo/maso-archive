@@ -72,6 +72,26 @@
         "format": "bas"
       }
     },
+    "0022": {
+      "checksum": {
+        "items": [
+          "listing-a-1",
+          "listing-b-1"
+        ],
+        "format": "asm",
+        "omit_rows": [
+          "SOURCE FILE: CHKSUM",
+          "----- NEXT OBJECT FILE NAME IS CHKSUM.OBJ0"
+        ],
+        "scan_assembly_columns": {
+          "prefix": "[A-F0-9]{4}:(?:[A-F0-9]{2}(?: [A-F0-9]{2}){0,2})? +(?P<ordinal>\\d+) ",
+          "first": 1,
+          "rows": 113,
+          "continuation_pattern": "[A-F0-9]{4}:[A-F0-9]{2}(?: [A-F0-9]{2}){0,2}",
+          "object_continuations": 8
+        }
+      }
+    },
     "0025": {
       "apple-demo-1": {
         "items": [
@@ -439,7 +459,7 @@
           {
             "match": "630 PRINT E$;\"02\";\"번호\";E$;\"06\";\"이 름\";\n8: PRINT E$;T; CHR$ (11);K$(J); CHR$ (1);: NEXT J",
             "decision": "Uncertain",
-            "reason": "Intervening numbered material may be missing. The fragment cannot be attached to the preceding statement."
+            "reason": "Source index 86, regions list5-b and list5-c: the left panel ends at line 630 and the right begins with the indented fragment 8: PRINT before line 650. The opening of the loop is absent."
           }
         ]
       },
@@ -452,7 +472,7 @@
           {
             "match": "275 FOR J = 1 TO 12: READ K$(J): NEXT : DATA 도덕,국어,국사,사회,수학,과학,체육,\nYTE 남음\"",
             "decision": "Uncertain",
-            "reason": "Intervening numbered material may be missing. The fragment cannot be attached to the preceding statement."
+            "reason": "Source indices 87 and 88, regions list6-a and list6-b: line 275 ends in a DATA comma. The next panel opens with the end of a quoted memory report before line 310. The intervening text is absent."
           }
         ]
       },
@@ -561,6 +581,31 @@
           "fifth"
         ],
         "format": "bas"
+      }
+    },
+    "0042": {
+      "basic": {
+        "items": [
+          "basic"
+        ],
+        "format": "bas"
+      },
+      "routine": {
+        "items": [
+          "asm"
+        ],
+        "format": "asm",
+        "omit_rows": [
+          "SOURCE FILE: ROUTINE",
+          "----- NEXT OBJECT FILE NAME IS SUBROUTINE"
+        ],
+        "scan_assembly_columns": {
+          "prefix": "[A-F0-9]{4}:(?:[A-F0-9]{2}(?: [A-F0-9]{2}){0,2})? +(?P<ordinal>\\d+) ",
+          "first": 1,
+          "rows": 83,
+          "continuation_pattern": "[A-F0-9]{4}:[A-F0-9]{2}(?: [A-F0-9]{2}){0,2}",
+          "object_continuations": 16
+        }
       }
     },
     "0043": {
