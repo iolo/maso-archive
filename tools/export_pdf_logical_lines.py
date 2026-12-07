@@ -387,7 +387,13 @@ def export(plan, output, reader=None):
                 ids = spec['blocks']
                 if not ids or len(ids) != len(set(ids)):
                     raise ValueError(f'Expected distinct source blocks: {group}')
-                parts = [blocks[block_id] for block_id in ids]
+                if spec.get('block_kind') == 'prose':
+                    panels = [b for b in article['blocks'] if b['kind'] == 'prose' and b['id'] in ids]
+                    if [b['id'] for b in panels] != ids:
+                        raise ValueError(f'Prose panel order differs: {group}')
+                    parts = [b['text'] for b in panels]
+                else:
+                    parts = [blocks[block_id] for block_id in ids]
                 if spec.get('block_rows'):
                     text = '\n'.join(part.removesuffix('\n') for part in parts) + '\n'
                 else:

@@ -3259,6 +3259,21 @@
         ],
         "format": "txt",
         "joins": []
+      },
+      "list2-entry-points": {
+        "blocks": [
+          "list2-headers",
+          "list2-a",
+          "list2-b",
+          "list2-c",
+          "list2-d",
+          "list2-e",
+          "list2-f"
+        ],
+        "block_kind": "prose",
+        "block_rows": true,
+        "format": "txt",
+        "joins": []
       }
     },
     "0042": {
