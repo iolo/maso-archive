@@ -301,6 +301,11 @@
             "decision": "Keep",
             "match": ". list sex, substr(title,1,15), substr(author,1,10)\nRecord# sex substr(title,1,15) substr(author,1,10)\n1 0 Psychiatric Pro Kim minyun\n2 0 The story of my Chai Hyuns\n6 0 Phsician. Kim hyunso\n3 1 Psychiatry. Kim Hyunch\n4 1 Phsician. Kim Hyunch\n5 1 Phisician. Kim hyunch\n7 1 BASIC Language Lee kisung\n\n. use\n. use jrtest\n. index on sex + substr(title,1,10) to jrsexje\n7 records indexed\n. use jrtest index jrsexje\n. list sex, substr(title,1,15), substr(author,1,10)\nRecord# sex substr(title,1,15) substr(author,1,10)\n6 0 Phsician. Kim hyunso\n1 0 Psychiatrc Pro Kim minyun\n2 0 The story of my Chai Hyuns\n7 1 BASIC Language Lee kisung\n4 1 Phsician. Kim Hyunch\n5 1 Phsician. Kim hyunch\n3 1 Psychiatry. Kim Hyunch",
             "reason": "Each LIST produces a heading and seven separate records. The destination-index prompt and indexing confirmations form separate session rows."
+          },
+          {
+            "decision": "Keep",
+            "match": ". use jrtest index jrsex, jrjemok\n이것은 앞의 jrsex로만 인덱스된다.\n. list sex, substr(title,1,15), substr(author,1,10)",
+            "reason": "The USE command opens the database and indexes. The next prompt starts a separate LIST command. Preserve their break when removing the intervening editorial note."
           }
         ]
       },

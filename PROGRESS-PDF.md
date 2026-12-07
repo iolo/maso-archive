@@ -9005,3 +9005,9 @@ and List 2 on pages 204–205 against their pinned readings and reader
 exports. Recorded 119 Keep boundaries in the three-machine table and
 224 in the dump. All three tables run from 00 to 1F. The dump runs
 from 9770 to 9E70 in eight-byte steps across five restored panels.
+
+December 1987 article 0005, database transcripts on pages 61–62.
+Verified all four command sessions against the pinned article reading and
+reader exports. In Figure 3 an editorial note explains which index is
+active between USE and LIST. Recorded Keep for the command boundary
+across that note. Both commands already export on separate lines.
