@@ -9327,3 +9327,8 @@ example, checked 107 numbered statement boundaries and preserved three
 Uncertain breaks inside quoted display strings. The padding at those
 breaks remains unresolved. Compared every March PDF export with its
 previous text, accounting for the three removed separators.
+
+March 1984 article 0020, binary search and polynomial addition. Joined
+seven prose breaks in the Pascal comments and six in the PL/I comments
+in each witness. Kept the separate M and N definitions and control-flow
+rows. Both the PDF and scan recipes passed the logical-line exporter.

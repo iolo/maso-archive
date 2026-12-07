@@ -3071,8 +3071,37 @@
           {
             "match": "LOW\n  ER:=",
             "replacement": "LOWER:="
+          },
+          {
+            "match": "represent\n   name",
+            "replacement": "represent name"
+          },
+          {
+            "match": "number\n   respectively.",
+            "replacement": "number respectively."
+          },
+          {
+            "match": "are\n   assumed",
+            "replacement": "are assumed"
+          },
+          {
+            "match": "proper\n   values.",
+            "replacement": "proper values."
+          },
+          {
+            "match": "are\n   all",
+            "replacement": "are all"
+          },
+          {
+            "match": "search\n   key.",
+            "replacement": "search key."
+          },
+          {
+            "match": "Program may\n     terminate here",
+            "replacement": "Program may terminate here"
           }
-        ]
+        ],
+        "boundary_review": "Join the flowing introductory comment and the continuation of “Program may terminate here”. Keep the separate search-result annotation and the indented control-flow rows."
       },
       "factorial": {
         "blocks": [
@@ -3148,8 +3177,33 @@
           {
             "match": "STO-\n RE NEW TERM",
             "replacement": "STORE NEW TERM"
+          },
+          {
+            "match": "COMPARE\n EXPONENTS",
+            "replacement": "COMPARE EXPONENTS"
+          },
+          {
+            "match": "ADVANCE TO\n     NEXT TERMS",
+            "replacement": "ADVANCE TO NEXT TERMS"
+          },
+          {
+            "match": "ADVANCE TO\n   NEXT TERM",
+            "replacement": "ADVANCE TO NEXT TERM"
+          },
+          {
+            "match": "COPY REMAINING\n    TERMS OF A",
+            "replacement": "COPY REMAINING TERMS OF A"
+          },
+          {
+            "match": "COPY REMAINING\n    TERMS OF B",
+            "replacement": "COPY REMAINING TERMS OF B"
+          },
+          {
+            "match": "NO. OF TERMS IN THE\n SUM",
+            "replacement": "NO. OF TERMS IN THE SUM"
           }
-        ]
+        ],
+        "boundary_review": "Join the split phrases describing exponent comparison, term advancement, copying, and the sum. Keep the individual declarations, assignments and branches, including the separate M and N definitions in the comment."
       }
     },
     "0021": {
