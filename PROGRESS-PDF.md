@@ -8238,3 +8238,10 @@ PRINT correspond to 자료, 정의 and 표시. The compact FOR and INPUT example
 confirm 변화I= and 입력 followed immediately by a quote. Verified all four
 boundaries in both listings and both breaks in the shorter loop example.
 Reran the collection reader audit after extending command recognition.
+
+September 1984 article 0034, both numbered demonstrations. Checked the
+full increasing statement sequences and recorded the listing dispositions.
+For the compact rows missed by the keyword check, the paired coordinate
+loops, calls to line 600, branch to line 1990, and assignments followed
+by returns establish the boundaries in context. Verified the September
+PDF reader exports against the combined reader.

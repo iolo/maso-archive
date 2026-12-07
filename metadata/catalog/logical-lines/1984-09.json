@@ -6219,6 +6219,9 @@
               "4444 돌아감"
             ]
           }
+        ],
+        "notes": [
+          "Keep all 157 boundaries between the 158 increasing numbered statements. Lines 1094 and 1097 repeat the coordinate call in separate loops. Line 1160 calls line 600, line 1960 refers to line 1990, and lines 2430 and 2460 each assign F before a return. Their compact command spellings are retained."
         ]
       },
       "hangul-demonstration-2": {
@@ -6294,6 +6297,9 @@
               }
             ]
           }
+        ],
+        "notes": [
+          "Keep all 56 boundaries between the 57 increasing numbered statements."
         ]
       },
       "list-2": {
