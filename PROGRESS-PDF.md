@@ -8282,3 +8282,10 @@ article 0045 and the January 1985 Apple printer listing contain numbered
 PR# statements. Comparing the paper-reader inventories before and after
 recognizing these statements found 105 additional Keep boundaries across
 41 BASIC exports. Every previously recognized numbered boundary persisted.
+
+Collection numbered BASIC review, commands with an adjacent numeric
+argument. February 1984 article 0029 places LOCATE5,5 and LOCATE5,6
+on successive numbered lines. The reader audit now recognizes this
+spacing for ten attested commands, including DATA, RESTORE and POKE.
+The audit checked 7,741 paper exports and identified 2,691 additional
+Keep boundaries across 120 exports, retaining all prior numbered spans.
