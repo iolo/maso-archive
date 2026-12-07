@@ -469,7 +469,45 @@
           "dump1p113c2",
           "dump1p113c3"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "0A50- 2A 1C 08 1C 2A 08 00 00 :9C\n\n0A58- 08 08 3E 08 08 00 00 00 :5E",
+            "replacement": "0A50- 2A 1C 08 1C 2A 08 00 00 :9C\n0A58- 08 08 3E 08 08 00 00 00 :5E",
+            "reason": "Consecutive addressed rows each have eight cells and a checksum. Remove intervening layout space."
+          },
+          {
+            "decision": "Join",
+            "match": "0Eb8- 10 53 10 6F 10 8C 10 9F :2d\n\n0EC0- 10 b4 10 bA 10 05 10 C7 :7A",
+            "replacement": "0Eb8- 10 53 10 6F 10 8C 10 9F :2d\n0EC0- 10 b4 10 bA 10 05 10 C7 :7A",
+            "reason": "Consecutive addressed rows each have eight cells and a checksum. Remove intervening layout space."
+          },
+          {
+            "decision": "Join",
+            "match": "1318- 14 40 14 48 14 Fb 13 50 :22\n\n1320- 14 5b 14 71 14 78 14 7F :13",
+            "replacement": "1318- 14 40 14 48 14 Fb 13 50 :22\n1320- 14 5b 14 71 14 78 14 7F :13",
+            "reason": "Consecutive addressed rows each have eight cells and a checksum. Remove intervening layout space."
+          },
+          {
+            "decision": "Join",
+            "match": "1778- 06 90 EF 4C 99 E1 C9 29 :3d\n\n1780- F0 06 20 F8 E6 18 A4 06 :b6",
+            "replacement": "1778- 06 90 EF 4C 99 E1 C9 29 :3d\n1780- F0 06 20 F8 E6 18 A4 06 :b6",
+            "reason": "Consecutive addressed rows each have eight cells and a checksum. Remove intervening layout space."
+          },
+          {
+            "decision": "Join",
+            "match": "1bd8- bd E5 0d 20 Ed Fd CA 10 :93\n\n1bE0- F7 68 68 4C 07 1d A6 d5 :b2",
+            "replacement": "1bd8- bd E5 0d 20 Ed Fd CA 10 :93\n1bE0- F7 68 68 4C 07 1d A6 d5 :b2",
+            "reason": "Consecutive addressed rows each have eight cells and a checksum. Remove intervening layout space."
+          },
+          {
+            "decision": "Join",
+            "match": "2068- 18 20 78 16 20 65 16 A2 :03\n\n2070- 09 bd 75 dF dd 4F 41 d0 :57",
+            "replacement": "2068- 18 20 78 16 20 65 16 A2 :03\n2070- 09 bd 75 dF dd 4F 41 d0 :57",
+            "reason": "Consecutive addressed rows each have eight cells and a checksum. Remove intervening layout space."
+          }
+        ]
       },
       "dump2": {
         "items": [
@@ -483,7 +521,33 @@
           "dump2p115c2",
           "dump2p115c3"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "20E8- 9F A0 A0 FE A0 80 b0 9F :4C\n\n20F0- A0 C9 AA A0 85 A0 Ab b0 :33",
+            "replacement": "20E8- 9F A0 A0 FE A0 80 b0 9F :4C\n20F0- A0 C9 AA A0 85 A0 Ab b0 :33",
+            "reason": "Consecutive addressed rows each have eight cells and a checksum. Remove intervening layout space."
+          },
+          {
+            "decision": "Join",
+            "match": "22C8- A0 9F b4 b2 A0 b4 A0 b2 :4b\n\n22d0- 9F A0 C4 E9 A0 A1 b0 A8 :85",
+            "replacement": "22C8- A0 9F b4 b2 A0 b4 A0 b2 :4b\n22d0- 9F A0 C4 E9 A0 A1 b0 A8 :85",
+            "reason": "Consecutive addressed rows each have eight cells and a checksum. Remove intervening layout space."
+          },
+          {
+            "decision": "Join",
+            "match": "2730- 9F bA b1 b3 A0 8A A0 80 :07\n\n2738- A0 9F bA A0 81 A0 C5 A0 :1F",
+            "replacement": "2730- 9F bA b1 b3 A0 8A A0 80 :07\n2738- A0 9F bA A0 81 A0 C5 A0 :1F",
+            "reason": "Consecutive addressed rows each have eight cells and a checksum. Remove intervening layout space."
+          },
+          {
+            "decision": "Join",
+            "match": "2b90- A0 9F b7 A0 A0 A0 A0 A0 :16\n\n2b98- 9F A0 b3 b4 A0 A0 C1 9F :46",
+            "replacement": "2b90- A0 9F b7 A0 A0 A0 A0 A0 :16\n2b98- 9F A0 b3 b4 A0 A0 C1 9F :46",
+            "reason": "Consecutive addressed rows each have eight cells and a checksum. Remove intervening layout space."
+          }
+        ]
       },
       "special-character-keystrokes": {
         "region": "special",

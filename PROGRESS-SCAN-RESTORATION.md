@@ -7787,3 +7787,11 @@ addressed rows distinct. Listing 12 now has 240 consecutive dump rows
 across four panels and listing 13 has 98 across two. The second listing
 starts again at offset 0100. See the
 [archived panels](archive/scans/1987-03/restoration/whole-issue/articles/0014/reading.json).
+
+July 1987 article 0011 and December 1987 article 0038. Remove ten
+blank breaks between consecutive checksummed rows in the two July
+dumps, and four each in RCOS and RAMDISK. At every break the next
+address advances by eight and both rows have eight cells plus their
+own checksum. Keep the distinct rows and the printed SUM and page
+headings. See the [July panels](archive/scans/1987-07/restoration/whole-issue/articles/0011/reading.json)
+and [December panels](archive/scans/1987-12/restoration/whole-issue/articles/0038/reading.json).

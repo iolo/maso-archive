@@ -5318,3 +5318,9 @@ another row labeled 0110, then continues at 0120. The repeated base
 offset belongs to distinct displays. The omission marks and subsequent
 disassembly command each retain a separate line. See the
 [archived transcript](archive/pdf/1993-03/restoration/whole-issue/articles/0016/article.json).
+
+January 1988 article 0002, listing 2. Remove the blank separators
+between 09b8 and 09C0 and between 1AE8 and 1AF0. Each following
+address advances by eight. Keep the ordinary spacing around the
+checksum summaries and page headings. See the
+[archived listing](archive/pdf/1988-01/restoration/whole-issue/articles/0002/article.json).

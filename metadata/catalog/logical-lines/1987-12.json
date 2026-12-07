@@ -1111,6 +1111,32 @@
         "format": "txt",
         "omit_rows": [
           "리스트 1 : RCOS.BIN"
+        ],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "C220 77 6F 6E 20 2A 0D 0A 2A :DF\n\nC228 20 20 20 20 20 20 20 20 :00",
+            "replacement": "C220 77 6F 6E 20 2A 0D 0A 2A :DF\nC228 20 20 20 20 20 20 20 20 :00",
+            "reason": "Consecutive addressed rows each have eight cells and a checksum. Remove intervening layout space."
+          },
+          {
+            "decision": "Join",
+            "match": "C450 26 00 AF CD 59 05 F1 12 :03\n\nC458 C9 F5 3A 70 06 A7 28 07 :44",
+            "replacement": "C450 26 00 AF CD 59 05 F1 12 :03\nC458 C9 F5 3A 70 06 A7 28 07 :44",
+            "reason": "Consecutive addressed rows each have eight cells and a checksum. Remove intervening layout space."
+          },
+          {
+            "decision": "Join",
+            "match": "C680 FE 02 D0 2A DC F3 CD 5A :F0\n\nC688 40 E5 CD 4B 40 32 CC FB :76",
+            "replacement": "C680 FE 02 D0 2A DC F3 CD 5A :F0\nC688 40 E5 CD 4B 40 32 CC FB :76",
+            "reason": "Consecutive addressed rows each have eight cells and a checksum. Remove intervening layout space."
+          },
+          {
+            "decision": "Join",
+            "match": "C930 05 36 20 23 10 FB E1 AF :19\n\nC938 DD 77 04 DD 77 05 DD 77 :05",
+            "replacement": "C930 05 36 20 23 10 FB E1 AF :19\nC938 DD 77 04 DD 77 05 DD 77 :05",
+            "reason": "Consecutive addressed rows each have eight cells and a checksum. Remove intervening layout space."
+          }
         ]
       },
       "RCOS": {
@@ -1133,6 +1159,32 @@
         "format": "txt",
         "omit_rows": [
           "리스트 7 : RAMDISK.BIN"
+        ],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "9080 F6 92 CD 33 93 C3 C5 90 :33\n\n9088 0D 0A 4D 53 58 20 52 41 :C2",
+            "replacement": "9080 F6 92 CD 33 93 C3 C5 90 :33\n9088 0D 0A 4D 53 58 20 52 41 :C2",
+            "reason": "Consecutive addressed rows each have eight cells and a checksum. Remove intervening layout space."
+          },
+          {
+            "decision": "Join",
+            "match": "9330 24 00 C9 3A B1 94 CB 27 :5E\n\n9338 5F 16 00 21 55 F3 19 5E :55",
+            "replacement": "9330 24 00 C9 3A B1 94 CB 27 :5E\n9338 5F 16 00 21 55 F3 19 5E :55",
+            "reason": "Consecutive addressed rows each have eight cells and a checksum. Remove intervening layout space."
+          },
+          {
+            "decision": "Join",
+            "match": "9430 CA 63 C0 11 00 01 0E 1A :27\n\n9438 CD 7D F3 21 01 00 22 AD :2E",
+            "replacement": "9430 CA 63 C0 11 00 01 0E 1A :27\n9438 CD 7D F3 21 01 00 22 AD :2E",
+            "reason": "Consecutive addressed rows each have eight cells and a checksum. Remove intervening layout space."
+          },
+          {
+            "decision": "Join",
+            "match": "9530 4D F3 01 00 02 CD D9 F1 :DA\n\n9538 D1 E5 2A 4D F3 01 00 02 :23",
+            "replacement": "9530 4D F3 01 00 02 CD D9 F1 :DA\n9538 D1 E5 2A 4D F3 01 00 02 :23",
+            "reason": "Consecutive addressed rows each have eight cells and a checksum. Remove intervening layout space."
+          }
         ]
       },
       "golden-box-page-selection": {

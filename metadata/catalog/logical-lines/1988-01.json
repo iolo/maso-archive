@@ -115,7 +115,21 @@
           "e-list2-205-middle"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "09b8- 0A d0 F6 A4 03 F0 37 A9 :47\n\n09C0- 80 A0 60 88 d0 Fd 2C 30 :31",
+            "replacement": "09b8- 0A d0 F6 A4 03 F0 37 A9 :47\n09C0- 80 A0 60 88 d0 Fd 2C 30 :31",
+            "reason": "Consecutive addressed rows each have eight cells and a checksum. Remove intervening layout space."
+          },
+          {
+            "decision": "Join",
+            "match": "1AE8- 20 EC 0d 20 b7 15 20 55 :7A\n\n1AF0- 0d 20 b7 15 20 55 0d 20 :9b",
+            "replacement": "1AE8- 20 EC 0d 20 b7 15 20 55 :7A\n1AF0- 0d 20 b7 15 20 55 0d 20 :9b",
+            "reason": "Consecutive addressed rows each have eight cells and a checksum. Remove intervening layout space."
+          }
+        ]
       },
       "list3": {
         "blocks": [
