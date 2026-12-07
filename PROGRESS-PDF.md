@@ -7701,3 +7701,12 @@ branches in listing 4 and the digit conversion switch in listing 6.
 The angle call beside the printed transcription fragment "15:" in listing
 3 still needs a boundary check. Verified all 237 reader exports against
 the prior reader with the recorded joins applied.
+
+December 1992 article 0012, listing 3, printed page 209 (PDF page 219).
+The archived p219-list3-opening.png shows 12:, 13: and 14: beside
+successive angle arguments, 15: immediately after the third argument's
+comma, the fourth argument on the following row, and 16: beside the
+closing brace. Recorded Keep for the third-to-fourth argument break
+and classified 15: as a displaced printed row label. Verified all 237
+December reader exports against the preceding build with only that label
+removed. The archived transcription retains the original placement.

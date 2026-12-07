@@ -416,7 +416,15 @@
             "match": "degree[d_index +\n1]",
             "replacement": "degree[d_index + 1]",
             "reason": "The flush-left fragment completes the preceding argument, comparison, index or assignment."
+          },
+          {
+            "decision": "Keep",
+            "match": "s->trans[j].x,\ns->trans[j].y);",
+            "reason": "PDF page 219, printed page 209, listing 3. The four arguments occupy numbered rows 12 through 15. The printer placed the label 15: after the comma on row 14. Row 16 closes the loop."
           }
+        ],
+        "annotation_suffixes": [
+          "15:"
         ]
       },
       "list6": {
