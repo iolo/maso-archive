@@ -1277,25 +1277,53 @@
         "items": [
           "compile-session"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "컴파일\ncc ROOT\nBD Software C Compiler v1.50a (part I)\n  34K elbowroom\nbd Software C Compiler v1.50 (part II)\n  31K to spare\nA>OVLTST1\nBD Software C Compiler v1.50a (part I)\n  35K elbowroom\nBD Software C Compiler v1.50 (part II)\n  31K to spare\nA>CC OVLTST2\nBD Software C Compiler v1.50a (part I)\n  35K elbowroom\nBD Software C Compiler v1.50 (part II)\n  31K to spare",
+            "reason": "Each compilation reports separate part I and part II banners, each followed by its own available-memory report."
+          }
+        ]
       },
       "link-session": {
         "items": [
           "link-session"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "링크\nA>l2 root -W\nMake of the Unicorn Linker ver.2.2.2\nLoading  ROOT.CRL\nScanning DEFF.CRL\nScanning DEFF2.CRL\n\nLink statistics:\n  Number of function: 15\n  Code ends at: 0x1137\n  Externals begin at: 0x1137\n  Externals end at: 0x113D\n  End of current TPA: 0xDA06\n  Jump table bytes saved: 0x4E\n  Link space remaining: 21k\n\nA>L2 OVLTST1l2 OVLTST1-OVL ROOT 4000\nMake of the Unicorn Linker ver.2.2.2\nLoading OVLTST1.CRL\nScanning DEFF.CRL\nScanning DEFF2.CRL\n\nLink statistics:\n  Number of functions: 16\n  Code ends at: 0x4030\n  Externals begin at: 0x4030\n  Externals end at: 0x4030\n  End of current TPA: 0xDA06\n  Jump table bytes saved: 0x6\n  Link space remaining: 25K",
+            "reason": "The invocation precedes library loading and scanning rows. Each link statistic has its own label and value."
+          }
+        ]
       },
       "second-session": {
         "items": [
           "second-session"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A>l2 OVLTST2 -OVL ROOT 4000\nMark of the Unicorn Linker ver.2.2.2\nLoading OVLTST2.CRL\nScanning DEFF.CRL\nScanning DEFF2.CRL\n\nLink statistics:\n  Number of function: 16\n  Code ends at: 0x4038\n  Externals begin at: 0x4038\n  Externals end at: 0x4038\n  End of current TPA: 0xDA06\n  Jump table bytes saved: 0x9\n  Link space remaining: 25K",
+            "reason": "The invocation precedes library loading and scanning rows. Each link statistic has its own label and value."
+          }
+        ]
       },
       "run-session": {
         "items": [
           "run-session"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "실행예\nA>ROOT\nROOT segment start!\noverlay segment 1\noverlay segment run==2\nROOT subroutine running!\nROOT segment end!",
+            "reason": "A heading and ROOT command precede successive messages for the root segment, overlay execution and root subroutine."
+          }
+        ]
       }
     },
     "0015": {
@@ -1446,31 +1474,66 @@
         "items": [
           "missing-op"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0350-  38        ?\n0351-  AD 00 03  LDA $0300\n0354-  E9 40     SBC #$40\n0356-  8D 00 09  STA $0900\n0359-  AD 01 03  LDA $0301\n035C-  E9 00     SBC #$00\n035E-  8D 01 09  STA $0901\n0361-  60        RTS",
+            "reason": "Each instruction row starts with its own address and object bytes. The next address advances by the preceding instruction byte count."
+          }
+        ]
       },
       "subtract-x": {
         "items": [
           "subtract-x"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "X레지스터를 상위값으로 하여 작성한 뺄셈 프로그램\n0350-  38        SEC\n0351-  AD 00 03  LDA $0300\n0354-  AE 01 03  LDX $0301\n0357-  E9 40     SBC #$40\n0359-  8D 00 09  STA $0900\n035C-  B0 01     BCS $035F\n035E-  CA        DEX\n035F-  8E 01 09  STX $0901\n0362-  60        RTS",
+            "reason": "Each instruction row starts with its own address and object bytes. The next address advances by the preceding instruction byte count."
+          }
+        ]
       },
       "subtract-mem": {
         "items": [
           "subtract-mem"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "메모리를 사용한 뺄셈 프로그램\n0350-  38        SEC\n0351-  AD 00 03  LDA $0300\n0354-  E9 40     SBC #$40\n0356-  8D 00 09  STA $0900\n0359-  B0 03     BCS $035E\n035B-  CE 01 03  DEC $0301\n035E-  AC 01 03  LDY $0301\n0361-  8C 01 09  STY $0901",
+            "reason": "Each instruction row starts with its own address and object bytes. The next address advances by the preceding instruction byte count."
+          }
+        ]
       },
       "sbc-only": {
         "items": [
           "sbc-only"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "SBC만을 사용한 비교 프로그램\n0300-  38        SEC\n0301-  AD 50 03  LDA $0350\n0304-  ED 60 03  SBC $0360\n0307-  AD 51 03  LDA $0351\n030A-  ED 61 03  SBC $0361\n030D-  90 03     BCC $0312\n030F-  4C 00 10  JMP $1000\n0312-  4C 00 20  JMP $2000",
+            "reason": "Each instruction row starts with its own address and object bytes. The next address advances by the preceding instruction byte count."
+          }
+        ]
       },
       "cpy-sbc": {
         "items": [
           "cpy-sbc"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "비교명령과 SBC를 사용한 비교 프로그램\n0301-  AC 50 03  LDY $0350\n0304-  CC 60 03  CPY $0360\n0307-  AD 51 03  LDA $0351\n030A-  ED 61 03  SBC $0361\n030D-  90 03     BCC $0312\n030F-  4C 00 10  JMP $1000\n0312-  4C 00 20  JMP $2000",
+            "reason": "Each instruction row starts with its own address and object bytes. The next address advances by the preceding instruction byte count."
+          }
+        ]
       }
     },
     "0018": {
@@ -1835,7 +1898,14 @@
         "items": [
           "work-area"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "POKE & H9500, 0\nPOKE &HF677, &H95\nPOKE &HF676, &H00\nNEW",
+            "reason": "Three distinct POKE commands precede NEW on its own row."
+          }
+        ]
       }
     },
     "0029": {
@@ -2041,7 +2111,14 @@
         "items": [
           "batch"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "INIT\nPIP    C:=*.*\nC:\nTURBO",
+            "reason": "Initialization, file copying, drive selection and launching TURBO are separate batch commands."
+          }
+        ]
       },
       "ini-example": {
         "block": "cautions",

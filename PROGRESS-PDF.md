@@ -6874,3 +6874,10 @@ examples. Keep the loop and comparison rows, separately prompted shell
 commands and their responses. The separate cat examples show that
 abcde and fghij belong to different file lines, also visible in reverse
 order before sorting. All 20 January reader article projections matched.
+
+January 1987 articles 0014, 0015, 0028 and 0034, eleven transcripts
+and listings. Keep the compiler and overlay linker report rows, the
+addressed arithmetic instructions, and separate BASIC and batch
+commands. In the missing-op exercise the one-byte entry at 0350
+establishes the next row at 0351 despite the question-mark mnemonic.
+All 20 January reader article projections matched.
