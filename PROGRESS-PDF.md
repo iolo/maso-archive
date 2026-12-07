@@ -8502,3 +8502,9 @@ one Join between rows 99 and 100 inside the socket error string. Listing
 the repeated printed ordinal 067. The client supplies the same complete
 error string. Both replays matched their downloads exactly and all 322
 July reader entries matched the combined projection.
+
+July 1995 article 0055, seven editor and clipboard examples. Recorded
+42 Keep boundaries, including the distinct switch cases, dialog members,
+bitmap operations and omission markers. In the substring loop the else
+row's line comment ends before the pointer increment. Rebuilt July and
+matched all 322 reader entries to the collection projection.

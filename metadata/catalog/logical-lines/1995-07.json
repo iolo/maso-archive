@@ -3133,21 +3133,42 @@
           "a-editkey-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "void EditKeyPress(UINT key)\n[\n...\n  switch(key)[\n  case EK_TAB:\n    break;\n  case EK_NEXTOWRD:\n    break;\n  ...\n  ]\n]",
+            "reason": "The switch contains distinct case labels, each followed by a break statement. Separate omission markers and closing delimiters preserve the excerpt structure."
+          }
+        ]
       },
       "a-find-class-code": {
         "blocks": [
           "a-find-class-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "class TDatabaseWindow::public TFrameWindow\n[\n  ...\n  TFindReplaceDialog::TData SearchData;\n  TFindDialog* SearchDialog;\n];",
+            "reason": "The omission marker precedes two separate member declarations for the search data and dialog pointer."
+          }
+        ]
       },
       "a-find-open-code": {
         "blocks": [
           "a-find-open-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "void TDatabaseWindoww:CmEditFind()\n[\n  if(!SearchDialog)\n[\n  SearchData.Flags¦=FR_DOWN1\n  SearchDialog = new TFindDialog(htis, SearchData);\n  SearchDialog->Create();\n]",
+            "reason": "The handler tests the dialog pointer before setting flags, constructing the dialog and calling Create. Each operation begins on its own row, including the printed flags expression."
+          }
+        ]
       },
       "a-find-response-code": {
         "blocks": [
@@ -3245,21 +3266,42 @@
           "a-bitmap-get-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "hBitmap = clip.GetClipboardData(CF_BITMAP);\nTmemoryDC mdc(dc);\nTBitmap bit(hBitmap);\nmdc.SelectObject(bit);",
+            "reason": "The bitmap handle retrieval, memory context declaration, bitmap wrapper and selection are four successive operations."
+          }
+        ]
       },
       "a-metafile-code": {
         "blocks": [
           "a-metafile-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TmetafileDC meta;\n...\nhmf = meta.close();\nhgMem = globalAlloc(GHND, (DWORD)sizeof(METAFILEDICT));\nlpMFP = (LPMETAFILEPICT)GlobalLock(hGMem);\n...\nGlobalUnlock(hGMem);",
+            "reason": "The declaration and omission marker precede separate close, allocate and lock calls. A second omission marker appears before the unlock."
+          }
+        ]
       },
       "b-strstr-code": {
         "blocks": [
           "b-strstr-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "ptr = s1;\nwhile(ptr!=NULL)\n[\nptr = strstr(ptr, s2);\nif(ptr==NULL) ; not found\n  else ; // ptr-s1이 매치되는 문자열의 위치이다.\n  ptr += strlen(s2);\n]",
+            "reason": "The search loop sets the pointer, tests the result and advances the pointer in separate statements. The else row ends in a line comment before the pointer increment."
+          }
+        ]
       },
       "b-deleteline-prototype": {
         "blocks": [
@@ -3322,7 +3364,14 @@
           "b-block-structure-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "struct sub_block\n[\n  UINT start[MULTI_BLOCK];\n  UINT endPMULTI_BLOCK];\n]",
+            "reason": "The structure header and delimiters surround two distinct member declarations. The spelling of the second member is retained as printed."
+          }
+        ]
       }
     },
     "0056": {
