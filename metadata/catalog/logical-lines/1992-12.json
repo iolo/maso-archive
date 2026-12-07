@@ -425,7 +425,8 @@
             "replacement": "            if(c==EOF){ farfree((void far *)pp); return(NULL); }",
             "reason": "The flush-left continuation completes the same declaration, call or compact branch as its preceding row."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 327 boundaries in the 328-row export. The archived index supplies 331 consecutive labels. The existing joins combine indexed rows 7–8, 142–143 and 206–207. The page 213 loop body starts flush left without an ordinal beneath label 131, followed by the separately numbered break statement at 132."
       },
       "a-p208-yes-example": {
         "blocks": [

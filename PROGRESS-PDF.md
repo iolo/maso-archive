@@ -8887,3 +8887,10 @@ embedded in the indexed excerpt for 14. Splitting at that label
 reproduces the fourth coordinate argument. Listing 5 preserves labels
 34–37 within one assignment. Verified all 154 surviving boundaries as
 Keep and reproduced all 237 December reader entries.
+
+December 1992 article 0011, measurement plan Listing 4. Matched each
+of the 328 logical rows to the 331 indexed labels after accounting for
+three joins across label pairs and layout whitespace. Keep all 327
+surviving breaks. On PDF page 213 the loop body is an unnumbered wrap
+under 131 and the following break statement is numbered 132. All 237
+December reader entries matched after regeneration.
