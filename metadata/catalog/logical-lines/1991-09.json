@@ -235,14 +235,28 @@
           "a-p251-if-syntax"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "① 단일 조건 IF문\n    IF 조건식 THEN 수식\n        또는\n    IF 조건식 GOTO 문번호\n\n② 이중 조건 IF문\n    IF 조건식 THEN 수식\n            GOTO 문번호\n    ELSE 수식\n\n③ 복합 IF문\n    IF 조건식 THEN IF 조건식 THEN 수식\n                        ELSE 수식\n            ELSE IF 조건식 THEN 수식\n                        ELSE 수식",
+            "reason": "The indentation places ELSE under its associated condition. The alternative forms show different branch nesting."
+          }
+        ]
       },
       "a-p251-if-schema": {
         "blocks": [
           "a-p251-if-schema"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "struct if_code {\n    char    tag;        /* IF문임을 표시 */\n    unsigned false_ofs; /* 조건식이 거짓인 경우 */\n                        /* 분기해야 할 오프셋 */\n};",
+            "reason": "Each field has its own declaration row. The offset description continues in a separately delimited C comment."
+          }
+        ]
       },
       "a-p251-if-example": {
         "blocks": [
@@ -256,14 +270,28 @@
           "a-p251-if-intermediate"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "    SYS_TEMP=A>B\n    SYS_TEMP의 값이 0이면    GOTO ELSE\n                            MAX=A\n                            GOTO END_OF_IF\n    ELSE :                  MAX=B\nEND_OF_IF :",
+            "reason": "The example gives separate rows to evaluation and control transfer. Each labeled destination or loop operation starts its own row."
+          }
+        ]
       },
       "a-p252-nested-if": {
         "blocks": [
           "a-p252-nested-if"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "IF (조건식 1) THEN IF (조건식 2) THEN 수식\n                                    ELSE 수식\n             ELSE IF (조건식 3) THEN 수식\n                                    ELSE 수식",
+            "reason": "The indentation places ELSE under its associated condition. The alternative forms show different branch nesting."
+          }
+        ]
       },
       "a-p252-dangling-if": {
         "blocks": [
@@ -277,21 +305,42 @@
           "a-p252-case-one"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "첫번째 경우 :\n        IF ( ) {\n            수식\n            IF ( ) 수식\n        }\n        ELSE 수식",
+            "reason": "The indentation places ELSE under its associated condition. The alternative forms show different branch nesting."
+          }
+        ]
       },
       "a-p252-case-two": {
         "blocks": [
           "a-p252-case-two"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "두번째 경우 :\n        IF ( ) {\n            수식\n            IF ( ) 수식\n            ELSE 수식\n        }",
+            "reason": "The indentation places ELSE under its associated condition. The alternative forms show different branch nesting."
+          }
+        ]
       },
       "a-p253-figure2-text": {
         "blocks": [
           "a-p253-figure2-text"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "            조건식 1\n            FALSE 시 GOTO ELSE1\n            조건식 2\n            FALSE 시 GOTO ELSE2\n            ⋮\n            GOTO END_OF_IF\nELSE2 :     ⋮\n            GOTO END_OF_IF\nELSE1 :     조건식 3\n            FALSE 시 GOTO ELSE3\n            ⋮\n            GOTO END_OF_IF\nELSE3 :     ⋮\nEND_OF_IF : ⋮",
+            "reason": "The example gives separate rows to evaluation and control transfer. Each labeled destination or loop operation starts its own row."
+          }
+        ]
       },
       "a-p253-for-syntax": {
         "blocks": [
@@ -305,7 +354,14 @@
           "a-p253-for-schema"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "struct for_code {\n    char    tag;        /* for문임을 표시 */\n    int     l_site;     /* 제어변수의 위치 */\n    int     r_kind;     /* 끝값의 종류 */\n    int     r_site;     /* 끝값의 위치 */\n    int     step;       /* 증분 */\n    unsigned false_ofs; /* 거짓인 경우 분기해야 */\n                        /* 할 주소 */\n}",
+            "reason": "Each field has its own declaration row. The offset description continues in a separately delimited C comment."
+          }
+        ]
       },
       "a-p253-for-example": {
         "blocks": [
@@ -319,7 +375,14 @@
           "a-p253-for-intermediate"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "I=1\nFOR 중간코드",
+            "reason": "The example gives separate rows to evaluation and control transfer. Each labeled destination or loop operation starts its own row."
+          }
+        ]
       },
       "a-p254-input-for": {
         "blocks": [
@@ -333,14 +396,28 @@
           "a-p254-for-intermediate"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "I=J+1          /* 시작값용 대입문 */\nSYS_TEMP=KK*2  /* 끝값용 대입문 */\nFOR 중간코드",
+            "reason": "The example gives separate rows to evaluation and control transfer. Each labeled destination or loop operation starts its own row."
+          }
+        ]
       },
       "a-p254-figure3-text": {
         "blocks": [
           "a-p254-figure3-text"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "        FOR I = 1 to N + 1\n        ⋮\n        NEXT\n\n        (a) 입력 프로그램\n\n        I = 1\n        SYS_TEMP = N + 1\nLoop :  FOR 중간코드\n        ⋮\n        SYS_TEMP = N + 1\n        GOTO Loop\n\n        (b) 중간코드",
+            "reason": "The example gives separate rows to evaluation and control transfer. Each labeled destination or loop operation starts its own row."
+          }
+        ]
       },
       "a-p255-listing1-code": {
         "blocks": [
@@ -361,7 +438,14 @@
           "a-p255-listing2-text"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "file_name : t4\n\n===== semi code start =============\n\n오프셋        중간코드의 의미\n------        ------------------\n0     ASSIGN   : K = 1\n7     FOR      : K =    TO 2 (else) 59\n18    INPUT    : A\n21    ASSIGN_E : SYS_TEMP = A 5 <\n44    IF       : ( false goto ) 53\n47    GOSUB    : 61\n50    GOTO     : 56\n53    GOSUB    : 125\n56    NEXT     : GOTO 7\n59    END\n\n61    PRINT    : IN GOSUB 10 COL\n68    ASSIGN   : I = 1\n75    FOR      : I =    TO 5 (else) 124\n86    ASSIGN   : J = 1\n93    FOR      : J =    TO I (else) 114\n104   PRINT    : * SEMI_COL\n111   NEXT     : GOTO 93\n114   PRINT    : NULL COL\n121   NEXT     : GOTO 75\n124   RETURN   :\n125   PRINT    : IN GOSUB 20 COL\n132   ASSIGN   : I = 1\n139   FOR      : I =    TO 5 (else) 234\n150   ASSIGN   : J = 1\n157   ASSIGN_E : SYS_TEMP = 6 I -\n180   FOR      : J =    TO SYS_TEMP (else) 224\n191   PRINT    : * SEMI_COL\n198   ASSIGN_E : SYS_TEMP = 6 I -\n221   NEXT     : GOTO 180\n224   PRINT    : NULL COL\n231   NEXT     : GOTO 139\n234   RETURN   :\n235   END\n\n===== semi code end =============\n\n\n======= pass 2 : run =====\n\n? 1                         <= Input value\nIN GOSUB 10\n*\n* *\n* * *\n* * * *\n* * * * *\n? 6                         <= Input value\nIN GOSUB 20\n* * * * *\n* * * *\n* * *\n* *\n*",
+            "reason": "Distinct offsets identify intermediate instructions. The two GOSUB branches print opposite five-row star patterns, matching the two nested loops in listing 1."
+          }
+        ]
       },
       "code3": {
         "blocks": [
@@ -383,7 +467,14 @@
         ],
         "block_kind": "prose",
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "〈else를 만났을 때〉\n오프셋    중 간 코 드\n1    조건식\n2    IF중간코드(SYS_TEMP의 값이 0인 경우 GOTO 미정)\n3    MAX=A\n\n2            NULL\nif_stack     else_stack",
+            "reason": "The numbered offsets each occupy one row. The two stack values align with the labels on the following row."
+          }
+        ]
       },
       "if-intermediate-stage-2": {
         "blocks": [
@@ -391,7 +482,14 @@
         ],
         "block_kind": "prose",
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "〈else를 처리한 후〉\n오프셋    중 간 코 드\n1    조건식\n2    IF중간코드(SYS_TEMP의 값이 0인 경우 GOTO 5)\n3    MAX=A\n4    GOTO 미정\n\nNULL         4\nif_stack     else_stack",
+            "reason": "The numbered offsets each occupy one row. The two stack values align with the labels on the following row."
+          }
+        ]
       },
       "if-intermediate-stage-3": {
         "blocks": [
@@ -399,7 +497,14 @@
         ],
         "block_kind": "prose",
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "〈마지막까지 처리한 후〉\n오프셋    중 간 코 드\n1    조건식\n2    IF중간코드(SYS_TEMP의 값이 0인 경우 GOTO 5)\n3    MAX=A\n4    GOTO 6\n5    MAX=B\n6\n\nNULL         4\nif_stack     else_stack",
+            "reason": "The numbered offsets each occupy one row. The two stack values align with the labels on the following row."
+          }
+        ]
       }
     },
     "0012": {

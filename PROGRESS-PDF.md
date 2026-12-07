@@ -7590,3 +7590,10 @@ September 1991 articles 0012 and 0019, project definitions on page
 the two named build targets, the break between the two prompted
 commands and the break before the shell prompt following the EXIT
 instruction. All 129 regenerated exports matched the September baseline.
+
+September 1991 article 0011, fifteen control-flow examples on pages
+251–255. Keep 157 boundaries. The IF diagrams align each ELSE with
+its condition. Listing 2 gives each intermediate instruction a distinct
+offset. The two five-row star patterns in the execution transcript
+correspond to the nested loops in listing 1. All 129 September exports
+matched the prior reader byte for byte.
