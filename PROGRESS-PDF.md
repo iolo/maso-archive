@@ -7738,3 +7738,9 @@ in fourteen exports. The hexadecimal digits align with four-bit groups
 below them. The assembly delay-loop explanation continues across
 distinct instructions and a label. All 237 December exports matched
 the preceding reader byte for byte. The main C program remains to review.
+
+December 1992 article 0029, main frame-grabber program MY_DIZ.C. Joined
+the col_min initializer to the local declaration in col_6. Recorded Keep
+for the paired coordinate definitions and rectangle diagram in part_pic.
+All 237 December reader exports matched the preceding reader with only
+the declaration join applied.

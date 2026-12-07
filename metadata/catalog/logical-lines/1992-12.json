@@ -3065,7 +3065,20 @@
           "d-p395-c789-823"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "col_max = 10,\ncol_min=53, col_x:",
+            "replacement": "col_max = 10, col_min=53, col_x:",
+            "reason": "In col_6 the flush-left col_min initializer continues the same comma-separated local declaration as col_max."
+          },
+          {
+            "decision": "Keep",
+            "match": "/*  sx : start x    sy : start y\n    ex : end x      ey : end y                   */\n/*  (*sx,*sy)\n         0+\n         \n         \n         +0\n                                 (*ex,*ey)      */",
+            "reason": "The comment pairs start and end coordinate definitions on separate rows and locates both corners of the rectangle in the diagram."
+          }
+        ]
       },
       "assembler": {
         "blocks": [
