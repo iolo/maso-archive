@@ -8456,3 +8456,10 @@ the 32-row Windows message handler and recorded its 31 Keep boundaries,
 including the hanging indent within the nested default handler. Checked
 all 39 internal boundaries across the three article 0065 examples and
 rebuilt all 322 July reader entries with exact collection agreement.
+
+July 1995 article 0035, grid-control examples. Recorded 51 Keep
+boundaries across 12 Visual Basic excerpts. Seven event procedures
+have three rows each: a declaration, one delegated call and End Sub.
+The other excerpts preserve distinct declarations, property assignments,
+branch endings and blank separators. Rebuilt all 322 July reader entries
+and verified that they match the collection projection.

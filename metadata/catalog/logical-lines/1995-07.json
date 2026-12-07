@@ -750,7 +750,14 @@
           "lostfocus-code"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Sub g_text_lostfocus()\n  Dim tmp As String\n\n  tmp = g_text.Text\n  Call set_grid_val(tmp, g_grid, gridrow, gridcol)\n  g_text.Visible = False\n  g_grid.HighLight = False\nEnd Sub",
+            "reason": "The local declaration precedes a blank separator. The value assignment, grid update and visibility assignments are separate statements."
+          }
+        ]
       },
       "get-code": {
         "blocks": [
@@ -776,7 +783,14 @@
           "globals-code"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Global g_grid As Grid\nGlobal g_text As TextBox",
+            "reason": "The grid and text box have separate typed Global declarations."
+          }
+        ]
       },
       "click-code": {
         "blocks": [
@@ -797,7 +811,14 @@
           "grid-gotfocus-code"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Sub g_grid_gotfocus()\n  If g_visited = 0 Then\n    g_grid.Row = g_grid.FixedRows\n    g_grid.Col = g_grid.FixedCols\n    g_grid.SelStartRow = g_grid.FixedRows\n    g_grid.SelStartCol = g_grid.FixedCols\n    g_grid.SelEndRow = g_grid.FixedRows\n    g_grid.SelEndCol = g_grid.FixedCols\n    g_visited = 1\n  End If\n  Call g_grid_click\nEnd Sub",
+            "reason": "The initialization branch sets row and column properties separately. The click call follows End If and precedes End Sub."
+          }
+        ]
       },
       "keypress-code": {
         "blocks": [
@@ -818,7 +839,14 @@
           "text-focus-code"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Sub g_text_gotfocus()\n  g_grid.HighLight = False\n\n    Call push_grid_pos(g_grid)\n    Call set_cell_size(g_grid, g_text)\n    Call set_cell_pos(g_grid, g_text)\n\n    g_text.FontName = g_grid.FontName\n    g_text.FontSize = g_grid.FontSize\n\n    gridtoprow = g_grid.TopRow\n    gridleftcol = g_grid.LeftCol\n    g_text.Text = get_grid_val(g_grid, gridrow, gridcol)\n    g_text.Visible = True\nEnd Sub",
+            "reason": "Blank rows separate sizing and positioning calls, font assignments and the final cell update. Each row contains a complete statement."
+          }
+        ]
       },
       "keydown-code": {
         "blocks": [
@@ -839,7 +867,14 @@
           "init-code"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Sub init_grid_control(grd As Grid, txt As TextBox)\n  g_visited = 0\n  Set g_grid = grd\n  Set g_text = txt\nEnd Sub",
+            "reason": "The subroutine resets the visited flag and assigns two distinct object references before End Sub."
+          }
+        ]
       },
       "set-code": {
         "blocks": [
@@ -893,49 +928,98 @@
           "formload-code"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Sub Form_Load()\n  Call init_grid_control(grid1, text1)\nEnd Sub",
+            "reason": "The event declaration, its single delegated call and End Sub each form a complete source row."
+          }
+        ]
       },
       "test-click-code": {
         "blocks": [
           "test-click-code"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Sub Grid1_Click()\n  Call g_grid_click\nEnd Sub",
+            "reason": "The event declaration, its single delegated call and End Sub each form a complete source row."
+          }
+        ]
       },
       "test-keypress-code": {
         "blocks": [
           "test-keypress-code"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Sub Grid1_KeyPress(KeyAscii As Integer)\n  Call g_grid_keypress(KeyAscii)\nEnd Sub",
+            "reason": "The event declaration, its single delegated call and End Sub each form a complete source row."
+          }
+        ]
       },
       "test-focus-code": {
         "blocks": [
           "test-focus-code"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Sub Text1_gotfocus()\n  Call g_text_gotfocus\nEnd Sub",
+            "reason": "The event declaration, its single delegated call and End Sub each form a complete source row."
+          }
+        ]
       },
       "test-keydown-code": {
         "blocks": [
           "test-keydown-code"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Sub Text1_KeyDown(KeyCode As Integer, Shift As Integer)\n  Call g_text_keydown(KeyCode, Shift)\nEnd Sub",
+            "reason": "The event declaration, its single delegated call and End Sub each form a complete source row."
+          }
+        ]
       },
       "test-textkeypress-code": {
         "blocks": [
           "test-textkeypress-code"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Sub Text1_KeyPress(KeyAscii As Integer)\n  Call g_text_keypress(KeyAscii)\nEnd Sub",
+            "reason": "The event declaration, its single delegated call and End Sub each form a complete source row."
+          }
+        ]
       },
       "test-lostfocus-code": {
         "blocks": [
           "test-lostfocus-code"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Sub Text1_LostFocus()\n  Call g_text_lostfocus\nEnd Sub",
+            "reason": "The event declaration, its single delegated call and End Sub each form a complete source row."
+          }
+        ]
       }
     },
     "0037": {
