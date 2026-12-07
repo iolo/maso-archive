@@ -7401,3 +7401,9 @@ rows. Each has its own DB directive, vertical borders and explicit
 carriage return and line feed. QUICKKEY uses the same structure for
 its menu choices. The regenerated December reader matched the prior
 export byte for byte.
+
+December 1987 article 0003, SA-IB.PRG, remaining boundaries. Page 51
+prints the initial asterisks and filename on the same baseline in the
+right column. Joined them into one comment. The regenerated reader
+differed from the preceding export only at that header. The previously
+reviewed WITH join and the explicit REPLACE continuations are preserved.
