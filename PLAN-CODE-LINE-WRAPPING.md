@@ -373,3 +373,12 @@ evidence, all retained breaks are accounted for in 660 article
 witnesses covering 4,462 exports and 160,028 internal breaks. The
 remaining 364 witnesses still require reconciliation. The reader
 comparison passed for all 7,756 paper exports.
+
+Counted whole-listing Keep reviews account for 16,698 retained breaks
+in 188 exports. The reader checks the explicit count against the
+export's internal breaks and carries the catalog's reason into the
+inventory. For example, the March 1984 scan command-format example
+retains the separate DB name and DW handler directives. None of the
+188 reviews conflicts with a located Uncertain decision. Coverage now
+extends to all retained breaks in 691 of 1,024 article witnesses, with
+333 still requiring reconciliation. All 7,756 reader comparisons passed.

@@ -470,7 +470,7 @@ def reader_inventory(data, projection):
         listing_recipes = {
             f"{spec.get('basename', group)}.{spec.get('format', 'bas')}": spec
             for group, spec in recipes.items()
-            if isinstance(spec, dict) and ('scan_assembly_columns' in spec or 'copy_con' in spec or any(isinstance(spec.get(field), list)
+            if isinstance(spec, dict) and ('boundary_review' in spec or 'scan_assembly_columns' in spec or 'copy_con' in spec or any(isinstance(spec.get(field), list)
                                              for field in ('boundaries', 'joins', 'logical_joins', 'figure_panels', 'panels', 'items')))
         }
         if output == '1984-04' and jpeg:
@@ -962,6 +962,10 @@ def reader_inventory(data, projection):
                         s['first_row'] <= edge['after_export_row'] < s['last_row'] for s in spans)]
                     if matches:
                         record[f'keep_{rule}_block_transitions'] = matches
+            review = recipe.get('boundary_review', '')
+            counted = re.match(r'^Keep all ([0-9]+) (?:internal )?breaks\.', review)
+            if counted and int(counted[1]) == len(listing['text'].splitlines()) - 1:
+                record['counted_keep_review'] = dict(breaks=int(counted[1]), reason=review)
             if basic := basic_indexes.get(record['path']):
                 record['basic_index_evidence'] = dict(
                     archive=basic['archive'], index=basic['index'], groups=basic['indexed_groups'],
@@ -1492,6 +1496,8 @@ def retained_catalog_coverage(record, text):
         decisions[fragment['decision']].update(fragment['before_rows'])
     keep, uncertain = decisions.values()
     edges = set(range(2, len(text.splitlines()) + 1))
+    if record.get('counted_keep_review'):
+        keep.update(edges)
     catalog_complete = keep | uncertain == edges and not keep & uncertain
     coverage = dict(breaks=len(edges), keep=len(keep & edges), uncertain=len(uncertain & edges),
                     complete=catalog_complete)
