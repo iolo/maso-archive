@@ -6941,3 +6941,9 @@ February 1987 article 0039, 램디스크 II session example. Keep all 36
 boundaries between prompted inputs, program output, catalog headings
 and entries, the empty catalog separator and the INIT error. All 21
 February reader projections matched after regeneration.
+
+February 1987 article 0030, four MSX interpreter assembly listings.
+Keep all 381 internal boundaries. At 7CC0 and 7CC3 the comment
+splits “garbage” across two independently addressed instructions.
+The transfer routine has numbered source rows, including standalone
+branch labels. All 21 February reader projections matched.
