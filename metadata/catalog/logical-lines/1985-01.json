@@ -68,6 +68,318 @@
         ],
         "format": "bas"
       }
+    },
+    "0006": {
+      "hidden-word": {
+        "items": [
+          "w-bas10-1",
+          "w-bas150-1",
+          "w-bas310-1",
+          "w-bas380-1",
+          "w-bas580-1",
+          "w-bas680-1",
+          "w-bas770-1",
+          "w-bas980-1"
+        ],
+        "format": "bas"
+      },
+      "easy-directions": {
+        "items": [
+          "w-easy-1"
+        ],
+        "format": "bas"
+      },
+      "apple-random": {
+        "items": [
+          "w-apple-rnd-1"
+        ],
+        "format": "bas"
+      },
+      "apple-fill": {
+        "items": [
+          "w-apple-fill-1"
+        ],
+        "format": "bas"
+      },
+      "apple-printer": {
+        "items": [
+          "w-apple-printer-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0017": {
+      "apple-runner": {
+        "items": [
+          "runner-a",
+          "runner-b",
+          "runner-b-join",
+          "runner-c",
+          "runner-d",
+          "runner-e",
+          "runner-e-join",
+          "runner-f"
+        ],
+        "format": "bas"
+      }
+    },
+    "0023": {
+      "sound-graph": {
+        "items": [
+          "left-list-1",
+          "right-list-1",
+          "listing-end-1",
+          "machine-data-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0009": {
+      "function-graph": {
+        "items": [
+          "f-basicl-1",
+          "f-basicr-1"
+        ],
+        "format": "bas"
+      },
+      "graph-sub-printout": {
+        "items": [
+          "f-asm-symbols-1",
+          "f-asm-init-1",
+          "f-asm-input-1",
+          "f-asm-out-1",
+          "f-asm-out-end-1",
+          "f-asm-next-1",
+          "f-asm-stack-1",
+          "f-asm-dos-1"
+        ],
+        "format": "txt"
+      }
+    },
+    "0020": {
+      "gp80m-printout": {
+        "items": [
+          "design-listing-text"
+        ],
+        "format": "txt"
+      },
+      "hard-copy": {
+        "items": [
+          "design-hdcp-text"
+        ],
+        "format": "asm"
+      }
+    },
+    "0024": {
+      "down-printout": {
+        "items": [
+          "down-start-1",
+          "down-middle-1",
+          "down-end-1"
+        ],
+        "format": "txt"
+      },
+      "up-printout": {
+        "items": [
+          "up-start-1",
+          "up-middle-1",
+          "up-next-1",
+          "up-end-1"
+        ],
+        "format": "txt"
+      },
+      "save-command": {
+        "items": [
+          "save-command-1"
+        ],
+        "format": "txt"
+      },
+      "test-program": {
+        "items": [
+          "test-program-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0027": {
+      "apple-demo": {
+        "items": [
+          "apple-demo-1"
+        ],
+        "format": "bas"
+      },
+      "apple-assembly-printout": {
+        "items": [
+          "apple-list-one-1"
+        ],
+        "format": "txt"
+      },
+      "apple-bytes": {
+        "items": [
+          "apple-list-two-1"
+        ],
+        "format": "txt"
+      },
+      "apple-entry": {
+        "items": [
+          "apple-entry-demo-1"
+        ],
+        "format": "txt"
+      },
+      "spc-demo": {
+        "items": [
+          "spc-demo-1"
+        ],
+        "format": "bas"
+      },
+      "spc-assembly-printout": {
+        "items": [
+          "spc-list-three-1"
+        ],
+        "format": "txt"
+      },
+      "spc-bytes": {
+        "items": [
+          "spc-list-four-1"
+        ],
+        "format": "txt"
+      },
+      "spc-entry": {
+        "items": [
+          "spc-entry-demo-1"
+        ],
+        "format": "txt"
+      },
+      "msx-demo": {
+        "items": [
+          "msx-demo-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0028": {
+      "spc-example": {
+        "items": [
+          "spc-example-1"
+        ],
+        "format": "bas"
+      },
+      "remark-printout": {
+        "items": [
+          "remark-list-1"
+        ],
+        "format": "txt"
+      }
+    },
+    "0014": {
+      "boxing": {
+        "items": [
+          "a103-1",
+          "b103-1",
+          "a104-1",
+          "b104-1",
+          "line-2480",
+          "a105-1",
+          "b105-1",
+          "a106-1",
+          "b106-1",
+          "a107-1",
+          "b107-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0015": {
+      "matching-hex": {
+        "items": [
+          "hex-109-a-1",
+          "hex-109-b-1",
+          "hex-109-c-1",
+          "hex-110-a-1",
+          "hex-110-b-1",
+          "hex-110-c-1",
+          "hex-111-a-1",
+          "hex-111-b-1",
+          "hex-111-c-1",
+          "hex-112-a-1",
+          "hex-112-b-1",
+          "hex-112-c-1",
+          "hex-113-a-1",
+          "hex-113-b-1",
+          "hex-113-c-1",
+          "hex-114-a-1",
+          "hex-114-b-1",
+          "hex-114-c-1",
+          "hex-115-a-1",
+          "hex-115-b-1",
+          "hex-115-c-1",
+          "hex-116-a-1",
+          "hex-116-b-1",
+          "hex-116-c-1"
+        ],
+        "format": "txt"
+      }
+    },
+    "0016": {
+      "star-trek": {
+        "items": [
+          "star-code-119-text",
+          "star-code-120a-text",
+          "star-code-120b-text",
+          "star-basic-2050",
+          "star-code-121a-text",
+          "star-code-121b-text"
+        ],
+        "format": "bas"
+      },
+      "star-bytes": {
+        "items": [
+          "star-hex-121a-text",
+          "star-hex-121b-text",
+          "star-hex-121c-text",
+          "star-hex-122a-text",
+          "star-hex-122b-text",
+          "star-hex-122c-text",
+          "star-hex-123a-text",
+          "star-hex-123b-text",
+          "star-hex-123c-text",
+          "star-hex-124a-text",
+          "star-hex-124b-text",
+          "star-hex-124c-text",
+          "star-hex-125a-text",
+          "star-hex-125b-text",
+          "star-hex-125c-text",
+          "star-hex-126a-text",
+          "star-hex-126b-text",
+          "star-hex-126c-text",
+          "star-hex-127a-text",
+          "star-hex-127b-text",
+          "star-hex-127c-text",
+          "star-hex-128a-text",
+          "star-hex-128b-text",
+          "star-hex-128c-text"
+        ],
+        "format": "txt"
+      },
+      "star-disassembly": {
+        "items": [
+          "star-asm-128a-text",
+          "star-asm-128b-text",
+          "star-asm-129a-text",
+          "star-asm-129b-text",
+          "star-asm-130a-text",
+          "star-asm-130b-text",
+          "star-asm-131a-text",
+          "star-asm-131b-text"
+        ],
+        "format": "txt"
+      },
+      "music-test": {
+        "items": [
+          "star-music-text"
+        ],
+        "format": "bas"
+      }
     }
   }
 }

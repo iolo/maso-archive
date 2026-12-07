@@ -236,3 +236,15 @@ download. The exporter verifies the map and reading file against their catalog
 pins and checks the order of the code items and coverage of the code regions
 for each selected article. All nine downloads matched their reader projections
 and each had a matching block in the assembled reader. Execution is unverified.
+
+### January 1985 logical lines · games, machine listings and examples
+
+Eleven more articles bring the pass to 41 downloads in 17 articles. Hidden
+Word's main listing contains every line from 10 to 1060 in steps of ten. Four
+interspersed replacement examples have separate downloads so copying the main
+program preserves its original statements. The two addressed dumps from
+짝 맞추기 and 스타 트랙 퍼즐 contain 1,128 and 1,152 rows respectively.
+Each address advances by eight, including at column and page boundaries.
+The Star Trek BASIC program, disassembly and music test each have their own
+download. All 41 exports matched their reader projections, and every source
+item resolved to one assembled reader block. Runtime behavior remains unverified.

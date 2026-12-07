@@ -308,14 +308,16 @@ def export_reading_items(plan, output, reader):
                             for k in ('map', 'reading')]
         code = {i['id']: i for i in reading['items'] if i['kind'] == 'code'}
         used = [item for spec in groups.values() for item in spec['items']]
-        if used != list(code):
-            raise ValueError(f'{key}: incomplete or reordered reader code')
+        if sorted(used) != sorted(code):
+            raise ValueError(f'{key}: incomplete or duplicate reader code')
         regions = {r['id'] for r in mapping['regions'] if r['kind'] == 'code'}
         if regions != {r for item in code.values() for r in item['region_ids']}:
             raise ValueError(f'{key}: incomplete mapped code coverage')
         entries = []
         for group, spec in groups.items():
             ids = spec['items']
+            if not ids or ids != [i for i in code if i in ids]:
+                raise ValueError(f'{key}/{group}: missing or reordered reader items')
             text = logical_text([code[i] for i in ids], spec)
             path = output / key / f"{group}.{spec['format']}"
             path.parent.mkdir(parents=True, exist_ok=True)
