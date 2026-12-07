@@ -10386,3 +10386,12 @@ replacements to unique whole-row passages in 90 paper exports across
 physical rows. Verified that each replacement has fewer newlines than
 its source and exactly matches the identified export rows. Compared
 all preceding inventory records and fields with the previous audit.
+
+Collection audit of joins within logical lines. The March 1984 scan
+of article 0007 preserves a join within the BASIC string containing
+HOLE #2. Located 129 cataloged replacements of this kind in 41 paper
+exports by their unique text. The inventory records zero-based Unicode
+character offsets with an exclusive end, measured in the exported text.
+Verified every indexed slice against its replacement and the original
+catalog entry and compared all preceding inventory fields. Repeated
+replacement text still requires surrounding evidence to locate a join.

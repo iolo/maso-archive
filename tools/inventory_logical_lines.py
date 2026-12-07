@@ -351,6 +351,7 @@ def reader_inventory(data, projection):
                 # Record the passage and its recipe entry without inferring each edge.
                 padded = '\n' + '\n'.join(lines) + '\n'
                 passages = []
+                fragments = []
                 for index, boundary in enumerate(recipe['boundaries']):
                     if not isinstance(boundary, dict) or boundary.get('decision') not in ('Keep', 'Uncertain', 'Join'):
                         continue
@@ -368,6 +369,14 @@ def reader_inventory(data, projection):
                         first = padded.count('\n', 0, start) + 1
                         passages.append(dict(first_row=first, last_row=first + match.count('\n'),
                                              boundary_index=index, decision=boundary['decision']))
+                    elif boundary['decision'] == 'Join' and start < 0:
+                        text = listing['text']
+                        offset = text.find(match)
+                        if offset >= 0 and text.find(match, offset + 1) < 0:
+                            fragments.append(dict(boundary_index=index, start_char=offset,
+                                                  end_char_exclusive=offset + len(match)))
+                if fragments:
+                    record['catalog_join_fragments'] = fragments
                 if passages:
                     record['catalog_passages'] = passages
                 if reviewed:
