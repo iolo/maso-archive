@@ -8339,3 +8339,12 @@ records the one-based starting export row for each match, tracing 199
 Keep boundaries to both sets of rows. For example, figure 17 panel B
 rows 1–12 correspond to rows 4–15 of fig17.txt. The collection reader
 audit passed across 7,742 paper exports.
+
+Collection addressed-listing pass, boundaries between restored blocks.
+The reader audit traced 588 Keep boundaries across block transitions in
+72 exports from 18 volumes. It requires the ordered source rows to match
+the complete export and the preceding byte count to reach the next
+address. Each transition records both source block IDs and its export
+row. In September 1985 article 0001, figures 9, 17 and 19 cross from
+panel A to B after rows 21, 3 and 13 respectively. The address pairs
+are 8140–8150, 9020–9030 and 90A0–90B0.

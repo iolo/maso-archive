@@ -275,6 +275,23 @@ def reader_inventory(data, projection):
             spans = addressed_boundaries(listing['text'])
             if spans:
                 record['keep_addressed_rows'] = spans
+                ids = listing['blocks']
+                if len(ids) > 1 and all(i in blocks for i in ids):
+                    panels = []
+                    for i in ids:
+                        paragraphs = blocks[i]['paragraphs']
+                        text = ''.join(''.join(r.get('text', '') for r in p['runs'])
+                                       + ('\n' if p.get('terminated') else '') for p in paragraphs)
+                        panels.append(text.splitlines())
+                    if all(panels) and [row for panel in panels for row in panel] == listing['text'].splitlines():
+                        transitions = []
+                        end = 0
+                        for i, panel in enumerate(panels[:-1]):
+                            end += len(panel)
+                            if any(s['first_row'] <= end < s['last_row'] for s in spans):
+                                transitions.append(dict(after_export_row=end, left_block=ids[i], right_block=ids[i + 1]))
+                        if transitions:
+                            record['keep_addressed_block_transitions'] = transitions
             if target.suffix in ('.f', '.for'):
                 continued = fixed_form_continuations(listing['text'])
                 if continued:
