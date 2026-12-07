@@ -8144,3 +8144,9 @@ and 4 on pages 126–129. Keep the 42, 77 and 197 remaining breaks.
 The restored rows distinguish first-column comments and addressed
 instructions from the previously joined indented comment continuations.
 Rebuilt the volume and matched its article entries to the collection reader.
+
+March 1984, article 0020. Checked the Pascal binary search and PL/I
+polynomial addition in both paper-derived exports. After the documented
+comment joins, Keep 24 and 55 breaks respectively. The two exports of
+each listing match byte for byte. Rebuilt both March sources and matched
+all 53 article entries to the collection reader.

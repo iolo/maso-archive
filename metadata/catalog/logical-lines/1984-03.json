@@ -3108,7 +3108,7 @@
             "replacement": "Program may terminate here"
           }
         ],
-        "boundary_review": "Join the flowing introductory comment and the continuation of “Program may terminate here”. Keep the separate search-result annotation and the indented control-flow rows."
+        "boundary_review": "Keep all 24 internal breaks. Join the flowing introductory comment and the continuation of “Program may terminate here”. Keep the separate search-result annotation and the indented control-flow rows."
       },
       "factorial": {
         "blocks": [
@@ -3210,7 +3210,7 @@
             "replacement": "NO. OF TERMS IN THE SUM"
           }
         ],
-        "boundary_review": "Join the split phrases describing exponent comparison, term advancement, copying, and the sum. Keep the individual declarations, assignments and branches, including the separate M and N definitions in the comment."
+        "boundary_review": "Keep all 55 internal breaks. Join the split phrases describing exponent comparison, term advancement, copying, and the sum. Keep the individual declarations, assignments and branches, including the separate M and N definitions in the comment."
       }
     },
     "0021": {
