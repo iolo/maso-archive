@@ -1912,7 +1912,14 @@
         "items": [
           "clean"
         ],
-        "format": "lsp"
+        "format": "lsp",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "(defun C:CLEAN (/ i item)\n    (setq i 0)\n    (while (not (equal (setq item (nth i atomlist)) 'C:CLEAN))\n        (if (= (type (eval item)) 'FILE)  ; ensure files closed\n            (close (eval item)))\n        (setq i (1+ i))\n    )\n    (setq atomlist (member 'C:CLEAN atomlist))\n    'DONE\n)",
+            "reason": "Indented forms distinguish the loop, conditional file close, increment and return value. Closing delimiters align with their forms."
+          }
+        ]
       },
       "nil": {
         "items": [
@@ -1949,7 +1956,14 @@
         "items": [
           "loss"
         ],
-        "format": "lsp"
+        "format": "lsp",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "(DEFUN RE()\n      (SETQ USE (/ AREA AREA0)\n            USER (* USE 100)\n            LOSSR (- 100 USER)\n            LLL (RTOS LOSSR 2 2)\n            UUU (RTOS USER 2 2)\n            PE (CHR 37)\n            NE (CHR 10))\n\n      (PRINC NE)\n      (PRINC \"USE RATE = \")\n      (PRINC UUU)\n      (PRINC PE)\n      (PRINC NE)\n      (PRINC \"LOSS RATE = \")\n      (PRINC LLL)\n      (PRINC PE)\n      (PRINC NE)\n      (PRIN1)\n)\n(DEFUN C:LOSS()\n      (SETVAR \"CMDECHO\" 0)\n      (SETQ E (ENTSEL \"SELECT BOUNDRY:\"))\n      (COMMAND \"AREA\" \"E\" E)\n\n      (SETQ AREA0 (GETVAR \"AREA\")\n            AREA 0\n            S \" \"\n            F (OPEN \"area.txt\" \"r\"))\n\n      (WHILE (AND S)\n             (SETQ S (read-line F))\n          (IF (AND S)\n              (SETQ A (SUBSTR S 11)\n                    AN (ATOF A)\n                    AREA (+ AN AREA))\n              (RE)\n          )\n      )\n)",
+            "reason": "The parallel SETQ bindings each start a row. Separate print calls and the blank rows distinguish the report and file-reading sections."
+          }
+        ]
       },
       "total": {
         "items": [
@@ -1961,7 +1975,14 @@
         "items": [
           "stairs"
         ],
-        "format": "lsp"
+        "format": "lsp",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "(VMON)\n(DEFUN DRAW()   ;도형 작성 서브루틴 1\n      (COMMAND \"3DFACE\" P1 P2 P4 P3 P5 P6 \"\")\n      (COMMAND \"CIRCLE\" CP \"15\")\n      (COMMAND \"3DFACE\" HP1 HP5 HP7 HP3 HP4 HP8 HP6 HP2 HP1 HP5 \"\")\n)\n\n(DEFUN DRAW1()  ;도형 작성 서브루틴 2\n               (SETQ I (+ I 1)\n                     ANG (- ANG (* 2 PI)))\n               (DRAW)\n)\n\n(DEFUN C:SPST() ;주 프로그램\n      (COMMAND \"SETVAR\" \"CMDECHO\" \"0\")\n      (SETQ FN (GETINT \"ENTER THE NUMBER OF FLOORS:\") ;입력 및 기본 변수 정의\n             N (GETINT \"ENTER THE NUMBER OF RISERS:\")\n             R (GETREAL \"ENTER THE RADIUS OF STAIR(mm):\")\n            HT (GETREAL \"ENTER THE HEIGHT OF FLOOR(mm):\")\n            Z1 0\n           ANG 0\n            RS 60\n          DELZ (/ HT (- N 1))\n        DELANG (/ (* 2 PI) N)\n             I 1)\n      (COMMAND \"ELEV\" \"0\" (* (+ FN 1) HT))\n      (COMMAND \"CIRCLE\" \"0,0\" \"60\")\n\n      (WHILE (<= I FN)\n             (SETQ P1 (LIST (* (COS ANG) RS) (* (SIN ANG) RS) Z1) ;좌표계산\n                   P2 (LIST (* (COS ANG) R) (* (SIN ANG) R) Z1))\n             (COMMAND \"ELEV\" Z1 \"1200\")\n             (SETQ ANG1 (+ ANG DELANG)\n                   Z2 (+ Z1 DELZ)\n                   P3 (LIST (* (COS ANG1) RS) (* (SIN ANG1) RS) Z1)\n                   P4 (LIST (* (COS ANG1) R) (* (SIN ANG1) R) Z1)\n                   P5 (LIST (CAR P3) (CADR P3) Z2)\n                   P6 (LIST (CAR P4) (CADR P4) Z2)\n                  ANG2 (+ ANG (/ DELANG 2))\n                  CP (LIST (* (COS ANG2) (- R 50)) (* (SIN ANG2) (- R 40)))\n                 HP1 (LIST (* (COS ANG2) (- R 60)) (* (SIN ANG2) (- R 60)) (+ Z1 1200))\n                 HP2 (LIST (* (COS ANG2) (- R 20)) (* (SIN ANG2) (- R 20)) (CADDR HP1))\n                 HP3 (LIST (CAR HP1) (CADR HP1) (+ Z1 1240))\n                 HP4 (LIST (CAR HP2) (CADR HP2) (+ Z1 1240))\n                 HP5 (LIST (* (COS (+ ANG2 DELANG)) (- R 60)) (* (SIN (+ ANG2 DELANG)) (- R 60)) (+ Z1 1200 DELZ))\n                 HP6 (LIST (* (COS (+ ANG2 DELANG)) (- R 20)) (* (SIN (+ ANG2 DELANG)) (- R 20)) (+ Z1 1200 DELZ))\n                 HP7 (LIST (CAR HP5) (CADR HP5) (+ Z1 1240 DELZ))\n                 HP8 (LIST (CAR HP6) (CADR HP6) (+ Z1 1240 DELZ))\n                 ANG (+ ANG DELANG)\n                   Z1 Z2\n                )\n               (IF (>= ANG (* 2 PI))\n               (DRAW1)\n               (DRAW)\n               )\n          )\n      (COMMAND \"SETVAR\" \"CMDECHO\" \"1\")\n      (PRIN1)",
+            "reason": "Each point binding pairs its name with a complete value on one row. Separate drawing calls, branch bodies, closing delimiters and blank lines preserve the layout of the routines."
+          }
+        ]
       }
     },
     "0040": {

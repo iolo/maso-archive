@@ -1846,7 +1846,14 @@
         "items": [
           "p181x6"
         ],
-        "format": "lsp"
+        "format": "lsp",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "(apply '(lambda ()\n (setvar \"cmdecho\" 0)\n (menucmd \"S=UNITS\")\n (setq d nil)\n (setq a (getint \"\\nSelect the Units from the screen menu: \"))\n (menucmd (strcat \"S=U\" (itoa a)))\n (cond\n   (\n     (= a 5)\n     (setq a 2 d 5)\n   )\n )\n (setvar \"lunits\" a)\n (setq b (getreal \"\\nSelect the Scale from the screen menu: \"))\n (cond\n   (\n     (= b 0)\n     (setq b (getreal \"\\nEnter the scale: \"))\n     (setq b (float b))\n   )\n )\n (cond\n   (\n     (= d 5)\n     (menucmd \"S=METRIC\")\n   )\n   (T\n     (menucmd \"S=ENGLISH\")\n   )\n )\n (setq cx (getdist \"\\nSelect the Paper size from the screen menu: \"))\n (setq cy (getdist))\n (cond\n   (\n     (= cx 0)\n     (setq cx (getdist \"\\nEnter the Horizontal Dimension of the paper: \"))\n     (setq cy (getdist \"\\nEnter the Vertical Dimension of the paper: \"))\n   )\n )\n (setq xl (* b cx) yl (* b cy))\n (command\n  \"limits\" \"0,0\" (list xl yl)\n  \"insert\" \"border\" \"0,0\" xl yl \"0\"\n  \"zoom\" \"a\"\n )\n (menucmd \"S=S\")\n)\n '()                                    ; Finishing lambda\n)",
+            "reason": "Indentation follows the lambda and cond nesting. The command arguments for limits, insert and zoom each start a row. The final quoted argument carries its own comment."
+          }
+        ]
       },
       "p187x2": {
         "items": [

@@ -6222,3 +6222,12 @@ keeps its indented consequent, and the line example keeps the four
 complete forms on separate rows. All four excerpt breaks have exact
 Keep matches against restored prose block h. The September reader
 projection regenerated with the same article content.
+
+April, October and November 1987 AutoLISP source pass. Five restored
+listings retain 178 internal breaks under exact passage checks. The
+April menu example groups each drawing command's arguments on a
+separate row. October's stair generator puts each point binding on
+one row, including the long HP5 and HP6 expressions. November's
+parallel-line routine repeats its point assignments inside WHILE.
+The two November entity examples each occupy a single row. All 64
+reader article projections across the three volumes regenerated exactly.

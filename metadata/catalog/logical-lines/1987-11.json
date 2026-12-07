@@ -308,7 +308,14 @@
         "items": [
           "l10"
         ],
-        "format": "lsp"
+        "format": "lsp",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "(DEFUN C:DBL()\n       (SETQ W (GETREAL \"\\nENTER THE PARALLEL DISTANCE: \"))\n       (SETQ P1 (GETPOINT \"\\nFROM POINT: \"))\n       (SETQ P2 (GETPOINT \"\\nTO POINT: \"))\n       (SETQ P3 (GETPOINT \"\\nTO POINT: \"))\n       (SETQ A1 (+ (/ PI 2) (ANGLE P1 P2)))\n       (SETQ P4 (POLAR P1 A1 W))\n       (SETQ A1 (/ (+ PI (ANGLE P1 P2) (ANGLE P2 P3)) 2))\n       (SETQ A2 (- (+ PI (ANGLE P1 P2)) A1))\n       (SETQ A (* W (/ 1 (SIN A2))))\n       (SETQ P5 (POLAR P2 A1 A))\n       (COMMAND \"LINE\" P4 P5 \"\")\n       (COMMAND \"LINE\" P1 P2 P3 \"\")\n           (WHILE P3\n               (SETQ P1 P2)\n               (SETQ P2 P3)\n               (SETQ P3 (GETPOINT \"\\nTO POINT: \"))\n               (SETQ A1 (+ (/ PI 2) (ANGLE P1 P2)))\n               (SETQ P4 (POLAR P1 A1 W))\n               (SETQ A1 (/ (+ (/ PI 2) (ANGLE P1 P2) (ANGLE P2 P3)) 2))\n               (SETQ A2 (- (+ PI (ANGLE P1 P2)) A1))\n               (SETQ A (* W (/ 1 (SIN A2)))).\n               (SETQ P4 P5)\n               (SETQ P5 (POLAR P2 A1 A))\n               (COMMAND \"LINE\" P4 P5 \"\")\n               (COMMAND \"LINE\" P2 P3 \"\")",
+            "reason": "Each point or angle assignment and each drawing command occupies a separate row. The second sequence starts inside WHILE."
+          }
+        ]
       }
     },
     "0024": {
