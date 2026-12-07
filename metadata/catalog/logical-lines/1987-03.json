@@ -1061,7 +1061,14 @@
         "items": [
           "prog1"
         ],
-        "format": "pro"
+        "format": "pro",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "diagnostics\npredicates\n    square(integer, integer)\nclauses\n    square(X, Y):- Y = X * X\ngoal\n    square(2, Y), write(Y).",
+            "reason": "The diagnostics directive, predicate declaration, square clause and example goal occupy distinct sections."
+          }
+        ]
       },
       "include-form": {
         "items": [
@@ -1124,25 +1131,53 @@
         "items": [
           "librarian"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "first_module_name+\nsecond_module_name+\n            ⋮",
+            "reason": "Each module name ends in a plus. The vertical ellipsis occupies the following omission row."
+          }
+        ]
       },
       "global-form": {
         "items": [
           "global-form"
         ],
-        "format": "pro"
+        "format": "pro",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "global predicates\n  gblpred(d1, d2, …, dn) — (f, f, …, f) (f, f, …, f) …",
+            "reason": "The template declaration and mode patterns share one row below the global predicates heading."
+          }
+        ]
       },
       "prereq-code": {
         "items": [
           "prereq-code"
         ],
-        "format": "pro"
+        "format": "pro",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "project “PROJECT1”\ninclude “GBLDEFS.PRO”",
+            "reason": "The project directive and shared definitions include occupy separate rows."
+          }
+        ]
       },
       "options": {
         "items": [
           "options"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Compile to OBJ\nCompile to EXE",
+            "reason": "The OBJ and EXE compiler options are two separate choices."
+          }
+        ]
       },
       "plink": {
         "items": [
@@ -1163,19 +1198,40 @@
         "items": [
           "global-file"
         ],
-        "format": "pro"
+        "format": "pro",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "global domains\n  name=string\nglobal predicates\n  welcome(name) - (i)",
+            "reason": "The name domain and welcome predicate belong under their respective section headings."
+          }
+        ]
       },
       "main": {
         "items": [
           "main-file"
         ],
-        "format": "pro"
+        "format": "pro",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "project “PROJECT1”\ninclude “gbldefs.pro”\npredicates\n  test\ngoal\n  test.\nclauses\n  test:-clearwindow, write(“Please write your name”)\n        nl, nl, nl\n        read(ThisName),\n        welcome(ThisName).",
+            "reason": "Project and include directives are separate. The test clause reads a name before calling the external welcome predicate."
+          }
+        ]
       },
       "sub": {
         "items": [
           "sub-file"
         ],
-        "format": "pro"
+        "format": "pro",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "project “PROJECT1”\ninclude “gbldefs.pro”\nclauses\n  welcome(Name):-write(“Welcome “Name),\n                 write(“Nice to meet you.”),\n                 sound(100, 200).",
+            "reason": "The same project and include directives precede the welcome clause. Its two write calls and sound call occupy successive rows."
+          }
+        ]
       },
       "link-files": {
         "items": [
@@ -1187,13 +1243,27 @@
         "items": [
           "external-eg"
         ],
-        "format": "pro"
+        "format": "pro",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "global predicates\n  add(integer, integer, integer) - (i, i, o), (i, i, i) language C\n  scanner(string, token) - (i, o) language Pascal",
+            "reason": "The C and Pascal predicates each occupy one declaration row with their own argument modes and language."
+          }
+        ]
       },
       "toggle": {
         "items": [
           "toggle"
         ],
-        "format": "pro"
+        "format": "pro",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "global predicates\n  toggle(char, char) - (i, i), (i, o) language pascal",
+            "reason": "The complete toggle declaration including both mode patterns follows the global predicates heading."
+          }
+        ]
       },
       "prog2-c": {
         "items": [
@@ -1203,7 +1273,14 @@
           1,
           5
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "double_o(x,y)\nint x, *y;\n{\n   *y = x*x;\n}",
+            "reason": "The K&R parameter declaration appears below the function header and the assignment occupies its own row inside the braces."
+          }
+        ]
       },
       "prog2-prolog": {
         "items": [
@@ -1213,7 +1290,14 @@
           6,
           12
         ],
-        "format": "pro"
+        "format": "pro",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "global predicates\n   double(integer,integer)-(i,0) language c\ngoal\n   write(\"TYPE AN INTEGER\"), readint(A),\n   double(A,T)\n   write( 0 ,T),nl.",
+            "reason": "The declaration of the external C predicate precedes the goal. Input, the call and output occupy separate rows."
+          }
+        ]
       },
       "link-c-cmd": {
         "items": [
@@ -1225,19 +1309,40 @@
         "items": [
           "prog3"
         ],
-        "format": "pro"
+        "format": "pro",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "nowarnings\npredicates\n        editor\n        is_exist( string, string )\nclauses\n    editor :-\n        makewindow(1,7,120,\"\",0,0,25,80),\n        clearwindow,\n        write(\"\\n Enter File Name To Edit : \"),\n        readln(Fname), is_exist(Fname, Itext),\n        editmsg(Itext, Text, \"\", \"\", \"\", 0, \"help.txt\",c).\n    is_exist(Fname, Itext) :-.\n                existfile(Fname).\n                file_str(Fname, Itext).\n    is_exist(_, Itext) :- Itext = \"\".\ngoal\n        editor.",
+            "reason": "Editor setup and input goals occupy separate rows before the is_exist alternatives. The final goal invokes editor."
+          }
+        ]
       },
       "reverse-append": {
         "items": [
           "reverse-append"
         ],
-        "format": "pro"
+        "format": "pro",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "reverse([], []).\nreverse([A|X], Y) :- reverse(X, Y1), append(Y1, [A], Y).\nappend([], Y, Y).\nappend([A|X], Y, [A|Z]) :- append(X, Y, Z).",
+            "reason": "Each base case and recursive clause of reverse and append occupies a complete row."
+          }
+        ]
       },
       "reverse-accum": {
         "items": [
           "reverse-accum"
         ],
-        "format": "pro"
+        "format": "pro",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "reverse(X, Y) :- rev([], X, Y).\nrev(Y, [], Y).\nrev(X1, [A|X2], Y) :- rev([A|X1], X2, Y).",
+            "reason": "The entry point and both accumulator clauses each occupy a separate row."
+          }
+        ]
       }
     },
     "0012": {

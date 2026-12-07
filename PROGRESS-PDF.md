@@ -6187,3 +6187,12 @@ to each tone mapping. The file-open example places each body below
 its clause head. In the graphics example readchar begins a new goal
 row even where the preceding write lacks a printed comma. All 41
 reader article projections in the two volumes regenerated exactly.
+
+March 1987 article 0011, Prolog project examples. All 29 exports
+are accounted for. Fifteen multiline excerpts retain 62 internal
+breaks, eleven occupy one row, and the GRAM, SCAN and SDEF exports
+reproduce the separately recorded figure rows. MAIN and SUB each
+start with the project directive followed by the shared definitions
+include on its own row. Both reverse examples preserve a separate
+row for each complete clause. Regeneration reproduced all 16 March
+reader article projections.
