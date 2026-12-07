@@ -445,6 +445,20 @@
         ],
         "format": "bas",
         "joins": []
+      },
+      "print-field-note": {
+        "block": "addition-body",
+        "rows": [
+          8,
+          9
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "PRINT P$ ; SPC(FL%) : “주의사항이나 데\n이터 단위”",
+            "replacement": "PRINT P$ ; SPC(FL%) : “주의사항이나 데이터 단위”"
+          }
+        ]
       }
     },
     "0027": {
@@ -617,6 +631,15 @@
           "list11"
         ],
         "format": "bas",
+        "joins": []
+      },
+      "list11-output": {
+        "block": "list11-output",
+        "rows": [
+          1,
+          5
+        ],
+        "format": "txt",
         "joins": []
       }
     },
@@ -914,6 +937,24 @@
         ],
         "format": "bas",
         "joins": []
+      },
+      "bell-disk-save": {
+        "block": "apple-machine-end-left",
+        "rows": [
+          10,
+          10
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "bell-tape-save": {
+        "block": "apple-machine-end-right",
+        "rows": [
+          6,
+          6
+        ],
+        "format": "txt",
+        "joins": []
       }
     },
     "0017": {
@@ -953,6 +994,15 @@
           "code0386-0407",
           "code0408-0423",
           "code0424-0446"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "start-command": {
+        "block": "usage-body",
+        "rows": [
+          1,
+          1
         ],
         "format": "txt",
         "joins": []
@@ -1097,6 +1147,24 @@
       "fn33-code": {
         "blocks": [
           "fn33-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "debugger-entry": {
+        "block": "body104-left1",
+        "rows": [
+          9,
+          10
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "drive-status": {
+        "block": "body107-left1",
+        "rows": [
+          2,
+          2
         ],
         "format": "txt",
         "joins": []
@@ -3930,6 +3998,24 @@
             "replacement": ".\":PRINT \"INSERT RIGHT DISKETTE...\":PRINT:PRINT \"PRESS <CR> TO CONTINUE...\":INPUT \"\",C"
           }
         ]
+      },
+      "save-sungjuk": {
+        "block": "save-list1",
+        "rows": [
+          2,
+          2
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "save-sum": {
+        "block": "save-and-compile",
+        "rows": [
+          2,
+          2
+        ],
+        "format": "txt",
+        "joins": []
       }
     },
     "0045": {
@@ -4835,6 +4921,83 @@
             "replacement": "1048 DATA48,BCH,도,2,22232425262728"
           }
         ]
+      },
+      "run-loader": {
+        "block": "input-prose",
+        "rows": [
+          4,
+          4
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "save-timetable": {
+        "block": "input-prose",
+        "rows": [
+          6,
+          6
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "save-shapes": {
+        "block": "input-prose",
+        "rows": [
+          8,
+          8
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "load-timetable": {
+        "block": "usage-prose",
+        "rows": [
+          2,
+          2
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "class-data-form": {
+        "block": "data1000-form",
+        "rows": [
+          1,
+          2
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "1000 DATA TN, CM, C₁, C₂, C₃, T₁₁, T₁₂,…, T₂₁, T₂₂,\nT₂₂,…, T₃₁, T₃₂,…",
+            "replacement": "1000 DATA TN, CM, C₁, C₂, C₃, T₁₁, T₁₂,…, T₂₁, T₂₂, T₂₂,…, T₃₁, T₃₂,…"
+          }
+        ]
+      },
+      "teacher-data-form": {
+        "block": "data1001-form",
+        "rows": [
+          1,
+          1
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "class-data-example": {
+        "block": "example-classes-cont",
+        "rows": [
+          2,
+          2
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "teacher-data-example": {
+        "block": "example-teacher-note",
+        "rows": [
+          2,
+          2
+        ],
+        "format": "txt",
+        "joins": []
       }
     },
     "0036": {
