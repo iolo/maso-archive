@@ -1804,6 +1804,11 @@
             "decision": "Keep",
             "match": "/wcs\n\n~",
             "reason": "The text explicitly leaves cell C5 empty to receive the width and places the tilde in C6."
+          },
+          {
+            "decision": "Keep",
+            "match": "/xlEnter column width:  ~BLANK~\n/wcs\n\n~\n{right}\n/xg\\W~",
+            "reason": "The width prompt, /wcs, tilde, right movement and final macro command occupy distinct worksheet rows. The empty row keeps cell C5 available for the width."
           }
         ]
       },
@@ -2331,7 +2336,14 @@
         "correction": {
           "volume": "1987-08",
           "article": "0023",
-          "item": "assembly"
+          "item": "assembly",
+          "boundaries": [
+            {
+              "decision": "Keep",
+              "match": "sub     aset    $                 ;Procedure Entry\n                                  ; Begin\nEntry:  ld      (0e08bh),a        ;  Select Bank2\n        call    start             ;  call Start\n        ld      (0e083h),a        ;  Select Bank1\n        ret                       ; End\n\nRead:   ld      a,(0e000h)        ;Procedure Read\n        sub     80h               ; Begin\n        jr      c,Read            ;  Input Keyboard\n        ld      (0e010h),a        ;  if no input\n        ret                       ;    then Read\n                                  ;  Reset Keyboard Strobe\n                                  ; End",
+              "reason": "The correction separates the Entry and Read routines with a blank row. Labels, instructions and standalone semicolon comments each occupy their own row."
+            }
+          ]
         },
         "replace_rows": [
           "sub     aset $                      ;Procedure Entry",

@@ -1124,7 +1124,8 @@
           "article": "0023",
           "item": "loader"
         },
-        "replace_entire_listing": true
+        "replace_entire_listing": true,
+        "boundary_review": "Keep all 194 breaks in the August replacement loader. Every statement, including each DATA record, starts with its own BASIC label from 100 through 2040 in steps of ten."
       }
     },
     "0015": {
@@ -1362,7 +1363,8 @@
       "show-file": {
         "session": "show.txt",
         "copy_con": "B>copy con show.bat",
-        "format": "bat"
+        "format": "bat",
+        "boundary_review": "Keep all 1 command break between COPY CON and the terminating ^Z. Each input row is a separate batch command."
       },
       "test": {
         "items": [
@@ -1399,7 +1401,8 @@
       "and-file": {
         "session": "and.txt",
         "copy_con": "B>copy con showand.bat",
-        "format": "bat"
+        "format": "bat",
+        "boundary_review": "Keep all 1 command break between COPY CON and the terminating ^Z. Each input row is a separate batch command."
       },
       "goand": {
         "items": [
@@ -1436,7 +1439,8 @@
       "xcpt-file": {
         "session": "xcpt.txt",
         "copy_con": "B>copy con showxcpt.bat",
-        "format": "bat"
+        "format": "bat",
+        "boundary_review": "Keep all 1 command break between COPY CON and the terminating ^Z. Each input row is a separate batch command."
       },
       "goxcpt": {
         "items": [
@@ -1473,7 +1477,8 @@
       "newshow-file": {
         "session": "newshow.txt",
         "copy_con": "B>copy con show.bat",
-        "format": "bat"
+        "format": "bat",
+        "boundary_review": "Keep all 3 command breaks between COPY CON and the terminating ^Z. Each input row is a separate batch command."
       },
       "complex": {
         "items": [

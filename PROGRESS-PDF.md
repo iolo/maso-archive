@@ -9061,3 +9061,12 @@ rebuilt downloads with their previous text after removing the separators.
 
 June 1987 article 0008, C macro example. Kept the 17 breaks in the
 18-line export, including the explicit backslash continuation in LONG_MSG.
+
+June and July 1987, corrected listings and command examples. Verified
+the June calculator variant by substituting the August Entry and Read
+routines into the original and comparing the entire result. Recorded
+Keep for those routine rows and for the June width macro, including its
+empty C5 cell. The July replacement DISKPREP loader has 194 boundaries
+between consecutive BASIC labels. Verified six command breaks in four
+July batch files against the rows entered between COPY CON and ^Z.
+All 379 rebuilt reader entries matched the collection projection.
