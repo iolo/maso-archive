@@ -530,9 +530,15 @@
           "a-p268-init-reference"
         ],
         "block_kind": "prose",
-        "excerpt": "InitIndex()\n",
+        "excerpt": "선 언 : InitIndex()\n",
         "format": "c",
-        "joins": []
+        "joins": [],
+        "row_prefixes": [
+          {
+            "row": 1,
+            "prefix": "선 언 : "
+          }
+        ]
       },
       "a-p268-make-reference-declaration": {
         "blocks": [
