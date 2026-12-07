@@ -1877,14 +1877,28 @@
           "a-p294-reference2-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#define ON        1\n#define TRUE      1\n#define OFF       0\n#define FALSE     0\n#define LG        LIGHTGRAY\n#define INVERSE   BLACK,LIGHTGRAY\n\ntypedef unsigned char byte;\ntypedef unsigned int uint;\ntypedef unsigned long ulong;",
+            "reason": "Each constant has its own preprocessor directive, followed by separate type aliases."
+          }
+        ]
       },
       "a-p294-reference1-stdio": {
         "blocks": [
           "a-p294-reference1-stdio"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "typedef long   fpos_t;\ntypedef struct {\n        short          level;     /* fill/empty level of buffer *\n        unsigned       flags;     /* File status flags    */\n        char           fd;        /* File descriptor      */\n        unsigned char  hold;      /* Ungetc char if no buffer */\n        short          bsize;     /* Buffer size          */\n        unsigned char  *buffer;   /* Data transfer buffer */\n        unsigned char  *curp;     /* Current active pointer */\n        unsigned       istemp;    /* Temporary file indicator */\n        short          token;     /* Used for validity checking */\n}       FILE;                     /* This is the FILE object */",
+            "reason": "The FILE structure places each typed field and its description on one row."
+          }
+        ]
       },
       "example1": {
         "blocks": [
@@ -1892,28 +1906,56 @@
           "a-p295-example1-body"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <stdio.h>\n\nint   i,j;\n\nint hap(int cal);\nvoid draw_back();\nint wait();\nvoid main()\n{\n        int c;\n        draw_back();\n        for(c=1;c<100;c++) {\n        /* 만일 여기에서 c 대신 i나 */\n        /* j 변수를 사용한다면?    */\n          printf(\"%d\",hap(c);\n          if (wait()) break;\n        }\n\n}\nint hap(int cal)\n{\n        for(i=1,j=0;i<cal;i++) j+=i;\n        return(j);\n}\nvoid draw_back()\n{\n        for(i=1;i<80;i++)\n          for(j=1;j<25;i++) {\n            gotoxy(i,j);\n            putch('*');\n}\nint wait()\n{\n        i=bioskey(1);\n        /* i 변수를 선언하지 않고 그냥 사용하였다 */\n        if (i) {\n          getch();\n          return(1);\n        } else\n          return(0);\n}",
+            "reason": "The loop comment has two separately delimited rows. The printf and subsequent wait test are distinct statements."
+          }
+        ]
       },
       "b-p299-example2-code": {
         "blocks": [
           "b-p299-example2-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "        char *temp[]={ \"january\"  ,\"february\"  ,\"march\"     ,\n                       \"april\"    ,\"may\"       ,\"june\"      ,\n                       \"july\"     ,\"august\"    ,\"september\" ,\n                       \"october\"  ,\"novmeber\"  ,\"december\"     };",
+            "reason": "The twelve month strings are aligned in four groups of three."
+          }
+        ]
       },
       "b-p299-example3-code": {
         "blocks": [
           "b-p299-example3-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "        char *temp[][2] = { { \"january\"  , \"one\"     }\n                           { \"february\" , \"two\"     }\n                           { \"march\"    , \"three\"   }\n                           { \"april\"    , \"four\"    }\n                           { \"may\"      , \"five\"    }\n                           { \"june\"     , \"six\"     }\n                           { \"july\"     , \"seven\"   }\n                           { \"august\"   , \"eight\"   }\n                           { \"september\", \"nine\"    }\n                           { \"october\"  , \"ten\"     }\n                           { \"novmeber\" , \"eleven\"  }\n                           { \"december\" , \"twelve\" } };\n        print(temp,12);\n        /*⟦asterisk rule; count unresolved⟧\n          여기에서는 temp가 2차원 문자열 포인터 배열이 되어\n          버린다. 즉, 문자열이 2차원으로 존재하면서\n          각 문자열을 가리키는 포인터가 배열된다는\n          뜻이다. 따라서 이러한 2차원 문자열을 그대로 사용하려면\n          함수에서 배열의 가장 하위 첨자의 크기를\n          알아야만 한다. 이 예에서는 2가 된다.\n          이 첨자를 알아야만 우리가 부른 함수에서 2차원\n          문자열을 분석할 수 있기 때문이다.\n        ⟦dash rule; count unresolved⟧*/\n}\nvoid print(char *str[][2],int count)\n{\n        int i;\n        for (i=0;i<count;i++)\n          printf(\"%s - %s\\n\",str[i][0],str[i][1]);\n          /*⟦asterisk rule; count unresolved⟧\n            여기에서 str[i][1]은 *(str+i*2+1)로서 각 문자열을\n            총 24개 문자열에서 두 개 단위로 묶어서 계산하는\n            방식으로, i가 0이라면 'one'이 된다.\n            그러나 이런 방식으로 하면 위의 문자열이 바뀌어서\n            [15][5]로 되고, 이 함수도 바꿔줘야 하는 불상사가\n            생긴다. 따라서 독립성이 떨어지게 된다.\n          ⟦dash rule; count unresolved⟧*/\n}",
+            "reason": "Each row pairs one month with its corresponding number word."
+          }
+        ]
       },
       "b-p300-example4-code": {
         "blocks": [
           "b-p300-example4-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "        char *temp[][2] = { { \"january\"  , \"one\"   }\n                           { \"february\" , \"two\"   }\n                           { \"march\"    , \"three\" }\n                           { \"april\"    , \"four\"  }\n                           { \"may\"      , \"five\"  }\n                           { \"june\"     , \"six\"   }\n                           { \"july\"     , \"seven\" }\n                           { \"august\"   , \"eight\" }",
+            "reason": "The surviving initializer pairs each month with a number word, through the August row."
+          }
+        ]
       },
       "listing1": {
         "blocks": [

@@ -7873,3 +7873,10 @@ flowchart assignments and seven numbered C listings. The exporter checked
 coordinate tests and drawing calls, including listing 3's one coordinate
 pair per row in curvetol. All 185 March reader exports matched the
 preceding build byte for byte.
+
+March 1993 article 0021, pages 294–300. Recorded Keep for 107
+boundaries in six C excerpts. The one-dimensional month initializer
+groups three strings per row. The paired examples put one month and
+its number word on each row. The page 300 excerpt ends at August.
+The FILE declaration keeps a separate row for each field and comment.
+All 185 March reader exports matched the previous build byte for byte.
