@@ -2271,7 +2271,8 @@
     "0021": {
       "table-3-physical-instructions": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 18 breaks. Each of the 18 instruction rows has its own > prefix, including the two halves of INTER-/SECTIONS. Six rows also carry a caret. The final <TR occupies a separate row."
       }
     },
     "0022": {
@@ -4074,11 +4075,13 @@
       },
       "qa-list1": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 11 breaks. Lists 1 and 2 repeat the same two-row credit, with the publication name on its own row, followed by a blank separator. Nine instruction addresses run from 13AE through 13BD."
       },
       "qa-list2": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 15 breaks. The two-row credit matches List 1. Blank rows separate it from CMP16 and the instructions. The continuations from minuend and sign flag each have an aligned semicolon that starts a separate assembly comment row."
       },
       "qa-list3": {},
       "qa-list4-asm": {

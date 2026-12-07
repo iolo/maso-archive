@@ -9386,3 +9386,10 @@ comment markers across the CP/M listings. The four COPY.SUB commands
 also appear in the editor transcript. In the two addressed examples,
 checked every successive address against the preceding row length.
 All 196 May exports matched the preceding build.
+
+May 1984 article 0021 Table 3 and article 0041 Lists 1 and 2.
+Recorded 44 Keep boundaries. Table 3 repeats the prompt on every
+instruction row, even across INTER-/SECTIONS. The two assembly listings
+repeat the same two-row publication credit. In CMP16 the continued
+comments each have their own aligned semicolon. All 196 May reader
+entries matched the preceding verified export.
