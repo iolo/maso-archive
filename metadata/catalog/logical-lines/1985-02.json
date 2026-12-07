@@ -2630,7 +2630,14 @@
           "housekeeping-basic"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "40  PRINT  PEEK (111) + PEEK\n    2) * 256",
+            "reason": "The indented 2) continues line 40. PDF page 116 ends the first row at PEEK and does not show the start of its argument."
+          }
+        ]
       },
       "list1": {
         "blocks": [

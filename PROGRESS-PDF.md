@@ -5474,3 +5474,9 @@ The graph program preserves its aligned display strings. Both volume
 exports reproduced the previous reader text. All 455 comparisons in
 the indexed BASIC audit now have a disposition, including 56 with
 reviewed continuations and seven with reviewed blank rows.
+
+February 1985 article 0002, housekeeping BASIC example, PDF page 116.
+The indented row starting with 2) continues line 40. The scan ends
+the preceding row at PEEK and resumes with the closing part of the
+argument. Record Uncertain and preserve the printed break. The February
+reader projection rebuilt with identical text.
