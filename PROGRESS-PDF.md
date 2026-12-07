@@ -9319,3 +9319,11 @@ scan retains blank rows between the equates, initialization and loop.
 The PDF table retains its clock heading and the printed total of 104.
 Recorded 65 Keep boundaries across three exports. All 261 rebuilt
 March reader entries matched the preceding build.
+
+March 1984 articles 0011, 0015 and 0041. In the PDF Microtext erratum,
+removed three blank separators after matching all five numbered
+correction lines to the scan export. In Magic Squares and the conversion
+example, checked 107 numbered statement boundaries and preserved three
+Uncertain breaks inside quoted display strings. The padding at those
+breaks remains unresolved. Compared every March PDF export with its
+previous text, accounting for the three removed separators.

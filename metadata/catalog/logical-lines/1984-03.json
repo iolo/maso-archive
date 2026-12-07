@@ -2392,7 +2392,20 @@
             "match": "4020 INPUT \"DO YOU WISH TO PLAY AGAIN? \";ANS$: IF LEFT$ (AN\n    S$,1) = \"Y\" THEN RUN",
             "replacement": "4020 INPUT \"DO YOU WISH TO PLAY AGAIN? \";ANS$: IF LEFT$ (ANS$,1) = \"Y\" THEN RUN"
           }
-        ]
+        ],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "1020 VTAB 3: HTAB 9: PRINT \"***\n    MAGIC SQUARES ***\"",
+            "reason": "The heading continues within a quoted display field."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "4010 HOME : PRINT \"YOU SOLVED IT\n    !\": PRINT : PRINT \"IT WAS SCRAMLED \"SC\" TIMES, \": PRINT \"AND YOU SOLVED IT IN \"MO\" MOVES. \"",
+            "reason": "The exclamation mark continues a quoted message with unresolved padding."
+          }
+        ],
+        "boundary_review": "Keep the 85 breaks before numbered BASIC statements. Other breaks retain their individually recorded decisions."
       }
     },
     "0012": {
@@ -2540,7 +2553,15 @@
             "match": "250 INPUT \"MORE HEX CONVERSIONS?\n    (Y/N) \";A$",
             "replacement": "250 INPUT \"MORE HEX CONVERSIONS? (Y/N) \";A$"
           }
-        ]
+        ],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "40 IF K = 0 THEN HOME : PRINT \"\n    END OF PROGRAM\": END",
+            "reason": "The indented END OF PROGRAM message follows an open quote with unresolved padding."
+          }
+        ],
+        "boundary_review": "Keep the 22 breaks before numbered BASIC statements. Other breaks retain their individually recorded decisions."
       },
       "hex-input": {
         "blocks": [
@@ -7379,7 +7400,28 @@
             "match": "2270 IF RIGHT$ (L$(LIN),1) < > \" \" THEN L$(LIN) = L$(LIN) +\n\" \"",
             "replacement": "2270 IF RIGHT$ (L$(LIN),1) < > \" \" THEN L$(LIN) = L$(LIN) + \" \""
           }
-        ]
+        ],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "1980 L = LL\n\n2150 CHAR = LEN (L$(LN)) + 1: IF CHAR > = LWID THEN CHAR = LWID:LN = LN + 1:L$(LN) = \"\": CHAR = 1:SLOC = 0: RETURN",
+            "replacement": "1980 L = LL\n2150 CHAR = LEN (L$(LN)) + 1: IF CHAR > = LWID THEN CHAR = LWID:LN = LN + 1:L$(LN) = \"\": CHAR = 1:SLOC = 0: RETURN",
+            "reason": "Both witnesses carry the same numbered correction statements. Remove the empty separator between them."
+          },
+          {
+            "decision": "Join",
+            "match": "2150 CHAR = LEN (L$(LN)) + 1: IF CHAR > = LWID THEN CHAR = LWID:LN = LN + 1:L$(LN) = \"\": CHAR = 1:SLOC = 0: RETURN\n\n2220 IF MID$ (L$(LIN),C7,1) = \" \" THEN C7 = 1",
+            "replacement": "2150 CHAR = LEN (L$(LN)) + 1: IF CHAR > = LWID THEN CHAR = LWID:LN = LN + 1:L$(LN) = \"\": CHAR = 1:SLOC = 0: RETURN\n2220 IF MID$ (L$(LIN),C7,1) = \" \" THEN C7 = 1",
+            "reason": "Both witnesses carry the same numbered correction statements. Remove the empty separator between them."
+          },
+          {
+            "decision": "Join",
+            "match": "2260 IF RIGHT$ (L$(LIN),1) = CR$ THEN GOSUB 2360:L$(LIN + 1) = MID$ (L$(LIN),ZO + 1): L$(LIN) = LEFT$ (L$(LIN),ZO):LIN = LIN + 1: GOTO 2100\n\n2270 IF RIGHT$ (L$(LIN),1) < > \" \" THEN L$(LIN) = L$(LIN) + \" \"",
+            "replacement": "2260 IF RIGHT$ (L$(LIN),1) = CR$ THEN GOSUB 2360:L$(LIN + 1) = MID$ (L$(LIN),ZO + 1): L$(LIN) = LEFT$ (L$(LIN),ZO):LIN = LIN + 1: GOTO 2100\n2270 IF RIGHT$ (L$(LIN),1) < > \" \" THEN L$(LIN) = L$(LIN) + \" \"",
+            "reason": "Both witnesses carry the same numbered correction statements. Remove the empty separator between them."
+          }
+        ],
+        "boundary_review": "Keep all four breaks between the five numbered corrections, including the adjacent lines 2220 and 2260."
       },
       "subway-correction": {
         "blocks": [
