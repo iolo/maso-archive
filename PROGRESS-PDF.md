@@ -6332,3 +6332,11 @@ checks for the 97 previously reviewed Keep breaks across all ten
 PL/I procedures. INIT has two indented continuation rows in its
 opening comment. INSERT and ADDQ each keep the two branch bodies
 distinct. All 27 July reader article projections regenerated exactly.
+
+October 1987 article 0036, TL/1의 활용. The eleven numbered source
+listings retain 516 breaks, including rows bearing only a number.
+Checked both erratum exports against the November correction. The
+renamed list 14 matches October list 15 exactly. Moving the entire
+1150 row before 1070 in October list 14 reproduces the renamed list
+15 exactly. All 24 October reader article projections regenerated
+with the same content.

@@ -1706,19 +1706,40 @@
         "items": [
           "ls1"
         ],
-        "format": "tl"
+        "format": "tl",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1000\n1010 FUNC\n1020   HSCRN;\n1030 VAR\n1040   I,J,X1,Y1,X2,Y2,XH,XL,Y,SUM,CHAR;\n1050 BEGIN\n1060   MEM($00,$E6):=$40;\n1070   X1:=0;\n1080   Y1:=0;\n1090   X2:=40;\n1100   Y2:=63;\n1110   FOR I:=Y1 TO Y2 DO\n1120     BEGIN\n1130       Y:=I*3;\n1140       FOR J:=X1 TO X2 DO\n1150         BEGIN\n1160           XL:=J*2;\n1170           XH:=MHIGH;\n1180           SUM:= HSCRN(XH,XL  ,Y  )\n1190                +HSCRN(XH,XL+1,Y  )\n1200                +HSCRN(XH,XL  ,Y+1)\n1210                +HSCRN(XH,XL+1,Y+1)\n1220                +HSCRN(XH,XL  ,Y+2)\n1230                +HSCRN(XH,XL+1,Y+2);\n1240           CASE SUM OF\n1250              6 CHAR:=' '\n1260              5 CHAR:='.'\n1270              4 CHAR:='-'\n1280              3 CHAR:='+'\n1290              2 CHAR:='?'\n1300              1 CHAR:='*'\n1310           ELSE CHAR:='B';\n1320           WRITE(0:ASCII(CHAR))\n1330         END;\n1340       WRITE(0:CRLF)\n1350     END\n1360 END.\n1370 %\n1380 % HGR-SCRN ROUTINE\n1390 %\n1400 HSCRN(XH,XL,Y);\n1430 BEGIN\n1570   RETURN Y\n1580 END",
+            "reason": "Each TL/1 source row begins with its own increasing line number, including rows that lack a statement after the number. Preserve the printed sequence."
+          }
+        ]
       },
       "ls2": {
         "items": [
           "ls2"
         ],
-        "format": "tl"
+        "format": "tl",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1000 PROC\n1010   HGR,HCOLOR,HPLOT,HPLOTTO,HLINE\n1020 BEGIN\n1030   HGR\n1040   HCOLOR(3)\n1050   HPLOT(0,0,191)\n1060   HPLOTTO(1,23,0)\n1070   HLINE(1,23,191,0,0,0)\n1080   HPLOTTO(1,23,0)\n1090   HPLOTTO(1,23,191)\n1100   HPLOTTO(0,0,191)\n1110   HPLOTTO(0,0,0)\n1120 END\n1130 %---------------------------\n1140 HGR\n1150 BEGIN\n1160   CALL($F3,$D8)\n1170 END\n1180 %---------------------------\n1190 HCOLOR(COLOR)\n1200 BEGIN\n1210   CALL($F6,$F0,0,COLOR)\n1220 END\n1230 %---------------------------\n1240 HPLOT(XH,XL,Y)\n1250 BEGIN\n1260   CALL($F4,$57,Y,XL,XH)\n1270 END\n1280 %---------------------------\n1290 HPLOTTO(XH,XL,Y)\n1300 BEGIN\n1310   CALL($F5,$3A,XL,XH,Y)\n1320 END\n1330 %---------------------------\n1340 HLINE(XH1,XL1,Y1,XH2,XL2,Y2)\n1350 BEGIN\n1360   HPLOT(XH1,XL1,Y1)\n1370   HPLOTTO(XH2,XL2,Y2)\n1380 END",
+            "reason": "Each TL/1 source row begins with its own increasing line number, including rows that lack a statement after the number. Preserve the printed sequence."
+          }
+        ]
       },
       "ls3": {
         "items": [
           "ls3"
         ],
-        "format": "tl"
+        "format": "tl",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1000 VAR\n1010   I,J,K,START,STOP,DATA\n1020 BEGIN\n1030   START:=$40\n1040   STOP:=$4F\n1050   FOR I:=START TO STOP DO\n1060     FOR J:=$0 TO $F DO [\n1070       WRITE(0:HEX(I),HEX($10*J),\" : \")\n1080       FOR K:=0 TO $F DO\n1090         WRITE(0:HEX(MEM(I,J*$10+K)),\" \")\n1100       WRITE(0:\": \")\n1110       FOR K:=0 TO $F DO [\n1120         DATA:=MEM(I,J*$10+K)AND$7F\n1130         IF DATA<$20 THEN DATA:=$20\n1140         WRITE(0:ASCII(DATA)) ]\n1150       WRITE(0:CRLF)\n1160       SENSE ]\n1170 END",
+            "reason": "Each TL/1 source row begins with its own increasing line number, including rows that lack a statement after the number. Preserve the printed sequence."
+          }
+        ]
       },
       "ls4": {
         "items": [
@@ -1737,7 +1758,14 @@
         "items": [
           "ls5"
         ],
-        "format": "tl"
+        "format": "tl",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1000 VAR I,J,K,SH,SL,M\n1010 BEGIN\n1020   FOR I:=0 TO 20 DO [\n1030     FOR J:=0 TO 33 DO\n1040       FOR K:=0 TO 33 DO [\n1050         SL:=0       SH:=0\n1060         SL:=SL+I*50 SH:=SH.ADC.MHIGH\n1070         SL:=SL+J*30 SH:=SH.ADC.MHIGH\n1080         SL:=SL+K*10 SH:=SH.ADC.MHIGH\n1090         M:=I+J+K*3\n1100         IF SL=$E8 AND SH=3 AND M=100\n1110           THEN WRITE(0:I,\" \",J,\" \",K*3) ]\n1120     WRITE(0:\".\",CRLF) ]\n1130 END",
+            "reason": "Each TL/1 source row begins with its own increasing line number, including rows that lack a statement after the number. Preserve the printed sequence."
+          }
+        ]
       },
       "ls6": {
         "items": [
@@ -1756,7 +1784,14 @@
         "items": [
           "ls7"
         ],
-        "format": "tl"
+        "format": "tl",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1000 VAR I,J,K\n1010 BEGIN\n1020   FOR I:=1 TO 100 DO {\n1030     FOR J:=1 TO 100 DO {\n1040       FOR K:=1 TO 100 DO { }}\n1050     WRITE(0:\".\") }\n1060 END",
+            "reason": "Each TL/1 source row begins with its own increasing line number, including rows that lack a statement after the number. Preserve the printed sequence."
+          }
+        ]
       },
       "ls8": {
         "items": [
@@ -1775,7 +1810,14 @@
         "items": [
           "ls9"
         ],
-        "format": "tl"
+        "format": "tl",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1000 VAR I,J\n1010 BEGIN\n1020   MEM($C0,$50):=0\n1030   MEM($C0,$57):=0\n1040   MEM($C0,$55):=0\n1050   MEM($C0,$52):=0\n1060   FOR I:=$40 TO $5F DO\n1070     FOR J:=0 TO $FF DO\n1080       MEM(I,J):=COM(MEM(I,J))\n1090 END",
+            "reason": "Each TL/1 source row begins with its own increasing line number, including rows that lack a statement after the number. Preserve the printed sequence."
+          }
+        ]
       },
       "ls10": {
         "items": [
@@ -1794,13 +1836,27 @@
         "items": [
           "ls11"
         ],
-        "format": "tl"
+        "format": "tl",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1000 %============================\n1010 %\n1020 % ROM DATA CONVERTOR\n1030 %\n1040 % 1987.8.21  BY LEE CHAN JIN\n1050 %\n1060 %============================\n1070\n1080 PROC\n1090   ROMMEM,MEMROM,BIN,DEC,SHOW\n1100 VAR\n1110   I,J,Q,W,R,T\n1120 ARRAY\n1130   A[7],B[7]\n1140 BEGIN\n1150   IF MEM($3F,$00)=0\n1160     THEN ROMMEM\n1170     ELSE MEMROM\n1180 END\n1190 %\n1200 % ROM -> MEM\n1210 %\n1220 ROMMEM\n1230 BEGIN\n1240   FOR I:=0 TO $F DO [\n1250     FOR J:=0 TO $FF DO [\n1260       BIN(MEM($40+I,J))\n1270       B[0]:=A[4] B[1]:=A[3]\n1280       B[2]:=A[6] B[3]:=A[1]\n1290       B[4]:=A[2] B[5]:=A[0]\n1300       B[6]:=A[7] B[7]:=A[5]\n1310       DEC\n1320       MEM($40+I,J):=W ]\n1330     SHOW ]\n1340   WRITE(0:CRLF)\n1350   FOR I:=0 TO 7 DO B[I]:=0\n1360   FOR I:=0 TO $F DO [\n1370     FOR J:=0 TO $FF DO [\n1380       BIN(I)\n1390       R:=A[0]\n1400       B[0]:=A[1] B[1]:=A[3]\n1410       B[2]:=A[2]\n1420       Q:=J/2    B[3]:=MOD\n1430       DEC\n1440       T:=LSR(J)+R*128\n1450       MEM($50+W,T):=MEM($40+I,J)]\n1460     SHOW ]\n1470 END\n1480 %\n1490 % MEM -> ROM\n1500 %\n1510 MEMROM\n1520 BEGIN\n1530   FOR I:=0 TO $F DO [\n1540     FOR J:=0 TO $FF DO [\n1550       BIN(MEM($40+I,J))\n1560       B[0]:=A[5] B[1]:=A[3]\n1570       B[2]:=A[4] B[3]:=A[1]\n1580       B[4]:=A[0] B[5]:=A[7]\n1590       B[6]:=A[2] B[7]:=A[6]\n1600       DEC\n1610       MEM($40+I,J):=W ]\n1620     SHOW ]\n1630   WRITE(0:CRLF)\n1640   FOR I:=0 TO 7 DO B[I]:=0\n1650   FOR I:=0 TO $F DO [\n1660     FOR J:=0 TO $FF DO [\n1670       BIN(I)\n1680       R:=A[3]\n1690       B[1]:=A[0] B[2]:=A[2]\n1700       B[3]:=A[1]\n1710       B[0]:=(J>127)/255\n1720       DEC\n1730       T:=ASL(J)+R\n1740       MEM($50+W,T):=MEM($40+I,J)]\n1750     SHOW ]\n1760 END\n1770 %\n1780 % DEC -> BIN\n1790 %\n1800 BIN(IN)\n1810 VAR I\n1820 BEGIN\n1830   FOR I:=7 DOWNTO 0 DO [\n1840     A[I]:=IN/128\n1850     IN:=ASL(IN) ]\n1860 END\n1870 %\n1880 % BIN -> DEC\n1890 %\n1900 DEC\n1910 VAR I,J,K\n1920 BEGIN\n1930   W:=0\n1940   FOR I:=0 TO 7 DO [\n1950     K:=1\n1960     IF I#0 THEN\n1970       FOR J:=1 TO I DO\n1980         K:=ASL(K)\n1990     W:=W+B[I]*K ]\n2000 END\n2010 %\n2020 % SHOW PROCESS\n2030 %\n2040 SHOW\n2050 BEGIN\n2060   WRITE(0:\".\")\n2070 END",
+            "reason": "Each TL/1 source row begins with its own increasing line number, including rows that lack a statement after the number. Preserve the printed sequence."
+          }
+        ]
       },
       "ls12": {
         "items": [
           "ls12"
         ],
-        "format": "tl"
+        "format": "tl",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1000 %==========================\n1010 %\n1020 % THIS PROGRAM CONVERTS\n1030 % HGR IMAGE TO CHAR PLOT\n1040 %\n1050 %==========================\n1130\n1140 FUNC\n1150   HSCRN\n1160 VAR\n1170   I,J,XH,XL,Y,SUM,CHAR\n1180 BEGIN\n1190   MEM($00,$E6):=$40\n1200   FOR I:=0 TO 63 DO [\n1210     Y:=I*3\n1220     FOR J:=0 TO 139 DO [\n1230       XL:=J*2\n1240       XH:=MHIGH\n1250       SUM:= HSCRN(XH,XL  ,Y  )\n1260            +HSCRN(XH,XL+1,Y  )\n1270            +HSCRN(XH,XL  ,Y+1)\n1280            +HSCRN(XH,XL+1,Y+1)\n1290            +HSCRN(XH,XL  ,Y+2)\n1300            +HSCRN(XH,XL+1,Y+2)\n1310       CASE SUM OF\n1320          6 CHAR:=' '\n1330          5 CHAR:='.'\n1340          4 CHAR:='-'\n1350          3 CHAR:='+'\n1360          2 CHAR:='?'\n1370          1 CHAR:='*'\n1380       ELSE CHAR:='B'\n1390       WRITE(0:ASCII(CHAR)) ]\n1400     WRITE(0:CRLF) ]\n1410 END\n1420 %\n1430 % HGR-SCRN ROUTINE\n1440 %\n1450 HSCRN(XH,XL,Y)\n1460 VAR\n1470   BASEH,BASEL,BYTE,BIT,DATA,I,OUT\n1480 BEGIN\n1490   CALL($F4,$11,Y)\n1500   BASEH:=MEM($00,$27)\n1510   BASEL:=MEM($00,$26)\n1520   IF XH=0\n1530     THEN BYTE:=XL/7\n1540     ELSE BYTE:=36+(XL+4)/7\n1550   BIT:=MOD\n1560   DATA:=MEM(BASEH,BASEL+BYTE)\n1570   FOR I:=0 TO BIT DO [\n1580     DATA:=LSR(DATA)\n1590     OUT:=0.ADC.0 ]\n1600   RETURN OUT\n1610 END",
+            "reason": "Each TL/1 source row begins with its own increasing line number, including rows that lack a statement after the number. Preserve the printed sequence."
+          }
+        ]
       },
       "ls13": {
         "items": [
@@ -1819,13 +1875,27 @@
         "items": [
           "ls14"
         ],
-        "format": "tl"
+        "format": "tl",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1000 PROC\n1010   UP,DOWN,LEFT,RIGHT\n1020 VAR\n1030   I,X1,Y1,X2,Y2,TEMP\n1040 ARRAY\n1050   LINE[39]\n1060 BEGIN\n1070   FOR I:=0 TO 191 DO [\n1080     CALL($F4,$11,I)\n1090     MEM($2E,I):=MEM($00,$27)\n1100     MEM($2F,I):=MEM($00,$26) ]\n1110   X1:=10\n1120   Y1:=60\n1130   X2:=30\n1140   Y2:=130\n1150   MEM($00,$E6):=$40\n1160   MEM($C0,$50):=0\n1170   MEM($C0,$57):=0\n1180   MEM($C0,$55):=0\n1190   FOR I:=1 TO X2-X1+1 DO RIGHT\n1200   FOR I:=1 TO X2-X1+1 DO LEFT\n1210   FOR I:=1 TO Y2-Y1+1 DO UP\n1220   FOR I:=1 TO Y2-Y1+1 DO DOWN\n1230   MEM($C0,$51):=0\n1240   MEM($C0,$54):=0\n1250 END\n1260 %------------------------------\n1270 UP\n1280 VAR I,J,L,M,N,O\n1290 BEGIN\n1300   FOR I:=X1 TO X2 DO\n1310     LINE[I]:=MEM(MEM($2E,Y1),MEM($2F,Y1)+I)\n1320   FOR I:=Y1 TO Y2-1 DO [\n1330     L:=MEM($2E,I)\n1340     M:=MEM($2F,I)\n1350     N:=MEM($2E,I+1)\n1360     O:=MEM($2F,I+1)\n1370     FOR J:=X1 TO X2 DO\n1380       MEM(L,M+J):=MEM(N,O+J) ]\n1390   FOR I:=X1 TO X2 DO\n1400     MEM(MEM($2E,Y2),MEM($2F,Y2)+I):=LINE[I]\n1410 END\n1420 %------------------------------\n1430 DOWN\n1440 VAR I,J,L,M,N,O\n1450 BEGIN\n1460   FOR I:=X1 TO X2 DO\n1470     LINE[I]:=MEM(MEM($2E,Y2),MEM($2F,Y2)+I)\n1480   FOR I:=Y2 DOWNTO Y1+1 DO [\n1490     L:=MEM($2E,I)\n1500     M:=MEM($2F,I)\n1510     N:=MEM($2E,I-1)\n1520     O:=MEM($2F,I-1)\n1530     FOR J:=X1 TO X2 DO\n1540       MEM(L,M+J):=MEM(N,O+J) ]\n1550   FOR I:=X1 TO X2 DO\n1560     MEM(MEM($2E,Y1),MEM($2F,Y1)+I):=LINE[I]\n1570 END\n1580 %------------------------------\n1590 LEFT\n1600 VAR I,J,L,M\n1610 BEGIN\n1620   FOR I:=Y1 TO Y2 DO [\n1630     L:=MEM($2E,I)\n1640     M:=MEM($2F,I)\n1650     TEMP:=MEM(L,M+X1)\n1660     FOR J:=X1 TO X2-1 DO\n1670       MEM(L,M+J):=MEM(L,M+J+1)\n1680     MEM(L,M+X2):=TEMP ]\n1690 END\n1700 %------------------------------\n1710 RIGHT\n1720 VAR I,J,K,L,M\n1730 BEGIN\n1740   FOR I:=Y1 TO Y2 DO [\n1750     L:=MEM($2E,I)\n1760     M:=MEM($2F,I)\n1770     TEMP:=MEM(L,M+X2)\n1780     FOR J:=X2 DOWNTO X1+1 DO\n1790       MEM(L,M+J):=MEM(L,M+J-1)\n1800     MEM(L,M+X1):=TEMP ]\n1810 END",
+            "reason": "Each TL/1 source row begins with its own increasing line number, including rows that lack a statement after the number. Preserve the printed sequence."
+          }
+        ]
       },
       "ls15": {
         "items": [
           "ls15"
         ],
-        "format": "tl"
+        "format": "tl",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1000 PROC\n1010   LEFT,RIGHT,UP,DOWN\n1020 VAR\n1030   Z,I,J,K,L,M,N,O,TEMP\n1040 ARRAY\n1050   BH[23],BL[23],LINE[39]\n1060 BEGIN\n1070   FOR I:=0 TO 2 DO\n1080     FOR J:=0 TO 7 DO [\n1090       BH[I*8+J]:=$4+J/2\n1100       K:=ASR(J)\n1110       K:=(0.ADC.0)*$80+I*$28\n1120       BL[I*8+J]:=K ]\n1130   FOR Z:=1 TO 40 DO LEFT\n1140   FOR Z:=1 TO 40 DO RIGHT\n1150   FOR Z:=1 TO 24 DO UP\n1160   FOR Z:=1 TO 24 DO DOWN\n1170 END\n1180 %------------------------------\n1190 LEFT\n1200 BEGIN\n1210   FOR I:=0 TO 23 DO [\n1220     L:=BH[I]\n1230     M:=BL[I]\n1240     TEMP:=MEM(L,M)\n1250     FOR J:=0 TO 38 DO\n1260       MEM(L,M+J):=MEM(L,M+J+1)\n1270     MEM(L,M+39):=TEMP ]\n1280 END\n1290 %------------------------------\n1300 RIGHT\n1310 BEGIN\n1320   FOR I:=0 TO 23 DO [\n1330     L:=BH[I]\n1340     M:=BL[I]\n1350     TEMP:=MEM(L,M+39)\n1360     FOR J:=39 DOWNTO 1 DO\n1370       MEM(L,M+J):=MEM(L,M+J-1)\n1380     MEM(L,M):=TEMP ]\n1390 END\n1400 %------------------------------\n1410 UP\n1420 BEGIN\n1430   FOR I:=0 TO 39 DO\n1440     LINE[I]:=MEM(BH[0],BL[0]+I)\n1450   FOR I:=0 TO 22 DO [\n1460     L:=BH[I]    M:=BL[I]\n1470     N:=BH[I+1]  O:=BL[I+1]\n1480     FOR J:=0 TO 39 DO\n1490       MEM(L,M+J):=MEM(N,O+J) ]\n1500   FOR I:=0 TO 39 DO\n1510     MEM(BH[23],BL[23]+I):=LINE[I]\n1520 END\n1530 %------------------------------\n1540 DOWN\n1550 BEGIN\n1560   FOR I:=0 TO 39 DO\n1570     LINE[I]:=MEM(BH[23],BL[23]+I)\n1580   FOR I:=23 DOWNTO 1 DO [\n1590     L:=BH[I]    M:=BL[I]\n1600     N:=BH[I-1]  O:=BL[I-1]\n1610     FOR J:=0 TO 39 DO\n1620       MEM(L,M+J):=MEM(N,O+J) ]\n1630   FOR I:=0 TO 39 DO\n1640     MEM(BH[0],BL[0]+I):=LINE[I]\n1650 END",
+            "reason": "Each TL/1 source row begins with its own increasing line number, including rows that lack a statement after the number. Preserve the printed sequence."
+          }
+        ]
       },
       "ls16": {
         "items": [
@@ -1844,7 +1914,14 @@
         "items": [
           "ls17"
         ],
-        "format": "tl"
+        "format": "tl",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1000 %==========================\n1010 %\n1020 % THIS PROGRAM CONVERTS\n1030 % HGR IMAGE TO CHAR PLOT\n1040 %\n1050 % 1987.9.10  LEE CHAN JIN\n1060 %\n1070 %--------------------------\n1080 %\n1090 % TO USE THIS PROGRAM\n1100 % FIRSTLY\n1110 %   BLOAD PIC.NAME,A$4000\n1120 % AND EXECUTE IT.\n1130 %\n1140 %==========================\n1150\n1160 PROC\n1170   XDRAW,INVERT\n1180 VAR\n1190   I,J,X1,Y1,X2,Y2,XH,XL,Y,SUM,CHAR\n1200 BEGIN\n1210   MEM($00,$E6):=$40 % HGR 2 PAGE\n1220   MEM($00,$E7):=1   % SCALE=1\n1230   MEM($00,$E8):=$00 % SHAPE TABLE\n1240   MEM($00,$E9):=$3E\n1250   MEM($3E,00):=1    % DATA\n1260   MEM($3E,01):=0\n1270   MEM($3E,02):=4\n1280   MEM($3E,03):=0\n1290   MEM($3E,04):=53\n1300   MEM($3E,05):=55\n1310   MEM($3E,06):=37\n1320   MEM($3E,07):=0\n1330   X1:=MEM($3F,$00)  % PRINT RANGE\n1340   Y1:=MEM($3F,$01)\n1350   X2:=MEM($3F,$02)\n1360   Y2:=MEM($3F,$03)\n1370   INVERT            % INVERT HGR\n1380   MEM($C0,$50):=0   % DISPLAY HGR\n1390   MEM($C0,$57):=0\n1400   MEM($C0,$55):=0\n1410   MEM($C0,$52):=0\n1420   FOR I:=Y1 TO Y2 DO [\n1430     Y:=I*3\n1440     FOR J:=X1 TO X2 DO [\n1450       XL:=J*2\n1460       XH:=MHIGH\n1470       XDRAW(1,XH,XL,Y)\n1480       SUM:=MEM($00,$EA)\n1490       CASE SUM OF\n1500          6 CHAR:=' '\n1510          5 CHAR:='.'\n1520          4 CHAR:='-'\n1530          3 CHAR:='+'\n1540          2 CHAR:='?'\n1550          1 CHAR:='*'\n1560       ELSE CHAR:='B'\n1570       WRITE(0:ASCII(CHAR)) ]\n1580     WRITE(0:CRLF) ]\n1590 END\n1600 %\n1610 % XDRAW\n1620 %\n1630 XDRAW(NO,XH,XL,Y)\n1640 VAR\n1650   TH,TL\n1660 BEGIN\n1670   CALL($F7,$30,0,1)\n1680   CALL($F4,$11,Y,XL,XH)\n1690   TL:=MEM($00,$1A)\n1700   TH:=MEM($00,$1B)\n1710   CALL($F6,$5D,0,TL,TH)\n1720 END\n1730 %\n1740 % INVERT HGR IMAGE\n1750 %\n1760 INVERT\n1770 VAR\n1780   I,J\n1790 BEGIN\n1800   FOR I:=$40 TO $5F DO\n1810     FOR J:=0 TO $FF DO\n1820       MEM(I,J):=COM(MEM(I,J))\n1830 END",
+            "reason": "Each TL/1 source row begins with its own increasing line number, including rows that lack a statement after the number. Preserve the printed sequence."
+          }
+        ]
       },
       "ls18": {
         "items": [
