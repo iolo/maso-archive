@@ -9993,3 +9993,9 @@ assembly listings. The DD and FD prefixes in article 0029 are separate
 DEFB source directives. Article 0006 spreads one explanatory comment
 across four complete instructions, each with its own operand. The
 April reader matched its preceding export.
+
+April 1985 articles 0001, 0025, 0038 and 0039. Reviewed 1,244
+boundaries across four assembly listings. The monitor's standalone
+SKIP row falls between completed word directives and symbol definitions.
+The function-key listing gives each keyword its own delimited DEFM
+string. The April reader export matched the preceding build.

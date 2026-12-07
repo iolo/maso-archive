@@ -26,7 +26,8 @@
         },
         "omit_rows": [
           "LNUM ADRS OBJECT   SOURCE STATEMENT"
-        ]
+        ],
+        "boundary_review": "Keep all 419 breaks. MONOP is a standalone entry label before PUSH HL. The standalone SKIP row follows the completed DEFW records and precedes the CR2 EQU definition."
       },
       "session": {
         "items": [
@@ -856,7 +857,8 @@
           "first": 0,
           "rows": 108,
           "prefix": "(?P<ordinal>\\d{4}) [0-9A-F]{4}(?: [0-9A-F]{2,8}(?= |$))? *"
-        }
+        },
+        "boundary_review": "Keep all 107 breaks. The POINT heading uses separately marked comment rows. Equates, labeled entry instructions and subsequent instructions have separate rows through the final JP and comment."
       },
       "test": {
         "items": [
@@ -1824,7 +1826,8 @@
         },
         "omit_rows": [
           "E LNUM ADRS OBJECT    SOURCE STATEMENT"
-        ]
+        ],
+        "boundary_review": "Keep all 366 breaks. Each DEFM keyword has its own delimited string. The byte directives, instructions and semicolon-marked comments each start separate rows."
       }
     },
     "0039": {
@@ -1847,7 +1850,8 @@
           "prefix": "(?P<ordinal>\\d{4}) [0-9A-F]{4}(?: [0-9A-F]{2,8}(?= |$))?",
           "source_column": 19,
           "object_continuations": 10
-        }
+        },
+        "boundary_review": "Keep all 352 breaks. Three separate jump instructions follow ORG. The version and credit text each occupy their own DEFM directive, and END follows the last jump."
       },
       "font": {
         "items": [
