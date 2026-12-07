@@ -8949,3 +8949,11 @@ the last command, and three Clipper listings end with explicit EOF
 comments. The trailing blanks remain Uncertain. A clean build verified
 every catalog download against the collection reader and accounted
 for every surviving internal newline.
+
+August 1991 catalog export boundary review finished for all 116 entries.
+Article 0020, Listing 4, had 50 outstanding makefile boundaries. Keep
+the individual macro assignments, targets and conditional tool calls.
+The debug and release branches repeat the same structure around the
+previously reviewed inline linker response files. A clean build matched
+every download to its reader entry and the collection projection. Exact
+catalog matches cover every surviving internal newline.

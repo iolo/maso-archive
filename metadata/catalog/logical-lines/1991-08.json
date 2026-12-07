@@ -1611,6 +1611,21 @@
             "decision": "Keep",
             "match": "debug: $(PROJ).exe\n    CV $(CVFLAGS) $(PROJ).exe $(RUNFLAGS)",
             "reason": "The target and its indented recipe start on separate rows. Each command occupies its own row."
+          },
+          {
+            "decision": "Keep",
+            "match": "PROJ = TEST\nPROJFILE = TEST\nDEBUG = 1\nPWBMAKE = pwbrmake\nNMAKE = nmake\nLINKER = link\nILINK = ilink\nLRF = echo > NUL\nBIND = bind\nRC = rc\nIMPLIB = implib\nLFLAGS_G = /NOI /NOE /BATCH\nLFLAGS_D = /CO /INC /FAR /PACKC\nLFLAGS_R = /EXE /FAR /PACKC\nMAPFILE_D = NUL\nMAPFILE_R = NUL\nCC = cl\nCFLAGS_G = /BATCH\nCFLAGS_D = /qc /Gi$(PROJ).mdt /Zr /Zi /Od\nCFLAGS_R = /Ot /Oi /Ol /Oe /Og /Gs\nLLIBS_R = /NOD:MLIBCE.lib xmm.lib\nLLIBS_D = /NOD:MLIBCE.lib xmm.lib\nASM = masm\nAFLAGS_R = /b63 /p /w2\nAFLAGS_D = /b63 /p /Wx /w2 /Zi /v\nOBJS = TEST.obj\nall: $(PROJ).exe\n.SUFFIXES: .c .obj\nTEST.obj : TEST.c xmm.h xmm.lib\n$(PROJ).bsc :\n$(PROJ).exe : $(OBJS)\n!IF $(DEBUG)",
+            "reason": "The makefile places each macro assignment, target, conditional directive and indented tool invocation on its own row. Debug and release branches repeat the same arrangement."
+          },
+          {
+            "decision": "Keep",
+            "match": "!ENDIF\n!IF $(DEBUG)\n    $(ILINK) -a -e \"$(LINKER) @$(PROJ).lrf\" $@\n!ELSE\n    $(LINKER) @$(PROJ).lrf\n!ENDIF\n.c.obj :\n!IF $(DEBUG)\n    $(CC) /c $(CFLAGS_G) $(CFLAGS_D) /Fo$@ $<\n!ELSE\n    $(CC) /c $(CFLAGS_G) $(CFLAGS_R) /Fo$@ $<\n!ENDIF\n.asm.obj :\n!IF $(DEBUG)\n    $(ASM) $(AFLAGS_D) $<;\n!ELSE\n    $(ASM) $(AFLAGS_R) $<;\n!ENDIF\nrun: $(PROJ).exe",
+            "reason": "The makefile places each macro assignment, target, conditional directive and indented tool invocation on its own row. Debug and release branches repeat the same arrangement."
+          },
+          {
+            "decision": "Keep",
+            "match": "    $(PROJ).exe $(RUNFLAGS)\ndebug: $(PROJ).exe",
+            "reason": "The makefile places each macro assignment, target, conditional directive and indented tool invocation on its own row. Debug and release branches repeat the same arrangement."
           }
         ]
       }
