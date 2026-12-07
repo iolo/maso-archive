@@ -1279,12 +1279,18 @@ def reviewed_passage_breaks(boundaries, lines, actual, expected):
     return []
 
 
-def indexed_keep_spans(labels, continuations=()):
+def indexed_keep_spans(labels, continuations=(), kept_blanks=()):
     """Keep boundaries between increasing labels aligned with the source index."""
     spans = []
     fragments = {item['export_row'] for item in continuations}
+    blanks = set(kept_blanks)
+    previous_label = None
     for row, (left, right) in enumerate(zip(labels, labels[1:]), 1):
-        if left is None or right is None or row in fragments or row + 1 in fragments or left >= right:
+        if row not in fragments and row not in blanks:
+            previous_label = left
+        if row + 1 in fragments:
+            continue
+        if row + 1 not in blanks and (previous_label is None or right is None or previous_label >= right):
             continue
         if spans and spans[-1]['last_row'] == row:
             spans[-1]['last_row'] += 1
@@ -1522,7 +1528,7 @@ def indexed_basic_inventory(folder):
                            archive=str(archive.with_name('corrections.json').relative_to(ROOT)),
                            export=str(path.relative_to(ROOT)), indexed_rows=len(expected),
                            export_rows=len(actual), first_different_row=mismatch,
-                           keep_indexed_basic_rows=indexed_keep_spans(actual, retained) if kind != 'label-difference' else [],
+                           keep_indexed_basic_rows=indexed_keep_spans(actual, retained, kept_blanks) if kind != 'label-difference' else [],
                            kind=kind, source_row_range=source_range, reviewed_blank_rows=kept_blanks, reviewed_continuations=retained)
 
 

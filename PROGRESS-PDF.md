@@ -10983,3 +10983,13 @@ recorded string joins reproduced the entire export. Its five blank
 rows occur inside the panels. Listing 4 retains the separately printed
 783 POKE after line 792. The rebuild also verified the archived assembly
 and fixed-form Fortran row indexes. All 7,756 reader comparisons passed.
+
+June 1984 retained-break reconciliation. All 152 exports have recorded
+decisions for their 4,262 retained breaks, including 42 Uncertain.
+When an indexed BASIC statement spans several retained rows, its
+opening label establishes the boundary before the next numbered
+statement. A continuation beginning with digits retains its existing
+decision. Separately reviewed blanks are located by their export rows.
+Across the indexed collection this identifies 440 additional Keep
+locations in 64 exports. All 478 indexed BASIC comparisons and all
+7,756 reader comparisons passed.
