@@ -4034,6 +4034,34 @@
           }
         ],
         "boundary_review": "Keep all 18 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 630 through 810."
+      },
+      "apple-before": {
+        "format": "txt",
+        "figure_panels": [
+          {
+            "region": "db129-apple-before",
+            "sha256": "4a665ddedffce44505eb2c5071a19cf71eebeec7e96d07ed480bc1a1979e6a6f",
+            "transcript": [
+              "0810- 85 22 A9 10 85 23 A5 4C",
+              "0818- 4C 00 00 00 00 00 08 05"
+            ]
+          }
+        ],
+        "boundary_review": "Keep the break from 0810 to 0818. Each addressed record has eight cells in the archived source_table_images index. The two tables describe distinct states."
+      },
+      "apple-after": {
+        "format": "txt",
+        "figure_panels": [
+          {
+            "region": "db129-apple-after",
+            "sha256": "2f0773215c74b3d706bc624f563a4e6ceefeedcf590ae984f8305c765ac8accc",
+            "transcript": [
+              "0810- 85 22 A9 10 85 23 A5 37",
+              "0818- 48 A9 87 85 36 A9 08 85"
+            ]
+          }
+        ],
+        "boundary_review": "Keep the break from 0810 to 0818. Each addressed record has eight cells in the archived source_table_images index. The two tables describe distinct states."
       }
     },
     "0040": {
@@ -21084,6 +21112,24 @@
           }
         ],
         "boundary_review": "Keep every printed row. The control headers and their bodies have distinct rows. Horizontal alignment is approximate. Each repeat assignment and its until condition occupy separate rows."
+      }
+    },
+    "0018": {
+      "combined-function-key": {
+        "blocks": [
+          "definition-steps-five-six"
+        ],
+        "block_kind": "prose",
+        "excerpt": "KEY 1, CHR$(160)+CHR$(161)+CHR$(162)\n+CHR$(163)",
+        "format": "bas",
+        "joins": [],
+        "logical_joins": [
+          {
+            "match": "KEY 1, CHR$(160)+CHR$(161)+CHR$(162)\n+CHR$(163)",
+            "replacement": "KEY 1, CHR$(160)+CHR$(161)+CHR$(162)+CHR$(163)"
+          }
+        ],
+        "boundary_review": "Join the fourth CHR$ term to the KEY 1 command. Step 6 assigns all four characters to one key. The trailing down arrow marks key entry."
       }
     }
   },

@@ -10691,3 +10691,14 @@ crop shows an asterisk on the final title-comment row. A closing
 parenthesis there remains unverified. The catalog retains the three
 source region IDs and crop digests. Verified all three exports against
 the rebuilt October reader projection. Execution is unverified.
+
+October 1984 article 0037, page 129. The before and after tables
+each have one Keep boundary from 0810 to 0818. Both exports use the
+eight cells per addressed row already recorded in source_table_images
+in the archived corrections. Each table retains its own crop reference.
+
+October 1984 article 0018, function-key definition step 6. Join the
+fourth CHR$ term to the KEY 1 command. The text explicitly assigns all
+four characters to the same key. The excerpt ends before the printed
+key-entry arrow. Compared this single-line export and both page 129
+tables with their October reader entries.
