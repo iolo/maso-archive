@@ -11957,6 +11957,176 @@
           }
         ]
       }
+    },
+    "0023": {
+      "address-book-initialization": {
+        "anchor": "listings-initialization-listing-caption",
+        "format": "bas",
+        "joins": [],
+        "panels": [
+          {
+            "region": "ab158-init-list",
+            "segment": "listings",
+            "sha256": "6418a1f38a0b24031a3869080807bfa4871496b8641420023833d2020767b8fd",
+            "lines": [
+              "100 REM",
+              "101 REM 초기화 프로그램",
+              "102 REM",
+              "105 CALL 752",
+              {
+                "rows": [
+                  "110 D$ = CHR$ (4):HC$ = CHR$ (1",
+                  "2)"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "120 BL$ = CHR$ (7):GF$ = \".GND\" +",
+                  "CHR$ (28)"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "130 OP$ = D$ + \"OPEN\":CL$ = D$ +",
+                  "\"CLOSE\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "140 RD$ = D$ + \"READ\":WR$ = D$ +",
+                  "\"WRITE\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "150 PRINT HC$; CHR$ (11); CHR$ (",
+                  "1);: INVERSE"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "160 PRINT \"   Data File 의   초기",
+                  "화 프로그램      \""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "170 NORMAL",
+              "180 PRINT",
+              {
+                "rows": [
+                  "190 PRINT \"주의) 이 프로그램은",
+                  "Data File의 자료를\""
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "200 PRINT \"     소거해 버리므로",
+                  "함부로 사용하지\""
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "210 PRINT \"     말기 바랍니다.\"",
+              "220 PRINT",
+              "230 INPUT \" PASS WORD : \";PW$",
+              {
+                "rows": [
+                  "240 IF PW$ < > \"박 승 운\" THEN PRINT",
+                  "BL$;BL$;: END"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "250 VTAB 11: HTAB 1: INPUT \" 초기",
+                  "화할 Data File의 이름 : \";DF",
+                  "$"
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              "260 WG$ = WR$ + DF$ + GF$ + \",R\"",
+              {
+                "rows": [
+                  "270 PRINT D$: PRINT OP$ + DF$ +",
+                  "\",L132\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "280 PRINT WR$ + DF$ + \",R0\"",
+              {
+                "rows": [
+                  "290 PRINT \"84/ 5/ 1\": PRINT 1: PRINT",
+                  "0"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "300 PRINT OP$ + DF$ + GF$ + \",L2",
+                  "1\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "310 PRINT WG$;0",
+              {
+                "rows": [
+                  "320 PRINT 0: PRINT \"^^^\": PRINT",
+                  "0: PRINT 20"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "330 FOR I = 1 TO 19",
+              "340 PRINT WG$;I",
+              {
+                "rows": [
+                  "350 PRINT 0: PRINT \"<<<\": PRINT",
+                  "0"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "360 NEXT I",
+              "400 PRINT CL$",
+              "410 END"
+            ]
+          }
+        ]
+      }
     }
   },
   "volume": "1984-10"
