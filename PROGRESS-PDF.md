@@ -7407,3 +7407,10 @@ prints the initial asterisks and filename on the same baseline in the
 right column. Joined them into one comment. The regenerated reader
 differed from the preceding export only at that header. The previously
 reviewed WITH join and the explicit REPLACE continuations are preserved.
+
+December 1987 cataloged reader exports, closing coverage check.
+Regenerated all 78 exports. All 71 multiline exports have boundary
+records, and seven exports have at most one line. Compared every
+reader entry with the pre-review December export after applying only
+the two verified SA-IB joins (the filename comment and the WITH
+keyword). The comparison matched in full.
