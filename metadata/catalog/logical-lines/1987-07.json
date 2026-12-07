@@ -860,19 +860,40 @@
         "items": [
           "sector1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "SECTOR EDITOR                      DISK A\n\n00- 00 00 00 00 00 00 00 00   @@@@@@@@\n08- 00 00 00 00 00 00 00 00   @@@@@@@@\n10- 00 00 00 00 00 00 00 00   @@@@@@@@\n18- 00 00 00 00 00 00 00 00   @@@@@@@@\n20- 00 00 00 00 00 00 00 00   @@@@@@@@\n28- 00 00 00 00 00 00 00 00   @@@@@@@@\n30- 00 00 00 00 00 00 00 00   @@@@@@@@\n38- 00 00 00 00 00 00 00 00   @@@@@@@@\n40- 00 00 00 00 00 00 00 00   @@@@@@@@\n48- 00 00 00 00 00 00 00 00   @@@@@@@@\n50- 00 00 00 00 00 00 00 00   @@@@@@@@\n58- 00 00 00 00 00 00 00 00   @@@@@@@@\n60- 00 00 00 00 00 00 00 00   @@@@@@@@\n68- 00 00 00 00 00 00 00 00   @@@@@@@@\n70- 00 00 00 00 00 00 00 00   @@@@@@@@\n78- 00 00 00 00 00 00 00 00   @@@@@@@@\n80- 14 FB 33 FB 33 FB B5 FC   T[3[3[5\\\n88- B5 FC 6F FE 6F FE 69 FE   5\\/^/^)^\n90- 69 FE 55 FE 55 FE 20 1B   )^U^U^ [\n98- AA D9 D4 A9 A8 1E BD 0B   *YT)(^=K\nA0- 0C A0 00 0C 0B 1D 0E 0F   L @LK]NO\nA8- 19 1E 1F 1C 00 7F 15 09   Y^_\\@?UI\nB0- 0B 5B 0C 5D 02 5C 0F 5F   K[L]B\\O_\nB8- 02 00 00 04 00 00 02 00   B@@D@@B@\nC0- AD 83 C0 AD 83 C0 8D 00   -.@-.@.@\nC8- C4 AD 81 C0 20 3F 0E 20   D-.@ ?N\nD0- 10 10 8D 81 C0 78 20 4A   PP..@8 J\nD8- FF 4C C0 03 00 20 00 E4   _L@C@ @D\nE0- 00 0A 00 CD 01 01 60 60   @J@MAA\nE8- 00 03 00 02 00 00 00 00   @C@B@@@@\nF0- C0 03 C0 03 A6 4C C0 03   @C@C&L@C\nF8- 4C C0 03 4C C0 03 C0 03   L@CL@C@C\n\nTRACK $00, SECTOR $5    DOS 3.3",
+            "reason": "Each address advances by eight from 00 through F8. The display title and track/sector footer delimit this sector."
+          }
+        ]
       },
       "sector2": {
         "items": [
           "sector2"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "SECTOR EDITOR                      DISK A\n\n00- C3 0C D6 C3 08 D6 7F 05   CLVCHV?E\n08- 54 55 52 42 4F 00 20 20   TURBO@\n10- 20 20 20 20 20 20 20 20   \n18- 43 4F 50 59 52 49 47 48   COPYRIGH\n20- 54 20 28 43 29 20 31 39   T (C) 19\n28- 37 39 2C 20 44 49 47 49   79, DIGI\n30- 54 41 4C 20 52 45 53 45   TAL RESE\n38- 41 52 43 48 20 20 00 00   ARCH  @@\n40- 00 00 00 00 00 00 00 00   @@@@@@@@\n48- 00 00 00 00 00 00 00 00   @@@@@@@@\n50- 00 00 00 00 00 00 00 00   @@@@@@@@\n58- 00 00 00 00 00 00 00 00   @@@@@@@@\n60- 00 00 00 00 00 00 00 00   @@@@@@@@\n68- 00 00 00 00 00 00 00 00   @@@@@@@@\n70- 00 00 00 00 00 00 00 00   @@@@@@@@\n78- 00 00 00 00 00 00 00 00   @@@@@@@@\n80- 00 00 00 00 00 00 00 00   @@@@@@@@\n88- 08 D3 00 00 5F 0E 02 18   HS@@_NBX\n90- 28 3E 20 C5 CD 8C D3 C1   (> EM.SA\n98- C9 3E 0D CD 93 D3 3E 0A   I>MM.S>J\nA0- 18 F1 C5 CD 99 D3 E1 7E   XQEM.SA>\nA8- B7 C8 23 E5 CD 8C D3 E1   7H#EM.SA\nB0- 18 F5 0E 0D 18 03 5F 0E   XUNMXC_N\nB8- 0E C3 05 00 0E 10 CD 05   NCE@NPME\nC0- 00 32 A7 DB 3C C9 AF 32   @2'[<I/2\nC8- A6 DB 11 86 DB 0E 0F 18   &[Q.[NOX\nD0- ED 11 86 DB 0E 11 18 E6   MQ.[NQXF\nD8- 0E 12 18 E2 0E 13 18 D9   NRXBNSXY\nE0- 11 86 DB 0E 14 CD 05 00   Q.[NTME@\nE8- B7 C9 0E 15 18 F7 0E 16   7INUXWNV\nF0- 18 CC 0E 17 18 C3 1E FF   XLNWXC^_\nF8- 0E 20 18 BD CD F6 D3 87   N X=MVS.\n\nTRACK $00, SECTOR $4    DOS 3.3",
+            "reason": "Each address advances by eight from 00 through F8. The display title and track/sector footer delimit this sector."
+          }
+        ]
       },
       "dirs": {
         "items": [
           "dirs"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A>DIR\nA: TURBO    COM : TLIST    COM\nA: TINST    COM : TURBO    MSG\nA: TINST    MSG : TURBOMSG OVR\nA: TINSTMSG OVR : TURBO    OVR\nA: TINST    DTA : STAT     COM\nA: E        PAS : CAT      COM\nA: BIRTH    DTA",
+            "reason": "The DIR command precedes the listing. Each output row begins with the drive identifier, including the final row containing only BIRTH.DTA."
+          }
+        ]
       },
       "erase1": {
         "items": [
@@ -890,7 +911,14 @@
         "items": [
           "sector3"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "SECTOR EDITOR                      DISK A\n\n00- 00 54 49 4E 53 54 4D 53   @TINSTMS\n08- 47 4F 56 52 00 00 00 1A   GOVR@@@Z\n10- 50 51 52 53 00 00 00 00   PQRS@@@@\n18- 00 00 00 00 00 00 00 00   @@@@@@@@\n20- 00 54 55 52 42 4F 20 20   @TURBO\n28- 20 4F 56 52 00 00 00 08    OVR@@@H\n30- 54 00 00 00 00 00 00 00   T@@@@@@@\n38- 00 00 00 00 00 00 00 00   @@@@@@@@\n40- 00 54 49 4E 53 54 20 20   @TINST\n48- 20 44 54 41 00 00 00 25    DTA@@@%\n50- 55 56 57 58 59 00 00 00   UVWXY@@@\n58- 00 00 00 00 00 00 00 00   @@@@@@@@\n60- 00 53 54 41 54 20 20 20   @STAT\n68- 20 C3 4F 4D 00 00 00 30    COM@@@0\n70- 5A 5B 5C 5D 5E 5F 00 00   Z[\\]^_@@\n78- 00 00 00 00 00 00 00 00   @@@@@@@@\n80- E5 45 20 20 20 20 20 20   EE\n88- 20 50 41 53 00 00 00 00    PAS@@@@\n90- 00 00 00 00 00 00 00 00   @@@@@@@@\n98- 00 00 00 00 00 00 00 00   @@@@@@@@\nA0- 00 43 41 54 20 20 20 20   @CAT\nA8- 20 C3 4F 4D 00 00 00 06    COM@@@F\nB0- 60 00 00 00 00 00 00 00    @@@@@@@\nB8- 00 00 00 00 00 00 00 00   @@@@@@@@\nC0- 1F 63 70 2F 6D 20 20 20   _#0/-\nC8- 20 73 79 73 00 00 00 60    393@@@\nD0- 80 81 82 83 84 85 86 87   ........\nD8- 88 89 8A 8B 00 00 00 00   ....@@@@\nE0- E5 42 49 52 54 48 20 20   EBIRTH\nE8- 20 44 54 41 00 00 00 01    DTA@@@A\nF0- 6A 00 00 00 00 00 00 00   *@@@@@@@\nF8- 00 00 00 00 00 00 00 00   @@@@@@@@\n\nTRACK $03, SECTOR $6    DOS 3.3",
+            "reason": "Each address advances by eight from 00 through F8. The display title and track/sector footer delimit this sector."
+          }
+        ]
       }
     },
     "0016": {
@@ -1348,7 +1376,14 @@
         "items": [
           "out"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "PATH=\nCOMSPEC=A:\\COMMAND.COM",
+            "reason": "Each output row starts with a distinct environment variable name and its equals sign."
+          }
+        ]
       },
       "ex": {
         "items": [
@@ -1360,13 +1395,27 @@
             "suffix": "〈RETURN〉",
             "count": 2
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "PATH=C:\\\nPROMPT DOS:",
+            "reason": "PATH and PROMPT are separate DOS commands."
+          }
         ]
       },
       "out2": {
         "items": [
           "out2"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "COMSPEC=A:\\COMMAND.COM\nPATH=C:\\\nPROMPT=DOS:",
+            "reason": "Each output row starts with a distinct environment variable name and its equals sign."
+          }
+        ]
       },
       "cmd": {
         "items": [
@@ -1524,6 +1573,13 @@
           {
             "suffix": "〈RETURN〉",
             "count": 2
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "PATH=C:\\〈RETURN〉    ← MV.BAT가 C의 루트 디렉토리에 있을 경우\nSET D1=C:\\\nSET D2=C:\\MS\\MSDATA\nSET D3=C:\\DOS\nSET D4=C:\\PROJECT",
+            "reason": "The PATH command precedes four separate SET commands assigning D1 through D4."
           }
         ]
       },

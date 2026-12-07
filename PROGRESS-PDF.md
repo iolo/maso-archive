@@ -7119,3 +7119,10 @@ examples. Keep the addressed instructions, numbered BASIC statements
 and console responses. In the DATA figure the quoted colon belongs
 inside line 10, and line 20 starts another DATA statement. All 20
 July reader outputs matched after regeneration.
+
+July 1987 articles 0015 and 0020, eight sector, directory and
+environment examples. Keep 120 boundaries. Each of the three sector
+displays advances from 00 to F8 in eight-byte steps. The directory
+listing repeats its drive identifier on each output row, and the
+environment examples separate variable assignments and commands.
+All 20 July reader outputs matched after regeneration.
