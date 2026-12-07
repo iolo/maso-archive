@@ -1341,6 +1341,645 @@
           "Line 1350 reads YELLOE SIDE. Line 1870 lies before the entry at 1880 called by line 1120. Both readings are preserved."
         ]
       }
+    },
+    "0033": {
+      "go-replay-full": {
+        "anchor": "closing",
+        "format": "bas",
+        "panels": [
+          {
+            "region": "gb222-code-left",
+            "sha256": "93f8ebd77a5b99c103f9b3f8e9ced4be0094ed4e15008e9fce34973ddf9d7781",
+            "lines": [
+              "10 PRINTCHR$(22)",
+              {
+                "rows": [
+                  "15 CLS:A$=CHR$(&H38)+CHR$(&H7C)+",
+                  "CHR$(&HFE)+CHR$(&HFE)+CHR$(&HFE)",
+                  "+CHR$(&H7C)+CHR$(&H38):B$=CHR$(&",
+                  "H38)+CHR$(&H44)+CHR$(&H82)+CHR$(",
+                  "&H82)+CHR$(&H82)+CHR$(&H44)+CHR$",
+                  "(&H38)"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              "20 FOR T=0TO200",
+              {
+                "rows": [
+                  "25 SCREEN0,0,5:LOCATE6,5:PRINT\"i",
+                  "f you want to put            aut",
+                  "omatically                   the",
+                  "n press the 'A'\":C$=INKEY$(0)"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              "30 IF C$=\"A\" OR C$<>\"\" THEN 45",
+              "35 NEXT",
+              "40 IF C$=\"\"THENC$=\"A\"",
+              "45 DIM N(300)",
+              "50 K=0:W=0:B=0:G=0",
+              "55 READ D",
+              "60 N(K)=D:IF D<-3THEN80",
+              "65 K=K+1",
+              "70 IF K>300 THEN285",
+              "75 GOTO55",
+              "80 SCREEN0,0,5:CLS"
+            ]
+          },
+          {
+            "region": "gb222-code-middle",
+            "sha256": "a293a4d79a9195cd0af9bf4f6e6f7211e7dc4497da30c08e52c7063cef2144d4",
+            "lines": [
+              "85 FORI=5TO185STEP10",
+              {
+                "rows": [
+                  "90 LINE(5,I)-(185,I),PSET,1:LINE",
+                  "(I,5)-(I,185),PSET,1"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "95 NEXT",
+              "100 FOR I=35TO155STEP60",
+              "105 FOR J=35TO155STEP60",
+              {
+                "rows": [
+                  "110 PSET(I-1,J-1,1):PSET(I+1,J+1",
+                  ",1):PSET(I+1,J-1,1):PSET(I-1,J+1",
+                  ",1)"
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              "115 NEXT:NEXT",
+              {
+                "rows": [
+                  "120 PATTERN(195,68),7,A$:LOCATE2",
+                  "6,5:PRINT\":\";B:PATTERN(195,80),7",
+                  ",B$:LOCATE26,6:PRINT\":\";W"
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "125 LOCATE24,8:PRINT\"A-auto\":PAT",
+                  "TERN(195,68),7,A$:PATTERN(195,80",
+                  "),7,B$:PATTERN(195,21),7,A$:PATT",
+                  "ERN(195,45),7,B$"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              "130 K=0",
+              "135 A=N(K)",
+              {
+                "rows": [
+                  "140 X=ABS((FIX(A/1000)-1)*10+2):",
+                  "Y=ABS(((FIX(A/10)-FIX(A/1000)*10",
+                  "0)-1)*10+8):S=FRAC(A/10)*10"
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              "145 IF S=0THEN155"
+            ]
+          },
+          {
+            "region": "gb222-code-right",
+            "sha256": "2ad7f6949df27a53c0dcc2438a8488368fa7f40d5182327ff80281d763e4b3ad",
+            "lines": [
+              {
+                "rows": [
+                  "150 IF S>.9ANDS<1.1THEN160:GOTO1",
+                  "65"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "155 LINE(197,47)-(199,47),PSET,0",
+                  ":LINE(197,23)-(199,23),PSET,1:GO",
+                  "TO165"
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "160 LINE(197,47)-(199,47),PSET,1",
+                  ":LINE(197,23)-(199,23),PSET,0"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "165 IFS>=1.8THEN 255",
+              "170 IF G=1THEN210",
+              "175 IFC$=\"A\"THEN435",
+              "180 K$=INKEY$(1)",
+              "185 IFK$=\"A\"THENC$=\"A\"",
+              "190 IF A=-1000 THEN 335",
+              "195 IF A=-2000 THEN 360",
+              "200 IF A<-3THEN 290",
+              "205 GOSUB 475",
+              "210 IF A=-1THEN405",
+              "215 IF A=-2THEN410",
+              {
+                "rows": [
+                  "220 IF X>190ORY>190ORX<2ORY<2THE",
+                  "N420"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "225 X1=FIX(A/1000):Y1=FIX(A/10)-",
+                  "FIX(A/1000)*100"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "230 LINE(X2+3,0)-(X2+3,4),PSET,0",
+                  ":LINE(X2+3,186)-(X2+3,191),PSET,",
+                  "0:LINE(0,Y2-3)-(4,Y2-3),PSET,0:L",
+                  "INE(186,Y2-3)-(191,Y2-3),PSET,0"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  ""
+                ]
+              }
+            ]
+          },
+          {
+            "region": "gb223-code-left",
+            "sha256": "8758f81dd92ad31fdff0a5253853df00b481c80a51c965cad7222f390236cd32",
+            "lines": [
+              {
+                "rows": [
+                  "235 LINE(X+3,1)-(X+3,3),PSET,1:L",
+                  "INE(X+3,187)-(X+3,190),PSET,1:LI",
+                  "NE(1,Y-3)-(3,Y-3),PSET,1:LINE(18",
+                  "7,Y-3)-(190,Y-3),PSET,1"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              "240 IF S=0THEN250",
+              {
+                "rows": [
+                  "245 PATTERN(X,Y),7,B$:LINE(X+3,Y",
+                  "-5)-(X+3,Y-1),PSET,0:LINE(X+1,Y-",
+                  "3)-(X+5,Y-3),PSET,0:PSET(X+2,Y-2",
+                  ",0):PSET(X+2,Y-4,0):PSET(X+4,Y-2",
+                  ",0):PSET(X+4,Y-4,0):LOCATE24,4:P",
+                  "RINT\"       \";LOCATE24,4:PRINTX1",
+                  ";Y1:X2=X:Y2=Y:GOTO280"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "250 PATTERN(X,Y),7,A$:LOCATE24,2",
+                  ":PRINT\"       \";LOCATE24,2:PRINT",
+                  "X1;Y1:X2=X:Y2=Y:GOTO280"
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "255 FORE=0TO-6STEP-1:LINE(X,Y+E)",
+                  "-(X+7,Y+E),PSET,0:NEXT"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "260 LINE(X+3,Y)-(X+3,Y-7),PSET,1",
+                  ":LINE(X,Y-3)-(X+8,Y-3),PSET,1:IF",
+                  "(X=32ORX=92ORX=152)AND(Y=38ORY=9",
+                  "8ORY=158)THENGOSUB415"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              "265 IFS>1.9ANDS<2.5  THEN275",
+              {
+                "rows": [
+                  "270 B=B+1:LOCATE27,5:PRINTB:GOTO",
+                  "280"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "275 W=W+1:LOCATE27,6:PRINTW",
+              "280 K=K+1:GOTO135",
+              {
+                "rows": [
+                  "285 SCREEN0,0,0:CLS:LOCATE2,2:PR",
+                  "INT\"CAN'T READ-LACK OF DIMENSION",
+                  "\":LOCATE2,4:PRINT\"Rewrite the nu",
+                  "mber              in 45  and  70",
+                  " \";LOCATE0,8:LIST45-70:END"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              "290 LOCATE24,0:PRINT\"no data\"",
+              {
+                "rows": [
+                  "295 LOCATE24,10:PRINT\"again?\":LO",
+                  "CATE24,11:PRINT\"Y-again\":LOCATE2",
+                  "4,12:PRINT\"N-not\":LOCATE24,13:PR",
+                  "INT\"E-end\""
+                ],
+                "separators": [
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              "300 K$=INKEY$(1):IF K$=\"Y\"THEN320",
+              "305 IF K$=\"N\"THEN50",
+              "310 IF K$=\"E\"THEN325",
+              "315 GOTO300",
+              "320 B=0:W=0:GOTO 80",
+              {
+                "rows": [
+                  "325 SCREEN0,0,0:LOCATE5,7:PRINT\"",
+                  "- you have many                 ",
+                  "    laborious  work             ",
+                  "          bye !!  bye !! -\""
+                ],
+                "separators": [
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              "330 END",
+              {
+                "rows": [
+                  "335 LOCATE0,7:PRINT\"  LOAD          ",
+                  "    ---  L            FROM BEGIN",
+                  "    ---  R            END       ",
+                  "    ---  E            AGAIN     ",
+                  "    ---  Y          \""
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              }
+            ]
+          },
+          {
+            "region": "gb223-code-middle",
+            "sha256": "da37181ace5050b8e67adc24e7310cfd2967e34633971160daa8efb712788dae",
+            "lines": [
+              {
+                "rows": [
+                  "340 K$=INKEY$(1):IF K$=\"L\"THEN 4",
+                  "00"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "343 IF K$=\"Y\"THEN 320",
+              "345 IF K$=\"E\"THEN325",
+              "350 IFK$=\"R\"THEN RUN",
+              "355 GOTO340",
+              {
+                "rows": [
+                  "360 LOCATE0,7:PRINT\"  FROM BEGIN",
+                  "    ---  R            END       ",
+                  "    ---  E            AGAIN     ",
+                  "    ---  Y         \""
+                ],
+                "separators": [
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "365 K$=INKEY$(1):IF K$=\"E\"THEN38",
+                  "5"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "370 IFK$=\"R\"THEN RUN",
+              "375 IFK$=\"Y\"THEN320",
+              "380 GOTO365",
+              {
+                "rows": [
+                  "385 CLS:LOCATE5,6:PRINT\"you have",
+                  " been mastered\":LOCATE8,7:PRINT\"",
+                  "this study \";LOCATE8,9:PRINT\"Goo",
+                  "d luck in your life\":LOCATE5,13:",
+                  "PRINT\"= Be ambitious =\""
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              "390 FOR T=1TO10000:NEXT",
+              "395 CLS:END",
+              "400 LOAD:RUN",
+              "405 G=1:K=K+1:GOTO135",
+              "410 G=0:K=K+1:GOTO135",
+              {
+                "rows": [
+                  "415 PSET(X+2,Y-2,1):PSET(X+2,Y-4",
+                  ",1):PSET(X+4,Y-2,1):PSET(X+4,Y-4",
+                  ",1):RETURN"
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              "420 FOR T=1TO10:BEEP:NEXT",
+              {
+                "rows": [
+                  "425 CLS:LOCATE4,5:PRINT\"DATA INP",
+                  "UT MISSING\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "430 FOR I=1TO3000:NEXT:END",
+              "435 LOCATE30,8:PRINT\"*\"",
+              "440 FOR TT=1TO85",
+              "445 FORT=1TO170:NEXT",
+              "450 C$=INKEY$(0)",
+              "455 IFC$<>\"\"THEN470",
+              "460 NEXT",
+              "465 C$=\"A\":GOTO190",
+              "470 LOCATE30,8:PRINT\" \":GOTO190",
+              {
+                "rows": [
+                  "475 SOUND0,50:SOUND1,1:SOUND6,10",
+                  ":SOUND7,20:SOUND8,30:SOUND11,200",
+                  ":SOUND12,2:SOUND13,9:RETURN"
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "500 DATA 16040,4031,16170,3161,5",
+                  "170,17151,17130,12171,16150,1616",
+                  "1,15160,17161,16140,15171,17170,",
+                  "18171,18180,15181,18160,14161,15",
+                  "150,7171,7160,8171,8160,6161,415",
+                  "0,6171,5160,6151,3150,3181,4180,",
+                  "2151,2140,2171"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "510 DATA 1150,1161,2160,2152,171",
+                  "81,19170,18172,2151,2163,1140,31",
+                  "31,2160,2152,16181,18170,2151,21",
+                  "63,3140,5131,3110,3091,3120,2131",
+                  ",4130,4121,4140,4111,5140,3101,6",
+                  "130,2111,6030,10041,4040,3041,30",
+                  "30,3021,2030,5041"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              }
+            ]
+          },
+          {
+            "region": "gb223-code-right",
+            "sha256": "d856fd8737ea5bd285d8539c9f78116ccc656dfb23d6f6534be9c9c516968c8f",
+            "lines": [
+              {
+                "rows": [
+                  "520 DATA 4050,5031,2020,2051,402",
+                  "0,5021,3010,3022,5051,12030,1205",
+                  "1,14030,7121,5110,7131,5120,5132",
+                  ",4101,1180,12131,17060,13101,120",
+                  "70,12091,10070,11031,12040,11051",
+                  ",14070,14051,9090,15031,16030,10",
+                  "061,11060,9061,9070"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "530 DATA 9111,8110,9121,8060,807",
+                  "1,7070,8081,7080,8091,8050,8041,",
+                  "7040,8031,6020,8101,9050,10051,5",
+                  "010,5061,15070,7051,7060,13021,1",
+                  "4020,12021,13140,12141,3060,2061",
+                  ",3070,2071,5070,4061,3080,3051,4",
+                  "043,4053,2080,6051"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "540 DATA 6090,5081,7110,5091,407",
+                  "0,6071,6080,6061,5100,4091,7140,",
+                  "6141,8120,8131,9130,6111,7100,61",
+                  "21,6100,5131,6133,9100,6131,9080",
+                  ",11111,1130,2121,3113,3123,6180,",
+                  "7181,12110,11101,11120,10131,111",
+                  "30,10121,11140"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "550 DATA 12151,12120,14121,9140,",
+                  "10141,10150,10111,11150,9151,131",
+                  "30,6191,4190,13121,12160,13151,1",
+                  "3160,14151,14170,14141,13170,111",
+                  "61,11170,10161,12180,12172,10171",
+                  ",10180,9181,15100,2181,2160,2152",
+                  ",14181,13180,2151,2163"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "560 DATA 9160,9171,2160,2152,101",
+                  "91,1170,1162,11181,10183,15130,1",
+                  "4131,13133,13143,17190,12191,141",
+                  "90,12171,11173,13050,13061,11170",
+                  ",12172,9041,7090,8072,8082,8092,",
+                  "8102,12171,11173,14110,13111,111",
+                  "70,12172,15021,15040"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "570 DATA 12171,11173,13040,14011",
+                  ",14060,13191,12163,13163,13173,1",
+                  "4173,13183,12183,8010,10021,1301",
+                  "0,12011,13013,16020,15121,10010,",
+                  "9021,9010,7031,7010,6041,7043,16",
+                  "110,16121,17120,16131,17140,1511",
+                  "1,15090,15011,-9"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "580 DATA -1,4021,5021,6021,7020,",
+                  "3030,4031,6031,7030,2041,3041,40",
+                  "40,5041,6040,7040,2051,3050,4050",
+                  ",5050,1061,2060,2070,4070,-2"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "590 DATA 2030,2021,1020,3021,103",
+                  "0,-1000"
+                ],
+                "separators": [
+                  ""
+                ]
+              }
+            ]
+          }
+        ],
+        "notes": [
+          "The final 3, 1 and 5 fragments of lines 230, 335 and 510 respectively occupy the beginning of the following panel. Line 510 continues the numeric value 3131 across columns.",
+          "Display-string spacing in lines 25, 285, 325, 335 and 360 is inferred from the printed character grid. Line 580 is faded, particularly the digits following 7030."
+        ]
+      }
     }
   },
   "volume": "1984-10"
