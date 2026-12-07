@@ -685,6 +685,13 @@
             "match": "인덱스 화일의\n        화일 핸들",
             "replacement": "인덱스 화일의 화일 핸들"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "int InsKey(f, key, ref) :\nint f : /* 새로운 키(Key)를 삽입하고자 하는 인덱스 화일의 화일 핸들 */\nchar *key : /* 삽입하고자 하는 인덱스 문자열 */\nlong ref : /* 데이타 화일에서 이 키를 갖고 있는 데이타의 위치 */",
+            "reason": "The function header precedes separate typed rows for the file handle, key and data reference. Each parameter carries its own field description."
+          }
         ]
       },
       "a-p227-del-declaration": {
@@ -701,6 +708,13 @@
             "match": "데이타의 위\n                   치 */",
             "replacement": "데이타의 위치 */"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "선 언 : int DelKey(f, key, ref) :\n        int f : /* 삭제하고자 하는 키가 있는 인덱스 화일의 화일 핸들 */\n        char *key : /* 삭제하고자 하는 인덱스 문자열 */\n        long ref : /* 데이타 화일에서 이 키를 갖고 있는 데이타의 위치 */",
+            "reason": "The function header precedes separate typed rows for the file handle, key and data reference. Each parameter carries its own field description."
+          }
         ]
       },
       "a-p227-list1-code": {
@@ -708,14 +722,38 @@
           "a-p227-list1-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "int InsKey(f, Key, DataRef)\nint f:\nchar *Key:\nRPTR DataRef:\n{\n    BNODE node:\n    RPTR  node_no:\n    int   KeyNo:\n    if (ROOT(f)==(RPTR)0)\n    then {\n            node_no=get_node(f, &node):\n            KeyNo=1:\n            ROOT(f)=(RPTR)1:\n            node.leaf=TRUE:\n        }\n    else find_node(f, &node, Key, &node_no, &KeyNo):\n    ins_node(f, &node, KeyNo, Key, DataRef):\n    write_node(f, node_no, &node):\n    if (isoverflow(f, &node)),\n    then Splite(f, nodo_no, &node):\n    bheader[f].incount++:\n}   /* end InsKey */",
+            "reason": "The function header precedes separate typed rows for the file handle, key and data reference. The body gives each node update its own statement."
+          }
+        ]
       },
       "b-p232-list2-code": {
         "blocks": [
           "b-p232-list2-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "int DelKey(f, Key, DataRef)\nint f;\nchar *Key;\nRPTR DataRef;\n{\n    BNODE node;\n    RPTR  NodeNo;\n    int   KeyNo;\n    int   flag=FALSE;\n    char  *cp;\n    RPTR  *np;\n    if (ROOT(f)==(RPTR)0) then return(ERROR);\n    else find_node(f, &node, Key, &NodeNo,\n                   &KeyNo);\n    while (1) {\n        cp=CP(f, KeyNo, &node);\n        np=NP(f, KeyNo, &node);\n        if (strcmp(cp, Key)==0) then {\n            if (*np==DataRef) then {\n                flag=OK;\n                break;\n        } else if (KeyNo<node.count) then\n                   KeyNo++;\n          else if (node.right==0) then break;\n          else {\n                   NodeNo=read_node(f, node.right,\n                                    &node);\n                   KeyNo=1;\n            }\n        } else break;\n    }\n    if (flag==OK)\n    then del_node(f, &node, KeyNo);\n    else return (ERROR);\n    write_node(f, NodeNo, &node);\n    if (isunderflow(f, &node)) then flag=merge(f,",
+            "reason": "The parameter declarations occupy separate rows. Continuation arguments to find_node and read_node align under the first argument."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "    if (isunderflow(f, &node)) then flag=merge(f,\n        NodeNo, &node);",
+            "reason": "On page 232 the merge call reaches the edge of the listing box. Its remaining arguments start one indentation level in, consistent with either a deliberate continuation or column fit."
+          },
+          {
+            "decision": "Keep",
+            "match": "        NodeNo, &node);\n    if (flag==OK) then {\n        bheader[f].incount--;\n        return(OK);\n    } else return(ERROR);\n}   /* end DelKey */",
+            "reason": "The completed call precedes a separate flag test, decrement and return."
+          }
+        ]
       }
     },
     "0015": {

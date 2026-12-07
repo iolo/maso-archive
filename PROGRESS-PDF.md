@@ -7530,3 +7530,10 @@ SEMI_COL argument to make_print_code and the label offset added to
 SEMI_CODE. Figure 3 preserves four numbered BASIC rows followed by
 a separate four-row session. The regenerated August reader differed
 only at the four listing 1 joins.
+
+August 1991 article 0014, the InsKey and DelKey declarations and
+listings. Keep 67 boundaries. The arguments in the continued find_node
+and read_node calls align with the first argument. Page 232 places
+the merge call at the column edge and indents its continuation one
+level. That boundary remains Uncertain. The regenerated August
+reader matched the prior export byte for byte.
