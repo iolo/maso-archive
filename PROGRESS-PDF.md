@@ -8104,3 +8104,12 @@ the instruction bytes have no row addresses. Their original terminal
 boundaries remain Uncertain. Checked the full July reader export with
 only the stack pointer join applied. The two modem commands in article
 0041 and the Close call in article 0056 each occupy a single row.
+
+Collection reader build after the July 1995 exception-report pass.
+Rebuilt the volunteer reader from the paper listing recipes and ran the
+reader coverage audit. All 7,741 exports matched their reader text.
+The audit also indexed 12,830 figures, eight reviewed tables and 15
+addressed prose blocks. Compared the March 1993, March 1995 and July
+1995 article projections in the combined build with their separately
+verified volume exports. This checks delivery of the recorded decisions;
+the editorial review of individual boundaries continues.
