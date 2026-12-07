@@ -578,19 +578,40 @@
         "items": [
           "edit1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "031   min(ROW,ROW,ROW) min(COL,COL,COL) min(LEN,LEN,LEN) min(INTEGER,INTEGER,INTEGER)\n047   writelist(_,_,[]).\n048   writelist(LI,ANTKOL,[H!T]):-\n049     field_str(LI,0,ANTKOL,H),\n050     LI1=LI+1,\n051     writelist(LI1,ANTKOL,T).\n052\n053   min(X,Y,X):-X<=Y,!.\n054   min(_,X,X).",
+            "reason": "Each row has its own printed line number. Gaps between numbers preserve the selected source order."
+          }
+        ]
       },
       "edit2": {
         "items": [
           "edit2"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "013   nondeterm tempstatus(ATTR,STRING)\n014   removestatus\n015   refreshstatus\n025   tempstatus(ATTR,TXT):-makestatus(ATTR,TXT).\n026   tempstatus(_,_):-removestatus,fail.\n027\n028   removestatus:-\n029     shiftwindow(OLD),\n030     shiftwindow(83), removewindow,\n031     shiftwindow(OLD).\n032\n033   refreshstatus:-\n034     shiftwindow(OLD),\n035     shiftwindow(83),\n036     shiftwindow(OLD).",
+            "reason": "Each row has its own printed line number. Gaps between numbers preserve the selected source order."
+          }
+        ]
       },
       "edit3": {
         "items": [
           "edit3"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "021   nondeterm lineinput_repeat(ROW,COL,LEN,ATTR,ATTR,STRING,STRING,STRING)\n022   nondeterm lineinput_repeat1(ROW,COL,LEN,ATTR,ATTR,STRING,STRING,STRING,STRING)\n023   lineinput1(ROW,COL,LEN,ATTR,ATTR,STRING,STRING,STRING,KEY)\n044   lineinput_leave(ROW,COL,LEN,WATTR,FATTR,CONSTTXT,OLDTXT,NEWTXT):-\n045     lineinput1(ROW,COL,LEN,WATTR,FATTR,CONSTTXT,OLDTXT,NEWTXT,KEY),\n046     not(KEY=esc),!.\n047   lineinput_leave(_,_,_,_,_,_,_,_):-removewindow,fail.\n048\n049 /* A fail will cause backtracking to lineinp_repeat and a new lineinput\n050     will be displayed */\n051   lineinput_repeat(ROW,COL,LEN,WATTR,FATTR,CONSTTXT,OLDTXT,NEWTXT):-\n052     lineinput1(ROW,COL,LEN,WATTR,FATTR,CONSTTXT,OLDTXT,NEWTXT1,KEY),\n053     not(KEY=esc),!,\n054     lineinput_repeat1(ROW,COL,LEN,WATTR,FATTR,CONSTTXT,OLDTXT,NEWTXT1,NEWTXT).\n055   lineinput_repeat(_,_,_,_,_,_,_,_):-removewindow,fail\n056\n057   lineinput_repeat1(_,_,_,_,_,_,_,TXT,TXT).\n058   lineinput_repeat1(ROW,COL,LEN,WATTR,FATTR,CONSTTXT,OLDTXT,_,NEWTXT):-\n059     removewindow,\n060     lineinput_repeat(ROW,COL,LEN,WATTR,FATTR,CONSTTXT,OLDTXT,NEWTXT).",
+            "reason": "Each row has its own printed line number. Gaps between numbers preserve the selected source order."
+          }
+        ]
       },
       "c1": {
         "items": [
@@ -633,7 +654,14 @@
           "basic"
         ],
         "format": "BAS",
-        "basename": "CODEMAKE"
+        "basename": "CODEMAKE",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 DIM CH(31), JU(31), JO(31)\n100 I = I + 1\n110 READ N\n120 IF N < 0 THEN 150\n130 CH(I) = N\n140 GOTO 100\n150 J = J + 1\n160 READ N\n170 IF N < 0 THEN 200\n180 JU(J) = N\n190 GOTO 150\n200 K = K + 1\n210 READ N\n220 IF N < 0 THEN 250\n230 JO(K) = N\n240 GOTO 200\n250 INPUT \"filename: \"; F$\n260 OPEN F$ FOR OUTPUT AS #1\n270 FOR A = 2 TO I-1\n280 FOR B = 1 TO J-1\n290 FOR C = 1 TO K-1\n300 FB = 128 + CH(A)*4 + (JU(B) AND 24)/8\n310 SB = (JU(B) AND 7)*32 + JO(C)\n320 PRINT #1, CHR$(FB);\n330 PRINT #1, CHR$(SB); \" \";\n340 COUNT = COUNT + 3\n350 IF COUNT > 59 THEN PRINT #1, \" \" : COUNT = 0\n360 NEXT\n370 NEXT\n380 NEXT\n390 CLOSE #1\n1000 DATA 1, 2, 3, 4, 5, 6, 7, 8,\n1010 DATA 9, 10, 11, 12, 13, 14, 15, 16,\n1020 DATA 17, 18, 19, 20, -1\n1030 DATA 2, 3, 4, 5, 6, 7, 10, 11\n1040 DATA 12, 13, 14, 15, 18, 19, 20, 21\n1050 DATA 22, 23, 26, 27, 28, 29, -1\n1060 DATA 1, 2, 3, 4, 5, 6, 7, 8\n1070 DATA 9, 10, 11, 12, 13, 14, 15, 16\n1080 DATA 17, 19, 20, 21, 22, 23, 24, 25\n1090 DATA 26, 27, 28, 29, -1",
+            "reason": "Each row has its own printed line number. Gaps between numbers preserve the selected source order."
+          }
+        ]
       },
       "CONVERT-erratum": {
         "format": "PRO",

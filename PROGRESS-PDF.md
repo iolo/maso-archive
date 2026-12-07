@@ -6196,3 +6196,13 @@ start with the project directive followed by the shared definitions
 include on its own row. Both reverse examples preserve a separate
 row for each complete clause. Regeneration reproduced all 16 March
 reader article projections.
+
+November 1987 article 0036 and December 1987 article 0017, Hangul
+conversion listings and erratum. The CONVERT and CODEMAKE Prolog
+sources and PULLDOWN include have 600, 103 and 242 checked printed
+ordinals. The three edit excerpts and the BASIC code maker have 85
+individually numbered rows. Keep the December erratum's break between
+its two retract calls. Substituting those two rows for the single
+specified row reproduces the entire 601-row corrected CONVERT export.
+All 31 reader article projections regenerated exactly. This accounts
+for the last four of the 68 reader-linked PRO downloads.
