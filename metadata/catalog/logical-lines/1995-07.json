@@ -51,7 +51,14 @@
           "d-bison-run"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "% bison calc.y\n% cc -o calc calc.tab,c -lm\n% calc\n4 + 4.5 - (34/(8*3+-3))\n    6.880952381\n-56 + 2\n    -54\n3 ^ 2\n    9",
+            "reason": "Three prompted commands precede the calculator session. Each expression is followed by its separately indented numeric result."
+          }
+        ]
       },
       "d-calc-code": {
         "blocks": [
@@ -139,14 +146,28 @@
           "d-flex-code"
         ],
         "format": "l",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "  int num_lines = 0, num_chars = 0;\n%%\n\\n  ++num_lines; ++num_chars;\n.  ++num_chars;\n%%\nmain()\n{\n  yylex();\n  printf(\"#of lines = %d, #of chars = %d\\n\",\n    num_lines, num_chars);\n}",
+            "reason": "The two percent-pair delimiters separate declarations, rules and C code. Each pattern and its actions share a row. The printf argument list continues on the indented row after the format string."
+          }
+        ]
       },
       "d-flex-run": {
         "blocks": [
           "d-flex-run"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "% flex test.l\n% cc -o test lex.yy.c -lfl\n% ./test\nSeo Young Jin\nWoo Eun A\n^D\n#of lines = 2, #of chars = 24\n%",
+            "reason": "The prompts introduce generator, compiler and execution commands. Two typed input lines precede the end-of-input marker and the count report."
+          }
+        ]
       },
       "d-diff-command": {
         "blocks": [

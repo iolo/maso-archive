@@ -1020,14 +1020,28 @@
           "c-p266-lsystem-code"
         ],
         "format": "l",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "RevKoch { : Na Wonkyu\n: Sample L-System data for Microsoftware by [avicom]\n  Angle 6             : 60 degree for a turn\n  Axiom F--F--F       : Right triangle\n  F=F-F++F-F          : replacement\n}",
+            "reason": "Angle, Axiom and the replacement rule each begin a separate row with their own comment. The standalone colon introduces the introductory comment."
+          }
+        ]
       },
       "c-p266-testpt-code": {
         "blocks": [
           "c-p266-testpt-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "testpt() {            : Fractint testpt() demo\n                      : Classical fractal showing LastSqr speedup\n  z=Pixel,z=Sqr(z):   : Start with z**2 to initialize LastSqr\n  z=z+Pixel\n  z=Sqr(z)\n  LastSqr<=4          : Use LastSqr instead of recalculating\n}",
+            "reason": "The introductory comment, initialization, iteration statements and LastSqr test occupy separate rows. Each trailing explanation belongs to its statement."
+          }
+        ]
       },
       "c-p267-formula-code": {
         "blocks": [

@@ -6058,3 +6058,13 @@ the semicolon continuation before the dBASE FOR condition. Page 190's
 SQL example retains its reviewed join inside tbl_B.fld_B1. The FROM,
 WHERE and AND rows stay separate. Regeneration reproduced all 16
 March reader article projections.
+
+December 1992 article 0016 and July 1995 article 0017. The RevKoch
+L-system and testpt fractal formula retain 11 internal breaks. The
+other 23 December article exports occupy one row each. In July the
+Flex rules keep both newline-counting actions on the same row, and
+the indented printf arguments follow the format string. The Flex and
+Bison command transcripts preserve inputs and results on separate
+rows. The Bison grammar already has 54 verified printed row numbers,
+including one shared by the opening comment and prologue marker.
+Regeneration reproduced all 45 reader article projections.
