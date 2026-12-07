@@ -6301,3 +6301,13 @@ definitions have separate numbers 520 and 530, and August DATA rows
 1350 and 1360 each begin a complete record. The decision preserves
 these separators without treating them as additional paper source
 statements. All 83 reader article projections regenerated exactly.
+
+December 1983 article 0023, element table on page 108. Join the
+apparent 11824 row to DATA line 1210. The scan shows the numeric
+field following Praseodymium and the comma-separated Promethium,
+Protactinium and Samarium entries continuing before line 1220.
+The numeric text remains as transcribed. In December 1983 article
+0035, July 1985 article 0040 and December 1985 articles 0015 and
+0039, keep the separately numbered rows, including a bare 1110 and
+the numbered MAIN heading. Only the element-table article changed
+among the 81 regenerated reader projections.
