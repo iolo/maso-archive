@@ -70,7 +70,19 @@
           "prefix": "^(?P<ordinal>\\d+):",
           "first": 1,
           "rows": 54
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "007:%left '-' '+'\n008:%left '*' '/'\n009:%left NEG  /* negation--unary minus */\n010:%right '^'  /* exponentiation */",
+            "reason": "Each precedence declaration starts its own directive. The two binary operator pairs, unary negation and exponentiation occupy successive levels."
+          },
+          {
+            "decision": "Keep",
+            "match": "020:exp: NUM  { $$ = $1; }\n021:    | exp '+' exp  { $$ = $1 + $3; }\n022:    | exp '-' exp  { $$ = $1 - $3; }\n023:    | exp '*' exp  { $$ = $1 * $3; }\n024:    | exp '/' exp  { $$ = $1 / $3; }\n025:    | '-' exp %prec NEG { $$ = -$2; }\n026:    | exp '^' exp  { $$ = pow ($1, $3); }\n027:    | '(' exp ')'  { $$ = $2; }\n028:;",
+            "reason": "Each vertical bar introduces a grammar alternative with its own action. The semicolon closes the production on the following row."
+          }
+        ]
       },
       "d-step2-command": {
         "blocks": [
@@ -98,14 +110,28 @@
           "d-gdb-mode-session"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "(gdb) b main\n...\n(gdb) r",
+            "reason": "The omission row separates two debugger prompts, each with a distinct command."
+          }
+        ]
       },
       "d-autoconf-command": {
         "blocks": [
           "d-autoconf-command"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "./configure\nmake\nmake install",
+            "reason": "Configuration, compilation and installation each occupy a separate shell command line."
+          }
+        ]
       },
       "d-make-code": {
         "blocks": [
@@ -195,7 +221,14 @@
           "e-gawk-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "ls -l | awk '$5 == \"Jul\" { sum += $4 }\n              END { print sum }'",
+            "reason": "The quoted awk program places its END action on a separate indented row after the record action."
+          }
+        ]
       },
       "e-box-tar-syntax": {
         "blocks": [

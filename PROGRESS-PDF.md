@@ -8088,3 +8088,11 @@ declarations repeat all five field boundaries, and the initialization
 routine assigns each graph coordinate separately. Verified six Keep
 records and compared the full July reader export byte for byte with
 the preceding build.
+
+July 1995 article 0017, Bison calculator and GNU tool examples.
+Kept the distinct precedence directives, the calculator alternatives
+and their actions, and the production terminator. The awk example
+places its END action on a separate row inside the quoted program.
+Recorded these and the shell and debugger command boundaries in five
+Keep records. The full July reader export matched the previous build
+byte for byte.
