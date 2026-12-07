@@ -10041,3 +10041,13 @@ consecutive assembler source ordinals across six listings (2,369 source
 rows). Articles 0033 and 0034 each contain one additional row of object
 bytes belonging to the preceding statement. The reader export matched
 the preceding June build byte for byte.
+
+June 1985 catalog check. The twelve listing entries without a boundary
+decision each export a single row, including the :L command and monitor
+entry in articles 0039 and 0041. They have no internal break to classify.
+
+July 1985 numbered assembler listings. Verified 3,624 source rows in
+sixteen listings and excerpts against the printed ordinals. Eighty
+additional object-code rows continue their preceding statements. Article
+0003 passes from ordinal 165 to 167 in the restored evidence. The July
+reader export matched its pre-review build byte for byte.

@@ -540,7 +540,8 @@
           "rows": 1050,
           "source_column": 20,
           "object_continuations": 5
-        }
+        },
+        "boundary_review": "Keep the boundaries between the 1050 numbered source rows (0 through 1049). The 5 extra object-code rows continue the preceding statements."
       }
     },
     "0003": {
@@ -558,7 +559,8 @@
           "missing_ordinals": [
             166
           ]
-        }
+        },
+        "boundary_review": "Keep the boundaries between the 1244 numbered source rows (0 through 1244). The restored sequence goes directly from 165 to 167. The 3 extra object-code rows continue the preceding statements."
       },
       "hex-181-3-1": {
         "items": [
@@ -992,7 +994,8 @@
           "prefix": "(?P<ordinal>\\d+) ",
           "first": 1,
           "rows": 8
-        }
+        },
+        "boundary_review": "Keep the boundaries between the 8 numbered source rows (1 through 8)."
       },
       "edit-screen-1": {
         "items": [
@@ -1187,7 +1190,8 @@
           "rows": 111,
           "source_column": 21,
           "object_continuations": 0
-        }
+        },
+        "boundary_review": "Keep the boundaries between the 111 numbered source rows (0 through 110)."
       },
       "test-1": {
         "items": [
@@ -1294,7 +1298,8 @@
           "rows": 91,
           "source_column": 21,
           "object_continuations": 0
-        }
+        },
+        "boundary_review": "Keep the boundaries between the 91 numbered source rows (0 through 90)."
       },
       "pd-dump-example": {
         "block": "dump-sample-labels",
@@ -1328,7 +1333,8 @@
         "item_rows": [
           1,
           3
-        ]
+        ],
+        "boundary_review": "Keep the boundaries between the 2 numbered source rows (1 through 2)."
       },
       "equ-1-report": {
         "items": [
@@ -1359,7 +1365,8 @@
         "item_rows": [
           1,
           12
-        ]
+        ],
+        "boundary_review": "Keep the boundaries between the 10 numbered source rows (1 through 10)."
       },
       "loop-1-report": {
         "items": [
@@ -1389,7 +1396,8 @@
         "item_rows": [
           1,
           11
-        ]
+        ],
+        "boundary_review": "Keep the boundaries between the 10 numbered source rows (1 through 10)."
       },
       "math-1-report": {
         "items": [
@@ -1419,7 +1427,8 @@
         "item_rows": [
           1,
           6
-        ]
+        ],
+        "boundary_review": "Keep the boundaries between the 5 numbered source rows (1 through 5)."
       },
       "msb-1-report": {
         "items": [
@@ -1450,7 +1459,8 @@
         "item_rows": [
           1,
           27
-        ]
+        ],
+        "boundary_review": "Keep the boundaries between the 23 numbered source rows (1 through 23). The 2 extra object-code rows continue the preceding statements."
       },
       "demo-1-report": {
         "items": [
@@ -1786,7 +1796,8 @@
         "omit_rows": [
           "SOURCE FILE: CIRCLE",
           "----- NEXT OBJECT FILE NAME IS CIRCLE.OBJ0"
-        ]
+        ],
+        "boundary_review": "Keep the boundaries between the 370 numbered source rows (1 through 370). The 38 extra object-code rows continue the preceding statements."
       }
     },
     "0036": {
@@ -1826,7 +1837,8 @@
           "SOURCE FILE: RAM DISK",
           "----- NEXT OBJECT FILE NAME IS RAM DISK.OBJ0",
           "----- NEXT OBJECT FILE NAME IS RAM DISK.OBJ1"
-        ]
+        ],
+        "boundary_review": "Keep the boundaries between the 542 numbered source rows (1 through 542). The 12 extra object-code rows continue the preceding statements."
       },
       "dump1-1": {
         "items": [
@@ -1898,7 +1910,8 @@
         },
         "omit_rows": [
           "----- NEXT OBJECT FILE NAME IS DIS RAM DISK.OBJ0"
-        ]
+        ],
+        "boundary_review": "Keep the boundaries between the 75 numbered source rows (1 through 75)."
       }
     },
     "0040": {
@@ -1967,7 +1980,8 @@
           "prefix": "(?P<ordinal>\\d+) ",
           "first": 13,
           "rows": 9
-        }
+        },
+        "boundary_review": "Keep the boundaries between the 9 numbered source rows (13 through 21)."
       },
       "excerpt2-1": {
         "items": [
@@ -1978,7 +1992,8 @@
           "prefix": "(?P<ordinal>\\d+) ",
           "first": 39,
           "rows": 4
-        }
+        },
+        "boundary_review": "Keep the boundaries between the 4 numbered source rows (39 through 42)."
       },
       "basic1-1": {
         "items": [
@@ -2009,7 +2024,8 @@
         "omit_rows": [
           "SOURCE FILE: DARKDATA",
           "----- NEXT OBJECT FILE NAME IS SOURCE"
-        ]
+        ],
+        "boundary_review": "Keep the boundaries between the 70 numbered source rows (1 through 70). The 20 extra object-code rows continue the preceding statements."
       }
     },
     "0042": {
