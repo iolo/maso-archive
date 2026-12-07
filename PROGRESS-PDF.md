@@ -9548,3 +9548,10 @@ rows and 1,488 instruction or directive rows. The two disassemblies in
 article 0027 share their first seven rows and diverge at D00C. Checked
 every successive address against the preceding instruction length in
 both versions. All 139 September exports matched the preceding build.
+
+October 1984 article 0014, Z80 instruction reference and examples.
+Recorded 1,424 Keep boundaries across nine exports. Compared the two
+700-row reference orderings with duplicate counts preserved. They agree
+on 699 entries. The remaining entry prints IN A,(N) in one ordering and
+IN A,N in the other. Both versions establish the same single-instruction
+boundary. All 111 October exports matched the existing reader.

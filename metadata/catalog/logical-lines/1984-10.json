@@ -699,28 +699,32 @@
           "opening-bit-forms"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 2 internal breaks. BIT, SET and RES are separate instruction templates."
       },
       "bit-examples": {
         "blocks": [
           "opening-bit-examples"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 3 internal breaks. Four complete instructions use distinct register or indexed operands."
       },
       "daa-example": {
         "blocks": [
           "opening-daa-example"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 2 internal breaks. The load and addition precede the separate DAA instruction."
       },
       "cpi-example": {
         "blocks": [
           "opening-cpi-example"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 2 internal breaks. The comparison precedes INC HL and DEC BC."
       },
       "cpd-example": {
         "blocks": [
@@ -728,14 +732,16 @@
           "opening-cpd-example-b"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 2 internal breaks. The comparison precedes DEC HL and DEC BC."
       },
       "in-example": {
         "blocks": [
           "opening-in-example"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. Two IN forms have distinct destination and port operands."
       },
       "list1": {
         "anchor": "opening-list1-caption",
@@ -763,7 +769,8 @@
               "        END"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep 14 internal breaks. The origin and comment precede register setup. The loop, return and END have distinct rows."
       },
       "list2": {
         "anchor": "opening-list2-caption",
@@ -2162,7 +2169,8 @@
               "END"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep 699 internal breaks. The companion ordering contains the same 699 other rows with identical multiplicities. IN A,(N) in alphabetical order corresponds to IN A,N in machine-code order. Both are single entries. The final storage directives, equates and END also retain separate rows."
       },
       "machine-code-order": {
         "anchor": "ending-machine-caption",
@@ -2938,7 +2946,8 @@
               "END"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep 699 internal breaks. The companion ordering contains the same 699 other rows with identical multiplicities. IN A,(N) in alphabetical order corresponds to IN A,N in machine-code order. Both are single entries. The final storage directives, equates and END also retain separate rows."
       }
     },
     "0015": {
