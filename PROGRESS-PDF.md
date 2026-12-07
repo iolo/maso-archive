@@ -9654,3 +9654,10 @@ source rows matched in order after normalizing field spacing, including
 the marked comment continuations in listing 8. The reports add 14 file
 announcements and 20 addressed object-only rows. Verified 794 Keep
 breaks across the pairs. All 184 November exports matched the prior build.
+
+November 1984 articles 0030 and 0031. Verified 732 Keep boundaries
+across seven clock and sound exports. The clock printout numbers all
+288 source rows and includes 17 additional addressed object-byte rows.
+The monitor patch advances by eight bytes per row. In all four sound
+routines, each instruction length leads to the next printed address.
+All 184 November exports matched the preceding build.

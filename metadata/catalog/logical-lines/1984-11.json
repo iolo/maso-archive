@@ -985,7 +985,8 @@
     "0030": {
       "monitor-patch": {
         "projection": "reviewed-row-text",
-        "format": "txt"
+        "format": "txt",
+        "boundary_review": "Keep 7 internal breaks. The eight addresses advance by eight bytes from 1396 through 13CE."
       },
       "auto-execution": {
         "projection": "reviewed-row-text",
@@ -1001,7 +1002,8 @@
           "clock-z80"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 304 internal breaks. All 288 source rows match numbered assembler rows in order. The printout adds 17 separately addressed object-byte rows."
       },
       "clock-z80": {
         "blocks": [
@@ -1009,25 +1011,30 @@
         ],
         "format": "asm",
         "assembler_group": "clock-z80",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 287 internal breaks. All 288 source rows match numbered assembler rows in order. The printout adds 17 separately addressed object-byte rows."
       }
     },
     "0031": {
       "sound-1": {
         "projection": "reviewed-row-text",
-        "format": "txt"
+        "format": "txt",
+        "boundary_review": "Keep 30 internal breaks. Each successive instruction address advances by the byte count of the preceding instruction."
       },
       "sound-2": {
         "projection": "reviewed-row-text",
-        "format": "txt"
+        "format": "txt",
+        "boundary_review": "Keep 33 internal breaks. Each successive instruction address advances by the byte count of the preceding instruction."
       },
       "sound-3": {
         "projection": "reviewed-row-text",
-        "format": "txt"
+        "format": "txt",
+        "boundary_review": "Keep 31 internal breaks. Each successive instruction address advances by the byte count of the preceding instruction."
       },
       "sound-4": {
         "projection": "reviewed-row-text",
-        "format": "txt"
+        "format": "txt",
+        "boundary_review": "Keep 40 internal breaks. Each successive instruction address advances by the byte count of the preceding instruction."
       },
       "monitor-input-example": {
         "block": "usage",
