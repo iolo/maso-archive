@@ -9471,3 +9471,10 @@ across 26 exports. TRIANGLE.LIST prints four progressively shorter
 lists after its invocation. DEMO and CHANGE produce three separately
 annotated outputs, and BUTFIRST on a single-item list produces an
 explicitly marked empty row. All 299 August exports matched the reader.
+
+August 1984 articles 0012, 0014, 0015 and 0016. Reviewed 83 boundaries
+in 44 exports covering monitor input, BASIC-80 examples, polygon input
+and Fortran development screens. RUN produces separate LO and LOOKOUT
+rows. The three editor examples that show a cursor after END each
+preserve its row. The two disk directories have one filename per row.
+All 299 August entries matched the preceding export.

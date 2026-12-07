@@ -569,7 +569,8 @@
         "rows": [
           1,
           2
-        ]
+        ],
+        "boundary_review": "Keep 1 internal break. The LIST command precedes a blank separator."
       },
       "loader-command": {
         "loader-command:10:1": [
@@ -582,7 +583,8 @@
       },
       "monitor-input": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 2 internal breaks. Two monitor entries at different addresses are separated by a blank row."
       },
       "replacement-lines": {},
       "spc-listing-one": {},
@@ -2957,7 +2959,8 @@
             "match": "MICRO\n SOFT",
             "replacement": "MICROSOFT"
           }
-        ]
+        ],
+        "boundary_review": "Keep 5 internal breaks. The version, platform, copyright, creation date, free memory and OK prompt have distinct rows."
       },
       "cpm-92-input-command": {
         "format": "txt",
@@ -2965,7 +2968,8 @@
       },
       "cpm-92-radix-examples": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 2 internal breaks. POKE, SIN and the assignment are separate examples."
       },
       "cpm-92-save-command": {
         "format": "txt",
@@ -2980,12 +2984,14 @@
       },
       "cpm-93-print-example1-console": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 2 internal breaks. RUN produces two output rows, LO and LOOKOUT."
       },
       "cpm-93-print-example1-program": {},
       "cpm-93-print-example2-console": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. The command precedes its formatted output."
       },
       "cpm-93-print-example2-program": {
         "cpm-93-print-example2-program:20:1": [
@@ -2999,19 +3005,23 @@
             "match": "2.\n45;",
             "replacement": "2.45;"
           }
-        ]
+        ],
+        "boundary_review": "Keep 1 internal break. The command precedes its formatted output."
       },
       "cpm-93-print-example4-console": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. The command precedes its formatted output."
       },
       "cpm-93-print-example5-console": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. The command precedes its formatted output."
       },
       "cpm-93-print-example6-console": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. The command precedes its formatted output."
       },
       "cpm-93-resume-example": {
         "cpm-93-resume-example:900:1": [
@@ -3025,7 +3035,8 @@
       "cpm-94-def-fn-program": {},
       "cpm-94-save-commands": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 2 internal breaks. Three SAVE variants use different arguments."
       },
       "cpm-94-save-error-message": {
         "format": "txt",
@@ -3033,7 +3044,8 @@
       },
       "cpm-94-substring-console": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. The RUN command precedes its output."
       },
       "cpm-94-substring-program": {},
       "cpm-95-erase-program": {},
@@ -3066,7 +3078,8 @@
       "cpm-97-lprint-example": {},
       "cpm-97-merge-session": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 4 internal breaks. Two numbered statements and the SAVE, NEW and MERGE commands occupy separate rows."
       },
       "cpm-97-print-hash-example": {}
     },
@@ -3435,7 +3448,8 @@
       },
       "graphics-polygon-session": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 2 internal breaks. RUN precedes separate prompts for side count and size."
       },
       "graphics-polygon-x-patch": {
         "graphics-polygon-x-patch:80:1": [
@@ -3507,15 +3521,18 @@
       },
       "fortran-106-fort1-files": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 6 internal breaks. The volume label precedes one filename per row."
       },
       "fortran-106-fort2-files": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 5 internal breaks. The volume label precedes one filename per row."
       },
       "fortran-106-insert-fort1-prompt": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. A disk insertion instruction precedes the space-key prompt."
       },
       "fortran-106-remove-prompt": {
         "format": "txt",
@@ -3523,7 +3540,8 @@
       },
       "fortran-106-removed-prompt": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. The file removal status precedes a directory-update query."
       },
       "fortran-106-transfer-prompt": {
         "format": "txt",
@@ -3535,11 +3553,13 @@
       },
       "fortran-106-welcome-copyright": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. Two separately attributed copyright notices each start with (C)."
       },
       "fortran-106-welcome-message": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 2 internal breaks. The welcome, system version and date occupy distinct banner rows."
       },
       "fortran-107-crunch-block-prompt": {
         "format": "txt",
@@ -3551,11 +3571,13 @@
       },
       "fortran-107-edit-file-prompt": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 2 internal breaks. The editor heading, file query and input cursor occupy separate rows."
       },
       "fortran-107-edit-menu": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. The cursor sits below the menu."
       },
       "fortran-107-insert-menu": {
         "format": "txt",
@@ -3571,11 +3593,13 @@
       },
       "fortran-107-welcome-copyright": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. Two separately attributed copyright notices each start with (C)."
       },
       "fortran-107-welcome-message": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 2 internal breaks. The welcome, system version and date occupy distinct banner rows."
       },
       "fortran-108-end-screen": {
         "format": "txt",
@@ -3583,7 +3607,8 @@
       },
       "fortran-109-compile-prompt": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. Compiler status precedes the source-file query."
       },
       "fortran-109-complete-program-insert-menu": {
         "format": "txt",
@@ -3595,27 +3620,33 @@
       },
       "fortran-109-end-ctrl-c": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. The cursor sits on the row after END."
       },
       "fortran-109-end-e-position": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. The cursor sits on the row after END."
       },
       "fortran-109-end-nextline": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. The cursor sits on the row after END."
       },
       "fortran-109-quit-menu": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 4 internal breaks. The quit heading precedes four individually keyed menu options."
       },
       "fortran-109-write-file-prompt": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. The quit heading precedes the output filename prompt."
       },
       "fortran-109-writing-prompt": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 3 internal breaks. The heading, write status, file length and exit query have separate rows."
       },
       "fortran-110-codefile-prompt": {
         "format": "txt",
@@ -3634,11 +3665,13 @@
       },
       "fortran-110-compiler-summary": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 2 internal breaks. The program name, error count and space report occupy separate rows."
       },
       "fortran-110-compiler-symbols": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 3 internal breaks. Three typed symbols precede the program entry."
       },
       "fortran-110-execute-prompt": {
         "format": "txt",
@@ -3646,7 +3679,8 @@
       },
       "fortran-110-execution-termination": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. STOP precedes the termination message."
       },
       "fortran-110-execution-values": {
         "format": "txt",
@@ -3654,11 +3688,13 @@
       },
       "fortran-110-linked-output": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 2 internal breaks. Each row identifies a linked segment and its number."
       },
       "fortran-110-linker-host-prompt": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 2 internal breaks. The status and linker banner precede the host-file prompt."
       },
       "fortran-110-listing-file-prompt": {
         "format": "txt",
@@ -3670,15 +3706,18 @@
       },
       "fortran-110-opening-code-prompt": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. The opened code filename precedes the library query."
       },
       "fortran-110-opening-library-prompt": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. The opened library filename precedes the next query."
       },
       "fortran-110-reading-prompt": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 3 internal breaks. Three segment reads precede the output-file prompt."
       },
       "fortran-111-destination-prompt": {
         "format": "txt",
@@ -3690,15 +3729,18 @@
       },
       "fortran-111-formatter-disk-prompt": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. The formatter banner precedes the disk selection prompt."
       },
       "fortran-111-insert-blank-prompt": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. The disk instruction precedes the space-key prompt."
       },
       "fortran-111-insert-fort1-prompt": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. A disk insertion instruction precedes the space-key prompt."
       },
       "fortran-111-system-disk-prompt": {
         "format": "txt",
@@ -3725,11 +3767,13 @@
       },
       "fortran-triangle-assignment-example": {
         "format": "f",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 4 internal breaks. The column guide and PROGRAM statement have distinct rows. Each assignment occupies its own statement row where present."
       },
       "fortran-triangle-program-start": {
         "format": "f",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. The column guide and PROGRAM statement have distinct rows. Each assignment occupies its own statement row where present."
       }
     },
     "0017": {
