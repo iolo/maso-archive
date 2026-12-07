@@ -396,6 +396,19 @@ def reviewed_passage_breaks(boundaries, lines, actual, expected):
     return []
 
 
+def indexed_keep_spans(labels):
+    """Keep boundaries between increasing labels aligned with the source index."""
+    spans = []
+    for row, (left, right) in enumerate(zip(labels, labels[1:]), 1):
+        if left >= right:
+            continue
+        if spans and spans[-1]['last_row'] == row:
+            spans[-1]['last_row'] += 1
+        else:
+            spans.append(dict(first_row=row, last_row=row + 1))
+    return spans
+
+
 def native_basic_inventory(folder, volume, article, archive, recipes, corrections):
     """Compare the native BASIC statement index when its fragments identify the export block."""
     by_block = {}
@@ -438,6 +451,7 @@ def native_basic_inventory(folder, volume, article, archive, recipes, correction
                    indexed_groups=list(dict.fromkeys(row['group_id'] for row in rows)),
                    index='basic_logical_line_index', archive=str(archive.relative_to(ROOT)),
                    export=str(path.relative_to(ROOT)), indexed_rows=len(expected), export_rows=len(lines),
+                   keep_indexed_basic_rows=indexed_keep_spans(expected) if mismatch is None else [],
                    joined_segment_labels=list(joined.values()), first_different_row=mismatch,
                    kind=kind, reviewed_continuations=retained)
 
@@ -565,6 +579,7 @@ def indexed_basic_inventory(folder):
                            archive=str(archive.with_name('corrections.json').relative_to(ROOT)),
                            export=str(path.relative_to(ROOT)), indexed_rows=len(expected),
                            export_rows=len(actual), first_different_row=mismatch,
+                           keep_indexed_basic_rows=indexed_keep_spans(actual) if kind in ('matching-labels', 'matching-indexed-section') else [],
                            kind=kind, source_row_range=source_range, reviewed_blank_rows=kept_blanks, reviewed_continuations=retained)
 
 

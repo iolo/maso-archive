@@ -8298,3 +8298,12 @@ with KEY, CONSOLE, WIDTH, HGR2, COPY, RUN and HIMEM followed by a colon.
 Comparing the reader inventories across 7,741 paper exports confirmed
 384 additional Keep boundaries in 129 exports and retained all previous
 numbered boundaries.
+
+Collection PDF BASIC review using archival line labels. The indexed audit
+now records Keep spans wherever the full export (or its verified indexed
+section) matches the source label sequence and the adjacent labels
+increase. It confirms 13,266 boundaries in 378 exports, including 651
+in 72 exports outside the reader's statement-pattern coverage. November
+1983 article 0021, catalog-enter, provides an example at lines 2010 and
+2020, where the index establishes a new statement beginning with POP.
+Each audit record identifies its corrections file, index and source group.
