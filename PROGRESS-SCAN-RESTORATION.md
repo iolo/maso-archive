@@ -7925,3 +7925,18 @@ twelve simulation event rows, including consecutive events at time
 30.000 for different buses. December article 0002, figure p039-04,
 separates the FABS banner and FSEG result from the following GW-BASIC
 invocation. The existing captions retain these boundaries.
+
+February 1987 article 0008, figures 1–3. Keep the separate ASMFORTH,
+GENCOM and execution commands in each transcript. Figure 1 displays
+the source from READLIB through END MAIN. Its row sequence, including
+blank lines, matches list1.fth after disregarding indentation. In
+figure 2 the No file response follows the AAA input and precedes a
+fresh source prompt. Figure 3 requests the old and new names on
+distinct rows.
+
+June 1987 article 0042, figures 9–10. Keep the separate Apple DOS,
+CP/M and ZSID prompt rows. In figure 9 the Korean annotations follow
+the relevant commands on the same row. Figure 10 gives one disk prompt
+for each drive, then requests RETURN. Working... and Transfer complete
+are distinct status rows. Both figures end with SAVE and CROSS on
+separate command rows.
