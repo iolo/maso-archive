@@ -7637,3 +7637,17 @@ and all nine response rows, from 0000 through 0040. Each response
 contains eight byte cells followed by a colon and checksum. The
 `pd-dump-example.txt` export preserves that separator. See the
 [command transcript](archive/scans/1985-07/restoration/whole-issue/articles/0023/reading.json).
+
+May 1985 article 0026, figures 4-1 and 4-2. The original and modified
+KDT each have 18 addressed rows. Keep the 17 breaks in each table.
+The two exports retain the distinct byte values at the same addresses.
+See the [restored tables](archive/scans/1985-05/restoration/whole-issue/articles/0026/reading.json).
+
+July 1985 article 0001. Ten exports preserve the addressed rows in
+tables 4, 7 and 14, figures 10, 12 and 13, the page 124 memory example
+and the before/after NEW comparison. On page 124 an annotation links
+the string pointer to a separate row at E057. That row has its own export.
+In each NEW comparison the final row starts at F6C2, where the article
+shows the pointers. Keep the break before that row despite the address
+gap. The export definitions select the rows by their positions in the
+[restored figure text](archive/scans/1985-07/restoration/whole-issue/articles/0001/reading.json).

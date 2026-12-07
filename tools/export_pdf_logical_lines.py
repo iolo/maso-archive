@@ -591,6 +591,13 @@ def export_reading_items(plan, output, reader):
                         raise ValueError(f'{key}/{group}: figure keystroke explanation changed')
                 if spec.get('from_figure_caption') and ('\n' + figure['caption'] + '\n').count('\n' + text) != 1:
                     raise ValueError(f'{key}/{group}: missing or ambiguous rows in figure caption')
+            elif 'prose_rows' in spec:
+                ids = [spec['block']]
+                rows = prose[spec['block']].splitlines()
+                first, last = spec['prose_rows']
+                if not 1 <= first <= last <= len(rows):
+                    raise ValueError(f'{key}/{group}: invalid prose row range')
+                text = logical_text([{'text': '\n'.join(rows[first - 1:last])}], spec)
             elif 'excerpt' in spec:
                 ids = [spec['block']]
                 excerpt = spec['excerpt']

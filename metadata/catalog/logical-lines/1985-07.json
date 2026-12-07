@@ -205,6 +205,86 @@
         "block": "result133-labels",
         "excerpt": "BLOAD CAS:\nLIST\n10 FOR I=1 TO 10\n20 PRINT I;\n30 NEXT\nOK\nRUN\nSyntax error IN 10\nLIST\n16877\n20 PRINT I\n30 NEXT\nOK",
         "format": "txt"
+      },
+      "tab4-dump": {
+        "block": "tab4-labels",
+        "prose_rows": [
+          3,
+          24
+        ],
+        "format": "txt"
+      },
+      "tab7-dump": {
+        "block": "tab7-labels",
+        "prose_rows": [
+          2,
+          4
+        ],
+        "format": "txt"
+      },
+      "fig10-dump": {
+        "block": "fig10-labels",
+        "prose_rows": [
+          2,
+          7
+        ],
+        "format": "txt"
+      },
+      "fig12-dump": {
+        "block": "fig12-labels",
+        "prose_rows": [
+          2,
+          3
+        ],
+        "format": "txt"
+      },
+      "fig13-dump": {
+        "block": "fig13-labels",
+        "prose_rows": [
+          2,
+          8
+        ],
+        "format": "txt"
+      },
+      "memory124-dump": {
+        "block": "memory124-labels",
+        "prose_rows": [
+          1,
+          4
+        ],
+        "format": "txt"
+      },
+      "memory124-dump-string": {
+        "block": "memory124-labels",
+        "prose_rows": [
+          6,
+          6
+        ],
+        "format": "txt"
+      },
+      "before-dump": {
+        "block": "before-labels",
+        "prose_rows": [
+          2,
+          11
+        ],
+        "format": "txt"
+      },
+      "after-dump": {
+        "block": "after-labels",
+        "prose_rows": [
+          2,
+          11
+        ],
+        "format": "txt"
+      },
+      "tab14-dump": {
+        "block": "tab14-labels",
+        "prose_rows": [
+          3,
+          13
+        ],
+        "format": "txt"
       }
     },
     "0002": {
@@ -1141,7 +1221,16 @@
   },
   "prose_example_items": {
     "0001": [
-      "result133-labels"
+      "result133-labels",
+      "tab4-labels",
+      "tab7-labels",
+      "fig10-labels",
+      "fig12-labels",
+      "fig13-labels",
+      "memory124-labels",
+      "before-labels",
+      "after-labels",
+      "tab14-labels"
     ],
     "0022": [
       "errors-4"
@@ -1152,7 +1241,16 @@
   },
   "figure_code_regions": {
     "0001": [
-      "result133"
+      "result133",
+      "tab4",
+      "tab7",
+      "fig10",
+      "fig12",
+      "fig13",
+      "memory124",
+      "before",
+      "after",
+      "tab14"
     ],
     "0023": [
       "dump-sample"

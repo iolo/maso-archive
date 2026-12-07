@@ -767,6 +767,22 @@
           "all-data-1"
         ],
         "format": "txt"
+      },
+      "original-kdt": {
+        "block": "f4a-labels",
+        "prose_rows": [
+          2,
+          19
+        ],
+        "format": "txt"
+      },
+      "modified-kdt": {
+        "block": "f4b-labels",
+        "prose_rows": [
+          2,
+          19
+        ],
+        "format": "txt"
       }
     },
     "0027": {
@@ -1435,11 +1451,19 @@
   "prose_example_items": {
     "0027": [
       "p69-l2-labels"
+    ],
+    "0026": [
+      "f4a-labels",
+      "f4b-labels"
     ]
   },
   "figure_code_regions": {
     "0027": [
       "p69-l2"
+    ],
+    "0026": [
+      "f4a",
+      "f4b"
     ]
   }
 }
