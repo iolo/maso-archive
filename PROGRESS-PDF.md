@@ -8873,3 +8873,9 @@ and the implementation filename in the same archived block. Recorded
 Keep for those three boundaries and for the end of the shape array
 member before its structure closes on page 274. All 237 regenerated
 reader entries matched the collection projection.
+
+December 1992 article 0017, Tetris Listings 2–4 on pages 277–279.
+Each panel explicitly numbers the blank row following its closing
+delimiter. Keep rows 74, 89 and 126 respectively. The next listing
+starts beneath a separate caption and restarts its numbering. All 237
+December reader entries matched after regeneration.
