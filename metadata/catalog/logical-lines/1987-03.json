@@ -2211,6 +2211,11 @@
             "match": "  where tbl_A.fld_A3=tbl_B.\n        fld_B1",
             "replacement": "  where tbl_A.fld_A3=tbl_B.fld_B1",
             "reason": "Page 190 splits the qualified column after the dot. Explanation ③ names fld_B1 in tbl_B."
+          },
+          {
+            "decision": "Keep",
+            "match": "select fld_A1, fld_A2, fld_B3\n  from tbl_A, tbl_B\n  where tbl_A.fld_A3=tbl_B.fld_B1\n  and tbl_B.fld_B2>=250",
+            "reason": "SELECT, FROM, WHERE and the second condition introduced by AND each begin a row. The qualified column in WHERE is already rejoined."
           }
         ]
       },
@@ -2218,19 +2223,40 @@
         "items": [
           "useb"
         ],
-        "format": "prg"
+        "format": "prg",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "select 2\n  use tbl_B index fld_B1",
+            "reason": "SELECT chooses the work area before USE opens tbl_B with its index."
+          }
+        ]
       },
       "usea": {
         "items": [
           "usea"
         ],
-        "format": "prg"
+        "format": "prg",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "select 1\n  use tbl_A\n  set relation to fld_A3 into tbl_B",
+            "reason": "Work area selection, opening tbl_A and establishing its relation are separate commands."
+          }
+        ]
       },
       "dbquery": {
         "items": [
           "dbquery"
         ],
-        "format": "prg"
+        "format": "prg",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "list fld_A1, fld_A2, fld_B3 ;\n  for tbl_B->fld_B2>=250",
+            "reason": "The semicolon explicitly continues LIST onto the indented FOR condition."
+          }
+        ]
       },
       "infquery": {
         "items": [
@@ -2239,6 +2265,13 @@
         "format": "txt",
         "omit_rows": [
           "(출력은 print x)"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "read into x\n  fld_A1, fld_A2, fld_B3\n  joining fld_A3=fld_B1\n  where tbl_B.fld_B2>=250",
+            "reason": "The output variable, field list, join condition and selection condition occupy distinct rows."
+          }
         ]
       },
       "join": {
@@ -2252,6 +2285,13 @@
         ],
         "omit_rows": [
           "결합조작"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "  join tbl_A using fld_A3\n  with tbl_B using fld_B1\n  forming tbl_C\n  where eq",
+            "reason": "JOIN, WITH, FORMING and WHERE introduce successive parts of the operation."
+          }
         ]
       },
       "select": {
@@ -2265,6 +2305,13 @@
         ],
         "omit_rows": [
           "조회"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "  select fld_A1, fld_A2, fld_B3\n  from tbl_C\n  where fld_B2 ge 250",
+            "reason": "The field list, source table and WHERE condition occupy separate rows."
+          }
         ]
       }
     },

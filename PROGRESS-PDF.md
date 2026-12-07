@@ -6051,3 +6051,10 @@ bounding-box fields each retain their three components. Inline field
 type and color comments end on the rows they describe. The generic
 DEF node template occupies one row. Regeneration reproduced all 26
 July reader article projections.
+
+March 1987 article 0017, comparative database queries. All seven exports
+now have exact passage decisions. Keep 15 internal breaks, including
+the semicolon continuation before the dBASE FOR condition. Page 190's
+SQL example retains its reviewed join inside tbl_B.fld_B1. The FROM,
+WHERE and AND rows stay separate. Regeneration reproduced all 16
+March reader article projections.
