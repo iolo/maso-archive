@@ -56,6 +56,13 @@
         "format": "bas",
         "omit_rows": [
           "리스트 1:데모 프로그램"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0 OPEN \"I\",1,\"FSEG\":INPUT #1,FSEG:DEF SEG=FSEG:FABSMB=&H5:CLOSE #1\n10 '******* DEMO **** Address list ***** 87.10.21 *******\n20 '******************************************************************\n30 '* Program ID : DEMO.BAS *\n40 '* File used : ADDR.DAT ( Data File ) *\n50 '* ADDR.KEY ( KEY File ) *\n60 '* ADDR.MAP ( MAP File ) *\n70 '* Date written : 1987.10.21 *\n80 '* Date upodate : 1987.10.26 *\n90 '******************************************************************\n100 DEFINT I-N,C,R\n110 DEFSTR B\n120 DIM B(7),BTT(7),BPT(7),IRP(7),BINP(7)\n130 KEY OFF\n140 GOTO 1160\n150 '********* FABS Call routine *******************************\n160 ERRF%=0:RECNO%=0\n170 CALL FABSMB(BUF$,ERRF%,RECNO%,ADRKEY%)\n180 RECNO=RECNO%:IF RECNO<0 THEN RECNO=RECNO+65536!\n190 IF ERRF%=0 OR (ERRF%>10 AND ERRF%<17) THEN RETURN\n200 IF ERRF%=22 THEN BUF$=\"C\\ADDR.KEY\\12\\3\\A\\1\":GOSUB 160:RETURN\n210 PRINT BUF$,ERRF%:END\n220 BUF$=\"K\\1\":GOSUB 160:CLOSE:END\n230 '******************************************************************\n240 'edit,display,delete\n250 ERRF%=1:ISW=1:GOTO 330\n260 IF LEN(BMAIN)=3 THEN IF VAL(BMAIN)>0 THEN BKEY=\"1\" ELSE IF ASC(BMAIN)>60 THEN BKEY=\"2\"\n270 IF LEN(BMAIN)=>6 THEN IF VAL(LEFT$(BMAIN,2))>1 THEN BKEY=\"3\" ELSE BKEY=\"2\"\n280 IF BKEY=\"3\" THEN BMAIN=LEFT$(BMAIN,12)\n290 BUF$=\"G\\\"+BKEY+\"\\1\\\"+BMAIN\n300 GOSUB 160:IF ERRF%<>0 THEN PRINT BELL;:GOTO 330\n310 GET 1,RECNO\n320 GOSUB 880 'Display\n330 LOCATE 21,61:PRINT SP16$;:LOCATE 21,61:LINE INPUT BMAIN\n340 IF BMAIN=\"E\" OR BMAIN=\"e\" THEN RETURN 'return to main menu\n350 IF BMAIN=\"N\" OR BMAIN=\"n\" THEN BUF$=\"N\\1\":GOTO 300\n360 IF BMAIN=\"P\" OR BMAIN=\"p\" THEN BUF$=\"P\\1\":GOTO 300\n370 IF LEN(BMAIN)>2 THEN 260\n380 IF ERRF%<>0 THEN LOCATE 21,61:PRINT\"Impossible\";:FOR LSETI=1 TO 3000:NEXT:LOCATE 21,61:PRINT SP16$;:GOTO 330\n390 RENO=RECNO:IF BMAIN=\"D\"OR BMAIN=\"b\" THEN 510 ' delete\n400 ITEM=VAL(BMAIN):IF ITEM<1 OR ITEM>7 THEN 330\n410 IF ITEM=1 OR ITEM=2 OR ITEM=3 THEN 420 ELSE 460\n420 ISTART=ITEM:IEND=ITEM+1:GOSUB 610 'input data\n430 IF ITEM=1 THEN BYK=\"1\":BYK4=B(1):BYK3=BINP(1):GOSUB 470\n440 IF ITEM=2 THEN BYK=\"2\":BYK4=B(2):BYK3=BINP(2):GOSUB 470\n450 IF ITEM=3 THEN BYK=\"3\":BYK4=B(3):BYK3=BINP(3):GOSUB 470\n460 ISTART=ITEM:IEND=ITEM+1:GOSUB 610:GOTO 500\n470 RECNO$=STR$(RENO):RECNO$=RIGHT$(RECNO$,LEN(RECNO$)-1)\n480 BYK4=BYK4+SPACE$(12):BYK4=LEFT$(BYK4,12):BYK3=BYK3+SPACE$(12):BYK3=LEFT$(BYK3,12)\n490 BUF$=\"R\\\"+BYK+\"\\\"+RECNO$+\"\\1\\\"+BYK4+\"\\\"+BYK3:GOSUB 160\n500 GOSUB 840:PUT 1,RECNO:GOTO 330\n510 LOCATE 21,22:PRINT SP16$;SP16$;SP16$;SP16$;\n520 LOCATE 21,22:LINE INPUT \"Delete Y/N \";DELE$\n530 IF DELE$<>\"Y\" AND DELE$<>\"y\" THEN LOCATE 21,12:PRINT BMSG;:GOTO 330\n540 RECNO$=STR$(RENO):RECNO$=RIGHT$(RECNO$,LEN(RECNO$)-1)\n550 BYK3=BINP(1)+SPACE$(12):BYK3=LEFT$(BYK3,12):BYK4=BINP(2)+SPACE$(12):BYK4=LEFT$(BYK4,12):BYK5=BINP(3)+SPACE$(12):BYK5=LEFT$(BYK5,12)\n560 BUF$=\"D\\\"+RECNO$+\"\\Y\\1\\\"+BYK3+\"\\\"+BYK4+\"\\\"+BYK5:GOSUB 160\n570 FOR LSETI=1 TO 7:LSET B(LSETI)=\"\":NEXT:PUT 1,RECNO:GOSUB 960:GOTO 330\n580 'item input\n590 ISTART=1\n600 IEND=8\n610 ITEMC=ISTART\n620 WHILE ITEMC<IEND\n630 LOCATE IRP(ITEMC),23\n640 LINE INPUT BINP(ITEMC)\n650 IF BINP(ITEMC)=\"B\" OR BINP(ITEMC)=\"b\" THEN IF ITEMC=1 THEN 660 ELSE ITEMC=ITEMC-1:GOTO 630\n660 IF ITEMC=1 AND (BINP(ITEMC)=\"E\" OR BINP(ITEMC)=\"e\") THEN IF IJOB=1 THEN RETURN ELSE BINP(1)=B(1):RETURN\n670 IF ITEMC=1 THEN 680 ELSE 710\n680 BKEY=BINP(1)+SPACE$(12):BKEY=LEFT$(BKEY,12):BUF$=\"S\\1\\1\\\"+BKEY:GOSUB 160:IF ERRF%=0 THEN 690 ELSE 710\n690 LOCATE 7,23:PRINT\"Data already exist\";\n700 FOR LSETI=1 TO 3000:NEXT:LOCATE 7,23:PRINT SPACE$(20);:GOTO 630\n710 LOCATE IRP(ITEMC),23:PRINT SPACE$(LEN(B$));:LOCATE IRP(ITEMC),23:PRINT BINP(ITEMC)\n720 ITEMC=ITEMC+1\n730 WEND:IF ISW=1 THEN RETURN\n740 LOCATE 21,1:PRINT SPACE$(60);:LOCATE 21,22:PRINT\"Edit No or return\";\n750 LOCATE 21,40:LINE INPUT BUN:IF BUN=\"\" THEN 780\n760 IF BUN<\"1\" OR BUN>\"7\" THEN 750\n770 ISTART=VAL(BUN):IEND=ISTART+1:GOTO 610\n780 BKEY1=BINP(1):BKEY1=BKEY1+SPACE$(12):BKEY1=LEFT$(BKEY1,12)\n790 BKEY2=BINP(2):BKEY2=BKEY2+SPACE$(12):BKEY2=LEFT$(BKEY2,12)\n800 BKEY3=BINP(3):BKEY3=BKEY3+SPACE$(12):BKEY3=LEFT$(BKEY3,12)\n810 BUF$=\"I\\1\\\"+BKEY1+\"\\\"+BKEY2+\"\\\"+BKEY3:GOSUB 160\n820 GOSUB 840:PUT 1,RECNO:GOSUB 960:GOTO 590\n830 'LSET\n840 FOR LSETI=1 TO 7:LSET B(LSETI)=BINP(LSETI):NEXT:RETURN\n850 'load memory\n860 FOR LSETI=1 TO 7:BINP(LSETI)=B(LSETI):NEXT:RETURN\n870 'display\n880 GOSUB 860\n890 FOR LSETI=1 TO 7\n900 LOCATE IRP(LSETI),23:PRINT SPACE$(50);\n910 LOCATE IRP(LSETI),23\n920 II=INSTR(BINP(LSETI),\" \"):IF II=0 THEN II=LEN(BINP(LSETI))\n930 PRINT LEFT$(BINP(LSETI),II);\n940 NEXT:RETURN\n950 'screen clear\n960 FOR LSETI=7 TO 1 STEP-1\n970 LOCATE IRP(LSETI),23:PRINT BPT(LSETI);\n980 NEXT:RETURN\n990 'file open\n1000 OPEN \"R\",1,\"ADDR.DAT\",108\n1010 FIELD 1,3 AS B(1),12 AS B(2),6 AS B(3),1 AS B(4),13 AS B(5),20 AS B(6),50 AS B(7),3 AS NONE$\n1020 RETURN\n1030 ' main program\n1040 GOSUB 1000 'data file open\n1050 BUF$=\"O\\ADDR.KEY\\1\":GOSUB 160 'KEY file open\n1060 IJOB=0:LOCATE 6,67\n1070 JOB$=INKEY$:IF LEN(JOB$)<1 THEN 1070\n1080 IF JOB$=\"I\" OR JOB$=\"i\" THEN LOCATE 6,52:COLOR 0,7:PRINT IP$;:COLOR 7,0:PRINT \" \";ED$;\" \";EN$;:IJOB=1\n1090 IF JOB$=\"E\" OR JOB$=\"e\" THEN LOCATE 6,52:PRINT IP$;\" \";:COLOR 0,7:PRINT;ED$;:COLOR 7,0:PRINT\" \";EN$;:IJOB=2\n1100 IF JOB$=\"Q\" OR JOB$=\"q\" THEN LOCATE 6,52:PRINT IP$;\" \";ED$;\" \";:COLOR 0,7:PRINT EN$;:COLOR 7,0:IJOB=3\n1110 IF IJOB=0 THEN 1070\n1120 IF IJOB=3 THEN CLOSE:BUF$=\"K\\1\":GOSUB 160:CLS:END\n1130 GOSUB 960 'screen clear\n1140 IF IJOB=1 THEN ISW=0:GOSUB 590:GOTO 1060\n1150 LOCATE 21,12:PRINT BMSG:GOSUB 250:GOTO 1060\n1160 'initialize & screen design\n1170 FOR I=1 TO 7:READ IRP(I),BTT(I),BPT(I):NEXT\n1180 DATA 7,1. Code --....,9,2. Name --........,11,3. Birth --.....,13,4. Attri --..,15,5. H.TEL --........,17,6. O.TEL --........,19,7. Addr --..................\n1190 BMSG=\"Message : E/N/D/P/Edit No/Code/Name/Birth\"\n1200 SP16$=SPACE$(16):IP$=\"Input\":ED$=\"Edit\":EN$=\"Quit\"\n1210 ST$=STRING$(18,\"*\"):TIT$=\"** Address List **\":BELL=CHR$(7)\n1220 CLS\n1230 LOCATE 3,31:PRINT ST$;:LOCATE 5,31:PRINT ST$;:LOCATE 4,31:PRINT TIT$;\n1240 FOR I=1 TO 7:LOCATE IRP(I),12:PRINT BTT(I);:NEXT\n1250 LOCATE 21,12:PRINT BMSG;\n1260 FOR I=7 TO 1 STEP-1:LOCATE IRP(I),23:PRINT BPT(I);:NEXT\n1270 LOCATE 6,52:PRINT IP$;\" \";ED$;\" \";EN$;\n1280 GOTO 1040",
+            "reason": "The BASIC source rows have distinct line numbers increasing from 0 through 1280."
+          }
         ]
       },
       "addition": {
@@ -65,6 +72,13 @@
         "format": "bas",
         "omit_rows": [
           "리스트 2:리스트 1에 첨가된 루틴"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10000 BUF$=\"F\\3\\1\":GOSUB 160\n10010 FOR I=1 TO 10\n10020 GET 1,RECNO:LPRINT\"!\";\n10030 LPRINT USING \"#\" ;I;\n10040 LPRINT\"!\";\n10050 FOR K=1 TO 7:LPRINT B(K);\"!\";\n10060 NEXT\n10070 LPRINT\n10071 BUF$=\"N\\1\":GOSUB 160\n10080 NEXT",
+            "reason": "The BASIC source rows have distinct line numbers increasing from 10000 through 10080."
+          }
         ]
       }
     },
@@ -803,6 +817,13 @@
         "format": "txt",
         "omit_rows": [
           "리스트 1 : 스크린8 하드카피 프로그램"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "D000  21 00 00 0E 35 CD 5A D0  :5B\nD008  06 00 C5 CD 32 D0 D5 24  :93\nD010  CD 32 D0 D5 24 CD 32 D0  :97\nD018  D5 24 CD 32 D0 D5 C3 78  :D8\nD020  D0 25 25 25 23 C1 10 E2  :15\nD028  CD 6D D0 24 24 24 0D 20  :A3\nD030  D4 C9 E5 CD 74 01 E6 E0  :8A\nD038  0F 0F 0F 0F 5F 16 00 21  :D2\nD040  4A D0 19 7E 5F 23 7E 57  :08\nD048  E1 C9 FF FF AA FF FF 00  :50\nD050  AA 55 AA AA 55 AA 55 00  :A7\nD058  00 00 E5 21 69 D0 06 04  :49\nD060  7E 23 CD A5 00 10 F9 E1  :FD\nD068  C9 1B 58 00 02 3E 0D CD  :56\nD070  A5 00 3E 0A CD A5 00 C9  :28\nD078  C1 79 E6 03 4F 78 E6 03  :D3\nD080  47 D1 7B E6 0C B1 4F 7A  :FF\nD088  E6 0C B0 47 D1 7B E6 30  :4B\nD090  B1 4F 7A E6 30 B0 47 D1  :58\nD098  7B E6 C0 B1 4F 7A E6 C0  :41\nD0A0  B0 47 79 CD A5 00 78 CD  :27\nD0A8  A5 00 C3 21 D0 48  :A1",
+            "reason": "The printed addresses advance by eight from D000 through D0A8."
+          }
         ]
       }
     },
@@ -818,6 +839,13 @@
         "item_rows": [
           1,
           12
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "9146 4A 45 54 20 4D 6F 6E 69 :6D\n914E 74 6F 72 20 32 2E 30 2D :11\n9156 4D 58 38 30 20 41 73 73 :3B\n915E 65 6D 62 6C 65 72 0D 0A :7D\n9166 70 72 65 73 65 6E 74 73 :6B\n916E 20 20 31 39 38 37 20 62 :9A\n9176 79 20 4D 69 63 72 6F 73 :0D\n917E 6F 66 74 77 61 72 65 20 :27\n9186 0D 0A 00 00 4D 58 38 34 :3F\n918E 00 45 00 00 00 AF CD 87 :67\n9196 4F CD B3 41 CD 9A 50 DA :C8",
+            "reason": "The printed addresses advance by eight from 9146 through 9196."
+          }
         ]
       },
       "list2": {
@@ -866,6 +894,13 @@
         "format": "txt",
         "omit_rows": [
           "리스트 3"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "CDCC 31 20 20 20 0D 0A 00 50 :91\nCDD4 61 73 73 20 32 20 20 20 :9A\nCDDC 0D 0A 00 0A 0D 53 74 61 :FF\nCDE4 74 69 73 74 69 63 73 2E :E2\nCDEC 0D 0A 0D 0A 00 53 6F 75 :1E\nCDF4 72 63 65 20 6C 69 6E 65 :C3\nCDFC 73 20 69 6E 70 75 74 3A :C6\nCE04 20 20 20 20 20 20 20 00 :B2\nCE0C 41 73 73 65 6D 62 6C 79 :1A\nCE14 20 65 72 72 6F 72 73 3A :D9\nCE1C 20 20 20 20 20 20 20 20 :EA\nCE24 20 20 00 4D 61 63 68 69 :14\nCE2C 6E 65 20 69 6E 73 74 72 :1D\nCE34 75 63 74 69 6F 6E 73 3A :41\nCE3C 20 20 20 20 20 00 53 79 :76\nCE44 6D 62 6F 6C 73 20 64 65 :18\nCE4C 66 69 6E 65 64 3A 20 20 :9A\nCE54 20 20 20 20 20 20 20 20 :22\nCE5C 00 00 00 00 00 00 00 00 :2A\nCE64 00 00 00 00 00 00 00 00 :32\nCE6C 00 00 00 00 00 00 00 00 :3A\nCE74 00 00 00 00 00 00 00 00 :42\nCE7C 00 00 00 00 00 00 00 00 :4A\nCE84 00 00 00 00 00 00 00 00 :52\nCE8C 00 00 00 00 00 00 00 00 :5A\nCE94 00 00 00 00 00 00 00 00 :62\nCE9C 00 00 00 00 00 00 00 00 :6A\nCEA4 00 00 00 00 00 00 00 00 :72\nCEAC 00 00 00 00 00 00 00 00 :7A\nCEB4 00 50 61 67 65 20 6E 6E :FB\nCEBC 6E 6E 6E 0D 53 79 6D 62 :7C\nCEC4 6F 6C 2D 2D 2D 20 20 4C :80\nCECC 69 6E 65 20 2A 2A 2A 20 :94\nCED4 52 65 66 65 72 65 6E 63 :CC\nCEDC 65 73 20 2A 2A 2A 0A 0D :37\nCEE4 53 79 6D 62 6F 6C 20 54 :9C\nCEEC 61 62 6C 65 20 4C 69 73 :96\nCEF4 74 0A 0D 43 72 6F 73 73 :57\nCEFC 20 52 65 66 65 72 65 6E :B1\nCF04 63 65 20 4C 69 73 74 0A :61\nCF0C 0D 50 72 6F 67 72 61 6D :C0\nCF14 20 4C 6F 61 64 69 6E 67 :C1\nCF1C 20 0D 0A 00 4A 45 54 20 :25\nCF24 4D 4F 4E 49 54 4F 52 20 :3B\nCF2C 56 65 72 20 32 2E 30 0D :E5\nCF34 0A 28 43 29 20 31 39 38 :63\nCF3C 37 20 62 79 20 4A 65 6F :7B\nCF44 6E 67 2C 43 68 61 6E 79 :07\nCF4C 6F 6E 67 0D 0A 0A 51 75 :46\nCF54 69 74 2C 3F 68 65 6C 70 :14\nCF5C 2C 64 75 6D 70 20 73 57 :F7\nCF64 69 63 68 2C 50 72 69 6E :2C\nCF6C 74 65 72 2C 73 70 2E 20 :E3\nCF74 6F 4E 0D 0A 47 6F 2C 52 :4B\nCF7C 65 73 65 74 2C 3D 68 65 :32\nCF84 78 24 2C 3D 22 73 74 72 :D3\nCF8C 69 6E 67 22 0D 0A 2B 64 :61\nCF94 31 2C 64 32 3B 61 64 64 :BA\nCF9C 2F 73 75 62 0D 0A 53 65 :B3\nCFA4 61 72 63 68 2C 66 49 6C :58\nCFAC 6C 3A 6C 72 2C 75 72 2C :3E\nCFB4 64 0D 0A 56 65 72 69 66 :FA\nCFBC 79 2C 4D 6F 76 65 3A 6C :6D\nCFC4 72 31 2C 75 72 31 2C 6C :12\nCFCC 72 32 0D 0A 62 6C 6F 63 :F6\nCFD4 4B 20 73 65 61 72 63 68 :84\nCFDC 3A 6C 72 31 2C 75 72 31 :38\nCFE4 2C 6C 72 32 2C 75 72 32 :34\nCFEC 0D 0A 00 00 3E 28 32 AE :18\nCFF4 F3 CD 6C 00 C9 00 00 00 :B8",
+            "reason": "The printed addresses advance by eight from CDCC through CFF4."
+          }
         ]
       }
     },
@@ -1243,6 +1278,13 @@
           110,
           560,
           10
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "110 '   LD HL,256+1 ;상자를 그릴 위치 (Home Position)\n120 '   CALL 0C6H ;커서를 HL의 위치로 보냄\n130 '   LD HL,BOX ;상자의 시작 주소\n140 '   CALL PRINT ;상자를 그림\n150 '   LD HL,BUFFER ;행입력버퍼\n160 '   LD IY,(0FDD7H-1) ;램카드의 슬롯번호를 IY의 상위바이트에 전송\n170 '   LD IX,4066H ;호출 루틴주소 (INALIN)\n180 '   CALL 1CH ;RCBIOS를 BIOS의 CALSLT(1CH)를 통해 호출\n190 '   RET C ;^C나 CTRL+STOP을 눌렀으면 그냥 돌아감\n200 '   LD A,13 ;개행/복귀\n210 '   CALL 0A2H\n220 '   LD A,10\n230 '   CALL 0A2H\n240 '   CALL 0A2H\n250 '   CALL PRINT ;사용자가 입력한 문자열을 화면에 다시표시\n260 '   RET\n270 ';\n280 '; (HL)의 문자열을 0이 나타날 때까지 화면에 표시하는 서브루틴\n290 ';\n300 'PRINT:\n310 '   LD A,(HL)\n320 '   AND A ;끝 ?\n330 '   RET Z ;끝이면 돌아감\n340 '   CALL 0A2H ;화면에 표시\n350 '   INC HL\n360 '   JR PRINT ;반복\n370 ';\n380 '; 화면에 그릴 상자\n390 ';\n400 'BOX:\n410 '   DEFM '+----------+'\n420 '   DEFB 13,10\n430 '   DEFM 'I          I'\n440 '   DEFB 13,10\n450 '   DEFM '+----------+'\n460 '   DEFB 13,10,0\n470 ';\n480 '; 행입력 버퍼\n490 ';\n500 'BUFFER:\n510 '   DEFB 2,2 ;창의 시작좌표\n520 '   DEFB 80H+10 ;창의 가로길이 (최상위 비트를 1로 세운다)\n530 '   DEFB 200 ;입력받을 문자열의 제한길이 (200자)\n540 '   DEFS 4 ;INALIN이 사용하는 워크에리어로 4바이트 확보\n550 '   DEFS 200+1 ;이곳부터 문자열이 저장된다, 최대 제한문자수가 200자이므로 200+1만큼의 공간을 확보한다\n560 'END",
+            "reason": "The printed BASIC comment wrappers number the assembly rows from 110 through 560 in steps of ten."
+          }
         ]
       },
       "RCOTEST": {
@@ -1314,6 +1356,13 @@
         "format": "bas",
         "omit_rows": [
           "리스트 2 : RCOS.BAS"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 BLOAD \"RCOS.BIN\"\n20 OPEN \"RCOS.COM\" FOR OUTPUT AS#1\n30 FOR I=&HC000 TO &HCAC0\n40 PRINT#1,CHR$(PEEK(I));\n50 NEXT\n60 CLOSE",
+            "reason": "The BASIC source rows have distinct line numbers increasing from 10 through 60."
+          }
         ]
       },
       "RAMDISK-dump": {

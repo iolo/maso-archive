@@ -7346,3 +7346,10 @@ printouts. Keep all 1,921 boundaries between numbered source rows.
 The printed numbers run consecutively within each listing, including
 across panels that share a page with the next listing. The regenerated
 December reader matched the prior export byte for byte.
+
+December 1987 articles 0002, 0025, 0026 and 0038, seven listings.
+Keep 287 boundaries. The screen hardcopy dump and two JET Monitor
+dumps each advance by eight bytes per addressed row. Three BASIC
+listings have increasing line numbers. INPTEST's printed BASIC
+comment wrappers number all 46 assembly source rows from 110 to 560.
+The regenerated December reader matched the previous export byte for byte.
