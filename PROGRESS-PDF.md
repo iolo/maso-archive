@@ -9907,3 +9907,9 @@ seven comment rows numbered zero. Its later line 130 after 170 starts
 a separate LABEL statement. The small marks beside 1530 and 2560 in
 two other BASIC listings leave the statement starts clear. The February
 reader export matched its preceding build.
+
+March 1985 article 0026, matrix command examples. Reviewed twelve
+command, batch and output entries. The Z.MAT dimension header establishes
+three rows of three elements. Two filename displays echo the individual
+arguments of their paired commands. The March reader export matched the
+preceding build.

@@ -1442,14 +1442,16 @@
           "single-syntax"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each row starts a command signature with its own argument list. The repeated LINEAR signature occupies a separate row in the three-argument example."
       },
       "double-syntax": {
         "blocks": [
           "double-syntax"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each row starts a command signature with its own argument list. The repeated LINEAR signature occupies a separate row in the three-argument example."
       },
       "triple-syntax": {
         "blocks": [
@@ -1463,42 +1465,48 @@
             "replacement": "LINEAR 〈상수1 입력화일1〉+〈상수2 입력화일2〉 〈출력화일〉",
             "occurrences": 2
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. Each row starts a command signature with its own argument list. The repeated LINEAR signature occupies a separate row in the three-argument example."
       },
       "axb-commands": {
         "blocks": [
           "axb-commands"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each command names a matrix operation and its operands. Result names reappear as inputs on subsequent rows."
       },
       "geometric-commands": {
         "blocks": [
           "geometric-commands"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each command names a matrix operation and its operands. Result names reappear as inputs on subsequent rows."
       },
       "regression-commands": {
         "blocks": [
           "regression-commands"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each command names a matrix operation and its operands. Result names reappear as inputs on subsequent rows."
       },
       "batch-commands": {
         "blocks": [
           "batch-commands"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each batch instruction occupies one row. The intermediate TEMP matrix is created, used by INVERSE and finally erased."
       },
       "reg-batch": {
         "blocks": [
           "reg-batch"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. TYPE REG.SUB precedes five displayed batch instructions. Each instruction names its operation and operands."
       },
       "memory-dump": {
         "blocks": [
@@ -1585,7 +1593,8 @@
           "file-example-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The TYPE command precedes a 3 by 3 dimension header and exactly three rows of three matrix elements."
       },
       "input-code": {
         "blocks": [
@@ -1903,7 +1912,8 @@
           11
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The DDT banner, question mark and cursor prompt occupy distinct terminal rows."
       },
       "section2-right-15": {
         "block": "section2-right",
@@ -2083,7 +2093,8 @@
           7
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each row echoes one filename argument. The matching invocation supplies the same words as separate arguments in this order."
       },
       "three-file-end-2": {
         "block": "three-file-end",
@@ -2101,7 +2112,8 @@
           6
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each row echoes one filename argument. The matching invocation supplies the same words as separate arguments in this order."
       },
       "file-structure-a-7": {
         "block": "file-structure-a",
