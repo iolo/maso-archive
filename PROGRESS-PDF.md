@@ -7316,3 +7316,10 @@ has the next consecutive printed number, including the 996 rows of
 article 0029's assembly listing. Its assembler report follows that
 numbered range in a separate export. The regenerated November reader
 matched the previous export byte for byte.
+
+November 1987 articles 0005 and 0029. Keep all 448 boundaries in the
+two hex dumps. Addresses advance by eight within each listing, through
+4828 and 4C78 respectively, including across the 14 and 8 checksum
+panels. Keep the three assembler-report boundaries and all 637 boundaries
+in MAND-B.bas and GRPSHOW.bas, whose line numbers increase throughout.
+The regenerated November reader matched the prior export byte for byte.
