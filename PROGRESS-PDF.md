@@ -7634,3 +7634,10 @@ and DBASE.PRG. Trailing semicolons explicitly continue the box definition,
 menu array and calls. Each menu option has its own FillMenu call. The
 page 293 link command and sample call each occupy one line. All 129
 September reader exports matched the preceding build byte for byte.
+
+September 1991 article 0018, MAYONET. Joined the split address-search
+comment in listing 10. Recorded Keep for the interactive prompt, module
+list, and listings 4, 6, 8, 18, 20 and 21. Listing 18 deliberately places
+the empty polling-loop body on its own row. Verified all 129 September
+exports against the previous reader with only the comment join applied.
+The remaining MAYONET source boundaries still require review.

@@ -1281,7 +1281,14 @@
           "b-p322-interactive-command"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A> mayonet4 ⏎\nMAYONET>>",
+            "reason": "The entered DOS command is followed by the MAYONET prompt on its own row."
+          }
+        ]
       },
       "b-p323-command-example": {
         "blocks": [
@@ -1309,14 +1316,28 @@
           "d-listing3"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "mayonet4\ntitle\ninit\nsend\nmsend\nsense\nheader\ndataout\njaming\nchkack\ntypein\nreceive\nchkheade\nchkblock\ndatain\nacknowle\ndisksave\ndisplay\ncommands",
+            "reason": "Each row names a separate module in the project."
+          }
+        ]
       },
       "d-listing4": {
         "blocks": [
           "d-listing4"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <stdio.h>\n#include \"mayonet.h\"\n\nvoid title()\n    {\n    printf(\"\\n ⟦asterisk band⟧\");\n    printf(\"\\n *    MAYONET      VER. 4.21       1989              *\");\n    printf(\"\\n ⟦asterisk band⟧\");\n    printf(\"\\n *      by Miss Zenaida R. Burce and Dr. Sato Saga   *\");\n    printf(\"\\n * Naga College Founddation Computer Center,Naga City *\");\n    printf(\"\\n ⟦asterisk band⟧\");\n    CR;\n    }",
+            "reason": "Each printf emits a separate title row. The two asterisk bands each occur inside a complete call."
+          }
+        ]
       },
       "d-listing5": {
         "blocks": [
@@ -1335,7 +1356,14 @@
           "first": "#include <dir.h>",
           "previous": "    }",
           "last": "        {"
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <dir.h>\n#include <stdio.h>\n#include <setjmp.h>\n#include \"mayonet.h\"\n\nextern int saddr;\nextern char sfname[MAXPATH];\nextern jmp_buf jmpreceive;\n\nvoid receive()\n    {\n    setjmp(jmpreceive);  /* jemper hear when time out error datain()*/\n    while(1)\n        {\n        if(chkheader())   /* polling for header receiving of keying */\n            {\n            CR;\n            printf(\" Header Error \\n\");\n            BELL;\n            continue;\n            }\n        CR;\n        printf(\" Now Receiving %s from Computer %c \\n\",sfname,saddr);\n        if(chkblock())    /* read body of receive data */\n            break;\n        }\n    }",
+            "reason": "The receive loop separates its header test, error branch, status message and block test."
+          }
+        ]
       },
       "d-listing7": {
         "blocks": [
@@ -1349,7 +1377,14 @@
           "d-listing8"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <stdio.h>\n#include \"mayonet.h\"\n\nextern int mode;\nextern long num;\nextern char far *bufaddr;\n\nvoid display()\n    {\n    char huge *point;\n    unsigned int count;\n    point = bufaddr;    /* point point receitve buffer */\n    if(mode == ANSWER)\n        {\n        printf(\" Result \\n\");\n        printf(\" ⟦rule⟧\\n\");\n        }\n    if(mode == TALK)\n        printf(\"Message          :\");\n    if(mode == GET)\n        printf(\" Requested File :\");\n    if(mode == COMMAND)\n        printf(\"Command          :\");\n\n    for(count = 0; count < num ; count++)\n        {\n        putchar(*point);\n        point++;\n        }\n    CR;\n    CR;\n    }",
+            "reason": "The mode tests label distinct output branches, followed by the character display loop."
+          }
+        ]
       },
       "d-listing9": {
         "blocks": [
@@ -1363,7 +1398,15 @@
           "d-listing10"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "/* look for my\naddr */",
+            "replacement": "/* look for my addr */",
+            "reason": "The flush-left fragment completes the address-search comment attached to the for loop."
+          }
+        ]
       },
       "d-listing11": {
         "blocks": [
@@ -1419,7 +1462,14 @@
           "e-listing18"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <dos.h>\n#include <stdio.h>\n#include <stdlib.h>\n#include \"mayonet.h\"\n\n\nextern unsigned long swt,swtinit;\n\n\nvoid jaming()\n    {\n    unsigned int prmt;\n    CR;\n\n    printf(\" Collision Error \\n\");\n    BELL;\n\n    for(prmt = 0 ; prmt < JAMLEN ; prmt++)  /* sand jaming code */\n      {\n      while((inportb(LSR) & TSRE) == 0)\n          ;\n          outportb(THR,JAMCODE);\n      }\n    swt = swtinit + (swtinit * SWT_I * (long)rand()) / MAXRAND;\n    }",
+            "reason": "The solitary semicolon is the empty while body. The following port write is a separate statement."
+          }
+        ]
       },
       "e-listing19": {
         "blocks": [
@@ -1433,14 +1483,28 @@
           "e-listing20"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <stdio.h>\n#include <setjmp.h>\n#include <dos.h>\n#include <conio.h>\n#include \"mayonet.h\"\n\n\nextern jmp_buf   jmpreceive;\nextern unsigned long iwt;\nint   datain()\n    {\n    unsigned long cnt1;\n\n    cnt1 = 0;   /* init count */\n    while( ! (inportb(LSR) & DR))   /* while data not ready */\n        if(cnt1++ > iwt)\n            longjmp(jmpreceive,1);\n        return (inportb(RBR));\n    }",
+            "reason": "The receive-ready test encloses the timeout check. The longjmp call and the final port read each occupy a distinct statement row."
+          }
+        ]
       },
       "e-listing21": {
         "blocks": [
           "e-listing21"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <stdio.h>\n#include <dos.h>\n#include \"mayonet.h\"\n\n\nextern int cls;\n\n\nvoid   dataout(int data)\n    {\n    unsigned int cnt;\nwhile((inportb(LSR) & TSRE)==0)   /* a wait TSRE ready */\n   outportb(THR,data);                /* send byte */\n   for(cnt = 0;cnt < OWT; cnt++)\n      if((inportb(LSR) & DR))         /* if data ready */\n        if(inportb(RBR) != data)\n          break;\n        else return;\n\n   cls = 1;                         /* set collision flag */\n   return ;\n   }",
+            "reason": "The nested status and data tests lead to separate break and return statements; the closing rows set the collision flag and return."
+          }
+        ]
       }
     },
     "0019": {
