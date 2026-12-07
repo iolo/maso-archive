@@ -292,7 +292,14 @@
         "items": [
           "case-example"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "switch(num) {\ncase1:\ncase2:\ncase3: y=x+3; break;\ncase4:\ncase5:\ncase6: y=x+6; break;\ndefault: break;\n} /* switch */",
+            "reason": "Each label occupies its own row, including labels sharing a following case body."
+          }
+        ]
       },
       "for-example": {
         "items": [

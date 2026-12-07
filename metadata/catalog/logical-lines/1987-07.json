@@ -79,7 +79,14 @@
         "items": [
           "doublecode"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "main()\n{\n    double d1,d2,sum,mul;\n    double add(),times();\n    scanf(\"%f%f\",&d1,&d2);\n    sum = add(d1,d2);\n    mul = times(d1,d2);\n    printf(\"Sum : %f  Mult : %f\",sum,mul);\n}",
+            "reason": "Separate declarations precede the input, two assignments and output statement."
+          }
+        ]
       },
       "prog2": {
         "items": [

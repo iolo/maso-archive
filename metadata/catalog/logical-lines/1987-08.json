@@ -144,7 +144,14 @@
       "array-and-index": {
         "block": "a22-2",
         "excerpt": "int num[5]\nint i;",
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "int num[5]\nint i;",
+            "reason": "Each row introduces a separate int declaration, including the array row without a final semicolon."
+          }
+        ]
       }
     },
     "0003": {

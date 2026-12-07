@@ -6378,3 +6378,12 @@ The scan and discussion leave its intended placement unclear.
 Keep the surrounding directives on separate rows. The other eight
 examples retain their declarations, statements and explanatory
 comments. All 24 October reader article projections regenerated exactly.
+
+June–November 1987, thirteen C excerpts. Keep 84 restored boundaries.
+Two remain Uncertain in November article 0002. Source page 28 breaks
+after the comparison operator before NULL. Page 33 breaks after the
+bitwise OR before S_IWRITE. Both following rows are indented and
+both expressions reach the column edge. Page 28 also splits the
+quoted diagnostic between “open” and “data.txt”; the restored text
+already joins those words with a space. All 121 reader article
+projections regenerated exactly.

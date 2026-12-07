@@ -411,7 +411,14 @@
         "items": [
           "quick"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "qsort(base, noel, width, compare)\nchar *base;\nint noel, width;\nint (*compare) ();\n{\n    ⋮\n    (*compare) (i번째 원소의 주소, j번째 원소의 주소);\n    ⋮\n} /* qsort */",
+            "reason": "The parameters are declared between the function header and its body. Omission markers surround the comparison call."
+          }
+        ]
       },
       "sortd": {
         "items": [
@@ -1481,19 +1488,40 @@
         "items": [
           "int86"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "int int86(intnum, &in, &out);\nint intnum; /* 인터럽트 번호 */\nunion REGS in; /* 입력 레지스터 *\nunion REGS out;\n  /* 출력 레지스터 */",
+            "reason": "The input and output register declarations occupy separate rows. The output comment sits beneath its declaration."
+          }
+        ]
       },
       "struct1": {
         "items": [
           "struct1"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "struct window {\n    int x, y; /* 윈도우 위치 */\n    int width, height\n      /* 윈도우 크기 */\n    char *wind-mem;\n      /* 윈도우 버퍼 */\ntype def struct window *WINDOW;",
+            "reason": "The size and buffer members each have a separate indented comment. The position comment shares the coordinate declaration row."
+          }
+        ]
       },
       "args": {
         "items": [
           "args"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "WINDOW wd;\n  /* 출력하고자 하는 윈도우의 포인터 */\nint x, y;\n  /* 윈도우내의 출력위치 */\nint color;\n  /* 출력 문자열의 스크린 속성 */\nint width;\n  /* 출력 문자열의 버퍼 길이 */\nva-list arg-list;\n  /* printf( )의 제어 문자열 */",
+            "reason": "Each parameter declaration is followed by its own explanatory comment row."
+          }
+        ]
       },
       "args2": {
         "items": [

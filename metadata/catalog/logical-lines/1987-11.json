@@ -8,19 +8,50 @@
         "items": [
           "itoa"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "char digit[8];\nint age;\nFILE *fp;\n   ⋮\nage=14;\ndigit=itoa(age);\nfprintf(fp, \"age : %s\", digit);\n   ⋮",
+            "reason": "Separate declarations, assignments and the output call surround explicit omission markers."
+          }
+        ]
       },
       "struct1": {
         "items": [
           "struct1"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#define FILE struct _iobuf\n\nextern FILE {\n    char *_ptr;\n    int   _cnt;\n    char *_base;\n    char  _flag;\n    char  _file;\n} _iob[_NFILE];",
+            "reason": "The macro precedes the declaration block. Each stream member has its own declaration row."
+          }
+        ]
       },
       "openeg": {
         "items": [
           "openeg"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <stdio.h>\nFILE *fp, *fopen();\nmain()\n{\n    if ((fp=fopen(\"data.txt\", \"r\")) ==",
+            "reason": "The directive, declaration, function header and opening brace occupy separate rows before the expression."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "    if ((fp=fopen(\"data.txt\", \"r\")) ==\n        NULL) {",
+            "reason": "The operand after the operator begins an indented row near the column limit. Both a source continuation and a paper wrap fit the scan."
+          },
+          {
+            "decision": "Keep",
+            "match": "        NULL) {\n        fprintf(stderr, \"unable to open data.txt\\n\");\n        exit();\n    }\n       ⋮\n}",
+            "reason": "The remaining statement and omission boundaries are distinct in the printed excerpt."
+          }
+        ]
       },
       "cp1": {
         "items": [
@@ -38,7 +69,24 @@
         "items": [
           "createx"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <sys\\stat.h>\nint fd;\nmain()\n{\n    fd=creat(\"data.txt\", S_IREAD |",
+            "reason": "The directive, declaration, function header and opening brace occupy separate rows before the expression."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "    fd=creat(\"data.txt\", S_IREAD |\n            S_IWRITE);",
+            "reason": "The operand after the operator begins an indented row near the column limit. Both a source continuation and a paper wrap fit the scan."
+          },
+          {
+            "decision": "Keep",
+            "match": "            S_IWRITE);\n      ⋮",
+            "reason": "The remaining statement and omission boundaries are distinct in the printed excerpt."
+          }
+        ]
       },
       "len": {
         "items": [
@@ -73,7 +121,14 @@
       "file-pointer": {
         "block": "fields",
         "excerpt": "#include <stdio.h>\nFILE *fp;",
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <stdio.h>\nFILE *fp;",
+            "reason": "The include directive ends before the FILE pointer declaration."
+          }
+        ]
       }
     },
     "0003": {

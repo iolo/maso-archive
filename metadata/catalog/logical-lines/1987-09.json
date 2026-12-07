@@ -1298,7 +1298,14 @@
         "items": [
           "cprog"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <stdio.h>\n#include <math.h>\nmain()\n{\n    float a,b,c,d,e;\n    a=3.14159; b=2; c=a/b;\n    d=3.14159/2.0; e=((3.14159)/(2.0));\n    printf(\"%f\\n\",c);\n    printf(\"%f\\n\",d);\n    printf(\"%f\\n\",e);\n}",
+            "reason": "The two headers have separate directives. The three printf calls each display one calculated result."
+          }
+        ]
       }
     },
     "0046": {
