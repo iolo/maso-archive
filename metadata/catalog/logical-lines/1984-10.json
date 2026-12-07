@@ -450,6 +450,211 @@
         ],
         "format": "f",
         "joins": []
+      },
+      "transcendence-demonstration": {
+        "anchor": "opening-closing",
+        "format": "f",
+        "panels": [
+          {
+            "region": "af118-trans-panel",
+            "segment": "opening",
+            "sha256": "1de18841a49127045feb8693354fbfd1eff92abef7e0c8e4a4489d964122cb1c",
+            "transcript": [
+              "****************************************",
+              "*    TRANSCENDENCE FUNCTION            *",
+              "****************************************",
+              "C",
+              "C======================================*",
+              "C    EXP                               *",
+              "C======================================*",
+              "      A = 10.",
+              "      E = EXP(A)",
+              "      WRITE(0,35) A,E",
+              "35    FORMAT(/'    A           EXP(A)'/",
+              "     A         F6.1,8X,E8.2)",
+              "C======================================*",
+              "C    ALOG(A)                           *",
+              "C======================================*",
+              "      A = 2.0",
+              "      AL = ALOG(A)",
+              "      WRITE(0,36) A,AL",
+              "36    FORMAT(/'    A           ALOG(A)'/",
+              "     A         F6.1,8X,F10.8)",
+              "C======================================*"
+            ]
+          },
+          {
+            "region": "af119-left",
+            "segment": "ending",
+            "sha256": "609d0d4f4b132e20de166934649aaf8a9d9740916edab7b01ba2bc9836683dff",
+            "transcript": [
+              "C    ALOG10(A)                         *",
+              "C======================================*",
+              "      AL = ALOG10(A)",
+              "      WRITE(0,37) A,AL",
+              "37    FORMAT(/'    A           ALOG10(A)'/",
+              "     A         F6.1,8X,F10.8)",
+              "C======================================*",
+              "C    SIN(A)                            *",
+              "C======================================*",
+              "      A = 30.",
+              "      RAD = A * (3.141592/180.)",
+              "      S = SIN(RAD)",
+              "      WRITE(0,38) A,S",
+              "38    FORMAT(/'    A           SIN(A)'/",
+              "     A         F6.1,8X,F10.8)",
+              "C======================================*",
+              "C    COS(A)                            *",
+              "C======================================*",
+              "      C = COS(RAD)",
+              "      WRITE(0,39) A,C",
+              "39    FORMAT(/'    A           COS(A)'/",
+              "     A         F6.1,8X,F10.8)",
+              "C======================================*",
+              "C    TAN(A)                            *",
+              "C======================================*",
+              "      T = TAN(RAD)",
+              "      WRITE(0,40) A,T",
+              "40    FORMAT(/'    A           TAN(A)'/",
+              "     T         F6.1,8X,F10.8)",
+              "C======================================*",
+              "C    ASIN(A)  ACOS(A) ATAN(A)          *",
+              "C======================================*",
+              "      RTD = 180/3.141592",
+              "      A = -0.5",
+              "      AS = ASIN(A)*RTD",
+              "      WRITE(0,41) A,AS",
+              "41    FORMAT(/'    A           ASIN(A)'/",
+              "     A         F6.2,5X,F12.6)",
+              "      AC = ACOS(A)*RTD",
+              "      WRITE(0,42) A,AC",
+              "42    FORMAT(/'    A           ACOS(A)'/",
+              "     C         F6.2,5X,F12.6)",
+              "      AT = ATAN(A)*RTD",
+              "      WRITE(0,43) A,AT",
+              "43    FORMAT(/'    A           ATAN(A)'/",
+              "     T         F6.2,5X,F12.6)",
+              "      AT2 = ATAN2(A,2.0)*RTD",
+              "      WRITE(0,44) A,AT2",
+              "44    FORMAT(/'    A           ATAN2(A)'/",
+              "     2         F6.2,5X,F12.6)",
+              "C***************************************",
+              "C    SINH(A)  COSH(A)  TANH(A)         *",
+              "C***************************************",
+              "      S = SINH(A)*RTD",
+              "      WRITE(0,45) A,S"
+            ]
+          },
+          {
+            "region": "af119-right",
+            "segment": "ending",
+            "sha256": "d751f9b4a1faf94cf8bcfc10d21dbfcfdd75c3fd7fe08937f9ed954d49fa5e40",
+            "transcript": [
+              "45    FORMAT(/'    A           SINH(A)'/",
+              "     S         F6.2,5X,F12.6)",
+              "      C = COSH(A)*RTD",
+              "      WRITE(0,46) A,C",
+              "46    FORMAT(/'    A           COSH(A)'/",
+              "     A         F6.2,5X,F12.6)",
+              "      T = TANH(A)*RTD",
+              "      WRITE(0,47) A,T",
+              "47    FORMAT(/'    A           TANH(A)'/",
+              "     T         F6.2,5X,F12.6)",
+              "      STOP",
+              "      END"
+            ]
+          }
+        ],
+        "notes": [
+          "All 13 FORMAT statements retain a separate fixed-form continuation record, including the digit 2 in column six for label 44. The WRITE for label 45 ends the left panel and the FORMAT starts the right. The output band follows END and is exported separately."
+        ]
+      },
+      "transcendence-output": {
+        "anchor": "ending-output-caption",
+        "format": "txt",
+        "panels": [
+          {
+            "region": "af119-right",
+            "segment": "ending",
+            "sha256": "d751f9b4a1faf94cf8bcfc10d21dbfcfdd75c3fd7fe08937f9ed954d49fa5e40",
+            "transcript": [
+              "    A           EXP(A)",
+              "  10.0       .22E+05",
+              "",
+              "    A           ALOG(A)",
+              "   2.0       .69314700",
+              "",
+              "    A           ALOG10(A)",
+              "   2.0       .30103000",
+              "",
+              "    A           SIN(A)",
+              "  30.0       .50000000",
+              "",
+              "    A           COS(A)",
+              "  30.0       .86602500",
+              "",
+              "    A           TAN(A)",
+              "  30.0       .57735000",
+              "",
+              "    A           ASIN(A)",
+              "  -.50       -30.000000",
+              "",
+              "    A           ACOS(A)",
+              "  -.50       120.000000",
+              "",
+              "    A           ATAN(A)",
+              "  -.50       -26.565100",
+              "",
+              "    A           ATAN2(A)",
+              "  -.50       -14.036200",
+              "",
+              "    A           SINH(A)",
+              "  -.50       -29.856600",
+              "",
+              "    A           COSH(A)",
+              "  -.50       64.608200",
+              "",
+              "    A           TANH(A)",
+              "  -.50       -26.477400"
+            ]
+          }
+        ]
+      },
+      "square-root-example": {
+        "anchor": "opening-sqrt-explanation",
+        "format": "f",
+        "panels": [
+          {
+            "region": "af118-sqrt-panel",
+            "segment": "opening",
+            "sha256": "acd9637ca0ce56c0f37aad0be14eed31374f0f156d3043090a6acd12aea136a8",
+            "transcript": [
+              "****************************************",
+              "*    SQUARE ROOT                       *",
+              "****************************************",
+              "      A = 5.",
+              "      S = SQRT(A)",
+              "      WRITE(0,34) A,S",
+              "34    FORMAT(/'    A           SQRT(A)'/",
+              "     A         F6.1,5X,F13.6)"
+            ]
+          }
+        ]
+      },
+      "square-root-output": {
+        "anchor": "opening-sqrt-explanation",
+        "format": "txt",
+        "panels": [
+          {
+            "region": "af118-sqrt-panel",
+            "segment": "opening",
+            "sha256": "acd9637ca0ce56c0f37aad0be14eed31374f0f156d3043090a6acd12aea136a8",
+            "transcript": [
+              "    A           SQRT(A)",
+              "   5.0          2.236070"
+            ]
+          }
+        ]
       }
     },
     "0006": {
