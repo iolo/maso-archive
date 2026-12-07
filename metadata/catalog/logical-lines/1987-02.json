@@ -757,7 +757,14 @@
         "items": [
           "pascalA"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "program heap1(input,output);\n   const Maxdata = 100;\n   var m,n:integer;\n         a:array [1..Maxdata] of integer;\n\nprocedure Print;\n    var  i:integer;\n    begin\n        for i:= 1 to m do\n           begin\n              writeln('Data',i:2,': ',a[i],', ')\n           end;\n        writeln;\n     end;\n\nprocedure Downheap(k: integer);\n   label 0;\n   var i,j,v: integer;\n   begin\n   v:=a[k];\n   while k<=n div 2 do\n      begin\n      j:=k+k;\n         if j<n then if a[j]<a[j+1] then j:=j+1;\n         if v>=a[j] then goto 0;\n      a[k]:=a[j]; a[j]:=v; k:=j;\n      end;\n 0:a[k]:=v\n   end;\n\nprocedure Heapsort;\n   var   k,t,m :integer;\n   begin\n   m:=n;\n   for k:=m div 2 downto 1 do\n       Downheap(k);\n   repeat\n      t:=a[1]; a[1]:=a[n]; a[n]:=t;\n      n:=n-1; Downheap(1)\n   until n<=1;\n   end;\n\nfunction Inputdata:integer;\n   var   n,t:integer;\n   begin\n      n:=1;\n      repeat\n         Write('Input Data',n,': ');\n         readln(a[n]);\n         n:=n+1;\n      until (n>Maxdata) or (a[n-1]=-9999);\n      n:=n-1;\n      if a[n]=-9999 then n:=n-1;\n   Inputdata:=n\n   end;\n\n{ begin of program }\nbegin\n   m:=Inputdata;\n   n:=m;\n   Writeln('INPUT STRING IS AS FOLLOWING:');\n   Print;\n   Heapsort;\n   Writeln('OUTPUT STRING IS AS FOLLOWING:');\n   Print;\nend.",
+            "reason": "The Downheap and Heapsort bodies repeat the layout of the separate procedure examples. The three exchange assignments share a row, followed by the decrement and call together. Blank rows separate routines."
+          }
+        ]
       }
     },
     "0010": {

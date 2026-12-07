@@ -2604,7 +2604,14 @@
         "items": [
           "l4a"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Procedure Dir(Drv,Videolimit:Integer);\n\n  Const\n    Settrk=9;\n    Setsec=10;\n    Setdma=11;\n    Readdsk=12;\n    Writedsk=13; { Bios Fn Number }\n    Setdrv=$E { 14 }; { Bdos Fn Number }\n\n  Type\n    Form\n    = Record\n        User: Byte;\n        Filename: Array [1..8] Of Char;\n        Fileext: Array [1..3] Of Char;\n        Entrynum: Byte;\n        Unused: Integer;\n        Leng: Byte;\n        Map: Array [1..16] Of Byte;\n      End;\n\n  Var\n    Entry: Array [1..4] Of Form;\n    Column,I,J,N:Integer;\n\n  Begin\n\n    Column:=0;\n    Bdos(Setdrv,Drv);\n    Bios(Settrk,3);\n\n    For I:=0 To 15 Do\n      Begin\n          Bios(Setdma,Addr(Entry[1].User));\n          Bios(Setsec,I);\n          Bios(Readdsk);\n\n          For N:=1 To 4 Do\n            With Entry [N] Do\n              Begin\n                If (User<>$E5) And (Entrynum=0)\n                  Then\n                    Begin\n\n                      For J:=1 To 8 Do\n                        Write(Filename[J]);\n                      Write('.');\n\n                      For J:=1 To 3 Do\n                        Write(Fileext[J]);\n                      Write(' : ');\n\n                      Column:=Column+1;\n                      If Column=Videolimit Then\n                        Begin\n                          Writeln;\n                          Column:=0;\n                        End;\n                    End;\n              End; { Of With }\n        End; { Of For }\n    End; { Of Proc }\n\n    Begin\n      Dir(0,5);\n        {* 0 Means Drive A: *}\n        {* 5 Means 5 File-Names In A Line *}\n    End.",
+            "reason": "The short Form type name precedes the record introducer. Each directory field occupies one row. Parallel loops print the filename and extension. The closing block has separate comment rows for both call arguments."
+          }
+        ]
       },
       "UCSD": {
         "items": [

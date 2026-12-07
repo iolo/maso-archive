@@ -6451,3 +6451,11 @@ insertion and deletion procedures both align their second parameter
 on a separate row. The July matrix example initializes both columns
 of one matrix row together. All 103 reader article projections
 regenerated exactly.
+
+February 1987 article 0009 and March 1987 article 0022, Pascal
+heapsort and directory routines. Keep 65 breaks in the full sort
+and 68 in Dir. The sort repeats the three-assignment exchange row
+from the standalone procedure. Dir places its filename and extension
+output in parallel loops, then explains the two arguments to its
+example call on separate comment rows. All 37 reader article
+projections regenerated exactly.
