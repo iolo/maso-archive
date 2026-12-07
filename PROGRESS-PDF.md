@@ -10286,3 +10286,11 @@ pairs share a basename across different extensions, including the 1992
 C++ sources and headers. The remaining 93 exports belong to the dedicated
 April 1984 projection. The PDF, paper C and April logical-line test
 modules passed all nine tests.
+
+September 1991 article 0018, page 338, listing 18 (JAMING.C). Matched
+the figure frame to the existing e-listing18.c export through the
+ordered left and right code regions in the article block. Both code
+boxes start at normalized y=0.764, just above the frame at 0.765, so a
+strict enclosure test misses them. The reader text matches the restored
+block. Its cataloged Keep decision preserves the solitary semicolon as
+the empty while body before the following outportb statement.
