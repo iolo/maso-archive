@@ -63,3 +63,16 @@ python3 -m tools.scan_cleanup --verify archive/scans/1987-04
 ```
 
 See [progress](../PROGRESS-SCANS.md) and the [plan](../PLAN-SCANS.md).
+
+## Paper listing logical-line pass
+
+The first 21 exports cover five of the 24 articles with mapped code.
+The C tutorial keeps the assignment and equality examples separate,
+including the else clause that continues in another mapped region.
+The BASIC DATA lesson retains its long machine-code DATA row as one
+numbered statement. TAPE DIR has 119 numbered lines. The April bulletin
+preserves the two PRINT statements that communicate the Bank DOS
+corrections. Article 0039 keeps the signed hexadecimal results with
+their immediate-mode commands. All 21 files matched the generated
+reader entries. Nineteen code-bearing articles and the volume-wide
+review and browser check remain.

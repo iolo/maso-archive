@@ -1,0 +1,143 @@
+{
+  "volume": "1987-04",
+  "source": "scans",
+  "layout": "reading-items",
+  "articles": {
+    "0008": {
+      "figcode": {
+        "items": [
+          "figcode"
+        ],
+        "format": "c"
+      },
+      "hello": {
+        "items": [
+          "hello"
+        ],
+        "format": "c"
+      },
+      "examples": {
+        "items": [
+          "examples"
+        ],
+        "format": "txt"
+      },
+      "helloformat": {
+        "items": [
+          "helloformat"
+        ],
+        "format": "c"
+      },
+      "call": {
+        "items": [
+          "call"
+        ],
+        "format": "c"
+      },
+      "forloop": {
+        "items": [
+          "forloop"
+        ],
+        "format": "txt"
+      },
+      "forever": {
+        "items": [
+          "forever"
+        ],
+        "format": "txt"
+      },
+      "fib": {
+        "items": [
+          "fib"
+        ],
+        "format": "c"
+      },
+      "chars": {
+        "items": [
+          "chars"
+        ],
+        "format": "c"
+      },
+      "assign": {
+        "items": [
+          "assign"
+        ],
+        "format": "c"
+      },
+      "equal": {
+        "items": [
+          "equal"
+        ],
+        "format": "c"
+      }
+    },
+    "0009": {
+      "demo": {
+        "items": [
+          "demo"
+        ],
+        "format": "bas"
+      },
+      "l1": {
+        "items": [
+          "l1"
+        ],
+        "format": "bas"
+      },
+      "input": {
+        "items": [
+          "input"
+        ],
+        "format": "bas"
+      },
+      "restore": {
+        "items": [
+          "restore"
+        ],
+        "format": "txt"
+      },
+      "l2": {
+        "items": [
+          "l2"
+        ],
+        "format": "bas"
+      }
+    },
+    "0020": {
+      "tape-dir": {
+        "items": [
+          "a"
+        ],
+        "format": "bas"
+      }
+    },
+    "0031": {
+      "bank-dos-bulletin": {
+        "items": [
+          "correction"
+        ],
+        "format": "bas"
+      }
+    },
+    "0039": {
+      "madcode": {
+        "items": [
+          "madcode"
+        ],
+        "format": "bas"
+      },
+      "madcode2": {
+        "items": [
+          "madcode2"
+        ],
+        "format": "bas"
+      },
+      "madout": {
+        "items": [
+          "madout"
+        ],
+        "format": "txt"
+      }
+    }
+  }
+}
