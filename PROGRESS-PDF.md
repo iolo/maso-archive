@@ -9684,3 +9684,10 @@ the three motion keys. “Or press” introduces four more choices. The
 parameter names, keys and axes align above these instructions, and the
 memory/disk prompt has its own row. Recorded Keep for all 17 breaks.
 All 184 November entries matched the preceding reader build.
+
+December 1984 articles 0002, 0008, 0024 and 0028. Verified 977 Keep
+boundaries across seven addressed dumps. Each address within a run
+matches the preceding address plus its data-field count. Article 0002
+ends its first run at 0500 and resumes at 0800. Article 0008 retains
+the short endpoint rows of the spin and shape object listings. All 174
+December exports matched the existing reader.

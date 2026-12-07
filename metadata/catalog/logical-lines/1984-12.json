@@ -657,7 +657,8 @@
       "program-hex": {
         "format": "txt",
         "row_kind": "unnumbered",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 208 breaks. Every row begins with its own address. Within each run, the next address advances by the preceding data-field count. The first run ends at 0500 and the second begins at 0800."
       }
     },
     "0003": {
@@ -1316,7 +1317,8 @@
           "opening-listing-obj81"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 307 breaks. Every row begins with its own address. Within each run, the next address advances by the preceding data-field count."
       },
       "shape1-obj": {
         "blocks": [
@@ -1324,7 +1326,8 @@
           "opening-listing-shape182"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 108 breaks. Every row begins with its own address. Within each run, the next address advances by the preceding data-field count."
       },
       "spin-shapes": {
         "blocks": [
@@ -2451,7 +2454,8 @@
           "column64-font-data-list2"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 223 breaks. Every row begins with its own address. Within each run, the next address advances by the preceding data-field count."
       },
       "column64-assembly-list1-source": {
         "blocks": [
@@ -2472,17 +2476,20 @@
       "relocator-main-hex": {
         "format": "txt",
         "row_kind": "opaque-hex-address-and-byte-fields",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 77 breaks. Every row begins with its own address. Within each run, the next address advances by the preceding data-field count."
       },
       "relocator-data2-hex": {
         "format": "txt",
         "row_kind": "opaque-hex-address-and-byte-fields",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 14 breaks. Every row begins with its own address. Within each run, the next address advances by the preceding data-field count."
       },
       "relocator-data3-hex": {
         "format": "txt",
         "row_kind": "opaque-hex-address-and-byte-fields",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 40 breaks. Every row begins with its own address. Within each run, the next address advances by the preceding data-field count."
       }
     },
     "0021": {
