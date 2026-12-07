@@ -7434,3 +7434,10 @@ Every statement has an increasing line number. BGV2 also supplies
 a hexadecimal prefix for each of its 155 rows. In article 0002 listing
 3, a blank separates BLOAD from the numbered screen setup. All 206
 regenerated January exports matched the previous reader byte for byte.
+
+January 1988, 29 short examples across eight articles (0005, 0007,
+0008, 0013, 0016, 0020, 0021 and 0033). Keep 70 reader boundaries.
+The dBASE dot prompts distinguish commands even where their printed
+annotations continue below. The printer settings table confirms one
+code sequence per setting. All 206 January exports matched the prior
+reader after regeneration.

@@ -435,7 +435,14 @@
           "a-p33-middle-env"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "set LIB=C : \\LIB\nset TMP=C : \\TMP\nset INCLUDE=C : \\INCLUDE",
+            "reason": "Each SET assigns a distinct environment variable."
+          }
+        ]
       },
       "a-p33-middle-config": {
         "blocks": [
@@ -483,14 +490,28 @@
           "a-p34-right-commands1"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "msc parse eval display;\nlink parse eval display, calc;",
+            "reason": "The compiler and linker run as separate commands."
+          }
+        ]
       },
       "a-p34-right-commands2": {
         "blocks": [
           "a-p34-right-commands2"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "msc eval;\nlink parse eval display, calc;",
+            "reason": "The compiler and linker run as separate commands."
+          }
+        ]
       },
       "b-p35-left-rule": {
         "blocks": [
@@ -567,28 +588,56 @@
           "b-p36-middle-bad-function"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "int add(x, y);\nint x, y;\n{\n⋮\n} ;",
+            "reason": "The function header and parameter declaration precede a braced body with its own omission mark."
+          }
+        ]
       },
       "b-p36-middle-bad-pointer": {
         "blocks": [
           "b-p36-middle-bad-pointer"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "char *s;\nstrcpy(s, “This is a fatal error”);",
+            "reason": "The example gives the declaration and each executable statement separate semicolon-terminated rows."
+          }
+        ]
       },
       "b-p36-right-array": {
         "blocks": [
           "b-p36-right-array"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "char s[20];\nstrcpy(s, “This is not an error”);",
+            "reason": "The example gives the declaration and each executable statement separate semicolon-terminated rows."
+          }
+        ]
       },
       "b-p36-right-allocated": {
         "blocks": [
           "b-p36-right-allocated"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "char *s;\ns=calloc(20, sizeof(char));\nstrcpy(s, “This is not an error”);",
+            "reason": "The example gives the declaration and each executable statement separate semicolon-terminated rows."
+          }
+        ]
       }
     },
     "0007": {
@@ -625,14 +674,28 @@
           "p48-list-example"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "]LIST 10,25\n10  DATA 1,2,3\n20  INPUT AB",
+            "reason": "The LIST command is followed by two distinctly numbered BASIC statements."
+          }
+        ]
       },
       "p48-monitor-commands": {
         "blocks": [
           "p48-monitor-commands"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "]CALL-151\n*800.82F",
+            "reason": "CALL enters the monitor and the asterisk starts its memory-range command."
+          }
+        ]
       },
       "p48-memory-dump": {
         "blocks": [
@@ -688,7 +751,14 @@
           "p53-dec-cp"
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "DEC A\nCP 0CH",
+            "reason": "DEC and CP are distinct instructions."
+          }
+        ]
       },
       "p53-cp-only": {
         "blocks": [
@@ -702,14 +772,28 @@
           "p55-three-operations"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "① A=A+4\n② A=A∧11110011\n③ A=A−1",
+            "reason": "Each circled number introduces a separate entry."
+          }
+        ]
       },
       "p55-result-classes": {
         "blocks": [
           "p55-result-classes"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "① 4n→FFH\n② 4n+1→00H\n③ 4n+2→01H\n④ 4n+3→10B=02H",
+            "reason": "Each circled number introduces a separate entry."
+          }
+        ]
       },
       "blist10": {
         "blocks": [
@@ -880,14 +964,28 @@
           "a-p112-commands"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "INSTALL SUPERKEY\nKEY\nINSTALL SIDEKICK\nSK",
+            "reason": "INSTALL registers the named programs. Separate command rows invoke them."
+          }
+        ]
       },
       "a-p113-commands": {
         "blocks": [
           "a-p113-commands"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "INSTALL TIMER HGKEY\nTIMER\nHGKEY",
+            "reason": "INSTALL registers the named programs. Separate command rows invoke them."
+          }
+        ]
       },
       "a-p113-console": {
         "blocks": [
@@ -1163,6 +1261,13 @@
         "omit_rows": [
           "                        을 연다.",
           "         wslist.mrg로 복사한다."
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": " .use maillist\n                        을 연다.\n .copy to wslist.mrg delimited with “\n         wslist.mrg로 복사한다.",
+            "reason": "Each dot prompt starts a distinct dBASE command."
+          }
         ]
       },
       "p61-shop-commands": {
@@ -1195,6 +1300,13 @@
           "opchar.csv로 복사한다.",
           "antity, unitprice 필드사이에 ’를 삽입하",
           "여 shopnum.csv로 복사한다."
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": " .use shoplist\n                       을 연다.\n .copy to shopchar.csv fields item.name, units, dept, dtoc(date);delimited with ”\noc(date) 필드사이에 ”를 삽입하여 sh\nopchar.csv로 복사한다.\n .copy to shopnum.csv fields quantity, unitprice;delimited with ,\nantity, unitprice 필드사이에 ’를 삽입하\n여 shopnum.csv로 복사한다.",
+            "reason": "Each dot prompt starts a distinct dBASE command."
+          }
         ]
       },
       "p62-sdf-commands": {
@@ -1212,6 +1324,13 @@
           "                  브를 B로 지정한다.",
           "                         일을 연다.",
           "    화일을 sdf형식으로 복사한다."
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": " .set default to B:\n                  브를 B로 지정한다.\n .use shoplist\n                         일을 연다.\n .copy to shoplist.dat sdf\n    화일을 sdf형식으로 복사한다.",
+            "reason": "Each dot prompt starts a distinct dBASE command."
+          }
         ]
       },
       "p62-type-command": {
@@ -1270,6 +1389,13 @@
           "                       을 연다.",
           "     t 화일을 sdf형식으로 변환하여",
           "     wp.txt 화일에 복사한다."
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": " .use shoplist\n                       을 연다.\n .copy to wp.txt sdf\n     t 화일을 sdf형식으로 변환하여\n     wp.txt 화일에 복사한다.",
+            "reason": "Each dot prompt starts a distinct dBASE command."
+          }
         ]
       },
       "p62-report-commands": {
@@ -1291,6 +1417,13 @@
           "        을 outfile화일에 기록한다.",
           "        트 화일인 shopform의 내용",
           "        을 outfile.txt로 복사한다."
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": " .use shoplist\n                       을 연다.\n .set alternate to outfile\n        트 화일인 outfile을 만든다.\n .set alternate on\n        입력과 화면에 표시된 내용\n        을 outfile화일에 기록한다.\n .report form shopform\n        트 화일인 shopform의 내용\n        을 outfile.txt로 복사한다.",
+            "reason": "Each dot prompt starts a distinct dBASE command."
+          }
         ]
       },
       "p63-off-quit-commands": {
@@ -1306,6 +1439,13 @@
         "omit_rows": [
           "          ate on’기능을 오프시킨다.",
           "               빠져 나온다."
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": " .set alternate off\n          ate on’기능을 오프시킨다.\n .quit\n               빠져 나온다.",
+            "reason": "Each dot prompt starts a distinct dBASE command."
+          }
         ]
       },
       "p63-direct-report-command": {
@@ -1531,6 +1671,13 @@
           {
             "suffix": "〈RETURN〉",
             "count": 3
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "ls\nbeep\ncls",
+            "reason": "The sequence invokes ls, beep and cls separately."
           }
         ]
       },
@@ -2375,6 +2522,13 @@
             "match": "E START . NEXT . VALUE[10]\n[3]",
             "replacement": "E START . NEXT . VALUE[10][3]"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "E RealArray[4, 3]\nE InString\nE PersonRecord[12]. ID. Lastname\nE PT . Index1\nE START . NEXT . VALUE[10][3]",
+            "reason": "Each E command examines a different expression."
+          }
         ]
       },
       "cmd-q-syntax": {
@@ -2435,7 +2589,14 @@
           "p110-default-codes"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "27, 71\n27, 72\n27, 45, 49\n27, 45, 48\n15\n27, 48\n27, 50\nEpson",
+            "reason": "The seven printer settings each have a separate code sequence, followed by the printer name. The labeled table confirms the row divisions."
+          }
+        ]
       },
       "p110-printer-table-left": {
         "blocks": [
@@ -2451,6 +2612,13 @@
             "match": "Turn off Underline             27, 45,\n48",
             "replacement": "Turn off Underline             27, 45, 48"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Turn on Double Strike or Bold  27, 71\nTurn off Double Strike or Bold 27, 72\nTurn on Underline              27, 45, 49\nTurn off Underline             27, 45, 48\nTurn on Compressed mode        15\n8 Lines per Inch               27, 48",
+            "reason": "The seven printer settings each have a separate code sequence, followed by the printer name. The labeled table confirms the row divisions."
+          }
         ]
       },
       "p110-printer-table-right": {
@@ -2458,7 +2626,14 @@
           "p110-printer-table-right"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "6 Lines per Inch  27, 50\nName of printer   Epson",
+            "reason": "The seven printer settings each have a separate code sequence, followed by the printer name. The labeled table confirms the row divisions."
+          }
+        ]
       },
       "p110-data-fields": {
         "blocks": [
@@ -2486,14 +2661,28 @@
           "listing2-xref"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "                  Cross Reference Page 1\nHASH       1\nI          4   13   15\nILENGTH    4   11   13\nISUM       4   12   15   15   17   18\nITEM       5    9   15",
+            "reason": "The heading precedes one cross-reference row for each identifier."
+          }
+        ]
       },
       "listing2-totals": {
         "blocks": [
           "listing2-totals"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Number Include Files      :     0\nTotal Number Functions    :     0\nTotal Number Procedures   :     0\nTotal Different Variables :     5\nTotal Variables Used      :    16\nTotal Lines Processed     :    21",
+            "reason": "Each row labels a different summary count."
+          }
+        ]
       }
     },
     "0030": {
@@ -2554,6 +2743,13 @@
             "match": "Include directories: c:\\tc\\inc;c:\\\nuser",
             "replacement": "Include directories: c:\\tc\\inc;c:\\user"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Include directories: c:\\tc\\inc;c:\\user\nOutput directory: c:\\user\nLibrary directory: c:\\tc\\lib\nTurbo C directory: c:\\tc",
+            "reason": "Each labeled row names a separate directory setting."
+          }
         ]
       },
       "a-figure4-screen-text": {
@@ -2561,7 +2757,14 @@
           "a-figure4-screen-text"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "C>demo2\n데모 1이 끝났읍니[illegible]\n데모 2가 끝났읍니다.",
+            "reason": "The command is followed by distinct completion messages for demos 1 and 2."
+          }
+        ]
       },
       "DEMO": {
         "blocks": [
