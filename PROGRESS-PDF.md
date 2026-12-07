@@ -1,5 +1,9 @@
 # PDF restoration progress
 
+## September 1984 logical listings · 2026-12-07
+
+The September inventory contains 116 mapped code blocks across 16 of 37 restored articles. The first batch covers 운석격파 (0006) and ON...GOTO의 활용 (0013). The six meteor-game blocks form one 118-line program numbered 10 through 1180 in steps of ten. Each numbered row is complete. The three control-flow examples retain their separate numbering and printed placeholder statements. The pinned export and reader projection produced four listings and 138 logical lines. Execution remains unverified.
+
 ## August 1984 logical listings · 2026-12-07
 
 The August 1984 listing inventory and export checks cover all 284 declared groups and all 1,159 code blocks across 37 restored article records. Each of the 286 reader entries matches its exported file byte for byte. The exports contain 5,933 logical lines, including 284 in 사과 귀신 (0035). Its 26 hexadecimal sprite DATA rows supply 416 bytes for the 13 sprites. Line 330 also contains a transcribed apostrophe after DATA. At a 320-pixel viewport, all 286 rendered listings passed browser selection, clipboard, and download-content checks against their exports. This completes the August logical-line pass for the restored article maps. Game execution remains unverified.

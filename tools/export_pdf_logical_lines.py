@@ -135,7 +135,14 @@ def export(plan, output, reader=None):
         entries = []
         for group, joins in groups.items():
             spec = joins
-            if 'block' in joins:
+            if 'blocks' in spec:
+                ids = spec['blocks']
+                if not ids or len(ids) != len(set(ids)):
+                    raise ValueError(f'Expected distinct source blocks: {group}')
+                text = apply_joins(''.join(blocks[block_id] for block_id in ids), spec, group)
+                extension = spec['format']
+                count = len(text.splitlines())
+            elif 'block' in joins:
                 block, = [b for b in article['blocks'] if b['id'] == joins['block']]
                 rows = block['text'].splitlines()
                 first, last = joins['rows']
@@ -173,7 +180,7 @@ def export(plan, output, reader=None):
             path.write_bytes(text.encode())
             counts[f'{key}/{group}'] = count
             if reader is not None:
-                ids = [spec['block']] if 'block' in spec else source_groups[group]['block_ids']
+                ids = [spec['block']] if 'block' in spec else spec['blocks'] if 'blocks' in spec else source_groups[group]['block_ids']
                 entries.append(dict(blocks=ids, file=path.name, text=text, row=spec.get('rows', [1])[0]))
         if reader is not None:
             reader[article['id']] = sorted(entries, key=lambda entry: entry['row'])

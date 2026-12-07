@@ -1,0 +1,48 @@
+{
+  "articles": {
+    "0006": {
+      "destroy-the-meteor": {
+        "blocks": [
+          "p41r01-text",
+          "p41r02-text",
+          "p41r03-text",
+          "p41r04-text",
+          "p41r05-text",
+          "p41r06-text"
+        ],
+        "format": "bas",
+        "joins": []
+      }
+    },
+    "0013": {
+      "on-goto-list-one-apple-if": {
+        "block": "p65r02-text",
+        "rows": [
+          1,
+          8
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "on-goto-list-two-if-else": {
+        "block": "p65r04-text",
+        "rows": [
+          1,
+          6
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "on-goto-list-three-apple-on-goto": {
+        "block": "p65r06-text",
+        "rows": [
+          1,
+          6
+        ],
+        "format": "bas",
+        "joins": []
+      }
+    }
+  },
+  "volume": "1984-09"
+}
