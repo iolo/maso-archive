@@ -2100,8 +2100,17 @@
           {
             "match": "44A5:C9 CE D3  516         ASC \"INSERT   FILE DIS\nK (CR) \"",
             "replacement": "44A5:C9 CE D3  516         ASC \"INSERT   FILE DISK (CR) \""
+          },
+          {
+            "match": "43F2:A4 A4 A0  496         ASC \"$$      MENUE $$\n\"",
+            "replacement": "43F2:A4 A4 A0  496         ASC \"$$      MENUE $$\""
+          },
+          {
+            "match": "43FE:D3 D4 C1  498         ASC \"START    NEW FILE\n⟦dash band: count unknown⟧ 1\"",
+            "replacement": "43FE:D3 D4 C1  498         ASC \"START    NEW FILE ⟦dash band: count unknown⟧ 1\""
           }
-        ]
+        ],
+        "boundary_review": "Statements 496 and 498 each wrap inside an ASC string. The page 152 scan block shows their unnumbered endings before addressed object rows. The final A4 A4 at 43FB closes the emitted title with two dollar signs. At 440A the bytes CC C5 A0 end FILE with a space before the dash run. Keep the addressed object rows and the numbered statement starts."
       },
       "list2": {
         "blocks": [

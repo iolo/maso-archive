@@ -9894,3 +9894,9 @@ across three assembler reports using their statement numbers, filename
 headings and addressed object rows. Article 0007's separate MLE report
 has two unnumbered string fragments after statements 496 and 498 that
 need individual review. The February export matched its preceding build.
+
+February 1985 article 0007, MLE assembler report. Joined the closing
+quote of ASC statement 496 and the menu suffix of statement 498.
+The page 152 scan block and adjacent object rows establish both split
+points. The last title byte is A4, and FILE is followed by A0 before
+the dash run. Verified the February reader changed only at these joins.
