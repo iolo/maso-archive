@@ -3659,7 +3659,8 @@
       "adult-q20-program": {},
       "adult-q21-stack-pseudocode": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 10 breaks. Four initial assignments precede six individual PUSH or POP operations and the final sum."
       },
       "adult-q31-program": {},
       "adult-q32-program": {
@@ -3708,7 +3709,8 @@
           "numbered",
           "numbered",
           "numbered"
-        ]
+        ],
+        "boundary_review": "Keep all seven breaks. INPUT has its own row, followed by six numbered exercise rows and the separate target 44 END."
       },
       "high-q36-program": {},
       "high-q39-program": {

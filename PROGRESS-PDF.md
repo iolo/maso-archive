@@ -9359,3 +9359,12 @@ Words sound monitor session. SAMPLE.CMD prefixes each introductory
 comment row with an asterisk and uses separate question-mark commands
 for blank display lines. Checked all 124 raccoon row addresses at
 twelve-byte intervals. All 196 May exports matched the prior build.
+
+May 1984 article 0033, programming examination. Checked 413 internal
+boundaries in 72 BASIC exports. Each surviving row starts with a line
+number. Elementary question 21 repeats 40 and 30 with different
+assignments, and high-school question 29 gives seven assignments out of
+numerical order. Kept the printed order and the standalone line numbers
+in high-school questions 19 and 22 and middle-school question 33.
+Recorded the 17 Keep decisions in the stack and permutation examples
+separately. All 196 May exports matched the preceding reader build.
