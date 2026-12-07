@@ -660,7 +660,8 @@
           "annotated-example"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the breaks between the 29 numbered BASIC rows. Each starts with a distinct statement number, increasing from 1000 through 1200. Rows 1060 and 1080 consist solely of their printed line numbers."
       },
       "circled-example": {
         "blocks": [

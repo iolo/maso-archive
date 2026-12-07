@@ -10103,3 +10103,9 @@ eight screens. BASIC line 243 prints the two parts of the diskette
 instruction separately. Line 655 prints the final PASS04 sentence as
 one string, corroborated by listing 5. Joined its last two printed rows.
 Verified this one break was the only change to the November reader export.
+
+October and November 1985 numbered BASIC pass. Confirmed 29 row starts
+in the October article 0005 annotated music example, including standalone
+line numbers 1060 and 1080. In November articles 0005, 0041, 0044 and
+0045, verified 421 row starts across seven listings after applying their
+archived joins. Both reader exports matched their preceding builds.

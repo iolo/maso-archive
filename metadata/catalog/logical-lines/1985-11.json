@@ -46,7 +46,8 @@
             "match": "300 PRINT\"BSAVE\";CHR$(34);\"CAS:LPTOUT\";CHR$(34);\",\n&hD000,&hD150\"",
             "replacement": "300 PRINT\"BSAVE\";CHR$(34);\"CAS:LPTOUT\";CHR$(34);\",&hD000,&hD150\""
           }
-        ]
+        ],
+        "boundary_review": "Keep the breaks between the 98 numbered BASIC rows. Each starts with a distinct statement number, increasing from 0 through 2210. The 2 recorded joins restore physical wraps within the listing."
       },
       "list2": {
         "blocks": [
@@ -3023,7 +3024,8 @@
           "basic1a"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the breaks between the 94 numbered BASIC rows. Each starts with a distinct statement number, increasing from 1000 through 4430."
       },
       "output1": {
         "blocks": [
@@ -3073,7 +3075,8 @@
           "basic3a"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the breaks between the 59 numbered BASIC rows. Each starts with a distinct statement number, increasing from 1000 through 4160."
       },
       "output3": {
         "blocks": [
@@ -3275,7 +3278,8 @@
           "sirene-d"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the breaks between the 14 numbered BASIC rows. Each starts with a distinct statement number, increasing from 100 through 230."
       },
       "ufo": {
         "blocks": [
@@ -3284,7 +3288,8 @@
           "ufo-c"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the breaks between the 13 numbered BASIC rows. Each starts with a distinct statement number, increasing from 100 through 220."
       },
       "amblence": {
         "blocks": [
@@ -3374,7 +3379,8 @@
           "list1-3"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the breaks between the 11 numbered BASIC rows. Each starts with a distinct statement number, increasing from 10 through 1030."
       },
       "list1-4": {
         "blocks": [
@@ -3681,7 +3687,8 @@
             "match": "2270 SPRITE$(0)=CHR$(&H80)+\"'p8\"+CHR$(28)+CHR$(14)+CHR$(7)+C\nHR$(2)",
             "replacement": "2270 SPRITE$(0)=CHR$(&H80)+\"'p8\"+CHR$(28)+CHR$(14)+CHR$(7)+CHR$(2)"
           }
-        ]
+        ],
+        "boundary_review": "Keep the breaks between the 132 numbered BASIC rows. Each starts with a distinct statement number, increasing from 1000 through 2310. The 59 recorded joins restore physical wraps within the listing."
       },
       "hardcopy-disassembly": {
         "blocks": [
