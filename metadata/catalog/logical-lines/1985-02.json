@@ -619,6 +619,344 @@
         "format": "bas",
         "joins": []
       }
+    },
+    "0032": {
+      "alarm-input": {
+        "blocks": [
+          "alarm-input"
+        ],
+        "format": "occ",
+        "joins": []
+      },
+      "alarm-output": {
+        "blocks": [
+          "alarm-output"
+        ],
+        "format": "occ",
+        "joins": []
+      },
+      "list1": {
+        "blocks": [
+          "list1-part1",
+          "list1-part2",
+          "list1-part3"
+        ],
+        "format": "occ",
+        "joins": []
+      },
+      "list2": {
+        "blocks": [
+          "list2-part1",
+          "list2-part2",
+          "list2-end"
+        ],
+        "format": "occ",
+        "joins": []
+      },
+      "operator-table": {
+        "blocks": [
+          "operator-table"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "sequential-example": {
+        "blocks": [
+          "sequential-example"
+        ],
+        "format": "occ",
+        "joins": [
+          {
+            "match": " VAR x :       --x의 지역변수\n                 선언",
+            "replacement": " VAR x :       --x의 지역변수 선언"
+          },
+          {
+            "match": " SER Q         --순차 프로세\n                 스",
+            "replacement": " SER Q         --순차 프로세스"
+          },
+          {
+            "match": "  c1 ?x        --c1로 부터\n                 x를 읽음",
+            "replacement": "  c1 ?x        --c1로 부터 x를 읽음"
+          },
+          {
+            "match": "  c2 !x*x      --c2로 x²을\n                 출력",
+            "replacement": "  c2 !x*x      --c2로 x²을 출력"
+          }
+        ]
+      },
+      "alternate-example": {
+        "blocks": [
+          "alternate-example"
+        ],
+        "format": "occ",
+        "joins": [
+          {
+            "match": " VAR x :   --x의 지역변수 선\n             언",
+            "replacement": " VAR x :   --x의 지역변수 선언"
+          },
+          {
+            "match": " ALT       --아래의 둘중 하\n             나만 선택",
+            "replacement": " ALT       --아래의 둘중 하나만 선택"
+          },
+          {
+            "match": "  c1 ?x    --c1으로 부터 메\n             시지 읽음",
+            "replacement": "  c1 ?x    --c1으로 부터 메시지 읽음"
+          },
+          {
+            "match": "  c2 ?x    --c2로 부터 메시\n             지 읽음",
+            "replacement": "  c2 ?x    --c2로 부터 메시지 읽음"
+          }
+        ]
+      },
+      "parallel-example": {
+        "blocks": [
+          "parallel-example"
+        ],
+        "format": "occ",
+        "joins": []
+      },
+      "if-example": {
+        "blocks": [
+          "if-example"
+        ],
+        "format": "occ",
+        "joins": [
+          {
+            "match": " i=1 --“참이면” 아래 문장만 실\n       행",
+            "replacement": " i=1 --“참이면” 아래 문장만 실행"
+          },
+          {
+            "match": " i=2 --“참”이면 아래 문장만 실\n       행",
+            "replacement": " i=2 --“참”이면 아래 문장만 실행"
+          },
+          {
+            "match": " i=3 --“참”이면 아래 문장만 실\n       행",
+            "replacement": " i=3 --“참”이면 아래 문장만 실행"
+          }
+        ]
+      }
+    },
+    "0048": {
+      "adc-routines": {
+        "blocks": [
+          "list1-start",
+          "list1-adc0808",
+          "list1-txadc8",
+          "list1-txad12"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "list2-basic": {
+        "blocks": [
+          "list2-basic"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "list2-output": {
+        "blocks": [
+          "list2-output"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "list3-basic": {
+        "blocks": [
+          "list3-basic"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "list3-output": {
+        "blocks": [
+          "list3-output"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0049": {
+      "example-left": {
+        "blocks": [
+          "example-left"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "example-right": {
+        "blocks": [
+          "example-right"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0010": {
+      "a01-key": {
+        "blocks": [
+          "a01-key"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a01-key2": {
+        "blocks": [
+          "a01-key2"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "q02-code": {
+        "blocks": [
+          "q02-code"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "a02-code": {
+        "blocks": [
+          "a02-code"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "a03-code": {
+        "blocks": [
+          "a03-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "gosub-printout": {
+        "blocks": [
+          "gosub-a",
+          "gosub-b"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "goto": {
+        "blocks": [
+          "goto"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "msx-code": {
+        "blocks": [
+          "msx-code"
+        ],
+        "format": "bas",
+        "joins": []
+      }
+    },
+    "0011": {
+      "apple-basic-code": {
+        "blocks": [
+          "apple-basic-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "listing1": {
+        "blocks": [
+          "listing1"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "listing2": {
+        "blocks": [
+          "listing2"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "apple-entry-code": {
+        "blocks": [
+          "apple-entry-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "spc-basic-code": {
+        "blocks": [
+          "spc-basic-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "listing3": {
+        "blocks": [
+          "listing3"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "listing4": {
+        "blocks": [
+          "listing4"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "spc-entry-code": {
+        "blocks": [
+          "spc-entry-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "msx-basic-code": {
+        "blocks": [
+          "msx-basic-code"
+        ],
+        "format": "bas",
+        "joins": []
+      }
+    },
+    "0017": {
+      "qa-table": {
+        "blocks": [
+          "qa-table"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "cpm-format": {
+        "blocks": [
+          "cpm-format"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0041": {
+      "printer-master-printout": {
+        "blocks": [
+          "code0000-0015",
+          "code0016-0043",
+          "code0044-0071",
+          "code0072-0094",
+          "code0095-0116",
+          "code0117-0144",
+          "code0145-0172",
+          "code0173-0200",
+          "code0201-0228",
+          "code0229-0256",
+          "code0257-0284",
+          "code0285-0306",
+          "code0307-0329",
+          "code0330-0357",
+          "code0358-0385",
+          "code0386-0407",
+          "code0408-0423",
+          "code0424-0446"
+        ],
+        "format": "txt",
+        "joins": []
+      }
     }
   }
 }
