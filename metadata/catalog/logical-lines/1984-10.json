@@ -5081,6 +5081,356 @@
         "notes": [
           "The last fragment of line 410 comes from the top of mi168-menu-code. Its leading colon follows HTAB 40 without an inserted character. Line 130 retains the printed RERURN TO MENUE. Spacing in the screen-title strings is estimated from the printed grid."
         ]
+      },
+      "standard-price-program": {
+        "anchor": "opening-standard-caption",
+        "format": "bas",
+        "panels": [
+          {
+            "segment": "opening",
+            "region": "mi170-standard-code",
+            "sha256": "340d94fa2d4e8bf13afc6c11fc9f95f36ec4c46300449b2c6acd8b6050159157",
+            "lines": [
+              "0 REM ; AUTHOR D S LEE.",
+              "1 REM ** 1983/04/25 **",
+              "2 REM ** MES-4-1 **",
+              "3 CLEAR",
+              "5 SK$ = CHR$ (11) + CHR$ (1) + \" \"",
+              "10 N7 = 100:N8 = .004:N9 = 2",
+              {
+                "rows": [
+                  "30 FF$ = \"MES-4\":FR$ = FF$: FOR A = 1 TO LEN (FF$) + 2:FR$ = FR$ + CHR$",
+                  "(8): NEXT A"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "32 FF$ = \"FILE\":WF$ = FF$: FOR A = 1 TO LEN (FF$) + 2:WF$ = WF$ + CHR$",
+                  "(8): NEXT A"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "40 L1 = 57:TL = 1500:ED = 4:FF$ = \"BOONRYU-F\"",
+              "45 FL$ = FF$: FOR A = 1 TO LEN (FF$) + 2:FL$ = FL$ + CHR$ (8): NEXT A",
+              {
+                "rows": [
+                  "47 PRINT CHR$ (13); CHR$ (4);\"OPEN \";WF$: PRINT CHR$ (4);\"READ \";WF$: INPUT",
+                  "WR$: INPUT WR$: INPUT WR$: INPUT WR$: INPUT WR$: PRINT CHR$ (4);\"CLO",
+                  "SE \";WF$"
+                ],
+                "separators": [
+                  " ",
+                  ""
+                ]
+              },
+              "50 HD$ = \" 표 준  단 가 표 \"",
+              "55 DATA \"번호\"",
+              "60 DATA \"분류명칭\",\"구분코드\",\"단가\",\"진료단가\"",
+              "70 FOR A = 0 TO ED: READ HH$(A): NEXT A",
+              "80 DATA 40,2,8,6",
+              "90 FOR A = 1 TO ED: READ PO(A): NEXT A",
+              "100 DATA \"T001\",\"T006\",\"T037\",\"T062\",\"T074\"",
+              "110 FOR A = 0 TO ED: READ TB$(A):TB$(A) = CHR$ (27) + TB$(A): NEXT A",
+              "120 GOSUB 7900",
+              {
+                "rows": [
+                  "270 GOSUB 310: VTAB 6: HTAB 1: PRINT \"DATA/FILE SLOT  #\";: HTAB 25: PRINT",
+                  "\": \";: GET SL: PRINT CHR$ (9);SL; CHR$ (14);: IF SL < 3 OR SL > 7 THEN",
+                  "PRINT CHR$ (7);: GOTO 270"
+                ],
+                "separators": [
+                  " ",
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "272 VTAB 8: HTAB 1: PRINT \"DATA/FILE DRIVE #\";: HTAB 25: PRINT \": \";: GET",
+                  "DR: PRINT CHR$ (9);DR; CHR$ (14);: IF DR < > 1 AND DR < > 2 THEN PRINT",
+                  "CHR$ (7);: GOTO 272"
+                ],
+                "separators": [
+                  " ",
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "273 VTAB 10: HTAB 10: PRINT \"CODE PRINT ? Y/N : \";: GET Y$: PRINT Y$: IF",
+                  "Y$ < > \"Y\" AND Y$ < > \"N\" THEN PRINT CHR$ (7);: GOTO 273"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "274 IF Y$ = \"Y\" THEN GOSUB 8900",
+              "275 GOSUB 3900",
+              {
+                "rows": [
+                  "276 PRINT CHR$ (13); CHR$ (4);\"OPEN \";FL$;\",L\";L1;\",S\";SL;\",D\";DR: PRINT",
+                  "CHR$ (4);\"READ \";FL$;\",R0\": INPUT OT$"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "277 PRINT CHR$ (4);\"CLOSE \";FL$:L1 = VAL ( MID$ (OT$,5,4)):TL = VAL (",
+                  "MID$ (OT$,13,4))"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "300 GOSUB 310: GOTO 407",
+              "310 CALL 3327: POKE 34,24",
+              {
+                "rows": [
+                  "400 VTAB 1: HTAB 1: PRINT CHR$ (9); CHR$ (11); SPC( 40); CHR$ (1); CHR$",
+                  "(14): VTAB 1: HTAB 1: PRINT CHR$ (9);HD$; CHR$ (14);: HTAB 25: PRINT",
+                  "CHR$ (9);WR$; CHR$ (14)"
+                ],
+                "separators": [
+                  " ",
+                  " "
+                ]
+              },
+              "405 RETURN",
+              "407 REM",
+              {
+                "rows": [
+                  "410 VTAB 4: HTAB 1: PRINT \"    END/RECORD IS \"; CHR$ (9);TL; CHR$ (14);\"",
+                  ".\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "411 VTAB 6: HTAB 1: PRINT \"START PAGE    #\";: HTAB 28: PRINT \": \";: INPUT",
+                  "\"\";P"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "412 P = P - 1: IF P < 0 THEN P = 1",
+              {
+                "rows": [
+                  "426 VTAB 7: HTAB 1: PRINT \"START RECORD #\";: HTAB 28: PRINT \": \";: INPUT",
+                  "\"\";S"
+                ],
+                "separators": [
+                  " "
+                ]
+              }
+            ]
+          },
+          {
+            "segment": "opening",
+            "region": "mi171-standard-code",
+            "sha256": "dfa8dca721fa0b9828d71fd4af47894b7c7bad4ad5e93bc0b7a27459b98f9cfb",
+            "lines": [
+              "428 IF S < 1 OR S > TL THEN PRINT CHR$ (7);: GOTO 426",
+              {
+                "rows": [
+                  "430 VTAB 8: HTAB 1: PRINT \"END   RECORD #\";: HTAB 28: PRINT \": \";: INPUT",
+                  "\"\";E"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "432 IF E < S OR E > TL THEN PRINT CHR$ (7);: GOTO 430",
+              {
+                "rows": [
+                  "435 VTAB 11: HTAB 1: PRINT \"RUNNING  DATE(YYMMDD)\";: HTAB 28: PRINT \": \"",
+                  ";: INPUT \"\";RN$"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "440 IF LEN (RN$) < > 6 THEN 435",
+              {
+                "rows": [
+                  "450 H1$ = CHR$ (27) + \"L\" + CHR$ (27) + \"T001** \" + WR$ + \" **\" + CHR$",
+                  "(27) + \"T032\" + HD$ + CHR$ (27) + \"N\""
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "455 H2$ = CHR$ (13) + CHR$ (27) + \"T030작업일자 : \" + LEFT$ (RN$,2)",
+                  "+ \" 년 \" + MID$ (RN$,3,2) + \" 월 \" + RIGHT$ (RN$,2) + \" 일\""
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "460 H2$ = H2$ + \"    PAGE:\"",
+              "470 H4$ = \"\": FOR A = 0 TO ED:H4$ = H4$ + TB$(A) + HH$(A): NEXT A",
+              "472 TB$(3) = CHR$ (27) + \"T052\":TB$(4) = CHR$ (27) + \"T067\"",
+              "480 H3$ = \"\": FOR A = 1 TO 80:H3$ = H3$ + \"=\": NEXT A",
+              "500 PRINT CHR$ (13); CHR$ (4);\"PR#1\": POKE 1657,80",
+              "550 FOR KY = S TO E",
+              "565 PRINT CHR$ (4);\"OPEN \";FL$;\",L\";L1;\",S\";SL;\",D\";DR",
+              "570 PRINT CHR$ (4);\"READ \";FL$;\",R\";KY",
+              "575 INPUT OT$",
+              "578 PRINT CHR$ (4);\"CLOSE \";FL$",
+              "580 IF LEFT$ (OT$,4) = \"0   \" THEN 900",
+              "582 LP$ = \"    \" + STR$ (KY):LP$ = RIGHT$ (LP$,4)",
+              "585 C1 = 1: FOR A = 1 TO ED:DT$(A) = MID$ (OT$,C1,PO(A)):C1 = C1 + PO(A)",
+              "586 NEXT A",
+              "587 A$ = LEFT$ (DT$(1), LEN (DT$(1)) - 1)",
+              {
+                "rows": [
+                  "589 IF RIGHT$ (A$,2) = \"  \" AND LEN (A$) > 2 THEN A$ = LEFT$ (A$, LEN",
+                  "(A$) - 2): GOTO 589"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "590 LP$ = LP$ + TB$(1) + A$ + CHR$ (1)",
+              "592 B = VAL (DT$(2)): IF B > 24 THEN B = B - 30",
+              {
+                "rows": [
+                  "593 LP$ = LP$ + TB$(2) + DT$(2): IF B > 0 AND B < KB THEN LP$ = LP$ + \" \"",
+                  "+ KB$(B)"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "594 FOR A = 3 TO 4: GOSUB 10000",
+              "595 LP$ = LP$ + TB$(A) + DT$(A)",
+              "596 NEXT A",
+              "600 IF L > 0 THEN 800",
+              "610 L = 50:P = P + 1",
+              "615 P$ = \"****\" + STR$ (P):P$ = RIGHT$ (P$,4)",
+              "620 IF FSW = 0 THEN FSW = 2: GOTO 630",
+              "625 PRINT H3$",
+              "630 PRINT CHR$ (12)",
+              "650 PRINT H1$: PRINT H2$;P$: PRINT H3$: PRINT H4$: PRINT H3$",
+              "800 PRINT LP$:L = L - 1",
+              "900 NEXT KY",
+              "910 PRINT H3$: PRINT : PRINT \" (END OF REPORT) \": PRINT CHR$ (12)",
+              "1000 CALL 3327: VTAB 10: HTAB 10: PRINT \"END/REPORTING\"",
+              "1010 VTAB 20: HTAB 10: PRINT \"PRESS SPACE BAR : \";: GET A$",
+              "1020 IF A$ < > \" \" THEN 1010",
+              "1200 PRINT CHR$ (13); CHR$ (4);\"RUN \";FR$;\",S6,D1\"",
+              "1300 END",
+              "3900 VTAB 24: HTAB 1: PRINT CHR$ (4);\"NOMON C,I,O\": CALL - 868: RETURN",
+              "7900 DIM KB$(25)",
+              "7910 KB = 24",
+              "8000 DATA \"구분코드\"",
+              "8010 DATA \"초진료\"",
+              "8020 DATA \"초진심야\"",
+              "8030 DATA \"재진료\"",
+              "8040 DATA \"재진심야\"",
+              "8050 DATA \"내복약\"",
+              "8060 DATA \"외용약\"",
+              "8070 DATA \"처방전\"",
+              "8080 DATA \"피하주\"",
+              "8090 DATA \"정맥주\"",
+              "8100 DATA \"수액제\"",
+              "8110 DATA \"기타주\"",
+              "8120 DATA \"약제(비사용)\"",
+              "8130 DATA \"특정재료\"",
+              "8140 DATA \"마취료\""
+            ]
+          },
+          {
+            "segment": "opening",
+            "region": "mi172-standard-code",
+            "sha256": "811a283adab65f680286f5a0539da24205709204743a106387ac387c7689d90d",
+            "lines": [
+              "8150 DATA \"재활및물리치료\"",
+              "8160 DATA \"신경정신요법\"",
+              "8170 DATA \"처치료\"",
+              "8180 DATA \"수술료\"",
+              "8190 DATA \"수혈료\"",
+              "8200 DATA \"케스트\"",
+              "8210 DATA \"기능검사\"",
+              "8220 DATA \"기타검사\"",
+              "8230 DATA \"방사선진단\"",
+              "8240 DATA \"방사선치료\"",
+              "8300 FOR A = 0 TO KB: READ KB$(A): NEXT A",
+              "8500 RETURN",
+              "8900 PRINT CHR$ (13); CHR$ (4);\"PR#1\": POKE 1657,80",
+              {
+                "rows": [
+                  "9000 PRINT CHR$ (27);\"T020\"; CHR$ (27);\"L\";\"구 분 코 드 설 명 서\"; CHR$",
+                  "(27);\"N\": PRINT H3$: PRINT"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "9010 FOR A = 1 TO 24",
+              {
+                "rows": [
+                  "9020 A$ = \"00\" + STR$ (A):B$ = \"  \" + STR$ (A + 30): PRINT CHR$ (27);\"",
+                  "T010\"; RIGHT$ (A$,2);\"=\";KB$(A); CHR$ (27);\"T040\"; RIGHT$ (B$,2);\"=\";",
+                  "KB$(A); CHR$ (27);\"T060진료비 1회 산정 / 횟수 1회 산정\""
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              "9030 PRINT",
+              "9040 NEXT A: PRINT H3$",
+              "9100 RETURN",
+              "10000 XX$ = \"\":X7$ = \"\":X2$ = \".00\":X1 = VAL (DT$(A))",
+              "10002 IF X1 < 0 THEN X7$ = \"-\":X1 = ABS (X1)",
+              "10004 X2 = X1 - INT (X1)",
+              "10006 IF X2 = 0 THEN 10009",
+              {
+                "rows": [
+                  "10007 X2 = X2 * N7:X2 = X2 + N8:X2 = INT (X2):X2$ = \"0000\" + STR$ (X2):",
+                  "X2$ = \".\" + RIGHT$ (X2$,N9)"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "10009 X1 = INT (X1):X1$ = STR$ (X1)",
+              "10010 IF LEN (X1$) < 4 THEN 11000",
+              {
+                "rows": [
+                  "10020 XX$ = \",\" + RIGHT$ (X1$,3) + XX$:X1$ = LEFT$ (X1$, LEN (X1$) - 3)",
+                  ": GOTO 10010"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "11000 XX$ = \"              \" + X7$ + X1$ + XX$ + X2$:DT$(A) = RIGHT$ (XX",
+                  "$,13): RETURN"
+                ],
+                "separators": [
+                  ""
+                ]
+              }
+            ]
+          }
+        ],
+        "notes": [
+          "Listing 2 supplies the base for the two printed change listings. Line 47 reads WR$ five times; the union variant reads it four times. Spaces inside padded print strings are estimated from the character grid."
+        ]
       }
     }
   },
