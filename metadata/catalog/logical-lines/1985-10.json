@@ -3250,6 +3250,14 @@
             "match": "1150 I = I + 1: HCOLOR= I: VTAB 5: PRINT CN$:HCOLOR=\nI: PRINT CN$: IF I > 6 THEN I = 0",
             "replacement": "1150 I = I + 1: HCOLOR= I: VTAB 5: PRINT CN$:HCOLOR=I: PRINT CN$: IF I > 6 THEN I = 0"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "280 PRINT \"20 PRINT \"; CHR$(34);\"!\"; CHR$(34)\n\n290 PRINT \"30 PRINT CHR$(5);\" CHR$(34)\"SET:2!:5555555555555555\" CHR$(34)",
+            "replacement": "280 PRINT \"20 PRINT \"; CHR$(34);\"!\"; CHR$(34)\n290 PRINT \"30 PRINT CHR$(5);\" CHR$(34)\"SET:2!:5555555555555555\" CHR$(34)",
+            "reason": "The native index places these numbered statements consecutively. Omit the intervening empty transcript row."
+          }
         ]
       }
     },
@@ -4300,6 +4308,42 @@
             "match": "2020 PRINT SPC( 1);\"성 명\"; SPC(7);\"부 서 명\"; SPC( 6);\"사\n  번\"; SPC( 5);\"입 사 일\"",
             "replacement": "2020 PRINT SPC( 1);\"성 명\"; SPC(7);\"부 서 명\"; SPC( 6);\"사 번\"; SPC( 5);\"입 사 일\""
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "40 FOR K = 1 TO 33: READ K2(K): NEXT\n\n50 DATA 179.5,89.5,0,0,0,0,0,1665,269.5,3352.5,2677.5,990,1327.5,4702.5,202,67,112,22,314.5,292,247,44.5,134.5,2002.5,315,652.5,2340,157,4365,3015,4027.5,224.5,3690",
+            "replacement": "40 FOR K = 1 TO 33: READ K2(K): NEXT\n50 DATA 179.5,89.5,0,0,0,0,0,1665,269.5,3352.5,2677.5,990,1327.5,4702.5,202,67,112,22,314.5,292,247,44.5,134.5,2002.5,315,652.5,2340,157,4365,3015,4027.5,224.5,3690",
+            "reason": "The native index places these numbered statements consecutively. Omit the intervening empty transcript row."
+          },
+          {
+            "decision": "Join",
+            "match": "342 IF TT < = 0 THEN TT = 0: RETURN\n\n344 AL = AL + 1:T1$ = \"00000\" + STR$ (TT * 10):T1$ = RIGHT$ (T1$,5):T2$ = T2$ + T1$",
+            "replacement": "342 IF TT < = 0 THEN TT = 0: RETURN\n344 AL = AL + 1:T1$ = \"00000\" + STR$ (TT * 10):T1$ = RIGHT$ (T1$,5):T2$ = T2$ + T1$",
+            "reason": "The native index places these numbered statements consecutively. Omit the intervening empty transcript row."
+          },
+          {
+            "decision": "Join",
+            "match": "370 AQ = AQ + 1:A$(AQ) = T2$:AL = 0:T2$ = \"\":B(AQ) = Q: RETURN\n\n380 END",
+            "replacement": "370 AQ = AQ + 1:A$(AQ) = T2$:AL = 0:T2$ = \"\":B(AQ) = Q: RETURN\n380 END",
+            "reason": "The native index places these numbered statements consecutively. Omit the intervening empty transcript row."
+          },
+          {
+            "decision": "Join",
+            "match": "456 HOME : VTAB 12: HTAB 10: FLASH: PRINT \"NOW SORTING!\": NORMAL\n\n460 M1 = AQ",
+            "replacement": "456 HOME : VTAB 12: HTAB 10: FLASH: PRINT \"NOW SORTING!\": NORMAL\n460 M1 = AQ",
+            "reason": "The native index places these numbered statements consecutively. Omit the intervening empty transcript row."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "589 IF C$(2) = \"\" THEN C$(2) = \"⟦blank band; width unknown⟧\n  \"",
+            "reason": "The string contains an archived unknown-width blank or dash band at the wrap. Its original width remains unresolved."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "2025 PRINT \"⟦dash band; count unknown⟧\n  ⟦dash band; count unknown⟧\n  ⟦dash band; count unknown⟧\"",
+            "reason": "The string contains an archived unknown-width blank or dash band at the wrap. Its original width remains unresolved."
+          }
         ]
       },
       "listing2": {
@@ -4383,6 +4427,20 @@
           {
             "match": "459 FOR JJ = 1 TO AQ: PRINT RE$;NA$;\",R\"JJ: INPUT A$(JJ): INPUT\n  B(JJ): PRINT D$: NEXT JJ",
             "replacement": "459 FOR JJ = 1 TO AQ: PRINT RE$;NA$;\",R\"JJ: INPUT A$(JJ): INPUT B(JJ): PRINT D$: NEXT JJ"
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "451 S(0) = S(1): FOR I = 2 TO 3: IF S(0) < S(I) THEN S(0) = S(I)\n\n452 NEXT I",
+            "replacement": "451 S(0) = S(1): FOR I = 2 TO 3: IF S(0) < S(I) THEN S(0) = S(I)\n452 NEXT I",
+            "reason": "The native index places these numbered statements consecutively. Omit the intervening empty transcript row."
+          },
+          {
+            "decision": "Join",
+            "match": "456 HOME : VTAB 12: HTAB 10: FLASH: PRINT \"NOW SORTING!\": NORMAL\n\n457 NA$ = NE$ + STR$ (II)",
+            "replacement": "456 HOME : VTAB 12: HTAB 10: FLASH: PRINT \"NOW SORTING!\": NORMAL\n457 NA$ = NE$ + STR$ (II)",
+            "reason": "The native index places these numbered statements consecutively. Omit the intervening empty transcript row."
           }
         ]
       },
@@ -4715,6 +4773,42 @@
           {
             "match": "2020 PRINT SPC( 1);\"성 명\"; SPC(7);\"부 서 명\"; SPC( 6);\"사\n  번\"; SPC( 5);\"입 사 일\"",
             "replacement": "2020 PRINT SPC( 1);\"성 명\"; SPC(7);\"부 서 명\"; SPC( 6);\"사 번\"; SPC( 5);\"입 사 일\""
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "40 FOR K = 1 TO 33: READ K2(K): NEXT\n\n50 DATA 179.5,89.5,0,0,0,0,0,1665,269.5,3352.5,2677.5,990,1327.5,4702.5,202,67,112,22,314.5,292,247,44.5,134.5,2002.5,315,652.5,2340,157,4365,3015,4027.5,224.5,3690",
+            "replacement": "40 FOR K = 1 TO 33: READ K2(K): NEXT\n50 DATA 179.5,89.5,0,0,0,0,0,1665,269.5,3352.5,2677.5,990,1327.5,4702.5,202,67,112,22,314.5,292,247,44.5,134.5,2002.5,315,652.5,2340,157,4365,3015,4027.5,224.5,3690",
+            "reason": "The native index places these numbered statements consecutively. Omit the intervening empty transcript row."
+          },
+          {
+            "decision": "Join",
+            "match": "342 IF TT < = 0 THEN TT = 0: RETURN\n\n344 AL = AL + 1:T1$ = \"00000\" + STR$ (TT * 10):T1$ = RIGHT$ (T1$,5):T2$ = T2$ + T1$",
+            "replacement": "342 IF TT < = 0 THEN TT = 0: RETURN\n344 AL = AL + 1:T1$ = \"00000\" + STR$ (TT * 10):T1$ = RIGHT$ (T1$,5):T2$ = T2$ + T1$",
+            "reason": "The native index places these numbered statements consecutively. Omit the intervening empty transcript row."
+          },
+          {
+            "decision": "Join",
+            "match": "451 S(0) = S(1): FOR I = 2 TO 3: IF S(0) < S(I) THEN S(0) = S(I)\n\n452 NEXT I",
+            "replacement": "451 S(0) = S(1): FOR I = 2 TO 3: IF S(0) < S(I) THEN S(0) = S(I)\n452 NEXT I",
+            "reason": "The native index places these numbered statements consecutively. Omit the intervening empty transcript row."
+          },
+          {
+            "decision": "Join",
+            "match": "456 HOME : VTAB 12: HTAB 10: FLASH: PRINT \"NOW SORTING!\": NORMAL\n\n457 NA$ = NE$ + STR$ (II)",
+            "replacement": "456 HOME : VTAB 12: HTAB 10: FLASH: PRINT \"NOW SORTING!\": NORMAL\n457 NA$ = NE$ + STR$ (II)",
+            "reason": "The native index places these numbered statements consecutively. Omit the intervening empty transcript row."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "589 IF C$(2) = \"\" THEN C$(2) = \"⟦blank band; width unknown⟧\n  \"",
+            "reason": "The string contains an archived unknown-width blank or dash band at the wrap. Its original width remains unresolved."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "2025 PRINT \"⟦dash band; count unknown⟧\n  ⟦dash band; count unknown⟧\n  ⟦dash band; count unknown⟧\"",
+            "reason": "The string contains an archived unknown-width blank or dash band at the wrap. Its original width remains unresolved."
           }
         ]
       }

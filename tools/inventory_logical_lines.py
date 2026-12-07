@@ -333,6 +333,25 @@ def reviewed_basic_breaks(archive, corrections, rows, decisions, lines, labels):
     return breaks if cursor == len(lines) else []
 
 
+def reviewed_passage_breaks(boundaries, lines, actual, expected):
+    candidates = []
+    for decision in boundaries:
+        if decision['decision'] not in ('Uncertain', 'Keep'):
+            continue
+        passage = decision['match'].split('\n')
+        if len(passage) < 2:
+            continue
+        positions = [i for i, line in enumerate(lines) if line == passage[0]
+                     and lines[i:i + len(passage)] == passage]
+        if len(positions) == 1:
+            candidates.extend(dict(export_row=positions[0] + offset + 1, **decision)
+                              for offset in range(1, len(passage)))
+    skipped = {item['export_row'] for item in candidates}
+    if [n for i, n in enumerate(actual, 1) if i not in skipped] == expected:
+        return candidates
+    return []
+
+
 def native_basic_inventory(folder, volume, article, archive, recipes, corrections):
     """Compare the native BASIC statement index when its fragments identify the export block."""
     by_block = {}
@@ -367,12 +386,16 @@ def native_basic_inventory(folder, volume, article, archive, recipes, correction
         mismatch = next((i for i, (a, b) in enumerate(zip(expected, actual), 1) if a != b), None)
         if mismatch is None and len(expected) != len(actual):
             mismatch = min(len(expected), len(actual)) + 1
+        retained = reviewed_passage_breaks(spec.get('boundaries', []), lines, actual, expected) if mismatch else []
+        kind = 'label-difference' if mismatch else 'matching-labels'
+        if retained:
+            kind = 'matching-labels-with-reviewed-continuations'
         yield dict(volume=volume, article=article, medium='pdf', group=name,
                    indexed_groups=list(dict.fromkeys(row['group_id'] for row in rows)),
                    index='basic_logical_line_index', archive=str(archive.relative_to(ROOT)),
                    export=str(path.relative_to(ROOT)), indexed_rows=len(expected), export_rows=len(lines),
                    joined_segment_labels=list(joined.values()), first_different_row=mismatch,
-                   kind='label-difference' if mismatch else 'matching-labels')
+                   kind=kind, reviewed_continuations=retained)
 
 
 def indexed_basic_inventory(folder):
@@ -491,21 +514,8 @@ def indexed_basic_inventory(folder):
                     if retained:
                         kind = 'matching-labels-with-reviewed-continuations'
                 if kind == 'label-difference' and isinstance(boundaries, list):
-                    candidates = []
-                    for decision in boundaries:
-                        if decision['decision'] not in ('Uncertain', 'Keep'):
-                            continue
-                        passage = decision['match'].split('\n')
-                        if len(passage) < 2:
-                            continue
-                        positions = [i for i, line in enumerate(lines) if line == passage[0]
-                                     and lines[i:i + len(passage)] == passage]
-                        if len(positions) == 1:
-                            candidates.extend(dict(export_row=positions[0] + offset + 1, **decision)
-                                              for offset in range(1, len(passage)))
-                    skipped = {item['export_row'] for item in candidates}
-                    if candidates and [n for i, n in enumerate(actual, 1) if i not in skipped] == expected:
-                        retained = candidates
+                    retained = reviewed_passage_breaks(boundaries, lines, actual, expected)
+                    if retained:
                         kind = 'matching-labels-with-reviewed-continuations'
                 yield dict(volume=volume, article=article, medium='pdf', group=group, indexed_groups=groups, index=index,
                            archive=str(archive.with_name('corrections.json').relative_to(ROOT)),

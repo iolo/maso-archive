@@ -5522,3 +5522,12 @@ no printed label and explicitly points to the prior segment. Their
 archived texts match the reviewed join at FN IN(HHEX), and the entire
 joined statement matches the exported row. Counting it once gives all
 79 exported labels in order. Five native BASIC comparisons still differ.
+
+October 1985 native BASIC comparison closeout. Articles 0019 and 0037
+have eleven empty transcript rows between consecutive indexed statements
+across four exports. Remove those layout rows while retaining one newline
+between the statements. In article 0037, Listings 1 and 3 both retain
+Uncertain breaks in the blank string on line 589 and the dash band on
+line 2025. Together with the seven keyboard-diagram breaks in article
+0005, these account for the remaining differences. All 23 October native
+comparisons and all 478 indexed BASIC comparisons now have dispositions.
