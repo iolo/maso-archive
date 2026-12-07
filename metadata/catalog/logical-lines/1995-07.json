@@ -944,7 +944,24 @@
           "q1-error"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [
+          {
+            "match": "SP=\n 0232",
+            "replacement": "SP=0232"
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "AX=2424 BX=97A6 CX=005B\n DX=0000 SI=00B4 DI=1450\n BP=44FE",
+            "reason": "Archived page 259 indents the DX and BP rows. Each starts with a complete register field, and the original terminal row widths are unknown."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "Istrunction FF FF FF FF FF FF FF\nFF FF FF FF FF FF FF FF",
+            "reason": "The unaddressed instruction bytes span two flush-left printed rows. The scan establishes the printed break but gives no terminal row boundary."
+          }
+        ]
       }
     },
     "0038": {

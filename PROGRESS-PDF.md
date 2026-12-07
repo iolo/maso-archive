@@ -8096,3 +8096,11 @@ places its END action on a separate row inside the quoted program.
 Recorded these and the shell and debugger command boundaries in five
 Keep records. The full July reader export matched the previous build
 byte for byte.
+
+July 1995 article 0037, exception report. Archived page 259 puts the
+four-digit stack pointer value on the indented row after SP=. Joined
+that field. The general-register rows contain complete fields, and
+the instruction bytes have no row addresses. Their original terminal
+boundaries remain Uncertain. Checked the full July reader export with
+only the stack pointer join applied. The two modem commands in article
+0041 and the Close call in article 0056 each occupy a single row.
