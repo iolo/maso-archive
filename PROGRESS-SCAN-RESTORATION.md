@@ -8150,3 +8150,10 @@ polynomial addition in both paper-derived exports. After the documented
 comment joins, Keep 24 and 55 breaks respectively. The two exports of
 each listing match byte for byte. Rebuilt both March sources and matched
 all 53 article entries to the collection reader.
+
+March 1984, articles 0001, 0021 and 0030. Both paper-derived versions
+support the same 13 interpreter patch breaks, 14 source example breaks
+and 16 and 17 breaks in the two ending listings. Keep each. The second
+instruction at 191D has its own comment delimiter. Address and byte
+readings differ in some rows across versions, but both preserve the
+instruction boundaries. Rebuilt and compared all 53 March reader entries.

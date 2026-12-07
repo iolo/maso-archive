@@ -141,7 +141,8 @@
             "match": "191D : CD 03 C0     ;\n       C3 32 19     ; 한문장 입력 루틴 실행",
             "reason": "Page 32 gives each three-byte instruction its own comment delimiter. The second row continues the patch at 191D with a separate instruction."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 13 internal breaks. Each patch starts with an address. The unaddressed row after 191D holds the second three-byte instruction with its own comment delimiter."
       },
       "input-output-interpreter-dump-a": {
         "blocks": [
@@ -3226,7 +3227,8 @@
             "match": "800E'  CA 8015'             JP     Z,JMP  ;IF A=1 THEN JMP\n0011'  3D                   DEC    A      ;A=A-1\n8012'  C3 8008'             JP     LOOP",
             "reason": "The branch, decrement and following jump each have an address and an instruction. The address reading on the decrement does not affect its row boundary."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 14 internal breaks. ORG, the standalone comment and END bracket the addressed instructions. Each instruction has its own address and mnemonic."
       },
       "machine-byte-dump": {
         "blocks": [
@@ -5002,7 +5004,8 @@
             "match": "                      ZERO  EQU 0\n                            ORG\n850 A0 01                   LDY #NO",
             "reason": "The EQU and ORG directives each occupy a row. The following addressed LDY starts the instruction listing."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 16 internal breaks. Four EQU directives and ORG precede twelve addressed instructions, each with a mnemonic."
       },
       "ending-listing-three": {
         "blocks": [
@@ -5016,7 +5019,8 @@
             "match": "10 D00E 22 9D FE         LD (PEA),HL\n11 D012 2B               DEC HL",
             "reason": "The printed statement numbers advance from 10 to 11, and each row has its own instruction despite the address gap."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 17 internal breaks. Each printed statement from 01 through 18 carries its own instruction and address."
       },
       "p207-spc-character-example": {
         "blocks": [
