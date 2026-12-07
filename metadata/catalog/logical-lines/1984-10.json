@@ -12126,6 +12126,358 @@
             ]
           }
         ]
+      },
+      "address-book-main-through-415": {
+        "anchor": "listings-main-listing-caption",
+        "format": "bas",
+        "panels": [
+          {
+            "region": "ab158-main-list-right",
+            "segment": "listings",
+            "sha256": "fe649dc270ac3bcd25376325bb568674f1626ca9ffb4a53d17b188d49bfdca64",
+            "lines": [
+              "100 REM",
+              "101 REM 선언 부분",
+              "102 REM",
+              "110 CALL 752",
+              "115 DIM F(20),A$(15),C$(15)",
+              {
+                "rows": [
+                  "120 D$ = CHR$ (4):HC$ = CHR$ (1",
+                  "2)"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "125 KO$ = CHR$ (11):CR$ = CHR$",
+                  "(13)"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "130 BL$ = CHR$ (7):Q$ = CHR$ (1",
+                  "7)"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "135 FF$ = CHR$ (12):Z$ = CHR$ (",
+                  "26)"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "140 EN$ = CHR$ (11) + CHR$ (1)",
+              {
+                "rows": [
+                  "145 IL$ = EN$ + CHR$ (2) + \"6\" +",
+                  "CHR$ (2)"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "150 LF$ = CHR$ (27) + \"A\" + CHR$",
+                  "(8)"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "155 LI$ = \"                                ",
+                  "                    \""
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "160 ME$ = \"  주소록 자료 \"",
+              "165 GF$ = \".GND\" + CHR$ (28)",
+              {
+                "rows": [
+                  "170 OP$ = D$ + \"OPEN\":CL$ = D$ +",
+                  "\"CLOSE\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "175 RD$ = D$ + \"READ\":WR$ = D$ +",
+                  "\"WRITE\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "180 J3$ = \"을\";J4$ = \"를\"",
+              {
+                "rows": [
+                  "181 E0$ = \" 다시 입력하십시요.",
+                  "\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "182 E1$ = \" 그 이름에 대한 자료가",
+                  "이미 존재합니다.\""
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "183 E2$ = \" 그런 이름에 대한 자료",
+                  "는 없습니다.\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "184 E3$ = \" 자료 크기가 너무 큽",
+                  "니다.\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "200 REM",
+              "201 REM Data File 선택과",
+              "202 REM 날짜 기입",
+              "203 REM",
+              "205 PRINT CL$",
+              "210 PRINT HC$;EN$;: INVERSE",
+              {
+                "rows": [
+                  "215 PRINT \"   Data Diskette 을",
+                  "넣고             \";"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "220 PRINT \"           RETURN key",
+                  "를 치십시요.     \";"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "225 GET A$: IF A$ < > CR$ THEN",
+                  "225"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "230 PRINT \" \": NORMAL",
+              "235 POKE 34,3: POKE 35,10: VTAB"
+            ]
+          },
+          {
+            "region": "ab159-list-left",
+            "segment": "listings",
+            "sha256": "d4bb8f335e93579753faa749ad44d73de70d4849d0c9d985c9ee2385035b1c9a",
+            "lines": [
+              "240 POKE 44452,11: POKE 44605,7",
+              "245 PRINT D$\"CATALOG\"",
+              {
+                "rows": [
+                  "250 VTAB 12: INPUT \" 처리할 Data",
+                  "File의 이름 : \";DF$"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "260 RF$ = RD$ + DF$ + \",R\"",
+              "265 RG$ = RD$ + DF$ + GF$ + \",R\"",
+              "270 WF$ = WR$ + DF$ + \",R\"",
+              "275 WG$ = WR$ + DF$ + GF$ + \",R\"",
+              {
+                "rows": [
+                  "290 PRINT D$: PRINT D$ + \"UNLOCK",
+                  "\" + DF$"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "300 PRINT OP$ + DF$ + \",L132\"",
+              {
+                "rows": [
+                  "305 PRINT OP$ + DF$ + GF$ + \",L2",
+                  "1\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "310 PRINT RF$;0",
+              {
+                "rows": [
+                  "315 INPUT TD$: INPUT NR: INPUT F",
+                  "R"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "320 IF FR = 0 THEN 330",
+              {
+                "rows": [
+                  "325 FOR I = 1 TO FR: INPUT F(I):",
+                  "NEXT I"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "330 PRINT D$: CALL 752: VTAB 4: HTAB",
+                  "1"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "335 PRINT \" 이 Data File이 마지",
+                  "막으로\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "340 PRINT \"   수정된 날짜는  \";",
+                  "TD$;\" 입니다.\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "345 PRINT \" 오늘 날짜를 기록해",
+                  "주십시요.\""
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "350 VTAB 7: HTAB 15: PRINT TD$;\"",
+                  "       \";"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "355 HTAB 15: INPUT \"\";DD$",
+              {
+                "rows": [
+                  "357 IF DD$ = \"\" THEN DD$ = TD$: GOTO",
+                  "365"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "360 IF LEN (DD$) < > 8 THEN PRINT",
+                  "BL$;BL$;: GOTO 350"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "365 PRINT D$: PRINT WF$;0",
+              {
+                "rows": [
+                  "370 PRINT DD$: PRINT NR: PRINT F",
+                  "R"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "375 IF FR = 0 THEN 385",
+              {
+                "rows": [
+                  "380 FOR I = 1 TO FR: PRINT F(I):",
+                  "NEXT I"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "385 PRINT D$",
+              "390 NF$ = DF$ + \"          \"",
+              {
+                "rows": [
+                  "395 NF$ = \"  / File= \" + LEFT$ (",
+                  "NF$,10)"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "400 REM",
+              "401 REM 화일 처리 MENU Routine",
+              "402 REM",
+              "410 PRINT HC$;: INVERSE",
+              {
+                "rows": [
+                  "415 PRINT \" 주소록 File 처리  \"",
+                  "+ NF$"
+                ],
+                "separators": [
+                  " "
+                ]
+              }
+            ],
+            "heading": [
+              "4"
+            ]
+          }
+        ],
+        "joins": [
+          {
+            "match": "POKE 35,10: VTAB\n4",
+            "replacement": "POKE 35,10: VTAB 4"
+          }
+        ]
       }
     }
   },
