@@ -386,97 +386,209 @@
         "items": [
           "ex1-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "〈예1〉\n• S 010A\n010A 53 41\n010B 49 42\n010C 47 43\n010D 48 44\n010E 54 45\n010F 20 24\n0110 28",
+            "reason": "The example heading and monitor command occupy separate rows. Memory responses each begin with their own address."
+          }
+        ]
       },
       "ex2": {
         "items": [
           "ex2-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "〈예2〉\n• D 10A, 10F ↓\n010A 41 42 43 44 45 24  ABCDE$",
+            "reason": "The example heading and monitor command occupy separate rows. Memory responses each begin with their own address."
+          }
+        ]
       },
       "prog1": {
         "items": [
           "prog1-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "〈프로그램 Ⅰ〉\n• A 100 CR\n0100 MVI C,9\n0102 LXI D,010A\n0105 CALL 5\n0108 RST 7\n0109 CR\n•",
+            "reason": "The program heading and assembly command precede separate addressed instructions. The CR entry terminates assembly on its own row."
+          }
+        ]
       },
       "ex3": {
         "items": [
           "ex3-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "〈예3〉\n•\nABCDE*0108",
+            "reason": "The example heading precedes the monitor prompt. Where output follows, it starts on its own row."
+          }
+        ]
       },
       "ex4": {
         "items": [
           "ex4-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "〈예4〉\n• F 10F, 400, 41",
+            "reason": "The example heading precedes the monitor prompt. Where output follows, it starts on its own row."
+          }
+        ]
       },
       "ex5": {
         "items": [
           "ex5-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "〈예5〉\n• S 401 CR\n0401 FD 24\n0402 D0\n•",
+            "reason": "The example heading and monitor command occupy separate rows. Memory responses each begin with their own address."
+          }
+        ]
       },
       "prog2": {
         "items": [
           "prog2-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "〈프로그램Ⅱ〉\n• A 100 CR\n0100 MVI A,20\n0102 STA 200\n0105 MVI C,A\n0107 LXI D,200\n010A CALL 5\n010D RST 7\n010 CR\n•",
+            "reason": "The program heading and assembly command precede separate addressed instructions. The CR entry terminates assembly on its own row."
+          }
+        ]
       },
       "ex6": {
         "items": [
           "ex6-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "〈예6〉\n• G 100 CR\nNOW IS THE TIME",
+            "reason": "The example heading precedes the monitor prompt. Where output follows, it starts on its own row."
+          }
+        ]
       },
       "ex7": {
         "items": [
           "ex7-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "〈예7〉\n-D200,21F\n0200 20 0F 4E 4F  .NO\n0204 57 20 49 53 W IS\n0208 20 54 48 45  THE\n020C 20 54 49 4D  TIM\n0210 45 1E CD 05 E...\n0214 00 F5 79 CD ..y.\n0218 8F 06 F1 C9 ....\n021C FE 20 C8 FE . ..",
+            "reason": "The heading and dump command precede four-byte rows with addresses advancing by four. The character rendering shares its byte row."
+          }
+        ]
       },
       "ex8": {
         "items": [
           "ex8-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "〈예8〉\n• G 100 CR\nNOW IS THE TIME FOR ALL GOOD MEN",
+            "reason": "The example heading precedes the monitor prompt. Where output follows, it starts on its own row."
+          }
+        ]
       },
       "ex9": {
         "items": [
           "ex9-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "〈예9〉\n-D200,22F\n0200 20 20 4E 4F   NO\n0204 57 20 49 53 W IS\n0208 20 54 48 45  THE\n020C 20 54 49 4D  TIM\n0210 45 20 46 4F E FO\n0214 52 20 41 4C R AL\n0218 4C 20 47 4F L GO\n021C 4F 44 20 4D OD M\n0220 45 4E FE 2C EN.,\n0224 C8 FE 0D C8 ....\n0228 FE 7F CA 24 ...$\n022C 05 C9 0E 0D ....",
+            "reason": "The heading and dump command precede four-byte rows with addresses advancing by four. The character rendering shares its byte row."
+          }
+        ]
       },
       "prog3": {
         "items": [
           "prog3-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "〈프로그램Ⅲ〉\n• A 100\n0100 MVI A,20\n0102 STA 1FE\n0105 MVI C,0A\n0107 LXI D,1FE\n010A CALL 5\n010D MVI C,2\n010F MVI E,0A\n0111 CALL 5\n0114 MVI C,9\n0116 LXI D,200\n0119 CALL 5\n010C RST 7\n011D CR\n•",
+            "reason": "The program heading and assembly command precede separate addressed instructions. The CR entry terminates assembly on its own row."
+          }
+        ]
       },
       "prog4": {
         "items": [
           "prog4-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "〈프로그램Ⅳ〉\n• A 100 CR\n0100 MVI A,50\n0102 STA 1FE\n0105 MVI C,A\n0107 LXI D,1FE\n010A CALL 5\n010D LXI H,200\n0110 LDA 1FF\n0113 MOV B,A\n0114 MVI C,5\n0116 MVI E,M\n0117 INX H\n0118 PUSH H\n0119 PUSH B\n011A CALL 5\n011D POP B\n011E POP H\n011F DCR B\n0120 JNZ 114\n0123 MVI C,5\n0125 MVI E,A\n0127 CALL 5\n012A MVI C,5\n012C MVI E,D\n012E CALL 5\n0131 RST 7\n0132 CR\n•",
+            "reason": "The program heading and assembly command precede separate addressed instructions. The CR entry terminates assembly on its own row."
+          }
+        ]
       },
       "prog5": {
         "items": [
           "prog5-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "〈프로그램Ⅴ〉\n• A100 CR\n0100 MVI C,7\n0102 CALL 5\n0105 MVI B,4\n0107 RLC\n0108 RLC\n0109 MOV C,A\n010A ANI 3\n010C ADI 30\n010E MOV E,A\n010F PUSH B\n0110 MVI C,2\n0112 CALL 5\n0115 POP B\n0116 MOV A,C\n0117 DCR B\n0118 JNZ 107\n011B RST 7\n010C CR\n•",
+            "reason": "The program heading and assembly command precede separate addressed instructions. The CR entry terminates assembly on its own row."
+          }
+        ]
       },
       "ex10": {
         "items": [
           "ex10-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "〈예10〉\n69 AND B2 → 20\n69 ; 01101001\nB2 ; 10110010\n20 ; 00100000",
+            "reason": "The heading and AND expression precede separate binary representations for both operands and the result."
+          }
+        ]
       },
       "prog6": {
         "items": [
           "prog6-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "〈프로그램Ⅵ〉\n• A 100 CR\n0100 MVI C,8\n0102 MVI E,14\n0104 CALL 5\n0107 RST 7\n0108 CR",
+            "reason": "The program heading and assembly command precede separate addressed instructions. The CR entry terminates assembly on its own row."
+          }
+        ]
       }
     },
     "0022": {

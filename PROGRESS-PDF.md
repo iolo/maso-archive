@@ -6708,3 +6708,10 @@ listings with trailing check fields. Keep each addressed row. For
 every boundary the next address equals the current address plus its
 data byte count, excluding the trailing check field. All eight
 volumes' reader article projections regenerated exactly.
+
+April 1985 article 0021, ten monitor examples and six assembly
+programs. Keep the headings, commands, addressed instructions and
+responses on their separate rows. In program III the printed address
+010C after 0119 still begins a distinct RST instruction. Examples 7
+and 9 have four bytes per addressed dump row. All April reader article
+projections matched.
