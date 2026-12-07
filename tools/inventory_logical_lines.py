@@ -503,6 +503,7 @@ def reader_inventory(data, projection):
             raise ValueError(f'{article_id}: uncovered preformatted blocks {missing}')
         region_assets = {r['id']: r.get('asset', {}) for r in doc['scan']['regions']}
         files = set()
+        files_by_region = {}
         source = dict(volume=volume, medium='scans' if jpeg else 'pdf', article=article_id,
                       package=doc['scan']['packagePath'])
         for listing in listings:
@@ -626,6 +627,7 @@ def reader_inventory(data, projection):
                     if region_assets.get(region, {}).get('sha256') != panel['sha256']:
                         raise ValueError(f'{article_id}/{filename}: panel asset differs for {region}')
                     panel_regions.append(region)
+                    files_by_region.setdefault(region, set()).add(filename)
                     for entry in panel.get('lines', []):
                         if not isinstance(entry, dict) or entry.get('decision') != 'Uncertain':
                             continue
@@ -1025,7 +1027,6 @@ def reader_inventory(data, projection):
                     record['reviewed_basic_starts'] = dict(before_rows=starts, reason=review)
             record['retained_catalog_coverage'] = retained_catalog_coverage(record, listing['text'])
             yield record
-        files_by_region = {}
         for listing in listings:
             for anchor in listing['blocks']:
                 regions = ([anchor.removeprefix('figure:')] if anchor.startswith('figure:')
@@ -1035,8 +1036,12 @@ def reader_inventory(data, projection):
         regions = {r['id']: r for r in doc['scan']['regions']}
         page_key = 'source_index' if jpeg else 'pdf_index'
         code_on_page = {}
+        exports_by_page_asset = {}
         for region_id, filenames in files_by_region.items():
             region = regions.get(region_id, {})
+            digest = region.get('asset', {}).get('sha256')
+            if digest and page_key in region:
+                exports_by_page_asset.setdefault((region[page_key], digest), set()).update(filenames)
             if region.get('kind') == 'code' and page_key in region:
                 code_on_page.setdefault(region[page_key], []).append((region, filenames))
         reviewed_panels = {}
@@ -1049,6 +1054,8 @@ def reader_inventory(data, projection):
             enclosed = {}
             for region_id in figure['region_ids']:
                 panel = regions[region_id]
+                digest = panel.get('asset', {}).get('sha256')
+                related.update(exports_by_page_asset.get((panel.get(page_key), digest), ()))
                 x0, y0, x1, y1 = panel['bbox']
                 for code, filenames in code_on_page.get(panel.get(page_key), []):
                     left, top, right, bottom = code['bbox']

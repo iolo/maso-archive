@@ -434,3 +434,12 @@ for every surviving internal break under the reader inventory's catalog
 and format checks. December 1992 DIR.C retains the unresolved break
 within label 202. March 1993 TxtMenu.C retains the break ending the
 line comment before TMenuCheckHotkey.
+
+Figure-to-export reconciliation across paper volumes. The inventory
+now associates every verified panel region with its export, including
+220 October 1984 figures that lacked that association. When two region
+IDs on the same article page reference the same SHA-256 image digest,
+the figure also links to the export using that crop. This identified
+81 additional figure records across 12 volumes, including six March
+1984 article 0019 dump and screen-code panels. Regenerated the inventory
+of 12,830 figures and verified that existing associations survived.
