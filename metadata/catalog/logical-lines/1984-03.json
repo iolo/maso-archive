@@ -7425,8 +7425,45 @@
             "match": "127 TEXT : HOME : PRINT \"YOUR SCORE>\";SC: PRINT \"HIGH SCORE>\";HS: VTAB 10: HTAB 20: FLASH: PRINT \"G A M E O V E R\": NORMAL\n: PRINT \"DO YOU WANT TO PLAY AGAIN?(Y/N)\";: GET W$: PRINT W$",
             "replacement": "127 TEXT : HOME : PRINT \"YOUR SCORE>\";SC: PRINT \"HIGH SCORE>\";HS: VTAB 10: HTAB 20: FLASH: PRINT \"G A M E O V E R\": NORMAL: PRINT \"DO YOU WANT TO PLAY AGAIN?(Y/N)\";: GET W$: PRINT W$",
             "reason": "The colon introduces another statement on line 127. The donated scan preserves the complete PRINT and GET sequence on that line."
+          },
+          {
+            "decision": "Join",
+            "match": "0 REM   TUNNEL PASS THROUGH GAME\n\n1 HOME : VTAB 24:SL = 6",
+            "replacement": "0 REM   TUNNEL PASS THROUGH GAME\n1 HOME : VTAB 24:SL = 6",
+            "reason": "Both surrounding rows begin complete numbered BASIC statements. One newline preserves their boundary."
+          },
+          {
+            "decision": "Join",
+            "match": "25 IF SX + 70 > 189 OR X < 0 THEN Y = S:X = XC:SY = SS:SX = XS\n\n30 Y = Y + GQ:SY = SY + GQ",
+            "replacement": "25 IF SX + 70 > 189 OR X < 0 THEN Y = S:X = XC:SY = SS:SX = XS\n30 Y = Y + GQ:SY = SY + GQ",
+            "reason": "Both surrounding rows begin complete numbered BASIC statements. One newline preserves their boundary."
+          },
+          {
+            "decision": "Join",
+            "match": "2100 : VTAB 22: PRINT : VTAB 21: HTAB 36: PRINT SC:SK$ = \"O.K\": RETURN\n\n3000 IF SC < > 0 THEN RETURN",
+            "replacement": "2100 : VTAB 22: PRINT : VTAB 21: HTAB 36: PRINT SC:SK$ = \"O.K\": RETURN\n3000 IF SC < > 0 THEN RETURN",
+            "reason": "Both surrounding rows begin complete numbered BASIC statements. One newline preserves their boundary."
+          },
+          {
+            "decision": "Join",
+            "match": "3002 REM    MADE BY KIM IN CHUL\n\n3003 REM     KANG NAM GU",
+            "replacement": "3002 REM    MADE BY KIM IN CHUL\n3003 REM     KANG NAM GU",
+            "reason": "Both surrounding rows begin complete numbered BASIC statements. One newline preserves their boundary."
+          },
+          {
+            "decision": "Join",
+            "match": "3015 INVERSE : PRINT \"PASS THROUGH THE RISKY TUNNEL\": NORMAL\n\n3020 PRINT \"CAN YOU UNDERSTAND?\"",
+            "replacement": "3015 INVERSE : PRINT \"PASS THROUGH THE RISKY TUNNEL\": NORMAL\n3020 PRINT \"CAN YOU UNDERSTAND?\"",
+            "reason": "Both surrounding rows begin complete numbered BASIC statements. One newline preserves their boundary."
+          },
+          {
+            "decision": "Join",
+            "match": "3020 PRINT \"CAN YOU UNDERSTAND?\"\n\n3030 PRINT \"PUSH ANY KEY,IF YOU UNDERSTAND I SAY.\"",
+            "replacement": "3020 PRINT \"CAN YOU UNDERSTAND?\"\n3030 PRINT \"PUSH ANY KEY,IF YOU UNDERSTAND I SAY.\"",
+            "reason": "Both surrounding rows begin complete numbered BASIC statements. One newline preserves their boundary."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 96 internal breaks. The 97 statements have distinct increasing BASIC line numbers from 0 through 5140."
       }
     },
     "0041": {

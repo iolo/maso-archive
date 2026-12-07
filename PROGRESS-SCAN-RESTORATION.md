@@ -8170,3 +8170,9 @@ closing quote at 1050 has unresolved display padding in both versions.
 Removed the extra blank separator before 3380 and 3410 in the JPEG
 export. Compared all 53 rebuilt March article entries and verified
 those two separators were the only reader text changes.
+
+March 1984, article 0036, Tunnel Pass Through Game. Six blank rows
+separated complete numbered BASIC statements in the PDF-derived listing.
+Removed those separators and kept all 96 breaks between its 97 numbered
+statements. Compared all 26 rebuilt March PDF article entries against
+the previous reader and verified that only the six blank rows changed.
