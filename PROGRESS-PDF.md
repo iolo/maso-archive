@@ -9434,3 +9434,11 @@ starts with three bytes at 07FD and skips 1CC0 and 1F60 later in the
 listing. The addressed rows establish the breaks across these gaps.
 The TYPE and PIP transcripts independently preserve the opening DUMP.ASM
 comment rows. All 116 rebuilt July exports matched the reader.
+
+July 1984 sound tables and teaching examples. Recorded 203 Keep breaks
+in 23 exports. Checked every address transition in article 0003 sound
+tables 2–5 and 13 against the preceding instruction length. In article
+0019 the NEG example has a partially legible address, but its CALL
+mnemonic and object bytes establish its row. The binary example ends
+with an independently addressed C9. All 116 July exports matched the
+previously verified build.

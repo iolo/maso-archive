@@ -69,7 +69,8 @@
       },
       "applesound-table13": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 25 internal breaks. Each successive address advances by the preceding instruction length."
       },
       "applesound-table14": {
         "applesound-table14:10:1": [
@@ -172,19 +173,23 @@
       },
       "applesound-table2-assembly": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 8 internal breaks. Each successive address advances by the preceding instruction length."
       },
       "applesound-table3-assembly": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 10 internal breaks. Each successive address advances by the preceding instruction length."
       },
       "applesound-table4-assembly": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 9 internal breaks. Each successive address advances by the preceding instruction length."
       },
       "applesound-table5-assembly": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 27 internal breaks. Each successive address advances by the preceding instruction length."
       },
       "applesound-table6": {},
       "applesound-table7": {
@@ -1125,7 +1130,8 @@
       },
       "digger-monitor": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. CALL-151 enters the monitor. Its prompt introduces the address range."
       }
     },
     "0011": {
@@ -2026,21 +2032,25 @@
     "0014": {
       "assembly": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 12 internal breaks. Each address identifies an instruction. Circled annotations belong to their instruction rows."
       },
       "characters": {},
       "fib-after": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 7 internal breaks. Eight-byte rows carry individual addresses after the update."
       },
       "fib-before": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 4 internal breaks. Eight-byte rows carry individual addresses before the update."
       },
       "music": {},
       "patch": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. The two entries at 1462 are labeled before and after."
       }
     },
     "0016": {
@@ -2079,7 +2089,8 @@
       },
       "pause-console": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 2 internal breaks. The pause message, command and procedure prompt occupy separate rows."
       },
       "pause-query": {
         "format": "txt",
@@ -2518,23 +2529,28 @@
     "0019": {
       "adc-examples": {
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 3 internal breaks. The four ADC instructions illustrate distinct operands."
       },
       "add-examples": {
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 3 internal breaks. The four ADD instructions illustrate distinct operands."
       },
       "alphabet": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 13 internal breaks. The origin precedes two addressed loops with separate CR1 calls."
       },
       "binary": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 27 internal breaks. BIT and CALL alternate through bits 7 to 0. The final C9 has its own address at 853D."
       },
       "logic-operation-samples": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 36 internal breaks. Comments separate operations. The partially legible address in the NEG example has its own CALL mnemonic and object bytes."
       }
     },
     "0020": {
@@ -2721,11 +2737,13 @@
       },
       "screen-1": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 5 internal breaks. The menu, welcome, version, date and two credits occupy distinct screen rows."
       },
       "screen-10": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. Compiler status precedes the listing-file prompt."
       },
       "screen-2": {
         "format": "txt",
@@ -2733,7 +2751,8 @@
       },
       "screen-3": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. The editor prompt precedes the workfile query."
       },
       "screen-4": {
         "format": "txt",
@@ -2757,7 +2776,8 @@
       },
       "screen-9": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. The insert prompt precedes the column guide."
       }
     },
     "0023": {
@@ -2961,11 +2981,13 @@
     "0028": {
       "key-input-subroutine": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 4 internal breaks. Five circled numbers mark five separate instructions."
       },
       "loop-example": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. The labeled NOP precedes the jump to its label."
       },
       "monitor-program": {
         "boundaries": {},
@@ -5796,7 +5818,8 @@
       "qa-list-7": {},
       "qa-while-template": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 2 internal breaks. WHILE, the body placeholder and WEND occupy distinct rows."
       }
     }
   },
