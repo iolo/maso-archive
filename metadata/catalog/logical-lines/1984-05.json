@@ -1543,6 +1543,60 @@
       "listing-5": {
         "format": "txt",
         "joins": []
+      },
+      "register-pair-load": {
+        "blocks": [
+          "opening-register-pairs"
+        ],
+        "block_kind": "prose",
+        "excerpt": "LD H,80H\nLD L,50H\n",
+        "format": "asm",
+        "joins": []
+      },
+      "indirect-load-examples": {
+        "blocks": [
+          "opening-indirect-load-left"
+        ],
+        "block_kind": "prose",
+        "excerpt": "LD BC,(1365H)\nLD IX,(A371H)\nLD HL,(3913H)\n",
+        "format": "asm",
+        "joins": []
+      },
+      "indirect-byte-loads": {
+        "blocks": [
+          "opening-indirect-load-left"
+        ],
+        "block_kind": "prose",
+        "excerpt": "LD H,(1234H＋1H)\nLD L,(1235H)\n",
+        "format": "asm",
+        "joins": []
+      },
+      "forward-transfer-loop": {
+        "blocks": [
+          "opening-group-load-left"
+        ],
+        "block_kind": "prose",
+        "excerpt": "LP2: LD A,(HL)\nLALL ACCPRT\nLDI\nJR PO,LP2\n",
+        "format": "asm",
+        "joins": []
+      },
+      "reverse-transfer-loop": {
+        "blocks": [
+          "opening-group-load-left"
+        ],
+        "block_kind": "prose",
+        "excerpt": "LP3 LD A,(HL)\nCALL ACCPRT\nLDD\nJR PO,LP3\n",
+        "format": "asm",
+        "joins": []
+      },
+      "indexed-address-examples": {
+        "blocks": [
+          "ending-indexed-opening"
+        ],
+        "block_kind": "prose",
+        "excerpt": "LD A,A0H\nLD HL,1234H\nLD IX,1230H\nLD IY,1234H\nLD (HL),A ……(1)\nLD (IX＋4),A ……(2)\nLD (IY),A ……(3)\n",
+        "format": "txt",
+        "joins": []
       }
     },
     "0016": {

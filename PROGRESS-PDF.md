@@ -5258,3 +5258,16 @@ of line 3120 before the next row starts with 64f64 and ends in another
 quotation mark. Neither page supplies enough text to establish how the
 fragments connect. The catalog records each decision beside its original
 rows and panel reference. Both breaks remain visible in the export.
+
+May 1984 article 0015. Six inline Z80 examples now have exports.
+The register-pair example deliberately uses two LD instructions to
+express one 16-bit load. Keep the individual byte loads, the three
+indirect load examples, and each four-instruction transfer loop on
+their printed lines. The forward loop preserves the restored spelling
+LALL ACCPRT. The indexed-address comparison keeps its three numbered
+callouts beside the respective instructions. July 1984 article 0019's
+increment discussion quotes individual instructions from its existing
+alphabet listing between explanatory paragraphs. Those quotations
+are separate examples in the discussion. See the
+[May article](archive/pdf/1984-05/restoration/whole-issue/articles/0015/article.json)
+and [July article](archive/pdf/1984-07/restoration/whole-issue/articles/0019/article.json).
