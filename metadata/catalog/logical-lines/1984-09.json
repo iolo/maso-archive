@@ -710,14 +710,16 @@
           "p179r03-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 9 internal breaks. The first seven rows match the companion version. The code diverges at D00C. Every subsequent address follows the preceding instruction length."
       },
       "p179r04-code": {
         "blocks": [
           "p179r04-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 17 internal breaks. The first seven rows match the companion version. The code diverges at D00C. Every subsequent address follows the preceding instruction length."
       }
     },
     "0020": {
@@ -1140,7 +1142,8 @@
         "block_kind": "prose",
         "excerpt": "SYSTEM\nA>",
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. SYSTEM returns to the A> prompt."
       },
       "while-example": {
         "blocks": [
@@ -1183,7 +1186,8 @@
         "block_kind": "prose",
         "excerpt": "PRINT FIX(58.75), FIX(-58.75)\n58  -58",
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. The PRINT expression is followed by its two displayed values."
       },
       "fre-session": {
         "blocks": [
@@ -1192,7 +1196,8 @@
         "block_kind": "prose",
         "excerpt": "PRINT FRE(0)\n14542",
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. The number is the output of PRINT FRE(0)."
       },
       "sgn-session": {
         "blocks": [
@@ -1201,7 +1206,8 @@
         "block_kind": "prose",
         "excerpt": "PRINT 100, 0, -200\n1, 0, -1",
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. The PRINT row precedes the three displayed results."
       },
       "write-example": {
         "blocks": [
@@ -1230,7 +1236,8 @@
         "block_kind": "prose",
         "excerpt": "RUN\n\"MICRO\", \"SOFTWARE\"",
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. RUN precedes the quoted output fields."
       },
       "inkey-fragment": {
         "blocks": [
@@ -1260,7 +1267,8 @@
         "block_kind": "prose",
         "excerpt": "ABC EQU 0300H\nJP ABC",
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. The EQU directive defines the operand of the following jump."
       },
       "define-byte": {
         "blocks": [
@@ -3169,7 +3177,8 @@
               "        END"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep 1714 internal breaks. All 227 comment-only rows have comment markers. Each of the other 1,488 rows has an instruction or assembler directive. The punctuated LD, at S00520 shares its row with the operands and CURSOR BACK annotation."
       }
     },
     "0043": {

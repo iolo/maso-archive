@@ -9541,3 +9541,10 @@ display rows include the menu fragment beginning with 1), which would
 resemble a numbered statement in a digits-only check. Every unnumbered
 row in the four examples is accounted for by its boundary record.
 All 139 September reader entries matched the preceding export.
+
+September 1984 articles 0020, 0027 and 0030. Reviewed 1,746 Keep
+boundaries across nine exports. The Mini Monitor has 227 comment-only
+rows and 1,488 instruction or directive rows. The two disassemblies in
+article 0027 share their first seven rows and diverge at D00C. Checked
+every successive address against the preceding instruction length in
+both versions. All 139 September exports matched the preceding build.
