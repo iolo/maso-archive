@@ -6319,3 +6319,10 @@ the month lengths below the array declaration. January's pointer
 examples each have two separate statements. All 46 reader article
 projections regenerated exactly. The June extern_test procedure
 still needs review of its multiline conditions and entry declaration.
+
+June 1985 article 0032, extern_test in the terminal listing on page
+112. Keep all 34 boundaries. Both IF conditions resume inside the
+test indentation and the consequent is indented further. The second
+DFERK declaration row aligns under the first argument. All nine PL/I
+downloads for the article now have exact boundary checks. All 26
+June reader article projections regenerated exactly.

@@ -984,6 +984,13 @@
         "format": "pli",
         "items": [
           "procedure-a-1"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "extern_test:\n    proc options ( main ) ;\n    %replace scale by 500 ;\n\nG:  proc( t, v ) returns( float ) ;\n    dcl ( t, v ) float ;\n    if ( ( t > 0.001 ) & ( t <= 0.002 ) ) | ( ( t > 0.003 )\n      & ( t <= 0.004 ) ) then\n        return ( 2.e+03 * ( -0.05 ) - 2. * v ) ;\n    else\n        return ( 2.e+03 * 0.05 - 2. * v ) ;\n    end G ;    /* function g */\n\n    /* main program */\n    dcl DFERK entry ( entry ( float, float ) returns( float ),\n                      float, float, float, fixed, float ) ;\n    dcl i fixed ;\n    dcl ( A( 2, 1000 ), Time, d_Time, Volt, d_Volt ) float ;\n\n    Time = 0. ;\n    d_Time = 1.e-04 ;\n    Volt = 0. ;\n    do i = 1 to 1000 ;\n        call DFERK ( G, Time, Volt, Time + d_Time, 2, d_Volt ) ;\n        Volt = d_Volt ;\n        put skip list ( Time, Volt ) ;\n        A( 1, i ) = d_Volt * scale ;\n        if ( ( Time > 0.001 ) & ( Time <= 0.002 ) ) | ( ( Time > 0.003 ) &\n           ( Time <= 0.004 ) ) then\n             A( 2, i ) = - 0.05 * scale ;\n        else\n             A( 2, i ) = 0.05 * scale ;    /* function i(t) *\n        Time = Time + d_Time ;\n    end ;\nend extern_test ;",
+            "reason": "Page 112 shows the terminal listing after TYPE MAIN.PLI. Both IF conditions resume one indentation level inside the test, before their more deeply indented bodies. The second DFERK declaration row aligns with the first argument. The distinct statements, labels and section breaks retain their source rows."
+          }
         ]
       },
       "procedure-b-1": {
