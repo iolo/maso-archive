@@ -924,6 +924,853 @@
         "joins": []
       }
     },
+    "0013": {
+      "listing1": {
+        "blocks": [
+          "p232-listing1-left",
+          "p232-listing1-right",
+          "p233-listing1-left",
+          "p233-listing1-right",
+          "p234-listing1-left",
+          "p234-listing1-right",
+          "p235-listing1-left",
+          "p235-listing1-right"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "50 SC = 0: FOR I = 1 TO 6:CR(I) = 0: NEXT I:SG =\n 1:FITER = 3:DL = 100",
+            "replacement": "50 SC = 0: FOR I = 1 TO 6:CR(I) = 0: NEXT I:SG = 1:FITER = 3:DL = 100"
+          },
+          {
+            "match": "100 XDRAW 8 AT 53,83: CALL 24925: XDRAW 8 AT 53\n ,83",
+            "replacement": "100 XDRAW 8 AT 53,83: CALL 24925: XDRAW 8 AT 53 ,83"
+          },
+          {
+            "match": "110 IF BM = D1 THEN ROT= 30: XDRAW 5 AT 55,100\n : XDRAW 8 AT 53,85: ROT= 1:AD(BM) = 1: XDRAW",
+            "replacement": "110 IF BM = D1 THEN ROT= 30: XDRAW 5 AT 55,100 : XDRAW 8 AT 53,85: ROT= 1:AD(BM) = 1: XDRAW"
+          },
+          {
+            "match": "110 IF BM = D1 THEN ROT= 30: XDRAW 5 AT 55,100 : XDRAW 8 AT 53,85: ROT= 1:AD(BM) = 1: XDRAW\n 8 AT BM * 20 + 7,24: XDRAW 3 AT BM * 20 + 7,",
+            "replacement": "110 IF BM = D1 THEN ROT= 30: XDRAW 5 AT 55,100 : XDRAW 8 AT 53,85: ROT= 1:AD(BM) = 1: XDRAW 8 AT BM * 20 + 7,24: XDRAW 3 AT BM * 20 + 7,"
+          },
+          {
+            "match": "110 IF BM = D1 THEN ROT= 30: XDRAW 5 AT 55,100 : XDRAW 8 AT 53,85: ROT= 1:AD(BM) = 1: XDRAW 8 AT BM * 20 + 7,24: XDRAW 3 AT BM * 20 + 7,\n 22: DRAW 5 AT 53,75:SC = SC + 1000:BM = 0: RETURN",
+            "replacement": "110 IF BM = D1 THEN ROT= 30: XDRAW 5 AT 55,100 : XDRAW 8 AT 53,85: ROT= 1:AD(BM) = 1: XDRAW 8 AT BM * 20 + 7,24: XDRAW 3 AT BM * 20 + 7, 22: DRAW 5 AT 53,75:SC = SC + 1000:BM = 0: RETURN"
+          },
+          {
+            "match": "130 IF S1 = 0 THEN DRAW 25 AT 45,90: GOSUB 200\n 0: RETURN",
+            "replacement": "130 IF S1 = 0 THEN DRAW 25 AT 45,90: GOSUB 2000: RETURN"
+          },
+          {
+            "match": "140 IF S1 = 1 THEN POKE 24772,0: POKE 24773,0:\n CALL 24918: DRAW 5 AT 53,75:S1 = 0:AC(D1) =",
+            "replacement": "140 IF S1 = 1 THEN POKE 24772,0: POKE 24773,0: CALL 24918: DRAW 5 AT 53,75:S1 = 0:AC(D1) ="
+          },
+          {
+            "match": "140 IF S1 = 1 THEN POKE 24772,0: POKE 24773,0: CALL 24918: DRAW 5 AT 53,75:S1 = 0:AC(D1) =\n 0: XDRAW 4 AT 20 * D1 + 2,2:SC = SC + 100: RETURN",
+            "replacement": "140 IF S1 = 1 THEN POKE 24772,0: POKE 24773,0: CALL 24918: DRAW 5 AT 53,75:S1 = 0:AC(D1) = 0: XDRAW 4 AT 20 * D1 + 2,2:SC = SC + 100: RETURN"
+          },
+          {
+            "match": "170 XDRAW 8 AT 144,83: CALL 24925: XDRAW 8 AT 1\n 44,83",
+            "replacement": "170 XDRAW 8 AT 144,83: CALL 24925: XDRAW 8 AT 144,83"
+          },
+          {
+            "match": "180 IF BM = D2 THEN ROT= 30: XDRAW 5 AT 146,10\n 0: XDRAW 8 AT 144,85: ROT= 1:AD(BM) = 1: XDRAW",
+            "replacement": "180 IF BM = D2 THEN ROT= 30: XDRAW 5 AT 146,100: XDRAW 8 AT 144,85: ROT= 1:AD(BM) = 1: XDRAW"
+          },
+          {
+            "match": "180 IF BM = D2 THEN ROT= 30: XDRAW 5 AT 146,100: XDRAW 8 AT 144,85: ROT= 1:AD(BM) = 1: XDRAW\n 8 AT BM * 20 + 7,24: XDRAW 3 AT BM * 20 + 7,",
+            "replacement": "180 IF BM = D2 THEN ROT= 30: XDRAW 5 AT 146,100: XDRAW 8 AT 144,85: ROT= 1:AD(BM) = 1: XDRAW 8 AT BM * 20 + 7,24: XDRAW 3 AT BM * 20 + 7,"
+          },
+          {
+            "match": "180 IF BM = D2 THEN ROT= 30: XDRAW 5 AT 146,100: XDRAW 8 AT 144,85: ROT= 1:AD(BM) = 1: XDRAW 8 AT BM * 20 + 7,24: XDRAW 3 AT BM * 20 + 7,\n 22: DRAW 5 AT 144,75:SC = SC + 1000:BM = 0: RETURN",
+            "replacement": "180 IF BM = D2 THEN ROT= 30: XDRAW 5 AT 146,100: XDRAW 8 AT 144,85: ROT= 1:AD(BM) = 1: XDRAW 8 AT BM * 20 + 7,24: XDRAW 3 AT BM * 20 + 7, 22: DRAW 5 AT 144,75:SC = SC + 1000:BM = 0: RETURN"
+          },
+          {
+            "match": "200 IF S2 = 1 THEN POKE 24772,1: POKE 24773,0:\n CALL 24918: DRAW 5 AT 144,75:S2 = 0:AC(D2) =",
+            "replacement": "200 IF S2 = 1 THEN POKE 24772,1: POKE 24773,0: CALL 24918: DRAW 5 AT 144,75:S2 = 0:AC(D2) ="
+          },
+          {
+            "match": "200 IF S2 = 1 THEN POKE 24772,1: POKE 24773,0: CALL 24918: DRAW 5 AT 144,75:S2 = 0:AC(D2) =\n 0: XDRAW 4 AT 20 * D2 + 2,2:SC = SC + 100: RETURN",
+            "replacement": "200 IF S2 = 1 THEN POKE 24772,1: POKE 24773,0: CALL 24918: DRAW 5 AT 144,75:S2 = 0:AC(D2) = 0: XDRAW 4 AT 20 * D2 + 2,2:SC = SC + 100: RETURN"
+          },
+          {
+            "match": "220 IF S2 = 0 THEN DRAW 25 AT 136,90: GOTO 200\n 0",
+            "replacement": "220 IF S2 = 0 THEN DRAW 25 AT 136,90: GOTO 2000"
+          },
+          {
+            "match": "240 XDRAW 8 AT 235,83: CALL 24925: XDRAW 8 AT 2\n 35,83",
+            "replacement": "240 XDRAW 8 AT 235,83: CALL 24925: XDRAW 8 AT 235,83"
+          },
+          {
+            "match": "250 IF BM = D3 THEN ROT= 30: XDRAW 5 AT 237,10\n 0: XDRAW 8 AT 235,85: ROT= 1:AD(BM) = 1: XDRAW",
+            "replacement": "250 IF BM = D3 THEN ROT= 30: XDRAW 5 AT 237,100: XDRAW 8 AT 235,85: ROT= 1:AD(BM) = 1: XDRAW"
+          },
+          {
+            "match": "250 IF BM = D3 THEN ROT= 30: XDRAW 5 AT 237,100: XDRAW 8 AT 235,85: ROT= 1:AD(BM) = 1: XDRAW\n 8 AT BM * 20 + 7,24: XDRAW 3 AT BM * 20 + 7,",
+            "replacement": "250 IF BM = D3 THEN ROT= 30: XDRAW 5 AT 237,100: XDRAW 8 AT 235,85: ROT= 1:AD(BM) = 1: XDRAW 8 AT BM * 20 + 7,24: XDRAW 3 AT BM * 20 + 7,"
+          },
+          {
+            "match": "250 IF BM = D3 THEN ROT= 30: XDRAW 5 AT 237,100: XDRAW 8 AT 235,85: ROT= 1:AD(BM) = 1: XDRAW 8 AT BM * 20 + 7,24: XDRAW 3 AT BM * 20 + 7,\n 22: DRAW 5 AT 235,75:SC = SC + 1000:BM = 0: RETURN",
+            "replacement": "250 IF BM = D3 THEN ROT= 30: XDRAW 5 AT 237,100: XDRAW 8 AT 235,85: ROT= 1:AD(BM) = 1: XDRAW 8 AT BM * 20 + 7,24: XDRAW 3 AT BM * 20 + 7, 22: DRAW 5 AT 235,75:SC = SC + 1000:BM = 0: RETURN"
+          },
+          {
+            "match": "270 IF S3 = 0 THEN DRAW 25 AT 227,90: GOTO 20\n 00",
+            "replacement": "270 IF S3 = 0 THEN DRAW 25 AT 227,90: GOTO 2000"
+          },
+          {
+            "match": "280 IF S3 = 1 THEN POKE 24772,2: POKE 24773,0:\n CALL 24918: DRAW 5 AT 235,75:S3 = 0:AC(D3) =",
+            "replacement": "280 IF S3 = 1 THEN POKE 24772,2: POKE 24773,0: CALL 24918: DRAW 5 AT 235,75:S3 = 0:AC(D3) ="
+          },
+          {
+            "match": "280 IF S3 = 1 THEN POKE 24772,2: POKE 24773,0: CALL 24918: DRAW 5 AT 235,75:S3 = 0:AC(D3) =\n 0: XDRAW 4 AT 20 * D3 + 2,2:SC = SC + 100: RETURN",
+            "replacement": "280 IF S3 = 1 THEN POKE 24772,2: POKE 24773,0: CALL 24918: DRAW 5 AT 235,75:S3 = 0:AC(D3) = 0: XDRAW 4 AT 20 * D3 + 2,2:SC = SC + 100: RETURN"
+          },
+          {
+            "match": "310 R = INT ( RND (1) * 30 + 1): IF R > 12 THEN\n 360",
+            "replacement": "310 R = INT ( RND (1) * 30 + 1): IF R > 12 THEN 360"
+          },
+          {
+            "match": "360 A = PEEK ( - 16384) - 128: IF A < 0 THEN 41\n 0",
+            "replacement": "360 A = PEEK ( - 16384) - 128: IF A < 0 THEN 410"
+          },
+          {
+            "match": "450 IF INT ( RND (1) * 10) > 0 OR BM > 0 THEN\n 530",
+            "replacement": "450 IF INT ( RND (1) * 10) > 0 OR BM > 0 THEN 530"
+          },
+          {
+            "match": "470 BR = INT ( RND (1) * 12 + 1):I = I + 1: IF\n AD(BR) = 0 AND I < 13 THEN 470",
+            "replacement": "470 BR = INT ( RND (1) * 12 + 1):I = I + 1: IF AD(BR) = 0 AND I < 13 THEN 470"
+          },
+          {
+            "match": "490 AD(BR) = 0: XDRAW 3 AT BR * 20 + 7,22: XDRAW\n 8 AT BR * 20 + 7,24:BM = BR:BT = 10: PRINT \"",
+            "replacement": "490 AD(BR) = 0: XDRAW 3 AT BR * 20 + 7,22: XDRAW 8 AT BR * 20 + 7,24:BM = BR:BT = 10: PRINT \""
+          },
+          {
+            "match": "490 AD(BR) = 0: XDRAW 3 AT BR * 20 + 7,22: XDRAW 8 AT BR * 20 + 7,24:BM = BR:BT = 10: PRINT \"\n \": IF AC(BR) = 1 THEN AC(BR) = 0: XDRAW 4 AT",
+            "replacement": "490 AD(BR) = 0: XDRAW 3 AT BR * 20 + 7,22: XDRAW 8 AT BR * 20 + 7,24:BM = BR:BT = 10: PRINT \" \": IF AC(BR) = 1 THEN AC(BR) = 0: XDRAW 4 AT"
+          },
+          {
+            "match": "490 AD(BR) = 0: XDRAW 3 AT BR * 20 + 7,22: XDRAW 8 AT BR * 20 + 7,24:BM = BR:BT = 10: PRINT \" \": IF AC(BR) = 1 THEN AC(BR) = 0: XDRAW 4 AT\n BR * 20 + 2,2",
+            "replacement": "490 AD(BR) = 0: XDRAW 3 AT BR * 20 + 7,22: XDRAW 8 AT BR * 20 + 7,24:BM = BR:BT = 10: PRINT \" \": IF AC(BR) = 1 THEN AC(BR) = 0: XDRAW 4 AT BR * 20 + 2,2"
+          },
+          {
+            "match": "500 IF D1 = BM THEN XDRAW 5 AT 53,75: ROT= 30:\n XDRAW 5 AT 55,100: XDRAW 8 AT 53,85: ROT= 1",
+            "replacement": "500 IF D1 = BM THEN XDRAW 5 AT 53,75: ROT= 30: XDRAW 5 AT 55,100: XDRAW 8 AT 53,85: ROT= 1"
+          },
+          {
+            "match": "510 IF D2 = BM THEN XDRAW 5 AT 144,75: ROT= 30\n : XDRAW 5 AT 146,100: XDRAW 8 AT 144,85: ROT=",
+            "replacement": "510 IF D2 = BM THEN XDRAW 5 AT 144,75: ROT= 30 : XDRAW 5 AT 146,100: XDRAW 8 AT 144,85: ROT="
+          },
+          {
+            "match": "510 IF D2 = BM THEN XDRAW 5 AT 144,75: ROT= 30 : XDRAW 5 AT 146,100: XDRAW 8 AT 144,85: ROT=\n 1",
+            "replacement": "510 IF D2 = BM THEN XDRAW 5 AT 144,75: ROT= 30 : XDRAW 5 AT 146,100: XDRAW 8 AT 144,85: ROT= 1"
+          },
+          {
+            "match": "520 IF D3 = BM THEN XDRAW 5 AT 235,75: ROT= 30\n : XDRAW 5 AT 237,100: XDRAW 8 AT 235,85: ROT=",
+            "replacement": "520 IF D3 = BM THEN XDRAW 5 AT 235,75: ROT= 30 : XDRAW 5 AT 237,100: XDRAW 8 AT 235,85: ROT="
+          },
+          {
+            "match": "520 IF D3 = BM THEN XDRAW 5 AT 235,75: ROT= 30 : XDRAW 5 AT 237,100: XDRAW 8 AT 235,85: ROT=\n 1",
+            "replacement": "520 IF D3 = BM THEN XDRAW 5 AT 235,75: ROT= 30 : XDRAW 5 AT 237,100: XDRAW 8 AT 235,85: ROT= 1"
+          },
+          {
+            "match": "530 RP = INT ( RND (1) * 6 + 1): IF AC(D1) = 1 AND\n S1 = 0 THEN POKE 24772,0: POKE 24773,RP: CALL",
+            "replacement": "530 RP = INT ( RND (1) * 6 + 1): IF AC(D1) = 1 AND S1 = 0 THEN POKE 24772,0: POKE 24773,RP: CALL"
+          },
+          {
+            "match": "530 RP = INT ( RND (1) * 6 + 1): IF AC(D1) = 1 AND S1 = 0 THEN POKE 24772,0: POKE 24773,RP: CALL\n 24918",
+            "replacement": "530 RP = INT ( RND (1) * 6 + 1): IF AC(D1) = 1 AND S1 = 0 THEN POKE 24772,0: POKE 24773,RP: CALL 24918"
+          },
+          {
+            "match": "550 RP = INT ( RND (1) * 6 + 1): IF AC(D2) = 1 AND\n S2 = 0 THEN POKE 24772,1: POKE 24773,RP: CALL",
+            "replacement": "550 RP = INT ( RND (1) * 6 + 1): IF AC(D2) = 1 AND S2 = 0 THEN POKE 24772,1: POKE 24773,RP: CALL"
+          },
+          {
+            "match": "550 RP = INT ( RND (1) * 6 + 1): IF AC(D2) = 1 AND S2 = 0 THEN POKE 24772,1: POKE 24773,RP: CALL\n 24918",
+            "replacement": "550 RP = INT ( RND (1) * 6 + 1): IF AC(D2) = 1 AND S2 = 0 THEN POKE 24772,1: POKE 24773,RP: CALL 24918"
+          },
+          {
+            "match": "570 RP = INT ( RND (1) * 6 + 1): IF AC(D3) = 1 AND\n S3 = 0 THEN POKE 24772,2: POKE 24773,RP: CALL",
+            "replacement": "570 RP = INT ( RND (1) * 6 + 1): IF AC(D3) = 1 AND S3 = 0 THEN POKE 24772,2: POKE 24773,RP: CALL"
+          },
+          {
+            "match": "570 RP = INT ( RND (1) * 6 + 1): IF AC(D3) = 1 AND S3 = 0 THEN POKE 24772,2: POKE 24773,RP: CALL\n 24918",
+            "replacement": "570 RP = INT ( RND (1) * 6 + 1): IF AC(D3) = 1 AND S3 = 0 THEN POKE 24772,2: POKE 24773,RP: CALL 24918"
+          },
+          {
+            "match": "590 IF INT ( RND (1) * 2) = 1 THEN FOR I = 1 TO\n 1000: NEXT I",
+            "replacement": "590 IF INT ( RND (1) * 2) = 1 THEN FOR I = 1 TO 1000: NEXT I"
+          },
+          {
+            "match": "600 RP = INT ( RND (1) * 2): IF S1 = 0 AND RP =\n 1 AND AC(D1) = 1 THEN DRAW 6 AT 42,87:S1 =",
+            "replacement": "600 RP = INT ( RND (1) * 2): IF S1 = 0 AND RP = 1 AND AC(D1) = 1 THEN DRAW 6 AT 42,87:S1 ="
+          },
+          {
+            "match": "600 RP = INT ( RND (1) * 2): IF S1 = 0 AND RP = 1 AND AC(D1) = 1 THEN DRAW 6 AT 42,87:S1 =\n 1",
+            "replacement": "600 RP = INT ( RND (1) * 2): IF S1 = 0 AND RP = 1 AND AC(D1) = 1 THEN DRAW 6 AT 42,87:S1 = 1"
+          },
+          {
+            "match": "620 RP = INT ( RND (1) * 2): IF S2 = 0 AND RP =\n 1 AND AC(D2) = 1 THEN DRAW 6 AT 133,87:S2 =",
+            "replacement": "620 RP = INT ( RND (1) * 2): IF S2 = 0 AND RP = 1 AND AC(D2) = 1 THEN DRAW 6 AT 133,87:S2 ="
+          },
+          {
+            "match": "620 RP = INT ( RND (1) * 2): IF S2 = 0 AND RP = 1 AND AC(D2) = 1 THEN DRAW 6 AT 133,87:S2 =\n 1",
+            "replacement": "620 RP = INT ( RND (1) * 2): IF S2 = 0 AND RP = 1 AND AC(D2) = 1 THEN DRAW 6 AT 133,87:S2 = 1"
+          },
+          {
+            "match": "635 RP = INT ( RND (1) * 2): IF S3 = 0 AND RP =\n 1 AND AC(D3) = 1 THEN DRAW 6 AT 224,87:S3 =",
+            "replacement": "635 RP = INT ( RND (1) * 2): IF S3 = 0 AND RP = 1 AND AC(D3) = 1 THEN DRAW 6 AT 224,87:S3 ="
+          },
+          {
+            "match": "635 RP = INT ( RND (1) * 2): IF S3 = 0 AND RP = 1 AND AC(D3) = 1 THEN DRAW 6 AT 224,87:S3 =\n 1",
+            "replacement": "635 RP = INT ( RND (1) * 2): IF S3 = 0 AND RP = 1 AND AC(D3) = 1 THEN DRAW 6 AT 224,87:S3 = 1"
+          },
+          {
+            "match": "650 IF AC(D1) = 1 AND S1 = 0 THEN DRAW 9 AT 62\n ,123:M1 = 1",
+            "replacement": "650 IF AC(D1) = 1 AND S1 = 0 THEN DRAW 9 AT 62 ,123:M1 = 1"
+          },
+          {
+            "match": "670 IF AC(D2) = 1 AND S2 = 0 THEN DRAW 9 AT 15\n 3,123:M2 = 1",
+            "replacement": "670 IF AC(D2) = 1 AND S2 = 0 THEN DRAW 9 AT 153,123:M2 = 1"
+          },
+          {
+            "match": "690 IF AC(D3) = 1 AND S3 = 0 THEN DRAW 9 AT 24\n 4,123:M3 = 1",
+            "replacement": "690 IF AC(D3) = 1 AND S3 = 0 THEN DRAW 9 AT 244,123:M3 = 1"
+          },
+          {
+            "match": "770 IF M1 = 1 THEN DRAW 3 AT D1 * 20 + 7,22: XDRAW\n9 AT 62,123: CALL 24945:D = 1: GOSUB 1500: XDRAW",
+            "replacement": "770 IF M1 = 1 THEN DRAW 3 AT D1 * 20 + 7,22: XDRAW 9 AT 62,123: CALL 24945:D = 1: GOSUB 1500: XDRAW"
+          },
+          {
+            "match": "770 IF M1 = 1 THEN DRAW 3 AT D1 * 20 + 7,22: XDRAW 9 AT 62,123: CALL 24945:D = 1: GOSUB 1500: XDRAW\n4 AT D1 * 20 + 2,2:M1 = 0:AC(D1) = 0:AD(D1) =",
+            "replacement": "770 IF M1 = 1 THEN DRAW 3 AT D1 * 20 + 7,22: XDRAW 9 AT 62,123: CALL 24945:D = 1: GOSUB 1500: XDRAW 4 AT D1 * 20 + 2,2:M1 = 0:AC(D1) = 0:AD(D1) ="
+          },
+          {
+            "match": "770 IF M1 = 1 THEN DRAW 3 AT D1 * 20 + 7,22: XDRAW 9 AT 62,123: CALL 24945:D = 1: GOSUB 1500: XDRAW 4 AT D1 * 20 + 2,2:M1 = 0:AC(D1) = 0:AD(D1) =\n1",
+            "replacement": "770 IF M1 = 1 THEN DRAW 3 AT D1 * 20 + 7,22: XDRAW 9 AT 62,123: CALL 24945:D = 1: GOSUB 1500: XDRAW 4 AT D1 * 20 + 2,2:M1 = 0:AC(D1) = 0:AD(D1) =1"
+          },
+          {
+            "match": "790 IF M2 = 1 THEN DRAW 3 AT D2 * 20 + 7,22: XDRAW\n9 AT 153,123: CALL 24945:D = 2: GOSUB 1500: XDRAW",
+            "replacement": "790 IF M2 = 1 THEN DRAW 3 AT D2 * 20 + 7,22: XDRAW 9 AT 153,123: CALL 24945:D = 2: GOSUB 1500: XDRAW"
+          },
+          {
+            "match": "790 IF M2 = 1 THEN DRAW 3 AT D2 * 20 + 7,22: XDRAW 9 AT 153,123: CALL 24945:D = 2: GOSUB 1500: XDRAW\n4 AT D2 * 20 + 2,2:M2 = 0:AC(D2) = 0:AD(D2) =",
+            "replacement": "790 IF M2 = 1 THEN DRAW 3 AT D2 * 20 + 7,22: XDRAW 9 AT 153,123: CALL 24945:D = 2: GOSUB 1500: XDRAW 4 AT D2 * 20 + 2,2:M2 = 0:AC(D2) = 0:AD(D2) ="
+          },
+          {
+            "match": "790 IF M2 = 1 THEN DRAW 3 AT D2 * 20 + 7,22: XDRAW 9 AT 153,123: CALL 24945:D = 2: GOSUB 1500: XDRAW 4 AT D2 * 20 + 2,2:M2 = 0:AC(D2) = 0:AD(D2) =\n1",
+            "replacement": "790 IF M2 = 1 THEN DRAW 3 AT D2 * 20 + 7,22: XDRAW 9 AT 153,123: CALL 24945:D = 2: GOSUB 1500: XDRAW 4 AT D2 * 20 + 2,2:M2 = 0:AC(D2) = 0:AD(D2) =1"
+          },
+          {
+            "match": "810 IF M3 = 1 THEN DRAW 3 AT D3 * 20 + 7,22: XDRAW\n9 AT 244,123: CALL 24945:D = 3: GOSUB 1500: XDRAW",
+            "replacement": "810 IF M3 = 1 THEN DRAW 3 AT D3 * 20 + 7,22: XDRAW 9 AT 244,123: CALL 24945:D = 3: GOSUB 1500: XDRAW"
+          },
+          {
+            "match": "810 IF M3 = 1 THEN DRAW 3 AT D3 * 20 + 7,22: XDRAW 9 AT 244,123: CALL 24945:D = 3: GOSUB 1500: XDRAW\n4 AT D3 * 20 + 2,2:M3 = 0:AC(D3) = 0:AD(D3) =",
+            "replacement": "810 IF M3 = 1 THEN DRAW 3 AT D3 * 20 + 7,22: XDRAW 9 AT 244,123: CALL 24945:D = 3: GOSUB 1500: XDRAW 4 AT D3 * 20 + 2,2:M3 = 0:AC(D3) = 0:AD(D3) ="
+          },
+          {
+            "match": "810 IF M3 = 1 THEN DRAW 3 AT D3 * 20 + 7,22: XDRAW 9 AT 244,123: CALL 24945:D = 3: GOSUB 1500: XDRAW 4 AT D3 * 20 + 2,2:M3 = 0:AC(D3) = 0:AD(D3) =\n1",
+            "replacement": "810 IF M3 = 1 THEN DRAW 3 AT D3 * 20 + 7,22: XDRAW 9 AT 244,123: CALL 24945:D = 3: GOSUB 1500: XDRAW 4 AT D3 * 20 + 2,2:M3 = 0:AC(D3) = 0:AD(D3) =1"
+          },
+          {
+            "match": "1000 IF D1 > 9 THEN XDRAW 11 AT 24,127: XDRAW\nD1 AT 31,127: GOTO 1020",
+            "replacement": "1000 IF D1 > 9 THEN XDRAW 11 AT 24,127: XDRAW D1 AT 31,127: GOTO 1020"
+          },
+          {
+            "match": "1020 IF BM = D1 THEN ROT= 30: XDRAW 5 AT 55,10\n0: XDRAW 8 AT 53,85: ROT= 1: DRAW 5 AT 53,75",
+            "replacement": "1020 IF BM = D1 THEN ROT= 30: XDRAW 5 AT 55,100: XDRAW 8 AT 53,85: ROT= 1: DRAW 5 AT 53,75"
+          },
+          {
+            "match": "1030 CALL 24660:D1 = D2:D2 = D3:D3 = D3 + 1: IF\nD3 > 12 THEN D3 = 1",
+            "replacement": "1030 CALL 24660:D1 = D2:D2 = D3:D3 = D3 + 1: IF D3 > 12 THEN D3 = 1"
+          },
+          {
+            "match": "1040 IF D3 > 9 THEN XDRAW 11 AT 206,127: XDRAW\nD3 AT 213,127: GOTO 1060",
+            "replacement": "1040 IF D3 > 9 THEN XDRAW 11 AT 206,127: XDRAW D3 AT 213,127: GOTO 1060"
+          },
+          {
+            "match": "1060 IF D3 = BM THEN XDRAW 5 AT 235,75: ROT= 3\n0: XDRAW 5 AT 237,100: XDRAW 8 AT 235,85: ROT=",
+            "replacement": "1060 IF D3 = BM THEN XDRAW 5 AT 235,75: ROT= 30: XDRAW 5 AT 237,100: XDRAW 8 AT 235,85: ROT="
+          },
+          {
+            "match": "1060 IF D3 = BM THEN XDRAW 5 AT 235,75: ROT= 30: XDRAW 5 AT 237,100: XDRAW 8 AT 235,85: ROT=\n1",
+            "replacement": "1060 IF D3 = BM THEN XDRAW 5 AT 235,75: ROT= 30: XDRAW 5 AT 237,100: XDRAW 8 AT 235,85: ROT=1"
+          },
+          {
+            "match": "1100 IF D3 > 9 THEN XDRAW 11 AT 206,127: XDRAW\nD3 AT 213,127: GOTO 1120",
+            "replacement": "1100 IF D3 > 9 THEN XDRAW 11 AT 206,127: XDRAW D3 AT 213,127: GOTO 1120"
+          },
+          {
+            "match": "1120 IF D3 = BM THEN ROT= 30: XDRAW 5 AT 237,1\n00: XDRAW 8 AT 235,85: ROT= 1: DRAW 5 AT 235",
+            "replacement": "1120 IF D3 = BM THEN ROT= 30: XDRAW 5 AT 237,100: XDRAW 8 AT 235,85: ROT= 1: DRAW 5 AT 235"
+          },
+          {
+            "match": "1120 IF D3 = BM THEN ROT= 30: XDRAW 5 AT 237,100: XDRAW 8 AT 235,85: ROT= 1: DRAW 5 AT 235\n,75",
+            "replacement": "1120 IF D3 = BM THEN ROT= 30: XDRAW 5 AT 237,100: XDRAW 8 AT 235,85: ROT= 1: DRAW 5 AT 235,75"
+          },
+          {
+            "match": "1130 CALL 24705:D3 = D2:D2 = D1:D1 = D1 - 1: IF\nD1 < 1 THEN D1 = 12",
+            "replacement": "1130 CALL 24705:D3 = D2:D2 = D1:D1 = D1 - 1: IF D1 < 1 THEN D1 = 12"
+          },
+          {
+            "match": "1140 IF D1 = BM THEN XDRAW 5 AT 53,75: ROT= 30\n: XDRAW 5 AT 55,100: XDRAW 8 AT 53,85: ROT=",
+            "replacement": "1140 IF D1 = BM THEN XDRAW 5 AT 53,75: ROT= 30: XDRAW 5 AT 55,100: XDRAW 8 AT 53,85: ROT="
+          },
+          {
+            "match": "1140 IF D1 = BM THEN XDRAW 5 AT 53,75: ROT= 30: XDRAW 5 AT 55,100: XDRAW 8 AT 53,85: ROT=\n1",
+            "replacement": "1140 IF D1 = BM THEN XDRAW 5 AT 53,75: ROT= 30: XDRAW 5 AT 55,100: XDRAW 8 AT 53,85: ROT=1"
+          },
+          {
+            "match": "1150 IF D1 > 9 THEN XDRAW 11 AT 24,127: XDRAW\nD1 AT 31,127: GOTO 1170",
+            "replacement": "1150 IF D1 > 9 THEN XDRAW 11 AT 24,127: XDRAW D1 AT 31,127: GOTO 1170"
+          },
+          {
+            "match": "1520 SC = SC + 100: IF SC = > 1000000 THEN SC =\nSC - 1000000",
+            "replacement": "1520 SC = SC + 100: IF SC = > 1000000 THEN SC =SC - 1000000"
+          },
+          {
+            "match": "1530 FOR I = 1 TO 4: XDRAW CR(I) + 10 AT I * 7 +\n43,180: NEXT",
+            "replacement": "1530 FOR I = 1 TO 4: XDRAW CR(I) + 10 AT I * 7 +43,180: NEXT"
+          },
+          {
+            "match": "1540 CR(1) = INT (SC / 100000):CR(2) = INT ((S\nC - CR(1) * 100000) / 10000):CR(3) = INT ((",
+            "replacement": "1540 CR(1) = INT (SC / 100000):CR(2) = INT ((SC - CR(1) * 100000) / 10000):CR(3) = INT (("
+          },
+          {
+            "match": "1540 CR(1) = INT (SC / 100000):CR(2) = INT ((SC - CR(1) * 100000) / 10000):CR(3) = INT ((\nSC - CR(1) * 100000 - CR(2) * 10000) / 1000)",
+            "replacement": "1540 CR(1) = INT (SC / 100000):CR(2) = INT ((SC - CR(1) * 100000) / 10000):CR(3) = INT ((SC - CR(1) * 100000 - CR(2) * 10000) / 1000)"
+          },
+          {
+            "match": "1540 CR(1) = INT (SC / 100000):CR(2) = INT ((SC - CR(1) * 100000) / 10000):CR(3) = INT ((SC - CR(1) * 100000 - CR(2) * 10000) / 1000)\n:CR(4) = INT ((SC - CR(1) * 100000 - CR(2) *",
+            "replacement": "1540 CR(1) = INT (SC / 100000):CR(2) = INT ((SC - CR(1) * 100000) / 10000):CR(3) = INT ((SC - CR(1) * 100000 - CR(2) * 10000) / 1000):CR(4) = INT ((SC - CR(1) * 100000 - CR(2) *"
+          },
+          {
+            "match": "1540 CR(1) = INT (SC / 100000):CR(2) = INT ((SC - CR(1) * 100000) / 10000):CR(3) = INT ((SC - CR(1) * 100000 - CR(2) * 10000) / 1000):CR(4) = INT ((SC - CR(1) * 100000 - CR(2) *\n10000 - CR(3) * 1000) / 100)",
+            "replacement": "1540 CR(1) = INT (SC / 100000):CR(2) = INT ((SC - CR(1) * 100000) / 10000):CR(3) = INT ((SC - CR(1) * 100000 - CR(2) * 10000) / 1000):CR(4) = INT ((SC - CR(1) * 100000 - CR(2) *10000 - CR(3) * 1000) / 100)"
+          },
+          {
+            "match": "1550 FOR I = 1 TO 4: XDRAW CR(I) + 10 AT I * 7 +\n43,180: NEXT",
+            "replacement": "1550 FOR I = 1 TO 4: XDRAW CR(I) + 10 AT I * 7 +43,180: NEXT"
+          },
+          {
+            "match": "2000 FOR I = 1 TO 100:A = PEEK ( - 16336): NEXT\nI",
+            "replacement": "2000 FOR I = 1 TO 100:A = PEEK ( - 16336): NEXT I"
+          },
+          {
+            "match": "2010 FITER = FITER - 1: POKE 24772,0: POKE 24773\n,0: CALL 24918: POKE 24772,1: POKE 24773,0: CALL",
+            "replacement": "2010 FITER = FITER - 1: POKE 24772,0: POKE 24773,0: CALL 24918: POKE 24772,1: POKE 24773,0: CALL"
+          },
+          {
+            "match": "2010 FITER = FITER - 1: POKE 24772,0: POKE 24773,0: CALL 24918: POKE 24772,1: POKE 24773,0: CALL\n24918: POKE 24772,2: POKE 24773,0: CALL 2491",
+            "replacement": "2010 FITER = FITER - 1: POKE 24772,0: POKE 24773,0: CALL 24918: POKE 24772,1: POKE 24773,0: CALL 24918: POKE 24772,2: POKE 24773,0: CALL 2491"
+          },
+          {
+            "match": "2010 FITER = FITER - 1: POKE 24772,0: POKE 24773,0: CALL 24918: POKE 24772,1: POKE 24773,0: CALL 24918: POKE 24772,2: POKE 24773,0: CALL 2491\n8",
+            "replacement": "2010 FITER = FITER - 1: POKE 24772,0: POKE 24773,0: CALL 24918: POKE 24772,1: POKE 24773,0: CALL 24918: POKE 24772,2: POKE 24773,0: CALL 24918"
+          },
+          {
+            "match": "2020 IF FITER = 0 THEN DRAW 21 AT 135,68: DRAW\n22 AT 140,85: TEXT : HOME : VTAB 11: HTAB 13",
+            "replacement": "2020 IF FITER = 0 THEN DRAW 21 AT 135,68: DRAW 22 AT 140,85: TEXT : HOME : VTAB 11: HTAB 13"
+          },
+          {
+            "match": "2020 IF FITER = 0 THEN DRAW 21 AT 135,68: DRAW 22 AT 140,85: TEXT : HOME : VTAB 11: HTAB 13\n: PRINT \"G A M E  O V E R\": VTAB 23: END",
+            "replacement": "2020 IF FITER = 0 THEN DRAW 21 AT 135,68: DRAW 22 AT 140,85: TEXT : HOME : VTAB 11: HTAB 13: PRINT \"G A M E  O V E R\": VTAB 23: END"
+          },
+          {
+            "match": "2030 FOR I = 1 TO FITER: XDRAW 7 AT 133,I * 18 +\n45: NEXT I",
+            "replacement": "2030 FOR I = 1 TO FITER: XDRAW 7 AT 133,I * 18 +45: NEXT I"
+          },
+          {
+            "match": "2080 TM = 160: HCOLOR= 1: FOR I = 176 TO 275: HPLOT\nI,181 TO I,190: NEXT I: FOR I = 216 TO 275: HPLOT",
+            "replacement": "2080 TM = 160: HCOLOR= 1: FOR I = 176 TO 275: HPLOT I,181 TO I,190: NEXT I: FOR I = 216 TO 275: HPLOT"
+          },
+          {
+            "match": "2080 TM = 160: HCOLOR= 1: FOR I = 176 TO 275: HPLOT I,181 TO I,190: NEXT I: FOR I = 216 TO 275: HPLOT\nI,170 TO I,179: NEXT I: HCOLOR= 3",
+            "replacement": "2080 TM = 160: HCOLOR= 1: FOR I = 176 TO 275: HPLOT I,181 TO I,190: NEXT I: FOR I = 216 TO 275: HPLOT I,170 TO I,179: NEXT I: HCOLOR= 3"
+          },
+          {
+            "match": "2100 IF AC(I) = 1 THEN XDRAW 4 AT I * 20 + 2,2\n:AC(I) = 0",
+            "replacement": "2100 IF AC(I) = 1 THEN XDRAW 4 AT I * 20 + 2,2:AC(I) = 0"
+          },
+          {
+            "match": "2120 IF D1 > 9 THEN XDRAW 11 AT 24,127: XDRAW\nD1 AT 31,127: GOTO 2140",
+            "replacement": "2120 IF D1 > 9 THEN XDRAW 11 AT 24,127: XDRAW D1 AT 31,127: GOTO 2140"
+          },
+          {
+            "match": "2140 IF D2 > 9 THEN XDRAW 11 AT 115,127: XDRAW\nD2 AT 122,127: GOTO 2160",
+            "replacement": "2140 IF D2 > 9 THEN XDRAW 11 AT 115,127: XDRAW D2 AT 122,127: GOTO 2160"
+          },
+          {
+            "match": "2160 IF D3 > 9 THEN XDRAW 11 AT 206,127: XDRAW\nD3 AT 213,127: GOTO 2180",
+            "replacement": "2160 IF D3 > 9 THEN XDRAW 11 AT 206,127: XDRAW D3 AT 213,127: GOTO 2180"
+          },
+          {
+            "match": "2180 D1 = 1:D2 = 2:D3 = 3: XDRAW D1 + 10 AT 28,1\n27: XDRAW D2 + 10 AT 119,127: XDRAW D3 + 10 AT",
+            "replacement": "2180 D1 = 1:D2 = 2:D3 = 3: XDRAW D1 + 10 AT 28,127: XDRAW D2 + 10 AT 119,127: XDRAW D3 + 10 AT"
+          },
+          {
+            "match": "2180 D1 = 1:D2 = 2:D3 = 3: XDRAW D1 + 10 AT 28,127: XDRAW D2 + 10 AT 119,127: XDRAW D3 + 10 AT\n210,127",
+            "replacement": "2180 D1 = 1:D2 = 2:D3 = 3: XDRAW D1 + 10 AT 28,127: XDRAW D2 + 10 AT 119,127: XDRAW D3 + 10 AT 210,127"
+          },
+          {
+            "match": "2200 FOR I = 1 TO FITER: XDRAW 7 AT 133,I * 18 +\n45: NEXT I",
+            "replacement": "2200 FOR I = 1 TO FITER: XDRAW 7 AT 133,I * 18 +45: NEXT I"
+          },
+          {
+            "match": "2250 FOR I = 0 TO 2: DRAW 5 AT I * 91 + 53,75: NEXT\nI",
+            "replacement": "2250 FOR I = 0 TO 2: DRAW 5 AT I * 91 + 53,75: NEXT I"
+          },
+          {
+            "match": "2260 IF BM > < 0 THEN XDRAW 8 AT BM * 20 + 7,\n24:BM = 0",
+            "replacement": "2260 IF BM > < 0 THEN XDRAW 8 AT BM * 20 + 7,24:BM = 0"
+          },
+          {
+            "match": "2300 X1 = 376 - TM: IF TM < = 100 THEN X1 = X1 -\n100",
+            "replacement": "2300 X1 = 376 - TM: IF TM < = 100 THEN X1 = X1 -100"
+          },
+          {
+            "match": "2310 IF BM > < 0 THEN BT = BT - 1: IF BT = 0 THEN\nGOSUB 2000: RETURN",
+            "replacement": "2310 IF BM > < 0 THEN BT = BT - 1: IF BT = 0 THEN GOSUB 2000: RETURN"
+          },
+          {
+            "match": "2330 HCOLOR= 0: HPLOT X1,Y1 TO X1,Y1 + 9: HPLOT\nX1 + 1,Y1 TO X1 + 1,Y1 + 9: HCOLOR= 3",
+            "replacement": "2330 HCOLOR= 0: HPLOT X1,Y1 TO X1,Y1 + 9: HPLOT X1 + 1,Y1 TO X1 + 1,Y1 + 9: HCOLOR= 3"
+          },
+          {
+            "match": "2340 TM = TM - 2: IF TM = 0 AND KK = 0 THEN GOSUB\n2000",
+            "replacement": "2340 TM = TM - 2: IF TM = 0 AND KK = 0 THEN GOSUB 2000"
+          },
+          {
+            "match": "3000 VTAB 9: HTAB 12: PRINT \"B A N K  P A N I\nC\": VTAB 13: HTAB 15: PRINT \"S T A G E = \";",
+            "replacement": "3000 VTAB 9: HTAB 12: PRINT \"B A N K  P A N I C\": VTAB 13: HTAB 15: PRINT \"S T A G E = \";"
+          },
+          {
+            "match": "3000 VTAB 9: HTAB 12: PRINT \"B A N K  P A N I C\": VTAB 13: HTAB 15: PRINT \"S T A G E = \";\nSG",
+            "replacement": "3000 VTAB 9: HTAB 12: PRINT \"B A N K  P A N I C\": VTAB 13: HTAB 15: PRINT \"S T A G E = \";SG"
+          },
+          {
+            "match": "3010 TM = 160: HCOLOR= 1: FOR I = 176 TO 275: HPLOT\nI,181 TO I,190: NEXT I: FOR I = 216 TO 275: HPLOT",
+            "replacement": "3010 TM = 160: HCOLOR= 1: FOR I = 176 TO 275: HPLOT I,181 TO I,190: NEXT I: FOR I = 216 TO 275: HPLOT"
+          },
+          {
+            "match": "3010 TM = 160: HCOLOR= 1: FOR I = 176 TO 275: HPLOT I,181 TO I,190: NEXT I: FOR I = 216 TO 275: HPLOT\nI,170 TO I,179: NEXT I: HCOLOR= 3: DRAW 2 AT",
+            "replacement": "3010 TM = 160: HCOLOR= 1: FOR I = 176 TO 275: HPLOT I,181 TO I,190: NEXT I: FOR I = 216 TO 275: HPLOT I,170 TO I,179: NEXT I: HCOLOR= 3: DRAW 2 AT"
+          },
+          {
+            "match": "3010 TM = 160: HCOLOR= 1: FOR I = 176 TO 275: HPLOT I,181 TO I,190: NEXT I: FOR I = 216 TO 275: HPLOT I,170 TO I,179: NEXT I: HCOLOR= 3: DRAW 2 AT\n183,172",
+            "replacement": "3010 TM = 160: HCOLOR= 1: FOR I = 176 TO 275: HPLOT I,181 TO I,190: NEXT I: FOR I = 216 TO 275: HPLOT I,170 TO I,179: NEXT I: HCOLOR= 3: DRAW 2 AT 183,172"
+          },
+          {
+            "match": "3020 HPLOT 17,0 TO 257,0: HPLOT 17,10 TO 257,10\n: HPLOT 17,20 TO 257,20: HPLOT 17,36 TO 257,",
+            "replacement": "3020 HPLOT 17,0 TO 257,0: HPLOT 17,10 TO 257,10: HPLOT 17,20 TO 257,20: HPLOT 17,36 TO 257,"
+          },
+          {
+            "match": "3020 HPLOT 17,0 TO 257,0: HPLOT 17,10 TO 257,10: HPLOT 17,20 TO 257,20: HPLOT 17,36 TO 257,\n36",
+            "replacement": "3020 HPLOT 17,0 TO 257,0: HPLOT 17,10 TO 257,10: HPLOT 17,20 TO 257,20: HPLOT 17,36 TO 257,36"
+          },
+          {
+            "match": "3040 DRAW 9 AT 8,160:PS = PS - 5: IF SG = 5 THEN\n3060",
+            "replacement": "3040 DRAW 9 AT 8,160:PS = PS - 5: IF SG = 5 THEN 3060"
+          },
+          {
+            "match": "3050 FOR I = 1 TO PS: DRAW 3 AT I * 10 + 20,160\n: NEXT I",
+            "replacement": "3050 FOR I = 1 TO PS: DRAW 3 AT I * 10 + 20,160: NEXT I"
+          },
+          {
+            "match": "3060 FOR I = 0 TO 12: HPLOT I * 20 + 17,0 TO I *\n20 + 17,36: NEXT I",
+            "replacement": "3060 FOR I = 0 TO 12: HPLOT I * 20 + 17,0 TO I *20 + 17,36: NEXT I"
+          },
+          {
+            "match": "3070 FOR I = 11 TO 19: DRAW I AT I * 20 - 195,1\n2: NEXT I",
+            "replacement": "3070 FOR I = 11 TO 19: DRAW I AT I * 20 - 195,12: NEXT I"
+          },
+          {
+            "match": "3080 DRAW 11 AT 201,12: DRAW 10 AT 208,12: DRAW\n11 AT 221,12: DRAW 11 AT 228,12: DRAW 11 AT",
+            "replacement": "3080 DRAW 11 AT 201,12: DRAW 10 AT 208,12: DRAW 11 AT 221,12: DRAW 11 AT 228,12: DRAW 11 AT"
+          },
+          {
+            "match": "3080 DRAW 11 AT 201,12: DRAW 10 AT 208,12: DRAW 11 AT 221,12: DRAW 11 AT 228,12: DRAW 11 AT\n241,12: DRAW 12 AT 248,12",
+            "replacement": "3080 DRAW 11 AT 201,12: DRAW 10 AT 208,12: DRAW 11 AT 221,12: DRAW 11 AT 228,12: DRAW 11 AT 241,12: DRAW 12 AT 248,12"
+          },
+          {
+            "match": "3090 HPLOT 21,120 TO 21,51 TO 90,51 TO 90,140 TO\n21,140 TO 21,120 TO 90,120",
+            "replacement": "3090 HPLOT 21,120 TO 21,51 TO 90,51 TO 90,140 TO 21,140 TO 21,120 TO 90,120"
+          },
+          {
+            "match": "3100 HPLOT 112,120 TO 112,51 TO 181,51 TO 181,1\n40 TO 112,140 TO 112,120 TO 181,120",
+            "replacement": "3100 HPLOT 112,120 TO 112,51 TO 181,51 TO 181,140 TO 112,140 TO 112,120 TO 181,120"
+          },
+          {
+            "match": "3110 HPLOT 203,120 TO 203,51 TO 272,51 TO 272,1\n40 TO 203,140 TO 203,120 TO 272,120",
+            "replacement": "3110 HPLOT 203,120 TO 203,51 TO 272,51 TO 272,140 TO 203,140 TO 203,120 TO 272,120"
+          },
+          {
+            "match": "3120 HPLOT 40,120 TO 40,140: HPLOT 131,120 TO 1\n31,140: HPLOT 222,120 TO 222,140",
+            "replacement": "3120 HPLOT 40,120 TO 40,140: HPLOT 131,120 TO 131,140: HPLOT 222,120 TO 222,140"
+          },
+          {
+            "match": "3130 FOR I = 0 TO 2: DRAW 5 AT I * 91 + 53,75: NEXT\nI",
+            "replacement": "3130 FOR I = 0 TO 2: DRAW 5 AT I * 91 + 53,75: NEXT I"
+          },
+          {
+            "match": "3140 DRAW 11 AT 28,127: DRAW 12 AT 119,127: DRAW\n13 AT 210,127",
+            "replacement": "3140 DRAW 11 AT 28,127: DRAW 12 AT 119,127: DRAW 13 AT 210,127"
+          },
+          {
+            "match": "3150 ROT= 15:SHR = 15: XDRAW 7 AT 147,160: ROT=\n1",
+            "replacement": "3150 ROT= 15:SHR = 15: XDRAW 7 AT 147,160: ROT=1"
+          },
+          {
+            "match": "3160 FOR I = 1 TO 12:AC(I) = 0:AD(I) = 0: NEXT\nI",
+            "replacement": "3160 FOR I = 1 TO 12:AC(I) = 0:AD(I) = 0: NEXT I"
+          },
+          {
+            "match": "3200 FOR I = 1 TO 6: XDRAW CR(I) + 10 AT I * 7 +\n43,180: NEXT I",
+            "replacement": "3200 FOR I = 1 TO 6: XDRAW CR(I) + 10 AT I * 7 +43,180: NEXT I"
+          },
+          {
+            "match": "3210 POKE - 16304,0: POKE - 16302,0: POKE -\n16300,0: POKE - 16297,0",
+            "replacement": "3210 POKE - 16304,0: POKE - 16302,0: POKE -16300,0: POKE - 16297,0"
+          },
+          {
+            "match": "3500 POKE 24772,1: POKE 24773,0: CALL 24918: DRAW\n20 AT 132,70: CALL 24972",
+            "replacement": "3500 POKE 24772,1: POKE 24773,0: CALL 24918: DRAW 20 AT 132,70: CALL 24972"
+          },
+          {
+            "match": "3510 FOR I = 1 TO 5: XDRAW 10 AT I * 7 + 126,95\n:BO(I) = 0: NEXT I",
+            "replacement": "3510 FOR I = 1 TO 5: XDRAW 10 AT I * 7 + 126,95:BO(I) = 0: NEXT I"
+          },
+          {
+            "match": "3550 XDRAW BO(3) + 10 AT 147,95:BO(3) = BO(3) +\n2: IF BO(3) < 9 THEN 3590",
+            "replacement": "3550 XDRAW BO(3) + 10 AT 147,95:BO(3) = BO(3) +2: IF BO(3) < 9 THEN 3590"
+          },
+          {
+            "match": "3560 XDRAW BO(2) + 10 AT 140,95:BO(3) = 0:BO(2)\n= BO(2) + 1: IF BO(2) < 10 THEN 3580",
+            "replacement": "3560 XDRAW BO(2) + 10 AT 140,95:BO(3) = 0:BO(2)= BO(2) + 1: IF BO(2) < 10 THEN 3580"
+          },
+          {
+            "match": "3570 XDRAW BO(1) + 10 AT 133,95:BO(2) = 0:BO(1)\n= BO(1) + 1: XDRAW BO(1) + 10 AT 133,95",
+            "replacement": "3570 XDRAW BO(1) + 10 AT 133,95:BO(2) = 0:BO(1)= BO(1) + 1: XDRAW BO(1) + 10 AT 133,95"
+          },
+          {
+            "match": "3630 SG = SG + 1:DL = DL - 7: IF DL < 1 THEN DL =\n1",
+            "replacement": "3630 SG = SG + 1:DL = DL - 7: IF DL < 1 THEN DL =1"
+          }
+        ]
+      },
+      "listing2": {
+        "blocks": [
+          "p236-listing2-left",
+          "p236-listing2-middle",
+          "p236-listing2-right",
+          "p237-listing2-left",
+          "p237-listing2-middle",
+          "p237-listing2-right",
+          "p238-listing2-left",
+          "p238-listing2-middle",
+          "p238-listing2-right",
+          "p239-listing2-left",
+          "p239-listing2-middle",
+          "p239-listing2-right",
+          "p240-listing2-left",
+          "p240-listing2-middle",
+          "p240-listing2-right",
+          "p241-listing2-left",
+          "p241-listing2-middle",
+          "p241-listing2-right",
+          "p242-listing2-left",
+          "p242-listing2-middle",
+          "p242-listing2-right",
+          "p243-listing2-left",
+          "p243-listing2-middle",
+          "p243-listing2-right"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "listing3": {
+        "blocks": [
+          "p244-listing3-left",
+          "p244-listing3-middle",
+          "p244-listing3-right",
+          "p245-listing3-left",
+          "p245-listing3-middle",
+          "p245-listing3-right"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "listing4": {
+        "blocks": [
+          "p245-listing4-left",
+          "p245-listing4-right"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "240 IF A = 43 THEN PG = PG + 1 - (PG = 6): GOTO\n30",
+            "replacement": "240 IF A = 43 THEN PG = PG + 1 - (PG = 6): GOTO 30"
+          },
+          {
+            "match": "250 IF A = 45 THEN PG = PG - 1 + (PG = 1): GOTO\n30",
+            "replacement": "250 IF A = 45 THEN PG = PG - 1 + (PG = 1): GOTO 30"
+          },
+          {
+            "match": "255 IF A = 84 THEN XDRAW 6 AT XL(PG) + 21,rU(P\nG) + 38",
+            "replacement": "255 IF A = 84 THEN XDRAW 6 AT XL(PG) + 21,rU(PG) + 38"
+          },
+          {
+            "match": "1000 FOR I = 0 TO 1: HPLOT 0,I * 80 + 3 TO 279,\nI * 80 + 3: HPLOT 0,(I + 1) * 80 - 8 TO 279,",
+            "replacement": "1000 FOR I = 0 TO 1: HPLOT 0,I * 80 + 3 TO 279,I * 80 + 3: HPLOT 0,(I + 1) * 80 - 8 TO 279,"
+          },
+          {
+            "match": "1000 FOR I = 0 TO 1: HPLOT 0,I * 80 + 3 TO 279,I * 80 + 3: HPLOT 0,(I + 1) * 80 - 8 TO 279,\n(I + 1) * 80 - 8: NEXT I",
+            "replacement": "1000 FOR I = 0 TO 1: HPLOT 0,I * 80 + 3 TO 279,I * 80 + 3: HPLOT 0,(I + 1) * 80 - 8 TO 279,(I + 1) * 80 - 8: NEXT I"
+          },
+          {
+            "match": "1010 FOR I = 0 TO 3: HPLOT I * 70,0 TO I * 70,1\n59: HPLOT (I + 1) * 70 - 1,0 TO (I + 1) * 70",
+            "replacement": "1010 FOR I = 0 TO 3: HPLOT I * 70,0 TO I * 70,159: HPLOT (I + 1) * 70 - 1,0 TO (I + 1) * 70"
+          },
+          {
+            "match": "1010 FOR I = 0 TO 3: HPLOT I * 70,0 TO I * 70,159: HPLOT (I + 1) * 70 - 1,0 TO (I + 1) * 70\n- 1,159: NEXT I",
+            "replacement": "1010 FOR I = 0 TO 3: HPLOT I * 70,0 TO I * 70,159: HPLOT (I + 1) * 70 - 1,0 TO (I + 1) * 70- 1,159: NEXT I"
+          },
+          {
+            "match": "1030 & CIRCLE(J * 70 + 34,I * 80 + 36),(14,17),\n1,3,180,360",
+            "replacement": "1030 & CIRCLE(J * 70 + 34,I * 80 + 36),(14,17),1,3,180,360"
+          },
+          {
+            "match": "1050 FOR I = 1 TO 6: READ BF:XL(I) = BF: READ B\nF:XR(I) = BF: READ BF:YU(I) = BF: READ BF:YD",
+            "replacement": "1050 FOR I = 1 TO 6: READ BF:XL(I) = BF: READ BF:XR(I) = BF: READ BF:YU(I) = BF: READ BF:YD"
+          },
+          {
+            "match": "1050 FOR I = 1 TO 6: READ BF:XL(I) = BF: READ BF:XR(I) = BF: READ BF:YU(I) = BF: READ BF:YD\n(I) = BF: NEXT I",
+            "replacement": "1050 FOR I = 1 TO 6: READ BF:XL(I) = BF: READ BF:XR(I) = BF: READ BF:YU(I) = BF: READ BF:YD(I) = BF: NEXT I"
+          },
+          {
+            "match": "1060 DATA 1,68,4,71,71,138,4,71,141,208,4,71,1\n,68,84,151,71,138,84,151,141,208,84,151",
+            "replacement": "1060 DATA 1,68,4,71,71,138,4,71,141,208,4,71,1,68,84,151,71,138,84,151,141,208,84,151"
+          },
+          {
+            "match": "1100 & CIRCLE(XL(PG) + 33,YU(PG) + 35),(14,17),\n1,3,180,360",
+            "replacement": "1100 & CIRCLE(XL(PG) + 33,YU(PG) + 35),(14,17),1,3,180,360"
+          },
+          {
+            "match": "1200 HCOLOR= 0: FOR I = XL(PG) TO XR(PG): HPLOT\nI,YU(PG) TO I,YD(PG): NEXT I",
+            "replacement": "1200 HCOLOR= 0: FOR I = XL(PG) TO XR(PG): HPLOT I,YU(PG) TO I,YD(PG): NEXT I"
+          }
+        ]
+      }
+    },
+    "0014": {
+      "p247-save-basic-command": {
+        "blocks": [
+          "p247-save-basic-command"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "SAVE “CRUSH CIRCLES : B”\n〈RETURN〉",
+            "replacement": "SAVE “CRUSH CIRCLES : B”〈RETURN〉"
+          }
+        ]
+      },
+      "p247-save-machine-command": {
+        "blocks": [
+          "p247-save-machine-command"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "SAVEM“CRUSH CIRCLES : M”, &\nHD600, &HDFFF〈RETURN〉",
+            "replacement": "SAVEM“CRUSH CIRCLES : M”, &HD600, &HDFFF〈RETURN〉"
+          }
+        ]
+      },
+      "p247-reload-command": {
+        "blocks": [
+          "p247-reload-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p248-example1-code": {
+        "blocks": [
+          "p248-example1-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p248-example1-terminal": {
+        "blocks": [
+          "p248-example1-terminal"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p249-example2-assembly": {
+        "blocks": [
+          "p249-example2-assembly"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p249-example2-basic": {
+        "blocks": [
+          "p249-example2-basic"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "p249-example2-run": {
+        "blocks": [
+          "p249-example2-run"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "basic-program": {
+        "blocks": [
+          "p250-basic-init-upper",
+          "p250-basic-init-1030",
+          "p250-basic-init-lower",
+          "p250-basic-screen-upper",
+          "p250-basic-screen-short",
+          "p250-basic-screen-lower",
+          "p250-basic-main-upper",
+          "p250-basic-main-lower",
+          "p250-basic-explosion-upper",
+          "p250-basic-explosion-lower",
+          "p250-basic-stage-upper",
+          "p250-basic-stage-lower",
+          "p250-basic-1430-1440",
+          "p250-basic-game-over",
+          "p250-basic-title-upper",
+          "p250-basic-title-prompt",
+          "p250-basic-title-lower"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "1010 FOR I=&H5259 TO &H5544 : POKEI,PEEK(I)ORPEEK(\nI)/2 : NEXT I",
+            "replacement": "1010 FOR I=&H5259 TO &H5544 : POKEI,PEEK(I)ORPEEK(I)/2 : NEXT I"
+          },
+          {
+            "match": "1070 E1=1 : E2=15 : CA=3 : SP=4 : SC=0 : S1=0 : S2\n=0 : ST=1 : T=10",
+            "replacement": "1070 E1=1 : E2=15 : CA=3 : SP=4 : SC=0 : S1=0 : S2=0 : ST=1 : T=10"
+          },
+          {
+            "match": "1290 POKE&HDA05,E1 : POKE&HDA09,E2 : POKE&HDA0B,SP\n: POKE&HDA0A, 1 : POKE&HDA06,S1 : POKE&HDA07,S2 :",
+            "replacement": "1290 POKE&HDA05,E1 : POKE&HDA09,E2 : POKE&HDA0B,SP: POKE&HDA0A, 1 : POKE&HDA06,S1 : POKE&HDA07,S2 :"
+          },
+          {
+            "match": "1290 POKE&HDA05,E1 : POKE&HDA09,E2 : POKE&HDA0B,SP: POKE&HDA0A, 1 : POKE&HDA06,S1 : POKE&HDA07,S2 :\nPOKE&HD908,T",
+            "replacement": "1290 POKE&HDA05,E1 : POKE&HDA09,E2 : POKE&HDA0B,SP: POKE&HDA0A, 1 : POKE&HDA06,S1 : POKE&HDA07,S2 :POKE&HD908,T"
+          },
+          {
+            "match": "1300 SOUND0,255 : SOUND1,0 : SOUND2,64 : SOUND3,0\n: SOUND6,16 : SOUND7,200 : SOUND12,16 : SOUND8,16",
+            "replacement": "1300 SOUND0,255 : SOUND1,0 : SOUND2,64 : SOUND3,0: SOUND6,16 : SOUND7,200 : SOUND12,16 : SOUND8,16"
+          },
+          {
+            "match": "1300 SOUND0,255 : SOUND1,0 : SOUND2,64 : SOUND3,0: SOUND6,16 : SOUND7,200 : SOUND12,16 : SOUND8,16\n: SOUND9,0 : SOUND10,9 : SOUND13,0",
+            "replacement": "1300 SOUND0,255 : SOUND1,0 : SOUND2,64 : SOUND3,0: SOUND6,16 : SOUND7,200 : SOUND12,16 : SOUND8,16: SOUND9,0 : SOUND10,9 : SOUND13,0"
+          },
+          {
+            "match": "1350 SOUND6,30 : SOUND7,7 : SOUND8,16 : SOUND9,16\n: SOUND10,16 : SOUND12,100 : SOUND13,0",
+            "replacement": "1350 SOUND6,30 : SOUND7,7 : SOUND8,16 : SOUND9,16: SOUND10,16 : SOUND12,100 : SOUND13,0"
+          },
+          {
+            "match": "1600 IF INKEY$(0)<>\"\" THEN I=100 : NEXT I : GOTO 1\n070",
+            "replacement": "1600 IF INKEY$(0)<>\"\" THEN I=100 : NEXT I : GOTO 1070"
+          },
+          {
+            "match": "1640 IF INKEY$(0)<>\"\" THEN I=100 : NEXT I : GOTO 1\n070",
+            "replacement": "1640 IF INKEY$(0)<>\"\" THEN I=100 : NEXT I : GOTO 1070"
+          }
+        ]
+      },
+      "machine-dump": {
+        "blocks": [
+          "p250-machine-opening",
+          "p251-machine-left",
+          "p251-machine-right"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0015": {
+      "p253-save-command": {
+        "blocks": [
+          "p253-save-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p253-load-run-commands": {
+        "blocks": [
+          "p253-load-run-commands"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "basic-program": {
+        "blocks": [
+          "p254-basic-opening",
+          "p255-basic-left",
+          "p255-basic-right-upper",
+          "p255-basic-move-upper",
+          "p255-basic-move-short",
+          "p255-basic-move-lower",
+          "p255-basic-round-clear",
+          "p255-basic-time-upper",
+          "p255-basic-time-short",
+          "p255-basic-time-lower",
+          "p256-basic-interrupt-upper",
+          "p256-basic-interrupt-wrap",
+          "p256-basic-interrupt-short",
+          "p256-basic-collision-upper",
+          "p256-basic-collision-short",
+          "p256-basic-collision-lower",
+          "p256-basic-right-upper",
+          "p256-basic-right-short",
+          "p256-basic-right-lower"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "3180 IF I<>0 THEN IF ABS(EX(I)-EX(I-1))<=10 THEN\n3160",
+            "replacement": "3180 IF I<>0 THEN IF ABS(EX(I)-EX(I-1))<=10 THEN 3160"
+          },
+          {
+            "match": "4410 IF ABS(EX(I0)-X)<=8 THEN IF ABS(EY(I0)-Y)<=\n8 THEN GOSUB 4460",
+            "replacement": "4410 IF ABS(EX(I0)-X)<=8 THEN IF ABS(EY(I0)-Y)<=8 THEN GOSUB 4460"
+          },
+          {
+            "match": "4420 IF ABS(EX(I0+1)-X)<=8 THEN IF ABS(EY(I0+1)-\nY)<=8 THEN GOSUB 4580",
+            "replacement": "4420 IF ABS(EX(I0+1)-X)<=8 THEN IF ABS(EY(I0+1)-Y)<=8 THEN GOSUB 4580"
+          },
+          {
+            "match": "4470 BEEP : PUT SPRITE I0,(184,I0*4+90),2,0 : EX(I\n0)=0 : EY(I0)=0",
+            "replacement": "4470 BEEP : PUT SPRITE I0,(184,I0*4+90),2,0 : EX(I0)=0 : EY(I0)=0"
+          },
+          {
+            "match": "4500 IF EX(J0)=0 THEN C0=C0+1 : IF C0=RO THEN ME\n=YES",
+            "replacement": "4500 IF EX(J0)=0 THEN C0=C0+1 : IF C0=RO THEN ME=YES"
+          },
+          {
+            "match": "4600 PUT SPRITE I0+1,(192,I0*4+90),2,1 : EX(I0+1)=\n0 : EY(I0+1)=0",
+            "replacement": "4600 PUT SPRITE I0+1,(192,I0*4+90),2,1 : EX(I0+1)=0 : EY(I0+1)=0"
+          },
+          {
+            "match": "5160 PRESET (64,60+I*10) : PRINT #1,I : PRESET (\n80,60+I*10) : PRINT #1,R(I)",
+            "replacement": "5160 PRESET (64,60+I*10) : PRINT #1,I : PRESET (80,60+I*10) : PRINT #1,R(I)"
+          }
+        ]
+      }
+    },
     "0018": {
       "delete-code": {
         "blocks": [
