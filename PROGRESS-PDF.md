@@ -6022,3 +6022,14 @@ test row and the omission markers on separate rows. The APL triangle
 function has a header and four numbered rows. Its session preserves
 separate requests for A and S and the responses 50 and 25. Regeneration
 reproduced all 21 February reader article projections.
+
+March 1995 articles 0028 and 0041 and July 1995 article 0054,
+Windows resource scripts. The archived March dialog example places
+WS_SYSMENU alone at the left margin after a STYLE expression that
+reaches the column edge. Join it with one space after the final bar.
+The companion example consistently indents the style and coordinates
+on the second row of each CONTROL declaration. Keep both of those
+breaks. Keep the nested menu and MENUITEM boundaries. The bitmap
+resource occupies one row. In July the 65 printed ordinals establish
+the Taskman resource rows, including the continued version strings.
+These decisions account for all six RC downloads.

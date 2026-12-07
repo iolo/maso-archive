@@ -233,7 +233,19 @@
           "b-resource-code"
         ],
         "format": "rc",
-        "joins": []
+        "joins": [
+          {
+            "match": "WS_CAPTION |\nWS_SYSMENU",
+            "replacement": "WS_CAPTION | WS_SYSMENU"
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "IDD_EDITDLG DIALOG DISCARDABLE 10, 0, 177, 122\nSTYLE DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU\nCAPTION \"Dialog\"\nFONT 8, \"MS Sans Serif\"\nBEGIN\n    DEFPUSHBUTTON \"OK\", IDOK,12,96,50,14\n    PUSHBUTTON \"Cancel\", IDCANCEL,89,96,50,14\n    CONTROL \"\", IDC_EDIT2,\"DerEdit\",WS_TABSTOP,71,58,90,19\n    CONTROL \"\", IDC_EDIT1,\"DerEdit\",WS_TABSTOP,71,22,90,19\n    LTEXT \"문자만 입력\", IDC_STATIC,9,22,52,14\n    LTEXT \"숫자만 입력\", IDC_STATIC,10,58,45,15\nEND",
+            "reason": "WS_SYSMENU finishes the STYLE expression. The caption, font and individual controls each begin separate resource rows."
+          }
+        ]
       },
       "b-dialog-code": {
         "blocks": [
@@ -284,7 +296,14 @@
           "b-style-code"
         ],
         "format": "rc",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "CONTROL \"\", IDC_EDIT2,\"DerEdit\",\n    WS_TABSTOP | WS_DLGFRAME | DES_NUMBERS,71,58,90,19\nCONTROL \"\", IDC_EDIT1,\"DerEdit\",\n    WS_TABSTOP | WS_DLGFRAME | DES_LETTERS,71,22,90,19",
+            "reason": "Each CONTROL declaration places its style flags and coordinates on an indented second row. The same layout occurs twice."
+          }
+        ]
       }
     },
     "0029": {
@@ -1193,7 +1212,14 @@
           "a-nested-menu"
         ],
         "format": "rc",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "메뉴이름 MENU\nBEGIN\n  POPUP \"메뉴1\"\n    BEGIN\n      MENUITEM \"메뉴1_1\"\n      MENUITEM \"메뉴1_2\"\n        .\n        .\n        .\n        POPUP \"메뉴1_3\"\n        BEGIN\n          MENUITEM \"메뉴1_3_1\"\n          MENUITEM \"메뉴1_3_2\"\n          MENUITEM \"메뉴1_3_3\"\n            .\n            .\n            .\n        END\n      END\n    POPUP \"메뉴2\"\nEND",
+            "reason": "Each POPUP or MENUITEM starts a row at its nesting level. The dot-only rows mark omitted entries."
+          }
+        ]
       },
       "a-example1": {
         "blocks": [
@@ -1235,7 +1261,14 @@
           "a-menu-script"
         ],
         "format": "rc",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#define IDM_OUTPUT1 100\n#define IDM_OUTPUT2 101\n#define IDM_OUTPUT3 102\n\n  OUTPUT_MENU PRELOAD\n  BEGIN\n    POPUP \"&Option\"\n      BEGIN\n        MENUITEM \"Output\\t&1\", IDM_OUTPUT1\n        MENUITEM \"Output\\t&2\", IDM_OUTPUT2\n        MENUITEM \"Output\\t&3\", IDM_OUTPUT3\n      END\n    END",
+            "reason": "The three definitions and the three MENUITEM rows are separate. Nested BEGIN and END rows delimit the popup."
+          }
+        ]
       },
       "a-register-code": {
         "blocks": [
