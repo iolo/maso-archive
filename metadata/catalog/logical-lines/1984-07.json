@@ -3010,7 +3010,7 @@
       "monitor-program": {
         "boundaries": {},
         "format": "txt",
-        "boundary_review": "Keep the 286 numbered rows. The printed numbers run from 1 through 286 in increments of 1."
+        "boundary_review": "Keep all 285 internal breaks. Keep the 286 numbered rows. The printed numbers run from 1 through 286 in increments of 1."
       }
     },
     "0030": {

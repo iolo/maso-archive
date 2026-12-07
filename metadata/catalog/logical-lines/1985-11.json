@@ -119,7 +119,7 @@
             "replacement": "1820 '                    ; Print of the lower 4bits of the lower 4bytes"
           }
         ],
-        "boundary_review": "Keep the 238 separately numbered rows from 1000 through 3380. The introductory comment spans several rows, including a word split between rows 1030 and 1040. Each has its own printed source number; the remarks and addressed assembly rows retain that numbering."
+        "boundary_review": "Keep all 237 internal breaks. Keep the 238 separately numbered rows from 1000 through 3380. The introductory comment spans several rows, including a word split between rows 1030 and 1040. Each has its own printed source number; the remarks and addressed assembly rows retain that numbering."
       }
     },
     "0006": {

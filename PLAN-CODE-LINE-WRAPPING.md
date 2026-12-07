@@ -409,3 +409,10 @@ subset of boundaries. It now matches 1,875 counted Keep reviews.
 Together with the other evidence this covers every retained break in
 862 article witnesses, leaving 162 to reconcile. All 7,756 reader
 comparisons passed.
+
+March, June and July 1984 and October–November 1985 numbered printouts.
+Verified the numbered row counts in 14 exports and recorded all 2,157
+retained breaks as Keep. The checks include the six blank rows in
+TUNNEL and the four separately printed opening comments labeled 0 in
+October 1985 article 0020. Rebuilt the five volume projections and
+passed all 7,756 reader comparisons.
