@@ -9768,3 +9768,9 @@ January 1985 articles 0015, 0016 and 0027. Address progression verified
 runs from row 6000 to 8338 and Star Trek from DB00 to FEF8. The Apple
 demo ends with four fields at 1008. The January export matched the
 preceding reader byte for byte.
+
+January 1985 articles 0001 and 0024. The sound routine and the up and
+down routines have 441, 125 and 111 numbered report rows respectively.
+Each corresponds to one restored source row after spacing normalization.
+Recorded Keep in all three reports and source exports, including comment
+rows at repeated addresses. The January reader matched the preceding build.
