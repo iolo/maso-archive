@@ -215,7 +215,8 @@
           "rows": 345,
           "printed_ordinals": {
             "68": 67
-          }
+          },
+          "boundary_review": "Keep all 344 boundaries between numbered rows after the 11 recorded joins. The printer repeats 67 on the destructor declaration. The preceding row is its // comment, so the declaration needs a separate line."
         },
         "boundaries": [
           {
@@ -304,7 +305,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+)(?: |$)",
           "first": 1,
-          "rows": 431
+          "rows": 431,
+          "boundary_review": "Keep all 430 boundaries between numbered rows after the 16 recorded joins. The numbered blank after the submenu initializer separates it from the following maximum-value declarations. The recorded split restores the start of TMenuCheckHotkey within one numbered row."
         },
         "split_before": [
           "int TMenuCheckHotkey( int *mh, int *mv, MENUTYP *m[], int key )"
@@ -370,7 +372,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+)(?: |$)",
           "first": 1,
-          "rows": 198
+          "rows": 198,
+          "boundary_review": "Keep all 197 boundaries between numbered rows after the 10 recorded joins. Each menu-handler prototype has a separate numbered row, with blank rows separating the handler groups."
         },
         "boundaries": [
           {

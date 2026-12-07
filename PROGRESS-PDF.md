@@ -8817,3 +8817,11 @@ The popup and pulldown signatures continue on indented parameter rows.
 The menu text and numeric tables repeat the same two-row grouping for
 each menu. All four replays matched their downloads and all 185 March
 reader entries matched after regeneration.
+
+March 1993 article 0014, text-window Listings 1–3 on pages 214–220.
+Replayed the 15 panels in catalog order. The 37 recorded joins leave
+974 numbered rows with 971 Keep boundaries. Listing 1 prints 67 twice,
+first for a comment and then for the destructor declaration. Listing 2
+has one further logical break before TMenuCheckHotkey. All three
+downloads matched the replay and all 185 March reader entries matched
+after regeneration.
