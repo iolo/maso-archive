@@ -10191,3 +10191,8 @@ space after ADDRESS. Verified that this join is the only change in the
 October reader export. Reviewed the indexed assembly and FORTRAN records
 in articles 0001 and 0003, the D20D correction in article 0016, and
 118 numbered assembly remarks in article 0018.
+
+October 1985 article 0014, file-open error transcript. Checked the
+error-session-end region of archived page 142. Its three-row explanation
+forms one sentence between blank separators. Joined its two internal
+breaks with spaces. Verified that these were the only reader changes.

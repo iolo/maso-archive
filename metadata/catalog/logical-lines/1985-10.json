@@ -2746,7 +2746,17 @@
           "error-session"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [
+          {
+            "match": "You may have referred (in a 'see', 'consult' etc) to a file that does not\nexist or you may have specified an invalid filename or tried to create a file",
+            "replacement": "You may have referred (in a 'see', 'consult' etc) to a file that does not exist or you may have specified an invalid filename or tried to create a file"
+          },
+          {
+            "match": "exist or you may have specified an invalid filename or tried to create a file\n(in a 'tell') on a device with a full directory.",
+            "replacement": "exist or you may have specified an invalid filename or tried to create a file (in a 'tell') on a device with a full directory."
+          }
+        ],
+        "boundary_review": "Join the two internal breaks in the file-open explanation. Page 142, region error-session-end, shows one sentence across three aligned rows, separated by blank space from the prompt above and Entering Break below. Keep the diagnostic fields and interactive prompts on separate rows."
       },
       "editor-session": {
         "blocks": [
