@@ -8848,3 +8848,11 @@ replays and all 185 March reader entries matched after regeneration.
 A comparison of the remaining catalog matches with the exports found
 eight entries requiring further boundary reconciliation in articles
 0016, 0021, 0023 and 0024.
+
+March 1993 articles 0016 and 0024. Recorded the 23 remaining Keep
+boundaries in two DEBUG sessions and the page 348 help-output panel.
+The second memory range starts partway through the addressed row at
+0110. Its preceding dump command establishes a new output row despite
+the repeated address. In the help panel a blank row separates the
+sample command from the paragraph with existing Uncertain decisions.
+All 185 March reader entries matched after regeneration.

@@ -844,6 +844,16 @@
             "decision": "Keep",
             "match": "0ED0:0000 BA580F    MOV    DX,0F58\n0ED0:0003 2E        CS:\n0ED0:0004 8916BA01  MOV    [01BA],DX\n0ED0:0008 B430      MOV    AH,30\n0ED0:000A CD21      INT    21\n0ED0:000C 8B2E0200  MOV    BP,[0002]\n0ED0:0010 8B1E2C00  MOV    BX,[002C]\n0ED0:0014 8EDA      MOV    DS,DX\n0ED0:0016 A37D00    MOV    [007D],AX",
             "reason": "Each debugger display row has its own offset. Each following offset advances by the preceding object-byte count, including the separately displayed CS prefix."
+          },
+          {
+            "decision": "Keep",
+            "match": "-debug null.exe\n-u 0,16\n0ED0:0000 BA580F    MOV    DX,0F58",
+            "reason": "The launch and disassembly commands are separate inputs. The register command follows the final addressed instruction and produces two register rows."
+          },
+          {
+            "decision": "Keep",
+            "match": "0ED0:0016 A37D00    MOV    [007D],AX\n-r\nAX=0000 BX=0000 CX=098E DX=0000 SP=00E6 BP=0000 SI=0000 DI=0000\nDS=0EC0 ES=0EC0 SS=0F6D CS=0ED0 IP=0000 NV UP EI PL NZ NA PO NC",
+            "reason": "The launch and disassembly commands are separate inputs. The register command follows the final addressed instruction and produces two register rows."
           }
         ]
       },
@@ -858,6 +868,11 @@
             "decision": "Keep",
             "match": "0E9D:0300 BA8800    MOV    DX,0088\n0ED0:0303 2E        CS:\n0E9D:0304 8916BA01  MOV    [01BA],DX\n0E9D:0308 B430      MOV    AH,30\n0E9D:030A CD21      INT    21\n0E9D:030C 8B2E0200  MOV    BP,[0002]\n0E9D:0310 8B1E2C00  MOV    BX,[002C]\n0E9D:0314 8EDA      MOV    DS,DX\n0E9D:0316 A37D00    MOV    [007D],AX",
             "reason": "Each debugger display row has its own offset. Each following offset advances by the preceding object-byte count, including the separately displayed CS prefix."
+          },
+          {
+            "decision": "Keep",
+            "match": "copy null.exe null\ndebug null\n-d 100,11b\n0E9D:0100 4D 5A 8E 01 06 00 0D 00-20 00 14 00 FF FF 9D 00\n0E9D:0110 E6 00 00 00 00 00 00 00-22 00 00 00\n-d 11c,200\n0E9D:0110                                      01 00 FB 20\n0E9D:0120 72 6A 01 00 00 00 79 06-00 00 E8 05 00 00 C2 05\n0E9D:0130 00 00 8E 04 00 00 6E 04-00 00 2F 04 00 00 BF 03\n0E9D:0140 00 00 AA 07 00 00 95 07-00 00 7C 07 00 00 48 07\n0E9D:0150 00 00 33 07 00 00 00 00-00 00 00 00 00 00 00 00\n0E9D:0160 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00\n0E9D:0170 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00\n.....    .....\n\n-u 300\n0E9D:0300 BA8800    MOV    DX,0088",
+            "reason": "Separate prompts introduce the two memory ranges. Each dump row has its own address, including the partial row at the start of the second range. The omission and blank separator precede the disassembly command."
           }
         ]
       },
@@ -2759,6 +2774,11 @@
             "decision": "Uncertain",
             "match": "the 'options' string is 'C:af:z', which means that this particular invocation of\nthe demo will recognize 'C', 'a', 'f' and 'z' as switch options. 'C' and 'f' take\narguments, which is indicated by the colon after each in the 'options' string. Switch\noptions are introduced by '/' or '-' in DOS. The 'options' string is then used to parse\nthe rest of the command line. In this case it recognizes 'a', 'f' with argument 'new',\n'z', and 'C' with argument 'cmdfile.'\n    Run this demo with command lines similar to this example to see how it works.\nThen besure to read the notes in cmdln.cpp for complete instructions on how to use the\nCmdLn class. The source code of this demo is also found in cmdln.cpp. Be sure to study\nhow I coded the demo. You will then be ready to start coding with the CmdLn class.",
             "reason": "The transcribed help display wraps the paragraphs at different words than the explicit newline escapes in CMDLN.CPP. The example command also differs between witnesses. Preserve the display rows pending stronger evidence about the version shown."
+          },
+          {
+            "decision": "Keep",
+            "match": "    cmdln /oC:af:z /afnew /zC cmdfile outfile\n\nthe 'options' string is 'C:af:z', which means that this particular invocation of",
+            "reason": "A blank row separates the example command from the following explanatory paragraph."
           }
         ]
       },
