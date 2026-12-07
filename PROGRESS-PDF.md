@@ -9615,3 +9615,10 @@ in order after normalizing column spacing. The timing reports add
 headings and loop annotations. The GOODMUSIC report adds an object-file
 announcement and blank separator. Recorded 2,224 Keep breaks across
 the ten exports. All 184 November entries matched the preceding build.
+
+November 1984 articles 0023 and 0024, spreadsheet figures and file
+commands. Recorded 178 Keep boundaries in 33 exports. Checked every
+numbered worksheet row under the A–E header, including rows with empty
+cells. The DIF examples distinguish filenames, ranges and final return
+keystrokes. Each disk command in the BASIC examples has its own PRINT
+statement. All 184 November exports matched the preceding build.

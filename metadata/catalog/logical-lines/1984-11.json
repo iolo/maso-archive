@@ -719,7 +719,8 @@
           "형식 : "
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. Each PRINT D$ row issues a separate disk command."
       },
       "a-p188-read-format": {
         "block": "a-p188-read-format",
@@ -731,7 +732,8 @@
           "형식 : "
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. Each PRINT D$ row issues a separate disk command."
       },
       "a-p188-append-format": {
         "block": "a-p188-append-format",
@@ -743,7 +745,8 @@
           "형식 : "
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. Each PRINT D$ row issues a separate disk command."
       },
       "a-p188-position-format-read": {
         "block": "a-p188-position-format",
@@ -760,7 +763,8 @@
             "match": "PRINT D$ ”POSITION FILENAME,\nR3”",
             "replacement": "PRINT D$ ”POSITION FILENAME,R3”"
           }
-        ]
+        ],
+        "boundary_review": "Keep 2 internal breaks. Each PRINT D$ row issues a separate disk command."
       },
       "a-p188-position-format-write": {
         "block": "a-p188-position-format",
@@ -777,7 +781,8 @@
             "match": "PRINT D$ ”POSITION FILENAME,\nR3”",
             "replacement": "PRINT D$ ”POSITION FILENAME,R3”"
           }
-        ]
+        ],
+        "boundary_review": "Keep 2 internal breaks. Each PRINT D$ row issues a separate disk command."
       },
       "a-p189-b-format-read": {
         "block": "a-p189-b-format",
@@ -789,7 +794,8 @@
           "형식 : "
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. Each PRINT D$ row issues a separate disk command."
       },
       "a-p189-b-format-write": {
         "block": "a-p189-b-format",
@@ -806,7 +812,8 @@
             "match": "PRINT D$ ”WRITE FILENAME,\nB13”",
             "replacement": "PRINT D$ ”WRITE FILENAME,B13”"
           }
-        ]
+        ],
+        "boundary_review": "Keep 1 internal break. Each PRINT D$ row issues a separate disk command."
       },
       "a-p189-exec-format": {
         "block": "a-p189-exec-format",
@@ -854,7 +861,8 @@
           "형식 : "
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. Each PRINT D$ row issues a separate disk command."
       },
       "b-p191-write-format": {
         "block": "b-p191-write-format",
@@ -866,7 +874,8 @@
           "형식 : "
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. Each PRINT D$ row issues a separate disk command."
       },
       "b-p191-b-format-read": {
         "block": "b-p191-b-format",
@@ -883,7 +892,8 @@
             "match": "PRINT D$ ”READ FILENAME,R3,\nB0”",
             "replacement": "PRINT D$ ”READ FILENAME,R3,B0”"
           }
-        ]
+        ],
+        "boundary_review": "Keep 1 internal break. Each PRINT D$ row issues a separate disk command."
       },
       "b-p191-b-format-write": {
         "block": "b-p191-b-format",
@@ -900,7 +910,8 @@
             "match": "PRINT D$ ”WRITE FILENAME, R3,\nB0”",
             "replacement": "PRINT D$ ”WRITE FILENAME, R3,B0”"
           }
-        ]
+        ],
+        "boundary_review": "Keep 1 internal break. Each PRINT D$ row issues a separate disk command."
       },
       "b-p192-figure5-text": {
         "block": "b-p192-figure5-text",
@@ -909,7 +920,8 @@
           2
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. The field names form the header. The second row supplies the three corresponding field values."
       },
       "b-p192-figure6-text": {
         "block": "b-p192-figure6-text",
@@ -918,7 +930,8 @@
           2
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. The field names form the header. The second row supplies the three corresponding field values."
       }
     },
     "0026": {
@@ -1978,7 +1991,8 @@
           6
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 3 internal breaks. Each row records a separate step of the DIF command sequence, including the final return keystrokes."
       },
       "formula-entry": {
         "block": "setup",
@@ -1993,7 +2007,8 @@
           "•",
           "•",
           "•"
-        ]
+        ],
+        "boundary_review": "Keep 3 internal breaks. The separator, formula and two replication commands each occupy a separate annotated row."
       },
       "dif-load": {
         "block": "load-procedure",
@@ -2002,7 +2017,8 @@
           7
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 2 internal breaks. Each row records a separate step of the DIF command sequence, including the final return keystrokes."
       },
       "save-block1": {
         "block": "transfer",
@@ -2018,7 +2034,8 @@
           "•",
           "•",
           "•"
-        ]
+        ],
+        "boundary_review": "Keep 4 internal breaks. Each row records a separate step of the DIF command sequence, including the final return keystrokes."
       },
       "save-block2": {
         "block": "transfer",
@@ -2034,7 +2051,8 @@
           "•",
           "•",
           "•"
-        ]
+        ],
+        "boundary_review": "Keep 4 internal breaks. Each row records a separate step of the DIF command sequence, including the final return keystrokes."
       },
       "load-block1": {
         "block": "transfer",
@@ -2048,7 +2066,8 @@
           "•",
           "•",
           "•"
-        ]
+        ],
+        "boundary_review": "Keep 2 internal breaks. Each row records a separate step of the DIF command sequence, including the final return keystrokes."
       },
       "load-block2": {
         "block": "transfer",
@@ -2063,7 +2082,8 @@
           "•",
           "•",
           "•"
-        ]
+        ],
+        "boundary_review": "Keep 3 internal breaks. Each row records a separate step of the DIF command sequence, including the final return keystrokes."
       },
       "p181-figure1-text": {
         "block": "p181-figure1-text",
@@ -2072,7 +2092,8 @@
           30
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 29 internal breaks. Table labels, five-cell data rows and separators mark the individual input tables."
       },
       "p182-figure2-text": {
         "block": "p182-figure2-text",
@@ -2081,7 +2102,8 @@
           4
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 3 internal breaks. The A–E column header precedes consecutively numbered worksheet rows. Empty cells retain their row positions."
       },
       "p182-figure3-text": {
         "block": "p182-figure3-text",
@@ -2090,7 +2112,8 @@
           8
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 7 internal breaks. The A–E column header precedes consecutively numbered worksheet rows. Empty cells retain their row positions."
       },
       "p182-figure4-text": {
         "block": "p182-figure4-text",
@@ -2099,7 +2122,8 @@
           8
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 7 internal breaks. The A–E column header precedes consecutively numbered worksheet rows. Empty cells retain their row positions."
       },
       "p182-figure5-text": {
         "block": "p182-figure5-text",
@@ -2108,7 +2132,8 @@
           8
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 7 internal breaks. The A–E column header precedes consecutively numbered worksheet rows. Empty cells retain their row positions."
       },
       "p183-figure6-text": {
         "block": "p183-figure6-text",
@@ -2117,7 +2142,8 @@
           8
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 7 internal breaks. The A–E column header precedes consecutively numbered worksheet rows. Empty cells retain their row positions."
       },
       "p183-figure7-text": {
         "block": "p183-figure7-text",
@@ -2126,7 +2152,8 @@
           8
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 7 internal breaks. The A–E column header precedes consecutively numbered worksheet rows. Empty cells retain their row positions."
       },
       "p183-figure8-1-text": {
         "block": "p183-figure8-1-text",
@@ -2135,7 +2162,8 @@
           8
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 7 internal breaks. The A–E column header precedes consecutively numbered worksheet rows. Empty cells retain their row positions."
       },
       "p183-figure8-2-text": {
         "block": "p183-figure8-2-text",
@@ -2144,7 +2172,8 @@
           8
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 7 internal breaks. The A–E column header precedes consecutively numbered worksheet rows. Empty cells retain their row positions."
       },
       "p183-figure8-3-text": {
         "block": "p183-figure8-3-text",
@@ -2153,7 +2182,8 @@
           8
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 7 internal breaks. The A–E column header precedes consecutively numbered worksheet rows. Empty cells retain their row positions."
       },
       "p183-figure9-text": {
         "block": "p183-figure9-text",
@@ -2162,7 +2192,8 @@
           19
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 18 internal breaks. The A–E column header precedes consecutively numbered worksheet rows. Empty cells retain their row positions."
       },
       "p184-figure10-text": {
         "block": "p184-figure10-text",
@@ -2171,7 +2202,8 @@
           19
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 18 internal breaks. The A–E column header precedes consecutively numbered worksheet rows. Empty cells retain their row positions."
       },
       "p184-figure11-text": {
         "block": "p184-figure11-text",
@@ -2180,7 +2212,8 @@
           19
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 18 internal breaks. The A–E column header precedes consecutively numbered worksheet rows. Empty cells retain their row positions."
       }
     }
   }
