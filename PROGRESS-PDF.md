@@ -7226,3 +7226,9 @@ in TEST.PRG. Each keyboard macro ends with ENDDEF, and the schema
 numbers its five field rows. The separate FoxBASE note describes the
 file extension on the compile command. All 22 September reader outputs
 matched after regeneration.
+
+September 1987 articles 0008, 0013, 0026 and 0027, six numbered
+listings. Keep the boundaries of 1,629 numbered source rows.
+Article 0026 listings 3 and 8 have fourteen and three additional
+object-byte rows respectively. The source numbering continues across
+them. All 22 September reader outputs matched after regeneration.
