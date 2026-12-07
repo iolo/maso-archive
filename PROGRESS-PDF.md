@@ -10702,3 +10702,19 @@ fourth CHR$ term to the KEY 1 command. The text explicitly assigns all
 four characters to the same key. The excerpt ends before the printed
 key-entry arrow. Compared this single-line export and both page 129
 tables with their October reader entries.
+
+October 1984 figure-boundary review, final six regions. In article
+0018, page 111, each function-key diagram contains one command pattern.
+The braces mark the fifteen-character limit. The caption and legend
+are separate, including the second pattern's legend on page 112.
+Verified both single-row template exports against the October reader.
+Article 0019, page 115, is the ASCII reference table identified by
+opening-ascii-table-caption. Preserve its four 32-entry series and
+the archived decimal 129 anomaly beside 77/w.
+
+Article 0027, Listing 1, pages 200–202. The archived assembler listing
+index numbers all 116 output rows consecutively from 4 through 119.
+Keep all 115 breaks, including 9 to 10 and 64 to 65 between pages.
+Row 85 continues a comment but has its own printed record number.
+The [boundary record](metadata/catalog/logical-lines/evidence/1984-10-memory-test-boundaries.json)
+identifies the three panels and their verified crop digests.

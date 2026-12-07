@@ -21130,6 +21130,32 @@
           }
         ],
         "boundary_review": "Join the fourth CHR$ term to the KEY 1 command. Step 6 assigns all four characters to one key. The trailing down arrow marks key entry."
+      },
+      "function-key-pattern-1": {
+        "format": "txt",
+        "figure_panels": [
+          {
+            "region": "sp111-method1",
+            "sha256": "71278ca68329adcf34fca255c6fc971045ad2d695179db5f00c57477e9fafd72",
+            "transcript": [
+              "KEY a, \"□□□……□□□\""
+            ]
+          }
+        ],
+        "boundary_review": "One command-pattern row. Keep the caption, fifteen-character brace and legend separate. Boxes and ellipses represent printed placeholders. The down arrow denotes Return."
+      },
+      "function-key-pattern-2": {
+        "format": "txt",
+        "figure_panels": [
+          {
+            "region": "sp111-method2",
+            "sha256": "71c29a10f3e5f416a04120c5242cf081c54b9a4a926429a1de4199b79cb37e06",
+            "transcript": [
+              "KEY a, CHR$(K)+CHR$(K)+……+CHR$(K)"
+            ]
+          }
+        ],
+        "boundary_review": "One command-pattern row. Keep the caption, fifteen-character brace and legend separate. Boxes and ellipses represent printed placeholders. The down arrow denotes Return."
       }
     }
   },

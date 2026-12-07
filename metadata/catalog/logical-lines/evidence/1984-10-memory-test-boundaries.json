@@ -1,0 +1,39 @@
+{
+  "volume": "1984-10",
+  "article": "0027",
+  "listing": "memory-test-1",
+  "source": "archive/pdf/1984-10/restoration/whole-issue/articles/0027/corrections.json",
+  "decision": "Keep",
+  "basis": "The assembler output numbers each printed record. Row 85 continues the comment on row 84 and carries its own printed number. Object-byte continuation records also retain their own rows.",
+  "panels": [
+    {
+      "region": "ending-mc200-test-code",
+      "sha256": "aac37425af8960f01b404509d3d5fe43b48f22fa146a623e4b73af22ebbcc4f2",
+      "first_label": 4,
+      "last_label": 9
+    },
+    {
+      "region": "ending-mc201-test-code",
+      "sha256": "cc8a07ea3f486f25be573282740f64aaa0ce169ed3a11874de0908637e1d656a",
+      "first_label": 10,
+      "last_label": 64
+    },
+    {
+      "region": "ending-mc202-test-code",
+      "sha256": "898fa0ed1ac19cb892cf139d58701f379c7a1139f54ce41c456e28919009b227",
+      "first_label": 65,
+      "last_label": 119
+    }
+  ],
+  "panel_transitions": [
+    [
+      9,
+      10
+    ],
+    [
+      64,
+      65
+    ]
+  ],
+  "keep_boundaries": 115
+}
