@@ -29,6 +29,148 @@
         ],
         "format": "bas",
         "joins": []
+      },
+      "basic-speed-list2": {
+        "format": "bas",
+        "boundaries": {
+          "basic-speed-list2:100:1": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        }
+      },
+      "basic-speed-list6": {
+        "format": "bas",
+        "boundaries": {
+          "basic-speed-list6:2020:1": [
+            " "
+          ],
+          "basic-speed-list6:3020:1": [
+            " "
+          ],
+          "basic-speed-list6:5010:1": [
+            " "
+          ],
+          "basic-speed-list6:5140:1": [
+            ""
+          ],
+          "basic-speed-list6:7280:1": [
+            " "
+          ],
+          "basic-speed-list6:7300:1": [
+            " "
+          ],
+          "basic-speed-list6:9030:1": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "basic-speed-list6:9040:1": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "basic-speed-list6:9050:1": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "basic-speed-list6:9060:1": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "basic-speed-list6:9070:1": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "basic-speed-list6:9080:1": [
+            "",
+            " "
+          ],
+          "basic-speed-list6:9090:1": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "basic-speed-list6:9100:1": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "basic-speed-list6:9110:1": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "basic-speed-list6:9120:1": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "basic-speed-list6:9130:1": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "basic-speed-list6:9140:1": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "basic-speed-list6:9150:1": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "basic-speed-list6:9160:1": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "basic-speed-list6:9170:1": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "basic-speed-list6:9180:1": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "basic-speed-list6:9190:1": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "basic-speed-list6:9200:1": [
+            "",
+            "",
+            "",
+            " "
+          ]
+        }
       }
     },
     "0017": {
