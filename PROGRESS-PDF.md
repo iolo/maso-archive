@@ -2,6 +2,8 @@
 
 ## October 1984 logical listings · 2026-12-07
 
+The SPC-1000 text editor (0028, printed p. 203) now exports its BASIC integration statement as line 0. The printed POKE address reads &HB13, and the CLEAR address &HFB00 agrees with the entry point in the article. Both commands occupy one printed row. All 44 October exports passed the browser clipboard and download checks. The five assembler-output panels on pp. 203–205 still require transcription.
+
 The text-animation examples in 기초 테크닉 코너 (0015, printed pp. 92–95) add ten programs and 107 numbered lines. Apple listing 2 wraps inside LEFT$ on line 60. The corresponding SPC listing prints the complete expression on line 70, confirming the join before the comma. The car drawings retain their printed spacing and the recipe flags the uncertain character identities in the DATA strings. All 43 October exports passed the browser clipboard and download checks. Execution remains unverified.
 
 The four Q&A programs (0040, printed pp. 239–240) contribute 59 numbered lines. Each fits its printed row. The SPC-1000 and FC-100 screen tests use different expressions on line 160. A faint mark following 65 on FC-100 line 140 is documented in the recipe. All 33 October exports passed clipboard and download-content checks at a 320-pixel viewport. Q&A program execution remains unverified.

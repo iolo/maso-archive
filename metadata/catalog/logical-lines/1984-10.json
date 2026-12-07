@@ -808,6 +808,21 @@
           }
         ]
       }
+    },
+    "0028": {
+      "basic-integration": {
+        "anchor": "prose-left",
+        "format": "bas",
+        "panels": [
+          {
+            "region": "ed203-basic-code",
+            "sha256": "1fed1de7f99a47849cfa1333f7bf918eb5c0fde7fb79e044aa9d33fb0fb99d42",
+            "lines": [
+              "0 POKE &HB13,&HCD,0,&HFB,0,0,0:CLEAR &HFB00"
+            ]
+          }
+        ]
+      }
     }
   },
   "volume": "1984-10"
