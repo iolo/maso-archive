@@ -4889,5 +4889,13 @@
         "joins": []
       }
     }
+  },
+  "reviewed_tables": {
+    "0003": {
+      "table1": {
+        "sha256": "67e1b6bf1a041b213b62d7d996aeecf6d216c07c99ad05a36004a7019fbb4662",
+        "reason": "Regression equations numbered by model."
+      }
+    }
   }
 }

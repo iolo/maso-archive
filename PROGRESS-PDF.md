@@ -5344,3 +5344,11 @@ successive states of compiler intermediate code. Their numbers are
 offsets. Each export keeps the offset rows, heading and stack state for
 that stage. In the last panel offset 6 stands alone as the destination
 of the jump at offset 4. See the [figure text](archive/pdf/1991-09/restoration/whole-issue/articles/0011/article.json).
+
+The collection-wide numbered BASIC check now also searches restored paragraph
+text for compact statements. The reader audit checked 7,664 paper-derived
+exports. Eight paragraph blocks matched and all eight have recorded evidence
+for their table or output layout. The five newly recorded blocks are the May
+1984 BDOS functions, March 1985 SCREEN table, October 1985 regression models,
+August 1991 output grid, and March 1995 typographic conversions. Their text
+hashes allow changed readings to return to the review queue.

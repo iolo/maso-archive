@@ -1833,5 +1833,13 @@
       "b-separator-code",
       "b-table-environment-code"
     ]
+  },
+  "reviewed_tables": {
+    "0053": {
+      "a-table1-col3": {
+        "sha256": "a2cdf3c3dafabf35eef747cac7f89c01c5dea4bdc92316378cd75086df6a2ef3",
+        "reason": "Unit conversions in the comparison column."
+      }
+    }
   }
 }

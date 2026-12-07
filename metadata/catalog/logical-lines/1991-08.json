@@ -1013,5 +1013,13 @@
       "a-p227-list1-code",
       "b-p232-list2-code"
     ]
+  },
+  "reviewed_tables": {
+    "0003": {
+      "a-p128-output-grid": {
+        "sha256": "98334ce0379e5e8da5c8e228e0236273c9e3b0b6d02f74b3d0c786b0a5c19de3",
+        "reason": "Three rows of displayed output numbered across the grid."
+      }
+    }
   }
 }

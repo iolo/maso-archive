@@ -249,7 +249,9 @@ def reader_inventory(data, projection):
                            keep_addressed_rows=spans, matching_export_spans=matches,
                            sha256=hashlib.sha256(text.encode()).hexdigest())
             rows = text.splitlines()
-            if any(statement.match(left) and statement.match(right) for left, right in zip(rows, rows[1:])):
+            if numbered_basic_boundaries(text) or any(
+                    statement.match(left) and statement.match(right) for left, right in zip(rows, rows[1:])
+            ):
                 review = tables.get(output, {}).get(key, {}).get(i)
                 if review and hashlib.sha256(text.encode()).hexdigest() == review['sha256']:
                     yield dict(**source, kind='reviewed-table', block=i, **review)

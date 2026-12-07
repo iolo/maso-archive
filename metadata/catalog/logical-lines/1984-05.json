@@ -3899,5 +3899,13 @@
       "qa-list7": {}
     }
   },
-  "volume": "1984-05"
+  "volume": "1984-05",
+  "reviewed_tables": {
+    "0025": {
+      "opening-table-1-searchable-cells": {
+        "sha256": "f0a4f577b458d6ec7245baaf4b92009f8b4ffa258324128a9bd0dc8e7ab4f210",
+        "reason": "BDOS function numbers with input and output parameters."
+      }
+    }
+  }
 }

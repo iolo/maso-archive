@@ -6925,5 +6925,13 @@
         ]
       }
     }
+  },
+  "reviewed_tables": {
+    "0033": {
+      "base-table-rows": {
+        "sha256": "b026bc0bb50afc85bc2838acc8e1d7cea7b8fcb018cf8921010a4499e0b23b2e",
+        "reason": "Indices into the SCREEN base-address table."
+      }
+    }
   }
 }
