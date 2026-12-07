@@ -15,7 +15,8 @@
           "sample-dump"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the 24 addressed rows. Addresses advance by 16 bytes from 8FE0 through 9150."
       },
       "files-output": {
         "blocks": [
@@ -29,70 +30,80 @@
           "sector-output"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the 64 addressed rows. Addresses advance by 8 bytes from A000 through A1F8. The 4 introductory rows end with the sector heading."
       },
       "fat": {
         "blocks": [
           "fat"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the 64 addressed rows. Addresses advance by 8 bytes from A000 through A1F8. The 3 introductory rows end with the sector heading."
       },
       "directory": {
         "blocks": [
           "directory"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the 64 addressed rows. Addresses advance by 8 bytes from A000 through A1F8. The 4 introductory rows end with the sector heading."
       },
       "sector12": {
         "blocks": [
           "sector12"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the 65 addressed rows. Addresses advance by 8 bytes from A000 through A200. The 4 introductory rows end with the sector heading."
       },
       "sector13": {
         "blocks": [
           "sector13"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the 65 addressed rows. Addresses advance by 8 bytes from A000 through A200. The 4 introductory rows end with the sector heading."
       },
       "sector14": {
         "blocks": [
           "sector14"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the 65 addressed rows. Addresses advance by 8 bytes from A000 through A200. The 4 introductory rows end with the sector heading."
       },
       "sector32": {
         "blocks": [
           "sector32"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the 64 addressed rows. Addresses advance by 8 bytes from A000 through A1F8. The 4 introductory rows end with the sector heading."
       },
       "directory2": {
         "blocks": [
           "directory2"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the 44 addressed rows. Addresses advance by 8 bytes from A000 through A158. The 4 introductory rows end with the sector heading."
       },
       "sector52": {
         "blocks": [
           "sector52"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the 65 addressed rows. Addresses advance by 8 bytes from A000 through A200. The 4 introductory rows end with the sector heading."
       },
       "bootdump": {
         "blocks": [
           "bootdump"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the 16 addressed rows. Addresses advance by 16 bytes from C000 through C0F0."
       },
       "boot-disasm": {
         "blocks": [
@@ -129,7 +140,8 @@
           "sector200"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the 20 addressed rows. Addresses advance by 8 bytes from A000 through A098. The 4 introductory rows end with the sector heading."
       },
       "boot2-asm": {
         "blocks": [

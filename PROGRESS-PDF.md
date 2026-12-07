@@ -10074,3 +10074,8 @@ has fifteen listings, sessions and input/output examples, including matrix
 data with one equation per row. September article 0026 has two examples:
 the addressed memory snapshots and the three-row damaged BASIC listing.
 All three reader exports matched the preceding builds byte for byte.
+
+October 1985 article 0001. Reviewed twelve dumps using their restored
+address columns. The sector displays advance by eight bytes, including
+four displays that extend through A200. The sample and boot dumps advance
+by sixteen bytes. The October reader export matched its pre-review build.
