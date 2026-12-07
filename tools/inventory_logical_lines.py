@@ -1045,7 +1045,14 @@ def indexed_block_joins(archive, corrections, spec, exported):
         for line in blocks[block].splitlines(keepends=True):
             end = start + len(line.encode())
             item = indexed.get(start)
-            if not item or item[0] != end or not line.endswith('\n') or item[1].get('block_id', block) != block:
+            if not item or item[0] != end or not line.endswith('\n'):
+                return []
+            row = item[1]
+            if row.get('block_id', block) != block and not any(
+                segment.get('block_id') == block and segment.get('download') == 'listing.txt'
+                and segment['utf8_byte_start'] <= start and end <= segment['utf8_byte_end_exclusive']
+                for segment in row.get('segments', [])
+            ):
                 return []
             parts.append(line)
             ids.append(item[1]['line_id'])

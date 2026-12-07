@@ -10896,3 +10896,11 @@ article 0037's program 3. The export recipes also remove empty layout
 rows between numbered statements. Replaying those removals preserves
 the statement boundaries and locates each join in the final export.
 All 478 indexed BASIC comparisons passed.
+
+November 1983 article 0035, mailing.bas. Traced all 74 recorded joins
+against the archived text and reproduced the export. Statement 4530
+crosses printed pages 165–166. Its index entry names the first block,
+and its second segment supplies the block and byte range for the
+continuation. The 24 breaks with ambiguous glyphs or display spacing
+retain their Uncertain decisions. All 478 indexed BASIC comparisons
+passed.
