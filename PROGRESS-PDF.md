@@ -9243,3 +9243,10 @@ cross-reference transcripts retain each command, response and variable
 row. The editor menu has one option per row. The disassembly addresses
 advance by each instruction's byte length from 0300 through the RTS at
 0312. All 126 rebuilt reader entries matched the collection projection.
+
+February 1984 BASIC and assembly listings. Verified 1,832 breaks before
+numbered statements in eleven BASIC exports and matched the 62 other
+internal breaks to their individual Keep or Uncertain records. Roulette
+retains line 1560 after 1570. Article 0030's 6502 and Z80 listings have
+28 and 18 consecutively numbered instructions, establishing 44 Keep
+boundaries. All 126 rebuilt entries reproduced the preceding reader.

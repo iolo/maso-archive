@@ -1409,7 +1409,8 @@
             "match": "1900 GOSUB 1920: HOME : PRINT \"YOU HAVE TO GIVE ME A CHANCE\n!\":P2 = 0:SY = 0: FOR X = 1 TO 600: NEXT X: GOTO 1690",
             "reason": "Spacing before the exclamation mark inside the message is unresolved."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 227 breaks before numbered BASIC statements. The other breaks retain their individually recorded decisions."
       }
     },
     "0005": {
@@ -1437,7 +1438,8 @@
             "match": "1870 CURSOR 7,17:PRINTCHR$(&HA5)+\" \"+CHR$(&HA6)+\" \"+CHR$(&HA7);\nH;\"⟦공백1870⟧\"",
             "replacement": "1870 CURSOR 7,17:PRINTCHR$(&HA5)+\" \"+CHR$(&HA6)+\" \"+CHR$(&HA7);H;\"⟦공백1870⟧\""
           }
-        ]
+        ],
+        "boundary_review": "Keep the 206 breaks before numbered BASIC statements. The statement labeled 1560 follows 1570 in the restored listing."
       }
     },
     "0006": {
@@ -2532,7 +2534,8 @@
             "match": "2220 IF MID$ (L$(LIN),C7,1)   \"\n\" THEN C7 = 1",
             "reason": "The quoted blank field or menu spacing at this break is unresolved."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 337 breaks before numbered BASIC statements. The other breaks retain their individually recorded decisions."
       }
     },
     "0007": {
@@ -3225,7 +3228,8 @@
             "match": "2300 PRINT \"   UP(TOP)\nBACK        LEFT\"",
             "reason": "The printed positions of UP(TOP) and BACK do not establish the intended string padding."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 461 breaks before numbered BASIC statements. The other breaks retain their individually recorded decisions."
       }
     },
     "0013": {
@@ -3677,7 +3681,8 @@
             "match": "7040 PRINT@128,\"AN ERROR HAS OCCURRED.\n\nTHE ERROR CODE IS \"ERR/2+1\",\n\nTHE ERROR LINE IS \"ERL\".\n\nREFER TO THE APPENDIX B OF THE\n\nLEVEL II REFERENCE MANUAL\n\nFOR MORE INFORMATION.\":RESUME7100",
             "reason": "The printed display rows inside this BASIC statement have unresolved string spacing."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 66 breaks before numbered BASIC statements. The other breaks retain their individually recorded decisions."
       }
     },
     "0022": {
@@ -3747,7 +3752,8 @@
           "basic-format-example"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the 16 breaks before numbered BASIC statements."
       }
     },
     "0028": {
@@ -3909,7 +3915,8 @@
             "match": "140 PRINT : PRINT : PRINT : PRINT \"PRESS Y KEY IF THERE ARE BOTH,\"; PRINT \"OTHERWISE N KEY\n     ! <Y/N>\";",
             "reason": "Indentation before the exclamation mark in the prompt has unresolved width."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 72 breaks before numbered BASIC statements. The other breaks retain their individually recorded decisions."
       },
       "optional-shape-commands": {
         "blocks": [
@@ -3937,7 +3944,8 @@
             "match": "700 LOCATE0,21:INPUT\"Input mode(d,) or Add.(S,E) or Cont. or Mon(m,) \";SA$,EA$:G\nOTO720",
             "replacement": "700 LOCATE0,21:INPUT\"Input mode(d,) or Add.(S,E) or Cont. or Mon(m,) \";SA$,EA$:GOTO720"
           }
-        ]
+        ],
+        "boundary_review": "Keep the 84 breaks before numbered BASIC statements."
       }
     },
     "0030": {
@@ -3946,7 +3954,8 @@
           "6502-listing"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 27 breaks. Printed ordinals 01 through 28 each introduce one addressed instruction."
       },
       "basic-listing": {
         "blocks": [
@@ -3961,7 +3970,8 @@
           "z80-listing"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 17 breaks. Printed ordinals 01 through 18 each introduce one addressed instruction."
       }
     },
     "0031": {
@@ -4535,7 +4545,8 @@
             "match": "10110 PRINT \"⟦공백6⟧\n⟦공백7⟧\";",
             "reason": "Display padding at the continuation has unresolved width."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 147 breaks before numbered BASIC statements. The other breaks retain their individually recorded decisions."
       }
     },
     "0035": {
@@ -4670,7 +4681,8 @@
             "match": "2140 G$=INKEY$:IF G$=\" \" OR G$=\"N\" OR G$=\"n\" THEN 2150 ELSE LOCATE1,14:PRINT\"⟦공백25⟧\n⟦공백26⟧\";BEEP:GOTO 2130",
             "reason": "The two spacing placeholders meet within the end screen message."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 215 breaks before numbered BASIC statements. The other breaks retain their individually recorded decisions."
       }
     },
     "0036": {
@@ -5211,7 +5223,8 @@
             "replacement": "270 D = D - 1: IF D =0 THEN D = 4\n1030 X5 = 41:Y5 = 15:X6 = 169:Y6 = 15",
             "reason": "Erratum 3 identifies these two replacement statements by number. Keep one newline between them and omit the extra printed space."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 1 break before numbered BASIC statements."
       },
       "patch-time": {
         "blocks": [
