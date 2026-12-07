@@ -8560,3 +8560,10 @@ verified exactly two populated fields in each of 904 directory rows.
 Keep all 903 boundaries, including the 23 column transitions. Recorded
 19 additional Keep decisions in two C examples, the download sites and
 two build sessions. All 322 regenerated July reader entries matched.
+
+July 1995 article 0032, four numbered Visual Basic forms. Replayed
+586 archived rows, checking each ordinal against its position. Listing
+4 rows 38–40 are one file-filter string with two recorded joins.
+The other 580 internal boundaries retain their newlines, including
+the calculator comment on row 298. All four replays matched their
+downloads and all 322 July reader entries matched the collection build.

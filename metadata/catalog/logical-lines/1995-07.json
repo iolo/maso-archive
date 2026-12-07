@@ -486,7 +486,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
-          "rows": 335
+          "rows": 335,
+          "boundary_review": "Keep the numbered form properties, procedure statements, blank separators and independently prefixed comment rows."
         },
         "boundaries": [
           {
@@ -573,7 +574,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
-          "rows": 47
+          "rows": 47,
+          "boundary_review": "Keep the numbered form properties, procedure statements, blank separators and independently prefixed comment rows."
         },
         "boundaries": [
           {
@@ -592,7 +594,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
-          "rows": 149
+          "rows": 149,
+          "boundary_review": "Keep the numbered form properties, procedure statements, blank separators and independently prefixed comment rows."
         },
         "boundaries": [
           {
@@ -611,7 +614,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
-          "rows": 55
+          "rows": 55,
+          "boundary_review": "Join rows 38–40 inside the file filter string using the two recorded replacements. Keep all other boundaries, including those before the error label and its handler statements."
         },
         "logical_joins": [
           {
