@@ -1,0 +1,97 @@
+{
+  "volume": "1987-06",
+  "source": "scans",
+  "layout": "reading-items",
+  "articles": {
+    "0006": {
+      "l1": {
+        "items": [
+          "l1"
+        ],
+        "format": "bas"
+      },
+      "l2": {
+        "items": [
+          "l2"
+        ],
+        "format": "bas"
+      },
+      "l3": {
+        "items": [
+          "l3"
+        ],
+        "format": "bas"
+      },
+      "l4": {
+        "items": [
+          "l4"
+        ],
+        "format": "bas"
+      },
+      "l5": {
+        "items": [
+          "l5"
+        ],
+        "format": "bas"
+      },
+      "l6": {
+        "items": [
+          "l6"
+        ],
+        "format": "bas"
+      },
+      "l7": {
+        "items": [
+          "l7"
+        ],
+        "format": "bas"
+      },
+      "l8": {
+        "items": [
+          "l8"
+        ],
+        "format": "bas"
+      },
+      "l9": {
+        "items": [
+          "l9"
+        ],
+        "format": "bas"
+      },
+      "l10": {
+        "items": [
+          "l10"
+        ],
+        "format": "bas"
+      }
+    },
+    "0019": {
+      "bad": {
+        "items": [
+          "bad"
+        ],
+        "format": "txt"
+      },
+      "before": {
+        "items": [
+          "before"
+        ],
+        "format": "bas"
+      },
+      "after": {
+        "items": [
+          "after"
+        ],
+        "format": "bas"
+      }
+    },
+    "0045": {
+      "list1": {
+        "items": [
+          "list1"
+        ],
+        "format": "pas"
+      }
+    }
+  }
+}

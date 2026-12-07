@@ -63,3 +63,13 @@ python3 -m tools.scan_cleanup --verify archive/scans/1987-06
 ```
 
 See [progress](../PROGRESS-SCANS.md) and the [plan](../PLAN-SCANS.md).
+
+## Paper listing logical-line pass
+
+Fourteen exports cover three of twenty mapped code-bearing articles.
+Article 0006 has ten distinct printer-control examples. The CR and LF
+codes inside the BASIC expressions control the printer. Article 0019
+shows an intentional edit from one BASIC line numbered 10 to two lines
+numbered 10 and 11. Each version has its own export. Article 0045 keeps
+the Key_Beep Pascal program together. All fourteen files matched their
+reader entries. Seventeen mapped articles and the volume checks remain.
