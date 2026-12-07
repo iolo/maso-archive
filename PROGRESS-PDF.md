@@ -10267,3 +10267,9 @@ the five-row June DATA example and the July monitor listing. The answer
 choices indent subsequent numbered statements. The speech and monitor
 rows carry consecutive printed ordinals. All three monthly exports
 matched the collection reader.
+
+March 1984 scan edition, articles 0001 and 0020. The scan export also
+places GRAPHICS BUFFER ADDRESS LOAD on its own row after 3250. Recorded
+that uncertain attachment in the scan catalog. Both Pascal exports match
+their PDF counterparts exactly and now cite the same boundary findings.
+Verified the separate March JPEG edition against the collection reader.

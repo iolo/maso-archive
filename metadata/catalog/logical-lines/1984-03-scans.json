@@ -121,6 +121,13 @@
             "match": "                  GRAPHICS BUFFER\n                  ADDRESS LOAD",
             "replacement": "                  GRAPHICS BUFFER ADDRESS LOAD"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "3250         LD    IY,GPADDR\n                  GRAPHICS BUFFER ADDRESS LOAD",
+            "reason": "The instruction at 3250 is complete. The unnumbered graphics buffer explanation has no explicit comment delimiter."
+          }
         ]
       },
       "d-initialization-listing": {
@@ -2289,7 +2296,8 @@
           "binary-a"
         ],
         "format": "pas",
-        "pdf_wraps": "binary-a"
+        "pdf_wraps": "binary-a",
+        "boundary_review": "Join the flowing introductory comment and the continuation of “Program may terminate here”. Keep the separate search-result annotation and the indented control-flow rows."
       },
       "factorial": {
         "blocks": [
@@ -2320,7 +2328,8 @@
           "polynomial-a"
         ],
         "format": "pli",
-        "pdf_wraps": "polynomial-a"
+        "pdf_wraps": "polynomial-a",
+        "boundary_review": "Join the split phrases describing exponent comparison, term advancement, copying, and the sum. Keep the individual declarations, assignments and branches, including the separate M and N definitions in the comment."
       }
     },
     "0021": {
