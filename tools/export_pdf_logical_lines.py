@@ -187,12 +187,12 @@ def assembly_from_indexed_rows(text, corrections, blocks):
         raise ValueError('Assembly row index differs from the printed panels')
     source_fields = {}
     for field in corrections['assembly_field_index']:
-        if field['field'] in ('directive', 'mnemonic', 'label', 'operand', 'comment'):
-            key = field['block_id'], field['transcription_row']
+        if not field.get('blank') and field['field'] in ('directive', 'instruction', 'mnemonic', 'label', 'operand', 'comment'):
+            key = field['block_id'], field.get('transcription_row', field.get('physical_row'))
             source_fields.setdefault(key, []).append(field)
     statements = []
     for row in rows:
-        key = row['block_id'], row['transcription_row']
+        key = row['block_id'], row.get('transcription_row', row.get('physical_row'))
         first = min(source_fields[key], key=lambda field: field['utf8_byte_start'])
         offset = first['utf8_byte_start'] - row['utf8_byte_start']
         statement = row['transcription_excerpt'].encode()[offset:].decode()

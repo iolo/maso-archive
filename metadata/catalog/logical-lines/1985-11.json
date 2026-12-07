@@ -1880,6 +1880,90 @@
         ]
       }
     },
+    "0017": {
+      "code1": {
+        "blocks": [
+          "code1"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "code2": {
+        "blocks": [
+          "code2"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "code3": {
+        "blocks": [
+          "code3"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "code4": {
+        "blocks": [
+          "code4"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "code5": {
+        "blocks": [
+          "code5"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "code6": {
+        "blocks": [
+          "code6"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "code7": {
+        "blocks": [
+          "code7"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "code8": {
+        "blocks": [
+          "code8"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "listing1a": {
+        "blocks": [
+          "listing1a"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "20 H$ = H$ + H$ + H$ + H$ + H$ +\nH$ + H$ + H$",
+            "replacement": "20 H$ = H$ + H$ + H$ + H$ + H$ + H$ + H$ + H$"
+          }
+        ]
+      },
+      "listing2": {
+        "blocks": [
+          "listing2"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "listing3": {
+        "blocks": [
+          "listing3"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
     "0018": {
       "delete-code": {
         "blocks": [
@@ -1942,6 +2026,88 @@
         ],
         "format": "bas",
         "joins": []
+      }
+    },
+    "0029": {
+      "dump-code": {
+        "blocks": [
+          "dump-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "6502-code": {
+        "blocks": [
+          "6502-code"
+        ],
+        "format": "asm",
+        "joins": [],
+        "indexed_assembly_rows": true
+      },
+      "z80-code": {
+        "blocks": [
+          "z80-code"
+        ],
+        "format": "asm",
+        "joins": [],
+        "indexed_assembly_rows": true
+      },
+      "checksum-code": {
+        "blocks": [
+          "checksum-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "apple-code": {
+        "blocks": [
+          "apple-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "spc-code": {
+        "blocks": [
+          "spc-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "msx-code": {
+        "blocks": [
+          "msx-code"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "5240 IF CL$ = \"D\" OR CL$ = \"D/P\" THEN S = RS :E =\nRE :GOTO 5320",
+            "replacement": "5240 IF CL$ = \"D\" OR CL$ = \"D/P\" THEN S = RS :E = RE :GOTO 5320"
+          },
+          {
+            "match": "5390 IF S > E OR INKEY$ = CHR$(27) THEN M = 1 :GOT\nO 5410",
+            "replacement": "5390 IF S > E OR INKEY$ = CHR$(27) THEN M = 1 :GOTO 5410"
+          },
+          {
+            "match": "5440 IF C(J) > 31 THEN D$ = CHR$(C(J)) ELSE D$ = \"\n.\"",
+            "replacement": "5440 IF C(J) > 31 THEN D$ = CHR$(C(J)) ELSE D$ = \".\""
+          },
+          {
+            "match": "5480 NEXT J :CK$ = \" \"+RIGHT$(HEX$(CK),2) :PRINT T\nAB(37);CK$ :IF LP THEN LPRINT TAB(37);CK$",
+            "replacement": "5480 NEXT J :CK$ = \" \"+RIGHT$(HEX$(CK),2) :PRINT TAB(37);CK$ :IF LP THEN LPRINT TAB(37);CK$"
+          },
+          {
+            "match": "5560 IF D1$ = CHR$(27) THEN PRINT CHR$(8);\" \" :RE\n= S-1 :GOTO 5120",
+            "replacement": "5560 IF D1$ = CHR$(27) THEN PRINT CHR$(8);\" \" :RE = S-1 :GOTO 5120"
+          },
+          {
+            "match": "5570 IF D1$ = CHR$(13) THEN PRINT CHR$(8);\" \" :GOT\nO 5600",
+            "replacement": "5570 IF D1$ = CHR$(13) THEN PRINT CHR$(8);\" \" :GOTO 5600"
+          },
+          {
+            "match": "5650 PRINT \"Start adds:\";FN A$(S);\"H Ok\"; :INPUT D\n$",
+            "replacement": "5650 PRINT \"Start adds:\";FN A$(S);\"H Ok\"; :INPUT D$"
+          }
+        ]
       }
     },
     "0030": {
