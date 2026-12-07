@@ -1159,7 +1159,14 @@
         "items": [
           "hex-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "4AD0- 20 0C FD A2 10 DD E2 4A\n4AD8- F0 05 30 3A A8 D0 F6 BD\n4AE0- F2 4A 60 C1 D3 C4 C6 CA\n4AE8- CB CC BB D1 D7 C5 D2 05\n4AF0- C9 CF D0 B0 B1 B2 B3 B4\n4AF8- B5 B6 B7 B8 B9 C1 C2 C3\n4B00- C4 C5 C6 4E C8 31 3A AB\n4B08- 35 30 30 30 3A AB",
+            "reason": "All 8 rows carry hexadecimal addresses. From 4AD0 through the final row at 4B08, every next address equals the preceding address plus the number of displayed bytes."
+          }
+        ]
       },
       "mle-iii-config": {
         "items": [

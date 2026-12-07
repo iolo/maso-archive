@@ -1039,7 +1039,14 @@
         "items": [
           "dump"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "C000 : DD 21 2C 01 3E 01 B7 C8\nC008 : DD 2B AF 01 01 00 FD 21\nC010 : 19 81 FD 6E 00 FD 66 01\nC018 : FD 5E 02 FD 56 03 E5 ED\nC020 : 52 E1 30 0E FD 75 02 FD\nC028 : 74 03 FD 73 00 FD 72 01\nC030 : 3E 01 DD E5 E1 ED 42 38\nC038 : CD 03 FD 23 FD 23 18 D2",
+            "reason": "All 8 rows carry hexadecimal addresses. From C000 through the final row at C038, every next address equals the preceding address plus the number of displayed bytes."
+          }
+        ]
       },
       "fixed": {
         "items": [

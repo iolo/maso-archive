@@ -438,7 +438,14 @@
         "items": [
           "msg"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "DCDF- 3F\nDCE0- 45 58 54 52 41 20 49 47\nDCE8- 4E 4F 52 45 44 0D 00",
+            "reason": "All 3 rows carry hexadecimal addresses. From DCDF through the final row at DCE8, every next address equals the preceding address plus the number of displayed bytes."
+          }
+        ]
       }
     },
     "0008": {

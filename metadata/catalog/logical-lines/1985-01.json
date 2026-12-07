@@ -357,7 +357,14 @@
         "items": [
           "apple-list-two-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1000:A2 05 20 DD FB CA F0 03\n1008:4C 02 03 60",
+            "reason": "All 2 rows carry hexadecimal addresses. From 1000 through the final row at 1008, every next address equals the preceding address plus the number of displayed bytes."
+          }
+        ]
       },
       "apple-entry": {
         "items": [

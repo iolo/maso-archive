@@ -1051,7 +1051,14 @@
         "items": [
           "dump-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0800:32 08 F1 C0 3A E9 F3 87\n0808:87 87 87 21 EA F3 B6 2A\n0810:BF F3 01 20 00 F5 CD DF\n0818:07 F1 D3 98 F5 0B 79 B0\n0820:20 F7 F1 C9 3A E9 F3 87\n0828:87 87 87 21 EA F3 B6 47\n0830:18 03 3A EB F3 47 0E 07\n0838:C3 7F 05 CD 9F 0B D8 3A\n0840:B0 FC CD BD FD C3 4F 08\n0848:C0 E5 CD 77 07 E1 C9 3D\n0850:FA 0E 05 CA 38 05 3D CA\n0858:D2 05 C3 1F 06 CD B6 FF",
+            "reason": "All 12 rows carry hexadecimal addresses. From 0800 through the final row at 0858, every next address equals the preceding address plus the number of displayed bytes."
+          }
+        ]
       },
       "monitor-memory-example": {
         "block": "memory-labels",

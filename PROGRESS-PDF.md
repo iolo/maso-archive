@@ -6660,3 +6660,9 @@ Keep the separate Pascal examples, graphics commands, 256 addressed
 dump rows and 763 numbered assembly rows. The assembly listing jumps
 from 3000 to 3020, with distinct instructions on both sides. All 33
 December reader article projections regenerated exactly.
+
+January, April, August and December 1985 and February and August 1987,
+six addressed hex listings. Keep 780 boundaries across 786 rows.
+Every next address equals the preceding row address plus its displayed
+byte count, including all 752 transitions in the April dump. All six
+volumes' reader article projections regenerated exactly.
