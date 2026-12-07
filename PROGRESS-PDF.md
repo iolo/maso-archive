@@ -9932,3 +9932,10 @@ examples. In W5 the response arrow appears alone beneath the definition.
 CHECK lines 1270 and 1280 print the definition and response prompt on
 successive rows, establishing Keep at that break. The March reader
 export matched the preceding build.
+
+March 1985 articles 0001 and 0026. Reviewed six numbered matrix
+examples, the application listing, the operator and function table,
+the matrix dump and the file control block examples. The unreadable
+checksum at 8F78 follows eight visible fields before the next row at
+8F80. All 222 dump boundaries are Keep. The March export matched the
+preceding reader build.
