@@ -1390,6 +1390,16 @@
             "decision": "Keep",
             "match": "  [ADD OBJECT [PROTECTED] <객체명> AS <클래스명> [NOINIT]\n    [WITH 속성 리스트]]...",
             "reason": "The optional WITH clause is indented under ADD OBJECT and closes the bracketed grammar group."
+          },
+          {
+            "decision": "Keep",
+            "match": "DEFINE CLASS <클래스명> AS <베이스 클래스명>\n  [[PROTECTED <속성1>, <속성2> ...]\n    <속성> = <표현식 ...]\n  [ADD OBJECT [PROTECTED] <객체명> AS <클래스명> [NOINIT]",
+            "reason": "The grammar separates property, object and method clauses. The method body and terminator occupy distinct nested rows before ENDDEFINE."
+          },
+          {
+            "decision": "Keep",
+            "match": "    [WITH 속성 리스트]]...\n  [[PROTECTED] FUNCTION : PROCEDURE <이름>\n    명령문\n  [ENDFUNC : ENDPROC]]...\nENDDEFINE",
+            "reason": "The grammar separates property, object and method clauses. The method body and terminator occupy distinct nested rows before ENDDEFINE."
           }
         ]
       },
@@ -1490,6 +1500,11 @@
             "decision": "Keep",
             "match": "CEX2Dlg::CMyDlg(CWnd* pParent /*=NULL*/)\n  : CDialog(CMyDlg::IDD, pParent)",
             "reason": "The indented colon introduces the base-class initializer on its own row."
+          },
+          {
+            "decision": "Keep",
+            "match": "  : CDialog(CMyDlg::IDD, pParent)\n{\n//{{AFX_DATA_INIT(CMyDlg)\n// NOTE: the ClassWizard will add member initialization here\n//}}AFX_DATA_INIT\n\n  ⟦printed slash rule; count unverified⟧\n  // 사용자의 코드 시작\n  ⟦printed slash rule; count unverified⟧\n\n  m_ScrollPosition = 50;\n  m_ScrollMin = 0;\n  m_ScrollMax = 100;\n\n  ⟦printed slash rule; count unverified⟧\n  // 사용자의 코드 끝\n  ⟦printed slash rule; count unverified⟧\n}",
+            "reason": "The constructor body separates ClassWizard comments, printed section rules and the three assignments for position, minimum and maximum."
           }
         ]
       },
@@ -1523,6 +1538,11 @@
             "decision": "Keep",
             "match": "void CEX2Dlg::OnVScroll(UINT nSBCode,\n        UINT mPos,\n        CScrollBar* pScrollBar)",
             "reason": "The second and third parameter declarations align on their own rows in the handler signature."
+          },
+          {
+            "decision": "Keep",
+            "match": "        CScrollBar* pScrollBar)\n{\n  // TODO: Add your message handler\n  // code here and/or call default\n\n  ⟦printed slash rule; count unverified⟧\n  // 사용자의 코드 시작\n  ⟦printed slash rule; count unverified⟧\n\n  // 로컬 변수 선언\n  CString LabelContents;\n  char sPos[25];\n\n  switch(nSBCode)\n    {\n    // SB_THUMBPOSITION은 스크롤바를 놓는 순간 발생된다.\n    case SB_THUMBPOSITION:\n\n      // 스크롤바의 새로운 위치 설정\n      pScrollBar->SetScrollPos(nPos);\n\n      // 레이블의 문자열을 갱신\n      itoa(nPos, sPos, 10);\n      LebelContents = (CString) \"VALUE: \" + sPos;\n\n      SetDlgItemText(IDC_VALUE, LebelContents);\n\n      break;\n\n      } // 스위치문 끝\n\n      ⟦printed slash rule; count unverified⟧\n      // 사용자의 코드 끝\n      ⟦printed slash rule; count unverified⟧\n\nCDialog::OnVScroll(nSBCode, nPos, pScrollBar);\n}",
+            "reason": "The handler separates its declarations, switch and case, position update, label update and base-class call. Each explanatory line comment has its own row."
           }
         ]
       },
@@ -2381,6 +2401,11 @@
             "decision": "Keep",
             "match": "Addresses of nameservers:\n  1.1.1.3 xxx.xxx.xx.xx\n  1.1.1.4 xxx.xxx.xx.xx",
             "reason": "The heading introduces two indented nameserver entries, each on a separate output row."
+          },
+          {
+            "decision": "Keep",
+            "match": "The Internet Adapter (tm) 1.03 for SunOS\nCopyright (c) 1994 Cyberspace Development, Inc.\nIP address of xxx.xxx.xx.xx (used as Gateway address):1.1.1.2\nAddresses of nameservers:",
+            "reason": "The TIA banner and copyright match the startup transcripts. The gateway has its own labeled row before the nameserver heading."
           }
         ]
       },
