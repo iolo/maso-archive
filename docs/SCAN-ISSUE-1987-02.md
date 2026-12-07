@@ -100,3 +100,16 @@ references have separate downloads. In SMALL KEY 2, the words “the
 IOCB” on page 89 complete the preceding comment about installing a
 patch. The source export joins them with one space. All 166 files
 matched the generated reader text. NEWCLOCK and the browser check remain.
+
+The February 1987 logical-line pass covers 169 downloads across 21 articles.
+Article 0001, pages 72–76, supplies NEWCLOCK assembly source, the assembler
+report beginning at “Macros:”, and MAKEASM.BAT. The assembly export keeps
+the MESGOUT definition and its five calls. The archived print transcription
+preserves the assembler expansions and object columns. On printed row 58,
+the jump instruction is clear. Its following comment fragment begins
+“OTO SET INTERRUPT PROGRAM”. The export supplies a semicolon and retains
+the visible wording. The beginning of the comment is uncertain.
+
+All 169 generated files matched their reader entries byte for byte.
+In the built reading room, all 169 downloads matched the displayed text
+and selecting and copying each listing reproduced that text.

@@ -455,12 +455,20 @@ def export_reading_items(plan, output, reader):
                             for k in ('map', 'reading')]
         code = {i['id']: i for i in reading['items'] if i['kind'] == 'code'}
         prose = {i['id']: i['text'] for i in reading['items'] if i['kind'] == 'prose'}
-        used = [item for spec in groups.values() if 'item_rows' not in spec for item in spec.get('items', [])]
+        used = []
         sliced = {}
-        for spec in groups.values():
+        slices_by_group = {}
+        for group, spec in groups.items():
+            slices = spec.get('item_slices', {})
             if 'item_rows' in spec:
                 item, = spec['items']
-                first, last = spec['item_rows']
+                slices = {item: spec['item_rows']}
+            ids = spec.get('items', [])
+            if not slices.keys() <= set(ids):
+                raise ValueError(f'{key}/{group}: unknown sliced item')
+            slices_by_group[group] = slices
+            used.extend(item for item in ids if item not in slices)
+            for item, (first, last) in slices.items():
                 if first != sliced.get(item, 0) + 1 or last < first:
                     raise ValueError(f'{key}/{item}: overlapping or missing reader rows')
                 sliced[item] = last
@@ -531,12 +539,15 @@ def export_reading_items(plan, output, reader):
                 ids = spec['items']
                 if not ids or ids != [i for i in code if i in ids]:
                     raise ValueError(f'{key}/{group}: missing or reordered reader items')
-                if 'item_rows' in spec:
-                    first, last = spec['item_rows']
-                    rows = code[ids[0]]['text'].splitlines()[first - 1:last]
-                    text = logical_text([{'text': '\n'.join(rows)}], spec)
-                else:
-                    text = logical_text([code[i] for i in ids], spec)
+                items = []
+                for item in ids:
+                    if item in slices_by_group[group]:
+                        first, last = slices_by_group[group][item]
+                        rows = code[item]['text'].splitlines()[first - 1:last]
+                        items.append({'text': '\n'.join(rows)})
+                    else:
+                        items.append(code[item])
+                text = logical_text(items, spec)
                 if 'scan_assembly_columns' in spec:
                     text = scan_assembly_source(text, spec['scan_assembly_columns'])
                 if spec.get('forth_definition'):
