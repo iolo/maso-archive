@@ -8356,3 +8356,11 @@ the two adjacent statements carry increasing labels. In December 1983
 article 0009, one block ends with 110 NEXT X and the next opens with
 120 X1 = 11 - C / 2. The 7,742-export audit passed, and a record-by-record
 comparison preserved every prior field, including the addressed transitions.
+
+Collection numbered BASIC review, compact variable comparisons. March
+1984 scan article 0003 prints 1030 IFA$<>"Y"THEN1020 in the SPC listing.
+Recognizing the comparison and its THEN clause establishes a statement
+start even with the keyword attached to the variable. The reader audit
+added 447 Keep boundaries across 65 exports while preserving all prior
+numbered boundaries. All 660 compact FOR assignments examined already
+qualified under the existing rule.

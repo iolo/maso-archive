@@ -208,6 +208,7 @@ NUMBERED_BASIC = re.compile(
     r'입력(?=")|변화(?=[A-Z][A-Z0-9]*=)|'
     r'식[ \t]+(?=[A-Z][A-Z0-9]*[ \t]*=)|'
     r'(?:선|점|원)(?=\()|선(?=-\()|'
+    r'IF[A-Z][A-Z0-9]*[$%]?[ \t]*(?:<>|<=|>=|[<>=])[^:\n]+?THEN[ \t]*[^ \t:]|'
     r'IF(?=(?:LEN|PEEK|SGN|VAL|INP|INT|ASC|PLAY|SCRN\$|MID\$)\()|'
     r'PRINT(?=(?:TAB|USR|(?:LEFT|MID|RIGHT|CHR|STRING|SPACE|HEX)\$)\()|'
     r'(?:LOCATE|DATA|SCREEN|COLOR|SOUND|CURSOR|RESTORE|POKE|PUTSPRITE|PLAY)(?=[0-9])|'
