@@ -8957,3 +8957,11 @@ The debug and release branches repeat the same structure around the
 previously reviewed inline linker response files. A clean build matched
 every download to its reader entry and the collection projection. Exact
 catalog matches cover every surviving internal newline.
+
+January 1988 articles 0016 and 0033. Checked six dBASE command groups
+after removal of the printed explanations. The surviving dot prompts
+establish ten Keep boundaries. Replayed 689 numbered graphics source
+rows, verifying 686 Keep boundaries across DEMO, graph and graphic.
+DEMO prints 6 between 15 and 17 and the row has its own source text.
+All three replays matched their downloads and the volume build matched
+all 206 collection reader entries.

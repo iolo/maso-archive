@@ -1431,7 +1431,8 @@
             "match": " .use maillist\n                        을 연다.\n .copy to wslist.mrg delimited with “\n         wslist.mrg로 복사한다.",
             "reason": "Each dot prompt starts a distinct dBASE command."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 1 boundaries between dot prompts after removing the printed explanations."
       },
       "p61-shop-commands": {
         "blocks": [
@@ -1470,7 +1471,8 @@
             "match": " .use shoplist\n                       을 연다.\n .copy to shopchar.csv fields item.name, units, dept, dtoc(date);delimited with ”\noc(date) 필드사이에 ”를 삽입하여 sh\nopchar.csv로 복사한다.\n .copy to shopnum.csv fields quantity, unitprice;delimited with ,\nantity, unitprice 필드사이에 ’를 삽입하\n여 shopnum.csv로 복사한다.",
             "reason": "Each dot prompt starts a distinct dBASE command."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 2 boundaries between dot prompts after removing the printed explanations."
       },
       "p62-sdf-commands": {
         "blocks": [
@@ -1494,7 +1496,8 @@
             "match": " .set default to B:\n                  브를 B로 지정한다.\n .use shoplist\n                         일을 연다.\n .copy to shoplist.dat sdf\n    화일을 sdf형식으로 복사한다.",
             "reason": "Each dot prompt starts a distinct dBASE command."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 2 boundaries between dot prompts after removing the printed explanations."
       },
       "p62-type-command": {
         "blocks": [
@@ -1559,7 +1562,8 @@
             "match": " .use shoplist\n                       을 연다.\n .copy to wp.txt sdf\n     t 화일을 sdf형식으로 변환하여\n     wp.txt 화일에 복사한다.",
             "reason": "Each dot prompt starts a distinct dBASE command."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 1 boundaries between dot prompts after removing the printed explanations."
       },
       "p62-report-commands": {
         "blocks": [
@@ -1587,7 +1591,8 @@
             "match": " .use shoplist\n                       을 연다.\n .set alternate to outfile\n        트 화일인 outfile을 만든다.\n .set alternate on\n        입력과 화면에 표시된 내용\n        을 outfile화일에 기록한다.\n .report form shopform\n        트 화일인 shopform의 내용\n        을 outfile.txt로 복사한다.",
             "reason": "Each dot prompt starts a distinct dBASE command."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 3 boundaries between dot prompts after removing the printed explanations."
       },
       "p63-off-quit-commands": {
         "blocks": [
@@ -1609,7 +1614,8 @@
             "match": " .set alternate off\n          ate on’기능을 오프시킨다.\n .quit\n               빠져 나온다.",
             "reason": "Each dot prompt starts a distinct dBASE command."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 1 boundaries between dot prompts after removing the printed explanations."
       },
       "p63-direct-report-command": {
         "blocks": [
@@ -2998,7 +3004,8 @@
           "rows": 168,
           "printed_ordinals": {
             "16": 6
-          }
+          },
+          "boundary_review": "Keep all 167 boundaries between numbered source rows. The printed source rows run from 1 through 168. The sixteenth row is printed as 6 between 15 and 17 and carries its own source text."
         },
         "boundaries": [
           {
@@ -3017,7 +3024,8 @@
         "scan_assembly_columns": {
           "prefix": "(?P<ordinal>\\d{3})(?: |$)",
           "first": 1,
-          "rows": 63
+          "rows": 63,
+          "boundary_review": "Keep all 62 boundaries between numbered source rows. The printed source rows run from 1 through 63."
         },
         "boundaries": [
           {
@@ -3047,7 +3055,8 @@
         "scan_assembly_columns": {
           "prefix": "(?P<ordinal>\\d{3})(?: |$)",
           "first": 1,
-          "rows": 458
+          "rows": 458,
+          "boundary_review": "Keep all 457 boundaries between numbered source rows. The printed source rows run from 1 through 458. The recorded wraps within numbered rows are joined before checking those boundaries."
         },
         "boundaries": [
           {
