@@ -9369,5 +9369,8 @@
       }
     }
   },
-  "volume": "1984-09"
+  "volume": "1984-09",
+  "figure_boundary_evidence": {
+    "0026": "evidence/1984-09-sam-reciter-boundaries.json"
+  }
 }

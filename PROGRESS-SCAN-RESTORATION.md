@@ -8253,3 +8253,10 @@ breaks between successive eight-byte addresses in the first. Keep
 all 15 breaks between addresses 0100 through 01F0 in the second:
 even the mixed text at 0170 has its own address in the sixteen-byte
 progression. These judgments concern row boundaries only.
+
+September 1984 article 0026, SAM and RECITER, pages 164–176. Linked
+all 39 figure records in the reader inventory to the archived panel
+boundary evidence. Verified 1,926 internal Keep breaks against the
+printed address ranges and row counts, and the eight-byte address
+progression at all 37 transitions within the two listings. Regenerated
+the inventory and checked all 39 evidence links.

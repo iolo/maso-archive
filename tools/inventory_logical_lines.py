@@ -1039,6 +1039,11 @@ def reader_inventory(data, projection):
             region = regions.get(region_id, {})
             if region.get('kind') == 'code' and page_key in region:
                 code_on_page.setdefault(region[page_key], []).append((region, filenames))
+        reviewed_panels = {}
+        if evidence_file := catalog.get('figure_boundary_evidence', {}).get(key):
+            evidence_path = Path('metadata/catalog/logical-lines') / evidence_file
+            evidence = read(ROOT / evidence_path)
+            reviewed_panels = {panel['figure']: panel for panel in evidence['panels']}
         for figure in doc['scan']['figures']:
             related = {name for region in figure['region_ids'] for name in files_by_region.get(region, ())}
             enclosed = {}
@@ -1052,10 +1057,19 @@ def reader_inventory(data, projection):
             record = dict(**source, kind='figure', figure=figure['id'], regions=figure['region_ids'],
                        caption=figure.get('caption') or '', asset=figure.get('asset'), related_exports=sorted(related),
                        enclosed_code_exports=enclosed)
+            if panel := reviewed_panels.pop(figure['id'], None):
+                first, last = (int(address, 16) for address in panel['printed_address_range'])
+                rows = sum(end - start + 1 for start, end in panel['printed_dump_rows_in_draft'])
+                if panel['region'] not in record['regions'] or last - first != 8 * (rows - 1):
+                    raise ValueError(f'Printed dump panel differs: {panel["figure"]}')
+                record['printed_dump_review'] = dict(decision='Keep', internal_breaks=rows - 1,
+                                                     evidence=str(evidence_path), region=panel['region'])
             spans = addressed_boundaries(record['caption'])
             if spans:
                 record['keep_addressed_caption_rows'] = spans
             yield record
+        if reviewed_panels:
+            raise ValueError(f'Missing reviewed dump figures: {sorted(reviewed_panels)}')
         for i, b in blocks.items():
             if i in used or b['type'] != 'paragraph':
                 continue
