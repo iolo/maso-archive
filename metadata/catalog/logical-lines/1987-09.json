@@ -1368,6 +1368,11 @@
             "match": "        PRINT*,'INVALID CODE\n        SEQUENCE: LINE =',LINE",
             "replacement": "        PRINT*,'INVALID CODE SEQUENCE: LINE =',LINE",
             "reason": "Page 195 wraps the open diagnostic string after CODE. SEQUENCE continues the message and its closing quote is followed by the LINE argument."
+          },
+          {
+            "decision": "Keep",
+            "match": "      GUESS\n        LINE=LINE+1\n        READ*,NCIDE,T\n        AT END,QUIT:PRLOOP\n        IF (NCODE.NE.1)QUIT\n        LINE=LINE+1\n        READ*,NCODE,Y\n        AT END,QUIT\n        IF (NCODE.NE.2)QUIT\n        PRINT*,T,Y\n        CALL PROCES(T,Y)\n      ADMIT\n        PRINT*,'INVALID CODE SEQUENCE: LINE =',LINE\n        QUIT:PRLOOP\n      END GUESS",
+            "reason": "GUESS, ADMIT and END GUESS mark the control structure. Each input read, end condition, code test and action occupies its own row. The restored diagnostic is one PRINT statement followed by a separate QUIT."
           }
         ]
       },

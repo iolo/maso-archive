@@ -9036,3 +9036,11 @@ numbered statements 110–350 in KEYWORD-TOKEN LISTER. The three clipped
 continuations within 330 and 340 remain Uncertain. Kept the command
 break between BLOAD and CALL in the screen hardcopy instructions.
 Rebuilt the volume and matched its reader output to the preceding build.
+
+September 1987 article 0023, GUESS example on page 195. Recorded
+14 Keep boundaries after the existing join within the diagnostic string.
+ADMIT starts the error branch, and QUIT follows its PRINT statement.
+Rebuilt all 141 September exports and compared their bytes and reader
+entries with the collection projection. Article 0027's KJS script and
+article 0046's FoxBASE transcript already record the command boundaries
+across the omitted explanatory rows.
