@@ -6888,3 +6888,9 @@ commands each span three printed rows but end in one explicit Return.
 Join the four internal breaks and keep the three command boundaries.
 The original fragments remain in the catalog. Across 20 regenerated
 reader articles only deposit.txt changed, with all tokens preserved.
+
+January 1987 article 0045, six worksheet keystroke examples. Keep
+the separate worksheet operations. Page 220, region keys2, brackets
+the three short rows of the SUM formula beside one explanation. They
+show opening the formula, selecting the range and confirming it.
+All 20 January reader article projections matched.

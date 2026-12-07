@@ -2260,37 +2260,79 @@
         "items": [
           "keys1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "/wgrm : 〈F9〉를 눌러야 재계산되도록\n/wgf,0~ : 전체 format를 컴머(,), 소숫점자리 0으로\n\\=~ : A1쎌을 ＝로 채움(기종에 따라 ₩＝~)\n/c~.{Right 5}~ : A1쎌의 내용을 A1..F1까지 복사\n{down 2} : 커서를 A3쎌로\n항　목~ : 소제목 입력\n{right} {up} : 커서를 B2로\n^’86년~ : 소제목을 쎌 가운데에 표시\n{down} : 커서를 B3로\n^계　획~ : 소제목 계속 입력\n{right} : 커서를 C3로\n^금　액~\n{right} : 커서를 D3로\n^달성율~\n{right} : 커서를 E3로\n^금　액~\n{right} : 커서를 F3로\n^성장율~\n{left 3} {up} : 커서를 C2로\n     ’86년 실적~ : 스페이스 5번을 친 후 소제목 입력\n{right 2} : 커서를 E2로\n     ’87년 계획~ : 스페이스 5번을 친 후 소제목 입력\n{left 4} {down 2} : 커서를 A4로\n\\-~ : A4를 〈－〉로 채움\n/c~.{right 5}~ : A4의 내용을 F4까지 복사\n{down} : 커서를 A5로\nP     C {down} : 항목들 입력\nPRINTER {down}\nC  R  T {down}\nH  D  D {down}\nF  D  D {down}\n\\-~ : A10을 〈－〉로 채움\n\\c~.{right 5}~ : A10에서 F10까지 선긋기\n{down} : 커서를 A11로\n합　계~\n{down} : 커서를 A12로\n\\=~ : A12를 〈＝〉로 채움\n/c~.{right 5}~ : A12에서 F12까지 선긋기\n{right} {up} : 커서를 A11로\n @sum(\n {up 6}.{down 4}\n )~ : A11에 @sum(B5..B9)를 입력, 즉 항목들의 합 구함\n/c~{right}~ : B11의 공식을 C11로 복사\n/c~{right 3}~ : B11의 공식을 E11로 복사\n{right 2} {up 6} : 커서를 D5로\n/rfp1~{down 6}~ : D5..D11을 Percent format, 소숫점 1자리로 지정\n+{left}/{left 2}~ : D5에 +C5/B5 공식 입력\n/c~.{down 4}~ : D5의 공식을 D9까지 복사\n/c~{down 6}~ : D5의 공식을 D11로 복사\n{right 2} : 커서를 F5로\n/rfp1~{down 6}~ : F5..F11을 소숫점 1자리의 Percent format으로 지정\n({left}-{left 3}) /{left 3}~ : F5에 (E5－C5)/C5 공식을 입력\n/c~.{down 4}~ : F5의 공식을 F9까지 복사\n/c~{down 6}~ : F5의 공식을 F11로 복사",
+            "reason": "Cursor movements and cell entries form separate steps. On page 220 the bracket beside @sum explicitly groups three short keystroke rows for opening the formula, selecting the cell range and confirming the entry."
+          }
+        ]
       },
       "keys3": {
         "items": [
           "keys3"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "{home} : 커서를 A1으로\n{down 2} : 커서를 A3로\n/wir~ : A3에 빈줄을 하나 삽입\n{right 2} : 커서를 C3로\n\\-~ : C3에 〈－〉를 채움\n/c~.{right 3}~ : C3에서 F3까지 선긋기\n{home} : 커서를 A1으로\n/wic~ : A1열에 빈칸 삽입\n/wcs1~ : A1열의 폭을 1로\n\\=~ : A1에 〈＝〉을 채움\n{down} : A2로 커서 이동\n'¦~ : A2에 〈¦〉 입력, 이것이 안되면 〈:〉 입력\n/c~.{down 10}~ : A2..A11까지 세로선 긋기\n{down 11} : 커서를 A13로\n\\=~ : A13을 〈＝〉로 채움\n{home} : 커서를 A1으로\n/rncT~.{end}{down}~ : A1..A13을 T라는 이름으로 등록",
+            "reason": "Each row gives a worksheet operation and its own explanation, including separate cursor movements before insertion and copying."
+          }
+        ]
       },
       "keys4": {
         "items": [
           "keys4"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "{goto}H1 : H1으로 커서 이동\n'/wic~{down} : H1에 빈열 삽입 마크로 내용입력\n'/wcs1~{down} : H2에 폭 1로 조정하는 마크로 내용 입력\n'/cT~~ 〈Return〉 : T라는 이름의 내용을 현재 쎌로 복사해오는 마크로 내용 입력(T는 세로선의 이름)",
+            "reason": "After the move to H1, three separate rows enter macro contents in successive cells, ending with the explicit Return."
+          }
+        ]
       },
       "keys5": {
         "items": [
           "keys5"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "{home} : 다시 A1으로 커서 이동\n{right 2} : C1으로 커서 이동\n〈Alt－I〉 : 선을 삽입하는 마크로 실행\n{right 2} : E1으로 커서 이동\n〈Alt－I〉 : 선 삽입\n{right 2} : G1으로 커서 이동\n〈Alt－I〉 : 선 삽입\n{right 2} : I1으로 커서 이동\n〈Alt－I〉 : 선 삽입\n{right 2} : K1으로 커서 이동\n〈Alt－I〉 : 선 삽입\n{right 2} : M1으로 커서 이동\n〈Alt－I〉 : 선 삽입\n{left 6}{down} : G2로 커서 이동\n/re~ : G2의 내용 지움\n{down} : G3로 커서 이동\n\\-~ : 〈－〉로 쎌을 채움\n{right 4}{up} : K2로 커서 이동\n/re~ : K2 내용 지움\n{down} : K3로 커서 이동\n\\-~ : 〈－〉로 쎌을 채움",
+            "reason": "Moves to successive columns alternate with Alt-I macro invocations. The erase and fill commands each have their own explanatory row."
+          }
+        ]
       },
       "keys7": {
         "items": [
           "keys7"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "{home} : 커서를 A1으로\n/wi{down 2}~ : A1, A2, A3에 빈 줄을 삽입\n{right 5} : 커서를 F1으로\n 매 출 계 획 표~\n{down}\n================~\n{home}{down 2}{right} : 커서를 B3로\n단위 : 1,000원~\n{right 8} : 커서를 J3로\n지 점 : ~",
+            "reason": "Cursor positioning alternates with cell text entries. The title, underline, units and branch label are separate entries."
+          }
+        ]
       },
       "keys8": {
         "items": [
           "keys8"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "{home} : 커서를 A1으로\n/rncRA~.{down 3}{end}{down}{end}{right}~ : A1..M16을 RA라는 이름으로 등록\n{down 17} : 커서를 A18로\n/cRA~~ : RA를 A18로 복사\n{down 17} : 커서를 A35로\n/cRA~~ : RA를 A35로 복사\n{down 8}{right 3} : D43으로 커서 이동\n+D9+D26~ : {pgup} 키와 {up} 키로 왕복하면서 입력 가능\n/c~.{down 4}~ : D43의 공식을 D47까지 복사\n/c{down 4}~{right 2}~ : D43..D47의 공식을 F43으로 복사\n/c{down 4}~{right 6}~ : D43..D47의 공식을 J43으로 복사\n{goto}L3~ : L3에 지점명 입력\n미아리~\n{goto}L20~ : L20에 지점명 입력\n여의도~\n{goto}L37~ : L37에 ‘전체 합계’ 입력\n전체 합계~",
+            "reason": "Each range operation, cursor move or formula has a distinct row. The final three goto commands each precede a separate cell text entry."
+          }
+        ]
       }
     },
     "0046": {
