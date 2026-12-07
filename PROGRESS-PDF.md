@@ -4978,3 +4978,11 @@ images. Four are Join decisions for the source export.
 
 The internal rows of these panels and the downloadable Listing 2
 transcription remain in progress.
+
+The September 1984 telephone-directory export now covers the 36 numbered
+statements from line 5 through 2510. The last statement uses the first
+two rows of the right column on page 249. The figure-panel exporter
+checks its cross-column join against the exact text after panel-local
+joins. The catalog also records Korean glyphs split within syllables,
+including 잠까 / ㄴ만 in line 1015 and 언 / ㅡ in line 2040. The export
+reads 잠깐만 and 어느. The next statement to transcribe is line 2530.

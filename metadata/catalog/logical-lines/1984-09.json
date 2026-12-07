@@ -3118,6 +3118,237 @@
             ]
           }
         ]
+      },
+      "telephone-book-through-2510": {
+        "format": "bas",
+        "figure_panels": [
+          {
+            "region": "p249r01",
+            "sha256": "705b3c94246aac7db10087d5b839ba0564717e97cbf432f6b5fbef8e15884fb9",
+            "transcript": [
+              "5 HO = 3327",
+              "10 REM * 최대 사용 인원수",
+              "    *",
+              "20 MX = 1000",
+              "30 REM * 모두 열거시 전화버",
+              "    ㄴ호 기억 장소 *",
+              "40 DIM DP$(9)",
+              "1000 REM * 주요 변수 *",
+              "1010 A$ = CHR$ (1):D$ = CHR$ (4",
+              "    ):F$ = CHR$ (6):G$ = CHR$",
+              "    (7):I$ = CHR$ (9):K$ = CHR$",
+              "    (11):M$ = CHR$ (13):N$ = CHR$",
+              "    (14):ES$ = CHR$ (27)",
+              "1015 CO$ = \"다음 사항을 기입ㅎ",
+              "    ㅏ여 주십시오 \":WT$ = \"잠까",
+              "    ㄴ만 기다려 주십시오 \"",
+              "1020 OP$ = M$ + D$ + \"OPEN F-1,L8",
+              "    5\"",
+              "1030 RE$ = D$ + \"READ F-1,R\"",
+              "1040 WR$ = M$ + D$ + \"WRITE F-1,R",
+              "    \"",
+              "1050 CL$ = M$ + D$ + \"CLOSE F-1\"",
+              "1500 REM * 기록화일읽음 *",
+              "1510 PRINT OP$: PRINT RE$;\"0\": INPUT",
+              "    LF$: PRINT CL$:LF = VAL (LF",
+              "    $)",
+              "1520 CO$(1) = \"신규 등록 \":CO$",
+              "    (2) = \"내용 열거 \":CO$(3) =",
+              "    \"전화 걸기 \":CO$(4) = \"내",
+              "    용 변경 \":CO$(5) = \"업무",
+              "    완료 \"",
+              "2000 REM * 화면처리 *",
+              "2005 ML = MX - LF",
+              "2010 & : PRINT A$;\"<\";LF;\"/\";ML;",
+              "    \">\";: HTAB 12: PRINT I$;\"**\"",
+              "    ;N$;\" 전화 번호와 주소로",
+              "    ㄱ \";I$;\"**\";N$",
+              "2015 VTAB 4: HTAB 1: PRINT I$;: FOR",
+              "    I = 1 TO 40: PRINT \"=\";: NEXT",
+              "    : PRINT N$",
+              "2030 FOR I = 1 TO 3: VTAB I * 2 +",
+              "    6: HTAB 2: PRINT \"<\";I * 2 -",
+              "    1\"> \";CO$(I);: NEXT I",
+              "2035 FOR I = 4 TO 5: VTAB I * 2:",
+              "    HTAB 20: PRINT \"<\";I * 2 -",
+              "    1\"> \";CO$(I);: NEXT I",
+              "2036 VTAB 12: HTAB 20: PRINT \"<0",
+              "    > \";\"다시 걸기 \"",
+              "2037 VTAB 16: HTAB 1: PRINT I$;:",
+              "    FOR I = 1 TO 40: PRINT \"-\";",
+              "    : NEXT : PRINT N$",
+              "2040 VTAB 18: HTAB 1: PRINT \"언",
+              "    ㅡ 것을 원하십니까요 ? \"",
+              "    ;",
+              "2050 GET Y$",
+              "2055 IF Y$ = \"0\" THEN 8000",
+              "2060 IF Y$ = \"1\" THEN 3000",
+              "2070 IF Y$ = \"3\" THEN 4000",
+              "2080 IF Y$ = \"5\" THEN 9000",
+              "2090 IF Y$ = \"7\" THEN 6000",
+              "2100 IF Y$ = \"9\" THEN 2200",
+              "2110 PRINT G$;: GOTO 2050",
+              "2200 REM * 종료 *",
+              "2210 SPEED= 200: FOR I = 37 TO 1",
+              "    STEP - 1: VTAB 21: HTAB I:",
+              "    PRINT \"] \";: NEXT I: VTAB 20",
+              "    : SPEED= 255: END",
+              "2500 REM * 있는지확인 *",
+              "2510 NR = 0: PRINT OP$: PRINT RE$"
+            ],
+            "joins": [
+              {
+                "match": "10 REM * 최대 사용 인원수\n    *",
+                "replacement": "10 REM * 최대 사용 인원수 *"
+              },
+              {
+                "match": "0 REM * 모두 열거시 전화버\n    ㄴ호 기억 장소 *",
+                "replacement": "0 REM * 모두 열거시 전화번호 기억 장소 *"
+              },
+              {
+                "match": "$ (1):D$ = CHR$ (4\n    ):F$ = CHR$ (6):G$ =",
+                "replacement": "$ (1):D$ = CHR$ (4):F$ = CHR$ (6):G$ ="
+              },
+              {
+                "match": "CHR$ (6):G$ = CHR$\n    (7):I$ = CHR$ (9):K$",
+                "replacement": "CHR$ (6):G$ = CHR$ (7):I$ = CHR$ (9):K$"
+              },
+              {
+                "match": "CHR$ (9):K$ = CHR$\n    (11):M$ = CHR$ (13):",
+                "replacement": "CHR$ (9):K$ = CHR$ (11):M$ = CHR$ (13):"
+              },
+              {
+                "match": "HR$ (13):N$ = CHR$\n    (14):ES$ = CHR$ (27)",
+                "replacement": "HR$ (13):N$ = CHR$ (14):ES$ = CHR$ (27)"
+              },
+              {
+                "match": " CO$ = \"다음 사항을 기입ㅎ\n    ㅏ여 주십시오 \":WT$ = \"잠까",
+                "replacement": " CO$ = \"다음 사항을 기입하여 주십시오 \":WT$ = \"잠까"
+              },
+              {
+                "match": "여 주십시오 \":WT$ = \"잠까\n    ㄴ만 기다려 주십시오 \"",
+                "replacement": "여 주십시오 \":WT$ = \"잠깐만 기다려 주십시오 \""
+              },
+              {
+                "match": " D$ + \"OPEN F-1,L8\n    5\"",
+                "replacement": " D$ + \"OPEN F-1,L85\""
+              },
+              {
+                "match": " D$ + \"WRITE F-1,R\n    \"",
+                "replacement": " D$ + \"WRITE F-1,R\""
+              },
+              {
+                "match": "INT RE$;\"0\": INPUT\n    LF$: PRINT CL$:LF = ",
+                "replacement": "INT RE$;\"0\": INPUT LF$: PRINT CL$:LF = "
+              },
+              {
+                "match": "T CL$:LF = VAL (LF\n    $)",
+                "replacement": "T CL$:LF = VAL (LF$)"
+              },
+              {
+                "match": "(1) = \"신규 등록 \":CO$\n    (2) = \"내용 열거 \":CO$(3",
+                "replacement": "(1) = \"신규 등록 \":CO$(2) = \"내용 열거 \":CO$(3"
+              },
+              {
+                "match": " \"내용 열거 \":CO$(3) =\n    \"전화 걸기 \":CO$(4) = \"내",
+                "replacement": " \"내용 열거 \":CO$(3) = \"전화 걸기 \":CO$(4) = \"내"
+              },
+              {
+                "match": "화 걸기 \":CO$(4) = \"내\n    용 변경 \":CO$(5) = \"업무",
+                "replacement": "화 걸기 \":CO$(4) = \"내용 변경 \":CO$(5) = \"업무"
+              },
+              {
+                "match": " 변경 \":CO$(5) = \"업무\n    완료 \"",
+                "replacement": " 변경 \":CO$(5) = \"업무 완료 \""
+              },
+              {
+                "match": " A$;\"<\";LF;\"/\";ML;\n    \">\";: HTAB 12: PRINT",
+                "replacement": " A$;\"<\";LF;\"/\";ML;\">\";: HTAB 12: PRINT"
+              },
+              {
+                "match": " 12: PRINT I$;\"**\"\n    ;N$;\" 전화 번호와 주소로",
+                "replacement": " 12: PRINT I$;\"**\";N$;\" 전화 번호와 주소로"
+              },
+              {
+                "match": "*\";N$;\" 전화 번호와 주소로\n    ㄱ \";I$;\"**\";N$",
+                "replacement": "*\";N$;\" 전화 번호와 주소록 \";I$;\"**\";N$"
+              },
+              {
+                "match": " 1: PRINT I$;: FOR\n    I = 1 TO 40: PRINT \"",
+                "replacement": " 1: PRINT I$;: FOR I = 1 TO 40: PRINT \""
+              },
+              {
+                "match": ": PRINT \"=\";: NEXT\n    : PRINT N$",
+                "replacement": ": PRINT \"=\";: NEXT: PRINT N$"
+              },
+              {
+                "match": "TO 3: VTAB I * 2 +\n    6: HTAB 2: PRINT \"<\"",
+                "replacement": "TO 3: VTAB I * 2 + 6: HTAB 2: PRINT \"<\""
+              },
+              {
+                "match": " PRINT \"<\";I * 2 -\n    1\"> \";CO$(I);: NEXT ",
+                "replacement": " PRINT \"<\";I * 2 - 1\"> \";CO$(I);: NEXT ",
+                "occurrences": 2
+              },
+              {
+                "match": " TO 5: VTAB I * 2:\n    HTAB 20: PRINT \"<\";I",
+                "replacement": " TO 5: VTAB I * 2: HTAB 20: PRINT \"<\";I"
+              },
+              {
+                "match": "HTAB 20: PRINT \"<0\n    > \";\"다시 걸기 \"",
+                "replacement": "HTAB 20: PRINT \"<0> \";\"다시 걸기 \""
+              },
+              {
+                "match": "HTAB 1: PRINT I$;:\n    FOR I = 1 TO 40: PRI",
+                "replacement": "HTAB 1: PRINT I$;: FOR I = 1 TO 40: PRI"
+              },
+              {
+                "match": " TO 40: PRINT \"-\";\n    : NEXT : PRINT N$",
+                "replacement": " TO 40: PRINT \"-\";: NEXT : PRINT N$"
+              },
+              {
+                "match": ": HTAB 1: PRINT \"언\n    ㅡ 것을 원하십니까요 ? \"",
+                "replacement": ": HTAB 1: PRINT \"어느 것을 원하십니까요 ? \""
+              },
+              {
+                "match": " \"어느 것을 원하십니까요 ? \"\n    ;",
+                "replacement": " \"어느 것을 원하십니까요 ? \";"
+              },
+              {
+                "match": "0: FOR I = 37 TO 1\n    STEP - 1: VTAB 21: H",
+                "replacement": "0: FOR I = 37 TO 1 STEP - 1: VTAB 21: H"
+              },
+              {
+                "match": ": VTAB 21: HTAB I:\n    PRINT \"] \";: NEXT I:",
+                "replacement": ": VTAB 21: HTAB I: PRINT \"] \";: NEXT I:"
+              },
+              {
+                "match": ";: NEXT I: VTAB 20\n    : SPEED= 255: END",
+                "replacement": ";: NEXT I: VTAB 20: SPEED= 255: END"
+              }
+            ]
+          },
+          {
+            "region": "p249r02",
+            "sha256": "bde76a3859811d8a5cde8e12320725cb45f9d4d22da711db6e4a7388a5a68f69",
+            "transcript": [
+              ";\"0\": INPUT LF$:LF = VAL (L",
+              "    F$)"
+            ],
+            "joins": [
+              {
+                "match": "UT LF$:LF = VAL (L\n    F$)",
+                "replacement": "UT LF$:LF = VAL (LF$)"
+              }
+            ]
+          }
+        ],
+        "joins": [
+          {
+            "match": "PRINT RE$\n;\"0\": INPUT LF$",
+            "replacement": "PRINT RE$;\"0\": INPUT LF$"
+          }
+        ]
       }
     }
   },

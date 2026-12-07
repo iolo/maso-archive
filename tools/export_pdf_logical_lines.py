@@ -718,7 +718,9 @@ def export(plan, output, reader=None):
                         physical = logical_text([{'text': physical}], panel).removesuffix('\n')
                     rows.extend(physical.split('\n'))
                 text = '\n'.join(rows) + '\n'
-                count = len(rows)
+                if spec.get('joins'):
+                    text = apply_joins(text, spec, group)
+                count = len(text.splitlines())
                 extension = spec['format']
             elif 'panels' in spec:
                 if spec['anchor'] not in {b['id'] for b in article['blocks']}:
