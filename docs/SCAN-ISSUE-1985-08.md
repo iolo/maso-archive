@@ -63,3 +63,19 @@ python3 -m tools.scan_cleanup --verify archive/scans/1985-08
 ```
 
 See [progress](../PROGRESS-SCANS.md) and the [plan](../PLAN-SCANS.md).
+
+### August 1985 logical-line pass
+
+The first 21 of 23 articles with identified reader code items yield
+119 exports. Article 0006's main and shortest-path programs contain
+1,326 and 247 numbered editor rows. Their assembly downloads retain
+the blank source lines and indentation after removal of the editor
+line prefixes. Article 0010 has separate BASIC data and FORTRAN input
+files, with the corresponding results in separate downloads.
+
+Article 0013's direct-mode clock test remains Uncertain. Its scan
+shows PRINT C at the end of the first row and PEEK at the start of
+the second, with an unmatched closing parenthesis later in the
+expression. The two-row text download preserves those characters.
+All 119 exports matched their generated reader entries byte for byte.
+Articles 0001 and 0008 and the August browser copy check remain.
