@@ -1013,6 +1013,47 @@ def reader_inventory(data, projection):
         raise ValueError(f'Missing reader articles: {sorted(set(entries) - seen_articles)}')
 
 
+def indexed_block_joins(archive, corrections, spec, exported):
+    """Map literal joins back to indexed rows when the full block recipe replays."""
+    article = read(archive.with_name('article.json'))
+    blocks = {b['id']: b['text'] for b in article['blocks'] if b['kind'] == 'code'}
+    source = ''.join(blocks.values()).encode()
+    digest = hashlib.sha256(source).hexdigest()
+    if not any(d['path'] == 'listing.txt' and d['sha256'] == digest for d in article['downloads']):
+        return []
+    ids = []
+    parts = []
+    for block in spec['blocks']:
+        if block not in blocks:
+            return []
+        pieces = []
+        for row in corrections['listing_line_index']:
+            if row.get('block_id') != block:
+                continue
+            if 'line_id' not in row or 'utf8_byte_start' not in row:
+                return []
+            fragment = source[row['utf8_byte_start']:row['utf8_byte_end_exclusive']].decode()
+            if not fragment.endswith('\n') or fragment.count('\n') != 1:
+                return []
+            pieces.append(fragment)
+            ids.append(row['line_id'])
+        if ''.join(pieces) != blocks[block]:
+            return []
+        parts.extend(pieces)
+    text = ''.join(parts)
+    for join in spec['joins']:
+        if text.count(join['match']) != join.get('occurrences', 1):
+            return []
+        text = text.replace(join['match'], join['replacement'])
+    if text != exported:
+        return []
+    origins = [[] for _ in range(len(ids) + 1)]
+    apply_tracked_joins(''.join(parts), origins, spec['joins'], 'indexed')
+    return [dict(export_row=n, join_index=e['join_index'],
+                 source_rows=ids[e['after_physical_row'] - 1:e['after_physical_row'] + 1])
+            for n, entries in enumerate(origins, 1) for e in entries]
+
+
 def indexed_join_locations(archive, corrections, groups, rows, decisions, exported, spec, recipes):
     """Replay indexed BASIC groups in export order and locate each physical join."""
     if not rows or not all(row.get('listing_id') in groups and 'line_id' in row for row in rows):
@@ -1303,6 +1344,8 @@ def indexed_basic_inventory(folder):
                 joins = []
                 if index == 'logical_listing_line_index' and isinstance(boundaries, dict):
                     joins = indexed_join_locations(archive, corrections, groups, rows, boundaries, path.read_text(), spec, recipes)
+                if spec.get('blocks') and spec.get('joins') and not joins:
+                    joins = indexed_block_joins(archive, corrections, spec, path.read_text())
                 yield dict(volume=volume, article=article, medium='pdf', group=group, indexed_groups=groups, index=index,
                            indexed_joins=joins,
                            archive=str(archive.with_name('corrections.json').relative_to(ROOT)),

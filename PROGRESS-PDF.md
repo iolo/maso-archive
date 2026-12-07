@@ -10874,3 +10874,11 @@ layout rows. The replay checks the prompt text and the recorded blank
 or title rows before tracing the program joins. This locates 183 joins
 in May, 555 in June and 862 in August by physical row pair, export
 row and separator. All 478 indexed comparisons passed.
+
+February, March and December 1984 BASIC block recipes. Verified
+1,046 additional join locations across 26 complete exports. Each
+participating block was reconstructed from individual physical rows
+in the digest-checked listing text. The two source row IDs and the
+catalog replacement index identify each removed break, including
+successive joins that end on the same export row. All 478 indexed
+BASIC comparisons passed.
