@@ -6411,3 +6411,11 @@ arguments on the row below the format string. October's integer and
 string branches each place the sorting call below its own comment.
 January's usage banner prints its rows with separate puts calls.
 All 66 reader article projections regenerated exactly.
+
+November 1987 article 0035, HTRANS.C. Keep all 281 breaks in the
+restored listing. The two indented semicolons in read_table are
+empty loop bodies. One loop consumes input through the equals sign
+and the other initializes three indices. Each row of the final
+conversion diagram is a complete comment, with vertical lettering
+and arrows spanning rows. All 15 November reader article projections
+regenerated exactly.
