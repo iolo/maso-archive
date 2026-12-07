@@ -297,7 +297,14 @@
         "items": [
           "list2"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "D93E- 20 0C DA JSR $DA0C\nD941- 20 A6 D9 JSR $D9A6\nD944- A5 76    LDA $76\nD946- C5 51    CMP $51\nD948- B0 0B    BCS $D955\nD94A- 98       TYA\nD94B- 38       SEC\nD94C- 65 B8    ADC $B8\nD94E- A6 B9    LDX $B9\nD950- 90 07    BCC $D959\nD952- E8       INX\nD953- B0 04    BCS $D959\nD955- A5 67    LDA $67\nD957- A6 68    LDX $68\nD959- 20 1E D6 JSR $D61E\nD95C- 90 1E    BCC $D97C\nD95E- A5 9B    LDA $9B\nD960- E9 01    SBC #$01\nD962- 85 B8    STA $B8\nD964- A5 9C    LDA $9C\nD966- E9 00    SBC #$00\nD968- 85 B9    STA $B9\nD96A- 60       RTS\nD97C- A2 5A    LDX #$5A\nD97E- 4C 12 D4 JMP $D412",
+            "reason": "Each row has a separate instruction address. The gap after RTS leads to a separately addressed branch target."
+          }
+        ]
       },
       "list3": {
         "items": [
@@ -320,6 +327,13 @@
         "item_rows": [
           1,
           3
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "50 PRINT \"START\"\n100 GOTO 1000\n1100 PRINT \"O.K.\"",
+            "reason": "The three numbered statements separate the initial message, jump and destination example."
+          }
         ]
       },
       "list4-session": {
@@ -330,13 +344,27 @@
           4,
           30
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "\n]RUN\nSTART\n\n?UNDEF’D STATEMENT ERROR IN 100\n]CALL-151\n\n*D000<D000.FFFFM\n\n*C083\n\nC083- A0\n*D95C:38 EA\n\n*　〈CTRL-C〉를 입력했다.\n\n]RUN\nSTART\nO.K.\n\n]1100\n\n]RUN\nSTART\n\n]",
+            "reason": "BASIC and monitor prompts, the error report and the printed messages mark distinct interactions across successive runs."
+          }
+        ]
       },
       "list6": {
         "items": [
           "list6"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "REM\nD9DC- 20 A6 D9 JSR $D9A6\nD9DF- F0 B7    BEQ $D998\n\nDATA\nD995- 20 A3 D9 JSR $D9A3\nD998- 98       TYA\nD999- 18       CLC\nD99A- 65 B8    ADC $B8\nD99C- 85 B8    STA $B8\nD99E- 90 02    BCC $D9A2\nD9A0- E6 B9    INC $B9\nD9A2- 60       RTS",
+            "reason": "REM and DATA head separate routines. Every instruction has its own address."
+          }
+        ]
       },
       "goto-token-scan": {
         "region": "fig1",
@@ -351,7 +379,14 @@
           "10 DATA A,\"B:C\",D:PRINT \"EF\"",
           "20 DATA X,\"YZ"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 DATA A,\"B:C\",D:PRINT \"EF\"\n20 DATA X,\"YZ",
+            "reason": "Line 20 starts a separate DATA statement. The quoted colon on line 10 is inside a data item."
+          }
+        ]
       },
       "delimiter-tests": {
         "region": "smallflow",
@@ -361,7 +396,14 @@
           "CMP $0E",
           "BEQ $D9A9"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "LDA ($B8),Y\nBEQ $D9A2\nCMP $0E\nBEQ $D9A9",
+            "reason": "The two conditional branches each follow a separate load or compare instruction."
+          }
+        ]
       }
     },
     "0007": {
@@ -856,7 +898,14 @@
         "items": [
           "ex"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "300 ; 숫자가 나오면 GOTO로 처리\nGOTO 300 ; GOTO로 처리\nEC=EC+1 ; LET 명령으로 처리",
+            "reason": "The bare line number, explicit GOTO and assignment each illustrate a different input form with its own annotation."
+          }
+        ]
       },
       "screen": {
         "items": [
@@ -868,13 +917,27 @@
             "]LIST",
             ""
           ]
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1 A$ = \"D000<D000.FFFFM NC083 ND04A:CF NF313:E4\": FOR I = 1 TO 39: POKE 511 + I, ASC ( MID$ (A$,I)) + 128: NEXT : CALL -144\n10 ONERR EC = EC + 1: PRINT \"ERR COUNT = \";EC: PRINT : RESUME\n20 INPUT \"INPUT ONLY NUM ; \";SU\n30 PRINT SU",
+            "reason": "The loader and error-handling example use distinct numbered BASIC lines."
+          }
         ]
       },
       "run": {
         "items": [
           "run"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "]RUN10\nINPUT ONLY NUM ; LETTER\nERR COUNT = 1\n\nINPUT ONLY NUM ; ABCDEF\nERR COUNT = 2\n\nINPUT ONLY NUM ; 120\n120\n\n]",
+            "reason": "Each input prompt and response is followed by the error count or numeric result on a separate display row."
+          }
+        ]
       },
       "rom1": {
         "items": [

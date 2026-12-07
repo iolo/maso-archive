@@ -7113,3 +7113,9 @@ use separate comment headings between addressed instructions. The
 paired dumps advance by eight and sixteen bytes respectively, and
 the GOTO diagram aligns a separate byte row beneath its characters.
 All 20 June reader outputs matched after regeneration.
+
+July 1987 articles 0006 and 0016, nine interpreter and error-handling
+examples. Keep the addressed instructions, numbered BASIC statements
+and console responses. In the DATA figure the quoted colon belongs
+inside line 10, and line 20 starts another DATA statement. All 20
+July reader outputs matched after regeneration.
