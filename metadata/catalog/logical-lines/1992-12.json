@@ -275,14 +275,54 @@
           "a-list1"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "    if(bx2>(MaxX)){ bx2=MaxX; set_location(MaxX-csize+20,cury);\nbx1=curx-20; }",
+            "replacement": "    if(bx2>(MaxX)){ bx2=MaxX; set_location(MaxX-csize+20,cury); bx1=curx-20; }",
+            "reason": "The flush-left continuation completes the same declaration, call or compact branch as its preceding row."
+          },
+          {
+            "decision": "Join",
+            "match": "    if(by2>(MaxY)){ by2=MaxY; set_location(curx,MaxY-10);\nby1=cury-30; }",
+            "replacement": "    if(by2>(MaxY)){ by2=MaxY; set_location(curx,MaxY-10); by1=cury-30; }",
+            "reason": "The flush-left continuation completes the same declaration, call or compact branch as its preceding row."
+          },
+          {
+            "decision": "Join",
+            "match": "          { if(curx>=(bx1+csize/2) && b_st==1){ b_st=0;\ndrw=1; }",
+            "replacement": "          { if(curx>=(bx1+csize/2) && b_st==1){ b_st=0; drw=1; }",
+            "reason": "The flush-left continuation completes the same declaration, call or compact branch as its preceding row."
+          },
+          {
+            "decision": "Join",
+            "match": "            else if(curx<(bx1+csize/2) && b_st==0) {\nb_st=1; drw=1; }",
+            "replacement": "            else if(curx<(bx1+csize/2) && b_st==0) { b_st=1; drw=1; }",
+            "reason": "The flush-left continuation completes the same declaration, call or compact branch as its preceding row."
+          },
+          {
+            "decision": "Join",
+            "match": "          { if(drws){ getimage(bx1,by1,bx2,by2,buf);\ndrws=0; }",
+            "replacement": "          { if(drws){ getimage(bx1,by1,bx2,by2,buf); drws=0; }",
+            "reason": "The flush-left continuation completes the same declaration, call or compact branch as its preceding row."
+          }
+        ]
       },
       "a-read-one": {
         "blocks": [
           "a-read-one"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "    pp=(struct measure_plan_define huge *)farmalloc(sizeof\n(struct measure_plan_define));",
+            "replacement": "    pp=(struct measure_plan_define huge *)farmalloc(sizeof(struct measure_plan_define));",
+            "reason": "The flush-left continuation completes the same declaration, call or compact branch as its preceding row."
+          }
+        ]
       },
       "list4": {
         "blocks": [
@@ -296,6 +336,84 @@
             "decision": "Keep",
             "match": "    fprintf(outfile,\"PROJECT NAME  : %s\\n\",\\\n            data_file_header.project_name);",
             "reason": "The trailing backslash explicitly continues the source line. The next row supplies the final fprintf argument."
+          },
+          {
+            "decision": "Join",
+            "match": "                      struct measure_plan_define huge\n*next_measure_plan;",
+            "replacement": "                      struct measure_plan_define huge *next_measure_plan;",
+            "reason": "The flush-left continuation completes the same declaration, call or compact branch as its preceding row."
+          },
+          {
+            "decision": "Join",
+            "match": "            while((pr=read_one_plan(infile)) != NULL)\nplan_insert (pr);",
+            "replacement": "            while((pr=read_one_plan(infile)) != NULL) plan_insert (pr);",
+            "reason": "The flush-left continuation completes the same declaration, call or compact branch as its preceding row."
+          },
+          {
+            "decision": "Join",
+            "match": "int cmp_plan(struct measure_plan_define huge *a,struct\nmeasure_plan_define huge *b)",
+            "replacement": "int cmp_plan(struct measure_plan_define huge *a,struct measure_plan_define huge *b)",
+            "reason": "The flush-left continuation completes the same declaration, call or compact branch as its preceding row."
+          },
+          {
+            "decision": "Join",
+            "match": "    pp=(struct measure_plan_define huge *)farmalloc\n(sizeof(struct measure_plan_define));",
+            "replacement": "    pp=(struct measure_plan_define huge *)farmalloc(sizeof(struct measure_plan_define));",
+            "reason": "The flush-left continuation completes the same declaration, call or compact branch as its preceding row."
+          },
+          {
+            "decision": "Join",
+            "match": "      { c=get_word(infile,dat,'-');\n        if(c==EOF){ farfree((void far *)pp); return(NULL); }\n        if(c=='\\n') continue;\n        c=atoi((char *)dat);\n        if(c<=0 || c>99)\n          { c=get_string(infile,dat);\n            if(c==EOF){ farfree((void far *)pp);\nreturn(NULL); }",
+            "replacement": "      { c=get_word(infile,dat,'-');\n        if(c==EOF){ farfree((void far *)pp); return(NULL); }\n        if(c=='\\n') continue;\n        c=atoi((char *)dat);\n        if(c<=0 || c>99)\n          { c=get_string(infile,dat);\n            if(c==EOF){ farfree((void far *)pp); return(NULL); }",
+            "reason": "The flush-left continuation completes the same declaration, call or compact branch as its preceding row."
+          },
+          {
+            "decision": "Join",
+            "match": "        if(c<=0 || c>99)\n          { c=get_string(infile,dat);\n            if(c==EOF){ farfree((void far *)pp);\nreturn(NULL); }",
+            "replacement": "        if(c<=0 || c>99)\n          { c=get_string(infile,dat);\n            if(c==EOF){ farfree((void far *)pp); return(NULL); }",
+            "reason": "The flush-left continuation completes the same declaration, call or compact branch as its preceding row."
+          },
+          {
+            "decision": "Join",
+            "match": "        c=get_word(infile,dat,'/');\n        if(c==EOF){ farfree((void far *)pp); return(NULL); }\n        if(c=='\\n') continue;\n        c=atoi((char *)dat);\n        if(c<0 || c>9999)\n          { c=get_string(infile,dat);\n            if(c==EOF){ farfree((void far *)pp);\nreturn(NULL); }",
+            "replacement": "        c=get_word(infile,dat,'/');\n        if(c==EOF){ farfree((void far *)pp); return(NULL); }\n        if(c=='\\n') continue;\n        c=atoi((char *)dat);\n        if(c<0 || c>9999)\n          { c=get_string(infile,dat);\n            if(c==EOF){ farfree((void far *)pp); return(NULL); }",
+            "reason": "The flush-left continuation completes the same declaration, call or compact branch as its preceding row."
+          },
+          {
+            "decision": "Join",
+            "match": "        if(c<0 || c>9999)\n          { c=get_string(infile,dat);\n            if(c==EOF){ farfree((void far *)pp);\nreturn(NULL); }",
+            "replacement": "        if(c<0 || c>9999)\n          { c=get_string(infile,dat);\n            if(c==EOF){ farfree((void far *)pp); return(NULL); }",
+            "reason": "The flush-left continuation completes the same declaration, call or compact branch as its preceding row."
+          },
+          {
+            "decision": "Join",
+            "match": "        if(c<0 || c>24)\n          { c=get_string(infile,dat);\n            if(c==EOF){ farfree((void far *)pp);\nreturn(NULL); }",
+            "replacement": "        if(c<0 || c>24)\n          { c=get_string(infile,dat);\n            if(c==EOF){ farfree((void far *)pp); return(NULL); }",
+            "reason": "The flush-left continuation completes the same declaration, call or compact branch as its preceding row."
+          },
+          {
+            "decision": "Join",
+            "match": "        if(c<0 || c>60)\n          { c=get_string(infile,dat);\n            if(c==EOF){ farfree((void far *)pp);\nreturn(NULL); }",
+            "replacement": "        if(c<0 || c>60)\n          { c=get_string(infile,dat);\n            if(c==EOF){ farfree((void far *)pp); return(NULL); }",
+            "reason": "The flush-left continuation completes the same declaration, call or compact branch as its preceding row."
+          },
+          {
+            "decision": "Join",
+            "match": "          }\n        else\n          { c=get_string(infile,dat);\n            if(c==EOF){ farfree((void far *)pp);\nreturn(NULL); }",
+            "replacement": "          }\n        else\n          { c=get_string(infile,dat);\n            if(c==EOF){ farfree((void far *)pp); return(NULL); }",
+            "reason": "The flush-left continuation completes the same declaration, call or compact branch as its preceding row."
+          },
+          {
+            "decision": "Join",
+            "match": "        if(c>0 && c<=12) sensor_date.da_mon=c;\n        else\n          { c=get_string(infile,dat);\n            if(c==EOF){ farfree((void far *)pp);\nreturn(NULL); }",
+            "replacement": "        if(c>0 && c<=12) sensor_date.da_mon=c;\n        else\n          { c=get_string(infile,dat);\n            if(c==EOF){ farfree((void far *)pp); return(NULL); }",
+            "reason": "The flush-left continuation completes the same declaration, call or compact branch as its preceding row."
+          },
+          {
+            "decision": "Join",
+            "match": "            if(c==EOF){ farfree((void far *)pp);\nreturn(NULL); }",
+            "replacement": "            if(c==EOF){ farfree((void far *)pp); return(NULL); }",
+            "reason": "The flush-left continuation completes the same declaration, call or compact branch as its preceding row."
           }
         ]
       },
@@ -304,56 +422,127 @@
           "a-p208-yes-example"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "if(mouse_message(\"사각형을 그릴까요?\"))\n rectangle(x1,y1,x2,y2);\nelse if(mouse_message(\"원을 그릴까요?\"))\n circle(x1,y1,r);\nelse if(mouse_message(\"선분을 그릴까요?\"))\nline(x1,y1,x2,y2);\nelse touttextxy(x1,y1,\"아무것도 안그렸음.\",XOR_PUT);",
+            "reason": "Each mouse question is followed by the corresponding drawing command."
+          }
+        ]
       },
       "a-p209-menu-example": {
         "blocks": [
           "a-p209-menu-example"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "char sel;\nsel=mouse_3_selection(\"그릴 도형 선택\",\"(A) 사각형\",\"(B) 원\",\"(C)선분\");\nif(sel==0) return;\nelse if(sel==1) rectangle(x1,y1,x2,y2);\nelse if(sel==2) circle(x1,y1,r);\nelse if(sel==3) line(x1,y1,x2,y2);",
+            "reason": "Each selection value has its own drawing branch."
+          }
+        ]
       },
       "a-p210-list2": {
         "blocks": [
           "a-p210-list2"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "        else if(s2[i]>='A' && s2[i]<='Z' && s2[i]!=key1) { key2=s2[i];\nbreak; }",
+            "replacement": "        else if(s2[i]>='A' && s2[i]<='Z' && s2[i]!=key1) { key2=s2[i]; break; }",
+            "reason": "The flush-left continuation completes the same declaration, call or compact branch as its preceding row."
+          },
+          {
+            "decision": "Join",
+            "match": "        else if(s3[i]>='A' && s3[i]<='Z' && s3[i]!=key1 && s3[i]!=key2) {\nkey3=s3[i]; break; }",
+            "replacement": "        else if(s3[i]>='A' && s3[i]<='Z' && s3[i]!=key1 && s3[i]!=key2) { key3=s3[i]; break; }",
+            "reason": "The flush-left continuation completes the same declaration, call or compact branch as its preceding row."
+          },
+          {
+            "decision": "Join",
+            "match": "    if(bx2>(MaxX)){ bx2=MaxX; set_location(MaxX-csize+20,cury);\nbx1=curx-20; }",
+            "replacement": "    if(bx2>(MaxX)){ bx2=MaxX; set_location(MaxX-csize+20,cury); bx1=curx-20; }",
+            "reason": "The flush-left continuation completes the same declaration, call or compact branch as its preceding row."
+          }
+        ]
       },
       "a-p210-list3": {
         "blocks": [
           "a-p210-list3"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "          { if(info_x!=-1 && info_y!=-1) gload_block(info_x,info_y,\ninfo_pp);",
+            "replacement": "          { if(info_x!=-1 && info_y!=-1) gload_block(info_x,info_y,info_pp);",
+            "reason": "The flush-left continuation completes the same declaration, call or compact branch as its preceding row."
+          }
+        ]
       },
       "a-p211-progress-example": {
         "blocks": [
           "a-p211-progress-example"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "int value,dumy;\ninfo_set_range(10000);        /* 혹은 info_data_range=10000; */\ninfo_show_bar(200,250,0,1,\"Testing Info-bar\"); /* 처음 그림 */\nfor(value=0;value<=10000;value+=100)\n  { for(dumy=0;dumy<10000;dumy++)\n      { dumy++;                         /* 작업     */\n        dumy--;\n      }\n    info_show_bar(200,250,value,0,\"\");    /* 진행 표시 */\n  }\ninfo_end_bar();                         /* 표시 끝냄 */",
+            "reason": "The inner delay loop and outer progress update have distinct statement rows."
+          }
+        ]
       },
       "a-p211-data1": {
         "blocks": [
           "a-p211-data1"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "* MEASURE PLAN FILE\nPROJECT NAME : DAELIM SUBWAY PROJECT\nFILE TYPE    : MEASURE PLAN FILE\n* PLAN *\n1-1    0/2    12 13:22:17 92-03-11\n1-2    0/14    2 13:22:25 92-03-11\n1-3    0/33    4 13:22:31 92-03-11",
+            "reason": "The header fields and dated measurement records each have a row."
+          }
+        ]
       },
       "a-p211-data2": {
         "blocks": [
           "a-p211-data2"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "* MEASURE PLAN FILE\nFile Type    : MeaSure PLAN FILE\nThis is Test File File_name: aaa.pln\n* PLAN *\n1 -1  0 / 2  12  13 : 22 : 17  92 - 03 - 11 : 간격이 틀려짐\n1- 299  0/14  2 13:22:25 92-03-11 : 잘못된 데이타 299가 범위(99)를 벗어남\n\n        1-2    0/14    2 13:22:25 92-03-11",
+            "reason": "The malformed sample records occupy separate annotated rows, followed by a blank and the indented record."
+          }
+        ]
       },
       "a-p211-struct": {
         "blocks": [
           "a-p211-struct"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "                      struct measure_plan_define huge\n*next_measure_plan;",
+            "replacement": "                      struct measure_plan_define huge *next_measure_plan;",
+            "reason": "The flush-left continuation completes the same declaration, call or compact branch as its preceding row."
+          }
+        ]
       },
       "a-p211-put-prototype": {
         "blocks": [
@@ -388,7 +577,14 @@
           "a-p212-read-file"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "int read_measure_plan_file(char *filename)\n{   FILE *infile;\n    char dat[50],ch;\n    int c;\n    struct measure_plan_define huge *pr;\n\n    if(start_measure_plan) reset_measure_plan();\n    /* 기존 데이타를 지운다 */\n    infile=fopen(filename,\"rt\");\n    /* 화일 열기 */\n    if(infile==NULL){ fclose(infile); return(NULL);}\n\n    c=get_word(infile,dat,':');\n    /* ':' 나올 때까지 최초로 */\n    if(c==EOF){fclose(infile); return(0);}\n    /* 읽고 화일 끝이면 끝냄 */\n    while(1)\n      {\n        if(!strnicmp((char *)dat,\"FILE TYPE\",9))\n        /* 읽은 것의 앞부분 9바이트를 */\n          { ch=getc(infile);\n          /* 대소 구분없이 비교하여 */\n            get_string(infile,dat);\n            /* 일치하면 줄끝까지 읽어서 */\n            if(strnicmp((char *)dat,\"MEASURE\",7))\n            /* 앞부분 7바이트 비교하고 */\n              { fclose(infile); return(0); }\n              /* 맞지 않으면 끝냄 */\n          }\n        if(!strnicmp((char *)dat,\"* PLAN *\",8))\n        /* 앞부분 8바이트를 비교하여 */\n          { if((pr=read_one_plan(infile)) != NULL)\n          /* 일치하면 데이타 한 줄을 */\n              { start_measure_plan=pr;\n                /* 읽어 start_measure_plan으로 하고 */\n                start_measure_plan->next_measure_plan=NULL;\n              }             /* 데이타를 못읽었으면 끝냄 */\n            else return(0); /* 계속 데이타를 읽어서    */\n            while((pr=read_one_plan(infile)) != NULL) plan_insert (pr);\n            break;          /* 정렬하여 기억시킴      */\n          }\n        c=get_word(infile,dat,':');\n        /* ':' 나올 때까지 다시   */\n        if(c==EOF){fclose(infile); return(0);}\n        /* 읽고 화일 끝이면 끝냄   */\n      }                     /* 비교 작업 반복    */\n    fclose(infile);         /* 화일 닫기         */\n    return(1);              /* 정상적 종료       */\n}",
+            "reason": "Each explanatory comment is separately delimited beside or below the associated read, test or return."
+          }
+        ]
       }
     },
     "0012": {

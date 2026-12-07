@@ -7717,3 +7717,10 @@ within C parameter lists. The header and implementation repeat the
 same parameters but wrap at different positions. The matrix declaration
 retains its three aligned coefficient rows. Compared all 237 December
 exports with the previous reader after applying the 27 recorded joins.
+
+December 1992 article 0011, mouse controls and measurement-plan input.
+Restored 24 wraps in six exports. The abbreviated reader and full listing
+supply complementary evidence for the allocation call and the compact
+EOF branches. Kept the independently dated sample records, including the
+spacing in the malformed input example. All 237 December exports matched
+the preceding reader with only the recorded substitutions applied.
