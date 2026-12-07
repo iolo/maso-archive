@@ -114,3 +114,16 @@ lines. The nine BASIC panels of 소년 007 yield 296 lines. Every BASIC
 program in this batch has increasing line numbers. The 엑스리온 dump
 keeps its addressed rows and the printed gaps in its address sequence.
 All 176 April exports matched the generated reader text byte for byte.
+
+### April 1985 logical-line coverage pass
+
+The six remaining articles with reader code items (0004, 0006, 0024,
+0026, 0036 and 0037) bring the total to 262 exports across 29 articles.
+The MSX lesson separates numbered examples from LIST, AUTO and cassette
+command transcripts. The raster utility and game each span several
+panels. The ITESTER article retains its reports and addressed dump,
+including the right-to-left panel order on printed page 164. Assembler
+printouts in 0004, 0006 and 0024 are available as text with their printed
+columns. Extraction of standalone assembler source from those printouts
+remains a follow-up. All 262 files matched the generated reader text
+byte for byte.

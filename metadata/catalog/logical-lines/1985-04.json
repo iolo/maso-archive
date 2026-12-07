@@ -90,6 +90,64 @@
         "format": "bas"
       }
     },
+    "0004": {
+      "apple-demo": {
+        "items": [
+          "apple-demo-1"
+        ],
+        "format": "txt"
+      },
+      "z80-demo": {
+        "items": [
+          "z80-demo-1"
+        ],
+        "format": "txt"
+      },
+      "dump": {
+        "items": [
+          "dump-1"
+        ],
+        "format": "txt"
+      },
+      "spc": {
+        "items": [
+          "spc-1"
+        ],
+        "format": "bas"
+      },
+      "msx": {
+        "items": [
+          "msx-1"
+        ],
+        "format": "bas"
+      },
+      "apple": {
+        "items": [
+          "apple-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0006": {
+      "hgr": {
+        "items": [
+          "hgr-1"
+        ],
+        "format": "txt"
+      },
+      "random-basic": {
+        "items": [
+          "random-basic-1"
+        ],
+        "format": "bas"
+      },
+      "asm": {
+        "items": [
+          "asm-1"
+        ],
+        "format": "txt"
+      }
+    },
     "0007": {
       "before": {
         "items": [
@@ -308,6 +366,52 @@
         "format": "bas"
       }
     },
+    "0024": {
+      "basic": {
+        "items": [
+          "basic-1"
+        ],
+        "format": "bas"
+      },
+      "demo": {
+        "items": [
+          "demo-1"
+        ],
+        "format": "bas"
+      },
+      "run-first": {
+        "items": [
+          "run-first-1"
+        ],
+        "format": "txt"
+      },
+      "run-second": {
+        "items": [
+          "run-second-1"
+        ],
+        "format": "txt"
+      },
+      "tokens": {
+        "items": [
+          "tokens-a-1",
+          "tokens-b-1",
+          "tokens-c-1"
+        ],
+        "format": "txt"
+      },
+      "old-handler": {
+        "items": [
+          "old-handler-1"
+        ],
+        "format": "txt"
+      },
+      "new-handler": {
+        "items": [
+          "new-handler-1"
+        ],
+        "format": "txt"
+      }
+    },
     "0025": {
       "example": {
         "items": [
@@ -341,6 +445,498 @@
           "maze-end-1"
         ],
         "format": "bas"
+      }
+    },
+    "0026": {
+      "renum-list-1": {
+        "items": [
+          "renum-list-1"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          3
+        ]
+      },
+      "renum-list-4": {
+        "items": [
+          "renum-list-1"
+        ],
+        "format": "txt",
+        "item_rows": [
+          4,
+          7
+        ]
+      },
+      "renum-list-8": {
+        "items": [
+          "renum-list-1"
+        ],
+        "format": "bas",
+        "item_rows": [
+          8,
+          10
+        ]
+      },
+      "renum-list-11": {
+        "items": [
+          "renum-list-1"
+        ],
+        "format": "txt",
+        "item_rows": [
+          11,
+          11
+        ]
+      },
+      "assign": {
+        "items": [
+          "assign-1"
+        ],
+        "format": "bas"
+      },
+      "circle-line": {
+        "items": [
+          "circle-line-1"
+        ],
+        "format": "bas"
+      },
+      "var-list-1": {
+        "items": [
+          "var-list-1"
+        ],
+        "format": "txt",
+        "item_rows": [
+          1,
+          1
+        ]
+      },
+      "var-list-2": {
+        "items": [
+          "var-list-1"
+        ],
+        "format": "bas",
+        "item_rows": [
+          2,
+          7
+        ]
+      },
+      "var-list-8": {
+        "items": [
+          "var-list-1"
+        ],
+        "format": "txt",
+        "item_rows": [
+          8,
+          8
+        ]
+      },
+      "inputs": {
+        "items": [
+          "inputs-1"
+        ],
+        "format": "bas"
+      },
+      "prompt": {
+        "items": [
+          "prompt-1"
+        ],
+        "format": "txt"
+      },
+      "input-prompt": {
+        "items": [
+          "input-prompt-1"
+        ],
+        "format": "txt"
+      },
+      "three-prompts": {
+        "items": [
+          "three-prompts-1"
+        ],
+        "format": "bas"
+      },
+      "renum2-1": {
+        "items": [
+          "renum2-1"
+        ],
+        "format": "txt",
+        "item_rows": [
+          1,
+          1
+        ]
+      },
+      "renum2-2": {
+        "items": [
+          "renum2-1"
+        ],
+        "format": "bas",
+        "item_rows": [
+          2,
+          7
+        ]
+      },
+      "renum2-8": {
+        "items": [
+          "renum2-1"
+        ],
+        "format": "txt",
+        "item_rows": [
+          8,
+          8
+        ]
+      },
+      "circle-syntax": {
+        "items": [
+          "circle-syntax-1"
+        ],
+        "format": "txt"
+      },
+      "renum-repeat-1": {
+        "items": [
+          "renum-repeat-1"
+        ],
+        "format": "txt",
+        "item_rows": [
+          1,
+          1
+        ]
+      },
+      "renum-repeat-2": {
+        "items": [
+          "renum-repeat-1"
+        ],
+        "format": "bas",
+        "item_rows": [
+          2,
+          7
+        ]
+      },
+      "renum-repeat-8": {
+        "items": [
+          "renum-repeat-1"
+        ],
+        "format": "txt",
+        "item_rows": [
+          8,
+          8
+        ]
+      },
+      "fixed-color": {
+        "items": [
+          "fixed-color-1"
+        ],
+        "format": "bas"
+      },
+      "var-color": {
+        "items": [
+          "var-color-1"
+        ],
+        "format": "bas"
+      },
+      "color-input": {
+        "items": [
+          "color-input-1"
+        ],
+        "format": "bas"
+      },
+      "paint-format": {
+        "items": [
+          "paint-format-1"
+        ],
+        "format": "txt"
+      },
+      "paint-line": {
+        "items": [
+          "paint-line-1"
+        ],
+        "format": "bas"
+      },
+      "outside": {
+        "items": [
+          "outside-1"
+        ],
+        "format": "bas"
+      },
+      "defaults": {
+        "items": [
+          "defaults-1"
+        ],
+        "format": "txt"
+      },
+      "concentric": {
+        "items": [
+          "concentric-1"
+        ],
+        "format": "bas"
+      },
+      "step": {
+        "items": [
+          "step-1"
+        ],
+        "format": "txt"
+      },
+      "use-loop-1": {
+        "items": [
+          "use-loop-1"
+        ],
+        "format": "txt",
+        "item_rows": [
+          1,
+          1
+        ]
+      },
+      "use-loop-2": {
+        "items": [
+          "use-loop-1"
+        ],
+        "format": "bas",
+        "item_rows": [
+          2,
+          8
+        ]
+      },
+      "use-loop-9": {
+        "items": [
+          "use-loop-1"
+        ],
+        "format": "txt",
+        "item_rows": [
+          9,
+          9
+        ]
+      },
+      "auto-cmd": {
+        "items": [
+          "auto-cmd-1"
+        ],
+        "format": "txt"
+      },
+      "auto-first-1": {
+        "items": [
+          "auto-first-1"
+        ],
+        "format": "txt",
+        "item_rows": [
+          1,
+          1
+        ]
+      },
+      "auto-first-2": {
+        "items": [
+          "auto-first-1"
+        ],
+        "format": "bas",
+        "item_rows": [
+          2,
+          2
+        ]
+      },
+      "auto-first-3": {
+        "items": [
+          "auto-first-1"
+        ],
+        "format": "txt",
+        "item_rows": [
+          3,
+          3
+        ]
+      },
+      "x-loop-1": {
+        "items": [
+          "x-loop-1"
+        ],
+        "format": "txt",
+        "item_rows": [
+          1,
+          1
+        ]
+      },
+      "x-loop-2": {
+        "items": [
+          "x-loop-1"
+        ],
+        "format": "bas",
+        "item_rows": [
+          2,
+          8
+        ]
+      },
+      "x-loop-9": {
+        "items": [
+          "x-loop-1"
+        ],
+        "format": "txt",
+        "item_rows": [
+          9,
+          9
+        ]
+      },
+      "step-input": {
+        "items": [
+          "step-input-1"
+        ],
+        "format": "bas"
+      },
+      "cone-program-1": {
+        "items": [
+          "cone-program-1"
+        ],
+        "format": "txt",
+        "item_rows": [
+          1,
+          1
+        ]
+      },
+      "cone-program-2": {
+        "items": [
+          "cone-program-1"
+        ],
+        "format": "bas",
+        "item_rows": [
+          2,
+          7
+        ]
+      },
+      "cone-program-8": {
+        "items": [
+          "cone-program-1"
+        ],
+        "format": "txt",
+        "item_rows": [
+          8,
+          8
+        ]
+      },
+      "aspect": {
+        "items": [
+          "aspect-1"
+        ],
+        "format": "bas"
+      },
+      "draw-fill": {
+        "items": [
+          "draw-fill-1"
+        ],
+        "format": "bas"
+      },
+      "random-x": {
+        "items": [
+          "random-x-1"
+        ],
+        "format": "bas"
+      },
+      "random-y": {
+        "items": [
+          "random-y-1"
+        ],
+        "format": "bas"
+      },
+      "random-r": {
+        "items": [
+          "random-r-1"
+        ],
+        "format": "bas"
+      },
+      "random-c": {
+        "items": [
+          "random-c-1"
+        ],
+        "format": "bas"
+      },
+      "goto": {
+        "items": [
+          "goto-1"
+        ],
+        "format": "bas"
+      },
+      "screen-line": {
+        "items": [
+          "screen-line-1"
+        ],
+        "format": "bas"
+      },
+      "seed": {
+        "items": [
+          "seed-1"
+        ],
+        "format": "bas"
+      },
+      "finished-1": {
+        "items": [
+          "finished-1"
+        ],
+        "format": "txt",
+        "item_rows": [
+          1,
+          1
+        ]
+      },
+      "finished-2": {
+        "items": [
+          "finished-1"
+        ],
+        "format": "bas",
+        "item_rows": [
+          2,
+          10
+        ]
+      },
+      "finished-11": {
+        "items": [
+          "finished-1"
+        ],
+        "format": "txt",
+        "item_rows": [
+          11,
+          11
+        ]
+      },
+      "verify-short": {
+        "items": [
+          "verify-short-1"
+        ],
+        "format": "txt"
+      },
+      "verify-name": {
+        "items": [
+          "verify-name-1"
+        ],
+        "format": "txt"
+      },
+      "result": {
+        "items": [
+          "result-1"
+        ],
+        "format": "txt"
+      },
+      "loaded-1": {
+        "items": [
+          "loaded-1"
+        ],
+        "format": "txt",
+        "item_rows": [
+          1,
+          4
+        ]
+      },
+      "loaded-5": {
+        "items": [
+          "loaded-1"
+        ],
+        "format": "bas",
+        "item_rows": [
+          5,
+          13
+        ]
+      },
+      "loaded-14": {
+        "items": [
+          "loaded-1"
+        ],
+        "format": "txt",
+        "item_rows": [
+          14,
+          14
+        ]
       }
     },
     "0028": {
@@ -463,6 +1059,97 @@
       "demo": {
         "items": [
           "demo-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0036": {
+      "asm": {
+        "items": [
+          "asm-a-1",
+          "asm-b-1",
+          "asm-c-1",
+          "asm-d-1",
+          "asm-e-1",
+          "asm-f-1"
+        ],
+        "format": "txt"
+      },
+      "tool": {
+        "items": [
+          "tool-a-1",
+          "tool-b-1",
+          "tool-c-1"
+        ],
+        "format": "bas"
+      },
+      "game": {
+        "items": [
+          "game-a-1",
+          "game-b-1",
+          "game-c-1",
+          "game-d-1",
+          "game-e-1",
+          "game-f-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0037": {
+      "disasm": {
+        "items": [
+          "disasm1-1",
+          "disasm2-1",
+          "disasm3-1"
+        ],
+        "format": "txt"
+      },
+      "sample": {
+        "items": [
+          "sample-1"
+        ],
+        "format": "bas"
+      },
+      "class-report": {
+        "items": [
+          "class-report-1",
+          "class-report-end-1"
+        ],
+        "format": "txt"
+      },
+      "personal-report": {
+        "items": [
+          "personal-reports-1",
+          "personal-report-end-1"
+        ],
+        "format": "txt"
+      },
+      "dump": {
+        "items": [
+          "dump158a-1",
+          "dump158b-1",
+          "dump159a-1",
+          "dump159b-1",
+          "dump160a-1",
+          "dump160b-1",
+          "dump161a-1",
+          "dump161b-1",
+          "dump162a-1",
+          "dump162b-1",
+          "dump163a-1",
+          "dump163b-1",
+          "dump164b-1",
+          "dump164a-1",
+          "dump165a-1",
+          "dump165b-1"
+        ],
+        "format": "txt"
+      },
+      "itester": {
+        "items": [
+          "itester1-1",
+          "itester2-1",
+          "itester3-1"
         ],
         "format": "bas"
       }
