@@ -23,9 +23,16 @@ def inventory():
                 code_regions = [r['id'] for r in source['regions'] if r['kind'] == 'code']
                 groups = {}
                 outside = []
+                panels = []
                 if medium == 'pdf':
                     a = read(mapping.with_name('article.json'))
                     d = read(mapping.with_name('corrections.json'))
+                    for path in [mapping.with_name('corrections.json'),
+                                 *sorted(mapping.parent.glob('segments/*/corrections.json'))]:
+                        records = d if path.parent == mapping.parent else read(path)
+                        for panel in records.get('source_listing_panels', []):
+                            panels.append(dict(index=str(path.relative_to(mapping.parent)),
+                                               region=panel['region_id'], sha256=panel['scan']['sha256']))
                     owners = set()
                     for g in d.get('listing_groups', []):
                         name = g.get('listing_id') or g.get('id') or g['group_id']
@@ -37,7 +44,7 @@ def inventory():
                         groups[name] = 'selected' if name in selected.get(key, {}) else 'pending'
                     outside = [b['id'] for b in a['blocks'] if b['kind'] == 'code' and b['id'] not in owners]
                 yield dict(medium=medium, volume=volume.name, article=key, map=str(mapping.relative_to(ROOT)),
-                           code_regions=code_regions, pdf_groups=groups, code_blocks_without_direct_group_link=outside)
+                           code_regions=code_regions, pdf_groups=groups, source_listing_panels=panels, code_blocks_without_direct_group_link=outside)
 
 
 if __name__ == '__main__':
