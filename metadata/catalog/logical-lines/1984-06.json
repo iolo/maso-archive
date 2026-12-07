@@ -3832,6 +3832,17 @@
         "joins": []
       },
       "usr-listing": {}
+    },
+    "0028": {
+      "step-switch-display": {
+        "blocks": [
+          "step-test-table"
+        ],
+        "block_kind": "prose",
+        "excerpt": "어드레스\t데이터\n0001\t00\n0002\t00\n0000\tC3\n⋮\n",
+        "format": "txt",
+        "joins": []
+      }
     }
   },
   "volume": "1984-06"

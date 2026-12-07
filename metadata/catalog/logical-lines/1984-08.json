@@ -4295,6 +4295,27 @@
       "shape-table2-monitor": {
         "format": "txt",
         "joins": []
+      },
+      "one-shape-address-table": {
+        "blocks": [
+          "opening-shape-table-131-figure10-relative-address-table-cells-1-p131r26",
+          "opening-shape-table-131-figure10-relative-address-table-cells-2-p131r27",
+          "opening-shape-table-131-figure10-relative-address-table-cells-3-p131r28"
+        ],
+        "block_kind": "prose",
+        "format": "txt",
+        "joins": []
+      },
+      "two-shape-address-table": {
+        "blocks": [
+          "opening-shape-table-132-figure12-two-shape-address-table-cells-1-p132r07",
+          "opening-shape-table-132-figure12-two-shape-address-table-cells-2-p132r08",
+          "opening-shape-table-132-figure12-two-shape-address-table-cells-3-p132r09",
+          "opening-shape-table-132-figure12-two-shape-address-table-cells-4-p132r10"
+        ],
+        "block_kind": "prose",
+        "format": "txt",
+        "joins": []
       }
     },
     "0023": {

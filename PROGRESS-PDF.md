@@ -5229,3 +5229,16 @@ January 1988 article 0002. The patch table in prose block
 `a-patch-table` now has a plain-text export. Its hexadecimal offsets
 60, 68 and 70 advance by the eight cells on each row. Keep both breaks.
 See the [article evidence](archive/pdf/1988-01/restoration/whole-issue/articles/0002/article.json).
+
+June 1984 article 0028. Keep the three successive STEP-switch displays
+in printed order, 0001, 0002, 0000. The surrounding text identifies the
+instruction as JP 0000H. The return to 0000 is the point of the example.
+The export retains the address/data heading and the vertical ellipsis.
+See the [STEP test](archive/pdf/1984-06/restoration/whole-issue/articles/0028/article.json).
+
+August 1984 article 0019, figures 10 and 12, printed pages 131–132.
+The one-shape and two-shape tables have one row per relative address,
+0000–0009 and 0000–0010 hexadecimal respectively. Keep every row break,
+including across the archived block divisions. Spaces within addresses
+and arrows in value cells belong to the restored text and are preserved
+in both exports. See the [shape tables](archive/pdf/1984-08/restoration/whole-issue/articles/0019/article.json).
