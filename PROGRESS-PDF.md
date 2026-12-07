@@ -5359,3 +5359,11 @@ The four print APIs each start with a return type and function name.
 Join the two wrapped parameter declarations in the last two signatures,
 keeping the breaks between APIs. Both exports use the
 [restored prose blocks](archive/pdf/1993-03/restoration/whole-issue/articles/0014/article.json).
+
+The collection inventory now records shared region IDs between PDF listing
+groups and catalog exports built from named blocks. Of 449 groups lacking
+a same-name catalog entry, 192 have at least one such link. For November
+1983 article 0003 all seven groups resolve this way, including the left
+and right machine-dump regions represented by one export. A shared region
+identifies where to compare the texts. It cannot establish coverage of
+every row when a region contains several examples.
