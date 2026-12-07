@@ -10017,3 +10017,9 @@ monitor and assembly examples. In the global editor the two menu rows
 are separate ASC strings with a DFB $8D carriage return between them.
 All three search-and-replace transcripts reproduce that break. The May
 reader export matched the preceding build.
+
+May 1985 articles 0001, 0018 and 0022. Verified 1,313 boundaries in
+the Applesoft Global Editor and two checksum routines. The monitor
+routine places three entry labels on separate rows. The Apple routine
+ends with two labeled address prompts, each followed by its own DFB 0
+terminator. The May reader export matched its preceding build.
