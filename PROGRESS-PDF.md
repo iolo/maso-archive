@@ -10035,3 +10035,9 @@ register-table program, both conversion result displays, the assembler
 symbol report and the corrected transfer listing. Each conversion has
 a corresponding PRINT, and the transfer addresses advance by instruction
 width. The June reader export matched the preceding build byte for byte.
+
+June 1985 articles 0002, 0003, 0004, 0028, 0033 and 0034. Verified
+consecutive assembler source ordinals across six listings (2,369 source
+rows). Articles 0033 and 0034 each contain one additional row of object
+bytes belonging to the preceding statement. The reader export matched
+the preceding June build byte for byte.

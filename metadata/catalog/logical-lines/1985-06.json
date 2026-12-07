@@ -13,7 +13,8 @@
           "prefix": "[A-F0-9]{4}:(?:[A-F0-9]{2}(?: [A-F0-9]{2}){0,2})? +(?P<ordinal>\\d+)(?: |$)",
           "first": 1,
           "rows": 113
-        }
+        },
+        "boundary_review": "Keep the breaks between assembler source rows. Each has its own consecutive printed ordinal from 1 through 113."
       },
       "dump-a-1": {
         "items": [
@@ -122,7 +123,8 @@
         },
         "omit_rows": [
           "----- NEXT OBJECT FILE NAME IS ALEII"
-        ]
+        ],
+        "boundary_review": "Keep the breaks between assembler source rows. Each has its own consecutive printed ordinal from 1 through 320."
       },
       "hello-corrected": {
         "format": "bas",
@@ -163,7 +165,8 @@
           "source_column": 20,
           "first": 0,
           "rows": 966
-        }
+        },
+        "boundary_review": "Keep the breaks between assembler source rows. Each has its own consecutive printed ordinal from 0 through 965."
       }
     },
     "0006": {
@@ -690,7 +693,8 @@
           "SOURCE FILE: BASIC MONITOR",
           "----- NEXT OBJECT FILE NAME IS BASIC MONITOR.OBJ0",
           "### SUCCESSFUL ASSEMBLY: NO ERRORS"
-        ]
+        ],
+        "boundary_review": "Keep the breaks between assembler source rows. Each has its own consecutive printed ordinal from 1 through 430."
       },
       "demo-1-1": {
         "items": [
@@ -1247,7 +1251,8 @@
           "rows": 265,
           "continuation_pattern": "[A-F0-9]{4}:[A-F0-9]{2}(?: [A-F0-9]{2}){0,2}",
           "object_continuations": 1
-        }
+        },
+        "boundary_review": "Keep the breaks between assembler source rows. Each has its own consecutive printed ordinal from 1 through 265. One additional addressed row continues the object bytes of the preceding statement."
       },
       "symbol-report": {
         "items": [
@@ -1291,7 +1296,8 @@
           "rows": 275,
           "continuation_pattern": "[A-F0-9]{4}:[A-F0-9]{2}(?: [A-F0-9]{2}){0,2}",
           "object_continuations": 1
-        }
+        },
+        "boundary_review": "Keep the breaks between assembler source rows. Each has its own consecutive printed ordinal from 1 through 275. One additional addressed row continues the object bytes of the preceding statement."
       },
       "example1-1": {
         "items": [
