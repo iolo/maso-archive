@@ -8,7 +8,7 @@ from tempfile import NamedTemporaryFile
 import json
 
 from tools.export_april_1984_logical_lines import logical_text
-from tools.export_pdf_logical_lines import checksum_basic_source, forth_definition_source, indexed_fortran_source, numbered_rem_source, scan_assembly_source
+from tools.export_pdf_logical_lines import apply_joins, checksum_basic_source, forth_definition_source, indexed_fortran_source, numbered_rem_source, scan_assembly_source
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -452,6 +452,33 @@ def reader_inventory(data, projection):
                         continue
                     offsets = [m.start() for m in re.finditer(re.escape(replacement), text)]
                     locations.append(dict(join_index=index, start_chars=offsets))
+                if (field == 'joins' and len(locations) < len(joins) and recipe.get('annotation_suffixes')
+                        and recipe.get('blocks') == listing['blocks']):
+                    physical = ''.join(block_text(blocks[i]) for i in recipe['blocks'])
+                    try:
+                        joined = apply_joins(physical, recipe, filename)
+                        replayed = logical_text([{'text': joined}], recipe)
+                    except ValueError:
+                        # Other recipes may require an earlier block transformation.
+                        replayed = None
+                    if replayed == text:
+                        located = {entry['join_index'] for entry in locations}
+                        for index, join in enumerate(joins):
+                            replacement = join['replacement']
+                            if index in located or not replacement or joined.count(replacement) != 1:
+                                continue
+                            row = next(line for line in joined.splitlines() if replacement in line)
+                            for suffix_index, annotation in enumerate(recipe['annotation_suffixes']):
+                                suffix = annotation if isinstance(annotation, str) else annotation['suffix']
+                                if not row.endswith(suffix):
+                                    continue
+                                command = row.removesuffix(suffix)
+                                rows = text.splitlines()
+                                if command and rows.count(command) == 1:
+                                    locations.append(dict(join_index=index, annotation_index=suffix_index,
+                                                          export_row=rows.index(command) + 1,
+                                                          joined_row_column=row.index(replacement)))
+                                    break
                 if locations:
                     record[f'catalog_{field}'] = locations
             if isinstance(recipe.get('boundaries'), list):

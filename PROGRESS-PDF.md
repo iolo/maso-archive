@@ -10568,3 +10568,11 @@ row. In the March listing, repeated drawing calls at different
 ordinals have identical text. Replayed all three listings from their
 restored blocks and verified the complete 35-, 441- and 1,415-row
 exports. The standalone join-list check has 23 entries left.
+
+January 1988 articles 0009 and 0016, pages 58 and 60–63. Traced nine
+standalone joins through the removal of printed annotations. The two
+joins in the INT example reconstruct a Korean explanation beside
+B=INT(ABS(E)). Its reader location identifies the associated command,
+and its annotation index preserves the text that contained the wrap.
+Verified each complete export by replaying the joins and removing the
+cataloged suffixes. The standalone join-list check has 14 entries left.
