@@ -143,6 +143,8 @@ def apple_assembler_source(text, rows):
     lines = []
     for row in rows:
         kind = row['row_kind']
+        if kind == 'visual-blank' and row['text'] == '\n':
+            continue
         if kind in ('source-file-header', 'object-file-header'):
             continue
         _, object_bytes, number, label, opcode, operand, comment = row['text'].removesuffix('\n').split('\t')
@@ -156,6 +158,24 @@ def apple_assembler_source(text, rows):
             lines.append(comment)
         else:
             lines.append('\t'.join((label, opcode, operand, comment)).rstrip('\t'))
+    return '\n'.join(lines) + '\n'
+
+
+def indexed_assembly_columns(text, rows, cycle_table):
+    if ''.join(row['text'] for row in rows) != text:
+        raise ValueError('Indexed assembly columns differ from the printout')
+    lines = []
+    for row in rows:
+        kind = row['row_kind']
+        if cycle_table and kind in ('cycle-column-header', 'cycle-or-loop-annotation', 'loop-annotation'):
+            continue
+        if kind not in ('numbered', 'numbered-blank'):
+            raise ValueError(f'Unexpected source row: {row["line_id"]}')
+        fields = row['text'].removesuffix('\n').split('\t')
+        if len(fields) != (6 if cycle_table else 7) or int(fields[0]) != row['printed_line']:
+            raise ValueError(f'Unexpected assembler columns: {row["line_id"]}')
+        source = fields[1:4] if cycle_table else fields[3:]
+        lines.append('\t'.join(source).rstrip('\t'))
     return '\n'.join(lines) + '\n'
 
 
@@ -307,6 +327,9 @@ def export(plan, output, reader=None):
                 if not ids or len(ids) != len(set(ids)):
                     raise ValueError(f'Expected distinct source blocks: {group}')
                 text = apply_joins(''.join(blocks[block_id] for block_id in ids), spec, group)
+                if 'assembly_columns' in spec:
+                    rows = [r for r in corrections['listing_line_index'] if r['listing_id'] == group]
+                    text = indexed_assembly_columns(text, rows, spec['assembly_columns'] == 'cycles')
                 if 'apple_assembler_group' in spec:
                     rows = [r for r in corrections['listing_line_index']
                             if r['listing_id'] == spec['apple_assembler_group']]

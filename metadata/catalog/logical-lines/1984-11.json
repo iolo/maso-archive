@@ -1174,6 +1174,118 @@
         "format": "txt",
         "joins": []
       }
+    },
+    "0002": {
+      "a-routine-example": {
+        "blocks": [
+          "a-routine-example"
+        ],
+        "format": "asm",
+        "joins": [],
+        "assembly_columns": "cycles"
+      },
+      "a-routine-example-printout": {
+        "blocks": [
+          "a-routine-example"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-basic-example": {
+        "format": "bas",
+        "boundaries": {
+          "a:basic-example:n1000": [
+            "",
+            "",
+            ""
+          ],
+          "a:basic-example:n1010": [
+            "",
+            ""
+          ],
+          "a:basic-example:n1020": [
+            ""
+          ],
+          "a:basic-example:n1030": [
+            ""
+          ],
+          "a:basic-example:n1040": [
+            ""
+          ],
+          "a:basic-example:n1050": [
+            ""
+          ],
+          "a:basic-example:n1060": [
+            ""
+          ],
+          "a:basic-example:n1070": [
+            ""
+          ]
+        },
+        "layout_rows": {
+          "a:basic-example:r008": ""
+        }
+      },
+      "a-goodmusic-listing": {
+        "blocks": [
+          "a-goodmusic-listing"
+        ],
+        "format": "asm",
+        "joins": [],
+        "apple_assembler_group": "a-goodmusic-listing"
+      },
+      "a-goodmusic-listing-printout": {
+        "blocks": [
+          "a-goodmusic-listing"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-timing-analysis": {
+        "blocks": [
+          "b-timing-analysis"
+        ],
+        "format": "asm",
+        "joins": [],
+        "assembly_columns": "cycles"
+      },
+      "b-timing-analysis-printout": {
+        "blocks": [
+          "b-timing-analysis"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-organ-shape-listing": {
+        "blocks": [
+          "b-organ-shape-listing"
+        ],
+        "format": "asm",
+        "joins": [],
+        "assembly_columns": "z80"
+      },
+      "b-organ-shape-listing-printout": {
+        "blocks": [
+          "b-organ-shape-listing"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "c-organ-performance-listing": {
+        "blocks": [
+          "c-organ-performance-listing"
+        ],
+        "format": "asm",
+        "joins": [],
+        "assembly_columns": "z80"
+      },
+      "c-organ-performance-listing-printout": {
+        "blocks": [
+          "c-organ-performance-listing"
+        ],
+        "format": "txt",
+        "joins": []
+      }
     }
   }
 }

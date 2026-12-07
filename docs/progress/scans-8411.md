@@ -477,3 +477,14 @@ instruction columns while the Korean annotation continues in a third. The
 last four rows are exported together as a diagram, preserving that alignment.
 Both text exports matched the reader projection. All 17 native code blocks
 of the feature now have a reader disposition.
+
+### November machine-music feature · six native code blocks
+
+Eleven exports cover the BASIC demo, five assembly sources and their five
+printouts. All eight BASIC statements matched the indexed logical readings
+after eleven joins. Source extraction preserved 1,111 assembly rows,
+including the numbered blank in the speaker routine. The two timing tables
+retain both cycle columns and the Korean loop annotations in their printouts.
+The two organ programs contain 503 and 421 source rows. All source fields
+were compared with the printouts and all eleven files matched the reader
+projection. Assembly, runtime and clipboard checks were not run in this pass.
