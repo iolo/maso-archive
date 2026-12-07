@@ -127,3 +127,12 @@ printouts in 0004, 0006 and 0024 are available as text with their printed
 columns. Extraction of standalone assembler source from those printouts
 remains a follow-up. All 262 files matched the generated reader text
 byte for byte.
+
+The assembler follow-up recovered six standalone source listings from
+0004, 0006 and 0024. The token table spans three panels with 61 rows
+of additional object bytes. The QA example ends with two such rows
+for the string literal. The archive retains those bytes and the original
+ordinal gaps. The old IF handler retains its blank separator. In the
+Apple bell demo the source operand is printed as #$04 beside object
+bytes A2 05. The source export preserves #$04. All 262 reader entries
+matched their generated files after extraction.

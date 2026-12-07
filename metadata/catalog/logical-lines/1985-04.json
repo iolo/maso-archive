@@ -95,13 +95,24 @@
         "items": [
           "apple-demo-1"
         ],
-        "format": "txt"
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "(?:[0-9A-F]{4}:(?:[0-9A-F]{2}(?: [0-9A-F]{2}){0,2})?)? +(?P<ordinal>\\d+) ",
+          "first": 1,
+          "rows": 9
+        }
       },
       "z80-demo": {
         "items": [
           "z80-demo-1"
         ],
-        "format": "txt"
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d{4}) [0-9A-F]{4} (?:[0-9A-F]{2}(?: [0-9A-F]{2}){0,2})?",
+          "first": 1,
+          "rows": 9,
+          "source_column": 20
+        }
       },
       "dump": {
         "items": [
@@ -133,7 +144,12 @@
         "items": [
           "hgr-1"
         ],
-        "format": "txt"
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d+) ",
+          "first": 1,
+          "rows": 6
+        }
       },
       "random-basic": {
         "items": [
@@ -145,7 +161,18 @@
         "items": [
           "asm-1"
         ],
-        "format": "txt"
+        "format": "asm",
+        "omit_rows": [
+          "SOURCE FILE: QA",
+          "----- NEXT OBJECT FILE NAME IS QA.OBJ0"
+        ],
+        "scan_assembly_columns": {
+          "prefix": "(?:[0-9A-F]{4}:(?:[0-9A-F]{2}(?: [0-9A-F]{2}){0,2})?)? +(?P<ordinal>\\d+) ",
+          "first": 1,
+          "rows": 32,
+          "object_continuations": 2,
+          "continuation_pattern": "[0-9A-F]{4}:[0-9A-F]{2}(?: [0-9A-F]{2}){0,2}"
+        }
       }
     },
     "0007": {
@@ -397,13 +424,39 @@
           "tokens-b-1",
           "tokens-c-1"
         ],
-        "format": "txt"
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "(?:[0-9A-F]{4}:(?:[0-9A-F]{2}(?: [0-9A-F]{2}){0,2})?)? +(?P<ordinal>\\d+) ",
+          "first": 422,
+          "rows": 113,
+          "missing_ordinals": [
+            427
+          ],
+          "object_continuations": 61,
+          "continuation_pattern": "[0-9A-F]{4}:[0-9A-F]{2}(?: [0-9A-F]{2}){0,2}"
+        }
       },
       "old-handler": {
         "items": [
           "old-handler-1"
         ],
-        "format": "txt"
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "(?:[0-9A-F]{4}:(?:[0-9A-F]{2}(?: [0-9A-F]{2}){0,2})?)? +(?P<ordinal>\\d+) ",
+          "first": 1682,
+          "rows": 14,
+          "keep_blank_rows": true,
+          "missing_ordinals": [
+            1690,
+            1691,
+            1692,
+            1693,
+            1694,
+            1695,
+            1696,
+            1699
+          ]
+        }
       },
       "new-handler": {
         "items": [

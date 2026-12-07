@@ -415,19 +415,28 @@ def project_numbered_panels(spec, corrections, folder):
 def scan_assembly_source(text, layout):
     statements = []
     continuations = 0
+    ordinal = layout['first']
+    source_rows = 0
+    continuation_pattern = layout.get('continuation_pattern', r'     [0-9A-F]{4} (?:[0-9A-F]{2}){1,4}')
     for row in text.splitlines():
-        if layout.get('object_continuations') and re.fullmatch(r'     [0-9A-F]{4} (?:[0-9A-F]{2}){1,4}', row):
+        if not row and layout.get('keep_blank_rows'):
+            statements.append(row)
+            continue
+        if layout.get('object_continuations') and re.fullmatch(continuation_pattern, row):
             continuations += 1
             continue
         prefix = re.match(layout['prefix'], row)
-        ordinal = layout['first'] + len(statements) * layout.get('step', 1)
+        while ordinal in layout.get('missing_ordinals', []):
+            ordinal += layout.get('step', 1)
         if prefix is None or int(prefix['ordinal']) != ordinal:
             raise ValueError(f'Unexpected assembly columns at ordinal {ordinal}: {row}')
         start = layout.get('source_column', prefix.end())
         if row[prefix.end():start].strip() or prefix.end() > start:
             raise ValueError(f'Unexpected assembly gutter at ordinal {ordinal}: {row}')
         statements.append(row[start:])
-    if len(statements) != layout['rows'] or continuations != layout.get('object_continuations', 0):
+        source_rows += 1
+        ordinal += layout.get('step', 1)
+    if source_rows != layout['rows'] or continuations != layout.get('object_continuations', 0):
         raise ValueError('Assembly printout extent changed')
     return '\n'.join(statements) + '\n'
 
