@@ -14771,6 +14771,200 @@
           }
         ]
       }
+    },
+    "0032": {
+      "superleague-through-1870": {
+        "anchor": "opening-explanation",
+        "format": "bas",
+        "joins": [],
+        "panels": [
+          {
+            "region": "sl216-code-left",
+            "segment": "opening",
+            "sha256": "02a19d9aa229fd7fbbd8719d8b7d7e2524842d5d1514a91c27f6f2c396c29d70",
+            "lines": [
+              "10 ' The name of this game is",
+              "20 ' [[ FOOT-BALL GAME ]].",
+              "30 ' This game is for",
+              "40 ' two player.",
+              "50 ' Created by  Lee,Youngsup.",
+              "60 ' Hanyang University",
+              "70 ' Electric Communication.",
+              "80 ' Thank you for using",
+              "90 ' my programm. (1984.7.7)",
+              "1000 SCREEN0,0,0",
+              "1010 CLS",
+              "1020 BEEP",
+              "1030 CGINIT",
+              "1040 PRINTCHR$(22)",
+              "1050 PLAY200",
+              "1060 PLAY\"V12O5\"",
+              "1070 LOCATE0,0",
+              "1080 PRINT\"WAIT MOMENT\"",
+              "1090 RESTORE6140"
+            ]
+          },
+          {
+            "region": "sl216-code-right",
+            "segment": "opening",
+            "sha256": "0dc554b25276f1ba567f533cde32b21e6548bd43b6a06cb3bf40453beabed7fe",
+            "lines": [
+              "1100 GOSUB6030:REM DEF CHA.",
+              "1110 GOSUB2780:REM INIT 1",
+              "1120 GOSUB4580:REM LP & RP",
+              "1130 GOSUB4450:REM ARRAY IN",
+              "1140 GOSUB3830:REM INIT 2",
+              "1150 GOSUB2440:REM SCREN DSN",
+              "1160 GOSUB2320:REM N.S.T",
+              "1170 GOSUB4370:REM INIT 3",
+              "1180 PLAY1000",
+              "1190 RESTORE3820",
+              "1200 LOCATE21,0",
+              "1210 PRINTUSING\"#:#\";SL,SR",
+              "1220 GOSUB2280:REM PADDLE PR",
+              "1230 GOSUB2160:REM BALL 1",
+              "1240 GOSUB2200:REM KICK OFF",
+              "1250 REM && TIME PRINT",
+              "1260 LOCATE27,0:PRINTT;",
+              "1270 REM && KEY SCAN"
+            ]
+          },
+          {
+            "region": "sl217-code-left",
+            "segment": "opening",
+            "sha256": "b80484c1455192d2f6609f9ea9d14f2a805f7e222dbb995dc4bbea72951e03f7",
+            "lines": [
+              "1280 O=INP(&H8002)",
+              "1290 P=INP(&H8009)",
+              {
+                "rows": [
+                  "1300 IFO=223ANDL<8THENLOCATE5,L:",
+                  "PRINT\" \";:LOCATE21,L:PRINT\" \";:L",
+                  "=L+1:GOSUB1350"
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "1310 IFO=191ANDL>2THENLOCATE5,L+",
+                  "6:PRINT\" \";:LOCATE21,L+6:PRINT\"",
+                  "\";:L=L-1:GOSUB1350"
+                ],
+                "separators": [
+                  "",
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "1320 IFP=223ANDR<8THENLOCATE10,R",
+                  ":PRINT\" \";:LOCATE26,R:PRINT\" \";:",
+                  "R=R+1:GOSUB1360"
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "1330 IFP=191ANDR>2THENLOCATE10,R",
+                  "+6:PRINT\" \";:LOCATE26,R+6:PRINT\"",
+                  "\";:R=R-1:GOSUB1360"
+                ],
+                "separators": [
+                  "",
+                  " "
+                ]
+              },
+              "1340 GOTO1380",
+              "1350 LOCATE5,L:PRINTL$:RETURN",
+              "1360 LOCATE10,R:PRINTR$:RETURN",
+              "1370 REM && NEW COORDINATE",
+              "1380 BW=BX+IN(DR,1)",
+              "1390 BZ=BY+IN(DR,2)",
+              "1400 B$=SCRN$(BW,BZ,1)",
+              "1410 C$=SCRN$(BW,BY,1)",
+              "1420 IFC$=\"▯\"THENB$=C$",
+              "1430 IFC$=\"▣\"THENB$=C$",
+              "1440 IFASC(B$)<&H80THEN2100",
+              "1450 READC$",
+              {
+                "rows": [
+                  "1455 IFC$=\"E\"RESTORE3820:GOTO145",
+                  "0"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "1460 PLAYC$",
+              "1470 BB=ASC(B$)-&H7F",
+              {
+                "rows": [
+                  "1480 ONBBGOTO1520,1520,1500,1520",
+                  ",1520,1610,1520,1520,1810,1520,1",
+                  "540,1560,1580,1600"
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              "1490 REM && UP,DOWN BOUDARY",
+              "1500 DR=5-DR:GOTO1380",
+              "1510 REM && LB,RB,LP,RP",
+              "1520 DR=LR(DR):GOTO1380",
+              "1530 REM && UP-LEFT CORNER",
+              "1540 DR=4:GOTO1380",
+              "1550 REM && UP-RIGHT CORNER",
+              "1560 DR=3:GOTO1380",
+              "1570 REM && DOWN-LEFT CORNER",
+              "1580 DR=1:GOTO1380",
+              "1590 REM && DOWN-RIGHT CORNER",
+              "1600 DR=2:GOTO1380",
+              "1610 REM && GOAL-IN ONE",
+              "1620 LOCATEBX,BY:PRINT\" \"",
+              {
+                "rows": [
+                  "1630 LINE(34,4)-(61,29),PSET,4,B",
+                  "F"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "1640 IFPT>0THEN1710",
+              "1650 FORI=1TO3",
+              "1660 LOCATE20,6:PRINT\"GOAL-IN\"",
+              "1670 PLAY\"O5C5-C5C5-C5O4\"",
+              "1680 LOCATE20,6:PRINT\"       \"",
+              "1690 PLAY\"C5-C5C5-C5O5\"",
+              "1700 NEXT",
+              "1710 FORI=1TO200",
+              "1720 X=INT(RND(1)*27+34)",
+              "1730 Y=INT(RND(1)*25+4)",
+              "1740 M=INT(RND(1)*120)",
+              "1750 C=INT(RND(1)*7+1)",
+              "1760 PSET(X,Y,C):BEEPM",
+              "1770 NEXT",
+              "1780 IFPT>0THENRETURN",
+              "1790 RS=1:SR=SR+1",
+              "1800 GOTO2000",
+              "1810 REM && GOAL-IN TWO",
+              "1820 LOCATEBX,BY:PRINT\" \"",
+              "1830 LINE(2,4)-(29,29),PSET,4,BF",
+              "1840 IFPT>0THEN1910",
+              "1850 FORI=1TO3",
+              "1860 LOCATE5,6:PRINT\"GOAL-IN\"",
+              "1870 PLAY\"O5D5-D5D5-D5O4\""
+            ]
+          }
+        ]
+      }
     }
   },
   "volume": "1984-10"
