@@ -674,7 +674,17 @@
           "prefix": "[ 0-9A-F']{17}",
           "rows": 69,
           "object_continuations": 2,
-          "continuation_pattern": "[0-9A-F]{4}  [0-9A-F]{2}(?: [0-9A-F]{2}){0,3}"
+          "continuation_pattern": "[0-9A-F]{4}  [0-9A-F]{2}(?: [0-9A-F]{2}){0,3}",
+          "keep_after_physical_rows": [
+            [
+              1,
+              65
+            ],
+            [
+              67,
+              68
+            ]
+          ]
         },
         "boundaries": [
           {

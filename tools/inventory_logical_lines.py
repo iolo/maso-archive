@@ -466,7 +466,7 @@ def reader_inventory(data, projection):
         listing_recipes = {
             f"{spec.get('basename', group)}.{spec.get('format', 'bas')}": spec
             for group, spec in recipes.items()
-            if isinstance(spec, dict) and ('assembly_printout' in spec or any(isinstance(spec.get(field), list)
+            if isinstance(spec, dict) and ('scan_assembly_columns' in spec or any(isinstance(spec.get(field), list)
                                              for field in ('boundaries', 'joins', 'logical_joins', 'figure_panels', 'panels', 'items')))
         }
         if output == '1984-04' and jpeg:
@@ -504,12 +504,20 @@ def reader_inventory(data, projection):
             layout = recipe.get('scan_assembly_columns', {})
             range_field = next((field for field in ('keep_after_numbered_source_rows', 'keep_after_extracted_rows')
                                 if field in layout), None)
-            if range_field:
-                if 'assembly_printout' in recipe:
-                    report, = (entry for entry in listings if entry['file'] == recipe['assembly_printout'])
+            if range_field or 'keep_after_physical_rows' in layout:
+                report_file = recipe.get('assembly_printout')
+                if 'numbered_panels_from' in recipe:
+                    name = recipe['numbered_panels_from']
+                    report_spec = recipes[name]
+                    report_file = f"{report_spec.get('basename', name)}.{report_spec['format']}"
+                if report_file:
+                    report, = (entry for entry in listings if entry['file'] == report_file)
                     if report['blocks'] != listing['blocks']:
                         raise ValueError(f'{article_id}/{filename}: assembler report anchors differ')
                     printed = report['text']
+                    if 'numbered_panels_from' in recipe:
+                        printed = '\n'.join(line for line in printed.splitlines()
+                                            if re.match(layout['prefix'], line))
                     record['assembly_printout'] = report['file']
                 elif 'items' in recipe:
                     items = []
@@ -536,6 +544,7 @@ def reader_inventory(data, projection):
                         printed = logical_text([{'text': printed}], recipe)
                     else:
                         printed = apply_boundaries(printed, recipe.get('boundaries', []))
+            if range_field:
                 extracted = source_with_preamble(printed, layout, filename)
                 edges = len(extracted.splitlines()) - 1
                 if range_field == 'keep_after_numbered_source_rows' and layout.get('keep_blank_rows'):
@@ -549,11 +558,6 @@ def reader_inventory(data, projection):
                     raise ValueError(f'{article_id}/{filename}: numbered listing rows differ')
                 record[range_field] = spans
             if 'keep_after_physical_rows' in layout:
-                ids = listing['blocks']
-                parts = [block_text(blocks[block_id]) for block_id in ids]
-                printed = assemble_block_text(ids, parts, recipe, filename)
-                printed = apply_joins(printed, recipe, filename)
-                printed = apply_boundaries(printed, recipe.get('boundaries', []))
                 physical = scan_assembly_source(printed, layout)
                 origins = [[i] for i in range(1, len(physical.splitlines()) + 1)]
                 replay = apply_tracked_joins(physical, origins, recipe.get('logical_joins', []))

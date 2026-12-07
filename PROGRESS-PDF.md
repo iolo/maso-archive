@@ -10820,3 +10820,11 @@ to statement 56. The July 1985 token definition, October 1987 GET
 and INPUT examples, and 56 January 1988 command syntax and example
 exports each reproduce one logical row. Verified all 62 exports
 against the restored text in the collection reader audit.
+
+October 1984 article 0028 and October 1987 article 0007. Verified the
+172 editor-source boundaries against the 173 numbered statement fields
+of editor-assembly-report.txt. The report also preserves its headings
+and symbol table. In MAC1, verified 67 Keep boundaries and the Join
+after source row 66. The carriage return, line feed and dollar-sign
+terminator complete the DB operand list beginning with 'NO FILE'.
+The collection reader comparison passed for all 7,756 paper exports.

@@ -4433,7 +4433,13 @@
           "first": 0,
           "prefix": "^(?P<ordinal>\\d{4}) [0-9A-F]{4}(?: (?:[0-9A-F]{2}){0,4})?",
           "source_column": 19,
-          "rows": 173
+          "rows": 173,
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              172
+            ]
+          ]
         },
         "boundary_review": "Keep 172 internal breaks. All 173 rows match the source fields of the editor assembly report in sequence."
       }
