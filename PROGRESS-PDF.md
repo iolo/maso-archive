@@ -9601,3 +9601,10 @@ pages 52 and 53. SUB 2830 follows the incomplete condition on line
 so its leading digits alone would misclassify it as a statement. The
 other 4,211 internal breaks lead to numbered rows. All 111 October
 exports matched the preceding build.
+
+November 1984 article 0015, SINCO and Fortran function examples.
+Verified 159 Keep boundaries in 15 exports. Compiler rows 0 through
+32 match the 33 source rows after removing report columns and spacing.
+The output records give one angle per row from 0 through 360 in steps
+of 15. The function and subroutine templates place omission markers
+on either side of RETURN. All 184 November exports matched the reader.

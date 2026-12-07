@@ -244,7 +244,8 @@
           5
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 3 internal breaks. The definition, omission marker and two calls occupy separate rows."
       },
       "statement-example-2": {
         "block": "p119-statement-examples-block",
@@ -253,7 +254,8 @@
           8
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. Each row defines a separate statement function."
       },
       "function-form": {
         "block": "p119-function-form-block",
@@ -262,7 +264,8 @@
           6
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 4 internal breaks. Separate omission rows occur before and after RETURN. END terminates the example."
       },
       "function-example": {
         "block": "p119-function-example-block",
@@ -271,7 +274,8 @@
           9
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 7 internal breaks. The function header, assignments and printed omission markers occupy distinct rows."
       },
       "subroutine-form": {
         "block": "p119-subroutine-form-block",
@@ -280,7 +284,8 @@
           6
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 4 internal breaks. Separate omission rows occur before and after RETURN. END terminates the example."
       },
       "subroutine-example": {
         "block": "p120-sub-example-block",
@@ -289,7 +294,8 @@
           13
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 11 internal breaks. Three omission rows separate the subroutine END from the first call."
       },
       "compiler-printout": {
         "blocks": [
@@ -298,7 +304,8 @@
           "p121-compiler-rad-block"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 33 internal breaks. The compiler banner precedes source rows numbered 0 through 32. Each matches its fixed-form source row after column spacing is removed."
       },
       "sinco": {
         "blocks": [
@@ -312,7 +319,8 @@
         "continuations": {
           "18": "A"
         },
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 32 internal breaks. The compiler printout gives each of the 33 source rows its own sequence number, including the FORMAT continuation."
       },
       "p119-function-relation": {
         "block": "p119-function-relation-block",
@@ -321,7 +329,8 @@
           4
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 3 internal breaks. Each arrow maps a separate argument expression to X."
       },
       "p120-sub-relation": {
         "block": "p120-sub-relation-block",
@@ -330,7 +339,8 @@
           12
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 11 internal breaks. Each call has four individual argument mappings under the Calling and Called headings."
       },
       "p120-symbols-main": {
         "block": "p120-symbols-main-block",
@@ -339,7 +349,8 @@
           15
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 14 internal breaks. Each symbol and its attributes occupy a separate table row."
       },
       "p121-symbols-write": {
         "block": "p121-symbols-write-block",
@@ -348,7 +359,8 @@
           6
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 5 internal breaks. Each symbol and its attributes occupy a separate table row."
       },
       "p121-symbols-rad": {
         "block": "p121-symbols-rad-block",
@@ -357,7 +369,8 @@
           6
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 5 internal breaks. Each symbol and its attributes occupy a separate table row."
       },
       "p121-diagnostic": {
         "block": "p121-diagnostic-block",
@@ -366,7 +379,8 @@
           2
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. The line and error count precedes the available-space report."
       },
       "p121-numeric-output": {
         "block": "p121-numeric-output-block",
@@ -375,7 +389,8 @@
           26
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 25 internal breaks. The header precedes one output row for every 15-degree step from 0 through 360."
       }
     },
     "0037": {
