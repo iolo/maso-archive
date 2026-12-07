@@ -419,6 +419,24 @@ def reader_inventory(data, projection):
                         if not replacement or replacement == match:
                             continue
                         match = replacement
+                        if layout and 'ordinal' in re.compile(layout['prefix']).groupindex:
+                            source_rows = []
+                            ordinals = []
+                            for row in match.splitlines():
+                                if layout.get('continuation_pattern') and re.fullmatch(layout['continuation_pattern'], row):
+                                    continue
+                                prefix = re.match(layout['prefix'], row)
+                                if not prefix:
+                                    break
+                                ordinals.append(int(prefix['ordinal']))
+                                source_rows.append(row[layout.get('source_column', prefix.end()):])
+                            else:
+                                if ordinals and ordinals == list(range(ordinals[0], ordinals[-1] + 1)):
+                                    first, last = ordinals[0], ordinals[-1]
+                                    if first >= 1 and lines[first - 1:last] == source_rows:
+                                        passages.append(dict(first_row=first, last_row=last,
+                                                             boundary_index=index, decision='Join'))
+                                        continue
                     elif match.count('\n') < 2:
                         if match.count('\n') == 1 and match not in counts and recipe_counts[match] == 1:
                             text = listing['text']

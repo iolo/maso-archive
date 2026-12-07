@@ -1629,8 +1629,8 @@
           },
           {
             "decision": "Join",
-            "match": "                        {status = status_a; direction =\ndirection_a; lux = lux_a;};",
-            "replacement": "                        {status = status_a; direction = direction_a; lux = lux_a;};",
+            "match": "                        double lux_a)\n                        {status = status_a; direction =\ndirection_a; lux = lux_a;};",
+            "replacement": "                        double lux_a)\n                        {status = status_a; direction = direction_a; lux = lux_a;};",
             "reason": "The flush-left fragment continues the preceding parameter, argument or expression."
           },
           {

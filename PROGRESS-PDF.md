@@ -10499,3 +10499,12 @@ from numbered BASIC comments where specified. January 1988 article
 0016 contributes six dBASE command examples. The archived passages
 preserve their explanatory rows and the reader presents each command
 on its own line. All previously located passages retained their links.
+
+February, September and December 1987 and December 1992. Located the
+last 12 Join decisions in the catalog boundary-list check. Eleven
+printed-column matches preserve source text at their printed ordinal
+positions. In December 1992 article 0015 the light constructor and set
+method share an identical body. The preceding double lux_a parameter
+locates the joined constructor body at row 31 of sspace.hpp. Replayed
+the header recipe against its restored block and verified identical
+export text. The comparison added 12 reader locations.
