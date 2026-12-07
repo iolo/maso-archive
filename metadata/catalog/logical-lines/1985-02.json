@@ -3940,6 +3940,901 @@
         ],
         "format": "txt",
         "joins": []
+      },
+      "list1": {
+        "blocks": [
+          "list1-199-left",
+          "list1-199-right",
+          "list1-200-left",
+          "list1-200-right",
+          "list1-201-left",
+          "list1-201-right",
+          "list1-202-left",
+          "list1-202-middle"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "1 CLS:LIST,0:LOCATE7,10:PRINT\"==\nLOADING SHAPE ==\":PRINTCHR$(22)",
+            "replacement": "1 CLS:LIST,0:LOCATE7,10:PRINT\"== LOADING SHAPE ==\":PRINTCHR$(22)"
+          },
+          {
+            "match": "LOADING SHAPE ==\":PRINTCHR$(22)\n:PLAY\"V10\":CALL39:CALL42:CGINIT",
+            "replacement": "LOADING SHAPE ==\":PRINTCHR$(22):PLAY\"V10\":CALL39:CALL42:CGINIT"
+          },
+          {
+            "match": "20 LABEL\"S1\":WA=INT(RND(0)*6+1):\nPA=INT(RND(0)*W(Y,WA)+1):FORI=0T",
+            "replacement": "20 LABEL\"S1\":WA=INT(RND(0)*6+1):PA=INT(RND(0)*W(Y,WA)+1):FORI=0T"
+          },
+          {
+            "match": "PA=INT(RND(0)*W(Y,WA)+1):FORI=0T\nOSP:IFY(Y,C,WA,PA)=NT(I)GOTO\"S1\"",
+            "replacement": "PA=INT(RND(0)*W(Y,WA)+1):FORI=0TOSP:IFY(Y,C,WA,PA)=NT(I)GOTO\"S1\""
+          },
+          {
+            "match": "OSP:IFY(Y,C,WA,PA)=NT(I)GOTO\"S1\"\nELSENEXTI:IFG(OO,WA,PA)=1GOTO\"S1",
+            "replacement": "OSP:IFY(Y,C,WA,PA)=NT(I)GOTO\"S1\"ELSENEXTI:IFG(OO,WA,PA)=1GOTO\"S1"
+          },
+          {
+            "match": "ELSENEXTI:IFG(OO,WA,PA)=1GOTO\"S1\n\"ELSEFORI=1TOW(Y,WA):IFY(Y,C,WA,",
+            "replacement": "ELSENEXTI:IFG(OO,WA,PA)=1GOTO\"S1\"ELSEFORI=1TOW(Y,WA):IFY(Y,C,WA,"
+          },
+          {
+            "match": "\"ELSEFORI=1TOW(Y,WA):IFY(Y,C,WA,\nI)=OOGOTO\"S1\"ELSENEXTI:OP=Y(Y,C,",
+            "replacement": "\"ELSEFORI=1TOW(Y,WA):IFY(Y,C,WA,I)=OOGOTO\"S1\"ELSENEXTI:OP=Y(Y,C,"
+          },
+          {
+            "match": "I)=OOGOTO\"S1\"ELSENEXTI:OP=Y(Y,C,\nWA,PA):Y(Y,C,WA,PA)=OO",
+            "replacement": "I)=OOGOTO\"S1\"ELSENEXTI:OP=Y(Y,C,WA,PA):Y(Y,C,WA,PA)=OO"
+          },
+          {
+            "match": "30 G(OO,WA,PA)=1:G(OP,WA,PA)=0:I\nFOP=0RETURNELSEFORI=1TOW(Y,WW):I",
+            "replacement": "30 G(OO,WA,PA)=1:G(OP,WA,PA)=0:IFOP=0RETURNELSEFORI=1TOW(Y,WW):I"
+          },
+          {
+            "match": "FOP=0RETURNELSEFORI=1TOW(Y,WW):I\nFY(Y,C,WW,I)=OPTHENOO=OP:GOTO\"S1",
+            "replacement": "FOP=0RETURNELSEFORI=1TOW(Y,WW):IFY(Y,C,WW,I)=OPTHENOO=OP:GOTO\"S1"
+          },
+          {
+            "match": "FY(Y,C,WW,I)=OPTHENOO=OP:GOTO\"S1\n\"ELSENEXTI:IFG(OP,WW,PP)=1GOSUB\"",
+            "replacement": "FY(Y,C,WW,I)=OPTHENOO=OP:GOTO\"S1\"ELSENEXTI:IFG(OP,WW,PP)=1GOSUB\""
+          },
+          {
+            "match": "\"ELSENEXTI:IFG(OP,WW,PP)=1GOSUB\"\nS2\":OO=OP:GOTO\"S1\"ELSEY(Y,C,WW,P",
+            "replacement": "\"ELSENEXTI:IFG(OP,WW,PP)=1GOSUB\"S2\":OO=OP:GOTO\"S1\"ELSEY(Y,C,WW,P"
+          },
+          {
+            "match": "S2\":OO=OP:GOTO\"S1\"ELSEY(Y,C,WW,P\nP)=OP:G(OP,WW,PP)=1:RETURN",
+            "replacement": "S2\":OO=OP:GOTO\"S1\"ELSEY(Y,C,WW,PP)=OP:G(OP,WW,PP)=1:RETURN"
+          },
+          {
+            "match": "40 LABEL\"S2\":FORI=1TOLEN(X$(OP,3\n))/2:YA=VAL(MID$(X$(OP,3),2*I-1,",
+            "replacement": "40 LABEL\"S2\":FORI=1TOLEN(X$(OP,3))/2:YA=VAL(MID$(X$(OP,3),2*I-1,"
+          },
+          {
+            "match": "))/2:YA=VAL(MID$(X$(OP,3),2*I-1,\n1)):C$=MID$(X$(OP,3),2*I,1):IFVA",
+            "replacement": "))/2:YA=VAL(MID$(X$(OP,3),2*I-1,1)):C$=MID$(X$(OP,3),2*I,1):IFVA"
+          },
+          {
+            "match": "1)):C$=MID$(X$(OP,3),2*I,1):IFVA\nL(C$)=0THENCA=ASC(C$)-55ELSECA=V",
+            "replacement": "1)):C$=MID$(X$(OP,3),2*I,1):IFVAL(C$)=0THENCA=ASC(C$)-55ELSECA=V"
+          },
+          {
+            "match": "L(C$)=0THENCA=ASC(C$)-55ELSECA=V\nAL(C$)",
+            "replacement": "L(C$)=0THENCA=ASC(C$)-55ELSECA=VAL(C$)"
+          },
+          {
+            "match": "50 IFY(YA,CA,WW,PP)<>OPNEXTI:GOT\nO10ELSEY(Y,C,WW,PP)=OP:Y(YA,CA,W",
+            "replacement": "50 IFY(YA,CA,WW,PP)<>OPNEXTI:GOTO10ELSEY(Y,C,WW,PP)=OP:Y(YA,CA,W"
+          },
+          {
+            "match": "O10ELSEY(Y,C,WW,PP)=OP:Y(YA,CA,W\nW,PP)=0:Y=YA:C=CA:RETURN",
+            "replacement": "O10ELSEY(Y,C,WW,PP)=OP:Y(YA,CA,WW,PP)=0:Y=YA:C=CA:RETURN"
+          },
+          {
+            "match": "60 LABEL\"MAIN\":CLS:COLOR3:LOCATE\n8,7:PRINT\"<< SIGANPEO >>\":COLOR0",
+            "replacement": "60 LABEL\"MAIN\":CLS:COLOR3:LOCATE8,7:PRINT\"<< SIGANPEO >>\":COLOR0"
+          },
+          {
+            "match": "8,7:PRINT\"<< SIGANPEO >>\":COLOR0\n:LOCATE8,9:PRINT\"TEACHER NO.:\":F",
+            "replacement": "8,7:PRINT\"<< SIGANPEO >>\":COLOR0:LOCATE8,9:PRINT\"TEACHER NO.:\":F"
+          },
+          {
+            "match": ":LOCATE8,9:PRINT\"TEACHER NO.:\":F\nORO=1TON:LOCATE19,9:PRINTO:FORI=",
+            "replacement": ":LOCATE8,9:PRINT\"TEACHER NO.:\":FORO=1TON:LOCATE19,9:PRINTO:FORI="
+          },
+          {
+            "match": "ORO=1TON:LOCATE19,9:PRINTO:FORI=\n0TOSP:IFO=NT(I)GOTO\"N.O\"ELSENEXT",
+            "replacement": "ORO=1TON:LOCATE19,9:PRINTO:FORI=0TOSP:IFO=NT(I)GOTO\"N.O\"ELSENEXT"
+          },
+          {
+            "match": "0TOSP:IFO=NT(I)GOTO\"N.O\"ELSENEXT\nI:FORJ=1TOLEN(X$(O,3))/2:Y=VAL(M",
+            "replacement": "0TOSP:IFO=NT(I)GOTO\"N.O\"ELSENEXTI:FORJ=1TOLEN(X$(O,3))/2:Y=VAL(M"
+          },
+          {
+            "match": "I:FORJ=1TOLEN(X$(O,3))/2:Y=VAL(M\nID$(X$(O,3),2*J-1,1))",
+            "replacement": "I:FORJ=1TOLEN(X$(O,3))/2:Y=VAL(MID$(X$(O,3),2*J-1,1))"
+          },
+          {
+            "match": "70 C$=MID$(X$(O,3),2*J,1):IFVAL(\nC$)=0THENC=ASC(C$)-55ELSEC=VAL(C",
+            "replacement": "70 C$=MID$(X$(O,3),2*J,1):IFVAL(C$)=0THENC=ASC(C$)-55ELSEC=VAL(C"
+          },
+          {
+            "match": "C$)=0THENC=ASC(C$)-55ELSEC=VAL(C\n$)",
+            "replacement": "C$)=0THENC=ASC(C$)-55ELSEC=VAL(C$)"
+          },
+          {
+            "match": "80 FORK=1TOX(O,2):LABEL\"R\":W=INT\n(RND(1)*6+1):FORI=1TOW(Y,W):IFY(",
+            "replacement": "80 FORK=1TOX(O,2):LABEL\"R\":W=INT(RND(1)*6+1):FORI=1TOW(Y,W):IFY("
+          },
+          {
+            "match": "(RND(1)*6+1):FORI=1TOW(Y,W):IFY(\nY,C,W,I)=OTHEN\"R\"ELSENEXTI:P=INT",
+            "replacement": "(RND(1)*6+1):FORI=1TOW(Y,W):IFY(Y,C,W,I)=OTHEN\"R\"ELSENEXTI:P=INT"
+          },
+          {
+            "match": "Y,C,W,I)=OTHEN\"R\"ELSENEXTI:P=INT\n(RND(1)*W(Y,W)+1):IFG(O,W,P)=1GO",
+            "replacement": "Y,C,W,I)=OTHEN\"R\"ELSENEXTI:P=INT(RND(1)*W(Y,W)+1):IFG(O,W,P)=1GO"
+          },
+          {
+            "match": "(RND(1)*W(Y,W)+1):IFG(O,W,P)=1GO\nTO\"R\"ELSEFORI=0TOSP:IFY(Y,C,W,P)",
+            "replacement": "(RND(1)*W(Y,W)+1):IFG(O,W,P)=1GOTO\"R\"ELSEFORI=0TOSP:IFY(Y,C,W,P)"
+          },
+          {
+            "match": "TO\"R\"ELSEFORI=0TOSP:IFY(Y,C,W,P)\n=NT(I)GOTO\"R\"ELSENEXTI",
+            "replacement": "TO\"R\"ELSEFORI=0TOSP:IFY(Y,C,W,P)=NT(I)GOTO\"R\"ELSENEXTI"
+          },
+          {
+            "match": "90 OO=Y(Y,C,W,P):Y(Y,C,W,P)=O:G(\nO,W,P)=1:G(OO,W,P)=0:IFOO=0GOTO\"",
+            "replacement": "90 OO=Y(Y,C,W,P):Y(Y,C,W,P)=O:G(O,W,P)=1:G(OO,W,P)=0:IFOO=0GOTO\""
+          },
+          {
+            "match": "O,W,P)=1:G(OO,W,P)=0:IFOO=0GOTO\"\nN.K\"ELSEFORWW=1TO6:FORPP=1TOW(Y,",
+            "replacement": "O,W,P)=1:G(OO,W,P)=0:IFOO=0GOTO\"N.K\"ELSEFORWW=1TO6:FORPP=1TOW(Y,"
+          },
+          {
+            "match": "N.K\"ELSEFORWW=1TO6:FORPP=1TOW(Y,\nWW):IFY(Y,C,WW,PP)<>0NEXTPP,WW:G",
+            "replacement": "N.K\"ELSEFORWW=1TO6:FORPP=1TOW(Y,WW):IFY(Y,C,WW,PP)<>0NEXTPP,WW:G"
+          },
+          {
+            "match": "WW):IFY(Y,C,WW,PP)<>0NEXTPP,WW:G\nOTO10ELSEIFG(OO,WW,PP)=1THENPUSH",
+            "replacement": "WW):IFY(Y,C,WW,PP)<>0NEXTPP,WW:GOTO10ELSEIFG(OO,WW,PP)=1THENPUSH"
+          },
+          {
+            "match": "OTO10ELSEIFG(OO,WW,PP)=1THENPUSH\nY,C:GOSUB\"S1\":POPC,Y:GOTO\"N.K\"",
+            "replacement": "OTO10ELSEIFG(OO,WW,PP)=1THENPUSHY,C:GOSUB\"S1\":POPC,Y:GOTO\"N.K\""
+          },
+          {
+            "match": "100 FORI=1TOW(Y,WW):IFY(Y,C,WW,I\n)=OOTHENPUSHY,C:GOSUB\"S1\":POPC,Y",
+            "replacement": "100 FORI=1TOW(Y,WW):IFY(Y,C,WW,I)=OOTHENPUSHY,C:GOSUB\"S1\":POPC,Y"
+          },
+          {
+            "match": ")=OOTHENPUSHY,C:GOSUB\"S1\":POPC,Y\n:GOTO\"N.K\"ELSENEXTI:Y(Y,C,WW,PP)",
+            "replacement": ")=OOTHENPUSHY,C:GOSUB\"S1\":POPC,Y:GOTO\"N.K\"ELSENEXTI:Y(Y,C,WW,PP)"
+          },
+          {
+            "match": ":GOTO\"N.K\"ELSENEXTI:Y(Y,C,WW,PP)\n=OO:G(OO,WW,PP)=1:LABEL\"N.K\":NEX",
+            "replacement": ":GOTO\"N.K\"ELSENEXTI:Y(Y,C,WW,PP)=OO:G(OO,WW,PP)=1:LABEL\"N.K\":NEX"
+          },
+          {
+            "match": "=OO:G(OO,WW,PP)=1:LABEL\"N.K\":NEX\nTK:NEXTJ:LABEL\"N.O\":NEXTO:ONERRO",
+            "replacement": "=OO:G(OO,WW,PP)=1:LABEL\"N.K\":NEXTK:NEXTJ:LABEL\"N.O\":NEXTO:ONERRO"
+          },
+          {
+            "match": "TK:NEXTJ:LABEL\"N.O\":NEXTO:ONERRO\nRGOTO\"MENU\"",
+            "replacement": "TK:NEXTJ:LABEL\"N.O\":NEXTO:ONERRORGOTO\"MENU\""
+          },
+          {
+            "match": "110 LABEL\"MENU\":CLS:BEEP:LOCATE3\n,6:PRINT\"SIGANPEO⟦dots⟧R\":PRIN",
+            "replacement": "110 LABEL\"MENU\":CLS:BEEP:LOCATE3,6:PRINT\"SIGANPEO⟦dots⟧R\":PRIN"
+          },
+          {
+            "match": ",6:PRINT\"SIGANPEO⟦dots⟧R\":PRIN\nTTAB(3);\"EACH OF CLASS⟦dots⟧C\":PRIN",
+            "replacement": ",6:PRINT\"SIGANPEO⟦dots⟧R\":PRINTTAB(3);\"EACH OF CLASS⟦dots⟧C\":PRIN"
+          },
+          {
+            "match": "TTAB(3);\"EACH OF CLASS⟦dots⟧C\":PRIN\nTTAB(3);\"EACH OF TEACHER.T\":PRIN",
+            "replacement": "TTAB(3);\"EACH OF CLASS⟦dots⟧C\":PRINTTAB(3);\"EACH OF TEACHER.T\":PRIN"
+          },
+          {
+            "match": "TTAB(3);\"EACH OF TEACHER.T\":PRIN\nTTAB(3);\"SAVE⟦dots⟧S\":PRIN",
+            "replacement": "TTAB(3);\"EACH OF TEACHER.T\":PRINTTAB(3);\"SAVE⟦dots⟧S\":PRIN"
+          },
+          {
+            "match": "TTAB(3);\"SAVE⟦dots⟧S\":PRIN\nTTAB(3);\"LOAD⟦dots⟧L\":PRIN",
+            "replacement": "TTAB(3);\"SAVE⟦dots⟧S\":PRINTTAB(3);\"LOAD⟦dots⟧L\":PRIN"
+          },
+          {
+            "match": "TTAB(3);\"LOAD⟦dots⟧L\":PRIN\nTTAB(3);\"PRINTER⟦dots⟧P\"",
+            "replacement": "TTAB(3);\"LOAD⟦dots⟧L\":PRINTTAB(3);\"PRINTER⟦dots⟧P\""
+          },
+          {
+            "match": "120 PRINT\"⟦spaces⟧END⟦dots⟧E\":\nLABEL\"K\":C$=INKEY$:IFC$=\"E\"ENDEL",
+            "replacement": "120 PRINT\"⟦spaces⟧END⟦dots⟧E\":LABEL\"K\":C$=INKEY$:IFC$=\"E\"ENDEL"
+          },
+          {
+            "match": "LABEL\"K\":C$=INKEY$:IFC$=\"E\"ENDEL\nSEIFC$=\"R\"GOTO\"PRINT\"ELSEIFC$=\"P",
+            "replacement": "LABEL\"K\":C$=INKEY$:IFC$=\"E\"ENDELSEIFC$=\"R\"GOTO\"PRINT\"ELSEIFC$=\"P"
+          },
+          {
+            "match": "SEIFC$=\"R\"GOTO\"PRINT\"ELSEIFC$=\"P\n\"GOTO\"P.#1\"ELSEIFC$=\"C\"GOTO\"EACH",
+            "replacement": "SEIFC$=\"R\"GOTO\"PRINT\"ELSEIFC$=\"P\"GOTO\"P.#1\"ELSEIFC$=\"C\"GOTO\"EACH"
+          },
+          {
+            "match": "\"GOTO\"P.#1\"ELSEIFC$=\"C\"GOTO\"EACH\nOF CLASS\"ELSEIFC$=\"T\"GOTO\"EACH",
+            "replacement": "\"GOTO\"P.#1\"ELSEIFC$=\"C\"GOTO\"EACH OF CLASS\"ELSEIFC$=\"T\"GOTO\"EACH"
+          },
+          {
+            "match": "OF CLASS\"ELSEIFC$=\"T\"GOTO\"EACH\nOF TEACHER\"ELSEIFC$=\"L\"GOTO\"LOAD",
+            "replacement": "OF CLASS\"ELSEIFC$=\"T\"GOTO\"EACH OF TEACHER\"ELSEIFC$=\"L\"GOTO\"LOAD"
+          },
+          {
+            "match": "OF TEACHER\"ELSEIFC$=\"L\"GOTO\"LOAD\n\"ELSEIFC$=\"S\"GOTO\"SAVE\"ELSE\"K\"",
+            "replacement": "OF TEACHER\"ELSEIFC$=\"L\"GOTO\"LOAD\"ELSEIFC$=\"S\"GOTO\"SAVE\"ELSE\"K\""
+          },
+          {
+            "match": "130 LABEL\"PRINT\":CLS:FORW=1TO6:F\nORY=1TO3:PRINT\"⟦spaces⟧\";STRING$(26,42",
+            "replacement": "130 LABEL\"PRINT\":CLS:FORW=1TO6:FORY=1TO3:PRINT\"⟦spaces⟧\";STRING$(26,42"
+          },
+          {
+            "match": "ORY=1TO3:PRINT\"⟦spaces⟧\";STRING$(26,42\n):PRINT\"⟦spaces⟧*⟦spaces⟧SIGANPEO",
+            "replacement": "ORY=1TO3:PRINT\"⟦spaces⟧\";STRING$(26,42):PRINT\"⟦spaces⟧*⟦spaces⟧SIGANPEO"
+          },
+          {
+            "match": "):PRINT\"⟦spaces⟧*⟦spaces⟧SIGANPEO\n⟦spaces⟧*\":PRINT\"⟦spaces⟧\";STRING$(26,42):P",
+            "replacement": "):PRINT\"⟦spaces⟧*⟦spaces⟧SIGANPEO⟦spaces⟧*\":PRINT\"⟦spaces⟧\";STRING$(26,42):P"
+          },
+          {
+            "match": "⟦spaces⟧*\":PRINT\"⟦spaces⟧\";STRING$(26,42):P\nRINT:COLOR3:PRINT\"⟦spaces⟧===== \";CHR",
+            "replacement": "⟦spaces⟧*\":PRINT\"⟦spaces⟧\";STRING$(26,42):PRINT:COLOR3:PRINT\"⟦spaces⟧===== \";CHR"
+          },
+          {
+            "match": "RINT:COLOR3:PRINT\"⟦spaces⟧===== \";CHR\n$(160+W);\" : \";Y;\"~ YEAR =====",
+            "replacement": "RINT:COLOR3:PRINT\"⟦spaces⟧===== \";CHR$(160+W);\" : \";Y;\"~ YEAR ====="
+          },
+          {
+            "match": "$(160+W);\" : \";Y;\"~ YEAR =====\n \":COLOR0:T=C(0)-C(Y)",
+            "replacement": "$(160+W);\" : \";Y;\"~ YEAR ===== \":COLOR0:T=C(0)-C(Y)"
+          },
+          {
+            "match": "140 PRINTTAB(T);\"교시\";:FORI=1TOC(\nY):PRINTI;:NEXT:PRINT\"⟦spaces⟧\":",
+            "replacement": "140 PRINTTAB(T);\"교시\";:FORI=1TOC(Y):PRINTI;:NEXT:PRINT\"⟦spaces⟧\":"
+          },
+          {
+            "match": "Y):PRINTI;:NEXT:PRINT\"⟦spaces⟧\":\nFORP=1TOW(Y,W):PRINTTAB(T);MID$(",
+            "replacement": "Y):PRINTI;:NEXT:PRINT\"⟦spaces⟧\":FORP=1TOW(Y,W):PRINTTAB(T);MID$("
+          },
+          {
+            "match": "FORP=1TOW(Y,W):PRINTTAB(T);MID$(\nSTR$(P),2);:FORC=1TOC(Y):PRINTTA",
+            "replacement": "FORP=1TOW(Y,W):PRINTTAB(T);MID$(STR$(P),2);:FORC=1TOC(Y):PRINTTA"
+          },
+          {
+            "match": "STR$(P),2);:FORC=1TOC(Y):PRINTTA\nB(3*C+T);X$(Y(Y,C,W,P),2);:NEXT:",
+            "replacement": "STR$(P),2);:FORC=1TOC(Y):PRINTTAB(3*C+T);X$(Y(Y,C,W,P),2);:NEXT:"
+          },
+          {
+            "match": "B(3*C+T);X$(Y(Y,C,W,P),2);:NEXT:\nPRINT:NEXT:C$=INKEY$(1):CLS:NEXT",
+            "replacement": "B(3*C+T);X$(Y(Y,C,W,P),2);:NEXT:PRINT:NEXT:C$=INKEY$(1):CLS:NEXT"
+          },
+          {
+            "match": "PRINT:NEXT:C$=INKEY$(1):CLS:NEXT\n:NEXT:GOTO\"MENU\"",
+            "replacement": "PRINT:NEXT:C$=INKEY$(1):CLS:NEXT:NEXT:GOTO\"MENU\""
+          },
+          {
+            "match": "150 LABEL\"EACH OF CLASS\":CLS:PRI\nNT\"⟦spaces⟧\";STRING$(26,42):PRINT\"⟦spaces⟧*",
+            "replacement": "150 LABEL\"EACH OF CLASS\":CLS:PRINT\"⟦spaces⟧\";STRING$(26,42):PRINT\"⟦spaces⟧*"
+          },
+          {
+            "match": "NT\"⟦spaces⟧\";STRING$(26,42):PRINT\"⟦spaces⟧*\nSIGANPEO(EACH OF CLASS *\":PRINT\"",
+            "replacement": "NT\"⟦spaces⟧\";STRING$(26,42):PRINT\"⟦spaces⟧* SIGANPEO(EACH OF CLASS *\":PRINT\""
+          },
+          {
+            "match": "SIGANPEO(EACH OF CLASS *\":PRINT\"\n⟦spaces⟧\";STRING$(26,42):PRINT:INPUT\"",
+            "replacement": "SIGANPEO(EACH OF CLASS *\":PRINT\"⟦spaces⟧\";STRING$(26,42):PRINT:INPUT\""
+          },
+          {
+            "match": "⟦spaces⟧\";STRING$(26,42):PRINT:INPUT\"\nWHAT YEAR...\";Y:IFY<1ORY>3THEN",
+            "replacement": "⟦spaces⟧\";STRING$(26,42):PRINT:INPUT\"WHAT YEAR...\";Y:IFY<1ORY>3THEN"
+          },
+          {
+            "match": "WHAT YEAR...\";Y:IFY<1ORY>3THEN\n\"MENU\"ELSEINPUT\"⟦spaces⟧WHAT CLASS..\"",
+            "replacement": "WHAT YEAR...\";Y:IFY<1ORY>3THEN\"MENU\"ELSEINPUT\"⟦spaces⟧WHAT CLASS..\""
+          },
+          {
+            "match": "\"MENU\"ELSEINPUT\"⟦spaces⟧WHAT CLASS..\"\n;C:IFC<1ORC>C(Y)THEN\"MENU\"",
+            "replacement": "\"MENU\"ELSEINPUT\"⟦spaces⟧WHAT CLASS..\";C:IFC<1ORC>C(Y)THEN\"MENU\""
+          },
+          {
+            "match": "160 CLS:COLOR3:PRINT\"⟦spaces⟧===== \";\nY;\"~\";C;\" =====⟦spaces⟧\":COLOR0:PRIN",
+            "replacement": "160 CLS:COLOR3:PRINT\"⟦spaces⟧===== \";Y;\"~\";C;\" =====⟦spaces⟧\":COLOR0:PRIN"
+          },
+          {
+            "match": "Y;\"~\";C;\" =====⟦spaces⟧\":COLOR0:PRIN\nT:PRINT:PRINT\"⟦spaces⟧교시 1 2 3 4",
+            "replacement": "Y;\"~\";C;\" =====⟦spaces⟧\":COLOR0:PRINT:PRINT:PRINT\"⟦spaces⟧교시 1 2 3 4"
+          },
+          {
+            "match": "T:PRINT:PRINT\"⟦spaces⟧교시 1 2 3 4\n5 6 7\":FORW=1TO6:PRINTTAB(2);C",
+            "replacement": "T:PRINT:PRINT\"⟦spaces⟧교시 1 2 3 4 5 6 7\":FORW=1TO6:PRINTTAB(2);C"
+          },
+          {
+            "match": "5 6 7\":FORW=1TO6:PRINTTAB(2);C\nHR$(160+W);:FORP=1TO7:IFY(Y,C,W,",
+            "replacement": "5 6 7\":FORW=1TO6:PRINTTAB(2);CHR$(160+W);:FORP=1TO7:IFY(Y,C,W,"
+          },
+          {
+            "match": "HR$(160+W);:FORP=1TO7:IFY(Y,C,W,\nP)=0THENX$=\"*\"ELSEA=Y(Y,C,W,P):X",
+            "replacement": "HR$(160+W);:FORP=1TO7:IFY(Y,C,W,P)=0THENX$=\"*\"ELSEA=Y(Y,C,W,P):X"
+          },
+          {
+            "match": "P)=0THENX$=\"*\"ELSEA=Y(Y,C,W,P):X\n$=X$(A,2)",
+            "replacement": "P)=0THENX$=\"*\"ELSEA=Y(Y,C,W,P):X$=X$(A,2)"
+          },
+          {
+            "match": "170 PRINTTAB(3*P+3);X$;:NEXT:PRI\nNT:NEXT:C$=INKEY$(1):CLS:GOTO150",
+            "replacement": "170 PRINTTAB(3*P+3);X$;:NEXT:PRINT:NEXT:C$=INKEY$(1):CLS:GOTO150"
+          },
+          {
+            "match": "130 LABEL\"EACH OF TEACHER\":CLS:P\nRINT\"⟦spaces⟧\";STRING$(26,42):PRINT\"",
+            "replacement": "130 LABEL\"EACH OF TEACHER\":CLS:PRINT\"⟦spaces⟧\";STRING$(26,42):PRINT\""
+          },
+          {
+            "match": "RINT\"⟦spaces⟧\";STRING$(26,42):PRINT\"\n* SIGANPEO(EACH OF TEACH *\":PRIN",
+            "replacement": "RINT\"⟦spaces⟧\";STRING$(26,42):PRINT\"* SIGANPEO(EACH OF TEACH *\":PRIN"
+          },
+          {
+            "match": "* SIGANPEO(EACH OF TEACH *\":PRIN\nT\"⟦spaces⟧\";STRING$(26,42):PRINT:INPUT",
+            "replacement": "* SIGANPEO(EACH OF TEACH *\":PRINT\"⟦spaces⟧\";STRING$(26,42):PRINT:INPUT"
+          },
+          {
+            "match": "T\"⟦spaces⟧\";STRING$(26,42):PRINT:INPUT\n\" TEACHER NUMBER \";O:IFO<1ORO>N",
+            "replacement": "T\"⟦spaces⟧\";STRING$(26,42):PRINT:INPUT\" TEACHER NUMBER \";O:IFO<1ORO>N"
+          },
+          {
+            "match": "\" TEACHER NUMBER \";O:IFO<1ORO>N\nTHEN\"MENU\"",
+            "replacement": "\" TEACHER NUMBER \";O:IFO<1ORO>NTHEN\"MENU\""
+          },
+          {
+            "match": "190 CLS:COLOR3:PRINT\" ====== \";\nX$(O,1);\" SIGAN ======\":COLOR0:",
+            "replacement": "190 CLS:COLOR3:PRINT\" ====== \";X$(O,1);\" SIGAN ======\":COLOR0:"
+          },
+          {
+            "match": "X$(O,1);\" SIGAN ======\":COLOR0:\nPRINT:PRINT\" SUBJECT.. \";X$(O,2",
+            "replacement": "X$(O,1);\" SIGAN ======\":COLOR0:PRINT:PRINT\" SUBJECT.. \";X$(O,2"
+          },
+          {
+            "match": "PRINT:PRINT\" SUBJECT.. \";X$(O,2\n):PRINT\" SISU.....\";X(O,2):PRIN",
+            "replacement": "PRINT:PRINT\" SUBJECT.. \";X$(O,2):PRINT\" SISU.....\";X(O,2):PRIN"
+          },
+          {
+            "match": "):PRINT\" SISU.....\";X(O,2):PRIN\nT\" TOTAL....\";X(O,2)*LEN(X$(O,3",
+            "replacement": "):PRINT\" SISU.....\";X(O,2):PRINT\" TOTAL....\";X(O,2)*LEN(X$(O,3"
+          },
+          {
+            "match": "T\" TOTAL....\";X(O,2)*LEN(X$(O,3\n))/2:PRINT:PRINT\"⟦spaces⟧교시 1 2 3",
+            "replacement": "T\" TOTAL....\";X(O,2)*LEN(X$(O,3))/2:PRINT:PRINT\"⟦spaces⟧교시 1 2 3"
+          },
+          {
+            "match": "))/2:PRINT:PRINT\"⟦spaces⟧교시 1 2 3\n4 5 6 7\"",
+            "replacement": "))/2:PRINT:PRINT\"⟦spaces⟧교시 1 2 3 4 5 6 7\""
+          },
+          {
+            "match": "200 FORW=1TO6:PRINTTAB(2);CHR$(1\n60+W);:FORP=1TO7:FORJ=1TOLEN(X$(",
+            "replacement": "200 FORW=1TO6:PRINTTAB(2);CHR$(160+W);:FORP=1TO7:FORJ=1TOLEN(X$("
+          },
+          {
+            "match": "60+W);:FORP=1TO7:FORJ=1TOLEN(X$(\nO,3))/2:Y=VAL(MID$(X$(O,3),2*J-1",
+            "replacement": "60+W);:FORP=1TO7:FORJ=1TOLEN(X$(O,3))/2:Y=VAL(MID$(X$(O,3),2*J-1"
+          },
+          {
+            "match": "O,3))/2:Y=VAL(MID$(X$(O,3),2*J-1\n,1)):C$=MID$(X$(O,3),2*J,1):IFVA",
+            "replacement": "O,3))/2:Y=VAL(MID$(X$(O,3),2*J-1,1)):C$=MID$(X$(O,3),2*J,1):IFVA"
+          },
+          {
+            "match": ",1)):C$=MID$(X$(O,3),2*J,1):IFVA\nL(C$)=0THENC=ASC(C$)-55ELSEC=VAL",
+            "replacement": ",1)):C$=MID$(X$(O,3),2*J,1):IFVAL(C$)=0THENC=ASC(C$)-55ELSEC=VAL"
+          },
+          {
+            "match": "L(C$)=0THENC=ASC(C$)-55ELSEC=VAL\n(C$)",
+            "replacement": "L(C$)=0THENC=ASC(C$)-55ELSEC=VAL(C$)"
+          },
+          {
+            "match": "210 IFY(Y,C,W,P)=OTHENX$=MID$(X$\n(O,3),2*J-1,2)ELSENEXTJ:X$=\"*\"",
+            "replacement": "210 IFY(Y,C,W,P)=OTHENX$=MID$(X$(O,3),2*J-1,2)ELSENEXTJ:X$=\"*\""
+          },
+          {
+            "match": "220 PRINTTAB(3*P+3);X$;:NEXTP:PR\nINT:NEXTW:X$=INKEY$(1):GOTO180",
+            "replacement": "220 PRINTTAB(3*P+3);X$;:NEXTP:PRINT:NEXTW:X$=INKEY$(1):GOTO180"
+          },
+          {
+            "match": "230 LABEL\"SAVE\":CLS:PRINT\"SAVE S\nIGANPEO\":WOPEN\"SIGANPEO\":FORW=1T",
+            "replacement": "230 LABEL\"SAVE\":CLS:PRINT\"SAVE SIGANPEO\":WOPEN\"SIGANPEO\":FORW=1T"
+          },
+          {
+            "match": "IGANPEO\":WOPEN\"SIGANPEO\":FORW=1T\n06:FORY=1TO3:FORP=1TOW(Y,W):FORC",
+            "replacement": "IGANPEO\":WOPEN\"SIGANPEO\":FORW=1T06:FORY=1TO3:FORP=1TOW(Y,W):FORC"
+          },
+          {
+            "match": "06:FORY=1TO3:FORP=1TOW(Y,W):FORC\n=1TOC(Y):PRINT#-1,Y(Y,C,W,P):NEX",
+            "replacement": "06:FORY=1TO3:FORP=1TOW(Y,W):FORC=1TOC(Y):PRINT#-1,Y(Y,C,W,P):NEX"
+          },
+          {
+            "match": "=1TOC(Y):PRINT#-1,Y(Y,C,W,P):NEX\nTC,P,Y,W:CLOSE:GOTO\"MENU\"",
+            "replacement": "=1TOC(Y):PRINT#-1,Y(Y,C,W,P):NEXTC,P,Y,W:CLOSE:GOTO\"MENU\""
+          },
+          {
+            "match": "240 LABEL\"LOAD\":CLS:CLEAR:DEFINT\nA-Z:RESTORE:READN:DIMC(3),S(6),W",
+            "replacement": "240 LABEL\"LOAD\":CLS:CLEAR:DEFINTA-Z:RESTORE:READN:DIMC(3),S(6),W"
+          },
+          {
+            "match": "A-Z:RESTORE:READN:DIMC(3),S(6),W\n(3,6),X(N,2),G(N,6,7):FORI=0TO3:",
+            "replacement": "A-Z:RESTORE:READN:DIMC(3),S(6),W(3,6),X(N,2),G(N,6,7):FORI=0TO3:"
+          },
+          {
+            "match": "(3,6),X(N,2),G(N,6,7):FORI=0TO3:\nREADC(I):NEXT:DIMY(3,C(0),6,7),X",
+            "replacement": "(3,6),X(N,2),G(N,6,7):FORI=0TO3:READC(I):NEXT:DIMY(3,C(0),6,7),X"
+          },
+          {
+            "match": "READC(I):NEXT:DIMY(3,C(0),6,7),X\n$(N,3):FORI=1TO3:FORJ=1TO6:READW",
+            "replacement": "READC(I):NEXT:DIMY(3,C(0),6,7),X$(N,3):FORI=1TO3:FORJ=1TO6:READW"
+          },
+          {
+            "match": "$(N,3):FORI=1TO3:FORJ=1TO6:READW\n(I,J):NEXTJ,I:FORI=1TON:READX(I,",
+            "replacement": "$(N,3):FORI=1TO3:FORJ=1TO6:READW(I,J):NEXTJ,I:FORI=1TON:READX(I,"
+          },
+          {
+            "match": "(I,J):NEXTJ,I:FORI=1TON:READX(I,\n1),X$(I,1),X$(I,2),X(I,2)",
+            "replacement": "(I,J):NEXTJ,I:FORI=1TON:READX(I,1),X$(I,1),X$(I,2),X(I,2)"
+          },
+          {
+            "match": "250 READX$(I,3):NEXTI:PRINT\"LOAD\n SIGANPEO\":ROPEN\"SIGANPEO\":FORW=",
+            "replacement": "250 READX$(I,3):NEXTI:PRINT\"LOAD SIGANPEO\":ROPEN\"SIGANPEO\":FORW="
+          },
+          {
+            "match": " SIGANPEO\":ROPEN\"SIGANPEO\":FORW=\n1TO6:FORY=1TO3:FORP=1TOW(Y,W):FO",
+            "replacement": " SIGANPEO\":ROPEN\"SIGANPEO\":FORW=1TO6:FORY=1TO3:FORP=1TOW(Y,W):FO"
+          },
+          {
+            "match": "1TO6:FORY=1TO3:FORP=1TOW(Y,W):FO\nRC=1TOC(Y):INPUT#-1,Y(Y,C,W,P):N",
+            "replacement": "1TO6:FORY=1TO3:FORP=1TOW(Y,W):FORC=1TOC(Y):INPUT#-1,Y(Y,C,W,P):N"
+          },
+          {
+            "match": "RC=1TOC(Y):INPUT#-1,Y(Y,C,W,P):N\nEXTC,P,Y,W:CLOSE:GOTO\"MENU\"",
+            "replacement": "RC=1TOC(Y):INPUT#-1,Y(Y,C,W,P):NEXTC,P,Y,W:CLOSE:GOTO\"MENU\""
+          },
+          {
+            "match": "260 LABEL\"P.#1\":CLS:LOCATE9,7:PR\nINT\"NOW PRINTING\":FORW=1TO6:FORY",
+            "replacement": "260 LABEL\"P.#1\":CLS:LOCATE9,7:PRINT\"NOW PRINTING\":FORW=1TO6:FORY"
+          },
+          {
+            "match": "INT\"NOW PRINTING\":FORW=1TO6:FORY\n=1TO3:PRINT#1,\"⟦spaces⟧\";STRING$(26,42",
+            "replacement": "INT\"NOW PRINTING\":FORW=1TO6:FORY=1TO3:PRINT#1,\"⟦spaces⟧\";STRING$(26,42"
+          },
+          {
+            "match": "=1TO3:PRINT#1,\"⟦spaces⟧\";STRING$(26,42\n):PRINT#1,\"⟦spaces⟧*⟦spaces⟧SIGANPEO",
+            "replacement": "=1TO3:PRINT#1,\"⟦spaces⟧\";STRING$(26,42):PRINT#1,\"⟦spaces⟧*⟦spaces⟧SIGANPEO"
+          },
+          {
+            "match": "):PRINT#1,\"⟦spaces⟧*⟦spaces⟧SIGANPEO\n⟦spaces⟧*\":PRINT#1,\"⟦spaces⟧\";STRING$(26",
+            "replacement": "):PRINT#1,\"⟦spaces⟧*⟦spaces⟧SIGANPEO⟦spaces⟧*\":PRINT#1,\"⟦spaces⟧\";STRING$(26"
+          },
+          {
+            "match": "⟦spaces⟧*\":PRINT#1,\"⟦spaces⟧\";STRING$(26\n,42)",
+            "replacement": "⟦spaces⟧*\":PRINT#1,\"⟦spaces⟧\";STRING$(26,42)"
+          },
+          {
+            "match": "270 PRINT#1,:COLOR3:PRINT#1,\"\n===== \";CHR$(160+W);\" : \";Y;\"~ Y",
+            "replacement": "270 PRINT#1,:COLOR3:PRINT#1,\"===== \";CHR$(160+W);\" : \";Y;\"~ Y"
+          },
+          {
+            "match": "===== \";CHR$(160+W);\" : \";Y;\"~ Y\nEAR =====⟦spaces⟧\":COLOR0:T=C(0)-C(Y",
+            "replacement": "===== \";CHR$(160+W);\" : \";Y;\"~ YEAR =====⟦spaces⟧\":COLOR0:T=C(0)-C(Y"
+          },
+          {
+            "match": "EAR =====⟦spaces⟧\":COLOR0:T=C(0)-C(Y\n):PRINT#1,TAB(T);\"교시\";:FORI=1TOC",
+            "replacement": "EAR =====⟦spaces⟧\":COLOR0:T=C(0)-C(Y):PRINT#1,TAB(T);\"교시\";:FORI=1TOC"
+          },
+          {
+            "match": "):PRINT#1,TAB(T);\"교시\";:FORI=1TOC\n(Y):PRINT#1,I;:NEXT:PRINT#1,\"",
+            "replacement": "):PRINT#1,TAB(T);\"교시\";:FORI=1TOC(Y):PRINT#1,I;:NEXT:PRINT#1,\""
+          },
+          {
+            "match": "(Y):PRINT#1,I;:NEXT:PRINT#1,\"\n⟦spaces⟧\":FORP=1TOW(Y,W):PRINT#1,TA",
+            "replacement": "(Y):PRINT#1,I;:NEXT:PRINT#1,\"⟦spaces⟧\":FORP=1TOW(Y,W):PRINT#1,TA"
+          },
+          {
+            "match": "⟦spaces⟧\":FORP=1TOW(Y,W):PRINT#1,TA\nB(T);MID$(STR$(P),2);",
+            "replacement": "⟦spaces⟧\":FORP=1TOW(Y,W):PRINT#1,TAB(T);MID$(STR$(P),2);"
+          },
+          {
+            "match": "280 FORC=1TOC(Y):PRINT#1,TAB(3*C\n+T);X$(Y(Y,C,W,P),2);:NEXT:PRINT",
+            "replacement": "280 FORC=1TOC(Y):PRINT#1,TAB(3*C+T);X$(Y(Y,C,W,P),2);:NEXT:PRINT"
+          },
+          {
+            "match": "+T);X$(Y(Y,C,W,P),2);:NEXT:PRINT\n#1,:NEXT:PRINT#1:PRINT#1:NEXT:NE",
+            "replacement": "+T);X$(Y(Y,C,W,P),2);:NEXT:PRINT#1,:NEXT:PRINT#1:PRINT#1:NEXT:NE"
+          },
+          {
+            "match": "#1,:NEXT:PRINT#1:PRINT#1:NEXT:NE\nXT:GOTO\"MENU\"",
+            "replacement": "#1,:NEXT:PRINT#1:PRINT#1:NEXT:NEXT:GOTO\"MENU\""
+          },
+          {
+            "match": "290 LABEL\"EXPLAIN\":IFCSRLIN<>12C\nLS",
+            "replacement": "290 LABEL\"EXPLAIN\":IFCSRLIN<>12CLS"
+          },
+          {
+            "match": "300 COLOR1:LOCATE0,8:PRINTTAB(9)\n;\"1.....RUN\";SPC(12):PRINTTAB(9",
+            "replacement": "300 COLOR1:LOCATE0,8:PRINTTAB(9);\"1.....RUN\";SPC(12):PRINTTAB(9"
+          },
+          {
+            "match": ";\"1.....RUN\";SPC(12):PRINTTAB(9\n);\"2.....LOAD\";SPC(12):PRINTTAB(",
+            "replacement": ";\"1.....RUN\";SPC(12):PRINTTAB(9);\"2.....LOAD\";SPC(12):PRINTTAB("
+          },
+          {
+            "match": ");\"2.....LOAD\";SPC(12):PRINTTAB(\n9);\"3....INPUT\";SPC(12):COLOR0:P",
+            "replacement": ");\"2.....LOAD\";SPC(12):PRINTTAB(9);\"3....INPUT\";SPC(12):COLOR0:P"
+          },
+          {
+            "match": "9);\"3....INPUT\";SPC(12):COLOR0:P\nRINT:E$=\"PUSH 1 OR 2 OR 3\"",
+            "replacement": "9);\"3....INPUT\";SPC(12):COLOR0:PRINT:E$=\"PUSH 1 OR 2 OR 3\""
+          },
+          {
+            "match": "310 LABEL\"E$\":LOCATE6,CSRLIN:FOR\nI=1TO21:PRINTMID$(E$,I,1);:FORJ=",
+            "replacement": "310 LABEL\"E$\":LOCATE6,CSRLIN:FORI=1TO21:PRINTMID$(E$,I,1);:FORJ="
+          },
+          {
+            "match": "I=1TO21:PRINTMID$(E$,I,1);:FORJ=\n90TO100:BEEPJ:NEXTJ,I:BEEP0:FORJ",
+            "replacement": "I=1TO21:PRINTMID$(E$,I,1);:FORJ=90TO100:BEEPJ:NEXTJ,I:BEEP0:FORJ"
+          },
+          {
+            "match": "90TO100:BEEPJ:NEXTJ,I:BEEP0:FORJ\n=1TO600:ONVAL(INKEY$)GOTO\"VAR\",\"",
+            "replacement": "90TO100:BEEPJ:NEXTJ,I:BEEP0:FORJ=1TO600:ONVAL(INKEY$)GOTO\"VAR\",\""
+          },
+          {
+            "match": "=1TO600:ONVAL(INKEY$)GOTO\"VAR\",\"\nLOAD\",\"DATA\"",
+            "replacement": "=1TO600:ONVAL(INKEY$)GOTO\"VAR\",\"LOAD\",\"DATA\""
+          },
+          {
+            "match": "320 NEXT:LOCATE0,CSRLIN:PRINTSPC\n(23);:GOTO\"E$\"",
+            "replacement": "320 NEXT:LOCATE0,CSRLIN:PRINTSPC(23);:GOTO\"E$\""
+          },
+          {
+            "match": "330 LABEL\"VAR\":CLEAR:DEFINTA-Z:R\nEADN:I=0:J=0:SP=0:O=0:OO=0:OP=0:",
+            "replacement": "330 LABEL\"VAR\":CLEAR:DEFINTA-Z:READN:I=0:J=0:SP=0:O=0:OO=0:OP=0:"
+          },
+          {
+            "match": "EADN:I=0:J=0:SP=0:O=0:OO=0:OP=0:\nY=0:C=0:W=0:P=0:YA=0:CA=0:WA=0:P",
+            "replacement": "EADN:I=0:J=0:SP=0:O=0:OO=0:OP=0:Y=0:C=0:W=0:P=0:YA=0:CA=0:WA=0:P"
+          },
+          {
+            "match": "Y=0:C=0:W=0:P=0:YA=0:CA=0:WA=0:P\nA=0:WW=0:PP=0:K=0:I$=\"\":C$=\"\":DI",
+            "replacement": "Y=0:C=0:W=0:P=0:YA=0:CA=0:WA=0:PA=0:WW=0:PP=0:K=0:I$=\"\":C$=\"\":DI"
+          },
+          {
+            "match": "A=0:WW=0:PP=0:K=0:I$=\"\":C$=\"\":DI\nMC(3),S(6),W(3,6),X(N,2),G(N,6,7",
+            "replacement": "A=0:WW=0:PP=0:K=0:I$=\"\":C$=\"\":DIMC(3),S(6),W(3,6),X(N,2),G(N,6,7"
+          },
+          {
+            "match": "MC(3),S(6),W(3,6),X(N,2),G(N,6,7\n):CLS:LOCATE8,7:PRI⟦faint letter⟧T\"READING DA",
+            "replacement": "MC(3),S(6),W(3,6),X(N,2),G(N,6,7):CLS:LOCATE8,7:PRI⟦faint letter⟧T\"READING DA"
+          },
+          {
+            "match": "):CLS:LOCATE8,7:PRI⟦faint letter⟧T\"READING DA\nTA\":FORI=0TO3:READC(I):NEXT",
+            "replacement": "):CLS:LOCATE8,7:PRI⟦faint letter⟧T\"READING DATA\":FORI=0TO3:READC(I):NEXT"
+          },
+          {
+            "match": "340 DIMY(3,C(0),6,7),X$(N,3):FOR\nI=1TO3:FORJ=1TO6:READW(I,J):Y=Y+",
+            "replacement": "340 DIMY(3,C(0),6,7),X$(N,3):FORI=1TO3:FORJ=1TO6:READW(I,J):Y=Y+"
+          },
+          {
+            "match": "I=1TO3:FORJ=1TO6:READW(I,J):Y=Y+\nW(I,J)*C(I):NEXTJ,I:FORI=1TON:RE",
+            "replacement": "I=1TO3:FORJ=1TO6:READW(I,J):Y=Y+W(I,J)*C(I):NEXTJ,I:FORI=1TON:RE"
+          },
+          {
+            "match": "W(I,J)*C(I):NEXTJ,I:FORI=1TON:RE\nADX(I,1),X$(I,1),X$(I,2),X(I,2),",
+            "replacement": "W(I,J)*C(I):NEXTJ,I:FORI=1TON:READX(I,1),X$(I,1),X$(I,2),X(I,2),"
+          },
+          {
+            "match": "ADX(I,1),X$(I,1),X$(I,2),X(I,2),\nX$(I,3):C=C+LEN(X$(I,3))/2*X(I,2",
+            "replacement": "ADX(I,1),X$(I,1),X$(I,2),X(I,2),X$(I,3):C=C+LEN(X$(I,3))/2*X(I,2"
+          },
+          {
+            "match": "X$(I,3):C=C+LEN(X$(I,3))/2*X(I,2\n):NEXTI:IFY<>CTHENLOCATE8,7:PRIN",
+            "replacement": "X$(I,3):C=C+LEN(X$(I,3))/2*X(I,2):NEXTI:IFY<>CTHENLOCATE8,7:PRIN"
+          },
+          {
+            "match": "):NEXTI:IFY<>CTHENLOCATE8,7:PRIN\nT\"DATA ERROR !\":END",
+            "replacement": "):NEXTI:IFY<>CTHENLOCATE8,7:PRINT\"DATA ERROR !\":END"
+          },
+          {
+            "match": "350 LABEL\"SPC\":ONERRORGOTO\"ERROR\n\":LOCATE0,7:PRINT\"HOW MANY SPESI",
+            "replacement": "350 LABEL\"SPC\":ONERRORGOTO\"ERROR\":LOCATE0,7:PRINT\"HOW MANY SPESI"
+          },
+          {
+            "match": "\":LOCATE0,7:PRINT\"HOW MANY SPESI\nAL TEACHER \";:INPUTSP:DIMNT(SP):",
+            "replacement": "\":LOCATE0,7:PRINT\"HOW MANY SPESIAL TEACHER \";:INPUTSP:DIMNT(SP):"
+          },
+          {
+            "match": "AL TEACHER \";:INPUTSP:DIMNT(SP):\nNT(0)=999:IFSP=0GOTO\"MAIN\"ELSECL",
+            "replacement": "AL TEACHER \";:INPUTSP:DIMNT(SP):NT(0)=999:IFSP=0GOTO\"MAIN\"ELSECL"
+          },
+          {
+            "match": "NT(0)=999:IFSP=0GOTO\"MAIN\"ELSECL\nS:SP=SP-1:FORI=0TOSP:PRINT:COLOR",
+            "replacement": "NT(0)=999:IFSP=0GOTO\"MAIN\"ELSECLS:SP=SP-1:FORI=0TOSP:PRINT:COLOR"
+          },
+          {
+            "match": "S:SP=SP-1:FORI=0TOSP:PRINT:COLOR\n1:LABEL\"SP NO\":PRINT\"SPESIAL NO.",
+            "replacement": "S:SP=SP-1:FORI=0TOSP:PRINT:COLOR1:LABEL\"SP NO\":PRINT\"SPESIAL NO."
+          },
+          {
+            "match": "1:LABEL\"SP NO\":PRINT\"SPESIAL NO.\n\";:COLOR0:INPUT\" \";O",
+            "replacement": "1:LABEL\"SP NO\":PRINT\"SPESIAL NO.\";:COLOR0:INPUT\" \";O"
+          },
+          {
+            "match": "360 IFO<0ORO>NLOCATE12,CSRLIN-1:\nPRINT\"ERROR\":GOTO\"SP NO\"ELSENT(I",
+            "replacement": "360 IFO<0ORO>NLOCATE12,CSRLIN-1:PRINT\"ERROR\":GOTO\"SP NO\"ELSENT(I"
+          },
+          {
+            "match": "PRINT\"ERROR\":GOTO\"SP NO\"ELSENT(I\n)=O:FORJ=1TOLEN(X$(O,3))/2:FORK=",
+            "replacement": "PRINT\"ERROR\":GOTO\"SP NO\"ELSENT(I)=O:FORJ=1TOLEN(X$(O,3))/2:FORK="
+          },
+          {
+            "match": ")=O:FORJ=1TOLEN(X$(O,3))/2:FORK=\n1TO6:S(K)=0:NEXT:Y=VAL(MID$(X$(O",
+            "replacement": ")=O:FORJ=1TOLEN(X$(O,3))/2:FORK=1TO6:S(K)=0:NEXT:Y=VAL(MID$(X$(O"
+          },
+          {
+            "match": "1TO6:S(K)=0:NEXT:Y=VAL(MID$(X$(O\n,3),2*J-1,1)):C$=MID$(X$(O,3),2*",
+            "replacement": "1TO6:S(K)=0:NEXT:Y=VAL(MID$(X$(O,3),2*J-1,1)):C$=MID$(X$(O,3),2*"
+          },
+          {
+            "match": ",3),2*J-1,1)):C$=MID$(X$(O,3),2*\nJ,1):IFVAL(C$)=0THENC=ASC(C$)-55",
+            "replacement": ",3),2*J-1,1)):C$=MID$(X$(O,3),2*J,1):IFVAL(C$)=0THENC=ASC(C$)-55"
+          },
+          {
+            "match": "J,1):IFVAL(C$)=0THENC=ASC(C$)-55\nELSEC=VAL(C$)",
+            "replacement": "J,1):IFVAL(C$)=0THENC=ASC(C$)-55ELSEC=VAL(C$)"
+          },
+          {
+            "match": "370 PRINT:PRINT\"TEACHER=\";X$(O,1\n);\"(\";X$(O,2);\":\";Y;\"~\";C;\")\":PR",
+            "replacement": "370 PRINT:PRINT\"TEACHER=\";X$(O,1);\"(\";X$(O,2);\":\";Y;\"~\";C;\")\":PR"
+          },
+          {
+            "match": ");\"(\";X$(O,2);\":\";Y;\"~\";C;\")\":PR\nINT\"요일(月1:火2:水3:木4:金5:土6)\";:FORK=",
+            "replacement": ");\"(\";X$(O,2);\":\";Y;\"~\";C;\")\":PRINT\"요일(月1:火2:水3:木4:金5:土6)\";:FORK="
+          },
+          {
+            "match": "INT\"요일(月1:火2:水3:木4:金5:土6)\";:FORK=\n1TOX(O,2):LOCATE24,CSRLIN:PRINT\"",
+            "replacement": "INT\"요일(月1:火2:水3:木4:金5:土6)\";:FORK=1TOX(O,2):LOCATE24,CSRLIN:PRINT\""
+          },
+          {
+            "match": "1TOX(O,2):LOCATE24,CSRLIN:PRINT\"\n(INPUT)\";:LOCATE0,CSRLIN:PRINTST",
+            "replacement": "1TOX(O,2):LOCATE24,CSRLIN:PRINT\"(INPUT)\";:LOCATE0,CSRLIN:PRINTST"
+          },
+          {
+            "match": "(INPUT)\";:LOCATE0,CSRLIN:PRINTST\nR$(K);\"st \";\"요일 & 교시--->\";",
+            "replacement": "(INPUT)\";:LOCATE0,CSRLIN:PRINTSTR$(K);\"st \";\"요일 & 교시--->\";"
+          },
+          {
+            "match": "380 LABEL\"요일 & 교시\":LOCATE17,CSRL\nIN:INPUT\" \",W,P:LOCATE21,CSRLIN-",
+            "replacement": "380 LABEL\"요일 & 교시\":LOCATE17,CSRLIN:INPUT\" \",W,P:LOCATE21,CSRLIN-"
+          },
+          {
+            "match": "IN:INPUT\" \",W,P:LOCATE21,CSRLIN-\n1:PRINTSPC(10):IFW<1ORW>6THENLOC",
+            "replacement": "IN:INPUT\" \",W,P:LOCATE21,CSRLIN-1:PRINTSPC(10):IFW<1ORW>6THENLOC"
+          },
+          {
+            "match": "1:PRINTSPC(10):IFW<1ORW>6THENLOC\nATE24,CSRLIN-1:PRINT\"ERROR\":BEE",
+            "replacement": "1:PRINTSPC(10):IFW<1ORW>6THENLOCATE24,CSRLIN-1:PRINT\"ERROR\":BEE"
+          },
+          {
+            "match": "ATE24,CSRLIN-1:PRINT\"ERROR\":BEE\nP:GOTO\"요일 & 교시\"",
+            "replacement": "ATE24,CSRLIN-1:PRINT\"ERROR\":BEEP:GOTO\"요일 & 교시\""
+          },
+          {
+            "match": "390 IFP<0ORP>W(Y,W)THENLOCATE24,\nCSRLIN-1:PRINT\"ERROR\";:BEEP:GOTO",
+            "replacement": "390 IFP<0ORP>W(Y,W)THENLOCATE24,CSRLIN-1:PRINT\"ERROR\";:BEEP:GOTO"
+          },
+          {
+            "match": "CSRLIN-1:PRINT\"ERROR\";:BEEP:GOTO\n\"요일 & 교시\"ELSEIFY(Y,C,W,P)<>0ORS(",
+            "replacement": "CSRLIN-1:PRINT\"ERROR\";:BEEP:GOTO\"요일 & 교시\"ELSEIFY(Y,C,W,P)<>0ORS("
+          },
+          {
+            "match": "\"요일 & 교시\"ELSEIFY(Y,C,W,P)<>0ORS(\nW)=1THENLOCATE24,CSRLIN-1:PRINT\"",
+            "replacement": "\"요일 & 교시\"ELSEIFY(Y,C,W,P)<>0ORS(W)=1THENLOCATE24,CSRLIN-1:PRINT\""
+          },
+          {
+            "match": "W)=1THENLOCATE24,CSRLIN-1:PRINT\"\nEXIST\";:BEEP:GOTO\"요일 & 교시\"ELSEIF",
+            "replacement": "W)=1THENLOCATE24,CSRLIN-1:PRINT\"EXIST\";:BEEP:GOTO\"요일 & 교시\"ELSEIF"
+          },
+          {
+            "match": "EXIST\";:BEEP:GOTO\"요일 & 교시\"ELSEIF\nG(X(O,1),W,P)=1THENLOCATE24,CSRL",
+            "replacement": "EXIST\";:BEEP:GOTO\"요일 & 교시\"ELSEIFG(X(O,1),W,P)=1THENLOCATE24,CSRL"
+          },
+          {
+            "match": "G(X(O,1),W,P)=1THENLOCATE24,CSRL\nIN-1:COLOR3:PRINT\"HAP\":COLOR0",
+            "replacement": "G(X(O,1),W,P)=1THENLOCATE24,CSRLIN-1:COLOR3:PRINT\"HAP\":COLOR0"
+          },
+          {
+            "match": "400 Y(Y,C,W,P)=O:G(X(O,1),W,P)=1\n:S(W)=1:NEXTK,J,I:ONERRORGOTO0:G",
+            "replacement": "400 Y(Y,C,W,P)=O:G(X(O,1),W,P)=1:S(W)=1:NEXTK,J,I:ONERRORGOTO0:G"
+          },
+          {
+            "match": ":S(W)=1:NEXTK,J,I:ONERRORGOTO0:G\nOTO\"MAIN\"",
+            "replacement": ":S(W)=1:NEXTK,J,I:ONERRORGOTO0:GOTO\"MAIN\""
+          },
+          {
+            "match": "410 LABEL\"ERROR\":LOCATE18,CSRLIN\n-1:PRINT\"⟦spaces⟧\";:COLOR1:PRINT\"MIS",
+            "replacement": "410 LABEL\"ERROR\":LOCATE18,CSRLIN-1:PRINT\"⟦spaces⟧\";:COLOR1:PRINT\"MIS"
+          },
+          {
+            "match": "-1:PRINT\"⟦spaces⟧\";:COLOR1:PRINT\"MIS\nMATCH\":COLOR0:LOCATE17,CSRLIN-1",
+            "replacement": "-1:PRINT\"⟦spaces⟧\";:COLOR1:PRINT\"MISMATCH\":COLOR0:LOCATE17,CSRLIN-1"
+          },
+          {
+            "match": "MATCH\":COLOR0:LOCATE17,CSRLIN-1\n:BEEP:RESUME",
+            "replacement": "MATCH\":COLOR0:LOCATE17,CSRLIN-1:BEEP:RESUME"
+          },
+          {
+            "match": "420 LABEL\"DATA\":CLS:COLOR3:PRINT\n\"WRITE DATA !!! LINE NUMBER 1000",
+            "replacement": "420 LABEL\"DATA\":CLS:COLOR3:PRINT\"WRITE DATA !!! LINE NUMBER 1000"
+          },
+          {
+            "match": "\"WRITE DATA !!! LINE NUMBER 1000\n~\":COLOR0:PRINT\"<< EXAMPLE 1>>\":",
+            "replacement": "\"WRITE DATA !!! LINE NUMBER 1000~\":COLOR0:PRINT\"<< EXAMPLE 1>>\":"
+          },
+          {
+            "match": "~\":COLOR0:PRINT\"<< EXAMPLE 1>>\":\nI$=\"1000 DATA (교사 수),(최대 학급 수),(",
+            "replacement": "~\":COLOR0:PRINT\"<< EXAMPLE 1>>\":I$=\"1000 DATA (교사 수),(최대 학급 수),("
+          },
+          {
+            "match": "I$=\"1000 DATA (교사 수),(최대 학급 수),(\n각학년의 학급수),(요일별 각학년의 수업시수)\":GOSUB",
+            "replacement": "I$=\"1000 DATA (교사 수),(최대 학급 수),(각학년의 학급수),(요일별 각학년의 수업시수)\":GOSUB"
+          },
+          {
+            "match": "각학년의 학급수),(요일별 각학년의 수업시수)\":GOSUB\n\"EX\"",
+            "replacement": "각학년의 학급수),(요일별 각학년의 수업시수)\":GOSUB\"EX\""
+          },
+          {
+            "match": "430 I$=\"1000 DATA55,10,10,9,8,6,\n6,6,6,5,3,6,7,6,7,5,3,6,7,6,7,5,",
+            "replacement": "430 I$=\"1000 DATA55,10,10,9,8,6,6,6,6,5,3,6,7,6,7,5,3,6,7,6,7,5,"
+          },
+          {
+            "match": "6,6,6,5,3,6,7,6,7,5,3,6,7,6,7,5,\n3\":GOSUB\"EX\":PRINT:PRINT\"<< EXAM",
+            "replacement": "6,6,6,5,3,6,7,6,7,5,3,6,7,6,7,5,3\":GOSUB\"EX\":PRINT:PRINT\"<< EXAM"
+          },
+          {
+            "match": "3\":GOSUB\"EX\":PRINT:PRINT\"<< EXAM\nPLE 2>>\":I$=\"1001 DATA (번호),(이름)",
+            "replacement": "3\":GOSUB\"EX\":PRINT:PRINT\"<< EXAMPLE 2>>\":I$=\"1001 DATA (번호),(이름)"
+          },
+          {
+            "match": "PLE 2>>\":I$=\"1001 DATA (번호),(이름)\n,(과목),(시수),(학급)\":GOSUB\"EX\"",
+            "replacement": "PLE 2>>\":I$=\"1001 DATA (번호),(이름),(과목),(시수),(학급)\":GOSUB\"EX\""
+          },
+          {
+            "match": "440 I$=\"1001 DATA15,LSW,무,4,2122.\n23242526\":GOSUB\"EX\":PRINT:PRINT\"",
+            "replacement": "440 I$=\"1001 DATA15,LSW,무,4,2122.23242526\":GOSUB\"EX\":PRINT:PRINT\""
+          },
+          {
+            "match": "23242526\":GOSUB\"EX\":PRINT:PRINT\"\nPUSH ANY KEY \";:BEEP:I$=INKEY$(1",
+            "replacement": "23242526\":GOSUB\"EX\":PRINT:PRINT\"PUSH ANY KEY \";:BEEP:I$=INKEY$(1"
+          },
+          {
+            "match": "PUSH ANY KEY \";:BEEP:I$=INKEY$(1\n):PRINT:PRINT:FORI=128TO159:PRIN",
+            "replacement": "PUSH ANY KEY \";:BEEP:I$=INKEY$(1):PRINT:PRINT:FORI=128TO159:PRIN"
+          },
+          {
+            "match": "):PRINT:PRINT:FORI=128TO159:PRIN\nTCHR$(I);\" \";:NEXT:DELETE1",
+            "replacement": "):PRINT:PRINT:FORI=128TO159:PRINTCHR$(I);\" \";:NEXT:DELETE1"
+          },
+          {
+            "match": "450 LABEL\"EX\":FORI=1TOLEN(I$):PR\nINTMID$(I$,I,1);:FORJ=1TO10:BEEP",
+            "replacement": "450 LABEL\"EX\":FORI=1TOLEN(I$):PRINTMID$(I$,I,1);:FORJ=1TO10:BEEP"
+          },
+          {
+            "match": "INTMID$(I$,I,1);:FORJ=1TO10:BEEP\nJ^2:NEXTJ,I:PRINT:RETURN",
+            "replacement": "INTMID$(I$,I,1);:FORJ=1TO10:BEEPJ^2:NEXTJ,I:PRINT:RETURN"
+          },
+          {
+            "match": "460 WOPENCHR$(12):PRINT#-1,\"OUT2\n35,83:OUT236,73:OUT237,71:OUT238",
+            "replacement": "460 WOPENCHR$(12):PRINT#-1,\"OUT235,83:OUT236,73:OUT237,71:OUT238"
+          },
+          {
+            "match": "35,83:OUT236,73:OUT237,71:OUT238\n,65:OUT239,78:OUT240,80:OUT241,6",
+            "replacement": "35,83:OUT236,73:OUT237,71:OUT238,65:OUT239,78:OUT240,80:OUT241,6"
+          },
+          {
+            "match": ",65:OUT239,78:OUT240,80:OUT241,6\n9:OUT242,79:CA.&H27:CA.&H2A:CA.&",
+            "replacement": ",65:OUT239,78:OUT240,80:OUT241,69:OUT242,79:CA.&H27:CA.&H2A:CA.&"
+          },
+          {
+            "match": "9:OUT242,79:CA.&H27:CA.&H2A:CA.&\nH39B9:R.\":CLOSE:END",
+            "replacement": "9:OUT242,79:CA.&H27:CA.&H2A:CA.&H39B9:R.\":CLOSE:END"
+          },
+          {
+            "match": "1000 DATA55,10,10,9,8,6,6,6,6,5,\n3,6,7,6,7,5,3,6,7,6,7,5,3",
+            "replacement": "1000 DATA55,10,10,9,8,6,6,6,6,5,3,6,7,6,7,5,3,6,7,6,7,5,3"
+          },
+          {
+            "match": "1007 DATA7,YGY,영,1,161718191A212\n2232425262728293132333435363738",
+            "replacement": "1007 DATA7,YGY,영,1,161718191A2122232425262728293132333435363738"
+          },
+          {
+            "match": "1009 DATA9,JYM,영,4,1718191A34373\n8",
+            "replacement": "1009 DATA9,JYM,영,4,1718191A343738"
+          },
+          {
+            "match": "1010 DATA10,KJR,영,4,282931323335\n36",
+            "replacement": "1010 DATA10,KJR,영,4,28293132333536"
+          },
+          {
+            "match": "1011 DATA11,YDS,영,4,212223242526\n27",
+            "replacement": "1011 DATA11,YDS,영,4,21222324252627"
+          },
+          {
+            "match": "1014 DATA14,JSC,무,4,111213313233\n34",
+            "replacement": "1014 DATA14,JSC,무,4,11121331323334"
+          },
+          {
+            "match": "1015 DATA15,LSW,무,4,141516172328\n29",
+            "replacement": "1015 DATA15,LSW,무,4,14151617232829"
+          },
+          {
+            "match": "1016 DATA16,LYJ,⟦custom glyph⟧,2,313233343536\n3738",
+            "replacement": "1016 DATA16,LYJ,⟦custom glyph⟧,2,3132333435363738"
+          },
+          {
+            "match": "1021 DATA20,JSH,⟦custom glyph⟧,2,212223242535\n363738",
+            "replacement": "1021 DATA20,JSH,⟦custom glyph⟧,2,212223242535363738"
+          },
+          {
+            "match": "1023 DATA22,HJH,⟦custom glyph⟧,2,212223242526\n272829",
+            "replacement": "1023 DATA22,HJH,⟦custom glyph⟧,2,212223242526272829"
+          },
+          {
+            "match": "1027 DATA26,LIS,도,2,313233343536\n3738",
+            "replacement": "1027 DATA26,LIS,도,2,3132333435363738"
+          },
+          {
+            "match": "1029 DATA29,SHK,과,3,212223242526\n2728",
+            "replacement": "1029 DATA29,SHK,과,3,2122232425262728"
+          },
+          {
+            "match": "1034 DATA34,KSS,육,3,313233343536\n3738",
+            "replacement": "1034 DATA34,KSS,육,3,3132333435363738"
+          },
+          {
+            "match": "1035 DATA35,LCS,육,3,212223242526\n272829",
+            "replacement": "1035 DATA35,LCS,육,3,212223242526272829"
+          },
+          {
+            "match": "1036 DATA36,JKP,육,3,111213141516\n1718191A",
+            "replacement": "1036 DATA36,JKP,육,3,1112131415161718191A"
+          },
+          {
+            "match": "1037 DATA37,KIC,음,2,18191A212223\n242526272829",
+            "replacement": "1037 DATA37,KIC,음,2,18191A212223242526272829"
+          },
+          {
+            "match": "1040 DATA39,USH,음,1,313233343536\n3738",
+            "replacement": "1040 DATA39,USH,음,1,3132333435363738"
+          },
+          {
+            "match": "1041 DATA39,USH,음,2,111213141516\n17",
+            "replacement": "1041 DATA39,USH,음,2,11121314151617"
+          },
+          {
+            "match": "1042 DATA42,IOB,⟦custom glyph⟧,2,111213141617\n1819",
+            "replacement": "1042 DATA42,IOB,⟦custom glyph⟧,2,1112131416171819"
+          },
+          {
+            "match": "1043 DATA42,IOB,⟦custom glyph⟧,1,313233343536\n3738",
+            "replacement": "1043 DATA42,IOB,⟦custom glyph⟧,1,3132333435363738"
+          },
+          {
+            "match": "1044 DATA44,JSW,⟦custom glyph⟧,2,151A21222324\n2526272829",
+            "replacement": "1044 DATA44,JSW,⟦custom glyph⟧,2,151A212223242526272829"
+          },
+          {
+            "match": "1048 DATA48,BCH,도,2,222324252627\n28",
+            "replacement": "1048 DATA48,BCH,도,2,22232425262728"
+          }
+        ]
       }
     }
   }
