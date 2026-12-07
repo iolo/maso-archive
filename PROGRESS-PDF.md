@@ -8664,3 +8664,13 @@ calling the function again. The range diagnostic retains its two
 existing joins inside the quoted message. Checked every surviving
 newline across the article's exports against the catalog matches and
 reproduced all 197 entries of the verified March reader.
+
+March 1995 article 0003, MUD directory on pages 268–269. The 98
+restored paper rows represent 97 directory records. Page 269 places
+“the End of the Line” under “Revenge of” in the name column. Joined
+the two name fragments while retaining the hostname, empty address
+field and port 2010 in their original columns. Keep all 96 boundaries
+between records, including the page transition from Kerovnia to
+Kingdoms. Verified four fields in every exported row. Of 197 March
+reader entries only directory.tsv changed. Refreshed the collection
+reader projection and ran its inventory audit across 7,742 exports.
