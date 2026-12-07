@@ -5114,3 +5114,24 @@ collision and fill pictures also use visual Unicode substitutes.
 These are transcription conventions. Their native character byte
 values and emulator execution remain unverified. The six pinned crops
 preserve the printed shapes.
+
+### September 1984, 한글 베이직 프로그램, article 0034, pages 241–244
+
+The two SPC-1000 demonstrations are separate BASIC programs. The graph
+demonstration has 158 numbered rows. The page 241 column break between
+1010 and 1020 and the page turn between 2110 and 2115 are both Keep.
+The baseball game has 57 numbered statements on page 242. Its line 1020
+ends the first printed row inside a quoted melody after D3+. The next
+row starts CA5F and contains the closing quote. The export joins them
+without inserting a space. The following line 1300 stays separate.
+
+The page 242 table captioned 리스트 1 is a third listing, with 13
+eight-byte rows starting at 1396. 리스트 2 on pages 243–244 has 264
+eight-byte rows in five panels. On page 244 the row after 9598 starts
+at E040. The export keeps the printed jump in addresses and resumes
+through E2DF. Both byte ranges, 9000–959F and E040–E2DF, are represented
+without filling the gap. The numbered demonstrations retain the Korean
+keywords and printed expressions. Counts of repeated decorative signs
+and padding within prompts are approximate. The programs have not been
+run on an SPC-1000 or compared to an independent binary. 리스트 3,
+starting in the right column of page 244, remains open.
