@@ -499,3 +499,13 @@ numbered MAKE LISZT groups cover 30 physical rows. The 170 LISZTER groups
 cover 613 rows across 16 blocks, including ten bracketed continuations.
 The ordered row IDs, archived group texts, downloads and reader projection
 agreed throughout. The original rows remain linked to their scan regions.
+
+### November 1984 · volunteer reader clipboard verification
+
+The rebuilt volunteer reader exposes 108 logical-text and companion downloads
+across 25 articles. Their source anchors cover all 103 native code blocks.
+At a 320-pixel viewport, Chromium selected each complete code element and
+copied it with Ctrl+C. All 108 clipboard strings, rendered texts and decoded
+download payloads matched the corresponding UTF-8 export files. This check
+covers the native code-block inventory. Examples embedded in prose and
+other page regions still need screening.
