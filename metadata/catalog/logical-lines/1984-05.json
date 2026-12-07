@@ -3773,7 +3773,8 @@
         "block_kind": "prose",
         "excerpt": "10 IF A>B THEN A=A-1\n    30 ...",
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep each numbered row within the answer choice. The indented 30 is a separate continuation target."
       },
       "elementary-q33-choice-2": {
         "blocks": [
@@ -3782,7 +3783,8 @@
         "block_kind": "prose",
         "excerpt": "10 IF A=<B THEN 30\n    20 A=A-1\n    30 ...",
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep each numbered row within the answer choice. The indented 20 assignment and 30 target have their own line numbers."
       },
       "elementary-q33-choice-3": {
         "blocks": [
@@ -3791,7 +3793,8 @@
         "block_kind": "prose",
         "excerpt": "10 IF A<B THEN 30\n    20 A=A-1\n    30 ...",
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep each numbered row within the answer choice. The indented 20 assignment and 30 target have their own line numbers."
       },
       "elementary-q33-choice-4": {
         "blocks": [
@@ -3800,7 +3803,8 @@
         "block_kind": "prose",
         "excerpt": "10 IF B=>A THEN 30\n    20 A=A-1\n    30 ...",
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep each numbered row within the answer choice. The indented 20 assignment and 30 target have their own line numbers."
       },
       "high-q3-choice-1": {
         "blocks": [

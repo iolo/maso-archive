@@ -10260,3 +10260,10 @@ June, 44 in July and 92 in August. Of these, 242 match their ordered
 labels directly, 42 include reviewed continuations, six include reviewed
 blank rows, and two June exports match indexed sections. The regenerated
 collection inventory has 478 comparisons with archive and export paths.
+
+May–July 1984 numbered listings outside the BASIC index comparison.
+Reviewed four May question 33 answer choices, three June speech listings,
+the five-row June DATA example and the July monitor listing. The answer
+choices indent subsequent numbered statements. The speech and monitor
+rows carry consecutive printed ordinals. All three monthly exports
+matched the collection reader.
