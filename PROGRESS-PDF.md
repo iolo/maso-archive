@@ -8616,3 +8616,11 @@ repeat in two declaration blocks. GetImeMode, SetImeMode and LibMain
 use a consistent multi-row function heading, and the getter and setter
 share the same initial mode-query sequence. The volume rebuild matched
 all 322 July reader entries.
+
+July 1995 articles 0045 and 0048, sprite direction and two bitmap
+setup routines. Recorded the 62 remaining Keep boundaries. The four
+direction cases repeat the velocity assignments and each has a separate
+break statement. Five member-access boundaries retain their Uncertain
+decisions. The bitmap example preserves the standalone copy comment
+inside the StretchDIBits argument list. All 322 July entries matched
+the collection reader after regeneration.

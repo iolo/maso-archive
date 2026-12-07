@@ -1856,6 +1856,36 @@
             "decision": "Uncertain",
             "match": "      ((struct enemyinfo huge*)(target->other))->\n          old_direction = S_RIGHT;",
             "reason": "Archived page 339 indents the member access. Repeated casts fill similar widths throughout the routine, so alignment alone cannot distinguish source indentation from a column wrap."
+          },
+          {
+            "decision": "Keep",
+            "match": "void ChangeDirection(struct General huge* target)\n[\n  int direction;\n\n  direction = (random(3) + 1 +\n    ((struct enemyinfo huge*)(target->other))",
+            "reason": "The switch repeats distinct velocity and current-direction assignments, an old-direction update and a break in each case. The initial direction expression indents its cast on a following row."
+          },
+          {
+            "decision": "Keep",
+            "match": "    ->old_direction) % 4;\n  switch(direction)[\n    case S_UP : target->dx = 0;\n      target->dy = -4;\n      target->current_direction = S_UP;\n      ((struct enemyinfo huge*)(target->other))->",
+            "reason": "The switch repeats distinct velocity and current-direction assignments, an old-direction update and a break in each case. The initial direction expression indents its cast on a following row."
+          },
+          {
+            "decision": "Keep",
+            "match": "          old_direction = S_UP;\n      break;\n    case S_LEFT : target->dx = -4;\n      target->dy = 0;\n      target->current_direction = S_LEFT;\n      ((struct enemyinfo huge*)(target->other))->",
+            "reason": "The switch repeats distinct velocity and current-direction assignments, an old-direction update and a break in each case. The initial direction expression indents its cast on a following row."
+          },
+          {
+            "decision": "Keep",
+            "match": "          old_direction = S_LEFT;\n      break;\n    case S_DOWN : target->dx = 0;\n      target->dy = 4;\n      target->current_direction = S_DOWN;\n      ((struct enemyinfo huge*)(target->other))->",
+            "reason": "The switch repeats distinct velocity and current-direction assignments, an old-direction update and a break in each case. The initial direction expression indents its cast on a following row."
+          },
+          {
+            "decision": "Keep",
+            "match": "          old_direction = S_DOWN;\n      break;\n    case S_RIGHT : target->dx = 4;\n      target->dy = 0;\n      target->current_direction = S_RIGHT;\n      ((struct enemyinfo huge*)(target->other))->",
+            "reason": "The switch repeats distinct velocity and current-direction assignments, an old-direction update and a break in each case. The initial direction expression indents its cast on a following row."
+          },
+          {
+            "decision": "Keep",
+            "match": "          old_direction = S_RIGHT;\n      break;\n  ]\n]",
+            "reason": "The switch repeats distinct velocity and current-direction assignments, an old-direction update and a break in each case. The initial direction expression indents its cast on a following row."
           }
         ]
       },
@@ -2287,6 +2317,16 @@
             "decision": "Keep",
             "match": "  ghPal = WinGCreateHalftonePalette();\n        // 하프톤 팔레트를 생성한다.\n  spDib = DibOpenFile (\"test.bmp\");\n        // TEST.BMP라는 그림 파일을 DIB로 읽어들인다.",
             "reason": "Each assignment is followed by its own indented comment describing the palette or bitmap operation."
+          },
+          {
+            "decision": "Keep",
+            "match": "case WM_CREATE: [\n  ClearSystemPalette();  // 시스템 팔레트를 초기화한다.\n  ghPal = WinGCreateHalftonePalette();",
+            "reason": "The case opens before palette initialization and ends after the halftone conversion and return. The two standalone comments describe the preceding assignments."
+          },
+          {
+            "decision": "Keep",
+            "match": "        // TEST.BMP라는 그림 파일을 DIB로 읽어들인다.\n  spDib = DibHalftoneDIB (spDib); // 읽어들인 그림을 하프톤 처리한다.\n  return 0;\n]",
+            "reason": "The case opens before palette initialization and ends after the halftone conversion and return. The two standalone comments describe the preceding assignments."
           }
         ]
       },
@@ -2301,6 +2341,16 @@
             "decision": "Keep",
             "match": "  StretchDIBits (WinGDC, 0, 0, DibWidth(pCurrentDIB),\n      // WinG 비트맵에 DIB를 복사\n   DibHeight(pCurrentDIB), 0, 0, DibWidth(pCurrentDIB),\n   DibHeight(pCurrentDIB), DibPtr(pCurrentDIB),\n   DibInfo(pCurrentDIB), CurrentDIBUsage, SRCCOPY);",
             "reason": "The copy annotation has its own comment delimiter between the destination and remaining arguments."
+          },
+          {
+            "decision": "Keep",
+            "match": "case WM_CREATE: [\n\n  AppOpenFile (hwnd, \"test.bmp\"); // 그림을 DIB 형식으로 읽는 함수\n\n  ......\n\n  WinGDC = WinGCreateDC (); // WinG DC 생성\n\n  Info.Header.biSize = sizeof (BITMAPINFOHEADER);\n  Info.Header.biWidth = DibWidth (pCurrentDIB);\n   // DIB의 너비를 구한다.\n  Info.Header.biHeight = -(DibHeight(pCurrentDIB));\n   // DIB의 높이를 구한다. 탑다운 방식을 위해\n   // 앞에 - 기호를 붙였다.\n\n  WinGBitmap = WinGCreateBitmap (WinGDC,\n       (BITMAPINFO far*)&Info, &pBits);\n      // WinG 비트맵을 생성한다.\n  WinGBitmap = SelectBimap (WinGDC, WinGBitmap);\n      // WinG 비트맵을 선택한다.\n\n   ...\n\n  SetStretchBltMode (WinGDC, COLORONCOLOR);\n\n  StretchDIBits (WinGDC, 0, 0, DibWidth(pCurrentDIB),",
+            "reason": "The bitmap header fields have separate assignments and comments. The bitmap creation call indents its remaining arguments. Omission markers and blank rows separate setup, mode selection and copying."
+          },
+          {
+            "decision": "Keep",
+            "match": "   DibInfo(pCurrentDIB), CurrentDIBUsage, SRCCOPY);\n\n   ...\n  return 0;\n]",
+            "reason": "The bitmap header fields have separate assignments and comments. The bitmap creation call indents its remaining arguments. Omission markers and blank rows separate setup, mode selection and copying."
           }
         ]
       },
