@@ -8132,3 +8132,9 @@ December 1987, article 0005, pp. 61–62. Reviewed both database command
 transcripts through their opening and closing empty rows. Keep all 37
 and 54 internal breaks respectively. Rebuilt the December exports and
 checked the resulting reader entries against the collection reader.
+
+March 1987 article 0010 and April 1987 article 0027. In assembly lists
+3 and 4 the empty opening row precedes ORG. Keep all 24 and 29 breaks.
+The Pascal heap sort ends at end. followed by an empty row. Keep all
+66 breaks. Rebuilt both volumes and matched all 41 article entries
+to the collection reader.
