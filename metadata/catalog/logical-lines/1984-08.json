@@ -264,11 +264,13 @@
       },
       "60-quotient-float": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. Each PRINT command is followed by its own result row."
       },
       "60-quotient-remainder": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 3 internal breaks. Each PRINT command is followed by its own result row."
       },
       "60-square-definition": {
         "format": "logo",
@@ -283,7 +285,8 @@
       },
       "60-square-invocation": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. Each PRINT command is followed by its own result row."
       },
       "61-abs-definition": {
         "format": "logo",
@@ -307,27 +310,33 @@
             "match": "THIS IS A\nLIST]",
             "replacement": "THIS IS A LIST]"
           }
-        ]
+        ],
+        "boundary_review": "Keep 5 internal breaks. Each PRINT has a separate output row, including the marked empty result for BUTFIRST [THIS]."
       },
       "61-list-literals": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 3 internal breaks. Each PRINT command is followed by its own result row."
       },
       "61-square-average": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 6 internal breaks. The first call and result precede a three-row AVERAGE definition. A second call and its result follow END."
       },
       "61-word-combine": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 5 internal breaks. Each PRINT command is followed by its own result row."
       },
       "61-word-first-last": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 5 internal breaks. Each PRINT command is followed by its own result row."
       },
       "61-word-literals": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 3 internal breaks. Each PRINT command is followed by its own result row."
       },
       "62-boast-definition": {
         "format": "logo",
@@ -352,35 +361,43 @@
             "match": "(BUTLAST :SLOGAN)\n:COLOR",
             "replacement": "(BUTLAST :SLOGAN) :COLOR"
           }
-        ]
+        ],
+        "boundary_review": "Keep 9 internal breaks. MAKE assignments occupy separate rows. Each PRINT is followed by its displayed result."
       },
       "62-make-flower": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 7 internal breaks. MAKE assignments occupy separate rows. Each PRINT is followed by its displayed result."
       },
       "62-make-number": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 2 internal breaks. MAKE assignments occupy separate rows. Each PRINT is followed by its displayed result."
       },
       "62-sentence-examples": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 5 internal breaks. Each PRINT command is followed by its own result row."
       },
       "62-triangle-list": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 9 internal breaks. The definition ends before the invocation. Its four output rows successively drop the first word, ending with LIST."
       },
       "62-word-versus-list": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 5 internal breaks. Each PRINT command is followed by its own result row."
       },
       "63-global-change": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 4 internal breaks. MAKE and CHANGE have separate command rows. The value produced by CHANGE precedes PRINT and its result."
       },
       "63-local-demo": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 12 internal breaks. Each procedure has its own TO and END. The invocation produces three separately annotated values in the order 1, 2, 1."
       },
       "63-new-price": {
         "format": "logo",
@@ -395,7 +412,8 @@
       },
       "63-overhead-examples": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 5 internal breaks. MAKE assignments occupy separate rows. Each PRINT is followed by its displayed result."
       },
       "63-sign-first": {
         "format": "txt",
@@ -404,15 +422,18 @@
             "match": "[OUTPUT\n\"POSITIVE]",
             "replacement": "[OUTPUT \"POSITIVE]"
           }
-        ]
+        ],
+        "boundary_review": "Keep 4 internal breaks. The three-row procedure ends before the call and its POSITIVE result."
       },
       "64-boolean-examples": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 5 internal breaks. Each PRINT command is followed by its own result row."
       },
       "64-comparison": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 3 internal breaks. Each PRINT command is followed by its own result row."
       },
       "64-positive-definition": {
         "format": "logo",
@@ -432,11 +453,13 @@
       },
       "64-print-arity": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 4 internal breaks. The second PRINT produces A followed by a separate interpreter diagnostic."
       },
       "64-sign-negative": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. Each PRINT command is followed by its own result row."
       },
       "64-sign-test": {
         "format": "logo",
@@ -456,15 +479,18 @@
             "match": "[BAD]\n[WOLF])",
             "replacement": "[BAD] [WOLF])"
           }
-        ]
+        ],
+        "boundary_review": "Keep 7 internal breaks. Each PRINT command is followed by its own result row."
       },
       "boast-session": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 5 internal breaks. The question repeats after the first answer. Each response occupies its own row."
       },
       "name-binding": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 4 internal breaks. MAKE assignments occupy separate rows. Each PRINT is followed by its displayed result."
       }
     },
     "0012": {

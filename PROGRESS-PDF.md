@@ -9465,3 +9465,9 @@ the address. Cross-referenced article 0038's two Yut correction rows
 with July article 0030. Verified the instruction lengths in eight
 disassemblies against their next addresses. All 415 July and August
 reader entries matched the preceding exports.
+
+August 1984 article 0011, Logo examples. Recorded 123 Keep breaks
+across 26 exports. TRIANGLE.LIST prints four progressively shorter
+lists after its invocation. DEMO and CHANGE produce three separately
+annotated outputs, and BUTFIRST on a single-item list produces an
+explicitly marked empty row. All 299 August exports matched the reader.
