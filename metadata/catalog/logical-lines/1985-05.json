@@ -1111,7 +1111,14 @@
       "sum-and-average-fragment": {
         "block": "p69-l2-labels",
         "excerpt": "100 '합계와 평균\n110 INPUT A\n120 INPUT B\n130 INPUT C\n140 INPUT D\n⋮\n200 S=A+B+C+D+--------",
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "140 INPUT D\n⋮\n200 S=A+B+C+D+--------",
+            "reason": "The vertical ellipsis marks omitted statements between the last displayed input and the sum."
+          }
+        ]
       },
       "locate-example": {
         "block": "p65-r1-labels",

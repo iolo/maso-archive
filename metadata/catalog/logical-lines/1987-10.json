@@ -220,7 +220,24 @@
         "items": [
           "lst5"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "330 IF PEEK(A+1)>=&H80 THEN AD=&H392E+(PEEK(\n+1)-&H81)*2     ELSE AD=&H39DE+(PEEK(A+1)-1",
+            "reason": "The printed right edge cuts off this expression. The following row continues the numbered statement, but the intervening text is unresolved."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "+1)-&H81)*2     ELSE AD=&H39DE+(PEEK(A+1)-1\n*2",
+            "reason": "The printed right edge cuts off this expression. The following row continues the numbered statement, but the intervening text is unresolved."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "340 PRINTRIGHT$(\"000\"+HEX$(PEEK(AD)+PEEK(AD+\n)*256),4)",
+            "reason": "The printed right edge cuts off this expression. The following row continues the numbered statement, but the intervening text is unresolved."
+          }
+        ]
       }
     },
     "0005": {

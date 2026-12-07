@@ -134,3 +134,11 @@ the command, both prompts and their answers, the annotated confirmation,
 the count and the continuation prompt. The file-insertion example shows
 four period-terminated facts, one per row below FILE INSERT. All three
 text exports retain their restored block references in the September catalog.
+
+October 1987 article 0003, Listing 5. The page 31 scan (mapped region
+lst5) shows the right edge cutting through the expressions on lines 330
+and 340. The following rows belong to those statements, but the scan
+does not establish every character across the three breaks. Preserve
+all three as Uncertain. May 1985 article 0027 uses a vertical ellipsis
+between lines 140 and 200 of the sum-and-average fragment. Keep the
+ellipsis on its own row. Both exports reproduced the existing text.
