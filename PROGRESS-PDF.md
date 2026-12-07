@@ -7764,3 +7764,10 @@ flush-left continuations in Korean comments and the final argument to
 strpbrk. Listing 2 supplies the same environment entry and equals-sign
 argument on one row. All 237 December exports matched the previous
 reader with those three joins applied.
+
+December 1992 article 0024, figures 14–17 on pages 318–320. All
+69 addressed rows advance by 0x10 within their five respective panels.
+Recorded Keep for all 64 internal boundaries. Figure 15 has two distinct
+ranges, 0000–0090 and 0160–01F0. Figure 17 retains its partially filled
+first row at 9410. Verified all 237 December reader exports byte for byte
+against the previous build.

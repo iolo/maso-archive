@@ -2215,7 +2215,14 @@
           "b-p318-figure14-dump"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0000  FB EB 05 01 34 12 00 05 08 00 01 D8 8E D0 BC F0\n0010  FF FB BB 13 04 8B 07 48 48 89 07 B1 06 D3 E0 8E\n0020  C0 BE 00 7C BF 00 01 B9 00 02 FC F3 A4 06 B8 33\n0030  01 50 CB BB 4C 00 8B 0F 8B 57 02 B8 84 01 89 07\n0040  8C C8 89 47 02 8E D8 89 0E 78 01 89 16 7A 01 C6\n0050  06 7D 01 02 C6 06 7E 01 00 C7 06 80 01 03 00 C6\n0060  06 7F 01 01 33 C0 50 8E C0 B8 00 7C 50 A3 82 01\n0070  E8 93 00 73 02 CD 18 CB 1A 03 00 C8 05 03 00 00\n0080  01 00 00 01 FB 80 FC 02 75 75 80 FA 01 7F 70 2E\n0090  FE 0E 7C 01 75 69 2E C6 06 7C 01 05 50 53 51 52\n00A0  06 1E 0E 1F 88 16 7E 01 C6 06 7F 01 00 C7 06 80\n00B0  01 01 00 C7 06 82 01 00 04 C6 06 7D 01 02 E8 43\n00C0  00 72 36 A1 06 01 BB 06 04 3B 07 75 03 EB 2A 90\n00D0  C6 06 7D 01 03 C6 06 7F 01 01 C7 06 80 01 03 00\n00E0  E8 21 00 72 14 C6 06 7F 01 00 C7 06 80 01 01 00\n00F0  C7 06 82 01 00 01 E8 0B 00 1F 07 5A 59 5B 58 2E",
+            "reason": "The 16 row addresses advance by 0x10 from 0000 through 00F0 within this panel."
+          }
+        ]
       },
       "b-p318-lbc-memory-cure-data": {
         "blocks": [
@@ -2264,14 +2271,28 @@
           "c-p319-figure15-dump-a"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0000  EB 1C 90 49 42 4D 20 20 33 2E 33 00 02 02 01 00\n0010  02 70 00 D0 02 FD 02 00 09 00 02 00 00 00 33 C0\n0020  8E D0 BC 00 7C 8E D8 A1 13 04 2D 02 00 A3 13 04\n0030  B1 06 D3 E0 2D C0 07 8E C0 BE 00 7C 8B FE B9 00\n0040  01 F3 A5 8E C8 0E 1F E8 00 00 32 E4 CD 13 80 26\n0050  F8 7D 80 8B 1E F9 7D 0E 58 2D 20 00 8E C0 E8 3C\n0060  00 8B 1E F9 7D 43 B8 C0 FF 8E C0 E8 2F 00 33 C0\n0070  A2 F7 7D 8E D8 A1 4C 00 8B 1E 4E 00 C7 06 4C 00\n0080  D0 7C 8C 0E 4E 00 0E 1F A3 2A 7D 89 1E 2C 7D 8A\n0090  16 F8 7D EA 00 7C 00 C0 B8 01 03 EB 03 B8 01 02",
+            "reason": "The 10 row addresses advance by 0x10 from 0000 through 0090 within this panel."
+          }
+        ]
       },
       "c-p319-figure15-dump-b": {
         "blocks": [
           "c-p319-figure15-dump-b"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0160  E8 60 FF BE 02 80 BF 02 7C B9 1C 00 F3 A4 81 3E\n0170  FC 81 57 13 75 15 80 3E FB 81 00 73 0D A1 F5 81\n0180  A3 F5 7D 8B 36 F9 81 E9 08 01 C3 81 3E 0B 80 00\n0190  02 75 F7 80 3E 0D 80 02 72 F0 8B 0E 0E 80 A0 10\n01A0  80 98 F7 26 16 80 03 C8 B8 20 00 F7 26 11 80 05\n01B0  FF 01 BB 00 02 F7 F3 03 C8 89 0E F5 7D A1 13 7C\n01C0  2B 06 F5 7D 8A 1E 0D 7C 33 D2 32 FF F7 F3 40 8B\n01D0  F8 80 26 F7 7D FB 3D F0 0F 76 05 80 0E F7 7D 04\n01E0  BE 01 00 8B 1E 0E 7C 4B 89 1E F3 7D C6 06 B2 7E\n01F0  FE EB 0D 01 00 0C 00 01 00 A6 00 00 57 13 55 AA",
+            "reason": "The 10 row addresses advance by 0x10 from 0160 through 01F0 within this panel."
+          }
+        ]
       },
       "c-p319-pp-boot-cure-data": {
         "blocks": [
@@ -2299,7 +2320,14 @@
           "c-p319-figure16-dump"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0000  E9 92 00 73 55 4D 73 44 6F 73 00 01 81 1E 00 00\n0010  00 01 00 AB 00 44 1A 16 17 C1 02 EB 04 6E 1C 6C\n0020  7E 00 00 00 00 00 00 00 00 00 00 00 00 00 E8 06\n0030  5F F2 1D 80 00 00 00 80 00 F2 1D 5C 00 F2 1D 6C\n0040  00 F2 1D 10 07 29 5D C5 00 29 5D 00 F0 02 00 4D\n0050  5A F0 00 84 00 8C 04 40 01 00 00 FF FF BE 0E 10\n0060  07 84 19 C5 00 BE 0E 1C 00 00 00 55 6B 00 CD 09\n0070  05 00 20 00 E5 16 35 4E 00 02 10 00 E0 FF 00 00\n0080  54 61 28 99 43 4F 4D 4D 41 4E 44 2E 43 4F 4D 01\n0090  00 00 00 00 00 FC B4 E0 CD 21 80 FC E0 73 16 80\n00A0  FC 03 72 11 B4 DD BF 00 01 BE 10 07 03 F7 2E 8B\n00B0  8D 11 00 CD 21 8C C8 05 10 00 8E D0 BC 00 07 50\n00C0  B8 C5 00 50 CB FC 06 2E 8C 06 31 00 2E 8C 06 39\n00D0  00 2E 8C 06 3D 00 2E 8C 06 41 00 8C C0 05 10 00\n00E0  2E 01 06 49 00 2E 01 06 45 00 B4 E0 CD 21 80 FC\n00F0  E0 73 13 80 FC 03 07 2E 8E 16 45 00 2E 8B 26 43",
+            "reason": "The 16 row addresses advance by 0x10 from 0000 through 00F0 within this panel."
+          }
+        ]
       },
       "c-p320-jerusalem-com-data": {
         "blocks": [
@@ -2355,7 +2383,14 @@
           "c-p320-figure17-dump"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "9410                                         E8 00 00\n9420  5E 81 EE 6B 00 FC 2E 81 BC 05 07 4D 5A 74 0E FA\n9430  8B E6 81 C4 08 08 FB 3B 26 06 00 73 CD 50 06 56\n9440  1E 8B FE 33 C0 50 8E D8 C4 06 4C 00 2E 89 84 F4\n9450  06 2E 8C 84 F6 06 2E 89 84 EF 06 2E 8C 84 F1 06\n9460  A1 02 01 3D 00 F0 75 76 2E 89 84 F1 06 A1 00 01\n9470  2E 89 84 EF 06 B2 80 A1 06 01 3D 00 F0 74 1C 80\n9480  FC C8 72 5A 80 FC F4 73 55 A8 7F 75 51 8E D8 81\n9490  3E 00 00 55 AA 75 47 8A 16 02 00 8E D8 32 F6 B1\n94A0  09 D3 E2 8B CA 33 F6 AD 3D 80 FA 75 08 AD 3D 80\n94B0  73 74 0D 75 15 3D F6 C2 75 12 AD 3D 80 75 75 0A\n94C0  46 AD 3D CD 40 74 0A 83 EE 03 4E 4E 4E E2 D8 EB\n94D0  0D 83 EE 07 2E 89 B5 F4 06 2E 8C 9D F6 06 8B F7\n94E0  1F C4 06 84 00 2E 89 84 4F 07 2E 8C 84 51 07 0E\n94F0  1F 3D EE 02 75 0F 33 FF B9 EF 06 AC AE 75 06 E2\n9500  FA 07 E9 8D 00 07 B4 49 CD 21 BB FF FF B4 48 CD\n9510  21 81 EB E7 00 72 7B 8C C1 F9 13 CB B4",
+            "reason": "The 17 row addresses advance by 0x10 from 9410 through 9510 within this panel."
+          }
+        ]
       },
       "c-p321-darkavenger-memory-data": {
         "blocks": [
