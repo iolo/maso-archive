@@ -555,14 +555,136 @@
           "a-function-catalogue"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "너무\n작으면",
+            "replacement": "너무 작으면",
+            "reason": "The Korean description continues within the same function entry."
+          },
+          {
+            "decision": "Join",
+            "match": "분\n할하는",
+            "replacement": "분할하는",
+            "reason": "The Korean description continues within the same function entry."
+          },
+          {
+            "decision": "Join",
+            "match": "효율적\n이다",
+            "replacement": "효율적이다",
+            "reason": "The Korean description continues within the same function entry."
+          },
+          {
+            "decision": "Join",
+            "match": "처\n리가",
+            "replacement": "처리가",
+            "reason": "The Korean description continues within the same function entry."
+          },
+          {
+            "decision": "Join",
+            "match": "그래픽\n모드",
+            "replacement": "그래픽 모드",
+            "reason": "The Korean description continues within the same function entry."
+          },
+          {
+            "decision": "Join",
+            "match": "실행\n되어야",
+            "replacement": "실행되어야",
+            "reason": "The Korean description continues within the same function entry."
+          },
+          {
+            "decision": "Join",
+            "match": "호출한\n다",
+            "replacement": "호출한다",
+            "reason": "The Korean description continues within the same function entry."
+          },
+          {
+            "decision": "Join",
+            "match": "D—투\n영이다",
+            "replacement": "D—투영이다",
+            "reason": "The Korean description continues within the same function entry."
+          },
+          {
+            "decision": "Join",
+            "match": "하나의\n함수로",
+            "replacement": "하나의 함수로",
+            "reason": "The Korean description continues within the same function entry."
+          },
+          {
+            "decision": "Join",
+            "match": "팩\n터",
+            "replacement": "팩터",
+            "reason": "The Korean description continues within the same function entry."
+          },
+          {
+            "decision": "Join",
+            "match": "행\n렬을",
+            "replacement": "행렬을",
+            "reason": "The Korean description continues within the same function entry."
+          },
+          {
+            "decision": "Join",
+            "match": "즉\n(xc",
+            "replacement": "즉 (xc",
+            "reason": "The Korean description continues within the same function entry."
+          },
+          {
+            "decision": "Join",
+            "match": "커\n야",
+            "replacement": "커야",
+            "reason": "The Korean description continues within the same function entry."
+          },
+          {
+            "decision": "Join",
+            "match": "시야\n가",
+            "replacement": "시야가",
+            "reason": "The Korean description continues within the same function entry."
+          },
+          {
+            "decision": "Join",
+            "match": "작아야\n한다",
+            "replacement": "작아야 한다",
+            "reason": "The Korean description continues within the same function entry."
+          },
+          {
+            "decision": "Join",
+            "match": "선\n이",
+            "replacement": "선이",
+            "reason": "The Korean description continues within the same function entry."
+          },
+          {
+            "decision": "Join",
+            "match": "없\n다",
+            "replacement": "없다",
+            "reason": "The Korean description continues within the same function entry."
+          },
+          {
+            "decision": "Join",
+            "match": "다\n\n르다",
+            "replacement": "다르다",
+            "reason": "The Korean description continues within the same function entry."
+          },
+          {
+            "decision": "Keep",
+            "match": "void _tsetfov()\nD—투영일 때 시야를 조절하는 함수\nvoid _fsetfov()\n원근 투영일 때 시야를 조절하는 함수\nvoid _tsetfl()\nD—투영일 때 초점거리를 조절하는 함수\nvoid _fsetfl()\n원근 투영일 때 초점거리를 조절하는 함수\nvoid _tproject(x, y, z, *sx, *sy)\nD—투영을 하는 함수로 시좌표의 (x, y, z)를 (sx, sy)로 투영한다.\n\n오버플로우(over flow)에 대한 대비가 없다. 실행 도중 r의 값이 너무 작으면 런타임 에러가 난다.\nvoid _fproject(x, y, z, *sx, *sy)\n원근 투영 함수. 이것 또한 오버플로우에 대한 대비를 해 놓지 않았다.\nvoid _tline3d(x1, y1, z1, x2, y2, z2)\nD—투영일 때 라인 함수. 선분의 길이와 _detail의 값에 비례해서 분할하는 개수가 늘어난다. 일정한 개수로 분할하는 것보다 좀 더 효율적이다.\nvoid _fline3d(x1, y1, z1, x2, y2, z2)\n원근 투영용 라인 함수. 원리를 구현만 하기 위한 것이므로 클리핑 처리가 없다.\nvoid initgraph3d(*gd, *gm, *path)\n그래픽 모드 초기화하고 기타 변수를 초기화한다.\ninitgraph와 변수의 쓰임이 같다. gd는 그래픽 디바이스, gm은 그래픽 모드, path는 BGI 드라이버가 있는 디렉토리까지의 경로이다.\n_fov에만 값을 직접 대입하는 이유는 setproject()가 제일 먼저 실행되어야 하는데 setproject() 함수는 setfov() 함수를 내부에서 호출한다. 그 때 _fov의 값은 미정 상태이기 때문이다.\nvoid setproject(int p)\n투영 방법을 결정하는 함수. 0일 때는 원근 투영, 그 외의 경우는 D—투영이다. 투영 방법에 의존하는 함수에 대해 포인터를 바꾸어서 하나의 함수로 두 가지 투영을 처리할 수 있게 한다. 투영법에 따라 스케일 팩터(_kx, _ky)의 값이 다르므로 setfov() 함수를 내부에서 호출한다.\nvoid setcamera(xc, yc, zc, xo, yo, zo)\n카메라의 위치와 목표점을 정한다. 그리고 시좌표로 변환하기 위한 행렬을 구한다. 변환 행렬을 구하는 방법은 다른 책을 참고하기 바란다.\n(xc, yc, zc)는 카메라의 위치, (xo, yo, zo)는 목표점의 위치이다. 즉 (xc, yc, zc)에서 (xo, yo, zo)를 바라보는 형태이다.\nvoid setfl(length)\n카메라의 초점거리를 정한다(mm 단위). 초점거리는 당연히 0보다 커야 한다. 광각렌즈는 초점거리가 짧다. 반대로 초점거리가 길수록 시야가 좁게 되는데, 줌렌즈가 이 경우이다.\nvoid setfov(field)\n카메라의 시야를 정한다(° 단위). 각도는 0보다 크고 180보다 작아야 한다.\nvoid setdetail(detail)\nD—투영에서 선분을 분할하는 정도를 결정한다. detail 값이 클수록 선이 매끄럽게 되나, 4 이상일 경우는 속도만 느려질 뿐 이득이 별로 없다.\nvoid transform(*x, *y, *z)\n공간좌표의 한 점을 시좌표의 값으로 변환한다.\nvoid project(x, y, z, *sx, *sy)\n시좌표의 점을 투영한다. 투영 방법에 따라 수행하는 함수와 결과가 다르다.\nvoid line3d(x1, y1, z1, x2, y2, z2)\n(x1, y1, z1)에서 (x2, y2, z2)까지 선분을 긋는다.",
+            "reason": "Each signature introduces its own description. Complete explanatory sentences and paragraph breaks remain separate."
+          }
+        ]
       },
       "a-p226-variable-catalogue": {
         "blocks": [
           "a-p226-variable-catalogue"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#define R\n표준 35mm 카메라의 절반 크기인 17.5mm\n#define RAD\n육십분법을 호도법(radian)으로 변환하기 위한 상수\n#define KY\n스케일 팩터(scale factor) 중 _ky에 대한 식\nfloat _xc, _yc, _zc\n카메라의 위치\nfloat _xo, _yo, _zo\n카메라의 목표점\nfloat _t11~_t33\n시좌표계로 변환하기 위한 행렬\nfloat _fov\n시야(field of view), 육십분법 단위\nfloat _fl\n초점거리. 단위는 mm이다.\nfloat _cx, _cy\n2차원 화면의 중심 좌표\nfloat _kx, _ky\n화면 상에 상을 정확한 비율 크기로 나타내기 위한 상수\nint _detail\n선분을 분할하는 정도를 결정하는 함수\nvoid (*_setfl)\n초점거리를 결정하는 함수에 대한 포인터\nvoid (*_setfov)\n시야를 조절하는 함수에 대한 포인터\nvoid (*_setproject)\n투영 함수에 대한 포인터\nvoid (*_line3d)\n라인 함수에 대한 포인터",
+            "reason": "Each declaration has its own explanatory row."
+          }
+        ]
       },
       "list1": {
         "blocks": [
@@ -570,35 +692,124 @@
           "b-list1-continuation"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "void (*_project)( float x, float y, float z, int *sx, int\n*sy );",
+            "replacement": "void (*_project)( float x, float y, float z, int *sx, int *sy );",
+            "reason": "The flush-left parameter fragment completes the declaration. The header and implementation give the same argument sequence."
+          },
+          {
+            "decision": "Join",
+            "match": "void (*_line3d)( float x1, float y1, float z1, float x2,\nfloat y2, float z2 );",
+            "replacement": "void (*_line3d)( float x1, float y1, float z1, float x2, float y2, float z2 );",
+            "reason": "The flush-left parameter fragment completes the declaration. The header and implementation give the same argument sequence."
+          },
+          {
+            "decision": "Join",
+            "match": "void _tline3d( float x1, float y1, float z1, float x2, float\ny2, float z2 )",
+            "replacement": "void _tline3d( float x1, float y1, float z1, float x2, float y2, float z2 )",
+            "reason": "The flush-left parameter fragment completes the declaration. The header and implementation give the same argument sequence."
+          },
+          {
+            "decision": "Join",
+            "match": "void _fline3d( float x1, float y1, float z1, float x2, float\ny2, float z2 )",
+            "replacement": "void _fline3d( float x1, float y1, float z1, float x2, float y2, float z2 )",
+            "reason": "The flush-left parameter fragment completes the declaration. The header and implementation give the same argument sequence."
+          },
+          {
+            "decision": "Join",
+            "match": "void setcamera( float xc, float yc, float zc, float xo,\nfloat yo, float zo )",
+            "replacement": "void setcamera( float xc, float yc, float zc, float xo, float yo, float zo )",
+            "reason": "The flush-left parameter fragment completes the declaration. The header and implementation give the same argument sequence."
+          },
+          {
+            "decision": "Join",
+            "match": "void line3d( float x1, float y1, float z1, float x2, float\ny2, float z2 )",
+            "replacement": "void line3d( float x1, float y1, float z1, float x2, float y2, float z2 )",
+            "reason": "The flush-left parameter fragment completes the declaration. The header and implementation give the same argument sequence."
+          },
+          {
+            "decision": "Keep",
+            "match": "#include <math.h>\n#include <graphics.h>\n#include \"3dlib.h\"\n\n/* global variables */\n\n#define R 17.5 /* half size of camera in milimeter unit */\n#define RAD (M_PI / 180.0 )\n#define KY (-_kx*((_cy*4.0)/(_cx*3.0)))\n\nfloat _xc, _yc, _zc; /* camera's position */\nfloat _xo, _yo, _zo; /* camera's objective */\nfloat _t11, _t12, _t13,\n      _t21, _t22, _t23,\n      _t31, _t32, _t33; /* transformation matrix elements */\nfloat _fov; /* field of view in degree unit */\nfloat _fl; /* focal length in milimeter unit */\nfloat _cx, _cy; /* center position of screen */\nfloat _kx, _ky; /* scale factor */\nint _detail;\n\nvoid (*_setfl)();\nvoid (*_setfov)();\nvoid (*_project)( float x, float y, float z, int *sx, int *sy );\nvoid (*_line3d)( float x1, float y1, float z1, float x2, float y2, float z2 );\n\n/* implementations of invisible functions */\n\nvoid _tsetfov()\n{\n  _kx = _cx / sin(_fov*RAD/2.0);\n  _ky = KY;\n}\n\nvoid _fsetfov()\n{\n  _kx = _cx / tan(_fov*RAD/2.0);\n  _ky = KY;\n}\n\nvoid _tsetfl()\n{\n  _fov = 2*asin( R/sqrt(_fl*_fl+R*R) );\n  _tsetfov();\n}\n\nvoid _fsetfl()\n{\n  _fov = atan2( R, _fl );\n  _fsetfov();\n}\n\nvoid _tproject( float x, float y, float z, int *sx, int *sy )\n{\nfloat r;\n  r = sqrt( x*x + y*y + z*z );\n  *sx = (int)( _cx + _kx*x/r );\n  *sy = (int)( _cy + _ky*y/r );\n}\n\nvoid _fproject( float x, float y, float z, int *sx, int *sy )\n{\n  *sx = (int)( _cx + _kx*x/z );\n  *sy = (int)( _cy + _ky*y/z );\n}\n\nvoid _tline3d( float x1, float y1, float z1, float x2, float y2, float z2 )\n{\nfloat dx, dy, dz;\nfloat x,y;\nint sx1, sy1, sx2, sy2;\nint i,n;\nfloat l;\n\n  transform( &x1, &y1, &z1 );\n  transform( &x2, &y2, &z2 );\n  _tproject( x1, y1, z1, &sx1, &sy1 );\n  _tproject( x2, y2, z2, &sx2, &sy2 );\n  moveto( sx1, sy1 );\n  x = (float)sx1 - (float)sx2;\n  y = (float)sy1 - (float)sy2;\n  n = (int)(_detail*sqrt(x*x+y*y)/200.0) + 2;\n  dx = (x2 - x1) / n;\n  dy = (y2 - y1) / n;\n  dz = (z2 - z1) / n;\n  for ( i = 1; i < n; i ++ ) {\n    x1 += dx;\n    y1 += dy;\n    z1 += dz;\n    _tproject( x1, y1, z1, &sx1, &sy1 );\n    lineto( sx1, sy1 );\n  }\nlineto( sx2, sy2 );\n}\n\nvoid _fline3d( float x1, float y1, float z1, float x2, float y2, float z2 )\n{\nfloat dx, dy, dz;\nint sx1, sy1, sx2, sy2;\n\n  transform( &x1, &y1, &z1 );\n  transform( &x2, &y2, &z2 );\n  _fproject( x1, y1, z1, &sx1, &sy1 );\n  _fproject( x2, y2, z2, &sx2, &sy2 );\n  line( sx1, sy1, sx2, sy2 );\n}\n\n/* implementations of visible functions */\n\nvoid initgraph3d( int *gd, int *gm, char *path )\n{\n  initgraph( gd, gm, path );\n  _cx = getmaxx() / 2.0;\n  _cy = getmaxy() / 2.0;\n  _fov = 90;\n  setproject( 1 );\n  setcamera( 10.0, 0.0, 0.0, 0.0, 0.0, 0.0);\n  setdetail( 1 );\n}\n\nvoid setproject( int p )\n{\n  if ( p == 0 ) {\n    _project = &_fproject;\n    _setfl   = &_fsetfl;\n    _setfov  = &_fsetfov;\n    _line3d  = &_fline3d;\n  }\n  else {\n    _project = &_tproject;\n    _setfl   = &_tsetfl;\n    _setfov  = &_tsetfov;\n    _line3d  = &_tline3d;\n  }\n  setfov(_fov);\n}\n\nvoid setcamera( float xc, float yc, float zc, float xo, float yo, float zo )\n{\nfloat dx,dy,dz;\nfloat l,m;\nfloat sinth,costh, sinph,cosph;\n  _xc = xc;\n  _yc = yc;\n  _zc = zc;\n  _xo = xo;\n  _yo = yo;\n  _zo = zo;\n  dx = xc - xo;\n  dy = yc - yo;\n  dz = zc - zo;\n  l = sqrt( dx*dx + dy*dy + dz*dz );\n  m = sqrt( dx*dx + dy*dy );\n  sinth = dy / m; costh = dx / m;\n  sinph = m / l; cosph = dz / l;\n  _t11 =-sinth;      _t12 = costh;      _t13 = 0.0;\n  _t21 =-costh*cosph; _t22 =-sinth*cosph; _t23 = sinph;\n  _t31 =-costh*sinph; _t32 =-sinth*sinph; _t33 =-cosph;\n}\n\nvoid setfl( float length )\n{\n  _fl = length;\n  (*_setfl)();\n}\n\nvoid setfov( float field )\n{\n  _fov = field;\n  (*_setfov)();\n}\n\nvoid setdetail( int detail )\n{\n  _detail = detail;\n}\n\nvoid transform( float *x, float *y, float *z )\n{\nfloat tx, ty, tz;\n  tx = *x - _xc;\n  ty = *y - _yc;\n  tz = *z - _zc;\n  *x = _t11*tx + _t12*ty + _t13*tz;\n  *y = _t21*tx + _t22*ty + _t23*tz;\n  *z = _t31*tx + _t32*ty + _t33*tz;\n}\n\nvoid project( float x, float y, float z, int *sx, int *sy )\n{\n  (*_project)( x, y, z, sx, sy );\n}\n\nvoid line3d( float x1, float y1, float z1, float x2, float y2, float z2 )\n{\n  (*_line3d)( x1, y1, z1, x2, y2, z2 );\n}",
+            "reason": "The matrix declaration groups three coefficients per aligned row. Function bodies separate declarations, assignments and branches."
+          }
+        ]
       },
       "b-list5": {
         "blocks": [
           "b-list5"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <conio.h>\n#include <math.h>\n#include <graphics.h>\n#include \"3dlib.h\"\n\nvoid draw(void);\n\nvoid main(void)\n{\nint gd = VGA,gm = VGAMED;\nfloat x;\n\n  initgraph3d( &gd, &gm , \"\" );\n  setbkcolor( WHITE );\n  setpalette( WHITE,BLACK );\n  setfov( 180.0 );\n\n  for ( x = 0; x <= 30; ) {\n    setvisualpage( 1 );\n    setactivepage( 0 );\n    clearviewport();\n    setcamera( 4*cos(x),4*sin(x),x/6-2, 0,0,x/20 );\n    draw();\n    x += 0.2;\n\n    setvisualpage( 0 );\n    setactivepage( 1 );\n    clearviewport();\n    setcamera( 4*cos(x),4*sin(x),x/6-2, 0,0,x/20 );\n    draw();\n    x += 0.2;\n  }\n\n  getch();\n  closegraph();\n}\n\nvoid draw(void)\n{\n  line3d( -1, -1, -1, -1, -1, 1 );\n  line3d( 1, -1, -1, 1, -1, 1 );\n  line3d( 1, 1, -1, 1, 1, 1 );\n  line3d( -1, 1, -1, -1, 1, 1 );\n\n  line3d( -1, -1, -1, 1, -1, -1 );\n  line3d( 1, -1, -1, 1, 1, -1 );\n  line3d( 1, 1, -1, -1, 1, -1 );\n  line3d( -1, 1, -1, -1, -1, -1 );\n\n  line3d( -1, -1, 1, 1, -1, 1 );\n  line3d( 1, -1, 1, 1, 1, 1 );\n  line3d( 1, 1, 1, -1, 1, 1 );\n  line3d( -1, 1, 1, -1, -1, 1 );\n\n}",
+            "reason": "The page-flip sequences repeat as separate blocks and each line3d call draws one edge."
+          }
+        ]
       },
       "b-p229-list2": {
         "blocks": [
           "b-p229-list2"
         ],
         "format": "h",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "void _Cdecl setcamera( float xc, float yc, float zc,\nfloat xo, float yo, float zo );",
+            "replacement": "void _Cdecl setcamera( float xc, float yc, float zc, float xo, float yo, float zo );",
+            "reason": "The flush-left parameter fragment completes the declaration. The header and implementation give the same argument sequence."
+          },
+          {
+            "decision": "Join",
+            "match": "void _Cdecl project( float x, float y, float z, int *sx,\nint *sy );",
+            "replacement": "void _Cdecl project( float x, float y, float z, int *sx, int *sy );",
+            "reason": "The flush-left parameter fragment completes the declaration. The header and implementation give the same argument sequence."
+          },
+          {
+            "decision": "Join",
+            "match": "void _Cdecl line3d( float x1, float y1, float z1, float x2,\nfloat y2, float z2 );",
+            "replacement": "void _Cdecl line3d( float x1, float y1, float z1, float x2, float y2, float z2 );",
+            "reason": "The flush-left parameter fragment completes the declaration. The header and implementation give the same argument sequence."
+          },
+          {
+            "decision": "Keep",
+            "match": "#include <graphics.h>\n\n#if __STDC__\n#define _Cdecl\n#else\n#define _Cdecl cdecl\n#endif\n\n#ifdef __cplusplus\nextern \"C\" {\n#endif\n\nvoid _Cdecl initgraph3d( int *gd, int *gm, char *path );\n\nvoid _Cdecl setproject( int p );\nvoid _Cdecl setcamera( float xc, float yc, float zc, float xo, float yo, float zo );\nvoid _Cdecl setfl( float length );\nvoid _Cdecl setfov( float field );\nvoid _Cdecl setdetail( int detail );\n\nvoid _Cdecl transform( float *x, float *y, float *z );\nvoid _Cdecl project( float x, float y, float z, int *sx, int *sy );\n\nvoid _Cdecl line3d( float x1, float y1, float z1, float x2, float y2, float z2 );\n\n#ifdef __cplusplus\n}\n#endif",
+            "reason": "Each prototype and conditional compilation directive has its own row."
+          }
+        ]
       },
       "b-p229-list3": {
         "blocks": [
           "b-p229-list3"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <conio.h>\n#include \"3dlib.h\"\n\nvoid draw();\n\nvoid main(void)\n{\nint gd = DETECT,gm;\n\n  initgraph3d( &gd, &gm, \"\");\n  setcamera( 4, 4, 1, 0, 0, 3 );\n\n  setproject( 0 );\n  draw();\n\n  getch();\n  cleardevice();\n\n  setproject( 1 );\n  draw();\n\n  getch();\n  closegraph();\n}\n\nvoid draw()\n{\n  line3d( 1,0,0, 1,1,0 );\n  line3d( 1,1,0, 0,1,0 );\n\n  line3d( 1,0,0, 1,0,5 );\n  line3d( 1,1,0, 1,1,5 );\n  line3d( 0,1,0, 0,1,5 );\n\n  line3d( 1,0,5, 1,1,5 );\n  line3d( 1,1,5, 0,1,5 );\n}",
+            "reason": "The two projection modes each have a separate draw call. Each edge occupies one command row."
+          }
+        ]
       },
       "b-p229-list4": {
         "blocks": [
           "b-p229-list4"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <conio.h>\n#include \"3dlib.h\"\n\nvoid draw();\n\nvoid main(void)\n{\nint gd = DETECT,gm;\n\n  initgraph3d( &gd, &gm, \"\");\n  setdetail( 4 );\n  setcamera( 5, 0, 0, 0, 0, 0 );\n  setfov( 170 );\n  setproject( 1 );\n  draw();\n  getch();\n  cleardevice();\n  setproject( 0 );\n  draw();\n  getch();\n  closegraph();\n}\n\nvoid draw()\n{\nint i;\n\n  for ( i = -10; i <= 10; i++ ) {\n    line3d( 0, -10, i, 0, 10, i );\n    line3d( 0, i, -10, 0, i, 10 );\n  }\n}",
+            "reason": "The loop draws two lines per iteration using separate calls."
+          }
+        ]
       }
     },
     "0014": {

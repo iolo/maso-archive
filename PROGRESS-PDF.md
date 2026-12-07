@@ -7710,3 +7710,10 @@ closing brace. Recorded Keep for the third-to-fourth argument break
 and classified 15: as a displaced printed row label. Verified all 237
 December reader exports against the preceding build with only that label
 removed. The archived transcription retains the original placement.
+
+December 1992 article 0013, 3D projection library. Reviewed seven exports.
+Joined eighteen breaks within Korean function descriptions and nine
+within C parameter lists. The header and implementation repeat the
+same parameters but wrap at different positions. The matrix declaration
+retains its three aligned coefficient rows. Compared all 237 December
+exports with the previous reader after applying the 27 recorded joins.
