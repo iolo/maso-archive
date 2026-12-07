@@ -11507,6 +11507,1137 @@
           "p256r12:7": ""
         }
       }
+    },
+    "0035": {
+      "apple-ghost-frontier-soft": {
+        "boundaries": {
+          "apple-ghost-frontier-soft:100:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:110:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:130:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:140:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:170:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:180:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:190:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:200:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:210:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:220:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:260:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:310:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:320:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:340:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:350:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:370:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:380:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:400:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:410:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:430:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:440:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:460:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:470:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:490:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:500:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:520:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:530:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:550:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:560:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:580:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:590:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:610:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:620:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:640:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:650:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:670:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:680:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:710:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": " "
+            }
+          ],
+          "apple-ghost-frontier-soft:720:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:770:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:780:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:800:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:840:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:850:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:860:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:870:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:880:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:890:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:900:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:910:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:920:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:930:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:940:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:950:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:960:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:970:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:980:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:990:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1000:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1010:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1020:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1030:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1040:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1050:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1060:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1080:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1090:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1100:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1110:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1120:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1130:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1140:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1160:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1170:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1180:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1190:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1200:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1210:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1220:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1230:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1280:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1300:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": " "
+            }
+          ],
+          "apple-ghost-frontier-soft:1310:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1380:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1390:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1450:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1460:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1470:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1490:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1540:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1570:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": " "
+            }
+          ],
+          "apple-ghost-frontier-soft:1610:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1630:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1650:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1660:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1661:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1690:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1700:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1730:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1750:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1770:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1780:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1790:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1791:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1820:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1830:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1831:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1850:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": " "
+            }
+          ],
+          "apple-ghost-frontier-soft:1870:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": " "
+            }
+          ],
+          "apple-ghost-frontier-soft:1890:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": " "
+            }
+          ],
+          "apple-ghost-frontier-soft:1920:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1930:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": " "
+            }
+          ],
+          "apple-ghost-frontier-soft:1960:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1970:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:1980:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:2060:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:2070:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:2100:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:2110:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:2120:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:2130:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:2170:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:2180:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:2190:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:2210:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": " "
+            }
+          ],
+          "apple-ghost-frontier-soft:2240:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": " "
+            }
+          ],
+          "apple-ghost-frontier-soft:2250:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:2260:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:2280:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:2290:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:2330:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:2340:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:2350:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:2380:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:2390:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:2400:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:2410:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:2440:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:2460:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": " "
+            }
+          ],
+          "apple-ghost-frontier-soft:2480:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:2490:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:2500:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:2510:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:2530:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:2570:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:2580:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:2590:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:2600:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:2610:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:2660:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:2720:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:2721:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:2730:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:2731:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ],
+          "apple-ghost-frontier-soft:2760:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": " "
+            }
+          ],
+          "apple-ghost-frontier-soft:2770:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": " "
+            }
+          ],
+          "apple-ghost-frontier-soft:2780:1": [
+            {
+              "decision": "Join",
+              "indent": "   ",
+              "separator": ""
+            }
+          ]
+        },
+        "layout_rows": {}
+      }
     }
   },
   "volume": "1984-08"

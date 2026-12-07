@@ -2,6 +2,8 @@
 
 ## August 1984 logical listings · 2026-12-07
 
+The August 1984 listing inventory and export checks cover all 284 declared groups and all 1,159 code blocks across 37 restored article records. Each of the 286 reader entries matches its exported file byte for byte. The exports contain 5,933 logical lines, including 284 in 사과 귀신 (0035). Its 26 hexadecimal sprite DATA rows supply 416 bytes for the 13 sprites. Line 330 also contains a transcribed apostrophe after DATA. Game execution and browser clipboard checks remain unverified for this pass.
+
 The twenty-second August batch covers 우주괴물 소탕작전 (0034, Flyboat), 253 logical lines. All 48 sprite expressions on lines 1350–1820 contain eight hexadecimal CHR$ values apiece. The joystick DATA on lines 150–170 supplies 99 bytes. The printed loader runs from 0 through $60 and consumes the first 97. Ambiguous display padding remains marked. August now has **285 exports and 5,649 logical lines**. Execution remains unverified.
 
 The twenty-first August batch covers 신판 UFO (0033), 308 logical lines. The character loader reads 12 fields for each character from 129 through 199. The listing supplies exactly 71 twelve-field DATA rows. One field on line 10078 retains a transcribed apostrophe before 255. Unresolved display padding is marked in the projection. August now has **284 exports and 5,396 logical lines**. Execution remains unverified.
