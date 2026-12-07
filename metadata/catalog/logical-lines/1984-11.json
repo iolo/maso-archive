@@ -1602,14 +1602,16 @@
         ],
         "format": "asm",
         "joins": [],
-        "assembly_columns": "cycles"
+        "assembly_columns": "cycles",
+        "boundary_review": "Keep 13 internal breaks. All 14 source rows match the source fields in the printout after normalizing column spacing. Cycle columns, the timing heading and loop annotations belong to the report."
       },
       "a-routine-example-printout": {
         "blocks": [
           "a-routine-example"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 19 internal breaks. All 14 source rows match the source fields in the printout after normalizing column spacing. Cycle columns, the timing heading and loop annotations belong to the report."
       },
       "a-basic-example": {
         "format": "bas",
@@ -1652,14 +1654,16 @@
         ],
         "format": "asm",
         "joins": [],
-        "apple_assembler_group": "a-goodmusic-listing"
+        "apple_assembler_group": "a-goodmusic-listing",
+        "boundary_review": "Keep 156 internal breaks. All 157 source rows match the source fields in the printout after normalizing column spacing. The object-file announcement and blank separator are additional report rows."
       },
       "a-goodmusic-listing-printout": {
         "blocks": [
           "a-goodmusic-listing"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 158 internal breaks. All 157 source rows match the source fields in the printout after normalizing column spacing. The object-file announcement and blank separator are additional report rows."
       },
       "b-timing-analysis": {
         "blocks": [
@@ -1667,14 +1671,16 @@
         ],
         "format": "asm",
         "joins": [],
-        "assembly_columns": "cycles"
+        "assembly_columns": "cycles",
+        "boundary_review": "Keep 15 internal breaks. All 16 source rows match the source fields in the printout after normalizing column spacing. Cycle columns, the timing heading and loop annotations belong to the report."
       },
       "b-timing-analysis-printout": {
         "blocks": [
           "b-timing-analysis"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 19 internal breaks. All 16 source rows match the source fields in the printout after normalizing column spacing. Cycle columns, the timing heading and loop annotations belong to the report."
       },
       "b-organ-shape-listing": {
         "blocks": [
@@ -1682,14 +1688,16 @@
         ],
         "format": "asm",
         "joins": [],
-        "assembly_columns": "z80"
+        "assembly_columns": "z80",
+        "boundary_review": "Keep 502 internal breaks. All 503 source rows match the source fields in the printout after normalizing column spacing."
       },
       "b-organ-shape-listing-printout": {
         "blocks": [
           "b-organ-shape-listing"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 502 internal breaks. All 503 source rows match the source fields in the printout after normalizing column spacing."
       },
       "c-organ-performance-listing": {
         "blocks": [
@@ -1697,14 +1705,16 @@
         ],
         "format": "asm",
         "joins": [],
-        "assembly_columns": "z80"
+        "assembly_columns": "z80",
+        "boundary_review": "Keep 420 internal breaks. All 421 source rows match the source fields in the printout after normalizing column spacing."
       },
       "c-organ-performance-listing-printout": {
         "blocks": [
           "c-organ-performance-listing"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 420 internal breaks. All 421 source rows match the source fields in the printout after normalizing column spacing."
       },
       "music-call": {
         "block": "a-usage-explanation",

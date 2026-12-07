@@ -9608,3 +9608,10 @@ Verified 159 Keep boundaries in 15 exports. Compiler rows 0 through
 The output records give one angle per row from 0 through 360 in steps
 of 15. The function and subroutine templates place omission markers
 on either side of RETURN. All 184 November exports matched the reader.
+
+November 1984 article 0002, music routines and organ listings. Compared
+five source exports with their printouts. All 1,111 source rows matched
+in order after normalizing column spacing. The timing reports add
+headings and loop annotations. The GOODMUSIC report adds an object-file
+announcement and blank separator. Recorded 2,224 Keep breaks across
+the ten exports. All 184 November entries matched the preceding build.
