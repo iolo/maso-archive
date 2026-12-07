@@ -2844,28 +2844,56 @@
           "b-p386-port-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "outportb(0x305,0x1a) : ⟦leader to circled 1⟧\ndata =inportb(0x304) : ⟦leader to circled 2⟧",
+            "reason": "The two circled references label separate port-write and port-read statements."
+          }
+        ]
       },
       "b-p387-hex307": {
         "blocks": [
           "b-p387-hex307"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "3    0    7\n0011 0000 0111",
+            "reason": "Each hexadecimal digit on the first row corresponds to the group of four bits below it."
+          }
+        ]
       },
       "b-p387-hex90": {
         "blocks": [
           "b-p387-hex90"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "9    0\n1001 0000",
+            "reason": "Each hexadecimal digit on the first row corresponds to the group of four bits below it."
+          }
+        ]
       },
       "b-p388-turbo-example": {
         "blocks": [
           "b-p388-turbo-example"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "in_data=inportb(port_address) :\n    /* 지정한 포트의 데이타를 읽어 옴 */\noutportb(port_address, out_.data) :\n    /* 지정한 포트로 데이타를 내보냄 */",
+            "reason": "Each port operation is followed by its own delimited explanatory comment."
+          }
+        ]
       },
       "b-p388-asm-example1": {
         "blocks": [
@@ -2876,6 +2904,13 @@
           {
             "match": "레지스터에 읽어들인\n                  값을 저장",
             "replacement": "레지스터에 읽어들인 값을 저장"
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "mov    dx,  port_address\nin     al,  dx /* al 레지스터에 읽어들인 값을 저장해 둠 */",
+            "reason": "The first instruction loads the port address into DX. The second transfers the byte."
           }
         ]
       },
@@ -2889,6 +2924,13 @@
             "match": "레지스터에 있는 값을\n                  지정 포트",
             "replacement": "레지스터에 있는 값을 지정 포트"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "mov    dx,  port_address\nout    dx,  al /* al 레지스터에 있는 값을 지정 포트에 출력함 */",
+            "reason": "The first instruction loads the port address into DX. The second transfers the byte."
+          }
         ]
       },
       "b-p388-flow-step1": {
@@ -2896,42 +2938,84 @@
           "b-p388-flow-step1"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "①\noutportb(0x309, 0x90) :\noutportb(0x30b, 0x82) :",
+            "reason": "The circled step number labels the following flowchart operation. Each port access or test occupies a separate row."
+          }
+        ]
       },
       "b-p388-flow-step2": {
         "blocks": [
           "b-p388-flow-step2"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "②\ninportb(0x309) == 0 ?",
+            "reason": "The circled step number labels the following flowchart operation. Each port access or test occupies a separate row."
+          }
+        ]
       },
       "b-p388-flow-step3": {
         "blocks": [
           "b-p388-flow-step3"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "③\noutportb(0x308, 0) :\noutportb(0x30a, 0) :",
+            "reason": "The circled step number labels the following flowchart operation. Each port access or test occupies a separate row."
+          }
+        ]
       },
       "b-p388-flow-step4": {
         "blocks": [
           "b-p388-flow-step4"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "④\ninportb(0x309) == 0 ?",
+            "reason": "The circled step number labels the following flowchart operation. Each port access or test occupies a separate row."
+          }
+        ]
       },
       "b-p388-flow-step5": {
         "blocks": [
           "b-p388-flow-step5"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "⑤\noutportb(0x30a, 3) :\noutportb(0x308, 3) :",
+            "reason": "The circled step number labels the following flowchart operation. Each port access or test occupies a separate row."
+          }
+        ]
       },
       "b-p388-flow-step6": {
         "blocks": [
           "b-p388-flow-step6"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "⑥\noutportb(0x305, low−address++) :\noutportb(0x306, high−address++) :\npic−data[i++] = inportb(0x304) :",
+            "reason": "The circled step number labels the following flowchart operation. Each port access or test occupies a separate row."
+          }
+        ]
       },
       "my_diz-header": {
         "blocks": [
@@ -2940,7 +3024,14 @@
         ],
         "format": "h",
         "joins": [],
-        "basename": "my_diz"
+        "basename": "my_diz",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "\n:   프레임 그래버 헤더 화일\n\n#define A_PA    0x304\n#define A_PB    0x305\n#define A_PC    0x306\n#define A_PCTRL 0x307\n#define B_PA    0x308\n#define B_PB    0x309\n#define B_PC    0x30a\n#define B_PCTRL 0x30b\n\n#define ESC 27\n#define HOMEKEY 327\n#define ENDKEY 335\n#define UPKEY 328\n#define DOWNKEY 336\n#define PGUPKEY 329\n#define PGDNKEY 337\n#define LEFTKEY 331\n#define RIGHTKEY 333\n#define F1 315\n#define F2 316\n#define F3 317\n#define F5 319\n#define F6 320\n#define F8 322\n#define F9 323\n#define PRTSCR 370   /** 〈Ctrl-PrtScr〉 **/\n#define GET_PIC    ' '\n#define CONTI_PIC  ''\n#define LARGE 0\n#define SAVE  1\n#define LOAD  0\n\n#define BAD   100\n#define GOOD  101\n#define CONTI 102\n\n#define MAX_PUT 10\n#define MIN_PUT 20\n#define ADD_PUT 11\n#define SUB_PUT 12\n#define AVE_PUT 13",
+            "reason": "Port addresses, key codes and operation constants each have a separate define directive."
+          }
+        ]
       },
       "my_diz": {
         "blocks": [
@@ -2985,7 +3076,14 @@
           "d-p396-a094-118"
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "\n:      어셈블리어 루틴\n:      Turbo Assembler 2.5 Compiler (TASM)\n\nDOSSEG\n.MODEL COMPACT\n.STACK 100H\n.DATA\n      : 8255 포트 지정 어드레스 매크로\n       A_PA   EQU 304h\n       A_PB   EQU 305h\n       A_PC   EQU 306h\n       A_PCTRL EQU 307h\n\n       B_PA   EQU 308h\n       B_PB   EQU 309h\n       B_PC   EQU 30ah\n       B_PCTRL EQU 30bh\n\n.CODE\n\n       public _asm_init\n\n       _asm_init      proc   near\n\n          : 그래버의 초기화\n             mov    dx,A_PCTRL\n             : A_8255 중의 포트 A를 입력용으로 지정(데이타 버스)\n             mov    al,9bh\n             : 포트 B, C를 출력용으로 지정(어드레스 버스)\n             out    dx,al\n             mov    dx,B_PCTRL\n             : B_8255 중의 포트 B를 입력용으로 지정(수직동기 확인)\n             mov    al,82h\n             : 나머지 출력용으로 지정(그래버 컨트롤)\n             out    dx,al\n             mov    dx,B_PA\n             mov    al,2\n             out    dx,al\n             mov    dx,B_PC\n             mov    al,1\n             out    dx,al\n\n             nop\n             nop\n\n      : 수직동기 검출 대기  VERT_SYNC1\n             call    VERT_SYNC1\n\n      : A/D 변환 시작 신호 출력\n             mov    dx,B_PA\n             mov    al,0\n             out    dx,al\n             nop\n             mov    dx,B_PC\n             mov    al,0\n             out    dx,al\n             nop\n             nop\n\n      : 수직동기 검출 대기  VERT_SYNC2\n             mov    dx,B_PB\n          wait2:\n             in     al,dx\n             cmp    al,1\n             je     wait2\n\n      : A/D 변환 끝 신호 출력\n             nop\n             mov    dx,B_PC\n             mov    al,3\n             out    dx,al\n             nop\n             mov    dx,B_PA\n             out    dx,al\n             nop\n             mov    dx,A_PCTRL\n             mov    al,90h\n             out    dx,al\n             nop\n\n             ret\n\n       _asm_init      endp\n\n       VERT_SYNC1     proc near\n             nop\n             mov    dx,B_PB\n          wait1:\n             nop\n             nop\n             nop\n             in     al,dx\n             cmp    al,0\n             jne    wait1\n\n          wait11:\n             nop\n             nop\n             nop\n             in     al,dx\n             cmp    al,0\n             je     wait11\n\n      : 수직블렝킹 구간동안 A/D를 지연시키기 위한 루틴\n             mov    ax,80     : 이 값은 PC의 속도에 따라\n          lp:                : 10 255 사이의 값을 가진다.\n             nop             : 빠른 PC일수록 크게 한다.\n             nop             : 80 정도 -> 386SX 20Mhz\n             dec    ax\n             cmp    ax,0\n             jne    lp\n\n             ret\n\n       VERT_SYNC1 endp\n\nEND",
+            "reason": "Port constants, labels and instructions occupy distinct rows. The delay-loop comments span several instructions, including the lp label and successive nop instructions."
+          }
+        ]
       }
     },
     "0032": {

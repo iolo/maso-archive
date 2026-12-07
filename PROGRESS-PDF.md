@@ -7731,3 +7731,10 @@ implementation files. The headers confirm the intact parameter names
 direction_a and location_a. The three axis rotations repeat the same
 two-argument call with a different coordinate. All 237 December exports
 matched the preceding reader after applying the recorded joins.
+
+December 1992 article 0029, frame-grabber examples on pages 386–388,
+MY_DIZ header and assembly routines. Recorded Keep for 179 boundaries
+in fourteen exports. The hexadecimal digits align with four-bit groups
+below them. The assembly delay-loop explanation continues across
+distinct instructions and a label. All 237 December exports matched
+the preceding reader byte for byte. The main C program remains to review.
