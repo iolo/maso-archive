@@ -1,0 +1,216 @@
+{
+  "articles": {
+    "0002": {
+      "brun-example": {
+        "blocks": [
+          "learning-brun"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0003": {
+      "foundations-monitor-input": {
+        "blocks": [
+          "opening-foundations-monitor-input"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "09\n       AD",
+            "replacement": "09 AD"
+          }
+        ]
+      },
+      "foundations-disassembly": {
+        "blocks": [
+          "opening-foundations-disassembly"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "foundations-basic": {
+        "blocks": [
+          "ending-foundations-basic"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "foundations-assembly": {
+        "blocks": [
+          "ending-foundations-assembly"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "foundations-branch-example": {
+        "blocks": [
+          "ending-foundations-branch-example"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "foundations-jump-example": {
+        "blocks": [
+          "ending-foundations-jump-example"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0004": {
+      "game-monitor-example": {
+        "blocks": [
+          "opening-game-monitor-example"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "game-basic-example": {
+        "blocks": [
+          "opening-game-basic-example"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "game-lines": {
+        "blocks": [
+          "opening-game-lines-start",
+          "opening-game-lines-end"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "game-shift-example": {
+        "blocks": [
+          "opening-game-shift-example"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "game-update-example": {
+        "blocks": [
+          "opening-game-update-example"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "game-parity-example": {
+        "blocks": [
+          "opening-game-parity-example"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "game-score": {
+        "blocks": [
+          "opening-game-score-start",
+          "opening-game-score-end"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "game-string-example": {
+        "blocks": [
+          "opening-game-string-example"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "game-print-example": {
+        "blocks": [
+          "continuation-game-print-example"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "0에\n                     서 시작",
+            "replacement": "0에서 시작"
+          },
+          {
+            "match": "내용 로\n                     드",
+            "replacement": "내용 로드"
+          }
+        ]
+      },
+      "game-button-example": {
+        "blocks": [
+          "continuation-game-button-example"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0014": {
+      "bit-forms": {
+        "blocks": [
+          "opening-bit-forms"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "bit-examples": {
+        "blocks": [
+          "opening-bit-examples"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "daa-example": {
+        "blocks": [
+          "opening-daa-example"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "cpi-example": {
+        "blocks": [
+          "opening-cpi-example"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "cpd-example": {
+        "blocks": [
+          "opening-cpd-example-a",
+          "opening-cpd-example-b"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "in-example": {
+        "blocks": [
+          "opening-in-example"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0015": {
+      "mid-example": {
+        "blocks": [
+          "mid-example"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0019": {
+      "integer-division-example": {
+        "blocks": [
+          "opening-integer-division-example"
+        ],
+        "format": "f",
+        "joins": []
+      },
+      "real-division-example": {
+        "blocks": [
+          "opening-real-division-example"
+        ],
+        "format": "f",
+        "joins": []
+      }
+    }
+  },
+  "volume": "1984-10"
+}

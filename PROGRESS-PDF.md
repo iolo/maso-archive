@@ -1,5 +1,9 @@
 # PDF restoration progress
 
+## October 1984 logical listings · 2026-12-07
+
+The typed listing pass covers 29 code blocks across six articles, producing 26 exports and 159 lines. The restored monitor entry at $0800 matches the 15 bytes in the adjacent disassembly. Two split Korean assembly comments are rejoined. The block-game loops and the CPD instruction example each span multiple printed regions. Every generated reader entry matched its exported file. Additional listings are recorded as image panels, including the Condor BASIC program on printed page 47. Their transcription coverage and the browser check remain open.
+
 ## September 1984 logical listings · 2026-12-07
 
 The September 1984 logical-line pass is complete for the restored article maps. All 116 mapped code blocks are represented. The volunteer reader passed clipboard and download-content checks at a 320-pixel viewport for all 52 exports (2,870 lines). The medical billing program spans two archived listing groups and exports as one 234-line program. Six wrapped Z80 DEFM strings were joined with a space confirmed by the accompanying hex dumps. The typing practice assembly report retains its printed diagnostics, and the BASIC recovery article preserves the two memory snapshots separately. Program execution remains unverified.
