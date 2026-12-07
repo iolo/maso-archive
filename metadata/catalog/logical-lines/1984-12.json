@@ -2245,6 +2245,118 @@
         "row_kind": "opaque-hex-address-and-byte-fields",
         "joins": []
       }
+    },
+    "0021": {
+      "listing-1": {
+        "format": "bas",
+        "boundaries": {
+          "listing-1:printed:270": [
+            {
+              "decision": "Join",
+              "indent": "    ",
+              "separator": ""
+            }
+          ],
+          "listing-1:printed:280": [
+            {
+              "decision": "Join",
+              "indent": "    ",
+              "separator": " "
+            }
+          ],
+          "listing-1:printed:350": [
+            {
+              "decision": "Join",
+              "indent": "    ",
+              "separator": " "
+            }
+          ],
+          "listing-1:printed:360": [
+            {
+              "decision": "Join",
+              "indent": "    ",
+              "separator": " "
+            }
+          ],
+          "listing-1:printed:370": [
+            {
+              "decision": "Join",
+              "indent": "    ",
+              "separator": " "
+            }
+          ],
+          "listing-1:printed:550": [
+            {
+              "decision": "Join",
+              "indent": "    ",
+              "separator": ""
+            }
+          ]
+        }
+      },
+      "listing-2": {
+        "format": "bas",
+        "boundaries": {
+          "listing-2:printed:350": [
+            {
+              "decision": "Join",
+              "indent": "    ",
+              "separator": " "
+            }
+          ],
+          "listing-2:printed:360": [
+            {
+              "decision": "Join",
+              "indent": "    ",
+              "separator": ""
+            }
+          ],
+          "listing-2:printed:370": [
+            {
+              "decision": "Join",
+              "indent": "    ",
+              "separator": ""
+            }
+          ]
+        }
+      },
+      "listing-3": {
+        "format": "bas",
+        "boundaries": {
+          "listing-3:printed:270": [
+            {
+              "decision": "Join",
+              "indent": "    ",
+              "separator": " "
+            }
+          ],
+          "listing-3:printed:420": [
+            {
+              "decision": "Join",
+              "indent": "    ",
+              "separator": ""
+            }
+          ]
+        }
+      },
+      "listing-4": {
+        "format": "bas",
+        "boundaries": {
+          "listing-4:printed:250": [
+            {
+              "decision": "Join",
+              "indent": "    ",
+              "separator": " "
+            }
+          ],
+          "listing-4:printed:450": [
+            {
+              "decision": "Uncertain",
+              "reason": "Only the closing quote is on the continuation row. The original trailing space count in the printed message is unresolved."
+            }
+          ]
+        }
+      }
     }
   }
 }
