@@ -1478,14 +1478,16 @@
         ],
         "format": "asm",
         "apple_assembler_group": "a-listing-1",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 25 internal breaks. All 26 source rows match the numbered source fields in the assembler report in order. The source-file and object-file announcements occupy separate report rows."
       },
       "a-listing-1-printout": {
         "blocks": [
           "a-listing-1"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 27 internal breaks. All 26 source rows match the numbered source fields in the assembler report in order. The source-file and object-file announcements occupy separate report rows."
       },
       "a-listing-2": {
         "blocks": [
@@ -1493,14 +1495,16 @@
         ],
         "format": "asm",
         "apple_assembler_group": "a-listing-2",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 47 internal breaks. All 48 source rows match the numbered source fields in the assembler report in order. The source-file and object-file announcements occupy separate report rows. The report also contains 9 separately addressed rows of object bytes."
       },
       "a-listing-2-printout": {
         "blocks": [
           "a-listing-2"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 58 internal breaks. All 48 source rows match the numbered source fields in the assembler report in order. The source-file and object-file announcements occupy separate report rows. The report also contains 9 separately addressed rows of object bytes."
       },
       "b-listing-4": {
         "blocks": [
@@ -1508,14 +1512,16 @@
         ],
         "format": "asm",
         "apple_assembler_group": "b-listing-4",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 73 internal breaks. All 74 source rows match the numbered source fields in the assembler report in order. The source-file and object-file announcements occupy separate report rows. The report also contains 9 separately addressed rows of object bytes."
       },
       "b-listing-4-printout": {
         "blocks": [
           "b-listing-4"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 84 internal breaks. All 74 source rows match the numbered source fields in the assembler report in order. The source-file and object-file announcements occupy separate report rows. The report also contains 9 separately addressed rows of object bytes."
       },
       "b-listing-5": {
         "blocks": [
@@ -1523,14 +1529,16 @@
         ],
         "format": "asm",
         "apple_assembler_group": "b-listing-5",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 37 internal breaks. All 38 source rows match the numbered source fields in the assembler report in order. The source-file and object-file announcements occupy separate report rows."
       },
       "b-listing-5-printout": {
         "blocks": [
           "b-listing-5"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 39 internal breaks. All 38 source rows match the numbered source fields in the assembler report in order. The source-file and object-file announcements occupy separate report rows."
       },
       "b-listing-6": {
         "blocks": [
@@ -1538,14 +1546,16 @@
         ],
         "format": "asm",
         "apple_assembler_group": "b-listing-6",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 58 internal breaks. All 59 source rows match the numbered source fields in the assembler report in order. The source-file and object-file announcements occupy separate report rows."
       },
       "b-listing-6-printout": {
         "blocks": [
           "b-listing-6"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 60 internal breaks. All 59 source rows match the numbered source fields in the assembler report in order. The source-file and object-file announcements occupy separate report rows."
       },
       "c-listing-7": {
         "blocks": [
@@ -1553,14 +1563,16 @@
         ],
         "format": "asm",
         "apple_assembler_group": "c-listing-7",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 89 internal breaks. All 90 source rows match the numbered source fields in the assembler report in order. The source-file and object-file announcements occupy separate report rows."
       },
       "c-listing-7-printout": {
         "blocks": [
           "c-listing-7"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 91 internal breaks. All 90 source rows match the numbered source fields in the assembler report in order. The source-file and object-file announcements occupy separate report rows."
       },
       "c-listing-8": {
         "blocks": [
@@ -1568,14 +1580,16 @@
         ],
         "format": "asm",
         "apple_assembler_group": "c-listing-8",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 51 internal breaks. All 52 source rows match the numbered source fields in the assembler report in order. The source-file and object-file announcements occupy separate report rows. The report also contains 2 separately addressed rows of object bytes."
       },
       "c-listing-8-printout": {
         "blocks": [
           "c-listing-8"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 55 internal breaks. All 52 source rows match the numbered source fields in the assembler report in order. The source-file and object-file announcements occupy separate report rows. The report also contains 2 separately addressed rows of object bytes."
       },
       "carry-example": {
         "block": "b-carry-example",
