@@ -9501,3 +9501,11 @@ table. In article 0029 the punctuated object byte at 0330 has its own
 BRK row between 032F and 0331. The sorting transcript has nine indexed
 records before sorting and nine after it. All 299 August exports
 matched the preceding build.
+
+August 1984 numbered BASIC review. Checked all 92 exports against
+their statement-specific boundary decisions. Of 4,053 surviving breaks,
+3,867 introduce numbered statements, 19 have explicit Keep decisions
+within statements and 167 remain Uncertain. One uncertain continuation
+starts with a digit: the fragment beginning with 1:PRINT in MSX Lander
+line 4200. Its parent statement identifies the break. All 299 August
+reader entries matched the preceding build.
