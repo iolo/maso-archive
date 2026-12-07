@@ -14773,7 +14773,7 @@
       }
     },
     "0032": {
-      "superleague-through-5150": {
+      "superleague-full": {
         "anchor": "opening-explanation",
         "format": "bas",
         "joins": [],
@@ -15584,6 +15584,335 @@
                 ]
               },
               "5150 LOCATE1,11"
+            ]
+          },
+          {
+            "region": "sl220-code-left",
+            "segment": "ending",
+            "sha256": "f5d49c925a64ebb7cd45102dd1fe7b294b1d552654733d9e68bd5db590a3318f",
+            "lines": [
+              {
+                "rows": [
+                  "5160 PRINT\"Otherwrise you want t",
+                  "o extra\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "5170 LOCATE1,12",
+              {
+                "rows": [
+                  "5180 PRINT\"inning then push the",
+                  "'A' key.\""
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "5190 I$=INKEY$(1)",
+              "5200 IFI$=\"F\"THEN5380",
+              "5210 IFI$=\"E\"THEN4980",
+              "5220 IFI$=\"A\"THEN5240",
+              "5230 BEEP:GOTO5190",
+              "5240 REM && EXTRA INNINGS",
+              "5250 T=300",
+              "5260 BX=15:BY=8",
+              "5270 EX=EX+1",
+              "5280 IFEX=3THEN5330",
+              "5290 FORI=0TO511",
+              "5300 OUTI,&H20:OUTI+&H800,0",
+              "5310 NEXT",
+              "5320 GOTO1150",
+              "5330 COLOR4:CLS",
+              "5340 LOCATE5,5",
+              {
+                "rows": [
+                  "5350 PRINT\"I'm tired !",
+                  "          Please never never",
+                  "          come back to me.\""
+                ],
+                "separators": [
+                  " ",
+                  " "
+                ]
+              },
+              "5360 PLAY\"O4E5O3D7O2C9O1C9C9C9\"",
+              "5370 END",
+              "5380 REM && PENALTY KICK",
+              "5390 CLS",
+              "5400 BEEP",
+              "5410 L1=0:R1=0:PT=3",
+              "5420 BEEP",
+              "5430 KP=15",
+              "5440 LINE(0,0)-(63,31),PSET,2,BF",
+              "5450 GOSUB2440",
+              "5460 LOCATE9,0",
+              {
+                "rows": [
+                  "5470 PRINTUSING\"SCORE  ##:##\";SL",
+                  ",SR"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "5480 IF(L1=R1)*(L1>4)*((SL-SR)<>",
+                  "0)THEN4690"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "5490 LOCATE8,2",
+              "5500 PRINT\"╱▒▒▒▒▒▒▒▒▒▒▒▒▒▒╲\"",
+              "5510 LOCATE7,3",
+              "5520 PRINT\"╱▒▒┐          ┌▒▒╲\"",
+              "5530 LOCATE7,4",
+              "5540 PRINT\"▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒\"",
+              "5550 LOCATE7,5:PRINT\"▒▒▒┐\"",
+              "5560 LOCATE21,5:PRINT\"┌▒▒▒\"",
+              "5570 LOCATE7,6:PRINT\"▒▒┐\"",
+              "5580 LOCATE22,6:PRINT\"┌▒▒\"",
+              "5590 LOCATEKP,6:PRINT\"▬▬\"",
+              "5600 LOCATE11,12",
+              "5610 PRINT\"○○○○○○○○○○\"",
+              "5620 IFL1=R1THEN5640",
+              "5630 IFL1>R1THEN5670",
+              "5640 LOCATE2,8:PRINT\"1 PLAYER\"",
+              "5650 LOCATE2,9:PRINT\"  ORDER\"",
+              "5660 PT=1:L1=L1+1:GOTO5700",
+              "5670 LOCATE22,8:PRINT\"2 PLAYER\"",
+              "5680 LOCATE22,9:PRINT\"  ORDER\"",
+              "5690 PT=2:R1=R1+1:GOTO5700",
+              "5700 FORI=1TO100",
+              "5710 FORJ=11TO20",
+              "5720 LOCATEJ,3:PRINT\"█\"",
+              "5730 I$=INKEY$",
+              "5740 IFI$=\" \"THEN5780",
+              "5750 LOCATEJ,3:PRINT\" \"",
+              "5760 NEXTJ,I",
+              "5770 BEEP:BEEP:BEEP:GOTO5960",
+              "5780 FORK=12TO5STEP-1",
+              "5790 FORI=1TO2",
+              "5800 I$=INKEY$(0)"
+            ]
+          },
+          {
+            "region": "sl220-code-right",
+            "segment": "ending",
+            "sha256": "0eeaffd156eaf911ef1b54f2fa88f4cb2238025493fe1f2f0c278f6683ec898c",
+            "lines": [
+              {
+                "rows": [
+                  "5810 IF(I$=\"O\"ORI$=\"W\")ANDKP>11T",
+                  "HENLOCATEKP,6:PRINT\"  \":KP=KP-1:",
+                  "LOCATEKP,6:PRINT\"▬▬\""
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "5820 IF(I$=\"L\"ORI$=\"S\")ANDKP<20T",
+                  "HENLOCATEKP,6:PRINT\"  \":KP=KP+1:",
+                  "LOCATEKP,6:PRINT\"▬▬\""
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              "5830 NEXT",
+              "5840 C$=SCRN$(J,K,1)",
+              "5850 IFC$=\"▬\"THEN5960",
+              "5860 LOCATEJ,K:PRINT\"○\"",
+              "5870 LOCATEJ,K+1:PRINT\" \"",
+              "5880 NEXT",
+              "5890 LOCATE11,10",
+              "5900 PRINT\"GOAL-IN\"",
+              "5910 FORI=100TO0STEP-1",
+              "5920 BEEPI:NEXT",
+              "5930 ONPTGOTO5940,5950",
+              "5940 SL=SL+1:GOSUB1830:GOTO5420",
+              "5950 SR=SR+1:GOSUB1630:GOTO5420",
+              "5960 LOCATE11,10",
+              "5970 PRINT\"NO-GOAL\"",
+              "5980 FORI=1TO100",
+              "5990 BEEPI:NEXT:BEEP0",
+              "6000 ONPTGOTO6010,6020",
+              "6010 GOSUB1630:GOTO5420",
+              "6020 GOSUB1830:GOTO5420",
+              "6030 REM && DEFINE CHARCTER",
+              "6040 FOR I=&H80 TO &H90",
+              "6050 A$=\"\"",
+              "6060 FOR J=1 TO 12",
+              "6070 READ B$",
+              "6080 C=VAL(\"&H\"+B$)",
+              "6090 A$=A$+CHR$(C)",
+              "6100 NEXT",
+              "6110 DEF CHR$(I)=A$",
+              "6120 NEXT",
+              "6130 RETURN",
+              {
+                "rows": [
+                  "6140 DATA FF,FF,C3,C3,C3,C3,C3,C",
+                  "3,C3,C3,FF,FF"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "6150 DATA FF,FF,C3,DB,DB,DB,DB,D",
+                  "B,DB,C3,FF,FF"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "6160 DATA 99,66,99,66,99,66,66,9",
+                  "9,66,99,66,99"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "6170 DATA 99,99,66,99,99,66,66,9",
+                  "9,99,66,99,99"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "6180 DATA FF,F0,E0,E0,C0,C0,C0,C",
+                  "0,C0,C0,C0,C0"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "6190 DATA C0,C0,C0,C0,C0,C0,C0,C",
+                  "0,C0,C0,C0,C0"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "6200 DATA C0,C0,C0,C0,C0,C0,C0,C",
+                  "0,E0,E0,F0,FF"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "6210 DATA FF,0F,07,07,03,03,03,0",
+                  "3,03,03,03,03"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "6220 DATA 03,03,03,03,03,03,03,0",
+                  "3,03,03,03,03"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "6230 DATA 03,03,03,03,03,03,03,0",
+                  "3,07,07,0F,FF"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "6240 DATA FF,80,BF,A0,AF,A8,A8,F",
+                  "F,A8,FF,A8,FF"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "6250 DATA FF,01,FD,05,F5,15,15,F",
+                  "F,15,FF,15,FF"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "6260 DATA FF,A8,FF,A8,FF,A8,A8,A",
+                  "F,A0,BF,80,FF"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "6270 DATA FF,15,FF,15,FF,15,15,F",
+                  "5,05,FD,01,FF"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "6280 DATA 00,00,00,18,34,46,62,2",
+                  "C,18,00,00,00"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "6290 DATA FF,FF,FF,FF,FF,FF,FF,F",
+                  "F,FF,FF,FF,FF"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "6300 DATA 00,00,00,00,FF,FF,FF,F",
+                  "F,00,00,00,00"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "6310 DATA 2,1,4,3",
+              "6320 DATA 1,-1,-1,-1,-1,1,1,1"
             ]
           }
         ]
