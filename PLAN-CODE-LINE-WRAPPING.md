@@ -392,3 +392,11 @@ byte readings do not affect those boundaries. All 2,110 reviews agree
 with the other located decisions. Retained-break coverage now spans
 815 of 1,024 article witnesses, leaving 209 to reconcile. All 7,756
 reader comparisons passed.
+
+In 37 BASIC exports the catalog specifies the count of breaks before
+numbered statements or the count of separately numbered rows. The
+reader matched 4,775 breaks to increasing labels after excluding
+indexed continuation rows. This preserves individually reviewed
+continuations even when their text begins with digits. The combined
+evidence now covers all retained breaks in 834 article witnesses,
+leaving 190 to reconcile. All 7,756 reader comparisons passed.

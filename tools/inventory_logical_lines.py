@@ -975,6 +975,18 @@ def reader_inventory(data, projection):
                     keep_spans=basic['keep_indexed_basic_rows'],
                     continuations=[dict(before_row=item['export_row'], decision=item['decision'])
                                    for item in basic['reviewed_continuations']])
+            before = re.match(r'^Keep the (\d+) breaks before (?:visibly )?numbered BASIC statements\.', review)
+            between = re.match(r'^Keep the breaks between the (\d+) numbered BASIC rows\.', review)
+            if (before or between) and target.suffix.lower() == '.bas':
+                continuation_rows = {item['before_row'] for item in
+                                     record.get('basic_index_evidence', {}).get('continuations', [])}
+                numbered = [(n, int(label[1])) for n, line in enumerate(listing['text'].splitlines(), 1)
+                            if n not in continuation_rows and (label := re.match(r'^\s*(\d+)\b', line))]
+                starts = [n for n, _ in numbered if n > 1]
+                increasing = all(left[1] < right[1] for left, right in zip(numbered, numbered[1:]))
+                if increasing and ((before and len(starts) == int(before[1])) or
+                                   (between and len(numbered) == int(between[1]) == len(listing['text'].splitlines()))):
+                    record['reviewed_basic_starts'] = dict(before_rows=starts, reason=review)
             record['retained_catalog_coverage'] = retained_catalog_coverage(record, listing['text'])
             yield record
         files_by_region = {}
@@ -1508,6 +1520,7 @@ def retained_catalog_coverage(record, text):
     for key in ('keep_addressed_rows', 'keep_numbered_basic_rows'):
         for span in record.get(key, []):
             supported.update(range(span['first_row'] + 1, span['last_row'] + 1))
+    supported.update(record.get('reviewed_basic_starts', {}).get('before_rows', []))
     if basic := record.get('basic_index_evidence'):
         for span in basic['keep_spans']:
             supported.update(range(span['first_row'] + 1, span['last_row'] + 1))
