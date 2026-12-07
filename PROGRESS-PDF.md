@@ -10242,3 +10242,9 @@ exports with their original listings. The October TL/1 correction
 exchanges two captions and moves the entire 1150 statement before 1070.
 The calculator and CONVERT corrections preserve the surrounding rows.
 Verified all three monthly exports against the collection reader.
+
+September 1984 article 0013 and October 1984 article 0017. Reviewed five
+numbered examples. The September alternatives keep the IF/ELSE and ON
+branches on line 210 in their respective listings, and a separate
+subroutine example ends with a bare 30. The October example shows entry
+order 10, 30, 20. Both monthly exports matched the collection reader.

@@ -23,7 +23,8 @@
           8
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep each numbered row, including the illustrative dot rows. The final PRINT begins at 230."
       },
       "on-goto-list-two-if-else": {
         "block": "p65r04-text",
@@ -32,7 +33,8 @@
           6
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep each numbered row. The GET and ELSE branches share row 210."
       },
       "on-goto-list-three-apple-on-goto": {
         "block": "p65r06-text",
@@ -41,7 +43,8 @@
           6
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep each numbered row. Both ON branches and the closing PRINT belong to row 210."
       },
       "if-else-subroutines": {
         "blocks": [
@@ -59,7 +62,8 @@
         "block_kind": "prose",
         "excerpt": "10 IF A=B THEN GOSUB 100 : GOTO 30\n20 GOSUB 200\n30",
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep rows 10, 20 and 30. The final row contains only its number."
       },
       "indexed-branch": {
         "blocks": [

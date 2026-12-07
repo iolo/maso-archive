@@ -6932,7 +6932,8 @@
         "block_kind": "prose",
         "excerpt": "10 A=1 : B=2\n30 PRINT A, B\n20 PRINT“A+B”, A+B",
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the displayed entry order of 10, 30 and 20. Each PRINT begins a separately numbered input statement."
       }
     },
     "0029": {
