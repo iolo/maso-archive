@@ -320,6 +320,24 @@ def source_column_excerpt(printed, recipe):
     return '\n'.join(rows) if len(rows) >= 2 else None
 
 
+def replay_join_rows(physical, joins, pending, exported):
+    """Track the result row of each pending join through later physical wraps."""
+    text = physical
+    locations = {}
+    for index, join in enumerate(joins):
+        old = join['match']
+        if text.count(old) != join.get('occurrences', 1):
+            return {}
+        removed = [text.count('\n', 0, m.start() + old.index('\n')) + 1
+                   for m in re.finditer(re.escape(old), text)]
+        if index in pending:
+            locations[index] = removed
+        locations = {key: [row - sum(edge < row for edge in removed) for row in rows]
+                     for key, rows in locations.items()}
+        text = text.replace(old, join['replacement'])
+    return locations if text.removesuffix('\n') == exported.removesuffix('\n') else {}
+
+
 def kept_rows_after_joins(physical, boundaries, target_index, exported):
     """Follow reviewed newlines outside subsequent replacement spans."""
     text = physical.removesuffix('\n')
@@ -439,6 +457,16 @@ def reader_inventory(data, projection):
                                         offset >= 0 and framed.find(needle, offset + 1) < 0):
                                     locations.append(dict(join_index=index, start_chars=[offset],
                                                           replacement_source_column=column))
+                                elif recipe.get('split_before') and row.strip():
+                                    for suffix in recipe['split_before']:
+                                        if row.endswith(' ' + suffix):
+                                            split = row[:-len(suffix) - 1] + '\n' + suffix
+                                            needle = '\n' + split + '\n'
+                                            offset = framed.find(needle)
+                                            if offset >= 0 and framed.find(needle, offset + 1) < 0:
+                                                first = framed.count('\n', 0, offset) + 1
+                                                locations.append(dict(join_index=index, export_rows=[first, first + 1]))
+                                                break
                                 elif ('ordinal' in prefix.groupdict() and layout.get('first') == 1
                                       and layout.get('rows') == len(text.splitlines()) and row.strip()
                                       and column >= prefix.end() and not replacement[prefix.end():column].strip()):
@@ -479,6 +507,30 @@ def reader_inventory(data, projection):
                                                           export_row=rows.index(command) + 1,
                                                           joined_row_column=row.index(replacement)))
                                     break
+                if field == 'joins' and len(locations) < len(joins):
+                    pending = set(range(len(joins))) - {entry['join_index'] for entry in locations}
+                    ids = listing['blocks']
+                    if all(i in blocks for i in ids):
+                        parts = [block_text(blocks[i]) for i in ids]
+                        physical = ''.join(parts)
+                        if recipe.get('block_rows'):
+                            physical = '\n'.join(part.removesuffix('\n') for part in parts) + '\n'
+                        if recipe.get('block') and 'rows' in recipe:
+                            first, last = recipe['rows']
+                            physical = '\n'.join(physical.splitlines()[first - 1:last]) + '\n'
+                        later = recipe.get('boundaries', [])
+                        steps = list(joins)
+                        if isinstance(later, list):
+                            steps.extend(b for b in later if b.get('decision') == 'Join'
+                                         and b['match'].count('\n') == 1 and '\n' not in b['replacement'])
+                        expected = text
+                        marker = recipe.get('printed_example_marker')
+                        if marker and len(recipe['joins']) == 1:
+                            annotated = apply_joins(physical, recipe, filename)
+                            if annotated.count(marker + '\n') == 1 and annotated.replace(marker + '\n', '\n') == text:
+                                expected = annotated
+                        for index, rows in replay_join_rows(physical, steps, pending, expected).items():
+                            locations.append(dict(join_index=index, export_rows=rows))
                 if locations:
                     record[f'catalog_{field}'] = locations
             if isinstance(recipe.get('boundaries'), list):

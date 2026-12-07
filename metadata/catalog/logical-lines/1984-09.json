@@ -4678,8 +4678,8 @@
         ],
         "joins": [
           {
-            "match": "PRINT RE$\n;\"0\": INPUT LF$",
-            "replacement": "PRINT RE$;\"0\": INPUT LF$"
+            "match": "2510 NR = 0: PRINT OP$: PRINT RE$\n;\"0\": INPUT LF$",
+            "replacement": "2510 NR = 0: PRINT OP$: PRINT RE$;\"0\": INPUT LF$"
           },
           {
             "match": "HTAB 14: PRINT\nA$;I$",

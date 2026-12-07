@@ -10576,3 +10576,12 @@ B=INT(ABS(E)). Its reader location identifies the associated command,
 and its annotation index preserves the text that contained the wrap.
 Verified each complete export by replaying the joins and removing the
 cataloged suffixes. The standalone join-list check has 14 entries left.
+
+Standalone join-list location pass. Reconciled the final 14 entries.
+The May 1984 RECTANGLE example repeats its side commands twice.
+Replaying the physical joins places the four previously ambiguous
+records on export rows 2 through 5. The September 1984 telephone-book
+panel text identifies the correct PRINT prompt. March 1993 article
+0014 retains the joined comment and starts the following C++ function
+on its own row. All 10,285 entries in the standalone joins and
+logical_joins lists checked here now have reader locations.
