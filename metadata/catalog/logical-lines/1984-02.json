@@ -3352,7 +3352,14 @@
           "apa-menu"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "]RUNAPA\n\nTRIGEMSOFT PROGRAMMER'S ASSISTANT VERSION 2.0\n(C) COPYRIGHT 1983, TRIGEM COMPUTER INC\n\nAFTER USE THIS UTILITY, TYPE 'FP'\n\n&RENUMBER <START>,<INC>,<FIRST>,<LAST>\n&HOLD\n&MERGE\n&LENGTH\n&COMPRESS\n&SHOW\n&NOSHOW\n&AUTO <START>,<INC>\n&MANUAL\n&XREF\n&KEYS",
+            "reason": "The command, two banner rows and usage note precede the menu. Each ampersand command occupies its own row."
+          }
+        ]
       },
       "renumber-all-result": {
         "blocks": [
@@ -3375,7 +3382,14 @@
           "compress-session"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 REM SAMBO APA DEMO PROGRAM\n120 HOME\n125 A$ = \"SAMBO COMPUTER\"\n130 PRINT \"--------------------\"\n132 REM PERFORM ROUTINE\n135 FOR I = 1 TO 10\n140 PRINT I,A$\n150 NEXT I\n155 GOTO 120\n160 REM LAST LINE NO\n\n]&L\n\nPROGRAM LENGTH IS 166 ($00A6) BYTES\n\n]&C\n\n67 ($0043) BYTES SAVED\n\n]&L\n\nPROGRAM LENGTH IS 99 ($0063) BYTES\n\n]LIST\n\n120 HOME\n125 A$ = \"SAMBO COMPUTER\"\n130 PRINT \"--------------------\"\n135 FOR I = 1 TO 10\n140 PRINT I,A$\n150 NEXT I\n155 GOTO 120",
+            "reason": "The initial ten numbered rows include three REM statements. Separate command prompts and byte-count responses show compression from 166 to 99 bytes. LIST displays the seven surviving statements."
+          }
+        ]
       },
       "show-original": {
         "blocks": [
@@ -3453,7 +3467,13 @@
           "insert-prompt"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [
+          {
+            "match": "> INSERT: TEXT[⟨BS⟩A CHAR, ⟨DEL⟩A LINE][⟨ETX⟩\nACCEPTS, ⟨ESC⟩ESCAPES]",
+            "replacement": "> INSERT: TEXT[⟨BS⟩A CHAR, ⟨DEL⟩A LINE][⟨ETX⟩ ACCEPTS, ⟨ESC⟩ESCAPES]",
+            "reason": "The article describes one prompt after I. ACCEPTS completes the action for the ETX key within the same bracketed option."
+          }
+        ]
       },
       "demo-program": {
         "blocks": [
@@ -3489,7 +3509,13 @@
           "adjust-prompt"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [
+          {
+            "match": "> ADJUST: L(JUST R(JUST C(ENTER <LEFT, RIGHT,\nUP, DOWN − ARROWS> [⟨ETX⟩ TO LEAVE]",
+            "replacement": "> ADJUST: L(JUST R(JUST C(ENTER <LEFT, RIGHT, UP, DOWN − ARROWS> [⟨ETX⟩ TO LEAVE]",
+            "reason": "UP and DOWN complete the angle-bracketed list of arrow keys that begins with LEFT and RIGHT. The article describes one prompt after A."
+          }
+        ]
       },
       "quit-prompt": {
         "blocks": [

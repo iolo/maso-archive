@@ -9250,3 +9250,12 @@ internal breaks to their individual Keep or Uncertain records. Roulette
 retains line 1560 after 1570. Article 0030's 6502 and Z80 listings have
 28 and 18 consecutively numbered instructions, establishing 44 Keep
 boundaries. All 126 rebuilt entries reproduced the preceding reader.
+
+February 1984 catalog listing boundary review finished for 126 exports.
+Article 0016 describes one prompt each for INSERT and ADJUST. Joined
+the ETX key to its ACCEPTS action and the two halves of the arrow-key
+list. Article 0015 retains separate menu choices, commands, byte counts
+and numbered statements in the compression transcript. Matched every
+download and reader entry, accounting for the two prompt joins. The
+catalog has 45 exports without an internal break and 81 multiline
+exports with boundary decisions.
