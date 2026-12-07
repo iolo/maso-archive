@@ -9711,3 +9711,10 @@ Recorded Keep for the restored boundaries. Figure 16's last dump row
 reads 01F0 after 00E0. Its own address and sixteen fields establish
 the row boundary independently of that discrepancy. All 174 December
 reader entries matched the preceding export.
+
+December 1984 article 0012, figures 19–29, pages 116–120. Recorded Keep
+for twelve examples. Figure 25 repeats the two-row register display
+from figure 24 for each traced instruction. Figure 26's dump addresses
+advance by sixteen despite uncertain byte readings, and figure 29's
+editor numbers each source row. All 174 reader entries matched the
+preceding December export.

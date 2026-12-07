@@ -3929,84 +3929,96 @@
           "p116-fig19"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The bounded L display ends with bare 0108. The next L command resumes disassembly at that address."
       },
       "p117-fig20": {
         "blocks": [
           "p117-fig20"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The G command, output character A and stop address occupy three separate rows."
       },
       "p117-fig21": {
         "blocks": [
           "p117-fig21"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The move and display prompts precede three sixteen-byte records and a one-byte endpoint at 0130."
       },
       "p117-fig22": {
         "blocks": [
           "p117-fig22"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The S session repeats address 0108 before stepping through 010C. The D command opens a fresh display with an endpoint at 0110."
       },
       "p117-fig23": {
         "blocks": [
           "p117-fig23"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The fill and display prompts precede a full row at 0200 and three fields at 0210 through 0212."
       },
       "p117-fig24": {
         "blocks": [
           "p117-fig24"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The X response puts the alternate registers on a second row. XA and XP each have a single value response."
       },
       "p117-fig25": {
         "blocks": [
           "p117-fig25"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. T3 repeats the same two-row register display three times. Each second row begins with the alternate register bank and ends with the instruction."
       },
       "p118-fig26": {
         "blocks": [
           "p118-fig26"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The load response pairs the NEXT PC END headings with a values row. The dump addresses then advance by hexadecimal 10 from 0100 through 01B0, including rows with uncertain bytes."
       },
       "p118-fig27": {
         "blocks": [
           "p118-fig27"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The H command is followed by one response containing both results."
       },
       "p118-fig28-1": {
         "blocks": [
           "p118-fig28-1"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The four addressed instructions end with RET and a separate 0309 prompt. Two eight-byte rows answer the subsequent D command."
       },
       "p118-fig28-2": {
         "blocks": [
           "p118-fig28-2"
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each directive or instruction occupies its own row, including the labeled string declaration and final END directive."
       },
       "p120-fig29": {
         "blocks": [
           "p120-fig29"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. After the file and insert prompts, the editor numbers source rows 1 through 17. The final editor command and shell prompt occupy separate rows."
       },
       "p120-fig30": {
         "blocks": [
