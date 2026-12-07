@@ -549,13 +549,18 @@ def export_reading_items(plan, output, reader):
                     raise ValueError(f'{key}/{group}: incomplete COPY CON input')
                 text = '\n'.join(rows[start:end]) + '\n'
             elif 'figure_rows' in spec:
-                ids = [spec['caption']]
                 items = reading['items']
-                position, = (i for i, item in enumerate(items) if item['id'] == spec['caption']
-                             and item['kind'] == 'caption')
-                figure = items[position + 1]
+                if 'caption' in spec:
+                    ids = [spec['caption']]
+                    position, = (i for i, item in enumerate(items) if item['id'] == spec['caption']
+                                 and item['kind'] == 'caption')
+                    figure = items[position + 1]
+                else:
+                    figure, = (item for item in items if item['kind'] == 'figure'
+                               and item['region_ids'] == [spec['region']])
+                    ids = ['figure:' + spec['region']]
                 if figure['kind'] != 'figure' or figure['region_ids'] != [spec['region']]:
-                    raise ValueError(f'{key}/{group}: figure differs from caption reference')
+                    raise ValueError(f'{key}/{group}: figure differs from listing reference')
                 region, = (r for r in mapping['regions'] if r['id'] == spec['region'])
                 page, = (p for p in mapping['pages'] if p['source_index'] == region['source_index'])
                 image = page['image']

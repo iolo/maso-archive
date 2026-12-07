@@ -19,6 +19,35 @@
           "testfour"
         ],
         "format": "bas"
+      },
+      "pointer-example": {
+        "region": "walk",
+        "figure_rows": [
+          "10 & READ 100,5,Z",
+          "100 PRINT A:DATA 10,20,30:PRINT A,B:DATA 40,50"
+        ],
+        "format": "bas"
+      },
+      "E746": {
+        "region": "routine",
+        "figure_rows": [
+          "JSR $DD67",
+          "JSR $E752",
+          "JSR $DEBE",
+          "JMP $E6F8"
+        ],
+        "format": "asm"
+      },
+      "POKE": {
+        "region": "routine",
+        "figure_rows": [
+          "JSR $E746",
+          "TXA",
+          "LDY #$00",
+          "STA ($50),Y",
+          "RTS"
+        ],
+        "format": "asm"
       }
     },
     "0003": {
@@ -723,6 +752,41 @@
           "first": 1,
           "rows": 141
         }
+      },
+      "launch": {
+        "block": "a",
+        "excerpt": "C>acad x KJS",
+        "format": "txt"
+      },
+      "heap-stack": {
+        "block": "h",
+        "excerpt": "c>set lispheap=30000\nc>set lispstack=15000",
+        "format": "txt"
+      },
+      "conditional-grid": {
+        "block": "h",
+        "excerpt": "(if (> (getvar \"FILLETRAD\") 0.25)\n    (setvar \"GRIDMODE\" 0))",
+        "format": "lsp"
+      },
+      "line-example": {
+        "block": "h",
+        "excerpt": "(setg pt1(list 1.45 3 23))\n(setg pt2(getpoint \"Error a point:\"))\n(command \"line\" pt1 pt2)\n(command \" \")",
+        "format": "lsp"
+      },
+      "midpoint": {
+        "block": "h",
+        "excerpt": "(setq pt2 (osnap pt1 \"MID\"))",
+        "format": "lsp"
+      },
+      "conditional": {
+        "block": "h",
+        "excerpt": "(if (=i 0)(setq s \"Correct\")(setq s \"Error\"))",
+        "format": "lsp"
+      },
+      "conditional-value": {
+        "block": "h",
+        "excerpt": "(setq s (if(=i 0) \"Correct\" \"Error\"))",
+        "format": "lsp"
       }
     },
     "0040": {
@@ -849,5 +913,31 @@
         "basename": "TEST"
       }
     }
+  },
+  "prose_example_items": {
+    "0027": [
+      "a",
+      "h"
+    ]
+  },
+  "mixed_prose_regions": {
+    "0027": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h",
+      "i",
+      "j",
+      "k",
+      "l",
+      "m",
+      "n",
+      "o",
+      "p"
+    ]
   }
 }

@@ -106,3 +106,18 @@ line break is valid within that expression.
 The separate review of listings embedded in figures and prose remains open.
 In particular, article 0002 includes code in the flowchart and ROM-routine
 figures on printed pp. 24–25.
+
+The RANDOM READ pointer diagram on p. 25 repeats the end of BASIC line 100
+to show a later search step. Its export contains lines 10 and 100 exactly
+once. Figure 3 contributes two assembly excerpts, the four instructions at
+$E746 and the five-instruction POKE handler. On p. 24 the arrows and ROM
+addresses describe control flow. The figure remains the reference for that
+sequence. Downloads for figures with their captions inside the scan now
+appear under the corresponding image. Their recipes verify the source
+page hash before generating the text.
+
+Article 0027 adds seven examples printed within its AutoCAD and AutoLISP
+prose. The four-line drawing example preserves the printed spellings
+`setg` and `Error a point:`. This batch brings September to 115 exports.
+All 115 reader entries, downloads and browser clipboard copies matched the
+generated files. The remaining September figure and prose inventory is open.

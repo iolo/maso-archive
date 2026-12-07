@@ -32,6 +32,19 @@ export function ScanArticle({ doc }: { doc: ArticleDoc }) {
   const scan = doc.scan!
   const article = doc.article
   const articleListings = reviewedListings[article.article_id] || []
+  const renderListings = (anchor?: string) => articleListings.filter(entry => entry.blocks[0] === anchor).map(entry => <div key={entry.file}>
+    <a href={'data:text/plain;charset=utf-8,' + encodeURIComponent(entry.text)} download={entry.file}>{entry.file}</a>
+    <pre onCopy={event => {
+      const code = event.currentTarget.querySelector('code')
+      const selection = window.getSelection()
+      if (!code || !selection || selection.rangeCount !== 1) return
+      const range = selection.getRangeAt(0)
+      if (range.toString() === entry.text && code.contains(range.commonAncestorContainer)) {
+        event.clipboardData.setData('text/plain', entry.text)
+        event.preventDefault()
+      }
+    }}><code>{entry.text}</code></pre>
+  </div>)
   const bylineBlock = doc.blocks.find(b => b.type === 'byline' && article.byline && blockText(b).includes(article.byline))
   const byline = bylineBlock ? blockText(bylineBlock) : article.byline
   const [params] = useSearchParams()
@@ -101,25 +114,14 @@ export function ScanArticle({ doc }: { doc: ArticleDoc }) {
         return <figure key={block.id} id={block.id} className="scan-figure">
           <Link to={regionPath(article.article_id, figure.region_ids[0])}><img src={sourceUrl(image)} loading="lazy" alt={figure.caption || `${article.title} 원문 그림`} /></Link>
           {figure.caption && <figcaption>{figure.caption}</figcaption>}{regionLinks(figure.region_ids)}
+          {figure.region_ids.map(id => renderListings('figure:' + id))}
         </figure>
       }
       const listings = articleListings.filter(entry => entry.blocks.includes(block.scanBlockId || ''))
       const text = blockText(block)
       return <section key={block.id} id={block.id} tabIndex={-1} className={block.preformatted ? 'code-section' : 'scan-text'} data-scan-block={block.scanBlockId}>
         {block.preformatted ? (listings.length ? null : <pre><code>{text}</code></pre>) : block.type === 'heading' || block.type === 'title' ? <h2>{text}</h2> : <ScanText text={text} />}
-        {listings.filter(entry => entry.blocks[0] === block.scanBlockId).map(entry => <div key={entry.file}>
-          <a href={'data:text/plain;charset=utf-8,' + encodeURIComponent(entry.text)} download={entry.file}>{entry.file}</a>
-          <pre onCopy={event => {
-            const code = event.currentTarget.querySelector('code')
-            const selection = window.getSelection()
-            if (!code || !selection || selection.rangeCount !== 1) return
-            const range = selection.getRangeAt(0)
-            if (range.toString() === entry.text && code.contains(range.commonAncestorContainer)) {
-              event.clipboardData.setData('text/plain', entry.text)
-              event.preventDefault()
-            }
-          }}><code>{entry.text}</code></pre>
-        </div>)}
+        {renderListings(block.scanBlockId)}
         {regionLinks(block.regionIds || [])}
       </section>
     })}</div>}
