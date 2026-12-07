@@ -7597,3 +7597,9 @@ its condition. Listing 2 gives each intermediate instruction a distinct
 offset. The two five-row star patterns in the execution transcript
 correspond to the nested loops in listing 1. All 129 September exports
 matched the prior reader byte for byte.
+
+September 1991 article 0011, compiler listings code3.c and run.c.
+Joined eleven layout breaks in the existing transcription, including
+three calls split between the function name and its opening parenthesis.
+Checked all 129 volume exports against the previous reader with only
+those eleven substitutions applied.

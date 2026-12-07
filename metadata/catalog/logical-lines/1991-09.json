@@ -452,14 +452,84 @@
           "b-code3-c"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "            else if ( token.type == VAR !! token.type ==\nINTEGER !!",
+            "replacement": "            else if ( token.type == VAR !! token.type == INTEGER !!",
+            "reason": "The flush-left fragment continues the preceding C expression or declaration."
+          },
+          {
+            "decision": "Join",
+            "match": "      unsigned                  ofs, cur_ofs, get_cur_ofs(),\nif_pop();",
+            "replacement": "      unsigned                  ofs, cur_ofs, get_cur_ofs(), if_pop();",
+            "reason": "The flush-left fragment continues the preceding C expression or declaration."
+          },
+          {
+            "decision": "Join",
+            "match": "    struct for_code *fr = ( struct for_code *) (SEMI_CODE +\nfor_ofs);",
+            "replacement": "    struct for_code *fr = ( struct for_code *) (SEMI_CODE + for_ofs);",
+            "reason": "The flush-left fragment continues the preceding C expression or declaration."
+          }
+        ]
       },
       "run": {
         "blocks": [
           "b-run-c"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "    if ( nxt->for_ofs != for_ofs ) { /* maybe invaid\nentry */",
+            "replacement": "    if ( nxt->for_ofs != for_ofs ) { /* maybe invaid entry */",
+            "reason": "The flush-left fragment completes the comment."
+          },
+          {
+            "decision": "Join",
+            "match": "                            printf(\"%d\",\nget_sym_value(prnt->r_site));",
+            "replacement": "                            printf(\"%d\", get_sym_value(prnt->r_site));",
+            "reason": "The flush-left fragment continues the preceding C expression or declaration."
+          },
+          {
+            "decision": "Join",
+            "match": "                get_sym_value_s(prnt->r_site,\nr_str);",
+            "replacement": "                get_sym_value_s(prnt->r_site, r_str);",
+            "reason": "The flush-left fragment continues the preceding C expression or declaration."
+          },
+          {
+            "decision": "Join",
+            "match": "                printf(\" %d\", get_lit_tbl\n(prnt->r_site));",
+            "replacement": "                printf(\" %d\", get_lit_tbl(prnt->r_site));",
+            "reason": "The flush-left fragment continues the preceding C expression or declaration."
+          },
+          {
+            "decision": "Join",
+            "match": "                get_lit_tbl_s(prnt->r_site,\nr_str);",
+            "replacement": "                get_lit_tbl_s(prnt->r_site, r_str);",
+            "reason": "The flush-left fragment continues the preceding C expression or declaration."
+          },
+          {
+            "decision": "Join",
+            "match": "        r_value = get_r_value_i(asgn->r_kind,\nasgn->r_site);",
+            "replacement": "        r_value = get_r_value_i(asgn->r_kind, asgn->r_site);",
+            "reason": "The flush-left fragment continues the preceding C expression or declaration."
+          },
+          {
+            "decision": "Join",
+            "match": "                con_int_push(get_lit_tbl\n(post[i].site));",
+            "replacement": "                con_int_push(get_lit_tbl(post[i].site));",
+            "reason": "The flush-left fragment continues the preceding C expression or declaration."
+          },
+          {
+            "decision": "Join",
+            "match": "                con_int_push(get_sym_value\n(post[i].site));",
+            "replacement": "                con_int_push(get_sym_value(post[i].site));",
+            "reason": "The flush-left fragment continues the preceding C expression or declaration."
+          }
+        ]
       },
       "if-intermediate-stage-1": {
         "blocks": [
