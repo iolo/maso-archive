@@ -9103,3 +9103,10 @@ and recorded eight Keep boundaries. Also verified the existing 281
 Keep boundaries in eight checksum-prefixed BASIC listings by matching
 each printed statement to the exported row and checking its line number.
 All 255 rebuilt April reader entries matched the collection projection.
+
+March 1987 articles 0004 and 0024, BANK DOS and MTSE corrected listings.
+Replayed the April errata against the originals and compared every row.
+BANK DOS changes two comments within the original 40 rows. In MTSE the
+start label precedes files_screen, and begin follows the local variable
+declaration. The corrected listing retains 377 rows. All 310 rebuilt
+March entries matched the collection reader.

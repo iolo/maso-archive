@@ -578,7 +578,8 @@
               "*    ($AED0:00    --> FF)"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep all 39 breaks. The April correction changes the credit and address on numbered source rows 1 and 14. Both substitutions stay within their original rows."
       }
     },
     "0005": {
@@ -4009,7 +4010,8 @@
               "  begin"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep the separate rows for the relocated begin and start label. The corrected loop places write directly after do, the label precedes files_screen, and begin follows the local variable declaration. Other boundaries follow the reviewed MTSE.pas listing."
       }
     }
   },
