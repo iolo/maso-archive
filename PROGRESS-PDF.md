@@ -6443,3 +6443,11 @@ the same right margin and resume under their opening text. The scan
 supports either author formatting or paper wrapping. The exported
 comments preserve both breaks. All 60 reader article projections
 regenerated exactly.
+
+February, March, July, September and October 1987, seven Pascal
+listings. Keep 244 breaks. The March CP/M sector reader repeats
+the same two-row error check after both reads. October's queue
+insertion and deletion procedures both align their second parameter
+on a separate row. The July matrix example initializes both columns
+of one matrix row together. All 103 reader article projections
+regenerated exactly.

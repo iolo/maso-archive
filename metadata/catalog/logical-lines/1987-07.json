@@ -1507,7 +1507,14 @@
         "items": [
           "matsource"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "program matrix;\n\nvar\n    A, B, SUM, MUL : array[1..2,1..2] of integer;\n    i, j, k        : integer;\n\nbegin\n    A[1,1] := 1;  A[1,2] := 2;\n    A[2,1] := 3;  A[2,2] := 4;\n    B[1,1] := 1;  B[1,2] := 2;\n    B[2,1] := 3;  B[2,2] := 4;\n\n\n    for i:=1 to 2 do\n        for j:=1 to 2 do\n            SUM[i,j] := A[i,j] + B[i,j];\n\n    for i:=1 to 2 do\n        for j:=1 to 2 do MUL[i,j] := 0;\n\n    for i:=1 to 2 do\n        for j:=1 to 2 do\n            for k:=1 to 2 do\n                MUL[i,j] := A[i,k] * B[k,j] + MUL[i,j];\n\n    writeln('SUM':9, 'MUL':20);\n    for i:=1 to 2 do\n    begin\n        write(SUM[i,1]:5, SUM[i,2]:5, ' ':10, MUL[i,1]:5, MUL[i,2]:5);\n        writeln;\n    end;\nend.       (* matrix *)",
+            "reason": "Each initialization row sets both columns of one matrix row. Nested loops indent the multiplication body, and write and writeln occupy separate output rows."
+          }
+        ]
       },
       "G2D": {
         "items": [

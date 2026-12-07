@@ -828,7 +828,14 @@
         "items": [
           "pas"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "PROGRAM lock(input, output);\n        VAR\n        i, l, m: INTEGER;\n        LABEL 100;\n        BEGIN\n            WRITELN ('ELECTRONIC LOCK');\n            WRITELN ('              ');\n            WRITELN ('Enter password by anumber sequentially');\n                FOR i:=1 TO 12345 DO\n                    BEGIN\n                    END;\n            l:=0;\n            FOR i:=1 TO 20 DO\n            BEGIN\n                CLRSCR;\n                READ(m);\n                CASE l OF\n            0:  BEGIN\n                    IF (m=7) THEN l:=1;\n                END;\n            1:  BEGIN\n                    IF (m=6) THEN l:=2\n                    ELSE l:=0;\n                END;\n            2:  BEGIN\n                    IF (m=7) THEN l:=3\n                    ELSE l:=0;\n                END;\n            3:  BEGIN\n                    IF (m=7) THEN l:=4\n                    ELSE l:=0;\n                END;\n            4:  BEGIN\n                    IF (m=9) THEN l:=5\n                    ELSE l:=0;\n                END;\n            5:  BEGIN\n                    IF (m=5) THEN\n                    BEGIN\n                        CLRSCR;\n                        WRITELN('UNLOCKED');\n                        GOTO 100;\n                    END\n                    ELSE l:=0;\n                END;\n            END;\n            END;\n            CLRSCR;\n            WRITELN('Who are you ? Get away right now !');\n100 :   WRITELN;\n        END.",
+            "reason": "Six case labels introduce distinct blocks. The final successful branch contains separate clear-screen, output and jump statements."
+          }
+        ]
       },
       "loop-control-flow": {
         "region": "nestfig",
@@ -937,7 +944,14 @@
         "items": [
           "pascal"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "program qtest;\n\nconst\n   MAXQ = 100;      (* max number of elements\n   UPQ = 99;        (* top index number *)\n\ntype\n   qtype = array[0..UPQ] of integer; (* queue type *)\n\nvar\n   Q : qtype;\n   front, rear : integer;\n   data : integer;\n\nprocedure Init_Queue;\n(* initialize the queue pointers *)\nbegin\n   front := 0;\n   rear := 0;\nend;   (* Init_Queue *)\n\nprocedure Insert_Queue(data : integer;\n                       var   Q : qtype );\n(* insert data into the queue *)\nbegin\n   if (rear+1) mod MAXQ = front then\n      writeln('queue full!')\n   else begin\n      rear := (rear + 1) mod MAXQ;\n      Q[rear] := data;\n   end;\nend;   (* Insert_Queue *)\n\nprocedure Delete_Queue(var data : integer;\n                       var Q    : qtype   );\n(* delete a data from the queue *)\nbegin\n   if front = rear then\n      writeln('queue empty!')\n   else begin\n      front := (front + 1) mod MAXQ;\n      data := Q[front];\n   end;\nend;   (* Delete_Queue *)\n\nbegin\n   Init_Queue;\n   Insert_Queue( 123, Q );\n   Delete_Queue( data, Q );\nend.",
+            "reason": "The insert and delete procedure headers use the same aligned second parameter row. The front and rear pointer updates have separate statement rows in the two bodies."
+          }
+        ]
       }
     },
     "0014": {

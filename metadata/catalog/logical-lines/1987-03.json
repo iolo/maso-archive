@@ -2571,7 +2571,14 @@
         "items": [
           "l2"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Procedure Read_Cpm_Sec(\n    Drv : Char;\n    Trk, Sec, Buf_Start : Integer );\n\n  Const\n    Seldrv  = 8; { Bios Fn Number }\n    Settrk  = 9;\n    Setsec  =10;\n    Setdma  =11;\n\n    Readdsk =12;\n    Writdsk =13;\n\n    Setdrv = 14; { Bdos Fn Number 14 }\n\n  Begin\n    Bdos( Setdrv, Ord(Drv)-$41 );\n        {* Bios( Seldrv, ... ) Is Not Good. *}\n    Bios( Settrk, Trk );\n    Bios( Setsec, Sec * 2 );\n    Bios( Setdma, Buf_Start );\n\n    If Bios( Readdsk )<>0\n      Then Writeln( ^M^J^G'I/O ERROR' );\n\n    Bios( Setsec, Sec * 2 + 1 );\n    Bios( Setdma, Buf_Start + 128 );\n\n    If Bios( Readdsk )<>0\n      Then Writeln( ^M^J^G'I/O ERROR' );\n\n  End;",
+            "reason": "The parameter rows group names by type. Both sector reads use the same two-row IF and THEN error check."
+          }
+        ]
       },
       "display-command": {
         "items": [
@@ -2624,7 +2631,14 @@
         "items": [
           "install"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "{ Install program for MAIN.COM }\nprogram Install_Program;\nconst\n  { 순서를 바꾸면 안된다 }\n  A : integer    = 20;\n  B : boolean    = true;\n  C : string[12] = 'Install Test';\n  D : char       = 'Z';\nvar\n  Main : file of byte;\n  i    : integer;\n  bb   : char;\n  cc   : string[12];\n\nbegin\n  ClrScr;\n  writeln('Install Program for MAIN.COM');\n  write('Enter A (integer) : '); readln(A);\n  write('Enter B (Y/N)     : '); readln(bb);\n                                 if UpCase(bb)='N' then B:=false\n                                 else B:=true;\n  write('Enter C           : '); readln(C);\n  assign(Main,'MAIN.COM');\n  reset(Main);\n  seek(Main,11423);   { 11423은 main program의 Ofs(A)-256 }\n  for i:=Ofs(A) to Ofs(D) do write(Main,Mem[Cseg:i]);\n  close(Main);\nend.",
+            "reason": "The constants align with those in the companion main program. Each prompt shares a row with its read call, and the Boolean conversion follows on separate IF and ELSE rows."
+          }
+        ]
       },
       "combined": {
         "items": [

@@ -322,7 +322,14 @@
         "items": [
           "pascal"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "const\n  MAXSTACK = 100;                         (* 스택의 크기를 결정하는 상수 *)\n\nvar\n  stack : array [1..MAXSTACK] of integer; (* 정수형 데이터를 저장하는 스택 *)\n  top   : integer;                        (* 스택의 위를 가리키는 첨자변수 *)\n\nprocedure Init_Stack;                     (* 스택의 초기화 루틴 *)\nbegin\n  top := 0;                               (* top이 0이면 스택에는 아무것도 없다. *)\nend;\n\nprocedure Push(data:integer; var error:boolean); (* 스택에 데이터를 넣는다. *)\nbegin\n  if ( top + 1 ) > MAXSTACK then error := TRUE   (* 스택이 꽉 찼으므로 에러 *)\n  else begin\n    top := top + 1;                       (* 새로 입력된 데이터를 스택의 가장 위에 넣는다. *)\n    stack [top] := data;\n  end;\nend;\n\nfunction Pop(var error:boolean) : integer; (* 스택의 가장 위에 있는 데이터를 함수값으로 돌려준다. *)\nbegin\n  if top = 0 then error := TRUE           (* 스택이 비어 있으면 에러 *)\n  else begin\n    Pop := stack [top];                   (* 함수값을 스택의 가장 위에 있는 값으로 한다. *)\n    top := top - 1;                       (* 바로 밑의 데이터가 가장 위의 데이터가 된다. *)\n  end;\nend;",
+            "reason": "Separate blocks define initialization, push and pop. The aligned explanatory comments accompany their declarations, conditions or assignments."
+          }
+        ]
       },
       "panel1": {
         "items": [

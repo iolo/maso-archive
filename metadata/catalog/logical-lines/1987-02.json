@@ -718,7 +718,14 @@
         "items": [
           "indcode"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "PROCEDURE construct;\n    VAR k: integer;\n    BEGIN\n    n:=m;\n    FOR k:=1 TO n DO\n        BEGIN\n            heap[k]:=k; inv:=k\n        END;\n    FOR k:=m DIV 2 DOWNTO 1 DO\n        indownheap(k);\n    END;\n\nPROCEDURE indownheap(k: integer);\n    LABEL 0;\n    VAR j,w: integer;\n    BEGIN\n        w:=heap[k];\n        WHILE k<=n DIV 2 DO\n            BEGIN\n                j:=k+k;\n                IF j<n THEN\n                    IF a[heap[j]]<a[heap[j+1]] THEN\n                        j:=j+1;\n                IF a[w]>=a[heap[j]] THEN GOTO 0;\n                heap[k]:=heap[j];\n                inv[heap[j]]:=k; k:=j;\n            END;\n 0:heap[k]:=w; inv[w]:=k\n    END;",
+            "reason": "The two heap procedures have separate headers. The nested comparison tests occupy successively indented rows. The final labeled row contains both heap and inverse-map assignments."
+          }
+        ]
       },
       "basic": {
         "items": [
