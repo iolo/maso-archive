@@ -10925,3 +10925,11 @@ archived rows. Each intermediate join follows the catalog order and
 the complete result matches its export line. In listings with retained
 continuations, those rows are accounted for when locating subsequent
 statements. All 478 indexed BASIC comparisons passed.
+
+October 1985 articles 0005 and 0016. Verified the remaining 30 catalog
+joins in the indexed BASIC panel comparison, including four in the
+piano program, 18 in the command editor and eight in the error editor.
+Some successive recipes quote just the adjacent printed rows. Replaying
+them retains the assembled prefix and reproduces the full statement.
+The comparison now locates 439 joins. All 478 indexed BASIC
+comparisons passed.

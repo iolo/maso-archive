@@ -1272,10 +1272,17 @@ def native_basic_inventory(folder, volume, article, archive, recipes, correction
                 merged = parts[0]['transcription_excerpt']
                 traced = []
                 for left, right in zip(parts, parts[1:]):
-                    candidates = matches.get(merged + '\n' + right['transcription_excerpt'], [])
+                    prefix = ''
+                    before = merged + '\n' + right['transcription_excerpt']
+                    candidates = matches.get(before, [])
+                    if not candidates and merged.endswith(left['transcription_excerpt']):
+                        before = left['transcription_excerpt'] + '\n' + right['transcription_excerpt']
+                        prefix = merged.removesuffix(left['transcription_excerpt'])
+                        candidates = matches.get(before, [])
                     if len(candidates) != 1:
                         break
-                    index, merged = candidates[0]
+                    index, replacement = candidates[0]
+                    merged = prefix + replacement
                     if traced and index <= traced[-1]['join_index']:
                         break
                     traced.append(dict(export_row=number, join_index=index,
