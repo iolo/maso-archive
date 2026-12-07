@@ -3304,6 +3304,58 @@
           "10030 joins the quoted prompt with a space between (0) and FOR. The following numbered line prints the remainder of the message."
         ]
       }
+    },
+    "0017": {
+      "basic-test": {
+        "anchor": "opening-example-lead",
+        "format": "bas",
+        "panels": [
+          {
+            "segment": "opening",
+            "region": "cp105-basic-example",
+            "sha256": "aad7b23be53cf278fa7649e022dff6434554ea679729e7f4ddf2644fc522be37",
+            "lines": [
+              "10 HOME",
+              "20 A=1",
+              "30 B=2",
+              "40 PRINT \"A=\";A;\"  B=\";B;\"  A+B=\";A+B"
+            ]
+          }
+        ]
+      },
+      "dim-example": {
+        "anchor": "opening-dim-heading",
+        "format": "bas",
+        "panels": [
+          {
+            "segment": "opening",
+            "region": "cp108-dim-example",
+            "sha256": "4f90ae3d5f57cbe468d1964f955cee0a63a04121cd2cca4330668894b8351f34",
+            "lines": [
+              "10 N=100",
+              "20 DIM X(N)"
+            ]
+          }
+        ]
+      },
+      "overflow-example": {
+        "anchor": "ending-switch-d-introduction",
+        "format": "bas",
+        "panels": [
+          {
+            "segment": "ending",
+            "region": "cp109-overflow-example",
+            "sha256": "c6694578f5c67a468ae6bdcb32d251995d1b042bd456dfc57758f934caebc311",
+            "lines": [
+              "10 A=1E+30",
+              "20 B=1E+30",
+              "30 C=A+B",
+              "40 D=A*B",
+              "50 PRINT \"A=\";A;\" B=\";B;\" A+B=\";C;\" A*B=\";D"
+            ]
+          }
+        ]
+      }
     }
   },
   "volume": "1984-10"

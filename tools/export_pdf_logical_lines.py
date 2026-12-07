@@ -113,11 +113,18 @@ def apply_joins(text, spec, group):
     return text
 
 
-def project_numbered_panels(spec, corrections):
-    panels = {p['region_id']: p for p in corrections[spec.get('panel_index', 'source_listing_panels')]}
+def project_numbered_panels(spec, corrections, folder):
+    index = spec.get('panel_index', 'source_listing_panels')
+    records = {None: corrections}
+    pins = {s['name']: s['original_corrections'] for s in corrections.get('segments', [])
+            if 'original_corrections' in s}
     output = []
     for panel in spec['panels']:
-        source = panels[panel['region']]
+        segment = panel.get('segment')
+        if segment not in records:
+            pin = pins[segment]
+            records[segment] = checked(folder / pin['path'], pin)
+        source, = (r for r in records[segment][index] if r['region_id'] == panel['region'])
         if source['scan']['sha256'] != panel['sha256']:
             raise ValueError(f"Changed source panel: {panel['region']}")
         numbers = source.get('printed_number_labels')
@@ -168,7 +175,7 @@ def export(plan, output, reader=None):
             if 'panels' in spec:
                 if spec['anchor'] not in {b['id'] for b in article['blocks']}:
                     raise ValueError(f'Missing reader anchor: {group}')
-                text, count = project_numbered_panels(spec, corrections)
+                text, count = project_numbered_panels(spec, corrections, folder)
                 extension = spec['format']
             elif 'blocks' in spec:
                 ids = spec['blocks']
