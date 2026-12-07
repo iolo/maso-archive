@@ -8006,3 +8006,10 @@ break remains Uncertain. Recorded six Keep decisions for the two PatBlt
 argument lists, parameter comments, message map and declarations, and
 the keyboard event wrapper. The full July reader export matched the
 preceding build byte for byte.
+
+July 1995 article 0045, enemy creation, enemy processing and hero
+animation. Joined the single sizeof argument to AllocMemory and restored
+three member accesses split immediately after a dot or arrow. The General
+structure lists max_image, other and current_image as fields, and the
+animation loops repeat the intact access pattern. Checked the entire
+July reader export against the previous build with only these four joins.

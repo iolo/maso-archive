@@ -1080,14 +1080,28 @@
           "a-create-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [
+          {
+            "match": "AllocMemory\n    (sizeof(struct enemyinfo))",
+            "replacement": "AllocMemory(sizeof(struct enemyinfo))"
+          }
+        ]
       },
       "a-enemy-code": {
         "blocks": [
           "a-enemy-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [
+          {
+            "match": "target->\n        max_image",
+            "replacement": "target->max_image"
+          },
+          {
+            "match": "character_list[crashsp].\n      other",
+            "replacement": "character_list[crashsp].other"
+          }
+        ]
       },
       "a-script-code": {
         "blocks": [
@@ -1122,7 +1136,12 @@
           "a-hero-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [
+          {
+            "match": "Center_Sprite->\n          current_image;",
+            "replacement": "Center_Sprite->current_image;"
+          }
+        ]
       },
       "a-process-code": {
         "blocks": [
