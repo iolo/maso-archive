@@ -7516,3 +7516,10 @@ and hputpixel arguments. Page 129 shows the hgetpixel expression on
 three rows. Its offset from the assignment and the alignment within
 the call leave both breaks Uncertain. The regenerated August reader
 differed only in the four comments.
+
+August 1991 article 0013, fifteen compiler examples on pages 217–221.
+Joined three wrapped field comments in the two assignment structures.
+Both structures repeat the same description of the variable-table
+position. The intermediate-code example keeps each offset and its
+following explanatory rows. The regenerated August reader differed
+only in the three field comments.
