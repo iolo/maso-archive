@@ -2,6 +2,22 @@
 
 Updated 2026-11-25. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
+## December 1983 logical listings · 2026-12-07
+
+The issue-r18 selection identifies 49 page-store articles and two
+preservation pilot articles. Its 127 reader code items in 33 articles
+now have listing assignments. The editor's note and advertising index
+pilot maps contain no code regions. The 88 exports include the
+alternative line 260 printed in the prose of the crypto game. The Apple,
+FC and SPC versions remain separate. In the Pascal lesson the
+enumeration continues with CYANIC after BLUE. The LIFE listing reuses
+the reviewed numbered statements across its five panels.
+
+The exporter follows the selected descriptor for each article, including
+revised packages, and verifies the archived map and reading bytes.
+All 88 exports reproduced identically and passed the 320-pixel reader,
+download and clipboard checks. Runtime behavior was not tested.
+
 ## April 1984 logical listings · 2026-12-07
 
 The April logical-line pass accounts for 188 mapped code regions in 35 of the 43 restored articles. Its 92 regenerable listings and companion texts include eight newly reviewed joins and three retained uncertainties. Both 휴식의 시간 exports match the emulator-tested pilot copies. [Decisions and reproduction](PLAN-CODE-LINE-WRAPPING.md#april-1984-volume-listing-pass)

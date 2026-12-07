@@ -1,0 +1,667 @@
+{
+  "volume": "1983-12",
+  "source": "scans",
+  "layout": "reading-items",
+  "whole_issue_selection": true,
+  "articles": {
+    "0009": {
+      "program": {
+        "items": [
+          "input-49",
+          "array-51",
+          "display-start-53",
+          "display-cont-54",
+          "evolve-56"
+        ],
+        "format": "bas"
+      }
+    },
+    "0010": {
+      "program": {
+        "items": [
+          "menu-18",
+          "inputs-19",
+          "hand-20",
+          "hand-cont-23",
+          "clock-input-24",
+          "read-map-25",
+          "coast-26",
+          "coast-cont-29",
+          "cities-30",
+          "clock-33",
+          "subroutines-34"
+        ],
+        "format": "bas"
+      }
+    },
+    "0011": {
+      "program": {
+        "items": [
+          "listing-a-6",
+          "listing-b-7"
+        ],
+        "format": "bas"
+      }
+    },
+    "0012": {
+      "program": {
+        "items": [
+          "opening-9",
+          "display-10",
+          "movement-11",
+          "score-12",
+          "restart-13",
+          "machine-14"
+        ],
+        "format": "bas"
+      }
+    },
+    "0013": {
+      "program": {
+        "items": [
+          "code54-23",
+          "code55a-25",
+          "code55b-26",
+          "code56a-28",
+          "deal-30",
+          "print-cards-32",
+          "faces-33",
+          "rank-start-35",
+          "rank-mid-37",
+          "rank-end-38",
+          "bets-40",
+          "computer-43",
+          "print-rank-45",
+          "human-47"
+        ],
+        "format": "bas"
+      }
+    },
+    "0014": {
+      "apple-a-56": {
+        "items": [
+          "apple-a-56"
+        ],
+        "format": "bas"
+      },
+      "fc-a-61": {
+        "items": [
+          "fc-a-61"
+        ],
+        "format": "bas"
+      },
+      "spc-a-65": {
+        "items": [
+          "spc-a-65"
+        ],
+        "format": "bas"
+      },
+      "reveal-code-example": {
+        "block": "explain61a-25",
+        "excerpt": "260 FOR X = 1 TO 26 : PRINT A$(X) : NEXT : REM ALL DONE",
+        "format": "bas"
+      }
+    },
+    "0015": {
+      "plot-a-10": {
+        "items": [
+          "plot-a-10"
+        ],
+        "format": "bas"
+      },
+      "tootle-23": {
+        "items": [
+          "tootle-23"
+        ],
+        "format": "txt"
+      },
+      "tune-40": {
+        "items": [
+          "tune-40"
+        ],
+        "format": "txt"
+      },
+      "game-a-51": {
+        "items": [
+          "game-a-51"
+        ],
+        "format": "bas"
+      }
+    },
+    "0016": {
+      "program": {
+        "items": [
+          "program-a-38"
+        ],
+        "format": "bas"
+      }
+    },
+    "0017": {
+      "program": {
+        "items": [
+          "first-30",
+          "setup-33",
+          "check-a-35",
+          "display-37",
+          "end-a-42"
+        ],
+        "format": "bas"
+      }
+    },
+    "0018": {
+      "program": {
+        "items": [
+          "list-a-11"
+        ],
+        "format": "bas"
+      }
+    },
+    "0020": {
+      "list1-40": {
+        "items": [
+          "list1-40"
+        ],
+        "format": "bas"
+      },
+      "comments-61": {
+        "items": [
+          "comments-61"
+        ],
+        "format": "bas"
+      },
+      "list2-71": {
+        "items": [
+          "list2-71"
+        ],
+        "format": "bas"
+      },
+      "mult-80": {
+        "items": [
+          "mult-80"
+        ],
+        "format": "bas"
+      },
+      "density-83": {
+        "items": [
+          "density-83"
+        ],
+        "format": "bas"
+      },
+      "list3-a-118": {
+        "items": [
+          "list3-a-118"
+        ],
+        "format": "bas"
+      }
+    },
+    "0021": {
+      "program": {
+        "items": [
+          "program-a-18"
+        ],
+        "format": "bas"
+      }
+    },
+    "0022": {
+      "program": {
+        "items": [
+          "listing-14"
+        ],
+        "format": "bas"
+      }
+    },
+    "0023": {
+      "program": {
+        "items": [
+          "listing-a-9",
+          "listing-b-10",
+          "data-11"
+        ],
+        "format": "bas"
+      }
+    },
+    "0024": {
+      "program": {
+        "items": [
+          "listing-22"
+        ],
+        "format": "bas"
+      }
+    },
+    "0025": {
+      "program": {
+        "items": [
+          "left",
+          "right"
+        ],
+        "format": "bas"
+      }
+    },
+    "0026": {
+      "program": {
+        "items": [
+          "program-3"
+        ],
+        "format": "bas"
+      }
+    },
+    "0028": {
+      "program": {
+        "items": [
+          "example-9"
+        ],
+        "format": "bas"
+      }
+    },
+    "0030": {
+      "program": {
+        "items": [
+          "program-20"
+        ],
+        "format": "bas"
+      }
+    },
+    "0031": {
+      "types-46": {
+        "items": [
+          "types-46"
+        ],
+        "format": "bas"
+      },
+      "multi-50": {
+        "items": [
+          "multi-50"
+        ],
+        "format": "bas"
+      },
+      "single-52": {
+        "items": [
+          "single-52"
+        ],
+        "format": "bas"
+      },
+      "input-83": {
+        "items": [
+          "input-83"
+        ],
+        "format": "bas"
+      },
+      "prompt-85": {
+        "items": [
+          "prompt-85"
+        ],
+        "format": "bas"
+      },
+      "poll-87": {
+        "items": [
+          "poll-87"
+        ],
+        "format": "bas"
+      },
+      "apple-89": {
+        "items": [
+          "apple-89"
+        ],
+        "format": "bas"
+      }
+    },
+    "0032": {
+      "program": {
+        "items": [
+          "listing-15"
+        ],
+        "format": "bas"
+      }
+    },
+    "0033": {
+      "program": {
+        "items": [
+          "code-a-30"
+        ],
+        "format": "bas"
+      }
+    },
+    "0034": {
+      "rainbow-20": {
+        "items": [
+          "rainbow-20"
+        ],
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "BLUE,\n           CYANIC",
+            "replacement": "BLUE, CYANIC"
+          }
+        ]
+      },
+      "suits-24": {
+        "items": [
+          "suits-24"
+        ],
+        "format": "txt"
+      },
+      "color-26": {
+        "items": [
+          "color-26"
+        ],
+        "format": "pas"
+      },
+      "ages-29": {
+        "items": [
+          "ages-29"
+        ],
+        "format": "pas"
+      },
+      "calendar-32": {
+        "items": [
+          "calendar-32"
+        ],
+        "format": "pas"
+      },
+      "access-34": {
+        "items": [
+          "access-34"
+        ],
+        "format": "pas"
+      },
+      "watch-38": {
+        "items": [
+          "watch-38"
+        ],
+        "format": "pas"
+      },
+      "subsets-40": {
+        "items": [
+          "subsets-40"
+        ],
+        "format": "pas"
+      },
+      "union-42": {
+        "items": [
+          "union-42"
+        ],
+        "format": "txt"
+      },
+      "diff-44": {
+        "items": [
+          "diff-44"
+        ],
+        "format": "txt"
+      },
+      "inter-46": {
+        "items": [
+          "inter-46"
+        ],
+        "format": "txt"
+      },
+      "subset-test-49": {
+        "items": [
+          "subset-test-49"
+        ],
+        "format": "pas"
+      },
+      "eq-test-51": {
+        "items": [
+          "eq-test-51"
+        ],
+        "format": "pas"
+      },
+      "member-test-53": {
+        "items": [
+          "member-test-53"
+        ],
+        "format": "pas"
+      },
+      "factorial-61": {
+        "items": [
+          "factorial-61"
+        ],
+        "format": "pas"
+      },
+      "suittype-72": {
+        "items": [
+          "suittype-72"
+        ],
+        "format": "pas"
+      },
+      "suitstep-74": {
+        "items": [
+          "suitstep-74"
+        ],
+        "format": "txt"
+      },
+      "intstep-76": {
+        "items": [
+          "intstep-76"
+        ],
+        "format": "txt"
+      }
+    },
+    "0035": {
+      "commands-31": {
+        "items": [
+          "commands-31"
+        ],
+        "format": "txt"
+      },
+      "wink-74": {
+        "items": [
+          "wink-74"
+        ],
+        "format": "bas"
+      },
+      "dog-a-107": {
+        "items": [
+          "dog-a-107"
+        ],
+        "format": "bas"
+      },
+      "robot-a-144": {
+        "items": [
+          "robot-a-144"
+        ],
+        "format": "bas"
+      },
+      "cent-a-171": {
+        "items": [
+          "cent-a-171"
+        ],
+        "format": "bas"
+      },
+      "draw-a-230": {
+        "items": [
+          "draw-a-230"
+        ],
+        "format": "bas"
+      }
+    },
+    "0037": {
+      "program": {
+        "items": [
+          "code1-44"
+        ],
+        "format": "bas"
+      }
+    },
+    "0038": {
+      "extra-31": {
+        "items": [
+          "extra-31"
+        ],
+        "format": "bas"
+      },
+      "code-a-37": {
+        "items": [
+          "code-a-37"
+        ],
+        "format": "bas"
+      }
+    },
+    "0040": {
+      "short-28": {
+        "items": [
+          "short-28"
+        ],
+        "format": "bas"
+      },
+      "code-a-36": {
+        "items": [
+          "code-a-36"
+        ],
+        "format": "bas"
+      }
+    },
+    "0043": {
+      "dump-l-99": {
+        "items": [
+          "dump-l-99"
+        ],
+        "format": "txt"
+      },
+      "asm1-141": {
+        "items": [
+          "asm1-141"
+        ],
+        "format": "txt"
+      }
+    },
+    "0045": {
+      "program": {
+        "items": [
+          "program-11"
+        ],
+        "format": "bas"
+      }
+    },
+    "0047": {
+      "program": {
+        "items": [
+          "program-a-34"
+        ],
+        "format": "bas"
+      }
+    },
+    "0048": {
+      "emem-47": {
+        "items": [
+          "emem-47"
+        ],
+        "format": "asm"
+      },
+      "emem-49": {
+        "items": [
+          "emem-49"
+        ],
+        "format": "asm"
+      },
+      "eio-56": {
+        "items": [
+          "eio-56"
+        ],
+        "format": "asm"
+      },
+      "eio-57": {
+        "items": [
+          "eio-57"
+        ],
+        "format": "asm"
+      }
+    },
+    "0049": {
+      "example-a-16": {
+        "items": [
+          "example-a-16"
+        ],
+        "format": "bas"
+      },
+      "example-a-19": {
+        "items": [
+          "example-a-19"
+        ],
+        "format": "bas"
+      },
+      "grammar-57": {
+        "items": [
+          "grammar-57"
+        ],
+        "format": "bas"
+      },
+      "grammar-59": {
+        "items": [
+          "grammar-59"
+        ],
+        "format": "bas"
+      },
+      "examples-64": {
+        "items": [
+          "examples-64"
+        ],
+        "format": "bas"
+      },
+      "examples-66": {
+        "items": [
+          "examples-66"
+        ],
+        "format": "bas"
+      },
+      "examples-68": {
+        "items": [
+          "examples-68"
+        ],
+        "format": "bas"
+      },
+      "examples-70": {
+        "items": [
+          "examples-70"
+        ],
+        "format": "bas"
+      },
+      "examples-72": {
+        "items": [
+          "examples-72"
+        ],
+        "format": "bas"
+      },
+      "examples-74": {
+        "items": [
+          "examples-74"
+        ],
+        "format": "bas"
+      }
+    },
+    "0053": {
+      "before-24": {
+        "items": [
+          "before-24"
+        ],
+        "format": "bas"
+      },
+      "after-a-28": {
+        "items": [
+          "after-a-28"
+        ],
+        "format": "bas"
+      }
+    }
+  },
+  "mixed_prose_regions": {
+    "0048": [
+      "emem",
+      "eio"
+    ],
+    "0049": [
+      "example-a",
+      "grammar",
+      "examples"
+    ],
+    "0014": [
+      "explain61a"
+    ]
+  },
+  "prose_example_items": {
+    "0014": [
+      "explain61a-25"
+    ]
+  }
+}

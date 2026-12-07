@@ -458,9 +458,23 @@ def scan_assembly_source(text, layout):
 
 def export_reading_items(plan, output, reader):
     catalog = ROOT / 'metadata/catalog/scan-restoration' / plan['volume']
+    selected = {}
+    if plan.get('whole_issue_selection'):
+        selection_pin = read(catalog.with_name(plan['volume'] + '-whole-issue.json'))['component_selection']
+        selection = checked(ROOT / selection_pin['path'], selection_pin)
+        for pin in selection['page_store_articles']:
+            package = checked(ROOT / pin['path'], pin)
+            selected[package['toc_entry_id'].rsplit('-', 1)[1]] = package
     counts = {}
     for key, groups in plan['articles'].items():
-        descriptor = read(catalog / f'{key}.json')
+        if plan.get('whole_issue_selection'):
+            descriptor = selected[key]
+            inputs = {item['path']: item for item in descriptor['input_files']}
+            folder = Path(descriptor['article_directory'])
+            descriptor = {**descriptor, **{name: inputs[str(folder / (name + '.json'))]
+                                          for name in ('map', 'reading')}}
+        else:
+            descriptor = read(catalog / f'{key}.json')
         mapping, reading = [checked(ROOT / descriptor[k]['path'], descriptor[k])
                             for k in ('map', 'reading')]
         code = {i['id']: i for i in reading['items'] if i['kind'] == 'code'}
