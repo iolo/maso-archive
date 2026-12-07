@@ -133,7 +133,14 @@
         "items": [
           "p75-c1-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "EF00 2100C0 LD HL,C000H ;램 체크\nEF03 1101C0 LD DE,C001H ;C000H번지에 저장한후 55인가 비교한다\nEF06 010000 LD BC,0000H ;만일 이 부분에 램이 없을 때는 저장해도 55가 아닐것이므로.\nEF09 3E55 LD A,55H\nEF0B 77 LD (HL),A\nEF0C BE CP A,(HL)\nEF0D C271EF JP NZ,EF71H ;램이 없을 때 에러 메시지 출력 루틴으로 점프\nEF10 2F CPL\nEF11 77 LD (HL),A ;2의 보수를 취한 후 다시 램을 체크 해보고 램이 없으면 다시 램이 없다는 에러 메시지 출력 루틴으로 점프\nEF12 BE CP A,(HL)\nEF13 C271EF JP NZ,EF71H\nEF16 3600 LD (HL),00H ;0000H FFFFH번지의 모든 내용을 채운다. 이는 혹시 이 프로그램 분석용 프로그램이 있을까봐 다 지워버리기 위한 것이다.\nEF18 EDB0 LDIR\nEF1A 3100EF LD SP,EF00H\nEF1D CD62EF CALL EF62H ;카세트 테이프의 헤드를 읽는다.\nEF20 CD7DEF CALL EF7DH ;테이프에서 데이터를 하나 읽는다\nEF23 4F LD C,A ;HL→게임 프로그램의 시작번시\nEF24 CD7DEF CALL EF7DH ;BC→프로그램 기계어코드 갯수가 들어간다.\nEF27 47 LD B,A ;테이프의 데이터 저장 순서\nEF28 CD7DEF CALL EF7DH\nEF2B 6F LD L,A\nEF2C CD7DEF CALL EF7DH\nEF2F 67 LD H,A\nEF30 1600 LD D,00H\nEF32 CD7DEF CALL EF7DH\nEF35 AD XOR A,L ;HL 레지스터가 가리키는 어드레스에 일단 넣은후 램이 있나 체크한다. 없으면 에러 메시지 처리 루틴으로 점프\nEF36 77 LD (HL),A\nEF37 BE CP A,(HL)\nEF38 C271EF JP NZ,EF71H\nEF3B 1E08 LD E,08H\nEF3D 0F RRCA\nEF3E 3001 JR NC,01H, to EF41H\nEF40 14 INC D ;D레지스터는 체크섬을 계산\nEF41 1D DEC E\nEF42 20F9 JR NZ,F9H, to EF3DH\nEF44 23 INC HL\nEF45 0B DEC BC\nEF46 79 LD A,C\nEF47 B7 OR A,A ;C레지스터의 내용이 0 즉, 모든 프로그램이 다 들어왔나 체크.\nEF48 2008 JR NZ,08H, to EF52H\nEF4A CD7DEF CALL EF7DH ;하나의 데이터를 카세트에서 읽는다\nEF4D BA CP A,D\nEF4E 201C JR NZ,1CH, to EF6CH\nEF50 1600 LD D,00H ;체크섬 카운터를 0으로 한다.\nEF52 79 LD A,C ;BC가 0인가\nEF53 B0 OR A,B\nEF54 20DC JR NZ,DCH, to EF32H\nEF56 CD7DEF CALL EF7DH ;체크 카세트에서 1바이트를 읽는다.\nEF59 6F LD L,A\nEF5A CD7DEF CALL EF7DH ;게임 프로그램의 수행 시작번지를 읽어 넣는다\nEF5D 67 LD H,A\nEF5E CD85EF CALL EF85H ;카세트에서 읽어내기를 종료\nEF61 E9 JP (HL) ;수행번지로 직접 지정하지 않는 이유는 게임 시작번지를 알려주지 않기 위해서이다.\nEF62 C5 PUSH BC\nEF63 D5 PUSH DE\nEF64 E5 PUSH HL\nEF65 CDE100 CALL 00E1H ;테이프의 헤더를 읽는다.\nEF68 E1 POP HL\nEF69 D1 POP DE\nEF6A C1 POP BC\nEF6B D0 RET NC\nEF6C 1198EF LD DE,EF98H ;테이프 헤더가 다를 때의 메시지 데이터 시작번지\nEF6F 1803 JR 03H, to EF74H\nEF71 11E0EF LD DE,EFE0H ;메모리가 없다는 내용의 메시지 데이터 시작부분\nEF74 CD8DEF CALL EF8DH\nEF77 CDE700 CALL 00E7H ;읽어 넣기 정지 바이오스 엔트리 포인트\nEF7A C37AEF JP EF7AH\nEF7D C5 PUSH BC\nEF7E D5 PUSH DE\nEF7F E5 PUSH HL\nEF80 CDE400 CALL 00E4H ;테이프를 읽는 바이오스 엔트리 포인트\nEF83 18E3 JR E3H, to EF68H\nEF85 C5 PUSH BC\nEF86 D5 PUSH DE\nEF87 E5 PUSH HL\nEF88 CDE700 CALL 00E7H\nEF8B 18DB JR DBH, to EF68H\nEF8D 1A LD A,(DE)\nEF8E 13 INC DE\nEF8F B7 OR A,A\nEF90 C8 RET Z ;데이터에 80을 더해 화면에 표시\nEF91 C680 ADD A,80H\nEF93 CDA200 CALL 00A2H\nEF96 18F5 JR F5H, to EF8DH ;화면에 표시하는 데이터 문자열을 그대로 저장하면 덤프했을 때 문자로 나타나서 분석이 쉬우므로 문자열을 암호화해서 저장했으니 다시 아스키 코드로 바꾸어 표시한다.",
+            "reason": "Each row starts with an instruction address and object code. The long Korean explanation beside the final JR stays on its instruction row."
+          }
+        ]
       }
     },
     "0002": {
@@ -580,7 +587,14 @@
         "items": [
           "dis1-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0100 LD   HL,F260    ;JUMP F260\n0103 LD   (FB4E),HL\n0106 LD   A,C3       ;JUMP 0200\n0108 LD   (FB4D),A\n010B LD   HL,0200\n010E LD   (F036),HL\n0111 LD   HL,0200\n0114 LD   (FD09),HL\n0117 LD   A,C3       ;JUMP F278\n0119 LD   (FB1F),A\n011C LD   HL,F278\n011F LD   (FB20),HL\n0122 LD   A,00       ;UPPER CASE ONLY\n0124 LD   (F3DD),A\n0127 LD   A,FF       ;BDOS BUFFER READ\n0129 LD   (9DF5),A   ;IN 44K SYSTEM\n012C LD   HL,F200\n012F LD   DE,0200\n0132 LD   B,00       ;MOVE 256 BYTES\n0134 LD   A,(DE)\n0135 LD   (HL),A\n0136 INC  HL\n0137 INC  DE\n0138 DJNZ 0134\n013A LD   A,00       ;INITIAL VALUES\n013C LD   (F25E),A\n013F LD   (F25F),A\n0142 LD   A,(DC00)\n0145 CP   A,BD       ;60K SYSTEM?\n0147 JR   NZ,014E\n0149 LD   A,FF       ;BDOS BUFFER READ\n014B LD   (DDDD),A\n014E RET\n014F NOP\n014F NOP\n200 STY 35   ;SAVE Y AND A\n202 PHA\n203 LDY #A0  ;DELETE K ON SCREEN\n205 STY 07F7\n208 LDY 025F\n20B CPY #20  ;KOREAN?\n20D BNE 0240 ;NO,JUMP\n20F CMP #A4  ;$?\n211 BEQ 0220 ;YES,JUMP\n213 CMP #C1\n215 BCC 024A\n217 CMP #DB\n219 BCS 0222\n21B AND #9F  ;CHANGE TO SCREEN CODE\n21D JMP 0222\n220 LDA #80\n222 LDY C000 ;GET A CHARACTER\n225 BPL 023A\n227 CPY #93  ;CTRL-S?\n229 BNE 023A\n22B BIT C010\n22E LDY C000 ;WAIT\n231 BPL 022E\n233 CPY #83  ;CTRL-C?\n235 BEQ 023A\n237 BIT C010\n23A JSR FBF0 ;CONOUT\n23D JMP 024D\n240 CMP #E1\n242 BCC 024A\n244 CMP #FB\n246 BCS 024A\n248 AND #DF  ;CHANGE TO SCREEN CODE\n24A JSR FDF0 ;CONOUT\n24D LDY 025E\n250 CPY #20  ;KOREAN INPUT MODE?\n252 BNE 0259\n254 LDY #CB  ;YES,DISPLAY K\n256 STY 07F7\n259 PLA      ;RESTORE A AND Y\n25A LDY 35\n25C RTS\n25D BRK\n25E ***  ;KOREAN INPUT MODE IF =20\n25F ***  ;KOREAN OUT MODE IF =20\n\n0260 PUSH AF        ;SAVE A\n0261 LD   A,C\n0262 CP   A,80      ;KOREAN?\n0264 JR   NC,026A   ;YES,JUMP\n0266 LD   A,00\n0268 JR   026C\n026A LD   A,20\n026C LD   (F25F),A  ;STORE TO F25F\n026F POP  AF        ;RESTORE A\n0270 LD   A,(0003)  ;ORIGINAL BIOS\n0273 JP   FB50      ;JUMP TO CONOUT\n0276 NOP\n0277 NOP\n0278 PUSH AF        ;SAVE AF\n0279 LD   HL,F25E\n027C CP   A,0B      ;CTRL-K ?\n027E JR   NZ,028F   ;NO, JUMP\n0280 LD   A,(HL)\n0281 CP   A,20\n0283 JR   NZ,0289\n0285 LD   (HL),00\n0287 JR   028B\n0289 LD   (HL),20\n028B POP  AF        ;RESTORE AF\n028C JR   02B1\n028E EI\n028F LD   A,(HL)\n0290 CP   A,20      ;KOREAN INPUT MODE?\n0292 JR   NZ,02A6   ;NO,JUMP\n0294 POP  AF        ;RESTORE AF\n0295 CP   A,40\n0297 JR   C,02B1\n0299 CP   A,7B\n029B JR   NC,02B1\n029D LD   E,A\n029E LD   D,00\n02A0 LD   HL,F280\n02A3 ADD  HL,DE     ;HL=KEYBOARD TABLE\n02A4 LD   A,(HL)    ;GET KOREAN INTERNAL\n\n02A5 RET\n02A6 POP  AF        ;EGLISH\n02A7 CP   A,61\n02A9 JR   C,02B1\n02AB CP   A,7B\n02AD JR   NC,02B1\n02AF AND  A,5F      ;MAKE UPPER CASE\n02B1 LD   HL,F3AB\n02B4 JP   FB22\n02B7 NOP\n02B8 NOP",
+            "reason": "Each instruction begins with its own three- or four-digit address. Blank rows separate addressed instruction groups."
+          }
+        ]
       },
       "gs1-1": {
         "items": [
@@ -612,7 +626,14 @@
         "items": [
           "db1-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A>DBASE\n\n. SET DEFA TO B:\n. DISP FILE\n\nDATABASE FILES    # RCDS    LAST UPDATE\nSSNO     DBF      00071     00/00/00\nMATH     DBF      00071     00/00/00\nTEST1    DBF      00071     00/00/00\nTEMP     DBF      00071     00/00/00\nNAME     DBF      00071     00/00/00\n\n. USE TEMP\n. DISP STRU\nSTRUCTURE FOR FILE:  TEMP.DBF\nNUMBER OF RECORDS:   00071\nDATE OF LAST UPDATE: 00/00/00\nPRIMARY USE DATABASE\nFLD      NAME      TYPE WIDTH   DEC\n001    NAME         C    012\n002    SSNO         N    009\n** TOTAL **             00022\n. USR_E TEST1\n. DISP STRU\nSTRUCTURE FOR FILE:  TEST1.DBF\nNUMBER OF RECORDS:   00071\nDATE OF LAST UPDATE: 00/00/00\nPRIMARY USE DATABASE\nFLD      NAME      TYPE WIDTH   DEC\n001    NAME         C    012\n002    TEST         N    009\n** TOTAL **             00022\n.\n. DISP STRU\nSTRUCTURE FOR FILE:  TEST1.DBF\nNUMBER OF RECORDS:   00071\nDATE OF LAST UPDATE: 00/00/00\nPRIMARY USE DATABASE\nFLD      NAME      TYPE WIDTH   DEC\n001    NAME         C    012\n002    TEST         N    009\n** TOTAL **             00022\n\n. LIST TEST,NAME\n00001   0 이창훈\n00002  20 홍대원\n00003  28 류창수\n00004  28 조진우\n00005  35 김명진\n00006  36 최재현\n00007  39 정성수\n00008  40 신상호\n00009  42 이용덕\n00010  45 이상훈\n00011  48 김진익\n00012  48 박정일\n00013  50 방승규\n00014  50 이주녕\n00015  50 정채봉\n00016  53 김재원\n00017  54 김경환\n00018  55 김영택\n00019  55 이상환\n00020  55 이묵\n00021  56 박경호\n00022  57 한용기\n00023  60 선병철\n00024  62 김중원\n  ⋮        ⋮\n00038  75 김석진\n00039  77 김종현\n00040  77 박기정\n00041  77 유황준\n00042  78 변희진\n00043  78 주행동\n00044  80 김미정\n00045  80 이경배\n00046  80 조진석\n00047  82 백정우\n00048  82 조한준\n00049  83 황철현\n00050  85 고창영\n00051  85 오병선\n00052  85 유병식\n00053  85 이재형\n00054  85 이형래\n00055  87 김영민\n00056  88 구본강\n00057  88 김희동\n00058  88 신중기\n00059  88 이대엽\n00060  90 김종남\n00061  90 박이현\n00062  92 강도원\n00063  95 류관엽\n00064  95 원치엽\n00065  97 백종현\n00066  97 서인원\n00067  98 임봉재\n00068 100 권오의\n00069 100 김중수\n00070 100 조가원\n00071 100 홍현구\n. SORT ON NAME TO NAME\nSORT COMPLETE\n. USE NAME\n. LIST TEST,NAMW_E\n00001  92 강도원\n00002  85 고창영\n00003  88 구본강\n00004 100 권오의\n00005  54 김경환\n00006  71 김기원\n00007  35 김명진\n00008  80 김미정\n00009  75 김석진\n00010  87 김영민\n00011  55 김영택\n00012  75 김운태\n00013  53 김재원\n00014  90 김종남\n00015  77 김종현\n00016 100 김중수\n00017  62 김중원\n00018  48 김진익\n00019  88 김희동\n00020  72 김희준\n00021  75 남종문\n00022  95 류관엽\n00023  28 류창수\n00024  56 박경호\n00025  77 박기정\n00026  90 박이현\n00027  48 박정일\n  ⋮        ⋮\n00053  85 이형래\n00054  98 임봉재\n00055  75 전재용\n00056  39 정성수\n00057  68 정저교\n00058  50 정채봉\n00059 100 조가원\n00060  65 조성훈\n00061  80 조진석\n00062  28 조진우\n00063  82 조한준\n00064  78 주행동\n00065  70 최윤성\n00066  36 최재현\n00067  57 한용기\n00068  65 허영철\n00069  83 황철현\n00070  20 홍대원\n00071 100 홍현구",
+            "reason": "Dot prompts mark commands, structure reports label their fields, and LIST output supplies a distinct record number per row. Vertical ellipses occupy separate omission rows."
+          }
+        ]
       }
     },
     "0004": {
@@ -923,13 +944,27 @@
         "items": [
           "p134-c3-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A>B:M80 MAIN=MAIN\n\nNo Fatal error(s)\n\nA>B:M80 MODULE1=MODULE1\n\nNo Fatal error(s)\n\nA>DIR *.REL\nA: MAIN    REL : MODULE1 REL\n\nA>B:L80\nA>B:L80 MAIN,MODULE1,MAIN/N/E/Y\n\nLink-80  Vers. 3.43\nCopyright (C) 1981 by Microsoft\nCreated: 18-Sep-81\n\nData    0103    0113    <   16>\n\n28683 Bytes Free\n[0000   0113       1]\n\nA>DIR\nA: MAIN    COM : MAIN    SYM\nA: MAIN    MAC : MODULE1 MAC\nA: MAIN    REL : MODULE1 REL",
+            "reason": "Drive prompts introduce the assembler, linker and directory commands. Each assembler status, linker statistic and drive-prefixed directory row has a distinct output role."
+          }
+        ]
       },
       "p134-c4-1": {
         "items": [
           "p134-c4-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A>B:ZSID MAIN.COM MAIN.SYM\nZSID VERS 1.4\nSYMBOLS\nNEXT PC  END\n0180 0100 79EE\n#L100\n 0100  NOP\n 0101  NOP\n 0102  NOP\n 0103  LD   A,40\n 0105  LD   (7000 .COMVR1),A\n 0108  CALL 010B .DELAY\nDELAY:\n 010B  LD   A,(7000 .COMVR1)\n 010E  DEC  A\n 010F  JP   NZ,010E\n 0112  RET\n 0113  NOP",
+            "reason": "The debugger banner and symbol headings precede the L100 command. Each instruction has its own address, with a separate DELAY label before 010B."
+          }
+        ]
       },
       "main-session": {
         "items": [

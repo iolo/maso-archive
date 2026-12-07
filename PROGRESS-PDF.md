@@ -6819,3 +6819,9 @@ five annotated assembly excerpts. Keep the addressed rows, including
 the separate JMP opcode and its two target bytes at BF7E–BF80.
 Every dump address advances by eight, including the final partial
 row at 4430 in article 0020. All 23 August reader projections matched.
+
+August 1985 articles 0001, 0003 and 0006, five disassembly and
+terminal listings. Keep the addressed instructions, assembler and
+linker reports, and dBASE commands and record rows. ZSID prints DELAY
+on a separate label row before instruction 010B. All 23 August
+reader article projections matched.
