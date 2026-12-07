@@ -9531,3 +9531,13 @@ only object bytes. The TAK report adds three rows identifying the
 source file, object file and assembly result. Recorded 2,141 Keep breaks
 across the 18 exports. All 139 September reader entries matched the
 preceding build.
+
+September 1984 BASIC export review. Checked 91 exports. In 87 of them
+all 2,018 rows begin with a line number. In the EOF, WHILE and FOR
+examples, explicit Keep decisions preserve both sides of each standalone
+omission marker. In the telephone-book listing, the recorded matches
+identify eight Uncertain breaks and one Keep break. The uncertain
+display rows include the menu fragment beginning with 1), which would
+resemble a numbered statement in a digits-only check. Every unnumbered
+row in the four examples is accounted for by its boundary record.
+All 139 September reader entries matched the preceding export.
