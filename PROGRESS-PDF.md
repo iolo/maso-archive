@@ -7006,3 +7006,10 @@ per row through the single byte at 08B8. The relocator repeatedly
 disassembles the same addresses under separate monitor prompts. The
 decimal and hexadecimal LDA examples each show eight addressing modes.
 All 16 March reader outputs matched after regeneration.
+
+March 1987 article 0005, thirteen BASIC examples and command
+transcripts. Keep 111 boundaries. LIST shows a separate number
+for each generated DATA statement. The CMD examples distinguish
+submitted commands from their output with Return markers, and each
+quoted or unquoted search argument starts a separate CALL example.
+All 16 March reader outputs matched after regeneration.

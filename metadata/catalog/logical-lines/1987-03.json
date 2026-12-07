@@ -515,19 +515,40 @@
         "items": [
           "e01-dp-example1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 PRINT \"ABC\"  <RETURN>\nLIST            <RETURN>\n10 PRINT \"ABC\"\nCMD             <RETURN>\nNEW             <RETURN>\n10 PRINT \"DEF\"  <RETURN>\nLIST            <RETURN>\n10 PRINT \"DEF\"\nCMD             <RETURN>\nLIST            <RETURN>\n10 PRINT \"ABC\"\nCMD             <RETURN>\nLIST            <RETURN>\n10 PRINT \"DEF\"",
+            "reason": "Return marks submitted commands. LIST echoes a numbered line and queries and file operations produce their own output rows."
+          }
+        ]
       },
       "e01-dp-example2": {
         "items": [
           "e01-dp-example2"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "POKE&HC000,0  <RETURN>\nCMD           <RETURN>\nPOKE&HC000,1  <RETURN>\nCMD           <RETURN>\n?PEEK(&HC000) <RETURN>\n0\nCMD           <RETURN>\n?PEEK(&HC000) <RETURN>\n1",
+            "reason": "Return marks submitted commands. LIST echoes a numbered line and queries and file operations produce their own output rows."
+          }
+        ]
       },
       "e01-dp-example3": {
         "items": [
           "e01-dp-example3"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10?\"A\"                 <RETURN>\nCMD                    <RETURN>\nNEW                    <RETURN>\n10?\"B\"                 <RETURN>\nCMD                    <RETURN>\nLIST                   <RETURN>\n10?\"A\"\nCMD                    <RETURN>\nLIST                   <RETURN>\n10?\"B\"\n_MEMINI                <RETURN>\n32000 Bytes allocated\nSAVE\"MEM:TEST.BAS\"     <RETURN>\nCMD                    <RETURN>\n_MFILES                <RETURN>\nDISK offline\nCMD                    <RETURN>\n_MFILES\nTEST.BAS",
+            "reason": "Return marks submitted commands. LIST echoes a numbered line and queries and file operations produce their own output rows."
+          }
+        ]
       },
       "e02-ab-loader": {
         "items": [
@@ -617,7 +638,14 @@
         "items": [
           "e06-bf-session"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "]CALL 768,3\n1 1\n]POKE 1014,3:POKE 1015,3:& I\n1 1 1 1\n]10 & PEEK\n\n]RUN10\n1 1 10",
+            "reason": "Each bracket prompt starts a new input. CALL, the POKE sequence and RUN10 each produce a separate result."
+          }
+        ]
       },
       "e07-pc-loader": {
         "items": [
@@ -707,7 +735,14 @@
         "items": [
           "e12-th-prompt"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "] BLOAD RUNTIME〈RETURN〉 ··· ①\n] BRUN 컴파일된 화일명〈RETURN〉 ··· ②",
+            "reason": "BLOAD and BRUN have separate prompts, Return markers and step numbers."
+          }
+        ]
       },
       "e12-th-example": {
         "items": [
@@ -762,6 +797,13 @@
         "item_rows": [
           1,
           5
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 LOMEM: 2560: REM $A00\n20 I = 90\n30 I = I + 10\n40 & I;\"DATA\";I;\",\";I + 10\n50 IF I < 200 THEN 30",
+            "reason": "Each source row starts with a distinct BASIC line number. The quoted fragments in the ampersand command belong to that numbered statement."
+          }
         ]
       },
       "e14-gn-ex1-session": {
@@ -772,7 +814,14 @@
           6,
           29
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "\n]RUN\n]LIST\n\n10 LOMEM: 2560: REM $A00\n20 I = 90\n30 I = I + 10\n40 & I;\"DATA\";I;\",\";I + 10\n50 IF I < 200 THEN 30\n100 DATA 100,110\n110 DATA 110,120\n120 DATA 120,130\n130 DATA 130,140\n140 DATA 140,150\n]40 &I\n]RUN\n]LIST\n\n10 LOMEM: 2560: REM $A00\n20 I = 90\n30 I = I + 10\n40 & I\n50 IF I < 200 THEN 30",
+            "reason": "RUN, LIST and the resulting numbered program rows delimit the transcript. Each generated statement starts with its own line number."
+          }
+        ]
       },
       "e14-gn-ex2": {
         "items": [
@@ -782,6 +831,13 @@
         "item_rows": [
           1,
           8
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "5 LOMEM: 5120\n10 NO = 1000: INPUT A1,A2\n20 A$ = A$ + STR$ ( PEEK (A1)) + \",\"\n30 A1 = A1 + 1\n40 IF LEN (A$) < 15 AND A1 < A2 THEN 20\n50 NO = NO + 10\n60 & NO;\"DATA\";A$; PEEK (A1)\n70 A1 = A1 + 1:A$ = \"\": IF A1 < A2 THEN 20",
+            "reason": "Each source row starts with a distinct BASIC line number. The quoted fragments in the ampersand command belong to that numbered statement."
+          }
         ]
       },
       "e14-gn-ex2-session": {
@@ -792,7 +848,14 @@
           9,
           26
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "\n]RUN\n?768,789\n]LIST\n\n5 LOMEM: 5120\n10 NO = 1000: INPUT A1,A2\n20 A$ = A$ + STR$ ( PEEK (A1)) + \",\"\n30 A1 = A1 + 1\n40 IF LEN (A$) < 15 AND A1 < A2 THEN 20\n50 NO = NO + 10\n60 & NO;\"DATA\";A$; PEEK (A1)\n70 A1 = A1 + 1:A$ = \"\": IF A1 < A2 THEN 20\n1010 DATA 162,66,134,54,162,3\n1020 DATA 134,55,162,255,142\n1030 DATA 70,3,32,213,218,162\n1040 DATA 81,181,104,157,73",
+            "reason": "RUN, LIST and the resulting numbered program rows delimit the transcript. Each generated statement starts with its own line number."
+          }
+        ]
       },
       "e14-gn-ex3": {
         "items": [
@@ -802,6 +865,13 @@
         "item_rows": [
           1,
           4
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 LOMEM: 7680\n20 INPUT \"X,Y = \";X$,Y$\n30 & \"100 A=\";X$;\":B=\";Y$\n200 PRINT A + B",
+            "reason": "Each source row starts with a distinct BASIC line number. The quoted fragments in the ampersand command belong to that numbered statement."
+          }
         ]
       },
       "e14-gn-ex3-session": {
@@ -812,7 +882,14 @@
           5,
           16
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "\n]RUN\nX,Y = 5,A*3\n20\n]LIST\n\n10 LOMEM: 7680\n20 INPUT \"X,Y = \";X$,Y$\n30 & \"100 A=\";X$;\":B=\";Y$\n100 A = 5:B = A * 3\n200 PRINT A + B",
+            "reason": "RUN, LIST and the resulting numbered program rows delimit the transcript. Each generated statement starts with its own line number."
+          }
+        ]
       },
       "e14-gn-tape": {
         "items": [
@@ -951,12 +1028,26 @@
       "find-pro": {
         "block": "e06-bf-lower",
         "excerpt": "CALL 768, PRO\nCALL 768, “PRO”",
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "CALL 768, PRO\nCALL 768, “PRO”",
+            "reason": "The two CALL examples show distinct unquoted and quoted arguments."
+          }
+        ]
       },
       "find-program": {
         "block": "e06-bf-mid",
         "excerpt": "CALL 768, PROGRAM\nCALL 768, “PROGRAM”",
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "CALL 768, PROGRAM\nCALL 768, “PROGRAM”",
+            "reason": "The two CALL examples show distinct unquoted and quoted arguments."
+          }
+        ]
       },
       "find-gosub": {
         "block": "e06-bf-mid",
