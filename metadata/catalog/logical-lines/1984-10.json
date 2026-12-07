@@ -9108,7 +9108,7 @@
       }
     },
     "0020": {
-      "unit-conversion-lines-10-2870": {
+      "unit-conversion-lines-10-3320": {
         "anchor": "opening-program-instructions",
         "format": "bas",
         "panels": [
@@ -10295,6 +10295,452 @@
               "2860 CLS",
               "2870 GOSUB 1220"
             ]
+          },
+          {
+            "segment": "opening",
+            "region": "cv125-list-left",
+            "sha256": "c2f1212b6008e428b718245d738e6009ece9cc24247dfa5c913318cfc09b3738",
+            "lines": [
+              {
+                "rows": [
+                  "2880 LOCATE 2,0:PRINT \"4. 넓이 [",
+                  "답 ]\""
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "2890 GOSUB 1420",
+              "2900 HH#=VAL(LEFT$(C$,11))",
+              {
+                "rows": [
+                  "2910 LOCATE 3,2:COLOR 1:PRINT US",
+                  "ING\"##,###,###,###.##\";HH#:LOCAT",
+                  "E 20,2:PRINT DD$(VAL(A$)):COLOR",
+                  "0"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "2920 LOCATE 4,4:PRINT \"출력 1.cm²",
+                  "2.m²  3.km²\""
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "2930 LOCATE 5,5:PRINT \"  4.\":GOS",
+                  "UB 1000"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "2940 GOSUB 1490",
+              {
+                "rows": [
+                  "2950 IF D$=>\"1\" OR D$<=\"4\" ON VA",
+                  "L(D$) GOTO 2970,2970,2970,2660"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "2960 IF D$=\"\" THEN 2940 ELSE BEE",
+                  "P:GOTO 2940"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "2970 GOSUB 3530",
+              "2980 EE$=LEFT$(C$,11)",
+              {
+                "rows": [
+                  "2990 FF#=VAL(EE$)*T3(VAL(A$),VAL",
+                  "(D$))"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "3000 ON ERROR GOTO 3120",
+              {
+                "rows": [
+                  "3010 LOCATE 5,10:PRINT USING\"###",
+                  ",###,###,###.##\";FF#:FOR I=1 TO",
+                  "50:GOSUB 3080:GOSUB 3030:NEXT I:",
+                  "GOSUB 2080"
+                ],
+                "separators": [
+                  "",
+                  " ",
+                  ""
+                ]
+              },
+              "3020 GOTO 3040",
+              {
+                "rows": [
+                  "3030 LOCATE 23,10:PRINT T4$(VAL(",
+                  "D$)):RETURN"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "3040 GOSUB 1620",
+              {
+                "rows": [
+                  "3050 LOCATE 5,10:PRINT \"        ",
+                  "            \":FOR I=1 TO 10:GOSU",
+                  "B 3080:NEXT I"
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              "3060 GOSUB 1650",
+              "3070 GOTO 3010",
+              "3080 Y$=INKEY$",
+              "3090 IF Y$=\"Y\" THEN 2660",
+              "3100 IF Y$=\"N\" THEN 530",
+              {
+                "rows": [
+                  "3110 IF Y$=\"\" THEN RETURN ELSE B",
+                  "EEP:RETURN"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3120 IF ERL=3010 THEN GOSUB 3080",
+                  ":GOSUB 1710:RESUME 3060"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3130 DEF CHR$(&H80)=CHR$(&H0)+CH",
+                  "R$(&H7E)+CHR$(&H40)+CHR$(&H40)+C",
+                  "HR$(&H40)+CHR$(&H7E)+CHR$(&H10)+",
+                  "CHR$(&H10)+CHR$(&H10)+CHR$(&H7E)",
+                  "+CHR$(&H0)+CHR$(&H0)"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3140 DEF CHR$(&H81)=CHR$(&H0)+CH",
+                  "R$(&HFA)+CHR$(&HB)+CHR$(&HFA)+CH",
+                  "R$(&H83)+CHR$(&HFA)+CHR$(&H0)+CH",
+                  "R$(&H7E)+CHR$(&H81)+CHR$(&H7E)+C",
+                  "HR$(&H0)+CHR$(&H0)"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3150 DEF CHR$(&H82)=CHR$(&H10)+C",
+                  "HR$(&HFD)+CHR$(&H1)+CHR$(&H7B)+C",
+                  "HR$(&H85)+CHR$(&H7B)+CHR$(&H1)+C",
+                  "HR$(&H7E)+CHR$(&H81)+CHR$(&H7E)+",
+                  "CHR$(&H0)+CHR$(&H0)"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3160 DEF CHR$(&H83)=CHR$(&H10)+C",
+                  "HR$(&HFA)+CHR$(&H7A)+CHR$(&H87)+",
+                  "CHR$(&H7A)+CHR$(&H22)+CHR$(&HFE)",
+                  "+CHR$(&H80)+CHR$(&H80)+CHR$(&HFE",
+                  ")+CHR$(&H0)+CHR$(&H0)"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3170 DEF CHR$(&H84)=CHR$(&H0)+CH",
+                  "R$(&H22)+CHR$(&H52)+CHR$(&H53)+C",
+                  "HR$(&H8A)+CHR$(&H8A)+CHR$(&H2)+C",
+                  "HR$(&H80)+CHR$(&H80)+CHR$(&HFE)+",
+                  "CHR$(&H0)+CHR$(&H0)"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3180 DEF CHR$(&H85)=CHR$(&HFD)+C",
+                  "HR$(&H5)+CHR$(&H9)+CHR$(&H9)+CHR",
+                  "$(&H11)+CHR$(&HE1)+CHR$(&H0)+CHR",
+                  "$(&HFF)+CHR$(&H3)+CHR$(&HFF)+CHR"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  ""
+                ]
+              }
+            ]
+          },
+          {
+            "segment": "opening",
+            "region": "cv125-list-right",
+            "sha256": "eab6183c5603ba5919afc47a6a4b8f7b97f421c97ba6912a5a29a6f7184d09f7",
+            "lines": [
+              {
+                "rows": [
+                  "3190 DEF CHR$(&H86)=CHR$(&H79)+C",
+                  "HR$(&H85)+CHR$(&H85)+CHR$(&H85)+",
+                  "CHR$(&H85)+CHR$(&H85)+CHR$(&H85)",
+                  "+CHR$(&H85)+CHR$(&H85)+CHR$(&H85",
+                  ")+CHR$(&H85)+CHR$(&H79)"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3200 DEF CHR$(&H87)=CHR$(&HFF)+C",
+                  "HR$(&H81)+CHR$(&H81)+CHR$(&H81)+",
+                  "CHR$(&HFF)+CHR$(&H0)+CHR$(&HFF)+",
+                  "CHR$(&H10)+CHR$(&H10)+CHR$(&H10)",
+                  "+CHR$(&H10)+CHR$(&H10)"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3210 DEF CHR$(&H88)=CHR$(&HF5)+C",
+                  "HR$(&H15)+CHR$(&H15)+CHR$(&H35)+",
+                  "CHR$(&H25)+CHR$(&H2D)+CHR$(&H25)",
+                  "+CHR$(&H65)+CHR$(&H45)+CHR$(&H45",
+                  ")+CHR$(&HC5)+CHR$(&H85)"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3220 DEF CHR$(&H89)=CHR$(&H81)+C",
+                  "HR$(&H81)+CHR$(&HFF)+CHR$(&H81)+",
+                  "CHR$(&HFF)+CHR$(&H0)+CHR$(&HFF)+",
+                  "CHR$(&H10)+CHR$(&H10)+CHR$(&H10)",
+                  "+CHR$(&H10)+CHR$(&H10)"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3230 DEF CHR$(&H8A)=CHR$(&HFD)+C",
+                  "HR$(&HFD)+CHR$(&H49)+CHR$(&H49)+",
+                  "CHR$(&H49)+CHR$(&H49)+CHR$(&H49)",
+                  "+CHR$(&H49)+CHR$(&H49)+CHR$(&H49",
+                  ")+CHR$(&HFD)+CHR$(&HFD)"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3240 DEF CHR$(&H8B)=CHR$(&H81)+C",
+                  "HR$(&H81)+CHR$(&H8F)+CHR$(&H81)+",
+                  "CHR$(&HFD)+CHR$(&H0)+CHR$(&HF5)+",
+                  "CHR$(&H15)+CHR$(&HF7)+CHR$(&H85)",
+                  "+CHR$(&H85)+CHR$(&HF7)"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3250 DEF CHR$(&H8C)=CHR$(&H0)+CH",
+                  "R$(&H0)+CHR$(&H45)+CHR$(&H7F)+CH",
+                  "R$(&H45)+CHR$(&H7D)+CHR$(&H41)+C",
+                  "HR$(&H7F)+CHR$(&H41)+CHR$(&H7F)+",
+                  "CHR$(&H0)+CHR$(&H0)"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3260 DEF CHR$(&H8D)=CHR$(&H0)+CH",
+                  "R$(&H0)+CHR$(&H7E)+CHR$(&H42)+CH",
+                  "R$(&H42)+CHR$(&H7E)+CHR$(&H60)+C",
+                  "HR$(&H70)+CHR$(&H48)+CHR$(&H46)+",
+                  "CHR$(&H0)+CHR$(&H0)"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3270 DEF CHR$(&H8E)=CHR$(&H0)+CH",
+                  "R$(&HEE)+CHR$(&HAA)+CHR$(&HEE)+C",
+                  "HR$(&HAA)+CHR$(&HEE)+CHR$(&HBA)+",
+                  "CHR$(&HBA)+CHR$(&HAA)+CHR$(&HBA)",
+                  "+CHR$(&H0)+CHR$(&H0)"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3280 DEF CHR$(&H8F)=CHR$(&H0)+CH",
+                  "R$(&H7F)+CHR$(&H2)+CHR$(&HFA)+CH",
+                  "R$(&HAA)+CHR$(&HFA)+CHR$(&HAA)+C",
+                  "HR$(&HFA)+CHR$(&H12)+CHR$(&HE)+C",
+                  "HR$(&H0)+CHR$(&H0)"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3290 DEF CHR$(&H90)=CHR$(&H0)+CH",
+                  "R$(&H7C)+CHR$(&H54)+CHR$(&H7C)+C",
+                  "HR$(&H54)+CHR$(&H7C)+CHR$(&H10)+",
+                  "CHR$(&H7C)+CHR$(&H10)+CHR$(&HFF)",
+                  "+CHR$(&H0)+CHR$(&H0)"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3300 DEF CHR$(&H91)=CHR$(&H0)+CH",
+                  "R$(&H40)+CHR$(&H7E)+CHR$(&HAA)+C",
+                  "HR$(&H2A)+CHR$(&H1A)+CHR$(&H1A)+",
+                  "CHR$(&H26)+CHR$(&H42)+CHR$(&H5)+",
+                  "CHR$(&H18)+CHR$(&H0)"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3310 DEF CHR$(&H92)=CHR$(&H0)+CH",
+                  "R$(&H1E)+CHR$(&H60)+CHR$(&H7E)+C",
+                  "HR$(&H44)+CHR$(&H44)+CHR$(&H44)+",
+                  "CHR$(&H44)+CHR$(&H44)+CHR$(&H44)",
+                  "+CHR$(&H84)+CHR$(&H0)"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3320 DEF CHR$(&H93)=CHR$(&H0)+CH",
+                  "R$(&H3C)+CHR$(&HDB)+CHR$(&H3C)+C",
+                  "HR$(&H0)+CHR$(&HFF)+CHR$(&HBD)+C",
+                  "HR$(&HBD)+CHR$(&HFF)+CHR$(&H42)+",
+                  "CHR$(&H0)+CHR$(&H0)"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              }
+            ],
+            "heading": [
+              "$(&HC0)+CHR$(&HFF)"
+            ]
           }
         ],
         "joins": [
@@ -10317,6 +10763,10 @@
           {
             "match": "3. 부피 [\n말 ]\"",
             "replacement": "3. 부피 [ 말 ]\""
+          },
+          {
+            "match": "CHR$(&HFF)+CHR\n$(&HC0)+CHR$(&HFF)",
+            "replacement": "CHR$(&HFF)+CHR$(&HC0)+CHR$(&HFF)"
           }
         ]
       }
