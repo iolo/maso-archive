@@ -162,7 +162,10 @@ def project_numbered_panels(spec, corrections, folder):
                 raise ValueError(f'Expected line {number} in {panel["region"]}')
             output.append(line)
         output.extend(panel.get('trailer', []))
-    return '\n'.join(output) + '\n', len(output)
+    text = '\n'.join(output) + '\n'
+    if spec.get('joins'):
+        text = apply_joins(text, spec, spec['anchor'])
+    return text, len(text.splitlines())
 
 
 def export(plan, output, reader=None):

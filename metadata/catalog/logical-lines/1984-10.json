@@ -7935,7 +7935,7 @@
       }
     },
     "0010": {
-      "turtle-hunt-lines-10-180": {
+      "turtle-hunt-lines-10-520": {
         "anchor": "opening-tu-program",
         "format": "bas",
         "panels": [
@@ -8027,6 +8027,148 @@
               "170 IFP=2THEN160",
               "180 LOCATE2,12:COLORP:PRINT\"HIT ANY KEY\""
             ]
+          },
+          {
+            "segment": "opening",
+            "region": "tu-listing-left",
+            "sha256": "526b5dd81fa471e8aa14c45046a1f664757ca98b3f2f8639864c8170b71c130a",
+            "lines": [
+              "190 LOCATE7,8:COLOR2:PRINT\"^^^^^\"",
+              "200 LOCATE7,8:COLOR1:PRINT\"--///\"",
+              "210 LOCATE11,7:COLOR1:PRINT\"..\"",
+              "220 FORI=0TO100:NEXTI",
+              "230 LOCATE7,8:COLOR2:PRINT\"--///\"",
+              "240 LOCATE11,7:COLOR2:PRINT\"..\"",
+              "250 LOCATE7,8:COLOR1:PRINT\"^^^^^\"",
+              "260 LOCATE2,12:COLOR2:PRINT\"HIT ANY KEY\"",
+              "270 LINE(123,85)-(128,88),4,BF",
+              {
+                "rows": [
+                  "280 LINE(116,85)-(145,100),4:LINE(117,85)-(146",
+                  ",100),4"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "290 GOTO90",
+              "300 GOSUB810",
+              {
+                "rows": [
+                  "310 LINE(125,53)-(129,59),3,BF:LINE(125,48)-(1",
+                  "29,51),1,BF"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "320 LINE(112,49)-(135,49),1:LINE(112,49)-(115,",
+                  "47),1"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "330 GOSUB520",
+              {
+                "rows": [
+                  "340 LINE(108,69)-(112,74),1,BF:LINE(113,70)-(1",
+                  "18,74),3,BF"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "350 S=INT(RND(1)*20)+50:S=S+KZ:GOTO370",
+              "360 S=INT(RND(1)*20)+160:S=S+KZ"
+            ]
+          },
+          {
+            "segment": "opening",
+            "region": "tu-listing-right",
+            "sha256": "e4bf3a30dbbe1d474d4b965906eebfbc06a333a2cebd9a5167e453b1a1328346",
+            "lines": [
+              "370 LOCATE12,3:COLOR2:PRINTMO:MO=MO-1",
+              "380 LOCATE12,3:COLOR1:PRINTMO",
+              "390 PLAY\"s9m20000l64o7crcrcrcrrc\"",
+              "400 FORT=0TO51STEP17",
+              {
+                "rows": [
+                  "410 LINE(S,105+T)-(S,120+T),1:LINE(S,120+T)-(S",
+                  "-2,117+T),1"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "420 LINE(15+G,171)-(36+G,174),2,BF:LINE(40+G,1",
+                  "71)-(43+G,174),4,BF"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "430 LINE(25+G,171)-(28+G,174),4,BF:LINE(25+G,1",
+                  "71)-(43+G,174),2,BF"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "440 LINE(33+G,171)-(36+G,174),4,BF:LINE(15+G,1",
+                  "71)-(18+G,174),4,BF"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "450 LINE(S,105+T)-(S,120+T),2:LINE(S,120+T)-(S",
+                  "-2,117+T),2"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "460 NEXTT",
+              "470 IFS>120THEN770",
+              "480 GOSUB1150",
+              {
+                "rows": [
+                  "490 LINE(108,69)-(113,74),2,BF:LINE(113,69)-(1",
+                  "18,74),2,BF"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "500 IFMO=0THEN1080",
+              "510 GOSUB1060",
+              "520 LINE(125,53)-(130,59),2,BF:LINE(125,48)-(1"
+            ]
+          },
+          {
+            "segment": "ending",
+            "region": "tu-listing-p60-left",
+            "sha256": "eeb69dcb0775422b9ac062d6322f2b53673cc69309e33d4de2ce4aef3d3c7136",
+            "transcript": [
+              "30,51),2,BF"
+            ]
+          }
+        ],
+        "joins": [
+          {
+            "match": "520 LINE(125,53)-(130,59),2,BF:LINE(125,48)-(1\n30,51),2,BF",
+            "replacement": "520 LINE(125,53)-(130,59),2,BF:LINE(125,48)-(130,51),2,BF"
           }
         ]
       }
