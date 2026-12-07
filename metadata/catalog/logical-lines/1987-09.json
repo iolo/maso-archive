@@ -195,7 +195,14 @@
           "list2"
         ],
         "format": "h",
-        "basename": "phone"
+        "basename": "phone",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#define         MAXNAME         20\n\nstruct  phone_list      {\n        char    name[MAXNAME];\n        int     area_code;\n        int     number;\n        struct  phone_list      *left, *right;\n};",
+            "reason": "The define precedes the structure, with a blank separator. Each member declaration has its own row."
+          }
+        ]
       },
       "phone": {
         "items": [
@@ -216,7 +223,14 @@
           1,
           4
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "struct math_average {\n    char class_name;\n    int average;\n};",
+            "reason": "Each member declaration occupies its own row between the structure header and closing brace."
+          }
+        ]
       },
       "average-array-declaration": {
         "block": "b38l",
@@ -232,7 +246,14 @@
           16,
           19
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "struct math_average {\n    char class_name;\n    int average;\n} ave[10];",
+            "reason": "Each member declaration occupies its own row between the structure header and closing brace."
+          }
+        ]
       },
       "phone-structure": {
         "block": "b38l",
@@ -240,7 +261,14 @@
           25,
           29
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "struct phone_list {\n    char name[MAXNAME];\n    int area_code;\n    int number;\n};",
+            "reason": "Each member declaration occupies its own row between the structure header and closing brace."
+          }
+        ]
       },
       "linked-node": {
         "block": "b42m",
@@ -248,7 +276,14 @@
           1,
           4
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "struct node_type {\n    int val;\n    struct node_type *next;\n};",
+            "reason": "Each member declaration occupies its own row between the structure header and closing brace."
+          }
+        ]
       },
       "linked-phone-structure": {
         "block": "b42m",
@@ -256,7 +291,14 @@
           10,
           15
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "struct phone_list {\n    char name[MAXNAME];\n    int area_code;\n    int number;\n    struct phone_list *next;\n};",
+            "reason": "Each member declaration occupies its own row between the structure header and closing brace."
+          }
+        ]
       },
       "symbol-fields": {
         "block": "b45m",
@@ -264,7 +306,14 @@
           5,
           10
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "struct sym_type {\n    char name[MAXNAME];\n    char cval;\n    int ival;\n    float fval;\n} symtab[MAXSYM];",
+            "reason": "Each member declaration occupies its own row between the structure header and closing brace."
+          }
+        ]
       },
       "symbol-union": {
         "block": "b45m",
@@ -272,7 +321,14 @@
           14,
           21
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "struct sym_type {\n    char name[MAXNAME];\n    union {\n        char cval;\n        int ival;\n        float fval;\n    } uval;\n} symtab[MAXSYM];",
+            "reason": "Indentation and braces delimit the nested union. Each alternative member occupies a separate declaration row."
+          }
+        ]
       },
       "symbol-integer-assignment": {
         "block": "b45m",
@@ -288,7 +344,14 @@
           31,
           39
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "struct sym_type {\n    char name[MAXNAME];\n    int utype;\n    union {\n        char cval;\n        int ival;\n        float fval;\n    } uval;\n} symtab[MAXSYM];",
+            "reason": "Indentation and braces delimit the nested union. Each alternative member occupies a separate declaration row."
+          }
+        ]
       },
       "tagged-integer-assignment": {
         "block": "b45m",
@@ -296,7 +359,14 @@
           43,
           44
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "symtab[i].utype = 1;    /* int type */\nsymtab[i].uval.ival = 20;",
+            "reason": "The first statement sets the type tag and the second assigns the integer union member."
+          }
+        ]
       },
       "symbol-character-assignment": {
         "block": "b45m",
@@ -312,7 +382,14 @@
           52,
           59
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "printf(\"%s=\", symtab[0].name);\nif (symtab[0].utype == 0)    /* char type */\n    printf(\"%c\", symtab[0].uval.cval);\nelse if (symtab[0].utype == 1)    /* int type */\n    printf(\"%d\", symtab[0].uval.ival);\nelse if (symtab[0].utype == 2)    /* float type */\n    printf(\"%f\", symtab[0].uval.fval);\nelse printf(\"Wrong value in utype\\n\");",
+            "reason": "The type tests and their indented printf statements form separate branch rows."
+          }
+        ]
       },
       "pointer-address": {
         "block": "b36l",

@@ -7201,3 +7201,9 @@ ASM/FORTH listings. Keep 1,044 boundaries. The converter's single-digit
 checksum prefix at line 530 still precedes a distinct BASIC line
 number. SPRLIB, GAMEIO and BATTLE each use increasing numbered
 comment rows. All 20 August reader outputs matched after regeneration.
+
+September 1987 article 0006, eleven C structure and union examples.
+Keep 53 boundaries. The nested union uses one declaration per member,
+and the tagged assignment sets the type and integer value on separate
+rows. Each type test in the print example precedes its indented
+printf call. All 22 September reader outputs matched after regeneration.
