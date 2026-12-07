@@ -148,13 +148,27 @@
         "items": [
           "list-examples"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "(XYZ A 123)\n(C)\n(I LOVE YOU)",
+            "reason": "Each row is a complete separately parenthesized Lisp expression."
+          }
+        ]
       },
       "nested-examples": {
         "items": [
           "nested-examples"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "((XYZ))\n((((1))))\n(ABC (B C D) E (F G))",
+            "reason": "Each row is a complete separately parenthesized Lisp expression."
+          }
+        ]
       },
       "record": {
         "items": [
@@ -179,7 +193,14 @@
         "items": [
           "car-examples"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "(car (A B C))\n(cdr (A B C))\n(car (cdr (A B C)))",
+            "reason": "Each row is a complete separately parenthesized Lisp expression."
+          }
+        ]
       },
       "cons-form": {
         "items": [
@@ -191,7 +212,14 @@
         "items": [
           "cons-examples"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "(cons A (B C))\n(cons A ())\n(cons (car (A B C)) (cdr (A B C)))",
+            "reason": "Each row is a complete separately parenthesized Lisp expression."
+          }
+        ]
       },
       "quoted-examples": {
         "items": [
@@ -242,7 +270,14 @@
         "items": [
           "cond-form"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "(cond (조건 1 리턴값 1)\n      (조건 2 리턴값 2)\n       ⋮\n      (t 리턴값 n))",
+            "reason": "The clauses of the enclosing COND form are aligned on distinct rows. A vertical ellipsis marks omitted clauses before the final default clause."
+          }
+        ]
       },
       "on-form": {
         "items": [
@@ -393,7 +428,14 @@
         "items": [
           "div-example"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "예)\nF 6 4 /MOD\n\nStack dump:0002 0001\n0001 : 6÷4의 몫\n0002 : 6÷4의 나머지",
+            "reason": "An example heading introduces commands and separate output rows. Stack dump labels identify the reported stack states."
+          }
+        ]
       },
       "kernel-definitions": {
         "items": [
@@ -412,31 +454,66 @@
         "items": [
           "second-dump"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "예)\nF 6 9 1 +2ND\n\nStack dump:0007 0009\n0009 : TOP\n0007 : 2ND의 6과 정수값 1이 더해짐",
+            "reason": "An example heading introduces commands and separate output rows. Stack dump labels identify the reported stack states."
+          }
+        ]
       },
       "one-second-dump": {
         "items": [
           "one-second-dump"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "예)\nF 6 9 1+2ND\n\nStack dump:0007 0009\n0009 : TOP\n0007 : 2ND의 6과 1이 더해짐",
+            "reason": "An example heading introduces commands and separate output rows. Stack dump labels identify the reported stack states."
+          }
+        ]
       },
       "swab-dump": {
         "items": [
           "swab-dump"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "예)\nF 5\n\nStack dump:0005\nF 5 SWAB\n\nStack dump:0500\n상위와 하위 바이트가 바뀌었다.",
+            "reason": "An example heading introduces commands and separate output rows. Stack dump labels identify the reported stack states."
+          }
+        ]
       },
       "nibble-output": {
         "items": [
           "nibble-output"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "예)\nF 'A'\n\nStack dump:0041\nF 'A' SWAN\n\nStack dump:0014\nF 'AB'\n상위와 하위 니블이 바뀌었다.\n\nStack dump:4142\nF 'AB' SWAN\n\nStack dump:4124\n상위와 하위 니블이 바뀌었다.\n상위 바이트는 영향을 받지 않는다.",
+            "reason": "An example heading introduces commands and separate output rows. Stack dump labels identify the reported stack states."
+          }
+        ]
       },
       "dispatch": {
         "items": [
           "dispatch"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "예)\nCALTBL: DW     +,-,*,\n: CALCULATE CALTBL ARRAY@ EXECUTE ;",
+            "reason": "The heading precedes a named dispatch table and a separate colon definition of CALCULATE."
+          }
+        ]
       },
       "select-calculator": {
         "items": [
@@ -481,49 +558,105 @@
         "items": [
           "five-a"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "예)\nF 5 DO 'A' CO LOOP\nAAAAA\nStack dump: EMPTY",
+            "reason": "An example heading introduces commands and separate output rows. Stack dump labels identify the reported stack states."
+          }
+        ]
       },
       "nested-returns": {
         "items": [
           "nested-returns"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "예2)\n: word\n  aaa aaa aaa\n      IF bbb\n      ELSE ccc ccc ccc\n           IF ddd\n           ELSE eee eee\n           THEN\n      THEN ;",
+            "reason": "The example heading and colon definition precede indented body rows. Branches, returns and block endings are grouped by execution path."
+          }
+        ]
       },
       "simplified-returns": {
         "items": [
           "simplified-returns"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "예3)\n: word\n  aaa aaa aaa\n      IF bbb RET;  ← 복귀\n      THEN\n  ccc ccc ccc\n      IF ddd RET;  ← 복귀\n      THEN\n  eee eee ;",
+            "reason": "The example heading and colon definition precede indented body rows. Branches, returns and block endings are grouped by execution path."
+          }
+        ]
       },
       "until-return": {
         "items": [
           "until-return"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "예4)\n: word\n  BEGIN\n      aaa aaa aaa\n          IF bbb RET;  ← 복귀\n          THEN\n      ccc ccc ccc\n  UNTIL ;",
+            "reason": "The example heading and colon definition precede indented body rows. Branches, returns and block endings are grouped by execution path."
+          }
+        ]
       },
       "loop-return": {
         "items": [
           "loop-return"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "예5)\n: word\n  DO\n      aaa aaa aaa\n          IF bbb DRDROP RET;\n          THEN\n      ccc ccc ccc\n  LOOP ;\nDRDROP : DO~LOOP의 파라미터를 제거한다.\nRET; : 루프를 빠져 나온다.",
+            "reason": "The example heading and colon definition precede indented body rows. Branches, returns and block endings are grouped by execution path."
+          }
+        ]
       },
       "triple-if": {
         "items": [
           "triple-if"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "예1)\n: word\n  aaa aaa aaa\n      IF bbb bbb bbb\n          IF ccc ccc\n              IF ddd ddd\n              THEN\n          THEN\n      THEN ;",
+            "reason": "The example heading and colon definition precede indented body rows. Branches, returns and block endings are grouped by execution path."
+          }
+        ]
       },
       "three-returns": {
         "items": [
           "three-returns"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "예2)\n: word\n  aaa aaa aaa -RET;\n  bbb bbb bbb -RET;\n  ccc ccc -RET;\n  ddd ddd ;",
+            "reason": "The example heading and colon definition precede indented body rows. Branches, returns and block endings are grouped by execution path."
+          }
+        ]
       },
       "return-zero": {
         "items": [
           "return-zero"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "예)\n: word1\n  aaa aaa -0RET;  ← 에러 리턴\n  bbb bbb bbb bbb 1 ;  ← 정상리턴\n: word2\n  ccc ccc -0RET;  ← 에러 리턴\n  ddd ddd ddd ddd 1 ;  ← 정상리턴\n: main\n  word1 -0RET; word2 -0RET; ..... 1 ;\n        에러 리턴     에러 리턴     정상리턴",
+            "reason": "Each colon definition begins on its own row. The final row aligns return annotations beneath the corresponding words in main."
+          }
+        ]
       },
       "char-output-heading": {
         "items": [
@@ -911,27 +1044,62 @@
       "negative-if-syntax": {
         "block": "negative-if",
         "excerpt": "⋮\n조건값 발생처리\n-IF 거짓일 경우의 처리\nTHEN\n⋮",
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "⋮\n조건값 발생처리\n-IF 거짓일 경우의 처리\nTHEN\n⋮",
+            "reason": "The condition-producing expression and the conditional branch are shown as separate steps."
+          }
+        ]
       },
       "negative-comparison": {
         "block": "negative-if",
         "excerpt": "<\n-IF …",
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "<\n-IF …",
+            "reason": "The condition-producing expression and the conditional branch are shown as separate steps."
+          }
+        ]
       },
       "inverted-comparison": {
         "block": "negative-if",
         "excerpt": "< FNOT\n  IF …",
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "< FNOT\n  IF …",
+            "reason": "The condition-producing expression and the conditional branch are shown as separate steps."
+          }
+        ]
       },
       "select-syntax": {
         "block": "select",
         "excerpt": "SELECT\n  value 1\n  value 2\n  ⋮\n  valueN\nEND SELECT",
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "SELECT\n  value 1\n  value 2\n  ⋮\n  valueN\nEND SELECT",
+            "reason": "The opening and closing keywords surround individually indented alternatives, with a separate ellipsis for omitted entries."
+          }
+        ]
       },
       "case-syntax": {
         "block": "case",
         "excerpt": "CASE\n  value 0   word 0\n  value 1   word 1\n  ⋮\n  value N   word N\n  NOCASE    word_nocase\nENDCASE",
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "CASE\n  value 0   word 0\n  value 1   word 1\n  ⋮\n  value N   word N\n  NOCASE    word_nocase\nENDCASE",
+            "reason": "The opening and closing keywords surround individually indented alternatives, with a separate ellipsis for omitted entries."
+          }
+        ]
       },
       "loops-syntax": {
         "block": "loops",

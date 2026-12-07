@@ -6862,3 +6862,9 @@ branch target 0D02. The process-m addresses advance by eight even
 into the last row with an empty check field. The controller example
 gives each CP 255 test its own explanatory question. All 24 December
 reader article projections matched.
+
+January 1987 articles 0011 and 0013, twenty-four language examples.
+Keep the separate Lisp expressions and aligned COND clauses, stack
+commands and responses, and indented control structures. In return-zero
+the final annotations align beneath the return paths in main. All
+January reader article projections matched.
