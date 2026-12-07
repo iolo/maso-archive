@@ -2354,7 +2354,8 @@
           "        ret                         ;   then Read",
           "                                    ; Reset Keyboard Strobe",
           "                                    ; End"
-        ]
+        ],
+        "boundary_review": "Keep the source boundaries outside the corrected passage. Its 8 original rows are replaced by 14 rows from the published correction. The correction's boundary record identifies the internal breaks."
       }
     },
     "0044": {

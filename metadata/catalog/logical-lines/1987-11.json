@@ -1221,7 +1221,8 @@
         },
         "replace_rows": [
           "      retract(db(_,_)),!,"
-        ]
+        ],
+        "boundary_review": "Keep the source boundaries outside the corrected passage. Its 1 original rows are replaced by 2 rows from the published correction. The correction's boundary record identifies the internal breaks."
       }
     }
   },

@@ -10236,3 +10236,9 @@ the Pascal scheduler programs and the gaps in the printer spooler
 listing. The loader, sprite processor and RAM disk listings account for
 six, 66 and four additional object-code rows respectively. Both monthly
 exports matched the rebuilt collection reader.
+
+June, October and November 1987 errata pass. Compared four corrected
+exports with their original listings. The October TL/1 correction
+exchanges two captions and moves the entire 1150 statement before 1070.
+The calculator and CONVERT corrections preserve the surrounding rows.
+Verified all three monthly exports against the collection reader.
