@@ -786,6 +786,15 @@
             "replacement": "100 IF PEEK (222) < > 42 THEN END"
           }
         ]
+      },
+      "usage-9": {
+        "block": "usage",
+        "rows": [
+          9,
+          9
+        ],
+        "format": "txt",
+        "joins": []
       }
     },
     "0019": {
@@ -1585,6 +1594,348 @@
         ],
         "format": "bas",
         "joins": []
+      },
+      "single-end-2": {
+        "block": "single-end",
+        "rows": [
+          2,
+          2
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "single-right-1": {
+        "block": "single-right",
+        "rows": [
+          1,
+          1
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "single-right-3": {
+        "block": "single-right",
+        "rows": [
+          3,
+          3
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "single-right-9": {
+        "block": "single-right",
+        "rows": [
+          9,
+          9
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "double-body-3": {
+        "block": "double-body",
+        "rows": [
+          3,
+          3
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "double-body-7": {
+        "block": "double-body",
+        "rows": [
+          7,
+          7
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "triple-end-2": {
+        "block": "triple-end",
+        "rows": [
+          2,
+          2
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "triple-end-7": {
+        "block": "triple-end",
+        "rows": [
+          7,
+          7
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "triple-end-9": {
+        "block": "triple-end",
+        "rows": [
+          9,
+          9
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "triple-end-11": {
+        "block": "triple-end",
+        "rows": [
+          11,
+          11
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "batch-end-3": {
+        "block": "batch-end",
+        "rows": [
+          3,
+          3
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "reg-end-3": {
+        "block": "reg-end",
+        "rows": [
+          3,
+          3
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "section2-right-6": {
+        "block": "section2-right",
+        "rows": [
+          6,
+          6
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "section2-right-9": {
+        "block": "section2-right",
+        "rows": [
+          9,
+          11
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "section2-right-15": {
+        "block": "section2-right",
+        "rows": [
+          15,
+          15
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "fcb-examples-1": {
+        "block": "fcb-examples",
+        "rows": [
+          1,
+          16
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "compile-left-4": {
+        "block": "compile-left",
+        "rows": [
+          4,
+          4
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "compile-left-18": {
+        "block": "compile-left",
+        "rows": [
+          18,
+          18
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "compile-left-20": {
+        "block": "compile-left",
+        "rows": [
+          20,
+          20
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "compile-right-3": {
+        "block": "compile-right",
+        "rows": [
+          3,
+          3
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "compile-right-7": {
+        "block": "compile-right",
+        "rows": [
+          7,
+          7
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "compile-right-9": {
+        "block": "compile-right",
+        "rows": [
+          9,
+          9
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "compile-right-12": {
+        "block": "compile-right",
+        "rows": [
+          12,
+          12
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "compile-right-18": {
+        "block": "compile-right",
+        "rows": [
+          18,
+          18
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "compile-right-22": {
+        "block": "compile-right",
+        "rows": [
+          22,
+          22
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "compile-right-26": {
+        "block": "compile-right",
+        "rows": [
+          26,
+          26
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "compile-right-28": {
+        "block": "compile-right",
+        "rows": [
+          28,
+          28
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "multi-drive-7": {
+        "block": "multi-drive",
+        "rows": [
+          7,
+          7
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "multi-drive-9": {
+        "block": "multi-drive",
+        "rows": [
+          9,
+          9
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "multi-drive-13": {
+        "block": "multi-drive",
+        "rows": [
+          13,
+          13
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "multi-drive-15": {
+        "block": "multi-drive",
+        "rows": [
+          15,
+          15
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "multi-drive-end-6": {
+        "block": "multi-drive-end",
+        "rows": [
+          6,
+          6
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "two-file-end-4": {
+        "block": "two-file-end",
+        "rows": [
+          4,
+          4
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "two-file-end-6": {
+        "block": "two-file-end",
+        "rows": [
+          6,
+          7
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "three-file-end-2": {
+        "block": "three-file-end",
+        "rows": [
+          2,
+          2
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "three-file-end-4": {
+        "block": "three-file-end",
+        "rows": [
+          4,
+          6
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "file-structure-a-7": {
+        "block": "file-structure-a",
+        "rows": [
+          7,
+          7
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "factor-example-1": {
+        "block": "factor-example",
+        "rows": [
+          1,
+          1
+        ],
+        "format": "txt",
+        "joins": []
       }
     },
     "0027": {
@@ -1665,6 +2016,51 @@
         "blocks": [
           "list11-left-code",
           "list11-right-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "list1-explanation-16": {
+        "block": "list1-explanation",
+        "rows": [
+          16,
+          16
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "list1-explanation-21": {
+        "block": "list1-explanation",
+        "rows": [
+          21,
+          21
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "list1-explanation-23": {
+        "block": "list1-explanation",
+        "rows": [
+          23,
+          23
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "list1-explanation-26": {
+        "block": "list1-explanation",
+        "rows": [
+          26,
+          26
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "list1-explanation-30": {
+        "block": "list1-explanation",
+        "rows": [
+          30,
+          30
         ],
         "format": "txt",
         "joins": []
@@ -3925,6 +4321,24 @@
             "replacement": "1940 GET 1,S:LSET L2$=L2$:LSET M2$=M2$:LSET WD$=W1$:LSET SY$=SY$:LSET AY$=AY$"
           }
         ]
+      },
+      "p175-startup-2": {
+        "block": "p175-startup",
+        "rows": [
+          2,
+          2
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p175-startup-5": {
+        "block": "p175-startup",
+        "rows": [
+          5,
+          5
+        ],
+        "format": "txt",
+        "joins": []
       }
     },
     "0043": {
@@ -4924,6 +5338,29 @@
         ],
         "format": "txt",
         "joins": []
+      },
+      "save-prose-2": {
+        "block": "save-prose",
+        "rows": [
+          2,
+          2
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "save-prose-4": {
+        "block": "save-prose",
+        "rows": [
+          4,
+          5
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "SAVEM “DEFINITION”,&H554A, &H5B4A\nRETURN",
+            "replacement": "SAVEM “DEFINITION”,&H554A, &H5B4A  RETURN"
+          }
+        ]
       }
     },
     "0044": {
