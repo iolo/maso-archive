@@ -1728,6 +1728,13 @@
           " … X축으로 3만큼 이동할 것을 명령한다.",
           " … 약 3초간 멈춘다",
           " … 도면 에디터를 끝낸다."
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1\nDEMO\nLINE   1,1  2,1  2,2  1,2  C\nDELAY  1000\nMOVE   W  0,0  3,3  3,0\n                         … X축으로 3만큼 이동한다.\nDELAY  3000\nQUIT   Y",
+            "reason": "The first two rows answer separate menu and drawing-name prompts. LINE, DELAY, MOVE, DELAY and QUIT each start a command with its own arguments. The indented annotation after MOVE describes its displacement."
+          }
         ]
       },
       "listing": {

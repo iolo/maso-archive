@@ -7258,3 +7258,9 @@ continued Ext operand list after Readln in NOTE. Kept the annotated
 declarations, aligned initializer values and nested CASE arms in
 VIDEXGR. All 22 reader outputs were compared after regeneration.
 Only the joined Ext line changed.
+
+September 1987 article 0027, KJS.scr. Keep all six boundaries in the
+seven-row AutoCAD script. The menu selection and drawing name answer
+separate prompts. The indented explanation after MOVE is preserved in
+the archived reading. The regenerated September reader matched the
+previous export byte for byte.
