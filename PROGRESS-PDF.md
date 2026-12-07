@@ -5654,3 +5654,13 @@ p032-interpreter-changes, the second row has a blank address cell,
 a separate three-byte instruction and its own comment delimiter.
 Both export recipes now check this exact boundary. Regenerating the
 March scan and PDF listings reproduced all 53 article projections.
+
+March 1984 article 0001, interpreter table formats, pages 17–18.
+The two boxed examples now have PDF text exports alongside the full
+command and function tables. The existing scan transcriptions match
+the PDF panels interpreter-system-r07 and interpreter-system-r11.
+Keep all five breaks in the command example and all four in the
+function example. Each directive and each vertical ellipsis occupies
+its own row. The catalog pins both panel digests. The volume export
+added exactly those two files to the reader projection, and the
+collection reader audit verified 7,688 exports.

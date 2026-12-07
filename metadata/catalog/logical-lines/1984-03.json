@@ -173,6 +173,39 @@
         ],
         "format": "txt",
         "joins": []
+      },
+      "interpreter-system-command-table-format": {
+        "format": "txt",
+        "figure_panels": [
+          {
+            "region": "interpreter-system-r07",
+            "sha256": "7ecae84878730733004bf7ccdcfb0b7d251af3d80b312ab0ac70083b68de8ca0",
+            "transcript": [
+              "명령테이블: DB '명령', 0",
+              "            DW 번지",
+              "            DB '다른 명령', 0",
+              "            DW 다른 명령번지",
+              "            ⋮",
+              "            DB 0"
+            ]
+          }
+        ]
+      },
+      "interpreter-system-function-table-format": {
+        "format": "txt",
+        "figure_panels": [
+          {
+            "region": "interpreter-system-r11",
+            "sha256": "4a320d7d395b2281ebdea8e19879fb61ae9ce8656dfc6b7f2490a44d133bb79e",
+            "transcript": [
+              "함수테이블: DB '함수', 0",
+              "            DW 실행번지",
+              "            DB 함수형태",
+              "            ⋮",
+              "            DB ①"
+            ]
+          }
+        ]
       }
     },
     "0003": {
