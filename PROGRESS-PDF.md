@@ -5493,3 +5493,10 @@ body belongs. The two numbered examples repeat that convention, and
 the EOF example uses a horizontal ellipsis. Keep both boundaries
 around each marker. The three exports gained a final newline through
 the reviewed-text exporter and preserve every interior row.
+
+August 1991 article 0013, figure 7, and September 1991 article 0011,
+Listing 1. The interpreter examples use numbers as branch targets.
+Figure 7 branches to line 10 to repeat the input. Listing 1 calls the
+subroutines at 10 and 20 and returns after each nested loop. Keep the
+unnumbered statement rows and the blank rows between routines. The
+September export drops one trailing blank after its last RETURN.

@@ -340,7 +340,14 @@
           "a-p255-listing1-code"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "    FOR K = 1 TO 2\n        INPUT A\n        IF A < 5 THEN GOSUB 10 ELSE GOSUB 20\n    NEXT K\n    END\n\n10 PRINT \"IN GOSUB 10\"\n    FOR I = 1 TO 5\n        FOR J = 1 TO I\n            PRINT \"*\";\n        NEXT J\n        PRINT\n    NEXT I\n    RETURN\n\n20 PRINT \"IN GOSUB 20\"\n    FOR I = 1 TO 5\n        FOR J = 1 TO 6-I\n            PRINT \"*\";\n        NEXT J\n        PRINT\n    NEXT I\n    RETURN",
+            "reason": "The main loop calls labels 10 and 20. Each subroutine has its own nested loops and RETURN. The blank rows separate the main routine and the two subroutines."
+          }
+        ]
       },
       "a-p255-listing2-text": {
         "blocks": [

@@ -317,7 +317,14 @@
           "a-p220-figure7-code"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 INPUT “A=”; A\n    IF A=99 THEN END\n    B=A+2\n    PRINT “A=”, A, “B=”, B\n    GOTO 10",
+            "reason": "GOTO 10 targets the input statement. The conditional, assignment, print and branch each start their own statement."
+          }
+        ]
       },
       "a-p221-figure8-code": {
         "blocks": [
