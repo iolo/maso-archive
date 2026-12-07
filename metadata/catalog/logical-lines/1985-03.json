@@ -2387,7 +2387,8 @@
           "bios-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each BIOS call occupies one statement row. Blank rows separate the named screen routines, ending in the displayed gotoxy fragment."
       },
       "qsort-code": {
         "blocks": [
@@ -2466,7 +2467,8 @@
           "float-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The loop converts each Fahrenheit value and prints a single result row in two Celsius formats. Declarations, calls and loop braces have distinct rows."
       },
       "float-session": {
         "blocks": [
@@ -2482,7 +2484,8 @@
           "long-code-end"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The addition and division blocks each build one output equation from separate calls, followed by a newline call. The lprint helper begins after the main block."
       },
       "long-session": {
         "blocks": [
@@ -2498,35 +2501,40 @@
           "file-copy-end"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each condition introduces its own error message or copy loop. The nested write-failure block separates printf from exit."
       },
       "dio-template": {
         "blocks": [
           "dio-template"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The two include directives are separate. Each omission band occupies its own commented row, and the initialization and flush calls enclose the body placeholder."
       },
       "dio-copy-code": {
         "blocks": [
           "dio-copy-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. All fifteen rows, including blank separators, recur in the uppercase TY transcript in the same order."
       },
       "dio-uppercase-code": {
         "blocks": [
           "dio-uppercase-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The two include directives, heading comment and declarations follow the copy example. The while condition precedes a separate indented putchar call that performs case conversion."
       },
       "uppercase-ty-session": {
         "blocks": [
           "uppercase-ty-session"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Between the command and the returning prompt the transcript reproduces all fifteen rows of the copy program in uppercase, including their blank separators."
       },
       "types-explanation-3": {
         "block": "types-explanation",

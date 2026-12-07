@@ -9963,3 +9963,9 @@ the compiler, linker, assembler and librarian displays. The compiler
 numbers even the empty source rows, and the linker prints its final
 symbol as a single address/name pair. The March reader matched the
 preceding export.
+
+March 1985 article 0028, remaining C source and directed-I/O examples.
+Recorded Keep for eight entries. Verified that all fifteen rows in the
+copy program occur verbatim after case conversion in the TY transcript,
+including blank separators and indentation. The March reader export
+matched its preceding build.
