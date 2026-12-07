@@ -2014,14 +2014,28 @@
           "a-p311-block-example1"
         ],
         "format": "prg",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "block := {|x| if(x == nil, x, x*x+2x+1)}\n? block:eval  //nil\n? block:x(2)  // 9",
+            "reason": "The definition is followed by two distinct evaluation examples with inline result comments."
+          }
+        ]
       },
       "a-p311-block-example2": {
         "blocks": [
           "a-p311-block-example2"
         ],
         "format": "prg",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "block1 := MakeBlock()\n? block1:eval        // 1\n? block1:eval(2)     // 2\nblock2 := Makeblock()\n? block2:eval        // 1\n? block2:eval(3)     // 3\n? block1:eval\n\nfunction MakeBlock()\nlocal mVar := 1\n\nreturn {|x| if(x == nil, mVar, mVar := x)}",
+            "reason": "Each evaluation exercises one of two block instances. The blank row separates these calls from the MakeBlock definition."
+          }
+        ]
       },
       "b-p312-early-example": {
         "blocks": [
@@ -2102,7 +2116,14 @@
           "p365-transcript-b"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "debug ⏎\n-a ⏎\n-xxx: 100 int 21 ⏎\n-xxx: 102 int 20 ⏎\n\n- ⏎\n-R cx ⏎\ncx 0000\n: 2 ⏎\n-n trace. com ⏎\n-w ⏎\nWriting 00002 bytes\n-q ⏎",
+            "reason": "The assembly input, register prompt, value entered and write confirmation each occupy distinct console rows."
+          }
+        ]
       }
     },
     "0030": {
@@ -2168,7 +2189,14 @@
           "p392-figure1-hex"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "000000B0: 61 64 69 6E 67 20 6F 70 - 65 72 61 74 69 6E 67 20\n000000C0: 73 79 73 74 65 6D 00 49 - 6E 76 61 6C 69 64 20 70\n000000D0: 61 72 74 69 74 69 6F 6E - 20 74 61 62 6C 65 00 42\n000000E0: 4B 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00\n000000F0: 00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00\n00000100: 00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00\n00000110: 00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00\n00000120: 00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00\n00000130: 00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00\n00000140: 00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00\n00000150: 00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00\n00000160: 00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00\n00000170: 00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00\n00000180: 00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00\n00000190: 00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00\n000001A0: 00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00\n000001B0: 00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 01\n000001C0: 01 00 04 00 91 50 11 00 - 00 00 00 00 02 00 00 01\n000001D0: 01 50 04 0F 91 F1 C1 00 - 02 00 5F A0 00 00 00 0E\n000001E0: 00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 0E\n000001F0: 00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 55 AA",
+            "reason": "Each addressed row advances by 0x10 within the dump."
+          }
+        ]
       }
     },
     "0035": {
@@ -2200,14 +2228,28 @@
           "p398-smartlink"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "program SmartLink:\nconst\n  H : Array[0..15] of Char =\n  ‘0123456789ABCDEF’:\nvar\n  I, J : Integer:\n  X, Y : Real:\nvar\n  S : String[79]:\nvar\n  A : Array[1..100000] of Integer:\n\nprocedure P1:\nbegin\n  A[1] := 1:\nend:\n\nprocedure P2;\nbegin\n  I := 1;\nend:\n\nprocedure P3;\nbegin\n  S := ‘Turbo Pascal’:\n  p2:\nend:\n\nbegin\n  P3:\nend.",
+            "reason": "The array initializer occupies an indented row. The three procedure bodies and the main block have separate begin and end rows."
+          }
+        ]
       },
       "p399-image-allocation": {
         "blocks": [
           "p399-image-allocation"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "unsigned char *image;\nimage = alloc(sizeof(*image)*400);\nfor (i=0; i<640; ++1)\n  image[i] = alloc(sizeof(*image)*64);",
+            "reason": "The pointer declaration and initial allocation precede the loop. The indented allocation forms its body."
+          }
+        ]
       }
     }
   }

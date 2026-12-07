@@ -7812,3 +7812,9 @@ row index after its three recorded wrap corrections. Listing 2 stores x
 and y separately and advances the point index on the y assignment.
 All 237 December reader exports matched the previous build byte for byte.
 The December inventory has 133 multiline and 104 single-line exports.
+
+March 1993 articles 0026, 0029, 0034 and 0039. Recorded Keep for
+78 boundaries in six examples. The page 392 dump has 21 addressed rows
+from 00B0 to 01F0 at intervals of 0x10. The DEBUG transcript separates
+register prompts and input. Page 311 gives each code-block evaluation
+its own row. All 185 March reader exports matched the previous build.
