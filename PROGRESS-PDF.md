@@ -6536,3 +6536,10 @@ Keep the indented low-byte continuation of hex4. The parameter
 screen uses one writeln per parameter, and the editor's two page
 navigation branches have parallel address and page-update rows.
 All 16 March reader article projections regenerated exactly.
+
+April 1987 article 0029, BADUCK.PAS, pages 226–227. The four opening
+panel interiors retain 232 breaks. The cursor procedures put one
+annotated instruction on each row. PutJeop groups the nine starting
+positions in three rows of three assignments. All 25 April reader
+article projections regenerated exactly. The interiors on pages
+228–236 remain to be checked.
