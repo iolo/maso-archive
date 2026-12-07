@@ -5310,3 +5310,11 @@ a final 5C byte in the hex column. The upper panel's DEBUG command
 occupies its own line. The reader audit recognizes these segmented
 addresses and checks progression within the same segment. See the
 [figure 4 blocks](archive/pdf/1992-12/restoration/whole-issue/articles/0026/article.json).
+
+March 1993 article 0016, page 243. Keep the partial DEBUG rows either
+side of the second dump command. The first display ends at 011B. The
+second starts at 011C and prints its first four cells right-aligned on
+another row labeled 0110, then continues at 0120. The repeated base
+offset belongs to distinct displays. The omission marks and subsequent
+disassembly command each retain a separate line. See the
+[archived transcript](archive/pdf/1993-03/restoration/whole-issue/articles/0016/article.json).

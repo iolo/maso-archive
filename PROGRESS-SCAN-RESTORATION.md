@@ -7772,3 +7772,9 @@ writeln, including the bare calls used for blank display rows. Keep
 each boundary. The catalog records the adjacent text for each decision.
 The line endings remain incomplete in the transcription. See the
 [archived listing](archive/scans/1987-01/restoration/whole-issue/articles/0002/reading.json).
+
+March 1987 article 0015, listings 1 and 2. Each DEBUG display has
+eight addressed rows. Keep all seven boundaries in each. The character
+field follows the hex cells on the same row, even when it starts with
+spaces or ends early. The reader audit now recognizes this field. See
+the [original displays](archive/scans/1987-03/restoration/whole-issue/articles/0015/reading.json).
