@@ -300,6 +300,32 @@
           "first": 1,
           "rows": 198
         }
+      },
+      "a-p211-overload-example": {
+        "blocks": [
+          "a-p211-overload-example"
+        ],
+        "block_kind": "prose",
+        "format": "cpp",
+        "joins": [],
+        "excerpt": "void swap(int &x, int &y),\nvoid swap(char &x, char &y),\nvoid swap(long &x, long &y)"
+      },
+      "a-p213-print-apis": {
+        "blocks": [
+          "a-p213-print-apis"
+        ],
+        "block_kind": "prose",
+        "format": "cpp",
+        "joins": [
+          {
+            "match": "const char\n*fmt",
+            "replacement": "const char *fmt"
+          },
+          {
+            "match": "Byte\nback",
+            "replacement": "Byte back"
+          }
+        ]
       }
     },
     "0015": {

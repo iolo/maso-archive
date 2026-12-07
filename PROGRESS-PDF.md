@@ -5352,3 +5352,10 @@ for their table or output layout. The five newly recorded blocks are the May
 1984 BDOS functions, March 1985 SCREEN table, October 1985 regression models,
 August 1991 output grid, and March 1995 typographic conversions. Their text
 hashes allow changed readings to return to the review queue.
+
+March 1993 article 0014, pages 211 and 213. The overload example gives
+three signatures, one per row, with commas after the first two.
+The four print APIs each start with a return type and function name.
+Join the two wrapped parameter declarations in the last two signatures,
+keeping the breaks between APIs. Both exports use the
+[restored prose blocks](archive/pdf/1993-03/restoration/whole-issue/articles/0014/article.json).
