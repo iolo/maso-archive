@@ -1033,6 +1033,111 @@
           "a:listing-3:r023": "",
           "a:listing-3:r040": ""
         }
+      },
+      "a-listing-1": {
+        "blocks": [
+          "a-listing-1"
+        ],
+        "format": "asm",
+        "apple_assembler_group": "a-listing-1",
+        "joins": []
+      },
+      "a-listing-1-printout": {
+        "blocks": [
+          "a-listing-1"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-listing-2": {
+        "blocks": [
+          "a-listing-2"
+        ],
+        "format": "asm",
+        "apple_assembler_group": "a-listing-2",
+        "joins": []
+      },
+      "a-listing-2-printout": {
+        "blocks": [
+          "a-listing-2"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-listing-4": {
+        "blocks": [
+          "b-listing-4"
+        ],
+        "format": "asm",
+        "apple_assembler_group": "b-listing-4",
+        "joins": []
+      },
+      "b-listing-4-printout": {
+        "blocks": [
+          "b-listing-4"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-listing-5": {
+        "blocks": [
+          "b-listing-5"
+        ],
+        "format": "asm",
+        "apple_assembler_group": "b-listing-5",
+        "joins": []
+      },
+      "b-listing-5-printout": {
+        "blocks": [
+          "b-listing-5"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-listing-6": {
+        "blocks": [
+          "b-listing-6"
+        ],
+        "format": "asm",
+        "apple_assembler_group": "b-listing-6",
+        "joins": []
+      },
+      "b-listing-6-printout": {
+        "blocks": [
+          "b-listing-6"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "c-listing-7": {
+        "blocks": [
+          "c-listing-7"
+        ],
+        "format": "asm",
+        "apple_assembler_group": "c-listing-7",
+        "joins": []
+      },
+      "c-listing-7-printout": {
+        "blocks": [
+          "c-listing-7"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "c-listing-8": {
+        "blocks": [
+          "c-listing-8"
+        ],
+        "format": "asm",
+        "apple_assembler_group": "c-listing-8",
+        "joins": []
+      },
+      "c-listing-8-printout": {
+        "blocks": [
+          "c-listing-8"
+        ],
+        "format": "txt",
+        "joins": []
       }
     }
   }

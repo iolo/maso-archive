@@ -458,3 +458,12 @@ between statements. In line 100 the split O/F reads OF, while O/FF in line
 140 reads OFF. The DATA row preserves all 36 values, including the wrapped
 71 and 69 and the final 255,255. All line numbers, the DATA sequence, both
 offset spellings and agreement with the reader projection were checked.
+
+### Apple machine-language feature · November assembly Listings 1, 2 and 4–8
+
+The seven assembler printouts carry 387 sequentially numbered source rows.
+Each now has a source export and a companion printout. Fourteen report
+headers and 20 object-byte continuation rows appear only in the printouts.
+All source labels, opcodes, operands and comments matched their printed
+fields. Every file matched its reader projection. Assembly and clipboard
+verification were not run for these exports.

@@ -137,6 +137,28 @@ def reviewed_row_text(data, corrections, group, block_text):
     return '\n'.join(lines) + '\n'
 
 
+def apple_assembler_source(text, rows):
+    if ''.join(row['text'] for row in rows) != text:
+        raise ValueError('Apple assembler printout differs from indexed rows')
+    lines = []
+    for row in rows:
+        kind = row['row_kind']
+        if kind in ('source-file-header', 'object-file-header'):
+            continue
+        _, object_bytes, number, label, opcode, operand, comment = row['text'].removesuffix('\n').split('\t')
+        if kind == 'byte-continuation':
+            if any((number, label, opcode, operand, comment)) or not bytes.fromhex(object_bytes):
+                raise ValueError(f'Unexpected object continuation: {row["line_id"]}')
+            continue
+        if kind != 'numbered' or int(number) != len(lines) + 1:
+            raise ValueError(f'Unexpected source row: {row["line_id"]}')
+        if not any((label, opcode, operand)):
+            lines.append(comment)
+        else:
+            lines.append('\t'.join((label, opcode, operand, comment)).rstrip('\t'))
+    return '\n'.join(lines) + '\n'
+
+
 def assembler_source(text, units):
     rows = text.splitlines(keepends=True)
     lines = []
@@ -285,6 +307,10 @@ def export(plan, output, reader=None):
                 if not ids or len(ids) != len(set(ids)):
                     raise ValueError(f'Expected distinct source blocks: {group}')
                 text = apply_joins(''.join(blocks[block_id] for block_id in ids), spec, group)
+                if 'apple_assembler_group' in spec:
+                    rows = [r for r in corrections['listing_line_index']
+                            if r['listing_id'] == spec['apple_assembler_group']]
+                    text = apple_assembler_source(text, rows)
                 if 'assembler_group' in spec:
                     units = [u for u in corrections['logical_listing_line_index']
                              if u['listing_id'] == spec['assembler_group']]
