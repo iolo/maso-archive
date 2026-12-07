@@ -12127,7 +12127,7 @@
           }
         ]
       },
-      "address-book-main-through-5580": {
+      "address-book-main-through-10110": {
         "anchor": "listings-main-listing-caption",
         "format": "bas",
         "panels": [
@@ -13933,6 +13933,324 @@
               {
                 "match": "5530 INPUT TE$: INPUT BD$: INPUT\nDA$",
                 "replacement": "5530 INPUT TE$: INPUT BD$: INPUT DA$"
+              }
+            ]
+          },
+          {
+            "region": "ab164-list-right",
+            "segment": "ending",
+            "sha256": "8991bda2e2fcc94583dd311e7cd5fcf3269901f8e85a230b9931e844e91c7662",
+            "lines": [
+              "5590 PRINT FF$: PR# 0",
+              "5600 CALL 752:PC = PC + 1:LC = 1",
+              {
+                "rows": [
+                  "5610 VTAB 5: HTAB 10: PRINT \"페이",
+                  "지 \";PC"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "5620 GOSUB 5700",
+              "5630 GOSUB 5800",
+              "5640 H = NH: GOTO 5480",
+              "5650 NEXT I",
+              "5660 GOSUB 5870",
+              "5670 PRINT D$: PR# 0",
+              "5680 CALL 752: RETURN",
+              "5700 PRINT Z$: PR# 1",
+              {
+                "rows": [
+                  "5710 VTAB 3: PRINT Q$;: VTAB 5: PRINT",
+                  "Q$;"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "5720 VTAB 7: PRINT Q$;: VTAB 9: PRINT",
+                  "Q$;LF$"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "5730 VTAB 4: PRINT Q$;: VTAB 6: PRINT",
+                  "Q$;"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "5740 VTAB 8: PRINT Q$;: VTAB 10:",
+                  "PRINT Q$;LF$"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "5750 PR# 0",
+              "5760 CALL 752:LC = LC + 1: RETURN",
+              {
+                "rows": [
+                  "5800 PRINT \"┌────────────┬──────",
+                  "┬───────────────────\";"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "5801 PRINT \"───────────────────┬",
+                  "──────────┬─────────\";"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "5802 PRINT \"──────┬─────────────",
+                  "────────────────────\";"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "5803 PRINT \"────────────────┐\"",
+              "5810 GOSUB 5700",
+              {
+                "rows": [
+                  "5820 PRINT \"│   이  름   │ 성별",
+                  "│      주     소    \";"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "5821 PRINT \"                   │",
+                  " 전  화  │   생  일\";"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "5822 PRINT \"      │       비",
+                  "고                  \";"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "5823 PRINT \"                │\"",
+              "5830 GOSUB 5700",
+              {
+                "rows": [
+                  "5840 PRINT \"├────────────┼──────",
+                  "┼───────────────────\";"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "5841 PRINT \"───────────────────┼",
+                  "──────────┼─────────\";"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "5842 PRINT \"──────┼─────────────",
+                  "────────────────────\";"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "5843 PRINT \"────────────────┤\"",
+              "5850 GOSUB 5700",
+              "5860 RETURN",
+              {
+                "rows": [
+                  "5870 PRINT \"└────────────┴──────",
+                  "┴───────────────────\";"
+                ],
+                "separators": [
+                  ""
+                ]
+              }
+            ]
+          },
+          {
+            "region": "ab165-list-left",
+            "segment": "ending",
+            "sha256": "cd55843204c55465ab0647a1fb321438b6a92393c14bc28c819a1c3badcb0bc9",
+            "lines": [
+              {
+                "rows": [
+                  "5871 PRINT \"───────────────────┴",
+                  "──────────┴─────────\";"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "5872 PRINT \"──────┴─────────────",
+                  "────────────────────\";"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "5873 PRINT \"────────────────┘\"",
+              "5880 GOSUB 5700",
+              "5890 RETURN",
+              {
+                "rows": [
+                  "5900 IF VAL ( RIGHT$ (NA$,1)) <",
+                  "> 0 THEN NA$ = LEFT$ (NA$,",
+                  "LEN (NA$) - 1)"
+                ],
+                "separators": [
+                  " ",
+                  " "
+                ]
+              },
+              "5910 PRINT IL$;\"  \";KO$;NA$;",
+              "5920 HTAB 14: PRINT IL$;",
+              {
+                "rows": [
+                  "5921 IF SE$ = \"M\" THEN PRINT \"",
+                  "남  \";"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "5922 IF SE$ = \"F\" THEN PRINT \"",
+                  "여  \";"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "5930 HTAB 21: PRINT IL$;\"   \";KO",
+                  "$;AD$;"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "5940 IF TE$ = \"*\" THEN TE$ = \"\"",
+              {
+                "rows": [
+                  "5941 IF LEN (TE$) = 7 THEN TE$ =",
+                  "\" \" + TE$"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "5942 VTAB 3: HTAB 20: PRINT IL$;",
+                  "\" \";TE$;"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "5950 T$ = LEFT$ (BD$,8)",
+              "5951 HTAB 31: PRINT IL$;\" \";T$;",
+              {
+                "rows": [
+                  "5952 IF LEN (BD$) = 10 THEN PRINT",
+                  "\" (음)\";"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "5960 IF DA$ = \"*\" THEN DA$ = \"\"",
+              {
+                "rows": [
+                  "5961 HTAB 7: PRINT IL$;\"   \";KO$",
+                  ";DA$;"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "5970 VTAB 5: HTAB 17: PRINT IL$;",
+                  "\"           \""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "5980 GOSUB 5700",
+              "5990 RETURN",
+              "10000 REM",
+              "10001 REM 이름 입력 Routine",
+              "10002 REM",
+              "10010 VTAB 1: PRINT D$",
+              "10020 PRINT HC$;: INVERSE",
+              "10030 PRINT ME$;\" \";J1$;\" \";NF$",
+              "10040 NORMAL",
+              "10050 II$ = \"1)\"",
+              "10060 IF CO = 2 THEN II$ = \"* \"",
+              "10070 VTAB 3: HTAB 1",
+              {
+                "rows": [
+                  "10080 PRINT II$;\" 이름 :  \";KO$",
+                  ";"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "10090 VTAB 3: HTAB 11: PRINT LI$",
+              {
+                "rows": [
+                  "10100 VTAB 3: HTAB 12: INPUT \"\";",
+                  "NA$"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "10110 IF LEN (NA$) > 15 THEN PRINT",
+                  "BL$;BL$;: GOTO 10070"
+                ],
+                "separators": [
+                  " "
+                ]
               }
             ]
           }
