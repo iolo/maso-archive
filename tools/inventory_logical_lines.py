@@ -7,7 +7,8 @@ from pathlib import Path
 from tempfile import NamedTemporaryFile
 import json
 
-from tools.export_pdf_logical_lines import checksum_basic_source, forth_definition_source, indexed_fortran_source, scan_assembly_source
+from tools.export_april_1984_logical_lines import logical_text
+from tools.export_pdf_logical_lines import checksum_basic_source, forth_definition_source, indexed_fortran_source, numbered_rem_source, scan_assembly_source
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -428,18 +429,27 @@ def reader_inventory(data, projection):
                                                      boundary_index=index))
                         continue
                     if boundary['decision'] == 'Keep' and len(match.splitlines()) >= len(lines) > 1:
-                        projected = None
+                        projected = match
+                        omissions = {k: recipe[k] for k in ('omit_rows', 'omit_blocks') if k in recipe}
+                        if omissions:
+                            try:
+                                projected = logical_text([{'text': match}], omissions)
+                            except ValueError:
+                                # This excerpt may already exclude the omitted rows.
+                                pass
                         try:
                             if layout:
-                                projected = scan_assembly_source(match, layout)
+                                projected = scan_assembly_source(projected, layout)
                             elif recipe.get('forth_definition'):
-                                projected = forth_definition_source(match, filename)
+                                projected = forth_definition_source(projected, filename)
                             elif recipe.get('basic_checksum_prefix'):
-                                projected = checksum_basic_source(match, filename)
+                                projected = checksum_basic_source(projected, filename)
+                            elif recipe.get('numbered_rem_source'):
+                                projected = numbered_rem_source(projected, recipe['numbered_rem_source'], filename)
                         except ValueError:
                             # A catalog passage can cover only part of the printed listing.
-                            pass
-                        if projected is not None and projected.splitlines() == lines:
+                            projected = None
+                        if projected is not None and projected != match and projected.splitlines() == lines:
                             passages.append(dict(first_row=1, last_row=len(lines),
                                                  boundary_index=index, decision='Keep'))
                             continue

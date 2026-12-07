@@ -10491,3 +10491,11 @@ additional Keep records. The March 1995 Soundex header prints 004 twice.
 The catalog identifies the second occurrence as source row 5, and the
 two declarations match their respective exported rows. Recorded that
 boundary and the numbered passages without changing the source text.
+
+March, June, September and December 1987 and January 1988. Verified
+22 additional full-listing Keep passages by replaying the cataloged
+omission of printed rows and the extraction of assembly statements
+from numbered BASIC comments where specified. January 1988 article
+0016 contributes six dBASE command examples. The archived passages
+preserve their explanatory rows and the reader presents each command
+on its own line. All previously located passages retained their links.

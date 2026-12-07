@@ -414,6 +414,17 @@ def project_numbered_panels(spec, corrections, folder):
     return text, len(text.splitlines())
 
 
+def numbered_rem_source(text, number_range, listing):
+    first, last, step = number_range
+    statements = []
+    for number, row in zip(range(first, last + 1, step), text.splitlines(), strict=True):
+        prefix = f"{number} '"
+        if not row.startswith(prefix):
+            raise ValueError(f'{listing}: unexpected assembly wrapper on {number}')
+        statements.append(row[len(prefix):])
+    return '\n'.join(statements) + '\n'
+
+
 def forth_definition_source(text, listing):
     rows = text.splitlines()
     statements = []
@@ -658,14 +669,7 @@ def export_reading_items(plan, output, reader):
                 if spec.get('basic_checksum_prefix'):
                     text = checksum_basic_source(text, f'{key}/{group}')
                 if 'numbered_rem_source' in spec:
-                    first, last, step = spec['numbered_rem_source']
-                    statements = []
-                    for number, row in zip(range(first, last + 1, step), text.splitlines(), strict=True):
-                        prefix = f"{number} '"
-                        if not row.startswith(prefix):
-                            raise ValueError(f'{key}/{group}: unexpected assembly wrapper on {number}')
-                        statements.append(row[len(prefix):])
-                    text = '\n'.join(statements) + '\n'
+                    text = numbered_rem_source(text, spec['numbered_rem_source'], f'{key}/{group}')
             path = output / key / f"{spec.get('basename', group)}.{spec['format']}"
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_bytes(text.encode())
