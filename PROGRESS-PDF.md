@@ -9011,3 +9011,8 @@ Verified all four command sessions against the pinned article reading and
 reader exports. In Figure 3 an editorial note explains which index is
 active between USE and LIST. Recorded Keep for the command boundary
 across that note. Both commands already export on separate lines.
+
+December 1987 article 0038, Golden Box write-mode example on page 67.
+Kept three boundaries between the LD instruction, the two control-byte
+annotations and the OUT instruction. Verified the four exported rows
+against rows 20–24 of the pinned reading after the port annotation join.

@@ -1636,6 +1636,11 @@
             "match": "OUT (0FH), A - I/O포트\nFH에 출력",
             "replacement": "OUT (0FH), A - I/O포트 FH에 출력",
             "reason": "The final row completes the port name in the OUT annotation."
+          },
+          {
+            "decision": "Keep",
+            "match": "LD A, 10010000B (=90H)\n├─ 램 쓰기신호이므로 01\n└─ 8K분할방식이므로 10\nOUT (0FH), A - I/O포트 FH에 출력",
+            "reason": "The LD instruction sets the control byte. Two diagram branches identify its write-mode and 8K subdivision fields. The OUT instruction sends that byte to the port on a separate row."
           }
         ]
       },
