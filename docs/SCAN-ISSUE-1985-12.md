@@ -116,3 +116,17 @@ and the sequence 0D 0D 04. Each facsimile transcript is anchored at its
 own caption and checked against its mapped source page hash. All 92
 December exports matched the reader projection. Browser clipboard
 verification and the embedded-example sweep remain.
+
+### December 1985 embedded examples and clipboard verification
+
+Twenty additional downloads preserve the MOVE DATA worked session,
+MX-80 and binary-file commands, tape save/load examples, and annotated
+game routines. The MOVE DATA transcript keeps the initial three-line
+program and the later LIST output, where the generated DATA appears at
+line 40. The GHOST2 save example retains its printed BASVE spelling.
+
+All 79 explicit code items occur once in the December projections. The
+112 inventoried downloads span 24 articles, including the Q&A examples
+embedded in prose. At a 320-pixel Chromium viewport, every download
+payload matched its export and every displayed code block copied to
+the clipboard with its complete text and whitespace.

@@ -163,6 +163,11 @@
           "listing-main-1"
         ],
         "format": "bas"
+      },
+      "worked-session": {
+        "block": "example-labels",
+        "excerpt": "〈실행예〉\n① 생략\n② 사용자 프로그램 작성.\n10 FOR I = 1 TO 10\n20 READ M\n30 NEXT I\n③ 모니터 모드에서 베이직 프로그램의 시작번지를 $4001으로 정한다.\n]CALL-151\n*67:01 40\n*4000:00\n④ ]RUN MOVE DATA\n⑤ 「MOVE DATA」 프로그램 실행시 화면에 나타난 메시지.\nLINE NUMBER ?40\nSTART OF READ ADDRESS ?F000\nEND OF READ ADDRESS ?F009\nLINE NUMBER ?\n⑥ 다시 모니터 모드에서 베이직 프로그램의 시작번지를 $801로 정한다.\n]CALL-151\n*67:01 08\n⑦ LIST 명령으로 사용자 프로그램을 확인하면 DATA문이 확장되어 있다.\n]LIST\n10 FOR I = 1 TO 10\n20 READ M\n30 NEXT I\n40 DATA 32,35,236,169,0,133,171,32,170,231",
+        "format": "txt"
       }
     },
     "0012": {
@@ -338,6 +343,33 @@
         "format": "bas"
       }
     },
+    "0023": {
+      "load-mx80": {
+        "block": "mx-begin-3",
+        "excerpt": "BLOAD “MX-80”, R 〈RETURN〉",
+        "format": "txt"
+      },
+      "start-mx80": {
+        "block": "mx-begin-5",
+        "excerpt": "CALL MX80 〈RETURN〉",
+        "format": "txt"
+      },
+      "resume-edt": {
+        "block": "mx-begin-7",
+        "excerpt": "CALL EDT 〈RETURN〉",
+        "format": "txt"
+      },
+      "reset-mx80": {
+        "block": "mx-end-1",
+        "excerpt": "MAXFILES = 1 〈RETURN〉\nCLEAR200, &HF380 〈RETURN〉\nCALL MX80 〈RETURN〉",
+        "format": "txt"
+      },
+      "binary-file-syntax": {
+        "block": "file-end-2",
+        "excerpt": "BSAVE 화일이름, A$시작주소 L$ 길이,\nBLOAD 화일이름",
+        "format": "txt"
+      }
+    },
     "0025": {
       "corrected-lines": {
         "items": [
@@ -388,6 +420,16 @@
           "code1-1"
         ],
         "format": "bas"
+      },
+      "save-command": {
+        "block": "save-2",
+        "excerpt": "SAVE “SKI” 〈RETURN〉",
+        "format": "txt"
+      },
+      "load-and-run": {
+        "block": "save-2",
+        "excerpt": "LOAD : RUN〈RETURN〉",
+        "format": "txt"
       }
     },
     "0040": {
@@ -396,6 +438,16 @@
           "listing-a-1"
         ],
         "format": "bas"
+      },
+      "save-command": {
+        "block": "save-2",
+        "excerpt": "CSAVE “IBLOCK” 〈RETURN〉",
+        "format": "txt"
+      },
+      "load-and-run": {
+        "block": "save-2",
+        "excerpt": "CLOAD “IBLOCK” 〈RETURN〉\nRUN 〈RETURN〉",
+        "format": "txt"
       }
     },
     "0042": {
@@ -594,6 +646,26 @@
           "hex128a-1"
         ],
         "format": "txt"
+      },
+      "random-motion-example": {
+        "block": "motion-b-3",
+        "excerpt": "CALL 2BDFH ; 난수 루틴을 호출한다.\nLD A,(0F859H) ; 생성된 난수를 읽어낸다.\nAND 3 ; 0, 1, 2, 3 사이의 난수가 된다.\nSUB 2 ; −1(FFH), −2(FEH), 0, 1 사이의 수가 된다.\nCP 2\nJR NC,RND1\nINC A\n난수가 0이거나 1일 때는 1을 더해준다. 그러므로 −2, −1, 1, 2 중의 하나가 된다.\nRND1: LD (FX),A : 생성된 난수를 FX에 격납한다.",
+        "format": "txt"
+      },
+      "controller-example": {
+        "block": "control-1",
+        "excerpt": "LD A,(TRIG) ; A레지스터에 0이나 1을 넣는다.\nCALL GTSTIC ; 조이스틱이 눌려진 방향을 구한다.\nCP 3 ; →방향으로 눌려졌나 조사한다.\nLOOP1:\nLD A,0\nCALL GTSTRG\nCP 255\n스페이스 바가 눌러졌는가?\nJR Z,LOOP ; 눌러졌으면 LOOP 2로 간다.\nLD A,1\nCALL GTSTRG\nCP 255\n트리거 버튼이 눌러졌는가?\nJR Z,LOOP3 ; 눌러졌으면 LOOP 3으로 간다.\nJR LOOP1 ; LOOP 1으로 가서 입력이 있을 때까지 반복처리를 한다.\nLOOP2:\nXOR A\nLD (TRIG),A\nJR LOOP4\nTRIG에 0을 기억시킨다.\nLOOP3:\nLD A,1\nLD (TRIG),A\nJR LOOP4\nTRIG에 1을 기억시킨다.",
+        "format": "txt"
+      },
+      "machine-save": {
+        "block": "basic-b-2",
+        "excerpt": "SAVE “CAS : BLDATA,” &HC500, &HC93F",
+        "format": "txt"
+      },
+      "basic-save": {
+        "block": "basic-b-2",
+        "excerpt": "CSAVE “BLOCK”",
+        "format": "txt"
       }
     },
     "0047": {
@@ -665,6 +737,36 @@
         "items": [
           "list2-1"
         ],
+        "format": "txt"
+      },
+      "steps12-2-commands": {
+        "block": "steps12-2",
+        "excerpt": "BLOAD “CAS : GHOST”, &H1000",
+        "format": "txt"
+      },
+      "steps12-3-commands": {
+        "block": "steps12-3",
+        "excerpt": "BLOAD “NO1”\nBLOAD “NO1-1”",
+        "format": "txt"
+      },
+      "steps34-1-commands": {
+        "block": "steps34-1",
+        "excerpt": "BSAVE “GHOST1”, &H8100, &HC020, &HC000",
+        "format": "txt"
+      },
+      "steps34-2-commands": {
+        "block": "steps34-2",
+        "excerpt": "BLOAD “CAS : GHOST”, -&H2000",
+        "format": "txt"
+      },
+      "steps56-1-commands": {
+        "block": "steps56-1",
+        "excerpt": "BLOAD “NO2”",
+        "format": "txt"
+      },
+      "steps56-2-commands": {
+        "block": "steps56-2",
+        "excerpt": "BASVE “GHOST2”, &H8F00, &HD37F, &H8F00",
         "format": "txt"
       }
     },
