@@ -508,6 +508,13 @@ def export(plan, output, reader=None):
                 if 'numbered_assembly_index' in spec:
                     text = numbered_assembly_source(text, corrections[spec['numbered_assembly_index']],
                                                     spec['space_at_wrap'])
+                if spec.get('indexed_source_statement'):
+                    headers = [r['transcription_excerpt'] for r in corrections['assembly_header_index']
+                               if r['block_id'] in ids]
+                    rows = [r for r in corrections['assembly_statement_index'] if r['source']['block_id'] in ids]
+                    if text.splitlines() != headers + [r['source']['transcription_excerpt'] for r in rows]:
+                        raise ValueError(f'Assembly statement index differs from the printout: {group}')
+                    text = ''.join(r['source_statement']['transcription_excerpt'] + '\n' for r in rows)
                 if spec.get('indexed_assembly_fields'):
                     block, = ids
                     text = assembly_source_fields(text, corrections, block)

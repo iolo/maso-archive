@@ -118,6 +118,812 @@
         ]
       }
     },
+    "0006": {
+      "p217-screen": {
+        "blocks": [
+          "p217-screen-heading",
+          "p217-screen-column-labels",
+          "p217-screen-row-labels",
+          "p217-screen-footer"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p218-menu": {
+        "blocks": [
+          "p218-menu"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "chrmaker": {
+        "blocks": [
+          "p223-chrmaker-left-mixed",
+          "p223-chrmaker-right",
+          "p224-chrmaker-left",
+          "p224-chrmaker-right",
+          "p225-chrmaker-left",
+          "p225-chrmaker-right"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "10 SCREEN0,0,0::PLAY\"V8\":CLS:CH=128:PRINTCHR$(22):\nPRINT\"WAIT !!\":SCREEN1,2,0:GOSUB5010",
+            "replacement": "10 SCREEN0,0,0::PLAY\"V8\":CLS:CH=128:PRINTCHR$(22):PRINT\"WAIT !!\":SCREEN1,2,0:GOSUB5010"
+          },
+          {
+            "match": "20 LOCATE0,0:PRINTSPC(32):LOCATE0,10:PRINTCHR$(26)\n:SCREEN1,1,0",
+            "replacement": "20 LOCATE0,0:PRINTSPC(32):LOCATE0,10:PRINTCHR$(26):SCREEN1,1,0"
+          },
+          {
+            "match": "30 CLS:COLOR2:PRINT\"   *  CHARACTER EDITOR  *\n  \":COLOR0:LOCATE0,2:PRINT\"1.Make the character\":P",
+            "replacement": "30 CLS:COLOR2:PRINT\"   *  CHARACTER EDITOR  *  \":COLOR0:LOCATE0,2:PRINT\"1.Make the character\":P"
+          },
+          {
+            "match": "30 CLS:COLOR2:PRINT\"   *  CHARACTER EDITOR  *  \":COLOR0:LOCATE0,2:PRINT\"1.Make the character\":P\nRINT\"2.Define the character no.\":PRINT\"3.Character",
+            "replacement": "30 CLS:COLOR2:PRINT\"   *  CHARACTER EDITOR  *  \":COLOR0:LOCATE0,2:PRINT\"1.Make the character\":PRINT\"2.Define the character no.\":PRINT\"3.Character"
+          },
+          {
+            "match": "30 CLS:COLOR2:PRINT\"   *  CHARACTER EDITOR  *  \":COLOR0:LOCATE0,2:PRINT\"1.Make the character\":PRINT\"2.Define the character no.\":PRINT\"3.Character\ndata output\":PRINT\"4.Copy ,CGINIT and Swap\"",
+            "replacement": "30 CLS:COLOR2:PRINT\"   *  CHARACTER EDITOR  *  \":COLOR0:LOCATE0,2:PRINT\"1.Make the character\":PRINT\"2.Define the character no.\":PRINT\"3.Character data output\":PRINT\"4.Copy ,CGINIT and Swap\""
+          },
+          {
+            "match": "40 PRINT\"5.Move data from I/O to memory\":PRINT\"6.O\nutput\":PRINT\"7.Save data\":PRINT\"8.Load data\":PRINT",
+            "replacement": "40 PRINT\"5.Move data from I/O to memory\":PRINT\"6.Output\":PRINT\"7.Save data\":PRINT\"8.Load data\":PRINT"
+          },
+          {
+            "match": "40 PRINT\"5.Move data from I/O to memory\":PRINT\"6.Output\":PRINT\"7.Save data\":PRINT\"8.Load data\":PRINT\n\"9.End\":LOCATE0,14:PRINT\"Choose a command with the",
+            "replacement": "40 PRINT\"5.Move data from I/O to memory\":PRINT\"6.Output\":PRINT\"7.Save data\":PRINT\"8.Load data\":PRINT\"9.End\":LOCATE0,14:PRINT\"Choose a command with the"
+          },
+          {
+            "match": "40 PRINT\"5.Move data from I/O to memory\":PRINT\"6.Output\":PRINT\"7.Save data\":PRINT\"8.Load data\":PRINT\"9.End\":LOCATE0,14:PRINT\"Choose a command with the\ncursor keys or push a numeric key\";:I=2",
+            "replacement": "40 PRINT\"5.Move data from I/O to memory\":PRINT\"6.Output\":PRINT\"7.Save data\":PRINT\"8.Load data\":PRINT\"9.End\":LOCATE0,14:PRINT\"Choose a command with the cursor keys or push a numeric key\";:I=2"
+          },
+          {
+            "match": "50 A$=SCRN$(2,1,29):LOCATE2,1:COLOR1:PRINTA$:COLOR\n0",
+            "replacement": "50 A$=SCRN$(2,1,29):LOCATE2,1:COLOR1:PRINTA$:COLOR0"
+          },
+          {
+            "match": "60 B$=INKEY$(0):IFB$<>\"\"THENONVAL(\"&H\"+B$)GOTO100,\n500,600,700,900,1000,1100,1200,6000:FORJ=0TO60:BEE",
+            "replacement": "60 B$=INKEY$(0):IFB$<>\"\"THENONVAL(\"&H\"+B$)GOTO100,500,600,700,900,1000,1100,1200,6000:FORJ=0TO60:BEE"
+          },
+          {
+            "match": "60 B$=INKEY$(0):IFB$<>\"\"THENONVAL(\"&H\"+B$)GOTO100,500,600,700,900,1000,1100,1200,6000:FORJ=0TO60:BEE\nP1!8:NEXT:BEEP0:LOCATE2,1:PRINTA$ELSE60",
+            "replacement": "60 B$=INKEY$(0):IFB$<>\"\"THENONVAL(\"&H\"+B$)GOTO100,500,600,700,900,1000,1100,1200,6000:FORJ=0TO60:BEEP1!8:NEXT:BEEP0:LOCATE2,1:PRINTA$ELSE60"
+          },
+          {
+            "match": "90 IFB$=CHR$(13)THENONI-1GOTO100,500,600,700,900,1\n000,1100,1200,6000ELSE50",
+            "replacement": "90 IFB$=CHR$(13)THENONI-1GOTO100,500,600,700,900,1000,1100,1200,6000ELSE50"
+          },
+          {
+            "match": "100 CLS:PRINT\"   ** CHARACTER DESIGN **\":PRINT:M=\nCH:GOSUB5000",
+            "replacement": "100 CLS:PRINT\"   ** CHARACTER DESIGN **\":PRINT:M=CH:GOSUB5000"
+          },
+          {
+            "match": "110 LOCATE0,2:INPUT\"Input sheet size (X,Y):\",X,Y:X\n=FIX(X):Y=FIX(Y):IFX*Y>96ORX>18ORY>11ORX*Y=0THENPR",
+            "replacement": "110 LOCATE0,2:INPUT\"Input sheet size (X,Y):\",X,Y:X=FIX(X):Y=FIX(Y):IFX*Y>96ORX>18ORY>11ORX*Y=0THENPR"
+          },
+          {
+            "match": "110 LOCATE0,2:INPUT\"Input sheet size (X,Y):\",X,Y:X=FIX(X):Y=FIX(Y):IFX*Y>96ORX>18ORY>11ORX*Y=0THENPR\nINT\" Overflow !!\":PRINT\" Do you want to go to main",
+            "replacement": "110 LOCATE0,2:INPUT\"Input sheet size (X,Y):\",X,Y:X=FIX(X):Y=FIX(Y):IFX*Y>96ORX>18ORY>11ORX*Y=0THENPRINT\" Overflow !!\":PRINT\" Do you want to go to main"
+          },
+          {
+            "match": "110 LOCATE0,2:INPUT\"Input sheet size (X,Y):\",X,Y:X=FIX(X):Y=FIX(Y):IFX*Y>96ORX>18ORY>11ORX*Y=0THENPRINT\" Overflow !!\":PRINT\" Do you want to go to main\n?\";:IFINKEY$(1)=\"Y\"THEN20ELSE100",
+            "replacement": "110 LOCATE0,2:INPUT\"Input sheet size (X,Y):\",X,Y:X=FIX(X):Y=FIX(Y):IFX*Y>96ORX>18ORY>11ORX*Y=0THENPRINT\" Overflow !!\":PRINT\" Do you want to go to main?\";:IFINKEY$(1)=\"Y\"THEN20ELSE100"
+          },
+          {
+            "match": "120 LOCATE0,1:PRINTCHR$(26):LOCATE9,14:PRINT\"[H]-H\nelp\"",
+            "replacement": "120 LOCATE0,1:PRINTCHR$(26):LOCATE9,14:PRINT\"[H]-Help\""
+          },
+          {
+            "match": "130 FORI=1TOY:COLOR2:LOCATE9,I+1:PRINTUSING\"###:\",\nM:FORJ=1TOX:LOCATEJ+12,1:COLOR2:PRINTUSING\"#\",(J-1",
+            "replacement": "130 FORI=1TOY:COLOR2:LOCATE9,I+1:PRINTUSING\"###:\",M:FORJ=1TOX:LOCATEJ+12,1:COLOR2:PRINTUSING\"#\",(J-1"
+          },
+          {
+            "match": "130 FORI=1TOY:COLOR2:LOCATE9,I+1:PRINTUSING\"###:\",M:FORJ=1TOX:LOCATEJ+12,1:COLOR2:PRINTUSING\"#\",(J-1\n)MOD10:COLOR0:LOCATEJ+12,I+1:PRINTCHR$(M):M=M+1:NE",
+            "replacement": "130 FORI=1TOY:COLOR2:LOCATE9,I+1:PRINTUSING\"###:\",M:FORJ=1TOX:LOCATEJ+12,1:COLOR2:PRINTUSING\"#\",(J-1)MOD10:COLOR0:LOCATEJ+12,I+1:PRINTCHR$(M):M=M+1:NE"
+          },
+          {
+            "match": "130 FORI=1TOY:COLOR2:LOCATE9,I+1:PRINTUSING\"###:\",M:FORJ=1TOX:LOCATEJ+12,1:COLOR2:PRINTUSING\"#\",(J-1)MOD10:COLOR0:LOCATEJ+12,I+1:PRINTCHR$(M):M=M+1:NE\nXT:NEXT",
+            "replacement": "130 FORI=1TOY:COLOR2:LOCATE9,I+1:PRINTUSING\"###:\",M:FORJ=1TOX:LOCATEJ+12,1:COLOR2:PRINTUSING\"#\",(J-1)MOD10:COLOR0:LOCATEJ+12,I+1:PRINTCHR$(M):M=M+1:NEXT:NEXT"
+          },
+          {
+            "match": "160 GOSUB5000:OUTD*32+C+&HB00,10:POKE&HC001,M:CALL\n&HC000",
+            "replacement": "160 GOSUB5000:OUTD*32+C+&HB00,10:POKE&HC001,M:CALL&HC000"
+          },
+          {
+            "match": "180 LOCATEA,B:A$=INKEY$(1):IFA$=\"\"THEN180ELSEJ=ASC\n(A$):I=&HFFE+(M-128)*16+B",
+            "replacement": "180 LOCATEA,B:A$=INKEY$(1):IFA$=\"\"THEN180ELSEJ=ASC(A$):I=&HFFE+(M-128)*16+B"
+          },
+          {
+            "match": "230 IFJ=49THENLOCATEA,B:COLOR3:PRINT\" \":COLOR0:OUT\nI,2^(7-A)ORINP(I):J=28:GOTO200",
+            "replacement": "230 IFJ=49THENLOCATEA,B:COLOR3:PRINT\" \":COLOR0:OUTI,2^(7-A)ORINP(I):J=28:GOTO200"
+          },
+          {
+            "match": "240 IFJ=50THENLOCATEA,B:PRINT\".\":OUTI,NOT2^(7-A)AN\nDINP(I):J=28:GOTO200",
+            "replacement": "240 IFJ=50THENLOCATEA,B:PRINT\".\":OUTI,NOT2^(7-A)ANDINP(I):J=28:GOTO200"
+          },
+          {
+            "match": "260 IFJ=4THENI=I-B+2:K=INP(I+11):FORJ=11TO1STEP-1:\nOUTI+J,INP(I+J-1):NEXT:OUTI,K:CALL&HC000",
+            "replacement": "260 IFJ=4THENI=I-B+2:K=INP(I+11):FORJ=11TO1STEP-1:OUTI+J,INP(I+J-1):NEXT:OUTI,K:CALL&HC000"
+          },
+          {
+            "match": "270 IFJ=21THENI=I-B+2:K=INP(I):FORJ=0TO10:OUTI+J,I\nNP(I+J+1):NEXT:OUTI+11,K:CALL&HC000",
+            "replacement": "270 IFJ=21THENI=I-B+2:K=INP(I):FORJ=0TO10:OUTI+J,INP(I+J+1):NEXT:OUTI+11,K:CALL&HC000"
+          },
+          {
+            "match": "290 IFJ=26THENFORJ=1TO13-B:OUTI+J,0:NEXT:J=5:GOTO2\n80",
+            "replacement": "290 IFJ=26THENFORJ=1TO13-B:OUTI+J,0:NEXT:J=5:GOTO280"
+          },
+          {
+            "match": "320 IFJ=9THENI=I-B+2:FORJ=1TOI+5:K=INP(J):OUTJ,INP\n(11-J+2*I):OUT11-J+2*I,K:NEXT:CALL&HC000",
+            "replacement": "320 IFJ=9THENI=I-B+2:FORJ=1TOI+5:K=INP(J):OUTJ,INP(11-J+2*I):OUT11-J+2*I,K:NEXT:CALL&HC000"
+          },
+          {
+            "match": "340 IFJ=67THENLOCATE0,15:A$=\"Input CHR no.:\":GOSUB\n5150:M=VAL(B$):IFM<128ORM>223ORM+X*Y>224THEN340ELS",
+            "replacement": "340 IFJ=67THENLOCATE0,15:A$=\"Input CHR no.:\":GOSUB5150:M=VAL(B$):IFM<128ORM>223ORM+X*Y>224THEN340ELS"
+          },
+          {
+            "match": "340 IFJ=67THENLOCATE0,15:A$=\"Input CHR no.:\":GOSUB5150:M=VAL(B$):IFM<128ORM>223ORM+X*Y>224THEN340ELS\nELOCATE0,15:PRINTCHR$(26);:GOTO130",
+            "replacement": "340 IFJ=67THENLOCATE0,15:A$=\"Input CHR no.:\":GOSUB5150:M=VAL(B$):IFM<128ORM>223ORM+X*Y>224THEN340ELSELOCATE0,15:PRINTCHR$(26);:GOTO130"
+          },
+          {
+            "match": "370 COLOR1:LOCATEC,D:PRINTCHR$(M):GOSUB5000:A$=INK\nEY$(0):IFA$=\"\"THEN370ELSEFORI=0TO200:NEXT:OUT&HB00",
+            "replacement": "370 COLOR1:LOCATEC,D:PRINTCHR$(M):GOSUB5000:A$=INKEY$(0):IFA$=\"\"THEN370ELSEFORI=0TO200:NEXT:OUT&HB00"
+          },
+          {
+            "match": "370 COLOR1:LOCATEC,D:PRINTCHR$(M):GOSUB5000:A$=INKEY$(0):IFA$=\"\"THEN370ELSEFORI=0TO200:NEXT:OUT&HB00\n+32*D+C,8",
+            "replacement": "370 COLOR1:LOCATEC,D:PRINTCHR$(M):GOSUB5000:A$=INKEY$(0):IFA$=\"\"THEN370ELSEFORI=0TO200:NEXT:OUT&HB00+32*D+C,8"
+          },
+          {
+            "match": "380 IFA$=CHR$(29)THENC=C-1:IFC<13THENC=C+X:A$=CHR$\n(30)",
+            "replacement": "380 IFA$=CHR$(29)THENC=C-1:IFC<13THENC=C+X:A$=CHR$(30)"
+          },
+          {
+            "match": "390 IFA$=CHR$(28)THENC=C+1:IFC>12+XTHENC=13:A$=CHR\n$(31)",
+            "replacement": "390 IFA$=CHR$(28)THENC=C+1:IFC>12+XTHENC=13:A$=CHR$(31)"
+          },
+          {
+            "match": "420 M=ASC(SCRN$(C,D,1)):POKE&HC001,M:CALL&HC000:IF\nA$=CHR$(27)ANDJ=100THENCOLOR0:GOTO160",
+            "replacement": "420 M=ASC(SCRN$(C,D,1)):POKE&HC001,M:CALL&HC000:IFA$=CHR$(27)ANDJ=100THENCOLOR0:GOTO160"
+          },
+          {
+            "match": "480 K=CH:M=X*Y+K-1:GOSUB5030:LOCATE0,15:PRINT\"[C]o\nntinue to design [M]ain\";",
+            "replacement": "480 K=CH:M=X*Y+K-1:GOSUB5030:LOCATE0,15:PRINT\"[C]ontinue to design [M]ain\";"
+          },
+          {
+            "match": "490 A$=INKEY$(1):IFA$=\"C\"THEN100ELSEIFA$=\"M\"THEN20\nELSE490",
+            "replacement": "490 A$=INKEY$(1):IFA$=\"C\"THEN100ELSEIFA$=\"M\"THEN20ELSE490"
+          },
+          {
+            "match": "500 SCREEN2,2,0:LOCATE2,0:PRINT\"**DEFINE CHARACTER\nNUMBER**\":M=CH:GOSUB5000",
+            "replacement": "500 SCREEN2,2,0:LOCATE2,0:PRINT\"**DEFINE CHARACTER NUMBER**\":M=CH:GOSUB5000"
+          },
+          {
+            "match": "510 LOCATE0,14:PRINT\" *Type 'RETURN' to go to main\n.\";:LOCATE0,15:A$=\"Input CHR NO. (HEX):\":GOSUB5150",
+            "replacement": "510 LOCATE0,14:PRINT\" *Type 'RETURN' to go to main.\";:LOCATE0,15:A$=\"Input CHR NO. (HEX):\":GOSUB5150"
+          },
+          {
+            "match": "510 LOCATE0,14:PRINT\" *Type 'RETURN' to go to main.\";:LOCATE0,15:A$=\"Input CHR NO. (HEX):\":GOSUB5150\n:IFB$=\"\"THENFORI=0TO500:NEXT:GOTO20",
+            "replacement": "510 LOCATE0,14:PRINT\" *Type 'RETURN' to go to main.\";:LOCATE0,15:A$=\"Input CHR NO. (HEX):\":GOSUB5150:IFB$=\"\"THENFORI=0TO500:NEXT:GOTO20"
+          },
+          {
+            "match": "600 SCREEN2,2,0:LOCATE3,0:PRINT\"**CHARACTER DATA O\nUTPUT**\"",
+            "replacement": "600 SCREEN2,2,0:LOCATE3,0:PRINT\"**CHARACTER DATA OUTPUT**\""
+          },
+          {
+            "match": "610 GOSUB5100:GOSUB5200:PRINTCHR$(8);\"/R)\";:A$=INK\nEY$(1):IFA$=\"N\"THEN610ELSEIFA$=\"R\"THEN20",
+            "replacement": "610 GOSUB5100:GOSUB5200:PRINTCHR$(8);\"/R)\";:A$=INKEY$(1):IFA$=\"N\"THEN610ELSEIFA$=\"R\"THEN20"
+          },
+          {
+            "match": "620 SCREEN1,1,0:CLS:GOSUB5030:LOCATE0,15:PRINT\"Aga\nin (Y/N)?\";:A$=INKEY$(1):IFA$=\"Y\"THEN600ELSESCREEN",
+            "replacement": "620 SCREEN1,1,0:CLS:GOSUB5030:LOCATE0,15:PRINT\"Again (Y/N)?\";:A$=INKEY$(1):IFA$=\"Y\"THEN600ELSESCREEN"
+          },
+          {
+            "match": "620 SCREEN1,1,0:CLS:GOSUB5030:LOCATE0,15:PRINT\"Again (Y/N)?\";:A$=INKEY$(1):IFA$=\"Y\"THEN600ELSESCREEN\n1,2,0:GOTO20",
+            "replacement": "620 SCREEN1,1,0:CLS:GOSUB5030:LOCATE0,15:PRINT\"Again (Y/N)?\";:A$=INKEY$(1):IFA$=\"Y\"THEN600ELSESCREEN1,2,0:GOTO20"
+          },
+          {
+            "match": "700 SCREEN2,2,0:LOCATE6,0:PRINT\"**COPY AND CGINIT\n**\":LOCATE0,11:PRINTCHR$(26);\"1.COPY\":PRINT\"2.CGIN",
+            "replacement": "700 SCREEN2,2,0:LOCATE6,0:PRINT\"**COPY AND CGINIT**\":LOCATE0,11:PRINTCHR$(26);\"1.COPY\":PRINT\"2.CGIN"
+          },
+          {
+            "match": "700 SCREEN2,2,0:LOCATE6,0:PRINT\"**COPY AND CGINIT**\":LOCATE0,11:PRINTCHR$(26);\"1.COPY\":PRINT\"2.CGIN\nIT\":PRINT\"3.SWAP\":PRINT\"[R]ETURN\":LOCATE14,12:PRIN",
+            "replacement": "700 SCREEN2,2,0:LOCATE6,0:PRINT\"**COPY AND CGINIT**\":LOCATE0,11:PRINTCHR$(26);\"1.COPY\":PRINT\"2.CGINIT\":PRINT\"3.SWAP\":PRINT\"[R]ETURN\":LOCATE14,12:PRIN"
+          },
+          {
+            "match": "700 SCREEN2,2,0:LOCATE6,0:PRINT\"**COPY AND CGINIT**\":LOCATE0,11:PRINTCHR$(26);\"1.COPY\":PRINT\"2.CGINIT\":PRINT\"3.SWAP\":PRINT\"[R]ETURN\":LOCATE14,12:PRIN\nT\"CHOOSE !! \";",
+            "replacement": "700 SCREEN2,2,0:LOCATE6,0:PRINT\"**COPY AND CGINIT**\":LOCATE0,11:PRINTCHR$(26);\"1.COPY\":PRINT\"2.CGINIT\":PRINT\"3.SWAP\":PRINT\"[R]ETURN\":LOCATE14,12:PRINT\"CHOOSE !! \";"
+          },
+          {
+            "match": "710 A=ASC(INKEY$(1)):IFA=82THEN20ELSEIFA>51ORA<49T\nHEN710ELSELOCATE0,11:PRINTCHR$(26);:ONA-48GOTO720,",
+            "replacement": "710 A=ASC(INKEY$(1)):IFA=82THEN20ELSEIFA>51ORA<49THEN710ELSELOCATE0,11:PRINTCHR$(26);:ONA-48GOTO720,"
+          },
+          {
+            "match": "710 A=ASC(INKEY$(1)):IFA=82THEN20ELSEIFA>51ORA<49THEN710ELSELOCATE0,11:PRINTCHR$(26);:ONA-48GOTO720,\n770,790:IFINKEY$=\"R\"THEN20",
+            "replacement": "710 A=ASC(INKEY$(1)):IFA=82THEN20ELSEIFA>51ORA<49THEN710ELSELOCATE0,11:PRINTCHR$(26);:ONA-48GOTO720,770,790:IFINKEY$=\"R\"THEN20"
+          },
+          {
+            "match": "720 PRINT\"-- COPY :Input source\":GOSUB5100:A=K:LOC\nATE15,11:PRINT\"destination\"",
+            "replacement": "720 PRINT\"-- COPY :Input source\":GOSUB5100:A=K:LOCATE15,11:PRINT\"destination\""
+          },
+          {
+            "match": "740 LOCATE9,11:PRINT\"Wait !!\";CHR$(26):A=&H1000+(A\n-128)*16:M=&H1000+(M-128)*16+11:K=&H1000+(K-128)*1",
+            "replacement": "740 LOCATE9,11:PRINT\"Wait !!\";CHR$(26):A=&H1000+(A-128)*16:M=&H1000+(M-128)*16+11:K=&H1000+(K-128)*1"
+          },
+          {
+            "match": "740 LOCATE9,11:PRINT\"Wait !!\";CHR$(26):A=&H1000+(A-128)*16:M=&H1000+(M-128)*16+11:K=&H1000+(K-128)*1\n6:B=1:IFA<KTHENB=-1:K=K+M-A:SWAPA,M:IFK>5627THENK=",
+            "replacement": "740 LOCATE9,11:PRINT\"Wait !!\";CHR$(26):A=&H1000+(A-128)*16:M=&H1000+(M-128)*16+11:K=&H1000+(K-128)*16:B=1:IFA<KTHENB=-1:K=K+M-A:SWAPA,M:IFK>5627THENK="
+          },
+          {
+            "match": "740 LOCATE9,11:PRINT\"Wait !!\";CHR$(26):A=&H1000+(A-128)*16:M=&H1000+(M-128)*16+11:K=&H1000+(K-128)*16:B=1:IFA<KTHENB=-1:K=K+M-A:SWAPA,M:IFK>5627THENK=\nK-1536",
+            "replacement": "740 LOCATE9,11:PRINT\"Wait !!\";CHR$(26):A=&H1000+(A-128)*16:M=&H1000+(M-128)*16+11:K=&H1000+(K-128)*16:B=1:IFA<KTHENB=-1:K=K+M-A:SWAPA,M:IFK>5627THENK=K-1536"
+          },
+          {
+            "match": "750 FORI=ATOMSTEPB:OUTK,INP(I):K=K+B:IFK<4096THENK\n=5631",
+            "replacement": "750 FORI=ATOMSTEPB:OUTK,INP(I):K=K+B:IFK<4096THENK=5631"
+          },
+          {
+            "match": "770 PRINT\"-- CGINIT\":GOSUB5100:GOSUB5200:IFINKEY$(\n1)><\"Y\"THEN700",
+            "replacement": "770 PRINT\"-- CGINIT\":GOSUB5100:GOSUB5200:IFINKEY$(1)><\"Y\"THEN700"
+          },
+          {
+            "match": "780 FORI=KTOM:J=&H554A+(I-128)*12:DEFCHR$(I)=MEM$(\nJ,12):NEXT:GOTO700",
+            "replacement": "780 FORI=KTOM:J=&H554A+(I-128)*12:DEFCHR$(I)=MEM$(J,12):NEXT:GOTO700"
+          },
+          {
+            "match": "790 PRINT\"-- SWAP :Input one\":GOSUB5100:A=K:LOCATE\n15,11:PRINT\"the other\"",
+            "replacement": "790 PRINT\"-- SWAP :Input one\":GOSUB5100:A=K:LOCATE15,11:PRINT\"the other\""
+          },
+          {
+            "match": "810 A=&H1000+(A-128)*16:M=&H1000+(M-128)*16+11:K=&\nH1000+(K-128)*16:FORI=ATOM:B=INP(I):OUTI,INP(K):OU",
+            "replacement": "810 A=&H1000+(A-128)*16:M=&H1000+(M-128)*16+11:K=&H1000+(K-128)*16:FORI=ATOM:B=INP(I):OUTI,INP(K):OU"
+          },
+          {
+            "match": "810 A=&H1000+(A-128)*16:M=&H1000+(M-128)*16+11:K=&H1000+(K-128)*16:FORI=ATOM:B=INP(I):OUTI,INP(K):OU\nTK,B:K=K+1:IFK>5631THENK=4096",
+            "replacement": "810 A=&H1000+(A-128)*16:M=&H1000+(M-128)*16+11:K=&H1000+(K-128)*16:FORI=ATOM:B=INP(I):OUTI,INP(K):OUTK,B:K=K+1:IFK>5631THENK=4096"
+          },
+          {
+            "match": "900 SCREEN2,2,0:LOCATE0,0:PRINT\"**MOVE DATA FROM I\n/O TO MEMORY**\":GOSUB5100:GOSUB5200:PRINTCHR$(8);\"",
+            "replacement": "900 SCREEN2,2,0:LOCATE0,0:PRINT\"**MOVE DATA FROM I/O TO MEMORY**\":GOSUB5100:GOSUB5200:PRINTCHR$(8);\""
+          },
+          {
+            "match": "900 SCREEN2,2,0:LOCATE0,0:PRINT\"**MOVE DATA FROM I/O TO MEMORY**\":GOSUB5100:GOSUB5200:PRINTCHR$(8);\"\n/R)\";:A$=INKEY$(1):IFA$=\"N\"THEN900ELSEIFA$=\"R\"THEN",
+            "replacement": "900 SCREEN2,2,0:LOCATE0,0:PRINT\"**MOVE DATA FROM I/O TO MEMORY**\":GOSUB5100:GOSUB5200:PRINTCHR$(8);\"/R)\";:A$=INKEY$(1):IFA$=\"N\"THEN900ELSEIFA$=\"R\"THEN"
+          },
+          {
+            "match": "900 SCREEN2,2,0:LOCATE0,0:PRINT\"**MOVE DATA FROM I/O TO MEMORY**\":GOSUB5100:GOSUB5200:PRINTCHR$(8);\"/R)\";:A$=INKEY$(1):IFA$=\"N\"THEN900ELSEIFA$=\"R\"THEN\n20",
+            "replacement": "900 SCREEN2,2,0:LOCATE0,0:PRINT\"**MOVE DATA FROM I/O TO MEMORY**\":GOSUB5100:GOSUB5200:PRINTCHR$(8);\"/R)\";:A$=INKEY$(1):IFA$=\"N\"THEN900ELSEIFA$=\"R\"THEN20"
+          },
+          {
+            "match": "910 A=&H554A+(K-128)*12:B=&H1000+(K-128)*16:FORI=K\nTOM:LOCATE1,15:PRINT\"CHR NO.:\";HEX$(I);:LOCATE20,1",
+            "replacement": "910 A=&H554A+(K-128)*12:B=&H1000+(K-128)*16:FORI=KTOM:LOCATE1,15:PRINT\"CHR NO.:\";HEX$(I);:LOCATE20,1"
+          },
+          {
+            "match": "910 A=&H554A+(K-128)*12:B=&H1000+(K-128)*16:FORI=KTOM:LOCATE1,15:PRINT\"CHR NO.:\";HEX$(I);:LOCATE20,1\n5:PRINT\"CHR :\";CHR$(I);:FORJ=1TOI+11:POKEA,INP(B):",
+            "replacement": "910 A=&H554A+(K-128)*12:B=&H1000+(K-128)*16:FORI=KTOM:LOCATE1,15:PRINT\"CHR NO.:\";HEX$(I);:LOCATE20,15:PRINT\"CHR :\";CHR$(I);:FORJ=1TOI+11:POKEA,INP(B):"
+          },
+          {
+            "match": "910 A=&H554A+(K-128)*12:B=&H1000+(K-128)*16:FORI=KTOM:LOCATE1,15:PRINT\"CHR NO.:\";HEX$(I);:LOCATE20,15:PRINT\"CHR :\";CHR$(I);:FORJ=1TOI+11:POKEA,INP(B):\nA=A+1:B=B+1:NEXT:B=B+4:NEXT",
+            "replacement": "910 A=&H554A+(K-128)*12:B=&H1000+(K-128)*16:FORI=KTOM:LOCATE1,15:PRINT\"CHR NO.:\";HEX$(I);:LOCATE20,15:PRINT\"CHR :\";CHR$(I);:FORJ=1TOI+11:POKEA,INP(B):A=A+1:B=B+1:NEXT:B=B+4:NEXT"
+          },
+          {
+            "match": "1000 CLS:PRINT\" --OUTPUT\":PRINT\"Type your characte\nr\":PRINT\"(ESC:Return to main)\":PRINT\"(CTRL-G:Graph",
+            "replacement": "1000 CLS:PRINT\" --OUTPUT\":PRINT\"Type your character\":PRINT\"(ESC:Return to main)\":PRINT\"(CTRL-G:Graph"
+          },
+          {
+            "match": "1000 CLS:PRINT\" --OUTPUT\":PRINT\"Type your character\":PRINT\"(ESC:Return to main)\":PRINT\"(CTRL-G:Graph\nic)\":PRINT\"Push any key ! \";:PRINTINKEY$(1):A=1:C",
+            "replacement": "1000 CLS:PRINT\" --OUTPUT\":PRINT\"Type your character\":PRINT\"(ESC:Return to main)\":PRINT\"(CTRL-G:Graphic)\":PRINT\"Push any key ! \";:PRINTINKEY$(1):A=1:C"
+          },
+          {
+            "match": "1000 CLS:PRINT\" --OUTPUT\":PRINT\"Type your character\":PRINT\"(ESC:Return to main)\":PRINT\"(CTRL-G:Graphic)\":PRINT\"Push any key ! \";:PRINTINKEY$(1):A=1:C\nLS",
+            "replacement": "1000 CLS:PRINT\" --OUTPUT\":PRINT\"Type your character\":PRINT\"(ESC:Return to main)\":PRINT\"(CTRL-G:Graphic)\":PRINT\"Push any key ! \";:PRINTINKEY$(1):A=1:CLS"
+          },
+          {
+            "match": "1110 GOSUB1270:ONASC(A$)-64GOTO1120,1140,20:GOTO11\n10",
+            "replacement": "1110 GOSUB1270:ONASC(A$)-64GOTO1120,1140,20:GOTO1110"
+          },
+          {
+            "match": "1120 GOSUB5190:IFINKEY$(1)=\"Y\"THENGOSUB5210:SAVEM\"\nCHR DATA[M]\",K,M:CLOSE:SCREEN2,2,0ELSE1110",
+            "replacement": "1120 GOSUB5190:IFINKEY$(1)=\"Y\"THENGOSUB5210:SAVEM\"CHR DATA[M]\",K,M:CLOSE:SCREEN2,2,0ELSE1110"
+          },
+          {
+            "match": "1130 LOCATE0,12:PRINTCHR$(26);\"Again (Y/N)?\";:IFIN\nKEY$(1)=\"Y\"THEN1110ELSE20",
+            "replacement": "1130 LOCATE0,12:PRINTCHR$(26);\"Again (Y/N)?\";:IFINKEY$(1)=\"Y\"THEN1110ELSE20"
+          },
+          {
+            "match": "1150 GOSUB5210:WOPEN\"CHR DATA[I]\":SCREEN2,2,0:PRIN\nT#-1,K,M:FORI=KTOM:L=&H1000+(I-128)*16:LOCATE0,12:",
+            "replacement": "1150 GOSUB5210:WOPEN\"CHR DATA[I]\":SCREEN2,2,0:PRINT#-1,K,M:FORI=KTOM:L=&H1000+(I-128)*16:LOCATE0,12:"
+          },
+          {
+            "match": "1150 GOSUB5210:WOPEN\"CHR DATA[I]\":SCREEN2,2,0:PRINT#-1,K,M:FORI=KTOM:L=&H1000+(I-128)*16:LOCATE0,12:\nPRINTCHR$(26);\" CHR NO.: \";HEX$(I);TAB(20);\"CHR :",
+            "replacement": "1150 GOSUB5210:WOPEN\"CHR DATA[I]\":SCREEN2,2,0:PRINT#-1,K,M:FORI=KTOM:L=&H1000+(I-128)*16:LOCATE0,12:PRINTCHR$(26);\" CHR NO.: \";HEX$(I);TAB(20);\"CHR :"
+          },
+          {
+            "match": "1150 GOSUB5210:WOPEN\"CHR DATA[I]\":SCREEN2,2,0:PRINT#-1,K,M:FORI=KTOM:L=&H1000+(I-128)*16:LOCATE0,12:PRINTCHR$(26);\" CHR NO.: \";HEX$(I);TAB(20);\"CHR :\n\";CHR$(I)",
+            "replacement": "1150 GOSUB5210:WOPEN\"CHR DATA[I]\":SCREEN2,2,0:PRINT#-1,K,M:FORI=KTOM:L=&H1000+(I-128)*16:LOCATE0,12:PRINTCHR$(26);\" CHR NO.: \";HEX$(I);TAB(20);\"CHR :\";CHR$(I)"
+          },
+          {
+            "match": "1160 FORJ=LTOL+11:PRINT#-1,INP(J):NEXT:NEXT:CLOSE:\nGOTO1130",
+            "replacement": "1160 FORJ=LTOL+11:PRINT#-1,INP(J):NEXT:NEXT:CLOSE:GOTO1130"
+          },
+          {
+            "match": "1210 GOSUB1270:ONASC(A$)-64GOTO1220,1240,20:GOTO12\n10",
+            "replacement": "1210 GOSUB1270:ONASC(A$)-64GOTO1220,1240,20:GOTO1210"
+          },
+          {
+            "match": "1220 GOSUB5200:IFINKEY$(1)=\"Y\"THENGOSUB5210:LOAD\"C\nHR DATA[M]\":CLOSE:SCREEN2,2,0:CGINITELSE1210",
+            "replacement": "1220 GOSUB5200:IFINKEY$(1)=\"Y\"THENGOSUB5210:LOAD\"CHR DATA[M]\":CLOSE:SCREEN2,2,0:CGINITELSE1210"
+          },
+          {
+            "match": "1230 LOCATE0,12:PRINTCHR$(26);\"Again (Y/N)?\";:IFIN\nKEY$(1)=\"Y\"THEN1210ELSE20",
+            "replacement": "1230 LOCATE0,12:PRINTCHR$(26);\"Again (Y/N)?\";:IFINKEY$(1)=\"Y\"THEN1210ELSE20"
+          },
+          {
+            "match": "1250 GOSUB5210:ROPEN\"CHR DATA[I]\":SCREEN2,2,0:INPU\nT#-1,K,M:FORI=KTOM:L=&H1000+(I-128)*16:LOCATE0,12:",
+            "replacement": "1250 GOSUB5210:ROPEN\"CHR DATA[I]\":SCREEN2,2,0:INPUT#-1,K,M:FORI=KTOM:L=&H1000+(I-128)*16:LOCATE0,12:"
+          },
+          {
+            "match": "1250 GOSUB5210:ROPEN\"CHR DATA[I]\":SCREEN2,2,0:INPUT#-1,K,M:FORI=KTOM:L=&H1000+(I-128)*16:LOCATE0,12:\nPRINTCHR$(26);\" CHR NO.: \";HEX$(I);TAB(20);\"CHR :",
+            "replacement": "1250 GOSUB5210:ROPEN\"CHR DATA[I]\":SCREEN2,2,0:INPUT#-1,K,M:FORI=KTOM:L=&H1000+(I-128)*16:LOCATE0,12:PRINTCHR$(26);\" CHR NO.: \";HEX$(I);TAB(20);\"CHR :"
+          },
+          {
+            "match": "1250 GOSUB5210:ROPEN\"CHR DATA[I]\":SCREEN2,2,0:INPUT#-1,K,M:FORI=KTOM:L=&H1000+(I-128)*16:LOCATE0,12:PRINTCHR$(26);\" CHR NO.: \";HEX$(I);TAB(20);\"CHR :\n\";CHR$(I)",
+            "replacement": "1250 GOSUB5210:ROPEN\"CHR DATA[I]\":SCREEN2,2,0:INPUT#-1,K,M:FORI=KTOM:L=&H1000+(I-128)*16:LOCATE0,12:PRINTCHR$(26);\" CHR NO.: \";HEX$(I);TAB(20);\"CHR :\";CHR$(I)"
+          },
+          {
+            "match": "1260 FORJ=LTOL+11:INPUT#-1,A:OUTJ,A:NEXT:NEXT:CLOS\nE:GOTO1230",
+            "replacement": "1260 FORJ=LTOL+11:INPUT#-1,A:OUTJ,A:NEXT:NEXT:CLOSE:GOTO1230"
+          },
+          {
+            "match": "1270 LOCATE0,12:PRINT\" (A:MEM.B:I/O.C:RET)\";CHR$(2\n6):LOCATE0,11:PRINT\"Data source:\";CHR$(5);:A$=INKE",
+            "replacement": "1270 LOCATE0,12:PRINT\" (A:MEM.B:I/O.C:RET)\";CHR$(26):LOCATE0,11:PRINT\"Data source:\";CHR$(5);:A$=INKE"
+          },
+          {
+            "match": "1270 LOCATE0,12:PRINT\" (A:MEM.B:I/O.C:RET)\";CHR$(26):LOCATE0,11:PRINT\"Data source:\";CHR$(5);:A$=INKE\nY$(1):PRINTA$:RETURN",
+            "replacement": "1270 LOCATE0,12:PRINT\" (A:MEM.B:I/O.C:RET)\";CHR$(26):LOCATE0,11:PRINT\"Data source:\";CHR$(5);:A$=INKEY$(1):PRINTA$:RETURN"
+          },
+          {
+            "match": "5000 LOCATE9,13:PRINT\"CHR NO.:\";M:LOCATE24,13:PRIN\nT\"CHR :\";:COLOR0:PRINTCHR$(M):RETURN",
+            "replacement": "5000 LOCATE9,13:PRINT\"CHR NO.:\";M:LOCATE24,13:PRINT\"CHR :\";:COLOR0:PRINTCHR$(M):RETURN"
+          },
+          {
+            "match": "5010 LOCATE5,2:PRINT\"Low : 0123456789ABCDEF\":FORI=\n1TO4:LOCATE5,I+4:PRINTMID$(\"High\",I,1):NEXT:FORI=1",
+            "replacement": "5010 LOCATE5,2:PRINT\"Low : 0123456789ABCDEF\":FORI=1TO4:LOCATE5,I+4:PRINTMID$(\"High\",I,1):NEXT:FORI=1"
+          },
+          {
+            "match": "5010 LOCATE5,2:PRINT\"Low : 0123456789ABCDEF\":FORI=1TO4:LOCATE5,I+4:PRINTMID$(\"High\",I,1):NEXT:FORI=1\nTO6:LOCATE8,3+I:PRINTMID$(\"89ABCD\",I,1);\":\":NEXT:L",
+            "replacement": "5010 LOCATE5,2:PRINT\"Low : 0123456789ABCDEF\":FORI=1TO4:LOCATE5,I+4:PRINTMID$(\"High\",I,1):NEXT:FORI=1TO6:LOCATE8,3+I:PRINTMID$(\"89ABCD\",I,1);\":\":NEXT:L"
+          },
+          {
+            "match": "5010 LOCATE5,2:PRINT\"Low : 0123456789ABCDEF\":FORI=1TO4:LOCATE5,I+4:PRINTMID$(\"High\",I,1):NEXT:FORI=1TO6:LOCATE8,3+I:PRINTMID$(\"89ABCD\",I,1);\":\":NEXT:L\nOCATE5,3:PRINT\"----+\";STRING$(17,45)",
+            "replacement": "5010 LOCATE5,2:PRINT\"Low : 0123456789ABCDEF\":FORI=1TO4:LOCATE5,I+4:PRINTMID$(\"High\",I,1):NEXT:FORI=1TO6:LOCATE8,3+I:PRINTMID$(\"89ABCD\",I,1);\":\":NEXT:LOCATE5,3:PRINT\"----+\";STRING$(17,45)"
+          },
+          {
+            "match": "5020 B=4:FORI=128TO223STEP16:A=11:FORJ=ITOI+15:LOC\nATEA,B:PRINTCHR$(J):A=A+1:NEXT:B=B+1:NEXT:RETURN",
+            "replacement": "5020 B=4:FORI=128TO223STEP16:A=11:FORJ=ITOI+15:LOCATEA,B:PRINTCHR$(J):A=A+1:NEXT:B=B+1:NEXT:RETURN"
+          },
+          {
+            "match": "5030 CLS:PRINT\" --CHARACTER DATA OUTPUT\":LOCATE0,2\n:PRINT\"Data form (D:dec,H:hex):\";:B$=INKEY$(1):LOC",
+            "replacement": "5030 CLS:PRINT\" --CHARACTER DATA OUTPUT\":LOCATE0,2:PRINT\"Data form (D:dec,H:hex):\";:B$=INKEY$(1):LOC"
+          },
+          {
+            "match": "5030 CLS:PRINT\" --CHARACTER DATA OUTPUT\":LOCATE0,2:PRINT\"Data form (D:dec,H:hex):\";:B$=INKEY$(1):LOC\nATE2,1:COLOR1:IFB$=\"D\"THENPRINT\"DEC\"ELSEPRINT\"HEX\"",
+            "replacement": "5030 CLS:PRINT\" --CHARACTER DATA OUTPUT\":LOCATE0,2:PRINT\"Data form (D:dec,H:hex):\";:B$=INKEY$(1):LOCATE2,1:COLOR1:IFB$=\"D\"THENPRINT\"DEC\"ELSEPRINT\"HEX\""
+          },
+          {
+            "match": "5040 COLOR0:I=&H1000+(K-128)*16:J=&H1000+(M-128)*1\n6:FORI=ITOJSTEP16:IFB$=\"D\"THENPRINTUSING\"###:\",K;E",
+            "replacement": "5040 COLOR0:I=&H1000+(K-128)*16:J=&H1000+(M-128)*16:FORI=ITOJSTEP16:IFB$=\"D\"THENPRINTUSING\"###:\",K;E"
+          },
+          {
+            "match": "5040 COLOR0:I=&H1000+(K-128)*16:J=&H1000+(M-128)*16:FORI=ITOJSTEP16:IFB$=\"D\"THENPRINTUSING\"###:\",K;E\nLSEPRINT\" \";HEX$(K);\":\";",
+            "replacement": "5040 COLOR0:I=&H1000+(K-128)*16:J=&H1000+(M-128)*16:FORI=ITOJSTEP16:IFB$=\"D\"THENPRINTUSING\"###:\",K;ELSEPRINT\" \";HEX$(K);\":\";"
+          },
+          {
+            "match": "5050 FORL=ITOI+11:COLOR2:IFB$=\"D\"THENPRINTUSING\"##\n#\",INP(L);ELSEPRINT\" \"+RIGHT$(\"0\"+HEX$(INP(L)),2);",
+            "replacement": "5050 FORL=ITOI+11:COLOR2:IFB$=\"D\"THENPRINTUSING\"###\",INP(L);ELSEPRINT\" \"+RIGHT$(\"0\"+HEX$(INP(L)),2);"
+          },
+          {
+            "match": "5060 COLOR0:PRINT\",\";:IFPOS(0)=0THENPRINT\" \"+CHR$(\nK)+\" :\";",
+            "replacement": "5060 COLOR0:PRINT\",\";:IFPOS(0)=0THENPRINT\" \"+CHR$(K)+\" :\";"
+          },
+          {
+            "match": "5080 IFCSRLIN=14ANDI<>JTHENA$=INKEY$(1):IFA$=CHR$(\n3)THENI=JELSELOCATE0,2:PRINTCHR$(26);",
+            "replacement": "5080 IFCSRLIN=14ANDI<>JTHENA$=INKEY$(1):IFA$=CHR$(3)THENI=JELSELOCATE0,2:PRINTCHR$(26);"
+          },
+          {
+            "match": "5110 LOCATE0,12:A$=\"Start CHR number (HEX):\":GOSUB\n5150:K=VAL(\"&H\"+B$):IFK<128ORK>223THENBEEP:GOTO511",
+            "replacement": "5110 LOCATE0,12:A$=\"Start CHR number (HEX):\":GOSUB5150:K=VAL(\"&H\"+B$):IFK<128ORK>223THENBEEP:GOTO511"
+          },
+          {
+            "match": "5110 LOCATE0,12:A$=\"Start CHR number (HEX):\":GOSUB5150:K=VAL(\"&H\"+B$):IFK<128ORK>223THENBEEP:GOTO511\n0",
+            "replacement": "5110 LOCATE0,12:A$=\"Start CHR number (HEX):\":GOSUB5150:K=VAL(\"&H\"+B$):IFK<128ORK>223THENBEEP:GOTO5110"
+          },
+          {
+            "match": "5130 LOCATE0,13:A$=\"End  CHR number (HEX):\":GOSUB\n5150:M=VAL(\"&H\"+B$):IFM<128ORM>223THENBEEP:GOTO513",
+            "replacement": "5130 LOCATE0,13:A$=\"End  CHR number (HEX):\":GOSUB5150:M=VAL(\"&H\"+B$):IFM<128ORM>223THENBEEP:GOTO513"
+          },
+          {
+            "match": "5130 LOCATE0,13:A$=\"End  CHR number (HEX):\":GOSUB5150:M=VAL(\"&H\"+B$):IFM<128ORM>223THENBEEP:GOTO513\n0ELSEIFK>MTHENBEEP:GOTO5100",
+            "replacement": "5130 LOCATE0,13:A$=\"End  CHR number (HEX):\":GOSUB5150:M=VAL(\"&H\"+B$):IFM<128ORM>223THENBEEP:GOTO5130ELSEIFK>MTHENBEEP:GOTO5100"
+          },
+          {
+            "match": "5160 A$=INKEY$(1):IFA$=CHR$(8)THENIFB$<>\"\"THENB$=L\nEFT$(B$,LEN(B$)-1):GOTO5180ELSE5140ELSEIFA$=CHR$(1",
+            "replacement": "5160 A$=INKEY$(1):IFA$=CHR$(8)THENIFB$<>\"\"THENB$=LEFT$(B$,LEN(B$)-1):GOTO5180ELSE5140ELSEIFA$=CHR$(1"
+          },
+          {
+            "match": "5160 A$=INKEY$(1):IFA$=CHR$(8)THENIFB$<>\"\"THENB$=LEFT$(B$,LEN(B$)-1):GOTO5180ELSE5140ELSEIFA$=CHR$(1\n3)THENWHILELEFT$(B$,1)=\" \":B$=RIGHT$(B$,LEN(B$)-1)",
+            "replacement": "5160 A$=INKEY$(1):IFA$=CHR$(8)THENIFB$<>\"\"THENB$=LEFT$(B$,LEN(B$)-1):GOTO5180ELSE5140ELSEIFA$=CHR$(13)THENWHILELEFT$(B$,1)=\" \":B$=RIGHT$(B$,LEN(B$)-1)"
+          },
+          {
+            "match": "5160 A$=INKEY$(1):IFA$=CHR$(8)THENIFB$<>\"\"THENB$=LEFT$(B$,LEN(B$)-1):GOTO5180ELSE5140ELSEIFA$=CHR$(13)THENWHILELEFT$(B$,1)=\" \":B$=RIGHT$(B$,LEN(B$)-1)\n:WEND:RETURN",
+            "replacement": "5160 A$=INKEY$(1):IFA$=CHR$(8)THENIFB$<>\"\"THENB$=LEFT$(B$,LEN(B$)-1):GOTO5180ELSE5140ELSEIFA$=CHR$(13)THENWHILELEFT$(B$,1)=\" \":B$=RIGHT$(B$,LEN(B$)-1):WEND:RETURN"
+          },
+          {
+            "match": "5190 GOSUB5100:K=&H554A+(K-128)*12:M=&H554A+(M-128\n)*12+11",
+            "replacement": "5190 GOSUB5100:K=&H554A+(K-128)*12:M=&H554A+(M-128)*12+11"
+          },
+          {
+            "match": "5200 LOCATE0,14:PRINT\"Are you ready? (Y/N)\";:RETUR\nN",
+            "replacement": "5200 LOCATE0,14:PRINT\"Are you ready? (Y/N)\";:RETURN"
+          },
+          {
+            "match": "5210 POKE&HAD6,&H60,3:POKE&HAE6,&H60,&HB:POKE&H9FC\n,&H80,0:POKE&H909,&H60,3:POKE&H916,&H60,&HB:RETURN",
+            "replacement": "5210 POKE&HAD6,&H60,3:POKE&HAE6,&H60,&HB:POKE&H9FC,&H80,0:POKE&H909,&H60,3:POKE&H916,&H60,&HB:RETURN"
+          },
+          {
+            "match": "5300 SCREEN3,3,0:CLS:PRINT\" **THE HELP OF MAKE CHR\nMODE**\"",
+            "replacement": "5300 SCREEN3,3,0:CLS:PRINT\" **THE HELP OF MAKE CHR MODE**\""
+          },
+          {
+            "match": "5310 PRINT\"[1]....Point set  (■)\":PRINT\"[2]....Po\nint reset (.)\":PRINT\"CURSOR KEY'..Move cursor\":PR",
+            "replacement": "5310 PRINT\"[1]....Point set  (■)\":PRINT\"[2]....Point reset (.)\":PRINT\"CURSOR KEY'..Move cursor\":PR"
+          },
+          {
+            "match": "5310 PRINT\"[1]....Point set  (■)\":PRINT\"[2]....Point reset (.)\":PRINT\"CURSOR KEY'..Move cursor\":PR\nINT\"[RETURN]..Set character\":PRINT:PRINT\"[CLR/HOME",
+            "replacement": "5310 PRINT\"[1]....Point set  (■)\":PRINT\"[2]....Point reset (.)\":PRINT\"CURSOR KEY'..Move cursor\":PRINT\"[RETURN]..Set character\":PRINT:PRINT\"[CLR/HOME"
+          },
+          {
+            "match": "5310 PRINT\"[1]....Point set  (■)\":PRINT\"[2]....Point reset (.)\":PRINT\"CURSOR KEY'..Move cursor\":PRINT\"[RETURN]..Set character\":PRINT:PRINT\"[CLR/HOME\n].Clear\":PRINT\"[CTRL]+[D].Scroll down\":PRINT\"[CTRL",
+            "replacement": "5310 PRINT\"[1]....Point set  (■)\":PRINT\"[2]....Point reset (.)\":PRINT\"CURSOR KEY'..Move cursor\":PRINT\"[RETURN]..Set character\":PRINT:PRINT\"[CLR/HOME].Clear\":PRINT\"[CTRL]+[D].Scroll down\":PRINT\"[CTRL"
+          },
+          {
+            "match": "5310 PRINT\"[1]....Point set  (■)\":PRINT\"[2]....Point reset (.)\":PRINT\"CURSOR KEY'..Move cursor\":PRINT\"[RETURN]..Set character\":PRINT:PRINT\"[CLR/HOME].Clear\":PRINT\"[CTRL]+[D].Scroll down\":PRINT\"[CTRL\n]+[U].Scroll up\"",
+            "replacement": "5310 PRINT\"[1]....Point set  (■)\":PRINT\"[2]....Point reset (.)\":PRINT\"CURSOR KEY'..Move cursor\":PRINT\"[RETURN]..Set character\":PRINT:PRINT\"[CLR/HOME].Clear\":PRINT\"[CTRL]+[D].Scroll down\":PRINT\"[CTRL]+[U].Scroll up\""
+          },
+          {
+            "match": "5320 PRINT\"[CTRL]+[E].Clear one line\":PRINT\"[CTRL]\n+[Z].Clear from the locat- ion of the cursor to th",
+            "replacement": "5320 PRINT\"[CTRL]+[E].Clear one line\":PRINT\"[CTRL]+[Z].Clear from the locat- ion of the cursor to th"
+          },
+          {
+            "match": "5320 PRINT\"[CTRL]+[E].Clear one line\":PRINT\"[CTRL]+[Z].Clear from the locat- ion of the cursor to th\ne end of the table\"",
+            "replacement": "5320 PRINT\"[CTRL]+[E].Clear one line\":PRINT\"[CTRL]+[Z].Clear from the locat- ion of the cursor to the end of the table\""
+          },
+          {
+            "match": "5330 LOCATE1,15:PRINT\"[space]..next\";:LOCATE0,14:P\nRINT\"Push any key to return\";:IFINKEY$(1)<>\"\"THEN",
+            "replacement": "5330 LOCATE1,15:PRINT\"[space]..next\";:LOCATE0,14:PRINT\"Push any key to return\";:IFINKEY$(1)<>\"\"THEN"
+          },
+          {
+            "match": "5330 LOCATE1,15:PRINT\"[space]..next\";:LOCATE0,14:PRINT\"Push any key to return\";:IFINKEY$(1)<>\"\"THEN\n5360",
+            "replacement": "5330 LOCATE1,15:PRINT\"[space]..next\";:LOCATE0,14:PRINT\"Push any key to return\";:IFINKEY$(1)<>\"\"THEN5360"
+          },
+          {
+            "match": "5340 LOCATE0,1:PRINTCHR$(26);\"[CTRL]+[I].Invert\":P\nRINT\"[DEL]..Rotate left\":PRINT\"[SHIFT]+[DEL].Rotat",
+            "replacement": "5340 LOCATE0,1:PRINTCHR$(26);\"[CTRL]+[I].Invert\":PRINT\"[DEL]..Rotate left\":PRINT\"[SHIFT]+[DEL].Rotat"
+          },
+          {
+            "match": "5340 LOCATE0,1:PRINTCHR$(26);\"[CTRL]+[I].Invert\":PRINT\"[DEL]..Rotate left\":PRINT\"[SHIFT]+[DEL].Rotat\ne right\":PRINT\"[ESC]..Change the table\"TAB(40)\"(Us",
+            "replacement": "5340 LOCATE0,1:PRINTCHR$(26);\"[CTRL]+[I].Invert\":PRINT\"[DEL]..Rotate left\":PRINT\"[SHIFT]+[DEL].Rotate right\":PRINT\"[ESC]..Change the table\"TAB(40)\"(Us"
+          },
+          {
+            "match": "5340 LOCATE0,1:PRINTCHR$(26);\"[CTRL]+[I].Invert\":PRINT\"[DEL]..Rotate left\":PRINT\"[SHIFT]+[DEL].Rotate right\":PRINT\"[ESC]..Change the table\"TAB(40)\"(Us\ne the cursor keys)\"",
+            "replacement": "5340 LOCATE0,1:PRINTCHR$(26);\"[CTRL]+[I].Invert\":PRINT\"[DEL]..Rotate left\":PRINT\"[SHIFT]+[DEL].Rotate right\":PRINT\"[ESC]..Change the table\"TAB(40)\"(Use the cursor keys)\""
+          },
+          {
+            "match": "5350 PRINT\"[C]....Change the sheet\":PRINT:PRINT\"[H\n]....Help\":LOCATE1,15:PRINT\"[B]..back\";:LOCATE0,14",
+            "replacement": "5350 PRINT\"[C]....Change the sheet\":PRINT:PRINT\"[H]....Help\":LOCATE1,15:PRINT\"[B]..back\";:LOCATE0,14"
+          },
+          {
+            "match": "5350 PRINT\"[C]....Change the sheet\":PRINT:PRINT\"[H]....Help\":LOCATE1,15:PRINT\"[B]..back\";:LOCATE0,14\n:PRINT\"Push any key to return\";:IFINKEY$(1)=\"B\"THE",
+            "replacement": "5350 PRINT\"[C]....Change the sheet\":PRINT:PRINT\"[H]....Help\":LOCATE1,15:PRINT\"[B]..back\";:LOCATE0,14:PRINT\"Push any key to return\";:IFINKEY$(1)=\"B\"THE"
+          },
+          {
+            "match": "5350 PRINT\"[C]....Change the sheet\":PRINT:PRINT\"[H]....Help\":LOCATE1,15:PRINT\"[B]..back\";:LOCATE0,14:PRINT\"Push any key to return\";:IFINKEY$(1)=\"B\"THE\nN5300",
+            "replacement": "5350 PRINT\"[C]....Change the sheet\":PRINT:PRINT\"[H]....Help\":LOCATE1,15:PRINT\"[B]..back\";:LOCATE0,14:PRINT\"Push any key to return\";:IFINKEY$(1)=\"B\"THEN5300"
+          },
+          {
+            "match": "5940 SCREEN0,0,0:COLOR0:CLS:PRINT\"ERROR LINE:\";ERL\n:PRINT\"ERROR NUMBER:\";ERR:END",
+            "replacement": "5940 SCREEN0,0,0:COLOR0:CLS:PRINT\"ERROR LINE:\";ERL:PRINT\"ERROR NUMBER:\";ERR:END"
+          }
+        ]
+      },
+      "chrmc000": {
+        "blocks": [
+          "p225-chrmc000-left",
+          "p225-chrmc000-right",
+          "p226-chrmc000-left",
+          "p226-chrmc000-right",
+          "p227-chrmc000-ending"
+        ],
+        "format": "asm",
+        "joins": [],
+        "indexed_source_statement": true
+      },
+      "p227-symbol-table": {
+        "blocks": [
+          "p227-symbol-table"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "progen": {
+        "blocks": [
+          "p227-progen-left",
+          "p227-progen-right"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "20 PRINT\" ** PROGRAM GENERATOR\":GOSUB120:LOCAT\nE0,11:PRINT\"DO YOU WANT TO LOAD CHR DATA ?   (",
+            "replacement": "20 PRINT\" ** PROGRAM GENERATOR\":GOSUB120:LOCATE0,11:PRINT\"DO YOU WANT TO LOAD CHR DATA ?   ("
+          },
+          {
+            "match": "20 PRINT\" ** PROGRAM GENERATOR\":GOSUB120:LOCATE0,11:PRINT\"DO YOU WANT TO LOAD CHR DATA ?   (\nY=YES)\";:IFINKEY$(1)=\"Y\"THENCLOSE:PRINTELSE40",
+            "replacement": "20 PRINT\" ** PROGRAM GENERATOR\":GOSUB120:LOCATE0,11:PRINT\"DO YOU WANT TO LOAD CHR DATA ?   (Y=YES)\";:IFINKEY$(1)=\"Y\"THENCLOSE:PRINTELSE40"
+          },
+          {
+            "match": "30 GOSUB200:ROPEN\"CHR DATA[I]\":SCREEN0,0,0:INP\nUT#-1,K,M:FORI=KTOM:L=&H1000+(I-128)*16:LOCATE",
+            "replacement": "30 GOSUB200:ROPEN\"CHR DATA[I]\":SCREEN0,0,0:INPUT#-1,K,M:FORI=KTOM:L=&H1000+(I-128)*16:LOCATE"
+          },
+          {
+            "match": "30 GOSUB200:ROPEN\"CHR DATA[I]\":SCREEN0,0,0:INPUT#-1,K,M:FORI=KTOM:L=&H1000+(I-128)*16:LOCATE\n0,11:PRINTCHR$(26);\" CHR NO.: \";HEX$(I);TAB(20",
+            "replacement": "30 GOSUB200:ROPEN\"CHR DATA[I]\":SCREEN0,0,0:INPUT#-1,K,M:FORI=KTOM:L=&H1000+(I-128)*16:LOCATE0,11:PRINTCHR$(26);\" CHR NO.: \";HEX$(I);TAB(20"
+          },
+          {
+            "match": "30 GOSUB200:ROPEN\"CHR DATA[I]\":SCREEN0,0,0:INPUT#-1,K,M:FORI=KTOM:L=&H1000+(I-128)*16:LOCATE0,11:PRINTCHR$(26);\" CHR NO.: \";HEX$(I);TAB(20\n);\"CHR : \";CHR$(I);:FORJ=LTOL+11:INPUT#-1,A:OUT",
+            "replacement": "30 GOSUB200:ROPEN\"CHR DATA[I]\":SCREEN0,0,0:INPUT#-1,K,M:FORI=KTOM:L=&H1000+(I-128)*16:LOCATE0,11:PRINTCHR$(26);\" CHR NO.: \";HEX$(I);TAB(20);\"CHR : \";CHR$(I);:FORJ=LTOL+11:INPUT#-1,A:OUT"
+          },
+          {
+            "match": "30 GOSUB200:ROPEN\"CHR DATA[I]\":SCREEN0,0,0:INPUT#-1,K,M:FORI=KTOM:L=&H1000+(I-128)*16:LOCATE0,11:PRINTCHR$(26);\" CHR NO.: \";HEX$(I);TAB(20);\"CHR : \";CHR$(I);:FORJ=LTOL+11:INPUT#-1,A:OUT\nJ,A:NEXT:NEXT:CLOSE",
+            "replacement": "30 GOSUB200:ROPEN\"CHR DATA[I]\":SCREEN0,0,0:INPUT#-1,K,M:FORI=KTOM:L=&H1000+(I-128)*16:LOCATE0,11:PRINTCHR$(26);\" CHR NO.: \";HEX$(I);TAB(20);\"CHR : \";CHR$(I);:FORJ=LTOL+11:INPUT#-1,A:OUTJ,A:NEXT:NEXT:CLOSE"
+          },
+          {
+            "match": "40 POPA:IFA<>0THENPOPIN,L,E,S:IFS>ETHEN110ELSE\n70",
+            "replacement": "40 POPA:IFA<>0THENPOPIN,L,E,S:IFS>ETHEN110ELSE70"
+          },
+          {
+            "match": "50 LOCATE0,11:A$=\"START CHR NO.(HEX):\":GOSUB140\n:S=VAL(\"&H\"+B$):LOCATE0,12:A$=\" END  CHR NO.(H",
+            "replacement": "50 LOCATE0,11:A$=\"START CHR NO.(HEX):\":GOSUB140:S=VAL(\"&H\"+B$):LOCATE0,12:A$=\" END  CHR NO.(H"
+          },
+          {
+            "match": "50 LOCATE0,11:A$=\"START CHR NO.(HEX):\":GOSUB140:S=VAL(\"&H\"+B$):LOCATE0,12:A$=\" END  CHR NO.(H\nEX):\":GOSUB140:E=VAL(\"&H\"+B$):IFS<128ORS>223OR",
+            "replacement": "50 LOCATE0,11:A$=\"START CHR NO.(HEX):\":GOSUB140:S=VAL(\"&H\"+B$):LOCATE0,12:A$=\" END  CHR NO.(HEX):\":GOSUB140:E=VAL(\"&H\"+B$):IFS<128ORS>223OR"
+          },
+          {
+            "match": "50 LOCATE0,11:A$=\"START CHR NO.(HEX):\":GOSUB140:S=VAL(\"&H\"+B$):LOCATE0,12:A$=\" END  CHR NO.(HEX):\":GOSUB140:E=VAL(\"&H\"+B$):IFS<128ORS>223OR\nE<128ORE>223ORS>ETHENLOCATE0,10:PRINTCHR$(26):",
+            "replacement": "50 LOCATE0,11:A$=\"START CHR NO.(HEX):\":GOSUB140:S=VAL(\"&H\"+B$):LOCATE0,12:A$=\" END  CHR NO.(HEX):\":GOSUB140:E=VAL(\"&H\"+B$):IFS<128ORS>223ORE<128ORE>223ORS>ETHENLOCATE0,10:PRINTCHR$(26):"
+          },
+          {
+            "match": "50 LOCATE0,11:A$=\"START CHR NO.(HEX):\":GOSUB140:S=VAL(\"&H\"+B$):LOCATE0,12:A$=\" END  CHR NO.(HEX):\":GOSUB140:E=VAL(\"&H\"+B$):IFS<128ORS>223ORE<128ORE>223ORS>ETHENLOCATE0,10:PRINTCHR$(26):\nGOTO50",
+            "replacement": "50 LOCATE0,11:A$=\"START CHR NO.(HEX):\":GOSUB140:S=VAL(\"&H\"+B$):LOCATE0,12:A$=\" END  CHR NO.(HEX):\":GOSUB140:E=VAL(\"&H\"+B$):IFS<128ORS>223ORE<128ORE>223ORS>ETHENLOCATE0,10:PRINTCHR$(26):GOTO50"
+          },
+          {
+            "match": "60 LOCATE0,11:A$=\"LINE-NUMBER (500~65535):\":GO\nSUB140:L=VAL(B$):LOCATE0,12:A$=\"INCREMENT(1~):",
+            "replacement": "60 LOCATE0,11:A$=\"LINE-NUMBER (500~65535):\":GOSUB140:L=VAL(B$):LOCATE0,12:A$=\"INCREMENT(1~):"
+          },
+          {
+            "match": "60 LOCATE0,11:A$=\"LINE-NUMBER (500~65535):\":GOSUB140:L=VAL(B$):LOCATE0,12:A$=\"INCREMENT(1~):\n\"::GOSUB140:IN=VAL(B$):IFL<500ORL>65535!ORIN*(",
+            "replacement": "60 LOCATE0,11:A$=\"LINE-NUMBER (500~65535):\":GOSUB140:L=VAL(B$):LOCATE0,12:A$=\"INCREMENT(1~):\"::GOSUB140:IN=VAL(B$):IFL<500ORL>65535!ORIN*("
+          },
+          {
+            "match": "60 LOCATE0,11:A$=\"LINE-NUMBER (500~65535):\":GOSUB140:L=VAL(B$):LOCATE0,12:A$=\"INCREMENT(1~):\"::GOSUB140:IN=VAL(B$):IFL<500ORL>65535!ORIN*(\nE-S)+L>65535!ORIN<1THEN60",
+            "replacement": "60 LOCATE0,11:A$=\"LINE-NUMBER (500~65535):\":GOSUB140:L=VAL(B$):LOCATE0,12:A$=\"INCREMENT(1~):\"::GOSUB140:IN=VAL(B$):IFL<500ORL>65535!ORIN*(E-S)+L>65535!ORIN<1THEN60"
+          },
+          {
+            "match": "70 LOCATE0,11:PRINTCHR$(26);L;\"DATA\";STR$(S);\"\n,\";:A=&H1000+(S-128)*16",
+            "replacement": "70 LOCATE0,11:PRINTCHR$(26);L;\"DATA\";STR$(S);\",\";:A=&H1000+(S-128)*16"
+          },
+          {
+            "match": "80 FORI=ATOA+11:PRINTHEX$(INP(I));\",\";:OUTI,25\n6+(NOTINP(I)):NEXT:PRINTCHR$(8);",
+            "replacement": "80 FORI=ATOA+11:PRINTHEX$(INP(I));\",\";:OUTI,256+(NOTINP(I)):NEXT:PRINTCHR$(8);"
+          },
+          {
+            "match": "90 FORI=ATOA+11:OUTI,256+(NOTINP(I)):NEXT:S=S+\n1:L=L+IN:PUSHS,E,L,IN,1",
+            "replacement": "90 FORI=ATOA+11:OUTI,256+(NOTINP(I)):NEXT:S=S+1:L=L+IN:PUSHS,E,L,IN,1"
+          },
+          {
+            "match": "100 LOCATE0,10:KEY0,CHR$(13)+\"GOTO40\"+CHR$(13)\n:END",
+            "replacement": "100 LOCATE0,10:KEY0,CHR$(13)+\"GOTO40\"+CHR$(13):END"
+          },
+          {
+            "match": "110 LOCATE0,11:PRINT\"FUNCTION COMPLETE !!\";CHR\n$(26):END",
+            "replacement": "110 LOCATE0,11:PRINT\"FUNCTION COMPLETE !!\";CHR$(26):END"
+          },
+          {
+            "match": "120 LOCATE1,2:PRINT\"Low : 0123456789ABCDEF\":FO\nRI=1TO4:LOCATE1,I+4:PRINTMID$(\"High\",I,1):NEXT",
+            "replacement": "120 LOCATE1,2:PRINT\"Low : 0123456789ABCDEF\":FORI=1TO4:LOCATE1,I+4:PRINTMID$(\"High\",I,1):NEXT"
+          },
+          {
+            "match": "120 LOCATE1,2:PRINT\"Low : 0123456789ABCDEF\":FORI=1TO4:LOCATE1,I+4:PRINTMID$(\"High\",I,1):NEXT\n:FORI=1TO6:LOCATE4,3+I:PRINTMID$(\"89ABCD\",I,1)",
+            "replacement": "120 LOCATE1,2:PRINT\"Low : 0123456789ABCDEF\":FORI=1TO4:LOCATE1,I+4:PRINTMID$(\"High\",I,1):NEXT:FORI=1TO6:LOCATE4,3+I:PRINTMID$(\"89ABCD\",I,1)"
+          },
+          {
+            "match": "120 LOCATE1,2:PRINT\"Low : 0123456789ABCDEF\":FORI=1TO4:LOCATE1,I+4:PRINTMID$(\"High\",I,1):NEXT:FORI=1TO6:LOCATE4,3+I:PRINTMID$(\"89ABCD\",I,1)\n;\":\":NEXT:LOCATE1,3:PRINT\"----+\";STRING$(17,45",
+            "replacement": "120 LOCATE1,2:PRINT\"Low : 0123456789ABCDEF\":FORI=1TO4:LOCATE1,I+4:PRINTMID$(\"High\",I,1):NEXT:FORI=1TO6:LOCATE4,3+I:PRINTMID$(\"89ABCD\",I,1);\":\":NEXT:LOCATE1,3:PRINT\"----+\";STRING$(17,45"
+          },
+          {
+            "match": "120 LOCATE1,2:PRINT\"Low : 0123456789ABCDEF\":FORI=1TO4:LOCATE1,I+4:PRINTMID$(\"High\",I,1):NEXT:FORI=1TO6:LOCATE4,3+I:PRINTMID$(\"89ABCD\",I,1);\":\":NEXT:LOCATE1,3:PRINT\"----+\";STRING$(17,45\n)",
+            "replacement": "120 LOCATE1,2:PRINT\"Low : 0123456789ABCDEF\":FORI=1TO4:LOCATE1,I+4:PRINTMID$(\"High\",I,1):NEXT:FORI=1TO6:LOCATE4,3+I:PRINTMID$(\"89ABCD\",I,1);\":\":NEXT:LOCATE1,3:PRINT\"----+\";STRING$(17,45)"
+          },
+          {
+            "match": "130 B=4:FORI=128TO223STEP16:A=7:FORJ=ITOI+15:L\nOCATEA,B:PRINTCHR$(J):A=A+1:NEXT:B=B+1:NEXT:RE",
+            "replacement": "130 B=4:FORI=128TO223STEP16:A=7:FORJ=ITOI+15:LOCATEA,B:PRINTCHR$(J):A=A+1:NEXT:B=B+1:NEXT:RE"
+          },
+          {
+            "match": "130 B=4:FORI=128TO223STEP16:A=7:FORJ=ITOI+15:LOCATEA,B:PRINTCHR$(J):A=A+1:NEXT:B=B+1:NEXT:RE\nTURN",
+            "replacement": "130 B=4:FORI=128TO223STEP16:A=7:FORJ=ITOI+15:LOCATEA,B:PRINTCHR$(J):A=A+1:NEXT:B=B+1:NEXT:RETURN"
+          },
+          {
+            "match": "150 A$=INKEY$(1):IFA$=CHR$(8)THENIFB$<>\"\"THENB\n$=LEFT$(B$,LEN(B$)-1):GOTO170ELSE150ELSEIFA$=C",
+            "replacement": "150 A$=INKEY$(1):IFA$=CHR$(8)THENIFB$<>\"\"THENB$=LEFT$(B$,LEN(B$)-1):GOTO170ELSE150ELSEIFA$=C"
+          },
+          {
+            "match": "150 A$=INKEY$(1):IFA$=CHR$(8)THENIFB$<>\"\"THENB$=LEFT$(B$,LEN(B$)-1):GOTO170ELSE150ELSEIFA$=C\nHR$(13)THENWHILELEFT$(B$,1)=\" \":B$=RIGHT$(B$,L",
+            "replacement": "150 A$=INKEY$(1):IFA$=CHR$(8)THENIFB$<>\"\"THENB$=LEFT$(B$,LEN(B$)-1):GOTO170ELSE150ELSEIFA$=CHR$(13)THENWHILELEFT$(B$,1)=\" \":B$=RIGHT$(B$,L"
+          },
+          {
+            "match": "150 A$=INKEY$(1):IFA$=CHR$(8)THENIFB$<>\"\"THENB$=LEFT$(B$,LEN(B$)-1):GOTO170ELSE150ELSEIFA$=CHR$(13)THENWHILELEFT$(B$,1)=\" \":B$=RIGHT$(B$,L\nEN(B$)-1):WEND:RETURN",
+            "replacement": "150 A$=INKEY$(1):IFA$=CHR$(8)THENIFB$<>\"\"THENB$=LEFT$(B$,LEN(B$)-1):GOTO170ELSE150ELSEIFA$=CHR$(13)THENWHILELEFT$(B$,1)=\" \":B$=RIGHT$(B$,LEN(B$)-1):WEND:RETURN"
+          },
+          {
+            "match": "160 IFA$>CHR$(31)ANDPOS(0)<31THENB$=B$+A$ELSE1\n50",
+            "replacement": "160 IFA$>CHR$(31)ANDPOS(0)<31THENB$=B$+A$ELSE150"
+          },
+          {
+            "match": "190 A$=\"\":READA:FORI=1TO12:READB$:A$=A$+CHR$(V\nAL(\"&H\"+B$)):NEXT:DEFCHR$(A)=A$:IFA=BTHENENDEL",
+            "replacement": "190 A$=\"\":READA:FORI=1TO12:READB$:A$=A$+CHR$(VAL(\"&H\"+B$)):NEXT:DEFCHR$(A)=A$:IFA=BTHENENDEL"
+          },
+          {
+            "match": "190 A$=\"\":READA:FORI=1TO12:READB$:A$=A$+CHR$(VAL(\"&H\"+B$)):NEXT:DEFCHR$(A)=A$:IFA=BTHENENDEL\nSE180",
+            "replacement": "190 A$=\"\":READA:FORI=1TO12:READB$:A$=A$+CHR$(VAL(\"&H\"+B$)):NEXT:DEFCHR$(A)=A$:IFA=BTHENENDELSE180"
+          },
+          {
+            "match": "200 POKE&HAD6,&H60,1:POKE&HAE6,&H60,&H9:POKE&H\n9FC,&H80,6:RETURN",
+            "replacement": "200 POKE&HAD6,&H60,1:POKE&HAE6,&H60,&H9:POKE&H9FC,&H80,6:RETURN"
+          }
+        ]
+      }
+    },
+    "0007": {
+      "p212-screen1": {
+        "blocks": [
+          "p212-screen1"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p212-screen2": {
+        "blocks": [
+          "p212-screen2"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p213-boot-example": {
+        "blocks": [
+          "p213-boot-example"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "30 GET H$: IF H$<>\"Y\"\n   AND H$<>\"N\" GOTO 30",
+            "replacement": "30 GET H$: IF H$<>\"Y\" AND H$<>\"N\" GOTO 30"
+          }
+        ]
+      },
+      "p213-check-example": {
+        "blocks": [
+          "p213-check-example"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "70 X = 0: FOR I = 1 TO 67:\n   READ J: X = X + J:",
+            "replacement": "70 X = 0: FOR I = 1 TO 67: READ J: X = X + J:"
+          },
+          {
+            "match": "70 X = 0: FOR I = 1 TO 67: READ J: X = X + J:\n   NEXT: ?X: END",
+            "replacement": "70 X = 0: FOR I = 1 TO 67: READ J: X = X + J: NEXT: ?X: END"
+          }
+        ]
+      },
+      "p214-function-example": {
+        "blocks": [
+          "p214-function-example"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "list1": {
+        "blocks": [
+          "p214-list1-left",
+          "p214-list1-right",
+          "p215-list1-tail"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "220 IF B = 23 THEN FOR T = 1 TO 5:V = T: IF FN\n    SC(5) = 160 THEN NEXT T",
+            "replacement": "220 IF B = 23 THEN FOR T = 1 TO 5:V = T: IF FN SC(5) = 160 THEN NEXT T"
+          },
+          {
+            "match": "270 IF T > 2 THEN VTAB 1: POKE 35,T - 1: CALL -\n    958: POKE 35,24: VTAB T - 2: HTAB 21 - ( LEN",
+            "replacement": "270 IF T > 2 THEN VTAB 1: POKE 35,T - 1: CALL - 958: POKE 35,24: VTAB T - 2: HTAB 21 - ( LEN"
+          },
+          {
+            "match": "270 IF T > 2 THEN VTAB 1: POKE 35,T - 1: CALL - 958: POKE 35,24: VTAB T - 2: HTAB 21 - ( LEN\n    (A$) / 2): INVERSE : PRINT A$: NORMAL",
+            "replacement": "270 IF T > 2 THEN VTAB 1: POKE 35,T - 1: CALL - 958: POKE 35,24: VTAB T - 2: HTAB 21 - ( LEN (A$) / 2): INVERSE : PRINT A$: NORMAL"
+          },
+          {
+            "match": "280 IF T < = 2 THEN A$ = LEFT$ (A$,23):A$ =\n    MID$ (SP$,1, INT ((23 - LEN (A$)) / 2)) +",
+            "replacement": "280 IF T < = 2 THEN A$ = LEFT$ (A$,23):A$ = MID$ (SP$,1, INT ((23 - LEN (A$)) / 2)) +"
+          },
+          {
+            "match": "280 IF T < = 2 THEN A$ = LEFT$ (A$,23):A$ = MID$ (SP$,1, INT ((23 - LEN (A$)) / 2)) +\n    A$ + SP$: INVERSE : FOR I = 1 TO 23: VTAB I:",
+            "replacement": "280 IF T < = 2 THEN A$ = LEFT$ (A$,23):A$ = MID$ (SP$,1, INT ((23 - LEN (A$)) / 2)) + A$ + SP$: INVERSE : FOR I = 1 TO 23: VTAB I:"
+          },
+          {
+            "match": "280 IF T < = 2 THEN A$ = LEFT$ (A$,23):A$ = MID$ (SP$,1, INT ((23 - LEN (A$)) / 2)) + A$ + SP$: INVERSE : FOR I = 1 TO 23: VTAB I:\n    HTAB 38: PRINT \" \"; MID$ (A$,I,1);\" \";: NEXT",
+            "replacement": "280 IF T < = 2 THEN A$ = LEFT$ (A$,23):A$ = MID$ (SP$,1, INT ((23 - LEN (A$)) / 2)) + A$ + SP$: INVERSE : FOR I = 1 TO 23: VTAB I: HTAB 38: PRINT \" \"; MID$ (A$,I,1);\" \";: NEXT"
+          },
+          {
+            "match": "280 IF T < = 2 THEN A$ = LEFT$ (A$,23):A$ = MID$ (SP$,1, INT ((23 - LEN (A$)) / 2)) + A$ + SP$: INVERSE : FOR I = 1 TO 23: VTAB I: HTAB 38: PRINT \" \"; MID$ (A$,I,1);\" \";: NEXT\n    : NORMAL",
+            "replacement": "280 IF T < = 2 THEN A$ = LEFT$ (A$,23):A$ = MID$ (SP$,1, INT ((23 - LEN (A$)) / 2)) + A$ + SP$: INVERSE : FOR I = 1 TO 23: VTAB I: HTAB 38: PRINT \" \"; MID$ (A$,I,1);\" \";: NEXT : NORMAL"
+          },
+          {
+            "match": "330    PRINT CHR$ (I + ASC (\"A\"));: NORMAL :\n       PRINT \"] \"",
+            "replacement": "330    PRINT CHR$ (I + ASC (\"A\"));: NORMAL : PRINT \"] \""
+          },
+          {
+            "match": "420 PRINT \"PICK ONE (OR \";: INVERSE : PRINT \"X\";:\n    NORMAL : PRINT \" TO EXIT) ->\";",
+            "replacement": "420 PRINT \"PICK ONE (OR \";: INVERSE : PRINT \"X\";: NORMAL : PRINT \" TO EXIT) ->\";"
+          },
+          {
+            "match": "430 GET H$: IF H$ = \"X\" THEN PRINT \"EXIT\";: VTAB\n    23: NEW",
+            "replacement": "430 GET H$: IF H$ = \"X\" THEN PRINT \"EXIT\";: VTAB 23: NEW"
+          },
+          {
+            "match": "440 IF H$ < \"A\" OR H$ > CHR$ (B - T + ASC\n    (\"A\")) GOTO 430",
+            "replacement": "440 IF H$ < \"A\" OR H$ > CHR$ (B - T + ASC (\"A\")) GOTO 430"
+          },
+          {
+            "match": "610 REM FIND OUT HOW LONG NAME IS BY CHECKING\n    BACKWARDS FROM RIGHT SCREEN EDGE",
+            "replacement": "610 REM FIND OUT HOW LONG NAME IS BY CHECKING BACKWARDS FROM RIGHT SCREEN EDGE"
+          },
+          {
+            "match": "620 V = R: FOR E = 37 TO 9 STEP - 1: IF CHR$ (\n    FN SC(E) - 128) = \" \" THEN NEXT E",
+            "replacement": "620 V = R: FOR E = 37 TO 9 STEP - 1: IF CHR$ ( FN SC(E) - 128) = \" \" THEN NEXT E"
+          },
+          {
+            "match": "710 IF R > 1 THEN FOR I = 1 TO R - 1: VTAB I:\n    CALL - 868: NEXT",
+            "replacement": "710 IF R > 1 THEN FOR I = 1 TO R - 1: VTAB I: CALL - 868: NEXT"
+          },
+          {
+            "match": "1010 DEF FN SC(H) = PEEK (1024 + 128 * (V - 1)\n     - 984 * INT ((V - 1) / 8) + H - 1)",
+            "replacement": "1010 DEF FN SC(H) = PEEK (1024 + 128 * (V - 1) - 984 * INT ((V - 1) / 8) + H - 1)"
+          }
+        ]
+      },
+      "list2": {
+        "blocks": [
+          "p215-list2-left",
+          "p215-list2-middle",
+          "p215-list2-right"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
     "0018": {
       "delete-code": {
         "blocks": [
