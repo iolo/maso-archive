@@ -672,7 +672,14 @@
         "items": [
           "concat2a-1"
         ],
-        "format": "mac"
+        "format": "mac",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": ";ACCEPT ,PUTCHR AND CRLF\n;\n        .Z80\n;\n        PUBLIC  ACCEPT\n        PUBLIC  PUTCHR\n        PUBLIC  INBUF\n;\nBDOS    EQU     5\nINSTR   EQU     10\nOUTCHR  EQU     2\n;\nACCEPT: LD      C,INSTR     ;USE BDOS FCN # 10 TO INPUT STRING\n        CALL    BDOS        ;WE ASSUME CALLER HAS LOADED DE\n        LD      DE,0        ;ZERO OUT DE PAIR\n        LD      HL,INBUF+1  ;POINT TO CHAR COUNT OF INBUF\n        LD      E,(HL)      ;PUT CHAR COUNT IN E\n        LD      HL,INBUF+2  ;POINT TO START OF INBUF TEXT\n        ADD     HL,DE       ;DISPLACE POINTER TO END OF INBUF\n        LD      B,SUFCNT    ;NUMBER OF CHARACTERS IN SUFFIX\n        LD      DE,SUFFIX   ;POINTER TO SUFFIX TEXT\nMVBYTE: LD      A,(DE)\n        LD      (HL),A      ;STORE IT AT END OF INBUF\n        INC     HL          ;BUMP INBUF POINTER\n        INC     DE          ;BUMP SUFFIX POINTER\n        DEC     B           ;DECREMENT SUFFIX COUNT\n        JP      NZ,MVBYTE   ;LOOP IF NOT ZERO\n        CALL    CRLF        ;SEND CR/LF TO CONSOLE\n        RET\n;\nPUTCHR: LD      C,OUTCHR    ;BDOS FCN # 2\n        LD      E,A         ;MOVE OUR CHAR FROM A TO E\n        CALL    BDOS\n        RET\n;\nCRLF:   LD      A,0DH       ;ASCII CODE FOR CR\n        CALL    PUTCHR\n        LD      A,0AH       ;ASCII FOR LP\n        CALL    PUTCHR\n        RET\n;\nINBUF:  DEFB    0FFH       ;FIRST BYTE=MAX BUFFER SIZE\n        DEFS    256        ;SAVE 256 MORE BYTES FOR INBUF\nSUFFIX: DEFB    ' !!! $'\n;\nSUFCNT  EQU     6          ;COULD BE WRITTEN AS $-SUFFIX\n        END",
+            "reason": "The BDOS routines place each instruction on its own row. CRLF loads each character and calls PUTCHR separately. INBUF has distinct DEFB and DEFS directives."
+          }
+        ]
       },
       "sample-assembler-listing": {
         "block": "object-labels",

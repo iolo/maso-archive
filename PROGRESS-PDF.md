@@ -6637,3 +6637,9 @@ breaks. The ASCII table spans many source rows, but each AscScr call
 has its own closed argument list. The table separators invoke Line 67,
 and the calculator screen uses separate DB and DS directives. The June
 reader article projections regenerated exactly.
+
+December 1985 article 0042, concat2.mac, and August 1987 article
+0036, hangule.inc. Keep the instruction and data rows in the BDOS
+module and the comment and statement rows in the Turbo BASIC include.
+The unusually far-indented Exit Sub is the body of a multiline IF
+closed by End If. Both volumes' reader projections regenerated exactly.

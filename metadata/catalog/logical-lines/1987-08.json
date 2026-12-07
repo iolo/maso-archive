@@ -1131,7 +1131,14 @@
         "items": [
           "nine"
         ],
-        "format": "inc"
+        "format": "inc",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "' *------------------------------------------------------------------------*\n' |   Hangule  OutPut.Input Module.Subroutine  ( $Include File )           |\n' |      Main Routine is  Assembley ( Hangule.Bin  . HanInp.Bin )          |\n' |      Han$             = OutPut Hangule String.                         |\n' |      Cursor.Row%      = Display Situation Row Position.                |\n' |      Cursor.Column%   = Display Situation Column Position.             |\n' |      Attr%            = Display Attribute.                             |\n' |   Call Hangule.Display (Han$,Cursor.Row%,Cursor.Column%,Attr%)          |\n' |                                                                        |\n' |      Inp.Row%         = Input Location Row Value.                      |\n' |      Inp.Column%      = Input Location Column Value.                   |\n' |      Inp.Size%        = Input String Length.                           |\n' |   Hangule.Inp$ = FnHangule.Input$(Inp.Row%,Inp.Column%,Inp.Size%)       |\n' |                                                                        |\n' |   Programming By 1987.6.24       Jang   Suck  Woen.                    |\n' *------------------------------------------------------------------------*\nDef FnHangule.Inp$(Inp.Row%,Inp.Column%,Inp.Size%)\n    Local  Hangule.Input.String$,Agur$\n    If Inp.Size% > 240% or Inp.Row% > 25% or Inp.Column% > 80% Then\n       FnHangule.Inp$ = \"\"\n       Exit Def\n    End If\n    Hangule.Input.String$ = Space$(Inp.Size%+4)\n    Agur$ = Right$(\"00\"+Hex$(Inp.Row%-1),2) + Right$(\"00\"+Hex$(Inp.Column%-1),2)\n    Reg 1,&h0200 : Reg 4,Val(\"&h\"+Agur$) : Reg 2,&h0000\n    Call Interrupt &h10\n    Call Hangule.Input.Asm(Hangule.Input.String$)\n    Hangule.Input.String$ = Mid$(Hangule.Input.String$,3)\n    If Instr(Hangule.Input.String$,Chr$(13)) Then\n       Mid$(Hangule.Input.String$,Instr(Hangule.Input.String$,Chr$(13)),1) = \" \"\n    End If\n    FnHangule.Inp$ = Left$(Hangule.Input.String$,Inp.Size%)\nEnd Def\n\nSub Hangule.Display(Han$,Cursor.Row%,Cursor.Column%,Attr%)\n    Local  Position%\n    Position% = (((Cursor.Row%-1) * 80) + (Cursor.Column%-1)) * 2\n    If Position% > 4000 or Han$=\"\" or Len(Han$) > 2000 Then\n                                                            Exit Sub\n    End If\n    Call Hangule.Asm(Han$,Position%,Attr%)\nEnd Sub\n\nSub Hangule.Mode(Mode.Value%)\n    If Mode.Value% <> 0 Then\n        Reg 1,&h0012 : Call Interrupt &h10\n    Else\n        Reg 1,&h0002 : Call Interrupt &h10\n    End If\nEnd Sub\n\nSub Hangule.Asm INLINE\n    $INLINE \"B:HANGULE.BIN\"\nEnd Sub\n\nSub Hangule.Input.Asm INLINE\n    $INLINE \"B:HANINP.BIN\"\nEnd Sub",
+            "reason": "Each banner row opens with an apostrophe. The deeply indented Exit Sub is the body of a block IF with a separate End If. Both INLINE routines keep their binary filename on the directive row."
+          }
+        ]
       },
       "HANSAMBO": {
         "items": [
