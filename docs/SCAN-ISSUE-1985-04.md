@@ -77,3 +77,15 @@ separate transcripts. Every exported BASIC listing in this batch has
 strictly increasing line numbers. All 23 files matched their generated
 reader text byte for byte. The remaining articles and browser clipboard
 checks are pending.
+
+### CP/M examples, graphics, function keys and grade processing
+
+Six articles add 28 downloads. The CP/M examples retain their prompts
+and output. The left and right graphics routines have 113 and 115
+assembly statements. The function-key source has 367 numbered source
+rows and 61 object-byte continuations, which remain in the archived
+printout. The PEEK/POKE grade program spans eight page regions and
+Hungry Pacman spans six. Each forms one increasing sequence of BASIC
+line numbers. Three REM title boxes in the other grade-processing
+article retain their displayed rows. Their source spacing and line
+encoding remain Uncertain. All 51 downloads matched their reader text.

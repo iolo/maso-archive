@@ -79,6 +79,104 @@
         "format": "bas"
       }
     },
+    "0021": {
+      "ex1": {
+        "items": [
+          "ex1-1"
+        ],
+        "format": "txt"
+      },
+      "ex2": {
+        "items": [
+          "ex2-1"
+        ],
+        "format": "txt"
+      },
+      "prog1": {
+        "items": [
+          "prog1-1"
+        ],
+        "format": "txt"
+      },
+      "ex3": {
+        "items": [
+          "ex3-1"
+        ],
+        "format": "txt"
+      },
+      "ex4": {
+        "items": [
+          "ex4-1"
+        ],
+        "format": "txt"
+      },
+      "ex5": {
+        "items": [
+          "ex5-1"
+        ],
+        "format": "txt"
+      },
+      "prog2": {
+        "items": [
+          "prog2-1"
+        ],
+        "format": "txt"
+      },
+      "ex6": {
+        "items": [
+          "ex6-1"
+        ],
+        "format": "txt"
+      },
+      "ex7": {
+        "items": [
+          "ex7-1"
+        ],
+        "format": "txt"
+      },
+      "ex8": {
+        "items": [
+          "ex8-1"
+        ],
+        "format": "txt"
+      },
+      "ex9": {
+        "items": [
+          "ex9-1"
+        ],
+        "format": "txt"
+      },
+      "prog3": {
+        "items": [
+          "prog3-1"
+        ],
+        "format": "txt"
+      },
+      "prog4": {
+        "items": [
+          "prog4-1"
+        ],
+        "format": "txt"
+      },
+      "prog5": {
+        "items": [
+          "prog5-1"
+        ],
+        "format": "txt"
+      },
+      "ex10": {
+        "items": [
+          "ex10-1"
+        ],
+        "format": "txt"
+      },
+      "prog6": {
+        "items": [
+          "prog6-1"
+        ],
+        "format": "txt"
+      }
+    },
     "0022": {
       "normal-list": {
         "items": [
@@ -182,6 +280,164 @@
           "commands-1"
         ],
         "format": "txt"
+      }
+    },
+    "0033": {
+      "left": {
+        "items": [
+          "left-start-1",
+          "left-next-1",
+          "left-main-1",
+          "left-end-1"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "first": 1,
+          "rows": 113,
+          "prefix": "(?P<ordinal>\\d{4}) [0-9A-F]{4}(?: [0-9A-F]{2,8}(?= |$))?",
+          "source_column": 17
+        }
+      },
+      "right": {
+        "items": [
+          "right-start-1",
+          "right-main-1",
+          "right-end-1"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "first": 1,
+          "rows": 115,
+          "prefix": "(?P<ordinal>\\d{4}) [0-9A-F]{4}(?: [0-9A-F]{2,8}(?= |$))?",
+          "source_column": 17
+        }
+      },
+      "dump": {
+        "items": [
+          "dump-a-1",
+          "dump-b-1",
+          "dump-c-1"
+        ],
+        "format": "txt"
+      },
+      "demo": {
+        "items": [
+          "demo-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0038": {
+      "function-keys": {
+        "items": [
+          "key-a-1",
+          "key-b-1",
+          "key-c-1",
+          "key-d-1",
+          "key-e-1",
+          "key-f-1",
+          "key-g-1",
+          "key-h-1"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "first": 0,
+          "rows": 367,
+          "prefix": "(?P<ordinal>\\d{4}) [0-9A-F]{4}(?: [0-9A-F]{2,8}(?= |$))?",
+          "source_column": 19,
+          "object_continuations": 61
+        },
+        "omit_rows": [
+          "E LNUM ADRS OBJECT    SOURCE STATEMENT"
+        ]
+      }
+    },
+    "0041": {
+      "menu": {
+        "items": [
+          "menu-code-1"
+        ],
+        "format": "bas"
+      },
+      "init": {
+        "items": [
+          "init-code-1"
+        ],
+        "format": "bas"
+      },
+      "name": {
+        "items": [
+          "name-code-a-1",
+          "name-code-b-1"
+        ],
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "100 REM **************\n        *            *",
+            "reason": "Printed REM title box. Original spacing and line encoding are uncertain. Preserve its displayed rows."
+          }
+        ]
+      },
+      "score": {
+        "items": [
+          "score-code-a-1",
+          "score-code-b-1",
+          "score-code-c-1",
+          "score-code-d-1"
+        ],
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "100 REM **************\n        *            *",
+            "reason": "Printed REM title box. Original spacing and line encoding are uncertain. Preserve its displayed rows."
+          }
+        ]
+      },
+      "edit": {
+        "items": [
+          "edit-code-a-1",
+          "edit-code-b-1",
+          "edit-code-c-1",
+          "edit-code-d-1"
+        ],
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "100 REM *************\n        *           *",
+            "reason": "Printed REM title box. Original spacing and line encoding are uncertain. Preserve its displayed rows."
+          }
+        ]
+      }
+    },
+    "0042": {
+      "grade-processing": {
+        "items": [
+          "program194-1",
+          "program195-1",
+          "program196-1",
+          "program197-1",
+          "program198-1",
+          "program199-1",
+          "program200-1",
+          "program201-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0046": {
+      "hungry-pacman": {
+        "items": [
+          "listing-1-1",
+          "listing-2-1",
+          "listing-3-1",
+          "listing-4-1",
+          "listing-5-1",
+          "listing-6-1"
+        ],
+        "format": "bas"
       }
     }
   }
