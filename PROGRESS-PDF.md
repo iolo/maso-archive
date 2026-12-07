@@ -10904,3 +10904,9 @@ and its second segment supplies the block and byte range for the
 continuation. The 24 breaks with ambiguous glyphs or display spacing
 retain their Uncertain decisions. All 478 indexed BASIC comparisons
 passed.
+
+June 1984 article 0018, List 1. The two HPLOT continuations complete
+statements 40 and 60. Their source rows are 6–7 and 9–10 in archived
+region p114r01. Replaying the selected block range (rows 3–13)
+reproduced all nine export rows, with eight Keep boundaries between
+numbered statements. All 478 indexed BASIC comparisons passed.

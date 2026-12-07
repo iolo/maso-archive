@@ -1038,11 +1038,16 @@ def indexed_block_joins(archive, corrections, spec, exported):
     ids = []
     positions = []
     parts = []
-    for block in spec['blocks']:
+    selected = [spec['block']] if 'block' in spec else spec['blocks']
+    for block in selected:
         if block not in blocks:
             return []
-        start = offsets[block]
-        for line in blocks[block].splitlines(keepends=True):
+        lines = blocks[block].splitlines(keepends=True)
+        first, last = spec.get('rows', (1, len(lines)))
+        if not 1 <= first <= last <= len(lines):
+            return []
+        start = offsets[block] + sum(len(line.encode()) for line in lines[:first - 1])
+        for line in lines[first - 1:last]:
             end = start + len(line.encode())
             item = indexed.get(start)
             if not item or item[0] != end or not line.endswith('\n'):
@@ -1377,7 +1382,7 @@ def indexed_basic_inventory(folder):
                 joins = []
                 if index == 'logical_listing_line_index' and isinstance(boundaries, dict):
                     joins = indexed_join_locations(archive, corrections, groups, rows, boundaries, path.read_text(), spec, recipes)
-                if spec.get('blocks') and spec.get('joins') and not joins:
+                if (spec.get('blocks') or spec.get('block')) and spec.get('joins') and not joins:
                     joins = indexed_block_joins(archive, corrections, spec, path.read_text())
                 yield dict(volume=volume, article=article, medium='pdf', group=group, indexed_groups=groups, index=index,
                            indexed_joins=joins,
