@@ -286,6 +286,22 @@ def assembler_source(text, units):
 
 
 def indexed_fortran_source(text, corrections, block):
+    if 'fortran_physical_source_index' in corrections:
+        rows = [r for r in corrections['fortran_physical_source_index']
+                if r['physical_source_row']['block_id'] == block]
+        if text.splitlines() != [r['physical_source_row']['transcription_excerpt'] for r in rows]:
+            raise ValueError(f'FORTRAN printout differs from indexed source: {block}')
+        lines = []
+        for ordinal, row in enumerate(rows, 1):
+            if ordinal != row['source_ordinal']:
+                raise ValueError(f'Unexpected FORTRAN source ordinal: {block}/{ordinal}')
+            label = row['label']
+            if row['source_blank']:
+                lines.append('')
+            else:
+                prefix = label.ljust(5) if label == '*' else label.rjust(5)
+                lines.append(prefix + (row['continuation'] or ' ') + row['source_text'])
+        return '\n'.join(lines) + '\n'
     rows = [r for r in corrections['fortran_physical_row_index'] if r['block_id'] == block]
     if [r['transcription_excerpt'] for r in rows] != text.splitlines():
         raise ValueError(f'FORTRAN printout differs from indexed rows: {block}')

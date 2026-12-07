@@ -2205,6 +2205,94 @@
         "joins": []
       }
     },
+    "0041": {
+      "basic1a": {
+        "blocks": [
+          "basic1a"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "output1": {
+        "blocks": [
+          "output1"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-header2": {
+        "blocks": [
+          "fortran-header2"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "fortran2a": {
+        "blocks": [
+          "fortran2a"
+        ],
+        "format": "f",
+        "joins": [],
+        "indexed_fortran": true
+      },
+      "compiler-report2": {
+        "blocks": [
+          "compiler-report2"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "output2": {
+        "blocks": [
+          "output2"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "basic3a": {
+        "blocks": [
+          "basic3a"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "output3": {
+        "blocks": [
+          "output3"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-header4": {
+        "blocks": [
+          "fortran-header4"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "fortran4a": {
+        "blocks": [
+          "fortran4a"
+        ],
+        "format": "f",
+        "joins": [],
+        "indexed_fortran": true
+      },
+      "compiler-report4": {
+        "blocks": [
+          "compiler-report4"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "output4": {
+        "blocks": [
+          "output4"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
     "0042": {
       "code1": {
         "blocks": [
