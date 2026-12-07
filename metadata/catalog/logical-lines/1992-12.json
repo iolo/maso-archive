@@ -379,8 +379,8 @@
           },
           {
             "decision": "Join",
-            "match": "        if(c<=0 || c>99)\n          { c=get_string(infile,dat);\n            if(c==EOF){ farfree((void far *)pp);\nreturn(NULL); }",
-            "replacement": "        if(c<=0 || c>99)\n          { c=get_string(infile,dat);\n            if(c==EOF){ farfree((void far *)pp); return(NULL); }",
+            "match": "        c=get_word(infile,dat,' ');\n        if(c==EOF){ farfree((void far *)pp); return(NULL); }\n        if(c=='\\n') continue;\n        c=atoi((char *)dat);\n        if(c<=0 || c>99)\n          { c=get_string(infile,dat);\n            if(c==EOF){ farfree((void far *)pp);\nreturn(NULL); }\n            continue;\n          }\n        else member_no=c;",
+            "replacement": "        c=get_word(infile,dat,' ');\n        if(c==EOF){ farfree((void far *)pp); return(NULL); }\n        if(c=='\\n') continue;\n        c=atoi((char *)dat);\n        if(c<=0 || c>99)\n          { c=get_string(infile,dat);\n            if(c==EOF){ farfree((void far *)pp); return(NULL); }\n            continue;\n          }\n        else member_no=c;",
             "reason": "The flush-left continuation completes the same declaration, call or compact branch as its preceding row."
           },
           {
@@ -421,8 +421,8 @@
           },
           {
             "decision": "Join",
-            "match": "            if(c==EOF){ farfree((void far *)pp);\nreturn(NULL); }",
-            "replacement": "            if(c==EOF){ farfree((void far *)pp); return(NULL); }",
+            "match": "        if(st>0 && st<32) sensor_date.da_day=st;\n        if(c=='\\n') break;\n        else\n          { c=get_string(infile,dat);\n            if(c==EOF){ farfree((void far *)pp);\nreturn(NULL); }\n            break;",
+            "replacement": "        if(st>0 && st<32) sensor_date.da_day=st;\n        if(c=='\\n') break;\n        else\n          { c=get_string(infile,dat);\n            if(c==EOF){ farfree((void far *)pp); return(NULL); }\n            break;",
             "reason": "The flush-left continuation completes the same declaration, call or compact branch as its preceding row."
           }
         ],

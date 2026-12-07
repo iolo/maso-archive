@@ -10395,3 +10395,11 @@ character offsets with an exclusive end, measured in the exported text.
 Verified every indexed slice against its replacement and the original
 catalog entry and compared all preceding inventory fields. Repeated
 replacement text still requires surrounding evidence to locate a join.
+
+December 1992 article 0011, Listing 4. The error handler ending in
+return(NULL) recurs nine times with the same indentation. The restored
+member_no branch identifies the Join at export row 223, and the
+sensor_date.da_day branch identifies the Join at row 320. Extended both
+catalog matches with their original surrounding statements. Replayed the
+ordered recipe against the two restored source blocks and verified the
+same logical text and unique reader locations for both decisions.
