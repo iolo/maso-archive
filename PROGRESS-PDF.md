@@ -9939,3 +9939,8 @@ the matrix dump and the file control block examples. The unreadable
 checksum at 8F78 follows eight visible fields before the next row at
 8F80. All 222 dump boundaries are Keep. The March export matched the
 preceding reader build.
+
+March 1985 articles 0002, 0018 and 0034. Matched 759 restored source
+rows in IOCS, RESTORE and the two RANDOM routines to their assembler
+reports. The IOCS report contains seven additional addressed rows of
+object bytes. The March reader export matched its preceding build.

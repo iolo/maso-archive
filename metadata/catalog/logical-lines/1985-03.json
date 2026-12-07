@@ -427,7 +427,8 @@
           "assembly137-right"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 614 breaks. Each of the 608 source rows matches the end of a distinct assembler report row in order. Seven further report rows have addresses and object bytes only, between 0379 and 039C."
       },
       "iocs-assembly-source": {
         "blocks": [
@@ -452,7 +453,8 @@
           "rows": 608,
           "object_continuations": 7,
           "continuation_pattern": "\\t[0-9A-F]{4}\\t(?:[0-9A-F]{2}){1,4}\\t+"
-        }
+        },
+        "boundary_review": "Keep all 607 breaks. Each of the 608 source rows matches the end of a distinct assembler report row in order. Seven further report rows have addresses and object bytes only, between 0379 and 039C."
       }
     },
     "0005": {
@@ -802,7 +804,8 @@
           "list2"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 40 breaks. Each of the 39 source rows matches the end of a distinct assembler report row in order. The source filename and next object filename occupy their own report rows."
       },
       "list3": {
         "blocks": [
@@ -901,7 +904,8 @@
           "first": 1,
           "prefix": "^[0-9A-F]{4}:(?:[0-9A-F]{2}(?: [0-9A-F]{2}){0,2})? +(?P<ordinal>\\d+)(?: |$)",
           "rows": 39
-        }
+        },
+        "boundary_review": "Keep all 38 breaks. Each of the 39 source rows matches the end of a distinct assembler report row in order. The source filename and next object filename occupy their own report rows."
       }
     },
     "0019": {
@@ -3260,7 +3264,8 @@
             "match": "8029:\tF6 10\t50\tLOOP2 INC ARRAY,X ;ADD 1 T\nO ARRAY",
             "replacement": "8029:\tF6 10\t50\tLOOP2 INC ARRAY,X ;ADD 1 TO ARRAY"
           }
-        ]
+        ],
+        "boundary_review": "Keep all 55 breaks. Each of the 54 source rows matches the end of a distinct assembler report row in order. Two additional report rows identify the source and object filenames."
       },
       "z80": {
         "blocks": [
@@ -3268,7 +3273,8 @@
           "z80-tail"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 57 breaks. Each of the 58 source rows matches the end of a distinct assembler report row in order. All 58 report rows correspond to individual source rows, including the opening comment band."
       },
       "z80-source": {
         "blocks": [
@@ -3281,7 +3287,8 @@
           "first": 0,
           "prefix": "^(?P<ordinal>\\d{4})\\t[0-9A-F]{4}\\t[0-9A-F]*\\t",
           "rows": 58
-        }
+        },
+        "boundary_review": "Keep all 57 breaks. Each of the 58 source rows matches the end of a distinct assembler report row in order. All 58 report rows correspond to individual source rows, including the opening comment band."
       },
       "6502-source": {
         "blocks": [
@@ -3308,7 +3315,8 @@
           "first": 1,
           "prefix": "^[0-9A-F]{4}:\\t[0-9A-F ]*\\t(?P<ordinal>\\d+)\\t",
           "rows": 54
-        }
+        },
+        "boundary_review": "Keep all 53 breaks. Each of the 54 source rows matches the end of a distinct assembler report row in order. Two additional report rows identify the source and object filenames."
       }
     },
     "0035": {
