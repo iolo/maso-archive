@@ -9975,3 +9975,9 @@ Reviewed eight listings and tables. Article 0047 has two successive
 damaged addresses. Each row has eight data bytes and its own checksum,
 and both rows fit the gap between A2F0 and A308. Recorded Keep and
 preserved both address markers. The March reader matched the preceding build.
+
+April 1985 articles 0004, 0006, 0026 and 0047. Reviewed the bell and
+graphics routines, RENUM and CLOAD transcripts, and examination examples
+with numbered alternatives or labeled output. The high-school question
+7 pattern has three distinct rows of one, three and five Cs. The April
+reader export matched its preceding build.

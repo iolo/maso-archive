@@ -175,7 +175,8 @@
           "prefix": "(?:[0-9A-F]{4}:(?:[0-9A-F]{2}(?: [0-9A-F]{2}){0,2})?)? +(?P<ordinal>\\d+) ",
           "first": 1,
           "rows": 9
-        }
+        },
+        "boundary_review": "Keep all breaks. The heading, origin and BELL definition each precede a separate series of instruction rows ending in RTS."
       },
       "z80-demo": {
         "items": [
@@ -187,7 +188,8 @@
           "first": 1,
           "rows": 9,
           "source_column": 20
-        }
+        },
+        "boundary_review": "Keep all breaks. The origin and BELL definition precede the labeled start and loop. Each instruction has its own row through RET."
       },
       "dump": {
         "items": [
@@ -256,7 +258,8 @@
           "prefix": "(?P<ordinal>\\d+) ",
           "first": 1,
           "rows": 6
-        }
+        },
+        "boundary_review": "Keep all breaks. Two EQU declarations and ORG precede two JSR calls and RTS."
       },
       "random-basic": {
         "items": [
@@ -903,7 +906,8 @@
         "item_rows": [
           4,
           7
-        ]
+        ],
+        "boundary_review": "Keep all breaks. RENUM is followed by the OK response and then the LIST command."
       },
       "renum-list-8": {
         "items": [
@@ -1422,7 +1426,8 @@
         "item_rows": [
           1,
           4
-        ]
+        ],
+        "boundary_review": "Keep all breaks. CLOAD, the found filename, the Ok response and the subsequent LIST command each occupy one terminal row."
       },
       "loaded-5": {
         "items": [
@@ -2289,7 +2294,8 @@
         "item_rows": [
           11,
           14
-        ]
+        ],
+        "boundary_review": "Keep all three breaks. Each row begins with a distinct numbered answer choice in order from (1) through (4)."
       },
       "primary-q30-program": {
         "items": [
@@ -2655,7 +2661,8 @@
         "item_rows": [
           8,
           12
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The example explicitly displays one, three and five Cs on successive rows before the answer choices."
       },
       "high-q10-program": {
         "items": [
@@ -2794,7 +2801,8 @@
         "item_rows": [
           8,
           11
-        ]
+        ],
+        "boundary_review": "Keep all three breaks. Each row begins with a distinct numbered answer choice in order from (1) through (4)."
       },
       "high-q25-program": {
         "items": [
@@ -2815,7 +2823,8 @@
         "item_rows": [
           6,
           9
-        ]
+        ],
+        "boundary_review": "Keep all three breaks. Each row begins with a distinct numbered answer choice in order from (1) through (4)."
       },
       "high-q28-program": {
         "items": [
@@ -2836,7 +2845,8 @@
         "item_rows": [
           11,
           14
-        ]
+        ],
+        "boundary_review": "Keep all three breaks. Each row begins with a distinct numbered answer choice in order from (1) through (4)."
       },
       "high-q29-program": {
         "items": [
@@ -2857,7 +2867,8 @@
         "item_rows": [
           9,
           12
-        ]
+        ],
+        "boundary_review": "Keep all three breaks. Each row begins with a distinct numbered answer choice in order from (1) through (4)."
       },
       "high-q31-question": {
         "items": [
@@ -2870,7 +2881,8 @@
             "match": "(1) 10 IF CHR$(I)=A THEN 80\n(2) 10 IF I=3 THEN PRINT LEFT$(I,A$)\n(3) 10 IF VAL(X$)=4 THEN PRINT X$\n(4) 10 A$=AB$+C$-D$",
             "reason": "Answer-choice markers separate independent BASIC examples. Each statement within a choice starts with its own line number."
           }
-        ]
+        ],
+        "boundary_review": "Keep all three breaks. Each row begins with a distinct numbered answer choice in order from (1) through (4)."
       },
       "high-q33-program": {
         "items": [
@@ -2891,7 +2903,8 @@
         "item_rows": [
           7,
           10
-        ]
+        ],
+        "boundary_review": "Keep all three breaks. Each row begins with a distinct numbered answer choice in order from (1) through (4)."
       },
       "open-q02-program": {
         "items": [
@@ -2912,7 +2925,8 @@
         "item_rows": [
           6,
           9
-        ]
+        ],
+        "boundary_review": "Keep all three breaks. Each row begins with a distinct numbered answer choice in order from (1) through (4)."
       },
       "open-q04-program": {
         "items": [
@@ -2977,7 +2991,8 @@
         "item_rows": [
           1,
           4
-        ]
+        ],
+        "boundary_review": "Keep all breaks. Three four-field input records precede the separate question about the resulting output."
       },
       "open-q13-program": {
         "items": [
@@ -3124,7 +3139,8 @@
         "item_rows": [
           11,
           17
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The table pairs each character with its ASCII value, with aligned omission marks on their own row. The answer choices follow the final pair."
       },
       "open-q23-program": {
         "items": [
