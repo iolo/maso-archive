@@ -9207,3 +9207,13 @@ Removed one empty final row from each of five circle programs after
 checking every BASIC label. Kept the 76 breaks between those statements
 and 38 breaks in the Pascal conversion example. Compared all 107 reader
 entries with their previous text, accounting for the six layout changes.
+
+November 1983 articles 0012, 0019 and 0021. Removed five unnumbered
+blank display rows from the maze and AWARI programs, keeping the
+numbered statement breaks. Verified 286 boundaries across four BASIC
+listings, including two DATA rows labeled 170 and two distinct commands
+labeled 590 in article 0021. Retained those labels. In article 0038 the
+QUIC procedure prefixes and branch targets establish command boundaries.
+Kept all 58 breaks, including the four blank separators between groups.
+Compared all 107 rebuilt entries against the prior reader, accounting
+for the five removed rows.

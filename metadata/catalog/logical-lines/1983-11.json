@@ -204,7 +204,22 @@
             "match": "650  COLOR= M(I * L + J): PLOT J,\n     I",
             "replacement": "650  COLOR= M(I * L + J): PLOT J,I"
           }
-        ]
+        ],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "230 J = INT ( RND (1) * 4):Z = J\n\n240  COLOR= 16 * RND (1)",
+            "replacement": "230 J = INT ( RND (1) * 4):Z = J\n240  COLOR= 16 * RND (1)",
+            "reason": "The empty display row separates two numbered BASIC statements. Preserve the statement break."
+          },
+          {
+            "decision": "Join",
+            "match": "530  FOR W = 1 TO 50: NEXT : NEXT\n\n540  TEXT : HOME : FLASH",
+            "replacement": "530  FOR W = 1 TO 50: NEXT : NEXT\n540  TEXT : HOME : FLASH",
+            "reason": "The empty display row separates two numbered BASIC statements. Preserve the statement break."
+          }
+        ],
+        "boundary_review": "Keep all 55 breaks between numbered statements."
       }
     },
     "0013": {
@@ -1196,7 +1211,28 @@
             "match": "900 FOR I = 0 TO N - 1: PRINT B(\n    I): NEXT I",
             "replacement": "900 FOR I = 0 TO N - 1: PRINT B(I): NEXT I"
           }
-        ]
+        ],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "15 DIM B(13),G(13),F(50): READ N\n\n20 PRINT : PRINT :E = 0",
+            "replacement": "15 DIM B(13),G(13),F(50): READ N\n20 PRINT : PRINT :E = 0",
+            "reason": "The empty display row separates two numbered BASIC statements. Preserve the statement break."
+          },
+          {
+            "decision": "Join",
+            "match": "40 PRINT \"YOUR MOVE\";: GOSUB 110\n\n45 IF E = 0 THEN 80",
+            "replacement": "40 PRINT \"YOUR MOVE\";: GOSUB 110\n45 IF E = 0 THEN 80",
+            "reason": "The empty display row separates two numbered BASIC statements. Preserve the statement break."
+          },
+          {
+            "decision": "Join",
+            "match": "880 IF Q > = D THEN A = J:D = Q\n\n885 NEXT J",
+            "replacement": "880 IF Q > = D THEN A = J:D = Q\n885 NEXT J",
+            "reason": "The empty display row separates two numbered BASIC statements. Preserve the statement break."
+          }
+        ],
+        "boundary_review": "Keep all 68 breaks between numbered statements."
       }
     },
     "0020": {
@@ -4173,7 +4209,8 @@
             "match": "290 DATA \"GAMES OF CHANCE\",\"ATHLETIC & OUTDOOR SPORTS & GAMES\",\"AQUATIC & AIR SPORTS\",\"EQUESTRIAN SPORTS & ANIMAL RACING\",\"FISHING-HUNTING-SHOO\n    TING\"",
             "replacement": "290 DATA \"GAMES OF CHANCE\",\"ATHLETIC & OUTDOOR SPORTS & GAMES\",\"AQUATIC & AIR SPORTS\",\"EQUESTRIAN SPORTS & ANIMAL RACING\",\"FISHING-HUNTING-SHOOTING\""
           }
-        ]
+        ],
+        "boundary_review": "Keep all 27 breaks between numbered statements. A second DATA row labeled 170 follows 180. Both rows contain separate complete data lists."
       },
       "sc-seq-list-8": {
         "blocks": [
@@ -5726,7 +5763,8 @@
             "match": "1350 I = I + 1: IF I < NS THEN 13\n    00",
             "replacement": "1350 I = I + 1: IF I < NS THEN 1300"
           }
-        ]
+        ],
+        "boundary_review": "Keep all 136 breaks between numbered statements. Both rows labeled 590 start distinct statements, IF and HOME. Preserve both labels as restored."
       },
       "catalog-enter": {
         "blocks": [
@@ -9827,7 +9865,8 @@
           "segment-02-quic-procedures"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 58 breaks. Each command carries its procedure group prefix. Four blank rows separate groups 10, 100, 200, 300 and 400. Within each group the branch targets and individual commands remain on separate rows."
       }
     },
     "0040": {
