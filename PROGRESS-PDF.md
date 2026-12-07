@@ -10309,3 +10309,13 @@ Forums, at the start of b-list1-ending. Each nonblank menu row starts
 with its own item number. The 101 directory rows in b-list2 retain their
 tab-separated columns, including the empty final cell. Both listings
 already have readable text in the article.
+
+Collection-wide numbered BASIC pass across 7,745 paper exports.
+April 1984 article 0011 uses CURSORX,Y and October 1984 article 0009
+uses LOCATEX0,Y0. A coordinate variable followed by a comma identifies
+the statement even when the keyword touches its operand. The audit also
+recognizes LOMEM followed by a colon and the printed BSAVE, FLASH,
+DEFDBL, CGINIT, WAIT, NEW and POP keywords. Comparing the inventory
+before and after the pass established 616 additional Keep boundaries
+in 113 exports across 30 paper witnesses. Every preceding numbered
+BASIC boundary count was retained.
