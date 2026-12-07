@@ -7814,3 +7814,10 @@ ends its PAINT example with the self-branch GOTO 30. January 1987
 article 0034 has separate INI and SG command examples, and February
 1987 article 0025 pairs its PAR assignment with a DEF FN declaration.
 The catalogs retain the source block and inclusive rows for each excerpt.
+
+March 1984 donated scan. Nine Uncertain passages in seven BASIC listings
+now carry exact matches in the scan catalog. In the shape-table program,
+the indented 256) at line 1270 continues an expression with a missing
+operator. Line 20020 includes a blank inside the displayed prompt. In
+Microtext line 2220 the PDF and donated scan retain their respective
+readings of the quoted field. Regeneration reproduced all 113 JPEG exports.

@@ -1749,6 +1749,18 @@
             "match": "4020 INPUT \"DO YOU WISH TO PLAY AGAIN? \";ANS$: IF LEFT$ (AN\n    S$,1) = \"Y\" THEN RUN",
             "replacement": "4020 INPUT \"DO YOU WISH TO PLAY AGAIN? \";ANS$: IF LEFT$ (ANS$,1) = \"Y\" THEN RUN"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "1020 VTAB 3: HTAB 9: PRINT \"***\n    MAGIC SQUARES ***\"",
+            "reason": "The heading continues within a quoted display field."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "4010 HOME : PRINT \"YOU SOLVED IT\n    !\": PRINT : PRINT \"IT WAS SCRAMBLED \"SC\" TIMES, \": PRINT \"AND YOU SOLVED IT IN \"MO\" MOVES. \"",
+            "reason": "The exclamation mark continues a quoted message with unresolved padding."
+          }
         ]
       }
     },
@@ -1776,7 +1788,14 @@
           "conversion-main"
         ],
         "format": "bas",
-        "pdf_wraps": "conversion-listing-a"
+        "pdf_wraps": "conversion-listing-a",
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "40 IF K = 0 THEN HOME : PRINT \"\n    END OF PROGRAM\": END",
+            "reason": "The indented END OF PROGRAM message follows an open quote with unresolved padding."
+          }
+        ]
       },
       "hex-input": {
         "blocks": [
@@ -3739,7 +3758,14 @@
             "replacement": "19420  PRINT \"---------------------------------------\""
           }
         ],
-        "block_rows": true
+        "block_rows": true,
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "831  IF EF < 121 THEN TV = 2.0200\n     .02 * EF / 60",
+            "reason": "The continuation begins with .02 and the preceding row supplies no operator."
+          }
+        ]
       },
       "regression-input-example": {
         "blocks": [
@@ -3789,7 +3815,14 @@
           "b-northwest-program-ending"
         ],
         "format": "bas",
-        "pdf_wraps": "program"
+        "pdf_wraps": "program",
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "12010 PRINT\"n\";:GOSUB12370:PRINT\" \";:GOSUB12370:PRINT\"k\";:GOSUB12370:PRINT\"\n\";:GOSUB12370",
+            "reason": "The quoted display field spans the break with unresolved width."
+          }
+        ]
       }
     },
     "0026": {
@@ -4732,6 +4765,18 @@
           {
             "match": "63999 D$ = CHR$ (4): PRINT D$;\"OPEN LISTING\": PRINT D$;\"WRITE LISTING\": POKE 33,30: LIST\n     : PRINT D$;\"CLOSE LISTING\": TEXT",
             "replacement": "63999 D$ = CHR$ (4): PRINT D$;\"OPEN LISTING\": PRINT D$;\"WRITE LISTING\": POKE 33,30: LIST: PRINT D$;\"CLOSE LISTING\": TEXT"
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "1270 POKE ASVE + 2 * N,ADDR - 256 * INT (ADDR / 256): POKE ASVE + 2 * N + 1, INT (ADDR\n     256)",
+            "reason": "The arithmetic operator before 256 is unresolved."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "20020 INPUT \"WHAT IS THE NAME OF TABLE TO INITIALIZE ?\n\n                              \";NAME",
+            "reason": "The blank and indented rows fall within the quoted prompt. Its spacing is unresolved."
           }
         ]
       },
@@ -6320,6 +6365,13 @@
             "match": "4100 HCOLOR= 0: HPLOT X,Y TO X +\n12,Y",
             "replacement": "4100 HCOLOR= 0: HPLOT X,Y TO X + 12,Y"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "1050 PRINT \"        HYUN ,M, H\n           \"",
+            "reason": "The display literal closes on an indented row. Its width is unresolved."
+          }
         ]
       }
     },
@@ -6775,6 +6827,13 @@
           {
             "match": "2270 IF RIGHT$ (L$(LIN),1) < > \" \" THEN L$(LIN) = L$(LIN) +\n\" \"",
             "replacement": "2270 IF RIGHT$ (L$(LIN),1) < > \" \" THEN L$(LIN) = L$(LIN) + \" \""
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "2220 IF MID$ (L$(LIN),C7,1) = \"\n\" THEN C7 = 1",
+            "reason": "This scan transcription does not establish the width of the quoted field."
           }
         ]
       },
