@@ -1366,14 +1366,16 @@
           "dump2"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the 29 addressed rows. Addresses advance by eight within 7000–70E0."
       },
       "dump3": {
         "blocks": [
           "dump3"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the 65 addressed rows. Addresses advance by eight within 8500–8700."
       }
     },
     "0009": {
@@ -1391,7 +1393,8 @@
           "example2-total"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the 20 addressed rows. Addresses advance by eight within 9400–9498. The heading and SUM line bound each twenty-row group."
       },
       "monitor-entry": {
         "blocks": [
@@ -1426,7 +1429,8 @@
           "dump"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the 60 addressed rows. Addresses advance by eight within 9400–95D8. The heading and SUM line bound each twenty-row group."
       },
       "example-command": {
         "blocks": [
@@ -3051,14 +3055,16 @@
           "memory-before"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the 18 addressed rows. Addresses advance by eight within 8000–8040 and B000–B040. A blank row separates the two memory regions."
       },
       "memory-after": {
         "blocks": [
           "memory-after"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the 19 addressed rows. Addresses advance by eight within 8000–8048 and B000–B040. A blank row separates the two memory regions."
       },
       "relocation-tape-pokes": {
         "blocks": [
@@ -4278,7 +4284,8 @@
           "dump2"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the 33 addressed rows. Addresses advance by eight within 1EA8–1FA8."
       }
     },
     "0035": {
@@ -5261,7 +5268,8 @@
           34
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the 32 addressed rows. Addresses advance by eight within DE00–DEF8. CALL-151 and FEB0G are separate commands before and after the monitor entries."
       },
       "indentation-example": {
         "block": "indentation-example",

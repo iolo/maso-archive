@@ -10172,3 +10172,9 @@ ten short examples. RETURN markers distinguish successive tape, save and
 configuration entries. In article 0001 the boot message runs across the
 character columns of separate addressed dump rows. The October reader
 export matched the preceding build byte for byte.
+
+October 1985 articles 0008, 0009, 0016, 0026 and 0038. Reviewed 276
+addressed rows in eight listings. The two relocation snapshots have a
+blank row between their 8000 and B000 regions. The monitor entry in
+article 0038 has separate commands before DE00 and after DEF8. Verified
+the October reader export against the preceding build byte for byte.
