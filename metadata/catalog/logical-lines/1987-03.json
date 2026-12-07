@@ -105,7 +105,14 @@
         "items": [
           "bank-examples"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "LOAD HELLO, B2\nSAVE TEST, B5\nINIT HELLO, B4",
+            "reason": "LOAD, SAVE and INIT each specify their own file and bank."
+          }
+        ]
       },
       "bank-source": {
         "items": [
@@ -165,7 +172,14 @@
         "items": [
           "var-monitor"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "]CALL-151\n\n*800.8B8\n\n0800- 00 0F 08 0A 00 86 41 25\n0808- 28 32 2C 33 29 00 16 08\n0810- 64 00 41 D0 31 00 2A 08\n0818- 6E 00 41 24 D0 22 41 41\n0820- 41 41 22 3A 42 24 D0 41\n0828- 24 00 41 08 78 00 41 25\n0830- 28 32 2C 33 29 D0 32 35\n0838- 38 3A B2 24 30 31 30 32\n0840- 00 4B 08 C8 00 BA D5 28\n0848- 41 29 00 56 08 D2 00 BA\n0850- D5 28 41 24 29 00 61 08\n0858- DC 00 BA D5 28 42 24 29\n0860- 00 71 08 E6 00 BA D5 28\n0868- 41 25 28 32 2C 33 29 29\n0870- 00 00 00 01 41 00 81 00\n0878- 00 00 00 41 80 04 1E 08\n0880- 00 00 42 80 04 1E 08 00\n0888- 00 C1 80 21 00 02 00 04\n0890- 00 03 00 00 00 00 00 00\n0898- 00 00 00 00 00 00 00 00\n08A0- 00 00 00 00 00 00 00 00\n08A8- 01 02 14 00 41 D0 31 00\n08B0- B8 08 64 00 41 D0 31 00\n08B8- CC",
+            "reason": "The BASIC and monitor prompts precede the dump. The row addresses advance by eight through the final single-byte row at 08B8."
+          }
+        ]
       },
       "var-source": {
         "items": [
@@ -188,7 +202,14 @@
         "items": [
           "rel-monitor"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "*1350L                       원래의 프로그램\n1350- AD 20 13  LDA $1320\n1353- 8D B0 13  STA $13B0\n1356- 20 ED FD  JSR $FDED\n1359- 00        BRK\n135A- 00        BRK\n135B- 00        BRK\n*0:50 13 90 13 00 13 C0 13 00 20   포인터($0∼$9)를 세트시킨다.\n*300G                        릴로케이터를 수행시킨다.\n*1350L\n1350- AD 20 20  LDA $2020     프로그램이 변환된 것을 확인한다.\n1353- 8D B0 20  STA $20B0\n1356- 20 ED FD  JSR $FDED\n1359- 00        BRK\n135A- 00        BRK\n135B- 00        BRK\n*2000<1300.13C0M             변환된 프로그램을 목적지로 옮긴다.\n*2050L\n2050- AD 20 20  LDA $2020     최종 프로그램\n2053- 8D B0 20  STA $20B0\n2056- 20 ED FD  JSR $FDED\n2059- 00        BRK\n205A- 00        BRK\n205B- 00        BRK",
+            "reason": "Monitor prompts separate commands. Each disassembly row begins with its own address, including the repeated listings before and after relocation."
+          }
+        ]
       },
       "rel-source": {
         "items": [
@@ -233,7 +254,14 @@
           7,
           11
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "\n]RUN\n5\n5",
+            "reason": "The RUN command precedes two separately printed results of 5."
+          }
+        ]
       },
       "ck-source": {
         "items": [
@@ -256,19 +284,40 @@
         "items": [
           "hd-zero"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A1 00     LDA  ($00,X)\nA5 00     LDA  $00\nA9 00     LDA  #$00\nAD 00 00  LDA  $0000\nB1 00     LDA  ($00),Y\nB5 00     LDA  $00,X\nB9 00 00  LDA  $0000,Y\nBD 00 00  LDA  $0000,X",
+            "reason": "Each LDA addressing mode has its own opcode and operand row."
+          }
+        ]
       },
       "hd-dec": {
         "items": [
           "hd-dec"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "/ LDA, A256〈RETURN〉\n\nA1 00     LDA  ($00,X)\nA5 00     LDA  $00\nA9 00     LDA  #$00\nAD 00 01  LDA  $0100\nB1 00     LDA  ($00),Y\nB5 00     LDA  $00,X\nB9 00 01  LDA  $0100,Y\nBD 00 01  LDA  $0100,X",
+            "reason": "The Return marker ends the input. The output lists eight distinct LDA addressing modes."
+          }
+        ]
       },
       "hd-hex": {
         "items": [
           "hd-hex"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "/ LDA, A$ 200〈RETURN〉\n\nA1 00     LDA  ($00,X)\nA5 00     LDA  $00\nA9 00     LDA  #$00\nAD 00 02  LDA  $0200\nB1 00     LDA  ($00),Y\nB5 00     LDA  $00,X\nB9 00 02  LDA  $0200,Y\nBD 00 02  LDA  $0200,X",
+            "reason": "The Return marker ends the hexadecimal input. Each following opcode row shows a separate LDA addressing mode."
+          }
+        ]
       },
       "hd-source": {
         "items": [
@@ -366,13 +415,27 @@
         "items": [
           "bi-functions"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "&B\nBIN$",
+            "reason": "The binary literal prefix and the string conversion function are separate entries."
+          }
+        ]
       },
       "bi-output": {
         "items": [
           "bi-output"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "? &B1011〈RETURN〉\n11←10진수\n? BIN$(11)〈RETURN〉\n1011←2진수\n? BIN$(&H11)〈RETURN〉   &H11←16진수\n10001←2진수",
+            "reason": "Each Return marker ends an expression and the following row gives its value."
+          }
+        ]
       },
       "bi-source": {
         "items": [
@@ -403,7 +466,14 @@
       "var-result": {
         "block": "var-output",
         "excerpt": "]RUN\n2166\n2173\n2180\n2216",
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "]RUN\n2166\n2173\n2180\n2216",
+            "reason": "The RUN prompt is followed by four separately printed address values."
+          }
+        ]
       },
       "bank-source-erratum": {
         "format": "asm",

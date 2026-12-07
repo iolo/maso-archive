@@ -6999,3 +6999,10 @@ CLEANUP examples. Keep 202 boundaries. The dump offsets advance by
 vertical colon guides to connect labels and omitted blocks. Even
 where the comment continues across MOV and INT, each mnemonic starts
 a separate instruction. All 16 March reader projections matched.
+
+March 1987 article 0004, ten utility command, monitor and output
+examples. Keep 90 boundaries. The variable dump advances eight bytes
+per row through the single byte at 08B8. The relocator repeatedly
+disassembles the same addresses under separate monitor prompts. The
+decimal and hexadecimal LDA examples each show eight addressing modes.
+All 16 March reader outputs matched after regeneration.
