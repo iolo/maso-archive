@@ -284,6 +284,42 @@ def block_text(block):
                    + ('\n' if para.get('terminated') else '') for para in block['paragraphs'])
 
 
+def source_column_excerpt(printed, recipe):
+    """Extract source columns from a reviewed excerpt using its listing recipe."""
+    layout = recipe.get('scan_assembly_columns', {})
+    numbered = recipe.get('numbered_rem_source')
+    if recipe.get('basic_checksum_prefix'):
+        try:
+            return checksum_basic_source(printed, 'catalog excerpt').removesuffix('\n')
+        except ValueError:
+            return None
+    rows = []
+    for row in printed.splitlines():
+        if row in recipe.get('omit_rows', []):
+            continue
+        if layout:
+            if layout.get('continuation_pattern') and re.fullmatch(layout['continuation_pattern'], row):
+                continue
+            prefix = re.match(layout['prefix'], row)
+            if not prefix:
+                return None
+            start = layout.get('source_column', prefix.end())
+            if start < prefix.end() or row[prefix.end():start].strip():
+                return None
+            rows.append(row[start:])
+        elif numbered:
+            prefix = re.match(r"([0-9]+) '", row)
+            first, last, step = numbered
+            if not prefix or int(prefix[1]) not in range(first, last + 1, step):
+                return None
+            rows.append(row[prefix.end():])
+        elif recipe.get('omit_rows'):
+            rows.append(row)
+        else:
+            return None
+    return '\n'.join(rows) if len(rows) >= 2 else None
+
+
 def kept_rows_after_joins(physical, boundaries, target_index, exported):
     """Follow reviewed newlines outside subsequent replacement spans."""
     text = physical.removesuffix('\n')
@@ -523,6 +559,30 @@ def reader_inventory(data, projection):
                         if rows and rows == list(range(rows[0], rows[-1] + 1)):
                             passages.append(dict(first_row=rows[0] - 1, last_row=rows[-1],
                                                  boundary_index=index, decision='Keep'))
+                if layout or any(recipe.get(key) for key in ('numbered_rem_source', 'basic_checksum_prefix', 'omit_rows')):
+                    located = {d.get('boundary_index') for d in reviewed + passages + excerpt_spans}
+                    for index, boundary in enumerate(recipe['boundaries']):
+                        if index in located or boundary['decision'] != 'Keep' or boundary['match'] in counts:
+                            continue
+                        excerpt = source_column_excerpt(boundary['match'], recipe)
+                        if excerpt is None:
+                            continue
+                        needle = '\n' + excerpt + '\n'
+                        start = padded.find(needle)
+                        if start >= 0 and padded.find(needle, start + 1) < 0:
+                            first = padded.count('\n', 0, start) + 1
+                            passages.append(dict(first_row=first, last_row=first + excerpt.count('\n'),
+                                                 boundary_index=index, decision='Keep'))
+                        elif layout and recipe.get('logical_joins') and recipe.get('items') == listing['blocks']:
+                            physical = '\n'.join(block_text(blocks[i]).removesuffix('\n') for i in recipe['items'])
+                            if physical.count(boundary['match']) != 1:
+                                continue
+                            source_text = scan_assembly_source(physical, layout)
+                            decisions = [dict(decision='Keep', match=excerpt), *recipe['logical_joins']]
+                            rows = kept_rows_after_joins(source_text, decisions, 0, listing['text'])
+                            if rows and rows == list(range(rows[0], rows[-1] + 1)):
+                                passages.append(dict(first_row=rows[0] - 1, last_row=rows[-1],
+                                                     boundary_index=index, decision='Keep'))
                 if excerpt_spans:
                     record['catalog_passage_fragments'] = excerpt_spans
                 if fragments:

@@ -10517,3 +10517,12 @@ the breaks before the second monitor command and CTRL-C. February
 article 0027 keeps the numbered statements after the reconstructed
 VPOKE. November article 0023 keeps the AutoLISP passages at rows
 17–55 and 55–123 around the joined prompt strings.
+
+Collection catalog boundary-list location pass. Located the final 23
+Keep records in their reader exports. For October 1987 article 0007,
+MAC1, the two printed excerpts meet inside the MSG byte list. Replaying
+the object-column removal and the subsequent operand Join preserves the
+reviewed breaks across export rows 1–66 and 66–68. Compared the entire
+inventory with the previous run and verified that only the 23 passage
+links were added. Every explicit decision in the per-volume article
+recipe boundary lists checked by this pass has a reader location.
