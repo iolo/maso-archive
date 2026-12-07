@@ -8189,3 +8189,11 @@ editor. Keep its 577 breaks, including the repeated argument-list
 indentation in the switch cases and the conditional expressions split
 before the question mark. Rebuilt April and matched all 25 reader entries.
 The refreshed collection reader audit checked 7,756 exports.
+
+November 1984 article 0001 and December 1984 articles 0013 and 0035.
+Reconciled 39 retained breaks across eleven examples: monitor commands,
+addressed inputs, the carry example and diagram, DATA layouts, and the
+paired machine-code question and answer. The diagram's two ellipses
+share a row beneath the instruction. Both machine-code tables repeat
+the same three addresses. Rebuilt both volumes and matched their
+article entries to the collection reader.

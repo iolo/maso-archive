@@ -594,7 +594,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the heading and the three address records separate. The question and answer repeat addresses 0014, 0100 and 0200 with matching byte groups."
+        "boundary_review": "Keep all 3 internal breaks. Keep the heading and the three address records separate. The question and answer repeat addresses 0014, 0100 and 0200 with matching byte groups."
       },
       "p237-answer-machine": {
         "blocks": [
@@ -602,7 +602,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the heading and the three address records separate. The question and answer repeat addresses 0014, 0100 and 0200 with matching byte groups."
+        "boundary_review": "Keep all 3 internal breaks. Keep the heading and the three address records separate. The question and answer repeat addresses 0014, 0100 and 0200 with matching byte groups."
       },
       "p238-q3-in": {
         "blocks": [
@@ -712,7 +712,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the example heading, numbered DATA rows, vertical ellipsis and annotated terminator on separate rows."
+        "boundary_review": "Keep all 4 internal breaks. Keep the example heading, numbered DATA rows, vertical ellipsis and annotated terminator on separate rows."
       },
       "data-example": {
         "blocks": [
@@ -733,7 +733,7 @@
             "replacement": "300,-100,400,-100"
           }
         ],
-        "boundary_review": "Keep the three DATA records ending in 9999,9999, their blank separators and the final standalone DATA terminator."
+        "boundary_review": "Keep all 5 internal breaks. Keep the three DATA records ending in 9999,9999, their blank separators and the final standalone DATA terminator."
       },
       "perspective-applesoft": {
         "blocks": [

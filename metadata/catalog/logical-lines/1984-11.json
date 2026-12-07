@@ -1284,7 +1284,7 @@
             "replacement": "그래픽모드 설정"
           }
         ],
-        "boundary_review": "Keep the surviving breaks. Each monitor entry selects a separately annotated display setting."
+        "boundary_review": "Keep all 2 internal breaks. Each monitor entry selects a separately annotated display setting."
       },
       "b-clear-command": {
         "blocks": [
@@ -1308,7 +1308,7 @@
             "replacement": "화면 1 지우기"
           }
         ],
-        "boundary_review": "Keep the surviving breaks. Three switch commands precede a memory write and a range move."
+        "boundary_review": "Keep all 4 internal breaks. Three switch commands precede a memory write and a range move."
       },
       "d-white-monitor-data": {
         "blocks": [
@@ -1316,7 +1316,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the surviving breaks. Each monitor input specifies its own destination address."
+        "boundary_review": "Keep all 6 internal breaks. Each monitor input specifies its own destination address."
       },
       "d-clear-monitor": {
         "blocks": [
@@ -1324,7 +1324,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the surviving breaks. The first entry initializes the byte copied by the second command."
+        "boundary_review": "Keep all 1 internal break. The first entry initializes the byte copied by the second command."
       },
       "d-shifted-monitor-data": {
         "blocks": [
@@ -1332,7 +1332,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the surviving breaks. Three addressed inputs precede the three vertically aligned omission dots."
+        "boundary_review": "Keep all 5 internal breaks. Three addressed inputs precede the three vertically aligned omission dots."
       },
       "a-listing-3": {
         "format": "bas",
@@ -1636,7 +1636,7 @@
             "replacement": "테이블의 다음"
           }
         ],
-        "boundary_review": "Keep the surviving breaks. Each instruction occupies a separate row. The final labeled load has the full Korean explanation repeated in the diagram."
+        "boundary_review": "Keep all 5 internal breaks. Each instruction occupies a separate row. The final labeled load has the full Korean explanation repeated in the diagram."
       },
       "carry-example-diagram": {
         "block": "b-carry-example",
@@ -1655,7 +1655,7 @@
             "replacement": "로드"
           }
         ],
-        "boundary_review": "Keep the two aligned ellipses beneath the instruction. Join the two comment-only continuations: the companion carry example confirms the complete words 데이터 and 로드."
+        "boundary_review": "Keep all 1 internal break. Keep the two aligned ellipses beneath the instruction. Join the two comment-only continuations: the companion carry example confirms the complete words 데이터 and 로드."
       }
     },
     "0002": {
