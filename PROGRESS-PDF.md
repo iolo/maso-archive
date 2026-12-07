@@ -9070,3 +9070,13 @@ empty C5 cell. The July replacement DISKPREP loader has 194 boundaries
 between consecutive BASIC labels. Verified six command breaks in four
 July batch files against the rows entered between COPY CON and ^Z.
 All 379 rebuilt reader entries matched the collection projection.
+
+January 1987 articles 0032 and 0033. Verified 86 Keep boundaries in
+the sample and the Apple, MSX and GW-BASIC listings. Every exported
+row starts with an increasing statement number.
+
+March 1987 article 0014, listings 12 and 13 on pages 161–163. Verified
+all 336 breaks between addressed records. Segment 2DD8 stays fixed
+while the offsets advance by sixteen from 0100 through 0FF0 and 0710,
+respectively. Rebuilt both volumes and checked all 516 downloads and
+reader entries against the collection projection.

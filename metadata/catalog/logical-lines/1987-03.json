@@ -2982,7 +2982,8 @@
             "replacement": "2DD8:0CB0  00 00 00 00 FE FE 06 06-F6 F6 36 36 36 36 36 36\n2DD8:0CC0  36 36 36 36 F6 F6 06 06-FE FE 00 00 00 00 00 00",
             "reason": "Remove the blank panel separator. The next addressed row advances by sixteen bytes."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 239 breaks between addressed records. Segment 2DD8 stays fixed and offsets advance by sixteen from 0100 through 0FF0."
       },
       "listing-13": {
         "items": [
@@ -2997,7 +2998,8 @@
             "replacement": "2DD8:0400  00 00 08 0C 2E 3B 1B 0E-C4 6C 7C 60 60 60 00 00\n2DD8:0410  00 00 00 00 30 1B 1F 18-D8 6C 7C 60 60 60 00 00",
             "reason": "Remove the blank panel separator. The next addressed row advances by sixteen bytes."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 97 breaks between addressed records. Segment 2DD8 stays fixed and offsets advance by sixteen from 0100 through 0710."
       },
       "listing-14": {
         "items": [
