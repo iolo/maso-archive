@@ -26,6 +26,13 @@
           1000,
           2490,
           10
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1000 ' ORG 0E014H\n1010 ' CHPUT EQU 000A2H\n1020 ' NAME EQU 0F540H\n1030 ' STADD EQU 0F541H\n1040 ' LENGTH EQU 0F543H\n1050 ' HCMD EQU 0FE0DH\n1060 ' DI\n1070 ' LD A,0AAH\n1080 ' OUT (0A8H),A\n1090 ' XOR A\n1100 ' LD H,A\n1110 ' LD L,0D0H\n1120 ' LD (HL),A\n1130 ' PUSH HL\n1140 ' LD HL,POINT\n1150 ' PUSH HL\n1160 ' LD H,080H\n1170 ' POP DE\n1180 ' POP BC\n1190 ' POP DE\n1200 ' LDIR\n1210 ' RET\n1220 ' POINT: LD HL,PNT+1\n1230 ' LP1: LD A,(HL)\n1240 ' AND 0F0H\n1250 ' SUB 080H\n1260 ' LD A,(HL)\n1270 ' JR NZ,N1\n1280 ' OR 070H\n1290 ' WRT: LD (HL),A\n1300 ' INC L\n1310 ' JR NZ,LP1\n1320 ' MAIN: LD L,CMD\n1330 ' LD A,0C3H\n1340 ' PNT: LD (HCMD+1),HL\n1350 ' LD (HCMD),A\n1360 ' CMD: LD A,(HL)\n1370 ' PUSH AF\n1380 ' EX AF,AF'\n1390 ' POP AF\n1400 ' POP DE\n1410 ' INC HL\n1420 ' PUSH HL\n1430 ' LD HL,CODE\n1440 ' LD B,004H\n1450 ' LP2: CP (HL)\n1460 ' JR Z,START\n1470 ' INC HL\n1480 ' DJNZ LP2\n1490 ' POP HL\n1500 ' PUSH DE\n1510 ' JR SLON\n1520 ' N1: SUB 070H\n1530 ' LD A,(HL)\n1540 ' JR NC,WRT\n1550 ' DEC A\n1560 ' SUB 04FH\n1570 ' LD A,(HL)\n1580 ' JR C,WRT\n1590 ' AND 09FH\n1600 ' JR NC,WRT\n1610 ' START: LD HL,0D0H\n1620 ' REPEAT: LD A,(NAME)\n1630 ' LD C,A\n1640 ' DI\n1650 ' LD A,0AAH\n1660 ' OUT (0A8H),A\n1670 ' LD A,(HL)\n1680 ' OR A\n1690 ' JR NZ,N2\n1700 ' EX AF,AF'\n1710 ' CP 0B7H\n1720 ' JP Z,BACK\n1730 ' CP 0BAH\n1740 ' JR NZ,FILES\n1750 ' PUSH HL\n1760 ' POP DE\n1770 ' LD BC,(LENGTH)\n1780 ' ADD HL,BC\n1790 ' LD BC,7EB0H\n1800 ' SBC HL,BC\n1810 ' JR NC,BACK\n1820 ' LD HL,NAME\n1830 ' LD BC,005H\n1840 ' LDIR\n1850 ' LD HL,(STADD)\n1860 ' LD BC,(LENGTH)\n1870 ' LDIR\n1880 ' XOR A\n1890 ' LD (DE),A\n1900 ' FILES: LD A,0B7H\n1910 ' EX AF,AF'\n1920 ' JR START\n1930 ' N2: CP C\n1940 ' PUSH HL\n1950 ' INC HL\n1960 ' LD C,(HL)\n1970 ' INC HL\n1980 ' LD B,(HL)\n1990 ' INC HL\n2000 ' PUSH BC\n2010 ' LD C,(HL)\n2020 ' INC HL\n2030 ' LD B,(HL)\n2040 ' INC HL\n2050 ' POP DE\n2060 ' EX AF,AF'\n2070 ' CP 0B7H\n2080 ' JR NZ,N3\n2090 ' EX AF,AF'\n2100 ' PUSH AF\n2110 ' LD A,0A0H\n2120 ' OUT (0A8H),A\n2130 ' POP AF\n2140 ' CALL CHPUT\n2150 ' LD A,0B7H\n2160 ' EX AF,AF'\n2170 ' NEXT: POP DE\n2180 ' ADD HL,BC\n2190 ' JR REPEAT\n2200 ' N3: EX AF,AF'\n2210 ' JR NZ,NEXT\n2220 ' EX AF,AF'\n2230 ' CP 0BAH\n2240 ' JR NZ,N4\n2250 ' BACKUP: POP HL\n2260 ' BACK: POP HL\n2270 ' SLON: LD A,0A0H\n2280 ' OUT (0A8H),A\n2290 ' EI\n2300 ' RET\n2310 ' N4: CP 0B5H\n2320 ' JR NZ,N5\n2330 ' LDIR\n2340 ' JR BACKUP\n2350 ' N5: ADD HL,BC\n2360 ' PUSH HL\n2370 ' POP BC\n2380 ' PUSH BC\n2390 ' LD HL,7EE0H\n2400 ' SBC HL,BC\n2410 ' PUSH HL\n2420 ' POP BC\n2430 ' POP HL\n2440 ' POP DE\n2450 ' LDIR\n2460 ' JR FILES\n2470 ' CODE: DEFB 0B5H,0B7H,0BAH,0D4H\n2480 ' DEFB 0B5H,0B7H,0BAH,0D4H\n2490 ' END",
+            "reason": "Each BASIC line number introduces a separate assembly source row after the apostrophe."
+          }
         ]
       },
       "sort-loader": {
@@ -56,6 +63,13 @@
           1020,
           2070,
           10
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1020 ' ;\n1030 ' ; A%(NO,1)\n1040 ' ;====================\n1050 ' ; MADE BY JAE-HO SIM\n1060 ' ;(YOUNG-IL HIGHSCHOOL)\n1070 ' ; TEL 694-8429\n1080 ' ;====================\n1090 ' ORG 0DE00H\n1100 ' INC HL\n1110 ' INC HL\n1120 ' LD E,(HL)\n1130 ' INC HL\n1140 ' LD D,(HL)\n1150 ' PUSH DE ; NO ADRS\n1160 ' EX DE,HL\n1170 ' DEC HL\n1180 ' LD B,(HL)\n1190 ' DEC HL\n1200 ' LD C,(HL)\n1210 ' DEC BC ; NO\n1220 ' POP HL\n1230 ' PUSH BC\n1240 ' PUSH HL\n1250 ' INC BC\n1260 ' ADC HL,BC\n1270 ' ADC HL,BC ; DATA ADRS\n1280 ' SORT:\n1290 ' EXX\n1300 ' POP HL ; NO ADRS\n1310 ' POP BC ; NO\n1320 ' PUSH BC\n1330 ' PUSH HL\n1340 ' EXX\n1350 ' ;\n1360 ' LD C,(HL) ; BC=A(I,1)\n1370 ' INC HL\n1380 ' LD B,(HL)\n1390 ' INC HL\n1400 ' LD E,(HL) ; DE=A(I+1,1)\n1410 ' INC HL\n1420 ' LD D,(HL)\n1430 ' DEC HL\n1440 ' DEC HL\n1450 ' DEC HL\n1460 ' PUSH HL\n1470 ' COMP:\n1480 ' EX DE,HL\n1490 ' XOR A\n1500 ' PUSH HL\n1510 ' SBC HL,BC\n1520 ' POP HL\n1530 ' EX DE,HL\n1540 ' JR NC,LOOP ; IF HL>DE LOOP\n1550 ' SWDA:\n1560 ' ;[1] SWAP A(I+1,1),A(I,1)\n1570 ' LD (HL),E\n1580 ' INC HL\n1590 ' LD (HL),D\n1600 ' INC HL\n1610 ' LD (HL),C\n1620 ' INC HL\n1630 ' LD (HL),B\n1640 ' DEC HL\n1650 ' DEC HL\n1660 ' DEC HL\n1670 ' DEC HL\n1680 ' LD B,(HL)\n1690 ' DEC HL\n1700 ' LD C,(HL)\n1710 ' SWNO:\n1720 ' ;[2] SWAP A(I+1,0),A(I,0)\n1730 ' EXX\n1740 ' LD C,(HL)\n1750 ' INC HL\n1760 ' LD B,(HL)\n1770 ' INC HL\n1780 ' LD E,(HL)\n1790 ' INC HL\n1800 ' LD D,(HL)\n1810 ' LD (HL),B\n1820 ' DEC HL\n1830 ' LD (HL),C\n1840 ' DEC HL\n1850 ' LD (HL),D\n1860 ' DEC HL\n1870 ' LD (HL),E\n1880 ' DEC HL\n1890 ' DEC HL\n1900 ' EXX\n1910 ' JR COMP\n1920 ' LOOP:\n1930 ' POP HL ; DA ADRS\n1940 ' INC HL\n1950 ' INC HL\n1960 ' POP HL ; NO ADRS\n1970 ' INC BC\n1980 ' INC BC\n1990 ' POP DE ; NO\n2000 ' DEC DE ; NO=NO-1\n2010 ' LD A,D\n2020 ' OR E\n2030 ' RET Z ; IF NO=0 RET\n2040 ' PUSH DE\n2050 ' PUSH BC\n2060 ' JR SORT\n2070 ' END",
+            "reason": "Each BASIC line number introduces a separate assembly source row after the apostrophe."
+          }
         ]
       },
       "hang-demo": {
@@ -93,6 +107,13 @@
           1000,
           1550,
           10
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1000 ' ORG 0D100H\n1010 ' LPOT EQU 0FFB6H ;LPTOUT HOOK (0A5H or 85DH 번지를\n1020 ' ;호출 할 경우 이 HOOK를 거쳐간다)\n1030 ' LPTOUT EQU 00860H\n1040 ' ;직접 실행)\n1050 ' LD HL,LPOT\n1060 ' LD (HL),0C3H\n1070 ' INC HL\n1080 ' LD (HL),00CH\n1090 ' INC HL\n1100 ' LD (HL),0D1H\n1110 ' RET\n1120 ' MAIN: CP 086H ;'ㄱ' 보다 작으면\n1130 ' JR C,REUN ; RETURN 번지로\n1140 ' CP 0A7H ;'ㅣ' 보다 크면\n1150 ' JR NC,REUN ; RETURN 번지로\n1160 ' SUB 086H\n1170 ' PUSH HL\n1180 ' PUSH AF\n1190 ' LD A,(FLAG) ;한글 OUT FLAG 0=ON 0<>OFF\n1200 ' OR A\n1210 ' JR Z,MAINL1\n1220 ' LD A,27 ;ESC\n1230 ' CALL LPTOUT\n1240 ' LD A,104 ;h\n1250 ' CALL LPTOUT\n1260 ' LD A,11 ;CTRL-K 한글 ON\n1270 ' CALL LPTOUT\n1280 ' XOR A\n1290 ' LD (FLAG),A\n1300 ' MAINL1: POP AF\n1310 ' LD HL,TABLE ;MSX 한글 CODE -> APPLE 한글 CODE\n1320 ' ADD A,L\n1330 ' LD L,A\n1340 ' LD A,(HL)\n1350 ' POP HL\n1360 ' RET\n1370 ' REUN: PUSH AF ;한글이 없을경우 RETURN 처리번지\n1380 ' LD A,(FLAG)\n1390 ' OR A\n1400 ' JR NZ,REUN1\n1410 ' LD A,1 ;CTRL-A 한글 OFF\n1420 ' CALL LPTOUT\n1430 ' LD (FLAG),A\n1440 ' REUN1: POP AF\n1450 ' RET\n1460 ' FLAG: DEFB 1\n1470 ' TABLE: DEFB 52H,72H,53H,45H\n1480 ' DEFB 65H,46H,41H,51H\n1490 ' DEFB 71H,54H,74H,44H\n1500 ' DEFB 57H,77H,43H,5AH\n1510 ' DEFB 58H,56H,47H,4BH\n1520 ' DEFB 4FH,49H,69H,4AH\n1530 ' DEFB 50H,55H,75H,48H\n1540 ' DEFB 59H,4EH,42H,4DH\n1550 ' DEFB 4CH",
+            "reason": "Each BASIC line number introduces a separate assembly source row after the apostrophe."
+          }
         ]
       },
       "bank-loader": {
@@ -128,7 +149,14 @@
           "prefix": "[0-9A-F]{4}:[ A-F0-9]{12}(?P<ordinal> *\\d+) ",
           "first": 1,
           "rows": 40
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0000:             1 * BANK DOS BY HANDSUME FACE\n0000:             2 *\n0044:             3 NUMOPR EQU $44\nAA70:             4 DOPTB  EQU $AA70\nAE42:             5 COHEBCD EQU $AE42\nB02A:             6 RDDIRST3 EQU $B02A\nB3BB:             7 VTOC   EQU $B3BB\n0000:             8 *------------------------------\n0000:             9 * $A0FD:BEQ $A092 --> BEQ $A0FF\n0000:            10 *    ($A0FE:93    --> 00)\n0000:            11 * $A96B:FF 7F --> 0F 00\n0000:            12 *\n0000:            13 * $AECF:LDX #$00 --> LDX #$FF\n0000:            14 *    ($A0D0:00    --> FF)\n0000:            15 *\n0000:            16 * $AED5:INX   --> DEX\n0000:            17 *    ($AED0:E8    --> CA)\n0000:            18 *------------------------------\n----- NEXT OBJECT FILE NAME IS BANK DOS.OBJ0\nADBB:            19       ORG $ADBB\nADBB:20 69 BA    20       JSR SETBANK\nADBE:AD 72 BA    21       LDA LDA+1\nADC1:85 44       22       STA NUMOPR\nADC3:20 42 AE    23       JSR COHEBCD\nADC6:            24 *\n----- NEXT OBJECT FILE NAME IS BANK DOS.OBJ1\nB016:            25       ORG $B016\nB016:90 01       26       BCC READ\nB018:60          27       RTS\nB019:20 69 BA    28 READ  JSR SETBANK\nB01C:D0 0C       29       BNE RDDIRST3\nB01E:            30 *\n----- NEXT OBJECT FILE NAME IS BANK DOS.OBJ2\nBA69:            31       ORG $BA69\nBA69:AD 70 AA    32 SETBANK LDA DOPTB\nBA6C:F0 03       33       BEQ LDA\nBA6E:8D 72 BA    34       STA LDA+1\nBA71:A9 01       35 LDA   LDA #$01\nBA73:49 0F       36       EOR #$0F\nBA75:A8          37       TAY\nBA76:C8          38       INY\nBA77:AE BC B3    39       LDX VTOC+1\nBA7A:60          40       RTS",
+            "reason": "Consecutive source line numbers distinguish instructions, directives and comments even where the address repeats. The separate object filename announcements are assembler output."
+          }
+        ]
       },
       "var-loader": {
         "items": [
@@ -190,7 +218,14 @@
           "prefix": "[0-9A-F]{4}:[ A-F0-9]{11}(?P<ordinal> *\\d+) ",
           "first": 1,
           "rows": 19
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0300:            1         ORG $0300\n0300:            2 *\n0300:            3 * $10:JMP $0300\n0300:            4 *\n0300:A4 FE       5         LDY $FE\n0302:A5 FF       6         LDA $FF\n0304:4C F2 E2    7         JMP $E2F2\n0307:            8 *\n0307:            9 *     - INTEGER IN AY\n0307:           10 *         TO REALACC\n0307:           11 *\n0307:           12 * $DED8:STA $A0/STY $A1\n0307:           13 *    -> JSR $307/NOP\n0307:           14 *\n0307:85 A0      15         STA $A0\n0309:85 FE      16         STA $FE\n030B:84 A1      17         STY $A1\n030D:84 FF      18         STY $FF\n030F:60         19         RTS",
+            "reason": "Consecutive source line numbers distinguish instructions, directives and comments even where the address repeats."
+          }
+        ]
       },
       "rel-loader": {
         "items": [
@@ -220,7 +255,14 @@
           "prefix": "[0-9A-F]{4}:[ A-F0-9]{10}(?P<ordinal> *\\d+) ",
           "first": 1,
           "rows": 60
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0300:           1         ORG $0300\n0004:           2 SOURCEL EQU $04     ; SOURCE LOW\n0006:           3 SOURCEH EQU $06     ; SOURCE HIGH\n0008:           4 TARGETL EQU $08     ; TARGET LOW\n0000:           5 FROM    EQU $00     ; 'FROM'\n0002:           6 TO      EQU $02     ; 'TO'\n002F:           7 LENGTH  EQU $2F     ; COMMAND'S LENGTH\n003A:           8 PCL     EQU $3A\n003A:           9 COUNTER EQU PCL     ; PROGRAM COUNTER\nF88C:          10 INSDS2  EQU $F88C\nF88C:          11 GETLNGTH EQU INSDS2 ; GET COMMAND'S LENGTH\n0300:A5 00     12         LDA FROM\n0302:85 3A     13         STA COUNTER\n0304:A5 01     14         LDA FROM+1\n0306:85 3B     15         STA COUNTER+1\n0308:A2 00     16 START   LDX #$00\n030A:20 8C F8  17         JSR GETLNGTH\n030D:A4 2F     18         LDY LENGTH\n030F:C0 02     19         CPY #$02\n0311:D0 2C     20         BNE NEXT\n0313:B1 3A     21         LDA (COUNTER),Y\n0315:AA        22         TAX\n0316:88        23         DEY\n0317:B1 3A     24         LDA (COUNTER),Y\n0319:E4 05     25         CPX SOURCEL+1\n031B:D0 02     26         BNE CHECK1\n031D:C5 04     27         CMP SOURCEL\n031F:90 1E     28 CHECK1  BCC NEXT\n0321:E4 07     29         CPX SOURCEH+1\n0323:D0 04     30         BNE CHECK2\n0325:C5 06     31         CMP SOURCEH\n0327:F0 02     32         BEQ CHANGE\n0329:B0 14     33 CHECK2  BCS NEXT\n032B:38        34 CHANGE  SEC\n032C:E5 04     35         SBC SOURCEL\n032E:48        36         PHA\n032F:8A        37         TXA\n0330:E5 05     38         SBC SOURCEL+1\n0332:AA        39         TAX\n0333:18        40         CLC\n0334:68        41         PLA\n0335:65 08     42         ADC TARGETL\n0337:91 3A     43         STA (COUNTER),Y\n0339:8A        44         TXA\n033A:65 09     45         ADC TARGETL+1\n033C:C8        46         INY\n033D:91 3A     47         STA (COUNTER),Y\n033F:38        48 NEXT    SEC\n0340:A5 3A     49         LDA COUNTER\n0342:65 2F     50         ADC LENGTH\n0344:AA        51         TAX\n0345:85 3A     52         STA COUNTER\n0347:A5 3B     53         LDA COUNTER+1\n0349:69 00     54         ADC #$00\n034B:85 3B     55         STA COUNTER+1\n034D:C5 03     56         CMP TO+1\n034F:D0 02     57         BNE CHECKEND\n0351:E4 02     58         CPX TO\n0353:90 B3     59 CHECKEND BCC START\n0355:60        60         RTS",
+            "reason": "Consecutive source line numbers distinguish instructions, directives and comments even where the address repeats."
+          }
+        ]
       },
       "ck-loader": {
         "items": [
@@ -272,7 +314,14 @@
           "prefix": "[0-9A-F]{4}:[ A-F0-9]{10}(?P<ordinal> *\\d+) ",
           "first": 1,
           "rows": 56
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0303:           1         ORG $0303\n0303:           2 *\n0303:           3 * CONDITION CHECK\n0303:           4 *\n0303:           5 * FROM:$D823:JMP $D7D2 => JMP $0303\n0303:           6 *\n0303:24 07      7         BIT $07\n0305:10 1F      8         BPL END       ;IF SWITCH OFF\n0307:A5 B9      9         LDA $B9       ;POINT SAVE\n0309:48        10         PHA\n030A:A5 B8     11         LDA $B8\n030C:48        12         PHA\n030D:          13 *\n030D:A5 08     14         LDA $08       ;IF POINT ACCEPT\n030F:85 B8     15         STA $B8\n0311:A5 09     16         LDA $09\n0313:85 B9     17         STA $B9\n0315:20 7B DD  18         JSR $DD7B     ;CONDITION CALCULATE\n0318:D0 0A     19         BNE YES       ;IF CONDITION O.K\n031A:2C        20         DFB $2C       ;MAKE BIT $6868\n031B:          21 *\n031B:          22 * RETURN (CALL 795)\n031B:          23 *\n031B:68        24         PLA           ;RETURN POINT POP OFF\n031C:68        25         PLA\n031D:          26 *\n031D:68        27         PLA\n031E:85 B8     28         STA $B8\n0320:68        29         PLA\n0321:85 B9     30         STA $B9\n0323:2C        31         DFB $2C       ;MAKE BIT $0746\n0324:          32 *\n0324:46 07     33 YES     LSR $07\n0326:4C D2 D7  34 END     JMP $D7D2\n0329:          35 *\n0329:          36 * IF (CALL 809)\n0329:          37 *\n0329:A5 B8     38         LDA $B8       ;SAVE 'IF' POINT\n032B:85 08     39         STA $08\n032D:A5 B9     40         LDA $B9\n032F:85 09     41         STA $09\n0331:38        42         SEC           ;SWITCH ON\n0332:66 07     43         ROR $07\n0334:4C DC D9  44         JMP $D9DC     ;REM ROUTINE\n0337:          45 *\n0337:          46 * MOVE (CALL 823)\n0337:          47 * A1:D000 A2:FFFF A3:0000 A4:0000\n0337:          48 *\n0337:A0 00     49         LDY #$00      ;MEMORY MOVE\n0339:20 2C FE  50         JSR $FE2C\n033C:8D 83 C0  51         STA $C083     ;RAM CARD USE\n033F:A9 03     52         LDA #$03      ;SWITCH OFF\n0341:85 07     53         STA $07\n0343:8D 24 D8  54         STA $D824     ;MAKE $D823:JMP $0303\n0346:8D 25 D8  55         STA $D825\n0349:60        56         RTS",
+            "reason": "Consecutive source line numbers distinguish instructions, directives and comments even where the address repeats."
+          }
+        ]
       },
       "hd-loader": {
         "items": [
@@ -331,7 +380,14 @@
           "prefix": "[0-9A-F]{4}:[ A-F0-9]{10}(?P<ordinal> *\\d+) ",
           "first": 1,
           "rows": 35
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "AA71:           1 PROGRAM EQU $AA71\n0024:           2 CH      EQU $24\n0028:           3 BASL    EQU $28\n003A:           4 PCL     EQU $3A\n003B:           5 PCH     EQU $3B\nAA75:           6 FILNBA  EQU $AA75\nF88C:           7 INSDS2  EQU $F88C\nF8D3:           8 INSTDSP1 EQU $F8D3\nFC9C:           9 CLREOL  EQU $FC9C\nFD8B:          10 CROUT1  EQU $FD8B\n0000:          11 *\n----- NEXT OBJECT FILE NAME IS MICRO ASSEMBLER.OBJ0\n0300:          12         ORG $300\n0000:          13         OBJ $300\n0300:          14 *\n0300:A9 AA     15 NEXTINST LDA #<PROGRAM\n0302:85 3A     16         STA PCL\n0304:A9 71     17         LDA #>PROGRAM\n0306:85 3B     18         STA PCH\n0308:A2 00     19         LDX #00\n030A:20 8C F8  20         JSR INSDS2\n030D:20 D3 F8  21         JSR INSTDSP1\n0310:A0 0E     22         LDY #$0E\n0312:B1 28     23 COMPARE LDA (BASL),Y\n0314:D9 69 AA  24         CMP FILNBA-$C,Y\n0317:D0 08     25         BNE NOEQUAL\n0319:88        26         DEY\n031A:C0 0B     27         CPY #$0B\n031C:D0 F4     28         BNE COMPARE\n031E:20 8B FD  29         JSR CROUT1\n0321:A9 00     30 NOEQUAL LDA #$00\n0323:85 24     31         STA CH\n0325:20 9C FC  32         JSR CLREOL\n0328:EE 71 AA  33         INC PROGRAM\n032B:D0 D3     34         BNE NEXTINST\n032D:60        35         RTS",
+            "reason": "Consecutive source line numbers distinguish instructions, directives and comments even where the address repeats. The separate object filename announcements are assembler output."
+          }
+        ]
       },
       "fn-loader": {
         "items": [
@@ -361,7 +417,14 @@
           "prefix": "[0-9A-F]{4}:[ A-F0-9]{10}(?P<ordinal> *\\d+) ",
           "first": 1,
           "rows": 53
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0300:           1          ORG $300\n0006:           2 XREG     EQU $6\n0050:           3 LINNUM   EQU $50\nD61A:           4 FNDLIN   EQU $D61A\n009B:           5 ADRS     EQU $9B\n0200:           6 BUFFER   EQU $200\nFDED:           7 COUT     EQU $FDED\n0300:           8 *\n0300:4C A5 FB   9 ORIGINAL JMP $FBA5\n0303:2C 37 D8  10          BIT $D837     ;PHA:48\n0306:D0 F8     11          BNE ORIGINAL  ;NOT 0-7\n0308:86 06     12          STX XREG\n030A:29 0F     13          AND #$0F\n030C:85 50     14          STA LINNUM\n030E:A9 00     15          LDA #$00\n0310:85 51     16          STA LINNUM+1\n0312:20 1A D6  17          JSR FNDLIN\n0315:A0 05     18          LDY #$05\n0317:A6 06     19          LDX XREG\n0319:B1 9B     20 LOOP     LDA (ADRS),Y\n031B:F0 E3     21          BEQ ORIGINAL\n031D:C9 5E     22          CMP #$5E\n031F:F0 0C     23          BEQ RETURN\n0321:09 80     24          ORA #$80\n0323:9D 00 02  25          STA BUFFER,X\n0326:20 ED FD  26          JSR COUT\n0329:C8        27          INY\n032A:E8        28          INX\n032B:D0 EC     29          BNE LOOP\n032D:68        30 RETURN   PLA\n032E:68        31          PLA\n032F:A9 8D     32          LDA #$8D\n0331:60        33          RTS\n0332:          34 *\n0332:          35 * MEMORY MOVE\n0332:          36 *     &\n0332:          37 * RAM CARD SET\n0332:          38 *\n0332:A0 00     39 MOVE     LDY #$00\n0334:B9 00 D0  40 LP       LDA $D000,Y\n0337:99 00 D0  41          STA $D000,Y\n033A:C8        42          INY\n033B:D0 F7     43          BNE LP\n033D:EE 36 03  44          INC LP+2\n0340:EE 39 03  45          INC LP+5\n0343:D0 ED     46          BNE MOVE\n0345:          47 *\n0345:8D 83 C0  48          STA $C083\n0348:          49 *\n0348:A9 03     50          LDA #$03\n034A:8D 33 FD  51          STA $FD33\n034D:8D 34 FD  52          STA $FD34\n0350:60        53          RTS",
+            "reason": "Consecutive source line numbers distinguish instructions, directives and comments even where the address repeats."
+          }
+        ]
       },
       "ql-loader": {
         "items": [
@@ -379,7 +442,14 @@
           "first": 1000,
           "step": 10,
           "rows": 36
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1000:                  ;\n1010:                  ;    QUICK\n1020:                  ; LOAD & SAVE\n1030:                  ; BY JANG M.S.\n1040:                  ;\n1050:  FF00                 ORG 0FF00H\n1060:  FF00 112BFF     ON:  LD DE,DATA2\n1070:  FF03 1803            JR MAIN\n1080:  FF05 1134FF     OFF: LD DE,DATA3\n1090:  FF08 2119FF     MAIN: LD HL,DATA1\n1100:  FF0B 0609            LD B,09H\n1110:  FF0D C5         LOOP: PUSH BC\n1120:  FF0E 4E              LD C,(HL)\n1130:  FF0F 23              INC HL\n1140:  FF10 46              LD B,(HL)\n1150:  FF11 23              INC HL\n1160:  FF12 1A              LD A,(DE)\n1170:  FF13 13              INC DE\n1180:  FF14 02              LD (BC),A\n1190:  FF15 C1              POP BC\n1200:  FF16 10F5            DJNZ LOOP\n1210:  FF18 C9              RET\n1220:                  ;\n1230:  FF19 D2005001   DATA1:DEFW 00D2H,0150H\n1240:  FF1D E701C503        DEFW 01E7H,03C5H\n1250:  FF21 D903E603        DEFW 03D9H,03E6H\n1260:  FF25 FB030804        DEFW 03FBH,0408H\n1270:  FF29 220D            DEFW 0D22H\n1280:  FF2B 010101     DATA2:DEFB 01H,01H,01H\n1290:  FF2E 241816          DEFB 24H,18H,16H\n1300:  FF31 302E08          DEFB 30H,2EH,08H\n1310:  FF34 010101     DATA3:DEFB 01H,01H,01H\n1320:  FF37 5A3C37          DEFB 5AH,3CH,37H\n1330:  FF3A 787310          DEFB 78H,73H,10H\n1340:                  ;\n1350:  FF3D                 END",
+            "reason": "Consecutive source line numbers distinguish instructions, directives and comments even where the address repeats."
+          }
+        ]
       },
       "in-loader": {
         "items": [
@@ -403,7 +473,14 @@
           "first": 1000,
           "step": 10,
           "rows": 33
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1000: F000              ORG 0F000H\n1010: F000 FE21         CP 21H\n1020: F002 D8           RET C\n1030: F003 3E10         LD A,10H\n1040: F005 322909       LD (0929H),A\n1050: F008 2AED11       LD HL,(11EDH)\n1060: F00B E5           PUSH HL\n1070: F00C CD620B       CALL 0B62H\n1080: F00F CD1D0C       CALL 0C1DH\n1090: F012 CDD307       CALL 07D3H\n1100: F015 3601         LD (HL),1\n1110: F017 E1           POP HL\n1120: F018 3AEE11       LD A,(11EEH)\n1130: F01B FE10         CP 10H\n1140: F01D 2005         JR NZ,JUMP1\n1150: F01F 7C           LD A,H\n1160: F020 B7           OR A\n1170: F021 2801         JR Z,JUMP1\n1180: F023 25           DEC H\n1190: F024 22ED11 JUMP1:LD (11EDH),HL\n1200: F027 3E0F         LD A,0FH\n1210: F029 322909       LD (0929H),A\n1220: F02C E1           POP HL\n1230: F02D C3090B       JP 0B09H\n1240: F030 CD3E00 JUMP2:CALL 003EH\n1250: F033 CD620C       CALL 0C62H\n1260: F036 FE20         CP 20H\n1270: F038 DAB406       JP C,06B4H\n1280: F03B F5           PUSH AF\n1290: F03C CD090B       CALL 0B09H\n1300: F03F F1           POP AF\n1310: F040 CD6408       CALL 0864H\n1320: F043 18EB         JR JUMP2",
+            "reason": "Consecutive source line numbers distinguish instructions, directives and comments even where the address repeats."
+          }
+        ]
       },
       "bi-loader": {
         "items": [

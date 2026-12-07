@@ -7020,3 +7020,10 @@ listings. In the two-part listing, line 23 ends with BEQ LOOP and
 line 24 starts at RET2. The checksum listing's object filename
 announcement has its own output row. All 16 March reader outputs
 matched after regeneration.
+
+March 1987 article 0004, eleven assembly listings. Keep the boundaries
+established by 644 numbered source rows. Three listings use BASIC
+comment lines and eight print assembler line numbers. Three BANK DOS
+object filename notices and one MICRO ASSEMBLER notice interrupt the
+printed listings on separate rows. The existing export omits these
+notices. All 16 March reader outputs matched after regeneration.
