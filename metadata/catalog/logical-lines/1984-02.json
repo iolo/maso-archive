@@ -1400,6 +1400,13 @@
             "match": "2170 POKE 34,22: HOME : PRINT \"YOUR CHIPS = \";SY;: HTAB 19: PRINT \"TRIGEM'S CHIPS = \";P2 - SY:\nPOKE 34,23: RETURN",
             "replacement": "2170 POKE 34,22: HOME : PRINT \"YOUR CHIPS = \";SY;: HTAB 19: PRINT \"TRIGEM'S CHIPS = \";P2 - SY: POKE 34,23: RETURN"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "1900 GOSUB 1920: HOME : PRINT \"YOU HAVE TO GIVE ME A CHANCE\n!\":P2 = 0:SY = 0: FOR X = 1 TO 600: NEXT X: GOTO 1690",
+            "reason": "Spacing before the exclamation mark inside the message is unresolved."
+          }
         ]
       }
     },
@@ -2506,6 +2513,23 @@
             "match": "3470 DATA 158,145,131,200,165,1\n59,145,131,96,-1",
             "replacement": "3470 DATA 158,145,131,200,165,159,145,131,96,-1"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "540 IF C = 9 THEN IF L$(LN) = \"\n\" THEN L$(LN) = \"   \":CHAR = 4: PRINT L$(LN);: GOTO 440",
+            "reason": "The quoted blank field or menu spacing at this break is unresolved."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "1060 PRINT : PRINT \" RETURN:CONT\nSPACEBAR:STEP   E:EDIT \";",
+            "reason": "The quoted blank field or menu spacing at this break is unresolved."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "2220 IF MID$ (L$(LIN),C7,1)   \"\n\" THEN C7 = 1",
+            "reason": "The quoted blank field or menu spacing at this break is unresolved."
+          }
         ]
       }
     },
@@ -3188,6 +3212,13 @@
             "match": "3070 IF K(I,J,L) > < 2 THEN 309\n0",
             "replacement": "3070 IF K(I,J,L) > < 2 THEN 3090"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "2300 PRINT \"   UP(TOP)\nBACK        LEFT\"",
+            "reason": "The printed positions of UP(TOP) and BACK do not establish the intended string padding."
+          }
         ]
       }
     },
@@ -3800,6 +3831,13 @@
             "match": "1100 PRINT \"?CHR$(13)+CHR$(4)+\";CHR$ (34);\"LOAD \"; CHR$ (34\n    );\"+A$\"",
             "replacement": "1100 PRINT \"?CHR$(13)+CHR$(4)+\";CHR$ (34);\"LOAD \"; CHR$ (34);\"+A$\""
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "140 PRINT : PRINT : PRINT : PRINT \"PRESS Y KEY IF THERE ARE BOTH,\"; PRINT \"OTHERWISE N KEY\n     ! <Y/N>\";",
+            "reason": "Indentation before the exclamation mark in the prompt has unresolved width."
+          }
         ]
       },
       "optional-shape-commands": {
@@ -4396,6 +4434,33 @@
             "match": "17000 DATA 172,1,3,174,1,3,169,4,32,168,252,173,48,192,232,208,253,136,208,239,206,0,3,\n208,231,96",
             "replacement": "17000 DATA 172,1,3,174,1,3,169,4,32,168,252,173,48,192,232,208,253,136,208,239,206,0,3,208,231,96"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "160 VTAB 22: HTAB 5: PRINT \"===\nHIT ANY KEY FOR CONTINUE ===\"",
+            "reason": "Display padding at the continuation has unresolved width."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "530 HTAB 29: VTAB 11: PRINT \"⟦공백1⟧\n⟦공백2⟧\"",
+            "reason": "Display padding at the continuation has unresolved width."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "550 HTAB 29: VTAB 16: PRINT \"⟦공백3⟧\n(Y/N)\"",
+            "reason": "Display padding at the continuation has unresolved width."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "10040 INVERSE : PRINT \"⟦공백4⟧\n⟦공백5⟧\"",
+            "reason": "Display padding at the continuation has unresolved width."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "10110 PRINT \"⟦공백6⟧\n⟦공백7⟧\";",
+            "reason": "Display padding at the continuation has unresolved width."
+          }
         ]
       }
     },
@@ -4523,6 +4588,13 @@
           {
             "match": "2070 DEFCHR$(145)=CHR$(&H60)+CHR$(&H30)+CHR$(&HFE)+CHR$(&H23)+CHR$(&HE2)+CHR$(&H\n3E)+CHR$(&H21)+CHR$(&H20)+CHR$(&H20)+CHR$(&H20)+CHR$(&HE0)+CHR$(&HF0):RETURN",
             "replacement": "2070 DEFCHR$(145)=CHR$(&H60)+CHR$(&H30)+CHR$(&HFE)+CHR$(&H23)+CHR$(&HE2)+CHR$(&H3E)+CHR$(&H21)+CHR$(&H20)+CHR$(&H20)+CHR$(&H20)+CHR$(&HE0)+CHR$(&HF0):RETURN"
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "2140 G$=INKEY$:IF G$=\" \" OR G$=\"N\" OR G$=\"n\" THEN 2150 ELSE LOCATE1,14:PRINT\"⟦공백25⟧\n⟦공백26⟧\";BEEP:GOTO 2130",
+            "reason": "The two spacing placeholders meet within the end screen message."
           }
         ]
       }

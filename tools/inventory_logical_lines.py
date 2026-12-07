@@ -433,6 +433,21 @@ def indexed_basic_inventory(folder):
                     retained = reviewed_basic_breaks(archive, corrections, rows, boundaries, lines, actual)
                     if retained:
                         kind = 'matching-labels-with-reviewed-continuations'
+                if kind == 'label-difference' and isinstance(boundaries, list):
+                    candidates = []
+                    for decision in boundaries:
+                        if decision['decision'] not in ('Uncertain', 'Keep'):
+                            continue
+                        pair = decision['match'].split('\n')
+                        if len(pair) != 2:
+                            continue
+                        positions = [i + 1 for i in range(len(lines) - 1) if lines[i:i + 2] == pair]
+                        if len(positions) == 1:
+                            candidates.append(dict(export_row=positions[0] + 1, **decision))
+                    skipped = {item['export_row'] for item in candidates}
+                    if candidates and [n for i, n in enumerate(actual, 1) if i not in skipped] == expected:
+                        retained = candidates
+                        kind = 'matching-labels-with-reviewed-continuations'
                 yield dict(volume=volume, article=article, medium='pdf', group=group, indexed_groups=groups, index=index,
                            archive=str(archive.with_name('corrections.json').relative_to(ROOT)),
                            export=str(path.relative_to(ROOT)), indexed_rows=len(expected),

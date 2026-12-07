@@ -5450,3 +5450,9 @@ replacement lines for 3차원의 미로, 270 and 1030. Both physical wraps
 were already joined. Remove the empty display row between the two
 statements in the copyable patch. Both complete labels now match the
 index, and the catalog retains the exact before-and-after separator.
+
+February 1984 articles 0004, 0006, 0011, 0028, 0034 and 0035. The
+catalog now records both sides of twelve previously reviewed Uncertain
+string breaks. The indexed comparison verifies each exact pair and
+the statement labels on both sides of the retained continuation rows.
+Regenerating the February exports reproduced the previous reader text.
