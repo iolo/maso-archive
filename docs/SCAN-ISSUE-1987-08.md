@@ -63,3 +63,14 @@ python3 -m tools.scan_cleanup --verify archive/scans/1987-08
 ```
 
 See [progress](../PROGRESS-SCANS.md) and the [plan](../PLAN-SCANS.md).
+
+## Paper listing logical-line pass
+
+The initial thirteen exports cover six of twenty articles with mapped
+code. EQUIP.PAS continues in its second panel within the same procedure.
+The FORM and KIMCAL downloads preserve indentation after the printed
+row numbers, including KIMCAL's initial row 000. MWS follows the printed
+instruction to enter a backslash for the won glyph. The bulletin
+provides two independent corrections, one for the resident calculator
+in June and one for July's AFTER listing. All thirteen files matched
+their reader entries. Fourteen mapped articles and volume checks remain.

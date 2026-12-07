@@ -1,0 +1,111 @@
+{
+  "volume": "1987-08",
+  "source": "scans",
+  "layout": "reading-items",
+  "articles": {
+    "0002": {
+      "p1": {
+        "items": [
+          "p1"
+        ],
+        "format": "c"
+      },
+      "p2": {
+        "items": [
+          "p2"
+        ],
+        "format": "c"
+      },
+      "p3": {
+        "items": [
+          "p3"
+        ],
+        "format": "c"
+      },
+      "p4": {
+        "items": [
+          "p4"
+        ],
+        "format": "c"
+      },
+      "add": {
+        "items": [
+          "p5"
+        ],
+        "format": "c",
+        "omit_rows": [
+          "C>type add.c"
+        ]
+      }
+    },
+    "0008": {
+      "linear": {
+        "items": [
+          "linear"
+        ],
+        "format": "bas"
+      },
+      "binary": {
+        "items": [
+          "binary"
+        ],
+        "format": "bas"
+      }
+    },
+    "0016": {
+      "EQUIP": {
+        "items": [
+          "p1",
+          "p2"
+        ],
+        "format": "pas"
+      }
+    },
+    "0023": {
+      "assembly": {
+        "items": [
+          "assembly"
+        ],
+        "format": "asm"
+      },
+      "DISKPREP": {
+        "items": [
+          "loader"
+        ],
+        "format": "bas"
+      }
+    },
+    "0038": {
+      "MWS": {
+        "items": [
+          "panel1"
+        ],
+        "format": "pas"
+      }
+    },
+    "0039": {
+      "FORM": {
+        "items": [
+          "s227"
+        ],
+        "format": "pas",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d{3})(?: |$)",
+          "first": 1,
+          "rows": 161
+        }
+      },
+      "KIMCAL": {
+        "items": [
+          "s229"
+        ],
+        "format": "pas",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d{3})(?: |$)",
+          "first": 0,
+          "rows": 767
+        }
+      }
+    }
+  }
+}
