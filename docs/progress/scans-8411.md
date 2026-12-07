@@ -538,3 +538,11 @@ split after a comma, including R3, B13 and B0. The printed FILEANAME and
 FILENAMQ spellings remain. Two companion exports show the same sample record
 with blocked and delimited fields. All 19 exports for this article, including
 the previously restored menu program, matched their reader projection.
+
+### November 1984 · clipboard check after embedded-example additions
+
+The rebuilt volunteer reader passed the 320-pixel Chromium Ctrl+C check for
+all 155 current exports across 26 articles. Each rendered code block, decoded
+download payload and clipboard string matched its UTF-8 file. This includes
+all 47 additions since the earlier browser pass, including the prose-anchored
+Q&A and text-file examples. Further embedded-region screening remains open.
