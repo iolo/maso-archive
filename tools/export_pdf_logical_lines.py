@@ -120,8 +120,10 @@ def project_numbered_panels(spec, corrections):
         source = panels[panel['region']]
         if source['scan']['sha256'] != panel['sha256']:
             raise ValueError(f"Changed source panel: {panel['region']}")
-        numbers = range(source['first_printed_number'], source['last_printed_number'] + 1,
-                        source['printed_number_step'])
+        numbers = source.get('printed_number_labels')
+        if numbers is None:
+            numbers = range(source['first_printed_number'], source['last_printed_number'] + 1,
+                            source['printed_number_step'])
         for number, entry in zip(numbers, panel['lines'], strict=True):
             if isinstance(entry, str):
                 line = entry

@@ -376,6 +376,85 @@
           "1650 retains the printed won sign. The collision test compares the screen cell to character code 92."
         ]
       }
+    },
+    "0037": {
+      "english-education-replacement": {
+        "anchor": "english-context",
+        "format": "bas",
+        "panels": [
+          {
+            "region": "db129-english-code",
+            "sha256": "d3eabf50e14438962b3fb8ea1389b768e9767ed92575ba9e76bff0c2b6026432",
+            "lines": [
+              "2820 NO = VAL (NO$ (L))",
+              "2830 O$ = CHR$ (65) + Z$ (L)"
+            ]
+          }
+        ]
+      },
+      "meteor-replacement": {
+        "anchor": "meteor-context",
+        "format": "bas",
+        "panels": [
+          {
+            "region": "db129-meteor-left",
+            "sha256": "1090a2f1de6621e0f4d9ed6e8033b6c4f0a24d32cb032b192a275cb72073036d",
+            "lines": [
+              "630 RETURN",
+              {
+                "rows": [
+                  "640 SCREEN2,1,1:COLOR1,0,1:CLS:S",
+                  "CREEN3,2,2:COLOR3,1,1:CLS"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "650 RESTORE",
+              "660 FORI=1TO8",
+              "670 READX,J,F$",
+              "680 FORY=JTOJ+2STEP2",
+              "690 LOCATEX,Y:PRINTF$",
+              "700 NEXTY,I",
+              "710 COLOR3",
+              {
+                "rows": [
+                  "720 LINE(0,191)-(40,175):LINE-(1",
+                  "28,160):LINE-(211,175):LINE-(255",
+                  ",191)"
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "730 LINE-(0,191):PAINT(128,180),",
+                  "3,3"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "740 FORI=40TO200STEP20",
+              "750 LINE(I,180)-(I+10,191),1,BF",
+              "760 NEXT",
+              "770 FORI=90TO150STEP20",
+              "780 LINE(I,168)-(I+10,179),1,BF"
+            ]
+          },
+          {
+            "region": "db129-meteor-right",
+            "sha256": "df0cecb895347068bf26ec4918cbeedd70675cbeebd8a2ec79231f998893c35f",
+            "lines": [
+              "790 NEXT:COLOR2",
+              "800 LOCATE0,0:PRINT\"SC\";SC",
+              "810 LOCATE8,0:PRINT\"HS\";HS"
+            ]
+          }
+        ]
+      }
     }
   },
   "volume": "1984-10"
