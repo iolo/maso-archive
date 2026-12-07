@@ -7278,3 +7278,10 @@ The loop diagram names four numbered lines, including both GOTO targets.
 Each of the four numbered steps in article 0014 repeats the source rows
 of its corresponding addition example. The regenerated October reader
 matched the previous export byte for byte.
+
+October 1987 articles 0007, 0016, 0017, 0020, 0021, 0037, 0040,
+0041 and 0051, 27 numbered printouts. Keep all 5,454 boundaries
+between source rows. The source numbers increase across the restored
+columns, including in the listings with variable numbering increments.
+Article 0016 also has 46 addressed rows containing only object bytes.
+The regenerated October reader matched the previous export byte for byte.
