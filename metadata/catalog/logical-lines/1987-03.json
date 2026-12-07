@@ -1724,13 +1724,27 @@
         "items": [
           "mail-message"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "item=next_item_in_mailbox;\nitem display;",
+            "reason": "The first row selects an item. The second sends it the display message."
+          }
+        ]
       },
       "mail-code": {
         "items": [
           "mail-code"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "item:=next_item_in_mailbox;\ncase item.type of\n  LETTER : display_letter;\n  BILL : display_bill;\n  FILE : display_file;\n  PRICE_LIST : display_pricelist;\nend;",
+            "reason": "The Pascal case statement assigns a separate row to each item type and its display routine."
+          }
+        ]
       },
       "symbol": {
         "items": [
@@ -1742,19 +1756,40 @@
         "items": [
           "iftrue"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "index <= limit\n  ifTrue : [total ← total + (list at : index)]",
+            "reason": "The indented ifTrue message applies to the comparison on the preceding row."
+          }
+        ]
       },
       "loop": {
         "items": [
           "loop"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "index := 1;\nwhile index<=limit do\n  begin\n    total := total+list[index];\n    index := index+1;\n  end;",
+            "reason": "The while condition introduces a begin/end block containing two separate assignments."
+          }
+        ]
       },
       "ada": {
         "items": [
           "ada"
         ],
-        "format": "ads"
+        "format": "ads",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "package Vect_Pack is\n  type vector is record\n    x : integer;\n    y : integer;\n  end record\n  function \"+\"(a,b : in vector) return vector;\nend Vect_Pack;",
+            "reason": "The x and y fields occupy separate rows. The operator declaration follows the end of the record on a new row."
+          }
+        ]
       }
     },
     "0014": {

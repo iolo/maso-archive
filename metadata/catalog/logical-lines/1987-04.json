@@ -212,31 +212,66 @@
         "items": [
           "c-sum"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "sum = 0;  i = 0;\nwhile (i<10)\n    sum += data[i++];",
+            "reason": "The initial assignments share a row. The while condition and its indented body occupy separate rows."
+          }
+        ]
       },
       "p-sum": {
         "items": [
           "p-sum"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "sum := 0;  i := 0;\nwhile (i<10) do\nbegin\n    sum := sum + data[i];\n    i := i + 1;\nend;",
+            "reason": "Two initializations share one row. The while body contains two separate assignments between begin and end."
+          }
+        ]
       },
       "c-branch": {
         "items": [
           "c-branch"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "if (ch == 'a') {\n    apple++;   x *= y;   /* x = x*y */\n} else if (ch == 'b') {\n    banana++; y *= x;   /* y = y*x */\n} else\n    others++;",
+            "reason": "Each branch starts on its own row. The two statements and their comment in each braced branch share a row."
+          }
+        ]
       },
       "struct": {
         "items": [
           "struct"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "struct node {\n    int data;\n    struct node *next;\n};",
+            "reason": "The structure header, two field declarations and closing brace occupy separate rows."
+          }
+        ]
       },
       "prog1": {
         "items": [
           "prog1"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "struct node {\n        int data;\n        struct node *next;\n};\n\nmain()\n{\n        int i;\n        struct node *ptr, *nevp\n\n        ptr = nevp = (struct node*) malloc(sizeof(struct node));\n        for (i=0; i<10; i++) {\n            nevp -> data = i;\n            nevp = nevp -> next = (struct node*) malloc(sizeof(struct node));\n        }\n}       /* main */",
+            "reason": "The node definition precedes main. The pointer declaration and allocation assignment are distinct even though the restored declaration lacks a terminating semicolon."
+          }
+        ]
       },
       "operator-list": {
         "items": [
@@ -260,13 +295,27 @@
         "items": [
           "macro-left"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": ".PSECT\n    .\n    .\n    .\n  LD A, B\n  ST B, MEM1\n    .\n    .\n    .\n  LD C, D\n  ST D, MEM1\n    .\n    .\n    .\n  LD E, F\n  ST F, MEM1\n.END",
+            "reason": "The LD and ST instructions are paired on consecutive rows. The dot-only omission rows separate instruction pairs."
+          }
+        ]
       },
       "macro-right": {
         "items": [
           "macro-right"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "MACRO LDST ARG1, ARG2\n  LD ARG1, ARG2\n  ST ARG2, MEM1\nMEND\n\n.PSECT\n    .\n    .\n    .\n  LDST A, B\n    .\n    .\n    .\n  LDST C, D\n    .\n    .\n    .\n  LDST E, F\n.END",
+            "reason": "LD and ST form the macro body before MEND. Each later invocation replaces an instruction pair and the dot rows mark omitted material."
+          }
+        ]
       },
       "assignment": {
         "items": [
@@ -278,31 +327,66 @@
         "items": [
           "exception-a"
         ],
-        "format": "ada"
+        "format": "ada",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "OVERFLOW, UNDERFLOW : exception;\nSINGULAR            : exception;",
+            "reason": "The first declaration groups OVERFLOW and UNDERFLOW. SINGULAR has its own declaration."
+          }
+        ]
       },
       "exception-b": {
         "items": [
           "exception-b"
         ],
-        "format": "ada"
+        "format": "ada",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "if DETERMINANT = 0 then\n   raise SINGULAR;\nend if;",
+            "reason": "The conditional, indented raise statement and end if occupy separate rows."
+          }
+        ]
       },
       "exception-c": {
         "items": [
           "exception-c"
         ],
-        "format": "ada"
+        "format": "ada",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "exception\n  when SINGULAR =>\n    PUT(\"MATRIX IS SINGULAR\");",
+            "reason": "The exception section opens with a handler choice. The indented PUT call is its action."
+          }
+        ]
       },
       "mail-code": {
         "items": [
           "mail-code"
         ],
-        "format": "ada"
+        "format": "ada",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "task MAILBOX is\n   entry SEND(INMAIL : in MESSAGE);\n   entry RECEIVE(OUTMAIL : out MESSAGE);\nend;\ntask body MAILBOX is\n   BUFFER : MESSAGE;\nbegin\n   loop\n      accept SEND(INMAIL : in MESSAGE) do\n         BUFFER := INMAIL;\n      end;\n      accept RECEIVE(OUTMAIL : out MESSAGE) do\n         OUTMAIL := BUFFER;\n      end;\n   end loop;\nend MAILBOX;",
+            "reason": "SEND and RECEIVE are distinct entries. The task body accepts each in its own block, with the buffer assignment on the next row."
+          }
+        ]
       },
       "task-code": {
         "items": [
           "task-code"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "procedure TASK_EX is\n S1, S2, ... Sm의 정의\n R1, R2, ... Rn의 정의\n MAILBOX 태스크의 정의\nbegin\n   initiate S1,S2,...,Sm;\n   initiate R1,R2,...,Rn;\n   initiate MAILBOX;\nend;",
+            "reason": "The three description rows introduce the sender, receiver and mailbox tasks. Each initiate statement starts its own row."
+          }
+        ]
       },
       "x": {
         "items": [
@@ -314,7 +398,14 @@
         "items": [
           "abc"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "a=3\nb=a+4\ny=(a+5)+b",
+            "reason": "Three separate assignments define a, b and y in that order."
+          }
+        ]
       },
       "evaluate-one": {
         "items": [
@@ -332,13 +423,27 @@
         "items": [
           "reorder"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "y=(a+5)+b\na=3\nb=a+4",
+            "reason": "Three separate assignments put the expression for y before the assignments to a and b."
+          }
+        ]
       },
       "blocks-ex": {
         "items": [
           "blocks-ex"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "c := 3;\nd := c + 2;\nparbegin\n   a := 3;\n   b := c + d;\n   e := 5;\nparend;\ny := b + e;\nz := 1 + y;",
+            "reason": "The assignments before, within and after the parbegin/parend block start on separate rows."
+          }
+        ]
       }
     },
     "0006": {

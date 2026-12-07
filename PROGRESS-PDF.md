@@ -5993,3 +5993,14 @@ page 97 the archived box shows five left-aligned Ada type declarations
 and indented Korean explanations. The restored text already joins the
 physical wraps inside those explanations. Regeneration reproduced all
 26 June reader article projections.
+
+March 1987 article 0013 and April 1987 article 0005, comparative
+programming examples. Keep the 123 internal breaks in 20 multiline
+exports. The other ten examples occupy one row each. In March the
+mailbox case labels each introduce a display operation. In April
+the Ada mailbox has separate SEND and RECEIVE accept blocks. In the
+paired assembly examples the dots occupy omission rows and three
+macro invocations correspond to three pairs of instructions. The
+restored pointer declaration in prog1 ends without a semicolon before
+the allocation statement. The break is intentional. Regeneration
+reproduced all 41 reader article projections across the two volumes.
