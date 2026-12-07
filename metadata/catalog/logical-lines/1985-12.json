@@ -698,6 +698,11 @@
         "block": "basic-b-2",
         "excerpt": "CSAVE “BLOCK”",
         "format": "txt"
+      },
+      "collision-table-address": {
+        "block": "collision-c-3",
+        "excerpt": "LD HL,1800H ; HL에 1800H를 기억시킨다.\nLD DE,32 ; 더해 나갈 32를 PE에 넣는다.\nLD A,(BY)\nSRL A\nSRL A\nSRL A\nLD B,A\nLOOP:\nADD HL DE\nDJNZ Loop\nLD A(BX)\nSRL A\nSRL A\nSRL A\nLD E,A\nADD HL,DE",
+        "format": "asm"
       }
     },
     "0047": {
@@ -839,6 +844,15 @@
     "0016": [
       "original-labels",
       "patched-labels"
+    ],
+    "0045": [
+      "collision-c-3"
+    ]
+  },
+  "mixed_prose_regions": {
+    "0045": [
+      "collision-c",
+      "collision-d"
     ]
   }
 }

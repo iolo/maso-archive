@@ -89,6 +89,21 @@
         "block": "c42",
         "excerpt": "10 FOR I=1 TO 10\n10 PRINT I\n10 NEXT",
         "format": "bas"
+      },
+      "trace-on": {
+        "block": "a38",
+        "excerpt": "LD A, AFH       ;0이 아닌 활성화값을\nLD (F7C4H), A   ;넣어준다.\nRET",
+        "format": "asm"
+      },
+      "trace-off": {
+        "block": "a38",
+        "excerpt": "XOR A\nLD (F7C4H), A\nRET",
+        "format": "asm"
+      },
+      "token-entry": {
+        "block": "a42",
+        "excerpt": "LD C,(HL)\nINC HL\nLD B,(HL)",
+        "format": "asm"
       }
     },
     "0006": {
@@ -631,6 +646,11 @@
           "p2"
         ],
         "format": "pas"
+      },
+      "bios-memory-example": {
+        "block": "asm",
+        "excerpt": "MOV AX, 40H;get BIOS data segment of hex 40…\nMOV ES, AX;…into ES segment register\nMOV WORD PTR ES : 19, 256; set memory to 256K\nINT 19H; reboot system",
+        "format": "asm"
       }
     },
     "0023": {
@@ -837,7 +857,12 @@
   },
   "prose_example_items": {
     "0005": [
-      "c42"
+      "c42",
+      "a38",
+      "a42"
+    ],
+    "0016": [
+      "asm"
     ]
   },
   "mixed_prose_regions": {
@@ -845,7 +870,17 @@
       "c42",
       "a43",
       "b43",
-      "c43"
+      "c43",
+      "a38",
+      "a39",
+      "a40",
+      "b40",
+      "c40",
+      "a42",
+      "b42"
+    ],
+    "0016": [
+      "asm"
     ]
   }
 }

@@ -7689,3 +7689,18 @@ preceding instruction's byte count. The final JP at C922 occupies three
 bytes through C924, the endpoint in the article's BASIC loader. The
 explanations below the disassembly remain in the
 [restored figure descriptions](archive/scans/1985-12/restoration/whole-issue/articles/0016/reading.json).
+
+December 1985 article 0045. The collision example uses 16 assembly
+rows to calculate a pattern-table address. Keep the standalone LOOP
+label and each of the repeated SRL instructions. The explanatory
+paragraph starts after ADD HL,DE. See the
+[collision example](archive/scans/1985-12/restoration/whole-issue/articles/0045/reading.json).
+
+August 1987 article 0005. TRON, TROFF and the token-entry lookup each
+have three assembly instructions. The TRON explanation continues across
+two inline comments, each attached to its own instruction. The two RET
+instructions end separate examples. Article 0016's BIOS example likewise
+continues a comment across its first two MOV instructions and ends with
+INT 19H. The four exports preserve those breaks. See the
+[interpreter examples](archive/scans/1987-08/restoration/whole-issue/articles/0005/reading.json)
+and [BIOS example](archive/scans/1987-08/restoration/whole-issue/articles/0016/reading.json).
