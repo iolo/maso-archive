@@ -187,6 +187,22 @@ FIXED_FORM_START = re.compile(
     r'[A-Z][A-Z0-9]*[ \t]*(?:\([^()\r\n]+\)[ \t]*)?=[ \t]*\S)', re.I)
 
 
+def batch_label_boundaries(text):
+    """Locate separate label rows referenced by a GOTO in the same listing."""
+    lines = text.splitlines()
+    targets = set()
+    for line in lines:
+        jump = re.fullmatch(r'\s*@?(?:if\s+.+?\s+)?goto\s+([a-z0-9_]+)\s*', line, re.I)
+        if jump:
+            targets.add(jump[1].upper())
+    kept = []
+    for row, line in enumerate(lines[1:], 2):
+        label = re.fullmatch(r'\s*:\s*([a-z0-9_]+)\s*', line, re.I)
+        if label and label[1].upper() in targets:
+            kept.append(row)
+    return kept
+
+
 def fixed_form_statement_starts(text):
     """Keep a break between two statement starts with a blank in column six."""
     lines = text.splitlines()
@@ -803,6 +819,10 @@ def reader_inventory(data, projection):
             spans = addressed_boundaries(listing['text'])
             if spans:
                 record['keep_addressed_rows'] = spans
+            if target.suffix.lower() == '.bat':
+                kept = batch_label_boundaries(listing['text'])
+                if kept:
+                    record['keep_before_batch_labels'] = kept
             if target.suffix in ('.c', '.h', '.cpp', '.hpp'):
                 rows = listing['text'].splitlines()
                 directives = [bool(CPP_COMPLETE_DIRECTIVE.fullmatch(row)) for row in rows]

@@ -278,3 +278,12 @@ and graphics commands such as LSET, FIELD, VPOKE, LABEL and PATTERN.
 Recognize the complete keyword and require increasing decimal labels
 on adjacent rows. In the 7,741-export build these forms and the other
 added keywords establish 1,416 further Keep boundaries in 281 exports.
+
+### DOS batch labels
+
+Keep the break before a standalone colon-prefixed label when a GOTO
+or conditional GOTO names it in the same restored batch file. Compare
+labels case-insensitively. The reader inventory records the destination
+row as keep_before_batch_labels. In February 1987 makeasm.bat the
+printed GOTO ASMFAIL and :ASMFILE disagree, so this rule supplies no
+decision for that label.

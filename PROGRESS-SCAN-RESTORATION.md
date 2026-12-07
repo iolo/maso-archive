@@ -7960,3 +7960,12 @@ each complete C initializer with its resulting array on the same row.
 In October article 0017, figure 2, Keep the declaration, Begin, Initialize
 call, program placeholder and End rows. Verified the six referenced
 figure assets against their reader inventory digests.
+
+### Paper listing review of DOS batch labels
+
+The February, June, July and December 1987 volumes and the March 1995
+volume contain 45 breaks before labels referenced by GOTO in 20 batch
+exports. Keep those breaks. June 1987 menu1.bat, for example, jumps
+back to :START and conditionally branches to :L2 through :L6. Each
+target begins its own row. The reader audit verified all 7,756 paper
+exports and recorded the destination row numbers in its inventory.
