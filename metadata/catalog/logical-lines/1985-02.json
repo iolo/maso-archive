@@ -4836,6 +4836,1982 @@
           }
         ]
       }
+    },
+    "0036": {
+      "save-main": {
+        "blocks": [
+          "save-main"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "save-tape": {
+        "blocks": [
+          "save-tape"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "save-shapes": {
+        "blocks": [
+          "save-shapes"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "save-monitor": {
+        "blocks": [
+          "save-monitor"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "listing1": {
+        "blocks": [
+          "listing1-68",
+          "listing1-69-left",
+          "listing1-69-right",
+          "listing1-70-left",
+          "listing1-70-right",
+          "listing1-71-left",
+          "listing1-71-right",
+          "listing1-72-left",
+          "listing1-72-right",
+          "listing1-73-left",
+          "listing1-73-right",
+          "listing1-74-left",
+          "listing1-74-right",
+          "listing1-75-left",
+          "listing1-75-right"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "120 LOMEM: 26000: ROT= 0: SCALE= 1:P =\n    - 16368: DIM R(20),AN(7,20),NR(2),",
+            "replacement": "120 LOMEM: 26000: ROT= 0: SCALE= 1:P = - 16368: DIM R(20),AN(7,20),NR(2),"
+          },
+          {
+            "match": "- 16368: DIM R(20),AN(7,20),NR(2),\n    E(7),TN(8),N$(11): ONERR GOTO 2250",
+            "replacement": "- 16368: DIM R(20),AN(7,20),NR(2), E(7),TN(8),N$(11): ONERR GOTO 2250"
+          },
+          {
+            "match": "130 TEXT : HOME : NORMAL : SPEED= 255:\n    POKE 32,9: VTAB 7",
+            "replacement": "130 TEXT : HOME : NORMAL : SPEED= 255: POKE 32,9: VTAB 7"
+          },
+          {
+            "match": "140 POKE 32,0: IF PEEK (232) + PEEK\n    (233) * 256 < > 24576 OR PEEK (24",
+            "replacement": "140 POKE 32,0: IF PEEK (232) + PEEK (233) * 256 < > 24576 OR PEEK (24"
+          },
+          {
+            "match": "(233) * 256 < > 24576 OR PEEK (24\n    576) < > 82 THEN PRINT CHR$ (4);",
+            "replacement": "(233) * 256 < > 24576 OR PEEK (24576) < > 82 THEN PRINT CHR$ (4);"
+          },
+          {
+            "match": "576) < > 82 THEN PRINT CHR$ (4);\n    \"BLOAD MM.SHAPES,A$6000\": POKE 232,",
+            "replacement": "576) < > 82 THEN PRINT CHR$ (4); \"BLOAD MM.SHAPES,A$6000\": POKE 232,"
+          },
+          {
+            "match": "\"BLOAD MM.SHAPES,A$6000\": POKE 232,\n    0: POKE 233,96",
+            "replacement": "\"BLOAD MM.SHAPES,A$6000\": POKE 232, 0: POKE 233,96"
+          },
+          {
+            "match": "150 FOR L = 1 TO 7: FOR E = 0 TO 20:AN\n    (L,E) = 0: NEXT E: NEXT L: GOSUB 22",
+            "replacement": "150 FOR L = 1 TO 7: FOR E = 0 TO 20:AN(L,E) = 0: NEXT E: NEXT L: GOSUB 22"
+          },
+          {
+            "match": "(L,E) = 0: NEXT E: NEXT L: GOSUB 22\n    30: GOTO 1490",
+            "replacement": "(L,E) = 0: NEXT E: NEXT L: GOSUB 2230: GOTO 1490"
+          },
+          {
+            "match": "190 BX = X: FOR T = 1 TO LEN (S$):A$ =\n    MID$ (S$,T,1): IF ASC (A$) < > 3",
+            "replacement": "190 BX = X: FOR T = 1 TO LEN (S$):A$ = MID$ (S$,T,1): IF ASC (A$) < > 3"
+          },
+          {
+            "match": "MID$ (S$,T,1): IF ASC (A$) < > 3\n    2 THEN XDRAW ASC (A$) - 26 + 48 *",
+            "replacement": "MID$ (S$,T,1): IF ASC (A$) < > 32 THEN XDRAW ASC (A$) - 26 + 48 *"
+          },
+          {
+            "match": "2 THEN XDRAW ASC (A$) - 26 + 48 *\n    AN AT BX,Y",
+            "replacement": "2 THEN XDRAW ASC (A$) - 26 + 48 * AN AT BX,Y"
+          },
+          {
+            "match": "220 S$ = N$ + \", THIS IS TRY \" + STR$\n    (TRY) + \" ON PROBLEM \" +. STR$ (W) +",
+            "replacement": "220 S$ = N$ + \", THIS IS TRY \" + STR$ (TRY) + \" ON PROBLEM \" +. STR$ (W) +"
+          },
+          {
+            "match": "(TRY) + \" ON PROBLEM \" +. STR$ (W) +\n    \".\": GOSUB 170:X = (S - 1) * 7:Y =",
+            "replacement": "(TRY) + \" ON PROBLEM \" +. STR$ (W) + \".\": GOSUB 170:X = (S - 1) * 7:Y ="
+          },
+          {
+            "match": "\".\": GOSUB 170:X = (S - 1) * 7:Y =\n    AY(0) - 8 * (A = 4): GOSUB 190: RETURN",
+            "replacement": "\".\": GOSUB 170:X = (S - 1) * 7:Y = AY(0) - 8 * (A = 4): GOSUB 190: RETURN"
+          },
+          {
+            "match": "230 S$ = \"SO FAR YOU HAVE \" + STR$ (NR\n    (1) + NR(2)) + \" RIGHT OUT OF \" + STR$",
+            "replacement": "230 S$ = \"SO FAR YOU HAVE \" + STR$ (NR(1) + NR(2)) + \" RIGHT OUT OF \" + STR$"
+          },
+          {
+            "match": "(1) + NR(2)) + \" RIGHT OUT OF \" + STR$\n    (W - 1) + \".\": GOSUB 170:X = (S - 1",
+            "replacement": "(1) + NR(2)) + \" RIGHT OUT OF \" + STR$ (W - 1) + \".\": GOSUB 170:X = (S - 1"
+          },
+          {
+            "match": "(W - 1) + \".\": GOSUB 170:X = (S - 1\n    ) * 7:Y = Y + 16: GOSUB 190: RETURN",
+            "replacement": "(W - 1) + \".\": GOSUB 170:X = (S - 1) * 7:Y = Y + 16: GOSUB 190: RETURN"
+          },
+          {
+            "match": "250 TT = UL + L * (UL = 0): FOR T = AX(\n    TT) TO AX STEP 14: XDRAW 1 AT T,AY(",
+            "replacement": "250 TT = UL + L * (UL = 0): FOR T = AX(TT) TO AX STEP 14: XDRAW 1 AT T,AY("
+          },
+          {
+            "match": "TT) TO AX STEP 14: XDRAW 1 AT T,AY(\n    TT): NEXT T:UL = L * (UL = 0): IF R",
+            "replacement": "TT) TO AX STEP 14: XDRAW 1 AT T,AY(TT): NEXT T:UL = L * (UL = 0): IF R"
+          },
+          {
+            "match": "TT): NEXT T:UL = L * (UL = 0): IF R\n    (20) = 0 THEN SR = 0:R = 0:RG = 0: RETURN",
+            "replacement": "TT): NEXT T:UL = L * (UL = 0): IF R(20) = 0 THEN SR = 0:R = 0:RG = 0: RETURN"
+          },
+          {
+            "match": "270 RG = 0: FOR EC = 19 TO ES STEP - 1\n    :RT = R(EC) - INT (R(EC) / 100) *",
+            "replacement": "270 RG = 0: FOR EC = 19 TO ES STEP - 1:RT = R(EC) - INT (R(EC) / 100) *"
+          },
+          {
+            "match": ":RT = R(EC) - INT (R(EC) / 100) *\n    100: IF RT THEN SU = 0: GOSUB 350: XDRAW",
+            "replacement": ":RT = R(EC) - INT (R(EC) / 100) * 100: IF RT THEN SU = 0: GOSUB 350: XDRAW"
+          },
+          {
+            "match": "100: IF RT THEN SU = 0: GOSUB 350: XDRAW\n    RT + 60 - 48 * R AT RX,Y:R(20) = R(",
+            "replacement": "100: IF RT THEN SU = 0: GOSUB 350: XDRAW RT + 60 - 48 * R AT RX,Y:R(20) = R("
+          },
+          {
+            "match": "RT + 60 - 48 * R AT RX,Y:R(20) = R(\n    20) - R(EC):R(EC) = 0:RG = 0: IF R(",
+            "replacement": "RT + 60 - 48 * R AT RX,Y:R(20) = R(20) - R(EC):R(EC) = 0:RG = 0: IF R("
+          },
+          {
+            "match": "20) - R(EC):R(EC) = 0:RG = 0: IF R(\n    20) = 0 THEN EC = ES",
+            "replacement": "20) - R(EC):R(EC) = 0:RG = 0: IF R(20) = 0 THEN EC = ES"
+          },
+          {
+            "match": "300 FOR T = E(2) + 2 TO E(2) + 2 + BD:\n    XDRAW 1 AT 266 - T * 14,AY(2) + 4:",
+            "replacement": "300 FOR T = E(2) + 2 TO E(2) + 2 + BD: XDRAW 1 AT 266 - T * 14,AY(2) + 4:"
+          },
+          {
+            "match": "XDRAW 1 AT 266 - T * 14,AY(2) + 4:\n    NEXT : XDRAW 5 AT 266 - (T - 1) *",
+            "replacement": "XDRAW 1 AT 266 - T * 14,AY(2) + 4: NEXT : XDRAW 5 AT 266 - (T - 1) *"
+          },
+          {
+            "match": "NEXT : XDRAW 5 AT 266 - (T - 1) *\n    14,AY(2) + 4: RETURN",
+            "replacement": "NEXT : XDRAW 5 AT 266 - (T - 1) * 14,AY(2) + 4: RETURN"
+          },
+          {
+            "match": "320 FOR Y = AY(0) TO AY(0) + 15: HPLOT\n    0,Y TO 62,Y: NEXT Y",
+            "replacement": "320 FOR Y = AY(0) TO AY(0) + 15: HPLOT 0,Y TO 62,Y: NEXT Y"
+          },
+          {
+            "match": "330 HCOLOR= 3: FOR Y = 152 + 24 * (A <\n    4) TO 167 + 24 * (A < 4): HPLOT 0,Y",
+            "replacement": "330 HCOLOR= 3: FOR Y = 152 + 24 * (A < 4) TO 167 + 24 * (A < 4): HPLOT 0,Y"
+          },
+          {
+            "match": "4) TO 167 + 24 * (A < 4): HPLOT 0,Y\n    TO 76,Y: NEXT Y: RETURN",
+            "replacement": "4) TO 167 + 24 * (A < 4): HPLOT 0,Y TO 76,Y: NEXT Y: RETURN"
+          },
+          {
+            "match": "350 TT = 0:RX = 266 - (EC + SR) * 14:RG\n    = INT (R(EC) / 1000) * (RG = 0) +",
+            "replacement": "350 TT = 0:RX = 266 - (EC + SR) * 14:RG = INT (R(EC) / 1000) * (RG = 0) +"
+          },
+          {
+            "match": "= INT (R(EC) / 1000) * (RG = 0) +\n    RG:Y = RG - 100:T = R(EC) - RG * 10",
+            "replacement": "= INT (R(EC) / 1000) * (RG = 0) + RG:Y = RG - 100:T = R(EC) - RG * 10"
+          },
+          {
+            "match": "RG:Y = RG - 100:T = R(EC) - RG * 10\n    00 - RT: IF A = 1 OR A = 4 OR A = 5",
+            "replacement": "RG:Y = RG - 100:T = R(EC) - RG * 1000 - RT: IF A = 1 OR A = 4 OR A = 5"
+          },
+          {
+            "match": "00 - RT: IF A = 1 OR A = 4 OR A = 5\n    AND R = 0 OR T = 0 AND SU = 0 THEN",
+            "replacement": "00 - RT: IF A = 1 OR A = 4 OR A = 5 AND R = 0 OR T = 0 AND SU = 0 THEN"
+          },
+          {
+            "match": "AND R = 0 OR T = 0 AND SU = 0 THEN\n    380",
+            "replacement": "AND R = 0 OR T = 0 AND SU = 0 THEN 380"
+          },
+          {
+            "match": "360 HCOLOR= 3 * SU: DRAW 80 AT RX - 7 *\n    (A = 5),Y + 16 - 8 * (A = 5) + 8 *",
+            "replacement": "360 HCOLOR= 3 * SU: DRAW 80 AT RX - 7 * (A = 5),Y + 16 - 8 * (A = 5) + 8 *"
+          },
+          {
+            "match": "(A = 5),Y + 16 - 8 * (A = 5) + 8 *\n    (A = 2): DRAW 23 AT RX + 14 - 5 * (",
+            "replacement": "(A = 5),Y + 16 - 8 * (A = 5) + 8 * (A = 2): DRAW 23 AT RX + 14 - 5 * ("
+          },
+          {
+            "match": "(A = 2): DRAW 23 AT RX + 14 - 5 * (\n    A = 5),Y + 16 * (A = 2):TT = 1: IF",
+            "replacement": "(A = 2): DRAW 23 AT RX + 14 - 5 * (A = 5),Y + 16 * (A = 2):TT = 1: IF"
+          },
+          {
+            "match": "A = 5),Y + 16 * (A = 2):TT = 1: IF\n    R(EC + 1) > 0 AND SU OR T = 200 THEN",
+            "replacement": "A = 5),Y + 16 * (A = 2):TT = 1: IF R(EC + 1) > 0 AND SU OR T = 200 THEN"
+          },
+          {
+            "match": "R(EC + 1) > 0 AND SU OR T = 200 THEN\n    DRAW 66 AT RX - 6 * (A = 5),Y + 16",
+            "replacement": "R(EC + 1) > 0 AND SU OR T = 200 THEN DRAW 66 AT RX - 6 * (A = 5),Y + 16"
+          },
+          {
+            "match": "DRAW 66 AT RX - 6 * (A = 5),Y + 16\n    * (A = 2):TT = 2",
+            "replacement": "DRAW 66 AT RX - 6 * (A = 5),Y + 16 * (A = 2):TT = 2"
+          },
+          {
+            "match": "370 IF SU = 0 THEN HCOLOR= 3: DRAW TN\n    (EC - ES + 1) * (L < 4) + AN(L - 2 *",
+            "replacement": "370 IF SU = 0 THEN HCOLOR= 3: DRAW TN(EC - ES + 1) * (L < 4) + AN(L - 2 *"
+          },
+          {
+            "match": "(EC - ES + 1) * (L < 4) + AN(L - 2 *\n    (L > 3),EC + 1) * (L > 3) AT RX - 7",
+            "replacement": "(EC - ES + 1) * (L < 4) + AN(L - 2 * (L > 3),EC + 1) * (L > 3) AT RX - 7"
+          },
+          {
+            "match": "(L > 3),EC + 1) * (L > 3) AT RX - 7\n    * (A = 5),Y + 16 - 8 * (A = 5) + 8",
+            "replacement": "(L > 3),EC + 1) * (L > 3) AT RX - 7 * (A = 5),Y + 16 - 8 * (A = 5) + 8"
+          },
+          {
+            "match": "* (A = 5),Y + 16 - 8 * (A = 5) + 8\n    * (A = 2): IF R(EC + 1) > 0 THEN DRAW",
+            "replacement": "* (A = 5),Y + 16 - 8 * (A = 5) + 8 * (A = 2): IF R(EC + 1) > 0 THEN DRAW"
+          },
+          {
+            "match": "* (A = 2): IF R(EC + 1) > 0 THEN DRAW\n    23 AT RX - 5 * (A = 5),Y + 16 * (A =",
+            "replacement": "* (A = 2): IF R(EC + 1) > 0 THEN DRAW 23 AT RX - 5 * (A = 5),Y + 16 * (A ="
+          },
+          {
+            "match": "23 AT RX - 5 * (A = 5),Y + 16 * (A =\n    2)",
+            "replacement": "23 AT RX - 5 * (A = 5),Y + 16 * (A = 2)"
+          },
+          {
+            "match": "380 R(EC) = RG * 1000 + TT * 100 + RT:S\n    U = 0: RETURN",
+            "replacement": "380 R(EC) = RG * 1000 + TT * 100 + RT:SU = 0: RETURN"
+          },
+          {
+            "match": "400 UL = 0:LL = L - (K = 68): FOR T = 7\n    TO LL + 1 STEP - 1:UL = UL + AN(T",
+            "replacement": "400 UL = 0:LL = L - (K = 68): FOR T = 7 TO LL + 1 STEP - 1:UL = UL + AN(T"
+          },
+          {
+            "match": "TO LL + 1 STEP - 1:UL = UL + AN(T\n    ,20): NEXT T: FOR T = 14 * (LL = 2)",
+            "replacement": "TO LL + 1 STEP - 1:UL = UL + AN(T,20): NEXT T: FOR T = 14 * (LL = 2)"
+          },
+          {
+            "match": ",20): NEXT T: FOR T = 14 * (LL = 2)\n    TO 19 * (LL = 2):UL = UL - AN(3,T)",
+            "replacement": ",20): NEXT T: FOR T = 14 * (LL = 2) TO 19 * (LL = 2):UL = UL - AN(3,T)"
+          },
+          {
+            "match": "TO 19 * (LL = 2):UL = UL - AN(3,T)\n    : NEXT T: IF UL < > 0 OR AN(LL,20)",
+            "replacement": "TO 19 * (LL = 2):UL = UL - AN(3,T): NEXT T: IF UL < > 0 OR AN(LL,20)"
+          },
+          {
+            "match": ": NEXT T: IF UL < > 0 OR AN(LL,20)\n    = 0 THEN NEXT Z",
+            "replacement": ": NEXT T: IF UL < > 0 OR AN(LL,20) = 0 THEN NEXT Z"
+          },
+          {
+            "match": "410 FOR T = ES TO LE: IF AN(LL,T) = 0 AND\n    AN(LL - 1,T) * (LL > 2) = 0 THEN NEXT",
+            "replacement": "410 FOR T = ES TO LE: IF AN(LL,T) = 0 AND AN(LL - 1,T) * (LL > 2) = 0 THEN NEXT"
+          },
+          {
+            "match": "AN(LL - 1,T) * (LL > 2) = 0 THEN NEXT\n    T",
+            "replacement": "AN(LL - 1,T) * (LL > 2) = 0 THEN NEXT T"
+          },
+          {
+            "match": "420 FOR S = (LE) TO ES STEP - 1: IF A\n    N(LL,S) = 0 AND AN(LL - 1,S) = 0 THEN",
+            "replacement": "420 FOR S = (LE) TO ES STEP - 1: IF AN(LL,S) = 0 AND AN(LL - 1,S) = 0 THEN"
+          },
+          {
+            "match": "N(LL,S) = 0 AND AN(LL - 1,S) = 0 THEN\n    NEXT S",
+            "replacement": "N(LL,S) = 0 AND AN(LL - 1,S) = 0 THEN NEXT S"
+          },
+          {
+            "match": "430 S = S * (LL > 2) + LE * (LL = 2): IF\n    S < T THEN NEXT Z",
+            "replacement": "430 S = S * (LL > 2) + LE * (LL = 2): IF S < T THEN NEXT Z"
+          },
+          {
+            "match": "440 FOR SS = T TO S: IF ((AN(LL,SS) <\n    100) + (K = 85)) = 1 THEN XDRAW 1 AT",
+            "replacement": "440 FOR SS = T TO S: IF ((AN(LL,SS) < 100) + (K = 85)) = 1 THEN XDRAW 1 AT"
+          },
+          {
+            "match": "100) + (K = 85)) = 1 THEN XDRAW 1 AT\n    AX - (SS - ES) * 14,AY(LL):AN(LL,SS",
+            "replacement": "100) + (K = 85)) = 1 THEN XDRAW 1 AT AX - (SS - ES) * 14,AY(LL):AN(LL,SS"
+          },
+          {
+            "match": "AX - (SS - ES) * 14,AY(LL):AN(LL,SS\n    ) = AN(LL,SS) + 100 - 200 * (K = 85",
+            "replacement": "AX - (SS - ES) * 14,AY(LL):AN(LL,SS) = AN(LL,SS) + 100 - 200 * (K = 85"
+          },
+          {
+            "match": ") = AN(LL,SS) + 100 - 200 * (K = 85\n    ):AN(LL,20) = AN(LL,20) + 100 - 200",
+            "replacement": ") = AN(LL,SS) + 100 - 200 * (K = 85):AN(LL,20) = AN(LL,20) + 100 - 200"
+          },
+          {
+            "match": "):AN(LL,20) = AN(LL,20) + 100 - 200\n    * (K = 85)",
+            "replacement": "):AN(LL,20) = AN(LL,20) + 100 - 200 * (K = 85)"
+          },
+          {
+            "match": "480 FOR L = 7 TO 1 STEP - 1: IF AN(L,\n    20) = 0 AND ((UL = L) * (A = 4) = 0",
+            "replacement": "480 FOR L = 7 TO 1 STEP - 1: IF AN(L, 20) = 0 AND ((UL = L) * (A = 4) = 0"
+          },
+          {
+            "match": "20) = 0 AND ((UL = L) * (A = 4) = 0\n    ) THEN NEXT L: GOTO 540",
+            "replacement": "20) = 0 AND ((UL = L) * (A = 4) = 0) THEN NEXT L: GOTO 540"
+          },
+          {
+            "match": "490 IF UL = L AND A = 4 THEN GOSUB 25\n    0:UL = 0",
+            "replacement": "490 IF UL = L AND A = 4 THEN GOSUB 250:UL = 0"
+          },
+          {
+            "match": "500 FOR E = E(L) + (19 - E(L)) * (A =\n    5) * (L < 4) * (L < > 1) TO 0 STEP",
+            "replacement": "500 FOR E = E(L) + (19 - E(L)) * (A = 5) * (L < 4) * (L < > 1) TO 0 STEP"
+          },
+          {
+            "match": "5) * (L < 4) * (L < > 1) TO 0 STEP\n    - 1:SH = AN(L,E): IF SH = 0 THEN NEXT",
+            "replacement": "5) * (L < 4) * (L < > 1) TO 0 STEP - 1:SH = AN(L,E): IF SH = 0 THEN NEXT"
+          },
+          {
+            "match": "- 1:SH = AN(L,E): IF SH = 0 THEN NEXT\n    E: NEXT L: GOTO 540",
+            "replacement": "- 1:SH = AN(L,E): IF SH = 0 THEN NEXT E: NEXT L: GOTO 540"
+          },
+          {
+            "match": "510 X = 266 - E * 14: IF SH THEN HS = INT\n    (SH / 100): IF HS THEN XDRAW 1 AT",
+            "replacement": "510 X = 266 - E * 14: IF SH THEN HS = INT (SH / 100): IF HS THEN XDRAW 1 AT"
+          },
+          {
+            "match": "(SH / 100): IF HS THEN XDRAW 1 AT\n    X,AY(L):AN(L,20) = AN(L,20) - 100:A",
+            "replacement": "(SH / 100): IF HS THEN XDRAW 1 AT X,AY(L):AN(L,20) = AN(L,20) - 100:A"
+          },
+          {
+            "match": "X,AY(L):AN(L,20) = AN(L,20) - 100:A\n    N(L,E) = AN(L,E) - 100: IF AN(L,20)",
+            "replacement": "X,AY(L):AN(L,20) = AN(L,20) - 100:AN(L,E) = AN(L,E) - 100: IF AN(L,20)"
+          },
+          {
+            "match": "N(L,E) = AN(L,E) - 100: IF AN(L,20)\n    = 0 AND R(20) = 0 THEN E = 0: NEXT",
+            "replacement": "N(L,E) = AN(L,E) - 100: IF AN(L,20) = 0 AND R(20) = 0 THEN E = 0: NEXT"
+          },
+          {
+            "match": "= 0 AND R(20) = 0 THEN E = 0: NEXT\n    E: NEXT L: GOTO 540",
+            "replacement": "= 0 AND R(20) = 0 THEN E = 0: NEXT E: NEXT L: GOTO 540"
+          },
+          {
+            "match": "520 IF SH THEN SH = SH - HS * 100: IF\n    SH THEN XDRAW SH AT X,AY(L):AN(L,2",
+            "replacement": "520 IF SH THEN SH = SH - HS * 100: IF SH THEN XDRAW SH AT X,AY(L):AN(L,2"
+          },
+          {
+            "match": "SH THEN XDRAW SH AT X,AY(L):AN(L,2\n    0) = AN(L,20) - SH:AN(L.E) = 0: IF",
+            "replacement": "SH THEN XDRAW SH AT X,AY(L):AN(L,20) = AN(L,20) - SH:AN(L.E) = 0: IF"
+          },
+          {
+            "match": "0) = AN(L,20) - SH:AN(L.E) = 0: IF\n    AN(L,20) = 0 AND R(20) = 0 THEN E =",
+            "replacement": "0) = AN(L,20) - SH:AN(L.E) = 0: IF AN(L,20) = 0 AND R(20) = 0 THEN E ="
+          },
+          {
+            "match": "AN(L,20) = 0 AND R(20) = 0 THEN E =\n    0: NEXT E: NEXT L: GOTO 540",
+            "replacement": "AN(L,20) = 0 AND R(20) = 0 THEN E = 0: NEXT E: NEXT L: GOTO 540"
+          },
+          {
+            "match": "570 GOSUB 220:LL = L:L = 1:AN = 0:TRY =\n    TRY + 1: IF A = 4 THEN FOR T = 7 TO",
+            "replacement": "570 GOSUB 220:LL = L:L = 1:AN = 0:TRY = TRY + 1: IF A = 4 THEN FOR T = 7 TO"
+          },
+          {
+            "match": "TRY + 1: IF A = 4 THEN FOR T = 7 TO\n    1 STEP - 1:L = T:T = T - (T - 1) *",
+            "replacement": "TRY + 1: IF A = 4 THEN FOR T = 7 TO 1 STEP - 1:L = T:T = T - (T - 1) *"
+          },
+          {
+            "match": "1 STEP - 1:L = T:T = T - (T - 1) *\n    (AN(L,20) > 0): NEXT T: IF AN(L,20)",
+            "replacement": "1 STEP - 1:L = T:T = T - (T - 1) * (AN(L,20) > 0): NEXT T: IF AN(L,20)"
+          },
+          {
+            "match": "(AN(L,20) > 0): NEXT T: IF AN(L,20)\n    = 0 THEN 620",
+            "replacement": "(AN(L,20) > 0): NEXT T: IF AN(L,20) = 0 THEN 620"
+          },
+          {
+            "match": "580 FOR T = 19 TO ES STEP - 1:E = T:T\n    = T - (T - ES) * (AN(L,E) > 0): NEXT",
+            "replacement": "580 FOR T = 19 TO ES STEP - 1:E = T:T = T - (T - ES) * (AN(L,E) > 0): NEXT"
+          },
+          {
+            "match": "= T - (T - ES) * (AN(L,E) > 0): NEXT\n    T:AN$ = \"\": FOR T = ES TO E:S = AN(",
+            "replacement": "= T - (T - ES) * (AN(L,E) > 0): NEXT T:AN$ = \"\": FOR T = ES TO E:S = AN("
+          },
+          {
+            "match": "T:AN$ = \"\": FOR T = ES TO E:S = AN(\n    L,T): IF S < 70 OR S > 79 THEN T =",
+            "replacement": "T:AN$ = \"\": FOR T = ES TO E:S = AN(L,T): IF S < 70 OR S > 79 THEN T ="
+          },
+          {
+            "match": "L,T): IF S < 70 OR S > 79 THEN T =\n    E: NEXT T: GOTO 620",
+            "replacement": "L,T): IF S < 70 OR S > 79 THEN T = E: NEXT T: GOTO 620"
+          },
+          {
+            "match": "590 AN$ = STR$ (S - 70) + AN$: NEXT T:\n    IF A = 5 AND R$ = \"Y\" THEN FOR S =",
+            "replacement": "590 AN$ = STR$ (S - 70) + AN$: NEXT T: IF A = 5 AND R$ = \"Y\" THEN FOR S ="
+          },
+          {
+            "match": "IF A = 5 AND R$ = \"Y\" THEN FOR S =\n    0 TO ES - 4:E = S:S = S + ES * (AN(",
+            "replacement": "IF A = 5 AND R$ = \"Y\" THEN FOR S = 0 TO ES - 4:E = S:S = S + ES * (AN("
+          },
+          {
+            "match": "0 TO ES - 4:E = S:S = S + ES * (AN(\n    1,E) > 0): NEXT S: IF S = ES - 3 THEN",
+            "replacement": "0 TO ES - 4:E = S:S = S + ES * (AN(1,E) > 0): NEXT S: IF S = ES - 3 THEN"
+          },
+          {
+            "match": "1,E) > 0): NEXT S: IF S = ES - 3 THEN\n    620",
+            "replacement": "1,E) > 0): NEXT S: IF S = ES - 3 THEN 620"
+          },
+          {
+            "match": "600 IF A = 5 AND R$ = \"Y\" THEN RM = 0:\n    TT = 0: FOR T = E TO ES - 4:S = AN(",
+            "replacement": "600 IF A = 5 AND R$ = \"Y\" THEN RM = 0: TT = 0: FOR T = E TO ES - 4:S = AN("
+          },
+          {
+            "match": "TT = 0: FOR T = E TO ES - 4:S = AN(\n    1,T):RM = RM + (S - 70) * (S > 0) *",
+            "replacement": "TT = 0: FOR T = E TO ES - 4:S = AN(1,T):RM = RM + (S - 70) * (S > 0) *"
+          },
+          {
+            "match": "1,T):RM = RM + (S - 70) * (S > 0) *\n    10 ^ TT:TT = TT + 1: NEXT T:AN$ = A",
+            "replacement": "1,T):RM = RM + (S - 70) * (S > 0) * 10 ^ TT:TT = TT + 1: NEXT T:AN$ = A"
+          },
+          {
+            "match": "10 ^ TT:TT = TT + 1: NEXT T:AN$ = A\n    N$ + \" \" + CHR$ (47) + \" \" + STR$",
+            "replacement": "10 ^ TT:TT = TT + 1: NEXT T:AN$ = AN$ + \" \" + CHR$ (47) + \" \" + STR$"
+          },
+          {
+            "match": "N$ + \" \" + CHR$ (47) + \" \" + STR$\n    (RM)",
+            "replacement": "N$ + \" \" + CHR$ (47) + \" \" + STR$ (RM)"
+          },
+          {
+            "match": "640 X = 0:Y = AY(0):S$ = \"THE RIGHT\": GOSUB\n    190:Y = Y + 8:S$ = \"ANSWER IS\": GOSUB",
+            "replacement": "640 X = 0:Y = AY(0):S$ = \"THE RIGHT\": GOSUB 190:Y = Y + 8:S$ = \"ANSWER IS\": GOSUB"
+          },
+          {
+            "match": "190:Y = Y + 8:S$ = \"ANSWER IS\": GOSUB\n    190:Y = 152 + 24 * (A < 4):S$ = \"PR",
+            "replacement": "190:Y = Y + 8:S$ = \"ANSWER IS\": GOSUB 190:Y = 152 + 24 * (A < 4):S$ = \"PR"
+          },
+          {
+            "match": "190:Y = 152 + 24 * (A < 4):S$ = \"PR\n    ESS A KEY\": GOSUB 190:Y = Y + 8:S$ =",
+            "replacement": "190:Y = 152 + 24 * (A < 4):S$ = \"PRESS A KEY\": GOSUB 190:Y = Y + 8:S$ ="
+          },
+          {
+            "match": "ESS A KEY\": GOSUB 190:Y = Y + 8:S$ =\n    \"TO CONTINUE\": GOSUB 190",
+            "replacement": "ESS A KEY\": GOSUB 190:Y = Y + 8:S$ = \"TO CONTINUE\": GOSUB 190"
+          },
+          {
+            "match": "650 X = LX:Y = AY(0):S$ = CA$:AN = 1: GOSUB\n    190:AN = 0: IF TT < 1 THEN POKE P,",
+            "replacement": "650 X = LX:Y = AY(0):S$ = CA$:AN = 1: GOSUB 190:AN = 0: IF TT < 1 THEN POKE P,"
+          },
+          {
+            "match": "190:AN = 0: IF TT < 1 THEN POKE P,\n    0: GET A$: PRINT :K = ASC (A$):TT =",
+            "replacement": "190:AN = 0: IF TT < 1 THEN POKE P, 0: GET A$: PRINT :K = ASC (A$):TT ="
+          },
+          {
+            "match": "0: GET A$: PRINT :K = ASC (A$):TT =\n    TT + 1: GOTO 650",
+            "replacement": "0: GET A$: PRINT :K = ASC (A$):TT = TT + 1: GOTO 650"
+          },
+          {
+            "match": "660 HCOLOR= 0: GOSUB 320: GOSUB 470:W =\n    W + (K = 27): GOTO 870",
+            "replacement": "660 HCOLOR= 0: GOSUB 320: GOSUB 470:W = W + (K = 27): GOTO 870"
+          },
+          {
+            "match": "690 S$ = \"GOOD WORK, \" + N$ + \"!!! THAT\n    'S RIGHT!!!\": GOSUB 170:X = (S - 1)",
+            "replacement": "690 S$ = \"GOOD WORK, \" + N$ + \"!!! THAT'S RIGHT!!!\": GOSUB 170:X = (S - 1)"
+          },
+          {
+            "match": "'S RIGHT!!!\": GOSUB 170:X = (S - 1)\n    * 7:Y = AY(0): GOSUB 190: GOSUB 33",
+            "replacement": "'S RIGHT!!!\": GOSUB 170:X = (S - 1) * 7:Y = AY(0): GOSUB 190: GOSUB 33"
+          },
+          {
+            "match": "* 7:Y = AY(0): GOSUB 190: GOSUB 33\n    0",
+            "replacement": "* 7:Y = AY(0): GOSUB 190: GOSUB 330"
+          },
+          {
+            "match": "700 IF TT < 1 THEN X = 0:Y = 152 + 24 *\n    (A < 4):S$ = \"PRESS A KEY\": GOSUB 1",
+            "replacement": "700 IF TT < 1 THEN X = 0:Y = 152 + 24 * (A < 4):S$ = \"PRESS A KEY\": GOSUB 1"
+          },
+          {
+            "match": "700 IF TT < 1 THEN X = 0:Y = 152 + 24 * (A < 4):S$ = \"PRESS A KEY\": GOSUB 1\n    90:Y = Y + 8:S$ = \"TO CONTINUE\": GOSUB",
+            "replacement": "700 IF TT < 1 THEN X = 0:Y = 152 + 24 * (A < 4):S$ = \"PRESS A KEY\": GOSUB 190:Y = Y + 8:S$ = \"TO CONTINUE\": GOSUB"
+          },
+          {
+            "match": "700 IF TT < 1 THEN X = 0:Y = 152 + 24 * (A < 4):S$ = \"PRESS A KEY\": GOSUB 190:Y = Y + 8:S$ = \"TO CONTINUE\": GOSUB\n    190: POKE P,0: GET A$: PRINT :K = ASC",
+            "replacement": "700 IF TT < 1 THEN X = 0:Y = 152 + 24 * (A < 4):S$ = \"PRESS A KEY\": GOSUB 190:Y = Y + 8:S$ = \"TO CONTINUE\": GOSUB 190: POKE P,0: GET A$: PRINT :K = ASC"
+          },
+          {
+            "match": "190: POKE P,0: GET A$: PRINT :K = ASC\n    (A$):TT = 2: GOTO 690",
+            "replacement": "190: POKE P,0: GET A$: PRINT :K = ASC (A$):TT = 2: GOTO 690"
+          },
+          {
+            "match": "710 NR(TRY - 1) = NR(TRY - 1) + 1: GOSUB\n    470:W = W + (K = 27): GOTO 870",
+            "replacement": "710 NR(TRY - 1) = NR(TRY - 1) + 1: GOSUB 470:W = W + (K = 27): GOTO 870"
+          },
+          {
+            "match": "740 S$ = \"NOPE, THA'S NOT RIGHT, \" + N$\n    + \",\": GOSUB 170:X = (S - 1) * 7:Y",
+            "replacement": "740 S$ = \"NOPE, THA'S NOT RIGHT, \" + N$ + \",\": GOSUB 170:X = (S - 1) * 7:Y"
+          },
+          {
+            "match": "+ \",\": GOSUB 170:X = (S - 1) * 7:Y\n    = AY(0) - 8 * (A = 4): GOSUB 190:S",
+            "replacement": "+ \",\": GOSUB 170:X = (S - 1) * 7:Y = AY(0) - 8 * (A = 4): GOSUB 190:S"
+          },
+          {
+            "match": "= AY(0) - 8 * (A = 4): GOSUB 190:S\n    $ = \"TRY AGAIN!!!\": GOSUB 170:X = (",
+            "replacement": "= AY(0) - 8 * (A = 4): GOSUB 190:S$ = \"TRY AGAIN!!!\": GOSUB 170:X = ("
+          },
+          {
+            "match": "$ = \"TRY AGAIN!!!\": GOSUB 170:X = (\n    S - 1) * 7:Y = Y + 16: GOSUB 190: GOSUB",
+            "replacement": "$ = \"TRY AGAIN!!!\": GOSUB 170:X = (S - 1) * 7:Y = Y + 16: GOSUB 190: GOSUB"
+          },
+          {
+            "match": "S - 1) * 7:Y = Y + 16: GOSUB 190: GOSUB\n    330",
+            "replacement": "S - 1) * 7:Y = Y + 16: GOSUB 190: GOSUB 330"
+          },
+          {
+            "match": "750 IF TT < 1 THEN X = 0:Y = 152 + 24 *\n    (A < 4):S$ = \"PRESS A KEY\": GOSUB 1",
+            "replacement": "750 IF TT < 1 THEN X = 0:Y = 152 + 24 * (A < 4):S$ = \"PRESS A KEY\": GOSUB 1"
+          },
+          {
+            "match": "(A < 4):S$ = \"PRESS A KEY\": GOSUB 1\n    90:Y = Y + 8:S$ = \"TO CONTINUE\": GOSUB",
+            "replacement": "(A < 4):S$ = \"PRESS A KEY\": GOSUB 190:Y = Y + 8:S$ = \"TO CONTINUE\": GOSUB"
+          },
+          {
+            "match": "90:Y = Y + 8:S$ = \"TO CONTINUE\": GOSUB\n    190: POKE P,0: GET A$: PRINT :K = ASC",
+            "replacement": "90:Y = Y + 8:S$ = \"TO CONTINUE\": GOSUB 190: POKE P,0: GET A$: PRINT :K = ASC"
+          },
+          {
+            "match": "190: POKE P,0: GET A$: PRINT :K = ASC\n    (A$):TT = 2: GOTO 740",
+            "replacement": "190: POKE P,0: GET A$: PRINT :K = ASC (A$):TT = 2: GOTO 740"
+          },
+          {
+            "match": "760 GOSUB 470: ON ((K = 27) + 1) GOTO\n    970,870",
+            "replacement": "760 GOSUB 470: ON ((K = 27) + 1) GOTO 970,870"
+          },
+          {
+            "match": "780 ES = (266 - AX) / 14:K = 0:NR(1) =\n    0:NR(2) = 0: GOSUB 330: FOR W = 1 TO",
+            "replacement": "780 ES = (266 - AX) / 14:K = 0:NR(1) = 0:NR(2) = 0: GOSUB 330: FOR W = 1 TO"
+          },
+          {
+            "match": "0:NR(2) = 0: GOSUB 330: FOR W = 1 TO\n    10: FOR T = 0 TO 8:TN(T) = 0: NEXT",
+            "replacement": "0:NR(2) = 0: GOSUB 330: FOR W = 1 TO 10: FOR T = 0 TO 8:TN(T) = 0: NEXT"
+          },
+          {
+            "match": "10: FOR T = 0 TO 8:TN(T) = 0: NEXT\n    T:TRY = 1: IF AA = 3 THEN A = INT",
+            "replacement": "10: FOR T = 0 TO 8:TN(T) = 0: NEXT T:TRY = 1: IF AA = 3 THEN A = INT"
+          },
+          {
+            "match": "T:TRY = 1: IF AA = 3 THEN A = INT\n    ( RND (1) * 2) + 1",
+            "replacement": "T:TRY = 1: IF AA = 3 THEN A = INT ( RND (1) * 2) + 1"
+          },
+          {
+            "match": "790 IF K = 27 THEN GOSUB 330: GOTO 20\n    50",
+            "replacement": "790 IF K = 27 THEN GOSUB 330: GOTO 2050"
+          },
+          {
+            "match": "810 AX(1) = SX - (A = 2) * 14:E(1) = LE\n    - (A = 2):RY = YY - 8 * (A = 2):TN",
+            "replacement": "810 AX(1) = SX - (A = 2) * 14:E(1) = LE - (A = 2):RY = YY - 8 * (A = 2):TN"
+          },
+          {
+            "match": "- (A = 2):RY = YY - 8 * (A = 2):TN\n    = INT ( RND (1) * 10 ^ TD + 1): IF",
+            "replacement": "- (A = 2):RY = YY - 8 * (A = 2):TN = INT ( RND (1) * 10 ^ TD + 1): IF"
+          },
+          {
+            "match": "= INT ( RND (1) * 10 ^ TD + 1): IF\n    LEN ( STR$ (TN)) < > TD THEN 810",
+            "replacement": "= INT ( RND (1) * 10 ^ TD + 1): IF LEN ( STR$ (TN)) < > TD THEN 810"
+          },
+          {
+            "match": "820 BN = INT ( RND (1) * 10 ^ BD) + (A\n    = 5): IF LEN ( STR$ (BN)) < > BD",
+            "replacement": "820 BN = INT ( RND (1) * 10 ^ BD) + (A = 5): IF LEN ( STR$ (BN)) < > BD"
+          },
+          {
+            "match": "= 5): IF LEN ( STR$ (BN)) < > BD\n    THEN 820",
+            "replacement": "= 5): IF LEN ( STR$ (BN)) < > BD THEN 820"
+          },
+          {
+            "match": "830 IF BN > TN THEN T = BN:BN = TN:TN =\n    T:T = 0",
+            "replacement": "830 IF BN > TN THEN T = BN:BN = TN:TN = T:T = 0"
+          },
+          {
+            "match": "840 IF A = 5 AND R$ = \"Y\" THEN IF TN /\n    BN = INT (TN / BN) THEN 810",
+            "replacement": "840 IF A = 5 AND R$ = \"Y\" THEN IF TN / BN = INT (TN / BN) THEN 810"
+          },
+          {
+            "match": "850 IF A = 5 AND R$ < > \"Y\" THEN TN =\n    INT (TN / BN) * BN: IF BN = TN OR",
+            "replacement": "850 IF A = 5 AND R$ < > \"Y\" THEN TN = INT (TN / BN) * BN: IF BN = TN OR"
+          },
+          {
+            "match": "INT (TN / BN) * BN: IF BN = TN OR\n    LEN ( STR$ (TN)) < TD THEN 810",
+            "replacement": "INT (TN / BN) * BN: IF BN = TN OR LEN ( STR$ (TN)) < TD THEN 810"
+          },
+          {
+            "match": "870 TT = 0: FOR T = 0 TO TD - 1:X = AX -\n    14 * TT:Y = BY - 24 * (A = 5):TN(T)",
+            "replacement": "870 TT = 0: FOR T = 0 TO TD - 1:X = AX - 14 * TT:Y = BY - 24 * (A = 5):TN(T)"
+          },
+          {
+            "match": "14 * TT:Y = BY - 24 * (A = 5):TN(T)\n    = VAL ( MID$ ( STR$ (TN),TD - T,1",
+            "replacement": "14 * TT:Y = BY - 24 * (A = 5):TN(T) = VAL ( MID$ ( STR$ (TN),TD - T,1"
+          },
+          {
+            "match": "= VAL ( MID$ ( STR$ (TN),TD - T,1\n    )) + 70: XDRAW TN(T) AT X,TY:TT = T",
+            "replacement": "= VAL ( MID$ ( STR$ (TN),TD - T,1)) + 70: XDRAW TN(T) AT X,TY:TT = T"
+          },
+          {
+            "match": ")) + 70: XDRAW TN(T) AT X,TY:TT = T\n    T + 1: XDRAW 1 AT X,Y: NEXT T",
+            "replacement": ")) + 70: XDRAW TN(T) AT X,TY:TT = TT + 1: XDRAW 1 AT X,Y: NEXT T"
+          },
+          {
+            "match": "880 FOR T = 1 TO 1 + (A < 5):X = X - 1\n    4: XDRAW 1 AT X,Y: NEXT T: XDRAW A +",
+            "replacement": "880 FOR T = 1 TO 1 + (A < 5):X = X - 14: XDRAW 1 AT X,Y: NEXT T: XDRAW A +"
+          },
+          {
+            "match": "4: XDRAW 1 AT X,Y: NEXT T: XDRAW A +\n    1 + (A < 4) AT X,BY:TT = (TT + 1) *",
+            "replacement": "4: XDRAW 1 AT X,Y: NEXT T: XDRAW A + 1 + (A < 4) AT X,BY:TT = (TT + 1) *"
+          },
+          {
+            "match": "1 + (A < 4) AT X,BY:TT = (TT + 1) *\n    (A = 5)",
+            "replacement": "1 + (A < 4) AT X,BY:TT = (TT + 1) * (A = 5)"
+          },
+          {
+            "match": "890 FOR T = 0 TO BD - 1: XDRAW VAL ( MID$\n    ( STR$ (BN),BD - T,1)) + 70 AT AX -",
+            "replacement": "890 FOR T = 0 TO BD - 1: XDRAW VAL ( MID$ ( STR$ (BN),BD - T,1)) + 70 AT AX -"
+          },
+          {
+            "match": "( STR$ (BN),BD - T,1)) + 70 AT AX -\n    14 * TT,BY:TT = TT + 1: NEXT T: IF",
+            "replacement": "( STR$ (BN),BD - T,1)) + 70 AT AX - 14 * TT,BY:TT = TT + 1: NEXT T: IF"
+          },
+          {
+            "match": "14 * TT,BY:TT = TT + 1: NEXT T: IF\n    A = 5 AND R$ = \"Y\" THEN XDRAW 69 AT",
+            "replacement": "14 * TT,BY:TT = TT + 1: NEXT T: IF A = 5 AND R$ = \"Y\" THEN XDRAW 69 AT"
+          },
+          {
+            "match": "A = 5 AND R$ = \"Y\" THEN XDRAW 69 AT\n    AX + 28,AY(1)",
+            "replacement": "A = 5 AND R$ = \"Y\" THEN XDRAW 69 AT AX + 28,AY(1)"
+          },
+          {
+            "match": "920 CA$ = \"\": IF A = 1 THEN CA$ = STR$\n    (TN + BN)",
+            "replacement": "920 CA$ = \"\": IF A = 1 THEN CA$ = STR$ (TN + BN)"
+          },
+          {
+            "match": "930 IF A = 2 THEN CA$ = STR$ (TN - BN\n    )",
+            "replacement": "930 IF A = 2 THEN CA$ = STR$ (TN - BN)"
+          },
+          {
+            "match": "940 IF A = 4 THEN TT = 0: FOR T = 1 TO\n    BD:S = TN * VAL ( MID$ ( STR$ (BN)",
+            "replacement": "940 IF A = 4 THEN TT = 0: FOR T = 1 TO BD:S = TN * VAL ( MID$ ( STR$ (BN)"
+          },
+          {
+            "match": "BD:S = TN * VAL ( MID$ ( STR$ (BN)\n    ,BD - T + 1,1)) + TT:CA$ = STR$ (S",
+            "replacement": "BD:S = TN * VAL ( MID$ ( STR$ (BN),BD - T + 1,1)) + TT:CA$ = STR$ (S"
+          },
+          {
+            "match": ",BD - T + 1,1)) + TT:CA$ = STR$ (S\n    - INT (S / 10) * 10) + CA$:TT = INT",
+            "replacement": ",BD - T + 1,1)) + TT:CA$ = STR$ (S - INT (S / 10) * 10) + CA$:TT = INT"
+          },
+          {
+            "match": "- INT (S / 10) * 10) + CA$:TT = INT\n    (S / 10): NEXT T: IF TT THEN CA$ =",
+            "replacement": "- INT (S / 10) * 10) + CA$:TT = INT (S / 10): NEXT T: IF TT THEN CA$ ="
+          },
+          {
+            "match": "(S / 10): NEXT T: IF TT THEN CA$ =\n    STR$ (TT) + CA$",
+            "replacement": "(S / 10): NEXT T: IF TT THEN CA$ = STR$ (TT) + CA$"
+          },
+          {
+            "match": "950 IF A = 5 THEN S = INT (TN / BN):C\n    A$ = STR$ (S)",
+            "replacement": "950 IF A = 5 THEN S = INT (TN / BN):CA$ = STR$ (S)"
+          },
+          {
+            "match": "960 LX = AX - 14 * ( LEN (CA$) - 1): IF\n    A = 5 AND R$ = \"Y\" THEN CA$ = CA$ +",
+            "replacement": "960 LX = AX - 14 * ( LEN (CA$) - 1): IF A = 5 AND R$ = \"Y\" THEN CA$ = CA$ +"
+          },
+          {
+            "match": "A = 5 AND R$ = \"Y\" THEN CA$ = CA$ +\n    \" \" + CHR$ (47) + \" \" + STR$ (TN -",
+            "replacement": "A = 5 AND R$ = \"Y\" THEN CA$ = CA$ + \" \" + CHR$ (47) + \" \" + STR$ (TN -"
+          },
+          {
+            "match": "\" \" + CHR$ (47) + \" \" + STR$ (TN -\n    BN * S)",
+            "replacement": "\" \" + CHR$ (47) + \" \" + STR$ (TN - BN * S)"
+          },
+          {
+            "match": "970 GOSUB 220:X = 7:Y = 152 + 24 * (A <\n    4):S$ = \"PRESS ?\": GOSUB 190:Y = Y +",
+            "replacement": "970 GOSUB 220:X = 7:Y = 152 + 24 * (A < 4):S$ = \"PRESS ?\": GOSUB 190:Y = Y +"
+          },
+          {
+            "match": "4):S$ = \"PRESS ?\": GOSUB 190:Y = Y +\n    8:S$ = \"FOR HELP\": GOSUB 190:L = 1:",
+            "replacement": "4):S$ = \"PRESS ?\": GOSUB 190:Y = Y + 8:S$ = \"FOR HELP\": GOSUB 190:L = 1:"
+          },
+          {
+            "match": "8:S$ = \"FOR HELP\": GOSUB 190:L = 1:\n    CR = 0:R = 0:TS = 0:RG = 0:RE = 0:S",
+            "replacement": "8:S$ = \"FOR HELP\": GOSUB 190:L = 1: CR = 0:R = 0:TS = 0:RG = 0:RE = 0:S"
+          },
+          {
+            "match": "CR = 0:R = 0:TS = 0:RG = 0:RE = 0:S\n    R = 0:E = ES:UL = 0:LL = 0:SH = 0:S",
+            "replacement": "CR = 0:R = 0:TS = 0:RG = 0:RE = 0:SR = 0:E = ES:UL = 0:LL = 0:SH = 0:S"
+          },
+          {
+            "match": "R = 0:E = ES:UL = 0:LL = 0:SH = 0:S\n    U = 0",
+            "replacement": "R = 0:E = ES:UL = 0:LL = 0:SH = 0:SU = 0"
+          },
+          {
+            "match": "990 POKE P,0: FOR Z = 1 TO 2:Z = 1:RE =\n    RE * (RG > 0): IF A = 2 OR A = 5 AND",
+            "replacement": "990 POKE P,0: FOR Z = 1 TO 2:Z = 1:RE = RE * (RG > 0): IF A = 2 OR A = 5 AND"
+          },
+          {
+            "match": "RE * (RG > 0): IF A = 2 OR A = 5 AND\n    R = 1 THEN RE = RE + ((E - RE) > E(",
+            "replacement": "RE * (RG > 0): IF A = 2 OR A = 5 AND R = 1 THEN RE = RE + ((E - RE) > E("
+          },
+          {
+            "match": "R = 1 THEN RE = RE + ((E - RE) > E(\n    L)) * (RG > 0)",
+            "replacement": "R = 1 THEN RE = RE + ((E - RE) > E(L)) * (RG > 0)"
+          },
+          {
+            "match": "1000 EC = E - RE - SR * (RE < > 0):X =\n    266 - (E - RE) * 14:Y = AY(L) * (RG",
+            "replacement": "1000 EC = E - RE - SR * (RE < > 0):X = 266 - (E - RE) * 14:Y = AY(L) * (RG"
+          },
+          {
+            "match": "266 - (E - RE) * 14:Y = AY(L) * (RG\n    = 0) + (RG - 100) * (RG > 0)",
+            "replacement": "266 - (E - RE) * 14:Y = AY(L) * (RG = 0) + (RG - 100) * (RG > 0)"
+          },
+          {
+            "match": "1020 FOR RC = 1 TO 2:CR = (CR = 0): XDRAW\n    1 + R * (RG > 0) AT X,Y: FOR C = 1 TO",
+            "replacement": "1020 FOR RC = 1 TO 2:CR = (CR = 0): XDRAW 1 + R * (RG > 0) AT X,Y: FOR C = 1 TO"
+          },
+          {
+            "match": "1 + R * (RG > 0) AT X,Y: FOR C = 1 TO\n    13:K = RND (1):K = PEEK ( - 16384",
+            "replacement": "1 + R * (RG > 0) AT X,Y: FOR C = 1 TO 13:K = RND (1):K = PEEK ( - 16384"
+          },
+          {
+            "match": "13:K = RND (1):K = PEEK ( - 16384\n    ):C = C + 15 * (K > 128):RC = 2 * (",
+            "replacement": "13:K = RND (1):K = PEEK ( - 16384):C = C + 15 * (K > 128):RC = 2 * ("
+          },
+          {
+            "match": "):C = C + 15 * (K > 128):RC = 2 * (\n    K > 128): NEXT C: NEXT RC: IF CR THEN",
+            "replacement": "):C = C + 15 * (K > 128):RC = 2 * (K > 128): NEXT C: NEXT RC: IF CR THEN"
+          },
+          {
+            "match": "K > 128): NEXT C: NEXT RC: IF CR THEN\n    XDRAW 1 + R * (RG > 0) AT X,Y",
+            "replacement": "K > 128): NEXT C: NEXT RC: IF CR THEN XDRAW 1 + R * (RG > 0) AT X,Y"
+          },
+          {
+            "match": "1040 POKE P,0:CR = 0:C = 0:K = K - 128\n    : IF K = 32 OR K > 47 AND K < 58 THEN",
+            "replacement": "1040 POKE P,0:CR = 0:C = 0:K = K - 128: IF K = 32 OR K > 47 AND K < 58 THEN"
+          },
+          {
+            "match": ": IF K = 32 OR K > 47 AND K < 58 THEN\n    C = 1:SH = ((K + 22) - 48 * R * (RG",
+            "replacement": ": IF K = 32 OR K > 47 AND K < 58 THEN C = 1:SH = ((K + 22) - 48 * R * (RG"
+          },
+          {
+            "match": "C = 1:SH = ((K + 22) - 48 * R * (RG\n    > 0)) * (K < > 32):HS = AN(L,E) -",
+            "replacement": "C = 1:SH = ((K + 22) - 48 * R * (RG > 0)) * (K < > 32):HS = AN(L,E) -"
+          },
+          {
+            "match": "> 0)) * (K < > 32):HS = AN(L,E) -\n    INT (AN(L,E) ./ 100) * 100",
+            "replacement": "> 0)) * (K < > 32):HS = AN(L,E) - INT (AN(L,E) ./ 100) * 100"
+          },
+          {
+            "match": "1050 IF C AND HS AND RG = 0 THEN XDRAW\n    HS AT X,Y:AN(L,20) = AN(L,20) - HS:",
+            "replacement": "1050 IF C AND HS AND RG = 0 THEN XDRAW HS AT X,Y:AN(L,20) = AN(L,20) - HS:"
+          },
+          {
+            "match": "HS AT X,Y:AN(L,20) = AN(L,20) - HS:\n    AN(L,E) = AN(L,E) - HS",
+            "replacement": "HS AT X,Y:AN(L,20) = AN(L,20) - HS: AN(L,E) = AN(L,E) - HS"
+          },
+          {
+            "match": "1060 IF C THEN RT = R(EC) - INT (R(EC\n    ) / 100) * 100: IF (RT) AND (RG OR",
+            "replacement": "1060 IF C THEN RT = R(EC) - INT (R(EC) / 100) * 100: IF (RT) AND (RG OR"
+          },
+          {
+            "match": ") / 100) * 100: IF (RT) AND (RG OR\n    (SH = 0 AND HS = 0)) THEN SU = 0:HR",
+            "replacement": ") / 100) * 100: IF (RT) AND (RG OR (SH = 0 AND HS = 0)) THEN SU = 0:HR"
+          },
+          {
+            "match": "(SH = 0 AND HS = 0)) THEN SU = 0:HR\n    = RG: GOSUB 350: XDRAW RT + 60 - 4",
+            "replacement": "(SH = 0 AND HS = 0)) THEN SU = 0:HR = RG: GOSUB 350: XDRAW RT + 60 - 4"
+          },
+          {
+            "match": "= RG: GOSUB 350: XDRAW RT + 60 - 4\n    8 * R AT RX,Y:R(20) = R(20) - R(EC)",
+            "replacement": "= RG: GOSUB 350: XDRAW RT + 60 - 48 * R AT RX,Y:R(20) = R(20) - R(EC)"
+          },
+          {
+            "match": "8 * R AT RX,Y:R(20) = R(20) - R(EC)\n    :R(EC) = 0:RG = HR",
+            "replacement": "8 * R AT RX,Y:R(20) = R(20) - R(EC):R(EC) = 0:RG = HR"
+          },
+          {
+            "match": "1070 IF C AND SH THEN XDRAW SH AT X,Y\n    :TT = SH * (RG = 0):AN(L,E) = AN(L,",
+            "replacement": "1070 IF C AND SH THEN XDRAW SH AT X,Y:TT = SH * (RG = 0):AN(L,E) = AN(L,"
+          },
+          {
+            "match": ":TT = SH * (RG = 0):AN(L,E) = AN(L,\n    E) + TT:AN(L,20) = AN(L,20) + TT: IF",
+            "replacement": ":TT = SH * (RG = 0):AN(L,E) = AN(L,E) + TT:AN(L,20) = AN(L,20) + TT: IF"
+          },
+          {
+            "match": "E) + TT:AN(L,20) = AN(L,20) + TT: IF\n    RG THEN RT = (SH - 60 + 48 * R):R(E",
+            "replacement": "E) + TT:AN(L,20) = AN(L,20) + TT: IF RG THEN RT = (SH - 60 + 48 * R):R(E"
+          },
+          {
+            "match": "RG THEN RT = (SH - 60 + 48 * R):R(E\n    C) = RG * 1000 + RT:SU = 1: GOSUB 3",
+            "replacement": "RG THEN RT = (SH - 60 + 48 * R):R(EC) = RG * 1000 + RT:SU = 1: GOSUB 3"
+          },
+          {
+            "match": "C) = RG * 1000 + RT:SU = 1: GOSUB 3\n    50:R(20) = R(20) + R(EC)",
+            "replacement": "C) = RG * 1000 + RT:SU = 1: GOSUB 350:R(20) = R(20) + R(EC)"
+          },
+          {
+            "match": "1090 IF C THEN TT = (SH > 0) * ((E < >\n    E(L) + (BD + 2) * (TS = 2)) - (E <",
+            "replacement": "1090 IF C THEN TT = (SH > 0) * ((E < > E(L) + (BD + 2) * (TS = 2)) - (E <"
+          },
+          {
+            "match": "E(L) + (BD + 2) * (TS = 2)) - (E <\n    ES) * (E > ES - 7) - (A = 5) * (L =",
+            "replacement": "E(L) + (BD + 2) * (TS = 2)) - (E < ES) * (E > ES - 7) - (A = 5) * (L ="
+          },
+          {
+            "match": "ES) * (E > ES - 7) - (A = 5) * (L =\n    1 + (TS = 2))) * (E < > E(L))",
+            "replacement": "ES) * (E > ES - 7) - (A = 5) * (L = 1 + (TS = 2))) * (E < > E(L))"
+          },
+          {
+            "match": "1100 IF C THEN TT = TT - (SH = 0) * ((\n    RG = 0) * (E < > ES) * (E < > E(L",
+            "replacement": "1100 IF C THEN TT = TT - (SH = 0) * ((RG = 0) * (E < > ES) * (E < > E(L"
+          },
+          {
+            "match": "RG = 0) * (E < > ES) * (E < > E(L\n    ) + 2) * (E > ES - 7) * (RT = 0) -",
+            "replacement": "RG = 0) * (E < > ES) * (E < > E(L) + 2) * (E > ES - 7) * (RT = 0) -"
+          },
+          {
+            "match": ") + 2) * (E > ES - 7) * (RT = 0) -\n    (RG > 0))",
+            "replacement": ") + 2) * (E > ES - 7) * (RT = 0) - (RG > 0))"
+          },
+          {
+            "match": "1110 IF C THEN E = E + TT * (RG = 0):R\n    E = RE + TT:R = R * (R(20) > 0):SR =",
+            "replacement": "1110 IF C THEN E = E + TT * (RG = 0):RE = RE + TT:R = R * (R(20) > 0):SR ="
+          },
+          {
+            "match": "E = RE + TT:R = R * (R(20) > 0):SR =\n    SR * (R(20) > 0):RG = RG * (RE < 0)",
+            "replacement": "E = RE + TT:R = R * (R(20) > 0):SR = SR * (R(20) > 0):RG = RG * (RE < 0)"
+          },
+          {
+            "match": "SR * (R(20) > 0):RG = RG * (RE < 0)\n    * (((A = 5) AND R) OR (A = 2)): NEXT",
+            "replacement": "SR * (R(20) > 0):RG = RG * (RE < 0) * (((A = 5) AND R) OR (A = 2)): NEXT"
+          },
+          {
+            "match": "* (((A = 5) AND R) OR (A = 2)): NEXT\n    Z",
+            "replacement": "* (((A = 5) AND R) OR (A = 2)): NEXT Z"
+          },
+          {
+            "match": "1130 IF K = 63 THEN TEXT : HOME : GOSUB\n    2110: POKE - 16299,0: POKE - 1630",
+            "replacement": "1130 IF K = 63 THEN TEXT : HOME : GOSUB 2110: POKE - 16299,0: POKE - 1630"
+          },
+          {
+            "match": "2110: POKE - 16299,0: POKE - 1630\n    4,0: NEXT Z",
+            "replacement": "2110: POKE - 16299,0: POKE - 16304,0: NEXT Z"
+          },
+          {
+            "match": "1150 IF K = 27 THEN Z = 2: NEXT Z: GOSUB\n    220: GOSUB 470:TRY = 2: GOTO 870",
+            "replacement": "1150 IF K = 27 THEN Z = 2: NEXT Z: GOSUB 220: GOSUB 470:TRY = 2: GOTO 870"
+          },
+          {
+            "match": "1170 IF K = 13 THEN Z = 2: NEXT Z: GOTO\n    570",
+            "replacement": "1170 IF K = 13 THEN Z = 2: NEXT Z: GOTO 570"
+          },
+          {
+            "match": "1190 IF K = 8 THEN C = 1:T = (R = 0) *\n    (RG > 0) * (A = 4): IF A = 5 AND RG",
+            "replacement": "1190 IF K = 8 THEN C = 1:T = (R = 0) * (RG > 0) * (A = 4): IF A = 5 AND RG"
+          },
+          {
+            "match": "(RG > 0) * (A = 4): IF A = 5 AND RG\n    > 0 AND R = 1 AND L > 3 AND AN(L -",
+            "replacement": "(RG > 0) * (A = 4): IF A = 5 AND RG > 0 AND R = 1 AND L > 3 AND AN(L -"
+          },
+          {
+            "match": "> 0 AND R = 1 AND L > 3 AND AN(L -\n    2 * (L > 3),EC + 2) = 0 THEN NEXT",
+            "replacement": "> 0 AND R = 1 AND L > 3 AND AN(L - 2 * (L > 3),EC + 2) = 0 THEN NEXT"
+          },
+          {
+            "match": "2 * (L > 3),EC + 2) = 0 THEN NEXT\n    Z",
+            "replacement": "2 * (L > 3),EC + 2) = 0 THEN NEXT Z"
+          },
+          {
+            "match": "1200 IF C AND EC < E(L * (T = 0) + (T >\n    0)) + (BD + 2) * (A = 5) * (L > 1 +",
+            "replacement": "1200 IF C AND EC < E(L * (T = 0) + (T > 0)) + (BD + 2) * (A = 5) * (L > 1 +"
+          },
+          {
+            "match": "0)) + (BD + 2) * (A = 5) * (L > 1 +\n    (TS = 2)) THEN E = E + (RG = 0):RE =",
+            "replacement": "0)) + (BD + 2) * (A = 5) * (L > 1 + (TS = 2)) THEN E = E + (RG = 0):RE ="
+          },
+          {
+            "match": "(TS = 2)) THEN E = E + (RG = 0):RE =\n    RE - 1: IF E = ES - 3 THEN E = E +",
+            "replacement": "(TS = 2)) THEN E = E + (RG = 0):RE = RE - 1: IF E = ES - 3 THEN E = E +"
+          },
+          {
+            "match": "RE - 1: IF E = ES - 3 THEN E = E +\n    3",
+            "replacement": "RE - 1: IF E = ES - 3 THEN E = E + 3"
+          },
+          {
+            "match": "1230 IF K = 21 THEN C = 1: IF EC > ES +\n    (TD + 1) * (A = 5) * (R = 0) * ((TS",
+            "replacement": "1230 IF K = 21 THEN C = 1: IF EC > ES + (TD + 1) * (A = 5) * (R = 0) * ((TS"
+          },
+          {
+            "match": "(TD + 1) * (A = 5) * (R = 0) * ((TS\n    = 2) OR (RG > 0)) THEN E = E - (RG",
+            "replacement": "(TD + 1) * (A = 5) * (R = 0) * ((TS = 2) OR (RG > 0)) THEN E = E - (RG"
+          },
+          {
+            "match": "= 2) OR (RG > 0)) THEN E = E - (RG\n    = 0):RE = RE + 1: NEXT Z",
+            "replacement": "= 2) OR (RG > 0)) THEN E = E - (RG = 0):RE = RE + 1: NEXT Z"
+          },
+          {
+            "match": "1240 IF C AND A = 5 AND L = 1 AND R$ =\n    \"Y\" AND E > ES - 7 THEN E = E - 1: IF",
+            "replacement": "1240 IF C AND A = 5 AND L = 1 AND R$ = \"Y\" AND E > ES - 7 THEN E = E - 1: IF"
+          },
+          {
+            "match": "\"Y\" AND E > ES - 7 THEN E = E - 1: IF\n    E = ES - 1 THEN E = E - 3",
+            "replacement": "\"Y\" AND E > ES - 7 THEN E = E - 1: IF E = ES - 1 THEN E = E - 3"
+          },
+          {
+            "match": "1270 IF K = 85 AND L > 1 + (TS = 2) AND\n    RG = 0 THEN ON (R(20) > 0) GOSUB 2",
+            "replacement": "1270 IF K = 85 AND L > 1 + (TS = 2) AND RG = 0 THEN ON (R(20) > 0) GOSUB 2"
+          },
+          {
+            "match": "RG = 0 THEN ON (R(20) > 0) GOSUB 2\n    70:L = L - 1:T = E(L) + 2 + (TS = 2",
+            "replacement": "RG = 0 THEN ON (R(20) > 0) GOSUB 270:L = L - 1:T = E(L) + 2 + (TS = 2"
+          },
+          {
+            "match": "70:L = L - 1:T = E(L) + 2 + (TS = 2\n    ):E = E * (E < = T) + T * (E > T):",
+            "replacement": "70:L = L - 1:T = E(L) + 2 + (TS = 2):E = E * (E < = T) + T * (E > T):"
+          },
+          {
+            "match": "):E = E * (E < = T) + T * (E > T):\n    ON ((A = 5) * (TS < > 2) * (L / 2",
+            "replacement": "):E = E * (E < = T) + T * (E > T): ON ((A = 5) * (TS < > 2) * (L / 2"
+          },
+          {
+            "match": "ON ((A = 5) * (TS < > 2) * (L / 2\n    = INT (L / 2))) GOTO 400: NEXT Z",
+            "replacement": "ON ((A = 5) * (TS < > 2) * (L / 2 = INT (L / 2))) GOTO 400: NEXT Z"
+          },
+          {
+            "match": "1300 IF K = 68 THEN C = 1: IF RG = 0 AND\n    (A < 4 OR L > 6 OR TS = 2 AND L = 3",
+            "replacement": "1300 IF K = 68 THEN C = 1: IF RG = 0 AND (A < 4 OR L > 6 OR TS = 2 AND L = 3"
+          },
+          {
+            "match": "(A < 4 OR L > 6 OR TS = 2 AND L = 3\n    ) OR E < ES THEN NEXT Z",
+            "replacement": "(A < 4 OR L > 6 OR TS = 2 AND L = 3) OR E < ES THEN NEXT Z"
+          },
+          {
+            "match": "1310 IF C THEN ON ((RG = 0) * R(20) >\n    0) GOSUB 270:L = L + (RG = 0):RG =",
+            "replacement": "1310 IF C THEN ON ((RG = 0) * R(20) > 0) GOSUB 270:L = L + (RG = 0):RG ="
+          },
+          {
+            "match": "0) GOSUB 270:L = L + (RG = 0):RG =\n    0: ON ((A = 5) * (TS < > 2) * (L /",
+            "replacement": "0) GOSUB 270:L = L + (RG = 0):RG = 0: ON ((A = 5) * (TS < > 2) * (L /"
+          },
+          {
+            "match": "0: ON ((A = 5) * (TS < > 2) * (L /\n    2 < > INT (L / 2))) GOTO 400: NEXT",
+            "replacement": "0: ON ((A = 5) * (TS < > 2) * (L / 2 < > INT (L / 2))) GOTO 400: NEXT"
+          },
+          {
+            "match": "2 < > INT (L / 2))) GOTO 400: NEXT\n    Z",
+            "replacement": "2 < > INT (L / 2))) GOTO 400: NEXT Z"
+          },
+          {
+            "match": "1340 IF K = 76 AND A = 4 AND L < 7 + (\n    UL > 0) THEN GOSUB 250:L = L + (UL",
+            "replacement": "1340 IF K = 76 AND A = 4 AND L < 7 + (UL > 0) THEN GOSUB 250:L = L + (UL"
+          },
+          {
+            "match": "UL > 0) THEN GOSUB 250:L = L + (UL\n    > 0): NEXT Z",
+            "replacement": "UL > 0) THEN GOSUB 250:L = L + (UL > 0): NEXT Z"
+          },
+          {
+            "match": "1360 IF K = 84 AND A = 5 THEN C = 1: GOSUB\n    270: IF TS = 2 THEN L = LL:E = EE:T",
+            "replacement": "1360 IF K = 84 AND A = 5 THEN C = 1: GOSUB 270: IF TS = 2 THEN L = LL:E = EE:T"
+          },
+          {
+            "match": "270: IF TS = 2 THEN L = LL:E = EE:T\n    S = 1: NEXT Z",
+            "replacement": "270: IF TS = 2 THEN L = LL:E = EE:TS = 1: NEXT Z"
+          },
+          {
+            "match": "1370 IF C THEN LL = L:L = 2:EE = E:E =\n    E(2) + 2: FOR TT = 2 TO 3: FOR T =",
+            "replacement": "1370 IF C THEN LL = L:L = 2:EE = E:E = E(2) + 2: FOR TT = 2 TO 3: FOR T ="
+          },
+          {
+            "match": "E(2) + 2: FOR TT = 2 TO 3: FOR T =\n    19 TO 14 STEP - 1:SH = AN(TT,T): IF",
+            "replacement": "E(2) + 2: FOR TT = 2 TO 3: FOR T = 19 TO 14 STEP - 1:SH = AN(TT,T): IF"
+          },
+          {
+            "match": "19 TO 14 STEP - 1:SH = AN(TT,T): IF\n    SH THEN XDRAW SH AT 266 - T * 14,A",
+            "replacement": "19 TO 14 STEP - 1:SH = AN(TT,T): IF SH THEN XDRAW SH AT 266 - T * 14,A"
+          },
+          {
+            "match": "SH THEN XDRAW SH AT 266 - T * 14,A\n    Y(TT):AN(TT,20) = AN(TT,20) - SH:AN",
+            "replacement": "SH THEN XDRAW SH AT 266 - T * 14,AY(TT):AN(TT,20) = AN(TT,20) - SH:AN"
+          },
+          {
+            "match": "Y(TT):AN(TT,20) = AN(TT,20) - SH:AN\n    (TT,T) = 0",
+            "replacement": "Y(TT):AN(TT,20) = AN(TT,20) - SH:AN(TT,T) = 0"
+          },
+          {
+            "match": "1380 IF C THEN NEXT T: NEXT TT: ON (T\n    S = 0) GOSUB 300:TS = 2: NEXT Z",
+            "replacement": "1380 IF C THEN NEXT T: NEXT TT: ON (TS = 0) GOSUB 300:TS = 2: NEXT Z"
+          },
+          {
+            "match": "1400 IF K < > 82 OR RG OR A = 2 AND E\n    C = E(1) OR A = 5 AND (L = 1 + (TS =",
+            "replacement": "1400 IF K < > 82 OR RG OR A = 2 AND EC = E(1) OR A = 5 AND (L = 1 + (TS ="
+          },
+          {
+            "match": "C = E(1) OR A = 5 AND (L = 1 + (TS =\n    2) OR TS < > 2 AND L / 2 < > INT",
+            "replacement": "C = E(1) OR A = 5 AND (L = 1 + (TS = 2) OR TS < > 2 AND L / 2 < > INT"
+          },
+          {
+            "match": "2) OR TS < > 2 AND L / 2 < > INT\n    (L / 2) AND (AN(L - 1,E) + AN(L - 1",
+            "replacement": "2) OR TS < > 2 AND L / 2 < > INT (L / 2) AND (AN(L - 1,E) + AN(L - 1"
+          },
+          {
+            "match": "(L / 2) AND (AN(L - 1,E) + AN(L - 1\n    ,E + 1) < 200 OR AN(L - 2 * (L > 1)",
+            "replacement": "(L / 2) AND (AN(L - 1,E) + AN(L - 1,E + 1) < 200 OR AN(L - 2 * (L > 1)"
+          },
+          {
+            "match": ",E + 1) < 200 OR AN(L - 2 * (L > 1)\n    ,E + 1) = 0 AND L > 3)) THEN NEXT",
+            "replacement": ",E + 1) < 200 OR AN(L - 2 * (L > 1),E + 1) = 0 AND L > 3)) THEN NEXT"
+          },
+          {
+            "match": ",E + 1) = 0 AND L > 3)) THEN NEXT\n    Z",
+            "replacement": ",E + 1) = 0 AND L > 3)) THEN NEXT Z"
+          },
+          {
+            "match": "1410 RG = RY:R = 0: IF A = 5 AND L > 1 AND\n    L / 2 < > INT (L / 2) AND TS < >",
+            "replacement": "1410 RG = RY:R = 0: IF A = 5 AND L > 1 AND L / 2 < > INT (L / 2) AND TS < >"
+          },
+          {
+            "match": "L / 2 < > INT (L / 2) AND TS < >\n    2 THEN RG = AY(L) + 52:SR = .5:RE =",
+            "replacement": "L / 2 < > INT (L / 2) AND TS < > 2 THEN RG = AY(L) + 52:SR = .5:RE ="
+          },
+          {
+            "match": "2 THEN RG = AY(L) + 52:SR = .5:RE =\n    - .5:R = 1: NEXT Z",
+            "replacement": "2 THEN RG = AY(L) + 52:SR = .5:RE = - .5:R = 1: NEXT Z"
+          },
+          {
+            "match": "1420 IF A = 4 AND UL AND L > UL THEN FOR\n    S = 1 TO L:T = S:S = S + 6 * (AN(T,",
+            "replacement": "1420 IF A = 4 AND UL AND L > UL THEN FOR S = 1 TO L:T = S:S = S + 6 * (AN(T,"
+          },
+          {
+            "match": "S = 1 TO L:T = S:S = S + 6 * (AN(T,\n    E) > 0): NEXT S:RG = AY(T) + 92 - (",
+            "replacement": "S = 1 TO L:T = S:S = S + 6 * (AN(T,E) > 0): NEXT S:RG = AY(T) + 92 - ("
+          },
+          {
+            "match": "E) > 0): NEXT S:RG = AY(T) + 92 - (\n    T = L):R = 1:RE = .25:SR = - .25: NEXT",
+            "replacement": "E) > 0): NEXT S:RG = AY(T) + 92 - (T = L):R = 1:RE = .25:SR = - .25: NEXT"
+          },
+          {
+            "match": "T = L):R = 1:RE = .25:SR = - .25: NEXT\n    Z",
+            "replacement": "T = L):R = 1:RE = .25:SR = - .25: NEXT Z"
+          },
+          {
+            "match": "1430 IF A > 3 THEN FOR S = ES TO E:T =\n    S:S = S + 20 * (AN(L,S) < > 0 AND",
+            "replacement": "1430 IF A > 3 THEN FOR S = ES TO E:T = S:S = S + 20 * (AN(L,S) < > 0 AND"
+          },
+          {
+            "match": "S:S = S + 20 * (AN(L,S) < > 0 AND\n    AN(L,T) < > 100): NEXT S",
+            "replacement": "S:S = S + 20 * (AN(L,S) < > 0 AND AN(L,T) < > 100): NEXT S"
+          },
+          {
+            "match": "1440 IF A = 4 THEN RE = (T - ES) * (R =\n    0):RE = RE * (E - RE < = LE) + (E -",
+            "replacement": "1440 IF A = 4 THEN RE = (T - ES) * (R = 0):RE = RE * (E - RE < = LE) + (E -"
+          },
+          {
+            "match": "0):RE = RE * (E - RE < = LE) + (E -\n    LE) * (E - RE > LE)",
+            "replacement": "0):RE = RE * (E - RE < = LE) + (E - LE) * (E - RE > LE)"
+          },
+          {
+            "match": "1450 IF A = 5 THEN RE = ( - 1) * (TD +\n    1 - T + ES) * (R = 0) * (TS < 2):RE",
+            "replacement": "1450 IF A = 5 THEN RE = ( - 1) * (TD + 1 - T + ES) * (R = 0) * (TS < 2):RE"
+          },
+          {
+            "match": "1 - T + ES) * (R = 0) * (TS < 2):RE\n    = RE * (E - RE < 20) + (E - 19) *",
+            "replacement": "1 - T + ES) * (R = 0) * (TS < 2):RE = RE * (E - RE < 20) + (E - 19) *"
+          },
+          {
+            "match": "= RE * (E - RE < 20) + (E - 19) *\n    (E - RE > 19)",
+            "replacement": "= RE * (E - RE < 20) + (E - 19) * (E - RE > 19)"
+          },
+          {
+            "match": "1490 HOME : VTAB 10: POKE P,0: PRINT TAB(\n    3)\"DO YOU WANT INSTRUCTIONS? (Y/N)",
+            "replacement": "1490 HOME : VTAB 10: POKE P,0: PRINT TAB(3)\"DO YOU WANT INSTRUCTIONS? (Y/N)"
+          },
+          {
+            "match": "3)\"DO YOU WANT INSTRUCTIONS? (Y/N)\n    > \";: GET A$: PRINT A$: IF A$ < >",
+            "replacement": "3)\"DO YOU WANT INSTRUCTIONS? (Y/N) > \";: GET A$: PRINT A$: IF A$ < >"
+          },
+          {
+            "match": "> \";: GET A$: PRINT A$: IF A$ < >\n    \"Y\" THEN 1590",
+            "replacement": "> \";: GET A$: PRINT A$: IF A$ < > \"Y\" THEN 1590"
+          },
+          {
+            "match": "1500 HOME : HTAB 14: INVERSE : PRINT \"\n    INSTRUCTIONS \": NORMAL : POKE 34,2",
+            "replacement": "1500 HOME : HTAB 14: INVERSE : PRINT \"INSTRUCTIONS \": NORMAL : POKE 34,2"
+          },
+          {
+            "match": "INSTRUCTIONS \": NORMAL : POKE 34,2\n    : PRINT : PRINT \"    'MATH MARATHO",
+            "replacement": "INSTRUCTIONS \": NORMAL : POKE 34,2: PRINT : PRINT \"    'MATH MARATHO"
+          },
+          {
+            "match": ": PRINT : PRINT \"    'MATH MARATHO\n    N' CAN HELP YOU WITH YOUR ADDING,",
+            "replacement": ": PRINT : PRINT \"    'MATH MARATHON' CAN HELP YOU WITH YOUR ADDING,"
+          },
+          {
+            "match": "N' CAN HELP YOU WITH YOUR ADDING,\n    SUBTRACTING, MULTIPLYING AND DIVI",
+            "replacement": "N' CAN HELP YOU WITH YOUR ADDING, SUBTRACTING, MULTIPLYING AND DIVI"
+          },
+          {
+            "match": "SUBTRACTING, MULTIPLYING AND DIVI\n    DING SKILLS.\"",
+            "replacement": "SUBTRACTING, MULTIPLYING AND DIVIDING SKILLS.\""
+          },
+          {
+            "match": "1510 PRINT : PRINT \"    I'LL ASK YOU\n    TO CHOOSE THE KIND OF PROBLEM YOU W",
+            "replacement": "1510 PRINT : PRINT \"    I'LL ASK YOU TO CHOOSE THE KIND OF PROBLEM YOU W"
+          },
+          {
+            "match": "TO CHOOSE THE KIND OF PROBLEM YOU W\n    ANT TO WORK ON AND HOW BIG YOU WANT",
+            "replacement": "TO CHOOSE THE KIND OF PROBLEM YOU WANT TO WORK ON AND HOW BIG YOU WANT"
+          },
+          {
+            "match": "ANT TO WORK ON AND HOW BIG YOU WANT\n    IT TO BE.\"",
+            "replacement": "ANT TO WORK ON AND HOW BIG YOU WANT IT TO BE.\""
+          },
+          {
+            "match": "1520 PRINT : PRINT \"    I'LL GIVE YOU\n    TEN PROBLEMS. YOU'LL HAVE TWO CHAN",
+            "replacement": "1520 PRINT : PRINT \"    I'LL GIVE YOU TEN PROBLEMS. YOU'LL HAVE TWO CHAN"
+          },
+          {
+            "match": "TEN PROBLEMS. YOU'LL HAVE TWO CHAN\n    CES TO ANSWER EACH ONE.\"",
+            "replacement": "TEN PROBLEMS. YOU'LL HAVE TWO CHANCES TO ANSWER EACH ONE.\""
+          },
+          {
+            "match": "1530 PRINT : PRINT \"    I'LL KEEP SCO\n    RE AND SHOW IT TO YOU WHILE YOU'RE",
+            "replacement": "1530 PRINT : PRINT \"    I'LL KEEP SCORE AND SHOW IT TO YOU WHILE YOU'RE"
+          },
+          {
+            "match": "RE AND SHOW IT TO YOU WHILE YOU'RE\n    WORKING ON PROBLEMS. WHEN YOU'RE D",
+            "replacement": "RE AND SHOW IT TO YOU WHILE YOU'RE WORKING ON PROBLEMS. WHEN YOU'RE D"
+          },
+          {
+            "match": "WORKING ON PROBLEMS. WHEN YOU'RE D\n    ONE YOU'LL SEE THE FINAL SCORE. THE",
+            "replacement": "WORKING ON PROBLEMS. WHEN YOU'RE DONE YOU'LL SEE THE FINAL SCORE. THE"
+          },
+          {
+            "match": "ONE YOU'LL SEE THE FINAL SCORE. THE\n    N, IF YOU WANT, YOU CAN TRY TEN MOR",
+            "replacement": "ONE YOU'LL SEE THE FINAL SCORE. THEN, IF YOU WANT, YOU CAN TRY TEN MOR"
+          },
+          {
+            "match": "N, IF YOU WANT, YOU CAN TRY TEN MOR\n    E PROBLEMS, EITHER THE SAME KIND OR",
+            "replacement": "N, IF YOU WANT, YOU CAN TRY TEN MORE PROBLEMS, EITHER THE SAME KIND OR"
+          },
+          {
+            "match": "E PROBLEMS, EITHER THE SAME KIND OR\n    SOME- THING DIFFERENT.\"",
+            "replacement": "E PROBLEMS, EITHER THE SAME KIND OR SOME- THING DIFFERENT.\""
+          },
+          {
+            "match": "1550 PRINT \"    IF YOU WANT TO STOP B\n    EFORE ALL TEN PROBLEMS ARE DONE, PR",
+            "replacement": "1550 PRINT \"    IF YOU WANT TO STOP BEFORE ALL TEN PROBLEMS ARE DONE, PR"
+          },
+          {
+            "match": "EFORE ALL TEN PROBLEMS ARE DONE, PR\n    ESS THE <ESC> KEY.\"",
+            "replacement": "EFORE ALL TEN PROBLEMS ARE DONE, PRESS THE <ESC> KEY.\""
+          },
+          {
+            "match": "1560 PRINT : PRINT \"    A SHORT LIST\n    OF THE KEY FUNCTIONS WILL BE DISPL",
+            "replacement": "1560 PRINT : PRINT \"    A SHORT LIST OF THE KEY FUNCTIONS WILL BE DISPL"
+          },
+          {
+            "match": "OF THE KEY FUNCTIONS WILL BE DISPL\n    AYED WITH THE PROBLEMS. I ALSO HAV",
+            "replacement": "OF THE KEY FUNCTIONS WILL BE DISPLAYED WITH THE PROBLEMS. I ALSO HAV"
+          },
+          {
+            "match": "AYED WITH THE PROBLEMS. I ALSO HAV\n    E A MORE DETAILED LIST THAT YOU CAN",
+            "replacement": "AYED WITH THE PROBLEMS. I ALSO HAVE A MORE DETAILED LIST THAT YOU CAN"
+          },
+          {
+            "match": "E A MORE DETAILED LIST THAT YOU CAN\n    SEE BEFORE STARTING OR WHILE YOU'R",
+            "replacement": "E A MORE DETAILED LIST THAT YOU CAN SEE BEFORE STARTING OR WHILE YOU'R"
+          },
+          {
+            "match": "SEE BEFORE STARTING OR WHILE YOU'R\n    E\"",
+            "replacement": "SEE BEFORE STARTING OR WHILE YOU'RE\""
+          },
+          {
+            "match": "1570 PRINT \"WORKING. TO SEE IT WHILE Y\n    OU'RE WORKING JUST PRESS THE <?> KE",
+            "replacement": "1570 PRINT \"WORKING. TO SEE IT WHILE YOU'RE WORKING JUST PRESS THE <?> KE"
+          },
+          {
+            "match": "OU'RE WORKING JUST PRESS THE <?> KE\n    Y.\"",
+            "replacement": "OU'RE WORKING JUST PRESS THE <?> KEY.\""
+          },
+          {
+            "match": "1590 FOR T = 1 TO 10:N$(T) = \"\": NEXT\n    T: HOME : INVERSE : HTAB 13: PRINT",
+            "replacement": "1590 FOR T = 1 TO 10:N$(T) = \"\": NEXT T: HOME : INVERSE : HTAB 13: PRINT"
+          },
+          {
+            "match": "T: HOME : INVERSE : HTAB 13: PRINT\n    \" MATH MARATHON \": NORMAL : VTAB 23",
+            "replacement": "T: HOME : INVERSE : HTAB 13: PRINT \" MATH MARATHON \": NORMAL : VTAB 23"
+          },
+          {
+            "match": "\" MATH MARATHON \": NORMAL : VTAB 23\n    : PRINT TAB( 4)\"WHEN YOU'RE DONE,",
+            "replacement": "\" MATH MARATHON \": NORMAL : VTAB 23: PRINT TAB( 4)\"WHEN YOU'RE DONE,"
+          },
+          {
+            "match": ": PRINT TAB( 4)\"WHEN YOU'RE DONE,\n    PRESS <RETURN>.\"",
+            "replacement": ": PRINT TAB( 4)\"WHEN YOU'RE DONE, PRESS <RETURN>.\""
+          },
+          {
+            "match": "1600 N$ = \"\": POKE P,0: VTAB 10: PRINT\n    TAB( 5)\"WHAT'S YOUR NAME?    .....",
+            "replacement": "1600 N$ = \"\": POKE P,0: VTAB 10: PRINT TAB( 5)\"WHAT'S YOUR NAME?    ....."
+          },
+          {
+            "match": "TAB( 5)\"WHAT'S YOUR NAME?    .....\n    .....\": VTAB 10: HTAB 26: FOR T = 0",
+            "replacement": "TAB( 5)\"WHAT'S YOUR NAME?    ..........\": VTAB 10: HTAB 26: FOR T = 0"
+          },
+          {
+            "match": ".....\": VTAB 10: HTAB 26: FOR T = 0\n    TO 10: GET A$:A = PEEK ( - 16384)",
+            "replacement": ".....\": VTAB 10: HTAB 26: FOR T = 0 TO 10: GET A$:A = PEEK ( - 16384)"
+          },
+          {
+            "match": "TO 10: GET A$:A = PEEK ( - 16384)\n    : IF A > 31 AND T < 10 THEN PRINT",
+            "replacement": "TO 10: GET A$:A = PEEK ( - 16384): IF A > 31 AND T < 10 THEN PRINT"
+          },
+          {
+            "match": ": IF A > 31 AND T < 10 THEN PRINT\n    A$;:N$(T + 1) = A$",
+            "replacement": ": IF A > 31 AND T < 10 THEN PRINT A$;:N$(T + 1) = A$"
+          },
+          {
+            "match": "1610 IF A = 8 AND T > 0 THEN PRINT A$\n    ;:T = T - 1",
+            "replacement": "1610 IF A = 8 AND T > 0 THEN PRINT A$;:T = T - 1"
+          },
+          {
+            "match": "1620 IF A = 21 THEN A = 1: IF N$(T + 1\n    ) < > \"\" THEN A = 21: PRINT N$(T +",
+            "replacement": "1620 IF A = 21 THEN A = 1: IF N$(T + 1) < > \"\" THEN A = 21: PRINT N$(T +"
+          },
+          {
+            "match": ") < > \"\" THEN A = 21: PRINT N$(T +\n    1);",
+            "replacement": ") < > \"\" THEN A = 21: PRINT N$(T + 1);"
+          },
+          {
+            "match": "1630 S = T:T = T - (A < 32) * (A < > 2\n    1) - (A > 31) * (T = 10) + 20 * (A =",
+            "replacement": "1630 S = T:T = T - (A < 32) * (A < > 2 1) - (A > 31) * (T = 10) + 20 * (A ="
+          },
+          {
+            "match": "1) - (A > 31) * (T = 10) + 20 * (A =\n    13): NEXT T: FOR A = 1 TO S + (T <",
+            "replacement": "1) - (A > 31) * (T = 10) + 20 * (A = 13): NEXT T: FOR A = 1 TO S + (T <"
+          },
+          {
+            "match": "13): NEXT T: FOR A = 1 TO S + (T <\n    19):N$ = N$ + N$(A): NEXT A:AA = 6:",
+            "replacement": "13): NEXT T: FOR A = 1 TO S + (T < 19):N$ = N$ + N$(A): NEXT A:AA = 6:"
+          },
+          {
+            "match": "19):N$ = N$ + N$(A): NEXT A:AA = 6:\n    IF S = 0 THEN N$ = \"\"",
+            "replacement": "19):N$ = N$ + N$(A): NEXT A:AA = 6: IF S = 0 THEN N$ = \"\""
+          },
+          {
+            "match": "1640 HOME : VTAB 10: HTAB 14: PRINT \"Y\n    OUR NAME IS \": PRINT :S$ = N$: GOSUB",
+            "replacement": "1640 HOME : VTAB 10: HTAB 14: PRINT \"YOUR NAME IS \": PRINT :S$ = N$: GOSUB"
+          },
+          {
+            "match": "OUR NAME IS \": PRINT :S$ = N$: GOSUB\n    170: HTAB S: PRINT S$: PRINT : PRINT",
+            "replacement": "OUR NAME IS \": PRINT :S$ = N$: GOSUB 170: HTAB S: PRINT S$: PRINT : PRINT"
+          },
+          {
+            "match": "170: HTAB S: PRINT S$: PRINT : PRINT\n    TAB( 9)\"IS THAT RIGHT? (Y/N) > \";:",
+            "replacement": "170: HTAB S: PRINT S$: PRINT : PRINT TAB( 9)\"IS THAT RIGHT? (Y/N) > \";:"
+          },
+          {
+            "match": "TAB( 9)\"IS THAT RIGHT? (Y/N) > \";:\n    GET A$: PRINT A$: IF A$ < > \"Y\" THEN",
+            "replacement": "TAB( 9)\"IS THAT RIGHT? (Y/N) > \";: GET A$: PRINT A$: IF A$ < > \"Y\" THEN"
+          },
+          {
+            "match": "GET A$: PRINT A$: IF A$ < > \"Y\" THEN\n    1590",
+            "replacement": "GET A$: PRINT A$: IF A$ < > \"Y\" THEN 1590"
+          },
+          {
+            "match": "1660 POKE P,0: HOME :S$ = \"HELLO, \" +\n    N$ + \". WELCOME TO\": GOSUB 170: PRINT",
+            "replacement": "1660 POKE P,0: HOME :S$ = \"HELLO, \" + N$ + \". WELCOME TO\": GOSUB 170: PRINT"
+          },
+          {
+            "match": "N$ + \". WELCOME TO\": GOSUB 170: PRINT\n    TAB( S)S$: PRINT : PRINT : PRINT :",
+            "replacement": "N$ + \". WELCOME TO\": GOSUB 170: PRINT TAB( S)S$: PRINT : PRINT : PRINT :"
+          },
+          {
+            "match": "TAB( S)S$: PRINT : PRINT : PRINT :\n    HTAB 13: INVERSE : PRINT \" MATH MA",
+            "replacement": "TAB( S)S$: PRINT : PRINT : PRINT : HTAB 13: INVERSE : PRINT \" MATH MA"
+          },
+          {
+            "match": "HTAB 13: INVERSE : PRINT \" MATH MA\n    RATHON \": NORMAL : PRINT : PRINT : PRINT",
+            "replacement": "HTAB 13: INVERSE : PRINT \" MATH MARATHON \": NORMAL : PRINT : PRINT : PRINT"
+          },
+          {
+            "match": "RATHON \": NORMAL : PRINT : PRINT : PRINT\n    : PRINT \"WE HAVE      1. ADDITION",
+            "replacement": "RATHON \": NORMAL : PRINT : PRINT : PRINT : PRINT \"WE HAVE      1. ADDITION"
+          },
+          {
+            "match": "1670 PRINT : PRINT TAB( 16)\"2. SUBTRA\n    CTION\": PRINT : PRINT TAB( 16)\"3.",
+            "replacement": "1670 PRINT : PRINT TAB( 16)\"2. SUBTRACTION\": PRINT : PRINT TAB( 16)\"3."
+          },
+          {
+            "match": "CTION\": PRINT : PRINT TAB( 16)\"3.\n    BOTH\": PRINT : PRINT TAB( 16)\"4. M",
+            "replacement": "CTION\": PRINT : PRINT TAB( 16)\"3. BOTH\": PRINT : PRINT TAB( 16)\"4. M"
+          },
+          {
+            "match": "BOTH\": PRINT : PRINT TAB( 16)\"4. M\n    ULTIPLICATION\": PRINT : PRINT TAB(",
+            "replacement": "BOTH\": PRINT : PRINT TAB( 16)\"4. MULTIPLICATION\": PRINT : PRINT TAB("
+          },
+          {
+            "match": "ULTIPLICATION\": PRINT : PRINT TAB(\n    16)\"5. LONG DIVISION\": PRINT : PRINT",
+            "replacement": "ULTIPLICATION\": PRINT : PRINT TAB(16)\"5. LONG DIVISION\": PRINT : PRINT"
+          },
+          {
+            "match": "16)\"5. LONG DIVISION\": PRINT : PRINT\n    : PRINT : PRINT \"YOUR CHOICE? > \";",
+            "replacement": "16)\"5. LONG DIVISION\": PRINT : PRINT : PRINT : PRINT \"YOUR CHOICE? > \";"
+          },
+          {
+            "match": "1680 FOR T = 0 TO 7:AX(T) = 0:AY(T) =\n    0:E(T) = 0: NEXT :RY = 0:TY = 0:BY =",
+            "replacement": "1680 FOR T = 0 TO 7:AX(T) = 0:AY(T) = 0:E(T) = 0: NEXT :RY = 0:TY = 0:BY ="
+          },
+          {
+            "match": "0:E(T) = 0: NEXT :RY = 0:TY = 0:BY =\n    0:AX = 0:TN$ = \"\":BN$ = \"\":TD = 0:B",
+            "replacement": "0:E(T) = 0: NEXT :RY = 0:TY = 0:BY = 0:AX = 0:TN$ = \"\":BN$ = \"\":TD = 0:B"
+          },
+          {
+            "match": "0:AX = 0:TN$ = \"\":BN$ = \"\":TD = 0:B\n    D = 0:TN = 0:BN = 0:BM = 0:AN = 0",
+            "replacement": "0:AX = 0:TN$ = \"\":BN$ = \"\":TD = 0:BD = 0:TN = 0:BN = 0:BM = 0:AN = 0"
+          },
+          {
+            "match": "1690 GET A$:A = PEEK ( - 16384) - 48:\n    IF A < 1 OR A > 5 THEN 1690",
+            "replacement": "1690 GET A$:A = PEEK ( - 16384) - 48: IF A < 1 OR A > 5 THEN 1690"
+          },
+          {
+            "match": "1740 IF A = 3 THEN S$ = \" ADDITION AND\n    SUBTRACTION \"",
+            "replacement": "1740 IF A = 3 THEN S$ = \" ADDITION AND SUBTRACTION \""
+          },
+          {
+            "match": "1750 IF A = 4 THEN S$ = \" MULTIPLICATI\n    ON \"",
+            "replacement": "1750 IF A = 4 THEN S$ = \" MULTIPLICATION \""
+          },
+          {
+            "match": "1760 IF A = 5 THEN S$ = \" LONG DIVISIO\n    N\"",
+            "replacement": "1760 IF A = 5 THEN S$ = \" LONG DIVISION\""
+          },
+          {
+            "match": "1770 GOSUB 170: HTAB S: PRINT S$: NORMAL\n    : PRINT : PRINT : PRINT :S$ = \"SELE",
+            "replacement": "1770 GOSUB 170: HTAB S: PRINT S$: NORMAL: PRINT : PRINT : PRINT :S$ = \"SELE"
+          },
+          {
+            "match": ": PRINT : PRINT : PRINT :S$ = \"SELE\n    CT THE NUMBER OF DIGITS\": GOSUB 170",
+            "replacement": ": PRINT : PRINT : PRINT :S$ = \"SELECT THE NUMBER OF DIGITS\": GOSUB 170"
+          },
+          {
+            "match": "CT THE NUMBER OF DIGITS\": GOSUB 170\n    : HTAB S: PRINT S$: PRINT : PRINT :",
+            "replacement": "CT THE NUMBER OF DIGITS\": GOSUB 170: HTAB S: PRINT S$: PRINT : PRINT :"
+          },
+          {
+            "match": ": HTAB S: PRINT S$: PRINT : PRINT :\n    IF A < 5 THEN PRINT \"TOP NUMBER 1",
+            "replacement": ": HTAB S: PRINT S$: PRINT : PRINT : IF A < 5 THEN PRINT \"TOP NUMBER 1"
+          },
+          {
+            "match": "IF A < 5 THEN PRINT \"TOP NUMBER 1\n    TO 8 DIGITS > \";",
+            "replacement": "IF A < 5 THEN PRINT \"TOP NUMBER 1 TO 8 DIGITS > \";"
+          },
+          {
+            "match": "1780 IF A = 5 THEN PRINT \"DIVISOR 1 T\n    O 4 DIGITS > \";",
+            "replacement": "1780 IF A = 5 THEN PRINT \"DIVISOR 1 TO 4 DIGITS > \";"
+          },
+          {
+            "match": "1790 POKE P,0: GET A$:TD = PEEK ( - 1\n    6384) - 48: IF TD < 1 OR TD > 8 - 4",
+            "replacement": "1790 POKE P,0: GET A$:TD = PEEK ( - 16384) - 48: IF TD < 1 OR TD > 8 - 4"
+          },
+          {
+            "match": "6384) - 48: IF TD < 1 OR TD > 8 - 4\n    * (A = 5) THEN 1790",
+            "replacement": "6384) - 48: IF TD < 1 OR TD > 8 - 4 * (A = 5) THEN 1790"
+          },
+          {
+            "match": "1800 BM = TD * (A < 4) + TD * (A = 4) *\n    (TD < 7) + 6 * (A = 4) * (TD > 6) +",
+            "replacement": "1800 BM = TD * (A < 4) + TD * (A = 4) * (TD < 7) + 6 * (A = 4) * (TD > 6) +"
+          },
+          {
+            "match": "(TD < 7) + 6 * (A = 4) * (TD > 6) +\n    (A = 5) * (TD + 2): PRINT A$: PRINT",
+            "replacement": "(TD < 7) + 6 * (A = 4) * (TD > 6) + (A = 5) * (TD + 2): PRINT A$: PRINT"
+          },
+          {
+            "match": "(A = 5) * (TD + 2): PRINT A$: PRINT\n    : PRINT : IF TD = 1 THEN BD = TD: IF",
+            "replacement": "(A = 5) * (TD + 2): PRINT A$: PRINT : PRINT : IF TD = 1 THEN BD = TD: IF"
+          },
+          {
+            "match": ": PRINT : IF TD = 1 THEN BD = TD: IF\n    A < 5 THEN PRINT \"BOTTOM NUMBER IS",
+            "replacement": ": PRINT : IF TD = 1 THEN BD = TD: IF A < 5 THEN PRINT \"BOTTOM NUMBER IS"
+          },
+          {
+            "match": "A < 5 THEN PRINT \"BOTTOM NUMBER IS\n    ALSO 1 DIGIT.\": GOTO 1860",
+            "replacement": "A < 5 THEN PRINT \"BOTTOM NUMBER IS ALSO 1 DIGIT.\": GOTO 1860"
+          },
+          {
+            "match": "1810 IF A < 5 THEN PRINT \"BOTTOM NUMB\n    ER 1 TO \"BM\" DIGITS > \";",
+            "replacement": "1810 IF A < 5 THEN PRINT \"BOTTOM NUMBER 1 TO \"BM\" DIGITS > \";"
+          },
+          {
+            "match": "1820 IF A = 5 THEN PRINT \"DIVIDEND \"T\n    D\" TO \"BM\" DIGITS > \";",
+            "replacement": "1820 IF A = 5 THEN PRINT \"DIVIDEND \"TD\" TO \"BM\" DIGITS > \";"
+          },
+          {
+            "match": "1830 POKE P,0: GET A$:BD = PEEK ( - 1\n    6384) - 48: IF BD > BM OR BD < (A <",
+            "replacement": "1830 POKE P,0: GET A$:BD = PEEK ( - 16384) - 48: IF BD > BM OR BD < (A <"
+          },
+          {
+            "match": "6384) - 48: IF BD > BM OR BD < (A <\n    5) + TD * (A = 5) THEN 1830",
+            "replacement": "6384) - 48: IF BD > BM OR BD < (A < 5) + TD * (A = 5) THEN 1830"
+          },
+          {
+            "match": "1850 R$ = \"\": IF A = 5 THEN PRINT : PRINT\n    : PRINT \"DO YOU WANT REMINDERS? (Y/",
+            "replacement": "1850 R$ = \"\": IF A = 5 THEN PRINT : PRINT : PRINT \"DO YOU WANT REMINDERS? (Y/"
+          },
+          {
+            "match": ": PRINT \"DO YOU WANT REMINDERS? (Y/\n    N) > \";: POKE P,0: GET R$: PRINT R$",
+            "replacement": ": PRINT \"DO YOU WANT REMINDERS? (Y/N) > \";: POKE P,0: GET R$: PRINT R$"
+          },
+          {
+            "match": "N) > \";: POKE P,0: GET R$: PRINT R$\n    :T = TD:TD = BD:BD = T",
+            "replacement": "N) > \";: POKE P,0: GET R$: PRINT R$:T = TD:TD = BD:BD = T"
+          },
+          {
+            "match": "1860 PRINT : PRINT : PRINT \"IS THIS AL\n    L CORRECT? (Y/N) > \";: POKE P,0: GET",
+            "replacement": "1860 PRINT : PRINT : PRINT \"IS THIS ALL CORRECT? (Y/N) > \";: POKE P,0: GET"
+          },
+          {
+            "match": "L CORRECT? (Y/N) > \";: POKE P,0: GET\n    A$: PRINT A$: IF A$ < > \"Y\" THEN 1",
+            "replacement": "L CORRECT? (Y/N) > \";: POKE P,0: GET A$: PRINT A$: IF A$ < > \"Y\" THEN 1"
+          },
+          {
+            "match": "A$: PRINT A$: IF A$ < > \"Y\" THEN 1\n    660",
+            "replacement": "A$: PRINT A$: IF A$ < > \"Y\" THEN 1660"
+          },
+          {
+            "match": "1870 HOME : VTAB 10: POKE P,0: PRINT TAB(\n    3)\"WANT TO SEE THE KEY LIST? (Y/N)",
+            "replacement": "1870 HOME : VTAB 10: POKE P,0: PRINT TAB(3)\"WANT TO SEE THE KEY LIST? (Y/N)"
+          },
+          {
+            "match": "3)\"WANT TO SEE THE KEY LIST? (Y/N)\n    > \";: GET A$: PRINT A$: IF A$ = \"Y\"",
+            "replacement": "3)\"WANT TO SEE THE KEY LIST? (Y/N) > \";: GET A$: PRINT A$: IF A$ = \"Y\""
+          },
+          {
+            "match": "> \";: GET A$: PRINT A$: IF A$ = \"Y\"\n    THEN HOME : GOSUB 2110",
+            "replacement": "> \";: GET A$: PRINT A$: IF A$ = \"Y\" THEN HOME : GOSUB 2110"
+          },
+          {
+            "match": "1880 HOME : IF A.= AA OR A < 4 AND AA <\n    4 THEN POKE - 16299,0: POKE - 16",
+            "replacement": "1880 HOME : IF A.= AA OR A < 4 AND AA < 4 THEN POKE - 16299,0: POKE - 16"
+          },
+          {
+            "match": "4 THEN POKE - 16299,0: POKE - 16\n    304,0:AA = A: GOTO 2000",
+            "replacement": "4 THEN POKE - 16299,0: POKE - 16304,0:AA = A: GOTO 2000"
+          },
+          {
+            "match": "1900 AA = A: HGR2 : HCOLOR= 3: IF A < 4\n    THEN X = 14:Y = 6: HPLOT 0,0 TO 27",
+            "replacement": "1900 AA = A: HGR2 : HCOLOR= 3: IF A < 4 THEN X = 14:Y = 6: HPLOT 0,0 TO 27"
+          },
+          {
+            "match": "THEN X = 14:Y = 6: HPLOT 0,0 TO 27\n    9,0 TO 279,59 TO 0,59 TO 0,1 TO 278",
+            "replacement": "THEN X = 14:Y = 6: HPLOT 0,0 TO 279,0 TO 279,59 TO 0,59 TO 0,1 TO 278"
+          },
+          {
+            "match": "9,0 TO 279,59 TO 0,59 TO 0,1 TO 278\n    ,1 TO 278,58 TO 1,58 TO 1,1",
+            "replacement": "9,0 TO 279,59 TO 0,59 TO 0,1 TO 278,1 TO 278,58 TO 1,58 TO 1,1"
+          },
+          {
+            "match": "1910 IF A < 4 THEN S$ = \"PRESS   R\n        TO REGROUP.\": GOSUB 190:Y = Y",
+            "replacement": "1910 IF A < 4 THEN S$ = \"PRESS   R    TO REGROUP.\": GOSUB 190:Y = Y"
+          },
+          {
+            "match": "TO REGROUP.\": GOSUB 190:Y = Y\n    + 8:S$ = \"PRESS   D      TO MO",
+            "replacement": "TO REGROUP.\": GOSUB 190:Y = Y + 8:S$ = \"PRESS   D      TO MO"
+          },
+          {
+            "match": "+ 8:S$ = \"PRESS   D      TO MO\n    VE DOWN\": GOSUB 190:Y = Y + 8:S$ =",
+            "replacement": "+ 8:S$ = \"PRESS   D      TO MOVE DOWN\": GOSUB 190:Y = Y + 8:S$ ="
+          },
+          {
+            "match": "VE DOWN\": GOSUB 190:Y = Y + 8:S$ =\n    \"PRESS   \" + CHR$ (107) + \"",
+            "replacement": "VE DOWN\": GOSUB 190:Y = Y + 8:S$ = \"PRESS   \" + CHR$ (107) + \""
+          },
+          {
+            "match": "\"PRESS   \" + CHR$ (107) + \"\n      TO MOVE RIGHT.\": GOSUB 190",
+            "replacement": "\"PRESS   \" + CHR$ (107) + \"  TO MOVE RIGHT.\": GOSUB 190"
+          },
+          {
+            "match": "1920 IF A < 4 THEN Y = Y + 8:S$ = \"PRE\n    SS   \" + CHR$ (108) + \"        T",
+            "replacement": "1920 IF A < 4 THEN Y = Y + 8:S$ = \"PRESS   \" + CHR$ (108) + \"        T"
+          },
+          {
+            "match": "SS   \" + CHR$ (108) + \"        T\n    O MOVE LEFT.\": GOSUB 190:Y = Y + 8:",
+            "replacement": "SS   \" + CHR$ (108) + \"        TO MOVE LEFT.\": GOSUB 190:Y = Y + 8:"
+          },
+          {
+            "match": "O MOVE LEFT.\": GOSUB 190:Y = Y + 8:\n    S$ = \"PRESS   SPACE   TO ERASE.\"",
+            "replacement": "O MOVE LEFT.\": GOSUB 190:Y = Y + 8: S$ = \"PRESS   SPACE   TO ERASE.\""
+          },
+          {
+            "match": "S$ = \"PRESS   SPACE   TO ERASE.\"\n    : GOSUB 190:Y = Y + 8:S$ = \"PRESS",
+            "replacement": "S$ = \"PRESS   SPACE   TO ERASE.\": GOSUB 190:Y = Y + 8:S$ = \"PRESS"
+          },
+          {
+            "match": ": GOSUB 190:Y = Y + 8:S$ = \"PRESS\n      RETURN   WHEN YOU'RE DONE.\": GOSUB",
+            "replacement": ": GOSUB 190:Y = Y + 8:S$ = \"PRESS  RETURN   WHEN YOU'RE DONE.\": GOSUB"
+          },
+          {
+            "match": "RETURN   WHEN YOU'RE DONE.\": GOSUB\n    190",
+            "replacement": "RETURN   WHEN YOU'RE DONE.\": GOSUB 190"
+          },
+          {
+            "match": "1930 IF A = 4 THEN X = 2:Y = 2: HPLOT\n    0,0 TO 136,0 TO 136,75 TO 0,75 TO 0",
+            "replacement": "1930 IF A = 4 THEN X = 2:Y = 2: HPLOT 0,0 TO 136,0 TO 136,75 TO 0,75 TO 0"
+          },
+          {
+            "match": "0,0 TO 136,0 TO 136,75 TO 0,75 TO 0\n    ,1 TO 135,1 TO 135,74 TO 1,74 TO 1,",
+            "replacement": "0,0 TO 136,0 TO 136,75 TO 0,75 TO 0,1 TO 135,1 TO 135,74 TO 1,74 TO 1,"
+          },
+          {
+            "match": ",1 TO 135,1 TO 135,74 TO 1,74 TO 1,\n    1:S$ = \" R   =   REGROUP\": GOSUB 19",
+            "replacement": ",1 TO 135,1 TO 135,74 TO 1,74 TO 1,1:S$ = \" R   =   REGROUP\": GOSUB 19"
+          },
+          {
+            "match": "1:S$ = \" R   =   REGROUP\": GOSUB 19\n    0:Y = Y + 8:S$ = \" \" + CHR$ (107) +",
+            "replacement": "1:S$ = \" R   =   REGROUP\": GOSUB 190:Y = Y + 8:S$ = \" \" + CHR$ (107) +"
+          },
+          {
+            "match": "0:Y = Y + 8:S$ = \" \" + CHR$ (107) +\n    \"   =   MOVE RIGHT\": GOSUB 190",
+            "replacement": "0:Y = Y + 8:S$ = \" \" + CHR$ (107) + \"   =   MOVE RIGHT\": GOSUB 190"
+          },
+          {
+            "match": "1940 IF A = 4 THEN Y = Y + 8:S$ = \" \" +\n    CHR$ (108) + \"   =   MOVE LEFT\": GOSUB",
+            "replacement": "1940 IF A = 4 THEN Y = Y + 8:S$ = \" \" + CHR$ (108) + \"   =   MOVE LEFT\": GOSUB"
+          },
+          {
+            "match": "CHR$ (108) + \"   =   MOVE LEFT\": GOSUB\n    190:Y = Y + 8:S$ = \" U   =   MOVE U",
+            "replacement": "CHR$ (108) + \"   =   MOVE LEFT\": GOSUB 190:Y = Y + 8:S$ = \" U   =   MOVE U"
+          },
+          {
+            "match": "190:Y = Y + 8:S$ = \" U   =   MOVE U\n    P\": GOSUB 190:Y = Y + 8:S$ = \" D",
+            "replacement": "190:Y = Y + 8:S$ = \" U   =   MOVE UP\": GOSUB 190:Y = Y + 8:S$ = \" D"
+          },
+          {
+            "match": "P\": GOSUB 190:Y = Y + 8:S$ = \" D\n    =   MOVE DOWN\": GOSUB 190",
+            "replacement": "P\": GOSUB 190:Y = Y + 8:S$ = \" D =   MOVE DOWN\": GOSUB 190"
+          },
+          {
+            "match": "1950 IF A = 4 THEN Y = Y + 8:S$ = \" L\n    =   DRAW OR\": GOSUB 190:Y = Y + 8",
+            "replacement": "1950 IF A = 4 THEN Y = Y + 8:S$ = \" L =   DRAW OR\": GOSUB 190:Y = Y + 8"
+          },
+          {
+            "match": "=   DRAW OR\": GOSUB 190:Y = Y + 8\n    :S$ = \"       ERASE LINE\": GOSUB",
+            "replacement": "=   DRAW OR\": GOSUB 190:Y = Y + 8:S$ = \"       ERASE LINE\": GOSUB"
+          },
+          {
+            "match": ":S$ = \"       ERASE LINE\": GOSUB\n    190:Y = Y + 8:S$ = \" SPACE  = ERASE",
+            "replacement": ":S$ = \"       ERASE LINE\": GOSUB 190:Y = Y + 8:S$ = \" SPACE  = ERASE"
+          },
+          {
+            "match": "190:Y = Y + 8:S$ = \" SPACE  = ERASE\n    \": GOSUB 190:Y = Y + 8:S$ = \" RETUR",
+            "replacement": "190:Y = Y + 8:S$ = \" SPACE  = ERASE\": GOSUB 190:Y = Y + 8:S$ = \" RETUR"
+          },
+          {
+            "match": "\": GOSUB 190:Y = Y + 8:S$ = \" RETUR\n    N = FINISH\": GOSUB 190",
+            "replacement": "\": GOSUB 190:Y = Y + 8:S$ = \" RETURN = FINISH\": GOSUB 190"
+          },
+          {
+            "match": "1960 IF A = 5 THEN X = 182:Y = 50: HPLOT\n    175,46 TO 279,46 TO 279,191 TO 175,",
+            "replacement": "1960 IF A = 5 THEN X = 182:Y = 50: HPLOT 175,46 TO 279,46 TO 279,191 TO 175,"
+          },
+          {
+            "match": "175,46 TO 279,46 TO 279,191 TO 175,\n    191 TO 175,47 TO 278,47 TO 278,190 TO",
+            "replacement": "175,46 TO 279,46 TO 279,191 TO 175,191 TO 175,47 TO 278,47 TO 278,190 TO"
+          },
+          {
+            "match": "191 TO 175,47 TO 278,47 TO 278,190 TO\n    176,190 TO 176,47:S$ = \"R REGROUPI",
+            "replacement": "191 TO 175,47 TO 278,47 TO 278,190 TO 176,190 TO 176,47:S$ = \"R REGROUPI"
+          },
+          {
+            "match": "176,190 TO 176,47:S$ = \"R REGROUPI\n    NG\": GOSUB 190:Y = Y + 14:S$ = \"T",
+            "replacement": "176,190 TO 176,47:S$ = \"R REGROUPING\": GOSUB 190:Y = Y + 14:S$ = \"T"
+          },
+          {
+            "match": "NG\": GOSUB 190:Y = Y + 14:S$ = \"T\n    TEST OUT\": GOSUB 190",
+            "replacement": "NG\": GOSUB 190:Y = Y + 14:S$ = \"T TEST OUT\": GOSUB 190"
+          },
+          {
+            "match": "1970 IF A = 5 THEN Y = Y + 8:S$ = \"\n      AND\": GOSUB 190:Y = Y + 8:S$ = \"",
+            "replacement": "1970 IF A = 5 THEN Y = Y + 8:S$ = \"  AND\": GOSUB 190:Y = Y + 8:S$ = \""
+          },
+          {
+            "match": "AND\": GOSUB 190:Y = Y + 8:S$ = \"\n      END TEST\": GOSUB 190:Y = Y + 14:S",
+            "replacement": "AND\": GOSUB 190:Y = Y + 8:S$ = \"  END TEST\": GOSUB 190:Y = Y + 14:S"
+          },
+          {
+            "match": "END TEST\": GOSUB 190:Y = Y + 14:S\n    $ = \"U MOVE UP\": GOSUB 190:Y = Y +",
+            "replacement": "END TEST\": GOSUB 190:Y = Y + 14:S$ = \"U MOVE UP\": GOSUB 190:Y = Y +"
+          },
+          {
+            "match": "$ = \"U MOVE UP\": GOSUB 190:Y = Y +\n    8",
+            "replacement": "$ = \"U MOVE UP\": GOSUB 190:Y = Y + 8"
+          },
+          {
+            "match": "1980 IF A = 5 THEN S$ = \"  ERASE LINE\n    \": GOSUB 190:Y = Y + 14:S$ = \"D MO",
+            "replacement": "1980 IF A = 5 THEN S$ = \"  ERASE LINE\": GOSUB 190:Y = Y + 14:S$ = \"D MO"
+          },
+          {
+            "match": "\": GOSUB 190:Y = Y + 14:S$ = \"D MO\n    VE DOWN\": GOSUB 190:Y = Y + 8:S$ =",
+            "replacement": "\": GOSUB 190:Y = Y + 14:S$ = \"D MOVE DOWN\": GOSUB 190:Y = Y + 8:S$ ="
+          },
+          {
+            "match": "VE DOWN\": GOSUB 190:Y = Y + 8:S$ =\n    \"  DRAW LINE\": GOSUB 190:Y = Y + 1",
+            "replacement": "VE DOWN\": GOSUB 190:Y = Y + 8:S$ = \"  DRAW LINE\": GOSUB 190:Y = Y + 1"
+          },
+          {
+            "match": "\"  DRAW LINE\": GOSUB 190:Y = Y + 1\n    4:S$ = CHR$ (107) + \" MOVE RIGHT\"",
+            "replacement": "\"  DRAW LINE\": GOSUB 190:Y = Y + 14:S$ = CHR$ (107) + \" MOVE RIGHT\""
+          },
+          {
+            "match": "4:S$ = CHR$ (107) + \" MOVE RIGHT\"\n    : GOSUB 190",
+            "replacement": "4:S$ = CHR$ (107) + \" MOVE RIGHT\": GOSUB 190"
+          },
+          {
+            "match": "1990 IF A = 5 THEN Y = Y + 14:S$ = CHR$\n    (108) + \" MOVE LEFT\": GOSUB 190:Y =",
+            "replacement": "1990 IF A = 5 THEN Y = Y + 14:S$ = CHR$ (108) + \" MOVE LEFT\": GOSUB 190:Y ="
+          },
+          {
+            "match": "(108) + \" MOVE LEFT\": GOSUB 190:Y =\n    Y + 14:S$ = \"SPACE - ERACE\": GOSUB",
+            "replacement": "(108) + \" MOVE LEFT\": GOSUB 190:Y = Y + 14:S$ = \"SPACE - ERACE\": GOSUB"
+          },
+          {
+            "match": "Y + 14:S$ = \"SPACE - ERACE\": GOSUB\n    190:Y = Y + 14:S$ = \"RETURN - DONE\"",
+            "replacement": "Y + 14:S$ = \"SPACE - ERACE\": GOSUB 190:Y = Y + 14:S$ = \"RETURN - DONE\""
+          },
+          {
+            "match": "190:Y = Y + 14:S$ = \"RETURN - DONE\"\n    : GOSUB 190",
+            "replacement": "190:Y = Y + 14:S$ = \"RETURN - DONE\": GOSUB 190"
+          },
+          {
+            "match": "2000 IF A < 4 THEN AX = 126 + 14 * INT\n    (TD / 2):YY = 172:TY = 88:BY = 104:",
+            "replacement": "2000 IF A < 4 THEN AX = 126 + 14 * INT (TD / 2):YY = 172:TY = 88:BY = 104:"
+          },
+          {
+            "match": "(TD / 2):YY = 172:TY = 88:BY = 104:\n    AY(1) = 120:AX(1) = AX - 14 * (TD):",
+            "replacement": "(TD / 2):YY = 172:TY = 88:BY = 104: AY(1) = 120:AX(1) = AX - 14 * (TD):"
+          },
+          {
+            "match": "AY(1) = 120:AX(1) = AX - 14 * (TD):\n    AY(0) = 144:E(1) = (266 - AX(1)) /",
+            "replacement": "AY(1) = 120:AX(1) = AX - 14 * (TD): AY(0) = 144:E(1) = (266 - AX(1)) /"
+          },
+          {
+            "match": "AY(0) = 144:E(1) = (266 - AX(1)) /\n    14",
+            "replacement": "AY(0) = 144:E(1) = (266 - AX(1)) / 14"
+          },
+          {
+            "match": "2010 IF A = 4 THEN AX = 210 + 14 * INT\n    (TD / 2):YY = 100:TY = 16:BY = 32: FOR",
+            "replacement": "2010 IF A = 4 THEN AX = 210 + 14 * INT (TD / 2):YY = 100:TY = 16:BY = 32: FOR"
+          },
+          {
+            "match": "(TD / 2):YY = 100:TY = 16:BY = 32: FOR\n    T = 1 TO 7:AY(T) = 40 + T * 16:AX(T",
+            "replacement": "(TD / 2):YY = 100:TY = 16:BY = 32: FOR T = 1 TO 7:AY(T) = 40 + T * 16:AX(T"
+          },
+          {
+            "match": "T = 1 TO 7:AY(T) = 40 + T * 16:AX(T\n    ) = AX - 14 * (TD + T - 1):E(T) = (",
+            "replacement": "T = 1 TO 7:AY(T) = 40 + T * 16:AX(T) = AX - 14 * (TD + T - 1):E(T) = ("
+          },
+          {
+            "match": ") = AX - 14 * (TD + T - 1):E(T) = (\n    266 - AX(T)) / 14: NEXT :AY(0) = 17",
+            "replacement": ") = AX - 14 * (TD + T - 1):E(T) = (266 - AX(T)) / 14: NEXT :AY(0) = 17"
+          },
+          {
+            "match": "266 - AX(T)) / 14: NEXT :AY(0) = 17\n    6:AX(7) = AX(6):E(7) = E(6)",
+            "replacement": "266 - AX(T)) / 14: NEXT :AY(0) = 176:AX(7) = AX(6):E(7) = E(6)"
+          },
+          {
+            "match": "2020 IF A = 5 THEN AX = 70 + 14 * TD:Y\n    Y = 140:TY = 56:BY = 56:AY(0) = 0:A",
+            "replacement": "2020 IF A = 5 THEN AX = 70 + 14 * TD:YY = 140:TY = 56:BY = 56:AY(0) = 0:A"
+          },
+          {
+            "match": "Y = 140:TY = 56:BY = 56:AY(0) = 0:A\n    Y(1) = 24:AY(2) = 72:AY(3) = 96:AY(",
+            "replacement": "Y = 140:TY = 56:BY = 56:AY(0) = 0:AY(1) = 24:AY(2) = 72:AY(3) = 96:AY("
+          },
+          {
+            "match": "Y(1) = 24:AY(2) = 72:AY(3) = 96:AY(\n    4) = 112:AY(5) = 136:AY(6) = 152:AY",
+            "replacement": "Y(1) = 24:AY(2) = 72:AY(3) = 96:AY(4) = 112:AY(5) = 136:AY(6) = 152:AY"
+          },
+          {
+            "match": "4) = 112:AY(5) = 136:AY(6) = 152:AY\n    (7) = 176: FOR T = 1 TO 7:AX(T) = 8",
+            "replacement": "4) = 112:AY(5) = 136:AY(6) = 152:AY(7) = 176: FOR T = 1 TO 7:AX(T) = 8"
+          },
+          {
+            "match": "(7) = 176: FOR T = 1 TO 7:AX(T) = 8\n    4:E(T) = (266 - AX(T)) / 14: NEXT",
+            "replacement": "(7) = 176: FOR T = 1 TO 7:AX(T) = 84:E(T) = (266 - AX(T)) / 14: NEXT"
+          },
+          {
+            "match": "2050 TEXT : HOME : VTAB 5: INVERSE :S$\n    = \" TOTALS \": GOSUB 170: HTAB S: PRINT",
+            "replacement": "2050 TEXT : HOME : VTAB 5: INVERSE :S$ = \" TOTALS \": GOSUB 170: HTAB S: PRINT"
+          },
+          {
+            "match": "= \" TOTALS \": GOSUB 170: HTAB S: PRINT\n    S$: NORMAL : VTAB 8: HTAB 7 - LEN",
+            "replacement": "= \" TOTALS \": GOSUB 170: HTAB S: PRINT S$: NORMAL : VTAB 8: HTAB 7 - LEN"
+          },
+          {
+            "match": "S$: NORMAL : VTAB 8: HTAB 7 - LEN\n    ( STR$ (NR(1))): PRINT NR(1);: HTAB",
+            "replacement": "S$: NORMAL : VTAB 8: HTAB 7 - LEN ( STR$ (NR(1))): PRINT NR(1);: HTAB"
+          },
+          {
+            "match": "( STR$ (NR(1))): PRINT NR(1);: HTAB\n    10: PRINT \"RIGHT THE FIRST TRY.\"",
+            "replacement": "( STR$ (NR(1))): PRINT NR(1);: HTAB 10: PRINT \"RIGHT THE FIRST TRY.\""
+          },
+          {
+            "match": "2060 VTAB 10: HTAB 7 - LEN ( STR$ (NR\n    (2))): PRINT NR(2);: HTAB 10: PRINT",
+            "replacement": "2060 VTAB 10: HTAB 7 - LEN ( STR$ (NR(2))): PRINT NR(2);: HTAB 10: PRINT"
+          },
+          {
+            "match": "(2))): PRINT NR(2);: HTAB 10: PRINT\n    \"RIGHT THE SECOND TRY.\": VTAB 15: PRINT",
+            "replacement": "(2))): PRINT NR(2);: HTAB 10: PRINT \"RIGHT THE SECOND TRY.\": VTAB 15: PRINT"
+          },
+          {
+            "match": "\"RIGHT THE SECOND TRY.\": VTAB 15: PRINT\n    \"A TOTAL OF \"NR(1) + NR(2)\" RIGHT O",
+            "replacement": "\"RIGHT THE SECOND TRY.\": VTAB 15: PRINT \"A TOTAL OF \"NR(1) + NR(2)\" RIGHT O"
+          },
+          {
+            "match": "\"A TOTAL OF \"NR(1) + NR(2)\" RIGHT O\n    UT OF \"W - 1 - (K = 27)",
+            "replacement": "\"A TOTAL OF \"NR(1) + NR(2)\" RIGHT OUT OF \"W - 1 - (K = 27)"
+          },
+          {
+            "match": "2070 VTAB 18: PRINT \"DO YOU WANT TO DO\n    MORE? (Y/N) > \";: POKE P,0: GET A$",
+            "replacement": "2070 VTAB 18: PRINT \"DO YOU WANT TO DO MORE? (Y/N) > \";: POKE P,0: GET A$"
+          },
+          {
+            "match": "MORE? (Y/N) > \";: POKE P,0: GET A$\n    : PRINT A$: IF A$ < > \"Y\" THEN HOME",
+            "replacement": "MORE? (Y/N) > \";: POKE P,0: GET A$: PRINT A$: IF A$ < > \"Y\" THEN HOME"
+          },
+          {
+            "match": ": PRINT A$: IF A$ < > \"Y\" THEN HOME\n    : END",
+            "replacement": ": PRINT A$: IF A$ < > \"Y\" THEN HOME : END"
+          },
+          {
+            "match": "2080 VTAB 20: PRINT \"THE SAME KIND OF\n    PROBLEMS (Y/N) > \";: POKE P,0: GET",
+            "replacement": "2080 VTAB 20: PRINT \"THE SAME KIND OF PROBLEMS (Y/N) > \";: POKE P,0: GET"
+          },
+          {
+            "match": "PROBLEMS (Y/N) > \";: POKE P,0: GET\n    A$: PRINT A$: IF A$ = \"Y\" THEN POKE",
+            "replacement": "PROBLEMS (Y/N) > \";: POKE P,0: GET A$: PRINT A$: IF A$ = \"Y\" THEN POKE"
+          },
+          {
+            "match": "A$: PRINT A$: IF A$ = \"Y\" THEN POKE\n    - 16299,0: POKE - 16304,0: GOTO 7",
+            "replacement": "A$: PRINT A$: IF A$ = \"Y\" THEN POKE - 16299,0: POKE - 16304,0: GOTO 7"
+          },
+          {
+            "match": "- 16299,0: POKE - 16304,0: GOTO 7\n    80",
+            "replacement": "- 16299,0: POKE - 16304,0: GOTO 780"
+          },
+          {
+            "match": "2110 INVERSE : PRINT \"KEY\";: HTAB 17: PRINT\n    \"FUNCTION\": NORMAL : POKE 34,2: PRINT",
+            "replacement": "2110 INVERSE : PRINT \"KEY\";: HTAB 17: PRINT \"FUNCTION\": NORMAL : POKE 34,2: PRINT"
+          },
+          {
+            "match": "\"FUNCTION\": NORMAL : POKE 34,2: PRINT\n    : PRINT \"R      -MOVES THE CURSOR T",
+            "replacement": "\"FUNCTION\": NORMAL : POKE 34,2: PRINT : PRINT \"R      -MOVES THE CURSOR T"
+          },
+          {
+            "match": ": PRINT \"R      -MOVES THE CURSOR T\n    O THE RIGHT           PLACE FOR R",
+            "replacement": ": PRINT \"R      -MOVES THE CURSOR TO THE RIGHT           PLACE FOR R"
+          },
+          {
+            "match": "O THE RIGHT           PLACE FOR R\n    EGROUPING\"",
+            "replacement": "O THE RIGHT           PLACE FOR REGROUPING\""
+          },
+          {
+            "match": "2120 IF A > 3 THEN PRINT : PRINT \"U\n      -MOVES THE CURSOR UP FROM ONE A",
+            "replacement": "2120 IF A > 3 THEN PRINT : PRINT \"U  -MOVES THE CURSOR UP FROM ONE A"
+          },
+          {
+            "match": "-MOVES THE CURSOR UP FROM ONE A\n    N-         SWER LINE TO ANOTHER\";:",
+            "replacement": "-MOVES THE CURSOR UP FROM ONE AN-         SWER LINE TO ANOTHER\";:"
+          },
+          {
+            "match": "N-         SWER LINE TO ANOTHER\";:\n    IF A = 5 THEN PRINT \"ERASING",
+            "replacement": "N-         SWER LINE TO ANOTHER\";: IF A = 5 THEN PRINT \"ERASING"
+          },
+          {
+            "match": "IF A = 5 THEN PRINT \"ERASING\n        UNUSED PROBLEM UNDERLINES\";",
+            "replacement": "IF A = 5 THEN PRINT \"ERASING    UNUSED PROBLEM UNDERLINES\";"
+          },
+          {
+            "match": "2140 PRINT : PRINT \"D    -MOVES THE C\n    URSOR DOWN FROM RE-            GRO",
+            "replacement": "2140 PRINT : PRINT \"D    -MOVES THE CURSOR DOWN FROM RE-            GRO"
+          },
+          {
+            "match": "URSOR DOWN FROM RE-            GRO\n    UPING\";: IF A > 3 THEN PRINT \" OR",
+            "replacement": "URSOR DOWN FROM RE-            GROUPING\";: IF A > 3 THEN PRINT \" OR"
+          },
+          {
+            "match": "UPING\";: IF A > 3 THEN PRINT \" OR\n    TO THE NEXT LINE\";: IF A = 5 THEN PRINT",
+            "replacement": "UPING\";: IF A > 3 THEN PRINT \" OR TO THE NEXT LINE\";: IF A = 5 THEN PRINT"
+          },
+          {
+            "match": "TO THE NEXT LINE\";: IF A = 5 THEN PRINT\n    \"          DRAWING THE UNDERLINES",
+            "replacement": "TO THE NEXT LINE\";: IF A = 5 THEN PRINT \"          DRAWING THE UNDERLINES"
+          },
+          {
+            "match": "\"          DRAWING THE UNDERLINES\n    \";",
+            "replacement": "\"          DRAWING THE UNDERLINES\";"
+          },
+          {
+            "match": "2150 PRINT \".\": PRINT : PRINT \"ARROWS-\n    MOVE THE CURSOR RIGHT OR LEFT",
+            "replacement": "2150 PRINT \".\": PRINT : PRINT \"ARROWS-MOVE THE CURSOR RIGHT OR LEFT"
+          },
+          {
+            "match": "MOVE THE CURSOR RIGHT OR LEFT\n          WITHOUT ERASING ANYTHING.\"",
+            "replacement": "MOVE THE CURSOR RIGHT OR LEFT      WITHOUT ERASING ANYTHING.\""
+          },
+          {
+            "match": "2170 PRINT \"SPACE -ERASES THE NUMBER O\n    VER THE CUR-          SOR OR ANY",
+            "replacement": "2170 PRINT \"SPACE -ERASES THE NUMBER OVER THE CUR-          SOR OR ANY"
+          },
+          {
+            "match": "VER THE CUR-          SOR OR ANY\n    REGROUPED NUMBER          ABOVE",
+            "replacement": "VER THE CUR-          SOR OR ANY REGROUPED NUMBER          ABOVE"
+          },
+          {
+            "match": "REGROUPED NUMBER          ABOVE\n    IT. THE CURSOR MOVES             T",
+            "replacement": "REGROUPED NUMBER          ABOVE IT. THE CURSOR MOVES             T"
+          },
+          {
+            "match": "IT. THE CURSOR MOVES             T\n    O THE RIGHT,\"",
+            "replacement": "IT. THE CURSOR MOVES             TO THE RIGHT,\""
+          },
+          {
+            "match": "2180 IF A = 4 THEN PRINT : PRINT \"L\n      -DRAWS OR ERASES THE LINE UNDER",
+            "replacement": "2180 IF A = 4 THEN PRINT : PRINT \"L  -DRAWS OR ERASES THE LINE UNDER"
+          },
+          {
+            "match": "-DRAWS OR ERASES THE LINE UNDER\n             THE PROBLEM. IT IS DRAW",
+            "replacement": "-DRAWS OR ERASES THE LINE UNDER         THE PROBLEM. IT IS DRAW"
+          },
+          {
+            "match": "THE PROBLEM. IT IS DRAW\n    N AT             THE LEVEL OF THE C",
+            "replacement": "THE PROBLEM. IT IS DRAWN AT             THE LEVEL OF THE C"
+          },
+          {
+            "match": "N AT             THE LEVEL OF THE C\n    URSOR. IT            CAN BE ERASED",
+            "replacement": "N AT             THE LEVEL OF THE CURSOR. IT            CAN BE ERASED"
+          },
+          {
+            "match": "URSOR. IT            CAN BE ERASED\n    FROM ANY SPOT.\"",
+            "replacement": "URSOR. IT            CAN BE ERASED FROM ANY SPOT.\""
+          },
+          {
+            "match": "2190 IF A = 5 THEN PRINT : PRINT \"T\n      -SETS UP AND RETURNS YOU FROM A",
+            "replacement": "2190 IF A = 5 THEN PRINT : PRINT \"T  -SETS UP AND RETURNS YOU FROM A"
+          },
+          {
+            "match": "-SETS UP AND RETURNS YOU FROM A\n             MULTIPLICATION PROBLEM",
+            "replacement": "-SETS UP AND RETURNS YOU FROM A         MULTIPLICATION PROBLEM"
+          },
+          {
+            "match": "MULTIPLICATION PROBLEM\n    UNDER          THE DIVISOR. IT IS",
+            "replacement": "MULTIPLICATION PROBLEM UNDER          THE DIVISOR. IT IS"
+          },
+          {
+            "match": "UNDER          THE DIVISOR. IT IS\n    USED TO          TEST DIGIT FOR",
+            "replacement": "UNDER          THE DIVISOR. IT IS USED TO          TEST DIGIT FOR"
+          },
+          {
+            "match": "USED TO          TEST DIGIT FOR\n    THE ANSWER.\"",
+            "replacement": "USED TO          TEST DIGIT FOR THE ANSWER.\""
+          },
+          {
+            "match": "2200 PRINT : PRINT \"RETURN-USE THIS ON\n    LY WHEN YOU ARE DONE.          I W",
+            "replacement": "2200 PRINT : PRINT \"RETURN-USE THIS ONLY WHEN YOU ARE DONE.          I W"
+          },
+          {
+            "match": "LY WHEN YOU ARE DONE.          I W\n    ILL THEN SEE IF YOUR AN-",
+            "replacement": "LY WHEN YOU ARE DONE.          I WILL THEN SEE IF YOUR AN-"
+          },
+          {
+            "match": "ILL THEN SEE IF YOUR AN-\n      SWER IS CORRECT.\"",
+            "replacement": "ILL THEN SEE IF YOUR AN-  SWER IS CORRECT.\""
+          },
+          {
+            "match": "2210 PRINT : PRINT \"ESC   -THIS STOPS\n    THE PROBLEMS. USE IT          IF",
+            "replacement": "2210 PRINT : PRINT \"ESC   -THIS STOPS THE PROBLEMS. USE IT          IF"
+          },
+          {
+            "match": "THE PROBLEMS. USE IT          IF\n    YOU WANT TO QUIT OR CHANGE",
+            "replacement": "THE PROBLEMS. USE IT          IF YOU WANT TO QUIT OR CHANGE"
+          },
+          {
+            "match": "YOU WANT TO QUIT OR CHANGE\n      THE KIND OF PROBLEMS.\"",
+            "replacement": "YOU WANT TO QUIT OR CHANGE  THE KIND OF PROBLEMS.\""
+          },
+          {
+            "match": "2220 PRINT : PRINT \"?    -SHOWS YOU T\n    HIS LIST.\": POKE 34,0",
+            "replacement": "2220 PRINT : PRINT \"?    -SHOWS YOU THIS LIST.\": POKE 34,0"
+          },
+          {
+            "match": "2230 VTAB 23: PRINT TAB( 9)\"PRESS A K\n    EY TO CONTINUE\": POKE P,0: FOR T =",
+            "replacement": "2230 VTAB 23: PRINT TAB( 9)\"PRESS A KEY TO CONTINUE\": POKE P,0: FOR T ="
+          },
+          {
+            "match": "EY TO CONTINUE\": POKE P,0: FOR T =\n    1 TO 2:TT = RND (1):T = 1 + ( PEEK",
+            "replacement": "EY TO CONTINUE\": POKE P,0: FOR T = 1 TO 2:TT = RND (1):T = 1 + ( PEEK"
+          },
+          {
+            "match": "1 TO 2:TT = RND (1):T = 1 + ( PEEK\n    ( - 16384) > 128): NEXT T: HOME : RETURN",
+            "replacement": "1 TO 2:TT = RND (1):T = 1 + ( PEEK ( - 16384) > 128): NEXT T: HOME : RETURN"
+          },
+          {
+            "match": "2250 POKE P,0:LN = PEEK (218) * + PEEK\n    (219) * 256:ER = PEEK (222)",
+            "replacement": "2250 POKE P,0:LN = PEEK (218) * + PEEK (219) * 256:ER = PEEK (222)"
+          },
+          {
+            "match": "2270 IF ER = 6 THEN HOME : VTAB 10: HTAB\n    8: FLASH : PRINT \" SHAPE TABLE NOT",
+            "replacement": "2270 IF ER = 6 THEN HOME : VTAB 10: HTAB 8: FLASH : PRINT \" SHAPE TABLE NOT"
+          },
+          {
+            "match": "8: FLASH : PRINT \" SHAPE TABLE NOT\n    ON DISK\": PRINT : HTAB 2: PRINT \" I",
+            "replacement": "8: FLASH : PRINT \" SHAPE TABLE NOT ON DISK\": PRINT : HTAB 2: PRINT \" I"
+          },
+          {
+            "match": "ON DISK\": PRINT : HTAB 2: PRINT \" I\n    NSERT CORRECT DISK AND PRESS A KEY\"",
+            "replacement": "ON DISK\": PRINT : HTAB 2: PRINT \" INSERT CORRECT DISK AND PRESS A KEY\""
+          },
+          {
+            "match": "NSERT CORRECT DISK AND PRESS A KEY\"\n    ;: NORMAL : GET A$: PRINT : HOME : GOTO",
+            "replacement": "NSERT CORRECT DISK AND PRESS A KEY\";: NORMAL : GET A$: PRINT : HOME : GOTO"
+          },
+          {
+            "match": ";: NORMAL : GET A$: PRINT : HOME : GOTO\n    20",
+            "replacement": ";: NORMAL : GET A$: PRINT : HOME : GOTO 20"
+          },
+          {
+            "match": "2280 IF ER = 8 THEN HOME : VTAB 10: HTAB\n    12: FLASH : PRINT \" DRIVE DOOR OPEN",
+            "replacement": "2280 IF ER = 8 THEN HOME : VTAB 10: HTAB 12: FLASH : PRINT \" DRIVE DOOR OPEN"
+          },
+          {
+            "match": "12: FLASH : PRINT \" DRIVE DOOR OPEN\n    ! \": PRINT : HTAB 6: PRINT \" PLEASE",
+            "replacement": "12: FLASH : PRINT \" DRIVE DOOR OPEN ! \": PRINT : HTAB 6: PRINT \" PLEASE"
+          },
+          {
+            "match": "! \": PRINT : HTAB 6: PRINT \" PLEASE\n    CLOSE AND PRESS A KEY!\";: NORMAL :",
+            "replacement": "! \": PRINT : HTAB 6: PRINT \" PLEASE CLOSE AND PRESS A KEY!\";: NORMAL :"
+          },
+          {
+            "match": "CLOSE AND PRESS A KEY!\";: NORMAL :\n    GET A$: PRINT : HOME : GOTO 20",
+            "replacement": "CLOSE AND PRESS A KEY!\";: NORMAL : GET A$: PRINT : HOME : GOTO 20"
+          },
+          {
+            "match": "2290 TEXT : PRINT : PRINT \"ERROR NUMBE\n    R \"ER\" IN LINE \"LN\".\": PRINT : PRINT",
+            "replacement": "2290 TEXT : PRINT : PRINT \"ERROR NUMBER \"ER\" IN LINE \"LN\".\": PRINT : PRINT"
+          },
+          {
+            "match": "R \"ER\" IN LINE \"LN\".\": PRINT : PRINT\n    \"PROGRAM IS ENDED.\": END",
+            "replacement": "R \"ER\" IN LINE \"LN\".\": PRINT : PRINT \"PROGRAM IS ENDED.\": END"
+          }
+        ]
+      },
+      "listing2": {
+        "blocks": [
+          "dump75-left",
+          "dump75-middle",
+          "dump75-right",
+          "dump76-left",
+          "dump76-middle",
+          "dump76-right"
+        ],
+        "format": "txt",
+        "joins": []
+      }
     }
   }
 }
