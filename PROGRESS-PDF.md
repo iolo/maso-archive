@@ -7387,3 +7387,10 @@ w / ith break in the aa4 field assignment. Across the two adjacent
 REPLACE commands, four explicit continuation semicolons establish
 intentional source breaks. The regenerated December reader differed
 only at the split keyword. Review of the rest of SA-IB remains open.
+
+December 1987 article 0003, SA-CHK.PRG. Keep all 222 boundaries.
+The long screen rules are drawn by separate SAY commands. For example,
+the two pieces on screen row 11 begin at columns 16 and 71. Both rows
+of the deduction explanation have their own comment marker, followed
+by the total assignment. The regenerated December reader matched the
+prior export byte for byte.
