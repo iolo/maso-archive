@@ -439,7 +439,12 @@
           "a-example10"
         ],
         "format": "c",
-        "joins": []
+        "joins": [
+          {
+            "match": "nReadNum = (CommStat.cbInQue >1024) ? 1024 : CommStat.\ncbInQue;",
+            "replacement": "nReadNum = (CommStat.cbInQue >1024) ? 1024 : CommStat.cbInQue;"
+          }
+        ]
       },
       "a-example11": {
         "blocks": [

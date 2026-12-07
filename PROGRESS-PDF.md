@@ -7936,3 +7936,9 @@ instructions in the stack excerpt. The variable excerpt and the numbered
 listing both give the continuation of the CALL comment its own semicolon.
 A later comment continues beside an omission dot in the variable excerpt.
 The full March reader export matched the preceding build byte for byte.
+
+March 1995 article 0029, serial communications example 10. Joined
+CommStat. to cbInQue in the WM_TIMER handler. The same assignment
+uses the complete member expression in its condition, and the preceding
+empty-queue check repeats it. Verified all March reader listings against
+the previous export with only this newline removed.
