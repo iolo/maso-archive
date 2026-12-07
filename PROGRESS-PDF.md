@@ -9162,3 +9162,10 @@ these listings begins with a strictly increasing BASIC statement number.
 Each catalog record identifies the first and last labels and the number
 of breaks. Rebuilt all nine volumes and matched all 1,879 downloads
 byte for byte against the collection reader.
+
+1984 numbered BASIC review for the February, March, May, June and
+September–December volumes. Verified 13,678 Keep boundaries in 294
+listing exports whose statement numbers increase on every row. Counts
+include the March scan and PDF separately, each with 31 reviewed listings
+and 1,151 boundaries. Rebuilt the nine affected catalogs and compared all
+1,343 downloads byte for byte with their respective collection entries.

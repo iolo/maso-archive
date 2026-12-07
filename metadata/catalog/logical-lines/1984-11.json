@@ -161,7 +161,8 @@
             "match": "0,10:PRINT\"P\nUSH FUNCTION",
             "replacement": "0,10:PRINT\"PUSH FUNCTION"
           }
-        ]
+        ],
+        "boundary_review": "Keep all 40 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 1000 through 1400."
       }
     },
     "0016": {
@@ -195,11 +196,13 @@
         "layout_rows": {
           "code-2:r03": "",
           "code-2:r08": ""
-        }
+        },
+        "boundary_review": "Keep all 9 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 100."
       },
       "code-3": {
         "format": "bas",
-        "boundaries": {}
+        "boundaries": {},
+        "boundary_review": "Keep all 7 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 5 through 70."
       },
       "code-1-1": {
         "format": "bas",
@@ -215,11 +218,13 @@
       },
       "code-2-1": {
         "format": "bas",
-        "boundaries": {}
+        "boundaries": {},
+        "boundary_review": "Keep all 9 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 100."
       },
       "code-3-1": {
         "format": "bas",
-        "boundaries": {}
+        "boundaries": {},
+        "boundary_review": "Keep all 9 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 100."
       }
     },
     "0015": {
@@ -516,25 +521,29 @@
     "0004": {
       "frog-program": {
         "projection": "reviewed-row-text",
-        "format": "bas"
+        "format": "bas",
+        "boundary_review": "Keep all 283 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 1000 through 3830."
       }
     },
     "0005": {
       "space-fight-program": {
         "projection": "reviewed-row-text",
-        "format": "bas"
+        "format": "bas",
+        "boundary_review": "Keep all 402 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 1000 through 5020."
       }
     },
     "0006": {
       "maze-program": {
         "projection": "reviewed-row-text",
-        "format": "bas"
+        "format": "bas",
+        "boundary_review": "Keep all 82 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 5 through 1200."
       }
     },
     "0007": {
       "a-penguin-basic": {
         "projection": "reviewed-row-text",
-        "format": "bas"
+        "format": "bas",
+        "boundary_review": "Keep all 455 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 1 through 5460."
       },
       "a-penguin-shape-data": {
         "format": "txt",
@@ -550,13 +559,15 @@
     "0008": {
       "cunning-program": {
         "projection": "reviewed-row-text",
-        "format": "bas"
+        "format": "bas",
+        "boundary_review": "Keep all 222 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 1000 through 3220."
       }
     },
     "0009": {
       "hungry-spider-program": {
         "projection": "reviewed-row-text",
-        "format": "bas"
+        "format": "bas",
+        "boundary_review": "Keep all 225 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 1000 through 3250."
       }
     },
     "0010": {
@@ -566,7 +577,8 @@
       },
       "a-lores-basic": {
         "projection": "reviewed-row-text",
-        "format": "bas"
+        "format": "bas",
+        "boundary_review": "Keep all 441 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 1000 through 5410."
       },
       "a-lores-monitor": {
         "projection": "reviewed-row-text",
@@ -576,59 +588,71 @@
     "0011": {
       "kang-tong-program": {
         "projection": "reviewed-row-text",
-        "format": "bas"
+        "format": "bas",
+        "boundary_review": "Keep all 118 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 1000 through 2180."
       }
     },
     "0013": {
       "math-list1": {
         "projection": "reviewed-row-text",
-        "format": "bas"
+        "format": "bas",
+        "boundary_review": "Keep all 68 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 1000 through 1680."
       },
       "math-list2": {
         "projection": "reviewed-row-text",
-        "format": "bas"
+        "format": "bas",
+        "boundary_review": "Keep all 40 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 1000 through 1400."
       },
       "math-list3": {
         "projection": "reviewed-row-text",
-        "format": "bas"
+        "format": "bas",
+        "boundary_review": "Keep all 96 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 1000 through 1960."
       },
       "math-list4": {
         "projection": "reviewed-row-text",
-        "format": "bas"
+        "format": "bas",
+        "boundary_review": "Keep all 32 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 1000 through 1320."
       }
     },
     "0020": {
       "a-medical-fee-program": {
         "projection": "reviewed-row-text",
-        "format": "bas"
+        "format": "bas",
+        "boundary_review": "Keep all 271 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 0 through 40410."
       }
     },
     "0021": {
       "menu": {
         "projection": "reviewed-row-text",
-        "format": "bas"
+        "format": "bas",
+        "boundary_review": "Keep all 24 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 130."
       },
       "list1": {
         "projection": "reviewed-row-text",
-        "format": "bas"
+        "format": "bas",
+        "boundary_review": "Keep all 68 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 360."
       },
       "list2": {
         "projection": "reviewed-row-text",
-        "format": "bas"
+        "format": "bas",
+        "boundary_review": "Keep all 84 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 3045."
       },
       "list3": {
         "projection": "reviewed-row-text",
-        "format": "bas"
+        "format": "bas",
+        "boundary_review": "Keep all 123 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 3140."
       }
     },
     "0022": {
       "listing1": {
         "projection": "reviewed-row-text",
-        "format": "bas"
+        "format": "bas",
+        "boundary_review": "Keep all 87 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 930."
       },
       "listing2": {
         "projection": "reviewed-row-text",
-        "format": "bas"
+        "format": "bas",
+        "boundary_review": "Keep all 27 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 800 through 940."
       },
       "isam-record-lookup": {
         "block": "diagram",
@@ -643,7 +667,8 @@
     "0024": {
       "b-text-file-menu": {
         "projection": "reviewed-row-text",
-        "format": "bas"
+        "format": "bas",
+        "boundary_review": "Keep all 226 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 14999."
       },
       "a-p187-open-format": {
         "block": "a-p187-open-format",
@@ -888,7 +913,8 @@
       },
       "b-eprom-program": {
         "projection": "reviewed-row-text",
-        "format": "bas"
+        "format": "bas",
+        "boundary_review": "Keep all 42 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 1050."
       }
     },
     "0027": {
@@ -898,15 +924,18 @@
       },
       "example-1": {
         "projection": "reviewed-row-text",
-        "format": "bas"
+        "format": "bas",
+        "boundary_review": "Keep all 14 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 100 through 240."
       },
       "unassigned-basic-panel": {
         "projection": "reviewed-row-text",
-        "format": "bas"
+        "format": "bas",
+        "boundary_review": "Keep all 5 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 250 through 300."
       },
       "example-2": {
         "projection": "reviewed-row-text",
-        "format": "bas"
+        "format": "bas",
+        "boundary_review": "Keep all 14 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 100 through 240."
       },
       "max-print-z80-source": {
         "blocks": [
@@ -931,7 +960,8 @@
       },
       "analog-clock": {
         "projection": "reviewed-row-text",
-        "format": "bas"
+        "format": "bas",
+        "boundary_review": "Keep all 56 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 100 through 1490."
       },
       "clock-z80-printout": {
         "blocks": [
@@ -1028,7 +1058,8 @@
       },
       "graphics-example": {
         "projection": "reviewed-row-text",
-        "format": "bas"
+        "format": "bas",
+        "boundary_review": "Keep all 15 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 1000 through 1150."
       },
       "hangul-sort": {
         "format": "bas",
@@ -1183,14 +1214,16 @@
             "match": "150,10\n   TO",
             "replacement": "150,10 TO"
           }
-        ]
+        ],
+        "boundary_review": "Keep all 3 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 40."
       },
       "c-basic-fill": {
         "blocks": [
           "c-basic-fill"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 3 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 44."
       },
       "b-monitor-example": {
         "blocks": [

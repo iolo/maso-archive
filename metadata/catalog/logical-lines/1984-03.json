@@ -161,7 +161,8 @@
           20
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 18 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 220."
       },
       "session": {
         "blocks": [
@@ -261,7 +262,8 @@
             "match": "1230 PRINT:NEXT:PRINT\"OH !   WELL\":PRINT\"THAT'S 20 GUESSES.\":PRINT\"MY NUMBER WAS\n \"100*A(1)+10*A(2)+A(3):LOCATE2,15:PRINT\"PLAY AGAIN ? (Y/N) \";",
             "replacement": "1230 PRINT:NEXT:PRINT\"OH !   WELL\":PRINT\"THAT'S 20 GUESSES.\":PRINT\"MY NUMBER WAS \"100*A(1)+10*A(2)+A(3):LOCATE2,15:PRINT\"PLAY AGAIN ? (Y/N) \";"
           }
-        ]
+        ],
+        "boundary_review": "Keep all 29 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 1000 through 1290."
       },
       "fc": {
         "blocks": [
@@ -526,7 +528,8 @@
             "match": "2470 PRINT \"NUMBER I HAVE IN MIN\n     D HAS NO TWO",
             "replacement": "2470 PRINT \"NUMBER I HAVE IN MIND HAS NO TWO"
           }
-        ]
+        ],
+        "boundary_review": "Keep all 149 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 1000 through 2490."
       }
     },
     "0004": {
@@ -535,21 +538,24 @@
           "spotlight-listing-a"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 58 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 650."
       },
       "fc-listing-a": {
         "blocks": [
           "fc-listing-a"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 85 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 100 through 910."
       },
       "spc-listing-a": {
         "blocks": [
           "spc-listing-a"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 82 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 1000 through 1820."
       },
       "apple-scrn-listing": {
         "blocks": [
@@ -569,7 +575,8 @@
             "match": "630 IF SCRN( B - 1,A + 1) = 3 THEN\n    A = 39: GOTO 750",
             "replacement": "630 IF SCRN( B - 1,A + 1) = 3 THEN A = 39: GOTO 750"
           }
-        ]
+        ],
+        "boundary_review": "Keep all 69 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 100 through 790."
       },
       "apple-logic-listing": {
         "blocks": [
@@ -581,7 +588,8 @@
             "match": "690 PRINT \"   DO YOU WANT TO STA\n    RT AGAIN (Y/N) ? \";",
             "replacement": "690 PRINT \"   DO YOU WANT TO START AGAIN (Y/N) ? \";"
           }
-        ]
+        ],
+        "boundary_review": "Keep all 73 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 100 through 830."
       }
     },
     "0006": {
@@ -590,7 +598,8 @@
           "listing-a"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 79 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 1130."
       }
     },
     "0007": {
@@ -1618,7 +1627,8 @@
           "opening-draw-example"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 1 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10017 through 10020."
       },
       "opening-and-example": {
         "blocks": [
@@ -1884,7 +1894,8 @@
             "match": "20100 DATA 5,5,5,5,5,5,4,7,4,4,4,5,5,5,5,6,6,6,7,6,5,5,5,5,5,7,7,7,7,7,7,6,6,6,5,6,5,6,5,6,5,3,3,3,3,3,3,7,7,4,5,4,\n    5,4,5,4,5,4",
             "replacement": "20100 DATA 5,5,5,5,5,5,4,7,4,4,4,5,5,5,5,6,6,6,7,6,5,5,5,5,5,7,7,7,7,7,7,6,6,6,5,6,5,6,5,6,5,3,3,3,3,3,3,7,7,4,5,4,5,4,5,4,5,4"
           }
-        ]
+        ],
+        "boundary_review": "Keep all 130 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 20110."
       },
       "annotated-program-excerpts": {
         "blocks": [
@@ -1960,7 +1971,8 @@
         ],
         "split_before": [
           "1310 GOTO 1100"
-        ]
+        ],
+        "boundary_review": "Keep all 57 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 20 through 10030."
       }
     },
     "0010": {
@@ -1974,7 +1986,8 @@
         "indexed_label_groups": [
           "listing-a",
           "listing-ending"
-        ]
+        ],
+        "boundary_review": "Keep all 132 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 9580."
       }
     },
     "0011": {
@@ -2374,7 +2387,8 @@
             "match": "541 PRINT AT 15,3:\"DO YOU WANT TO TRY AGAIN ?\n    (Y/N)\"",
             "replacement": "541 PRINT AT 15,3:\"DO YOU WANT TO TRY AGAIN ? (Y/N)\""
           }
-        ]
+        ],
+        "boundary_review": "Keep all 62 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 590."
       }
     },
     "0013": {
@@ -2432,7 +2446,8 @@
             "match": "150 HPLOT X + ( - 40 * RND (1) + 20),Y + ( - 40 * RND (1) +\n    20)",
             "replacement": "150 HPLOT X + ( - 40 * RND (1) + 20),Y + ( - 40 * RND (1) + 20)"
           }
-        ]
+        ],
+        "boundary_review": "Keep all 20 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 5 through 170."
       }
     },
     "0015": {
@@ -2588,7 +2603,8 @@
             "match": "NT I;TAB(5);\n    CHR$(I)",
             "replacement": "NT I;TAB(5);CHR$(I)"
           }
-        ]
+        ],
+        "boundary_review": "Keep all 2 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 30."
       },
       "password": {
         "blocks": [
@@ -2602,7 +2618,8 @@
             "match": " \"INPUT YOU-\n    R PASSWORD\";A$",
             "replacement": " \"INPUT YOUR PASSWORD\";A$"
           }
-        ]
+        ],
+        "boundary_review": "Keep all 1 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 20."
       },
       "space-count": {
         "blocks": [
@@ -2703,7 +2720,8 @@
         "block_kind": "prose",
         "excerpt": "20 INPUT X,Y\n30 LOCATE X,Y\n40 PRINT CHR$(&HD0)",
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 2 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 20 through 40."
       },
       "apple-glyph": {
         "blocks": [
@@ -2721,7 +2739,8 @@
             "match": "27,65,65,65,\n    65,65,127",
             "replacement": "27,65,65,65,65,65,127"
           }
-        ]
+        ],
+        "boundary_review": "Keep all 5 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 60."
       },
       "fc-glyph": {
         "blocks": [
@@ -2763,7 +2782,8 @@
             "match": "&H81,&H81, &\n    &H81,&HFF",
             "replacement": "&H81,&H81, &&H81,&HFF"
           }
-        ]
+        ],
+        "boundary_review": "Keep all 5 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 60."
       }
     },
     "0018": {
@@ -3107,7 +3127,8 @@
             "match": "30 PRINT : PRINT :\n   PRINT",
             "replacement": "30 PRINT : PRINT : PRINT"
           }
-        ]
+        ],
+        "boundary_review": "Keep all 3 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 40."
       },
       "syntax-instruction": {
         "format": "asm",
@@ -3169,7 +3190,8 @@
             "match": "9030  DATA 35.0,81.7,42.5,98.3,52.7,82.0,34.5,95.4,56.7,84.4,94.3,44.3,83.3,91.4,43.5,51\n     .7",
             "replacement": "9030  DATA 35.0,81.7,42.5,98.3,52.7,82.0,34.5,95.4,56.7,84.4,94.3,44.3,83.3,91.4,43.5,51.7"
           }
-        ]
+        ],
+        "boundary_review": "Keep all 4 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 9000 through 9040."
       },
       "opening-screen-input": {
         "blocks": [
@@ -3300,7 +3322,8 @@
             "match": "9020  DATA 45,40,60,62,75,81,11\n     5,150,145,148",
             "replacement": "9020  DATA 45,40,60,62,75,81,115,150,145,148"
           }
-        ]
+        ],
+        "boundary_review": "Keep all 4 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 9000 through 9040."
       },
       "listing-opening-tire-data": {
         "blocks": [
@@ -3332,14 +3355,16 @@
             "match": "9050  DATA 9.8,12.5,14.9,16.5,22.4,24.1,25.8,15.0,14.5,16.5,\n     19.1,22.3,20.8,22.4",
             "replacement": "9050  DATA 9.8,12.5,14.9,16.5,22.4,24.1,25.8,15.0,14.5,16.5,19.1,22.3,20.8,22.4"
           }
-        ]
+        ],
+        "boundary_review": "Keep all 8 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 9000 through 9080."
       },
       "listing-opening-equations-data": {
         "blocks": [
           "listing-opening-equations-data"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 5 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 9000 through 9050."
       },
       "program": {
         "blocks": [
@@ -4652,7 +4677,8 @@
           "\tX₂",
           "\tY",
           "\tDE,IN(1),IN(2)"
-        ]
+        ],
+        "boundary_review": "Keep all 4 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 9000 through 9040."
       },
       "alternate-input-example": {
         "blocks": [
@@ -4661,7 +4687,8 @@
         "block_kind": "prose",
         "excerpt": "9000 DATA 16,3,0,1,0,0\n9010 DATA 130,……,148\n9020 DATA 190,……,225\n9030 DATA 35.0……5.7\n9040 DATA 3,2",
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 4 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 9000 through 9040."
       },
       "tire-data-key": {
         "blocks": [
@@ -4676,7 +4703,8 @@
           " : 독립변수2",
           " : 독립변수3",
           " : 독립변수4"
-        ]
+        ],
+        "boundary_review": "Keep all 3 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 9010 through 9040."
       }
     },
     "0025": {
@@ -4805,7 +4833,8 @@
             "match": "190 IF TNAM$=\"0\" AND THOB=0 AND TKUB=0\n    THEN 240",
             "replacement": "190 IF TNAM$=\"0\" AND THOB=0 AND TKUB=0 THEN 240"
           }
-        ]
+        ],
+        "boundary_review": "Keep all 50 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 2050."
       }
     },
     "0030": {
@@ -4874,7 +4903,8 @@
             "match": "48035 U=PEEK(222) : IF\n      U=53 THEN 520",
             "replacement": "48035 U=PEEK(222) : IF U=53 THEN 520"
           }
-        ]
+        ],
+        "boundary_review": "Keep all 1 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 0 through 48035."
       },
       "program": {
         "blocks": [
@@ -7300,7 +7330,8 @@
           "character-listing"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 6 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 70."
       },
       "definition-and-print-example": {
         "blocks": [

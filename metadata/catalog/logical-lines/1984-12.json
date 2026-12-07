@@ -7,28 +7,32 @@
           "opening-listing-list1"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 9 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 170."
       },
       "basic-speed-list3": {
         "blocks": [
           "opening-listing-list3"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 6 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 104."
       },
       "basic-speed-list4": {
         "blocks": [
           "opening-listing-list4"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 4 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 102."
       },
       "basic-speed-list5": {
         "blocks": [
           "ending-listing-list5"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 8 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 160."
       },
       "basic-speed-list2": {
         "format": "bas",
@@ -292,7 +296,8 @@
           "p168-code"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 5 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 20 through 80."
       },
       "p169-example-1": {
         "block": "p169-example-1",
@@ -305,7 +310,8 @@
           "         "
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 1 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 40."
       },
       "p169-example-2": {
         "block": "p169-example-2",
@@ -318,7 +324,8 @@
           "         "
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 1 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 40."
       },
       "p169-example-3": {
         "block": "p169-example-3",
@@ -331,7 +338,8 @@
           "         "
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 1 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 40."
       },
       "p169-example-4": {
         "block": "p169-example-4",
@@ -344,7 +352,8 @@
           "         "
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 1 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 40."
       },
       "p169-example-5": {
         "block": "p169-example-5",
@@ -357,7 +366,8 @@
           "         "
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 1 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 40."
       },
       "p169-example-6": {
         "block": "p169-example-6",
@@ -370,14 +380,16 @@
           "         "
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 1 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 40."
       },
       "p171-code": {
         "blocks": [
           "p171-code"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 17 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 1040."
       },
       "p170-code": {
         "blocks": [
@@ -389,7 +401,8 @@
             "match": "PEEK (110) -\n   1",
             "replacement": "PEEK (110) - 1"
           }
-        ]
+        ],
+        "boundary_review": "Keep all 8 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 90."
       }
     },
     "0020": {
@@ -398,7 +411,8 @@
           "p184-fig5-code"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 3 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 40."
       },
       "crtc-initialization": {
         "blocks": [
@@ -512,7 +526,8 @@
             "match": "&HD\n2",
             "replacement": "&HD2"
           }
-        ]
+        ],
+        "boundary_review": "Keep all 45 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 470."
       },
       "p226-poke-fields": {
         "block": "p226-poke-fields",
@@ -663,7 +678,8 @@
         "indexed_label_groups": [
           "gbasic-opening-144-148",
           "gbasic-ending-149"
-        ]
+        ],
+        "boundary_review": "Keep all 330 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 1000 through 4290."
       },
       "drawing-sequence": {
         "blocks": [
@@ -1396,7 +1412,8 @@
             "match": "of circle\n    X^2",
             "replacement": "of circle X^2"
           }
-        ]
+        ],
+        "boundary_review": "Keep all 17 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 100 through 270."
       },
       "monte-carlo-output": {
         "block": "p154-listing-output",
@@ -2351,7 +2368,8 @@
             "match": "1000 PRINT \"64 COLUMN not Initialize !!\" : PRINT\"Please key in '\n    CALL &HE802’\" : BEEP : END",
             "replacement": "1000 PRINT \"64 COLUMN not Initialize !!\" : PRINT\"Please key in 'CALL &HE802’\" : BEEP : END"
           }
-        ]
+        ],
+        "boundary_review": "Keep all 23 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 100 through 1000."
       },
       "display-and-music": {
         "blocks": [
@@ -2416,7 +2434,8 @@
         "indexed_label_groups": [
           "column64-test2-opening",
           "column64-test2-ending"
-        ]
+        ],
+        "boundary_review": "Keep all 28 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 100 through 380."
       },
       "column64-assembly-list1": {
         "blocks": [
@@ -3596,7 +3615,8 @@
             "match": "20 TVERT=PDL(1): IF TVERT>1\n  83 THEN TVERT=183",
             "replacement": "20 TVERT=PDL(1): IF TVERT>183 THEN TVERT=183"
           }
-        ]
+        ],
+        "boundary_review": "Keep all 10 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 60."
       },
       "middle-p56-list1": {
         "blocks": [

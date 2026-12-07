@@ -1777,7 +1777,8 @@
         "rows": [
           3,
           13
-        ]
+        ],
+        "boundary_review": "Keep all 8 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 90."
       },
       "list1-1": {},
       "list1-prompt": {
@@ -1796,7 +1797,8 @@
         "rows": [
           4,
           10
-        ]
+        ],
+        "boundary_review": "Keep all 6 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 70."
       },
       "list2-1": {},
       "list2-prompt": {
@@ -1850,7 +1852,8 @@
         "rows": [
           1,
           7
-        ]
+        ],
+        "boundary_review": "Keep all 6 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 70."
       },
       "list4-1-following-example": {
         "block": "list4-1",
@@ -1859,7 +1862,8 @@
         "rows": [
           8,
           14
-        ]
+        ],
+        "boundary_review": "Keep all 6 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 70."
       },
       "monitor-examples": {
         "format": "txt",

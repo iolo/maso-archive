@@ -34,7 +34,8 @@
           "ending-foundations-basic"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 3 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 40."
       },
       "foundations-assembly": {
         "blocks": [
@@ -71,7 +72,8 @@
           "opening-game-basic-example"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 2 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 30."
       },
       "game-lines": {
         "blocks": [
@@ -2965,7 +2967,8 @@
               "60 GOTO 20"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep all 7 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 0 through 60."
       },
       "apple-animation-2": {
         "anchor": "cap2",
@@ -2993,7 +2996,8 @@
               "70 GOTO 50"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep all 7 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 5 through 70."
       },
       "apple-animation-3": {
         "anchor": "cap3",
@@ -3014,7 +3018,8 @@
               "70 END"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep all 8 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 5 through 70."
       },
       "apple-animation-4": {
         "anchor": "cap4",
@@ -3039,7 +3044,8 @@
               "100 HOME : GOTO 30"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep all 12 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 5 through 100."
       },
       "apple-animation-5": {
         "anchor": "cap5",
@@ -3069,7 +3075,8 @@
         ],
         "notes": [
           "The rounded and rectangular glyphs in the car DATA are represented as 0 and O respectively. Their original character values are uncertain."
-        ]
+        ],
+        "boundary_review": "Keep all 14 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 5 through 140."
       },
       "spc-animation-1": {
         "anchor": "spc-note",
@@ -3089,7 +3096,8 @@
               "60 GOTO20"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep all 7 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 0 through 60."
       },
       "spc-animation-2": {
         "anchor": "spc-note",
@@ -3109,7 +3117,8 @@
               "80 GOTO 60"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep all 7 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 80."
       },
       "spc-animation-3": {
         "anchor": "spc-note",
@@ -3131,7 +3140,8 @@
               "100 END"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep all 9 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 100."
       },
       "spc-animation-4": {
         "anchor": "spc-note",
@@ -3156,7 +3166,8 @@
               "100 CLS:GOTO 30"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep all 12 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 5 through 100."
       },
       "spc-animation-5": {
         "anchor": "spc-note",
@@ -3186,7 +3197,8 @@
         ],
         "notes": [
           "The rounded and rectangular glyphs in the car DATA are represented as 0 and O respectively. Their original character values are uncertain."
-        ]
+        ],
+        "boundary_review": "Keep all 14 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 5 through 140."
       }
     },
     "0019": {
@@ -3904,7 +3916,8 @@
         "notes": [
           "1190 and 1200 have faint leading digits. Their positions agree with the ten-step numbering.",
           "1650 retains the printed won sign. The collision test compares the screen cell to character code 92."
-        ]
+        ],
+        "boundary_review": "Keep all 83 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 1000 through 1830."
       }
     },
     "0037": {
@@ -3920,7 +3933,8 @@
               "2830 O$ = CHR$ (65) + Z$ (L)"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep all 1 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 2820 through 2830."
       },
       "meteor-replacement": {
         "anchor": "meteor-context",
@@ -3983,7 +3997,8 @@
               "810 LOCATE8,0:PRINT\"HS\";HS"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep all 18 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 630 through 810."
       }
     },
     "0040": {
@@ -4016,7 +4031,8 @@
               "210 END"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep all 18 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 210."
       },
       "qa-list2-spc-screen": {
         "anchor": "caption2",
@@ -4042,7 +4058,8 @@
               "230 GOTO 130"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep all 13 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 100 through 230."
       },
       "qa-list3-fc-screen": {
         "anchor": "caption3",
@@ -4071,7 +4088,8 @@
         ],
         "notes": [
           "A small isolated mark follows 65 on line 140. Its status as a printed apostrophe is uncertain. The parallel expression in listing 2 ends at 65."
-        ]
+        ],
+        "boundary_review": "Keep all 13 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 100 through 230."
       },
       "qa-list4-fc-circle": {
         "anchor": "caption4",
@@ -4095,7 +4113,8 @@
               "210 GOTO 210"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep all 11 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 100 through 210."
       }
     },
     "0028": {
@@ -4638,7 +4657,8 @@
         ],
         "notes": [
           "Line 1350 reads YELLOE SIDE. Line 1870 lies before the entry at 1880 called by line 1120. Both readings are preserved."
-        ]
+        ],
+        "boundary_review": "Keep all 121 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 1000 through 2210."
       }
     },
     "0033": {
@@ -5277,7 +5297,8 @@
         "notes": [
           "The final 3, 1 and 5 fragments of lines 230, 335 and 510 respectively occupy the beginning of the following panel. Line 510 continues the numeric value 3131 across columns.",
           "Display-string spacing in lines 25, 285, 325, 335 and 360 is inferred from the printed character grid. Line 580 is faded, particularly the digits following 7030."
-        ]
+        ],
+        "boundary_review": "Keep all 104 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 590."
       }
     },
     "0016": {
@@ -5503,7 +5524,8 @@
         ],
         "notes": [
           "1550 joins the two parts of the quoted inequality with a space between X and <. Line 1560 prints R$ in the expression."
-        ]
+        ],
+        "boundary_review": "Keep all 80 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 1000 through 1800."
       },
       "math-list-2": {
         "anchor": "list2-caption",
@@ -5619,7 +5641,8 @@
         ],
         "notes": [
           "1430 starts at the foot of the middle column and continues with THEN at the head of the right column."
-        ]
+        ],
+        "boundary_review": "Keep all 64 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 1000 through 1640."
       },
       "math-list-3": {
         "anchor": "list3-caption",
@@ -5747,7 +5770,8 @@
         ],
         "notes": [
           "1360 reads T=ABS(U). The corresponding statement in List 2 reads T=ABS(S)."
-        ]
+        ],
+        "boundary_review": "Keep all 76 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 1000 through 1740."
       }
     },
     "0009": {
@@ -5906,7 +5930,8 @@
         ],
         "notes": [
           "Line 150 splits the hexadecimal character code &HDD between the two Ds. Line 691 starts a separate statement at the head of the final column. Line 10 reads BUG BADER while line 40 displays BUG VADER."
-        ]
+        ],
+        "boundary_review": "Keep all 121 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 1210."
       }
     },
     "0012": {
@@ -6601,7 +6626,8 @@
         "notes": [
           "5080 starts in de-listing-p66-right. Its last two rows come from de-listing-p67-left. The leading 2 on page 67 is the shape argument to DRAW.",
           "10030 joins the quoted prompt with a space between (0) and FOR. The following numbered line prints the remainder of the message."
-        ]
+        ],
+        "boundary_review": "Keep all 104 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 0 through 10080."
       }
     },
     "0017": {
@@ -6620,7 +6646,8 @@
               "40 PRINT \"A=\";A;\"  B=\";B;\"  A+B=\";A+B"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep all 3 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 40."
       },
       "dim-example": {
         "anchor": "opening-dim-heading",
@@ -6635,7 +6662,8 @@
               "20 DIM X(N)"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep all 1 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 20."
       },
       "overflow-example": {
         "anchor": "ending-switch-d-introduction",
@@ -6653,7 +6681,8 @@
               "50 PRINT \"A=\";A;\" B=\";B;\" A+B=\";C;\" A*B=\";D"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep all 4 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 50."
       },
       "cp106-compiler-output": {
         "anchor": "opening-compile-instructions",
@@ -6885,7 +6914,8 @@
               "60003 NEXT"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep all 3 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 60000 through 60003."
       },
       "ph209-listing6": {
         "anchor": "ending-listing6-caption",
@@ -6922,7 +6952,8 @@
               "65535 REM KYUNG HEE UNIVERSITY"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep all 7 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 60000 through 65535."
       },
       "ph210-listing7": {
         "anchor": "ending-listing7-caption",
@@ -6948,7 +6979,8 @@
               "62000 NEXT"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep all 4 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 200 through 62000."
       },
       "ph211-listing8": {
         "anchor": "ending-listing8-caption",
@@ -6986,7 +7018,8 @@
               "6 NEXT : PRINT : PRINT : LIST"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep all 6 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 0 through 6."
       },
       "ph211-listing9": {
         "anchor": "ending-listing9-caption",
@@ -7002,7 +7035,8 @@
               "2 LIST"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep all 2 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 0 through 2."
       },
       "ph209-p0-inline": {
         "anchor": "ending-p0-execution",
@@ -7025,7 +7059,8 @@
               }
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep all 1 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 0 through 60000."
       },
       "ph209-poke-inline": {
         "anchor": "ending-p0-results",
@@ -7082,7 +7117,8 @@
               "1 REM *******HIDDEN TECHNIQUE"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep all 1 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 0 through 1."
       },
       "ph207-rem-code": {
         "anchor": "opening-edit-following",
@@ -7547,7 +7583,8 @@
         "notes": [
           "Printed changes to Listing 2. Missing numbers refer to the base listing. Spacing inside padded Korean output strings is estimated from the character grid.",
           "8040 prints a partial Hangul glyph at the right edge before the final syllables on the next row. 건강관리과 is the contextual reading; the exact split glyph remains uncertain."
-        ]
+        ],
+        "boundary_review": "Keep all 57 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 0 through 9100."
       },
       "union-differences": {
         "anchor": "ending-union-caption",
@@ -7645,7 +7682,8 @@
         ],
         "notes": [
           "Printed changes to Listing 2. Missing numbers refer to the base listing. Spacing inside padded Korean output strings is estimated from the character grid."
-        ]
+        ],
+        "boundary_review": "Keep all 40 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 0 through 3900."
       },
       "menu-program": {
         "anchor": "opening-menu-caption",
@@ -7874,7 +7912,8 @@
         ],
         "notes": [
           "The last fragment of line 410 comes from the top of mi168-menu-code. Its leading colon follows HTAB 40 without an inserted character. Line 130 retains the printed RERURN TO MENUE. Spacing in the screen-title strings is estimated from the printed grid."
-        ]
+        ],
+        "boundary_review": "Keep all 69 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 0 through 10000."
       },
       "standard-price-program": {
         "anchor": "opening-standard-caption",
@@ -8224,7 +8263,8 @@
         ],
         "notes": [
           "Listing 2 supplies the base for the two printed change listings. Line 47 reads WR$ five times; the union variant reads it four times. Spaces inside padded print strings are estimated from the character grid."
-        ]
+        ],
+        "boundary_review": "Keep all 125 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 0 through 11000."
       }
     },
     "0008": {
@@ -9376,7 +9416,8 @@
             "match": "1770 RESTORE1890:FORI=1TO25:READA,B,C,D,E:LINE\n(A,B)-(C,D),E:NEXT",
             "replacement": "1770 RESTORE1890:FORI=1TO25:READA,B,C,D,E:LINE(A,B)-(C,D),E:NEXT"
           }
-        ]
+        ],
+        "boundary_review": "Keep all 208 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 2090."
       }
     },
     "0011": {
@@ -9699,7 +9740,8 @@
               "2960 RETURN"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep all 196 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 1000 through 2960."
       }
     },
     "0020": {
@@ -12550,7 +12592,8 @@
             "match": "3890 DEF CHR$(&HD1)=CHR$(&H0)+CHR$(&H0)+CHR$(&H2)+CHR$(&HFA)+CHR$(&H8A)+CHR$(&H8A)+CHR$(&H8A)+CHR$(&H8A)+CHR$(&HFA)+CHR$(&H2)+CH\nR$(&H2)+CHR$(&H0)",
             "replacement": "3890 DEF CHR$(&HD1)=CHR$(&H0)+CHR$(&H0)+CHR$(&H2)+CHR$(&HFA)+CHR$(&H8A)+CHR$(&H8A)+CHR$(&H8A)+CHR$(&H8A)+CHR$(&HFA)+CHR$(&H2)+CHR$(&H2)+CHR$(&H0)"
           }
-        ]
+        ],
+        "boundary_review": "Keep all 484 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 4850."
       }
     },
     "0023": {
@@ -12720,7 +12763,8 @@
               "410 END"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep all 31 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 100 through 410."
       },
       "address-book-main": {
         "anchor": "listings-main-listing-caption",
@@ -15364,7 +15408,8 @@
             "match": "12250 IF SE$ = \"F\" THEN PRINT \"\n여\"",
             "replacement": "12250 IF SE$ = \"F\" THEN PRINT \"여\""
           }
-        ]
+        ],
+        "boundary_review": "Keep all 606 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 100 through 12660."
       }
     },
     "0032": {
@@ -16510,7 +16555,8 @@
               "6320 DATA 1,-1,-1,-1,-1,1,1,1"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep all 542 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 6320."
       }
     },
     "0034": {
@@ -20773,7 +20819,8 @@
               }
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep all 655 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 0 through 6520."
       }
     }
   },
