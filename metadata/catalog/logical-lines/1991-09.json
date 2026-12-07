@@ -716,7 +716,14 @@
           "a-p265-figure2-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "⋮\n#include \"btree.h\"\n⋮\nmain()\n{\n    ⋮\n    InitIndex();\n    ⋮\n    OpenIndexFile();\n    ⋮\n    삽입, 삭제, 검색 명령어 사용;\n    ⋮\n    CloseIndexFile();\n    ⋮\n}",
+            "reason": "The omission marks separate successive calls in the outlined main function. Each mark, directive, brace and statement occupies its own row."
+          }
+        ]
       },
       "a-p268-project-code": {
         "blocks": [
@@ -737,14 +744,28 @@
           "a-p268-table1-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "        InitIndex();\nint MakeIndexFile(name, keylength, dupflag);\nint OpenIndexFile(ndx_name);\nint CloseIndexFile(f);\n        InsKey(f, Key, DataRef);\nint     DelKey(f, Key, DataRef);\nlong    FindKey(f, Key);\nlong    SearchKey(f, Key);\nlong    FirstKey(f);\nlong    LastKey(f);\nlong    BeforeKey(f);\nlong    NextKey(f);\nlong    PartKey(f, Key);\nlong    BeforePartKey(f, Key);\nlong    NextPartKey(f, Key);\nlong    NowRef(f);\nchar    *NowKey(f);\n        SetDefaultIndexFile(f);\n\nint closeindexfile();\n        inskey(Key, DataRef);\nint     delKey(Key, DataRef);\nlong    findkey(Key);\nlong    searchkey(Key);\nlong    firstkey();\nlong    lastkey();\nlong    beforekey();\nlong    nextkey();\nlong    partkey(Key);\nlong    beforepartkey(Key);\nlong    nextpartkey(Key);\nlong    nowref();\nchar    *nowkey();",
+            "reason": "Each entry ends with a semicolon. The blank row divides the explicit file-handle interface from the default-file interface."
+          }
+        ]
       },
       "b-p270-pointer-code": {
         "blocks": [
           "b-p270-pointer-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "DataRef=FirstKey(f);\nKey=NowKey(f);",
+            "reason": "FirstKey returns the data reference and NowKey retrieves the key in a second assignment."
+          }
+        ]
       },
       "b-p270-make-command": {
         "blocks": [
@@ -795,7 +816,14 @@
         "block_kind": "prose",
         "excerpt": "int OpenIndexFile(filename)\nchar *filename; /* 열어주고자 하는 인덱스 화일의 이름 */\n",
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "int OpenIndexFile(filename)\nchar *filename; /* 열어주고자 하는 인덱스 화일의 이름 */",
+            "reason": "The function header names its parameters. Each following row declares one of those parameters and includes its own explanatory comment."
+          }
+        ]
       },
       "a-find-reference-declaration": {
         "blocks": [
@@ -804,7 +832,14 @@
         "block_kind": "prose",
         "excerpt": "long FindKey(f, Key)\nint f; /* 찾고자 하는 키가 있는 인덱스 화일의 화일 핸들 */\nchar *Key; /* 찾고자 하는 인덱스 문자열 */\n",
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "long FindKey(f, Key)\nint f; /* 찾고자 하는 키가 있는 인덱스 화일의 화일 핸들 */\nchar *Key; /* 찾고자 하는 인덱스 문자열 */",
+            "reason": "The function header names its parameters. Each following row declares one of those parameters and includes its own explanatory comment."
+          }
+        ]
       },
       "a-beforepart-reference-declaration": {
         "blocks": [
@@ -813,7 +848,14 @@
         "block_kind": "prose",
         "excerpt": "long BeforePartKey(f, Key)\nint f; /* 인덱스 화일의 화일 핸들 */\nchar *Key; /* 찾고자 하는 인덱스 문자열 */\n",
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "long BeforePartKey(f, Key)\nint f; /* 인덱스 화일의 화일 핸들 */\nchar *Key; /* 찾고자 하는 인덱스 문자열 */",
+            "reason": "The function header names its parameters. Each following row declares one of those parameters and includes its own explanatory comment."
+          }
+        ]
       },
       "a-p266-search-reference-declaration": {
         "blocks": [
@@ -822,7 +864,14 @@
         "block_kind": "prose",
         "excerpt": "long SearchKey(f, Key)\nint f; /* 찾고자 하는 키가 있는 인덱스 화일의 화일 핸들 */\nchar *Key; /* 찾고자 하는 인덱스 문자열 */\n",
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "long SearchKey(f, Key)\nint f; /* 찾고자 하는 키가 있는 인덱스 화일의 화일 핸들 */\nchar *Key; /* 찾고자 하는 인덱스 문자열 */",
+            "reason": "The function header names its parameters. Each following row declares one of those parameters and includes its own explanatory comment."
+          }
+        ]
       },
       "a-p266-first-reference-declaration": {
         "blocks": [
@@ -831,7 +880,14 @@
         "block_kind": "prose",
         "excerpt": "long FirstKey(f)\nint f; /* 인덱스 화일의 화일 핸들 */\n",
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "long FirstKey(f)\nint f; /* 인덱스 화일의 화일 핸들 */",
+            "reason": "The function header names its parameters. Each following row declares one of those parameters and includes its own explanatory comment."
+          }
+        ]
       },
       "a-p266-last-reference-declaration": {
         "blocks": [
@@ -840,7 +896,14 @@
         "block_kind": "prose",
         "excerpt": "long LastKey(f)\nint f; /* 인덱스 화일의 화일 핸들 */\n",
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "long LastKey(f)\nint f; /* 인덱스 화일의 화일 핸들 */",
+            "reason": "The function header names its parameters. Each following row declares one of those parameters and includes its own explanatory comment."
+          }
+        ]
       },
       "a-p266-before-reference-declaration": {
         "blocks": [
@@ -849,7 +912,14 @@
         "block_kind": "prose",
         "excerpt": "long BeforeKey(f)\nint f; /* 인덱스 화일의 화일 핸들 */\n",
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "long BeforeKey(f)\nint f; /* 인덱스 화일의 화일 핸들 */",
+            "reason": "The function header names its parameters. Each following row declares one of those parameters and includes its own explanatory comment."
+          }
+        ]
       },
       "a-p266-next-reference-declaration": {
         "blocks": [
@@ -858,7 +928,14 @@
         "block_kind": "prose",
         "excerpt": "long NextKey(f)\nint f; /* 인덱스 화일의 화일 핸들 */\n",
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "long NextKey(f)\nint f; /* 인덱스 화일의 화일 핸들 */",
+            "reason": "The function header names its parameters. Each following row declares one of those parameters and includes its own explanatory comment."
+          }
+        ]
       },
       "a-p266-part-reference-declaration": {
         "blocks": [
@@ -867,7 +944,14 @@
         "block_kind": "prose",
         "excerpt": "long PartKey(f, Key)\nint f; /* 찾고자 하는 키가 있는 인덱스 화일의 화일 핸들 */\nchar *Key; /* 찾고자 하는 인덱스 문자열 */\n",
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "long PartKey(f, Key)\nint f; /* 찾고자 하는 키가 있는 인덱스 화일의 화일 핸들 */\nchar *Key; /* 찾고자 하는 인덱스 문자열 */",
+            "reason": "The function header names its parameters. Each following row declares one of those parameters and includes its own explanatory comment."
+          }
+        ]
       },
       "a-p267-nextpart-reference-declaration": {
         "blocks": [
@@ -876,7 +960,14 @@
         "block_kind": "prose",
         "excerpt": "long BeforePartKey(f, Key)\nint f; /* 인덱스 화일의 화일 핸들 */\nchar *Key; /* 찾고자 하는 인덱스 문자열 */\n",
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "long BeforePartKey(f, Key)\nint f; /* 인덱스 화일의 화일 핸들 */\nchar *Key; /* 찾고자 하는 인덱스 문자열 */",
+            "reason": "The function header names its parameters. Each following row declares one of those parameters and includes its own explanatory comment."
+          }
+        ]
       },
       "a-p268-init-reference-declaration": {
         "blocks": [
@@ -909,6 +1000,13 @@
             "match": "허용\n할",
             "replacement": "허용할"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "int MakeIndexFile(filename, len, dupflag)\nchar *filename; /* 새로 만들고자 하는 인덱스 화일의 화일 이름 */\nint len; /* 인덱스 키의 최대 길이 */\nint dupflag; /* 이 인덱스 화일에서 중복되는 키를 허용할 것인가? 허용하면 1, 아니면 0 */",
+            "reason": "The function header names its parameters. Each following row declares one of those parameters and includes its own explanatory comment."
+          }
         ]
       },
       "a-p269-close-reference-declaration": {
@@ -918,7 +1016,14 @@
         "block_kind": "prose",
         "excerpt": "int CloseIndexFile(f)\nint f; /* 닫아 주고자 하는 인덱스 화일의 화일 핸들 */\n",
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "int CloseIndexFile(f)\nint f; /* 닫아 주고자 하는 인덱스 화일의 화일 핸들 */",
+            "reason": "The function header names its parameters. Each following row declares one of those parameters and includes its own explanatory comment."
+          }
+        ]
       },
       "a-p269-ins-reference-declaration": {
         "blocks": [
@@ -931,6 +1036,13 @@
           {
             "match": "데이타의\n위치",
             "replacement": "데이타의 위치"
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "InsKey(f, Key, ref)\nint f; /* 삽입하고자 하는 인덱스 화일의 화일 핸들 */\nchar *Key; /* 삽입하고자 하는 인덱스 문자열 */\nlong ref; /* 데이타 화일에서 이 키를 갖고 있는 데이타의 위치 */",
+            "reason": "The function header names its parameters. Each following row declares one of those parameters and includes its own explanatory comment."
           }
         ]
       },
@@ -945,6 +1057,13 @@
           {
             "match": "데이타의\n위치",
             "replacement": "데이타의 위치"
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "int DelKey(f, Key, ref)\nint f; /* 삭제하고자 하는 인덱스 화일의 화일 핸들 */\nchar *Key; /* 삭제하고자 하는 인덱스 문자열 */\nlong ref; /* 데이타 화일에서 이 키를 갖고 있는 데이타의 위치 */",
+            "reason": "The function header names its parameters. Each following row declares one of those parameters and includes its own explanatory comment."
           }
         ]
       }

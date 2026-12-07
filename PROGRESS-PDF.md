@@ -7611,3 +7611,11 @@ examples and the aligned comment rows with repeated // delimiters.
 The lifecycle transcript establishes the separate func() call following
 the pointer declaration. Preserved its printed punctuation. All 129
 September reader exports matched the preceding build byte for byte.
+
+September 1991 article 0012, B-tree examples and reference entries,
+pages 265–270. Recorded Keep for 72 boundaries across seventeen exports.
+The function references use a header followed by a separate declaration
+for each parameter. Table 1 groups the explicit-handle and default-file
+interfaces. The project example already had a Keep decision, and the
+six DOS commands and InitIndex reference each occupy one line.
+All 129 September reader exports matched the preceding build byte for byte.
