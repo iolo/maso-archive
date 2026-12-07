@@ -7360,3 +7360,10 @@ selector explain separate bit fields. The two BASIC slot commands
 each end with a printed return. In WINDOWTEST the pairs of dots mark
 omitted declarations and statements. The regenerated December reader
 matched the prior export byte for byte.
+
+December 1987 article 0027, MAKEWIND, CALCADDR and SWAPLINE. Keep
+122 boundaries. In SWAPLINE the phrase "get a char from window"
+crosses two inline comments, but the rows at 000B and 000C carry
+distinct instructions and object bytes. CALCADDR similarly prints
+four consecutive RRCA instructions at four separate addresses. The
+regenerated December reader matched the prior export byte for byte.

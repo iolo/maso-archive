@@ -993,7 +993,14 @@
             1,
             7
           ]
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "External Ptr, Width, Height\n;--------------------------------------------\n;\n;      Make a Window in the Screen Save\n;\n;--------------------------------------------\n0000' 2A 0000*  MakeWind: ld hl,(Ptr) ;first address\n0003' 54        ld d,h\n0004' 5D        ld e,l\n0005' 13        inc de\n0006' 36 16     ld (hl),22 ;left top corner\n0008' 3E 1A     ld a,26 ;top border\n000A' CD 002F'  call FillLine ;draw it\n000D' 36 1C     ld (hl),28 ;right top corner\n000F' 3A 0000*  ld a,(Height) ;number of lines\n0012' 47        ld b,a ;set loop counter\n0013' C5        NextLine: push bc\n0014' 23        inc hl\n0015' 13        inc de\n0016' 36 15     ld (hl),21 ;left side border\n0018' 3E 20     ld a,' '\n001A' CD 002F'  call FillLine ;clear a line\n001D' 36 15     ld (hl),21 ;right side border\n001F' C1        pop bc\n0020' 10 F1     djnz NextLine ;next line\n0022' 23        inc hl\n0023' 13        inc de\n0024' 36 13     ld (hl),19 ;left bottom\n0026' 3E 1A     ld a,26 ;bottom border\n0028' CD 002F'  call FillLine ;draw it\n002B' 36 19     ld (hl),25 ;right bottom\n002D' 18 0C     jr done ;jump to exit\n\n002F' 23        FillLine: inc hl\n0030' 13        inc de\n0031' 77        ld (hl),a ;store a char\n0032' ED 4B 0000*   ld bc,(Width) ;line length\n0036' 06 00         ld b,0 ;one byte long\n0038' ED B0         ldir ;repeat\n003A' C9            ret\n003B'               done aset $\n                    end",
+            "reason": "Each instruction has its own address. A blank separates the jump to done from FillLine, followed by the addressed done definition and END."
+          }
+        ]
       },
       "CALCADDR": {
         "items": [
@@ -1008,7 +1015,14 @@
             8,
             55
           ]
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "External X, Y, _addr_, _page_\n;--------------------------------------------\n;\n;    Calculate address of screen\n;\n;--------------------------------------------\nF6FB start equ 0F6FBh\nEC00 disp0 equ 0EC00h\nED00 disp1 equ 0ED00h\nE0B0 dev0  equ 0E0B0h\n\n0000' 2A 0000* CalcAddr: ld hl,(X) ;L reg. = X\n0003' 2D       dec l\n0004' 3A 0000* ld a,(Y) ;A reg. = Y\n0007' 3D       dec a\n0008' 67       ld h,a ;save it\n0009' 87       add a,a\n000A' 87       add a,a\n000B' 84       add a,h\n000C' 67       ld h,a ;a := Y * 5\n000D' 3A F6FB  ld a,(start);start addr of scr\n0010' 84       add a,h ;a := start + Y * 5\n0011' 0F       rrca\n0012' 0F       rrca\n0013' 0F       rrca\n0014' 0F       rrca\n0015' 67       ld h,a ;save a\n0016' E6 F0    and 0f0h ;(start+ Y*5) * 16\n0018' 85       add a,l ;X+(start+Y*5)*16\n0019' 6F       ld l,a\n001A' 7C       ld a,h\n001B' CE 00    adc a,0 ;add carry\n001D' 47       ld b,a ;save a\n001E' E6 01    and 1 ;disp0 or disp1\n0020' F6 EC    or high disp0\n0022' 67       ld h,a ;addr to access scr\n0023' 22 0000* ld (_addr_),hl\n0026' 78       ld a,b\n0027' 87       add a,a ;(VRAM addr) div 512\n0028' E6 0C    and 0Ch\n002A' 32 0000* ld (_page_),a;set _page_\n002D' 21 E0B0  ld hl,dev0 ;page select switch\n0030' B5       or l\n0031' 6F       ld l,a ;adjust switch\n0032' 77       ld (hl),a ;select page\n               end",
+            "reason": "The four EQU definitions precede the addressed instructions. Each of the four consecutive RRCA operations occupies its own address."
+          }
+        ]
       },
       "SWAPLINE": {
         "items": [
@@ -1017,6 +1031,13 @@
         "format": "PRN",
         "omit_rows": [
           "리스트 4 : Swap Line에서 사용된 기계어 소스(SWAPLINE.PRN)"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "External Ptr, Length, _addr_, _page_\n;--------------------------------------------\n;\n;    Swap a line of window\n;\n; Swap the contents of the screen for window\n;--------------------------------------------\nEC00 disp0 equ 0EC00h\nED00 disp1 equ 0ED00h\nE0B0 dev0  equ 0E0B0h\n\n0000' 3A 0000*    SwapLine: ld a,(Length) ;length of the line\n0003' 47          ld b,a ;set loop counter\n0004' ED 5B 0000* ld de,(Ptr) ;address of ScrSave\n0008' 2A 0000*    ld hl,(_addr_) ;address of screen\n000B' 1A          NextChar: ld a,(de) ;get a char from\n000C' 08          ex af,af' ;    window\n000D' 7E          ld a,(hl) ;get char from scr\n000E' 12          ld (de),a ;put it in ScrSave\n000F' 08          ex af,af'\n0010' 77          ld (hl),a ;put that ch on scr\n0011' 23          inc hl\n0012' 13          inc de ;next\n0013' 7C          ld a,h\n0014' FE EE       cp high disp1+1;overflow the page?\n0016' 38 13       jr c,SamePage ;no.\n0018' 3A 0000*    ld a,(_page_) ;page * 4\n001B' C6 04       add a,4 ;next page\n001D' E6 0C       and 0Ch ;_page_ =0,4,8,C\n001F' 32 0000*    ld (_page_),a ;reset page\n0022' 21 E0B0     ld hl,dev0 ;page select switch\n0025' B5          or l\n0026' 6F          ld l,a ;adjust switch\n0027' 77          ld (hl),a ;select page\n0028' 21 EC00     ld hl,disp0 ;reset screen addr\n002B' 10 DE       SamePage: djnz NextChar ;next column\n                  end",
+            "reason": "The comment at 000B continues at 000C, but both rows have an address, object byte and distinct instruction. The other instructions, EQU definitions and END also occupy separate rows."
+          }
         ]
       }
     },
