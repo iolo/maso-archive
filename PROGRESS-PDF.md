@@ -7264,3 +7264,10 @@ seven-row AutoCAD script. The menu selection and drawing name answer
 separate prompts. The indented explanation after MOVE is preserved in
 the archived reading. The regenerated September reader matched the
 previous export byte for byte.
+
+October 1987 articles 0016, 0018 and 0019, three monitor dumps.
+Keep all 318 boundaries. Addresses advance by eight across all five
+checksum panels in article 0016. The other two dumps cover the ranges
+in their DS commands, including the final single-byte D4D0 row in
+article 0019. The regenerated October reader matched the prior export
+byte for byte.
