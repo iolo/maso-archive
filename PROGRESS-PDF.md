@@ -5898,3 +5898,12 @@ exporter now applies boundary decisions directly to the restored text.
 This also recovers the final blank row following RETURN in the same
 volume's article 0011 BASIC listing. The September makefile regression
 compares the export with the entire archived text block.
+
+May 1984 article 0019, shell examples. The indexed shell procedure has
+20 physical rows. Keep all 19 breaks through its usage guard and four
+case arms. Keep the command break in the two-row example where test
+writes temp and sort reads it. Both pipeline examples each fit on one
+row. The physical-row exporter checks the selected source byte ranges
+against the article blocks before validating the recorded passages.
+All four shell downloads passed a syntax-only check, and regeneration
+reproduced all 30 May reader article projections.

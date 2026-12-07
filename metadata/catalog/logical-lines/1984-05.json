@@ -2030,7 +2030,14 @@
       },
       "shell-procedure-rows": {
         "format": "sh",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "if    test $# -le 0\nthen\n        echo \"Usage: gar c [-p] [-r recordsize] name ...\"\n        echo \"    or gar x [-p] [-]\"\n        echo \"    or gar t [-p] [-]\"\n        exit\nfi\ncase $1 in\nc)\n        shift\n        /usr/lib/arc $@;;\nt)\n        shift\n        /usr/lib/tab $@;;\nx)\n        shift\n        /usr/lib/ext $@;;\n*)\n        echo \"Key must be c. t or x.\";;\nesac",
+            "reason": "The guard prints three usage messages and exits. The case labels each start a separate arm, with shift and the selected utility on separate command rows. The printed fi and esac close the two constructs."
+          }
+        ]
       },
       "sort-uniq-physical-rows": {
         "format": "txt",
@@ -2038,7 +2045,14 @@
       },
       "test-sort-example": {
         "format": "sh",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "test<data>temp\nsort<temp>result",
+            "reason": "The first command writes temp. The next command reads temp and writes result."
+          }
+        ]
       }
     },
     "0020": {

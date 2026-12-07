@@ -880,9 +880,10 @@ def export(plan, output, reader=None):
                 text = apply_joins('\n'.join(rows) + '\n', joins, group)
                 extension = joins['format']
                 count = len(text.splitlines())
-            elif 'format' in joins and 'boundaries' not in joins:
+            elif 'format' in joins and isinstance(joins.get('boundaries', []), list):
                 extension = joins['format']
                 text = project_physical_rows(data, corrections, group, joins, blocks)
+                text = apply_boundaries(text, joins.get('boundaries', []))
                 count = len(text.splitlines())
             else:
                 extension = joins.get('format', 'bas')
