@@ -5646,3 +5646,11 @@ It describes the 20H stored by line 4260. Join the comment to 4260
 with one space in both exports. The output routine's annotation after
 3250 still has uncertain attachment. Regenerating both volume
 projections changed only the two initialization exports.
+
+March 1984 article 0001, interpreter patches, page 32. Keep all 13
+boundaries in each witness. Twelve lead to a new addressed patch. The
+remaining break is inside the patch at 191D. In scan region
+p032-interpreter-changes, the second row has a blank address cell,
+a separate three-byte instruction and its own comment delimiter.
+Both export recipes now check this exact boundary. Regenerating the
+March scan and PDF listings reproduced all 53 article projections.

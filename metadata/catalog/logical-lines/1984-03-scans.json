@@ -133,7 +133,14 @@
           "d-interpreter-changes"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "191D : CD 03 C0     ;\n       C3 32 19     ; 한문장 입력 루틴 실행",
+            "reason": "Page 32 gives each three-byte instruction its own comment delimiter. The second row continues the patch at 191D with a separate instruction."
+          }
+        ]
       },
       "d-basic-dump": {
         "blocks": [
