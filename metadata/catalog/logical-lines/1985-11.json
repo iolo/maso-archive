@@ -118,7 +118,8 @@
             "match": "1820 '                    ; Print of the lower 4bit\ns of the lower 4bytes",
             "replacement": "1820 '                    ; Print of the lower 4bits of the lower 4bytes"
           }
-        ]
+        ],
+        "boundary_review": "Keep the 238 separately numbered rows from 1000 through 3380. The introductory comment spans several rows, including a word split between rows 1030 and 1040. Each has its own printed source number; the remarks and addressed assembly rows retain that numbering."
       }
     },
     "0006": {
@@ -2376,7 +2377,8 @@
             "match": "3630 SG = SG + 1:DL = DL - 7: IF DL < 1 THEN DL =\n1",
             "replacement": "3630 SG = SG + 1:DL = DL - 7: IF DL < 1 THEN DL =1"
           }
-        ]
+        ],
+        "boundary_review": "Keep the boundaries between the 188 numbered statements from 10 through 3640 after applying the recorded joins. The twelve blank rows lie between numbered statements."
       },
       "listing2": {
         "blocks": [

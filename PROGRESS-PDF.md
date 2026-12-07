@@ -10134,3 +10134,10 @@ guessing-game source with listing 3. Each standalone label maps to its
 own numbered REM before the branch destination. In listing 4, the
 decrease from 792 to 783 still separates two numbered statements.
 The November reader export matched the preceding build.
+
+November 1985 article 0005, listing 2, and article 0013, listing 1.
+Confirmed 238 numbered rows in the hardcopy listing. The word split
+between 1030 and 1040 crosses a printed source number and stays split.
+The second listing has 188 strictly increasing statement numbers and
+twelve blank rows between statements. Verified both decisions with a
+byte-for-byte comparison of the November reader exports.
