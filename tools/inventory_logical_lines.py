@@ -333,20 +333,55 @@ def reviewed_basic_breaks(archive, corrections, rows, decisions, lines, labels):
     return breaks if cursor == len(lines) else []
 
 
+def native_basic_inventory(folder, volume, article, archive, recipes, corrections):
+    """Compare the native BASIC statement index when its fragments identify the export block."""
+    by_block = {}
+    for row in corrections.get('basic_logical_line_index', []):
+        if not isinstance(row, dict):
+            continue
+        blocks = {part.get('block_id') for part in row.get('fragments', [])}
+        if len(blocks) == 1:
+            by_block.setdefault(blocks.pop(), []).append(row)
+    for name, spec in recipes.items():
+        blocks = spec.get('blocks', [spec.get('block', name)])
+        if spec.get('format') != 'bas' or not all(block in by_block for block in blocks):
+            continue
+        rows = [row for block in blocks for row in by_block[block]]
+        expected = [row.get('printed_line_number') for row in rows]
+        if not expected or any(type(label) is not int for label in expected):
+            continue
+        path = folder / volume / article / (spec.get('basename', name) + '.bas')
+        lines = path.read_text().splitlines()
+        actual = [int(m[1]) if (m := re.match(r'^\s*([0-9]+)', line)) else None for line in lines]
+        mismatch = next((i for i, (a, b) in enumerate(zip(expected, actual), 1) if a != b), None)
+        if mismatch is None and len(expected) != len(actual):
+            mismatch = min(len(expected), len(actual)) + 1
+        yield dict(volume=volume, article=article, medium='pdf', group=name,
+                   indexed_groups=list(dict.fromkeys(row['group_id'] for row in rows)),
+                   index='basic_logical_line_index', archive=str(archive.relative_to(ROOT)),
+                   export=str(path.relative_to(ROOT)), indexed_rows=len(expected), export_rows=len(lines),
+                   first_different_row=mismatch, kind='label-difference' if mismatch else 'matching-labels')
+
+
 def indexed_basic_inventory(folder):
     """Compare linked PDF BASIC exports with ordered archival statement labels."""
     import itertools
 
     catalogs = {}
     for record in map(json.loads, (folder / 'collection-inventory.jsonl').read_text().splitlines()):
-        if record['medium'] != 'pdf' or not record['pdf_groups']:
+        if record['medium'] != 'pdf':
             continue
         volume, article = record['volume'], record['article']
         if volume not in catalogs:
             catalogs[volume] = read(ROOT / f'metadata/catalog/logical-lines/{volume}.json')['articles']
         recipes = catalogs[volume].get(article, {})
         archive = ROOT / record['map']
+        if not recipes:
+            continue
         corrections = read(archive.with_name('corrections.json'))
+        if not record['pdf_groups']:
+            yield from native_basic_inventory(folder, volume, article, archive.with_name('corrections.json'),
+                                              recipes, corrections)
         for group in record['pdf_groups']:
             names = set(record['pdf_group_block_exports'].get(group, {}))
             names.update(record['pdf_group_region_exports'].get(group, {}))

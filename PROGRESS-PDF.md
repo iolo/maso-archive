@@ -5508,3 +5508,10 @@ uses that separator and joins the commands. Seven keyboard-diagram
 strings on lines 1320–1370 retain Uncertain breaks because the original
 spacing and border widths are unresolved. The October reader rebuild
 changed only line 1755 in the piano program.
+
+October 1985 BASIC index reconciliation. The native statement index
+links logical lines to exported blocks through their physical fragments.
+Across six articles it supplies 23 additional comparisons. Seventeen
+exports match all 927 indexed statement labels in order. Six differ,
+including the piano program's seven retained keyboard diagram rows.
+The generated inventory identifies the first differing row for each.
