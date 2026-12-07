@@ -2277,7 +2277,14 @@
           "a-p331-dos-directory"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "C:\\TC\\WORK>dir⏎\n\nVolume in drive C is ......\nDirectory of C:\\TC\\WORK\n\n.             <DIR>    93.01.24    2:23\n..            <DIR>    93.01.24    2:23\nTCCONFIG TC    ......   93.01.24    2:23\n       3 file(s)    ...... bytes\n                    ...... bytes free",
+            "reason": "The prompt, directory heading, entries and totals have distinct console rows."
+          }
+        ]
       },
       "hellohan": {
         "blocks": [
@@ -2292,35 +2299,88 @@
           "a-p334-code-close"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "/* File HELLOHAN.C */\n\n#include \"hanlib.h\"\n\nvoid main(void)\n{\n    inithanlib(FIXRESMODE, HANDETECT, HAN212GD1, ENGMD3):\n\n    hgotoxy(hgetmaxx() / 2 - 10, hgetmaxy() / 2):\n    hputs(\"자, 한글의 세계로...\"):\n\n    pause():\n}",
+            "reason": "Library setup, positioning, output and pause are separate calls within main."
+          }
+        ]
       },
       "b-p336-example1": {
         "blocks": [
           "b-p336-example1"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "DEFENG\nFONT",
+            "replacement": "DEFENGFONT",
+            "reason": "Example 2 gives the same final two font arguments on one row and spells DEFENGFONT without a break."
+          },
+          {
+            "decision": "Keep",
+            "match": "#include \"hanlib.h\"\n\ninithanlib(FIXRESMODE, HANDETECT, DEFHANFONT, DEFENGFONT):",
+            "reason": "The include directive precedes initialization."
+          }
+        ]
       },
       "b-p336-example2": {
         "blocks": [
           "b-p336-example2"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include \"hanlib.h\"\n\ninithanlib(STDMODE, HANVGA, DEFHANFONT, DEFENGFONT):\nif (hgraphresult(true) < NOERROR)\n  puterr(\"This program supports only VGA!\", 1):",
+            "reason": "Initialization precedes the result test and its indented error call."
+          }
+        ]
       },
       "b-p336-example3": {
         "blocks": [
           "b-p336-example3"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "DEFENGFO\nNT",
+            "replacement": "DEFENGFONT",
+            "reason": "Example 2 gives the same final two font arguments on one row and spells DEFENGFONT without a break."
+          },
+          {
+            "decision": "Keep",
+            "match": "#include \"hanbgi.h\"\n#include \"hanlib.h\"\n\ninithanlib(BGIMODE, HANDETECT, DEFHANFONT, DEFENGFONT):",
+            "reason": "Each library header is included on its own row before initialization."
+          }
+        ]
       },
       "b-p337-example4": {
         "blocks": [
           "b-p337-example4"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "DEFHANFONT,\nDEFENGFONT",
+            "replacement": "DEFHANFONT, DEFENGFONT",
+            "reason": "Example 2 gives the same final two font arguments on one row and spells DEFENGFONT without a break."
+          },
+          {
+            "decision": "Keep",
+            "match": "#include \"hanlib.h\"\n\ninithanlib(HIRESSTDMODE, HANSVGA800LO, DEFHANFONT, DEFENGFONT):\nif (hgraphresult(true) < NOERROR)\n  puterr(\"This program supports only Super VGA!\", 1):",
+            "reason": "The result test follows the initialization and controls the error message."
+          }
+        ]
       },
       "b-p338-printf": {
         "blocks": [
@@ -2362,7 +2422,14 @@
           "b-p338-key-echo"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include \"ascii.h\"\n\nint c:\n\nwhile ((c = hgetch()) != ESC) hputch(c):",
+            "reason": "The header, variable declaration and echo loop occupy separate rows."
+          }
+        ]
       },
       "b-p339-gotoxy-text": {
         "blocks": [
@@ -2404,7 +2471,14 @@
           "b-p340-position-printf"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "hprintfxy(x, y,\n    \"이 문자열의 출력 위치는 [%d, %d]입니다.\", x, y):",
+            "reason": "The indented format string and its two arguments share the continuation row after the coordinates."
+          }
+        ]
       },
       "b-p340-position-putsn": {
         "blocks": [

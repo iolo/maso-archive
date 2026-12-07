@@ -7900,3 +7900,10 @@ numbered source rows. Recorded Keep where the Clipper declarations,
 calls and menu initializers use trailing semicolons, and where comments
 on consecutive numbered rows repeat their own // delimiters. All 185
 March reader exports matched the previous build byte for byte.
+
+March 1993 article 0023, Hangul output examples on pages 331–341.
+Joined three breaks in inithanlib calls. Example 2 confirms DEFENGFONT
+as one identifier in examples 1 and 3 and as the final argument in
+example 4. Kept the indented hprintfxy format-string row on page 340.
+Checked all 185 March exports against the preceding reader with only
+the three recorded joins applied.
