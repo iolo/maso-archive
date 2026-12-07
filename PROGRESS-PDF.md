@@ -6552,3 +6552,11 @@ timer updates and display commands on corresponding rows. Verified
 coverage of all 1,381 breaks across the full 22-panel listing,
 including its 21 panel transitions. All 25 April reader article
 projections regenerated exactly.
+
+July 1987 article 0039, MEMO.PAS, and August article 0038, MWS.PAS.
+The eight memo panels account for all 678 breaks, including the
+separate report heading calls and the alternation of cursor and label
+commands. The ten workstation panels account for all 563 breaks.
+The print routine aligns its four integer counters on successive
+rows with the type following the last counter. All 40 reader article
+projections regenerated exactly.
