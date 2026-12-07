@@ -290,10 +290,10 @@ decision for that label.
 
 ### Restored DOS batch export coverage
 
-The 52 BAT exports from February 1987 through March 1995 contain 309
+The 59 BAT exports from February 1987 through March 1995 contain 381
 boundaries between exported rows. Compared each boundary with the
 catalog's Keep passages, individual row decisions, or the exact input
-range from the archived COPY CON session. These account for 307 Keep
+range from the archived COPY CON session. These account for 379 Keep
 boundaries. Six single-row files have no internal break.
 
 The two remaining boundaries both have explicit Uncertain decisions
@@ -303,3 +303,21 @@ trailing blank row has no independently identified source row.
 February 1987 article 0038 has a different layout: ze2.bat orders six
 commands from the left column before five from the right. Its ten
 resulting command boundaries are Keep.
+
+December 1987 article 0007 contributes seven uppercase BAT filenames.
+Their full-listing Keep passages cover all 72 internal boundaries.
+These files are included in the totals above.
+
+### Collection comparison of retained breaks by file extension
+
+Grouped the reader exports by case-insensitive extension and compared
+every internal row boundary with the catalog passages and individual
+row decisions that the reader audit located in the exported text.
+For the following extensions all retained boundaries have an explicit
+decision, with no conflicting decisions or out-of-range row numbers.
+
+`ada ads e eps for fth html inc ini l lisp logo mac mf mnu mod occ prj prn ps scr set sh sno sql st tex tss wrl`
+
+These 243 files contain 4,803 Keep and 11 Uncertain boundaries.
+The comparison concerns retained breaks. Removed breaks and archive
+references are tracked separately in the listing records.
