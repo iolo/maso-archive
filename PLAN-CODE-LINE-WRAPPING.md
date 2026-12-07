@@ -427,3 +427,10 @@ have four tab-separated fields, including records with empty address
 fields. Rebuilt all six volume projections. All 7,756 paper exports
 matched the reader, and every retained break in these six volumes has
 a disposition. Collection coverage reached 966 of 1,024 witnesses.
+
+Collection retained-boundary reconciliation. All 7,756 paper exports
+across 1,024 article witnesses now have a Keep or Uncertain disposition
+for every surviving internal break under the reader inventory's catalog
+and format checks. December 1992 DIR.C retains the unresolved break
+within label 202. March 1993 TxtMenu.C retains the break ending the
+line comment before TMenuCheckHotkey.

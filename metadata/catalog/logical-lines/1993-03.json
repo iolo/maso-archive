@@ -339,7 +339,8 @@
             "match": "31     MVcur[MENUMAX]={ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 },\n32\n33     MHmax,                   //주메뉴 최대값\n34     MVmax[MENUMAX],          //주메뉴별 부메뉴 최대값",
             "reason": "The numbered blank after the submenu initializer separates it from the following maximum-value declarations."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 431 internal breaks. The 431 numbered source rows establish 430 boundaries. The remaining break ends the line comment before the TMenuCheckHotkey definition."
       },
       "listing3": {
         "blocks": [

@@ -8236,3 +8236,9 @@ digits of 122. DICT line 610 and STEST line 2130 repeat the same range
 test with the same variable. Four quoted display breaks remain Uncertain.
 Rebuilt both volumes and verified that the digit join was the only
 reader text change.
+
+December 1992 article 0026 and March 1993 article 0014. Reconciled
+DIR.C (221 Keep, one Uncertain) and TxtMenu.C (431 Keep). Rebuilt
+both volumes and matched their 38 reader entries. The collection
+retained-boundary audit now covers all 7,756 exports in 1,024 article
+witnesses. Both paper pilot regressions passed.

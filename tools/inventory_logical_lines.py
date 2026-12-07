@@ -997,6 +997,9 @@ def reader_inventory(data, projection):
                 record['counted_keep_review'] = dict(breaks=counted, reason=review)
             elif review.startswith(('Keep all breaks. ', 'Keep the restored row boundaries. ')):
                 record['whole_listing_keep_review'] = review
+            partial = re.match(r'^Keep (\d+) of the (\d+) surviving boundaries\.', review)
+            if partial:
+                record['partial_keep_review'] = dict(keep=int(partial[1]), total=int(partial[2]), reason=review)
             if basic := basic_indexes.get(record['path']):
                 record['basic_index_evidence'] = dict(
                     archive=basic['archive'], index=basic['index'], groups=basic['indexed_groups'],
@@ -1553,6 +1556,9 @@ def retained_catalog_coverage(record, text):
     edges = set(range(2, len(text.splitlines()) + 1))
     if record.get('counted_keep_review') or record.get('whole_listing_keep_review'):
         keep.update(edges)
+    if partial := record.get('partial_keep_review'):
+        if partial['total'] == len(edges) and uncertain <= edges and partial['keep'] == len(edges - uncertain):
+            keep.update(edges - uncertain)
     catalog_complete = keep | uncertain == edges and not keep & uncertain
     coverage = dict(breaks=len(edges), keep=len(keep & edges), uncertain=len(uncertain & edges),
                     complete=catalog_complete)
