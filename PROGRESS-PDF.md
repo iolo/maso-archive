@@ -5051,3 +5051,11 @@ to 0F88. All three boundaries are Keep. The export contains 294 rows
 covering 0800 through 112F, with all six crop digests checked. Address
 continuity and byte counts have been verified. The byte readings have
 not been checked against a binary witness. Pages 227–231 remain open.
+
+Page 227 of September 1984 article 0032 Listing 2 adds 159 monitor
+rows, from 1130 through the row at 1620. Recognition candidates from
+the three panels were compared with the printed columns. For example,
+the right column reads BD at 15D4 and 15D9, where character recognition
+suggested 8D. All 453 exported row addresses are in order. The two
+column boundaries and the page turn from page 226 are Keep. Pages
+228–231 remain open.
