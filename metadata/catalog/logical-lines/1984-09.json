@@ -2951,6 +2951,174 @@
           }
         ]
       }
+    },
+    "0043": {
+      "keyboard-test": {
+        "format": "bas",
+        "figure_panels": [
+          {
+            "region": "p257r06",
+            "sha256": "f8a8fbf44608d9c4c3129feb2102e90910c88ec7b91cb90d1a68f6183b2d9ee7",
+            "transcript": [
+              "100 REM Test Program 1",
+              "110 REM provided by",
+              "120 REM JUNG BO SI DAE",
+              "130 REM Keyboard data is stored",
+              "140 REM in -16384 by ASCII.",
+              "150 A=PEEK(-16384)",
+              "160 IF A<193 OR A>228 THEN 150",
+              "170 PRINT CHR$(A);",
+              "180 REM If keyboard is pressed,",
+              "190 REM ASCII of -16384 is 128",
+              "200 REM or more.",
+              "210 REM If necessary, ASCII of",
+              "220 REM -16384 can be less than",
+              "230 REM 128 by keyboard strobe",
+              "240 REM clear POKE -16368,data.",
+              "250 POKE -16368,0",
+              "260 GOTO 150"
+            ]
+          }
+        ]
+      },
+      "fc100-scroll": {
+        "format": "asm",
+        "figure_panels": [
+          {
+            "region": "p258r04",
+            "sha256": "1c85d712d5785b896047875cfa706283f7acad6caf3de2c180483d7975cbcc6d",
+            "transcript": [
+              "        ORG     0D000H",
+              "        LD      HL,$F07F",
+              "        LD      DE,$F1FF",
+              "        LD      BC,$0C7F",
+              "        LDDR",
+              "        RET"
+            ]
+          }
+        ]
+      },
+      "fc100-scroll-listing": {
+        "format": "txt",
+        "figure_panels": [
+          {
+            "region": "p258r04",
+            "sha256": "1c85d712d5785b896047875cfa706283f7acad6caf3de2c180483d7975cbcc6d",
+            "transcript": [
+              "                   ORG     0D000H",
+              "D000 217FF0        LD      HL,$F07F",
+              "D003 11FFF1        LD      DE,$F1FF",
+              "D006 017F0C        LD      BC,$0C7F",
+              "D009 EDB8          LDDR",
+              "D00B C9            RET"
+            ]
+          }
+        ]
+      },
+      "fc100-screen-test": {
+        "format": "bas",
+        "figure_panels": [
+          {
+            "region": "p259r04",
+            "sha256": "0bf2b3aa1d81cb353683c86d9d58d6cfa6bc6e161b932c91b731ecef69dbc21b",
+            "transcript": [
+              "100 ' Test Program 3",
+              "110 ' provided by",
+              "120 ' JUNG BO SI DAE",
+              "130 SCREEN 4,2,2",
+              "140 FOR I=&HE000 TO &HF7FF",
+              "150 POKE I,255",
+              "160 NEXT I",
+              "170 GOTO 170"
+            ]
+          }
+        ]
+      },
+      "wait-get-test": {
+        "format": "bas",
+        "figure_panels": [
+          {
+            "region": "p259r08",
+            "sha256": "abe1593bdda21b7cdcee451fae0843205913756ff3eb4f374282890bf1ca993e",
+            "transcript": [
+              "0 REM Test Program 4",
+              "1 REM provided by",
+              "2 REM JUNG BO SI DAE",
+              "100 WAIT -16384,128:REM WAIT UNTIL",
+              "110 REM KEYBOARD IS",
+              "120 REM PRESSED.",
+              "130 GET A$",
+              "140 PRINT A$;END"
+            ]
+          }
+        ]
+      }
+    },
+    "0040": {
+      "telephone-file-maker": {
+        "format": "bas",
+        "figure_panels": [
+          {
+            "region": "p248r03",
+            "sha256": "124b51d77cb72cfe706c5e7461c7778c7f5a8bbb2a5fb32377f5e84df57c5d3f",
+            "transcript": [
+              "5 N = 1000",
+              "10 INVERSE : FOR I = 1 TO 10: PRINT : NEXT",
+              "    : HTAB 13: PRINT \">CAUTIO<\": NORMAL",
+              "    : PRINT : PRINT \">THIS PRAGRAM CREA",
+              "    T FILE,\": PRINT \"AND CLEAN FILE,\"",
+              "20 PRINT \"MAXFILE=\";N;\"FILE LENGHT = 8",
+              "    5\": INPUT \"DO YOU WANT ? <Y/N>\";Y$:",
+              "    IF LEFT$ (Y$,1) < > \"Y\" THEN END",
+              "80 FOR I = 1 TO 78:SP$ = SP$ + \" \": NEXT",
+              "    : PRINT",
+              "90 D$ = CHR$ (4): PRINT D$;\"MON C,I,O\"",
+              "95 PRINT D$;\"OPEN F-1,L85\"",
+              "100 PRINT D$;\"WRITE F-1,R0\"",
+              "110 PRINT \"0\": PRINT SP$",
+              "120 FOR I = 1 TO N",
+              "130 PRINT D$;\"WRITE F-1,R\";I",
+              "140 PRINT \"*****\"",
+              "150 PRINT \"*****?????*****\"",
+              "160 PRINT \"0000-000-0000\"",
+              "170 PRINT \"123456789012345678901234567",
+              "    89012345678\"",
+              "180 NEXT I: PRINT D$;\"CLOSE\"",
+              "190 PRINT D$;\"NOMONC,I,O\""
+            ],
+            "joins": [
+              {
+                "match": "PRINT : NEXT\n    : HTAB",
+                "replacement": "PRINT : NEXT: HTAB"
+              },
+              {
+                "match": "NORMAL\n    : PRINT",
+                "replacement": "NORMAL: PRINT"
+              },
+              {
+                "match": "CREA\n    T FILE",
+                "replacement": "CREAT FILE"
+              },
+              {
+                "match": "LENGHT = 8\n    5\":",
+                "replacement": "LENGHT = 85\":"
+              },
+              {
+                "match": ";Y$:\n    IF LEFT$",
+                "replacement": ";Y$: IF LEFT$"
+              },
+              {
+                "match": "\": NEXT\n    : PRINT",
+                "replacement": "\": NEXT: PRINT"
+              },
+              {
+                "match": "01234567\n    89012345678",
+                "replacement": "0123456789012345678"
+              }
+            ]
+          }
+        ]
+      }
     }
   },
   "volume": "1984-09"

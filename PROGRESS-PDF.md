@@ -4951,3 +4951,15 @@ SETBPC in the command table while its routine starts SETBKP. The PROM64
 OUT operand on page 216 reads (44H0,A with an indistinct closing glyph.
 The unresolved quotation on the EROR1 string and clipped MASTE comment on
 page 218 retain the visible text.
+
+The September 1984 logical-line pass added five source downloads for
+article 0043 and Listing 1 of article 0040 (the telephone-file maker).
+Seven joins in the file maker recover printed continuations. The split
+record length reads 85, corroborated by the OPEN statement later in the
+listing. The catalog preserves each physical row and identifies its
+archived crop by region and digest. The reading-room check covered 120
+September exports, including clipboard and download checks for the new
+listings. Execution of the six new exports remains unverified.
+
+Article 0040 Listing 2 continues across six panels on printed pages
+249–251. Its column transitions still need logical-line review.
