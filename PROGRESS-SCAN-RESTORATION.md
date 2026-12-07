@@ -8208,3 +8208,10 @@ March 1985, article 0001. Removed 13 blank separators between numbered
 BASIC statements across matrix examples 3–8 and the regression application.
 Kept the separate operator and function headings. Rebuilt the volume and
 verified that only the 13 empty rows changed in the seven BASIC exports.
+
+December 1984 and February–April 1985. Reconciled five retained-break
+counts with the inventory: Tiny BASIC, the 64-column assembler report,
+the MLE object listing, the DDT table and the April hex dump. The
+assembler report contains 215 numbered rows and eight object-only rows.
+The hex dump has four address runs beginning at 0300, 0800, 4000 and
+6F00. Rebuilt all four volumes and matched their 110 reader entries.

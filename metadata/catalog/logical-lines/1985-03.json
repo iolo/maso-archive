@@ -2056,7 +2056,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep all fifteen breaks. The table heading precedes three sets of five address rows. Each DDT command begins its set at 5C, and the following rows retain the same columns even when the command cell is empty."
+        "boundary_review": "Keep all 15 breaks. The table heading precedes three sets of five address rows. Each DDT command begins its set at 5C, and the following rows retain the same columns even when the command cell is empty."
       },
       "compile-left-4": {
         "block": "compile-left",

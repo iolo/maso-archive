@@ -2125,7 +2125,7 @@
             "replacement": "43FE:D3 D4 C1  498         ASC \"START    NEW FILE ⟦dash band: count unknown⟧ 1\""
           }
         ],
-        "boundary_review": "Statements 496 and 498 each wrap inside an ASC string. The page 152 scan block shows their unnumbered endings before addressed object rows. The final A4 A4 at 43FB closes the emitted title with two dollar signs. At 440A the bytes CC C5 A0 end FILE with a space before the dash run. Keep the addressed object rows and the numbered statement starts."
+        "boundary_review": "Keep all 1235 internal breaks. Statements 496 and 498 each wrap inside an ASC string. The page 152 scan block shows their unnumbered endings before addressed object rows. The final A4 A4 at 43FB closes the emitted title with two dollar signs. At 440A the bytes CC C5 A0 end FILE with a space before the dash run. Keep the addressed object rows and the numbered statement starts."
       },
       "list2": {
         "blocks": [
