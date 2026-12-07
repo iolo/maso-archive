@@ -6473,3 +6473,11 @@ the starting row of each region on source pages 232–238. MSMONEY
 retains 88 breaks, MSVEND 398 and MSLIB 281. For example, the
 MSVEND print call at 369 precedes the increment at 370 across a
 page break. All 20 July reader article projections regenerated exactly.
+
+March 1987 article 0024 and August 1987 article 0016. Keep 79
+breaks in TBDOS.PAS and 136 in EQUIP.PAS. The BDOS routines align
+inline byte groups with a column of assembly comments. The equipment
+listing places framed bit descriptions alongside the shift, mask and
+assignment rows. The report branches then place their alternative
+messages on separate rows. All 36 reader article projections
+regenerated exactly.
