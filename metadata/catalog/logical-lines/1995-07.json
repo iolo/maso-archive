@@ -1558,42 +1558,84 @@
           "a-sockaddr-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "struct sockaddr [\n  u_short    sa_family;       /* 주소 패밀리 */\n  char       sa_data[14];     /* 프로토콜마다 다름 */\n];",
+            "reason": "The structure header and closing delimiter enclose complete member declarations. Each member has its own type, name and accompanying comment."
+          }
+        ]
       },
       "a-sockaddr-in-code": {
         "blocks": [
           "a-sockaddr-in-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "struct sockaddr_in [\n  short      sin_family;     /* AF_INET */\n  u_short    sin_port;       /* 포트 번호 */\n  struct     in_addr sin_addr; /* 주소 */\n  char       sin_zero[8];    /* 빈 공간 */\n];",
+            "reason": "The structure header and closing delimiter enclose complete member declarations. Each member has its own type, name and accompanying comment."
+          }
+        ]
       },
       "a-in-addr-code": {
         "blocks": [
           "a-in-addr-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "struct in_addr [\n  u_long s_addr;  /* IP 주소 */\n]",
+            "reason": "The structure header and closing delimiter enclose complete member declarations. Each member has its own type, name and accompanying comment."
+          }
+        ]
       },
       "a-hostent-code": {
         "blocks": [
           "a-hostent-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "struct hostent [\n  char FAR *       h_name;       /* 호스트 이름 */\n  char FAR * FAR *h_aliases;     /* 호스트의 별명들 */\n  short            h_addrtype;   /* 주소의 종류 */\n  short            h_length;     /* 주소 길이 */\n  char FAR * FAR *h_addr_list;   /* 주소 목록 */\n]",
+            "reason": "The structure header and closing delimiter enclose complete member declarations. Each member has its own type, name and accompanying comment."
+          }
+        ]
       },
       "a-protoent-code": {
         "blocks": [
           "a-protoent-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "struct protoent [\n  char FAR *       p_name;       /* 프로토콜의 이름 */\n  char FAR * FAR *p_aliases;     /* 프로토콜의 별명들 */\n  short            p_proto;      /* 프로토콜 번호 */\n];",
+            "reason": "The structure header and closing delimiter enclose complete member declarations. Each member has its own type, name and accompanying comment."
+          }
+        ]
       },
       "a-servent-code": {
         "blocks": [
           "a-servent-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "struct servent [\n  char FAR *       s_name;       /* 서비스의 이름 */\n  char FAR * FAR *s_aliases;     /* 서비스의 별명들 */\n  short            s_port;       /* 사용 포트 번호 */\n  char FAR *       s_proto;      /* 사용 프로토콜 */\n]",
+            "reason": "The structure header and closing delimiter enclose complete member declarations. Each member has its own type, name and accompanying comment."
+          }
+        ]
       },
       "a-wsadata-code": {
         "blocks": [
@@ -1606,6 +1648,16 @@
             "decision": "Keep",
             "match": "  unsigned short iMaxSockets;\n      /* 한 프로세스에서 사용 가능한 소켓 수 */\n  unsigned short iMaxUdpDg;\n      /* 데이터그램의 최대 크기 */",
             "reason": "Each of the two maximum-size fields is followed by its own indented block comment."
+          },
+          {
+            "decision": "Keep",
+            "match": "typedef struct WSAData [\n  WORD wVersion;              /* 윈속 버전 */\n  WORD wHighVersion;          /* 지원 가능 최상위 버전 */\n  char szDescription[WSADESCRIPTION_LEN+1];\n  char szSystemStatus[WSASYS_STATUS_LEN+1];\n  unsigned short iMaxSockets;",
+            "reason": "The typedef header is followed by separate version, description, status and socket-limit declarations."
+          },
+          {
+            "decision": "Keep",
+            "match": "      /* 데이터그램의 최대 크기 */\n  char FAR * lpVendorInfo;    /* 벤더 정보 */\n] WSADATA;",
+            "reason": "The datagram-size comment ends before the vendor pointer declaration. The final row closes and names the typedef."
           }
         ]
       },
@@ -1614,7 +1666,14 @@
           "a-startup-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "int error;\nWSADATA wsaData;\nif ((error = WSAStartup(0x0101, &wsaData)) != 0) [\n    /* 에러 처리 */\n];",
+            "reason": "The error variable and startup data are declared separately before the startup test and its error-handling comment."
+          }
+        ]
       },
       "joined-datagram": {
         "blocks": [
@@ -1682,14 +1741,28 @@
           "b-send-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "char buffer[BUFSIZE];\n\nn = send(sid, buffer, sizeof(buffer), 0);\nif (n == SOCKET_ERROR) [\n    /* 에러 처리 */\n]",
+            "reason": "The paired send and receive examples use the same layout: a buffer declaration, blank separator, transfer call and error test with a separate comment row."
+          }
+        ]
       },
       "b-recv-code": {
         "blocks": [
           "b-recv-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "char buffer[BUFSIZE];\n\nn = recv(sid, buffer, sizeof(buffer), 0);\nif (n == SOCKET_ERROR) [\n    /* 에러 처리 */\n]",
+            "reason": "The paired send and receive examples use the same layout: a buffer declaration, blank separator, transfer call and error test with a separate comment row."
+          }
+        ]
       },
       "b-echo-code": {
         "blocks": [
@@ -1715,28 +1788,56 @@
           "b-shutdown-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "If ((shutdown(sid, 1)) == SOCKET_ERROR) [\n    /* 에러 처리 */\n]\nwhile (n = recv(sid, buffer, sizeof(buffer), 0) != 0) [\n  if (n == SOCKET_ERROR) [\n    /* 에러 처리 */\n  ]\n    /* 받은 데이터 처리 */\n]\nclosesocket();",
+            "reason": "The shutdown test precedes a receive loop with its own nested error test. The final close follows the loop."
+          }
+        ]
       },
       "b-linger-code": {
         "blocks": [
           "b-linger-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "LINGER lingerInfo;\nlingerInfo.i_onoff = 1;\nlingerInfo.l_linger = 0;\nsetsockopt(sid, SOL_SOCKET, SO_LINGER,\n    (char*)&lingerInfo, sizeof(lingerInfo));\nclosesocket();",
+            "reason": "Two field assignments precede the socket option call. The pointer and size arguments share a hanging indent, and the close starts a separate statement."
+          }
+        ]
       },
       "b-status-code": {
         "blocks": [
           "b-status-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "SOCKET sid;\nint err;\nstruct fd_set rfds;\nstatic struct timeval tv = [0L, 0L];\n\nFD_ZERO(&rfds);    /* 초기화 */\nFD_SET(sid, &rfds);    /* sid를 검사하겠음 */\nerr = select(32, &rfds, NULL, NULL, &tv);\nif (err == SOCKET_ERROR) [\n    /* 에러 처리 */\n]\nif (FD_ISSET(sid, &rfds)) [ /* 읽을 데이터가 있음 */\n    /* 데이터를 읽어들임 */\n]",
+            "reason": "Declarations precede the descriptor-set initialization and select call. The error and readable-data tests each have a separate body."
+          }
+        ]
       },
       "b-error-code": {
         "blocks": [
           "b-error-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "s = socket(AF_INET, SOCK_STREAM, 0);\nif (s == INVALID_SOCKET) [\n  sprintf(buf, \"WinSock Error : %d\",\n    WSAGetLastError());\n  MessageBox(hWnd, buf, \"WinSock Error\", MB_OK);\n  ......\n]",
+            "reason": "The creation and error test are separate statements. The last-error call is an indented argument to sprintf before the message box and omission marker."
+          }
+        ]
       }
     },
     "0048": {

@@ -8479,3 +8479,11 @@ in distinct method signatures and hanging indentation. Six parameter
 or declarator breaks remain Uncertain. Rebuilt July and verified that
 only the two intended export texts changed. The collection reader audit
 passed across 7,742 paper exports.
+
+July 1995 article 0047, socket structures and short call examples.
+Recorded 79 Keep boundaries across 14 excerpts. The address, host,
+protocol and service declarations each keep their member comments on
+the corresponding row. The send and receive examples repeat the same
+statement layout. Completed the WSADATA review around the previously
+recorded socket-limit and datagram-size comments. The July rebuild
+reproduced all 322 collection reader entries for the volume.
