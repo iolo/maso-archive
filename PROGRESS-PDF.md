@@ -10646,3 +10646,19 @@ panels on pages 35–40. The reader audit checks each panel region's asset
 digest against the recipe. It records 220 distinct panel regions across
 81 exports. There are 57 mapped code regions outside these two linkage
 methods, including already reviewed image-only material.
+
+PDF figure and annotation reconciliation. Of the remaining 57 mapped
+code regions, 55 match reader figures by volume, article and region ID.
+September 1984 accounts for 42. The 39 panels in article 0026 have
+[panel-specific SAM and RECITER boundary evidence](metadata/catalog/logical-lines/evidence/1984-09-sam-reciter-boundaries.json).
+The three plotter listing panels in article 0028 are p182r03,
+p183r01 and p183r02. October 1984 accounts for 13 figures across
+articles 0018, 0019, 0023, 0025, 0027 and 0037. A figure link identifies
+the paper evidence without assigning a decision to its internal breaks.
+
+The last two regions belong to November 1985 article 0013, Bank Panic,
+page 228. The [archived article map](archive/pdf/1985-11/evidence/batch-55-rebuild/bank-panic/map.json)
+identifies p228-handwriting as a separate annotation and places
+p228-screen-labels inside p228-screen-original. Preserve the handwriting
+and screen geometry. Neither region supplies a source-program boundary.
+This accounts for all 8,190 PDF code-region labels at the linkage level.
