@@ -8231,3 +8231,10 @@ and 식 followed by an assignment. The reader audit now records all
 18 boundaries in each witness, including the print commands with
 quoted text immediately after the keyword. Verified the collection
 reader audit after the change.
+
+December 1983 article 0049, Korean BASIC screen examples. The session
+repeats all five numbered lines in Korean and English. DATA, DEF and
+PRINT correspond to 자료, 정의 and 표시. The compact FOR and INPUT examples
+confirm 변화I= and 입력 followed immediately by a quote. Verified all four
+boundaries in both listings and both breaks in the shorter loop example.
+Reran the collection reader audit after extending command recognition.
