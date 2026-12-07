@@ -341,6 +341,34 @@
         "block": "var-output",
         "excerpt": "]RUN\n2166\n2173\n2180\n2216",
         "format": "txt"
+      },
+      "bank-source-erratum": {
+        "format": "asm",
+        "corrected_from": "bank-source.asm",
+        "correction": {
+          "volume": "1987-04",
+          "article": "0031",
+          "item": "correction",
+          "witness": "10 PRINT \"1 * BANK DOS BY HANDSOME FACE\n20 PRINT \"14 * ($AED0:00→FF)"
+        },
+        "row_edits": [
+          {
+            "before": [
+              "* BANK DOS BY HANDSUME FACE"
+            ],
+            "after": [
+              "* BANK DOS BY HANDSOME FACE"
+            ]
+          },
+          {
+            "before": [
+              "*    ($A0D0:00    --> FF)"
+            ],
+            "after": [
+              "*    ($AED0:00    --> FF)"
+            ]
+          }
+        ]
       }
     },
     "0005": {
@@ -2281,6 +2309,50 @@
           "prog1"
         ],
         "format": "pas"
+      },
+      "MTSE-erratum": {
+        "format": "pas",
+        "corrected_from": "MTSE.pas",
+        "correction": {
+          "volume": "1987-04",
+          "article": "0031",
+          "item": "errleft",
+          "witness": "본지 87년 3월호에 게재된 ‘터보 섹터 에디터’ 중 p236의 좌, 우측에 실린 프로그램 리스트가 편집시의 오차로 서로 바뀌었습니다. 좌측 리스트를 우측으로, 우측 리스트를 좌측으로 바꿔 주시기 바랍니다. 바꾸신 후 좌측 리스트 맨 위의 예약어 ‘begin’은 다음 페이지인 p237의 좌측 리스트 맨 위의 ‘{>} start:’ 자리에 위치해야 하며 이 ‘{>} start’은 p236의 우측 리스트 ‘files-screen;’ 위에 위치해야 합니다.\n\n본지 87년 3월호 p32에 게재되었던 1라인 수상작 뱅크도스의 소스리스트중 1행과 14행이 잘못 표기되었기에 다음과 같이 수정합니다."
+        },
+        "row_edits": [
+          {
+            "before": [
+              "    for i:=9 to 11 do",
+              "  begin",
+              "      write(chr(DMA[i]));"
+            ],
+            "after": [
+              "    for i:=9 to 11 do",
+              "      write(chr(DMA[i]));"
+            ]
+          },
+          {
+            "before": [
+              "    FCB[12]:=0;",
+              "    files_screen;"
+            ],
+            "after": [
+              "    FCB[12]:=0;",
+              "{>} start:",
+              "    files_screen;"
+            ]
+          },
+          {
+            "before": [
+              "  var i,j:byte;",
+              "{>} start:"
+            ],
+            "after": [
+              "  var i,j:byte;",
+              "  begin"
+            ]
+          }
+        ]
       }
     }
   },

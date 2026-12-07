@@ -172,3 +172,14 @@ March. It corrects source rows 1 and 14 in Bank DOS and the page 236
 column order and two statement positions in MTSE.PAS. The separate
 erratum readings still need reconciliation against the March exports
 before closing the volume pass.
+
+The April bulletin reconciliation finishes the March 1987 logical-line
+pass. Bank DOS has a separate erratum export with HANDSOME on source
+row 1 and $AED0 on row 14. The sector editor already follows the
+bulletin's page 236 column order. Its erratum export moves the extra
+begin from the display loop to the dump procedure and moves the start
+label immediately before files_screen in the files procedure. Each
+corrected file links back to its March source and the April notice in
+the logical-line manifest. All 310 exports across the sixteen mapped
+code-bearing articles matched the generated reader text, download
+and browser clipboard. These checks establish text fidelity.

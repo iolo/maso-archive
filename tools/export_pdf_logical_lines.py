@@ -500,21 +500,30 @@ def export_reading_items(plan, output, reader):
                 correction = spec['correction']
                 record = read(catalog.parent / correction['volume'] / (correction['article'] + '.json'))
                 reference = checked(ROOT / record['reading']['path'], record['reading'])
-                item, = (i for i in reference['items']
-                         if i['kind'] == 'code' and i['id'] == correction['item'])
-                old = '\n'.join(spec['replace_rows']) + '\n'
-                # Anchor both ends to complete rows, including the first row of a listing.
+                item, = (i for i in reference['items'] if i['id'] == correction['item'])
+                if 'row_edits' in spec:
+                    if item['text'].rstrip('\n') != correction['witness']:
+                        raise ValueError(f'{key}/{group}: erratum wording changed')
+                    edits = spec['row_edits']
+                else:
+                    if item['kind'] != 'code':
+                        raise ValueError(f'{key}/{group}: expected replacement code')
+                    replacement = item['text'].rstrip('\n')
+                    if 'replace_suffix' in spec:
+                        row, = spec['replace_rows']
+                        suffix = spec['replace_suffix']
+                        if not suffix or not row.endswith(suffix) or '\n' in replacement:
+                            raise ValueError(f'{key}/{group}: invalid single-line erratum')
+                        replacement = row[:-len(suffix)] + replacement
+                    edits = [{'before': spec['replace_rows'], 'after': replacement.split('\n')}]
                 framed = '\n' + original['text']
-                if framed.count('\n' + old) != 1:
-                    raise ValueError(f'{key}/{group}: correction target missing or ambiguous')
-                replacement = item['text'].rstrip('\n')
-                if 'replace_suffix' in spec:
-                    row, = spec['replace_rows']
-                    suffix = spec['replace_suffix']
-                    if not suffix or not row.endswith(suffix) or '\n' in replacement:
-                        raise ValueError(f'{key}/{group}: invalid single-line erratum')
-                    replacement = row[:-len(suffix)] + replacement
-                text = framed.replace('\n' + old, '\n' + replacement + '\n')[1:]
+                for edit in edits:
+                    before = '\n' + '\n'.join(edit['before']) + '\n'
+                    after = '\n' + '\n'.join(edit['after']) + '\n'
+                    if framed.count(before) != 1:
+                        raise ValueError(f'{key}/{group}: correction target missing or ambiguous')
+                    framed = framed.replace(before, after)
+                text = framed[1:]
             elif 'figure_rows' in spec:
                 ids = [spec['caption']]
                 items = reading['items']
