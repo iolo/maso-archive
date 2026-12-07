@@ -7062,3 +7062,10 @@ BASIC listings. Keep all 281 internal breaks. Every restored source
 row starts with a printed checksum followed by a distinct, increasing
 line number, including the long encoded REM in article 0021. All 25
 April reader outputs matched after regeneration.
+
+April 1987 articles 0001, 0010, 0021, 0022 and 0025, eight numbered
+assembler listings. Keep 2,225 boundaries between source rows. ADBUG
+runs continuously from line 1 through 1916, and the article 0022
+excerpt runs from 214 through 236. Both listings in article 0010
+advance by ten below the object-code column heading. All 25 April
+reader outputs matched after regeneration.
