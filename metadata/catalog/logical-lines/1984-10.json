@@ -455,6 +455,118 @@
           }
         ]
       }
+    },
+    "0040": {
+      "qa-list1-apple-memory": {
+        "anchor": "caption1",
+        "format": "bas",
+        "panels": [
+          {
+            "region": "qa239-listing1",
+            "sha256": "9c7df8a86256b7b863e8c7b06938bf814d6339d6ca5ee140362aaadc7b5ca0e7",
+            "lines": [
+              "10 REM Test Program 1",
+              "20 REM provided by",
+              "30 REM JUNG BO SI DAE",
+              "40 REM",
+              "50 REM Original Program",
+              "60 REM provided by",
+              "70 REM VAL J GOLDING",
+              "100 CALL -936",
+              "110 INPUT \"NEW DEC DEST ADDR \";DEST",
+              "120 POKE 66,DEST-INT(DEST/256)*256",
+              "130 POKE 67,INT(DEST/256)",
+              "140 INPUT \"OLD DEC START ADDR \";OSA",
+              "150 POKE 60,OSA-INT(OSA/256)*256",
+              "160 POKE 61,INT(OSA/256)",
+              "170 INPUT \"OLD DEC END ADDR \";OEA",
+              "180 POKE 62,OEA-INT(OEA/256)*256",
+              "190 POKE 63,INT(OEA/256)",
+              "200 CALL -468",
+              "210 END"
+            ]
+          }
+        ]
+      },
+      "qa-list2-spc-screen": {
+        "anchor": "caption2",
+        "format": "bas",
+        "panels": [
+          {
+            "region": "qa239-listing2",
+            "sha256": "2610a48894529c04fe553420af6dd0cb8d4afbce540df82025421511b851d15e",
+            "lines": [
+              "100 REM Test Program 2",
+              "110 REM Provided by",
+              "120 REM JUNG BO SI DAE",
+              "130 CLS",
+              "140 J=INT(RND(1)* 6)+65",
+              "150 PRINT CHR$(J);",
+              "160 IF SCRN$(0,0,1)=\"A\" THEN BEEP",
+              "170 FOR I=1 TO 10",
+              "180 J=INT(RND(1)*26)+65",
+              "190 PRINT CHR$(J);",
+              "200 FOR K=1 TO 200",
+              "210 NEXT K",
+              "220 NEXT I",
+              "230 GOTO 130"
+            ]
+          }
+        ]
+      },
+      "qa-list3-fc-screen": {
+        "anchor": "caption3",
+        "format": "bas",
+        "panels": [
+          {
+            "region": "qa239-listing3",
+            "sha256": "ee69a9458ba69aa617d9d35acef6aec85839bbfb7d78ef3f4894f123ab4afec7",
+            "lines": [
+              "100 REM Test Program 3",
+              "110 REM Provided by",
+              "120 REM JUNG BO SI DAE",
+              "130 CLS",
+              "140 J=INT(RND(1)* 6)+65",
+              "150 PRINT CHR$(J);",
+              "160 IF CHR$(PEEK(&HE000))=\"A\" THEN BEEP",
+              "170 FOR I=1 TO 10",
+              "180 J=INT(RND(1)*26)+65",
+              "190 PRINT CHR$(J);",
+              "200 FOR K=1 TO 200",
+              "210 NEXT K",
+              "220 NEXT I",
+              "230 GOTO 130"
+            ]
+          }
+        ],
+        "notes": [
+          "A small isolated mark follows 65 on line 140. Its status as a printed apostrophe is uncertain. The parallel expression in listing 2 ends at 65."
+        ]
+      },
+      "qa-list4-fc-circle": {
+        "anchor": "caption4",
+        "format": "bas",
+        "panels": [
+          {
+            "region": "qa240-listing4",
+            "sha256": "f24c209505ccad65f4cd40f61fbd450eb98924c5909f3fdf24eaeac72ac2c3c9",
+            "lines": [
+              "100 REM Test Program 4",
+              "110 REM provided by",
+              "120 REM JUNG BO SI DAE",
+              "130 C=1:     REM color code",
+              "140 S=-.785: REM start position",
+              "150 E=-4.71: REM end position",
+              "160 A=.9:    REM coordinates ratio",
+              "170 X=129:   REM x coordinates",
+              "180 Y=96:    REM y coordinates",
+              "190 R=50:    REM radius",
+              "200 CIRCLE(X,Y),R,C,S,E,A",
+              "210 GOTO 210"
+            ]
+          }
+        ]
+      }
     }
   },
   "volume": "1984-10"

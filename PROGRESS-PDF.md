@@ -2,6 +2,8 @@
 
 ## October 1984 logical listings · 2026-12-07
 
+The four Q&A programs (0040, printed pp. 239–240) contribute 59 numbered lines. Each fits its printed row. The SPC-1000 and FC-100 screen tests use different expressions on line 160. A faint mark following 65 on FC-100 line 140 is documented in the recipe. All 33 October exports passed clipboard and download-content checks at a 320-pixel viewport. Q&A program execution remains unverified.
+
 The October 디버깅 룸 replacements on printed p. 129 (0037) are now separate exports. The two English teaching lines clarify NO$(L) in August line 2820. Four joins restore 19 numbered meteor-game lines, including the split coordinate 128 on line 720. Eighteen lines match the September export byte for byte. October line 770 starts the loop at 90, while the September transcription reads 40. Both dated readings remain accessible. All 29 October exports passed the clipboard and download-content checks.
 
 The Condor program (0006, printed p. 47) now exports all 84 numbered lines from the two verified panels. Eight physical wraps were joined, including the split variable YY in line 1490. The recipe retains the row fragments, the faint-number readings at 1190 and 1200, and the printed won sign at 1650. The sprite DATA supplies exactly 128 bytes for four 32-byte patterns. All 27 October exports passed the browser clipboard and download checks. Condor execution remains unverified.
