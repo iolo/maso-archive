@@ -10005,3 +10005,9 @@ editor examples. The inserted NOP has its own numbered row in the
 editor display. The C comparisons distinguish a loop with a separately
 indented increment from the single-row pointer-copy loop. The May
 reader export matched its preceding build.
+
+May 1985 article 0023. Reviewed twelve additional C, assembly and
+output examples. The arithmetic program repeats the same alignment
+for three argument lists. Its transcript shows three values per result
+row. The prime example emits its label and count with two calls sharing
+one output row. The May reader matched its preceding export.
