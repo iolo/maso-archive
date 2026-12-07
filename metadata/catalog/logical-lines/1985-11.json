@@ -655,7 +655,7 @@
         "format": "asm",
         "joins": [],
         "indexed_source_statement": true,
-        "boundary_review": "Keep the indexed source row boundaries. The archived statement index identifies 107 source rows across the five panels, from the character editor banner through END."
+        "boundary_review": "Keep all 106 internal breaks. Keep the indexed source row boundaries. The archived statement index identifies 107 source rows across the five panels, from the character editor banner through END."
       },
       "p227-symbol-table": {
         "blocks": [
@@ -970,7 +970,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the displayed message boundaries. The title, byline and first numbered prompt occupy separate rows."
+        "boundary_review": "Keep all 3 internal breaks. Keep the displayed message boundaries. The title, byline and first numbered prompt occupy separate rows."
       },
       "p179-screen2": {
         "blocks": [
@@ -978,7 +978,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the displayed message boundaries. Each of prompts 2 through 5 requests a separate input."
+        "boundary_review": "Keep all 3 internal breaks. Keep the displayed message boundaries. Each of prompts 2 through 5 requests a separate input."
       },
       "p180-screen3": {
         "blocks": [
@@ -986,7 +986,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the displayed message boundaries. Line 243 prints the diskette request and RETURN instruction separately."
+        "boundary_review": "Keep all 2 internal breaks. Keep the displayed message boundaries. Line 243 prints the diskette request and RETURN instruction separately."
       },
       "p180-screen4": {
         "blocks": [
@@ -994,7 +994,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the displayed message boundaries. Line 257 prints the processing and wait messages separately."
+        "boundary_review": "Keep all 1 internal breaks. Keep the displayed message boundaries. Line 257 prints the processing and wait messages separately."
       },
       "p180-screen5": {
         "blocks": [
@@ -1002,7 +1002,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the displayed message boundaries. Line 426 prints the PASS01 status and surrounding messages separately."
+        "boundary_review": "Keep all 2 internal breaks. Keep the displayed message boundaries. Line 426 prints the PASS01 status and surrounding messages separately."
       },
       "p180-screen6": {
         "blocks": [
@@ -1010,7 +1010,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the displayed message boundaries. Line 533 prints the PASS02 status and surrounding messages separately."
+        "boundary_review": "Keep all 2 internal breaks. Keep the displayed message boundaries. Line 533 prints the PASS02 status and surrounding messages separately."
       },
       "p181-screen7": {
         "blocks": [
@@ -1018,7 +1018,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the displayed message boundaries. Line 625 prints the PASS03 status and surrounding messages separately."
+        "boundary_review": "Keep all 2 internal breaks. Keep the displayed message boundaries. Line 625 prints the PASS03 status and surrounding messages separately."
       },
       "p181-screen8": {
         "blocks": [
@@ -1031,7 +1031,7 @@
             "replacement": "and after few minutes, you'll get list !"
           }
         ],
-        "boundary_review": "Keep the first two message boundaries. Join the last two rows with one space. BASIC line 655 and the corresponding listing-5 print command both contain the entire final sentence in a single string."
+        "boundary_review": "Keep all 2 internal breaks. Keep the first two message boundaries. Join the last two rows with one space. BASIC line 655 and the corresponding listing-5 print command both contain the entire final sentence in a single string."
       },
       "p181-screen9": {
         "blocks": [
@@ -1080,7 +1080,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the source rows. Consecutive comment lines each start with !. The standalone *CORECT and *ENDJOB labels correspond to numbered REM lines 38 and 53 in listing 3. The following IF and END statements occupy lines 39 and 54. ELSE* and ENDIF* are separate generator directives."
+        "boundary_review": "Keep all 52 internal breaks. Keep the source rows. Consecutive comment lines each start with !. The standalone *CORECT and *ENDJOB labels correspond to numbered REM lines 38 and 53 in listing 3. The following IF and END statements occupy lines 39 and 54. ELSE* and ENDIF* are separate generator directives."
       },
       "listing-3": {
         "blocks": [
@@ -1688,7 +1688,7 @@
             "replacement": "811 MSG$ = \"?? \" + MSG$: IF RIGHT$ (MSG$,5) < > \"ERROR\" THEN MSG$ = MSG$ + \" ERROR\""
           }
         ],
-        "boundary_review": "Keep the boundaries between the 225 numbered source rows after applying the recorded joins. The row beginning 783 POKE follows a row numbered 792. Both start distinct statements. Preserve the printed sequence and the three blank rows."
+        "boundary_review": "Keep all 227 internal breaks. Keep the boundaries between the 225 numbered source rows after applying the recorded joins. The row beginning 783 POKE follows a row numbered 792. Both start distinct statements. Preserve the printed sequence and the three blank rows."
       },
       "listing-5": {
         "blocks": [
@@ -1724,7 +1724,7 @@
             "replacement": "      LINE$=\"SO, IF RESTARTING WANTED, HIT [RETURN] !IF NOT, HIT ANY OTHER KEYs & [RETURN] !\":GOSUB *TYPWRT"
           }
         ],
-        "boundary_review": "Keep the boundaries between all twenty source panels on pages 190–195. The grammar diagram continues with separately marked ! rows. FR=VAL(FR$) ends before the range check, and the error-routines heading ends before *ERRMSG. The two recorded joins within panels complete quoted strings. Standalone labels and IF*, ELSE* and ENDIF* directives retain their rows."
+        "boundary_review": "Keep all 792 internal breaks. The five blank rows occur within archived panels, separating input, box drawing and error handling. The four dash bands set off two assignments. Keep the boundaries between all twenty source panels on pages 190–195. The grammar diagram continues with separately marked ! rows. FR=VAL(FR$) ends before the range check, and the error-routines heading ends before *ERRMSG. The two recorded joins within panels complete quoted strings. Standalone labels and IF*, ELSE* and ENDIF* directives retain their rows."
       }
     },
     "0010": {
@@ -1735,7 +1735,7 @@
         "format": "asm",
         "joins": [],
         "indexed_assembly_rows": true,
-        "boundary_review": "Keep the indexed source row boundaries. The archived row and field indexes identify 7 source rows. The closing statement is END."
+        "boundary_review": "Keep all 6 internal breaks. Keep the indexed source row boundaries. The archived row and field indexes identify 7 source rows. The closing statement is END."
       },
       "code15": {
         "blocks": [
@@ -1744,7 +1744,7 @@
         "format": "asm",
         "joins": [],
         "indexed_assembly_rows": true,
-        "boundary_review": "Keep the indexed source row boundaries. The archived row and field indexes identify 13 source rows. The closing statement is RET."
+        "boundary_review": "Keep all 12 internal breaks. Keep the indexed source row boundaries. The archived row and field indexes identify 13 source rows. The closing statement is RET."
       },
       "code23": {
         "blocks": [
@@ -1753,7 +1753,7 @@
         "format": "asm",
         "joins": [],
         "indexed_assembly_rows": true,
-        "boundary_review": "Keep the indexed source row boundaries. The archived row and field indexes identify 4 source rows. The closing statement is OUT (99H),A."
+        "boundary_review": "Keep all 3 internal breaks. Keep the indexed source row boundaries. The archived row and field indexes identify 4 source rows. The closing statement is OUT (99H),A."
       },
       "code25": {
         "blocks": [
@@ -1778,7 +1778,7 @@
         "format": "asm",
         "joins": [],
         "indexed_assembly_rows": true,
-        "boundary_review": "Keep the indexed source row boundaries. The archived row and field indexes identify 7 source rows. The closing statement is IN A,(98H)."
+        "boundary_review": "Keep all 6 internal breaks. Keep the indexed source row boundaries. The archived row and field indexes identify 7 source rows. The closing statement is IN A,(98H)."
       },
       "code37": {
         "blocks": [
@@ -1787,7 +1787,7 @@
         "format": "asm",
         "joins": [],
         "indexed_assembly_rows": true,
-        "boundary_review": "Keep the indexed source row boundaries. The archived row and field indexes identify 9 source rows. The closing statement is IN A,(98H)."
+        "boundary_review": "Keep all 8 internal breaks. Keep the indexed source row boundaries. The archived row and field indexes identify 9 source rows. The closing statement is IN A,(98H)."
       },
       "code38": {
         "blocks": [
@@ -1796,7 +1796,7 @@
         "format": "asm",
         "joins": [],
         "indexed_assembly_rows": true,
-        "boundary_review": "Keep the indexed source row boundaries. The archived row and field indexes identify 3 source rows. The closing statement is RET."
+        "boundary_review": "Keep all 2 internal breaks. Keep the indexed source row boundaries. The archived row and field indexes identify 3 source rows. The closing statement is RET."
       },
       "vdp-utility-routines": {
         "blocks": [
@@ -1841,7 +1841,7 @@
         "format": "asm",
         "joins": [],
         "indexed_assembly_rows": true,
-        "boundary_review": "Keep the indexed source row boundaries. The row and field indexes identify 653 source rows on pages 139–151, including standalone semicolon comments and the closing END directive."
+        "boundary_review": "Keep all 652 internal breaks. Keep the indexed source row boundaries. The row and field indexes identify 653 source rows on pages 139–151, including standalone semicolon comments and the closing END directive."
       }
     },
     "0013": {
@@ -2379,7 +2379,7 @@
             "replacement": "3630 SG = SG + 1:DL = DL - 7: IF DL < 1 THEN DL =1"
           }
         ],
-        "boundary_review": "Keep the boundaries between the 188 numbered statements from 10 through 3640 after applying the recorded joins. The twelve blank rows lie between numbered statements."
+        "boundary_review": "Keep all 199 internal breaks. Keep the boundaries between the 188 numbered statements from 10 through 3640 after applying the recorded joins. The twelve blank rows lie between numbered statements."
       },
       "listing2": {
         "blocks": [
@@ -2873,7 +2873,7 @@
         "format": "asm",
         "joins": [],
         "indexed_assembly_rows": true,
-        "boundary_review": "Keep the indexed source row boundaries. The archived row and field indexes identify 9 source rows. The closing statement is END."
+        "boundary_review": "Keep all 8 internal breaks. Keep the indexed source row boundaries. The archived row and field indexes identify 9 source rows. The closing statement is END."
       },
       "z80-code": {
         "blocks": [
@@ -2882,7 +2882,7 @@
         "format": "asm",
         "joins": [],
         "indexed_assembly_rows": true,
-        "boundary_review": "Keep the indexed source row boundaries. The archived row and field indexes identify 9 source rows. The closing statement is RET."
+        "boundary_review": "Keep all 8 internal breaks. Keep the indexed source row boundaries. The archived row and field indexes identify 9 source rows. The closing statement is RET."
       },
       "checksum-code": {
         "blocks": [
@@ -3081,7 +3081,8 @@
             "match": "   19 5     FORMAT(10X,5X,'FOWARD/BACKWARD',6X,'CENTRAL O(H^2)',\n   20     &           6X,'CENTRAL O(H^4)'/70('-'))",
             "reason": "Compiler rows 19 and 20 form one FORMAT. The ampersand continues the third heading, which also appears in the output table."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 112 internal breaks. The archived compiler index identifies the fixed-form source records, including the marked FORMAT continuations."
       },
       "compiler-report2": {
         "blocks": [
@@ -3135,7 +3136,8 @@
             "match": "   13 2     FORMAT(// ' Trapzoidal Method : ',F10.5 /\n   14     &           ' Simpson   Method : ',F10.5 /\n   15     &             Romberg   Method : ,F10.5 )",
             "reason": "Compiler rows 13 through 15 form one FORMAT. Two successive ampersands introduce the Simpson and Romberg output fields after the trapezoidal field."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 105 internal breaks. The archived compiler index identifies the fixed-form source records, including the marked FORMAT continuations."
       },
       "compiler-report4": {
         "blocks": [

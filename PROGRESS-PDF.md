@@ -10975,3 +10975,11 @@ four empty rows between numbered statements. The keyboard diagram in
 the piano program retains seven uncertain breaks. In article 0019 the
 printed label 790 recurs after 980 on a separate PRINT statement.
 Rebuilt the October exports and passed all 7,756 reader comparisons.
+
+November 1985 retained-break reconciliation. All 151 exports have a
+decision for every retained break, totaling 6,112 Keep. For article
+0008 Listing 5, replaying the twenty indexed panels and the two
+recorded string joins reproduced the entire export. Its five blank
+rows occur inside the panels. Listing 4 retains the separately printed
+783 POKE after line 792. The rebuild also verified the archived assembly
+and fixed-form Fortran row indexes. All 7,756 reader comparisons passed.
