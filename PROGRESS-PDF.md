@@ -9774,3 +9774,9 @@ down routines have 441, 125 and 111 numbered report rows respectively.
 Each corresponds to one restored source row after spacing normalization.
 Recorded Keep in all three reports and source exports, including comment
 rows at repeated addresses. The January reader matched the preceding build.
+
+January 1985 article 0022, CP/M examples. Recorded Keep for instruction
+rows, debugger and shell exchanges, and addressed displays. The final
+DMA and FCB displays repeat the earlier row boundaries, including the
+four-byte opening FCB record at 005C. The two-row version-out fragment
+still needs a boundary check. The January export matched the preceding build.

@@ -742,7 +742,8 @@
             "match": "-L0,2\n  0000  JMP  FA03\n  0003\n-D3,3\n0003 95 .\n-D4,4\n0004 00 .\n-L5,7\n  0005  JMP  CB00\n  0008\n-d8,5b\n0008 C6 20 67 77 18 F2 88 C0 . gw....\n0010 A9 00 99 78 04 99 F8 04 20 2F FB 20 93 FE 20 89 ...x.... /. .. .\n0020 FE 68 A2 FF 9A C9 06 F0 10 A0 00 B9 BD 11 F0 06 .h..............\n0030 20 ED FD C8 D0 F5 4C 65 C3 86 D1 B9 DB 11 99 FF  .....Le........\n0040 0F 88 D0 F7 B9 00 12 99 00 02 8B D0 F7 A0 F1 B9 ................\n0050 FF 12 99 FF 02 B8 D0 F7 8C B8 03 84 ............\n-d5c,7f\n005C 00 20 20 20 .   \n0060 20 20 20 20 20 20 20 20 00 00 00 28 00 20 20 20         ...(.   \n0070 20 20 20 20 20 20 20 20 00 00 00 00 00 FA 04 FB         ........\n-d80,ff\n0080 00 00 F0 1A D0 14 E6 3E BC C8 03 A9 00 8D C7 03 .......>........\n0090 8D DE 03 98 18 69 20 8D DF 03 A2 00 F0 2D A2 04 .....i ......-..\n00A0 A0 05 B1 3C DD E9 11 D0 09 A0 07 B1 3C DD ED 11 ...<........<...\n00B0 F0 03 CA D0 EB E8 E0 02 D0 03 EE B8 03 E0 04 D0 ................\n00C0 0A A0 0B B1 3C C9 01 D0 02 A2 06 A4 3D 8A 99 F8 ....<.......=...\n00D0 02 B8 C0 C0 D0 8C 0E B8 03 A5 3E C9 01 F0 10 A0 ..........>.....\n00E0 00 B9 9E 11 F0 06 20 ED FD C8 D0 F5 4C 65 FF A0 ...... .....Le..\n00F0 10 B9 EF 13 99 EF 03 88 D0 F7 B3 FF 84 FF 44 00 ..............D.",
             "reason": "Distinct DDT commands introduce separate output groups. Disassembly and memory rows each start with an address, and the character rendering shares its byte row."
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. Each L or D command begins a new display. The bare addresses after JMP are the next instruction prompts. Short dump rows at 0008 and 005C lead into aligned records."
       },
       "cpm-putc": {
         "items": [
@@ -755,7 +756,8 @@
             "match": "MVI  C,02       C 레지스터에 2를 넣음\nMVI  E,41       E레지스터에 41을 넣음\nCALL 0005\nMVI  C,01\nCALL 0005",
             "reason": "Each MVI or CALL is a distinct instruction. The first two register loads carry their explanations on the same row."
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. Each MVI or CALL starts an instruction. The Korean annotations share the corresponding load rows."
       },
       "cpm-getc": {
         "items": [
@@ -768,7 +770,8 @@
             "match": "0100  MVI  C,01\n0102  CALL 0005\n0105",
             "reason": "Each new address advances by the encoded length of the preceding 8080 instruction. The final address alone is the next DDT assembly prompt."
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. Each instruction has its own address. Where a bare address follows the final instruction it occupies a separate debugger prompt row."
       },
       "cpm-string-code": {
         "items": [
@@ -781,7 +784,8 @@
             "match": "       MVI   C,9\n       LXI   D,DATA\n       CALL  BDOS\n\nDATA:  DB 'MICRO SOFTWARE'",
             "reason": "The register setup and BDOS call are separate instructions. A blank row separates them from the labeled string declaration."
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. Three instructions precede a blank separator and the labeled DATA declaration."
       },
       "cpm-delete-ddt": {
         "items": [
@@ -794,7 +798,8 @@
             "match": "A>DDT\nDDT VERS 2.2\n-A100\n0100  MVI   C,13\n0102  LXI   D,5C\n0105  CALL  5\n0108  JMP   0\n010B  .\n-^C",
             "reason": "The system prompt, DDT banner and assembly command each occupy a row. The assembly addresses advance by instruction length up to the terminating dot, followed by the DDT exit command."
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The shell invocation, banner and A command precede four addressed instructions, an addressed end marker and the exit command."
       },
       "cpm-erase-com": {
         "items": [
@@ -813,7 +818,8 @@
             "match": "A>DIR DEL.COM\nA: DEL      COM",
             "reason": "The A> directory command precedes its own response row."
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The directory command occupies one shell row and its result the next."
       },
       "cpm-erase-del": {
         "items": [
@@ -832,7 +838,8 @@
             "match": "A>DIR DEL.COM\nNo file",
             "reason": "The A> directory command precedes its own response row."
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The directory command occupies one shell row and its result the next."
       },
       "cpm-rename-ddt": {
         "items": [
@@ -845,7 +852,8 @@
             "match": "0100  MVI  C,17\n0102  LXI  D,005C\n0105  CALL 0005\n0108  JMP  0000\n010B",
             "reason": "Each new address advances by the encoded length of the preceding 8080 instruction. The final address alone is the next DDT assembly prompt."
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. Each instruction has its own address. Where a bare address follows the final instruction it occupies a separate debugger prompt row."
       },
       "cpm-rename-save": {
         "items": [
@@ -864,7 +872,8 @@
             "match": "-^C\nA>SAVE 1 RENAME.COM",
             "reason": "The DDT exit command precedes the SAVE command at the system prompt."
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The debugger exit precedes the SAVE command at the shell prompt."
       },
       "cpm-rename-dir": {
         "items": [
@@ -877,7 +886,8 @@
             "match": "A>DIR TEST.*\nA: TEST     BAK : TEST",
             "reason": "The A> directory command precedes its own response row."
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The directory command occupies one shell row and its result the next."
       },
       "cpm-new-cmd": {
         "items": [
@@ -896,7 +906,8 @@
             "match": "A>DIR TEST.*\nA: TEST     BAK : TEST     NEW",
             "reason": "The A> directory command precedes its own response row."
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The directory command occupies one shell row and its result the next."
       },
       "cpm-warm-code": {
         "items": [
@@ -909,7 +920,8 @@
             "match": "0100  MVI  C,00\n0102  CALL 0005",
             "reason": "Each new address advances by the encoded length of the preceding 8080 instruction."
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. Each instruction has its own address. Where a bare address follows the final instruction it occupies a separate debugger prompt row."
       },
       "cpm-warm-go": {
         "items": [
@@ -934,7 +946,8 @@
             "match": "0100  MVI  C,06\n0102  MVI  E,2A\n0104  CALL 0005\n0107  JMP  0100\n010A",
             "reason": "Each new address advances by the encoded length of the preceding 8080 instruction. The final address alone is the next DDT assembly prompt."
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. Each instruction has its own address. Where a bare address follows the final instruction it occupies a separate debugger prompt row."
       },
       "cpm-direct-key": {
         "items": [
@@ -947,7 +960,8 @@
             "match": "0100  MVI  C,06\n0102  MVI  E,FF\n0104  CALL 0005\n0107  PUSH PSW\n0108  MVI  C,02\n010A  MVI  E,2A\n010C  CALL 0005\n010F  POP  PSW\n0110  CPI  5A\n0112  JNZ  0100\n0115  RST  07",
             "reason": "Each new address advances by the encoded length of the preceding 8080 instruction."
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. Each instruction has its own address. Where a bare address follows the final instruction it occupies a separate debugger prompt row."
       },
       "cpm-s3": {
         "items": [
@@ -960,7 +974,8 @@
             "match": "-S3\n0003 95",
             "reason": "The DDT command precedes a separate addressed byte response."
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The command specifies the address or range shown in the single following record."
       },
       "cpm-ioget-code": {
         "items": [
@@ -973,7 +988,8 @@
             "match": "0100  MVI  C,07\n0102  CALL 0005\n0105  RST  07\n0106",
             "reason": "Each new address advances by the encoded length of the preceding 8080 instruction. The final address alone is the next DDT assembly prompt."
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. Each instruction has its own address. Where a bare address follows the final instruction it occupies a separate debugger prompt row."
       },
       "cpm-ioget-out": {
         "items": [
@@ -986,7 +1002,8 @@
             "match": "-G100\n*0105\n-XA\nA=95",
             "reason": "The run command precedes a breakpoint address. A separate register query and its value follow."
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. Each G command produces a stop address. The subsequent X command has its own register response."
       },
       "cpm-ioset-code": {
         "items": [
@@ -999,7 +1016,8 @@
             "match": "0100  MVI  C,08\n0102  MVI  E,F5\n0104  CALL 0005\n0107  RST  07\n0108",
             "reason": "Each new address advances by the encoded length of the preceding 8080 instruction. The final address alone is the next DDT assembly prompt."
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. Each instruction has its own address. Where a bare address follows the final instruction it occupies a separate debugger prompt row."
       },
       "cpm-buffer-code": {
         "items": [
@@ -1012,7 +1030,8 @@
             "match": "0100  MVI  C,0A\n0102  LXI  D,0110\n0105  CALL 0005\n0108  RST  07\n0109",
             "reason": "Each new address advances by the encoded length of the preceding 8080 instruction. The final address alone is the next DDT assembly prompt."
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. Each instruction has its own address. Where a bare address follows the final instruction it occupies a separate debugger prompt row."
       },
       "cpm-micro-five": {
         "items": [
@@ -1026,7 +1045,8 @@
             "replacement": "0110 09 05 4D 49 43 52 4F 00 00 00 00 00 00 00 00 00 ..MICRO.........",
             "reason": "The three unaddressed bytes complete the sixteen-byte dump at 0110."
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The command specifies the address or range shown in the single following record."
       },
       "cpm-micro-nine": {
         "items": [
@@ -1040,7 +1060,8 @@
             "replacement": "0110 09 09 4D 49 43 52 4F 20 53 4F 46 00 00 00 00 00 ..MICRO SOF.....",
             "reason": "The three unaddressed bytes complete the sixteen-byte dump at 0110."
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The command specifies the address or range shown in the single following record."
       },
       "cpm-status-code": {
         "items": [
@@ -1053,7 +1074,8 @@
             "match": "0100  MVI  C,0B\n0102  CALL 0005\n0105  CPI  00\n0107  JNZ  0114\n010A  MVI  C,02\n010C  MVI  E,2A\n010E  CALL 0005\n0111  JMP  0100\n0114  RST  07",
             "reason": "Each new address advances by the encoded length of the preceding 8080 instruction."
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. Each instruction has its own address. Where a bare address follows the final instruction it occupies a separate debugger prompt row."
       },
       "cpm-version-code": {
         "items": [
@@ -1066,7 +1088,8 @@
             "match": "0100  MVI  C,0C\n0102  CALL 0005\n0105  RST  07",
             "reason": "Each new address advances by the encoded length of the preceding 8080 instruction."
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. Each instruction has its own address. Where a bare address follows the final instruction it occupies a separate debugger prompt row."
       },
       "cpm-version-out": {
         "items": [
@@ -1092,7 +1115,8 @@
             "match": "-G100\n*0105\n-XH\nH=0022",
             "reason": "The run command precedes a breakpoint address. A separate register query and its value follow."
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. Each G command produces a stop address. The subsequent X command has its own register response."
       },
       "cpm-bbb-dump": {
         "items": [
@@ -1105,7 +1129,8 @@
             "match": "-D5C,79\n005C 01 42 42 42 .BBB\n0060 20 20 20 20 20 58 58 58      XXX\n0068 00 00 00 28 00 20 20 20 ...(.\n0070 20 20 20 20 20 20 20 20\n0078 00 00 ..",
             "reason": "The dump command precedes rows with distinct hexadecimal addresses. Each successive address advances by the preceding displayed byte count."
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. A four-byte opening record at 005C leads into the aligned 0060 record. Every following record begins with its own address."
       },
       "cpm-sector-read": {
         "items": [
@@ -1118,7 +1143,8 @@
             "match": "0100  MVI  C,0F\n0102  LXI  D,005C\n0105  CALL 0005\n0108  MVI  C,14\n010A  LXI  D,005C\n010D  CALL 0005\n0110  RST  07",
             "reason": "Each new address advances by the encoded length of the preceding 8080 instruction."
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. Each instruction has its own address. Where a bare address follows the final instruction it occupies a separate debugger prompt row."
       },
       "cpm-dma-1": {
         "items": [
@@ -1131,7 +1157,8 @@
             "match": "-D80,FF\n0080 3B 09 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A ;.**************\n0090 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 0D 0A 3B *************..;\n00A0 0D 0A 3B 09 20 41 53 43 49 49 20 46 49 4C 45 20 ..;. ASCII FILE \n00B0 44 55 4D 50 20 50 52 4F 47 52 41 4D 0D 0A 3B 0D DUMP PROGRAM..;.\n00C0 0A 3B 09 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A .;.*************\n00D0 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 0D 0A 0D 0A ************....\n00E0 42 4F 4F 54 09 45 51 55 09 30 0D 0A 42 44 4F 53 BOOT.EQU.0..BDOS\n00F0 09 45 51 55 09 35 0D 0A 0D 0A 3B 09 45 4E 08 00 .EQU.5....;.EN..",
             "reason": "The dump command precedes rows with distinct hexadecimal addresses. Each successive address advances by the preceding displayed byte count."
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The D command produces eight sixteen-byte records starting at 0080 through 00F0."
       },
       "cpm-fcb-1": {
         "items": [
@@ -1144,7 +1171,8 @@
             "match": "-D7D5C,7F\n005C 00 54 45 53 .TES\n0060 54 32 20 20 20 41 53 4D 00 00 80 08 2C 00 00 00 T2   ASM....,...\n0070 00 00 00 00 00 00 00 00 00 00 00 00 01 FA 04 FB ................",
             "reason": "The dump command precedes rows with distinct hexadecimal addresses. Each successive address advances by the preceding displayed byte count."
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. A four-byte opening record at 005C leads into the aligned 0060 record. Every following record begins with its own address."
       },
       "cpm-cr-show": {
         "items": [
@@ -1157,7 +1185,8 @@
             "match": "-D7C,7C\n007C 02",
             "reason": "The DDT command precedes a separate addressed byte response."
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The command specifies the address or range shown in the single following record."
       },
       "cpm-dma-2": {
         "items": [
@@ -1170,7 +1199,8 @@
             "match": "-S7C\n007C 02 0\n007D FA .\n\n-G100\n*2044\n-D80,FF\n0080 3B 09 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A ;.**************\n0090 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 0D 0A 3B *************..;\n00A0 0D 0A 3B 09 20 41 53 43 49 49 20 46 49 4C 45 20 ..;. ASCII FILE \n00B0 44 55 4D 50 20 50 52 4F 47 52 41 4D 0D 0A 3B 0D DUMP PROGRAM..;.\n00C0 0A 3B 09 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A .;.*************\n00D0 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 0D 0A 0D 0A ************....\n00E0 42 4F 4F 54 09 45 51 55 09 30 0D 0A 42 44 4F 53 BOOT.EQU.0..BDOS\n00F0 09 45 51 55 09 35 0D 0A 0D 0A 3B 09 45 4E 08 00 .EQU.5....;.EN..\n-D5C,7F\n005C 00 54 45 53 .TES\n0060 54 32 20 20 20 41 53 4D 00 00 80 08 2C 00 00 00 T2   ASM....,...\n0070 00 00 00 00 00 00 00 00 00 00 00 00 01 FA 04 FB ................",
             "reason": "Distinct DDT commands introduce separate output groups. Disassembly and memory rows each start with an address, and the character rendering shares its byte row."
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The S session ends at 007D. The G command has a stop response, then two D commands display separate addressed ranges. Both displays repeat the row boundaries of the earlier DMA and FCB examples."
       },
       "erase-command": {
         "block": "cpm-fcb-text",
