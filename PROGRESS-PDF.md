@@ -8245,3 +8245,11 @@ For the compact rows missed by the keyword check, the paired coordinate
 loops, calls to line 600, branch to line 1990, and assignments followed
 by returns establish the boundaries in context. Verified the September
 PDF reader exports against the combined reader.
+
+Collection numbered BASIC review, including November 1983 mailing
+records, April 1984 sprite patterns and labels, and May 1984 VPOKE
+calls. Extended statement recognition for 16 additional BASIC keywords.
+Compared the before and after row spans for every BASIC export. All
+previous spans remain covered, with 1,416 additional boundaries across
+281 exports in 38 paper witnesses. The reader audit passed across all
+7,741 exports.

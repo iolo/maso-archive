@@ -272,3 +272,9 @@ The paired Korean and English BASIC examples in April and June 1984
 also establish Korean statement starts. Recognize the printed command
 as a whole word before whitespace, a colon or the end of the row.
 The increasing line-number condition still applies.
+
+Numbered BASIC statement starts also include the attested file, memory
+and graphics commands such as LSET, FIELD, VPOKE, LABEL and PATTERN.
+Recognize the complete keyword and require increasing decimal labels
+on adjacent rows. In the 7,741-export build these forms and the other
+added keywords establish 1,416 further Keep boundaries in 281 exports.
