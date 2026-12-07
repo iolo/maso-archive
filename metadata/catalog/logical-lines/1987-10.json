@@ -85,13 +85,27 @@
           "prefix": "[0-9A-F]{4}- (?:[0-9A-F]{2} ){1,3} +[①-⑩]?",
           "rows": 36,
           "keep_blank_rows": true
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0380- A9 87      ①LDA #$87\n0382- 20 C0 DE    JSR $DEC0\n0385- 84 0E       STY $0E\n0387- 20 46 E7   ②JSR $E746\n038A- A5 B8       LDA $B8\n038C- 85 87       STA $87\n038E- A5 B9       LDA $B9\n0390- 85 88       STA $88\n0392- 20 41 D9   ③JSR $D941\n0395- A0 05      ④LDY #$05\n0397- A2 83      ⑤LDX #$83\n0399- 20 C9 03    JSR $03C9\n039C- AA          TAX\n039D- D0 03       BNE $03A2\n039F- 4C BC E1    JMP $E1BC\n03A2- 84 FD      ⑥STY $FD\n03A4- A2 3A       LDX #$3A\n03A6- 20 C9 03    JSR $03C9\n03A9- 84 FC       STY $FC\n03AB- A4 FD      ⑦LDY $FD\n03AD- C6 A1       DEC $A1\n03AF- F0 0E       BEQ $03BF\n03B1- C8         ⑧INY\n03B2- A2 2C       LDX #$2C\n03B4- 20 C9 03    JSR $03C9\n03B7- C4 FC       CPY $FC\n03B9- 90 F2       BCC $03AD\n03BB- A4 FC      ⑨LDY $FC\n03BD- B0 D8       BCS $0397\n03BF- 20 98 D9   ⑩JSR $D998\n03C2- A9 98       LDA #$98\n03C4- 85 15       STA $15\n03C6- 4C 7E DC    JMP $DC7E\n03C9- 86 0D       STX $0D\n03CB- 4C AE D9    JMP $D9AE\n\n03F5- 4C 80 03    JMP $0380",
+            "reason": "Each addressed instruction has its own mnemonic. A blank row separates the final jump."
+          }
+        ]
       },
       "dialogue": {
         "items": [
           "dialogue"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "]LIST\n\n10 READ A,B,C\n20 DATA 1,2,3\n30 PRINT A + B + C\n\n]CALL-151\n\n*D000<D000.FFFFM\n\n*C083\n\nC083- A0\n*DCA0:EA EA A0 01\n\n*DCA0L\n\nDCA0- EA      NOP\nDCA1- EA      NOP\nDCA2- A0 01   LDY #$01\nDCA4- AA      TAX\n  .           .\n  .           .\n  .           .\n  .           .\n  .           .\n* 〈CTRL-C〉\n\n]RUN\n6\n\n]",
+            "reason": "Prompts, numbered BASIC statements, addressed disassembly and the rows of dots trace separate stages of the session."
+          }
+        ]
       },
       "inputrom": {
         "items": [
@@ -249,7 +263,14 @@
         "items": [
           "lst1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": ";MSX_BASIC_INTERPRETER LIST 9-1\n;REC/JCYMBT 87.09.03:09.03\n;==============================\n;\n; Listing for \"RealWarfare MSX\" #9.\n;              Microsoftware #10.\n; Argument process subroutine\n;  I. 400BH routine\n;     1st argument => A register\n;     2nd argument => E register\n;\n;1. OUT routine\n;--------------\n;\n400B CD 2F 54    CALL 542FH;process 1st-\n400E D5          PUSH DE   ;argument.\n400F CF          RST  08H  ;next=\",\" ?\n4010 2C          INC  L\n4011 CD 1C 52    CALL 521CH;process 2nd-\n4014 C1          POP  BC   ;argument.\n4015 C9          RET\n;\n4016 CD 0B 40    CALL 400BH;get two.\n4019 ED 79       OUT  (C),A\n401B C9          RET\n;\n;2. POKE routine\n;---------------\n;\n5423 CD 2F 54    CALL 542FH;get 1st-arg.\n5426 D5          PUSH DE\n5427 CF          RST  08H;next=\",\" ?\n5428 2C          INC  L\n5429 CD 1C 52    CALL 521CH;get 2nd-arg.\n542C D1          POP  DE\n542D 12          LD   (DE),A;poke.\n542E C9          RET\n;\n;3. SOUND routine\n;----------------\n;\n73CA CD 1C 52    CALL 521CH;get arg1.\n73CD FE 0E       CP   0EH\n73CF D2 5A 47    JP   NC,475AH\n;if A>13 then goto 475a(illegal-error)\n73D2 F5          PUSH AF\n73D3 CF          RST  08H;next=\",\" ?\n73D4 2C          INC  L\n73D5 CD 1C 52    CALL 521CH;get arg2.\n73D8 F1          POP  AF\n73D9 FE 07       CP   07H;\n73DB 20 04       JR   NZ,$-73E1\n73DD CB B3       RES  6,E\n;\n; PSG register #7 bits.\n; 10XXXXXX\n; |||||||+- channel A tone-output(0=on)\n; ||||||+-- channel B tone-output( \"  )\n; |||||+--- channel C tone-output( \"  )\n; ||||+---- channel A noise-output( \"  )\n; |||+----- channel B noise-output( \"  )\n; ||+------ channel C noise-output( \"  )\n; |+------- port A direction (0=in/1=out)\n; +-------- port B direction (0=in/1=out)\n;\n73DF CB FB       SET  7,E\n73E1 C3 93 00    JP   0093H;to WRTPSG.\n;\n;4. LOCATE routine\n;-----------------\n;\n7766 ED 5B DC F3 LD   DE,(F3DCH);[CSRY]\n776A D5          PUSH DE\n776B FE 2C       CP   2CH;\",\" ?\n776D 28 0B       JR   Z,$-777A\n776F CD 1C 52    CALL 521CH\n7772 3C          INC  A\n7773 D1          POP  DE\n7774 57          LD   D,A\n7775 D5          PUSH DE\n7776 2B          DEC  HL\n7777 D7          RST  10H\n7778 28 25       JR   Z,$-779F\n777A CF          RST  08H;next=\",\" ?\n777B 2C          INC  L\n777C FE 2C       CP   2CH;,\n777E 28 0B       JR   Z,$-778B\n7780 CD 1C 52    CALL 521CH\n7783 3C          INC  A\n7784 D1          POP  DE\n7785 5F          LD   E,A\n7786 D5          PUSH DE\n7787 2B          DEC  HL\n7788 D7          RST  10H\n7789 28 14       JR   Z,$-779F\n778B CF          RST  08H\n778C 2C          INC  L\n778D CD 1C 52    CALL 521CH\n7790 A7          AND  A\n7791 3E 79       LD   A,79H;y\n7793 20 01       JR   NZ,$-7796\n7795 3D          DEC  A\n7796 F5          PUSH AF\n7797 3E 1B       LD   A,1BH;\n7799 DF          RST  18H\n779A F1          POP  AF\n779B DF          RST  18H\n779C 3E 35       LD   A,35H;5\n779E DF          RST  18H\n779F E3          EX   (SP),HL\n77A0 CD C6 00    CALL 00C6H;[POSIT,bios]\n;\n;POSIT:\n; csrx <= H\n; csry <= L\n;\n77A3 E1          POP  HL\n77A4 C9          RET\n;\n;5. WAIT routine\n;---------------\n;\n401C CD 0B 40    CALL 400BH;get args.\n401F C5          PUSH BC\n4020 F5          PUSH AF\n4021 1E 00       LD   E,00H;\n4023 2B          DEC  HL\n4024 D7          RST  10H\n4025 28 05       JR   Z,$-402C\n;if 3rd-argument is not exist then 402C.\n4027 CF          RST  08H;next=\",\" ?\n4028 2C          INC  L\n4029 CD 1C 52    CALL 521CH;get 3rd arg.\n402C F1          POP  AF\n402D 57          LD   D,A\n402E C1          POP  BC\n402F CD BD 00    CALL 00BDH;scan stop key\n4032 ED 78       IN   A,(C)\n4034 AB          XOR  E\n4035 A2          AND  D\n4036 28 F7       JR   Z,$-402F\n4038 C9          RET\n;\n;Rearrangement by Jeong,ChanYongMBT\n;",
+            "reason": "Each instruction starts with an address. Adjacent inline comments can continue a phrase across two distinct instructions. The register diagram assigns a separate comment row to each bit."
+          }
+        ]
       },
       "lst5": {
         "items": [
@@ -633,7 +654,27 @@
           "rows": 69,
           "object_continuations": 2,
           "continuation_pattern": "[0-9A-F]{4}  [0-9A-F]{2}(?: [0-9A-F]{2}){0,3}"
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "                         .Z80\n0000'                    ASEG\n                         ORG  0100H\n1000             DMA     EQU  1000H\n005C             FCB     EQU  005CH\n0005             BDOS    EQU  0005H\n0100  11 1000            LD   DE,DMA\n0103  0E 1A              LD   C,1AH\n0105  CD 0005            CALL BDOS\n0108  11 005C            LD   DE,FCB\n010B  0E 0F              LD   C,0FH\n010D  CD 0005            CALL BDOS\n0110  FE FF              CP   0FFH\n0112  28 62              JR   Z,ERROR\n0114  11 005C            LD   DE,FCB\n0117  0E 23              LD   C,23H\n0119  CD 0005            CALL BDOS\n011C  21 005C            LD   HL,FCB\n011F  11 0189            LD   DE,FCB1\n0122  01 0025            LD   BC,37\n0125  ED B0              LDIR\n0127  06 FF              LD   B,0FFH\n0129  10 FE      WA:     DJNZ WA\n012B  21 018A            LD   HL,FCB1+1\n012E  06 0B              LD   B,11\n0130  C5         NLOOP:  PUSH BC\n0131  CD 0159            CALL BYTE\n0134  C1                 POP  BC\n0135  10 F9              DJNZ NLOOP\n0137  21 01AA            LD   HL,FCB1+33\n013A  CD 0159            CALL BYTE\n013D  CD 0159            CALL BYTE\n0140  11 005C    NEXT:   LD   DE,FCB\n0143  0E 14              LD   C,14H\n0145  CD 0005            CALL BDOS\n0148  B7                 OR   A\n0149  C0                 RET  NZ\n014A  F3                 DI\n014B  21 1000            LD   HL,DMA\n014E  06 80              LD   B,128\n0150  C5         LOOP1:  PUSH BC\n0151  CD 0159            CALL BYTE\n0154  C1                 POP  BC\n0155  10 F9              DJNZ LOOP1\n0157  18 E7              JR   NEXT\n0159  01 08FF    BYTE:   LD   BC,8FFH\n015C  C5         BLOOP:  PUSH BC\n015D  79                 LD   A,C\n015E  32 E05E            LD   (0E05EH),A\n0161  CB 26              SLA  (HL)\n0163  30 04              JR   NC,CONT\n0165  06 05              LD   B,5\n0167  10 FE      OLOOP:  DJNZ OLOOP\n0169  79         CONT:   LD   A,C\n016A  32 E05F            LD   (0E05FH),A\n016D  06 02              LD   B,2\n016F  10 FE      CLOOP:  DJNZ CLOOP\n0171  C1                 POP  BC\n0172  10 E8              DJNZ BLOOP\n0174  23                 INC  HL\n0175  C9                 RET\n0176  11 017F    ERROR:  LD   DE,MSG\n0179  0E 09              LD   C,9\n017B  CD 0005            CALL BDOS\n017E  C9                 RET\n017F  4E 4F 20   MSG:    DB   'NO FILE',",
+            "reason": "Each directive, label and instruction through the start of MSG occupies its own source row."
+          },
+          {
+            "decision": "Keep",
+            "match": "0182  46 49 4C                0DH,0AH,'$'\n0185  45 0D 0A\n0188  24\n0189             FCB1:   DS   40\n                         END",
+            "reason": "Two object-only rows complete MSG before the FCB1 storage reservation and END directive."
+          }
+        ],
+        "logical_joins": [
+          {
+            "decision": "Join",
+            "match": "MSG:    DB   'NO FILE',\n             0DH,0AH,'$'",
+            "replacement": "MSG:    DB   'NO FILE',0DH,0AH,'$'",
+            "reason": "The comma continues the DB operand list. The object column at 0182 still contains letters of NO FILE, while the terminator bytes appear at 0185 and 0188."
+          }
+        ]
       },
       "mad1": {
         "items": [
@@ -666,7 +707,14 @@
           "rows": 81,
           "object_continuations": 2,
           "continuation_pattern": "[0-9A-F]{4}  [0-9A-F]{2}(?: [0-9A-F]{2}){0,3}"
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "                         .Z80\n0000'                    ASEG\n                         ORG  0100H\n1000             DMA     EQU  1000H\n0005             BDOS    EQU  0005H\n0100  F3                 DI\n0101  21 019F            LD   HL,FCB+1\n0104  06 0B              LD   B,11\n0106  C5         NLOOP:  PUSH BC\n0107  CD 0175            CALL BYTE\n010A  C1                 POP  BC\n010B  10 F9              DJNZ NLOOP\n010D  21 01C8            LD   HL,LENGTH\n0110  CD 0175            CALL BYTE\n0113  CD 0175            CALL BYTE\n0116  06 07              LD   B,7\n0118  2A 01C8            LD   HL,(LENGTH)\n011B  29         ALOOP:  ADD  HL,HL\n011C  10 FD              DJNZ ALOOP\n011E  22 01C8            LD   (LENGTH),HL\n0121  E5                 PUSH HL\n0122  C1                 POP  BC\n0123  21 1000            LD   HL,DMA\n0126  C5         MLOOP:  PUSH BC\n0127  CD 0175            CALL BYTE\n012A  C1                 POP  BC\n012B  0B                 DEC  BC\n012C  78                 LD   A,B\n012D  B1                 OR   C\n012E  20 F6              JR   NZ,MLOOP\n0130  FB                 EI\n0131  0E 1A      BLOCKW: LD   C,1AH\n0133  11 1000            LD   DE,DMA\n0136  CD 0005            CALL BDOS\n0139  0E 16              LD   C,16H\n013B  11 019E            LD   DE,FCB\n013E  CD 0005            CALL BDOS\n0141  DD 21 019E         LD   IX,FCB\n0145  3A 01C8            LD   A,(LENGTH)\n0148  DD 77 0E           LD   (IX+14),A\n014B  3A 01C9            LD   A,(LENGTH+1)\n014E  DD 77 0F           LD   (IX+15),A\n0151  DD 36 21 00        LD   (IX+33),0\n0155  DD 36 22 00        LD   (IX+34),0\n0159  DD 36 23 00        LD   (IX+35),0\n015D  DD 36 24 00        LD   (IX+36),0\n0161  11 019E            LD   DE,FCB\n0164  21 0001            LD   HL,1\n0167  0E 26              LD   C,26H\n0169  CD 0005            CALL BDOS\n016C  11 019E            LD   DE,FCB\n016F  0E 10              LD   C,10H\n0171  CD 0005            CALL BDOS\n0174  C9                 RET\n0175  01 08A2    BYTE:   LD   BC,08A2H\n0178  16 00      BLOOP:  LD   D,0\n017A  3E 0E              LD   A,0EH\n017C  D3 A0      WAIT1:  OUT  (0A0H),A\n017E  ED 58              IN   E,(C)\n0180  CB 7B              BIT  7,E\n0182  28 F8              JR   Z,WAIT1\n0184  14         WAIT2:  INC  D\n0185  D3 A0              OUT  (0A0H),A\n0187  ED 58              IN   E,(C)\n0189  CB 7B              BIT  7,E\n018B  20 F7              JR   NZ,WAIT2\n018D  CB 16              RL   (HL)\n018F  7A                 LD   A,D\n0190  FE 03              CP   3\n0192  38 04              JR   C,SETT\n0194  CB C6              SET  0,(HL)\n0196  18 02              JR   CONT\n0198  CB 86      SETT:   RES  0,(HL)\n019A  10 DC      CONT:   DJNZ BLOOP\n019C  23                 INC  HL\n019D  C9                 RET\n019E  00         FCB:    DB   0\n019F  20 20 20 20        DB   '\n01A3  20 20 20 20\n01A7  20 20 20\n01AA                     DS   30\n01C8             LENGTH: DS   2\n                         END",
+            "reason": "Each mnemonic or directive starts a source row. At 019F the quoted data has two object-only continuations before the DS directive at 01AA."
+          }
+        ]
       },
       "draw1": {
         "items": [
@@ -1742,7 +1790,14 @@
           "rows": 80,
           "object_continuations": 8,
           "continuation_pattern": "[0-9A-F]{4}   [0-9A-F]{2}(?: [0-9A-F]{2}){1,3}"
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "                       ;SECTOR_COPY Ver 0.1\n                       ;CRE/JCYMBT 86.08.17:08.28\n                       ;========================\n                       ;nn sector = nn*200H\n                       ;\n0050                   SECTS EQU 80\n                       ;\n0005                   BDOS  EQU 00005H\n                       ;\n                             .Z80\n0000'                        ASEG\n                             ORG 00100H\n0100   F3                    DI\n                       ;\n0101   CD 0151               CALL WAIT\n0104   CD 0148               CALL DMASET\n                       ;\n0107   06 09                 LD B,720/SECTS ;total loop count\n0109   11 0000               LD DE,0        ;ini sector to copy\n010C                   LOOP:\n010C   2E 00                 LD L,0         ;drive A:\n010E   26 50                 LD H,SECTS     ;sect #\n0110   0E 2F                 LD C,2FH       ;fun(abs. read)\n0112   C5                    PUSH BC\n0113   D5                    PUSH DE\n0114   E5                    PUSH HL\n0115   CD 0005               CALL BDOS\n0118   CD 0151               CALL WAIT\n011B   E1                    POP HL\n011C   D1                    POP DE\n                       ;\n011D   D5                    PUSH DE\n011E   E5                    PUSH HL\n011F   2E 00                 LD L,0\n0121   0E 30                 LD C,30H       ;fun(abs. write)\n0123   CD 0005               CALL BDOS\n0126   E1                    POP HL\n0127   D1                    POP DE\n0128   C1                    POP BC\n0129   C5                    PUSH BC\n012A   D5                    PUSH DE\n012B   E5                    PUSH HL\n012C   78                    LD A,B\n012D   C6 2F                 ADD A,2FH\n012F   11 017C               LD DE,CNTMSG\n0132   12                    LD (DE),A\n0133   0E 09                 LD C,9\n0135   CD 0005               CALL BDOS\n0138   CD 0151               CALL WAIT\n013B   E1                    POP HL\n013C   D1                    POP DE\n013D   C1                    POP BC\n013E   EB                    EX DE,HL\n013F   11 0050               LD DE,SECTS\n0142   19                    ADD HL,DE\n0143   EB                    EX DE,HL\n0144   10 C6                 DJNZ LOOP\n0146   FB                    EI\n0147   C9                    RET\n                       ;\n0148                   DMASET:\n0148   0E 1A                 LD C,1AH       ;fun(DMA set)\n014A   11 018C               LD DE,BUFFER\n014D   CD 0005               CALL BDOS\n0150   C9                    RET\n0151                   WAIT:\n0151   0E 09                 LD C,9         ;fun(str.out)\n0153   11 0163               LD DE,TITMSG\n0156   CD 0005               CALL BDOS\n0159                   WAIT_1:\n0159   0E 07                 LD C,7\n015B   CD 0005               CALL BDOS\n015E   FE 0D                 CP 0DH\n0160   20 F7                 JR NZ,WAIT_1\n0162   C9                    RET\n0163   21 3E 48 69     TITMSG:DB '!>Hit [RET] when ready'\n0167   74 20 5B 52\n016B   45 54 5D 20\n016F   77 68 65 6E\n0173   20 72 65 61\n0177   64 79\n0179   0D 0A 24               DB 0DH,0AH,'$'\n017C   20 74 68 20     CNTMSG:DB ' th remain...',0DH,0AH,'$'\n0180   72 65 6D 61\n0184   69 6E 2E 2E\n0188   2E 0D 0A 24\n018C                   BUFFER:\n                             END",
+            "reason": "Labels, instructions and DB directives occupy separate source rows. Eight object-only continuations supply the remaining message bytes."
+          }
+        ]
       },
       "dump1": {
         "items": [
@@ -2860,7 +2915,14 @@
         "items": [
           "atom"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Command: !atomlist\n(INTERS GRREAD GRTEXT GRDRAW GRCLEAR TBLSEARCH TBLNEXT ENTUPD ENTMOD ENTSEL ENTLAST ENTNEXT ENTDEL ENTGET SSMEMB SSDEL SSADD SSLENGTH SSNAME SSGET ANGTOS RTOS COMMAND OSNAP REDRAW GRAPHSCR TEXTSCR POLAR DISTANCE ANGLE INITGET GETKWORD GETCORNER GETINT GETSTRING GETORIENT GETANGLE GETREAL GETDIST GETPOINT MENUCMD PROMPT SETVAR GETVAR TERPRI PRINC PRIN1 PRINT WRITE-LINE READ-LINE WRITE-CHAR READ-CHAR CLOSE OPEN STRCASE ITOA ATOF ATOI CHR ASCII SUBSTR STRCAT STRLEN PI MINUSP ZEROP NUMBERP FLOAT FIX SQRT SIN LOG EXPT EXP COS ATAN 1- 1+ ABS MAX MIN NOT OR AND > >= /= = <= < ' GCD BOOLE LSH LOGIOR LOGAND REM * - + ASSOC MEMBER SUBST LENGTH REVERSE LAST APPEND CDDDDR CDDDAR CDDADR CDDAAR CDADDR CDADAR CDAADR CDAAAR CADDDR CADDAR CADADR CADAAR CAADDR CAADAR CAAADR CAAAAR CDDDR CDDAR CDADR CDAAR CADDR CADAR CAADR CAAAR CDDR CDAR CADR CAAR CDR CAR CONS COND LISTP TYPE NULL EQUAL EQ BOUNDP ATOM NTH PAGETB PICKSET ENAME REAL FILE STR INT SYM LIST SUBR T MAPCAR APPLY LAMBDA EVAL *ERROR* / QUIT EXIT VER VER IF UNTRACE TRACE DEFUN FOREACH REPEAT WHILE PROGN FUNCTION QUOTE READ LOAD SETQ SET MEM VMON ALLOC EXPAND GC ATOMLIST)",
+            "reason": "The command prompt precedes its single parenthesized result."
+          }
+        ]
       },
       "clean": {
         "items": [

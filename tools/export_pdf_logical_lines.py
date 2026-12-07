@@ -626,6 +626,8 @@ def export_reading_items(plan, output, reader):
                 text = logical_text(items, spec)
                 if 'scan_assembly_columns' in spec:
                     text = scan_assembly_source(text, spec['scan_assembly_columns'])
+                if 'logical_joins' in spec:
+                    text = apply_joins(text, {'joins': spec['logical_joins']}, group)
                 if spec.get('forth_definition'):
                     rows = text.splitlines()
                     statements = []

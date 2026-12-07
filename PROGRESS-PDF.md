@@ -7293,3 +7293,10 @@ The two graphics examples each give a literal call followed by a
 variable-based example. The STAR output repeats a complete record on
 every row. The regenerated October reader matched the prior export
 byte for byte.
+
+October 1987 articles 0002, 0003, 0007, 0019 and 0038, seven
+assembly listings and transcripts. In mac1.asm the object bytes
+beside the second MSG row still spell part of NO FILE, and the
+preceding DB ends in a comma. Joined the trailing operands after
+removing the object column. The source retains the original addressed
+rows. The regenerated October reader differed only at this join.
