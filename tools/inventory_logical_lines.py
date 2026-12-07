@@ -487,9 +487,10 @@ def reader_inventory(data, projection):
             recipe = listing_recipes.get(filename, {})
             if any(panel.get('joins') for panel in recipe.get('figure_panels', [])):
                 record['catalog_panel_joins'] = panel_join_locations(recipe, listing['text'])
-            if recipe.get('panels'):
+            panels = recipe.get('figure_panels') or recipe.get('panels')
+            if panels:
                 panel_regions = []
-                for panel in recipe['panels']:
+                for panel in panels:
                     region = panel['region']
                     if panel.get('segment'):
                         region = f"{panel['segment']}-{region}"

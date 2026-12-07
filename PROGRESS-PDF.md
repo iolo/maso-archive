@@ -10718,3 +10718,16 @@ Keep all 115 breaks, including 9 to 10 and 64 to 65 between pages.
 Row 85 continues a comment but has its own printed record number.
 The [boundary record](metadata/catalog/logical-lines/evidence/1984-10-memory-test-boundaries.json)
 identifies the three panels and their verified crop digests.
+
+Collection reader rebuild after the September and October 1984 figure
+reviews. All 7,756 paper exports matched the combined reader projection.
+The inventory now verifies region asset digests for figure-panel recipes
+as well as numbered-panel recipes. It records 344 panel references
+across 122 exports. All 23 joins in the September plotter program
+resolve to a physical row and a logical export row in the three panels.
+
+The indexed BASIC check accounted for all 478 comparisons, including
+59 with reviewed continuations, seven with reviewed blank rows and two
+indexed sections. The regenerated collection inventory covers 890 scan
+and 784 PDF article maps. These checks verify export fidelity and
+source links. Collection-wide boundary disposition remains under review.
