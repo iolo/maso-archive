@@ -53,14 +53,16 @@
           "b-screen-listing"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 54 breaks. Each source row starts with its own printed listing number. The initial LIST command occupies a separate row. The two POP instructions before RET retain their unresolved printed labels."
       },
       "b-keyboard-listing": {
         "blocks": [
           "b-keyboard-listing"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 26 breaks. Each source row starts with its own printed listing number."
       },
       "b-example-addresses": {
         "blocks": [
@@ -80,28 +82,32 @@
             "match": "9053 TITLE2: DB '----5----10---15---20---25---30---35---40---45---\n                50---55---60---'",
             "replacement": "9053 TITLE2: DB '----5----10---15---20---25---30---35---40---45---50---55---60---'"
           }
-        ]
+        ],
+        "boundary_review": "Keep all 347 breaks. Each source row starts with its own printed listing number."
       },
       "c-encode-decode-listing": {
         "blocks": [
           "c-encode-decode-listing"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 162 breaks. Each source row starts with its own printed listing number. The initial LIST command occupies a separate row."
       },
       "c-input-listing": {
         "blocks": [
           "c-input-listing"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 155 breaks. Each source row starts with its own printed listing number."
       },
       "c-printer-dump": {
         "blocks": [
           "c-printer-dump"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 16 breaks. The DUMP command precedes addressed records advancing by sixteen from 8C00 through 8CF0."
       },
       "c-print-listing": {
         "blocks": [
@@ -129,7 +135,8 @@
             "match": "4260        LD    (HL),20H\n                 ; LOAD BLANK",
             "replacement": "4260        LD    (HL),20H ; LOAD BLANK"
           }
-        ]
+        ],
+        "boundary_review": "Keep all 65 breaks. Each source row starts with its own printed listing number."
       },
       "d-interpreter-changes": {
         "blocks": [
@@ -158,7 +165,8 @@
           "d-support-dump"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 256 breaks. The DUMP command precedes addressed records advancing by sixteen from C000 through CFF0."
       },
       "list-command": {
         "blocks": [

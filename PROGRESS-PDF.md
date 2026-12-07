@@ -9280,3 +9280,10 @@ breaks across input prompts, result tables and the selection menu.
 The title/credit screen and menu have transcription differences within
 rows. Preserved each witness's readings. All 261 rebuilt March reader
 entries matched the preceding build.
+
+March 1984 article 0001. Verified six numbered assembly listings and
+two monitor dumps independently in the PDF and scan catalogs. Each
+witness establishes 1,081 Keep boundaries. The printer and support
+dumps advance in sixteen-byte address steps. The two POP instructions
+before the screen routine's final RET retain their unresolved labels.
+All 261 rebuilt March entries reproduced the preceding reader.
