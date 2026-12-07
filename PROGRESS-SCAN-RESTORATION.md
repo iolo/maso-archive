@@ -2,6 +2,24 @@
 
 Updated 2026-11-25. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
+## March 1984 donated scan logical listings · first pass
+
+The JPEG witness has 27 articles with archived code blocks. This pass
+covers 23 articles and 65 exports. The reader uses its shared-volume
+JPEG article IDs and writes the scan exports to
+`work/logical-lines/1984-03-scans/`. Where the printed boundaries agree
+with the PDF review, the exporter checks each exact join against the
+pinned scan transcription. The scan readings include line 98 in the PET
+reasoning game and the plus sign in the mental arithmetic prompt.
+
+The scan's dBASE session and structure report have separate exports.
+All 97 numbered statements in the tunnel game match the scan index,
+including the completed PRINT sequence on line 127. In the debugging
+column, Microtext line 2220 retains an uncertain break between quotes.
+The scan transcription does not establish the single space recorded by
+the PDF witness. The interpreter feature, regression analysis, shape
+table and word processor remain for the scan pass.
+
 ## December 1983 logical listings · 2026-12-07
 
 The issue-r18 selection identifies 49 page-store articles and two

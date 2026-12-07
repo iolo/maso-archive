@@ -1,0 +1,2320 @@
+{
+  "volume": "1984-03",
+  "source": "scans",
+  "pdf_witness": true,
+  "articles": {
+    "0003": {
+      "pet": {
+        "blocks": [
+          "a-pet-listing"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "spc": {
+        "blocks": [
+          "a-spc-listing"
+        ],
+        "format": "bas",
+        "pdf_wraps": "spc"
+      },
+      "fc": {
+        "blocks": [
+          "a-fc-listing"
+        ],
+        "format": "bas",
+        "pdf_wraps": "fc"
+      },
+      "apple": {
+        "blocks": [
+          "a-apple-listing",
+          "b-apple-listing"
+        ],
+        "format": "bas",
+        "pdf_wraps": "apple"
+      }
+    },
+    "0004": {
+      "spotlight-listing-a": {
+        "blocks": [
+          "spotlight-listing"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "fc-listing-a": {
+        "blocks": [
+          "fc-listing"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "spc-listing-a": {
+        "blocks": [
+          "spc-listing"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "apple-scrn-listing": {
+        "blocks": [
+          "apple-scrn-listing"
+        ],
+        "format": "bas",
+        "pdf_wraps": "apple-scrn-listing"
+      },
+      "apple-logic-listing": {
+        "blocks": [
+          "apple-logic-listing"
+        ],
+        "format": "bas",
+        "pdf_wraps": "apple-logic-listing"
+      }
+    },
+    "0006": {
+      "listing-a": {
+        "blocks": [
+          "fc30-listing"
+        ],
+        "format": "bas",
+        "joins": []
+      }
+    },
+    "0007": {
+      "program": {
+        "blocks": [
+          "apple-mini-golf"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "100 DIM Z$(10): DIM S(10):SN = 4\n    9200",
+            "replacement": "100 DIM Z$(10): DIM S(10):SN = 49200"
+          },
+          {
+            "match": "110 TEXT : HOME : VTAB 5: PRINT\n    \"APPLE NINE HOLE MINIATURE G",
+            "replacement": "110 TEXT : HOME : VTAB 5: PRINT \"APPLE NINE HOLE MINIATURE G"
+          },
+          {
+            "match": "110 TEXT : HOME : VTAB 5: PRINT \"APPLE NINE HOLE MINIATURE G\n    OLF\"",
+            "replacement": "110 TEXT : HOME : VTAB 5: PRINT \"APPLE NINE HOLE MINIATURE GOLF\""
+          },
+          {
+            "match": "120 VTAB 7: CALL - 958: INPUT \"\n    NUMBER OF PLAYERS ? \";NP:NP =",
+            "replacement": "120 VTAB 7: CALL - 958: INPUT \"NUMBER OF PLAYERS ? \";NP:NP ="
+          },
+          {
+            "match": "120 VTAB 7: CALL - 958: INPUT \"NUMBER OF PLAYERS ? \";NP:NP =\n    INT (NP): IF NP < 1 OR NP >",
+            "replacement": "120 VTAB 7: CALL - 958: INPUT \"NUMBER OF PLAYERS ? \";NP:NP = INT (NP): IF NP < 1 OR NP >"
+          },
+          {
+            "match": "120 VTAB 7: CALL - 958: INPUT \"NUMBER OF PLAYERS ? \";NP:NP = INT (NP): IF NP < 1 OR NP >\n    10 THEN 120",
+            "replacement": "120 VTAB 7: CALL - 958: INPUT \"NUMBER OF PLAYERS ? \";NP:NP = INT (NP): IF NP < 1 OR NP > 10 THEN 120"
+          },
+          {
+            "match": "130 PRINT : PRINT : FOR A = 1 TO\n    NP: PRINT \"PLAYER #\";A;: INPUT",
+            "replacement": "130 PRINT : PRINT : FOR A = 1 TO NP: PRINT \"PLAYER #\";A;: INPUT"
+          },
+          {
+            "match": "130 PRINT : PRINT : FOR A = 1 TO NP: PRINT \"PLAYER #\";A;: INPUT\n    \" \";Z$(A): PRINT : NEXT A: HOME",
+            "replacement": "130 PRINT : PRINT : FOR A = 1 TO NP: PRINT \"PLAYER #\";A;: INPUT \" \";Z$(A): PRINT : NEXT A: HOME"
+          },
+          {
+            "match": "130 PRINT : PRINT : FOR A = 1 TO NP: PRINT \"PLAYER #\";A;: INPUT \" \";Z$(A): PRINT : NEXT A: HOME\n    : GOTO 710",
+            "replacement": "130 PRINT : PRINT : FOR A = 1 TO NP: PRINT \"PLAYER #\";A;: INPUT \" \";Z$(A): PRINT : NEXT A: HOME: GOTO 710"
+          },
+          {
+            "match": "140 EF = 1: TEXT : HOME : VTAB 4:\n    PRINT \"SCORE\" CHR$ (83 * (N",
+            "replacement": "140 EF = 1: TEXT : HOME : VTAB 4: PRINT \"SCORE\" CHR$ (83 * (N"
+          },
+          {
+            "match": "140 EF = 1: TEXT : HOME : VTAB 4: PRINT \"SCORE\" CHR$ (83 * (N\n    P > 1))",
+            "replacement": "140 EF = 1: TEXT : HOME : VTAB 4: PRINT \"SCORE\" CHR$ (83 * (NP > 1))"
+          },
+          {
+            "match": "150 FOR A = 1 TO 11 - 6 * EF + (\n    NP > 1): PRINT \"-\";: NEXT A:",
+            "replacement": "150 FOR A = 1 TO 11 - 6 * EF + ( NP > 1): PRINT \"-\";: NEXT A:"
+          },
+          {
+            "match": "150 FOR A = 1 TO 11 - 6 * EF + ( NP > 1): PRINT \"-\";: NEXT A:\n    PRINT",
+            "replacement": "150 FOR A = 1 TO 11 - 6 * EF + ( NP > 1): PRINT \"-\";: NEXT A: PRINT"
+          },
+          {
+            "match": "160 FOR A = 1 TO NP: PRINT Z$(A)\n    ;: IF S(A) = 0 THEN PRINT TAB(",
+            "replacement": "160 FOR A = 1 TO NP: PRINT Z$(A);: IF S(A) = 0 THEN PRINT TAB("
+          },
+          {
+            "match": "160 FOR A = 1 TO NP: PRINT Z$(A);: IF S(A) = 0 THEN PRINT TAB(\n    20)\"PAR\": GOTO 190",
+            "replacement": "160 FOR A = 1 TO NP: PRINT Z$(A);: IF S(A) = 0 THEN PRINT TAB( 20)\"PAR\": GOTO 190"
+          },
+          {
+            "match": "170 PRINT TAB( 20); ABS (S(A));\n    : IF S(A) < 0 THEN PRINT \"",
+            "replacement": "170 PRINT TAB( 20); ABS (S(A));: IF S(A) < 0 THEN PRINT \""
+          },
+          {
+            "match": "170 PRINT TAB( 20); ABS (S(A));: IF S(A) < 0 THEN PRINT \"\n    UNDER PAR\": GOTO 190",
+            "replacement": "170 PRINT TAB( 20); ABS (S(A));: IF S(A) < 0 THEN PRINT \"UNDER PAR\": GOTO 190"
+          },
+          {
+            "match": "190 PRINT : NEXT A: IF EF THEN FOR\n    A = 1 TO 4500: NEXT A: GR : COLOR=",
+            "replacement": "190 PRINT : NEXT A: IF EF THEN FOR A = 1 TO 4500: NEXT A: GR : COLOR="
+          },
+          {
+            "match": "190 PRINT : NEXT A: IF EF THEN FOR A = 1 TO 4500: NEXT A: GR : COLOR=\n    4: FOR I = 0 TO 39: HLIN 0,39 AT",
+            "replacement": "190 PRINT : NEXT A: IF EF THEN FOR A = 1 TO 4500: NEXT A: GR : COLOR= 4: FOR I = 0 TO 39: HLIN 0,39 AT"
+          },
+          {
+            "match": "190 PRINT : NEXT A: IF EF THEN FOR A = 1 TO 4500: NEXT A: GR : COLOR= 4: FOR I = 0 TO 39: HLIN 0,39 AT\n    I: NEXT I",
+            "replacement": "190 PRINT : NEXT A: IF EF THEN FOR A = 1 TO 4500: NEXT A: GR : COLOR= 4: FOR I = 0 TO 39: HLIN 0,39 AT I: NEXT I"
+          },
+          {
+            "match": "210 POKE 49168,0: GET Z1$: IF VAL\n    (Z1$) = 0 THEN 230",
+            "replacement": "210 POKE 49168,0: GET Z1$: IF VAL (Z1$) = 0 THEN 230"
+          },
+          {
+            "match": "220 HH = VAL (Z1$) * 13:HM = 0:V\n    M = 0: COLOR= OC: PLOT C1,C2",
+            "replacement": "220 HH = VAL (Z1$) * 13:HM = 0:VM = 0: COLOR= OC: PLOT C1,C2"
+          },
+          {
+            "match": "220 HH = VAL (Z1$) * 13:HM = 0:VM = 0: COLOR= OC: PLOT C1,C2\n    : GOTO 490",
+            "replacement": "220 HH = VAL (Z1$) * 13:HM = 0:VM = 0: COLOR= OC: PLOT C1,C2: GOTO 490"
+          },
+          {
+            "match": "230 T = 0: IF ASC (Z1$) < > 8 THEN\n    260",
+            "replacement": "230 T = 0: IF ASC (Z1$) < > 8 THEN 260"
+          },
+          {
+            "match": "240 CP = CP - 1: IF CP = 0 THEN C\n    P = 16",
+            "replacement": "240 CP = CP - 1: IF CP = 0 THEN CP = 16"
+          },
+          {
+            "match": "260 IF ASC (Z1$) < > 21 THEN 2\n    10",
+            "replacement": "260 IF ASC (Z1$) < > 21 THEN 210"
+          },
+          {
+            "match": "270 CP = CP + 1: IF CP = 17 THEN\n    CP = 1",
+            "replacement": "270 CP = CP + 1: IF CP = 17 THEN CP = 1"
+          },
+          {
+            "match": "280 COLOR= OC: PLOT C1,C2: GOTO\n    300",
+            "replacement": "280 COLOR= OC: PLOT C1,C2: GOTO 300"
+          },
+          {
+            "match": "290 COLOR= 14: PLOT CS,AP: COLOR=\n    15: PLOT B1,B2:OC = SCRN( C",
+            "replacement": "290 COLOR= 14: PLOT CS,AP: COLOR= 15: PLOT B1,B2:OC = SCRN( C"
+          },
+          {
+            "match": "290 COLOR= 14: PLOT CS,AP: COLOR= 15: PLOT B1,B2:OC = SCRN( C\n    1,C2): COLOR= 6: PLOT C1,C2:",
+            "replacement": "290 COLOR= 14: PLOT CS,AP: COLOR= 15: PLOT B1,B2:OC = SCRN( C1,C2): COLOR= 6: PLOT C1,C2:"
+          },
+          {
+            "match": "290 COLOR= 14: PLOT CS,AP: COLOR= 15: PLOT B1,B2:OC = SCRN( C1,C2): COLOR= 6: PLOT C1,C2:\n    GOTO 210",
+            "replacement": "290 COLOR= 14: PLOT CS,AP: COLOR= 15: PLOT B1,B2:OC = SCRN( C1,C2): COLOR= 6: PLOT C1,C2: GOTO 210"
+          },
+          {
+            "match": "300 ON CP GOTO 310,320,330,340,3\n    50,360,370,380,390,400,410,4",
+            "replacement": "300 ON CP GOTO 310,320,330,340,350,360,370,380,390,400,410,4"
+          },
+          {
+            "match": "300 ON CP GOTO 310,320,330,340,350,360,370,380,390,400,410,4\n    20,430,440,450,460",
+            "replacement": "300 ON CP GOTO 310,320,330,340,350,360,370,380,390,400,410,420,430,440,450,460"
+          },
+          {
+            "match": "310 C1 = B1:C2 = B2 + 2:M1 = 0:M2\n    = - 1: GOTO 290",
+            "replacement": "310 C1 = B1:C2 = B2 + 2:M1 = 0:M2 = - 1: GOTO 290"
+          },
+          {
+            "match": "320 C1 = B1 + 1:M1 = - .5: GOTO\n    290",
+            "replacement": "320 C1 = B1 + 1:M1 = - .5: GOTO 290"
+          },
+          {
+            "match": "330 C1 = B1 + 2:C2 = B2 + 2:M1 =\n    - 1:M2 = - 1: GOTO 290",
+            "replacement": "330 C1 = B1 + 2:C2 = B2 + 2:M1 = - 1:M2 = - 1: GOTO 290"
+          },
+          {
+            "match": "340 C2 = B2 + 1:M2 = - .5: GOTO\n    290",
+            "replacement": "340 C2 = B2 + 1:M2 = - .5: GOTO 290"
+          },
+          {
+            "match": "370 C1 = B1 + 2:C2 = B2 - 2:M1 =\n    - 1:M2 = 1: GOTO 290",
+            "replacement": "370 C1 = B1 + 2:C2 = B2 - 2:M1 = - 1:M2 = 1: GOTO 290"
+          },
+          {
+            "match": "380 C1 = B1 + 1:M1 = - .5: GOTO\n    290",
+            "replacement": "380 C1 = B1 + 1:M1 = - .5: GOTO 290"
+          },
+          {
+            "match": "410 C1 = B1 - 2:C2 = B2 - 2:M1 =\n    1:M2 = 1: GOTO 290",
+            "replacement": "410 C1 = B1 - 2:C2 = B2 - 2:M1 = 1:M2 = 1: GOTO 290"
+          },
+          {
+            "match": "440 C2 = B2 + 1:M2 = - .5: GOTO\n    290",
+            "replacement": "440 C2 = B2 + 1:M2 = - .5: GOTO 290"
+          },
+          {
+            "match": "450 C1 = B1 - 2:C2 = B2 + 2:M1 =\n    1:M2 = - 1: GOTO 290",
+            "replacement": "450 C1 = B1 - 2:C2 = B2 + 2:M1 = 1:M2 = - 1: GOTO 290"
+          },
+          {
+            "match": "470 IF S = 1 THEN PRINT : PRINT\n    CHR$ (7); CHR$ (7); CHR$ (7",
+            "replacement": "470 IF S = 1 THEN PRINT : PRINT CHR$ (7); CHR$ (7); CHR$ (7"
+          },
+          {
+            "match": "470 IF S = 1 THEN PRINT : PRINT CHR$ (7); CHR$ (7); CHR$ (7\n    ); CHR$ (7); PRINT \"A HOLE I",
+            "replacement": "470 IF S = 1 THEN PRINT : PRINT CHR$ (7); CHR$ (7); CHR$ (7); CHR$ (7); PRINT \"A HOLE I"
+          },
+          {
+            "match": "470 IF S = 1 THEN PRINT : PRINT CHR$ (7); CHR$ (7); CHR$ (7); CHR$ (7); PRINT \"A HOLE I\n    N ONE !!!\": PRINT : PRINT : FOR",
+            "replacement": "470 IF S = 1 THEN PRINT : PRINT CHR$ (7); CHR$ (7); CHR$ (7); CHR$ (7); PRINT \"A HOLE IN ONE !!!\": PRINT : PRINT : FOR"
+          },
+          {
+            "match": "470 IF S = 1 THEN PRINT : PRINT CHR$ (7); CHR$ (7); CHR$ (7); CHR$ (7); PRINT \"A HOLE IN ONE !!!\": PRINT : PRINT : FOR\n    A = 1 TO 2000: NEXT A: RETURN",
+            "replacement": "470 IF S = 1 THEN PRINT : PRINT CHR$ (7); CHR$ (7); CHR$ (7); CHR$ (7); PRINT \"A HOLE IN ONE !!!\": PRINT : PRINT : FOR A = 1 TO 2000: NEXT A: RETURN"
+          },
+          {
+            "match": "480 PRINT \"THAT TOOK YOU \";S;\" S\n    TROKES\": PRINT : PRINT : FOR",
+            "replacement": "480 PRINT \"THAT TOOK YOU \";S;\" STROKES\": PRINT : PRINT : FOR"
+          },
+          {
+            "match": "480 PRINT \"THAT TOOK YOU \";S;\" STROKES\": PRINT : PRINT : FOR\n    A = 1 TO 2000: NEXT A: RETURN",
+            "replacement": "480 PRINT \"THAT TOOK YOU \";S;\" STROKES\": PRINT : PRINT : FOR A = 1 TO 2000: NEXT A: RETURN"
+          },
+          {
+            "match": "490 D1 = B1:D2 = B2: COLOR= 4: PLOT\n    B1,B2: IF ( ABS (M1) = .5 AND",
+            "replacement": "490 D1 = B1:D2 = B2: COLOR= 4: PLOT B1,B2: IF ( ABS (M1) = .5 AND"
+          },
+          {
+            "match": "490 D1 = B1:D2 = B2: COLOR= 4: PLOT B1,B2: IF ( ABS (M1) = .5 AND\n    HM = 1) OR ABS (M1) = 1 THEN",
+            "replacement": "490 D1 = B1:D2 = B2: COLOR= 4: PLOT B1,B2: IF ( ABS (M1) = .5 AND HM = 1) OR ABS (M1) = 1 THEN"
+          },
+          {
+            "match": "490 D1 = B1:D2 = B2: COLOR= 4: PLOT B1,B2: IF ( ABS (M1) = .5 AND HM = 1) OR ABS (M1) = 1 THEN\n    D1 = B1 + SGN (M1):HM = 0: GOTO",
+            "replacement": "490 D1 = B1:D2 = B2: COLOR= 4: PLOT B1,B2: IF ( ABS (M1) = .5 AND HM = 1) OR ABS (M1) = 1 THEN D1 = B1 + SGN (M1):HM = 0: GOTO"
+          },
+          {
+            "match": "490 D1 = B1:D2 = B2: COLOR= 4: PLOT B1,B2: IF ( ABS (M1) = .5 AND HM = 1) OR ABS (M1) = 1 THEN D1 = B1 + SGN (M1):HM = 0: GOTO\n    510",
+            "replacement": "490 D1 = B1:D2 = B2: COLOR= 4: PLOT B1,B2: IF ( ABS (M1) = .5 AND HM = 1) OR ABS (M1) = 1 THEN D1 = B1 + SGN (M1):HM = 0: GOTO 510"
+          },
+          {
+            "match": "510 T = T + 1: IF T > 4 THEN RC =\n    1: RETURN",
+            "replacement": "510 T = T + 1: IF T > 4 THEN RC = 1: RETURN"
+          },
+          {
+            "match": "520 IF SCRN( D1,B2) = 15 THEN 6\n    10",
+            "replacement": "520 IF SCRN( D1,B2) = 15 THEN 610"
+          },
+          {
+            "match": "530 COLOR= 15: PLOT D1,B2:B1 = D\n    1: IF SCRN( D1,B2) = SCRN(",
+            "replacement": "530 COLOR= 15: PLOT D1,B2:B1 = D1: IF SCRN( D1,B2) = SCRN("
+          },
+          {
+            "match": "530 COLOR= 15: PLOT D1,B2:B1 = D1: IF SCRN( D1,B2) = SCRN(\n    CS,AP) THEN S(PT) = S(PT) +",
+            "replacement": "530 COLOR= 15: PLOT D1,B2:B1 = D1: IF SCRN( D1,B2) = SCRN( CS,AP) THEN S(PT) = S(PT) +"
+          },
+          {
+            "match": "530 COLOR= 15: PLOT D1,B2:B1 = D1: IF SCRN( D1,B2) = SCRN( CS,AP) THEN S(PT) = S(PT) +\n    S - P:RC = 0: GOSUB 470: RETURN",
+            "replacement": "530 COLOR= 15: PLOT D1,B2:B1 = D1: IF SCRN( D1,B2) = SCRN( CS,AP) THEN S(PT) = S(PT) + S - P:RC = 0: GOSUB 470: RETURN"
+          },
+          {
+            "match": "540 COLOR= 4: PLOT B1,B2: IF ( ABS\n    (M2) = .5 AND VM = 1) OR ABS",
+            "replacement": "540 COLOR= 4: PLOT B1,B2: IF ( ABS (M2) = .5 AND VM = 1) OR ABS"
+          },
+          {
+            "match": "540 COLOR= 4: PLOT B1,B2: IF ( ABS (M2) = .5 AND VM = 1) OR ABS\n    (M2) = 1 THEN 560",
+            "replacement": "540 COLOR= 4: PLOT B1,B2: IF ( ABS (M2) = .5 AND VM = 1) OR ABS (M2) = 1 THEN 560"
+          },
+          {
+            "match": "570 IF SCRN( B1,D2) = 15 THEN 6\n    10",
+            "replacement": "570 IF SCRN( B1,D2) = 15 THEN 610"
+          },
+          {
+            "match": "580 COLOR= 15: PLOT B1,D2:B2 = D\n    2: IF SCRN( B1,B2) = SCRN(",
+            "replacement": "580 COLOR= 15: PLOT B1,D2:B2 = D2: IF SCRN( B1,B2) = SCRN("
+          },
+          {
+            "match": "580 COLOR= 15: PLOT B1,D2:B2 = D2: IF SCRN( B1,B2) = SCRN(\n    CS,AP) THEN S(PT) = S(PT) +",
+            "replacement": "580 COLOR= 15: PLOT B1,D2:B2 = D2: IF SCRN( B1,B2) = SCRN( CS,AP) THEN S(PT) = S(PT) +"
+          },
+          {
+            "match": "580 COLOR= 15: PLOT B1,D2:B2 = D2: IF SCRN( B1,B2) = SCRN( CS,AP) THEN S(PT) = S(PT) +\n    S - P:RC = 0: GOSUB 470: RETURN",
+            "replacement": "580 COLOR= 15: PLOT B1,D2:B2 = D2: IF SCRN( B1,B2) = SCRN( CS,AP) THEN S(PT) = S(PT) + S - P:RC = 0: GOSUB 470: RETURN"
+          },
+          {
+            "match": "590 T = 0:HH = HH - 1: IF HH < 0 THEN\n    RC = 1: RETURN",
+            "replacement": "590 T = 0:HH = HH - 1: IF HH < 0 THEN RC = 1: RETURN"
+          },
+          {
+            "match": "610 A = PEEK (SN) + PEEK (SN):H\n    H = HH - 10: IF HH < 2 AND H",
+            "replacement": "610 A = PEEK (SN) + PEEK (SN):HH = HH - 10: IF HH < 2 AND H"
+          },
+          {
+            "match": "610 A = PEEK (SN) + PEEK (SN):HH = HH - 10: IF HH < 2 AND H\n    H > - 6 THEN HH = 2",
+            "replacement": "610 A = PEEK (SN) + PEEK (SN):HH = HH - 10: IF HH < 2 AND HH > - 6 THEN HH = 2"
+          },
+          {
+            "match": "630 LS = SCRN( B1 + M2,B2 - M1) =\n    15:LF = SCRN( B1 + M1 + M2,",
+            "replacement": "630 LS = SCRN( B1 + M2,B2 - M1) = 15:LF = SCRN( B1 + M1 + M2,"
+          },
+          {
+            "match": "630 LS = SCRN( B1 + M2,B2 - M1) = 15:LF = SCRN( B1 + M1 + M2,\n    B2 + M2 - M1) = 15:RS = SCRN(",
+            "replacement": "630 LS = SCRN( B1 + M2,B2 - M1) = 15:LF = SCRN( B1 + M1 + M2,B2 + M2 - M1) = 15:RS = SCRN("
+          },
+          {
+            "match": "630 LS = SCRN( B1 + M2,B2 - M1) = 15:LF = SCRN( B1 + M1 + M2,B2 + M2 - M1) = 15:RS = SCRN(\n    B1 - M2,B2 + M1) = 15:RF = SCRN(",
+            "replacement": "630 LS = SCRN( B1 + M2,B2 - M1) = 15:LF = SCRN( B1 + M1 + M2,B2 + M2 - M1) = 15:RS = SCRN( B1 - M2,B2 + M1) = 15:RF = SCRN("
+          },
+          {
+            "match": "630 LS = SCRN( B1 + M2,B2 - M1) = 15:LF = SCRN( B1 + M1 + M2,B2 + M2 - M1) = 15:RS = SCRN( B1 - M2,B2 + M1) = 15:RF = SCRN(\n    B1 + M1 - M2,B2 + M2 + M1) =",
+            "replacement": "630 LS = SCRN( B1 + M2,B2 - M1) = 15:LF = SCRN( B1 + M1 + M2,B2 + M2 - M1) = 15:RS = SCRN( B1 - M2,B2 + M1) = 15:RF = SCRN( B1 + M1 - M2,B2 + M2 + M1) ="
+          },
+          {
+            "match": "630 LS = SCRN( B1 + M2,B2 - M1) = 15:LF = SCRN( B1 + M1 + M2,B2 + M2 - M1) = 15:RS = SCRN( B1 - M2,B2 + M1) = 15:RF = SCRN( B1 + M1 - M2,B2 + M2 + M1) =\n    15: IF LS AND NOT RS AND NOT",
+            "replacement": "630 LS = SCRN( B1 + M2,B2 - M1) = 15:LF = SCRN( B1 + M1 + M2,B2 + M2 - M1) = 15:RS = SCRN( B1 - M2,B2 + M1) = 15:RF = SCRN( B1 + M1 - M2,B2 + M2 + M1) = 15: IF LS AND NOT RS AND NOT"
+          },
+          {
+            "match": "630 LS = SCRN( B1 + M2,B2 - M1) = 15:LF = SCRN( B1 + M1 + M2,B2 + M2 - M1) = 15:RS = SCRN( B1 - M2,B2 + M1) = 15:RF = SCRN( B1 + M1 - M2,B2 + M2 + M1) = 15: IF LS AND NOT RS AND NOT\n    LF THEN A = M1:M1 = - M2:M2",
+            "replacement": "630 LS = SCRN( B1 + M2,B2 - M1) = 15:LF = SCRN( B1 + M1 + M2,B2 + M2 - M1) = 15:RS = SCRN( B1 - M2,B2 + M1) = 15:RF = SCRN( B1 + M1 - M2,B2 + M2 + M1) = 15: IF LS AND NOT RS AND NOT LF THEN A = M1:M1 = - M2:M2"
+          },
+          {
+            "match": "630 LS = SCRN( B1 + M2,B2 - M1) = 15:LF = SCRN( B1 + M1 + M2,B2 + M2 - M1) = 15:RS = SCRN( B1 - M2,B2 + M1) = 15:RF = SCRN( B1 + M1 - M2,B2 + M2 + M1) = 15: IF LS AND NOT RS AND NOT LF THEN A = M1:M1 = - M2:M2\n    = A: GOTO 490",
+            "replacement": "630 LS = SCRN( B1 + M2,B2 - M1) = 15:LF = SCRN( B1 + M1 + M2,B2 + M2 - M1) = 15:RS = SCRN( B1 - M2,B2 + M1) = 15:RF = SCRN( B1 + M1 - M2,B2 + M2 + M1) = 15: IF LS AND NOT RS AND NOT LF THEN A = M1:M1 = - M2:M2 = A: GOTO 490"
+          },
+          {
+            "match": "640 IF RS AND NOT LS AND NOT R\n    F THEN A = M1:M1 = M2:M2 = -",
+            "replacement": "640 IF RS AND NOT LS AND NOT RF THEN A = M1:M1 = M2:M2 = -"
+          },
+          {
+            "match": "640 IF RS AND NOT LS AND NOT RF THEN A = M1:M1 = M2:M2 = -\n    A: GOTO 490",
+            "replacement": "640 IF RS AND NOT LS AND NOT RF THEN A = M1:M1 = M2:M2 = - A: GOTO 490"
+          },
+          {
+            "match": "650 M1 = - M1:M2 = -.M2: GOTO 4\n    90",
+            "replacement": "650 M1 = - M1:M2 = -.M2: GOTO 490"
+          },
+          {
+            "match": "660 N1 = SGN (M1):N2 = SGN (M2)\n    :Q1 = N1 * N2 > 0:Q2 = NOT",
+            "replacement": "660 N1 = SGN (M1):N2 = SGN (M2):Q1 = N1 * N2 > 0:Q2 = NOT"
+          },
+          {
+            "match": "660 N1 = SGN (M1):N2 = SGN (M2):Q1 = N1 * N2 > 0:Q2 = NOT\n    Q1:LS = SCRN( B1 + Q1 * N1,",
+            "replacement": "660 N1 = SGN (M1):N2 = SGN (M2):Q1 = N1 * N2 > 0:Q2 = NOT Q1:LS = SCRN( B1 + Q1 * N1,"
+          },
+          {
+            "match": "660 N1 = SGN (M1):N2 = SGN (M2):Q1 = N1 * N2 > 0:Q2 = NOT Q1:LS = SCRN( B1 + Q1 * N1,\n    B2 + Q2 * N2) = 15:RS = SCRN(",
+            "replacement": "660 N1 = SGN (M1):N2 = SGN (M2):Q1 = N1 * N2 > 0:Q2 = NOT Q1:LS = SCRN( B1 + Q1 * N1,B2 + Q2 * N2) = 15:RS = SCRN("
+          },
+          {
+            "match": "660 N1 = SGN (M1):N2 = SGN (M2):Q1 = N1 * N2 > 0:Q2 = NOT Q1:LS = SCRN( B1 + Q1 * N1,B2 + Q2 * N2) = 15:RS = SCRN(\n    B1 + Q2 * N1,B2 + Q1 * N2) =",
+            "replacement": "660 N1 = SGN (M1):N2 = SGN (M2):Q1 = N1 * N2 > 0:Q2 = NOT Q1:LS = SCRN( B1 + Q1 * N1,B2 + Q2 * N2) = 15:RS = SCRN( B1 + Q2 * N1,B2 + Q1 * N2) ="
+          },
+          {
+            "match": "660 N1 = SGN (M1):N2 = SGN (M2):Q1 = N1 * N2 > 0:Q2 = NOT Q1:LS = SCRN( B1 + Q1 * N1,B2 + Q2 * N2) = 15:RS = SCRN( B1 + Q2 * N1,B2 + Q1 * N2) =\n    15",
+            "replacement": "660 N1 = SGN (M1):N2 = SGN (M2):Q1 = N1 * N2 > 0:Q2 = NOT Q1:LS = SCRN( B1 + Q1 * N1,B2 + Q2 * N2) = 15:RS = SCRN( B1 + Q2 * N1,B2 + Q1 * N2) = 15"
+          },
+          {
+            "match": "670 IF LS AND NOT RS THEN M1 =\n    M1 * Q2 - M1 * Q1:M2 = M2 *",
+            "replacement": "670 IF LS AND NOT RS THEN M1 = M1 * Q2 - M1 * Q1:M2 = M2 *"
+          },
+          {
+            "match": "670 IF LS AND NOT RS THEN M1 = M1 * Q2 - M1 * Q1:M2 = M2 *\n    Q1 - M2 * Q2: GOTO 490",
+            "replacement": "670 IF LS AND NOT RS THEN M1 = M1 * Q2 - M1 * Q1:M2 = M2 * Q1 - M2 * Q2: GOTO 490"
+          },
+          {
+            "match": "680 IF RS AND NOT LS THEN M1 =\n    M1 * Q1 - M1 * Q2:M2 = M2 *",
+            "replacement": "680 IF RS AND NOT LS THEN M1 = M1 * Q1 - M1 * Q2:M2 = M2 *"
+          },
+          {
+            "match": "680 IF RS AND NOT LS THEN M1 = M1 * Q1 - M1 * Q2:M2 = M2 *\n    Q2 - M2 * Q1: GOTO 490",
+            "replacement": "680 IF RS AND NOT LS THEN M1 = M1 * Q1 - M1 * Q2:M2 = M2 * Q2 - M2 * Q1: GOTO 490"
+          },
+          {
+            "match": "690 A = M1:M1 = - SGN (M1) * ABS\n    (M2):M2 = - SGN (M2) * ABS",
+            "replacement": "690 A = M1:M1 = - SGN (M1) * ABS (M2):M2 = - SGN (M2) * ABS"
+          },
+          {
+            "match": "690 A = M1:M1 = - SGN (M1) * ABS (M2):M2 = - SGN (M2) * ABS\n    (A): IF SCRN( B1 + M1,B2 +",
+            "replacement": "690 A = M1:M1 = - SGN (M1) * ABS (M2):M2 = - SGN (M2) * ABS (A): IF SCRN( B1 + M1,B2 +"
+          },
+          {
+            "match": "690 A = M1:M1 = - SGN (M1) * ABS (M2):M2 = - SGN (M2) * ABS (A): IF SCRN( B1 + M1,B2 +\n    M2) = 15 THEN M1 = SGN (M1)",
+            "replacement": "690 A = M1:M1 = - SGN (M1) * ABS (M2):M2 = - SGN (M2) * ABS (A): IF SCRN( B1 + M1,B2 + M2) = 15 THEN M1 = SGN (M1)"
+          },
+          {
+            "match": "690 A = M1:M1 = - SGN (M1) * ABS (M2):M2 = - SGN (M2) * ABS (A): IF SCRN( B1 + M1,B2 + M2) = 15 THEN M1 = SGN (M1)\n    :M2 = SGN (M2):B1 = B1 - M2",
+            "replacement": "690 A = M1:M1 = - SGN (M1) * ABS (M2):M2 = - SGN (M2) * ABS (A): IF SCRN( B1 + M1,B2 + M2) = 15 THEN M1 = SGN (M1):M2 = SGN (M2):B1 = B1 - M2"
+          },
+          {
+            "match": "690 A = M1:M1 = - SGN (M1) * ABS (M2):M2 = - SGN (M2) * ABS (A): IF SCRN( B1 + M1,B2 + M2) = 15 THEN M1 = SGN (M1):M2 = SGN (M2):B1 = B1 - M2\n    :B2 = B2 - M1",
+            "replacement": "690 A = M1:M1 = - SGN (M1) * ABS (M2):M2 = - SGN (M2) * ABS (A): IF SCRN( B1 + M1,B2 + M2) = 15 THEN M1 = SGN (M1):M2 = SGN (M2):B1 = B1 - M2:B2 = B2 - M1"
+          },
+          {
+            "match": "710 HOME : GR : COLOR= 4: FOR I =\n    0 TO 39: HLIN 0,39 AT I: NEXT",
+            "replacement": "710 HOME : GR : COLOR= 4: FOR I = 0 TO 39: HLIN 0,39 AT I: NEXT"
+          },
+          {
+            "match": "710 HOME : GR : COLOR= 4: FOR I = 0 TO 39: HLIN 0,39 AT I: NEXT\n    I",
+            "replacement": "710 HOME : GR : COLOR= 4: FOR I = 0 TO 39: HLIN 0,39 AT I: NEXT I"
+          },
+          {
+            "match": "720 COLOR= 15: HLIN 20,10 AT 5: VLIN\n    5,37 AT 20: HLIN 20,10 AT 37",
+            "replacement": "720 COLOR= 15: HLIN 20,10 AT 5: VLIN 5,37 AT 20: HLIN 20,10 AT 37"
+          },
+          {
+            "match": "720 COLOR= 15: HLIN 20,10 AT 5: VLIN 5,37 AT 20: HLIN 20,10 AT 37\n    : VLIN 37,5 AT 10:P = 2:CS =",
+            "replacement": "720 COLOR= 15: HLIN 20,10 AT 5: VLIN 5,37 AT 20: HLIN 20,10 AT 37: VLIN 37,5 AT 10:P = 2:CS ="
+          },
+          {
+            "match": "720 COLOR= 15: HLIN 20,10 AT 5: VLIN 5,37 AT 20: HLIN 20,10 AT 37: VLIN 37,5 AT 10:P = 2:CS =\n    15:AP = 8: COLOR= 13: PLOT C",
+            "replacement": "720 COLOR= 15: HLIN 20,10 AT 5: VLIN 5,37 AT 20: HLIN 20,10 AT 37: VLIN 37,5 AT 10:P = 2:CS = 15:AP = 8: COLOR= 13: PLOT C"
+          },
+          {
+            "match": "720 COLOR= 15: HLIN 20,10 AT 5: VLIN 5,37 AT 20: HLIN 20,10 AT 37: VLIN 37,5 AT 10:P = 2:CS = 15:AP = 8: COLOR= 13: PLOT C\n    S,AP",
+            "replacement": "720 COLOR= 15: HLIN 20,10 AT 5: VLIN 5,37 AT 20: HLIN 20,10 AT 37: VLIN 37,5 AT 10:P = 2:CS = 15:AP = 8: COLOR= 13: PLOT CS,AP"
+          },
+          {
+            "match": "730 FOR PT = 1 TO NP: HOME : PRINT\n    \"HOLE #1   PAR 2\": PRINT : PRINT",
+            "replacement": "730 FOR PT = 1 TO NP: HOME : PRINT \"HOLE #1   PAR 2\": PRINT : PRINT"
+          },
+          {
+            "match": "730 FOR PT = 1 TO NP: HOME : PRINT \"HOLE #1   PAR 2\": PRINT : PRINT\n    Z$(PT);\"'S TURN\":S = 1:B1 =",
+            "replacement": "730 FOR PT = 1 TO NP: HOME : PRINT \"HOLE #1   PAR 2\": PRINT : PRINT Z$(PT);\"'S TURN\":S = 1:B1 ="
+          },
+          {
+            "match": "730 FOR PT = 1 TO NP: HOME : PRINT \"HOLE #1   PAR 2\": PRINT : PRINT Z$(PT);\"'S TURN\":S = 1:B1 =\n    INT ( RND (1) * 7) + 13:B2 =",
+            "replacement": "730 FOR PT = 1 TO NP: HOME : PRINT \"HOLE #1   PAR 2\": PRINT : PRINT Z$(PT);\"'S TURN\":S = 1:B1 = INT ( RND (1) * 7) + 13:B2 ="
+          },
+          {
+            "match": "730 FOR PT = 1 TO NP: HOME : PRINT \"HOLE #1   PAR 2\": PRINT : PRINT Z$(PT);\"'S TURN\":S = 1:B1 = INT ( RND (1) * 7) + 13:B2 =\n    35: COLOR= 15: PLOT B1,B2:CP",
+            "replacement": "730 FOR PT = 1 TO NP: HOME : PRINT \"HOLE #1   PAR 2\": PRINT : PRINT Z$(PT);\"'S TURN\":S = 1:B1 = INT ( RND (1) * 7) + 13:B2 = 35: COLOR= 15: PLOT B1,B2:CP"
+          },
+          {
+            "match": "730 FOR PT = 1 TO NP: HOME : PRINT \"HOLE #1   PAR 2\": PRINT : PRINT Z$(PT);\"'S TURN\":S = 1:B1 = INT ( RND (1) * 7) + 13:B2 = 35: COLOR= 15: PLOT B1,B2:CP\n    = 1",
+            "replacement": "730 FOR PT = 1 TO NP: HOME : PRINT \"HOLE #1   PAR 2\": PRINT : PRINT Z$(PT);\"'S TURN\":S = 1:B1 = INT ( RND (1) * 7) + 13:B2 = 35: COLOR= 15: PLOT B1,B2:CP = 1"
+          },
+          {
+            "match": "750 IF RC THEN S = S + 1:CP = 1:\n    GOSUB 300: GOTO 750",
+            "replacement": "750 IF RC THEN S = S + 1:CP = 1: GOSUB 300: GOTO 750"
+          },
+          {
+            "match": "770 GOSUB 140: COLOR= 15:Y = 12:\n    VLIN 35,12 AT 4: FOR X = 4 TO",
+            "replacement": "770 GOSUB 140: COLOR= 15:Y = 12: VLIN 35,12 AT 4: FOR X = 4 TO"
+          },
+          {
+            "match": "770 GOSUB 140: COLOR= 15:Y = 12: VLIN 35,12 AT 4: FOR X = 4 TO\n    13:Y = Y - 1: PLOT X,Y: NEXT",
+            "replacement": "770 GOSUB 140: COLOR= 15:Y = 12: VLIN 35,12 AT 4: FOR X = 4 TO 13:Y = Y - 1: PLOT X,Y: NEXT"
+          },
+          {
+            "match": "770 GOSUB 140: COLOR= 15:Y = 12: VLIN 35,12 AT 4: FOR X = 4 TO 13:Y = Y - 1: PLOT X,Y: NEXT\n    X: HLIN 13,25 AT 2: VLIN 2,1",
+            "replacement": "770 GOSUB 140: COLOR= 15:Y = 12: VLIN 35,12 AT 4: FOR X = 4 TO 13:Y = Y - 1: PLOT X,Y: NEXT X: HLIN 13,25 AT 2: VLIN 2,1"
+          },
+          {
+            "match": "770 GOSUB 140: COLOR= 15:Y = 12: VLIN 35,12 AT 4: FOR X = 4 TO 13:Y = Y - 1: PLOT X,Y: NEXT X: HLIN 13,25 AT 2: VLIN 2,1\n    6 AT 25: HLIN 25,14 AT 16: VLIN",
+            "replacement": "770 GOSUB 140: COLOR= 15:Y = 12: VLIN 35,12 AT 4: FOR X = 4 TO 13:Y = Y - 1: PLOT X,Y: NEXT X: HLIN 13,25 AT 2: VLIN 2,16 AT 25: HLIN 25,14 AT 16: VLIN"
+          },
+          {
+            "match": "770 GOSUB 140: COLOR= 15:Y = 12: VLIN 35,12 AT 4: FOR X = 4 TO 13:Y = Y - 1: PLOT X,Y: NEXT X: HLIN 13,25 AT 2: VLIN 2,16 AT 25: HLIN 25,14 AT 16: VLIN\n    16,35 AT 14: HLIN 14,4 AT 35",
+            "replacement": "770 GOSUB 140: COLOR= 15:Y = 12: VLIN 35,12 AT 4: FOR X = 4 TO 13:Y = Y - 1: PLOT X,Y: NEXT X: HLIN 13,25 AT 2: VLIN 2,16 AT 25: HLIN 25,14 AT 16: VLIN 16,35 AT 14: HLIN 14,4 AT 35"
+          },
+          {
+            "match": "780 P = 2:CS = 22:AP = 10: COLOR=\n    13: PLOT CS,AP: FOR PT = 1 TO",
+            "replacement": "780 P = 2:CS = 22:AP = 10: COLOR= 13: PLOT CS,AP: FOR PT = 1 TO"
+          },
+          {
+            "match": "780 P = 2:CS = 22:AP = 10: COLOR= 13: PLOT CS,AP: FOR PT = 1 TO\n    NP: HOME : PRINT \"HOLE #2",
+            "replacement": "780 P = 2:CS = 22:AP = 10: COLOR= 13: PLOT CS,AP: FOR PT = 1 TO NP: HOME : PRINT \"HOLE #2"
+          },
+          {
+            "match": "    PAR 2\": PRINT :S = 1: PRINT\n    Z$(PT);\"'S TURN\":B1 = INT (",
+            "replacement": "    PAR 2\": PRINT :S = 1: PRINT Z$(PT);\"'S TURN\":B1 = INT ("
+          },
+          {
+            "match": "    PAR 2\": PRINT :S = 1: PRINT Z$(PT);\"'S TURN\":B1 = INT (\n    RND (1) * 7) + 5:B2 = 33: COLOR=",
+            "replacement": "    PAR 2\": PRINT :S = 1: PRINT Z$(PT);\"'S TURN\":B1 = INT ( RND (1) * 7) + 5:B2 = 33: COLOR="
+          },
+          {
+            "match": "    PAR 2\": PRINT :S = 1: PRINT Z$(PT);\"'S TURN\":B1 = INT ( RND (1) * 7) + 5:B2 = 33: COLOR=\n    15: PLOT B1,B2:CP = 1: GOSUB",
+            "replacement": "    PAR 2\": PRINT :S = 1: PRINT Z$(PT);\"'S TURN\":B1 = INT ( RND (1) * 7) + 5:B2 = 33: COLOR= 15: PLOT B1,B2:CP = 1: GOSUB"
+          },
+          {
+            "match": "    PAR 2\": PRINT :S = 1: PRINT Z$(PT);\"'S TURN\":B1 = INT ( RND (1) * 7) + 5:B2 = 33: COLOR= 15: PLOT B1,B2:CP = 1: GOSUB\n    300",
+            "replacement": "    PAR 2\": PRINT :S = 1: PRINT Z$(PT);\"'S TURN\":B1 = INT ( RND (1) * 7) + 5:B2 = 33: COLOR= 15: PLOT B1,B2:CP = 1: GOSUB 300"
+          },
+          {
+            "match": "790 IF RC THEN S = S + 1:CP = 1:\n    GOSUB 300: GOTO 790",
+            "replacement": "790 IF RC THEN S = S + 1:CP = 1: GOSUB 300: GOTO 790"
+          },
+          {
+            "match": "810 GOSUB 140: COLOR= 15:Y = 15:\n    HLIN 3,30 AT 35: VLIN 35,15",
+            "replacement": "810 GOSUB 140: COLOR= 15:Y = 15: HLIN 3,30 AT 35: VLIN 35,15"
+          },
+          {
+            "match": "810 GOSUB 140: COLOR= 15:Y = 15: HLIN 3,30 AT 35: VLIN 35,15\n    AT 30: FOR X = 30 TO 22 STEP",
+            "replacement": "810 GOSUB 140: COLOR= 15:Y = 15: HLIN 3,30 AT 35: VLIN 35,15 AT 30: FOR X = 30 TO 22 STEP"
+          },
+          {
+            "match": "810 GOSUB 140: COLOR= 15:Y = 15: HLIN 3,30 AT 35: VLIN 35,15 AT 30: FOR X = 30 TO 22 STEP\n    - 1:Y = Y - 1: PLOT X,Y: NEXT",
+            "replacement": "810 GOSUB 140: COLOR= 15:Y = 15: HLIN 3,30 AT 35: VLIN 35,15 AT 30: FOR X = 30 TO 22 STEP - 1:Y = Y - 1: PLOT X,Y: NEXT"
+          },
+          {
+            "match": "810 GOSUB 140: COLOR= 15:Y = 15: HLIN 3,30 AT 35: VLIN 35,15 AT 30: FOR X = 30 TO 22 STEP - 1:Y = Y - 1: PLOT X,Y: NEXT\n    X: HLIN 21,12 AT 6:Y = 5: FOR",
+            "replacement": "810 GOSUB 140: COLOR= 15:Y = 15: HLIN 3,30 AT 35: VLIN 35,15 AT 30: FOR X = 30 TO 22 STEP - 1:Y = Y - 1: PLOT X,Y: NEXT X: HLIN 21,12 AT 6:Y = 5: FOR"
+          },
+          {
+            "match": "810 GOSUB 140: COLOR= 15:Y = 15: HLIN 3,30 AT 35: VLIN 35,15 AT 30: FOR X = 30 TO 22 STEP - 1:Y = Y - 1: PLOT X,Y: NEXT X: HLIN 21,12 AT 6:Y = 5: FOR\n    X = 12 TO 3 STEP - 1:Y = Y +",
+            "replacement": "810 GOSUB 140: COLOR= 15:Y = 15: HLIN 3,30 AT 35: VLIN 35,15 AT 30: FOR X = 30 TO 22 STEP - 1:Y = Y - 1: PLOT X,Y: NEXT X: HLIN 21,12 AT 6:Y = 5: FOR X = 12 TO 3 STEP - 1:Y = Y +"
+          },
+          {
+            "match": "810 GOSUB 140: COLOR= 15:Y = 15: HLIN 3,30 AT 35: VLIN 35,15 AT 30: FOR X = 30 TO 22 STEP - 1:Y = Y - 1: PLOT X,Y: NEXT X: HLIN 21,12 AT 6:Y = 5: FOR X = 12 TO 3 STEP - 1:Y = Y +\n    1: PLOT X,Y: NEXT X",
+            "replacement": "810 GOSUB 140: COLOR= 15:Y = 15: HLIN 3,30 AT 35: VLIN 35,15 AT 30: FOR X = 30 TO 22 STEP - 1:Y = Y - 1: PLOT X,Y: NEXT X: HLIN 21,12 AT 6:Y = 5: FOR X = 12 TO 3 STEP - 1:Y = Y + 1: PLOT X,Y: NEXT X"
+          },
+          {
+            "match": "820 VLIN 35,15 AT 3: VLIN 35,18 AT\n    17:CS = 23:AP = 30: COLOR= 1",
+            "replacement": "820 VLIN 35,15 AT 3: VLIN 35,18 AT 17:CS = 23:AP = 30: COLOR= 1"
+          },
+          {
+            "match": "820 VLIN 35,15 AT 3: VLIN 35,18 AT 17:CS = 23:AP = 30: COLOR= 1\n    3: PLOT CS,AP:P = 2: FOR PT =",
+            "replacement": "820 VLIN 35,15 AT 3: VLIN 35,18 AT 17:CS = 23:AP = 30: COLOR= 13: PLOT CS,AP:P = 2: FOR PT ="
+          },
+          {
+            "match": "820 VLIN 35,15 AT 3: VLIN 35,18 AT 17:CS = 23:AP = 30: COLOR= 13: PLOT CS,AP:P = 2: FOR PT =\n    1 TO NP: HOME : PRINT \"HOLE",
+            "replacement": "820 VLIN 35,15 AT 3: VLIN 35,18 AT 17:CS = 23:AP = 30: COLOR= 13: PLOT CS,AP:P = 2: FOR PT = 1 TO NP: HOME : PRINT \"HOLE"
+          },
+          {
+            "match": "820 VLIN 35,15 AT 3: VLIN 35,18 AT 17:CS = 23:AP = 30: COLOR= 13: PLOT CS,AP:P = 2: FOR PT = 1 TO NP: HOME : PRINT \"HOLE\n    #3   PAR 2\": PRINT :S = 1: PRINT",
+            "replacement": "820 VLIN 35,15 AT 3: VLIN 35,18 AT 17:CS = 23:AP = 30: COLOR= 13: PLOT CS,AP:P = 2: FOR PT = 1 TO NP: HOME : PRINT \"HOLE #3   PAR 2\": PRINT :S = 1: PRINT"
+          },
+          {
+            "match": "820 VLIN 35,15 AT 3: VLIN 35,18 AT 17:CS = 23:AP = 30: COLOR= 13: PLOT CS,AP:P = 2: FOR PT = 1 TO NP: HOME : PRINT \"HOLE #3   PAR 2\": PRINT :S = 1: PRINT\n    Z$(PT);\"'S TURN\":B1 = INT (",
+            "replacement": "820 VLIN 35,15 AT 3: VLIN 35,18 AT 17:CS = 23:AP = 30: COLOR= 13: PLOT CS,AP:P = 2: FOR PT = 1 TO NP: HOME : PRINT \"HOLE #3   PAR 2\": PRINT :S = 1: PRINT Z$(PT);\"'S TURN\":B1 = INT ("
+          },
+          {
+            "match": "820 VLIN 35,15 AT 3: VLIN 35,18 AT 17:CS = 23:AP = 30: COLOR= 13: PLOT CS,AP:P = 2: FOR PT = 1 TO NP: HOME : PRINT \"HOLE #3   PAR 2\": PRINT :S = 1: PRINT Z$(PT);\"'S TURN\":B1 = INT (\n    RND (1) * 11) + 5:B2 = 33: COLOR=",
+            "replacement": "820 VLIN 35,15 AT 3: VLIN 35,18 AT 17:CS = 23:AP = 30: COLOR= 13: PLOT CS,AP:P = 2: FOR PT = 1 TO NP: HOME : PRINT \"HOLE #3   PAR 2\": PRINT :S = 1: PRINT Z$(PT);\"'S TURN\":B1 = INT ( RND (1) * 11) + 5:B2 = 33: COLOR="
+          },
+          {
+            "match": "820 VLIN 35,15 AT 3: VLIN 35,18 AT 17:CS = 23:AP = 30: COLOR= 13: PLOT CS,AP:P = 2: FOR PT = 1 TO NP: HOME : PRINT \"HOLE #3   PAR 2\": PRINT :S = 1: PRINT Z$(PT);\"'S TURN\":B1 = INT ( RND (1) * 11) + 5:B2 = 33: COLOR=\n    15: PLOT B1,B2:CP = 1: GOSUB 300",
+            "replacement": "820 VLIN 35,15 AT 3: VLIN 35,18 AT 17:CS = 23:AP = 30: COLOR= 13: PLOT CS,AP:P = 2: FOR PT = 1 TO NP: HOME : PRINT \"HOLE #3   PAR 2\": PRINT :S = 1: PRINT Z$(PT);\"'S TURN\":B1 = INT ( RND (1) * 11) + 5:B2 = 33: COLOR= 15: PLOT B1,B2:CP = 1: GOSUB 300"
+          },
+          {
+            "match": "830 IF RC THEN S = S + 1:CP = 1:\n    GOSUB 300: GOTO 830",
+            "replacement": "830 IF RC THEN S = S + 1:CP = 1: GOSUB 300: GOTO 830"
+          },
+          {
+            "match": "850 GOSUB 140: COLOR= 15:Y = 11:\n    VLIN 35,11 AT 3: FOR X = 3 TO",
+            "replacement": "850 GOSUB 140: COLOR= 15:Y = 11: VLIN 35,11 AT 3: FOR X = 3 TO"
+          },
+          {
+            "match": "850 GOSUB 140: COLOR= 15:Y = 11: VLIN 35,11 AT 3: FOR X = 3 TO\n    10:Y = Y - 1: PLOT X,Y: NEXT",
+            "replacement": "850 GOSUB 140: COLOR= 15:Y = 11: VLIN 35,11 AT 3: FOR X = 3 TO 10:Y = Y - 1: PLOT X,Y: NEXT"
+          },
+          {
+            "match": "850 GOSUB 140: COLOR= 15:Y = 11: VLIN 35,11 AT 3: FOR X = 3 TO 10:Y = Y - 1: PLOT X,Y: NEXT\n    X: HLIN 10,24 AT 3:Y = 3: FOR",
+            "replacement": "850 GOSUB 140: COLOR= 15:Y = 11: VLIN 35,11 AT 3: FOR X = 3 TO 10:Y = Y - 1: PLOT X,Y: NEXT X: HLIN 10,24 AT 3:Y = 3: FOR"
+          },
+          {
+            "match": "850 GOSUB 140: COLOR= 15:Y = 11: VLIN 35,11 AT 3: FOR X = 3 TO 10:Y = Y - 1: PLOT X,Y: NEXT X: HLIN 10,24 AT 3:Y = 3: FOR\n    X = 25 TO 32:Y = Y + 1: PLOT",
+            "replacement": "850 GOSUB 140: COLOR= 15:Y = 11: VLIN 35,11 AT 3: FOR X = 3 TO 10:Y = Y - 1: PLOT X,Y: NEXT X: HLIN 10,24 AT 3:Y = 3: FOR X = 25 TO 32:Y = Y + 1: PLOT"
+          },
+          {
+            "match": "850 GOSUB 140: COLOR= 15:Y = 11: VLIN 35,11 AT 3: FOR X = 3 TO 10:Y = Y - 1: PLOT X,Y: NEXT X: HLIN 10,24 AT 3:Y = 3: FOR X = 25 TO 32:Y = Y + 1: PLOT\n    X,Y: NEXT X: VLIN 12,20 AT 3",
+            "replacement": "850 GOSUB 140: COLOR= 15:Y = 11: VLIN 35,11 AT 3: FOR X = 3 TO 10:Y = Y - 1: PLOT X,Y: NEXT X: HLIN 10,24 AT 3:Y = 3: FOR X = 25 TO 32:Y = Y + 1: PLOT X,Y: NEXT X: VLIN 12,20 AT 3"
+          },
+          {
+            "match": "850 GOSUB 140: COLOR= 15:Y = 11: VLIN 35,11 AT 3: FOR X = 3 TO 10:Y = Y - 1: PLOT X,Y: NEXT X: HLIN 10,24 AT 3:Y = 3: FOR X = 25 TO 32:Y = Y + 1: PLOT X,Y: NEXT X: VLIN 12,20 AT 3\n    2",
+            "replacement": "850 GOSUB 140: COLOR= 15:Y = 11: VLIN 35,11 AT 3: FOR X = 3 TO 10:Y = Y - 1: PLOT X,Y: NEXT X: HLIN 10,24 AT 3:Y = 3: FOR X = 25 TO 32:Y = Y + 1: PLOT X,Y: NEXT X: VLIN 12,20 AT 32"
+          },
+          {
+            "match": "860 Y = 20: FOR X = 32 TO 25 STEP\n    - 1:Y = Y + 1: PLOT X,Y: NEXT",
+            "replacement": "860 Y = 20: FOR X = 32 TO 25 STEP - 1:Y = Y + 1: PLOT X,Y: NEXT"
+          },
+          {
+            "match": "860 Y = 20: FOR X = 32 TO 25 STEP - 1:Y = Y + 1: PLOT X,Y: NEXT\n    X: HLIN 24,20 AT 28: FOR X =",
+            "replacement": "860 Y = 20: FOR X = 32 TO 25 STEP - 1:Y = Y + 1: PLOT X,Y: NEXT X: HLIN 24,20 AT 28: FOR X ="
+          },
+          {
+            "match": "860 Y = 20: FOR X = 32 TO 25 STEP - 1:Y = Y + 1: PLOT X,Y: NEXT X: HLIN 24,20 AT 28: FOR X =\n    19 TO 12 STEP - 1:Y = Y - 1",
+            "replacement": "860 Y = 20: FOR X = 32 TO 25 STEP - 1:Y = Y + 1: PLOT X,Y: NEXT X: HLIN 24,20 AT 28: FOR X = 19 TO 12 STEP - 1:Y = Y - 1"
+          },
+          {
+            "match": "860 Y = 20: FOR X = 32 TO 25 STEP - 1:Y = Y + 1: PLOT X,Y: NEXT X: HLIN 24,20 AT 28: FOR X = 19 TO 12 STEP - 1:Y = Y - 1\n    : PLOT X,Y: NEXT X: HLIN 3,1",
+            "replacement": "860 Y = 20: FOR X = 32 TO 25 STEP - 1:Y = Y + 1: PLOT X,Y: NEXT X: HLIN 24,20 AT 28: FOR X = 19 TO 12 STEP - 1:Y = Y - 1: PLOT X,Y: NEXT X: HLIN 3,1"
+          },
+          {
+            "match": "860 Y = 20: FOR X = 32 TO 25 STEP - 1:Y = Y + 1: PLOT X,Y: NEXT X: HLIN 24,20 AT 28: FOR X = 19 TO 12 STEP - 1:Y = Y - 1: PLOT X,Y: NEXT X: HLIN 3,1\n    2 AT 35",
+            "replacement": "860 Y = 20: FOR X = 32 TO 25 STEP - 1:Y = Y + 1: PLOT X,Y: NEXT X: HLIN 24,20 AT 28: FOR X = 19 TO 12 STEP - 1:Y = Y - 1: PLOT X,Y: NEXT X: HLIN 3,12 AT 35"
+          },
+          {
+            "match": "870 VLIN 35,12 AT 12: HLIN 12,22\n    AT 12: VLIN 12,18 AT 22",
+            "replacement": "870 VLIN 35,12 AT 12: HLIN 12,22 AT 12: VLIN 12,18 AT 22"
+          },
+          {
+            "match": "880 CS = 17:AP = 15: COLOR= 13: PLOT\n    CS,AP:P = 3: FOR PT = 1 TO N",
+            "replacement": "880 CS = 17:AP = 15: COLOR= 13: PLOT CS,AP:P = 3: FOR PT = 1 TO N"
+          },
+          {
+            "match": "880 CS = 17:AP = 15: COLOR= 13: PLOT CS,AP:P = 3: FOR PT = 1 TO N\n    P: HOME : PRINT \"HOLE #4   P",
+            "replacement": "880 CS = 17:AP = 15: COLOR= 13: PLOT CS,AP:P = 3: FOR PT = 1 TO NP: HOME : PRINT \"HOLE #4   P"
+          },
+          {
+            "match": "880 CS = 17:AP = 15: COLOR= 13: PLOT CS,AP:P = 3: FOR PT = 1 TO NP: HOME : PRINT \"HOLE #4   P\n    AR 3\": PRINT :S = 1: PRINT Z",
+            "replacement": "880 CS = 17:AP = 15: COLOR= 13: PLOT CS,AP:P = 3: FOR PT = 1 TO NP: HOME : PRINT \"HOLE #4   PAR 3\": PRINT :S = 1: PRINT Z"
+          },
+          {
+            "match": "880 CS = 17:AP = 15: COLOR= 13: PLOT CS,AP:P = 3: FOR PT = 1 TO NP: HOME : PRINT \"HOLE #4   PAR 3\": PRINT :S = 1: PRINT Z\n    $(PT);\"'S TURN\":B1 = INT ( RND",
+            "replacement": "880 CS = 17:AP = 15: COLOR= 13: PLOT CS,AP:P = 3: FOR PT = 1 TO NP: HOME : PRINT \"HOLE #4   PAR 3\": PRINT :S = 1: PRINT Z$(PT);\"'S TURN\":B1 = INT ( RND"
+          },
+          {
+            "match": "880 CS = 17:AP = 15: COLOR= 13: PLOT CS,AP:P = 3: FOR PT = 1 TO NP: HOME : PRINT \"HOLE #4   PAR 3\": PRINT :S = 1: PRINT Z$(PT);\"'S TURN\":B1 = INT ( RND\n    (1) * 7) + 4:B2 = 33: COLOR=",
+            "replacement": "880 CS = 17:AP = 15: COLOR= 13: PLOT CS,AP:P = 3: FOR PT = 1 TO NP: HOME : PRINT \"HOLE #4   PAR 3\": PRINT :S = 1: PRINT Z$(PT);\"'S TURN\":B1 = INT ( RND (1) * 7) + 4:B2 = 33: COLOR="
+          },
+          {
+            "match": "880 CS = 17:AP = 15: COLOR= 13: PLOT CS,AP:P = 3: FOR PT = 1 TO NP: HOME : PRINT \"HOLE #4   PAR 3\": PRINT :S = 1: PRINT Z$(PT);\"'S TURN\":B1 = INT ( RND (1) * 7) + 4:B2 = 33: COLOR=\n    15: PLOT B1,B2:CP = 1: GOSUB",
+            "replacement": "880 CS = 17:AP = 15: COLOR= 13: PLOT CS,AP:P = 3: FOR PT = 1 TO NP: HOME : PRINT \"HOLE #4   PAR 3\": PRINT :S = 1: PRINT Z$(PT);\"'S TURN\":B1 = INT ( RND (1) * 7) + 4:B2 = 33: COLOR= 15: PLOT B1,B2:CP = 1: GOSUB"
+          },
+          {
+            "match": "880 CS = 17:AP = 15: COLOR= 13: PLOT CS,AP:P = 3: FOR PT = 1 TO NP: HOME : PRINT \"HOLE #4   PAR 3\": PRINT :S = 1: PRINT Z$(PT);\"'S TURN\":B1 = INT ( RND (1) * 7) + 4:B2 = 33: COLOR= 15: PLOT B1,B2:CP = 1: GOSUB\n    300",
+            "replacement": "880 CS = 17:AP = 15: COLOR= 13: PLOT CS,AP:P = 3: FOR PT = 1 TO NP: HOME : PRINT \"HOLE #4   PAR 3\": PRINT :S = 1: PRINT Z$(PT);\"'S TURN\":B1 = INT ( RND (1) * 7) + 4:B2 = 33: COLOR= 15: PLOT B1,B2:CP = 1: GOSUB 300"
+          },
+          {
+            "match": "890 IF RC THEN S = S + 1:CP = 1:\n    GOSUB 300: GOTO 890",
+            "replacement": "890 IF RC THEN S = S + 1:CP = 1: GOSUB 300: GOTO 890"
+          },
+          {
+            "match": "910 GOSUB 140: COLOR= 15: HLIN 1\n    8,28 AT 35: VLIN 35,10 AT 28",
+            "replacement": "910 GOSUB 140: COLOR= 15: HLIN 18,28 AT 35: VLIN 35,10 AT 28"
+          },
+          {
+            "match": "910 GOSUB 140: COLOR= 15: HLIN 18,28 AT 35: VLIN 35,10 AT 28\n    :Y = 24: FOR X = 28 TO 18 STEP",
+            "replacement": "910 GOSUB 140: COLOR= 15: HLIN 18,28 AT 35: VLIN 35,10 AT 28:Y = 24: FOR X = 28 TO 18 STEP"
+          },
+          {
+            "match": "910 GOSUB 140: COLOR= 15: HLIN 18,28 AT 35: VLIN 35,10 AT 28:Y = 24: FOR X = 28 TO 18 STEP\n    - 1:Y = Y - 1: PLOT X,Y: NEXT",
+            "replacement": "910 GOSUB 140: COLOR= 15: HLIN 18,28 AT 35: VLIN 35,10 AT 28:Y = 24: FOR X = 28 TO 18 STEP - 1:Y = Y - 1: PLOT X,Y: NEXT"
+          },
+          {
+            "match": "910 GOSUB 140: COLOR= 15: HLIN 18,28 AT 35: VLIN 35,10 AT 28:Y = 24: FOR X = 28 TO 18 STEP - 1:Y = Y - 1: PLOT X,Y: NEXT\n    X: VLIN 35,24 AT 18",
+            "replacement": "910 GOSUB 140: COLOR= 15: HLIN 18,28 AT 35: VLIN 35,10 AT 28:Y = 24: FOR X = 28 TO 18 STEP - 1:Y = Y - 1: PLOT X,Y: NEXT X: VLIN 35,24 AT 18"
+          },
+          {
+            "match": "920 Y = 10: FOR X = 28 TO 20 STEP\n    - 1:Y = Y - 1: PLOT X,Y: NEXT",
+            "replacement": "920 Y = 10: FOR X = 28 TO 20 STEP - 1:Y = Y - 1: PLOT X,Y: NEXT"
+          },
+          {
+            "match": "920 Y = 10: FOR X = 28 TO 20 STEP - 1:Y = Y - 1: PLOT X,Y: NEXT\n    X: HLIN 19,11 AT 1:Y = 1: FOR",
+            "replacement": "920 Y = 10: FOR X = 28 TO 20 STEP - 1:Y = Y - 1: PLOT X,Y: NEXT X: HLIN 19,11 AT 1:Y = 1: FOR"
+          },
+          {
+            "match": "920 Y = 10: FOR X = 28 TO 20 STEP - 1:Y = Y - 1: PLOT X,Y: NEXT X: HLIN 19,11 AT 1:Y = 1: FOR\n    X = 10 TO 1 STEP - 1:Y = Y +",
+            "replacement": "920 Y = 10: FOR X = 28 TO 20 STEP - 1:Y = Y - 1: PLOT X,Y: NEXT X: HLIN 19,11 AT 1:Y = 1: FOR X = 10 TO 1 STEP - 1:Y = Y +"
+          },
+          {
+            "match": "920 Y = 10: FOR X = 28 TO 20 STEP - 1:Y = Y - 1: PLOT X,Y: NEXT X: HLIN 19,11 AT 1:Y = 1: FOR X = 10 TO 1 STEP - 1:Y = Y +\n    1: PLOT X,Y: NEXT X: VLIN 11",
+            "replacement": "920 Y = 10: FOR X = 28 TO 20 STEP - 1:Y = Y - 1: PLOT X,Y: NEXT X: HLIN 19,11 AT 1:Y = 1: FOR X = 10 TO 1 STEP - 1:Y = Y + 1: PLOT X,Y: NEXT X: VLIN 11"
+          },
+          {
+            "match": "920 Y = 10: FOR X = 28 TO 20 STEP - 1:Y = Y - 1: PLOT X,Y: NEXT X: HLIN 19,11 AT 1:Y = 1: FOR X = 10 TO 1 STEP - 1:Y = Y + 1: PLOT X,Y: NEXT X: VLIN 11\n    ,16 AT 1",
+            "replacement": "920 Y = 10: FOR X = 28 TO 20 STEP - 1:Y = Y - 1: PLOT X,Y: NEXT X: HLIN 19,11 AT 1:Y = 1: FOR X = 10 TO 1 STEP - 1:Y = Y + 1: PLOT X,Y: NEXT X: VLIN 11,16 AT 1"
+          },
+          {
+            "match": "930 Y = 15: FOR X = 1 TO 9:Y = Y +\n    1: PLOT X,Y: NEXT X: HLIN 10",
+            "replacement": "930 Y = 15: FOR X = 1 TO 9:Y = Y + 1: PLOT X,Y: NEXT X: HLIN 10"
+          },
+          {
+            "match": "930 Y = 15: FOR X = 1 TO 9:Y = Y + 1: PLOT X,Y: NEXT X: HLIN 10\n    ,18 AT 24",
+            "replacement": "930 Y = 15: FOR X = 1 TO 9:Y = Y + 1: PLOT X,Y: NEXT X: HLIN 10,18 AT 24"
+          },
+          {
+            "match": "940 CS = 4:AP = 13: COLOR= 13: PLOT\n    CS,AP:P = 2: FOR PT = 1 TO N",
+            "replacement": "940 CS = 4:AP = 13: COLOR= 13: PLOT CS,AP:P = 2: FOR PT = 1 TO N"
+          },
+          {
+            "match": "940 CS = 4:AP = 13: COLOR= 13: PLOT CS,AP:P = 2: FOR PT = 1 TO N\n    P: HOME : PRINT \"HOLE #5   P",
+            "replacement": "940 CS = 4:AP = 13: COLOR= 13: PLOT CS,AP:P = 2: FOR PT = 1 TO NP: HOME : PRINT \"HOLE #5   P"
+          },
+          {
+            "match": "940 CS = 4:AP = 13: COLOR= 13: PLOT CS,AP:P = 2: FOR PT = 1 TO NP: HOME : PRINT \"HOLE #5   P\n    AR 2\": PRINT :S = 1: PRINT Z",
+            "replacement": "940 CS = 4:AP = 13: COLOR= 13: PLOT CS,AP:P = 2: FOR PT = 1 TO NP: HOME : PRINT \"HOLE #5   PAR 2\": PRINT :S = 1: PRINT Z"
+          },
+          {
+            "match": "940 CS = 4:AP = 13: COLOR= 13: PLOT CS,AP:P = 2: FOR PT = 1 TO NP: HOME : PRINT \"HOLE #5   PAR 2\": PRINT :S = 1: PRINT Z\n    $(PT);\"'S TURN\":B1 = INT ( RND",
+            "replacement": "940 CS = 4:AP = 13: COLOR= 13: PLOT CS,AP:P = 2: FOR PT = 1 TO NP: HOME : PRINT \"HOLE #5   PAR 2\": PRINT :S = 1: PRINT Z$(PT);\"'S TURN\":B1 = INT ( RND"
+          },
+          {
+            "match": "940 CS = 4:AP = 13: COLOR= 13: PLOT CS,AP:P = 2: FOR PT = 1 TO NP: HOME : PRINT \"HOLE #5   PAR 2\": PRINT :S = 1: PRINT Z$(PT);\"'S TURN\":B1 = INT ( RND\n    (1) * 8) + 19:B2 = 33: COLOR=",
+            "replacement": "940 CS = 4:AP = 13: COLOR= 13: PLOT CS,AP:P = 2: FOR PT = 1 TO NP: HOME : PRINT \"HOLE #5   PAR 2\": PRINT :S = 1: PRINT Z$(PT);\"'S TURN\":B1 = INT ( RND (1) * 8) + 19:B2 = 33: COLOR="
+          },
+          {
+            "match": "940 CS = 4:AP = 13: COLOR= 13: PLOT CS,AP:P = 2: FOR PT = 1 TO NP: HOME : PRINT \"HOLE #5   PAR 2\": PRINT :S = 1: PRINT Z$(PT);\"'S TURN\":B1 = INT ( RND (1) * 8) + 19:B2 = 33: COLOR=\n    15: PLOT B1,B2:CP = 1: GOSUB",
+            "replacement": "940 CS = 4:AP = 13: COLOR= 13: PLOT CS,AP:P = 2: FOR PT = 1 TO NP: HOME : PRINT \"HOLE #5   PAR 2\": PRINT :S = 1: PRINT Z$(PT);\"'S TURN\":B1 = INT ( RND (1) * 8) + 19:B2 = 33: COLOR= 15: PLOT B1,B2:CP = 1: GOSUB"
+          },
+          {
+            "match": "940 CS = 4:AP = 13: COLOR= 13: PLOT CS,AP:P = 2: FOR PT = 1 TO NP: HOME : PRINT \"HOLE #5   PAR 2\": PRINT :S = 1: PRINT Z$(PT);\"'S TURN\":B1 = INT ( RND (1) * 8) + 19:B2 = 33: COLOR= 15: PLOT B1,B2:CP = 1: GOSUB\n    300",
+            "replacement": "940 CS = 4:AP = 13: COLOR= 13: PLOT CS,AP:P = 2: FOR PT = 1 TO NP: HOME : PRINT \"HOLE #5   PAR 2\": PRINT :S = 1: PRINT Z$(PT);\"'S TURN\":B1 = INT ( RND (1) * 8) + 19:B2 = 33: COLOR= 15: PLOT B1,B2:CP = 1: GOSUB 300"
+          },
+          {
+            "match": "950 IF RC THEN S = S + 1:CP = 1:\n    GOSUB 300: GOTO 950",
+            "replacement": "950 IF RC THEN S = S + 1:CP = 1: GOSUB 300: GOTO 950"
+          },
+          {
+            "match": "970 GOSUB 140: COLOR= 15: HLIN 9\n    ,26 AT 35: VLIN 35,25 AT 26:",
+            "replacement": "970 GOSUB 140: COLOR= 15: HLIN 9,26 AT 35: VLIN 35,25 AT 26:"
+          },
+          {
+            "match": "970 GOSUB 140: COLOR= 15: HLIN 9,26 AT 35: VLIN 35,25 AT 26:\n    HLIN 36,32 AT 25:Y = 25: FOR",
+            "replacement": "970 GOSUB 140: COLOR= 15: HLIN 9,26 AT 35: VLIN 35,25 AT 26: HLIN 36,32 AT 25:Y = 25: FOR"
+          },
+          {
+            "match": "970 GOSUB 140: COLOR= 15: HLIN 9,26 AT 35: VLIN 35,25 AT 26: HLIN 36,32 AT 25:Y = 25: FOR\n    X = 32 TO 38:Y = Y - 1: PLOT",
+            "replacement": "970 GOSUB 140: COLOR= 15: HLIN 9,26 AT 35: VLIN 35,25 AT 26: HLIN 36,32 AT 25:Y = 25: FOR X = 32 TO 38:Y = Y - 1: PLOT"
+          },
+          {
+            "match": "970 GOSUB 140: COLOR= 15: HLIN 9,26 AT 35: VLIN 35,25 AT 26: HLIN 36,32 AT 25:Y = 25: FOR X = 32 TO 38:Y = Y - 1: PLOT\n    X,Y: NEXT X: VLIN 18,4 AT 38",
+            "replacement": "970 GOSUB 140: COLOR= 15: HLIN 9,26 AT 35: VLIN 35,25 AT 26: HLIN 36,32 AT 25:Y = 25: FOR X = 32 TO 38:Y = Y - 1: PLOT X,Y: NEXT X: VLIN 18,4 AT 38"
+          },
+          {
+            "match": "970 GOSUB 140: COLOR= 15: HLIN 9,26 AT 35: VLIN 35,25 AT 26: HLIN 36,32 AT 25:Y = 25: FOR X = 32 TO 38:Y = Y - 1: PLOT X,Y: NEXT X: VLIN 18,4 AT 38\n    : HLIN 38,9 AT 4: VLIN 4,35 AT",
+            "replacement": "970 GOSUB 140: COLOR= 15: HLIN 9,26 AT 35: VLIN 35,25 AT 26: HLIN 36,32 AT 25:Y = 25: FOR X = 32 TO 38:Y = Y - 1: PLOT X,Y: NEXT X: VLIN 18,4 AT 38: HLIN 38,9 AT 4: VLIN 4,35 AT"
+          },
+          {
+            "match": "970 GOSUB 140: COLOR= 15: HLIN 9,26 AT 35: VLIN 35,25 AT 26: HLIN 36,32 AT 25:Y = 25: FOR X = 32 TO 38:Y = Y - 1: PLOT X,Y: NEXT X: VLIN 18,4 AT 38: HLIN 38,9 AT 4: VLIN 4,35 AT\n    9",
+            "replacement": "970 GOSUB 140: COLOR= 15: HLIN 9,26 AT 35: VLIN 35,25 AT 26: HLIN 36,32 AT 25:Y = 25: FOR X = 32 TO 38:Y = Y - 1: PLOT X,Y: NEXT X: VLIN 18,4 AT 38: HLIN 38,9 AT 4: VLIN 4,35 AT 9"
+          },
+          {
+            "match": "980 Y = 32: FOR X = 9 TO 21:Y = Y\n    - 1: PLOT X,Y: NEXT X: VLIN",
+            "replacement": "980 Y = 32: FOR X = 9 TO 21:Y = Y - 1: PLOT X,Y: NEXT X: VLIN"
+          },
+          {
+            "match": "980 Y = 32: FOR X = 9 TO 21:Y = Y - 1: PLOT X,Y: NEXT X: VLIN\n    20,10 AT 21:CS = 15:AP = 20:",
+            "replacement": "980 Y = 32: FOR X = 9 TO 21:Y = Y - 1: PLOT X,Y: NEXT X: VLIN 20,10 AT 21:CS = 15:AP = 20:"
+          },
+          {
+            "match": "980 Y = 32: FOR X = 9 TO 21:Y = Y - 1: PLOT X,Y: NEXT X: VLIN 20,10 AT 21:CS = 15:AP = 20:\n    COLOR= 13: PLOT CS,AP:P = 4",
+            "replacement": "980 Y = 32: FOR X = 9 TO 21:Y = Y - 1: PLOT X,Y: NEXT X: VLIN 20,10 AT 21:CS = 15:AP = 20: COLOR= 13: PLOT CS,AP:P = 4"
+          },
+          {
+            "match": "980 Y = 32: FOR X = 9 TO 21:Y = Y - 1: PLOT X,Y: NEXT X: VLIN 20,10 AT 21:CS = 15:AP = 20: COLOR= 13: PLOT CS,AP:P = 4\n    : FOR PT = 1 TO NP: HOME : PRINT",
+            "replacement": "980 Y = 32: FOR X = 9 TO 21:Y = Y - 1: PLOT X,Y: NEXT X: VLIN 20,10 AT 21:CS = 15:AP = 20: COLOR= 13: PLOT CS,AP:P = 4: FOR PT = 1 TO NP: HOME : PRINT"
+          },
+          {
+            "match": "980 Y = 32: FOR X = 9 TO 21:Y = Y - 1: PLOT X,Y: NEXT X: VLIN 20,10 AT 21:CS = 15:AP = 20: COLOR= 13: PLOT CS,AP:P = 4: FOR PT = 1 TO NP: HOME : PRINT\n    \"HOLE #6   PAR 4\": PRINT :S =",
+            "replacement": "980 Y = 32: FOR X = 9 TO 21:Y = Y - 1: PLOT X,Y: NEXT X: VLIN 20,10 AT 21:CS = 15:AP = 20: COLOR= 13: PLOT CS,AP:P = 4: FOR PT = 1 TO NP: HOME : PRINT \"HOLE #6   PAR 4\": PRINT :S ="
+          },
+          {
+            "match": "980 Y = 32: FOR X = 9 TO 21:Y = Y - 1: PLOT X,Y: NEXT X: VLIN 20,10 AT 21:CS = 15:AP = 20: COLOR= 13: PLOT CS,AP:P = 4: FOR PT = 1 TO NP: HOME : PRINT \"HOLE #6   PAR 4\": PRINT :S =\n    1: PRINT Z$(PT);\"'S TURN\"",
+            "replacement": "980 Y = 32: FOR X = 9 TO 21:Y = Y - 1: PLOT X,Y: NEXT X: VLIN 20,10 AT 21:CS = 15:AP = 20: COLOR= 13: PLOT CS,AP:P = 4: FOR PT = 1 TO NP: HOME : PRINT \"HOLE #6   PAR 4\": PRINT :S = 1: PRINT Z$(PT);\"'S TURN\""
+          },
+          {
+            "match": "990 B1 = INT ( RND (1) * 15) + 1\n    1:B2 = 33: COLOR= 15: PLOT B",
+            "replacement": "990 B1 = INT ( RND (1) * 15) + 11:B2 = 33: COLOR= 15: PLOT B"
+          },
+          {
+            "match": "990 B1 = INT ( RND (1) * 15) + 11:B2 = 33: COLOR= 15: PLOT B\n    1,B2:CP = 1: GOSUB 300",
+            "replacement": "990 B1 = INT ( RND (1) * 15) + 11:B2 = 33: COLOR= 15: PLOT B1,B2:CP = 1: GOSUB 300"
+          },
+          {
+            "match": "1000 IF RC THEN S = S + 1:CP = 1\n    : GOSUB 300: GOTO 1000",
+            "replacement": "1000 IF RC THEN S = S + 1:CP = 1: GOSUB 300: GOTO 1000"
+          },
+          {
+            "match": "1020 GOSUB 140: COLOR= 15: HLIN\n    11,38 AT 35: VLIN 35,20 AT 3",
+            "replacement": "1020 GOSUB 140: COLOR= 15: HLIN 11,38 AT 35: VLIN 35,20 AT 3"
+          },
+          {
+            "match": "1020 GOSUB 140: COLOR= 15: HLIN 11,38 AT 35: VLIN 35,20 AT 3\n    8:Y = 20: FOR X = 38 TO 21 STEP",
+            "replacement": "1020 GOSUB 140: COLOR= 15: HLIN 11,38 AT 35: VLIN 35,20 AT 38:Y = 20: FOR X = 38 TO 21 STEP"
+          },
+          {
+            "match": "1020 GOSUB 140: COLOR= 15: HLIN 11,38 AT 35: VLIN 35,20 AT 38:Y = 20: FOR X = 38 TO 21 STEP\n    - 1:Y = Y - 1: PLOT X,Y: NEXT",
+            "replacement": "1020 GOSUB 140: COLOR= 15: HLIN 11,38 AT 35: VLIN 35,20 AT 38:Y = 20: FOR X = 38 TO 21 STEP - 1:Y = Y - 1: PLOT X,Y: NEXT"
+          },
+          {
+            "match": "1020 GOSUB 140: COLOR= 15: HLIN 11,38 AT 35: VLIN 35,20 AT 38:Y = 20: FOR X = 38 TO 21 STEP - 1:Y = Y - 1: PLOT X,Y: NEXT\n    X: HLIN 20,10 AT 2:Y = 1: FOR",
+            "replacement": "1020 GOSUB 140: COLOR= 15: HLIN 11,38 AT 35: VLIN 35,20 AT 38:Y = 20: FOR X = 38 TO 21 STEP - 1:Y = Y - 1: PLOT X,Y: NEXT X: HLIN 20,10 AT 2:Y = 1: FOR"
+          },
+          {
+            "match": "1020 GOSUB 140: COLOR= 15: HLIN 11,38 AT 35: VLIN 35,20 AT 38:Y = 20: FOR X = 38 TO 21 STEP - 1:Y = Y - 1: PLOT X,Y: NEXT X: HLIN 20,10 AT 2:Y = 1: FOR\n    X = 10 TO 2 STEP - 1:Y = Y +",
+            "replacement": "1020 GOSUB 140: COLOR= 15: HLIN 11,38 AT 35: VLIN 35,20 AT 38:Y = 20: FOR X = 38 TO 21 STEP - 1:Y = Y - 1: PLOT X,Y: NEXT X: HLIN 20,10 AT 2:Y = 1: FOR X = 10 TO 2 STEP - 1:Y = Y +"
+          },
+          {
+            "match": "1020 GOSUB 140: COLOR= 15: HLIN 11,38 AT 35: VLIN 35,20 AT 38:Y = 20: FOR X = 38 TO 21 STEP - 1:Y = Y - 1: PLOT X,Y: NEXT X: HLIN 20,10 AT 2:Y = 1: FOR X = 10 TO 2 STEP - 1:Y = Y +\n    1: PLOT X,Y: NEXT X: VLIN 11",
+            "replacement": "1020 GOSUB 140: COLOR= 15: HLIN 11,38 AT 35: VLIN 35,20 AT 38:Y = 20: FOR X = 38 TO 21 STEP - 1:Y = Y - 1: PLOT X,Y: NEXT X: HLIN 20,10 AT 2:Y = 1: FOR X = 10 TO 2 STEP - 1:Y = Y + 1: PLOT X,Y: NEXT X: VLIN 11"
+          },
+          {
+            "match": "1020 GOSUB 140: COLOR= 15: HLIN 11,38 AT 35: VLIN 35,20 AT 38:Y = 20: FOR X = 38 TO 21 STEP - 1:Y = Y - 1: PLOT X,Y: NEXT X: HLIN 20,10 AT 2:Y = 1: FOR X = 10 TO 2 STEP - 1:Y = Y + 1: PLOT X,Y: NEXT X: VLIN 11\n    ,25 AT 2:Y = 25: FOR X = 2 TO",
+            "replacement": "1020 GOSUB 140: COLOR= 15: HLIN 11,38 AT 35: VLIN 35,20 AT 38:Y = 20: FOR X = 38 TO 21 STEP - 1:Y = Y - 1: PLOT X,Y: NEXT X: HLIN 20,10 AT 2:Y = 1: FOR X = 10 TO 2 STEP - 1:Y = Y + 1: PLOT X,Y: NEXT X: VLIN 11,25 AT 2:Y = 25: FOR X = 2 TO"
+          },
+          {
+            "match": "1020 GOSUB 140: COLOR= 15: HLIN 11,38 AT 35: VLIN 35,20 AT 38:Y = 20: FOR X = 38 TO 21 STEP - 1:Y = Y - 1: PLOT X,Y: NEXT X: HLIN 20,10 AT 2:Y = 1: FOR X = 10 TO 2 STEP - 1:Y = Y + 1: PLOT X,Y: NEXT X: VLIN 11,25 AT 2:Y = 25: FOR X = 2 TO\n    10:Y = Y + 1: PLOT X,Y: NEXT",
+            "replacement": "1020 GOSUB 140: COLOR= 15: HLIN 11,38 AT 35: VLIN 35,20 AT 38:Y = 20: FOR X = 38 TO 21 STEP - 1:Y = Y - 1: PLOT X,Y: NEXT X: HLIN 20,10 AT 2:Y = 1: FOR X = 10 TO 2 STEP - 1:Y = Y + 1: PLOT X,Y: NEXT X: VLIN 11,25 AT 2:Y = 25: FOR X = 2 TO 10:Y = Y + 1: PLOT X,Y: NEXT"
+          },
+          {
+            "match": "1020 GOSUB 140: COLOR= 15: HLIN 11,38 AT 35: VLIN 35,20 AT 38:Y = 20: FOR X = 38 TO 21 STEP - 1:Y = Y - 1: PLOT X,Y: NEXT X: HLIN 20,10 AT 2:Y = 1: FOR X = 10 TO 2 STEP - 1:Y = Y + 1: PLOT X,Y: NEXT X: VLIN 11,25 AT 2:Y = 25: FOR X = 2 TO 10:Y = Y + 1: PLOT X,Y: NEXT\n    X",
+            "replacement": "1020 GOSUB 140: COLOR= 15: HLIN 11,38 AT 35: VLIN 35,20 AT 38:Y = 20: FOR X = 38 TO 21 STEP - 1:Y = Y - 1: PLOT X,Y: NEXT X: HLIN 20,10 AT 2:Y = 1: FOR X = 10 TO 2 STEP - 1:Y = Y + 1: PLOT X,Y: NEXT X: VLIN 11,25 AT 2:Y = 25: FOR X = 2 TO 10:Y = Y + 1: PLOT X,Y: NEXT X"
+          },
+          {
+            "match": "1030 VLIN 35,20 AT 20: HLIN 20,3\n    0 AT 20",
+            "replacement": "1030 VLIN 35,20 AT 20: HLIN 20,30 AT 20"
+          },
+          {
+            "match": "1040 P = 3:CS = 28:AP = 28: COLOR=\n    13: PRINT CS,AP: FOR PT = 1 TO",
+            "replacement": "1040 P = 3:CS = 28:AP = 28: COLOR= 13: PRINT CS,AP: FOR PT = 1 TO"
+          },
+          {
+            "match": "1040 P = 3:CS = 28:AP = 28: COLOR= 13: PRINT CS,AP: FOR PT = 1 TO\n    NP: HOME : PRINT \"HOLE #7",
+            "replacement": "1040 P = 3:CS = 28:AP = 28: COLOR= 13: PRINT CS,AP: FOR PT = 1 TO NP: HOME : PRINT \"HOLE #7"
+          },
+          {
+            "match": "    PAR 3\": PRINT :S = 1: PRINT\n    Z$(PT);\"'S TURN\":B1 = INT (",
+            "replacement": "    PAR 3\": PRINT :S = 1: PRINT Z$(PT);\"'S TURN\":B1 = INT (",
+            "occurrences": 2
+          },
+          {
+            "match": "    PAR 3\": PRINT :S = 1: PRINT Z$(PT);\"'S TURN\":B1 = INT (\n    RND (1) * 6) + 11:B2 = 33: COLOR=",
+            "replacement": "    PAR 3\": PRINT :S = 1: PRINT Z$(PT);\"'S TURN\":B1 = INT ( RND (1) * 6) + 11:B2 = 33: COLOR="
+          },
+          {
+            "match": "    PAR 3\": PRINT :S = 1: PRINT Z$(PT);\"'S TURN\":B1 = INT ( RND (1) * 6) + 11:B2 = 33: COLOR=\n    15: PLOT B1,B2:CP = 1: GOSUB 300",
+            "replacement": "    PAR 3\": PRINT :S = 1: PRINT Z$(PT);\"'S TURN\":B1 = INT ( RND (1) * 6) + 11:B2 = 33: COLOR= 15: PLOT B1,B2:CP = 1: GOSUB 300"
+          },
+          {
+            "match": "1050 IF RC THEN S = S + 1:CP = 1\n    : GOSUB 300: GOTO 1050",
+            "replacement": "1050 IF RC THEN S = S + 1:CP = 1: GOSUB 300: GOTO 1050"
+          },
+          {
+            "match": "1070 GOSUB 140: COLOR= 15: HLIN\n    15,25 AT 38: VLIN 38,25 AT 2",
+            "replacement": "1070 GOSUB 140: COLOR= 15: HLIN 15,25 AT 38: VLIN 38,25 AT 2"
+          },
+          {
+            "match": "1070 GOSUB 140: COLOR= 15: HLIN 15,25 AT 38: VLIN 38,25 AT 2\n    5:Y = 25: FOR X = 25 TO 30:Y",
+            "replacement": "1070 GOSUB 140: COLOR= 15: HLIN 15,25 AT 38: VLIN 38,25 AT 25:Y = 25: FOR X = 25 TO 30:Y"
+          },
+          {
+            "match": "1070 GOSUB 140: COLOR= 15: HLIN 15,25 AT 38: VLIN 38,25 AT 25:Y = 25: FOR X = 25 TO 30:Y\n    = Y - 1: PLOT X,Y: NEXT X: VLIN",
+            "replacement": "1070 GOSUB 140: COLOR= 15: HLIN 15,25 AT 38: VLIN 38,25 AT 25:Y = 25: FOR X = 25 TO 30:Y = Y - 1: PLOT X,Y: NEXT X: VLIN"
+          },
+          {
+            "match": "1070 GOSUB 140: COLOR= 15: HLIN 15,25 AT 38: VLIN 38,25 AT 25:Y = 25: FOR X = 25 TO 30:Y = Y - 1: PLOT X,Y: NEXT X: VLIN\n    19,10 AT 30:Y = 10: FOR X =",
+            "replacement": "1070 GOSUB 140: COLOR= 15: HLIN 15,25 AT 38: VLIN 38,25 AT 25:Y = 25: FOR X = 25 TO 30:Y = Y - 1: PLOT X,Y: NEXT X: VLIN 19,10 AT 30:Y = 10: FOR X ="
+          },
+          {
+            "match": "1070 GOSUB 140: COLOR= 15: HLIN 15,25 AT 38: VLIN 38,25 AT 25:Y = 25: FOR X = 25 TO 30:Y = Y - 1: PLOT X,Y: NEXT X: VLIN 19,10 AT 30:Y = 10: FOR X =\n    30 TO 25 STEP - 1:Y = Y - 1",
+            "replacement": "1070 GOSUB 140: COLOR= 15: HLIN 15,25 AT 38: VLIN 38,25 AT 25:Y = 25: FOR X = 25 TO 30:Y = Y - 1: PLOT X,Y: NEXT X: VLIN 19,10 AT 30:Y = 10: FOR X = 30 TO 25 STEP - 1:Y = Y - 1"
+          },
+          {
+            "match": "1070 GOSUB 140: COLOR= 15: HLIN 15,25 AT 38: VLIN 38,25 AT 25:Y = 25: FOR X = 25 TO 30:Y = Y - 1: PLOT X,Y: NEXT X: VLIN 19,10 AT 30:Y = 10: FOR X = 30 TO 25 STEP - 1:Y = Y - 1\n    : PLOT X,Y: NEXT X: HLIN 25,",
+            "replacement": "1070 GOSUB 140: COLOR= 15: HLIN 15,25 AT 38: VLIN 38,25 AT 25:Y = 25: FOR X = 25 TO 30:Y = Y - 1: PLOT X,Y: NEXT X: VLIN 19,10 AT 30:Y = 10: FOR X = 30 TO 25 STEP - 1:Y = Y - 1: PLOT X,Y: NEXT X: HLIN 25,"
+          },
+          {
+            "match": "1070 GOSUB 140: COLOR= 15: HLIN 15,25 AT 38: VLIN 38,25 AT 25:Y = 25: FOR X = 25 TO 30:Y = Y - 1: PLOT X,Y: NEXT X: VLIN 19,10 AT 30:Y = 10: FOR X = 30 TO 25 STEP - 1:Y = Y - 1: PLOT X,Y: NEXT X: HLIN 25,\n    15 AT 4",
+            "replacement": "1070 GOSUB 140: COLOR= 15: HLIN 15,25 AT 38: VLIN 38,25 AT 25:Y = 25: FOR X = 25 TO 30:Y = Y - 1: PLOT X,Y: NEXT X: VLIN 19,10 AT 30:Y = 10: FOR X = 30 TO 25 STEP - 1:Y = Y - 1: PLOT X,Y: NEXT X: HLIN 25,15 AT 4"
+          },
+          {
+            "match": "1080 Y = 4: FOR X = 14 TO 10 STEP\n    - 1:Y = Y + 1: PLOT X,Y: NEXT",
+            "replacement": "1080 Y = 4: FOR X = 14 TO 10 STEP - 1:Y = Y + 1: PLOT X,Y: NEXT"
+          },
+          {
+            "match": "1080 Y = 4: FOR X = 14 TO 10 STEP - 1:Y = Y + 1: PLOT X,Y: NEXT\n    X: VLIN 10,19 AT 10:Y = 18: FOR",
+            "replacement": "1080 Y = 4: FOR X = 14 TO 10 STEP - 1:Y = Y + 1: PLOT X,Y: NEXT X: VLIN 10,19 AT 10:Y = 18: FOR"
+          },
+          {
+            "match": "1080 Y = 4: FOR X = 14 TO 10 STEP - 1:Y = Y + 1: PLOT X,Y: NEXT X: VLIN 10,19 AT 10:Y = 18: FOR\n    X = 10 TO 15:Y = Y + 1: PLOT",
+            "replacement": "1080 Y = 4: FOR X = 14 TO 10 STEP - 1:Y = Y + 1: PLOT X,Y: NEXT X: VLIN 10,19 AT 10:Y = 18: FOR X = 10 TO 15:Y = Y + 1: PLOT"
+          },
+          {
+            "match": "1080 Y = 4: FOR X = 14 TO 10 STEP - 1:Y = Y + 1: PLOT X,Y: NEXT X: VLIN 10,19 AT 10:Y = 18: FOR X = 10 TO 15:Y = Y + 1: PLOT\n    X,Y: NEXT X: VLIN 24,38 AT 1",
+            "replacement": "1080 Y = 4: FOR X = 14 TO 10 STEP - 1:Y = Y + 1: PLOT X,Y: NEXT X: VLIN 10,19 AT 10:Y = 18: FOR X = 10 TO 15:Y = Y + 1: PLOT X,Y: NEXT X: VLIN 24,38 AT 1"
+          },
+          {
+            "match": "1080 Y = 4: FOR X = 14 TO 10 STEP - 1:Y = Y + 1: PLOT X,Y: NEXT X: VLIN 10,19 AT 10:Y = 18: FOR X = 10 TO 15:Y = Y + 1: PLOT X,Y: NEXT X: VLIN 24,38 AT 1\n    5",
+            "replacement": "1080 Y = 4: FOR X = 14 TO 10 STEP - 1:Y = Y + 1: PLOT X,Y: NEXT X: VLIN 10,19 AT 10:Y = 18: FOR X = 10 TO 15:Y = Y + 1: PLOT X,Y: NEXT X: VLIN 24,38 AT 15"
+          },
+          {
+            "match": "1090 VLIN 11,19 AT 15:Y = 19: FOR\n    X = 16 TO 20:Y = Y + 1: PLOT",
+            "replacement": "1090 VLIN 11,19 AT 15:Y = 19: FOR X = 16 TO 20:Y = Y + 1: PLOT"
+          },
+          {
+            "match": "1090 VLIN 11,19 AT 15:Y = 19: FOR X = 16 TO 20:Y = Y + 1: PLOT\n    X,Y: NEXT X:Y = 24: FOR X =",
+            "replacement": "1090 VLIN 11,19 AT 15:Y = 19: FOR X = 16 TO 20:Y = Y + 1: PLOT X,Y: NEXT X:Y = 24: FOR X ="
+          },
+          {
+            "match": "1090 VLIN 11,19 AT 15:Y = 19: FOR X = 16 TO 20:Y = Y + 1: PLOT X,Y: NEXT X:Y = 24: FOR X =\n    21 TO 25:Y = Y - 1: PLOT X,Y",
+            "replacement": "1090 VLIN 11,19 AT 15:Y = 19: FOR X = 16 TO 20:Y = Y + 1: PLOT X,Y: NEXT X:Y = 24: FOR X = 21 TO 25:Y = Y - 1: PLOT X,Y"
+          },
+          {
+            "match": "1090 VLIN 11,19 AT 15:Y = 19: FOR X = 16 TO 20:Y = Y + 1: PLOT X,Y: NEXT X:Y = 24: FOR X = 21 TO 25:Y = Y - 1: PLOT X,Y\n    : NEXT X: VLIN 19,11 AT 25",
+            "replacement": "1090 VLIN 11,19 AT 15:Y = 19: FOR X = 16 TO 20:Y = Y + 1: PLOT X,Y: NEXT X:Y = 24: FOR X = 21 TO 25:Y = Y - 1: PLOT X,Y: NEXT X: VLIN 19,11 AT 25"
+          },
+          {
+            "match": "1100 P = 3:CS = 20:AP = 20: COLOR=\n    13: PLOT CS,AP: FOR PT = 1 TO",
+            "replacement": "1100 P = 3:CS = 20:AP = 20: COLOR= 13: PLOT CS,AP: FOR PT = 1 TO"
+          },
+          {
+            "match": "1100 P = 3:CS = 20:AP = 20: COLOR= 13: PLOT CS,AP: FOR PT = 1 TO\n    NP: HOME : PRINT \"HOLE #8",
+            "replacement": "1100 P = 3:CS = 20:AP = 20: COLOR= 13: PLOT CS,AP: FOR PT = 1 TO NP: HOME : PRINT \"HOLE #8"
+          },
+          {
+            "match": "    PAR 3\": PRINT :S = 1: PRINT Z$(PT);\"'S TURN\":B1 = INT (\n    RND (1) * 7) + 16:B2 = 35: COLOR=",
+            "replacement": "    PAR 3\": PRINT :S = 1: PRINT Z$(PT);\"'S TURN\":B1 = INT ( RND (1) * 7) + 16:B2 = 35: COLOR="
+          },
+          {
+            "match": "    PAR 3\": PRINT :S = 1: PRINT Z$(PT);\"'S TURN\":B1 = INT ( RND (1) * 7) + 16:B2 = 35: COLOR=\n    15: PLOT B1,B2:CP = 1: GOSUB 300",
+            "replacement": "    PAR 3\": PRINT :S = 1: PRINT Z$(PT);\"'S TURN\":B1 = INT ( RND (1) * 7) + 16:B2 = 35: COLOR= 15: PLOT B1,B2:CP = 1: GOSUB 300"
+          },
+          {
+            "match": "1110 IF RC THEN S = S + 1:CP = 1\n    : GOSUB 300: GOTO 1110",
+            "replacement": "1110 IF RC THEN S = S + 1:CP = 1: GOSUB 300: GOTO 1110"
+          },
+          {
+            "match": "1130 GOSUB 140: COLOR= 15: HLIN\n    15,25 AT 38: VLIN 38,24 AT 2",
+            "replacement": "1130 GOSUB 140: COLOR= 15: HLIN 15,25 AT 38: VLIN 38,24 AT 2"
+          },
+          {
+            "match": "1130 GOSUB 140: COLOR= 15: HLIN 15,25 AT 38: VLIN 38,24 AT 2\n    5: HLIN 25,35 AT 24: VLIN 24",
+            "replacement": "1130 GOSUB 140: COLOR= 15: HLIN 15,25 AT 38: VLIN 38,24 AT 25: HLIN 25,35 AT 24: VLIN 24"
+          },
+          {
+            "match": "1130 GOSUB 140: COLOR= 15: HLIN 15,25 AT 38: VLIN 38,24 AT 25: HLIN 25,35 AT 24: VLIN 24\n    ,2 AT 35: HLIN 35,5 AT 2: VLIN",
+            "replacement": "1130 GOSUB 140: COLOR= 15: HLIN 15,25 AT 38: VLIN 38,24 AT 25: HLIN 25,35 AT 24: VLIN 24,2 AT 35: HLIN 35,5 AT 2: VLIN"
+          },
+          {
+            "match": "1130 GOSUB 140: COLOR= 15: HLIN 15,25 AT 38: VLIN 38,24 AT 25: HLIN 25,35 AT 24: VLIN 24,2 AT 35: HLIN 35,5 AT 2: VLIN\n    2,24 AT 5: HLIN 5,15 AT 24: VLIN",
+            "replacement": "1130 GOSUB 140: COLOR= 15: HLIN 15,25 AT 38: VLIN 38,24 AT 25: HLIN 25,35 AT 24: VLIN 24,2 AT 35: HLIN 35,5 AT 2: VLIN 2,24 AT 5: HLIN 5,15 AT 24: VLIN"
+          },
+          {
+            "match": "1130 GOSUB 140: COLOR= 15: HLIN 15,25 AT 38: VLIN 38,24 AT 25: HLIN 25,35 AT 24: VLIN 24,2 AT 35: HLIN 35,5 AT 2: VLIN 2,24 AT 5: HLIN 5,15 AT 24: VLIN\n    24,38 AT 15",
+            "replacement": "1130 GOSUB 140: COLOR= 15: HLIN 15,25 AT 38: VLIN 38,24 AT 25: HLIN 25,35 AT 24: VLIN 24,2 AT 35: HLIN 35,5 AT 2: VLIN 2,24 AT 5: HLIN 5,15 AT 24: VLIN 24,38 AT 15"
+          },
+          {
+            "match": "1140 Y = 14: FOR X = 15 TO 20:Y =\n    Y + 1: PLOT X,Y: NEXT X:Y =",
+            "replacement": "1140 Y = 14: FOR X = 15 TO 20:Y = Y + 1: PLOT X,Y: NEXT X:Y ="
+          },
+          {
+            "match": "1140 Y = 14: FOR X = 15 TO 20:Y = Y + 1: PLOT X,Y: NEXT X:Y =\n    21: FOR X = 23 TO 28:Y = Y -",
+            "replacement": "1140 Y = 14: FOR X = 15 TO 20:Y = Y + 1: PLOT X,Y: NEXT X:Y = 21: FOR X = 23 TO 28:Y = Y -"
+          },
+          {
+            "match": "1140 Y = 14: FOR X = 15 TO 20:Y = Y + 1: PLOT X,Y: NEXT X:Y = 21: FOR X = 23 TO 28:Y = Y -\n    1: PLOT X,Y: NEXT X:Y = 11: FOR",
+            "replacement": "1140 Y = 14: FOR X = 15 TO 20:Y = Y + 1: PLOT X,Y: NEXT X:Y = 21: FOR X = 23 TO 28:Y = Y - 1: PLOT X,Y: NEXT X:Y = 11: FOR"
+          },
+          {
+            "match": "1140 Y = 14: FOR X = 15 TO 20:Y = Y + 1: PLOT X,Y: NEXT X:Y = 21: FOR X = 23 TO 28:Y = Y - 1: PLOT X,Y: NEXT X:Y = 11: FOR\n    X = 27 TO 22 STEP - 1:Y = Y",
+            "replacement": "1140 Y = 14: FOR X = 15 TO 20:Y = Y + 1: PLOT X,Y: NEXT X:Y = 21: FOR X = 23 TO 28:Y = Y - 1: PLOT X,Y: NEXT X:Y = 11: FOR X = 27 TO 22 STEP - 1:Y = Y"
+          },
+          {
+            "match": "1140 Y = 14: FOR X = 15 TO 20:Y = Y + 1: PLOT X,Y: NEXT X:Y = 21: FOR X = 23 TO 28:Y = Y - 1: PLOT X,Y: NEXT X:Y = 11: FOR X = 27 TO 22 STEP - 1:Y = Y\n    - 1: PLOT X,Y: NEXT X:Y = 4",
+            "replacement": "1140 Y = 14: FOR X = 15 TO 20:Y = Y + 1: PLOT X,Y: NEXT X:Y = 21: FOR X = 23 TO 28:Y = Y - 1: PLOT X,Y: NEXT X:Y = 11: FOR X = 27 TO 22 STEP - 1:Y = Y - 1: PLOT X,Y: NEXT X:Y = 4"
+          },
+          {
+            "match": "1140 Y = 14: FOR X = 15 TO 20:Y = Y + 1: PLOT X,Y: NEXT X:Y = 21: FOR X = 23 TO 28:Y = Y - 1: PLOT X,Y: NEXT X:Y = 11: FOR X = 27 TO 22 STEP - 1:Y = Y - 1: PLOT X,Y: NEXT X:Y = 4\n    : FOR X = 18 TO 14 STEP - 1",
+            "replacement": "1140 Y = 14: FOR X = 15 TO 20:Y = Y + 1: PLOT X,Y: NEXT X:Y = 21: FOR X = 23 TO 28:Y = Y - 1: PLOT X,Y: NEXT X:Y = 11: FOR X = 27 TO 22 STEP - 1:Y = Y - 1: PLOT X,Y: NEXT X:Y = 4: FOR X = 18 TO 14 STEP - 1"
+          },
+          {
+            "match": "1140 Y = 14: FOR X = 15 TO 20:Y = Y + 1: PLOT X,Y: NEXT X:Y = 21: FOR X = 23 TO 28:Y = Y - 1: PLOT X,Y: NEXT X:Y = 11: FOR X = 27 TO 22 STEP - 1:Y = Y - 1: PLOT X,Y: NEXT X:Y = 4: FOR X = 18 TO 14 STEP - 1\n    :Y = Y + 1: PLOT X,Y: NEXT X",
+            "replacement": "1140 Y = 14: FOR X = 15 TO 20:Y = Y + 1: PLOT X,Y: NEXT X:Y = 21: FOR X = 23 TO 28:Y = Y - 1: PLOT X,Y: NEXT X:Y = 11: FOR X = 27 TO 22 STEP - 1:Y = Y - 1: PLOT X,Y: NEXT X:Y = 4: FOR X = 18 TO 14 STEP - 1:Y = Y + 1: PLOT X,Y: NEXT X"
+          },
+          {
+            "match": "1150 P = 4:CS = 21:AP = 12: COLOR=\n    13: PLOT CS,AP: FOR PT = 1 TO",
+            "replacement": "1150 P = 4:CS = 21:AP = 12: COLOR= 13: PLOT CS,AP: FOR PT = 1 TO"
+          },
+          {
+            "match": "1150 P = 4:CS = 21:AP = 12: COLOR= 13: PLOT CS,AP: FOR PT = 1 TO\n    NP: HOME : PRINT \"HOLE #9",
+            "replacement": "1150 P = 4:CS = 21:AP = 12: COLOR= 13: PLOT CS,AP: FOR PT = 1 TO NP: HOME : PRINT \"HOLE #9"
+          },
+          {
+            "match": "    PAR 4\": PRINT :S = 1: PRINT\n    Z$(PT);\"'S TURN\":B1 = INT (",
+            "replacement": "    PAR 4\": PRINT :S = 1: PRINT Z$(PT);\"'S TURN\":B1 = INT ("
+          },
+          {
+            "match": "    PAR 4\": PRINT :S = 1: PRINT Z$(PT);\"'S TURN\":B1 = INT (\n    RND (1) * 7 + 16):B2 = 36: COLOR=",
+            "replacement": "    PAR 4\": PRINT :S = 1: PRINT Z$(PT);\"'S TURN\":B1 = INT ( RND (1) * 7 + 16):B2 = 36: COLOR="
+          },
+          {
+            "match": "    PAR 4\": PRINT :S = 1: PRINT Z$(PT);\"'S TURN\":B1 = INT ( RND (1) * 7 + 16):B2 = 36: COLOR=\n    15: PLOT B1,B2:CP = 1: GOSUB 300",
+            "replacement": "    PAR 4\": PRINT :S = 1: PRINT Z$(PT);\"'S TURN\":B1 = INT ( RND (1) * 7 + 16):B2 = 36: COLOR= 15: PLOT B1,B2:CP = 1: GOSUB 300"
+          },
+          {
+            "match": "1160 IF RC THEN S = S + 1:CP = 1\n    : GOSUB 300: GOTO 1160",
+            "replacement": "1160 IF RC THEN S = S + 1:CP = 1: GOSUB 300: GOTO 1160"
+          },
+          {
+            "match": "1180 EF = 0: TEXT : HOME : VTAB 4\n    : PRINT \"FINAL SCORE\" CHR$ (",
+            "replacement": "1180 EF = 0: TEXT : HOME : VTAB 4: PRINT \"FINAL SCORE\" CHR$ ("
+          },
+          {
+            "match": "1180 EF = 0: TEXT : HOME : VTAB 4: PRINT \"FINAL SCORE\" CHR$ (\n    83 * (NP > 1)): GOSUB 150",
+            "replacement": "1180 EF = 0: TEXT : HOME : VTAB 4: PRINT \"FINAL SCORE\" CHR$ ( 83 * (NP > 1)): GOSUB 150"
+          },
+          {
+            "match": "1190 PRINT : PRINT : PRINT \"DO Y\n    OU WANT TO PLAY AGAIN ? \";",
+            "replacement": "1190 PRINT : PRINT : PRINT \"DO YOU WANT TO PLAY AGAIN ? \";"
+          },
+          {
+            "match": "1200 GET A$: IF A$ = \"Y\" THEN FOR\n    A = 1 TO NP:S(A) = 0: NEXT A",
+            "replacement": "1200 GET A$: IF A$ = \"Y\" THEN FOR A = 1 TO NP:S(A) = 0: NEXT A"
+          },
+          {
+            "match": "1200 GET A$: IF A$ = \"Y\" THEN FOR A = 1 TO NP:S(A) = 0: NEXT A\n    : GOTO 710",
+            "replacement": "1200 GET A$: IF A$ = \"Y\" THEN FOR A = 1 TO NP:S(A) = 0: NEXT A: GOTO 710"
+          }
+        ]
+      }
+    },
+    "0008": {
+      "listing-a": {
+        "blocks": [
+          "spotlight-dreidel"
+        ],
+        "format": "bas",
+        "pdf_wraps": "listing-a"
+      }
+    },
+    "0009": {
+      "opening-draw-example": {
+        "blocks": [
+          "draw-example"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "opening-and-example": {
+        "blocks": [
+          "and-example"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "opening-and-source-example": {
+        "blocks": [
+          "and-source-example"
+        ],
+        "format": "bas",
+        "pdf_wraps": "opening-and-source-example"
+      },
+      "opening-or-example": {
+        "blocks": [
+          "or-example"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "ending-main-listing-a": {
+        "blocks": [
+          "hunting-main"
+        ],
+        "format": "bas",
+        "pdf_wraps": "ending-main-listing-a"
+      }
+    },
+    "0010": {
+      "program": {
+        "blocks": [
+          "puzzle-main"
+        ],
+        "format": "bas",
+        "joins": []
+      }
+    },
+    "0011": {
+      "listing-a": {
+        "blocks": [
+          "magic-main"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "1030 VTAB 7: PRINT \"IN THIS GAME\n    , YOU HAVE A 4 BY 4 GAME-",
+            "replacement": "1030 VTAB 7: PRINT \"IN THIS GAME, YOU HAVE A 4 BY 4 GAME-"
+          },
+          {
+            "match": "1030 VTAB 7: PRINT \"IN THIS GAME, YOU HAVE A 4 BY 4 GAME-\n    BOARD. THE BOARD CONTAINS T",
+            "replacement": "1030 VTAB 7: PRINT \"IN THIS GAME, YOU HAVE A 4 BY 4 GAME-BOARD. THE BOARD CONTAINS T"
+          },
+          {
+            "match": "1030 VTAB 7: PRINT \"IN THIS GAME, YOU HAVE A 4 BY 4 GAME-BOARD. THE BOARD CONTAINS T\n    HE LETTERS A-O.\"",
+            "replacement": "1030 VTAB 7: PRINT \"IN THIS GAME, YOU HAVE A 4 BY 4 GAME-BOARD. THE BOARD CONTAINS THE LETTERS A-O.\""
+          },
+          {
+            "match": "1040 PRINT \"THE OBJECT IS TO HOR\n    IZONTALLY     ALPHABET",
+            "replacement": "1040 PRINT \"THE OBJECT IS TO HORIZONTALLY     ALPHABET"
+          },
+          {
+            "match": "1040 PRINT \"THE OBJECT IS TO HORIZONTALLY     ALPHABET\n    IZE THE SCRAMBLED GAME-BOARD",
+            "replacement": "1040 PRINT \"THE OBJECT IS TO HORIZONTALLY     ALPHABETIZE THE SCRAMBLED GAME-BOARD"
+          },
+          {
+            "match": "1040 PRINT \"THE OBJECT IS TO HORIZONTALLY     ALPHABETIZE THE SCRAMBLED GAME-BOARD\n    . YOU CAN MOVE A PIECE SID",
+            "replacement": "1040 PRINT \"THE OBJECT IS TO HORIZONTALLY     ALPHABETIZE THE SCRAMBLED GAME-BOARD. YOU CAN MOVE A PIECE SID"
+          },
+          {
+            "match": "1040 PRINT \"THE OBJECT IS TO HORIZONTALLY     ALPHABETIZE THE SCRAMBLED GAME-BOARD. YOU CAN MOVE A PIECE SID\n    EWAYS OR UP AND DOWN, AS LON",
+            "replacement": "1040 PRINT \"THE OBJECT IS TO HORIZONTALLY     ALPHABETIZE THE SCRAMBLED GAME-BOARD. YOU CAN MOVE A PIECE SIDEWAYS OR UP AND DOWN, AS LON"
+          },
+          {
+            "match": "1040 PRINT \"THE OBJECT IS TO HORIZONTALLY     ALPHABETIZE THE SCRAMBLED GAME-BOARD. YOU CAN MOVE A PIECE SIDEWAYS OR UP AND DOWN, AS LON\n    G AS THE EMPTY SQUARE IS",
+            "replacement": "1040 PRINT \"THE OBJECT IS TO HORIZONTALLY     ALPHABETIZE THE SCRAMBLED GAME-BOARD. YOU CAN MOVE A PIECE SIDEWAYS OR UP AND DOWN, AS LONG AS THE EMPTY SQUARE IS"
+          },
+          {
+            "match": "1040 PRINT \"THE OBJECT IS TO HORIZONTALLY     ALPHABETIZE THE SCRAMBLED GAME-BOARD. YOU CAN MOVE A PIECE SIDEWAYS OR UP AND DOWN, AS LONG AS THE EMPTY SQUARE IS\n    NEXT TO IT. \"",
+            "replacement": "1040 PRINT \"THE OBJECT IS TO HORIZONTALLY     ALPHABETIZE THE SCRAMBLED GAME-BOARD. YOU CAN MOVE A PIECE SIDEWAYS OR UP AND DOWN, AS LONG AS THE EMPTY SQUARE IS NEXT TO IT. \""
+          },
+          {
+            "match": "1050 PRINT \"YOUR PROGRESS WILL B\n    E MONITORED, AND YOUWILL BE",
+            "replacement": "1050 PRINT \"YOUR PROGRESS WILL BE MONITORED, AND YOUWILL BE"
+          },
+          {
+            "match": "1050 PRINT \"YOUR PROGRESS WILL BE MONITORED, AND YOUWILL BE\n    TOLD HOW YOU ARE DOING. \"",
+            "replacement": "1050 PRINT \"YOUR PROGRESS WILL BE MONITORED, AND YOUWILL BE TOLD HOW YOU ARE DOING. \""
+          },
+          {
+            "match": "1055 VTAB 23: INPUT \"PRESS RETUR\n    N WHEN READY TO CONTINUE : \"",
+            "replacement": "1055 VTAB 23: INPUT \"PRESS RETURN WHEN READY TO CONTINUE : \""
+          },
+          {
+            "match": "1055 VTAB 23: INPUT \"PRESS RETURN WHEN READY TO CONTINUE : \"\n    ;ANS$",
+            "replacement": "1055 VTAB 23: INPUT \"PRESS RETURN WHEN READY TO CONTINUE : \";ANS$"
+          },
+          {
+            "match": "2005 DEF FN C(X) = (X - 1) * 8 +\n    2",
+            "replacement": "2005 DEF FN C(X) = (X - 1) * 8 + 2"
+          },
+          {
+            "match": "2010 DIM B(4,4): FOR I = 1 TO 4:\n    FOR J = 1 TO 4:K = K + 1:B(",
+            "replacement": "2010 DIM B(4,4): FOR I = 1 TO 4: FOR J = 1 TO 4:K = K + 1:B("
+          },
+          {
+            "match": "2010 DIM B(4,4): FOR I = 1 TO 4: FOR J = 1 TO 4:K = K + 1:B(\n    J,I) = K: NEXT J,I",
+            "replacement": "2010 DIM B(4,4): FOR I = 1 TO 4: FOR J = 1 TO 4:K = K + 1:B(J,I) = K: NEXT J,I"
+          },
+          {
+            "match": "2020 DIM DIR(4,2): FOR I = 1 TO\n    4: READ DIR(I,1),DIR(I,2): NEXT",
+            "replacement": "2020 DIM DIR(4,2): FOR I = 1 TO 4: READ DIR(I,1),DIR(I,2): NEXT"
+          },
+          {
+            "match": "2020 DIM DIR(4,2): FOR I = 1 TO 4: READ DIR(I,1),DIR(I,2): NEXT\n    : DATA 1,0,0,1,-1,0,0,-1",
+            "replacement": "2020 DIM DIR(4,2): FOR I = 1 TO 4: READ DIR(I,1),DIR(I,2): NEXT: DATA 1,0,0,1,-1,0,0,-1"
+          },
+          {
+            "match": "2026 FOR I = 1 TO 32: HLIN 0,32 AT\n    I: NEXT",
+            "replacement": "2026 FOR I = 1 TO 32: HLIN 0,32 AT I: NEXT"
+          },
+          {
+            "match": "2028 FOR I = 0 TO 32 STEP 8: HLIN\n    0,32 AT I: VLIN 0,32 AT I: NEXT",
+            "replacement": "2028 FOR I = 0 TO 32 STEP 8: HLIN 0,32 AT I: VLIN 0,32 AT I: NEXT"
+          },
+          {
+            "match": "2030 VTAB 23: PRINT \"<< I'M NOW\n    SCRAMBLING THE GAME BOARD >>",
+            "replacement": "2030 VTAB 23: PRINT \"<< I'M NOW SCRAMBLING THE GAME BOARD >>"
+          },
+          {
+            "match": "2030 VTAB 23: PRINT \"<< I'M NOW SCRAMBLING THE GAME BOARD >>\n    \"",
+            "replacement": "2030 VTAB 23: PRINT \"<< I'M NOW SCRAMBLING THE GAME BOARD >>\""
+          },
+          {
+            "match": "2040 SX = 4:SY = 4:SC = INT ( RND\n    (1) * 50) + + 100: FOR K =",
+            "replacement": "2040 SX = 4:SY = 4:SC = INT ( RND (1) * 50) + + 100: FOR K ="
+          },
+          {
+            "match": "2040 SX = 4:SY = 4:SC = INT ( RND (1) * 50) + + 100: FOR K =\n    1 TO SC",
+            "replacement": "2040 SX = 4:SY = 4:SC = INT ( RND (1) * 50) + + 100: FOR K = 1 TO SC"
+          },
+          {
+            "match": "2050 D = INT ( RND (1) * 4) + 1:\n    PX = SX + DI(D,1):PY = SY +",
+            "replacement": "2050 D = INT ( RND (1) * 4) + 1: PX = SX + DI(D,1):PY = SY +"
+          },
+          {
+            "match": "2050 D = INT ( RND (1) * 4) + 1: PX = SX + DI(D,1):PY = SY +\n    DI(D,2): IF PX < 1 OR PX > 4",
+            "replacement": "2050 D = INT ( RND (1) * 4) + 1: PX = SX + DI(D,1):PY = SY + DI(D,2): IF PX < 1 OR PX > 4"
+          },
+          {
+            "match": "2050 D = INT ( RND (1) * 4) + 1: PX = SX + DI(D,1):PY = SY + DI(D,2): IF PX < 1 OR PX > 4\n    OR PY < 1 OR PY > 4 THEN 20",
+            "replacement": "2050 D = INT ( RND (1) * 4) + 1: PX = SX + DI(D,1):PY = SY + DI(D,2): IF PX < 1 OR PX > 4 OR PY < 1 OR PY > 4 THEN 20"
+          },
+          {
+            "match": "2050 D = INT ( RND (1) * 4) + 1: PX = SX + DI(D,1):PY = SY + DI(D,2): IF PX < 1 OR PX > 4 OR PY < 1 OR PY > 4 THEN 20\n    50",
+            "replacement": "2050 D = INT ( RND (1) * 4) + 1: PX = SX + DI(D,1):PY = SY + DI(D,2): IF PX < 1 OR PX > 4 OR PY < 1 OR PY > 4 THEN 2050"
+          },
+          {
+            "match": "2061 J = SX:I = SY:CO = 14: GOSUB\n    2200",
+            "replacement": "2061 J = SX:I = SY:CO = 14: GOSUB 2200"
+          },
+          {
+            "match": "2062 J = PX:I = PY:CO = 12: GOSUB\n    2200",
+            "replacement": "2062 J = PX:I = PY:CO = 12: GOSUB 2200"
+          },
+          {
+            "match": "2110 FOR I = 1 TO 4: FOR J = 1 TO\n    4:CO = 14: GOSUB 2200: NEXT",
+            "replacement": "2110 FOR I = 1 TO 4: FOR J = 1 TO 4:CO = 14: GOSUB 2200: NEXT"
+          },
+          {
+            "match": "2110 FOR I = 1 TO 4: FOR J = 1 TO 4:CO = 14: GOSUB 2200: NEXT\n    J,I: RETURN",
+            "replacement": "2110 FOR I = 1 TO 4: FOR J = 1 TO 4:CO = 14: GOSUB 2200: NEXT J,I: RETURN"
+          },
+          {
+            "match": "2205 X = FN C(J):Y = FN C(I): COLOR=\n    CO",
+            "replacement": "2205 X = FN C(J):Y = FN C(I): COLOR= CO"
+          },
+          {
+            "match": "2210 ON B(J,I) + 1 GOSUB 2220,22\n    21,2222,2223,2224,2225,2226,",
+            "replacement": "2210 ON B(J,I) + 1 GOSUB 2220,2221,2222,2223,2224,2225,2226,"
+          },
+          {
+            "match": "2210 ON B(J,I) + 1 GOSUB 2220,2221,2222,2223,2224,2225,2226,\n    2227,2228,2229,2230,2231,223",
+            "replacement": "2210 ON B(J,I) + 1 GOSUB 2220,2221,2222,2223,2224,2225,2226,2227,2228,2229,2230,2231,223"
+          },
+          {
+            "match": "2210 ON B(J,I) + 1 GOSUB 2220,2221,2222,2223,2224,2225,2226,2227,2228,2229,2230,2231,223\n    2,2233,2234,2235: RETURN",
+            "replacement": "2210 ON B(J,I) + 1 GOSUB 2220,2221,2222,2223,2224,2225,2226,2227,2228,2229,2230,2231,2232,2233,2234,2235: RETURN"
+          },
+          {
+            "match": "2221 PLOT X + 2,Y: PLOT X + 1,Y +\n    1: PLOT X + 3,Y + + 1: VLIN",
+            "replacement": "2221 PLOT X + 2,Y: PLOT X + 1,Y + 1: PLOT X + 3,Y + + 1: VLIN"
+          },
+          {
+            "match": "2221 PLOT X + 2,Y: PLOT X + 1,Y + 1: PLOT X + 3,Y + + 1: VLIN\n    Y + 2,Y + 4 AT X: VLIN Y + 2",
+            "replacement": "2221 PLOT X + 2,Y: PLOT X + 1,Y + 1: PLOT X + 3,Y + + 1: VLIN Y + 2,Y + 4 AT X: VLIN Y + 2"
+          },
+          {
+            "match": "2221 PLOT X + 2,Y: PLOT X + 1,Y + 1: PLOT X + 3,Y + + 1: VLIN Y + 2,Y + 4 AT X: VLIN Y + 2\n    ,Y + 4 AT X + 4: HLIN X,X +",
+            "replacement": "2221 PLOT X + 2,Y: PLOT X + 1,Y + 1: PLOT X + 3,Y + + 1: VLIN Y + 2,Y + 4 AT X: VLIN Y + 2,Y + 4 AT X + 4: HLIN X,X +"
+          },
+          {
+            "match": "2221 PLOT X + 2,Y: PLOT X + 1,Y + 1: PLOT X + 3,Y + + 1: VLIN Y + 2,Y + 4 AT X: VLIN Y + 2,Y + 4 AT X + 4: HLIN X,X +\n    + 4 AT Y + 3: RETURN",
+            "replacement": "2221 PLOT X + 2,Y: PLOT X + 1,Y + 1: PLOT X + 3,Y + + 1: VLIN Y + 2,Y + 4 AT X: VLIN Y + 2,Y + 4 AT X + 4: HLIN X,X + + 4 AT Y + 3: RETURN"
+          },
+          {
+            "match": "2222 VLIN Y,Y + 4 AT X: HLIN X,X\n    + 3 AT Y: HLIN X,X + 3 AT Y",
+            "replacement": "2222 VLIN Y,Y + 4 AT X: HLIN X,X + 3 AT Y: HLIN X,X + 3 AT Y"
+          },
+          {
+            "match": "2222 VLIN Y,Y + 4 AT X: HLIN X,X + 3 AT Y: HLIN X,X + 3 AT Y\n    + 2: HLIN X,X + 3 AT Y + 4:",
+            "replacement": "2222 VLIN Y,Y + 4 AT X: HLIN X,X + 3 AT Y: HLIN X,X + 3 AT Y + 2: HLIN X,X + 3 AT Y + 4:"
+          },
+          {
+            "match": "2222 VLIN Y,Y + 4 AT X: HLIN X,X + 3 AT Y: HLIN X,X + 3 AT Y + 2: HLIN X,X + 3 AT Y + 4:\n    PLOT X + 4,Y + 1: PLOT X +",
+            "replacement": "2222 VLIN Y,Y + 4 AT X: HLIN X,X + 3 AT Y: HLIN X,X + 3 AT Y + 2: HLIN X,X + 3 AT Y + 4: PLOT X + 4,Y + 1: PLOT X +"
+          },
+          {
+            "match": "2222 VLIN Y,Y + 4 AT X: HLIN X,X + 3 AT Y: HLIN X,X + 3 AT Y + 2: HLIN X,X + 3 AT Y + 4: PLOT X + 4,Y + 1: PLOT X +\n    4,Y + 3: RETURN",
+            "replacement": "2222 VLIN Y,Y + 4 AT X: HLIN X,X + 3 AT Y: HLIN X,X + 3 AT Y + 2: HLIN X,X + 3 AT Y + 4: PLOT X + 4,Y + 1: PLOT X + 4,Y + 3: RETURN"
+          },
+          {
+            "match": "2223 HLIN X,X + + 4 AT Y: HLIN\n    X,X + 4 AT Y + 4: VLIN Y,Y +",
+            "replacement": "2223 HLIN X,X + + 4 AT Y: HLIN X,X + 4 AT Y + 4: VLIN Y,Y +"
+          },
+          {
+            "match": "2223 HLIN X,X + + 4 AT Y: HLIN X,X + 4 AT Y + 4: VLIN Y,Y +\n    4 AT X: RETURN",
+            "replacement": "2223 HLIN X,X + + 4 AT Y: HLIN X,X + 4 AT Y + 4: VLIN Y,Y + 4 AT X: RETURN"
+          },
+          {
+            "match": "2224 HLIN X,X + 3 AT Y: HLIN X,X\n    + 3 AT Y + 4: VLIN Y,Y + 4 AT",
+            "replacement": "2224 HLIN X,X + 3 AT Y: HLIN X,X + 3 AT Y + 4: VLIN Y,Y + 4 AT"
+          },
+          {
+            "match": "2224 HLIN X,X + 3 AT Y: HLIN X,X + 3 AT Y + 4: VLIN Y,Y + 4 AT\n    X: VLIN Y + 1,Y + 3 AT X + 4",
+            "replacement": "2224 HLIN X,X + 3 AT Y: HLIN X,X + 3 AT Y + 4: VLIN Y,Y + 4 AT X: VLIN Y + 1,Y + 3 AT X + 4"
+          },
+          {
+            "match": "2224 HLIN X,X + 3 AT Y: HLIN X,X + 3 AT Y + 4: VLIN Y,Y + 4 AT X: VLIN Y + 1,Y + 3 AT X + 4\n    : RETURN",
+            "replacement": "2224 HLIN X,X + 3 AT Y: HLIN X,X + 3 AT Y + 4: VLIN Y,Y + 4 AT X: VLIN Y + 1,Y + 3 AT X + 4: RETURN"
+          },
+          {
+            "match": "2225 HLIN X,X + 4 AT Y: HLIN X,X\n    + 3 AT Y + 2: HLIN X,X + 4 AT",
+            "replacement": "2225 HLIN X,X + 4 AT Y: HLIN X,X + 3 AT Y + 2: HLIN X,X + 4 AT"
+          },
+          {
+            "match": "2225 HLIN X,X + 4 AT Y: HLIN X,X + 3 AT Y + 2: HLIN X,X + 4 AT\n    Y + 4: VLIN Y,Y + 4 AT X: RETURN",
+            "replacement": "2225 HLIN X,X + 4 AT Y: HLIN X,X + 3 AT Y + 2: HLIN X,X + 4 AT Y + 4: VLIN Y,Y + 4 AT X: RETURN"
+          },
+          {
+            "match": "2226 HLIN X,X + 4 AT Y: HLIN X,X\n    + 3 AT Y + 2: VLIN Y,Y + 4 AT",
+            "replacement": "2226 HLIN X,X + 4 AT Y: HLIN X,X + 3 AT Y + 2: VLIN Y,Y + 4 AT"
+          },
+          {
+            "match": "2226 HLIN X,X + 4 AT Y: HLIN X,X + 3 AT Y + 2: VLIN Y,Y + 4 AT\n    X: RETURN",
+            "replacement": "2226 HLIN X,X + 4 AT Y: HLIN X,X + 3 AT Y + 2: VLIN Y,Y + 4 AT X: RETURN"
+          },
+          {
+            "match": "2227 HLIN X,X + 3 AT Y: HLIN X,X\n    + 4 AT Y + 4: VLIN Y,Y + 4 AT",
+            "replacement": "2227 HLIN X,X + 3 AT Y: HLIN X,X + 4 AT Y + 4: VLIN Y,Y + 4 AT"
+          },
+          {
+            "match": "2227 HLIN X,X + 3 AT Y: HLIN X,X + 4 AT Y + 4: VLIN Y,Y + 4 AT\n    X: VLIN Y + 2,Y + 4 AT X + 4",
+            "replacement": "2227 HLIN X,X + 3 AT Y: HLIN X,X + 4 AT Y + 4: VLIN Y,Y + 4 AT X: VLIN Y + 2,Y + 4 AT X + 4"
+          },
+          {
+            "match": "2227 HLIN X,X + 3 AT Y: HLIN X,X + 4 AT Y + 4: VLIN Y,Y + 4 AT X: VLIN Y + 2,Y + 4 AT X + 4\n    : PLOT X + 3,Y + 2: RETURN",
+            "replacement": "2227 HLIN X,X + 3 AT Y: HLIN X,X + 4 AT Y + 4: VLIN Y,Y + 4 AT X: VLIN Y + 2,Y + 4 AT X + 4: PLOT X + 3,Y + 2: RETURN"
+          },
+          {
+            "match": "2228 HLIN X,X + 4 AT Y + 2: VLIN\n    Y,Y + 4 AT X: VLIN Y,Y + 4 AT",
+            "replacement": "2228 HLIN X,X + 4 AT Y + 2: VLIN Y,Y + 4 AT X: VLIN Y,Y + 4 AT"
+          },
+          {
+            "match": "2228 HLIN X,X + 4 AT Y + 2: VLIN Y,Y + 4 AT X: VLIN Y,Y + 4 AT\n    X + 4: RETURN",
+            "replacement": "2228 HLIN X,X + 4 AT Y + 2: VLIN Y,Y + 4 AT X: VLIN Y,Y + 4 AT X + 4: RETURN"
+          },
+          {
+            "match": "2229 HLIN X,X + 4 AT Y: HLIN X,X\n    + 4 AT Y + 4: VLIN Y,Y + 4 AT",
+            "replacement": "2229 HLIN X,X + 4 AT Y: HLIN X,X + 4 AT Y + 4: VLIN Y,Y + 4 AT"
+          },
+          {
+            "match": "2229 HLIN X,X + 4 AT Y: HLIN X,X + 4 AT Y + 4: VLIN Y,Y + 4 AT\n    X + 2: RETURN",
+            "replacement": "2229 HLIN X,X + 4 AT Y: HLIN X,X + 4 AT Y + 4: VLIN Y,Y + 4 AT X + 2: RETURN"
+          },
+          {
+            "match": "2230 HLIN X,X + 4 AT Y: HLIN X +\n    1,X + 2 AT Y + 4: PLOT X,Y +",
+            "replacement": "2230 HLIN X,X + 4 AT Y: HLIN X + 1,X + 2 AT Y + 4: PLOT X,Y +"
+          },
+          {
+            "match": "2230 HLIN X,X + 4 AT Y: HLIN X + 1,X + 2 AT Y + 4: PLOT X,Y +\n    3: VLIN Y,Y + 4 AT X + 2: RETURN",
+            "replacement": "2230 HLIN X,X + 4 AT Y: HLIN X + 1,X + 2 AT Y + 4: PLOT X,Y + 3: VLIN Y,Y + 4 AT X + 2: RETURN"
+          },
+          {
+            "match": "2231 VLIN Y,Y + 4 AT X: PLOT X +\n    1,Y + 2: PLOT X + 2,Y + 1: PLOT",
+            "replacement": "2231 VLIN Y,Y + 4 AT X: PLOT X + 1,Y + 2: PLOT X + 2,Y + 1: PLOT"
+          },
+          {
+            "match": "2231 VLIN Y,Y + 4 AT X: PLOT X + 1,Y + 2: PLOT X + 2,Y + 1: PLOT\n    X + 2,Y + 3: PLOT X + 3,Y: PLOT",
+            "replacement": "2231 VLIN Y,Y + 4 AT X: PLOT X + 1,Y + 2: PLOT X + 2,Y + 1: PLOT X + 2,Y + 3: PLOT X + 3,Y: PLOT"
+          },
+          {
+            "match": "2231 VLIN Y,Y + 4 AT X: PLOT X + 1,Y + 2: PLOT X + 2,Y + 1: PLOT X + 2,Y + 3: PLOT X + 3,Y: PLOT\n    X + 3,Y + 4: RETURN",
+            "replacement": "2231 VLIN Y,Y + 4 AT X: PLOT X + 1,Y + 2: PLOT X + 2,Y + 1: PLOT X + 2,Y + 3: PLOT X + 3,Y: PLOT X + 3,Y + 4: RETURN"
+          },
+          {
+            "match": "2232 HLIN X,X + 4 AT Y + 4: VLIN\n    Y,Y + 4 AT X: RETURN",
+            "replacement": "2232 HLIN X,X + 4 AT Y + 4: VLIN Y,Y + 4 AT X: RETURN"
+          },
+          {
+            "match": "2233 VLIN Y,Y + 4 AT X: VLIN Y,Y\n    + 4 AT X + 4: PLOT X + 1,Y +",
+            "replacement": "2233 VLIN Y,Y + 4 AT X: VLIN Y,Y + 4 AT X + 4: PLOT X + 1,Y +"
+          },
+          {
+            "match": "2233 VLIN Y,Y + 4 AT X: VLIN Y,Y + 4 AT X + 4: PLOT X + 1,Y +\n    1: PLOT X + 3,Y + 1: PLOT X +",
+            "replacement": "2233 VLIN Y,Y + 4 AT X: VLIN Y,Y + 4 AT X + 4: PLOT X + 1,Y + 1: PLOT X + 3,Y + 1: PLOT X +"
+          },
+          {
+            "match": "2233 VLIN Y,Y + 4 AT X: VLIN Y,Y + 4 AT X + 4: PLOT X + 1,Y + 1: PLOT X + 3,Y + 1: PLOT X +\n    2,Y + 2: RETURN",
+            "replacement": "2233 VLIN Y,Y + 4 AT X: VLIN Y,Y + 4 AT X + 4: PLOT X + 1,Y + 1: PLOT X + 3,Y + 1: PLOT X + 2,Y + 2: RETURN"
+          },
+          {
+            "match": "2234 VLIN Y,Y + 4 AT X: VLIN Y,Y\n    + 4 AT X + 4: PLOT X + 1,Y +",
+            "replacement": "2234 VLIN Y,Y + 4 AT X: VLIN Y,Y + 4 AT X + 4: PLOT X + 1,Y +"
+          },
+          {
+            "match": "2234 VLIN Y,Y + 4 AT X: VLIN Y,Y + 4 AT X + 4: PLOT X + 1,Y +\n    1: PLOT X + 2,Y + 2: PLOT X +",
+            "replacement": "2234 VLIN Y,Y + 4 AT X: VLIN Y,Y + 4 AT X + 4: PLOT X + 1,Y + 1: PLOT X + 2,Y + 2: PLOT X +"
+          },
+          {
+            "match": "2234 VLIN Y,Y + 4 AT X: VLIN Y,Y + 4 AT X + 4: PLOT X + 1,Y + 1: PLOT X + 2,Y + 2: PLOT X +\n    3,Y + 3: RETURN",
+            "replacement": "2234 VLIN Y,Y + 4 AT X: VLIN Y,Y + 4 AT X + 4: PLOT X + 1,Y + 1: PLOT X + 2,Y + 2: PLOT X + 3,Y + 3: RETURN"
+          },
+          {
+            "match": "2235 VLIN Y,Y + 4 AT X: VLIN Y,Y\n    + 4 AT X + 4: HLIN X,X + 4 AT",
+            "replacement": "2235 VLIN Y,Y + 4 AT X: VLIN Y,Y + 4 AT X + 4: HLIN X,X + 4 AT"
+          },
+          {
+            "match": "2235 VLIN Y,Y + 4 AT X: VLIN Y,Y + 4 AT X + 4: HLIN X,X + 4 AT\n    Y: HLIN X,X + 4 AT Y + 4: RETURN",
+            "replacement": "2235 VLIN Y,Y + 4 AT X: VLIN Y,Y + 4 AT X + 4: HLIN X,X + 4 AT Y: HLIN X,X + 4 AT Y + 4: RETURN"
+          },
+          {
+            "match": "3010 HOME : PRINT \"MOVE WHICH PI\n    ECE : \";: GET ANS$: PRINT AN",
+            "replacement": "3010 HOME : PRINT \"MOVE WHICH PIECE : \";: GET ANS$: PRINT AN"
+          },
+          {
+            "match": "3010 HOME : PRINT \"MOVE WHICH PIECE : \";: GET ANS$: PRINT AN\n    S$",
+            "replacement": "3010 HOME : PRINT \"MOVE WHICH PIECE : \";: GET ANS$: PRINT ANS$"
+          },
+          {
+            "match": "3015 IF ANS$ < \"A\" OR ANS$ > \"Z\"\n    THEN PRINT CHR$ (7): GOTO",
+            "replacement": "3015 IF ANS$ < \"A\" OR ANS$ > \"Z\" THEN PRINT CHR$ (7): GOTO"
+          },
+          {
+            "match": "3015 IF ANS$ < \"A\" OR ANS$ > \"Z\" THEN PRINT CHR$ (7): GOTO\n    3010",
+            "replacement": "3015 IF ANS$ < \"A\" OR ANS$ > \"Z\" THEN PRINT CHR$ (7): GOTO 3010"
+          },
+          {
+            "match": "3020 FOR K = 1 TO 4:PX = SX + DI\n    R(K,1):PY = SY + DIR(K,2)",
+            "replacement": "3020 FOR K = 1 TO 4:PX = SX + DIR(K,1):PY = SY + DIR(K,2)"
+          },
+          {
+            "match": "3025 IF PX < 1 OR PX > 4 OR PY <\n    1 OR PY > 4 THEN 3040",
+            "replacement": "3025 IF PX < 1 OR PX > 4 OR PY < 1 OR PY > 4 THEN 3040"
+          },
+          {
+            "match": "3030 IF B(PX,PY) = ASC (ANS$) -\n    64 THEN MO = MO + 1: GOTO 31",
+            "replacement": "3030 IF B(PX,PY) = ASC (ANS$) - 64 THEN MO = MO + 1: GOTO 31"
+          },
+          {
+            "match": "3030 IF B(PX,PY) = ASC (ANS$) - 64 THEN MO = MO + 1: GOTO 31\n    00",
+            "replacement": "3030 IF B(PX,PY) = ASC (ANS$) - 64 THEN MO = MO + 1: GOTO 3100"
+          },
+          {
+            "match": "3040 NEXT K: PRINT CHR$ (7): GOTO\n    3010",
+            "replacement": "3040 NEXT K: PRINT CHR$ (7): GOTO 3010"
+          },
+          {
+            "match": "3100 B(SX,SY) = B(PX,PY):J = SX:I\n    = SY:CO = 14: GOSUB 2200",
+            "replacement": "3100 B(SX,SY) = B(PX,PY):J = SX:I = SY:CO = 14: GOSUB 2200"
+          },
+          {
+            "match": "3110 J = PX:I = PY:CO = 12: GOSUB\n    2200:B(PX,PY) = 0:SX = PX:SY",
+            "replacement": "3110 J = PX:I = PY:CO = 12: GOSUB 2200:B(PX,PY) = 0:SX = PX:SY"
+          },
+          {
+            "match": "3110 J = PX:I = PY:CO = 12: GOSUB 2200:B(PX,PY) = 0:SX = PX:SY\n    = PY",
+            "replacement": "3110 J = PX:I = PY:CO = 12: GOSUB 2200:B(PX,PY) = 0:SX = PX:SY = PY"
+          },
+          {
+            "match": "3200 K = 0: FOR I = 1 TO 4: FOR J\n    = 1 TO 4:K = K + 1: IF K =",
+            "replacement": "3200 K = 0: FOR I = 1 TO 4: FOR J = 1 TO 4:K = K + 1: IF K ="
+          },
+          {
+            "match": "3200 K = 0: FOR I = 1 TO 4: FOR J = 1 TO 4:K = K + 1: IF K =\n    16 THEN K = 0",
+            "replacement": "3200 K = 0: FOR I = 1 TO 4: FOR J = 1 TO 4:K = K + 1: IF K = 16 THEN K = 0"
+          },
+          {
+            "match": "3210 IF B(J,I) = K THEN NEXT J,\n    I: RETURN",
+            "replacement": "3210 IF B(J,I) = K THEN NEXT J,I: RETURN"
+          },
+          {
+            "match": "    !\": PRINT : PRINT \"IT WAS SC\n    RAMBLED \"SC\" TIMES, \": PRINT",
+            "replacement": "    !\": PRINT : PRINT \"IT WAS SCRAMBLED \"SC\" TIMES, \": PRINT"
+          },
+          {
+            "match": "    !\": PRINT : PRINT \"IT WAS SCRAMBLED \"SC\" TIMES, \": PRINT\n    \"AND YOU SOLVED IT IN \"MO\" M",
+            "replacement": "    !\": PRINT : PRINT \"IT WAS SCRAMBLED \"SC\" TIMES, \": PRINT \"AND YOU SOLVED IT IN \"MO\" M"
+          },
+          {
+            "match": "    !\": PRINT : PRINT \"IT WAS SCRAMBLED \"SC\" TIMES, \": PRINT \"AND YOU SOLVED IT IN \"MO\" M\n    OVES. \"",
+            "replacement": "    !\": PRINT : PRINT \"IT WAS SCRAMBLED \"SC\" TIMES, \": PRINT \"AND YOU SOLVED IT IN \"MO\" MOVES. \""
+          },
+          {
+            "match": "4020 INPUT \"DO YOU WISH TO PLAY\n    AGAIN? \";ANS$: IF LEFT$ (AN",
+            "replacement": "4020 INPUT \"DO YOU WISH TO PLAY AGAIN? \";ANS$: IF LEFT$ (AN"
+          },
+          {
+            "match": "4020 INPUT \"DO YOU WISH TO PLAY AGAIN? \";ANS$: IF LEFT$ (AN\n    S$,1) = \"Y\" THEN RUN",
+            "replacement": "4020 INPUT \"DO YOU WISH TO PLAY AGAIN? \";ANS$: IF LEFT$ (ANS$,1) = \"Y\" THEN RUN"
+          }
+        ]
+      }
+    },
+    "0012": {
+      "listing-a": {
+        "blocks": [
+          "mental-main"
+        ],
+        "format": "bas",
+        "pdf_wraps": "listing-a"
+      }
+    },
+    "0013": {
+      "listing": {
+        "blocks": [
+          "fireworks-main"
+        ],
+        "format": "bas",
+        "pdf_wraps": "listing"
+      }
+    },
+    "0015": {
+      "conversion-listing-a": {
+        "blocks": [
+          "conversion-main"
+        ],
+        "format": "bas",
+        "pdf_wraps": "conversion-listing-a"
+      }
+    },
+    "0018": {
+      "ending-source-program": {
+        "blocks": [
+          "b-source-program"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "ending-assembler-output": {
+        "blocks": [
+          "b-assembler-output"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0019": {
+      "opening-save-example": {
+        "blocks": [
+          "opening-save-example"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "opening-load-examples": {
+        "blocks": [
+          "opening-load-examples"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "opening-main-dump": {
+        "blocks": [
+          "opening-main-dump"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "opening-main-input": {
+        "blocks": [
+          "opening-main-input"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "*1000:A9 C1 20 ED FD 18 69 1: C9\n      DB D0 F6 60",
+            "replacement": "*1000:A9 C1 20 ED FD 18 69 1: C9 DB D0 F6 60"
+          }
+        ]
+      },
+      "opening-main-run-output": {
+        "blocks": [
+          "opening-main-run-output"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "opening-additional-dump": {
+        "blocks": [
+          "opening-additional-dump"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "opening-screen-code-image-text": {
+        "blocks": [
+          "opening-screen-code-image-text"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "opening-game-keyboard-dump-image-text": {
+        "blocks": [
+          "opening-game-keyboard-dump-image-text"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "opening-game-screen-dump-image-text": {
+        "blocks": [
+          "opening-game-screen-dump-image-text"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "ending-snack-keyboard-dump": {
+        "blocks": [
+          "ending-snack-keyboard-dump"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "ending-snack-screen-dump-text": {
+        "blocks": [
+          "ending-snack-screen-dump-text"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "ending-make-keyboard-dump-text": {
+        "blocks": [
+          "ending-make-keyboard-dump-text"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "ending-make-screen-dump-text": {
+        "blocks": [
+          "ending-make-screen-dump-text"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0020": {
+      "test-a": {
+        "blocks": [
+          "test-a"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "binary-a": {
+        "blocks": [
+          "binary-a"
+        ],
+        "format": "pas",
+        "pdf_wraps": "binary-a"
+      },
+      "factorial": {
+        "blocks": [
+          "factorial"
+        ],
+        "format": "pas",
+        "pdf_wraps": "factorial"
+      },
+      "direct": {
+        "blocks": [
+          "direct"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "indirect": {
+        "blocks": [
+          "indirect"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "polynomial-a": {
+        "blocks": [
+          "polynomial-a"
+        ],
+        "format": "pli",
+        "pdf_wraps": "polynomial-a"
+      }
+    },
+    "0021": {
+      "syntax-instruction": {
+        "blocks": [
+          "syntax-instruction"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "syntax-comment": {
+        "blocks": [
+          "syntax-comment"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "source-example": {
+        "blocks": [
+          "source-example"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "machine-byte-dump": {
+        "blocks": [
+          "machine-byte-dump"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "basic-loader": {
+        "blocks": [
+          "basic-loader"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "30 PRINT : PRINT :\n   PRINT",
+            "replacement": "30 PRINT : PRINT : PRINT"
+          }
+        ]
+      }
+    },
+    "0025": {
+      "program": {
+        "blocks": [
+          "a-northwest-program-opening",
+          "b-northwest-program-ending"
+        ],
+        "format": "bas",
+        "pdf_wraps": "program"
+      }
+    },
+    "0026": {
+      "p174-schema-text": {
+        "blocks": [
+          "p174-schema-text"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p177-structure-text": {
+        "blocks": [
+          "p177-structure-text"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0028": {
+      "ending-listing": {
+        "blocks": [
+          "update-program"
+        ],
+        "format": "bas",
+        "pdf_wraps": "ending-listing"
+      }
+    },
+    "0030": {
+      "p206-listing1": {
+        "blocks": [
+          "p206-listing1"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p207-spc-character-example": {
+        "blocks": [
+          "p207-spc-character-example"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "p208-listing2": {
+        "blocks": [
+          "p208-listing2"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p209-z80-example": {
+        "blocks": [
+          "p209-z80-example"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "p209-listing3": {
+        "blocks": [
+          "p209-listing3"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0033": {
+      "ending-adc-equates": {
+        "blocks": [
+          "b-figure28-8080-program"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0036": {
+      "tunnel-main": {
+        "blocks": [
+          "tunnel-main"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "2 HS = PEEK (800) * 100 + PEEK\n(801): IF HS = 25755 THEN HS",
+            "replacement": "2 HS = PEEK (800) * 100 + PEEK (801): IF HS = 25755 THEN HS"
+          },
+          {
+            "match": "2 HS = PEEK (800) * 100 + PEEK (801): IF HS = 25755 THEN HS\n= 0",
+            "replacement": "2 HS = PEEK (800) * 100 + PEEK (801): IF HS = 25755 THEN HS = 0"
+          },
+          {
+            "match": "10 HGR : HCOLOR= 3:X = 50:SX = S\nB0:SY = 0:Y = 0:TM = TB",
+            "replacement": "10 HGR : HCOLOR= 3:X = 50:SX = SB0:SY = 0:Y = 0:TM = TB"
+          },
+          {
+            "match": "12 IF INT (I1 / 5) * 5 = I1 THEN\nGO = 6:SX = SX - 5:TM = TM +",
+            "replacement": "12 IF INT (I1 / 5) * 5 = I1 THEN GO = 6:SX = SX - 5:TM = TM +"
+          },
+          {
+            "match": "12 IF INT (I1 / 5) * 5 = I1 THEN GO = 6:SX = SX - 5:TM = TM +\n100:SB = SX:TB = TM",
+            "replacement": "12 IF INT (I1 / 5) * 5 = I1 THEN GO = 6:SX = SX - 5:TM = TM + 100:SB = SX:TB = TM"
+          },
+          {
+            "match": "14 IF INT (I1 / 7) * 7 = I1 THEN\nPRINT \"\";SL, = SL + 1",
+            "replacement": "14 IF INT (I1 / 7) * 7 = I1 THEN PRINT \"\";SL, = SL + 1"
+          },
+          {
+            "match": "15 IF SC > HS THEN HS = SC: VTAB\n22: HTAB 36: PRINT HS",
+            "replacement": "15 IF SC > HS THEN HS = SC: VTAB 22: HTAB 36: PRINT HS"
+          },
+          {
+            "match": "16 IF 16 < I1 THEN TEXT : HOME\n: FLASH : PRINT \"NICE PLAY!!",
+            "replacement": "16 IF 16 < I1 THEN TEXT : HOME: FLASH : PRINT \"NICE PLAY!!"
+          },
+          {
+            "match": "16 IF 16 < I1 THEN TEXT : HOME: FLASH : PRINT \"NICE PLAY!!\n!\": FOR T = 0 TO 3500: NEXT",
+            "replacement": "16 IF 16 < I1 THEN TEXT : HOME: FLASH : PRINT \"NICE PLAY!!!\": FOR T = 0 TO 3500: NEXT"
+          },
+          {
+            "match": "16 IF 16 < I1 THEN TEXT : HOME: FLASH : PRINT \"NICE PLAY!!!\": FOR T = 0 TO 3500: NEXT\nT:SL = - 1: GOTO 125",
+            "replacement": "16 IF 16 < I1 THEN TEXT : HOME: FLASH : PRINT \"NICE PLAY!!!\": FOR T = 0 TO 3500: NEXT T:SL = - 1: GOTO 125"
+          },
+          {
+            "match": "17 VTAB 23: INVERSE : PRINT \"ROU\nND(1-16):\"I1: NORMAL",
+            "replacement": "17 VTAB 23: INVERSE : PRINT \"ROUND(1-16):\"I1: NORMAL"
+          },
+          {
+            "match": "20 X = X + ( RND (8) * GO - (GO /\n2)):SX = SX + ( RND (0) * GO",
+            "replacement": "20 X = X + ( RND (8) * GO - (GO / 2)):SX = SX + ( RND (0) * GO"
+          },
+          {
+            "match": "20 X = X + ( RND (8) * GO - (GO / 2)):SX = SX + ( RND (0) * GO\n- (GO / 2))",
+            "replacement": "20 X = X + ( RND (8) * GO - (GO / 2)):SX = SX + ( RND (0) * GO - (GO / 2))"
+          },
+          {
+            "match": "22 IF X > SX + 30 THEN Y = S:X =\nXC:SY = SS:SX = XS",
+            "replacement": "22 IF X > SX + 30 THEN Y = S:X = XC:SY = SS:SX = XS"
+          },
+          {
+            "match": "23 IF (SX + 50) - X > 40 THEN Y =\nS:X = XC:SY = SS:SX = XS",
+            "replacement": "23 IF (SX + 50) - X > 40 THEN Y = S:X = XC:SY = SS:SX = XS"
+          },
+          {
+            "match": "25 IF SX + 70 > 189 OR X < 0 THEN\nY = S:X = XC:SY = SS:SX = XS",
+            "replacement": "25 IF SX + 70 > 189 OR X < 0 THEN Y = S:X = XC:SY = SS:SX = XS"
+          },
+          {
+            "match": "40 IF SY > 278 THEN Y = 0:SY = 0\n: GOTO 80",
+            "replacement": "40 IF SY > 278 THEN Y = 0:SY = 0: GOTO 80"
+          },
+          {
+            "match": "50 GU(Y) = INT (X):GY(SY) = INT\n(SX + 50)",
+            "replacement": "50 GU(Y) = INT (X):GY(SY) = INT (SX + 50)"
+          },
+          {
+            "match": "66 HCOLOR= 1: HPLOT SY,SX + 50 TO\nSY,SX + 70: HPLOT SY + 1,SX",
+            "replacement": "66 HCOLOR= 1: HPLOT SY,SX + 50 TO SY,SX + 70: HPLOT SY + 1,SX"
+          },
+          {
+            "match": "66 HCOLOR= 1: HPLOT SY,SX + 50 TO SY,SX + 70: HPLOT SY + 1,SX\n+ 50 TO SY + 1,SX + 70: HCOLOR=",
+            "replacement": "66 HCOLOR= 1: HPLOT SY,SX + 50 TO SY,SX + 70: HPLOT SY + 1,SX + 50 TO SY + 1,SX + 70: HCOLOR="
+          },
+          {
+            "match": "66 HCOLOR= 1: HPLOT SY,SX + 50 TO SY,SX + 70: HPLOT SY + 1,SX + 50 TO SY + 1,SX + 70: HCOLOR=\n3: HPLOT SY,SX + 70 TO SY,15",
+            "replacement": "66 HCOLOR= 1: HPLOT SY,SX + 50 TO SY,SX + 70: HPLOT SY + 1,SX + 50 TO SY + 1,SX + 70: HCOLOR= 3: HPLOT SY,SX + 70 TO SY,15"
+          },
+          {
+            "match": "66 HCOLOR= 1: HPLOT SY,SX + 50 TO SY,SX + 70: HPLOT SY + 1,SX + 50 TO SY + 1,SX + 70: HCOLOR= 3: HPLOT SY,SX + 70 TO SY,15\n9",
+            "replacement": "66 HCOLOR= 1: HPLOT SY,SX + 50 TO SY,SX + 70: HPLOT SY + 1,SX + 50 TO SY + 1,SX + 70: HCOLOR= 3: HPLOT SY,SX + 70 TO SY,159"
+          },
+          {
+            "match": "125 : RESTORE :TI = 24576: POKE -\n16368,0:TM = TB",
+            "replacement": "125 : RESTORE :TI = 24576: POKE - 16368,0:TM = TB"
+          },
+          {
+            "match": "127 TEXT : HOME : PRINT \"YOUR SC\nORE>\";SC: PRINT \"HIGH SCORE>",
+            "replacement": "127 TEXT : HOME : PRINT \"YOUR SCORE>\";SC: PRINT \"HIGH SCORE>"
+          },
+          {
+            "match": "127 TEXT : HOME : PRINT \"YOUR SCORE>\";SC: PRINT \"HIGH SCORE>\n\";HS: VTAB 10: HTAB 20: FLASH",
+            "replacement": "127 TEXT : HOME : PRINT \"YOUR SCORE>\";SC: PRINT \"HIGH SCORE>\";HS: VTAB 10: HTAB 20: FLASH"
+          },
+          {
+            "match": "127 TEXT : HOME : PRINT \"YOUR SCORE>\";SC: PRINT \"HIGH SCORE>\";HS: VTAB 10: HTAB 20: FLASH\n: PRINT \"G A M E O V E R\": NORMAL",
+            "replacement": "127 TEXT : HOME : PRINT \"YOUR SCORE>\";SC: PRINT \"HIGH SCORE>\";HS: VTAB 10: HTAB 20: FLASH: PRINT \"G A M E O V E R\": NORMAL"
+          },
+          {
+            "match": "127 TEXT : HOME : PRINT \"YOUR SCORE>\";SC: PRINT \"HIGH SCORE>\";HS: VTAB 10: HTAB 20: FLASH: PRINT \"G A M E O V E R\": NORMAL\n: PRINT \"DO YOU WANT TO PLAY AGAI",
+            "replacement": "127 TEXT : HOME : PRINT \"YOUR SCORE>\";SC: PRINT \"HIGH SCORE>\";HS: VTAB 10: HTAB 20: FLASH: PRINT \"G A M E O V E R\": NORMAL: PRINT \"DO YOU WANT TO PLAY AGAI"
+          },
+          {
+            "match": "127 TEXT : HOME : PRINT \"YOUR SCORE>\";SC: PRINT \"HIGH SCORE>\";HS: VTAB 10: HTAB 20: FLASH: PRINT \"G A M E O V E R\": NORMAL: PRINT \"DO YOU WANT TO PLAY AGAI\nN?(Y/N)\";: GET W$: PRINT W$",
+            "replacement": "127 TEXT : HOME : PRINT \"YOUR SCORE>\";SC: PRINT \"HIGH SCORE>\";HS: VTAB 10: HTAB 20: FLASH: PRINT \"G A M E O V E R\": NORMAL: PRINT \"DO YOU WANT TO PLAY AGAIN?(Y/N)\";: GET W$: PRINT W$"
+          },
+          {
+            "match": "128 H1 = HS - 100 * ( INT (HS / 1\n00)):H2 = INT (HS / 100)",
+            "replacement": "128 H1 = HS - 100 * ( INT (HS / 100)):H2 = INT (HS / 100)"
+          },
+          {
+            "match": "130 IF W$ = \"Y\" THEN CLEAR : GOTO\n1",
+            "replacement": "130 IF W$ = \"Y\" THEN CLEAR : GOTO 1"
+          },
+          {
+            "match": "131 IF W$ = \"N\" THEN HOME : INVERSE\n: PRINT \"G O O D B Y E\": NORMAL",
+            "replacement": "131 IF W$ = \"N\" THEN HOME : INVERSE: PRINT \"G O O D B Y E\": NORMAL"
+          },
+          {
+            "match": "131 IF W$ = \"N\" THEN HOME : INVERSE: PRINT \"G O O D B Y E\": NORMAL\n: END",
+            "replacement": "131 IF W$ = \"N\" THEN HOME : INVERSE: PRINT \"G O O D B Y E\": NORMAL: END"
+          },
+          {
+            "match": "140 POKE TI,D:TI = TI + 1: GOTO\n135",
+            "replacement": "140 POKE TI,D:TI = TI + 1: GOTO 135"
+          },
+          {
+            "match": "150 SCALE= 1: ROT= 15:X = 4:Y =\n(GU(X) + GY(X)) / 2",
+            "replacement": "150 SCALE= 1: ROT= 15:X = 4:Y = (GU(X) + GY(X)) / 2"
+          },
+          {
+            "match": "151 HOME : VTAB 21: PRINT \"MY SP\nACE SHIP\" TAB( 29)\"SCORE=>\":",
+            "replacement": "151 HOME : VTAB 21: PRINT \"MY SPACE SHIP\" TAB( 29)\"SCORE=>\":"
+          },
+          {
+            "match": "151 HOME : VTAB 21: PRINT \"MY SPACE SHIP\" TAB( 29)\"SCORE=>\":\nPRINT \"TIME=>\" TAB( 25)\"HIG",
+            "replacement": "151 HOME : VTAB 21: PRINT \"MY SPACE SHIP\" TAB( 29)\"SCORE=>\": PRINT \"TIME=>\" TAB( 25)\"HIG"
+          },
+          {
+            "match": "151 HOME : VTAB 21: PRINT \"MY SPACE SHIP\" TAB( 29)\"SCORE=>\": PRINT \"TIME=>\" TAB( 25)\"HIG\nH SCORE:\"",
+            "replacement": "151 HOME : VTAB 21: PRINT \"MY SPACE SHIP\" TAB( 29)\"SCORE=>\": PRINT \"TIME=>\" TAB( 25)\"HIGH SCORE:\""
+          },
+          {
+            "match": "152 FOR GK = 150 TO 160: HCOLOR=\n3: HPLOT 0,GK TO 164,GK: NEXT",
+            "replacement": "152 FOR GK = 150 TO 160: HCOLOR= 3: HPLOT 0,GK TO 164,GK: NEXT"
+          },
+          {
+            "match": "152 FOR GK = 150 TO 160: HCOLOR= 3: HPLOT 0,GK TO 164,GK: NEXT\nGK",
+            "replacement": "152 FOR GK = 150 TO 160: HCOLOR= 3: HPLOT 0,GK TO 164,GK: NEXT GK"
+          },
+          {
+            "match": "154 FOR GK = 10 TO SL * 10 STEP\n10: HCOLOR= 0: DRAW 1 AT GK,",
+            "replacement": "154 FOR GK = 10 TO SL * 10 STEP 10: HCOLOR= 0: DRAW 1 AT GK,"
+          },
+          {
+            "match": "154 FOR GK = 10 TO SL * 10 STEP 10: HCOLOR= 0: DRAW 1 AT GK,\n155: NEXT GK: GOTO 156",
+            "replacement": "154 FOR GK = 10 TO SL * 10 STEP 10: HCOLOR= 0: DRAW 1 AT GK,155: NEXT GK: GOTO 156"
+          },
+          {
+            "match": "155 DATA 1,0,4,0,6,6,7,6,3,4,3,6\n,6,5,1,4,1,6,1,5,1,4,4,7,2,7",
+            "replacement": "155 DATA 1,0,4,0,6,6,7,6,3,4,3,6,6,5,1,4,1,6,1,5,1,4,4,7,2,7"
+          },
+          {
+            "match": "155 DATA 1,0,4,0,6,6,7,6,3,4,3,6,6,5,1,4,1,6,1,5,1,4,4,7,2,7\n,56,0,8",
+            "replacement": "155 DATA 1,0,4,0,6,6,7,6,3,4,3,6,6,5,1,4,1,6,1,5,1,4,4,7,2,7,56,0,8"
+          },
+          {
+            "match": "156 FOR QP = 0 TO 5: XDRAW 1 AT\nX,Y: FOR SI = 0 TO 30: NEXT",
+            "replacement": "156 FOR QP = 0 TO 5: XDRAW 1 AT X,Y: FOR SI = 0 TO 30: NEXT"
+          },
+          {
+            "match": "156 FOR QP = 0 TO 5: XDRAW 1 AT X,Y: FOR SI = 0 TO 30: NEXT\nSI: XDRAW 1 AT X,Y: FOR SI =",
+            "replacement": "156 FOR QP = 0 TO 5: XDRAW 1 AT X,Y: FOR SI = 0 TO 30: NEXT SI: XDRAW 1 AT X,Y: FOR SI ="
+          },
+          {
+            "match": "156 FOR QP = 0 TO 5: XDRAW 1 AT X,Y: FOR SI = 0 TO 30: NEXT SI: XDRAW 1 AT X,Y: FOR SI =\n0 TO 20: NEXT SI: PRINT \"\";:",
+            "replacement": "156 FOR QP = 0 TO 5: XDRAW 1 AT X,Y: FOR SI = 0 TO 30: NEXT SI: XDRAW 1 AT X,Y: FOR SI = 0 TO 20: NEXT SI: PRINT \"\";:"
+          },
+          {
+            "match": "156 FOR QP = 0 TO 5: XDRAW 1 AT X,Y: FOR SI = 0 TO 30: NEXT SI: XDRAW 1 AT X,Y: FOR SI = 0 TO 20: NEXT SI: PRINT \"\";:\nNEXT QP",
+            "replacement": "156 FOR QP = 0 TO 5: XDRAW 1 AT X,Y: FOR SI = 0 TO 30: NEXT SI: XDRAW 1 AT X,Y: FOR SI = 0 TO 20: NEXT SI: PRINT \"\";: NEXT QP"
+          },
+          {
+            "match": "158 VTAB 23: INVERSE : PRINT \"RO\nUND(1-16):\"I1: NORMAL",
+            "replacement": "158 VTAB 23: INVERSE : PRINT \"ROUND(1-16):\"I1: NORMAL"
+          },
+          {
+            "match": "161 IF PEEK ( - 16287) > 128 AND\nPEEK ( - 16286) > 128 THEN",
+            "replacement": "161 IF PEEK ( - 16287) > 128 AND PEEK ( - 16286) > 128 THEN"
+          },
+          {
+            "match": "161 IF PEEK ( - 16287) > 128 AND PEEK ( - 16286) > 128 THEN\nHOME : VTAB 22: INPUT \"SELE",
+            "replacement": "161 IF PEEK ( - 16287) > 128 AND PEEK ( - 16286) > 128 THEN HOME : VTAB 22: INPUT \"SELE"
+          },
+          {
+            "match": "161 IF PEEK ( - 16287) > 128 AND PEEK ( - 16286) > 128 THEN HOME : VTAB 22: INPUT \"SELE\nCT# END: AGAIN: 'PASS?(E/A/P)",
+            "replacement": "161 IF PEEK ( - 16287) > 128 AND PEEK ( - 16286) > 128 THEN HOME : VTAB 22: INPUT \"SELECT# END: AGAIN: 'PASS?(E/A/P)"
+          },
+          {
+            "match": "161 IF PEEK ( - 16287) > 128 AND PEEK ( - 16286) > 128 THEN HOME : VTAB 22: INPUT \"SELECT# END: AGAIN: 'PASS?(E/A/P)\n:\";A$: GOTO 163",
+            "replacement": "161 IF PEEK ( - 16287) > 128 AND PEEK ( - 16286) > 128 THEN HOME : VTAB 22: INPUT \"SELECT# END: AGAIN: 'PASS?(E/A/P):\";A$: GOTO 163"
+          },
+          {
+            "match": "163 IF A$ = \"E\" THEN SL = - 1: GOTO\n125",
+            "replacement": "163 IF A$ = \"E\" THEN SL = - 1: GOTO 125"
+          },
+          {
+            "match": "164 IF A$ = \"P\" THEN A$ = \"\":SC =\nSC - 500: GOSUB 2000",
+            "replacement": "164 IF A$ = \"P\" THEN A$ = \"\":SC = SC - 500: GOSUB 2000"
+          },
+          {
+            "match": "165 IF A$ = \"A\" THEN PRINT \"\";S\nC = SC - INT (SC / 10):A$ =",
+            "replacement": "165 IF A$ = \"A\" THEN PRINT \"\";SC = SC - INT (SC / 10):A$ ="
+          },
+          {
+            "match": "165 IF A$ = \"A\" THEN PRINT \"\";SC = SC - INT (SC / 10):A$ =\n\"\":TM = TB: GOTO 150",
+            "replacement": "165 IF A$ = \"A\" THEN PRINT \"\";SC = SC - INT (SC / 10):A$ = \"\":TM = TB: GOTO 150"
+          },
+          {
+            "match": "166 IF SK$ = \"O.K\" THEN SK$ = \"\"\n: HOME :: GOTO 10",
+            "replacement": "166 IF SK$ = \"O.K\" THEN SK$ = \"\": HOME :: GOTO 10"
+          },
+          {
+            "match": "167 IF SK$ = \"NOT\" THEN SK$ = \"\"\n: GOTO 150",
+            "replacement": "167 IF SK$ = \"NOT\" THEN SK$ = \"\": GOTO 150"
+          },
+          {
+            "match": "170 IF T > 230 THEN X = X + 1:KA\n= 15",
+            "replacement": "170 IF T > 230 THEN X = X + 1:KA = 15"
+          },
+          {
+            "match": "180 IF T < 60 THEN X = X - 1:KA =\n15",
+            "replacement": "180 IF T < 60 THEN X = X - 1:KA = 15"
+          },
+          {
+            "match": "190 IF R > 210 THEN Y = Y + 2:KA\n= 25",
+            "replacement": "190 IF R > 210 THEN Y = Y + 2:KA = 25"
+          },
+          {
+            "match": "200 IF R < 50 THEN Y = Y - 2:KA =\n10",
+            "replacement": "200 IF R < 50 THEN Y = Y - 2:KA = 10"
+          },
+          {
+            "match": "213 VTAB 22: HTAB 7: PRINT TM\" \"\n:TM = TM - 1",
+            "replacement": "213 VTAB 22: HTAB 7: PRINT TM\" \":TM = TM - 1"
+          },
+          {
+            "match": "214 IF TM < 0 THEN SL = SL - 1: GOTO\n125",
+            "replacement": "214 IF TM < 0 THEN SL = SL - 1: GOTO 125"
+          },
+          {
+            "match": "215 IF X > 279 THEN GQ = GQ - 1:\nI1 = I1 + 1:SC = SC + TM:GO =",
+            "replacement": "215 IF X > 279 THEN GQ = GQ - 1: I1 = I1 + 1:SC = SC + TM:GO ="
+          },
+          {
+            "match": "215 IF X > 279 THEN GQ = GQ - 1: I1 = I1 + 1:SC = SC + TM:GO =\nGO + 1: VTAB 21: HTAB 36: PRINT",
+            "replacement": "215 IF X > 279 THEN GQ = GQ - 1: I1 = I1 + 1:SC = SC + TM:GO = GO + 1: VTAB 21: HTAB 36: PRINT"
+          },
+          {
+            "match": "215 IF X > 279 THEN GQ = GQ - 1: I1 = I1 + 1:SC = SC + TM:GO = GO + 1: VTAB 21: HTAB 36: PRINT\nSC: GOTO 10",
+            "replacement": "215 IF X > 279 THEN GQ = GQ - 1: I1 = I1 + 1:SC = SC + TM:GO = GO + 1: VTAB 21: HTAB 36: PRINT SC: GOTO 10"
+          },
+          {
+            "match": "230 IF GU(TY) < Y - 3 AND GY(TY)\n> Y + 3 THEN 235",
+            "replacement": "230 IF GU(TY) < Y - 3 AND GY(TY) > Y + 3 THEN 235"
+          },
+          {
+            "match": "233 GOSUB 5000:SL = SL - 1:TM =\nVV: GOTO 125",
+            "replacement": "233 GOSUB 5000:SL = SL - 1:TM = VV: GOTO 125"
+          },
+          {
+            "match": "245 LO = PEEK ( - 16336) + PEEK\n( - 16336) - PEEK ( - 16336",
+            "replacement": "245 LO = PEEK ( - 16336) + PEEK ( - 16336) - PEEK ( - 16336"
+          },
+          {
+            "match": "245 LO = PEEK ( - 16336) + PEEK ( - 16336) - PEEK ( - 16336\n)",
+            "replacement": "245 LO = PEEK ( - 16336) + PEEK ( - 16336) - PEEK ( - 16336)"
+          },
+          {
+            "match": "246 VTAB 21: HTAB 36: PRINT SC: VTAB\n22: HTAB 7: PRINT TM\" \": VTAB",
+            "replacement": "246 VTAB 21: HTAB 36: PRINT SC: VTAB 22: HTAB 7: PRINT TM\" \": VTAB"
+          },
+          {
+            "match": "246 VTAB 21: HTAB 36: PRINT SC: VTAB 22: HTAB 7: PRINT TM\" \": VTAB\n22: HTAB 36: PRINT HS",
+            "replacement": "246 VTAB 21: HTAB 36: PRINT SC: VTAB 22: HTAB 7: PRINT TM\" \": VTAB 22: HTAB 36: PRINT HS"
+          },
+          {
+            "match": "2000 IF SC < 0 THEN PRINT \"DON'\nT\": PRINT \"YOU DIDN'T HAVE 5",
+            "replacement": "2000 IF SC < 0 THEN PRINT \"DON'T\": PRINT \"YOU DIDN'T HAVE 5"
+          },
+          {
+            "match": "2000 IF SC < 0 THEN PRINT \"DON'T\": PRINT \"YOU DIDN'T HAVE 5\n00 PTS!!\":SC = SC + 500:SK$ =",
+            "replacement": "2000 IF SC < 0 THEN PRINT \"DON'T\": PRINT \"YOU DIDN'T HAVE 500 PTS!!\":SC = SC + 500:SK$ ="
+          },
+          {
+            "match": "2000 IF SC < 0 THEN PRINT \"DON'T\": PRINT \"YOU DIDN'T HAVE 500 PTS!!\":SC = SC + 500:SK$ =\n\"NOT\": FOR W = 0 TO 5000: NEXT",
+            "replacement": "2000 IF SC < 0 THEN PRINT \"DON'T\": PRINT \"YOU DIDN'T HAVE 500 PTS!!\":SC = SC + 500:SK$ = \"NOT\": FOR W = 0 TO 5000: NEXT"
+          },
+          {
+            "match": "2000 IF SC < 0 THEN PRINT \"DON'T\": PRINT \"YOU DIDN'T HAVE 500 PTS!!\":SC = SC + 500:SK$ = \"NOT\": FOR W = 0 TO 5000: NEXT\nW: RETURN",
+            "replacement": "2000 IF SC < 0 THEN PRINT \"DON'T\": PRINT \"YOU DIDN'T HAVE 500 PTS!!\":SC = SC + 500:SK$ = \"NOT\": FOR W = 0 TO 5000: NEXT W: RETURN"
+          },
+          {
+            "match": "2100 : VTAB 22: PRINT : VTAB 21: HTAB\n36: PRINT SC:SK$ = \"O.K\": RETURN",
+            "replacement": "2100 : VTAB 22: PRINT : VTAB 21: HTAB 36: PRINT SC:SK$ = \"O.K\": RETURN"
+          },
+          {
+            "match": "3004 REM BANPO HANSIN 3TH 38-\n904",
+            "replacement": "3004 REM BANPO HANSIN 3TH 38-904"
+          },
+          {
+            "match": "3005 FLASH : PRINT \"READ THE FOL\nLOWING!\": NORMAL",
+            "replacement": "3005 FLASH : PRINT \"READ THE FOLLOWING!\": NORMAL"
+          },
+          {
+            "match": "3006 PRINT \"THIS GAME IS USE JOY\n-STICK.\"",
+            "replacement": "3006 PRINT \"THIS GAME IS USE JOY-STICK.\""
+          },
+          {
+            "match": "3010 PRINT \"WHEN PUSH TWO BUTTUN\n,GAME STOP AND ASK YOU MIND.",
+            "replacement": "3010 PRINT \"WHEN PUSH TWO BUTTUN,GAME STOP AND ASK YOU MIND."
+          },
+          {
+            "match": "3010 PRINT \"WHEN PUSH TWO BUTTUN,GAME STOP AND ASK YOU MIND.\n\"",
+            "replacement": "3010 PRINT \"WHEN PUSH TWO BUTTUN,GAME STOP AND ASK YOU MIND.\""
+          },
+          {
+            "match": "3015 INVERSE : PRINT \"PASS THROU\nGH THE RISKY TUNNEL\": NORMAL",
+            "replacement": "3015 INVERSE : PRINT \"PASS THROUGH THE RISKY TUNNEL\": NORMAL"
+          },
+          {
+            "match": "3030 PRINT \"PUSH ANY KEY,IF YOU\nUNDERSTAND I SAY.\"",
+            "replacement": "3030 PRINT \"PUSH ANY KEY,IF YOU UNDERSTAND I SAY.\""
+          },
+          {
+            "match": "5000 POKE 768,160: POKE 769,0: POKE\n770,76: POKE 771,44: POKE 77",
+            "replacement": "5000 POKE 768,160: POKE 769,0: POKE 770,76: POKE 771,44: POKE 77"
+          },
+          {
+            "match": "5000 POKE 768,160: POKE 769,0: POKE 770,76: POKE 771,44: POKE 77\n2,254",
+            "replacement": "5000 POKE 768,160: POKE 769,0: POKE 770,76: POKE 771,44: POKE 772,254"
+          },
+          {
+            "match": "5100 POKE 60,0: POKE 61,32: POKE\n62,255: POKE 63,63",
+            "replacement": "5100 POKE 60,0: POKE 61,32: POKE 62,255: POKE 63,63"
+          },
+          {
+            "match": "5130 FOR A = 0 TO 5: POKE - 162\n99,0:LO = PEEK ( - 16336) +",
+            "replacement": "5130 FOR A = 0 TO 5: POKE - 16299,0:LO = PEEK ( - 16336) +"
+          },
+          {
+            "match": "5130 FOR A = 0 TO 5: POKE - 16299,0:LO = PEEK ( - 16336) +\nLO = PEEK ( - 16336): FOR S",
+            "replacement": "5130 FOR A = 0 TO 5: POKE - 16299,0:LO = PEEK ( - 16336) + LO = PEEK ( - 16336): FOR S"
+          },
+          {
+            "match": "5130 FOR A = 0 TO 5: POKE - 16299,0:LO = PEEK ( - 16336) + LO = PEEK ( - 16336): FOR S\n= 0 TO,40: NEXT S: POKE -",
+            "replacement": "5130 FOR A = 0 TO 5: POKE - 16299,0:LO = PEEK ( - 16336) + LO = PEEK ( - 16336): FOR S = 0 TO,40: NEXT S: POKE -"
+          },
+          {
+            "match": "5130 FOR A = 0 TO 5: POKE - 16299,0:LO = PEEK ( - 16336) + LO = PEEK ( - 16336): FOR S = 0 TO,40: NEXT S: POKE -\n16300,0:LO = PEEK ( - 16336",
+            "replacement": "5130 FOR A = 0 TO 5: POKE - 16299,0:LO = PEEK ( - 16336) + LO = PEEK ( - 16336): FOR S = 0 TO,40: NEXT S: POKE - 16300,0:LO = PEEK ( - 16336"
+          },
+          {
+            "match": "5130 FOR A = 0 TO 5: POKE - 16299,0:LO = PEEK ( - 16336) + LO = PEEK ( - 16336): FOR S = 0 TO,40: NEXT S: POKE - 16300,0:LO = PEEK ( - 16336\n) + LO = PEEK ( - 16336): FOR",
+            "replacement": "5130 FOR A = 0 TO 5: POKE - 16299,0:LO = PEEK ( - 16336) + LO = PEEK ( - 16336): FOR S = 0 TO,40: NEXT S: POKE - 16300,0:LO = PEEK ( - 16336) + LO = PEEK ( - 16336): FOR"
+          },
+          {
+            "match": "5130 FOR A = 0 TO 5: POKE - 16299,0:LO = PEEK ( - 16336) + LO = PEEK ( - 16336): FOR S = 0 TO,40: NEXT S: POKE - 16300,0:LO = PEEK ( - 16336) + LO = PEEK ( - 16336): FOR\nS = 0 TO 40: NEXT S: NEXT A",
+            "replacement": "5130 FOR A = 0 TO 5: POKE - 16299,0:LO = PEEK ( - 16336) + LO = PEEK ( - 16336): FOR S = 0 TO,40: NEXT S: POKE - 16300,0:LO = PEEK ( - 16336) + LO = PEEK ( - 16336): FOR S = 0 TO 40: NEXT S: NEXT A"
+          }
+        ]
+      }
+    },
+    "0041": {
+      "flip-it-ii": {
+        "blocks": [
+          "flip-it-ii"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "20 G$ = CHR$ (7): DEF FN M2(X) =\nX - INT (X / 2) * 2: DEF FN",
+            "replacement": "20 G$ = CHR$ (7): DEF FN M2(X) = X - INT (X / 2) * 2: DEF FN"
+          },
+          {
+            "match": "20 G$ = CHR$ (7): DEF FN M2(X) = X - INT (X / 2) * 2: DEF FN\nM8(X) = X - INT (X / 8) * 8",
+            "replacement": "20 G$ = CHR$ (7): DEF FN M2(X) = X - INT (X / 2) * 2: DEF FN M8(X) = X - INT (X / 8) * 8"
+          },
+          {
+            "match": "20 G$ = CHR$ (7): DEF FN M2(X) = X - INT (X / 2) * 2: DEF FN M8(X) = X - INT (X / 8) * 8\n: DEF FN MT(X) = X - INT (",
+            "replacement": "20 G$ = CHR$ (7): DEF FN M2(X) = X - INT (X / 2) * 2: DEF FN M8(X) = X - INT (X / 8) * 8: DEF FN MT(X) = X - INT ("
+          },
+          {
+            "match": "20 G$ = CHR$ (7): DEF FN M2(X) = X - INT (X / 2) * 2: DEF FN M8(X) = X - INT (X / 8) * 8: DEF FN MT(X) = X - INT (\nX / 10) * 10",
+            "replacement": "20 G$ = CHR$ (7): DEF FN M2(X) = X - INT (X / 2) * 2: DEF FN M8(X) = X - INT (X / 8) * 8: DEF FN MT(X) = X - INT (X / 10) * 10"
+          }
+        ]
+      },
+      "microtext": {
+        "blocks": [
+          "microtext"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "2150 CHAR = LEN (L$(LN)) + 1: IF\nCHAR > = LWID THEN CHAR = L",
+            "replacement": "2150 CHAR = LEN (L$(LN)) + 1: IF CHAR > = LWID THEN CHAR = L"
+          },
+          {
+            "match": "2150 CHAR = LEN (L$(LN)) + 1: IF CHAR > = LWID THEN CHAR = L\nWID:LN = LN + 1:L$(LN) = \"\":",
+            "replacement": "2150 CHAR = LEN (L$(LN)) + 1: IF CHAR > = LWID THEN CHAR = LWID:LN = LN + 1:L$(LN) = \"\":"
+          },
+          {
+            "match": "2150 CHAR = LEN (L$(LN)) + 1: IF CHAR > = LWID THEN CHAR = LWID:LN = LN + 1:L$(LN) = \"\":\nCHAR = 1:SLOC = 0: RETURN",
+            "replacement": "2150 CHAR = LEN (L$(LN)) + 1: IF CHAR > = LWID THEN CHAR = LWID:LN = LN + 1:L$(LN) = \"\": CHAR = 1:SLOC = 0: RETURN"
+          },
+          {
+            "match": "2260 IF RIGHT$ (L$(LIN),1) = CR\n$ THEN GOSUB 2360:L$(LIN +",
+            "replacement": "2260 IF RIGHT$ (L$(LIN),1) = CR$ THEN GOSUB 2360:L$(LIN +"
+          },
+          {
+            "match": "2260 IF RIGHT$ (L$(LIN),1) = CR$ THEN GOSUB 2360:L$(LIN +\n1) = MID$ (L$(LIN),ZO + 1):",
+            "replacement": "2260 IF RIGHT$ (L$(LIN),1) = CR$ THEN GOSUB 2360:L$(LIN + 1) = MID$ (L$(LIN),ZO + 1):"
+          },
+          {
+            "match": "2260 IF RIGHT$ (L$(LIN),1) = CR$ THEN GOSUB 2360:L$(LIN + 1) = MID$ (L$(LIN),ZO + 1):\nL$(LIN) = LEFT$ (L$(LIN),ZO",
+            "replacement": "2260 IF RIGHT$ (L$(LIN),1) = CR$ THEN GOSUB 2360:L$(LIN + 1) = MID$ (L$(LIN),ZO + 1): L$(LIN) = LEFT$ (L$(LIN),ZO"
+          },
+          {
+            "match": "2260 IF RIGHT$ (L$(LIN),1) = CR$ THEN GOSUB 2360:L$(LIN + 1) = MID$ (L$(LIN),ZO + 1): L$(LIN) = LEFT$ (L$(LIN),ZO\n):LIN = LIN + 1: GOTO 2100",
+            "replacement": "2260 IF RIGHT$ (L$(LIN),1) = CR$ THEN GOSUB 2360:L$(LIN + 1) = MID$ (L$(LIN),ZO + 1): L$(LIN) = LEFT$ (L$(LIN),ZO):LIN = LIN + 1: GOTO 2100"
+          },
+          {
+            "match": "2270 IF RIGHT$ (L$(LIN),1) < >\n\" \" THEN L$(LIN) = L$(LIN) +",
+            "replacement": "2270 IF RIGHT$ (L$(LIN),1) < > \" \" THEN L$(LIN) = L$(LIN) +"
+          },
+          {
+            "match": "2270 IF RIGHT$ (L$(LIN),1) < > \" \" THEN L$(LIN) = L$(LIN) +\n\" \"",
+            "replacement": "2270 IF RIGHT$ (L$(LIN),1) < > \" \" THEN L$(LIN) = L$(LIN) + \" \""
+          }
+        ]
+      },
+      "underground-monster": {
+        "blocks": [
+          "underground-monster"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "870 N=N+1:LOCATEN,R:PRINT\"⟦graphic⟧\":\nBEEP:GOTO 900",
+            "replacement": "870 N=N+1:LOCATEN,R:PRINT\"⟦graphic⟧\":BEEP:GOTO 900"
+          }
+        ]
+      }
+    },
+    "0042": {
+      "p256-a1-program": {
+        "blocks": [
+          "p256-a1-program"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "definition-and-PRINT-example": {
+        "blocks": [
+          "definition-and-PRINT-example"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "100DEFCHR$ (128)=CHR$ (&HFF)+CHR$\n(&H81)+CHR$ (&H81)+CHR$ (&H81)+CHR$ (&H",
+            "replacement": "100DEFCHR$ (128)=CHR$ (&HFF)+CHR$(&H81)+CHR$ (&H81)+CHR$ (&H81)+CHR$ (&H"
+          },
+          {
+            "match": "100DEFCHR$ (128)=CHR$ (&HFF)+CHR$(&H81)+CHR$ (&H81)+CHR$ (&H81)+CHR$ (&H\n81)+CHR$ (&H81)+CHR$ (&H81+CHR$ (&H81)+",
+            "replacement": "100DEFCHR$ (128)=CHR$ (&HFF)+CHR$(&H81)+CHR$ (&H81)+CHR$ (&H81)+CHR$ (&H81)+CHR$ (&H81)+CHR$ (&H81+CHR$ (&H81)+"
+          },
+          {
+            "match": "100DEFCHR$ (128)=CHR$ (&HFF)+CHR$(&H81)+CHR$ (&H81)+CHR$ (&H81)+CHR$ (&H81)+CHR$ (&H81)+CHR$ (&H81+CHR$ (&H81)+\nCHR$ (&H81 +CHR$ (&H81)+CHR$ (&H81)+CHR",
+            "replacement": "100DEFCHR$ (128)=CHR$ (&HFF)+CHR$(&H81)+CHR$ (&H81)+CHR$ (&H81)+CHR$ (&H81)+CHR$ (&H81)+CHR$ (&H81+CHR$ (&H81)+CHR$ (&H81 +CHR$ (&H81)+CHR$ (&H81)+CHR"
+          },
+          {
+            "match": "100DEFCHR$ (128)=CHR$ (&HFF)+CHR$(&H81)+CHR$ (&H81)+CHR$ (&H81)+CHR$ (&H81)+CHR$ (&H81)+CHR$ (&H81+CHR$ (&H81)+CHR$ (&H81 +CHR$ (&H81)+CHR$ (&H81)+CHR\n$ (&HFF)",
+            "replacement": "100DEFCHR$ (128)=CHR$ (&HFF)+CHR$(&H81)+CHR$ (&H81)+CHR$ (&H81)+CHR$ (&H81)+CHR$ (&H81)+CHR$ (&H81+CHR$ (&H81)+CHR$ (&H81 +CHR$ (&H81)+CHR$ (&H81)+CHR$ (&HFF)"
+          }
+        ]
+      },
+      "p257-a3-monitor-example": {
+        "blocks": [
+          "p257-a3-monitor-example"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    }
+  }
+}

@@ -662,6 +662,9 @@ def export(plan, output, reader=None):
         pin = storage['recipe']
         recipe = checked(ROOT / pin['path'], pin)
         descriptors = {Path(r['descriptor']['path']).stem: r['descriptor'] for r in recipe['articles']}
+    pdf_witness = {}
+    if plan.get('pdf_witness'):
+        pdf_witness = read(ROOT / f'metadata/catalog/logical-lines/{plan["volume"]}.json')['articles']
     counts = {}
     for key, groups in plan['articles'].items():
         pin = descriptors[key]
@@ -682,6 +685,9 @@ def export(plan, output, reader=None):
                          for g in corrections.get('listing_groups', [])}
         entries = []
         for group, joins in groups.items():
+            if 'pdf_wraps' in joins:
+                reference = pdf_witness[key][joins['pdf_wraps']]
+                joins = {**joins, 'joins': reference['joins']}
             spec = joins
             if spec.get('projection') == 'reviewed-row-text':
                 ids = source_groups[group]['block_ids']
@@ -845,7 +851,8 @@ def export(plan, output, reader=None):
                 ids = [spec['anchor']] if 'panels' in spec else [spec['block']] if 'block' in spec else spec['blocks'] if 'blocks' in spec else source_groups[group]['block_ids']
                 entries.append(dict(blocks=ids, file=path.name, text=text, row=spec.get('rows', [1])[0]))
         if reader is not None:
-            reader[article['id']] = sorted(entries, key=lambda entry: entry['row'])
+            article_id = 'scan-jpeg-' + article['toc_entry_id'] if pdf_witness else article['id']
+            reader[article_id] = sorted(entries, key=lambda entry: entry['row'])
     return counts
 
 
