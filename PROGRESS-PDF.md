@@ -6855,3 +6855,10 @@ eleven command, disassembly and output examples. Keep the Return-marked
 commands, numbered statements, prompts and addressed instructions.
 The MOVE DATA session closes with a LIST response showing the newly
 added line 40. All 24 December reader projections matched.
+
+December 1985 articles 0002, 0013, 0015 and 0045, five listings.
+Keep the instruction, annotation and dump rows. Table 19 resumes at
+branch target 0D02. The process-m addresses advance by eight even
+into the last row with an empty check field. The controller example
+gives each CP 255 test its own explanatory question. All 24 December
+reader article projections matched.

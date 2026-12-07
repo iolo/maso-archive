@@ -125,7 +125,14 @@
         "items": [
           "t19-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0C3C E5     PUSH HL\n0C3D D5     PUSH DE\n0C3E C5     PUSH BC\n0C3F F5     PUSH AF\n0C40 D9     EXX\n0C41 08     EX AF,AF'\n0C42 E5     PUSH HL\n0C43 D5     PUSH DE\n0C44 C5     PUSH BC\n0C45 F5     PUSH AF\n0C46 FDE5   PUSH IY\n0C48 DDE5   PUSH IX\n0C4A CD9AFD CALL FD9AH\n0C4D DB99   IN A,99H\n0C4F A7     AND A\n0C50 F2020D JP P,0D02H\n0C53 CD9FFD CALL FD9FH\n0C56 FB     EI\n0C57 32E7F3 LD (F3E7H),A\n0C5A E620   AND 20H\n0C5C 216DFC LD HL,FC6DH\n0C5F C4E10E CALL NZ,0EE1H\n0C62 2AA2FC LD HL,(FCA2H)\n0C65 2B     DEC HL\n0C66 7C     LD A,H\n0C67 B5     OR L\n0C68 2009   JR NZ,0C73H\n0D02 DDE1   POP IX\n0D04 FDE1   POP IY\n0D06 F1     POP AF\n0D07 C1     POP BC\n0D08 D1     POP DE\n0D09 E1     POP HL\n0D0A 08     EX AF,AF'\n0D0B D9     EXX\n0D0C F1     POP AF\n0D0D C1     POP BC\n0D0E D1     POP DE\n0D0F E1     POP HL\n0D10 FB     EI\n0D11 C9     RET",
+            "reason": "Each addressed row has its own opcode and mnemonic. After the instruction at 0C68 the excerpt resumes at 0D02, the target of the earlier conditional JP."
+          }
+        ]
       },
       "table-21": {
         "items": [
@@ -307,7 +314,14 @@
         "items": [
           "annotated-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "9000- 1802   JR 9004H → 음성 데이터를 읽는 루틴으로 점프\n9002- 1821   JR 9025H → 음성 데이터를 재생하는 루틴으로 점프\n9004- F3     DI\n9005- 210091 LD HL,9100H → 음성 버퍼의 시작번지 (입력)\n9008- 110030 LD DE,3000H → 음성 버퍼의 크기\n900B- 0E08   LD C,08H\n900D- CD4590 CALL 9045H\n9010- 3E0E   LD A,0EH\n9012- CD9600 CALL 0096H → BIOS의 RDPSG콜\n9015- CB17   RL A\n9017- CB10   RL B\n9019- 0D     DEC C\n901A- 20F1   JR NZ,900DH\n901C- 70     LD (HL),B\n901D- 23     INC HL\n901E- 1B     DEC DE\n901F- 7B     LD A,E\n9020- B2     OR D\n9021- 20E8   JR NZ,900BH\n9023- FB     EI\n9024- C9     RET\n9025- F3     DI\n9026- 210091 LD HL,9100H → 버퍼 시작번지(출력)\n9029- 110030 LD DE,3000H → 버퍼의 크기\n902C- 46     LD B,(HL)\n902D- 23     INC HL\n902E- 0E08   LD C,08H\n9030- CD4590 CALL 9045H\n9033- AF     XOR A\n9034- CB10   RL B\n9036- CB17   RL A\n9038- CD3501 CALL 0135H → BIOS의 CHGSND 콜\n903B- 0D     DEC C\n903C- 20F2   JR NZ,9030H\n903E- 1B     DEC DE\n903F- 7B     LD A,E\n9040- B2     OR D\n9041- 20E9   JR NZ,902CH\n9043- FB     EI\n9044- C9     RET\n9045- 3E0C   LD A,0CH\n9047- 3D     DEC A\n9048- C24790 JP NZ,9047H\n904B- C9     RET",
+            "reason": "Each row contains a distinct instruction address and opcode. The arrow annotations describe the instruction on the same row."
+          }
+        ]
       }
     },
     "0014": {
@@ -330,7 +344,14 @@
         "items": [
           "hex-a-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "554A  01 00 12 ED 50 CB 0A CB:F0\n5552  7A C4 5E 55 ED 51 0B 79:B3\n555A  B0 20 F0 C9 CB BA 03 ED:FE\n5562  58 CB FB ED 59 0B C9 01:39\n556A  00 00 21 FF 11 ED 50 CB:39\n5572  02 CB 42 C4 81 55 ED 51:E7\n557A  03 2B 7D B4 20 EF C9 CB:02\n5582  82 0B ED 58 CB C3 ED 59:A6\n558A  03 C9 21 00 59 01 00 00:47\n5592  ED 78 77 23 03 79 FE 20:99\n559A  C2 92 55 21 20 00 11 00:FB\n55A2  00 E5 C1 ED 78 D5 C1 ED:8E\n55AA  79 13 23 7C FE 12 C2 A3:A0\n55B2  55 21 00 59 01 E0 11 7E:3F\n55BA  ED 79 03 23 78 FE 12 C2:D6\n55C2  B9 55 C9 00 00 00 00 00:D7\n55CA  00 00 21 00 59 01 E0 11:6C\n55D2  ED 78 77 03 23 78 FE 12:8A\n55DA  C2 D2 55 21 FF 11 11 DF:0A\n55E2  11 D5 C1 ED 78 E5 C1 ED:9F\n55EA  79 1B 2B 7A B3 00 C2 E3:91\n55F2  55 21 00 59 01 00 00 7E:4E\n55FA  ED 79 03 23 79 FE 20 C2:E5\n5602  F9 55 C9 00 00 00 00 00:17\n560A  00 00 01 00 00 2A 00 00:2B\n5612  ED 78 77 23 03 78 FE 12:8A\n561A  C2 12 56 C9 00 00 00 00:F3\n5622  00 00 01 00 00 2A 00 00:2B\n562A  7E ED 79 23 03 78 FE 12:92\n5632  C2 2A 56 C9 00 00 00 00:0B\n563A  00 00 2A 04 00 01 00 00:2F\n5642  56 ED 78 B2 ED 79 23 03:F9\n564A  78 FE 12 C2 42 56 C9 00:AB\n5652  00 00 21 00 12 11 80 13:D7\n565A  D5 C1 ED 78 E5 C1 ED 79:07\n5662  13 23 7A FE 18 C2 5A 56:38\n566A  01 00 15 16 00 ED 51 03:6D\n5672  78 FE 18 C2 6F 56 C9 00:DE\n567A  00 00 00 00 00 00 00 00:00\n5682  00 00 01 00 00 16 00 ED:04\n568A  51 03 78 FE 12 C2 89 56:7D\n5692  C9 00 06 A0 CD 4F 09 C9:5D\n569A  00 00 06 20 CD 4F 09 C9:14\n56A2  00 00 01 00 00 ED 78 2F:95\n56AA  ED 79 03 78 FE 12 C2 A7:5A\n56B2  56 C9 00 00 00 00 00 00:1F\n56BA  00 00 00 00 00 00 02 12:14\n56C2  26 52 8A 02 02 02 02 00:0A\n56CA  FF FF FF FF FF FF FF FF:F8\n56D2  FF FF FF FF 01 00 00 2A:27\n56DA  08 00 ED 5B 0A 00 C5 1A:39\n56E2  46 77 78 12 C1 03 13 23:41\n56EA  78 FE 12 C2 E0 56 C9 00:49\n56F2  00 00 00 00 00 00 00 00:00\n56FA  00 00 02 12 22 52 8A 00:12\n5702  7E 02 02 00 00 00 00 00:82\n570A  00 00 00 00 00 00 0C 57:63\n5712  45 4C 43 4F 4D 45 20 54:29\n571A  4F 20 47 52 41 50 48 49:2A\n5722  43 20 50 52 4F 43 45 53:2F\n572A  53 0D 0D 54 48 49 53 20:C5\n5732  50 52 4F 47 52 41 4D 20:38\n573A  48 41 53 20 34 20 53 43:E6\n5742  52 45 45 4E 53 0D 20 45:EF\n574A  41 43 48 20 53 43 52 45:19\n5752  45 4E 20 49 53 20 32 35:D6\n575A  36 2A 31 34 33 20 50 4F:B7\n5762  49 4E 54 53 0D 0D 53 4F:FA\n576A  2C 20 59 4F 55 20 43 41:ED\n5772  4E 20 55 53 45 20 20 34:CF\n577A  20 50 41 47 45 53 0D 0D:AA\n5782  20 20 20 20 47 4F 4F 44:A9\n578A  20 4C 55 43 4B 20 20 21:B0\n5792  0D 0D 20 20 20 28 43 29:0E\n579A  20 20 53 50 43 20 20 43:A9\n57A2  4C 55 42 0D 20 20 20 42:92\n57AA  59 20 20 43 48 4F 49 20:DC\n57B2  20 4A 49 20 59 4F 55 4E:1E\n57BA  47 2E 0D 0D 20 20 20 48:37\n57C2  49 54 20 41 4E 59 20 4B:10\n57CA  45 59 20 54 4F 20 53 54:28\n57D2  41 52 54 20 00 00 00 00:07\n57DA  00 00 00 00 00 00 11 10:21\n57E2  57 CD F3 07 CD 62 0C C9:22\n57EA  00 00 00 00 00 00 00 00:00\n57F2  00 00 00 00 00 00 00 00:00\n57FA  00 00 00 00 00 00 00 00:00\n5802  00 00 4A 4A 7B 4A 7A 02:D5\n580A  40 40 7E 00 00 00 7D 11:8C\n5812  11 29 45 45 45 45 45 00:93\n581A  00 00 7E 02 7E 40 7E 7E:3A\n5822  7E 42 7E 00 00 00 7E 02:BE\n582A  7E 02 02 02 04 00 7E 00:06\n5832  00 00 75 15 15 1D 15 15:E6\n583A  15 15 25 00 00 00 7A 12:DB\n5842  33 4A 4A 02 7E 02 04 00:4D\n584A  00 00 11 11 29 29 45 45:FE\n5852  45 45 45 00 00 00 75 15:59\n585A  1D 15 1D 15 15 15 25 00:B3\n5862  00 00 4A 4A 7B 4A 7A 02:D5\n586A  3C 42 3C 00 00 00 22 FB:D7\n5872  72 8B 72 02 7C 82 7C 00:EB\n587A  00 00 7C 10 28 44 FE 10:06\n5882  7C 82 7C 00 00 00 11 29:B4\n588A  45 45 45 01 7F 41 7F 00:0F\n5892  FF 00 00 00 00 00 00 00:",
+            "reason": "All 106 rows advance by eight addresses from 554A through 5892. The final check field is empty but its row has its own address and eight byte fields."
+          }
+        ]
       },
       "process-b": {
         "items": [
@@ -1120,12 +1141,26 @@
       "random-motion-example": {
         "block": "motion-b-3",
         "excerpt": "CALL 2BDFH ; 난수 루틴을 호출한다.\nLD A,(0F859H) ; 생성된 난수를 읽어낸다.\nAND 3 ; 0, 1, 2, 3 사이의 난수가 된다.\nSUB 2 ; −1(FFH), −2(FEH), 0, 1 사이의 수가 된다.\nCP 2\nJR NC,RND1\nINC A\n난수가 0이거나 1일 때는 1을 더해준다. 그러므로 −2, −1, 1, 2 중의 하나가 된다.\nRND1: LD (FX),A : 생성된 난수를 FX에 격납한다.",
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "CALL 2BDFH ; 난수 루틴을 호출한다.\nLD A,(0F859H) ; 생성된 난수를 읽어낸다.\nAND 3 ; 0, 1, 2, 3 사이의 난수가 된다.\nSUB 2 ; −1(FFH), −2(FEH), 0, 1 사이의 수가 된다.\nCP 2\nJR NC,RND1\nINC A\n난수가 0이거나 1일 때는 1을 더해준다. 그러므로 −2, −1, 1, 2 중의 하나가 된다.\nRND1: LD (FX),A : 생성된 난수를 FX에 격납한다.",
+            "reason": "Each instruction begins with its own mnemonic. A separate explanatory sentence describes the increment between INC A and the labeled RND1 instruction."
+          }
+        ]
       },
       "controller-example": {
         "block": "control-1",
         "excerpt": "LD A,(TRIG) ; A레지스터에 0이나 1을 넣는다.\nCALL GTSTIC ; 조이스틱이 눌려진 방향을 구한다.\nCP 3 ; →방향으로 눌려졌나 조사한다.\nLOOP1:\nLD A,0\nCALL GTSTRG\nCP 255\n스페이스 바가 눌러졌는가?\nJR Z,LOOP ; 눌러졌으면 LOOP 2로 간다.\nLD A,1\nCALL GTSTRG\nCP 255\n트리거 버튼이 눌러졌는가?\nJR Z,LOOP3 ; 눌러졌으면 LOOP 3으로 간다.\nJR LOOP1 ; LOOP 1으로 가서 입력이 있을 때까지 반복처리를 한다.\nLOOP2:\nXOR A\nLD (TRIG),A\nJR LOOP4\nTRIG에 0을 기억시킨다.\nLOOP3:\nLD A,1\nLD (TRIG),A\nJR LOOP4\nTRIG에 1을 기억시킨다.",
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "LD A,(TRIG) ; A레지스터에 0이나 1을 넣는다.\nCALL GTSTIC ; 조이스틱이 눌려진 방향을 구한다.\nCP 3 ; →방향으로 눌려졌나 조사한다.\nLOOP1:\nLD A,0\nCALL GTSTRG\nCP 255\n스페이스 바가 눌러졌는가?\nJR Z,LOOP ; 눌러졌으면 LOOP 2로 간다.\nLD A,1\nCALL GTSTRG\nCP 255\n트리거 버튼이 눌러졌는가?\nJR Z,LOOP3 ; 눌러졌으면 LOOP 3으로 간다.\nJR LOOP1 ; LOOP 1으로 가서 입력이 있을 때까지 반복처리를 한다.\nLOOP2:\nXOR A\nLD (TRIG),A\nJR LOOP4\nTRIG에 0을 기억시킨다.\nLOOP3:\nLD A,1\nLD (TRIG),A\nJR LOOP4\nTRIG에 1을 기억시킨다.",
+            "reason": "LOOP labels, instructions and explanatory sentences have distinct rows. The two CP 255 tests each precede a separate question identifying the input being tested."
+          }
+        ]
       },
       "machine-save": {
         "block": "basic-b-2",
