@@ -6702,3 +6702,9 @@ hex dumps. Keep the addressed rows in all twelve, including the 256
 rows of the August rom1-1 export. Each address transition agrees
 with the preceding byte count. All three volumes' reader article
 projections regenerated exactly.
+
+April through September and December 1985 and March 1987, 46 hex
+listings with trailing check fields. Keep each addressed row. For
+every boundary the next address equals the current address plus its
+data byte count, excluding the trailing check field. All eight
+volumes' reader article projections regenerated exactly.
