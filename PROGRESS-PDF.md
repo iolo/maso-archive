@@ -8537,3 +8537,11 @@ archive shows the gangload start and size in one utility-output field
 split at the column margin. Joined with one space and kept the segment
 and export records separate. Only this output field changed across the
 July rebuild. The reader audit passed on all 7,742 paper exports.
+
+July 1995 article 0048, WinG API declarations and drawing handlers.
+Compared the five mapped prototype breaks. Joined two splits between
+BITMAPINFO and its parameter qualifier and the cross-column continuation
+of WinGGetDIBColorTable. Retained two Uncertain breaks between complete
+arguments. Recorded 24 Keep breaks in the paint and timer handlers.
+Verified only the three reviewed prototype texts changed in the July
+rebuild. The reader audit passed across all 7,742 paper exports.

@@ -2040,7 +2040,14 @@
           "a-paint-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "case WM_PAINT: [\n  HDC hdc;\n  PAINTSTRUCT ps;\n  hdc = BeginPaint (hwnd, &ps);\n  SelectPalette (hdc, ghPal, FALSE);\n       // ghPal이라는 팔레트를 선택한다.\n  RealizePalette (hdc);  // 시스템 팔레트에 맵핑해 실제로 적용한다.\n  // DIB를 스트래치(stretch) 모드로 화면에 출력한다.\n  StretchDIBits (hdc, 0, 0, cxClient, cyClient, 0, 0,\n    DibWidth(spDib), DibHeight(spDib), DibPtr(spDib),\n    DibInfo(spDib), DIB_RGB_COLORS, SRCCOPY);\n  EndPaint (hwnd, &ps);\n  return 0;\n]",
+            "reason": "The paint handler separates palette setup, comments and cleanup. The StretchDIBits call groups successive arguments at a hanging indent."
+          }
+        ]
       },
       "a-palette-create-code": {
         "blocks": [
@@ -2075,14 +2082,29 @@
           "a-timer-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "case WM_TIMER: [\n  WinGStretchBlt (hdc, x-y, y, Width+y*2, Height+y,\n   WinGDC, 0, 0, DibWidth(pCurrentDIB),\n   DibHeight(pCurrentDIB));\n    // 화면에 WinG DC 내용을 복사한다.\n  x+=go_x; y+=go_y;\n  if (x+Width+y>=cxClient) go_x=-speed;\n  if (x-y<=0) go_x=speed;\n  if (y+Height+y>=cyClient) go_y=-speed;\n  if (y<=0) go_y=speed;\n  return 0;\n]",
+            "reason": "The blit call indents its source arguments. The explanatory comment, coordinate update and four separate limit tests follow."
+          }
+        ]
       },
       "b-api-getcolor-prototype": {
         "blocks": [
           "b-api-getcolor-prototype"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "- 선언 : UINT WinGGetDIBColorTable (HDC hWinGDC, UNIT StartIndex,\n        UNIT NumberOfEnteries, REBQUAD far *pColors)",
+            "reason": "The continued parameter list crosses a column in the labeled API reference. The next region resumes with NumberOfEnteries after the StartIndex comma.",
+            "replacement": "- 선언 : UINT WinGGetDIBColorTable (HDC hWinGDC, UNIT StartIndex, UNIT NumberOfEnteries, REBQUAD far *pColors)"
+          }
+        ]
       },
       "b-api-bitblt-prototype": {
         "blocks": [
@@ -2149,28 +2171,58 @@
           "b-api-bitmap-prototype"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "- 선언 : HBITMAP WinGCreateBitmap (HDC hWinGDC,\n        BITMAPINFO far *pHeader, void far *far *ppBits)",
+            "reason": "The typeset declaration groups complete arguments at a hanging indent. Both parameter grouping and column wrapping fit this break."
+          }
+        ]
       },
       "b-api-pointer-prototype": {
         "blocks": [
           "b-api-pointer-prototype"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "- 선언 : void far *WinGGetDIBPointer (HBITMAP hBitmap,BITMAPINFO\n        far pHeader)",
+            "reason": "The printed declaration splits BITMAPINFO from the far qualifier and parameter name in the same argument.",
+            "replacement": "- 선언 : void far *WinGGetDIBPointer (HBITMAP hBitmap,BITMAPINFO far pHeader)"
+          }
+        ]
       },
       "b-api-recommend-prototype": {
         "blocks": [
           "b-api-recommend-prototype"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "- 선언 : BOOL WinGRecommendDIBFormat (BITMAPINFO\n        far *pHeader)",
+            "reason": "The typeset declaration puts the type of its only parameter on the first row and its qualifier, pointer and name on the next.",
+            "replacement": "- 선언 : BOOL WinGRecommendDIBFormat (BITMAPINFO far *pHeader)"
+          }
+        ]
       },
       "b-api-setcolor-prototype": {
         "blocks": [
           "b-api-setcolor-prototype"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "- 선언 : UINT WinGSetDIBColorTable (HDC hWinGDC, UINT StartIndex,\n        UINT NumberOfEntries, RGBQUAD far *pColors)",
+            "reason": "The second group starts with a complete parameter at a hanging indent, so the intended declaration layout is unresolved."
+          }
+        ]
       },
       "b-api-stretch-prototype": {
         "blocks": [
