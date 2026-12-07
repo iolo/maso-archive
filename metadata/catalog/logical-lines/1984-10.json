@@ -655,6 +655,333 @@
             ]
           }
         ]
+      },
+      "intrinsic-demonstration": {
+        "anchor": "opening-type-heading",
+        "format": "f",
+        "panels": [
+          {
+            "region": "af115-type-panel",
+            "segment": "opening",
+            "sha256": "a73e41fe72edd1a3a1c2e1e50c230cc106656bc155f94056d8b3697808e09137",
+            "transcript": [
+              "      PROGRAM ITRSC",
+              "****************************************",
+              "*    INTRINSIC FUNCTION                *",
+              "****************************************",
+              "      CHARACTER*1 CH,SH",
+              "      OPEN(0,FILE='PRINTER:')",
+              "C======================================*",
+              "C    INT(A)  REAL(A)                   *",
+              "C======================================*",
+              "      A = 9.",
+              "      IR= INT(A)",
+              "      WRITE(0,7) A,IR",
+              "7     FORMAT(/'   A       INT(A) '",
+              "     F       /F5.2,I10)",
+              "      A =-9.7",
+              "      IR = INT(A)",
+              "      WRITE(0,7) A,IR",
+              "      N  = 75",
+              "      A  = REAL(N)",
+              "      WRITE(0,8) N,A",
+              "8     FORMAT(/'   N      REAL(N)'/I5,8X,F5.2)"
+            ]
+          },
+          {
+            "region": "af115-char-panel",
+            "segment": "opening",
+            "sha256": "d41206fcc8011180defd84af5b9c32de9c0a7c15c01dd8814a6177f6fe52095c",
+            "transcript": [
+              "C======================================*",
+              "C    ICHAR(A)  CHAR(A)                 *",
+              "C======================================*",
+              "      CH='A'",
+              "      IC=ICHAR(CH)",
+              "      WRITE(0,9) CH,IC",
+              "9     FORMAT(/'CHARACTER    ASCII VALUE'/",
+              "     A        7X,A1,9X,I5)",
+              "      SH = CHAR(IC)",
+              "      WRITE(0,10) IC,SH",
+              "10    FORMAT(/'ASCII VALUE    CHARACTER'/",
+              "     A         3X,I5,13X,A1)"
+            ]
+          },
+          {
+            "region": "af116-round-panel",
+            "segment": "opening",
+            "sha256": "7bea4acf2086f240c24e7adbd753ee2f75a5655adaaba17ff4b2bfda6477b6a7",
+            "transcript": [
+              "C======================================*",
+              "C    AINT(A)  ANINT(A)  NINT(A)        *",
+              "C======================================*",
+              "      A = 22.97",
+              "      B = AINT(A)",
+              "      WRITE(0,11) A,B",
+              "11    FORMAT(/'  A          AINT(A)'",
+              "     I         /F5.2,9X,F5.2)",
+              "      A = 9.72",
+              "      B = ANINT(A)",
+              "      WRITE(0,111) A,B",
+              "111   FORMAT(/'  A         ANINT(A)'",
+              "     A         /F5.2,9X,F5.2)"
+            ]
+          },
+          {
+            "region": "af116-abs-left",
+            "segment": "opening",
+            "sha256": "00c359896e4f6847e7c507da54206e2148f4f336348f64a96d7004e0a50c62bf",
+            "transcript": [
+              "C======================================*",
+              "C    ABS(A)  IABS(N)                   *",
+              "C======================================*",
+              "      A = -926.22",
+              "      B = ABS(A)",
+              "      WRITE(0,13) A,B",
+              "13    FORMAT(/'   A         ABS(A)'",
+              "     A         /F7.2,6X,F6.2)"
+            ]
+          },
+          {
+            "region": "af116-abs-right",
+            "segment": "opening",
+            "sha256": "59562e85e68cba923510d45b6167c88cc33dc5e64f9c6e269e0f7624cc2f183c",
+            "transcript": [
+              "      N = -172",
+              "      M = IABS(N)",
+              "      WRITE(0,14) N,M",
+              "14    FORMAT(/'    N        IABS(N)'",
+              "     X         /I5,8X,I5)"
+            ]
+          },
+          {
+            "region": "af116-remainder-panel",
+            "segment": "opening",
+            "sha256": "d8a872afcecea3489a89942a8bbdf3e03ad11a297b466058f879935275f15d8b",
+            "transcript": [
+              "C======================================*",
+              "C    MOD(N,M)  AMOD(A,B)               *",
+              "C======================================*",
+              "      A = 12.33",
+              "      B = 3.1",
+              "      C = AMOD(A,B)",
+              "      WRITE(0,15) A,B,C",
+              "15    FORMAT(/'    A    B  AMOD(A,B)'",
+              "     A         /F5.2,2X,F5.2,5X,F5.2)",
+              "      N = 354",
+              "      M = 21",
+              "      L = MOD(N,M)",
+              "      WRITE(0,16) N,M,L",
+              "16    FORMAT(/'    N    M   MOD(N,M)'",
+              "     A           /2I5,3X,I5)"
+            ]
+          },
+          {
+            "region": "af117-sign-panel",
+            "segment": "opening",
+            "sha256": "4cf9d91af6ba5bef21a73ea94708c21831c8a08faf73a9cbf0f3673a7de9e49f",
+            "transcript": [
+              "C======================================*",
+              "C    SIGN(A,B)  ISIGN(I,J)             *",
+              "C======================================*",
+              "      A = 98.1",
+              "      B = -1",
+              "      C = SIGN(A,B)",
+              "      WRITE(0,17) A,B,C",
+              "17    FORMAT(/4X,'A      B     SIGN(A,B)'",
+              "     A           /F6.2,F8.2,4X,F6.2)",
+              "      N = -191",
+              "      M = 1",
+              "      L = ISIGN(N,M)",
+              "      WRITE(0,18) N,M,L",
+              "18    FORMAT(/'    N      M     ISIGN(N,M)'/",
+              "     A            2I5,3X,I5)"
+            ]
+          },
+          {
+            "region": "af117-dim-panel",
+            "segment": "opening",
+            "sha256": "68e18f689a40e1ed7bfaf4edefc73ce7d5f1a6b194d3b33318c645535d4334e3",
+            "transcript": [
+              "C======================================*",
+              "C    DIM(A,B)  IDIM(I,J)               *",
+              "C======================================*",
+              "      A = 99.12",
+              "      B = -11.11",
+              "      C = DIM(A,B)",
+              "      WRITE(0,19) A,B,C",
+              "19    FORMAT(/4X,'A       B     DIM(A,B)'",
+              "     A           /F6.2,3X,F6.2,3X,F6.2)",
+              "      L = IDIM(N,M)",
+              "      WRITE(0,200) N,M,L",
+              "200   FORMAT(/'    I     J    IDIM(I,J)'/",
+              "     A        2I6,I8)"
+            ]
+          },
+          {
+            "region": "af117-max-panel",
+            "segment": "opening",
+            "sha256": "53f8258fbb4fc5c982cb5bed60d57117ccd2281b60b06ff622e308b3196d9d2e",
+            "transcript": [
+              "C======================================*",
+              "C    AMAX0(I,J)  AMAX1(A,B)            *",
+              "C    MAX0(I,J)   MAX1(A,B)             *",
+              "C======================================*",
+              "      C = 44.3",
+              "      D = AMAX1(A,B,C)",
+              "      WRITE(0,20) A,B,C,D",
+              "20    FORMAT(/5X,'A      B      C   ',",
+              "     A'AMAX1(A,B,C)'/2F8.2,F7.2,2X,F7.2)",
+              "      N = MAX1(A,B,C)",
+              "      WRITE(0,21) A,B,C,N",
+              "21    FORMAT(/5X,'A      B      C   ',",
+              "     S' MAX1(A,B,C)'/2F8.2,F7.2,I9)"
+            ]
+          },
+          {
+            "region": "af118-max-panel",
+            "segment": "opening",
+            "sha256": "7025351c079f004f19ccfb5101246aecce3b4005e18a386a5fb43c074145af28",
+            "transcript": [
+              "      I = -11",
+              "      J = 222",
+              "      K = 344",
+              "      A = AMAX0(I,J,K)",
+              "      WRITE(0,22) I,J,K,A",
+              "22    FORMAT(/'   I    J    K    ',",
+              "     D        'AMAX0(I,J,K)'/3I5,F10.2)",
+              "      N = MAX0(I,J,K)",
+              "      WRITE(0,23) I,J,K,N",
+              "23    FORMAT(/'   I    J    K    ',",
+              "     S        'MAX0(I,J,K)'/3I5,I10)",
+              "      STOP",
+              "      END"
+            ]
+          }
+        ],
+        "notes": [
+          "Printed output includes two NINT results without corresponding statements in the printed source, and gives -191 for ISIGN(-191,1). Retain both readings."
+        ]
+      },
+      "intrinsic-output": {
+        "anchor": "opening-round-explanation",
+        "format": "txt",
+        "panels": [
+          {
+            "region": "af115-type-panel",
+            "segment": "opening",
+            "sha256": "a73e41fe72edd1a3a1c2e1e50c230cc106656bc155f94056d8b3697808e09137",
+            "transcript": [
+              "    A       INT(A)",
+              "  9.00         9",
+              "",
+              "    A       INT(A)",
+              " -9.70        -9",
+              "",
+              "    N      REAL(N)",
+              "    75        75.00"
+            ]
+          },
+          {
+            "region": "af115-char-panel",
+            "segment": "opening",
+            "sha256": "d41206fcc8011180defd84af5b9c32de9c0a7c15c01dd8814a6177f6fe52095c",
+            "transcript": [
+              "CHARACTER    ASCII VALUE",
+              "       A            65",
+              "",
+              "ASCII VALUE    CHARACTER",
+              "      65               A"
+            ]
+          },
+          {
+            "region": "af116-round-panel",
+            "segment": "opening",
+            "sha256": "7bea4acf2086f240c24e7adbd753ee2f75a5655adaaba17ff4b2bfda6477b6a7",
+            "transcript": [
+              "    A          AINT(A)",
+              "  22.97         22.00",
+              "",
+              "    A         ANINT(A)",
+              "   9.72         10.00",
+              "",
+              "    A          NINT(A)",
+              "   9.75         10",
+              "",
+              "    A          NINT(A)",
+              "   9.46          9"
+            ]
+          },
+          {
+            "region": "af116-abs-right",
+            "segment": "opening",
+            "sha256": "59562e85e68cba923510d45b6167c88cc33dc5e64f9c6e269e0f7624cc2f183c",
+            "transcript": [
+              "    A         ABS(A)",
+              " -926.22      926.22",
+              "",
+              "    N        IABS(N)",
+              "  -172           172"
+            ]
+          },
+          {
+            "region": "af116-remainder-panel",
+            "segment": "opening",
+            "sha256": "d8a872afcecea3489a89942a8bbdf3e03ad11a297b466058f879935275f15d8b",
+            "transcript": [
+              "    A    B  AMOD(A,B)",
+              "12.33   3.10      3.03",
+              "",
+              "    N    M   MOD(N,M)",
+              "  354   21      18"
+            ]
+          },
+          {
+            "region": "af117-sign-panel",
+            "segment": "opening",
+            "sha256": "4cf9d91af6ba5bef21a73ea94708c21831c8a08faf73a9cbf0f3673a7de9e49f",
+            "transcript": [
+              "    A      B     SIGN(A,B)",
+              " 98.10   -1.00    -98.10",
+              "",
+              "    N      M    ISIGN(N,M)",
+              " -191      1       -191"
+            ]
+          },
+          {
+            "region": "af117-dim-panel",
+            "segment": "opening",
+            "sha256": "68e18f689a40e1ed7bfaf4edefc73ce7d5f1a6b194d3b33318c645535d4334e3",
+            "transcript": [
+              "    A       B     DIM(A,B)",
+              " 99.12   -11.11   110.23",
+              "",
+              "    I     J    IDIM(I,J)",
+              " -191      1       0"
+            ]
+          },
+          {
+            "region": "af118-max-panel",
+            "segment": "opening",
+            "sha256": "7025351c079f004f19ccfb5101246aecce3b4005e18a386a5fb43c074145af28",
+            "transcript": [
+              "    A      B      C   AMAX1(A,B,C)",
+              "  99.12  -11.11  44.30    99.12",
+              "",
+              "    A      B      C    MAX1(A,B,C)",
+              "  99.12  -11.11  44.30       99",
+              "",
+              "  I    J    K    AMAX0(I,J,K)",
+              "-11  222  344     344.00",
+              "",
+              "  I    J    K    MAX0(I,J,K)",
+              "-11  222  344        344"
+            ]
+          }
+        ],
+        "notes": [
+          "Printed output includes two NINT results without corresponding statements in the printed source, and gives -191 for ISIGN(-191,1). Retain both readings."
+        ]
       }
     },
     "0006": {
