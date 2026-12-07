@@ -230,6 +230,110 @@
         "format": "bas",
         "joins": []
       }
+    },
+    "0019": {
+      "fortran-list-one-basic-multiplication": {
+        "blocks": [
+          "p113r08-text"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "I +\n   1;",
+            "replacement": "I + 1;"
+          },
+          {
+            "match": "\";\n   (I + 1)",
+            "replacement": "\";(I + 1)"
+          },
+          {
+            "match": "\";\n   (I + 2)",
+            "replacement": "\";(I + 2)"
+          }
+        ]
+      },
+      "fortran-list-three-fortran-multiplication": {
+        "blocks": [
+          "p114r03-text"
+        ],
+        "format": "f",
+        "joins": []
+      }
+    },
+    "0026": {
+      "phonemes-magazine": {
+        "blocks": [
+          "p161r04-text"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "phonemes-apple": {
+        "blocks": [
+          "p161r06-text"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "arithmetic-exercise": {
+        "blocks": [
+          "p162r01-text"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "pitch-example": {
+        "blocks": [
+          "p162r06-text"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "speed-example": {
+        "blocks": [
+          "p162r08-text"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "punctuation-example": {
+        "blocks": [
+          "p162r10-text"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "english-reciter": {
+        "blocks": [
+          "p163r03-text"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "speech-editor": {
+        "blocks": [
+          "p164r03-text",
+          "p164r04-text"
+        ],
+        "format": "bas",
+        "joins": []
+      }
+    },
+    "0028": {
+      "p181r04-code": {
+        "blocks": [
+          "p181r04-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "p181r05-code": {
+        "blocks": [
+          "p181r05-code"
+        ],
+        "format": "bas",
+        "joins": []
+      }
     }
   },
   "volume": "1984-09"
