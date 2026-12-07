@@ -445,7 +445,8 @@
           "p77r02-text"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 218 internal breaks. All 216 source rows match the assembler listing in sequence. The report also identifies the source file, object file and assembly result on three separate rows."
       },
       "tak-source": {
         "blocks": [
@@ -464,7 +465,8 @@
           "first": 1,
           "prefix": "^[0-9A-F]{4}:(?:[0-9A-F]{2}(?: [0-9A-F]{2}){0,2})? +(?P<ordinal>\\d+)(?: |$)",
           "rows": 216
-        }
+        },
+        "boundary_review": "Keep 215 internal breaks. All 216 source rows match the assembler listing in sequence. The report also identifies the source file, object file and assembly result on three separate rows."
       }
     },
     "0018": {
@@ -484,7 +486,8 @@
             "match": "80CA'\t50 52 45\tINPUT:\tDEFM\t'PRESS ANY KEY\n\t\t\t\t(TO EXIT -- @) : $'",
             "replacement": "80CA'\t50 52 45\tINPUT:\tDEFM\t'PRESS ANY KEY (TO EXIT -- @) : $'"
           }
-        ]
+        ],
+        "boundary_review": "Keep 137 internal breaks. All 95 source rows match the assembler listing in sequence. The addressed listing includes 43 additional rows containing only object bytes."
       },
       "z80-listing-one-hex-dump": {
         "blocks": [
@@ -506,7 +509,8 @@
             "match": "8585'\t32 20 42\tMSSG:\tDEFM\t'2 BCD TO 8 BIT\n\t\t\t\tBINARY.....$'",
             "replacement": "8585'\t32 20 42\tMSSG:\tDEFM\t'2 BCD TO 8 BIT BINARY.....$'"
           }
-        ]
+        ],
+        "boundary_review": "Keep 92 internal breaks. All 73 source rows match the assembler listing in sequence. The addressed listing includes 20 additional rows containing only object bytes."
       },
       "z80-listing-two-hex-dump": {
         "blocks": [
@@ -533,7 +537,8 @@
             "match": "10C7'\t50 52 45\tINPUT:\tDEFM\t'PRESS ANY KEY\n\t\t\t\t(TO EXIT -- @) : $'",
             "replacement": "10C7'\t50 52 45\tINPUT:\tDEFM\t'PRESS ANY KEY (TO EXIT -- @) : $'"
           }
-        ]
+        ],
+        "boundary_review": "Keep 176 internal breaks. All 134 source rows match the assembler listing in sequence. The addressed listing includes 43 additional rows containing only object bytes."
       },
       "z80-listing-three-hex-dump": {
         "blocks": [
@@ -554,7 +559,8 @@
             "match": "157F'\t32 20 42\tMSSG:\tDEFM\t'2 BCD  TO 8 BIT\n\t\t\t\tBINARY.....$'",
             "replacement": "157F'\t32 20 42\tMSSG:\tDEFM\t'2 BCD  TO 8 BIT BINARY.....$'"
           }
-        ]
+        ],
+        "boundary_review": "Keep 90 internal breaks. All 71 source rows match the assembler listing in sequence. The addressed listing includes 20 additional rows containing only object bytes."
       },
       "z80-listing-four-hex-dump": {
         "blocks": [
@@ -586,7 +592,8 @@
           "continuation_pattern": "[0-9A-F]{4}'\\t[0-9A-F]{2}(?: [0-9A-F]{2}){0,2}",
           "object_continuations": 43,
           "rows": 95
-        }
+        },
+        "boundary_review": "Keep 94 internal breaks. All 95 source rows match the assembler listing in sequence. The addressed listing includes 43 additional rows containing only object bytes."
       },
       "z80-listing-two-source": {
         "blocks": [
@@ -605,7 +612,8 @@
           "continuation_pattern": "[0-9A-F]{4}'\\t[0-9A-F]{2}(?: [0-9A-F]{2}){0,2}",
           "object_continuations": 20,
           "rows": 73
-        }
+        },
+        "boundary_review": "Keep 72 internal breaks. All 73 source rows match the assembler listing in sequence. The addressed listing includes 20 additional rows containing only object bytes."
       },
       "z80-listing-three-source": {
         "blocks": [
@@ -629,7 +637,8 @@
           "continuation_pattern": "[0-9A-F]{4}'\\t[0-9A-F]{2}(?: [0-9A-F]{2}){0,2}",
           "object_continuations": 43,
           "rows": 134
-        }
+        },
+        "boundary_review": "Keep 133 internal breaks. All 134 source rows match the assembler listing in sequence. The addressed listing includes 43 additional rows containing only object bytes."
       },
       "z80-listing-four-source": {
         "blocks": [
@@ -648,7 +657,8 @@
           "continuation_pattern": "[0-9A-F]{4}'\\t[0-9A-F]{2}(?: [0-9A-F]{2}){0,2}",
           "object_continuations": 20,
           "rows": 71
-        }
+        },
+        "boundary_review": "Keep 70 internal breaks. All 71 source rows match the assembler listing in sequence. The addressed listing includes 20 additional rows containing only object bytes."
       }
     },
     "0024": {
@@ -3207,7 +3217,8 @@
               "        RET"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep 5 internal breaks. All 6 source rows match the assembler listing in sequence."
       },
       "fc100-scroll-listing": {
         "format": "txt",
@@ -3224,7 +3235,8 @@
               "D00B C9            RET"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep 5 internal breaks. All 6 source rows match the assembler listing in sequence."
       },
       "fc100-screen-test": {
         "format": "bas",
@@ -5988,7 +6000,8 @@
               "       JR NC,$6480-$"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep 26 internal breaks. All 27 source rows match the assembler listing in sequence."
       },
       "conversion-routine-listing": {
         "format": "txt",
@@ -6026,7 +6039,8 @@
               "6483 30FB           JR NC,$6480-$"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep 26 internal breaks. All 27 source rows match the assembler listing in sequence."
       },
       "high-ascii-routine": {
         "format": "asm",
@@ -6058,7 +6072,8 @@
               "       JR NC,$6694-$"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep 20 internal breaks. All 21 source rows match the assembler listing in sequence."
       },
       "high-ascii-routine-listing": {
         "format": "txt",
@@ -6090,7 +6105,8 @@
               "669D 30F5           JR NC,$6694-$"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep 20 internal breaks. All 21 source rows match the assembler listing in sequence."
       },
       "list-1": {
         "format": "txt",
@@ -7098,7 +7114,8 @@
               "       NOP"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep 371 internal breaks. All 372 source rows match the assembler listing in sequence."
       },
       "list-3-listing": {
         "format": "txt",
@@ -7517,7 +7534,8 @@
               "E047 00             NOP"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep 371 internal breaks. All 372 source rows match the assembler listing in sequence."
       }
     },
     "0033": {

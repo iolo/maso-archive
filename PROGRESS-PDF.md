@@ -9523,3 +9523,11 @@ separate each row into eight-byte groups with a hyphen. In article
 0034 List 2 the second range starts at E040 after the row at 9598.
 Checked every address transition against the restored rows. All 139
 September exports matched the existing reader.
+
+September 1984 articles 0014, 0018, 0034 and 0043. Compared nine pairs
+of source and assembler exports. All source rows matched in sequence.
+The four Z80 reports include 126 additional addressed rows containing
+only object bytes. The TAK report adds three rows identifying the
+source file, object file and assembly result. Recorded 2,141 Keep breaks
+across the 18 exports. All 139 September reader entries matched the
+preceding build.
