@@ -7330,3 +7330,13 @@ standalone RETURN in the drawing transcript answers the attribute-mode
 prompt. Each half of the entity table contains a heading and 32 data
 rows with nine fields per row. The regenerated November reader matched
 the prior export byte for byte.
+
+November 1987 cataloged reader exports, closing boundary review.
+Articles 0004, 0005, 0024 and 0035 retain separate RUN commands,
+Mandelbrot loop bodies, addressed instructions and HTRANS records.
+Each instruction address advances by the displayed object length.
+For article 0036 the December erratum supplies two separate Prolog
+retract calls. Compared the entire corrected export with the original
+after that substitution. All 82 regenerated exports matched the prior
+reader. There are 72 multiline exports with boundary records, nine
+single-line exports and one checked erratum variant.

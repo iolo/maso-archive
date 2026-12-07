@@ -268,7 +268,14 @@
       "run-address": {
         "block": "reloc",
         "excerpt": "RUN 화일명, A$4000\nRUN 화일명, A$6000",
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "RUN 화일명, A$4000\nRUN 화일명, A$6000",
+            "reason": "The RUN command is repeated with a different load address."
+          }
+        ]
       }
     },
     "0005": {
@@ -277,7 +284,14 @@
           "pas"
         ],
         "format": "pas",
-        "basename": "MAND"
+        "basename": "MAND",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "{MANDELBROT_GRAPHICS 1.0\n REC/JCYMBT 87.10.05\n =======================\n                        }\n{$I msx2grp.pas}\n\nvar\n  I,J,K:integer;\n  C:byte;\n  X,Y,T,KX,KY,AA,BB,AB,A,B:real;\n\nbegin\n  write('Expansion Ratio(1..256) ?');\n  readln(K);\n  KX:=2.5/256/K;\n  KY:=2.5/212/K;\n  write('X(-2..+0.5) ?');\n  readln(X);\n  T:=X;\n  write('Y(-1.25..+1.25) ?');\n  readln(Y);\n\n  GSCREEN(8,15,4);\n  SetPage(1,1);\n\n  for J:=0 to 211 do begin\n    X:=T;\n    for I:=0 to 255 do begin\n      C:=0; A:=0; B:=0;\n      BB:=0; AA:=0; AB:=0;\n      repeat\n        A:=AA-BB+X; B:=AB+Y;\n        C:=C+1;\n        if C=256 then C:=0\n                 else begin\n                        AA:=A*A;\n                        BB:=B*B;\n                        AB:=A*B*2\n                      end;\n      until (AA+BB>=4) or (C=0);\n      PSET(I,J,C,0);\n      X:=X+KX\n    end;\n    Y:=Y-KY;\n  end;\n\n  repeat\n  until keypressed;\n\n  TEXT;\nend.",
+            "reason": "The indented ELSE and END delimit the inner branch. The nested FOR loops and both REPEAT blocks have separate body and closing rows."
+          }
+        ]
       },
       "loader": {
         "items": [
@@ -592,7 +606,14 @@
         "items": [
           "listing-a"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "D000:0E00    LD    C,00H\nD002:11C1FC  LD    DE,FCC1H\nD005:0600    LD    B,00H\nD007:1A      LD    A,(DE)\nD008:B7      OR    A\nD009:2801    JR    Z,D00CH\nD00B:04      INC   B\nD00C:B1      OR    C\nD00D:4F      LD    C,A\nD00E:210040  LD    HL,4000H\nD011:C5      PUSH  BC\nD012:D5      PUSH  DE\nD013:E5      PUSH  HL\nD014:CD2400  CALL  0024H\nD017:E1      POP   HL\nD018:D1      POP   DE\nD019:C1      POP   BC\nD01A:CD5BD0  CALL  D05BH\nD01D:AF      XOR   A\nD01E:320140  LD    (4001H),A\nD021:CD60D0  CALL  D060H\nD024:3E84    LD    A,84H\nD026:77      LD    (HL),A\nD027:BE      CP    (HL)\nD028:2019    JR    NZ,D043H\nD02A:CD5BD0  CALL  D05BH\nD02D:3E01    LD    A,01H\nD02F:320140  LD    (4001H),A\nD032:CD60D0  CALL  D060H\nD035:3E88    LD    A,88H\nD037:77      LD    (HL),A\nD038:CD5BD0  CALL  D05BH\nD03B:AF      XOR   A\nD03C:320140  LD    (4001H),A\nD03F:3E84    LD    A,84H\nD041:BE      CP    (HL)\nD042:C8      RET   Z\nD043:78      LD    A,B\nD044:3D      DEC   A\nD045:2008    JR    NZ,D04FH\nD047:3E04    LD    A,04H\nD049:81      ADD   A,C\nD04A:FE90    CP    90H\nD04C:4F      LD    C,A\nD04D:38BF    JR    C,D00EH\nD04F:79      LD    A,C\nD050:E603    AND   03H\nD052:13      INC   DE\nD053:3C      INC   A\nD054:4F      LD    C,A\nD055:FE04    CP    04H\nD057:38AC    JR    C,D005H\nD059:37      SCF\nD05A:C9      RET\nD05B:3EA2    LD    A,A2H\nD05D:D30F    OUT   0FH,A\nD05F:C9      RET\nD060:3E91    LD    A,91H\nD062:D30F    OUT   0FH,A\nD064:C9      RET\nD065:CD6BD0  CALL  D06BH\nD068:10EB    DJNZ  D055H\nD06A:C9      RET",
+            "reason": "Each row starts with the address of its instruction. The next address follows the displayed object bytes."
+          }
+        ]
       }
     },
     "0025": {
@@ -1013,7 +1034,14 @@
           "tblfilec"
         ],
         "format": "tbl",
-        "basename": "HTRANS"
+        "basename": "HTRANS",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "< Code Table for HTRANS >\n\n    9 : filler\n    1 : char exists\n    0 : no char\n\n*BOT*\n\nTG-88(QNIX)     Graphic = 212\nHEX    JA    MO    BAT\n---------------------\n00     0     0     0\n01     9     9     9\n02     1     0     1\n03     1     1     1\n04     1     1     1\n05     1     1     1\n06     1     1     1\n07     1     1     1\n08     1     0     1\n09     1     0     1\n0A     1     1     1\n0B     1     1     1\n0C     1     1     1\n0D     1     1     1\n0E     1     1     1\n0F     1     1     1\n10     1     0     1\n11     1     0     1\n12     1     1     0\n13     1     1     1\n14     1     1     1\n15     0     1     1\n16     0     1     1\n17     0     1     1\n18     0     0     1\n19     0     0     1\n1A     0     1     1\n1B     0     1     1\n1C     0     1     1\n1D     0     1     1\n1E     0     0     0\n1F     0     0     0\n\nMIGHTY-16     Graphic = 0\nHEX    JA    MO    BAT\n---------------------\n00     9     0     9\n01     1     0     1\n02     1     1     1\n03     0     1     1\n04     1     1     1\n05     0     1     1\n06     0     1     1\n07     1     1     1\n08     1     0     0\n09     1     0     1\n0A     0     1     1\n0B     0     1     1\n0C     0     1     1\n0D     0     1     1\n0E     0     1     1\n0F     0     1     1\n10     0     0     1\n11     1     0     1\n12     1     1     1\n13     1     1     0\n14     0     1     1\n15     1     1     1\n16     1     1     1\n17     1     1     1\n18     1     0     1\n19     1     0     0\n1A     1     1     1\n1B     1     1     1\n1C     1     1     1\n1D     1     0     1\n1E     1     0     1\n1F     0     9     0\n\nSPC-3000     Graphic = 246\nHEX    JA    MO    BAT\n---------------------\n00     9     0     9\n01     1     0     1\n02     1     9     1\n03     1     1     1\n04     1     1     1\n05     1     1     1\n06     1     1     1\n07     1     1     1\n08     1     0     1\n09     1     0     1\n0A     1     1     1\n0B     1     1     1\n0C     1     1     1\n0D     1     1     1\n0E     1     1     1\n0F     1     1     1\n10     1     0     1\n11     1     0     1\n12     1     1     0\n13     1     1     1\n14     0     1     1\n15     0     1     1\n16     0     1     1\n17     0     1     1\n18     0     0     1\n19     0     0     1\n1A     0     1     1\n1B     0     1     1\n1C     0     1     1\n1D     0     1     1\n1E     0     0     0\n1F     0     0     0\n\n*EOT*\n\nWritten by Hahn Kyoo-Myun\n        on 1987. 10. 15.\n\n(Insert new table before *EOT* marker.)",
+            "reason": "Each of the three tables runs from 00 to 1F with one record per code. The headings, markers, legend and indented date have distinct rows."
+          }
+        ]
       },
       "HTRANS": {
         "items": [
@@ -1055,7 +1083,14 @@
       "session": {
         "block": "session",
         "excerpt": "C>htrans\n\n**************************\n  Hangul Code Translator\n**************************\n\n < Available Code Types >\n\n    1. TG-88(QNIX)\n    2. MIGHTY-16\n    3. SPC-3000\n\n* Source *\nCode Type : 1\nFile Name : sample.doc\n\n* Target *\nCode Type : 2\nFile Name : sample.mty\n\nTranslate Graphic? <y>\n\nWorking...Complete.\n\nTranslate Another File? <n>",
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "C>htrans\n\n**************************\n  Hangul Code Translator\n**************************\n\n < Available Code Types >\n\n    1. TG-88(QNIX)\n    2. MIGHTY-16\n    3. SPC-3000\n\n* Source *\nCode Type : 1\nFile Name : sample.doc\n\n* Target *\nCode Type : 2\nFile Name : sample.mty\n\nTranslate Graphic? <y>\n\nWorking...Complete.\n\nTranslate Another File? <n>",
+            "reason": "The numbered choices and the source and target prompts each occupy separate display rows. Blank rows separate stages of the session."
+          }
+        ]
       }
     },
     "0036": {
@@ -1175,7 +1210,14 @@
         "correction": {
           "volume": "1987-12",
           "article": "0017",
-          "item": "replacement"
+          "item": "replacement",
+          "boundaries": [
+            {
+              "decision": "Keep",
+              "match": "retract(d(_, _)),\nretract(db(_, _)), !",
+              "reason": "The December correction prints the two retract calls on separate rows."
+            }
+          ]
         },
         "replace_rows": [
           "      retract(db(_,_)),!,"
