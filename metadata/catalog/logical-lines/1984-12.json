@@ -1835,6 +1835,286 @@
           ]
         }
       }
+    },
+    "0025": {
+      "black-white-complete-listing": {
+        "format": "bas",
+        "boundaries": {
+          "black-white-complete-listing:printed:20": [
+            {
+              "decision": "Uncertain",
+              "reason": "Adjacent decorative ampersand runs have unresolved counts and spacing in this label comment."
+            },
+            {
+              "decision": "Uncertain",
+              "reason": "Adjacent decorative ampersand runs have unresolved counts and spacing in this label comment."
+            }
+          ],
+          "black-white-complete-listing:printed:40": [
+            ""
+          ],
+          "black-white-complete-listing:printed:50": [
+            ""
+          ],
+          "black-white-complete-listing:printed:60": [
+            ""
+          ],
+          "black-white-complete-listing:printed:70": [
+            ""
+          ],
+          "black-white-complete-listing:printed:80": [
+            ""
+          ],
+          "black-white-complete-listing:printed:90": [
+            ""
+          ],
+          "black-white-complete-listing:printed:100": [
+            ""
+          ],
+          "black-white-complete-listing:printed:110": [
+            ""
+          ],
+          "black-white-complete-listing:printed:130": [
+            {
+              "decision": "Uncertain",
+              "reason": "Adjacent decorative ampersand runs have unresolved counts and spacing in this label comment."
+            },
+            {
+              "decision": "Uncertain",
+              "reason": "Adjacent decorative ampersand runs have unresolved counts and spacing in this label comment."
+            }
+          ],
+          "black-white-complete-listing:printed:150": [
+            ""
+          ],
+          "black-white-complete-listing:printed:170": [
+            {
+              "decision": "Uncertain",
+              "reason": "Adjacent decorative ampersand runs have unresolved counts and spacing in this label comment."
+            },
+            {
+              "decision": "Uncertain",
+              "reason": "Adjacent decorative ampersand runs have unresolved counts and spacing in this label comment."
+            }
+          ],
+          "black-white-complete-listing:printed:190": [
+            ""
+          ],
+          "black-white-complete-listing:printed:210": [
+            ""
+          ],
+          "black-white-complete-listing:printed:230": [
+            ""
+          ],
+          "black-white-complete-listing:printed:240": [
+            " ",
+            ""
+          ],
+          "black-white-complete-listing:printed:260": [
+            {
+              "decision": "Uncertain",
+              "reason": "Adjacent decorative ampersand runs have unresolved counts and spacing in this label comment."
+            },
+            {
+              "decision": "Uncertain",
+              "reason": "Adjacent decorative ampersand runs have unresolved counts and spacing in this label comment."
+            }
+          ],
+          "black-white-complete-listing:printed:280": [
+            ""
+          ],
+          "black-white-complete-listing:printed:320": [
+            ""
+          ],
+          "black-white-complete-listing:printed:350": [
+            {
+              "decision": "Uncertain",
+              "reason": "Adjacent decorative ampersand runs have unresolved counts and spacing in this label comment."
+            },
+            {
+              "decision": "Uncertain",
+              "reason": "Adjacent decorative ampersand runs have unresolved counts and spacing in this label comment."
+            }
+          ],
+          "black-white-complete-listing:printed:360": [
+            ""
+          ],
+          "black-white-complete-listing:printed:380": [
+            {
+              "decision": "Uncertain",
+              "reason": "Adjacent decorative ampersand runs have unresolved counts and spacing in this label comment."
+            },
+            {
+              "decision": "Uncertain",
+              "reason": "Adjacent decorative ampersand runs have unresolved counts and spacing in this label comment."
+            }
+          ],
+          "black-white-complete-listing:printed:490": [
+            ""
+          ],
+          "black-white-complete-listing:printed:500": [
+            {
+              "decision": "Uncertain",
+              "reason": "Adjacent decorative ampersand runs have unresolved counts and spacing in this label comment."
+            },
+            {
+              "decision": "Uncertain",
+              "reason": "Adjacent decorative ampersand runs have unresolved counts and spacing in this label comment."
+            }
+          ],
+          "black-white-complete-listing:printed:530": [
+            "",
+            "",
+            ""
+          ],
+          "black-white-complete-listing:printed:570": [
+            ""
+          ],
+          "black-white-complete-listing:printed:580": [
+            ""
+          ],
+          "black-white-complete-listing:printed:590": [
+            ""
+          ],
+          "black-white-complete-listing:printed:630": [
+            ""
+          ],
+          "black-white-complete-listing:printed:640": [
+            ""
+          ],
+          "black-white-complete-listing:printed:680": [
+            "",
+            "",
+            ""
+          ],
+          "black-white-complete-listing:printed:690": [
+            "",
+            "",
+            ""
+          ],
+          "black-white-complete-listing:printed:720": [
+            "",
+            "",
+            ""
+          ],
+          "black-white-complete-listing:printed:750": [
+            "",
+            ""
+          ],
+          "black-white-complete-listing:printed:780": [
+            "",
+            ""
+          ],
+          "black-white-complete-listing:printed:800": [
+            ""
+          ],
+          "black-white-complete-listing:printed:810": [
+            ""
+          ],
+          "black-white-complete-listing:printed:820": [
+            ""
+          ],
+          "black-white-complete-listing:printed:830": [
+            ""
+          ],
+          "black-white-complete-listing:printed:840": [
+            ""
+          ],
+          "black-white-complete-listing:printed:860": [
+            {
+              "decision": "Uncertain",
+              "reason": "Adjacent decorative ampersand runs have unresolved counts and spacing in this label comment."
+            },
+            {
+              "decision": "Uncertain",
+              "reason": "Adjacent decorative ampersand runs have unresolved counts and spacing in this label comment."
+            }
+          ],
+          "black-white-complete-listing:printed:880": [
+            "",
+            "",
+            ""
+          ],
+          "black-white-complete-listing:printed:910": [
+            ""
+          ],
+          "black-white-complete-listing:printed:920": [
+            ""
+          ],
+          "black-white-complete-listing:printed:930": [
+            ""
+          ],
+          "black-white-complete-listing:printed:970": [
+            ""
+          ],
+          "black-white-complete-listing:printed:980": [
+            ""
+          ],
+          "black-white-complete-listing:printed:1010": [
+            ""
+          ],
+          "black-white-complete-listing:printed:1020": [
+            ""
+          ],
+          "black-white-complete-listing:printed:1030": [
+            ""
+          ],
+          "black-white-complete-listing:printed:1040": [
+            "",
+            ""
+          ],
+          "black-white-complete-listing:printed:1090": [
+            "",
+            ""
+          ],
+          "black-white-complete-listing:printed:1100": [
+            "",
+            ""
+          ],
+          "black-white-complete-listing:printed:1120": [
+            ""
+          ],
+          "black-white-complete-listing:printed:1130": [
+            ""
+          ],
+          "black-white-complete-listing:printed:1140": [
+            {
+              "decision": "Uncertain",
+              "reason": "Adjacent decorative ampersand runs have unresolved counts and spacing in this label comment."
+            },
+            {
+              "decision": "Uncertain",
+              "reason": "Adjacent decorative ampersand runs have unresolved counts and spacing in this label comment."
+            }
+          ],
+          "black-white-complete-listing:printed:1170": [
+            ""
+          ],
+          "black-white-complete-listing:printed:1240": [
+            {
+              "decision": "Uncertain",
+              "reason": "Adjacent decorative ampersand runs have unresolved counts and spacing in this label comment."
+            },
+            {
+              "decision": "Uncertain",
+              "reason": "Adjacent decorative ampersand runs have unresolved counts and spacing in this label comment."
+            }
+          ],
+          "black-white-complete-listing:printed:1260": [
+            ""
+          ],
+          "black-white-complete-listing:printed:1350": [
+            {
+              "decision": "Uncertain",
+              "reason": "Adjacent decorative ampersand runs have unresolved counts and spacing in this label comment."
+            },
+            {
+              "decision": "Uncertain",
+              "reason": "Adjacent decorative ampersand runs have unresolved counts and spacing in this label comment."
+            }
+          ]
+        }
+      }
     }
   }
 }
