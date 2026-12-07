@@ -9116,3 +9116,11 @@ ck-test and e17-cl-ex2 after their joins within BASIC lines 10 and
 1190. For six assembly listings, matched every exported row to its
 printed, numbered BASIC comment and verified all 412 existing Keep
 boundaries. The 310-entry March rebuild reproduced the preceding reader.
+
+January 1987 articles 0032 and 0034. The demo spans five restored
+panels on pages 154–158. Removed four empty panel separators after lines
+200, 360, 525 and 810. Kept every break between the 124 numbered
+statements. The monitor transcript already records both multiline
+deposits and the prompts that separate them. Recorded three Keep
+boundaries in the INI and SG prose examples. Compared all 206 January
+reader entries with the prior build, accounting for the four removed rows.

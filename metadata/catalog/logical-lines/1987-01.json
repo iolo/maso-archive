@@ -2222,7 +2222,34 @@
         "format": "bas",
         "omit_rows": [
           "리스트 3 : 데모프로그램과 패턴의 덤프리스트"
-        ]
+        ],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "200 REM << FIGHTER CONTROL >>\n\n205 KB = PEEK (INKEY): IF KBD > 127 THEN POKE STRB,0",
+            "replacement": "200 REM << FIGHTER CONTROL >>\n205 KB = PEEK (INKEY): IF KBD > 127 THEN POKE STRB,0",
+            "reason": "The next printed panel resumes the BASIC line-number sequence. Remove its empty separator while retaining the statement break."
+          },
+          {
+            "decision": "Join",
+            "match": "360 IF NOT BOMB AND FN R(10) = 7 AND UY < 130 THEN BOMB = 1:BX = UX:BY = UY:BA = (X - BX) / ((Y - BY) / 8): & SET5 TO #25: CALL 768:OPEN = 1\n\n365 IF LIGHT THEN LY = LY + 20:LX = LX + LA: & PUT#20,(LX,LY),6;PUT#21,(LX - 1,LY - 8),6;PUT#22,(LX + 1,LY - 16),6",
+            "replacement": "360 IF NOT BOMB AND FN R(10) = 7 AND UY < 130 THEN BOMB = 1:BX = UX:BY = UY:BA = (X - BX) / ((Y - BY) / 8): & SET5 TO #25: CALL 768:OPEN = 1\n365 IF LIGHT THEN LY = LY + 20:LX = LX + LA: & PUT#20,(LX,LY),6;PUT#21,(LX - 1,LY - 8),6;PUT#22,(LX + 1,LY - 16),6",
+            "reason": "The next printed panel resumes the BASIC line-number sequence. Remove its empty separator while retaining the statement break."
+          },
+          {
+            "decision": "Join",
+            "match": "525 NEXT\n\n530 POG = 0:CNT = 0:UY = 10:X = 19:SHOW% = 1:TWO = 0",
+            "replacement": "525 NEXT\n530 POG = 0:CNT = 0:UY = 10:X = 19:SHOW% = 1:TWO = 0",
+            "reason": "The next printed panel resumes the BASIC line-number sequence. Remove its empty separator while retaining the statement break."
+          },
+          {
+            "decision": "Join",
+            "match": "810 HOME : VTAB 22: HTAB 12: PRINT \"DRAW BACKGROUND\"\n\n815 HCOLOR= 3",
+            "replacement": "810 HOME : VTAB 22: HTAB 12: PRINT \"DRAW BACKGROUND\"\n815 HCOLOR= 3",
+            "reason": "The next printed panel resumes the BASIC line-number sequence. Remove its empty separator while retaining the statement break."
+          }
+        ],
+        "boundary_review": "Keep all 123 breaks between numbered statements from 10 through 960 across the five panels."
       },
       "pattern-dump": {
         "items": [
@@ -2368,7 +2395,14 @@
           7,
           9
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "150 INI=14 : E=0\n160 CM$=“INI, 0, E, 0, 0”\n170 CALL 10",
+            "reason": "Each numbered row starts a separate BASIC statement in the prose example."
+          }
+        ]
       },
       "sg-example": {
         "block": "proc11to16",
@@ -2376,7 +2410,14 @@
           7,
           8
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "300 SG=3 : CM$=“12,SG,E” : CALL 10\n310 PRINT SG",
+            "reason": "Each numbered row starts a separate BASIC statement in the prose example."
+          }
+        ]
       }
     },
     "0039": {
