@@ -6838,3 +6838,9 @@ rows under the first byte, with no additional addresses. Figure 16
 confirms instruction boundaries after LD HL,9000H and LDIR, but
 does not explain the grouping into rows of seven, eight and three
 bytes. All 21 September reader article projections matched.
+
+September 1985 articles 0005, 0006, 0012 and 0026, fourteen listings.
+Keep the monitor exchanges, numerical output, pattern-editor rows and
+addressed instructions. In article 0005 a Return prompt precedes the
+seven unaddressed bytes following F000. A later range dump reproduces
+all eight bytes together. All 21 September reader projections matched.

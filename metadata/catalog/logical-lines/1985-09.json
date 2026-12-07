@@ -367,13 +367,27 @@
         "items": [
           "rom-screen-a-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "*F000 〈RETURN〉\n\nF000- 20\n* 〈RETURN〉\n 23 EC A9 00 85 AB 20\n* 〈RETURN〉\n\nF008- AA E7 A9 70 A0 F0 20 A7\n* 〈RETURN〉\nF010- E7 A5 A2 48 10 0D 20 A0\n*F000.F020 〈RETURN〉\n\nF000- 20 23 EC A9 00 85 AB 20\nF008- AA E7 A9 70 A0 F0 20 A7\nF010- E7 A5 A2 48 10 0D 20 A0\nF018- E7 A5 A2 30 09 A5 16 49\nF020- FF\n*.F030 〈RETURN〉\n\nF021- 85 16 20 D0 EE A9 70\nF028- A0 F0 20 BE E7 68 10 03\nF030- 20\n*C050 〈RETURN〉\n\nC050- A0",
+            "reason": "Each Return prompt introduces another monitor response. The seven bytes after the single F000 byte appear after a new Return prompt, and the later F000.F020 command displays all eight together."
+          }
+        ]
       },
       "modification-1": {
         "items": [
           "modification-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "*300.307\n\n0300- FF FF 00 00 FF FF 00 00\n*300:0 0 0 0 0 0 0 0\n\n*300.307\n\n0300- 00 00 00 00 00 00 00 00\n*:FF F 1 2 3 F 33 EE\n\n*300.307\n\n0300- FF 0F 01 02 03 0F 33 EE",
+            "reason": "Separate prompted edits and dumps show the contents at 0300 before and after each modification."
+          }
+        ]
       },
       "apple-bytes-1": {
         "items": [
@@ -385,13 +399,27 @@
         "items": [
           "listing-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "*300L\n\n0300-  A9 C1      LDA  #$C1\n0302-  20 ED FD   JSR  $FDED\n0305-  60         RTS\n0306-  02         ???\n0307-  03         ???\n0308-  FF         ???\n0309-  FF         ???\n030A-  00         BRK\n030B-  00         BRK",
+            "reason": "The monitor list command precedes independent addressed instruction rows, including unknown opcode displays."
+          }
+        ]
       },
       "spc-screen-1": {
         "items": [
           "spc-screen-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "*D 1000\n1000  07 ED 51 0C ED 78 A6 ED\n1008  79 23 23 73 D1 C9 0B 0B\n1010  0B 0B 0B 1A D6 30 38 09\n1018  FE 0A 30 05 CD 8B 10 13\n1020  02 0A 03 03 03 03 03 03\n1028  02 0B 0B 0A 2F 01 00 40\n1030  2E 07 ED 69 0C ED 60 B4\n1038  ED 79 C9 0A B7 28 EA 3D\n*D\n1040  02 C9 01 00 40 2E 07 ED\n1048  69 0C ED 78 F6 07 ED 79\n1050  AF C9 3E 80 DB 00 E6 12\n1058  28 E8 0A FE 3A C0 1A FE\n1060  3A C0 7E FE 3A C0 3A 11\n1068  11 B7 C0 3A 19 11 B7 C0\n1070  3A 21 11 B7 C0 18 CB 2A\n1078  FE 10 11 9B 00 1B 7A B3\n*D 1000 1010\n1000  07 ED 51 0C ED 78 A6 ED\n1008  79 23 23 73 D1 C9 0B 0B\n1010  0B 0B 0B 1A D6 30 38 09",
+            "reason": "Each D command starts a dump whose addressed rows advance by eight."
+          }
+        ]
       },
       "spc-bytes-1": {
         "items": [
@@ -403,13 +431,27 @@
         "items": [
           "msx-screen-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "-W 2000.2020\n2000:00 7C 28 28 28 7C 00 00\n2008:00 38 7C 38 44 38 00 00\n2010:00 40 40 70 40 40 40 40\n2018:40 50 50 70 50 50 50 50\n2020:50",
+            "reason": "W requests a range followed by separate eight-byte rows and the final single byte at 2020."
+          }
+        ]
       },
       "msx-write-1": {
         "items": [
           "msx-write-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "-S 2000\n2000 00 11\n\n2001 7C 22\n\n2002 28 33\n\n2003 28 44\n\n2004 28 55\n\n2005 7C 66\n\n2006 00 77\n\n2007 00",
+            "reason": "Each edit starts with a successive address, with blank rows between entries. The final prompt at 2007 shows its current byte."
+          }
+        ]
       },
       "msx-bytes-1": {
         "items": [
@@ -423,7 +465,14 @@
         "items": [
           "gauss-output-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "X( 1 ) =     0.0000     4.0000\nX( 2 ) =    -3.0000     0.0000\nX( 3 ) =     0.0000     2.0000\nX( 4 ) =    -1.0000    -1.0000",
+            "reason": "Each separately indexed solution row gives two numeric values."
+          }
+        ]
       },
       "basic1a-1": {
         "items": [
@@ -481,7 +530,14 @@
         "items": [
           "inverse-output-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "The Determinent is  2\n\nThe Inverse Matrix is below :\n\n     0.000     0.500     1.000\n     2.000    -2.500    -4.000\n    -1.000     1.500     2.000",
+            "reason": "The determinant and matrix heading precede three matrix rows of three entries each."
+          }
+        ]
       },
       "basic5-1": {
         "items": [
@@ -513,7 +569,14 @@
         "items": [
           "iteration-output-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "X( 1 ) =  -1.00000\nX( 2 ) =  -2.00000\nX( 3 ) =   1.00000",
+            "reason": "Each solution component is labeled with a distinct X index."
+          }
+        ]
       },
       "basic7a-1": {
         "items": [
@@ -1138,7 +1201,14 @@
         "items": [
           "machine-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "9F00- F3     DI\n9F01- 3EA8   LD   A,A8H\n9F03- D3A8   OUT  A8H,A\n9F05- 2100A0 LD   HL,A000H\n9F08- 110040 LD   DE,4000H\n9F0B- 01FF1F LD   BC,1FFFH\n9F0E- EDB0   LDIR\n9F10- 3E00   LD   A,00H\n9F12- 3200A0 LD   (A000H),A\n9F15- 2100A0 LD   HL,A000H\n9F18- 1101A0 LD   DE,A001H\n9F1B- 01FF1F LD   BC,1FFFH\n9F1E- EDB0   LDIR\n9F20- C36C4F JP   4F6CH",
+            "reason": "Each instruction carries a distinct address, object bytes and mnemonic."
+          }
+        ]
       },
       "left-row-1": {
         "items": [
@@ -1156,7 +1226,14 @@
         "items": [
           "console-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "BLOAD CAS:\nLIST\n10 FOR I=1 TO 10\n20 PRINT I\n30 NEXT\nOK\n\nF602 03 80 03 80 03 80",
+            "reason": "The load and list commands precede three numbered BASIC rows and OK. A blank separates the subsequent addressed byte display."
+          }
+        ]
       },
       "dump-1": {
         "items": [
@@ -1364,17 +1441,38 @@
       "pattern-command-forms": {
         "block": "replace-1",
         "excerpt": ": PA R[S]\n: PA D[S]",
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": ": PA R[S]\n: PA D[S]",
+            "reason": "Each colon prompt introduces a separate command form."
+          }
+        ]
       },
       "pattern-replace-session": {
         "block": "replace-screen-labels",
         "excerpt": ":PA RS\nPATTERN :know\nREPLACE :####\nY 입력(∧는 커서의 위치)\n002 PATTERNS CHANGED.\nC/R TO CONTINUE",
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": ":PA RS\nPATTERN :know\nREPLACE :####\nY 입력(∧는 커서의 위치)\n002 PATTERNS CHANGED.\nC/R TO CONTINUE",
+            "reason": "Separate prompts request a search pattern and its replacement. The confirmation is followed by a change count and a continuation prompt."
+          }
+        ]
       },
       "inserted-facts": {
         "block": "file-screen-labels",
         "excerpt": "same(a,b) .\nsame(b,c) .\nsame(c,d) .\nsame(b,d) .",
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "same(a,b) .\nsame(b,c) .\nsame(c,d) .\nsame(b,d) .",
+            "reason": "Each row contains one period-terminated same fact."
+          }
+        ]
       }
     }
   },
