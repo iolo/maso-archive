@@ -63,3 +63,15 @@ python3 -m tools.scan_cleanup --verify archive/scans/1985-05
 ```
 
 See [progress](../PROGRESS-SCANS.md) and the [plan](../PLAN-SCANS.md).
+
+### May 1985 logical-line pass
+
+The first seven articles (0019, 0035, 0038, 0039, 0040, 0043 and
+0044) yield 14 downloads. Article 0035's four panels form one
+148-line program. In 0040 the first four panels form one program and
+the fifth starts a separate example. The Fighter 201 loader retains
+all thirteen printed line-zero credit rows. Entering the loader into
+a line-numbered interpreter can replace earlier credits as later
+line-zero entries arrive. Its 1,710-row addressed dump has a separate
+text download. Every export matched its generated reader entry byte
+for byte. Fourteen further articles have identified code items to review.

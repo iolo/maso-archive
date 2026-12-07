@@ -136,3 +136,7 @@ ordinal gaps. The old IF handler retains its blank separator. In the
 Apple bell demo the source operand is printed as #$04 beside object
 bytes A2 05. The source export preserves #$04. All 262 reader entries
 matched their generated files after extraction.
+
+In the volunteer reading room at a 320-pixel viewport, browser selection
+and clipboard copy reproduced all 262 April exports. Each download's
+decoded payload and visible code matched the generated file.
