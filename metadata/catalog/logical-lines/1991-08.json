@@ -454,7 +454,14 @@
           4
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 INPUT A\n20 IF A > 10 GOTO 100\n30 PRINT A+1\n40 END",
+            "reason": "The program has four distinct numbered statements."
+          }
+        ]
       },
       "figure3-session": {
         "block": "a-p219-figure3-program-output",
@@ -463,7 +470,14 @@
           8
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "run\n? 4\n5\nok!",
+            "reason": "RUN, the input prompt and response, the computed result and the completion message form separate session rows."
+          }
+        ]
       },
       "a-p219-label-structure": {
         "blocks": [
@@ -620,6 +634,37 @@
           {
             "match": "LABEL[i].num,\nLABEL[i].goto_ofs)",
             "replacement": "LABEL[i].num, LABEL[i].goto_ofs)"
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "/* case STRING\n                                      literal */",
+            "replacement": "/* case STRING literal */",
+            "reason": "The continuation completes the inline comment describing a string literal."
+          },
+          {
+            "decision": "Join",
+            "match": "/* not exis\ninsert here */",
+            "replacement": "/* not exis insert here */",
+            "reason": "The unindented continuation closes the inline comment before the insertion statements."
+          },
+          {
+            "decision": "Join",
+            "match": "make_print_code(EXP_LITERAL, token.kind,\nSEMI_COL):",
+            "replacement": "make_print_code(EXP_LITERAL, token.kind, SEMI_COL):",
+            "reason": "The unindented SEMI_COL is the third argument to the call, matching the three-parameter definition."
+          },
+          {
+            "decision": "Join",
+            "match": "( SEMI_CODE +\nLABEL[i].goto_ofs):",
+            "replacement": "( SEMI_CODE + LABEL[i].goto_ofs):",
+            "reason": "The unindented table offset completes the address expression after the plus sign."
+          },
+          {
+            "decision": "Keep",
+            "match": "/*⟦equals band L1⟧*/\n/* handle ASSIGN, PRINT, INPUT, GOTO statement */\n/*                 BASIC Interpreter V0.9   */\n/*                         by J.J.H         */\n/*⟦equals band L2⟧*/\n#include <stdio.h>\n#include \"basic.h\"\n#include \"code.h\"\n#include \"condit.h\"\nextern struct lbl GS_LABEL[];\nextern char SEMI_CODE[];\nextern struct st token;\nextern struct lbl LABEL[MAX_LABEL];\n#define MAX_ST_NUM 50\n/*⟦equals band R1⟧*/\n/*      make assign code      */\n/*⟦equals band R2⟧*/\nssign_code()\n    int     l_site, cnt=0, end=FALSE:\n    EXP     in_exp[MAX_EXP_NUM], post[MAX_EXP_NUM]:\n    l_site = token.kind:\n    get_token():\n    if ( token.name[0] != '=' )\n        errnum(1):\n    get_token():\n    while ( ! end ) {\n        if ( token.kind == EOS !! token.name[0] == ':' )\n            end = TRUE:\n        else if ( token.type == KEYWORD ) {\n            unget_token():\n            end = TRUE:\n        }\n        else {\n            make_exp(in_exp, cnt):\n            cnt++:\n            get_token():\n        }\n    }\n    in_exp[cnt].type = EXP_END:\n    post_fix(in_exp, post):\n    if ( cnt < 2 )   make_assign_code(l_site, post):\n    else            make_assign_s_code(l_site, post):\n}\nint get_l_type()\n{\n    int     len:\n    len = strlen(token.name):\n    if ( token.name[len-1] == '$' )\n        return(STRING):\n    else\n        return(INTEGER):\n}\nmake_assign_code(int l_site, EXP post[])\n{\n    struct asg_c    asgn:\n    int     r_kind, r_site:\n    get_kind_and_site(post, &r_kind, &r_site):\n    if ( r_kind == EXP_TEMP ) {\n        puts(\" fatal error in make_Assign_code \"):\n        exit(0):\n    }\n    asgn.tag = ASSIGN:\n    asgn.l_site = l_site:\n    asgn.r_kind = r_kind:\n    asgn.r_site = r_site:\n    append_obj(&asgn, ASGN_SIZE):\n}\n/* for test, display contents of EXP */\ndisplay_in(EXP in[])\n{\n    int     i:\n    for ( i=0; in[i].type != EXP_END; i++ ) {\n        display_exp(INTEGER, in[i].type, in[i].site):\n        printf(\" ( ofs = : %d ) \\n\", in[i].ofs):\n    }\n}\n/*⟦equals band 222R1⟧*/\n/* make expression code (ASSIGN_E ) */\n/*⟦equals band 222R2⟧*/\nmake_assign_s_code(int l_site, EXP post[])\n{\n    struct asg_s    ass:\n    int             num:\n    num = get_exp_len(post) - 1:  /* return end entry */\n    ass.tag = ASSIGN_E:\n    ass.l_site = l_site:         /* ( SYS_TEMP ! VAR ) */\n    ass.len = num * sizeof(EXP):\n    append_obj(&ass, ASGNS_SIZE):\n    append_obj(post, ass.len):\n}\n/* return # of entry */\nint get_exp_len(EXP post[])\n{\n    int     i:\n    for ( i=0; i< MAX_EXP_NUM; i++ )\n        if ( post[i].type == EXP_END )\n            return(i+1):\n    errnum(1):\n}\n/*⟦equals band 222R3⟧*/\n/*      make print code      */\n/*⟦equals band 222R4⟧*/\nprint_code()\n{\n    int     kind, cntl=0, first=TRUE, l_site, cnt,\n    while ( !end ) {\n        get_token():\n        if ( token.kind == EOS && first != TRUE )\n            break:\n        if ( token.type == STRING ) { /* case STRING literal */\n            kind = EXP_LITERAL:\n            l_site = token.kind:\n            first = FALSE:\n            get_token():\n        }\n        else {\n            init_exp(in_exp, post):\n            cnt = 0:\n            while( ! strchr(\",;:\\n\",\n                  token.name[0] )){\n                make_exp(in_exp, cnt):\n                cnt++:\n                get_token():\n                first = FALSE:\n            }\n            in_exp[cnt].type = EXP_END:\n            post_fix(in_exp, post):\n            get_kind_and_site(post, &kind, &l_site)\n        }\n        switch( token.kind ) {\n            case COMMA    :\n            case SEMI_COL :\n            case COL      :\n                cntl = token.kind:\n                break:\n            case EOS      :\n                cntl = COL:\n                if ( first )\n                    kind = EXP_NULL:\n                end = TRUE:\n                break:\n            default       :\n                errnum(2):\n                break:\n        }\n        make_print_code(kind, l_site, cntl):\n    }\n}\n/* make PRINT SEMI code */\nmake_print_code(int kind, int des_site, int cntl)\n{\n    struct prt    print_code:\n    print_code.tag      = PRINT:\n    print_code.r_kind   = kind:\n    print_code.r_site   = des_site:\n    print_code.cntl     = cntl:\n    append_obj(&print_code, PRT_SIZE):\n}\nget_post_length(EXP post[])\n{\n    int     i:\n    for ( i=0; i< MAX_EXP_NUM; i++)\n        if ( post[i].type == EXP_END )\n            return(i+1):\n}\n/*⟦equals/x band 223L1⟧*/\n/*      make input code      */\n/*⟦equals band 223L2⟧*/\ninput_code()\n{\n    int     l_site, end=FALSE:\n    get_token():\n    if ( token.type == STRING ) {\n        make_print_code(EXP_LITERAL, token.kind, SEMI_COL):\n        get_token():\n        if ( token.name[0] == ',' )   get_token():\n        else                        errnum():\n    }\n    while ( ! end ) {\n        if ( token.kind == EOS )\n            errnum():\n        l_site = token.kind:\n        make_input_code(l_site):\n        get_token():\n    }\n    if ( token.kind != EOS )   errnum():\n⟦faint margin glyph⟧\nmake_input_code(int l_site)\n{\n    struct input_code    inp:\n    inp.tag = INPUT:\n    inp.l_site = l_site:\n    append_obj(&inp, INPUT_SIZE):\n}\nend_code()\n{\n    int     temp=BAS_END:\n    append_obj(&temp, 2):\n}\n/*⟦equals band 223R1⟧*/\n/*      make goto code      */\n/*⟦equals band 223R2⟧*/\ngoto_code()\n{\n    get_token():\n    if ( token.type != INTEGER )\n        errnum():\n    lookup_lab():\n    make_goto_code():\n}\nmake_goto_code()\n{\n    struct goto_code    gt_cd:\n    gt_cd.tag = GOTO:\n    gt_cd.goto_ofs = 0:  /* undefined current */\n}\nlookup_lab()\n{\n    int     val, site:\n    val = atoi(token.name):\n    site = exist_in_label(val):\n    token.kind = site:\n}\nint exist_in_label(int val)\n{\n    int i:\n    for ( i=0; i < MAX_LABEL; i++ ) {\n        if ( LABEL[i].num == val )\n            return(i):\n        else if ( LABEL[i].tag == 0 ) {   /* not exis insert here */\n            LABEL[i].num = val:\n            LABEL[i].tag = GOTO:\n            LABEL[i].goto_ofs = get_cur_semi():\n            return(i):\n        }\n    }\n    puts(\" fatal error in label\\n exceed MAX \"):\n}\n/*⟦equals band 224L1⟧*/\n/*      handle num table      */\n/*⟦equals band 224L2⟧*/\nstatic struct num_t {\n    int num:\n    unsigned ofs:\n    struct num_t *next:\n}:\nstatic struct num_t *num_hd = NULL:\ninit_num_tbl()\n{\n    struct num_t *cur, *pre:\n    cur = pre = num_hd:\n    if ( num_hd == NULL )\n        return:\n    else {\n        cur = cur->next:\n        while ( cur != NULL ) {\n            free(pre):\n            pre = cur:\n            cur = cur->next:\n        }\n    }\n}\ninsert_num_tbl()\n{\n    struct num_t *new, *cur:\n    new = ( struct num_t *) malloc(sizeof(struct num_t)):\n    new->num = atoi(token.name):    /* make integer */\n    new->ofs = get_cur_semi():\n    new->next = NULL:\n    cur = num_hd:\n    else {\n        while ( cur->next != NULL )\n            cur = cur->next:\n        cur->next = new:\n    }\n}\nint get_ofs(int num, unsigned *ofs)\n{\n    struct num_t *cur = num_hd:\n    while ( cur != NULL ) {\n        if ( cur->num == num ) {\n            *ofs = cur->ofs:\n            return(TRUE):\n        }\n        cur = cur->next:\n    }\n    errnum(1):  /* not exist label */\n    return(FALSE):\n}\ndisplay_num_tbl()\n{\n    struct num_t *cur = num_hd:\n    while ( cur != NULL ) {\n        printf(\" %d %d \\n\", cur->num, cur->ofs):\n        cur = cur->next:\n    }\n}\n/*⟦equals band 224R1⟧*/\n/*      handle label table      */\n/*⟦equals band 224R2⟧*/\nfill_label()\n{\n    int     i=-1, flag:\n    struct goto_code *gt:\n    unsigned goto_ofs:\n    while ( LABEL[++i].tag != EMPTY ) {\n        flag = get_ofs(LABEL[i].num, &goto_ofs):\n        if ( flag ) {\n            gt = (struct goto_code *) ( SEMI_CODE + LABEL[i].goto_ofs):\n            gt->goto_ofs = goto_ofs:\n            LABEL[i].tag      = SEEN:\n        }\n        else\n            errnum(1):\n    }\n}\nunsigned get_label_ret_addr(int site)\n{\n    return(LABEL[site].goto_ofs):\n}\n/* for test, display Label Table */\ndisplay_label()\n{\n    int     i:\n    puts(\"\\n label \\n num    goto \\n\"):\n    for ( i=0; i < MAX_LABEL; i++)\n        printf(\" %d %d\\n\", LABEL[i].num, LABEL[i].goto_ofs):\n}",
+            "reason": "Function headers, declarations, block delimiters and switch cases occupy separate rows. The second strchr argument is indented under the continued test."
           }
         ]
       }

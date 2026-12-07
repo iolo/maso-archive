@@ -7523,3 +7523,10 @@ Both structures repeat the same description of the variable-table
 position. The intermediate-code example keeps each offset and its
 following explanatory rows. The regenerated August reader differed
 only in the three field comments.
+
+August 1991 article 0013, listing 1 and figure 3. Joined four breaks
+in the main listing: two inline comment continuations, the final
+SEMI_COL argument to make_print_code and the label offset added to
+SEMI_CODE. Figure 3 preserves four numbered BASIC rows followed by
+a separate four-row session. The regenerated August reader differed
+only at the four listing 1 joins.
