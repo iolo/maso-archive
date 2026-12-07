@@ -3119,7 +3119,7 @@
           }
         ]
       },
-      "telephone-book-through-4750": {
+      "telephone-book": {
         "format": "bas",
         "figure_panels": [
           {
@@ -3631,7 +3631,9 @@
               "    F: PRINT RE$;I: INPUT N1$: INPUT",
               "    N2$",
               "4740 IF N2$ < > A2$ THEN 4770",
-              "4750 CT = CT + 1"
+              "4750 CT = CT + 1",
+              "4760 INPUT PH$: INPUT AD$:NA$ =",
+              "    N1$ + N2$: PRINT I$;CT;N$;\""
             ],
             "joins": [
               {
@@ -3783,6 +3785,654 @@
               {
                 "match": ": INPUT N1$: INPUT\n    N2$",
                 "replacement": ": INPUT N1$: INPUT N2$"
+              },
+              {
+                "match": "$: INPUT AD$:NA$ =\n    N1$ + N2$: PRINT I$;",
+                "replacement": "$: INPUT AD$:NA$ = N1$ + N2$: PRINT I$;"
+              }
+            ]
+          },
+          {
+            "region": "p250r02",
+            "sha256": "89700a069d5c524eae7f658a421be0ef7bcd0f3b0c6092c52e4a8c9acba08428",
+            "transcript": [
+              "\";K$;NA$;A$; TAB( 15);PH$: PRINT",
+              "    TAB( 3);K$;AD$;A$:DP$(CT) =",
+              "    PH$: IF CT = 3 THEN GOSUB 4",
+              "    300",
+              "4770 NEXT I: PRINT CL$: PRINT : VTAB",
+              "    (23): PRINT A$;\"<\"I$;\"E\";N$;",
+              "    \">XITE   <\";I$;\"N\";N$;\">UMBE",
+              "    R \";",
+              "4780 GET Y$: IF Y$ = M$ THEN GOTO",
+              "    4780",
+              "4785 GOSUB 5030",
+              "4790 GOTO 4780",
+              "4800 REM * 성 과 이름 *",
+              "4810 VTAB 4: PRINT F$: VTAB 4: HTAB",
+              "    3: PRINT CO$: GOSUB 7000: GOSUB",
+              "    7200:NA$ = A1$ + A2$: VTAB 1",
+              "    3: HTAB 3: PRINT WT$: GOSUB",
+              "    2500",
+              "4830 IF NR = 0 THEN 7600",
+              "4840 VTAB 3: PRINT F$;: VTAB 4: GOSUB",
+              "    7800: PRINT : VTAB (23): PRINT",
+              "    ;A$;\"<\"I$;\"E\";N$;\">XITE   <\"",
+              "    ;I$;\"D\";N$;\">IALING \";",
+              "4845 GET Y$",
+              "4850 IF Y$ = \"D\" THEN :DN$ = PH$",
+              "    : GOTO 8000",
+              "4860 IF Y$ = ES$ THEN GOTO 2000",
+              "4870 GOTO 4845",
+              "5000 REM * IF *",
+              "5020 IF Y$ = M$ THEN HOME : PRINT",
+              "    F$;OP$:CT = 0: RETURN",
+              "5030 IF Y$ = ES$ THEN CT = 0: GOTO",
+              "    2000",
+              "5040 DN = VAL (Y$)",
+              "5050 FOR I = 1 TO 9",
+              "5060 IF DN = I THEN DN$ = DP$(I)",
+              "    : GOTO 8000",
+              "5070 NEXT I",
+              "5080 GET Y$: GOTO 5000",
+              "6000 REM * 내용 변경 *",
+              "6030 CALL HO: HTAB 12: PRINT A$;",
+              "    I$;\"**\";N$;\" \";K$;CO$(4);\" \"",
+              "    ;A$;I$;\"**\";N$: VTAB 4: HTAB",
+              "    3: PRINT CO$: GOSUB 7000: GOSUB",
+              "    7200:NA$ = A1$ + A2$: VTAB 1",
+              "    3: HTAB 5: PRINT WT$: GOSUB",
+              "    2500: IF NR = 0 THEN 7600",
+              "6060 VTAB 3: PRINT F$;: GOSUB 78",
+              "    00: VTAB 13: HTAB 3: VTAB 16",
+              "    : HTAB 3: PRINT \" 이 내용으",
+              "    ㄹ 변경 하시겠읍니까?\";\"",
+              "<Y/N> \";",
+              "6070 GET Y$: IF Y$ = \"N\" THEN 20",
+              "    00",
+              "6080 IF Y$ < > \"Y\" THEN PRINT",
+              "    G$;: GOTO 6070",
+              "6090 POKE 34,2: GOSUB 7400: VTAB",
+              "    6: PRINT F$: VTAB 6: PRINT \"",
+              "전화  # \";A3$: PRINT \" 주",
+              "    소  # \";K$;A4$: VTAB 13: HTAB",
+              "    3: PRINT \"올바르게 입력도",
+              "    ㅣ었읍니까 ? \";\" <Y/N> \";",
+              "6110 GET Y$: IF Y$ = \"N\" THEN VTAB",
+              "    12: PRINT F$: GOTO 6090",
+              "6120 IF Y$ < > \"Y\" THEN PRINT",
+              "    G$;: GOTO 6110",
+              "6130 VTAB 16: HTAB 5: PRINT \" 데",
+              "    이타 보관중.\": PRINT OP$:",
+              "    GOTO 3300",
+              "7000 REM * 키보드로부터 얻은",
+              "    성 입력 *",
+              "7010 VTAB 7: PRINT F$",
+              "7030 VTAB 7: HTAB 3: PRINT \"성\""
+            ],
+            "joins": [
+              {
+                "match": "AB( 15);PH$: PRINT\n    TAB( 3);K$;AD$;A$:DP",
+                "replacement": "AB( 15);PH$: PRINT TAB( 3);K$;AD$;A$:DP"
+              },
+              {
+                "match": "$;AD$;A$:DP$(CT) =\n    PH$: IF CT = 3 THEN ",
+                "replacement": "$;AD$;A$:DP$(CT) = PH$: IF CT = 3 THEN "
+              },
+              {
+                "match": "T = 3 THEN GOSUB 4\n    300",
+                "replacement": "T = 3 THEN GOSUB 4300"
+              },
+              {
+                "match": " CL$: PRINT : VTAB\n    (23): PRINT A$;\"<\"I$",
+                "replacement": " CL$: PRINT : VTAB (23): PRINT A$;\"<\"I$"
+              },
+              {
+                "match": "T A$;\"<\"I$;\"E\";N$;\n    \">XITE   <\";I$;\"N\";N",
+                "replacement": "T A$;\"<\"I$;\"E\";N$;\">XITE   <\";I$;\"N\";N"
+              },
+              {
+                "match": "\";I$;\"N\";N$;\">UMBE\n    R \";",
+                "replacement": "\";I$;\"N\";N$;\">UMBER \";"
+              },
+              {
+                "match": " Y$ = M$ THEN GOTO\n    4780",
+                "replacement": " Y$ = M$ THEN GOTO 4780"
+              },
+              {
+                "match": "T F$: VTAB 4: HTAB\n    3: PRINT CO$: GOSUB ",
+                "replacement": "T F$: VTAB 4: HTAB 3: PRINT CO$: GOSUB "
+              },
+              {
+                "match": " GOSUB 7000: GOSUB\n    7200:NA$ = A1$ + A2$",
+                "replacement": " GOSUB 7000: GOSUB 7200:NA$ = A1$ + A2$",
+                "occurrences": 2
+              },
+              {
+                "match": " A1$ + A2$: VTAB 1\n    3: HTAB 3: PRINT WT$",
+                "replacement": " A1$ + A2$: VTAB 13: HTAB 3: PRINT WT$"
+              },
+              {
+                "match": "HTAB 3: PRINT WT$: GOSUB\n    2500",
+                "replacement": "HTAB 3: PRINT WT$: GOSUB 2500"
+              },
+              {
+                "match": "F$;: VTAB 4: GOSUB\n    7800: PRINT : VTAB (",
+                "replacement": "F$;: VTAB 4: GOSUB 7800: PRINT : VTAB ("
+              },
+              {
+                "match": ": VTAB (23): PRINT\n    ;A$;\"<\"I$;\"E\";N$;\">X",
+                "replacement": ": VTAB (23): PRINT ;A$;\"<\"I$;\"E\";N$;\">X"
+              },
+              {
+                "match": "\"E\";N$;\">XITE   <\"\n    ;I$;\"D\";N$;\">IALING ",
+                "replacement": "\"E\";N$;\">XITE   <\";I$;\"D\";N$;\">IALING "
+              },
+              {
+                "match": "D\" THEN :DN$ = PH$\n    : GOTO 8000",
+                "replacement": "D\" THEN :DN$ = PH$: GOTO 8000"
+              },
+              {
+                "match": " THEN HOME : PRINT\n    F$;OP$:CT = 0: RETUR",
+                "replacement": " THEN HOME : PRINT F$;OP$:CT = 0: RETUR"
+              },
+              {
+                "match": " THEN CT = 0: GOTO\n    2000",
+                "replacement": " THEN CT = 0: GOTO 2000"
+              },
+              {
+                "match": " THEN DN$ = DP$(I)\n    : GOTO 8000",
+                "replacement": " THEN DN$ = DP$(I): GOTO 8000"
+              },
+              {
+                "match": "HTAB 12: PRINT A$;\n    I$;\"**\";N$;\" \";K$;CO",
+                "replacement": "HTAB 12: PRINT A$;I$;\"**\";N$;\" \";K$;CO"
+              },
+              {
+                "match": ";\" \";K$;CO$(4);\" \"\n    ;A$;I$;\"**\";N$: VTAB",
+                "replacement": ";\" \";K$;CO$(4);\" \";A$;I$;\"**\";N$: VTAB"
+              },
+              {
+                "match": "\";N$: VTAB 4: HTAB\n    3: PRINT CO$: GOSUB ",
+                "replacement": "\";N$: VTAB 4: HTAB 3: PRINT CO$: GOSUB "
+              },
+              {
+                "match": " A1$ + A2$: VTAB 1\n    3: HTAB 5: PRINT WT$",
+                "replacement": " A1$ + A2$: VTAB 13: HTAB 5: PRINT WT$"
+              },
+              {
+                "match": ": PRINT WT$: GOSUB\n    2500: IF NR = 0 THEN",
+                "replacement": ": PRINT WT$: GOSUB 2500: IF NR = 0 THEN"
+              },
+              {
+                "match": "RINT F$;: GOSUB 78\n    00: VTAB 13: HTAB 3:",
+                "replacement": "RINT F$;: GOSUB 7800: VTAB 13: HTAB 3:"
+              },
+              {
+                "match": "3: HTAB 3: VTAB 16\n    : HTAB 3: PRINT \" 이 ",
+                "replacement": "3: HTAB 3: VTAB 16: HTAB 3: PRINT \" 이 "
+              },
+              {
+                "match": "B 3: PRINT \" 이 내용으\n    ㄹ 변경 하시겠읍니까?\";\"",
+                "replacement": "B 3: PRINT \" 이 내용을 변경 하시겠읍니까?\";\""
+              },
+              {
+                "match": "F Y$ = \"N\" THEN 20\n    00",
+                "replacement": "F Y$ = \"N\" THEN 2000"
+              },
+              {
+                "match": "< > \"Y\" THEN PRINT\n    G$;: GOTO 6070",
+                "replacement": "< > \"Y\" THEN PRINT G$;: GOTO 6070"
+              },
+              {
+                "match": ": GOSUB 7400: VTAB\n    6: PRINT F$: VTAB 6:",
+                "replacement": ": GOSUB 7400: VTAB 6: PRINT F$: VTAB 6:"
+              },
+              {
+                "match": "# \";A3$: PRINT \" 주\n    소  # \";K$;A4$: VTAB ",
+                "replacement": "# \";A3$: PRINT \" 주 소  # \";K$;A4$: VTAB "
+              },
+              {
+                "match": "A4$: VTAB 13: HTAB\n    3: PRINT \"올바르게 입력도",
+                "replacement": "A4$: VTAB 13: HTAB 3: PRINT \"올바르게 입력도"
+              },
+              {
+                "match": "3: PRINT \"올바르게 입력도\n    ㅣ었읍니까 ? \";\" <Y/N> \";",
+                "replacement": "3: PRINT \"올바르게 입력되었읍니까 ? \";\" <Y/N> \";"
+              },
+              {
+                "match": "Y$ = \"N\" THEN VTAB\n    12: PRINT F$: GOTO 6",
+                "replacement": "Y$ = \"N\" THEN VTAB 12: PRINT F$: GOTO 6"
+              },
+              {
+                "match": "< > \"Y\" THEN PRINT\n    G$;: GOTO 6110",
+                "replacement": "< > \"Y\" THEN PRINT G$;: GOTO 6110"
+              },
+              {
+                "match": " HTAB 5: PRINT \" 데\n    이타 보관중.\": PRINT OP$:",
+                "replacement": " HTAB 5: PRINT \" 데이타 보관중.\": PRINT OP$:"
+              },
+              {
+                "match": " 보관중.\": PRINT OP$:\n    GOTO 3300",
+                "replacement": " 보관중.\": PRINT OP$: GOTO 3300"
+              },
+              {
+                "match": "00 REM * 키보드로부터 얻은\n    성 입력 *",
+                "replacement": "00 REM * 키보드로부터 얻은 성 입력 *"
+              }
+            ]
+          },
+          {
+            "region": "p251r01",
+            "sha256": "aabebc90dd991c732faa09f007dbfe3a810277dee5beebfd32a92faf4ece7859",
+            "transcript": [
+              ";\"   : \"",
+              "7040 A1$ = \"\":IP$ = \"\": VTAB 7: HTAB",
+              "    10: PRINT SPC( 20)",
+              "7050 VTAB 8: HTAB 10: PRINT SPC(",
+              "    20): VTAB 7: HTAB 10: PRINT",
+              "    K$;A1$;A$;K$;: GET IP$",
+              "7060 IF IP$ = CHR$ (8) AND LEN",
+              "    (A1$) > 1 THEN A1$ = LEFT$",
+              "    (A1$, LEN (A1$) - 1): GOTO 7",
+              "    050",
+              "7070 IF IP$ = ES$ THEN 7040",
+              "7080 IF IP$ = M$ AND A1$ = \"\" THEN",
+              "    POP : GOTO 2000",
+              "7090 IF IP$ = M$ AND A1$ < > \"\"",
+              "    THEN RETURN",
+              "7095 IF IP$ < = \" \" THEN 7050",
+              "7100 A1$ = A1$ + IP$: GOTO 7050",
+              "7200 REM * 키보드로부터 얻은",
+              "    이름 입력 *",
+              "7210 VTAB 10: PRINT F$",
+              "7230 VTAB 10: HTAB 3: PRINT \"일",
+              "    ㅡㅁ\";\"  : \"",
+              "7240 A2$ = \"\":IP$ = \"\": VTAB 10: HTAB",
+              "    10: PRINT SPC( 20)",
+              "7250 VTAB 11: HTAB 10: PRINT SPC(",
+              "    20): VTAB 10: HTAB 10: PRINT",
+              "    K$;A2$;A$;K$;: GET IP$",
+              "7260 IF IP$ = CHR$ (8) AND LEN",
+              "    (A2$) > 1 THEN A2$ = LEFT$",
+              "    (A2$, LEN (A2$) - 1): GOTO 7",
+              "    250",
+              "7270 IF IP$ = ES$ THEN 7240",
+              "7280 IF IP$ = M$ AND A2$ = \"\" THEN",
+              "    POP : GOTO 2000",
+              "7290 IF IP$ = M$ AND A2$ < > \"\"",
+              "    THEN RETURN",
+              "7295 IF IP$ < = \" \" THEN 7250",
+              "7300 A2$ = A2$ + IP$: GOTO 7250",
+              "7400 REM * 키보드로부터 얻은",
+              "    전화 와 주소 *",
+              "7410 VTAB 13: PRINT F$",
+              "7430 VTAB 13: HTAB 3: PRINT \"전",
+              "    화\";: INPUT \" : \";A3$",
+              "7440 IF A3$ = \"\" THEN POP : GOTO",
+              "    2000",
+              "7450 LI = 81 - LEN (A1$) - LEN",
+              "    (A2$) - LEN (A3$)",
+              "7455 VTAB 16: PRINT F$",
+              "7460 VTAB 16: HTAB 3: PRINT \"주",
+              "    소",
+              "\";\"  : \"",
+              "7480 A4$ = \"\":IP$ = \"\":CT = LI: VTAB",
+              "    16: HTAB 10: PRINT SPC( 30)",
+              "    : VTAB 18: HTAB 1: PRINT SPC(",
+              "    40): VTAB 22: HTAB 30: PRINT",
+              "    A$;\"KOREAN \";: VTAB 20: HTAB",
+              "    30: PRINT CT;\" \";",
+              "7490 VTAB 17: HTAB 10: PRINT A$;",
+              "    SPC( 30): VTAB 19: HTAB 1: PRINT",
+              "    SPC( 40): VTAB 16: HTAB 10:",
+              "    PRINT K$;A4$;A$;\" \";K$;: GET",
+              "    IP$",
+              "7500 IF IP$ = ES$ THEN 7480",
+              "7510 IF IP$ = M$ AND A4$ = \"\" THEN",
+              "    POP : GOTO 2000",
+              "7520 IF IP$ = M$ AND A4$ < > \"\"",
+              "    THEN RETURN",
+              "7530 IF IP$ = CHR$ (8) AND LEN",
+              "    (A4$) > 1 THEN A4$ = LEFT$",
+              "    (A4$, LEN (A4$) - 1):CT = CT",
+              "    + 1: VTAB 20: HTAB 30: PRINT",
+              "    CT;\" \";: GOTO 7490",
+              "7540 IF IP$ = CHR$ (8) AND LEN",
+              "    (A4$) = 0 THEN 7490"
+            ],
+            "joins": [
+              {
+                "match": "= \"\": VTAB 7: HTAB\n    10: PRINT SPC( 20)",
+                "replacement": "= \"\": VTAB 7: HTAB 10: PRINT SPC( 20)"
+              },
+              {
+                "match": "TAB 10: PRINT SPC(\n    20): VTAB 7: HTAB 10",
+                "replacement": "TAB 10: PRINT SPC( 20): VTAB 7: HTAB 10"
+              },
+              {
+                "match": " 7: HTAB 10: PRINT\n    K$;A1$;A$;K$;: GET I",
+                "replacement": " 7: HTAB 10: PRINT K$;A1$;A$;K$;: GET I"
+              },
+              {
+                "match": "= CHR$ (8) AND LEN\n    (A1$) > 1 THEN A1$ =",
+                "replacement": "= CHR$ (8) AND LEN (A1$) > 1 THEN A1$ ="
+              },
+              {
+                "match": "1 THEN A1$ = LEFT$\n    (A1$, LEN (A1$) - 1)",
+                "replacement": "1 THEN A1$ = LEFT$ (A1$, LEN (A1$) - 1)"
+              },
+              {
+                "match": "(A1$) - 1): GOTO 7\n    050",
+                "replacement": "(A1$) - 1): GOTO 7050"
+              },
+              {
+                "match": " AND A1$ = \"\" THEN\n    POP : GOTO 2000",
+                "replacement": " AND A1$ = \"\" THEN POP : GOTO 2000"
+              },
+              {
+                "match": " M$ AND A1$ < > \"\"\n    THEN RETURN",
+                "replacement": " M$ AND A1$ < > \"\" THEN RETURN"
+              },
+              {
+                "match": "00 REM * 키보드로부터 얻은\n    이름 입력 *",
+                "replacement": "00 REM * 키보드로부터 얻은 이름 입력 *"
+              },
+              {
+                "match": ": HTAB 3: PRINT \"일\n    ㅡㅁ\";\"  : \"",
+                "replacement": ": HTAB 3: PRINT \"이름\";\"  : \""
+              },
+              {
+                "match": " \"\": VTAB 10: HTAB\n    10: PRINT SPC( 20)",
+                "replacement": " \"\": VTAB 10: HTAB 10: PRINT SPC( 20)"
+              },
+              {
+                "match": "TAB 10: PRINT SPC(\n    20): VTAB 10: HTAB 1",
+                "replacement": "TAB 10: PRINT SPC( 20): VTAB 10: HTAB 1"
+              },
+              {
+                "match": "10: HTAB 10: PRINT\n    K$;A2$;A$;K$;: GET I",
+                "replacement": "10: HTAB 10: PRINT K$;A2$;A$;K$;: GET I"
+              },
+              {
+                "match": "= CHR$ (8) AND LEN\n    (A2$) > 1 THEN A2$ =",
+                "replacement": "= CHR$ (8) AND LEN (A2$) > 1 THEN A2$ ="
+              },
+              {
+                "match": "1 THEN A2$ = LEFT$\n    (A2$, LEN (A2$) - 1)",
+                "replacement": "1 THEN A2$ = LEFT$ (A2$, LEN (A2$) - 1)"
+              },
+              {
+                "match": "(A2$) - 1): GOTO 7\n    250",
+                "replacement": "(A2$) - 1): GOTO 7250"
+              },
+              {
+                "match": " AND A2$ = \"\" THEN\n    POP : GOTO 2000",
+                "replacement": " AND A2$ = \"\" THEN POP : GOTO 2000"
+              },
+              {
+                "match": " M$ AND A2$ < > \"\"\n    THEN RETURN",
+                "replacement": " M$ AND A2$ < > \"\" THEN RETURN"
+              },
+              {
+                "match": "00 REM * 키보드로부터 얻은\n    전화 와 주소 *",
+                "replacement": "00 REM * 키보드로부터 얻은 전화 와 주소 *"
+              },
+              {
+                "match": ": HTAB 3: PRINT \"전\n    화\";: INPUT \" : \";A3$",
+                "replacement": ": HTAB 3: PRINT \"전화\";: INPUT \" : \";A3$"
+              },
+              {
+                "match": "\"\" THEN POP : GOTO\n    2000",
+                "replacement": "\"\" THEN POP : GOTO 2000"
+              },
+              {
+                "match": " - LEN (A1$) - LEN\n    (A2$) - LEN (A3$)",
+                "replacement": " - LEN (A1$) - LEN (A2$) - LEN (A3$)"
+              },
+              {
+                "match": ": HTAB 3: PRINT \"주\n    소",
+                "replacement": ": HTAB 3: PRINT \"주소"
+              },
+              {
+                "match": "= \"\":CT = LI: VTAB\n    16: HTAB 10: PRINT S",
+                "replacement": "= \"\":CT = LI: VTAB 16: HTAB 10: PRINT S"
+              },
+              {
+                "match": "10: PRINT SPC( 30)\n    : VTAB 18: HTAB 1: P",
+                "replacement": "10: PRINT SPC( 30): VTAB 18: HTAB 1: P"
+              },
+              {
+                "match": "HTAB 1: PRINT SPC(\n    40): VTAB 22: HTAB 3",
+                "replacement": "HTAB 1: PRINT SPC( 40): VTAB 22: HTAB 3"
+              },
+              {
+                "match": "22: HTAB 30: PRINT\n    A$;\"KOREAN \";: VTAB ",
+                "replacement": "22: HTAB 30: PRINT A$;\"KOREAN \";: VTAB "
+              },
+              {
+                "match": " \";: VTAB 20: HTAB\n    30: PRINT CT;\" \";",
+                "replacement": " \";: VTAB 20: HTAB 30: PRINT CT;\" \";"
+              },
+              {
+                "match": "HTAB 10: PRINT A$;\n    SPC( 30): VTAB 19: H",
+                "replacement": "HTAB 10: PRINT A$;SPC( 30): VTAB 19: H"
+              },
+              {
+                "match": " 19: HTAB 1: PRINT\n    SPC( 40): VTAB 16: H",
+                "replacement": " 19: HTAB 1: PRINT SPC( 40): VTAB 16: H"
+              },
+              {
+                "match": " VTAB 16: HTAB 10:\n    PRINT K$;A4$;A$;\" \";",
+                "replacement": " VTAB 16: HTAB 10: PRINT K$;A4$;A$;\" \";"
+              },
+              {
+                "match": "4$;A$;\" \";K$;: GET\n    IP$",
+                "replacement": "4$;A$;\" \";K$;: GET IP$"
+              },
+              {
+                "match": " AND A4$ = \"\" THEN\n    POP : GOTO 2000",
+                "replacement": " AND A4$ = \"\" THEN POP : GOTO 2000"
+              },
+              {
+                "match": " M$ AND A4$ < > \"\"\n    THEN RETURN",
+                "replacement": " M$ AND A4$ < > \"\" THEN RETURN"
+              },
+              {
+                "match": "= CHR$ (8) AND LEN\n    (A4$) > 1 THEN A4$ =",
+                "replacement": "= CHR$ (8) AND LEN (A4$) > 1 THEN A4$ ="
+              },
+              {
+                "match": "1 THEN A4$ = LEFT$\n    (A4$, LEN (A4$) - 1)",
+                "replacement": "1 THEN A4$ = LEFT$ (A4$, LEN (A4$) - 1)"
+              },
+              {
+                "match": "(A4$) - 1):CT = CT\n    + 1: VTAB 20: HTAB 3",
+                "replacement": "(A4$) - 1):CT = CT + 1: VTAB 20: HTAB 3"
+              },
+              {
+                "match": "20: HTAB 30: PRINT\n    CT;\" \";: GOTO 7490",
+                "replacement": "20: HTAB 30: PRINT CT;\" \";: GOTO 7490"
+              },
+              {
+                "match": "= CHR$ (8) AND LEN\n    (A4$) = 0 THEN 7490",
+                "replacement": "= CHR$ (8) AND LEN (A4$) = 0 THEN 7490"
+              }
+            ]
+          },
+          {
+            "region": "p251r02",
+            "sha256": "386122ddd047e66a9607d59c9cc57669a794bf654682eba84ced14f0b7ecef87",
+            "transcript": [
+              "7545 IF IP$ = A$ THEN VTAB 22: HTAB",
+              "    30: PRINT A$;\"ENGLISH\";: GOTO",
+              "    7560",
+              "7546 IF IP$ = K$ THEN VTAB 22: HTAB",
+              "    30: PRINT A$;\"KOREAN \": GOTO",
+              "    7560",
+              "7550 IF IP$ < CHR$ (27) THEN 74",
+              "    90",
+              "7560 A4$ = A4$ + IP$:CT = CT - 1:",
+              "    VTAB 20: HTAB 30: PRINT CT;",
+              "    \" \";",
+              "7570 IF CT < 10 THEN PRINT G$;",
+              "7580 IF CT = 0 THEN 7455",
+              "7590 GOTO 7490",
+              "7600 REM * NOT EXIST MASSAGE *",
+              "7610 PRINT : PRINT K$;NA$;\"씨는",
+              "    기억 되어 있지않읍닏",
+              "    ㅏ.\";",
+              "7620 PRINT \"아무키나 누르시오 \";",
+              "    : GET Y$: GOTO 2000",
+              "7800 REM",
+              "    * PRINT DATA *",
+              "7810 PRINT : PRINT \" 이름   # \"",
+              "    ;K$;NA$;A$",
+              "7820 PRINT \" 전화  # \";K$;PH$;",
+              "    A$",
+              "7830 PRINT \" 주 소   # \";K$;AD$;",
+              "    A$",
+              "7840 RETURN",
+              "8000 REM * 다시걸기 *",
+              "8010 CC = 0",
+              "8030 NN = LEN (DN$)",
+              "8040 IF NN = 0 THEN 8230",
+              "8050 POKE - 16295,255",
+              "8060 FOR X = 1 TO 100: NEXT X",
+              "8070 FOR J = 1 TO NN",
+              "8080 NN$ = RIGHT$ ( LEFT$ (DN$,J",
+              "    ),1)",
+              "8085 CC = CC + 1",
+              "8090 IF 42 = ASC (NN$) THEN VTAB",
+              "    (21): HTAB (14 + CC): PRINT",
+              "    NN$;: GOTO 8210",
+              "8100 IF 45 = ASC (NN$) THEN VTAB",
+              "    (21): HTAB (14 + CC): PRINT",
+              "    NN$;: GOTO 8210",
+              "8110 N = VAL (NN$)",
+              "8120 VTAB (21): HTAB (14 + CC): PRINT",
+              "    NN$;",
+              "8130 IF N = 0 THEN N = 10",
+              "8140 FOR X = 1 TO N",
+              "8150 POKE - 16293,255: FOR XX =",
+              "    0 TO 20: NEXT XX",
+              "8160 POKE - 16294,0: FOR XX = 1",
+              "    TO 20: NEXT XX",
+              "8170 NEXT X",
+              "8180 FOR X = 1 TO 150: NEXT X",
+              "8210 NEXT J",
+              "8220 POKE - 16296,0",
+              "8225 FOR I = 1 TO 500: NEXT I",
+              "8230 GOTO 2000",
+              "9000 REM * 직접 걸기 *",
+              "9010 CALL HO: HTAB 10: PRINT A$;",
+              "    I$;\"**\";N$;K$;\" 전 화 걱",
+              "    ㅣ \";A$;I$;\"**\";N$: VTAB 10: HTAB",
+              "    5: PRINT K$;\"번호 입력\";A",
+              "    $",
+              "9020 PRINT : PRINT",
+              "9030 INPUT \"    \";DN$",
+              "9040 GOTO 8000",
+              "10000 REM ============"
+            ],
+            "joins": [
+              {
+                "match": "THEN VTAB 22: HTAB\n    30: PRINT A$;\"ENGLIS",
+                "replacement": "THEN VTAB 22: HTAB 30: PRINT A$;\"ENGLIS"
+              },
+              {
+                "match": "$;\"ENGLISH\";: GOTO\n    7560",
+                "replacement": "$;\"ENGLISH\";: GOTO 7560"
+              },
+              {
+                "match": "THEN VTAB 22: HTAB\n    30: PRINT A$;\"KOREAN",
+                "replacement": "THEN VTAB 22: HTAB 30: PRINT A$;\"KOREAN"
+              },
+              {
+                "match": "A$;\"KOREAN \": GOTO\n    7560",
+                "replacement": "A$;\"KOREAN \": GOTO 7560"
+              },
+              {
+                "match": " CHR$ (27) THEN 74\n    90",
+                "replacement": " CHR$ (27) THEN 7490"
+              },
+              {
+                "match": "+ IP$:CT = CT - 1:\n    VTAB 20: HTAB 30: PR",
+                "replacement": "+ IP$:CT = CT - 1: VTAB 20: HTAB 30: PR"
+              },
+              {
+                "match": "HTAB 30: PRINT CT;\n    \" \";",
+                "replacement": "HTAB 30: PRINT CT;\" \";"
+              },
+              {
+                "match": ": PRINT K$;NA$;\"씨는\n    기억 되어 있지않읍닏",
+                "replacement": ": PRINT K$;NA$;\"씨는 기억 되어 있지않읍닏"
+              },
+              {
+                "match": "A$;\"씨는 기억 되어 있지않읍닏\n    ㅏ.\";",
+                "replacement": "A$;\"씨는 기억 되어 있지않읍니다.\";"
+              },
+              {
+                "match": "RINT \"아무키나 누르시오 \";\n    : GET Y$: GOTO 2000",
+                "replacement": "RINT \"아무키나 누르시오 \";: GET Y$: GOTO 2000"
+              },
+              {
+                "match": "7800 REM\n    * PRINT DATA *",
+                "replacement": "7800 REM * PRINT DATA *"
+              },
+              {
+                "match": ": PRINT \" 이름   # \"\n    ;K$;NA$;A$",
+                "replacement": ": PRINT \" 이름   # \";K$;NA$;A$"
+              },
+              {
+                "match": " \" 전화  # \";K$;PH$;\n    A$",
+                "replacement": " \" 전화  # \";K$;PH$;A$"
+              },
+              {
+                "match": " 주 소   # \";K$;AD$;\n    A$",
+                "replacement": " 주 소   # \";K$;AD$;A$"
+              },
+              {
+                "match": "HT$ ( LEFT$ (DN$,J\n    ),1)",
+                "replacement": "HT$ ( LEFT$ (DN$,J),1)"
+              },
+              {
+                "match": "SC (NN$) THEN VTAB\n    (21): HTAB (14 + CC)",
+                "replacement": "SC (NN$) THEN VTAB (21): HTAB (14 + CC)",
+                "occurrences": 2
+              },
+              {
+                "match": "B (14 + CC): PRINT\n    NN$;: GOTO 8210",
+                "replacement": "B (14 + CC): PRINT NN$;: GOTO 8210",
+                "occurrences": 2
+              },
+              {
+                "match": "B (14 + CC): PRINT\n    NN$;",
+                "replacement": "B (14 + CC): PRINT NN$;"
+              },
+              {
+                "match": "6293,255: FOR XX =\n    0 TO 20: NEXT XX",
+                "replacement": "6293,255: FOR XX = 0 TO 20: NEXT XX"
+              },
+              {
+                "match": "6294,0: FOR XX = 1\n    TO 20: NEXT XX",
+                "replacement": "6294,0: FOR XX = 1 TO 20: NEXT XX"
+              },
+              {
+                "match": "HTAB 10: PRINT A$;\n    I$;\"**\";N$;K$;\" 전 화 ",
+                "replacement": "HTAB 10: PRINT A$;I$;\"**\";N$;K$;\" 전 화 "
+              },
+              {
+                "match": "\"**\";N$;K$;\" 전 화 걱\n    ㅣ \";A$;I$;\"**\";N$: V",
+                "replacement": "\"**\";N$;K$;\" 전 화 걸기 \";A$;I$;\"**\";N$: V"
+              },
+              {
+                "match": ";N$: VTAB 10: HTAB\n    5: PRINT K$;\"번호 입력\";",
+                "replacement": ";N$: VTAB 10: HTAB 5: PRINT K$;\"번호 입력\";"
+              },
+              {
+                "match": "PRINT K$;\"번호 입력\";A\n    $",
+                "replacement": "PRINT K$;\"번호 입력\";A$"
               }
             ]
           }
@@ -3795,6 +4445,10 @@
           {
             "match": "HTAB 14: PRINT\nA$;I$",
             "replacement": "HTAB 14: PRINT A$;I$"
+          },
+          {
+            "match": "HTAB 3: PRINT \"성\"\n;\"   : \"",
+            "replacement": "HTAB 3: PRINT \"성\";\"   : \""
           }
         ]
       }

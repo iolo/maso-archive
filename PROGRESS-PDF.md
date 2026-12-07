@@ -4999,3 +4999,26 @@ display field runs across rows with irregular alignment. The spacing of
 the centered Korean message on page 249 and the menu on page 250 is
 unresolved. The archive retains their panel images and row transcripts.
 The next statement is 4760, which spans both columns on page 250.
+
+### September 1984, article 0040, Listing 2 (전화걸기 프로그램), pages 249–251
+
+The six-panel paper transcription now reaches line 10000. The
+`telephone-book.bas` export covers 208 distinct numbered statements in
+increasing order. The catalog preserves 432 physical source rows. The
+export has 216 rows after 216 reviewed joins. All six panel digests
+match the archived crops. The name and phone number below line 10000
+are visible in the final crop and were treated as a credit.
+
+Eight boundaries remain Uncertain. Lines 3210 and 4510 each retain two
+breaks; lines 4760, 6060, 6090 and 7460 each retain one. All occur in
+quoted display text with unclear spacing. In particular, the left column
+on page 250 ends just after an opening quote in line 4760 and the right
+column starts with the closing quote. The earlier boundary review
+identified the statement correctly, but the exact number of spaces
+between those quotes cannot be established. The export retains that
+break. On page 251 the boundary from 7540 to 7545 is Keep.
+
+The split Korean menu label in line 9010 is interpreted as 전 화 걸기
+from context. The leading and trailing padding of Korean display fields
+and the count of repeated equals signs in the final REM are approximate.
+Execution and dialing hardware behavior are unverified.
