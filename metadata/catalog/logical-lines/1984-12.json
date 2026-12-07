@@ -1,0 +1,183 @@
+{
+  "volume": "1984-12",
+  "articles": {
+    "0011": {
+      "basic-speed-list1": {
+        "blocks": [
+          "opening-listing-list1"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "basic-speed-list3": {
+        "blocks": [
+          "opening-listing-list3"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "basic-speed-list4": {
+        "blocks": [
+          "opening-listing-list4"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "basic-speed-list5": {
+        "blocks": [
+          "ending-listing-list5"
+        ],
+        "format": "bas",
+        "joins": []
+      }
+    },
+    "0017": {
+      "p168-code": {
+        "blocks": [
+          "p168-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "p169-example-1": {
+        "blocks": [
+          "p169-example-1"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "p169-example-2": {
+        "blocks": [
+          "p169-example-2"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "p169-example-3": {
+        "blocks": [
+          "p169-example-3"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "p169-example-4": {
+        "blocks": [
+          "p169-example-4"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "p169-example-5": {
+        "blocks": [
+          "p169-example-5"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "p169-example-6": {
+        "blocks": [
+          "p169-example-6"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "p171-code": {
+        "blocks": [
+          "p171-code"
+        ],
+        "format": "bas",
+        "joins": []
+      }
+    },
+    "0020": {
+      "p184-fig5-code": {
+        "blocks": [
+          "p184-fig5-code"
+        ],
+        "format": "bas",
+        "joins": []
+      }
+    },
+    "0027": {
+      "p226-basic-example": {
+        "blocks": [
+          "p226-basic-example"
+        ],
+        "format": "bas",
+        "joins": []
+      }
+    },
+    "0035": {
+      "p237-question-machine": {
+        "blocks": [
+          "p237-question-machine"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p237-answer-machine": {
+        "blocks": [
+          "p237-answer-machine"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p238-q3-in": {
+        "blocks": [
+          "p238-q3-in"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p238-q3-ldc": {
+        "blocks": [
+          "p238-q3-ldc"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p238-q3-ldbc": {
+        "blocks": [
+          "p238-q3-ldbc"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p238-a3-ldc": {
+        "blocks": [
+          "p238-a3-ldc"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p238-a3-ldbc": {
+        "blocks": [
+          "p238-a3-ldbc"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p238-a3-example": {
+        "blocks": [
+          "p238-a3-example"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p238-a3-explicit-ldbc": {
+        "blocks": [
+          "p238-a3-explicit-ldbc"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p239-monitor-command": {
+        "blocks": [
+          "p239-monitor-command"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    }
+  }
+}
