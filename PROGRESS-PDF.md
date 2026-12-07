@@ -7886,3 +7886,11 @@ Recorded Keep for the aligned xbox coordinates, the xpopup and xpulldown
 prototypes, the recursive xpulldown call, and the six menu initializers.
 Each initializer places three strings on each of two numbered rows.
 All 185 March reader exports matched the preceding build byte for byte.
+
+March 1993 article 0022, Rectangle and ScreenRect examples on pages
+319–321. Joined the final coordinate to the savescreen call in the show
+method. Kept the constructor's indented superclass arguments, which
+also appear on their own row in the separate constructor example.
+The menu listings use explicit semicolons for source continuations.
+Verified all 185 March reader exports against the preceding build
+with only the savescreen join applied.

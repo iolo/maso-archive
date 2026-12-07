@@ -2049,14 +2049,28 @@
           "a-p320-rectangle-eof"
         ],
         "format": "prg",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "//rectangle.prg\n#include \"class(y).ch\"\n\ncreate class Rectangle\n    instvar top, left\n    instvar bottom, right\nexport:\n    method set\n    method width, height\n    method area\nendclass\nconstructor new(top, left, bottom, right)\n    self:set(top, left, bottom, right)\nreturn\n\nmethod procedure set(top, left, bottom, right)\n    if top <> NIL\n        self:top := top\n    end\n    if left <> NIL\n        self:left := left\n    end\n    if bottom <> NIL\n        self:bottom := bottom\n    end\n    if right <> NIL\n        self:right := right\n    end\nreturn\n\nmethod function width\nreturn self:right-self:left+1\n\nmethod function height\nreturn self:bottom-self:top+1\n\nmethod function area\nreturn self:width * self:height\n// eof rectangle.prg",
+            "reason": "Each coordinate setter has a separate nil check and assignment. Width, height and area have distinct method declarations and returns."
+          }
+        ]
       },
       "a-p319-testrect-example": {
         "blocks": [
           "a-p319-testrect-example"
         ],
         "format": "prg",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "// testrect.prg\nprocedure main\n    local x := Rectangle():new(5, 10, 15, 40)\n\n    ? '사각형 x의 규격은 다음과 같다:'\n    ? '     width:', x:width\n    ? '     height:', x:height\n\nreturn",
+            "reason": "The test prints its heading, width and height in three distinct output statements."
+          }
+        ]
       },
       "a-p320-assignment-example": {
         "blocks": [
@@ -2070,14 +2084,28 @@
           "a-p320-constructor-comparison"
         ],
         "format": "prg",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "constructor new(top, left, bottom, right)\nmethod procedure new(top, left, bottom, right)",
+            "reason": "The constructor and method procedure are two alternative declarations."
+          }
+        ]
       },
       "a-p320-build-commands": {
         "blocks": [
           "a-p320-build-commands"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "clipper rectangl /n/w/a/b\nclipper testrect /w/a/b\nrtlink fi testrect, rectangle lib classy",
+            "reason": "Two compiler commands produce the objects used by the following linker command."
+          }
+        ]
       },
       "scrnrect": {
         "blocks": [
@@ -2085,7 +2113,20 @@
           "a-p321-screenrect-b"
         ],
         "format": "prg",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "savescreen(::top, ::left, ::bottom,\n    ::right)",
+            "replacement": "savescreen(::top, ::left, ::bottom, ::right)",
+            "reason": "The right coordinate completes the four-coordinate savescreen call. Unlike the explicit semicolon continuations in the menu listings, this row ends at a comma."
+          },
+          {
+            "decision": "Keep",
+            "match": "// scrnrect.prg\n\n#include \"class(y).ch\"\n#include \"box.ch\"\n\ncreate class ScreenRect from Rectangle\n    instvar screenBuf\n    instvar boxStyle\n    instvar color\n\nexport:\n    method moveUp, moveDown\n    method moveLeft, moveRight\n    method hide, show\nendclass\n\nconstructor new(top, left, bottom, right, color, boxStyle),:\n            (top, left, bottom, right)\n\n    ::boxStyle := if(boxStyle == nil, B_DOUBLE, boxStyle)\n    ::color := color\n    ::show()\nreturn\n\nmethod procedure hide\n    restscreen(::top, ::left, ::bottom, ::right, ::screenBuf)\nreturn\n\nmethod procedure show\n    local oldColor := setcolor(::color)\n    ::screenBuf := savescreen(::top, ::left, ::bottom, ::right)\n    @ ::top, ::left, ::bottom, ::right box ::boxStyle\n    setcolor(oldColor)\nreturn\n\nmethod procedure moveUp(n)\n    ::hide()\n    ::set(::top-n, nil, ::bottom-n, nil)\n    ::show()\nreturn\n\nmethod procedure moveDown(n)\n    ::hide()\n    ::set(::top+n, nil, ::bottom+n, nil)\n    ::show()\nreturn\nmethod procedure moveLeft(n)\n    ::hide()\n    ::set(nil, ::left-n, nil, ::right-n)\n    ::show()\nreturn\n\nmethod procedure moveRight(n)\n    ::hide()\n    ::set(nil, ::left+n, nil, ::right+n)\n    ::show()\nreturn\n\n// eof scrnrect.prg",
+            "reason": "The indented superclass argument list repeats in the constructor excerpt. The movement methods each hide, reposition and show the rectangle."
+          }
+        ]
       },
       "a-p321-inheritance-example": {
         "blocks": [
@@ -2099,7 +2140,14 @@
           "a-p321-constructor-example"
         ],
         "format": "prg",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "constructor new(top, left, bottom, right, color, boxStyle),:\n            (top, left, bottom, right)",
+            "reason": "The same indented superclass argument list appears on its own row in the complete ScreenRect constructor."
+          }
+        ]
       },
       "listing1": {
         "blocks": [
