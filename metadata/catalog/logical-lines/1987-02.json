@@ -206,7 +206,14 @@
         "items": [
           "integers"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "M=4\nN=3\nL=(M/N)+2",
+            "reason": "The first two assignments initialize M and N before the third uses them in L."
+          }
+        ]
       },
       "sum": {
         "items": [
@@ -218,43 +225,92 @@
         "items": [
           "strings"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "'Micro Software'\n'Joo'\n'Hyunsun'\n'O'\nNULL=",
+            "reason": "Each quoted string example occupies its own row. NULL is the last example."
+          }
+        ]
       },
       "convert": {
         "items": [
           "convert"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "X='2'\nY=1+'5'*X",
+            "reason": "The quoted digit is assigned to X before the arithmetic expression uses X."
+          }
+        ]
       },
       "cat": {
         "items": [
           "cat"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "X='GI'\nY='RL'\nZ=X Y",
+            "reason": "X and Y are assigned separately. The third assignment concatenates their values."
+          }
+        ]
       },
       "point": {
         "items": [
           "point"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "X='.'\nY=2.0/(2X0)",
+            "reason": "The assignment of the literal dot and the arithmetic expression start separate rows."
+          }
+        ]
       },
       "match": {
         "items": [
           "match"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "L1 TEXT A    : S(L2) F(L3)\n        ⋮\nL2 ……\nL3 ……",
+            "reason": "The success and failure destinations share the test row. The vertical ellipsis and the two labeled destinations occupy distinct rows."
+          }
+        ]
       },
       "replaceex": {
         "items": [
           "replaceex"
         ],
-        "format": "sno"
+        "format": "sno",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TEXT='MICRO SOFTWARE'\n   A='SOFT'\n   B='HARD'\nL1 TEXT A=B : S(END) F(L2)\n        ⋮\nL2     ……\nEND",
+            "reason": "Three assignments establish the subject and replacement strings. The L1 row contains the replacement and both branches, followed by the omission marker, L2 and END."
+          }
+        ]
       },
       "program": {
         "items": [
           "program"
         ],
-        "format": "sno"
+        "format": "sno",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "LOOP TEXT=INPUT      : F(END)\nONE  TEXT 'X' = 'A'  : S(ONE)\nTWO  TEXT 'Y' = 'B'  : S(TWO)\n     OUTPUT=TEXT\nEND",
+            "reason": "LOOP, ONE and TWO label distinct operations. Each branch stays with its operation. OUTPUT and END start separate rows."
+          }
+        ]
       },
       "assign": {
         "items": [
@@ -284,7 +340,14 @@
         "items": [
           "vectors"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1 2 3 + 4 5 6\n=5 7 9",
+            "reason": "The vector addition occupies the first row and its displayed result occupies the next."
+          }
+        ]
       },
       "expand": {
         "items": [
@@ -308,13 +371,27 @@
         "items": [
           "triangle"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "∇ TRIAREA\n[1] A←B×H\n[2] S←A÷2\n[3] 'AREA OF TRIANGLE'\n[4] ∇",
+            "reason": "The APL function header precedes four explicitly numbered rows, ending with the closing del symbol."
+          }
+        ]
       },
       "session": {
         "items": [
           "session"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B←5\nH←10\nTRIAREA\nA\n=50\nS\n=25",
+            "reason": "The assignments precede the invocation of TRIAREA. Requests for A and S are each followed by their displayed value."
+          }
+        ]
       }
     },
     "0007": {

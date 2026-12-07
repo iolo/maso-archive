@@ -6013,3 +6013,12 @@ channel guards and their actions remain on separate rows. The two
 alarm examples each occupy one row. The article describes the
 published program as an excerpt. All nine exports are accounted for,
 and regeneration reproduced all 31 February reader article projections.
+
+February 1987 article 0006, SNOBOL and APL examples. All 19 exports
+are accounted for. Eleven multiline examples have 34 Keep boundaries,
+and eight examples occupy single rows. The SNOBOL replacement and
+pattern-match examples keep the success and failure branches on the
+test row and the omission markers on separate rows. The APL triangle
+function has a header and four numbered rows. Its session preserves
+separate requests for A and S and the responses 50 and 25. Regeneration
+reproduced all 21 February reader article projections.
