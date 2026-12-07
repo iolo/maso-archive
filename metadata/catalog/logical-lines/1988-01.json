@@ -158,7 +158,8 @@
         "scan_assembly_columns": {
           "prefix": "(?P<ordinal>\\d+)(?: |$)",
           "first": 1,
-          "rows": 3305
+          "rows": 3305,
+          "boundary_review": "Keep all 3304 boundaries between extracted source rows. The printed source rows run from 1 through 3305."
         },
         "boundaries": [
           {
@@ -197,7 +198,8 @@
             "replacement": "1AE8- 20 EC 0d 20 b7 15 20 55 :7A\n1AF0- 0d 20 b7 15 20 55 0d 20 :9b",
             "reason": "Consecutive addressed rows each have eight cells and a checksum. Remove intervening layout space."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 868 surviving boundaries. The 726 addressed rows start at 095A, then advance from 0960 through 2000 in steps of eight. Each of the 37 groups has a heading and a separate SUM row. The two recorded joins remove extra space between consecutive addresses."
       },
       "list3": {
         "blocks": [
@@ -350,7 +352,8 @@
         "scan_assembly_columns": {
           "prefix": "(?P<ordinal>\\d+)(?: |$)",
           "first": 1,
-          "rows": 771
+          "rows": 771,
+          "boundary_review": "Keep all 770 boundaries between extracted source rows. The printed source rows run from 1 through 771."
         },
         "boundaries": [
           {
@@ -1057,7 +1060,8 @@
         ],
         "scan_assembly_columns": {
           "prefix": "[0-9A-F]{2}> ",
-          "rows": 155
+          "rows": 155,
+          "boundary_review": "Keep all 154 boundaries between extracted source rows. The BASIC statements have distinct line numbers increasing from 10 through 20030. Each numbered row also has its own two-digit hexadecimal prefix."
         },
         "boundaries": [
           {
@@ -1371,7 +1375,8 @@
         "scan_assembly_columns": {
           "prefix": "(?P<ordinal>\\d{3})(?: |$)",
           "first": 1,
-          "rows": 441
+          "rows": 441,
+          "boundary_review": "Keep all 440 boundaries between extracted source rows. The printed source rows run from 1 through 441. The recorded wraps within numbered rows are joined before checking those boundaries."
         },
         "boundaries": [
           {

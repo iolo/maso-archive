@@ -8965,3 +8965,12 @@ rows, verifying 686 Keep boundaries across DEMO, graph and graphic.
 DEMO prints 6 between 15 and 17 and the row has its own source text.
 All three replays matched their downloads and the volume build matched
 all 206 collection reader entries.
+
+January 1988 catalog export boundary review finished for 206 entries.
+Replayed the remaining three assembly listings and BGV2 against their
+archived source, checking the ordinals or increasing BASIC labels.
+For article 0002 Listing 2, verified the address sequence from 095A
+through 2000 and all 37 group headings and SUM rows. Keep the 868
+surviving boundaries after the two recorded joins. A clean build
+matched every download to its collection reader entry and accounted
+for the internal newlines in all 206 exports.
