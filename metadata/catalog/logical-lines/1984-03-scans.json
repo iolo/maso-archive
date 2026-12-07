@@ -2398,119 +2398,136 @@
           "a-screen-input"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 21 displayed breaks. The title, credit, instructions and numbered input fields reproduce the program display."
       },
       "a-screen-variables": {
         "blocks": [
           "a-screen-variables"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 19 displayed breaks. The array subscripts, omission rows and numbered instructions are positioned on separate display rows."
       },
       "a-screen-matrix": {
         "blocks": [
           "a-screen-matrix"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 9 displayed breaks. The equation rows and instructions describe the displayed matrix input format."
       },
       "a-screen-data-prompt": {
         "blocks": [
           "a-screen-data-prompt"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 1 displayed break. The input request and allowed DATA line range occupy two screen rows."
       },
       "a-screen-counts": {
         "blocks": [
           "a-screen-counts"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 5 displayed breaks. Each count and setting has a distinct labeled row."
       },
       "a-screen-original": {
         "blocks": [
           "a-screen-original"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 23 displayed breaks. The column headings and separators precede a row for each observation."
       },
       "a-screen-index": {
         "blocks": [
           "a-screen-index"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 4 displayed breaks. The headings separate the dependent index from the two independent indices."
       },
       "b-screen-summary": {
         "blocks": [
           "b-screen-summary"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 24 displayed breaks. The headings align the coefficient, error and confidence interval results by row."
       },
       "b-screen-menu": {
         "blocks": [
           "b-screen-menu"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 16 displayed breaks. Each menu choice has its own selection key."
       },
       "b-screen-original": {
         "blocks": [
           "b-screen-original"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 23 displayed breaks. The column headings and separators precede a row for each observation."
       },
       "b-screen-fitted": {
         "blocks": [
           "b-screen-fitted"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 21 displayed breaks. Each observation has one row of observed value, fitted value and residual."
       },
       "b-screen-anova": {
         "blocks": [
           "b-screen-anova"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 14 displayed breaks. The headings, error terms and result rows preserve the displayed ANOVA table."
       },
       "b-screen-correlation": {
         "blocks": [
           "b-screen-correlation"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 11 displayed breaks. Each pair of indices identifies one covariance and correlation row."
       },
       "b-screen-prediction-input": {
         "blocks": [
           "b-screen-prediction-input"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 5 displayed breaks. Each independent variable prompt precedes its own entered value."
       },
       "b-screen-prediction": {
         "blocks": [
           "b-screen-prediction"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 18 displayed breaks. The displayed settings, prediction and interval labels identify separate result rows."
       },
       "b-screen-xx": {
         "blocks": [
           "b-screen-xx"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 11 displayed breaks. Each index pair identifies a row of the matrix and its inverse."
       },
       "b-screen-t": {
         "blocks": [
           "b-screen-t"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 11 displayed breaks. Each index pair identifies a row of the matrix and its inverse."
       },
       "b-insurance-basic-data": {
         "blocks": [

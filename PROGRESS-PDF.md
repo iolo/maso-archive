@@ -9273,3 +9273,10 @@ successive statements labeled 590 retain their own rows. Line 100 in
 the character-definition example starts directly with DEFCHR$ after its
 number. Five additional breaks across the two witnesses matched earlier
 individual decisions. All 261 rebuilt entries reproduced the prior reader.
+
+March 1984 article 0023, multiple regression screen examples. Compared
+17 paired displays row by row. Both witnesses establish the same 236
+breaks across input prompts, result tables and the selection menu.
+The title/credit screen and menu have transcription differences within
+rows. Preserved each witness's readings. All 261 rebuilt March reader
+entries matched the preceding build.
