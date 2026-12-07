@@ -10601,3 +10601,12 @@ tracking original newline character offsets through the ordered joins,
 including repeated matches in the telephone-book listing. The panel
 region and export row together link each side of the paper break to
 the copyable logical line.
+
+April 1984 pilot catalog reconciliation. All 93 current paper exports
+link to their ordered source regions and the volume's dedicated recipe
+catalog. Located all eight explicit Join decisions, three Keep breaks
+and two Uncertain breaks. The third Uncertain entry concerns the
+spelling MOVE-MENT within line 1030. In article 0040, two later BASIC
+statements repeat the same HLIN drawing sequence as line 295. Added the
+numbered statement to the original match, rebuilt the April exports and
+verified the unique Join against the reader.

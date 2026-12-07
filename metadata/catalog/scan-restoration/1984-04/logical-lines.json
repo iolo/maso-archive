@@ -820,8 +820,8 @@
         "boundaries": [
           {
             "decision": "Join",
-            "match": "AT 10 + Y: HLIN\n    4 + X,5 + X AT 11 + Y",
-            "replacement": "AT 10 + Y: HLIN 4 + X,5 + X AT 11 + Y",
+            "match": "295 HLIN 4 + X,5 + X AT 9 + Y: HLIN 4 + X,8 + X AT 10 + Y: HLIN\n    4 + X,5 + X AT 11 + Y",
+            "replacement": "295 HLIN 4 + X,5 + X AT 9 + Y: HLIN 4 + X,8 + X AT 10 + Y: HLIN 4 + X,5 + X AT 11 + Y",
             "reason": "The unfinished HLIN on page 212 receives its coordinates at the top of page 213. Line 300 begins separately."
           }
         ]

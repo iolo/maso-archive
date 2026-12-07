@@ -421,6 +421,8 @@ def reader_inventory(data, projection):
     entries = read(projection)
     catalogs = {p.stem: read(p) for p in
               (ROOT / 'metadata/catalog/logical-lines').glob('*.json')}
+    april_catalog = Path('metadata/catalog/scan-restoration/1984-04/logical-lines.json')
+    april_articles = read(ROOT / april_catalog)['articles']
     seen_articles = set()
     statement = re.compile(r'^\s*\d{1,5}\s+(?:PRINT|FOR|REM|IF|NEXT|INPUT|GOTO|DATA|POKE|DIM|HOME|GOSUB|END)\b', re.I)
     for path in sorted((data / 'articles').glob('scan-*.json')):
@@ -439,6 +441,11 @@ def reader_inventory(data, projection):
             if isinstance(spec, dict) and any(isinstance(spec.get(field), list)
                                              for field in ('boundaries', 'joins', 'logical_joins', 'figure_panels'))
         }
+        if output == '1984-04' and jpeg:
+            listing_recipes = {
+                f"{unit.get('prose_item', unit['regions'][0])}.{unit['format']}": unit
+                for unit in april_articles.get(key, [])
+            }
         listings = entries.get(article_id, [])
         blocks = {b['scanBlockId']: b for b in doc['blocks'] if b.get('scanBlockId')}
         anchors = set(blocks) | {'figure:' + r for f in doc['scan']['figures'] for r in f['region_ids']}
@@ -463,6 +470,11 @@ def reader_inventory(data, projection):
             recipe = listing_recipes.get(filename, {})
             if any(panel.get('joins') for panel in recipe.get('figure_panels', [])):
                 record['catalog_panel_joins'] = panel_join_locations(recipe, listing['text'])
+            if output == '1984-04' and jpeg:
+                if filename not in listing_recipes:
+                    raise ValueError(f'April listing recipe missing for {key}/{filename}')
+                record['decision_catalog'] = str(april_catalog)
+                record['source_regions'] = recipe['regions']
             for field in ('joins', 'logical_joins'):
                 joins = recipe.get(field)
                 if not isinstance(joins, list) or not joins:
