@@ -5022,3 +5022,23 @@ The split Korean menu label in line 9010 is interpreted as 전 화 걸기
 from context. The leading and trailing padding of Korean display fields
 and the count of repeated equals signs in the final REM are approximate.
 Execution and dialing hardware behavior are unverified.
+
+### September 1984, 애플 한글 and 한글 베이직 프로그램
+
+Article 0032 Listing 1 on page 223 preserves seven numbered BASIC
+statements, including Korean variable names and the string "김 기태".
+Listing 2 on page 225 is a hexadecimal monitor listing. Its first three
+columns give 135 addressed rows of eight bytes each, covering 0800
+through 0C37 inclusive. Both column transitions are Keep. The address
+at the start of each new column advances by eight from the preceding
+row. Pages 226–231 remain to transcribe.
+
+Article 0034 on page 238 has two Z80 excerpts, with separate ORG
+directives at 6461H and 6684H. Each has an assembly export and a text
+listing retaining the printed addresses and bytes. Every instruction's
+byte count agrees with the next printed address. The isolated semicolon
+between 6691 and 6694 remains a separate comment row. The excerpts
+have 27 and 21 rows respectively, all Keep. They have not been assembled
+or executed. The memory maps and lookup tables are distinct from these
+excerpts. The numbered demonstration on pages 241–242 and the later
+listing panels in article 0034 still need review, as does article 0033.
