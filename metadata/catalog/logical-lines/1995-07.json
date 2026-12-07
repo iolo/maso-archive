@@ -954,7 +954,24 @@
           "q4-code"
         ],
         "format": "prg",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "USE OrdItems INDEX OrdItems // 주문 내역 테이블 : 주문번호(ordNo)가\n                             // 색인 필드임",
+            "reason": "The second row repeats the comment delimiter and aligns with the table index comment."
+          },
+          {
+            "decision": "Keep",
+            "match": "oB:goBottomBlock := [ || OrdItems->dbSeek(Orders->ordNo + 1, ;\n                     .T.), dbSkip(-1) ]\noB:skipBlock := [ |n| FilterSkipper(n, [ || Orders->ordNo == ;\n                 OrdItems->ordNo]) ]",
+            "reason": "Both block assignments use a trailing semicolon to continue onto an indented row."
+          },
+          {
+            "decision": "Keep",
+            "match": "DO WHILE nSkipped != n .AND. Eval(bFilter) .AND. ;\n    ! Eof() .AND. ! Bof()",
+            "reason": "The semicolon continues the loop condition with the end-of-file and beginning-of-file checks."
+          }
+        ]
       },
       "q1-command1": {
         "blocks": [
@@ -2699,21 +2716,42 @@
           "a-paradox-code"
         ],
         "format": "prg",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "oForm.attach()\noForm.nextRecord()",
+            "reason": "Attaching the form and advancing its record are separate method calls."
+          }
+        ]
       },
       "a-vfp-code": {
         "blocks": [
           "a-vfp-code"
         ],
         "format": "prg",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "SELECT (THIS.nWorkArea)\nSKIP 1\nTHISFORM.Refresh()",
+            "reason": "Selecting the work area, advancing the record and refreshing the form are separate commands."
+          }
+        ]
       },
       "b-vfp-append": {
         "blocks": [
           "b-vfp-append"
         ],
         "format": "prg",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "oGrid.Refresh()\noGrid.SetFocus()\noGrid.ActiveCell(oGrid.ActiveRow,1)",
+            "reason": "Refresh, SetFocus and ActiveCell each act on the grid in a separate statement."
+          }
+        ]
       },
       "b-preform-code": {
         "blocks": [
@@ -2727,7 +2765,14 @@
           "b-replace-code"
         ],
         "format": "prg",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "  DO WHILE ! oServer:eof\n    oServer:ordNo := newNo\n    oServer:skip()\n  ENDDO\n  self:oSFLineItemBr:Browser:refresh()",
+            "reason": "The assignment and skip belong inside the loop. The browser refresh follows ENDDO."
+          }
+        ]
       },
       "b-newitem-code": {
         "blocks": [
@@ -2748,7 +2793,14 @@
           "b-notify-code"
         ],
         "format": "prg",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "  ENDIF\n  uValue := super:Notify(kNotiifyName, uDescription)\nRETURN uValue",
+            "reason": "The superclass call follows the conditional assignment. RETURN then supplies the result."
+          }
+        ]
       }
     },
     "0061": {

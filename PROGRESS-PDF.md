@@ -7990,3 +7990,11 @@ edited sample. Kept the sample and delta records, the debugger example's
 directive boundaries and the parallel five-row 16-bit and 32-bit command
 examples. Verified all six Keep records against the July reader export,
 which matched the previous build byte for byte.
+
+July 1995 articles 0040 and 0058, database programming examples.
+Reviewed all 14 exports. Kept the repeated comment delimiter, the two
+semicolon-continued browse blocks and the continued FilterSkipper loop
+condition. In the order-entry examples the record movement, grid calls,
+loop terminator and notification return delimit separate operations.
+Recorded eight Keep decisions and checked the full July reader export
+byte for byte against the preceding build.
