@@ -7578,3 +7578,13 @@ and array declaration example. August 1987 article 0005 preserves the
 AUTO syntax and three successive lines numbered 10 in the discussion
 of interpreter links. Browser copy and download checks covered all 417
 exports across these three volumes.
+
+December 1983 article 0049 now provides both five-line programs from the
+bilingual BASIC screen and its full console transcript. The downloads
+preserve the Korean strings in both programs. June 1987 article 0019
+adds the D.BUG figure 7 session, including the mistyped PRIMT, and its
+final LIST result. October 1987 article 0012 provides the four numbered
+statements from the loop diagram, with the arrows preserved in the image.
+The July 1987 article 0011 special-character screenshot still requires
+glyph review. Its second PRINT line contains five visible marks after the
+quotation mark which are absent from the existing caption transcription.

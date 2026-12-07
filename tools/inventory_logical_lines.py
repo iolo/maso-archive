@@ -92,10 +92,26 @@ def reader_inventory(data, projection):
                            else blocks.get(anchor, {}).get('regionIds', []))
                 for region in regions:
                     files_by_region.setdefault(region, set()).add(listing['file'])
+        regions = {r['id']: r for r in doc['scan']['regions']}
+        page_key = 'source_index' if jpeg else 'pdf_index'
+        code_on_page = {}
+        for region_id, filenames in files_by_region.items():
+            region = regions.get(region_id, {})
+            if region.get('kind') == 'code' and page_key in region:
+                code_on_page.setdefault(region[page_key], []).append((region, filenames))
         for figure in doc['scan']['figures']:
             related = {name for region in figure['region_ids'] for name in files_by_region.get(region, ())}
+            enclosed = {}
+            for region_id in figure['region_ids']:
+                panel = regions[region_id]
+                x0, y0, x1, y1 = panel['bbox']
+                for code, filenames in code_on_page.get(panel.get(page_key), []):
+                    left, top, right, bottom = code['bbox']
+                    if x0 <= left < right <= x1 and y0 <= top < bottom <= y1:
+                        enclosed[code['id']] = sorted(filenames)
             yield dict(**source, kind='figure', figure=figure['id'], regions=figure['region_ids'],
-                       caption=figure.get('caption') or '', asset=figure.get('asset'), related_exports=sorted(related))
+                       caption=figure.get('caption') or '', asset=figure.get('asset'), related_exports=sorted(related),
+                       enclosed_code_exports=enclosed)
         for i, b in blocks.items():
             if i in used or b['type'] != 'paragraph':
                 continue

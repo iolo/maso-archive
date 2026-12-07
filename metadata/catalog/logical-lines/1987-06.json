@@ -960,6 +960,35 @@
         "block": "m",
         "excerpt": "BRUN LINE.SPLITTER",
         "format": "txt"
+      },
+      "debug-error-session": {
+        "region": "f7",
+        "figure_rows": [
+          "]NEW",
+          "]10 HOME",
+          "]20 PRIMT \"APPLE COMPUTER\"",
+          "20 PRIMT<?> \"APPLE COMPUTER\"",
+          "]20 PRINT \"APPLE COMPUTER\"",
+          "]30 GOTO 999",
+          "30 GOTO 999<#>",
+          "]LIST",
+          "10 HOME",
+          "20 PRINT \"APPLE COMPUTER\"",
+          "30 GOTO 999",
+          "]"
+        ],
+        "from_figure_caption": true,
+        "format": "txt"
+      },
+      "debug-list-result": {
+        "region": "f7",
+        "figure_rows": [
+          "10 HOME",
+          "20 PRINT \"APPLE COMPUTER\"",
+          "30 GOTO 999"
+        ],
+        "from_figure_caption": true,
+        "format": "bas"
       }
     },
     "0020": {

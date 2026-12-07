@@ -585,6 +585,8 @@ def export_reading_items(plan, output, reader):
                 if hashlib.sha256((ROOT / image['path']).read_bytes()).hexdigest() != image['sha256']:
                     raise ValueError(f'{key}/{group}: figure source page changed')
                 text = '\n'.join(spec['figure_rows']) + '\n'
+                if spec.get('from_figure_caption') and ('\n' + figure['caption'] + '\n').count('\n' + text) != 1:
+                    raise ValueError(f'{key}/{group}: missing or ambiguous rows in figure caption')
             elif 'excerpt' in spec:
                 ids = [spec['block']]
                 excerpt = spec['excerpt']

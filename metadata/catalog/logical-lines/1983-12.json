@@ -628,6 +628,56 @@
           "examples-74"
         ],
         "format": "bas"
+      },
+      "screen-english-basic": {
+        "region": "screen",
+        "figure_rows": [
+          "10 DATA 정보,시대,컴퓨터,비전,마이크로,소프트,웨어",
+          "20 FORI=0TO6:READA$(I):PRINTA$(I);:NEXTI",
+          "30 DEF FNA(E)=SIN(E)*COS(E)",
+          "40 INPUT\"수치를 입력하시오\";E",
+          "50 PRINT FNA(E):END"
+        ],
+        "from_figure_caption": true,
+        "format": "bas"
+      },
+      "screen-korean-basic": {
+        "region": "screen",
+        "figure_rows": [
+          "10 자료 정보,시대,컴퓨터,비전,마이크로,소프트,웨어",
+          "20 변화I=0부터6:읽음A$(I):표시A$(I);:다음I",
+          "30 정의 함수A(E)=SIN(E)*COS(E)",
+          "40 입력\"수치를 입력하시오\";E",
+          "50 표시 함수A(E):끝"
+        ],
+        "from_figure_caption": true,
+        "format": "bas"
+      },
+      "screen-session": {
+        "region": "screen",
+        "figure_rows": [
+          "list",
+          "10 DATA 정보,시대,컴퓨터,비전,마이크로,소프트,웨어",
+          "20 FORI=0TO6:READA$(I):PRINTA$(I);:NEXTI",
+          "30 DEF FNA(E)=SIN(E)*COS(E)",
+          "40 INPUT\"수치를 입력하시오\";E",
+          "50 PRINT FNA(E):END",
+          "준비끝",
+          "리스트",
+          "10 자료 정보,시대,컴퓨터,비전,마이크로,소프트,웨어",
+          "20 변화I=0부터6:읽음A$(I):표시A$(I);:다음I",
+          "30 정의 함수A(E)=SIN(E)*COS(E)",
+          "40 입력\"수치를 입력하시오\";E",
+          "50 표시 함수A(E):끝",
+          "준비끝",
+          "실행",
+          "정보시대컴퓨터비전마이크로소프트웨어수치를 입력하시오? 25",
+          "-.131188",
+          "준비끝",
+          "sin28 = .4694715142250061"
+        ],
+        "from_figure_caption": true,
+        "format": "txt"
       }
     },
     "0053": {

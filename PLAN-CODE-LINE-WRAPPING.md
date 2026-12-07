@@ -131,3 +131,11 @@ sharing a region. Captions and listing transcriptions can occupy separate
 regions. For instance, the May 1984 article 0025 BIOS jump-table figure
 has a separately anchored listing-1-bios-jump-table export. Figure review
 must compare the article's listings, page evidence and restoration record.
+
+The figure audit now records code regions enclosed by a figure on the same
+source page and identifies their downloads. This links all 18 printed
+panels of listings 1–14 in May 1984 article 0025, plus the COPY.SUB editor
+screen. Each of the three pages of listing 13 points to its transmit
+program, and each of the three pages of listing 14 to its receive program.
+A region match locates a transcription for inspection. Figures with partial
+overlap or transcriptions on another page still need article-level review.

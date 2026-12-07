@@ -642,6 +642,17 @@
           "pas"
         ],
         "format": "pas"
+      },
+      "loop-control-flow": {
+        "region": "nestfig",
+        "figure_rows": [
+          "160 FOR I=1 TO 20",
+          "190 GOTO 280",
+          "200 NEXT I",
+          "280 GOTO 200"
+        ],
+        "from_figure_caption": true,
+        "format": "bas"
       }
     },
     "0013": {
