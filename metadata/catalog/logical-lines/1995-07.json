@@ -3375,7 +3375,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+):",
           "first": 1,
-          "rows": 176
+          "rows": 176,
+          "boundary_review": "Keep the 175 numbered boundaries. The dialog prototype and definition break at the same parameter, the x and y calculations repeat a three-row layout, and the nested message calls retain indented arguments."
         }
       },
       "b-listing2": {
@@ -3387,7 +3388,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+):",
           "first": 1,
-          "rows": 65
+          "rows": 65,
+          "boundary_review": "Keep the 64 numbered boundaries. Dialog controls and version fields have separate declarations, and continued flag and string values retain their indentation."
         }
       },
       "b-listing3": {
@@ -3399,7 +3401,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+):",
           "first": 1,
-          "rows": 12
+          "rows": 12,
+          "boundary_review": "Keep the target, recipe and separator boundaries. Join the compiler options to the compiler invocation and the object and resource names to the linker invocation with the two recorded replacements."
         },
         "logical_joins": [
           {

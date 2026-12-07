@@ -8567,3 +8567,11 @@ July 1995 article 0032, four numbered Visual Basic forms. Replayed
 The other 580 internal boundaries retain their newlines, including
 the calculator comment on row 298. All four replays matched their
 downloads and all 322 July reader entries matched the collection build.
+
+July 1995 article 0054, Taskman Listings 1–3. Replayed 253 archived
+numbered rows in the C source, resource script and makefile. The dialog
+prototype and definition share a parameter break, and the horizontal
+and vertical positioning expressions have parallel indentation. The
+makefile has two existing joins inside commands. Verified 248 Keep
+boundaries and both joins against the three downloads, then rebuilt
+all 322 July entries and compared them with the collection reader.
