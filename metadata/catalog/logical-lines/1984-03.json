@@ -105,6 +105,10 @@
           {
             "match": "0020 ; **************** HANGUL\n       COMMAND COMPUTER *********",
             "replacement": "0020 ; **************** HANGUL COMMAND COMPUTER *********"
+          },
+          {
+            "match": "4260        LD    (HL),20H\n                 ; LOAD BLANK",
+            "replacement": "4260        LD    (HL),20H ; LOAD BLANK"
           }
         ]
       },

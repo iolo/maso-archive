@@ -5635,3 +5635,14 @@ row has 16 cells. The addresses progress by 10H from 8C00H to 8CF0H,
 support dumps each begin with a separate monitor command. These
 checks use the ordered address fields independently in each witness.
 Differences in the transcribed payloads remain outside this pass.
+
+March 1984 article 0001, seven numbered assembly listings. The scan
+and PDF restorations agree on their line-label sequences, including
+the standalone 2640 and 6250 labels and the two partially read POP
+labels in the screen routine. Keep those rows. In the initialization
+listing on page 32, region p032-initialization-listing, the indented
+semicolon comment LOAD BLANK has no line label between 4260 and 4262.
+It describes the 20H stored by line 4260. Join the comment to 4260
+with one space in both exports. The output routine's annotation after
+3250 still has uncertain attachment. Regenerating both volume
+projections changed only the two initialization exports.
