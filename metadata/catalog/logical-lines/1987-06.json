@@ -65,6 +65,248 @@
         "format": "bas"
       }
     },
+    "0008": {
+      "bell": {
+        "items": [
+          "bell"
+        ],
+        "format": "pas"
+      },
+      "defines": {
+        "items": [
+          "defines"
+        ],
+        "format": "c"
+      },
+      "syntax": {
+        "items": [
+          "syntax"
+        ],
+        "format": "c"
+      },
+      "semicolon": {
+        "items": [
+          "semicolon"
+        ],
+        "format": "c"
+      },
+      "bool": {
+        "items": [
+          "bool"
+        ],
+        "format": "c"
+      },
+      "undef": {
+        "items": [
+          "undef"
+        ],
+        "format": "c"
+      },
+      "p1": {
+        "items": [
+          "p1"
+        ],
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "too\\\nlong message.",
+            "reason": "The preceding comment explicitly calls for the backslash. Preserve the two physical source lines for the preprocessor."
+          }
+        ]
+      },
+      "square": {
+        "items": [
+          "square"
+        ],
+        "format": "c"
+      },
+      "max": {
+        "items": [
+          "max"
+        ],
+        "format": "c"
+      },
+      "digit": {
+        "items": [
+          "digit"
+        ],
+        "format": "c"
+      },
+      "stdio": {
+        "items": [
+          "stdio"
+        ],
+        "format": "c"
+      },
+      "mydef": {
+        "items": [
+          "mydef"
+        ],
+        "format": "c"
+      },
+      "inc-examples": {
+        "items": [
+          "inc-examples"
+        ],
+        "format": "c"
+      },
+      "if-template": {
+        "items": [
+          "if-template"
+        ],
+        "format": "c"
+      },
+      "switch-template": {
+        "items": [
+          "switch-template"
+        ],
+        "format": "c"
+      },
+      "pascal-case": {
+        "items": [
+          "pascal-case"
+        ],
+        "format": "pas"
+      },
+      "case-example": {
+        "items": [
+          "case-example"
+        ],
+        "format": "c"
+      },
+      "for-example": {
+        "items": [
+          "for-example"
+        ],
+        "format": "c"
+      },
+      "for-variants-part1": {
+        "items": [
+          "for-variants-part1"
+        ],
+        "format": "c"
+      },
+      "for-variants-part3": {
+        "items": [
+          "for-variants-part3"
+        ],
+        "format": "c"
+      },
+      "for-variants-part5": {
+        "items": [
+          "for-variants-part5"
+        ],
+        "format": "c"
+      },
+      "for-comma-part1": {
+        "items": [
+          "for-comma-part1"
+        ],
+        "format": "c"
+      },
+      "for-comma-part3": {
+        "items": [
+          "for-comma-part3"
+        ],
+        "format": "c"
+      },
+      "for-comma2-part1": {
+        "items": [
+          "for-comma2-part1"
+        ],
+        "format": "c"
+      },
+      "for-comma2-part3": {
+        "items": [
+          "for-comma2-part3"
+        ],
+        "format": "c"
+      },
+      "while-ex": {
+        "items": [
+          "while-ex"
+        ],
+        "format": "c"
+      },
+      "while-post": {
+        "items": [
+          "while-post"
+        ],
+        "format": "c"
+      },
+      "do-ex": {
+        "items": [
+          "do-ex"
+        ],
+        "format": "c"
+      },
+      "equiv": {
+        "items": [
+          "equiv"
+        ],
+        "format": "c"
+      },
+      "break-ex": {
+        "items": [
+          "break-ex"
+        ],
+        "format": "c"
+      },
+      "continue-ex": {
+        "items": [
+          "continue-ex"
+        ],
+        "format": "c"
+      },
+      "goto-template": {
+        "items": [
+          "goto-template"
+        ],
+        "format": "c"
+      },
+      "goto-ex": {
+        "items": [
+          "goto-ex"
+        ],
+        "format": "c"
+      },
+      "effects-a-1": {
+        "block": "effects-a",
+        "excerpt": "y = 2+3*2+3;",
+        "format": "c"
+      },
+      "effects-a-2": {
+        "block": "effects-a",
+        "excerpt": "#define SQUARE(x) (x)*(x)",
+        "format": "c"
+      },
+      "effects-a-3": {
+        "block": "effects-a",
+        "excerpt": "#define SQUARE(x) ((x)*(x))",
+        "format": "c"
+      },
+      "if-notes-1": {
+        "block": "if-notes",
+        "excerpt": "    if (x>0) y=x;\n    else if (x<0) y=-x;\n    else y++;",
+        "format": "c"
+      },
+      "braces-1": {
+        "block": "braces",
+        "excerpt": "    if (조건 수식) {\n        statement;\n        if (조건 수식) statement;\n        else statement;\n    } else statement;",
+        "format": "c"
+      },
+      "do-text-1": {
+        "block": "do-text",
+        "excerpt": "do\n    순환 몸체\nwhile (조건 수식);",
+        "format": "c"
+      },
+      "for-intro-example-2": {
+        "block": "for-intro",
+        "excerpt": "for (첨자 변수 초기화 문;경계 조건문;첨자 변수 수정문)\n    순환몸체",
+        "format": "txt"
+      }
+    },
     "0009": {
       "frag1": {
         "items": [
@@ -166,6 +408,93 @@
       "scanner": {
         "items": [
           "scanner"
+        ],
+        "format": "txt"
+      }
+    },
+    "0012": {
+      "dump": {
+        "items": [
+          "dump"
+        ],
+        "format": "txt"
+      },
+      "subsample": {
+        "items": [
+          "subsample"
+        ],
+        "format": "asm"
+      },
+      "l1": {
+        "items": [
+          "l1"
+        ],
+        "format": "txt"
+      },
+      "l2": {
+        "items": [
+          "l2"
+        ],
+        "format": "txt"
+      },
+      "cos": {
+        "items": [
+          "cos"
+        ],
+        "format": "asm"
+      },
+      "l3": {
+        "items": [
+          "l3"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "[ A-F0-9]{12} *(?P<ordinal>\\d+) ",
+          "first": 10,
+          "step": 10,
+          "rows": 31
+        }
+      },
+      "l4": {
+        "items": [
+          "l4"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "[ A-F0-9]{12} *(?P<ordinal>\\d+) ",
+          "first": 10,
+          "step": 10,
+          "rows": 25
+        }
+      },
+      "l5": {
+        "items": [
+          "l5"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "[ A-F0-9]{12} *(?P<ordinal>\\d+) ",
+          "first": 10,
+          "step": 10,
+          "rows": 24
+        }
+      },
+      "l6": {
+        "items": [
+          "l6"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "[ A-F0-9]{12} *(?P<ordinal>\\d+) ",
+          "first": 10,
+          "step": 1,
+          "rows": 32,
+          "variable_step": true
+        }
+      },
+      "l61": {
+        "items": [
+          "l61"
         ],
         "format": "txt"
       }
@@ -315,6 +644,289 @@
         "format": "txt"
       }
     },
+    "0017": {
+      "tools": {
+        "items": [
+          "tools"
+        ],
+        "format": "txt"
+      },
+      "edcopy": {
+        "items": [
+          "edcopy"
+        ],
+        "format": "txt"
+      },
+      "changedrive": {
+        "items": [
+          "changedrive"
+        ],
+        "format": "txt"
+      },
+      "samplecode": {
+        "items": [
+          "samplecode"
+        ],
+        "format": "txt"
+      },
+      "sample": {
+        "session": "samplecode.txt",
+        "copy_con": "B>copy con p.doc",
+        "format": "txt"
+      },
+      "mkarchive": {
+        "items": [
+          "mkarchive"
+        ],
+        "format": "txt"
+      },
+      "archive": {
+        "session": "mkarchive.txt",
+        "copy_con": "B>copy con archive.bat",
+        "format": "bat"
+      },
+      "invoke": {
+        "items": [
+          "invoke"
+        ],
+        "format": "txt"
+      },
+      "copyout": {
+        "items": [
+          "copyout"
+        ],
+        "format": "txt"
+      },
+      "echosyn": {
+        "items": [
+          "echosyn"
+        ],
+        "format": "txt"
+      },
+      "version2": {
+        "items": [
+          "version2"
+        ],
+        "format": "bat",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d+): ",
+          "first": 1,
+          "rows": 3
+        }
+      },
+      "edtrans": {
+        "items": [
+          "edtrans"
+        ],
+        "format": "txt"
+      },
+      "newrun": {
+        "items": [
+          "newrun"
+        ],
+        "format": "txt"
+      },
+      "res": {
+        "items": [
+          "res"
+        ],
+        "format": "txt"
+      },
+      "pausesyn": {
+        "items": [
+          "pausesyn"
+        ],
+        "format": "txt"
+      },
+      "version3": {
+        "items": [
+          "version3"
+        ],
+        "format": "bat",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d+): ",
+          "first": 1,
+          "rows": 5
+        }
+      },
+      "edin": {
+        "items": [
+          "edin"
+        ],
+        "format": "txt"
+      },
+      "after": {
+        "items": [
+          "after"
+        ],
+        "format": "txt"
+      },
+      "one": {
+        "items": [
+          "one"
+        ],
+        "format": "txt"
+      },
+      "ifsyn": {
+        "items": [
+          "ifsyn"
+        ],
+        "format": "txt"
+      },
+      "version4": {
+        "items": [
+          "version4"
+        ],
+        "format": "bat",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d+): ",
+          "first": 1,
+          "rows": 7
+        }
+      },
+      "ed5trans": {
+        "items": [
+          "ed5trans"
+        ],
+        "format": "txt"
+      },
+      "run5out": {
+        "items": [
+          "run5out"
+        ],
+        "format": "txt"
+      },
+      "warn": {
+        "items": [
+          "warn"
+        ],
+        "format": "txt"
+      },
+      "terminate": {
+        "items": [
+          "terminate"
+        ],
+        "format": "txt"
+      },
+      "testrun": {
+        "items": [
+          "testrun"
+        ],
+        "format": "txt"
+      },
+      "out5": {
+        "items": [
+          "out5"
+        ],
+        "format": "txt"
+      },
+      "pressout": {
+        "items": [
+          "pressout"
+        ],
+        "format": "txt"
+      },
+      "gotosyn": {
+        "items": [
+          "gotosyn"
+        ],
+        "format": "txt"
+      },
+      "version5": {
+        "items": [
+          "version5"
+        ],
+        "format": "bat",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d+): ",
+          "first": 1,
+          "rows": 9
+        }
+      },
+      "finaledit": {
+        "items": [
+          "finaledit"
+        ],
+        "format": "txt"
+      },
+      "running": {
+        "items": [
+          "running"
+        ],
+        "format": "txt"
+      },
+      "running2": {
+        "items": [
+          "running2"
+        ],
+        "format": "txt"
+      },
+      "copied": {
+        "items": [
+          "copied"
+        ],
+        "format": "txt"
+      },
+      "absentout": {
+        "items": [
+          "absentout"
+        ],
+        "format": "txt"
+      },
+      "copy2": {
+        "items": [
+          "copy2"
+        ],
+        "format": "txt"
+      },
+      "wildout": {
+        "items": [
+          "wildout"
+        ],
+        "format": "txt"
+      },
+      "wildout2": {
+        "items": [
+          "wildout2"
+        ],
+        "format": "txt"
+      },
+      "version6": {
+        "items": [
+          "version6"
+        ],
+        "format": "bat",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d+): ",
+          "first": 1,
+          "rows": 10
+        }
+      },
+      "appendtrans": {
+        "items": [
+          "appendtrans"
+        ],
+        "format": "txt"
+      },
+      "finalrun": {
+        "items": [
+          "finalrun"
+        ],
+        "format": "txt"
+      },
+      "finalwarn": {
+        "items": [
+          "finalwarn"
+        ],
+        "format": "txt"
+      },
+      "diro": {
+        "items": [
+          "diro"
+        ],
+        "format": "txt"
+      }
+    },
     "0019": {
       "bad": {
         "items": [
@@ -333,6 +945,21 @@
           "after"
         ],
         "format": "bas"
+      },
+      "d-example-2": {
+        "block": "d",
+        "excerpt": "BRUN 화일이름",
+        "format": "txt"
+      },
+      "k-example-5": {
+        "block": "k",
+        "excerpt": "PRINT SAME LINES? (Y/N) :",
+        "format": "txt"
+      },
+      "m-example-7": {
+        "block": "m",
+        "excerpt": "BRUN LINE.SPLITTER",
+        "format": "txt"
       }
     },
     "0020": {
@@ -522,6 +1149,36 @@
           "bas5"
         ],
         "format": "bas"
+      },
+      "f-example-3": {
+        "block": "f",
+        "excerpt": "A>M80=SETUP",
+        "format": "txt"
+      },
+      "f-example-4": {
+        "block": "f",
+        "excerpt": "A>M80=RAMED",
+        "format": "txt"
+      },
+      "f-example-5": {
+        "block": "f",
+        "excerpt": "A>L80 SETUP,RAMED,, RAMED/N/E",
+        "format": "txt"
+      },
+      "f-example-8": {
+        "block": "f",
+        "excerpt": "BSAVE “RAMED.BIN”, &HC000, &HC8A3",
+        "format": "txt"
+      },
+      "h-example-2": {
+        "block": "h",
+        "excerpt": "A>MODE 40",
+        "format": "txt"
+      },
+      "h-example-4": {
+        "block": "h",
+        "excerpt": "A>RAMED 화일명",
+        "format": "txt"
       }
     },
     "0039": {
@@ -640,6 +1297,16 @@
           "object_continuations": 1,
           "continuation_pattern": "8197: 00"
         }
+      },
+      "d-example-2": {
+        "block": "d",
+        "excerpt": "BSAVE RAM DISK-ML,A$8000,L$2BE",
+        "format": "txt"
+      },
+      "d-example-5": {
+        "block": "d",
+        "excerpt": "BRUN RAM DISK-ML",
+        "format": "txt"
       }
     },
     "0042": {
@@ -665,6 +1332,11 @@
         "items": [
           "dump1"
         ],
+        "format": "txt"
+      },
+      "j-example-2": {
+        "block": "j",
+        "excerpt": "CALL 960",
         "format": "txt"
       }
     },
@@ -732,12 +1404,66 @@
   "prose_example_items": {
     "0039": [
       "b"
+    ],
+    "0008": [
+      "effects-a",
+      "if-notes",
+      "braces",
+      "do-text",
+      "for-intro"
+    ],
+    "0019": [
+      "d",
+      "k",
+      "m"
+    ],
+    "0038": [
+      "f",
+      "h"
+    ],
+    "0041": [
+      "d"
+    ],
+    "0042": [
+      "j"
     ]
   },
   "mixed_prose_regions": {
     "0039": [
       "b",
       "c"
+    ],
+    "0008": [
+      "effects-a",
+      "effects-b",
+      "effects-c",
+      "if-notes",
+      "braces",
+      "do-text",
+      "for-intro"
+    ],
+    "0019": [
+      "d",
+      "e",
+      "k",
+      "l",
+      "m",
+      "n"
+    ],
+    "0038": [
+      "f",
+      "g",
+      "h",
+      "i",
+      "j",
+      "k"
+    ],
+    "0041": [
+      "d",
+      "e"
+    ],
+    "0042": [
+      "j"
     ]
   }
 }

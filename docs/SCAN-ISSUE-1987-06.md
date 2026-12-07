@@ -87,3 +87,14 @@ width and places a tilde in C6. Keep the blank row between /wcs and the
 tilde in the export. All 93 generated files matched their reader
 entries byte for byte. Articles 0008, 0012 and 0017 and the volume
 review and clipboard checks remain.
+
+The June 1987 logical-line pass covers all twenty articles with mapped
+code. The C tutorial explicitly explains the backslash in LONG_MSG. Keep
+its following newline so the preprocessor sees the continued definition.
+In the DOS archive tutorial, COPY CON and the end-of-file keystroke
+delimit the first batch file. The next five versions use EDLIN row
+numbers. Each version has its own download containing its command lines.
+In the MSX math-pack example, source line 302 declares RESULT between
+lines 300 and 310. All three survive removal of the assembly gutter.
+All 198 exports matched the reader text, downloads and browser clipboard.
+The MAD80 dump retains the documented gap in its printed pages.
