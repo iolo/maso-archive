@@ -5820,3 +5820,12 @@ Their separate exports keep both boundaries, including the label on
 the first instruction in examples 1 and 2. All 309 source rows were
 compared with their addressed printouts. The collection reader audit
 verified 7,730 exports.
+
+August 1984 article 0008, graphics assembly listing, pages 48–50.
+The 213-row source export keeps the opening ORG, ten standalone
+semicolon comments and 202 instruction rows. Tabs and spaces change
+between panels, but each instruction has its own address and object
+field. Nine address fields begin FO in the archived transcription.
+Their instruction rows are distinct and the addressed edition retains
+those readings. Every exported row matched its source field across
+the three pages. The collection reader audit verified 7,731 exports.

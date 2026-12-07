@@ -185,6 +185,56 @@
       "z80-main": {
         "format": "txt",
         "joins": []
+      },
+      "z80-main-source": {
+        "blocks": [
+          "graphics-p48-z80-main-rows1-6-p48r14",
+          "graphics-p48-z80-main-rows7-12-p48r15",
+          "graphics-p48-z80-main-rows13-18-p48r16",
+          "graphics-p48-z80-main-rows19-24-p48r17",
+          "graphics-p48-z80-main-rows25-29-p48r18",
+          "graphics-p49-z80-main-rows1-6-p49r01",
+          "graphics-p49-z80-main-rows7-12-p49r02",
+          "graphics-p49-z80-main-rows13-18-p49r03",
+          "graphics-p49-z80-main-rows19-24-p49r04",
+          "graphics-p49-z80-main-rows25-30-p49r05",
+          "graphics-p49-z80-main-rows31-36-p49r06",
+          "graphics-p49-z80-main-rows37-42-p49r07",
+          "graphics-p49-z80-main-rows43-48-p49r08",
+          "graphics-p49-z80-main-rows49-54-p49r09",
+          "graphics-p49-z80-main-rows55-60-p49r10",
+          "graphics-p49-z80-main-rows61-66-p49r11",
+          "graphics-p49-z80-main-rows67-72-p49r12",
+          "graphics-p49-z80-main-rows73-73-p49r13",
+          "graphics-p49-z80-main-rows1-6-p49r14",
+          "graphics-p49-z80-main-rows7-12-p49r15",
+          "graphics-p49-z80-main-rows13-18-p49r16",
+          "graphics-p49-z80-main-rows19-24-p49r17",
+          "graphics-p49-z80-main-rows25-30-p49r18",
+          "graphics-p49-z80-main-rows31-36-p49r19",
+          "graphics-p49-z80-main-rows37-42-p49r20",
+          "graphics-p49-z80-main-rows43-48-p49r21",
+          "graphics-p49-z80-main-rows49-54-p49r22",
+          "graphics-p49-z80-main-rows55-60-p49r23",
+          "graphics-p49-z80-main-rows61-66-p49r24",
+          "graphics-p49-z80-main-rows67-72-p49r25",
+          "graphics-p49-z80-main-rows73-73-p49r26",
+          "graphics-p50-z80-main-rows1-6-p50r01",
+          "graphics-p50-z80-main-rows7-12-p50r02",
+          "graphics-p50-z80-main-rows13-18-p50r03",
+          "graphics-p50-z80-main-rows19-24-p50r04",
+          "graphics-p50-z80-main-rows25-30-p50r05",
+          "graphics-p50-z80-main-rows31-36-p50r06",
+          "graphics-p50-z80-main-rows37-42-p50r07",
+          "graphics-p50-z80-main-rows43-46-p50r08"
+        ],
+        "format": "asm",
+        "joins": [],
+        "scan_assembly_columns": {
+          "preamble": "ORG 0F000H\n",
+          "prefix": "^(?:(?:[0-9A-F]{4}|FO(?:A[6789]|E[12346]))[ \\t]+(?:[0-9A-F]{2}){1,4}[ \\t]+|(?=;[ \\t]*$))",
+          "rows": 212
+        }
       }
     },
     "0010": {
