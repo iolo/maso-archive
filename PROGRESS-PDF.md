@@ -7158,3 +7158,8 @@ dump and usage examples. Keep 200 boundaries. Each of the eighteen
 symbol rows contains two address/name pairs. The dump advances by
 eight bytes from DB00 through DC38, covering the requested range
 through DC3F. All 20 July reader outputs matched after regeneration.
+
+July 1987 article 0039, Pascal MEMO-PAD listing. Keep 367 boundaries.
+The 48 font bytes occupy six rows of eight. The second INLINE row
+aligns with the first operand, and standalone labels introduce the
+date, time and display branches. All 20 July reader outputs matched.
