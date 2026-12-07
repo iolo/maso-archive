@@ -872,7 +872,14 @@
         "items": [
           "pascal"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "repeat\n  write ('Try again ? (Y or N)');\n  read (a_chr);\nuntil a_chr in['Y','N'];",
+            "reason": "The prompt and response occupy separate rows inside the repeat loop."
+          }
+        ]
       },
       "basic": {
         "items": [

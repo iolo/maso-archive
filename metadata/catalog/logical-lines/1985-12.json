@@ -695,13 +695,27 @@
         "items": [
           "declarations-1"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "const\n  Eight Blanks = '        ';\n  This Year = 1985;\n  Best Magazine = 'Micro Soft';",
+            "reason": "Each constant has its own definition beneath const."
+          }
+        ]
       },
       "invalid": {
         "items": [
           "invalid-1"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "const\n  Return = chr (13);\n  Quotient = Number/2;",
+            "reason": "The two example definitions each start below the section keyword."
+          }
+        ]
       },
       "circle": {
         "items": [
@@ -713,7 +727,14 @@
         "items": [
           "fields-1"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Field=3;\nDecimal=1;",
+            "reason": "Field and Decimal have separate assignments."
+          }
+        ]
       },
       "format": {
         "items": [
@@ -743,25 +764,53 @@
         "items": [
           "str-example-1"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Temp:=10000;\nstr(Temp, TempStr);\nwriteln('I wish I had', 'TempStr, 'won to spend.');\ndelete(TempStr,length(TempStr)-1,2);\nwriteln('But I only have', TempStr, 'won.');",
+            "reason": "Each operation occupies a row. The first writeln ends before delete even though its quoting is irregular."
+          }
+        ]
       },
       "assign-code": {
         "items": [
           "assign-code-1"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Dall:='The best student';\nCountingNum:=767;\nRealNum:=3.14;\nCharacter:='C';",
+            "reason": "Each row assigns a different variable."
+          }
+        ]
       },
       "test-vars": {
         "items": [
           "test-vars-1"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "var Counting: integer;\n    RealNum: real;\n    CH: char;\n    Name: string;",
+            "reason": "The four variable names align in separate declarations."
+          }
+        ]
       },
       "expr-code": {
         "items": [
           "expr-code-1"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "CountNun:=(9 mod(2*(6-3*(4+6*(5 div 2))div 7)));\nRealNum:=9.7E+10*3.95/(3+2);",
+            "reason": "The integer and real calculations assign distinct variables."
+          }
+        ]
       },
       "const-a-1-example-1": {
         "block": "const-a-1",
@@ -771,7 +820,14 @@
       "strings-a-1-example-1": {
         "block": "strings-a-1",
         "excerpt": "Char:='A'; 또는\nAlpha:='String';",
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Char:='A'; 또는\nAlpha:='String';",
+            "reason": "The two assignments are alternatives. The Korean word following the first introduces the second."
+          }
+        ]
       },
       "strings-b-2-example-1": {
         "block": "strings-b-2",
@@ -781,7 +837,14 @@
       "strings-b-4-example-1": {
         "block": "strings-b-4",
         "excerpt": "Temp:=length(OurString);\nwriteln('The length of OurString is:', Temp);",
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Temp:=length(OurString);\nwriteln('The length of OurString is:', Temp);",
+            "reason": "The string operation precedes a separate writeln call displaying its result."
+          }
+        ]
       },
       "strings-b-4-example-2": {
         "block": "strings-b-4",
@@ -796,17 +859,38 @@
       "strings-c-3-example-1": {
         "block": "strings-c-3",
         "excerpt": "TempStr:=concat('I eat an', copy(OurString, 27, 5), 'everyday.');\nwriteln(TempStr);",
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TempStr:=concat('I eat an', copy(OurString, 27, 5), 'everyday.');\nwriteln(TempStr);",
+            "reason": "The string operation precedes a separate writeln call displaying its result."
+          }
+        ]
       },
       "strings-c-3-example-2": {
         "block": "strings-c-3",
         "excerpt": "delete(OurString,27,6);\nwriteln(OurString);",
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "delete(OurString,27,6);\nwriteln(OurString);",
+            "reason": "The string operation precedes a separate writeln call displaying its result."
+          }
+        ]
       },
       "strings-c-4-example-1": {
         "block": "strings-c-4",
         "excerpt": "insert('Apple', OurString, 27);\nwriteln(OurString);",
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "insert('Apple', OurString, 27);\nwriteln(OurString);",
+            "reason": "The string operation precedes a separate writeln call displaying its result."
+          }
+        ]
       },
       "strings-d-2-example-1": {
         "block": "strings-d-2",
@@ -826,7 +910,14 @@
       "expr-end-2-example-1": {
         "block": "expr-end-2",
         "excerpt": "Percent:=SubTotal / Total * 100\nPercent:=(SubTotal/Total)*100;",
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Percent:=SubTotal / Total * 100\nPercent:=(SubTotal/Total)*100;",
+            "reason": "The same calculation is shown twice with different parenthesization."
+          }
+        ]
       }
     },
     "0045": {

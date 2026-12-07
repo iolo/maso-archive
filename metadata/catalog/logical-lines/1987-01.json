@@ -160,7 +160,14 @@
         "items": [
           "record"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "list_element = record\n  data : integer;\n  ↑next : list_element;\n  end;",
+            "reason": "The two fields each occupy a row between record and end."
+          }
+        ]
       },
       "call-form": {
         "items": [

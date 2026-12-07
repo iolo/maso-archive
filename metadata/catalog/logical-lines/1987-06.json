@@ -140,7 +140,14 @@
         "items": [
           "bell"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "const\n    BELL= '^G';",
+            "reason": "The constant definition follows the section keyword."
+          }
+        ]
       },
       "defines": {
         "items": [
@@ -286,7 +293,14 @@
         "items": [
           "pascal-case"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "case(num) of\n1, 2, 3: y:=x+3;\n4, 5, 6: y:=x+6;\nend;",
+            "reason": "Each case arm occupies its own row between the selector and end."
+          }
+        ]
       },
       "case-example": {
         "items": [

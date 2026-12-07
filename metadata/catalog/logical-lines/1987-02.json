@@ -678,7 +678,14 @@
         "items": [
           "remove"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "FUNCTION remove: integer;\n    BEGIN\n        remove:=a[1];\n        a[1]:=a[n]; n:=n-1;\n        downheap(1);\n    END;",
+            "reason": "The function header precedes BEGIN. The replacement and decrement share a row before downheap."
+          }
+        ]
       },
       "heapsort": {
         "items": [

@@ -601,13 +601,27 @@
         "items": [
           "color-26"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "FOR COLOR := RED TO VIOLET DO\n    Statement ;",
+            "reason": "The indented statement is the body of the FOR loop."
+          }
+        ]
       },
       "ages-29": {
         "items": [
           "ages-29"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "AGES : 0..100;\nSALARYS : 1.0..1000.0;",
+            "reason": "The two variables have separate range declarations."
+          }
+        ]
       },
       "calendar-32": {
         "items": [
@@ -619,19 +633,40 @@
         "items": [
           "access-34"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "member [13]. name\nmember [45]. birth\nxyz.date",
+            "reason": "Each row is a distinct record-field access."
+          }
+        ]
       },
       "watch-38": {
         "items": [
           "watch-38"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TYPE\n    watch = (rolex, omega, rado)\n    VAR\n    timemachine : SET OF watch;",
+            "reason": "TYPE and VAR introduce separate sections, each with its declaration below."
+          }
+        ]
       },
       "subsets-40": {
         "items": [
           "subsets-40"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "[ ] ;                (* empty set of watch *)\n[rolex] ;\n[omega] ;\n[rado] ;             (* single watch, only *)\n[rolex.omega] ;\n[rolex,rado] ;\n[rado,omega] ;       (* two watch, only *)\n[omega,rolex,rado];  (* all 3 watch *)",
+            "reason": "Each row enumerates one distinct set. The comments label the corresponding set sizes."
+          }
+        ]
       },
       "union-42": {
         "items": [

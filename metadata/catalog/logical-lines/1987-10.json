@@ -684,7 +684,14 @@
         "items": [
           "old"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Assign(f, 'APPEND.TST');\nAppend(f);",
+            "reason": "Assign and Append each form a separate call."
+          }
+        ]
       },
       "new": {
         "items": [
@@ -2497,7 +2504,14 @@
         "items": [
           "cv"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "type\nSTR_TYPE = string[80];\nvar\n  FLD, SCRN : integer;",
+            "reason": "The type and variable sections each have their own header and declaration."
+          }
+        ]
       },
       "types": {
         "items": [

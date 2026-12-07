@@ -309,7 +309,14 @@
         "items": [
           "calls"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Init_Stack;\nPush(2, error);\nPush(3, error);\nPop2:=Pop(error);\nPop1:=Pop(error);\nPush(pop1-pop2, error);",
+            "reason": "Each stack operation occupies one row, including the two assignments receiving popped values."
+          }
+        ]
       },
       "pascal": {
         "items": [

@@ -612,7 +612,14 @@
         "items": [
           "example"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "{$I SMTGRP. PAS}\n   var\n      ⋮\n      begin\n         SMTHGR;\n                ⋮\n      end ;",
+            "reason": "The include directive, declaration and body retain separate rows with individual omission markers."
+          }
+        ]
       },
       "l1a": {
         "items": [

@@ -6419,3 +6419,11 @@ and the other initializes three indices. Each row of the final
 conversion diagram is a complete comment, with vertical lettering
 and arrows spanning rows. All 15 November reader article projections
 regenerated exactly.
+
+December 1983, December 1985 and eight 1987 volumes, short Pascal
+examples. Twenty-nine excerpts retain 79 breaks. December 1983 article
+0034 enumerates one watch set per row. December 1985 article 0044
+gives two versions of the same percentage calculation on distinct
+rows. In February 1987 article 0009 the array replacement and count
+decrement share a row before downheap. All 215 reader article
+projections regenerated exactly.

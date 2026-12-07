@@ -2631,13 +2631,27 @@
         "items": [
           "test1"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "program test1;\n  var a:byte;\n  begin\n    repeat\n      a:=Bdos(1);\n    until a=27;\n  end.",
+            "reason": "The program, declaration, repeat body and until condition have distinct source rows."
+          }
+        ]
       },
       "test2": {
         "items": [
           "test2"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "program test2;\n  var a:byte\n  begin\n    repeat\n      a:=Bdos(6,(Bdos(6,255)));\n    until a=27;\n  end.",
+            "reason": "The nested Bdos calls share a single row inside the repeat loop."
+          }
+        ]
       },
       "TBDOS": {
         "items": [
