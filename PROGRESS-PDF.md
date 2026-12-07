@@ -5936,3 +5936,16 @@ supplies a break there. The export preserves this discrepancy. Keep
 the six subsequent boundaries in the numbered example, where the
 three object targets each have a separate MSC command. The two page
 regions are b-p35-left-rule and b-p35-middle-rules.
+
+June 1987 article 0037, DOS batch listings accompanying CHECK. Keep
+all 107 boundaries across the eleven batch examples. In the menu, the
+row containing 123 invokes Lotus after CD LOTUS. In the memory and
+version examples, %1 alone invokes the supplied command. Each of these
+rows has a distinct role despite lacking a familiar command name.
+The regenerated June projection matched all 20 reader articles.
+
+June 1987 article 0017 and July 1987 article 0019 also have five and
+eight batch examples respectively with consecutive printed ordinals.
+Regeneration checks each ordinal before removing it from the download.
+In July's reviewbat, the final done occupies row 13. Its missing colon
+is a spelling issue separate from the break after goto start.

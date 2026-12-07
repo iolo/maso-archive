@@ -1092,67 +1092,144 @@
         "items": [
           "timea"
         ],
-        "format": "bat"
+        "format": "bat",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "ECHO OFF\nCHECK TIME\nIF ERRORLEVEL 18 GOTO EVENING\nIF ERRORLEVEL 12 GOTO AFTERNOON\nECHO GOOD MORNING!\nGOTO END\n:AFTERNOON\nECHO GOOD AFTERNOON\nGOTO END\n:EVENING\nECHO GOOD EVENING!\n:END",
+            "reason": "CHECK TIME supplies the exit status. The two tests select separate labeled greetings, each printed by ECHO."
+          }
+        ]
       },
       "space": {
         "items": [
           "space"
         ],
-        "format": "bat"
+        "format": "bat",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "ECHO OFF\nECHO PRESS SPACE BAR TO CONTINUE\nGOTO START\n:ERROR\nECHO NO, HIT THE SPACE BAR\n:START\nCHECK KEYPRESS\nIF ERRORLEVEL 33 GOTO ERROR\nIF NOT ERRORLEVEL 32 GOTO ERROR",
+            "reason": "CHECK KEYPRESS and the two bounds tests occupy successive command rows. Each test branches to the ERROR label."
+          }
+        ]
       },
       "free": {
         "items": [
           "free"
         ],
-        "format": "bat"
+        "format": "bat",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "CHECK DISKSPACE B:\nIF NOT ERRORLEVEL 3 DEL B:*.OBJ",
+            "reason": "CHECK DISKSPACE supplies the status tested by the conditional DEL command."
+          }
+        ]
       },
       "filesize": {
         "items": [
           "filesize"
         ],
-        "format": "bat"
+        "format": "bat",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "CHECK FILESIZE %1\nIF ERRORLEVEL 33 DEL %1",
+            "reason": "CHECK FILESIZE supplies the status tested by the conditional DEL command."
+          }
+        ]
       },
       "copy": {
         "items": [
           "copy"
         ],
-        "format": "bat"
+        "format": "bat",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "CHECK FILEFOUND B:TEST.DOC\nIF ERRORLEVEL 1 COPY A:TEST.DOC B:",
+            "reason": "CHECK FILEFOUND supplies the status tested by the conditional COPY command."
+          }
+        ]
       },
       "memory": {
         "items": [
           "memory"
         ],
-        "format": "bat"
+        "format": "bat",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "CHECK MEMORY\nIF NOT ERRORLEVEL 16 GOTO SHORT\n%1\nGOTO END\n:SHORT\nECHO MINIMUM 256K IS NEEDED\n:END",
+            "reason": "The memory test selects the SHORT branch. The standalone %1 invokes the supplied command on the other path."
+          }
+        ]
       },
       "link": {
         "items": [
           "link"
         ],
-        "format": "bat"
+        "format": "bat",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "MASM %1;\nIF ERRORLEVEL 1 GOTO END\nLINK %1;\nEXE2BIN %1 %1.COM\n:END",
+            "reason": "MASM, the error test, LINK and EXE2BIN are separate commands. The END label is the branch destination."
+          }
+        ]
       },
       "menu1": {
         "items": [
           "menu1"
         ],
-        "format": "bat"
+        "format": "bat",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "ECHO OFF\n:START\nCLS\nECHO FILE MENU SYSTEM\nECHO -------------------------------\nECHO  1 : LOTUS 1-2-3\nECHO  2 : dBASE III+\nECHO  3 : CHECK DISK\nECHO  4 : DIRECTORY LIST\nECHO  5 : EXIT TO ROOT DIRECTORY\nECHO  6 : EXIT TO CURRENT DIRECTORY\nECHO -------------------------------\nECHO  PRESS 1-6 KEY\n:LOOP\nCHECK KEYPRESS\nIF ERRORLEVEL 55 GOTO LOOP\nIF NOT ERRORLEVEL 49 GOTO LOOP\nIF ERRORLEVEL 54 GOTO L6\nIF ERRORLEVEL 53 GOTO L5\nIF ERRORLEVEL 52 GOTO L4\nIF ERRORLEVEL 51 GOTO L3\nIF ERRORLEVEL 50 GOTO L2\n:L1\nCD LOTUS\n123\nCD\nGOTO START\n:L2\nCD DBASE\nDBASE\nCD ..\nGOTO START\n:L3\nCHKDSK\nCHECK KEYPRESS\nGOTO START\n:L4\nDIR/P\nGOTO START\n:L5\nCD \\\n:L6\nCLS",
+            "reason": "Each menu message is an ECHO command. The key tests branch to distinct menu labels. The row containing 123 invokes the menu’s Lotus program after CD LOTUS."
+          }
+        ]
       },
       "ver": {
         "items": [
           "ver"
         ],
-        "format": "bat"
+        "format": "bat",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "CHECK VERSION\nIF ERRORLEVEL 3 GOTO CONTINUE\nECHO DOS 3.0 OR HIGHER IS NEEDED\nGOTO END\n:CONTINUE\n%1\n:END",
+            "reason": "The version check branches to CONTINUE, where the standalone %1 invokes the supplied command."
+          }
+        ]
       },
       "video": {
         "items": [
           "video"
         ],
-        "format": "bat"
+        "format": "bat",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "CHECK VIDEOCARD\nIF ERRORLEVEL 1 GOTO COLOR\nPROG1\nGOTO END\n:COLOR\nPROG2\n:END",
+            "reason": "The video test selects between PROG1 and PROG2. Each has its own command row."
+          }
+        ]
       },
       "levels1": {
         "items": [
           "levels1"
         ],
-        "format": "bat"
+        "format": "bat",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "ECHO OFF\nIF ERRORLEVEL 5 GOTO E5\nIF ERRORLEVEL 4 GOTO E4\nIF ERRORLEVEL 3 GOTO E3\nIF ERRORLEVEL 2 GOTO E2\nIF ERRORLEVEL 1 GOTO E1\nECHO VALUE=0\n:E1\nECHO VALUE=1\nGOTO END\n:E2\nECHO VALUE=2\nGOTO END\n:E3\nECHO VALUE=3\nGOTO END\n:E4\nECHO VALUE=4\nGOTO END\n:E5\nECHO VALUE=5 OR LARGE\n:END",
+            "reason": "Five descending ERRORLEVEL tests branch to the numbered labels. Each ECHO prints one result and each GOTO occupies a separate command row."
+          }
+        ]
       },
       "CHECK": {
         "items": [
