@@ -306,6 +306,33 @@
             "replacement": "340 PRINT \"R^2\";: HTAB (24): PRINT \": \"; SQR (R)"
           }
         ]
+      },
+      "mat-syntax": {
+        "block": "usage",
+        "rows": [
+          4,
+          4
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "mat-operators-functions": {
+        "block": "usage",
+        "rows": [
+          7,
+          10
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "함 수 SGN, INT, ABS, USR, FRE, PDL, POS,\n      SQR, RND, LOG, EXP, COS, SIN, TAN,",
+            "replacement": "함 수 SGN, INT, ABS, USR, FRE, PDL, POS, SQR, RND, LOG, EXP, COS, SIN, TAN,"
+          },
+          {
+            "match": "함 수 SGN, INT, ABS, USR, FRE, PDL, POS, SQR, RND, LOG, EXP, COS, SIN, TAN,\n      ATN, PEEK",
+            "replacement": "함 수 SGN, INT, ABS, USR, FRE, PDL, POS, SQR, RND, LOG, EXP, COS, SIN, TAN, ATN, PEEK"
+          }
+        ]
       }
     },
     "0002": {
@@ -846,6 +873,29 @@
         ],
         "format": "bas",
         "joins": []
+      },
+      "line-syntax": {
+        "block": "syntax",
+        "rows": [
+          4,
+          5
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "• 서식 : LINE(X₁, Y₁)-(X₂, Y₂), PSET, C\n         [, B[F]]",
+            "replacement": "• 서식 : LINE(X₁, Y₁)-(X₂, Y₂), PSET, C [, B[F]]"
+          }
+        ]
+      },
+      "patch-options": {
+        "block": "patch-fields",
+        "rows": [
+          1,
+          4
+        ],
+        "format": "txt",
+        "joins": []
       }
     },
     "0020": {
@@ -1272,6 +1322,20 @@
         ],
         "format": "txt",
         "joins": []
+      },
+      "tab-buffer": {
+        "block": "tab-example",
+        "rows": [
+          3,
+          4
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "[버퍼에 저장된 데이터] ESC D (5) (10) (21) NUL A\nBC HT DEF HT GHI HT JKL CR LF",
+            "replacement": "[버퍼에 저장된 데이터] ESC D (5) (10) (21) NUL ABC HT DEF HT GHI HT JKL CR LF"
+          }
+        ]
       }
     },
     "0026": {
@@ -2989,6 +3053,20 @@
         ],
         "format": "bas",
         "joins": []
+      },
+      "pattern-addresses": {
+        "block": "figure2-formulas",
+        "rows": [
+          1,
+          8
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "520 (8×65) ← 8×문자의\n아스키 코드값",
+            "replacement": "520 (8×65) ← 8×문자의 아스키 코드값"
+          }
+        ]
       }
     },
     "0034": {
