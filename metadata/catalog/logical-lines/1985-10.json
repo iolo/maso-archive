@@ -191,6 +191,16 @@
         ],
         "format": "bas",
         "joins": []
+      },
+      "autoexec-example": {
+        "blocks": [
+          "batch-prose"
+        ],
+        "block_kind": "prose",
+        "format": "txt",
+        "block_rows": true,
+        "joins": [],
+        "excerpt": "COPY CON AUTOEXEC.BAT\nBASIC GRAPH 〈RETURN〉"
       }
     },
     "0002": {
@@ -2439,6 +2449,15 @@
         ],
         "format": "txt",
         "joins": []
+      },
+      "grammar-rules": {
+        "blocks": [
+          "grammar-rules"
+        ],
+        "block_kind": "prose",
+        "format": "txt",
+        "block_rows": true,
+        "joins": []
       }
     },
     "0016": {
@@ -2970,6 +2989,21 @@
         ],
         "format": "txt",
         "joins": []
+      },
+      "pattern-reset-command": {
+        "blocks": [
+          "pattern-reset"
+        ],
+        "block_kind": "prose",
+        "format": "txt",
+        "block_rows": true,
+        "joins": [
+          {
+            "match": "POKE &HF91F, 0:SCREENn:POKE &HF91F,\n2",
+            "replacement": "POKE &HF91F, 0:SCREENn:POKE &HF91F,2"
+          }
+        ],
+        "excerpt": "POKE &HF91F, 0:SCREENn:POKE &HF91F,\n2"
       }
     },
     "0018": {
@@ -4805,6 +4839,26 @@
         "prompts": [
           "(예) "
         ]
+      },
+      "exec-syntax": {
+        "blocks": [
+          "exec"
+        ],
+        "block_kind": "prose",
+        "format": "txt",
+        "block_rows": true,
+        "joins": [],
+        "excerpt": "EXEC 화일이름"
+      },
+      "hangul-input-output": {
+        "blocks": [
+          "input-example",
+          "output-example"
+        ],
+        "block_kind": "prose",
+        "format": "txt",
+        "block_rows": true,
+        "joins": []
       }
     },
     "0039": {

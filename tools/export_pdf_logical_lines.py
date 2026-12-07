@@ -465,6 +465,12 @@ def export(plan, output, reader=None):
                     if [b['id'] for b in panels] != ids:
                         raise ValueError(f'Prose panel order differs: {group}')
                     parts = [b['text'] for b in panels]
+                    if 'excerpt' in spec:
+                        source_text, = parts
+                        excerpt = spec['excerpt']
+                        if not excerpt or source_text.count(excerpt) != 1:
+                            raise ValueError(f'Missing or ambiguous prose excerpt: {group}')
+                        parts = [excerpt]
                 else:
                     parts = [blocks[block_id] for block_id in ids]
                 if spec.get('block_rows'):
