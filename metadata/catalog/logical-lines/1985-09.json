@@ -165,7 +165,14 @@
         "items": [
           "loader-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "8FE0H: 3E A8 D3 A8 21 00 90\n       11 00 40 01 FF 00 ED B0\n       C3 00 00",
+            "reason": "Page 74, region loader, gives only the initial address and aligns both later rows under the first byte. Figure 16 places the first break after LD HL,9000H and the second after LDIR, before the final JP. Both breaks fall between complete instructions, but neither a fresh address nor an entry marker distinguishes intentional grouping from column wrapping."
+          }
+        ]
       },
       "fig16-code": {
         "items": [

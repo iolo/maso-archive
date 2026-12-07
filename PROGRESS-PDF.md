@@ -6831,3 +6831,10 @@ September 1985 article 0001, eleven assembly excerpts from figures
 and 16 only the first instruction carries an address, but each
 indented row starts with a mnemonic. Figure 16 closes with a separate
 address annotation. All September reader article projections matched.
+
+September 1985 article 0001, page 74, hexadecimal loader entry.
+Preserve both breaks as Uncertain. The scan aligns the continuation
+rows under the first byte, with no additional addresses. Figure 16
+confirms instruction boundaries after LD HL,9000H and LDIR, but
+does not explain the grouping into rows of seven, eight and three
+bytes. All 21 September reader article projections matched.
