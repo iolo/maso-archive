@@ -467,3 +467,13 @@ headers and 20 object-byte continuation rows appear only in the printouts.
 All source labels, opcodes, operands and comments matched their printed
 fields. Every file matched its reader projection. Assembly and clipboard
 verification were not run for these exports.
+
+### November Apple machine-language feature · annotated carry example, page 24
+
+Visual comparison with region b-p024-carry-example confirms four annotation
+joins across the first six instructions. The repeated SKIP LDA (SHPL,X)
+appears a second time in print. Below it, vertical omission marks sit in two
+instruction columns while the Korean annotation continues in a third. The
+last four rows are exported together as a diagram, preserving that alignment.
+Both text exports matched the reader projection. All 17 native code blocks
+of the feature now have a reader disposition.

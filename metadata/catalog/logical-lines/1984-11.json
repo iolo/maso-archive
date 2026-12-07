@@ -1138,6 +1138,41 @@
         ],
         "format": "txt",
         "joins": []
+      },
+      "carry-example": {
+        "block": "b-carry-example",
+        "rows": [
+          1,
+          10
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "하위 바이트를\n   1증가",
+            "replacement": "하위 바이트를 1증가"
+          },
+          {
+            "match": "아니면 SKIP\n   으로",
+            "replacement": "아니면 SKIP으로"
+          },
+          {
+            "match": "상위 바이트를\n   1증가",
+            "replacement": "상위 바이트를 1증가"
+          },
+          {
+            "match": "테이블\n     의 다음",
+            "replacement": "테이블의 다음"
+          }
+        ]
+      },
+      "carry-example-diagram": {
+        "block": "b-carry-example",
+        "rows": [
+          11,
+          14
+        ],
+        "format": "txt",
+        "joins": []
       }
     }
   }
