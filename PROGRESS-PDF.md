@@ -8348,3 +8348,11 @@ address. Each transition records both source block IDs and its export
 row. In September 1985 article 0001, figures 9, 17 and 19 cross from
 panel A to B after rows 21, 3 and 13 respectively. The address pairs
 are 8140–8150, 9020–9030 and 90A0–90B0.
+
+Collection BASIC review, numbered statements across restored blocks.
+Traced 829 Keep boundaries to both source blocks in 117 exports from
+18 volumes. Each full sequence of block rows reproduces the export and
+the two adjacent statements carry increasing labels. In December 1983
+article 0009, one block ends with 110 NEXT X and the next opens with
+120 X1 = 11 - C / 2. The 7,742-export audit passed, and a record-by-record
+comparison preserved every prior field, including the addressed transitions.

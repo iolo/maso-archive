@@ -237,6 +237,26 @@ def numbered_basic_boundaries(text):
     return spans
 
 
+def source_block_transitions(listing, blocks):
+    """Locate block edges only when all source rows replay the entire export."""
+    ids = listing['blocks']
+    if len(ids) < 2 or any(i not in blocks for i in ids):
+        return []
+    rows = []
+    transitions = []
+    for index, block_id in enumerate(ids):
+        paragraphs = blocks[block_id]['paragraphs']
+        text = ''.join(''.join(r.get('text', '') for r in p['runs'])
+                       + ('\n' if p.get('terminated') else '') for p in paragraphs)
+        panel = text.splitlines()
+        if not panel:
+            return []
+        if index:
+            transitions.append(dict(after_export_row=len(rows), left_block=ids[index - 1], right_block=block_id))
+        rows.extend(panel)
+    return transitions if rows == listing['text'].splitlines() else []
+
+
 def reader_inventory(data, projection):
     entries = read(projection)
     tables = {p.stem: read(p).get('reviewed_tables', {}) for p in
@@ -275,23 +295,6 @@ def reader_inventory(data, projection):
             spans = addressed_boundaries(listing['text'])
             if spans:
                 record['keep_addressed_rows'] = spans
-                ids = listing['blocks']
-                if len(ids) > 1 and all(i in blocks for i in ids):
-                    panels = []
-                    for i in ids:
-                        paragraphs = blocks[i]['paragraphs']
-                        text = ''.join(''.join(r.get('text', '') for r in p['runs'])
-                                       + ('\n' if p.get('terminated') else '') for p in paragraphs)
-                        panels.append(text.splitlines())
-                    if all(panels) and [row for panel in panels for row in panel] == listing['text'].splitlines():
-                        transitions = []
-                        end = 0
-                        for i, panel in enumerate(panels[:-1]):
-                            end += len(panel)
-                            if any(s['first_row'] <= end < s['last_row'] for s in spans):
-                                transitions.append(dict(after_export_row=end, left_block=ids[i], right_block=ids[i + 1]))
-                        if transitions:
-                            record['keep_addressed_block_transitions'] = transitions
             if target.suffix in ('.f', '.for'):
                 continued = fixed_form_continuations(listing['text'])
                 if continued:
@@ -300,6 +303,14 @@ def reader_inventory(data, projection):
                 spans = numbered_basic_boundaries(listing['text'])
                 if spans:
                     record['keep_numbered_basic_rows'] = spans
+            if record.get('keep_addressed_rows') or record.get('keep_numbered_basic_rows'):
+                edges = source_block_transitions(listing, blocks)
+                for rule in ('addressed', 'numbered_basic'):
+                    spans = record.get(f'keep_{rule}_rows', [])
+                    matches = [edge for edge in edges if any(
+                        s['first_row'] <= edge['after_export_row'] < s['last_row'] for s in spans)]
+                    if matches:
+                        record[f'keep_{rule}_block_transitions'] = matches
             yield record
         files_by_region = {}
         for listing in listings:
