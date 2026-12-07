@@ -112,6 +112,185 @@
         "joins": []
       }
     },
+    "0005": {
+      "annotated-example": {
+        "blocks": [
+          "annotated-example"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "circled-example": {
+        "blocks": [
+          "circled-example"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "piano-program": {
+        "blocks": [
+          "piano-program"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "1180 G$=G$+CHR$(13)+CHR$(8)+\"AW\nSEDFTGYHUJ⟦blank width unknown⟧\"",
+            "replacement": "1180 G$=G$+CHR$(13)+CHR$(8)+\"AWSEDFTGYHUJ⟦blank width unknown⟧\""
+          },
+          {
+            "match": "1240 DATA C,C+,D,D+,E,F,F+,G,G+\n,A,A+,B,R",
+            "replacement": "1240 DATA C,C+,D,D+,E,F,F+,G,G+,A,A+,B,R"
+          },
+          {
+            "match": "1270 O1=4:O2=4:GY=1:K1=13:TE=12\n0",
+            "replacement": "1270 O1=4:O2=4:GY=1:K1=13:TE=120"
+          },
+          {
+            "match": "1300 LPRINT SPC(5)\"*** DATA PIA\nNO ***\"",
+            "replacement": "1300 LPRINT SPC(5)\"*** DATA PIANO ***\""
+          },
+          {
+            "match": "1470 LPRINT USING \"⟦blank width unknown⟧###문자\"\n;FRE(\"\");",
+            "replacement": "1470 LPRINT USING \"⟦blank width unknown⟧###문자\";FRE(\"\");"
+          },
+          {
+            "match": "1490 LPRINT USING \"옥타브 = #\";O2\n;",
+            "replacement": "1490 LPRINT USING \"옥타브 = #\";O2;"
+          },
+          {
+            "match": "1550 LOCATE 17,18:PRINT SPC(20)\n;",
+            "replacement": "1550 LOCATE 17,18:PRINT SPC(20);"
+          },
+          {
+            "match": "1570 LPRINT \"소리의 높이 = \";KY$(K\n1)",
+            "replacement": "1570 LPRINT \"소리의 높이 = \";KY$(K1)"
+          },
+          {
+            "match": "1620 ON K GOSUB 1680,2410,1980,\n2010,2070,2120,2150,2180,2210,2",
+            "replacement": "1620 ON K GOSUB 1680,2410,1980,2010,2070,2120,2150,2180,2210,2"
+          },
+          {
+            "match": "2010,2070,2120,2150,2180,2210,2\n240,1930",
+            "replacement": "2010,2070,2120,2150,2180,2210,2240,1930"
+          },
+          {
+            "match": "1660 PLAY \"L80\"+STR$(O2)+KY$(K1\n)",
+            "replacement": "1660 PLAY \"L80\"+STR$(O2)+KY$(K1)"
+          },
+          {
+            "match": "1750 IF ASC(INPUT$(1))<>13 THEN\n 1870",
+            "replacement": "1750 IF ASC(INPUT$(1))<>13 THEN 1870"
+          },
+          {
+            "match": "1810 PRINT #1,\"10 READ A$:IF AS\nC(A$)=64 THEN END ELSE PLAY A$:",
+            "replacement": "1810 PRINT #1,\"10 READ A$:IF ASC(A$)=64 THEN END ELSE PLAY A$:"
+          },
+          {
+            "match": "C(A$)=64 THEN END ELSE PLAY A$:\nGOTO 10\"",
+            "replacement": "C(A$)=64 THEN END ELSE PLAY A$:GOTO 10\""
+          },
+          {
+            "match": "1830 PRINT #1,MID$(STR$(I*10+10\n00),2)+\"DATA \"+D$(I)",
+            "replacement": "1830 PRINT #1,MID$(STR$(I*10+1000),2)+\"DATA \"+D$(I)"
+          },
+          {
+            "match": "1850 PRINT #1,MID$(STR$(I*10+10\n00),2)+\"DATA @\"",
+            "replacement": "1850 PRINT #1,MID$(STR$(I*10+1000),2)+\"DATA @\""
+          },
+          {
+            "match": "1870 LOCATE 3,20:PRINT SPC(20):\nLOCATE 4,21:PRINT SPC(20)",
+            "replacement": "1870 LOCATE 3,20:PRINT SPC(20):LOCATE 4,21:PRINT SPC(20)"
+          },
+          {
+            "match": "1910 IF ERR=56 OR ERR=62 THEN R\nESUME 1680",
+            "replacement": "1910 IF ERR=56 OR ERR=62 THEN RESUME 1680"
+          },
+          {
+            "match": "2250 LOCATE 5,20:LPRINT\"⟦blank width unknown⟧> 길\n이 =\";",
+            "replacement": "2250 LOCATE 5,20:LPRINT\"⟦blank width unknown⟧> 길이 =\";"
+          },
+          {
+            "match": "2280 LPRINT USING \"##!\";L,FU$(F\n);",
+            "replacement": "2280 LPRINT USING \"##!\";L,FU$(F);"
+          },
+          {
+            "match": "2320 IF A=11 THEN F=1-F:GOTO 22\n70",
+            "replacement": "2320 IF A=11 THEN F=1-F:GOTO 2270"
+          },
+          {
+            "match": "2330 IF A<12 THEN L=(L*10+A-1)\nMOD 100:GOTO 2270",
+            "replacement": "2330 IF A<12 THEN L=(L*10+A-1) MOD 100:GOTO 2270"
+          },
+          {
+            "match": "2380 D$(GY)=D$(GY)+\"O\"+MID$(STR\n$(O2),2)",
+            "replacement": "2380 D$(GY)=D$(GY)+\"O\"+MID$(STR$(O2),2)"
+          },
+          {
+            "match": "2390 D$(GY)=D$(GY)+KY$(K1)+MID$\n(STR$(L),2)+FU$(F)",
+            "replacement": "2390 D$(GY)=D$(GY)+KY$(K1)+MID$(STR$(L),2)+FU$(F)"
+          },
+          {
+            "match": "2420 LOCATE 5,18:LPRINT \" 템 포\n =\"",
+            "replacement": "2420 LOCATE 5,18:LPRINT \" 템 포 =\""
+          },
+          {
+            "match": "2470 IF A<12 THEN TE=(TE*10+A-1\n) MOD 1000:GOTO 2430",
+            "replacement": "2470 IF A<12 THEN TE=(TE*10+A-1) MOD 1000:GOTO 2430"
+          },
+          {
+            "match": "2480 IF TE<32 OR TE>225 THEN BE\nEP:GOTO 2450",
+            "replacement": "2480 IF TE<32 OR TE>225 THEN BEEP:GOTO 2450"
+          }
+        ]
+      },
+      "player-program": {
+        "blocks": [
+          "player-program"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "music-data": {
+        "blocks": [
+          "music-data"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "58260 DATA E-8.R16O3E-R16O2E-R16E-R16O3E-8.R16O2B-\nR32",
+            "replacement": "58260 DATA E-8.R16O3E-R16O2E-R16E-R16O3E-8.R16O2B-R32"
+          },
+          {
+            "match": "58330 DATA E-8.R16O3E-R16O2E-R16E-R16O3FR16O2FR16B\n-8",
+            "replacement": "58330 DATA E-8.R16O3E-R16O2E-R16E-R16O3FR16O2FR16B-8"
+          },
+          {
+            "match": "58370 DATA O2A-8.R16O3A-8.R16O2A-R16A-R16O3A-R16A-\nR16",
+            "replacement": "58370 DATA O2A-8.R16O3A-8.R16O2A-R16A-R16O3A-R16A-R16"
+          },
+          {
+            "match": "58380 DATA O2A-R16A-R16O3A-R14A-R16O2A-R16A-R16O3A\n-8.R16",
+            "replacement": "58380 DATA O2A-R16A-R16O3A-R14A-R16O2A-R16A-R16O3A-8.R16"
+          },
+          {
+            "match": "58390 DATA O2FR16FR16O3FR16FR16O2FR16FR16O3FR16FR1\n6",
+            "replacement": "58390 DATA O2FR16FR16O3FR16FR16O2FR16FR16O3FR16FR16"
+          },
+          {
+            "match": "58400 DATA O2A-R16A-R16O3A-R16A-R16O2A-R16A-R16O3A\n-R16A-R16",
+            "replacement": "58400 DATA O2A-R16A-R16O3A-R16A-R16O2A-R16A-R16O3A-R16A-R16"
+          },
+          {
+            "match": "58410 DATA O2FR16FR16O3FR16FR16O2FR16O3FR16O2FR16G\n8",
+            "replacement": "58410 DATA O2FR16FR16O3FR16FR16O2FR16O3FR16O2FR16G8"
+          },
+          {
+            "match": "58470 DATA E-R16E-R16O3E-R16O2E-R16FR16FR16O3FR16O\n2G8",
+            "replacement": "58470 DATA E-R16E-R16O3E-R16O2E-R16FR16FR16O3FR16O2G8"
+          }
+        ]
+      }
+    },
     "0007": {
       "list1": {
         "blocks": [
