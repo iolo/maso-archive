@@ -1,0 +1,667 @@
+{
+  "volume": "1984-02",
+  "articles": {
+    "0001": {
+      "segment-01-expansion-command": {
+        "blocks": [
+          "segment-01-expansion-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "segment-01-rom-on-command": {
+        "blocks": [
+          "segment-01-rom-on-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "segment-01-rom-off-command": {
+        "blocks": [
+          "segment-01-rom-off-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "segment-02-heart-example": {
+        "blocks": [
+          "segment-02-heart-example"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "segment-02-storage-example": {
+        "blocks": [
+          "segment-02-storage-example"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "segment-02-integer-one": {
+        "blocks": [
+          "segment-02-integer-one"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "segment-02-integer-1024": {
+        "blocks": [
+          "segment-02-integer-1024"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "segment-02-double-example": {
+        "blocks": [
+          "segment-02-double-example"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "segment-02-hex-example": {
+        "blocks": [
+          "segment-02-hex-example"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "segment-02-octal-example": {
+        "blocks": [
+          "segment-02-octal-example"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "segment-02-goto-before": {
+        "blocks": [
+          "segment-02-goto-before"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "segment-02-goto-after": {
+        "blocks": [
+          "segment-02-goto-after"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "segment-02-free-example": {
+        "blocks": [
+          "segment-02-free-example"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "segment-02-variable-one": {
+        "blocks": [
+          "segment-02-variable-one"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "segment-02-string-example": {
+        "blocks": [
+          "segment-02-string-example"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "segment-02-input-example": {
+        "blocks": [
+          "segment-02-input-example"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "segment-03-data-save-command": {
+        "blocks": [
+          "segment-03-data-save-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "segment-03-data-load-command": {
+        "blocks": [
+          "segment-03-data-load-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "segment-03-machine-save-syntax": {
+        "blocks": [
+          "segment-03-machine-save-syntax"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "segment-03-machine-save-example": {
+        "blocks": [
+          "segment-03-machine-save-example"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "segment-03-machine-load-syntax": {
+        "blocks": [
+          "segment-03-machine-load-syntax"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "segment-03-machine-load-printed-example": {
+        "blocks": [
+          "segment-03-machine-load-printed-example"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0010": {
+      "listing-p59": {
+        "blocks": [
+          "listing-p59"
+        ],
+        "format": "bas",
+        "joins": []
+      }
+    },
+    "0015": {
+      "renumber-original": {
+        "blocks": [
+          "renumber-original"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "renumber-partial-command": {
+        "blocks": [
+          "renumber-partial-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "renumber-partial-result": {
+        "blocks": [
+          "renumber-partial-result"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "apa-menu": {
+        "blocks": [
+          "apa-menu"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "renumber-all-result": {
+        "blocks": [
+          "renumber-all-result"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "length-result": {
+        "blocks": [
+          "length-result"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "compress-session": {
+        "blocks": [
+          "compress-session"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "show-original": {
+        "blocks": [
+          "show-original"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "show-result": {
+        "blocks": [
+          "show-result"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "auto-command": {
+        "blocks": [
+          "auto-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "auto-prompts": {
+        "blocks": [
+          "auto-prompts"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "xref-original": {
+        "blocks": [
+          "xref-original"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "xref-original-result": {
+        "blocks": [
+          "xref-original-result"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "xref-change": {
+        "blocks": [
+          "xref-change"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "xref-change-result": {
+        "blocks": [
+          "xref-change-result"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0016": {
+      "edit-prompt": {
+        "blocks": [
+          "edit-prompt"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "insert-prompt": {
+        "blocks": [
+          "insert-prompt"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "demo-program": {
+        "blocks": [
+          "demo-program"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "declaration-example": {
+        "blocks": [
+          "declaration-example"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "find-prompt": {
+        "blocks": [
+          "find-prompt"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "replace-command": {
+        "blocks": [
+          "replace-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "adjust-prompt": {
+        "blocks": [
+          "adjust-prompt"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "quit-prompt": {
+        "blocks": [
+          "quit-prompt"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "text-file-layout": {
+        "blocks": [
+          "text-file-layout"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0025": {
+      "syntax-example": {
+        "blocks": [
+          "syntax-example"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "logic-example": {
+        "blocks": [
+          "logic-example"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "basic-format-example": {
+        "blocks": [
+          "basic-format-example"
+        ],
+        "format": "bas",
+        "joins": []
+      }
+    },
+    "0030": {
+      "6502-listing": {
+        "blocks": [
+          "6502-listing"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "basic-listing": {
+        "blocks": [
+          "basic-listing"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "z80-listing": {
+        "blocks": [
+          "z80-listing"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0031": {
+      "part1-jump-example": {
+        "blocks": [
+          "part1-jump-example"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0039": {
+      "basic-example": {
+        "blocks": [
+          "basic-example"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "10 FOR I = 768 TO 786: READ A: POKE\n   I,A: NEXT : CALL 768",
+            "replacement": "10 FOR I = 768 TO 786: READ A: POKE I,A: NEXT : CALL 768"
+          },
+          {
+            "match": "20 DATA 173,48,192,136,208,4,198\n   ,7,240,8,202,208,246,166,6,7",
+            "replacement": "20 DATA 173,48,192,136,208,4,198,7,240,8,202,208,246,166,6,7"
+          },
+          {
+            "match": "20 DATA 173,48,192,136,208,4,198,7,240,8,202,208,246,166,6,7\n   6,0,3,96",
+            "replacement": "20 DATA 173,48,192,136,208,4,198,7,240,8,202,208,246,166,6,76,0,3,96"
+          }
+        ]
+      },
+      "assembly-example": {
+        "blocks": [
+          "assembly-example"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0040": {
+      "patch-sabotage": {
+        "blocks": [
+          "patch-sabotage"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "300 IF V5 > Z0 THEN V5 = V5 + Z2\n    : VTAB 23: HTAB 28: PRINT V5",
+            "replacement": "300 IF V5 > Z0 THEN V5 = V5 + Z2: VTAB 23: HTAB 28: PRINT V5"
+          },
+          {
+            "match": "300 IF V5 > Z0 THEN V5 = V5 + Z2: VTAB 23: HTAB 28: PRINT V5\n    ;\" \";: VTAB 22: IF V5 = Z0 THEN",
+            "replacement": "300 IF V5 > Z0 THEN V5 = V5 + Z2: VTAB 23: HTAB 28: PRINT V5;\" \";: VTAB 22: IF V5 = Z0 THEN"
+          },
+          {
+            "match": "300 IF V5 > Z0 THEN V5 = V5 + Z2: VTAB 23: HTAB 28: PRINT V5;\" \";: VTAB 22: IF V5 = Z0 THEN\n     HOME : INVERSE : PRINT \"YOU",
+            "replacement": "300 IF V5 > Z0 THEN V5 = V5 + Z2: VTAB 23: HTAB 28: PRINT V5;\" \";: VTAB 22: IF V5 = Z0 THEN HOME : INVERSE : PRINT \"YOU"
+          },
+          {
+            "match": "300 IF V5 > Z0 THEN V5 = V5 + Z2: VTAB 23: HTAB 28: PRINT V5;\" \";: VTAB 22: IF V5 = Z0 THEN HOME : INVERSE : PRINT \"YOU\n     HAVE FINISHED TO ESCAPE...\"",
+            "replacement": "300 IF V5 > Z0 THEN V5 = V5 + Z2: VTAB 23: HTAB 28: PRINT V5;\" \";: VTAB 22: IF V5 = Z0 THEN HOME : INVERSE : PRINT \"YOU HAVE FINISHED TO ESCAPE...\""
+          },
+          {
+            "match": "300 IF V5 > Z0 THEN V5 = V5 + Z2: VTAB 23: HTAB 28: PRINT V5;\" \";: VTAB 22: IF V5 = Z0 THEN HOME : INVERSE : PRINT \"YOU HAVE FINISHED TO ESCAPE...\"\n    : NORMAL : FOR T = 1 TO 2000",
+            "replacement": "300 IF V5 > Z0 THEN V5 = V5 + Z2: VTAB 23: HTAB 28: PRINT V5;\" \";: VTAB 22: IF V5 = Z0 THEN HOME : INVERSE : PRINT \"YOU HAVE FINISHED TO ESCAPE...\": NORMAL : FOR T = 1 TO 2000"
+          },
+          {
+            "match": "300 IF V5 > Z0 THEN V5 = V5 + Z2: VTAB 23: HTAB 28: PRINT V5;\" \";: VTAB 22: IF V5 = Z0 THEN HOME : INVERSE : PRINT \"YOU HAVE FINISHED TO ESCAPE...\": NORMAL : FOR T = 1 TO 2000\n    : NEXT : GOTO 1070",
+            "replacement": "300 IF V5 > Z0 THEN V5 = V5 + Z2: VTAB 23: HTAB 28: PRINT V5;\" \";: VTAB 22: IF V5 = Z0 THEN HOME : INVERSE : PRINT \"YOU HAVE FINISHED TO ESCAPE...\": NORMAL : FOR T = 1 TO 2000: NEXT : GOTO 1070"
+          }
+        ]
+      },
+      "patch-shapes-input": {
+        "blocks": [
+          "patch-shapes-input"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "40 GET PP: IF PP < 1 OR PP > 2 THEN\n   40",
+            "replacement": "40 GET PP: IF PP < 1 OR PP > 2 THEN 40"
+          }
+        ]
+      },
+      "patch-maze": {
+        "blocks": [
+          "patch-maze"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "270 D = D - 1: IF D =0 THEN D =\n    4",
+            "replacement": "270 D = D - 1: IF D =0 THEN D = 4"
+          },
+          {
+            "match": "1030 X5 = 41:Y5 = 15:X6 = 169:Y6 =\n     15",
+            "replacement": "1030 X5 = 41:Y5 = 15:X6 = 169:Y6 = 15"
+          }
+        ]
+      },
+      "patch-time": {
+        "blocks": [
+          "patch-time"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "patch-shapes-graphics": {
+        "blocks": [
+          "patch-shapes-graphics"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "232 IF LV = 1 OR LV = 2 OR LV =\n    3 THEN HCOLOR= 3",
+            "replacement": "232 IF LV = 1 OR LV = 2 OR LV = 3 THEN HCOLOR= 3"
+          },
+          {
+            "match": "235 HPLOT 34,154 TO 34,144 TO 25\n    ,144 TO 25,144 TO 25,154 TO",
+            "replacement": "235 HPLOT 34,154 TO 34,144 TO 25,144 TO 25,144 TO 25,154 TO"
+          },
+          {
+            "match": "235 HPLOT 34,154 TO 34,144 TO 25,144 TO 25,144 TO 25,154 TO\n    25,149 TO 34,149",
+            "replacement": "235 HPLOT 34,154 TO 34,144 TO 25,144 TO 25,144 TO 25,154 TO 25,149 TO 34,149"
+          },
+          {
+            "match": "240 HPLOT 45,154 TO 45,144 TO 52\n    ,144 TO 53,145 TO 54,146 TO",
+            "replacement": "240 HPLOT 45,154 TO 45,144 TO 52,144 TO 53,145 TO 54,146 TO"
+          },
+          {
+            "match": "240 HPLOT 45,154 TO 45,144 TO 52,144 TO 53,145 TO 54,146 TO\n    54,148 TO 53,149 TO 45,149 TO",
+            "replacement": "240 HPLOT 45,154 TO 45,144 TO 52,144 TO 53,145 TO 54,146 TO 54,148 TO 53,149 TO 45,149 TO"
+          },
+          {
+            "match": "240 HPLOT 45,154 TO 45,144 TO 52,144 TO 53,145 TO 54,146 TO 54,148 TO 53,149 TO 45,149 TO\n    45,154 TO 52,154 TO 53,153 TO",
+            "replacement": "240 HPLOT 45,154 TO 45,144 TO 52,144 TO 53,145 TO 54,146 TO 54,148 TO 53,149 TO 45,149 TO 45,154 TO 52,154 TO 53,153 TO"
+          },
+          {
+            "match": "240 HPLOT 45,154 TO 45,144 TO 52,144 TO 53,145 TO 54,146 TO 54,148 TO 53,149 TO 45,149 TO 45,154 TO 52,154 TO 53,153 TO\n    54,152 TO 54,150",
+            "replacement": "240 HPLOT 45,154 TO 45,144 TO 52,144 TO 53,145 TO 54,146 TO 54,148 TO 53,149 TO 45,149 TO 45,154 TO 52,154 TO 53,153 TO 54,152 TO 54,150"
+          },
+          {
+            "match": "245 HPLOT 74,144 TO 65,144 TO 65\n    ,154 TO 74,154: HPLOT 86,144",
+            "replacement": "245 HPLOT 74,144 TO 65,144 TO 65,154 TO 74,154: HPLOT 86,144"
+          },
+          {
+            "match": "245 HPLOT 74,144 TO 65,144 TO 65,154 TO 74,154: HPLOT 86,144\n     TO 93,144 TO 94,145 TO 95,1",
+            "replacement": "245 HPLOT 74,144 TO 65,144 TO 65,154 TO 74,154: HPLOT 86,144 TO 93,144 TO 94,145 TO 95,1"
+          },
+          {
+            "match": "245 HPLOT 74,144 TO 65,144 TO 65,154 TO 74,154: HPLOT 86,144 TO 93,144 TO 94,145 TO 95,1\n    46 TO 95,152 TO 94,153 TO 93",
+            "replacement": "245 HPLOT 74,144 TO 65,144 TO 65,154 TO 74,154: HPLOT 86,144 TO 93,144 TO 94,145 TO 95,146 TO 95,152 TO 94,153 TO 93"
+          },
+          {
+            "match": "245 HPLOT 74,144 TO 65,144 TO 65,154 TO 74,154: HPLOT 86,144 TO 93,144 TO 94,145 TO 95,146 TO 95,152 TO 94,153 TO 93\n    ,154 TO 86,154 TO 86,144",
+            "replacement": "245 HPLOT 74,144 TO 65,144 TO 65,154 TO 74,154: HPLOT 86,144 TO 93,144 TO 94,145 TO 95,146 TO 95,152 TO 94,153 TO 93,154 TO 86,154 TO 86,144"
+          },
+          {
+            "match": "250 HPLOT 104,148 TO 108,148: HPLOT\n    113,144 TO 104,144 TO 104,15",
+            "replacement": "250 HPLOT 104,148 TO 108,148: HPLOT 113,144 TO 104,144 TO 104,15"
+          },
+          {
+            "match": "250 HPLOT 104,148 TO 108,148: HPLOT 113,144 TO 104,144 TO 104,15\n    4 TO 113,154: HPLOT 125,144 TO",
+            "replacement": "250 HPLOT 104,148 TO 108,148: HPLOT 113,144 TO 104,144 TO 104,154 TO 113,154: HPLOT 125,144 TO"
+          },
+          {
+            "match": "250 HPLOT 104,148 TO 108,148: HPLOT 113,144 TO 104,144 TO 104,154 TO 113,154: HPLOT 125,144 TO\n    134,144 TO 125,144 TO 125,15",
+            "replacement": "250 HPLOT 104,148 TO 108,148: HPLOT 113,144 TO 104,144 TO 104,154 TO 113,154: HPLOT 125,144 TO 134,144 TO 125,144 TO 125,15"
+          },
+          {
+            "match": "250 HPLOT 104,148 TO 108,148: HPLOT 113,144 TO 104,144 TO 104,154 TO 113,154: HPLOT 125,144 TO 134,144 TO 125,144 TO 125,15\n    4 TO 125,148 TO 129,148",
+            "replacement": "250 HPLOT 104,148 TO 108,148: HPLOT 113,144 TO 104,144 TO 104,154 TO 113,154: HPLOT 125,144 TO 134,144 TO 125,144 TO 125,154 TO 125,148 TO 129,148"
+          },
+          {
+            "match": "255 HPLOT 153,144 TO 144,144 TO\n    144,154 TO 153,154 TO 153,15",
+            "replacement": "255 HPLOT 153,144 TO 144,144 TO 144,154 TO 153,154 TO 153,15"
+          },
+          {
+            "match": "255 HPLOT 153,144 TO 144,144 TO 144,154 TO 153,154 TO 153,15\n    0: HPLOT 151,150 TO 155,150",
+            "replacement": "255 HPLOT 153,144 TO 144,144 TO 144,154 TO 153,154 TO 153,150: HPLOT 151,150 TO 155,150"
+          },
+          {
+            "match": "260 IF LV = 2 THEN HCOLOR= 3: HPLOT\n    165,144 TO 165,154 TO 165,14",
+            "replacement": "260 IF LV = 2 THEN HCOLOR= 3: HPLOT 165,144 TO 165,154 TO 165,14"
+          },
+          {
+            "match": "260 IF LV = 2 THEN HCOLOR= 3: HPLOT 165,144 TO 165,154 TO 165,14\n    8 TO 174,148 TO 174,144 TO 1",
+            "replacement": "260 IF LV = 2 THEN HCOLOR= 3: HPLOT 165,144 TO 165,154 TO 165,148 TO 174,148 TO 174,144 TO 1"
+          },
+          {
+            "match": "260 IF LV = 2 THEN HCOLOR= 3: HPLOT 165,144 TO 165,154 TO 165,148 TO 174,148 TO 174,144 TO 1\n    74,154: HPLOT 184,144 TO 192",
+            "replacement": "260 IF LV = 2 THEN HCOLOR= 3: HPLOT 165,144 TO 165,154 TO 165,148 TO 174,148 TO 174,144 TO 174,154: HPLOT 184,144 TO 192"
+          },
+          {
+            "match": "260 IF LV = 2 THEN HCOLOR= 3: HPLOT 165,144 TO 165,154 TO 165,148 TO 174,148 TO 174,144 TO 174,154: HPLOT 184,144 TO 192\n    ,144 TO 188,144 TO 188,154 TO",
+            "replacement": "260 IF LV = 2 THEN HCOLOR= 3: HPLOT 165,144 TO 165,154 TO 165,148 TO 174,148 TO 174,144 TO 174,154: HPLOT 184,144 TO 192,144 TO 188,144 TO 188,154 TO"
+          },
+          {
+            "match": "260 IF LV = 2 THEN HCOLOR= 3: HPLOT 165,144 TO 165,154 TO 165,148 TO 174,148 TO 174,144 TO 174,154: HPLOT 184,144 TO 192,144 TO 188,144 TO 188,154 TO\n    184,154 TO 192,154: HPLOT 20",
+            "replacement": "260 IF LV = 2 THEN HCOLOR= 3: HPLOT 165,144 TO 165,154 TO 165,148 TO 174,148 TO 174,144 TO 174,154: HPLOT 184,144 TO 192,144 TO 188,144 TO 188,154 TO 184,154 TO 192,154: HPLOT 20"
+          },
+          {
+            "match": "260 IF LV = 2 THEN HCOLOR= 3: HPLOT 165,144 TO 165,154 TO 165,148 TO 174,148 TO 174,144 TO 174,154: HPLOT 184,144 TO 192,144 TO 188,144 TO 188,154 TO 184,154 TO 192,154: HPLOT 20\n    5,144 TO 213,144 TO 209,144 TO",
+            "replacement": "260 IF LV = 2 THEN HCOLOR= 3: HPLOT 165,144 TO 165,154 TO 165,148 TO 174,148 TO 174,144 TO 174,154: HPLOT 184,144 TO 192,144 TO 188,144 TO 188,154 TO 184,154 TO 192,154: HPLOT 205,144 TO 213,144 TO 209,144 TO"
+          },
+          {
+            "match": "260 IF LV = 2 THEN HCOLOR= 3: HPLOT 165,144 TO 165,154 TO 165,148 TO 174,148 TO 174,144 TO 174,154: HPLOT 184,144 TO 192,144 TO 188,144 TO 188,154 TO 184,154 TO 192,154: HPLOT 205,144 TO 213,144 TO 209,144 TO\n    209,154 TO 205,154 TO 205,15",
+            "replacement": "260 IF LV = 2 THEN HCOLOR= 3: HPLOT 165,144 TO 165,154 TO 165,148 TO 174,148 TO 174,144 TO 174,154: HPLOT 184,144 TO 192,144 TO 188,144 TO 188,154 TO 184,154 TO 192,154: HPLOT 205,144 TO 213,144 TO 209,144 TO 209,154 TO 205,154 TO 205,15"
+          },
+          {
+            "match": "260 IF LV = 2 THEN HCOLOR= 3: HPLOT 165,144 TO 165,154 TO 165,148 TO 174,148 TO 174,144 TO 174,154: HPLOT 184,144 TO 192,144 TO 188,144 TO 188,154 TO 184,154 TO 192,154: HPLOT 205,144 TO 213,144 TO 209,144 TO 209,154 TO 205,154 TO 205,15\n    1",
+            "replacement": "260 IF LV = 2 THEN HCOLOR= 3: HPLOT 165,144 TO 165,154 TO 165,148 TO 174,148 TO 174,144 TO 174,154: HPLOT 184,144 TO 192,144 TO 188,144 TO 188,154 TO 184,154 TO 192,154: HPLOT 205,144 TO 213,144 TO 209,144 TO 209,154 TO 205,154 TO 205,151"
+          },
+          {
+            "match": "263 IF LV = 3 THEN HCOLOR= 3: HPLOT\n    165,144 TO 165,154 TO 165,14",
+            "replacement": "263 IF LV = 3 THEN HCOLOR= 3: HPLOT 165,144 TO 165,154 TO 165,14"
+          },
+          {
+            "match": "263 IF LV = 3 THEN HCOLOR= 3: HPLOT 165,144 TO 165,154 TO 165,14\n    8 TO 174,148 TO 174,144 TO 1",
+            "replacement": "263 IF LV = 3 THEN HCOLOR= 3: HPLOT 165,144 TO 165,154 TO 165,148 TO 174,148 TO 174,144 TO 1"
+          },
+          {
+            "match": "263 IF LV = 3 THEN HCOLOR= 3: HPLOT 165,144 TO 165,154 TO 165,148 TO 174,148 TO 174,144 TO 1\n    74,154: HPLOT 184,144 TO 192",
+            "replacement": "263 IF LV = 3 THEN HCOLOR= 3: HPLOT 165,144 TO 165,154 TO 165,148 TO 174,148 TO 174,144 TO 174,154: HPLOT 184,144 TO 192"
+          },
+          {
+            "match": "263 IF LV = 3 THEN HCOLOR= 3: HPLOT 165,144 TO 165,154 TO 165,148 TO 174,148 TO 174,144 TO 174,154: HPLOT 184,144 TO 192\n    ,144 TO 188,144 TO 188,154 TO",
+            "replacement": "263 IF LV = 3 THEN HCOLOR= 3: HPLOT 165,144 TO 165,154 TO 165,148 TO 174,148 TO 174,144 TO 174,154: HPLOT 184,144 TO 192,144 TO 188,144 TO 188,154 TO"
+          },
+          {
+            "match": "263 IF LV = 3 THEN HCOLOR= 3: HPLOT 165,144 TO 165,154 TO 165,148 TO 174,148 TO 174,144 TO 174,154: HPLOT 184,144 TO 192,144 TO 188,144 TO 188,154 TO\n    184,154 TO 192,154: HPLOT 20",
+            "replacement": "263 IF LV = 3 THEN HCOLOR= 3: HPLOT 165,144 TO 165,154 TO 165,148 TO 174,148 TO 174,144 TO 174,154: HPLOT 184,144 TO 192,144 TO 188,144 TO 188,154 TO 184,154 TO 192,154: HPLOT 20"
+          },
+          {
+            "match": "263 IF LV = 3 THEN HCOLOR= 3: HPLOT 165,144 TO 165,154 TO 165,148 TO 174,148 TO 174,144 TO 174,154: HPLOT 184,144 TO 192,144 TO 188,144 TO 188,154 TO 184,154 TO 192,154: HPLOT 20\n    5,144 TO 213,144 TO 209,144 TO",
+            "replacement": "263 IF LV = 3 THEN HCOLOR= 3: HPLOT 165,144 TO 165,154 TO 165,148 TO 174,148 TO 174,144 TO 174,154: HPLOT 184,144 TO 192,144 TO 188,144 TO 188,154 TO 184,154 TO 192,154: HPLOT 205,144 TO 213,144 TO 209,144 TO"
+          },
+          {
+            "match": "263 IF LV = 3 THEN HCOLOR= 3: HPLOT 165,144 TO 165,154 TO 165,148 TO 174,148 TO 174,144 TO 174,154: HPLOT 184,144 TO 192,144 TO 188,144 TO 188,154 TO 184,154 TO 192,154: HPLOT 205,144 TO 213,144 TO 209,144 TO\n    209,154 TO 205,154 TO 205,15",
+            "replacement": "263 IF LV = 3 THEN HCOLOR= 3: HPLOT 165,144 TO 165,154 TO 165,148 TO 174,148 TO 174,144 TO 174,154: HPLOT 184,144 TO 192,144 TO 188,144 TO 188,154 TO 184,154 TO 192,154: HPLOT 205,144 TO 213,144 TO 209,144 TO 209,154 TO 205,154 TO 205,15"
+          },
+          {
+            "match": "263 IF LV = 3 THEN HCOLOR= 3: HPLOT 165,144 TO 165,154 TO 165,148 TO 174,148 TO 174,144 TO 174,154: HPLOT 184,144 TO 192,144 TO 188,144 TO 188,154 TO 184,154 TO 192,154: HPLOT 205,144 TO 213,144 TO 209,144 TO 209,154 TO 205,154 TO 205,15\n    1",
+            "replacement": "263 IF LV = 3 THEN HCOLOR= 3: HPLOT 165,144 TO 165,154 TO 165,148 TO 174,148 TO 174,144 TO 174,154: HPLOT 184,144 TO 192,144 TO 188,144 TO 188,154 TO 184,154 TO 192,154: HPLOT 205,144 TO 213,144 TO 209,144 TO 209,154 TO 205,154 TO 205,151"
+          },
+          {
+            "match": "265 IF LV = 3 THEN HCOLOR= 3: HPLOT\n    224,144 TO 224,154 TO 228,14",
+            "replacement": "265 IF LV = 3 THEN HCOLOR= 3: HPLOT 224,144 TO 224,154 TO 228,14"
+          },
+          {
+            "match": "265 IF LV = 3 THEN HCOLOR= 3: HPLOT 224,144 TO 224,154 TO 228,14\n    9 TO 229,148 TO 230,147 TO 2",
+            "replacement": "265 IF LV = 3 THEN HCOLOR= 3: HPLOT 224,144 TO 224,154 TO 228,149 TO 229,148 TO 230,147 TO 2"
+          },
+          {
+            "match": "265 IF LV = 3 THEN HCOLOR= 3: HPLOT 224,144 TO 224,154 TO 228,149 TO 229,148 TO 230,147 TO 2\n    31,146 TO 232,145 TO 233,144",
+            "replacement": "265 IF LV = 3 THEN HCOLOR= 3: HPLOT 224,144 TO 224,154 TO 228,149 TO 229,148 TO 230,147 TO 231,146 TO 232,145 TO 233,144"
+          },
+          {
+            "match": "265 IF LV = 3 THEN HCOLOR= 3: HPLOT 224,144 TO 224,154 TO 228,149 TO 229,148 TO 230,147 TO 231,146 TO 232,145 TO 233,144\n    : HPLOT 228,149 TO 229,150 TO",
+            "replacement": "265 IF LV = 3 THEN HCOLOR= 3: HPLOT 224,144 TO 224,154 TO 228,149 TO 229,148 TO 230,147 TO 231,146 TO 232,145 TO 233,144: HPLOT 228,149 TO 229,150 TO"
+          },
+          {
+            "match": "265 IF LV = 3 THEN HCOLOR= 3: HPLOT 224,144 TO 224,154 TO 228,149 TO 229,148 TO 230,147 TO 231,146 TO 232,145 TO 233,144: HPLOT 228,149 TO 229,150 TO\n    230,151 TO 231,151 TO 232,15",
+            "replacement": "265 IF LV = 3 THEN HCOLOR= 3: HPLOT 224,144 TO 224,154 TO 228,149 TO 229,148 TO 230,147 TO 231,146 TO 232,145 TO 233,144: HPLOT 228,149 TO 229,150 TO 230,151 TO 231,151 TO 232,15"
+          },
+          {
+            "match": "265 IF LV = 3 THEN HCOLOR= 3: HPLOT 224,144 TO 224,154 TO 228,149 TO 229,148 TO 230,147 TO 231,146 TO 232,145 TO 233,144: HPLOT 228,149 TO 229,150 TO 230,151 TO 231,151 TO 232,15\n    2 TO 233,153 TO 233,154: HPLOT",
+            "replacement": "265 IF LV = 3 THEN HCOLOR= 3: HPLOT 224,144 TO 224,154 TO 228,149 TO 229,148 TO 230,147 TO 231,146 TO 232,145 TO 233,144: HPLOT 228,149 TO 229,150 TO 230,151 TO 231,151 TO 232,152 TO 233,153 TO 233,154: HPLOT"
+          },
+          {
+            "match": "265 IF LV = 3 THEN HCOLOR= 3: HPLOT 224,144 TO 224,154 TO 228,149 TO 229,148 TO 230,147 TO 231,146 TO 232,145 TO 233,144: HPLOT 228,149 TO 229,150 TO 230,151 TO 231,151 TO 232,152 TO 233,153 TO 233,154: HPLOT\n    245,144 TO 245,154 TO 254,15",
+            "replacement": "265 IF LV = 3 THEN HCOLOR= 3: HPLOT 224,144 TO 224,154 TO 228,149 TO 229,148 TO 230,147 TO 231,146 TO 232,145 TO 233,144: HPLOT 228,149 TO 229,150 TO 230,151 TO 231,151 TO 232,152 TO 233,153 TO 233,154: HPLOT 245,144 TO 245,154 TO 254,15"
+          },
+          {
+            "match": "265 IF LV = 3 THEN HCOLOR= 3: HPLOT 224,144 TO 224,154 TO 228,149 TO 229,148 TO 230,147 TO 231,146 TO 232,145 TO 233,144: HPLOT 228,149 TO 229,150 TO 230,151 TO 231,151 TO 232,152 TO 233,153 TO 233,154: HPLOT 245,144 TO 245,154 TO 254,15\n    4",
+            "replacement": "265 IF LV = 3 THEN HCOLOR= 3: HPLOT 224,144 TO 224,154 TO 228,149 TO 229,148 TO 230,147 TO 231,146 TO 232,145 TO 233,144: HPLOT 228,149 TO 229,150 TO 230,151 TO 231,151 TO 232,152 TO 233,153 TO 233,154: HPLOT 245,144 TO 245,154 TO 254,154"
+          }
+        ]
+      }
+    }
+  }
+}

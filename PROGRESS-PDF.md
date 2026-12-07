@@ -1,5 +1,15 @@
 # PDF restoration progress
 
+## February 1984 logical listings · first pass
+
+The first pass covers 61 exports across nine of the 25 articles with
+archived code blocks. It records 53 joins. In Q&A (0039), the separate
+assembly listing gives the JMP opcode as 4C, confirming that the split
+decimal DATA value is 76. In the debugging column (0040), the isolated
+40 completes the branch target of line 40. The graphics patches also
+split numeric coordinates between digits. The Pascal editor prompts
+in 0016 retain their terminal display rows. Sixteen articles await review.
+
 ## November 1983 logical listings · 2026-12-07
 
 The first pass covers 163 code blocks in 24 articles, with 91 reader
