@@ -919,30 +919,65 @@
         "format": "pli",
         "items": [
           "record-1"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "/* dcl's below are same as dcl (i, j, k, l) fixed; */\ndeclare\n    i fixed binary (15, 0),   /* 15 bit + 1 sign bit */\n    j fixed bin (15, 0),\n    k fixed (15),\n    l fixed;\n/* dcl's below are same as dcl (a, b, c) fixed dec; */\ndcl\n    a fixed decimal (15, 0),  /* 15 digit, no fraction */\n    b fixed dec (15),\n    c fixed dec;\n/* dcl's below are same as dcl (d, e, f, g) float; */\ndcl\n    d float binary (24, 0),   /* 3 byte for mantissa */\n    e float bin (24, 0),      /* 1 byte for exponent */\n    f float (24),\n    g float;\n\ndcl\n    a(0:100, 10:20) fixed,\n    (y(5,10), x, z) float,\n    name char(20) varying static init('Micro Software'),\n    x bit(4) static initial('1100'B);",
+            "reason": "Each declaration group introduces an indented column of variables. Inline type comments stay with their entries."
+          }
         ]
       },
       "sample-1": {
         "format": "pli",
         "items": [
           "sample-1"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A: PROCEDURE OPTIONS(MAIN);\n   DECLARE INDEX FIXED BINARY;      /* global variable */\n   B: PROCEDURE;\n      C: PROCEDURE;\n         DCL I FLOAT;               /* local variable */\n         .\n         .                          /* body of proc C */\n         .\n      END C;\n      .\n      CALL C;                       /* body of proc B */\n      .\n   END B;\n   .\n   CALL B;                          /* body of main:A */\n   .\nEND A;",
+            "reason": "The indented periods occupy placeholder rows within the three nested procedure bodies. CALL and END each have separate rows."
+          }
         ]
       },
       "main-1": {
         "format": "pli",
         "items": [
           "main-1"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "julian:\n    proc (date, day);\n    dcl\n        date          char(6),             /* formal parameter dcl */\n        day           char(3),             /* formal parameter dcl */\n        day_table(12) fixed(7) static init\n                      (31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31),\n        month         char(2),\n        year          char(2),\n        k             fixed(7);\n    year  = substr(date, 1, 2);\n    month = substr(date, 3, 2);\n    day   = substr(date, 5, 2);\n    if mod(year, 4) = 0 & year ^= 2000 then\n        day_table(2) = 29;\n    if month ^= 1 then\n        do k = 1 to month - 1;\n            day = day + day_table(k);\n        end;\n    return;\nend julian;",
+            "reason": "The month-length initializer aligns beneath its declaration. The date assignments and the nested day-count loop each begin at their own indentation level."
+          }
         ]
       },
       "template-1": {
         "format": "pli",
         "items": [
           "template-1"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "add3:\n    proc (a, b, c) returns(fixed);\n    dcl (a, b, c) fixed;\n    return(a + b + c);\nend add3;",
+            "reason": "The label precedes the procedure header. The declaration, return and END each occupy a separate row."
+          }
         ]
       },
       "external-1": {
         "format": "pli",
         "items": [
           "external-1"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "f:\n    proc options(main);\n    dcl\n        i fixed;\n        do i = 0 repeat(i+1);\n            put skip list('Factorial(',i,')=',fact(i));\n        end;\n    stop;\n\n    fact:\n        proc (i)\n            returns(fixed dec(15,0)) recursive;\n        dcl\n            i fixed;\n        dcl\n            f fixed dec(15,0);\n            if i = 0 then\n                return (1);\n            return (decimal(i,15) * fact(i-1));\n    end fact;\nend f;",
+            "reason": "The nested factorial procedure puts its return type on an indented row. Each declaration and return occupies its own position in the two procedure bodies."
+          }
         ]
       },
       "procedure-a-1": {
@@ -955,12 +990,26 @@
         "format": "pli",
         "items": [
           "procedure-b-1"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "dferk:\n    proc ( g, xi, yi, xstop, iter, y ) ;\n\n    dcl g entry ( float, float ) returns ( float ) ;\n    dcl ( iter, j ) fixed ;\n    dcl ( xi, yi, xstoo, y, dx, x, g1, g2, g3, g4 ) float\n\n    dx = ( xstop - xi ) / float( iter ) ;\n    x = xi ;\n    y = yi ;\n    do j = 1 to iter ;\n        g1 = g( x, y ) ;\n        g2 = g( x + dx/2., y + dx*g1/2. ) ;\n        g3 = g( x + dx/2., y + dx*g2/2. ) ;\n        g4 = g( x + dx,    y + dx*g3    ) ;\n        y = y + ( g1 + 2.*g2 + 2.*g3 + g4 ) * dx/6. ;\n        x = x + dx ;\n    end ;\n    return ;\n    end dferk ;",
+            "reason": "The four intermediate values are assigned on successive rows inside the loop. A blank row separates the declaration ending in float from the assignment to dx."
+          }
         ]
       },
       "handler-1": {
         "format": "pli",
         "items": [
           "handler-1"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "add:    proc options(main);\n    dcl (x, total) fixed(7);\n\non fixedoverflow begin;\n    put skip(3) list('value out of range');\n    stop;\nend;\n\n    x = 1;\n    total = 0;\n    do while (x ^= 0);\n        get list(x);\n        total = total + x;\n    end;\n    put list('total is ', total);\n\nend add;",
+            "reason": "Blank rows delimit the overflow handler and the summation loop. Each action in the handler occupies a statement row."
+          }
         ]
       },
       "options-1": {
@@ -991,6 +1040,13 @@
         "format": "pli",
         "items": [
           "pli-code-1"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "asm_link:\n    proc options(main);\n\n    dcl addtwo entry(fixed(15), fixed(15)) returns(fixed(15));\n    dcl (a, b, c) fixed(15);\n\n    get list(a, b);\n    c = addtwo(a, b);\n    put skip edit(a, ' + ', b, ' = ', c)(f(5), a, f(5), a, f(5));\n\nend asm_link;",
+            "reason": "Blank rows separate the procedure header, declarations, executable statements and ending. The edit format stays on the output row."
+          }
         ]
       },
       "directory-a-1": {

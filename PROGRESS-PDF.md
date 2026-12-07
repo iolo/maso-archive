@@ -6311,3 +6311,11 @@ The numeric text remains as transcribed. In December 1983 article
 0039, keep the separately numbered rows, including a bare 1110 and
 the numbered MAIN heading. Only the element-table article changed
 among the 81 regenerated reader projections.
+
+June 1985 article 0032 and January 1987 article 0011, PL/I.
+Ten examples retain 129 breaks. The nested procedure example places
+periods on separate placeholder rows. The Julian date routine aligns
+the month lengths below the array declaration. January's pointer
+examples each have two separate statements. All 46 reader article
+projections regenerated exactly. The June extern_test procedure
+still needs review of its multiline conditions and entry declaration.

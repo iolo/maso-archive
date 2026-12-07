@@ -247,13 +247,27 @@
         "items": [
           "based-example"
         ],
-        "format": "pli"
+        "format": "pli",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "DCL POINTER P;\nDCL A (100) FIXED BASED(P);",
+            "reason": "The pointer and the array based on it each have a complete declaration."
+          }
+        ]
       },
       "address": {
         "items": [
           "address"
         ],
-        "format": "pli"
+        "format": "pli",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "DCL P POINTER;\nP = ADDR(A);",
+            "reason": "The pointer declaration ends before the address assignment."
+          }
+        ]
       }
     },
     "0012": {
