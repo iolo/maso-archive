@@ -10029,3 +10029,9 @@ Compared six versions of the sixteen-row source across tab settings
 and editing commands. The inserted BEQ LOOP occupies row 14, and the
 post-deletion listing restores the original row sequence. The June
 reader export matched the preceding build.
+
+June 1985 articles 0021, 0028, 0033 and 0037. Recorded Keep for the
+register-table program, both conversion result displays, the assembler
+symbol report and the corrected transfer listing. Each conversion has
+a corresponding PRINT, and the transfer addresses advance by instruction
+width. The June reader export matched the preceding build byte for byte.

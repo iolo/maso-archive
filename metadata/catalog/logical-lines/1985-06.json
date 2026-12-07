@@ -296,7 +296,8 @@
           "source_column": 17,
           "first": 0,
           "rows": 34
-        }
+        },
+        "boundary_review": "Keep the assembler statement boundaries. The origin, entry and loop belong to distinct statements. The closing DEFB rows each supply a register/value pair, ending with FF FF."
       }
     },
     "0022": {
@@ -636,7 +637,8 @@
         "item_rows": [
           5,
           9
-        ]
+        ],
+        "boundary_review": "Keep the leading blank and four result rows. Each of lines 10 through 40 ends with PRINT and produces one displayed hexadecimal result."
       },
       "hex-example-1": {
         "items": [
@@ -657,7 +659,8 @@
         "item_rows": [
           5,
           9
-        ]
+        ],
+        "boundary_review": "Keep the leading blank and four decimal result rows. Each corresponds to one conversion followed by PRINT in the companion listing."
       },
       "line-example-1": {
         "items": [
@@ -1254,7 +1257,8 @@
         "item_rows": [
           271,
           284
-        ]
+        ],
+        "boundary_review": "Keep the heading and symbol table rows. Twelve rows contain four address/name pairs each, followed by the final 34 YSAV pair."
       },
       "loader-a-1": {
         "items": [
@@ -1595,7 +1599,8 @@
           "volume": "1985-09",
           "article": "0026",
           "item": "machine-1"
-        }
+        },
+        "boundary_review": "Keep the fourteen addressed instruction rows. Starting at 9F00, each object field accounts for the advance to the following address through 9F20."
       }
     },
     "0038": {
