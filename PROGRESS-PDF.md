@@ -7048,3 +7048,11 @@ advance to successive columns and the sort example sets its two keys
 on separate rows. The algorithm examples use procedure blocks,
 repeated assignments and explicitly numbered iteration steps. All
 25 April reader outputs matched after regeneration.
+
+April 1987 articles 0011, 0018, 0021, 0023, 0028 and 0039, eight
+listings and transcripts. Keep the monitor commands, checksum
+responses, C statements, signed decimal results and ROM dump rows.
+Addresses advance by 10H within each printed run, with an excerpt
+gap from 4410 to 47E0. In the character dump sample, line 6 of the
+BASIC program generates the break after each output row. All 25
+April reader outputs matched after regeneration.
