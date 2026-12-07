@@ -1,0 +1,2153 @@
+{
+  "volume": "1993-03",
+  "articles": {
+    "0001": {
+      "c-p168-autoexec-code": {
+        "blocks": [
+          "c-p168-autoexec-code"
+        ],
+        "format": "bat",
+        "joins": []
+      },
+      "c-p168-config-code": {
+        "blocks": [
+          "c-p168-config-code"
+        ],
+        "format": "sys",
+        "joins": []
+      }
+    },
+    "0013": {
+      "huffman": {
+        "blocks": [
+          "b-p205-code001",
+          "b-p206-code033",
+          "b-p206-code102",
+          "b-p207-code171",
+          "b-p207-code240",
+          "b-p208-code309",
+          "b-p208-code345"
+        ],
+        "format": "c",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 379
+        }
+      }
+    },
+    "0014": {
+      "a-p212-example1-code": {
+        "blocks": [
+          "a-p212-example1-code"
+        ],
+        "format": "cpp",
+        "joins": [
+          {
+            "match": "화면용\n윈도우 생성자",
+            "replacement": "화면용 윈도우 생성자"
+          },
+          {
+            "match": "const char\n*fmt, ...",
+            "replacement": "const char *fmt, ..."
+          },
+          {
+            "match": "xd=TWidth,\nint yd=TDepth",
+            "replacement": "xd=TWidth, int yd=TDepth"
+          }
+        ]
+      },
+      "a-p213-stack-code": {
+        "blocks": [
+          "a-p213-stack-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "heap": {
+        "blocks": [
+          "a-p213-heap-code",
+          "a-p214-heap-tail-code"
+        ],
+        "format": "cpp",
+        "joins": [
+          {
+            "match": "만들어진\nMyWin을",
+            "replacement": "만들어진 MyWin을"
+          },
+          {
+            "match": "MyWin 포인터에\n생성자",
+            "replacement": "MyWin 포인터에 생성자"
+          }
+        ]
+      },
+      "a-p214-example2-code": {
+        "blocks": [
+          "a-p214-example2-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p214-example3-code": {
+        "blocks": [
+          "a-p214-example3-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "listing1": {
+        "blocks": [
+          "a-p214-listing1-code",
+          "a-p215-listing1-left-code",
+          "a-p215-listing1-right-code",
+          "b-p216-listing1-left",
+          "b-p216-listing1-right"
+        ],
+        "format": "cpp",
+        "joins": [
+          {
+            "match": "51         void wcolor( Byte fore, Byte back ) { Fore=fore; Back=back; }\n//윈도우 출력 색상 지정",
+            "replacement": "51         void wcolor( Byte fore, Byte back ) { Fore=fore; Back=back; } //윈도우 출력 색상 지정"
+          },
+          {
+            "match": "53         void wbar( int xo, int yo, int xd, int yd, Byte back, Byte\ncode=' ' )",
+            "replacement": "53         void wbar( int xo, int yo, int xd, int yd, Byte back, Byte code=' ' )"
+          },
+          {
+            "match": "59         void wprintxyfb( int xo, int yo, Byte fore, Byte back, const\nchar *fmt, ... );",
+            "replacement": "59         void wprintxyfb( int xo, int yo, Byte fore, Byte back, const char *fmt, ... );"
+          },
+          {
+            "match": "63         void wscroll( int xo, int yo, int xd, int yd, int distance,\nint attr )",
+            "replacement": "63         void wscroll( int xo, int yo, int xd, int yd, int distance, int attr )"
+          },
+          {
+            "match": "66         TWINDOW( const char *name=NULL, int xo=0, int yo=0, int\nxd=TWidth, int yd=TDepth, int outline=1, int shade=1 );",
+            "replacement": "66         TWINDOW( const char *name=NULL, int xo=0, int yo=0, int xd=TWidth, int yd=TDepth, int outline=1, int shade=1 );"
+          },
+          {
+            "match": "78 void TWINDOW::wprintxyfb( int xo, int yo, Byte ff, Byte bb, const\nchar *fmt, ... )",
+            "replacement": "78 void TWINDOW::wprintxyfb( int xo, int yo, Byte ff, Byte bb, const char *fmt, ... )"
+          },
+          {
+            "match": "228                 for( y=Yo+1; y<=y2+1; y++ ) VP[ _TADDR(x2+1,y)+1\n]=Shade;",
+            "replacement": "228                 for( y=Yo+1; y<=y2+1; y++ ) VP[ _TADDR(x2+1,y)+1]=Shade;"
+          },
+          {
+            "match": "230                 for( x=Xo+1; x<=x2 && x<TWidth; x++ ) VP[ _TADDR(x,\ny2+1)+1 ]=Shade;",
+            "replacement": "230                 for( x=Xo+1; x<=x2 && x<TWidth; x++ ) VP[ _TADDR(x,y2+1)+1 ]=Shade;"
+          },
+          {
+            "match": "234     if( Name && strlen(Name) ) wprintxyfb( _c, 0, ForeT, BackT, \" %s\n\", Name );",
+            "replacement": "234     if( Name && strlen(Name) ) wprintxyfb( _c, 0, ForeT, BackT, \" %s\", Name );"
+          },
+          {
+            "match": "244 TWINDOW::TWINDOW( const char *title, int xo, int yo, int xd, int yd,\nint outline, int shade )",
+            "replacement": "244 TWINDOW::TWINDOW( const char *title, int xo, int yo, int xd, int yd, int outline, int shade )"
+          },
+          {
+            "match": "331 //윈도우 생성 영역(storage class)에 따라 자동으로 불려지거나(스택\n객체) 정적 객체(static object)인 경우 수동으로 불러야 함",
+            "replacement": "331 //윈도우 생성 영역(storage class)에 따라 자동으로 불려지거나(스택 객체) 정적 객체(static object)인 경우 수동으로 불러야 함"
+          }
+        ],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "rows": 345,
+          "printed_ordinals": {
+            "68": 67
+          }
+        }
+      },
+      "listing2": {
+        "blocks": [
+          "b-p216-listing2-start",
+          "b-p217-listing2-left",
+          "b-p217-listing2-right",
+          "b-p218-listing2-left",
+          "b-p218-listing2-right",
+          "b-p219-listing2-end"
+        ],
+        "format": "cpp",
+        "joins": [
+          {
+            "match": "31     MVcur[MENUMAX]={ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,\n1, 1, 1, 1, 1, 1 },",
+            "replacement": "31     MVcur[MENUMAX]={ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 },"
+          },
+          {
+            "match": "54 //if found set mh, mv and return 1, else mh, mv not altered and\nreturn 0 int TMenuCheckHotkey( int *mh, int *mv, MENUTYP *m[], int key )",
+            "replacement": "54 //if found set mh, mv and return 1, else mh, mv not altered and return 0 int TMenuCheckHotkey( int *mh, int *mv, MENUTYP *m[], int key )"
+          },
+          {
+            "match": "73 static int MenuCheckSubject(int xo,int yo ) //return # of subject\nitem or 0",
+            "replacement": "73 static int MenuCheckSubject(int xo,int yo ) //return # of subject item or 0"
+          },
+          {
+            "match": "78     if( TMouseCaptured( MXh[MHcur]+2, MYo+2, MWh[MHcur]-4,\nMVmax[MHcur] ) ) {",
+            "replacement": "78     if( TMouseCaptured( MXh[MHcur]+2, MYo+2, MWh[MHcur]-4, MVmax[MHcur] ) ) {"
+          },
+          {
+            "match": "94 static int MenuCheckContents(int xo,int yo ) //return # of\nsubject, or -1",
+            "replacement": "94 static int MenuCheckContents(int xo,int yo ) //return # of subject, or -1"
+          },
+          {
+            "match": "134             if( qk[0] ) //gprintxyfb( MXhh[i]+m[i][0].qkoffset,\nMYo, MCHot, MCBak, qk );",
+            "replacement": "134             if( qk[0] ) //gprintxyfb( MXhh[i]+m[i][0].qkoffset, MYo, MCHot, MCBak, qk );"
+          },
+          {
+            "match": "140         if( qk[0] ) tprintxyfb( MXhh[x]+m[x][0].qkoffset, MYo,\nMCHot, MCSel, qk );",
+            "replacement": "140         if( qk[0] ) tprintxyfb( MXhh[x]+m[x][0].qkoffset, MYo, MCHot, MCSel, qk );"
+          },
+          {
+            "match": "187             if( qk[0] ) //gprintxyfb( x1+2+m[i].qkoffset, y1, MCHot,\nMCBak, qk );",
+            "replacement": "187             if( qk[0] ) //gprintxyfb( x1+2+m[i].qkoffset, y1, MCHot, MCBak, qk );"
+          },
+          {
+            "match": "229         tprintxyfb( MXh[h]+1, MYo+1+v, MCFor, stat ? MCSel: MCBak,\nbuf );",
+            "replacement": "229         tprintxyfb( MXh[h]+1, MYo+1+v, MCFor, stat ? MCSel: MCBak, buf );"
+          },
+          {
+            "match": "231         if( qk[0] ) tprintxyfb( MXh[h]+1+MenuName[h][v].qkoffset\n+1, MYo+1+v, MCHot, stat ? MCSel: MCBak, qk );",
+            "replacement": "231         if( qk[0] ) tprintxyfb( MXh[h]+1+MenuName[h][v].qkoffset+1, MYo+1+v, MCHot, stat ? MCSel: MCBak, qk );"
+          },
+          {
+            "match": "233         tprintxyfb( MXh[h]+1, MYo+1+v, DARKGRAY, stat ? MCFor&0x07:\nMCBak, buf );",
+            "replacement": "233         tprintxyfb( MXh[h]+1, MYo+1+v, DARKGRAY, stat ? MCFor&0x07: MCBak, buf );"
+          },
+          {
+            "match": "318                 case _LEFT: if( --MHcur<0 ) MHcur=MHmax; return\n_LEFT;",
+            "replacement": "318                 case _LEFT: if( --MHcur<0 ) MHcur=MHmax; return _LEFT;"
+          },
+          {
+            "match": "319                 case _RIGHT: if( ++MHcur>MHmax ) MHcur=0; return\n_RIGHT;",
+            "replacement": "319                 case _RIGHT: if( ++MHcur>MHmax ) MHcur=0; return _RIGHT;"
+          },
+          {
+            "match": "373 // 메뉴 구조체 m, 선택된 메뉴가 돌려지는 ho, vo, 메뉴 루프에서\n정기적으로 불리워질 chain()",
+            "replacement": "373 // 메뉴 구조체 m, 선택된 메뉴가 돌려지는 ho, vo, 메뉴 루프에서 정기적으로 불리워질 chain()"
+          },
+          {
+            "match": "374 // 부메뉴의 표시 여부 substat, 메뉴 위치(xo,yo), 메뉴 영역(xd,yd),\n키소리 click",
+            "replacement": "374 // 부메뉴의 표시 여부 substat, 메뉴 위치(xo,yo), 메뉴 영역(xd,yd), 키소리 click"
+          },
+          {
+            "match": "375 int TMenuSelect( int *ho, int *vo, MENUTYP *m[], int (*chain)(),\nint substat,",
+            "replacement": "375 int TMenuSelect( int *ho, int *vo, MENUTYP *m[], int (*chain)(), int substat,"
+          }
+        ],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "rows": 431
+        },
+        "split_before": [
+          "int TMenuCheckHotkey( int *mh, int *mv, MENUTYP *m[], int key )"
+        ]
+      },
+      "listing3": {
+        "blocks": [
+          "b-p219-listing3-start",
+          "b-p219-listing3-right",
+          "b-p220-listing3-left",
+          "b-p220-listing3-end"
+        ],
+        "format": "cpp",
+        "joins": [
+          {
+            "match": "96     TWINDOW dos( \" Enter DOS [.]command \", xo, yo, xd, yd ); //팝업\n윈도우 생성",
+            "replacement": "96     TWINDOW dos( \" Enter DOS [.]command \", xo, yo, xd, yd ); //팝업 윈도우 생성"
+          },
+          {
+            "match": "97     if( tinputxyfb( buf, dos.Dx-6, dos.Xo+3, dos.Yo+2, YELLOW, CYAN\n)!=_ESC ) {",
+            "replacement": "97     if( tinputxyfb( buf, dos.Dx-6, dos.Xo+3, dos.Yo+2, YELLOW, CYAN)!=_ESC ) {"
+          },
+          {
+            "match": "108    return 0;                   //TWINDOW dos는 자동 소멸(자동\n(스택)객체이므로)",
+            "replacement": "108    return 0;                   //TWINDOW dos는 자동 소멸(자동 (스택)객체이므로)"
+          },
+          {
+            "match": "174     TWINDOW info( \"System Information\", xo, yo, 46, 11 ); //윈도우\n'info' 생성",
+            "replacement": "174     TWINDOW info( \"System Information\", xo, yo, 46, 11 ); //윈도우 'info' 생성"
+          },
+          {
+            "match": "175     info.wprintxy( 3, 2, \"CPU  : %s\\n\", getcpu() ); //윈도우\n안으로 출력",
+            "replacement": "175     info.wprintxy( 3, 2, \"CPU  : %s\\n\", getcpu() ); //윈도우 안으로 출력"
+          },
+          {
+            "match": "178     info.wprintxy( 3, -1, \"DOS %d.%02d %5d kB free of %5d kB\ntotal\\n\", _osmajor, _osminor, dosfree, dostotal );",
+            "replacement": "178     info.wprintxy( 3, -1, \"DOS %d.%02d %5d kB free of %5d kB total\\n\", _osmajor, _osminor, dosfree, dostotal );"
+          },
+          {
+            "match": "179     info.wprintxy( 3, -1, \"EMS %d.%02d %5d kB free of %5d kB\ntotal\\n\", emsver>>4, emsver&0x0F, emsfree, emstotal );",
+            "replacement": "179     info.wprintxy( 3, -1, \"EMS %d.%02d %5d kB free of %5d kB total\\n\", emsver>>4, emsver&0x0F, emsfree, emstotal );"
+          },
+          {
+            "match": "180     info.wprintxy( 3, -1, \"XMS %d.%02d %5d kB free of %5d kB\ntotal\\n\", xmsver>>8, xmsver&0xFF, xmsfree, xmstotal );",
+            "replacement": "180     info.wprintxy( 3, -1, \"XMS %d.%02d %5d kB free of %5d kB total\\n\", xmsver>>8, xmsver&0xFF, xmsfree, xmstotal );"
+          },
+          {
+            "match": "181     info.wprintxy( 3, -1, \"Disk %c: %6d kB free of %5ld %s\ntotal\\n\", disk, dskfree, dsktotal, mb ? \"MB\": \"kB\" );",
+            "replacement": "181     info.wprintxy( 3, -1, \"Disk %c: %6d kB free of %5ld %stotal\\n\", disk, dskfree, dsktotal, mb ? \"MB\": \"kB\" );"
+          },
+          {
+            "match": "183     while( bioskey(0)==CTRL_F5 ) info.wmove(&xo,&yo); //<Ctrl-F5>\n키가 눌리면 윈도우 이동",
+            "replacement": "183     while( bioskey(0)==CTRL_F5 ) info.wmove(&xo,&yo); //<Ctrl-F5> 키가 눌리면 윈도우 이동"
+          }
+        ],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "rows": 198
+        }
+      }
+    },
+    "0015": {
+      "alloc": {
+        "blocks": [
+          "a-p223-alloc-left-code",
+          "a-p223-alloc-right-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "time": {
+        "blocks": [
+          "a-p224-time-left-code",
+          "a-p224-time-right-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p225-algorithm-code": {
+        "blocks": [
+          "a-p225-algorithm-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "palette-pcx": {
+        "blocks": [
+          "a-p225-palette-left-code",
+          "a-p225-pcx-right-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p225-board-definition-code": {
+        "blocks": [
+          "a-p225-board-definition-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p225-board-attributes-code": {
+        "blocks": [
+          "a-p225-board-attributes-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p226-board-reset-code": {
+        "blocks": [
+          "a-p226-board-reset-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p226-shuffle-code": {
+        "blocks": [
+          "a-p226-shuffle-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "listing1": {
+        "blocks": [
+          "a-p226-listing1-start",
+          "a-p227-listing1-left",
+          "a-p227-listing1-right",
+          "b-p228-listing1-left",
+          "b-p228-listing1-right",
+          "b-p229-listing1-left",
+          "b-p229-listing1-right",
+          "b-p230-listing1-left",
+          "b-p230-listing1-right",
+          "b-p231-listing1-left",
+          "b-p231-listing1-right",
+          "b-p232-listing1-left",
+          "b-p232-listing1-right",
+          "b-p233-listing1-left",
+          "b-p233-listing1-right",
+          "c-p234-listing1-left",
+          "c-p234-listing1-right",
+          "c-p235-listing1-left",
+          "c-p235-listing1-right",
+          "c-p236-listing1-left",
+          "c-p236-listing1-right"
+        ],
+        "format": "c",
+        "joins": [
+          {
+            "match": "0175:         printf(\"Graphics error :\n%s\\n\",grapherrormsg(errorcode));",
+            "replacement": "0175:         printf(\"Graphics error : %s\\n\",grapherrormsg(errorcode));"
+          },
+          {
+            "match": "0222: void kdownbar(int x1,int y1,int x2,int y2,int fcol,int\nbcol) {",
+            "replacement": "0222: void kdownbar(int x1,int y1,int x2,int y2,int fcol,int bcol) {"
+          },
+          {
+            "match": "0243: void kline(int old_x,int old_y,int x,int y,int col,char\nput_method) {",
+            "replacement": "0243: void kline(int old_x,int old_y,int x,int y,int col,char put_method) {"
+          },
+          {
+            "match": "0255: void box3d(int w_stx,int w_sty,int w_ex,int w_ey,int\ncol,int b_col,int dep1) {",
+            "replacement": "0255: void box3d(int w_stx,int w_sty,int w_ex,int w_ey,int col,int b_col,int dep1) {"
+          },
+          {
+            "match": "0268:         rectangle(w_stx+depth,w_sty+depth,w_ex-depth,\nw_ey-depth);",
+            "replacement": "0268:         rectangle(w_stx+depth,w_sty+depth,w_ex-depth,w_ey-depth);"
+          },
+          {
+            "match": "0269: kline(w_stx+depth+1,w_sty+depth+1,w_ex-depth-1,\nw_sty+depth+1,DARKGRAY,COPY_PLT);",
+            "replacement": "0269: kline(w_stx+depth+1,w_sty+depth+1,w_ex-depth-1,w_sty+depth+1,DARKGRAY,COPY_PLT);"
+          },
+          {
+            "match": "0270: kline(w_stx+depth+1,w_sty+depth+1,w_stx+depth+1,w_ey-depth-1,\nDARKGRAY,COPY_PUT);",
+            "replacement": "0270: kline(w_stx+depth+1,w_sty+depth+1,w_stx+depth+1,w_ey-depth-1,DARKGRAY,COPY_PUT);"
+          },
+          {
+            "match": "0271: kline(w_stx+depth+1,w_ey-depth-1,w_ex-depth-1,w_ey-depth-1,\nWHITE,COPY_PUT);",
+            "replacement": "0271: kline(w_stx+depth+1,w_ey-depth-1,w_ex-depth-1,w_ey-depth-1,WHITE,COPY_PUT);"
+          },
+          {
+            "match": "0272: kline(w_ex-depth-1,w_sty+depth+1,w_ex-depth-1,w_ey-depth-1,\nWHITE,COPY_PUT);",
+            "replacement": "0272: kline(w_ex-depth-1,w_sty+depth+1,w_ex-depth-1,w_ey-depth-1,WHITE,COPY_PUT);"
+          },
+          {
+            "match": "0273: kfilbox(w_stx+depth+2,w_sty+depth+2,w_ex-depth-2,\nw_ey-depth-2,col);",
+            "replacement": "0273: kfilbox(w_stx+depth+2,w_sty+depth+2,w_ex-depth-2,w_ey-depth-2,col);"
+          },
+          {
+            "match": "0282:         addr[i] = (unsigned char far *)\nfarcalloc(320,sizeof(char));",
+            "replacement": "0282:         addr[i] = (unsigned char far *) farcalloc(320,sizeof(char));"
+          },
+          {
+            "match": "0287:             perror(\"Memory allocation not\nenough(init_pic)!\");",
+            "replacement": "0287:             perror(\"Memory allocation not enough(init_pic)!\");"
+          },
+          {
+            "match": "0294:             disp_addr[i]=(unsigned char far*)\n(0xA0000000L+i*80);",
+            "replacement": "0294:             disp_addr[i]=(unsigned char far*) (0xA0000000L+i*80);"
+          },
+          {
+            "match": "0297:             disp_addr[i]=(unsigned char far*)\n(0xB0000000L+i*90);",
+            "replacement": "0297:             disp_addr[i]=(unsigned char far*) (0xB0000000L+i*90);"
+          },
+          {
+            "match": "0359:             for(j = 0;j <pcxheader.\nbyteperline*pcxheader.nplanes;) {",
+            "replacement": "0359:             for(j = 0;j <pcxheader.byteperline*pcxheader.nplanes;) {"
+          },
+          {
+            "match": "0379:             for(j = 0;j <\npcxheader.byteperline*pcxheader.nplanes;j++)",
+            "replacement": "0379:             for(j = 0;j <pcxheader.byteperline*pcxheader.nplanes;j++)"
+          },
+          {
+            "match": "0467:         getimage(160,164+pic_pos*16,260,164+pic_pos*16+15,\npic_cur_buf);",
+            "replacement": "0467:         getimage(160,164+pic_pos*16,260,164+pic_pos*16+15,pic_cur_buf);"
+          },
+          {
+            "match": "0602:     bar(EDIT_XMAX-Max_img-1,EDIT_YMAX-Max_img-1,\nEDIT_XMAX,EDIT_YMAX);",
+            "replacement": "0602:     bar(EDIT_XMAX-Max_img-1,EDIT_YMAX-Max_img-1,EDIT_XMAX,EDIT_YMAX);"
+          },
+          {
+            "match": "0791:     box3d(426,0,630,50,LIGHTMAGENTA,\nLIGHTGRAY,7); /* puzzle */",
+            "replacement": "0791:     box3d(426,0,630,50,LIGHTMAGENTA,LIGHTGRAY,7); /* puzzle */"
+          },
+          {
+            "match": "0803:     box3d(426,355,630,470,LIGHTRED,LIGHTGRAY,7);\n/* special help */",
+            "replacement": "0803:     box3d(426,355,630,470,LIGHTRED,LIGHTGRAY,7); /* special help */"
+          },
+          {
+            "match": "1010:     getimage(Temp(Pos_x),Temp(Pos_y),Temp(Pos_x)+\nMax_img-1,Temp(Pos_y)+Max_img-1,temp_buf);",
+            "replacement": "1010:     getimage(Temp(Pos_x),Temp(Pos_y),Temp(Pos_x)+Max_img-1,Temp(Pos_y)+Max_img-1,temp_buf);"
+          },
+          {
+            "match": "1014:     bar(Temp(Pos_x),Temp(Pos_y),Temp(Pos_x)+\nMax_img-1,Temp(Pos_y)+Max_img-1);",
+            "replacement": "1014:     bar(Temp(Pos_x),Temp(Pos_y),Temp(Pos_x)+Max_img-1,Temp(Pos_y)+Max_img-1);"
+          },
+          {
+            "match": "1017:\ngetimage(Temp(Pos_x),Temp(Pos_y),Temp(Pos_x)+Max_img-1,Temp(Pos_y)",
+            "replacement": "1017: getimage(Temp(Pos_x),Temp(Pos_y),Temp(Pos_x)+Max_img-1,Temp(Pos_y)"
+          },
+          {
+            "match": "1017: getimage(Temp(Pos_x),Temp(Pos_y),Temp(Pos_x)+Max_img-1,Temp(Pos_y)\n+Max_img-1,temp_buf);",
+            "replacement": "1017: getimage(Temp(Pos_x),Temp(Pos_y),Temp(Pos_x)+Max_img-1,Temp(Pos_y)+Max_img-1,temp_buf);"
+          },
+          {
+            "match": "1021:     bar(Temp(Pos_x),Temp(Pos_y),Temp(Pos_x)+Max_img-1,\nTemp(Pos_y)+Max_img-1);",
+            "replacement": "1021:     bar(Temp(Pos_x),Temp(Pos_y),Temp(Pos_x)+Max_img-1,Temp(Pos_y)+Max_img-1);"
+          },
+          {
+            "match": "1024:     getimage(Temp(Pos_x),Temp(Pos_y),Temp(Pos_x)+Max_img-1,Temp(Pos_y)\n+Max_img-1,temp_buf);",
+            "replacement": "1024:     getimage(Temp(Pos_x),Temp(Pos_y),Temp(Pos_x)+Max_img-1,Temp(Pos_y)+Max_img-1,temp_buf);"
+          },
+          {
+            "match": "1028:     bar(Temp(Pos_x),Temp(Pos_y),Temp(Pos_x)+Max_img-1,\nTemp(Pos_y)+Max_img-1);",
+            "replacement": "1028:     bar(Temp(Pos_x),Temp(Pos_y),Temp(Pos_x)+Max_img-1,Temp(Pos_y)+Max_img-1);"
+          },
+          {
+            "match": "1031:\ngetimage(Temp(Pos_x),Temp(Pos_y),Temp(Pos_x)+Max_img-1,Temp(Pos_y)",
+            "replacement": "1031: getimage(Temp(Pos_x),Temp(Pos_y),Temp(Pos_x)+Max_img-1,Temp(Pos_y)"
+          },
+          {
+            "match": "1031: getimage(Temp(Pos_x),Temp(Pos_y),Temp(Pos_x)+Max_img-1,Temp(Pos_y)\n+Max_img-1,temp_buf);",
+            "replacement": "1031: getimage(Temp(Pos_x),Temp(Pos_y),Temp(Pos_x)+Max_img-1,Temp(Pos_y)+Max_img-1,temp_buf);"
+          },
+          {
+            "match": "1035:     bar(Temp(Pos_x),Temp(Pos_y),Temp(Pos_x)+Max_img-1,\nTemp(Pos_y)+Max_img-1);",
+            "replacement": "1035:     bar(Temp(Pos_x),Temp(Pos_y),Temp(Pos_x)+Max_img-1,Temp(Pos_y)+Max_img-1);"
+          },
+          {
+            "match": "1056:                 getimage(Temp(j),Temp(i),Temp(j)+Max_img-1,\nTemp(i)+Max_img-1,bp[k]); }",
+            "replacement": "1056:                 getimage(Temp(j),Temp(i),Temp(j)+Max_img-1,Temp(i)+Max_img-1,bp[k]); }"
+          },
+          {
+            "match": "1108:             line(Temp(x)+Max_img-1,EDIT_YMIN,Temp(x)+\nMax_img-1,EDIT_YMAX);",
+            "replacement": "1108:             line(Temp(x)+Max_img-1,EDIT_YMIN,Temp(x)+Max_img-1,EDIT_YMAX);"
+          },
+          {
+            "match": "1121:\nline(Temp(x)+Max_img-1,EDIT_YMIN,Temp(x)+Max_img-1,EDIT_YMAX);",
+            "replacement": "1121: line(Temp(x)+Max_img-1,EDIT_YMIN,Temp(x)+Max_img-1,EDIT_YMAX);"
+          },
+          {
+            "match": "1123:             rectangle(Temp(x),Temp(y),Temp(x)+Max_img-1,\nTemp(y)+Max_img-1);",
+            "replacement": "1123:             rectangle(Temp(x),Temp(y),Temp(x)+Max_img-1,Temp(y)+Max_img-1);"
+          },
+          {
+            "match": "1136:             line(Temp(x2)+Max_img-1,EDIT_YMIN,Temp(x2)+\nMax_img-1,EDIT_YMAX);",
+            "replacement": "1136:             line(Temp(x2)+Max_img-1,EDIT_YMIN,Temp(x2)+Max_img-1,EDIT_YMAX);"
+          },
+          {
+            "match": "1149:             line(Temp(x2)+Max_img-1,EDIT_YMIN,Temp(x2)+\nMax_img-1,EDIT_YMAX);",
+            "replacement": "1149:             line(Temp(x2)+Max_img-1,EDIT_YMIN,Temp(x2)+Max_img-1,EDIT_YMAX);"
+          },
+          {
+            "match": "1151:             rectangle(Temp(x2),Temp(y2),Temp(x2)+Max_img-1,\nTemp(y2)+Max_img-1);",
+            "replacement": "1151:             rectangle(Temp(x2),Temp(y2),Temp(x2)+Max_img-1,Temp(y2)+Max_img-1);"
+          },
+          {
+            "match": "1161:             rectangle(Temp(x),Temp(y),Temp(x)+Max_img-1,\nTemp(y)+Max_img-1);",
+            "replacement": "1161:             rectangle(Temp(x),Temp(y),Temp(x)+Max_img-1,Temp(y)+Max_img-1);"
+          },
+          {
+            "match": "1162:             rectangle(Temp(x2),Temp(y2),Temp(x2)+Max_img-1,\nTemp(y2)+Max_img-1);",
+            "replacement": "1162:             rectangle(Temp(x2),Temp(y2),Temp(x2)+Max_img-1,Temp(y2)+Max_img-1);"
+          },
+          {
+            "match": "1171:             rectangle(Temp(x),Temp(y),Temp(x)+Max_img-1,\nTemp(y)+Max_img-1);",
+            "replacement": "1171:             rectangle(Temp(x),Temp(y),Temp(x)+Max_img-1,Temp(y)+Max_img-1);"
+          },
+          {
+            "match": "1172:             rectangle(Temp(x2),Temp(y2),Temp(x2)+Max_img-1,\nTemp(y2)+Max_img-1);",
+            "replacement": "1172:             rectangle(Temp(x2),Temp(y2),Temp(x2)+Max_img-1,Temp(y2)+Max_img-1);"
+          },
+          {
+            "match": "1180:             getimage(Temp(sx),Temp(sy),Temp(sx)+Max_img-1,\nTemp(sy)+Max_img-1,tp);",
+            "replacement": "1180:             getimage(Temp(sx),Temp(sy),Temp(sx)+Max_img-1,Temp(sy)+Max_img-1,tp);"
+          },
+          {
+            "match": "1181:             getimage(Temp(x2),Temp(y2),Temp(x2)+Max_img-1,\nTemp(y2)+Max_img-1,tp1);",
+            "replacement": "1181:             getimage(Temp(x2),Temp(y2),Temp(x2)+Max_img-1,Temp(y2)+Max_img-1,tp1);"
+          }
+        ],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 1415
+        }
+      }
+    },
+    "0016": {
+      "a-p240-number-example": {
+        "blocks": [
+          "a-p240-number-example"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p241-small-call": {
+        "blocks": [
+          "a-p241-small-call"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p241-large-call": {
+        "blocks": [
+          "a-p241-large-call"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p241-tiny-call": {
+        "blocks": [
+          "a-p241-tiny-call"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p241-address-sums": {
+        "blocks": [
+          "a-p241-address-sums"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p241-small-data": {
+        "blocks": [
+          "a-p241-small-data"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p241-tiny-data": {
+        "blocks": [
+          "a-p241-tiny-data"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p242-null-example": {
+        "blocks": [
+          "a-p242-null-example"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "debug-session": {
+        "blocks": [
+          "a-p242-debug-opening",
+          "a-p243-debug-tail"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p243-debug-file": {
+        "blocks": [
+          "a-p243-debug-file"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-p244-near-forward": {
+        "blocks": [
+          "b-p244-near-forward"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-p244-near-backward": {
+        "blocks": [
+          "b-p244-near-backward"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-p244-far-call": {
+        "blocks": [
+          "b-p244-far-call"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-p245-symbolic-assembly": {
+        "blocks": [
+          "b-p245-symbolic-assembly"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-p245-stored-assembly": {
+        "blocks": [
+          "b-p245-stored-assembly"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-p245-load-data": {
+        "blocks": [
+          "b-p245-load-data"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "b-p245-psp-structure": {
+        "blocks": [
+          "b-p245-psp-structure"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "listing1": {
+        "blocks": [
+          "b-p246-listing1"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "listing2": {
+        "blocks": [
+          "b-p246-listing2"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p247-command1": {
+        "blocks": [
+          "b-p247-command1"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-p247-command2": {
+        "blocks": [
+          "b-p247-command2"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0017": {
+      "a-p251-ftok-code": {
+        "blocks": [
+          "a-p251-ftok-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "ipc-perm": {
+        "blocks": [
+          "a-p251-ipc-perm-left",
+          "a-p251-ipc-perm-right"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p251-xxxget-code": {
+        "blocks": [
+          "a-p251-xxxget-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p252-message-queue-struct": {
+        "blocks": [
+          "a-p252-message-queue-struct"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p252-msgget-code": {
+        "blocks": [
+          "a-p252-msgget-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p252-msgsnd-code": {
+        "blocks": [
+          "a-p252-msgsnd-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p252-msgbuf-struct": {
+        "blocks": [
+          "a-p252-msgbuf-struct"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p253-mymessage-struct": {
+        "blocks": [
+          "a-p253-mymessage-struct"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p253-msgrcv-code": {
+        "blocks": [
+          "a-p253-msgrcv-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p253-msgtype-zero": {
+        "blocks": [
+          "a-p253-msgtype-zero"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p253-msgtype-positive": {
+        "blocks": [
+          "a-p253-msgtype-positive"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p254-msgtype-negative": {
+        "blocks": [
+          "a-p254-msgtype-negative"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p254-msgctl-code": {
+        "blocks": [
+          "a-p254-msgctl-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p254-ipc-stat-code": {
+        "blocks": [
+          "a-p254-ipc-stat-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p254-ipc-set-code": {
+        "blocks": [
+          "a-p254-ipc-set-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p254-message-field-list": {
+        "blocks": [
+          "a-p254-message-field-list"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p254-ipc-rmid-code": {
+        "blocks": [
+          "a-p254-ipc-rmid-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p254-semaphore-data-struct": {
+        "blocks": [
+          "a-p254-semaphore-data-struct"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p255-semget-code": {
+        "blocks": [
+          "a-p255-semget-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p255-sembuf-struct": {
+        "blocks": [
+          "a-p255-sembuf-struct"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p255-semop-code": {
+        "blocks": [
+          "a-p255-semop-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p255-sem-struct": {
+        "blocks": [
+          "a-p255-sem-struct"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p255-semop-positive": {
+        "blocks": [
+          "a-p255-semop-positive"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p255-semop-zero": {
+        "blocks": [
+          "a-p255-semop-zero"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p255-semop-negative": {
+        "blocks": [
+          "a-p255-semop-negative"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p255-semctl-code": {
+        "blocks": [
+          "a-p255-semctl-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "semun": {
+        "blocks": [
+          "a-p255-semun-start",
+          "b-p256-semun-tail"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "shmid": {
+        "blocks": [
+          "b-p256-shmid-includes",
+          "b-p256-shmid-struct"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p256-shmget-code": {
+        "blocks": [
+          "b-p256-shmget-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p256-shmat-code": {
+        "blocks": [
+          "b-p256-shmat-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p256-shmat-zero": {
+        "blocks": [
+          "b-p256-shmat-zero"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p256-shmat-address": {
+        "blocks": [
+          "b-p256-shmat-address"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p256-shmat-round": {
+        "blocks": [
+          "b-p256-shmat-round"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p258-shmdt-code": {
+        "blocks": [
+          "b-p258-shmdt-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p258-shmctl-code": {
+        "blocks": [
+          "b-p258-shmctl-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p258-shm-lock": {
+        "blocks": [
+          "b-p258-shm-lock"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p258-shm-unlock": {
+        "blocks": [
+          "b-p258-shm-unlock"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "listing1-file-command": {
+        "blocks": [
+          "a-p253-listing1"
+        ],
+        "panel_rows": [
+          1,
+          1
+        ],
+        "format": "txt",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 1
+        }
+      },
+      "listing1-source": {
+        "blocks": [
+          "a-p253-listing1"
+        ],
+        "panel_rows": [
+          2,
+          30
+        ],
+        "format": "c",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 2,
+          "rows": 29
+        }
+      },
+      "listing1-session": {
+        "blocks": [
+          "a-p253-listing1"
+        ],
+        "panel_rows": [
+          31,
+          43
+        ],
+        "format": "txt",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 31,
+          "rows": 13
+        }
+      },
+      "listing2-file-command": {
+        "blocks": [
+          "b-p257-listing2-a",
+          "b-p257-listing2-b"
+        ],
+        "panel_rows": [
+          1,
+          1
+        ],
+        "format": "txt",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 1
+        }
+      },
+      "listing2-source": {
+        "blocks": [
+          "b-p257-listing2-a",
+          "b-p257-listing2-b"
+        ],
+        "panel_rows": [
+          2,
+          102
+        ],
+        "format": "c",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 2,
+          "rows": 101
+        }
+      },
+      "listing2-session": {
+        "blocks": [
+          "b-p257-listing2-a",
+          "b-p257-listing2-b"
+        ],
+        "panel_rows": [
+          103,
+          108
+        ],
+        "format": "txt",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 103,
+          "rows": 6
+        }
+      }
+    },
+    "0018": {
+      "listing1": {
+        "blocks": [
+          "a-p261-listing1"
+        ],
+        "format": "asm",
+        "joins": [
+          {
+            "match": "11:     mov ah, 52h    ; 도스 내부 변수 주소표의\n주소를 구함",
+            "replacement": "11:     mov ah, 52h    ; 도스 내부 변수 주소표의 주소를 구함"
+          },
+          {
+            "match": "16:     or cx, bx    ; 이 기능이 존재하는 지를\n확인",
+            "replacement": "16:     or cx, bx    ; 이 기능이 존재하는 지를 확인"
+          }
+        ],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 39
+        }
+      },
+      "listing2": {
+        "blocks": [
+          "a-p263-listing2"
+        ],
+        "format": "asm",
+        "joins": [
+          {
+            "match": "11:     mov ah, 52h    ; 도스 내부 변수 주소표의\n주소를 구함",
+            "replacement": "11:     mov ah, 52h    ; 도스 내부 변수 주소표의 주소를 구함"
+          },
+          {
+            "match": "16:     or cx, bx    ; 이 기능이 존재하는 지를\n확인",
+            "replacement": "16:     or cx, bx    ; 이 기능이 존재하는 지를 확인"
+          },
+          {
+            "match": "21:     jb FailGFcb    ; 도스 3.0 이하면 실행\n중지",
+            "replacement": "21:     jb FailGFcb    ; 도스 3.0 이하면 실행 중지"
+          },
+          {
+            "match": "24:     les bx, es:[bx + 22h]    ; 도스 3.0일 때 시스템 FCB\n주소",
+            "replacement": "24:     les bx, es:[bx + 22h]    ; 도스 3.0일 때 시스템 FCB 주소"
+          },
+          {
+            "match": "27: Fcb310: les bx, es:[bx + 1Ah]    ; 도스 3.1 이상일 때 FCB\n주소",
+            "replacement": "27: Fcb310: les bx, es:[bx + 1Ah]    ; 도스 3.1 이상일 때 FCB 주소"
+          }
+        ],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 43
+        }
+      },
+      "listing3": {
+        "blocks": [
+          "a-p265-listing3"
+        ],
+        "format": "asm",
+        "joins": [
+          {
+            "match": "11:     mov ah, 52h    ; 도스 내부 변수 주소표의\n주소를 구함",
+            "replacement": "11:     mov ah, 52h    ; 도스 내부 변수 주소표의 주소를 구함"
+          },
+          {
+            "match": "16:     or cx, bx    ; 이 기능이 존재하는 지를\n확인",
+            "replacement": "16:     or cx, bx    ; 이 기능이 존재하는 지를 확인"
+          },
+          {
+            "match": "21:     jb FailGL    ; 도스 3.0이하면 실행\n중지",
+            "replacement": "21:     jb FailGL    ; 도스 3.0이하면 실행 중지"
+          },
+          {
+            "match": "24:     mov ax, es:[bx + 1Bh]    ; 도스 3.0에서 논리\n드라이브 수 구함",
+            "replacement": "24:     mov ax, es:[bx + 1Bh]    ; 도스 3.0에서 논리 드라이브 수 구함"
+          },
+          {
+            "match": "27: L310: mov ax, es:[bx + 21h]    ; 도스 3.1 이상에서 논리\n드라이브 수 구함",
+            "replacement": "27: L310: mov ax, es:[bx + 21h]    ; 도스 3.1 이상에서 논리 드라이브 수 구함"
+          }
+        ],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 37
+        }
+      },
+      "listing4": {
+        "blocks": [
+          "b-p267-listing4-a",
+          "b-p267-listing4-b"
+        ],
+        "format": "asm",
+        "joins": [
+          {
+            "match": "19:     mov ah, 52h    ; 도스 내부 변수 주소표의\n주소를 구함",
+            "replacement": "19:     mov ah, 52h    ; 도스 내부 변수 주소표의 주소를 구함"
+          },
+          {
+            "match": "24:     or cx, bx    ; 이 기능이 존재하는 지를\n확인",
+            "replacement": "24:     or cx, bx    ; 이 기능이 존재하는 지를 확인"
+          },
+          {
+            "match": "27:     mov ax, es:[bx - 2]    ; 첫번째 MCB의 세그먼트\n주소",
+            "replacement": "27:     mov ax, es:[bx - 2]    ; 첫번째 MCB의 세그먼트 주소"
+          },
+          {
+            "match": "28: NextMcb: inc ax    ; 도스 자료 블럭의\n세그먼트 주소",
+            "replacement": "28: NextMcb: inc ax    ; 도스 자료 블럭의 세그먼트 주소"
+          },
+          {
+            "match": "37: GS320: mov ax, 89h    ; 도스 3.2에서 스택 자료\n위치",
+            "replacement": "37: GS320: mov ax, 89h    ; 도스 3.2에서 스택 자료 위치"
+          },
+          {
+            "match": "42:     mov ax, es:[0Ah]    ; 도스 3.3에서 스택 자료\n위치",
+            "replacement": "42:     mov ax, es:[0Ah]    ; 도스 3.3에서 스택 자료 위치"
+          },
+          {
+            "match": "49:     cmp ax, 64    ; 65 이상이면 스택 자료\n아님",
+            "replacement": "49:     cmp ax, 64    ; 65 이상이면 스택 자료 아님"
+          },
+          {
+            "match": "51:     mov ax, es:[4]    ; 스택 관리 블록 배열의\n크기",
+            "replacement": "51:     mov ax, es:[4]    ; 스택 관리 블록 배열의 크기"
+          },
+          {
+            "match": "59:     cmp ax, 512    ; 513 이상이면 스택 자료\n아님",
+            "replacement": "59:     cmp ax, 512    ; 513 이상이면 스택 자료 아님"
+          }
+        ],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 81
+        }
+      },
+      "b-p268-masm-build": {
+        "blocks": [
+          "b-p268-masm-build"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-p268-tasm-build": {
+        "blocks": [
+          "b-p268-tasm-build"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "listing5": {
+        "blocks": [
+          "b-p268-listing5-a",
+          "b-p268-listing5-b",
+          "b-p269-listing5-c",
+          "b-p269-listing5-d",
+          "b-p270-listing5-e",
+          "b-p270-listing5-f",
+          "b-p271-listing5-g",
+          "b-p271-listing5-h",
+          "c-p272-listing5-i",
+          "c-p272-listing5-j"
+        ],
+        "format": "asm",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 516
+        }
+      }
+    },
+    "0019": {
+      "a-p278-font-struct": {
+        "blocks": [
+          "a-p278-font-struct"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p280-flow-jeom": {
+        "blocks": [
+          "a-p280-flow-jeom"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p280-flow-start-p": {
+        "blocks": [
+          "a-p280-flow-start-p"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "listing1": {
+        "blocks": [
+          "b-p283-listing1-a",
+          "b-p284-listing1-b"
+        ],
+        "format": "c",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+)(?:: ?| |$)",
+          "first": 1,
+          "rows": 69
+        }
+      },
+      "listing2": {
+        "blocks": [
+          "b-p284-listing2-a",
+          "b-p284-listing2-b"
+        ],
+        "format": "c",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+)(?:: ?| |$)",
+          "first": 1,
+          "rows": 80
+        }
+      },
+      "listing3": {
+        "blocks": [
+          "b-p284-listing3-a",
+          "b-p285-listing3-b"
+        ],
+        "format": "c",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+)(?:: ?| |$)",
+          "first": 1,
+          "rows": 69
+        }
+      },
+      "listing4": {
+        "blocks": [
+          "b-p285-listing4-a",
+          "b-p285-listing4-b"
+        ],
+        "format": "c",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+)(?:: ?| |$)",
+          "first": 1,
+          "rows": 37
+        }
+      },
+      "listing5": {
+        "blocks": [
+          "b-p285-listing5"
+        ],
+        "format": "c",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+)(?:: ?| |$)",
+          "first": 1,
+          "rows": 40
+        }
+      },
+      "listing6": {
+        "blocks": [
+          "b-p285-listing6-a",
+          "b-p286-listing6-b",
+          "b-p286-listing6-c"
+        ],
+        "format": "c",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+)(?:: ?| |$)",
+          "first": 1,
+          "rows": 59
+        }
+      },
+      "listing7": {
+        "blocks": [
+          "b-p286-listing7"
+        ],
+        "format": "c",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+)(?:: ?| |$)",
+          "first": 1,
+          "rows": 21
+        }
+      }
+    },
+    "0021": {
+      "a-p294-reference2-code": {
+        "blocks": [
+          "a-p294-reference2-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p294-reference1-stdio": {
+        "blocks": [
+          "a-p294-reference1-stdio"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "example1": {
+        "blocks": [
+          "a-p295-example1-declarations",
+          "a-p295-example1-body"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p299-example2-code": {
+        "blocks": [
+          "b-p299-example2-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p299-example3-code": {
+        "blocks": [
+          "b-p299-example3-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p300-example4-code": {
+        "blocks": [
+          "b-p300-example4-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "listing1": {
+        "blocks": [
+          "b-p301-listing1-a",
+          "b-p301-listing1-b"
+        ],
+        "format": "c",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 124
+        }
+      },
+      "listing2": {
+        "blocks": [
+          "b-p301-listing2"
+        ],
+        "format": "c",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 24
+        }
+      },
+      "listing3": {
+        "blocks": [
+          "b-p301-listing3-a",
+          "b-p302-listing3-b",
+          "b-p302-listing3-c",
+          "b-p303-listing3-d",
+          "b-p303-listing3-e"
+        ],
+        "format": "c",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 352
+        }
+      },
+      "listing4": {
+        "blocks": [
+          "b-p303-listing4-a",
+          "c-p304-listing4-b",
+          "c-p304-listing4-c"
+        ],
+        "format": "c",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 108
+        }
+      }
+    },
+    "0022": {
+      "rectangle": {
+        "blocks": [
+          "a-p319-rectangle-declaration",
+          "a-p320-rectangle-implementation",
+          "a-p320-rectangle-eof"
+        ],
+        "format": "prg",
+        "joins": []
+      },
+      "a-p319-testrect-example": {
+        "blocks": [
+          "a-p319-testrect-example"
+        ],
+        "format": "prg",
+        "joins": []
+      },
+      "a-p320-assignment-example": {
+        "blocks": [
+          "a-p320-assignment-example"
+        ],
+        "format": "prg",
+        "joins": []
+      },
+      "a-p320-constructor-comparison": {
+        "blocks": [
+          "a-p320-constructor-comparison"
+        ],
+        "format": "prg",
+        "joins": []
+      },
+      "a-p320-build-commands": {
+        "blocks": [
+          "a-p320-build-commands"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "scrnrect": {
+        "blocks": [
+          "a-p321-screenrect-a",
+          "a-p321-screenrect-b"
+        ],
+        "format": "prg",
+        "joins": []
+      },
+      "a-p321-inheritance-example": {
+        "blocks": [
+          "a-p321-inheritance-example"
+        ],
+        "format": "prg",
+        "joins": []
+      },
+      "a-p321-constructor-example": {
+        "blocks": [
+          "a-p321-constructor-example"
+        ],
+        "format": "prg",
+        "joins": []
+      },
+      "listing1": {
+        "blocks": [
+          "b-p325-listing1-a",
+          "b-p326-listing1-b"
+        ],
+        "format": "prg",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 48
+        }
+      },
+      "listing2": {
+        "blocks": [
+          "b-p326-listing2-a",
+          "b-p326-listing2-b"
+        ],
+        "format": "prg",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 76
+        }
+      },
+      "listing3": {
+        "blocks": [
+          "b-p326-listing3"
+        ],
+        "format": "prg",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 44
+        }
+      },
+      "listing4": {
+        "blocks": [
+          "b-p327-listing4"
+        ],
+        "format": "prg",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 68
+        }
+      },
+      "listing5": {
+        "blocks": [
+          "b-p327-listing5"
+        ],
+        "format": "prg",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 45
+        }
+      },
+      "listing6": {
+        "blocks": [
+          "b-p327-listing6-a",
+          "b-p328-listing6-b",
+          "b-p328-listing6-c"
+        ],
+        "format": "prg",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 65,
+          "missing_ordinals": [
+            42
+          ]
+        }
+      }
+    },
+    "0023": {
+      "a-p331-dos-directory": {
+        "blocks": [
+          "a-p331-dos-directory"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "hellohan": {
+        "blocks": [
+          "a-p334-code-header",
+          "a-p334-code-include",
+          "a-p334-code-main",
+          "a-p334-code-open",
+          "a-p334-code-init",
+          "a-p334-code-gotoxy",
+          "a-p334-code-puts",
+          "a-p334-code-pause",
+          "a-p334-code-close"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p336-example1": {
+        "blocks": [
+          "b-p336-example1"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p336-example2": {
+        "blocks": [
+          "b-p336-example2"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p336-example3": {
+        "blocks": [
+          "b-p336-example3"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p337-example4": {
+        "blocks": [
+          "b-p337-example4"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p338-printf": {
+        "blocks": [
+          "b-p338-printf"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p338-hprintf": {
+        "blocks": [
+          "b-p338-hprintf"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p338-double": {
+        "blocks": [
+          "b-p338-double"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p338-scanf": {
+        "blocks": [
+          "b-p338-scanf"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p338-hscanf": {
+        "blocks": [
+          "b-p338-hscanf"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p338-key-echo": {
+        "blocks": [
+          "b-p338-key-echo"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p339-gotoxy-text": {
+        "blocks": [
+          "b-p339-gotoxy-text"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p339-gotoxy-graphics": {
+        "blocks": [
+          "b-p339-gotoxy-graphics"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p339-window-text": {
+        "blocks": [
+          "b-p339-window-text"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p339-window-graphics": {
+        "blocks": [
+          "b-p339-window-graphics"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p340-position-puts": {
+        "blocks": [
+          "b-p340-position-puts"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p340-position-printf": {
+        "blocks": [
+          "b-p340-position-printf"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p340-position-putsn": {
+        "blocks": [
+          "b-p340-position-putsn"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p341-negative-puts": {
+        "blocks": [
+          "b-p341-negative-puts"
+        ],
+        "format": "c",
+        "joins": []
+      }
+    },
+    "0024": {
+      "p345-class-fragment": {
+        "blocks": [
+          "p345-class-fragment"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "listing1": {
+        "blocks": [
+          "p345-listing1-header",
+          "p345-listing1-part1",
+          "p345-listing1-part2",
+          "p345-listing1-part3",
+          "p345-listing1-part4",
+          "p345-listing1-part5"
+        ],
+        "format": "hpp",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+)(?: |$)",
+          "first": 0,
+          "rows": 71,
+          "preamble": "/* CMDLN.HPP */\n\n",
+          "keep_blank_rows": true
+        }
+      },
+      "p346-member-declaration": {
+        "blocks": [
+          "p346-member-declaration"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "p346-reset-signature": {
+        "blocks": [
+          "p346-reset-signature"
+        ],
+        "format": "cpp",
+        "joins": [
+          {
+            "match": "*argv[],\nchar *options",
+            "replacement": "*argv[], char *options"
+          }
+        ]
+      },
+      "p346-constructor-example": {
+        "blocks": [
+          "p346-constructor-example"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "p346-object-example": {
+        "blocks": [
+          "p346-object-example"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "p346-call-example": {
+        "blocks": [
+          "p346-call-example"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "p346-argi-signature": {
+        "blocks": [
+          "p346-argi-signature"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "p346-getoption-signature": {
+        "blocks": [
+          "p346-getoption-signature"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "p346-nextcluster-signature": {
+        "blocks": [
+          "p346-nextcluster-signature"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "p346-moreoptions-signature": {
+        "blocks": [
+          "p346-moreoptions-signature"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "p346-switches-declaration": {
+        "blocks": [
+          "p346-switches-declaration"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "p346-qualified-reset-signature": {
+        "blocks": [
+          "p346-qualified-reset-signature"
+        ],
+        "format": "cpp",
+        "joins": [
+          {
+            "match": "argc, char\n*argv",
+            "replacement": "argc, char *argv"
+          }
+        ]
+      },
+      "p347-main-signature": {
+        "blocks": [
+          "p347-main-signature"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "p347-object-example": {
+        "blocks": [
+          "p347-object-example"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "p347-call-example": {
+        "blocks": [
+          "p347-call-example"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "listing2": {
+        "blocks": [
+          "p347-listing2-header",
+          "p347-listing2-left1",
+          "p347-listing2-left2",
+          "p347-listing2-left3",
+          "p347-listing2-left4",
+          "p347-listing2-left5",
+          "p347-listing2-right1",
+          "p347-listing2-right2",
+          "p347-listing2-right3",
+          "p347-listing2-right4"
+        ],
+        "format": "cpp",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "rows": 85,
+          "preamble": "/* CMDLN.CPP */\n\n",
+          "keep_blank_rows": true
+        }
+      },
+      "result1": {
+        "blocks": [
+          "p348-result1-left",
+          "p348-result1-right"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p348-result2": {
+        "blocks": [
+          "p348-result2"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p348-figure1-text": {
+        "blocks": [
+          "p348-figure1-text"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "figure2": {
+        "blocks": [
+          "p348-figure2-top",
+          "p348-figure2-results"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0026": {
+      "a-p310-inheritance-example": {
+        "blocks": [
+          "a-p310-inheritance-example"
+        ],
+        "format": "prg",
+        "joins": []
+      },
+      "a-p311-block-example1": {
+        "blocks": [
+          "a-p311-block-example1"
+        ],
+        "format": "prg",
+        "joins": []
+      },
+      "a-p311-block-example2": {
+        "blocks": [
+          "a-p311-block-example2"
+        ],
+        "format": "prg",
+        "joins": []
+      },
+      "b-p312-early-example": {
+        "blocks": [
+          "b-p312-early-example"
+        ],
+        "format": "prg",
+        "joins": []
+      },
+      "b-p312-late-example": {
+        "blocks": [
+          "b-p312-late-example"
+        ],
+        "format": "prg",
+        "joins": []
+      },
+      "listing1": {
+        "blocks": [
+          "b-p313-listing1"
+        ],
+        "format": "ch",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 26
+        }
+      },
+      "listing2": {
+        "blocks": [
+          "b-p313-listing2-start",
+          "b-p313-listing2-right",
+          "b-p314-listing2-end"
+        ],
+        "format": "prg",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 96
+        }
+      },
+      "listing3": {
+        "blocks": [
+          "b-p314-listing3-start",
+          "b-p315-listing3-end"
+        ],
+        "format": "prg",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 117
+        }
+      },
+      "listing4": {
+        "blocks": [
+          "b-p315-listing4-start",
+          "b-p315-listing4-right",
+          "b-p316-listing4-left",
+          "b-p316-listing4-right",
+          "b-p317-listing4-left",
+          "b-p317-listing4-right"
+        ],
+        "format": "prg",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 266,
+          "keep_blank_rows": true
+        }
+      }
+    },
+    "0029": {
+      "debug-session": {
+        "blocks": [
+          "p365-transcript-a",
+          "p365-transcript-b"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0030": {
+      "listing1": {
+        "blocks": [
+          "b-p377-listing1-left",
+          "b-p377-listing1-right",
+          "b-p378-listing1-left",
+          "b-p378-listing1-right",
+          "b-p379-listing1-left",
+          "b-p379-listing1-right",
+          "b-p380-listing1-left",
+          "b-p380-listing1-right",
+          "b-p381-listing1-left",
+          "b-p381-listing1-right",
+          "c-p382-listing1-left",
+          "c-p382-listing1-right"
+        ],
+        "format": "prg",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 544
+        }
+      }
+    },
+    "0031": {
+      "listing1": {
+        "blocks": [
+          "a-p413-listing1-left",
+          "a-p413-listing1-right",
+          "b-p414-listing1-left",
+          "b-p414-listing1-right",
+          "b-p415-listing1-left",
+          "b-p415-listing1-right"
+        ],
+        "format": "c",
+        "joins": [
+          {
+            "match": "043:         outportb(PORT3CNT,0x9b);\n             // port 3 a b c input",
+            "replacement": "043:         outportb(PORT3CNT,0x9b); // port 3 a b c input"
+          },
+          {
+            "match": "051:         outportb(PORT3CNT,0x80);\n             //port 3 a b c outut",
+            "replacement": "051:         outportb(PORT3CNT,0x80); //port 3 a b c outut"
+          },
+          {
+            "match": "057:         if(NOERROR == LOADFILE(filename))\nprintf(\"sucessor\");",
+            "replacement": "057:         if(NOERROR == LOADFILE(filename)) printf(\"sucessor\");"
+          }
+        ],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 168
+        }
+      }
+    },
+    "0034": {
+      "p392-figure1-hex": {
+        "blocks": [
+          "p392-figure1-hex"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0035": {
+      "p394-example": {
+        "blocks": [
+          "p394-example"
+        ],
+        "format": "bat",
+        "joins": []
+      }
+    },
+    "0039": {
+      "p398-expression": {
+        "blocks": [
+          "p398-expression"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "p398-smartlink": {
+        "blocks": [
+          "p398-smartlink"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "p399-image-allocation": {
+        "blocks": [
+          "p399-image-allocation"
+        ],
+        "format": "c",
+        "joins": []
+      }
+    }
+  }
+}

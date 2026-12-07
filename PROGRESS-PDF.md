@@ -1,5 +1,25 @@
 # PDF restoration progress
 
+## March 1993 logical listings · 2026-12-07
+
+All 306 restored code blocks in 19 articles are mapped to 183 exports.
+The catalog records 111 joins. PUZZLE.C spans 21 panels on pages 226–236.
+Its 1,415 printed ordinals identify source rows, including three where
+the statement starts on the row below its ordinal. The recovered program
+keeps all 1,415 rows. The Huffman listing contains 379 numbered rows.
+In the popup window article the ordinal 67 is printed twice before 69.
+The Class(Y) MenuDemo listing skips ordinal 42. Both readings remain
+in the archived transcriptions.
+
+On page 217 the continuation of the English comment at ordinal 54 runs
+directly into the TMenuCheckHotkey definition. The logical export joins
+the end of the comment and begins the definition on a new line. This
+boundary is inferred from the C++ comment syntax and the function body
+that follows. The UNIX IPC examples export source separately from the
+shell commands and sample runs. Nine fragments on page 334 form HELLOHAN.C.
+All 183 reader displays, clipboard copies and downloads matched the
+export files at a 320-pixel viewport. Runtime behavior remains unverified.
+
 ## December 1992 logical listings · 2026-12-07
 
 The mapped-listing pass covers all 324 code blocks across 19 articles.

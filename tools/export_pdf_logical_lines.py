@@ -706,6 +706,12 @@ def export(plan, output, reader=None):
                     if not source['text'].rstrip('\n').endswith('\n' + prefix['text']):
                         raise ValueError(f'Preceding listing fragment differs: {group}')
                     text = prefix['text'] + '\n' + text
+                if 'panel_rows' in spec:
+                    first, last = spec['panel_rows']
+                    rows = text.splitlines(keepends=True)
+                    if not 1 <= first <= last <= len(rows):
+                        raise ValueError(f'Invalid panel row range: {group}')
+                    text = ''.join(rows[first - 1:last])
                 if 'start_at_row' in spec:
                     pivot = spec['start_at_row']
                     rows = text.rstrip('\n').split('\n')
@@ -719,7 +725,16 @@ def export(plan, output, reader=None):
                 if 'annotation_suffixes' in spec or 'omit_rows' in spec:
                     text = logical_text([{'text': text}], spec)
                 if 'scan_assembly_columns' in spec:
-                    text = scan_assembly_source(text, spec['scan_assembly_columns'])
+                    layout = spec['scan_assembly_columns']
+                    preamble = layout.get('preamble', '')
+                    if not text.startswith(preamble):
+                        raise ValueError(f'Listing preamble differs: {group}')
+                    text = preamble + scan_assembly_source(text[len(preamble):], layout)
+                for suffix in spec.get('split_before', []):
+                    marker = ' ' + suffix + '\n'
+                    if not suffix or '\n' in suffix or text.count(marker) != 1:
+                        raise ValueError(f'Source line split differs: {group}')
+                    text = text.replace(marker, '\n' + suffix + '\n')
                 if 'numbered_segments' in spec:
                     segments = spec['numbered_segments']
                     if ids != [block for name in segments for block in source_groups[name]['block_ids']]:
