@@ -8825,3 +8825,10 @@ first for a comment and then for the destructor declaration. Listing 2
 has one further logical break before TMenuCheckHotkey. All three
 downloads matched the replay and all 185 March reader entries matched
 after regeneration.
+
+March 1993 article 0015, PUZZLE.C on pages 226–236. Replayed 1,458
+archived rows across 21 panels. The 43 recorded joins restore 1,415
+numbered source rows with 1,414 Keep boundaries. On page 235 the two
+parts of the get_quit comment align within its printed rules, each
+with its own ordinal. The replay matched the download and all 185
+March reader entries matched after regeneration.

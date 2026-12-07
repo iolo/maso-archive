@@ -742,7 +742,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
-          "rows": 1415
+          "rows": 1415,
+          "boundary_review": "Keep the 1,414 boundaries between numbered rows after the 43 recorded joins. On page 235 the two lines of the get_quit comment align inside its decorative rules and carry separate ordinals 1224 and 1225."
         },
         "boundaries": [
           {
