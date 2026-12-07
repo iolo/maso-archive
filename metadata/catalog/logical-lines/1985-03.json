@@ -2344,14 +2344,16 @@
           "hanoi-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each recursive call and move-printing statement occupies its own row. Blank rows separate the recursive function from main and the declaration from input."
       },
       "hanoi-session": {
         "blocks": [
           "hanoi-session"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The input 3 is followed by seven individual moves. Each move corresponds to a newline-terminated printf in hanoi, and main prints a further newline before the shell prompt."
       },
       "library-shared": {
         "blocks": [
@@ -2359,7 +2361,8 @@
           "library-shared-col2"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 35 breaks. Each row contains a separate library identifier."
       },
       "library-bds": {
         "blocks": [
@@ -2368,7 +2371,8 @@
           "library-bds-col3"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 62 breaks. Each row contains a separate library identifier."
       },
       "library-unix": {
         "blocks": [
@@ -2390,7 +2394,8 @@
           "qsort-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each iteration copies, sorts and prints on separate source rows. The final printf in the loop emits the labeled result visible in the paired SORT transcript."
       },
       "qsort-session": {
         "blocks": [
@@ -2405,21 +2410,24 @@
           "compiler-session"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The compiler banner precedes numbered source rows, including empty numbered rows 11 and 27. Memory reports and the part II banner follow the displayed source."
       },
       "linker-session": {
         "blocks": [
           "linker-session"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The symbol map has two rows of four address/name pairs and a final single pair. Individually labeled memory statistics and the shell prompt follow."
       },
       "assembly-code": {
         "blocks": [
           "assembly-code"
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The addint routine has one instruction per row, with comments attached to their instructions. RET precedes a separate labeled string declaration and ENDFUNC."
       },
       "asm-caller-code": {
         "blocks": [
@@ -2442,14 +2450,16 @@
           "casm-session"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Separate invocations delimit preprocessing, assembly, debugger loading, saving and the directory listing. The NEXT PC headings and their values occupy successive rows."
       },
       "clib-session": {
         "blocks": [
           "clib-session"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The H response lists one command syntax per row. After the Q command the confirmation and its Y response share one row before the returning shell prompt."
       },
       "float-code": {
         "blocks": [

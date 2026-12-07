@@ -9956,3 +9956,10 @@ Reviewed the function and declaration examples, conditional directives,
 loop and switch templates, assembly interface template and four run
 transcripts. The sort transcript displays a separately labeled result
 for each sorting unit. The March reader matched the preceding export.
+
+March 1985 article 0028, BDS C examples. Reviewed the Hanoi source and
+seven-move transcript, the sorting routine, the assembly interface and
+the compiler, linker, assembler and librarian displays. The compiler
+numbers even the empty source rows, and the linker prints its final
+symbol as a single address/name pair. The March reader matched the
+preceding export.
