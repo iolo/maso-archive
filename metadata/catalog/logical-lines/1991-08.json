@@ -7,14 +7,41 @@
           "a-listing2"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "int x_out, int\n               y_out )",
+            "replacement": "int x_out, int y_out )",
+            "reason": "The typeset declaration wraps at the right margin between a parameter type and its name. The continuation returns to the parameter indentation."
+          },
+          {
+            "decision": "Keep",
+            "match": "    static int kernel[] = { -1, -1, -1,\n                           -1,  8, -1,\n                           -1, -1, -1,\n                          };",
+            "reason": "The initializer lays out the three-by-three kernel in three aligned rows, with 8 in the center."
+          }
+        ]
       },
       "a-p126-listing": {
         "blocks": [
           "a-p126-listing"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "int dy, int\n               x2, y2,",
+            "replacement": "int dy, int x2, y2,",
+            "reason": "The typeset declaration wraps at the right margin between a parameter type and its name. The continuation returns to the parameter indentation."
+          },
+          {
+            "decision": "Join",
+            "match": "int pixel, int\n               value) )",
+            "replacement": "int pixel, int value) )",
+            "reason": "The typeset declaration wraps at the right margin between a parameter type and its name. The continuation returns to the parameter indentation."
+          }
+        ]
       },
       "b-read-group": {
         "blocks": [

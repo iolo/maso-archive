@@ -7502,3 +7502,10 @@ The group read and write functions repeat the same register setup.
 In setrgb_one the three BYTE color parameters share an aligned row,
 followed in the body by three separate register assignments. The
 regenerated August reader matched the previous export byte for byte.
+
+August 1991 article 0003, function declarations on pages 126 and
+129. Joined three right-margin breaks between int and its parameter
+name in point_process and convolve. Kept the three aligned coefficient
+rows of the convolution kernel. The regenerated August reader differed
+only at the three declaration breaks. The function bodies still need
+boundary review.
