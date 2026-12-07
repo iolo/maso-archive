@@ -15919,7 +15919,7 @@
       }
     },
     "0034": {
-      "pyramid-through-1120": {
+      "pyramid-through-2090": {
         "anchor": "opening-variables",
         "format": "bas",
         "joins": [],
@@ -16531,6 +16531,379 @@
               "1100 LOCATE G,H:PRINT \"▶\"",
               "1110 GOTO 950",
               "1120 ' #### UP ################"
+            ]
+          },
+          {
+            "region": "py228-code-left",
+            "segment": "opening",
+            "sha256": "0b3161e3fe25aeb21cad5bc2b05d326c9f651f658f0c9eadad5eb2e1cbde20d9",
+            "lines": [
+              "1130 K=2:LOCATE G,H:PRINT \" \"",
+              {
+                "rows": [
+                  "1140 H=H-1:IF D(G,H)=0THEN H=H+1",
+                  "ELSE IF D(G,H)=1 THEN 1720"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "1150 IF D(G,H)<0 THEN 2430",
+              "1160 LOCATE G,H:PRINT \"▲\"",
+              "1170 GOTO 950",
+              "1180 ' #### DOWN ##############",
+              "1190 K=3:LOCATE G,H:PRINT \" \"",
+              {
+                "rows": [
+                  "1200 H=H+1:IF D(G,H)=0 THEN H=H-",
+                  "1ELSE IF D(G,H)=1 THEN 1720"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "1210 IF D(G,H)<0 THEN 2430",
+              "1220 LOCATE G,H:PRINT \"▼\"",
+              "1230 GOTO 950",
+              "1240 ' #### JUMP ##############",
+              "1250 JU=0:YP=YP+50:I=G:J=H",
+              "1260 PLAY \"C0DEFGAB+C\"",
+              "1270 LOCATE G,H:PRINT \" \"",
+              {
+                "rows": [
+                  "1280 I=INT(RND(1)*29)+1:J=INT(RN",
+                  "D(1)*13)+1:IF D(I,J)<1 THEN 1280"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "1290 G=I:H=J",
+              {
+                "rows": [
+                  "1300 IF (G=A AND H=B) AND (KC=0",
+                  "AND K=0) THEN LOCATE G,H:PRINT \"",
+                  "◀\":GOTO 2780"
+                ],
+                "separators": [
+                  " ",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "1310 IF D(G,H)=1 THEN YP=YP+PA*P",
+                  "T:D(G,H)=2"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "1320 ON K GOTO 1340,1350,1360",
+              {
+                "rows": [
+                  "1330 LOCATE G,H:PRINT \"◀\":GOTO 9",
+                  "50"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "1340 LOCATE G,H:PRINT \"▶\":GOTO 9",
+                  "50"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "1350 LOCATE G,H:PRINT \"▲\":GOTO 9",
+                  "50"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "1360 LOCATE G,H:PRINT \"▼\":GOTO 9",
+                  "50"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "1370 ' #### DRILL #############",
+              {
+                "rows": [
+                  "1380 READ B$:IF B$=\"END\" THEN RE",
+                  "STORE 990:READ B$"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "1390 PLAY B$",
+              "1400 I=G:J=H",
+              "1410 ON K GOTO 1480,1540,1600",
+              "1420 FOR I=G-1 TO G-5STEP -1",
+              {
+                "rows": [
+                  "1430 IF D(I,J)=-1 OR D(I,J)=0 TH",
+                  "EN 1660 ELSE IF D(I,J)=1 THEN 17",
+                  "00"
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              "1440 IF D(I,J)=-2 THEN 2630",
+              {
+                "rows": [
+                  "1450 LOCATE I,J:PRINT MID$(\"<∨>∧",
+                  "<\",G-I,1):PLAY \"C2\":LOCATEI,J:PR",
+                  "INT \" \""
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              "1460 NEXT",
+              "1470 GOTO 950",
+              "1480 FOR I=G+1 TO G+5",
+              {
+                "rows": [
+                  "1490 IF D(I,J)=0 OR D(I,J)=-1 TH",
+                  "EN 1660 ELSE IF D(I,J)=1 THEN 17",
+                  "00"
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              "1500 IF D(I,J)=-2 THEN 2630",
+              {
+                "rows": [
+                  "1510 LOCATE I,J:PRINT MID$(\">∧<∨",
+                  ">\",I-G,1):PLAY \"D2\":LOCATEI,J:PR",
+                  "INT \" \""
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              "1520 NEXT",
+              "1530 GOTO 950",
+              "1540 FOR J=H-1 TO H-5 STEP -1",
+              {
+                "rows": [
+                  "1550 IF D(I,J)=0 OR D(I,J)=-1 TH",
+                  "EN 1660 ELSE IF D(I,J)=1 THEN 17",
+                  "00"
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              "1560 IF D(I,J)=-2 THEN 2630",
+              {
+                "rows": [
+                  "1570 LOCATE I,J:PRINT MID$(\"∧<∨>",
+                  "∧\",H-J,1):PLAY \"E2\":LOCATEI,J:PR",
+                  "INT \" \""
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              "1580 NEXT",
+              "1590 GOTO 950"
+            ]
+          },
+          {
+            "region": "py228-code-right",
+            "segment": "opening",
+            "sha256": "437b098ad6f8434c3760e262522a94beaf415e946efa497d480915535f102467",
+            "lines": [
+              "1600 FOR J=H+1TO H+5",
+              {
+                "rows": [
+                  "1610 IF D(I,J)=0 OR D(I,J)=-1 TH",
+                  "EN 1660 ELSE IF D(I,J)=1 THEN 17",
+                  "00"
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              "1620 IF D(I,J)=-2 THEN 2630",
+              {
+                "rows": [
+                  "1630 LOCATE I,J:PRINT MID$(\"∨>∧<",
+                  "∨\",J-H,1):PLAY \"F2\":LOCATEI,J:PR",
+                  "INT \" \""
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              "1640 NEXT",
+              "1650 GOTO 950",
+              {
+                "rows": [
+                  "1660 IF V=0 THEN 950 ELSE FOR V=",
+                  "15 TO 1 STEP -1:PLAY \"V\"+MID$(ST",
+                  "R$(V),2,2):PLAY\"+C1\":NEXT:V=15:P",
+                  "LAY \"V15\":GOTO 950"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              "1670 ' #### BONUS #############",
+              {
+                "rows": [
+                  "1680 PLAY \"C0DEFGFEDCDEFGFEDCDEF",
+                  "GFEDCR9C0DEFGFEDCDEFGFEDCDEFGFED",
+                  "C\":TR=TR+TB:TB=0:BX=0:BY=0:CP=0:",
+                  "IF TR<0 THEN 2500 ELSE LOCATE 29",
+                  ",OH:PRINT TR:GOTO 790"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              "1690 ' #### BEEP 1 ############",
+              {
+                "rows": [
+                  "1700 LOCATE I,J:PRINT \"*\":PLAY\"C",
+                  "1+C\":D(I,J)=2:YP=YP+PA*PT:LOCATE",
+                  "I,J:PRINT \" \":GOTO 950"
+                ],
+                "separators": [
+                  "",
+                  " "
+                ]
+              },
+              "1710 ' #### BEEP 2 ############",
+              {
+                "rows": [
+                  "1720 D(G,H)=2:YP=YP+PA*PT :GOTO",
+                  "1320"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "1730 ' #### ENEMY 1 ###########",
+              {
+                "rows": [
+                  "1740 FOR Z=0 TO 6 STEP 2:X=X(Z):",
+                  "Y=Y(Z):LOCATE X,Y:PRINT \" \":D(X,",
+                  "Y)=2"
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              "1750 IF X=G THEN 1810",
+              "1760 IF X>G THEN 1790",
+              "1770 IF D(X+1,Y)<2 THEN 1820",
+              "1780 X=X+1:GOTO 1870",
+              "1790 IF D(X-1,Y)<2 THEN 1820",
+              "1800 X=X-1:GOTO 1870",
+              "1810 IF Y=H THEN 2430",
+              "1820 IF Y>H THEN 1850",
+              "1830 IF D(X,Y+1)<2 THEN 1880",
+              "1840 Y=Y+1:GOTO 1870",
+              "1850 IF D(X,Y-1)<2 THEN 1880",
+              "1860 Y=Y-1",
+              "1870 IF X=G AND Y=H THEN 2430",
+              {
+                "rows": [
+                  "1880 LOCATE X,Y:PRINT \"◉\":D(X,Y)",
+                  "=-1:X(Z)=X:Y(Z)=Y:NEXT"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "1890 RETURN",
+              "1900 ' #### ENEMY 2 ###########",
+              {
+                "rows": [
+                  "1910 FOR Z=1 TO 7 STEP 2:X=X(Z):",
+                  "Y=Y(Z):LOCATE X,Y:PRINT \" \":D(X,",
+                  "Y)=2"
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              "1920 IF X=G THEN 1980",
+              "1930 IF X>G THEN 1960",
+              "1940 IF D(X+1,Y)<2 THEN 1990",
+              "1950 X=X+1:GOTO 2040",
+              "1960 IF D(X-1,Y)<2 THEN 1990",
+              "1970 X=X-1:GOTO 2040",
+              "1980 IF Y=H THEN 2430",
+              "1990 IF Y>H THEN 2020",
+              "2000 IF D(X,Y+1)<2 THEN 2050",
+              "2010 Y=Y+1:GOTO 2040",
+              "2020 IF D(X,Y-1)<2 THEN 2050",
+              "2030 Y=Y-1",
+              "2040 IF X=G AND Y=H THEN 2430",
+              {
+                "rows": [
+                  "2050 LOCATE X,Y:PRINT \"◉\":D(X,Y)",
+                  "=-1:X(Z)=X:Y(Z)=Y:NEXT"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "2060 RETURN",
+              "2070 ' #### ENEMY 3 ###########",
+              {
+                "rows": [
+                  "2080 IF (RC(0)>3 AND RC(1)>3)AND",
+                  "(RC(2)>3 AND RC(3)>3) THEN AA=1:",
+                  "GOTO 1740"
+                ],
+                "separators": [
+                  " ",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "2090 FOR Z=8 TO 9:IF RC(Z-8)>3 T",
+                  "HEN 2240 ELSE X=X(Z):Y=Y(Z):LOCA",
+                  "TE X,Y:PRINT \" \":D(X,Y)=2"
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              }
             ]
           }
         ]
