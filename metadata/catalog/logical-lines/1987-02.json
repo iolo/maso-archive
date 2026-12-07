@@ -946,13 +946,27 @@
         "items": [
           "symbols"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Macros:\nRAM.SLECT\n\nSymbols:\nDAC5  ACTFLAG       DAD4  B.GETPNT      DAD6  B.PUTPNT\nD99F  B.SIZE16      D903  BUF.FULL      DACE  BUFSIZE\nDAD8  BUFSTF        DACA  CHADDR        DAD0  CHADDR2\nDACF  CHDATA        D9CC  CK.E_CONT     D9B8  CK.P_CONT\n000D  CR            00A2  E.CHPUT       00A8  E.LPTST\n000C  E.RDSLT       0014  E.WRSLT       DACB  EXPCT\nDACC  EXPCT1        DACD  EXPCT2        DAD2  EXPTBL0\nDAD3  EXPTBL1       FFB6  HLPTO         FFBB  HLPTS\nFD9F  HTIMI         000A  LF            D81A  LOOP1\nD963  LPTOUT        D96C  LPTSTT        0114  M1E\nDA5E  MSG1          DA6E  MSG2          DA7E  MSG3\nDA98  MSG4          DAAF  MSG5          DA44  MSGOUT\nD9FE  NEXT.PSLT     D8FD  NHLPTO        D94B  NHLPTS\nD897  NHTIMI        D9F2  NO.E_SLT      DAD9  OHLPTO\nDADE  OHLPTS        DAC5  OHTIMI        DA40  OK.RAM\nD8BD  PHY_LPTOUT    D9AB  POORMEM       D9B3  P_SLT.CK\nD973  RAM.CAP       DA0D  RAM.CHK       0152  SI\nD942  SKIP1         D95C  SKIP2         D95D  SKIP3\n0435  SO            D83C  SP_ACTIVE",
+            "reason": "Separate macro and symbol headings precede the tabulated address/name pairs, three pairs per full symbol row."
+          }
+        ]
       },
       "xref": {
         "items": [
           "xref"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "ACTFLAG        68  469#\nB.GETPNT      131   185   206   251  480#\nB.PUTPNT      132   207   227   250  482#\nB.SIZE16      322  328#\nBUF.FULL     222#   224\nBUFSIZE       203   247   326   332  475#\nBUFSTF        134   178   184   212   255   258   274  484#\nCHADDR        312   318   389  471#\nCHADDR2       393   399   402  477#\nCHDATA        397   406  476#\nCK.E_CONT    353#   370\nCK.P_CONT    342#   383\nCR            20#    49    51    57    62   429\nE.CHPUT       17#   421   430   432\nE.LPTST       18#   223\nE.RDSLT       15#   199   395   404\nE.WRSLT       16#   244   401\nEXPCT         341   343   359   373   379   381  472#\nEXPCT1        352   354   366   368  473#\nEXPCT2        362   374   394   400   403   412  474#\nEXPTBL0       192   237   314  478#\nEXPTBL1       320  479#\nHLPTO         13#    88   110   123   125\nHLPTS         14#    94   114   127   129\nHTIMI         12#    74   106   119   121\nLF            21#    50    51    57    62   431\nLOOP1         82#    84\nLPTOUT        200  291#\nLPTSTT        181  301#\nM1E            42   46#\nMSG1          329  436#\nMSG2          323  440#\nMSG3          335  445#\nMSG4           99  453#\nMSG5          138  460#\nMSGOUT        100   139   324   330   336  416#   427\nNEXT.PSLT     371  378#\nNHLPTO        124  215#\nNHLPTS        128  270#\nNHTIMI        120  144#\nNO.E_SLT      350  372#\nOHLPTO         87   111  486#\nOHLPTS         93   115  488#\nOHTIMI         73    79   107   174  470#\nOK.RAM        408  411#\nPHY_LPTOUT    158   159  177#\nPOORMEM       316  334#\nP_SLT.CK      313   319  339#\nRAM.CAP       135  310#\nRAM.CHK       363   375  388#\nRAM.SLECT     24#   186   231\nSI             38    40   64#\nSKIP1         256  259#\nSKIP2         276  280#\nSKIP3         279  282#\nSO             40  491#\nSP_ACTIVE      70  105#",
+            "reason": "Each row begins with a symbol name followed by that symbol’s statement references."
+          }
+        ]
       }
     },
     "0011": {
@@ -984,7 +998,14 @@
         "items": [
           "dump"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "-D100,269\n0100 01 00 F2 61 01 01 02 00\n0108 F2 3A 00 E0 17 30 FA 32\n0110 10 E0 3F 1F 21 5F F3 CB\n0118 3E 38 38 FE 1B 20 03 34\n0120 18 E7 FE 15 20 0E 3A 7B\n0128 F5 57 3A FB F5 5F CD DE\n0130 F2 E6 7F C9 4F 23 7E FE\n0138 00 79 C8 FE 40 D8 28 08\n0140 FE 5D 28 04 FE 5E 20 02\n0148 EE 10 21 63 E0 CB 06 D0\n0150 EE 20 C9 FE 1B C8 FE 01\n0158 20 05 23 AE 77 18 AA FE\n0160 21 CA 13 F3 FE 2B 38 A1\n0168 FE 30 30 03 EE 70 C9 FE\n0170 3B 38 96 FE 40 30 03 EE\n0178 40 C9 E6 DF FE 40 28 24\n0180 FE 42 38 3F 28 38 FE 44\n0188 38 2F 28 28 FE 46 38 1B\n0190 28 1D FE 49 38 C7 28 1B\n0198 FE 4B 38 21 28 24 FE 4D\n01A0 28 16 18 B9 0E 0C CD D2\n01A8 F2 18 B2 0E 1D 18 F7 0E\n01B0 0B 18 F3 34 0E 1F 18 EE\n01B8 34 0E 0A 18 E9 34 0E 08\n01C0 18 E4 34 32 FF EF 32 00\n01C8 E3 21 7B F5 34 21 41 C9\n01D0 CD D6 F2 21 D1 C8 CD D6\n01D8 F2 18 82 2A 86 F3 E9 22\n01E0 D0 F3 2A DE F3 77 C9 32\n01E8 FF EF 32 00 E3 7B 07 07\n01F0 83 21 FB F6 86 6F 0F 0F\n01F8 0F 0F E6 07 47 7D 07 07\n0200 07 07 E6 F0 82 4F 3E 00\n0208 88 47 E6 06 07 21 B0 E0\n0210 85 6F 7E 69 78 E6 01 C6\n0218 EC 67 7E C9 11 00 00 06\n0220 50 C5 D5 CD DE F2 4F E6\n0228 7F FE 21 30 04 0E 20 18\n0230 14 5F FE 7F 28 F7 79 17\n0238 30 0B 4B C5 CD 5B F3 0E\n0240 08 CD 5B F3 C1 CD 5B F3\n0248 D1 14 C1 10 D4 D5 0E 0D\n0250 CD 5B F3 0E 0A CD 5B F3\n0258 D1 16 00 1C 7B FE 18 38\n0260 BE C3 00 F2 2A 92 F3 E9\n0268 00 00 ..",
+            "reason": "The range command precedes addressed output rows, ending with two byte fields at 0268 for the inclusive end address 0269."
+          }
+        ]
       }
     },
     "0012": {
@@ -1121,7 +1142,25 @@
         "items": [
           "monitor"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "]CALL-151\n*300:20 B1 00 20 F8 E6 86 4C E7 86 07 20",
+            "reason": "CALL-151 enters the monitor before the addressed deposit."
+          },
+          {
+            "decision": "Keep",
+            "match": "4C E7 8E 2F 03 .. .. .. .. ..\n*<CTRL-C>\n]BSAVE GET UTILITY,A$300,L$70 <RETURN>",
+            "reason": "The byte sequence ends before the next monitor prompt. Control-C exits to the BASIC prompt for BSAVE."
+          },
+          {
+            "decision": "Join",
+            "match": "*300:20 B1 00 20 F8 E6 86 4C E7 86 07 20\n4C E7 8E 2F 03 .. .. .. .. ..",
+            "replacement": "*300:20 B1 00 20 F8 E6 86 4C E7 86 07 20 4C E7 8E 2F 03 .. .. .. .. ..",
+            "reason": "The unprompted row supplies successive byte values and omission marks for the same 300 deposit. A separate monitor entry would require a new prompt and deposit delimiter."
+          }
+        ]
       },
       "get-utility": {
         "items": [
@@ -2185,7 +2224,14 @@
           "dumpb",
           "dumpc"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "P:1   +0 +1 +2 +3 +4 +5 +6 +7 SUM\n2000- 38 AD 00 9D E9 B8 8D 00 :B0\n2008- 9D AD 01 9D E9 00 8D 01 :5F\n2010- 9D 20 D4 A7 18 AD 00 9D :9A\n2018- 69 26 85 2A AD 01 9D 69 :F2\n2020- 00 85 2B A0 00 B9 E0 20 :09\n2028- 91 2A C8 C0 B9 D0 F6 A9 :6B\n2030- 4C 8D 0E BD A5 2A 8D 0F :0F\n2038- BD A5 2B 8D 10 BD A9 A9 :39\n2040- 8D 92 B2 A9 20 8D 84 A8 :53\n2048- A9 6A 8D DF AA A9 B3 8D :12\n2050- E0 AA AD 82 C0 AD 83 C0 :69\n2058- AD 83 C0 A9 00 AA 9D 00 :E0\n2060- D0 9D 00 D1 9D 00 D2 9D :4A\n2068- 00 D3 E8 D0 F1 A0 48 B9 :1D\n2070- 97 20 99 FF CF 88 D0 F7 :6D\n2078- A9 FF 8D 7C D0 A9 F0 8D :A7\n2080- 7D D0 A9 11 8D 01 D2 8D :F4\n2088- 01 D3 A9 01 8D 02 D2 A9 :88\n2090- 02 8D 02 D3 AD 82 C0 60 :B3\n2098- 02 11 03 00 00 00 FE 00 :14\nSUM   CA 7A 97 69 83 B9 56 ED :C3\n\nP:2   +0 +1 +2 +3 +4 +5 +6 +7 SUM\n20A0- 00 00 00 00 00 00 00 00 :00\n20A8- 00 00 00 00 00 00 00 00 :00\n20B0- 00 00 00 00 00 00 00 00 :00\n20B8- 00 00 00 00 00 00 00 7A :7A\n20C0- 00 00 00 00 00 00 00 00 :00\n20C8- 00 01 00 00 12 10 00 01 :24\n20D0- 00 00 00 00 FF FF 00 00 :FE\n20D8- FF FF 00 00 FF FF 00 00 :FC\n20E0- A0 01 B1 48 C9 50 F0 0F :B2\n20E8- AA A0 0F B1 48 C9 50 D0 :3B\n20F0- 03 8A 91 48 4C 12 BD A0 :21\n20F8- 0E A9 FE 91 48 A0 02 B1 :E1\n2100- 48 A0 10 91 48 A0 08 B1 :2A\n2108- 48 85 3E C8 B1 48 85 3F :90\n2110- A0 04 B1 48 D0 05 A9 80 :9B\n2118- 38 B0 64 C9 11 D0 05 A9 :A4\n2120- 00 18 90 04 C9 04 B0 EE :17\n2128- 85 2C A2 00 C9 03 D0 06 :F5\n2130- A9 00 85 2C A2 08 A9 00 :AD\n2138- 85 46 18 A9 0D 65 2C 0A :34\nSUM   75 37 81 15 D0 0A 8F C2 :6D\n\nP:3   +0 +1 +2 +3 +4 +5 +6 +7 SUM\n2140- 0A 0A 0A A0 05 71 48 85 :01\n2148- 47 AD 82 C0 BD 83 C0 BD :F3\n2150- 83 C0 A0 0C B1 48 C9 00 :B1\n2158- F0 21 C9 01 F0 09 C9 02 :9F\n2160- F0 10 A9 08 38 B0 18 A0 :51\n2168- 00 B1 46 91 3E C8 D0 F9 :57\n2170- F0 09 A0 00 B1 3E 91 46 :5F\n2178- C8 D0 F9 A9 00 18 24 38 :AE\n2180- A0 0D 91 48 08 AD 82 C0 :7D\n2188- AD B6 AA D0 04 A9 20 D0 :7A\n2190- 02 A9 4C 20 B2 A5 28 60 :F6\nSUM   BB 9E 04 E7 48 0E 01 4B :E6",
+            "reason": "Column headings and SUM rows delimit the groups of independently addressed byte rows."
+          }
+        ]
       }
     }
   },

@@ -6924,3 +6924,10 @@ TO supplies the filename for the same prompted command. Keep the
 separate SET INDEX heading and command, relation facts, tree branches,
 VPOKE operations and address ranges. Across all 21 February reader
 articles only the expected newline in commands.txt changed.
+
+February 1987 articles 0010, 0011, 0025 and 0039. Join the unprompted
+byte continuation to the 300 monitor deposit in the GET UTILITY
+example. The omission marks stay with the bytes. Keep the adjacent
+commands, assembler symbol and cross-reference rows and both memory
+dumps. Across all 21 February reader articles only the expected
+deposit break changed.
