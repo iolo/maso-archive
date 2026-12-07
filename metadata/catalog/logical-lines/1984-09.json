@@ -499,6 +499,92 @@
         ],
         "format": "txt",
         "joins": []
+      },
+      "z80-listing-one-source": {
+        "blocks": [
+          "opening-p99r06-text",
+          "opening-p100r07-text",
+          "opening-p101r06-text"
+        ],
+        "format": "asm",
+        "joins": [
+          {
+            "match": "80AB'\t52 4F 54\tHEAD:\tDEFM\t'ROTATE AND\n\t\t\t\tSHIFT TEST.........$'",
+            "replacement": "80AB'\t52 4F 54\tHEAD:\tDEFM\t'ROTATE AND SHIFT TEST.........$'"
+          },
+          {
+            "match": "80CA'\t50 52 45\tINPUT:\tDEFM\t'PRESS ANY KEY\n\t\t\t\t(TO EXIT -- @) : $'",
+            "replacement": "80CA'\t50 52 45\tINPUT:\tDEFM\t'PRESS ANY KEY (TO EXIT -- @) : $'"
+          }
+        ],
+        "scan_assembly_columns": {
+          "prefix": "^(?:[0-9A-F]{4}'?)?\\t[0-9A-F ']*\\t",
+          "continuation_pattern": "[0-9A-F]{4}'\\t[0-9A-F]{2}(?: [0-9A-F]{2}){0,2}",
+          "object_continuations": 43,
+          "rows": 95
+        }
+      },
+      "z80-listing-two-source": {
+        "blocks": [
+          "middle-p103r04-text",
+          "middle-p104r02-text"
+        ],
+        "format": "asm",
+        "joins": [
+          {
+            "match": "8585'\t32 20 42\tMSSG:\tDEFM\t'2 BCD TO 8 BIT\n\t\t\t\tBINARY.....$'",
+            "replacement": "8585'\t32 20 42\tMSSG:\tDEFM\t'2 BCD TO 8 BIT BINARY.....$'"
+          }
+        ],
+        "scan_assembly_columns": {
+          "prefix": "^(?:[0-9A-F]{4}'?)?\\t[0-9A-F ']*\\t",
+          "continuation_pattern": "[0-9A-F]{4}'\\t[0-9A-F]{2}(?: [0-9A-F]{2}){0,2}",
+          "object_continuations": 20,
+          "rows": 73
+        }
+      },
+      "z80-listing-three-source": {
+        "blocks": [
+          "middle-p105r03-text",
+          "middle-p106r02-text",
+          "middle-p107r02-text"
+        ],
+        "format": "asm",
+        "joins": [
+          {
+            "match": "10A8'\t52 4F 54\tHEAD:\tDEFM\t'ROTATE AND\n\t\t\t\tSHIFT TEST.........$'",
+            "replacement": "10A8'\t52 4F 54\tHEAD:\tDEFM\t'ROTATE AND SHIFT TEST.........$'"
+          },
+          {
+            "match": "10C7'\t50 52 45\tINPUT:\tDEFM\t'PRESS ANY KEY\n\t\t\t\t(TO EXIT -- @) : $'",
+            "replacement": "10C7'\t50 52 45\tINPUT:\tDEFM\t'PRESS ANY KEY (TO EXIT -- @) : $'"
+          }
+        ],
+        "scan_assembly_columns": {
+          "prefix": "^(?:[0-9A-F]{4}'?)?\\t[0-9A-F ']*\\t",
+          "continuation_pattern": "[0-9A-F]{4}'\\t[0-9A-F]{2}(?: [0-9A-F]{2}){0,2}",
+          "object_continuations": 43,
+          "rows": 134
+        }
+      },
+      "z80-listing-four-source": {
+        "blocks": [
+          "middle-p108r04-text",
+          "ending-p109r02-text"
+        ],
+        "format": "asm",
+        "joins": [
+          {
+            "match": "157F'\t32 20 42\tMSSG:\tDEFM\t'2 BCD  TO 8 BIT\n\t\t\t\tBINARY.....$'",
+            "replacement": "157F'\t32 20 42\tMSSG:\tDEFM\t'2 BCD  TO 8 BIT BINARY.....$'"
+          }
+        ],
+        "scan_assembly_columns": {
+          "prefix": "^(?:[0-9A-F]{4}'?)?\\t[0-9A-F ']*\\t",
+          "continuation_pattern": "[0-9A-F]{4}'\\t[0-9A-F]{2}(?: [0-9A-F]{2}){0,2}",
+          "object_continuations": 20,
+          "rows": 71
+        }
       }
     },
     "0024": {

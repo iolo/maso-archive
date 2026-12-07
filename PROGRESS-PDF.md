@@ -5772,3 +5772,14 @@ display band printed beside a row represents the same data. Counting
 the byte cells alone verifies all 20 output-to-output boundaries.
 The reader audit gained exactly that span across 7,705 exports.
 Regenerating March reproduced its 28 article projections.
+
+August and September 1984, 기계어 강좌, article 0018 in each volume.
+The byte-count audit spans every row in the seven August program
+dumps and the four September program dumps, including the last row
+of each. September's four assembler printouts now also have source
+exports. They contain 95, 73, 134 and 71 rows respectively. The
+126 continuation rows with only an address and object bytes belong
+to the printouts. Standalone labels remain source rows, and the
+source exports inherit the reviewed joins inside the DEFM strings.
+Each export was compared with the source columns of its addressed
+counterpart. The reader audit verified 7,709 exports.
