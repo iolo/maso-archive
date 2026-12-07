@@ -1170,7 +1170,8 @@
             "match": "7440 'DEFM 'HIT '\n7450 'DEFM 'SPACE '\n7460 'DEFM 'or '\n7470 'DEFM 'TRIG !'",
             "reason": "Each numbered DEFM row supplies a separate quoted part of the same display message."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 649 breaks. Each numbered BASIC comment from 1000 through 7490 carries one assembly source row, including the separate LD instructions and DEFM fragments."
       },
       "block-dump": {
         "items": [

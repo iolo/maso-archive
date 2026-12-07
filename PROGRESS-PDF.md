@@ -9146,3 +9146,12 @@ source exports. The disassembler and Styx Monitor printouts include
 Article 0042 explicitly demonstrates a MACRO-80 printout, so its 28
 boundaries retain the addressed byte rows following MSG1. Rebuilt all
 118 December reader entries and matched them to the preceding build.
+
+December 1985 article 0045. Matched all 650 assembly source rows to
+the archived BASIC comments numbered 1000 through 7490. Keep all 649
+breaks, including the two instructions whose comments share a message.
+
+November 1985 numbered BASIC review. Verified 962 Keep boundaries in
+32 listings whose exported rows each begin with an increasing BASIC
+line number. All 269 rebuilt entries for November and December matched
+the collection reader.
