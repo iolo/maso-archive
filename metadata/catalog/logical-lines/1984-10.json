@@ -20,14 +20,16 @@
             "match": "09\n       AD",
             "replacement": "09 AD"
           }
-        ]
+        ],
+        "boundary_review": "Keep 1 internal break. The BASIC command enters the monitor, whose prompt begins the byte entry."
       },
       "foundations-disassembly": {
         "blocks": [
           "opening-foundations-disassembly"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 6 internal breaks. All seven instructions have distinct addresses and match the numbered assembly table, including the printed 080E on RTS."
       },
       "foundations-basic": {
         "blocks": [
@@ -42,21 +44,24 @@
           "ending-foundations-assembly"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 10 internal breaks. The column headings precede ten numbered source rows. Rows 4 through 10 correspond to the seven disassembly rows."
       },
       "foundations-branch-example": {
         "blocks": [
           "ending-foundations-branch-example"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 5 internal breaks. Each annotated instruction occupies a row. The omission marker follows the labeled load."
       },
       "foundations-jump-example": {
         "blocks": [
           "ending-foundations-jump-example"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 2 internal breaks. The branch, jump and labeled NOP are separate instructions."
       }
     },
     "0004": {
@@ -65,7 +70,8 @@
           "opening-game-monitor-example"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 15 internal breaks. The origin and each instruction have a separate Korean annotation."
       },
       "game-basic-example": {
         "blocks": [
@@ -81,28 +87,32 @@
           "opening-game-lines-end"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 16 internal breaks. The initialization precedes an individually labeled loop. Each branch and return occupies its own row."
       },
       "game-shift-example": {
         "blocks": [
           "opening-game-shift-example"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 2 internal breaks. The load, shift and store each carry a separate annotation."
       },
       "game-update-example": {
         "blocks": [
           "opening-game-update-example"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 9 internal breaks. The two coordinate updates have distinct arithmetic and store instructions."
       },
       "game-parity-example": {
         "blocks": [
           "opening-game-parity-example"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 4 internal breaks. The shift precedes the carry test and jump. The annotated NOP has its own row."
       },
       "game-score": {
         "blocks": [
@@ -110,14 +120,16 @@
           "opening-game-score-end"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 25 internal breaks. Each color comparison introduces a distinct scoring branch, with the final print call followed by the completion test."
       },
       "game-string-example": {
         "blocks": [
           "opening-game-string-example"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. The ASC string and its DFB terminator occupy separate directive rows."
       },
       "game-print-example": {
         "blocks": [
@@ -133,14 +145,16 @@
             "match": "내용 로\n                     드",
             "replacement": "내용 로드"
           }
-        ]
+        ],
+        "boundary_review": "Keep 14 internal breaks. The print loop ends before the score output. Two DFB directives follow the return."
       },
       "game-button-example": {
         "blocks": [
           "continuation-game-button-example"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. The BUTTON load and branch back to BUTTON occupy separate rows."
       },
       "breakout": {
         "format": "asm",
@@ -690,7 +704,8 @@
             ]
           }
         ],
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 458 internal breaks. Equates, section comments, instructions and DFB directives have distinct rows. The two fused label/mnemonic readings ODDEVENSLDA and EVENODDSLDA each share their row with an immediate operand."
       }
     },
     "0014": {

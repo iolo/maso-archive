@@ -9570,3 +9570,11 @@ Removing these breaks would move the markers into the statement text.
 The thirteen transcendental examples print thirteen heading/result
 pairs. The square-root example also prints its heading above the
 value. All 111 October exports matched the preceding build.
+
+October 1984 articles 0003 and 0004, assembly foundations and Breakout.
+Recorded 569 Keep boundaries across 15 exports. The seven disassembly
+instructions correspond to rows 4–10 of the numbered assembler table.
+Both print 080E on the final RTS. The Breakout examples keep Korean
+annotations with their instructions. In the main listing, the fused
+label/mnemonic readings ODDEVENSLDA and EVENODDSLDA each carry their
+own immediate operand. All 111 October exports matched the prior build.
