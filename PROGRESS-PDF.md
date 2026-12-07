@@ -5206,3 +5206,11 @@ advance by eight per intervening row, and each intervening address label
 agrees in at least three of four positions. Nine panel transitions also
 have explicit end and start addresses eight bytes apart. The boundary
 records distinguish this evidence from directly adjacent readable addresses.
+
+The printed panel edges settle the remaining 28 transitions within SAM
+and RECITER. All 37 within-listing column and page breaks are Keep.
+For example, at the second-to-third column break on page 165, the draft
+repeats the same damaged label. The paper shows 75F0 followed by 75F8.
+The boundary records now identify the printed address ranges for all
+39 panels and retain the separate listing break between 9600 and the
+RECITER range command on page 172.

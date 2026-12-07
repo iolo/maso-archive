@@ -18,6 +18,10 @@
           3,
           7
         ]
+      ],
+      "printed_address_range": [
+        "7160",
+        "71C0"
       ]
     },
     {
@@ -30,6 +34,10 @@
           8,
           13
         ]
+      ],
+      "printed_address_range": [
+        "71C8",
+        "7228"
       ]
     },
     {
@@ -42,6 +50,10 @@
           1,
           12
         ]
+      ],
+      "printed_address_range": [
+        "7230",
+        "7290"
       ]
     },
     {
@@ -88,6 +100,10 @@
           10,
           12
         ]
+      ],
+      "printed_address_range": [
+        "7298",
+        "7440"
       ]
     },
     {
@@ -134,6 +150,10 @@
           39,
           41
         ]
+      ],
+      "printed_address_range": [
+        "7448",
+        "75F0"
       ]
     },
     {
@@ -176,6 +196,10 @@
           40,
           43
         ]
+      ],
+      "printed_address_range": [
+        "75F8",
+        "77A0"
       ]
     },
     {
@@ -218,6 +242,10 @@
           52,
           54
         ]
+      ],
+      "printed_address_range": [
+        "77A8",
+        "7950"
       ]
     },
     {
@@ -252,6 +280,10 @@
           1,
           3
         ]
+      ],
+      "printed_address_range": [
+        "7958",
+        "7B00"
       ]
     },
     {
@@ -310,6 +342,10 @@
           49,
           51
         ]
+      ],
+      "printed_address_range": [
+        "7B08",
+        "7CB0"
       ]
     },
     {
@@ -356,6 +392,10 @@
           18,
           19
         ]
+      ],
+      "printed_address_range": [
+        "7CB8",
+        "7E60"
       ]
     },
     {
@@ -394,6 +434,10 @@
           26,
           29
         ]
+      ],
+      "printed_address_range": [
+        "7E68",
+        "8010"
       ]
     },
     {
@@ -436,6 +480,10 @@
           52,
           54
         ]
+      ],
+      "printed_address_range": [
+        "8018",
+        "81C0"
       ]
     },
     {
@@ -486,6 +534,10 @@
           48,
           51
         ]
+      ],
+      "printed_address_range": [
+        "81C8",
+        "8370"
       ]
     },
     {
@@ -548,6 +600,10 @@
           51,
           53
         ]
+      ],
+      "printed_address_range": [
+        "8378",
+        "8520"
       ]
     },
     {
@@ -594,6 +650,10 @@
           32,
           34
         ]
+      ],
+      "printed_address_range": [
+        "8528",
+        "86D0"
       ]
     },
     {
@@ -628,6 +688,10 @@
           16,
           20
         ]
+      ],
+      "printed_address_range": [
+        "86D8",
+        "8880"
       ]
     },
     {
@@ -674,6 +738,10 @@
           24,
           26
         ]
+      ],
+      "printed_address_range": [
+        "8888",
+        "8A30"
       ]
     },
     {
@@ -716,6 +784,10 @@
           44,
           46
         ]
+      ],
+      "printed_address_range": [
+        "8A38",
+        "8BE0"
       ]
     },
     {
@@ -778,6 +850,10 @@
           50,
           54
         ]
+      ],
+      "printed_address_range": [
+        "8BE8",
+        "8D90"
       ]
     },
     {
@@ -820,6 +896,10 @@
           51,
           53
         ]
+      ],
+      "printed_address_range": [
+        "8D98",
+        "8F40"
       ]
     },
     {
@@ -862,6 +942,10 @@
           52,
           54
         ]
+      ],
+      "printed_address_range": [
+        "8F48",
+        "90F0"
       ]
     },
     {
@@ -896,6 +980,10 @@
           18,
           20
         ]
+      ],
+      "printed_address_range": [
+        "90F8",
+        "92A0"
       ]
     },
     {
@@ -950,6 +1038,10 @@
           44,
           46
         ]
+      ],
+      "printed_address_range": [
+        "92A8",
+        "9450"
       ]
     },
     {
@@ -984,6 +1076,10 @@
           45,
           49
         ]
+      ],
+      "printed_address_range": [
+        "9458",
+        "9600"
       ]
     },
     {
@@ -1010,6 +1106,10 @@
           27,
           29
         ]
+      ],
+      "printed_address_range": [
+        "58A0",
+        "59B8"
       ]
     },
     {
@@ -1017,7 +1117,11 @@
       "figure": "pia-reciter-hex-p172-c2",
       "text": "segments/sam-reciter/ocr-page174/p172r04-psm6.txt",
       "sha256": "57b76c8977b44c5b167c8ed77d1afe6c97d24291de18f1b052595575aa19f8ef",
-      "keep_spans": []
+      "keep_spans": [],
+      "printed_address_range": [
+        "59C0",
+        "5B68"
+      ]
     },
     {
       "region": "p172r05",
@@ -1030,6 +1134,10 @@
           23,
           37
         ]
+      ],
+      "printed_address_range": [
+        "5B70",
+        "5D18"
       ]
     },
     {
@@ -1043,6 +1151,10 @@
           11,
           13
         ]
+      ],
+      "printed_address_range": [
+        "5D20",
+        "5EC8"
       ]
     },
     {
@@ -1055,6 +1167,10 @@
           39,
           54
         ]
+      ],
+      "printed_address_range": [
+        "5ED0",
+        "6078"
       ]
     },
     {
@@ -1117,6 +1233,10 @@
           45,
           49
         ]
+      ],
+      "printed_address_range": [
+        "6080",
+        "6228"
       ]
     },
     {
@@ -1183,6 +1303,10 @@
           44,
           51
         ]
+      ],
+      "printed_address_range": [
+        "6230",
+        "63D8"
       ]
     },
     {
@@ -1229,6 +1353,10 @@
           34,
           37
         ]
+      ],
+      "printed_address_range": [
+        "63E0",
+        "6588"
       ]
     },
     {
@@ -1271,6 +1399,10 @@
           38,
           40
         ]
+      ],
+      "printed_address_range": [
+        "6590",
+        "6738"
       ]
     },
     {
@@ -1321,6 +1453,10 @@
           48,
           50
         ]
+      ],
+      "printed_address_range": [
+        "6740",
+        "68E8"
       ]
     },
     {
@@ -1387,6 +1523,10 @@
           49,
           53
         ]
+      ],
+      "printed_address_range": [
+        "68F0",
+        "6A98"
       ]
     },
     {
@@ -1441,6 +1581,10 @@
           50,
           52
         ]
+      ],
+      "printed_address_range": [
+        "6AA0",
+        "6C48"
       ]
     },
     {
@@ -1499,6 +1643,10 @@
           50,
           52
         ]
+      ],
+      "printed_address_range": [
+        "6C50",
+        "6DF8"
       ]
     },
     {
@@ -1545,6 +1693,10 @@
           49,
           52
         ]
+      ],
+      "printed_address_range": [
+        "6E00",
+        "6FA8"
       ]
     },
     {
@@ -1579,6 +1731,10 @@
           52,
           54
         ]
+      ],
+      "printed_address_range": [
+        "6FB0",
+        "7158"
       ]
     }
   ],
@@ -1621,5 +1777,6 @@
       "p176r01"
     ]
   ],
-  "panel_transition_basis": "The last draft row and the first draft row of the next panel in the same listing have explicit aligned addresses advancing by eight."
+  "panel_transition_basis": "The last draft row and the first draft row of the next panel in the same listing have explicit aligned addresses advancing by eight.",
+  "printed_panel_review": "All 37 within-listing transitions are Keep. The preceding printed last row and following printed first row advance by eight. The range command identifies the RECITER start on page 172 after SAM ends on page 171. Address ranges refer to row starts. Figure IDs resolve to digest-verified panel images in article.json."
 }
