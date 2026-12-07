@@ -442,7 +442,8 @@
           2,
           11
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundary_review": "Keep all nine breaks. Both displays give nine sixteen-byte rows starting at 8000 through 8080, followed by a separately addressed sixteen-byte record at F6C2."
       },
       "after-dump": {
         "block": "after-labels",
@@ -450,7 +451,8 @@
           2,
           11
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundary_review": "Keep all nine breaks. Both displays give nine sixteen-byte rows starting at 8000 through 8080, followed by a separately addressed sixteen-byte record at F6C2."
       },
       "tab14-dump": {
         "block": "tab14-labels",

@@ -9818,3 +9818,9 @@ boundaries in 92 restored entries. Each successive printed address equals
 the previous address plus its byte count, excluding any trailing checksum.
 Each entry records its first and last row addresses and the final row
 width. All eleven reader exports matched their preceding builds.
+
+April, June, July and October 1985. Recorded Keep for 2,170 boundaries
+in five dumps with discontinuous addresses. April's article 0044 has
+four internally contiguous runs. July's paired memory displays both
+place F6C2 after the 8080 row. October's short second row retains the
+restored address 4010. All four reader exports matched their preceding builds.

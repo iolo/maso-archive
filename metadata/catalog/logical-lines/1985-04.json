@@ -2019,7 +2019,8 @@
           "hex-220-left-1",
           "hex-220-right-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundary_review": "Keep all 2,145 breaks. Within each of four runs the data-field count predicts the next address. Rows at 0800, 4000 and 6F00 open new runs with their own address, byte fields and checksum."
       }
     },
     "0045": {

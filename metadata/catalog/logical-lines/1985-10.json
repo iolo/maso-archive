@@ -121,7 +121,8 @@
           "write-example-bytes"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the break. A000 starts a sixteen-byte record and 4010 is printed as the address of the four-byte record that follows. The address discrepancy does not obscure the row boundary."
       },
       "sector200": {
         "blocks": [

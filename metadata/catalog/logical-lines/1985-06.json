@@ -1945,7 +1945,8 @@
             "match": "FAA0- 4C 69 FF 4C 69 FF\nFAD2- 4C 69 FF\nFBDD- EA EA EA\nFBE0- EA EA A0 A0 A9 10 20 A8\nFBE8- FC AD 30 C0 88 D0 F5 60\nFD14- 00\nFEB0- 4C 50 F0 4C 50 F0",
             "reason": "Each patch row starts with its own hexadecimal address. The FBE0 and FBE8 rows are contiguous eight-byte entries while the other address gaps separate patch sites."
           }
-        ]
+        ],
+        "boundary_review": "Keep all six breaks. FAA0, FAD2, FBDD, FD14 and FEB0 mark separate patch locations. The FBDD patch continues at FBE0 and FBE8 in addressed records."
       }
     },
     "0044": {
