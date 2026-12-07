@@ -298,7 +298,7 @@ def source_block_transitions(listing, blocks):
 
 def reader_inventory(data, projection):
     entries = read(projection)
-    tables = {p.stem: read(p).get('reviewed_tables', {}) for p in
+    catalogs = {p.stem: read(p) for p in
               (ROOT / 'metadata/catalog/logical-lines').glob('*.json')}
     seen_articles = set()
     statement = re.compile(r'^\s*\d{1,5}\s+(?:PRINT|FOR|REM|IF|NEXT|INPUT|GOTO|DATA|POKE|DIM|HOME|GOSUB|END)\b', re.I)
@@ -310,6 +310,8 @@ def reader_inventory(data, projection):
         jpeg = summary.get('scanSourceKind') == 'jpeg-set'
         output = volume + '-scans' if article_id.startswith('scan-jpeg-') else volume
         key = article_id.rsplit('-', 1)[1]
+        catalog = catalogs.get(output, {})
+        recipes = catalog.get('articles', {}).get(key, {})
         listings = entries.get(article_id, [])
         blocks = {b['scanBlockId']: b for b in doc['blocks'] if b.get('scanBlockId')}
         anchors = set(blocks) | {'figure:' + r for f in doc['scan']['figures'] for r in f['region_ids']}
@@ -331,6 +333,22 @@ def reader_inventory(data, projection):
                 raise ValueError(f'{target}: export differs from reader')
             record = dict(**source, kind='export', blocks=listing['blocks'], path=str(target.relative_to(ROOT)),
                        format=target.suffix[1:], sha256=hashlib.sha256(content).hexdigest())
+            recipe = recipes.get(target.stem, {})
+            if isinstance(recipe, dict) and recipe.get('boundaries'):
+                decisions = {b['match']: b['decision'] for b in recipe['boundaries']
+                             if isinstance(b, dict) and b.get('match', '').count('\n') == 1
+                             and b.get('decision') in ('Keep', 'Uncertain')}
+                lines = listing['text'].splitlines()
+                pairs = [left + '\n' + right for left, right in zip(lines, lines[1:])]
+                counts = Counter(pairs)
+                recipe_counts = Counter(b.get('match') for b in recipe['boundaries'] if isinstance(b, dict))
+                reviewed = []
+                for row, pair in enumerate(pairs, 2):
+                    decision = decisions.get(pair)
+                    if decision and counts[pair] == recipe_counts[pair] == 1:
+                        reviewed.append(dict(before_row=row, decision=decision))
+                if reviewed:
+                    record['catalog_row_boundaries'] = reviewed
             spans = addressed_boundaries(listing['text'])
             if spans:
                 record['keep_addressed_rows'] = spans
@@ -422,7 +440,7 @@ def reader_inventory(data, projection):
             if numbered_basic_boundaries(text) or any(
                     statement.match(left) and statement.match(right) for left, right in zip(rows, rows[1:])
             ):
-                review = tables.get(output, {}).get(key, {}).get(i)
+                review = catalog.get('reviewed_tables', {}).get(key, {}).get(i)
                 if review and hashlib.sha256(text.encode()).hexdigest() == review['sha256']:
                     yield dict(**source, kind='reviewed-table', block=i, **review)
                 else:

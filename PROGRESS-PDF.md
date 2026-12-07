@@ -10362,3 +10362,12 @@ its own line. Header guards provide further examples in the restored
 C++ listings. Checked all 16 newly recognized boundaries in 11 exports
 against the neighboring directives. The inventory stores their row
 positions alongside the existing article, block and package references.
+
+Collection reader inventory, catalog-to-export boundary check. A unique
+two-row catalog match now identifies the corresponding newline by its
+one-based following row in the export. The 7,745-export audit located
+518 Keep and 152 Uncertain decisions in 485 listings. Of 19 C/C++ rows
+ending in a backslash, 17 have exact two-row Keep records. December 1992
+AUTO-PATH Listing 2 has an exact Uncertain record for the doubled
+backslash. June 1987 LONG_MSG has a Keep record covering the entire
+example, so its evidence remains in that longer catalog entry.
