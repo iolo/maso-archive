@@ -1336,6 +1336,22 @@
           "batch"
         ],
         "format": "txt"
+      },
+      "ini-example": {
+        "block": "cautions",
+        "prose_rows": [
+          7,
+          9
+        ],
+        "format": "bas"
+      },
+      "sg-example": {
+        "block": "proc11to16",
+        "prose_rows": [
+          7,
+          8
+        ],
+        "format": "bas"
       }
     },
     "0039": {
@@ -1526,5 +1542,19 @@
         "format": "pas"
       }
     }
+  },
+  "prose_example_items": {
+    "0034": [
+      "cautions",
+      "proc11to16"
+    ]
+  },
+  "mixed_prose_regions": {
+    "0034": [
+      "cautions",
+      "cautions-end",
+      "proc11to16",
+      "proc16-end"
+    ]
   }
 }

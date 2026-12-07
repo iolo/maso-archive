@@ -835,6 +835,14 @@
           "continuation_pattern": "[A-F0-9]{4}:(?: [A-F0-9]{2}){1,8}",
           "object_continuations": 66
         }
+      },
+      "sys-function-example": {
+        "block": "tableintro",
+        "prose_rows": [
+          3,
+          4
+        ],
+        "format": "bas"
       }
     },
     "0026": {
@@ -1469,6 +1477,14 @@
   "mixed_prose_regions": {
     "0032": [
       "rbref2"
+    ],
+    "0025": [
+      "tableintro"
+    ]
+  },
+  "prose_example_items": {
+    "0025": [
+      "tableintro"
     ]
   }
 }

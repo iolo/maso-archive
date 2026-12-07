@@ -7806,3 +7806,11 @@ August 1985 article 0002, figure 1. The jump table shows three
 three-byte JP instructions at 0000, 0003 and 0006. Keep both row
 boundaries and export the three data rows below the column headings.
 See the [restored figure](archive/scans/1985-08/restoration/whole-issue/articles/0002/reading.json).
+
+Five numbered BASIC examples recovered from restored prose and figure
+labels retain one statement row per printed line number. May 1985
+article 0027 pairs LOCATE and PRINT twice. September 1985 article 0018
+ends its PAINT example with the self-branch GOTO 30. January 1987
+article 0034 has separate INI and SG command examples, and February
+1987 article 0025 pairs its PAR assignment with a DEF FN declaration.
+The catalogs retain the source block and inclusive rows for each excerpt.
