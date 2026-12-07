@@ -7013,3 +7013,10 @@ for each generated DATA statement. The CMD examples distinguish
 submitted commands from their output with Return markers, and each
 quoted or unquoted search argument starts a separate CALL example.
 All 16 March reader outputs matched after regeneration.
+
+March 1987 article 0005, eight assembly listings. Keep the numbered
+rows in the three BASIC comment listings and the five assembler
+listings. In the two-part listing, line 23 ends with BEQ LOOP and
+line 24 starts at RET2. The checksum listing's object filename
+announcement has its own output row. All 16 March reader outputs
+matched after regeneration.

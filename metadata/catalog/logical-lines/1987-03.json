@@ -565,6 +565,13 @@
           1000,
           1440,
           10
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1000 ' ORG 0F300H\n1010 ' LOOP1: LD HL,4000H\n1020 ' LD A,(HL)\n1030 ' LD E,A\n1040 ' CALL SLOT\n1050 ' CALL 0014H\n1060 ' INC HL\n1070 ' BIT 7,H\n1080 ' JR Z,LOOP1\n1090 ' LD HL,1BC3H\n1100 ' LD (0FF02H),HL\n1110 ' LD A,0F3H\n1120 ' LD (0FF04H),A\n1130 ' PUSH HL\n1140 ' CALL SLOT\n1150 ' LD HL,4000H\n1160 ' CALL 0024H\n1170 ' LD A,0C3H\n1180 ' LD (4371H),A\n1190 ' LD HL,0F332H\n1200 ' LD (4372H),HL\n1210 ' POP HL\n1220 ' RET\n1230 ' PUSH AF\n1240 ' LD A,C\n1250 ' CP '.'\n1260 ' JR Z,RUN1\n1270 ' POP AF\n1280 ' CP C\n1290 ' JP NZ,4398H\n1300 ' JP 4374H\n1310 ' RUN1: LD A,(DE)\n1320 ' CP 80H\n1330 ' INC DE\n1340 ' JR C,RUN1\n1350 ' DEC DE\n1360 ' POP AF\n1370 ' JP 4374H\n1380 ' SLOT: LD A,(0FCC1H)\n1390 ' CP 80H\n1400 ' JR Z,LOOP2\n1410 ' LD A,2\n1420 ' RET\n1430 ' LOOP2: LD A,88H\n1440 ' RET",
+            "reason": "Each BASIC line number introduces a separate quoted assembly source row."
+          }
         ]
       },
       "e03-sr-dump": {
@@ -595,6 +602,13 @@
           10,
           25,
           1
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 '         ORG 0D000H\n11 '         LD  HL,CHECK\n12 '         LD  (0FDCDH),HL\n13 '         LD  A,0C3H\n14 '         LD  (0FDCCH),A\n15 '         RET\n16 ' CHECK:  PUSH HL\n17 '         PUSH AF\n18 '         LD  A,(0FCABH)\n19 '         LD  HL,0FCACH\n20 '         AND (HL)\n21 '         CPL\n22 '         LD  (0FCADH),A\n23 '         POP AF\n24 '         POP HL\n25 '         RET",
+            "reason": "Each BASIC line number introduces a separate quoted assembly source row."
+          }
         ]
       },
       "e05-rc-loader": {
@@ -612,6 +626,13 @@
           100,
           540,
           10
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 ' ORG 0D000H\n110 ' LD A,0C3H\n120 ' LD (0FDA9H),A\n130 ' LD (0FF11H),A\n140 ' LD HL,0D015H\n150 ' LD (0FDAAH),H\n160 ' LD HL,0D041H\n170 ' LD (0FF12H),H\n180 ' RET\n190 ' LD A,(0FBECH)\n200 ' CP 191\n210 ' JR NZ,L1\n220 ' LD HL,0D055H\n230 ' LOOP: LD A,(HL)\n240 ' OR A\n250 ' RET Z\n260 ' CALL 00A2H\n270 ' INC HL\n280 ' JR LOOP\n290 ' L1: LD A,(0FBEBH)\n300 ' CP 253\n310 ' RET NZ\n320 ' LD A,(0FBE9H)\n330 ' CP 191\n340 ' RET NZ\n350 ' LD A,(0F3DCH)\n360 ' LD L,A\n370 ' CALL 25F6H\n380 ' LD H,01H\n390 ' CALL 00C6H\n400 ' RET\n410 ' EX AF,AF'\n420 ' EXX\n430 ' LD HL,0F55EH\n440 ' LD DE,0D055H\n450 ' LOOP1: LD A,(HL)\n460 ' OR A\n470 ' LD (DE),A\n480 ' JR Z,RETURN\n490 ' INC HL\n500 ' INC DE\n510 ' JR LOOP1\n520 ' RETURN:EXX\n530 ' EX AF,AF'\n540 ' RET",
+            "reason": "Each BASIC line number introduces a separate quoted assembly source row."
+          }
         ]
       },
       "e06-bf-loader": {
@@ -664,7 +685,14 @@
           "step": 1,
           "rows": 36,
           "keep_blank_rows": true
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0300:           1        ORG $300\n0300:A9 4C      2 AMPER  LDA #$4C\n0302:8D F5 03   3        STA $3F5\n0305:A9 10      4        LDA #$10\n0307:8D F6 03   5        STA $3F6\n030A:A9 03      6        LDA #$03\n030C:8D F7 03   7        STA $3F7\n030F:60         8        RTS\n0310:20 46 E7   9        JSR $E746\n0313:A5 A1     10        LDA $A1\n0315:8D 2C 03  11        STA CMP+1\n0318:20 4C E7  12        JSR $E74C\n031B:A5 A1     13        LDA $A1\n031D:8D 3B 03  14        STA CNGE+1\n0320:A5 B8     15 TSAVE  LDA $B8\n0322:48        16        PHA\n0323:A5 B9     17        LDA $B9\n0325:48        18        PHA\n0326:20 41 D9  19        JSR $D941\n0329:A0 05     20        LDY #$05\n032B:A2 41     21 CMP    LDX #$41\n032D:86 0D     22        STX $0D\n032F:A9 00     23        LDA #$0\n0331:85 0E     24        STA $0E\n0333:20 AE D9  25        JSR $D9AE\n0336:C9 00     26        CMP #$00\n0338:F0 07     27        BEQ TLOAD\n033A:A9 08     28 CNGE   LDA #$08\n033C:91 B8     29        STA ($B8),Y\n033E:C8        30        INY\n033F:B0 EA     31        BCS CMP\n0341:68        32 TLOAD  PLA\n0342:85 B9     33        STA $B9\n0344:68        34        PLA\n0345:85 B8     35        STA $B8\n0347:4C A3 D9  36        JMP $D9A3",
+            "reason": "Printed source line numbers distinguish instructions, labels and directives."
+          }
+        ]
       },
       "e08-er-loader": {
         "items": [
@@ -723,7 +751,14 @@
           "step": 1,
           "rows": 34,
           "keep_blank_rows": true
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "009B:          1 REALEU3   EQU $9B\n00FC:          2 CHECKSUM  EQU $FC\n00FE:          3 POINTER   EQU $FE\nED24:          4 LINOUT    EQU $ED24\nFDDA:          5 PRBYTE    EQU $FDDA\nFDED:          6 COUT      EQU $FDED\n----- NEXT OBJECT FILE NAME IS LIST CHECKSUM.OBJ0\n0300:          7           ORG $300\n0300:48        8           PHA\n0301:A5 9B     9           LDA REALEU3\n0303:85 FE    10           STA POINTER\n0305:A5 9C    11           LDA REALEU3+1\n0307:85 FF    12           STA POINTER+1\n0309:A9 00    13           LDA #$00\n030B:85 FC    14           STA CHECKSUM\n030D:A0 03    15           LDY #$03\n030F:C8       16 LOOP      INY\n0310:B1 FE    17           LDA (POINTER),Y\n0312:C9 B2    18           CMP #$B2\n0314:F0 0F    19           BEQ END\n0316:C9 00    20           CMP #$00\n0318:F0 0B    21           BEQ END\n031A:18       22           CLC\n031B:65 FC    23           ADC CHECKSUM\n031D:6A       24           ROR A\n031E:6A       25           ROR A\n031F:6A       26           ROR A\n0320:85 FC    27           STA CHECKSUM\n0322:4C 0F 03 28           JMP LOOP\n0325:A5 FC    29 END       LDA CHECKSUM\n0327:20 DA FD 30           JSR PRBYTE\n032A:A9 AD    31           LDA #$AD\n032C:20 ED FD 32           JSR COUT\n032F:68       33           PLA\n0330:4C 24 ED 34           JMP LINOUT",
+            "reason": "Printed source line numbers distinguish instructions, labels and directives. The object filename announcement occupies a separate assembler-output row."
+          }
+        ]
       },
       "e12-th-loader": {
         "items": [
@@ -781,7 +816,14 @@
           "step": 1,
           "rows": 45,
           "keep_blank_rows": true
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "4003:          1       ORG $4003\n0000:          2       OBJ $4003\n4003:A9 0F     3 RES   LDA #>KEY\n4005:85 38     4       STA $38\n4007:A9 40     5       LDA #<KEY\n4009:85 39     6       STA $39\n400B:4C BF 9D  7       JMP $9DBF\n400E:EA        8       NOP\n400F:20 1B FD  9 KEY   JSR $FD1B\n4012:C9 81    10       CMP #$81\n4014:F0 05    11       BEQ ESC\n4016:C9 91    12       CMP #$91\n4018:F0 1E    13       BEQ RET\n401A:60       14       RTS\n401B:84 4A    15 ESC   STY $4A\n401D:86 4B    16       STX $4B\n401F:BA       17       TSX\n4020:86 4C    18       STX $4C\n4022:A9 50    19       LDA #$50\n4024:8D 47 40 20       STA LOOP1+2\n4027:A0 00    21       LDY #$00\n4029:8C 44 40 22       STY LOOP+2\n402C:F0 14    23       BEQ LOOP\n\n402E:A6 4C    24 RET2  LDX $4C\n4030:9A       25       TXS\n4031:A6 4B    26       LDX $4B\n4033:A4 4A    27       LDY $4A\n4035:4C 0F 40 28       JMP KEY\n4038:A9 50    29 RET   LDA #$50\n403A:8D 44 40 30       STA LOOP+2\n403D:A0 00    31       LDY #$00\n403F:8C 47 40 32       STY LOOP1+2\n4042:B9 00 00 33 LOOP  LDA $0000,Y\n4045:99 00 50 34 LOOP1 STA $5000,Y\n4048:C8       35       INY\n4049:D0 F7    36       BNE LOOP\n404B:EE 44 40 37       INC LOOP+2\n404E:EE 47 40 38       INC LOOP1+2\n4051:AD 47 40 39       LDA LOOP1+2\n4054:C9 70    40       CMP #$70\n4056:F0 06    41       BEQ WARM\n4058:C9 20    42       CMP #$20\n405A:D0 E6    43       BNE LOOP\n405C:F0 D0    44       BEQ RET2\n405E:4C 03 E0 45 WARM  JMP $E003",
+            "reason": "Printed source line numbers distinguish instructions, labels and directives. Line 23 ends with BEQ LOOP and the next block starts with line 24 at RET2."
+          }
+        ]
       },
       "e14-gn-loader": {
         "items": [
@@ -914,7 +956,14 @@
           "step": 1,
           "rows": 19,
           "keep_blank_rows": true
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": " 1         ORG $BCDF\n 2 FILMART EQU $A6A8\n 3 POSTROT3 EQU $A5F2\n 4 DOPTFLG EQU $AA65    ;DOS CMD OPTION FLAG\n 5 DOPTR   EQU $AA6E    ;'R' OPTION VALUE\n 6 DOPTR1  EQU $AA6F\n 7 DOPTA   EQU $AA72    ;'A' OPTION VALUE\n 8 DOPTA1  EQU $AA73\n 9 *\n10         JSR FILMART  ;CALL 'POSITION' FILE MANAGER.\n11         LDA DOPTFLG\n12         AND #$01\n13         BEQ RETURN   ;IF 'A' DOESN'T EXIST,RETURN\n14         LDA DOPTA\n15         STA DOPTR    ;SHIFT 'A' TO 'R' TO SIMULATE\n16         LDA DOPTA1   ;'POSITION' CMD IN SEQUENTIAL.\n17         STA DOPTR1\n18         JSR POSTROT3 ;READ OFF RECORDS.\n19 RETURN  RTS",
+            "reason": "Printed source line numbers distinguish instructions, labels and directives. Lines 15 and 16 each carry an instruction even though their side comments form one sentence."
+          }
+        ]
       },
       "e16-cc-loader": {
         "items": [
@@ -1023,7 +1072,14 @@
           "step": 10,
           "rows": 33,
           "keep_blank_rows": true
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100: 0887 =           PRT    EQU 00887H\n110: F800                    ORG 0F800H\n120: F800 F5                 PUSH AF\n130: F801 E5                 PUSH HL\n140: F802 C5                 PUSH BC\n150: F803 D5                 PUSH DE\n160: F804 210000             LD HL,00H\n170: F807 1E40               LD E,64\n180: F809 0620        LOOP1: LD B,32\n190: F80B C5          LOOP2: PUSH BC\n200: F80C E5                 PUSH HL\n210: F80D C1                 POP BC\n220: F80E ED78               IN A,(C)\n230: F810 D9                 EXX\n240: F811 CD8708             CALL PRT\n250: F814 D9                 EXX\n260: F815 23                 INC HL\n270: F816 C1                 POP BC\n280: F817 10F2               DJNZ LOOP2\n290: F819 D9                 EXX\n300: F81A 3E0D               LD A,0DH\n310: F81C CD8708             CALL PRT\n320: F81F 3E0A               LD A,0AH\n330: F821 CD8708             CALL PRT\n340: F824 D9                 EXX\n350: F825 1D                 DEC E\n360: F826 20E1               JR NZ,LOOP1\n370: F828 D1                 POP DE\n380: F829 C1                 POP BC\n390: F82A E1                 POP HL\n400: F82B F1                 POP AF\n410: F82C C9                 RET\n420: F82D                    END",
+            "reason": "Printed source line numbers distinguish instructions, labels and directives."
+          }
+        ]
       },
       "find-pro": {
         "block": "e06-bf-lower",
