@@ -420,7 +420,7 @@ def scan_assembly_source(text, layout):
             continuations += 1
             continue
         prefix = re.match(layout['prefix'], row)
-        ordinal = layout['first'] + len(statements)
+        ordinal = layout['first'] + len(statements) * layout.get('step', 1)
         if prefix is None or int(prefix['ordinal']) != ordinal:
             raise ValueError(f'Unexpected assembly columns at ordinal {ordinal}: {row}')
         start = layout.get('source_column', prefix.end())
@@ -449,7 +449,21 @@ def export_reading_items(plan, output, reader):
             raise ValueError(f'{key}: incomplete mapped code coverage')
         entries = []
         for group, spec in groups.items():
-            if 'excerpt' in spec:
+            if 'figure_rows' in spec:
+                ids = [spec['caption']]
+                items = reading['items']
+                position, = (i for i, item in enumerate(items) if item['id'] == spec['caption']
+                             and item['kind'] == 'caption')
+                figure = items[position + 1]
+                if figure['kind'] != 'figure' or figure['region_ids'] != [spec['region']]:
+                    raise ValueError(f'{key}/{group}: figure differs from caption reference')
+                region, = (r for r in mapping['regions'] if r['id'] == spec['region'])
+                page, = (p for p in mapping['pages'] if p['source_index'] == region['source_index'])
+                image = page['image']
+                if hashlib.sha256((ROOT / image['path']).read_bytes()).hexdigest() != image['sha256']:
+                    raise ValueError(f'{key}/{group}: figure source page changed')
+                text = '\n'.join(spec['figure_rows']) + '\n'
+            elif 'excerpt' in spec:
                 ids = [spec['block']]
                 excerpt = spec['excerpt']
                 if not excerpt or prose[spec['block']].count(excerpt) != 1:

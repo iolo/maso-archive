@@ -103,3 +103,16 @@ The input guide includes both nine-line bell examples, the Apple and SPC
 dumps and the MSX BASIC monitor. All 70 December downloads matched their
 reader text. The MSX feature and the program-protection article still
 require review, including the latter's image-only listings 6 and 7.
+
+### MSX feature and program protection
+
+The MSX feature adds 15 downloads, including five tutorial assembly
+listings and the 818-row BIOS listing. Table 4 keeps its two BASIC lines,
+the RUN command, output and prompt in a transcript. Article 0047 adds
+seven downloads. On page 39, listing 6 shows the visible REM line with
+seven stars before LIST and the printed control-character notation.
+Listing 7 records its five addressed byte rows, including seven 08 bytes
+and the sequence 0D 0D 04. Each facsimile transcript is anchored at its
+own caption and checked against its mapped source page hash. All 92
+December exports matched the reader projection. Browser clipboard
+verification and the embedded-example sweep remain.

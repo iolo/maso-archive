@@ -3,6 +3,140 @@
   "source": "scans",
   "layout": "reading-items",
   "articles": {
+    "0002": {
+      "table-4": {
+        "items": [
+          "t04-1"
+        ],
+        "format": "txt"
+      },
+      "table-11": {
+        "items": [
+          "t11-1"
+        ],
+        "format": "bas"
+      },
+      "table-12": {
+        "items": [
+          "t12-1"
+        ],
+        "format": "bas"
+      },
+      "table-13": {
+        "items": [
+          "t13-1"
+        ],
+        "format": "bas"
+      },
+      "table-14": {
+        "items": [
+          "t14-1"
+        ],
+        "format": "bas"
+      },
+      "table-15": {
+        "items": [
+          "t15-1"
+        ],
+        "format": "bas"
+      },
+      "table-16": {
+        "items": [
+          "t16-1"
+        ],
+        "format": "txt"
+      },
+      "table-17": {
+        "items": [
+          "t17-1"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "first": 1000,
+          "step": 10,
+          "rows": 31,
+          "prefix": "(?P<ordinal>\\d{4})[ 0-9A-F]{13}",
+          "source_column": 17
+        }
+      },
+      "table-18": {
+        "items": [
+          "t18-a-1"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "first": 1000,
+          "step": 10,
+          "rows": 95,
+          "prefix": "(?P<ordinal>\\d{4})[ 0-9A-F]{13}",
+          "source_column": 17
+        }
+      },
+      "table-19": {
+        "items": [
+          "t19-1"
+        ],
+        "format": "txt"
+      },
+      "table-21": {
+        "items": [
+          "t21-1"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "first": 1000,
+          "step": 10,
+          "rows": 32,
+          "prefix": "(?P<ordinal>\\d{4})[ 0-9A-F]{13}",
+          "source_column": 17
+        }
+      },
+      "table-22": {
+        "items": [
+          "t22-1"
+        ],
+        "format": "bas"
+      },
+      "table-23": {
+        "items": [
+          "t23-a-1"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "first": 1000,
+          "step": 10,
+          "rows": 71,
+          "prefix": "(?P<ordinal>\\d{4})[ 0-9A-F]{13}",
+          "source_column": 17
+        }
+      },
+      "table-25": {
+        "items": [
+          "t25-1"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "first": 1000,
+          "step": 10,
+          "rows": 17,
+          "prefix": "(?P<ordinal>\\d{4})[ 0-9A-F]{13}",
+          "source_column": 17
+        }
+      },
+      "bios-vdp": {
+        "items": [
+          "bios87-1"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "first": 1,
+          "step": 1,
+          "rows": 818,
+          "prefix": "(?=[ ]*(?P<ordinal>\\d+) )[ 0-9A-F='*]{22}",
+          "source_column": 22
+        }
+      }
+    },
     "0010": {
       "animation": {
         "items": [
@@ -458,6 +592,58 @@
       "block-dump": {
         "items": [
           "hex128a-1"
+        ],
+        "format": "txt"
+      }
+    },
+    "0047": {
+      "listing-1": {
+        "items": [
+          "list1a-1"
+        ],
+        "format": "bas"
+      },
+      "listing-2": {
+        "items": [
+          "list2-1"
+        ],
+        "format": "bas"
+      },
+      "listing-3": {
+        "items": [
+          "list3-1"
+        ],
+        "format": "txt"
+      },
+      "listing-4": {
+        "items": [
+          "list4-1"
+        ],
+        "format": "bas"
+      },
+      "listing-5": {
+        "items": [
+          "list5-1"
+        ],
+        "format": "bas"
+      },
+      "listing-6": {
+        "caption": "c6-1",
+        "region": "list6-source",
+        "figure_rows": [
+          "1 REM *******LIST PROTECTION !**dFP"
+        ],
+        "format": "txt"
+      },
+      "listing-7": {
+        "caption": "c7-1",
+        "region": "list7-source",
+        "figure_rows": [
+          "0800- 00 24 08 01 00 B2 08 08",
+          "0808- 08 08 08 08 08 4C 49 53",
+          "0810- 54 20 50 52 4F 54 45 43",
+          "0818- 54 49 4F 4E 20 21 0D 0D",
+          "0820- 04 46 50 00"
         ],
         "format": "txt"
       }
