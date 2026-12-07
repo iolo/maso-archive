@@ -156,7 +156,7 @@ MOS6502_ROW = re.compile(
 # Match directives with complete operands on one source row.
 CPP_COMPLETE_DIRECTIVE = re.compile(
     r'[ \t]*#[ \t]*(?:include[ \t]*(?:<[^<>\\]+(?:\\[^<>\\]+)*>|"[^"\\]+(?:\\[^"\\]+)*")|'
-    r'(?:undef|ifdef|ifndef)[ \t]+[A-Za-z_][A-Za-z0-9_]*|else|endif|'
+    r'(?:define|undef|ifdef|ifndef|if)[ \t]+[A-Za-z_][A-Za-z0-9_]*|else|endif|'
     r'define[ \t]+[A-Za-z_]\w*[ \t]+(?:[+-]?(?:0[xX][0-9A-Fa-f]+|[0-9]+)[uUlL]*|'
     r'[A-Za-z_][A-Za-z0-9_]*|"(?:[^"\\]|\\.)*"|'
     r"'(?:[^'\\]|\\(?:[0-7]{1,3}|.))'))"

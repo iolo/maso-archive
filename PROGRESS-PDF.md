@@ -10354,3 +10354,11 @@ also recognizes printed type declarations, OPEN and spaced GO TO.
 Compared the positions across 7,745 exports and found 359 additional
 statement boundaries in 17 Fortran listings across 12 volumes, with
 all previously recorded statement boundaries retained.
+
+C preprocessor boundary review, December 1992 through July 1995.
+The December 1992 and March 1993 stdio examples put an empty
+#define _Cdecl between #if __STDC__ and #else. Each directive needs
+its own line. Header guards provide further examples in the restored
+C++ listings. Checked all 15 newly recognized boundaries in 11 exports
+against the neighboring directives. The inventory stores their row
+positions alongside the existing article, block and package references.
