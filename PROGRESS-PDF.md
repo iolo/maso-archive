@@ -8132,3 +8132,13 @@ messages and PRINTFLOGO. Four continue argument lists after a closed
 format string. All nine retain the backslash immediately before the
 newline. No backslash in these exports had trailing horizontal whitespace
 that would prevent splicing. This check covers explicit continuations.
+
+Collection preprocessor boundary check on the rebuilt paper reader.
+Checked 604 rows beginning with a #define directive across all export
+formats. The explicit continuations are LONG_MSG (June 1987 article
+0008) and PRINTFLOGO (December 1992 article 0026). Both have a single
+continuation row. In September 1991 article 0017, the apparent trailing
+operators on KEYEXCEPT through ENABLE are empty // comments. Each
+following row starts a new directive, as recorded in the menu header.
+Also checked all 492 include rows beginning a quoted or angle-bracket
+header name. Each has a closing delimiter on the same row.
