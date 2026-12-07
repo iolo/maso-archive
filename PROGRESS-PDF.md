@@ -6678,3 +6678,9 @@ Keep the separate commands, responses, instructions and addressed
 dump rows. The DDT exit and subsequent SAVE use different prompts.
 In the second DMA example a blank row separates memory entry from
 the run command. All 22 January reader article projections matched.
+
+January 1985 articles 0001, 0020, 0024, 0027 and 0028, seven assembler
+printouts. Keep the consecutive numbered statement rows, including
+comments and directives without object bytes. GP80M has a separate
+column heading before statement 1. All 22 January reader projections
+regenerated exactly.
