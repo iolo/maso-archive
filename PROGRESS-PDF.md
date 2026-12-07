@@ -5242,3 +5242,11 @@ The one-shape and two-shape tables have one row per relative address,
 including across the archived block divisions. Spaces within addresses
 and arrows in value cells belong to the restored text and are preserved
 in both exports. See the [shape tables](archive/pdf/1984-08/restoration/whole-issue/articles/0019/article.json).
+
+October 1984 article 0008, Invader 84, printed page 53. Join the two
+physical rows of line 2870. The right panel ends the first row at
+`+ 8` and starts the next with `) = 2 THEN 3280`. The next numbered
+statement is 2880. The export joins before the closing parenthesis and
+retains the printed expression, including both opening parentheses.
+The two original rows and the panel digest remain in the
+[October listing catalog](metadata/catalog/logical-lines/1984-10.json).
