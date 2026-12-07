@@ -3,6 +3,93 @@
   "source": "scans",
   "layout": "reading-items",
   "articles": {
+    "0001": {
+      "source": {
+        "items": [
+          "source-a-1",
+          "source-b-1",
+          "source-c-1",
+          "source-d-1",
+          "source-e-1",
+          "source-f-1",
+          "source-g-1",
+          "source-h-1",
+          "source-i-1",
+          "source-j-1"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "first": 0,
+          "rows": 420,
+          "prefix": "(?P<ordinal>\\d{4}) [0-9A-F]{4}(?: [0-9A-F]{2,8}(?= |$))?",
+          "source_column": 19
+        },
+        "omit_rows": [
+          "LNUM ADRS OBJECT   SOURCE STATEMENT"
+        ]
+      },
+      "session": {
+        "items": [
+          "session-1"
+        ],
+        "format": "txt"
+      },
+      "demo3": {
+        "items": [
+          "demo3-1"
+        ],
+        "format": "bas"
+      },
+      "output3": {
+        "items": [
+          "output3-1"
+        ],
+        "format": "txt"
+      },
+      "demo4": {
+        "items": [
+          "demo4-1"
+        ],
+        "format": "bas"
+      },
+      "output4": {
+        "items": [
+          "output4-1"
+        ],
+        "format": "txt"
+      },
+      "demo5": {
+        "items": [
+          "demo5-1"
+        ],
+        "format": "bas"
+      },
+      "output5": {
+        "items": [
+          "output5-a-1",
+          "output5-b-1"
+        ],
+        "format": "txt"
+      },
+      "demo6": {
+        "items": [
+          "demo6-1"
+        ],
+        "format": "bas"
+      },
+      "output6": {
+        "items": [
+          "output6-1"
+        ],
+        "format": "txt"
+      },
+      "demo7": {
+        "items": [
+          "demo7-1"
+        ],
+        "format": "bas"
+      }
+    },
     "0007": {
       "before": {
         "items": [
@@ -75,6 +162,24 @@
         "items": [
           "listing-left-1",
           "listing-right-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0020": {
+      "apple-sprint": {
+        "items": [
+          "list46a-1",
+          "list46b-1",
+          "list47a-1",
+          "list47b-1",
+          "list48a-1",
+          "list48b-1",
+          "list49a-1",
+          "list49b-1",
+          "list50a-1",
+          "list50b-1",
+          "list51a-1"
         ],
         "format": "bas"
       }
@@ -199,6 +304,41 @@
       "fourth": {
         "items": [
           "fourth-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0025": {
+      "example": {
+        "items": [
+          "example-1"
+        ],
+        "format": "bas"
+      },
+      "asm": {
+        "items": [
+          "asm-start-1",
+          "asm-left-1",
+          "asm-right-1"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "first": 0,
+          "rows": 108,
+          "prefix": "(?P<ordinal>\\d{4}) [0-9A-F]{4}(?: [0-9A-F]{2,8}(?= |$))? *"
+        }
+      },
+      "test": {
+        "items": [
+          "test-start-1",
+          "test-end-1"
+        ],
+        "format": "bas"
+      },
+      "maze": {
+        "items": [
+          "maze-start-1",
+          "maze-end-1"
         ],
         "format": "bas"
       }
@@ -352,6 +492,44 @@
         ]
       }
     },
+    "0039": {
+      "source": {
+        "items": [
+          "source-a-1",
+          "source-b-1",
+          "source-c-1",
+          "source-d-1",
+          "source-e-1",
+          "source-f-1",
+          "source-g-1",
+          "source-h-1",
+          "source-i-1"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "first": 0,
+          "rows": 353,
+          "prefix": "(?P<ordinal>\\d{4}) [0-9A-F]{4}(?: [0-9A-F]{2,8}(?= |$))?",
+          "source_column": 19,
+          "object_continuations": 10
+        }
+      },
+      "font": {
+        "items": [
+          "font-a-1",
+          "font-b-1",
+          "font-c-1"
+        ],
+        "format": "txt"
+      },
+      "demo": {
+        "items": [
+          "demo-a-1",
+          "demo-b-1"
+        ],
+        "format": "bas"
+      }
+    },
     "0041": {
       "menu": {
         "items": [
@@ -425,6 +603,78 @@
           "program201-1"
         ],
         "format": "bas"
+      }
+    },
+    "0044": {
+      "hex": {
+        "items": [
+          "hex-204-left-1",
+          "hex-204-right-1",
+          "hex-205-left-1",
+          "hex-205-right-1",
+          "hex-206-left-1",
+          "hex-206-right-1",
+          "hex-207-left-1",
+          "hex-207-right-1",
+          "hex-208-left-1",
+          "hex-208-right-1",
+          "hex-209-left-1",
+          "hex-209-right-1",
+          "hex-210-left-1",
+          "hex-210-right-1",
+          "hex-211-left-1",
+          "hex-211-right-1",
+          "hex-212-left-1",
+          "hex-212-right-1",
+          "hex-213-left-1",
+          "hex-213-right-1",
+          "hex-214-left-1",
+          "hex-214-right-1",
+          "hex-215-left-1",
+          "hex-215-right-1",
+          "hex-216-left-1",
+          "hex-216-right-1",
+          "hex-217-left-1",
+          "hex-217-right-1",
+          "hex-218-left-1",
+          "hex-218-right-1",
+          "hex-219-left-1",
+          "hex-219-right-1",
+          "hex-220-left-1",
+          "hex-220-right-1"
+        ],
+        "format": "txt"
+      }
+    },
+    "0045": {
+      "max": {
+        "items": [
+          "max-a-1",
+          "max-b-1"
+        ],
+        "format": "txt"
+      },
+      "basic": {
+        "items": [
+          "basic-a-1",
+          "basic-b-1",
+          "basic-c-1",
+          "basic-d-1",
+          "basic-e-1",
+          "basic-f-1",
+          "basic-g-1",
+          "basic-h-1",
+          "basic-i-1"
+        ],
+        "format": "bas"
+      },
+      "char": {
+        "items": [
+          "char-a-1",
+          "char-b-1",
+          "char-c-1"
+        ],
+        "format": "txt"
       }
     },
     "0046": {

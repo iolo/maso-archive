@@ -101,3 +101,16 @@ Question 21 has two programs that both begin at line 10. Each can
 be copied separately. Concatenating each panel's exports in order
 reproduced its full archived reading item byte for byte. All 153
 April downloads matched their generated reader text.
+
+### SPC-1000 IOCS, Apple Sprint, POINT, 42-column display and games
+
+Six articles add 23 downloads. The SPC-1000 IOCS source retains 420
+assembly statements, alongside separate BASIC demonstrations and monitor
+output. POINT retains 108 assembly statements. The 42-column utility
+retains 353, including the string definition whose object bytes continue
+at the start of the next column. All ten object-only rows remain in
+the print transcription. Apple Sprint's eleven panels yield 311 BASIC
+lines. The nine BASIC panels of 소년 007 yield 296 lines. Every BASIC
+program in this batch has increasing line numbers. The 엑스리온 dump
+keeps its addressed rows and the printed gaps in its address sequence.
+All 176 April exports matched the generated reader text byte for byte.
