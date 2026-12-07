@@ -8209,3 +8209,9 @@ recognizes assignments to Hangul variable names. It records one Keep
 span across all seven numbered rows, including the score, average and
 name assignments. Verified that a Hangul name without an assignment
 does not qualify by itself and reran the collection reader audit.
+
+April 1984 article 0024 and June 1984 article 0011, paired Korean and
+English BASIC programs. Compared numbered rows in the multiplication
+table and two games. The boundary audit now recognizes fifteen printed
+Korean commands, including 설명, 쓰기, 다녀오기 and 돌아감. Checked the
+command delimiter and reran the collection reader audit.

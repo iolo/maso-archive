@@ -267,3 +267,8 @@ Numbered BASIC assignments can also start with a Hangul variable name.
 In September 1984 article 0032, Listing 1, the numeric assignments and
 the string assignment to 성명$ continue the numbered sequence through
 line 70. Require the same equals sign and value as for ASCII names.
+
+The paired Korean and English BASIC examples in April and June 1984
+also establish Korean statement starts. Recognize the printed command
+as a whole word before whitespace, a colon or the end of the row.
+The increasing line-number condition still applies.
