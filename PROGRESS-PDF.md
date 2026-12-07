@@ -7246,3 +7246,9 @@ boundaries. The return-address arrows mark distinct end statements.
 In article 0014 a blank separates each main instruction sequence
 from the annotated routine at 1849. All 22 September reader outputs
 matched after regeneration.
+
+September 1987 article 0025, five Pascal graphics demonstrations.
+Keep 209 boundaries. PLOTDEMO and LINEDEMO both put t on its own
+declaration row before x,y. The ASCII table uses one CASE row per
+control character and space. Both passes of GRAPH repeat the same
+indented axis loops. All 22 September reader outputs matched.

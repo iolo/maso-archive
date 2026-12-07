@@ -1496,35 +1496,70 @@
           "panel5"
         ],
         "format": "pas",
-        "basename": "WRMODE"
+        "basename": "WRMODE",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "PROGRAM WRITE_MODE;\n  var\n    x,y : integer;\n(*$I VIDEXGR *)\nbegin (* main *)\n  clrscr;\n  mode := overlap;\n  for x := 25 to 55\n    do plot(x,20);\n  for y := 20 to 50\n    do plot(55,y);\n  for x := 55 downto 25\n    do plot(x,50);\n  for y := 50 downto 20\n    do plot(25,y);\n  for x := 15 to 25\n    do for y := 20 to 50\n      do plot(x*2,y);\n  for x := 0 to 5\n    do for y := x to 71-x\n      do begin\n        plot(y,x);\n        plot(x,71-y);\n        plot(71-y,71-x);\n        plot(71-x,y)\n      end;\n  mode := overlap;\n  for x := 79 downto 0\n    do plot(x,28);\n  gotoxy(65,9); writeln('Overlap mode');\n  mode := erase;\n  for x := 0 to 79\n    do plot(x,36);\n  gotoxy(66,12); writeln('Erase mode');\n  mode := complement;\n  for x := 79 downto 0\n    do plot(x,43);\n  gotoxy(64,14); writeln('Complement mode');\nend.",
+            "reason": "Each FOR header precedes an indented DO body. Nested loops contain separate plot calls."
+          }
+        ]
       },
       "panel6a": {
         "items": [
           "panel6a"
         ],
         "format": "pas",
-        "basename": "PLOTDEMO"
+        "basename": "PLOTDEMO",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "PROGRAM PLOT_DEMO;\n  var\n    t,\n    x,y : integer;\n(*$I VIDEXGR *)\nbegin (* main *)\n  clrscr;\n  cursor(0,10,1);\n  gotoxy(28,12);\n  writeln('Plot demo.');\n  mode := overlap;\n  for t := 0 to 120\n    do begin\n      x := round(20 * sin(t / 60 * 3.141592)) + 32;\n      y := round(20 * cos(t / 60 * 3.141592)) + 32;\n      plot(x,y)\n    end;\n  gotoxy(28,10); write('o        o');\n  gotoxy(32,14); write('\\/');\nend.",
+            "reason": "The declaration puts t on its own row before x,y, matching LINE_DEMO. The sine and cosine assignments each precede the plot call."
+          }
+        ]
       },
       "panel7": {
         "items": [
           "panel7"
         ],
         "format": "pas",
-        "basename": "LINEDEMO"
+        "basename": "LINEDEMO",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "PROGRAM LINE_DEMO;\n  var\n    t,\n    x,y : integer;\n(*$I VIDEXGR *)\nbegin (* main *)\n  clrscr;\n  mode := complement;\n  gotoxy(30,13); write('Line / Complement demo.');\n  for y := 0 to 4\n    do begin\n      x := y*4;\n      line(x,x,79-x,x);\n      line(79-x,x,79-x,71-x);\n      line(79-x,71-x,x,71-x);\n      line(x,71-x,x,x)\n    end;\n  gotoxy(30,13); write('Complement demo.');\n  delay(1000);\n  clrscr;\n  for x:=0 to 79\n    do line(0,0,x,71);\n  for y:=71 downto 0 ,\n    do line(0,0,79,y);\nend.",
+            "reason": "The declaration splits t from x,y exactly as in PLOT_DEMO. Each of the four line calls draws one side."
+          }
+        ]
       },
       "panel8a": {
         "items": [
           "panel8a"
         ],
         "format": "pas",
-        "basename": "ASCII"
+        "basename": "ASCII",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "PROGRAM ASCII_TABLE;\n  var\n    x,y,i : integer;\n(*$I VIDEXGR *)\nbegin\n  clrscr;\n  gotoxy(13,10);\n  writeln('This is an example program using line font.');\n  box(8,9,60,11); delay(1000);\n  clrscr;\n  gotoxy(30,1); writeln(' * ASCII CODE *');\n  box(1,2,80,24);\n  for y := 1 to 10\n    do hline(1,158,y*2+2);\n  for x := 0 to 12\n    do vline(3,46,x*5+14);\n  for y := 0 to 9\n    do begin\n      gotoxy(8,y*2+5);\n      writeln(y);\n    end;\n  for x := 0 to 12\n    do begin\n      gotoxy(x*5+17,3);\n      writeln(x);\n    end;\n  gotoxy(2,3); write(' ONES \\ DEC');\n  for x := 0 to 12\n    do for y := 0 to 9\n      do begin\n        gotoxy(x*5+16,y*2+5);\n        case x*10 + y of\n          0 : write('NUL');\n          1 : write('SOH');\n          2 : write('STX');\n          3 : write('ETX');\n          4 : write('EOT');\n          5 : write('ENQ');\n          6 : write('ACK');\n          7 : write('BEL');\n          8 : write('BS');\n          9 : write('HT');\n          10 : write('LF');\n          11 : write('VT');\n          12 : write('FF');\n          13 : write('CR');\n          14 : write('SO');\n          15 : write('SI');\n          16 : write('DLE');\n          17 : write('DC1');\n          18 : write('DC2');\n          19 : write('DC3');\n          20 : write('DC4');\n          21 : write('NAK');\n          22 : write('SYN');\n          23 : write('ETB');\n          24 : write('CAN');\n          25 : write('EM');\n          26 : write('SUB');\n          27 : write('ESC');\n          28 : write('FS');\n          29 : write('GS');\n          30 : write('RS');\n          31 : write('US');\n          32 : write('SP')\n          else begin\n            gotoxy(x*5+17,y*2+5);\n            write(chr(x*10+y))\n          end (* of else *)\n        end (* of case *)\n      end; (* of for *)\nend.",
+            "reason": "The CASE labels 0 through 32 each introduce one output statement. Indentation separates the nested loops and their bodies."
+          }
+        ]
       },
       "panel9a": {
         "items": [
           "panel9a"
         ],
         "format": "pas",
-        "basename": "GRAPH"
+        "basename": "GRAPH",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "PROGRAM GRAPH;\n  var\n    x,y : integer;\n    data : array [1..12] of integer;\n(*$I VIDEXGR *)\nbegin (* main *)\n  for x := 1 to 12\n    do data[x] := RANDOM(54);\n  cursor(0,10,1);\n  clrscr;\n  mode := overlap;\n  gotoxy(30,1); writeln('---*  SALE  *---');\n  hline(50,96,2);\n  vline(4,42,4);\n  hline(7,157,22);\n  for y := 0 to 9\n    do begin\n      hline(5,7,22-y*2);\n      gotoxy(1,22-y*2);\n      write(y*6)\n    end;\n  gotoxy(8,3); write('Sale [million]');\n  for x := 1 to 12\n    do begin\n      vline(43,43,2+x*6);\n      gotoxy(3+x*6,23);\n      write(x);\n    end;\n  gotoxy(70,24); write('Month');\n  for x := 1 to 12\n    do line(1+x*6,64,1+x*6,64-data[x]); gotoxy(1,10);\n\n  delay(1000);\n  clrscr;\n  mode := overlap;\n  gotoxy(30,1); writeln('---*  SALE  *---');\n  hline(50,96,2);\n  vline(4,42,4);\n  hline(7,157,22);\n  for y := 0 to 9\n    do begin\n      hline(5,7,22-y*2);\n      gotoxy(1,22-y*2);\n      write(y*6)\n    end;\n  gotoxy(8,3); write('Sale [million]');\n  for x := 1 to 12\n    do begin\n      vline(43,43,2+x*6);\n      gotoxy(3+x*6,23);\n      write(x);\n    end;\n  gotoxy(70,24); write('Month');\n  for x := 2 to 12\n    do line(1+(x-1)*6,64-data[x-1],1+x*6,64-data[x]);\n  gotoxy(1,23);\n  cursor(8,9,3);\nend. (* of main *)",
+            "reason": "Both chart passes repeat the same FOR and indented DO layout for their axes and labels. Each plotting loop has its own body row."
+          }
+        ]
       }
     },
     "0026": {
