@@ -4475,6 +4475,43 @@
             "match": "HTAB 3: PRINT \"성\"\n;\"   : \"",
             "replacement": "HTAB 3: PRINT \"성\";\"   : \""
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "3210 GOSUB 7400: VTAB 21: HTAB 10: PRINT \"\n데이타 보관중\n\"",
+            "reason": "The centering space around the message is unresolved."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "4510 HOME : PRINT F$: VTAB 9: HTAB 1: PRINT \"\n1) 성      3) 이름\nㅁ        5) 성 과 이름 \": VTAB 14: HTAB 1: FOR I = 1 TO 20: PRINT \"==\";: NEXT I: VTAB 16: HTAB 1: PRINT \"어느 것을알고 계십니까 ?\";",
+            "reason": "The menu option rows have unresolved display alignment."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "4760 INPUT PH$: INPUT AD$:NA$ = N1$ + N2$: PRINT I$;CT;N$;\"\n\";K$;NA$;A$; TAB( 15);PH$: PRINT TAB( 3);K$;AD$;A$:DP$(CT) = PH$: IF CT = 3 THEN GOSUB 4300",
+            "reason": "The column changes between the opening and closing quotes. The width of that field is unknown."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "6060 VTAB 3: PRINT F$;: GOSUB 7800: VTAB 13: HTAB 3: VTAB 16: HTAB 3: PRINT \" 이 내용을 변경 하시겠읍니까?\";\"\n<Y/N> \";",
+            "reason": "The confirmation prompt wraps before the Y/N option. Its leading space count is unresolved."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "6090 POKE 34,2: GOSUB 7400: VTAB 6: PRINT F$: VTAB 6: PRINT \"\n전화  # \";A3$: PRINT \" 주 소  # \";K$;A4$: VTAB 13: HTAB 3: PRINT \"올바르게 입력되었읍니까 ? \";\" <Y/N> \";",
+            "reason": "The phone field begins at the next printed row, leaving its leading padding unresolved."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "7460 VTAB 16: HTAB 3: PRINT \"주소\n\";\"  : \"",
+            "reason": "The address prompt wraps before its closing quote. Its trailing padding is unresolved."
+          },
+          {
+            "decision": "Keep",
+            "match": "7540 IF IP$ = CHR$ (8) AND LEN (A4$) = 0 THEN 7490\n7545 IF IP$ = A$ THEN VTAB 22: HTAB 30: PRINT A$;\"ENGLISH\";: GOTO 7560",
+            "reason": "Distinct statement labels 7540 and 7545 establish the break across panels on page 251."
+          }
         ]
       }
     },

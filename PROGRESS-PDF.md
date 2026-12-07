@@ -5560,3 +5560,10 @@ prints one space after Q$. Restore the corresponding one-space field
 after W$. Lines 240 and 5120 retain unresolved padding. February 1985
 article 0036 also retains two uncertain string breaks in Math Marathon.
 Only POO YAN line 210 changed in the two volume exports.
+
+September 1984 article 0040, telephone-book Listing 2, pages 249–251.
+The six-panel export recipe now checks exact text for all eight
+previously documented Uncertain breaks and the Keep between 7540 and
+7545. Repeated telephone and confirmation prompts differ in alignment
+and do not establish the padding in these fields. A fresh volume export
+reproduced the existing reader projection.

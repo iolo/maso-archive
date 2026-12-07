@@ -727,6 +727,8 @@ def export(plan, output, reader=None):
                 text = '\n'.join(rows) + '\n'
                 if spec.get('joins'):
                     text = apply_joins(text, spec, group)
+                if spec.get('boundaries'):
+                    text = logical_text([{'text': text}], spec)
                 count = len(text.splitlines())
                 extension = spec['format']
             elif 'panels' in spec:
