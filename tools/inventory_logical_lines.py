@@ -358,7 +358,8 @@ def indexed_basic_inventory(folder):
                 path = folder / volume / article / (basename + '.bas')
                 if spec.get('format', 'bas') != 'bas' or not path.is_file():
                     continue
-                groups = spec.get('indexed_label_groups', [group])
+                segments = spec.get('numbered_segments', {})
+                groups = list(segments) or spec.get('indexed_label_groups', [group])
                 if group in groups and group != groups[0]:
                     continue
                 if group not in groups:
@@ -398,6 +399,9 @@ def indexed_basic_inventory(folder):
                 kind = 'label-difference' if mismatch else 'matching-labels'
                 kept_blanks = []
                 boundaries = spec.get('boundaries', spec)
+                if segments and group in segments:
+                    boundaries = {line: decisions for segment in segments.values()
+                                  for line, decisions in segment.items()}
                 if (mismatch and index == 'logical_listing_line_index' and '' in lines
                         and isinstance(boundaries, dict)):
                     expanded = []

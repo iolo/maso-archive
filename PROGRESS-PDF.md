@@ -5437,3 +5437,10 @@ GOTO 30. The next starts a graphics example with SCREEN 4,4,4. Both
 exports match their respective archived rows exactly, including the
 labels. The indexed audit now verifies cataloged row ranges against
 the block text and the physical line index.
+
+December 1984 article 0013, perspective program, pages 141–144. The
+Applesoft export carries 170 numbered statements from the opening
+segment and 100 from the ending. Its three additional rows are the
+recorded blank display rows after lines 1680, 1870 and 2030. The audit
+now follows the export recipe's numbered segment order and checks the
+Keep decisions at those positions across the complete program.
