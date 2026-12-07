@@ -2226,7 +2226,44 @@
           "a-terminal-output"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "ld.so.1: tia: warning: /usr/4lib/libc.so.1.8 has older revision than expected 9\n\nThe Internet Adapter (tm) 1.03 for SunOS\nCopyright (c) 1994 Cyberspace Development, Inc.\n\nPROBLEM: Cannot locate the .tia file containing your License Code.\nUse of this software requires a license code available from Cyberspace",
+            "reason": "The warning, banner and copyright repeat in the successful startup. The problem heading is a complete diagnostic followed by a separate explanatory paragraph."
+          },
+          {
+            "decision": "Join",
+            "match": "Cyberspace\nDevelopment.",
+            "replacement": "Cyberspace Development.",
+            "reason": "Page 493 sets this explanatory paragraph in proportional type against the column edge. The following row continues the same phrase."
+          },
+          {
+            "decision": "Join",
+            "match": "must\nbe present",
+            "replacement": "must be present",
+            "reason": "Page 493 sets this explanatory paragraph in proportional type against the column edge. The following row continues the same phrase."
+          },
+          {
+            "decision": "Join",
+            "match": "Install\nand License",
+            "replacement": "Install and License",
+            "reason": "Page 493 sets this explanatory paragraph in proportional type against the column edge. The following row continues the same phrase."
+          },
+          {
+            "decision": "Join",
+            "match": "send e-\nmail to",
+            "replacement": "send e-mail to",
+            "reason": "Page 493 sets this explanatory paragraph in proportional type against the column edge. The following row continues the same phrase."
+          },
+          {
+            "decision": "Join",
+            "match": "or\nWorld Wide Web",
+            "replacement": "or World Wide Web",
+            "reason": "Page 493 sets this explanatory paragraph in proportional type against the column edge. The following row continues the same phrase."
+          }
+        ]
       },
       "a-mail-command": {
         "blocks": [
@@ -2266,14 +2303,28 @@
           "b-ftp-sites"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Anonymous FTP:\n  ftp.mcom.com/netscape/\nMirrored at:\n  ara.kaist.ac.kr/incoming/netscapeB10N/windows\n  ftp.uu.net/networking/info-service/www/mcc/\n  ftp.digital.com/pub/net/infosys/Mosaic_Comm/netscape/\n  ftp.icsi.net/pub/packages/netscape/\n  www.sandia.gov/netscape/\n  lark.cc.ukans.edu/netscape/\n  www.jsc.nasa.gov/pub/netscape/\n  ftp.meer.net/pub/netscape/\n  archie.au/pub/misc/netscape/\n  ftp.riken.go.jp/pub/WWW/netscape/",
+            "reason": "Two headings distinguish the primary download site from the mirrors. Each indented row contains a complete site and path."
+          }
+        ]
       },
       "b-license-output": {
         "blocks": [
           "b-license-output"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "ld.so.1: tia: warning: /usr/4lib/libc.so.1.8 has older revision than expected 9\n\nThe Internet Adapter (tm) 1.03 for SunOS\nCopyright (c) 1994 Cyberspace Development, Inc.\nEvaluation Individual License. Days remaining in Evaluation Period: 11\n\nReady to start your SLIP software.",
+            "reason": "The startup warning, banner and copyright repeat the missing-license transcript. The evaluation status and readiness prompt have their own rows."
+          }
+        ]
       },
       "b-host-address-output": {
         "blocks": [

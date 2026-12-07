@@ -8722,3 +8722,12 @@ keep this parameter together. The edit control's standalone SendMessage
 example repeats the indented argument break in OnChar. Of 197 March
 reader entries only the constructor signature changed. Updated the
 collection reader and ran its inventory audit across 7,742 exports.
+
+March 1995 article 0050, TIA startup transcripts and FTP sites.
+Recorded 24 Keep boundaries and five Joins. On page 493 the proportional
+type fills the print column across a single license explanation, splitting
+Cyberspace Development and e-mail. Restored the paragraph while preserving
+the diagnostic heading and the startup rows shared by both transcripts.
+Each FTP site retains its own row. Only the missing-license transcript
+changed among the 197 rebuilt entries. Updated the collection reader and
+ran the inventory audit across 7,742 exports.
