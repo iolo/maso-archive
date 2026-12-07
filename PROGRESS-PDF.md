@@ -8789,3 +8789,10 @@ at rows 28–29 restores the second half of the HuffInit line comment.
 Keep all 377 other boundaries, including the six panel transitions.
 The replay matched the 378-row download and all 185 March reader
 entries matched the preceding verified build.
+
+March 1993 article 0019, font editor Listings 1–7 on pages 283–286.
+Replayed the 375 consecutively numbered rows in listing order against
+the seven downloads. Recorded 368 Keep boundaries. The curve editor
+repeats the coordinate groupings in parallel drawing calls, including
+both four-pair argument lists in Listing 3. All 185 March reader
+entries matched after regeneration.
