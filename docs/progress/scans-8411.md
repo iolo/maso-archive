@@ -389,3 +389,14 @@ omits two rows explicitly indexed as visual blanks. Both quotation attribution
 markers remain in the output. All six reader projection strings matched the
 corresponding BASIC exports. Browser clipboard and runtime checks remain open
 for these examples.
+
+### 애플 포트란 · November 1984 · pages 118–121
+
+Seven forms and examples export as separate text excerpts. Their printed
+ellipses remain visible. The SINCO compiler printout spans three blocks and
+has two exports. The transcript preserves the banner, indices and offsets.
+The fixed-form source places statement labels in columns 1–5 and the printed
+continuation A in column 6 on compiler row 18. The newline after row 17 is
+therefore Keep. Every statement body matched its compiler field across all
+33 rows. The unresolved blanks in FORMAT remain marked. The reader projection
+built successfully. Clipboard and compilation were not checked in this pass.

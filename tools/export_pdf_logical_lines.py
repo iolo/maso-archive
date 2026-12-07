@@ -114,6 +114,27 @@ def apply_joins(text, spec, group):
     return text
 
 
+def fixed_form_source(text, spec):
+    header, *rows = text.splitlines()
+    if header != spec['compiler_header'] or len(rows) != spec['compiler_rows']:
+        raise ValueError('Compiler printout extent changed')
+    lines = []
+    for index, row in enumerate(rows):
+        printed_index, offset, field, statement = row.split('\t')
+        if printed_index != f'{index}.' or not offset.isdecimal():
+            raise ValueError(f'Unexpected compiler columns: {row}')
+        if str(index) in spec['continuations']:
+            if field != spec['continuations'][str(index)] or len(field) != 1:
+                raise ValueError(f'Unexpected continuation field: {row}')
+            prefix = '     ' + field
+        else:
+            if field and (not field.isdecimal() or len(field) > 5):
+                raise ValueError(f'Unexpected statement label: {row}')
+            prefix = field.rjust(5) + ' '
+        lines.append(prefix + statement)
+    return '\n'.join(lines) + '\n'
+
+
 def project_numbered_panels(spec, corrections, folder):
     index = spec.get('panel_index', 'source_listing_panels')
     records = {None: corrections}
@@ -211,6 +232,8 @@ def export(plan, output, reader=None):
                 if not ids or len(ids) != len(set(ids)):
                     raise ValueError(f'Expected distinct source blocks: {group}')
                 text = apply_joins(''.join(blocks[block_id] for block_id in ids), spec, group)
+                if 'compiler_header' in spec:
+                    text = fixed_form_source(text, spec)
                 extension = spec['format']
                 count = len(text.splitlines())
             elif 'block' in joins:
