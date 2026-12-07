@@ -7323,3 +7323,10 @@ two hex dumps. Addresses advance by eight within each listing, through
 panels. Keep the three assembler-report boundaries and all 637 boundaries
 in MAND-B.bas and GRPSHOW.bas, whose line numbers increase throughout.
 The regenerated November reader matched the prior export byte for byte.
+
+November 1987 article 0023, nine AutoCAD examples. Keep 228
+boundaries. Each EntGet property has its own annotated row. The
+standalone RETURN in the drawing transcript answers the attribute-mode
+prompt. Each half of the entity table contains a heading and 32 data
+rows with nine fields per row. The regenerated November reader matched
+the prior export byte for byte.
