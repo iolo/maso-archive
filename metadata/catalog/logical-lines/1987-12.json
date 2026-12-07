@@ -605,7 +605,8 @@
             "replacement": "660 '----------------- SAUSAGE LINK\n670 DATA 8, .25, 90, 1, 1",
             "reason": "Consecutive listing panels continue on the next source row."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 79 breaks between increasing BASIC labels from 10 through 800. The existing panel joins remove intervening blank space."
       },
       "DAM-MSX": {
         "items": [
@@ -623,7 +624,8 @@
             "replacement": "500     IF I$ = CHR$(13) THEN NEXT L\n510 END",
             "reason": "Consecutive listing panels continue on the next source row."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 64 breaks between increasing BASIC labels from 10 through 640. The existing panel joins remove intervening blank space. Both the MSX and Apple listings insert the data-reading statement at line 85 between 80 and 90."
       },
       "DAM-Apple": {
         "items": [
@@ -641,7 +643,8 @@
             "replacement": "450 NEXT I1\n460 GET A$: IF A$ = \"\" THEN 460",
             "reason": "Consecutive listing panels continue on the next source row."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 64 breaks between increasing BASIC labels from 10 through 640. The existing panel joins remove intervening blank space. Both the MSX and Apple listings insert the data-reading statement at line 85 between 80 and 90."
       },
       "AEM-PC": {
         "items": [
@@ -666,7 +669,8 @@
             "replacement": "1120     NEXT J\n1130     GOTO 1180",
             "reason": "Consecutive listing panels continue on the next source row."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 156 breaks between increasing BASIC labels from 10 through 1570. The existing panel joins remove intervening blank space."
       }
     },
     "0017": {

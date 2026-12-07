@@ -8980,3 +8980,10 @@ both DS command ranges against every restored row address. RCOS runs
 from C000 to CAC0 and RAMDISK from 9000 to 9620, both in eight-byte
 steps through the final partial row. Recorded 542 Keep boundaries.
 All 78 rebuilt December reader entries matched the collection projection.
+
+December 1987 article 0008, DAM-PC, DAM-MSX, DAM-Apple and AEM-PC on
+archived pages 150–152. Verified 367 numbered BASIC rows. The MSX and
+Apple versions both insert a READ statement at 85 between 80 and 90.
+Keep all 363 boundaries between statements. The five existing panel
+joins remove blank separators while preserving the newline between
+numbered statements. All 78 December reader entries matched.
