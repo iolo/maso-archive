@@ -1299,14 +1299,28 @@
           "a-server-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "if (bind(sid, (LPSOCKADDR)&srv_ad, sizeof(srv_ad))\n    == SOCKET_ERROR) [",
+            "reason": "The stream and datagram examples consistently place the error comparison on an indented row after bind."
+          }
+        ]
       },
       "a-client-code": {
         "blocks": [
           "a-client-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "if (bind(sid, (LPSOCKADDR)&cli_ad, sizeof(cli_ad))\n    == SOCKET_ERROR) [",
+            "reason": "The stream and datagram examples consistently place the error comparison on an indented row after bind."
+          }
+        ]
       },
       "a-sockaddr-code": {
         "blocks": [
@@ -1355,7 +1369,14 @@
           "a-wsadata-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "  unsigned short iMaxSockets;\n      /* 한 프로세스에서 사용 가능한 소켓 수 */\n  unsigned short iMaxUdpDg;\n      /* 데이터그램의 최대 크기 */",
+            "reason": "Each of the two maximum-size fields is followed by its own indented block comment."
+          }
+        ]
       },
       "a-startup-code": {
         "blocks": [
@@ -1369,7 +1390,14 @@
           "joined-datagram"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "if (bind(sid, (LPSOCKADDR)&srv_ad, sizeof(srv_ad))\n    == SOCKET_ERROR) [",
+            "reason": "The stream and datagram examples consistently place the error comparison on an indented row after bind."
+          }
+        ]
       },
       "b-listing1": {
         "blocks": [
@@ -1409,7 +1437,14 @@
           "b-datagram-client-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "if (bind(sid, (LPSOCKADDR)&cli_ad, sizeof(cli_ad))\n    == SOCKET_ERROR) [",
+            "reason": "The stream and datagram examples consistently place the error comparison on an indented row after bind."
+          }
+        ]
       },
       "b-send-code": {
         "blocks": [
@@ -1430,7 +1465,19 @@
           "b-echo-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "n = recvfrom(sid, buffer, sizeof(buffer), 0,\n    (PSOCKADDR)&remote_ad, &remote_len);",
+            "reason": "The sender address and length are grouped on the second row, matching the sendto call below."
+          },
+          {
+            "decision": "Keep",
+            "match": "n = sendto(sid, buffer, n, 0,\n    (PSOCKADDR)&remote_ad, remote_len);",
+            "reason": "The destination address and length occupy the same continuation position as in recvfrom."
+          }
+        ]
       },
       "b-shutdown-code": {
         "blocks": [

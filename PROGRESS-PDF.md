@@ -8065,3 +8065,11 @@ while the table-changing method splits the same identifier after
 character. Joined both using the complementary spellings. Kept the
 matching three-row argument layout of the two copyArea overloads.
 Verified the full July reader export with only the two joins applied.
+
+July 1995 article 0047, Windows Sockets examples. Four stream and
+datagram excerpts place the bind error comparison on the next indented
+row. The echo example groups the remote address and length together in
+both recvfrom and sendto. Kept those six breaks and the separately
+delimited comments on the two WSADATA fields. Verified all seven Keep
+records and compared the July reader export byte for byte with the
+preceding build.
