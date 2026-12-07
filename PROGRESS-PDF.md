@@ -6672,3 +6672,9 @@ addressed instruction rows and the bare next-address prompts at the end
 of six examples. Every adjacent address difference matches the
 preceding 8080 instruction length. The January reader article
 projections regenerated exactly.
+
+January 1985 article 0022, sixteen CP/M transcripts and examples.
+Keep the separate commands, responses, instructions and addressed
+dump rows. The DDT exit and subsequent SAVE use different prompts.
+In the second DMA example a blank row separates memory entry from
+the run command. All 22 January reader article projections matched.
