@@ -5829,3 +5829,11 @@ field. Nine address fields begin FO in the archived transcription.
 Their instruction rows are distinct and the addressed edition retains
 those readings. Every exported row matched its source field across
 the three pages. The collection reader audit verified 7,731 exports.
+
+February 1985 article 0041, PRINTER MASTER V1.0. All 447 numbered
+source rows are consecutive across 18 blocks. Keep the break between
+0406 and 0407: the title spans two separately quoted DEFM directives.
+The 21 unnumbered rows contain only addresses and object bytes from
+the preceding directives. The addressed printout preserves those
+rows. Every row of printer-master-source.asm matches its numbered
+source field. The collection reader audit verified 7,735 exports.

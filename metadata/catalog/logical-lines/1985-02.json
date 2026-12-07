@@ -1006,6 +1006,37 @@
         ],
         "format": "txt",
         "joins": []
+      },
+      "printer-master-source": {
+        "blocks": [
+          "code0000-0015",
+          "code0016-0043",
+          "code0044-0071",
+          "code0072-0094",
+          "code0095-0116",
+          "code0117-0144",
+          "code0145-0172",
+          "code0173-0200",
+          "code0201-0228",
+          "code0229-0256",
+          "code0257-0284",
+          "code0285-0306",
+          "code0307-0329",
+          "code0330-0357",
+          "code0358-0385",
+          "code0386-0407",
+          "code0408-0423",
+          "code0424-0446"
+        ],
+        "format": "asm",
+        "joins": [],
+        "scan_assembly_columns": {
+          "first": 0,
+          "prefix": "^(?P<ordinal>\\d{4}) [0-9A-F]{4} (?:[0-9A-F]{2}){0,4}",
+          "source_column": 19,
+          "rows": 447,
+          "object_continuations": 21
+        }
       }
     },
     "0039": {
