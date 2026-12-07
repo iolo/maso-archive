@@ -2156,7 +2156,8 @@
           "rows": 252,
           "restart_at_row": {
             "186": 184
-          }
+          },
+          "boundary_review": "Keep the numbered source boundaries except the six Uncertain breaks after physical rows 141, 148, 181, 184, 188 and 207. Each separates a function name from its opening parenthesis. Numbering and indentation establish distinct printed rows but leave the source layout unresolved. Keep the restart from printed 185 to 184: the latter row closes the current blit call and the following repeated 185 is a blank separator."
         }
       },
       "b-api-dc-prototype": {

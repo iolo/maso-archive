@@ -8545,3 +8545,11 @@ of WinGGetDIBColorTable. Retained two Uncertain breaks between complete
 arguments. Recorded 24 Keep breaks in the paint and timer handlers.
 Verified only the three reviewed prototype texts changed in the July
 rebuild. The reader audit passed across all 7,742 paper exports.
+
+July 1995 article 0048, WinG Listing 2. Replayed the 252 archived
+rows in six regions and checked the repeated ordinals 184 and 185
+against the mapped page. The second 184 closes the blit call and the
+second 185 separates it from the next call. Recorded 245 Keep and
+six Uncertain boundaries where the printed break falls between a
+function name and its opening parenthesis. Verified exact agreement
+with the listing download and all 322 July reader entries.
