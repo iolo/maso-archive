@@ -6513,3 +6513,11 @@ Keep the annotated Z80 instruction rows and the two four-byte rows
 of the printer buffer. The hex4 expression groups the high byte's
 two digits on the first row and the low byte's two on the next.
 All 20 January reader article projections regenerated exactly.
+
+July 1987 article 0036, G2D.PAS, pages 199–200. The four restored
+panels and their transitions account for all 274 breaks. Both
+coordinate mappers use three comment rows to describe the mapping,
+input and output. The main loop clips each triangle edge on its own
+row. Each keyboard branch groups the transformations of all three
+vertices on one row. All 20 July reader article projections
+regenerated exactly.
