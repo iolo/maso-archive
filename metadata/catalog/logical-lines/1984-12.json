@@ -295,6 +295,74 @@
         ],
         "format": "bas",
         "joins": []
+      },
+      "p227-counter-code": {
+        "blocks": [
+          "p227-counter-code"
+        ],
+        "format": "asm",
+        "joins": [
+          {
+            "match": "HL레지\n        스터",
+            "replacement": "HL레지스터"
+          },
+          {
+            "match": "타임 카운\n        터",
+            "replacement": "타임 카운터"
+          }
+        ]
+      },
+      "p227-install-code": {
+        "blocks": [
+          "p227-install-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p228-home-code": {
+        "blocks": [
+          "p228-home-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "spc-clock-assembly-list1": {
+        "blocks": [
+          "spc-clock-assembly-list1"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "spc-clock-basic-list2": {
+        "blocks": [
+          "spc-clock-basic-list2"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "&HD\n2",
+            "replacement": "&HD2"
+          }
+        ]
+      },
+      "p226-poke-fields": {
+        "block": "p226-poke-fields",
+        "rows": [
+          1,
+          4
+        ],
+        "prompts": [
+          "① ",
+          "② ",
+          "③ "
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "&H45,\n   &H52",
+            "replacement": "&H45, &H52"
+          }
+        ]
       }
     },
     "0035": {
