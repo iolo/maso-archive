@@ -8691,3 +8691,11 @@ ordinal 004 twice for distinct declarations. The Soundex source, both
 curve listings and the graphics program retain their gaps in numbering.
 Each replay matched its download and all 197 rebuilt March entries
 matched the verified reader.
+
+March 1995 article 0033, sprite and character management Listings 1–7.
+Replayed 315 numbered rows, verifying 307 Keep boundaries and the
+existing Join in the MK_FP macro. On pages 340 and 349 both assembly
+procedures give their ARG declarations three numbered rows, indenting
+the two continuations together with space left in the column. Kept
+those breaks. All seven replays matched their downloads and the March
+reader rebuild reproduced all 197 entries.

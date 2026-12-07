@@ -797,7 +797,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
-          "rows": 90
+          "rows": 90,
+          "boundary_review": "Keep 89 boundaries. Page 340 gives both ARG continuations their own numbers and indents them together, with room remaining on the preceding rows."
         }
       },
       "b-listing2": {
@@ -809,7 +810,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
-          "rows": 110
+          "rows": 110,
+          "boundary_review": "Keep 109 boundaries. Page 349 repeats the three-row ARG layout of Listing 1, with separate ordinals and aligned continuation rows."
         }
       },
       "b-listing3": {
@@ -821,7 +823,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
-          "rows": 16
+          "rows": 16,
+          "boundary_review": "Keep 15 boundaries. The numbered field declarations and their separately numbered comment rows identify the character record layout."
         }
       },
       "b-listing4": {
@@ -833,7 +836,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
-          "rows": 35
+          "rows": 35,
+          "boundary_review": "Keep 34 boundaries. The expressions split over numbered rows retain the existing Keep decisions. The second function follows a separately numbered blank row."
         },
         "boundaries": [
           {
@@ -862,7 +866,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
-          "rows": 17
+          "rows": 17,
+          "boundary_review": "Keep 15 boundaries. Join the first two rows of the MK_FP definition as recorded. The array initializer and memcmp argument continuation have their own source rows."
         },
         "logical_joins": [
           {
@@ -880,7 +885,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
-          "rows": 23
+          "rows": 23,
+          "boundary_review": "Keep 22 boundaries. The two procedures are separated by a numbered blank row. The comment after the address assignment also has its own ordinal."
         }
       },
       "b-listing7": {
@@ -892,7 +898,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
-          "rows": 24
+          "rows": 24,
+          "boundary_review": "Keep 23 boundaries. The XMS allocation procedure separates the call, explanatory comment, result test and failure label."
         }
       }
     },
