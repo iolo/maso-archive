@@ -7482,3 +7482,10 @@ the branch diagram spans separately addressed instructions and marked
 comment rows. Address 68E1 establishes an instruction boundary even
 with its empty object-byte field. All 206 regenerated January reader
 exports matched the prior version.
+
+January 1988 article 0013, INSTALL, REMOVE and PCMAP assembly
+listings. Keep 572 boundaries. REMOVE gives each output message a
+separate DB row, and PCMAP uses standalone labels before instructions.
+Regenerated all 206 January exports and compared them byte for byte
+with the preceding reader. All 83 multiline exports have boundary
+records and the other 123 exports have at most one logical line.
