@@ -3118,6 +3118,16 @@
             "decision": "Keep",
             "match": "Type SYSHEAPINFO\n  dwSize As Long\n  wUserFreePercent As Integer\n  wGDIFreePercent As Integer\n  hUserSegment As Integer\n  hGDISegment As Integer\nEnd Type",
             "reason": "The standalone heap declaration confirms all five field boundaries."
+          },
+          {
+            "decision": "Keep",
+            "match": "Option Explicit\n\nType SYSHEAPINFO",
+            "reason": "The two type blocks end separately, and the API declaration and each global occupy their own rows. Blank rows delimit declaration groups."
+          },
+          {
+            "decision": "Keep",
+            "match": "End Type\n\nType POSITION\n  x As Integer\n  y As Integer\nEnd Type\nDeclare Function SystemHeapInfo Lib \"toolhelp.dll\" ( shi As SYSHEAPINFO) As Integer\n\nGlobal UserPos As POSITION\nGlobal GDIPos As POSITION\nGlobal TimeGap As Integer\n\nGlobal X_MAX As Integer",
+            "reason": "The two type blocks end separately, and the API declaration and each global occupy their own rows. Blank rows delimit declaration groups."
           }
         ]
       },
@@ -3271,6 +3281,16 @@
             "decision": "Keep",
             "match": "Type SYSHEAPINFO\n  dwSize As Long\n  wUserFreePercent As Integer\n  wGDIFreePercent As Integer\n  hUserSegment As Integer\n  hGDISegment As Integer\nEnd Type",
             "reason": "The monitor declarations repeat this type with one field per row in the same order."
+          },
+          {
+            "decision": "Keep",
+            "match": "Option Explicit\n\nType SYSHEAPINFO",
+            "reason": "The type fields match the companion monitor declarations. The external function declaration follows the completed type block."
+          },
+          {
+            "decision": "Keep",
+            "match": "End Type\n\nDeclare Function SystemHeapInfo Lib \"toolhelp.dll\" ( shi As SYSHEAPINFO) As Integer",
+            "reason": "The type fields match the companion monitor declarations. The external function declaration follows the completed type block."
           }
         ]
       },
@@ -3330,6 +3350,16 @@
             "decision": "Keep",
             "match": "    UserPos.x = 0\n    UserPos.y = shi.wUserFreePercent\n    GDIPos.x = 0\n    GDIPos.y = shi.wGDIFreePercent",
             "reason": "Each graph position receives its horizontal origin and vertical reading in separate parallel assignments."
+          },
+          {
+            "decision": "Keep",
+            "match": "Sub SystemInit ()\n  Dim shi As SYSHEAPINFO\n    shi.dwSize = Len(shi)\n    If SystemHeapInfo(shi) = False Then\n      MsgBox \"Failed Get SystemHeapInfo\"\n    End If\n    UserPos.x = 0",
+            "reason": "The heap query and error check precede initialization of the two positions, the graph limit and the timer increment. Each assignment is complete."
+          },
+          {
+            "decision": "Keep",
+            "match": "    GDIPos.y = shi.wGDIFreePercent\n    X_MAX = 1000\n    TimeGap = 1\nEnd Sub",
+            "reason": "The heap query and error check precede initialization of the two positions, the graph limit and the timer increment. Each assignment is complete."
           }
         ]
       },
@@ -3344,6 +3374,16 @@
             "decision": "Keep",
             "match": "int FAR PASCAL\nGetImeMode\n(\n    HWND hWnd\n)",
             "reason": "GetImeMode, SetImeMode and LibMain each place the function name and both parameter-list delimiters on separate rows."
+          },
+          {
+            "decision": "Keep",
+            "match": "// 현재 IME 모드를 얻음(한글¦영문)\nint FAR PASCAL",
+            "reason": "The function heading parallels SetImeMode. Allocation, locking, the mode request, result retrieval and cleanup are separate operations."
+          },
+          {
+            "decision": "Keep",
+            "match": ")\n{\n  HANDLE hIme;\n  LPIMESTRUCT lpIme;\n  WPARAM mode;\n\n  hIme = GlobalAlloc(GMEM_MOVEABLE, sizeof(IMESTRUCT));\n  lpIme = (LPIMESTRUCT)GlobalLock(hIme);\n  lpIme->fnc = IME_GET_MODE;\n  GlobalUnlock(hIme);\n\n  SendIMEMessage(hWnd, MAKELONG(hIme, 0));\n\n  lpIme = (LPIMESTRUCT)GlobalLock(hIme);\n  mode = lpIme->wParam;\n  GlobalUnlock(hIme);\n  GlobalFree(hIme);\n  // 1=Hangul, 0English\n  return !(mode & IME_MODE_ALPHANUMERIC);\n}",
+            "reason": "The function heading parallels SetImeMode. Allocation, locking, the mode request, result retrieval and cleanup are separate operations."
           }
         ]
       },
@@ -3358,6 +3398,16 @@
             "decision": "Keep",
             "match": "void FAR PASCAL\nSetImeMode\n(\n    HWND hWnd, BOOL bHangul\n)",
             "reason": "The setter repeats the signature layout of the getter, with both parameters together between the delimiter rows."
+          },
+          {
+            "decision": "Keep",
+            "match": "// 한글¦영문 모드 세트\nvoid FAR PASCAL",
+            "reason": "The getter and setter use the same multi-row heading and initial query sequence. The setter then modifies the mode flags and sends a separate update."
+          },
+          {
+            "decision": "Keep",
+            "match": ")\n{\n  HANDLE hIme;\n  LPIMESTRUCT lpIme;\n  WPARAM oldmode;\n\n  hIme = GlobalAlloc(GMEM_MOVEABLE, sizeof(IMESTRUCT));\n  lpIme = (LPIMESTRUCT)GlobalLock(hIme);\n  lpIme->fnc = IME_GET_MODE;\n  GlobalUnlock(hIme);\n\n  SendIMEMessage(hWnd, MAKELONG(hIme, 0));\n  lpIme = (LPIMESTRUCT)GlobalLock(hIme);\n  oldmode = lpIme->wParam;\n\n  if (bHangul)\n    oldmode &= ~IME_MODE_ALPHANUMERIC;\n  else\n    oldmode ¦= IME_MODE_ALPHANUMERIC;\n    oldmode ¦= IME_MODE_SBCSCHAR;\n\n  lpIme->fnc = IME_SET_MODE;\n  lpIme->wParam = oldmode;\n  GlobalUnlock(hIme);\n\n  SendIMEMessage(hWnd, MAKELONG(hIme, 0));\n  GlobalFree(hIme);\n}",
+            "reason": "The getter and setter use the same multi-row heading and initial query sequence. The setter then modifies the mode flags and sends a separate update."
           }
         ]
       },
@@ -3445,6 +3495,11 @@
             "decision": "Keep",
             "match": "int FAR PASCAL\nLibMain\n(\n    HANDLE hModule,\n  WORD wDataSeg,\n  WORD cbHeapSize,\n  LPSTR lpszCmdLine\n)",
             "reason": "LibMain repeats the getter and setter signature layout, listing each of its four parameters on a separate row."
+          },
+          {
+            "decision": "Keep",
+            "match": ")\n{\n    return TRUE;\n}",
+            "reason": "The library entry point uses the same signature layout as the input-mode functions. Its arguments have distinct rows and the body contains one return."
           }
         ]
       },

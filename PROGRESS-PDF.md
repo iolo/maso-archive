@@ -8609,3 +8609,10 @@ the 28 remaining Keep boundaries. The input buffer declaration precedes
 the dialog constructor. The clipboard handlers open, empty, transfer
 and close in separate statements, and the memory-copy loop ends before
 the two unlocks. Rebuilt and compared all 322 July reader entries.
+
+July 1995 article 0053, six system-monitor and input-mode excerpts.
+Recorded the remaining 78 Keep boundaries. The SYSHEAPINFO fields
+repeat in two declaration blocks. GetImeMode, SetImeMode and LibMain
+use a consistent multi-row function heading, and the getter and setter
+share the same initial mode-query sequence. The volume rebuild matched
+all 322 July reader entries.
