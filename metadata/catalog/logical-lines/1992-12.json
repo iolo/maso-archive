@@ -1678,6 +1678,13 @@
             "match": "ASM\\TD\n;C:",
             "replacement": "ASM\\TD;C:"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "C:\\>set\nCOMSPEC=C:\\COMMAND.COM\nPROMPT=$p$g\nPATH=C:\\;C:\\TC;C:\\PS;C:\\ME;C:\\UTIL;C:\\DOS;C:\\ASM\\MASM;C:\\ASM\\TASM;C:\\ASM\\TD;C:\\I;C:\\I\\DL;C:\\HWP;C:\\TCC\\AP;C:\\MYUTIL\nTEMP=C:\\WINDOWS\\TEMP\nC:\\>",
+            "reason": "The SET command, environment assignments and returned prompt occupy distinct console rows."
+          }
         ]
       },
       "a-p363-figure4-hex-top": {
@@ -1685,28 +1692,56 @@
           "a-p363-figure4-hex-top"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "-d44b:0\n044B:0000 4D B2 03 20 00 74 65 72-20 76 61 6C 75 65 20 6E\n044B:0010 43 4F 4D 53 50 45 43 3D-43 3A 5C 43 4F 4D 4D 41\n044B:0020 4E 44 2E 43 4F 4D 00 50-52 4F 4D 50 54 3D 24 70\n044B:0030 24 67 00 50 41 54 48 3D-43 3A 5C 3B 43 3A 5C 54\n044B:0040 43 3B 43 3A 5C 50 53 3B-43 3A 5C 4D 45 3B 43 3A\n044B:0050 5C 55 54 49 4C 3B 43 3A-5C 44 4F 53 3B 43 3A 5C\n044B:0060 41 53 4D 5C 4D 41 53 4D-3B 43 3A 5C 41 53 4D 5C\n044B:0070 54 41 53 4D 3B 43 3A 5C-41 53 4D 5C 54 44 3B 43\n044B:0080 3A 5C 49 3B 43 3A 5C 49-5C 44 4C 3B 43 3A 5C 48\n044B:0090 57 50 3B 43 3A 5C 54 43-43 5C 41 50 3B 43 3A 5C\n044B:00A0 56 47 41 3B 43 3A 5C 50-43 4C 49 4E 45 00 00 09\n044B:00B0 CF 09 EB 09 08 0A 1A 0A-10 49 6E 76 61 6C 69 64",
+            "reason": "The fixed segment and successive offsets spaced by 0x10 establish one dump row per address."
+          }
+        ]
       },
       "a-p363-figure4-ascii-top": {
         "blocks": [
           "a-p363-figure4-ascii-top"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Mter value n\nCOMSPEC=C:\\COMMA\nND.COM.PROMPT=$p\n$g.PATH=C:\\;C:\\T\nC;C:\\PS;C:\\ME;C:\n\\UTIL;C:\\DOS;C:\\\nASM\\MASM;C:\\ASM\\\nTASM;C:\\ASM\\TD;C\n:\\I;C:\\I\\DL;C:\\H\nWP;C:\\TCC\\AP;C:\\\nVGA;C:\\PCLINE...\nInvalid",
+            "reason": "Each character row corresponds to one addressed row in the adjacent hex panel."
+          }
+        ]
       },
       "a-p363-figure4-hex-bottom": {
         "blocks": [
           "a-p363-figure4-hex-bottom"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "044B:01E0 6F 76 65 20 63 75 72 72-65 6E 74 20 64 69 72 65\n044B:01F0 63 74 6F 72 79 0F 4E 6F-74 20 73 61 6D 65 20 64\n044B:0200 65 76 69 63 65 0D 4E 6F-20 6D 65 0D 4E 6F 20 6D\n044B:0210 4D 7A 04 0C 00 69 6C 65-73 08 46 69 6C 65 20 65\n044B:0220 43 4F 4D 53 50 45 43 3D-43 3A 5C 43 4F 4D 4D 41\n044B:0230 4E 44 2E 43 4F 4D 00 50-52 4F 4D 50 54 3D 24 70\n044B:0240 24 67 00 50 41 54 48 3D-43 3A 5C 3B 43 3A 5C 54\n044B:0250 43 3B 43 3A 5C 50 53 3B-43 3A 5C 4D 45 3B 43 3A\n044B:0260 5C 55 54 49 4C 3B 43 3A-5C 44 4F 53 3B 43 3A 5C\n044B:0270 41 53 4D 5C 4D 41 53 4D-3B 43 3A 5C 41 53 4D 5C\n044B:0280 54 41 53 4D 3B 43 3A 5C-41 53 4D 5C 54 44 3B 43\n044B:0290 3A 5C 49 3B 43 3A 5C 49-5C 44 4C 3B 43 3A 5C 48\n044B:02A0 57 50 3B 43 3A 5C 54 43-43 5C 41 50 3B 43 3A 5C\n044B:02B0 56 47 41 3B 43 3A 5C 50-43 4C 49 4E 45 00 00 01\n044B:02C0 00 41 3A 5C 53 49 44 45-4B 49 43 4B 5C 53 4B 2E\n044B:02D0 43 4F 4D 00 20 20 20 20-00 00 00 00 00 41 20 20\n044B:02E0 4D 7A 04 AF 1A 20 20 20-53 4B 00 00 00 00 00 00\n044B:02F0 CD 20 29 1F 00 9A F0 FE-1D F0 DC 01 B2 03 4B 01",
+            "reason": "The fixed segment and successive offsets spaced by 0x10 establish one dump row per address."
+          }
+        ]
       },
       "a-p363-figure4-ascii-bottom": {
         "blocks": [
           "a-p363-figure4-ascii-bottom"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "ove current dire\nctory.Not same d\nevice.No me.No m\nMziles.File e\nCOMSPEC=C:\\COMMA\nND.COM.PROMPT=$p\n$g.PATH=C:\\;C:\\T\nC;C:\\PS;C:\\ME;C:\n\\UTIL;C:\\DOS;C:\\\nASM\\MASM;C:\\ASM\\\nTASM;C:\\ASM\\TD;C\n:\\I;C:\\I\\DL;C:\\H\nWP;C:\\TCC\\AP;C:\\\nVGA;C:\\PCLINE...\n.A:\\SIDEKICK\\SK.\nCOM.A\nMzSK\n)K",
+            "reason": "Each character row corresponds to one addressed row in the adjacent hex panel."
+          }
+        ]
       },
       "a-p364-main-signature": {
         "blocks": [
@@ -1725,7 +1760,14 @@
           "a-p364-example1-before"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "*env[0] = COMSPEC=COMMAND.COM\n*env[1] = PROMPT=$P$G\n*env[2] = PATH=C:\\;C:\\TC;C:\\PS ...",
+            "reason": "Each row is a separate indexed environment entry before replacement."
+          }
+        ]
       },
       "a-p364-example1-buffer": {
         "blocks": [
@@ -1739,14 +1781,28 @@
           "a-p364-example1-after"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "*env[0] = COMSPEC=COMMAND.COM\n*env[1] = PROMPT=$P$G\n*env[2] = PATH=C:\\DOS;C:\\TC ...",
+            "reason": "Each row is a separate indexed environment entry after replacement."
+          }
+        ]
       },
       "a-p364-example2-fields": {
         "blocks": [
           "a-p364-example2-fields"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "typedef struct _menu {\n    char option_change_path:\n    char option_save:\n    char option_view:\n    char argv_num:\n    char disk_name[9];\n    char *string:\n    char env_path:\n    int *work_disk_ptr:\n    char *origdir_ptr:\n    int *option_auto_ptr:\n    int argc:\n    char **argv:\n    char **env:\n} MENU:",
+            "reason": "Each member of MENU has a separate declaration row."
+          }
+        ]
       },
       "a-p365-autopath-signature": {
         "blocks": [
@@ -1773,7 +1829,20 @@
           "a-p365-disk-code-b"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "if ((outreg.x.ax == 0) ::\n(outreg.x.cflag == 0))",
+            "replacement": "if ((outreg.x.ax == 0) :: (outreg.x.cflag == 0))",
+            "reason": "Listing 1 repeats this disk_check test on a single row with the same punctuation."
+          },
+          {
+            "decision": "Keep",
+            "match": "int disk_check(int *ptr)\n{\n    int select = *ptr:\n    /* 값을 보존하기 위해 */\nunion REGS inreg, outreg:\n    switch (select)\n    {\n        case 'A':\n            select = 1:\n            break:\n        case 'B':\n            select = 2:\n            break:\n        case 'C':\n            select = 3:\n            break:\n        case 'D':\n            select = 4:\n            break:\n        case 'E':\n            select = 5:\n            break:\n        defalut:\n            break:\n    }\n    inreg.x.ax = 0x4408:\n    inreg.h.bl = select:\n    int86 (0x21, &inreg, &outreg):\n    if ((outreg.x.ax == 0) :: (outreg.x.cflag == 0))\n    /* 존재하면 원래의 값을 반환 */\n            return *ptr:\n    return *ptr = 0:\n    /* 없으면 값을 변환하여 반환 */",
+            "reason": "The switch cases and their assignments are separate, as are the port query and the conditional return."
+          }
+        ]
       },
       "a-p365-fileio-signature": {
         "blocks": [
@@ -1794,7 +1863,14 @@
           "a-p365-insert-examples"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "C:\\AP>AUTOPATH /+ —③\nC:\\AP>AUTOPATH /+C:\\WINDOWS—④",
+            "reason": "The two prompt lines demonstrate separate AUTOPATH invocations."
+          }
+        ]
       },
       "a-p365-delete-signature": {
         "blocks": [
@@ -1827,14 +1903,28 @@
           "a-p366-table1-options"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "/H /h /?\n/S /s\n/M /m\n/V /v\n/—[direc_name]\n/+[direc_name]\n/*\n/A~/E",
+            "reason": "Each row groups spellings of one option."
+          }
+        ]
       },
       "a-p366-table1-examples": {
         "blocks": [
           "a-p366-table1-examples"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "AUTOPATH /h\nAUTOPATH /+\nAUTOPATH /+C:\\DOS\nAUTOPATH /S /M /V",
+            "reason": "Each row is a separate example invocation."
+          }
+        ]
       },
       "a-p366-ask-signature": {
         "blocks": [

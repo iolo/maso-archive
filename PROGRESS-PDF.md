@@ -7677,3 +7677,11 @@ pages 413 and 415–416. Recorded Keep for 138 boundaries. In PUTDATA
 the consecutive parameter comments carry separate comment delimiters.
 In EASYPUT the three aligned comments accompany three different commands.
 All 237 December reader exports matched the preceding build byte for byte.
+
+December 1992 article 0026, pages 362–366. Figure 4 has twelve addressed
+rows in the upper panel and eighteen in the lower panel. Each offset
+advances by 0x10 and each ASCII panel has the corresponding row count.
+Recorded Keep for these boundaries and the console, environment entries,
+MENU fields and command examples. Joined the disk_check condition where
+listing 1 provides the same expression on one line. All 237 reader exports
+matched the previous build with only that join applied.
