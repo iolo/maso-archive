@@ -1,0 +1,212 @@
+{
+  "volume": "1985-10",
+  "articles": {
+    "0004": {
+      "null-basic": {
+        "blocks": [
+          "null-basic"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "soh-binary": {
+        "blocks": [
+          "soh-binary"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "si-print": {
+        "blocks": [
+          "si-print"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "si-print-channel": {
+        "blocks": [
+          "si-print-channel"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "escape-notation": {
+        "blocks": [
+          "escape-notation"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "escape-expression": {
+        "blocks": [
+          "escape-expression"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0007": {
+      "list1": {
+        "blocks": [
+          "list1"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "result1": {
+        "blocks": [
+          "result1"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "list2": {
+        "blocks": [
+          "list2"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "result2": {
+        "blocks": [
+          "result2"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "list3": {
+        "blocks": [
+          "list3"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "result3": {
+        "blocks": [
+          "result3"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "list4": {
+        "blocks": [
+          "list4"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "result4": {
+        "blocks": [
+          "result4"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "list5": {
+        "blocks": [
+          "list5"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "50 CALL 49568:K(I);F5.2;K(I + 1)\n   ;F5.2;K(I + 2);F5.2;R$:",
+            "replacement": "50 CALL 49568:K(I);F5.2;K(I + 1);F5.2;K(I + 2);F5.2;R$:"
+          }
+        ]
+      },
+      "result5": {
+        "blocks": [
+          "result5"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "relocation": {
+        "blocks": [
+          "relocation"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "list6": {
+        "blocks": [
+          "list6"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "dump": {
+        "blocks": [
+          "dump"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0023": {
+      "l3-code": {
+        "blocks": [
+          "l3-code"
+        ],
+        "format": "asm",
+        "joins": []
+      }
+    },
+    "0026": {
+      "basic-code": {
+        "blocks": [
+          "basic-code"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "590H$ = \" \" : FORI=&HDF6ATO&HDF6E : H$ +ST\nR$ (PEEK(I)) : NEXT : H=VAL(H$)",
+            "replacement": "590H$ = \" \" : FORI=&HDF6ATO&HDF6E : H$ +STR$ (PEEK(I)) : NEXT : H=VAL(H$)"
+          }
+        ]
+      },
+      "dump1": {
+        "blocks": [
+          "dump1"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "dump2": {
+        "blocks": [
+          "dump2"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0039": {
+      "replace-example": {
+        "blocks": [
+          "replace-example"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "REPLACE ALL 값 WITH 값*1.1\nFOR 항목=“스페너”",
+            "replacement": "REPLACE ALL 값 WITH 값*1.1 FOR 항목=“스페너”"
+          }
+        ]
+      },
+      "while-example": {
+        "blocks": [
+          "while-example"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "for-example": {
+        "blocks": [
+          "for-example"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    }
+  }
+}
