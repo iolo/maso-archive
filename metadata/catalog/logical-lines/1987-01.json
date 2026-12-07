@@ -55,7 +55,59 @@
           "listing-2531-2585",
           "listing-2586-2617"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "writeln('<ESC> : 에디터에서 탈출        : <INS>    : 삽입/겹침 모드 전환\nwriteln('     [ 커서 이동 ]             :            [ 삭 제 ]         ');",
+            "reason": "The following writeln starts a separate help-screen row. The preceding line ending is incomplete in the restored text."
+          },
+          {
+            "decision": "Keep",
+            "match": "writeln('위쪽   화살표 : 1줄 위로       :   <=     : 커서 왼쪽의 1자삭제\nwriteln('아래쪽 화살표 : 1줄 아래로     : <DEL>    : 커서가 있는 문자삭제",
+            "reason": "The following writeln starts a separate help-screen row. The preceding line ending is incomplete in the restored text."
+          },
+          {
+            "decision": "Keep",
+            "match": "writeln('아래쪽 화살표 : 1줄 아래로     : <DEL>    : 커서가 있는 문자삭제\nwriteln('왼쪽   화살표 : 1자 왼쪽으로   :                      ');",
+            "reason": "The following writeln starts a separate help-screen row. The preceding line ending is incomplete in the restored text."
+          },
+          {
+            "decision": "Keep",
+            "match": "writeln('<TAB>        : 8자씩 이동     : <F6>     : 현재행의 끝까지삭제\nwriteln('<Home>       : 1열로 이동     : <F2>     : 현재행을 삭제   ');",
+            "reason": "The following writeln starts a separate help-screen row. The preceding line ending is incomplete in the restored text."
+          },
+          {
+            "decision": "Keep",
+            "match": "writeln('^J           : 지정행으로 이동 : 위쪽 화살표   : 화일의끝에서는\nwriteln('^G           : 들여쓰기 ON/OFF : 아래쪽 화살표 : 새로운 행이');",
+            "reason": "The following writeln starts a separate help-screen row. The preceding line ending is incomplete in the restored text."
+          },
+          {
+            "decision": "Keep",
+            "match": "writeln('<F1><PgDn>   : 화일의 끝으로   : <F4>     : 현재행의 편집을취소\nwriteln;",
+            "reason": "The following writeln starts a separate help-screen row. The preceding line ending is incomplete in the restored text."
+          },
+          {
+            "decision": "Keep",
+            "match": " writeln('<F5><F5>: 블럭의 처음을 지정    : <F5><F3>:블럭의 끝을 지정\n writeln('<F1><F5>: 블럭의 처음으로 이동  : <F1><F3>:블럭의 끝으로 이동",
+            "reason": "The following writeln starts a separate help-screen row. The preceding line ending is incomplete in the restored text."
+          },
+          {
+            "decision": "Keep",
+            "match": " writeln('<F1><F5>: 블럭의 처음으로 이동  : <F1><F3>:블럭의 끝으로 이동\n writeln;",
+            "reason": "The following writeln starts a separate help-screen row. The preceding line ending is incomplete in the restored text."
+          },
+          {
+            "decision": "Keep",
+            "match": " writeln('<F5><F7>: 블럭을 디스크에서 읽음 : <F5><F8>:블럭을 디스크에 씀\n writeln;",
+            "reason": "The following writeln starts a separate help-screen row. The preceding line ending is incomplete in the restored text."
+          },
+          {
+            "decision": "Keep",
+            "match": " writeln(' 검색은 커서에서 화일의 끝 사이에 있는 내용에 대해서 실시한다\n writeln;",
+            "reason": "The following writeln starts a separate help-screen row. The preceding line ending is incomplete in the restored text."
+          }
+        ]
       }
     },
     "0009": {

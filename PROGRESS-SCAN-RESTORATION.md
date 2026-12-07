@@ -7764,3 +7764,11 @@ September 1987 article 0008. Keep the address arrows beside the two
 end statements in the nested-call example. The text identifies them as
 return locations and discusses call order separately below the example.
 See the [stack article](archive/scans/1987-09/restoration/whole-issue/articles/0008/reading.json).
+
+January 1987 article 0002, BRUSH help screens. Ten writeln rows in
+panels 0771–0825 and 0826–0880 have an opening quote without a closing
+quote in the restored text. Each next row explicitly begins another
+writeln, including the bare calls used for blank display rows. Keep
+each boundary. The catalog records the adjacent text for each decision.
+The line endings remain incomplete in the transcription. See the
+[archived listing](archive/scans/1987-01/restoration/whole-issue/articles/0002/reading.json).
