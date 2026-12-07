@@ -274,7 +274,8 @@
             "match": "270 INPUT \"SEE THE STRATEGY (Y/N) \";A$\n⟦280/290⟧ IF A$ = \"N\" THEN END\n290 IF A$ < > \"Y\" THEN 270",
             "reason": "The input at 270 is followed by two separate IF statements. The first IF has an unresolved printed label."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 62 breaks before visibly numbered BASIC statements. The other breaks retain their individually recorded decisions."
       },
       "variant-125-130": {
         "blocks": [
@@ -733,7 +734,8 @@
             "match": "400 LOCATEX,Y:PRINT\"⟦G400⟧\"\n\"",
             "reason": "Archived graphic G400 has unknown character count and unresolved neighboring quote layout. The separate quote cannot be placed reliably."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 406 breaks before visibly numbered BASIC statements. The other breaks retain their individually recorded decisions."
       }
     },
     "0018": {
@@ -4879,7 +4881,8 @@
             "replacement": "570 PRINT D$;\"RUN CATALOG ENTER\"\n580 PRINT",
             "reason": "Adjacent indexed BASIC statements flank an empty layout row."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 65 breaks before visibly numbered BASIC statements."
       },
       "catalog-list": {
         "blocks": [
@@ -4984,7 +4987,8 @@
             "replacement": "320 PRINT \"PRESS ANY KEY WHEN YOU ARE READY. \";: GET T$: PRINT\n330 HIMEM: 38400",
             "reason": "Adjacent indexed BASIC statements flank an empty layout row."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 41 breaks before visibly numbered BASIC statements."
       },
       "catalog-borrow": {
         "blocks": [
@@ -6580,7 +6584,8 @@
             "replacement": "2420 INVERSE : PRINT \" AUTHOR :\";: NORMAL : PRINT \" \";AU$: PRINT\n2430 INVERSE : PRINT \" BOOK HEIGHT : \";: NORMAL : PRINT \" \";SZ$: PRINT",
             "reason": "Adjacent indexed BASIC statements flank an empty layout row."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 243 breaks before visibly numbered BASIC statements."
       },
       "catalog-search": {
         "blocks": [
@@ -7906,7 +7911,8 @@
             "match": "3200 PRINT : PRINT \"CHANGE ENTRY (Y/N) ?\";: INPUT \" \";M$\n\n     LL::N-NORMAL::T-TALL) : \";SZ $",
             "reason": "Line 3200 ends a complete input statement. The blank row and apparent size-prompt fragment have no verified attachment."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 381 breaks before visibly numbered BASIC statements. The other breaks retain their individually recorded decisions."
       }
     },
     "0022": {
@@ -8944,7 +8950,14 @@
           "quadratic-program"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "PROGRAM quadratic (input, output);\n    VAR\n        a, b, c, discriminant, re, im : real;\n    BEGIN\n        read (a, b, c);\n        IF (a=0) AND (b=0)\n            THEN writeln ('The equation is degenerate.')\n        ELSE IF a=0\n            THEN writeln ('Single roots is', -c/b)\n        ELSE IF c=0\n            THEN writeln ('The roots are', -b/a, 'and', 0)\n        ELSE\n            BEGIN\n                re := -b/(2*a);\n                discriminant := sqr(b) -4*a*c;\n                im := sqrt(abs(discriminant))/(2*a);\n                IF discriminant ≥0\n                    THEN writeln ('The roots are', re+im, 'and',\n                        re−im)\n                    ELSE writeln ('The roots are complex', re,\n                        '+I*', im, 'and', re, '−I*', im)\n            END\n    END; {quadratic }",
+            "reason": "The THEN and ELSE output calls use matching hanging indents for their remaining arguments. The preceding shorter calls fit on individual rows. Preserve both argument continuations and the surrounding block structure."
+          }
+        ]
       },
       "degenerate-pascal": {
         "blocks": [
@@ -9259,7 +9272,20 @@
           "format-keystrokes"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "  A6                    Taget Range를 A6로 지정(실은 A6~J6)\n\n  Ⓡ                     Replicate 실행.",
+            "replacement": "  A6                    Taget Range를 A6로 지정(실은 A6~J6)\n  Ⓡ                     Replicate 실행.",
+            "reason": "The next recorded input after selecting A6 is the explicit return. Remove the empty display row between them."
+          },
+          {
+            "decision": "Keep",
+            "match": "[A4]/-                  Repeating Label 시작.\n  - Ⓡ                   ‘-’ 문자를 되풀이(Repeat)시킴.\n[A4]/R                  Replicate(반복) 시작.\n  Ⓡ                     Source Range를 A4로 지정.\n  B4.J4                 Taget Range를 B4~J4로 지정.\n  Ⓡ                     Replicate 실행-4번 Row에 줄이 생김.\n[A4]/R                  Replicate 시작.\n  J4 Ⓡ                  Source Range를 A4~J4로 지정.\n  A6                    Taget Range를 A6로 지정(실은 A6~J6)\n  Ⓡ                     Replicate 실행.\n[A4]/R.J4 Ⓡ A19 Ⓡ       19번 ROW에 줄 그음.\n[A4]/R.J4 Ⓡ A21 Ⓡ       21번 ROW에 줄 그음.\n[A5]MODEL NOⓇ\n[B5]DESCRIPTIⓇ\n[C5]ONⓇ\n[D5]U/PRICEⓇ /FR         Format Right(오른쪽 정렬)\n[E5]BOHⓇ/FR\n[F5]BOH AMTⓇ/FR\n[G5]RECVDⓇ/FR\n[H5]OUTSⓇ/FR\n[I5]EOHⓇ/FR\n[J5]EOH AMTⓇ/FR\n[D2]“                   Label 시작. ”는 표시되지 않음.\n  ****······FRⓇ\n[E2]AME INVENⓇ\n  ⋮\n[B20]”     TOTALⓇ",
+            "reason": "Each input or cell label occupies its own row. DESCRIPTI and ON are entered into separate cells B5 and C5. The standalone return confirms the preceding target range."
+          }
+        ]
       },
       "formula-keystrokes": {
         "blocks": [
@@ -9286,6 +9312,13 @@
           {
             "match": "E18을 더\n                        하라)",
             "replacement": "E18을 더하라)"
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "[F7]+E7*D7Ⓡ             수식 입력(E7과 D7을 곱한 금액을 F7에 넣어라)\n[F7]/R                  Replicate 시작.\n  Ⓡ                     Source Range를 F7으로 지정.\n  F8.F18Ⓡ               Taget Range를 F8~F18로 지정.\n  RR                    수식의 두 변수가 대응됨. (즉 F8에는 E8×D7이 F18에는 E18×D18이 차례로 들어감)\n[I7]+E7+G7-H7Ⓡ          수식입력.\n[I7]/RⓇ                 Replicate 시작. Source Range는 I7으로 지정.\n  I8.I18Ⓡ               Taget Range는 I8~I18로 지정.\n  RRR                   수식의 세 변수가 대응됨.\n[J7]+I7*D7Ⓡ            .수식입력.\n[J7]/RⓇ J8.J18ⓇRR       J행 Replicate\n[E20]@SUM(E7.E18)Ⓡ       합계 공식 입력(E7부터 E18을 더하라)\n[E20]/RⓇ F20.J20Ⓡ       합계 공식 Replicate",
+            "reason": "Each row supplies its own cell formula, replication command, range selection or confirmation. The five annotation joins keep the explanatory text beside the corresponding input."
           }
         ]
       },
@@ -9752,7 +9785,8 @@
             "match": "20020 CD$(4)=\"대 기 업\" : CD$(5)=\"중 소 기 업\" : CD$(6)=\"학교 및 학⟦분할 글자⟧\n⟦분할 글자⟧ 등 교육기관\"",
             "reason": "Split glyphs or display spacing prevent establishing the exact text across this break."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 387 breaks before visibly numbered BASIC statements. The other breaks retain their individually recorded decisions."
       }
     },
     "0037": {
@@ -9811,7 +9845,8 @@
             "replacement": "120 IF I=0 GOTO 290          '조가 하나로\n130 IF J>15 THEN J=2*INT(I/2)+1 ELSE J=2*INT(I/4)+1",
             "reason": "Adjacent indexed BASIC statements flank an empty layout row."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 28 breaks before visibly numbered BASIC statements."
       },
       "program-3-output": {
         "blocks": [

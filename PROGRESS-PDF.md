@@ -9217,3 +9217,14 @@ QUIC procedure prefixes and branch targets establish command boundaries.
 Kept all 58 breaks, including the four blank separators between groups.
 Compared all 107 rebuilt entries against the prior reader, accounting
 for the five removed rows.
+
+November 1983 catalog export review finished for 107 entries. The
+quadratic example uses matching hanging indents for the final arguments
+in two writeln calls. The spreadsheet example enters DESCRIPTI and ON
+in separate cells. Removed the empty display row before the explicit
+return that confirms A6. The five existing formula annotation joins
+leave each input on its own row. For the eight remaining BASIC listings,
+verified 1,613 breaks before numbered statements and checked the other
+27 against their individual Keep or Uncertain records. Nineteen exports
+have no internal break. Compared every rebuilt download and reader entry
+with the previous projection, accounting for the single removed row.
