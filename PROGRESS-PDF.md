@@ -6690,3 +6690,9 @@ Keep the numbered statements, file announcements and separately
 addressed object-code rows. For every object-only row in SCROLL1,
 SEARCH and the graph subroutine, the preceding byte count leads
 exactly to its address. All 22 January reader projections matched.
+
+January 1985 articles 0003, 0015, 0016 and 0027, eight monitor,
+disassembly and entry examples. Keep the eight-byte rows in the two
+long dumps, whose addresses advance by eight throughout. The circled
+Return in the SPC example establishes even the one-byte input row.
+All 22 January reader projections regenerated exactly.
