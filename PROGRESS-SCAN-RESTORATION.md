@@ -8176,3 +8176,10 @@ separated complete numbered BASIC statements in the PDF-derived listing.
 Removed those separators and kept all 96 breaks between its 97 numbered
 statements. Compared all 26 rebuilt March PDF article entries against
 the previous reader and verified that only the six blank rows changed.
+
+March 1984, articles 0023 and 0032, both paper sources. Removed 28
+empty separators from each regression program and eight from each
+plotting program. Kept the numbered statement boundaries. The arithmetic
+fragment after 831, divisor after 1270 and two breaks within the prompt
+at 20020 remain Uncertain. Compared the rebuilt reader entries and
+verified that only the selected blank rows changed in the four exports.

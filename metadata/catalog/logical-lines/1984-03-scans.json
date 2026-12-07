@@ -3930,8 +3930,177 @@
             "decision": "Keep",
             "match": "1060  IF CD = 5 THEN D(I,NO + K) = EXP (D(I,J1))\n:065  IF CD < 6 THEN 1265\n1070  IF CD = 6 THEN D(I,NO + K) = LOG (D(I,J1)) / LOG (10)",
             "reason": "The PDF lists the intervening IF statement as line 1065 between 1060 and 1070. Preserve both boundaries and the donated scan transcription of its label."
+          },
+          {
+            "decision": "Join",
+            "match": "62  PRINT TAB( 34);\"IF NL>0\": NORMAL\n\n63  PRINT \"  L( 1,0):::L(1,NV),H(1):  1ST EQUATION\"",
+            "replacement": "62  PRINT TAB( 34);\"IF NL>0\": NORMAL\n63  PRINT \"  L( 1,0):::L(1,NV),H(1):  1ST EQUATION\"",
+            "reason": "Remove the empty separator between separate BASIC statements. The following statement starts on its own line."
+          },
+          {
+            "decision": "Join",
+            "match": "510  GOSUB 11000: REM XX INVERSE\n\n511 C1 = 0",
+            "replacement": "510  GOSUB 11000: REM XX INVERSE\n511 C1 = 0",
+            "reason": "Remove the empty separator between separate BASIC statements. The following statement starts on its own line."
+          },
+          {
+            "decision": "Join",
+            "match": "760  PRINT \"    TO SEE MENU TABLE ENTER ANY KEY\": GET T$: HOME\n\n761  PRINT \" SELECT WHAT YOU WANT\": PRINT",
+            "replacement": "760  PRINT \"    TO SEE MENU TABLE ENTER ANY KEY\": GET T$: HOME\n761  PRINT \" SELECT WHAT YOU WANT\": PRINT",
+            "reason": "Remove the empty separator between separate BASIC statements. The following statement starts on its own line."
+          },
+          {
+            "decision": "Join",
+            "match": "762  PRINT \"  MENU           KEY\"\n\n763  PRINT \"  ------------------\"",
+            "replacement": "762  PRINT \"  MENU           KEY\"\n763  PRINT \"  ------------------\"",
+            "reason": "Remove the empty separator between separate BASIC statements. The following statement starts on its own line."
+          },
+          {
+            "decision": "Join",
+            "match": "763  PRINT \"  ------------------\"\n\n765  PRINT \"  DATA             D\"",
+            "replacement": "763  PRINT \"  ------------------\"\n765  PRINT \"  DATA             D\"",
+            "reason": "Remove the empty separator between separate BASIC statements. The following statement starts on its own line."
+          },
+          {
+            "decision": "Join",
+            "match": "765  PRINT \"  DATA             D\"\n\n770  PRINT \"  FITTED Y & RES    F\"",
+            "replacement": "765  PRINT \"  DATA             D\"\n770  PRINT \"  FITTED Y & RES    F\"",
+            "reason": "Remove the empty separator between separate BASIC statements. The following statement starts on its own line."
+          },
+          {
+            "decision": "Join",
+            "match": "770  PRINT \"  FITTED Y & RES    F\"\n\n771  PRINT \"  XX INVERSE        I\"",
+            "replacement": "770  PRINT \"  FITTED Y & RES    F\"\n771  PRINT \"  XX INVERSE        I\"",
+            "reason": "Remove the empty separator between separate BASIC statements. The following statement starts on its own line."
+          },
+          {
+            "decision": "Join",
+            "match": "771  PRINT \"  XX INVERSE        I\"\n\n772  PRINT \"  ANOVA             A\"",
+            "replacement": "771  PRINT \"  XX INVERSE        I\"\n772  PRINT \"  ANOVA             A\"",
+            "reason": "Remove the empty separator between separate BASIC statements. The following statement starts on its own line."
+          },
+          {
+            "decision": "Join",
+            "match": "772  PRINT \"  ANOVA             A\"\n\n773  PRINT \"  RESIDUAL PLOT     R\"",
+            "replacement": "772  PRINT \"  ANOVA             A\"\n773  PRINT \"  RESIDUAL PLOT     R\"",
+            "reason": "Remove the empty separator between separate BASIC statements. The following statement starts on its own line."
+          },
+          {
+            "decision": "Join",
+            "match": "773  PRINT \"  RESIDUAL PLOT     R\"\n\n774  PRINT \"  GRAPH OF DATA     G\"",
+            "replacement": "773  PRINT \"  RESIDUAL PLOT     R\"\n774  PRINT \"  GRAPH OF DATA     G\"",
+            "reason": "Remove the empty separator between separate BASIC statements. The following statement starts on its own line."
+          },
+          {
+            "decision": "Join",
+            "match": "774  PRINT \"  GRAPH OF DATA     G\"\n\n775  PRINT \"  CORR. & COV.      C\"",
+            "replacement": "774  PRINT \"  GRAPH OF DATA     G\"\n775  PRINT \"  CORR. & COV.      C\"",
+            "reason": "Remove the empty separator between separate BASIC statements. The following statement starts on its own line."
+          },
+          {
+            "decision": "Join",
+            "match": "775  PRINT \"  CORR. & COV.      C\"\n\n776  PRINT \"  T,INVERSE T       T\"",
+            "replacement": "775  PRINT \"  CORR. & COV.      C\"\n776  PRINT \"  T,INVERSE T       T\"",
+            "reason": "Remove the empty separator between separate BASIC statements. The following statement starts on its own line."
+          },
+          {
+            "decision": "Join",
+            "match": "776  PRINT \"  T,INVERSE T       T\"\n\n777  PRINT \"  TEST FOR L*B=H    L\"",
+            "replacement": "776  PRINT \"  T,INVERSE T       T\"\n777  PRINT \"  TEST FOR L*B=H    L\"",
+            "reason": "Remove the empty separator between separate BASIC statements. The following statement starts on its own line."
+          },
+          {
+            "decision": "Join",
+            "match": "777  PRINT \"  TEST FOR L*B=H    L\"\n\n778  PRINT \"  SUMMARY TABLE     6\"",
+            "replacement": "777  PRINT \"  TEST FOR L*B=H    L\"\n778  PRINT \"  SUMMARY TABLE     6\"",
+            "reason": "Remove the empty separator between separate BASIC statements. The following statement starts on its own line."
+          },
+          {
+            "decision": "Join",
+            "match": "778  PRINT \"  SUMMARY TABLE     6\"\n\n779  PRINT \"  PREDICTION        P\"",
+            "replacement": "778  PRINT \"  SUMMARY TABLE     6\"\n779  PRINT \"  PREDICTION        P\"",
+            "reason": "Remove the empty separator between separate BASIC statements. The following statement starts on its own line."
+          },
+          {
+            "decision": "Join",
+            "match": "779  PRINT \"  PREDICTION        P\"\n\n780  PRINT \"  TO STOP           Z\"",
+            "replacement": "779  PRINT \"  PREDICTION        P\"\n780  PRINT \"  TO STOP           Z\"",
+            "reason": "Remove the empty separator between separate BASIC statements. The following statement starts on its own line."
+          },
+          {
+            "decision": "Join",
+            "match": "780  PRINT \"  TO STOP           Z\"\n\n782  PRINT \"  ------------------\"",
+            "replacement": "780  PRINT \"  TO STOP           Z\"\n782  PRINT \"  ------------------\"",
+            "reason": "Remove the empty separator between separate BASIC statements. The following statement starts on its own line."
+          },
+          {
+            "decision": "Join",
+            "match": "782  PRINT \"  ------------------\"\n\n784  GET A$:C1 = 0:C2 = NO + NT: IF A$ = \"P\" THEN GOSUB 19000",
+            "replacement": "782  PRINT \"  ------------------\"\n784  GET A$:C1 = 0:C2 = NO + NT: IF A$ = \"P\" THEN GOSUB 19000",
+            "reason": "Remove the empty separator between separate BASIC statements. The following statement starts on its own line."
+          },
+          {
+            "decision": "Join",
+            "match": "793  IF A$ = \"L\" THEN GOSUB 8000\n\n795  IF A$ = \"S\" THEN GOSUB 600",
+            "replacement": "793  IF A$ = \"L\" THEN GOSUB 8000\n795  IF A$ = \"S\" THEN GOSUB 600",
+            "reason": "Remove the empty separator between separate BASIC statements. The following statement starts on its own line."
+          },
+          {
+            "decision": "Join",
+            "match": "3000  REM PRINTING OF D MATRIX\n\n3010 P = 1000",
+            "replacement": "3000  REM PRINTING OF D MATRIX\n3010 P = 1000",
+            "reason": "Remove the empty separator between separate BASIC statements. The following statement starts on its own line."
+          },
+          {
+            "decision": "Join",
+            "match": "3050 K1 = 4 * KK - 3 + C1:K2 = K1 + 1:K3 = K1 + 2:K4 = K1 + 3\n\n3060  IF K1 > C2 THEN RETURN",
+            "replacement": "3050 K1 = 4 * KK - 3 + C1:K2 = K1 + 1:K3 = K1 + 2:K4 = K1 + 3\n3060  IF K1 > C2 THEN RETURN",
+            "reason": "Remove the empty separator between separate BASIC statements. The following statement starts on its own line."
+          },
+          {
+            "decision": "Join",
+            "match": "3400  PRINT : PRINT \"    TO CONTINUE ENTER ANY KEY\": GET T$: HOME\n\n3410 OT = NO + NT: IF K1 = OT THEN RETURN",
+            "replacement": "3400  PRINT : PRINT \"    TO CONTINUE ENTER ANY KEY\": GET T$: HOME\n3410 OT = NO + NT: IF K1 = OT THEN RETURN",
+            "reason": "Remove the empty separator between separate BASIC statements. The following statement starts on its own line."
+          },
+          {
+            "decision": "Join",
+            "match": "4000  REM REGRESSION COEFFICIENT\n\n4020 B(NV) = T(NV,NV + 1) / T(NV,NV)",
+            "replacement": "4000  REM REGRESSION COEFFICIENT\n4020 B(NV) = T(NV,NV + 1) / T(NV,NV)",
+            "reason": "Remove the empty separator between separate BASIC statements. The following statement starts on its own line."
+          },
+          {
+            "decision": "Join",
+            "match": "8002 VN = NV: IF C5 = 6 THEN 8220\n\n8003 :NS = NV + 1 + NL",
+            "replacement": "8002 VN = NV: IF C5 = 6 THEN 8220\n8003 :NS = NV + 1 + NL",
+            "reason": "Remove the empty separator between separate BASIC statements. The following statement starts on its own line."
+          },
+          {
+            "decision": "Join",
+            "match": "8220 RS = WS:RF = NL:RM = R6 / RF\n\n8222 NV = VN",
+            "replacement": "8220 RS = WS:RF = NL:RM = R6 / RF\n8222 NV = VN",
+            "reason": "Remove the empty separator between separate BASIC statements. The following statement starts on its own line."
+          },
+          {
+            "decision": "Join",
+            "match": "11644 A1(I,J) = A1(I,J) + T(N2 + K,N1 + J) * T(N2 + K,N1 + I)\n\n11650  NEXT K: PRINT A1(I,J),I;J",
+            "replacement": "11644 A1(I,J) = A1(I,J) + T(N2 + K,N1 + J) * T(N2 + K,N1 + I)\n11650  NEXT K: PRINT A1(I,J),I;J",
+            "reason": "Remove the empty separator between separate BASIC statements. The following statement starts on its own line."
+          },
+          {
+            "decision": "Join",
+            "match": "12125  PRINT \"---------------------------------------\": PRINT\n\n12126  IF NF > 0 THEN 18000",
+            "replacement": "12125  PRINT \"---------------------------------------\": PRINT\n12126  IF NF > 0 THEN 18000",
+            "reason": "Remove the empty separator between separate BASIC statements. The following statement starts on its own line."
+          },
+          {
+            "decision": "Join",
+            "match": "13003 C4 = 13: GOSUB 10010:C4 = 0\n\n13004  INPUT \"VARIABLE OF X-AXIS=\";IR: IF IR = 0 THEN FOR I = 1 TO ND:V(I) = FY(I): NEXT I: GOTO 13006",
+            "replacement": "13003 C4 = 13: GOSUB 10010:C4 = 0\n13004  INPUT \"VARIABLE OF X-AXIS=\";IR: IF IR = 0 THEN FOR I = 1 TO ND:V(I) = FY(I): NEXT I: GOTO 13006",
+            "reason": "Remove the empty separator between separate BASIC statements. The following statement starts on its own line."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 611 breaks before numbered BASIC statements. The arithmetic continuation after 831 remains Uncertain."
       },
       "regression-input-example": {
         "blocks": [
@@ -4970,8 +5139,57 @@
             "decision": "Uncertain",
             "match": "20020 INPUT \"WHAT IS THE NAME OF TABLE TO INITIALIZE ?\n\n                              \";NAME",
             "reason": "The blank and indented rows fall within the quoted prompt. Its spacing is unresolved."
+          },
+          {
+            "decision": "Join",
+            "match": "410 PRINT : PRINT : PRINT : PRINT\n\n420 PRINT \"MOVE PLOT CURSOR WITH KEYS\": PRINT \"I J K M P= PLOT Q=QUIT\"",
+            "replacement": "410 PRINT : PRINT : PRINT : PRINT\n420 PRINT \"MOVE PLOT CURSOR WITH KEYS\": PRINT \"I J K M P= PLOT Q=QUIT\"",
+            "reason": "Remove the empty separator between separate BASIC statements. The following statement starts on its own line."
+          },
+          {
+            "decision": "Join",
+            "match": "880 BYTE = 24:CYCLE = 2: GOTO 480\n\n900 IF SYMBOL > 3 THEN 930",
+            "replacement": "880 BYTE = 24:CYCLE = 2: GOTO 480\n900 IF SYMBOL > 3 THEN 930",
+            "reason": "Remove the empty separator between separate BASIC statements. The following statement starts on its own line."
+          },
+          {
+            "decision": "Join",
+            "match": "1080 IF KSVE$ < > \"P\" THEN 1150\n\n1090 REM",
+            "replacement": "1080 IF KSVE$ < > \"P\" THEN 1150\n1090 REM",
+            "reason": "Remove the empty separator between separate BASIC statements. The following statement starts on its own line."
+          },
+          {
+            "decision": "Join",
+            "match": "1220 N = N + 1:ADDR = ADDR - ASVE\n\n1230 IF N < MAX THEN 1270",
+            "replacement": "1220 N = N + 1:ADDR = ADDR - ASVE\n1230 IF N < MAX THEN 1270",
+            "reason": "Remove the empty separator between separate BASIC statements. The following statement starts on its own line."
+          },
+          {
+            "decision": "Join",
+            "match": "                              \";NAME\n\n20030 ADDR = ASVE",
+            "replacement": "                              \";NAME\n20030 ADDR = ASVE",
+            "reason": "Remove the empty separator between separate BASIC statements. The following statement starts on its own line."
+          },
+          {
+            "decision": "Join",
+            "match": "20160 DATA 62,36,45,54,04,00\n\n20170 FOR I = 0 TO 5: READ A: POKE INIT + I,A: NEXT",
+            "replacement": "20160 DATA 62,36,45,54,04,00\n20170 FOR I = 0 TO 5: READ A: POKE INIT + I,A: NEXT",
+            "reason": "Remove the empty separator between separate BASIC statements. The following statement starts on its own line."
+          },
+          {
+            "decision": "Join",
+            "match": "25030 ADDR = PEEK (LAST) + 256 * PEEK (LAST + 1): PRINT D$;\"BSAVE\";NAME$;\",A\";ASVE;\",L\";ADDR: GOTO 10000\n\n26000 REM",
+            "replacement": "25030 ADDR = PEEK (LAST) + 256 * PEEK (LAST + 1): PRINT D$;\"BSAVE\";NAME$;\",A\";ASVE;\",L\";ADDR: GOTO 10000\n26000 REM",
+            "reason": "Remove the empty separator between separate BASIC statements. The following statement starts on its own line."
+          },
+          {
+            "decision": "Join",
+            "match": "26030 DRAW I AT X,Y:X = X + 60: IF X > 254 THEN X = 25:Y = Y + 60: IF Y > 124 THEN Y = 25: IF I < > N THEN VTAB 22: PRINT \" HIT RETURN TO GO ON.\"; GOSUB 30000: HGR\n\n26040 I = I + 1: IF I > N THEN 10000",
+            "replacement": "26030 DRAW I AT X,Y:X = X + 60: IF X > 254 THEN X = 25:Y = Y + 60: IF Y > 124 THEN Y = 25: IF I < > N THEN VTAB 22: PRINT \" HIT RETURN TO GO ON.\"; GOSUB 30000: HGR\n26040 I = I + 1: IF I > N THEN 10000",
+            "reason": "Remove the empty separator between separate BASIC statements. The following statement starts on its own line."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 159 breaks before numbered BASIC statements. The divisor fragment and the two breaks within the prompt at 20020 remain Uncertain."
       },
       "b-p227-session-title": {
         "blocks": [
