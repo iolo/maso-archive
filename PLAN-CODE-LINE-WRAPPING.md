@@ -118,3 +118,16 @@ including adjacent ampersands across a wrap in the DATA list. Article
 labels beside them remain in the archive. The reader audit records the
 two Centronics pin columns and the BASIC token lookup table as tables
 and checks their text digests before applying those decisions again.
+
+The adjacent-numbered-row paragraph review now accounts for all its
+flagged passages. March 1984 article 0009 retains a separate 58-line
+export of the annotated walkthrough in each witness. The May and July
+1985 and August 1987 volumes add six exports, including a cassette
+reload transcript and the example with three lines numbered 10.
+
+The reader audit includes 12,830 figure records across paper witnesses.
+Each record identifies its article, region IDs, caption, asset and exports
+sharing a region. Captions and listing transcriptions can occupy separate
+regions. For instance, the May 1984 article 0025 BIOS jump-table figure
+has a separately anchored listing-1-bios-jump-table export. Figure review
+must compare the article's listings, page evidence and restoration record.

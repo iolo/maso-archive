@@ -195,6 +195,16 @@
           "article": "0026",
           "item": "pointers-1"
         }
+      },
+      "cassette-save-command": {
+        "block": "result133-labels",
+        "excerpt": "BSAVE CAS:CCC,&H8000,&H8100",
+        "format": "txt"
+      },
+      "cassette-reload-session": {
+        "block": "result133-labels",
+        "excerpt": "BLOAD CAS:\nLIST\n10 FOR I=1 TO 10\n20 PRINT I;\n30 NEXT\nOK\nRUN\nSyntax error IN 10\nLIST\n16877\n20 PRINT I\n30 NEXT\nOK",
+        "format": "txt"
       }
     },
     "0002": {
@@ -602,6 +612,11 @@
         "items": [
           "basic-a-1"
         ],
+        "format": "bas"
+      },
+      "array-input": {
+        "block": "errors-4",
+        "excerpt": "10 INPUT “DATA의 수는?”;N\n20 DIM LK$ (N), S (N)",
         "format": "bas"
       }
     },
@@ -1118,5 +1133,23 @@
         "format": "txt"
       }
     }
+  },
+  "prose_example_items": {
+    "0001": [
+      "result133-labels"
+    ],
+    "0022": [
+      "errors-4"
+    ]
+  },
+  "figure_code_regions": {
+    "0001": [
+      "result133"
+    ]
+  },
+  "mixed_prose_regions": {
+    "0022": [
+      "errors"
+    ]
   }
 }

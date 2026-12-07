@@ -85,6 +85,17 @@ def reader_inventory(data, projection):
                 raise ValueError(f'{target}: export differs from reader')
             yield dict(**source, kind='export', blocks=listing['blocks'], path=str(target.relative_to(ROOT)),
                        format=target.suffix[1:], sha256=hashlib.sha256(content).hexdigest())
+        files_by_region = {}
+        for listing in listings:
+            for anchor in listing['blocks']:
+                regions = ([anchor.removeprefix('figure:')] if anchor.startswith('figure:')
+                           else blocks.get(anchor, {}).get('regionIds', []))
+                for region in regions:
+                    files_by_region.setdefault(region, set()).add(listing['file'])
+        for figure in doc['scan']['figures']:
+            related = {name for region in figure['region_ids'] for name in files_by_region.get(region, ())}
+            yield dict(**source, kind='figure', figure=figure['id'], regions=figure['region_ids'],
+                       caption=figure.get('caption') or '', asset=figure.get('asset'), related_exports=sorted(related))
         for i, b in blocks.items():
             if i in used or b['type'] != 'paragraph':
                 continue

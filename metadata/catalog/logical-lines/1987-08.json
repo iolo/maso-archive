@@ -79,6 +79,16 @@
           "dump"
         ],
         "format": "txt"
+      },
+      "auto-syntax": {
+        "block": "c42",
+        "excerpt": "AUTO (시작행 번호), (변경 초기행번호), (증가분)",
+        "format": "txt"
+      },
+      "repeated-line-numbers": {
+        "block": "c42",
+        "excerpt": "10 FOR I=1 TO 10\n10 PRINT I\n10 NEXT",
+        "format": "bas"
       }
     },
     "0006": {
@@ -824,5 +834,18 @@
         "format": "txt"
       }
     }
+  },
+  "prose_example_items": {
+    "0005": [
+      "c42"
+    ]
+  },
+  "mixed_prose_regions": {
+    "0005": [
+      "c42",
+      "a43",
+      "b43",
+      "c43"
+    ]
   }
 }

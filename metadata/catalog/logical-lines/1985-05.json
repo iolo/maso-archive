@@ -1003,6 +1003,11 @@
           "p72-r5-1"
         ],
         "format": "bas"
+      },
+      "sum-and-average-fragment": {
+        "block": "p69-l2-labels",
+        "excerpt": "100 '합계와 평균\n110 INPUT A\n120 INPUT B\n130 INPUT C\n140 INPUT D\n⋮\n200 S=A+B+C+D+--------",
+        "format": "bas"
       }
     },
     "0029": {
@@ -1426,5 +1431,15 @@
         "format": "bas"
       }
     }
+  },
+  "prose_example_items": {
+    "0027": [
+      "p69-l2-labels"
+    ]
+  },
+  "figure_code_regions": {
+    "0027": [
+      "p69-l2"
+    ]
   }
 }

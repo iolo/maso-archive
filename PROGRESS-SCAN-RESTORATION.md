@@ -7570,3 +7570,11 @@ assemble/rebuild/audit the full 228–241 article. Complete every remaining Marc
 article, heading, source disposition and whole-issue export/completion audit.
 See the [M62 handoff](docs/SCAN-RESTORATION-1984-03-M62.md) and
 [accepted continuation](metadata/catalog/scan-restoration/1984-03-ad-continuation.json).
+
+The May 1985 volume's article 0027 now preserves the printed ellipsis
+and unfinished sum in its introductory BASIC example. July 1985 articles
+0001 and 0022 add the cassette save command, reload/error transcript,
+and array declaration example. August 1987 article 0005 preserves the
+AUTO syntax and three successive lines numbered 10 in the discussion
+of interpreter links. Browser copy and download checks covered all 417
+exports across these three volumes.

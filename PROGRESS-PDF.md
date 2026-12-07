@@ -4901,3 +4901,9 @@ keeps STEP 1024 on its FOR line. The FC-100 example keeps the printed
 DATA punctuation, including the doubled ampersand visible across the
 last wrap. Article 0023 keeps each illustrative DATA row and omits its
 adjacent variable label from the source download.
+
+The March 1984 volume's article 0009 has a separate export of the 58
+numbered statements in the annotated walkthrough in both paper
+witnesses. Statement 1310 begins immediately after statement 1300
+on one printed row. Both remain independently copyable logical lines.
+All 242 March exports passed the reader copy and download check.
