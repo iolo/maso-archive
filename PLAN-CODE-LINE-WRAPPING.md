@@ -400,3 +400,12 @@ indexed continuation rows. This preserves individually reviewed
 continuations even when their text begins with digits. The combined
 evidence now covers all retained breaks in 834 article witnesses,
 leaving 190 to reconcile. All 7,756 reader comparisons passed.
+
+Further catalog counts specify screen breaks, surviving boundaries or
+breaks between printed labels. Short examples sometimes spell out the
+count. The audit compares these counts with the number of internal
+export breaks and excludes counts stated only for rows or for a
+subset of boundaries. It now matches 1,875 counted Keep reviews.
+Together with the other evidence this covers every retained break in
+862 article witnesses, leaving 162 to reconcile. All 7,756 reader
+comparisons passed.

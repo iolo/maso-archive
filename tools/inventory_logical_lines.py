@@ -448,6 +448,22 @@ def source_block_transitions(listing, blocks):
     return transitions if rows == listing['text'].splitlines() else []
 
 
+def reviewed_break_count(review):
+    """Read an explicit count of kept breaks, excluding partial counts and row counts."""
+    words = 'zero one two three four five six seven eight nine ten eleven twelve'.split()
+    match = re.match(r'^Keep (?:all |the )?(\d+|[a-z]+) '
+                     r'(?:(?:internal|displayed|remaining|surviving|screen|addressed row) )?'
+                     r'(?:breaks?|boundaries|boundary)(?=[. ])', review)
+    if not match:
+        return None
+    count = match[1]
+    if count.isdigit():
+        return int(count)
+    if count == 'both':
+        return 2
+    return words.index(count) if count in words else None
+
+
 def reader_inventory(data, projection):
     entries = read(projection)
     basic_indexes = {entry['export']: entry for entry in indexed_basic_inventory(projection.parent)}
@@ -963,10 +979,9 @@ def reader_inventory(data, projection):
                     if matches:
                         record[f'keep_{rule}_block_transitions'] = matches
             review = recipe.get('boundary_review', '')
-            counted = re.match(r'^Keep (?:all |the )?([0-9]+) (?:(?:internal|displayed|remaining|surviving) )?'
-                               r'breaks?(?: between (?:numbered BASIC statements|restored numbered BASIC lines))?\.', review)
-            if counted and int(counted[1]) == len(listing['text'].splitlines()) - 1:
-                record['counted_keep_review'] = dict(breaks=int(counted[1]), reason=review)
+            counted = reviewed_break_count(review)
+            if counted == len(listing['text'].splitlines()) - 1:
+                record['counted_keep_review'] = dict(breaks=counted, reason=review)
             elif review.startswith(('Keep all breaks. ', 'Keep the restored row boundaries. ')):
                 record['whole_listing_keep_review'] = review
             if basic := basic_indexes.get(record['path']):
