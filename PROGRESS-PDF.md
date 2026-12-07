@@ -2,6 +2,8 @@
 
 ## September 1984 logical listings · 2026-12-07
 
+The September 1984 logical-line pass is complete for the restored article maps. All 116 mapped code blocks are represented. The volunteer reader passed clipboard and download-content checks at a 320-pixel viewport for all 52 exports (2,870 lines). The medical billing program spans two archived listing groups and exports as one 234-line program. Six wrapped Z80 DEFM strings were joined with a space confirmed by the accompanying hex dumps. The typing practice assembly report retains its printed diagnostics, and the BASIC recovery article preserves the two memory snapshots separately. Program execution remains unverified.
+
 The third September batch covers 애플 포트란 (0019), PIA 시리즈 SAM (0026), and 모니터를 이용한 작표 도구 (0028). Three BASIC PRINT statements now occupy one line each. The FORTRAN example retains both A-marked continuation records. Seven SAM examples export separately and the speech editor spans two source blocks. Its transcribed GOTO 24 on line 180 remains unresolved. The plotting examples retain independent line numbers. All 35 September reader entries match the exports, totaling 1,666 lines. Execution remains unverified.
 
 The second September batch covers seven articles (0007–0011, 0015, 0017). All 14 BASIC listings retain strictly increasing numbered rows. The archive already reunites the two-region statements at 몽타쥬 line 640 and 공포의 게떼 line 7200. The five accompanying hex dumps retain one addressed row per line. Each subsequent address agrees with the preceding byte count. All 23 September exports matched their reader entries byte for byte, totaling 1,552 logical lines. Execution remains unverified.

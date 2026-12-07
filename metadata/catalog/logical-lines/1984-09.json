@@ -334,6 +334,178 @@
         "format": "bas",
         "joins": []
       }
+    },
+    "0014": {
+      "exercise-data-example": {
+        "blocks": [
+          "p67r04-text-02"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "typing-basic": {
+        "blocks": [
+          "p75r02-text",
+          "p75r03-text",
+          "p76r01-text"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "tak-assembly-report": {
+        "blocks": [
+          "p76r03-text",
+          "p77r01-text",
+          "p77r02-text"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0018": {
+      "z80-listing-one-addressed": {
+        "blocks": [
+          "opening-p99r06-text",
+          "opening-p100r07-text",
+          "opening-p101r06-text"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "80AB'\t52 4F 54\tHEAD:\tDEFM\t'ROTATE AND\n\t\t\t\tSHIFT TEST.........$'",
+            "replacement": "80AB'\t52 4F 54\tHEAD:\tDEFM\t'ROTATE AND SHIFT TEST.........$'"
+          },
+          {
+            "match": "80CA'\t50 52 45\tINPUT:\tDEFM\t'PRESS ANY KEY\n\t\t\t\t(TO EXIT -- @) : $'",
+            "replacement": "80CA'\t50 52 45\tINPUT:\tDEFM\t'PRESS ANY KEY (TO EXIT -- @) : $'"
+          }
+        ]
+      },
+      "z80-listing-one-hex-dump": {
+        "blocks": [
+          "opening-p101r07-text",
+          "opening-p101r08-text"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "z80-listing-two-addressed": {
+        "blocks": [
+          "middle-p103r04-text",
+          "middle-p104r02-text"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "8585'\t32 20 42\tMSSG:\tDEFM\t'2 BCD TO 8 BIT\n\t\t\t\tBINARY.....$'",
+            "replacement": "8585'\t32 20 42\tMSSG:\tDEFM\t'2 BCD TO 8 BIT BINARY.....$'"
+          }
+        ]
+      },
+      "z80-listing-two-hex-dump": {
+        "blocks": [
+          "middle-p104r03-text",
+          "middle-p104r04-text"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "z80-listing-three-addressed": {
+        "blocks": [
+          "middle-p105r03-text",
+          "middle-p106r02-text",
+          "middle-p107r02-text"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "10A8'\t52 4F 54\tHEAD:\tDEFM\t'ROTATE AND\n\t\t\t\tSHIFT TEST.........$'",
+            "replacement": "10A8'\t52 4F 54\tHEAD:\tDEFM\t'ROTATE AND SHIFT TEST.........$'"
+          },
+          {
+            "match": "10C7'\t50 52 45\tINPUT:\tDEFM\t'PRESS ANY KEY\n\t\t\t\t(TO EXIT -- @) : $'",
+            "replacement": "10C7'\t50 52 45\tINPUT:\tDEFM\t'PRESS ANY KEY (TO EXIT -- @) : $'"
+          }
+        ]
+      },
+      "z80-listing-three-hex-dump": {
+        "blocks": [
+          "middle-p108r02-text"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "z80-listing-four-addressed": {
+        "blocks": [
+          "middle-p108r04-text",
+          "ending-p109r02-text"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "157F'\t32 20 42\tMSSG:\tDEFM\t'2 BCD  TO 8 BIT\n\t\t\t\tBINARY.....$'",
+            "replacement": "157F'\t32 20 42\tMSSG:\tDEFM\t'2 BCD  TO 8 BIT BINARY.....$'"
+          }
+        ]
+      },
+      "z80-listing-four-hex-dump": {
+        "blocks": [
+          "ending-p109r03-text"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0024": {
+      "medical-calculator-basic": {
+        "blocks": [
+          "opening-p138r05-text",
+          "opening-p139r01-text",
+          "opening-p140r01-text",
+          "opening-p141r01-text",
+          "ending-p142r01-text",
+          "ending-p143r01-text"
+        ],
+        "format": "bas",
+        "joins": []
+      }
+    },
+    "0027": {
+      "p177r05-code": {
+        "blocks": [
+          "p177r05-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "p177r06-code": {
+        "blocks": [
+          "p177r06-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p178r01-code": {
+        "blocks": [
+          "p178r01-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p179r03-code": {
+        "blocks": [
+          "p179r03-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p179r04-code": {
+        "blocks": [
+          "p179r04-code"
+        ],
+        "format": "txt",
+        "joins": []
+      }
     }
   },
   "volume": "1984-09"
