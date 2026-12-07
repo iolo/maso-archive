@@ -2,6 +2,23 @@
 
 Updated 2026-11-25. Follow [PLAN-SCAN-RESTORATION.md](PLAN-SCAN-RESTORATION.md).
 
+## March 1984 donated scan logical listings · final pass
+
+All 114 archived code blocks in 27 articles have listing assignments.
+The 113 exports record 1,590 joins. The word processor (0035) continues
+through line 4150 on the donated scans. Its graphics coordinates, disk
+commands and printer routine are included. Line 1050 retains the
+uncertain break before the closing display quote. In the regression
+program (0023), the source panels meet between lines 4215 and 4220.
+Line 831 retains the unresolved numerical expression. The shape-table
+listing (0032) keeps the unresolved breaks at 1270 and 20020, with
+four example screens available independently. The interpreter feature
+(0001) preserves the separate annotation following line 3250.
+
+All 113 JPEG listings passed the narrow-screen reader, download and
+clipboard checks. The March PDF witness has its own exports. Execution
+of the donated-scan programs remains unverified.
+
 ## March 1984 donated scan logical listings · first pass
 
 The JPEG witness has 27 articles with archived code blocks. This pass
