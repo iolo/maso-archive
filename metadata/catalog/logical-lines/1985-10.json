@@ -1,6 +1,198 @@
 {
   "volume": "1985-10",
   "articles": {
+    "0001": {
+      "basic": {
+        "blocks": [
+          "basic"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "sample-dump": {
+        "blocks": [
+          "sample-dump"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "files-output": {
+        "blocks": [
+          "files-output"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "sector-output": {
+        "blocks": [
+          "sector-output"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "fat": {
+        "blocks": [
+          "fat"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "directory": {
+        "blocks": [
+          "directory"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "sector12": {
+        "blocks": [
+          "sector12"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "sector13": {
+        "blocks": [
+          "sector13"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "sector14": {
+        "blocks": [
+          "sector14"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "sector32": {
+        "blocks": [
+          "sector32"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "directory2": {
+        "blocks": [
+          "directory2"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "sector52": {
+        "blocks": [
+          "sector52"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "bootdump": {
+        "blocks": [
+          "bootdump"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "boot-disasm": {
+        "blocks": [
+          "boot-disasm"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "read-asm": {
+        "blocks": [
+          "read-asm"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "write-basic": {
+        "blocks": [
+          "write-basic"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "write-example-bytes": {
+        "blocks": [
+          "write-example-bytes"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "sector200": {
+        "blocks": [
+          "sector200"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "boot2-asm": {
+        "blocks": [
+          "boot2-asm"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "fcb": {
+        "blocks": [
+          "fcb"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "error": {
+        "blocks": [
+          "error"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "drive-example": {
+        "blocks": [
+          "drive-example"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "annotated-assembly": {
+        "blocks": [
+          "annotated-assembly"
+        ],
+        "format": "asm",
+        "joins": [],
+        "indexed_assembly_fields": true
+      },
+      "boot-new-dump": {
+        "blocks": [
+          "boot-new-dump"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "boot-write-basic": {
+        "blocks": [
+          "boot-write-basic"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "save-main-basic": {
+        "blocks": [
+          "save-main-basic"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "load-main-basic": {
+        "blocks": [
+          "load-main-basic"
+        ],
+        "format": "bas",
+        "joins": []
+      }
+    },
     "0003": {
       "worked-output": {
         "blocks": [

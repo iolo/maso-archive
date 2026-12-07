@@ -165,6 +165,29 @@ def apple_assembler_source(text, rows):
     return '\n'.join(lines) + '\n'
 
 
+def assembly_source_fields(text, corrections, block):
+    rows = [r for r in corrections['assembly_physical_row_index'] if r['block_id'] == block]
+    headers = [r for r in corrections['assembly_header_index'] if r['block_id'] == block]
+    ordered = sorted(rows + headers, key=lambda r: r['utf8_byte_start'])
+    if text.splitlines() != [r['transcription_excerpt'] for r in ordered]:
+        raise ValueError(f'Assembly printout differs from archived rows: {block}')
+    fields = {}
+    for field in corrections['assembly_column_field_index']:
+        if field['block_id'] == block and field['field'] in ('label', 'mnemonic', 'operand', 'comment'):
+            fields.setdefault(field['source_line_number'], []).append(field)
+    statements = []
+    for row in rows:
+        if row['unnumbered_continuation']:
+            continue
+        first = fields[row['source_line_number']][0]
+        offset = first['utf8_byte_start'] - row['utf8_byte_start']
+        statement = row['transcription_excerpt'].encode()[offset:].decode()
+        if not statement.startswith(first['transcription_excerpt']):
+            raise ValueError(f'Assembly source field differs: {block}')
+        statements.append(statement)
+    return '\n'.join(statements) + '\n'
+
+
 def assembly_statement_columns(text, rows):
     if text.splitlines() != [row['text'] for row in rows]:
         raise ValueError('Assembler printout differs from indexed rows')
@@ -460,6 +483,9 @@ def export(plan, output, reader=None):
                     units = [u for u in corrections['logical_listing_line_index']
                              if u['listing_id'] == spec['assembler_group']]
                     text = assembler_source(text, units)
+                if spec.get('indexed_assembly_fields'):
+                    block, = ids
+                    text = assembly_source_fields(text, corrections, block)
                 if spec.get('indexed_fortran'):
                     block, = ids
                     text = indexed_fortran_source(text, corrections, block)
