@@ -7777,3 +7777,9 @@ December 1992 article 0024, page 312 command examples and pages
 Both command pairs repeat the DOS prompt. In each data example the
 second row starts its own DB or DW directive. All 237 December reader
 exports matched the previous build byte for byte.
+
+December 1992 article 0024, assembly listings 1–5. Recorded Keep for
+595 boundaries. Listing 1 gives each external procedure its own EXTRN
+directive. In listings 2–5 each indented nonblank row starts with an
+instruction, macro invocation or directive. The data rows repeat DB or
+DW. All 237 December exports matched the preceding reader byte for byte.
