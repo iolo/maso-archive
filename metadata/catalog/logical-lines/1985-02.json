@@ -957,6 +957,712 @@
         "format": "txt",
         "joins": []
       }
+    },
+    "0039": {
+      "fn24-code": {
+        "blocks": [
+          "fn24-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "fn25-code": {
+        "blocks": [
+          "fn25-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "fn27-code": {
+        "blocks": [
+          "fn27-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "allocation105-master": {
+        "blocks": [
+          "allocation105-master"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "FFB0: FF 83 FC 00 00 01 FF FF FF FF FF FF FE\n      FF F0 C0 ⟦dot band; count unknown⟧",
+            "replacement": "FFB0: FF 83 FC 00 00 01 FF FF FF FF FF FF FE FF F0 C0 ⟦dot band; count unknown⟧"
+          }
+        ]
+      },
+      "allocation105-empty": {
+        "blocks": [
+          "allocation105-empty"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "FF90: 00 00 00 00 00 00 00 00 00 00 00 00 00\n      00 00 00 ⟦dot band; count unknown⟧",
+            "replacement": "FF90: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ⟦dot band; count unknown⟧"
+          }
+        ]
+      },
+      "fn28-code": {
+        "blocks": [
+          "fn28-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "fn29-code": {
+        "blocks": [
+          "fn29-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "fn28b-code": {
+        "blocks": [
+          "fn28b-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "fn30-code": {
+        "blocks": [
+          "fn30-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "fn31-code": {
+        "blocks": [
+          "fn31-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "dpb106-dump": {
+        "blocks": [
+          "dpb106-dump"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "FA73: 20 00 03 07 00 8B 00 2F 00 C0 00 0C 00\n      ⟦dot band; count unknown⟧/⟦dot band; count unknown⟧",
+            "replacement": "FA73: 20 00 03 07 00 8B 00 2F 00 C0 00 0C 00 ⟦dot band; count unknown⟧/⟦dot band; count unknown⟧"
+          }
+        ]
+      },
+      "stat107-output": {
+        "blocks": [
+          "stat107-output"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "fn32-code": {
+        "blocks": [
+          "fn32-code-left",
+          "fn32-code-right"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "make107-basic": {
+        "blocks": [
+          "make107-basic"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "file107-output": {
+        "blocks": [
+          "file107-output"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "fn20-code": {
+        "blocks": [
+          "fn20-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "fn22-21-16-code": {
+        "blocks": [
+          "fn22-21-16-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "fn33-code": {
+        "blocks": [
+          "fn33-code"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0047": {
+      "poke-example": {
+        "blocks": [
+          "poke-example"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "list1": {
+        "blocks": [
+          "list1-left",
+          "list1-middle",
+          "list1-right"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "list2": {
+        "blocks": [
+          "list2-left",
+          "list2-right"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "100 TEXT : HOME : IF (( PEEK (768) = 1\n60) AND ( PEEK (810) = 202)) THEN 1",
+            "replacement": "100 TEXT : HOME : IF (( PEEK (768) = 160) AND ( PEEK (810) = 202)) THEN 1"
+          },
+          {
+            "match": "60) AND ( PEEK (810) = 202)) THEN 1\n30",
+            "replacement": "60) AND ( PEEK (810) = 202)) THEN 130"
+          },
+          {
+            "match": "120 VTAB 12: HTAB 7: PRINT \" CAN NOT F\nIND CLOCK ROUTINE \": PRINT : HTAB 1",
+            "replacement": "120 VTAB 12: HTAB 7: PRINT \" CAN NOT FIND CLOCK ROUTINE \": PRINT : HTAB 1"
+          },
+          {
+            "match": "IND CLOCK ROUTINE \": PRINT : HTAB 1\n0: PRINT \" PLEASE LOAD DUMP LIST \":",
+            "replacement": "IND CLOCK ROUTINE \": PRINT : HTAB 10: PRINT \" PLEASE LOAD DUMP LIST \":"
+          },
+          {
+            "match": "0: PRINT \" PLEASE LOAD DUMP LIST \":\nEND",
+            "replacement": "0: PRINT \" PLEASE LOAD DUMP LIST \": END"
+          },
+          {
+            "match": "130 PS = 3 * 256 + (14 * 16 + 3): CALL\n768: CALL 815",
+            "replacement": "130 PS = 3 * 256 + (14 * 16 + 3): CALL 768: CALL 815"
+          },
+          {
+            "match": "135 PRINT : PRINT \" IT IS A VERY IMPO\nRTANT WORKING FOR YOUR CLOCK AND Y",
+            "replacement": "135 PRINT : PRINT \" IT IS A VERY IMPORTANT WORKING FOR YOUR CLOCK AND Y"
+          },
+          {
+            "match": "RTANT WORKING FOR YOUR CLOCK AND Y\nOU MUST DO VERY CAREFULLY !! \"",
+            "replacement": "RTANT WORKING FOR YOUR CLOCK AND YOU MUST DO VERY CAREFULLY !! \""
+          },
+          {
+            "match": "140 SM = 0: VTAB 10: INPUT \"WHAT HOUR ?\n\";A$:A = VAL (A$)",
+            "replacement": "140 SM = 0: VTAB 10: INPUT \"WHAT HOUR ?\";A$:A = VAL (A$)"
+          },
+          {
+            "match": "160 SM = A * 3600: POKE PS + 3,A: VTAB\n12: INPUT \"WHAT MINUTE ? \";A$:A = VAL",
+            "replacement": "160 SM = A * 3600: POKE PS + 3,A: VTAB 12: INPUT \"WHAT MINUTE ? \";A$:A = VAL"
+          },
+          {
+            "match": "12: INPUT \"WHAT MINUTE ? \";A$:A = VAL\n(A$)",
+            "replacement": "12: INPUT \"WHAT MINUTE ? \";A$:A = VAL (A$)"
+          },
+          {
+            "match": "180 SM = SM + A * 60: POKE PS + 4,A: VTAB\n14: INPUT \"WHAT SECOND ? \";A$:A = VAL",
+            "replacement": "180 SM = SM + A * 60: POKE PS + 4,A: VTAB 14: INPUT \"WHAT SECOND ? \";A$:A = VAL"
+          },
+          {
+            "match": "14: INPUT \"WHAT SECOND ? \";A$:A = VAL\n(A$)",
+            "replacement": "14: INPUT \"WHAT SECOND ? \";A$:A = VAL (A$)"
+          },
+          {
+            "match": "200 SM = SM + A: POKE PS + 5,A: POKE PS\n+ 6,0: POKE PS + 7,0",
+            "replacement": "200 SM = SM + A: POKE PS + 5,A: POKE PS + 6,0: POKE PS + 7,0"
+          },
+          {
+            "match": "210 VTAB 16: INPUT \" IF OK ! THEN PRE\nSS 'Q' ELSE ANY KEY \";A$: IF A$ < >",
+            "replacement": "210 VTAB 16: INPUT \" IF OK ! THEN PRESS 'Q' ELSE ANY KEY \";A$: IF A$ < >"
+          },
+          {
+            "match": "SS 'Q' ELSE ANY KEY \";A$: IF A$ < >\n\"Q\" THEN 140",
+            "replacement": "SS 'Q' ELSE ANY KEY \";A$: IF A$ < > \"Q\" THEN 140"
+          },
+          {
+            "match": "220 VTAB 18: PRINT \" IF YOU WANT START\nTHEN ANY KEY !! \";: GET A$: CALL 8",
+            "replacement": "220 VTAB 18: PRINT \" IF YOU WANT START THEN ANY KEY !! \";: GET A$: CALL 8"
+          },
+          {
+            "match": "THEN ANY KEY !! \";: GET A$: CALL 8\n13",
+            "replacement": "THEN ANY KEY !! \";: GET A$: CALL 813"
+          },
+          {
+            "match": "230 HOME : PRINT \" 1.CHECK YOUR WATCH\n\": PRINT : PRINT \" 2.PRESS ANY KEY",
+            "replacement": "230 HOME : PRINT \" 1.CHECK YOUR WATCH\": PRINT : PRINT \" 2.PRESS ANY KEY"
+          },
+          {
+            "match": "\": PRINT : PRINT \" 2.PRESS ANY KEY\nWHEN \";: INVERSE : PRINT DT$: NORMAL",
+            "replacement": "\": PRINT : PRINT \" 2.PRESS ANY KEY WHEN \";: INVERSE : PRINT DT$: NORMAL"
+          },
+          {
+            "match": "240 VTAB 14: PRINT TAB( 7);\"<< CLOCK\nIS WORKING NOW !! >>\"",
+            "replacement": "240 VTAB 14: PRINT TAB( 7);\"<< CLOCK IS WORKING NOW !! >>\""
+          },
+          {
+            "match": "260 SN = PEEK (PS + 3) * 3600 + PEEK\n(PS + 4) * 60 + PEEK (PS + 5) - SM",
+            "replacement": "260 SN = PEEK (PS + 3) * 3600 + PEEK (PS + 4) * 60 + PEEK (PS + 5) - SM"
+          },
+          {
+            "match": "270 IF SN = 0 THEN HOME : VTAB 15: PRINT\n;\" CLOCK IS BAD AND CHECK \";: INVERSE",
+            "replacement": "270 IF SN = 0 THEN HOME : VTAB 15: PRINT;\" CLOCK IS BAD AND CHECK \";: INVERSE"
+          },
+          {
+            "match": ";\" CLOCK IS BAD AND CHECK \";: INVERSE\n: PRINT \"SLOT 7 \": NORMAL : END",
+            "replacement": ";\" CLOCK IS BAD AND CHECK \";: INVERSE : PRINT \"SLOT 7 \": NORMAL : END"
+          },
+          {
+            "match": "285 HOME : VTAB 10: PRINT TAB( 10);\"I\nAM BUSY ABOUT 1 MINUTES ! \"",
+            "replacement": "285 HOME : VTAB 10: PRINT TAB( 10);\"I AM BUSY ABOUT 1 MINUTES ! \""
+          },
+          {
+            "match": "300 FOR Y = 0 TO 255:X = (Y + 1) * C:D\nX = X - INT (X)",
+            "replacement": "300 FOR Y = 0 TO 255:X = (Y + 1) * C:DX = X - INT (X)"
+          },
+          {
+            "match": "400 IF DX < DF THEN DF = DX:X1 = X:Y1 =\nY: IF NOT DF THEN Y = 255",
+            "replacement": "400 IF DX < DF THEN DF = DX:X1 = X:Y1 = Y: IF NOT DF THEN Y = 255"
+          },
+          {
+            "match": "620 HOME : VTAB 10: PRINT \" SAVE 'CLO\nCK DUMP' LIST \"",
+            "replacement": "620 HOME : VTAB 10: PRINT \" SAVE 'CLOCK DUMP' LIST \""
+          },
+          {
+            "match": "800 A1 = INT (SN / 3600):A1$ = STR$ (\nA1):SN = INT ((SN / 3600 - A1) * 3",
+            "replacement": "800 A1 = INT (SN / 3600):A1$ = STR$ (A1):SN = INT ((SN / 3600 - A1) * 3"
+          },
+          {
+            "match": "A1):SN = INT ((SN / 3600 - A1) * 3\n600 + .5)",
+            "replacement": "A1):SN = INT ((SN / 3600 - A1) * 3600 + .5)"
+          },
+          {
+            "match": "810 A1 = INT (SN / 60):A2$ = STR$ (A1\n):SN = INT ((SN / 60 - A1) * 60 + .5)",
+            "replacement": "810 A1 = INT (SN / 60):A2$ = STR$ (A1):SN = INT ((SN / 60 - A1) * 60 + .5)"
+          },
+          {
+            "match": "830 IF LEN (A1$) = 1 THEN A1$ = \"0\" +\nA1$",
+            "replacement": "830 IF LEN (A1$) = 1 THEN A1$ = \"0\" + A1$"
+          },
+          {
+            "match": "840 IF LEN (A2$) = 1 THEN A2$ = \"0\" +\nA2$",
+            "replacement": "840 IF LEN (A2$) = 1 THEN A2$ = \"0\" + A2$"
+          },
+          {
+            "match": "850 IF LEN (A3$) = 1 THEN A3$ = \"0\" +\nA3$",
+            "replacement": "850 IF LEN (A3$) = 1 THEN A3$ = \"0\" + A3$"
+          }
+        ]
+      },
+      "list3": {
+        "blocks": [
+          "list3-left",
+          "list3-right"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "100 TEXT : HOME : IF (( PEEK (768) = 1\n60) AND ( PEEK (810) = 202)) THEN 1",
+            "replacement": "100 TEXT : HOME : IF (( PEEK (768) = 160) AND ( PEEK (810) = 202)) THEN 1"
+          },
+          {
+            "match": "60) AND ( PEEK (810) = 202)) THEN 1\n30",
+            "replacement": "60) AND ( PEEK (810) = 202)) THEN 130"
+          },
+          {
+            "match": "120 VTAB 12: HTAB 7: PRINT \" CAN NOT F\nIND CLOCK ROUTINE \": PRINT : HTAB 1",
+            "replacement": "120 VTAB 12: HTAB 7: PRINT \" CAN NOT FIND CLOCK ROUTINE \": PRINT : HTAB 1"
+          },
+          {
+            "match": "IND CLOCK ROUTINE \": PRINT : HTAB 1\n0: PRINT \" PLEASE LOAD DUMP LIST \":",
+            "replacement": "IND CLOCK ROUTINE \": PRINT : HTAB 10: PRINT \" PLEASE LOAD DUMP LIST \":"
+          },
+          {
+            "match": "0: PRINT \" PLEASE LOAD DUMP LIST \":\nEND",
+            "replacement": "0: PRINT \" PLEASE LOAD DUMP LIST \": END"
+          },
+          {
+            "match": "130 PS = 3 * 256 + (14 * 16 + 3): CALL\n768",
+            "replacement": "130 PS = 3 * 256 + (14 * 16 + 3): CALL 768"
+          },
+          {
+            "match": "140 HGR : HCOLOR= 3:SC = 7:XC = 140:YC\n= 75:LN = 10: GOSUB 700",
+            "replacement": "140 HGR : HCOLOR= 3:SC = 7:XC = 140:YC = 75:LN = 10: GOSUB 700"
+          },
+          {
+            "match": "150 RESTORE : FOR J1 = 0 TO 5: READ TL\n$,MX: GOSUB 800",
+            "replacement": "150 RESTORE : FOR J1 = 0 TO 5: READ TL$,MX: GOSUB 800"
+          },
+          {
+            "match": "160 TM(J1) = TM: NEXT J1:TM(J1) = 0:TM(\nJ1 + 1) = 0",
+            "replacement": "160 TM(J1) = TM: NEXT J1:TM(J1) = 0:TM(J1 + 1) = 0"
+          },
+          {
+            "match": "170 FOR J1 = 0 TO 5: POKE PS + J1,TM(J\n1): NEXT J1",
+            "replacement": "170 FOR J1 = 0 TO 5: POKE PS + J1,TM(J1): NEXT J1"
+          },
+          {
+            "match": "180 FOR J1 = 1 TO 7: READ WK$(J1): NEXT\nJ1",
+            "replacement": "180 FOR J1 = 1 TO 7: READ WK$(J1): NEXT J1"
+          },
+          {
+            "match": "190 HR = PEEK (PS + 3):MT = PEEK (PS +\n4):SE = PEEK (PS + 5): GOSUB 1000",
+            "replacement": "190 HR = PEEK (PS + 3):MT = PEEK (PS + 4):SE = PEEK (PS + 5): GOSUB 1000"
+          },
+          {
+            "match": "710 D0 = DB * 3.141592 / 180:X1 = COS\n(D0) * LN * SC:Y1 = SIN (D0) * LN *",
+            "replacement": "710 D0 = DB * 3.141592 / 180:X1 = COS (D0) * LN * SC:Y1 = SIN (D0) * LN *"
+          },
+          {
+            "match": "(D0) * LN * SC:Y1 = SIN (D0) * LN *\nSC",
+            "replacement": "(D0) * LN * SC:Y1 = SIN (D0) * LN * SC"
+          },
+          {
+            "match": "730 X(0) = XC + X1:X(1) = XC - X1:Y(0) =\nYC + Y1:Y(1) = YC - Y1",
+            "replacement": "730 X(0) = XC + X1:X(1) = XC - X1:Y(0) = YC + Y1:Y(1) = YC - Y1"
+          },
+          {
+            "match": "750 HPLOT X(I1) + 1,Y(I2) + 1: HPLOT X\n(I1) + 1,Y(I2) - 1: HPLOT X(I1) - 1",
+            "replacement": "750 HPLOT X(I1) + 1,Y(I2) + 1: HPLOT X(I1) + 1,Y(I2) - 1: HPLOT X(I1) - 1"
+          },
+          {
+            "match": "(I1) + 1,Y(I2) - 1: HPLOT X(I1) - 1\n,Y(I2) + 1: HPLOT X(I1) - 1,Y(I2) -",
+            "replacement": "(I1) + 1,Y(I2) - 1: HPLOT X(I1) - 1,Y(I2) + 1: HPLOT X(I1) - 1,Y(I2) -"
+          },
+          {
+            "match": ",Y(I2) + 1: HPLOT X(I1) - 1,Y(I2) -\n1",
+            "replacement": ",Y(I2) + 1: HPLOT X(I1) - 1,Y(I2) - 1"
+          },
+          {
+            "match": "770 HPLOT XC + 1,YC + 1: HPLOT XC + 1,\nYC - 1: HPLOT XC - 1,YC + 1: HPLOT",
+            "replacement": "770 HPLOT XC + 1,YC + 1: HPLOT XC + 1,YC - 1: HPLOT XC - 1,YC + 1: HPLOT"
+          },
+          {
+            "match": "YC - 1: HPLOT XC - 1,YC + 1: HPLOT\nXC - 1,YC - 1: RETURN",
+            "replacement": "YC - 1: HPLOT XC - 1,YC + 1: HPLOT XC - 1,YC - 1: RETURN"
+          },
+          {
+            "match": "800 HOME : VTAB 22: PRINT TAB( 10);TL\n$;\" : \";: INPUT \"\";TM$:TM = VAL (T",
+            "replacement": "800 HOME : VTAB 22: PRINT TAB( 10);TL$;\" : \";: INPUT \"\";TM$:TM = VAL (T"
+          },
+          {
+            "match": "$;\" : \";: INPUT \"\";TM$:TM = VAL (T\nM$)",
+            "replacement": "$;\" : \";: INPUT \"\";TM$:TM = VAL (TM$)"
+          },
+          {
+            "match": "900 D0 = (DB * FC - 90) * 3.141592 / 18\n0:X1 = COS (D0) * LX * SC:Y1 = SIN",
+            "replacement": "900 D0 = (DB * FC - 90) * 3.141592 / 180:X1 = COS (D0) * LX * SC:Y1 = SIN"
+          },
+          {
+            "match": "0:X1 = COS (D0) * LX * SC:Y1 = SIN\n(D0) * LX * SC: RETURN",
+            "replacement": "0:X1 = COS (D0) * LX * SC:Y1 = SIN (D0) * LX * SC: RETURN"
+          },
+          {
+            "match": "1010 HCOLOR= 0: HPLOT XC,YC TO X2,Y2:S\nD = SE",
+            "replacement": "1010 HCOLOR= 0: HPLOT XC,YC TO X2,Y2:SD = SE"
+          },
+          {
+            "match": "1020 DB = SE:LX = LN * .8:FC = 6: GOSUB\n900:X2 = X1 + XC:Y2 = Y1 + YC: HCOLOR=",
+            "replacement": "1020 DB = SE:LX = LN * .8:FC = 6: GOSUB 900:X2 = X1 + XC:Y2 = Y1 + YC: HCOLOR="
+          },
+          {
+            "match": "900:X2 = X1 + XC:Y2 = Y1 + YC: HCOLOR=\n3: HPLOT XC,YC TO X2,Y2",
+            "replacement": "900:X2 = X1 + XC:Y2 = Y1 + YC: HCOLOR= 3: HPLOT XC,YC TO X2,Y2"
+          },
+          {
+            "match": "1022 VTAB 22: PRINT \"\n⟦spaces⟧\"; VTAB 22",
+            "replacement": "1022 VTAB 22: PRINT \"⟦spaces⟧\"; VTAB 22"
+          },
+          {
+            "match": "1023 PRINT TAB( 10); PEEK (PS + 1);\",\n\"; PEEK (PS + 2);\" DAY \";WK$( PEEK",
+            "replacement": "1023 PRINT TAB( 10); PEEK (PS + 1);\",\"; PEEK (PS + 2);\" DAY \";WK$( PEEK"
+          },
+          {
+            "match": "\"; PEEK (PS + 2);\" DAY \";WK$( PEEK\n(PS));\"⟦spaces⟧\";",
+            "replacement": "\"; PEEK (PS + 2);\" DAY \";WK$( PEEK (PS));\"⟦spaces⟧\";"
+          },
+          {
+            "match": "1025 FOR I1 = 3 TO 5:I2$ = STR$ ( PEEK\n(PS + I1))",
+            "replacement": "1025 FOR I1 = 3 TO 5:I2$ = STR$ ( PEEK (PS + I1))"
+          },
+          {
+            "match": "1026 IF LEN (I2$) = 1 THEN I2$ = \"0\" +\nI2$",
+            "replacement": "1026 IF LEN (I2$) = 1 THEN I2$ = \"0\" + I2$"
+          },
+          {
+            "match": "1027 PRINT I2$;: IF I1 < > 5 THEN PRINT\n\" : \";",
+            "replacement": "1027 PRINT I2$;: IF I1 < > 5 THEN PRINT \" : \";"
+          },
+          {
+            "match": "1030 IF MU < > MT THEN HCOLOR= 0: HPLOT\nXC,YC TO X3,Y3:MU = MT",
+            "replacement": "1030 IF MU < > MT THEN HCOLOR= 0: HPLOT XC,YC TO X3,Y3:MU = MT"
+          },
+          {
+            "match": "1050 DB = MT:LX = LN * .6:FC = 6: GOSUB\n900:X3 = XC + X1:Y3 = YC + Y1: HCOLOR=",
+            "replacement": "1050 DB = MT:LX = LN * .6:FC = 6: GOSUB 900:X3 = XC + X1:Y3 = YC + Y1: HCOLOR="
+          },
+          {
+            "match": "900:X3 = XC + X1:Y3 = YC + Y1: HCOLOR=\n3: HPLOT XC,YC TO X3,Y3",
+            "replacement": "900:X3 = XC + X1:Y3 = YC + Y1: HCOLOR= 3: HPLOT XC,YC TO X3,Y3"
+          },
+          {
+            "match": "1060 IF HS < > HR THEN HCOLOR= 0: HPLOT\nXC,YC TO X4,Y4:HS = HR",
+            "replacement": "1060 IF HS < > HR THEN HCOLOR= 0: HPLOT XC,YC TO X4,Y4:HS = HR"
+          },
+          {
+            "match": "1080 DB = HR:LX = LN * .4:FC = 30: GOSUB\n900:X4 = XC + X1:Y4 = YC + Y1: HCOLOR=",
+            "replacement": "1080 DB = HR:LX = LN * .4:FC = 30: GOSUB 900:X4 = XC + X1:Y4 = YC + Y1: HCOLOR="
+          },
+          {
+            "match": "900:X4 = XC + X1:Y4 = YC + Y1: HCOLOR=\n3: HPLOT XC,YC TO X4,Y4",
+            "replacement": "900:X4 = XC + X1:Y4 = YC + Y1: HCOLOR= 3: HPLOT XC,YC TO X4,Y4"
+          },
+          {
+            "match": "2000 DATA WEEK,7,MONTH,12,DAY,31,HOUR\n,24,MINUTE,60,SEC,60",
+            "replacement": "2000 DATA WEEK,7,MONTH,12,DAY,31,HOUR,24,MINUTE,60,SEC,60"
+          }
+        ]
+      },
+      "list4": {
+        "blocks": [
+          "list4-start",
+          "list4-end"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "100 TEXT : HOME : IF (( PEEK (768) = 1\n60) AND ( PEEK (810) = 202)) THEN 1",
+            "replacement": "100 TEXT : HOME : IF (( PEEK (768) = 160) AND ( PEEK (810) = 202)) THEN 1"
+          },
+          {
+            "match": "60) AND ( PEEK (810) = 202)) THEN 1\n30",
+            "replacement": "60) AND ( PEEK (810) = 202)) THEN 130"
+          },
+          {
+            "match": "120 VTAB 12: HTAB 7: PRINT \" CAN NOT F\nIND CLOCK ROUTINE \": PRINT : HTAB 1",
+            "replacement": "120 VTAB 12: HTAB 7: PRINT \" CAN NOT FIND CLOCK ROUTINE \": PRINT : HTAB 1"
+          },
+          {
+            "match": "IND CLOCK ROUTINE \": PRINT : HTAB 1\n0: PRINT \" PLEASE LOAD DUMP LIST \":",
+            "replacement": "IND CLOCK ROUTINE \": PRINT : HTAB 10: PRINT \" PLEASE LOAD DUMP LIST \":"
+          },
+          {
+            "match": "0: PRINT \" PLEASE LOAD DUMP LIST \":\nEND",
+            "replacement": "0: PRINT \" PLEASE LOAD DUMP LIST \": END"
+          },
+          {
+            "match": "130 PS = 3 * 256 + (14 * 16 + 7): CALL\n768",
+            "replacement": "130 PS = 3 * 256 + (14 * 16 + 7): CALL 768"
+          },
+          {
+            "match": "135 P5 = 256 / ( PEEK (1005) + 1):P6 =\nPEEK (1004) * 256 / ( PEEK (1005) +",
+            "replacement": "135 P5 = 256 / ( PEEK (1005) + 1):P6 = PEEK (1004) * 256 / ( PEEK (1005) +"
+          },
+          {
+            "match": "PEEK (1004) * 256 / ( PEEK (1005) +\n1) / 100:P7 = PEEK (1005) + 1",
+            "replacement": "PEEK (1004) * 256 / ( PEEK (1005) + 1) / 100:P7 = PEEK (1005) + 1"
+          },
+          {
+            "match": "140 HOME : VTAB 10: PRINT TAB( 10);\"<\n<APPLE STOP WATCH>>\"",
+            "replacement": "140 HOME : VTAB 10: PRINT TAB( 10);\"<<APPLE STOP WATCH>>\""
+          },
+          {
+            "match": "145 VTAB 18: PRINT TAB( 10);\"'C' KEY\n- CLEAR \": PRINT TAB( 10);\"'S' KEY",
+            "replacement": "145 VTAB 18: PRINT TAB( 10);\"'C' KEY - CLEAR \": PRINT TAB( 10);\"'S' KEY"
+          },
+          {
+            "match": "- CLEAR \": PRINT TAB( 10);\"'S' KEY\n- START \": PRINT TAB( 10);\"'H' KE",
+            "replacement": "- CLEAR \": PRINT TAB( 10);\"'S' KEY - START \": PRINT TAB( 10);\"'H' KE"
+          },
+          {
+            "match": "- START \": PRINT TAB( 10);\"'H' KE\nY - HOLD \": PRINT TAB( 10);\"'SPACE",
+            "replacement": "- START \": PRINT TAB( 10);\"'H' KEY - HOLD \": PRINT TAB( 10);\"'SPACE"
+          },
+          {
+            "match": "Y - HOLD \": PRINT TAB( 10);\"'SPACE\nBAR' - STOP \"",
+            "replacement": "Y - HOLD \": PRINT TAB( 10);\"'SPACEBAR' - STOP \""
+          },
+          {
+            "match": "148 CALL 815: POKE PS,0: POKE PS + 1,0\n: POKE PS + 2,0: POKE PS + 3,0",
+            "replacement": "148 CALL 815: POKE PS,0: POKE PS + 1,0: POKE PS + 2,0: POKE PS + 3,0"
+          },
+          {
+            "match": "150 A1$ = STR$ ( PEEK (PS)):A2$ = STR$\n( PEEK (PS + 1)):A3$ = STR$ ( INT",
+            "replacement": "150 A1$ = STR$ ( PEEK (PS)):A2$ = STR$ ( PEEK (PS + 1)):A3$ = STR$ ( INT"
+          },
+          {
+            "match": "( PEEK (PS + 1)):A3$ = STR$ ( INT\n(( PEEK (1001) * P5 + PEEK (1002) /",
+            "replacement": "( PEEK (PS + 1)):A3$ = STR$ ( INT (( PEEK (1001) * P5 + PEEK (1002) /"
+          },
+          {
+            "match": "(( PEEK (1001) * P5 + PEEK (1002) /\nP7) / P6))",
+            "replacement": "(( PEEK (1001) * P5 + PEEK (1002) / P7) / P6))"
+          },
+          {
+            "match": "160 IF LEN (A1$) = 1 THEN A1$ = \"0\" +\nA1$",
+            "replacement": "160 IF LEN (A1$) = 1 THEN A1$ = \"0\" + A1$"
+          },
+          {
+            "match": "170 IF LEN (A2$) = 1 THEN A2$ = \"0\" +\nA2$",
+            "replacement": "170 IF LEN (A2$) = 1 THEN A2$ = \"0\" + A2$"
+          },
+          {
+            "match": "180 IF LEN (A3$) = 1 THEN A3$ = \"0\" +\nA3$",
+            "replacement": "180 IF LEN (A3$) = 1 THEN A3$ = \"0\" + A3$"
+          },
+          {
+            "match": "190 VTAB 15: PRINT TAB( 15);A1$;\":\";A\n2$;\" . \";: INVERSE : PRINT A3$: NORMAL",
+            "replacement": "190 VTAB 15: PRINT TAB( 15);A1$;\":\";A2$;\" . \";: INVERSE : PRINT A3$: NORMAL"
+          },
+          {
+            "match": "208 IF KD = 211 THEN CALL 813: GOTO 1\n50",
+            "replacement": "208 IF KD = 211 THEN CALL 813: GOTO 150"
+          },
+          {
+            "match": "210 IF KD = 160 THEN CALL 815: GOTO 1\n50",
+            "replacement": "210 IF KD = 160 THEN CALL 815: GOTO 150"
+          },
+          {
+            "match": "220 IF KD = 195 THEN CALL 815: POKE P\nS,0: POKE PS + 1,0: POKE PS + 2,0: POKE",
+            "replacement": "220 IF KD = 195 THEN CALL 815: POKE PS,0: POKE PS + 1,0: POKE PS + 2,0: POKE"
+          },
+          {
+            "match": "S,0: POKE PS + 1,0: POKE PS + 2,0: POKE\nPS + 3,0: GOTO 150",
+            "replacement": "S,0: POKE PS + 1,0: POKE PS + 2,0: POKE PS + 3,0: GOTO 150"
+          }
+        ]
+      },
+      "list5": {
+        "blocks": [
+          "list5-start",
+          "list5-end"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "100 TEXT : HOME : IF (( PEEK (768) = 1\n60) AND ( PEEK (810) = 202)) THEN 1",
+            "replacement": "100 TEXT : HOME : IF (( PEEK (768) = 160) AND ( PEEK (810) = 202)) THEN 1"
+          },
+          {
+            "match": "60) AND ( PEEK (810) = 202)) THEN 1\n30",
+            "replacement": "60) AND ( PEEK (810) = 202)) THEN 130"
+          },
+          {
+            "match": "120 VTAB 12: HTAB 7: PRINT \" CAN NOT F\nIND CLOCK ROUTINE \": PRINT : HTAB 1",
+            "replacement": "120 VTAB 12: HTAB 7: PRINT \" CAN NOT FIND CLOCK ROUTINE \": PRINT : HTAB 1"
+          },
+          {
+            "match": "IND CLOCK ROUTINE \": PRINT : HTAB 1\n0: PRINT \" PLEASE LOAD DUMP LIST \":",
+            "replacement": "IND CLOCK ROUTINE \": PRINT : HTAB 10: PRINT \" PLEASE LOAD DUMP LIST \":"
+          },
+          {
+            "match": "0: PRINT \" PLEASE LOAD DUMP LIST \":\nEND",
+            "replacement": "0: PRINT \" PLEASE LOAD DUMP LIST \": END"
+          },
+          {
+            "match": "130 PS = 3 * 256 + (14 * 16 + 6):PT = 4\n9240: CALL 768: CALL 815",
+            "replacement": "130 PS = 3 * 256 + (14 * 16 + 6):PT = 49240: CALL 768: CALL 815"
+          },
+          {
+            "match": "141 FOR I = 1 TO 6: READ DM$: NEXT I: FOR\nI = 1 TO AL: FOR J = 1 TO 8: READ A",
+            "replacement": "141 FOR I = 1 TO 6: READ DM$: NEXT I: FOR I = 1 TO AL: FOR J = 1 TO 8: READ A"
+          },
+          {
+            "match": "I = 1 TO AL: FOR J = 1 TO 8: READ A\nL%(I - 1,J - 1): NEXT J,I",
+            "replacement": "I = 1 TO AL: FOR J = 1 TO 8: READ AL%(I - 1,J - 1): NEXT J,I"
+          },
+          {
+            "match": "150 RESTORE : FOR J1 = 0 TO 2: READ TL\n$,MX: GOSUB 800",
+            "replacement": "150 RESTORE : FOR J1 = 0 TO 2: READ TL$,MX: GOSUB 800"
+          },
+          {
+            "match": "160 TM(J1) = TM: NEXT J1:TM(J1) = 0:TM(\nJ1 + 1) = 0",
+            "replacement": "160 TM(J1) = TM: NEXT J1:TM(J1) = 0:TM(J1 + 1) = 0"
+          },
+          {
+            "match": "170 FOR J1 = 0 TO 4: POKE PS + J1,TM(J\n1): NEXT J1",
+            "replacement": "170 FOR J1 = 0 TO 4: POKE PS + J1,TM(J1): NEXT J1"
+          },
+          {
+            "match": "175 CALL 813: HOME : VTAB 4: PRINT TAB(\n5);\"<< APPLE MULTY ALARM & TIMER >>",
+            "replacement": "175 CALL 813: HOME : VTAB 4: PRINT TAB(5);\"<< APPLE MULTY ALARM & TIMER >>"
+          },
+          {
+            "match": "5);\"<< APPLE MULTY ALARM & TIMER >>\n\"",
+            "replacement": "5);\"<< APPLE MULTY ALARM & TIMER >>\""
+          },
+          {
+            "match": "190 HR = PEEK (PS):MT = PEEK (PS + 1)\n:SE = PEEK (PS + 2)",
+            "replacement": "190 HR = PEEK (PS):MT = PEEK (PS + 1):SE = PEEK (PS + 2)"
+          },
+          {
+            "match": "200 IF HR = AL%(I,0) THEN IF MT = AL%\n(I,1) THEN IF SE = AL%(I,2) THEN GOSUB",
+            "replacement": "200 IF HR = AL%(I,0) THEN IF MT = AL%(I,1) THEN IF SE = AL%(I,2) THEN GOSUB"
+          },
+          {
+            "match": "(I,1) THEN IF SE = AL%(I,2) THEN GOSUB\n900",
+            "replacement": "(I,1) THEN IF SE = AL%(I,2) THEN GOSUB 900"
+          },
+          {
+            "match": "300 IF HR = AL%(I,3) THEN IF MT = AL%\n(I,4) THEN IF SE = AL%(I,5) THEN GOSUB",
+            "replacement": "300 IF HR = AL%(I,3) THEN IF MT = AL%(I,4) THEN IF SE = AL%(I,5) THEN GOSUB"
+          },
+          {
+            "match": "(I,4) THEN IF SE = AL%(I,5) THEN GOSUB\n910",
+            "replacement": "(I,4) THEN IF SE = AL%(I,5) THEN GOSUB 910"
+          },
+          {
+            "match": "400 HR$ = STR$ (HR):MT$ = STR$ (MT):S\nE$ = STR$ (SE)",
+            "replacement": "400 HR$ = STR$ (HR):MT$ = STR$ (MT):SE$ = STR$ (SE)"
+          },
+          {
+            "match": "410 IF LEN (HR$) = 1 THEN HR$ = \"0\" +\nHR$",
+            "replacement": "410 IF LEN (HR$) = 1 THEN HR$ = \"0\" + HR$"
+          },
+          {
+            "match": "420 IF LEN (MT$) = 1 THEN MT$ = \"0\" +\nMT$",
+            "replacement": "420 IF LEN (MT$) = 1 THEN MT$ = \"0\" + MT$"
+          },
+          {
+            "match": "430 IF LEN (SE$) = 1 THEN SE$ = \"0\" +\nSE$",
+            "replacement": "430 IF LEN (SE$) = 1 THEN SE$ = \"0\" + SE$"
+          },
+          {
+            "match": "440 VTAB 8: PRINT TAB( 10);\"TIME : \";\n: INVERSE : PRINT HR$;\" : \";MT$;\" :",
+            "replacement": "440 VTAB 8: PRINT TAB( 10);\"TIME : \";: INVERSE : PRINT HR$;\" : \";MT$;\" :"
+          },
+          {
+            "match": ": INVERSE : PRINT HR$;\" : \";MT$;\" :\n\";SE$: NORMAL",
+            "replacement": ": INVERSE : PRINT HR$;\" : \";MT$;\" :\";SE$: NORMAL"
+          },
+          {
+            "match": "450 VTAB 12: FOR J = 0 TO 3: PRINT TAB(\n15);\"AN\";J;\" IS NOW \";",
+            "replacement": "450 VTAB 12: FOR J = 0 TO 3: PRINT TAB(15);\"AN\";J;\" IS NOW \";"
+          },
+          {
+            "match": "460 OF$ = \"OFF\": IF AN%(J) THEN OF$ = \"\nON \"",
+            "replacement": "460 OF$ = \"OFF\": IF AN%(J) THEN OF$ = \"ON \""
+          },
+          {
+            "match": "800 HOME : VTAB 10: PRINT TAB( 10);TL\n$;\" : \";: INPUT \"\";TM$:TM = VAL (T",
+            "replacement": "800 HOME : VTAB 10: PRINT TAB( 10);TL$;\" : \";: INPUT \"\";TM$:TM = VAL (T"
+          },
+          {
+            "match": "$;\" : \";: INPUT \"\";TM$:TM = VAL (T\nM$)",
+            "replacement": "$;\" : \";: INPUT \"\";TM$:TM = VAL (TM$)"
+          }
+        ]
+      }
     }
   }
 }
