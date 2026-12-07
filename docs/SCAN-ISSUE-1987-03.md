@@ -79,3 +79,19 @@ examples. In 0020 the hypocycloid and epicycloid programs are separate
 listings. Their platform adaptation notes remain in the article captions.
 All 24 files matched the generated reader entries byte for byte. The March
 pass and its browser copy check remain open.
+
+Articles 0010, 0017 and 0023 bring March to 43 exports across seven
+articles. The four MSX assembly listings keep their source statements.
+In Listings 1–3 the four object-only rows after the message declaration
+encode the remainder of the same string. The archived transcription
+retains those rows and the assembler's address and line columns.
+
+On page 190 the SQL example breaks after the dot in tbl_B.fld_B1.
+Explanation ③ identifies both the table and the field. Join with no
+space and omit the three explanation numbers from the query export.
+On page 191 the semicolon in the dBASE example explicitly continues
+its command onto the next row. Keep that break. In the Pascal article
+the combined program on page 227 has an opening comment before the
+typed constants with no printed closing brace on that line. The export
+preserves that reading. All 43 files matched their generated reader
+entries. Nine articles with code blocks and the volume browser check remain.

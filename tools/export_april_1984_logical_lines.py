@@ -22,6 +22,12 @@ def checked_input(pin):
 
 def logical_text(items, unit):
     text = '\n'.join(item['text'].removesuffix('\n') for item in items)
+    for suffix in unit.get('annotation_suffixes', []):
+        marker = suffix + '\n'
+        framed = text + '\n'
+        if not suffix or '\n' in suffix or framed.count(marker) != 1:
+            raise ValueError(f'Annotation evidence changed: {suffix!r}')
+        text = framed.replace(marker, '\n').removesuffix('\n')
     for decision in unit.get('boundaries', []):
         old = decision['match']
         if text.count(old) != 1:

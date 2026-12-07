@@ -59,6 +59,101 @@
         "format": "bas"
       }
     },
+    "0010": {
+      "call8": {
+        "items": [
+          "call8"
+        ],
+        "format": "asm"
+      },
+      "call2683": {
+        "items": [
+          "call2683"
+        ],
+        "format": "asm"
+      },
+      "call6c": {
+        "items": [
+          "call6c"
+        ],
+        "format": "asm"
+      },
+      "colour": {
+        "items": [
+          "colour"
+        ],
+        "format": "asm"
+      },
+      "call9f": {
+        "items": [
+          "call9f"
+        ],
+        "format": "asm"
+      },
+      "list1": {
+        "items": [
+          "list1"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "[0-9A-F]{4} [0-9A-F ]{8} +(?P<ordinal>\\d+) ",
+          "first": 10,
+          "step": 10,
+          "rows": 14,
+          "object_continuations": 4,
+          "continuation_pattern": "[0-9A-F]{4} (?:[0-9A-F]{2}){1,4}"
+        }
+      },
+      "list2": {
+        "items": [
+          "list2"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "[0-9A-F]{4} [0-9A-F ]{8} +(?P<ordinal>\\d+) ",
+          "first": 10,
+          "step": 10,
+          "rows": 21,
+          "object_continuations": 4,
+          "continuation_pattern": "[0-9A-F]{4} (?:[0-9A-F]{2}){1,4}"
+        }
+      },
+      "list3": {
+        "items": [
+          "list3"
+        ],
+        "format": "asm",
+        "omit_rows": [
+          "Addr Obj-Code  Line *** Source Statement ***"
+        ],
+        "scan_assembly_columns": {
+          "prefix": "[0-9A-F]{4} [0-9A-F ]{8} +(?P<ordinal>\\d+) ",
+          "first": 10,
+          "step": 1,
+          "rows": 24,
+          "variable_step": true,
+          "object_continuations": 4,
+          "continuation_pattern": "[0-9A-F]{4} (?:[0-9A-F]{2}){1,4}",
+          "keep_blank_rows": true
+        }
+      },
+      "list4": {
+        "items": [
+          "list4"
+        ],
+        "format": "asm",
+        "omit_rows": [
+          "Addr Obj-Code  Line *** Source Statement ***"
+        ],
+        "scan_assembly_columns": {
+          "prefix": "[0-9A-F]{4} [0-9A-F ]{8} +(?P<ordinal>\\d+) ",
+          "first": 10,
+          "step": 10,
+          "rows": 29,
+          "keep_blank_rows": true
+        }
+      }
+    },
     "0013": {
       "format": {
         "items": [
@@ -141,6 +236,80 @@
         "format": "txt"
       }
     },
+    "0017": {
+      "sql": {
+        "items": [
+          "sql"
+        ],
+        "format": "sql",
+        "annotation_suffixes": [
+          "—①",
+          "           —②",
+          "                —③"
+        ],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "  where tbl_A.fld_A3=tbl_B.\n        fld_B1",
+            "replacement": "  where tbl_A.fld_A3=tbl_B.fld_B1",
+            "reason": "Page 190 splits the qualified column after the dot. Explanation ③ names fld_B1 in tbl_B."
+          }
+        ]
+      },
+      "useb": {
+        "items": [
+          "useb"
+        ],
+        "format": "prg"
+      },
+      "usea": {
+        "items": [
+          "usea"
+        ],
+        "format": "prg"
+      },
+      "dbquery": {
+        "items": [
+          "dbquery"
+        ],
+        "format": "prg"
+      },
+      "infquery": {
+        "items": [
+          "infquery"
+        ],
+        "format": "txt",
+        "omit_rows": [
+          "(출력은 print x)"
+        ]
+      },
+      "join": {
+        "items": [
+          "joinquery"
+        ],
+        "format": "txt",
+        "item_rows": [
+          1,
+          5
+        ],
+        "omit_rows": [
+          "결합조작"
+        ]
+      },
+      "select": {
+        "items": [
+          "joinquery"
+        ],
+        "format": "txt",
+        "item_rows": [
+          6,
+          10
+        ],
+        "omit_rows": [
+          "조회"
+        ]
+      }
+    },
     "0020": {
       "hypolist": {
         "items": [
@@ -153,6 +322,26 @@
           "epilist"
         ],
         "format": "bas"
+      }
+    },
+    "0023": {
+      "main": {
+        "items": [
+          "main"
+        ],
+        "format": "pas"
+      },
+      "install": {
+        "items": [
+          "install"
+        ],
+        "format": "pas"
+      },
+      "combined": {
+        "items": [
+          "combined"
+        ],
+        "format": "pas"
       }
     }
   }
