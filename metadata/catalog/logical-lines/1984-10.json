@@ -12127,7 +12127,7 @@
           }
         ]
       },
-      "address-book-main-through-745": {
+      "address-book-main-through-2160": {
         "anchor": "listings-main-listing-caption",
         "format": "bas",
         "panels": [
@@ -12974,6 +12974,299 @@
             "heading": [
               "$(C) = \"J\": RETURN"
             ]
+          },
+          {
+            "region": "ab161-list-left",
+            "segment": "listings",
+            "sha256": "f52986d83e40ea65602aab8b704f6311f2a4595f5af46fc83a0b56ca807f1d1e",
+            "lines": [
+              {
+                "rows": [
+                  "750 IF T$ > NC$ THEN RN = 0: PRINT",
+                  "D$: RETURN"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "755 OI = PI:PI = NI",
+              "760 GOTO 735",
+              "800 REM",
+              "801 REM name insert routine",
+              "802 REM",
+              "810 PRINT D$",
+              "815 PRINT RG$;0",
+              {
+                "rows": [
+                  "820 INPUT K1$: INPUT K2$: INPUT",
+                  "FS: INPUT NS"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "825 IS = NS",
+              {
+                "rows": [
+                  "830 IF FS < > 0 THEN IS = FS:NS",
+                  "= NS - 1"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "835 PRINT WG$;0",
+              {
+                "rows": [
+                  "840 PRINT K1$: PRINT K2$: PRINT",
+                  "0: PRINT NS + 1"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "845 PRINT RG$;OI",
+              {
+                "rows": [
+                  "850 INPUT PI: INPUT T1$: INPUT T",
+                  "2$"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "855 PRINT WG$;OI",
+              {
+                "rows": [
+                  "860 PRINT IS: PRINT T1$: PRINT T",
+                  "2$"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "865 PRINT WG$;IS",
+              {
+                "rows": [
+                  "870 PRINT PI: PRINT NC$: PRINT D",
+                  "N"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "875 PRINT D$: RETURN",
+              "900 REM",
+              "901 REM name delete routine",
+              "902 REM",
+              "910 PRINT D$",
+              "915 PRINT RG$;0",
+              {
+                "rows": [
+                  "920 INPUT K1$: INPUT K2$: INPUT",
+                  "FS: INPUT NS"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "925 PRINT WG$;0",
+              {
+                "rows": [
+                  "930 PRINT K1$: PRINT K2$: PRINT",
+                  "PI: PRINT NS"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "935 PRINT RG$;OI",
+              {
+                "rows": [
+                  "940 INPUT PI: INPUT T1$: INPUT T",
+                  "2$"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "945 PRINT WG$;OI",
+              {
+                "rows": [
+                  "950 PRINT NI: PRINT T1$: PRINT T",
+                  "2$"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "955 PRINT D$: RETURN",
+              "1000 REM",
+              "1001 REM 자료 입력 Routine",
+              "1002 REM",
+              {
+                "rows": [
+                  "1010 PRINT D$:J1$ = \"입력\":J2$ =",
+                  "J1$ + J3$"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "1020 CO = 1: GOSUB 10000",
+              "1030 IF NA$ = \"\" THEN PRINT D$:"
+            ]
+          },
+          {
+            "region": "ab161-list-right",
+            "segment": "listings",
+            "sha256": "0d00d89b83f907f3360adef3520f83abfadf7bad3f9e453c339e2fedad93dc55",
+            "lines": [
+              "1040 IF RN = 0 THEN 1080",
+              {
+                "rows": [
+                  "1050 VTAB 5: HTAB 1: PRINT BL$;B",
+                  "L$;"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "1060 PRINT E1$: PRINT E0$;",
+              "1070 GET A$: GOTO 1020",
+              "1080 GOSUB 11000",
+              "1090 IF A$ = \"Q\" THEN 1020",
+              {
+                "rows": [
+                  "1100 DN = NR: IF FR < > 0 THEN D",
+                  "N = F(FR)"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "1110 GOSUB 800",
+              "1120 PRINT WF$;DN",
+              {
+                "rows": [
+                  "1130 PRINT NC$: PRINT NA$: PRINT",
+                  "SE$: PRINT AD$"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "1140 PRINT TE$: PRINT BD$: PRINT",
+                  "DA$"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "1150 IF FR = 0 THEN NR = NR + 1",
+              {
+                "rows": [
+                  "1160 IF FR < > 0 THEN FR = FR -",
+                  "1"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "1170 PRINT WF$;0",
+              {
+                "rows": [
+                  "1180 PRINT DD$: PRINT NR: PRINT",
+                  "FR"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "1190 IF FR = 0 THEN 1210",
+              {
+                "rows": [
+                  "1200 FOR I = 1 TO FR: PRINT F(I)",
+                  ": NEXT I"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "1210 GOTO 1020",
+              "2000 REM",
+              "2001 REM 자료 삭제 Routine",
+              "2002 REM",
+              {
+                "rows": [
+                  "2010 PRINT D$:J1$ = \"삭제\":J2$ =",
+                  "J1$ + J4$"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "2020 CO = 2: GOSUB 10000",
+              {
+                "rows": [
+                  "2030 IF NA$ = \"\" THEN PRINT D$:",
+                  "RETURN"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "2040 IF RN < > 0 THEN 2080",
+              {
+                "rows": [
+                  "2050 VTAB 5: HTAB 1: PRINT BL$;B",
+                  "L$;"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "2060 PRINT E2$: PRINT E0$;",
+              "2070 GET A$: GOTO 2020",
+              "2080 PRINT D$: VTAB 5: HTAB 1",
+              {
+                "rows": [
+                  "2090 PRINT BL$;\" 찾았읍니다. 위의",
+                  "사람에 대한 자료를\""
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "2100 PRINT \" 삭제해도 좋습니까",
+                  "? (Y/N)\";"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "2110 VTAB 6: HTAB 24: GET A$",
+              "2120 IF A$ = \"N\" THEN 2020",
+              {
+                "rows": [
+                  "2130 IF A$ < > \"Y\" THEN PRINT",
+                  "BL$;BL$;: GOTO 2110"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "2140 PRINT D$:DN = RN",
+              "2150 GOSUB 900",
+              "2160 PRINT WF$;RN"
+            ],
+            "heading": [
+              "RETURN"
+            ]
           }
         ],
         "joins": [
@@ -12984,6 +13277,10 @@
           {
             "match": "CHR$ (23) THEN C\n$(C)",
             "replacement": "CHR$ (23) THEN C$(C)"
+          },
+          {
+            "match": "1030 IF NA$ = \"\" THEN PRINT D$:\nRETURN",
+            "replacement": "1030 IF NA$ = \"\" THEN PRINT D$: RETURN"
           }
         ]
       }
