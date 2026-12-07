@@ -508,7 +508,29 @@
           "missing_ordinals": [
             55
           ]
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "015: Point2D p = P1*B1(0) + P2*B2(0) +\n016:     P3*B3(0) + P4*B4(0);",
+            "reason": "Both methods split the four basis terms into two pairs on consecutive numbered rows."
+          },
+          {
+            "decision": "Keep",
+            "match": "020: Point2D p = P1*B1(t) + P2*B2(t) +\n021:     P3*B3(t) + P4*B4(t);",
+            "reason": "Both methods split the four basis terms into two pairs on consecutive numbered rows."
+          },
+          {
+            "decision": "Keep",
+            "match": "027: Point2D p = P1*B1(0) + P2*B2(0) +\n028:     P3*B3(0) + P4*B4(0);",
+            "reason": "Both methods split the four basis terms into two pairs on consecutive numbered rows."
+          },
+          {
+            "decision": "Keep",
+            "match": "032: Point2D p = P1*B1(t) + P2*B2(t) +\n033:     P3*B3(t) + P4*B4(t);",
+            "reason": "Both methods split the four basis terms into two pairs on consecutive numbered rows."
+          }
+        ]
       }
     },
     "0031": {
@@ -666,7 +688,24 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 35
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10:     if (character_list[(character_indicator\n11: +i)%MAX_CHARACTER].id == -1) [\n12:       character_indicator = (character_indicator + i)\n13:           % MAX_CHARACTER;",
+            "reason": "The subscript and the following modulo assignment each span two numbered rows."
+          },
+          {
+            "decision": "Keep",
+            "match": "17:   character_list[character_indicator].listnum\n18: = character_indicator;",
+            "reason": "The assignment operator starts its own numbered row."
+          },
+          {
+            "decision": "Keep",
+            "match": "20:   return (struct General\n21: huge*)(&character_list[character_indicator]);",
+            "reason": "The pointer qualifier and address expression continue the cast on the next numbered row."
+          }
+        ]
       },
       "b-listing5": {
         "blocks": [
@@ -1572,7 +1611,14 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 76
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "15: REGDATA(clsid,\n16:   \"[B6B58B60-B9C3-101B-B3FF-86C8A0834EDE]\")",
+            "reason": "The class identifier is the indented second argument on the next numbered row."
+          }
+        ]
       }
     },
     "0050": {
