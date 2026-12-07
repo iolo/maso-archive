@@ -74,3 +74,22 @@ have continuous print ordinals. The exporter checks all 674, 394, 515
 and 729 rows respectively. October article 0030 supplies the corrections
 also linked to the original August binary search and hardcopy listings.
 The remaining October articles and volume-wide reader check are pending.
+
+The next October pass brings the catalog to 142 exports in 19 articles.
+Article 0018's BSAVE ends its first printed row with a comma. The ending
+address continues the same command. Article 0019's SECT printout has 80
+source rows and eight rows containing only the remaining object bytes.
+The assembler export preserves all 80 source rows. Article 0002 separates
+the Apple BASIC GET and INPUT examples from their run sessions and removes
+the ten flowchart callouts from the RANDOM READ instruction column.
+
+Article 0014's teaching examples are successive alternatives. Each has its
+own BASIC file. The standalone digits above the four step examples are
+panel labels. In article 0017 the Pascal editor numbers increase with
+gaps. In 0021 the first printed ordinal of DEMO.C is 01 and the next is
+002. Both series are checked numerically. The C source and header files
+use the names referenced by the project and include directives. Article
+0038's menu retains the trailing plus signs on the multi-row macro.
+Articles 0005, 0007, 0016, 0036 and 0037 and the volume review remain.
+At a 320-pixel viewport all 142 listings matched the generated files in
+the display, download and clipboard checks.
