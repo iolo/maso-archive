@@ -211,3 +211,9 @@ with no operand. Comparing the old and new audit spans on the same
 exports across 30 paper witnesses. All previous addressed spans still
 hold. The check establishes row boundaries without validating opcode
 or operand readings.
+
+Z80 listings also print the object bytes in separate cells and may
+separate the address from them with whitespace or a colon. Recognizing
+these forms added 2,487 verified boundaries in 57 of the 7,653
+then-current exports across 24 paper witnesses. The same byte-count
+test applies to both packed and separated fields.

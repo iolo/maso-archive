@@ -7801,3 +7801,8 @@ machine-code example now has a separate export. Keep all three
 boundaries from 8000 through 8018. Each checksum follows the eight
 data cells on its own row. See the
 [paired examples](archive/scans/1985-12/restoration/whole-issue/articles/0022/reading.json).
+
+August 1985 article 0002, figure 1. The jump table shows three
+three-byte JP instructions at 0000, 0003 and 0006. Keep both row
+boundaries and export the three data rows below the column headings.
+See the [restored figure](archive/scans/1985-08/restoration/whole-issue/articles/0002/reading.json).

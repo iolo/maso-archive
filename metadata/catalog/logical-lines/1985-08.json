@@ -301,6 +301,14 @@
           "list24-1"
         ],
         "format": "bas"
+      },
+      "jump-table-example": {
+        "block": "jump-map-labels",
+        "prose_rows": [
+          4,
+          6
+        ],
+        "format": "txt"
       }
     },
     "0003": {
@@ -1187,11 +1195,17 @@
   "figure_code_regions": {
     "0009": [
       "memory"
+    ],
+    "0002": [
+      "jump-map"
     ]
   },
   "prose_example_items": {
     "0009": [
       "memory-labels"
+    ],
+    "0002": [
+      "jump-map-labels"
     ]
   }
 }
