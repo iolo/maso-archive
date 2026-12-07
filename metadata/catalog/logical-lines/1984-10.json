@@ -15919,10 +15919,15 @@
       }
     },
     "0034": {
-      "pyramid-through-2090": {
+      "pyramid-through-2890": {
         "anchor": "opening-variables",
         "format": "bas",
-        "joins": [],
+        "joins": [
+          {
+            "match": "2590 PLAY \"O3C5RCRERERGRGRCRCR-B\nR-BR-BR-BCRO5\"",
+            "replacement": "2590 PLAY \"O3C5RCRERERGRGRCRCR-BR-BR-BR-BCRO5\""
+          }
+        ],
         "panels": [
           {
             "region": "py226-code-right",
@@ -16904,6 +16909,415 @@
                   ""
                 ]
               }
+            ]
+          },
+          {
+            "region": "py229-code-left",
+            "segment": "opening",
+            "sha256": "215c53144344f815fae2c892fbe11d7a7dc26d73c632757f33381088ee29faa2",
+            "lines": [
+              "2100 IF X=G THEN 2160",
+              "2110 IF X>G THEN 2140",
+              "2120 IF D(X+1,Y)<1 THEN 2170",
+              "2130 X=X+1:GOTO 2220",
+              "2140 IF D(X-1,Y)<1 THEN 2170",
+              "2150 X=X-1:GOTO 2220",
+              "2160 IF Y=H THEN 2430",
+              "2170 IF Y>H THEN 2200",
+              "2180 IF D(X,Y+1)<1 THEN 2230",
+              "2190 Y=Y+1:GOTO 2220",
+              "2200 IF D(X,Y-1)<1 THEN 2230",
+              "2210 Y=Y-1",
+              "2220 IF X=G AND Y=H THEN 2430",
+              {
+                "rows": [
+                  "2230 LOCATE X,Y:PRINT R$(RC(Z-8)",
+                  "):D(X,Y)=-2:X(Z)=X:Y(Z)=Y"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "2240 NEXT",
+              {
+                "rows": [
+                  "2250 FOR Z=10 TO 11:IF RC(Z-8)>3",
+                  "THEN 2400 ELSE X=X(Z):Y=Y(Z):LO",
+                  "CATE X,Y:PRINT \" \":D(X,Y)=2"
+                ],
+                "separators": [
+                  " ",
+                  ""
+                ]
+              },
+              "2260 IF Y=H THEN 2320",
+              "2270 IF Y>H THEN 2300",
+              "2280 IF D(X,Y+1)<1 THEN 2330",
+              "2290 Y=Y+1:GOTO 2380",
+              "2300 IF D(X,Y-1)<1 THEN 2330",
+              "2310 Y=Y-1:GOTO 2380",
+              "2320 IF X=G THEN 2430",
+              "2330 IF X>G THEN 2360",
+              "2340 IF D(X+1,Y)<1 THEN 2390",
+              "2350 X=X+1:GOTO 2380",
+              "2360 IF D(X-1,Y)<1 THEN 2390",
+              "2370 X=X-1",
+              "2380 IF X=G AND Y=H THEN 2430",
+              {
+                "rows": [
+                  "2390 LOCATE X,Y:PRINT R$(RC(Z-8)",
+                  "):D(X,Y)=-2:X(Z)=X:Y(Z)=Y"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "2400 NEXT",
+              "2410 RETURN",
+              "2420 ' #### DIE ###############",
+              {
+                "rows": [
+                  "2430 LOCATE G,H:PRINT \" \":D(G,H)",
+                  "=2"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "2440 PLAY 120:PLAY\"O4+C3GEC5O5\":",
+                  "TR=TR-1"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "2450 FOR Z=0 TO 11:LOCATE X(Z),Y",
+                  "(Z):PRINT \" \":D(X(Z),Y(Z))=2:NEX",
+                  "T:IF KC=1 THEN LOCATE 15,7:PRINT",
+                  "\"⚿\":D(15,7)=-2"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  " "
+                ]
+              },
+              "2460 IF TR<0 THEN 2500",
+              "2470 FOR TT=0 TO 199:NEXT",
+              "2480 GOTO 590",
+              "2490 ' #### GAME OVER #########",
+              "2500 I=-1:G=23:H=1:PLAY 1000",
+              {
+                "rows": [
+                  "2510 LOCATE G,H:PRINT \"<< 끝 >>\":",
+                  "PLAY\"R0\":LOCATE G,H:PRINT\"     ",
+                  "\":G=G+I:IF G=0 OR G=24 THEN I=I",
+                  "*-1:H=H+1:G=G+I:IF H=14THEN 2530"
+                ],
+                "separators": [
+                  "",
+                  " ",
+                  ""
+                ]
+              },
+              "2520 GOTO 2510",
+              {
+                "rows": [
+                  "2530 LOCATE 9,6:PRINT \" ▼▼▼▼▼▼▼▼",
+                  "▼▼▼ \""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "2540 LOCATE 9,7:PRINT \" ▶ << 끝 >",
+                  "> ◀ \""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "2550 LOCATE 9,8:PRINT \" ▲▲▲▲▲▲▲▲",
+                  "▲▲▲ \""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "2560 PLAY 300:IF HP<=YP THEN HP=",
+                  "YP"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "2570 LOCATE 7,9:PRINT \" ▶ 점수\";Y",
+                  "P"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "2580 LOCATE 7,10:PRINT \" ▶ 최고점",
+                  "수\";HP"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "2590 PLAY \"O3C5RCRERERGRGRCRCR-B"
+            ]
+          },
+          {
+            "region": "py229-code-right",
+            "segment": "opening",
+            "sha256": "51d5d4dc9305e3b460642ac5b8b73e707bda855a9becdbaffae834cd63152f83",
+            "lines": [
+              {
+                "rows": [
+                  "2600 LOCATE 5,12:PRINT \" ▶ 다시할",
+                  "까요 (Y/N)?\";A$=INKEY$(1):IF A$",
+                  "=\"Y\" THEN 130 ELSE IF A$=\"N\" THE",
+                  "N SCREEN0,0,0:CLS:CLEAR:END"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              "2610 GOTO 2600",
+              "2620 ' #### MUMMY KILL ########",
+              {
+                "rows": [
+                  "2630 LOCATE I,J:PRINT \"█\":D(I,J)",
+                  "=0:IF KC=1 AND(I=15 AND J=7) THE",
+                  "N LOCATE A-1,B:PRINT CHR$(250):K",
+                  "C=0:PLAY \"A5RA\":GOTO 950"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              "2640 IF RC(0)>3 THEN 2670",
+              {
+                "rows": [
+                  "2650 IF I=X(8) AND J=Y(8) THEN X",
+                  "(8)=A:Y(8)=B:YP=YP+RC(0)*10*INT(",
+                  "RND(1)*3)+1:RC(0)=RC(0)+1:PLAY \"",
+                  "C5RC\""
+                ],
+                "separators": [
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "2660 IF X(8)=G AND Y(8)=H THEN 2",
+                  "430"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "2670 IF RC(1)>3 THEN 2700",
+              {
+                "rows": [
+                  "2680 IF I=X(9) AND J=Y(9) THEN X",
+                  "(9)=A:Y(9)=B:YP=YP+RC(1)*10*INT(",
+                  "RND(1)*3)+1:RC(1)=RC(1)+1:PLAY \"",
+                  "D5RD\""
+                ],
+                "separators": [
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "2690 IF X(9)=G AND Y(9)=H THEN 2",
+                  "430"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "2700 IF RC(2)>3 THEN 2730",
+              {
+                "rows": [
+                  "2710 IF I=X(10) AND J=Y(10) THEN",
+                  "X(10)=A:Y(10)=B:YP=YP+RC(2)*10*",
+                  "INT(RND(1)*3)+1:RC(2)=RC(2)+1:PL",
+                  "AY \"E5RE\""
+                ],
+                "separators": [
+                  " ",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "2720 IF X(10)=G AND Y(10)=H THEN",
+                  "2430"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "2730 IF RC(3)>3 THEN 950",
+              {
+                "rows": [
+                  "2740 IF I=X(11) AND J=Y(11) THEN",
+                  "X(11)=A:Y(11)=B:YP=YP+RC(3)*10*",
+                  "INT(RND(1)*3)+1:RC(3)=RC(3)+1:PL",
+                  "AY \"F5RF\""
+                ],
+                "separators": [
+                  " ",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "2750 IF X(11)=G AND Y(11)=H THEN",
+                  "2430"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "2760 GOTO 950",
+              "2770 ' #### PART ##############",
+              {
+                "rows": [
+                  "2780 PLAY 150:PLAY \"E3GEGAAGFGEG",
+                  "DGC\":AA=1:BB=2:CC=3:JX=0:JY=0:JU",
+                  "=0:TB=0:BX=0:BY=0:CP=0"
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "2790 LOCATE 30,OH:PRINT CHR$(255",
+                  "):LOCATE A-1,B:PRINT CHR$(255)"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "2800 FOR Z=0 TO 11:LOCATE X(Z),Y",
+                  "(Z):PRINT \" \":PLAY \"A0\":NEXT:LOC",
+                  "ATE G,H:PRINT \" \":PLAY \"A0\""
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "2810 RC(0)=1:RC(1)=1:RC(2)=1:RC(",
+                  "3)=1:YP=YP+CINT(TT):PT=PT+1:IF P",
+                  "T=4 THEN 2880"
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "2820 LOCATE 7,5:PRINT \" ▶ 점수\";Y",
+                  "P"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "2830 LOCATE 7,6:PRINT \" ▶ 산소\";",
+                  "CINT (TT);\"% \""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "2840 PLAY \"C3GECEGECFAFCFAFCEGE",
+                  "CEGE-BDGD-BDGDCEGEC5R\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "2850 FOR TT=0 TO 199:NEXT",
+              "2860 GOTO 360",
+              "2870 ' #### CONGRATULATION ####",
+              {
+                "rows": [
+                  "2880 PLAY 2000:SCREEN 2,2,0:CLS:",
+                  "FOR PR=0 TO 14:PRINT STRING$(31,",
+                  "255);:NEXT:PRINT STRING$(31,255);",
+                  ":LOCATE 14,6:PRINT \"   \":LOCATE",
+                  "0,7:PRINT STRING$(31,32):LOCATE",
+                  "14,8:PRINT \"   \":LOCATE 15,7:PRI",
+                  "NT \"◉\""
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  " ",
+                  " ",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "2890 LOCATE 0,7:PRINT \"▶\":FOR PR",
+                  "=1 TO 30:LOCATE PR-1,7:PRINT \" \"",
+                  ":PLAY \"+C0GECEG+C\":LOCATE PR,7:P",
+                  "RINT \"▶\":PLAY\"R9\":IF PR=15 THEN",
+                  "PLAY \"A9RARRARARRARA"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  " "
+                ]
+              }
+            ],
+            "heading": [
+              "R-BR-BR-BCRO5\""
             ]
           }
         ]
