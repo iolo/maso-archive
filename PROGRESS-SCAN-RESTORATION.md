@@ -8127,3 +8127,8 @@ calculator-erratum.asm the replacement changes eight original rows
 to fourteen, yielding 1,066 retained boundaries. In October lst5.bas,
 25 breaks precede numbered statements and three continuation breaks
 remain Uncertain. All 7,756 reader comparisons passed.
+
+December 1987, article 0005, pp. 61–62. Reviewed both database command
+transcripts through their opening and closing empty rows. Keep all 37
+and 54 internal breaks respectively. Rebuilt the December exports and
+checked the resulting reader entries against the collection reader.

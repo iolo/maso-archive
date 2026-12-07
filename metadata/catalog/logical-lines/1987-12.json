@@ -258,7 +258,8 @@
             "match": ".use b:jrtest\n.list stru\nStructure for database : B:jrtest.dbf\nNumber of data records : 7\nDate of last update : 10/21/87\nField Field name Type Width Dec\n1 AUTHOR Character 65\n2 SEX Character 1\n3 YEAR Character 4\n4 TITLE Character 150\n5 JOURNAL Character 60\n6 VOLUME Character 4\n7 PAGE Character 10\n** Total ** 295\n\n.list author,sex,year,volume\nRecord# author sex year volume\n1 Kim minyung 0 1987 001\n2 Chai Hyunsoon 0 1988 007\n3 Kim Hyunchul 1 1987 001\n4 Kim Hyunchul 1 1988 002\n5 Kim hyunchul 1 1988 007\n6 Kim hyunsook 0 1989 009\n7 Lee kisung 1 1987 11\n\n.index on sex + year + volume to jrtest1\n7 records indexed\n.list sex,year,volume,author\nRecord# sex year volume author\n1 0 1987 001 Kim mimnyung\n2 0 1988 007 Chai Hyunsoon\n6 0 1989 009 Kim hyunsook\n3 1 1987 001 Kim Hyunchul\n7 1 1987 11 Lee kisung\n4 1 1988 002 Kim Hyunchul\n5 1 1988 007 Kim hyunchul",
             "reason": "The field definitions and each of the seven records occupy separate rows under their column headings. The index command and its count have distinct rows."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 37 internal breaks. The field definitions and numbered records occupy separate rows. Blank rows separate the command groups. Keep the empty opening and closing rows around the session."
       },
       "p061-04": {
         "items": [
@@ -313,7 +314,8 @@
             "match": ". use jrtest index jrsex, jrjemok\n이것은 앞의 jrsex로만 인덱스된다.\n. list sex, substr(title,1,15), substr(author,1,10)",
             "reason": "The USE command opens the database and indexes. The next prompt starts a separate LIST command. Preserve their break when removing the intervening editorial note."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 54 internal breaks. Each LIST heading precedes seven records. Prompts, indexing confirmations and blank separators retain their transcript rows. Keep the empty opening and closing rows around the session."
       },
       "p062-02": {
         "items": [
