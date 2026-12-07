@@ -9345,3 +9345,10 @@ all 14 exported examples and recorded 172 Keep boundaries. In Listings
 2 and 4 the assembler prints successive addresses alongside the bytes
 emitted by a single DEFM directive. These addresses establish distinct
 object-code rows. Compared all 196 May exports with the existing reader.
+
+May 1984 articles 0019, 0027 and 0030. Recorded Keep decisions for the
+shell glossary and sort/uniq transcript, the directory patch and loader
+dump, and four function-key examples. Verified every eight-byte address
+step in the 160-row function-key dump. The loader's last row starts at
+A477, a separately addressed patch. All 196 May exports matched the
+previously checked reader export byte for byte.

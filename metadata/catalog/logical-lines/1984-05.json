@@ -2135,7 +2135,8 @@
             "match": "하나로\n바꾼다.",
             "replacement": "하나로 바꾼다."
           }
-        ]
+        ],
+        "boundary_review": "Keep 2 internal breaks. Each command has a separate definition."
       },
       "pipe-chain-example": {
         "format": "sh",
@@ -2158,7 +2159,8 @@
       },
       "sort-uniq-physical-rows": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 26 internal breaks. Four prompts delimit two input files, the sorted output with Ikegami Kenji twice, and the unique output with that name once."
       },
       "test-sort-example": {
         "format": "sh",
@@ -2469,11 +2471,13 @@
     "0027": {
       "directory-patch": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. The parenthesized character annotation aligns with the bytes above it."
       },
       "loader-monitor": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 15 internal breaks. The addresses progress by hexadecimal 10 from BEAF through BF8F. A477 explicitly starts a separate patch."
       }
     },
     "0029": {
@@ -3124,19 +3128,23 @@
           "numbered",
           "numbered",
           "unnumbered"
-        ]
+        ],
+        "boundary_review": "Keep 3 internal breaks. The three numbered entries and RUN each end with a return arrow."
       },
       "function-monitor": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 160 internal breaks. The monitor command precedes 160 rows whose addresses advance by eight from 9000 through 94F8."
       },
       "function-spacebar-assembly": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 4 internal breaks. Each circled number marks an instruction with its address and mnemonic."
       },
       "function-spacebar-monitor": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 2 internal breaks. Two consecutive eight-byte monitor rows are followed by a separately addressed entry at 0038."
       }
     },
     "0031": {
