@@ -1251,9 +1251,29 @@ def native_basic_inventory(folder, volume, article, archive, recipes, correction
         kind = 'label-difference' if mismatch else 'matching-labels'
         if retained:
             kind = 'matching-labels-with-reviewed-continuations'
+        indexed_joins = []
+        matches = {}
+        for index, join in enumerate(spec.get('joins', [])):
+            matches.setdefault(join['match'], []).append((index, join['replacement']))
+        if kind == 'matching-labels' and matches:
+            groups = []
+            for i, row in enumerate(rows):
+                if i in joined:
+                    groups[-1].extend(row['fragments'])
+                else:
+                    groups.append(list(row['fragments']))
+            for number, (parts, line) in enumerate(zip(groups, lines), 1):
+                if len(parts) != 2:
+                    continue
+                physical = '\n'.join(part['transcription_excerpt'] for part in parts)
+                candidates = matches.get(physical, [])
+                if len(candidates) == 1 and candidates[0][1] == line:
+                    indexed_joins.append(dict(export_row=number, join_index=candidates[0][0],
+                                              source_rows=[dict(region=p['region_id'], row=p['panel_row'],
+                                                                block=p['block_id']) for p in parts]))
         yield dict(volume=volume, article=article, medium='pdf', group=name,
                    indexed_groups=list(dict.fromkeys(row['group_id'] for row in rows)),
-                   index='basic_logical_line_index', archive=str(archive.relative_to(ROOT)),
+                   index='basic_logical_line_index', indexed_joins=indexed_joins, archive=str(archive.relative_to(ROOT)),
                    export=str(path.relative_to(ROOT)), indexed_rows=len(expected), export_rows=len(lines),
                    keep_indexed_basic_rows=indexed_keep_spans(actual, retained) if kind != 'label-difference' else [],
                    joined_segment_labels=list(joined.values()), first_different_row=mismatch,

@@ -10910,3 +10910,10 @@ statements 40 and 60. Their source rows are 6–7 and 9–10 in archived
 region p114r01. Replaying the selected block range (rows 3–13)
 reproduced all nine export rows, with eight Keep boundaries between
 numbered statements. All 478 indexed BASIC comparisons passed.
+
+October 1985 BASIC panel-row verification. In 12 exports, 155 pairs
+of archived fragments exactly match a recorded Join and reproduce the
+corresponding complete export row. The inventory identifies each pair
+by block, region and panel row. For example, statement 10 of article
+0020 splits GOTO between GO and TO30. The export preserves GOTO30.
+All 478 indexed BASIC comparisons passed.
