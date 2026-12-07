@@ -999,12 +999,26 @@
       "conditional-grid": {
         "block": "h",
         "excerpt": "(if (> (getvar \"FILLETRAD\") 0.25)\n    (setvar \"GRIDMODE\" 0))",
-        "format": "lsp"
+        "format": "lsp",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "(if (> (getvar \"FILLETRAD\") 0.25)\n    (setvar \"GRIDMODE\" 0))",
+            "reason": "The indented setvar form is the consequent of the preceding if test."
+          }
+        ]
       },
       "line-example": {
         "block": "h",
         "excerpt": "(setg pt1(list 1.45 3 23))\n(setg pt2(getpoint \"Error a point:\"))\n(command \"line\" pt1 pt2)\n(command \" \")",
-        "format": "lsp"
+        "format": "lsp",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "(setg pt1(list 1.45 3 23))\n(setg pt2(getpoint \"Error a point:\"))\n(command \"line\" pt1 pt2)\n(command \" \")",
+            "reason": "Two complete point assignments precede two separate command calls. Each form starts on its own row."
+          }
+        ]
       },
       "midpoint": {
         "block": "h",

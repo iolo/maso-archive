@@ -6214,3 +6214,11 @@ the parenthesized choices following “Entity”. The Princ message
 breaks between two complete sentences. Its intended display spacing
 remains Uncertain. The catalog retains both physical rows for each
 decision. Only l7a.lsp changed in the November reader projection.
+
+September 1987 article 0027, AutoLISP. All six LSP downloads are
+accounted for. Printed ordinals establish the 141 BPLATE source rows.
+Three expressions occupy one row each. The conditional grid example
+keeps its indented consequent, and the line example keeps the four
+complete forms on separate rows. All four excerpt breaks have exact
+Keep matches against restored prose block h. The September reader
+projection regenerated with the same article content.
