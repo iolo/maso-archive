@@ -472,7 +472,8 @@
           "p204-right"
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 1,661 breaks across the 31 source blocks. Rows begin with Z80 instructions, labels, assembler directives or explicit comment markers. The monitor symbol definitions carry comments that continue on separately marked semicolon rows, including AREA TO VIDEO RAM after S01400 and BUFFER after SW0080. The same convention carries the RAM END ADDRESS prompt comment onto its own row."
       }
     },
     "0027": {

@@ -9750,3 +9750,9 @@ Recorded Keep for eleven listings and examples, including the 180
 consecutively numbered robot monitor rows, the CRTC setup and the
 old/new patch table. The three rounding formulas each include their
 own result. All 174 December reader entries matched the preceding export.
+
+December 1984 article 0020, Tiny BASIC assembly, pages 189–204.
+Reviewed 1,661 boundaries across 31 blocks. Instructions and directives
+start separate rows throughout. Several comments continue a sentence
+on a fresh semicolon-marked assembler row. Recorded Keep for those
+breaks as well. All 174 December exports matched the preceding build.
