@@ -9593,3 +9593,11 @@ END, including five message labels followed by five complete string
 directives. Earlier, List 2 echoes the input with an additional CALL
 ACCPRT. List 3 has its own BDOS support routines. All 111 October
 exports matched the preceding build.
+
+October 1984 numbered BASIC review. Checked 4,266 restored rows across
+53 BASIC exports. Invader 84 preserves two Uncertain boundaries from
+pages 52 and 53. SUB 2830 follows the incomplete condition on line
+1940. The other fragment begins with 64f64 after a closed PLAY string,
+so its leading digits alone would misclassify it as a statement. The
+other 4,211 internal breaks lead to numbered rows. All 111 October
+exports matched the preceding build.
