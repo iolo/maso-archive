@@ -1,5 +1,23 @@
 # PDF restoration progress
 
+## March 1984 PDF logical listings · first pass
+
+The first pass covers 18 of the 26 articles with archived code blocks.
+Its 40 exports have 235 joins. The tape article (0019) keeps addressed
+dump rows separate. The monitor input example joins the bytes after C9
+to the preceding command. In 자료 구조 (0020), the earlier declaration
+of LOWER establishes the split identifier in the Pascal binary search,
+and the PL/I declaration splits its opening comment delimiter between
+the slash and the asterisk.
+
+In the debugging column (0041), the correction to Microtext line 2220
+contains a quoted single space. Line 2260 splits CR$ across rows.
+These March corrections have their own export. Four display-string
+boundaries remain Uncertain in this pass: 매직 스퀘어 (0011), lines
+1020 and 4010; 베이직 강좌 (0015), line 40; and 서북 편란법 (0025),
+line 12010. Each preserves the break where spacing could change the
+display. Eight articles remain for the March PDF pass.
+
 ## February 1984 PDF logical listings · final pass
 
 All 193 archived code blocks in 25 articles have a listing assignment.
