@@ -1056,10 +1056,24 @@ def indexed_block_joins(archive, corrections, spec, exported):
         if text.count(join['match']) != join.get('occurrences', 1):
             return []
         text = text.replace(join['match'], join['replacement'])
-    if text != exported:
-        return []
     origins = [[] for _ in range(len(ids) + 1)]
     apply_tracked_joins(''.join(parts), origins, spec['joins'], 'indexed')
+    if text != exported:
+        for boundary in spec.get('boundaries', []):
+            if boundary['decision'] != 'Join':
+                continue
+            before = boundary['match']
+            after = boundary['replacement']
+            if (before.count('\n') != 2 or '\n\n' not in before or
+                    after != before.replace('\n\n', '\n') or text.count(before) != 1):
+                return []
+            blank = text.count('\n', 0, text.index(before) + before.index('\n')) + 1
+            if origins[blank]:
+                return []
+            origins.pop(blank)
+            text = text.replace(before, after)
+        if text != exported:
+            return []
     return [dict(export_row=n, join_index=e['join_index'],
                  source_rows=ids[e['after_physical_row'] - 1:e['after_physical_row'] + 1],
                  rows_within_index_entries=positions[e['after_physical_row'] - 1:e['after_physical_row'] + 1])

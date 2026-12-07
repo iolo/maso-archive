@@ -10889,3 +10889,10 @@ its position within the entry's byte range. Replayed 1,117 additional
 joins in 23 complete exports against the digest-checked source text.
 Previously located joins retained their source and export positions.
 All 478 indexed BASIC comparisons passed.
+
+November 1983 articles 0021 and 0037. Traced 555 joins to physical
+rows across the catalog master, entry, search and list programs and
+article 0037's program 3. The export recipes also remove empty layout
+rows between numbered statements. Replaying those removals preserves
+the statement boundaries and locates each join in the final export.
+All 478 indexed BASIC comparisons passed.
