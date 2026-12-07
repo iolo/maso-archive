@@ -8323,3 +8323,11 @@ the displayed dots. Exported the program from the pinned reading item
 p21-left-4 and recorded Keep before 20GOTO20. The April replay checks
 the exact text. The reader audit verified 7,742 paper exports and has
 no remaining numbered prose candidates in this build.
+
+April 1984 article 0001, page 21, volunteer reader verification.
+The original paragraph and its reviewed SPC-1000 listing previously
+rendered the program twice. When a complete paragraph matches its
+single-block listing, the reader now displays the listing once with
+its download and scan-region links. Loaded the production build in
+Chromium and verified one copy of line 20 and exact agreement between
+the rendered code, the download contents and the two-line BASIC export.

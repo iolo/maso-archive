@@ -119,8 +119,11 @@ export function ScanArticle({ doc }: { doc: ArticleDoc }) {
       }
       const listings = articleListings.filter(entry => entry.blocks.includes(block.scanBlockId || ''))
       const text = blockText(block)
-      return <section key={block.id} id={block.id} tabIndex={-1} className={block.preformatted ? 'code-section' : 'scan-text'} data-scan-block={block.scanBlockId}>
-        {block.preformatted ? (listings.length ? null : <pre><code>{text}</code></pre>) : block.type === 'heading' || block.type === 'title' ? <h2>{text}</h2> : <ScanText text={text} />}
+      const paragraphListing = block.type === 'paragraph' && listings.some(entry =>
+        entry.blocks.length === 1 && entry.text.replace(/\n$/, '') === text)
+      const codeBlock = block.preformatted || paragraphListing
+      return <section key={block.id} id={block.id} tabIndex={-1} className={codeBlock ? 'code-section' : 'scan-text'} data-scan-block={block.scanBlockId}>
+        {codeBlock ? (listings.length ? null : <pre><code>{text}</code></pre>) : block.type === 'heading' || block.type === 'title' ? <h2>{text}</h2> : <ScanText text={text} />}
         {renderListings(block.scanBlockId)}
         {regionLinks(block.regionIds || [])}
       </section>
