@@ -7414,3 +7414,10 @@ records, and seven exports have at most one line. Compared every
 reader entry with the pre-review December export after applying only
 the two verified SA-IB joins (the filename comment and the WITH
 keyword). The comparison matched in full.
+
+January 1988 articles 0002, 0003, 0014 and 0033, six numbered
+printouts. Keep 5,200 boundaries between source rows after the
+previously recorded joins within rows. In DEMO the printed number
+between 15 and 17 is 6. Its position and separate source text support
+keeping both boundaries. All 206 regenerated reader exports matched
+the January baseline byte for byte.
