@@ -327,6 +327,12 @@ def export(plan, output, reader=None):
                 if not ids or len(ids) != len(set(ids)):
                     raise ValueError(f'Expected distinct source blocks: {group}')
                 text = apply_joins(''.join(blocks[block_id] for block_id in ids), spec, group)
+                if 'numbered_segments' in spec:
+                    segments = spec['numbered_segments']
+                    if ids != [block for name in segments for block in source_groups[name]['block_ids']]:
+                        raise ValueError(f'Segment order differs from the reader blocks: {group}')
+                    text = ''.join(project(data, corrections, name, boundaries)
+                                   for name, boundaries in segments.items())
                 if 'assembly_columns' in spec:
                     rows = [r for r in corrections['listing_line_index'] if r['listing_id'] == group]
                     text = indexed_assembly_columns(text, rows, spec['assembly_columns'] == 'cycles')

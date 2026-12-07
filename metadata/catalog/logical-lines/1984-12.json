@@ -430,6 +430,503 @@
             "replacement": "300,-100,400,-100"
           }
         ]
+      },
+      "perspective-applesoft": {
+        "blocks": [
+          "applesoft-opening-141-142",
+          "applesoft-ending-143-144"
+        ],
+        "format": "bas",
+        "joins": [],
+        "numbered_segments": {
+          "applesoft-opening-141-142": {
+            "applesoft-opening-141-142:printed:70": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": ""
+              },
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": ""
+              }
+            ],
+            "applesoft-opening-141-142:printed:110": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": ""
+              }
+            ],
+            "applesoft-opening-141-142:printed:260": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": ""
+              }
+            ],
+            "applesoft-opening-141-142:printed:290": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": ""
+              }
+            ],
+            "applesoft-opening-141-142:printed:300": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": " "
+              }
+            ],
+            "applesoft-opening-141-142:printed:330": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": ""
+              }
+            ],
+            "applesoft-opening-141-142:printed:340": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": " "
+              }
+            ],
+            "applesoft-opening-141-142:printed:360": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": ""
+              }
+            ],
+            "applesoft-opening-141-142:printed:370": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": " "
+              }
+            ],
+            "applesoft-opening-141-142:printed:380": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": ""
+              }
+            ],
+            "applesoft-opening-141-142:printed:390": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": " "
+              }
+            ],
+            "applesoft-opening-141-142:printed:400": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": ""
+              }
+            ],
+            "applesoft-opening-141-142:printed:410": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": " "
+              }
+            ],
+            "applesoft-opening-141-142:printed:420": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": ""
+              }
+            ],
+            "applesoft-opening-141-142:printed:530": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": " "
+              }
+            ],
+            "applesoft-opening-141-142:printed:700": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": ""
+              }
+            ],
+            "applesoft-opening-141-142:printed:760": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": ""
+              }
+            ],
+            "applesoft-opening-141-142:printed:770": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": ""
+              }
+            ],
+            "applesoft-opening-141-142:printed:790": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": ""
+              }
+            ],
+            "applesoft-opening-141-142:printed:885": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": ""
+              }
+            ],
+            "applesoft-opening-141-142:printed:890": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": ""
+              }
+            ],
+            "applesoft-opening-141-142:printed:900": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": ""
+              }
+            ],
+            "applesoft-opening-141-142:printed:910": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": ""
+              }
+            ],
+            "applesoft-opening-141-142:printed:920": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": " "
+              }
+            ],
+            "applesoft-opening-141-142:printed:930": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": " "
+              }
+            ],
+            "applesoft-opening-141-142:printed:970": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": ""
+              }
+            ],
+            "applesoft-opening-141-142:printed:980": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": ""
+              }
+            ],
+            "applesoft-opening-141-142:printed:990": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": ""
+              }
+            ],
+            "applesoft-opening-141-142:printed:1000": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": " "
+              }
+            ],
+            "applesoft-opening-141-142:printed:1010": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": ""
+              }
+            ],
+            "applesoft-opening-141-142:printed:1050": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": " "
+              }
+            ],
+            "applesoft-opening-141-142:printed:1140": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": " "
+              }
+            ],
+            "applesoft-opening-141-142:printed:1150": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": ""
+              }
+            ],
+            "applesoft-opening-141-142:printed:1280": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": " "
+              }
+            ],
+            "applesoft-opening-141-142:printed:1290": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": " "
+              }
+            ],
+            "applesoft-opening-141-142:printed:1400": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": ""
+              }
+            ],
+            "applesoft-opening-141-142:printed:1470": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": ""
+              }
+            ],
+            "applesoft-opening-141-142:printed:1490": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": ""
+              }
+            ],
+            "applesoft-opening-141-142:printed:1650": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": " "
+              }
+            ],
+            "applesoft-opening-141-142:printed:1660": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": " "
+              }
+            ],
+            "applesoft-opening-141-142:printed:1680": [
+              {
+                "decision": "Keep",
+                "reason": "Blank display row after the complete numbered statement."
+              }
+            ]
+          },
+          "applesoft-ending-143-144": {
+            "applesoft-ending-143-144:printed:1740": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": " "
+              }
+            ],
+            "applesoft-ending-143-144:printed:1750": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": " "
+              }
+            ],
+            "applesoft-ending-143-144:printed:1800": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": ""
+              }
+            ],
+            "applesoft-ending-143-144:printed:1820": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": ""
+              }
+            ],
+            "applesoft-ending-143-144:printed:1870": [
+              {
+                "decision": "Keep",
+                "reason": "Blank display row after the complete numbered statement."
+              }
+            ],
+            "applesoft-ending-143-144:printed:1880": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": ""
+              }
+            ],
+            "applesoft-ending-143-144:printed:1890": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": ""
+              }
+            ],
+            "applesoft-ending-143-144:printed:1990": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": ""
+              }
+            ],
+            "applesoft-ending-143-144:printed:2000": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": ""
+              }
+            ],
+            "applesoft-ending-143-144:printed:2030": [
+              {
+                "decision": "Keep",
+                "reason": "Blank display row after the complete numbered statement."
+              }
+            ],
+            "applesoft-ending-143-144:printed:2040": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": " "
+              }
+            ],
+            "applesoft-ending-143-144:printed:2170": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": " "
+              }
+            ],
+            "applesoft-ending-143-144:printed:2180": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": " "
+              }
+            ],
+            "applesoft-ending-143-144:printed:2200": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": ""
+              }
+            ],
+            "applesoft-ending-143-144:printed:2260": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": ""
+              }
+            ],
+            "applesoft-ending-143-144:printed:2265": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": ""
+              }
+            ],
+            "applesoft-ending-143-144:printed:2330": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": " "
+              }
+            ],
+            "applesoft-ending-143-144:printed:2400": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": " "
+              }
+            ],
+            "applesoft-ending-143-144:printed:2420": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": ""
+              }
+            ],
+            "applesoft-ending-143-144:printed:2460": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": " "
+              }
+            ],
+            "applesoft-ending-143-144:printed:2500": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": ""
+              }
+            ],
+            "applesoft-ending-143-144:printed:2530": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": ""
+              },
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": ""
+              }
+            ],
+            "applesoft-ending-143-144:printed:2590": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": ""
+              }
+            ],
+            "applesoft-ending-143-144:printed:2650": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": ""
+              }
+            ],
+            "applesoft-ending-143-144:printed:2700": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": ""
+              }
+            ],
+            "applesoft-ending-143-144:printed:2710": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": ""
+              }
+            ],
+            "applesoft-ending-143-144:printed:2720": [
+              {
+                "decision": "Join",
+                "indent": "  ",
+                "separator": ""
+              }
+            ]
+          }
+        }
       }
     }
   }
