@@ -93,3 +93,22 @@ use the names referenced by the project and include directives. Article
 Articles 0005, 0007, 0016, 0036 and 0037 and the volume review remain.
 At a 320-pixel viewport all 142 listings matched the generated files in
 the display, download and clipboard checks.
+
+All 24 October articles with mapped code items now have exports. The
+hardcopy V2.0 assembly printout contains 325 source statements and 46
+additional rows of object bytes. Its save command and quoted ASC message
+each span two printed rows. Both are joined. The LOAD and CALL commands
+remain separate. The Apple-to-MSX transfer table in article 0007 gives
+commands for two machines in execution order. The five downloads follow
+the table and identify the machine for each step.
+
+November article 0017 corrects October p. 185. It exchanges the identities
+of TL/1 Lists 14 and 15 and moves printed line 1150 before line 1070 in
+the HGR routine. The erratum exports retain the printed line numbers.
+The notice supplies the ordering but gives no replacement line number
+for a line-numbered editor. The original and erratum texts were compared
+row by row to confirm the move and the exchange.
+
+The mapped article and transfer-table pass generates 257 exports.
+At a 320-pixel viewport all 257 displayed listings, downloads and browser
+clipboard copies matched the generated files.
