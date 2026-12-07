@@ -7489,3 +7489,10 @@ separate DB row, and PCMAP uses standalone labels before instructions.
 Regenerated all 206 January exports and compared them byte for byte
 with the preceding reader. All 83 multiline exports have boundary
 records and the other 123 exports have at most one logical line.
+
+August 1991 articles 0011, 0012, 0019 and 0029, eleven assembly,
+C and command examples. Keep 69 boundaries. The register annotations
+align with individual assembly instructions. The database examples
+pair SELECT with USE and display three quantities at distinct screen
+coordinates. The regenerated August reader matched the baseline byte
+for byte.

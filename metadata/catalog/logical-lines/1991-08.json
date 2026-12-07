@@ -58,21 +58,42 @@
           "a-p206-list1"
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "mov     dx, 3c4h\nmov     al, 3\nout     dx, al\ninc     dx\nin      al, dx\njmp     $+2\nand     al, 11000000b\nor      al, 00011111b\nout     dx, al",
+            "reason": "Each instruction has its own mnemonic and complete operands."
+          }
+        ]
       },
       "a-p206-list2": {
         "blocks": [
           "a-p206-list2"
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "mov     dx, 3dah       : 단색 모니터에서는 3bah\nin      al, dx         : 3c0h를 인덱스 레지스터에 매핑한다.\nmov     dx, 3c0h\nmov     al, 0011000b   : 인덱스 10h를 선택(화면은 off시키지 않고)\nout     dx, al         : 3c0h가 데이터 레지스터로 토글됨\ninc     dx\nin      al, dx\njmp     $+2\nand     al, 11110111b   : 배경강조 속성을 설정\ndec     dx\nout     dx, al",
+            "reason": "The right-hand notes align with individual register operations, each on its own instruction row."
+          }
+        ]
       },
       "a-p209-commands": {
         "blocks": [
           "a-p209-commands"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "dansi.com d:\\full_path\\ card font1 keyboard1 code1...\nfdansi.com d:\\full_path\\ card font1 keyboard1 code1...",
+            "reason": "The two invocations start with different executable names."
+          }
+        ]
       },
       "b-p210-dos-example": {
         "blocks": [
@@ -95,14 +116,28 @@
           "p213-list1"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "send_string( char * p )\n{\n    while( *p )\n    {\n        if ( *p == ''' )\n            delay( 1000 );\n        else\n            async_send( *p );\n        p ++;\n    }\n}",
+            "reason": "Braces delimit the function and WHILE body. The IF and ELSE arms each have a separately indented call."
+          }
+        ]
       },
       "p213-macro-code": {
         "blocks": [
           "p213-macro-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "ch=getkey():\nif(ismacro(ch))\n    send_string(macro_string[ch−Macro_Base]):",
+            "reason": "The key assignment precedes a conditional test and its indented send_string call."
+          }
+        ]
       },
       "p213-hangup-code": {
         "blocks": [
@@ -869,14 +904,28 @@
           "p285-alias-code"
         ],
         "format": "prg",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "SELECT 3\nUSE GOODS INDEX GIN\nSELECT 2\nUSE MASTER INDEX JJIN\nSELECT 1\nUSE CHECK INDEX JIDX, DIDX, GIDX, DAYIDX",
+            "reason": "Each SELECT chooses the work area for the following USE command."
+          }
+        ]
       },
       "p285-example1-code": {
         "blocks": [
           "p285-example1-code"
         ],
         "format": "prg",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "SELECT 1\nREPLACE JCODE WITH B→JCODE, GNAME WITH A→GNAME",
+            "reason": "SELECT chooses the work area before the REPLACE command."
+          }
+        ]
       },
       "list1": {
         "blocks": [
@@ -884,21 +933,42 @@
           "p286-list1-code-display"
         ],
         "format": "prg",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "USE CHECK\nMQTY=0\nDO WHILE .NOT. OEF()\nMQTY=MQTY+QTY\nSKIP\nENDDO\n@ 10,10 SAY \"상품수량의 합: \" + MQTY PICT '999,999' ",
+            "reason": "The DO WHILE loop contains the quantity assignment and SKIP. ENDDO precedes the final SAY command."
+          }
+        ]
       },
       "p286-list2-code": {
         "blocks": [
           "p286-list2-code"
         ],
         "format": "prg",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "MRATE=0\nGODDS1=578,000\nGOODS2=456,766\nGOODS3=545,999\nSTORE 0 TO MQTY1,MQTY2,MQTY3,G1,G2,G3,GT1,GT2,GT3,MTOTA,MRIVA,MSUMM\n@ 10,10 SAY \"현재의 환율을 입력하시오. : \" GET MRATE PICT '999'\nREAD\nG1=GOODS1/MRATE\nG2=GOODS2/MRATE\nG3=GOODS3/MRATE\n@ 10,10 SAY \"품명 | 가격 $ | 수량 | 금액 | \"\n@ 12,10 SAY \"상품 1 : \"+ G1 GET MQTY1\n@ 13,10 SAY \"상품 2 : \"+ G2 GET MQTY2\n@ 14,10 SAY \"상품 3 : \"+ G3 GET MQTY3\nREAD\nGT1=G1*MQTY1\nGT2=G2*MQTY2\nGT3=G3*MQTY3\nMTOTA=GT1+GT2+GT3\nMRIVA=MTOTA*0.8\nMSUMM=MTOTA-MRIVA\n@ 12,40 SAY GT1 PICT '999,999,999 $'\n@ 13,40 GAY GT2 PICT '999,999,999 $'\n@ 14,40 SAY GT3 PICT '999,999,999 $'\n@ 16,10 SAY \"판매금액 총합계 : \" + MSUMM PICT '999,999,999 $' ",
+            "reason": "The three quantity fields use distinct screen coordinates. READ precedes the three corresponding total assignments."
+          }
+        ]
       },
       "p286-example2-code": {
         "blocks": [
           "p286-example2-code"
         ],
         "format": "prg",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "STORE A+1 TO B, C, D, E\nB=A+1",
+            "reason": "The STORE command and assignment each begin a separate example row."
+          }
+        ]
       }
     },
     "0020": {
@@ -1004,7 +1074,14 @@
           "p352-export-commands"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "USE PLAN1\nCOPY TO PLAN1.TXT TYPE SDF",
+            "reason": "USE opens PLAN1 before COPY exports it."
+          }
+        ]
       }
     },
     "0030": {
