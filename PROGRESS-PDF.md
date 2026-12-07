@@ -6466,3 +6466,10 @@ restored text. On source page 236 its heading has ordinal 42, every
 text row has its own ordinal, the blank paragraph separator is 59
 and the closing delimiter lies on 61. All 20 July reader article
 projections regenerated exactly.
+
+July 1987 article 0040, 터보 데이터 툴박스. Checked the three
+remaining numbered programs against the archived region text and
+the starting row of each region on source pages 232–238. MSMONEY
+retains 88 breaks, MSVEND 398 and MSLIB 281. For example, the
+MSVEND print call at 369 precedes the increment at 370 across a
+page break. All 20 July reader article projections regenerated exactly.
