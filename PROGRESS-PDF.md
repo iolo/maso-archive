@@ -5754,3 +5754,12 @@ and fourteen loop instructions. Keep all 20 boundaries between these
 columns, with each omitted annotation checked against the table text.
 The annotated export remains available. The reader audit verified
 7,705 exports.
+
+August and September 1984 and May–October 1985, addressed dump review.
+Across 40 paper exports, 4,445 additional Keep boundaries follow from
+the printed address progression. Eight-cell dumps with a separated
+colon checksum or a four-digit plus checksum advance by eight bytes.
+These forms account for 4,387 boundaries. Sixteen-cell dumps with a
+hyphen between the two groups of eight account for another 58,
+including the CP/M listing in August 1984 article 0018. All prior
+addressed spans were retained when comparing the same 7,705 exports.

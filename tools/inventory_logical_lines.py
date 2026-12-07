@@ -101,10 +101,18 @@ MONITOR_ROW = re.compile(
     r'([0-9A-Fa-f]{2}(?:[ \t]+[0-9A-Fa-f]{2})*)[ \t]*'
 )
 
-# A trailing colon introduces the checksum, outside the eight payload cells.
+# Eight payload cells precede a colon and two check digits or a plus and four.
 CHECKSUM_ROW = re.compile(
-    r'[ \t]*([0-9A-Fa-f]{4})-?[ \t]+'
-    r'((?:[0-9A-Fa-f]{2}[ \t]+){7}[0-9A-Fa-f]{2})[ \t]*:[0-9A-Fa-f]{2}[ \t]*'
+    r'[ \t]*([0-9A-Fa-f]{4})[-:]?[ \t]+'
+    r'((?:[0-9A-Fa-f]{2}[ \t]+){7}[0-9A-Fa-f]{2})[ \t]*'
+    r'(?::[ \t]*[0-9A-Fa-f]{2}|\+[0-9A-Fa-f]{4})[ \t]*'
+)
+
+# CP/M dumps divide sixteen byte cells into two eight-byte groups.
+CPM_DUMP_ROW = re.compile(
+    r'[ \t]*([0-9A-Fa-f]{4})[ \t]+'
+    r'(?:[0-9A-Fa-f]{2}[ \t]+){7}[0-9A-Fa-f]{2}-'
+    r'(?:[0-9A-Fa-f]{2}[ \t]+){7}[0-9A-Fa-f]{2}[ \t]*'
 )
 
 # DOS DEBUG separates the two groups of eight bytes with a hyphen.
@@ -153,6 +161,10 @@ def addressed_boundaries(text):
             segment = None
             address = int(match[1], 16)
             width = len(bytes.fromhex(match[2]))
+        elif match := CPM_DUMP_ROW.fullmatch(line):
+            segment = None
+            address = int(match[1], 16)
+            width = 16
         elif match := DEBUG_ROW.fullmatch(line):
             segment = int(match[1], 16)
             address = int(match[2], 16)
