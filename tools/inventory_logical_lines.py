@@ -306,6 +306,33 @@ def reader_inventory(data, projection):
         raise ValueError(f'Missing reader articles: {sorted(set(entries) - seen_articles)}')
 
 
+def reviewed_basic_breaks(archive, corrections, rows, decisions, lines, labels):
+    """Locate retained continuations by statement label and archived fragment bytes."""
+    blocks = read(archive.with_name('article.json'))
+    source = ''.join(b['text'] for b in blocks['blocks'] if b['kind'] == 'code').encode()
+    digest = hashlib.sha256(source).hexdigest()
+    if not any(d['path'] == 'listing.txt' and d['sha256'] == digest for d in blocks['downloads']):
+        return []
+    physical = {r['line_id']: r for r in corrections['listing_line_index'] if 'line_id' in r}
+    cursor = 0
+    breaks = []
+    for row in rows:
+        if cursor >= len(lines) or labels[cursor] != row['printed_line']:
+            return []
+        cursor += 1
+        ids = row.get('physical_line_ids', row.get('source_parts', []))
+        for i, decision in enumerate(decisions.get(row['line_id'], []), 1):
+            if not isinstance(decision, dict) or decision.get('decision') not in ('Keep', 'Uncertain'):
+                continue
+            fragment = physical[ids[i]]
+            raw = source[fragment['utf8_byte_start']:fragment['utf8_byte_end_exclusive']].decode().removesuffix('\n')
+            if cursor >= len(lines) or not lines[cursor].startswith(raw) or (not raw and lines[cursor]):
+                return []
+            breaks.append(dict(export_row=cursor + 1, source_row=ids[i], **decision))
+            cursor += 1
+    return breaks if cursor == len(lines) else []
+
+
 def indexed_basic_inventory(folder):
     """Compare linked PDF BASIC exports with ordered archival statement labels."""
     import itertools
@@ -384,11 +411,16 @@ def indexed_basic_inventory(folder):
                         kind = 'matching-labels-with-reviewed-blanks'
                     else:
                         kept_blanks = []
+                retained = []
+                if kind == 'label-difference' and index == 'logical_listing_line_index' and isinstance(boundaries, dict):
+                    retained = reviewed_basic_breaks(archive, corrections, rows, boundaries, lines, actual)
+                    if retained:
+                        kind = 'matching-labels-with-reviewed-continuations'
                 yield dict(volume=volume, article=article, medium='pdf', group=group, indexed_groups=groups, index=index,
                            archive=str(archive.with_name('corrections.json').relative_to(ROOT)),
                            export=str(path.relative_to(ROOT)), indexed_rows=len(expected),
                            export_rows=len(actual), first_different_row=mismatch,
-                           kind=kind, reviewed_blank_rows=kept_blanks)
+                           kind=kind, reviewed_blank_rows=kept_blanks, reviewed_continuations=retained)
 
 
 if __name__ == '__main__':

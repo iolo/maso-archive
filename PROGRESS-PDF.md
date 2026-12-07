@@ -5422,3 +5422,11 @@ panels and identifies 155 BASIC lines. Comparing the export with all
 removing the printed hex prefixes and joining the seven unlabelled
 continuations. The collection audit uses the whole-program sequence
 when the exported block order agrees with the indexed panel order.
+
+May, June, July, August and December 1984. In 46 BASIC comparisons the
+additional exported rows correspond to 384 Uncertain and 40 Keep
+decisions. The audit checks each statement label, the position of every
+retained break and the following fragment against the archived download
+bytes. The MSX lander continuation starting with 1, for example, belongs
+to line 4200. Its unresolved separator remains in the catalog. Fifteen
+indexed comparisons still differ after accounting for these decisions.
