@@ -8774,3 +8774,11 @@ reader entry to the collection projection. Of these, 37 exports have
 one logical row, 20 have whole-listing range decisions, and exact text
 matches cover every remaining newline in the other 140. The regenerated
 March reader reproduced the preceding build.
+
+March 1993 article 0017, IPC Listings 1 and 2 on pages 253 and 257.
+Replayed all 151 numbered rows across six downloads. The file-display
+command, source and terminal session occupy distinct ranges in each
+listing. Recorded 145 internal Keep boundaries in the four multiline
+exports. In Listing 2 the second panel starts at ordinal 60 with the
+body of the test on row 59. All 185 regenerated March 1993 reader
+entries matched the collection projection.
