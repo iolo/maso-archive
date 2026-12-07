@@ -110,7 +110,9 @@ def project_physical_rows(data, corrections, group, spec, blocks):
 def apply_joins(text, spec, group):
     for join in spec['joins']:
         old = join['match']
-        if old.count('\n') != 1 or text.count(old) != 1 or '\n' in join['replacement']:
+        occurrences = join.get('occurrences', 1)
+        if (old.count('\n') != 1 or occurrences < 1 or text.count(old) != occurrences
+                or '\n' in join['replacement']):
             raise ValueError(f'Unnumbered join evidence changed: {group}')
         text = text.replace(old, join['replacement'])
     return text

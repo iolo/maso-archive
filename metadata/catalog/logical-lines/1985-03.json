@@ -889,6 +889,411 @@
         "joins": []
       }
     },
+    "0026": {
+      "single-syntax": {
+        "blocks": [
+          "single-syntax"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "double-syntax": {
+        "blocks": [
+          "double-syntax"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "triple-syntax": {
+        "blocks": [
+          "triple-syntax-a",
+          "triple-syntax-b"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "LINEAR 〈상수1 입력화일1〉+〈상수2 입력화일2〉\n〈출력화일〉",
+            "replacement": "LINEAR 〈상수1 입력화일1〉+〈상수2 입력화일2〉 〈출력화일〉",
+            "occurrences": 2
+          }
+        ]
+      },
+      "axb-commands": {
+        "blocks": [
+          "axb-commands"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "geometric-commands": {
+        "blocks": [
+          "geometric-commands"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "regression-commands": {
+        "blocks": [
+          "regression-commands"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "batch-commands": {
+        "blocks": [
+          "batch-commands"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "reg-batch": {
+        "blocks": [
+          "reg-batch"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "memory-dump": {
+        "blocks": [
+          "memory-dump"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "file1-listing-command": {
+        "block": "file1-listing",
+        "rows": [
+          1,
+          1
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "file1-listing": {
+        "block": "file1-listing",
+        "rows": [
+          2,
+          27
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "10100 REM ---- Main routine for file name extraction\n      subroutine",
+            "replacement": "10100 REM ---- Main routine for file name extraction subroutine"
+          },
+          {
+            "match": "10160 IF DRIVE>0 AND DRIVE <16 THEN F$=CHR$(DRIVE+\n      &H40)+\":\"",
+            "replacement": "10160 IF DRIVE>0 AND DRIVE <16 THEN F$=CHR$(DRIVE+&H40)+\":\""
+          }
+        ]
+      },
+      "two-file-code-command": {
+        "block": "two-file-code",
+        "rows": [
+          1,
+          1
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "two-file-code": {
+        "block": "two-file-code",
+        "rows": [
+          2,
+          4
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "three-file-code-command": {
+        "block": "three-file-code",
+        "rows": [
+          1,
+          1
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "three-file-code": {
+        "block": "three-file-code",
+        "rows": [
+          2,
+          26
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "file-example-code": {
+        "blocks": [
+          "file-example-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "input-code": {
+        "blocks": [
+          "input-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "show-code": {
+        "blocks": [
+          "show-code-a",
+          "show-code-b"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "transpos-code": {
+        "blocks": [
+          "transpos-code-a",
+          "transpos-code-b"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "power-code": {
+        "blocks": [
+          "power-code-a",
+          "power-code-b"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "290 IF N>20 THEN PRINT \"N MUST BE\n    LESS THAN 20\":GOTO 280",
+            "replacement": "290 IF N>20 THEN PRINT \"N MUST BE LESS THAN 20\":GOTO 280"
+          },
+          {
+            "match": "560 PRINT \"TO SAVE TYPE 'S' END 'E'\"\n    :GET A$:IF NOT (A$=\"S\" OR A$=\"s\") THEN 640",
+            "replacement": "560 PRINT \"TO SAVE TYPE 'S' END 'E'\":GET A$:IF NOT (A$=\"S\" OR A$=\"s\") THEN 640"
+          }
+        ]
+      },
+      "inverse-code": {
+        "blocks": [
+          "inverse-code-a",
+          "inverse-code-b"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "280 HOME : PRINT : PRINT : PRINT \"INPUT SIZE\n    OF MATRIX TO BE INVERTED: \";",
+            "replacement": "280 HOME : PRINT : PRINT : PRINT \"INPUT SIZE OF MATRIX TO BE INVERTED: \";"
+          },
+          {
+            "match": "620 PRINT \"TO SAVE THE RESULT TYPE 'S'\":GET A$\n    :IF NOT (A$=\"s\" OR A$=\"S\") THEN GOTO 700",
+            "replacement": "620 PRINT \"TO SAVE THE RESULT TYPE 'S'\":GET A$:IF NOT (A$=\"s\" OR A$=\"S\") THEN GOTO 700"
+          }
+        ]
+      },
+      "inverse-sub-code": {
+        "blocks": [
+          "inverse-sub-code-a",
+          "inverse-sub-code-b"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "product-code": {
+        "blocks": [
+          "product-code-a",
+          "product-code-b"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "380 IF N<>N1 THEN PRINT \"SIZE OF COL IN A\n    AND SIZE OF ROW IN B MUST BE EQUAL\":END",
+            "replacement": "380 IF N<>N1 THEN PRINT \"SIZE OF COL IN A AND SIZE OF ROW IN B MUST BE EQUAL\":END"
+          },
+          {
+            "match": "620 PRINT :PRINT \"TO SAVE TYPE 'S'\":GET A$\n    :IF NOT (A$=\"S\" OR A$=\"s\") THEN 700",
+            "replacement": "620 PRINT :PRINT \"TO SAVE TYPE 'S'\":GET A$:IF NOT (A$=\"S\" OR A$=\"s\") THEN 700"
+          }
+        ]
+      },
+      "linear-code": {
+        "blocks": [
+          "linear-code-a",
+          "linear-code-b"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "340 IF FILE2$=\"I\" THEN FOR I=1 TO M\n    :B(I,I)=1:NEXT I:GOTO 450",
+            "replacement": "340 IF FILE2$=\"I\" THEN FOR I=1 TO M:B(I,I)=1:NEXT I:GOTO 450"
+          },
+          {
+            "match": "390 IF M1<>M OR N1<>N THEN PRINT\n    \"THE SIZE OF MATRIX \"+FILE1$+\" AND MATRIX \"",
+            "replacement": "390 IF M1<>M OR N1<>N THEN PRINT \"THE SIZE OF MATRIX \"+FILE1$+\" AND MATRIX \""
+          },
+          {
+            "match": "390 IF M1<>M OR N1<>N THEN PRINT \"THE SIZE OF MATRIX \"+FILE1$+\" AND MATRIX \"\n    +FILE2$+\" MUST BE EQUAL\":CLOSE #1 :END",
+            "replacement": "390 IF M1<>M OR N1<>N THEN PRINT \"THE SIZE OF MATRIX \"+FILE1$+\" AND MATRIX \"+FILE2$+\" MUST BE EQUAL\":CLOSE #1 :END"
+          },
+          {
+            "match": "610 PRINT \"TO SAVE TYPE 'S'\":GET A$\n    :IF NOT(A$=\"S\" OR A$=\"s\") THEN GOTO 690",
+            "replacement": "610 PRINT \"TO SAVE TYPE 'S'\":GET A$:IF NOT(A$=\"S\" OR A$=\"s\") THEN GOTO 690"
+          }
+        ]
+      },
+      "parser-code": {
+        "blocks": [
+          "parser-code"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "10060 IF A$=\"+\" THEN GOSUB 10220:C2=VAL(C$)\n    :GOSUB 10110:FILE2$=F$",
+            "replacement": "10060 IF A$=\"+\" THEN GOSUB 10220:C2=VAL(C$):GOSUB 10110:FILE2$=F$"
+          },
+          {
+            "match": "10070 IF A$=\"-\" THEN GOSUB 10220:C2=-VAL(C$)\n    :GOSUB 10110:FILE2$=F$",
+            "replacement": "10070 IF A$=\"-\" THEN GOSUB 10220:C2=-VAL(C$):GOSUB 10110:FILE2$=F$"
+          },
+          {
+            "match": "10250 IF NOT (A$>=\"0\" AND A$<=\"9\" OR A$=\"-\")\n    THEN C$=\"1\":GOTO 10290",
+            "replacement": "10250 IF NOT (A$>=\"0\" AND A$<=\"9\" OR A$=\"-\") THEN C$=\"1\":GOTO 10290"
+          },
+          {
+            "match": "10290 IF NOT (A$>=\"0\" AND A$<=\"9\" OR A$=\".\")\n    THEN 10330",
+            "replacement": "10290 IF NOT (A$>=\"0\" AND A$<=\"9\" OR A$=\".\") THEN 10330"
+          }
+        ]
+      },
+      "factor-code": {
+        "blocks": [
+          "factor-code-a",
+          "factor-code-b"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "100 PRINT \"LU DECOMPOSITION BY CROUT METHOD USING\n    PARTAL PIVOTING\":PRINT",
+            "replacement": "100 PRINT \"LU DECOMPOSITION BY CROUT METHOD USING PARTAL PIVOTING\":PRINT"
+          },
+          {
+            "match": "270 PRINT : PRINT : PRINT \"INPUT SIZE OF MATRIX TO\n    BE FACTORED:\";",
+            "replacement": "270 PRINT : PRINT : PRINT \"INPUT SIZE OF MATRIX TO BE FACTORED:\";"
+          },
+          {
+            "match": "550 PRINT \"TO SAVE THE RESULT TYPE 'S'\":GET A$:IF\n    NOT (A$=\"s\" OR A$=\"S\") THEN GOTO 640",
+            "replacement": "550 PRINT \"TO SAVE THE RESULT TYPE 'S'\":GET A$:IF NOT (A$=\"s\" OR A$=\"S\") THEN GOTO 640"
+          }
+        ]
+      },
+      "lu-code": {
+        "blocks": [
+          "lu-code-a",
+          "lu-code-b"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "1080     IF ABS(W(I,J)) > ROWMAX THEN ROWMAX=ABS\n         (W(I,J))",
+            "replacement": "1080     IF ABS(W(I,J)) > ROWMAX THEN ROWMAX=ABS(W(I,J))"
+          },
+          {
+            "match": "1190     IF (AWIKOD > COLMAX) THEN COLMAX=AWIKOD:\n         ISTAR=I",
+            "replacement": "1190     IF (AWIKOD > COLMAX) THEN COLMAX=AWIKOD:ISTAR=I"
+          },
+          {
+            "match": "1210   IF ABS(COLMAX) < ZERO THEN IFLAG=0 ELSE\n       IF ISTAR <= K THEN 1300",
+            "replacement": "1210   IF ABS(COLMAX) < ZERO THEN IFLAG=0 ELSE IF ISTAR <= K THEN 1300"
+          }
+        ]
+      },
+      "poke-code": {
+        "blocks": [
+          "poke-code"
+        ],
+        "format": "bas",
+        "joins": []
+      }
+    },
+    "0027": {
+      "list1": {
+        "blocks": [
+          "list1-code"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "list2": {
+        "blocks": [
+          "list2-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "list3": {
+        "blocks": [
+          "list3-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "list4": {
+        "blocks": [
+          "list4-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "list5": {
+        "blocks": [
+          "list5-edit-code",
+          "list5-session-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "list6": {
+        "blocks": [
+          "list6-edit-code",
+          "list6-tail-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "list7": {
+        "blocks": [
+          "list7-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "list8": {
+        "blocks": [
+          "list8-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "list9": {
+        "blocks": [
+          "list9-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "list10": {
+        "blocks": [
+          "list10-left-code",
+          "list10-right-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "list11": {
+        "blocks": [
+          "list11-left-code",
+          "list11-right-code"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
     "0028": {
       "structure-code": {
         "blocks": [
