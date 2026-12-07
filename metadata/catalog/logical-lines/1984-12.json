@@ -3147,7 +3147,8 @@
             "match": "STA HIRESL; 제로 페이지에\n  저장",
             "replacement": "STA HIRESL; 제로 페이지에 저장"
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. Each load or store starts its own instruction row, with the explanatory comment attached to that instruction."
       },
       "opening-p48-store-code": {
         "blocks": [
@@ -3175,7 +3176,8 @@
             "match": "STA (HIRESL),Y; 고밀도 화면\n  용 메모리에 그 바이트를 보냄",
             "replacement": "STA (HIRESL),Y; 고밀도 화면용 메모리에 그 바이트를 보냄"
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. Each load or store starts its own instruction row, with the explanatory comment attached to that instruction."
       },
       "opening-p50-getadr": {
         "blocks": [
@@ -3199,7 +3201,8 @@
             "match": "LDA YVERTH,Y;\n  상위 바이트를 참조",
             "replacement": "LDA YVERTH,Y; 상위 바이트를 참조"
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The entry label begins the routine. Each following opcode starts a separate instruction."
       },
       "opening-p50-setup": {
         "blocks": [
@@ -3243,7 +3246,8 @@
             "match": "그릴 때 이를 다시 복구시키기 위해\n  사용.",
             "replacement": "그릴 때 이를 다시 복구시키기 위해 사용."
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The ship setup heading precedes the labeled routine. The load and store rows each carry an operand, and RTS ends the sequence."
       },
       "opening-p51-draw": {
         "blocks": [
@@ -3291,7 +3295,8 @@
             "match": "BNE DRAW; 모든 행이\n    끝났는가?",
             "replacement": "BNE DRAW; 모든 행이 끝났는가?"
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The entry label begins the routine. Each following opcode starts a separate instruction."
       },
       "middle-p53-xdraw": {
         "blocks": [
@@ -3343,21 +3348,24 @@
             "match": "BNE XDRAW; 모든 행을\n    지웠는가?",
             "replacement": "BNE XDRAW; 모든 행을 지웠는가?"
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The entry label begins the routine. Each following opcode starts a separate instruction."
       },
       "middle-p55-xbase": {
         "blocks": [
           "middle-p55-xbase"
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Both XBASE examples repeat the same six DFB records and the same two intervening rows of dots."
       },
       "middle-p55-xoff": {
         "blocks": [
           "middle-p55-xoff"
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each of four seven-value rows starts with DFB. ETC follows the last record as a separate omission marker."
       },
       "middle-p55-setup": {
         "blocks": [
@@ -3401,7 +3409,8 @@
             "match": "STA SHPH; 제로 페이지\n    에 상위 바이트 저장",
             "replacement": "STA SHPH; 제로 페이지에 상위 바이트 저장"
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The entry label begins the routine. Each following opcode starts a separate instruction."
       },
       "middle-p55-shplo": {
         "blocks": [
@@ -3415,28 +3424,32 @@
           "middle-p56-xbase"
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Both XBASE examples repeat the same six DFB records and the same two intervening rows of dots."
       },
       "middle-p56-xoff": {
         "blocks": [
           "middle-p56-xoff"
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each row begins a new DFB directive with seven operands."
       },
       "middle-p56-shplo": {
         "blocks": [
           "middle-p56-shplo"
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each row begins a new DFB directive with seven operands."
       },
       "middle-p56-shphi": {
         "blocks": [
           "middle-p56-shphi"
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each row begins a new DFB directive with seven operands."
       },
       "middle-p56-patch": {
         "blocks": [
@@ -3452,7 +3465,8 @@
             "match": "STA SHPH; 제로페이지에 하이바\n  이트 저장",
             "replacement": "STA SHPH; 제로페이지에 하이바이트 저장"
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. Each load or store starts its own instruction row, with the explanatory comment attached to that instruction."
       },
       "middle-p57-clear-code": {
         "blocks": [
@@ -3496,7 +3510,8 @@
             "match": "BCC CLR 1; 아니라면\n  다음 256바이트 시작",
             "replacement": "BCC CLR 1; 아니라면 다음 256바이트 시작"
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The pointer definitions and labeled instructions each occupy their own assembler row. The clear loop ends with RTS."
       },
       "middle-p58-clear-line-code": {
         "blocks": [
@@ -3528,7 +3543,8 @@
             "match": "CPY #$28; 화면 오른쪽컬\n    럼까지 그렸나.?",
             "replacement": "CPY #$28; 화면 오른쪽컬럼까지 그렸나.?"
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The paired vertical dots stand for omitted store instructions between the explicit STA rows and INY."
       },
       "ending-p59-draw": {
         "blocks": [
@@ -3620,7 +3636,8 @@
             "match": "BNE DRAW2;\n  항상 DRAW2로 가게 된다.",
             "replacement": "BNE DRAW2; 항상 DRAW2로 가게 된다."
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. Four starred comments document the inputs. The labeled drawing loop follows, with one opcode per instruction row and an end label beside the return."
       },
       "ending-p62-basic": {
         "blocks": [
@@ -3641,7 +3658,8 @@
         ],
         "format": "asm",
         "joins": [],
-        "assembly_columns": "statement-comment"
+        "assembly_columns": "statement-comment",
+        "boundary_review": "Keep all breaks. Starred comments, symbol definitions, instructions and DFB data directives each begin distinct assembler rows."
       },
       "middle-p56-list2": {
         "blocks": [
@@ -3649,7 +3667,8 @@
         ],
         "format": "asm",
         "joins": [],
-        "assembly_columns": "statement-comment"
+        "assembly_columns": "statement-comment",
+        "boundary_review": "Keep all breaks. The pointer definitions and labeled instructions each occupy their own assembler row. The clear loop ends with RTS."
       },
       "ending-list3-assembly": {
         "blocks": [
@@ -3657,7 +3676,8 @@
         ],
         "format": "asm",
         "joins": [],
-        "assembly_columns": "statement-comment"
+        "assembly_columns": "statement-comment",
+        "boundary_review": "Keep all breaks. Starred comments, symbol definitions, instructions and DFB data directives each begin distinct assembler rows."
       }
     },
     "0012": {

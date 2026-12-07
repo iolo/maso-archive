@@ -9730,3 +9730,9 @@ for fourteen entries. The assembler reports corroborate the source
 boundaries in figures 43, 48 and 49. Figure 51 independently reproduces
 the nine instruction starts in figure 50. All 174 December reader
 entries matched the preceding export.
+
+December 1984 article 0004, graphics assembly examples and listings.
+Recorded Keep across twenty examples. The repeated XBASE tables on
+pages 55 and 56 both preserve two rows of dots between DFB records.
+The page 58 clear routine uses paired vertical dots for omitted stores.
+All 174 December reader entries matched the preceding export.
