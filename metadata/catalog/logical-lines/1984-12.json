@@ -2357,6 +2357,505 @@
           ]
         }
       }
+    },
+    "0007": {
+      "diamond-field-basic": {
+        "format": "bas",
+        "boundaries": {
+          "diamond-field-basic:1050:1": [
+            {
+              "decision": "Uncertain",
+              "reason": "The continuation reads 100 after SC = SC. The operator or spacing cannot be established."
+            }
+          ],
+          "diamond-field-basic:1140:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "diamond-field-basic:1730:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "diamond-field-basic:1790:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "diamond-field-basic:1800:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "diamond-field-basic:1810:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "diamond-field-basic:1820:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "diamond-field-basic:1840:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "diamond-field-basic:1910:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "diamond-field-basic:1920:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "diamond-field-basic:1930:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "diamond-field-basic:1970:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "diamond-field-basic:1990:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "diamond-field-basic:2060:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "diamond-field-basic:2090:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "diamond-field-basic:2120:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "diamond-field-basic:2140:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "diamond-field-basic:2150:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "diamond-field-basic:2180:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "diamond-field-basic:2230:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            },
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "diamond-field-basic:2240:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "diamond-field-basic:2270:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "diamond-field-basic:2320:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "diamond-field-basic:2500:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            },
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "diamond-field-basic:2710:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "diamond-field-basic:2740:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "diamond-field-basic:2850:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "diamond-field-basic:3710:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "diamond-field-basic:3760:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "diamond-field-basic:3770:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "diamond-field-basic:3780:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "diamond-field-basic:3920:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "diamond-field-basic:4040:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "diamond-field-basic:4050:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "diamond-field-basic:4250:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "diamond-field-basic:6390:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "diamond-field-basic:6400:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "diamond-field-basic:6410:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "diamond-field-basic:6420:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "diamond-field-basic:6430:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "diamond-field-basic:6440:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "diamond-field-basic:6450:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "diamond-field-basic:6500:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "diamond-field-basic:6510:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "diamond-field-basic:6520:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "diamond-field-basic:6530:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": ""
+            }
+          ],
+          "diamond-field-basic:6600:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "diamond-field-basic:6610:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "diamond-field-basic:6620:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "diamond-field-basic:6630:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "diamond-field-basic:6640:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "diamond-field-basic:6650:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "diamond-field-basic:6660:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ],
+          "diamond-field-basic:6670:1": [
+            {
+              "decision": "Join",
+              "indent": "  ",
+              "separator": " "
+            }
+          ]
+        }
+      }
     }
   }
 }
