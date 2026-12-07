@@ -7758,3 +7758,9 @@ module has distinct Type fields, Global declarations and comments.
 The page 416 DEBUG script supplies 000B on the row following RCX.
 Both E commands carry an explicit 0100 address. Preserved that reading.
 All 237 December reader exports matched the previous build byte for byte.
+
+December 1992 article 0026, AUTOPATH listing 3 (FILE.C). Joined two
+flush-left continuations in Korean comments and the final argument to
+strpbrk. Listing 2 supplies the same environment entry and equals-sign
+argument on one row. All 237 December exports matched the previous
+reader with those three joins applied.

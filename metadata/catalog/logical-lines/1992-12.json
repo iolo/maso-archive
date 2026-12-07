@@ -2831,6 +2831,24 @@
             "decision": "Keep",
             "match": "    if (((ffblk.ff_attrib & FA_DIREC) == FA_DIREC) \\\n        && (ffblk.ff_name[0] != '.'))",
             "reason": "The trailing backslash explicitly continues the C source line."
+          },
+          {
+            "decision": "Join",
+            "match": "기존의 내용과\n바뀐 내용을",
+            "replacement": "기존의 내용과 바뀐 내용을",
+            "reason": "The flush-left fragment completes the comment describing which environment contents are replaced."
+          },
+          {
+            "decision": "Join",
+            "match": "변수로 선언하여\n속도의 증진을",
+            "replacement": "변수로 선언하여 속도의 증진을",
+            "reason": "The second fragment completes the reason for using register variables."
+          },
+          {
+            "decision": "Join",
+            "match": "strpbrk (mptr->env[mptr->env_path],\n\"=\")",
+            "replacement": "strpbrk (mptr->env[mptr->env_path], \"=\")",
+            "reason": "Listing 2 repeats the same two-argument search on a single row."
           }
         ]
       },
