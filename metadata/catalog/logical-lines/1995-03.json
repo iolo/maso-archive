@@ -106,7 +106,13 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 199,
-          "boundary_review": "Keep all 198 boundaries between the 199 consecutively numbered rows, including standalone comments and numbered blank separators."
+          "boundary_review": "Keep all 198 boundaries between the 199 consecutively numbered rows, including standalone comments and numbered blank separators.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              198
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -315,7 +321,13 @@
           "printed_ordinals": {
             "5": 4
           },
-          "boundary_review": "Keep 8 boundaries between separately numbered source rows. Both rows printed as 004 have distinct declarations."
+          "boundary_review": "Keep 8 boundaries between separately numbered source rows. Both rows printed as 004 have distinct declarations.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              8
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -773,7 +785,13 @@
           "missing_ordinals": [
             136
           ],
-          "boundary_review": "Keep 138 boundaries between separately numbered source rows. The printed sequence skips 136."
+          "boundary_review": "Keep 138 boundaries between separately numbered source rows. The printed sequence skips 136.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              138
+            ]
+          ]
         }
       },
       "b-listing2": {
@@ -789,7 +807,13 @@
           "missing_ordinals": [
             55
           ],
-          "boundary_review": "Keep 55 boundaries between separately numbered source rows. The printed sequence skips 55."
+          "boundary_review": "Keep 55 boundaries between separately numbered source rows. The printed sequence skips 55.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              55
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -925,7 +949,13 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 74,
-          "boundary_review": "Keep 73 boundaries between separately numbered source rows."
+          "boundary_review": "Keep 73 boundaries between separately numbered source rows.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              73
+            ]
+          ]
         }
       },
       "b-listing2": {
@@ -938,7 +968,13 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 80,
-          "boundary_review": "Keep 79 boundaries between separately numbered source rows."
+          "boundary_review": "Keep 79 boundaries between separately numbered source rows.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              79
+            ]
+          ]
         }
       },
       "b-listing3": {
@@ -951,7 +987,13 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 11,
-          "boundary_review": "Keep 10 boundaries between separately numbered source rows."
+          "boundary_review": "Keep 10 boundaries between separately numbered source rows.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              10
+            ]
+          ]
         }
       }
     },
@@ -966,7 +1008,13 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 90,
-          "boundary_review": "Keep 89 boundaries. Page 340 gives both ARG continuations their own numbers and indents them together, with room remaining on the preceding rows."
+          "boundary_review": "Keep 89 boundaries. Page 340 gives both ARG continuations their own numbers and indents them together, with room remaining on the preceding rows.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              89
+            ]
+          ]
         }
       },
       "b-listing2": {
@@ -979,7 +1027,13 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 110,
-          "boundary_review": "Keep 109 boundaries. Page 349 repeats the three-row ARG layout of Listing 1, with separate ordinals and aligned continuation rows."
+          "boundary_review": "Keep 109 boundaries. Page 349 repeats the three-row ARG layout of Listing 1, with separate ordinals and aligned continuation rows.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              109
+            ]
+          ]
         }
       },
       "b-listing3": {
@@ -992,7 +1046,13 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 16,
-          "boundary_review": "Keep 15 boundaries. The numbered field declarations and their separately numbered comment rows identify the character record layout."
+          "boundary_review": "Keep 15 boundaries. The numbered field declarations and their separately numbered comment rows identify the character record layout.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              15
+            ]
+          ]
         }
       },
       "b-listing4": {
@@ -1005,7 +1065,13 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 35,
-          "boundary_review": "Keep 34 boundaries. The expressions split over numbered rows retain the existing Keep decisions. The second function follows a separately numbered blank row."
+          "boundary_review": "Keep 34 boundaries. The expressions split over numbered rows retain the existing Keep decisions. The second function follows a separately numbered blank row.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              34
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -1054,7 +1120,13 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 23,
-          "boundary_review": "Keep 22 boundaries. The two procedures are separated by a numbered blank row. The comment after the address assignment also has its own ordinal."
+          "boundary_review": "Keep 22 boundaries. The two procedures are separated by a numbered blank row. The comment after the address assignment also has its own ordinal.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              22
+            ]
+          ]
         }
       },
       "b-listing7": {
@@ -1067,7 +1139,13 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 24,
-          "boundary_review": "Keep 23 boundaries. The XMS allocation procedure separates the call, explanatory comment, result test and failure label."
+          "boundary_review": "Keep 23 boundaries. The XMS allocation procedure separates the call, explanatory comment, result test and failure label.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              23
+            ]
+          ]
         }
       }
     },
@@ -2328,7 +2406,13 @@
           "missing_ordinals": [
             36
           ],
-          "boundary_review": "Keep 191 boundaries between separately numbered source rows. The printed sequence skips 36."
+          "boundary_review": "Keep 191 boundaries between separately numbered source rows. The printed sequence skips 36.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              191
+            ]
+          ]
         }
       },
       "b-instance-code": {
@@ -2364,7 +2448,13 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 76,
-          "boundary_review": "Keep 75 boundaries between separately numbered source rows."
+          "boundary_review": "Keep 75 boundaries between separately numbered source rows.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              75
+            ]
+          ]
         },
         "boundaries": [
           {

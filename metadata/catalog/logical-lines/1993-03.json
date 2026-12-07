@@ -216,7 +216,13 @@
           "printed_ordinals": {
             "68": 67
           },
-          "boundary_review": "Keep all 344 boundaries between numbered rows after the 11 recorded joins. The printer repeats 67 on the destructor declaration. The preceding row is its // comment, so the declaration needs a separate line."
+          "boundary_review": "Keep all 344 boundaries between numbered rows after the 11 recorded joins. The printer repeats 67 on the destructor declaration. The preceding row is its // comment, so the declaration needs a separate line.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              344
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -373,7 +379,13 @@
           "prefix": "^(?P<ordinal>\\d+)(?: |$)",
           "first": 1,
           "rows": 198,
-          "boundary_review": "Keep all 197 boundaries between numbered rows after the 10 recorded joins. Each menu-handler prototype has a separate numbered row, with blank rows separating the handler groups."
+          "boundary_review": "Keep all 197 boundaries between numbered rows after the 10 recorded joins. Each menu-handler prototype has a separate numbered row, with blank rows separating the handler groups.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              197
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -743,7 +755,13 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 1415,
-          "boundary_review": "Keep the 1,414 boundaries between numbered rows after the 43 recorded joins. On page 235 the two lines of the get_quit comment align inside its decorative rules and carry separate ordinals 1224 and 1225."
+          "boundary_review": "Keep the 1,414 boundaries between numbered rows after the 43 recorded joins. On page 235 the two lines of the get_quit comment align inside its decorative rules and carry separate ordinals 1224 and 1225.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              1414
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -1509,7 +1527,13 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 39,
-          "boundary_review": "Keep all 38 boundaries between numbered rows. The procedure has the same row boundaries at rows 308–346 in Listing 5. The 2 recorded joins restore unnumbered comment fragments."
+          "boundary_review": "Keep all 38 boundaries between numbered rows. The procedure has the same row boundaries at rows 308–346 in Listing 5. The 2 recorded joins restore unnumbered comment fragments.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              38
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -1550,7 +1574,13 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 43,
-          "boundary_review": "Keep all 42 boundaries between numbered rows. The procedure has the same row boundaries at rows 262–304 in Listing 5. The 5 recorded joins restore unnumbered comment fragments."
+          "boundary_review": "Keep all 42 boundaries between numbered rows. The procedure has the same row boundaries at rows 262–304 in Listing 5. The 5 recorded joins restore unnumbered comment fragments.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              42
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -1591,7 +1621,13 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 37,
-          "boundary_review": "Keep all 36 boundaries between numbered rows. The procedure has the same row boundaries at rows 350–386 in Listing 5. The 5 recorded joins restore unnumbered comment fragments."
+          "boundary_review": "Keep all 36 boundaries between numbered rows. The procedure has the same row boundaries at rows 350–386 in Listing 5. The 5 recorded joins restore unnumbered comment fragments.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              36
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -1649,7 +1685,13 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 81,
-          "boundary_review": "Keep all 80 boundaries between numbered rows. The procedure has the same row boundaries at rows 390–470 in Listing 5. The 9 recorded joins restore unnumbered comment fragments."
+          "boundary_review": "Keep all 80 boundaries between numbered rows. The procedure has the same row boundaries at rows 390–470 in Listing 5. The 9 recorded joins restore unnumbered comment fragments.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              80
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -1706,7 +1748,13 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 516,
-          "boundary_review": "Keep all 515 boundaries between numbered rows. The four separately printed procedures confirm their boundaries within the complete program."
+          "boundary_review": "Keep all 515 boundaries between numbered rows. The four separately printed procedures confirm their boundaries within the complete program.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              515
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -1771,7 +1819,13 @@
           "prefix": "^(?P<ordinal>\\d+)(?:: ?| |$)",
           "first": 1,
           "rows": 69,
-          "boundary_review": "Keep all 68 boundaries between consecutively numbered rows. The rectangle arguments group the coordinates of each corner."
+          "boundary_review": "Keep all 68 boundaries between consecutively numbered rows. The rectangle arguments group the coordinates of each corner.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              68
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -1792,7 +1846,13 @@
           "prefix": "^(?P<ordinal>\\d+)(?:: ?| |$)",
           "first": 1,
           "rows": 80,
-          "boundary_review": "Keep all 79 boundaries between consecutively numbered rows. The four coordinate tests align their comparisons on successive numbered rows."
+          "boundary_review": "Keep all 79 boundaries between consecutively numbered rows. The four coordinate tests align their comparisons on successive numbered rows.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              79
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -1813,7 +1873,13 @@
           "prefix": "^(?P<ordinal>\\d+)(?:: ?| |$)",
           "first": 1,
           "rows": 69,
-          "boundary_review": "Keep all 68 boundaries between consecutively numbered rows. The two curvetol calls repeat the same one-pair-per-row argument layout."
+          "boundary_review": "Keep all 68 boundaries between consecutively numbered rows. The two curvetol calls repeat the same one-pair-per-row argument layout.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              68
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -1834,7 +1900,13 @@
           "prefix": "^(?P<ordinal>\\d+)(?:: ?| |$)",
           "first": 1,
           "rows": 37,
-          "boundary_review": "Keep all 36 boundaries between consecutively numbered rows. Both branches repeat the same numbered argument breaks in their curve calls."
+          "boundary_review": "Keep all 36 boundaries between consecutively numbered rows. Both branches repeat the same numbered argument breaks in their curve calls.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              36
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -1854,7 +1926,13 @@
           "prefix": "^(?P<ordinal>\\d+)(?:: ?| |$)",
           "first": 1,
           "rows": 40,
-          "boundary_review": "Keep all 39 boundaries between consecutively numbered rows. The line call places its two endpoint pairs on separate rows."
+          "boundary_review": "Keep all 39 boundaries between consecutively numbered rows. The line call places its two endpoint pairs on separate rows.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              39
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -1876,7 +1954,13 @@
           "prefix": "^(?P<ordinal>\\d+)(?:: ?| |$)",
           "first": 1,
           "rows": 59,
-          "boundary_review": "Keep all 58 boundaries between consecutively numbered rows. The insertion paths repeat the argument groups of the split-curve calls."
+          "boundary_review": "Keep all 58 boundaries between consecutively numbered rows. The insertion paths repeat the argument groups of the split-curve calls.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              58
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -1896,7 +1980,13 @@
           "prefix": "^(?P<ordinal>\\d+)(?:: ?| |$)",
           "first": 1,
           "rows": 21,
-          "boundary_review": "Keep all 20 boundaries between consecutively numbered rows. The three rectangle calls each continue with the opposite corner on its own numbered row."
+          "boundary_review": "Keep all 20 boundaries between consecutively numbered rows. The three rectangle calls each continue with the opposite corner on its own numbered row.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              20
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -2034,7 +2124,13 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 124,
-          "boundary_review": "Keep all 123 boundaries between consecutive numbered rows. The xbox call aligns its second coordinate pair beneath the first."
+          "boundary_review": "Keep all 123 boundaries between consecutive numbered rows. The xbox call aligns its second coordinate pair beneath the first.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              123
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -2054,7 +2150,13 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 24,
-          "boundary_review": "Keep all 23 boundaries between consecutive numbered rows. The xpopup and xpulldown prototypes each continue on an indented numbered row."
+          "boundary_review": "Keep all 23 boundaries between consecutive numbered rows. The xpopup and xpulldown prototypes each continue on an indented numbered row.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              23
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -2078,7 +2180,13 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 352,
-          "boundary_review": "Keep all 351 boundaries between consecutive numbered rows. The recursive xpulldown call places the remaining arguments on an indented numbered row."
+          "boundary_review": "Keep all 351 boundaries between consecutive numbered rows. The recursive xpulldown call places the remaining arguments on an indented numbered row.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              351
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -2100,7 +2208,13 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 108,
-          "boundary_review": "Keep all 107 boundaries between consecutive numbered rows. Each menu occupies two numbered rows of three strings, repeated for all six menus. The corresponding numeric initializer repeats the same grouping."
+          "boundary_review": "Keep all 107 boundaries between consecutive numbered rows. Each menu occupies two numbered rows of three strings, repeated for all six menus. The corresponding numeric initializer repeats the same grouping.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              107
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -2230,7 +2344,13 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 48,
-          "boundary_review": "Keep all 47 boundaries between numbered source rows. The include comment continues with its own // prefix."
+          "boundary_review": "Keep all 47 boundaries between numbered source rows. The include comment continues with its own // prefix.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              47
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -2251,7 +2371,13 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 76,
-          "boundary_review": "Keep all 75 boundaries between numbered source rows. Both the method declaration and the call explicitly continue their arguments after trailing semicolons. The export retains 2 rows ending in a continuation semicolon."
+          "boundary_review": "Keep all 75 boundaries between numbered source rows. Both the method declaration and the call explicitly continue their arguments after trailing semicolons. The export retains 2 rows ending in a continuation semicolon.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              75
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -2271,7 +2397,13 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 44,
-          "boundary_review": "Keep all 43 boundaries between numbered source rows. Separate draw commands have distinct comments. The final comment row repeats the // delimiter."
+          "boundary_review": "Keep all 43 boundaries between numbered source rows. Separate draw commands have distinct comments. The final comment row repeats the // delimiter.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              43
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -2291,7 +2423,13 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 68,
-          "boundary_review": "Keep all 67 boundaries between numbered source rows. A trailing semicolon continues the window constructor arguments. The export retains 1 row ending in a continuation semicolon."
+          "boundary_review": "Keep all 67 boundaries between numbered source rows. A trailing semicolon continues the window constructor arguments. The export retains 1 row ending in a continuation semicolon.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              67
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -2311,7 +2449,13 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 45,
-          "boundary_review": "Keep all 44 boundaries between numbered source rows. Both constructor explanation rows carry their own // delimiter."
+          "boundary_review": "Keep all 44 boundaries between numbered source rows. Both constructor explanation rows carry their own // delimiter.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              44
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -2336,7 +2480,13 @@
           "missing_ordinals": [
             42
           ],
-          "boundary_review": "Keep all 64 boundaries between numbered source rows. Trailing semicolons explicitly continue the menu initializer through both action blocks. The export retains 14 rows ending in a continuation semicolon. The panel ending at 41 and the panel starting with blank row 43 meet without an inferred row 42."
+          "boundary_review": "Keep all 64 boundaries between numbered source rows. Trailing semicolons explicitly continue the menu initializer through both action blocks. The export retains 14 rows ending in a continuation semicolon. The panel ending at 41 and the panel starting with blank row 43 meet without an inferred row 42.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              64
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -2895,7 +3045,13 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 26,
-          "boundary_review": "Keep all 25 boundaries in the extracted source. The SEND command definition ends with a continuation semicolon before the indented OEval expansion."
+          "boundary_review": "Keep all 25 boundaries in the extracted source. The SEND command definition ends with a continuation semicolon before the indented OEval expansion.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              25
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -2917,7 +3073,13 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 96,
-          "boundary_review": "Keep all 95 boundaries in the extracted source. The second numbered row repeats the comment delimiter and aligns with the comment on the declaration."
+          "boundary_review": "Keep all 95 boundaries in the extracted source. The second numbered row repeats the comment delimiter and aligns with the comment on the declaration.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              95
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -2938,7 +3100,13 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 117,
-          "boundary_review": "Keep all 116 boundaries in the extracted source. The expression continues after a semicolon with the quoted remainder of the code block."
+          "boundary_review": "Keep all 116 boundaries in the extracted source. The expression continues after a semicolon with the quoted remainder of the code block.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              116
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -3014,7 +3182,13 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 544,
-          "boundary_review": "Keep all 543 boundaries in the extracted source. The error handler argument list continues on the next numbered row with MESSAGE(1), LINENO() and ERROR()."
+          "boundary_review": "Keep all 543 boundaries in the extracted source. The error handler argument list continues on the next numbered row with MESSAGE(1), LINENO() and ERROR().",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              543
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -3054,7 +3228,13 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 168,
-          "boundary_review": "Keep all 167 boundaries in the extracted source. Consecutive numbered calls configure separate port control registers."
+          "boundary_review": "Keep all 167 boundaries in the extracted source. Consecutive numbered calls configure separate port control registers.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              167
+            ]
+          ]
         },
         "boundaries": [
           {

@@ -10765,3 +10765,11 @@ recorded wrap decisions before checking the complete numbered sequence
 and export. In article 0033 DEMO, the sixteenth source row has printed
 label 6 between 15 and 17. Its two neighboring boundaries are Keep.
 The full collection reader comparison passed for 7,756 exports.
+
+March 1993 and March 1995 numbered listing verification. Replayed
+4,924 Keep boundaries in 30 March 1993 exports and 1,119 in 15 March
+1995 exports. In March 1993 article 0015, Listing 1, the replay applies
+the recorded wraps before checking the 1,414 breaks between numbered
+rows. In March 1995 article 0033, Listings 1 and 2 preserve the same
+three-row ARG layout. The collection reader inventory records the
+verified ranges and all 7,756 exports passed the reader comparison.
