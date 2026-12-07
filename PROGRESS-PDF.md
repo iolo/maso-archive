@@ -7627,3 +7627,10 @@ loop-body closing rows. Each comment is attached to a distinct command.
 The unresolved glyph in the MULTI.UDF mouse test is internal to the
 condition. The following assignment forms its body. All 129 September
 reader exports matched the preceding build byte for byte.
+
+September 1991 article 0017, Clipper pull-down menus. Reviewed five
+exports and recorded Keep for 320 boundaries in MENUSYS.PRG, MENUSYS.H
+and DBASE.PRG. Trailing semicolons explicitly continue the box definition,
+menu array and calls. Each menu option has its own FillMenu call. The
+page 293 link command and sample call each occupy one line. All 129
+September reader exports matched the preceding build byte for byte.
