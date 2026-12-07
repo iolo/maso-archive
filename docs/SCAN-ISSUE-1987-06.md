@@ -98,3 +98,11 @@ In the MSX math-pack example, source line 302 declares RESULT between
 lines 300 and 310. All three survive removal of the assembly gutter.
 All 198 exports matched the reader text, downloads and browser clipboard.
 The MAD80 dump retains the documented gap in its printed pages.
+
+The August bulletin supplies the missing resident-calculator assembly
+passage. It calls the source June 1986, but names the article, pages
+213–214 and Listing 3, and reproduces the Entry and Read code found at
+that exact position in June 1987. The separate erratum export restores
+the bank switch and keyboard-read loop between Entry and Readkey.
+All 199 June downloads, including this additional reading, matched the
+reader entries and browser clipboard.

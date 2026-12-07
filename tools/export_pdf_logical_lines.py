@@ -515,7 +515,9 @@ def export_reading_items(plan, output, reader):
                         if not suffix or not row.endswith(suffix) or '\n' in replacement:
                             raise ValueError(f'{key}/{group}: invalid single-line erratum')
                         replacement = row[:-len(suffix)] + replacement
-                    edits = [{'before': spec['replace_rows'], 'after': replacement.split('\n')}]
+                    before = (original['text'].splitlines() if spec.get('replace_entire_listing')
+                              else spec['replace_rows'])
+                    edits = [{'before': before, 'after': replacement.split('\n')}]
                 framed = '\n' + original['text']
                 for edit in edits:
                     before = '\n' + '\n'.join(edit['before']) + '\n'

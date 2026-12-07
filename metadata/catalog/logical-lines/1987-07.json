@@ -107,6 +107,75 @@
         "format": "bas"
       }
     },
+    "0005": {
+      "h-1": {
+        "block": "h",
+        "excerpt": "BSAVE “BASCK.BIN”, &HDB00, &HDC3F〈RETURN〉",
+        "annotation_suffixes": [
+          "〈RETURN〉"
+        ],
+        "format": "txt"
+      },
+      "h-5": {
+        "block": "h",
+        "excerpt": "BLOAD “BASCK.BIN”, R〈RETURN〉",
+        "annotation_suffixes": [
+          "〈RETURN〉"
+        ],
+        "format": "txt"
+      },
+      "j-9": {
+        "block": "j",
+        "excerpt": "POKE &HFF89, &HC9〈RETURN〉",
+        "annotation_suffixes": [
+          "〈RETURN〉"
+        ],
+        "format": "txt"
+      },
+      "j-10": {
+        "block": "j",
+        "excerpt": "POKE &HFF11, &HC9〈RETURN〉",
+        "annotation_suffixes": [
+          "〈RETURN〉"
+        ],
+        "format": "txt"
+      },
+      "l1a": {
+        "items": [
+          "l1a"
+        ],
+        "format": "txt"
+      },
+      "l2a": {
+        "items": [
+          "l2a"
+        ],
+        "format": "txt"
+      },
+      "l3a": {
+        "items": [
+          "l3a"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d{3})(?:[ 0-9A-F']{20}|$)",
+          "first": 1,
+          "rows": 242
+        }
+      },
+      "sym": {
+        "items": [
+          "sym"
+        ],
+        "format": "txt"
+      },
+      "dump1": {
+        "items": [
+          "dump1"
+        ],
+        "format": "txt"
+      }
+    },
     "0006": {
       "list2": {
         "items": [
@@ -459,6 +528,16 @@
           "p1"
         ],
         "format": "bas"
+      },
+      "AFTER-erratum": {
+        "format": "bas",
+        "corrected_from": "AFTER.bas",
+        "correction": {
+          "volume": "1987-08",
+          "article": "0023",
+          "item": "loader"
+        },
+        "replace_entire_listing": true
       }
     },
     "0015": {
@@ -1182,5 +1261,20 @@
         "format": "bas"
       }
     }
+  },
+  "prose_example_items": {
+    "0005": [
+      "h",
+      "j"
+    ]
+  },
+  "mixed_prose_regions": {
+    "0005": [
+      "h",
+      "i",
+      "j",
+      "k",
+      "l"
+    ]
   }
 }

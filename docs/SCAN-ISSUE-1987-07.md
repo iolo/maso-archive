@@ -91,3 +91,14 @@ the final F6 keystroke. In the AFTER utility, the display break in the
 two-row confirmation prompt remains uncertain. All 157 exports matched
 their reader entries. Article 0005, the volume review and clipboard
 checks remain.
+
+The July 1987 logical-line pass covers all twenty articles with mapped
+code. Article 0005's 242 checksum assembly rows include three numbered
+blank lines. Keep these blanks and export the assembler symbols and
+byte dump separately. The August bulletin replaces the entire AFTER
+listing. Although it calls the original AFTER.PAS, the corrected
+listing is BASIC and opens diskprep.COM. The additional BASIC download
+matches that August listing byte for byte. The July reading remains
+available. The confirmation prompt's original display break remains
+uncertain. All 167 exports matched their reader entries, downloads
+and browser clipboard.

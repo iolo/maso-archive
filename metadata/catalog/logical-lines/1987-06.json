@@ -1338,6 +1338,25 @@
         "block": "j",
         "excerpt": "CALL 960",
         "format": "txt"
+      },
+      "calculator-erratum": {
+        "format": "asm",
+        "corrected_from": "src1.asm",
+        "correction": {
+          "volume": "1987-08",
+          "article": "0023",
+          "item": "assembly"
+        },
+        "replace_rows": [
+          "sub     aset $                      ;Procedure Entry",
+          "                                    ; Begin",
+          "Entry:  ld (0e08bh),a               ; Select Bank2",
+          "        call start                  ; call Start",
+          "        ld (0e010h),a               ; if no input",
+          "        ret                         ;   then Read",
+          "                                    ; Reset Keyboard Strobe",
+          "                                    ; End"
+        ]
       }
     },
     "0044": {
