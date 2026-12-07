@@ -10836,3 +10836,11 @@ such as unsigned char, parenthesized integer constants and sums or
 products of two integer constants. Compared the reader inventory
 before and after the change. Only the eight Keep positions changed;
 all 7,756 export comparisons passed.
+
+October 1984 article 0008, Invader 84, pages 52–53. The reader
+inventory now identifies both Uncertain breaks by panel, export row
+and catalog reason. BASIC line 1940 ends at E before the fragment
+SUB 2830. Line 3120 closes a PLAY string before a fragment ending
+with a second quote. Verified the breaks after export rows 95 and
+214 against the restored panel text and panel digests. The collection
+reader comparison passed for all 7,756 paper exports.

@@ -591,6 +591,20 @@ def reader_inventory(data, projection):
                     if region_assets.get(region, {}).get('sha256') != panel['sha256']:
                         raise ValueError(f'{article_id}/{filename}: panel asset differs for {region}')
                     panel_regions.append(region)
+                    for entry in panel.get('lines', []):
+                        if not isinstance(entry, dict) or entry.get('decision') != 'Uncertain':
+                            continue
+                        lines = listing['text'].splitlines()
+                        for left, separator, right in zip(entry['rows'][:-1], entry['separators'],
+                                                          entry['rows'][1:], strict=True):
+                            if separator != '\n':
+                                continue
+                            matches = [i for i, pair in enumerate(zip(lines, lines[1:]), 1)
+                                       if pair == (left, right)]
+                            if len(matches) != 1:
+                                raise ValueError(f'{article_id}/{filename}: uncertain panel break differs')
+                            record.setdefault('uncertain_panel_breaks', []).append(
+                                dict(region=region, after_export_row=matches[0], reason=entry['reason']))
                 record['panel_regions'] = panel_regions
             if output == '1984-04' and jpeg:
                 if filename not in listing_recipes:
