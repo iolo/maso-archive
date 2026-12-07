@@ -125,7 +125,7 @@ def addressed_boundaries(text):
 
 
 NUMBERED_BASIC = re.compile(
-    r'^[ \t]*(\d{1,5})[ \t]+(?:'
+    r'^[ \t]*([0-9]{1,5})[ \t]*(?:'
     r'(?:PRINT|FOR|REM|IF|NEXT|INPUT|GOTO|DATA|POKE|DIM|HOME|GOSUB|END|'
     r'RETURN|READ|RESTORE|ON|CALL|DEF|GET|PUT|OPEN|CLOSE|CLEAR|LPRINT|'
     r'LOCATE|VTAB|HTAB|CLS|SCREEN|TEXT|NORMAL|INVERSE|COLOR|PLOT|HPLOT|HGR|'

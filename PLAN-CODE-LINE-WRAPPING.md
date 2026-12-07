@@ -236,3 +236,10 @@ followed by a target number. Against the same 7,654 exports, these
 forms established 21,301 additional Keep boundaries in 1,186 BASIC
 exports across 38 paper witnesses. Numeric-only fragments still end
 a span.
+
+The BASIC line-number check also accepts a recognized statement directly
+after its decimal label. Five additional Keep boundaries were verified
+in the March 1984 scan of article 0042 (100DEFCHR$ followed by 200 PRINT),
+October 1985 article 0035 (the comment at 1050), and December 1985
+article 0025 (comments at 5 and 6). The October 1984 Invader 84 music
+fragment beginning 64f64 still has no recognized statement start.
