@@ -5744,3 +5744,13 @@ platform listings in article 0004, four BASIC exports in 0009 and
 thirteen in 0015. Their ordered labels and unnumbered row positions
 agree across the witnesses. The quoted display continuation in
 0015's conversion listing remains Uncertain.
+
+March 1984 article 0033, A/D, D/A의 이론과 실제, page 238, figure 28.
+The PDF table includes Korean instruction descriptions and a clock
+column whose heading and total occupy separate rows. The three scan
+regions distinguish four equates, three initialization instructions
+and fourteen loop instructions. Keep all 20 boundaries between these
+21 assembly rows. The adc-program.asm export reproduces the PDF source
+columns, with each omitted annotation checked against the table text.
+The annotated export remains available. The reader audit verified
+7,705 exports.
