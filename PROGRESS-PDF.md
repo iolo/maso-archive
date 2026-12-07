@@ -6936,3 +6936,8 @@ February 1987 article 0031, six worksheet keystroke examples. Keep
 154 boundaries. Right and down movements mark distinct cell entries
 in the label and category lists. In step 8 each rnc command assigns a
 different range name. All 21 February reader projections matched.
+
+February 1987 article 0039, 램디스크 II session example. Keep all 36
+boundaries between prompted inputs, program output, catalog headings
+and entries, the empty catalog separator and the INIT error. All 21
+February reader projections matched after regeneration.

@@ -2235,7 +2235,14 @@
         "items": [
           "example"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "]LOAD DOS.TRACER     ← 디스켓에 있는 프로그램을 로드\n]CATALOG,S5           ← 램 디스크의 카탈로그\nDISK VOLUME 254\n\n]SAVE DOS.TRACER     ← 램 디스크에 프로그램을 저장\n]CATALOG             ← 램 디스크의 카탈로그\nDISK VOLUME 254\n A 003 DOS.TRACER\n]NEW\n]10 ?\"TEST PROGRAM\"\n]RUN\nTEST PROGRAM\n]SAVE TEST1\n]SAVE TEST2\n]CATALOG             ← TEST프로그램을 램 디스크에 저장한 후에 램 디스크의 카탈로그\nDISK VOLUME 254\n A 003 DOS.TRACER\n A 002 TEST1\n A 002 TEST2\n]SAVE TEST1,S6       ← TEST프로그램을 디스켓에 저장\n]CATALOG             ← 디스켓의 카탈로그\nDISK VOLUME 254\n A 012 HELLO\n A 003 DOS.TRACER\n A 003 DOS TRACER1\n A 003 TEST\n B 004 DOS.TRACE.S\n A 002 ONE-LINE(KIM TAE WHAN)\n A 004 EX(KIM TAE HWAN)\n A 002 ONE-LINE(PARK ILL)\n A 004 EX(PARK ILL)\n A 002 ONE-LINE(KIM SUNG WOOK)\n B 027 RAM DISK II.S\n B 003 RAM DISK II\n A 002 TEST1\n]INIT HELLO          ← INIT명령을 내렸을 때 에러발생\n?SYNTAX ERROR",
+            "reason": "Each ] prompt starts a new input. RUN output, volume headers, typed catalog entries and the final INIT error each occupy their own display row. The blank row follows the empty catalog."
+          }
+        ]
       },
       "ram-disk": {
         "items": [
