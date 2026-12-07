@@ -8699,3 +8699,11 @@ procedures give their ARG declarations three numbered rows, indenting
 the two continuations together with space left in the column. Kept
 those breaks. All seven replays matched their downloads and the March
 reader rebuild reproduced all 197 entries.
+
+March 1995 article 0039, eleven dialog and scrollbar excerpts.
+Recorded 191 Keep boundaries. The enable, disable, show and hide
+handlers share the same layout around their individual control calls.
+The initialization and value handlers separate each operation from
+its explanatory line comment. The printed slash rules retain their
+existing unverified character-count notes. All 197 regenerated March
+reader entries matched the preceding verified build.

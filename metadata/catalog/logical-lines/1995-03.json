@@ -1271,28 +1271,56 @@
           "a-view-class"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "class CEXAM2View : public CView\n{\nprotected: // create from serialization only\n  CEXAM2View();\n  CECLARE_DYNCREATE(CEXAM2View)\n// Attributes\npublic:\n  CEXAM2Doc* GetDucument();\n\n  ⟦printed slash rule; count unverified⟧\n  // 사용자의 코드 시작\n  ⟦printed slash rule; count unverified⟧\n\n  // 다이얼로그 에디터를 끝내기 전에 클래스 위저드로\n  // 만들어 두었던 CEX2Dlg 클래스 타입의 다이얼로그 박스\n  // 오브젝트를 만든다.\n  CEX2Dlg dlg;\n\n  ⟦printed slash rule; count unverified⟧\n  // 사용자의 코드 끝\n  ⟦printed slash rule; count unverified⟧",
+            "reason": "Each access label, member declaration and line comment occupies its own row. The marked user section encloses the dialog member."
+          }
+        ]
       },
       "a-include-code": {
         "blocks": [
           "a-include-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "// EXAM2vw.h : interface of the CEXAM2View class\n//\n⟦printed slash rule; count unverified⟧\n\n⟦printed slash rule; count unverified⟧\n// 사용자의 코드 시작\n⟦printed slash rule; count unverified⟧\n\n#include \"ex2dlg.h\"\n\n⟦printed slash rule; count unverified⟧\n// 사용자의 코드 끝\n⟦printed slash rule; count unverified⟧",
+            "reason": "The include directive occupies its own row between the marked user-section boundaries."
+          }
+        ]
       },
       "a-input-code": {
         "blocks": [
           "a-input-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "void CEXAM2View::OnFileInput()\n{\n  // TODO: Add your command handler code here\n\n  ⟦printed slash rule; count unverified⟧\n  // 사용자의 코드 시작\n  ⟦printed slash rule; count unverified⟧\n\n  // 지난회와 마찬가지로 다이얼로그 박스를 디스플레이하려면\n  // DoModal() 멤버 함수를 사용한다. CWnd 클래스와 CDialog,\n  // 그리고 CMyDlg의 관계는 지난회를 참조하라.\n  dlg.DoModal();\n\n  ⟦printed slash rule; count unverified⟧\n  // 사용자의 코드 끝\n  ⟦printed slash rule; count unverified⟧\n}",
+            "reason": "Each explanatory comment has its own comment prefix. The modal dialog call follows the comment group."
+          }
+        ]
       },
       "a-dialog-class": {
         "blocks": [
           "a-dialog-class"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "class CEX2Dlg : public CDialog\n{\n// construction\npublic:\n  CEX2Dlg(CWnd* pParent = NULL); // standard constructor\n\n  ⟦printed slash rule; count unverified⟧\n  // 사용자의 코드 시작\n  ⟦printed slash rule; count unverified⟧\n\n  int m_ScrollPosition; // 현재 위치\n  int m_ScrollMin;      // 최소값\n  int m_ScrollMax;      // 최대값\n\n  ⟦printed slash rule; count unverified⟧\n  // 사용자의 코드 끝\n  ⟦printed slash rule; count unverified⟧",
+            "reason": "The constructor and three scrollbar data members each occupy a declaration row."
+          }
+        ]
       },
       "a-constructor-code": {
         "blocks": [
@@ -1318,6 +1346,13 @@
             "match": "  CScrollBar* pSB = (CScrollBar*) GetDlgItem(\n      IDC_SCROLLBAR1);",
             "replacement": "  CScrollBar* pSB = (CScrollBar*) GetDlgItem(IDC_SCROLLBAR1);"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "BOOL CEX2Dlg::OnInitDialog()\n{\n  CDialog::OnInitDialog();\n\n  // TODO: Add extra initialization here\n\n  ⟦printed slash rule; count unverified⟧\n  // 사용자의 코드 시작\n  ⟦printed slash rule; count unverified⟧\n\n  // 스크롤바에 대한 포인터를 얻는다\n  CScrollBar* pSB = (CScrollBar*) GetDlgItem(IDC_SCROLLBAR1);\n\n  // 스크롤바의 범위를 설정한다\n  pSB->SetScrollRange(m_ScrollMin, m_ScrollMax);\n\n  // 스크롤바의 위치를 지정한다.\n  pSB->SetScrollPos(m_ScrollPosition);\n\n  // 로컬 변수 선언\n  CString LableContents;\n  char sPos[25];\n\n  // 현재 위치를 나타내는 숫자를 문자로 변환한다.\n  itoa(m_ScrollPosition, sPos, 10);\n\n  // 레이블의 문자열을 갱신한다.\n  LebelContents = (CString) \"VALUE: \" + sPos;\n\n  // 레이블의 캡션을 갱신한다.\n  SetDlgItemText(IDC_VALUE. LabelContents);\n\n  ⟦printed slash rule; count unverified⟧\n  // 사용자의 코드 끝\n  ⟦printed slash rule; count unverified⟧",
+            "reason": "The comment groups introduce separate initialization steps for range, position, conversion and label update."
+          }
         ]
       },
       "a-scroll-code": {
@@ -1339,7 +1374,14 @@
           "b-value-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "void CEXAM2View::OnFileValue()\n{\n  // TODO: Add your command handler code here\n  ⟦printed slash rule; count unverified⟧\n  // 사용자 코드 시작\n  ⟦printed slash rule; count unverified⟧\n\n  // 로컬 변수\n  CString Message;\n  char Value[25];\n\n  // 메시지 만들기\n  itoa(dlg.m_ScrollPosition, Current, 10);\n  Message = (CString) \"VALUE: \" + Value;\n\n  // 메시지 디스플레이\n  MessageBox(Message, \"Current Speed\", MB_OK);\n\n  ⟦printed slash rule; count unverified⟧\n  // 사용자 코드 끝\n  ⟦printed slash rule; count unverified⟧\n}",
+            "reason": "The local declarations, conversion, message construction and display have separate statement rows."
+          }
+        ]
       },
       "b-ok-code": {
         "blocks": [
@@ -1351,6 +1393,13 @@
             "match": "  CScrollBar* pSB = (CScrollBar*) GetDlgItem\n    (IDC_SCROLLBAR1);",
             "replacement": "  CScrollBar* pSB = (CScrollBar*) GetDlgItem(IDC_SCROLLBAR1);"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "void CEX2Dlg::OnOK()\n{\n  // TODO: Add extra validation here\n\n  ⟦printed slash rule; count unverified⟧\n  // 사용자 코드 시작\n  ⟦printed slash rule; count unverified⟧\n\n  // IDC_SCROLL_SPEED에 대한 스크롤바의 포인터를 만든다.\n  CScrollBar* pSB = (CScrollBar*) GetDlgItem(IDC_SCROLLBAR1);\n\n  // 스크롤바의 위치를 알아내서 m_ScrollPosition\n  // 데이터 멤버에 대입한다.\n  m_ScrollPosition = pSB->GetScrollPos();\n\n  ⟦printed slash rule; count unverified⟧\n  // 사용자 코드 끝\n  ⟦printed slash rule; count unverified⟧\n\n  CDialog::OnOK();\n}",
+            "reason": "The handler retrieves the scrollbar, reads its position and then calls the base handler. The two-row explanation repeats the line-comment prefix."
+          }
         ]
       },
       "b-enable-code": {
@@ -1358,28 +1407,56 @@
           "b-enable-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "void CEX2Dlg::OnEnable()\n{\n  // TODO: Add your control notification handler code here\n\n  ⟦printed slash rule; count unverified⟧\n  // 사용자 코드 시작\n  ⟦printed slash rule; count unverified⟧\n\n  // 스크롤바를 인에이블시킨다.\n  GetDlgItem(IDC_SCROLLBAR1)->EnableWindow(TRUE);\n\n  ⟦printed slash rule; count unverified⟧\n  // 사용자 코드 끝\n  ⟦printed slash rule; count unverified⟧",
+            "reason": "The four parallel handlers place a single control call after a standalone comment. Each preserves the blank rows and rules around the marked user section."
+          }
+        ]
       },
       "b-disable-code": {
         "blocks": [
           "b-disable-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "void CEX2Dlg::OnDisable()\n{\n  // TODO: Add your control notification handler code here\n\n  ⟦printed slash rule; count unverified⟧\n  // 사용자 코드 시작\n  ⟦printed slash rule; count unverified⟧\n\n  // 스크롤바를 인에이블시킨다.\n  GetDlgItem(IDC_SCROLLBAR1)->EnableWindow(FALSE);\n\n  ⟦printed slash rule; count unverified⟧\n  // 사용자 코드 끝\n  ⟦printed slash rule; count unverified⟧",
+            "reason": "The four parallel handlers place a single control call after a standalone comment. Each preserves the blank rows and rules around the marked user section."
+          }
+        ]
       },
       "b-show-code": {
         "blocks": [
           "b-show-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "void CEX2Dlg::OnShow()\n{\n  // TODO: Add your control notification handler code here\n\n  ⟦printed slash rule; count unverified⟧\n  // 사용자 코드 시작\n  ⟦printed slash rule; count unverified⟧\n\n  // 스크롤바를 인에이블시킨다.\n  GetDlgItem(IDC_SCROLLBAR1)->ShowWindow(SW_SHOW);\n\n  ⟦printed slash rule; count unverified⟧\n  // 사용자 코드 끝\n  ⟦printed slash rule; count unverified⟧",
+            "reason": "The four parallel handlers place a single control call after a standalone comment. Each preserves the blank rows and rules around the marked user section."
+          }
+        ]
       },
       "b-hide-code": {
         "blocks": [
           "b-hide-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "void CEX2Dlg::OnHide()\n{\n  // TODO: Add your control notification handler code here\n\n  ⟦printed slash rule; count unverified⟧\n  // 사용자 코드 시작\n  ⟦printed slash rule; count unverified⟧\n\n  // 스크롤바를 인에이블시킨다.\n  GetDlgItem(IDC_SCROLLBAR1)->ShowWindow(SW_HIDE);\n\n  ⟦printed slash rule; count unverified⟧\n  // 사용자 코드 끝\n  ⟦printed slash rule; count unverified⟧",
+            "reason": "The four parallel handlers place a single control call after a standalone comment. Each preserves the blank rows and rules around the marked user section."
+          }
+        ]
       }
     },
     "0040": {
