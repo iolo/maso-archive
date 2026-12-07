@@ -1035,7 +1035,16 @@ def reviewed_basic_breaks(archive, corrections, rows, decisions, lines, labels):
             raw = source[fragment['utf8_byte_start']:fragment['utf8_byte_end_exclusive']].decode().removesuffix('\n')
             if cursor >= len(lines) or not lines[cursor].startswith(raw) or (not raw and lines[cursor]):
                 return []
-            breaks.append(dict(export_row=cursor + 1, source_row=ids[i], **decision))
+            sides = []
+            for line_id in ids[i - 1:i + 1]:
+                part = physical[line_id]
+                start, end = part['utf8_byte_start'], part['utf8_byte_end_exclusive']
+                if not 0 <= start <= end <= len(source):
+                    raise ValueError(f'{archive}/{line_id}: invalid archived row extent')
+                sides.append(dict(line_id=line_id, block=part['block_id'],
+                                  utf8_byte_start=start, utf8_byte_end_exclusive=end))
+            breaks.append(dict(export_row=cursor + 1, source_row=ids[i], source_rows=sides,
+                               printed_line=row['printed_line'], **decision))
             cursor += 1
     return breaks if cursor == len(lines) else []
 

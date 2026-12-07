@@ -10844,3 +10844,11 @@ SUB 2830. Line 3120 closes a PLAY string before a fragment ending
 with a second quote. Verified the breaks after export rows 95 and
 214 against the restored panel text and panel digests. The collection
 reader comparison passed for all 7,756 paper exports.
+
+Indexed BASIC continuation review. For 424 retained breaks in 46
+exports, the inventory now records both physical row IDs, both block
+IDs and their UTF-8 byte ranges in the digest-checked listing text,
+alongside the printed BASIC label and the decision reason. These
+include 384 Uncertain breaks and 40 Keep breaks. In May 1984 article
+0004 the replay prompt remains split before the selection bracket
+because its spacing is unresolved. All 478 indexed comparisons passed.
