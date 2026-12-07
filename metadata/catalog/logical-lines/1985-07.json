@@ -209,7 +209,8 @@
         "item_rows": [
           5,
           9
-        ]
+        ],
+        "boundary_review": "Keep the restored row boundaries. Separate save, load and list commands, with blank separators."
       },
       "bbb-loaded": {
         "items": [
@@ -230,7 +231,8 @@
         "item_rows": [
           14,
           17
-        ]
+        ],
+        "boundary_review": "Keep the restored row boundaries. RUN, its printed message and the two Ok prompts occupy distinct rows."
       },
       "tab18-1": {
         "items": [
@@ -469,7 +471,8 @@
           1,
           7
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundary_review": "Keep the restored row boundaries. Headings distinguish the original and reloaded states. Each addressed row and the final explanation are distinct."
       }
     },
     "0002": {
@@ -1344,7 +1347,8 @@
         "item_rows": [
           4,
           8
-        ]
+        ],
+        "boundary_review": "Keep the restored row boundaries. The successful assembly message occupies its own row. Blank separators and aligned address/name pairs define the symbol table rows."
       },
       "loop-1": {
         "items": [
@@ -1376,7 +1380,8 @@
         "item_rows": [
           13,
           20
-        ]
+        ],
+        "boundary_review": "Keep the restored row boundaries. The successful assembly message occupies its own row. Blank separators and aligned address/name pairs define the symbol table rows."
       },
       "math-1": {
         "items": [
@@ -1407,7 +1412,8 @@
         "item_rows": [
           12,
           13
-        ]
+        ],
+        "boundary_review": "Keep the restored row boundaries. The successful assembly message occupies its own row. A blank row precedes it."
       },
       "msb-1": {
         "items": [
@@ -1438,7 +1444,8 @@
         "item_rows": [
           7,
           8
-        ]
+        ],
+        "boundary_review": "Keep the restored row boundaries. The successful assembly message occupies its own row. A blank row precedes it."
       },
       "demo-1": {
         "items": [
@@ -1470,7 +1477,8 @@
         "item_rows": [
           28,
           35
-        ]
+        ],
+        "boundary_review": "Keep the restored row boundaries. The successful assembly message occupies its own row. Blank separators and aligned address/name pairs define the symbol table rows."
       }
     },
     "0028": {
@@ -1809,7 +1817,8 @@
         "item_rows": [
           1,
           22
-        ]
+        ],
+        "boundary_review": "Keep the restored row boundaries. Each bracket prompt starts a command. Volume and catalog entries are separate output rows."
       },
       "test": {
         "items": [

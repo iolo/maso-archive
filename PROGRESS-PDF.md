@@ -10066,3 +10066,11 @@ comments, repeated DEFB directives and individual CALL 5 instructions
 have distinct row starts. September 1985 article 0009. Reviewed the
 RAM example, including its nine blank rows. Both reader exports matched
 the preceding builds.
+
+July through September 1985. Reviewed the remaining multiline catalog
+entries without a boundary decision or review note in these three monthly
+manifests. July has nine command sessions, reports and comparisons. August
+has fifteen listings, sessions and input/output examples, including matrix
+data with one equation per row. September article 0026 has two examples:
+the addressed memory snapshots and the three-row damaged BASIC listing.
+All three reader exports matched the preceding builds byte for byte.

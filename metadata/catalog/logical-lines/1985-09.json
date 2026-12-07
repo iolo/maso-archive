@@ -1303,7 +1303,8 @@
         "item_rows": [
           1,
           13
-        ]
+        ],
+        "boundary_review": "Keep the restored row boundaries. Each pair of sixteen-byte rows starts at 8000 and 8010. Blank rows separate snapshots and the F602 pointer entries."
       },
       "damaged-listing": {
         "items": [
@@ -1313,7 +1314,8 @@
         "item_rows": [
           14,
           16
-        ]
+        ],
+        "boundary_review": "Keep the restored row boundaries. The standalone 18696 is the displayed damaged line number. Lines 20 and 30 each begin a separate statement."
       },
       "pointers-1": {
         "items": [
