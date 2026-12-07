@@ -10435,3 +10435,12 @@ all 28 addressed records and advances by eight from 0100 through 01D8.
 In ze2.bat the six commands in the left column precede the five in the
 right column. Checked all eleven commands against their original column
 positions and verified that only these two inventory records changed.
+
+Collection review of partial-row catalog evidence. Located seven
+Uncertain and seven Keep breaks in 13 exports by matching the text on
+both sides of the newline. Each excerpt spans exactly one break and
+occurs once in its recipe and export. March 1995 article 0051 includes
+five Uncertain HTML breaks, among them the instruction continuing after
+Control</I> and the credit after &copy;. The other two Uncertain breaks
+are the July 1984 Softcard heading and the August 1985 PRINT C fragment.
+Verified the end and start of the adjacent rows for every added record.

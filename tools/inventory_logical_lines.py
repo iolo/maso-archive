@@ -368,6 +368,13 @@ def reader_inventory(data, projection):
                             continue
                         match = replacement
                     elif match.count('\n') < 2:
+                        if match.count('\n') == 1 and match not in counts and recipe_counts[match] == 1:
+                            text = listing['text']
+                            offset = text.find(match)
+                            if offset >= 0 and text.find(match, offset + 1) < 0:
+                                row = text.count('\n', 0, offset) + 2
+                                reviewed.append(dict(before_row=row, decision=boundary['decision'],
+                                                     boundary_index=index))
                         continue
                     needle = '\n' + match + '\n'
                     start = padded.find(needle)
