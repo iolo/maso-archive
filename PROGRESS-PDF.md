@@ -9969,3 +9969,9 @@ Recorded Keep for eight entries. Verified that all fifteen rows in the
 copy program occur verbatim after case conversion in the TY transcript,
 including blank separators and indentation. The March reader export
 matched its preceding build.
+
+March 1985 articles 0007, 0032, 0033, 0039, 0044, 0047 and 0048.
+Reviewed eight listings and tables. Article 0047 has two successive
+damaged addresses. Each row has eight data bytes and its own checksum,
+and both rows fit the gap between A2F0 and A308. Recorded Keep and
+preserved both address markers. The March reader matched the preceding build.

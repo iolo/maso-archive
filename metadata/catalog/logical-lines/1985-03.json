@@ -673,7 +673,8 @@
           "q9-list1-b"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The assembler numbers every row from 0000 through 0036, including the three opening comments."
       },
       "q9-list2": {
         "blocks": [
@@ -3241,7 +3242,8 @@
           "listing3-right"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The source numbers run consecutively from 57 through 78 across the instructions and DFB directives."
       },
       "listing3-tail": {
         "blocks": [
@@ -3297,7 +3299,8 @@
             "match": "520 (8×65) ← 8×문자의\n아스키 코드값",
             "replacement": "520 (8×65) ← 8×문자의 아스키 코드값"
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. Each displayed address begins a separate row. The examples give selected multiples of eight and the final endpoint 2047."
       }
     },
     "0034": {
@@ -3655,7 +3658,8 @@
         "block_kind": "prose",
         "block_rows": true,
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The header names four columns. Each of the 193 following records has four tab-separated fields, including the final FFC2 record with three empty fields."
       }
     },
     "0042": {
@@ -6167,7 +6171,8 @@
             "match": "6850 VTAB VT: HTAB HT: PRINT CHR$ (9) + LEFT$ (RT$,EX - (HT - 1));: VTAB VT + 1: HTAB HT: PRINT CHR$ (9) + RIGHT$ (RT$, LEN (RT$) - (EX - (HT\n- 1))) + CHR$ (14);: RETURN",
             "replacement": "6850 VTAB VT: HTAB HT: PRINT CHR$ (9) + LEFT$ (RT$,EX - (HT - 1));: VTAB VT + 1: HTAB HT: PRINT CHR$ (9) + RIGHT$ (RT$, LEN (RT$) - (EX - (HT - 1))) + CHR$ (14);: RETURN"
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The statement numbers increase throughout. The single blank row separates complete statements 6606 and 6610."
       },
       "example100": {
         "blocks": [
@@ -6271,7 +6276,8 @@
             "match": "120 IP$ = D1$ + D2$ + D3$: PRINT : PRINT D$;\"OPEN FILE,L69\": PRINT D$;\"WRITE FILE,R\";KY: PRINT IP$: PRINT D$;\"C\nLOSE FILE\"",
             "replacement": "120 IP$ = D1$ + D2$ + D3$: PRINT : PRINT D$;\"OPEN FILE,L69\": PRINT D$;\"WRITE FILE,R\";KY: PRINT IP$: PRINT D$;\"CLOSE FILE\""
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The statement numbers increase throughout. All four blank separators fall between complete numbered statements."
       }
     },
     "0046": {
@@ -7100,7 +7106,8 @@
           "hex-i"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The 338 rows start at A000 and end at AA88. All readable addresses agree with the eight-byte stride. The two consecutive damaged address fields each precede eight bytes and a checksum, accounting for both rows between A2F0 and A308."
       }
     },
     "0048": {
@@ -7434,7 +7441,8 @@
             "match": "4420 IF INKEY$ = CHR$ ( 13 ) THEN RUN ELSE 442\n0",
             "replacement": "4420 IF INKEY$ = CHR$ ( 13 ) THEN RUN ELSE 4420"
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The numbered statements increase from 1000 to 4420. The blank row after the closed PLAY string in 4330 precedes RETURN at 4340."
       }
     }
   },
