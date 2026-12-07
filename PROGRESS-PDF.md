@@ -7916,3 +7916,9 @@ newline escapes. Marked the paragraph boundaries Uncertain and retained
 the figure text. Recorded Keep for the introductory layout, class and
 constructor excerpts and three result panels. All 185 March reader
 exports matched the preceding build byte for byte.
+
+March 1993 articles 0024, 0026, 0030 and 0031. Recorded eight Keep
+decisions from numbered source rows, including the CmdLn help literals,
+Clipper command continuations, the error handler argument list and the
+port initialization calls. All 185 March reader exports matched the
+preceding build byte for byte.

@@ -2527,7 +2527,14 @@
           "rows": 71,
           "preamble": "/* CMDLN.HPP */\n\n",
           "keep_blank_rows": true
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "8     void CmdLnReset(int argc, char *argv[],\n9     char *options):",
+            "reason": "CmdLnReset continues its parameter list on the next numbered row."
+          }
+        ]
       },
       "p346-member-declaration": {
         "blocks": [
@@ -2665,7 +2672,14 @@
           "rows": 85,
           "preamble": "/* CMDLN.CPP */\n\n",
           "keep_blank_rows": true
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "8     \"\\nwhere 'options' consists of the letters to \"\n9     \"look for, and\",",
+            "reason": "Adjacent quoted literals occupy separate numbered rows in the help array."
+          }
+        ]
       },
       "result1": {
         "blocks": [
@@ -2791,7 +2805,14 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 26
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "13: #command SEND <obj>:<msg>([<arg>])                 => ;\n14:         OEval(<obj>, #<msg>, [<arg>], .t.)",
+            "reason": "The SEND command definition ends with a continuation semicolon before the indented OEval expansion."
+          }
+        ]
       },
       "listing2": {
         "blocks": [
@@ -2805,7 +2826,14 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 96
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "15:    PUBLIC oMouse   // 마우스 오브젝트는 모든 모듈에서\n16:                    // 참조가 가능해야 한다.",
+            "reason": "The second numbered row repeats the comment delimiter and aligns with the comment on the declaration."
+          }
+        ]
       },
       "listing3": {
         "blocks": [
@@ -2818,7 +2846,14 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 117
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "028:       b := \"{|aObj,cMsg,cArg,lSet| Eval\"+aObj[POB_NAME]+;\n029:            \"(aObj, upper(cMsg), cArg, lSet)}\"",
+            "reason": "The expression continues after a semicolon with the quoted remainder of the code block."
+          }
+        ]
       },
       "listing4": {
         "blocks": [
@@ -2836,7 +2871,14 @@
           "first": 1,
           "rows": 266,
           "keep_blank_rows": true
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "017: #translate GetColour(<c>) => SUBSTR(<c>, AT(',', <c>)+1, ;\n018:                                   NthPos(',', <c>, 2)-1)",
+            "reason": "The GetColour translation uses a continuation semicolon before the indented NthPos argument."
+          }
+        ]
       }
     },
     "0029": {
@@ -2878,7 +2920,14 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 544
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "030:   ON ERROR DO apperror WITH PROGRAM(),MESSAGE(),:\n031:                           MESSAGE(1),LINENO(),ERROR()",
+            "reason": "The error handler argument list continues on the next numbered row with MESSAGE(1), LINENO() and ERROR()."
+          }
+        ]
       }
     },
     "0031": {
@@ -2910,7 +2959,14 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 168
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "035:     outportb(PORT1CNT,0x80);\n036:     outportb(PORT2CNT,0x80);",
+            "reason": "Consecutive numbered calls configure separate port control registers."
+          }
+        ]
       }
     },
     "0034": {
