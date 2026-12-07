@@ -7571,3 +7571,9 @@ The assembly and C structures give each of the same five fields its
 own row. Both screen-copy loops use separate assignments for adjacent
 destination bytes, including the two rows with missing terminators.
 The regenerated August reader matched the previous export byte for byte.
+
+August 1991 article 0020, XMS listings 1 and 3. Joined the two
+trailing operands of the nested high-memory test to the DB directive
+in HITEST.ASM. In the C listing the continued printf arguments repeat
+the same alignment across the handle tests. The regenerated August
+reader differed only at the DB operand join.
