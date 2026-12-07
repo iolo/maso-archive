@@ -327,6 +327,13 @@
         "item_rows": [
           3,
           12
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "pp -o $1.tp1 -x -i b: $1.c\np1 -o $1.tp2 -b0 -n8 -u $1.tp1\nb:\nera $1.tp1\np2 -o $1.s $1.tp2\nera $1.tp2\na:as80 -o $1.o $1.s\nera $1.s\na:",
+            "reason": "Each compiler stage, drive selection and temporary-file removal occupies its own command row. The SUBMIT CC example echoes all nine in this order."
+          }
         ]
       },
       "type-ld": {
@@ -383,7 +390,14 @@
         "items": [
           "submit-example"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A>submit cc b:prime\nA>PP -O B:PRIME.TP1 -X -I B: B:PRIME.C\nA>P1 -O B:PRIME.TP2 -B0 -N8 -U B:PRIME.TP1\nA>B:\nB>ERA B:PRIME.TP1\nB>P2 -O B:PRIME.S B:PRIME.TP2\nB>ERA B:PRIME.TP2\nB>A:AS80 -O B:PRIME.O B:PRIME.S\nB>ERA B:PRIME.S\nB>A:\nA>^C\nA>submit ld b:prime\nA>LINK -O B:PRIME.COM -EB__MEMORY -HTR -TB0X100 CRTX.O B:PRIME.O LIBC.80",
+            "reason": "Each row starts with the active drive prompt. The nine echoed CC commands follow the submit invocation, followed by the return to A and the LD example."
+          }
+        ]
       },
       "filter": {
         "items": [

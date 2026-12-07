@@ -2454,7 +2454,14 @@
       },
       "submit": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A>SUBMIT SAMPLE\nA>DIR\nA: APDOS    COM : ASM    COM\nA: AUTORUN  COM : BOOT   COM\nA: CAT      COM : MBASIC COM\nA: COPY     COM : CPM60  COM\nA: DDT      COM : TEMP   $$$\nA>STAT *.*\nRecs  Bytes  Ext Acc\n0     1k     1 R/W A:$$$.SUB\n13    2k     1 R/O A:APDOS.COM\n64    8k     1 R/O A:ASM.COM\n1     1k     1 R/O A:AUTORUN.COM\n4     1k     1 R/O A:BOOT.COM\n6     1k     1 R/O A:CAT.COM",
+            "reason": "SUBMIT invokes the batch, DIR emits one directory row per displayed pair, and STAT starts a separate table with one file per data row."
+          }
+        ]
       }
     },
     "0019": {

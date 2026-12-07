@@ -2270,7 +2270,14 @@
     "0025": {
       "copy-sub-editor-screen": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A>\nA>ED COPY.SUB\nNEW FILE\n: *I\n1: $1 $2:TEST.MAC\n2: $1 $2:TEST.COM\n3: $1 $2:TEST.PRN\n4: $1 $2:TEST.REL\n5:\n: *E\nA>\nA>\nA>TYPE COPY.SUB\n$1 $2:TEST.MAC\n$1 $2:TEST.COM\n$1 $2:TEST.PRN\n$1 $2:TEST.REL\nA>\nA>\nA>",
+            "reason": "ED numbers four COPY.SUB inputs. TYPE echoes those same four commands in order. The prompts and editor status rows delimit the sessions."
+          }
+        ]
       },
       "listing-1-bios-jump-table": {
         "format": "asm",
@@ -2326,6 +2333,15 @@
       },
       "listing-9-apple2-output": {
         "format": "asm",
+        "joins": []
+      },
+      "copy-sub": {
+        "block": "continuation-copy-sub-editor-screen",
+        "rows": [
+          14,
+          17
+        ],
+        "format": "sub",
         "joins": []
       }
     },

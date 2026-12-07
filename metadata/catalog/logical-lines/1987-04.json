@@ -612,7 +612,14 @@
         "items": [
           "submitbuild"
         ],
-        "format": "sub"
+        "format": "sub",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "cc target\nl2 target\nren /.com=target.com",
+            "reason": "CC compiles target, L2 links it, and REN renames the resulting file. Each is a separate submitted command."
+          }
+        ]
       },
       "oneline": {
         "items": [

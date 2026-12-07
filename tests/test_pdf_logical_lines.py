@@ -263,8 +263,8 @@ class PDFLogicalLines(unittest.TestCase):
                     self.assertTrue(entry['blocks'])
                     displayed[str(path.relative_to(root).with_suffix(''))] = entry['text']
             self.assertEqual(set(displayed), set(counts))
-            self.assertEqual(len(counts), 195)
-            self.assertEqual(sum(counts.values()), 5024)
+            self.assertEqual(len(counts), 196)
+            self.assertEqual(sum(counts.values()), 5028)
             raccoon = (root / '0031/raccoon-basic.bas').read_text().splitlines()
             self.assertEqual(len(raccoon), 172)
             self.assertIn('50 SC=0:NU$="⟦G-r32-050⟧":NU=8:ROUND=1', raccoon)
@@ -329,6 +329,10 @@ class PDFLogicalLines(unittest.TestCase):
             self.assertIn('(FACTORIAL (DIFFERENCE N 1)', factorial[-1])
             editor = (root / '0025/copy-sub-editor-screen.txt').read_text()
             self.assertIn('A>TYPE COPY.SUB\n$1 $2:TEST.MAC\n', editor)
+            commands = (root / '0025/copy-sub.sub').read_text().splitlines()
+            self.assertEqual(commands, [f'$1 $2:TEST.{ext}' for ext in ('MAC', 'COM', 'PRN', 'REL')])
+            for number, command in enumerate(commands, 1):
+                self.assertIn(f'{number}: {command}\n', editor)
             listing = (root / '0015/listing-2.txt').read_text()
             self.assertIn("8133'  4F 52 45\n8136'  20 52 55", listing)
             keyboard = (root / '0030/function-basic-example.txt').read_text()

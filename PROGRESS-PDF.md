@@ -5907,3 +5907,15 @@ row. The physical-row exporter checks the selected source byte ranges
 against the article blocks before validating the recorded passages.
 All four shell downloads passed a syntax-only check, and regeneration
 reproduced all 30 May reader article projections.
+
+CP/M SUBMIT review. May 1984 article 0025 now offers the four commands
+of COPY.SUB as a separate download. The editor's numbered entries and
+the subsequent TYPE output agree on all four rows. July 1984 article
+0018 preserves the prompts and DIR and STAT output as a transcript.
+May 1985 article 0023 preserves nine separate CC commands, including
+both drive changes. Substituting B:PRIME for $1 reproduces all nine
+echoed commands and the separate LD command in the printed session.
+PL and LD each occupy a single row. April 1987 article 0007 preserves
+the three commands to compile, link and rename the target. The October
+1987 WINDOW.SUB file is a Turbo Pascal include. The reader audit
+verified 7,741 downloads after adding COPY.SUB.
