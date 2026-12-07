@@ -3,6 +3,49 @@
   "source": "scans",
   "layout": "reading-items",
   "articles": {
+    "0001": {
+      "l1": {
+        "items": [
+          "l1"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": " *(?P<ordinal>\\d+) ",
+          "first": 1,
+          "rows": 7
+        }
+      },
+      "l2": {
+        "items": [
+          "l2"
+        ],
+        "format": "txt"
+      },
+      "ADBUG": {
+        "items": [
+          "src1"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": " *(?P<ordinal>\\d+) ",
+          "first": 1,
+          "rows": 1916
+        }
+      },
+      "hex1": {
+        "items": [
+          "hex1"
+        ],
+        "format": "txt"
+      },
+      "loader": {
+        "items": [
+          "bas2"
+        ],
+        "format": "bas",
+        "basic_checksum_prefix": true
+      }
+    },
     "0003": {
       "fncount": {
         "items": [
@@ -294,6 +337,292 @@
       "blocks-ex": {
         "items": [
           "blocks-ex"
+        ],
+        "format": "txt"
+      }
+    },
+    "0006": {
+      "one-char": {
+        "items": [
+          "one-char"
+        ],
+        "format": "asm"
+      },
+      "one-forth": {
+        "items": [
+          "one-forth"
+        ],
+        "format": "fth"
+      },
+      "one-word": {
+        "items": [
+          "one-word"
+        ],
+        "format": "asm",
+        "item_rows": [
+          1,
+          1
+        ]
+      },
+      "one-word-forth": {
+        "items": [
+          "one-word"
+        ],
+        "item_rows": [
+          2,
+          3
+        ],
+        "format": "fth"
+      },
+      "two-word": {
+        "items": [
+          "two-word"
+        ],
+        "format": "asm",
+        "item_rows": [
+          1,
+          1
+        ]
+      },
+      "two-word-forth": {
+        "items": [
+          "two-word"
+        ],
+        "item_rows": [
+          2,
+          3
+        ],
+        "format": "fth"
+      },
+      "equ": {
+        "items": [
+          "equ"
+        ],
+        "format": "asm"
+      },
+      "chr1": {
+        "items": [
+          "chr1"
+        ],
+        "format": "asm"
+      },
+      "dw": {
+        "items": [
+          "dw"
+        ],
+        "format": "asm",
+        "annotation_suffixes": [
+          "  ← 5354H와 같다.",
+          "   ← 0053H와 같다."
+        ]
+      },
+      "string-example": {
+        "items": [
+          "string-example"
+        ],
+        "format": "asm"
+      },
+      "mixed": {
+        "items": [
+          "mixed"
+        ],
+        "format": "asm"
+      },
+      "order": {
+        "items": [
+          "order"
+        ],
+        "format": "asm"
+      },
+      "order-s": {
+        "items": [
+          "order-s"
+        ],
+        "format": "asm"
+      },
+      "db-str": {
+        "items": [
+          "db-str"
+        ],
+        "format": "asm"
+      },
+      "forth-str": {
+        "items": [
+          "forth-str"
+        ],
+        "format": "fth"
+      },
+      "escape": {
+        "items": [
+          "escape"
+        ],
+        "format": "asm"
+      },
+      "stack": {
+        "items": [
+          "stack"
+        ],
+        "format": "asm"
+      },
+      "org": {
+        "items": [
+          "org"
+        ],
+        "format": "asm"
+      },
+      "ld-mul": {
+        "items": [
+          "ld-mul"
+        ],
+        "format": "asm"
+      },
+      "ld-val": {
+        "items": [
+          "ld-val"
+        ],
+        "format": "asm"
+      },
+      "paren": {
+        "items": [
+          "paren"
+        ],
+        "format": "fth"
+      },
+      "op-label": {
+        "items": [
+          "op-label"
+        ],
+        "format": "asm"
+      },
+      "nospace": {
+        "items": [
+          "nospace"
+        ],
+        "format": "asm"
+      },
+      "spaced": {
+        "items": [
+          "spaced"
+        ],
+        "format": "asm"
+      },
+      "negative": {
+        "items": [
+          "negative"
+        ],
+        "format": "txt"
+      },
+      "loc1": {
+        "items": [
+          "loc1"
+        ],
+        "format": "asm"
+      },
+      "cc-block": {
+        "items": [
+          "cc-block"
+        ],
+        "format": "txt"
+      },
+      "title-syntax": {
+        "items": [
+          "title-syntax"
+        ],
+        "format": "asm"
+      },
+      "org-box": {
+        "items": [
+          "org-box"
+        ],
+        "format": "asm"
+      },
+      "orgd-code": {
+        "items": [
+          "orgd-code"
+        ],
+        "format": "asm"
+      },
+      "ds-example": {
+        "items": [
+          "ds-example"
+        ],
+        "format": "asm",
+        "annotation_suffixes": [
+          " ← 바이트형 변수 확보",
+          " ← 32바이트의 배열 확보"
+        ]
+      },
+      "dbbox": {
+        "items": [
+          "dbbox"
+        ],
+        "format": "asm"
+      },
+      "dwbox": {
+        "items": [
+          "dwbox"
+        ],
+        "format": "asm"
+      }
+    },
+    "0007": {
+      "build": {
+        "items": [
+          "build"
+        ],
+        "format": "txt"
+      },
+      "syntax": {
+        "items": [
+          "syntax"
+        ],
+        "format": "txt"
+      },
+      "target": {
+        "items": [
+          "target"
+        ],
+        "format": "txt"
+      },
+      "compile": {
+        "items": [
+          "compile"
+        ],
+        "format": "txt"
+      },
+      "link": {
+        "items": [
+          "link"
+        ],
+        "format": "txt"
+      },
+      "invokefoo": {
+        "items": [
+          "invokefoo"
+        ],
+        "format": "txt"
+      },
+      "grammar": {
+        "items": [
+          "grammar"
+        ],
+        "format": "txt"
+      },
+      "submitbuild": {
+        "items": [
+          "submitbuild"
+        ],
+        "format": "sub"
+      },
+      "oneline": {
+        "items": [
+          "oneline"
+        ],
+        "format": "txt"
+      },
+      "separate": {
+        "items": [
+          "separate"
         ],
         "format": "txt"
       }
@@ -927,12 +1256,309 @@
         "format": "txt"
       }
     },
+    "0018": {
+      "p126x9": {
+        "items": [
+          "p126x9"
+        ],
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "409B 01 1E 41   LD BC,411EH      ;jump entry to command_\n                                 ;level.",
+            "replacement": "409B 01 1E 41   LD BC,411EH      ;jump entry to command_level.",
+            "reason": "Indented semicolons continue the comment beside the same disassembled instruction."
+          },
+          {
+            "decision": "Join",
+            "match": "62F4 21 7A F6   LD HL,F67AH      ;storage for NUMTMP temp\n                                 ;descriptors.",
+            "replacement": "62F4 21 7A F6   LD HL,F67AH      ;storage for NUMTMP temp descriptors.",
+            "reason": "Indented semicolons continue the comment beside the same disassembled instruction."
+          },
+          {
+            "decision": "Join",
+            "match": "62F7 22 78 F6   LD (F678H),HL    ;pointer at first free\n                                 ;temp descriptor initia-\n                                 ;lized to point to tempst.",
+            "replacement": "62F7 22 78 F6   LD (F678H),HL    ;pointer at first free temp descriptor initialized to point to tempst.",
+            "reason": "Indented semicolons continue the comment beside the same disassembled instruction."
+          },
+          {
+            "decision": "Join",
+            "match": "6303 22 E6 F6   LD (F6E6H),HL    ;the # of bytes in the ac-\n                                 ;tive table.",
+            "replacement": "6303 22 E6 F6   LD (F6E6H),HL    ;the # of bytes in the active table.",
+            "reason": "Indented semicolons continue the comment beside the same disassembled instruction."
+          },
+          {
+            "decision": "Join",
+            "match": "6306 32 B7 F7   LD (F7B7H),A     ;zero if no functions act-\n                                 ;ive,saves time in simple\n                                 ;search.",
+            "replacement": "6306 32 B7 F7   LD (F7B7H),A     ;zero if no functions active,saves time in simple search.",
+            "reason": "Indented semicolons continue the comment beside the same disassembled instruction."
+          },
+          {
+            "decision": "Join",
+            "match": "6309 22 4E F7   LD (F74EH),HL    ;size of parameter block\n                                 ;being built.",
+            "replacement": "6309 22 4E F7   LD (F74EH),HL    ;size of parameter block being built.",
+            "reason": "Indented semicolons continue the comment beside the same disassembled instruction."
+          },
+          {
+            "decision": "Join",
+            "match": "630F 22 E4 F6   LD (F6E4H),HL    ;previous definition block\n                                 ;on stack block(for garbage\n                                 ;collection).",
+            "replacement": "630F 22 E4 F6   LD (F6E4H),HL    ;previous definition block on stack block(for garbage collection).",
+            "reason": "Indented semicolons continue the comment beside the same disassembled instruction."
+          },
+          {
+            "decision": "Join",
+            "match": "6312 32 A5 F6   LD (F6A5H),A     ;flag whether subscripted\n                                 ;variable allowed \"FOR\" and\n                                 ;user-defined function poin-\n                                 ;ter fetching turn this on\n                                 ;before calling PTRGET so\n                                 ;arrays won't be detected.\n                                 ;STKINI and PTRGET clear it.",
+            "replacement": "6312 32 A5 F6   LD (F6A5H),A     ;flag whether subscripted variable allowed \"FOR\" and user-defined function pointer fetching turn this on before calling PTRGET so arrays won't be detected. STKINI and PTRGET clear it.",
+            "reason": "Indented semicolons continue the comment beside the same disassembled instruction."
+          },
+          {
+            "decision": "Join",
+            "match": "6317 2A A7 F6   LD HL,(F6A7H)    ;temporary for statement co-\n                                 ;de. NEWSTT saves [H,L] here\n                                 ;for input and ^C,\"LET\" sav-\n                                 ;es variable pointers here,\n                                 ;for \"FOR\" \"NEXT\" saves its\n                                 ;text pointer here,CLEARC\n                                 ;saves [H,L] here.",
+            "replacement": "6317 2A A7 F6   LD HL,(F6A7H)    ;temporary for statement code. NEWSTT saves [H,L] here for input and ^C,\"LET\" saves variable pointers here, for \"FOR\" \"NEXT\" saves its text pointer here,CLEARC saves [H,L] here.",
+            "reason": "Indented semicolons continue the comment beside the same disassembled instruction."
+          }
+        ]
+      },
+      "p127x2": {
+        "items": [
+          "p127x2"
+        ],
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "7305 32 16 F4   LD (F416H),A     ;[PRTFLG],whether output\n                                 ;goes to line-printer.",
+            "replacement": "7305 32 16 F4   LD (F416H),A     ;[PRTFLG],whether output goes to line-printer.",
+            "reason": "Indented semicolons continue the comment beside the same disassembled instruction."
+          },
+          {
+            "decision": "Join",
+            "match": "7308 3A 15 F4   LD A,(F415H)     ;[LPTPOS],position of line-\n                                 ;printer print head(initia-\n                                 ;lly zero.",
+            "replacement": "7308 3A 15 F4   LD A,(F415H)     ;[LPTPOS],position of line-printer print head(initially zero.",
+            "reason": "Indented semicolons continue the comment beside the same disassembled instruction."
+          },
+          {
+            "decision": "Join",
+            "match": "73B2 1E 13      LD E,13H         ;error code 19(device I/O\n                                 ;error)",
+            "replacement": "73B2 1E 13      LD E,13H         ;error code 19(device I/O error)",
+            "reason": "Indented semicolons continue the comment beside the same disassembled instruction."
+          },
+          {
+            "decision": "Join",
+            "match": "4073 32 7C F8   LD (F87CH),A     ;[NLONLY],non-zero if lo-\n                                 ;ading program.",
+            "replacement": "4073 32 7C F8   LD (F87CH),A     ;[NLONLY],non-zero if loading program.",
+            "reason": "Indented semicolons continue the comment beside the same disassembled instruction."
+          },
+          {
+            "decision": "Join",
+            "match": "4076 2A 19 F4   LD HL,(F419H)    ;[VLZADR],address of cha-\n                                 ;racter replaced by 0 by\n                                 ;VAL.",
+            "replacement": "4076 2A 19 F4   LD HL,(F419H)    ;[VLZADR],address of character replaced by 0 by VAL.",
+            "reason": "Indented semicolons continue the comment beside the same disassembled instruction."
+          },
+          {
+            "decision": "Join",
+            "match": "4B03 32 16 F4   LD (F416H),A     ;[PRTFLG] <= 0,printer re-\n                                 ;set.",
+            "replacement": "4B03 32 16 F4   LD (F416H),A     ;[PRTFLG] <= 0,printer reset.",
+            "reason": "Indented semicolons continue the comment beside the same disassembled instruction."
+          },
+          {
+            "decision": "Join",
+            "match": "4B09 22 64 F8   LD (F864H),HL    ;[PTRFIL],points to file\n                                 ;data of selected file.",
+            "replacement": "4B09 22 64 F8   LD (F864H),HL    ;[PTRFIL],points to file data of selected file.",
+            "reason": "Indented semicolons continue the comment beside the same disassembled instruction."
+          }
+        ]
+      },
+      "p127x7": {
+        "items": [
+          "p127x7"
+        ],
+        "format": "txt"
+      },
+      "p129x2": {
+        "items": [
+          "p129x2"
+        ],
+        "format": "txt"
+      },
+      "p129x4": {
+        "items": [
+          "p129x4"
+        ],
+        "format": "txt"
+      },
+      "p129x6": {
+        "items": [
+          "p129x6"
+        ],
+        "format": "txt"
+      },
+      "p129x11": {
+        "items": [
+          "p129x11"
+        ],
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "413D 21 0F F4   LD HL,F40FH     ;[ENDPRG],fake end of program\n                                ; for \"RESUME\",\"NEXT\".",
+            "replacement": "413D 21 0F F4   LD HL,F40FH     ;[ENDPRG],fake end of program for \"RESUME\",\"NEXT\".",
+            "reason": "Indented semicolons continue the comment beside the same disassembled instruction."
+          },
+          {
+            "decision": "Join",
+            "match": "4140 22 AF F6   LD (F6AFH),HL   ;[SAVTXT],place where newstt\n                                ; text pointer for \"RESUME\".",
+            "replacement": "4140 22 AF F6   LD (F6AFH),HL   ;[SAVTXT],place where newstt text pointer for \"RESUME\".",
+            "reason": "Indented semicolons continue the comment beside the same disassembled instruction."
+          },
+          {
+            "decision": "Join",
+            "match": "4143 3A AA F6   LD A,(F6AAH)    ;[AUTFLG],flag to indicate \"AU-\n                                ; TO\" in progress=0 if not,non\n                                ; zero if so.",
+            "replacement": "4143 3A AA F6   LD A,(F6AAH)    ;[AUTFLG],flag to indicate \"AUTO\" in progress=0 if not,non zero if so.",
+            "reason": "Indented semicolons continue the comment beside the same disassembled instruction."
+          },
+          {
+            "decision": "Join",
+            "match": "4149 2A AB F6   LD HL,(F6ABH)   ;[AUTLIN],current line being\n                                ; inserted by \"AUTO\".",
+            "replacement": "4149 2A AB F6   LD HL,(F6ABH)   ;[AUTLIN],current line being inserted by \"AUTO\".",
+            "reason": "Indented semicolons continue the comment beside the same disassembled instruction."
+          },
+          {
+            "decision": "Join",
+            "match": "4173 D7         RST 10H         ;[CHRGTR],BIOS,peek internal\n                                ;code.",
+            "replacement": "4173 D7         RST 10H         ;[CHRGTR],BIOS,peek internal code.",
+            "reason": "Indented semicolons continue the comment beside the same disassembled instruction."
+          },
+          {
+            "decision": "Join",
+            "match": "41A8 CD 11 FF   CALL FF11H      ;[H.DIRD],at the direct\n                                ; statement entry.",
+            "replacement": "41A8 CD 11 FF   CALL FF11H      ;[H.DIRD],at the direct statement entry.",
+            "reason": "Indented semicolons continue the comment beside the same disassembled instruction."
+          },
+          {
+            "decision": "Join",
+            "match": "41C2 ED 53 B5 F6 LD (F6B5H),DE  ;[DOT],keeps current line\n                                ;for edit and list.",
+            "replacement": "41C2 ED 53 B5 F6 LD (F6B5H),DE  ;[DOT],keeps current line for edit and list.",
+            "reason": "Indented semicolons continue the comment beside the same disassembled instruction."
+          },
+          {
+            "decision": "Join",
+            "match": "41C6 2A AD F6   LD HL,(F6ADH)   ;[AUTINC],the auto incre-\n                                ;ment.",
+            "replacement": "41C6 2A AD F6   LD HL,(F6ADH)   ;[AUTINC],the auto increment.",
+            "reason": "Indented semicolons continue the comment beside the same disassembled instruction."
+          },
+          {
+            "decision": "Join",
+            "match": "41D0 E7         RST 20H         ;[DCOMPR],BIOS,compare HL\n                                ;and DE.",
+            "replacement": "41D0 E7         RST 20H         ;[DCOMPR],BIOS,compare HL and DE.",
+            "reason": "Indented semicolons continue the comment beside the same disassembled instruction."
+          },
+          {
+            "decision": "Join",
+            "match": "420A 22 B9 F6   LD (F6B9H),HL   ;[ONELIN],the line to goto\n                                ;when an error occurs.",
+            "replacement": "420A 22 B9 F6   LD (F6B9H),HL   ;[ONELIN],the line to goto when an error occurs.",
+            "reason": "Indented semicolons continue the comment beside the same disassembled instruction."
+          },
+          {
+            "decision": "Join",
+            "match": "420D 2A C2 F6   LD HL,(F6C2H)   ;[VARTAB],pointer to start\n                                ;of simple variable space.\n                                ;updated whenever the size\n                                ;of the program changes,\n                                ;set to [TXTTAB]+2 by scr-\n                                ;atch (\"NEW\").",
+            "replacement": "420D 2A C2 F6   LD HL,(F6C2H)   ;[VARTAB],pointer to start of simple variable space. updated whenever the size of the program changes, set to [TXTTAB]+2 by scratch (\"NEW\").",
+            "reason": "Indented semicolons continue the comment beside the same disassembled instruction."
+          },
+          {
+            "decision": "Join",
+            "match": "423E 2A 64 F8   LD HL,(F864H)   ;[PTRFIL],points to file\n                                ;data of selected file.",
+            "replacement": "423E 2A 64 F8   LD HL,(F864H)   ;[PTRFIL],points to file data of selected file.",
+            "reason": "Indented semicolons continue the comment beside the same disassembled instruction."
+          },
+          {
+            "decision": "Join",
+            "match": "4241 22 BC F6   LD (F6BCH),HL   ;[TEMP2],formula evaluat-\n                                ;or. must be preserved by\n                                ;fout and user-defined\n                                ;functions array variable\n                                ;handler temporary.",
+            "replacement": "4241 22 BC F6   LD (F6BCH),HL   ;[TEMP2],formula evaluator. must be preserved by fout and user-defined functions array variable handler temporary.",
+            "reason": "Indented semicolons continue the comment beside the same disassembled instruction."
+          }
+        ]
+      }
+    },
     "0020": {
       "tape-dir": {
         "items": [
           "a"
         ],
         "format": "bas"
+      }
+    },
+    "0021": {
+      "sample": {
+        "items": [
+          "sample"
+        ],
+        "format": "txt"
+      },
+      "two": {
+        "items": [
+          "two"
+        ],
+        "format": "bas",
+        "basic_checksum_prefix": true
+      },
+      "checksum": {
+        "items": [
+          "srca"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "[A-F0-9]{4}:[A-F0-9 ]{11} *(?P<ordinal>\\d+) ",
+          "first": 1,
+          "rows": 95
+        }
+      },
+      "save": {
+        "block": "left",
+        "excerpt": "BSAVE BASIC CHECKSUM, A$300, L$87",
+        "format": "txt"
+      },
+      "run": {
+        "block": "left",
+        "excerpt": "BRUN BASIC CHECKSUMⅢ",
+        "format": "txt"
+      }
+    },
+    "0022": {
+      "da": {
+        "items": [
+          "da"
+        ],
+        "format": "txt"
+      },
+      "src": {
+        "items": [
+          "src"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "[A-F0-9]{4}:[A-F0-9 ]{10} *(?P<ordinal>\\d+) ",
+          "first": 214,
+          "rows": 23
+        }
+      },
+      "save": {
+        "block": "left",
+        "excerpt": "BSAVE VHCHECKSUMⅢ, A$9400,\nL$1B2",
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "BSAVE VHCHECKSUMⅢ, A$9400,\nL$1B2",
+            "replacement": "BSAVE VHCHECKSUMⅢ, A$9400, L$1B2",
+            "reason": "The L$1B2 length parameter follows the comma on the preceding BSAVE command. RETURN appears only after the length."
+          }
+        ]
+      },
+      "run": {
+        "block": "mid",
+        "excerpt": "BRUN VHCHECKSUM Ⅲ",
+        "format": "txt"
       }
     },
     "0023": {
@@ -1027,6 +1653,66 @@
         ],
         "format": "bas",
         "basic_checksum_prefix": true
+      }
+    },
+    "0025": {
+      "save": {
+        "items": [
+          "save"
+        ],
+        "format": "txt"
+      },
+      "list1": {
+        "items": [
+          "list1"
+        ],
+        "format": "bas"
+      },
+      "list2": {
+        "items": [
+          "list2"
+        ],
+        "format": "bas"
+      },
+      "loop": {
+        "items": [
+          "loop"
+        ],
+        "format": "bas"
+      },
+      "list3": {
+        "items": [
+          "list3"
+        ],
+        "format": "bas"
+      },
+      "list4": {
+        "items": [
+          "list4"
+        ],
+        "format": "bas"
+      },
+      "primary": {
+        "items": [
+          "primary"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": " *(?P<ordinal>\\d+) ",
+          "first": 1,
+          "rows": 66
+        }
+      },
+      "tablesrc": {
+        "items": [
+          "tablesrc"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": " *(?P<ordinal>\\d+) ",
+          "first": 1,
+          "rows": 46
+        }
       }
     },
     "0026": {
@@ -1133,6 +1819,48 @@
         "format": "txt"
       }
     },
+    "0028": {
+      "convert": {
+        "items": [
+          "p204x2"
+        ],
+        "format": "bas",
+        "basic_checksum_prefix": true
+      },
+      "keyboard": {
+        "items": [
+          "p205x2"
+        ],
+        "format": "asm"
+      },
+      "rom": {
+        "items": [
+          "p206x2",
+          "p207x2",
+          "p208x1"
+        ],
+        "format": "txt"
+      },
+      "dump": {
+        "items": [
+          "p209x2"
+        ],
+        "format": "bas",
+        "basic_checksum_prefix": true
+      },
+      "ascii-dump": {
+        "items": [
+          "p209x5"
+        ],
+        "format": "bas",
+        "basic_checksum_prefix": true
+      },
+      "sample": {
+        "block": "p209x6",
+        "excerpt": "]RUN\n0..639.=ZWXSAQ12CRVFDE34BYNHGT56MI,KJU78.P/;LO90281547/*......:- ..+.-.^\n0...39.=zwxsaq!\"crvfde#$bynhgt%&mi<kju'(>p?+lo)^..1.../*......*= ..+.-.^\n0..639.=......[]......{}......_~..,...`\\../;..|@281547/*......:- ..+.-.^\n0..639.=........................................281547/*........ ..+.-.^\n0..639.=zwxsaq12crvfde34bynhgt56mi,kju78.p/;lo90281547/*......:- ..+.-.^\n0...39.=ZWXSAQ!\"CRVFDE#$BYNHGT%&MI<KJU'(>P?+LO)^..1.../*......*= ..+.-.^\n0..639.=......[]......{}......_~..,...`\\../;..|@281547/*......:- ..+.-.^\n0..639.=........................................281547/*........ ..+.-.^\n........ZWXSAQ12CRVFDE34BYNHGT56MI,KJU78.P/;LO90..............:- ...... \n0..639.=zwxsaq!\"crvfde#$bynhgt%&mi<kju'(>p?+lo)^281547/*......*= ..+.-.^\n0..639.=......[]......{}......_~..,...`\\../;..|@281547/*......:- ..+.-.^\n0..639.=........................................281547/*........ ..+.-.^\n........zwxsaq12crvfde34bynhgt56mi,kju78.p/;lo90..............:- ...... \n0..639.=ZWXSAQ!\"CRVFDE#$BYNHGT%&MI<KJU'(>P?+LO)^281547/*......*= ..+.-.^\n0..639.=......[]......{}......_~..,...`\\../;..|@281547/*......:- ..+.-.^\n0..639.=........................................281547/*........ ..+.-.^",
+        "format": "txt"
+      }
+    },
     "0029": {
       "BADUCK": {
         "items": [
@@ -1175,6 +1903,16 @@
       "p190x9",
       "p192x3",
       "p192x4"
+    ],
+    "0028": [
+      "p209x6"
+    ],
+    "0021": [
+      "left"
+    ],
+    "0022": [
+      "left",
+      "mid"
     ]
   },
   "mixed_prose_regions": {
@@ -1188,6 +1926,19 @@
       "p192x4",
       "p192x5",
       "p192x7"
+    ],
+    "0028": [
+      "p209x6"
+    ],
+    "0021": [
+      "left",
+      "mid",
+      "right"
+    ],
+    "0022": [
+      "left",
+      "mid",
+      "right"
     ]
   }
 }

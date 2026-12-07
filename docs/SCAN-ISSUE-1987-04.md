@@ -106,3 +106,17 @@ retain their fixed-column indentation. BADUCK follows the two columns
 of each page from 226 through 236 in one Pascal file. All 175 exports
 matched the generated reader text byte for byte. Eight mapped articles
 and the volume-wide review and browser clipboard check remain.
+
+The April 1987 logical-line pass covers all 24 articles with mapped
+code. In the MSX interpreter disassembly, indented semicolon rows
+continue comments beside a single instruction. Their joins preserve
+identifiers such as command_level and the compound line-printer. The
+checksum utility's BSAVE command wraps after the start address and
+continues with L$1B2 before RETURN. Both parameters now copy together.
+
+The keyboard ROM dump follows the three printed panels. Its address
+gap is explained by the page 207 caption specifying zero fill from
+$4410 through $47FF. The download preserves the printed address rows.
+The two-row spreadsheet macro decision remains uncertain. All 253
+exports matched their generated reader text, browser downloads and
+clipboard selections.
