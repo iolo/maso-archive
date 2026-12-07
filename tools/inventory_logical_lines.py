@@ -147,6 +147,20 @@ MOS6502_ROW = re.compile(
 )
 
 
+FIXED_FORM_START = re.compile(
+    r'^[ 0-9]{5} [ \t]*(?:'
+    r'(?:FORMAT|WRITE|READ|PRINT|DATA|DIMENSION|CALL|RETURN|END|STOP|CONTINUE|'
+    r'IF|DO|GOTO|PROGRAM|SUBROUTINE|FUNCTION|INTEGER|REAL|COMMON)\b|'
+    r'[A-Z][A-Z0-9]*[ \t]*=[ \t]*\S)', re.I)
+
+
+def fixed_form_statement_starts(text):
+    """Keep a break between two statement starts with a blank in column six."""
+    lines = text.splitlines()
+    return [i for i, (left, right) in enumerate(zip(lines, lines[1:]), 2)
+            if FIXED_FORM_START.match(left) and FIXED_FORM_START.match(right)]
+
+
 def fixed_form_continuations(text):
     """Keep column-six continuations of a recognized fixed-form statement."""
     rows = []
@@ -297,6 +311,9 @@ def reader_inventory(data, projection):
             if spans:
                 record['keep_addressed_rows'] = spans
             if target.suffix in ('.f', '.for'):
+                starts = fixed_form_statement_starts(listing['text'])
+                if starts:
+                    record['keep_before_fixed_form_statements'] = starts
                 continued = fixed_form_continuations(listing['text'])
                 if continued:
                     record['keep_before_fixed_form_rows'] = continued

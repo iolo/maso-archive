@@ -8364,3 +8364,13 @@ start even with the keyword attached to the variable. The reader audit
 added 447 Keep boundaries across 65 exports while preserving all prior
 numbered boundaries. All 660 compact FOR assignments examined already
 qualified under the existing rule.
+
+Collection fixed-form Fortran review, consecutive statements. All 43
+observed column-six continuation markers already had Keep decisions.
+The audit now also records the following row number when both rows
+have a blank in column six and a recognizable statement start. This
+establishes 792 additional boundaries in 33 exports across 13 volumes.
+October 1984 article 0019, square-root example, keeps the assignment
+to S, the WRITE and the labeled FORMAT on separate rows. The marker A
+in the next row continues that FORMAT. Checked that the two sets of
+boundary decisions are disjoint in the 7,742-export reader audit.
