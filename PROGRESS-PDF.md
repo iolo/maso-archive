@@ -8624,3 +8624,10 @@ break statement. Five member-access boundaries retain their Uncertain
 decisions. The bitmap example preserves the standalone copy comment
 inside the StretchDIBits argument list. All 322 July entries matched
 the collection reader after regeneration.
+
+July 1995 article 0037, exception report. Checked the section transitions
+against the mapped diagnostic region. Keep the starts of the AX register
+group, DS segment group and instruction-byte section. The indented error
+code may continue the exception heading, so its break remains Uncertain.
+All seven surviving boundaries have individual or span decisions and the
+earlier join inside SP=0232 is preserved. All 322 July entries matched.

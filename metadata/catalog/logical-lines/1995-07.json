@@ -1220,6 +1220,26 @@
             "decision": "Uncertain",
             "match": "Istrunction FF FF FF FF FF FF FF\nFF FF FF FF FF FF FF FF",
             "reason": "The unaddressed instruction bytes span two flush-left printed rows. The scan establishes the printed break but gives no terminal row boundary."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "Exception #6 at 9F69:FFC7\n error code:0000",
+            "reason": "The error code is indented beneath the exception address in the scan. Both belong to the diagnostic heading, and the terminal line width is unknown."
+          },
+          {
+            "decision": "Keep",
+            "match": " error code:0000\nAX=2424 BX=97A6 CX=005B",
+            "reason": "AX begins the register report at the left margin after the indented error-code field."
+          },
+          {
+            "decision": "Keep",
+            "match": " BP=44FE\nDS=87A6 ES=0144 SS=0144 SP=0232 Flags=7092",
+            "reason": "After the short BP field, DS returns to the left margin to begin the segment, stack and flags group."
+          },
+          {
+            "decision": "Keep",
+            "match": "DS=87A6 ES=0144 SS=0144 SP=0232 Flags=7092\nIstrunction FF FF FF FF FF FF FF",
+            "reason": "The instruction-byte label begins a distinct diagnostic section at the left margin after Flags."
           }
         ]
       }
