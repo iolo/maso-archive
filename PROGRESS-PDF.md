@@ -5500,3 +5500,11 @@ Figure 7 branches to line 10 to repeat the input. Listing 1 calls the
 subroutines at 10 and 20 and returns after each nested loop. Keep the
 unnumbered statement rows and the blank rows between routines. The
 September export drops one trailing blank after its last RETURN.
+
+October 1985 article 0005, piano program. The physical and logical
+indexes assign both LOCATE commands to line 1755. PDF page 163 shows
+the colon after SPC(20) at the end of the first printed row. The export
+uses that separator and joins the commands. Seven keyboard-diagram
+strings on lines 1320–1370 retain Uncertain breaks because the original
+spacing and border widths are unresolved. The October reader rebuild
+changed only line 1755 in the piano program.

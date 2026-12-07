@@ -720,6 +720,49 @@
             "match": "2480 IF TE<32 OR TE>225 THEN BE\nEP:GOTO 2450",
             "replacement": "2480 IF TE<32 OR TE>225 THEN BEEP:GOTO 2450"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "1320 LPRINT \"| | 도#|레#| | |파#|\n솔#|라#| |\"",
+            "reason": "The keyboard diagram spans the break within an LPRINT string. The archived keyboard labels and border bands do not establish exact display spacing."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "1330 LPRINT \"| | W | E | | | T\n| Y | U | |\"",
+            "reason": "The keyboard diagram spans the break within an LPRINT string. The archived keyboard labels and border bands do not establish exact display spacing."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "1340 LPRINT \"| ⟦keyboard-border band⟧ | ⟦keyboard-border band⟧\n⟦keyboard-border band continuation⟧ |\"",
+            "reason": "The keyboard diagram spans the break within an LPRINT string. The archived keyboard labels and border bands do not establish exact display spacing."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "1345 LPRINT \"| | | | |\n | | |\"",
+            "reason": "The keyboard diagram spans the break within an LPRINT string. The archived keyboard labels and border bands do not establish exact display spacing."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "1350 LPRINT \"| A | S | D | F |\nG | H | J |\"",
+            "reason": "The keyboard diagram spans the break within an LPRINT string. The archived keyboard labels and border bands do not establish exact display spacing."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "1360 LPRINT \"| 도 | 레| 미| 파| 솔\n | 라| 시|\"",
+            "reason": "The keyboard diagram spans the break within an LPRINT string. The archived keyboard labels and border bands do not establish exact display spacing."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "1370 LPRINT \"⟦keyboard-border band⟧\n⟦keyboard-border band continuation⟧\"",
+            "reason": "The keyboard diagram spans the break within an LPRINT string. The archived keyboard labels and border bands do not establish exact display spacing."
+          },
+          {
+            "decision": "Join",
+            "match": "1755 LOCATE 4,20:PRINT SPC(20);\nLOCATE 4,21:PRINT SPC(20)",
+            "replacement": "1755 LOCATE 4,20:PRINT SPC(20):LOCATE 4,21:PRINT SPC(20)",
+            "reason": "PDF page 163 shows a colon after SPC(20). Both LOCATE commands belong to 1755 in the physical and logical row indexes."
+          }
         ]
       },
       "player-program": {
