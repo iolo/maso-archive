@@ -225,6 +225,40 @@ def assembler_source(text, units):
     return '\n'.join(lines) + '\n'
 
 
+def indexed_fortran_source(text, corrections, block):
+    rows = [r for r in corrections['fortran_physical_row_index'] if r['block_id'] == block]
+    if [r['transcription_excerpt'] for r in rows] != text.splitlines():
+        raise ValueError(f'FORTRAN printout differs from indexed rows: {block}')
+    fields = {}
+    for index in ('fortran_field_index', 'fortran_depth_gutter_index', 'fortran_statement_label_index',
+                  'fortran_comment_marker_index', 'fortran_continuation_column_index'):
+        for field in corrections[index]:
+            if field['block_id'] == block:
+                key = (field['physical_source_row'], field.get('field', 'continuation'))
+                if key in fields:
+                    raise ValueError(f'Duplicate FORTRAN field: {key}')
+                fields[key] = field['transcription_excerpt']
+    output = []
+    for row in rows:
+        number = row['physical_source_row']
+        if fields[number, 'compiler-physical-row-ordinal'] != str(number):
+            raise ValueError(f'FORTRAN ordinal differs: {number}')
+        if (number, 'FORTRAN-comment-marker') in fields:
+            line = fields[number, 'FORTRAN-comment-marker'] + ' ' + fields[number, 'comment-text']
+        elif (number, 'continuation') in fields:
+            line = '     ' + fields[number, 'continuation'] + fields[number, 'continuation-statement-fragment']
+        elif (number, 'statement') in fields:
+            label = fields.get((number, 'FORTRAN-statement-label'), '')
+            line = label.rjust(5) + ' ' + fields[number, 'statement']
+        else:
+            gutter = fields.get((number, 'compiler-depth-gutter'), '')
+            if row['transcription_excerpt'].split() != (gutter + ' ' + str(number)).split():
+                raise ValueError(f'Unclassified FORTRAN row: {number}')
+            line = ''
+        output.append(line)
+    return '\n'.join(output) + '\n'
+
+
 def fixed_form_source(text, spec):
     header, *rows = text.splitlines()
     if header != spec['compiler_header'] or len(rows) != spec['compiler_rows']:
@@ -426,6 +460,9 @@ def export(plan, output, reader=None):
                     units = [u for u in corrections['logical_listing_line_index']
                              if u['listing_id'] == spec['assembler_group']]
                     text = assembler_source(text, units)
+                if spec.get('indexed_fortran'):
+                    block, = ids
+                    text = indexed_fortran_source(text, corrections, block)
                 if 'compiler_header' in spec:
                     text = fixed_form_source(text, spec)
                 extension = spec['format']

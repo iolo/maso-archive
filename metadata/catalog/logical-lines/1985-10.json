@@ -1,6 +1,73 @@
 {
   "volume": "1985-10",
   "articles": {
+    "0003": {
+      "worked-output": {
+        "blocks": [
+          "worked-output"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "basic-curfit": {
+        "blocks": [
+          "basic-curfit"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "fortran-a": {
+        "blocks": [
+          "fortran-a"
+        ],
+        "format": "f",
+        "joins": [],
+        "indexed_fortran": true
+      },
+      "basic-output-m2": {
+        "blocks": [
+          "basic-output-m2"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "basic-output-m3": {
+        "blocks": [
+          "basic-output-m3"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-output-m2": {
+        "blocks": [
+          "fortran-output-m2"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "fortran-output-m3": {
+        "blocks": [
+          "fortran-output-m3"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "polfit-basic-a": {
+        "blocks": [
+          "polfit-basic-a"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "fortran-polfit": {
+        "blocks": [
+          "fortran-polfit"
+        ],
+        "format": "f",
+        "joins": [],
+        "indexed_fortran": true
+      }
+    },
     "0004": {
       "null-basic": {
         "blocks": [
