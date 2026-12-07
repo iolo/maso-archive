@@ -15919,7 +15919,7 @@
       }
     },
     "0034": {
-      "pyramid-through-200": {
+      "pyramid-through-1120": {
         "anchor": "opening-variables",
         "format": "bas",
         "joins": [],
@@ -16103,6 +16103,434 @@
                   " "
                 ]
               }
+            ]
+          },
+          {
+            "region": "py227-code-left",
+            "segment": "opening",
+            "sha256": "390b526d3902cfeb25cfcd73a0ab4faa3157d5bb067cacab72e899103af501c9",
+            "lines": [
+              "210 LOCATE 13,2:PRINT \"GAME\"",
+              {
+                "rows": [
+                  "220 LOCATE 2,4:PRINT \" 선택 : Key",
+                  "board  Joy stick\""
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "230 LOCATE 10,6:PRINT \"< 점  수 >",
+                  "\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "240 LOCATE 5,7:PRINT \"♟ --------",
+                  "----- ?*10\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "250 LOCATE 5,8:PRINT \"♟ --------",
+                  "----- ?*20\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "260 LOCATE 5,9:PRINT \"♟ --------",
+                  "----- ?*30\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "270 LOCATE 5,10:PRINT \"▦ -------",
+                  "----- 층 * 판\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "280 LOCATE 5,11:PRINT \"▌ -------",
+                  "------- 산 소\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "290 LOCATE 5,12:PRINT \"✥ -------",
+                  "- 50 & JUMP\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "300 LOCATE 5,13:PRINT \"♩,♩ -----",
+                  "--- ◀+1,◀-1\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "310 OUT &H889,1:OUT &H894,1",
+              {
+                "rows": [
+                  "320 FOR I=1 TO 50:G$=INKEY$:IF G",
+                  "$=\"K\" OR G$=\"J\" THEN 360 ELSE NE",
+                  "XT"
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              "330 OUT &H889,0:OUT &H894,0",
+              {
+                "rows": [
+                  "340 FOR I=1 TO 50:G$=INKEY$:IF G",
+                  "$=\"K\" OR G$=\"J\" THEN 360 ELSE NE",
+                  "XT"
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              "350 GOTO 310",
+              {
+                "rows": [
+                  "360 PLAY \"A5\":ON PT GOTO 370,380",
+                  ",390"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "370 RESTORE 6070:GOTO 400",
+              "380 RESTORE 6230:GOTO 400",
+              "390 RESTORE 6390",
+              "400 FOR B=1 TO 29",
+              "410 READ RD$",
+              "420 FOR C=1 TO 14",
+              "430 LOCATE B,C",
+              {
+                "rows": [
+                  "440 A=VAL(MID$(RD$,C,1)):D(B,C)=",
+                  "A"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "450 ON A GOTO 470,480",
+              "460 PRINT \"█\":GOTO 490",
+              "470 PRINT \"▦\":GOTO 490",
+              "480 PRINT \" \":GOTO 490",
+              "490 NEXT",
+              "500 NEXT",
+              {
+                "rows": [
+                  "510 READ A,B:FOR Z=0 TO 3:OX(Z)=",
+                  "A:OY(Z)=B:NEXT:READ A,B:FOR Z=4",
+                  "TO 7:OX(Z)=A:OY(Z)=B:NEXT:FOR Z=",
+                  "8 TO 11:READ OX(Z),OY(Z):NEXT:RE",
+                  "AD OH"
+                ],
+                "separators": [
+                  "",
+                  " ",
+                  "",
+                  ""
+                ]
+              },
+              "520 RESTORE 990",
+              {
+                "rows": [
+                  "530 LOCATE OX(8),OY(8):PRINT \"♟\"",
+                  ":D(OX(8),OY(8))=-2"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "540 LOCATE OX(9),OY(9):PRINT \"♟\"",
+                  ":D(OX(9),OY(9))=-2"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "550 LOCATE OX(10),OY(10):PRINT \"",
+                  "♟\":D(OX(10),OY(10))=-2"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "560 LOCATE OX(11),OY(11):PRINT \"",
+                  "♟\":D(OX(11),OY(11))=-2"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "570 LOCATE 15,7:PRINT \"⚿\":D(15,7",
+                  ")=-2:KC=1"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "580 LOCATE 17,14:PRINT PA;\"판\";PT",
+                  ";\"층 \""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "590 LOCATE 29,OH:PRINT TR",
+              {
+                "rows": [
+                  "600 FOR Z=0 TO 11:X(Z)=OX(Z):Y(Z",
+                  ")=OY(Z):NEXT"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "610 G=29:H=OH:K=0:I=G:J=H",
+              "620 LOCATE G,H:PRINT \"◀\"",
+              "630 PLAY \"A5\":PLAY 2000",
+              {
+                "rows": [
+                  "640 LOCATE 13,0:PRINT \" 산소 \";US",
+                  "ING \"###%\";TT"
+                ],
+                "separators": [
+                  ""
+                ]
+              }
+            ]
+          },
+          {
+            "region": "py227-code-right",
+            "segment": "opening",
+            "sha256": "b26aa3f05ce3c32b543ff189baf536a751517ee9d7f8285c092ed10fbf9164b0",
+            "lines": [
+              "650 LOCATE 1,0:PRINT \" 점수\";YP",
+              "660 IF JU=1 THEN 690",
+              {
+                "rows": [
+                  "670 JU=INT(RND(1)*30)+1:IF JU<>1",
+                  "THEN 710"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "680 JX=INT(RND(1)*28)+2:JY=INT(R",
+                  "ND(1)*11)+2:IF D(JX,JY)<1 THEN 6",
+                  "80"
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              "690 IF JX=G AND JY=H THEN 1250",
+              "700 LOCATE JX,JY:PRINT \"✥\"",
+              "710 IF TB=1 OR TB=-1 THEN 740",
+              {
+                "rows": [
+                  "720 TB=INT(RND(1)*2000)+1:IF TB=",
+                  "1 THEN CR=140:GOTO 730 ELSE IF T",
+                  "B=1001 THEN CR=141:TB=-1:GOTO 73",
+                  "0 ELSE GOTO 790"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "730 BX=INT(RND(1)*28)+2:BY=INT(R",
+                  "ND(1)*11)+2:IF D(BX,BY)<1 THEN 7",
+                  "30"
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              "740 IF BX=G AND BY=H THEN 1680",
+              {
+                "rows": [
+                  "750 CP=CP+1:IF CP>50 THEN TB=0 L",
+                  "OCATE BX,BY ELSE GOTO 780"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "760 CP=D(BX,BY):BX=0:BY=0:IF CP=",
+                  "1 THEN PRINT \"▦\" ELSE IF CP=-2 T",
+                  "HEN PRINT \"◉\" ELSE PRINT \" \""
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              "770 CP=0:GOTO 790",
+              "780 LOCATE BX,BY:PRINT CHR$(CR)",
+              "790 ON AA GOSUB 1740,1910,2080",
+              "800 SWAP AA,BB:SWAP BB,CC",
+              "810 GOTO G$",
+              "820 LABEL \"J\"",
+              "830 CALL&HFF15:JS=PEEK(&HFF4B)",
+              {
+                "rows": [
+                  "840 ON JS GOTO 1380,1070,1010,11",
+                  "30,1190"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "850 IF INP(&H8000)=239 GOSUB 309",
+                  "0"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "860 GOTO 950",
+              "870 LABEL \"K\"",
+              "880 A$=INKEY$(0)",
+              "890 IF A$=\"D\" THEN 1010",
+              "900 IF A$=\"F\" THEN 1070",
+              "910 IF A$=\"J\" THEN 1130",
+              "920 IF A$=\"N\" THEN 1190",
+              "930 IF A$=\" \" THEN 1380",
+              {
+                "rows": [
+                  "940 IF INP(&H8000)=239 GOSUB 309",
+                  "0"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "950 READ B$:IF B$=\"END\" THEN RES",
+                  "TORE 990:READ B$"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "960 PLAY B$",
+              {
+                "rows": [
+                  "970 TT=TT-.5:IF TT<0 THEN BEEP 8",
+                  "3:GOTO 2430"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "980 GOTO 640",
+              {
+                "rows": [
+                  "990 DATA #C3,#C3,#D3,#F3,#C3,#C3",
+                  ",#D3,#F3,#D3,#D3,#F3,#G3,#D3,#D3",
+                  ",#F3,#G3,#C3,#C3,#D3,#F3,#C3,#C3",
+                  ",#D3,#F3,-#A3,-#A3,#C3,#D3,-#A3,",
+                  "-#A3,#C3,#D3,END"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              "1000 ' #### LEFT ##############",
+              "1010 K=0:LOCATE G,H:PRINT \" \"",
+              {
+                "rows": [
+                  "1020 G=G-1:IF D(G,H)=0THEN G=G+1",
+                  "ELSE IF D(G,H)=1 THEN 1720"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "1030 IF D(G,H)<0 THEN 2430",
+              {
+                "rows": [
+                  "1040 LOCATE G,H:PRINT \"◀\":IF(G=A",
+                  "AND H=B)ANDKC=0 THEN 2780"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "1050 GOTO 950",
+              "1060 ' #### RIGHT #############",
+              "1070 K=1:LOCATE G,H:PRINT \" \"",
+              {
+                "rows": [
+                  "1080 G=G+1:IF D(G,H)=0 THEN G=G-",
+                  "1ELSE IF D(G,H)=1 THEN 1720"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "1090 IF D(G,H)<0 THEN 2430",
+              "1100 LOCATE G,H:PRINT \"▶\"",
+              "1110 GOTO 950",
+              "1120 ' #### UP ################"
             ]
           }
         ]
