@@ -1374,73 +1374,157 @@
         "items": [
           "fig2-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "-D5C,7F\n005C 00 00 00                ...\n0060 00 00 00 00 00 00 00 00 ........\n0068 00 00 00 00 00 00 00 00 ........\n0070 00 00 00 00 00 00 00 00 ........\n0078 00 00 00 00 00 00 00 00 ........\n-G0",
+            "reason": "Each dump starts with a DDT command and each memory row has an address and byte fields. The 005C row ends before the separately addressed 0060 row."
+          }
+        ]
       },
       "fig3-1": {
         "items": [
           "fig3-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "-D5C,7F\n005C 00 54 45 53             .TES\n0060 54 31 30 30 20 44 44 54 T100 DDT\n0068 00 00 80 02 03 00 00 00 ........\n0070 00 00 00 00 00 00 00 00 ........\n0078 00 00 00 00 02 40 04 FB .....@..",
+            "reason": "Each dump starts with a DDT command and each memory row has an address and byte fields. The 005C row ends before the separately addressed 0060 row."
+          }
+        ]
       },
       "fig4-1": {
         "items": [
           "fig4-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "-D5C,7F\n005C FF FF FF FF             ....\n0060 FF FF FF FF FF FF FF FF ........\n0068 FF FF FF FF FF FF FF FF ........\n0070 FF FF FF FF FF FF FF FF ........\n0078 FF FF FF FF FF FF FF FF ........\n-ITESTPROG.TXT\n-D5C,7F\n005C 00 54 45 53             .TES\n0060 54 50 52 4F 47 54 58 54 TPROGTXT\n0068 00 FF FF FF FF FF FF FF ........\n0070 FF FF FF FF FF FF FF FF ........\n0078 FF FF FF FF 00 FF FF FF ........",
+            "reason": "Each dump starts with a DDT command and each memory row has an address and byte fields. The 005C row ends before the separately addressed 0060 row."
+          }
+        ]
       },
       "fig5-1": {
         "items": [
           "fig5-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0100 MVI  C,0F\n0102 LXI  D,005C\n0105 CALL 0005\n0108 MVI  C,02\n010A ADI  30\n010C MOV  E,A\n010D CALL 0005\n0110 RST  07",
+            "reason": "Each instruction occupies a separately addressed row, with the operands on the same row as the mnemonic."
+          }
+        ]
       },
       "session-1": {
         "items": [
           "session-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "-ITESTPROG.TXT\n-G100\n-3*0110",
+            "reason": "The filename command and G100 run command occupy separate prompt rows before the program result and breakpoint."
+          }
+        ]
       },
       "fig6-1": {
         "items": [
           "fig6-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "-A100\n0100 MVI  C,0F\n0102 LXI  D,005C\n0105 CALL 0005\n0108 MVI  C,14\n010A LXI  D,005C\n010D CALL 0005\n0110 RST  07",
+            "reason": "Each instruction occupies a separately addressed row, with the operands on the same row as the mnemonic."
+          }
+        ]
       },
       "fig7-1": {
         "items": [
           "fig7-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0080 4E 6F 77 20 69 73 20 74 Now is t\n0088 68 65 20 74 69 6D 65 20 he time \n0090 66 6F 72 20 61 6C 6C 20 for all \n0098 67 6F 6F 64 20 6D 65 6E good men\n00A0 20 74 6F 20 63 6F 6D 65  to come\n00A8 20 74 6F 20 74 68 65 20  to the \n00B0 61 69 64 20 6F 66 20 74 aid of t\n00B8 68 65 69 72 20 63 6F 75 heir cou\n00C0 6E 74 72 79 2E 0D 0A 00 ntry....\n00C8 00 00 00 00 00 00 00 00 ........\n00D0 00 00 00 00 00 00 00 00 ........\n00D8 00 00 00 00 00 00 00 00 ........\n00E0 00 00 00 00 00 00 00 00 ........\n00E8 00 00 00 00 00 00 00 00 ........\n00F0 00 00 00 00 00 00 00 C1 ........\n00F8 D6 9B D4 42 D4 44 00 FB ...B.D..",
+            "reason": "The addresses advance by eight per row. The character column continues across rows, but each fragment belongs beside the bytes at its own address."
+          }
+        ]
       },
       "fig8-1": {
         "items": [
           "fig8-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0100 MVI  C,1A\n0102 LXI  D,0400\n0105 CALL 0005",
+            "reason": "Each instruction occupies a separately addressed row, with the operands on the same row as the mnemonic."
+          }
+        ]
       },
       "fig9-1": {
         "items": [
           "fig9-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0100 MVI  C,0F\n0102 LXI  D,005C\n0105 CALL 0005\n0108 MVI  C,1A\n010A LXI  D,0400\n010D CALL 0005\n0110 MVI  C,14\n0112 LXI  D,005C\n0115 CALL 0005\n0118 RST  07",
+            "reason": "Each instruction occupies a separately addressed row, with the operands on the same row as the mnemonic."
+          }
+        ]
       },
       "fig10-1": {
         "items": [
           "fig10-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "-D400,47F\n0400 4E 6F 77 20 69 73 20 74 Now is t\n0408 68 65 20 74 69 6D 65 20 he time \n0410 66 6F 72 20 61 6C 6C 20 for all \n0418 67 6F 6F 64 20 6D 65 6E good men\n0420 20 74 6F 20 63 6F 6D 65  to come\n0428 20 74 6F 20 74 68 65 20  to the \n0430 61 69 64 20 6F 66 20 74 aid of t\n0438 68 65 69 72 20 63 6F 75 heir cou\n0440 6E 74 72 79 2E 0D 0A 00 ntry....\n0448 00 00 00 00 00 00 00 00 ........\n0450 00 00 00 00 00 00 00 00 ........\n0458 00 00 00 00 00 00 00 00 ........\n0460 00 00 00 00 00 00 00 00 ........\n0468 00 00 00 00 00 00 00 00 ........\n0470 00 00 00 00 00 00 00 00 ........\n0478 00 00 00 00 00 00 00 00 ........",
+            "reason": "The addresses advance by eight per row. The character column continues across rows, but each fragment belongs beside the bytes at its own address."
+          }
+        ]
       },
       "fig11-1": {
         "items": [
           "fig11-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0100 MVI  C,0F\n0102 LXI  D,005C\n0105 CALL 0005\n0108 MVI  C,02\n010A ADI  30\n010C MOV  E,A\n010D CALL 0005\n0110 MVI  C,1A\n0112 LXI  D,0400\n0115 CALL 0005\n0118 MVI  C,14\n011A LXI  D,005C\n011D CALL 0005\n0120 MVI  C,02\n0122 ADI  30\n0124 MOV  E,A\n0125 CALL 0005\n0128 RST  07",
+            "reason": "Each instruction occupies a separately addressed row, with the operands on the same row as the mnemonic."
+          }
+        ]
       },
       "fig12-1": {
         "items": [
           "fig12-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "-ISHORT.TXT\n-G100\n30*0128",
+            "reason": "The filename command and G100 run command occupy separate prompt rows before the program result and breakpoint."
+          }
+        ]
       }
     },
     "0033": {

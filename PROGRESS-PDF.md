@@ -6789,3 +6789,9 @@ June 1985 article 0026, page 48, HRCG prompts. The archived prompts
 region shows one count question on two rows. Its origin remains
 Uncertain. Keep the break after the response 1, where the program
 asks separately for the filename. All 26 June reader projections matched.
+
+July 1985 article 0032, figures 2–12 and the TESTPROG.TXT session.
+Keep the commands, responses and addressed instructions. In figures 7
+and 10 the ASCII text continues across dump rows, each of which starts
+eight addresses after its predecessor. All July reader article
+projections matched.
