@@ -9578,3 +9578,11 @@ Both print 080E on the final RTS. The Breakout examples keep Korean
 annotations with their instructions. In the main listing, the fused
 label/mnemonic readings ODDEVENSLDA and EVENODDSLDA each carry their
 own immediate operand. All 111 October exports matched the prior build.
+
+October 1984 articles 0015 and 0029, string assignment and editing
+figures. Recorded 56 Keep boundaries across nine exports. On page 211
+the DATA prompt precedes seven numbered statements, while the companion
+figure prints the same university name on eight separate rows. Checked
+the page 207 dump addresses in eight-byte steps and all 18 consecutive
+decimal addresses in the page 209 table. All 111 October exports
+matched the preceding build.

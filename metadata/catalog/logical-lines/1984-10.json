@@ -2971,7 +2971,8 @@
           "mid-example"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. The first assignment supplies the string used by MID$ in the second."
       },
       "apple-animation-1": {
         "anchor": "cap1",
@@ -7144,7 +7145,8 @@
         ],
         "notes": [
           "Displayed LIST transcript. The article identifies CTRL-J in line 1. Vertical displacement and indentation represent the printed display; the original control-byte count is uncertain."
-        ]
+        ],
+        "boundary_review": "Keep 5 internal breaks. The two numbered REM rows precede three blank display rows and the indented message."
       },
       "ph207-listing2": {
         "anchor": "opening-listing2-caption",
@@ -7204,7 +7206,8 @@
               "1 REM *******HIDDEN TECHNIQUE"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep 1 internal break. The displayed text precedes the numbered REM that contains it."
       },
       "ph207-listing4": {
         "anchor": "opening-listing4-caption",
@@ -7230,7 +7233,8 @@
               "0838- 55 45 00 00 00 FF FF FF"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep 11 internal breaks. The monitor entry and range command are separated by blank rows. The eight output addresses advance by eight bytes."
       },
       "ph207-memory-code": {
         "anchor": "opening-memory-explanation",
@@ -7261,7 +7265,8 @@
               "1234567"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep 1 internal break. The digits 1234567 form a separate guide row beneath the numbered REM example."
       },
       "ph209-figure4": {
         "anchor": "ending-figure4-caption",
@@ -7293,7 +7298,8 @@
               "2066  0"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep 17 internal breaks. Each decimal address from 2049 through 2066 has its own byte row. Character annotations share their corresponding address rows."
       },
       "ph209-figure5": {
         "anchor": "ending-figure5-caption",
@@ -7314,7 +7320,8 @@
               "0  REM KYUNG HEE UNIVERSITY"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep 6 internal breaks. The byte reports and blank separator distinguish the two displays of the REM statements."
       },
       "ph211-figure8": {
         "anchor": "ending-figure8-caption",
@@ -7359,7 +7366,8 @@
         ],
         "notes": [
           "A dot follows 40 in the output row for line 2. The source Listing 8 has no dot there; its identity as a typed character or print mark is uncertain."
-        ]
+        ],
+        "boundary_review": "Keep 7 internal breaks. The displayed DATA prompt precedes seven numbered program rows from 0 through 6."
       },
       "ph211-figure9": {
         "anchor": "ending-figure9-caption",
@@ -7381,7 +7389,8 @@
               "KYUNG HEE UNIVERSITY"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep 7 internal breaks. The screen contains eight separate repetitions of the university name."
       },
       "ph211-figure10": {
         "anchor": "ending-figure10-caption",
