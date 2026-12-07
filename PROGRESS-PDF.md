@@ -10097,3 +10097,9 @@ character editor listing on pages 225–227, the VDP utility on pages
 139–151, six shorter VDP examples and the two bell programs. Verified
 the restored statements against the archive indexes and compared the
 November reader exports byte for byte.
+
+November 1985 article 0008, screens on pages 179–181. Reviewed all
+eight screens. BASIC line 243 prints the two parts of the diskette
+instruction separately. Line 655 prints the final PASS04 sentence as
+one string, corroborated by listing 5. Joined its last two printed rows.
+Verified this one break was the only change to the November reader export.

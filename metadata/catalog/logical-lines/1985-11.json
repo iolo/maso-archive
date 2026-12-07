@@ -959,56 +959,69 @@
           "p179-screen1"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the displayed message boundaries. The title, byline and first numbered prompt occupy separate rows."
       },
       "p179-screen2": {
         "blocks": [
           "p179-screen2"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the displayed message boundaries. Each of prompts 2 through 5 requests a separate input."
       },
       "p180-screen3": {
         "blocks": [
           "p180-screen3"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the displayed message boundaries. Line 243 prints the diskette request and RETURN instruction separately."
       },
       "p180-screen4": {
         "blocks": [
           "p180-screen4"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the displayed message boundaries. Line 257 prints the processing and wait messages separately."
       },
       "p180-screen5": {
         "blocks": [
           "p180-screen5"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the displayed message boundaries. Line 426 prints the PASS01 status and surrounding messages separately."
       },
       "p180-screen6": {
         "blocks": [
           "p180-screen6"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the displayed message boundaries. Line 533 prints the PASS02 status and surrounding messages separately."
       },
       "p181-screen7": {
         "blocks": [
           "p181-screen7"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the displayed message boundaries. Line 625 prints the PASS03 status and surrounding messages separately."
       },
       "p181-screen8": {
         "blocks": [
           "p181-screen8"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [
+          {
+            "match": "and after few minutes, you'll get\nlist !",
+            "replacement": "and after few minutes, you'll get list !"
+          }
+        ],
+        "boundary_review": "Keep the first two message boundaries. Join the last two rows with one space. BASIC line 655 and the corresponding listing-5 print command both contain the entire final sentence in a single string."
       },
       "p181-screen9": {
         "blocks": [
