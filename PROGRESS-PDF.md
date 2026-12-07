@@ -7219,3 +7219,10 @@ The Korean and English versions give corresponding rows for the Logo
 procedure and its call. Both Forth versions put the closing semicolon
 on its own row before invoking the word. The catalog shows six
 separate file entries. All 22 September reader outputs matched.
+
+September 1987 article 0046, seven database program, schema, macro
+and console examples. Keep the two REPLACE commands on separate lines
+in TEST.PRG. Each keyboard macro ends with ENDDEF, and the schema
+numbers its five field rows. The separate FoxBASE note describes the
+file extension on the compile command. All 22 September reader outputs
+matched after regeneration.

@@ -1633,6 +1633,13 @@
           "                    <--- test 프로그램을 컴파일한다.",
           "                    <--- 컴파일한 프로그램을 링크시킨다.",
           "                         <--- 링크되어 완성된 프로그램을 실행시킨다."
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "C>db3c test\n\ndBIII/Compiler  Version 1.0a    May, 1985\nCopyright (C) 1985 WordTech Systems, Inc.  All Rights Reserved\n\nCompiling TEST.PRG\n   LINE 44\n   Constructing object file.... TEST.PRG compilation complete\n\ndBIII/Compiler 1.0a Compilation complete\n\nC>db3l test\n\ndBIII/Linker    Version 1.0      May, 1985\nCopyright (C) 1985 WordTech Systems, Inc.  All Rights Reserved\n\nPhase I\nLinking @TEST.PRG\n\nPhase II\nLinking Library : DB3PC.LIB\n\nC>test",
+            "reason": "DOS prompts separate compilation, linking and execution. Phase headings and compiler status messages each start their own console row."
+          }
         ]
       },
       "clipper-session": {
@@ -1644,6 +1651,13 @@
           "                 <--- test 프로그램을 컴파일한다.",
           "              <--- 컴파일한 프로그램을 링크시킨다.",
           "                         <--- 링크시킨 프로그램을 실행시킨다."
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "C>clipper test\nThe Clipper Compiler, Autumn '86\nCopyright (c) 1985, 1986 Nantucket Corp., All Rights Reserved.\n\nCompiling TEST.PRG\nCode Pass 1\nCode Pass 2\nCode size 480, Symbols 208, Constants 480\n\nC>plink86 fi test\n\nPLINK86plus ( Nantucket ) Version 2.21.\nCopyright (C) 1984, 1985, 1986 by Phoenix Technologies Ltd.,\nAll Rights Reserved.\n\nTEST.EXE (120 K)\n\nC>test",
+            "reason": "The compiler and linker banners, copyright notices, pass reports and DOS commands occupy separate console rows."
+          }
         ]
       },
       "config": {
@@ -1673,6 +1687,13 @@
         "format": "mac",
         "omit_rows": [
           "C>type clipper.mac           <--- 슈퍼키용 키 마크로 정의 화일"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "<BEGDEF><UP><CtrlE><ENDDEF>\n<BEGDEF><DN><CtrlX><ENDDEF>\n<BEGDEF><LFT><CtrlS><ENDDEF>\n<BEGDEF><RGT><CtrlD><ENDDEF>\n<BEGDEF><PGUP><CtrlR><ENDDEF>\n<BEGDEF><PGDN><CtrlC><ENDDEF>\n<BEGDEF><HOME><CtrlA><ENDDEF>\n<BEGDEF><END><CtrlF><ENDDEF>\n<BEGDEF><INS><CtrlV><ENDDEF>\n<BEGDEF><DEL><CtrlG><ENDDEF>",
+            "reason": "Each keyboard mapping starts with BEGDEF and ends with ENDDEF on its own row."
+          }
         ]
       },
       "runtest": {
@@ -1700,7 +1721,14 @@
         "items": [
           "debug"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "C>debug\n-a 100\n2461:0100 mov ax,f10b\n2461:0103 mov dl,08\n2461:0105 int 10\n2461:0107 int 20\n2461:0109\n-rcx\nCX 0000\n:10\n-nsetkey.com\n-w\nWriting 0010 bytes\n-q",
+            "reason": "DEBUG prompts, addressed instructions, register input and write status occupy distinct interaction rows."
+          }
+        ]
       },
       "notibm": {
         "items": [
@@ -1719,20 +1747,41 @@
         ],
         "omit_rows": [
           "                                  반드시 .prg를 붙여준다."
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "C>foxpcomp test.prg\n                                  반드시 .prg를 붙여준다.\nFoxBASE+ Compiler Rev 1.21  (c) 1986 Fox Software\nCompiling TEST.PRG contains 642 bytes and 11 names.\n\nC>foxplus test",
+            "reason": "The compiler invocation precedes its banner and report. The FOXPLUS command starts at a new DOS prompt. The separate note about the .prg extension annotates the invocation."
+          }
         ]
       },
       "dbf": {
         "items": [
           "dbf"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Structure for database: C:sample.dbf\nNumber of data records:       0\nDate of last update   : 08/10/87\nField  Field Name  Type       Width    Dec\n    1  NAME        Character     20\n    2  PHONE       Character     16\n    3  ZIP         Character      6\n    4  ADDR        Character     50\n    5  REM         Character     40\n** Total **                     133",
+            "reason": "The field numbers identify five distinct schema rows between the column headings and total width."
+          }
+        ]
       },
       "prg": {
         "items": [
           "prg"
         ],
         "format": "prg",
-        "basename": "TEST"
+        "basename": "TEST",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "* 프로그램 : TEST.PRG\n* 작 성 자 : 한 규 면\n* 작 성 일 : 87/08/05\n* 내    용 : 한글 입출력 테스트\nset talk off\nset bell off\nset safety off\nuse sample\nzap\ndo while .t.\n  clear\n  Mname=space(20)\n  Mphone=space(16)\n  Mzip=space(6)\n  Maddr=space(50)\n  @  3,5 say ' 이  름 : ' get Mname\n  @  5,5 say ' 전  화 : ' get Mphone\n  @  7,5 say '우편번호 : ' get Mzip\n  @  9,5 say ' 주  소 : ' get Maddr\n  @ 15,6 say '입력을 끝내려면 이름란에 <PgDn> 을 치십시오.'\n  read\n  if Mname=' '\n    exit\n  endif\n  @ 10,0\n  accept '     비  고 : ' to Mrem\n  append blank\n  replace name with Mname, phone with Mphone, zip with Mzip\n  replace addr with Maddr, rem with Mrem\nenddo\ngo top\n@ 19,0\nwait '     프린터를 준비하고 아무 키나 치십시오.' to anykey\nclear\ndo while .not. eof()\n  set print on\n  ?\n  ? ' 이  름 : ' + name\n  ? ' 전  화 : ' + phone\n  ? '우편번호 :' + zip\n  ? ' 주  소 : ' + addr\n  ? ' 비  고 : ' + rem\n  ?\n  set print off\n  skip\nenddo\nclose databases\n* End of program TEST.PRG",
+            "reason": "The header comments, field input commands and output expressions have separate rows. Each REPLACE begins a new command, and ENDDO closes each record-processing loop."
+          }
+        ]
       }
     }
   },
