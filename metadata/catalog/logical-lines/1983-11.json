@@ -7,7 +7,13 @@
           "segment-01-multiply-table"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [
+          {
+            "match": "DECREMENT ITERATION\n                                 COUNT",
+            "replacement": "DECREMENT ITERATION COUNT"
+          }
+        ],
+        "boundary_review": "Keep the column heading and each instruction on a separate row. COUNT completes the comment beside DEC A and has no instruction or label of its own."
       },
       "segment-01-basic-multiply-example": {
         "blocks": [
@@ -21,7 +27,8 @@
           "segment-01-machine-code-table"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the two header rows and all nine addressed instruction rows. The start of each instruction follows the object bytes on the preceding row."
       },
       "machine-dump": {
         "blocks": [
@@ -329,7 +336,16 @@
             "match": "90 Y1 = INT (R * SIN (RADIAN) +\n   .5)",
             "replacement": "90 Y1 = INT (R * SIN (RADIAN) + .5)"
           }
-        ]
+        ],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "110 NEXT ALPHA\n\n",
+            "replacement": "110 NEXT ALPHA\n",
+            "reason": "The numbered program ends on this statement. Remove the empty layout row after it."
+          }
+        ],
+        "boundary_review": "Keep all 10 boundaries between numbered statements from 10 through 110."
       },
       "r17-text": {
         "blocks": [
@@ -349,7 +365,16 @@
             "match": "90 Y1 = INT (R * SIN (RADIAN) +\n   .5)",
             "replacement": "90 Y1 = INT (R * SIN (RADIAN) + .5)"
           }
-        ]
+        ],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "180 NEXT ALPHA\n\n",
+            "replacement": "180 NEXT ALPHA\n",
+            "reason": "The numbered program ends on this statement. Remove the empty layout row after it."
+          }
+        ],
+        "boundary_review": "Keep all 17 boundaries between numbered statements from 10 through 180."
       },
       "r19-text": {
         "blocks": [
@@ -369,7 +394,16 @@
             "match": "100 HPLOT A + X0,B - Y0 TO A + X\n    1,B - Y1",
             "replacement": "100 HPLOT A + X0,B - Y0 TO A + X1,B - Y1"
           }
-        ]
+        ],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "120 NEXT X1\n\n",
+            "replacement": "120 NEXT X1\n",
+            "reason": "The numbered program ends on this statement. Remove the empty layout row after it."
+          }
+        ],
+        "boundary_review": "Keep all 11 boundaries between numbered statements from 10 through 120."
       },
       "r21-text": {
         "blocks": [
@@ -417,7 +451,16 @@
             "match": "180 IF - X1 > = Y1 THEN X1 = X\n    1 + 1: GOTO 80",
             "replacement": "180 IF - X1 > = Y1 THEN X1 = X1 + 1: GOTO 80"
           }
-        ]
+        ],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "180 IF - X1 > = Y1 THEN X1 = X1 + 1: GOTO 80\n\n",
+            "replacement": "180 IF - X1 > = Y1 THEN X1 = X1 + 1: GOTO 80\n",
+            "reason": "The numbered program ends on this statement. Remove the empty layout row after it."
+          }
+        ],
+        "boundary_review": "Keep all 17 boundaries between numbered statements from 10 through 180."
       },
       "r23-text": {
         "blocks": [
@@ -429,7 +472,16 @@
             "match": "210 IF ABS (XY) < ABS (PY) THEN\n    PHI = XY:X1 = X1 - 1",
             "replacement": "210 IF ABS (XY) < ABS (PY) THEN PHI = XY:X1 = X1 - 1"
           }
-        ]
+        ],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "220 IF X1 > = Y1 THEN 90\n\n",
+            "replacement": "220 IF X1 > = Y1 THEN 90\n",
+            "reason": "The numbered program ends on this statement. Remove the empty layout row after it."
+          }
+        ],
+        "boundary_review": "Keep all 21 boundaries between numbered statements from 10 through 220."
       }
     },
     "0017": {
@@ -8911,7 +8963,8 @@
             "match": "ord(z-\n                            ero)",
             "replacement": "ord(zero)"
           }
-        ]
+        ],
+        "boundary_review": "Keep all 38 breaks. Each constant and variable has its own declaration. The nested loops read digits, accumulate the result and adjust the scale on distinct statement rows, with BEGIN and END marking each block."
       },
       "for-template": {
         "blocks": [

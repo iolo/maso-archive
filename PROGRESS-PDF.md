@@ -9199,3 +9199,11 @@ Verified the disassembler dump including its unread cell at A618 and
 the checksummed dump starting at 3200. Recorded 539 Keep boundaries
 across the three exports. All 107 reader entries matched the preceding
 build after accounting for the robot dump's row order.
+
+November 1983 articles 0003, 0016 and 0029. The multiplication table's
+COUNT continues the comment beside DEC A. Joined it to DECREMENT
+ITERATION and retained each instruction row in both assembly tables.
+Removed one empty final row from each of five circle programs after
+checking every BASIC label. Kept the 76 breaks between those statements
+and 38 breaks in the Pascal conversion example. Compared all 107 reader
+entries with their previous text, accounting for the six layout changes.
