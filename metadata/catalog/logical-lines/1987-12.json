@@ -816,6 +816,11 @@
             "match": "Procedure PLOT (function F(x:read):\n                                      real;",
             "replacement": "Procedure PLOT (function F(x:read):real;",
             "reason": "The nested function result type completes the first parameter group. The next two rows start separate parameter groups."
+          },
+          {
+            "decision": "Keep",
+            "match": "Procedure PLOT (function F(x:read):real;\n                      ta, tb, mx, my:real;\n                      cx, cy, iter:integer);",
+            "reason": "The semicolons end parameter groups. Each following row introduces its own named parameters and type."
           }
         ]
       }

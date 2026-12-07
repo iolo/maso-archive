@@ -8992,3 +8992,10 @@ December 1987 articles 0001, 0021, 0022, 0024, 0027 and 0028.
 Checked the consecutive printed row numbers in 16 restored listings and
 recorded 2,586 Keep decisions. Numbered blank rows retain their place in
 the sequence. All 78 rebuilt reader entries matched the previous projection.
+
+December 1987 article 0021, PLOT procedure heading on page 194.
+Recorded Keep for the two breaks between Pascal parameter groups after
+the existing Join within the function result declaration. Replayed the
+four restored rows against the pinned reading and verified the three-line
+export. Article 0006's two addressed instruction sequences and article
+0038's numbered INPTEST source already have full Keep records.
