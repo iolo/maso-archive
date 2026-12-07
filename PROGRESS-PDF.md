@@ -6506,3 +6506,10 @@ FindFirst and FindNext repeat the same parameter alignment, padding
 loop and attribute test. The file-size routine places both ELSE
 clauses under their corresponding THEN. All 20 January reader
 article projections regenerated exactly.
+
+January 1987 article 0049, MSX Turbo Pascal font editor. The five
+panel interiors and their transitions account for all 350 breaks.
+Keep the annotated Z80 instruction rows and the two four-byte rows
+of the printer buffer. The hex4 expression groups the high byte's
+two digits on the first row and the low byte's two on the next.
+All 20 January reader article projections regenerated exactly.
