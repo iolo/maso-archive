@@ -706,7 +706,8 @@
           "prefix": "(?:(?=[A-F0-9]{4}[' ])[A-F0-9' ]{16}| {16}|(?=;))",
           "rows": 102,
           "keep_blank_rows": true
-        }
+        },
+        "boundary_review": "Keep the instruction, equate and comment boundaries and the nine blank rows. Branch labels mark distinct instructions and the final POP HL, RET and END occupy separate rows."
       },
       "machine2-1": {
         "items": [

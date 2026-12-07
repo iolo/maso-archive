@@ -13,7 +13,8 @@
           "prefix": "(?:[A-F0-9]{4}(?: (?:[A-F0-9]{2}){1,4}(?= |$))?)?",
           "rows": 27,
           "source_column": 18
-        }
+        },
+        "boundary_review": "Keep the restored row boundaries. The two slot equates, loop instructions and closing RET and END each occupy a source row."
       },
       "p61-c1-1": {
         "items": [
@@ -85,7 +86,8 @@
           "prefix": "(?:[A-F0-9]{4}(?: (?:[A-F0-9]{2}){1,4}(?= |$))?)?",
           "rows": 24,
           "source_column": 17
-        }
+        },
+        "boundary_review": "Keep the restored row boundaries. CHGET and CHPUT have separate equates and separate CALL instructions. Comment rows carry their own semicolon."
       },
       "p67-c1-1": {
         "items": [
@@ -96,7 +98,8 @@
           "prefix": "(?:[A-F0-9]{4}(?: (?:[A-F0-9]{2}){1,4}(?= |$))?)?",
           "rows": 33,
           "source_column": 17
-        }
+        },
+        "boundary_review": "Keep the restored row boundaries. Each BIOS definition and PSG instruction is complete on its row. Standalone explanatory comments start with semicolons."
       },
       "p69-c1-1": {
         "items": [
@@ -106,7 +109,8 @@
         "scan_assembly_columns": {
           "prefix": "(?:[A-F0-9]{4}(?: (?:[A-F0-9]{2}){1,4}(?= |$))? *)?",
           "rows": 132
-        }
+        },
+        "boundary_review": "Keep the restored row boundaries. Each BIOS equate and loop instruction occupies a source row. Repeated DEFB directives introduce separate data rows before END."
       },
       "p72-c1-1": {
         "items": [
@@ -1092,7 +1096,8 @@
         "scan_assembly_columns": {
           "prefix": "[0-9A-F]{4} +",
           "rows": 13
-        }
+        },
+        "boundary_review": "Keep each addressed instruction on its own row. The listing opens with MVI C,1A, uses distinct CALL 5 instructions and ends with RST 7."
       },
       "list1-1-prompt": {
         "items": [
@@ -1165,7 +1170,8 @@
         "scan_assembly_columns": {
           "prefix": "[0-9A-F]{4} +",
           "rows": 14
-        }
+        },
+        "boundary_review": "Keep each addressed instruction on its own row. The listing opens with MVI C,1A, uses distinct CALL 5 instructions and ends with RST 7."
       },
       "list2-1-prompt": {
         "items": [
@@ -1212,7 +1218,8 @@
         "scan_assembly_columns": {
           "prefix": "[0-9A-F]{4} +",
           "rows": 17
-        }
+        },
+        "boundary_review": "Keep each addressed instruction on its own row. The listing opens with MVI C,1A, uses distinct CALL 5 instructions and ends with RST 7."
       },
       "list3-1-prompt": {
         "items": [
@@ -1246,7 +1253,8 @@
         "scan_assembly_columns": {
           "prefix": "[0-9A-F]{4} +",
           "rows": 17
-        }
+        },
+        "boundary_review": "Keep each addressed instruction on its own row. The listing opens with MVI C,1A, uses distinct CALL 5 instructions and ends with RST 7."
       },
       "list4-1-prompt": {
         "items": [

@@ -10059,3 +10059,10 @@ variable increments and 196 additional object-code rows between them.
 In September, nine listings have 1,909 numbered source rows. The listing
 beginning on page 137 accounts for all 19 object-code continuations.
 Both reader exports matched their respective pre-review builds.
+
+August 1985 articles 0001 and 0008. Reviewed four BIOS examples and
+four addressed instruction listings using restored source. The PSG
+comments, repeated DEFB directives and individual CALL 5 instructions
+have distinct row starts. September 1985 article 0009. Reviewed the
+RAM example, including its nine blank rows. Both reader exports matched
+the preceding builds.
