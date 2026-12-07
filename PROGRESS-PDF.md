@@ -6766,3 +6766,9 @@ when it switches from character input to hexadecimal output. On
 page 72 the independent line number on 280 PRINT establishes the
 break after the unmatched parenthesis in line 270. All 21 May
 reader article projections matched.
+
+June 1985 articles 0032, 0038 and 0039, nine compiler, drawing
+program and editor listings. Keep the separate compiler option rows,
+drive-prefixed directory output, menu entries and numbered search
+results. Each FILE response repeats separate used and remaining byte
+counts. All June reader article projections matched.

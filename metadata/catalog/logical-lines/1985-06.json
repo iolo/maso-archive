@@ -1072,18 +1072,39 @@
         "format": "txt",
         "items": [
           "options-1"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A: Analysis Trace\nB: Built-In Subroutine Trace\nC: Code Trace Only\nD: Disk Print\nE: Expression Optimizer Trace\nF: Full Compiler Stack Size (2K)\nI: Interlist Source and Code\nK: Kill Parm and %include Listing\nL: List Source Program\nM: Memory Map\nN: Nesting Level Display\nO: Object Code Off\nP: Page Mode Print\nQ: Quick Compile, Optimizer Off\nR: Restart 7 for Sign Extension\nS: Symbol Table List\nT: Trace Optimizer Actions\nV: Verify Intermediate File\nW: Wait Between Passes\nX: Compiler Extensions\nZ: Parameter Summary",
+            "reason": "Each compiler option begins with a distinct letter and names one setting."
+          }
         ]
       },
       "compile-screen-1": {
         "format": "txt",
         "items": [
           "compile-screen-1"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "PL/I-80 V1.3  COMPILATION OF: JULIAN\n\n    NO ERROR(S) IN PASS 1\n    NO ERROR(S) IN PASS 2\n\nCODE SIZE = 0129\nDATA AREA = 001F\nFREE SYMS = 332B\nEND  COMPILATION\n\nA>",
+            "reason": "Separate pass reports, size fields and end-of-compilation message precede the returning drive prompt."
+          }
         ]
       },
       "link-screen-1": {
         "format": "txt",
         "items": [
           "link-screen-1"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>\nB>link on\nLINK 1.3\n\nPLILIB   R@ST   ADD      0100    /SYSIN/  1AC0    /SYSPRI/ 1AE5\n\nABSOLUTE     0000\nCODE SIZE    1967 (0100-1A66)\nDATA SIZE    01EF (1B3B-1D29)\nCOMMON SIZE  00D4 (1A67-1B3A)\nUSE FACTOR     5F\n\nB>",
+            "reason": "The invocation, linker version, symbol row and individually labeled size fields form separate terminal rows."
+          }
         ]
       },
       "assembler-1": {
@@ -1116,6 +1137,13 @@
         "format": "txt",
         "items": [
           "directory-a-1"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A>dir\nA: NET      PLI : NETASM   PLI : PLANT1   EMP : PLANT1   KEY\nA: PLANT2   EMP : PLIDIO   ASM : POLY     PLI : RANDOM   PLI\nA: RECORD   DCL : REPORT   PLI : RETRIEVE PLI : REV      PLI\nA: REVERT   PLI : SELECT   PLI : TEST     PLI : TITLE    PLI\nA: UPDATE   PLI : WAGE     PLI\nA>dir\nA: ACK      PLI : ACKTST   PLI : ALLTST   PLI : ANNUITY  PLI\nA: CALL     PLI : CHESS    PLI : COPY     PLI : COPYLPT  PLI\nA: CREATE   PLI : DEPREC   PLI : DFACT    PLI : DIOCALLS PLI\nA: DIOCOPY  PLI : DIOMOD   DCL : DIORAND  PLI : DIV2     ASM\nA: DPOLY    PLI : DTEST    PLI : DUMP     PLI : DUMP2    PLI\nA: ENTER    PLI : EPOLY    PLI : EXPR1    PLI : EXPR2    PLI\nA: FCB      DCL : FDIV2    ASM : FDTEST   PLI : FIB      PLI\nA: FSCAN    PLI : GOTO     PLI : GRADE    PLI : INVERT1  PLI\nA: INVERT2  PLI : KEYFILE  PLI : LOAN1    PLI : LOAN2    PLI\nA: MACASM   PLI : MATSIZE  LIB\nA>",
+            "reason": "Each directory output row repeats the drive prefix and groups complete filenames and extensions between drive prompts."
+          }
         ]
       }
     },
@@ -1407,13 +1435,27 @@
         "items": [
           "menu-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "PLOT\nLINE\nCIRCLE\nB O X\nLOAD\nSAVE\nMERGE\nINVERSE\nHCOPY\nB A R\nBACK G.\nPG. CH.\nCATALOG\nLETTERS\nQUIT",
+            "reason": "Each row names one drawing or file operation, from PLOT to QUIT."
+          }
+        ]
       },
       "directory-1": {
         "items": [
           "directory-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "*A 003 DRAWER.STARTER\n*A 025 DRAWER II\n*B 002 DRAWER.SUB\n*B 018 DRAWER.SHAPES",
+            "reason": "Each catalog entry starts with its own file type and sector count before the filename."
+          }
+        ]
       },
       "starter-a-1": {
         "items": [
@@ -1563,18 +1605,39 @@
         "format": "txt",
         "items": [
           "find-example-1"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": ":F.LOOP.\n   9 LOOP    LDA  WORD,Y\n  13         BNE  LOOP\n:F%WORD%\n   9 LOOP    LDA  WORD,Y\n  15 WORD    ASC  \"MICRO   SOFTWARE\"",
+            "reason": "Each search command precedes its own numbered matching source rows."
+          }
         ]
       },
       "change-example-1": {
         "format": "txt",
         "items": [
           "change-example-1"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": ":C.WORD.TITLE.\nALL OR SOME?(A/S)?\n   9 LOOP    LDA  TITLE,Y\n  15 TITLE   ASC  \"MICRO   SOFTWARE\"",
+            "reason": "The replacement command and confirmation prompt precede two separately numbered changed source rows."
+          }
         ]
       },
       "file-example-1": {
         "format": "txt",
         "items": [
           "file-example-1"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": ":FILE\n\n  ,D1,S6\n  227 BYTES USED\n29981 BYTES REMAINING\n\n:SAVE TEST\n\n:FILE\n\n TEST,D1,S6\n  227 BYTES USED\n29981 BYTES REMAINING\n\n:NEW\n\n:FILE\n\n TEST,D1,S6\n    0 BYTES USED\n30208 BYTES REMAINING\n\n:LOAD TEST\n\nEND OF DATA\n\n:FILE\n\n TEST,D1,S6\n  227 BYTES USED\n29981 BYTES REMAINING",
+            "reason": "Each FILE response repeats the disk identification, bytes used and bytes remaining on separate rows. Blank rows separate the editor commands from their responses."
+          }
         ]
       },
       "tabs-example-b-1-commands-1": {
