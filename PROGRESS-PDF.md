@@ -5059,3 +5059,10 @@ the right column reads BD at 15D4 and 15D9, where character recognition
 suggested 8D. All 453 exported row addresses are in order. The two
 column boundaries and the page turn from page 226 are Keep. Pages
 228–231 remain open.
+
+Page 228 adds three more panels of 53 rows each. Visual comparison
+resolves the byte at 1880 as FD and the address pair at 1A3A–1A3B as
+B0 0D. The print also reads 00 00 before 38 0D at the end of row 1A20;
+that zero pair is retained. The page turn and both column boundaries
+are Keep. The twelve-panel export now covers 0800 through 1B1F in 612
+addressed rows. Pages 229–231 remain open.
