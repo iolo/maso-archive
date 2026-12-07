@@ -5292,3 +5292,12 @@ after printf and ends at “report”. The next begins “on similar-sounding
 words” and supplies the escaped newline and closing quote. A single
 word space joins the two fragments after the printed ordinals are
 checked. See the [original listing](archive/pdf/1995-03/restoration/whole-issue/articles/0017/article.json).
+
+December 1992 article 0026, AUTO-PATH listings 2–4. Keep six explicit
+backslash continuations across two usage strings, three conditions,
+and the PRINTFLOGO macro. Listing 2's strstr argument has a different
+case on printed page 369. Row 202 visibly ends with two backslashes,
+and argv_del continues below without another ordinal. The argument
+belongs to the same call, but how to represent the doubled backslash
+in logical source remains Uncertain. Preserve both glyphs and the break.
+See the [article evidence](archive/pdf/1992-12/restoration/whole-issue/articles/0026/article.json).

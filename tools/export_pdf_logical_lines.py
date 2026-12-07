@@ -791,7 +791,7 @@ def export(plan, output, reader=None):
                     rows[index] = rows[index][len(prefix):]
                     text = ''.join(rows)
                 text = apply_joins(text, spec, group)
-                if 'annotation_suffixes' in spec or 'omit_rows' in spec:
+                if any(field in spec for field in ('annotation_suffixes', 'omit_rows', 'boundaries')):
                     text = logical_text([{'text': text}], spec)
                 if 'scan_assembly_columns' in spec:
                     layout = spec['scan_assembly_columns']

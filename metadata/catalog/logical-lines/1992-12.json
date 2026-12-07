@@ -1722,6 +1722,23 @@
             "match": "AUTOEXEC.BAT\nTypeing",
             "replacement": "AUTOEXEC.BAT Typeing"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "    printf (\"\\n\\t/-     :Current Directory Environment \\\nPath the Delete\"):",
+            "reason": "The trailing backslash explicitly continues the C source line."
+          },
+          {
+            "decision": "Keep",
+            "match": "    printf (\"\\n\\t/-direc name  :Directory name Environment \\\nPath the Delete\"):",
+            "reason": "The trailing backslash explicitly continues the C source line."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "        if ((comp = (char *)strstr(mptr->env[mptr->env_path], \\\\\nargv_del)) == NULL)",
+            "reason": "The restored text has two trailing backslashes before the next argument. The intended spelling is unresolved."
+          }
         ]
       },
       "listing3": {
@@ -1739,7 +1756,24 @@
           "b-p370-listing3-code-c4"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "            if ((i <= 4) && ((peekb (segment, offset++)) \\\n                == (*coms++)))",
+            "reason": "The trailing backslash explicitly continues the C source line."
+          },
+          {
+            "decision": "Keep",
+            "match": "    while ((ask = toupper(getkey())), (ask != 'Y') && \\\n        (ask != 'N') && (ask != ESC))",
+            "reason": "The trailing backslash explicitly continues the C source line."
+          },
+          {
+            "decision": "Keep",
+            "match": "    if (((ffblk.ff_attrib & FA_DIREC) == FA_DIREC) \\\n        && (ffblk.ff_name[0] != '.'))",
+            "reason": "The trailing backslash explicitly continues the C source line."
+          }
+        ]
       },
       "listing4": {
         "blocks": [
@@ -1749,7 +1783,14 @@
           "b-p371-listing4-code-b2"
         ],
         "format": "h",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#define PRINTFLOGO printf(\"\\nAUTO-PATH Version 1.0 \\\nCopyright (c) 1992.2-5 Sun Way System (Co) Jung hee tae\")",
+            "reason": "The trailing backslash explicitly continues the C source line."
+          }
+        ]
       }
     },
     "0029": {
