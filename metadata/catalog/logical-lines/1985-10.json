@@ -472,6 +472,180 @@
         "joins": []
       }
     },
+    "0013": {
+      "basic": {
+        "blocks": [
+          "basic"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "120 REM\n",
+            "replacement": "120 REM"
+          },
+          {
+            "match": "120 REM\n- LOAD M.L.E -",
+            "replacement": "120 REM - LOAD M.L.E -"
+          },
+          {
+            "match": "130 FOR I = 16384 TO 16389: READ A:AX = PEEK (\n    I): IF A < > AX THEN 170",
+            "replacement": "130 FOR I = 16384 TO 16389: READ A:AX = PEEK (I): IF A < > AX THEN 170"
+          },
+          {
+            "match": "170 POKE 60,0: POKE 61,64: POKE 62,255: POKE 63\n    ,74",
+            "replacement": "170 POKE 60,0: POKE 61,64: POKE 62,255: POKE 63,74"
+          },
+          {
+            "match": "180 HOME : VTAB 8: HTAB 10: INVERSE : PRINT \" <\n    < M.L.E. LOAD >> \": NORMAL",
+            "replacement": "180 HOME : VTAB 8: HTAB 10: INVERSE : PRINT \" << M.L.E. LOAD >> \": NORMAL"
+          },
+          {
+            "match": "190 VTAB 12: PRINT \"  INSERT M.L.E. TAPE.\": PRINT\n    : PRINT \" PUSH <PLAY> ON TAPE RECODER\": PRINT",
+            "replacement": "190 VTAB 12: PRINT \"  INSERT M.L.E. TAPE.\": PRINT : PRINT \" PUSH <PLAY> ON TAPE RECODER\": PRINT"
+          },
+          {
+            "match": "190 VTAB 12: PRINT \"  INSERT M.L.E. TAPE.\": PRINT : PRINT \" PUSH <PLAY> ON TAPE RECODER\": PRINT\n    : PRINT \"   AND PRESS ANY KEY.\"",
+            "replacement": "190 VTAB 12: PRINT \"  INSERT M.L.E. TAPE.\": PRINT : PRINT \" PUSH <PLAY> ON TAPE RECODER\": PRINT : PRINT \"   AND PRESS ANY KEY.\""
+          },
+          {
+            "match": "210 REM\n",
+            "replacement": "210 REM"
+          },
+          {
+            "match": "210 REM\n- SET UP PATCHES -",
+            "replacement": "210 REM - SET UP PATCHES -"
+          },
+          {
+            "match": "220 A$ = \"300:A6 3C A4 3D 4C 40 F9 A6 3E A4 3F 4\n    C 40 F9 N 430E:20 DC 49 N 49DC:CE 72 43 A0 0",
+            "replacement": "220 A$ = \"300:A6 3C A4 3D 4C 40 F9 A6 3E A4 3F 4C 40 F9 N 430E:20 DC 49 N 49DC:CE 72 43 A0 0"
+          },
+          {
+            "match": "220 A$ = \"300:A6 3C A4 3D 4C 40 F9 A6 3E A4 3F 4C 40 F9 N 430E:20 DC 49 N 49DC:CE 72 43 A0 0\n    9 20 E4 FB AD 30 C0 60 N D823G\"",
+            "replacement": "220 A$ = \"300:A6 3C A4 3D 4C 40 F9 A6 3E A4 3F 4C 40 F9 N 430E:20 DC 49 N 49DC:CE 72 43 A0 09 20 E4 FB AD 30 C0 60 N D823G\""
+          },
+          {
+            "match": "230 FOR I = 1 TO LEN (A$): POKE 511 + I, ASC (\n    MID$ (A$,I,1)) + 128: NEXT : POKE 72,0: CALL",
+            "replacement": "230 FOR I = 1 TO LEN (A$): POKE 511 + I, ASC (MID$ (A$,I,1)) + 128: NEXT : POKE 72,0: CALL"
+          },
+          {
+            "match": "230 FOR I = 1 TO LEN (A$): POKE 511 + I, ASC (MID$ (A$,I,1)) + 128: NEXT : POKE 72,0: CALL\n    - 144",
+            "replacement": "230 FOR I = 1 TO LEN (A$): POKE 511 + I, ASC (MID$ (A$,I,1)) + 128: NEXT : POKE 72,0: CALL - 144"
+          },
+          {
+            "match": "240 REM\n",
+            "replacement": "240 REM"
+          },
+          {
+            "match": "240 REM\n- CALL M.L.E. -",
+            "replacement": "240 REM - CALL M.L.E. -"
+          },
+          {
+            "match": "280 REM\n",
+            "replacement": "280 REM"
+          },
+          {
+            "match": "280 REM\n- SAVE ROUTINE -",
+            "replacement": "280 REM - SAVE ROUTINE -"
+          },
+          {
+            "match": "300 BA = PEEK (17264) + 256 * PEEK (17265):H1 =\n    INT (BA / 256):L1 = BA - H1 * 256",
+            "replacement": "300 BA = PEEK (17264) + 256 * PEEK (17265):H1 = INT (BA / 256):L1 = BA - H1 * 256"
+          },
+          {
+            "match": "310 EA = BA + LO - 1:H2 = INT (EA / 256):L2 = E\n    A - H2 * 256",
+            "replacement": "310 EA = BA + LO - 1:H2 = INT (EA / 256):L2 = EA - H2 * 256"
+          },
+          {
+            "match": "320 POKE 60,L1: POKE 61,H1: POKE 62,L2: POKE 63\n    ,H2",
+            "replacement": "320 POKE 60,L1: POKE 61,H1: POKE 62,L2: POKE 63,H2"
+          },
+          {
+            "match": "330 HOME : VTAB 8: HTAB 14: INVERSE : PRINT \" <\n    < SAVE >> \": NORMAL",
+            "replacement": "330 HOME : VTAB 8: HTAB 14: INVERSE : PRINT \" << SAVE >> \": NORMAL"
+          },
+          {
+            "match": "340 VTAB 12: PRINT \"PUSH <REC>&<PLAY> ON TAPE R\n    ECODER.\"",
+            "replacement": "340 VTAB 12: PRINT \"PUSH <REC>&<PLAY> ON TAPE RECODER.\""
+          },
+          {
+            "match": "360 PRINT : PRINT \"  ( PRESS 'N' TO MENU. )\": GET\n    A$: IF A$ = \"N\" THEN 250",
+            "replacement": "360 PRINT : PRINT \"  ( PRESS 'N' TO MENU. )\": GET A$: IF A$ = \"N\" THEN 250"
+          },
+          {
+            "match": "370 HOME : VTAB 8: HTAB 14: INVERSE : PRINT \" <\n    < SAVE >> \": NORMAL",
+            "replacement": "370 HOME : VTAB 8: HTAB 14: INVERSE : PRINT \" << SAVE >> \": NORMAL"
+          },
+          {
+            "match": "380 VTAB 12: PRINT TAB( 11);\"- START ADD. $\";:\n    CALL 768",
+            "replacement": "380 VTAB 12: PRINT TAB( 11);\"- START ADD. $\";: CALL 768"
+          },
+          {
+            "match": "390 PRINT : PRINT : PRINT TAB( 11);\"- END  AD\n    D. $\";: CALL 775",
+            "replacement": "390 PRINT : PRINT : PRINT TAB( 11);\"- END  ADD. $\";: CALL 775"
+          },
+          {
+            "match": "400 ES = 20480 + LO:H3 = INT (ES / 256):L3 = ES\n    - H3 * 256: POKE 60,0: POKE 61,80: POKE 62,",
+            "replacement": "400 ES = 20480 + LO:H3 = INT (ES / 256):L3 = ES - H3 * 256: POKE 60,0: POKE 61,80: POKE 62,"
+          },
+          {
+            "match": "400 ES = 20480 + LO:H3 = INT (ES / 256):L3 = ES - H3 * 256: POKE 60,0: POKE 61,80: POKE 62,\n    L3: POKE 63,H3",
+            "replacement": "400 ES = 20480 + LO:H3 = INT (ES / 256):L3 = ES - H3 * 256: POKE 60,0: POKE 61,80: POKE 62,L3: POKE 63,H3"
+          },
+          {
+            "match": "420 REM\n",
+            "replacement": "420 REM"
+          },
+          {
+            "match": "420 REM\n- LOAD ROUTINE -",
+            "replacement": "420 REM - LOAD ROUTINE -"
+          },
+          {
+            "match": "430 HOME : VTAB 8: HTAB 14: INVERSE : PRINT \" <\n    < LOAD >> \": NORMAL",
+            "replacement": "430 HOME : VTAB 8: HTAB 14: INVERSE : PRINT \" << LOAD >> \": NORMAL"
+          },
+          {
+            "match": "440 VTAB 12: PRINT TAB( 11);\"- START ADD. $\";:\n    GOSUB 600:HA = HP",
+            "replacement": "440 VTAB 12: PRINT TAB( 11);\"- START ADD. $\";: GOSUB 600:HA = HP"
+          },
+          {
+            "match": "450 PRINT : PRINT : PRINT TAB( 11);\"- END  AD\n    D. $\";: GOSUB 600:HB = HP",
+            "replacement": "450 PRINT : PRINT : PRINT TAB( 11);\"- END  ADD. $\";: GOSUB 600:HB = HP"
+          },
+          {
+            "match": "460 LN = HB - HA + 1:LH = INT (LN / 256):LL = L\n    N - LH * 256",
+            "replacement": "460 LN = HB - HA + 1:LH = INT (LN / 256):LL = LN - LH * 256"
+          },
+          {
+            "match": "490 ES = 20480 + LN:H3 = INT (ES / 256):L3 = ES\n    - H3 * 256",
+            "replacement": "490 ES = 20480 + LN:H3 = INT (ES / 256):L3 = ES - H3 * 256"
+          },
+          {
+            "match": "500 POKE 60,0: POKE 61,80: POKE 62,L3: POKE 63,\n    H3",
+            "replacement": "500 POKE 60,0: POKE 61,80: POKE 62,L3: POKE 63,H3"
+          },
+          {
+            "match": "510 PRINT : PRINT : PRINT TAB( 6);\"PUSH <PLAY>\n    ON TAPE RECODER.\"",
+            "replacement": "510 PRINT : PRINT : PRINT TAB( 6);\"PUSH <PLAY> ON TAPE RECODER.\""
+          },
+          {
+            "match": "530 PRINT : PRINT TAB( 8);\"( PRESS 'N' TO MENU\n    . )\"",
+            "replacement": "530 PRINT : PRINT TAB( 8);\"( PRESS 'N' TO MENU. )\""
+          },
+          {
+            "match": "570 JP = PEEK (16374) + 256 * PEEK (16375): CALL\n    JP",
+            "replacement": "570 JP = PEEK (16374) + 256 * PEEK (16375): CALL JP"
+          },
+          {
+            "match": "600 REM\n- 16 --> 10 -",
+            "replacement": "600 REM - 16 --> 10 -"
+          },
+          {
+            "match": "670 IF A > 15 OR A < 0 THEN PRINT CHR$ (7);: POKE\n    36,( PEEK (36) - 1): GOTO 630",
+            "replacement": "670 IF A > 15 OR A < 0 THEN PRINT CHR$ (7);: POKE 36,( PEEK (36) - 1): GOTO 630"
+          }
+        ]
+      }
+    },
     "0014": {
       "like-baseball": {
         "blocks": [
@@ -949,6 +1123,43 @@
       "interrupt-session": {
         "blocks": [
           "interrupt-session"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0018": {
+      "clear-example": {
+        "blocks": [
+          "clear-example"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "bload-example": {
+        "blocks": [
+          "bload-example"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "demo-program": {
+        "blocks": [
+          "demo-program"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "hex-dump": {
+        "blocks": [
+          "hex-dump"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "assembly-source": {
+        "blocks": [
+          "assembly-source"
         ],
         "format": "txt",
         "joins": []
