@@ -352,6 +352,26 @@ def reader_inventory(data, projection):
                     decision = decisions.get(pair)
                     if decision and counts[pair] == recipe_counts[pair] == 1:
                         reviewed.append(dict(before_row=row, decision=decision))
+                layout = recipe.get('scan_assembly_columns', {})
+                if layout.get('first') == 1 and layout.get('rows') == len(lines):
+                    prefix = re.compile(layout['prefix'])
+                    for index, boundary in enumerate(recipe['boundaries']):
+                        if boundary.get('decision') not in ('Keep', 'Uncertain'):
+                            continue
+                        printed = boundary['match'].split('\n')
+                        if len(printed) != 2 or 'ordinal' not in prefix.groupindex:
+                            continue
+                        left, right = (prefix.match(line) for line in printed)
+                        if not left or not right:
+                            continue
+                        row = int(right['ordinal'])
+                        if not 2 <= row <= len(lines) or int(left['ordinal']) != row - 1:
+                            continue
+                        source_pair = [line[layout.get('source_column', m.end()):]
+                                  for line, m in zip(printed, (left, right))]
+                        if lines[row - 2:row] == source_pair:
+                            reviewed.append(dict(before_row=row, decision=boundary['decision'],
+                                                 boundary_index=index))
                 # A longer match can explain just one break inside its context.
                 # Record the passage and its recipe entry without inferring each edge.
                 padded = '\n' + '\n'.join(lines) + '\n'

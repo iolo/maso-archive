@@ -10454,3 +10454,11 @@ preserves the split direct_con expression. Verified every character
 range against its catalog entry and confirmed all earlier inventory
 fields were retained. Each range identifies the reviewed passage;
 its original reason explains which break is at issue.
+
+March 1993 and March and July 1995 printed listing ordinals. Located
+32 cataloged Keep breaks and nine Uncertain breaks by checking both
+consecutive printed row numbers and the source text on either side.
+All nine Uncertain cases belong to March 1995 article 0035. The first,
+before row 82, splits a selector operand. The printed ordinal locates
+the break while the intended source newline remains unclear. The other
+eight remain identifiable in the copyable assembly on the same basis.
