@@ -21,7 +21,14 @@
         "items": [
           "prog1"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "float add();\nfloat times();\n\nmain()\n{\n    float d1, d2;\n    float sum, mul;\n    scanf(\"%f%f\", &d1, &d2);\n    sum = add( d1, d2 );\n    mul = times( d1, d2 );\n    printf(\"Sum : %f    Mult : %f\", sum, mul);\n}       /* main */\n\nfloat add( v1, v2 )\nfloat v1, v2;\n{\n    float y;\n    y = v1 + v2;\n    return( y );\n}       /* add */\n\nfloat times( v1, v2 )\nfloat v1, v2;\n{\n    float y;\n    y = v1 * v2;\n    return( y );\n}       /* times */",
+            "reason": "Blank rows separate the two prototypes, main and the definitions of add and times into groups. Each parameter declaration follows its function header."
+          }
+        ]
       },
       "abs1": {
         "items": [

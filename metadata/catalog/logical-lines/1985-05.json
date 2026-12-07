@@ -252,7 +252,14 @@
         "items": [
           "sample-1"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "int a, b, c;\nchar d;\nshort e;\nlong f;\nfloat g;\ndouble h;\nint i = 0;\nfloat j = 3.8e-4;\nchar k = '¥¥';\nchar l[];\nchar *m;\nint n[2][3] = {0, 1, 2, 3, 4, 5}\nchar *o[p];\nint *();\nint (*)();\nstruct q {\n    int r;\n    char s;\n    char *t;\n} u;\nunion v {\n    int w;\n    char x;\n    float y;\n} z;",
+            "reason": "Declarations each start a row. The structure and union members align beneath their respective headers."
+          }
+        ]
       },
       "statements": {
         "items": [
@@ -313,7 +320,14 @@
         "items": [
           "copy-a"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "/* CONVERT LONG TO BUFFER */\n\n#include <std.h>\n\nBYTES ltob(is, ln, base)\nFAST TEXT *is;\nLONG ln;\nCOUNT base;\n{\n    FAST TEXT *s;\n    LONG lb;\n\n    s = is;\n    if (ln < 0 && base <= 0) {\n        ln = -ln;\n        *s++ = '-';\n        }\n    if (base == 0)\n        base = 10;\n    else if (base < 0)\n        base = -base;\n    lb = base;\n    if (ln < 0 || lb <= ln)\n        s += ltob(s, (ULONG)ln / lb, base);\n    *s = (ULONG)ln % lb + '0';\n    if ('9' < *s)\n        *s += ('a' - ('9' + 1));\n    return(s - is + 1);",
+            "reason": "The parameter declarations follow the function header. Each base conversion branch and the recursive call occupy distinct statement rows."
+          }
+        ]
       },
       "dir-a": {
         "items": [
@@ -514,7 +528,14 @@
         "items": [
           "command-tail"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <std.h>\n#include \"cpm.h\"\n\n#define MAXCMD  128\n\n_main(s)       /* CP/M get command line */\nFAST TEXT  *s;\n{\n    IMPORT TEXT  *_pname;\n    FAST COUNT  i;\n    FAST TEXT  *t;\n    COUNT  ac, n;\n    FILE  fd;\n    TEXT  *av[64], *q, qbuf[MAXCMD+1];\n\n    for (q = qbuf, n = *s++; 0 < n;) {\n        while ( n > 0 && iswhite(*s))\n            --n, ++s;\n        if (n <= 0)\n            break;\n        for (; n > 0 && !iswhite(*s); --n, ++s)\n            *q++ = tolower(*s);\n        *q++ = '¥0';\n        }\n    ac = 1;\n    av[0] = _pname;\n    for (t = qbuf; t != q; ++t) {\n        if (*t == '<') {\n            close(STDIN);\n            if (open(t + 1, READ, 0) != STDIN)\n                error(\"can't read \", t + 1);\n            }\n        else if (*t == '>') {\n            close(STDOUT);\n            if (create(t + 1, WRITE, 0) != STDOUT)\n                error(\"can't write \", t + 1);\n            }\n        else\n            av[ac++] = t;\n        while (*t)\n            ++t;\n        }\n    return(main(ac, av));\n}",
+            "reason": "The argument scan has separate loops for whitespace and token copying. Each redirection branch and its error call follow the indentation."
+          }
+        ]
       },
       "type-getflag": {
         "items": [

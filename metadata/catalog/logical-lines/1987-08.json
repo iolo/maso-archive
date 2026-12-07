@@ -8,13 +8,27 @@
         "items": [
           "p1"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#define         MAX     10      /* maximum array size */\n\n/* array initialization\n        MAX is optional  */\nint num[MAX] = {12, 20, 4, 5, 34, 23, 11, 3, 2, 1};\n\n/************ progarm 1 **************/\nmain()\n{\n        extern  int     num[];  /* optional declaration */\n        int     i, j;\n        int     tmp;\n\n        /* puts() : print string to the stabdard output */\n        puts(\"\\nBefore Sorting\\n\");\n        for(i=0; i<MAX; i++)\n                printf(\"number[%d] = %d\\n\", i, num[i]);\n\n        for(i=0; i<MAX-1; i++){\n                for(j=i; j<MAX; j++){\n                        if(num[i] < num[j]) {\n                                tmp = num[i];\n                                num[i] = num[j];\n                                num[j] = tmp;\n                        }\n                }\n        }\n\n        puts(\"\\nAfter Sorting\\n\");\n        for(i=0; i<MAX; i++)\n                printf(\"number[%d] = %d\\n\", i, num[i]);\n}       /* bubble sort */",
+            "reason": "The two introductory comment rows also occur in the pointer version. The three swap assignments are separate rows inside the nested loops."
+          }
+        ]
       },
       "p2": {
         "items": [
           "p2"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#define         MAX     10      /* maximum array size */\n\n/* array initialization\n        MAX is optional  */\nint num[MAX] = {12, 20, 4, 5, 34, 23, 11, 3, 2, 1};\n\n/************* program 2 *************/\n/* the Pointer Version of the SORT.C */\n\nmain()\n{\n        int     *pn;\n        int     i, j;\n\n        pn = num;       /* now pn has the starting addr of num[]*/\n\n        /* puts() : print string to the stabdard output */\n        puts(\"\\nBefore Sorting\\n\");\n        for(i=0; i<MAX; i++)\n                printf(\"number[%d] = %d\\n\", i, *(pn+i));\n\n        for(i=0; i<MAX-1; i++)\n                for(j=i; j<MAX; j++)\n                        if(*(pn+i) < *(pn+j)) swap( pn+i, pn+j );\n\n        puts(\"\\nAfter Sorting\\n\");\n        for(i=0; i<MAX; i++)\n                printf(\"number[%d] = %d\\n\", i, *pn++);\n}       /* bubble sort */\n\nswap( x, y )\nint     *x, *y;\n{\n        int     tmp;\n\n        tmp = *x;\n        *x = *y;\n        *y = tmp;\n\n}       /* swap */",
+            "reason": "The array comment repeats the two-row layout from program 1. The pointer version places the swap routine below main."
+          }
+        ]
       },
       "p3": {
         "items": [
@@ -33,7 +47,14 @@
         "items": [
           "p4"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include        \"stdio.h\"\n\nchar    *name[] = {\n                        \"Soonhyang\",\n                        \"Soonhee\",\n                        \"Soonyoung\",\n                        \"Soonil\",\n                        \"Soonchul\"\n                };\n\n/************ progarm 4 *******************/\n/* demonstrate the usage of pointer array */\n\nmain()\n{\n        char    *pname;\n        int     i;\n\n        /* array as a poiter to a string */\n        for(i=0; i<5; i++)\n                puts(name[i]);\n\n        /* pointing to individal chars of the 1st string */\n        for(pname = name[0]; *pname != '\\0'; pname++)\n                putchar(*pname);\n\n        /* 1st char of the 1st string */\n        printf(\"\\n **name means %c \\n\", **name );\n}",
+            "reason": "The initializer lists each quoted name on its own aligned row. Separate loops print the names and the individual characters."
+          }
+        ]
       },
       "add": {
         "items": [

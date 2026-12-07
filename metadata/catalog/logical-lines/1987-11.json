@@ -57,13 +57,27 @@
         "items": [
           "cp1"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <stdio.h>\n\nmain( argc, argv )\nint     argc;\nchar    *argv[];\n{\n    char    c;\n    FILE    *fp1, *fp2, *fopen();\n\n    if( argc != 3 ) {\n        fprintf(stderr, \"Usage : cp file1 file2\\n\");\n        exit(0);\n    }\n    if( (fp1 = fopen(argv[1], \"r\")) == NULL ) {\n        fprintf(stderr, \"unable to open %s\\n\", argv[1]);\n        exit(0);\n    }\n    if( (fp2 = fopen(argv[2], \"w\")) == NULL ) {\n        fprintf(stderr, \"unable to open %s\\n\", argv[2]);\n        exit(0);\n    }\n    while( (c = getc(fp1)) != EOF ) putc(c, fp2);\n\n    fclose(fp1);\n    fclose(fp2);",
+            "reason": "Each file-open test introduces a separate error block. The character copy loop shares its row with putc and the two close calls follow on separate rows."
+          }
+        ]
       },
       "cp2": {
         "items": [
           "cp2"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <stdio.h>\n\nmain( argc, argv )\nint     argc;\nchar    *argv[];\n{\n    FILE    *fp1, *fp2, *fopen();\n    char    *fgets();\n    char    *line[82];\n\n    if( argc != 3 ) {\n        fprintf(stderr, \"Usage : cp1 file1 file2\\n\");\n        exit(0);\n    }\n    if( (fp1 = fopen(argv[1], \"r\")) == NULL ) {\n        fprintf(stderr, \"unable to open %s\\n\", argv[1]);\n        exit(0);\n    }\n    if( (fp2 = fopen(argv[2], \"w\")) == NULL ) {\n        fprintf(stderr, \"unable to open %s\\n\", argv[2]);\n        exit(0);\n    }\n    while( (fgets(line, 82, fp1)) != NULL ) fputs(line, fp2);\n\n    fclose(fp1);\n    fclose(fp2);\n}",
+            "reason": "The copy loop places fgets and fputs on one row, followed by separate close calls. Each earlier error block keeps the diagnostic and exit on separate rows."
+          }
+        ]
       },
       "createx": {
         "items": [
@@ -92,7 +106,14 @@
         "items": [
           "len"
         ],
-        "format": "c"
+        "format": "c",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <stdio.h>\n\nmain( argc, argv )\nint     argc;\nchar    *argv[];\n{\n    long    position;\n    FILE    *fp, *fopen();\n\n    if( argc != 2 ) {\n        fprintf(stderr, \"Usage : ln file\\n\");\n        exit(0);\n    }\n    if( (fp = fopen(argv[1], \"r\")) == NULL ) {\n        fprintf(stderr, \"unable to open %s\\n\", argv[1]);\n        exit(0);\n    }                   1\n\n    /* move file pointer to the end of the file */\n    if( fseek(fp, 0L, 2) == -1L) {\n        fprintf(stderr, \"illegal file pointer movement\\n\");\n        exit(0);\n    }\n\n    /* calculate the length of the file */\n    position = ftell(fp);\n    fclose(fp);\n\n    printf(\"The size of the file %s is %d bytes.\\n\", argv[1], position);\n}",
+            "reason": "The seek and length operations each follow a separate comment. The isolated 1 shares the closing-brace row in the restored text."
+          }
+        ]
       },
       "hdr": {
         "items": [

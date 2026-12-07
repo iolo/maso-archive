@@ -6395,3 +6395,11 @@ quotes. July's static-variable example calls the same function on
 three successive rows. October's two home definitions have separate
 conditional compilation directives. All 130 reader article
 projections regenerated exactly.
+
+May 1985 and July, August and November 1987, ten C listings. Keep
+298 breaks. The August array and pointer sorting programs repeat the
+same two-row initialization comment. The pointer-array example lists
+one quoted name per row. November's two copy programs keep the input
+and output operations together on the loop row and put each close
+call on a separate row. All 76 reader article projections regenerated
+exactly.
