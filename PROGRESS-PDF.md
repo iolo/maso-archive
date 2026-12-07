@@ -6912,3 +6912,8 @@ February 1987 article 0038, DOS directory and copy examples. Keep
 the drive prompts, dated directory entries, copy confirmations and
 free-space reports. In the path listing each indented continuation
 names a separate subdirectory. All February reader projections matched.
+
+February 1987 article 0038, diskette prompt on page 213. Preserve
+the break after “strike” as Uncertain. The scan shows one prompt on
+two rows, with no independent display evidence in the restored examples
+to identify the source of the break. All 21 February reader projections matched.

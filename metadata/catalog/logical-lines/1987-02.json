@@ -1438,7 +1438,14 @@
         "items": [
           "d4"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "Insert diskette for drive B: and strike\nany key when ready",
+            "reason": "Page 213, region d4, breaks the prompt after strike and resumes at the left margin. Both rows form one sentence. This is the only restored occurrence in the article, and the printed break could reflect either the console display or the paper column."
+          }
+        ]
       },
       "d6": {
         "items": [
