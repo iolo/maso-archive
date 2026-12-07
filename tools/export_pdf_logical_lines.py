@@ -414,6 +414,18 @@ def project_numbered_panels(spec, corrections, folder):
     return text, len(text.splitlines())
 
 
+def checksum_basic_source(text, listing):
+    statements = []
+    previous = -1
+    for row in text.splitlines():
+        match = re.fullmatch(r'[0-9A-F]{1,2}-((\d+) .*)', row)
+        if not match or int(match[2]) <= previous:
+            raise ValueError(f'{listing}: unexpected BASIC checksum row')
+        previous = int(match[2])
+        statements.append(match[1])
+    return '\n'.join(statements) + '\n'
+
+
 def scan_assembly_source(text, layout):
     statements = []
     continuations = 0
@@ -640,15 +652,7 @@ def export_reading_items(plan, output, reader):
                         raise ValueError(f'{key}/{group}: incomplete Forth definition')
                     text = '\n'.join(statements) + '\n'
                 if spec.get('basic_checksum_prefix'):
-                    statements = []
-                    previous = -1
-                    for row in text.splitlines():
-                        match = re.fullmatch(r'[0-9A-F]{1,2}-((\d+) .*)', row)
-                        if not match or int(match[2]) <= previous:
-                            raise ValueError(f'{key}/{group}: unexpected BASIC checksum row')
-                        previous = int(match[2])
-                        statements.append(match[1])
-                    text = '\n'.join(statements) + '\n'
+                    text = checksum_basic_source(text, f'{key}/{group}')
                 if 'numbered_rem_source' in spec:
                     first, last, step = spec['numbered_rem_source']
                     statements = []

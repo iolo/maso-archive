@@ -7,6 +7,8 @@ from pathlib import Path
 from tempfile import NamedTemporaryFile
 import json
 
+from tools.export_pdf_logical_lines import checksum_basic_source, scan_assembly_source
+
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -397,6 +399,20 @@ def reader_inventory(data, projection):
                                 reviewed.append(dict(before_row=row, decision=boundary['decision'],
                                                      boundary_index=index))
                         continue
+                    if boundary['decision'] == 'Keep' and len(match.splitlines()) >= len(lines) > 1:
+                        projected = None
+                        try:
+                            if layout:
+                                projected = scan_assembly_source(match, layout)
+                            elif recipe.get('basic_checksum_prefix'):
+                                projected = checksum_basic_source(match, filename)
+                        except ValueError:
+                            # A catalog passage can cover only part of the printed listing.
+                            pass
+                        if projected is not None and projected.splitlines() == lines:
+                            passages.append(dict(first_row=1, last_row=len(lines),
+                                                 boundary_index=index, decision='Keep'))
+                            continue
                     needle = '\n' + match + '\n'
                     start = padded.find(needle)
                     if start >= 0 and padded.find(needle, start + 1) < 0:

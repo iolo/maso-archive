@@ -10462,3 +10462,11 @@ All nine Uncertain cases belong to March 1995 article 0035. The first,
 before row 82, splits a selector operand. The printed ordinal locates
 the break while the intended source newline remains unclear. The other
 eight remain identifiable in the copyable assembly on the same basis.
+
+February 1987 through January 1988, full-listing Keep passages.
+Verified 143 catalog entries in 11 volumes by applying the exporter's
+printed-column or BASIC checksum removal to the archived excerpt and
+comparing every resulting row with the reader export. April 1987
+article 0025, for example, retains all 66 numbered PRIMARY source rows.
+Each inventory link covers the extent of its own catalog decision.
+The audit retained all earlier inventory evidence.
