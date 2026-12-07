@@ -572,6 +572,241 @@
       "b-text-file-menu": {
         "projection": "reviewed-row-text",
         "format": "bas"
+      },
+      "a-p187-open-format": {
+        "block": "a-p187-open-format",
+        "rows": [
+          1,
+          1
+        ],
+        "prompts": [
+          "형식 : "
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p187-close-format": {
+        "block": "a-p187-close-format",
+        "rows": [
+          1,
+          1
+        ],
+        "prompts": [
+          "형식 : "
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p187-write-format": {
+        "block": "a-p187-write-format",
+        "rows": [
+          1,
+          2
+        ],
+        "prompts": [
+          "형식 : "
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p188-read-format": {
+        "block": "a-p188-read-format",
+        "rows": [
+          1,
+          2
+        ],
+        "prompts": [
+          "형식 : "
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p188-append-format": {
+        "block": "a-p188-append-format",
+        "rows": [
+          1,
+          2
+        ],
+        "prompts": [
+          "형식 : "
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p188-position-format-read": {
+        "block": "a-p188-position-format",
+        "rows": [
+          1,
+          4
+        ],
+        "prompts": [
+          "형식 : "
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "PRINT D$ ”POSITION FILENAME,\nR3”",
+            "replacement": "PRINT D$ ”POSITION FILENAME,R3”"
+          }
+        ]
+      },
+      "a-p188-position-format-write": {
+        "block": "a-p188-position-format",
+        "rows": [
+          5,
+          8
+        ],
+        "prompts": [
+          "또는 "
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "PRINT D$ ”POSITION FILENAME,\nR3”",
+            "replacement": "PRINT D$ ”POSITION FILENAME,R3”"
+          }
+        ]
+      },
+      "a-p189-b-format-read": {
+        "block": "a-p189-b-format",
+        "rows": [
+          1,
+          2
+        ],
+        "prompts": [
+          "형식 : "
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p189-b-format-write": {
+        "block": "a-p189-b-format",
+        "rows": [
+          3,
+          5
+        ],
+        "prompts": [
+          "또는"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "PRINT D$ ”WRITE FILENAME,\nB13”",
+            "replacement": "PRINT D$ ”WRITE FILENAME,B13”"
+          }
+        ]
+      },
+      "a-p189-exec-format": {
+        "block": "a-p189-exec-format",
+        "rows": [
+          1,
+          1
+        ],
+        "prompts": [
+          "형식 : "
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p190-random-open-format": {
+        "block": "a-p190-random-open-format",
+        "rows": [
+          1,
+          1
+        ],
+        "prompts": [
+          "형식 : "
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p190-random-close-format": {
+        "block": "a-p190-random-close-format",
+        "rows": [
+          1,
+          1
+        ],
+        "prompts": [
+          "형식 : "
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p190-random-read-format": {
+        "block": "a-p190-random-read-format",
+        "rows": [
+          1,
+          2
+        ],
+        "prompts": [
+          "형식 : "
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-p191-write-format": {
+        "block": "b-p191-write-format",
+        "rows": [
+          1,
+          2
+        ],
+        "prompts": [
+          "형식 : "
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-p191-b-format-read": {
+        "block": "b-p191-b-format",
+        "rows": [
+          1,
+          3
+        ],
+        "prompts": [
+          "형식 : "
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "PRINT D$ ”READ FILENAME,R3,\nB0”",
+            "replacement": "PRINT D$ ”READ FILENAME,R3,B0”"
+          }
+        ]
+      },
+      "b-p191-b-format-write": {
+        "block": "b-p191-b-format",
+        "rows": [
+          4,
+          6
+        ],
+        "prompts": [
+          "또는 "
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "PRINT D$ ”WRITE FILENAME, R3,\nB0”",
+            "replacement": "PRINT D$ ”WRITE FILENAME, R3,B0”"
+          }
+        ]
+      },
+      "b-p192-figure5-text": {
+        "block": "b-p192-figure5-text",
+        "rows": [
+          1,
+          2
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-p192-figure6-text": {
+        "block": "b-p192-figure6-text",
+        "rows": [
+          1,
+          2
+        ],
+        "format": "txt",
+        "joins": []
       }
     },
     "0026": {

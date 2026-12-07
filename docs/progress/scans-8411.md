@@ -529,3 +529,12 @@ different printed spellings. The Pascal example preserves the displayed
 input SYSTEM WRK TEXT even though the following prose spells it with dots.
 All 20 Q&A exports matched their reader projection. Browser checks for the
 new embedded examples are pending.
+
+### 텍스트 화일이란? · November 1984 · command formats on pages 187–192
+
+Sixteen command-format exports cover sequential and random access. The read
+and write alternatives are separate. Five joins restore parameter strings
+split after a comma, including R3, B13 and B0. The printed FILEANAME and
+FILENAMQ spellings remain. Two companion exports show the same sample record
+with blocked and delimited fields. All 19 exports for this article, including
+the previously restored menu program, matched their reader projection.
