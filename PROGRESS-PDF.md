@@ -9744,3 +9744,9 @@ numbered starts only. Individual continuation decisions still cover
 cases such as the indented 100 in Diamond Field and the lone closing
 quote after line 450 in article 0021. All 174 December reader entries
 matched the preceding export.
+
+December 1984 articles 0002, 0003, 0018, 0020, 0027 and 0035.
+Recorded Keep for eleven listings and examples, including the 180
+consecutively numbered robot monitor rows, the CRTC setup and the
+old/new patch table. The three rounding formulas each include their
+own result. All 174 December reader entries matched the preceding export.

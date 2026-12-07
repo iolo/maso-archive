@@ -426,14 +426,16 @@
             "match": ";MODIFY START ADDRESS OF\n                    REFRESH MEMORY",
             "replacement": ";MODIFY START ADDRESS OF REFRESH MEMORY"
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. Each load and port write occupies its own instruction row. Blank rows separate register setup, interrupt setup and the final jump."
       },
       "patch-table": {
         "blocks": [
           "p189-patch-table"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each patch has an address and paired old and new fields on one row. INST. appears beneath each of the two byte-column headings. The divider, section comments and blank separators organize the patch groups."
       },
       "tiny-basic": {
         "blocks": [
@@ -495,21 +497,24 @@
             "match": "타임 카운\n        터",
             "replacement": "타임 카운터"
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The labeled PUSH opens the counter routine, followed by separate load, increment, store, restore, enable and return instructions."
       },
       "p227-install-code": {
         "blocks": [
           "p227-install-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. DI at EA30 starts the sequence. The two loads, EI and RET each begin another instruction."
       },
       "p228-home-code": {
         "blocks": [
           "p228-home-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. HOME introduces the load, JP starts the branch, and the final row begins a separate colon-marked label."
       },
       "spc-clock-assembly-list1": {
         "blocks": [
@@ -549,7 +554,8 @@
             "match": "&H45,\n   &H52",
             "replacement": "&H45, &H52"
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. Each row begins with POKE and supplies its own address and data fields."
       },
       "fig1-basic": {
         "block": "p227-diagram1-labels",
@@ -576,7 +582,8 @@
           14
         ],
         "joins": [],
-        "format": "asm"
+        "format": "asm",
+        "boundary_review": "Keep all breaks. The first two instructions each have a label. The compare, conditional return and branch each start a new instruction."
       }
     },
     "0035": {
@@ -636,7 +643,8 @@
           "p238-a3-example"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. LD sets register C on the first row and IN uses that register on the second."
       },
       "p238-a3-explicit-ldbc": {
         "blocks": [
@@ -657,7 +665,8 @@
       "motor-test": {
         "format": "asm",
         "row_kind": "unnumbered",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each row begins an instruction or a loop label with an instruction. The delay loops end with separate counter branches before the jump to J1."
       },
       "program-hex": {
         "format": "txt",
@@ -670,7 +679,8 @@
       "robot-monitor": {
         "format": "txt",
         "row_kind": "numbered",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. All 180 assembler rows carry consecutive decimal source numbers, including comments."
       }
     },
     "0013": {
@@ -4259,7 +4269,8 @@
           7
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each row contains a complete formula and result, with a different rounding precision."
       }
     }
   }
