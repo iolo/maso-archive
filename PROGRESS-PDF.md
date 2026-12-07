@@ -10419,3 +10419,11 @@ implementation files and the HTRANS table separately from the C source.
 Compared all 7,745 exports with the previous inventory. The corrected
 lookup adds catalog evidence to 21 exports and retains all preceding
 matches. Source text and archived page references are preserved.
+
+February, September and December 1987 printout columns. Traced 11 Join
+decisions in six exports through the cataloged column removal. Each
+source passage matches a unique run of export rows at its printed
+ordinal. September article 0026 Listing 4 puts the TABLE comment on
+source row 56. Its intervening addressed row at 0382 carries object
+bytes for that statement. The catalog retains both printed rows and
+now gives the export location beside the original reason.

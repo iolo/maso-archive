@@ -32,13 +32,13 @@
             "decision": "Join",
             "match": "56:     new(newev);\n\n57: with newev^ do",
             "replacement": "56:     new(newev);\n57: with newev^ do",
-            "reason": "Consecutive listing panels continue on the next source row."
+            "reason": "Consecutive listing panels continue on the next source row. After removing the printout columns, the reviewed passage matches SIM.PAS rows 56–57."
           },
           {
             "decision": "Join",
             "match": "119:     nextevent(arrival, 0, stop, bus);\n\n120:     if stop + gap <= stoptot then",
             "replacement": "119:     nextevent(arrival, 0, stop, bus);\n120:     if stop + gap <= stoptot then",
-            "reason": "Consecutive listing panels continue on the next source row."
+            "reason": "Consecutive listing panels continue on the next source row. After removing the printout columns, the reviewed passage matches SIM.PAS rows 119–120."
           }
         ],
         "scan_assembly_columns": {
@@ -709,7 +709,7 @@
             "decision": "Join",
             "match": "28:          end;\n\n29:     t := ta;",
             "replacement": "28:          end;\n29:     t := ta;",
-            "reason": "Consecutive listing panels continue on the next source row."
+            "reason": "Consecutive listing panels continue on the next source row. After removing the printout columns, the reviewed passage matches DEMO1.pas rows 28–29."
           }
         ],
         "scan_assembly_columns": {
@@ -851,7 +851,7 @@
             "decision": "Join",
             "match": " 66       set_count:=0;  temp_str:='';\n\n 67       for k:=0 to 13 do if matrix[k,i] then set_count:=set_count+1;",
             "replacement": " 66       set_count:=0;  temp_str:='';\n 67       for k:=0 to 13 do if matrix[k,i] then set_count:=set_count+1;",
-            "reason": "The unnumbered space between panels separates consecutive editor rows 66 and 67. Keep the two source statements on separate lines."
+            "reason": "The unnumbered space between panels separates consecutive editor rows 66 and 67. Keep the two source statements on separate lines. After removing the printout columns, the reviewed passage matches BANNER.PAS rows 66–67."
           }
         ]
       }
@@ -902,31 +902,31 @@
             "decision": "Join",
             "match": "026      { unsigned batchim: 5;  /* bitfields are allocated*/\n\n027        unsigned moeum  : 5;  /* from low to high order*/",
             "replacement": "026      { unsigned batchim: 5;  /* bitfields are allocated*/\n027        unsigned moeum  : 5;  /* from low to high order*/",
-            "reason": "Consecutive listing panels continue on the next source row."
+            "reason": "Consecutive listing panels continue on the next source row. After removing the printout columns, the reviewed passage matches HTRANS.C rows 26–27."
           },
           {
             "decision": "Join",
             "match": "052   ho = MALLOC(HANGUL);\n\n053   hgin = (char *) hi;",
             "replacement": "052   ho = MALLOC(HANGUL);\n053   hgin = (char *) hi;",
-            "reason": "Consecutive listing panels continue on the next source row."
+            "reason": "Consecutive listing panels continue on the next source row. After removing the printout columns, the reviewed passage matches HTRANS.C rows 52–53."
           },
           {
             "decision": "Join",
             "match": "113       switch(ch_type(ch)) {\n\n114         case ascii :",
             "replacement": "113       switch(ch_type(ch)) {\n114         case ascii :",
-            "reason": "Consecutive listing panels continue on the next source row."
+            "reason": "Consecutive listing panels continue on the next source row. After removing the printout columns, the reviewed passage matches HTRANS.C rows 113–114."
           },
           {
             "decision": "Join",
             "match": "170 int read_table(void)\n\n171 {",
             "replacement": "170 int read_table(void)\n171 {",
-            "reason": "Consecutive listing panels continue on the next source row."
+            "reason": "Consecutive listing panels continue on the next source row. After removing the printout columns, the reviewed passage matches HTRANS.C rows 170–171."
           },
           {
             "decision": "Join",
             "match": "236   do {\n\n237     *fname = '\\0';",
             "replacement": "236   do {\n237     *fname = '\\0';",
-            "reason": "Consecutive listing panels continue on the next source row."
+            "reason": "Consecutive listing panels continue on the next source row. After removing the printout columns, the reviewed passage matches HTRANS.C rows 236–237."
           }
         ],
         "scan_assembly_columns": {

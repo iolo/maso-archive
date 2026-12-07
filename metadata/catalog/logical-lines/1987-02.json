@@ -27,7 +27,7 @@
             "decision": "Join",
             "match": " 58  0100 E9 02CD R                 jmp load_clock\n                                    OTO SET INTERRUPT PROGRAM",
             "replacement": " 58  0100 E9 02CD R                 jmp load_clock    ;OTO SET INTERRUPT PROGRAM",
-            "reason": "The unnumbered fragment continues the jump comment. Its beginning is uncertain. The semicolon marks the visible words as a comment."
+            "reason": "The unnumbered fragment continues the jump comment. Its beginning is uncertain. The semicolon marks the visible words as a comment. After removing the printout columns, the reviewed passage matches newclock.asm row 58."
           }
         ],
         "omit_rows": [
