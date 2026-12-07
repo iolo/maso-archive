@@ -6931,3 +6931,8 @@ example. The omission marks stay with the bytes. Keep the adjacent
 commands, assembler symbol and cross-reference rows and both memory
 dumps. Across all 21 February reader articles only the expected
 deposit break changed.
+
+February 1987 article 0031, six worksheet keystroke examples. Keep
+154 boundaries. Right and down movements mark distinct cell entries
+in the label and category lists. In step 8 each rnc command assigns a
+different range name. All 21 February reader projections matched.

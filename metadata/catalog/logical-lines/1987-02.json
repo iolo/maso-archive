@@ -1417,37 +1417,79 @@
         "items": [
           "steps1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "/wgrm : 〈F9〉 즉 {Calc}를 눌러야만 재계산을 하게 한다.\n/wg, 0~ : 전체 수치 표현 방식을 소숫점 0자리의 컴머 옵션으로\n/wgc11~ : 전체 셀의 폭을 11로 조정\n{home} : 커서를 A1으로\n/wcs 4~ : A열의 폭을 4자로\n{right 2} : 커서를 C1으로\n/wcs 20~ : C열의 폭을 20자로\n{home} : 커서를 A1으로\n\\=~ (또는 ₩=~) : A1을 =로 채움\n/c~. {right 11}~ : A1..L1까지 선을 그음\n{down} : 커서를 A2으로\n가계 지출 분석 시스템~\n{down 2} : 커서를 A4로\n\\=~ : A4를 =로 채움\n/c~. {right 4}~ : A4에서 E4까지 선긋기\n/c {end} {right}~ {down 2}~ : A6로 선 복사\n{down} : A5로 커서를\n가계 지출 내역~\n{goto} D7~ : D7으로 커서를\n초기수지 : ~\n{goto} A8~ : 커서를 A8로\n\\-~ : A8을 -로 채움\n/C . {right 4}~ : A8에서 E8까지 선긋기\n{down} : 커서를 A9로\n코 드~ {right}\n일 자~ {right}\n내 역~ {right}\n금 액~ {right}\n수 지~ {right}\n{down} {end} {left} : 커서를 A10으로\nCODE {right}\nDATE {right}\nSPECIFICATION {right}\nAMOUNT {right}\nBALANCE {right}\n{goto} A9~ : 커서를 A9로\n/rlc {right 4} {down} : A9에서 E10까지 문자를 중앙 표시로\n{goto} B11~ : 커서를 B11로\n/rfd1 {pgdn} {pgdn}~ : B11에서 B51까지를 DATE 1 format으로\n{right 3} : 커서를 E11로\n+ {up 4} + {left}~ : E11에 +E7+D11 입력\n{down} : E12로 커서를\n+ {up} + {left}~ : E12에 +E11+D12 입력\n/c~.{pgdn} {pgdn} {up} : 이 공식을 E51까지 복사\n{goto} A8~ : 커서를 A8로\n/c {end} {right}~A52~ : 선을 A52로 복사",
+            "reason": "Cursor movements separate cell entries. Each of the five column labels has its own right movement, repeated for the English labels below."
+          }
+        ]
       },
       "steps4": {
         "items": [
           "steps4"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "{goto} G4~ : 커서를 G4로\n\\=~\n/c~. {right 5}~ : 선 긋기\n/c {end} {right}~ {down 2}~ : G6로 선 복사\n{down} : 커서를 G5로\n수입 지출 내역별, 월별 집계~\n{right} : 커서를 H5로\n/wcs 4~ : H열의 폭을 4자로\n{goto} G9~ : 커서를 G9로\n월 급~ {down}\n보너스~ {down}\n잡수익~ {down}\n{goto} H9~ : 커서를 H9로\n101 {down}\n102 {down}\n103 {down}\n0 {down}\n0 {down}\n{left} : 커서를 G14로\n\\-~ : G14를 -로 채움\n/c~. {right 5}~ : 선 긋기\n{down} : 커서를 G15로\n수입 합계~\n{goto} G6~ : 커서를 G6로\n/c {end} {right}~ {down 10}~ : 굵은 선을 G16으로 복사\n{goto} G20~ : 커서를 G20으로\n의류비~ {down}\n주거비~ {down}\n식품비~ {down}\n공과금~ {down}\n학 비~ {down}\n교제비~ {down}\n기 타~ {down}\n{goto} H20~ : 커서를 H20으로\n201 {down}\n202 {down}\n203 {down}\n204 {down}\n205 {down}\n206 {down}\n207 {down}\n0 {down}\n{goto} G14~ : 커서를 G14로\n/c {down 2} {end} {right}~ {down 8}~ : G14..L16의 내용을 G28로 복사\n{goto} G29~ : 커서를 G29로\n지출 합계~\n{goto} G33~\n재형저축~ {down}\n주택부금 {down}\n교육보험 {down}\n{goto} H33~ : 커서를 H33으로\n/df. {down 2}~ 301~1~~ : H33에서 H35까지를 301, 302, 303으로 채움\n{goto} G28~\n/c {down 2} {end} {right}~ {down 8}~ : 선들과 내용까지 복사\n{goto} G37~\n저축 합계~\n{down} : 커서를 G38로\n/c {end} {right}~ {down 3}~ : 선 복사\n/c {end} {right}~ {down 5}~ : 선 복사\n{goto} G42~\n순 수지~\n{goto} I8~\n/rfd 3 {right 2}~ : I8..L8을 Date 3 format로\n@Date (87, 1, 1)~ : I8에 87년 1월을 입력\n{right} : 커서를 J8로\n+ {left} +31~ : J8에 87년 2월을 입력\n{right} : 커서를 K8로\n+ {left} +31~ : K8에 87년 3월을 입력\n{right} : 커서를 L8로\n합 계~\n/rfr~ : 문자 배열을 오른쪽으로\n{left 3} : 커서를 I8로\n/c {right 3}~ {down 11}~ : I8..K8을 I19로 복사\n/c {right 3}~I32~ : I8..K8을 I32로 복사\n{goto} I15~ : 커서를 I15로\n@SUM (I9..I13)~ : 수입 합계 구함\n/c~. {right 3}~ : I15의 공식을 L15까지 복사\n{goto} L9~ : 커서를 L9로\n@SUM (I9..K9)~ : I9..K9를 더한 값을 L9에\n/c~. {down 4}~ : 이 공식을 L9..L13로 복사\n/c~L20..L27~ : 이 공식을 L20..L27로 복사\n/c~L33..L35~ : 이 공식을 L33..L35로 복사\n{goto} I29~ : 커서를 I29로\n@SUM(I20..I27)~ : I29에 I20..I27의 합을\n/c~. {right 3}~ : I29..L29로 공식 복사\n{goto} I37~ : 커서를 I37로\n@SUM (I33..I35)~ : I37에 I33..I35의 합을\n/c~. {right 3}~ : 공식을 I37..L37로 복사\n{goto} I42~ : 커서를 I42로\n+I15+I29+I37~ : 수입, 지출, 저축 합계를 더해 순 수지 산출\n/c~. {right 3}~ : 공식을 I42..L42로 복사",
+            "reason": "Each category label or numeric code paired with down enters a separate cell. Goto commands, formulas and range copies occupy their own operation rows."
+          }
+        ]
       },
       "steps7": {
         "items": [
           "steps7"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "{goto} G46~ : 커서를 G46으로\n조건 범위~\n{down}\n\\=~ : G47을 =로 채움\n/CA9..B10~G48~ : 조건 범위가 될 부분의 타이틀을 복사해 옴 (직접 타이핑보다 복사가 더 바람직)",
+            "reason": "The goto, title entry, down movement, fill and range copy are five distinct steps."
+          }
+        ]
       },
       "steps8": {
         "items": [
           "steps8"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "{goto} A10~\n/rnc DATA~A10..E51~ : A10..E51을 DATA란 이름으로 등록\n/rnc CR~G49..H50~ : G49..H50을 CR이란 이름으로 등록\n/rnc TB1~H8..K13~ : H8..K13을 TB1이란 이름으로 등록\n/rnc TB2~H19..K27~ : H19..K27을 TB2라는 이름으로 등록\n/rnc TB3~H32..K35~ : H32..K35를 TB3라는 이름으로 등록\n/rnc INPUT1~G50~ : G50을 INPUT으로 등록\n/rnc INPUT2~H51~ : H51을 INPUT2로 등록",
+            "reason": "After the initial goto, each rnc command names one worksheet range and gives its coordinates."
+          }
+        ]
       },
       "steps9": {
         "items": [
           "steps9"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "/dqi DATA~ : Input Range를 DATA로 정의\ncCR~g : Criterion Range를 CR로 정의",
+            "reason": "The first step selects DATA as the input range. The next separately annotated step selects CR as the criterion range."
+          }
+        ]
       },
       "steps10": {
         "items": [
           "steps10"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "{goto} H8~ : 커서를 H8로\n@DSUM ($DATA, 3, $CR)~ : 공식 입력\n/rft~ : H8을 Text format로\n/c~H19~ : H19로 공식과 format 복사\n/c~H32~ : H32로 공식, format 복사\n{goto} H50~\n@MONTH($INPUT2)=@MONTH(B11)~ : 월이 같으면 True가 되는 조건식 부여\n/rft~ : Text format으로",
+            "reason": "The DSUM formula and month comparison are each entered at a specified destination. Formatting and copying steps each have their own command row."
+          }
+        ]
       }
     },
     "0032": {
