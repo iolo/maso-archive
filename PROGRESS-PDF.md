@@ -9762,3 +9762,9 @@ across 33 restored listings and examples. Every row in each selected
 export starts with a strictly increasing statement number. These
 decisions cover breaks surviving the existing paper-row joins. The
 January reader export matched the preceding build byte for byte.
+
+January 1985 articles 0015, 0016 and 0027. Address progression verified
+2,280 Keep boundaries across four restored hex dumps. The matching game
+runs from row 6000 to 8338 and Star Trek from DB00 to FEF8. The Apple
+demo ends with four fields at 1008. The January export matched the
+preceding reader byte for byte.
