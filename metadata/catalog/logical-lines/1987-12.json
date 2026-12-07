@@ -1102,7 +1102,115 @@
         "omit_rows": [
           "리스트 7 : RAMDISK.BIN"
         ]
+      },
+      "golden-box-page-selection": {
+        "block": "p066-03",
+        "prose_rows": [
+          33,
+          39
+        ],
+        "format": "txt"
+      },
+      "golden-box-four-zones": {
+        "block": "p067-02",
+        "prose_rows": [
+          4,
+          13
+        ],
+        "format": "txt"
+      },
+      "golden-box-write-mode": {
+        "block": "p067-02",
+        "prose_rows": [
+          20,
+          24
+        ],
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "OUT (0FH), A - I/O포트\nFH에 출력",
+            "replacement": "OUT (0FH), A - I/O포트 FH에 출력",
+            "reason": "The final row completes the port name in the OUT annotation."
+          }
+        ]
+      },
+      "basic-slot-example": {
+        "block": "p068-01",
+        "prose_rows": [
+          11,
+          12
+        ],
+        "format": "txt"
+      },
+      "odi-ram-four-zones": {
+        "block": "p068-01",
+        "prose_rows": [
+          22,
+          29
+        ],
+        "format": "asm"
+      },
+      "write-page-five": {
+        "block": "p071-03",
+        "prose_rows": [
+          28,
+          31
+        ],
+        "format": "txt"
+      },
+      "screen-home-character": {
+        "block": "p090-01",
+        "prose_rows": [
+          23,
+          26
+        ],
+        "format": "asm"
+      },
+      "print-indented-string": {
+        "block": "p090-01",
+        "prose_rows": [
+          67,
+          70
+        ],
+        "format": "asm"
       }
     }
+  },
+  "prose_example_items": {
+    "0038": [
+      "p066-03",
+      "p067-02",
+      "p068-01",
+      "p071-03",
+      "p090-01"
+    ]
+  },
+  "mixed_prose_regions": {
+    "0038": [
+      "p066-03",
+      "p067-01",
+      "p067-02",
+      "p067-03",
+      "p068-01",
+      "p068-02",
+      "p068-03",
+      "p069-01",
+      "p069-02",
+      "p069-03",
+      "p070-01",
+      "p070-02",
+      "p070-03",
+      "p071-01",
+      "p071-02",
+      "p071-03",
+      "p089-01",
+      "p089-02",
+      "p089-03",
+      "p090-01",
+      "p090-02",
+      "p090-03",
+      "p091-01"
+    ]
   }
 }

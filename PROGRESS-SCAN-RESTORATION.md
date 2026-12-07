@@ -7704,3 +7704,13 @@ continues a comment across its first two MOV instructions and ends with
 INT 19H. The four exports preserve those breaks. See the
 [interpreter examples](archive/scans/1987-08/restoration/whole-issue/articles/0005/reading.json)
 and [BIOS example](archive/scans/1987-08/restoration/whole-issue/articles/0016/reading.json).
+
+December 1987 article 0038. Eight inline examples now have exports
+covering RAM-card page selection, write mode, a BASIC slot example,
+a page write, and the CALVRM and PRTSTR screen routines. In the
+Golden Box write-mode example, join “FH에 출력” to the annotation on
+the OUT instruction. Keep the bit-field callouts as separate rows.
+In the PRTSTR example both DB directives start distinct lines and the
+second supplies the terminating zero. The two displayed output examples
+that follow are comparisons in the explanatory text. See the
+[restored examples](archive/scans/1987-12/restoration/whole-issue/articles/0038/reading.json).
