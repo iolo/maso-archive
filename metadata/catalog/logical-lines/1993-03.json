@@ -2160,7 +2160,14 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 48
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "05: #include \"win.ch\"         // Class(y) 예제 윈도우\n06:                          // 라이브러리 헤더 파일",
+            "reason": "The include comment continues with its own // prefix."
+          }
+        ]
       },
       "listing2": {
         "blocks": [
@@ -2173,7 +2180,14 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 76
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "47: method procedure addItem(nRow, nCol, cLabel, ;\n48:                         oAction, lActive)\n49:     aAdd(::items, MenuItem():new(nRow, nCol, ;\n50:          cLabel, oAction, lActive))",
+            "reason": "Both the method declaration and the call explicitly continue their arguments after trailing semicolons."
+          }
+        ]
       },
       "listing3": {
         "blocks": [
@@ -2185,7 +2199,14 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 44
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "34:     winCurrent(0)          // 주 화면을 선택한다.\n35:     @ 0, 0                 // 바를 그린다.\n36:     ::super:draw()          // 수퍼 클래스의\n37:                            // draw 메쏘드를 동작시킨다.",
+            "reason": "Separate draw commands have distinct comments. The final comment row repeats the // delimiter."
+          }
+        ]
       },
       "listing4": {
         "blocks": [
@@ -2197,7 +2218,14 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 68
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "29:         ::window := window():new(::menuTop, ::menuLeft, ;\n30:                                 bottom, right, SNGLBORD)",
+            "reason": "A trailing semicolon continues the window constructor arguments."
+          }
+        ]
       },
       "listing5": {
         "blocks": [
@@ -2209,7 +2237,14 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 45
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "17: // 이 생성자는 수퍼 클래스에 파라미터를\n18: // 전달하는 것 외에는 아무 일도 하지 않는다.",
+            "reason": "Both constructor explanation rows carry their own // delimiter."
+          }
+        ]
       },
       "listing6": {
         "blocks": [
@@ -2226,7 +2261,14 @@
           "missing_ordinals": [
             42
           ]
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "09:     oSaveMenu := PopupMenu():new({{\" Document \", ;\n10:                   {|| SaveDoc()}}, {\" Text     \", ;\n11:                   {|| SaveText()}}})",
+            "reason": "Trailing semicolons explicitly continue the menu initializer through both action blocks."
+          }
+        ]
       }
     },
     "0023": {

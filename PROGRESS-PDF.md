@@ -7894,3 +7894,9 @@ also appear on their own row in the separate constructor example.
 The menu listings use explicit semicolons for source continuations.
 Verified all 185 March reader exports against the preceding build
 with only the savescreen join applied.
+
+March 1993 article 0022, numbered menu listings 1–6. Verified 346
+numbered source rows. Recorded Keep where the Clipper declarations,
+calls and menu initializers use trailing semicolons, and where comments
+on consecutive numbered rows repeat their own // delimiters. All 185
+March reader exports matched the previous build byte for byte.
