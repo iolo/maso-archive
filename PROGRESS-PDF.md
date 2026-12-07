@@ -8156,3 +8156,10 @@ worked output also shows the user entering 5 after the prompt. Kept
 the boundary. The transcribed FORMAT ends at a comma and its final
 characters remain unverified. Checked the regenerated October PDF
 exports against the combined reader.
+
+August 1985 article 0010, Fortran printer line 68 on printed page 112.
+The archived reading identifies a missing expression tail after IROW(.
+The following labeled CONTINUE terminates DO 260. Added this evidence
+to the existing Keep record so the two rows can be distinguished even
+though the first is incomplete. Verified the August reader projection
+against the combined build.
