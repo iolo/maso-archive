@@ -7300,3 +7300,12 @@ beside the second MSG row still spell part of NO FILE, and the
 preceding DB ends in a comma. Joined the trailing operands after
 removing the object column. The source retains the original addressed
 rows. The regenerated October reader differed only at this join.
+
+October 1987 cataloged reader exports, logical-line coverage check.
+Regenerated all 258 exports. Of these, 173 multiline exports have
+boundary records and 83 exports have at most one logical line. The
+remaining two are article 0036's TL/1 erratum variants. Compared every
+row with its numbered original after applying November article 0017's
+correction. The corrected listing 14 reproduces all 66 rows of the
+original listing 15. Corrected listing 15 retains all 82 rows of the
+original listing 14, with line 1150 moved immediately before line 1070.
