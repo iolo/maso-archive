@@ -6992,3 +6992,10 @@ March 1987 article 0011, two Prolog figure listings, and article
 and one between the commands, each of which ends with Return. The
 figure exporter now checks boundary matches after verifying the
 source page and caption evidence. All 16 March reader outputs matched.
+
+March 1987 article 0015, two DEBUG sessions and fourteen annotated
+CLEANUP examples. Keep 202 boundaries. The dump offsets advance by
+10H. The assembly excerpts use arrows to highlight instructions and
+vertical colon guides to connect labels and omitted blocks. Even
+where the comment continues across MOV and INT, each mnemonic starts
+a separate instruction. All 16 March reader projections matched.

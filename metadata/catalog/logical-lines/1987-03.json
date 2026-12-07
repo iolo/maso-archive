@@ -2759,97 +2759,209 @@
         "items": [
           "l1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A>debug command.com\n-d0000\n0C74:0000  CD 20 00 40 00 9A F0 FE-1D F0 42 02 6E 09 70 02  M .@..p~.pB.n.p.\n0C74:0010  6E 09 C4 04 9E 08 6E 09-01 01 01 00 02 FF FF FF  n.D...n.........\n0C74:0020  FF FF FF FF FF FF FF FF-FF FF FF FF 70 0C C6 2A  ............p.F*\n0C74:0030  6E 09 14 00 18 00 74 0C-FF FF FF FF 00 00 00 00  n.....t.........\n0C74:0040  00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00  ................\n0C74:0050  CD 21 CB 00 00 00 00 00-00 00 00 00 00 20 20 20  M!K..........\n0C74:0060  20 20 20 20 20 20 20 20-00 00 00 00 00 20 20 20          .....\n0C74:0070  20 20 20 20 20 20 20 20-00 00 00 00 00 00 00 00          ........\n-g04c4:096e\n\nThe IBM Personal Computer DOS\nVersion 3.10 (C)Copyright International Business Machines Corp 1981, 1985\n             (C)Copyright Microsoft Corp 1981, 1985",
+            "reason": "The DOS and DEBUG prompts introduce separate commands. The dump offsets increase by 10H on each row. The go command precedes the DOS version and copyright banner."
+          }
+        ]
       },
       "l2": {
         "items": [
           "l2"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A>debug command.com\n-d0080\n103F:0080  00 0D 63 6F 6D 6D 61 6E-64 2E 63 6F 6D 0D 00 00  ..command.com...\n103F:0090  00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00  ................\n103F:00A0  00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00  ................\n103F:00B0  00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00  ................\n103F:00C0  00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00  ................\n103F:00D0  00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00  ................\n103F:00E0  00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00  ................\n103F:00F0  00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00  ................",
+            "reason": "The DOS and DEBUG prompts introduce separate commands. The dump offsets increase by 10H on each row."
+          }
+        ]
       },
       "l3": {
         "items": [
           "l3"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "        MSG_PART_1 DB 13,10,'DELETE $'  ;<CR>,<LF>,then message\n        MSG_PART_2 DB ' (Y/N)? $'       ;End with a '$' for DOS\n\nCLEANUP PROC    NEAR\n        MOV     DX,5CH                  ;Point to FCB of desired file\n        MOV     AH,11H                  ;Ask for DOS service 11H,\n        INT     21H                     ; which looks for first match.\n        TEST    AL,1                    ;Found?\n        JNZ     END                     ;No, exit\n\nTOP:\n  ......LEA     DX,MSG_PART_1           ;Get offset of first part of message\n  :     MOV     AH,9                    ;DOS service 9 prints until it finds a '$'\n  :     INT     21H                     ;Print out first part of message\n  :     MOV     BX,81H                  ;FCB in DTA from last search\n  :     MOV     AH,2                    ;Going to print with DOS service 2\n  :     MOV     CX,0BH                  ;11 characters per file\nTHELOOP:                                ;Print loop\n  :  ...MOV     DL,[BX]                 ;Get a character,\n  :  :  INC     BX                      ; and increment the pointer\n  :  :  INT     21H                     ;Print it\n  :  :..LOOP    THELOOP\n  :\n  :     LEA     DX,MSG_PART_2           ;Print (Y/N)? part\n  :     MOV     AH,9\n  :     INT     21H\n  :     :\n  :     [Get Response and delete if needed]\n  :     :\n  :.....[Find Next file]\n\nEND:    [Exit]",
+            "reason": "Each instruction, label and directive has its own source row. Arrows highlight individual rows and the vertical colon guides carry the flow through omitted instructions."
+          }
+        ]
       },
       "l31": {
         "items": [
           "l31"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "  -->   MOV     DX,5CH                  ;Point to FCB of desired file\n        MOV     AH,11H                  ;Ask for DOS service 11H,\n        INT     21H                     ; which looks for first match.\n        TEST    AL,1                    ;Found?\n        JNZ     END                     ;No, exit\n        :\n        :\nEND:    [Exit]",
+            "reason": "Each instruction, label and directive has its own source row. Arrows highlight individual rows and the vertical colon guides carry the flow through omitted instructions."
+          }
+        ]
       },
       "l32": {
         "items": [
           "l32"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "        MOV     DX,5CH                  ;Point to FCB of desired file\n        MOV     AH,11H                  ;Ask for DOS service 11H,\n        INT     21H                     ; which looks for first match\n  -->   TEST    AL,1                    ;Found?\n        JNZ     END                     ;No, exit",
+            "reason": "Each instruction, label and directive has its own source row. Arrows highlight individual rows and the vertical colon guides carry the flow through omitted instructions."
+          }
+        ]
       },
       "l33": {
         "items": [
           "l33"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "        TEST    AL,1                    ;Found?\n        JNZ     END                     ;No, exit\n        :\nEND:    [Exit]",
+            "reason": "Each instruction, label and directive has its own source row. Arrows highlight individual rows and the vertical colon guides carry the flow through omitted instructions."
+          }
+        ]
       },
       "l4": {
         "items": [
           "l4"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TOP:\n  ......LEA     DX,MSG_PART_1           ;Get offset of first part of message\n  :     MOV     AH,9                    ;DOS service 9 prints until it finds a '$'\n  :     INT     21H                     ;Print out first part of message\n  :     MOV     BX,81H                  ;FCB in DTA from last search\n  :     MOV     AH,2                    ;Going to print with DOS service 2\n  :     MOV     CX,0BH                  ;11 characters per file\nTHELOOP:                                ;Print loop\n  :  ...MOV     DL,[BX]                 ;Get a char,\n  :  :  INC     BX                      ; and increment the pointer.\n  :  :  INT     21H                     ;Print it.\n  :  :..LOOP    THELOOP\n  :\n  :     LEA     DX,MSG_PART_2           ;Print (Y/N)? part\n  :     MOV     AH,9\n  :     INT     21H\n  :     MOV     AH,1                    ;Use DOS service 1--key input\n  :     INT     21H                     ;Get pushed key\n  :     CMP     AL,'Y'                  ;Was it a 'Y'?\n  :     JE      DELETE                  ;Yes; delete.\n  :     CMP     AL,'y'                  ;No...was it perhaps a 'y'?\n  :     JNE     SAVE                    ;No--save this file (response not Y or y).\nDELETE: MOV     DX,80H                  ;Point to FCB of found file\n  :     MOV     AH,13H                  ;Use DOS service 13H to delete it.\n  :     INT     21H\nSAVE:   MOV     DX,5CH                  ;Search for next match--point to original FCB\n  :     MOV     AH,12H                  ;Search for next match\n  :     INT     21H\n  :     TEST    AL,1                    ;Found?\n  :.....JZ      TOP                     ;Yes, continue.\nEND:    INT     20H                     ;Exit.\n\nCLEANUP ENDP\nCODE_SEG        ENDS\n        END                             ;End 'Entry' so DOS will go to 'Entry' first.",
+            "reason": "Each instruction, label and directive has its own source row. Arrows highlight individual rows and the vertical colon guides carry the flow through omitted instructions."
+          }
+        ]
       },
       "l41": {
         "items": [
           "l41"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "    --> MSG_PART_1 DB 13,10,'DELETE $'   ;<CR>,<LF>,then message\n        :\nCLEANUP PROC    NEAR\n        :\n        LEA     DX,MSG_PART_1           ;Get offset of first part of message\n        MOV     AH,9                    ;DOS service 9 prints until it finds\n        INT     21H                     ;Print out first part of message",
+            "reason": "Each instruction, label and directive has its own source row. Arrows highlight individual rows and the vertical colon guides carry the flow through omitted instructions."
+          }
+        ]
       },
       "l42": {
         "items": [
           "l42"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "        CLEANUP PROC    NEAR\n        :\n        :\nTOP:\n  :-->  LEA     DX,MSG_PART_1           ;Get offset of first part of message\n  :     MOV     AH,9                    ;DOS service 9 prints until it finds a \"$\"\n  :     INT     21H                     ;Print out first part of message\n  :     MOV     BX,81H                  ;FCB in DTA from last search\n  :     MOV     AH,2                    ;Going to print with DOS service 2\n  :     MOV     CX,0BH                  ;11 characters per file\n  :     :\n  :     :\n  :     :\n  :     [Get Response and delete if needed]\n  :     :\n  :.....[Find Next file]\n\nEND:    INT     20H",
+            "reason": "Each instruction, label and directive has its own source row. Arrows highlight individual rows and the vertical colon guides carry the flow through omitted instructions."
+          }
+        ]
       },
       "l43": {
         "items": [
           "l43"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TOP:\n  ......LEA     DX,MSG_PART_1           ;Get offset of first part of message\n  :     MOV     AH,9                    ;DOS service 9 prints until it finds a \"$\"\n  :     INT     21H                     ;Print out first part of message\n  : --> MOV     BX,81H                  ;FCB in DTA from last search\n  : --> MOV     AH,2                    ;Going to print with DOS service 2\n  : --> MOV     CX,0BH                  ;11 characters per file\nTHELOOP:                                ;Print loop\n  :  ...MOV     DL,[BX]                 ;Get a char,\n  :  :  INC     BX                      ; and increment the pointer.\n  :  :  INT     21H                     ;Print it\n  :  :..LOOP    THELOOP\n  :     :\n  :     :\n  :     [Get Response and delete if needed]\n  :     :\n  :.....[Find Next file]",
+            "reason": "Each instruction, label and directive has its own source row. Arrows highlight individual rows and the vertical colon guides carry the flow through omitted instructions."
+          }
+        ]
       },
       "l44": {
         "items": [
           "l44"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TOP:\n  ......LEA     DX,MSG_PART_1           ;Get offset of first part of message\n  :     MOV     AH,9                    ;DOS service 9 prints until it finds a '$'\n  :     INT     21H                     ;Print out first part of message\n  :     MOV     BX,81H                  ;FCB in DTA from last search\n  :     MOV     AH,2                    ;Going to print with DOS service 2\n  :     MOV     CX,0BH                  ;11 characters per file\nTHELOOP:                                ;Print loop\n  :  ...MOV     DL,[BX]                 ;Get a char,\n  :  :  INC     BX                      ; and increment the pointer.\n  :  :  INT     21H                     ;Print it.\n  :  :..LOOP    THELOOP\n  :\n  : --> LEA     DX,MSG_PART_2           ;Print (Y/N)? part\n  : --> MOV     AH,9\n  : --> INT     21H\n  :     MOV     AH,1                    ;Use DOS service 1--key input\n  :     INT     21H                     ;Get pushed key\n  :     :\n  :     [Delete if needed]\n  :     :\n  :.....[Find Next file]",
+            "reason": "Each instruction, label and directive has its own source row. Arrows highlight individual rows and the vertical colon guides carry the flow through omitted instructions."
+          }
+        ]
       },
       "l45": {
         "items": [
           "l45"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "        MOV     AH,1                    ;Use DOS service 1--key input\n        INT     21H                     ;Get pushed key\n  -->   CMP     AL,'Y'                  ;Was it a 'Y'?\n  -->   JE      DELETE                  ;Yes; delete\n  -->   CMP     AL,'y'                  ;No...was it perhaps a 'y'?\n  -->   JNE     SAVE                    ;No--save this file (response not Y or y)\n        :\nDELETE: [Delete the file]\n        :\nSAVE:   [Find the Next Match]",
+            "reason": "Each instruction, label and directive has its own source row. Arrows highlight individual rows and the vertical colon guides carry the flow through omitted instructions."
+          }
+        ]
       },
       "l46": {
         "items": [
           "l46"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "  -->   CMP     AL,'Y'                  ;Was it a 'Y'?\n  -->   JE      DELETE                  ;Yes; delete\n  -->   CMP     AL,'y'                  ;No...was it perhaps a 'y'?\n  -->   JNE     SAVE                    ;No--save this file (response not Y or y)\nDELETE: MOV     DX,80H                  ;Point to FCB of found file\n        MOV     AH,13H                  ;Use DOS service 13H to delete it\n        INT     21H\nSAVE:   MOV     DX,5CH                  ;Search for next match--point to original FCB",
+            "reason": "Each instruction, label and directive has its own source row. Arrows highlight individual rows and the vertical colon guides carry the flow through omitted instructions."
+          }
+        ]
       },
       "l47": {
         "items": [
           "l47"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "        CMP     AL,'Y'                  ;Was it a 'Y'?\n        JE      DELETE                  ;Yes; delete\n        CMP     AL,'y'                  ;No...was it perhaps a 'y'?\n        JNE     SAVE                    ;No--save this file (response not Y or y)\nDELETE: MOV     DX,80H                  ;Point to FCB of found file\n  -->   MOV     AH,13H                  ;Use DOS service 13H to delete it\n  -->   INT     21H\nSAVE:   MOV     DX,5CH                  ;Search for next match--point to original FCB",
+            "reason": "Each instruction, label and directive has its own source row. Arrows highlight individual rows and the vertical colon guides carry the flow through omitted instructions."
+          }
+        ]
       },
       "l48": {
         "items": [
           "l48"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TOP:\n  .....[Print out message and get response]\n  :\n  :     CMP     AL,'y'                  ;No...was it perhaps a 'y'?\n  :     JNE     SAVE                    ;No--save this file (response not Y or y).\nDELETE: MOV     DX,80H                  ;Point to FCB of found file\n  :     MOV     AH,13H                  ;Use DOS service 13H to delete it.\n  :     INT     21H\nSAVE:   MOV     DX,5CH                  ;Search for next match--point to original FCB\n  :-->  MOV     AH,12H                  ;Search for next match\n  :-->  INT     21H\n  :     TEST    AL,1                    ;Found?\n  :.....JZ      TOP                     ;Yes, continue.\nEND:    INT     20H                     ;Exit.\nCLEANUP ENDP",
+            "reason": "Each instruction, label and directive has its own source row. Arrows highlight individual rows and the vertical colon guides carry the flow through omitted instructions."
+          }
+        ]
       },
       "l49": {
         "items": [
           "l49"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "        MOV     AH,12H                  ;Search for next match\n        INT     21H\n  -->   TEST    AL,1                    ;Found?\n        JZ      TOP                     ;Yes, continue.",
+            "reason": "Each instruction, label and directive has its own source row. Arrows highlight individual rows and the vertical colon guides carry the flow through omitted instructions."
+          }
+        ]
       },
       "cleanup": {
         "items": [
