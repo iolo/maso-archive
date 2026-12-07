@@ -586,6 +586,19 @@ def reader_inventory(data, projection):
                 record[range_field] = spans
                 if extracted == replay and not record.get('unnumbered_blank_rows') and edges:
                     record['keep_extracted_export_rows'] = dict(first_row=1, last_row=edges + 1)
+                elif extracted == replay and layout.get('unnumbered_blank_review'):
+                    pattern = layout.get('continuation_pattern', r'     [0-9A-F]{4} (?:[0-9A-F]{2}){1,4}')
+                    printed_rows = [line for line in printed.splitlines()
+                                    if not (layout.get('object_continuations') and re.fullmatch(pattern, line))]
+                    rows = extracted.splitlines()
+                    blanks = [i for i, line in enumerate(printed_rows) if not line]
+                    if (len(printed_rows) != len(rows) or any(rows[i] for i in blanks) or
+                            [row for row, original in zip(rows, printed_rows) if original] != numbered.splitlines()):
+                        raise ValueError(f'{filename}: blank positions differ from the numbered printout')
+                    record['physical_export_row_count'] = len(rows)
+                    record['uncertain_before_export_rows'] = sorted(
+                        {n for i in blanks for n in (i + 1, i + 2) if 2 <= n <= len(rows)})
+                    record['unnumbered_blank_review'] = layout['unnumbered_blank_review']
             if 'keep_after_physical_rows' in layout:
                 physical = scan_assembly_source(printed, layout)
                 origins = [[i] for i in range(1, len(physical.splitlines()) + 1)]

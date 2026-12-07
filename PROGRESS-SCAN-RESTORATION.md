@@ -8079,3 +8079,11 @@ archived prose row ranges. In encode-input the second encode test
 begins on an indented row after the first test's &&. The following
 error call occupies a separate row. Rebuilt the May exports and passed
 the reader comparison for all 7,756 paper exports.
+
+February 1987 numbered assembler and Pascal printouts. Replayed eight
+exports with 50 unnumbered blank rows. Verified 3,324 Keep boundaries
+between neighboring numbered entries. The 100 breaks touching blanks
+are Uncertain because the printout supplies no source ordinal for the
+blank itself. The reader inventory records their exact export positions
+after removing object-code continuation rows. All 7,756 reader
+comparisons passed.

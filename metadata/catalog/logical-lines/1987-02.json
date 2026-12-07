@@ -141,7 +141,8 @@
               1,
               315
             ]
-          ]
+          ],
+          "unnumbered_blank_review": "Uncertain whether an unnumbered blank in the printout belongs to the source. Preserve the blank and its adjacent breaks."
         },
         "boundary_review": "Keep between the 316 numbered source entries. Row 58 includes the reviewed comment fragment. The recorded listing-column exclusions cover object bytes and expanded instructions, and seven unnumbered blank rows remain in the export."
       },
@@ -966,7 +967,8 @@
               1,
               434
             ]
-          ]
+          ],
+          "unnumbered_blank_review": "Uncertain whether an unnumbered blank in the printout belongs to the source. Preserve the blank and its adjacent breaks."
         },
         "boundary_review": "Keep the 435 separately numbered source rows. The recorded gaps in printed numbering do not merge the surrounding statements."
       },
@@ -1060,7 +1062,8 @@
               1,
               38
             ]
-          ]
+          ],
+          "unnumbered_blank_review": "Uncertain whether an unnumbered blank in the printout belongs to the source. Preserve the blank and its adjacent breaks."
         },
         "boundary_review": "Keep the 39 separately numbered source rows. The Pascal printout advances its ordinal at each source row, with variable increments."
       },
@@ -1082,7 +1085,8 @@
               1,
               183
             ]
-          ]
+          ],
+          "unnumbered_blank_review": "Uncertain whether an unnumbered blank in the printout belongs to the source. Preserve the blank and its adjacent breaks."
         },
         "boundary_review": "Keep the 184 separately numbered source rows. The Pascal printout advances its ordinal at each source row, with variable increments."
       },
@@ -1103,7 +1107,8 @@
               1,
               116
             ]
-          ]
+          ],
+          "unnumbered_blank_review": "Uncertain whether an unnumbered blank in the printout belongs to the source. Preserve the blank and its adjacent breaks."
         },
         "boundary_review": "Keep the 117 separately numbered source rows. The Pascal printout advances its ordinal at each source row, with variable increments."
       },
@@ -1128,7 +1133,8 @@
               1,
               425
             ]
-          ]
+          ],
+          "unnumbered_blank_review": "Uncertain whether an unnumbered blank in the printout belongs to the source. Preserve the blank and its adjacent breaks."
         },
         "boundary_review": "Keep the 426 separately numbered source rows. The Pascal printout advances its ordinal at each source row, with variable increments."
       }
@@ -1248,7 +1254,8 @@
               1,
               83
             ]
-          ]
+          ],
+          "unnumbered_blank_review": "Uncertain whether an unnumbered blank in the printout belongs to the source. Preserve the blank and its adjacent breaks."
         },
         "boundary_review": "Keep the 84 separately numbered source rows. Printed ordinals advance from 1 in steps of 1."
       },
@@ -1303,7 +1310,8 @@
               1,
               1540
             ]
-          ]
+          ],
+          "unnumbered_blank_review": "Uncertain whether an unnumbered blank in the printout belongs to the source. Preserve the blank and its adjacent breaks."
         },
         "boundary_review": "Keep the 1541 separately numbered source rows. Printed ordinals advance from 1 in steps of 1. The 66 extra object-code rows continue the preceding entries."
       },
@@ -1516,7 +1524,8 @@
               1,
               46
             ]
-          ]
+          ],
+          "unnumbered_blank_review": "Uncertain whether an unnumbered blank in the printout belongs to the source. Preserve the blank and its adjacent breaks."
         },
         "boundaries": [
           {
@@ -2423,7 +2432,8 @@
               1,
               278
             ]
-          ]
+          ],
+          "unnumbered_blank_review": "Uncertain whether an unnumbered blank in the printout belongs to the source. Preserve the blank and its adjacent breaks."
         },
         "omit_rows": [
           ":ASM"
