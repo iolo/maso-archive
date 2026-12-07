@@ -7027,3 +7027,10 @@ comment lines and eight print assembler line numbers. Three BANK DOS
 object filename notices and one MICRO ASSEMBLER notice interrupt the
 printed listings on separate rows. The existing export omits these
 notices. All 16 March reader outputs matched after regeneration.
+
+March 1987 article 0014 listing 6 and April 1987 article 0017,
+two directory dumps. Keep the Hangul mapping rows across both
+printed blocks. Each begins with a DW directive. The MSX-DOS dump
+advances by 10H per row, and the CP/M example consistently pairs
+filename and allocation rows before the E5 padding. All 16 March
+and 25 April reader outputs matched after regeneration.

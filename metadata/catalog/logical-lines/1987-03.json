@@ -2868,6 +2868,13 @@
         "format": "asm",
         "omit_rows": [
           "옛한글."
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": ";순차 배열(Sort)이 가능 하도록 Ascii code를 사상(mapping)한다.\n\n옛한글.\neoh_map         dw      000h,001h,002h,003h,004h,005h,006h,007h\n                dw      008h,009h,00ah,00bh,00ch,00dh,00eh,00fh\n                dw      010h,011h,012h,013h,014h,015h,016h,017h\n                dw      018h,019h,01ah,01bh,01ch,01dh,01eh,01fh\n                dw      020h,021h,022h,0a3h,0a2h,0a6h,0a9h,027h\n                dw      028h,029h,0a0h,0d9h,02ch,02dh,02eh,02fh\n                dw      0aeh,0b0h,0b2h,0afh,0adh,0aah,0c2h,0c1h\n                dw      0b5h,087h,082h,03bh,0deh,03dh,0dfh,03fh\n                dw      0a8h,093h,096h,0a5h,08ch,08eh,090h,09ah\n                dw      0ceh,0cdh,0d4h,0cch,081h,0dch,0d6h,0c6h\n                dw      0cah,0a4h,084h,08bh,0b1h,0d5h,099h,0bah\n                dw      098h,085h,094h,05bh,0b6h,05dh,0a7h,0d8h\n                dw      060h,09ch,0d7h,0bbh,0b4h,08dh,08fh,0c0h\n                dw      0cbh,0c5h,0c7h,0c3h,0ddh,0dbh,0d3h,0c4h\n                dw      0c8h,0a1h,083h,086h,0ach,0c9h,0beh,0b9h\n\n                dw      0bdh,0cfh,0bch,0d2h,0b3h,0dah,07eh\n;새한글.\nneoh_map_2      dw      000h,001h,002h,003h,004h,005h,006h,007h\n                dw      008h,009h,00ah,00bh,00ch,00dh,00eh,00fh\n                dw      010h,011h,012h,013h,014h,015h,016h,017h\n                dw      018h,019h,01ah,01bh,01ch,01dh,01eh,01fh\n                dw      020h,021h,022h,023h,024h,025h,026h,027h\n                dw      028h,029h,02ah,02bh,02ch,02dh,02eh,02fh\n                dw      030h,031h,032h,033h,034h,035h,036h,037h\n                dw      038h,039h,03ah,03bh,03ch,03dh,03eh,03fh\n                dw      040h,093h,096h,0a5h,08ch,08eh,090h,09ah\n                dw      0ceh,0cdh,0d4h,0cch,081h,0dch,0d6h,0c6h\n                dw      0cah,0a4h,084h,08bh,0b1h,0d5h,099h,0bah\n                dw      098h,085h,094h,05bh,05ch,05dh,05eh,05fh\n                dw      060h,09ch,0d7h,0bbh,0b4h,08dh,08fh,0c0h\n                dw      0cbh,0c5h,0c7h,0c3h,0ddh,0dbh,0d3h,0c4h\n                dw      0c8h,0a1h,083h,086h,0ach,0c9h,0beh,0b9h",
+            "reason": "Each mapping row begins with its own DW directive, including the first row of the second block. The headings introduce separate mapping tables."
+          }
         ]
       },
       "listing-7": {
