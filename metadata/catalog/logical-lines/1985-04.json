@@ -2252,7 +2252,8 @@
         "item_rows": [
           10,
           19
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The alternatives arrange the same integers in two or five output rows. The indentation places each additional row under the corresponding choice."
       },
       "primary-q28-program": {
         "items": [
@@ -2316,7 +2317,8 @@
         "item_rows": [
           8,
           9
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The question occupies the first row and the four numbered results occupy the second."
       },
       "primary-q31-program": {
         "items": [
@@ -2442,7 +2444,8 @@
         "item_rows": [
           8,
           15
-        ]
+        ],
+        "boundary_review": "Keep all breaks. Each alternative grows from one to four numbers or letters over four successive rows."
       },
       "middle-q16-question": {
         "items": [
@@ -2475,7 +2478,8 @@
         "item_rows": [
           2,
           3
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The first row contains complete alternatives 1 and 2. The second starts with alternative 3 and ends with 4."
       },
       "middle-q24-question": {
         "items": [
@@ -2585,7 +2589,8 @@
         "item_rows": [
           12,
           23
-        ]
+        ],
+        "boundary_review": "Keep all breaks. Each numbered alternative has four statement rows. The first two alternatives share columns, with GOTO, assignments and REM aligned under the appropriate number."
       },
       "middle-q31-program": {
         "items": [
@@ -2947,7 +2952,8 @@
         "item_rows": [
           9,
           18
-        ]
+        ],
+        "boundary_review": "Keep all breaks. Each alternative contains five output rows, beginning with a numeric field followed by KIM-3. The later rows distinguish formatting choices."
       },
       "open-q07-program": {
         "items": [
@@ -2968,7 +2974,8 @@
         "item_rows": [
           7,
           10
-        ]
+        ],
+        "boundary_review": "Keep all breaks. Every alternative has two output rows. Their placement distinguishes a literal K$ from the displayed text."
       },
       "open-q10-question": {
         "items": [
@@ -3013,7 +3020,8 @@
         "item_rows": [
           12,
           17
-        ]
+        ],
+        "boundary_review": "Keep all breaks. Each alternative gives three rows of three digits, matching the three input records in the paired question."
       },
       "open-q17-program": {
         "items": [
@@ -3076,7 +3084,8 @@
         "item_rows": [
           12,
           28
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The question precedes four numbered alternatives. Each contains four distinct BASIC statements ending in NEXT K."
       },
       "open-q21-program": {
         "items": [
@@ -3161,7 +3170,8 @@
         "item_rows": [
           12,
           15
-        ]
+        ],
+        "boundary_review": "Keep all breaks. Each numbered choice gives two vertically ordered numeric results."
       },
       "open-q28-program": {
         "items": [

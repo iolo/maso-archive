@@ -9981,3 +9981,9 @@ graphics routines, RENUM and CLOAD transcripts, and examination examples
 with numbered alternatives or labeled output. The high-school question
 7 pattern has three distinct rows of one, three and five Cs. The April
 reader export matched its preceding build.
+
+April 1985 article 0047, examination choices. Reviewed ten additional
+multi-line examples. In primary question 27, the same integers appear
+in different row and column orders by design. In open question 20,
+each choice contains four BASIC statements ending in NEXT K. The April
+reader export matched the preceding build.
