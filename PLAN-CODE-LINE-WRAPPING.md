@@ -143,5 +143,10 @@ overlap or transcriptions on another page still need article-level review.
 September 1984 article 0030's mini-monitor now spans all 24 original
 listing panels. Its catalog records the page 212 comment join, the page
 217 quoted-string join, and a terminal login printed inside the page 213
-data table. The figure audit still identifies image-only listings in
-September articles 0032, 0033, 0034, 0040, and 0043.
+data table. The identified listings in September articles 0032, 0033,
+0034, 0040, and 0043 now have exports. Their original monitor rows,
+maze cells, Korean BASIC statements, and assembly panels remain linked
+to their printed regions. PROGRESS-PDF.md records uncertain glyphs,
+eight unresolved telephone-directory breaks, and character substitutions
+in the maze game. All 134 September exports passed the reader check.
+The collection-wide figure review remains open.
