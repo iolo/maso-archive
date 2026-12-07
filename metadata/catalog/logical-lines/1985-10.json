@@ -2050,7 +2050,14 @@
           "likes-facts"
         ],
         "format": "pro",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "like(chulsu, younghee). /* Chulsu likes Younghee. */\nlike(chulsu, sunhee).   /* Chulsu likes Sunhee.   */\nlike(younghee, sunhee). /* Younghee likes Sunhee. */\nlike(sunhee, chulsu).  /* Sunhee likes Chulsu.   */",
+            "reason": "Each fact shares its row with its translation in a comment."
+          }
+        ]
       },
       "query-younghee": {
         "blocks": [
@@ -2135,7 +2142,14 @@
           "ans-facts"
         ],
         "format": "pro",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "ans(this). /* 1 */\nans(that). /* 2 */",
+            "reason": "Each answer fact carries its own numbered comment."
+          }
+        ]
       },
       "ans-query": {
         "blocks": [
@@ -2177,7 +2191,14 @@
           "reign-example"
         ],
         "format": "pro",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "on_throne(X, Y) :- year_of_reign(X, A, B),\n                      Y >= A, Y <= B.\n\nyear_of_reign(duarte, 1433, 1438).\nyear_of_reign(alfonso_V, 1438, 1481).\nyear_of_reign(john_II, 1481, 1495).",
+            "reason": "The indented year bounds continue the rule. After the blank row each monarch has one fact."
+          }
+        ]
       },
       "book-term": {
         "blocks": [
@@ -2214,7 +2235,14 @@
           "member-rules"
         ],
         "format": "pro",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "/* 1 */ member(X, [X|_]).\n/* 2 */ member(X, [_|L]) :-member(X, L).",
+            "reason": "The numbered base and recursive cases occupy separate rows."
+          }
+        ]
       },
       "member-query": {
         "blocks": [
@@ -2235,21 +2263,47 @@
           "go-rules"
         ],
         "format": "pro",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "go(X, X).\ngo(X, Y) :-door(X, Z), go(Z, Y).",
+            "reason": "The base case and recursive case are separate clauses."
+          }
+        ]
       },
       "door-facts": {
         "blocks": [
           "door-facts"
         ],
         "format": "pro",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "door(a, b).\ndoor(b, c).\ndoor(c, d).\ndoor(g, e).\ndoor(b, e).\ndoor(d, e).\ndoor(e, f).",
+            "reason": "Each row is a complete two-room door fact."
+          }
+        ]
       },
       "go-rules-improved": {
         "blocks": [
           "go-rules-improved"
         ],
         "format": "pro",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "go(X, X, _).\ngo(X, Y, T) :- door(X, Z), not(member(Z, T)),",
+            "reason": "The base fact ends before the recursive rule head."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "go(X, Y, T) :- door(X, Z), not(member(Z, T)),\n go'(Z, Y, [Z|T]).",
+            "reason": "The comma permits a source newline before the recursive call. The preceding row also reaches the printed column edge."
+          }
+        ]
       },
       "go-query": {
         "blocks": [
@@ -2263,7 +2317,14 @@
           "cut-facts"
         ],
         "format": "pro",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "ans(this) :-!.\nans(that).",
+            "reason": "The first clause includes a cut. The alternative fact begins on its own row."
+          }
+        ]
       },
       "cut-result": {
         "blocks": [
@@ -2284,7 +2345,14 @@
           "not-rules"
         ],
         "format": "pro",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "not(P) :- call(P), !, fail. /* 1 */\nnot(P).                   /* 2 */",
+            "reason": "The first rule calls its argument and cuts. The fallback fact has its own numbered row."
+          }
+        ]
       },
       "derivative-rules": {
         "blocks": [
@@ -2292,7 +2360,14 @@
           "derivative-rest"
         ],
         "format": "pro",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "/* dc/dX = 0 */\nd(C,X,0) :- atomic(C).\n/* dX/dX = 1 */\nd(X,X,1).\n\n/* d(U+V)/dX = dU/dX + dV/dX */\nd(U+V,X,A) :- d(U,X,A), d(U,X,B).\n\n/* d(U-V)/dX = dU/dX - dV/dX */\nd(U-V,X,A-B) :- d(U,X,A), d(U,X,B).\n\n/* d(c*U)/dX = c * dU/dX */\nd(C*U,X,C*A) :- atomic(C), C \\= X, d(U,X,A).\n\n/* d(U*V)/dX = U*dV/dX + V*dU/dX */\nd(U*V,X,B*U+A*V) :- d(U,X,A), d(V,X,B).",
+            "reason": "Each differentiation formula is a comment on its own row followed by the corresponding rule."
+          }
+        ]
       },
       "derivative-query": {
         "blocks": [
@@ -2313,7 +2388,14 @@
           "grammar-program"
         ],
         "format": "pro",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "sentence(SS, S) :-\n  noun_phrase(SS, S1), verb_phrase(S1, S).\n\nnoun_phrase(NN, N) :-\n  determiner(NN, N1), noun(N1, N).\n\nnoun_phrase(NN, N) :-\n  proper_noun(NN, N).\n\nverb_phrase(VV, V) :-\n  verb_trans(VV, V1), noun_phrase(V1, V).\nverb_phrase(VV, V) :- verb_intrans(VV, V).\ndeterminer([the|D], D).\ndeterminer([a|D], D).\nproper_noun([mary|P], P).\nproper_noun([john|P], P).\nnoun([cat|N], N).\nnoun([dog|N], N).\nverb_trans([likes|V], V).\nverb_intrans([sleeps|V], V).",
+            "reason": "The indented goals follow the phrase heads. The lexical entries each form a separate complete clause."
+          }
+        ]
       },
       "sentence-tests": {
         "blocks": [
@@ -2425,7 +2507,14 @@
           "repeat-rules"
         ],
         "format": "pro",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "repeat.\nrepeat :-repeat.",
+            "reason": "The base fact precedes the recursive alternative."
+          }
+        ]
       },
       "repeat-example": {
         "blocks": [
@@ -2446,14 +2535,28 @@
           "factorial-first"
         ],
         "format": "pro",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "fact(0,1) :-!.\nfact(X,Y) :-\n  Z1 is X-1 ,\nfact(Z1,Z2) ,\nY is X*Z2 .",
+            "reason": "The base case precedes the recursive clause. Its decrement, recursive call and multiplication occupy successive rows."
+          }
+        ]
       },
       "if-code": {
         "blocks": [
           "if-code"
         ],
         "format": "pro",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "task :- condition, !, fail.\ntask :- task2.",
+            "reason": "Two clauses define task. The cut and fail goals are in the first clause."
+          }
+        ]
       },
       "hanoi-session": {
         "blocks": [
@@ -2481,7 +2584,14 @@
           "copy-program"
         ],
         "format": "pro",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "new_get(X) :-\n  repeat, get0(X).\n\ntype(File) :-\n/* type contents of File */\nsee(File), tell(user),\nnew_get(X), put(X),\nX=26, !, seen.",
+            "reason": "The input helper and file-copy predicate occupy separate blocks. The explanatory comment precedes the sequence of goals."
+          }
+        ]
       },
       "startup-session": {
         "blocks": [

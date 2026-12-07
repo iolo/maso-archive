@@ -6171,3 +6171,11 @@ has an opening F prompt and two C continuation prompts. In the March
 source row alongside its stack annotation. The English and Korean
 September square examples both place the invocation after the
 definition terminator. The six volume projections regenerated exactly.
+
+October 1985 article 0014, Prolog source downloads. Six of the 21
+program excerpts occupy a single row. The other fifteen have 67 Keep
+breaks and one Uncertain. In the revised path-search rule on archived
+PDF page 132, the recursive call follows a comma near the column edge.
+Both a deliberate break between goals and a paper wrap fit the scan.
+The existing break and its region reference are retained. Regeneration
+reproduced all 25 October reader article projections.
