@@ -43,7 +43,14 @@
           "bas2"
         ],
         "format": "bas",
-        "basic_checksum_prefix": true
+        "basic_checksum_prefix": true,
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "00-10 REM\n00-20 REM   ADBUG RELOCATING PROGRAM\n00-30 REM   ------------- ----------\n00-40 REM\n52-50 HOME : VTAB 10\nC8-60 LG = 47:PCL = 58:BG = 2 * 2 ^ 12:ED = 3 * 2 ^ 12\n0D-70 PRINT CHR$ (4);\"BLOAD ADBUG,A$2000\"\n57-80 BS = 12276: GOSUB 390:ND = A0\n07-90 BS = BS + 2: GOSUB 390:FD = A0\n99-100 BS = BS + 2: GOSUB 390:XT = A0\n49-110 BS = BS + 2: GOSUB 390:NT = A0\n09-120 BS = BS + 2: GOSUB 390:FT = A0\nD9-130 BS = BS + 2: GOSUB 390:DT = A0\n07-140 INPUT \"STARTING ADDRESS(HEX) -> \";HEX$\nD5-150 GOSUB 430:A2 = DECI: PRINT : PRINT \"WAIT A MOMENT, PLEASE...\"\nA1-160 CALL FD\n4B-170 DF = A2 - BG\n4A-180 A0 = BG:BS = PCL: GOSUB 400\nD6-190 CALL NT: IF PEEK (LG) < 2 THEN 230\nA2-200 BS = A0 + 1: GOSUB 390\n9F-210 IF A0 < BG OR A0 > = ED THEN 230\n62-220 A0 = A0 + DF: GOSUB 400\n91-230 CALL XT::BS = PCL: GOSUB 390\n49-240 IF A0 < FT THEN 190\n9A-250 BS = A0\n18-260 GOSUB 390\nCF-270 IF A0 < BG OR A0 > = ED THEN 290\n62-280 A0 = A0 + DF: GOSUB 400\n0A-290 BS = BS + 2: IF BS < DT THEN 260\n73-300 CALL ND: PRINT\nA3-310 INPUT \"NEW FILE NAME -> \";NM$: PRINT\n50-320 PRINT CHR$ (4);\"BSAVE \";NM$;\",A$2000,L$1000\"\n5E-330 PRINT \"RELOCATED FILE IS SAVED IN \" ;NM$;\" WITH STARTING ADDRESS $\";HEX$\n10-350 END\n00-360 REM\n00-370 REM  SUBROUTINE\n00-380 REM\n99-390 I1 = PEEK (BS + 1):I2 = PEEK (BS):A0 = I1 * 256 + I2: RETURN\n91-400 I1 = INT (A0 / 256):I2 = A0 - I1 * 256: POKE BS,I2: POKE BS + 1,I1\n56-410 RETURN\n00-420 REM\n19-430 N = LEN (HEX$)\nE3-440 DECI = 0\nA6-450 FOR I = 1 TO N\n4E-460 H$ = MID$ (HEX$,I,1)\nD2-470 IF NOT (H$ > \"9\") THEN 480\nD8-472 J = ASC (H$) - 55\nD8-478 GOTO 490\n00-480 REM\n91-482 J = ASC (H$) - 48\n00-490 REM\n49-500 DECI = DECI + J * 2 ^ (4 * (N - I))\n5B-510 NEXT I\n56-520 RETURN",
+            "reason": "Every row begins with a two-digit printed checksum and a distinct, increasing BASIC line number."
+          }
+        ]
       }
     },
     "0003": {
@@ -1969,7 +1976,14 @@
           "two"
         ],
         "format": "bas",
-        "basic_checksum_prefix": true
+        "basic_checksum_prefix": true,
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "00-1 REM :9438=?:=6:9038=?;=6:9548=6==4:9038=6>=460:9248=?:=6:9>=8=?;=6:91:8=6==4:9=68=6>=46048:59;:49<206403:9:=20>=?=684<24>=208>?=:9?<:001206403208>?=4<1:=685?>84??:90085?<:003<8;1?><9;2?00?<900?00;1865?<6:6:6:85?<4<6>03:5?<4<=:?=\n8A-2 A$ = \"D000<D000.FFFFM NC083 ND6FA:43 3 ND46D:54 3\": FOR I = 1 TO 112: POKE I + 792, PEEK (I * 2 + 2052) * 16 + PEEK (I * 2 + 2053) - 816: NEXT : FOR I = 1 TO 43: POKE 511 + I, ASC ( MID$ (A$,I,1)) + 128: NEXT : CALL - 144",
+            "reason": "Every row begins with a two-digit printed checksum and a distinct, increasing BASIC line number."
+          }
+        ]
       },
       "checksum": {
         "items": [
@@ -2144,7 +2158,14 @@
           "apple1"
         ],
         "format": "bas",
-        "basic_checksum_prefix": true
+        "basic_checksum_prefix": true,
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "52-10 MX = 280:MY = 192\n48-20 Z1 = INT (39 / 320 * MX)\n58-30 Z2 = INT (48 / 200 * MY)\n57-40 Z3 = INT (78 / 320 * MX)\n49-50 Z5 = INT (175 / 200 * MY)\nA1-100 HGR2 : HCOLOR= 7\n17-110 SU = .1:RU = 1 - SU\n5A-120 II = 1:C = 1\nC9-130 FOR J = 0 TO 3\n64-140 II = - II:JJ = 1\nA2-150 FOR I = 0 TO 6\n55-160 JJ = - JJ\n20-170 IF I < J OR I > 6 - J THEN 400\n23-180 IF J < 2 OR I > 2 THEN C = CMOD3 + 1\nE3-190 IF J = 3 THEN C = C - INT (C / 3) * 3 + 1\n21-200 X(1) = 0:X(2) = Z1:X(3) = Z3\n4A-210 Y(1) = 0:Y(2) = 0:Y(3) = 0\n9A-220 IF II = JJ THEN Y(2) = Z2\nA2-225 IF II < > JJ THEN Y(2) = - Z2\nCF-230 FOR N = 1 TO 11\n13-240 X1 = 3 + X(3) + I * Z1\nDA-250 Y1 = Z5 - Y(3) - J * Z2 + II * JJ * Z2 / 2\nE2-260 FOR M = 1 TO 3\nD1-270 X2 = 3 + X(M) + I * Z1\n53-280 Y2 = Z5 - Y(M) - J * Z2 + II * JJ * Z2 / 2\n1A-290 C = C - INT (C / 3) * 3 + 1\n5A-300 HCOLOR= C\n52-305 HPLOT X1,Y1 TO X2,Y2\n60-310 X1 = X2:Y1 = Y2\n1B-320 NJ = M - INT (M / 3) * 3 + 1\n21-330 XD(M) = RU * X(M) + SU * X(NJ)\n88-340 YD(M) = RU * Y(M) + SU * Y(NJ)\n5B-350 NEXT M\n1A-360 FOR P = 1 TO 3\n56-370 X(P) = XD(P):Y(P) = YD(P)\n1C-380 NEXT P\n9B-390 NEXT N\n5B-400 NEXT I\n9B-410 NEXT J",
+            "reason": "Every row begins with a two-digit printed checksum and a distinct, increasing BASIC line number."
+          }
+        ]
       },
       "pc2": {
         "items": [
@@ -2164,7 +2185,14 @@
           "apple2"
         ],
         "format": "bas",
-        "basic_checksum_prefix": true
+        "basic_checksum_prefix": true,
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "52-10 MX = 280:MY = 192\n09-20 Z1 = INT (69 / 320 * MX)\n51-30 Z2 = INT (49 / 200 * MY)\n91-40 Z3 = INT (89 / 320 * MX)\n56-50 Z4 = INT (20 / 320 * MX)\nA1-100 HGR2 : HCOLOR= 7\n5E-110 SU = .12:RU = 1 - SU\nE1-120 FOR I = 0 TO 3\nC9-130 FOR J = 0 TO 3\n19-140 IF (I - INT (I / 2) * 2) = (J - INT (J / 2) * 2) THEN 160\n5A-150 Y(1) = Z2:Y(2) = 0:Y(3) = 0:Y(4) = Z2: GOTO 170\n0A-160 Y(1) = 0:Y(2) = Z2:Y(3) = Z2:Y(4) = 0\n4B-170 X(1) = Z4:X(2) = Z4:X(3) = Z3:X(4) = Z3\n90-180 FOR N = 1 TO 18\nCF-190 X1 = X(4) + I * Z1\n4A-200 Y1 = Y(4) + J * Z2\n23-210 FOR M = 1 TO 4\n13-220 X2 = X(M) + I * Z1\n99-230 Y2 = Y(M) + J * Z2\n1F-240 HCOLOR= (M - INT (M / 2) * 2 + 1)\n52-245 HPLOT X1,Y1 TO X2,Y2\n60-250 X1 = X2:Y1 = Y2\n21-260 NJ = M - INT (M / 4) * 4 + 1\n21-270 XD(M) = RU * X(M) + SU * X(NJ)\n88-280 YD(M) = RU * Y(M) + SU * Y(NJ)\n5B-290 NEXT M\n5A-300 FOR P = 1 TO 4\n52-305 HPLOT X1,Y1 TO X2,Y2\n56-310 X(P) = XD(P):Y(P) = YD(P)\n1C-320 NEXT P\n9B-330 NEXT N\n9B-340 NEXT J\n5B-350 NEXT I",
+            "reason": "Every row begins with a two-digit printed checksum and a distinct, increasing BASIC line number."
+          }
+        ]
       },
       "pc3": {
         "items": [
@@ -2184,7 +2212,14 @@
           "apple3"
         ],
         "format": "bas",
-        "basic_checksum_prefix": true
+        "basic_checksum_prefix": true,
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "52-10 MX = 280:MY = 192\n49-20 Z1 = INT (75 / 320 * MX)\nCF-30 Z2 = INT (62 / 200 * MY)\n10-40 Z3 = INT (25 / 320 * MX)\n59-50 Z4 = INT (31 / 200 * MY)\nCE-60 Z5 = INT (223 / 200 * MY)\n89-70 Z6 = INT (35 / 320 * MX)\nA1-100 HGR2 : HCOLOR= 7\n14-110 SU = .2:RU = 1 - SU\n89-120 FOR J = 0 TO 2\nA1-130 FOR I = 0 TO 2\nCA-140 IF J = 0 AND I < > 1 THEN 360\n09-150 IF I = 1 THEN E = Z4\n4A-155 IF I < > 1 THEN E = 0\nA3-160 X(1) = 0:X(2) = Z3:X(3) = Z1\n58-170 X(4) = Z3 * 4:X(5) = Z1:X(6) = Z3\n0B-180 Y(1) = Z4:Y(2) = 0:Y(3) = 0\n22-190 Y(4) = Z4:Y(5) = Z2:Y(6) = Z2\n97-200 FOR N = 1 TO 20\n50-210 X1 = Z6 + X(6) + I * Z1\nE4-220 Y1 = Z5 - Y(6) - J * Z2 - E\nA3-230 FOR M = 1 TO 6\n13-240 X2 = Z6 + X(M) + I * Z1\n5F-250 Y2 = Z5 - Y(M) - J * Z2 - E\nD4-260 HCOLOR= M - INT (M / 3) * 3 + 1\n52-265 HPLOT X1,Y1 TO X2,Y2\n60-270 X1 = X2:Y1 = Y2\n09-280 NJ = M - INT (M / 6) * 6 + 1\n21-290 XD(M) = RU * X(M) + SU * X(NJ)\n88-300 YD(M) = RU * Y(M) + SU * Y(NJ)\n5B-310 NEXT M\nDA-320 FOR P = 1 TO 6\n56-330 X(P) = XD(P):Y(P) = YD(P)\n1C-340 NEXT P\n9B-350 NEXT N\n5B-360 NEXT I\n9B-370 NEXT J",
+            "reason": "Every row begins with a two-digit printed checksum and a distinct, increasing BASIC line number."
+          }
+        ]
       }
     },
     "0025": {
@@ -2497,7 +2532,14 @@
           "p204x2"
         ],
         "format": "bas",
-        "basic_checksum_prefix": true
+        "basic_checksum_prefix": true,
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "00-100 REM !INTEGER I,J,K,Z,D,B\n06-110 DIM A%(11),B%(11),Z%(11)\n87-120 :\n92-130 FOR I = 0 TO 11\n0D-140 Z%(I) = 2 ^ I\n90-150 NEXT\n87-160 :\n57-170 INPUT \"READ OR WRITE (R/W)?\";A$\nD0-180 IF (A$ < > \"R\") AND (A$ < > \"W\") THEN 170\nDF-190 INPUT \"INPUT FILE MANE : \";FI$\n86-200 PRINT CHR$ (4)\"BLOAD\";FI$\",A$1000\"\n1F-210 IF A$ = \"R\" THEN 1010\n49-220 IF A$ = \"W\" THEN 1510\n87-1000 :\n60-1010 FOR I = 4096 TO 8191\n11-1020 D = I - 4096\nC8-1030 GOSUB 2110\n60-1040 A%(0) = B%(1):A%(1) = B%(2):A%(2) = B%(3):A%(3) = B%(4):A%(4) = B%(5):A%(5) = B%(6):A%(6) = B%(7)\n10-1050 A%(7) = B%(8):A%(8) = B%(9):A%(9) = B%(11):A%(10) = B%(10):A%(11) = B%(0)\nC6-1060 GOSUB 2310\n88-1070 POKE B + 8192, PEEK (I)\n5B-1080 NEXT I\n8E-1090 PRINT \".\"\n87-1100 :\n09-1110 FOR I = 8192 TO 12287\n11-1120 D = PEEK (I)\nC7-1130 GOSUB 2010\nD9-1140 A%(0) = B%(4):A%(1) = B%(3):A%(2) = B%(6):A%(3) = B%(1):A%(4) = B%(2):A%(5) = B%(0):A%(6) = B%(7):A%(7) = B%(5)\nC9-1150 GOSUB 2210\n89-1160 POKE I,B\n5B-1170 NEXT I\n8E-1180 PRINT \".\"\n60-1190 GOTO 1900\n87-1500 :\n60-1510 FOR I = 4096 TO 8191\n11-1520 D = I - 4096\nC8-1530 GOSUB 2110\n58-1540 A%(0) = B%(11):A%(1) = B%(0):A%(2) = B%(1):A%(3) = B%(2):A%(4) = B%(3):A%(5) = B%(4):A%(6) = B%(5)\n49-1550 A%(7) = B%(6):A%(8) = B%(7):A%(9) = B%(8):A%(10) = B%(10):A%(11) = B%(9)\nC6-1560 GOSUB 2310\n88-1570 POKE B + 8192, PEEK (I)\n5B-1580 NEXT I\n8E-1590 PRINT \".\"\n87-1600 :\n09-1610 FOR I = 8192 TO 12287\n11-1620 D = PEEK (I)\nC7-1630 GOSUB 2010\n99-1640 A%(0) = B%(5):A%(1) = B%(3):A%(2) = B%(4):A%(3) = B%(1):A%(4) = B%(0):A%(5) = B%(7):A%(6) = B%(2):A%(7) = B%(6)\nC9-1650 GOSUB 2210\n89-1660 POKE I,B\n5B-1670 NEXT I\n8E-1680 PRINT \".\"\n60-1690 GOTO 1900\n87-1900 :\n21-1910 INPUT \"OUTPUT FILE NAME : \";FI$\n87-1920 PRINT CHR$ (4)\"BSAVE\";FI$\",A$2000,L$1000\"\n10-1930 END\n87-2000 :\nCC-2010 FOR Z = 7 TO 0 STEP - 1\nE0-2020 B%(Z) = D / Z%(Z)\nDE-2030 D = D - B%(Z) * Z%(Z)\n9D-2040 NEXT Z\n56-2050 RETURN\n87-2100 :\nC9-2110 FOR Z = 11 TO 0 STEP - 1\nE0-2120 B%(Z) = D / Z%(Z)\nDE-2130 D = D - B%(Z) * Z%(Z)\n9D-2140 NEXT Z\n56-2150 RETURN\n87-2200 :\nCB-2210 B = 0\n4A-2220 FOR Z = 0 TO 7\n57-2230 B = B + Z%(Z) * A%(Z)\n9D-2240 NEXT Z\n56-2250 RETURN\n87-2300 :\nCB-2310 B = 0\n9F-2320 FOR Z = 0 TO 11\n57-2330 B = B + Z%(Z) * A%(Z)\n9D-2340 NEXT Z\n56-2350 RETURN",
+            "reason": "Every row begins with a two-digit printed checksum and a distinct, increasing BASIC line number."
+          }
+        ]
       },
       "keyboard": {
         "items": [
@@ -2532,14 +2574,28 @@
           "p209x2"
         ],
         "format": "bas",
-        "basic_checksum_prefix": true
+        "basic_checksum_prefix": true,
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "D7-100 ST = 4 * 4096\n93-110 EN = 4 * 4096 + 1 * 256 - 1\n87-115 :\nD8-120 DIM H$(15)\n92-130 FOR I = 0 TO 15\n90-140 READ A$\n91-150 H$(I) = A$\n5B-160 NEXT I\n19-170 DATA 0,1,2,3,4,5,6,7,8,9,A,B,C,D,E,F\n87-175 :\nD1-180 FOR I = ST TO EN STEP 16\nE1-190 D = I: GOSUB 400\n8F-200 FOR J = 0 TO 15\n89-210 D = PEEK (I + J): GOSUB 500\n9B-220 NEXT J\n4A-230 PRINT \": \";\n8F-240 FOR J = 0 TO 15\nA1-250 D = PEEK (I + J)\n17-260 IF D < 160 THEN PRINT \" \";: GOTO 280\n0A-270 PRINT CHR$ (D);\n9B-280 NEXT J\n97-290 PRINT\n5B-300 NEXT I\n10-310 END\n87-320 :\nE0-400 A% = D / 4096:D = D - (4096 * A%)\n11-410 B% = D / 256:D = D - (256 * B%)\nE0-420 C% = D / 16:D = D - (16 * C%)\n94-430 D% = D\nA2-440 PRINT H$(A%);H$(B%);H$(C%);H$(D%);\" : \";\n56-450 RETURN\n87-460 :\n56-500 A% = D / 16:D = D - (16 * A%)\n15-510 B% = D\nE2-520 PRINT H$(A%);H$(B%);\" \";\n56-530 RETURN",
+            "reason": "Every row begins with a two-digit printed checksum and a distinct, increasing BASIC line number."
+          }
+        ]
       },
       "ascii-dump": {
         "items": [
           "p209x5"
         ],
         "format": "bas",
-        "basic_checksum_prefix": true
+        "basic_checksum_prefix": true,
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "59-1 FOR J = 4 * 4096 + 8 * 256 TO 5 * 4096 - 1 STEP 128\n9F-2 FOR I = 8 TO 79:A = PEEK (I + J)\n0C-3 IF A < 128 + 32 THEN PRINT \".\";: GOTO 5\n0B-4 PRINT CHR$ (A);\n90-5 NEXT\n97-6 PRINT\n90-7 NEXT",
+            "reason": "Every row begins with a two-digit printed checksum and a distinct, increasing BASIC line number."
+          }
+        ]
       },
       "sample": {
         "block": "p209x6",

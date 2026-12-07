@@ -7056,3 +7056,9 @@ Addresses advance by 10H within each printed run, with an excerpt
 gap from 4410 to 47E0. In the character dump sample, line 6 of the
 BASIC program generates the break after each output row. All 25
 April reader outputs matched after regeneration.
+
+April 1987 articles 0001, 0021, 0024 and 0028, eight checksum-prefixed
+BASIC listings. Keep all 281 internal breaks. Every restored source
+row starts with a printed checksum followed by a distinct, increasing
+line number, including the long encoded REM in article 0021. All 25
+April reader outputs matched after regeneration.
