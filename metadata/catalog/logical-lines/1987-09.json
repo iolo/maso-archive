@@ -3,6 +3,53 @@
   "source": "scans",
   "layout": "reading-items",
   "articles": {
+    "0002": {
+      "loader": {
+        "items": [
+          "loader"
+        ],
+        "format": "bas"
+      },
+      "tests": {
+        "items": [
+          "data",
+          "testone",
+          "testtwo",
+          "testthree",
+          "testfour"
+        ],
+        "format": "bas"
+      }
+    },
+    "0003": {
+      "listone": {
+        "items": [
+          "listone"
+        ],
+        "format": "txt",
+        "omit_rows": [
+          "리스트 1 : 400BH 루틴과 542FH, 521CH 루틴의 내용"
+        ]
+      },
+      "listtwo": {
+        "items": [
+          "listtwo"
+        ],
+        "format": "txt",
+        "omit_rows": [
+          "리스트 2 : 정수형 복귀정의 루틴의 내용"
+        ]
+      },
+      "listthree": {
+        "items": [
+          "listthree"
+        ],
+        "format": "txt",
+        "omit_rows": [
+          "리스트 3 : 명령어들을 처리하는 루틴들의 내용"
+        ]
+      }
+    },
     "0005": {
       "badstack": {
         "items": [
@@ -56,6 +103,31 @@
         "format": "c"
       }
     },
+    "0008": {
+      "calls": {
+        "items": [
+          "calls"
+        ],
+        "format": "pas"
+      },
+      "pascal": {
+        "items": [
+          "pascal"
+        ],
+        "format": "pas"
+      },
+      "panel1": {
+        "items": [
+          "panel1"
+        ],
+        "format": "pas",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "rows": 387
+        }
+      }
+    },
     "0009": {
       "fortran": {
         "items": [
@@ -88,6 +160,14 @@
           "extra"
         ],
         "format": "bas"
+      }
+    },
+    "0012": {
+      "panel1": {
+        "items": [
+          "panel1"
+        ],
+        "format": "asm"
       }
     },
     "0016": {
@@ -156,6 +236,107 @@
           "sum"
         ],
         "format": "fth"
+      }
+    },
+    "0025": {
+      "list1": {
+        "items": [
+          "list1"
+        ],
+        "format": "bas"
+      },
+      "list2a": {
+        "items": [
+          "list2a"
+        ],
+        "format": "txt"
+      },
+      "list2b": {
+        "items": [
+          "list2b"
+        ],
+        "format": "bas"
+      },
+      "list3": {
+        "items": [
+          "list3"
+        ],
+        "format": "mac",
+        "basename": "NOTE"
+      },
+      "panel4a": {
+        "items": [
+          "panel4a"
+        ],
+        "format": "pas",
+        "basename": "VIDEXGR"
+      },
+      "panel5": {
+        "items": [
+          "panel5"
+        ],
+        "format": "pas",
+        "basename": "WRMODE"
+      },
+      "panel6a": {
+        "items": [
+          "panel6a"
+        ],
+        "format": "pas",
+        "basename": "PLOTDEMO"
+      },
+      "panel7": {
+        "items": [
+          "panel7"
+        ],
+        "format": "pas",
+        "basename": "LINEDEMO"
+      },
+      "panel8a": {
+        "items": [
+          "panel8a"
+        ],
+        "format": "pas",
+        "basename": "ASCII"
+      },
+      "panel9a": {
+        "items": [
+          "panel9a"
+        ],
+        "format": "pas",
+        "basename": "GRAPH"
+      }
+    },
+    "0027": {
+      "KJS": {
+        "items": [
+          "scr"
+        ],
+        "format": "scr",
+        "omit_rows": [
+          "KJS.scr",
+          "                         … X축으로 3만큼 이동한다."
+        ],
+        "annotation_suffixes": [
+          "      … 새 도면 작성메뉴를 선정한다.",
+          "   … “DEMO”라는 새로운 도면이름을 준다.",
+          "   … 사각형을 그린다.",
+          " … 약 1초간 멈춘다.",
+          " … X축으로 3만큼 이동할 것을 명령한다.",
+          " … 약 3초간 멈춘다",
+          " … 도면 에디터를 끝낸다."
+        ]
+      },
+      "listing": {
+        "items": [
+          "listing"
+        ],
+        "format": "lsp",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "rows": 141
+        }
       }
     },
     "0040": {

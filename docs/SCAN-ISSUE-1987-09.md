@@ -76,3 +76,13 @@ are intentional. Article 0040 reproduces the August hardcopy correction
 as a single dump with the five panel headings intact.
 
 The remaining mapped articles and the volume-wide browser check are pending.
+
+Articles 0002, 0003, 0008, 0012, 0025 and 0027 bring the pass to 47
+exports in 16 articles. The RANDOM READ loader occupies one BASIC line.
+Its DATA and four numbered tests form a second listing. The calculator
+and AutoLISP exports retain statement indentation after removing the
+387 and 141 consecutive print ordinals respectively. In KJS.scr the
+second annotation beside MOVE continues the explanation of the same
+command. The script contains seven command rows. The VIDEX Pascal files
+and NOTE.MAC use the filenames in their captions. All 47 reader entries
+matched the exported bytes. Six mapped articles and the browser check remain.
