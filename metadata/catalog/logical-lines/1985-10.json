@@ -16,7 +16,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the 24 addressed rows. Addresses advance by 16 bytes from 8FE0 through 9150."
+        "boundary_review": "Keep all 23 internal breaks. Keep the 24 addressed rows. Addresses advance by 16 bytes from 8FE0 through 9150."
       },
       "files-output": {
         "blocks": [
@@ -32,7 +32,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the 64 addressed rows. Addresses advance by 8 bytes from A000 through A1F8. The 4 introductory rows end with the sector heading."
+        "boundary_review": "Keep all 67 internal breaks. Keep the 64 addressed rows. Addresses advance by 8 bytes from A000 through A1F8. The 4 introductory rows end with the sector heading."
       },
       "fat": {
         "blocks": [
@@ -40,7 +40,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the 64 addressed rows. Addresses advance by 8 bytes from A000 through A1F8. The 3 introductory rows end with the sector heading."
+        "boundary_review": "Keep all 66 internal breaks. Keep the 64 addressed rows. Addresses advance by 8 bytes from A000 through A1F8. The 3 introductory rows end with the sector heading."
       },
       "directory": {
         "blocks": [
@@ -48,7 +48,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the 64 addressed rows. Addresses advance by 8 bytes from A000 through A1F8. The 4 introductory rows end with the sector heading."
+        "boundary_review": "Keep all 67 internal breaks. Keep the 64 addressed rows. Addresses advance by 8 bytes from A000 through A1F8. The 4 introductory rows end with the sector heading."
       },
       "sector12": {
         "blocks": [
@@ -56,7 +56,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the 65 addressed rows. Addresses advance by 8 bytes from A000 through A200. The 4 introductory rows end with the sector heading."
+        "boundary_review": "Keep all 68 internal breaks. Keep the 65 addressed rows. Addresses advance by 8 bytes from A000 through A200. The 4 introductory rows end with the sector heading."
       },
       "sector13": {
         "blocks": [
@@ -64,7 +64,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the 65 addressed rows. Addresses advance by 8 bytes from A000 through A200. The 4 introductory rows end with the sector heading."
+        "boundary_review": "Keep all 68 internal breaks. Keep the 65 addressed rows. Addresses advance by 8 bytes from A000 through A200. The 4 introductory rows end with the sector heading."
       },
       "sector14": {
         "blocks": [
@@ -72,7 +72,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the 65 addressed rows. Addresses advance by 8 bytes from A000 through A200. The 4 introductory rows end with the sector heading."
+        "boundary_review": "Keep all 68 internal breaks. Keep the 65 addressed rows. Addresses advance by 8 bytes from A000 through A200. The 4 introductory rows end with the sector heading."
       },
       "sector32": {
         "blocks": [
@@ -80,7 +80,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the 64 addressed rows. Addresses advance by 8 bytes from A000 through A1F8. The 4 introductory rows end with the sector heading."
+        "boundary_review": "Keep all 67 internal breaks. Keep the 64 addressed rows. Addresses advance by 8 bytes from A000 through A1F8. The 4 introductory rows end with the sector heading."
       },
       "directory2": {
         "blocks": [
@@ -88,7 +88,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the 44 addressed rows. Addresses advance by 8 bytes from A000 through A158. The 4 introductory rows end with the sector heading."
+        "boundary_review": "Keep all 47 internal breaks. Keep the 44 addressed rows. Addresses advance by 8 bytes from A000 through A158. The 4 introductory rows end with the sector heading."
       },
       "sector52": {
         "blocks": [
@@ -96,7 +96,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the 65 addressed rows. Addresses advance by 8 bytes from A000 through A200. The 4 introductory rows end with the sector heading."
+        "boundary_review": "Keep all 68 internal breaks. Keep the 65 addressed rows. Addresses advance by 8 bytes from A000 through A200. The 4 introductory rows end with the sector heading."
       },
       "bootdump": {
         "blocks": [
@@ -104,7 +104,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the 16 addressed rows. Addresses advance by 16 bytes from C000 through C0F0."
+        "boundary_review": "Keep all 15 internal breaks. Keep the 16 addressed rows. Addresses advance by 16 bytes from C000 through C0F0."
       },
       "boot-disasm": {
         "blocks": [
@@ -144,7 +144,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the 20 addressed rows. Addresses advance by 8 bytes from A000 through A098. The 4 introductory rows end with the sector heading."
+        "boundary_review": "Keep all 23 internal breaks. Keep the 20 addressed rows. Addresses advance by 8 bytes from A000 through A098. The 4 introductory rows end with the sector heading."
       },
       "boot2-asm": {
         "blocks": [
@@ -1381,7 +1381,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the 29 addressed rows. Addresses advance by eight within 7000–70E0."
+        "boundary_review": "Keep all 28 internal breaks. Keep the 29 addressed rows. Addresses advance by eight within 7000–70E0."
       },
       "dump3": {
         "blocks": [
@@ -1389,7 +1389,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the 65 addressed rows. Addresses advance by eight within 8500–8700."
+        "boundary_review": "Keep all 64 internal breaks. Keep the 65 addressed rows. Addresses advance by eight within 8500–8700."
       }
     },
     "0009": {
@@ -1408,7 +1408,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the 20 addressed rows. Addresses advance by eight within 9400–9498. The heading and SUM line bound each twenty-row group."
+        "boundary_review": "Keep all 21 internal breaks. Keep the 20 addressed rows. Addresses advance by eight within 9400–9498. The heading and SUM line bound each twenty-row group."
       },
       "monitor-entry": {
         "blocks": [
@@ -1444,7 +1444,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the 60 addressed rows. Addresses advance by eight within 9400–95D8. The heading and SUM line bound each twenty-row group."
+        "boundary_review": "Keep all 68 internal breaks. Keep the 60 addressed rows. Addresses advance by eight within 9400–95D8. The heading and SUM line bound each twenty-row group."
       },
       "example-command": {
         "blocks": [
@@ -3092,7 +3092,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the 18 addressed rows. Addresses advance by eight within 8000–8040 and B000–B040. A blank row separates the two memory regions."
+        "boundary_review": "Keep all 18 internal breaks. Keep the 18 addressed rows. Addresses advance by eight within 8000–8040 and B000–B040. A blank row separates the two memory regions."
       },
       "memory-after": {
         "blocks": [
@@ -3100,7 +3100,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the 19 addressed rows. Addresses advance by eight within 8000–8048 and B000–B040. A blank row separates the two memory regions."
+        "boundary_review": "Keep all 19 internal breaks. Keep the 19 addressed rows. Addresses advance by eight within 8000–8048 and B000–B040. A blank row separates the two memory regions."
       },
       "relocation-tape-pokes": {
         "blocks": [
@@ -4326,7 +4326,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the 33 addressed rows. Addresses advance by eight within 1EA8–1FA8."
+        "boundary_review": "Keep all 32 internal breaks. Keep the 33 addressed rows. Addresses advance by eight within 1EA8–1FA8."
       }
     },
     "0035": {
@@ -5311,7 +5311,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the 32 addressed rows. Addresses advance by eight within DE00–DEF8. CALL-151 and FEB0G are separate commands before and after the monitor entries."
+        "boundary_review": "Keep all 33 internal breaks. Keep the 32 addressed rows. Addresses advance by eight within DE00–DEF8. CALL-151 and FEB0G are separate commands before and after the monitor entries."
       },
       "indentation-example": {
         "block": "indentation-example",

@@ -2410,7 +2410,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the 1040 addressed rows from 4000 through 6078. Addresses advance by eight across all 52 groups. Each group has a separate heading, separator and SUM row."
+        "boundary_review": "Keep all 1195 internal breaks. Keep the 1040 addressed rows from 4000 through 6078. Addresses advance by eight across all 52 groups. Each group has a separate heading, separator and SUM row."
       },
       "listing3": {
         "blocks": [
@@ -2423,7 +2423,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the 200 addressed rows from 6000 through 6638. Addresses advance by eight across all 10 groups. Each group has a separate heading, separator and SUM row."
+        "boundary_review": "Keep all 229 internal breaks. Keep the 200 addressed rows from 6000 through 6638. Addresses advance by eight across all 10 groups. Each group has a separate heading, separator and SUM row."
       },
       "listing4": {
         "blocks": [
@@ -2898,7 +2898,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the 60 addressed rows from 9400 through 95D8. Addresses advance by eight across all 3 groups. Each group has a separate heading, separator and SUM row."
+        "boundary_review": "Keep all 70 internal breaks. Keep the 60 addressed rows from 9400 through 95D8. Addresses advance by eight across all 3 groups. Each group has a separate heading, separator and SUM row."
       },
       "spc-code": {
         "blocks": [

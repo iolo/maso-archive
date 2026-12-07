@@ -10951,3 +10951,11 @@ March 1995 article 0017, backup-code.bat. Keep the boundary after
 :Friday. The preceding conditional jump targets that label and the
 following COPY command starts the Friday backup. The collection
 reader comparison passed for all 7,756 exports.
+
+October and November 1985 dump-boundary review. Verified 930 Keep
+breaks across 20 October exports and 1,494 across three November
+exports. Restored addresses progress by eight or sixteen within each
+range. The sector headings, monitor commands, group separators and SUM
+rows retain their own lines. October article 0016 separates the 8000
+and B000 memory ranges with a blank row. Rebuilt both volumes' exports
+and passed all 7,756 reader comparisons.
