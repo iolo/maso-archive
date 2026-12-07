@@ -114,7 +114,14 @@
         "items": [
           "basic"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 'MSX_MACHINE_LANG. 11-2\n20 '======================\n30 '\n40 DEFINT A-Z\n50 A=255:TIME=0\n60 B=0\n70 C=A\n80 HL=0\n90 HL=HL+(B*256+C)\n100 C=C-1:IF C=0 THEN Z=1 ELSE Z=0\n110 IF Z<>1 THEN 90\n120 PRINT HL;\"(\";TIME;\")\"\n130 TIME=0:PRINT USR(A);\"(\";TIME;\")\"\n140 END",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "usr-integer-entry": {
         "block": "steps",

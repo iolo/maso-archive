@@ -8,7 +8,14 @@
         "items": [
           "prog-a-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 ' Test Program\n110 ' provided by\n120 ' JUNG BO SI DAE\n130 '\n140 ' Originator is\n150 ' Yang Hee Chan\n160 '\n170 ' N! CALCULATOR\n180 '\n190 DEFINT C\n200 DIM F ( 777 )\n210 INPUT \" Enter N \"; Z\n220   F ( 1 ) = 1\n230   K = 1\n240 FOR I = 1 TO Z\n250   FOR J = 1 TO K\n260     N = F ( J ) * I + C\n270     C = N / 10\n280     F ( J ) = N - C * 10\n290   NEXT J\n300   IF C <> 0 THEN K = K + 1 ELSE 340\n310   F ( K ) = C - INT ( C / 10 ) * 10\n320   C = C / 10\n330   GOTO 300\n340     PRINT USING \"####\"; I;\n350     PRINT \" ! = \";\n360   FOR J = K TO 1 STEP -1\n370     PRINT HEX$ ( F ( J ));\n380   NEXT J\n390   PRINT\n400 NEXT I\n410 RUN",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     },
     "0010": {
@@ -31,13 +38,27 @@
         "items": [
           "one-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "60 ' MAKE GRAPHIC MODE 4 OR 5\n70 '\n80 SCREEN 0,0,5\n90 '\n100 ' MAKE SHAPE DATA\n110 '\n120 A$=CHR$(&HF)+CHR$(&H8)+CHR$(&H8)+CHR$(&H8)+CHR$(&H8)+CHR$(&H8)+CHR$(&H8)+CHR$(&H8)+CHR$(&H8)+CHR$(&H8)+CHR$(&H8)+CHR$(&HF)\n130 A$=A$+CHR$(&HF0)+CHR$(&H10)+CHR$(&H10)+CHR$(&H10)+CHR$(&H10)+CHR$(&H10)+CHR$(&H10)+CHR$(&H10)+CHR$(&H10)+CHR$(&H10)+CHR$(&H10)+CHR$(&HF0)\n140 '\n150 ' USE PATTERN\n160 '\n170 PATTERN (5,5),-LEN(A$)/2,A$\n180 '\n190 ' SEE THE EFFECT\n200 '\n210 GOTO 210",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "xdraw": {
         "items": [
           "two-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "60 ' MAKE GRAPHIC MODE 4 OR 5\n70 '\n80 SCREEN 0,0,5\n90 '\n100 ' SET XDRAW MODE\n110 '\n120 POKE &H50C5, &HAA ' XOR D '\n130 '\n140 ' MAKE SHAPE DATA\n150 '\n160 READ C$ : IF C$ = \"END\" THEN 180 ELSE A$ = A$ + CHR$ ( VAL ( \"&H\" + C$ ) ) : GOTO 160\n170 DATA F,8,8,8,8,8,8,8,8,8,8,F,F0,10,10,10,10,10,10,10,10,10,10,F0,END\n180 '\n190 ' SET INITIAL VALUE\n200 '\n210 X = 0 : Y = 0\n220 XD = 2 : YD = 2\n230 '\n240 ' DRAW PATTERN\n250 '\n260 PATTERN (X,Y),-LEN(A$)/2,A$\n270 '\n280 ' GET NEW COORDINATE\n290 '\n300 XX= X + XD\n310 IF XX > (255 - 2 * 8 ) OR XX < 0 THEN XD = - XD : BEEP\n320 YY= Y + YD\n330 IF YY > (191 - LEN(A$)/2 ) OR YY < 0 THEN YD = - YD : BEEP\n340 '\n350 ' DELAY\n360 '\n370 FOR A = 1 TO 200 : NEXT\n380 '\n390 ' XDRAW PATTERN\n400 '\n410 PATTERN (X,Y),-LEN(A$)/2,A$\n420 '\n430 ' EXCHANE COORDINATE\n440 '\n450 X = XX\n460 Y = YY\n470 '\n480 ' GOTO LOOP\n490 '\n500 GOTO 260",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     },
     "0012": {
@@ -86,7 +107,14 @@
         "items": [
           "listing-left-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 ' SPRITE ANIMATION\n110 ' PROVIDED BY\n120 ' JUNG BO SI DAE\n130 '\n140 COLOR 15, 1, 1\n150 SCREEN 2, 1\n160 CLS\n170 GOSUB 350\n180 X = 10\n190 IF X > 200 THEN 180\n200 FOR I = 0 TO 5\n210 GOSUB 290\n220 X = X + 1\n230 NEXT I\n240 FOR I = 5 TO 1 STEP -1\n250 GOSUB 290\n260 NEXT I\n270 GOTO 190\n280 '\n290 PUT SPRITE 0, ( X, 90 ), 3, I\n300 IF I = 0 OR I = 1 THEN PUT SPRITE 1, ( X + 8, 90 ), 3, I + 6 ELSE PUT SPRITE 1, ( 0, 209 )\n310 FOR W = 0 TO 4\n320 NEXT W\n330 RETURN\n340 '\n350 FOR J = 0 TO 7\n360 S$ = STRING$ ( 4, 0 )\n370 FOR I = 1 TO 4\n380 READ D$\n390 D = VAL ( \"&H\" + D$ )\n400 S$ = S$ + CHR$ ( D )\n410 NEXT I\n420 SPRITE$ ( J ) = S$\n430 NEXT J\n440 RETURN\n450 '\n460 DATA 00, 00, 00, FF\n470 DATA 00, 00, 08, F7\n480 DATA 00, 00, 18, E7\n490 DATA 00, 10, 28, C6\n500 DATA 00, 30, 48, CC\n510 DATA 20, 50, 50, D8\n520 DATA 00, 00, 00, C0\n530 DATA 00, 00, 00, 80",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     },
     "0031": {
@@ -542,7 +570,14 @@
         "items": [
           "star-music-text"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 ' BACK MUSIC TEST PROGRAM\n110 ' PROVIDED BY\n120 ' JUNG BO SI DAE\n130 AD = &HE2C0\n140 MS = &HE100\n150 SCREEN 0, 0, 0\n160 CLS\n170 LINE (0, 0)-(31, 15), CHR$(255), B\n180 LOCATE 8, 4\n190 PRINT \"BACK MUSIC TEST\"\n200 LOCATE 5, 7\n210 PRINT \"DATA ADDRESS ==>\"\n220 LOCATE 1, 11\n230 PRINT STRING$(30, 45)\n240 LOCATE 4, 12\n250 PRINT \"PROGRAM (&HE100-&HE13D)\"\n260 LOCATE 4, 13\n270 PRINT \"DATA    (&HDB00-&HE0E0)\"\n280 POKE AD, &H0, &HDB\n290 CALL MS\n300 P1 = PEEK (AD)\n310 P2 = PEEK (AD + 1)\n320 P1$ = HEX$ (P1)\n330 P2$ = HEX$ (P2)\n340 P1$ = RIGHT$ (\"0\" + P1$, 2)\n350 P2$ = RIGHT$ (\"0\" + P2$, 2)\n360 LOCATE 22, 7\n370 PRINT P2$;\n380 PRINT P1$;\n390 FOR T = 1 TO 120\n400 NEXT T\n410 GOTO 290",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "auto": {
         "block": "star-save-text",
@@ -866,7 +901,14 @@
           "f-demo-a-text",
           "f-demo-b-text"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 '\n20 'MACHINE ROUTINE PROTECT\n30 '\n40 CLEAR &HEA00\n50 '\n60 'SOUND JUMP ADDR. CHANGE\n70 '\n80 POKE &H2FC8, &H0,&HEA\n90 '\n100 'SYT IS ACTIVE\n110 '\n120 SOUND#ON\n130 '\n140 'ENVELOPE SET\n150 '\n160 SOUND#E 1,&H3000\n170 '\n180 'VIVRATION SET\n190 '\n200 SOUND#V 1,3,1\n210 '\n220 'TONE SET\n230 '\n240 SOUND#T 0,1,1\n250 '\n260 'TEMPO SET\n270 '\n280 PLAY 100\n290 '\n300 'START PLAY MUSIC\n310 '\n320 PLAY\"O3D3#FA+D6+#F3+E+DB6\"\n330 PLAY\"+D3+#CBA5+D3AG#FE6\"\n340 PLAY\"D3#FA+D6+#F3+E+D+GB\"\n350 PLAY\"+D3+#CBA5B3G#FED6\"\n360 PLAY\"A3AA+D6A3AA+#F6\"\n370 PLAY\"+E5+E3+#F5+D3B+#C+DA6\"\n380 PLAY\"#F3GG#FG#GA6A5R3\"\n390 PLAY\"B+#C+D+E5A3+#F7+E1+#F+E3+D5\"\n400 '\n410 'ENVELOPE SET\n420 '\n430 SOUND#E 1,-1\n440 '\n450 'VIVRATION SET\n460 '\n470 SOUND#V 2,1,4\n480 '\n490 'TONE SET\n500 '\n510 SOUND#T 0,1,2\n520 '\n530 'TEMPO SET\n540 '\n550 PLAY 150\n560 '\n565 'START PLAY MUSIC\n567 '\n570 PLAY\"O3D6E1FA3RA5A3FA#A+DR+D5\"\n580 PLAY\"+F3+E+D+F+E0+F+E+D3+EA7A6R3\"\n590 PLAY\"+D6#A1AG5#A#A3AFED5E3FF-#A-AED5-#A-A1-#A-A7-A6R3\"\n600 PLAY\"G6#D1DG5A#A3A1+D#A3AA6A1#AA3+F+F+F+F+E0+F+E+D3A+E7+E6R3\"\n610 PLAY\"+D+D1+E+D3+E+D6#A1AF3A1FA3#AA6A1#A+D3+D#A1AF3AAF1EDED7D6\"",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "search-loop": {
         "items": [
@@ -905,7 +947,14 @@
         "items": [
           "f-search-181-b-text"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "5 PRINT CHR$ (4)\"BLOAD SEARCH.OBJ0\"\n10 HIMEM: 9 * 4096 + 2 * 256\n20 POKE 1013,76: POKE 1014,0: POKE 1015,146\n30 DIM A$(1001),I%(1001)\n40 FOR A = 0 TO 1000\n50 A$(A) = \"THIS IS TIME DELAY EFFECT DATA\"\n60 NEXT\n70 A$(1001) = \"TEST\"\n80 HOME :S$ = \"TEST\"\n90 PRINT \" THIS IS BASIC SEARCH ROUTINE.\": PRINT \" CHECK HOW LONG DOES IT TAKE.\"\n100 GET A$: PRINT CHR$ (7)\n110 FOR A = 0 TO 1001\n120 IF A$(A) = S$ THEN I = A:A = 1001: NEXT : GOTO 140\n130 NEXT : PRINT CHR$ (7);\"NOT FOUND.\": GOTO 150\n140 PRINT CHR$ (7);\"FOUND. SUBSCRIPT NUMBER IS \",I: GET A$\n150 N% = -1: PRINT \"THIS IS MACHINE ROUTINE EFFECT. HOW FAST!\"\n160 GET A$: PRINT CHR$ (7)\n170 & SEARCH(A$,0,1001,S$,1,255,I%,N%)\n180 IF N% = 0 THEN PRINT CHR$ (7);\"NOT FOUND.\": GOTO 200\n190 PRINT CHR$ (7)\"FOUND. SUBSCRIPT NUMBER IS\",I%(N% - 1)\n200 PRINT \"THIS IS ARRAY DELETE DEMO\": GET A$\n210 DIM D(100),D%(100),D$(100)\n220 D$(100) = \"D\":D%(100) = 10:D(100) = 1.1\n230 & DEARY(D$,D%,D)\n240 PRINT D$(50),D%(50),D(50)",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "sound-source": {
         "format": "asm",
@@ -1030,7 +1079,14 @@
         "items": [
           "p40-goto-demo-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 A = 10:B = 90\n20 & GOTO A + B\n90 END\n100 PRINT \"YES!\"",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "p40-prompt": {
         "items": [
@@ -1048,7 +1104,14 @@
         "items": [
           "p40-gosub-demo-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 A = 10:B = 90\n20 & GOSUB A + B\n30 PRINT \"YES\"\n90 END\n100 PRINT \"YES!\"\n110 RETURN",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "p40-delete-list": {
         "items": [

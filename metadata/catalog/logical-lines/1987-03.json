@@ -31,7 +31,14 @@
         "items": [
           "sort-basic1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 '\n110 COLOR 15,0:SCREEN 0:WIDTH 40\n120 INPUT \"NO=\";NO\n130 DIM A%(NO,1)\n140 '\n150 FOR I= 1TO NO\n160 A%(I,0)=I\n170 A%(I,1)=INT(RND(-TIME)*700)+300\n180 NEXT\n190 '\n200 GOSUB 260:' SOURCE DATA PRINT\n220 DEFUSR =&HDE00:I=USR(VARPTR(A%(0,0)))\n230 GOSUB 260:' SORT DATA PRINT\n240 END\n250 '\n260 FOR I=1 TO NO STEP 4\n270 FOR J=I TO I+3\n280 PRINT USING\"###)\";A%(J,0);\n290 PRINT USING\" #### \";A%(J,1);\n300 NEXT J:PRINT:NEXT I\n310 PRINT:PRINT:PRINT:PRINT\n320 RETURN",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "sort-asm1": {
         "items": [
@@ -749,7 +756,14 @@
         "items": [
           "e17-cl-ex1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1000 LABEL\"START\"\n1010 BEEP\n1020 GOSUB\"PREASY\"\n1030 GOSUB\"PRLABELING\"\n1040 GOSUB\"PRDEMO\"\n1050 GOSUB\"DELAY\"\n1060 GOTO\"START\"\n1070 :\n1080 LABEL\"PREASY\"\n1090 PRINT\"EASY \";\n1100 RETURN\n1110 LABEL\"PRLABELING\"\n1120 PRINT\"LABELING \";\n1130 RETURN\n1140 LABEL\"PRDEMO\"\n1150 PRINT\"DEMO\"\n1160 RETURN\n1170 LABEL\"DELAY\"\n1180 I=0\n1190 LABEL\"DLYLP\"\n1200 I=I+1:IF I<100 GOTO \"DLYLP\" ELSE RETURN\n1210 :\n1220 END",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "e17-cl-ex2": {
         "items": [

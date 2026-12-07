@@ -872,7 +872,14 @@
         "items": [
           "basic"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 B=100\n20 GOSUB 100\n30 B=B-1\n40 IF B<>0 THEN 20\n50 END\n100 '\n110 A=B\n120 PRINT HEX$(A);\n130 PRINT \" \";\n140 RETURN",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "asm2": {
         "items": [
@@ -1625,7 +1632,14 @@
         "items": [
           "a"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1000 'TAPE DIR Ver 1.1\n1010 'REC/JCYMBT 86.01.19:11.02\n1020 '=========================\n1030 '\n1040 CLEAR100,&HDCFF:MAXFILES=0\n1050 SCREEN0:COLOR15,1,1:WIDTH40:KEYOFF\n1060 PRINT\"    ###################################\n1070 PRINT\"    # TAPE DIRECTORY REPORTER Ver 1.1 #\n1080 PRINT\"    #                                 #\n1090 PRINT\"    # CRE/JCYMBT 86.01.19:11.02       #\n1100 PRINT\"    ###################################\n1110 PRINT:PRINT\">Set 'CONTROL JACK'\":PRINT\n1120 PRINT\">Use printer (Y/N) N\";\n1130 Q$=\"\":INPUT Q$:IFQ$=\"Y\" OR Q$=\"y\"THEN LP=1 ELSE LP=0\n1140 PRINT\">Auto system (Y/N) Y\";\n1150 Q$=\"\":INPUT Q$:IFQ$=\"N\" OR Q$=\"n\"THEN AF=0 ELSE AF=1\n1160 '\n1170 'machine subroutine setting\n1180 '\n1190 CLS\n1200 AD=&HDD00\n1210 READ D$:IFD$=\"*\"THEN1240\n1220 D=VAL(\"&H\"+D$):POKEAD,D\n1230 AD=AD+1:GOTO1210\n1240 DEFUSR=&HDD00:DEFUSR1=&HDD25\n1250 '\n1260 'buffer clear\n1270 '\n1280 AD=&HDE00\n1290 FORI=0TO&H20\n1300 POKE(AD+I),0\n1310 NEXT\n1320 PRINT:PRINT\">\";\n1330 A=USR(0):B=USR1(0)\n1340 '\n1350 'check error\n1360 '\n1370 D=PEEK(&HDD24):IFD<>0THEN2170\n1380 '\n1390 'analyze data\n1400 '\n1410 AT=PEEK(&HDE00)\n1420 AD=&HDE0A\n1430 F$=\"\"\n1440 D=PEEK(AD):AD=AD+1:IFAD=&HDE11THENAD=&HDE15:GOTO1460\n1450 F$=F$+CHR$(D):GOTO1440\n1460 ST=PEEK(AD)+PEEK(AD+1)*256\n1470 ST$=RIGHT$(\"000\"+HEX$(ST),4)\n1480 AD=AD+2\n1490 EN=PEEK(AD)+PEEK(AD+1)*256\n1500 EN$=RIGHT$(\"000\"+HEX$(EN),4)\n1510 AD=AD+2\n1520 SS=PEEK(AD)+PEEK(AD+1)*256\n1530 SS$=RIGHT$(\"000\"+HEX$(SS),4)\n1540 '\n1550 'print result\n1560 '\n1570 PRINTF$;\n1580 IFAT=&HEATHENPRINT\":[A]scii\":AA=1:GOTO1620\n1590 IFAT=&HD0THENPRINT\":[M]achine\":AA=0:GOTO1620\n1600 IFAT=&HD3THENPRINT\":[B]asic\":AA=0:GOTO1620\n1610 IFAA<>1THEN2170\n1620 IFAT<>&HD0THEN1690\n1630 PRINT\" *Start  Addr =\";ST$\n1640 PRINT\" *End    Addr =\";EN$\n1650 PRINT\" *Entry  Addr =\";SS$\n1660 '\n1670 'printer routine\n1680 '\n1690 IFLP=0THEN1980\n1700 PRINT\">Print (Y/N) Y\";\n1710 INPUT Q$:IFQ$=\"N\"ORQ$=\"n\"THEN1980\n1720 PRINT\">Key operation\n1730 PRINT\" 1  :+100\n1740 PRINT\" 2  :+10\n1750 PRINT\" 3  :+1\n1760 PRINT\" RET:print\n1770 IFCO=>1000THENCO=CO-1000\n1780 PRINT CO\n1790 I$=INKEY$:IFI$=\"\"THEN1790\n1800 IFI$=\"1\"THENCO=CO+100:GOTO1770\n1810 IFI$=\"2\"THENCO=CO+10 :GOTO1770\n1820 IFI$=\"3\"THENCO=CO+1  :GOTO1770\n1830 IFASC(I$)<>13THENBEEP:GOTO1790\n1840 IFCO=>1000THENCO=CO-1000\n1850 CO$=RIGHT$(STR$(CO),3)\n1860 IFCO<100THENCO$=\"0\"+RIGHT$(STR$(CO),2)\n1870 IFCO<10THENCO$=\"00\"+RIGHT$(STR$(CO),1)\n1880 LPRINTF$;\n1890 IFAT=&HEATHENLPRINT\"[A]\";\n1900 IFAT=&HD0THENLPRINT\"[M]\";\n1910 IFAT=&HD3THENLPRINT\"[B]\";\n1920 LPRINTCO$;\":\";\n1930 IFAT<>&HD0THENLPRINT:GOTO1960\n1940 LPRINTST$;\",\";EN$;\",\";SS$\n1950 '\n1960 'check auto\n1970 '\n1980 IFAF=1THEN1240ELSEPRINT:PRINT\">Next file ? (any key)\n1990 Q$=INKEY$:IFQ$=\"\"THEN1990ELSE1240\n2000 '\n2010 'machine data\n2020 '\n2030 DATA 3E,FF,32,24,DD,CD,E1,00\n2040 DATA 38,16,21,00,DE,06,15,E5\n2050 DATA C5,CD,E4,00,C1,E1,38,08\n2060 DATA 77,23,10,F3,AF,32,24,DD\n2070 DATA CD,E7,00,C9,01\n2080 '\n2090 DATA 3E,FF,32,24,DD,CD,E1,00\n2100 DATA 38,16,21,15,DE,06,06,E5\n2110 DATA C5,CD,E4,00,C1,E1,38,08\n2120 DATA 77,23,10,F3,AF,32,24,DD\n2130 DATA CD,E7,00,C9,*\n2140 '\n2150 'display error\n2160 '\n2170 PRINT\n2180 PRINT\">Tape read error!\":PRINT:GOTO1240",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     },
     "0021": {

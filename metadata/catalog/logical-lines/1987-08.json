@@ -152,7 +152,14 @@
         "items": [
           "basic"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 '\n20 RESTORE 120\n30 'LOOP:\n40 READ A\n50 IF A=&HFF THEN Z=1 ELSE Z=0\n60 IF Z=1 THEN END\n70 :\n80 READ E\n90 SOUND A,E\n100 :\n110 GOTO 40\n120 'SDAT:\n130 DATA &H07,&HB7\n140 DATA &H06,&H07\n150 DATA &H08,&H10\n160 DATA &H0B,&HFF\n170 DATA &H0C,&H0D\n180 DATA &H0D,0\n190 DATA &HFF\n200 END",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "asm": {
         "items": [

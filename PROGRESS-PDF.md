@@ -6260,3 +6260,11 @@ are Keep. The catalog checks each passage against its source on
 export. All 442 reader article projections for the 20 volumes
 regenerated exactly. Listings containing unnumbered continuation
 rows or irregular numbering require separate review.
+
+Numbered BASIC follow-up, 18 volumes from December 1983 through
+November 1987. In 97 additional listings, increasing line numbers
+establish 5,419 Keep breaks. These include numbered apostrophe
+comments, colon separators, ampersand extensions and Korean commands.
+The Korean example in December 1983 article 0049 gives each command
+its own number. All 406 affected reader article projections regenerated
+exactly.

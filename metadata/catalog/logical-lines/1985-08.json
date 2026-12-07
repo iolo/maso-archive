@@ -254,7 +254,14 @@
         "items": [
           "list9-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 REM\n20 REM INKEY(001BH) ROUTINE\n30 REM\n100 ' INKEY$ ( 1 )\n110 CALL &H1B\n120 BEEP\n121 PRINT \"INKEY$ ( 1 )   END\"\n130 ' INKEY$ ( 0 )\n140 POKE &HC7F, 0\n150 CALL &H1B\n160 BEEP\n165 PRINT \"INKEY$ ( 0 )   END\"\n170 END",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "list10-1": {
         "items": [
@@ -376,7 +383,14 @@
         "items": [
           "list18-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 REM\n20 REM USE MUSIC ROUTINE\n30 REM\n100 RESTORE\n110 FOR I = &HF000 TO &HF006\n120 READ A$\n130 POKE I, VAL ( \"&H\" + A$ )\n140 NEXT I\n150 INPUT \" A CHANNEL : \", A$\n160 INPUT \" B CHANNEL : \", B$\n170 INPUT \" C CHANNEL : \", C$\n180 TL = LEN ( A$ + B$ + C$ ) + 3\n190 TL$ = A$ + \":\" + B$ + \":\" + C$ + \":\"\n200 MEM$ ( &HE000, TL ) = TL$\n210 CALL &HF000\n220 END\n230 ' MACHINE SUBROUTINE\n240 DATA 11,00,E0 :'LD   DE,0E000H\n250 DATA CD,30,00 :'CALL 0030H\n260 DATA C9       :'RET",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "list19-1": {
         "items": [
@@ -1053,7 +1067,14 @@
         "items": [
           "basic1-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1000 REM PROGRAM LINEQ\n1010 CLS\n1020 READ N\n1030 DIM A(N,N),B(N),XBAR(N),S(N),ROW%(N),LUD(N,N)\n1040 DEFDBL Z\n1050 FOR I=1 TO N\n1060    FOR J=1 TO N\n1070            READ A(I,J)\n1080    NEXT : READ B(I)\n1090 NEXT\n1150 ' Subroutine DECOMP\n1160 GOSUB 2000\n1170 IF SN=1 THEN GOTO 1280\n1180 ' Subroutine FORBAK\n1190 GOSUB 3000\n1200 FOR I=1 TO N\n1210    PRINT \"X(\";I;\") = \";\n1230    PRINT USING \"######.####\";XBAR(I)\n1260 NEXT\n1270 END\n1280 ' Singular Error Trapping\n1290 PRINT \" THE MATRIX IS SINGULAR  ! ***\"\n1300 END\n1310 REM ------------------------------------------\n2000 REM Subroutine DECOMP\n2010 ES = 1E-10\n2020 SN = 0\n2030 FOR I=1 TO N\n2040 ROW%(I) = I\n2050 S(I)=0\n2060 FOR J=1 TO N\n2070 IF(S(I)-ABS(A(I,J))) < 0 THEN S(I)=ABS(A(I,J))\n2080    NEXT\n2090 NEXT\n2100 FOR M=1 TO N\n2110    KST = M-1\n2120    FOR I=M TO N\n2130    II=ROW%(I)\n2140    Z = CDBL(A(II,M))\n2150    IF M=1 THEN GOTO 2190\n2160    FOR K=1 TO KST\n2170       Z=Z-CDBL(LUD(II,K))*CDBL(LUD(ROW%(K),M))\n2180             NEXT\n2190             LUD(II,M)=CSNG(Z)\n2200    NEXT\n2210    CN = 0\n2220    FOR K=M TO N\n2230             R = ABS(LUD(ROW%(K),M))/S(ROW%(K))\n2240             IF (R <= CN) THEN GOTO 2270\n2250             CN = R\n2260             KP = K\n2270    NEXT\n2280    IF KP = M THEN GOTO 2320\n2290             IM=ROW%(KP)\n2300             ROW%(KP)=ROW%(M)\n2310             ROW%(M) = IM\n2320    IM=ROW%(M)\n2330    MT = LUD(IM,M)\n2340    IF (CN<ES) OR (ABS(MT)<ES) THEN SN = 1\n2350    IF (SN=1 OR (M=N)) THEN RETURN\n2360    JS = M+1\n2370    FOR J=JS TO N\n2380    Z=CDBL(A(IM,J))\n2390    IF (M = 1) THEN GOTO 2430\n2400    FOR K= 1 TO KST\n2410    Z=Z-CDBL(LUD(IM,K))*CDBL(LUD(ROW%(K),J))\n2420             NEXT\n2430             LUD(IM,J)=CSNG(Z)/MT\n2440    NEXT\n2450 NEXT\n2460 REM ------------------------------------------\n3000 REM Subroutine FORBAK\n3010 FOR I=1 TO N\n3020    II=ROW%(I)\n3030    IH=LUD(II,I)\n3040    KS=I-1\n3060    Z=CDBL(B(II))\n3070    IF I=1 THEN GOTO 3110\n3080    FOR K=1 TO KS\n3090    Z=Z-CDBL(LUD(II,K))*CDBL(XBAR(K))\n3100             NEXT\n3110             XBAR(I)=CSNG(Z)/IH\n3130 NEXT\n3140 IF (N = 1) THEN RETURN\n3150 FOR ID=2 TO N\n3160    I=N-ID+1\n3170    KS=I+1\n3190    Z=CDBL(XBAR(I))\n3200    FOR K=KS TO N\n3210    Z=Z-CDBL(LUD(ROW%(I),K))*CDBL(XBAR(K))\n3220             NEXT\n3230             XBAR(I)=CSNG(Z)\n3250 NEXT\n3260 RETURN",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "fortran1-1": {
         "items": [

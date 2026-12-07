@@ -92,7 +92,14 @@
         "items": [
           "tab11-code-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 : LET ROUTINE TEST\n20 CLEAR 100,&HCFFF\n30 AD=&HD000\n40 DEF USR0=AD\n50 I=0\n60 READ X$:X=VAL(\"&H\"+X$)\n70 IF X<>0 THEN POKE AD+I,X:I=I+1:GOTO 60\n80 FOR I=AD+&H10 TO AD+&H15\n90 READ X$:X=VAL(\"&H\"+X$):POKE I,X\n100 NEXT I\n110 S=0:N=10\n120 FOR I=1 TO N\n130 X=USR0(X)\n140 NEXT I\n150 PRINT S\n160 END\n170 DATA E5             :PUSH HL\n180 DATA 21,10,D0       :LD HL,D010H\n190 DATA CD,80,48       :CALL LET\n200 DATA E1             :POP HL\n210 DATA C9             :RET\n220 DATA 00\n230 DATA 53,EF,53,F1,49,00 :S=S+I",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "sample128-1": {
         "items": [
@@ -117,13 +124,27 @@
         "items": [
           "msgcode-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 :\n110 :'ERROR CODE & ERROR MESSAGE GENERATER\n120 AD=&H3D75:N=1\n130 IF AD=&H3F2A THEN N=50:LPRINT:LPRINT:LPRINT:LPRINT\n140 IF AD=&H3FD1 THEN END\n150 AD$=CHR$(PEEK(AD))\n160 IF AD$<>CHR$(0) THEN LPRINT AD$;:GOTO 180\n170 LPRINT :LPRINT USING \"##.....\";N;:N=N+1\n180 AD=AD+1:GOTO 130",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "tab15-1": {
         "items": [
           "tab15-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "90 :\n100 'ERROR MESSAGE GENERATE\n110 CLEAR 48,&HCFDF\n140 AD=&HCFE0\n145 DEF USR0=AD\n170 READ X$:X=VAL(\"&H\"+X$)\n180 IF X<>0 THEN POKE AD,X:AD=AD+1:GOTO 170\n190 PRINT USR0(0)\n200 DATA 1E,0D       :LD E,TYPE MISMATCH CODE\n210 DATA\n220 DATA C3,6F,40    :JP 406FH\n300 DATA C9          :RET\n310 DATA 00",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "tab16a-1": {
         "items": [
@@ -233,25 +254,53 @@
         "items": [
           "clock136-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "90 :\n100 :'TIME SET ASSEMBLY PROGRAM\n110 CLEAR 400,&HD9DF\n120 AD=&HD9FA\n130 GOSUB 220\n140 AD=&HDA00\n150 GOSUB 220\n160 AD=&HFFDF\n170 GOSUB 220\n180 AD=&HD9E0:DEF USR0=AD\n190 GOSUB 220\n200 PRINT USR0(0)\n210 END\n220 READ X$:IF X$=\"*\" THEN 240\n230 X=VAL(\"&H\"+X$):POKE AD,X:AD=AD+1:GOTO 220\n240 RETURN\n250 : SUBROUTINE BY CALLED MAIN\n260 DATA 3A,AF,FC      : LD A,(FCAFH)\n270 DATA FE,00         : CP 00H\n280 DATA C0            : RET NZ\n290 DATA *\n300 : MAIN PROGRAM AT INTERRUPT\n310 DATA 11,E6,FF      : LD DE,FFE6H\n320 DATA 21,B4,03      : LD HL,3B4H\n330 DATA 1A            : LD A,(DE)\n340 DATA CD,4D,00      : CALL 004DH\n350 DATA 1B            : DEC DE\n360 DATA 23            : INC HL\n370 DATA 1A            : LD A,(DE)\n380 DATA CD,4D,00      : CALL 004DH\n390 DATA 23            : INC HL\n400 DATA 3E,3A         : LD A,3AH\n410 DATA CD,4D,00      : CALL 004DH\n420 DATA 1B            : DEC DE\n430 DATA 23            : INC HL\n440 DATA 1A            : LD A,(DE)\n450 DATA FE,3A         : CP 3AH\n460 DATA 38,2B         : JR C,AA\n470 DATA 20,0D         : JR NZ,BB\n480 DATA 3E,01         : LD A,31H\n490 DATA CD,4D,00      : CALL 004DH\n500 DATA 23            : INC HL\n510 DATA 3E,30         : LD A,30H\n520 DATA CD,4D,00      : CALL 004DH\n530 DATA 18,26         : JR CC\n540 DATA FE,3B         :BB: CP 3BH\n550 DATA 20,0B         : JR NZ,DD\n560 DATA 3E,31         : LD A,31H\n570 DATA CD,4D,00      : CALL 004DH\n580 DATA 23            : INC HL\n590 DATA CD,4D,00      : CALL 004DH\n600 DATA 18,17         : JR EE\n610 DATA 3E,31         :DD: LD A,31H\n620 DATA CD,4D,00      :CC: CALL 004DH\n630 DATA 23            : INC HL\n640 DATA 3E,32         : LD A,32H\n650 DATA CD,4D,00      : CALL 004DH\n660 DATA 18,0A         : JR EE\n670 DATA 3E,30         :AA: LD A,30H\n680 DATA CD,4D,00      : CALL 004DH\n690 DATA 23            : INC HL\n700 DATA 1A            : LD A,(DE)\n710 DATA CD,4D,00      : CALL 004DH\n720 DATA 23            :EE: INC HL\n730 DATA 3E,3A         : LD A,3AH\n740 DATA CD,4D,00      : CALL 00DH\n750 DATA 1B            : DEC DE\n760 DATA 23            : INC HL\n770 DATA 1A            : LD A,(DE)\n780 DATA CD,4D,00      : CALL 004DH\n790 DATA 1B            : DEC DE\n800 DATA 23            : INC HL\n810 DATA 1A            : LD A,(DE)\n820 DATA CD,4D,00      : CALL 004DH\n830 DATA 23            : INC HL\n840 DATA 3E,3A         : LD A,3AH\n850 DATA CD,4D,00      : CALL 004DH\n860 DATA 1B            : DEC DE\n870 DATA 23            : INC HL\n880 DATA 1A            : LD A,(DE)\n890 DATA CD,4D,00      : CALL 004DH\n900 DATA 1B            : DEC DE\n910 DATA 23            : INC HL\n920 DATA 1A            : LD A,(DE)\n930 DATA CD,4D,00      : CALL 004DH\n940 DATA C9            : RET\n950 DATA 3A,DF,FF      : LD A,(FFDFH)\n960 DATA 3C            : INC A\n970 DATA 32,DF,FF      : LD (FFDFH),A\n980 DATA FE,3C         : CP 3CH\n990 DATA D8            : RET C\n1000 DATA 3E,00         : LD A,0H\n1010 DATA 32,DF,FF      : LD (FFDFH),A\n1020 DATA 3A,E0,FF      : LD A,(FFE0H)\n1030 DATA 3C            : INC A\n1040 DATA FE,3A         : CP 3AH\n1050 DATA 28,07         : JR Z,FF\n1060 DATA 32,E0,FF      : LD (FFE0H),A\n1070 DATA CD,FA,D9      : CALL D9FAH\n1080 DATA C9            : RET\n1090 DATA 3E,30         :FF: LD A,30H\n1100 DATA 32,E0,FF      : LD (FFE0H),A\n1110 DATA 3A,E1,FF      : LD A,(FFE1H)\n1120 DATA 3C            : INC A\n1130 DATA FE,36         : CP 36H\n1140 DATA 28,07         : JR Z,GG\n1150 DATA 32,E1,FF      : LD (FFE1H),A\n1160 DATA CD,FA,D9      : CALL D9FAH\n1170 DATA C9            : RET\n1180 DATA 3E,30         :GG: LD A,30H\n1190 DATA 32,E1,FF      : LD (FFE1H),A\n1200 DATA 3A,E2,FF      : LD A,(FFE2H)\n1210 DATA 3C            : INC A\n1220 DATA FE,3A         : CP 3AH\n1230 DATA 28,07         : JR Z,HH\n1240 DATA 32,E2,FF      : LD (FFE2H),A\n1250 DATA CD,FA,D9      : CALL D9FAH\n1260 DATA C9            : RET\n1270 DATA 3E,30         :HH: LD A,30H\n1280 DATA 32,E2,FF      : LD (FFE2H),A\n1290 DATA 3A,E3,FF      : LD A,(FFE3H)\n1300 DATA 3C            : INC A\n1310 DATA FE,36         : CP 36H\n1320 DATA 28,07         : JR Z,II\n1330 DATA 32,E3,FF      : LD (FFE3H),A\n1340 DATA CD,FA,D9      : CALL D9FAH\n1350 DATA C9            : RET\n1360 DATA 3E,30         :II: LD A,30H\n1370 DATA 32,E3,FF      : LD (FFE3H),A\n1380 DATA 3A,E4,FF      : LD A,(FFE4H)\n1390 DATA 3C            : INC A\n1400 DATA FE,3C         : CP 3CH\n1410 DATA 28,07         : JR Z,JJ\n1420 DATA 32,E4,FF      : LD (FFE4H),A\n1430 DATA CD,FA,D9      : CALL D9FAH\n1440 DATA C9            : RET\n1450 DATA 3E,30         :JJ: LD A,30H\n1460 DATA 32,E4,FF      : LD (FFE4H),A\n1470 DATA 3A,E6,FF      : LD A,(FFE6H)\n1480 DATA FE,41         : CP 41H\n1490 DATA 28,09         : JR Z,KK\n1500 DATA 3E,41         : LD A,41H\n1510 DATA 32,E6,FF      : LD (FFE6H),A\n1520 DATA CD,FA,D9      : CALL D9FAH\n1530 DATA C9            : RET\n1540 DATA 3E,50         :KK: LD A,50H\n1550 DATA 32,E6,FF      : LD (FFE6H),A\n1560 DATA CD,FA,D9      : CALL D9FAH\n1570 DATA C9            : RET\n1580 DATA *\n1590 :'INITIAL DATA\n1600 DATA 00\n1610 DATA 30,30         :SECOND\n1620 DATA 30,30         :MINUTE\n1630 DATA 39            :HOUR\n1640 DATA 4D,41         :AM\n1650 DATA *\n1660 :'INITIALIZATION\n1670 DATA 21,77,DA      : LD HL,DA77H\n1680 DATA 22,9B,FD      : LD (FD9BH),HL\n1690 DATA 3E,C3         : LD A,C3H\n1700 DATA 32,9A,FD      : LD (FD9AH),A\n1710 DATA FB            : EI\n1720 DATA 3E,17         : LD A,17H\n1730 DATA 32,B1,F3      : LD (F3B1H),A\n1740 DATA CD,6C,00      : CALL 006CH\n1750 DATA C9            :RET\n1760 DATA *",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "no-list21-1": {
         "items": [
           "no-list21-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "90 :\n100 'NO LIST STAMENT\n110 CLEAR 48,&HCFDF\n120 AD=&HFF11\n130 GOSUB 170\n140 AD=&HCFE0\n150 GOSUB 170\n160 END\n170 READ X$:X=VAL(\"&H\"+X$)\n180 IF X<>0 THEN POKE AD,X:AD=AD+1:GOTO 170\n190 RETURN\n200 DATA C3,E0,CF      :JP 0CFE0H\n210 DATA 00\n220 DATA E5            :PUSH HL\n230 DATA F5            :PUSH AF\n240 DATA 23            :INC HL\n250 DATA 7E            :LD A,(HL)\n260 DATA FE,93         :CP 93H\n270 DATA CA,F5,CF      :JP Z,0CFF5H\n280 DATA F1            :POP AF\n290 DATA E1            :POP HL\n300 DATA C9            :RET\n310 DATA 00",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "no-list22-1": {
         "items": [
           "no-list22-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "90 :\n100 'NO LIST STAMENT\n110 CLEAR 48,&HCFDF\n120 AD=&HFF11\n130 GOSUB 170\n140 AD=&HCFE0\n150 GOSUB 170\n160 END\n170 READ X$:X=VAL(\"&H\"+X$)\n180 IF X<>0 THEN POKE AD,X:AD=AD+1:GOTO 170\n190 RETURN\n200 DATA C3,E0,CF      :JP 0CFE0H\n210 DATA 00\n220 DATA E5            :PUSH HL\n230 DATA C5            :PUSH BC\n240 DATA F5            :PUSH AF\n250 DATA 23            :INC HL\n260 DATA 06,20         :LD B,20H\n270 DATA 7E            :LD A,(HL)\n280 DATA FE,93         :CP 93H\n290 DATA 28,FE         :JR $\n300 DATA 23            :INC HL\n310 DATA 05            :DEC B\n320 DATA 20,F7         :JR NZ,0CFE6H\n330 DATA F1            :POP AF\n340 DATA C1            :POP BC\n350 DATA E1            :POP HL\n360 DATA C9            :RET\n370 DATA 00",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "no-list23-1": {
         "items": [
           "no-list23-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "90 :\n100 'NO LIST STAMENT\n110 CLEAR 48,&HCFDF\n120 AD=&HFF11\n130 GOSUB 170\n140 AD=&HCFE0\n150 GOSUB 170\n160 END\n170 READ X$:X=VAL(\"&H\"+X$)\n180 IF X<>0 THEN POKE AD,X:AD=AD+1:GOTO 170\n190 RETURN\n200 DATA C3,E0,CF      :JP 0CFE0H\n210 DATA 00\n220 DATA E5            :PUSH HL\n230 DATA C5            :PUSH BC\n240 DATA F5            :PUSH AF\n250 DATA 23            :INC HL\n260 DATA 06,20         :LD B,20H\n270 DATA 7E            :LD A,(HL)\n280 DATA FE,5F         :CP 5FH\n290 DATA 28,FE         :JR Z,$\n300 DATA FE,93         :CP 93H\n310 DATA 28,FE         :JR Z,$\n320 DATA FE,98         :CP 98H\n330 DATA 28,FE         :JR Z,$\n340 DATA FE,CA         :CP CAH\n350 DATA 28,FE         :JR Z,$\n360 DATA FE,DD         :CP DDH\n370 DATA 28,FE         :JR Z,$\n380 DATA FE,FF         :CP FFH\n390 DATA 20,07         :JR NZ,DFFFH\n400 DATA 23            :INC HL\n410 DATA 7E            :LD A,(HL)\n420 DATA FE,97         :CP 97H\n430 DATA 28,FE         :JR Z,$\n440 DATA 2B            :DEC HL\n450 DATA 23            :INC HL\n460 DATA 05            :DEC B\n470 DATA 20,F7         :JR NZ,CFE6H\n480 DATA F1            :POP AF\n490 DATA C1            :POP BC\n500 DATA E1            :POP HL\n510 DATA C9            :RET\n520 DATA 00",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "pointers-corrected": {
         "format": "bas",
@@ -972,7 +1021,14 @@
         "items": [
           "listing-a-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 REM *****************\n110 REM *** HARD COPY ***\n120 REM *****************\n130 AD = &HB000\n140 DEFUSR = AD\n150 READ D$\n160 IF D$ = \"END\" THEN 1000\n170 D = VAL ( \"&H\" + D$ )\n180 POKE AD, D\n190 AD = AD + 1\n200 GOTO 150\n1000 SCREEN 2\n1010 OPEN \"GRP:\" AS #1\n1020 LINE ( 0, 0 ) - ( 255, 191 ), 2, B\n1030 FOR I = 0 TO 60 STEP 5\n1040 CIRCLE ( 128, 96 ), I\n1050 NEXT I\n1060 PRESET ( 105, 20 )\n1070 PRINT#1,\"CIRCLE\"\n1080 D = USR ( 0 ) : REM ** HARD COPY **\n1090 END\n2000 REM\n2010 REM *** MACHINE LANGUAGE DATA ***\n2020 REM\n2030               :' ORG  B000H\n2040 DATA 21,00,00 :' LD   HL,0000H\n2050 DATA E5       :' PUSH HL\n2060 DATA CD,1C,B0 :' CALL B01CH\n2070 DATA 06,20    :' LD   B,20H\n2080 DATA C5       :' PUSH BC\n2090 DATA CD,3B,B0 :' CALL B03BH\n2100 DATA C1       :' POP  BC\n2110 DATA 10,F9    :' DJNZ B009H\n2120 DATA CD,60,B0 :' CALL B060H\n2130 DATA E1       :' POP  HL\n2140 DATA 24       :' INC  HL\n2150 DATA 7C       :' LD   A,H\n2160 DATA FE,18    :' CP   18H\n2170 DATA C2,03,B0 :' JP   NZ,B003H\n2180 DATA C9       :' RET\n2190 DATA 3E,1B    :' LD   A,1BH\n2200 DATA CD,5D,08 :' CALL 085DH\n2210 DATA 3E,4B    :' LD   A,4BH\n2220 DATA CD,5D,08 :' CALL 085DH\n2230 DATA AF       :' XOR  A\n2240 DATA CD,5D,08 :' CALL 085DH\n2250 DATA 3E,01    :' LD   A,01H\n2260 DATA CD,5D,08 :' CALL 085DH\n2270 DATA C9       :' RET\n2280 DATA 3E,0D    :' LD   A,0DH\n2290 DATA CD,5D,08 :' CALL 085DH\n2300 DATA 3E,0A    :' LD   A,0AH\n2310 DATA CD,5D,08 :' CALL 085DH\n2320 DATA C9       :' RET\n2330 DATA 01,08,08 :' LD   BC,0808H\n2340 DATA CD,D7,07 :' CALL 07D7H\n2350 DATA 11,80,B0 :' LD   DE,B080H\n2360 DATA EB       :' EX   DE,HL\n2370 DATA CB,17    :' RL   A\n2380 DATA CB,16    :' RL   (HL)\n2390 DATA 23       :' INC  HL\n2400 DATA 10,F9    :' DJNZ B045H\n2410 DATA EB       :' EX   DE,HL\n2420 DATA 23       :' INC  HL\n2430 DATA 0D       :' DEC  C\n2440 DATA C2,3D,B0 :' JP   NZ,B03DH\n2450 DATA 06,08    :' LD   B,08H\n2460 DATA 11,80,B0 :' LD   DE,B080H\n2470 DATA 1A       :' LD   A,(DE)\n2480 DATA CD,5D,08 :' CALL 085DH\n2490 DATA 13       :' INC  DE\n2500 DATA 10,F9    :' DJNZ B057H\n2510 DATA C9       :' RET\n2520 DATA 00       :' NOP\n2530 DATA 3E,1B    :' LD   A,1BH\n2540 DATA CD,5D,08 :' CALL 085DH\n2550 DATA 3E,31    :' LD   A,31H\n2560 DATA CD,5D,08 :' CALL 085DH\n2570 DATA 3E,0D    :' LD   A,0DH\n2580 DATA CD,5D,08 :' CALL 085DH\n2590 DATA 3E,0A    :' LD   A,0AH\n2600 DATA CD,5D,08 :' CALL 085DH\n2610 DATA C9       :' RET\n2620 DATA END",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     },
     "0019": {
@@ -1383,7 +1439,14 @@
         "items": [
           "list3a-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 CLS:CLEAR300:SCREEN0:KEYOFF:WIDTH40:POKE&HFCAD,0:DIMSU$(22,4)\n110 CLS:LOCATE3,0:PRINT\" ♣ 다음 사항을 입력 하십시오 .\":BEEP:PRINT:PRINT :INPUT\"  1) 학 교 명 :\";SC$:INPUT\"  2) 담임성명 :\";NA$:INPUT\"  3) 작 성일(198X,XX,XX)\";YE%,MO%,DA%\n120 INPUT\"  4) 이수단위 총계 :\";YC%\n130 INPUT\"  5) 학 기(1,2) :\";HG%\n140 INPUT\"  6) 학년 전체인원 :\";VV$\n150 IFLEN(VV$)=4THENVV$=RIGHT$(VV$,3)\n160 IFLEN(VV$)=5THENVV$=\" \"\n170 BEEP\n180 LOCATE0,20:INPUT\" ♣ 바르게 입력 되었읍니까(Y/N)\";A$:IFA$<>\"Y\"THEN110\n190 CLS:LOCATE0,10:INPUT\"♣ 전체석차가 저장된 TAPE입니까(Y/N)\";A$\n200 IFA$<>\"Y\"ANDA$<>\"N\"THENBEEP:GOTO190\n210 IFA$=\"N\"THEN250\n220 PRINT:PRINT:PRINT:PRINT\"  ♣ 점수가 저장된 TAPE를 CASSETTE에 넣고\":PRINT:PRINT\"    RETURN-KEY를 치십시오 .\";:A$=INKEY$:IFA$<>CHR$(13)THEN220\n230 BLOAD\"CAS:JS1\":BLOAD\"CAS:HS\":BLOAD\"CAS:HAS\":CLS:LOCATE2,10:INPUT\"♣ LOAD가 바르게 되었읍니까(Y/N)\";A$:IFA$<>\"Y\"THEN220\n240 GOTO280\n250 IS$=\"N\"\n260 PRINT:PRINT:PRINT:PRINT\"  ♣ 점수가 저장된 TAPE를 CASSETTE에 넣고\":PRINT:PRINT\"    RETURN-KEY를 치십시오 .\";:A$=INKEY$:IFA$<>CHR$(13)THEN250\n270 BLOAD\"CAS:JS1\":BLOAD\"CAS:HS\":CLS:BEEP:LOCATE2,10:INPUT\"♣ LOAD가 바르게 되었읍니까(Y/N)\";A$:IFA$<>\"Y\"THEN250\n280 CLS:PRINT\" ♣ 과목명을 입력 하십시오 (한글로만) ♣\":H%=1:V%=3\n290 FORI=1TOPEEK(50006!):LOCATEH%,V%:PRINTI;:INPUTG1$,G2$,G3$,G4$:SU$(I,1)=G1$:SU$(I,2)=G2$:SU$(I,3)=G3$:SU$(I,4)=G4$:H%=H%+19\n300 IFG2$=\".\"THENSU$(I,2)=\" \"\n310 IFG3$=\".\"THENSU$(I,3)=\" \"\n320 IFH%>21THENH%=1:V%=V%+2\n330 NEXTI\n340 BEEP:PRINT:INPUT\" ♣ 바르게 입력 되었읍니까(Y/N)\";A$:IFA$<>\"Y\"THEN280\n350 CLS:LOCATE0,9:PRINT\" ♣ PRINTER를 할 준비가 바로 되어 있읍니까 ♣\":LOCATE12,20:PRINT\"♣ HIT ANY KEY ♣\"\n360 A$=INKEY$:IFA$=\"\"THEN360\n370 BEEP:GOTO2390\n380 IFCO$=\"B\"THENLPRINT CHR$(27);\"D\";TAB(13);\"학 기 말 백 분 율 일 람 표 \";CHR$(27);\"d\":LPRINT:LPRINT\n390 IFCO$=\"H\"THENLPRINT CHR$(27);\"D\";TAB(13);\"학 기 말 환 산 점 일 람 표 \";CHR$(27);\"d\":LPRINT:LPRINT\n400 IFCO$=\"P\"THENLPRINT CHR$(27);\"D\";TAB(13);\"학 기 말 평 가 일 람 표    \";CHR$(27);\"d\":LPRINT:LPRINT:LPRINT\n410 LPRINT CHR$(27);\"1\";TAB(50);\"┌─┬────┬────┬────┬────┬────┐\":LPRINT TAB(49);\"│ │담  임│담  당│주  임│교  감│교  장│\":LPRINT TAB(49);\"│결├────┼────┼────┼────┼────┤\"\n420 LPRINT TAB(49);\"│ │    │    │    │    │    │\":LPRINT TAB(49);\"│ │    │    │    │    │    │\":LPRINT TAB(49);\"│ │    │    │    │    │    │\":LPRINT TAB(49);\"│재│    │    │    │    │    │\"\n430 LPRINT TAB(49);\"│ │    │    │    │    │    │\":LPRINT TAB(49);\"└─┴────┴────┴────┴────┴────┘\":LPRINTCHR$(27);\"2\":LPRINT:LPRINT\n440 LPRINT TAB(1);YE%;\"학년도\";\" 제\";HG%;\"학기\";\"    \";SC$;\"  \";\"제\";PEEK(50001!);\"학년\";PEEK(50002!);\"반    \";\"담 임: \";NA$;\"  \";YE%;\"년\";MO%;\"월\";DA%;\"일\";CHR$(27);\"1\"\n450 LPRINT\"================================================================================\"\n460 LPRINT \"──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬────┬──┬──┬───\"\n470 LPRINT \"  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │    │  │  │   \"\n480 FORI=1TO4:FORJ=1TO22\n490 IFSU$(J,I)=\"\"THENSU$(J,I)=\" \"\n500 LPRINT CHR$(27);\"D\";SU$(J,I);\n510 LPRINT CHR$(27);\"d\";\"│\";\n520 IFI=1THENNEXTJ:LPRINT\" \";CHR$(27);\"D\";\"총\";CHR$(27);\"d\";\" │\";CHR$(27);\"D\";\"평\";CHR$(27);\"d\";\"│\";CHR$(27);\"D\";\"석\";CHR$(27);\"d\";\"│ \";CHR$(27);\"D\";\"학\" :GOTO570\n530 IFI=2THENNEXTJ:LPRINT\"    │  │  │ \";CHR$(27);\"D\";\"년\":GOTO570\n540 IFI=3THENNEXTJ:LPRINT\"    │  │  │ \";CHR$(27);\"D\";\"석\":GOTO570\n550 IFI=4THENNEXTJ:LPRINT\" \";CHR$(27);\"D\";\"점\";CHR$(27);\"d\";\" │\";CHR$(27);\"D\";\"균\";CHR$(27);\"d\";\"│\";CHR$(27);\"D\";\"차\";CHR$(27);\"d\";\"│ \";CHR$(27);\"D\";\"차\" :GOTO570\n560 NEXT J:LPRINT \"    │  │  │   \"\n570 LPRINT CHR$(27);\"d\";\"  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │    │  │  │   \"\n580 NEXTI: LPRINT CHR$(27);\"d\";\n590 LPRINT \"──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼────┼──┼──┼───\"\n600 IFCO$<>\"H\"THEN660\n610 FORH=1TO22:HH$=STR$(PEEK(53020!+H)):IFLEN(HH$)=3THENHH$=RIGHR$(HH$,2)\n620 IFH>PEEK(50006!)THENHH$=\"  \"\n630 LPRINTHH$;\"│\";\n640 NEXTH:LPRINT\" 이   수   단  위\"\n650 LPRINT \"================================================================================\"\n660 CC%=0:FOR I=1TOPEEK(50005!):CC%=CC%+1\n670 FOR J=ITO22*PEEK(50005!)STEPPEEK(50005!):Q1%=Q1%+1\n680 IF PEEK(50013!)<>0THENGOSUB2510:IFGO%=230THENLPRINT \"    공   석   번   호\":J=22*PEEK(50005!):NEXTJ:Q1%=0:GOTO990\n690 IFQ1%>PEEK(50006!)THENQ1$=\"  \":GOTO730\n700 IFCO$=\"B\"THENQ1$=STR$(PEEK(50050!+J))\n710 IFCO$=\"H\"THENQ1$=STR$(PEEK(53050!+J))\n720 IFCO$=\"P\"THENPG%=INT(PEEK(53050!+J)/PEEK(53020!+Q1%)):GOSUB2530:GOTO760\n730 IFQ1%=22THEN Q1%=0\n740 IFLEN(Q1$)=3THENQ1$=RIGHT$(Q1$,2)\n750 IFVAL(Q1$)=100THENQ1$=\"백점\"\n760 LPRINT CHR$(27);\"1\";Q1$;\"│\";:NEXT J\n770 IFCO$=\"B\"THENQ2$=STR$(PEEK(51479!+I*2)*100+PEEK(51480!+I*2))\n780 IFCO$=\"H\"THENQ2$=STR$(PEEK(54480!+I))\n790 IFCO$=\"P\"THENQ2$=STR$(PEEK(54480!+I))\n800 IFCO$=\"B\"THENQ3$=STR$(PEEK(51610!+I))\n810 IFCO$=\"H\"ORCO$=\"P\"THENQ3$=STR$(PEEK(54544!+I*2)*100+PEEK(54545!+I*2))\n820 IFCO$=\"B\"THENQ4$=STR$(PEEK(51675!+I))\n830 IFCO$=\"H\"ORCO$=\"P\"THENQ4$=STR$(PEEK(54675!+I))\n840 IFCO$=\"B\"THENQ5$=STR$(PEEK(51739!+I*2)*100+PEEK(51740!+I*2))\n850 IFCO$=\"H\"ORCO$=\"P\"THENQ5$=STR$(PEEK(54739!+I*2)*100+PEEK(54740!+I*2))\n860 IFLEN(Q2$)=3ANDCO$=\"B\"THENQ2$=\" \"+Q2$\n870 IFLEN(Q2$)=4ANDCO$=\"H\"THENQ2$=RIGHT$(Q2$,3)\n880 IFLEN(Q2$)=5THENQ2$=RIGHT$(Q2$,4)\n890 IFLEN(Q2$)=4ANDCO$=\"P\"THENQ2$=RIGHT$(Q2$,3)\n900 IFLEN(Q2$)=4ANDCO$=\"H\"THENQ2$=RIGHT$(Q2$,3)\n910 IFLEN(Q3$)=3THENQ3$=RIGHT$(Q3$,2)\n920 IFLEN(Q3$)=4THENQ3$=RIGHT$(Q3$,3)\n930 IFLEN(Q4$)=3THENQ4$=RIGHT$(Q4$,2)\n940 IFLEN(Q5$)=2THENQ5$=\"  \"+Q5$\n950 IFLEN(Q5$)=3THENQ5$=\" \"+Q5$\n960 IFLEN(Q5$)>=4THENQ5$=RIGHT$(Q5$,3)\n970 IFCO$=\"B\"THENLPRINT Q2$;\"│\";Q3$;\"│\";Q4$;\"│\";Q5$\n980 IFCO$=\"H\"ORCO$=\"P\"THENLPRINT Q2$;\"│\";Q3$;\"│\";Q4$;\"│\";Q5$\n990 IFI=PEEK(50005!)ANDCO$=\"B\"THENLPRINT\"──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴────┴──┴──┴───\":GOTO1040\n1000 IFI=PEEK(53005!)ANDCO$=\"H\"THENLPRINT\"──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴───┴───┴──┴───\":GOTO1040\n1010 IFCC%=5THENLPRINT \"================================================================================\":CC%=0:GOTO1040\n1020 IFCO$=\"B\"THENLPRINT\"──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼────┼──┼──┼───\"\n1030 IFCO$=\"H\"ORCO$=\"P\"THENLPRINT\"──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼───┼───┼──┼───\"\n1040 NEXT I:LPRINT \"================================================================================\"\n1050 LPRINT\"    ┌───┬──────┬─────┬─────┬───┬───┬───┬───┬───┬───┬───┬───┐\"\n1060 LPRINT\"    │ NO│과 목 명│총   점│평   균│ 수 │ 우 │ 미 │ 양 │ 가 │재적생│결시생│응시생│\"\n1070 LPRINT\"    ├───┼──────┼─────┼─────┼───┼───┼───┼───┼───┼───┼───┼───┤\"\n1080 FORI=1TOPEEK(50006!)\n1090 Q1$=STR$(I)\n1100 IFCO$=\"B\"THENQ2$=STR$(PEEK(51889!+I*2)*100+PEEK(51890!+I*2))\n1110 IFCO$=\"H\"ORCO$=\"P\"THENQ2$=STR$(PEEK(54889!+I*2)*100+PEEK(54890!+I*2))\n1120 IFCO$=\"B\"THENQ3$=STR$((PEEK(51933!+I*2)*100+PEEK(51934!+I*2))/10)\n1130 IFCO$=\"H\"ORCO$=\"P\"THENQ3$=STR$((PEEK(54933!+I*2)*100+PEEK(54934!+I*2))/100)\n1140 IFCO$=\"B\"THENQ4$=STR$(PEEK(51976!+I*5)):Q5$=STR$(PEEK(51977!+I*5)):Q6$=STR$(PEEK(51978!+I*5)):Q7$=STR$(PEEK(51979!+I*5)):Q8$=STR$(PEEK(51980!+I*5))\n1150 IFCO$=\"H\"ORCO$=\"P\"THENQ4$=STR$(PEEK(54976!+I*5)):Q5$=STR$(PEEK(54977!+I*5)):Q6$=STR$(PEEK(54978!+I*5)):Q7$=STR$(PEEK(54979!+I*5)):Q8$=STR$(PEEK(54980!+I*5))\n1160 IFCO$=\"H\"ORCO$=\"P\"THENQ9$=STR$(PEEK(53003!)):W1$=STR$(PEEK(53007!)):W2$=STR$(PEEK(53004!))\n1170 IFCO$=\"B\"THENQ9$=STR$(PEEK(53003!)):W1$=STR$(PEEK(53007!)):W2$=STR$(PEEK(53004!))\n1180 IFLEN(Q1$)=2THENQ1$=\" \"+Q1$\n1190 IFLEN(Q2$)=2THENQ2$=\"   \"+Q2$\n1200 IFLEN(Q2$)=3THENQ2$=\"  \"+Q2$\n1210 IFLEN(Q2$)=4THENQ2$=\" \"+Q2$\n1220 IFLEN(Q3$)=3THENQ3$=Q3$+\".0\"\n1230 IFLEN(Q3$)=4ANDCO$<>\"B\"THENQ3$=Q3$+\"0\"\n1240 IFLEN(Q3$)=2ANDCO$<>\"B\"THENQ3$=Q3$+\".00\"\n1250 IFLEN(Q4$)=2THENQ4$=\" \"+Q4$\n1260 IFLEN(Q5$)=2THENQ5$=\" \"+Q5$\n1270 IFLEN(Q6$)=2THENQ6$=\" \"+Q6$\n1280 IFLEN(Q7$)=2THENQ7$=\" \"+Q7$\n1290 IFLEN(Q8$)=2THENQ8$=\" \"+Q8$\n1300 IFLEN(W1$)=2THENW1$=\" \"+W1$\n1310 LPRINT\"    │\";Q1$;\"│ \";SU$(I,1)+SU$(I,2)+SU$(I,3)+SU$(I,4);\" │\";Q2$;\"│\";Q3$;\"│\";Q4$;\"│\";Q5$;\"│\";Q6$;\"│\";Q7$;\"│\";Q8$;\"│\";Q9$;\"│\";W1$;\"│\";W2$;\"│\"\n1320 LPRINT\"    ├───┼──────┼─────┼─────┼───┼───┼───┼───┼───┼───┼───┼───┤\"\n1330 IFI=PEEK(50006!)THENLPRINT\"================================================================================\"\n1340 NEXTI:LPRINT CHR$(27);\"2\";\n1350 IFCO$=\"B\"THENLPRINT CHR$(27);\"D\";\"  ♣ 전체합계:\";PEEK(52091!)*1000+PEEK(52092!)*10+PEEK(52093!);\"    ♣ 전체평균:\";INT((PEEK(52091!)*1000+PEEK(52092!)*10+PEEK(52093!))/PEEK(50004!)/PEEK(50006!)*100+.5)/100:LPRINT\"  ♣ 재적생:\";\n1360 IFCO$=\"H\"ORCO$=\"P\"THENLPRINT CHR$(27);\"D\";\"  ♣ 전체합계:\";PEEK(55091!)*100 +PEEK(55092!);\"    ♣ 전체평균:\";INT((PEEK(55091!)*100 +PEEK(52092!))/PEEK(50004!)/YC%*100+.5)/100:LPRINT\"  ♣ 재적생:\";\n1370 LPRINTPEEK(53003!);\"결시생:\";PEEK(53007!);\" ♣ 응시생:\";PEEK(53004!)\n1380 LPRINT CHR$(27);\"d\";\"================================================================================\"\n1390 LPRINT CHR$(27);\"d\"; CHR$(27);\"2\"\n1400 LPRINT CHR$(27);\"D\";\" ♣ 감 사 합 니 다 ♣    EVERGREEN SOFT BY 이 정 각 \"\n1410 LPRINT CHR$(27);\"d\";\"================================================================================\"\n1420 GOTO 2390\n1430 '\n1440 FOR L=1TOPEEK(50005!)\n1450 LPRINT CHR$(27);\"1\";TAB(50);\"┌─┬────┬────┬────┬────┬────┐\":LPRINT TAB(49);\"│ │담  임│담  당│주  임│교  감│교  장│\":LPRINT TAB(49);\"│결├────┼────┼────┼────┼────┤\"\n1460 LPRINT TAB(49);\"│ │    │    │    │    │    │\":LPRINT TAB(49);\"│ │    │    │    │    │    │\":LPRINTCHR$(27);\"D\";TAB(8);\"학 기 말 성 적 통 지 표 \";CHR$(27);\"d\";\"   │ │    │    │    │    │    │\":LPRINT TAB(49);\"│\";\n1470 LPRINT \"재│    │    │    │    │    │\"\n1480 LPRINT TAB(49);\"│ │    │    │    │    │    │\":LPRINT TAB(49);\"└─┴────┴────┴────┴────┴────┘\":LPRINTCHR$(27);\"2\"\n1490 LPRINT TAB(0);YE%;\"학년도\";\" 제\";HG%;\"학기\";\" \";SC$;\" 담임:\";NA$;\"  제\";PEEK(50001!);\"학년\";PEEK(50002!);\"반\";L;\"번\";\" 성 명:\";\"    \";YE%;\"년\";MO%;\"월\";DA%;\"일\";CHR$(27);\"1\"\n1500 LPRINT\"================================================================================\"\n1510 LPRINT \"──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬────┬──┬──┬───\"\n1520 LPRINT \"  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │    │  │  │   \"\n1530 FORI=1TO4:FORJ=1TO22\n1540 IFSU$(J,I)=\"\"THENSU$(J,I)=\" \"\n1550 LPRINT CHR$(27);\"D\";SU$(J,I);CHR$(27);\"d\";\"│\";\n1560 IFI=1THENNEXTJ:LPRINT\" \";CHR$(27);\"D\";\"총\";CHR$(27);\"d\";\" │\";CHR$(27);\"D\";\"평\";CHR$(27);\"d\";\"│\";CHR$(27);\"D\";\"석\";CHR$(27);\"d\";\"│ \";CHR$(27);\"D\";\"학\" :GOTO1610\n1570 IFI=2THENNEXTJ:LPRINT\"    │  │  │ \";CHR$(27);\"D\";\"년\":GOTO1610\n1580 IFI=3THENNEXTJ:LPRINT\"    │  │  │ \";CHR$(27);\"D\";\"석\":GOTO1610\n1590 IFI=4THENNEXTJ:LPRINT\" \";CHR$(27);\"D\";\"점\";CHR$(27);\"d\";\" │\";CHR$(27);\"D\";\"균\";CHR$(27);\"d\";\"│\";CHR$(27);\"D\";\"차\";CHR$(27);\"d\";\"│ \";CHR$(27);\"D\";\"차\" :GOTO1610\n1600 NEXT J:LPRINT \"    │  │  │   \"\n1610 LPRINT CHR$(27);\"d\";\"  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │    │  │  │   \"\n1620 NEXTI: LPRINT CHR$(27);\"d\";\n1630 LPRINT \"──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼────┼──┼──┼───\"\n1640 FORH=1TO22:HH$=STR$(PEEK(53020!+H)):IFLEN(HH$)=3THENHH$=RIGHR$(HH$,2)\n1650 IFH>PEEK(50006!)THENHH$=\"  \"\n1660 LPRINTHH$;\"│\";\n1670 NEXTH:LPRINT\" 이   수   단  위\"\n1680 LPRINT \"================================================================================\"\n1690 Q5$=STR$(PEEK(51739!+L*2)*100+PEEK(51740!+L*2))\n1700 IFLEN(Q5$)=2THENQ5$=\"  \"+Q5$\n1710 IFLEN(Q5$)=3THENQ5$=\" \"+Q5$\n1720 IFLEN(Q5$)=>4THENQ5$=RIGHT$(Q5$,3)\n1730 Q4$=STR$(PEEK(51675!+L))\n1740 IFLEN(Q4$)=3THENQ4$=RIGHT$(Q4$,2)\n1750 LPRINT\"  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │    │  │\";Q4$;\"│\";Q5$\n1760 Q1%=0:FOR J=LTO22*PEEK(50005!)STEPPEEK(50005!):Q1%=Q1%+1\n1770 Q1$=STR$(PEEK(50050!+J))\n1780 IFQ1%>PEEK(50006!)THENQ1$=\"  \"\n1790 IFQ1%=22THENQ1%=0\n1800 IFLEN(Q1$)=3THENQ1$=RIGHT$(Q1$,2)\n1810 LPRINT CHR$(27);\"1\";Q1$;\"│\";:NEXTJ\n1820 Q2$=STR$(PEEK(51479!+L*2)*100+PEEK(51480!+L*2))\n1830 Q3$=STR$(PEEK(51610!+L))\n1840 IFLEN(Q2$)=3THENQ2$=\" \"+Q2$\n1850 IFLEN(Q2$)=5THENQ2$=RIGHT$(Q2$,4)\n1860 IFLEN(Q3$)=3THENQ3$=RIGHT$(Q3$,2)\n1870 LPRINT Q2$;\"│\";Q3$;\"├──┼───\"\n1880 BA$=STR$(PEEK(50004!)):BA$=RIGHT$(BA$,2)\n1890 LPRINT\"  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │    │  │\";BA$;\"│\";VV$\n1900 LPRINT\"──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼────┼──┼┴──┴───\"\n1910 Q1%=0:FOR J=LTO22*PEEK(50005!)STEPPEEK(50005!):Q1%=Q1%+1\n1920 IFQ1%>PEEK(50006!)THENR1$=\"  \":GOTO1950\n1930 IFQ1%=22THENQ1%=0\n1940 PG%=INT(PEEK(53050!+J)/PEEK(53020!+Q1%)):GOSUB2530\n1950 LPRINTR1$;\"│\";\n1960 NEXTJ\n1970 LPRINT \" \"\n1980 LPRINT \"──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼───┼───┼┬──┬───\"\n1990 S4$=STR$(PEEK(54675!+L))\n2000 S5$=STR$(PEEK(54739!+L*2)*100+PEEK(54740!+L*2))\n2010 IFLEN(S4$)=3THENS4$=RIGHT$(S4$,2)\n2020 IFLEN(S5$)=2THENS5$=\" \"+S5$\n2030 IFLEN(S5$)=4THENS5$=RIGHT$(S5$,3)\n2040 LPRINT\"  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │   │   │\";S4$;\"│\";S5$\n2050 Q1%=0:FOR J=LTO22*PEEK(50005!)STEPPEEK(50005!):Q1%=Q1%+1\n2060 S1$=STR$(PEEK(53050!+J))\n2070 IFQ1%>PEEK(50006!)THENS1$=\"  \"\n2080 IFQ1%=22THENQ1%=0\n2090 IFLEN(S1$)=3THENS1$=RIGHT$(S1$,2)\n2100 LPRINTS1$;\"│\";\n2110 NEXTJ\n2120 S2$=STR$(PEEK(54480!+L))\n2130 S3$=STR$(PEEK(54544!+L*2)*100+PEEK(54545!+L*2))\n2140 S1$=RIGHT$(S1$,3)\n2150 IFLEN(S2$)=2THENS2$=\" \"+S2$\n2160 IFLEN(S2$)=4THENS2$=RIGHT$(S2$,3)\n2170 V$=STR$(PEEK(53004!))\n2180 V$=RIGHT$(V$,2):S3$=RIGHT$(S3$,3)\n2190 VV$=RIGHT$(VV$,3)\n2200 LPRINT S2$;\"│\";S3$;\"├──┼───\"\n2210 LPRINT\"  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │   │   │\";V$;\"│\";VV$\n2220 LPRINT\"──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴───┴───┴──┴───\"\n2230 LPRINT\"================================================================================\"\n2240 LPRINT CHR$(27);\"d\";\"            ♣ 가 정 통 신 란 ♣                        ♣ 행 동 발 달 사 항 ♣\"\n2250 LPRINT \"┌───────────────────┬───────────────────┐ ┌─────────────┬───────┬───────┬───────┐\"\n2260 LPRINT \"│  ♣ 학교에서 가정으로 ♣    │  ♣ 가정에서 학교로 ♣    │ │  사   회   성  │   가   │   나   │   다   │\"\n2270 LPRINT \"├───────────────────┼───────────────────┤ ├─────────────┼───────┼───────┼───────┤\"\n2280 LPRINT \"│                   │                   │ │  자   주   성  │   가   │   나   │   다   │\"\n2290 LPRINT \"│                   │                   │ ├─────────────┼───────┼───────┼───────┤\"\n2300 LPRINT \"│                   │                   │ │  근   면   성  │   가   │   나   │   다   │\"\n2310 LPRINT \"│                   │                   │ ├─────────────┼───────┼───────┼───────┤\"\n2320 LPRINT \"│                   │                   │ │  준   법   성  │   가   │   나   │   다   │\"\n2330 LPRINT \"│                   │                   │ ├─────────────┼───────┼───────┼───────┤\"\n2340 LPRINT \"│                   │                   │ │  책   임   감  │   가   │   나   │   다   │\"\n2350 LPRINT \"│                   │                   │ ├─────────────┼───────┼───────┼───────┤\"\n2360 LPRINT \"│                   │                   │ │  성   실   성  │   가   │   나   │   다   │\"\n2370 LPRINT \"└───────────────────┴───────────────────┘ └─────────────┴───────┴───────┴───────┘\":LPRINTCHR$(27);\"1\":LPRINT:LPRINT:LPRINT:LPRINT:LPRINT\n2380 NEXT L\n2390 CLS:LOCATE9,3:PRINT\" ♣ 선택 하십시오 ♣        \"\n2400 LOCATE2,8 :PRINT\" 1) 학기말 환산점 일람표의 작성--(H)\"\n2410 LOCATE2,11:PRINT\" 2) 학기말 백분율 일람표의 작성--(B)\"\n2420 LOCATE2,14:PRINT\" 3) 학기말 평가 일람표의 작성--(P)\"\n2430 LOCATE2,17:PRINT\" 4) 학기말 통지표의 작성--(T)\"\n2440 CO$=INKEY$:IFCO$=\"\"THEN2440\n2450 IFCO$=\"T\"THENLOCATE0,17:PRINT\"♣\":GOTO1430\n2460 IFCO$=\"P\"THENLOCATE0,14:PRINT\"♣\":GOTO380\n2470 IFCO$=\"B\"THENLOCATE0,11:PRINT\"♣\":GOTO380\n2480 IFCO$=\"H\"THENLOCATE0,8:PRINT\"♣\":GOTO380\n2490 BEEP:GOTO2390\n2500 CLS:LOCATE4,9:INPUT\" ♣ 선택 하십시오 ♣ \"\n2510 GO%=0:FOR A=1TOPEEK(50013!):IFPEEK(50013!+A)=ITHEN GO%=230:RETURN\n2520 NEXT A:RETURN\n2530 IFPG%=5THENR1$=\" 수\":Q1$=\" 수\"\n2540 IFPG%=4THENR1$=\" 우\":Q1$=\" 우\"\n2550 IFPG%=3THENR1$=\" 미\":Q1$=\" 미\"\n2560 IFPG%=2THENR1$=\" 양\":Q1$=\" 양\"\n2570 IFPG%=1THENR1$=\" 가\":Q1$=\" 가\"\n2580 RETURN",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     },
     "0034": {
@@ -1391,13 +1454,27 @@
         "items": [
           "demo1-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 HGR : HOME\n120 & CIRCLE(140,80),(170,80),90,3,45,405\n140 FOR I = 5 TO 50 STEP 5\n160 & CIRCLE(140,80),I,1,3\n180 NEXT",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "demo2-1": {
         "items": [
           "demo2-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 HGR\n120 FOR I = 0 TO 360 STEP 40\n140 & CIRCLE(140,80),70,0,3,I: NEXT\n160 & CIRCLE(140,80),70,40,3",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "demo3a-1": {
         "items": [
@@ -1616,7 +1693,14 @@
         "items": [
           "basic-left-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 ' *************************\n11 ' *                       *\n12 ' *       RED BALL        *\n13 ' *                       *\n14 ' *      INDEX 1985       *\n15 ' *                       *\n16 ' *         STAFF         *\n17 ' *    Song  Junyoung     *\n18 ' *    Kim   Younghun     *\n19 ' *    Hwang Jeonghah     *\n20 ' *    Kim   Hyunsuk      *\n21 ' *                       *\n22 ' *************************\n100 BEEP: CALL &HAE20: GOSUB 250\n110 CALL &H9E1F: COLOR 2: R=0\n120 SCREEN 0,0,2: CLS: CALL &H9000\n130 IF PEEK(&HBE49)=0 THEN 180\n140 POKE &HBE49,0: FOR A=1 TO 800: NEXT A\n150 R=R+1\n160 IF R-INT(R/5)*5=0 THEN C=PEEK(&HBE41): C=C+1: POKE &HBE41,C\n170 POKE &HBE28,0: GOTO 120\n180 SCREEN 0,0,2: LINE(23,60)-(96,72),PSET,0,BF\n190 LOCATE 3,5: MEM$(&HF000,11)=\"GAME  OVER\"+CHR$(0): CALL &HAE40\n200 POKE &HBE41,0: CALL &H9F3B\n210 FOR A=1 TO 2500: NEXT A\n220 S=PEEK(&HBE45)*256: S=S+PEEK(&HBE44)\n230 IF S>=HI THEN HI=S\n240 GOTO 100\n250 SCREEN 0,0,2: CLS\n260 LINE(1,16)-(125,120),PSET,1,BF\n270 POKE 0,0: COLOR 1: LOCATE 0,15: POKE &HF000,60,60,32,0: CALL &HAE40: COLOR 2: MEM$(&HF000,12)=\"INDEX 1985 \"+CHR$(0): CALL &HAE40: POKE &HF000,62,62,0: COLOR 1: CALL &HAE40\n280 LOCATE 0,0: COLOR 2: MEM$(&HF000,17)=\"+    RED BALL  +\"+CHR$(0): CALL &HAE40\n290 POKE 0,1: LOCATE 3,3: COLOR 2: MEM$(&HF000,9)=\"HI-SCORE\"+CHR$(0): CALL &HAE40\n300 LOCATE 1,4: COLOR 3: MEM$(&HF000,LEN(STR$(HI))+8)=STR$(HI)+\"00 pts.\"+CHR$(0): CALL &HAE40\n310 LOCATE 4,5: COLOR 2: MEM$(&HF000,6)=\"SCORE\"+CHR$(0): CALL &HAE40\n320 LOCATE 1,6: COLOR 3: MEM$(&HF000,LEN(STR$(S))+8)=STR$(S)+\"00 pts.\"+CHR$(0): CALL &HAE40\n330 PRINT CHR$(23)\n340 POKE 0,0: LOCATE 1,11: COLOR 2: MEM$(&HF000,15)=\"Key Board Only\"+CHR$(0): CALL &HAE40\n350 A$=\"k\": IF A$<>\"k\" THEN 390\n360 B=&H940B: POKE B,8,&HAC\n370 B=&HAB6D: POKE B,8,&HAC\n380 B=&H9C93: POKE B,8,&HAC: GOTO 440\n390 IF A$<>\"j\" THEN 350\n400 B=&H940B: POKE B,&HC1,&H93\n410 B=&HAB6D: POKE B,&HC1,&H93\n420 B=&H9C93: POKE B,&HC1,&H93: GOTO 440\n430 GOTO 350\n440 FOR A=1 TO 3\n450 LOCATE 1,13: COLOR A\n460 MEM$(&HF000,15)=\"PUSH SPACE KEY\"+CHR$(0): CALL &HAE40\n470 IF INKEY$(0)=\" \" THEN RETURN\n480 NEXT A\n490 GOTO 440",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "dump-233-1-1": {
         "items": [

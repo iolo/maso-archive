@@ -865,7 +865,14 @@
         "items": [
           "test-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 REM ## SUPER COMMAND TEST PROGRAM ##\n20 HOME : FOR I = 1 TO 24: FOR J = 1 TO 37 STEP 4: & PRINT J,I;\"....\";: NEXT J,I\n30 & P1580,8#,5#,12#,12#,15##,97;1727,13,18,46#,203,201,205: FOR WT = 1 TO 1000: NEXT\n40 SPEED= 100: & PRINT 1,1: LIST : & PRINT 1,15: & L: SPEED= 255",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     },
     "0026": {
@@ -955,7 +962,14 @@
         "items": [
           "p60-l2-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 '슬로트 머신\n110 X=RND(-TIME)\n120 M=1000\n130 PRINT \"가지는 점=\";M\n140 INPUT \"거는 점=\";K\n150 IF K>M THEN 130\n160 A=INT(RND(1)*10)\n170 B=INT(RND(1)*10)\n180 PRINT\n190 PRINT A;B\n200 PRINT\n210 IF A=B THEN M=M+2*K:GOTO 230\n220 M=M-K\n230 IF M>0 THEN 130\n240 PRINT \"끝\"\n250 END",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "p60-r2-1": {
         "items": [
@@ -1098,7 +1112,14 @@
         "items": [
           "p64-l7-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 '슬로트 머신\n110 X=RND(-TIME)\n120 M=1000\n130 PRINT \"가지는 점=\";M\n140 INPUT \"거는 점=\";K\n150 IF K>M THEN 130\n160 A=INT(RND(1)*10)\n170 B=INT(RND(1)*10)\n175 C=INT(RND(1)*10)\n180 PRINT\n190 PRINT A;B;C\n200 PRINT\n210 IF A=B AND B=C THEN M=M+3*K:GOTO 240\n220 IF A=B OR A=C OR B=C THEN M=M+2*K:GOTO 240\n230 M=M-K\n240 IF M<=0 THEN 270\n250 IF M>=10000 THEN PRINT \"이겼다!\":GOTO 270\n260 GOTO 130\n270 PRINT \"끝\"\n280 END",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "p65-r3-1": {
         "items": [
@@ -1122,7 +1143,14 @@
         "items": [
           "p66-l4-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 '슬로트 머신\n110 X=RND(-TIME)\n120 M=1000\n130 PRINT \"가지는 점=\";M\n140 INPUT \"거는 점=\";K\n150 IF K>M THEN 130\n155 CLS\n160 A=INT(RND(1)*10)\n170 B=INT(RND(1)*10)\n175 C=INT(RND(1)*10)\n180 LOCATE 3,5\n190 PRINT A;B;C\n200 IF INKEY$=\"\" THEN 160\n210 IF A=B AND B=C THEN M=M+3*K:GOTO 240\n220 IF A=B OR A=C OR B=C THEN M=M+2*K:GOTO 240\n230 M=M-K\n240 IF M<=0 THEN 270\n250 IF M>=10000 THEN PRINT \"〔판독 불명〕!\":GOTO 270\n260 GOTO 130\n270 PRINT \"끝\"\n280 END",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "p67-l5-1": {
         "items": [
@@ -1178,13 +1206,27 @@
         "items": [
           "p67-r10-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 '합계와 평균\n110 INPUT \"사람의 수=\";N\n120 FOR I=1 TO N\n130 INPUT D\n140 S=S+D\n150 NEXT I\n160 AV=S/N\n170 PRINT \"합계=\";S\n180 PRINT \"평균=\";AV\n190 END",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "p70-l1-1": {
         "items": [
           "p70-l1-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 '합계와 평균\n110 INPUT \"사람의 수=\";N\n115 DIM D(N)\n120 FOR I=1 TO N\n130 INPUT D(I)\n140 S=S+D(I)\n150 NEXT I\n160 AV=S/N\n170 PRINT \"합계=\";S\n180 PRINT \"평균=\";AV",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "p70-l3-1": {
         "items": [
@@ -1216,7 +1258,14 @@
         "items": [
           "p71-l4-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 '합계와 평균\n110 INPUT \"사람의 수=\";N\n115 DIM D(N)\n120 FOR I=1 TO N\n130 INPUT D(I)\n140 S=S+D(I)\n150 NEXT I\n160 AV=S/N",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "p71-r2-1": {
         "items": [
@@ -1228,7 +1277,14 @@
         "items": [
           "p72-l2-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "170 '\n180 MX=D(1)\n190 FOR I=2 TO N\n200 IF MX<D(I) THEN MX=D(I)\n210 NEXT I",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "p72-l5-1": {
         "items": [
@@ -1246,7 +1302,14 @@
         "items": [
           "p72-r5-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 '합계와 평균\n110 INPUT \"사람의 수=\";N\n115 DIM D(N)\n120 FOR I=1 TO N\n130 INPUT D(I)\n140 S=S+D(I)\n150 NEXT I\n160 AV=S/N\n170 '\n180 MX=D(1)\n190 FOR I=2 TO N\n200 IF MX<D(I) THEN MX=D(I)\n210 NEXT I\n220 '\n230 CLS\n240 PRINT \"<< 그래프 >>\n250 PRINT STRING$(25,\"-\")\n260 FOR I=1 TO N\n270 SC=INT(D(I)/(MX/20)\n280 PRINT I;\" CHR$(34)+\n290 PRINT STRING$(SC,\"◆\");\n300 PRINT D(I)\n310 NEXT I\n320 PRINT STRING$(25,\"-\")\n330 PRINT\n340 PRINT \"합계=\";S\n350 PRINT \"평균=\";AV\n360 END",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "sum-and-average-fragment": {
         "block": "p69-l2-labels",
@@ -1431,7 +1494,14 @@
         "items": [
           "list3"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 CLS:SCREEN0:KEYOFF:WIDTH40:POKE&HFCAD,0:CLEAR350:DIMSU$(22,4)\n110 CLS:LOCATE3,0:PRINT\" ♣ 다음 사항을 입력 하시시오 .\":BEEP:PRINT:PRINT:INPUT\"  1) 학 교 명 :\";SC$:INPUT\"  2) 담임성명 :\";NA$:INPUT\"  3) 작 성일(198X,XX,XX)\";YE%,MO%,DA%\n120 INPUT\"  4) 학 기(1,2) :\";HG%\n130 INPUT\"  5) 학년 전체인원 :\";VV$\n140 IFLEN(VV$)=4THENVV$=RIGHT$(VV$,3)\n150 IFLEN(VV$)=5THENVV$=\" \"\n160 BEEP\n170 LOCATE0,20:INPUT\" ♣ 바르게 입력 되었읍니까(Y/N)\";A$:IFA$<>\"Y\"THEN110\n180 CLS:LOCATE0,10:INPUT\"♣ 전체석차가 저장된 TAPE입니까(Y/N)\";A$\n190 IFA$<>\"Y\"ANDA$<>\"N\"THENBEEP:GOTO180\n200 IFA$=\"N\"THEN240\n210 PRINT:PRINT:PRINT:PRINT\"  ♣ 점수가 저장된 TAPE를 CASSETTE에 넣고\":PRINT:PRINT\"    RETURN-KEY를 치십시오 .\";:A$=INKEY$:IFA$<>CHR$(13)THEN210\n220 BLOAD\"CAS:JS1\":BLOAD\"CAS:AS\":CLS:LOCATE2,10:INPUT\"♣ LOAD가 바르게 되었읍니까(Y/N)\";A$:IFA$<>\"Y\"THEN210\n230 GOTO270\n240 IS$=\"N\"\n250 PRINT:PRINT:PRINT:PRINT\"  ♣ 점수가 저장된 TAPE를 CASSETTE에 넣고\":PRINT:PRINT\"    RETURN-KEY를 치십시오 .\";:A$=INKEY$:IFA$<>CHR$(13)THEN250\n260 BLOAD\"CAS:JS1\":CLS:BEEP:LOCATE2,10:INPUT\"♣ LOAD가 바르게 되었읍니까(Y/N)\";A$:IFA$<>\"Y\"THEN240\n270 CLS:LOCATE0,0:PRINT\" ♣ 과목명은 다음과 같은 방법으로 입력하시오 ♣\":PRINT:PRINT:PRINT\" 1) 과목명은 순서대로 입력합니다 .\":PRINT:PRINT\" 2) 과목명은 4글자를 최대로 합니다.\":PRINT\n280 PRINT\" 3) 과목 은 한글자를 입력한후 ,를 찍고 한과\"\n290 PRINT\"   목의 입력이 끝나면 RETURN-KEY를누르시오.\":PRINT:PRINT\" 4) 4글자가 안되는 과목명은 (.)-KEY를 \":PRINT\"    친후 ,를 치십시오(예:국,.,.,어)\":LOCATE1,21:PRINT\" >>>>>>> HIT ANY KEY <<<<<<<<\"\n300 A$=INKEY$:IFA$=\"\"THEN300\n310 CLS:PRINT\" ♣ 과목명을 입력 하십시오 (한글로만) ♣\":H%=1:V%=3\n320 FORI=1TOPEEK(50006!):LOCATEH%,V%:PRINTI;:INPUTG1$,G2$,G3$,G4$:SU$(I,1)=G1$:SU$(I,2)=G2$:SU$(I,3)=G3$:SU$(I,4)=G4$:H%=H%+19\n330 IFG2$=\".\"THENSU$(I,2)=\" \"\n340 IFG3$=\".\"THENSU$(I,3)=\" \"\n350 IFH%>21THENH%=1:V%=V%+2\n360 NEXTI\n370 BEEP:PRINT:INPUT\" ♣ 바르게 입력 되었읍니까(Y/N)\";A$:IFA$<>\"Y\"THEN310\n380 CLS:LOCATE0,9:PRINT\" ♣ PRINTER를 할 준비가 바로 되어 있읍니까 ♣\":LOCATE12,20:PRINT\"♣ HIT ANY KEY ♣\"\n390 A$=INKEY$:IFA$=\"\"THEN390\n400 BEEP:GOTO1790\n410 LPRINT CHR$(27);\"D\";TAB(11);\"중 간 고 사 성 적 일 람 표 \";CHR$(27);\"d\":LPRINT:LPRINT\n420 LPRINT CHR$(27);\"1\";TAB(50);\"┌────┬────┬────┬────┬────┐\":LPRINT TAB(49);\"│ │담  임│담  당│주  임│교  감│교  장│\":LPRINT TAB(49);\"│결├────┼────┼────┼────┼────┤\"\n430 LPRINT TAB(49);\"│ │    │    │    │    │    │\":LPRINT TAB(49);\"│ │    │    │    │    │    │\":LPRINT TAB(49);\"│ │    │    │    │    │    │\":LPRINT TAB(49);\"│재│    │    │    │    │    │\"\n440 LPRINT TAB(49);\"│ │    │    │    │    │    │\":LPRINT TAB(49);\"└─┴────┴────┴────┴────┴────┘\":LPRINTCHR$(27);\"2\":LPRINT:LPRINT\n450 LPRINT TAB(1);YE%;\"학년도\";\" 제\";HG%;\"학기\";\"    \";SC$;\"  \";\"제\";PEEK(50001!);\"학년\";PEEK(50002!);\"반    \";\"담 임: \";NA$;\"  \";YE%;\"년\";MO%;\"월\";DA%;\"일\";CHR$(27);\"1\"\n460 LPRINT\"================================================================================\"\n470 LPRINT \"──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬────┬──┬──┬───\"\n480 LPRINT \"  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │    │  │  │   \"\n490 FORI=1TO4:FORJ=1TO22\n500 IFSU$(J,I)=\"\"THENSU$(J,I)=\" \"\n510 LPRINT CHR$(27);\"D\";SU$(J,I);\n520 LPRINT CHR$(27);\"d\";\"│\";\n530 IFI=1THENNEXTJ:LPRINT\" \";CHR$(27);\"D\";\"총\";CHR$(27);\"d\";\" │\";CHR$(27);\"D\";\"평\";CHR$(27);\"d\";\"│\";CHR$(27);\"D\";\"학\";CHR$(27);\"d\";\"│ \";CHR$(27);\"D\";\"학\" :GOTO580\n540 IFI=2THENNEXTJ:LPRINT\"    │  │\";CHR$(27);\"D\";\"급\";CHR$(27);\"d\";\"│ \";CHR$(27);\"D\";\"년\" :GOTO580\n550 IFI=3THENNEXTJ:LPRINT\"    │  │\";CHR$(27);\"D\";\"석\";CHR$(27);\"d\";\"│ \";CHR$(27);\"D\";\"석\":GOTO580\n560 IFI=4THENNEXTJ:LPRINT\" \";CHR$(27);\"D\";\"점\";CHR$(27);\"d\";\" │\";CHR$(27);\"D\";\"균\";CHR$(27);\"d\";\"│\";CHR$(27);\"D\";\"차\";CHR$(27);\"d\";\"│ \";CHR$(27);\"D\";\"차\" :GOTO580\n570 NEXT J:LPRINT \"    │  │  │  \"\n580 LPRINT CHR$(27);\"d\";\"  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │    │  │  │   \"\n590 NEXTI: LPRINT CHR$(27);\"d\";\n600 LPRINT \"──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼────┼──┼──┼───\"\n610 CC%=0:FOR I=1TOPEEK(50005!):CC%=CC%+1\n620 FOR J=ITO22*PEEK(50005!)STEPPEEK(50005!):Q1%=Q1%+1\n630 IF PEEK(50007!)<>0THENGOSUB1910:IFGY%=230THENLPRINT \"  결   시   생\":J=22*PEEK(50005!):NEXTJ:Q1%=0:GOTO830\n640 IF PEEK(50013!)<>0THENGOSUB1930:IFGO%=230THENLPRINT \"  공   석   번   호\":J=22*PEEK(50005!):NEXTJ:Q1%=0:GOTO830\n650 Q1$=STR$(PEEK(50050!+J))\n660 IFQ1%>PEEK(50006!)THENQ1$=\"  \"\n670 IFQ1%=22THEN Q1%=0\n680 IFLEN(Q1$)=3THENQ1$=RIGHT$(Q1$,2)\n690 IFVAL(Q1$)=100THENQ1$=\"백점\"\n700 LPRINT CHR$(27);\"1\";Q1$;\"│\";:NEXT J\n710 Q2$=STR$(PEEK(51479!+I*2)*100+PEEK(51480!+I*2))\n720 Q3$=STR$(PEEK(51610!+I))\n730 Q4$=STR$(PEEK(51675!+I))\n740 Q5$=STR$(PEEK(51739!+I*2)*100+PEEK(51740!+I*2))\n750 IFLEN(Q2$)=3THENQ2$=\" \"+Q2$\n760 IFLEN(Q2$)=5THENQ2$=RIGHT$(Q2$,4)\n770 IFLEN(Q3$)=3THENQ3$=RIGHT$(Q3$,2)\n780 IFLEN(Q4$)=3THENQ4$=RIGHT$(Q4$,2)\n790 IFLEN(Q5$)=2THENQ5$=\"  \"+Q5$\n800 IFLEN(Q5$)=3THENQ5$=\" \"+Q5$\n810 IFLEN(Q5$)=4THENQ5$=RIGHT$(Q5$,3)\n820 LPRINT Q2$;\"│\";Q3$;\"│\";Q4$;\"│\";Q5$\n830 IFI=PEEK(50005!)THENLPRINT\"──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴────┴──┴──┴───\":GOTO860\n840 IFCC%=5THENLPRINT \"================================================================================\":CC%=0:GOTO860\n850 LPRINT\"──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼────┼──┼──┼───\"\n860 NEXT I:LPRINT \"================================================================================\"\n870 LPRINT\"    ┌───┬──────┬─────┬─────┬───┬───┬───┬───┬───┬───┬───┐\"\n880 LPRINT\"    │ NO│과 목 명 │총    점│평    균│ 수 │ 우 │ 미 │ 양 │ 가 │재적생│결시생│응시생│\"\n890 LPRINT\"    ├───┼──────┼─────┼─────┼───┼───┼───┼───┼───┼───┼───┤\"\n900 FORI=1TOPEEK(50006!)\n910 Q1$=STR$(I)\n920 Q2$=STR$(PEEK(51889!+I*2)*100+PEEK(51890!+I*2))\n930 Q3$=STR$((PEEK(51933!+I*2)*100+PEEK(51934!+I*2))/10)\n940 Q4$=STR$(PEEK(51976!+I*5)):Q5$=STR$(PEEK(51977!+I*5)):Q6$=STR$(PEEK(51978!+I*5)):Q7$=STR$(PEEK(51979!+I*5)):Q8$=STR$(PEEK(51980!+I*5))\n950 Q9$=STR$(PEEK(50003!)):W1$=STR$(PEEK(50007!)):W2$=STR$(PEEK(50004!))\n960 IFLEN(Q1$)=2THENQ1$=\" \"+Q1$\n970 IFLEN(Q2$)=2THENQ2$=\"   \"+Q2$\n980 IFLEN(Q2$)=3THENQ2$=\"  \"+Q2$\n990 IFLEN(Q2$)=4THENQ2$=\" \"+Q2$\n1000 IFLEN(Q3$)=3THENQ3$=Q3$+\".0\"\n1010 IFLEN(Q4$)=2THENQ4$=\" \"+Q4$\n1020 IFLEN(Q5$)=2THENQ5$=\" \"+Q5$\n1030 IFLEN(Q6$)=2THENQ6$=\" \"+Q6$\n1040 IFLEN(Q7$)=2THENQ7$=\" \"+Q7$\n1050 IFLEN(Q8$)=2THENQ8$=\" \"+Q8$\n1060 IFLEN(W1$)=2THENW1$=\" \"+W1$\n1070 LPRINT\"    │\";Q1$;\"│ \";SU$(I,1)+SU$(I,2)+SU$(I,3)+SU$(I,4);\" │\";Q2$;\"│\";Q3$;\"│\";Q4$;\"│\";Q5$;\"│\";Q6$;\"│\";Q7$;\"│\";Q8$;\"│\";Q9$;\"│\";W1$;\"│\";W2$;\"│\"\n1080 LPRINT\"    ├───┼──────┼─────┼─────┼───┼───┼───┼───┼───┼───┼───┤\"\n1090 IFI=PEEK(50006!)THENLPRINT\"================================================================================\"\n1100 NEXTI:LPRINT CHR$(27);\"2\";\n1110 LPRINT CHR$(27);\"D\";\"  ♣ 전체합계:\";PEEK(52091!)*1000+PEEK(52092!)*10+PEEK(52093!);\"   ♣ 전체평균:\";INT((PEEK(52091!)*1000+PEEK(52092!)*10+PEEK(52093!))/PEEK(50004!)/PEEK(50006!)*100+.5)/100:LPRINT\"  ♣ 재적생:\";\n1120 LPRINTPEEK(50003!);\"결시생:\";PEEK(50007!);\" ♣ 응시생:\";PEEK(50004!)\n1130 LPRINT CHR$(27);\"d\";\"================================================================================\"\n1140 LPRINT CHR$(27);\"d\"; CHR$(27);\"2\"\n1150 LPRINT CHR$(27);\"D\";\" ♣ 감 사 합 니 다 ♣    EVERGREEN SOFT BY 이 정 각 \"\n1160 LPRINT CHR$(27);\"d\";\"================================================================================\"\n1170 GOTO 1790\n1180 ' 통지표의 작성\n1190 FOR L=1TOPEEK(50005!)\n1200 LPRINT CHR$(27);\"D\";TAB(11);\"중 간 고 사 성 적 통 지 표\";CHR$(27);\"d\":LPRINT\n1210 LPRINT CHR$(27);\"1\";TAB(50);\"┌────┬────┬────┬────┬────┐\":LPRINT TAB(49);\"│ │담  임│담  당│주  임│교  감│교  장│\":LPRINT TAB(49);\"│결├────┼────┼────┼────┼────┤\"\n1220 LPRINT TAB(49);\"│ │    │    │    │    │    │\":LPRINT TAB(49);\"│ │    │    │    │    │    │\":LPRINT TAB(49);\"│ │    │    │    │    │    │\":LPRINT TAB(49);\"│재│    │    │    │    │    │\"\n1230 LPRINT TAB(49);\"│ │    │    │    │    │    │\":LPRINT TAB(49);\"└─┴────┴────┴────┴────┴────┘\":LPRINTCHR$(27);\"2\"\n1240 LPRINT TAB(0);YE%;\"학년도\";\" 제\";HG%;\"학기\";\" \";SC$;\" 담임:\";NA$;\"  제\";PEEK(50001!);\"학년\";PEEK(50002!);\"반\";L;\"번\";\" 성 명:\";\"    \";YE%;\"년\";MO%;\"월\";DA%;\"일\";CHR$(27);\"1\"\n1250 LPRINT\"================================================================================\"\n1260 LPRINT \"──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬────┬──┬──┬───\"\n1270 LPRINT \"  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │    │  │  │   \"\n1280 FORI=1TO4:FORJ=1TO22\n1290 IFSU$(J,I)=\"\"THENSU$(J,I)=\" \"\n1300 LPRINT CHR$(27);\"D\";SU$(J,I);CHR$(27);\"d\";\"│\";\n1310 IFI=1THENNEXTJ:LPRINT\" \";CHR$(27);\"D\";\"총\";CHR$(27);\"d\";\" │\";CHR$(27);\"D\";\"평\";CHR$(27);\"d\";\"│\";CHR$(27);\"D\";\"학\";CHR$(27);\"d\";\"│ \";CHR$(27);\"D\";\"학\" :GOTO1360\n1320 IFI=2THENNEXTJ:LPRINT\"    │  │\";CHR$(27);\"D\";\"급\";CHR$(27);\"d\";\"│ \";CHR$(27);\"D\";\"년\" :GOTO1360\n1330 IFI=3THENNEXTJ:LPRINT\"    │  │\";CHR$(27);\"D\";\"석\";CHR$(27);\"d\";\"│ \";CHR$(27);\"D\";\"석\":GOTO1360\n1340 IFI=4THENNEXTJ:LPRINT\" \";CHR$(27);\"D\";\"점\";CHR$(27);\"d\";\" │\";CHR$(27);\"D\";\"균\";CHR$(27);\"d\";\"│\";CHR$(27);\"D\";\"차\";CHR$(27);\"d\";\"│ \";CHR$(27);\"D\";\"차\" :GOTO1360\n1350 NEXT J:LPRINT \"    │  │  │  \"\n1360 LPRINT CHR$(27);\"d\";\"  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │    │  │  │   \"\n1370 NEXTI: LPRINT CHR$(27);\"d\";\n1380 LPRINT \"──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼────┼──┼──┼───\"\n1390 Q5$=STR$(PEEK(51739!+L*2)*100+PEEK(51740!+L*2))\n1400 IFLEN(Q5$)=2THENQ5$=\"  \"+Q5$\n1410 IFLEN(Q5$)=3THENQ5$=\" \"+Q5$\n1420 IFLEN(Q5$)=4THENQ5$=RIGHT$(Q5$,3)\n1430 Q4$=STR$(PEEK(51675!+L))\n1440 IFLEN(Q4$)=3THENQ4$=RIGHT$(Q4$,2)\n1450 LPRINT\"  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │    │  │\";Q4$;\"│\";Q5$\n1460 FOR J=LTO22*PEEK(50005!)STEPPEEK(50005!):Q1%=Q1%+1\n1470 Q1$=STR$(PEEK(50050!+J))\n1480 IFQ1%>PEEK(50006!)THENQ1$=\"  \"\n1490 IFQ1%=22THEN Q1%=0\n1500 IFLEN(Q1$)=3THENQ1$=RIGHT$(Q1$,2)\n1510 IFVAL(Q1$)=100THENQ1$=\"백점\"\n1520 LPRINT CHR$(27);\"1\";Q1$;\"│\";:NEXT J\n1530 Q2$=STR$(PEEK(51479!+L*2)*100+PEEK(51480!+L*2))\n1540 Q3$=STR$(PEEK(51610!+L))\n1550 Q5$=STR$(PEEK(51739!+L*2)*100+PEEK(51740!+L*2))\n1560 IFLEN(Q2$)=3THENQ2$=\" \"+Q2$\n1570 IFLEN(Q2$)=5THENQ2$=RIGHT$(Q2$,4)\n1580 IFLEN(Q3$)=3THENQ3$=RIGHT$(Q3$,2)\n1590 IFLEN(Q5$)=2THENQ5$=\"  \"+Q5$\n1600 IFLEN(Q5$)=3THENQ5$=\" \"+Q5$\n1610 IFLEN(Q5$)=4THENQ5$=RIGHT$(Q5$,3)\n1620 LPRINT Q2$;\"│\";Q3$;\"│──│───\"\n1630 BA$=STR$(PEEK(50004!)):BA$=RIGHT$(BA$,2)\n1640 LPRINT\"  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  │    │  │\";BA$;\"│\";VV$\n1650 LPRINT\"──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴────┴──┴──┴───\"\n1660 LPRINT\"================================================================================\"\n1670 LPRINT CHR$(27);\"D\";\"           ♣ 가 정 통 신 란 ♣\"\n1680 LPRINT \"┌───────────────────┬───────────────────┐\"\n1690 LPRINT \"│  ♣ 학교에서 가정으로 ♣    │  ♣ 가정에서 학교로 ♣    │\"\n1700 LPRINT \"├───────────────────┼───────────────────┤\"\n1710 LPRINT \"│                   │                   │\"\n1720 LPRINT \"│                   │                   │\"\n1730 LPRINT \"│                   │                   │\"\n1740 LPRINT \"│                   │                   │\"\n1750 LPRINT \"│                   │                   │\"\n1760 LPRINT \"│                   │                   │\"\n1770 LPRINT \"└───────────────────┴───────────────────┘\":LPRINT:LPRINT:LPRINT:LPRINT:LPRINT:LPRINT:LPRINT:LPRINTCHR$(27);\"d\";CHR$(27);\"2\":LPRINT:LPRINTCHR$(27);\"1\":LPRINT:LPRINT:LPRINT\n1780 NEXT L\n1790 CLS:LOCATE9,3:PRINT\" ♣ 선택 하십시오 ♣    \"\n1800 LOCATE5,8 :PRINT\" 1) 통지표의 작성---(T)    \"\n1810 LOCATE5,11:PRINT\" 2) 일람표의 작성---(I)    \"\n1820 LOCATE5,14:PRINT\" 3) PROGRAM의 종료---(E)    \"\n1830 LOCATE5,17:PRINT\" 4) PROGRAM의 재사용---(P)    \":BEEP\n1840 A$=INKEY$:IFA$=\"\"THEN1840\n1850 IFA$=\"T\"THENLOCATE0,8:PRINT\"  ♣\":GOTO1180\n1860 IFA$=\"I\"THENLOCATE0,11:PRINT\"  ♣\":GOTO410\n1870 IFA$=\"E\"THENEND\n1880 IFA$=\"P\"THENRUN\n1890 BEEP:GOTO1790\n1900 CLS:LOCATE4,9:INPUT\" ♣ 선택 하십시오 ♣ \"\n1910 GY%=0:FOR A=1TOPEEK(50007!):IFPEEK(50007!+A)=I THEN GY%=230:RETURN\n1920 NEXT A:RETURN\n1930 GO%=0:FOR A=1TOPEEK(50013!):IFPEEK(50013!+A)=ITHEN GO%=230:RETURN\n1940 NEXT A:RETURN\n1950 IL%=0:K%=0:FORA=1TOPEEK(50019!):FORB=1TOPEEK(A+50024!):K%=K%+1:IFI=PEEK(50019!+A)ANDQ1%=PEEK(50029!+K%)THENIL%=230:RETURN\n1960 NEXTB,A:RETURN",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     },
     "0034": {
@@ -1586,7 +1656,14 @@
           "listing-3",
           "listing-5"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1 '\n2 '\n3 '\n4 '\n5 '    EXCELLENT\n6 '   BIT PATTERN\n7 '\n8 '\n9 '  COSMO COM.KOREA\n10 '\n11 '    PROGRAMMER\n12 '      N.S.J.\n13 '\n14 '      85/4/1\n15 '\n16 '\n17 '\n18 '\n19 SCREEN1:CLEAR\n20 WIDTH32:KEY OFF\n30 X=1:Y=1:DIM D$(8,8),F$(8,8),E$(8),EQ(8),SX(8)\n40 G$=\"  JUST A MOMENT \"\n50 G1$=\"                 \"\n60 LOCATE2,3:INPUT\"CURSOR SPEED=(1~3)\";CS:CLS\n70 IF CS=1THENCV=0ELSEIF CS=2THENCV=100ELSEIF CS=3THENCV=200\n80 FOR I=1TO8:FOR J=1TO8\n90 D$(I,J)=\"0\":NEXT J,I\n100 FOR I=0TO7:READ A1$:B1$=B1$+CHR$(VAL(\"&h\"+A1$)):NEXT I:SPRITE$(0)=B1$\n110 FOR I=0TO7:READ A1$:AA=VAL(\"&h\"+A1$):VPOKE BASE(7)+33*8+I,AA:NEXT I\n120 FOR I=0TO7:READ A1$:AA=VAL(\"&h\"+A1$):VPOKE BASE(7)+35*8+I,AA:NEXT I\n130 LOCATE1,10:PRINT\"1=INVERSE\"\n140 LOCATE1,11:PRINT\"2=MOVE R.\"\n150 LOCATE1,12:PRINT\"3=REVERSE\"\n160 LOCATE1,13:PRINT\"4=CLS/HO.\"\n170 LOCATE1,14:PRINT\"5=MOVE UP\"\n180 LOCATE1,15:PRINT\"6=L.90-C.\"\n190 LOCATE1,16:PRINT\"7=L-R CH.\"\n200 LOCATE1,22:PRINT\"Q=SET W=INPUT E=EDIT P=PAINT\"\n210 GOSUB480\n220 K$=INKEY$\n230 IF STICK(0)=7 THENX=X-1:FOR K=1TOCV:NEXT K\n240 IF STICK(0)=3 THENX=X+1:FOR K=1TOCV:NEXT K\n250 IF STICK(0)=1 THENY=Y-1:FOR K=1TOCV :NEXT K\n260 IF STICK(0)=5 THENY=Y+1:FOR K=1TOCV :NEXT K\n270 IF X<1 THENX=X+1:GOTO220\n280 IF X> 8THENX=X-1:GOTO220\n290 IF Y< 1THENY=Y+1:GOTO220\n300 IF Y> 8THENY=Y-1:GOTO220\n310 IF K$=\"P\"THENLOCATEX,Y:PRINTCHR$(255):D$(Y,X)=\"1\"\n320 IF K$=\"Q\"THENGOSUB570:GOSUB450\n330 IF K$=\"W\"THENGOSUB590:GOTO650\n340 IF K$=\" \"THENLOCATEX,Y:PRINT\"!\":D$(Y,X)=\"0\"\n350 IF K$=\"E\"THENGOSUB690\n360 IF K$=\"1\"THENGOSUB850\n370 IF K$=\"2\"THENGOSUB880\n380 IF K$=\"3\"THENO=12:GOSUB590:GOSUB1000\n390 IF K$=\"4\"THENGOSUB1080\n400 IF K$=\"5\"THENGOSUB1120\n410 IF K$=\"6\"THENGOSUB1160\n420 IF K$=\"7\"THENGOSUB1240\n430 PUT SPRITE 0,(X*8,Y*8-1),1,0\n440 GOTO220\n450 FOR I=1 TO8\n460 VPOKE BASE(7)+B*8+I-1,EQ(I)\n470 NEXT:LOCATE1,18:PRINT\"                 \":LOCATE6,20:PRINT G1$:RETURN\n480 FOR I=1TO8\n490 LOCATE1,I:PRINT\"!!!!!!!!\"\n500 NEXT\n510 LOCATE14,1:PRINT\"0123456789ABCDEF\":CO=31\n520 C1=1:FOR Q=3TO16:C1=C1+1\n530 LOCATE12,Q:PRINTHEX$(C1):NEXT\n540 FOR J=3TO18:FOR G=14TO29:CO=CO+1:IF CO>=255THEN560\n550 LOCATEG,J:PRINTCHR$(CO);\n560 NEXT G,J:RETURN\n570 LOCATE1,18:INPUT\" SET ASC NO.\";B$:B=VAL(\"&h\"+B$)\n580 IF B<=&H23 OR B>=&HFETHENBEEP:GOTO570\n590 IF K$=\"W\" OR K$=\"Q\"THEN610\n600 LOCATE10,O:PRINT\"#\"\n610 LOCATE6,20:PRINT G$\n620 FOR L=1TO8\n630 EQ(L)=VAL(\"&B\"+D$(L,1)+D$(L,2)+D$(L,3)+D$(L,4)+D$(L,5)+D$(L,6)+D$(L,7)+D$(L,8))\n640 NEXT L:RETURN\n650 LOCATE6,20:PRINT G1$:LOCATE1,18:INPUT\"LINE NO.(20000~30000)\";N\n660 IF N<20000 OR N>30000THENBEEP:GOTO650\n670 LOCATE0,19:PRINTN;\"DATA \"+HEX$(EQ(1))+\",\";HEX$(EQ(2))+\",\";HEX$(EQ(3))+\",\";HEX$(EQ(4))+\",\";HEX$(EQ(5))+\",\";HEX$(EQ(6))+\",\";HEX$(EQ(7))+\",\";HEX$(EQ(8))\n680 KEY2,CHR$(13)+\"RUN\"+CHR$(13):LOCATE2,17:PRINT\"PUSH F2 KEY\":END\n690 LOCATE1,18:INPUT\"EDIT ASC NO.\";B$:B=VAL(\"&h\"+B$)\n700 IF B<=&H23 OR B>=&HFETHENBEEP:GOTO690\n710 LOCATE6,20:PRINT G$\n720 FOR I=1 TO8\n730 EE$=BIN$(VPEEK(BASE(7)+B*8+I-1)):EN=LEN(EE$):IF EN<8THENE$(I)=LEFT$(\"00000000\",8-EN)+EE$:GOTO750\n740 E$(I)=EE$\n750 NEXT I\n760 FOR I=1TO8:FOR J=1TO8\n770 D$(I,J)=MID$(E$(I),J,1)\n780 NEXT J,I\n790 LOCATE6,20:PRINT G1$\n800 FOR I=1TO8:FOR J=1TO8\n810 IF D$(I,J)=\"1\"THENLOCATEJ,I:PRINTCHR$(255):GOTO830\n820 LOCATEJ,I:PRINT\"!\"\n830 NEXT J,I\n840 LOCATE1,18:PRINT\"                \":LOCATE10,1:PRINT\" \":RETURN\n850 LOCATE10,10:PRINT\"#\":FOR I=1TO8:FOR J=1TO8\n860 IF D$(I,J)=\"1\"THEND$(I,J)=\"0\":LOCATEJ,I:PRINT\"!\"ELSED$(I,J)=\"1\":LOCATEJ,I:PRINTCHR$(255)\n870 NEXT J,I:LOCATE10,10:PRINT\" \":RETURN\n880 LOCATE10,11:PRINT\"#\":LOCATE6,20:PRINT G$\n890 FOR L=1TO8\n900 E$(L)=D$(L,8)+D$(L,1)+D$(L,2)+D$(L,3)+D$(L,4)+D$(L,5)+D$(L,6)+D$(L,7)\n910 NEXT L\n920 FOR I=1TO8:FOR J=1TO8\n930 D$(I,J)=MID$(E$(I),J,1)\n940 NEXT J,I\n950 LOCATE6,20:PRINT G1$\n960 FOR I=1TO8:FOR J=1TO8\n970 IF D$(I,J)=\"1\"THENLOCATEJ,I:PRINTCHR$(255):GOTO990\n980 LOCATEJ,I:PRINT\"!\"\n990 NEXT J,I:LOCATE10,11:PRINT\" \":RETURN\n1000 FOR I=1TO8\n1010 SX(9-I)=EQ(I)\n1020 NEXT I:FOR I=1TO8:EQ(I)=SX(I):NEXT\n1030 FOR I=1 TO8\n1040 EE$=BIN$(EQ(I)):EN=LEN(EE$):IF EN<8THENE$(I)=LEFT$(\"00000000\",8-EN)+EE$:GOTO1060\n1050 E$(I)=EE$\n1060 NEXT I\n1070 GOSUB760:LOCATE10,O:PRINT\" \":LOCATE10,O:PRINT\" \":RETURN\n1080 LOCATE10,13:PRINT\"#\":FOR I=1TO8\n1090 LOCATE1,I:PRINT\"!!!!!!!!\"\n1100 NEXT I\n1110 FOR I=1TO8:FOR J=1TO8:D$(I,J)=\"0\":NEXT J,I:X=1:Y=1:LOCATE10,13:PRINT\" \":RETURN\n1120 O=14:GOSUB590:SX(1)=EQ(2):SX(2)=EQ(3):SX(3)=EQ(4):SX(4)=EQ(5):SX(5)=EQ(6):SX(6)=EQ(7):SX(7)=EQ(8):SX(8)=EQ(1)\n1130 FOR I=1TO8\n1140 EQ(I)=SX(I)\n1150 NEXT:GOSUB1030:LOCATE10,O:PRINT\" \":RETURN\n1160 LOCATE6,20:PRINT G$:LOCATE10,15:PRINT\"#\"\n1170 FOR L=1TO8\n1180 E$(L)=D$(L,1)+D$(L,2)+D$(L,3)+D$(L,4)+D$(L,5)+D$(L,6)+D$(L,7)+D$(L,8)\n1190 NEXT L\n1200 FOR I=1TO8:FOR J=1TO8\n1210 D$(I,J)=MID$(E$(J),9-I,1)\n1220 NEXT J,I\n1230 GOSUB800:LOCATE10,15:PRINT\" \":LOCATE6,20:PRINT G1$:RETURN\n1240 LOCATE6,20:PRINT G$:LOCATE10,16:PRINT\"#\"\n1250 FOR L=1TO8\n1260 E$(L)=D$(L,8)+D$(L,7)+D$(L,6)+D$(L,5)+D$(L,4)+D$(L,3)+D$(L,2)+D$(L,1)\n1270 NEXT L:GOSUB920:LOCATE6,20:PRINT G1$:LOCATE10,16:PRINT\" \":RETURN\n1280 DATA FF,0,FF,0,FF,0,FF,0\n1290 DATA FF,81,81,81,81,81,81,FF\n1300 DATA 10,30,7F,FF,7F,30,10,0",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     },
     "0037": {
@@ -1700,7 +1777,14 @@
         "items": [
           "second"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 GOTO 990\n20 TH = TH + IT:TH = TH * RAD\n30 GOSUB 200\n40 & A = RT.CR:CR = A\n50 FOR I = N1 TO N8\n60 T = Z * CR(N3,I)\n70 XP(I) = CR(N1,I) + T\n80 YP(I) = CR(N2,I) + T\n90 XP(I) = XP(I) * TT + XX\n100 YP(I) = YP(I) * TT + YY\n110 NEXT\n120 HGR\n130 FOR I = N1 TO NC\n140 P1 = I1(I):P2 = I2(I)\n150 HPLOT XP(P1),YP(P1) TO XP(P2),YP(P2)\n160 NEXT\n170 GOTO 20\n200 C = COS (TH):S = SIN (TH)\n210 RT(1,1) = C:RT(3,3) = C\n220 RT(1,3) = S:RT(3,1) = - S\n230 RT(2,2) = 1: RETURN\n990 PRINT CHR$ (4)\"BRUN MAT\"\n1000 DIM CR(3,8),A(3,8)\n1010 DIM RT(3,3)\n1020 DIM I1(12),I2(12)\n1030 DIM XP(8),YP(8)\n1100 FOR I = 1 TO 12\n1110 READ A\n1120 I1(I) = A\n1130 NEXT\n1140 DATA 1,2,3,4,5,6,7,8,1,2,3,4\n1150 FOR I = 1 TO 12\n1160 READ A\n1170 I2(I) = A\n1180 NEXT\n1190 DATA 2,3,4,1,6,7,8,5,5,6,7,8\n1200 FOR I = 1 TO 8\n1210 FOR J = 1 TO 3\n1220 READ A\n1230 CR(J,I) = A\n1240 NEXT\n1250 NEXT\n1260 DATA 0,0,0\n1270 DATA 0,1,0\n1280 DATA 1,1,0\n1290 DATA 1,0,0\n1300 DATA 0,0,2\n1310 DATA 0,1,2\n1320 DATA 1,1,2\n1330 DATA 1,0,2\n1400 Z = .707\n1410 N1 = 1:N2 = 2:N3 = 3:N8 = 8:NC = 12\n1420 TT = 30:XX = 150:YY = 75\n1430 HCOLOR= 3\n1500 HOME : VTAB 5\n1510 INPUT \"ENTER AN INCREMENT OF ROTATION ANGLE\";IT\n1520 RAD = 3.14159 / 180.\n1530 GOTO 20",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     },
     "0040": {
@@ -1785,7 +1869,14 @@
         "items": [
           "basic-listing"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 CLEAR :SCREEN 2,2:OPEN \"GRP:\"FOR OUTPUT AS#1:DEFINT A-P,R-Z:GOTO 690\n18 ' MAIN OUTINE\n19 ' CONDITION\n20 COLOR,2:LINE(200,24)-(255,32),2,BF:LINE(216,40)-(255,88),2,BF\n30 COLOR 1:PSET(200,24),2:PRINT#1,RIGHT$(\"     \"+STR$(SC),5):PSET(216,40),2:PRINT#1,MS\n40 PSET(216,60),2:PRINT#1,MB:PSET(216,80),2:PRINT#1,GN\n50 LINE(200,120)-(224,144),1,BF:FOR I=0 TO 3:V=GX(I)-MX:W=GY(I)-MY:IF GX(I)=0 THEN 90\n60 B=V:V=((MV=0)-(MV=4))*V+((MV=3)-(MV=1))*W:W=((MV=1)-(MV=3))*B+((MV=0)-(MV=4))*W\n70 C=11*(ABS(V)<5)*(ABS(W)<5)-3*(ABS(V)<2)*(ABS(W)<2):V=8*SGN(V):W=8*SGN(W)\n80 B=POINT(208+V,128-W):LINE(208+V,128-W)-(216+V,136-W),C+(C-B)*((B=8) OR ((B=11) AND (C=0))),BF\n90 NEXT I:SOUND 12,6+GN*2:A$=INKEY$:IF A$<>\"\" THEN 250\n99 ' 3D....\n100 COLOR 0:E=1:X=MX:Y=MY:LINE(0,8)-(183,191),1,BF\n110 A=S(E):B=S(E-1):C=183-A:D=183-B:A$=INKEY$:IF A$<>\"\"THEN 250\n120 R=4-MR:GOSUB 450:IF F(X0,Y0)=0 THEN 140\n130 LINE(B,8+A)-(A,8+C),0,B:LINE(B,8+B)-(B,8+D):GOTO 150\n140 LINE(B,8+B)-(A,8+A),0:LINE(B,8+D)-(A,8+C)\n150 R=MR:GOSUB 450:IF F(X0,Y0)=0 THEN 170\n160 LINE(D,8+A)-(C,8+C),0,B:LINE(D,8+B)-(D,8+D):GOTO 180\n170 LINE(D,8+B)-(C,8+A),0:LINE(D,8+D)-(C,8+C)\n180 Q=(90-S(E-1))/82:B=S(E-1)+6*Q+1:C=B+8:IF (E>1)AND (F(X,Y)=1) THEN GOSUB 860:GOTO 240\n190 C=C+140*Q+3:IF F(X,Y)=4 AND E>1 THEN GOSUB 830\n200 IF F(X,Y)=5 AND E>1 THEN GOSUB 840\n210 R=MV:GOSUB 450:X=X0:Y=Y0:E=E+1:IF (E<12) AND F(X,Y) THEN 110\n220 R=-(POINT(183-A,9+A)=0):L=-(POINT(A,9+A)=0)\n230 LINE(A,8+A)-(183-A,191-A),0,B:LINE(183-A,190-A)-(183-A,9+A),R:LINE(A,9+A)-(A,190-A),L\n240 A$=INPUT$(1):' INPUT KEY....\n250 IF A$=\" \" THEN IF F(MX,MY)=4 THEN BX=0:BY=0:MB=MB-1:F(MX,MY)=6 ELSE GOSUB 390\n260 IF ASC(A$)<28 OR ASC(A$)>31 THEN 310\n269 '.......... MAN ..................\n270 R=-MR*(A$=CHR$(28))-(4-MR)*(A$=CHR$(29))-(4-MV)*(A$=CHR$(31))-MV*(A$=CHR$(30)):X=MX:Y=MY:GOSUB 450\n280 IF MV=R AND F(X0,Y0)>3 THEN MX=X0:MY=Y0:MS=MS+1\n290 IF F(X0,Y0) THEN MV=R:MR=-1*(MV=0)-4*(MV=1)-3*(MV=4)\n300 IF F(MX,MY)=5 THEN SC=SC+500+LL*500:F(MX,MY)=6\n309 '.......... ALIEN ................\n310 X=GX(GI):Y=GY(GI):V=GV(GI):IF F(X,Y)<>1 THEN X=0:Y=0:GOTO 340\n320 F(X,Y)=6:B=(2+SGN(MX-X))*(1-(V AND 1))+(2+2*SGN(MY-Y))*(V AND 1):IF (B=2) OR (GI AND 1) THEN B=ABS(3+(V AND 1)+4*(FNQ(1)>.5))\n330 V=4-V:R=4-V:GOSUB 450:R=4-B:GOSUB 450:R=B:GOSUB 450:R=V:GOSUB 450:IF F(X0,Y0)>4 THEN X=X0:Y=Y0:IF F(X,Y)=5 THEN GOSUB 460\n340 F(X,Y)=1+(X=0):GX(GI)=X:GY(GI)=Y:GV(GI)=V\n350 GI=(GI+1) AND 3 :IF GX(GI)=0 AND GN THEN 350\n360 IF (X=MX AND Y=MY) OR FF THEN 510\n370 IF GN=0 THEN 480\n380 GOTO 20\n389 '.......... BOMB .................\n390 IF BX=0 THEN X=MX:Y=MY:R=MV:GOSUB 450:IF F(X0,Y0)=6 THEN BX=X0:BY=Y0:F(BX,BY)=4:MB=MB+1:RETURN:ELSE RETURN\n400 FOR J=0 TO 3:X(J)=BX:Y(J)=BY:NEXT:A=0:SOUND 3,10:SOUND 6,8:SOUND 7,44\n410 FOR I=0 TO 14:FOR J=0 TO 3:X=X(J):Y=Y(J):FF=FF+(X=MX)*(Y=MY):A=A-(F(X,Y)=1)\n420 F(X,Y)=6+(6-5)*(F(X,Y)=5):R=J-2*(J=2):GOSUB 450:IF F(X0,Y0) THEN X=X0:Y=Y0\n430 X(J)=X:Y(J)=Y:NEXT J:SOUND 9,15-I:SOUND 2,I*15:NEXT I\n440 SC=SC+50*2^A-50:GN=GN-A:BX=0:BY=0:SOUND 7,62:RETURN\n449 '.......... X+-,Y+- ..............\n450 X0=X+(R=1)-(R=3):Y0=Y+(R=0)-(R=4):V=V+(V-R)*(F(X0,Y0)>4):RETURN\n459 '.......... BONUS MOVE ...........\n460 T=1+4*INT(FNQ(1)*4):U=1+4*INT(FNQ(1)*4):IF F(T,U)<>6 THEN 460\n470 F(T,U)=5:RETURN\n479 '.......... CLEAR ................\n480 SOUND 7,63:COLOR 0:PSET(48,16):PRINT#1,\"You defeated\":PSET(32,32),1:PRINT#1,\"all the ALIENS.\"\n490 B=2000-5*MS-100*MB+100*L:PSET(48,48):PRINT#1,\"BONUS \";-B*(B>=0):SC=SC-B*(B>0)\n500 LL=(LL+1) AND 15:FOR I=0 TO 3000:NEXT:FF=0:GOTO 810\n509 '.......... DEFATED ..............\n510 COLOR 0:PSET(48,32):PRINT#1,\"DEFETED !!\":FOR I=0 TO 3:F(GX(I),GY(I))=6:NEXT:F(BX,BY)=6\n520 IF FF=0 THEN LINE(0,8)-(184,192),8,BF:FF=1:GOTO 540\n530 SOUND 7,44:SOUND 9,15:FOR I=0 TO 30:X=INT(FNQ(1)*184):Y=INT(FNQ(1)*184):LINE(X,Y)-(184-X,192-Y),8:NEXT\n540 MN=MN-1:FOR I=0 TO 1000:NEXT:SOUND 7,63\n549 '.......... BABO SET .............\n550 MX=7:MY=7:FOR I=0 TO 3:X=1+12*(I AND 1):Y=1+12*(I AND 2)/2:GV(I)=-4*(I=0)-1*(I=2)-3*(I=1)\n560 GX(I)=-X*(GN>I):GY(I)=-Y*(GN>I):NEXT\n570 GI=0:BX=0:BY=0:MV=3:MR=0:IF SC>10000*MI THEN MI=MI+1:MN=MN+1\n580 IF MN=0 THEN LINE(128,56)-(56,48),1,BF:PRINT#1,\"GAME OVER\":FOR I=0 TO 5000:NEXT:RUN\n589 '.......... READY ................\n590 COLOR 1,2,7:CLS:PSET(192,8),2:PRINT#1,\"SCORE\":PSET(192,40),2:PRINT#1,\"STP\"\n600 PSET(192,60):PRINT#1,\"BOM\":PSET(192,80),2:PRINT#1,\"@=\":PSET(184,104),2:PRINT#1,\"CONDITION\"\n610 PSET(192,160):PRINT#1,\"MAN\";RIGHT$(\" \",MN):PSET(192,176),2:PRINT#1,\"ACT\";LL+1\n620 SOUND 7,62:SOUND 8,16:SOUND 12,15:SOUND 11,100:SOUND 13,10:SOUND 0,50:SOUND 1,27\n630 COLOR ,14:LINE(0,0)-(183,192),1,BF:PSET(64,40):COLOR 15:PRINT#1,\"READY !\":IF FF THEN FOR I=0 TO 3500:NEXT:GOTO 680\n639 '.......... FEALD SET ............\n640 FOR I=2 TO 12 STEP 4:FOR J=2 TO 12 STEP 4:A=INT(FNQ(1)*(LL+1))\n650 B=16*(A=0)+56*(A=1)+146*(A=2)+186*(A=3)+58*(A=4)+178*(A=5)+184*(A=6)+154*(A=7)\n660 B=B+176*(A=8)+152*(A=9)+26*(A=10)+50*(A=11)+18*(A=12)+48*(A=13)+144*(A=14)+20*(A=15)\n670 FOR K=0 TO 2:FOR L=0 TO 2:F(J+L,I+K)=-6*((-B AND (2^(3*K+L)))>0):NEXT L,K,J,I:F(8,7)=6:F(6,7)=6:F(1,2)=5\n680 FOR I=0 TO 3:F(GX(I),GY(I))=1:NEXT:F(0,0)=0:FF=0:GOTO 20\n689 '.......... DEMO .................\n690 DIM F(15,15),S(13):DEFFNQ(X)=RND(-TIME)\n700 FOR I=0 TO 12:READ S(I):NEXT\n710 COLOR 15,1,7:CLS:PSET(32,8),1:PRINT#1,\"*** 3D ALIEN TOWN ***\",,,\"  DEFEAT THE ALIENS.\"\n720 PSET(24,48),1:PRINT#1,\"CHARACTERS\"\n730 Q=(90-S(4))/82:B=40:C=72:MV=4:MR=3:GOSUB 860\n740 PSET(58,156),1:PRINT#1,\"ALIEN\"\n750 Q=(90-S(3))/82:B=136:C=70:GOSUB 830:PSET(160,84),1:PRINT#1,\"BOMB\"\n760 C=116:GOSUB 840:PSET(160,132),1:PRINT#1,\"BONUS\"\n770 PSET(48,168),1:PRINT\"HIT ANY KEY TO START.\",,,\n780 A$=INKEY$:IF A$=\"\"THEN 780\n790 PRINT#1,\"   Wait a minute.\"\n799 '\n800 SC=0:MN=3:LL=0:MI=1\n810 GN=(LL AND 3)+1:MB=0:MS=0:FOR I=0 TO 14:FOR J=0 TO 14:F(I,J)=6*(J<14 AND J>0)*(I<14 AND I>0):NEXT J,I\n820 GOTO 550\n829 '.......... 3D BOMB ..............\n830 LINE(B+70*Q,C)-(B+100*Q,C+16*Q),9:LINE(B+90*Q,C)-(B+60*Q,C+16*Q):RETURN\n839 '.......... 3D BONUS .............\n840 LINE(B+60*Q,C)-(B+40*Q,C+8*Q),3:LINE-(B+50*Q,C+16*Q):LINE-(B+110*Q,C+16*Q)\n850 LINE-(B+120*Q,C+8*Q):LINE-(B+100*Q,C):LINE-(B+60*Q,C):RETURN\n859 '.......... 3D ALIEN .............\n860 LINE(B+40*Q,C)-(B,C+120*Q),0:LINE-(B+20*Q,C+154*Q):LINE-(B+132*Q,C+154*Q)\n870 LINE-(B+152*Q,C+120*Q):LINE-(B+112*Q,C):LINE-(B+40*Q,C)\n880 A=0:FOR I=0 TO 3:A=A+I*(X=GX(I))*(Y=GY(I)):NEXT:R=GV(A):IF R=MV THEN RETURN\n890 A=72 *((R=MR) OR (R=4-MR)):IF R=4-MR THEN 920\n900 LINE(B+(20-A)*Q,C+90*Q)-(B+(20-A)*Q,C+130*Q),10:LINE-(B+(60+A)*Q,C+130*Q):LINE-(B+(20-A)*Q,C+90*Q)\n910 IF R=MR THEN RETURN\n920 LINE(B+(132+A)*Q,C+90*Q)-(B+(132+A)*Q,C+130*Q),10:LINE-(B+(92+A)*Q,C+130*Q):LINE-(B+(132+A)*Q,C+90*Q):RETURN\n930 DATA 0,7,31,47,60,69,75,79,82,85,87,88,89",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     }
   },

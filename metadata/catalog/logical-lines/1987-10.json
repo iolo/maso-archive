@@ -1263,7 +1263,14 @@
         "items": [
           "maker"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 '-----------------------------------\n20 '    Printer spooler for MSX2 DOS\n30 '    File maker program\n40 '    Making file is \"spooler.com\"\n50 '    programed by M.d.w.\n60 '-----------------------------------\n70 BLOAD\"spooler.bin\"\n80 OPEN \"spooler.com\"FOROUTPUTAS#1\n90 AD=&H9000:ED=&H927F\n100 FORI=ADTOED\n110 A=PEEK(I)\n120 PRINT#1,CHR$(A);\n130 NEXT\n140 CLOSE\n150 PRINT\"The file is just made by me.\"\n160 PRINT\"Now,this is a useful file to you.\"\n170 PRINT\"Good luck!\"\n180 END",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     },
     "0019": {
@@ -1717,7 +1724,14 @@
         "items": [
           "ls4"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 ST = 4 * 4096\n110 EN = 5 * 4096 - 1\n115 :\n120 DIM H$(15)\n130 FOR I = 0 TO 15\n140 READ A$\n150 H$(I) = A$\n160 NEXT I\n170 DATA 0,1,2,3,4,5,6,7,8,9,A,B,C,D,E,F\n175 :\n180 FOR I = ST TO EN STEP 16\n190 D = I: GOSUB 400\n200 FOR J = 0 TO 15\n210 D = PEEK(I + J): GOSUB 500\n220 NEXT J\n230 PRINT \": \";\n240 FOR J = 0 TO 15\n250 D = PEEK(I + J)\n260 IF D < 160 THEN PRINT \" \";: GOTO 280\n270 PRINT CHR$(D);\n280 NEXT J\n290 PRINT\n300 NEXT I\n310 END\n320 :\n400 A% = D / 4096:D = D - (4096 * A%)\n410 B% = D / 256:D = D - (256 * B%)\n420 C% = D / 16:D = D - (16 * C%)\n430 D% = D\n440 PRINT H$(A%);H$(B%);H$(C%);H$(D%);\" : \";\n450 RETURN\n460 :\n500 A% = D / 16:D = D - (16 * A%)\n510 B% = D\n520 PRINT H$(A%);H$(B%);\" \";\n530 RETURN",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "ls5": {
         "items": [
@@ -1836,7 +1850,14 @@
         "items": [
           "ls18"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 D$ = CHR$(4)\n20 E$ = CHR$(27)\n30 PRINT D$\"BLOAD PROGRAM\"\n40 PRINT D$\"BLOAD LIBRARY\"\n50 PRINT D$\"PR#1\"\n60 PRINT CHR$(15);\n70 PRINT CHR$(27)\"M\";\n80 PRINT E$\"3\" CHR$(18);\n85 POKE 1657,160\n90 PRINT CHR$(13);D$\"PR#0\"\n91 POKE 16128,0: POKE 16129,0: POKE 16130,139: POKE 16131,63\n95 :\n100 TEXT : HOME\n110 PRINT \":=============:\"\n120 PRINT \"! HGR => CHAR !\"\n130 PRINT \"! ----------- !\"\n140 PRINT \"! 1987 BY LCJ !\"\n150 PRINT \":=============:\"\n160 PRINT : PRINT\n170 PRINT \"1. LOAD NEW PICTURE\"\n180 PRINT \"2. VIEW PICTURE\"\n190 PRINT \"3. CONVERT & PRINT\"\n200 PRINT \"4. CATALOG\"\n210 PRINT : PRINT\n220 PRINT \"SELECT ONE : \";\n230 GET A$\n240 ON VAL(A$) GOTO 300,340,400,500\n250 GOTO 230\n260 :\n300 PRINT : PRINT : PRINT\n310 INPUT \"FILE NAME : \";FI$\n320 IF FI$ = \"\" THEN 100\n330 PRINT CHR$(13) CHR$(4)\"BLOAD \"FI$\",A$4000\"\n340 GOSUB 600: GOTO 100\n400 PRINT : PRINT : PRINT\n410 INPUT \"SET PRINTER POSITION & <RETURN> \";A$\n420 PRINT CHR$(4)\"PR#1\"\n430 CALL 37376\n440 PRINT CHR$(4)\"PR#0\"\n450 GOTO 100\n500 HOME\n510 PRINT CHR$(13) CHR$(4)\"CATALOG\"\n520 PRINT\n530 PRINT \"PRESS ANY KEY.\";\n540 GET A$: GOTO 100\n600 POKE -16297,0: POKE -16304,0: POKE -16299,0: POKE -16302,0\n610 GET A$: RETURN",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "ls15-erratum": {
         "format": "tl",
@@ -1987,13 +2008,27 @@
         "items": [
           "ls5"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1 REM *********************\n2 REM *                   *\n3 REM *     EXAMPLE 5     *\n4 REM *   PRINT  STRING   *\n5 REM *                   *\n6 REM *********************\n7 :\n10 TEXT : HOME\n20 VTAB 3:A$ = \"EXAMPLE 5\": GOSUB 100\n30 VTAB 5:A$ = \"PRINT  STRING\": GOSUB 100\n40 VTAB 10:A$ = \"YOU CAN HEAR BACKGROUND SOUND.\": GOSUB 100\n50 END\n100 LE = LEN(A$): HTAB 20 - LE / 2: FOR I = 1 TO LE: PRINT MID$(A$,I,1);:Z = PEEK(-16336) + PEEK(-16336): NEXT I: PRINT : RETURN",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "ls6": {
         "items": [
           "ls6"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1 REM *********************\n2 REM *                   *\n3 REM *     EXAMPLE 6     *\n4 REM *      C-SCALE      *\n5 REM *                   *\n6 REM *********************\n7 :\n10 GOSUB 60000: REM MUSIC POKES\n20 HOME :A$ = \"CDEFGABCBAGFEDC\": FOR I = 1 TO LEN(A$): VTAB I: HTAB 23: PRINT \"(\"; MID$(A$,I,1);\")\": NEXT : VTAB 1\n30 PI = 63:LE = 80: GOSUB 50000\n40 PI = 84: GOSUB 50000\n50 PI = 103: GOSUB 50000\n60 PI = 111: GOSUB 50000\n70 PI = 127: GOSUB 50000\n80 PI = 141: GOSUB 50000\n90 PI = 153: GOSUB 50000\n100 PI = 159: GOSUB 50000\n110 PI = 153: GOSUB 50000\n120 PI = 141: GOSUB 50000\n130 PI = 127: GOSUB 50000\n140 PI = 111: GOSUB 50000\n150 PI = 103: GOSUB 50000\n160 PI = 84: GOSUB 50000\n170 PI = 63:LE = 150: GOSUB 50000\n180 REM QUIT\n190 FOR V = 1 TO 23:H = 25 - V:A = 128 * V + H - (984 * INT ((V - 1) / 8)) + 895:B = A + 1:PA = PEEK(A):PB = PEEK(B): POKE A,221: POKE B,96: POKE 0,10 * V: POKE 1,9: CALL 768: FOR J = 1 TO 25: NEXT : POKE A,PA: POKE B,PB: NEXT : VTAB 23: END\n50000 PRINT \"PITCH:\";PI;\",\";: HTAB 12: PRINT \"LENGTH:\";LE\n50010 POKE 0,255 - PI: POKE 1,LE: CALL 768: RETURN\n60000 FOR X = 768 TO 786: READ Y: POKE X,Y: NEXT : RETURN\n60010 DATA 173,48,192,136,208,4,198,1,240,8,202,208,246,166,0,76,0,3,96",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "ls7": {
         "items": [
@@ -2029,19 +2064,40 @@
         "items": [
           "ls10"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1 REM *********************\n2 REM *                   *\n3 REM *     EXAMPLE 8     *\n4 REM *  SHOW PAGE 1& 2   *\n5 REM *                   *\n6 REM *********************\n7 :\n10 HGR2 : HGR : HCOLOR= 3\n20 POKE -16302,0: REM FULL SCREEN\n30 HPLOT 90,40 TO 190,160: HPLOT 190,40 TO 90,160\n40 POKE 230,64: REM DRAW IN PAGE 2\n50 HPLOT 90,40 TO 190,40 TO 190,160 TO 90,160 TO 90,40\n60 POKE -16299,0: REM SEE PAGE 2\n70 FOR I = 1 TO 200: NEXT\n80 POKE -16300,0: REM SEE PAGE 1\n90 FOR I = 1 TO 300: NEXT\n100 GOTO 60",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "ls11": {
         "items": [
           "ls11"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1 REM *********************\n2 REM *                   *\n3 REM *     EXAMPLE 9     *\n4 REM *    HELP SCREEN    *\n5 REM *                   *\n6 REM *********************\n7 :\n9 IF PEEK(103) + PEEK(104) * 256 <> 3073 THEN POKE 103,1: POKE 104,12: POKE 3072,0: PRINT CHR$(4)\"RUN EXAMPLE 9\"\n10 TEXT : HOME\n20 PRINT \"HELP PAGE\": PRINT : PRINT \"CTRL-I = HELP\": PRINT \"CONTROL-Q = QUIT\": TEXT : PRINT \"<ANY KEY> TO CONTINUE\";: REM PRINTHELPPAGE\n30 POKE 768,216: POKE 769,160: POKE 770,0: POKE 771,76: POKE 772,44: POKE 773,254: POKE 60,0: POKE 61,4: POKE 62,255: POKE 63,7: POKE 66,0: POKE 67,8: CALL 768: REM MOVE PG.1 TO PG.2\n40 HOME : PRINT \"TYPE ON THIS PAGE (CTRL-I FOR INFO)\": PRINT\n50 GET A$: IF A$ = CHR$(9) THEN GOSUB 80: GOTO 50\n60 IF A$ = CHR$(17) THEN END : REM QUIT IF CONTROL-Q\n70 PRINT A$;: GOTO 50\n80 POKE -16299,0: GET A$: POKE -16300,0: RETURN",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "ls12": {
         "items": [
           "ls12"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1 REM *********************\n2 REM *                   *\n3 REM *     EXAMPLE 10    *\n4 REM * TEXT OR GRAPHIC ? *\n5 REM *                   *\n6 REM *********************\n7 :\n10 H$ = \"300: AD 52 C0 AD 51 C0 A9 22 EA EA EA EA 20 A8 FC AD 50 C0 A9 47 3E 00 00 3E 00 00 3E 00 00 3E 00 00 3E 00 00 3E 00 00 3E 00 00 3E 00 00 3E 00 00 3E 00 00 20 A8 FC 4C 03 03 N 300G\"\n20 FOR I = 1 TO 40: PRINT \"THIS IS TEXT PAGE ONE. \";: NEXT : FOR C = 1 TO LEN(H$): POKE 511 + C, ASC(MID$(H$,C,1)) + 128: NEXT : CALL -144",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "ls13": {
         "items": [
@@ -2058,7 +2114,14 @@
         "items": [
           "ls14"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1 REM *********************\n2 REM *                   *\n3 REM *     EXAMPLE 11    *\n4 REM *       NOISE       *\n5 REM *                   *\n6 REM *********************\n7 :\n10 FOR Z = 768 TO 827: READ X: POKE Z,X: NEXT : CALL 768: DATA 169,0,133,26,174,87,192,174,82,192,174,84,192,174,80,192,169,32,133,27,169,208,133,29,177,28,69\n20 DATA 30,133,28,145,26,101,28,112,3,174,48,192,200,208,238,230,29,174,48,192,230,27,165,27,201,64,144,225,230,30,76,16,3",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "ls15": {
         "items": [
@@ -2086,7 +2149,14 @@
         "items": [
           "ls17"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1 REM **********************\n2 REM *                    *\n3 REM *     EXAMPLE 13     *\n4 REM *   PADDLE CHECKER   *\n5 REM *                    *\n6 REM **********************\n7 :\n10 HOME :BUTTUN = -16287: REM $C061\n20 FOR X = 0 TO 1: NORMAL\n30 IF PEEK(X + BUTTUN) > 127 THEN INVERSE\n40 VTAB 10: HTAB 1 + 20 * X\n50 PRINT \"PADDLE \";X;\":\";: NORMAL\n60 PRINT \" \";PDL(X); SPC(2)\n70 NEXT X: GOTO 20",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "ls18": {
         "items": [
@@ -2324,13 +2394,27 @@
         "items": [
           "gw"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 DIM FONTARRAY$(255)\n20 GOSUB 2000   'subroutine LOADFONTS\n30 SCREEN 2 : CLS\n40 KEY OFF\n50 LOCATE 19,1\n60 INPUT \"Enter x coordinate: \"; X\n70 INPUT \"Enter y coordinate: \"; Y\n80 INPUT \"Enter horizontal scale: \"; XSCALE\n90 INPUT \"Enter vertical  scale: \"; YSCALE\n100 ASCII = 65\n110 GOSUB 1000  'subroutine DRAWSTRINGS\n120 INPUT \"Draw again? (y/n): \"; D$\n130 IF D$ = \"n\" OR D$ = \"N\" THEN END\n140 GOTO 50\n1000 'subroutine DRAWSTRINGS\n1010 I = 1\n1020 CH$ = FONTARRAY$(ASCII)\n1030 IF I > LEN(CH$) THEN RETURN\n1040   P = ASC(MID$(CH$,I,1))\n1050   Q = ASC(MID$(CH$,I+1,1))\n1060   PX = (P \\ 16) * XSCALE + X\n1070   PY = (P MOD 16) * YSCALE + Y\n1080   QX = (Q \\ 16) * XSCALE + X\n1090   QY = (Q MOD 16) * YSCALE + Y\n1100   LINE (PX,PY) - (QX,QY)\n1110   I = I + 2\n1120 GOTO 1030\n1130 RETURN\n2000 ' subroutine LOADFONTS\n2010 FONTARRAY$(65) = CHR$(10) + CHR$(64) + CHR$(64) + CHR$(138) + CHR$(37) + CHR$(101)\n2020 RETURN",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "msx": {
         "items": [
           "msx"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 DIM FTARRAY$(255)\n20 GOSUB 2000  'subroutine LOADFONTS\n30 CLS : KEY OFF\n40 INPUT \"Enter x coordinate: \"; X\n50 INPUT \"Enter y coordinate: \"; Y\n60 INPUT \"Enter horizontal scale: \"; XSCALE\n70 INPUT \"Enter vertical  scale: \"; YSCALE\n80 ESCII = 65\n90 SCREEN 2 : CLS\n100 GOSUB 1000  'subroutine DRAWSTRINGS\n110 IF INKEY$ = \"\" THEN 110\n120 INPUT \"Draw again? (y/n): \"; D$\n130 IF D$ = \"n\" OR D$ = \"N\" THEN END\n140 GOTO 30\n1000 'subroutine DRAWSTRINGS\n1010 I = 1\n1020 CH$ = FTARRAY$(ESCII)\n1030 IF I > LEN(CH$) THEN RETURN\n1040   P = ASC(MID$(CH$,I,1))\n1050   Q = ASC(MID$(CH$,I+1,1))\n1060   PX = (P \\ 16) * XSCALE + X\n1070   PY = (P MOD 16) * YSCALE + Y\n1080   QX = (Q \\ 16) * XSCALE + X\n1090   QY = (Q MOD 16) * YSCALE + Y\n1100   LINE (PX,PY)-(QX,QY)\n1110   I = I + 2\n1120 GOTO 1030\n1130 RETURN\n2000 ' subroutine LOADFONTS\n2010 FTARRAY$(65) = CHR$(10) + CHR$(64) + CHR$(64) + CHR$(138) + CHR$(37) + CHR$(101)\n2020 RETURN",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "appleleft": {
         "items": [

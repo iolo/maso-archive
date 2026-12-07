@@ -377,7 +377,14 @@
         "items": [
           "input1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 NL=591\n20 ON ERROR GOTO 800:BLOAD\"BIOS.DTA\"\n30 CLS\n40 PRINT \"1 )  Input\":PRINT\n50 PRINT \"2 )  Edit\":PRINT\n60 PRINT \"3 )  List\":PRINT\n70 PRINT \"4 )  End\":PRINT\n80 PRINT \"  Push number <\";\n90 I$=INPUT$(1):I=VAL(I$):QF=0:CLS\n100 ON I GOSUB 120,210,300,480\n110 GOTO 30\n130 ' Input -------------------------\n150 INPUT \"Start line number \";LN\n160 IF LN=0 OR LN>NL THEN PRINT \"Error\":GOTO 150\n170 AD=&HB400+(LN-1)*8\n180 GOSUB 530\n190 IF QF THEN RETURN\n200 GOTO 180\n220 ' Edit --------------------------\n240 INPUT \"Edit line number \";LN\n250 IF LN=0 OR LN>NL THEN PRINT \"Error\":GOTO 240\n260 AD=&HB400+(LN-1)*8\n270 GOSUB 530\n280 IF QF THEN RETURN\n290 GOTO 240\n310 ' List --------------------------\n330 INPUT \"Start line number \";LN\n340 IF LN=<0 OR LN>NL THEN PRINT \"Error\":GOTO 330\n350 INPUT \"End line number \";EL\n360 IF EL=<0 OR EL>NL OR EL<=SL THEN PRINT \"Error\":GOTO 350\n370 PRINT \"Output to printer (Y/N)?\";\n380 I$=INPUT$(1):PRINT I$\n390 AD=&HB400+(LN-1)*8\n400 IF I$=\"Y\" THEN OPEN\"LPT:\"AS#1 ELSE OPEN\"CRT:\"AS#1\n410 LN$=STR$(LN):PRINT#1,RIGHT$(\"00\"+RIGHT$(LN$,LEN(LN$)-1),3);\" \";:FOR I=AD+0TOAD+5:PRINT#1,CHR$(PEEK(I));:NEXT:AD=AD+6\n420 PRINT#1,\"   \";RIGHT$(\"000\"+HEX$(PEEK(AD)+PEEK(AD+1)*256),4)\n430 AD=AD+2:LN=LN+1\n440 IF INKEY$<>\"\" THEN 460\n450 IF LN<=EL THEN 410\n460 CLOSE:PRINT \"Push any key \";:I$=INPUT$(1)\n470 RETURN\n490 ' End ---------------------------\n510 POKE&HB400+NL*8,0:BSAVE\"BIOS.DTA\",&HB400,&HB400+NL*8\n520 END\n540 ' Input label and value ---------\n560 PRINT RIGHT$(\"  \"+STR$(LN),3);\":\";\n570 FOR I=0 TO 5\n580 P=PEEK(AD+I)\n590 IF P<ASC(\" \") OR P>ASC(\"Z\") THEN P=ASC(\".\")\n600 PRINT CHR$(P);\n610 NEXT\n620 PRINT \"  \";\n630 PRINT RIGHT$(\"000\"+HEX$(PEEK(AD+6)+PEEK(AD+7)*256),4):PRINT\n640 INPUT \"Label \";L$\n650 IF L$=\"Q\" THEN QF=1:RETURN\n660 IF L$=\"^\" THEN AD=AD-8:LN=LN-1:GOTO 530\n670 IF L$=\".\" THEN AD=AD+8:LN=LN+1:GOTO 530\n680 LOCATE 20,CSRLIN-1:INPUT \"Value \";V$\n690 L$=RIGHT$(\"      \"+L$,6)\n710 AD=AD+6\n720 V$=RIGHT$(\"000\"+V$,4)\n730 LOCATE 0,CSRLIN-1:PRINT \"        --  \";L$;\"  \";V$;\"  --      \":PRINT\n740 POKE AD,VAL(\"&h\"+RIGHT$(V$,2))\n750 POKE AD+1,VAL(\"&h\"+LEFT$(V$,2))\n760 AD=AD+2:LN=LN+1:RETURN\n770 '\n780 ' Error processing --------------\n800 IF ERL=20 AND ERR=53 THEN RESUME NEXT\n810 ON ERROR GOTO 0",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "dict1": {
         "items": [
@@ -561,13 +568,27 @@
         "items": [
           "tp"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 '\n20 ' Turbo Pascal for Han Geul\n30 '\n40 '   1987 / 2 / 9\n50 '\n60 '     By  Jung Nae Kwon\n70 '\n80 OPEN \"TURBO.COM\" AS#1 LEN=1\n90 FIELD#1,1 AS D$\n100 AD=&H2499-&H100+1\n110 GET#1,AD:A$=D$:GET#1\n120 IF A$<>CHR$(&HE6) OR D$<>CHR$(&H7F) THEN CLOSE:PRINT\"Sorry\":PRINT\"this Turbo Pascal cannot be amended.\":END\n130 LSET D$=CHR$(0)\n140 PUT#1,AD:PUT#1\n150 CLOSE\n160 PRINT \"Now, you have Turbo Pascal for Han Geul.\"",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "m80": {
         "items": [
           "m80"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 '\n20 '  MACRO-80 Assembler for Han Geul\n30 '\n40 '    1987 / 2 / 9\n50 '\n60 '      By  Jung Nae Kwon\n70 '\n80 OPEN \"M80.COM\" AS#1 LEN=1\n90 FIELD#1,1 AS D$\n100 A(1)=&H291:A(2)=&H4AF4:A(3)=&H4D5C:A(4)=&H4C9F\n110 FOR I=1 TO 4\n120 AD=A(I)-&H100+1\n130 GET#1,AD:A$=D$:GET#1\n140 IF A$<>CHR$(&HE6) OR D$<>CHR$(&H7F) THEN 220\n150 LSET D$=CHR$(0)\n160 PUT#1,AD:PUT#1\n170 NEXT\n190 CLOSE\n200 PRINT \"Now, you have 'MACRO-80' for Han Geul.\"\n210 END\n220 CLOSE\n230 PRINT \"Sorry\":PRINT\"this 'MACRO-80' cannot be amended.\"\n240 END",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     },
     "0017": {

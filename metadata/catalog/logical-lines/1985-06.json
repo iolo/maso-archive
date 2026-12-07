@@ -458,13 +458,27 @@
         "items": [
           "keyboard-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 & !KE = C000: REM KE=PEEK(-16384)\n20 IF KE < 128 THEN 10: REM KEY PRESS ?\n30 & C010 - 0: REM KEY STROBE",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "key-test-1": {
         "items": [
           "key-test-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 & !PB = C061: REM PRESS BUTTON(0)\n20 IF PB < 128 THEN PRINT \"NO ! \": END\n30 PRINT \"YES !\"",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "address-example-1": {
         "items": [
@@ -522,7 +536,14 @@
         "items": [
           "line-example-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 & GOTO 300 - (A= 0) * 100 - (A > 3) * 200\n260 & GOSUB 500 + 200 * (KE - 193)",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "asc-1-1": {
         "items": [
@@ -544,7 +565,14 @@
         "items": [
           "demo-1-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 DIM DM$(15): GOSUB 5000: GOSUB 4100\n60 & FC58G: REM HOME\n70 PRINT TAB(11)\"[ & DEMO PROGRAM ]\"\n80 PRINT \"*---------------------------------------*\"\n90 VTAB 5\n100 FOR I = 1 TO 15: PRINT TAB(11) CHR$(64 + I);: PRINT \" >   \"DM$(I): NEXT\n120 PRINT : PRINT : PRINT TAB(10)\"PRESS THE KEY (A-O) \"\n140 VTAB 23\n160 PRINT \"*---------------------------------------*\"\n200 & !KE = C000: IF KE < 128 THEN 200\n220 & C010 - 0: IF KE = 207 THEN & FC58G: PRINT \"GOOD BYE ! \": & 300G: END\n230 IF KE < 193 OR KE > 206 THEN & FF - 8: & 304G: GOTO 200\n240 & FC58G\n250 PRINT TAB(11)\"<< \"DM$(KE - 192)\" >>\": PRINT\n260 & GOSUB 500 + 200 * (KE - 193)\n400 INVERSE : VTAB 23: HTAB 10: PRINT \"Q)UIT... R)ETURN MENU\": NORMAL\n410 & !KE = C000: IF KE < 128 THEN 410\n420 & C010 - 0: IF KE = 141 OR KE = 210 THEN 60\n430 IF KE = 209 THEN & FC58G: PRINT \" GOOD BYE \": END\n440 & FF - 8: & 304G: GOTO 410\n500 REM DECI --> HEXA\n510 PRINT : PRINT\n520 FOR I = 1 TO 10:A = INT ( RND (1) * 131071) - 65535\n540 PRINT TAB(10)\"& > \"A;: PRINT TAB(21)\"==> \" ;: & > A: PRINT : NEXT\n560 PRINT :A = 1300:B = 120:C = 15\n570 PRINT TAB(14)\"<EXAMPLE>\": PRINT\n580 PRINT \"100 A = \"A\":B = \"B\":C = \"C\":& > A+B*C\": PRINT \"110 END \"\n600 PRINT \"]RUN \": & > A + B * C: PRINT\n630 RETURN\n700 REM HEXA --> DECI\n710 VTAB 6\n720 PRINT : PRINT TAB(10)\"& FDED > ==> \";: HTAB 24: & FDED >\n730 PRINT : PRINT TAB(10)\"& 6037 > ==> \";: HTAB 24: & 6037 >\n740 PRINT : PRINT TAB(10)\"& 300 > ==> \";: HTAB 24: & 300 >\n750 PRINT : PRINT TAB(10)\"& FF63 > ==> \";: HTAB 24: & FF63 >\n760 PRINT : PRINT TAB(10)\"& 8F9 > ==> \";: HTAB 24: & 8F9 >\n770 PRINT : PRINT TAB(10)\"& 6D > ==> \";: HTAB 24: & 6D >\n780 PRINT\n800 RETURN\n900 REM HEXA POKE\n920 PRINT TAB(10)\" ** NORMAL ** \"\n930 LIST 4200 - 4300\n980 PRINT TAB(10)\" ** '&'POKE **\"\n1000 LIST 4100\n1020 PRINT \"]POKE232,0:POKE233,96 ==> & E8-0,60\"\n1030 PRINT \"]POKE800,10:POKE801,15:POKE804,28 ==>\"\n1040 PRINT \" &320-A,F,,,12 \"\n1050 RETURN\n1100 REM HEXA PEEK\n1120 LIST 1160\n1160 PRINT : PRINT : FOR I = 0 TO 150: POKE 800,I: & 320P: PRINT \" \";: NEXT : PRINT : PRINT\n1220 RETURN\n1300 REM HEXA CALL\n1320 VTAB 5:T1 = 6\n1340 PRINT TAB(T1)\"CALL-151   ==> &FF69G\"\n1360 PRINT TAB(T1)\"CALL-936   ==> &FC58G\"\n1380 PRINT TAB(T1)\"CALL768    ==> &300G\"\n1390 PRINT\n1400 PRINT TAB(T1)\"EXAMPLE &300G (CALL768) \"\n1420 & 300G: RETURN\n1500 REM M.L. LIST\n1510 PRINT TAB(5)\"HIT ANY KEY TO START !\"\n1520 WAIT - 16384,128: & C010 - 0:\n1530 PRINT TAB(5)\"M.L. LIST (&300L)\"\n1540 & 300L: PRINT : PRINT\n1600 RETURN\n1700 REM M.L. DUMP\n1720 PRINT : PRINT TAB(13)\"& D0D0.D13F\"\n1740 PRINT : & D0D0.D13F\n1800 RETURN\n1900 REM M.L. MOVE\n1920 VTAB 10: PRINT TAB(10)\"HGR2 CLEAR \"\n1930 LIST 1940\n1940 & 4000 - 0: & 4000.5FFE > 4001\n1950 VTAB 15: PRINT TAB(10)\"HGR --> HGR2 \"\n1960 LIST 1970\n1970 & 2000.3FFF > 4000\n2000 RETURN\n2100 REM GOTO A+B\n2160 PRINT\n2170 PRINT TAB(11)\" ON GOTO \"\n2180 PRINT : PRINT\n2210 PRINT \"10 I = 3: IF A > 3 THEN I = 1\"\n2220 PRINT \"20 IF A = 0 THEN I = 2\"\n2230 PRINT \"30 ON I GOTO 100,200,300\"\n2240 PRINT : PRINT\n2250 PRINT : PRINT TAB(12)\" & GOTO \"\n2260 PRINT : PRINT : PRINT\n2270 PRINT \"10 & GOTO 300 - (A= 0) * 100 - (A > 3) * 200\"\n2280 RETURN\n2300 REM GOSUB A+B\n2350 LIST 5800\n2360 PRINT\n2370 PRINT \"& GOSUB A * 100 \"\n2390 PRINT : PRINT \"EXAMPLE\"\n2400 LIST 260\n2450 RETURN\n2500 REM RESTORE\n2540 LIST 2620 - 2660: LIST 6000 - 6020\n2580 PRINT : PRINT\n2620 & RESTORE 6020: READ A$: PRINT A$\n2640 & RESTORE 6000: READ A$: PRINT A$\n2660 & RESTORE 6010: READ A$: PRINT A$\n2670 RETURN\n2700 REM &!VA=C000\n2750 VTAB 5: PRINT \"EXAMPLE \"\n2770 LIST 200\n2790 PRINT : PRINT \"& !KE = C000 :IN BASIC KE=PEEK(-16384)\"\n2810 PRINT : PRINT \"& !SD = C030 :IN BASIC KE=PEEK(-16366) \"\n2830 PRINT : PRINT \"& !VA = 300 :IN BASIC KE=PEEK(768) \"\n2850 RETURN\n2900 REM &#VI=C000\n2910 VTAB 5: PRINT \"EXAMPLE \"\n2930 PRINT : PRINT \"& #VA = 300 :IN BASIC KE=768\"\n2950 PRINT : PRINT \"& #SD = C030 :IN BASIC KE=-16336\"\n2970 PRINT : PRINT \"& #KE = C000 :IN BASIC KE=-16384\"\n3000 RETURN\n3100 REM SEARCH HEXA\n3110 VTAB 5: PRINT TAB(10)\"/ FROM $F800 TO $FFFF\": PRINT\n3120 PRINT TAB(10)\"/ SEARCH $C000\"\n3130 PRINT : PRINT : PRINT TAB(10)\"& F800.FFFF - 0,C0\": PRINT\n3140 PRINT TAB(10)\"====>\": PRINT : PRINT TAB(10);\n3150 & F800.FFFF - 0,C0\n3200 RETURN\n4100 & 300 - A9,50,85,FF,A2,80,A4,FF,88,D0,FD,2C,30,C0,CA,D0,F5,A9,50,20,A8,FC,C6,FF,D0,EA,60\n4150 RETURN\n4200 FOR I = 0 TO 26: READ A: POKE 768 + I,A: NEXT\n4300 DATA 169,80,133,255,162,128,164,255,136,208,253,44,48,192,202,208,245,169,80,32,168,252,198,255,208,234,96\n5000 REM LABEL\n5010 DM$(1) = \"DECI --> HEXA \"\n5020 DM$(2) = \"HEXA --> DECI \"\n5030 DM$(3) = \"HEXA POKE\"\n5040 DM$(4) = \"HEXA PEEK\"\n5050 DM$(5) = \"HEXA CALL\"\n5060 DM$(6) = \"M.L. LIST\"\n5070 DM$(7) = \"M.L. DUMP\"\n5080 DM$(8) = \"M.L. MOVE\"\n5090 DM$(9) = \"GOTO A+B \"\n5100 DM$(10) = \"GOSUB A+B \"\n5110 DM$(11) = \"RESTORE A+B \"\n5120 DM$(12) = \"!VA = C000 \"\n5130 DM$(13) = \"#VI = C000 \"\n5140 DM$(14) = \"SEARCH HEXA \"\n5150 DM$(15) = \"QUIT DEMO-PROGRAM \"\n5160 RETURN\n5800 ON A GOSUB 100,200,300,400\n6000 DATA \"GOOD MORNING !\"\n6010 DATA \"GOOD AFTERNOON !\"\n6020 DATA \"GOOD EVENING !\"",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     },
     "0029": {
@@ -1035,13 +1063,27 @@
         "items": [
           "example1-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 HGR2\n120 & HPLOT 0,0 TO 279,191,Y,F\n140 & X = INT ( RND (1) * 280):Y = INT ( RND (1) * 192)\n160 ON 1 + (X / 140) GOTO 180,200\n180 & HPLOT TO X,Y,Y,B\n200 & HPLOT TO X,Y,Y,F\n220 FOR I = - 5 TO 5: & HPLOT 140 + I * 10,80 + I * 8,3,B: NEXT\n240 FOR I = 1 TO 10\n260 & HPLOT TO 9 + 20 * I,10 + 15 * I,3,B: NEXT\n280 GOTO 120",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "example2-1": {
         "items": [
           "example2-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 HGR2\n120 X = INT ( RND (1) * 280):Y = INT ( RND (1) * 192)\n140 ON 1 + (X / 140) GOTO 160,180\n160 & HPLOT TO X,Y,Y,B: GOTO 120\n180 & HPLOT TO X,Y,Y,F: GOTO 120",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     },
     "0037": {
@@ -1121,7 +1163,14 @@
         "items": [
           "loader-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 SCREEN 0:COLOR 15,0,0:KEY OFF:CLS\n20 LOCATE 11,12:PRINT\"Program Loading\"\n30 BLOAD\"cas:\":' <= This is load .\n40 DATA F3,3E,A8,D3,A8,21,00,A0\n50 DATA 11,00,40,01,FF,1F,ED,B0\n60 DATA 3E,00,32,00,A0,21,00,A0\n70 DATA 11,01,A0,01,FF,1F,ED,B0\n80 DATA C3,6c,4f,C9,-\n90 A=&HEEA0\n100 READ A$:H=VAL(\"&H\"+A$)\n110 IF A$=\"-\" THEN 140\n120 POKE A,H:A=A+1\n130 GOTO 100\n140 ' Program Begin\n150 DEF USR=&HEEA0\n160 A=USR(0)",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "dump-178-1-1": {
         "items": [
@@ -1133,13 +1182,27 @@
         "items": [
           "entry-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 '\n20 ' Hex Input Program for MSX\n30 '\n40 DEFINT A-Z\n50 COLOR 15,1 : SCREEN 0 : WIDTH 38 : KEYOFF : POKE &HFCAB,255\n60 INPUT \"START ADDRESS &H\";ST$\n70 AD = VAL(\"&H\"+ST$) : CLS : P=0 : C=0\n80 IF C=24 THEN PRINT\n90 D$ = SPACE$(24)+\":\"\n100 LOCATE 0,C : PRINT RIGHT$(\"000\"+HEX$(AD),4);\"-\";D$;\n110 LOCATE P+5,C : I$ = INPUT$(1) : I = INSTR$(CHR$(30)+CHR$(31)+CHR$(28)+CHR$(29)+CHR$(13)+CHR$(24)+\" 0123456789ABCDEF\",I$) : IF I = 0 THEN 110\n120 IF I>7 THEN 190 ELSE J = INT(P/3)*3\n130 IF I=6 THEN FOR J = 0 TO 7 : MID$(D$,J*3+1,2) = RIGHT$(\"0\"+HEX$(PEEK(AD+J)),2): NEXT : LOCATE 5,C : PRINT D$; : GOTO 220\n140 IF I=7 THEN MID$(D$,J+1,2) = RIGHT$(\"0\"+HEX$(PEEK(AD+INT(P/3))),2) : LOCATE INT(P/3)*3+5,C : PRINT MID$(D$,J+1,2); : P = J-(P<20)*3 : GOTO 110\n150 IF I=3 THEN P=J : P=P-(P<20)*3 : GOTO 110\n160 IF I=4 THEN P=J : P=P+(P>2)*3 : GOTO 110\n170 IF I<3 THEN AD=AD-8-(I=2)*16 : C=C-(C<24) : P=0 : GOTO 80\n180 IF I=5 THEN 220\n190 MID$(D$,P+1,1) = I$ : LOCATE P+5,C\n200 PRINT I$; : P=P+1 : P=P-((P+2)MOD3=1)\n210 IF P>22 THEN P=21 : GOTO 110 ELSE 110\n220 S=0 : FOR I = 0 TO 7\n230 D = VAL(\"&H\"+MID$(D$,I*3+1,2))\n240 S = S+D : POKE AD+I,D : NEXT\n250 LOCATE 30,C : PRINT RIGHT$(\"0\"+HEX$(S),2);\n260 AD=AD+8 : P=0 : C=C-(C<24) : GOTO 80",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "check-1": {
         "items": [
           "check-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 '\n20 ' Check Sum Program for MSX\n30 '\n40 DEFINT A-Z\n50 SCREEN 0 : WIDTH 38\n60 INPUT \"START &H\";S$\n70 INPUT \"END   &H\";E$\n80 S = VAL(\"&H\"+RIGHT$(S$,4))\n90 E = VAL(\"&H\"+RIGHT$(E$,4))\n100 PRINTUSING\"&  &: \";HEX$(S);\n110 U=0 : FOR I = 1 TO 8 : B=PEEK(S)\n120 B$ = RIGHT$(\"0\"+HEX$(B),2)\n130 PRINT B$;\" \";\n140 U = U+B : S = S+1 : NEXT\n150 U$ = RIGHT$(\"0\"+HEX$(U),2)\n160 PRINT \":\";U$\n170 IF S<E THEN 100",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "transfer-1": {
         "items": [
@@ -1501,7 +1564,14 @@
         "items": [
           "dream-a-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 CLEAR1000,&HEC00:DEFINT A-Z:DEFUSR=&HEC00:DEFUSR1=&HEC19\n20 DIM MA$(66)\n30 HS=1000:AD=&H1980\n40 SCREEN 1,2:WIDTH 32:KEYOFF:COLOR 15,1,1\n50 '    MACHINE LANGAGE\n60 FOR I=&HEC00 TO &HEC31:READ A$:POKE I,VAL(\"&H\"+A$):NEXT\n70 '    V-RAM\n80 FOR I=&H180 TO &H2D7:VPOKE I,VPEEK(I)OR VPEEK(I)/2:NEXT\n90 FOR I=1 TO 4:READ A$,B:A=VAL(\"&H\"+A$):FOR J=A TO A+B:READ B$:VPOKE J,VAL(\"&H\"+B$):NEXT J,I\n100 FOR I=&H2000 TO &H200F:READ A$:VPOKE I,VAL(\"&H\"+A$):NEXT\n110 FOR I=&H2008 TO &H200B:VPOKE I,&HA1:NEXT\n120 '    ETC.\n130 FOR I=0 TO 9:READ A$:CL(I)=VAL(\"&H\"+A$):NEXT\n140 FOR I=0 TO 5:READ PL$(I):NEXT\n150 FOR I=1 TO 7 STEP 2:READ V1(I),V2(I),DX(I),PR(I),PB(I),PX(I),PV(I),JP(I):NEXT\n160 '    SPRITE\n170 FOR I=0 TO 8:B$=\"\":FOR J=1 TO 32:READ A$:B$=B$+CHR$(VAL(\"&H\"+A$)):NEXT:SPRITE$(I)=B$:NEXT\n180 '\n190 GOTO 1190\n200 GOTO 690\n210 '    MAIN\n220 IF X>=RX-8 AND Y>=RY-8 AND X<=RX+8 AND Y<=RY+8 THEN 900\n230 IF X>=BX-8 AND Y>=BY-8 AND X<=BX+8 AND Y<=BY+8 THEN TI=TI-200:IF TI<5 THEN TI=5\n240 IF VPEEK(AD+VX)=104 THEN LOCATE VX,12:PRINT\"  \":LOCATE VX,13:PRINT\"  \":S1$=\"  \":S2$=\"  \":KX=VX:KY=VY+10:GOSUB 670:SC=SC+100:KS=1:CO=2\n250 IF VPEEK(AD+VX)=108 THEN LOCATE VX,12:PRINT\"  \":LOCATE VX,13:PRINT\"  \":S1$=\"  \":S2$=\"  \":KX=VX:KY=VY+10:SS=1:GOSUB 670:SC=SC+200:PW=0:PT=100:SWAP CO,C1\n260 IF VPEEK(AD+VX+32)=120 THEN 890\n270 IF VPEEK(AD+VX)=112 AND KS=1 THEN 980\n280 IF PLAY(0)<>-1 THEN GOSUB 620\n290 IF FL MOD 5=0 THEN FOR I=1 TO 8:VPOKE&HE20C,&H41:NEXT:VPOKE&H200C,&H11\n300 '    MAN MOVE+ETC.\n310 S=STICK(0)\n320 IF VPEEK(AD+VX+V1(S))<>97 AND VPEEK(AD+VX+V2(S))<>97 THEN DX=DX(S):X=X+PX(S):VX=VX+PV(S):RY=RY+PR(S):BY=BY+PB(S):JP=JP(S) ELSE JP=0:SI=1:SP=0:DX=6\n330 SWAP P0,P1:SWAP P2,P3:IF SI=0 AND (S=3 OR S=7) THEN SP=P2 ELSE SP=P0:SI=0\n340 IF S=1 OR S=3 OR S=5 OR S=7 THEN  ELSE DX=6\n350 ON JP GOSUB 560,590\n360 '    FIRE MOVE\n370 IF RX<0 OR RY>240 OR RY<16 OR RY>175 THEN RA=(X<RX)-(X>RX):RB=(Y<RY)-(Y>RY)\n380 IF BX<0 OR BY>240 OR BY<16 OR BY>175 THEN BA=(X<BX)-(X>BX):BB=(Y<BY)-(Y>BY)\n390 RX=RX+RA*F*W+(X<RX)*(F\\2)-(X>RX)*(F\\2):RY=RY+RB*F*W:BX=BX+BA*F*W+(X<BX)*(F\\2)-(X>BX)*(F\\2):BY=BY+BB*F*W\n400 '    PUT SPRITE\n410 PUT SPRITE 1,(X,Y),CO,SP:PUT SPRITE 0,(X,Y),C1,DX\n420 PUT SPRITE 2,(RX,RY),8,8:PUT SPRITE 3,(BX,BY),7,8\n430 '    TIME & SCORE PRINT\n440 TI=TI-5:LOCATE 2,1:PRINTUSING\"######\";SC*10:LOCATE 23,1:PRINTUSING\"#####\";TI*10\n450 '\n460 IF TI=0 THEN 900\n470 IF TI=500 THEN W=2\n480 ON PW GOTO 210\n490 '    POWER UP\n500 IF X>=RX-6 AND Y>=RY-8 AND X<=RX+6 AND Y<=RY+8 THEN SC=SC+10*B:RX=-15:RY=-32\n510 IF X>=BX AND DY>=BY-8 AND X<=BX+8 AND Y<=BY+8 THEN TI=TI+10:BX=255:BY=-32\n520 IF VPEEK(AD+VX+32)=120 THEN SC=SC+5*(B*(FL MOD 5)):LOCATE VX,13:PRINT\"  \":MID$(MA$(VY+11),VX)=\"  \":B=B+B\n530 TI=TI+5:PT=PT-1:IF PT=0 THEN PW=1\n540 IF PT<11 THEN SWAP CO,C1\n550 GOTO 280\n560 '    DOWN\n570 VY=VY-1:IF VY<0 THEN VY=0:RETURN\n580 A=USR(0):LOCATE 1,2:PRINT MA$(VY):RETURN\n590 '    UP\n600 VY=VY+1:IF VY>39 THEN VY=39:RETURN\n610 A=USR1(0):LOCATE 1,23:PRINT MA$(VY+21);:RETURN\n620 '    MUSIC\n630 PLAY PL$(P),PL$(P+3):P=P+1:IF P=3 THEN P=0\n640 RETURN\n650 '    ETC.   SET\n660 KY=INT(RND(1)*13+3)*3+1:KX=INT(RND(1)*8+1)*3\n670 MID$(MA$(KY),KX)=S1$:MID$(MA$(KY+1),KX)=S2$\n680 RETURN\n690 '    FLOOR START\n700 CLS:PUTSPRITE 0,(0,208):LOCATE 12,10:PRINT USING\"FLOOR ##\";FL\n710 LOCATE 11,13:PRINT \"LEFT MEN\";MN-1\n720 LOCATE 3,0:PRINT\"SCORE    HI-SCORE    TIME\"\n730 LOCATE 2,1:PRINTUSING\"######      ######    10000\";SC*10,HS*10\n740 PLAY \"S9M10000T120O5EE.C8CBC8EE.C8C\",\"S9M10000T120O4C2D2E2D2\"\n750 IF PLAY(0) THEN 750\n760 '\n770 RESTORE 1810:FOR I=8 TO 52:READ A$:MA$(I)=A$:NEXT\n780 R=RND(-FL^2)\n790 FOR KY=13 TO 49 STEP 6:KX=INT(RND(1)*25)+3:MID$(MA$(KY),KX)=\"  \":MID$(MA$(KY+1),KX)=\"xy\":NEXT\n800 S1$=\"ln\":S2$=\"mo\":GOSUB 650\n810 S1$=\"hj\":S2$=\"ik\":GOSUB 650\n820 S1$=\"pr\":S2$=\"qs\":GOSUB 650\n830 FOR I=24 TO 45:LOCATE 1,I-22:PRINT MA$(I);:NEXT\n840 X=120:Y=96:VX=15:VY=24:TI=1000:P=0:P0=0:P1=1:P2=2:P3=3:CO=5:C1=10:KS=0:PW=1:RX=8:RY=24:RA=1:RB=1:BX=232:BY=24:BA=-1:BB=1:W=1:B=2\n850 GOTO 220\n860 '    MUSIC\n870 PLAY PL$(P),PL$(P+3):P=P+1:IF P=3 THEN P=0\n880 RETURN\n890 '    LESSON MAN\n900 FOR I=1 TO 5000:NEXT:MN=MN-1:IF MN=0 THEN 930\n910 GOTO 700\n920 '    GAME OVER\n930 LOCATE 11,12:PRINT \"GAME OVER\";\n940 IF SC>HS THEN HS=SC\n950 FOR I=1 TO 10000:NEXT\n960 PUTSPRITE 0,(0,208)\n970 GOTO 190\n980 '    FLOOR CLEAR\n990 SC=SC+TI:FL=FL+1:F=F+1:N=N+1\n1000 PLAY \"o5dcd8c8d8c8e1\",\"o4d12dce1\"\n1010 IF PLAY(0) THEN 1010\n1020 IF SC-TI=300 THEN FL=12:F=14\n1030 CLS:VPOKE&H20C,CL(N):VPOKE&H200F,CL(N+5):IF N=4 THEN N=-1:\n1040 IF (FL-1) MOD 5<>0 THEN 690\n1050 '    TEA TIME\n1060 LOCATE 10,4:PRINT \"NICE FOGHT!!\"\n1070 LOCATE 10,7:PRINT USING\"BONUS ##000\";FL-1:SC=SC+(FL-1)*100\n1080 LOCATE 0,14:FOR I=1 TO 9:PRINT\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa \";:NEXT:LOCATE 1,12:PRINT \"ln\":LOCATE 1,13:PRINT \"mo\"\n1090 X=80:X1=210:X2=230:S1=2:S2=3:D=1:D1=7:D2=5:MX=-2:CA=8:CB=7\n1100 PUTSPRITE1,(X,Y),C0,S1:PUTSPRITE0,(X,Y),C1,D1\n1110 PUTSPRITE2,(X1,Y),CA,8:PUTSPRITE3,(X2,Y),CB,8\n1120 X=X+MX*D:IF X=8 THEN MX=2:D=2:PLAY \"O5C16C15D16E16\":LOCATE 1,12:PRINT \"  \":LOCATE 1,13:PRINT \"  \":SWAP CO,C1:SWAP D1,D2\n1130 IF PLAY(1) THEN 1130\n1140 X1=X1+MX*X\\D:X2=X2+MX*2\\D\n1150 IF X=X1 THEN CA=0\n1160 IF X=X2 THEN PLAY \"T120I4\":I6 FL=21 THEN 1450 ELSE 690\n1170 SWAPS1,S2:I=X\\2:PLAY \"T255L64N=I;\"\n1180 GOTO 1100\n1190 '    GAME START\n1200 SC=0:FL=1:F=4:MN=3:N=0:VPOKE&H200C,&HE4:VPOKE&H200F,&H20\n1210 '    TITLE\n1220 CLS\n1230 PRINT\"        aaaaa       aa\"\n1240 PRINT\"       aa   aa     aaa\"\n1250 PRINT\"            aa    a aa\"\n1260 PRINT\"        aaaaa    a  aa\"\n1270 PRINT\"            aa   a  aa\"\n1280 PRINT\"       aa   aa   aaaaaaa\"\n1290 PRINT\"        aaaaa       aa\"\n1300 PRINT\n1310 PRINT\"            PART I\"\n1320 PRINT\n1330 PRINT\"    CHARACTARS        NAME\"\n1340 PRINT:PRINT\n1350 PRINT\"                    YOUR\"\n1360 PRINT:PRINT\n1370 PRINT\"        xy          CASSETTE\"\n1380 PRINT:PRINT\n1390 PRINT\"                    FIRE\"\n1400 PRINT:PRINT\n1410 PRINT\"         HIT SPACE KEY\"\n1420 PUT SPRITE0,(64,96),10,6:PUTSPRITE1,(64,96),5,1\n1430 PUTSPRITE2,(56,144),6,8:PUTSPRITE3,(72,144),7,8\n1440 IF STRIG(0)THEN 200 ELSE 1440\n1450 '    MESSAGE\n1460 T=60:ON STOP GOSUB 1540:STOP ON:PUT SPRITE 0,(0,208)\n1470 CLS:FOR I=1 TO 23:PRINT\" aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa \";:NEXT\n1480 LOCATE 4,4:PRINT \"YOU ARE IN THEFLOOR 21\"\n1490 LOCATE 5,6:PRINT\"YOU MASTER THIS GAME!\"\n1500 LOCATE 5N8:PRINTUSING\"YOUR SCORE IS ######\";SC*10\n1510 LOCATE 8,10:PRINT\"THIS PROGRAM IS\"\n1520 LOCATE 7,12:PRINT\"KILED BY PROGRAM\"\n1530 LOCATE 11,14:PRINT \"GOOD BY!!\"\n1540 LOCATE 12,18:PRINTUSING\"TIME ##\";T:IF T=0 THEN DEFUSR=0:A=USR(0)\n1550 FOR I=1 TO 500:NEXT:T=T-1:GOTO 1540\n1560 ' MACHINE LANGUAGE DATA\n1570 DATA 21,40,18,11,00,ED,01,A0,02,CD,59,00,21,00,ED,11,60,18,01,A0,02,CD,5C,00,C9\n1580 DATA 21,60,18,11,00,ED,01,A0,02,CD,59,00,21,00,ED,11,40,18,01,A0,02,CD,5C,00,C9\n1590 ' V-RAM DATA\n1600 DATA 308,7,FF,80,80,80,FF,08,08,08\n1610 DATA 3C0,15,1F,10,1F,1A,1F,1D,1F,00,F8,08,F8,48,F8,B8,F8,00\n1620 DATA 340,63,00,00,00,00,00,00,00,00,01,02,14,08,50,20,00,00,00,00,6C,7C,28,3C,4C,80,00,00,00,00,00,00,00,00\n1630 DATA 00,0F,10,18,1F,1F,1F,1E,1D,1A,1F,1E,1D,1C,07,00,00,FC,02,02,FA,FA,7A,3A,DA,2A,7A,3A,5A,18,F8,00\n1640 DATA 380,31,00,03,0E,1E,3E,3E,7E,7E,7A,7A,7E,7E,7E,7E,7E,00,00,C0,F0,F8,FC,FC,FE,FE,DE,DE,FE,FE,FE,FE,FE,00\n1650 DATA A1,61,31,E4,E6,74,ED,11,30,40,C0,A0,70\n1660 ' MUSIC DATA\n1670 DATA O4D8C8D8R32,D8C8D8R16,D8C8D8D+8D8C8D8R32\n1680 DATA O6D8C8D8R32,D8C8D8R16,D8C8D8D+8D8C8D8R32\n1690 DATA -31,-32,4,8,8,0,0,1,2,34,5,0,0,8,1,0,64,65,6,-8,-8,0,0,2,-1,31,7,0,0,-8,-1,0\n1700 ' SPRITE DATA\n1710 DATA 01,01,03,07,07,07,03,28,6F,07,00,06,17,08,06,00,00,00,80,C0,C0,C0,80,28,EC,C0,00,C0,C0,00,F0,00\n1720 DATA 01,01,03,07,07,07,03,28,6F,07,00,06,07,00,1E,00,00,00,80,C0,C0,C0,80,28,EC,C0,00,C0,D0,20,C0,00\n1730 DATA 01,01,03,07,07,07,03,00,03,07,07,00,07,18,06,00,00,00,80,C0,C0,C0,80,00,80,C0,C0,00,C0,30,C0,00\n1740 DATA 01,01,03,07,07,07,03,00,03,07,07,00,07,00,07,00,00,00,80,C0,C0,C0,80,00,80,C0,C0,00,C0,00,C0,00\n1750 DATA 00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,04,04,04,04,04,00,00,00,00,00,00,00,00\n1760 DATA 00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,C0,08,10,20,40,80,00,00,00,00,00,00\n1770 DATA 00,00,00,40,43,40,40,40,00,00,00,00,00,00,00,00,00,00,00,00,00,80,00,00,00,00,00,00,00,00,00,00\n1780 DATA 00,00,00,00,06,20,10,08,04,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00\n1790 DATA 00,00,00,03,03,07,07,0F,1F,1F,1F,1F,0F,07,00,00,00,00,20,60,60,E0,F0,F0,F0,F8,F8,F0,F0,E0,00,00\n1800 ' MAZE DATA\n1810 DATA \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n1820 DATA \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n1830 DATA \"aa                          aa\"\n1840 DATA \"aa                          aa\"\n1850 DATA \"aa  aaaa  aaaaaaaaaaaaaaaa  aa\"\n1860 DATA \"aa     a                    aa\"\n1870 DATA \"aa     a                    aa\"\n1880 DATA \"aaaaa  aaaaaaaaaaaaaaaaaaa  aa\"\n1890 DATA \"aa                       a  aa\"\n1900 DATA \"aa                       a  aa\"\n1910 DATA \"aa  aaaaaaaaaa  aaaa  aaaa  aa\"\n1920 DATA \"aa           a           a  aa\"\n1930 DATA \"aa           a           a  aa\"\n1940 DATA \"aaaaaaaa  a  aaaaaaaaaa  a  aa\"\n1950 DATA \"aa        a                 aa\"\n1960 DATA \"aa        a                 aa\"\n1970 DATA \"aa  a  aaaaaaaaaaaaaaaaaaa  aa\"\n1980 DATA \"aa  a           a        a  aa\"\n1990 DATA \"aa  a           a        a  aa\"\n2000 DATA \"aa  a  aaaa  aaaa  aaaa  a  aa\"\n2010 DATA \"aa  a     a        a     a  aa\"\n2020 DATA \"aa  a     a        a     a  aa\"\n2030 DATA \"aa  aaaaaaa  aaaa  a  aaaa  aa\"\n2040 DATA \"aa           a        a     aa\"\n2050 DATA \"aa           a        a     aa\"\n2060 DATA \"aa  aaaaaaaaaa  aaaaaaaaaa  aa\"\n2070 DATA \"aa        a                 aa\"\n2080 DATA \"aa        a                 aa\"\n2090 DATA \"aa  aaaa  aaaaaa  a  aaaaaaaaa\"\n2100 DATA \"aa     a          a         aa\"\n2110 DATA \"aa     a          a         aa\"\n2120 DATA \"aaaaa  aaaa  aaa  aaaaaaaa  aa\"\n2130 DATA \"aa        a    a            aa\"\n2140 DATA \"aa        a    a            aa\"\n2150 DATA \"aa  aaaa  aaa  aaaaaaaaaaa  aa\"\n2160 DATA \"aa     a                    aa\"\n2170 DATA \"aa     a                    aa\"\n2180 DATA \"aaaaa  aaaaaaaa  aaaa  aaaaaaa\"\n2190 DATA \"aa                  a       aa\"\n2200 DATA \"aa                  a       aa\"\n2210 DATA \"aa  aaaaaaaaa  a  aaaaa  aaaaa\"\n2220 DATA \"aa             a            aa\"\n2230 DATA \"aa             a            aa\"\n2240 DATA \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n2250 DATA \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     },
     "0046": {

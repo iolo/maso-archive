@@ -170,13 +170,27 @@
         "items": [
           "pc"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 SCREEN 0 : KEY OFF : CLS\n110 RANDOMIZE VAL(RIGHT$(TIME$,2))\n120 SCO = 0 : HSCO = 0 : DELAY = 10\n130 '\n140 ' START\n150 '\n160 C = INT(RND * 26) + 97 : C$ = CHR$(C)\n170 LOCATE 11,1 : PRINT C$\n180 LOCATE 24,1 : PRINT \"SCORE : \"; SCO; \"      HI-SCORE\"; HSCO;\n190 COUNT = 0 : OK = 0\n200 X = 1 : Y = 1 : XX = X : YY = Y\n210 AX = 1 : AY = 11 : BX = AX : BY = AY\n220 '\n230 ' KEY READ\n240 '\n250 LOCATE 1,1 : A$ = INKEY$\n260 IF C$ = A$ THEN OK = 1\n270 COUNT = COUNT + 1\n280 IF COUNT >= DELAY THEN GOSUB 570  'cmove\n290 IF OK = 0 THEN 250  'key read\n300 IF RIGHT$(A$,1) = \"K\" THEN X = X - 1\n310 IF RIGHT$(A$,1) = \"M\" THEN X = X + 1\n320 IF RIGHT$(A$,1) = \"H\" THEN Y = Y - 1\n330 IF RIGHT$(A$,1) = \"P\" THEN Y = Y + 1\n340 IF X < 1 THEN X = 1\n350 IF Y < 1 THEN Y = 1\n360 IF X > 79 THEN X = 79\n370 IF Y > 23 THEN Y = 23\n380 LOCATE YY,XX : PRINT \" \"\n390 LOCATE Y,X : PRINT \"@\"\n400 IF X = AX AND Y = AY THEN 460  'ok\n410 XX = X : YY = Y\n420 GOTO 250  'key read\n430 '\n440 ' OK\n450 '\n460 LOCATE 13,33 : PRINT \"OK! NICE PLAY\"\n470 SCO = SCO + 10 : DELAY = DELAY - (1 - (1.5 ^ -(SCO/DELAY)))\n480 FOR I = 0 TO 5\n490   BEEP\n500   FOR J = 0 TO I STEP 2 : NEXT\n510 NEXT\n520 CLS\n530 GOTO 160  'start\n540 '\n550 ' CMOVE\n560 '\n570 IF RND > .5 THEN AY = AY + 1 ELSE AY = AY - 1\n580 IF AY < 1 THEN AY = 1\n590 IF AY > 23 THEN AY = 23\n600 AX = AX + 1 : COUNT = 0\n610 IF AX > 79 THEN 690\n620 LOCATE BY,BX : PRINT \" \"\n630 LOCATE AY,AX : PRINT C$\n640 BX = AX : BY = AY\n650 RETURN\n660 '\n670 ' GAMEOVER\n680 '\n690 LOCATE 13,33 : PRINT \"TIME UP!\"\n700 BEEP\n710 FOR I = 0 TO 500 : NEXT\n720 CLS\n730 IF SCO > HSCO THEN HSCO = SCO\n740 LOCATE 13,31 : PRINT \"SCORE      : \"; SCO\n750 LOCATE 15,31 : PRINT \"HI-SCORE   : \"; HSCO\n760 LOCATE 17,26 : PRINT \"GAME CONTINUE? (Y/N)\";\n770 A$ = INPUT$(1)\n780 IF A$ = \"n\" THEN END\n790 IF A$ = \"y\" THEN CLS : GOTO 120  'start\n800 GOTO 770",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "msx": {
         "items": [
           "msx"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 SCREEN 0 : KEY OFF : CLS\n110 I = RND(-TIME)\n120 SCO = 0 : HSCO = 0 : DELAY = 10\n130 '\n140 ' START\n150 '\n160 C = INT(RND(1) * 26) + 97 : C$ = CHR$(C)\n170 LOCATE 0,10 : PRINT C$\n180 LOCATE 0,23 : PRINT \"SCORE : \"; SCO; \"      HI-SCORE\"; HSCO;\n190 COUNT = 0 : OK = 0\n200 X = 0 : Y = 0 : XX = X : YY = Y\n210 AX = 0 : AY = 10 : BX = AX : BY = AY\n220 '\n230 ' KEY READ\n240 '\n250 A$ = INKEY$\n260 IF C$ = A$ THEN OK = 1\n270 COUNT = COUNT + 1\n280 IF COUNT >= DELAY THEN GOSUB 570  'cmove\n290 IF OK = 0 THEN 250  'key read\n300 IF A$ = CHR$(29) THEN X = X - 1\n310 IF A$ = CHR$(28) THEN X = X + 1\n320 IF A$ = CHR$(30) THEN Y = Y - 1\n330 IF A$ = CHR$(31) THEN Y = Y + 1\n340 IF X < 1 THEN X = 1\n350 IF Y < 1 THEN Y = 1\n360 IF X > 39 THEN X = 39\n370 IF Y > 23 THEN Y = 23\n380 LOCATE XX,YY : PRINT \" \"\n390 LOCATE X,Y : PRINT \"@\"\n400 IF X = AX AND Y = AY THEN 460  'ok\n410 XX = X : YY = Y\n420 GOTO 250  'key read\n430 '\n440 ' OK\n450 '\n460 LOCATE 14,12 : PRINT \"OK! NICE PLAY\"\n470 SCO = SCO + 10 : DELAY = DELAY - (1 - (1.5 ^ -(SCO/DELAY)))\n480 FOR I = 0 TO 5\n490   BEEP\n500   FOR J = 0 TO I STEP 2 : NEXT\n510 NEXT\n520 CLS\n530 GOTO 160  'start\n540 '\n550 ' CMOVE\n560 '\n570 IF RND(1) > .5 THEN AY = AY + 1 ELSE AY = AY - 1\n580 IF AY < 1 THEN AY = 1\n590 IF AY > 23 THEN AY = 23\n600 AX = AX + 1 : COUNT = 0\n610 IF AX > 39 THEN 690\n620 LOCATE BX,BY : PRINT \" \"\n630 LOCATE AX,AY : PRINT C$\n640 BX = AX : BY = AY\n650 RETURN\n660 '\n670 ' GAMEOVER\n680 '\n690 LOCATE 14,12 : PRINT \"TIME UP!\"\n700 BEEP\n710 FOR I = 0 TO 500 : NEXT\n720 CLS\n730 IF SCO > HSCO THEN HSCO = SCO\n740 LOCATE 5,12 : PRINT \"SCORE      : \"; SCO\n750 LOCATE 5,14 : PRINT \"HI-SCORE   : \"; HSCO\n760 LOCATE 5,16 : PRINT \"GAME CONTINUE? (Y/N)\";\n770 A$ = INPUT$(1)\n780 IF A$ = \"n\" THEN END\n790 IF A$ = \"y\" THEN CLS : GOTO 120  'start\n800 GOTO 770",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "apple": {
         "items": [
@@ -990,7 +1004,14 @@
         "items": [
           "l1a"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 & MODE2,1,0\n110 FOR I = 0 TO 40\n120 & PUT#5,(I,50),1\n130 & PROCESS\n140 NEXT",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "l1b": {
         "items": [
@@ -1149,13 +1170,27 @@
         "items": [
           "student1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 KEY OFF:COLOR15,1,1:SCREEN2\n20 POKE&HFCAD,0\n30 OPEN\"grp:\" AS#2\n40 DIM H$(15),K$(15) : DV$=\"A\"\n50 COLOR,15:PSET(16,8),1:PRINT#2,\"CAI프로그램(SAMPLE)\"\n60 DRAW\"BM80,36C7G5DGDGDGDGDGDGD4F2R3E4UEUEUEUEFDFDFDFDF4R3E2U4HUHUHUHUHUHUH5L4BD28D5R25F2D2G2L31H3U8E3R3F2BR22BU1R3E3U6R2E2U2H2L2U8H3L3G3D20F3\"\n70 DRAW\"BM150,50C7E11RER2ER6FR2FRF11D3G3L2HLHLH8L4G8LGLGL2H3U3BD11E2R34F2D2G2L12D8G3L3H3U8L13H2U2\"\n80 LINE(65,90)-(196,120),4,BF\n90 PSET(76,100),1:PRINT#2,\"3학년(나눗셈I)\"\n100 PSET(74,150),1:PRINT#2,\"정 보 시 대\"\n110 I$=INPUT$(1)\n120 ON ERROR GOTO 800\n200 '\n210 OPEN\"QD:H0\" FOR INPUT AS#1\n220 FOR I=0 TO 15\n230 INPUT#1,H$(I)\n240 NEXT\n250 CLOSE#1\n300 '\n310 SCREEN2\n320 LINE(0,0)-(255,160),15,B:LINE(0,24)-(255,24),15:LINE(0,48)-(255,48),15:LINE(64,72)-(255,72),15:LINE(64,96)-(255,96),15:LINE(0,120)-(255,120),15:LINE(64,136)-(255,136),15:LINE(0,160)-(255,160),15\n330 LINE(64,24)-(64,160),15:LINE(104,48)-(104,120),15\n340 PSET(8,4),1:PRINT#2,\"번호:  이름:\"\n350 PSET(8,28),1:PRINT#2,\"준비학습\":PSET(168,28),1:PRINT#2,\"점\"\n360 PSET(8,76),1:PRINT#2,\" 본학습\"\n370 PSET(84,56),1:PRINT#2,\"1\":PSET(84,80),1:PRINT#2,\"2\":PSET(84,104),1:PRINT#2,\"3\"\n380 PSET(8,132),1:PRINT#2,\"평 가\"\n390 PSET(76,124),1:PRINT#2,\"1 2 3 4 5 6 7 8 9 10\"\n400 '\n410 PSET(40,4),1:PRINT#2,H$(0)\n420 PSET(112,4),1:PRINT#2,H$(1)\n430 PSET(136,32),1:PRINT#2,INT(VAL(H$(2))/6*100+.5)\n440 FOR I=3 TO 5\n450 PSET(176,(I-3)*24+56),1:PRINT#2,H$(I):NEXT\n470 FOR I=6 TO 15\n480 PSET((I-6)*16+76,144),1:PRINT#2,H$(I):NEXT\n500 '\n510 PSET(48,168),1:PRINT#2,\"진행하려면 [RETURN]\"\n515 I$=INPUT$(1)\n520 IF VAL(H$(2))<6 THEN G=1:GOTO 600\n530 IF H$(3)=\"X\" THEN G=2:GOTO 600\n540 IF H$(4)=\"X\" THEN G=3:GOTO 600\n550 IF H$(5)=\"X\" THEN G=4:GOTO 600\n560 G=5\n600 '\n610 ON G GOTO 700,710,720,730,740\n700 CALL RUN(\"QD:H1\")\n710 CALL RUN(\"QD:H2-1\")\n720 CALL RUN(\"QD:H2-2\")\n730 CALL RUN(\"QD:H2-3\")\n740 CALL RUN(\"QD:H3\")\n800 '\n810 IF ERR=53 THEN RESUME 1000\n820 STOP\n1000 '학생등록\n1010 SCREEN0\n1020 LOCATE 12,5:PRINT\"학 생 등 록\"\n1030 LOCATE 11,7:PRINT\"--------------\"\n1040 LOCATE 12,10:INPUT\"번호는\";H$(0)\n1050 IF VAL(H$(0))<1 OR VAL(H$(0))>60 THEN 1040\n1060 LOCATE 12,13:INPUT\"이름은\";H$(1)\n1070 IF H$(0)=\"\" THEN 1060\n1080 H$(2)=\"0\"\n1090 FOR I=3 TO 15\n1100 H$(I)=\"X\":NEXT\n1120 OPEN\"QD:H0\" FOR OUTPUT AS#1\n1130 FOR I=0 TO 15\n1140 PRINT#1,H$(I);\",\";:NEXT\n1160 CLOSE#1\n1170 GOTO 300",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "teacher1": {
         "items": [
           "teacher1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 KEY OFF:SCREEN0\n20 POKE&HFCAD,0\n30 DIM K$(15),H$(15) : DV$=\"A\"\n40 '\n50 CLS:PRINT\"-교사용-\"\n55 LOCATE 9,2:PRINT\"==================\"\n60 LOCATE 11,3:PRINT\"개인 학습 현황\"\n65 LOCATE 9,5:PRINT\"==================\"\n70 LOCATE 10,8:PRINT\"1. 학생 자료 입력\"\n80 LOCATE 10,10:PRINT\"2. 화면 출력\"\n90 LOCATE 10,12:PRINT\"3. 프린트 출력\"\n100 LOCATE 10,14:PRINT\"4. 학생화일 만들기\"\n110 LOCATE 10,16:PRINT\"5. 종 료\"\n120 LOCATE 0,19:PRINT\"--------------------------------------\"\n130 GOSUB 500:LOCATE 13,21:PRINT\"선택하십시오.\";\n140 LOCATE 26,21:I$=INPUT$(1):I=VAL(I$)\n150 IF I<1 OR I>5 THEN 140\n160 ON I GOTO 1000,2000,3000,4000,5000\n500 '메세지 삭제\n510 LOCATE 0,21:PRINT\"                                       \";\n520 LOCATE 0,22:PRINT\"                                       \";\n530 RETURN\n1000 '학생자료입력\n1010 GOSUB 500:LOCATE 0,21:PRINT\"QD에 학생 디스켙을 넣고 ...[RETURN]\";\n1020 I$=INPUT$(1)\n1030 IF I$<>CHR$(13) THEN 1020\n1040 OPEN\"QD:H0\" FOR INPUT AS#1\n1050 FOR I=0 TO 15\n1060 INPUT#1,H$(I)\n1070 NEXT\n1080 CLOSE#1\n1090 OPEN DV$+\":K0\" AS 1 LEN=64\n1100 FIELD 1,15 AS K$(1),1 AS K$(2),1 AS K$(3),1 AS K$(4),1 AS K$(5),1 AS K$(6),1 AS K$(7),1 AS K$(8),1 AS K$(9),1 AS K$(10),1 AS K$(11),1 AS K$(12),1 AS K$(13),1 AS K$(14),1 AS K$(15)\n1110 FOR I=1 TO 15\n1120 LSET K$(I)=H$(I)\n1130 NEXT\n1140 PUT#1,VAL(H$(0))\n1150 CLOSE#1\n1160 GOSUB 500:LOCATE 1,21:PRINT\"<전송완료>    계속작업 ?(Y/N)\";\n1170 I$=INPUT$(1)\n1180 IF I$=\"y\" OR I$=\"Y\" THEN 1000\n1190 IF I$=\"n\" OR I$=\"N\" THEN 130\n1200 GOTO 1170\n2000 '화면출력\n2010 GOSUB 500:LOCATE 0,21:PRINT\"선택:  [1]전체출력  [2]개인출력\";\n2020 LOCATE 5,21:I$=INPUT$(1):I=VAL(I$)\n2030 IF I=1 THEN 2100\n2040 IF I=2 THEN 2300\n2050 GOTO 2020\n2100 '\n2105 CLS\n2110 OPEN DV$+\":K0\" AS 1 LEN=64\n2120 FIELD 1,15 AS K$(1),1 AS K$(2),1 AS K$(3),1 AS K$(4),1 AS K$(5),1 AS K$(6),1 AS K$(7),1 AS K$(8),1 AS K$(9),1 AS K$(10),1 AS K$(11),1 AS K$(12),1 AS K$(13),1 AS K$(14),1 AS K$(15)\n2130 FOR R=1 TO 60\n2150 GET#1,R\n2160 FOR I=1 TO 15:H$(I)=K$(I):NEXT\n2170 PRINT\"NO.:\";R;TAB(6);H$(1);\" \";INT(VAL(H$(2))/6*100+.5);\" \";\n2180 FOR I=3 TO 5:PRINT H$(I);:NEXT:PRINT\" \";\n2190 FOR I=6 TO 15:PRINT H$(I);:NEXT\n2200 PRINT:I$=INPUT$(1)\n2210 IF I$=CHR$(27) THEN CLOSE#1:GOTO 50\n2270 NEXT\n2280 CLOSE#1\n2290 GOTO 50\n2300 '\n2310 LOCATE 31,21:PRINT\"NO\";:INPUTI$:R=VAL(I$)\n2320 IF R<1 OR R>60 THEN 2310\n2330 OPEN DV$+\":K0\" AS 1 LEN=64\n2340 FIELD 1,15 AS K$(1),1 AS K$(2),1 AS K$(3),1 AS K$(4),1 AS K$(5),1 AS K$(6),1 AS K$(7),1 AS K$(8),1 AS K$(9),1 AS K$(10),1 AS K$(11),1 AS K$(12),1 AS K$(13),1 AS K$(14),1 AS K$(15)\n2350 GET#1,R\n2355 PRINTSTRING$(39,\"-\");\n2360 FOR I=1 TO 15:H$(I)=K$(I):NEXT\n2370 PRINT\"NO.:\";R;TAB(6);H$(1);\" \";H$(2);\" \";\n2380 FOR I=3 TO 5:PRINTH$(I);:NEXT:PRINT\" \";\n2390 FOR I=6 TO 15:PRINTH$(I);:NEXT\n2400 PRINT:I$=INPUT$(1)\n2410 CLOSE#1\n2420 CLS:GOTO 50\n3000 '프린터출력\n3010 LPRINT CHR$(27);\"z\";\n3020 LPRINT CHR$(14);TAB(15);\"학생 학습 현황\"\n3030 LPRINT STRING$(79,\"-\")\n3040 LPRINT TAB(1);\"NO. NAME             준비학습  본학습  평가1 2 3 4 5 6 7 8 9 10\"\n3050 LPRINT STRING$(79,\"-\")\n3060 OPEN DV$+\":K0\" AS 1 LEN=64\n3070 FIELD 1,15 AS K$(1),1 AS K$(2),1 AS K$(3),1 AS K$(4),1 AS K$(5),1 AS K$(6),1 AS K$(7),1 AS K$(8),1 AS K$(9),1 AS K$(10),1 AS K$(11),1 AS K$(12),1 AS K$(13),1 AS K$(14),1 AS K$(15)\n3080 FOR R=1 TO 60\n3090 GET#1,R\n3100 FOR I=1 TO 15:H$(I)=K$(I):NEXT\n3110 LPRINT R;TAB(5);H$(1);CHR$(13);TAB(23);INT(VAL(H$(2))/6*100+.5);\n3120 LPRINT TAB(31);:FOR I=3 TO 5:LPRINT H$(I);:NEXT\n3130 LPRINT TAB(39);:FOR I=6 TO 15:LPRINT H$(I);\" \";:NEXT\n3140 LPRINT:NEXT\n3150 CLOSE#1\n3160 GOTO 50\n4000 '학생화일만들기\n4010 GOSUB 500:LOCATE 0,21:PRINT\"선택:  [1]전체화일  [2]개인화일\";\n4020 LOCATE 5,21:I$=INPUT$(1):I=VAL(I$)\n4030 IF I=1 THEN 4100\n4040 IF I=2 THEN 4300\n4050 GOTO 4020\n4100 '\n4110 OPEN DV$+\":K0\" AS 1 LEN=64\n4120 FIELD 1,64 AS K$\n4130 FOR R=1 TO 60\n4140 LSET K$=SPACE$(64)\n4150 PUT#1,R\n4160 NEXT\n4170 CLOSE#1\n4180 GOTO 130\n4300 '\n4310 LOCATE 31,21:PRINT\"NO\";:INPUTI$:R=VAL(I$)\n4320 IF R<1 OR R>60 THEN 4310\n4330 OPEN DV$+\":K0\" AS 1 LEN=64\n4340 FIELD 1,64 AS K$\n4350 LSET K$=SPACE$(64)\n4360 PUT#1,R\n4370 CLOSE#1\n4380 CLS:GOTO 50\n5000 END",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     },
     "0030": {
